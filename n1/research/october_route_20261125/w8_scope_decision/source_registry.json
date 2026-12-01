@@ -1,0 +1,87 @@
+{
+  "task": "w8-scope-decision",
+  "issue": 122,
+  "umbrella_issue": 85,
+  "route": "wilson_majorana",
+  "frontier_obligation": "E2",
+  "base_commit": "1393f147044ca7e3357b55e805cbdd4beca172c6",
+  "catalog_pin_commit": "82be13a88f2fc0b8f30fa39f2201da0fc538b63f",
+  "operator": "Li Botao (lbotao399-stack)",
+  "author": "Google Antigravity (Gemini main agent, non-Claude model family distinct from Route W-Oct author Claude Code)",
+  "sources": [
+    {
+      "label": "Catalog-Pin",
+      "commit": "82be13a88f2fc0b8f30fa39f2201da0fc538b63f",
+      "path": "n1/milestones/catalog.md",
+      "git_blob": "d2a6927ba4f102cfe3b3c1ca5ecd786b27b08886",
+      "use": "Frozen acceptance texts of B08, B09, B10, and C14-C18 (identical blob on main at 1393f147)."
+    },
+    {
+      "label": "ROUTE",
+      "commit": "cfdabc5d342474f46eaf425c24367afaa7c2d2e3",
+      "path": "n1/research/october_recovery_20261125/ROUTE.md",
+      "git_blob": "afa5de471f474bf3beb66b2f3694ff5f44965bc6",
+      "use": "Route W-Oct specification: Proposition P (Section 1), Theorem T (Section 2), work packages W1-W8 (Section 3), and Risks K1-K7 (Section 4)."
+    },
+    {
+      "label": "D01",
+      "commit": "cfdabc5d342474f46eaf425c24367afaa7c2d2e3",
+      "path": "n1/research/october_recovery_20261125/01_lattice_family.md",
+      "git_blob": "18a383b011cb86f5aed8f8010d171ffeb472062a",
+      "use": "October lattice calendar ell_{N,p} = L_p prod_{k<N} b_k with b_k = 3^{j_k}."
+    },
+    {
+      "label": "D02",
+      "commit": "cfdabc5d342474f46eaf425c24367afaa7c2d2e3",
+      "path": "n1/research/october_recovery_20261125/02_rg_step.md",
+      "git_blob": "7a94248fe2e2458d7445c3fe704fbae58bab6c03",
+      "use": "October gauge kernel K^g_beta(U,V) >= 0, int K^g_beta(U,V) dV = 1 (YM/RG/Block.lean:158-163)."
+    },
+    {
+      "label": "N14",
+      "commit": "cfdabc5d342474f46eaf425c24367afaa7c2d2e3",
+      "path": "n1/research/october_recovery_20261125/14_coupled_shooting.md",
+      "git_blob": "e8eda6f729a8b0ac8f3c9a746864160d9a82f76c",
+      "use": "Two-parameter topological shooting Theorem S and Corollary S2."
+    },
+    {
+      "label": "N15",
+      "commit": "cfdabc5d342474f46eaf425c24367afaa7c2d2e3",
+      "path": "n1/research/october_recovery_20261125/15_majorana_block.md",
+      "git_blob": "e1a695158d0d8dc34b9537e7fa439afc77c68f79",
+      "use": "Covariant centred ratio-3 Majorana block Q, antiperiodic temporal seam, and bare Poincaré gap."
+    },
+    {
+      "label": "N16",
+      "commit": "cfdabc5d342474f46eaf425c24367afaa7c2d2e3",
+      "path": "n1/research/october_recovery_20261125/16_determinant_in_rep.md",
+      "git_blob": "3ee91c103f89c9590d418ac0e369bebe26ab8221",
+      "use": "Representation of log f_k in October Rep and hyperoctahedral covariance constraints."
+    },
+    {
+      "label": "W4",
+      "commit": "6214ef4bd12e1bfae8d15e0c5611489f4ca7ee4f",
+      "path": "n1/research/october_route_20261125/w4_fermion_rg_map/free/free_invariant_family.md",
+      "git_blob": "90f291c7c02118caeefe61dd9f6e2abd41f908fa",
+      "use": "Reference invariant family D_{mu,z} and zero-momentum parameter extraction."
+    },
+    {
+      "label": "W5-Log",
+      "commit": "8014eea95b68db9e201be6f1b2e8929e86e68a15",
+      "path": "n1/research/october_route_20261125/w5_soul_step/fermion/connected_majorana_log.md",
+      "git_blob": "af77280d8d0ade43317527efff910db81137d688",
+      "use": "Volume-uniform connected Majorana logarithm and body positivity on main."
+    },
+    {
+      "label": "W5-Kernel",
+      "commit": "8014eea95b68db9e201be6f1b2e8929e86e68a15",
+      "path": "n1/research/october_route_20261125/w5_soul_step/review/october_kernel_positivity.md",
+      "git_blob": "f22a60237ec92e9b301f1b787cf8e20698ebbf99",
+      "use": "Finite-volume strict positivity and boundedness of the October gauge kernel on main."
+    }
+  ],
+  "acceptance_text_modified": false,
+  "score_change_requested": false,
+  "new_lean_declarations": [],
+  "lean_build_run": false
+}

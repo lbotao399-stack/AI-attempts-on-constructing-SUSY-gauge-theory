@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "physical_Wilson_lattice_certificate_executed": false,
+  "scope": "Full twelve-Majorana algebraic SU(2) control; no B08 closure",
+  "original_majorana_coordinates": 12,
+  "source_subsets_checked": 4096,
+  "nonzero_source_subsets": 64,
+  "haar_commutator_normalized_trace": "1/4",
+  "beta_center": "1",
+  "beta_radius": "1/512",
+  "domain_floor_control": {
+    "beta_floor": "1023/1024",
+    "certified_beta_radius": "1/2048",
+    "whole_interval_above_floor": true
+  },
+  "mass_interval": [
+    "-1/4096",
+    "0"
+  ],
+  "slope_lower_bound": "1/2",
+  "root_interval_at_beta_center": [
+    "-2014891/34359738368",
+    "-4029781/68719476736"
+  ],
+  "root_interval_width": "1/68719476736",
+  "exponential_polynomial_order": 24,
+  "uniform_exponential_tail_bound": "2/853421690463890625",
+  "bernstein_and_endpoint_conditions": 34,
+  "all_continued_sign_margins_positive": true,
+  "independent_exact_quotient": "(m + (I1/I0)/4096)/(m+1)",
+  "independent_exact_mass_derivative": "(1 - (I1/I0)/4096)/(m+1)^2",
+  "endpoint_only_false_positive_rejected": true,
+  "zero_denominator_false_positive_rejected": true,
+  "finite_replay_does_not_prove": [
+    "A root certificate on any four-dimensional Wilson lattice",
+    "An admissible running-coupling trajectory",
+    "Critical physical-source normalization or B08 completion"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "task": "october-rg-inheritance-audit",
+  "date": "2026-11-25",
+  "human_operator": "Li Botao",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, root coordinating agent",
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "canonical_input": "82be13a88f2fc0b8f30fa39f2201da0fc538b63f",
+  "source_contract_files_hash_checked": 23,
+  "finite_replays": [
+    {
+      "command": "python3 -I -B n1/research/october_rg_inheritance_audit_20261125/verify_signed_reset.py --output /workspace/scratch/0ad922780f4c/root-signed-final.json",
+      "exit_code": 0,
+      "certificate": "signed_reset_certificate.json",
+      "sha256": "3733ad1d59a838f8b0c62afd91da81adc36d1add974e0834918041505560d70f",
+      "byte_identical": true
+    },
+    {
+      "command": "python3 -I -B n1/research/october_rg_inheritance_audit_20261125/symmetry/verify_symmetry.py --output /workspace/scratch/0ad922780f4c/root-symmetry-final.json",
+      "exit_code": 0,
+      "certificate": "symmetry/certificate.json",
+      "sha256": "e86b48cf8f45f030b7d3b412cd987775aad46915fbb7ae9f6d23148dd1bc76f7",
+      "byte_identical": true
+    }
+  ],
+  "coordination_commands": [
+    {
+      "command": "python3 -I -B coordination/manage.py render",
+      "exit_code": 0,
+      "stdout": "Rendered COORDINATION.md; scientific status is unchanged.\n"
+    },
+    {
+      "command": "python3 -I -B coordination/manage.py check",
+      "exit_code": 0,
+      "stdout": "Coordination check passed: 20 tasks, 21 PR snapshots, pinned assessment intact. No scientific proof certification.\n"
+    }
+  ],
+  "scope": "Final finite replay and integration/provenance review. Lean execution is recorded only in the separate replay receipts; no full upstream or Majorana induction verification."
+}

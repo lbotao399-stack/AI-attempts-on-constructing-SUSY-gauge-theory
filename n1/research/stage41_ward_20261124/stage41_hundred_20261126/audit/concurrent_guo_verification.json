@@ -1,0 +1,59 @@
+{
+  "commit": "eb8655d04b08774af1b821c6e361fc0df7cdf431",
+  "reviewer": "ChatGPT GPT-6 Astra Pro, /root/repo_audit",
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "sympy": "1.14.0",
+  "fixture_commands": [
+    "python -I -B ward_global_tree_haar_fixture.py",
+    "python -I -B extracted_six_channel_fixture.py"
+  ],
+  "exit_codes": [
+    0,
+    0
+  ],
+  "source_and_replay_identity": [
+    {
+      "path": "ward_global_tree_haar_upper.md",
+      "git_blob_sha": "70ad089942af7746b677bab0b7bc592a0190bcaa",
+      "sha256": "a42d0ad37a1e0a59e91d60395c4ffa237c856c6dcad885ea10e22f946513ac8b",
+      "bytes": 9707,
+      "matches_pinned_upstream": true
+    },
+    {
+      "path": "ward_six_channel_curvature_power.md",
+      "git_blob_sha": "7e5c376c43e3d020db617ec4972e92dae4ec9684",
+      "sha256": "dbbf13dde61f73dfacdee2eccda30c38b4627d497d6a3cb2504ae2c9e7586932",
+      "bytes": 10943,
+      "matches_pinned_upstream": true
+    },
+    {
+      "path": "ward_global_tree_haar_fixture.py",
+      "git_blob_sha": "3428ce0c98de08aff4427698f5a1fbfff09ce29f",
+      "sha256": "bb7eb6703c41d58e66b4e5ef65553ba25fd2d972fd173528b82b67ac4abd25d0",
+      "bytes": 2687,
+      "matches_pinned_upstream": true
+    },
+    {
+      "path": "independent_global_tree_haar_fixture.log",
+      "git_blob_sha": "9b1815fc51563841bc37ccaa92d26d6e9639c33b",
+      "sha256": "331a075a4b5c522a0cc30fa01a864759d21560afcc5393debaa20f583fe36941",
+      "bytes": 235,
+      "matches_pinned_upstream": true
+    },
+    {
+      "path": "independent_six_channel_fixture.log",
+      "git_blob_sha": "c1baf0446c452b46b20cbb1d2cf6e3f586d981e2",
+      "sha256": "12f040c3a419b74ecad994ee6723f842181a71381449782333f6dcd08547723a",
+      "bytes": 82,
+      "matches_pinned_upstream": true
+    }
+  ],
+  "N": 42,
+  "V": 3111696,
+  "M": 9335085,
+  "P": 5166,
+  "L_W": 24112529847,
+  "eta": "1/5644800000000000",
+  "kappa_power": "28005261/2",
+  "scope": "Exact source identities and finite fixtures only; analytic bounds separately reviewed. No original finite-g gauge integral evaluated."
+}

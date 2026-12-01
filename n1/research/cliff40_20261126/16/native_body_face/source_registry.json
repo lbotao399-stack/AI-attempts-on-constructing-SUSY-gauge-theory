@@ -1,0 +1,144 @@
+{
+  "schema": 1,
+  "human_operator": "Li Botao",
+  "author_system": "ChatGPT, GPT-6 Astra Pro",
+  "author_agent": "terminal_normalization",
+  "task": "cliff40-16 / Issue 150",
+  "input_main": "a4d470c9c68d30df6db51bd42ad8749dffe54de9",
+  "branch": "work/150-b08-physical-response",
+  "retrieval": "Authenticated read-only GitHub fetches of the listed immutable refs. Each decoded UTF-8 content was checked against the recorded Git blob. No Lean build is claimed.",
+  "sources": [
+    {
+      "id": "YM/RG/Patch.lean",
+      "repository": "yang-mills-group/YM",
+      "ref": "b379615f559643d30b49fb2e05e1efb83d755fc8",
+      "path": "submissions/openai-20261028/submission/YM/RG/Patch.lean",
+      "git_blob": "1ba0ee683120d9355e9501b8139a31e8b8b752b8",
+      "purpose": "Literal branches, selected frames, predictor and tag weights.",
+      "sha256": "c85cca3ad0fe6c6394a1396f076121f38e254a45b1573126c9560d4c39577e2a",
+      "bytes": 7151,
+      "url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/RG/Patch.lean"
+    },
+    {
+      "id": "YM/RG/Block.lean",
+      "repository": "yang-mills-group/YM",
+      "ref": "b379615f559643d30b49fb2e05e1efb83d755fc8",
+      "path": "submissions/openai-20261028/submission/YM/RG/Block.lean",
+      "git_blob": "b5b53828c5fb3fe94e1a69a4b0a24625371290ad",
+      "purpose": "Literal tagged StepData density, noise and probability-Haar normalizers.",
+      "sha256": "f6c75b9e072cf30c89a7a5974d62584d37e429cc575f0c2203dea0a6a7a3c341",
+      "bytes": 9856,
+      "url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/RG/Block.lean"
+    },
+    {
+      "id": "YM/RG/Measurable.lean",
+      "repository": "yang-mills-group/YM",
+      "ref": "b379615f559643d30b49fb2e05e1efb83d755fc8",
+      "path": "submissions/openai-20261028/submission/YM/RG/Measurable.lean",
+      "git_blob": "b39b7e077249f12e3da3725d5cb06123b48e1e5a",
+      "purpose": "Measurability and tag normalization under the original Branches premise.",
+      "sha256": "11f974109ad0168d0aa5b5ffc9100969d187c9767409051bdb50781a1ab69456",
+      "bytes": 6573,
+      "url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/RG/Measurable.lean"
+    },
+    {
+      "id": "Probe.lean",
+      "repository": "yang-mills-group/YM",
+      "ref": "b379615f559643d30b49fb2e05e1efb83d755fc8",
+      "path": "submissions/openai-20261028/submission/YM/UVNext/COUPLING_RESET/Probe.lean",
+      "git_blob": "98a5c59689607487a413f12133222c7ab923c599",
+      "purpose": "Native stripe, sensor amplitude and complete kinetic-leg lower bound.",
+      "sha256": "eafaa7ad17fe750922c3115c44d2a68d410c251f19b82eef46a5e64ec8f747a9",
+      "bytes": 9147,
+      "url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/UVNext/COUPLING_RESET/Probe.lean"
+    },
+    {
+      "id": "Reset.lean",
+      "repository": "yang-mills-group/YM",
+      "ref": "b379615f559643d30b49fb2e05e1efb83d755fc8",
+      "path": "submissions/openai-20261028/submission/YM/UVNext/COUPLING_RESET/Reset.lean",
+      "git_blob": "10a78f31179f31f9bc9934c60a21b2259ebe59db",
+      "purpose": "Original residual, template and shape-matching requirements.",
+      "sha256": "7295b35461869bdb0806c319b461a3e8f6af60a347e51605fd6bf202d77719ad",
+      "bytes": 7975,
+      "url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/UVNext/COUPLING_RESET/Reset.lean"
+    },
+    {
+      "id": "Advance.lean",
+      "repository": "yang-mills-group/YM",
+      "ref": "b379615f559643d30b49fb2e05e1efb83d755fc8",
+      "path": "submissions/openai-20261028/submission/YM/UVNext/COUPLING_RESET/Advance.lean",
+      "git_blob": "9a73e4525765300dcdcfdf6aa90e6d9fa0d756c6",
+      "purpose": "Actual Income, Remainder and next-input requirements.",
+      "sha256": "9363d03405318050658008b1848e01f39713650b8f914631012de8165679e5cd",
+      "bytes": 11994,
+      "url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/UVNext/COUPLING_RESET/Advance.lean"
+    },
+    {
+      "id": "firstbody",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "ref": "9ce8a0d8426c15488b61b60059a7ffa06b4021a0",
+      "path": "n1/research/cliff40_20261126/14/ward_period/ward_period_conditioning.md",
+      "git_blob": "66b037def6b842bd9be252cda2fd65161324dc80",
+      "purpose": "Complete physical first block, gap and all retained/source factors.",
+      "sha256": "4bd79e9daf0cf210f93b95e10a1e71c21120c58400b60e380354bcc67f31eacf",
+      "bytes": 29551,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9ce8a0d8426c15488b61b60059a7ffa06b4021a0/n1/research/cliff40_20261126/14/ward_period/ward_period_conditioning.md"
+    },
+    {
+      "id": "axis",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "ref": "8d327f12e7cda01c2be73b72d1013fe9f0e835a4",
+      "path": "n1/research/shaoyang-verified-evidence-20261126/B08/ward_B08_n48_stepdata_axis_response.md",
+      "git_blob": "7efec101881e6d8509b0c361a71570ae78b6748b",
+      "purpose": "Imported positive first-body orientation and Pfaffian floor; prior axis response.",
+      "sha256": "e5622498aed7f10f78fa431bc707a5ba5024665db3f2ecd122799d83f47ca600",
+      "bytes": 6489,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8d327f12e7cda01c2be73b72d1013fe9f0e835a4/n1/research/shaoyang-verified-evidence-20261126/B08/ward_B08_n48_stepdata_axis_response.md"
+    },
+    {
+      "id": "stripe",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "ref": "8d327f12e7cda01c2be73b72d1013fe9f0e835a4",
+      "path": "n1/research/shaoyang-verified-evidence-20261126/B08/ward_B08_native_stripe_contrast.md",
+      "git_blob": "0b6c10ddaed13eb06c5b277f07db741b6cbe6b97",
+      "purpose": "Earlier exact stripe likelihood and linear bound; identifies the missing symmetry input.",
+      "sha256": "a54b403d1071cc09056638f0468722fa192a5bdae92609f7c16b35a574a04d92",
+      "bytes": 5105,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8d327f12e7cda01c2be73b72d1013fe9f0e835a4/n1/research/shaoyang-verified-evidence-20261126/B08/ward_B08_native_stripe_contrast.md"
+    },
+    {
+      "id": "native_audit",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "ref": "8d327f12e7cda01c2be73b72d1013fe9f0e835a4",
+      "path": "n1/research/shaoyang-verified-evidence-20261126/B08/ward_B08_PR169_native_reset_audit.md",
+      "git_blob": "2c0aa7c6c8d6355cb8ad14fd4aa2235cf8860771",
+      "purpose": "Prior native residual orientation and separation of trial and physical input derivatives.",
+      "sha256": "591e356194af19e4be02ac2ec900cb6cbf55328f28dec32a6d34dd4899beeeaf",
+      "bytes": 8349,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8d327f12e7cda01c2be73b72d1013fe9f0e835a4/n1/research/shaoyang-verified-evidence-20261126/B08/ward_B08_PR169_native_reset_audit.md"
+    },
+    {
+      "id": "w6",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "ref": "6cc8edebc458bf817b5332e6231cea9f8f771eb0",
+      "path": "n1/research/october_route_20261125/w6_two_parameter_shooting/README.md",
+      "git_blob": "10b4c08494055fb777690534cb217f6c1725a60f",
+      "purpose": "Conditional coupled reset and full-history input obligations.",
+      "sha256": "25b1880054bafa2b34f20dc8331e275a0b12068bdb91945847e5cc00e15e9c59",
+      "bytes": 22221,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/6cc8edebc458bf817b5332e6231cea9f8f771eb0/n1/research/october_route_20261125/w6_two_parameter_shooting/README.md"
+    },
+    {
+      "id": "response",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "ref": "a901387556ac578738baa8c5e0c5360bcc865656",
+      "path": "n1/research/october_route_20261125/w5_soul_step/conditional_measure/body_gauge/normalized_conditional_gauge_derivatives.md",
+      "git_blob": "b87daed94a7e569aea587fe8b4033055e2efeb62",
+      "purpose": "Earlier exact normalized source/cumulant and tanh formulas; not claimed as new.",
+      "sha256": "ad394411bc2e334aed377ffabb34707208dfafb8fd9a3330aae46d8ab9c529a2",
+      "bytes": 22874,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a901387556ac578738baa8c5e0c5360bcc865656/n1/research/october_route_20261125/w5_soul_step/conditional_measure/body_gauge/normalized_conditional_gauge_derivatives.md"
+    }
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "schema_version": 1,
+  "task_id": "C14-wilson",
+  "human_operator": "Li Botao",
+  "author_ai": "ChatGPT, GPT-6 Astra Pro, delegated agent /root/quartic_reference_review",
+  "canonical_input_commit": "510b290145227725715cff8cd36b0842652beb48",
+  "local_scope": "goal41_mass_analysis",
+  "sources": [
+    {
+      "local_path": "input/critical_mass_subpole_separated_sources.md",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "source_commit": "548321c0d44bf166c895ad11d69bf25978425a54",
+      "source_path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_subpole_separated_sources.md",
+      "source_git_blob": "d062cb9aca38896c799c9aab7014fcb0ee2d4127",
+      "source_url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/548321c0d44bf166c895ad11d69bf25978425a54/n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_subpole_separated_sources.md",
+      "role": "primary proof input",
+      "local_git_blob": "d062cb9aca38896c799c9aab7014fcb0ee2d4127",
+      "local_sha256": "54a1f6453f35b5d7d0698aacd917da322135cd8eefc1ebed5c25caadcf386764",
+      "byte_exact_source_mirror": true
+    },
+    {
+      "local_path": "input/critical_mass_subpole_signed_chessboard.md",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "source_commit": "548321c0d44bf166c895ad11d69bf25978425a54",
+      "source_path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_subpole_signed_chessboard.md",
+      "source_git_blob": "f2f17d338387bba7ef075c905fcffe116fae9151",
+      "source_url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/548321c0d44bf166c895ad11d69bf25978425a54/n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_subpole_signed_chessboard.md",
+      "role": "primary proof input",
+      "local_git_blob": "f2f17d338387bba7ef075c905fcffe116fae9151",
+      "local_sha256": "7fda3c47385b0f2c214a3b1106ade02faca8e2ae7546c14739dd2bb8bc7e9e2d",
+      "byte_exact_source_mirror": true
+    },
+    {
+      "local_path": "input/pr75_README.md",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "source_commit": "437bce05fdfb2d49052d14d78b1ffa0555028145",
+      "source_path": "n1/research/team_20261124/b08/README.md",
+      "source_git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "source_url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/437bce05fdfb2d49052d14d78b1ffa0555028145/n1/research/team_20261124/b08/README.md",
+      "role": "physical Ward condition and attribution",
+      "local_git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "local_sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f",
+      "byte_exact_source_mirror": true
+    },
+    {
+      "local_path": "input/pr93_local_mass_sources.md",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "source_commit": "0990c20ef270141628cdc9ca697c9189cbf3075d",
+      "source_path": "n1/research/intrinsic_covariance_20261125/local_mass_sources.md",
+      "source_git_blob": "e6b20fe67c6b3eb77cd533cd5a42bbae62d88544",
+      "source_url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0990c20ef270141628cdc9ca697c9189cbf3075d/n1/research/intrinsic_covariance_20261125/local_mass_sources.md",
+      "role": "primary proof input",
+      "local_git_blob": "e6b20fe67c6b3eb77cd533cd5a42bbae62d88544",
+      "local_sha256": "64878b8b104f2fb50bb86ee2108def0a451ca90deca360361dc779c6c8ca8119",
+      "byte_exact_source_mirror": true
+    },
+    {
+      "local_path": "input/pr93_mass_source_scope_review.md",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "source_commit": "0990c20ef270141628cdc9ca697c9189cbf3075d",
+      "source_path": "n1/research/intrinsic_covariance_20261125/reviews/mass_source_scope_review.md",
+      "source_git_blob": "982d5903b7f56336d99625e2e8771f666948e48d",
+      "source_url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0990c20ef270141628cdc9ca697c9189cbf3075d/n1/research/intrinsic_covariance_20261125/reviews/mass_source_scope_review.md",
+      "role": "independent review of imported input",
+      "local_git_blob": "982d5903b7f56336d99625e2e8771f666948e48d",
+      "local_sha256": "78c386120a3aba270194a95a906bed447d2f47f9e4aa32d14a0c332ed5024cf5",
+      "byte_exact_source_mirror": true
+    },
+    {
+      "local_path": "input/critical_mass_subpole_signed_chessboard_review.md",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "source_commit": "548321c0d44bf166c895ad11d69bf25978425a54",
+      "source_path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_subpole_signed_chessboard_review.md",
+      "source_git_blob": "ac1c62074de335b7338d19a31d90f461d78eed5d",
+      "source_url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/548321c0d44bf166c895ad11d69bf25978425a54/n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_subpole_signed_chessboard_review.md",
+      "role": "independent review of imported input",
+      "local_git_blob": "ac1c62074de335b7338d19a31d90f461d78eed5d",
+      "local_sha256": "b2de00a15953e6dc7c5fd82f0028b8c13f183597c3318b92981f710d8deab880",
+      "byte_exact_source_mirror": true
+    },
+    {
+      "local_path": "input/critical_mass_subpole_separated_sources_review.md",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "source_commit": "548321c0d44bf166c895ad11d69bf25978425a54",
+      "source_path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_subpole_separated_sources_review.md",
+      "source_git_blob": "955bb47b618728a0d4cc6637a9d794dd6aaecd94",
+      "source_url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/548321c0d44bf166c895ad11d69bf25978425a54/n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_subpole_separated_sources_review.md",
+      "role": "independent review of imported input",
+      "local_git_blob": "955bb47b618728a0d4cc6637a9d794dd6aaecd94",
+      "local_sha256": "6d3b1d6cef4b03d812e4222c2cc109dcd258303a9ef1800afdc61741e26ee2ce",
+      "byte_exact_source_mirror": true
+    },
+    {
+      "local_path": "input/pr101_ward_residual_and_conditioning.md",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "source_commit": "69a7af9016b7a02a9df451631da2b36521117231",
+      "source_path": "n1/research/stage45_curved_20261124/mass/ward_residual_and_conditioning.md",
+      "source_git_blob": "8fe9fc004ccb3df0d2483dd6ba31a15496e06bea",
+      "source_url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/69a7af9016b7a02a9df451631da2b36521117231/n1/research/stage45_curved_20261124/mass/ward_residual_and_conditioning.md",
+      "role": "complete residual interface",
+      "local_git_blob": "8fe9fc004ccb3df0d2483dd6ba31a15496e06bea",
+      "local_sha256": "6fe13c468722a9b95ca26d299ab8e86ca777e816dc3deda6c42bfb716b973f12",
+      "byte_exact_source_mirror": true
+    },
+    {
+      "local_path": "input/pr80_spatial_kernel_sources.md",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "source_commit": "516545e0043bc70a6a720ed11916fa3a50a08417",
+      "source_path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/bilocal_sources/spatial_kernel_sources.md",
+      "source_git_blob": "466f50ed4cc3d8a4df22689d18b2f76f1f62ad04",
+      "source_url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/516545e0043bc70a6a720ed11916fa3a50a08417/n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/bilocal_sources/spatial_kernel_sources.md",
+      "role": "comparison: existing scalar-source envelope",
+      "local_git_blob": "466f50ed4cc3d8a4df22689d18b2f76f1f62ad04",
+      "local_sha256": "e643b134cc6a5cffabf911cf457559750f7f6eb549da09f2b4000d1f45e499aa",
+      "byte_exact_source_mirror": true
+    }
+  ],
+  "acceptance_context": {
+    "milestone": "B08",
+    "route": "wilson_majorana",
+    "source_commit": "510b290145227725715cff8cd36b0842652beb48",
+    "path": "n1/milestones/catalog.md",
+    "git_blob": "2100de531d2b7ed47714bd5309f010851dc81dbe",
+    "archived": false,
+    "note": "Full B08 section read from the immutable canonical catalog; source is cited without archiving this 628321-character catalog.",
+    "scientific_credit_claimed": false
+  },
+  "outputs": [
+    {
+      "path": "README.md",
+      "git_blob": "5559d4e899a6ad8f73bd7c0669077ca0ca31185d",
+      "sha256": "a3090aa93c5daee5c2bd981504f29e83d5ac4121035b1eb04e607e86dbea0bc2"
+    },
+    {
+      "path": "complex_mass_derivatives.md",
+      "git_blob": "07d7ec797306bae307854795da42a09ec565ec41",
+      "sha256": "6f7d853861abfe9ec69bfd1f850a108bdf4b08ffb0aede4e8abf3144470bd71a"
+    },
+    {
+      "path": "review/independent_review.md",
+      "git_blob": "44eebaba8f96ed7c2814fa1a7cf78c9ef9763f71",
+      "sha256": "c435384950bd41eb1a8205febcdb2478a1fbf20b8d80d40b9bb71d3e697dfc68"
+    },
+    {
+      "path": "review/inputs/local_mass_sources.md",
+      "git_blob": "e6b20fe67c6b3eb77cd533cd5a42bbae62d88544",
+      "sha256": "64878b8b104f2fb50bb86ee2108def0a451ca90deca360361dc779c6c8ca8119"
+    },
+    {
+      "path": "review/inputs/subpole_separated_sources.md",
+      "git_blob": "d062cb9aca38896c799c9aab7014fcb0ee2d4127",
+      "sha256": "54a1f6453f35b5d7d0698aacd917da322135cd8eefc1ebed5c25caadcf386764"
+    },
+    {
+      "path": "review/inputs/subpole_signed_chessboard.md",
+      "git_blob": "f2f17d338387bba7ef075c905fcffe116fae9151",
+      "sha256": "7fda3c47385b0f2c214a3b1106ade02faca8e2ae7546c14739dd2bb8bc7e9e2d"
+    },
+    {
+      "path": "review/review_integrity.json",
+      "git_blob": "3b08a976051925ae5720de17fc5e01efa772d409",
+      "sha256": "01991b369aa7d703766a5db4f9027540f24bdccc13f57d79b27a0eec1bcf4455"
+    }
+  ],
+  "project_date": "2026-11-24 America/Los_Angeles",
+  "issue": 14,
+  "pull_request": 80,
+  "receiving_interface_issue": 104,
+  "review": {
+    "status": "accepted at bounded strict-subpole scope",
+    "path": "review/independent_review.md",
+    "reviewer": "ChatGPT, GPT-6 Astra Pro, delegated agent /root/milestone_route_audit",
+    "git_blob": "44eebaba8f96ed7c2814fa1a7cf78c9ef9763f71",
+    "proof_git_blob": "07d7ec797306bae307854795da42a09ec565ec41",
+    "integrity_record": "review/review_integrity.json",
+    "integrity_record_git_blob": "3b08a976051925ae5720de17fc5e01efa772d409",
+    "verification_scope": "Analytic AI mathematical review and exact source/proof byte integrity; no numerical certificate of a Haar integral or cutoff-uniform critical trajectory."
+  }
+}

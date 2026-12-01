@@ -1,0 +1,10 @@
+PASS pinned Stage30 sha256 and Git blob
+PASS c14_adjoint_flat_pfaffian_sign.md: 2500 exact symbol checks, even thermal zero, 6/486 center faces
+PASS c14_finite_positive_ball_mass.md: 523/324000 20737/2592 3087/665500000000 -3829.246155
+PASS c14_low_pfaffian_orientation.md: [1, 0, -1, 0, -1, 0, 1] direct Pf, nonzero complement, and orientation reversal verified
+PASS c14_negative_sign_crossing_gate.md: 5/65536 1/2592
+PASS c14_sharper_spectral_flow_gate.md: 5/65536 1/2592 1/128
+PASS c14_signed_local_mass_insertion.md: 11/30 all 4 hole degrees passed
+PASS c14_signed_two_time_mass_insertions.md: -2/337 -60/337 weighted bound holds
+PASS outward exact two-cap and center incidence log
+PASS certified 108 temporal columns and 12 oriented full Pfaffians; transformed diagnostics match archive

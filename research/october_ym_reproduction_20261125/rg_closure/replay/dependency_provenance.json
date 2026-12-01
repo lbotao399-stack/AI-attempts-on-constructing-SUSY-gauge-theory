@@ -1,0 +1,83 @@
+{
+  "observed_utc": "2026-11-25T12:13:07.485120+00:00",
+  "source": "/workspace/scratch/6d835fcd6675/ym-replay/openai-20261028/submission",
+  "source_review_pin": "b379615f559643d30b49fb2e05e1efb83d755fc8",
+  "original_submission_pin": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "human_operator": "Li Botao",
+  "ai_system": "ChatGPT GPT-6 Astra Pro",
+  "agent": "replay_recovery",
+  "manifest_sha256": "389c72d12e69c19b8a699df76405b2b1538f8f46ae77837fd2e972dda52724c3",
+  "manifest_unchanged_during_check": true,
+  "lean": "Lean (version 4.32.0, x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)",
+  "lean_matches_pinned_release": true,
+  "packages": [
+    {
+      "name": "plausible",
+      "expected_revision": "e12c1910fe855cbfc38803cd4e55543906d5fa62",
+      "actual_revision": "e12c1910fe855cbfc38803cd4e55543906d5fa62",
+      "revision_matches": true,
+      "tracked_changes": false
+    },
+    {
+      "name": "LeanSearchClient",
+      "expected_revision": "c5d5b8fe6e5158def25cd28eb94e4141ad97c843",
+      "actual_revision": "c5d5b8fe6e5158def25cd28eb94e4141ad97c843",
+      "revision_matches": true,
+      "tracked_changes": false
+    },
+    {
+      "name": "importGraph",
+      "expected_revision": "7e9612bf0b9ee66db3cb5b9988a35afc706f5a12",
+      "actual_revision": "7e9612bf0b9ee66db3cb5b9988a35afc706f5a12",
+      "revision_matches": true,
+      "tracked_changes": false
+    },
+    {
+      "name": "proofwidgets",
+      "expected_revision": "6e311e2a844da9b2cc3971187df2fe0066947b93",
+      "actual_revision": "6e311e2a844da9b2cc3971187df2fe0066947b93",
+      "revision_matches": true,
+      "tracked_changes": false
+    },
+    {
+      "name": "aesop",
+      "expected_revision": "a7dbf0c63b694e47f425f3dcddbc0e178bb432d3",
+      "actual_revision": "a7dbf0c63b694e47f425f3dcddbc0e178bb432d3",
+      "revision_matches": true,
+      "tracked_changes": false
+    },
+    {
+      "name": "Qq",
+      "expected_revision": "38d591e778f100aec9762bb582f9c7f55f50e9dc",
+      "actual_revision": "38d591e778f100aec9762bb582f9c7f55f50e9dc",
+      "revision_matches": true,
+      "tracked_changes": false
+    },
+    {
+      "name": "batteries",
+      "expected_revision": "023ce7d62a0531e22a5331e20b587817a80d49ff",
+      "actual_revision": "023ce7d62a0531e22a5331e20b587817a80d49ff",
+      "revision_matches": true,
+      "tracked_changes": false
+    },
+    {
+      "name": "Cli",
+      "expected_revision": "88679d088c9720c27ebdf2ba4dafe17341747f94",
+      "actual_revision": "88679d088c9720c27ebdf2ba4dafe17341747f94",
+      "revision_matches": true,
+      "tracked_changes": false
+    },
+    {
+      "name": "mathlib",
+      "expected_revision": "81a5d257c8e410db227a6665ed08f64fea08e997",
+      "actual_revision": "81a5d257c8e410db227a6665ed08f64fea08e997",
+      "revision_matches": true,
+      "tracked_changes": false
+    }
+  ],
+  "source_or_dependency_files_modified_by_check": false,
+  "lake_invoked": false,
+  "compiler_build_invoked": false,
+  "scope": "Pinned dependency revision and tracked-source cleanliness, plus compiler version. No proof-object validation.",
+  "passed": true
+}

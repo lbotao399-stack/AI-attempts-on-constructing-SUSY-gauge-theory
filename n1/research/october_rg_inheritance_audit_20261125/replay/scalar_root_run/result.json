@@ -1,0 +1,54 @@
+{
+  "status": "passed",
+  "started_utc": "2026-11-25T10:54:11.676240+00:00",
+  "toolchain": "Lean (version 4.32.0, x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)",
+  "upstream_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "source": "YM/UVNext/COUPLING_RESET/Root.lean",
+  "source_sha256": "53bd70a7217f1bc9cd62bcf037a481a58c2acbd15695f36a6cd09f44d914ff11",
+  "adaptation": "Replace the initial import Mathlib with import YM.RG.Push; append an explicit provenance/modification notice and six #print axioms commands. All original definitions and proof bodies are unchanged.",
+  "scope": "Six scalar-response lemmas only; no Income, Remainder, signed-density positivity, or full nonlinear RG step.",
+  "arguments": [
+    "/workspace/scratch/0ad922780f4c/lean-audit-runtime/lean-4.32.0-linux/bin/lake",
+    "env",
+    "lean",
+    "/workspace/scratch/0ad922780f4c/susy-lattice/n1/research/october_rg_inheritance_audit_20261125/replay/scalar_root_run/ScalarRootReplay.lean"
+  ],
+  "generated_sha256": "b893261683231316bbc87a7b03a500e975a6724525539acf516f4e89ac278659",
+  "runner_sha256": "c2f9d64c24a65a94b4190e4fe3d11a864e1856d94856e13b4008f9e190525c8b",
+  "exit_code": 0,
+  "wall_seconds": 5.89,
+  "log_sha256": "ed9c9971683620fcc3e66d637866981c85622c7f774425ea5f4e7b39a403f469",
+  "finished_utc": "2026-11-25T10:54:17.566187+00:00",
+  "axiom_reports": {
+    "YM.UVNext.CouplingReset.Response.inverse": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "YM.UVNext.CouplingReset.Response.posterior": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "YM.UVNext.CouplingReset.Response.continuous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "YM.UVNext.CouplingReset.solve": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "YM.UVNext.CouplingReset.Response.balance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "YM.UVNext.CouplingReset.Response.balance_solve": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}

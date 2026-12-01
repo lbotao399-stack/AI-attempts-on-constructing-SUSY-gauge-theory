@@ -1,0 +1,158 @@
+{
+  "arithmetic": "exact rational and Gaussian-rational arithmetic",
+  "complete_Wilson_Haar_integral_executed": false,
+  "expansion_budget_failures_return_no_input": [
+    {
+      "maximum_operations": 10
+    },
+    {
+      "maximum_terms": 1
+    }
+  ],
+  "full_background_exact_kernel_witnesses": 8,
+  "global_recursion_limit_unchanged": true,
+  "imaginary_scalar_coefficient_rejected": true,
+  "independent_full_spinor_source_and_trace_reality_checks": 6,
+  "independent_original_matrix_entry_checks": 7776,
+  "kernel_vector_row_checks": 124416,
+  "near_saturated_complete_original_coefficients": [
+    {
+      "complement": [],
+      "original_source_degree": 15552,
+      "polynomial_terms": 1,
+      "values_at_mass_zero_and_minus_one_over_2592": [
+        "1",
+        "1"
+      ]
+    },
+    {
+      "complement": [
+        0,
+        3
+      ],
+      "original_source_degree": 15550,
+      "polynomial_terms": 2,
+      "values_at_mass_zero_and_minus_one_over_2592": [
+        "-4",
+        "-10367/2592"
+      ]
+    },
+    {
+      "complement": [
+        3,
+        12960
+      ],
+      "original_source_degree": 15550,
+      "polynomial_terms": 4,
+      "values_at_mass_zero_and_minus_one_over_2592": [
+        "-7/25",
+        "-7/25"
+      ]
+    },
+    {
+      "complement": [
+        0,
+        432
+      ],
+      "original_source_degree": 15550,
+      "polynomial_terms": 4,
+      "values_at_mass_zero_and_minus_one_over_2592": [
+        "7*I/50",
+        "7*I/50"
+      ]
+    },
+    {
+      "complement": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "original_source_degree": 15548,
+      "polynomial_terms": 3,
+      "values_at_mass_zero_and_minus_one_over_2592": [
+        "-16",
+        "-107474689/6718464"
+      ]
+    },
+    {
+      "complement": [
+        0,
+        3,
+        12960,
+        12963
+      ],
+      "original_source_degree": 15548,
+      "polynomial_terms": 3,
+      "values_at_mass_zero_and_minus_one_over_2592": [
+        "16",
+        "107474689/6718464"
+      ]
+    },
+    {
+      "complement": [
+        0,
+        3,
+        80,
+        83,
+        437,
+        438
+      ],
+      "original_source_degree": 15546,
+      "polynomial_terms": 4,
+      "values_at_mass_zero_and_minus_one_over_2592": [
+        "64",
+        "1114190100863/17414258688"
+      ]
+    },
+    {
+      "complement": [
+        0,
+        1,
+        2,
+        3,
+        2592,
+        2593,
+        2594,
+        2595
+      ],
+      "original_source_degree": 15544,
+      "polynomial_terms": 5,
+      "values_at_mass_zero_and_minus_one_over_2592": [
+        "256",
+        "11550808775646721/45137758519296"
+      ]
+    }
+  ],
+  "original_full_saturation_at_singular_background": "1",
+  "original_links": 5184,
+  "original_majorana_coordinates": 15552,
+  "original_sites": 1296,
+  "period9_full_saturation_orientation_only": "-1",
+  "physical_Ward_root_certified": false,
+  "physical_period": 6,
+  "physical_separation": 2,
+  "review_script_sha256": "e2c9b8f9a81b243f571c8e50f99d45fe4f0ccc703a777f3ea2b9022032486ec3",
+  "reviewed_files": [
+    {
+      "git_blob": "3b2d176b17d4d129a81e4b4b02f587d4609c8a2f",
+      "path": "wilson_ward_compiler.py",
+      "sha256": "f100e360a8245a0740473cb034b40a389e2b726cb9f5e0b84bf28c7a0387362e"
+    },
+    {
+      "git_blob": "81855f7bf3094e74962b53825d68abff6e44931c",
+      "path": "certificate_adapter.py",
+      "sha256": "6fb08b4d4decf61998a7a4cd3d80ef5e6e8595b7b8f56da654c2b87dc81b8794"
+    },
+    {
+      "git_blob": "f9d1ee0b5a1b8b1fa4b76f50fb771b02c7376def",
+      "path": "verify_physical_compiler.py",
+      "sha256": "72dae7f0f855043dc9e89e29202998b210169b9e99e74a616b831999daab269c"
+    }
+  ],
+  "reviewer": "ChatGPT GPT-6 Astra Pro / quartic_full_space_review",
+  "singular_background_seam_links": "U=-i sigma_1 on every temporal seam link; all other links one",
+  "singular_full_background_mass": "0",
+  "status": "PASS",
+  "vacuum_pfaffian_zero_by_full_operator_kernel": true
+}

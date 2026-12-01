@@ -1,0 +1,694 @@
+{
+  "ai_author": "ChatGPT, GPT-6 Astra Pro, /root",
+  "arithmetic": "Python integers and fractions.Fraction; no floating point",
+  "complete_tables": {
+    "compressed_bytes": 54539,
+    "compressed_sha256": "ee6c35b131daa3a549947ffc4c8c5e90d24c1434968b2f2190451a48788d2c73",
+    "path": "coefficient_tables.json.gz",
+    "uncompressed_bytes": 777743,
+    "uncompressed_sha256": "d76e4adcd42fe75556e91d8f671568f64234b645e7ed428fb4d21fa686b248eb"
+  },
+  "graphs": {
+    "complete_graphs": [
+      {
+        "connected_by_edge_count": {
+          "0": 1
+        },
+        "edge_mask": 0,
+        "signed_mass": 1,
+        "tree_count": 1,
+        "vertices": 1
+      },
+      {
+        "connected_by_edge_count": {
+          "1": 1
+        },
+        "edge_mask": 1,
+        "signed_mass": -1,
+        "tree_count": 1,
+        "vertices": 2
+      },
+      {
+        "connected_by_edge_count": {
+          "2": 3,
+          "3": 1
+        },
+        "edge_mask": 7,
+        "signed_mass": 2,
+        "tree_count": 3,
+        "vertices": 3
+      },
+      {
+        "connected_by_edge_count": {
+          "3": 16,
+          "4": 15,
+          "5": 6,
+          "6": 1
+        },
+        "edge_mask": 63,
+        "signed_mass": -6,
+        "tree_count": 16,
+        "vertices": 4
+      },
+      {
+        "connected_by_edge_count": {
+          "4": 125,
+          "5": 222,
+          "6": 205,
+          "7": 120,
+          "8": 45,
+          "9": 10,
+          "10": 1
+        },
+        "edge_mask": 1023,
+        "signed_mass": 24,
+        "tree_count": 125,
+        "vertices": 5
+      }
+    ],
+    "potential_graphs": 1099,
+    "subgraphs_enumerated": 59809
+  },
+  "human_operator": "Li Botao",
+  "input_project_commit": "b2ba9e673f985dfd852b977a58725540593ff1a6",
+  "logarithm": {
+    "cases": [
+      {
+        "coefficients_checked": 8,
+        "incompatibility_mask": 0,
+        "labels": 1,
+        "signed_gas_value": "7/8"
+      },
+      {
+        "coefficients_checked": 44,
+        "incompatibility_mask": 0,
+        "labels": 2,
+        "signed_gas_value": "119/128"
+      },
+      {
+        "coefficients_checked": 44,
+        "incompatibility_mask": 1,
+        "labels": 2,
+        "signed_gas_value": "15/16"
+      },
+      {
+        "coefficients_checked": 164,
+        "incompatibility_mask": 0,
+        "labels": 3,
+        "signed_gas_value": "3689/4096"
+      },
+      {
+        "coefficients_checked": 164,
+        "incompatibility_mask": 1,
+        "labels": 3,
+        "signed_gas_value": "465/512"
+      },
+      {
+        "coefficients_checked": 164,
+        "incompatibility_mask": 2,
+        "labels": 3,
+        "signed_gas_value": "459/512"
+      },
+      {
+        "coefficients_checked": 164,
+        "incompatibility_mask": 3,
+        "labels": 3,
+        "signed_gas_value": "463/512"
+      },
+      {
+        "coefficients_checked": 164,
+        "incompatibility_mask": 4,
+        "labels": 3,
+        "signed_gas_value": "231/256"
+      },
+      {
+        "coefficients_checked": 164,
+        "incompatibility_mask": 5,
+        "labels": 3,
+        "signed_gas_value": "233/256"
+      },
+      {
+        "coefficients_checked": 164,
+        "incompatibility_mask": 6,
+        "labels": 3,
+        "signed_gas_value": "115/128"
+      },
+      {
+        "coefficients_checked": 164,
+        "incompatibility_mask": 7,
+        "labels": 3,
+        "signed_gas_value": "29/32"
+      },
+      {
+        "coefficients_checked": 494,
+        "incompatibility_mask": 0,
+        "labels": 4,
+        "signed_gas_value": "239785/262144"
+      },
+      {
+        "coefficients_checked": 494,
+        "incompatibility_mask": 1,
+        "labels": 4,
+        "signed_gas_value": "30225/32768"
+      },
+      {
+        "coefficients_checked": 494,
+        "incompatibility_mask": 2,
+        "labels": 4,
+        "signed_gas_value": "29835/32768"
+      },
+      {
+        "coefficients_checked": 494,
+        "incompatibility_mask": 3,
+        "labels": 4,
+        "signed_gas_value": "30095/32768"
+      },
+      {
+        "coefficients_checked": 494,
+        "incompatibility_mask": 4,
+        "labels": 4,
+        "signed_gas_value": "30039/32768"
+      },
+      {
+        "coefficients_checked": 494,
+        "incompatibility_mask": 5,
+        "labels": 4,
+        "signed_gas_value": "30287/32768"
+      },
+      {
+        "coefficients_checked": 494,
+        "incompatibility_mask": 6,
+        "labels": 4,
+        "signed_gas_value": "29903/32768"
+      },
+      {
+        "coefficients_checked": 494,
+        "incompatibility_mask": 7,
+        "labels": 4,
+        "signed_gas_value": "30159/32768"
+      },
+      {
+        "coefficients_checked": 494,
+        "incompatibility_mask": 8,
+        "labels": 4,
+        "signed_gas_value": "15015/16384"
+      },
+      {
+        "coefficients_checked": 494,
+        "incompatibility_mask": 9,
+        "labels": 4,
+        "signed_gas_value": "15145/16384"
+      },
+      {
+        "coefficients_checked": 494,
+        "incompatibility_mask": 10,
+        "labels": 4,
+        "signed_gas_value": "7475/8192"
+      },
+      {
+        "coefficients_checked": 494,
+        "incompatibility_mask": 11,
+        "labels": 4,
+        "signed_gas_value": "1885/2048"
+      },
+      {
+        "coefficients_checked": 494,
+        "incompatibility_mask": 12,
+        "labels": 4,
+        "signed_gas_value": "1881/2048"
+      },
+      {
+        "coefficients_checked": 494,
+        "incompatibility_mask": 13,
+        "labels": 4,
+        "signed_gas_value": "1897/2048"
+      },
+      {
+        "coefficients_checked": 494,
+        "incompatibility_mask": 14,
+        "labels": 4,
+        "signed_gas_value": "1873/2048"
+      },
+      {
+        "coefficients_checked": 494,
+        "incompatibility_mask": 15,
+        "labels": 4,
+        "signed_gas_value": "1889/2048"
+      },
+      {
+        "coefficients_checked": 494,
+        "incompatibility_mask": 16,
+        "labels": 4,
+        "signed_gas_value": "14973/16384"
+      },
+      {
+        "coefficients_checked": 494,
+        "incompatibility_mask": 17,
+        "labels": 4,
+        "signed_gas_value": "15097/16384"
+      },
+      {
+        "coefficients_checked": 494,
+        "incompatibility_mask": 18,
+        "labels": 4,
+        "signed_gas_value": "1863/2048"
+      },
+      {
+        "coefficients_checked": 494,
+        "incompatibility_mask": 19,
+        "labels": 4,
+        "signed_gas_value": "1879/2048"
+      },
+      {
+        "coefficients_checked": 494,
+        "incompatibility_mask": 20,
+        "labels": 4,
+        "signed_gas_value": "3751/4096"
+      },
+      {
+        "coefficients_checked": 494,
+        "incompatibility_mask": 21,
+        "labels": 4,
+        "signed_gas_value": "1891/2048"
+      },
+      {
+        "coefficients_checked": 494,
+        "incompatibility_mask": 22,
+        "labels": 4,
+        "signed_gas_value": "1867/2048"
+      },
+      {
+        "coefficients_checked": 494,
+        "incompatibility_mask": 23,
+        "labels": 4,
+        "signed_gas_value": "1883/2048"
+      },
+      {
+        "coefficients_checked": 494,
+        "incompatibility_mask": 24,
+        "labels": 4,
+        "signed_gas_value": "15001/16384"
+      },
+      {
+        "coefficients_checked": 494,
+        "incompatibility_mask": 25,
+        "labels": 4,
+        "signed_gas_value": "15129/16384"
+      },
+      {
+        "coefficients_checked": 494,
+        "incompatibility_mask": 26,
+        "labels": 4,
+        "signed_gas_value": "1867/2048"
+      },
+      {
+        "coefficients_checked": 494,
+        "incompatibility_mask": 27,
+        "labels": 4,
+        "signed_gas_value": "1883/2048"
+      },
+      {
+        "coefficients_checked": 494,
+        "incompatibility_mask": 28,
+        "labels": 4,
+        "signed_gas_value": "1879/2048"
+      },
+      {
+        "coefficients_checked": 494,
+        "incompatibility_mask": 29,
+        "labels": 4,
+        "signed_gas_value": "1895/2048"
+      },
+      {
+        "coefficients_checked": 494,
+        "incompatibility_mask": 30,
+        "labels": 4,
+        "signed_gas_value": "1871/2048"
+      },
+      {
+        "coefficients_checked": 494,
+        "incompatibility_mask": 31,
+        "labels": 4,
+        "signed_gas_value": "1887/2048"
+      },
+      {
+        "coefficients_checked": 494,
+        "incompatibility_mask": 32,
+        "labels": 4,
+        "signed_gas_value": "7497/8192"
+      },
+      {
+        "coefficients_checked": 494,
+        "incompatibility_mask": 33,
+        "labels": 4,
+        "signed_gas_value": "945/1024"
+      },
+      {
+        "coefficients_checked": 494,
+        "incompatibility_mask": 34,
+        "labels": 4,
+        "signed_gas_value": "7463/8192"
+      },
+      {
+        "coefficients_checked": 494,
+        "incompatibility_mask": 35,
+        "labels": 4,
+        "signed_gas_value": "941/1024"
+      },
+      {
+        "coefficients_checked": 494,
+        "incompatibility_mask": 36,
+        "labels": 4,
+        "signed_gas_value": "3757/4096"
+      },
+      {
+        "coefficients_checked": 494,
+        "incompatibility_mask": 37,
+        "labels": 4,
+        "signed_gas_value": "947/1024"
+      },
+      {
+        "coefficients_checked": 494,
+        "incompatibility_mask": 38,
+        "labels": 4,
+        "signed_gas_value": "935/1024"
+      },
+      {
+        "coefficients_checked": 494,
+        "incompatibility_mask": 39,
+        "labels": 4,
+        "signed_gas_value": "943/1024"
+      },
+      {
+        "coefficients_checked": 494,
+        "incompatibility_mask": 40,
+        "labels": 4,
+        "signed_gas_value": "7511/8192"
+      },
+      {
+        "coefficients_checked": 494,
+        "incompatibility_mask": 41,
+        "labels": 4,
+        "signed_gas_value": "947/1024"
+      },
+      {
+        "coefficients_checked": 494,
+        "incompatibility_mask": 42,
+        "labels": 4,
+        "signed_gas_value": "7479/8192"
+      },
+      {
+        "coefficients_checked": 494,
+        "incompatibility_mask": 43,
+        "labels": 4,
+        "signed_gas_value": "943/1024"
+      },
+      {
+        "coefficients_checked": 494,
+        "incompatibility_mask": 44,
+        "labels": 4,
+        "signed_gas_value": "941/1024"
+      },
+      {
+        "coefficients_checked": 494,
+        "incompatibility_mask": 45,
+        "labels": 4,
+        "signed_gas_value": "949/1024"
+      },
+      {
+        "coefficients_checked": 494,
+        "incompatibility_mask": 46,
+        "labels": 4,
+        "signed_gas_value": "937/1024"
+      },
+      {
+        "coefficients_checked": 494,
+        "incompatibility_mask": 47,
+        "labels": 4,
+        "signed_gas_value": "945/1024"
+      },
+      {
+        "coefficients_checked": 494,
+        "incompatibility_mask": 48,
+        "labels": 4,
+        "signed_gas_value": "3745/4096"
+      },
+      {
+        "coefficients_checked": 494,
+        "incompatibility_mask": 49,
+        "labels": 4,
+        "signed_gas_value": "59/64"
+      },
+      {
+        "coefficients_checked": 494,
+        "incompatibility_mask": 50,
+        "labels": 4,
+        "signed_gas_value": "233/256"
+      },
+      {
+        "coefficients_checked": 494,
+        "incompatibility_mask": 51,
+        "labels": 4,
+        "signed_gas_value": "235/256"
+      },
+      {
+        "coefficients_checked": 494,
+        "incompatibility_mask": 52,
+        "labels": 4,
+        "signed_gas_value": "3753/4096"
+      },
+      {
+        "coefficients_checked": 494,
+        "incompatibility_mask": 53,
+        "labels": 4,
+        "signed_gas_value": "473/512"
+      },
+      {
+        "coefficients_checked": 494,
+        "incompatibility_mask": 54,
+        "labels": 4,
+        "signed_gas_value": "467/512"
+      },
+      {
+        "coefficients_checked": 494,
+        "incompatibility_mask": 55,
+        "labels": 4,
+        "signed_gas_value": "471/512"
+      },
+      {
+        "coefficients_checked": 494,
+        "incompatibility_mask": 56,
+        "labels": 4,
+        "signed_gas_value": "469/512"
+      },
+      {
+        "coefficients_checked": 494,
+        "incompatibility_mask": 57,
+        "labels": 4,
+        "signed_gas_value": "473/512"
+      },
+      {
+        "coefficients_checked": 494,
+        "incompatibility_mask": 58,
+        "labels": 4,
+        "signed_gas_value": "467/512"
+      },
+      {
+        "coefficients_checked": 494,
+        "incompatibility_mask": 59,
+        "labels": 4,
+        "signed_gas_value": "471/512"
+      },
+      {
+        "coefficients_checked": 494,
+        "incompatibility_mask": 60,
+        "labels": 4,
+        "signed_gas_value": "235/256"
+      },
+      {
+        "coefficients_checked": 494,
+        "incompatibility_mask": 61,
+        "labels": 4,
+        "signed_gas_value": "237/256"
+      },
+      {
+        "coefficients_checked": 494,
+        "incompatibility_mask": 62,
+        "labels": 4,
+        "signed_gas_value": "117/128"
+      },
+      {
+        "coefficients_checked": 494,
+        "incompatibility_mask": 63,
+        "labels": 4,
+        "signed_gas_value": "59/64"
+      }
+    ],
+    "coefficients_checked": 33024,
+    "exhaustive_graph_cross_checks": 8485,
+    "hard_core_models": 75,
+    "max_total_degree": 8
+  },
+  "parents": [
+    {
+      "binomial_times_factorial": 1,
+      "factorial_sum": 1,
+      "fanout_histogram": {
+        "1": 1
+      },
+      "four_power_times_factorial": 1,
+      "n": 0,
+      "parent_maps": 1
+    },
+    {
+      "binomial_times_factorial": 2,
+      "factorial_sum": 2,
+      "fanout_histogram": {
+        "1": 2
+      },
+      "four_power_times_factorial": 4,
+      "n": 1,
+      "parent_maps": 2
+    },
+    {
+      "binomial_times_factorial": 12,
+      "factorial_sum": 12,
+      "fanout_histogram": {
+        "1": 6,
+        "2": 3
+      },
+      "four_power_times_factorial": 32,
+      "n": 2,
+      "parent_maps": 9
+    },
+    {
+      "binomial_times_factorial": 120,
+      "factorial_sum": 120,
+      "fanout_histogram": {
+        "1": 24,
+        "2": 36,
+        "6": 4
+      },
+      "four_power_times_factorial": 384,
+      "n": 3,
+      "parent_maps": 64
+    },
+    {
+      "binomial_times_factorial": 1680,
+      "factorial_sum": 1680,
+      "fanout_histogram": {
+        "1": 120,
+        "2": 360,
+        "4": 60,
+        "6": 80,
+        "24": 5
+      },
+      "four_power_times_factorial": 6144,
+      "n": 4,
+      "parent_maps": 625
+    },
+    {
+      "binomial_times_factorial": 30240,
+      "factorial_sum": 30240,
+      "fanout_histogram": {
+        "1": 720,
+        "2": 3600,
+        "4": 1800,
+        "6": 1200,
+        "12": 300,
+        "24": 150,
+        "120": 6
+      },
+      "four_power_times_factorial": 122880,
+      "n": 5,
+      "parent_maps": 7776
+    },
+    {
+      "binomial_times_factorial": 665280,
+      "factorial_sum": 665280,
+      "fanout_histogram": {
+        "1": 5040,
+        "2": 37800,
+        "4": 37800,
+        "6": 16800,
+        "8": 3150,
+        "12": 12600,
+        "24": 3150,
+        "36": 420,
+        "48": 630,
+        "120": 252,
+        "720": 7
+      },
+      "four_power_times_factorial": 2949120,
+      "n": 6,
+      "parent_maps": 117649
+    }
+  ],
+  "reserve_arithmetic": {
+    "degree_tails_per_unit_gamma": [
+      {
+        "complete_tail": "2",
+        "minimum_degree_index": 0,
+        "remaining_tail": "1/2147483648",
+        "terms_through_index_31": "4294967295/2147483648"
+      },
+      {
+        "complete_tail": "1",
+        "minimum_degree_index": 1,
+        "remaining_tail": "1/2147483648",
+        "terms_through_index_31": "2147483647/2147483648"
+      },
+      {
+        "complete_tail": "1/2",
+        "minimum_degree_index": 2,
+        "remaining_tail": "1/2147483648",
+        "terms_through_index_31": "1073741823/2147483648"
+      },
+      {
+        "complete_tail": "1/4",
+        "minimum_degree_index": 3,
+        "remaining_tail": "1/2147483648",
+        "terms_through_index_31": "536870911/2147483648"
+      },
+      {
+        "complete_tail": "1/8",
+        "minimum_degree_index": 4,
+        "remaining_tail": "1/2147483648",
+        "terms_through_index_31": "268435455/2147483648"
+      },
+      {
+        "complete_tail": "1/16",
+        "minimum_degree_index": 5,
+        "remaining_tail": "1/2147483648",
+        "terms_through_index_31": "134217727/2147483648"
+      },
+      {
+        "complete_tail": "1/32",
+        "minimum_degree_index": 6,
+        "remaining_tail": "1/2147483648",
+        "terms_through_index_31": "67108863/2147483648"
+      },
+      {
+        "complete_tail": "1/64",
+        "minimum_degree_index": 7,
+        "remaining_tail": "1/2147483648",
+        "terms_through_index_31": "33554431/2147483648"
+      },
+      {
+        "complete_tail": "1/128",
+        "minimum_degree_index": 8,
+        "remaining_tail": "1/2147483648",
+        "terms_through_index_31": "16777215/2147483648"
+      }
+    ],
+    "forced_combined_multiplier": 20,
+    "forced_pledge_multiplier": 10,
+    "forced_restoration_multiplier": 2,
+    "regular_multiplier_at_half": 2
+  },
+  "scope": "Exact finite combinatorics only; not physical RG closure or Lean replay.",
+  "script_sha256": "e636f595305af081f7b8086b9d6355860979c86e91a0c5f195ffbb25e10896df",
+  "source_original_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "source_review_commit": "b379615f559643d30b49fb2e05e1efb83d755fc8",
+  "status": "passed"
+}

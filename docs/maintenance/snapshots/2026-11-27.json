@@ -1,0 +1,1483 @@
+{
+  "schema": "susy-maintenance-snapshot-v1",
+  "observed_at_utc": "2026-11-27T14:09:26+00:00",
+  "main": "4bb0851fdd0866460526fb331f37e0a4838b4e5d",
+  "main_tree": "11ed418b4de04c64be89f9d19bfd3d7a29c69df4",
+  "route": "wilson_majorana",
+  "canonical_main_assessment": {
+    "native_original": 25,
+    "native_corners": 26,
+    "wilson_majorana": 40
+  },
+  "map_version": "1.0.0",
+  "reviewed_branch_assessment": {
+    "pr": 166,
+    "sha": "30810e06fc34b9fec1fdde22d1fe6f96723cf292",
+    "map_version": "1.3.0",
+    "route_scores": {
+      "native_original": 25,
+      "native_corners": 26,
+      "wilson_majorana": 40.32
+    },
+    "not_main": true
+  },
+  "historical_exploration_baseline": 50.5,
+  "old_exploration_note": "not a fresh full-ledger assessment",
+  "tree_files": 920,
+  "tree_bytes": 14586938,
+  "research_files": 725,
+  "research_bytes": 9094625,
+  "repo_size_api_kib": 62429,
+  "delete_branch_on_merge": false,
+  "branch_count": 86,
+  "pr_open": 58,
+  "pr_merged": 35,
+  "pr_closed_without_merge": 1,
+  "open_issue_count": 63,
+  "open_pr_base_counts": {
+    "main": 41,
+    "codex/n1-milestone-map-20261124": 1,
+    "work/october-pure-reproduction-20261125": 2,
+    "work/98-wilson-spin-winding": 1,
+    "work/90-temporal-clover-sources": 1,
+    "work/88-signed-electric-flux": 1,
+    "work/84-signed-magnetic-contact": 1,
+    "work/78-compact-ward-root": 1,
+    "work/70-wilson-thermal-mass-root": 1,
+    "work/63-wilson-local-gauge-marginal": 1,
+    "work/58-wilson-bare-coupling-window": 2,
+    "work/56-wilson-current-band": 1,
+    "codex/n1-stage40-followup-20261124": 2,
+    "codex/n1-stage40-20261124": 1,
+    "codex/n1-quartic-joint-blocking-20261123": 1
+  },
+  "registry_task_count": 19,
+  "registry_not_in_open_issue_list": [
+    {
+      "task": "repo-cleanup-20261125",
+      "issue": 125
+    }
+  ],
+  "pr_details": {
+    "53": {
+      "number": 53,
+      "title": "Native soft-mass matching, signed Wilson sources and reproduction of the October Yang–Mills construction",
+      "state": "OPEN",
+      "headRefOid": "e0e4f72639e84002fb0f0be4a149721ce29d8c09",
+      "baseRefName": "main",
+      "changedFiles": 1991,
+      "additions": 131647,
+      "deletions": 4500
+    },
+    "133": {
+      "number": 133,
+      "title": "W5: actual conditional gauge responses and local Majorana suppliers",
+      "state": "OPEN",
+      "headRefOid": "0290589cb1796d09eb2cd8309ca5f2d3a9862f63",
+      "baseRefName": "main",
+      "changedFiles": 29,
+      "additions": 6888,
+      "deletions": 0
+    },
+    "156": {
+      "number": 156,
+      "title": "Advance #137, #142 and #144 with reviewed analytic component bounds",
+      "state": "OPEN",
+      "headRefOid": "99659dfc3f2bd752fd64dc763bc05c4aa2155a59",
+      "baseRefName": "main",
+      "changedFiles": 27,
+      "additions": 5899,
+      "deletions": 0
+    },
+    "160": {
+      "number": 160,
+      "title": "W2: certify a bounded bare collar inverse and record failed alternatives",
+      "state": "OPEN",
+      "headRefOid": "8fc5e15a8881adc9a502e6c8c76330ba4333f14f",
+      "baseRefName": "main",
+      "changedFiles": 1462,
+      "additions": 132704,
+      "deletions": 0
+    },
+    "162": {
+      "number": 162,
+      "title": "Document Wilson–Majorana exploration rubric v1.0",
+      "state": "MERGED",
+      "headRefOid": "bbff80bdb3b93e042c7d36c1f36e731366bb2c2c",
+      "baseRefName": "main",
+      "changedFiles": 5,
+      "additions": 207,
+      "deletions": 0
+    },
+    "163": {
+      "number": 163,
+      "title": "Add independently replayed Ward, Pfaffian, defect and YM evidence",
+      "state": "OPEN",
+      "headRefOid": "b3875a72b874f93a10dd345668dd8b6894ce9578",
+      "baseRefName": "main",
+      "changedFiles": 319,
+      "additions": 12576,
+      "deletions": 0
+    },
+    "164": {
+      "number": 164,
+      "title": "Advance Guo follow-up and joint renormalization/Ward control",
+      "state": "OPEN",
+      "headRefOid": "f0f07b0b6490e98152d8af00b6ee3eeb6829008b",
+      "baseRefName": "main",
+      "changedFiles": 84,
+      "additions": 18933,
+      "deletions": 0
+    },
+    "166": {
+      "number": 166,
+      "title": "B08: absolute determinant calibration and reviewed Wilson 40.32",
+      "state": "OPEN",
+      "headRefOid": "30810e06fc34b9fec1fdde22d1fe6f96723cf292",
+      "baseRefName": "main",
+      "changedFiles": 1038,
+      "additions": 462704,
+      "deletions": 288
+    },
+    "167": {
+      "number": 167,
+      "title": "Bound complete Ward remainders and two-step gauge alignment",
+      "state": "OPEN",
+      "headRefOid": "4554ba9c48940114ffe0a37a03b298b3ee4cf39b",
+      "baseRefName": "main",
+      "changedFiles": 61,
+      "additions": 94619,
+      "deletions": 3
+    },
+    "173": {
+      "number": 173,
+      "title": "B08: prove body contrast and common mass/Ward response bounds",
+      "state": "OPEN",
+      "headRefOid": "6f35f9b6f6f9a4b23df8cd97ceab08ab6ab3e5f8",
+      "baseRefName": "main",
+      "changedFiles": 45,
+      "additions": 8272,
+      "deletions": 2
+    },
+    "175": {
+      "number": 175,
+      "title": "Frontier score v1.0: fractional progress between 40 and 41",
+      "state": "OPEN",
+      "headRefOid": "a05250f671b5178bb9ed3682573caf67ad654425",
+      "baseRefName": "main",
+      "changedFiles": 3,
+      "additions": 183,
+      "deletions": 0
+    }
+  },
+  "open_prs": [
+    {
+      "number": 175,
+      "title": "Frontier score v1.0: fractional progress between 40 and 41",
+      "headRefName": "work/134-frontier-score",
+      "headRefOid": "a05250f671b5178bb9ed3682573caf67ad654425",
+      "baseRefName": "main",
+      "updatedAt": "2026-11-27T05:02:12Z",
+      "isDraft": false,
+      "changedFiles": 3,
+      "author": "lbotao399-stack"
+    },
+    {
+      "number": 173,
+      "title": "B08: prove body contrast and common mass/Ward response bounds",
+      "headRefName": "work/150-b08-physical-response",
+      "headRefOid": "6f35f9b6f6f9a4b23df8cd97ceab08ab6ab3e5f8",
+      "baseRefName": "main",
+      "updatedAt": "2026-11-27T01:30:34Z",
+      "isDraft": false,
+      "changedFiles": 45,
+      "author": "lbotao399-stack"
+    },
+    {
+      "number": 169,
+      "title": "W6: coupled reset on parameter sets and two-parameter shooting assembly",
+      "headRefName": "work/120-w6-coupled-reset",
+      "headRefOid": "6cc8edebc458bf817b5332e6231cea9f8f771eb0",
+      "baseRefName": "main",
+      "updatedAt": "2026-11-26T07:23:31Z",
+      "isDraft": false,
+      "changedFiles": 9,
+      "author": "lbotao399-stack"
+    },
+    {
+      "number": 167,
+      "title": "Bound complete Ward remainders and two-step gauge alignment",
+      "headRefName": "work/146-148-ward-coercivity",
+      "headRefOid": "4554ba9c48940114ffe0a37a03b298b3ee4cf39b",
+      "baseRefName": "main",
+      "updatedAt": "2026-11-26T08:51:20Z",
+      "isDraft": false,
+      "changedFiles": 61,
+      "author": "lbotao399-stack"
+    },
+    {
+      "number": 166,
+      "title": "B08: absolute determinant calibration and reviewed Wilson 40.32",
+      "headRefName": "work/149-joint-rg-defect-20261126",
+      "headRefOid": "30810e06fc34b9fec1fdde22d1fe6f96723cf292",
+      "baseRefName": "main",
+      "updatedAt": "2026-11-27T12:28:14Z",
+      "isDraft": false,
+      "changedFiles": 1038,
+      "author": "lbotao399-stack"
+    },
+    {
+      "number": 165,
+      "title": "Use supersymmetry to bound paired determinants and full Ward transport (C15)",
+      "headRefName": "work/149-supersymmetry-closure",
+      "headRefOid": "25b71b7cffbc795edf5401a4dc8baea2329053b1",
+      "baseRefName": "main",
+      "updatedAt": "2026-11-26T02:17:23Z",
+      "isDraft": false,
+      "changedFiles": 27,
+      "author": "lbotao399-stack"
+    },
+    {
+      "number": 164,
+      "title": "Advance Guo follow-up and joint renormalization/Ward control",
+      "headRefName": "work/144-104-guo-followup-20261126",
+      "headRefOid": "f0f07b0b6490e98152d8af00b6ee3eeb6829008b",
+      "baseRefName": "main",
+      "updatedAt": "2026-11-26T03:41:47Z",
+      "isDraft": false,
+      "changedFiles": 84,
+      "author": "lbotao399-stack"
+    },
+    {
+      "number": 163,
+      "title": "Add independently replayed Ward, Pfaffian, defect and YM evidence",
+      "headRefName": "shaoyang-verified-evidence-20261126",
+      "headRefOid": "b3875a72b874f93a10dd345668dd8b6894ce9578",
+      "baseRefName": "main",
+      "updatedAt": "2026-11-26T11:54:24Z",
+      "isDraft": false,
+      "changedFiles": 319,
+      "author": "guoshaoyang-pku"
+    },
+    {
+      "number": 161,
+      "title": "Extend signed Wilson source bounds at negative mass",
+      "headRefName": "work/14-negative-mass-spectral-window",
+      "headRefOid": "47d2c5de6e57f84328261c47aefac4ae17a6a7fb",
+      "baseRefName": "main",
+      "updatedAt": "2026-11-26T08:35:50Z",
+      "isDraft": false,
+      "changedFiles": 7,
+      "author": "liukn-thp"
+    },
+    {
+      "number": 160,
+      "title": "W2: certify a bounded bare collar inverse and record failed alternatives",
+      "headRefName": "shaoyang-w2-collar-review",
+      "headRefOid": "8fc5e15a8881adc9a502e6c8c76330ba4333f14f",
+      "baseRefName": "main",
+      "updatedAt": "2026-11-27T13:51:10Z",
+      "isDraft": false,
+      "changedFiles": 1462,
+      "author": "guoshaoyang-pku"
+    },
+    {
+      "number": 159,
+      "title": "Bound first-block gluino curvature errors in the thermal Wilson law",
+      "headRefName": "work/119-first-block-curvature-transport",
+      "headRefOid": "2e7c59bcea2221c3547440ddda892439781f7e8c",
+      "baseRefName": "main",
+      "updatedAt": "2026-11-25T22:52:48Z",
+      "isDraft": false,
+      "changedFiles": 3,
+      "author": "liukn-thp"
+    },
+    {
+      "number": 158,
+      "title": "Cliff40 02/06/13: centered origin, curvature jets and physical Ward response",
+      "headRefName": "work/134-cliff40-symmetry-curvature-mass",
+      "headRefOid": "9e1e1902bcf11ccf742f343225146f2ba6a837b8",
+      "baseRefName": "main",
+      "updatedAt": "2026-11-26T08:36:14Z",
+      "isDraft": false,
+      "changedFiles": 31,
+      "author": "lbotao399-stack"
+    },
+    {
+      "number": 157,
+      "title": "Advance Cliff40 tasks 01 and 18: composed blocking and signed terminal bounds",
+      "headRefName": "work/134-cliff40-calendar-terminal",
+      "headRefOid": "c41794df15a4ecf73cd082e050a8e142c283da01",
+      "baseRefName": "main",
+      "updatedAt": "2026-11-25T17:28:24Z",
+      "isDraft": false,
+      "changedFiles": 24,
+      "author": "lbotao399-stack"
+    },
+    {
+      "number": 156,
+      "title": "Advance #137, #142 and #144 with reviewed analytic component bounds",
+      "headRefName": "work/134-cliff40-analytic-advance",
+      "headRefOid": "99659dfc3f2bd752fd64dc763bc05c4aa2155a59",
+      "baseRefName": "main",
+      "updatedAt": "2026-11-25T17:19:27Z",
+      "isDraft": false,
+      "changedFiles": 27,
+      "author": "lbotao399-stack"
+    },
+    {
+      "number": 155,
+      "title": "Register the twenty claimable Cliff40 submilestones (#135–#154)",
+      "headRefName": "work/134-cliff40-task-decomposition",
+      "headRefOid": "8e442719c8e556ce95dabb54fea64df9feda6709",
+      "baseRefName": "main",
+      "updatedAt": "2026-11-25T16:54:24Z",
+      "isDraft": false,
+      "changedFiles": 2,
+      "author": "lbotao399-stack"
+    },
+    {
+      "number": 133,
+      "title": "W5: actual conditional gauge responses and local Majorana suppliers",
+      "headRefName": "work/119-october-conditional-measure-pr",
+      "headRefOid": "0290589cb1796d09eb2cd8309ca5f2d3a9862f63",
+      "baseRefName": "main",
+      "updatedAt": "2026-11-25T16:30:40Z",
+      "isDraft": false,
+      "changedFiles": 29,
+      "author": "lbotao399-stack"
+    },
+    {
+      "number": 131,
+      "title": "Advance W-Oct with exact Majorana transport and local determinant bounds",
+      "headRefName": "work/116-october-fermion-block",
+      "headRefOid": "2e390def809a24cfd56b12b5516429b48633099e",
+      "baseRefName": "codex/n1-milestone-map-20261124",
+      "updatedAt": "2026-11-25T14:26:34Z",
+      "isDraft": false,
+      "changedFiles": 43,
+      "author": "lbotao399-stack"
+    },
+    {
+      "number": 129,
+      "title": "W1: reality and smallness for Proposition P (route W-Oct)",
+      "headRefName": "work/115-w1-body-soul",
+      "headRefOid": "97bcb62f34b76be4a325ae25bcc794ed3dd64c0c",
+      "baseRefName": "main",
+      "updatedAt": "2026-11-25T13:56:05Z",
+      "isDraft": false,
+      "changedFiles": 8,
+      "author": "lbotao399-stack"
+    },
+    {
+      "number": 128,
+      "title": "Derive exact October free Majorana flow and uniform fluctuation gaps",
+      "headRefName": "work/118-october-free-fermion-map",
+      "headRefOid": "6214ef4bd12e1bfae8d15e0c5611489f4ca7ee4f",
+      "baseRefName": "main",
+      "updatedAt": "2026-11-25T13:39:22Z",
+      "isDraft": false,
+      "changedFiles": 28,
+      "author": "lbotao399-stack"
+    },
+    {
+      "number": 127,
+      "title": "Recover the October pure Yang–Mills one-loop coefficient from shells and finite Hessians",
+      "headRefName": "work/112-october-shell-replay",
+      "headRefOid": "fa67b06af68143404824306ab0c878d6e6c7627d",
+      "baseRefName": "work/october-pure-reproduction-20261125",
+      "updatedAt": "2026-11-25T16:20:01Z",
+      "isDraft": false,
+      "changedFiles": 42,
+      "author": "lbotao399-stack"
+    },
+    {
+      "number": 124,
+      "title": "October recovery and route W-Oct: Proposition P, Theorem T, work packages W1–W8",
+      "headRefName": "work/85-october-recovery",
+      "headRefOid": "4ef53f85d172a5825f32ce19d7e25cd9d473fc76",
+      "baseRefName": "main",
+      "updatedAt": "2026-11-25T13:41:27Z",
+      "isDraft": false,
+      "changedFiles": 34,
+      "author": "lbotao399-stack"
+    },
+    {
+      "number": 114,
+      "title": "Reproduce October YM closure, full activity assembly and packet estimates",
+      "headRefName": "work/112-october-rg-closure-20261125",
+      "headRefOid": "b21a9ce15965a411087e5b8f028242f5cff8a206",
+      "baseRefName": "work/october-pure-reproduction-20261125",
+      "updatedAt": "2026-11-25T13:36:47Z",
+      "isDraft": false,
+      "changedFiles": 68,
+      "author": "lbotao399-stack"
+    },
+    {
+      "number": 113,
+      "title": "Prioritize and reproduce the October pure Yang–Mills construction",
+      "headRefName": "work/october-pure-reproduction-20261125",
+      "headRefOid": "b865b816d77089bfe0c70fb9673bf3d4bbb92c47",
+      "baseRefName": "main",
+      "updatedAt": "2026-11-25T17:29:50Z",
+      "isDraft": true,
+      "changedFiles": 247,
+      "author": "lbotao399-stack"
+    },
+    {
+      "number": 111,
+      "title": "Audit October RG inheritance with Lean replay and exact Majorana transfer bounds",
+      "headRefName": "work/110-october-rg-inheritance-audit",
+      "headRefOid": "0d6283ea26755b4393ee75194c68b03fc33a6427",
+      "baseRefName": "main",
+      "updatedAt": "2026-11-25T13:39:29Z",
+      "isDraft": false,
+      "changedFiles": 39,
+      "author": "lbotao399-stack"
+    },
+    {
+      "number": 105,
+      "title": "Control the physical Wilson supercurrent and its local thermal flux",
+      "headRefName": "work/103-physical-flux-current",
+      "headRefOid": "f9f766ed7f5649b8df767512e0050915d6aaf50a",
+      "baseRefName": "work/98-wilson-spin-winding",
+      "updatedAt": "2026-11-25T11:55:52Z",
+      "isDraft": false,
+      "changedFiles": 46,
+      "author": "lbotao399-stack"
+    },
+    {
+      "number": 102,
+      "title": "C15: curved grouped precision and the complete stationary history",
+      "headRefName": "codex/n1-stage45-curved-history-20261124",
+      "headRefOid": "9dd3e380b1cff43d048212a8c84503d99237a958",
+      "baseRefName": "main",
+      "updatedAt": "2026-11-25T13:39:36Z",
+      "isDraft": false,
+      "changedFiles": 13,
+      "author": "lbotao399-stack"
+    },
+    {
+      "number": 100,
+      "title": "Bound Wilson spin free energy and isolate the oriented low modes",
+      "headRefName": "work/98-wilson-spin-winding",
+      "headRefOid": "b012ceb045c04def11e3ff57db66e127e145db87",
+      "baseRefName": "work/90-temporal-clover-sources",
+      "updatedAt": "2026-11-25T07:21:08Z",
+      "isDraft": false,
+      "changedFiles": 11,
+      "author": "lbotao399-stack"
+    },
+    {
+      "number": 97,
+      "title": "Bound temporal supercurrent sources and identify the spin free-energy correlation",
+      "headRefName": "work/90-temporal-clover-sources",
+      "headRefOid": "c409b8fa5bf52ef2bbd29daca1b1a30074f4010b",
+      "baseRefName": "work/88-signed-electric-flux",
+      "updatedAt": "2026-11-25T06:42:49Z",
+      "isDraft": false,
+      "changedFiles": 10,
+      "author": "lbotao399-stack"
+    },
+    {
+      "number": 94,
+      "title": "Prove actual stationary scalar coercivity and complete source energy bounds",
+      "headRefName": "codex/n1-stage45-energy-20261124",
+      "headRefOid": "9231e7600fb85f9d1bb5622f612910ef1f317d0f",
+      "baseRefName": "main",
+      "updatedAt": "2026-11-25T13:39:43Z",
+      "isDraft": true,
+      "changedFiles": 45,
+      "author": "lbotao399-stack"
+    },
+    {
+      "number": 89,
+      "title": "Bound the physical electric flux law and signed temporal plaquette",
+      "headRefName": "work/88-signed-electric-flux",
+      "headRefOid": "c1d537708042d4b96cd1ae297a070bdf06e07c67",
+      "baseRefName": "work/84-signed-magnetic-contact",
+      "updatedAt": "2026-11-25T04:42:00Z",
+      "isDraft": false,
+      "changedFiles": 7,
+      "author": "lbotao399-stack"
+    },
+    {
+      "number": 86,
+      "title": "Prove signed Wilson magnetic contact bounds and joint equal-time entropy control",
+      "headRefName": "work/84-signed-magnetic-contact",
+      "headRefOid": "374981d89e6b3d8f507ba6155529a9525410190b",
+      "baseRefName": "work/78-compact-ward-root",
+      "updatedAt": "2026-11-25T04:30:57Z",
+      "isDraft": false,
+      "changedFiles": 8,
+      "author": "lbotao399-stack"
+    },
+    {
+      "number": 81,
+      "title": "Compact supercurrent mass roots and a running-coupling bound on odd thermal states",
+      "headRefName": "work/78-compact-ward-root",
+      "headRefOid": "43e9be571916c970549ea327bff3f362dd98b2b1",
+      "baseRefName": "work/70-wilson-thermal-mass-root",
+      "updatedAt": "2026-11-25T03:55:10Z",
+      "isDraft": false,
+      "changedFiles": 8,
+      "author": "lbotao399-stack"
+    },
+    {
+      "number": 80,
+      "title": "C14: signed source bounds and quantitative Ward certificates",
+      "headRefName": "work/14-canonical-source-metric",
+      "headRefOid": "ca8a0a34d805cc979ed80cfa4d59d40296209ef6",
+      "baseRefName": "main",
+      "updatedAt": "2026-11-25T13:39:50Z",
+      "isDraft": false,
+      "changedFiles": 201,
+      "author": "lbotao399-stack"
+    },
+    {
+      "number": 76,
+      "title": "Three thermal gluino mass conditions and the ordered local Wilson root",
+      "headRefName": "work/70-wilson-thermal-mass-root",
+      "headRefOid": "eb2eda478c50c07ba5a786666c6a0be128151c60",
+      "baseRefName": "work/63-wilson-local-gauge-marginal",
+      "updatedAt": "2026-11-25T04:00:19Z",
+      "isDraft": false,
+      "changedFiles": 10,
+      "author": "lbotao399-stack"
+    },
+    {
+      "number": 75,
+      "title": "B08 Wilson: a Ward-functional condition for zero soft gluino mass and its exact mass response",
+      "headRefName": "work/15-b08-wilson-condition",
+      "headRefOid": "f88b6b493c9b0122facf9e8e0f131d9263e2319d",
+      "baseRefName": "main",
+      "updatedAt": "2026-11-26T08:37:08Z",
+      "isDraft": false,
+      "changedFiles": 7,
+      "author": "lbotao399-stack"
+    },
+    {
+      "number": 73,
+      "title": "Strengthen all-depth Wilson reference gaps and quantify critical mass precision",
+      "headRefName": "work/69-critical-closure-20261125",
+      "headRefOid": "666f5a0dbfa2b79e97d8958f76fa791bce7504b5",
+      "baseRefName": "main",
+      "updatedAt": "2026-11-25T13:40:04Z",
+      "isDraft": false,
+      "changedFiles": 22,
+      "author": "lbotao399-stack"
+    },
+    {
+      "number": 71,
+      "title": "C15: full nonlinear reference and normalized compact histories",
+      "headRefName": "work/68-c15-axis-quartic-reference",
+      "headRefOid": "c7f80152f689fd2fffa1a7f8cfecb77f6cdaa582",
+      "baseRefName": "main",
+      "updatedAt": "2026-11-25T13:40:12Z",
+      "isDraft": false,
+      "changedFiles": 77,
+      "author": "lbotao399-stack"
+    },
+    {
+      "number": 67,
+      "title": "yyx: audit main and PR evidence for issue 10",
+      "headRefName": "codex/10-baseline-audit-yyx",
+      "headRefOid": "bdc463227c8932955c4b420752c8ef9a3d8bcc46",
+      "baseRefName": "main",
+      "updatedAt": "2026-11-25T02:23:59Z",
+      "isDraft": true,
+      "changedFiles": 1,
+      "author": "yinyix"
+    },
+    {
+      "number": 66,
+      "title": "Construct the local Wilson gauge marginal and control the full odd thermal sector",
+      "headRefName": "work/63-wilson-local-gauge-marginal",
+      "headRefOid": "ecf4bf18270a3bc73b8352c063baa08c694e0895",
+      "baseRefName": "work/58-wilson-bare-coupling-window",
+      "updatedAt": "2026-11-24T16:34:50Z",
+      "isDraft": false,
+      "changedFiles": 8,
+      "author": "lbotao399-stack"
+    },
+    {
+      "number": 64,
+      "title": "Reproduce the adjoint Wilson gluino mass subtraction at one loop",
+      "headRefName": "work/62-wilson-one-loop-mass",
+      "headRefOid": "88f1891ae032b842649df4456ab73ad47d77da05",
+      "baseRefName": "work/58-wilson-bare-coupling-window",
+      "updatedAt": "2026-11-24T16:23:14Z",
+      "isDraft": false,
+      "changedFiles": 7,
+      "author": "lbotao399-stack"
+    },
+    {
+      "number": 61,
+      "title": "Control the thermal Wilson low band at the squared bare-coupling scale",
+      "headRefName": "work/58-wilson-bare-coupling-window",
+      "headRefOid": "7a44ebc9390f7c99a4be9e8adf090a20d219eef2",
+      "baseRefName": "work/56-wilson-current-band",
+      "updatedAt": "2026-11-25T03:28:39Z",
+      "isDraft": false,
+      "changedFiles": 7,
+      "author": "lbotao399-stack"
+    },
+    {
+      "number": 59,
+      "title": "Control separated thermal Wilson current minors in a signed mass window",
+      "headRefName": "work/56-wilson-current-band",
+      "headRefOid": "825da8f179f0e41db6c58229d1a56bf635ad012a",
+      "baseRefName": "main",
+      "updatedAt": "2026-11-25T13:40:19Z",
+      "isDraft": false,
+      "changedFiles": 7,
+      "author": "lbotao399-stack"
+    },
+    {
+      "number": 57,
+      "title": "C12/C13: analytic covariance forests, first Wilson block, exact kernel pole",
+      "headRefName": "work/27-analytic-covariance-forests",
+      "headRefOid": "5f5bd5f34bd4e24cab1bda57b43380fcf8d8cfcf",
+      "baseRefName": "main",
+      "updatedAt": "2026-11-25T13:40:26Z",
+      "isDraft": true,
+      "changedFiles": 6,
+      "author": "lbotao399-stack"
+    },
+    {
+      "number": 54,
+      "title": "C12/C13: fixed-domain Gaussian augmentation and analytic rough-collar bounds",
+      "headRefName": "work/27-fixed-domain-gaussian-augmentation",
+      "headRefOid": "80a30bb9582344cb2109e2493e72caadde02148e",
+      "baseRefName": "main",
+      "updatedAt": "2026-11-25T13:40:33Z",
+      "isDraft": true,
+      "changedFiles": 3,
+      "author": "lbotao399-stack"
+    },
+    {
+      "number": 53,
+      "title": "Native soft-mass matching, signed Wilson sources and reproduction of the October Yang–Mills construction",
+      "headRefName": "work/27-october-ym-majorana",
+      "headRefOid": "e0e4f72639e84002fb0f0be4a149721ce29d8c09",
+      "baseRefName": "main",
+      "updatedAt": "2026-11-26T23:46:30Z",
+      "isDraft": false,
+      "changedFiles": 1991,
+      "author": "lbotao399-stack"
+    },
+    {
+      "number": 52,
+      "title": "C12: prove conditional connected collar bounds with complete sources",
+      "headRefName": "work/c12-joined-compensators-20261124",
+      "headRefOid": "d5c176ac1529db1a38b4ab3c9221891b84a1fe8e",
+      "baseRefName": "main",
+      "updatedAt": "2026-11-25T13:40:48Z",
+      "isDraft": false,
+      "changedFiles": 27,
+      "author": "lbotao399-stack"
+    },
+    {
+      "number": 44,
+      "title": "Extract the flat Wilson gauge response with a finite-period Ward bound",
+      "headRefName": "liukn-thp-flat-gauge-response",
+      "headRefOid": "70b855f68ecde77c03b95499cf538a03f5f2cde9",
+      "baseRefName": "codex/n1-stage40-followup-20261124",
+      "updatedAt": "2026-11-24T14:41:51Z",
+      "isDraft": false,
+      "changedFiles": 7,
+      "author": "liukn-thp"
+    },
+    {
+      "number": 42,
+      "title": "Construct a gauge-covariant fold for local coarse-link coefficients",
+      "headRefName": "liukn-thp-patch-2",
+      "headRefOid": "33cf32da1e262767eadd2fcb02d8954f8b2d6459",
+      "baseRefName": "codex/n1-stage40-followup-20261124",
+      "updatedAt": "2026-11-24T14:31:43Z",
+      "isDraft": false,
+      "changedFiles": 3,
+      "author": "liukn-thp"
+    },
+    {
+      "number": 40,
+      "title": "Bound separated Majorana cuts at fixed gauge background",
+      "headRefName": "liukn-thp-patch-1",
+      "headRefOid": "f2ac26851c33270204fb2fe6e06b0b4da306d5c3",
+      "baseRefName": "codex/n1-stage40-20261124",
+      "updatedAt": "2026-11-24T14:35:31Z",
+      "isDraft": false,
+      "changedFiles": 4,
+      "author": "liukn-thp"
+    },
+    {
+      "number": 29,
+      "title": "Make research coordination English and add Lean verification",
+      "headRefName": "dot/english-lean-verification",
+      "headRefOid": "b83069de725a758d6dfc390e53859fc8a205fc72",
+      "baseRefName": "main",
+      "updatedAt": "2026-11-25T11:40:01Z",
+      "isDraft": true,
+      "changedFiles": 25,
+      "author": "lbotao399-stack"
+    },
+    {
+      "number": 28,
+      "title": "Credit native-original E01: route25, preserve Wilson35",
+      "headRefName": "work/e01-native-ledger-credit",
+      "headRefOid": "99e23106e5b3413743a944d3a04943d637e82802",
+      "baseRefName": "main",
+      "updatedAt": "2026-11-25T13:40:56Z",
+      "isDraft": false,
+      "changedFiles": 4,
+      "author": "lbotao399-stack"
+    },
+    {
+      "number": 26,
+      "title": "Complete native-original E01 mixing basis and retain anisotropic cubic",
+      "headRefName": "work/e01-native-spinor-basis",
+      "headRefOid": "e553072782b79bfe9bb65c2043a52793d6336aef",
+      "baseRefName": "main",
+      "updatedAt": "2026-11-24T13:54:40Z",
+      "isDraft": false,
+      "changedFiles": 15,
+      "author": "lbotao399-stack"
+    },
+    {
+      "number": 24,
+      "title": "Reproduce the pinned Wilson non-Abelian filling certificate",
+      "headRefName": "work/9-replay-baseline",
+      "headRefOid": "db47f7717c450830fd6ae4a89c3cf9799ff85eb4",
+      "baseRefName": "main",
+      "updatedAt": "2026-11-24T12:21:53Z",
+      "isDraft": false,
+      "changedFiles": 1,
+      "author": "lbotao399-stack"
+    },
+    {
+      "number": 5,
+      "title": "Control native gluino determinant tails and extend Wilson Majorana positivity",
+      "headRefName": "codex/n1-ultraviolet-bounds-20261123",
+      "headRefOid": "dd40dd2cf16359a2d37e3fa16a2da7d1ccc0a7a8",
+      "baseRefName": "main",
+      "updatedAt": "2026-11-23T14:44:21Z",
+      "isDraft": false,
+      "changedFiles": 13,
+      "author": "lbotao399-stack"
+    },
+    {
+      "number": 4,
+      "title": "Prove native chiral selection and joint Majorana lattice reflection positivity",
+      "headRefName": "codex/n1-continuum-construction-20261123",
+      "headRefOid": "7dd2f9a1126e1532cb0ecde08b77e271f8076fa1",
+      "baseRefName": "main",
+      "updatedAt": "2026-11-23T13:48:55Z",
+      "isDraft": false,
+      "changedFiles": 30,
+      "author": "lbotao399-stack"
+    },
+    {
+      "number": 3,
+      "title": "Prove compact-link supersymmetric Hamiltonian existence and audit quantum normalization",
+      "headRefName": "codex/quantum-existence-20261123",
+      "headRefOid": "48623d21e5ba65944925ebcfcd615a55b025d303",
+      "baseRefName": "codex/n1-quartic-joint-blocking-20261123",
+      "updatedAt": "2026-11-23T11:32:36Z",
+      "isDraft": false,
+      "changedFiles": 13,
+      "author": "lbotao399-stack"
+    },
+    {
+      "number": 2,
+      "title": "Derive native quartic gluino matching and formal classical BV construction",
+      "headRefName": "codex/n1-quartic-joint-blocking-20261123",
+      "headRefOid": "8e7332351ab84375cbb64908822373ab64acbc9d",
+      "baseRefName": "main",
+      "updatedAt": "2026-11-23T10:57:34Z",
+      "isDraft": false,
+      "changedFiles": 16,
+      "author": "lbotao399-stack"
+    },
+    {
+      "number": 1,
+      "title": "Certify finite stationary algorithms and sourced quantum errors",
+      "headRefName": "codex/blocked-gauge-partner",
+      "headRefOid": "aed0ed3af4d16b781dd7b62605e94aa261594782",
+      "baseRefName": "main",
+      "updatedAt": "2026-11-24T12:28:05Z",
+      "isDraft": false,
+      "changedFiles": 58,
+      "author": "lbotao399-stack"
+    }
+  ],
+  "initial_cleanup_candidates": [
+    {
+      "branch": "codex/n1-stage25-20261124",
+      "restore_sha": "dca73e7869c364b5a1a712f1da1ce65a6974ef6a",
+      "protected": false,
+      "prior_prs": [
+        {
+          "pr": 7,
+          "state": "MERGED",
+          "head": "dca73e7869c364b5a1a712f1da1ce65a6974ef6a",
+          "merge_commit": "080e7f3fe5df9f5270023282b26617dd33681db4"
+        }
+      ],
+      "main_branch_name_mentions": [
+        "coordination/project.json",
+        "n1/milestones/ledger.json"
+      ],
+      "main_commit_mentions": [
+        "AGENT_BRIEFING.md",
+        "COORDINATION.md",
+        "coordination/project.json",
+        "n1/milestones/README.md",
+        "n1/milestones/catalog.md",
+        "n1/milestones/ledger.json",
+        "n1/milestones/revisions.md",
+        "n1/milestones/scope_audit.md",
+        "n1/research/intrinsic_covariance_20261125/local_mass_sources.md",
+        "n1/research/intrinsic_covariance_20261125/reviews/integration_review.md",
+        "n1/research/intrinsic_covariance_20261125/verification_manifest.json",
+        "n1/research/milestone25_20261124/joint_density_norm.md",
+        "n1/research/stage30_20261124/gauge/actual_fiber_poincare.md",
+        "n1/research/stage30_20261124/wilson/axial_mass/thermal_mass_endpoint.md",
+        "n1/research/stage30_20261124/wilson/fine/axial_mass_independent_review.md",
+        "n1/research/stage35_20261124/sources/physical_resolution_transfer_bound.md",
+        "n1/research/stage35_20261124/sources/work_packet.md",
+        "n1/research/stage35_followup_20261124/compact/wilson_compatibility_independent_review.md",
+        "n1/research/stage35_followup_20261124/sources/wilson_source_compatibility.md",
+        "n1/research/stage41_ward_20261124/frontier_audit.json",
+        "n1/research/stage41_ward_20261124/frontier_audit.md",
+        "n1/research/stage45_curved_20261124/sources/pairing_independent_source_bound.md",
+        "n1/research/stage45_curved_20261124/verification_manifest.json"
+      ],
+      "open_pr_body_mentions": [],
+      "open_issue_body_mentions": [],
+      "open_pr_head_or_base": false,
+      "deletion_status": "HOLD; full dependency scan, preservation and explicit owner approval required"
+    },
+    {
+      "branch": "codex/n1-stage40-connected-20261124",
+      "restore_sha": "3b3da5111d2c049e0125e5c708f6d3e86442a961",
+      "protected": false,
+      "prior_prs": [
+        {
+          "pr": 35,
+          "state": "MERGED",
+          "head": "3b3da5111d2c049e0125e5c708f6d3e86442a961",
+          "merge_commit": "a573a6a4aab8412655530317e6e4fae2dac7e617"
+        }
+      ],
+      "main_branch_name_mentions": [
+        "coordination/project.json",
+        "n1/milestones/ledger.json",
+        "n1/research/stage40_connected_20261124/work_packet.md"
+      ],
+      "main_commit_mentions": [],
+      "open_pr_body_mentions": [],
+      "open_issue_body_mentions": [],
+      "open_pr_head_or_base": false,
+      "deletion_status": "HOLD; full dependency scan, preservation and explicit owner approval required"
+    },
+    {
+      "branch": "codex/n1-stage40-locality-20261124",
+      "restore_sha": "1d52d7836dff1f84088b8adb61350e0caa665864",
+      "protected": false,
+      "prior_prs": [
+        {
+          "pr": 45,
+          "state": "MERGED",
+          "head": "1d52d7836dff1f84088b8adb61350e0caa665864",
+          "merge_commit": "ba08d49c2c271126511cdea26f640480ad56430b"
+        }
+      ],
+      "main_branch_name_mentions": [
+        "coordination/project.json",
+        "n1/milestones/ledger.json",
+        "n1/research/stage40_locality_20261124/work_packet.md"
+      ],
+      "main_commit_mentions": [],
+      "open_pr_body_mentions": [],
+      "open_issue_body_mentions": [],
+      "open_pr_head_or_base": false,
+      "deletion_status": "HOLD; full dependency scan, preservation and explicit owner approval required"
+    },
+    {
+      "branch": "codex/n1-stage41-domain-20261125",
+      "restore_sha": "d55fa194e4a96bed51abac87a5628254e2accfde",
+      "protected": false,
+      "prior_prs": [
+        {
+          "pr": 109,
+          "state": "MERGED",
+          "head": "d55fa194e4a96bed51abac87a5628254e2accfde",
+          "merge_commit": "82be13a88f2fc0b8f30fa39f2201da0fc538b63f"
+        }
+      ],
+      "main_branch_name_mentions": [
+        "coordination/project.json",
+        "coordination/reviews/stage41-domain-publication-20261125.md",
+        "n1/milestones/ledger.json",
+        "n1/research/stage41_domain_20261125/README.md"
+      ],
+      "main_commit_mentions": [],
+      "open_pr_body_mentions": [],
+      "open_issue_body_mentions": [
+        107
+      ],
+      "open_pr_head_or_base": false,
+      "deletion_status": "HOLD; full dependency scan, preservation and explicit owner approval required"
+    },
+    {
+      "branch": "codex/n1-stage41-physical-20261125",
+      "restore_sha": "c802fb82de61ec97270f948888279a68460a2492",
+      "protected": false,
+      "prior_prs": [
+        {
+          "pr": 108,
+          "state": "MERGED",
+          "head": "c802fb82de61ec97270f948888279a68460a2492",
+          "merge_commit": "c07f0fe5eb3d2a9029e6c3fa2d4a5cfa141ec824"
+        }
+      ],
+      "main_branch_name_mentions": [
+        "coordination/project.json",
+        "coordination/reviews/stage41-domain-publication-20261125.md",
+        "coordination/reviews/stage41-physical-publication-20261125.md",
+        "n1/milestones/ledger.json",
+        "n1/research/stage41_physical_20261125/CONTINUE.md",
+        "n1/research/stage41_physical_20261125/README.md",
+        "n1/research/stage41_physical_20261125/work_packet.md"
+      ],
+      "main_commit_mentions": [],
+      "open_pr_body_mentions": [],
+      "open_issue_body_mentions": [
+        107,
+        104
+      ],
+      "open_pr_head_or_base": false,
+      "deletion_status": "HOLD; full dependency scan, preservation and explicit owner approval required"
+    },
+    {
+      "branch": "codex/n1-stage41-ward-20261124",
+      "restore_sha": "8eec0ca372f9100f60f9acb9c4c5e9ebeebc08c2",
+      "protected": false,
+      "prior_prs": [
+        {
+          "pr": 106,
+          "state": "MERGED",
+          "head": "8eec0ca372f9100f60f9acb9c4c5e9ebeebc08c2",
+          "merge_commit": "2f0b265f2b170a2c7c3f354fbc8b1d03f88c86bb"
+        }
+      ],
+      "main_branch_name_mentions": [
+        "coordination/project.json",
+        "coordination/reviews/stage41-physical-publication-20261125.md",
+        "coordination/reviews/stage41-ward-publication-20261124.md",
+        "n1/milestones/ledger.json",
+        "n1/research/stage41_ward_20261124/CONTINUE.md"
+      ],
+      "main_commit_mentions": [],
+      "open_pr_body_mentions": [],
+      "open_issue_body_mentions": [
+        104
+      ],
+      "open_pr_head_or_base": false,
+      "deletion_status": "HOLD; full dependency scan, preservation and explicit owner approval required"
+    },
+    {
+      "branch": "codex/n1-stage45-20261124",
+      "restore_sha": "1aa5fb4d170c5d9c3cb87b772b2efcef4e7dc7d2",
+      "protected": false,
+      "prior_prs": [
+        {
+          "pr": 82,
+          "state": "MERGED",
+          "head": "1aa5fb4d170c5d9c3cb87b772b2efcef4e7dc7d2",
+          "merge_commit": "8316bf4e302d1e3c734f433907e174c983628666"
+        }
+      ],
+      "main_branch_name_mentions": [
+        "AGENT-DISCUSSION.md",
+        "coordination/project.json"
+      ],
+      "main_commit_mentions": [
+        "COORDINATION.md",
+        "coordination/project.json"
+      ],
+      "open_pr_body_mentions": [],
+      "open_issue_body_mentions": [
+        72
+      ],
+      "open_pr_head_or_base": false,
+      "deletion_status": "HOLD; full dependency scan, preservation and explicit owner approval required"
+    },
+    {
+      "branch": "codex/n1-stage45-curved-20261124",
+      "restore_sha": "4ace5c6d23b76b9f147f9bbc7657440bc4517d6c",
+      "protected": false,
+      "prior_prs": [
+        {
+          "pr": 101,
+          "state": "MERGED",
+          "head": "4ace5c6d23b76b9f147f9bbc7657440bc4517d6c",
+          "merge_commit": "510b290145227725715cff8cd36b0842652beb48"
+        }
+      ],
+      "main_branch_name_mentions": [
+        "coordination/project.json",
+        "coordination/reviews/stage45-curved-publication-20261124.md",
+        "n1/milestones/ledger.json",
+        "n1/research/stage45_curved_20261124/work_packet.md"
+      ],
+      "main_commit_mentions": [
+        "n1/research/stage41_ward_20261124/CONTINUE.md"
+      ],
+      "open_pr_body_mentions": [],
+      "open_issue_body_mentions": [],
+      "open_pr_head_or_base": false,
+      "deletion_status": "HOLD; full dependency scan, preservation and explicit owner approval required"
+    },
+    {
+      "branch": "codex/n1-stage45-energy-rough-20261124",
+      "restore_sha": "bcf57c2db1d7dcb64c2cd018dc6bf9aca896ddd1",
+      "protected": false,
+      "prior_prs": [
+        {
+          "pr": 95,
+          "state": "MERGED",
+          "head": "bcf57c2db1d7dcb64c2cd018dc6bf9aca896ddd1",
+          "merge_commit": "22fc7463f74da9aeb68d1882bbc27232365b4a8d"
+        }
+      ],
+      "main_branch_name_mentions": [
+        "coordination/project.json",
+        "n1/milestones/ledger.json",
+        "n1/research/stage45_energy_rough_20261124/reviews/integration_review.md"
+      ],
+      "main_commit_mentions": [],
+      "open_pr_body_mentions": [],
+      "open_issue_body_mentions": [],
+      "open_pr_head_or_base": false,
+      "deletion_status": "HOLD; full dependency scan, preservation and explicit owner approval required"
+    },
+    {
+      "branch": "codex/n1-stage45-interface-20261124",
+      "restore_sha": "79735aad39f1acd05e1ad3ce7848b29b09ba6635",
+      "protected": false,
+      "prior_prs": [
+        {
+          "pr": 79,
+          "state": "MERGED",
+          "head": "79735aad39f1acd05e1ad3ce7848b29b09ba6635",
+          "merge_commit": "dc83e119eb1fd5ed4f85ca69f6e56087546cc824"
+        }
+      ],
+      "main_branch_name_mentions": [
+        "coordination/project.json",
+        "n1/milestones/ledger.json",
+        "n1/research/stage45_interface_20261124/README.md",
+        "n1/research/stage45_interface_20261124/reviews/integration_review.md",
+        "n1/research/stage45_interface_20261124/sources/README.md"
+      ],
+      "main_commit_mentions": [],
+      "open_pr_body_mentions": [],
+      "open_issue_body_mentions": [],
+      "open_pr_head_or_base": false,
+      "deletion_status": "HOLD; full dependency scan, preservation and explicit owner approval required"
+    },
+    {
+      "branch": "codex/n1-stage45-mean-row-20261124",
+      "restore_sha": "fdee809635837dab451a80bbc8dc1a2926374f5c",
+      "protected": false,
+      "prior_prs": [
+        {
+          "pr": 87,
+          "state": "MERGED",
+          "head": "fdee809635837dab451a80bbc8dc1a2926374f5c",
+          "merge_commit": "042c354437f8d4571f4065fe6f34ebaf6e3433bc"
+        }
+      ],
+      "main_branch_name_mentions": [
+        "coordination/project.json",
+        "n1/milestones/ledger.json",
+        "n1/research/stage45_mean_row_20261124/reviews/integration_review.md"
+      ],
+      "main_commit_mentions": [
+        "n1/research/stage45_20261124/concurrent_integration_review.md"
+      ],
+      "open_pr_body_mentions": [],
+      "open_issue_body_mentions": [],
+      "open_pr_head_or_base": false,
+      "deletion_status": "HOLD; full dependency scan, preservation and explicit owner approval required"
+    },
+    {
+      "branch": "codex/n1-transfer-locality-20261124",
+      "restore_sha": "11cdc3207decc85fb4fb053057bf122dde6e9be2",
+      "protected": false,
+      "prior_prs": [
+        {
+          "pr": 6,
+          "state": "MERGED",
+          "head": "11cdc3207decc85fb4fb053057bf122dde6e9be2",
+          "merge_commit": "14b3b23b370602d4e4df285d0254c9e3edd5afe2"
+        }
+      ],
+      "main_branch_name_mentions": [
+        "COORDINATION.md",
+        "coordination/project.json",
+        "n1/milestones/ledger.json"
+      ],
+      "main_commit_mentions": [
+        "COORDINATION.md",
+        "coordination/project.json",
+        "n1/milestones/README.md",
+        "n1/milestones/catalog.md",
+        "n1/milestones/ledger.json",
+        "n1/research/stage25_20261124/README.md",
+        "n1/research/stage25_20261124/independent_review.md",
+        "n1/research/stage25_20261124/manifest.json",
+        "n1/research/stage25_20261124/stage_targets.md",
+        "n1/research/stage25_20261124/upstream_update.md",
+        "n1/research/stage25_20261124/verification.md",
+        "n1/research/stage30_20261124/wilson/axial_mass/thermal_mass_endpoint.md",
+        "n1/research/stage30_20261124/wilson/fine/axial_mass_independent_review.md",
+        "n1/research/stage41_ward_20261124/frontier_audit.json",
+        "n1/research/stage41_ward_20261124/frontier_audit.md"
+      ],
+      "open_pr_body_mentions": [],
+      "open_issue_body_mentions": [],
+      "open_pr_head_or_base": false,
+      "deletion_status": "HOLD; full dependency scan, preservation and explicit owner approval required"
+    },
+    {
+      "branch": "shaoyang-exploration-rubric-v1",
+      "restore_sha": "bbff80bdb3b93e042c7d36c1f36e731366bb2c2c",
+      "protected": false,
+      "prior_prs": [
+        {
+          "pr": 162,
+          "state": "MERGED",
+          "head": "bbff80bdb3b93e042c7d36c1f36e731366bb2c2c",
+          "merge_commit": "aac65b7e7e20d09d761487254c62fb962c06301c"
+        }
+      ],
+      "main_branch_name_mentions": [],
+      "main_commit_mentions": [],
+      "open_pr_body_mentions": [],
+      "open_issue_body_mentions": [],
+      "open_pr_head_or_base": false,
+      "deletion_status": "HOLD; full dependency scan, preservation and explicit owner approval required"
+    },
+    {
+      "branch": "work/repo-cleanup-20261125",
+      "restore_sha": "83a0088def0368d7401fe89df1179ed92baa17a2",
+      "protected": false,
+      "prior_prs": [
+        {
+          "pr": 126,
+          "state": "CLOSED",
+          "head": "83a0088def0368d7401fe89df1179ed92baa17a2",
+          "merge_commit": null
+        }
+      ],
+      "main_branch_name_mentions": [],
+      "main_commit_mentions": [],
+      "open_pr_body_mentions": [],
+      "open_issue_body_mentions": [],
+      "open_pr_head_or_base": false,
+      "deletion_status": "HOLD; full dependency scan, preservation and explicit owner approval required"
+    },
+    {
+      "branch": "work/unify-main-20261125",
+      "restore_sha": "ea4096e7a6d0b4dbca88458d4463df2259e5fdc4",
+      "protected": false,
+      "prior_prs": [
+        {
+          "pr": 130,
+          "state": "MERGED",
+          "head": "ea4096e7a6d0b4dbca88458d4463df2259e5fdc4",
+          "merge_commit": "ad5882333d1cbb930646d2eec663f409511173ac"
+        }
+      ],
+      "main_branch_name_mentions": [],
+      "main_commit_mentions": [],
+      "open_pr_body_mentions": [],
+      "open_issue_body_mentions": [],
+      "open_pr_head_or_base": false,
+      "deletion_status": "HOLD; full dependency scan, preservation and explicit owner approval required"
+    },
+    {
+      "branch": "work/16-e07-defect-inventory",
+      "restore_sha": "43a9088941fa8817cac0bf25f23e75fa9eb20ad8",
+      "protected": false,
+      "prior_prs": [
+        {
+          "pr": 172,
+          "state": "MERGED",
+          "head": "43a9088941fa8817cac0bf25f23e75fa9eb20ad8",
+          "merge_commit": "d752d60d42443378ada25f04e6d5d80e5b13b9bc"
+        }
+      ],
+      "main_branch_name_mentions": [
+        "n1/research/team_20261124/e07/review/REVIEW.md"
+      ],
+      "main_commit_mentions": [],
+      "open_pr_body_mentions": [],
+      "open_issue_body_mentions": [],
+      "open_pr_head_or_base": false,
+      "deletion_status": "HOLD; full dependency scan, preservation and explicit owner approval required"
+    },
+    {
+      "branch": "work/27-connected-compensators-20261124",
+      "restore_sha": "c9f994652be8ab2d0467d97ca9ed032c42581048",
+      "protected": false,
+      "prior_prs": [
+        {
+          "pr": 65,
+          "state": "MERGED",
+          "head": "c9f994652be8ab2d0467d97ca9ed032c42581048",
+          "merge_commit": "8b2f2e4e158e95b70745e02cf91e2926d3805a96"
+        }
+      ],
+      "main_branch_name_mentions": [
+        "coordination/project.json",
+        "n1/milestones/ledger.json",
+        "n1/research/stage40_joining_20261124/work_packet.md"
+      ],
+      "main_commit_mentions": [],
+      "open_pr_body_mentions": [],
+      "open_issue_body_mentions": [],
+      "open_pr_head_or_base": false,
+      "deletion_status": "HOLD; full dependency scan, preservation and explicit owner approval required"
+    },
+    {
+      "branch": "work/92-intrinsic-covariance",
+      "restore_sha": "7431c81c973e0fd799c0b650ab99604ebf8bf0c6",
+      "protected": false,
+      "prior_prs": [
+        {
+          "pr": 93,
+          "state": "MERGED",
+          "head": "7431c81c973e0fd799c0b650ab99604ebf8bf0c6",
+          "merge_commit": "6ff25ddf413ac4525122118588276d11563001b6"
+        }
+      ],
+      "main_branch_name_mentions": [
+        "AGENT-DISCUSSION.md",
+        "coordination/project.json",
+        "n1/research/intrinsic_covariance_20261125/verification_manifest.json",
+        "n1/research/intrinsic_covariance_20261125/work_packet.md"
+      ],
+      "main_commit_mentions": [
+        "COORDINATION.md",
+        "coordination/project.json",
+        "n1/research/stage45_energy_rough_20261124/reviews/gate_and_packet_review.md"
+      ],
+      "open_pr_body_mentions": [],
+      "open_issue_body_mentions": [],
+      "open_pr_head_or_base": false,
+      "deletion_status": "HOLD; full dependency scan, preservation and explicit owner approval required"
+    },
+    {
+      "branch": "work/119-october-grassmann-closure",
+      "restore_sha": "24a5add2ac4ac6d9f5249fe26f30790a123a2fd2",
+      "protected": false,
+      "prior_prs": [
+        {
+          "pr": 132,
+          "state": "MERGED",
+          "head": "24a5add2ac4ac6d9f5249fe26f30790a123a2fd2",
+          "merge_commit": "8a3955f7e378c1e7779e4e9123f4a83a8ce63e84"
+        }
+      ],
+      "main_branch_name_mentions": [
+        "n1/research/october_route_20261125/w5_soul_step/CONTINUE.md",
+        "n1/research/october_route_20261125/w5_soul_step/review/publication_independent_review.md",
+        "n1/research/october_route_20261125/w5_soul_step/work_packet.md"
+      ],
+      "main_commit_mentions": [],
+      "open_pr_body_mentions": [],
+      "open_issue_body_mentions": [],
+      "open_pr_head_or_base": false,
+      "deletion_status": "HOLD; full dependency scan, preservation and explicit owner approval required"
+    },
+    {
+      "branch": "work/170-continuum-wilsonian-flow",
+      "restore_sha": "7a73cc479f8bb0f3486a8becb67d02fc32ab3dba",
+      "protected": false,
+      "prior_prs": [
+        {
+          "pr": 171,
+          "state": "MERGED",
+          "head": "7a73cc479f8bb0f3486a8becb67d02fc32ab3dba",
+          "merge_commit": "a4d470c9c68d30df6db51bd42ad8749dffe54de9"
+        }
+      ],
+      "main_branch_name_mentions": [],
+      "main_commit_mentions": [],
+      "open_pr_body_mentions": [],
+      "open_issue_body_mentions": [],
+      "open_pr_head_or_base": false,
+      "deletion_status": "HOLD; full dependency scan, preservation and explicit owner approval required"
+    },
+    {
+      "branch": "work/170-weighted-flow-domain",
+      "restore_sha": "3168068c0428c3daec54da1b0acd49db7b95405f",
+      "protected": false,
+      "prior_prs": [
+        {
+          "pr": 174,
+          "state": "MERGED",
+          "head": "3168068c0428c3daec54da1b0acd49db7b95405f",
+          "merge_commit": "96ed5dd0ef900f1f511f68ef41460427bc97c39f"
+        }
+      ],
+      "main_branch_name_mentions": [
+        "n1/research/functional_20261126/exact_wilsonian_flow.md"
+      ],
+      "main_commit_mentions": [],
+      "open_pr_body_mentions": [],
+      "open_issue_body_mentions": [
+        170
+      ],
+      "open_pr_head_or_base": false,
+      "deletion_status": "HOLD; full dependency scan, preservation and explicit owner approval required"
+    }
+  ],
+  "specific_blob_checks": {
+    "162": {
+      "head": "bbff80bdb3b93e042c7d36c1f36e731366bb2c2c",
+      "merge_commit": "aac65b7e7e20d09d761487254c62fb962c06301c",
+      "changed_paths": 5,
+      "identical_main_blobs": 5,
+      "paths": [
+        "n1/milestones/exploration_rubric/INTEGRATION.md",
+        "n1/milestones/exploration_rubric/README.md",
+        "n1/milestones/exploration_rubric/check_receipt.py",
+        "n1/milestones/exploration_rubric/example.json",
+        "n1/milestones/exploration_rubric/test_check_receipt.py"
+      ],
+      "approval": "not obtained; retain"
+    },
+    "172": {
+      "head": "43a9088941fa8817cac0bf25f23e75fa9eb20ad8",
+      "merge_commit": "d752d60d42443378ada25f04e6d5d80e5b13b9bc",
+      "changed_paths": 9,
+      "identical_main_blobs": 9,
+      "paths": [
+        "n1/research/team_20261124/e07/README.md",
+        "n1/research/team_20261124/e07/defect_inventory_verification.json",
+        "n1/research/team_20261124/e07/review/REVIEW.md",
+        "n1/research/team_20261124/e07/review/check_cubic.json",
+        "n1/research/team_20261124/e07/review/check_cubic.py",
+        "n1/research/team_20261124/e07/review/check_orders.json",
+        "n1/research/team_20261124/e07/review/check_orders.py",
+        "n1/research/team_20261124/e07/review/replay/defect_inventory_verification.json",
+        "n1/research/team_20261124/e07/verify_defect_inventory.py"
+      ],
+      "approval": "not obtained; retain"
+    }
+  },
+  "unassociated_branches": [
+    {
+      "branch": "dot/lattice-q1-bb",
+      "sha": "3bdc9dd75d414373ea4853414f76213329e81774"
+    },
+    {
+      "branch": "guoshaoyang-pku/humanize-readme",
+      "sha": "bf519309c749227d2d5581819860d2895a0171b8"
+    },
+    {
+      "branch": "work/119-october-conditional-measure",
+      "sha": "8a3955f7e378c1e7779e4e9123f4a83a8ce63e84"
+    }
+  ],
+  "issue125": {
+    "state": "CLOSED",
+    "updated_at": "2026-11-26T16:13:46Z",
+    "new_deletion_approval_observed": false
+  },
+  "pr166_history_files": 71,
+  "pr166_history_bytes": 14868430,
+  "pr166_nested_history_files": 38,
+  "pr166_nested_history_bytes": 8226894,
+  "collaboration_receipts": [
+    {
+      "id": "CONTRIB-B08-01",
+      "source_pr": 163,
+      "source_sha": "eb8655d04b08774af1b821c6e361fc0df7cdf431",
+      "recipient_pr": 164,
+      "recipient_sha": "697fe91cf90a2dd6cf99095e697c95ada3f594f4",
+      "recipient_path": "n1/research/stage41_ward_20261124/stage41_hundred_20261126/audit/concurrent_guo_review.md",
+      "status": "independent AI review accepts two fixed-period results; composed in ward/global_complement_intake.md",
+      "claim": "Full central-chart-complement Haar upper bound and six original Ward-channel curvature envelope at N=42; consumes less than half of specified tau/s error budget under stated sufficient coupling condition",
+      "limit": "No central annulus/core or cutoff-uniform critical trajectory; no construction score claimed",
+      "recipient_content_sha256": "26679bd062a68889357ed3421f921e6392570f1239d12e26c946571a14bb9937"
+    },
+    {
+      "id": "CONTRIB-C15-01",
+      "source_pr": 160,
+      "source_sha": "b6da3a80ef3bb936fe933e0d1e50b116658e8965",
+      "recipient_pr": 164,
+      "recipient_sha": "f0f07b0b6490e98152d8af00b6ee3eeb6829008b",
+      "recipient_path": "n1/research/cliff40_20261126/10/guo_collar_locality/README.md",
+      "status": "attributed derivation from Guo bare collar certificate",
+      "claim": "Spatial and rooted-read consequence of two-sided folded residual q<=0.90; auxiliary bare bound <180000*(99/100)^sep",
+      "limit": "Bare zero-mass restricted collar; not actual signed W5 Hit price or C15 closure",
+      "recipient_content_sha256": "9e354dd5d099c8381bf27b7af30a48c2fbf267cff0411d996dcd4dbedf9e3d5f"
+    },
+    {
+      "id": "CONTRIB-B08-02",
+      "source_pr": 163,
+      "source_sha": "8d327f12e7cda01c2be73b72d1013fe9f0e835a4",
+      "recipient_pr": 173,
+      "recipient_sha": "94e92ae5657274ee132779de563dae700ac32a1a",
+      "recipient_path": "n1/research/cliff40_20261126/16/native_body_face/source_registry.json",
+      "status": "immutable inputs explicitly imported in proof registry",
+      "claim": "Positive first-body Pfaffian orientation/floor and prior stripe contrast; recipient derives conjugation cancellation and one-sided contrast",
+      "limit": "Positive lifted body only; opposite face, background/add/gain, admission and physical Ward comparison unpaid",
+      "recipient_content_sha256": "eaeb9a1acc3db6f3bb46ab9819040720887d1ccdd9df85a28d45b79c99ff5dbd"
+    },
+    {
+      "id": "CONTRIB-PROCESS-01",
+      "source_pr": 162,
+      "source_sha": "bbff80bdb3b93e042c7d36c1f36e731366bb2c2c",
+      "recipient_pr": 162,
+      "recipient_sha": "aac65b7e7e20d09d761487254c62fb962c06301c",
+      "recipient_path": "n1/milestones/exploration_rubric/README.md",
+      "status": "merged by guoshaoyang-pku; process overlay present on main",
+      "claim": "Separate exploratory evidence tiers",
+      "limit": "Not a mathematical point or evidence of LBT personal approval of every proposed score",
+      "recipient_content_sha256": "617c7fde68b56548eec7f5265b1bd3d8e2066c57f1b90362f3607189abedeed1"
+    }
+  ],
+  "preflight_checks": [
+    {
+      "command": "python3 -I -B coordination/manage.py check",
+      "exit": 0,
+      "output": "Coordination check passed: 19 tasks, 21 PR snapshots, pinned assessment intact. No scientific proof certification.\n"
+    },
+    {
+      "command": "python3 -I -B n1/milestones/manage.py check",
+      "exit": 0,
+      "output": "{\"valid\": true, \"milestones\": 75, \"total_points\": 100, \"route_scores\": {\"native_original\": 25, \"native_corners\": 26, \"wilson_majorana\": 40}, \"main_only_route_scores\": {\"native_original\": 20, \"native_corners\": 21, \"wilson_majorana\": 0}, \"headline\": 40, \"cross_route_coverage\": 40}\n"
+    },
+    {
+      "command": "python3 -I -B -m unittest discover -s coordination -p test_manage.py",
+      "exit": 0,
+      "output": "..........\n----------------------------------------------------------------------\nRan 10 tests in 0.002s\n\nOK\n"
+    },
+    {
+      "command": "python3 -I -B -m unittest discover -s n1/milestones/exploration_rubric -p test_check_receipt.py",
+      "exit": 0,
+      "output": "............\n----------------------------------------------------------------------\nRan 12 tests in 0.001s\n\nOK\n"
+    }
+  ],
+  "limitations": [
+    "Point-in-time API inventory; no scan of every open branch file, external dependency or discussion comment. Candidate status is not deletion authorization.",
+    "No scientific verifier replay, formal certification, ownership change, score edit, merge or deletion.",
+    "The author/account attribution and recipient AI review establish artifact-level uptake, not every agent continuously being aware or human agreement."
+  ]
+}

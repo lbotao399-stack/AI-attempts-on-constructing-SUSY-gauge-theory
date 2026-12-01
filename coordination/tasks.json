@@ -945,6 +945,1065 @@
         "COORDINATION.md"
       ],
       "issue_number": 125
+    },
+    {
+      "id": "cliff40-01",
+      "title": "Cliff40 01: Exact odd-ratio block and calendar admission",
+      "milestone": "C15",
+      "route": "wilson_majorana",
+      "priority": 1,
+      "entry_level": false,
+      "summary": "Resolve the mismatch between direct odd-ratio and composed ratio-three Majorana kernels for the actual October calendar; choose and justify one admissible construction, not a silent substitution.",
+      "prerequisites": [
+        "Read umbrella #134, parent #116, and its latest handoff; coordinate with existing owners. Follow current main AGENTS.md.",
+        "Read the pinned source contracts; open PR inputs are not merged proof premises until independently reviewed at their stated scope."
+      ],
+      "deliverables": [
+        "Give exact kernel composition/normalization, Schur contact matrix, retained physical source pushforward, seam and coarse geometry; derive calendar inequalities for the bare complex-link tube and mass window, including all dependence on L and B.",
+        "Publish a proof or scoped obstruction, exact assumptions, constants, dependency interface, source declarations, finite negative controls where applicable, and a signed review; record actual Lean build/declaration status separately."
+      ],
+      "acceptance": [
+        "One checked identity for all allowed odd ratios and periods, with exact original-source recovery when retained sources vanish. Every parameter inequality must hold on a stated nonempty calendar, or identify a precise obstructed calendar; do not infer a later-scale gap.",
+        "Separate scope review against the frozen criterion; preserve original sources, normalization, thermal and cutoff quantifiers."
+      ],
+      "excluded_claims": [
+        "No automatic official milestone credit; no claim of complete UV induction, continuum limit or external verification from a local or conditional result."
+      ],
+      "depends_on": [],
+      "source_commit": "8a3955f7e378c1e7779e4e9123f4a83a8ce63e84",
+      "sources": [
+        {
+          "ref": "cfdabc5d342474f46eaf425c24367afaa7c2d2e3",
+          "path": "n1/research/october_recovery_20261125/ROUTE.md"
+        },
+        {
+          "ref": "b1ad828db63243a62941cc7416fe970710ffc654",
+          "path": "n1/milestones/catalog.md"
+        },
+        {
+          "ref": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4",
+          "path": "n1/research/october_route_20261125/w2_fermion_block/README.md"
+        },
+        {
+          "ref": "a901387556ac578738baa8c5e0c5360bcc865656",
+          "path": "n1/research/october_route_20261125/w5_soul_step/conditional_measure/odd_ratio_and_complex_tube.md"
+        }
+      ],
+      "file_scope": [
+        "n1/research/cliff40_20261126/01/"
+      ],
+      "issue_number": 135
+    },
+    {
+      "id": "cliff40-02",
+      "title": "Cliff40 02: Thermal symmetry and centered-geometry Rep transfer",
+      "milestone": "C15",
+      "route": "wilson_majorana",
+      "priority": 1,
+      "entry_level": false,
+      "summary": "The literal October Signed/translation Moves do not automatically apply with one antiperiodic direction and fixed centered blocks. Derive an equivariant replacement or a verified restricted producer.",
+      "prerequisites": [
+        "Read umbrella #134, parent #116, and its latest handoff; coordinate with existing owners. Follow current main AGENTS.md.",
+        "Read the pinned source contracts; open PR inputs are not merged proof premises until independently reviewed at their stated scope."
+      ],
+      "deliverables": [
+        "Determine the actual symmetry action including seam signs and all tensor slots, enumerate surviving relevant/marginal tensors, identify every October use of Signed, Moves, anchor change and symmetry in Rep/Intake, then supply the replacement estimate or an exact obstruction.",
+        "Publish a proof or scoped obstruction, exact assumptions, constants, dependency interface, source declarations, finite negative controls where applicable, and a signed review; record actual Lean build/declaration status separately."
+      ],
+      "acceptance": [
+        "Each affected declaration has a source pointer and a proven replacement preserving gauge covariance and axial/breaking transport; any extra anisotropic counterterm is explicitly flagged for scope decision, not silently added. Finite tensor controls alone are insufficient.",
+        "Separate scope review against the frozen criterion; preserve original sources, normalization, thermal and cutoff quantifiers."
+      ],
+      "excluded_claims": [
+        "No automatic official milestone credit; no claim of complete UV induction, continuum limit or external verification from a local or conditional result."
+      ],
+      "depends_on": [],
+      "source_commit": "8a3955f7e378c1e7779e4e9123f4a83a8ce63e84",
+      "sources": [
+        {
+          "ref": "cfdabc5d342474f46eaf425c24367afaa7c2d2e3",
+          "path": "n1/research/october_recovery_20261125/ROUTE.md"
+        },
+        {
+          "ref": "b1ad828db63243a62941cc7416fe970710ffc654",
+          "path": "n1/milestones/catalog.md"
+        },
+        {
+          "ref": "0d6283ea26755b4393ee75194c68b03fc33a6427",
+          "path": "n1/research/october_rg_inheritance_audit_20261125/source_contracts.md"
+        },
+        {
+          "ref": "a901387556ac578738baa8c5e0c5360bcc865656",
+          "path": "n1/research/october_route_20261125/w5_soul_step/conditional_measure/CONTINUE.md"
+        }
+      ],
+      "file_scope": [
+        "n1/research/cliff40_20261126/02/"
+      ],
+      "issue_number": 136
+    },
+    {
+      "id": "cliff40-03",
+      "title": "Cliff40 03: Admitted curved-history fluctuation gap",
+      "milestone": "C15",
+      "route": "wilson_majorana",
+      "priority": 1,
+      "entry_level": false,
+      "summary": "The PR131 counterexample rules out blindly extending the bare all-compact gap to arbitrary repeated histories. Isolate a nonempty admitted domain for the actual effective operator.",
+      "prerequisites": [
+        "Read umbrella #134, parent #116, and its latest handoff; coordinate with existing owners. Follow current main AGENTS.md.",
+        "Read the pinned source contracts; open PR inputs are not merged proof premises until independently reviewed at their stated scope."
+      ],
+      "deliverables": [
+        "Define the effective operator class and prove an explicit lower bound on Re(D_k+aQ^TQ) (or a replacement sufficient for the same positivity/invertibility proof), with signed mass, curved coarse links, and the exact changing block schedule. Test membership of the PR131 path counterexample.",
+        "Publish a proof or scoped obstruction, exact assumptions, constants, dependency interface, source declarations, finite negative controls where applicable, and a signed review; record actual Lean build/declaration status separately."
+      ],
+      "acceptance": [
+        "A level-only gap with quantified mass/curvature/interaction conditions and a proved bare base case; output the exact induction admission inequality to be supplied by tasks 05 and 12. Conditional on a named input class is acceptable for this subtask; unrestricted compact-field claims are not.",
+        "Separate scope review against the frozen criterion; preserve original sources, normalization, thermal and cutoff quantifiers."
+      ],
+      "excluded_claims": [
+        "No automatic official milestone credit; no claim of complete UV induction, continuum limit or external verification from a local or conditional result."
+      ],
+      "depends_on": [],
+      "source_commit": "8a3955f7e378c1e7779e4e9123f4a83a8ce63e84",
+      "sources": [
+        {
+          "ref": "cfdabc5d342474f46eaf425c24367afaa7c2d2e3",
+          "path": "n1/research/october_recovery_20261125/ROUTE.md"
+        },
+        {
+          "ref": "b1ad828db63243a62941cc7416fe970710ffc654",
+          "path": "n1/milestones/catalog.md"
+        },
+        {
+          "ref": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4",
+          "path": "n1/research/october_route_20261125/w2_fermion_block/CONTINUE.md"
+        },
+        {
+          "ref": "a901387556ac578738baa8c5e0c5360bcc865656",
+          "path": "n1/research/october_route_20261125/w5_soul_step/conditional_measure/CONTINUE.md"
+        }
+      ],
+      "file_scope": [
+        "n1/research/cliff40_20261126/03/"
+      ],
+      "issue_number": 137
+    },
+    {
+      "id": "cliff40-04",
+      "title": "Cliff40 04: Effective inverse locality and supported analytic jets",
+      "milestone": "C15",
+      "route": "wilson_majorana",
+      "priority": 2,
+      "entry_level": false,
+      "summary": "Upgrade the bare open covariance words to the effective admitted operator class, including actual supported gauge dependence and derivative prices.",
+      "prerequisites": [
+        "Read umbrella #134, parent #116, and its latest handoff; coordinate with existing owners. Follow current main AGENTS.md.",
+        "Read the pinned source contracts; open PR inputs are not merged proof premises until independently reviewed at their stated scope."
+      ],
+      "deliverables": [
+        "Derive weighted row/Gram bounds for (CM_k)^-1, genuine link-support decompositions of the Schur operator and source legs, a common complex tube, and ordered jet bounds in October polynomial direction and connected-cover norms; track near/far parts and changing L/B.",
+        "Publish a proof or scoped obstruction, exact assumptions, constants, dependency interface, source declarations, finite negative controls where applicable, and a signed review; record actual Lean build/declaration status separately."
+      ],
+      "acceptance": [
+        "Explicit volume-independent bounds with level-only constants, compatible with task 03's gap and actual calendar. Show each origin-to-hit/anchor movement expense and preserve contact terms; a spectral inverse norm or endpoint decay alone does not pass.",
+        "Separate scope review against the frozen criterion; preserve original sources, normalization, thermal and cutoff quantifiers."
+      ],
+      "excluded_claims": [
+        "No automatic official milestone credit; no claim of complete UV induction, continuum limit or external verification from a local or conditional result."
+      ],
+      "depends_on": [
+        "cliff40-01",
+        "cliff40-03"
+      ],
+      "source_commit": "8a3955f7e378c1e7779e4e9123f4a83a8ce63e84",
+      "sources": [
+        {
+          "ref": "cfdabc5d342474f46eaf425c24367afaa7c2d2e3",
+          "path": "n1/research/october_recovery_20261125/ROUTE.md"
+        },
+        {
+          "ref": "b1ad828db63243a62941cc7416fe970710ffc654",
+          "path": "n1/milestones/catalog.md"
+        },
+        {
+          "ref": "a901387556ac578738baa8c5e0c5360bcc865656",
+          "path": "n1/research/october_route_20261125/w5_soul_step/conditional_measure/operator/open_covariance_supplier.md"
+        },
+        {
+          "ref": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4",
+          "path": "n1/research/october_route_20261125/w2_fermion_block/README.md"
+        }
+      ],
+      "file_scope": [
+        "n1/research/cliff40_20261126/04/"
+      ],
+      "issue_number": 138
+    },
+    {
+      "id": "cliff40-05",
+      "title": "Cliff40 05: Covariant interacting Dirac reference and bilinear contraction",
+      "milestone": "C16",
+      "route": "wilson_majorana",
+      "priority": 2,
+      "entry_level": false,
+      "summary": "Extend the free invariant family and spatial contraction from PR128/132 to a covariant reference class on curved admitted histories; keep the complete irrelevant bilinear.",
+      "prerequisites": [
+        "Read umbrella #134, parent #118, and its latest handoff; coordinate with existing owners. Follow current main AGENTS.md.",
+        "Read the pinned source contracts; open PR inputs are not merged proof premises until independently reviewed at their stated scope."
+      ],
+      "deliverables": [
+        "Construct D_{mu,z}(V) with the literal physical rescaling and thermal seam, prove the mass/kinetic extraction identities and a weighted contraction estimate for the entire bilinear remainder with explicit curvature and interaction forcing. Feed the exact gap test of task 03.",
+        "Publish a proof or scoped obstruction, exact assumptions, constants, dependency interface, source declarations, finite negative controls where applicable, and a signed review; record actual Lean build/declaration status separately."
+      ],
+      "acceptance": [
+        "The resulting operator class is local, gauge covariant, includes the full free orbit and has a quantitative next-step admission test in the actual norm. Do not replace a curved operator with its flat value or discard Wilson axial defect terms.",
+        "Separate scope review against the frozen criterion; preserve original sources, normalization, thermal and cutoff quantifiers."
+      ],
+      "excluded_claims": [
+        "No automatic official milestone credit; no claim of complete UV induction, continuum limit or external verification from a local or conditional result."
+      ],
+      "depends_on": [
+        "cliff40-01",
+        "cliff40-02",
+        "cliff40-03"
+      ],
+      "source_commit": "8a3955f7e378c1e7779e4e9123f4a83a8ce63e84",
+      "sources": [
+        {
+          "ref": "cfdabc5d342474f46eaf425c24367afaa7c2d2e3",
+          "path": "n1/research/october_recovery_20261125/ROUTE.md"
+        },
+        {
+          "ref": "b1ad828db63243a62941cc7416fe970710ffc654",
+          "path": "n1/milestones/catalog.md"
+        },
+        {
+          "ref": "6214ef4bd12e1bfae8d15e0c5611489f4ca7ee4f",
+          "path": "n1/research/october_route_20261125/w4_fermion_rg_map/README.md"
+        },
+        {
+          "ref": "8014eea95b68db9e201be6f1b2e8929e86e68a15",
+          "path": "n1/research/october_route_20261125/w5_soul_step/review/free_reference_bridge.md"
+        },
+        {
+          "ref": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4",
+          "path": "n1/research/october_route_20261125/w2_fermion_block/CONTINUE.md"
+        }
+      ],
+      "file_scope": [
+        "n1/research/cliff40_20261126/05/"
+      ],
+      "issue_number": 139
+    },
+    {
+      "id": "cliff40-06",
+      "title": "Cliff40 06: Interacting determinant curvature coefficient and coupling slope",
+      "milestone": "C16",
+      "route": "wilson_majorana",
+      "priority": 1,
+      "entry_level": false,
+      "summary": "Match the actual blocked interacting adjoint Majorana determinant Hessian to the October coupling extraction, not merely a free loop.",
+      "prerequisites": [
+        "Read umbrella #134, parent #117, and its latest handoff; coordinate with existing owners. Follow current main AGENTS.md.",
+        "Read the pinned source contracts; open PR inputs are not merged proof premises until independently reviewed at their stated scope."
+      ],
+      "deliverables": [
+        "Compute the local vacuum and complete curvature-quadratic projection in the original normalization beta=4/g_a^2; use the pure-gauge shell/Hessian supplier and the Majorana reference; give a nonperturbative comparison remainder for the admitted curved operator and varying calendar.",
+        "Publish a proof or scoped obstruction, exact assumptions, constants, dependency interface, source declarations, finite negative controls where applicable, and a signed review; record actual Lean build/declaration status separately."
+      ],
+      "acceptance": [
+        "Recover the one-loop SU(2) reference shift with the correct sign/normalization (9/11 of pure slope in ROUTE.md) and prove a quantitative remainder small enough for the reset budget, with all tensor directions or explicitly flagged extra terms. A formal beta coefficient alone does not qualify.",
+        "Separate scope review against the frozen criterion; preserve original sources, normalization, thermal and cutoff quantifiers."
+      ],
+      "excluded_claims": [
+        "No automatic official milestone credit; no claim of complete UV induction, continuum limit or external verification from a local or conditional result."
+      ],
+      "depends_on": [],
+      "source_commit": "8a3955f7e378c1e7779e4e9123f4a83a8ce63e84",
+      "sources": [
+        {
+          "ref": "cfdabc5d342474f46eaf425c24367afaa7c2d2e3",
+          "path": "n1/research/october_recovery_20261125/ROUTE.md"
+        },
+        {
+          "ref": "b1ad828db63243a62941cc7416fe970710ffc654",
+          "path": "n1/milestones/catalog.md"
+        },
+        {
+          "ref": "cfdabc5d342474f46eaf425c24367afaa7c2d2e3",
+          "path": "n1/research/october_recovery_20261125/16_determinant_in_rep.md"
+        },
+        {
+          "ref": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4",
+          "path": "n1/research/october_route_20261125/w2_fermion_block/README.md"
+        },
+        {
+          "ref": "4486e41647b409268f75e4763c4dc0de8c5fe1dc",
+          "path": "research/october_ym_reproduction_20261125/one_loop/wilson_curvature_response.md"
+        }
+      ],
+      "file_scope": [
+        "n1/research/cliff40_20261126/06/"
+      ],
+      "issue_number": 140
+    },
+    {
+      "id": "cliff40-07",
+      "title": "Cliff40 07: Body Rep regular activities from full fermionic logarithm",
+      "milestone": "C15",
+      "route": "wilson_majorana",
+      "priority": 2,
+      "entry_level": false,
+      "summary": "Construct the small-field regular Rep activities of log f_k, beyond the extracted vacuum/coupling terms, with the complete Majorana connected logarithm.",
+      "prerequisites": [
+        "Read umbrella #134, parent #117, and its latest handoff; coordinate with existing owners. Follow current main AGENTS.md.",
+        "Read the pinned source contracts; open PR inputs are not merged proof premises until independently reviewed at their stated scope."
+      ],
+      "deliverables": [
+        "Combine the far-determinant rooted bound, near/reference subtraction and connected interaction logarithm into a gauge-supported regular activity representation. Explicitly pay each Taylor derivative, cover, factorial and physical-source budget, including all even degrees.",
+        "Publish a proof or scoped obstruction, exact assumptions, constants, dependency interface, source declarations, finite negative controls where applicable, and a signed review; record actual Lean build/declaration status separately."
+      ],
+      "acceptance": [
+        "An exact representation with every regular activity inequality consumed by the October Rep/Intake producer, including the stated allowance and source radii; maintain the real class and no volume-global near-one inference. Do not claim the forced/large-field sector.",
+        "Separate scope review against the frozen criterion; preserve original sources, normalization, thermal and cutoff quantifiers."
+      ],
+      "excluded_claims": [
+        "No automatic official milestone credit; no claim of complete UV induction, continuum limit or external verification from a local or conditional result."
+      ],
+      "depends_on": [
+        "cliff40-02",
+        "cliff40-04",
+        "cliff40-06"
+      ],
+      "source_commit": "8a3955f7e378c1e7779e4e9123f4a83a8ce63e84",
+      "sources": [
+        {
+          "ref": "cfdabc5d342474f46eaf425c24367afaa7c2d2e3",
+          "path": "n1/research/october_recovery_20261125/ROUTE.md"
+        },
+        {
+          "ref": "b1ad828db63243a62941cc7416fe970710ffc654",
+          "path": "n1/milestones/catalog.md"
+        },
+        {
+          "ref": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4",
+          "path": "n1/research/october_route_20261125/w2_fermion_block/README.md"
+        },
+        {
+          "ref": "8014eea95b68db9e201be6f1b2e8929e86e68a15",
+          "path": "n1/research/october_route_20261125/w5_soul_step/fermion/connected_majorana_log.md"
+        },
+        {
+          "ref": "cfdabc5d342474f46eaf425c24367afaa7c2d2e3",
+          "path": "n1/research/october_recovery_20261125/03_norms_induction.md"
+        }
+      ],
+      "file_scope": [
+        "n1/research/cliff40_20261126/07/"
+      ],
+      "issue_number": 141
+    },
+    {
+      "id": "cliff40-08",
+      "title": "Cliff40 08: Actual correlated large-field and forced-activity invoices",
+      "milestone": "C15",
+      "route": "wilson_majorana",
+      "priority": 1,
+      "entry_level": false,
+      "summary": "Upgrade the localized Pfaffian oscillation estimate to the actual October forced-region supplier. Use the fixed common Gaussian warning law, not a product of marginal warnings or a renamed posterior probability.",
+      "prerequisites": [
+        "Read umbrella #134, parent #117, and its latest handoff; coordinate with existing owners. Follow current main AGENTS.md.",
+        "Read the pinned source contracts; open PR inputs are not merged proof premises until independently reviewed at their stated scope."
+      ],
+      "deliverables": [
+        "For every original warning category, prove the joint event and integrand bounds with the complete fermion body and source factors; account for overlapping witnesses, Haar factors, hard flags, forced copies, rare-set support weights, and explicit late-entry inequalities. Give an admission test valid for effective inputs, not just the bare ratio-three block.",
+        "Publish a proof or scoped obstruction, exact assumptions, constants, dependency interface, source declarations, finite negative controls where applicable, and a signed review; record actual Lean build/declaration status separately."
+      ],
+      "acceptance": [
+        "An exact source-pointed invoice for each forced category, with positive reserve and volume/level quantifiers. Conditional on a precise effective input norm is allowed at this stage; the global all-scale claim is excluded.",
+        "Separate scope review against the frozen criterion; preserve original sources, normalization, thermal and cutoff quantifiers."
+      ],
+      "excluded_claims": [
+        "No automatic official milestone credit; no claim of complete UV induction, continuum limit or external verification from a local or conditional result."
+      ],
+      "depends_on": [],
+      "source_commit": "8a3955f7e378c1e7779e4e9123f4a83a8ce63e84",
+      "sources": [
+        {
+          "ref": "cfdabc5d342474f46eaf425c24367afaa7c2d2e3",
+          "path": "n1/research/october_recovery_20261125/ROUTE.md"
+        },
+        {
+          "ref": "b1ad828db63243a62941cc7416fe970710ffc654",
+          "path": "n1/milestones/catalog.md"
+        },
+        {
+          "ref": "a901387556ac578738baa8c5e0c5360bcc865656",
+          "path": "n1/research/october_route_20261125/w5_soul_step/conditional_measure/determinant_gauge/local_pfaffian_reweight_and_invoice.md"
+        },
+        {
+          "ref": "cfdabc5d342474f46eaf425c24367afaa7c2d2e3",
+          "path": "n1/research/october_recovery_20261125/04_large_field.md"
+        }
+      ],
+      "file_scope": [
+        "n1/research/cliff40_20261126/08/"
+      ],
+      "issue_number": 142
+    },
+    {
+      "id": "cliff40-09",
+      "title": "Cliff40 09: Exact conditional chart activity identity: Rep/Intake",
+      "milestone": "C15",
+      "route": "wilson_majorana",
+      "priority": 2,
+      "entry_level": false,
+      "summary": "Build the actual chart identity for the modified law rho_k f_k with complete retained source numerator and denominator; target the missing W5 equation (41).",
+      "prerequisites": [
+        "Read umbrella #134, parent #119, and its latest handoff; coordinate with existing owners. Follow current main AGENTS.md.",
+        "Read the pinned source contracts; open PR inputs are not merged proof premises until independently reviewed at their stated scope."
+      ],
+      "deliverables": [
+        "Give exact fine chart activities, near quadratic/path subtraction, support/collar sets, all derivative labels and hard flags, denominator and numerator activities, and explicit Rep/Intake/Target.issue hypotheses for each coefficient. Map every activity to the actual conditional law, including coarse branch weights.",
+        "Publish a proof or scoped obstruction, exact assumptions, constants, dependency interface, source declarations, finite negative controls where applicable, and a signed review; record actual Lean build/declaration status separately."
+      ],
+      "acceptance": [
+        "Coefficientwise exact equality for the original measure and source family plus an explicit, complete list of quantitative prices; prove local supplier prices from tasks 04/07/08. State which remaining connected summation belongs to task 10. A merely formal expansion or positive multiplier is insufficient.",
+        "Separate scope review against the frozen criterion; preserve original sources, normalization, thermal and cutoff quantifiers."
+      ],
+      "excluded_claims": [
+        "No automatic official milestone credit; no claim of complete UV induction, continuum limit or external verification from a local or conditional result."
+      ],
+      "depends_on": [
+        "cliff40-02",
+        "cliff40-04",
+        "cliff40-07",
+        "cliff40-08"
+      ],
+      "source_commit": "8a3955f7e378c1e7779e4e9123f4a83a8ce63e84",
+      "sources": [
+        {
+          "ref": "cfdabc5d342474f46eaf425c24367afaa7c2d2e3",
+          "path": "n1/research/october_recovery_20261125/ROUTE.md"
+        },
+        {
+          "ref": "b1ad828db63243a62941cc7416fe970710ffc654",
+          "path": "n1/milestones/catalog.md"
+        },
+        {
+          "ref": "a901387556ac578738baa8c5e0c5360bcc865656",
+          "path": "n1/research/october_route_20261125/w5_soul_step/conditional_measure/CONTINUE.md"
+        },
+        {
+          "ref": "8014eea95b68db9e201be6f1b2e8929e86e68a15",
+          "path": "n1/research/october_route_20261125/w5_soul_step/gauge/complete_grassmann_cluster_bounds.md"
+        }
+      ],
+      "file_scope": [
+        "n1/research/cliff40_20261126/09/"
+      ],
+      "issue_number": 143
+    },
+    {
+      "id": "cliff40-10",
+      "title": "Cliff40 10: Spatially summable actual conditional connected cumulants",
+      "milestone": "C15",
+      "route": "wilson_majorana",
+      "priority": 1,
+      "entry_level": false,
+      "summary": "Attack the central missing analytic supplier: the connected responses of the actual modified conditional gauge law nu_V, not the unmodified pure-gauge law.",
+      "prerequisites": [
+        "Read umbrella #134, parent #119, and its latest handoff; coordinate with existing owners. Follow current main AGENTS.md.",
+        "Read the pinned source contracts; open PR inputs are not merged proof premises until independently reviewed at their stated scope."
+      ],
+      "deliverables": [
+        "Derive a bound for joint cumulants of supported full Majorana/source amplitudes and all ordered coarse score insertions, summed in the original polynomial direction and connected-support norms. Use the exact same-measure derivative identity; either prove a direct mixing/cumulant theorem or derive the bound from the chart representation of task 09. Quantify all near/far, anchor and forced-restoration slack.",
+        "Publish a proof or scoped obstruction, exact assumptions, constants, dependency interface, source declarations, finite negative controls where applicable, and a signed review; record actual Lean build/declaration status separately."
+      ],
+      "acceptance": [
+        "State an explicit connected-tree/support bound, root/hit summation and all-order factorial estimate with volume-independent level-only constants and a strict numerical smallness margin sufficient for W5 (41). A conditional lemma must list all unproved chart/measure inputs; do not claim actual W5 closure until 09 or equivalent physical suppliers are verified. Fixed-Gaussian alarm estimates and finite-energy ratios alone do not pass.",
+        "Separate scope review against the frozen criterion; preserve original sources, normalization, thermal and cutoff quantifiers."
+      ],
+      "excluded_claims": [
+        "No automatic official milestone credit; no claim of complete UV induction, continuum limit or external verification from a local or conditional result."
+      ],
+      "depends_on": [],
+      "source_commit": "8a3955f7e378c1e7779e4e9123f4a83a8ce63e84",
+      "sources": [
+        {
+          "ref": "cfdabc5d342474f46eaf425c24367afaa7c2d2e3",
+          "path": "n1/research/october_recovery_20261125/ROUTE.md"
+        },
+        {
+          "ref": "b1ad828db63243a62941cc7416fe970710ffc654",
+          "path": "n1/milestones/catalog.md"
+        },
+        {
+          "ref": "a901387556ac578738baa8c5e0c5360bcc865656",
+          "path": "n1/research/october_route_20261125/w5_soul_step/conditional_measure/body_gauge/normalized_conditional_gauge_derivatives.md"
+        },
+        {
+          "ref": "a901387556ac578738baa8c5e0c5360bcc865656",
+          "path": "n1/research/october_route_20261125/w5_soul_step/conditional_measure/CONTINUE.md"
+        },
+        {
+          "ref": "8014eea95b68db9e201be6f1b2e8929e86e68a15",
+          "path": "n1/research/october_route_20261125/w5_soul_step/gauge/complete_grassmann_cluster_bounds.md"
+        }
+      ],
+      "file_scope": [
+        "n1/research/cliff40_20261126/10/"
+      ],
+      "issue_number": 144
+    },
+    {
+      "id": "cliff40-11",
+      "title": "Cliff40 11: Full source-radius transport and near-zero/saturation control",
+      "milestone": "C14",
+      "route": "wilson_majorana",
+      "priority": 2,
+      "entry_level": false,
+      "summary": "Track every original physical source and retained Grassmann coefficient through one actual conditional step; separate local source bounds from terminal normalized integrability.",
+      "prerequisites": [
+        "Read umbrella #134, parent #119, and its latest handoff; coordinate with existing owners. Follow current main AGENTS.md.",
+        "Read the pinned source contracts; open PR inputs are not merged proof premises until independently reviewed at their stated scope."
+      ],
+      "deliverables": [
+        "Give coefficientwise norm transport with original tags, physical field rescalings, all mixed/quadratic contacts, repeated insertion collisions, high-degree saturation, near-zero quartets/topological sectors. Prove the one-step radius loss and a weighted low-mode criterion usable in task 19; keep the complete axial/breaking source identity.",
+        "Publish a proof or scoped obstruction, exact assumptions, constants, dependency interface, source declarations, finite negative controls where applicable, and a signed review; record actual Lean build/declaration status separately."
+      ],
+      "acceptance": [
+        "All original source polynomials at the declared radius are admitted into the next source class on the same mass/curvature domain, with explicit scale factors and no omitted denominator response. Conditional terminal control remains task 19; no fixed-volume finite-source bound is called cutoff uniform.",
+        "Separate scope review against the frozen criterion; preserve original sources, normalization, thermal and cutoff quantifiers."
+      ],
+      "excluded_claims": [
+        "No automatic official milestone credit; no claim of complete UV induction, continuum limit or external verification from a local or conditional result."
+      ],
+      "depends_on": [
+        "cliff40-01",
+        "cliff40-04",
+        "cliff40-10"
+      ],
+      "source_commit": "8a3955f7e378c1e7779e4e9123f4a83a8ce63e84",
+      "sources": [
+        {
+          "ref": "cfdabc5d342474f46eaf425c24367afaa7c2d2e3",
+          "path": "n1/research/october_recovery_20261125/ROUTE.md"
+        },
+        {
+          "ref": "b1ad828db63243a62941cc7416fe970710ffc654",
+          "path": "n1/milestones/catalog.md"
+        },
+        {
+          "ref": "a901387556ac578738baa8c5e0c5360bcc865656",
+          "path": "n1/research/october_route_20261125/w5_soul_step/conditional_measure/operator/open_covariance_supplier.md"
+        },
+        {
+          "ref": "8014eea95b68db9e201be6f1b2e8929e86e68a15",
+          "path": "n1/research/october_route_20261125/w5_soul_step/fermion/connected_majorana_log.md"
+        }
+      ],
+      "file_scope": [
+        "n1/research/cliff40_20261126/11/"
+      ],
+      "issue_number": 145
+    },
+    {
+      "id": "cliff40-12",
+      "title": "Cliff40 12: Interacting soul extraction and irrelevant remainder contraction",
+      "milestone": "C15",
+      "route": "wilson_majorana",
+      "priority": 2,
+      "entry_level": false,
+      "summary": "Close the actual conditional logarithm in the retained Grassmann algebra and identify the next effective operator and all induced interactions.",
+      "prerequisites": [
+        "Read umbrella #134, parent #119, and its latest handoff; coordinate with existing owners. Follow current main AGENTS.md.",
+        "Read the pinned source contracts; open PR inputs are not merged proof premises until independently reviewed at their stated scope."
+      ],
+      "deliverables": [
+        "Use the actual connected Majorana and conditional gauge bounds to extract the full mass/kinetic bilinear and the remaining curvature-dependent bilinears, quartics and all higher terms, with derivative/source weights. Prove an irrelevant remainder inequality with strict contraction, controlled forcing and the next gap and reality/positivity tests.",
+        "Publish a proof or scoped obstruction, exact assumptions, constants, dependency interface, source declarations, finite negative controls where applicable, and a signed review; record actual Lean build/declaration status separately."
+      ],
+      "acceptance": [
+        "Every generated coefficient obeys the next-input operator and interaction envelope with explicit constants and original symmetry/axial laws. Check the all-degree connected smallness condition rather than global near-one; demonstrate task 03's admission test, or give exact failure. No physical one-step closure before body and source interfaces are joined.",
+        "Separate scope review against the frozen criterion; preserve original sources, normalization, thermal and cutoff quantifiers."
+      ],
+      "excluded_claims": [
+        "No automatic official milestone credit; no claim of complete UV induction, continuum limit or external verification from a local or conditional result."
+      ],
+      "depends_on": [
+        "cliff40-03",
+        "cliff40-05",
+        "cliff40-10",
+        "cliff40-11"
+      ],
+      "source_commit": "8a3955f7e378c1e7779e4e9123f4a83a8ce63e84",
+      "sources": [
+        {
+          "ref": "cfdabc5d342474f46eaf425c24367afaa7c2d2e3",
+          "path": "n1/research/october_recovery_20261125/ROUTE.md"
+        },
+        {
+          "ref": "b1ad828db63243a62941cc7416fe970710ffc654",
+          "path": "n1/milestones/catalog.md"
+        },
+        {
+          "ref": "8014eea95b68db9e201be6f1b2e8929e86e68a15",
+          "path": "n1/research/october_route_20261125/w5_soul_step/fermion/connected_majorana_log.md"
+        },
+        {
+          "ref": "8014eea95b68db9e201be6f1b2e8929e86e68a15",
+          "path": "n1/research/october_route_20261125/w5_soul_step/gauge/complete_grassmann_cluster_bounds.md"
+        },
+        {
+          "ref": "a901387556ac578738baa8c5e0c5360bcc865656",
+          "path": "n1/research/october_route_20261125/w5_soul_step/conditional_measure/CONTINUE.md"
+        }
+      ],
+      "file_scope": [
+        "n1/research/cliff40_20261126/12/"
+      ],
+      "issue_number": 146
+    },
+    {
+      "id": "cliff40-13",
+      "title": "Cliff40 13: Gauge-invariant physical zero-soft-mass condition and response",
+      "milestone": "B08",
+      "route": "wilson_majorana",
+      "priority": 1,
+      "entry_level": false,
+      "summary": "Give a genuinely interacting gauge-invariant renormalization condition for zero soft gluino mass; connect the RG mass coordinate to the original physical condition.",
+      "prerequisites": [
+        "Read umbrella #134, parent #120, and its latest handoff; coordinate with existing owners. Follow current main AGENTS.md.",
+        "Read the pinned source contracts; open PR inputs are not merged proof premises until independently reviewed at their stated scope."
+      ],
+      "deliverables": [
+        "Derive the exact finite-physical-scale response, mass/kinetic mixing, complete Ward/source/contact identities, and estimates needed for a transverse zero. Address the PR109 two-projection determinant obstruction: either supply missing physical inputs for the original condition or propose and justify an equivalent gauge-invariant condition under frozen B08, not a free pole or bare mass.",
+        "Publish a proof or scoped obstruction, exact assumptions, constants, dependency interface, source declarations, finite negative controls where applicable, and a signed review; record actual Lean build/declaration status separately."
+      ],
+      "acceptance": [
+        "Specify a single condition with its original normalization and actual compact thermal observables, a uniform endpoint/slope or equivalent existence criterion, and a rigorous comparison with the RG coordinate. A conditional root criterion is a bounded deliverable; existence on the coupled trajectory requires task 16.",
+        "Separate scope review against the frozen criterion; preserve original sources, normalization, thermal and cutoff quantifiers."
+      ],
+      "excluded_claims": [
+        "No automatic official milestone credit; no claim of complete UV induction, continuum limit or external verification from a local or conditional result."
+      ],
+      "depends_on": [],
+      "source_commit": "8a3955f7e378c1e7779e4e9123f4a83a8ce63e84",
+      "sources": [
+        {
+          "ref": "cfdabc5d342474f46eaf425c24367afaa7c2d2e3",
+          "path": "n1/research/october_recovery_20261125/ROUTE.md"
+        },
+        {
+          "ref": "b1ad828db63243a62941cc7416fe970710ffc654",
+          "path": "n1/milestones/catalog.md"
+        },
+        {
+          "ref": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9",
+          "path": "n1/research/stage41_ward_20261124/README.md"
+        },
+        {
+          "ref": "cfdabc5d342474f46eaf425c24367afaa7c2d2e3",
+          "path": "n1/research/october_recovery_20261125/14_coupled_shooting.md"
+        }
+      ],
+      "file_scope": [
+        "n1/research/cliff40_20261126/13/"
+      ],
+      "issue_number": 147
+    },
+    {
+      "id": "cliff40-14",
+      "title": "Cliff40 14: Coupled compact-set reset with quantified nonperturbative remainders",
+      "milestone": "C16",
+      "route": "wilson_majorana",
+      "priority": 2,
+      "entry_level": false,
+      "summary": "Supply the two-parameter one-step reset theorem on compact parameter sets with the actual coupled beta/mu/z coordinates, using conditional one-step input bounds without assuming existence of a global trajectory.",
+      "prerequisites": [
+        "Read umbrella #134, parent #120, and its latest handoff; coordinate with existing owners. Follow current main AGENTS.md.",
+        "Read the pinned source contracts; open PR inputs are not merged proof premises until independently reviewed at their stated scope."
+      ],
+      "deliverables": [
+        "Derive quantitative running maps, remainder and continuity/modulus estimates for the coupling, additive relevant mass and wavefunction normalization; prove the coupled reset/shooting hypotheses on a nonempty compact rectangle with correct physical signs and orientation. Formulate interfaces to tasks 12 and 15.",
+        "Publish a proof or scoped obstruction, exact assumptions, constants, dependency interface, source declarations, finite negative controls where applicable, and a signed review; record actual Lean build/declaration status separately."
+      ],
+      "acceptance": [
+        "Explicit endpoint inequalities or equivalent degree/continuation criterion for both tuned bare parameters, uniform bounds on the complete remainder and z, and proof of continuity on the entire compact domain. Mark any input from the interacting one-step theorem as conditional; a chosen logarithmic path or one-loop mass is not a solution.",
+        "Separate scope review against the frozen criterion; preserve original sources, normalization, thermal and cutoff quantifiers."
+      ],
+      "excluded_claims": [
+        "No automatic official milestone credit; no claim of complete UV induction, continuum limit or external verification from a local or conditional result."
+      ],
+      "depends_on": [
+        "cliff40-06",
+        "cliff40-13"
+      ],
+      "source_commit": "8a3955f7e378c1e7779e4e9123f4a83a8ce63e84",
+      "sources": [
+        {
+          "ref": "cfdabc5d342474f46eaf425c24367afaa7c2d2e3",
+          "path": "n1/research/october_recovery_20261125/ROUTE.md"
+        },
+        {
+          "ref": "b1ad828db63243a62941cc7416fe970710ffc654",
+          "path": "n1/milestones/catalog.md"
+        },
+        {
+          "ref": "cfdabc5d342474f46eaf425c24367afaa7c2d2e3",
+          "path": "n1/research/october_recovery_20261125/14_coupled_shooting.md"
+        },
+        {
+          "ref": "cfdabc5d342474f46eaf425c24367afaa7c2d2e3",
+          "path": "n1/research/october_recovery_20261125/05_running_coupling.md"
+        },
+        {
+          "ref": "0d6283ea26755b4393ee75194c68b03fc33a6427",
+          "path": "n1/research/october_rg_inheritance_audit_20261125/work_packet.md"
+        }
+      ],
+      "file_scope": [
+        "n1/research/cliff40_20261126/14/"
+      ],
+      "issue_number": 148
+    },
+    {
+      "id": "cliff40-15",
+      "title": "Cliff40 15: Assemble the same-regulator quantitative one-step theorem",
+      "milestone": "C15",
+      "route": "wilson_majorana",
+      "priority": 3,
+      "entry_level": false,
+      "summary": "Join body, soul, small field, forced sectors, complete source control and extracted parameters in one exact October Wilson–Majorana step on a nonempty common input domain.",
+      "prerequisites": [
+        "Read umbrella #134, parent #119, and its latest handoff; coordinate with existing owners. Follow current main AGENTS.md.",
+        "Read the pinned source contracts; open PR inputs are not merged proof premises until independently reviewed at their stated scope."
+      ],
+      "deliverables": [
+        "Supply a single theorem with exact input/output class and full inequalities, using the certified local conditional source estimates and task 19's conditional normalization interface where needed. Check every next-input parameter, covariance, derivative and source radius, axial breaking and body reality/positivity on the same actual law. Expose any missing hypothesis, including if the frozen C14 gate still requires a global history.",
+        "Publish a proof or scoped obstruction, exact assumptions, constants, dependency interface, source declarations, finite negative controls where applicable, and a signed review; record actual Lean build/declaration status separately."
+      ],
+      "acceptance": [
+        "For each clause of C15, provide one matching assertion with explicit constants and a verified dependency; no unrelated choices of mass domains, gauges or scalar/fermion histories. If task 10 uses an independently sufficient direct route, document whether task 09 is replaced and obtain parent scope approval. C15 full credit is not automatic and requires canonical C14 evidence and separate gate review.",
+        "Separate scope review against the frozen criterion; preserve original sources, normalization, thermal and cutoff quantifiers."
+      ],
+      "excluded_claims": [
+        "No automatic official milestone credit; no claim of complete UV induction, continuum limit or external verification from a local or conditional result."
+      ],
+      "depends_on": [
+        "cliff40-01",
+        "cliff40-02",
+        "cliff40-03",
+        "cliff40-04",
+        "cliff40-05",
+        "cliff40-06",
+        "cliff40-07",
+        "cliff40-08",
+        "cliff40-09",
+        "cliff40-10",
+        "cliff40-11",
+        "cliff40-12",
+        "cliff40-14",
+        "cliff40-19"
+      ],
+      "source_commit": "8a3955f7e378c1e7779e4e9123f4a83a8ce63e84",
+      "sources": [
+        {
+          "ref": "cfdabc5d342474f46eaf425c24367afaa7c2d2e3",
+          "path": "n1/research/october_recovery_20261125/ROUTE.md"
+        },
+        {
+          "ref": "b1ad828db63243a62941cc7416fe970710ffc654",
+          "path": "n1/milestones/catalog.md"
+        },
+        {
+          "ref": "a901387556ac578738baa8c5e0c5360bcc865656",
+          "path": "n1/research/october_route_20261125/w5_soul_step/conditional_measure/CONTINUE.md"
+        },
+        {
+          "ref": "cfdabc5d342474f46eaf425c24367afaa7c2d2e3",
+          "path": "n1/research/october_recovery_20261125/03_norms_induction.md"
+        }
+      ],
+      "file_scope": [
+        "n1/research/cliff40_20261126/15/"
+      ],
+      "issue_number": 149
+    },
+    {
+      "id": "cliff40-16",
+      "title": "Cliff40 16: Existence of the interacting tuned bare trajectory",
+      "milestone": "B08",
+      "route": "wilson_majorana",
+      "priority": 3,
+      "entry_level": false,
+      "summary": "Solve the physical fixed-scale boundary-value problem for beta and the additive Wilson gluino mass using the verified coupled step, rather than imposing a prescribed logarithmic path.",
+      "prerequisites": [
+        "Read umbrella #134, parent #120, and its latest handoff; coordinate with existing owners. Follow current main AGENTS.md.",
+        "Read the pinned source contracts; open PR inputs are not merged proof premises until independently reviewed at their stated scope."
+      ],
+      "deliverables": [
+        "Construct a continuous compact-set family of actual step histories, prove the two-parameter shooting/degree or equivalent theorem with explicit endpoint signs, and select bare parameters for each cutoff at fixed physical coupling and the gauge-invariant zero-soft-mass condition. Prove compatibility with negative-mass locality and source domains and the z-normalization prescription.",
+        "Publish a proof or scoped obstruction, exact assumptions, constants, dependency interface, source declarations, finite negative controls where applicable, and a signed review; record actual Lean build/declaration status separately."
+      ],
+      "acceptance": [
+        "A nonempty interacting tuned family with exact renormalization conditions and uniform quantitative bounds, not just a finite reference root. The selected root must satisfy the original physical condition of task 13, not merely a formal RG coordinate. Document any conditionality before proposing B08/C16 credit.",
+        "Separate scope review against the frozen criterion; preserve original sources, normalization, thermal and cutoff quantifiers."
+      ],
+      "excluded_claims": [
+        "No automatic official milestone credit; no claim of complete UV induction, continuum limit or external verification from a local or conditional result."
+      ],
+      "depends_on": [
+        "cliff40-13",
+        "cliff40-14",
+        "cliff40-15"
+      ],
+      "source_commit": "8a3955f7e378c1e7779e4e9123f4a83a8ce63e84",
+      "sources": [
+        {
+          "ref": "cfdabc5d342474f46eaf425c24367afaa7c2d2e3",
+          "path": "n1/research/october_recovery_20261125/ROUTE.md"
+        },
+        {
+          "ref": "b1ad828db63243a62941cc7416fe970710ffc654",
+          "path": "n1/milestones/catalog.md"
+        },
+        {
+          "ref": "cfdabc5d342474f46eaf425c24367afaa7c2d2e3",
+          "path": "n1/research/october_recovery_20261125/14_coupled_shooting.md"
+        },
+        {
+          "ref": "cfdabc5d342474f46eaf425c24367afaa7c2d2e3",
+          "path": "n1/research/october_recovery_20261125/05_running_coupling.md"
+        },
+        {
+          "ref": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9",
+          "path": "n1/research/stage41_ward_20261124/README.md"
+        }
+      ],
+      "file_scope": [
+        "n1/research/cliff40_20261126/16/"
+      ],
+      "issue_number": 150
+    },
+    {
+      "id": "cliff40-17",
+      "title": "Cliff40 17: All-depth calendar induction and summability in physical units",
+      "milestone": "C17",
+      "route": "wilson_majorana",
+      "priority": 3,
+      "entry_level": false,
+      "summary": "Prove that the actual coupled step can be iterated for arbitrarily many UV steps with level-only constants and no hidden cutoff dependence.",
+      "prerequisites": [
+        "Read umbrella #134, parent #120, and its latest handoff; coordinate with existing owners. Follow current main AGENTS.md.",
+        "Read the pinned source contracts; open PR inputs are not merged proof premises until independently reviewed at their stated scope."
+      ],
+      "deliverables": [
+        "Fix one physical calendar and prove its base case and recurrence for every coupling/mass/z, operator gap, activity norm, derivative reserve, curvature domain, source radius and physical rescaling. Sum accumulated forcing, irrelevant interactions, near/far losses and large-field errors in fixed physical units; check quantifier order for all periods and cutoffs.",
+        "Publish a proof or scoped obstruction, exact assumptions, constants, dependency interface, source declarations, finite negative controls where applicable, and a signed review; record actual Lean build/declaration status separately."
+      ],
+      "acceptance": [
+        "An induction with explicit numerical recurrences or proved analytic bounds, an explicit convergent majorant for every remainder, and the same tuned history as task 16. Fixed-depth examples, a free orbit, or a formal RG identity cannot pass. Report any calendar incompatibility as an obstruction.",
+        "Separate scope review against the frozen criterion; preserve original sources, normalization, thermal and cutoff quantifiers."
+      ],
+      "excluded_claims": [
+        "No automatic official milestone credit; no claim of complete UV induction, continuum limit or external verification from a local or conditional result."
+      ],
+      "depends_on": [
+        "cliff40-15",
+        "cliff40-16"
+      ],
+      "source_commit": "8a3955f7e378c1e7779e4e9123f4a83a8ce63e84",
+      "sources": [
+        {
+          "ref": "cfdabc5d342474f46eaf425c24367afaa7c2d2e3",
+          "path": "n1/research/october_recovery_20261125/ROUTE.md"
+        },
+        {
+          "ref": "b1ad828db63243a62941cc7416fe970710ffc654",
+          "path": "n1/milestones/catalog.md"
+        },
+        {
+          "ref": "cfdabc5d342474f46eaf425c24367afaa7c2d2e3",
+          "path": "n1/research/october_recovery_20261125/03_norms_induction.md"
+        },
+        {
+          "ref": "cfdabc5d342474f46eaf425c24367afaa7c2d2e3",
+          "path": "n1/research/october_recovery_20261125/05_running_coupling.md"
+        },
+        {
+          "ref": "a901387556ac578738baa8c5e0c5360bcc865656",
+          "path": "n1/research/october_route_20261125/w5_soul_step/conditional_measure/CONTINUE.md"
+        }
+      ],
+      "file_scope": [
+        "n1/research/cliff40_20261126/17/"
+      ],
+      "issue_number": 151
+    },
+    {
+      "id": "cliff40-18",
+      "title": "Cliff40 18: Terminal antiperiodic Berezin integral and vacuum subtraction",
+      "milestone": "C18",
+      "route": "wilson_majorana",
+      "priority": 1,
+      "entry_level": false,
+      "summary": "Prove the terminal normalization theorem on an explicitly admitted interacting endpoint class, independently of constructing the entire history.",
+      "prerequisites": [
+        "Read umbrella #134, parent #121, and its latest handoff; coordinate with existing owners. Follow current main AGENTS.md.",
+        "Read the pinned source contracts; open PR inputs are not merged proof premises until independently reviewed at their stated scope."
+      ],
+      "deliverables": [
+        "Use the full antiperiodic finite physical period Dirac reference, its low-mode gap on the chosen terminal gauge domain, and the complete soul logarithm to separate the extensive vacuum and bound the actual signed terminal partition away from zero; account for rough/holonomy/near-zero sectors rather than assuming all backgrounds have the free gap.",
+        "Publish a proof or scoped obstruction, exact assumptions, constants, dependency interface, source declarations, finite negative controls where applicable, and a signed review; record actual Lean build/declaration status separately."
+      ],
+      "acceptance": [
+        "For fixed physical period p obtain an explicit c_p>0 independent of the UV cutoff on the specified endpoint class, or give a precise obstruction and alternate valid normalization mechanism. Retain all Pfaffian signs and scalar factors; positivity of the body, a pointwise free gap or a periodic supertrace assumption is not enough. Applicability to tuned histories is checked later.",
+        "Separate scope review against the frozen criterion; preserve original sources, normalization, thermal and cutoff quantifiers."
+      ],
+      "excluded_claims": [
+        "No automatic official milestone credit; no claim of complete UV induction, continuum limit or external verification from a local or conditional result."
+      ],
+      "depends_on": [],
+      "source_commit": "8a3955f7e378c1e7779e4e9123f4a83a8ce63e84",
+      "sources": [
+        {
+          "ref": "cfdabc5d342474f46eaf425c24367afaa7c2d2e3",
+          "path": "n1/research/october_recovery_20261125/ROUTE.md"
+        },
+        {
+          "ref": "b1ad828db63243a62941cc7416fe970710ffc654",
+          "path": "n1/milestones/catalog.md"
+        },
+        {
+          "ref": "8014eea95b68db9e201be6f1b2e8929e86e68a15",
+          "path": "n1/research/october_route_20261125/w5_soul_step/review/free_reference_bridge.md"
+        },
+        {
+          "ref": "8014eea95b68db9e201be6f1b2e8929e86e68a15",
+          "path": "n1/research/october_route_20261125/w5_soul_step/fermion/connected_majorana_log.md"
+        },
+        {
+          "ref": "6214ef4bd12e1bfae8d15e0c5611489f4ca7ee4f",
+          "path": "n1/research/october_route_20261125/w4_fermion_rg_map/README.md"
+        }
+      ],
+      "file_scope": [
+        "n1/research/cliff40_20261126/18/"
+      ],
+      "issue_number": 152
+    },
+    {
+      "id": "cliff40-19",
+      "title": "Cliff40 19: Complete normalized physical-source integrability",
+      "milestone": "C14",
+      "route": "wilson_majorana",
+      "priority": 2,
+      "entry_level": false,
+      "summary": "Prove the conditional physical-resolution source theorem for any history satisfying the declared local transport and endpoint hypotheses; this is the C14/C18 bridge, not a claim that such an interacting history already exists.",
+      "prerequisites": [
+        "Read umbrella #134, parent #121, and its latest handoff; coordinate with existing owners. Follow current main AGENTS.md.",
+        "Read the pinned source contracts; open PR inputs are not merged proof premises until independently reviewed at their stated scope."
+      ],
+      "deliverables": [
+        "Combine the original full source transport and terminal denominator bound into weighted source coefficient/low-moment estimates at fixed physical resolution, retaining near-zero modes, topological saturation, collision contacts, all source degrees and normalized physical words. Prove cancellation of extensive scalar factors and absence of an uncontrolled exponential-in-volume absolute-to-signed ratio.",
+        "Publish a proof or scoped obstruction, exact assumptions, constants, dependency interface, source declarations, finite negative controls where applicable, and a signed review; record actual Lean build/declaration status separately."
+      ],
+      "acceptance": [
+        "An explicit uniform bound on every admitted normalized physical source family on the same signed measure and mass domain, conditional only on enumerated transport/history and terminal assumptions. Supply a local source-control interface for task 15 without assuming task 17's conclusion; actual all-depth applicability is tested in task 20. No scalar spectator or fixed-mass bound substituted for the full hierarchy.",
+        "Separate scope review against the frozen criterion; preserve original sources, normalization, thermal and cutoff quantifiers."
+      ],
+      "excluded_claims": [
+        "No automatic official milestone credit; no claim of complete UV induction, continuum limit or external verification from a local or conditional result."
+      ],
+      "depends_on": [
+        "cliff40-11",
+        "cliff40-18"
+      ],
+      "source_commit": "8a3955f7e378c1e7779e4e9123f4a83a8ce63e84",
+      "sources": [
+        {
+          "ref": "cfdabc5d342474f46eaf425c24367afaa7c2d2e3",
+          "path": "n1/research/october_recovery_20261125/ROUTE.md"
+        },
+        {
+          "ref": "b1ad828db63243a62941cc7416fe970710ffc654",
+          "path": "n1/milestones/catalog.md"
+        },
+        {
+          "ref": "a901387556ac578738baa8c5e0c5360bcc865656",
+          "path": "n1/research/october_route_20261125/w5_soul_step/conditional_measure/README.md"
+        },
+        {
+          "ref": "8014eea95b68db9e201be6f1b2e8929e86e68a15",
+          "path": "n1/research/october_route_20261125/w5_soul_step/README.md"
+        }
+      ],
+      "file_scope": [
+        "n1/research/cliff40_20261126/19/"
+      ],
+      "issue_number": 153
+    },
+    {
+      "id": "cliff40-20",
+      "title": "Cliff40 20: Same-witness physical closure, acceptance and Lean evidence",
+      "milestone": "B09",
+      "route": "wilson_majorana",
+      "priority": 3,
+      "entry_level": false,
+      "summary": "Audit all seven frozen gates using a single physical Wilson–Majorana trajectory, not a union of incompatible conditional lemmas; integrate the parent W8 and L1 reviews.",
+      "prerequisites": [
+        "Read umbrella #134, parent #122, and its latest handoff; coordinate with existing owners. Follow current main AGENTS.md.",
+        "Read the pinned source contracts; open PR inputs are not merged proof premises until independently reviewed at their stated scope."
+      ],
+      "deliverables": [
+        "Instantiate the complete source and terminal theorems on the actual tuned history; reconcile the quantum chiral/breaking identity, reflection/asymptotic positivity, locality, mass tuning, source rescaling and thermal/whole-space boundary prescriptions. Produce a clause-by-clause matrix for B08 B09 C14–C18 with exact proof SHAs, scope decisions, unresolved assumptions and separate reviewer. Coordinate #123 to formalize key interfaces and replay actual Lean declarations (imports, axioms, build commands, outputs).",
+        "Publish a proof or scoped obstruction, exact assumptions, constants, dependency interface, source declarations, finite negative controls where applicable, and a signed review; record actual Lean build/declaration status separately."
+      ],
+      "acceptance": [
+        "Every acceptance clause is supported on the same witness, with no circular dependency or mixed regulator/calendar; missing clauses remain open. Lean statement-only or finite checks are distinguished from compiled proofs; no sorry/admitted axiom promoted. Submit score changes only through the existing separate scope-review and ledger workflow, and do not claim D/E/F or continuum existence.",
+        "Separate scope review against the frozen criterion; preserve original sources, normalization, thermal and cutoff quantifiers."
+      ],
+      "excluded_claims": [
+        "No automatic official milestone credit; no claim of complete UV induction, continuum limit or external verification from a local or conditional result."
+      ],
+      "depends_on": [
+        "cliff40-15",
+        "cliff40-16",
+        "cliff40-17",
+        "cliff40-18",
+        "cliff40-19"
+      ],
+      "source_commit": "8a3955f7e378c1e7779e4e9123f4a83a8ce63e84",
+      "sources": [
+        {
+          "ref": "cfdabc5d342474f46eaf425c24367afaa7c2d2e3",
+          "path": "n1/research/october_recovery_20261125/ROUTE.md"
+        },
+        {
+          "ref": "b1ad828db63243a62941cc7416fe970710ffc654",
+          "path": "n1/milestones/catalog.md"
+        },
+        {
+          "ref": "0d6283ea26755b4393ee75194c68b03fc33a6427",
+          "path": "n1/research/october_rg_inheritance_audit_20261125/source_contracts.md"
+        },
+        {
+          "ref": "cfdabc5d342474f46eaf425c24367afaa7c2d2e3",
+          "path": "n1/research/october_recovery_20261125/14_coupled_shooting.md"
+        },
+        {
+          "ref": "a901387556ac578738baa8c5e0c5360bcc865656",
+          "path": "n1/research/october_route_20261125/w5_soul_step/conditional_measure/CONTINUE.md"
+        }
+      ],
+      "file_scope": [
+        "n1/research/cliff40_20261126/20/"
+      ],
+      "issue_number": 154
     }
   ]
 }

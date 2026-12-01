@@ -1,0 +1,805 @@
+{
+  "schema_version": "1.0.0",
+  "audit_date_utc": "2026-11-26",
+  "title": "Wilson B08: fixed 100-unit operational proof-coverage map",
+  "human_operator": "Li Botao",
+  "author": "ChatGPT, GPT-6 Astra Pro, audit agent /root/repo_audit",
+  "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "pins": {
+    "main": "aac65b7e7e20d09d761487254c62fb962c06301c",
+    "pr81": "43e9be571916c970549ea327bff3f362dd98b2b1",
+    "pr158": "9e1e1902bcf11ccf742f343225146f2ba6a837b8",
+    "pr163": "6a83c0ae51bc764084a36d3e99eaeb08378e8759",
+    "pr164": "b821052b7fdfa08f2d743ae25e694efef1b0e5fa",
+    "pr53": "471f54bebc784dc7c628d3b9c1695455dbda6077"
+  },
+  "frozen_criterion": {
+    "id": "B08",
+    "official_weight": 1,
+    "official_earned": 0,
+    "official_status": "open",
+    "wilson_total": 40,
+    "source_id": "frozen_b08",
+    "wilson_acceptance": [
+      "Specify a gauge-invariant renormalization condition defining the soft gluino mass and prove the required bare trajectory exists in the interacting theory.",
+      "Control additive tuning and show the critical hopping trajectory stays in a domain where the needed locality and physical-source estimates apply."
+    ],
+    "dependencies": [
+      "B01",
+      "C13",
+      "A09"
+    ]
+  },
+  "interpretation": {
+    "unit": "chosen operational proof-coverage unit",
+    "not_interpretable_as": [
+      "official fractional milestone score",
+      "fraction of proof difficulty",
+      "probability of success",
+      "fraction of time remaining",
+      "number of independent theorems",
+      "numerical distance in a mathematical metric"
+    ],
+    "award_policy": "A leaf earns all of its weight only for its exact stated scope. A completed conditional tool can earn its own weight; its actual physical hypotheses are separately listed and uncredited. Partially supplied physical leaves remain at zero until the listed complete acceptance is satisfied.",
+    "weight_freeze": "All category and leaf weights are fixed before accepting new results from the present continuation. Future work may change credited units only; any weight revision must publish a separate version and recompute both old and new baselines.",
+    "dependency_policy": "Leaves are coupled obligations. Adding their weights is an accounting convention and does not linearize their mathematical difficulty.",
+    "verification_policy": "Internal AI proof reviews and exact finite replays are attributed as such. No human referee, formal proof assistant or complete B08 acceptance is claimed."
+  },
+  "baseline": {
+    "weight_total": 100,
+    "credited_operational_units": 36,
+    "uncredited_operational_units": 64,
+    "merged_foundation_units": 20,
+    "inherited_unmerged_units": 3,
+    "recent_unmerged_units": 13,
+    "new_continuation_units_accepted": 0,
+    "official_wilson_total_unchanged": 40
+  },
+  "groups": [
+    {
+      "id": "A",
+      "title": "Physical definition and complete algebra",
+      "weight": 16,
+      "credited_operational_units": 16
+    },
+    {
+      "id": "B",
+      "title": "Finite-period calibration and explicit finite-g supplier",
+      "weight": 10,
+      "credited_operational_units": 6
+    },
+    {
+      "id": "C",
+      "title": "Complete comparison and actual output membership",
+      "weight": 18,
+      "credited_operational_units": 8
+    },
+    {
+      "id": "D",
+      "title": "Coupled interacting critical trajectory",
+      "weight": 36,
+      "credited_operational_units": 6
+    },
+    {
+      "id": "E",
+      "title": "Critical domain and physical soft-mass identification",
+      "weight": 20,
+      "credited_operational_units": 0
+    }
+  ],
+  "leaves": [
+    {
+      "id": "A01",
+      "group": "A",
+      "title": "Original gauge-invariant physical mass condition",
+      "weight": 4,
+      "credited_operational_units": 4,
+      "publication_state": "merged_foundation",
+      "proof_scope": "Definition, not existence",
+      "source_ids": [
+        "terminal_stability",
+        "ward_algebra"
+      ],
+      "acceptance": "Specify the original normalized full-clover six-contraction mass quotient, its thermal regulator and source normalization.",
+      "missing_estimate": "The physical quotient must still be conditioned and have a root on the required coupled trajectory.",
+      "dependencies": []
+    },
+    {
+      "id": "A02",
+      "group": "A",
+      "title": "Original Ward identities and all source contacts",
+      "weight": 4,
+      "credited_operational_units": 4,
+      "publication_state": "merged_foundation",
+      "proof_scope": "Exact full finite-regulator identity",
+      "source_ids": [
+        "ward_algebra"
+      ],
+      "acceptance": "Derive the exact full-source Ward identity with its actual Wilson defect and coincident contacts.",
+      "missing_estimate": "No supersymmetry or vanishing interacting defect is inferred.",
+      "dependencies": []
+    },
+    {
+      "id": "A03",
+      "group": "A",
+      "title": "Complete mass marks and derivatives",
+      "weight": 4,
+      "credited_operational_units": 4,
+      "publication_state": "merged_foundation",
+      "proof_scope": "All-degree exact and norm derivative tool",
+      "source_ids": [
+        "mass_marks"
+      ],
+      "acceptance": "Retain all Majorana variables, complete source coefficients, saturation strata and every mass mark.",
+      "missing_estimate": "The actual repeated density/source functional must enter the required norm domain.",
+      "dependencies": []
+    },
+    {
+      "id": "A04",
+      "group": "A",
+      "title": "Reality of the six physical contractions",
+      "weight": 4,
+      "credited_operational_units": 4,
+      "publication_state": "recent_unmerged_proof",
+      "proof_scope": "Full compact Berezin identity including kernels",
+      "source_ids": [
+        "response",
+        "response_review"
+      ],
+      "acceptance": "Prove reality of the six original contractions and the physical quotient from the full variable change.",
+      "missing_estimate": "No sign, determinant lower bound or transversality follows from reality.",
+      "dependencies": [
+        "A01",
+        "A02"
+      ]
+    },
+    {
+      "id": "B01",
+      "group": "B",
+      "title": "Fixed-period compact first-derivative convergence",
+      "weight": 3,
+      "credited_operational_units": 3,
+      "publication_state": "inherited_unmerged_proof",
+      "proof_scope": "Fixed N; sufficiently small positive bare coupling",
+      "source_ids": [
+        "compact_c1"
+      ],
+      "acceptance": "Prove uniform value and first mass-derivative convergence on the original compact real mass cap at each fixed period.",
+      "missing_estimate": "No named positive coupling threshold or uniformity along growing N.",
+      "dependencies": [
+        "A01"
+      ]
+    },
+    {
+      "id": "B02",
+      "group": "B",
+      "title": "Explicit N42 bracket and unique simple root",
+      "weight": 3,
+      "credited_operational_units": 3,
+      "publication_state": "recent_unmerged_proof",
+      "proof_scope": "Exact interval certificate plus fixed-period analytic transfer",
+      "source_ids": [
+        "guo_n42",
+        "n42_unique",
+        "n42_review"
+      ],
+      "acceptance": "Enclose all original leading modes on the unchanged mass cap, prove endpoint signs, nonzero determinant and positive quotient derivative; transfer by the stated compact first-derivative convergence.",
+      "missing_estimate": "The positive coupling threshold is unspecified; the conclusion is at fixed bare coupling and N=42.",
+      "dependencies": [
+        "B01"
+      ]
+    },
+    {
+      "id": "B03a",
+      "group": "B",
+      "title": "Global action minimum away from all flat configurations",
+      "weight": 1,
+      "credited_operational_units": 0,
+      "publication_state": "open",
+      "proof_scope": "Finite-g supplier: whole compact configuration space",
+      "source_ids": [
+        "guo_finite_g",
+        "guo_noncentral",
+        "guo_annulus"
+      ],
+      "acceptance": "Give an explicit strictly positive Wilson-action lower bound outside a specified tube about the gauge orbit of every flat configuration.",
+      "missing_estimate": "An explicit distance-to-all-flats versus plaquette-action estimate. Excluding only sixteen central charts is insufficient.",
+      "dependencies": [
+        "B01"
+      ]
+    },
+    {
+      "id": "B03b",
+      "group": "B",
+      "title": "Actual local action, density and minor derivative constants",
+      "weight": 1,
+      "credited_operational_units": 0,
+      "publication_state": "open_with_partial_inputs",
+      "proof_scope": "Finite-g supplier: quantitative local integrands",
+      "source_ids": [
+        "guo_finite_g",
+        "guo_haar"
+      ],
+      "acceptance": "Supply compatible explicit chart radii and action, rooted density, complete vacuum/source-minor and mass-derivative bounds sufficient to bound the annular integrand errors.",
+      "missing_estimate": "Central Haar radius and density error are supplied; full common-radius action and complete minor derivative constants are not.",
+      "dependencies": [
+        "B01"
+      ]
+    },
+    {
+      "id": "B03c",
+      "group": "B",
+      "title": "Complete regular-flat atlas and cone-core remainder",
+      "weight": 1,
+      "credited_operational_units": 0,
+      "publication_state": "open_with_partial_inputs",
+      "proof_scope": "Finite-g supplier: complete integration cover",
+      "source_ids": [
+        "guo_finite_g",
+        "guo_tube",
+        "guo_annulus"
+      ],
+      "acceptance": "Give a finite actual cover with overlap/coverage constants, Haar Jacobians, regular normal estimates and quantitative central cone-core errors.",
+      "missing_estimate": "Uniform exact-flat normal floors and one actual Haar tube exist; a quantified full near-flat cover and core remainder do not.",
+      "dependencies": [
+        "B03b"
+      ]
+    },
+    {
+      "id": "B03d",
+      "group": "B",
+      "title": "Named positive coupling threshold for signed Ward errors",
+      "weight": 1,
+      "credited_operational_units": 0,
+      "publication_state": "open",
+      "proof_scope": "Finite-g supplier: final original signed quotient",
+      "source_ids": [
+        "guo_finite_g",
+        "n42_unique"
+      ],
+      "acceptance": "Compose all constants with one positive physical vacuum floor into a numerical g interval carrying all six value errors and the derivative errors needed for uniqueness.",
+      "missing_estimate": "A common vacuum-relative error supplier and explicit positive g threshold; no substitution of an absolute ensemble or independent channel normalization.",
+      "dependencies": [
+        "B03a",
+        "B03b",
+        "B03c"
+      ]
+    },
+    {
+      "id": "C01",
+      "group": "C",
+      "title": "Complete canonical norm to original Ward comparison",
+      "weight": 4,
+      "credited_operational_units": 4,
+      "publication_state": "merged_foundation",
+      "proof_scope": "Conditional theorem only",
+      "source_ids": [
+        "comparison"
+      ],
+      "acceptance": "Derive explicit original signed amplitude and mass-derivative errors from complete density and source norm hypotheses.",
+      "missing_estimate": "Verify those hypotheses for the actual repeatedly blocked output.",
+      "dependencies": [
+        "A01",
+        "A03"
+      ]
+    },
+    {
+      "id": "C02",
+      "group": "C",
+      "title": "Terminal determinant, endpoint, slope and root stability theorem",
+      "weight": 4,
+      "credited_operational_units": 4,
+      "publication_state": "merged_foundation",
+      "proof_scope": "Conditional theorem only",
+      "source_ids": [
+        "terminal_stability"
+      ],
+      "acceptance": "Give explicit sufficient determinant, endpoint, derivative and backward-graph stability margins for the original physical quotient.",
+      "missing_estimate": "Supply physical margins and domain hypotheses on the coupled trajectory.",
+      "dependencies": [
+        "C01"
+      ]
+    },
+    {
+      "id": "C03",
+      "group": "C",
+      "title": "Actual transported-source/reference dictionary",
+      "weight": 5,
+      "credited_operational_units": 0,
+      "publication_state": "open",
+      "proof_scope": "Physical supplier, not formal conversion",
+      "source_ids": [
+        "comparison",
+        "response",
+        "issue104"
+      ],
+      "acceptance": "Prove exact matching or quantitative errors between actual transported complete physical sources and the chosen terminal reference, including contacts and compensators.",
+      "missing_estimate": "The exact formal coordinate identities do not prove membership or matching for the physical RG outputs.",
+      "dependencies": [
+        "A02",
+        "C01"
+      ]
+    },
+    {
+      "id": "C04",
+      "group": "C",
+      "title": "Actual repeated density and source norm membership",
+      "weight": 5,
+      "credited_operational_units": 0,
+      "publication_state": "open",
+      "proof_scope": "All required cutoffs and blocking depths",
+      "source_ids": [
+        "comparison",
+        "issue104",
+        "current_zeros"
+      ],
+      "acceptance": "Prove that every actual complete density/source output lies in the norm domain used by the comparison theorem, uniformly on the declared critical strip.",
+      "missing_estimate": "A cutoff-compatible full physical norm estimate retaining signed normalization, all source degrees and small-mode sectors.",
+      "dependencies": [
+        "C01"
+      ]
+    },
+    {
+      "id": "D01",
+      "group": "D",
+      "title": "Complete response at fixed output coupling",
+      "weight": 6,
+      "credited_operational_units": 6,
+      "publication_state": "recent_unmerged_proof",
+      "proof_scope": "Exact identities and explicitly conditional response interface",
+      "source_ids": [
+        "response",
+        "response_review"
+      ],
+      "acceptance": "Derive the full beta/mass mixed response, normalized quotient chain rule and Jacobian, including source/contact/reference derivatives.",
+      "missing_estimate": "Actual physical determinant and mixed transversality estimates remain separate open obligations.",
+      "dependencies": [
+        "A01",
+        "A03",
+        "A04"
+      ]
+    },
+    {
+      "id": "D02a",
+      "group": "D",
+      "title": "Actual physical Ward determinant conditioning",
+      "weight": 3,
+      "credited_operational_units": 0,
+      "publication_state": "open",
+      "proof_scope": "Required coupled interacting interval",
+      "source_ids": [
+        "terminal_stability",
+        "response",
+        "ordered_obstruction"
+      ],
+      "acceptance": "Bound the original normalized Ward determinant away from zero in the relevant physical scaling on the required coupled strip.",
+      "missing_estimate": "A positive physical lower bound; the ordered positive limit is not uniform on the zero-centered logarithmic sequence.",
+      "dependencies": [
+        "C03",
+        "C04",
+        "D01"
+      ]
+    },
+    {
+      "id": "D02b",
+      "group": "D",
+      "title": "Actual complete mixed transversality",
+      "weight": 3,
+      "credited_operational_units": 0,
+      "publication_state": "open",
+      "proof_scope": "Derivative at fixed output coupling",
+      "source_ids": [
+        "response"
+      ],
+      "acceptance": "Bound the complete fixed-output mass-response residual relative to the actual Ward determinant with a strict margin.",
+      "missing_estimate": "Control the beta response, output-coupling Jacobian and all marked source/contact terms together.",
+      "dependencies": [
+        "D01",
+        "D02a"
+      ]
+    },
+    {
+      "id": "D02c",
+      "group": "D",
+      "title": "Actual coupled endpoint faces",
+      "weight": 2,
+      "credited_operational_units": 0,
+      "publication_state": "open",
+      "proof_scope": "Same physical condition and normalizer",
+      "source_ids": [
+        "response",
+        "guo_finite_g"
+      ],
+      "acceptance": "Prove opposite physical mass faces and the necessary output-coupling faces on one admitted two-parameter domain.",
+      "missing_estimate": "No current fixed-bare-coupling N42 bracket evaluates the required output-coupling faces.",
+      "dependencies": [
+        "D02a",
+        "D02b"
+      ]
+    },
+    {
+      "id": "D03",
+      "group": "D",
+      "title": "Actual complete nonlinear coupled renormalization map",
+      "weight": 6,
+      "credited_operational_units": 0,
+      "publication_state": "open",
+      "proof_scope": "Interacting physical output, including higher fermion degree",
+      "source_ids": [
+        "response",
+        "issue104",
+        "issue147"
+      ],
+      "acceptance": "Construct and bound the actual joint coupling/mass step with the full density, sources, contacts and induced higher-fermion terms.",
+      "missing_estimate": "Conditional algebra or a quadratic truncation cannot supply this map.",
+      "dependencies": [
+        "C03",
+        "C04"
+      ]
+    },
+    {
+      "id": "D04",
+      "group": "D",
+      "title": "Coupled mass-zero shooting on the prescribed sequence",
+      "weight": 8,
+      "credited_operational_units": 0,
+      "publication_state": "open",
+      "proof_scope": "Fixed physical output; every required cutoff",
+      "source_ids": [
+        "response",
+        "issue104",
+        "issue147",
+        "necessary_mass"
+      ],
+      "acceptance": "Solve the simultaneous output-coupling and original physical mass conditions at every required cutoff on the prescribed physical running sequence.",
+      "missing_estimate": "An admitted negative additive mass strip with actual face and Jacobian estimates, not a fixed-period ordered root.",
+      "dependencies": [
+        "D02a",
+        "D02b",
+        "D02c",
+        "D03"
+      ]
+    },
+    {
+      "id": "D05",
+      "group": "D",
+      "title": "All-depth compatible backward trajectory and domain",
+      "weight": 8,
+      "credited_operational_units": 0,
+      "publication_state": "open",
+      "proof_scope": "Uniform cutoff and blocking compatibility",
+      "source_ids": [
+        "terminal_stability",
+        "issue104"
+      ],
+      "acceptance": "Prove all backward solutions stay within the required domains and form one compatible trajectory as the cutoff is removed.",
+      "missing_estimate": "Uniform backward-map and complete-output bounds for every required depth.",
+      "dependencies": [
+        "D03",
+        "D04"
+      ]
+    },
+    {
+      "id": "E01",
+      "group": "E",
+      "title": "Signed normalization and full physical sources at shifted mass",
+      "weight": 6,
+      "credited_operational_units": 0,
+      "publication_state": "open_with_partial_inputs",
+      "proof_scope": "Actual tuned negative-mass strip",
+      "source_ids": [
+        "signed_normalization",
+        "current_zeros",
+        "necessary_mass"
+      ],
+      "acceptance": "Supply original signed normalization and complete physical-source estimates strong enough for the comparison domain along the shifted trajectory.",
+      "missing_estimate": "The existing volume-dependent sign ratio and absolute hopping-current estimates do not yet close the desired normalized physical source norms.",
+      "dependencies": [
+        "C04",
+        "D04"
+      ]
+    },
+    {
+      "id": "E02",
+      "group": "E",
+      "title": "Locality and full source domain along the actual critical trajectory",
+      "weight": 8,
+      "credited_operational_units": 0,
+      "publication_state": "open_with_partial_inputs",
+      "proof_scope": "Frozen B08 Wilson clause",
+      "source_ids": [
+        "collar",
+        "response",
+        "issue104"
+      ],
+      "acceptance": "Prove every tuned output remains in the locality and physical-source domain used by the interacting construction.",
+      "missing_estimate": "Bare m=0 collar decay is a useful ingredient; transport through the shifted complete nonlinear trajectory remains unpaid.",
+      "dependencies": [
+        "D04",
+        "D05",
+        "E01"
+      ]
+    },
+    {
+      "id": "E03",
+      "group": "E",
+      "title": "Match physical mass zero to the full renormalized soft-mass coefficient",
+      "weight": 6,
+      "credited_operational_units": 0,
+      "publication_state": "open",
+      "proof_scope": "Exact physical normalization; full local output",
+      "source_ids": [
+        "response",
+        "issue147"
+      ],
+      "acceptance": "Prove the original physical mass condition identifies the renormalized soft-gluino-mass coefficient under the actual joint blocking, retaining induced higher-fermion terms and physical N normalization.",
+      "missing_estimate": "Prove the source/reference comparison and residual bounds required for N times the dimensionless Ward mass to vanish; a zero named coordinate alone does not establish this.",
+      "dependencies": [
+        "C03",
+        "D04",
+        "D05"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "frozen_b08",
+      "commit": "b1ad828db63243a62941cc7416fe970710ffc654",
+      "path": "n1/milestones/catalog.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b1ad828db63243a62941cc7416fe970710ffc654/n1/milestones/catalog.md",
+      "label": "Frozen B08 acceptance",
+      "publication_state": "merged_foundation"
+    },
+    {
+      "id": "ward_algebra",
+      "commit": "aac65b7e7e20d09d761487254c62fb962c06301c",
+      "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/aac65b7e7e20d09d761487254c62fb962c06301c/n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "label": "Full physical Wilson current and Ward identity",
+      "publication_state": "merged_foundation",
+      "git_blob_sha": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5"
+    },
+    {
+      "id": "mass_marks",
+      "commit": "aac65b7e7e20d09d761487254c62fb962c06301c",
+      "path": "n1/research/stage41_ward_20261124/mass_marks/complete_mass_mark_bounds.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/aac65b7e7e20d09d761487254c62fb962c06301c/n1/research/stage41_ward_20261124/mass_marks/complete_mass_mark_bounds.md",
+      "label": "Complete mass marks",
+      "publication_state": "merged_foundation",
+      "git_blob_sha": "be6aca4101d45a3e0580ba484cd4b27219efadf1"
+    },
+    {
+      "id": "comparison",
+      "commit": "aac65b7e7e20d09d761487254c62fb962c06301c",
+      "path": "n1/research/stage41_ward_20261124/sources/canonical_norm_ward_comparison.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/aac65b7e7e20d09d761487254c62fb962c06301c/n1/research/stage41_ward_20261124/sources/canonical_norm_ward_comparison.md",
+      "label": "Complete canonical norm to physical Ward comparison",
+      "publication_state": "merged_foundation",
+      "git_blob_sha": "199a36e0716d3f4803c012cdbc018e0fbc19f637"
+    },
+    {
+      "id": "terminal_stability",
+      "commit": "aac65b7e7e20d09d761487254c62fb962c06301c",
+      "path": "n1/research/stage41_ward_20261124/mass/terminal_ward_root_stability.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/aac65b7e7e20d09d761487254c62fb962c06301c/n1/research/stage41_ward_20261124/mass/terminal_ward_root_stability.md",
+      "label": "Original Ward condition and conditional terminal root theorem",
+      "publication_state": "merged_foundation",
+      "git_blob_sha": "84eda33e5ca98db9aefcb8361030e9efc2cc6ecb"
+    },
+    {
+      "id": "ordered_obstruction",
+      "commit": "aac65b7e7e20d09d761487254c62fb962c06301c",
+      "path": "n1/research/stage41_ward_20261124/mass/ordered_limit_separation.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/aac65b7e7e20d09d761487254c62fb962c06301c/n1/research/stage41_ward_20261124/mass/ordered_limit_separation.md",
+      "label": "Quantitative ordered/simultaneous separation",
+      "publication_state": "merged_foundation",
+      "git_blob_sha": "dd2e4c2235934d39fe77fcbc179fa676a7e36273"
+    },
+    {
+      "id": "compact_c1",
+      "commit": "43e9be571916c970549ea327bff3f362dd98b2b1",
+      "path": "n1/research/wilson_compact_ward_root/README.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/43e9be571916c970549ea327bff3f362dd98b2b1/n1/research/wilson_compact_ward_root/README.md",
+      "label": "Fixed-period compact mass-derivative convergence",
+      "publication_state": "inherited_unmerged_proof"
+    },
+    {
+      "id": "response",
+      "commit": "9e1e1902bcf11ccf742f343225146f2ba6a837b8",
+      "path": "n1/research/cliff40_20261126/13/coupled_physical_response.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9e1e1902bcf11ccf742f343225146f2ba6a837b8/n1/research/cliff40_20261126/13/coupled_physical_response.md",
+      "label": "Reality and complete two-parameter physical response",
+      "publication_state": "recent_unmerged_proof"
+    },
+    {
+      "id": "response_review",
+      "commit": "9e1e1902bcf11ccf742f343225146f2ba6a837b8",
+      "path": "n1/research/cliff40_20261126/13/independent_curvature_agent_review.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9e1e1902bcf11ccf742f343225146f2ba6a837b8/n1/research/cliff40_20261126/13/independent_curvature_agent_review.md",
+      "label": "Distinct AI review of original coupled physical response",
+      "publication_state": "recent_unmerged_review"
+    },
+    {
+      "id": "guo_n42",
+      "commit": "6a83c0ae51bc764084a36d3e99eaeb08378e8759",
+      "path": "n1/research/shaoyang-verified-evidence-20261126/B08/README.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/6a83c0ae51bc764084a36d3e99eaeb08378e8759/n1/research/shaoyang-verified-evidence-20261126/B08/README.md",
+      "label": "Guo's complete leading N42 bracket",
+      "publication_state": "recent_unmerged_proof",
+      "git_blob_sha": "5af4648fad48a2dc569b458527e5c1ca02fabbda"
+    },
+    {
+      "id": "guo_finite_g",
+      "commit": "6a83c0ae51bc764084a36d3e99eaeb08378e8759",
+      "path": "n1/research/shaoyang-verified-evidence-20261126/B08/ward_finite_g_remainder.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/6a83c0ae51bc764084a36d3e99eaeb08378e8759/n1/research/shaoyang-verified-evidence-20261126/B08/ward_finite_g_remainder.md",
+      "label": "Exact finite-g relative budget and supplier obligations",
+      "publication_state": "recent_unmerged_conditional_tool",
+      "git_blob_sha": "619a715d3c80fb0a9a220b9971e1135f16f4b06e"
+    },
+    {
+      "id": "guo_haar",
+      "commit": "6a83c0ae51bc764084a36d3e99eaeb08378e8759",
+      "path": "n1/research/shaoyang-verified-evidence-20261126/B08/ward_rooted_haar_density.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/6a83c0ae51bc764084a36d3e99eaeb08378e8759/n1/research/shaoyang-verified-evidence-20261126/B08/ward_rooted_haar_density.md",
+      "label": "Central rooted Haar determinant and injectivity",
+      "publication_state": "recent_unmerged_partial_supplier",
+      "git_blob_sha": "9187c536dd63d9e0e77bc46791c252daa0917f88"
+    },
+    {
+      "id": "guo_noncentral",
+      "commit": "6a83c0ae51bc764084a36d3e99eaeb08378e8759",
+      "path": "n1/research/shaoyang-verified-evidence-20261126/B08/ward_noncentral_complement.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/6a83c0ae51bc764084a36d3e99eaeb08378e8759/n1/research/shaoyang-verified-evidence-20261126/B08/ward_noncentral_complement.md",
+      "label": "Noncentral flat obstruction and local gap",
+      "publication_state": "recent_unmerged_partial_supplier",
+      "git_blob_sha": "9f9f56f112464fc8cf97d79e804fd61584529658"
+    },
+    {
+      "id": "guo_tube",
+      "commit": "6a83c0ae51bc764084a36d3e99eaeb08378e8759",
+      "path": "n1/research/shaoyang-verified-evidence-20261126/B08/ward_regular_tube_exponent.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/6a83c0ae51bc764084a36d3e99eaeb08378e8759/n1/research/shaoyang-verified-evidence-20261126/B08/ward_regular_tube_exponent.md",
+      "label": "One genuine regular flat Haar tube",
+      "publication_state": "recent_unmerged_partial_supplier",
+      "git_blob_sha": "f88f773951d7b4536c2449990f3558a356f5f626"
+    },
+    {
+      "id": "guo_annulus",
+      "commit": "6a83c0ae51bc764084a36d3e99eaeb08378e8759",
+      "path": "n1/research/shaoyang-verified-evidence-20261126/B08/ward_flat_annulus_stratification.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/6a83c0ae51bc764084a36d3e99eaeb08378e8759/n1/research/shaoyang-verified-evidence-20261126/B08/ward_flat_annulus_stratification.md",
+      "label": "Uniform normal gap on the exact annular flat family",
+      "publication_state": "recent_unmerged_partial_supplier",
+      "git_blob_sha": "64b6b1d3c535358a6ebc4eb4f7f0a1e8e6521475"
+    },
+    {
+      "id": "n42_unique",
+      "commit": "b821052b7fdfa08f2d743ae25e694efef1b0e5fa",
+      "path": "n1/research/stage41_ward_20261124/guo_n42_uniqueness/README.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b821052b7fdfa08f2d743ae25e694efef1b0e5fa/n1/research/stage41_ward_20261124/guo_n42_uniqueness/README.md",
+      "label": "Unique simple N42 original Ward root",
+      "publication_state": "recent_unmerged_proof"
+    },
+    {
+      "id": "n42_review",
+      "commit": "b821052b7fdfa08f2d743ae25e694efef1b0e5fa",
+      "path": "n1/research/stage41_ward_20261124/guo_n42_uniqueness/independent_review.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b821052b7fdfa08f2d743ae25e694efef1b0e5fa/n1/research/stage41_ward_20261124/guo_n42_uniqueness/independent_review.md",
+      "label": "Independent exact N42 replay and scope review",
+      "publication_state": "recent_unmerged_review"
+    },
+    {
+      "id": "collar",
+      "commit": "b821052b7fdfa08f2d743ae25e694efef1b0e5fa",
+      "path": "n1/research/cliff40_20261126/10/guo_collar_locality/README.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b821052b7fdfa08f2d743ae25e694efef1b0e5fa/n1/research/cliff40_20261126/10/guo_collar_locality/README.md",
+      "label": "Complete bare-collar support and spatial decay",
+      "publication_state": "recent_unmerged_proof_outside_full_B08_domain"
+    },
+    {
+      "id": "signed_normalization",
+      "commit": "471f54bebc784dc7c628d3b9c1695455dbda6077",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_anchored_normalization.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/471f54bebc784dc7c628d3b9c1695455dbda6077/n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_anchored_normalization.md",
+      "label": "Actual negative-mass signed normalization bound",
+      "publication_state": "unmerged_partial_physical_input",
+      "git_blob_sha": "3a94f9986c3f5e8003512ba86f95ce37564d8ed6"
+    },
+    {
+      "id": "current_zeros",
+      "commit": "471f54bebc784dc7c628d3b9c1695455dbda6077",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_current_zeros.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/471f54bebc784dc7c628d3b9c1695455dbda6077/n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_current_zeros.md",
+      "label": "Absolute-ensemble hopping-current zero integrability",
+      "publication_state": "unmerged_partial_physical_input",
+      "git_blob_sha": "fb9471ce4f61733a8fdfe42b663508a0423416d5"
+    },
+    {
+      "id": "necessary_mass",
+      "commit": "471f54bebc784dc7c628d3b9c1695455dbda6077",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/necessary_mass_for_supercharges.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/471f54bebc784dc7c628d3b9c1695455dbda6077/n1/research/october_ym_majorana_20261124/wilson/signed_window/necessary_mass_for_supercharges.md",
+      "label": "Necessary negative additive mass for a nontrivial physical supersymmetric reconstruction",
+      "publication_state": "unmerged_conditional_obstruction",
+      "git_blob_sha": "70e990c0f61d7a4a6322b09f439fdf6c503e69e2"
+    },
+    {
+      "id": "necessary_mass_review",
+      "commit": "471f54bebc784dc7c628d3b9c1695455dbda6077",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/necessary_mass_for_supercharges_review.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/471f54bebc784dc7c628d3b9c1695455dbda6077/n1/research/october_ym_majorana_20261124/wilson/signed_window/necessary_mass_for_supercharges_review.md",
+      "label": "Separate review of necessary mass obstruction",
+      "publication_state": "unmerged_scope_review",
+      "git_blob_sha": "7adb695b6771da0a52ab590ab59daa8065816bbf"
+    },
+    {
+      "id": "issue104",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/104",
+      "label": "Active B08 parent and exact unresolved physical inputs",
+      "publication_state": "open_issue"
+    },
+    {
+      "id": "issue147",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/147",
+      "label": "Physical zero-soft-mass condition and response task",
+      "publication_state": "open_issue"
+    },
+    {
+      "id": "pr163",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/163",
+      "head": "6a83c0ae51bc764084a36d3e99eaeb08378e8759",
+      "publication_state": "open_pull_request"
+    },
+    {
+      "id": "pr164",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/164",
+      "head": "b821052b7fdfa08f2d743ae25e694efef1b0e5fa",
+      "publication_state": "open_pull_request"
+    },
+    {
+      "id": "pr53",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/53",
+      "head": "471f54bebc784dc7c628d3b9c1695455dbda6077",
+      "publication_state": "open_pull_request"
+    }
+  ],
+  "future_review_candidates": [
+    {
+      "leaf_id": "B03a",
+      "maximum_new_units": 1,
+      "status": "not_yet_credited",
+      "description": "A separately reviewed explicit action lower bound outside a stated tube about every gauge-equivalent flat configuration can satisfy this bounded supplier leaf. It does not by itself satisfy B03b, B03c or B03d."
+    }
+  ],
+  "excluded_credit": [
+    {
+      "source_ids": [
+        "guo_haar",
+        "guo_noncentral",
+        "guo_tube",
+        "guo_annulus"
+      ],
+      "reason": "Substantial partial numerical supplier inputs are recorded under B03b/B03c but do not yet satisfy the full supplier leaves."
+    },
+    {
+      "source_ids": [
+        "signed_normalization",
+        "current_zeros"
+      ],
+      "reason": "Actual negative-mass and current-zero estimates are recorded, but the necessary full normalized physical source domain is not closed."
+    },
+    {
+      "source_ids": [
+        "collar"
+      ],
+      "reason": "Complete bare-walk decay contributes to C15/locality, but does not alone satisfy the tuned interacting critical-domain leaf E02."
+    },
+    {
+      "source_ids": [
+        "necessary_mass"
+      ],
+      "reason": "A conditional necessary restriction narrows admissible mass trajectories; it does not construct one."
+    }
+  ]
+}

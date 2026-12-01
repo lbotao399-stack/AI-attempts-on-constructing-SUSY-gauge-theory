@@ -1,0 +1,164 @@
+# Independent source review: Ground commutativity
+
+Decision: accepted after three editorial corrections. The complete operator argument agrees with the indicated source bodies. This is a bounded source and mathematical review, not a new Lean execution or verification of all upstream analytic inputs.
+
+Reviewer: ChatGPT, GPT-6 Astra Pro, `/root/ym_proof_understanding`. Author: `/root/pure_ym_replay`. Task: `october-pure-reproduction`, issue #112.
+
+## Frozen artifacts
+
+| Artifact | SHA-256 |
+|---|---|
+| `understanding/ground_commutativity_derivation.md` | `3c1bb91fa9f29332523ce4ab27a254b7387745a74a0136046248951fbbd041e1` |
+| `understanding/ground_commutativity_source_registry.json` | `f96cf6b04ad57fe2f467af4ffd1b4bf6a7acdd4b450f34b19d374825f7ab06f6` |
+
+Source pins: `yang-mills-group/YM@b379615f559643d30b49fb2e05e1efb83d755fc8`, `submissions/openai-20261028`; original archive `yang-mills-group/OpenAI-YM-20261028@3456e5e75cf8d4cd558955a5c7638fba2d68f464`.
+
+The independent checker result is `ground_commutativity_registry_independent_result.json`: **PASS, 13 source files, 67 exact declaration entries, 13 original-archive byte comparisons, 40 registry references**. Its 38 definition/contract and 29 source-body classifications are the author's inspection categories. The checker validates source bytes, declaration tokens and recorded references; it does not infer or verify a formal dependency graph.
+
+## 1. Whole labels and the precise orthogonal hypothesis
+
+Read `Euclid/Stress.lean: Rotation, label, Oriented`, `Space/Orthogonal.lean: Ortho`, `Space/Index.lean: Axis, timeAxis, Signed`, and `Ground/Lean.lean: rotate, rotated, trans`.
+
+The source `Oriented` hypothesis is
+\[
+\forall n,\ \forall v:\mathrm{Fin}\,n\to S.\mathrm{Tag},\
+\forall x\in\mathrm{conf}\,n,\ \forall K:\mathrm{Ortho},\qquad
+S.\mathrm{useAt}\ S\ (\mathrm{Points.move}\ K\ x)
+ (R.\mathrm{label}\ K\circ v)
+=S.\mathrm{useAt}\ S\ x\ v.
+\]
+Here `Ortho` is the real matrix unitary group on `Fin 4`, hence the full orthogonal group. The source time/axis-0 exchange is an admissible member; no determinant-\(1\) restriction appears.
+
+The actual complete-word transformation is
+\[
+\mathrm{rotate}\ w\ R\ K
+=w.\mathrm{map}\left(
+p\mapsto
+\left(\mathrm{Ortho.move}\ K\ p.1,\
+ \mathrm{Ward.expose}(R.\mathrm{label}\ K
+      (S.\mathrm{classTokens}\ p.2))\right)\right).
+\]
+Thus every label is transformed through the actual quotient-label and exposure maps. `trans` obtains both distinctness and equality of the complete expectations. The derivation preserves this full action.
+
+## 2. Two ordered trains, with the same limit parameter
+
+Read the entire bodies of `Ground/Permute.lean: whirl, alter, same_up, switch_ax, boundOrder, exchanges` and the exact contracts/bodies of `Ground/Moments.lean: flight, Car, line, all, starU, arcs`.
+
+`alter` uses both
+\[
+\mathrm{line}\ q,\qquad
+\mathrm{line}\bigl(v.\mathrm{map}(\mathrm{world}\ Y\ R\ h\ K)\bigr),
+\]
+together with `q.Perm v`. `arcs` provides eventual distinctness of the complete flattened words. The source permutation law and full label covariance give eventual equality at the same integer \(n\); uniqueness of limits supplies the equality of ordered operator moments. There is no assertion that the permuted train is ordered before rotation.
+
+In `same_up` the displacements are exactly
+\[
+G(i).2(n)=n\,i.\mathrm{val}\,x.
+\]
+For \(i<j\), both relevant gaps are
+\[
+n(j.\mathrm{val}-i.\mathrm{val})x(\mathrm{timeAxis}),
+\qquad
+n(j.\mathrm{val}-i.\mathrm{val})
+  (\mathrm{Ortho.move}\ k\ x)(\mathrm{timeAxis}).
+\]
+The two stated strict positive factors are sufficient, and both are used.
+
+For `exchanges` the four whole-word cars are
+\[
+A=W\,0\,0\,x,\quad B=W\,1\,2\,y,\quad
+C=W\,2\,1\,w,\quad D=W\,3\,3\,z.
+\]
+The source signed swap has no flips and satisfies
+\[
+(\mathrm{Ortho.move}\ k.\mathrm{ortho}\ p)(\mathrm{timeAxis})
+=p(0).
+\]
+
+| Ordered original pair | Gap | Ordered pair after the middle exchange and common rotation | Gap |
+|---|---:|---|---:|
+| \(A,B\) | \(n\) | \(A,C\) | \(n\) |
+| \(A,C\) | \(2n\) | \(A,B\) | \(2n\) |
+| \(A,D\) | \(3n\) | \(A,D\) | \(3n\) |
+| \(B,C\) | \(n\) | \(C,B\) | \(n\) |
+| \(B,D\) | \(2n\) | \(C,D\) | \(2n\) |
+| \(C,D\) | \(n\) | \(B,D\) | \(n\) |
+
+All twelve displayed gaps tend to positive infinity. For the source vector
+\[
+v=\mathrm{basis}(\mathrm{timeAxis})+\mathrm{basis}(0),
+\]
+both time values in `same_up` equal \(1\). The two source equalities therefore give exactly
+\[
+\mathrm{stage}\ P\ [x,y,w,z]
+=\mathrm{stage}\ P\ [x,w,y,z].
+\]
+
+## 3. Complete matrix elements and the adjoint orientation
+
+Read `Ground/Permute.lean: gens`, `Ground/Compress.lean: M, X, standing, overline, spots, almost, slim, full`, and `Euclid/Words.lean: reflect, reflectedPoint, twoSides`. Also checked the `Phase/Mixture.lean` definitions of the ground operator space, vacuum, generator set and algebra.
+
+The reflection includes the whole-word reversal, label conjugation and signed reflection of positions and labels. The exact complete adjoint used by `gens` is
+\[
+\begin{aligned}
+&\left(M\,P\
+ (\mathrm{reflect}\ j.\mathrm{val}\ \mathrm{timeAxis}\mathbin{+\!+}[])
+ (\mathrm{twoSides}\ j.\mathrm{property}\
+      (\mathrm{air}\ \mathrm{timeAxis}).\mathrm{property})\right).\mathrm{val}\\
+&\qquad=
+\left((M\,P\,j.\mathrm{val}\,j.\mathrm{property}.1).\mathrm{val}\right)^*.
+\end{aligned}
+\]
+`slim` with the empty word and the exact empty-word slab identity supply it. Because the inner product is linear in its second argument, moving this adjoint gives the source order
+\[
+[\mathrm{reflected}\ j,\ u,\ v,\ i],
+\]
+then `exchanges` gives
+\[
+[\mathrm{reflected}\ j,\ v,\ u,\ i].
+\]
+These descriptions refer to the exact complete reflected core word displayed above. Moving the same adjoint back yields equality of matrix elements of the full products
+\[
+(M\,P\,u.\mathrm{val}\,u.\mathrm{property})
+(M\,P\,v.\mathrm{val}\,v.\mathrm{property})
+\quad\text{and}\quad
+(M\,P\,v.\mathrm{val}\,v.\mathrm{property})
+(M\,P\,u.\mathrm{val}\,u.\mathrm{property})
+\]
+between arbitrary complete positive-word vacuum vectors.
+
+The source performs the finite linear-combination extensions in both arguments explicitly and then applies the dense range and continuous equalizer. The derivation correctly preserves this density hypothesis and obtains equality of the full bounded operators, not only equality of their vacuum values.
+
+## 4. Generators, stars and both closure extensions
+
+Read the complete bodies of `Ground/Permute.lean: star_mem, adjunction` and `OS/Slabs.lean: mirrorsSlab, blank, adjoints`. Checked `Ground/Spectrum.lean: resolution` at its exact commutativity call.
+
+`spots` identifies each actual slab generator with the corresponding `M`. `star_mem` uses the same slab width and the complete raised/reflected word:
+\[
+\operatorname{star}(P.\mathrm{atom}(w,d))
+=P.\mathrm{atom}(\mathrm{opposite}\ \mathrm{timeAxis}\ d\ w,d).
+\]
+`mirrorsSlab` supplies the same slab condition. No self-adjointness assertion about an individual generator is required.
+
+The source local
+\[
+U=\mathrm{StarAlgebra.adjoin}\ \mathbb C\ P.\mathrm{generators}
+\]
+is commutative by the two actual hypotheses passed to `isMulCommutative_adjoin`: generator-generator and generator-adjoint commutation. The note's closure argument is valid in the bounded-operator norm topology:
+
+1. For each fixed \(y\in U\), continuity extends \(xy=yx\) from \(x\in U\) to every \(x\) in the closure.
+2. For each such fixed \(x\), continuity extends the same equality from \(y\in U\) to every \(y\) in the closure.
+
+`U.commSemiringTopologicalClosure` implements this conclusion. The source definition of `P.algebra` is exactly this closure. `resolution` subsequently installs its commutative C-star algebra instance using the same `adjunction` theorem.
+
+## 5. Changes and retained boundary
+
+Only the following editorial corrections were made, with the author's agreement:
+
+- `Ground.Moments.arcs` was corrected to `Ground.arcs`; `Moments` is a filename, not its namespace. The matching descriptive frontier annotation in the source registry now reads `Ground.arcs (Ground/Moments.lean)`; exact declaration records and supplier references were unchanged, and the independent checker was rerun.
+- Two literal LaTeX `\!left(` sequences were corrected to `\!\left(`.
+
+The derivation's mathematical equations and hypothesis set were unchanged.
+
+The accepted scope still imports the construction of the chamber and slabs, `Steady` and its `Ground.inert` supplier, the dense complete-word span, and the full analytic proof supplying `arcs`. Reading interfaces and selected supplying bodies here does not close all of these transitive estimates. No new character selection, separability assumption, or reduction of the physical field/source family is introduced.
+

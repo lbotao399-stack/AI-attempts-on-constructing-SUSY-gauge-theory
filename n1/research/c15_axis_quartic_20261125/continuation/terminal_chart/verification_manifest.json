@@ -1,0 +1,23 @@
+{
+  "author": "ChatGPT GPT-6 Astra Pro, coordinating agent",
+  "certificate_sha256": "1f3798dd80f7bed9bdd227f59df9d9b982b9dff479c41aff2adb5736d506459f",
+  "distinct_ai_reviewer": "ChatGPT GPT-6 Astra Pro, quartic_reference_review",
+  "executed_command": "python3 -I -B next45_curved/verify_curved_terminal_chart.py",
+  "finite_scope": "1296 complete actual kernel path products, 5184 independent matrix entries, 1378 noncommuting pairs, rational constants. Not a Pfaffian sign or uniformity proof.",
+  "human_operator": "Li Botao",
+  "input_commit": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+  "mathematical_scope": "Full signed conditional reference and all original source coefficients on the stated finite-volume complex terminal chart.",
+  "milestone_point_delta": 0,
+  "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "reviewed_files": {
+    "README.md": "269993809a9bffba4974a8d38c50dbe62f35793f",
+    "curved_terminal_certificate.json": "33dd57c5fd32e4db6867cc4e949bcbb79bf05efe",
+    "curved_terminal_signed_chart.md": "7393260a915653af83a6896678583831439034ec",
+    "independent_review.md": "0ac09f7b30c20b8b70673417106baf6017df4fe4",
+    "verify_curved_terminal_chart.py": "23fc7f2e2c2c3736b2cf8edc04112eafccadb0b1"
+  },
+  "source_blobs": {
+    "continuation/grouped_history_complement.md": "1a8c3ae8c26ab2b3ebcdd6bb74a28cb717da6775",
+    "continuation/signed_flat_terminal_history.md": "b8c87287c1b823318bc032c92e5e1958da97e252"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "coupled_shape": [
+    640,
+    61
+  ],
+  "coupled_rank": 59,
+  "full_adjoint_shape": [
+    6624,
+    68
+  ],
+  "full_adjoint_rank": 65,
+  "anchored_inverse_absolute_row_sum_maximum": "13/48",
+  "anchored_inverse_diagonal_maximum": "3/32",
+  "mass_squared_norm_constant": "1/24",
+  "gram_block_sizes": [
+    9,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    2,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "matrix_data_sha256": "d764b4eadc5c9ef924071cbf3c12ba7a6dfe71b490fd34d5cbd46619e97e9720"
+}
+All exact identities and negative controls passed; certificate bytes match.

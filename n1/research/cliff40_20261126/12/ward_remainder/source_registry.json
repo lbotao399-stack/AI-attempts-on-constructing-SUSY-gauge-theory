@@ -1,0 +1,117 @@
+{
+  "schema": "ward-remainder-sources-v1",
+  "date_utc": "2026-11-26",
+  "human_operator": "Li Botao",
+  "actual_ai_system": "ChatGPT, GPT-6 Astra Pro, odd_calendar agent",
+  "issue": 146,
+  "route": "Wilson-Majorana",
+  "frozen_gate": "C15",
+  "branch": "work/146-148-ward-coercivity",
+  "parent_pr": 167,
+  "parent_head": "9ce8a0d8426c15488b61b60059a7ffa06b4021a0",
+  "original_main": "aac65b7e7e20d09d761487254c62fb962c06301c",
+  "prior_coefficient_science": "3c92ebe98b97760e2f42b88dafa5c57f697938cb",
+  "sources": [
+    {
+      "ref": "aac65b7e7e20d09d761487254c62fb962c06301c",
+      "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "use": "Physical full odd variation, charge/source normalization and thermal seam.",
+      "git_blob_sha1": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/aac65b7e7e20d09d761487254c62fb962c06301c/n1/research/stage30_20261124/wilson/ward/current_and_ward.md"
+    },
+    {
+      "ref": "aac65b7e7e20d09d761487254c62fb962c06301c",
+      "path": "n1/research/stage30_20261124/wilson/ward/verify_wilson_ward.py",
+      "use": "Literal full four-spinor Clifford and charge matrices.",
+      "git_blob_sha1": "a5831d4dfdcbe37edbee9756490558128f055de7",
+      "sha256": "2d722ccbda0497d001a94faa5a1bcaaa582d559d701004260a112516d3e96d14",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/aac65b7e7e20d09d761487254c62fb962c06301c/n1/research/stage30_20261124/wilson/ward/verify_wilson_ward.py"
+    },
+    {
+      "ref": "aac65b7e7e20d09d761487254c62fb962c06301c",
+      "path": "n1/research/stage40_connected_20261124/extraction/full_covariant_extraction.md",
+      "use": "Section1 complete canonical analytic/rooted norm and coarse-site support convention only; its conditional atomwise-invariance premise is not imported.",
+      "git_blob_sha1": "2ff0d75d66f53abe8429c9195b546c42ab13ce0f",
+      "sha256": "20637569cccf2c3aa7f9eea6b9de489fa7ac4c443279cacfd4d4006833e23e79",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/aac65b7e7e20d09d761487254c62fb962c06301c/n1/research/stage40_connected_20261124/extraction/full_covariant_extraction.md"
+    },
+    {
+      "ref": "aac65b7e7e20d09d761487254c62fb962c06301c",
+      "path": "n1/research/stage40_connected_20261124/extraction/full_output_finite_cutoff_extraction.md",
+      "use": "Accepted complete C13 extraction, Cayley chart, remainder(12), small-torus remainder(18), entire original sources.",
+      "git_blob_sha1": "3b701c067fb09af299a58fd8208c081eb902c5f2",
+      "sha256": "3ef84c463be370d739b21aef26412a9b0c14f8bbe191482236544132ecc2b219",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/aac65b7e7e20d09d761487254c62fb962c06301c/n1/research/stage40_connected_20261124/extraction/full_output_finite_cutoff_extraction.md"
+    },
+    {
+      "ref": "aac65b7e7e20d09d761487254c62fb962c06301c",
+      "path": "n1/research/stage40_connected_20261124/extraction/complete_reference_budget.md",
+      "use": "Actual local-staircase branch complete constant epsilon_full,E(g), equation(23), with no extra stationary-Haar or stationary-Hessian determinant.",
+      "git_blob_sha1": "df080d3215284ae1e0144d6dcb069a76c1ad977f",
+      "sha256": "6983b096a9eddd2fa345a4931e0ba2bf1e7ca17d9cc5db01a831fd88c6d9f9d2",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/aac65b7e7e20d09d761487254c62fb962c06301c/n1/research/stage40_connected_20261124/extraction/complete_reference_budget.md"
+    },
+    {
+      "ref": "aac65b7e7e20d09d761487254c62fb962c06301c",
+      "path": "n1/research/stage40_connected_20261124/compact/complete_coarse_analytic_first_step.md",
+      "use": "Actual complete first Wilson block, all compact fine configurations, nonempty domain, complete primitive bounds and analytic output.",
+      "git_blob_sha1": "2a30e6661cc2cf4fd015b340323c1e6dc43bcd1a",
+      "sha256": "2d72ffa5115452185d55bddc58d651ffed883659c31911128124906e9b609a62",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/aac65b7e7e20d09d761487254c62fb962c06301c/n1/research/stage40_connected_20261124/compact/complete_coarse_analytic_first_step.md"
+    },
+    {
+      "ref": "aac65b7e7e20d09d761487254c62fb962c06301c",
+      "path": "n1/research/stage40_connected_20261124/quartic/finite_collar_gaussian_coefficients.md",
+      "use": "Section7 equation(34)-(35): admitted factor-two activity ball has complete connected output norm at most sigma/2.",
+      "git_blob_sha1": "1f0e625693f842cdef3f0a2b27ca57b67e67e798",
+      "sha256": "25ab366193bb2c85245a9d5148848317a30eff34add95af3dcfba84fd08bc44f",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/aac65b7e7e20d09d761487254c62fb962c06301c/n1/research/stage40_connected_20261124/quartic/finite_collar_gaussian_coefficients.md"
+    },
+    {
+      "ref": "aac65b7e7e20d09d761487254c62fb962c06301c",
+      "path": "n1/research/stage40_connected_20261124/extraction/cover_templates_and_bulk_jets.md",
+      "use": "First-step-only full coefficient cover comparison, displacement moments and finite-volume/winding tails.",
+      "git_blob_sha1": "3ff20beb76acd33692f4183f245df5f404adf714",
+      "sha256": "81c4565f2ea9dbc3c71250737c0d224b72f984f2acbfd95be3434da1940e040d",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/aac65b7e7e20d09d761487254c62fb962c06301c/n1/research/stage40_connected_20261124/extraction/cover_templates_and_bulk_jets.md"
+    },
+    {
+      "ref": "3c92ebe98b97760e2f42b88dafa5c57f697938cb",
+      "path": "n1/research/cliff40_20261126/12/ward_coercivity/full_ward_coefficient_conditioning.md",
+      "use": "Prior complete68 coefficient theorem, exact response conventions and the remainder supplier needed in equation(21).",
+      "git_blob_sha1": "c5becadfb32b4119e1158c45cb244470913acc68",
+      "sha256": "b7886bb52232c7c5fdad8db794c163e31f5ff8a39f9fa57ec62fd448d2f37853",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/3c92ebe98b97760e2f42b88dafa5c57f697938cb/n1/research/cliff40_20261126/12/ward_coercivity/full_ward_coefficient_conditioning.md"
+    }
+  ],
+  "nonduplication_comparisons_not_proof_premises": [
+    {
+      "pr": 164,
+      "commit": "f0f07b0b6490e98152d8af00b6ee3eeb6829008b",
+      "path": "n1/research/stage41_ward_20261124/joint_rg_ward_20261126/ward/kernel_derivative_bound.md",
+      "git_blob_sha1": "328e090b6f96e4b49fe33e90480c5396bb6c7d32",
+      "distinction": "Bounds differentiated fermionic kernel operators and C10 odd contacts; not the complete C13 remainder-to-prescribed-Ward supplier."
+    },
+    {
+      "pr": 165,
+      "commit": "25b71b7cffbc795edf5401a4dc8baea2329053b1",
+      "path": "n1/research/cliff40_20261126/15/supersymmetry/block_transport/ward_transport.md",
+      "git_blob_sha1": "67983d3f990df4b91a9234e6fdbd87fb66c54e48",
+      "distinction": "Transports complete Ward functionals and records induced comparison costs; not a rooted analytic bound for the already extracted C13 remainder."
+    },
+    {
+      "pr": 166,
+      "commit": "fe36a1e907970591eebf7bf74ef593c8575279b0",
+      "path": "n1/research/cliff40_20261126/15/joint_defect/marked_local_ward_closure.md",
+      "git_blob_sha1": "c862f27858151db14696a90bbcac6e6bcba6c1a0",
+      "distinction": "Marked connected theorem assumes its complete marked activity prices; this packet derives its specific prescribed remainder price from the accepted analytic output norm."
+    }
+  ],
+  "excluded_claims": [
+    "No later-depth physical admission or all-depth cover theorem.",
+    "No bound on the induced-versus-prescribed Ward comparison or normalized conditional law derivative.",
+    "No smallness or strict contraction inferred from a finite complete upper bound.",
+    "No score, criterion, route status, physical source or regulator change."
+  ]
+}

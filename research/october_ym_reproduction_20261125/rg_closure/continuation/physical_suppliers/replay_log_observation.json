@@ -1,0 +1,24 @@
+{
+  "error_lines": [],
+  "last_twelve_lines": [
+    "✔ [10924/10943] Built YM.SectorNext.LARGE_FIELD_REMAINDERS.Absorb (3.1s)",
+    "✔ [10925/10944] Built YM.Further.GAUSSIAN_SCALAR_LEDGER.Entries (10s)",
+    "✔ [10926/10944] Built YM.UVNext.FREE_STRESS_CERTIFICATE.Components (19s)",
+    "✔ [10927/10944] Built YM.SectorNext.LARGE_FIELD_REMAINDERS.Grant (13s)",
+    "✔ [10928/10944] Built YM.Further.GAUSSIAN_SCALAR_LEDGER.Hitting (20s)",
+    "✔ [10929/10944] Built YM.Further.GAUSSIAN_SCALAR_LEDGER.Consumers (23s)",
+    "✔ [10930/10948] Built YM.UVNext.FREE_STRESS_CERTIFICATE.Couplings (36s)",
+    "✔ [10931/10948] Built YM.Progress.STATIONARY_SCENES.Entrance (43s)",
+    "✔ [10932/10948] Built YM.UVNext.FREE_STRESS_CERTIFICATE.Samples (76s)",
+    "✔ [10933/10948] Built YM.PhysicalNext.ORDERED_AFFINE_2B.Quote (162s)",
+    "✔ [10934/10948] Built YM.PhysicalNext.ORDERED_AFFINE_2B.Noise (160s)",
+    "✔ [10935/10952] Built YM.UVNext.FREE_STRESS_CERTIFICATE.Low (35s)"
+  ],
+  "log_bytes": 155432,
+  "log_modified_at_utc": "2026-11-25T13:13:47.265853+00:00",
+  "log_sha256_at_observation": "08c5ba04e5fcb0d4dd227f5bc2386a1f94dc8426a89ba95b2439b3f7627029a4",
+  "observed_at_utc": "2026-11-25T13:18:08.365264+00:00",
+  "read_only": true,
+  "source_build_warning_scope": "Warnings in source-build log; no fresh review-module acceptance inferred.",
+  "warning_lines": 47
+}

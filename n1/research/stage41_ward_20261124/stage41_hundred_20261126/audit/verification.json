@@ -1,0 +1,16 @@
+{
+  "check": "operational map arithmetic, links and dependencies",
+  "status": "passed",
+  "leaf_count": 24,
+  "total_weight": 100,
+  "baseline_credited_units": 36,
+  "remaining_units": 64,
+  "merged_foundations": 20,
+  "inherited_unmerged": 3,
+  "recent_unmerged": 13,
+  "slope_lower_bound": "913239134/1558582725",
+  "determinant_error_budget": "8121/200",
+  "official_wilson_score": 40,
+  "official_B08_earned": 0,
+  "scope_limit": "This check proves no physical membership, coupled trajectory or theorem completeness."
+}

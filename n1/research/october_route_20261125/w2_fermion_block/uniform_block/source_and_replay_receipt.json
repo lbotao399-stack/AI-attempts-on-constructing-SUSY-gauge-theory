@@ -1,0 +1,103 @@
+{
+  "author": "ChatGPT, GPT-6 Astra Pro, uniform_block agent",
+  "human_operator": "Li Botao",
+  "independent_reality_replay": {
+    "certificate": {
+      "bytes": 6054,
+      "git_blob": "fa460c1b80671148a9d66835fad95e3876017979",
+      "sha256": "d50dcfbd3278ae4d9d15bb950e1c56d9c717d28fc70849302e39d6c66c628401"
+    },
+    "command": "python3 -I -B verify_reality_sources.py --output body_soul_replay.json",
+    "exit_code": 0,
+    "review": {
+      "bytes": 3474,
+      "git_blob": "ecd339387ce8c08782bbe65f525ee5268305f856",
+      "sha256": "1e5d72e9c0959ca77ba9ee67fca66d2c789e0692ebacd96222cef1769e4f9369"
+    },
+    "script": {
+      "bytes": 15342,
+      "git_blob": "5e65743c86011761751905af5875004bff2d7826",
+      "sha256": "be033e7bfc1d6d6ac2a44ea2643d4911a88a9c020188424418f19ee910f092ca"
+    },
+    "status": "PASS"
+  },
+  "inputs": {
+    "15_majorana_block.md": {
+      "bytes": 53183,
+      "git_blob": "e1a695158d0d8dc34b9537e7fa439afc77c68f79",
+      "sha256": "e22e2acfead29bab1f5a9aa0145ccd5cd23510dc827d647228435cd5062a02f1"
+    },
+    "verify_majorana_block.py": {
+      "bytes": 42961,
+      "git_blob": "5f50e9fbfa458b56abd2bf696fdf4ca9313902a5",
+      "sha256": "ee48c5c4d29de586072ec10fe07db6dd98bb5dcf697a5d2eb45599c558820cc6"
+    }
+  },
+  "new_exact_replay": {
+    "certificate": {
+      "bytes": 5322,
+      "git_blob": "704a35d539011c2fff8a70b46b7178d3078ba83c",
+      "sha256": "1b5eec5832dbee82a52fd9396b4470bc8b725a02ed2d3b9e2f93c8a46ee6efcb"
+    },
+    "command": "python3 -I -B verify_gap_calendar.py --output gap_calendar_certificate.json",
+    "exit_code": 0,
+    "proof": {
+      "bytes": 16832,
+      "git_blob": "63ea5adf6a056187cce8ae06a28c12813acff48f",
+      "sha256": "3e637b025372a704c6f29517ce875401db1a516b51efa5c8ec4d7ffb8064af4d"
+    },
+    "scope": "Exact Fraction finite algebra; general uniform estimates are in the separately reviewed analytic note.",
+    "script": {
+      "bytes": 13169,
+      "git_blob": "f43f1d7e6dbaf4c9b9768b036160480189959af1",
+      "sha256": "059e06edd64a3169ed4531e9f5307e79d46681db81c2c5dba466e3d9ec8e18ad"
+    },
+    "status": "PASS"
+  },
+  "not_proved": [
+    "uniform admission of the actual effective matrix at every substep",
+    "critical mass/root trajectory",
+    "full output Grassmann/source activity norm",
+    "complete interacting RG step",
+    "new milestone score",
+    "Lean verification"
+  ],
+  "original_note15_replay": {
+    "L5_colour_cases": 3,
+    "command": "OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 python3 -I -B inputs/verify15.py",
+    "completion_evidence": "The unchanged script writes its JSON after all assertions including the final Q6 checks. The completed original JSON is retained byte-for-byte. The terminal return object was not retained across context compaction; no separate process exit code is asserted for this run.",
+    "lattice_cases": 8,
+    "maximum_Pfaffian_log_residual": 4.547473508864641e-13,
+    "maximum_Pfaffian_phase_residual": 8.881795961244107e-15,
+    "maximum_Q_covariance_residual": 2.7755575615628914e-17,
+    "maximum_inverse_identity_residual": 5.6621407379568555e-14,
+    "minimum_computed_gap_margin": -2.072127192054296e-15,
+    "numpy": "2.3.5",
+    "operator_cases": 17,
+    "original_base_tolerance": 2e-09,
+    "output": "prior_note15_replay.json",
+    "output_fingerprint": {
+      "bytes": 71244,
+      "git_blob": "8ba6e67e71a6e511d74cf7bdc58a9b53e04b3db5",
+      "sha256": "1932098b7b1c868a3d20e78d4cee2b35962f67f4a9aeb81cb31898e2b2a0f28b"
+    },
+    "scope": "Floating-point finite replay at the original tolerances. It is not an analytic all-field or all-scale proof.",
+    "seconds_total": 516.7,
+    "seed": 20261125,
+    "source_path": "n1/research/october_recovery_20261125/verify_majorana_block.py",
+    "source_unmodified": true,
+    "status": "ALL_ORIGINAL_ASSERTIONS_COMPLETED",
+    "symmetry_cases": 24
+  },
+  "ownership": {
+    "W1": "Issue115 remains with its announced Claude Code owner; reality packet supports W2 and does not claim W1",
+    "publication": "Coordinating root agent integrates under W2; this subagent made no GitHub mutations"
+  },
+  "pins": {
+    "canonical": "82be13a88f2fc0b8f30fa39f2201da0fc538b63f",
+    "polar_PR111": "0d6283ea26755b4393ee75194c68b03fc33a6427",
+    "recovery_PR124": "17afe8b9a789252b287ff4faab11af546ad16052"
+  },
+  "schema": 1,
+  "task": "W2, Issue116"
+}

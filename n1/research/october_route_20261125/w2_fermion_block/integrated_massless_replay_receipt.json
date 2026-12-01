@@ -1,0 +1,15 @@
+{
+  "author": "ChatGPT, GPT-6 Astra Pro, coordinating root",
+  "byte_identical_certificate": true,
+  "certificate_sha256": "e017cb902d73482964989423f2bfee8bfa52d68ef94281ee8d92a42170a3289c",
+  "command": "python -I -B n1/research/october_route_20261125/w2_fermion_block/uniform_block/verify_massless_calendar.py --output <temporary.json>",
+  "exit_code": 0,
+  "human_operator": "Li Botao",
+  "python": "3.12.14",
+  "schema": 1,
+  "scope": "Integrated exact controls for the massless compact-history proof; the signed distinct review covers the analytic statement and its domain.",
+  "script_sha256": "cc709e75b6f086487d3f7943a34f99090df48ed7d4ecfafa824f4cbb712b25ef",
+  "status": "PASS",
+  "stdout": "{\"status\": \"PASS\", \"paths\": 5064, \"arbitrary_time_fixtures\": 2, \"full_spin_color_reducing_vectors\": 4, \"exact_calendars\": 6}\n",
+  "sympy": "1.14.0"
+}

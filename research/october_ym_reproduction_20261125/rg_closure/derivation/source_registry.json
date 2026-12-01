@@ -1,0 +1,416 @@
+{
+  "schema_version": 1,
+  "task": "october-pure-reproduction / Issue 112",
+  "author": "ChatGPT, GPT-6 Astra Pro, rg_closure_derivation",
+  "date": "2026-11-25",
+  "project_input": {
+    "immediate_pr_113": "b2ba9e673f985dfd852b977a58725540593ff1a6",
+    "original_main": "682f6360f0271a86f725d44f710d76970e974520"
+  },
+  "source_pins": {
+    "committee": {
+      "repository": "yang-mills-group/YM",
+      "commit": "b379615f559643d30b49fb2e05e1efb83d755fc8",
+      "submission_path": "submissions/openai-20261028/submission"
+    },
+    "original": {
+      "repository": "yang-mills-group/OpenAI-YM-20261028",
+      "commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+      "submission_path": "."
+    }
+  },
+  "hash_manifest": {
+    "path": "SOURCES.sha256",
+    "sha256": "7b4aefb2b7554495342c87ae9123e3e4137d02f0c03a08ed3eefe5988f4d9329"
+  },
+  "scope": {
+    "document": "absolute_sums_rg_closure.md",
+    "kind": "source-grounded analytic proof reconstruction with explicitly imported physical suppliers",
+    "file_selection": "Only source files explicitly inspected for this derivation; selected declaration anchors, not a lexical inventory.",
+    "checks_prove": "Selected file identity against the recorded SHA256 and each supplied source tree SOURCES.sha256; declaration anchor presence.",
+    "checks_do_not_prove": "Lean elaboration, kernel checking, semantic equivalence of the prose, transitive physical estimates, arbitrary-depth closure, cutoff limits, or repository commit authentication.",
+    "kernel_replayed": false
+  },
+  "files": [
+    {
+      "path": "YM/Lattice/Support.lean",
+      "sha256": "19e62f803b78e583503cab5c5074f1b2b883a5ef6e282eedee409b60eecc1cfe",
+      "declarations": [
+        "covers",
+        "coverNumber"
+      ],
+      "inspection_scope": "definition: connected support covers"
+    },
+    {
+      "path": "YM/RG/Activities.lean",
+      "sha256": "211d39efa8b42d83ac10953da13ff83de8a7540b0555938d6beda2e72563c1ce",
+      "declarations": [
+        "SumBudget",
+        "EBound",
+        "KBound",
+        "Valid"
+      ],
+      "inspection_scope": "interface: full activity validity; only absolute budgets reconstructed"
+    },
+    {
+      "path": "YM/Ac/Tree.lean",
+      "sha256": "f381388e580ae35f5ab93517e01677de1f28bdeea9fa1170695e1c3903776d43",
+      "declarations": [
+        "Hit",
+        "demand",
+        "cover"
+      ],
+      "inspection_scope": "definition and supporting weighted support estimates"
+    },
+    {
+      "path": "YM/Push/ABSOLUTE_SUMS/Basic.lean",
+      "sha256": "1f94157389b4b20e7c19cccbe9b0004e41f209288839eeaba0d3f188ddb7cf95",
+      "declarations": [
+        "budget_of_sum",
+        "budget_degrees_tail"
+      ],
+      "inspection_scope": "analytic summability interface"
+    },
+    {
+      "path": "YM/Push/ABSOLUTE_SUMS/Array.lean",
+      "sha256": "d70f8a4e8d2e58dd4286c39dbfec6e61043dab3e26f39aa490f829dc237dd30b",
+      "declarations": [
+        "budget_assignments",
+        "sigma_tail"
+      ],
+      "inspection_scope": "finite-alphabet to arbitrary-alphabet summability bridge"
+    },
+    {
+      "path": "YM/Push/ABSOLUTE_SUMS/Animals.lean",
+      "sha256": "04aca5c0f6d3f69443097246fdb9d14434db83db99f8f0b690e4a05fb2ee918c",
+      "declarations": [
+        "ballCost",
+        "neighbors_card"
+      ],
+      "inspection_scope": "period-uniform finite ball count"
+    },
+    {
+      "path": "YM/Push/ABSOLUTE_SUMS/Parent.lean",
+      "sha256": "d3c2706c6c9d3275d1c25ee0a2a2d470118edeeed0f3301dbb4d3fc400cdfff4",
+      "declarations": [
+        "Ranked",
+        "substochastic",
+        "children",
+        "fanout",
+        "total_fanout",
+        "parent_fanout"
+      ],
+      "inspection_scope": "reconstructed parent-map factorial identity and row-kernel elimination"
+    },
+    {
+      "path": "YM/Push/ABSOLUTE_SUMS/Weigh.lean",
+      "sha256": "64112a660e104e2e428986c09533734f0028f67035c3836a12b4000ceb663e2c",
+      "declarations": [
+        "currency",
+        "overlapWeight",
+        "stretch",
+        "degreePrice",
+        "fanPrice",
+        "pays_fan",
+        "kernel",
+        "kernel_sum",
+        "trees_afford"
+      ],
+      "inspection_scope": "reconstructed support reserve and exact degree price"
+    },
+    {
+      "path": "YM/Push/ABSOLUTE_SUMS/Forest.lean",
+      "sha256": "321c5829667d8e890ab005df9aada504ea83eac896665f1287ea2a9cc1d67179",
+      "declarations": [
+        "Ready",
+        "ready_pos",
+        "forest_at",
+        "root_at",
+        "overall_paid",
+        "test_hit"
+      ],
+      "inspection_scope": "reconstructed full labelled forest budgets"
+    },
+    {
+      "path": "YM/Push/ABSOLUTE_SUMS/Graph.lean",
+      "sha256": "8bc83aa8b972e0287bc2d37198288ee442723c7417c801d14672be2f97084431",
+      "declarations": [
+        "mass",
+        "interval",
+        "allowed_range",
+        "ranges_allowed",
+        "pay"
+      ],
+      "inspection_scope": "reconstructed signed connected-graph interval cancellation"
+    },
+    {
+      "path": "YM/Push/ABSOLUTE_SUMS/Ursell.lean",
+      "sha256": "dfe0a42906030d4a02de2b93b973884bd4d6d644cdc2e6181871a4161eb88118",
+      "declarations": [
+        "blocked",
+        "pot",
+        "coefficient",
+        "relabel"
+      ],
+      "inspection_scope": "literal occurrence coefficient semantics"
+    },
+    {
+      "path": "YM/Push/ABSOLUTE_SUMS/Clusters.lean",
+      "sha256": "9def1cfc20d0be3ef4b765258ba5dd150fe4ac2f81e8c33ea7e7713d6cf2eda4",
+      "declarations": [
+        "clusters",
+        "atVertex",
+        "Tests",
+        "budget_root",
+        "cluster_at",
+        "cluster_tail",
+        "connected_pay",
+        "log_hit_tail"
+      ],
+      "inspection_scope": "reconstructed all-order factorials and per-site logarithmic tails"
+    },
+    {
+      "path": "YM/Push/ABSOLUTE_SUMS/Partition.lean",
+      "sha256": "fee2bd4b71add8146ff4b0832609aed8609365b1c2b3b8964acef35b5952d619",
+      "declarations": [
+        "allMass",
+        "partition"
+      ],
+      "inspection_scope": "connected-component partition identity"
+    },
+    {
+      "path": "YM/Push/ABSOLUTE_SUMS/Coef.lean",
+      "sha256": "31932db2544009a847c40c9fec9cec6bdfcd8b061cd984d384c01b8cfb694963",
+      "declarations": [
+        "gasRow",
+        "logRow",
+        "discrete",
+        "recurrence"
+      ],
+      "inspection_scope": "reconstructed exact coefficient recurrence"
+    },
+    {
+      "path": "YM/Push/ABSOLUTE_SUMS/FiniteLog.lean",
+      "sha256": "6a119387402ed401998ee2d520aa96feb06ddf914e5c7267fe9a2e5a95542350",
+      "declarations": [
+        "total",
+        "term",
+        "logSum",
+        "absolute_at",
+        "exact_polynomial"
+      ],
+      "inspection_scope": "reconstructed finite-alphabet real logarithm identity"
+    },
+    {
+      "path": "YM/Push/ABSOLUTE_SUMS/Log.lean",
+      "sha256": "045e1e4a4bdf21597fdf63d62a852b05c7fcac8f37378a54f9419cb2bea2c9d4",
+      "declarations": [
+        "finite_log",
+        "actual_values",
+        "price_log"
+      ],
+      "inspection_scope": "reconstructed dominated finite-alphabet limit; support nonemptiness from Hard and Tests"
+    },
+    {
+      "path": "YM/Push/ABSOLUTE_SUMS/Absence.lean",
+      "sha256": "b5a647d35f1b14b3e78f46fcfea3dc78efaefe6f0269b03bb8666ee883483823",
+      "declarations": [
+        "cut",
+        "missing",
+        "restores_log"
+      ],
+      "inspection_scope": "reconstructed compatibility deletion identity"
+    },
+    {
+      "path": "YM/Push/ABSOLUTE_SUMS/Distinct.lean",
+      "sha256": "0a2f60368c5021b30f8513200868da8a9b525f80cdcf85c77912529ba70b5555",
+      "declarations": [
+        "number_weight",
+        "twig_tail",
+        "touch_tail"
+      ],
+      "inspection_scope": "distinct-support numbering factorial bridge"
+    },
+    {
+      "path": "YM/Push/ABSOLUTE_SUMS/Copies.lean",
+      "sha256": "a954d200f75b83159592c752eddd0f308653022c6eea545f2d195c05d1af48e6",
+      "declarations": [
+        "manyW",
+        "card",
+        "tally",
+        "buy_at",
+        "paid",
+        "estimates"
+      ],
+      "inspection_scope": "reconstructed all positive multiplicities and marks"
+    },
+    {
+      "path": "YM/Push/ABSOLUTE_SUMS/Omissions.lean",
+      "sha256": "cfa98870e68853735bc8fd19f56d411ce4f0cdfdfa18000e023b3d129759e060",
+      "declarations": [
+        "grade",
+        "test",
+        "restores",
+        "restore"
+      ],
+      "inspection_scope": "reconstructed combined forced restoration budget"
+    },
+    {
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/OptionCost.lean",
+      "sha256": "2c32800d71945f92bed51fbd27045cf75542adf9bc84c398062f4cae9765e30c",
+      "declarations": [
+        "Target",
+        "relative",
+        "goal"
+      ],
+      "inspection_scope": "physical supplier interface and fixed target inequalities"
+    },
+    {
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Batch.lean",
+      "sha256": "2377965f5dc2e52c83a82eb157d58bae836424dc137940951b1026a3551b6aa3",
+      "declarations": [
+        "Cash",
+        "circulates"
+      ],
+      "inspection_scope": "physical invoice interface; deeper physical estimates imported"
+    },
+    {
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Issue.lean",
+      "sha256": "12e1ad73885c95ecd62f5392c209de6b546a94fdfc38445ef1801e301d6abe36",
+      "declarations": [
+        "GrantBodies",
+        "Invoices",
+        "issue"
+      ],
+      "inspection_scope": "physical invoice and actual-input quantifier interface; full transitive proof imported"
+    },
+    {
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Threshold.lean",
+      "sha256": "07148c40221b4faa413481da8f2cc63fc98d23837c9b662936b9ed2d5e32e2d5",
+      "declarations": [
+        "goods",
+        "gross",
+        "coinPay",
+        "quantum_form",
+        "overture",
+        "mergeScale",
+        "certify"
+      ],
+      "inspection_scope": "physical amplitude budgets and quantitative renewal supplier"
+    },
+    {
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Fire.lean",
+      "sha256": "f859b92cd1598d402d32ae5183a4f59f474469766450b1b6ce73891d5db742b0",
+      "declarations": [
+        "Renewed",
+        "anew"
+      ],
+      "inspection_scope": "physical Ready supplier on every admitted Cash"
+    },
+    {
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Bulkhead.lean",
+      "sha256": "a9675ff67af3d8d228df1ccece35974bcdcb32f85dfbf1443ed777d22f3f8f46",
+      "declarations": [
+        "armK",
+        "stocks",
+        "bulkhead"
+      ],
+      "inspection_scope": "reconstructed literal physical constant 40"
+    },
+    {
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/IssuePlan.lean",
+      "sha256": "8de6a0a98735b32b4cfd6a6ee3a0389727502bd369445a9654da64f18dce5f21",
+      "declarations": [
+        "Expense",
+        "Ledgered",
+        "quotesTogether",
+        "exists_floors",
+        "waits"
+      ],
+      "inspection_scope": "common parameter-order and selected-calendar interface"
+    },
+    {
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Numerics.lean",
+      "sha256": "81eef9c85ca9b939a52b5edff90ce3890c2a943d348b27cffe68c467681034c6",
+      "declarations": [
+        "Rate",
+        "below"
+      ],
+      "inspection_scope": "exact strict-exponent eventual-bound semantics"
+    },
+    {
+      "path": "YM/PhysicalNext/RG_NEXT_COMPLETE_REPEATABLE_NONLINEAR_STEP/Daisy/Solvent.lean",
+      "sha256": "a589b4db04a9212c155b77222eb12090b43c13a6a593b3f434e8142716bec228",
+      "declarations": [
+        "sailUp",
+        "swing",
+        "sailsW"
+      ],
+      "inspection_scope": "physical source-budget definitions and transport supplier"
+    },
+    {
+      "path": "YM/PhysicalNext/RG_NEXT_COMPLETE_REPEATABLE_NONLINEAR_STEP/Daisy/Corral.lean",
+      "sha256": "42d2c14628c53d7097e09973893601c39a64d2749fad463064b7a92b1ab9b5f0",
+      "declarations": [
+        "pledgeA",
+        "pledgeX",
+        "pledgeQ",
+        "Bikes",
+        "stables"
+      ],
+      "inspection_scope": "source-enriched numerical closure and eventual supplier"
+    },
+    {
+      "path": "YM/PhysicalNext/RG_NEXT_COMPLETE_REPEATABLE_NONLINEAR_STEP/Daisy/Rose.lean",
+      "sha256": "86a23c1286e67a20e1f0547f5d90236fc44a6cff342a6c9a1776ea1f1fca39f7",
+      "declarations": [
+        "daisD",
+        "raindance"
+      ],
+      "inspection_scope": "forced source-enriched mark price"
+    },
+    {
+      "path": "YM/MergeProof/Switch.lean",
+      "sha256": "5f7903acfb90173b026f52291463e2fd654b2b293628fe09578ff182ff4426a2",
+      "declarations": [
+        "Paid",
+        "Models",
+        "Bounded"
+      ],
+      "inspection_scope": "full finite source coefficient-majorant interface"
+    },
+    {
+      "path": "YM/MergeProof/Wreath.lean",
+      "sha256": "0e57755606761264a202e2e1605aaef190df3725bfa5c493d5c24b6d4bc615be",
+      "declarations": [
+        "tune",
+        "vote",
+        "votes"
+      ],
+      "inspection_scope": "physical source vote price supplier"
+    },
+    {
+      "path": "YM/MergeProof/Garden.lean",
+      "sha256": "f3dd285611ef9747301072ffb995330169e82877c4f35db8749993cc5bf36f71",
+      "declarations": [
+        "Plot",
+        "accrued",
+        "field"
+      ],
+      "inspection_scope": "source-enriched Ready and exact combined budget"
+    },
+    {
+      "path": "YM/MergeProof/Dreams.lean",
+      "sha256": "0ebba2cb01103afa7d23ca0779290e28657e680521668304fadf2071f7e1a913",
+      "declarations": [
+        "lace",
+        "bold",
+        "fair",
+        "fairs",
+        "lucent",
+        "bright"
+      ],
+      "inspection_scope": "source-enriched repeated log and forced restoration calls"
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "schema": "independent-ward-mass-tail-review-v1",
+  "human_operator": "Li Botao",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/cliff_task_audit",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/odd_calendar",
+  "review_relationship": "Separate internal agent; same model family; not external human or formal verification",
+  "decision": "ACCEPT bounded actual first-step complete C13 remainder first-momentum Ward mass-response tail",
+  "scope": "n1/research/cliff40_20261126/16/ward_mass_tail/",
+  "input_main": "a4d470c9c68d30df6db51bd42ad8749dffe54de9",
+  "mathematical_main": "d7bd2c16ec772371aa3fbef24efab61c61e97b0a",
+  "review": {
+    "bytes": 9118,
+    "sha256": "c2ac1df05c327100de5122372215d2d4e3b9a19f738eeacc5a96ae02bb4f83d0",
+    "git_blob_sha1": "8122b0d6233c0d8d2ae4ee1d95e18455adf98b29"
+  },
+  "author_files": {
+    "CONTINUE.md": {
+      "bytes": 5466,
+      "sha256": "ffbfac3c90e0cf359bc7b55f491017bfdf6c79f0c1e490a9b022624670e811b5",
+      "git_blob_sha1": "459a11e86aa19335563d0c39e36b82027256f11f"
+    },
+    "README.md": {
+      "bytes": 5943,
+      "sha256": "90d5a2e1bbaa49189b83a637816f28e09de3062e12b55b385f1eecd3ceb3a43b",
+      "git_blob_sha1": "3b3b4b34721eea8b7dd828842be86a6b3a7c0341"
+    },
+    "source_registry.json": {
+      "bytes": 7601,
+      "sha256": "7adcd3983153fc5e324efb87677fd80e35288e18e20908e797dcb3ac06413d25",
+      "git_blob_sha1": "3fefd4d037bf3c37f0a7b1c80e4f7c629f1db0b1"
+    },
+    "upstream/full_ward_coefficient_conditioning.md": {
+      "bytes": 29728,
+      "sha256": "b7886bb52232c7c5fdad8db794c163e31f5ff8a39f9fa57ec62fd448d2f37853",
+      "git_blob_sha1": "c5becadfb32b4119e1158c45cb244470913acc68"
+    },
+    "upstream/remainder_response.md": {
+      "bytes": 26219,
+      "sha256": "60e19e282ff5a25fcc295ae04670febb201cfc13b1dedc50f00fbc8fe3898423",
+      "git_blob_sha1": "f11ad5cdfbdfbd51ac6608750f39a60e15b34ca4"
+    },
+    "verify_ward_mass_tail.py": {
+      "bytes": 19578,
+      "sha256": "bd3f11781d78b3647f7b07dfeaa7b1bd769ed01fb8d4a1f5ae7c92e31c0e179f",
+      "git_blob_sha1": "fc372ac0e4b53a3fdaee79359e7e77f516b52d40"
+    },
+    "ward_mass_tail.md": {
+      "bytes": 23804,
+      "sha256": "c47dbce24454e494b38bf2dea5b3554cf54646405a51afa2aa11f53e7b5b846b",
+      "git_blob_sha1": "b76074cd08556c933ce9cc989f2ac9df7c6b0726"
+    },
+    "ward_mass_tail_certificate.json": {
+      "bytes": 7103,
+      "sha256": "124fb37625f855f5e4a562bbad726bf1f3df0410a7bb0f9a0dd63808c74d4cd9",
+      "git_blob_sha1": "ce95c68fb9991f0ce297bea60bcad631f8a47219"
+    }
+  },
+  "replay": {
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "-I",
+      "-B",
+      "/workspace/scratch/7841cc900817/repo/n1/research/cliff40_20261126/16/ward_mass_tail/verify_ward_mass_tail.py",
+      "--check"
+    ],
+    "working_directory": "/workspace/scratch/7841cc900817/repo",
+    "started_utc": "2026-11-26T08:00:14.021925+00:00",
+    "finished_utc": "2026-11-26T08:00:17.248052+00:00",
+    "exit_code": 0,
+    "author_files_unchanged": true,
+    "returned_result": {
+      "result": "byte-identical",
+      "sources": 9,
+      "matched_two_spinor_fixtures": 49320,
+      "thermal_recoveries": 3960,
+      "mass_gram": "24 I_6; full color 72 I_6",
+      "main_and_uniform_constant_residuals": "0",
+      "certificate_sha256": "124fb37625f855f5e4a562bbad726bf1f3df0410a7bb0f9a0dd63808c74d4cd9"
+    }
+  },
+  "independent_before_after_snapshots": true,
+  "replay_log": {
+    "bytes": 301,
+    "sha256": "33a364be8a2c1d478d95faa6160efe1ff4b3eeb85b3678e5a134d67ed0879a6d",
+    "git_blob_sha1": "ed6202b6f2b431b994fa34efb5df90f420c966bd"
+  },
+  "replay_result": {
+    "bytes": 4268,
+    "sha256": "3de0a7859ba73c0e5419156fe6524f09b3f35acf174748f56c148c651ca4dcd3",
+    "git_blob_sha1": "7ccc6a09f9c2b2d3dfde732286c9585e8a835dd2"
+  },
+  "independent_source_check": {
+    "bytes": 5031,
+    "sha256": "def5a288dadef8dc39f34c523d329c82dd22ad6aed8caff8ece1591ab79cda8d",
+    "git_blob_sha1": "f000b6b566a236f57234bda903b13fa85ca79963"
+  },
+  "source_count": 9,
+  "vendored_source_count": 2,
+  "finite_checks_supply_analytic_uniformity": false,
+  "score_or_milestone_change": false,
+  "remaining": [
+    "Original physical current and thermal-parameter comparison",
+    "Complete induced-versus-prescribed variation and kernel contacts",
+    "Physical source normalization, signed denominator and normalized Ward mass slope",
+    "Later-step complete cover and source domains on an admitted interacting history",
+    "Running-coupling faces and joint trajectory; canonical normalization and orientation-odd coefficient remain"
+  ]
+}

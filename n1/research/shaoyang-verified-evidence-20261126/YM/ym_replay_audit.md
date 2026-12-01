@@ -1,0 +1,21 @@
+# Independent October pure-Yang–Mills replay receipt lookup
+
+Read-only scope: issue #112 / draft #113; no execution resumed, no new Lean or Comparator result inferred. Committee repository `yang-mills-group/YM` at `b379615f559643d30b49fb2e05e1efb83d755fc8`; original submission at `yang-mills-group/OpenAI-YM-20261028@3456e5e75cf8d4cd558955a5c7638fba2d68f464`. Independent inspection for Shaoyang Guo by ChatGPT (Dot). No supersymmetric credit claimed.
+
+## Minimum handoff from the already-running owner
+
+1. Retrieve the existing work process's exact `--run-dir` (or its terminal `Results: .../result.json` line). Do not rerun to recover it. The [pinned runner](https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/scripts/verify.py#L137-L181), git blob `6e2b35f3b9231902ffd362c026cd074a54614a7a`, is under **`submissions/openai-20261028/`**, not the committee repository root. The default when no run directory was passed is that subdirectory's `runs/<UTC timestamp>/result.json`. The driver updates it before and after each command. To reproduce only the source inspection: `gh api 'repos/yang-mills-group/YM/contents/submissions/openai-20261028/scripts/verify.py?ref=b379615f559643d30b49fb2e05e1efb83d755fc8' --jq .sha`.
+2. Get that exact `result.json` and its named command logs, with digests. Verify `stage=all`, `status=passed`, and the same run's start/finish, pinned manifest hashes and positive before/after integrity, OS correspondence, `dependency-cache.log`, and successful `submission-build.log` for `lake build WilsonReference WilsonConstruction`. `all --target submission` can produce `stage=all,status=passed` without the other endpoints; the JSON does not record a dedicated target field. Check all **three named commands** and logs rather than using status alone.
+3. Require 43 fresh `review-*.log` outputs and 13 unique named axiom rows from the runner's expected list; permitted set `{propext, Classical.choice, Quot.sound}`, zero warning/error in reviewer modules. Build log warnings for the original source are a separate field. Verify `source_build_present_at_start` independently: `all` does not itself force the original build directory to start empty. Match `commands[].name` to on-disk hashes and exact commands, not just aggregate counts.
+4. Keep the pinned dependency and tool facts distinct: original Lean 4.32.0; Comparator `d03acab154d269c06e60e4de7e4cc85deebff94b` (toolchain 4.34.0), exporter `4e7915201d3f9f04470d9eae002fa695f7cdc589` (4.32.0), their binary hashes and launcher hash. This is the upstream development launcher, not an isolated Landrun or external-kernel run. Verify positive `control-accept.log` (exit 0), and nonzero exits with *matching diagnostics* in `control-statement_mismatch.log`, `control-forbidden_axiom.log`, and `control-definition_mismatch.log`.
+5. Each log below must say both `Your solution is okay!` and `Lean default kernel accepts the solution`, with exit 0. Their endpoints are separately matched to the pinned JSON inputs:
+
+| Command/log stem | Pinned verification JSON | Theorem |
+|---|---|---|
+| `comparator-submission` | `verification/submission.json` | `YangMills.jointExistence` |
+| `comparator-acceptance` | `verification/acceptance.json` | `YMReview.Acceptance.combined_acceptance` |
+| `comparator-ope` | `verification/ope.json` | `YMReview.OPE.constructed` |
+
+## What actually exists in the frozen draft
+
+Draft #113 at `b865b816d77089bfe0c70fb9673bf3d4bbb92c47`: `research/october_ym_reproduction_20261125/replay/official_integrity/result.json` is a standalone integrity pass (9,508 submission and 43 review files, four OS correspondences), **not** the all-stage receipt. Its `replay/bootstrap/status_1716.json` snapshot explicitly says running at 17:16:45.242333 UTC, 2,943 project / 2,937 YM modules, 60 original warnings and zero error lines, with both supplementary queues issuing zero commands. This passive snapshot supplies neither an ETA nor proof of later completion. Historical comparator receipts in the committee repository remain useful comparisons, but are not this freshly run process. Next evidence is the current owner's run-dir artifact path and packet above, not another poll of the old tree or another build.

@@ -89,6 +89,15 @@ Put new results in the packet's declared directory. Shared proof changes,
 `README.md`, the milestone ledger and `verify.py` need an explicit integration
 step, so simultaneous tasks do not overwrite one another.
 
+Since 29 November 2026: one branch and one PR per workstream, with further
+results pushed as commits to that branch (no stacked PR per result). Research
+PRs are merged into `main` after a distinct review or three idle days; merging
+awards no credit, and ledger/catalog/assessment changes go in a separate scoring
+PR. Find existing work through [`n1/research/INDEX.md`](n1/research/INDEX.md);
+closed or condensed PRs are recorded in
+[`docs/archive/`](docs/archive/2026-11-29/README.md) and their heads remain
+available as tags `archive/pr-N`.
+
 ## 4. Lightweight state and handoff / 状态与交接
 
 | Live state | Where to see it |

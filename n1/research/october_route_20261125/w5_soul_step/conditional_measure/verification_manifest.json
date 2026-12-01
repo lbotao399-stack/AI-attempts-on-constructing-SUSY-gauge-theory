@@ -1,0 +1,236 @@
+{
+  "schema_version": 1,
+  "task": "october-route-w5-soul-step / Issue119 continuation",
+  "human_operator": "Li Botao",
+  "AI_system": "ChatGPT, GPT-6 Astra Pro",
+  "input_main": "8a3955f7e378c1e7779e4e9123f4a83a8ce63e84",
+  "input_tree": "aa9831f275b430bb04fd2d9b52bef84f0fca1790",
+  "W2_science_input": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4",
+  "merged_W5_science_input": "8014eea95b68db9e201be6f1b2e8929e86e68a15",
+  "october_archive": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "scientific_claim_scope": "Actual posterior normalized derivatives and bare preconditional locality/reweighting at displayed hypotheses; not full W5 (41), physical mixing, critical trajectory or repeated next-input closure.",
+  "review_type": "Distinct-agent internal AI reviews, same model family; not external human review or formal Lean verification.",
+  "proof_reviews": [
+    {
+      "proof": "odd_ratio_and_complex_tube.md",
+      "author": "coordinating agent",
+      "review": "review/odd_ratio_scope.md",
+      "reviewer": "body_soul"
+    },
+    {
+      "proof": "operator/open_covariance_supplier.md",
+      "author": "uniform_block",
+      "review": "review/open_covariance_scope.md",
+      "reviewer": "coordinating agent"
+    },
+    {
+      "proof": "body_gauge/normalized_conditional_gauge_derivatives.md",
+      "author": "body_soul",
+      "review": "review/conditional_gauge_scope.md",
+      "reviewer": "determinant_rep"
+    },
+    {
+      "proof": "determinant_gauge/local_pfaffian_reweight_and_invoice.md",
+      "author": "determinant_rep",
+      "review": "review/local_pfaffian_scope.md",
+      "reviewer": "uniform_block"
+    }
+  ],
+  "criterion_review": "review/criterion_scope.md",
+  "reproduction": {
+    "command": "python3 -I -B n1/research/october_route_20261125/w5_soul_step/conditional_measure/reproduce.py --output n1/research/october_route_20261125/w5_soul_step/conditional_measure/integrated_replay_receipt.json",
+    "observed_exit_code": 0,
+    "status": "PASS",
+    "python": "3.12.14",
+    "sympy": "1.14.0",
+    "checks": [
+      {
+        "check": "odd_ratio",
+        "script": "verify_odd_ratio_tube.py",
+        "certificate": "odd_ratio_tube_certificate.json",
+        "exit_code": 0,
+        "certificate_byte_identical": true,
+        "certificate_sha256": "b2dc2461c470dcc5ef156884bc5f2291d966b3cdd1b4fd6e96aac83df5771a43",
+        "stdout": "{\n  \"schema_version\": 1,\n  \"result\": \"passed\",\n  \"arithmetic\": \"Python fractions.Fraction; no floating-point tests\",\n  \"finite_scope\": \"Six odd ratios and the listed finite grouping ranges. Exact scalar inequalities only.\",\n  \"excluded_claims\": [\n    \"No finite matrix ensemble or source projection is substituted for the analytic proof.\",\n    \"These controls do not prove a physical calendar, later generated gap, or milestone completion.\"\n  ],\n  \"rows\": [\n    {\n      \"L\": 3,\n      \"B_L\": 27,\n      \"mass_window_and_gamma\": \"1/108\",\n      \"inverse_bound\": \"108\",\n      \"full_oriented_link_radius\": \"1/5184\",\n      \"grouped_power_oriented_link_radius\": \"1/10368\",\n      \"one_minus_rho\": \"1/4665600\",\n      \"exact_binomial_error_check\": \"passed\",\n      \"grouping_integer_cases\": 25\n    },\n    {\n      \"L\": 5,\n      \"B_L\": 375,\n      \"mass_window_and_gamma\": \"1/1500\",\n      \"inverse_bound\": \"1500\",\n      \"full_oriented_link_radius\": \"1/120000\",\n      \"grouped_power_oriented_link_radius\": \"1/240000\",\n      \"one_minus_rho\": \"1/900000000\",\n      \"exact_binomial_error_check\": \"passed\",\n      \"grouping_integer_cases\": 41\n    },\n    {\n      \"L\": 7,\n      \"B_L\": 2058,\n      \"mass_window_and_gamma\": \"1/8232\",\n      \"inverse_bound\": \"8232\",\n      \"full_oriented_link_radius\": \"1/921984\",\n      \"grouped_power_oriented_link_radius\": \"1/1843968\",\n      \"one_minus_rho\": \"1/27106329600\",\n      \"exact_binomial_error_check\": \"passed\",\n      \"grouping_integer_cases\": 57\n    },\n    {\n      \"L\": 9,\n      \"B_L\": 7290,\n      \"mass_window_and_gamma\": \"1/29160\",\n      \"inverse_bound\": \"29160\",\n      \"full_oriented_link_radius\": \"1/4199040\",\n      \"grouped_power_oriented_link_radius\": \"1/8398080\",\n      \"one_minus_rho\": \"1/340122240000\",\n      \"exact_binomial_error_check\": \"passed\",\n      \"grouping_integer_cases\": 73\n    },\n    {\n      \"L\": 15,\n      \"B_L\": 94500,\n      \"mass_window_and_gamma\": \"1/378000\",\n      \"inverse_bound\": \"378000\",\n      \"full_oriented_link_radius\": \"1/90720000\",\n      \"grouped_power_oriented_link_radius\": \"1/181440000\",\n      \"one_minus_rho\": \"1/57153600000000\",\n      \"exact_binomial_error_check\": \"passed\",\n      \"grouping_integer_cases\": 121\n    },\n    {\n      \"L\": 27,\n      \"B_L\": 1791153,\n      \"mass_window_and_gamma\": \"1/7164612\",\n      \"inverse_bound\": \"7164612\",\n      \"full_oriented_link_radius\": \"1/3095112384\",\n      \"grouped_power_oriented_link_radius\": \"1/6190224768\",\n      \"one_minus_rho\": \"1/20532666044217600\",\n      \"exact_binomial_error_check\": \"passed\",\n      \"grouping_integer_cases\": 217\n    }\n  ]\n}"
+      },
+      {
+        "check": "conditional_gauge",
+        "script": "body_gauge/verify_conditional_gauge_derivatives.py",
+        "certificate": "body_gauge/conditional_gauge_certificate.json",
+        "exit_code": 0,
+        "certificate_byte_identical": true,
+        "certificate_sha256": "92e0b094aebd297aa39b79a6f5830d43cb1dda3111d6d8bfe4f7d8c9e54691d9",
+        "stdout": "{\"complete_24_generator_cases\": 3, \"maximum_order\": 5, \"missing_denominator_control\": true, \"noncommuting_order_control\": true, \"normalized_atoms_per_case\": 6, \"ordered_response_cases\": 8, \"status\": \"PASS\"}"
+      },
+      {
+        "check": "local_pfaffian",
+        "script": "determinant_gauge/verify_local_pfaffian_reweight.py",
+        "certificate": "determinant_gauge/local_pfaffian_reweight_certificate.json",
+        "exit_code": 0,
+        "certificate_byte_identical": true,
+        "certificate_sha256": "ade6347ac7317a432cc4baeeaba09b0a744b7cc8c88d39cc6c2e19b61f289207",
+        "stdout": "{\"status\": \"PASS\", \"all_shortest_paths\": 162048, \"full_spin_color_updates\": 8, \"Q_update_fixtures\": 4, \"complete_input_coefficients\": 6672}"
+      },
+      {
+        "check": "open_covariance",
+        "script": "operator/verify_open_covariance.py",
+        "certificate": "operator/open_covariance_certificate.json",
+        "exit_code": 0,
+        "certificate_byte_identical": true,
+        "certificate_sha256": "8a191083332f77ad0df0a198793dbbccd798b49d522c4ccee998e8f01d923687",
+        "stdout": "{\"status\": \"PASS\", \"full_spin_color_gauge_source_cases\": 2, \"ordered_gauge_jets_per_case\": 4, \"open_word_cases\": 8, \"exact_ratio_cases\": 7}"
+      }
+    ],
+    "note": "Finite certificates are byte-identical after copying the published layout. Each proof also has a separate author and reviewer replay. No fresh Lean replay is claimed."
+  },
+  "score_effect": {
+    "new_points": 0,
+    "criteria_changed": 0,
+    "route_records_changed": 0,
+    "route_scores": [
+      25,
+      26,
+      40
+    ]
+  },
+  "files_excluding_this_manifest": [
+    {
+      "path": "CONTINUE.md",
+      "bytes": 5754,
+      "sha256": "910c171470f73525e9b1bf7fca00e5d7cbe05e71655c2d580780a6b441539209",
+      "git_blob_sha": "5996aef6f8db5d3dee90c6dba05634ec252060b6"
+    },
+    {
+      "path": "README.md",
+      "bytes": 7729,
+      "sha256": "758c95c89b6817b8fb050ccc50231b177d4bb2af26f7acb89b42902d719cdaea",
+      "git_blob_sha": "49c4cc51cac22c86d4823e219f84188ae27b7882"
+    },
+    {
+      "path": "body_gauge/conditional_gauge_certificate.json",
+      "bytes": 13342,
+      "sha256": "92e0b094aebd297aa39b79a6f5830d43cb1dda3111d6d8bfe4f7d8c9e54691d9",
+      "git_blob_sha": "27d5dad0e030776f9bf57d63de5889a5c864991f"
+    },
+    {
+      "path": "body_gauge/normalized_conditional_gauge_derivatives.md",
+      "bytes": 22874,
+      "sha256": "ad394411bc2e334aed377ffabb34707208dfafb8fd9a3330aae46d8ab9c529a2",
+      "git_blob_sha": "b87daed94a7e569aea587fe8b4033055e2efeb62"
+    },
+    {
+      "path": "body_gauge/verify_conditional_gauge_derivatives.py",
+      "bytes": 16478,
+      "sha256": "b44bb61a758b03d81a58995adaaf01e68b4e7ce6641e42dccd8dc6a975129a83",
+      "git_blob_sha": "d8eac9e510066dbd2189ddedd61b278042b0dec7"
+    },
+    {
+      "path": "determinant_gauge/local_pfaffian_reweight_and_invoice.md",
+      "bytes": 22242,
+      "sha256": "483e6e981168f95ac5913a58a1f7cd303e9c02e366a0e78d811a0d57bd5d4b25",
+      "git_blob_sha": "01d4ca81615bcdd1d5b43730c678c0645450c995"
+    },
+    {
+      "path": "determinant_gauge/local_pfaffian_reweight_certificate.json",
+      "bytes": 6051,
+      "sha256": "ade6347ac7317a432cc4baeeaba09b0a744b7cc8c88d39cc6c2e19b61f289207",
+      "git_blob_sha": "cd0617052e373572d6a8a9c276ed36b3d07d8094"
+    },
+    {
+      "path": "determinant_gauge/verify_local_pfaffian_reweight.py",
+      "bytes": 13281,
+      "sha256": "70adb00b03388d83290bb902264714d5af90c5d06557d573a40962d7068316a0",
+      "git_blob_sha": "06b067e61a9b96d748b4716241673f9d88010556"
+    },
+    {
+      "path": "integrated_replay_receipt.json",
+      "bytes": 5076,
+      "sha256": "c2d0d7ba457fde1d983f2c31eecfe9fc23ace0e87127769dea08ed67f16eaa82",
+      "git_blob_sha": "cfcad7a2baaaec9d4e815a489a6cba54e29e0f18"
+    },
+    {
+      "path": "odd_ratio_and_complex_tube.md",
+      "bytes": 12074,
+      "sha256": "325814d1bf18800b15bd79972ba134b57fd6f83126e7d03c27faae42c606c4c4",
+      "git_blob_sha": "a85e733a157e928fbc1ba0a3dead1c15006f67ed"
+    },
+    {
+      "path": "odd_ratio_tube_certificate.json",
+      "bytes": 2547,
+      "sha256": "b2dc2461c470dcc5ef156884bc5f2291d966b3cdd1b4fd6e96aac83df5771a43",
+      "git_blob_sha": "21ac3d1fc9b015371dbb178f4d8f87697007c069"
+    },
+    {
+      "path": "operator/open_covariance_certificate.json",
+      "bytes": 5694,
+      "sha256": "8a191083332f77ad0df0a198793dbbccd798b49d522c4ccee998e8f01d923687",
+      "git_blob_sha": "59525ac40e9cb5cf8be9ebfc8e68e14ba176674b"
+    },
+    {
+      "path": "operator/open_covariance_supplier.md",
+      "bytes": 20326,
+      "sha256": "a0838e76c05a66c98e28f293d38e08bfd63963135eb98753a036525420a49ce2",
+      "git_blob_sha": "d22e3ef62262c49bdce75d7f5fe1a6a9ae8e43f7"
+    },
+    {
+      "path": "operator/verify_open_covariance.py",
+      "bytes": 11677,
+      "sha256": "b0ed41a708c5f1e3c6940a52d37e5c02077541a9c48141660677f450d62e9987",
+      "git_blob_sha": "3418ae7fbf1091cd1b9e94baac7e45e245d49090"
+    },
+    {
+      "path": "reproduce.py",
+      "bytes": 3124,
+      "sha256": "d0c9e236f86a4e33172ebeff4b2101a152bff871cfb9bb5eac9db6cd740a0ac2",
+      "git_blob_sha": "a95f521772e090a34302dc4842fd7db7b67b0b63"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 14,
+      "sha256": "25f9f1fb1988b230147a1d3092d34e09c069eb7a6c6d6df46b3973b9f2d36efc",
+      "git_blob_sha": "1ca5fd06160543f8bd736f1b51db6f42372c66f4"
+    },
+    {
+      "path": "review/conditional_gauge_scope.md",
+      "bytes": 6395,
+      "sha256": "14ebacdcb8d1abd8682509140b29706da5253045fced9b5c1b60f9f1d5b7397a",
+      "git_blob_sha": "bb45bb919a38013421dc577d1b9fdba9422ec0d6"
+    },
+    {
+      "path": "review/criterion_scope.md",
+      "bytes": 11480,
+      "sha256": "c388e59a32f00c26eacbacb8b313300e860fff11cf8cc77bafb8104d6dd93020",
+      "git_blob_sha": "96f404729b0c8a3b701ff80b3da40c14df9f8499"
+    },
+    {
+      "path": "review/local_pfaffian_scope.md",
+      "bytes": 8442,
+      "sha256": "6065d5a5a5b5ba012b74d600401d761543a6955eb3d3e56e35ab63b8d1f2582d",
+      "git_blob_sha": "0b825a77b5444ab8da7c94fe9fda0b3e9771351a"
+    },
+    {
+      "path": "review/odd_ratio_scope.md",
+      "bytes": 5144,
+      "sha256": "95eda86b8d4a8e6596492335ca3f08d602bdfa67c3c29b31133d032bcb761076",
+      "git_blob_sha": "6f0779cb98967877de0c1342448be6da858dcda9"
+    },
+    {
+      "path": "review/open_covariance_scope.md",
+      "bytes": 5763,
+      "sha256": "4784e98358a3541e0a028ee455a43a423a1eb4336d8218c32288e8b70568361d",
+      "git_blob_sha": "03d100ea982f71496dd78817c540394239cacff8"
+    },
+    {
+      "path": "source_registry.json",
+      "bytes": 33796,
+      "sha256": "4b29b2ae8a3c2cb25666c910b2231f069c223de570b6b533f676f7ff25f7194f",
+      "git_blob_sha": "3df6ccdead1395100c5aed127023daae47f9a91f"
+    },
+    {
+      "path": "verify_odd_ratio_tube.py",
+      "bytes": 2742,
+      "sha256": "aa2ceec4c4d97d8ddc243afeeb96657c912ae1970e31c665870eb8657f6733e9",
+      "git_blob_sha": "8b9259c72dafb3c2a9692d7c54b2f32a607824bd"
+    }
+  ]
+}

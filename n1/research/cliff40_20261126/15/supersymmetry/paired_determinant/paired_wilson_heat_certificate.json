@@ -1,0 +1,92 @@
+{
+  "complete_continuum_curvature": {
+    "adjoint_colors": 3,
+    "combined_coefficient": "-3/4",
+    "complete_spin_and_color_trace_identities": true,
+    "curvature_planes": 6,
+    "dirac_weight_rejected": true,
+    "ghost_omission_rejected": true,
+    "independent_real_curvature_coefficients": 18,
+    "majorana_coefficient": "1/6",
+    "orbital_cancellation": "0",
+    "pure_gauge_coefficient": "-11/12",
+    "ratio": "9/11",
+    "spin_matrix_shape": [
+      12,
+      12
+    ],
+    "vector_matrix_shape": [
+      12,
+      12
+    ]
+  },
+  "complete_flat_torus": {
+    "arithmetic": "rational Q(sqrt(2)); no floating point",
+    "exact_spectra_sha256": "8bd8ae681eda3345483ae4e1de86fc19230f81c3be2ce8622c23ddba7a439124",
+    "false_all_order_winding_equality_rejected": true,
+    "full_coordinates_per_structure": 3072,
+    "hopping_terms": 33,
+    "maximum_moment": 5,
+    "maximum_temporal_step": 1,
+    "momenta_per_structure": 256,
+    "normal_square_moments_checked": 30,
+    "normalized_temporal_holonomy_second_derivative_difference": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "-3248",
+      "-490760"
+    ],
+    "periodic_minus_thermal_full_moments": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "4988928",
+      "753807360"
+    ],
+    "periods": [
+      4,
+      4,
+      4,
+      4
+    ],
+    "prewinding_equality_through_order": 3,
+    "spin_color_positions_per_momentum": 12,
+    "spin_structures": 5,
+    "zero_momenta_retained": true
+  },
+  "not_claimed": [
+    "interacting compact RG closure",
+    "source-ratio estimate",
+    "physical critical-mass tuning",
+    "finite-spacing exact SUSY",
+    "Lean verification"
+  ],
+  "operator_identity": {
+    "all_spin_traces_of_linear_commutators_zero": true,
+    "curvature_omission_rejected": true,
+    "full_normal_square": true,
+    "normal_square_word_slots": 57,
+    "spin_positions": 4,
+    "symbolic_real_mass": true,
+    "unitary_transport_axes": 4,
+    "wilson_commutator_omission_rejected": true
+  },
+  "physical_input": "aac65b7e7e20d09d761487254c62fb962c06301c",
+  "scope": "exact finite algebra; analytic all-momentum, thermal and cutoff bounds in proof",
+  "symbols_and_constants": {
+    "fixed_ratio_3_shell_sum": "91*pi^2/(1728*exp(2))",
+    "heat_bound": "27*pi^6/(32768*t^3)",
+    "heat_limit": "9/(64*pi^2)",
+    "improved_heat_bound": "9*pi^2/(64*exp(2)*t^3)",
+    "odd_winding_tails_checked": 3,
+    "physical_thermal_exponent": "-L0^2/(56*t)",
+    "physical_wilson_bound": "27*pi^6*a^2/(32768*t^3)",
+    "sharp_constant": "3/16",
+    "sharp_corner_gauge_symbol": 16,
+    "sharp_corner_remainder": 48,
+    "thermal_contour_constant": "14+2*m"
+  }
+}

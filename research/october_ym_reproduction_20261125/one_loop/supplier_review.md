@@ -1,0 +1,29 @@
+# October pure Yang–Mills pole supplier
+
+**Signed independent source audit — OpenAI Codex.** The checkout is `yang-mills-group/YM` at `b379615f559643d30b49fb2e05e1efb83d755fc8`. I checked the submitted Lean proof bodies against the published declaration-parent table. The tracked source and the acceptance check were clean at inspection. This audit did not rebuild the complete Lean endpoint.
+
+**One-loop input.** For $0<\mu\le1$, with $G.\mathrm{casimir}$ the source's adjoint Casimir, the normalized four-dimensional shell integral in `poleSpin` is exactly
+$$
+ \frac{4G.\mathrm{casimir}}{(2\pi)^4}
+ 2\pi^2\left(\frac14-4\frac1{24}-1\right)\log(\mu^{-1})
+ =-\frac{11G.\mathrm{casimir}}{24\pi^2}\log(\mu^{-1}).
+$$
+The angular factors are the averages of one squared unit-sphere coordinate and the product of two distinct squared coordinates. The gauge and ghost trace derivatives in `waveVec`, `waveOrb` and `haloRate` supply the numerator `poleVec`. The comparison with the actual integrand goes through `Rally.shell → astronomy`. The integration goes through `poleSpin → absoluteGeode`. Both inputs are used in `Stationary.pouring`, which proves the bounded remainder in the extracted coefficient. [Bubbles, lines 89–127](https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Next/STATIONARY/OneLoop/Bubbles.lean#L89) · [Shell integral and remainder](https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Next/STATIONARY/OneLoop/MomentumIntegral.lean#L326) · [Two inputs to pouring, lines 24 and 51](https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Next/STATIONARY/FullPlanned.lean#L17)
+
+**Published labels.** The declaration table marks `waveOrb`, `waveVec`, `haloRate`, `Rally.shell`, `astronomy`, `poleVec`, `poleBudget`, `poleSpin`, `absoluteGeode` and `pouring` as `used`, with witness root `YM.SharpGram.habitat`. The specifically generated names `poleSpin._simp_1_1` through `_simp_1_7` are `outside`. The module totals for `Next.STATIONARY.OneLoop.Bubbles` and `MomentumIntegral` are 76 of 121 and 65 of 107 used, respectively. The separately named `YM.RemainderComparison.Lacuna.Bubbles` has 0 of 17 used. The traversal stores a single parent on first visit in the combined 17-headline search. Hence the selected root in a row records one witnessed path. [Usage algorithm](https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/verification/Usage.lean#L25) · [Declaration table, poleSpin row 104766](https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/verification/declaration-usage.tsv#L104766) · [Module table](https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/verification/module-usage.tsv#L3812)
+
+**Selected continuum witness.** In `YM/FullVolume/Roll/Fiscal.lean:101`, the proof of `PhysicalNext.ThroughLaunch.sailsW` explicitly supplies `(Stationary.pouring G hG)` to `Stationary.verdant`. The latter's last input is `Fluent G` and is passed into its proof. From `sailsW` the published parent chain is rooted at `YM.Nonperturbative.continuum_with_position_tests`. The following are the actual caller files and lines, relative to `submission/`; each row uses the preceding one.
+
+| Caller | Source call |
+|---|---|
+| `ThroughLaunch.sailsW` | `YM/FullVolume/Roll/Fiscal.lean:101` |
+| `joinRadarsShipWithPrediction` | `YM/Integration/RG05Preconstruction/Expenses.lean:139` |
+| `richFaresWithPrediction` | `YM/Integration/RG05Preconstruction/Fares.lean:30` |
+| `plentifulWithPrediction` | `YM/Integration/RG05Preconstruction/Bardo.lean:29` |
+| `allFactorWithTreasuryPeriod_preselected_quote_orders_postnumeric_of_prediction` | `YM/Integration/NativePreselectedPostnumericPeriodClock.lean:76` |
+| `selectRunWithTreasuryPeriod_preselected_quote_orders_postnumeric_of_prediction` | `YM/Integration/NativePreselectedPostnumericPeriodRun.lean:65` |
+| `selectRunWithTreasuryPeriod_preselected_quote_orders_postnumeric` | `YM/Integration/NativePreselectedPostnumericPeriodRun.lean:112` |
+| `Independent.constructionRun` | `YM/Independent/ConstructionRun.lean:21` |
+| `Nonperturbative.continuum_with_position_tests` | `YM/Nonperturbative/Continuum.lean:40` |
+
+The continuum proof takes the pillars, coupling penalty and funding from that selection and uses `(R2IGoals.fromFunded W hG funded).refine p` at line 43. The separate `continuum` and `Nonperturbative.existence` proofs invoke this endpoint. The public chain continues through `YangMills.constructed` to `YangMills.jointExistence`, the concrete `su2Theory`, and separately `YMReview.Acceptance.combined_acceptance`. The selected-Wilson-run dependency is genuine. The scope of the continuum and reconstruction claims is determined by those endpoint statements. [Explicit joining edge](https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/FullVolume/Roll/Fiscal.lean#L101) · [Selected-run parent record, row 57043](https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/verification/declaration-usage.tsv#L57043) · [Continuum extraction](https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Nonperturbative/Continuum.lean#L40) · [Reviewed endpoint](https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/checks/CombinedAcceptance.lean#L110)

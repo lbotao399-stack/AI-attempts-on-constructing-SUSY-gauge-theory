@@ -1,0 +1,90 @@
+{
+  "date": "2026-11-23",
+  "base_commit": "9ffa4f4d5d24ccd74b98c0a4a1f2d5d1b93de62b",
+  "native_inputs_unchanged_since": "beade3ad5b5921bc99235783c8bd54bd6c7e8633",
+  "previous_wilson_reflection_commit": "7dd2f9a1126e1532cb0ecde08b77e271f8076fa1",
+  "target": "Four-dimensional pure N=1 SU(2) supersymmetric Yang-Mills",
+  "continuum_existence_proved": false,
+  "critical_mass_trajectory_proved": false,
+  "supersymmetry_restoration_proved": false,
+  "new_results": [
+    "Explicit all-admissible Schatten-five inverse estimate for the native gapped fine gluino",
+    "Full varying-average operator bound and exact local decomposition",
+    "Convergent relative determinant remainder of operator degree at least five",
+    "Volume-independent rooted perturbation-loop bound and bounded-physical-perturbation scale sum",
+    "Strict Wilson one-adjoint-Majorana normalization on dyadic open time slabs for 0 <= kappa <= 1/6",
+    "Exact negative pointwise Pfaffian at kappa=83/500, independently reproduced"
+  ],
+  "regulator_distinction": "The native fermion estimate and Wilson reflection theorem use different regulators; their properties have not been combined.",
+  "verification": {
+    "python": "3.12.14",
+    "sympy": "1.14.0",
+    "new_exact_scripts_passed": 3,
+    "baseline_previous_main_calculations_passed": 24,
+    "latest_main_additional_massless_partition_certificate_passed": true,
+    "full_lean_build_performed": false,
+    "all_volume_estimates": "Written analytic proofs, independently reviewed; finite certificates verify constants and algebra only"
+  },
+  "files": [
+    {
+      "path": "n1/research/ultraviolet_20261123/README.md",
+      "sha256": "787c46c7cb8de935229f15045060e4e99cf94614dcc2d00bf8587e763dd51ac8",
+      "bytes": 4783
+    },
+    {
+      "path": "n1/research/ultraviolet_20261123/audit_majorana.py",
+      "sha256": "683ed7618db53834e23d274c94836b53d2f0a25049a9d5bf395a921defb9513b",
+      "bytes": 3985
+    },
+    {
+      "path": "n1/research/ultraviolet_20261123/dyadic_majorana_normalization.md",
+      "sha256": "a38932fcb261b991248b7fb57e896530032a05ec181abb86a135f96ddfead489",
+      "bytes": 13385
+    },
+    {
+      "path": "n1/research/ultraviolet_20261123/dyadic_normalization_certificate.json",
+      "sha256": "6f53b302ad7ab85797a824ae17fbaab21c4dbd69d4c1a0871c31b2f92c23d9e8",
+      "bytes": 3452
+    },
+    {
+      "path": "n1/research/ultraviolet_20261123/fermion_fifth_remainder.md",
+      "sha256": "a47846572602976e7e39bdcdbbadb3a3830a4dd22db8bd29feb58fc1166f12d7",
+      "bytes": 17198
+    },
+    {
+      "path": "n1/research/ultraviolet_20261123/fermion_fifth_remainder.py",
+      "sha256": "16ad4bafcc80a76a2e421d45ba997c400d14fd5c01354e40bd470ed4246b38eb",
+      "bytes": 5819
+    },
+    {
+      "path": "n1/research/ultraviolet_20261123/fermion_review.md",
+      "sha256": "5afdb39d08428167f5522c3ee555e9be5db9f884981dc2af06a4b7e7a25de53a",
+      "bytes": 10073
+    },
+    {
+      "path": "n1/research/ultraviolet_20261123/normalization_review.md",
+      "sha256": "4fa83a8b5639c88b6b1dfab55be85ff785dc6d46d512a1e12b1e664b133c2b33",
+      "bytes": 7950
+    },
+    {
+      "path": "n1/research/ultraviolet_20261123/verification.txt",
+      "sha256": "a58544fa0afd7fdb99c53bb5074e58823d5c45d02159dace215b497e1090a189",
+      "bytes": 4430
+    },
+    {
+      "path": "n1/research/ultraviolet_20261123/verify.py",
+      "sha256": "63f9e7a80291125499a6fde4558946a5d89a17c050e97c20405d5c55854ebffe",
+      "bytes": 1422
+    },
+    {
+      "path": "n1/research/ultraviolet_20261123/verify_dyadic_majorana_normalization.py",
+      "sha256": "b94d1616ed63187bdd47084a8c2c8c897c9d161a02496da2d01bdb2c7ee1298b",
+      "bytes": 10200
+    },
+    {
+      "path": "n1/research/ultraviolet_20261123/yang_mills_source_map.md",
+      "sha256": "70ae19d21563c371f5953aa6bbe6ee8c0ec265a9c63790e358b25125c1c3e615",
+      "bytes": 9096
+    }
+  ]
+}

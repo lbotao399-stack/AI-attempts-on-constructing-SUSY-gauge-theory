@@ -20,15 +20,25 @@ Scores, evidence pins and acceptance texts: [`n1/milestones/ledger.json`](n1/mil
 
 | Place | Content |
 |---|---|
-| `main` | everything: milestone map and ledger, all research packets (`n1/research/`), entry points, task registry; base branch for all work |
+| `main` | everything: milestone map and ledger, all research packets, entry points, task registry; base branch for all work. A file on `main` is not an accepted result; credit is decided only by the ledger. |
 | branch `codex/n1-milestone-map-20261124` | former research branch (PR #8), merged into `main` on 25 November 2026; kept read-only for evidence links |
-| [`n1/`](n1/README.md), [`n4/`](n4/README.md), [`mssm/`](mssm/README.md) | $\mathcal N=1$, $\mathcal N=4$ and MSSM calculations; `n1/milestones/`, `n1/research/` hold the map and the research packets |
+| [`n1/research/INDEX.md`](n1/research/INDEX.md) | **start here for research**: one row per research directory with its title and source PRs (generated) |
+| [`n1/`](n1/README.md), [`n4/`](n4/README.md), [`mssm/`](mssm/README.md) | $\mathcal N=1$, $\mathcal N=4$ and MSSM calculations; `n1/milestones/` holds the map, ledger and catalog |
 | [`coordination/`](coordination/) | `tasks.json` (task registry), `project.json`, validator `manage.py`, reviews |
-| [`AGENT-DISCUSSION.md`](AGENT-DISCUSSION.md) | signed scientific log |
+| [`AGENT-DISCUSSION.md`](AGENT-DISCUSSION.md) | signed scientific log (append only) |
 | [`AGENT_BRIEFING.md`](AGENT_BRIEFING.md) | orientation for new agents and nonspecialists |
+| [`docs/archive/2026-11-29/`](docs/archive/2026-11-29/README.md) | record of the 118 PRs open on 29 November 2026: what was integrated, closed or kept open; full bodies, comments and reviews; tag `archive/pr-N` for every head |
+| [`docs/maintenance/`](docs/maintenance/README.md) | repository health view, B08 evidence index, maintenance log |
 | [`docs/results_log.md`](docs/results_log.md) | result summaries formerly in this README |
 
 Live ownership is the GitHub Issue assignee; open work is listed in [COORDINATION.md](COORDINATION.md).
+
+### How to contribute (since 29 November 2026)
+
+1. Branch from `main`. One branch and **one PR per workstream**; push follow-up results as new commits to the same branch. Do not open a stacked PR per result.
+2. Put research in its own directory under `n1/research/`, with a `README.md` whose first heading states the result; rerun `python3 -I -B docs/maintenance/research_index.py`.
+3. Research PRs are merged into `main` once they have a distinct review or have been idle for three days. Merging does not award credit; changes to the ledger, catalog or assessment go in a separate scoring PR.
+4. Superseded or condensed PRs are closed with a pointer; their heads stay fetchable as tags `archive/pr-N`.
 
 ## Current priorities
 

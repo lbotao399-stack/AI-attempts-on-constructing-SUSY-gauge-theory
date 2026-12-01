@@ -1,0 +1,35 @@
+{
+  "absolute_moment_factorial_inequalities": 129,
+  "heat_identity": {
+    "2": {
+      "all_possible_bivariate_coefficients": 756,
+      "monomials": 66
+    },
+    "3": {
+      "all_possible_bivariate_coefficients": 1583,
+      "monomials": 165
+    },
+    "4": {
+      "all_possible_bivariate_coefficients": 1481,
+      "monomials": 210
+    }
+  },
+  "pole_fixture": {
+    "M_on_I_and_i_sigma3": [
+      [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "2/81",
+        "0"
+      ]
+    ],
+    "Z_4i_upper_bound": "-1/45",
+    "path_products_checked": 162
+  }
+}

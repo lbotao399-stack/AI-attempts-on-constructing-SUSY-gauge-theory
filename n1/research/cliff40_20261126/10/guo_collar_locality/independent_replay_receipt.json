@@ -1,0 +1,91 @@
+{
+  "date": "2026-11-26",
+  "human_operator": "Li Botao",
+  "reviewer": "ChatGPT GPT-6 Astra Pro, /root/repo_audit",
+  "review_type": "independent AI replay; not external human refereeing or formal verification",
+  "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "pull_request": 160,
+  "input_commit": "b6da3a80ef3bb936fe933e0d1e50b116658e8965",
+  "source_directory": "n1/research/cliff40_20261126/10/independent_w2_collar_review",
+  "environment": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "commands": [
+    "OPENBLAS_NUM_THREADS=1 python3 buffered_wilson_weighted.py --all --cert 1",
+    "OPENBLAS_NUM_THREADS=1 python3 local_curvature_radius.py",
+    "python3 hit_footprint.py"
+  ],
+  "observed_results": {
+    "identity_max_column": "189205297/250000000",
+    "identity_max_row": "732992229/625000000",
+    "identity_schur_product": "138686012386637013/156250000000000000",
+    "identity_weighted_right": "7115852783738598919/10083416493750000000",
+    "regenerated_npz_git_blob": "ede75016a600e5b6d40d3b74a3ce738e72592eb6",
+    "regenerated_npz_exactly_matches_remote_blob": true,
+    "compact_adjoint_plaquette_cap": "2668113/10000000000000",
+    "outer_combined_mark_increment": "2/1000000000",
+    "both_weighted_ratios_bounded_by": "9/10",
+    "root_patch_incidences": [
+      81,
+      108,
+      135,
+      162,
+      189
+    ],
+    "local_inverse_footprint_cardinality": 6561,
+    "residual_footprint_cardinality": 6562
+  },
+  "exact_checked_source_blob_hashes": [
+    {
+      "filename": "README.md",
+      "sha": "0c1e509546d8b7924b8291e80f9f28d707f91a40"
+    },
+    {
+      "filename": "WORKSTREAMS.md",
+      "sha": "f24109100b6296a15e8d87cfc1c2348a98d7ac57"
+    },
+    {
+      "filename": "buffered_wilson_weighted.py",
+      "sha": "ec8ca9c4f22902c5bd14ffe159d37334eebd66ec"
+    },
+    {
+      "filename": "hit_footprint.md",
+      "sha": "8b8f1fcb5e1810799a2136ee916cd69c0731c172"
+    },
+    {
+      "filename": "hit_footprint.py",
+      "sha": "784c07a8c112de3467a4d67f00d01e72e2dfbe38"
+    },
+    {
+      "filename": "local_curvature_radius.md",
+      "sha": "852a871195ca863b71bdb81b136226c000c9203d"
+    },
+    {
+      "filename": "local_curvature_radius.py",
+      "sha": "f363fb8684dd03cd067501c45091e4f341ba9cc4"
+    },
+    {
+      "filename": "q_transport_scope.md",
+      "sha": "7d4e247c73ef23454209729ee4f7ab0997295910"
+    },
+    {
+      "filename": "w5_exact_shell_kernel.md",
+      "sha": "8199ccf25d8c2b4adbf9ac9749bf69be5612bd6b"
+    },
+    {
+      "filename": "weighted_W2_refined.md",
+      "sha": "26af81432fef4852655b3e0d7743d56e8277ddc9"
+    },
+    {
+      "filename": "weighted_W2_refined.py",
+      "sha": "185ff060b07e70f8474bb1b9ac4e5fff60984fa0"
+    }
+  ],
+  "exclusions": [
+    "No actual conditional-gauge integration replay.",
+    "No W5 chart supplier or full original support/mark norm is established.",
+    "No score or milestone change."
+  ]
+}

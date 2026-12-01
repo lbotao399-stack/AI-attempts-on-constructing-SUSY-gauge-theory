@@ -1,0 +1,91 @@
+{
+  "schema": "independent-joint-mass-coarse-review-v1",
+  "human_operator": "Li Botao",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/cliff_task_audit",
+  "author": "ChatGPT, GPT-6 Astra Pro, coordinating /root agent",
+  "review_relationship": "Separate internal agent; same model family; not external human or formal verification",
+  "decision": "ACCEPT bounded first canonical-kernel common all-degree mass/coarse/source domain and mixed physical body response",
+  "scope": "n1/research/cliff40_20261126/16/mass_response/",
+  "input_main": "a4d470c9c68d30df6db51bd42ad8749dffe54de9",
+  "review": {
+    "bytes": 8573,
+    "sha256": "b0807fd611edc8abcfbfc7cfe666dc3b5d35e8b9a0c7bfc75066ee7d458de6da",
+    "git_blob_sha1": "d22e457dd78869cd4bd94208b6916d91fc44a9a0"
+  },
+  "author_files": {
+    "README.md": {
+      "bytes": 1548,
+      "sha256": "2f819724a0760c08171d64a40649613702c0736faeaf6279a7e3807a0ff7e0df",
+      "git_blob_sha1": "54f37626732d8cabb1bcd586006281577c2300c2"
+    },
+    "joint_mass_coarse_domain.md": {
+      "bytes": 21151,
+      "sha256": "61d0a24786da387642fb661a42cdf62ecb5a991eb44c5be9b5ba75f056da9359",
+      "git_blob_sha1": "4f43d20d6cd9db127f2ba5cfa0c671c7eb46a02c"
+    },
+    "joint_mass_coarse_domain_certificate.json": {
+      "bytes": 2510,
+      "sha256": "8c192235379f18271c12acada956baa48732057f6cb8e25f146cbf44cd6a19b0",
+      "git_blob_sha1": "d6ad3abce2d85237b3b463241718c81c0ae0c548"
+    },
+    "requirements.txt": {
+      "bytes": 14,
+      "sha256": "25f9f1fb1988b230147a1d3092d34e09c069eb7a6c6d6df46b3973b9f2d36efc",
+      "git_blob_sha1": "1ca5fd06160543f8bd736f1b51db6f42372c66f4"
+    },
+    "source_registry.json": {
+      "bytes": 6849,
+      "sha256": "f0e7d92dc6aeb85a5924a9e20bee206a64d419e58bc13a552a2593658e398f4b",
+      "git_blob_sha1": "e0140a206cb5444388ace5c78075c661f35be651"
+    },
+    "verify_joint_mass_coarse_domain.py": {
+      "bytes": 10934,
+      "sha256": "747860c6c0e3f42ff1385ba2d55b06c7290d74413576be81b7221cd796227261",
+      "git_blob_sha1": "2185fbeb31a9df68996d752039173b046a691df7"
+    }
+  },
+  "replay": {
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "-I",
+      "-B",
+      "/workspace/scratch/7841cc900817/repo/n1/research/cliff40_20261126/16/mass_response/verify_joint_mass_coarse_domain.py"
+    ],
+    "working_directory": "/workspace/scratch/7841cc900817/repo/n1/research/cliff40_20261126/16/mass_response",
+    "started_utc": "2026-11-26T07:54:24.004004+00:00",
+    "finished_utc": "2026-11-26T07:54:25.282599+00:00",
+    "exit_code": 0,
+    "author_files_unchanged": true,
+    "returned_json_equals_certificate": true,
+    "canonical_certificate_byte_equality": true,
+    "checks": 28
+  },
+  "independent_before_after_snapshots": true,
+  "replay_log": {
+    "bytes": 2511,
+    "sha256": "dc53bc0f744862849050da8b9c46c25605b2f6ed592572bc978bebb896309cad",
+    "git_blob_sha1": "9934a03741bd86f5a0032aab5ea0283859f95043"
+  },
+  "replay_result": {
+    "bytes": 3234,
+    "sha256": "6aeb300e4e98244a129ab066ef995451e0913317bab63747b182c5db842ecbac",
+    "git_blob_sha1": "9ee13dcc6e1b8058f511de3eb354cda51a8c99b2"
+  },
+  "independent_source_check": {
+    "bytes": 6421,
+    "sha256": "a4a60d51bcf139f3e5019497a9e0dbc20da1f046496b1e7461768dbde9c47628",
+    "git_blob_sha1": "f89b476f317fd7fb42db09b417acac6bea47e0b4"
+  },
+  "source_count": 13,
+  "finite_fixture_is_physical_lattice": false,
+  "finite_fixture_all_source_quadratic_entries": 1296,
+  "complete_36_generator_exponential_enumerated": false,
+  "score_or_milestone_change": false,
+  "remaining": [
+    "Original physical Ward ratio, signed source denominator and normalized mass slope",
+    "Induced-versus-prescribed Ward comparison in the same source convention",
+    "Mass endpoint and simultaneous running-coupling faces",
+    "Actual native reset/template data and later interacting-history locality",
+    "No transfer from canonical normalized 81-path/forest law to tagged October StepData law"
+  ]
+}

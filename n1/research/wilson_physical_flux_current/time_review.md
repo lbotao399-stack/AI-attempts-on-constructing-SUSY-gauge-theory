@@ -1,0 +1,79 @@
+# Fixed-spacing nonnegative Hamiltonian in the spatial limit
+
+**Independent review by OpenAI Codex.** Fix the positive spatial and temporal spacings, Wilson $\beta\ge4$, and an allowed signed mass $|m|\le1/2592$. At each finite periodic spatial volume take infinite Euclidean time first, using the equal-weight state on the complete physical ground eigenspace. Then take a common subsequence of growing spatial volumes. The argument applies to the strictly future polynomial words with link reflection, and also to the time-zero-inclusive, norm-completed bounded physical algebra specified in [the pinned source-transfer theorem, §§5–7](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/source_transfer_theorem.md).
+
+## Link reflection strictly outside a polynomial half-word
+
+In the slice-centered representation put $G=B^{1/2}K^{1/2}$, with $B=vF_{\rm can}$ the spatial multiplication and $K$ the positive kinetic convolution. The physical one-step contraction is $V=GG^\dagger/\tau$, where $\tau=\|GG^\dagger\|_{\rm phys}$. Let $F$ be a fixed gauge-invariant polynomial in compact link entries and Majorana variables whose full support, including both endpoints of every time-like link, has earliest time $d\ge1$. Reflect through the plane between slices zero and one, reversing symbol order and using the Majorana adjoint prescribed in the pinned source theorem. There is no crossing link or coincident reflected row.
+
+At each slice combine the complete Grassmann polynomial in the coherent map before multiplying operators from different slices. Equations (8)–(10), (16)–(18), (21)–(23) of the pinned theorem give bounded local rows, the correct adjoints for both parities, the integral over the temporal holonomy, and the physical ordinary trace. For time-like path factors decompose their finitely many matrix entries on a slab into finite representation factors (using a dual for reversed orientation). Haar integration of that slab's gauge transformations acts by the gauge projection on the spatial Hilbert space tensored with those factors. At intermediate times the slice matrices are bounded intertwiners between the resulting charged spaces. No charged leg survives at either temporal boundary of the complete word. A time cut through a fixed closed gauge-invariant polynomial carries even total doubled center parity: applying the central $-1$ at every site on one side fixes the spatial links and adjoint fermions there, leaving at most the product of signs on the crossing fundamental factors. Odd summands vanish upon gauge projection. One may use a single bounded-diameter cluster containing the fixed support. Thus the [charged-sector norm comparison](ward_sectors_review.md) bounds each nonneutral normalized propagation step by $e^{C_F\beta}$. The number of such steps and all representation dimensions depend only on the fixed word. These facts give a norm bound $C'_F$ independent of the spatial volume for the undamped half-word operator $X$ between the ground space and the earliest neutral boundary. For purely physical slice insertions the original product of bounded operator norms and neutral contractions suffices.
+
+For ground basis vectors $\Omega_j$, $1\le j\le g$, the shifted reflected moments are
+$$
+ \frac1g\sum_{j=1}^{g}
+ \langle X\Omega_j,V^{n+2d-1}X\Omega_j\rangle,\qquad n\ge0 .
+$$
+The unmarked separation between $1-d$ and $d+n$ is exactly $n+2d-1$ steps. Reflection interchanges every charged intertwiner with its adjoint and reverses the *whole* ordered Grassmann word; an odd word paired with its reflected adjoint has the same positive spectral formula. For a finite linear combination use its earliest common $d$ and include any extra neutral propagations in $X$. The corresponding spectral measure on $[0,1]$ is $x^{2d-1}d\nu_N(x)$ where $\nu_N([0,1])\le (C'_F)^2$.
+
+Use one diagonal subsequence for all polynomial words with rational complex coefficients, their translates and reflected pairings, adjoining the countable bounded physical words of the pinned theorem. Finite linearity and the pinned norm approximation extend the limits to the stated words. Gram positivity and positivity and contractivity of the unit shift pass to these limits. Polynomial moment determinacy on $[0,1]$ identifies the limiting measures with those of the limiting shift. Test the finite-volume measures against the continuous, bounded functions $\min(R,x^{-(2d-1)})$, assigning value $R$ at zero. Passing to the common limit and then taking $R\uparrow\infty$ gives
+$$
+ \int_{[0,1]}x^{-(2d-1)}\,d\mu_F(x)\le (C'_F)^2 .
+$$
+In particular each such vector has zero spectral mass at zero. The zero-eigenvalue projection vanishes on their linear span and hence on its completion. If $a_t$ is the temporal spacing and $H=-a_t^{-1}\log V_\infty$ on this space, then $\|e^{(d-1/2)a_t H}[F]\|\le C'_F$. Each strict positive-half polynomial is therefore an analytic vector for $H$.
+
+## Time-zero vectors in the previously stated bounded physical algebra
+
+Here use the pinned algebra of continuous functions of finitely many spatial links tensored with finite-site canonical fermion algebras, completed in operator norm and restricted to gauge invariants. Write $W=G^\dagger G/\tau$ on the physical space. The [repeated electric label theorem (29)](screening.md) holds for this kinetic-centered contraction at operator norm.
+
+First consider a gauge-invariant finite spatial link polynomial $D$ with finite canonical fermion words. Suppose its finite link support is $E$. Multiplication changes each doubled label on $E$ by at most a fixed number, by Clebsch–Gordan, and leaves every exterior link label unchanged. For a fixed vector of label changes, the pieces between the corresponding orthogonal initial and terminal label tuples form an operator of norm at most $\|D\|$: sum the squared norms using orthogonality of both families. There are finitely many such change vectors. Between each pair the kinetic half-conjugation multiplies the matrix element by the square root of the ratio of incoming to outgoing kinetic eigenvalues. All exterior factors cancel. Products of the adjacent Bessel bounds $I_n/I_{n+1}\le1+2(n+1)/\beta$ imply, for the projection $P_j$ onto maximum doubled label $j$ on $E$,
+$$
+ \|K^{-1/2}D K^{1/2}P_j\|\le C_D(1+j)^{b_D}.
+$$
+Finite label truncation on exterior bonds proves the displayed equality of matrix elements and bound on a dense set of each shell. Closedness of $K^{-1/2}$ extends the bound to that shell. With $E$ empty the factor is just $D$.
+
+Since $P_j$ is dominated by the union of at most $|E|$ single-bond high-label projectors, (29) gives $\|P_jW^{1/2}\|^2\le C_D e^{-c u_j}$ for $j\ge A\beta$, where $u_j=\log(\lambda_0/\lambda_j)$. Here $\beta$ is fixed, and $u_j\ge c j\log(j/\beta)$ in the tail. Thus
+$$
+ \|K^{-1/2}D K^{1/2}W^{1/2}\|\le C'_D
+$$
+uniformly in spatial volume. In detail, the series over $P_jW^{1/2}$ converges after application of the half-conjugated operator in operator norm by these two inequalities. $D K^{1/2}$ is bounded, and $K^{-1/2}$ is closed, so the strong limits identify this series with the asserted composite on the entire physical Hilbert space.
+
+At finite volume $B$ is boundedly invertible and $K$ injective with dense range. The polar map $U$ for $G$ is consequently unitary on the physical space, and $G/\sqrt\tau=V^{1/2}U=U W^{1/2}$. For $A_D=B^{1/2}DB^{-1/2}$ there is the exact bounded factorization
+$$
+ A_D V
+ = V^{1/2}U\,[K^{-1/2}D K^{1/2}W^{1/2}]\,U^\dagger .
+$$
+It follows that $\|\mathbf1_{[0,\delta]}(V)A_DV\|\le C'_D\sqrt\delta$ for $0<\delta<1$.
+
+These $A_D$ approximate every element of the pinned bounded physical algebra in operator norm uniformly on sufficiently large tori. To see the volume issue explicitly, begin with finite-link continuous coefficients times finite products of elementary canonical rows. Approximate scalar coefficients by spatial link polynomials. For a canonical row $c$, the inverse conjugation $B^{-1/2}c B^{1/2}$ is a linear combination of canonical rows with the half-conjugation matrix from the pinned theorem. Equations (10)–(14) of [the pinned locality proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/wilson_source_locality.md) approximate this coefficient matrix uniformly in operator norm by finite-range polynomials in spatial link matrices, for all volumes and backgrounds. The same is true for a creation row. Reconjugating *each linear row* by $B^{1/2}$ costs just the uniformly bounded one-particle half-conjugation norm, using the CAR coefficient-row inequality. Scalar coefficients commute with $B$. Telescoping the finite product gives uniform approximation of the original word by some $A_D$. The inverse-conjugation conditioning of the full many-body Fock matrix is never used in this norm estimate. Gauge averaging over the finitely many involved sites preserves the polynomial class, since gauge rotation acts linearly on each fixed finite matrix representation and each CAR generator. Equivariance of $B$ makes the same averaging a contraction on approximation errors. Finally use norm-density of the finite local algebra, and the pinned finite-range compatibility for its infinite-volume elements. Conversely, $A_D$ for fixed $D$ belongs to that completed physical algebra by the same quasilocal half-conjugated row construction.
+
+In the time-zero-inclusive site-reflected word space, after grouping consecutive bounded insertions at time zero, a finite-volume word vector can be written $A V y$, since the next distinct integer-time slice is at least one step away. For a single time-zero insertion take $y=\Omega$ using $V\Omega=\Omega$. Earlier neutral gaps are contractions. The vectors $y$ have a uniform norm bound for each finite word, also for the equal-weight ground average by adjoining the conjugate ground multiplicity as a spectator. If raw Grassmann factors share a slice, first use the joint coherent source map to specify the single bounded operator there; multiplication of independently mapped raw fields would change the contact. For every $\varepsilon>0$ choose the same local $D$ on all sufficiently large boxes such that $\|A-A_D\|\le\varepsilon$. The finite-volume spectral bound for the word is then
+$$
+ \|\mathbf1_{[0,\delta]}(V) A V y\|
+ \le (\varepsilon+C'_D\sqrt\delta)\|y\|.
+$$
+For the limiting spectral measure use continuous functions equal to one at zero and supported in $[0,\delta]$, bounded between zero and one. Weak convergence follows from convergence of all translated word matrix elements. First let $\delta\downarrow0$ with $D$ fixed, then $\varepsilon\downarrow0$. Each word has zero mass at zero. The spectral projection therefore vanishes on the whole completed time-zero-inclusive word space. No simultaneous bound on all $C'_D$ during the density argument is required.
+
+On this full pinned bounded-algebra space, the spectral logarithm $H=-a_t^{-1}\log V_\infty$ is nonnegative and selfadjoint. Its domain is dense because the spectral projections $\mathbf1_{[1/n,1]}(V_\infty)$ increase strongly to the identity. One has $e^{-a_tH}=V_\infty$ and a strongly continuous unitary group $e^{-itH}$. This closes the infinite-volume injectivity and logarithm subclaim explicitly left open in the pinned theorem §7, for the fixed signed-mass and coupling range covered here. Its site-reflection/time-zero statement refers to the pinned bounded operator algebra and its own product; an arbitrary coincident bare Grassmann product is still governed by the exact joint insertion rule. The Hamiltonian construction establishes neither preservation of local algebras by real time nor microcausality, relativistic covariance, SUSY or a continuum limit.
+
+## Real-time correlation functions on the same subsequence
+
+Let $\pi_N$ denote the finite spatial-volume representation of the pinned bounded physical algebra on the equal-weight ground purification, and $\pi$ its limiting time-zero action. To see that this last action exists, apply any fixed bounded physical $A$ at the left boundary of a Euclidean word. At finite volume this multiplies its Hilbert vector by $\pi_N(A)$, with norm at most $\|A\|$ times the word norm. The same holds for finite linear combinations, including cross terms. Passing to limiting Euclidean correlations gives a well-defined bounded action on the quotient by zero-norm vectors; taking adjoints and composing give the adjoint and product actions by the same finite-volume identities. Norm approximation extends this representation to the completed algebra. This is the canonical operator product at a shared time boundary.
+
+For an arbitrary fixed finite collection of bounded physical insertions $A_0,\ldots,A_k$ and a compact set of $z_1,\ldots,z_k$ with $\Re z_i\ge0$, one has
+$$
+ \omega_N\!\left(\pi_N(A_0)e^{-z_1H_N}\pi_N(A_1)\cdots
+                        e^{-z_kH_N}\pi_N(A_k)\right)
+ \ \longrightarrow\
+ \langle\Omega,\pi(A_0)e^{-z_1H}\pi(A_1)\cdots
+                        e^{-z_kH}\pi(A_k)\Omega\rangle
+$$
+uniformly on that compact set along the same spatial subsequence. Here $H_N=-a_t^{-1}\log V_N$, $\omega_N$ is the normalized ground average, and $\Omega$ is the limiting cyclic ground vector. For quasi-local elements finite-range approximants are used for their finite-volume representatives, as in the pinned completion. Taking $z_i$ purely imaginary gives arbitrary real-time differences, including either ordering and coincident real times of bounded operators.
+
+For a fixed Euclidean word vector $y_N$ and its limiting $y$, the preceding low-spectral estimate or compact weak convergence to a measure without a zero atom gives
+$$
+ \lim_{\delta\downarrow0}\limsup_{N\to\infty}
+ \|\mathbf1_{[0,\delta]}(V_N)y_N\|=0 .
+$$
+The same holds in the limit Hilbert space. Choose $\chi_\delta$ continuous on $[0,1]$, zero up to $\delta/2$, one from $\delta$ onward and taking values in $[0,1]$. The difference of $V_N^{z/a_t}$ and $(\chi_\delta(x)x^{z/a_t})(V_N)$ on this vector is bounded by the displayed small norm for every $\Re z\ge0$. The limiting bound is identical. For fixed $\delta$ the functions $\chi_\delta(x)x^{z/a_t}$, assigned zero at $x=0$, are jointly continuous on $[0,1]$ times the compact parameter set. Their Bernstein polynomials in $x$ approximate them uniformly, with bounded continuous coefficients in $z$ and the same polynomial used in every volume and the limiting space.
+
+Iterate from right to left. At any given step the already approximated vector is a linear combination of finitely many fixed Euclidean word vectors with continuous coefficient functions of bounded supremum on the compact set. Apply the low-spectral estimate to this finite list simultaneously, then the uniform polynomial approximation, multiplying error by the finite sum of coefficient suprema and word norm bounds. Powers $V_N^j$ furnish integer-time propagations and $\pi_N(A)$ furnishes a new time-zero factor, so the next approximation again has the same form in all volumes and in the reconstruction. Any prior approximation error is multiplied by at most the norm of the next bounded insertion, since the complex time factors with $\Re z\ge0$ are contractions. Choose the tolerance successively for the finitely many steps. The resulting scalar sums converge uniformly because they contain finitely many parameter-independent Euclidean moments on the common subsequence. Finally use the product norm bound to approximate all $A_i$ in the completed algebra. This establishes convergence of the ground correlation functions; it requires no identification of the finite-volume Hilbert spaces and no claim that real time preserves a prescribed local observable algebra.

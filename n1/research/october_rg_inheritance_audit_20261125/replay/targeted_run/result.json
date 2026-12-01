@@ -1,0 +1,244 @@
+{
+  "status": "passed",
+  "upstream_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "started_utc": "2026-11-25T10:47:09.001394+00:00",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "majorana_input_commit": "124467b82fc5ba98dd409255d531951a3e848a69",
+  "majorana_source_git_blob": "df2ed3fe3b483d9dc15ab50485ec85880cf6faf1",
+  "majorana_source_sha256": "9d197fd7c55fda81eff419b95ea05071a1ee727a1d929c6722e17c80fefae1e8",
+  "source_build_present_at_start": false,
+  "commands": [
+    {
+      "arguments": [
+        "/workspace/scratch/0ad922780f4c/lean-audit-runtime/lean-4.32.0-linux/bin/lean",
+        "--version"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 0.064,
+      "log": "toolchain.log",
+      "log_sha256": "98e0981047bbf5c7289f7eb988532a4e923f301d2014b5633936cba0b1ffbc0a"
+    },
+    {
+      "arguments": [
+        "/workspace/scratch/0ad922780f4c/lean-audit-runtime/lean-4.32.0-linux/bin/lake",
+        "build",
+        "+YM.RG.Push",
+        "+YM.RG.History",
+        "+YM.Branch.Covariant"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 89.476,
+      "log": "upstream_build.log",
+      "log_sha256": "90f45552a8133cf5464107260bad3f7e1b32d4fd53b66140f9f9aca9ed6754a4"
+    },
+    {
+      "arguments": [
+        "/workspace/scratch/0ad922780f4c/lean-audit-runtime/lean-4.32.0-linux/bin/lake",
+        "env",
+        "lean",
+        "/workspace/scratch/0ad922780f4c/susy-lattice/n1/research/october_rg_inheritance_audit_20261125/replay/TargetedKernel.lean"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 2.682,
+      "log": "upstream_declarations.log",
+      "log_sha256": "1efaf3c892a1d525d4f24968511390864417509620b25c006c1f8f144f0c9cd0"
+    },
+    {
+      "arguments": [
+        "/workspace/scratch/0ad922780f4c/lean-audit-runtime/lean-4.32.0-linux/bin/lake",
+        "env",
+        "lean",
+        "/workspace/scratch/0ad922780f4c/lean-audit-runtime/SignedKernel.lean"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 2.931,
+      "log": "majorana_signed_kernel.log",
+      "log_sha256": "cbabeef598dcffdf997020cac7d1ee04f29a5ebb89c8b43364feae629a45b594"
+    }
+  ],
+  "scope": "Targeted compilation and axiom reports only; no full endpoint, no Comparator, no Majorana RG induction.",
+  "attribution": "Li Botao, human operator; GPT-6 Astra Pro lean_replay agent, independent AI replay.",
+  "integrity_before": {
+    "manifest_entries_checked": 9507,
+    "manifest_sha256": "7b4aefb2b7554495342c87ae9123e3e4137d02f0c03a08ed3eefe5988f4d9329",
+    "passed": true
+  },
+  "toolchain": "Lean (version 4.32.0, x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)",
+  "project_modules": [
+    "YM.Branch.Center",
+    "YM.Branch.Channel",
+    "YM.Branch.Covariant",
+    "YM.Branch.Pick",
+    "YM.Branch.Predict",
+    "YM.Branch.Slide",
+    "YM.Branch.Synchronize",
+    "YM.Branch.Transport",
+    "YM.Branch.Uniform",
+    "YM.Gauge.Casimir",
+    "YM.Gauge.Chart",
+    "YM.Gauge.Colors",
+    "YM.Gauge.Curvature",
+    "YM.Gauge.Lie",
+    "YM.Gauge.MatrixGroup",
+    "YM.Gauge.Nearest",
+    "YM.Lattice.Box",
+    "YM.Lattice.Faces",
+    "YM.Lattice.Foliation",
+    "YM.Lattice.Path",
+    "YM.Lattice.Route",
+    "YM.Lattice.Scale",
+    "YM.Lattice.Site",
+    "YM.Lattice.Subdivision",
+    "YM.Lattice.Support",
+    "YM.RG.Activities",
+    "YM.RG.ActivityBounds",
+    "YM.RG.Block",
+    "YM.RG.Bounded",
+    "YM.RG.History",
+    "YM.RG.Masks",
+    "YM.RG.Measurable",
+    "YM.RG.Patch",
+    "YM.RG.PathActions",
+    "YM.RG.Push",
+    "YM.Space.Configurations",
+    "YM.Space.Index",
+    "YM.Wilson.Law",
+    "YM.Wilson.Symmetry"
+  ],
+  "external_module_roots": [
+    "Mathlib.Algebra.Group.Pi.Basic",
+    "Mathlib.Algebra.Group.Subgroup.Defs",
+    "Mathlib.Analysis.Calculus.ContDiff.Basic",
+    "Mathlib.Analysis.Calculus.Deriv.Comp",
+    "Mathlib.Analysis.Calculus.Deriv.Mul",
+    "Mathlib.Analysis.Calculus.Deriv.Slope",
+    "Mathlib.Analysis.Calculus.Deriv.Star",
+    "Mathlib.Analysis.Calculus.InverseFunctionTheorem.ContDiff",
+    "Mathlib.Analysis.Calculus.LocalExtr.Basic",
+    "Mathlib.Analysis.InnerProductSpace.Calculus",
+    "Mathlib.Analysis.InnerProductSpace.Dual",
+    "Mathlib.Analysis.InnerProductSpace.Spectrum",
+    "Mathlib.Analysis.Matrix.Normed",
+    "Mathlib.Analysis.SpecialFunctions.Exponential",
+    "Mathlib.Analysis.SpecialFunctions.Log.Basic",
+    "Mathlib.Analysis.SpecialFunctions.Log.Summable",
+    "Mathlib.Data.Fintype.Perm",
+    "Mathlib.Data.Fintype.Pi",
+    "Mathlib.Data.Fintype.Prod",
+    "Mathlib.Data.Int.Interval",
+    "Mathlib.Data.PNat.Basic",
+    "Mathlib.Data.Pi.Interval",
+    "Mathlib.Data.ZMod.ValMinAbs",
+    "Mathlib.LinearAlgebra.Matrix.Trace",
+    "Mathlib.LinearAlgebra.Trace",
+    "Mathlib.LinearAlgebra.UnitaryGroup",
+    "Mathlib.Logic.Relation",
+    "Mathlib.MeasureTheory.Constructions.Pi",
+    "Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap",
+    "Mathlib.MeasureTheory.Integral.Pi",
+    "Mathlib.MeasureTheory.Measure.Haar.Basic",
+    "Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace",
+    "Mathlib.MeasureTheory.Measure.WithDensity",
+    "Mathlib.Order.Interval.Finset.Basic",
+    "Mathlib.Order.Interval.Finset.Fin",
+    "Mathlib.Tactic.Abel",
+    "Mathlib.Tactic.Group",
+    "Mathlib.Tactic.Ring",
+    "Mathlib.Topology.Algebra.Star.Unitary"
+  ],
+  "dependency_revisions": [
+    {
+      "name": "plausible",
+      "revision": "e12c1910fe855cbfc38803cd4e55543906d5fa62"
+    },
+    {
+      "name": "LeanSearchClient",
+      "revision": "c5d5b8fe6e5158def25cd28eb94e4141ad97c843"
+    },
+    {
+      "name": "importGraph",
+      "revision": "7e9612bf0b9ee66db3cb5b9988a35afc706f5a12"
+    },
+    {
+      "name": "proofwidgets",
+      "revision": "6e311e2a844da9b2cc3971187df2fe0066947b93"
+    },
+    {
+      "name": "aesop",
+      "revision": "a7dbf0c63b694e47f425f3dcddbc0e178bb432d3"
+    },
+    {
+      "name": "Qq",
+      "revision": "38d591e778f100aec9762bb582f9c7f55f50e9dc"
+    },
+    {
+      "name": "batteries",
+      "revision": "023ce7d62a0531e22a5331e20b587817a80d49ff"
+    },
+    {
+      "name": "Cli",
+      "revision": "88679d088c9720c27ebdf2ba4dafe17341747f94"
+    },
+    {
+      "name": "mathlib",
+      "revision": "81a5d257c8e410db227a6665ed08f64fea08e997"
+    }
+  ],
+  "upstream_axioms": {
+    "YM.RG.StepData.isKernel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "YM.RG.StepData.push_integral": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "YM.RG.StepData.push_integrable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "YM.RG.StepData.channel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "YM.RG.StepData.covary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "YM.RG.Calendar.blocks_go": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "YM.RG.History.partition_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "majorana_axioms": {
+    "YM.OctoberReview.push_signed_distance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "YM.OctoberReview.history_signed_distance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "integrity_after": {
+    "manifest_entries_checked": 9507,
+    "manifest_sha256": "7b4aefb2b7554495342c87ae9123e3e4137d02f0c03a08ed3eefe5988f4d9329",
+    "passed": true
+  },
+  "audit_source_sha256": "25e4b9935002b874d8c5c11a39fb2fb9d3f598a85428bb2271f4f72cd50d33b9",
+  "runner_sha256": "ea0ca33a50ebbab0b83d14e6e12a29654622e698187c227f62b60104ccbfcc8a",
+  "finished_utc": "2026-11-25T10:48:44.874635+00:00"
+}

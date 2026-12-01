@@ -1,0 +1,16 @@
+# Independent AI scope review
+
+On 2026-11-24 a separate Codex AI reviewer checked the proposed fixed-background lemma and its finite test. The research input identified by the packet is [Wilson PR #30, commit b1ebb2f](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/b1ebb2fb92d7108ac4f4ffd577ae05acd4cd7e9a). This review covers the mathematical statements and assumptions in the two local files identified below.
+
+| Reviewed file | SHA-256 |
+| --- | --- |
+| `README.md` | `21a60f0ecdfe93f5dd2bfd5f15793341ddd1cc7c7795f03aa733998b6ba629ad` |
+| `verify.py` | `9fb38dec0f8f37f075c769fa9724957d53e8543a112111b5e00bef65db6df97a` |
+
+**Analytic checks.** In (P), transport to the block root preserves each site norm. Comparing the block variance with its value about the root field and counting traversals gives the stated $JK$ factor. The coercivity conclusion applies to the specified pinned operator, with the specified Wilson Dirichlet form and normalization. For (1) the conjugation error is bounded by the same off-site sum in both the row and column Schur estimates. In (2) the differentiated Pfaffian contains two propagators across the edited supports. The smaller of the two edit ranks bounds the trace factor. The twice-differentiated inverse in (3) contains both orders of the cuts. I expanded the mixed derivative in (5), including cuts to the source rows. Each of its terms has at least one propagator between the two supports. The direct contact has its own mixed difference.
+
+**Normalization check.** The coefficient in (6) is the principal Pfaffian of the mixed source kernel times the scalar partition ratio. Its determinant gives the stated operator-norm bound at each degree. In (7), expanding the covariance and using the definition of the normalized reference cancels the two copies of the single-cut product. This holds coefficientwise, including the source dependence of the normalizing denominator. The revised text specifies a common support carrying all four integrals. Its alternative difference formula allows the single-cut weights to vanish on part of that support.
+
+**Finite replay.** I ran `python3 -I -B n1/research/two_cut_massive/verify.py` with Python 3.11.6 from the packet's project root. The exact arithmetic check passed all 256 source coefficients and found 36 nonzero quartic coefficients. As a separate scalar check, the four-site tridiagonal determinants obtained by the continuant recurrence give corner Pfaffians 209, 224, 224 and 240. Their cross ratio is 3135/3136. The second fixture gives a single-cut covariance of 1/4 and a ratio of averaged partitions of 10/9, even though the conditional cut weights factor on each of its two backgrounds.
+
+**Decision.** I accept the conditional fixed-background estimates at the stated scope. A spatial estimate for the covariance under the actual normalized compact gauge law, control of the mixed gauge and block factor, and scale-compatible summability of the physical source coefficients remain open. Application at the interacting mass trajectory also requires the inverse bound and the source and contact hypotheses for the actual cuts along that trajectory. This review awards zero construction points. The input assessment retains its score.

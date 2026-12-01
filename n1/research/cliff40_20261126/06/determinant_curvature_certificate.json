@@ -1,0 +1,611 @@
+{
+  "arithmetic": "exact fractions; no floating-point tests",
+  "budget_controls": {
+    "gauge_shell_coefficient": "-11/3",
+    "isolated_double_error_invoice": "1/49",
+    "majorana_shell_coefficient": "2/3",
+    "reference_ratio": "9/11",
+    "scope": "normalization algebra only; no lattice shell identification",
+    "sum_shell_coefficient": "-3"
+  },
+  "excluded_claims": [
+    "No proof of actual generated interacting gauge-jet bounds.",
+    "No proof of the blocked free lattice shell remainder.",
+    "No closure of Issue140, C16 or the full October Rep.",
+    "No Lean build or formal verification."
+  ],
+  "holonomy": {
+    "actual_wilson_hessian_lower_coefficient": "1/4374",
+    "checked_n": [
+      1,
+      128
+    ],
+    "values": [
+      {
+        "n": 1,
+        "second_price_response": "1"
+      },
+      {
+        "n": 2,
+        "second_price_response": "4"
+      },
+      {
+        "n": 3,
+        "second_price_response": "9"
+      },
+      {
+        "n": 4,
+        "second_price_response": "16"
+      },
+      {
+        "n": 5,
+        "second_price_response": "25"
+      },
+      {
+        "n": 6,
+        "second_price_response": "36"
+      },
+      {
+        "n": 7,
+        "second_price_response": "49"
+      },
+      {
+        "n": 8,
+        "second_price_response": "64"
+      },
+      {
+        "n": 9,
+        "second_price_response": "81"
+      },
+      {
+        "n": 10,
+        "second_price_response": "100"
+      },
+      {
+        "n": 11,
+        "second_price_response": "121"
+      },
+      {
+        "n": 12,
+        "second_price_response": "144"
+      },
+      {
+        "n": 13,
+        "second_price_response": "169"
+      },
+      {
+        "n": 14,
+        "second_price_response": "196"
+      },
+      {
+        "n": 15,
+        "second_price_response": "225"
+      },
+      {
+        "n": 16,
+        "second_price_response": "256"
+      },
+      {
+        "n": 17,
+        "second_price_response": "289"
+      },
+      {
+        "n": 18,
+        "second_price_response": "324"
+      },
+      {
+        "n": 19,
+        "second_price_response": "361"
+      },
+      {
+        "n": 20,
+        "second_price_response": "400"
+      },
+      {
+        "n": 21,
+        "second_price_response": "441"
+      },
+      {
+        "n": 22,
+        "second_price_response": "484"
+      },
+      {
+        "n": 23,
+        "second_price_response": "529"
+      },
+      {
+        "n": 24,
+        "second_price_response": "576"
+      },
+      {
+        "n": 25,
+        "second_price_response": "625"
+      },
+      {
+        "n": 26,
+        "second_price_response": "676"
+      },
+      {
+        "n": 27,
+        "second_price_response": "729"
+      },
+      {
+        "n": 28,
+        "second_price_response": "784"
+      },
+      {
+        "n": 29,
+        "second_price_response": "841"
+      },
+      {
+        "n": 30,
+        "second_price_response": "900"
+      },
+      {
+        "n": 31,
+        "second_price_response": "961"
+      },
+      {
+        "n": 32,
+        "second_price_response": "1024"
+      },
+      {
+        "n": 33,
+        "second_price_response": "1089"
+      },
+      {
+        "n": 34,
+        "second_price_response": "1156"
+      },
+      {
+        "n": 35,
+        "second_price_response": "1225"
+      },
+      {
+        "n": 36,
+        "second_price_response": "1296"
+      },
+      {
+        "n": 37,
+        "second_price_response": "1369"
+      },
+      {
+        "n": 38,
+        "second_price_response": "1444"
+      },
+      {
+        "n": 39,
+        "second_price_response": "1521"
+      },
+      {
+        "n": 40,
+        "second_price_response": "1600"
+      },
+      {
+        "n": 41,
+        "second_price_response": "1681"
+      },
+      {
+        "n": 42,
+        "second_price_response": "1764"
+      },
+      {
+        "n": 43,
+        "second_price_response": "1849"
+      },
+      {
+        "n": 44,
+        "second_price_response": "1936"
+      },
+      {
+        "n": 45,
+        "second_price_response": "2025"
+      },
+      {
+        "n": 46,
+        "second_price_response": "2116"
+      },
+      {
+        "n": 47,
+        "second_price_response": "2209"
+      },
+      {
+        "n": 48,
+        "second_price_response": "2304"
+      },
+      {
+        "n": 49,
+        "second_price_response": "2401"
+      },
+      {
+        "n": 50,
+        "second_price_response": "2500"
+      },
+      {
+        "n": 51,
+        "second_price_response": "2601"
+      },
+      {
+        "n": 52,
+        "second_price_response": "2704"
+      },
+      {
+        "n": 53,
+        "second_price_response": "2809"
+      },
+      {
+        "n": 54,
+        "second_price_response": "2916"
+      },
+      {
+        "n": 55,
+        "second_price_response": "3025"
+      },
+      {
+        "n": 56,
+        "second_price_response": "3136"
+      },
+      {
+        "n": 57,
+        "second_price_response": "3249"
+      },
+      {
+        "n": 58,
+        "second_price_response": "3364"
+      },
+      {
+        "n": 59,
+        "second_price_response": "3481"
+      },
+      {
+        "n": 60,
+        "second_price_response": "3600"
+      },
+      {
+        "n": 61,
+        "second_price_response": "3721"
+      },
+      {
+        "n": 62,
+        "second_price_response": "3844"
+      },
+      {
+        "n": 63,
+        "second_price_response": "3969"
+      },
+      {
+        "n": 64,
+        "second_price_response": "4096"
+      },
+      {
+        "n": 65,
+        "second_price_response": "4225"
+      },
+      {
+        "n": 66,
+        "second_price_response": "4356"
+      },
+      {
+        "n": 67,
+        "second_price_response": "4489"
+      },
+      {
+        "n": 68,
+        "second_price_response": "4624"
+      },
+      {
+        "n": 69,
+        "second_price_response": "4761"
+      },
+      {
+        "n": 70,
+        "second_price_response": "4900"
+      },
+      {
+        "n": 71,
+        "second_price_response": "5041"
+      },
+      {
+        "n": 72,
+        "second_price_response": "5184"
+      },
+      {
+        "n": 73,
+        "second_price_response": "5329"
+      },
+      {
+        "n": 74,
+        "second_price_response": "5476"
+      },
+      {
+        "n": 75,
+        "second_price_response": "5625"
+      },
+      {
+        "n": 76,
+        "second_price_response": "5776"
+      },
+      {
+        "n": 77,
+        "second_price_response": "5929"
+      },
+      {
+        "n": 78,
+        "second_price_response": "6084"
+      },
+      {
+        "n": 79,
+        "second_price_response": "6241"
+      },
+      {
+        "n": 80,
+        "second_price_response": "6400"
+      },
+      {
+        "n": 81,
+        "second_price_response": "6561"
+      },
+      {
+        "n": 82,
+        "second_price_response": "6724"
+      },
+      {
+        "n": 83,
+        "second_price_response": "6889"
+      },
+      {
+        "n": 84,
+        "second_price_response": "7056"
+      },
+      {
+        "n": 85,
+        "second_price_response": "7225"
+      },
+      {
+        "n": 86,
+        "second_price_response": "7396"
+      },
+      {
+        "n": 87,
+        "second_price_response": "7569"
+      },
+      {
+        "n": 88,
+        "second_price_response": "7744"
+      },
+      {
+        "n": 89,
+        "second_price_response": "7921"
+      },
+      {
+        "n": 90,
+        "second_price_response": "8100"
+      },
+      {
+        "n": 91,
+        "second_price_response": "8281"
+      },
+      {
+        "n": 92,
+        "second_price_response": "8464"
+      },
+      {
+        "n": 93,
+        "second_price_response": "8649"
+      },
+      {
+        "n": 94,
+        "second_price_response": "8836"
+      },
+      {
+        "n": 95,
+        "second_price_response": "9025"
+      },
+      {
+        "n": 96,
+        "second_price_response": "9216"
+      },
+      {
+        "n": 97,
+        "second_price_response": "9409"
+      },
+      {
+        "n": 98,
+        "second_price_response": "9604"
+      },
+      {
+        "n": 99,
+        "second_price_response": "9801"
+      },
+      {
+        "n": 100,
+        "second_price_response": "10000"
+      },
+      {
+        "n": 101,
+        "second_price_response": "10201"
+      },
+      {
+        "n": 102,
+        "second_price_response": "10404"
+      },
+      {
+        "n": 103,
+        "second_price_response": "10609"
+      },
+      {
+        "n": 104,
+        "second_price_response": "10816"
+      },
+      {
+        "n": 105,
+        "second_price_response": "11025"
+      },
+      {
+        "n": 106,
+        "second_price_response": "11236"
+      },
+      {
+        "n": 107,
+        "second_price_response": "11449"
+      },
+      {
+        "n": 108,
+        "second_price_response": "11664"
+      },
+      {
+        "n": 109,
+        "second_price_response": "11881"
+      },
+      {
+        "n": 110,
+        "second_price_response": "12100"
+      },
+      {
+        "n": 111,
+        "second_price_response": "12321"
+      },
+      {
+        "n": 112,
+        "second_price_response": "12544"
+      },
+      {
+        "n": 113,
+        "second_price_response": "12769"
+      },
+      {
+        "n": 114,
+        "second_price_response": "12996"
+      },
+      {
+        "n": 115,
+        "second_price_response": "13225"
+      },
+      {
+        "n": 116,
+        "second_price_response": "13456"
+      },
+      {
+        "n": 117,
+        "second_price_response": "13689"
+      },
+      {
+        "n": 118,
+        "second_price_response": "13924"
+      },
+      {
+        "n": 119,
+        "second_price_response": "14161"
+      },
+      {
+        "n": 120,
+        "second_price_response": "14400"
+      },
+      {
+        "n": 121,
+        "second_price_response": "14641"
+      },
+      {
+        "n": 122,
+        "second_price_response": "14884"
+      },
+      {
+        "n": 123,
+        "second_price_response": "15129"
+      },
+      {
+        "n": 124,
+        "second_price_response": "15376"
+      },
+      {
+        "n": 125,
+        "second_price_response": "15625"
+      },
+      {
+        "n": 126,
+        "second_price_response": "15876"
+      },
+      {
+        "n": 127,
+        "second_price_response": "16129"
+      },
+      {
+        "n": 128,
+        "second_price_response": "16384"
+      }
+    ]
+  },
+  "input_main": "8a3955f7e378c1e7779e4e9123f4a83a8ce63e84",
+  "matrix_cases": [
+    {
+      "all_three_omission_controls_rejected": true,
+      "comparison_error": "220090360176726035832981755241795081122075019925798246902576087442094089427/362720509430312523097053564788057058077487729855120592920761415090428217165000",
+      "comparison_upper_bound": "3248630249855280116122598704212427899407131520750679/45078166578792904428367952916031578088218870254593100",
+      "dimension": 12,
+      "five_product_telescoping": true,
+      "full_pfaffian_hessian": "-74487084939545227144106105357027234509613425946853831729/350973659244891003823351647988644841091114284102137455000",
+      "inverse_series_q": "2062253456/501131764197",
+      "noncommuting_jets": true,
+      "pfaffian_subsets": 233,
+      "reference_hessian": "-17307295170897423650230616/81783594744754662349063005",
+      "seed": 1
+    },
+    {
+      "all_three_omission_controls_rejected": true,
+      "comparison_error": "7237339359873750591636921541446240898758636055030935846672020205658838474224/5052090258030673126520164745208830258059655639655918887538889586151755842764375",
+      "comparison_upper_bound": "8551120338253078786672097193579252951978693113809376/124272110855051077219416762151609717514173314606412233",
+      "dimension": 12,
+      "five_product_telescoping": true,
+      "full_pfaffian_hessian": "-206793831409612156026786010671245101263172423951610863984/1020926705479150826338413346264908836564105712132633268875",
+      "inverse_series_q": "680309192/170843985803",
+      "noncommuting_jets": true,
+      "pfaffian_subsets": 233,
+      "reference_hessian": "-488548926458019366922071872/2429111504382575521312794375",
+      "seed": 2
+    },
+    {
+      "all_three_omission_controls_rejected": true,
+      "comparison_error": "23311049122388930659573732225105421126768344163436830503647018247080112/17790474275345988549063113673409412758177967631136575564813447971741824125",
+      "comparison_upper_bound": "31040903777822012924228572219560033039916436092173024/492287762211072672686704222994653803842190508664076481",
+      "dimension": 12,
+      "five_product_telescoping": true,
+      "full_pfaffian_hessian": "-228787191297518852599461007105533042838017991697712/1245193989775533757827296532563489240411473744836625",
+      "inverse_series_q": "681916404/182584391213",
+      "noncommuting_jets": true,
+      "pfaffian_subsets": 233,
+      "reference_hessian": "-71558032467632457522377536/392258134266832451524343955",
+      "seed": 4
+    },
+    {
+      "all_three_omission_controls_rejected": true,
+      "comparison_error": "12154793206062834662791470238319174850268680594697222990392124177550492012/19083201307692232415710077274398196875757304716540323183031184741993117079375",
+      "comparison_upper_bound": "6216205145318895619654942489056512376341667601400/111088753105779195937240933023176338046968341130209",
+      "dimension": 12,
+      "five_product_telescoping": true,
+      "full_pfaffian_hessian": "-11762718843199412375422648482983857301444485603254967676/73658715935805908083924531038717470451515540255841067875",
+      "inverse_series_q": "710936720/208750026707",
+      "noncommuting_jets": true,
+      "pfaffian_subsets": 233,
+      "reference_hessian": "-34938707180388294933797248/219664015360526832319179375",
+      "seed": 7
+    }
+  ],
+  "plaquette_incidence_cases": [
+    {
+      "incidences_per_site": 24,
+      "majorana_color_corner_factor": "1",
+      "plaquettes": 486,
+      "side": 3,
+      "sites": 81
+    },
+    {
+      "incidences_per_site": 24,
+      "majorana_color_corner_factor": "1",
+      "plaquettes": 1536,
+      "side": 4,
+      "sites": 256
+    }
+  ],
+  "schema_version": 1,
+  "task": "cliff40-06"
+}

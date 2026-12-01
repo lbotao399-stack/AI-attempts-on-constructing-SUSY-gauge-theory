@@ -1,0 +1,231 @@
+{
+  "actual_raw_Q_updates": [
+    {
+      "both_raw_blocks_are_contractions_by_exact_principal_minors": true,
+      "exact_color_gram_update_rank": 4,
+      "fixture": "center_forward_time",
+      "full_four_spin_gram_update_rank": 16,
+      "path_reads_of_changed_link": 79,
+      "raw_q_color_shape": [
+        3,
+        243
+      ],
+      "row_span_factorization_checked_all_243_color_columns": true,
+      "two_q_row_span_rank": 5
+    },
+    {
+      "both_raw_blocks_are_contractions_by_exact_principal_minors": true,
+      "exact_color_gram_update_rank": 4,
+      "fixture": "negative_time_thermal_seam",
+      "full_four_spin_gram_update_rank": 16,
+      "path_reads_of_changed_link": 79,
+      "raw_q_color_shape": [
+        3,
+        243
+      ],
+      "row_span_factorization_checked_all_243_color_columns": true,
+      "two_q_row_span_rank": 5
+    },
+    {
+      "both_raw_blocks_are_contractions_by_exact_principal_minors": true,
+      "exact_color_gram_update_rank": 4,
+      "fixture": "off_center_internal_space",
+      "full_four_spin_gram_update_rank": 16,
+      "path_reads_of_changed_link": 13,
+      "raw_q_color_shape": [
+        3,
+        243
+      ],
+      "row_span_factorization_checked_all_243_color_columns": true,
+      "two_q_row_span_rank": 5
+    },
+    {
+      "both_raw_blocks_are_contractions_by_exact_principal_minors": true,
+      "exact_color_gram_update_rank": 0,
+      "fixture": "cross_cell_unused",
+      "full_four_spin_gram_update_rank": 0,
+      "path_reads_of_changed_link": 0,
+      "raw_q_color_shape": [
+        3,
+        243
+      ],
+      "row_span_factorization_checked_all_243_color_columns": true,
+      "two_q_row_span_rank": 3
+    }
+  ],
+  "arithmetic": "Exact rational and Gaussian-rational arithmetic; no floating samples",
+  "constants": {
+    "Pfaffian_exponent_per_link_bound": 16,
+    "complex_relative_error": "1/4",
+    "general_odd_ratio_constants": [
+      {
+        "inverse_gap": "108",
+        "local_determinant_base": "973",
+        "odd_ratio": 3
+      },
+      {
+        "inverse_gap": "1500",
+        "local_determinant_base": "13501",
+        "odd_ratio": 5
+      },
+      {
+        "inverse_gap": "8232",
+        "local_determinant_base": "74089",
+        "odd_ratio": 7
+      },
+      {
+        "inverse_gap": "29160",
+        "local_determinant_base": "262441",
+        "odd_ratio": 9
+      },
+      {
+        "inverse_gap": "7164612",
+        "local_determinant_base": "64481509",
+        "odd_ratio": 27
+      }
+    ],
+    "rank_per_link_bound": 32,
+    "ratio_three_determinant_base": 973
+  },
+  "full_spin_color_link_updates": [
+    {
+      "Majorana_skewness_checked": true,
+      "Wilson_link_update_rank": 8,
+      "adjoint_difference_rank": 2,
+      "axis": 0,
+      "fixed_seam_sign": 1,
+      "full_two_site_spin_color_dimension": 24,
+      "projector_ranks": [
+        2,
+        2
+      ]
+    },
+    {
+      "Majorana_skewness_checked": true,
+      "Wilson_link_update_rank": 8,
+      "adjoint_difference_rank": 2,
+      "axis": 0,
+      "fixed_seam_sign": -1,
+      "full_two_site_spin_color_dimension": 24,
+      "projector_ranks": [
+        2,
+        2
+      ]
+    },
+    {
+      "Majorana_skewness_checked": true,
+      "Wilson_link_update_rank": 8,
+      "adjoint_difference_rank": 2,
+      "axis": 1,
+      "fixed_seam_sign": 1,
+      "full_two_site_spin_color_dimension": 24,
+      "projector_ranks": [
+        2,
+        2
+      ]
+    },
+    {
+      "Majorana_skewness_checked": true,
+      "Wilson_link_update_rank": 8,
+      "adjoint_difference_rank": 2,
+      "axis": 1,
+      "fixed_seam_sign": -1,
+      "full_two_site_spin_color_dimension": 24,
+      "projector_ranks": [
+        2,
+        2
+      ]
+    },
+    {
+      "Majorana_skewness_checked": true,
+      "Wilson_link_update_rank": 8,
+      "adjoint_difference_rank": 2,
+      "axis": 2,
+      "fixed_seam_sign": 1,
+      "full_two_site_spin_color_dimension": 24,
+      "projector_ranks": [
+        2,
+        2
+      ]
+    },
+    {
+      "Majorana_skewness_checked": true,
+      "Wilson_link_update_rank": 8,
+      "adjoint_difference_rank": 2,
+      "axis": 2,
+      "fixed_seam_sign": -1,
+      "full_two_site_spin_color_dimension": 24,
+      "projector_ranks": [
+        2,
+        2
+      ]
+    },
+    {
+      "Majorana_skewness_checked": true,
+      "Wilson_link_update_rank": 8,
+      "adjoint_difference_rank": 2,
+      "axis": 3,
+      "fixed_seam_sign": 1,
+      "full_two_site_spin_color_dimension": 24,
+      "projector_ranks": [
+        2,
+        2
+      ]
+    },
+    {
+      "Majorana_skewness_checked": true,
+      "Wilson_link_update_rank": 8,
+      "adjoint_difference_rank": 2,
+      "axis": 3,
+      "fixed_seam_sign": -1,
+      "full_two_site_spin_color_dimension": 24,
+      "projector_ranks": [
+        2,
+        2
+      ]
+    }
+  ],
+  "geometry": {
+    "all_path_vertices_inside_their_own_disjoint_cell": true,
+    "all_shortest_paths": 162048,
+    "cells": 256,
+    "coarse_sides": [
+      4,
+      4,
+      4,
+      4
+    ],
+    "fine_sides": [
+      12,
+      12,
+      12,
+      12
+    ],
+    "maximum_cells_per_link": 1,
+    "paths_per_cell": 633,
+    "thermal_seam_path_reads": 17728,
+    "unused_cross_cell_positive_links": 27648,
+    "used_positive_links": 55296
+  },
+  "normalization_and_complete_sources": {
+    "commuting_source_degrees": [
+      0,
+      1,
+      2
+    ],
+    "complete_input_coefficients": 6672,
+    "exterior_fibers": 3,
+    "full_exterior_generators": 24,
+    "joint_event_cases": 24,
+    "one_oscillation_normalization_checked": true,
+    "original_source_generators": 12,
+    "product_of_warning_marginals_negative_control": true,
+    "retained_generators": 12,
+    "saturated_coefficients_retained": true
+  },
+  "proof_sha256": "483e6e981168f95ac5913a58a1f7cd303e9c02e366a0e78d811a0d57bd5d4b25",
+  "scope": "Finite identities only; analytic all-volume and invoice claims are in the proof",
+  "status": "PASS",
+  "sympy_version": "1.14.0",
+  "verifier_sha256": "70adb00b03388d83290bb902264714d5af90c5d06557d573a40962d7068316a0"
+}

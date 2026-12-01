@@ -1,0 +1,111 @@
+{
+  "status": "pass",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, closure_audit; operator Li Botao",
+  "source_pin": "b379615f559643d30b49fb2e05e1efb83d755fc8",
+  "registry_sha256": "6a51f41981ba8ff469772245918d66bebca7b97f65eb45bf7abf1adb7b65166e",
+  "source_root": "/workspace/scratch/9d222de56083/ym-review/submissions/openai-20261028/submission",
+  "second_copy": "/workspace/scratch/9d222de56083/ym-source",
+  "sources": [
+    {
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/IssuePlan.lean",
+      "sha256": "8de6a0a98735b32b4cfd6a6ee3a0389727502bd369445a9654da64f18dce5f21",
+      "manifest_match": true,
+      "second_copy_sha256": "8de6a0a98735b32b4cfd6a6ee3a0389727502bd369445a9654da64f18dce5f21",
+      "declaration_tokens": [
+        {
+          "name": "Expense",
+          "line": 34
+        },
+        {
+          "name": "Ledgered",
+          "line": 46
+        },
+        {
+          "name": "quotesTogether",
+          "line": 52
+        },
+        {
+          "name": "Need",
+          "line": 76
+        },
+        {
+          "name": "exists_floors",
+          "line": 79
+        },
+        {
+          "name": "Purchase",
+          "line": 88
+        },
+        {
+          "name": "waits",
+          "line": 98
+        }
+      ]
+    },
+    {
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Wall.lean",
+      "sha256": "56c8cac276c9e4a3422010db1d849aea0c2e3bd4ffd17fc8a651d19e2881ea00",
+      "manifest_match": true,
+      "second_copy_sha256": "56c8cac276c9e4a3422010db1d849aea0c2e3bd4ffd17fc8a651d19e2881ea00",
+      "declaration_tokens": [
+        {
+          "name": "aim_budget",
+          "line": 20
+        },
+        {
+          "name": "testing",
+          "line": 49
+        },
+        {
+          "name": "walls",
+          "line": 63
+        }
+      ]
+    },
+    {
+      "path": "YM/PhysicalNext/RG_NEXT_COMPLETE_REPEATABLE_NONLINEAR_STEP/Instruments.lean",
+      "sha256": "c5e914025365c2d336e957bd160d4fae1214b710b02be46a41286f72dff45f43",
+      "manifest_match": true,
+      "second_copy_sha256": "c5e914025365c2d336e957bd160d4fae1214b710b02be46a41286f72dff45f43",
+      "declaration_tokens": [
+        {
+          "name": "Base",
+          "line": 28
+        },
+        {
+          "name": "budgets",
+          "line": 36
+        },
+        {
+          "name": "Concert",
+          "line": 52
+        },
+        {
+          "name": "Base.width",
+          "line": 56
+        }
+      ]
+    },
+    {
+      "path": "YM/PhysicalNext/RG_NEXT_COMPLETE_REPEATABLE_NONLINEAR_STEP/Height/Highway.lean",
+      "sha256": "717b9bfeda7526f3b0ec6248d8e2259df61557a18d83b3dfb11fabffd0e66b2e",
+      "manifest_match": true,
+      "second_copy_sha256": "717b9bfeda7526f3b0ec6248d8e2259df61557a18d83b3dfb11fabffd0e66b2e",
+      "declaration_tokens": [
+        {
+          "name": "asset",
+          "line": 26
+        },
+        {
+          "name": "asset_pos",
+          "line": 27
+        }
+      ]
+    }
+  ],
+  "verification": "source_checks from verify_closure_audit.py, applied only to the additional calendar registry",
+  "limitations": [
+    "Source identities and declaration-token presence only.",
+    "No Lean replay or semantic dependency certification."
+  ]
+}

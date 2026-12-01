@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-26",
+  "timezone": "Asia/Shanghai",
+  "human_operator": "Li Botao",
+  "coordinator": "ChatGPT GPT-6 Astra Pro /root",
+  "input_main": "8a3955f7e378c1e7779e4e9123f4a83a8ce63e84",
+  "input_main_tree": "aa9831f275b430bb04fd2d9b52bef84f0fca1790",
+  "publication_branch": "work/134-cliff40-analytic-advance",
+  "issues": [
+    137,
+    142,
+    144
+  ],
+  "umbrella_issue": 134,
+  "accepted_scope": "Bounded analytic component theorems with explicit unproved physical suppliers; exact finite algebra checks are distinct evidence.",
+  "science_review_map": [
+    {
+      "task": "03",
+      "author": "/root/gap137",
+      "reviewer": "/root/forced142",
+      "proof": "03/admitted_curved_history.md",
+      "review": "03/review_by_forced142.md"
+    },
+    {
+      "task": "08",
+      "author": "/root/forced142",
+      "reviewer": "/root/cumulant144",
+      "proof": "08/interacting_forced_invoices.md",
+      "review": "08/review_by_cumulant144.md"
+    },
+    {
+      "task": "10",
+      "author": "/root/cumulant144",
+      "reviewer": "/root/gap137",
+      "proof": "10/README.md",
+      "review": "10/review_by_gap137.md"
+    }
+  ],
+  "review_type": "Separately attributed internal AI review from the same GPT-6 Astra Pro model family; not external human refereeing.",
+  "command_actually_run": "python3 -I -B n1/research/cliff40_20261126/reproduce.py --output n1/research/cliff40_20261126/integrated_replay_receipt.json",
+  "exact_replay_receipt": "integrated_replay_receipt.json",
+  "integration_review": "review/integration_scope.md",
+  "no_new_lean_declarations": true,
+  "lean_build_run": false,
+  "actual_coupled_closure_claimed": false,
+  "issues_remain_open": true,
+  "frozen_route_scores": [
+    25,
+    26,
+    40
+  ],
+  "score_change_requested": false,
+  "files": [
+    {
+      "path": "03/README.md",
+      "bytes": 4112,
+      "sha256": "efd687b209960cf3ee3a1b90bcd7e49bb48d790a1e14f7753a5e69475bde7d81",
+      "git_blob_sha": "974a344b62920b4afc94f290ceb19d5e94412506"
+    },
+    {
+      "path": "03/admitted_curved_history.md",
+      "bytes": 22314,
+      "sha256": "2aae2a74c228b53750063d89364b602f5117a53eed58b3c6f5f9b61944827300",
+      "git_blob_sha": "75ed57ac564ec4296b8d05c090e3c1bb965c16db"
+    },
+    {
+      "path": "03/exact_certificate.json",
+      "bytes": 4076,
+      "sha256": "07a813c6d79a440dbef9d9617f8d99a762783c083f4e6490e6dd3810c6ff3300",
+      "git_blob_sha": "c26ca0215f0a29b93ebcecf388b3f640c1bbcb93"
+    },
+    {
+      "path": "03/review_by_forced142.md",
+      "bytes": 6033,
+      "sha256": "a373ce99fee0c9a9db92e5562516e0f0ddd552a26d1a58af6ed52d32cf5bc985",
+      "git_blob_sha": "3e6129dfcd7b6b9a688231f4e188b0264c56470e"
+    },
+    {
+      "path": "03/source_registry.json",
+      "bytes": 2407,
+      "sha256": "0cac728a3be102e321125a339092e44472bd0f53dc5b28b077690daeda81c9a4",
+      "git_blob_sha": "2a5344281cc79e54fdf008ffd8b394851fa4d454"
+    },
+    {
+      "path": "03/verify_admitted_history.py",
+      "bytes": 12815,
+      "sha256": "3b8d9a496c0e756f62a8d9c630d8dbe737bc47d88d1916042d3b54b13d0a06d3",
+      "git_blob_sha": "0b4ee15314f97ba1e584c4e7951cc8988ade0d76"
+    },
+    {
+      "path": "08/README.md",
+      "bytes": 4588,
+      "sha256": "552b4b07093038b504e1a5125ba0b09b3f06c935d6061d172c5e3e035744988d",
+      "git_blob_sha": "ba05d49e67ae1ea0831e3a8fdfb52e7171516839"
+    },
+    {
+      "path": "08/interacting_forced_invoices.md",
+      "bytes": 35470,
+      "sha256": "7191fed342b4ff9ccbcef87716b6050c73150719b0da5e6b2500fa7f49d7d965",
+      "git_blob_sha": "41e53f050ebd49a5559ef6700b36e7c8818f73fb"
+    },
+    {
+      "path": "08/moving_majorana_certificate.json",
+      "bytes": 3721,
+      "sha256": "93c97c7ae58c81c1ec40318e2ef3c8db0a7301e83cec6edf66c17f04c21257bc",
+      "git_blob_sha": "c530b71baa633cc4a665bb7fdb834208914c9ef6"
+    },
+    {
+      "path": "08/review_by_cumulant144.md",
+      "bytes": 10572,
+      "sha256": "bc3fa91b9e5ba7218de7dc8b9177421af1406cc3766c554dce4a8195a7d403c5",
+      "git_blob_sha": "d0d2629385bb0e56deac485ba9d92998e5258e68"
+    },
+    {
+      "path": "08/source_registry.json",
+      "bytes": 3589,
+      "sha256": "3e3f8746ca46f4b848e9d976f005cd70122a138eabd15fc7ef9a1a58064c3193",
+      "git_blob_sha": "6c34d51dcb4ffd2bd38e93835361321525291cbf"
+    },
+    {
+      "path": "08/verify_moving_majorana_invoices.py",
+      "bytes": 23940,
+      "sha256": "d1aa022ef3d6ecc647e73104c9c760051218c34a5a31a933b05461ebc1ff15db",
+      "git_blob_sha": "b392833f96763a6b1103d5068d23b0aa45a71663"
+    },
+    {
+      "path": "10/CONTINUE.md",
+      "bytes": 4920,
+      "sha256": "55d9495d81e628309665168bf80f48090498529ce5ec5126be39ce3c46321281",
+      "git_blob_sha": "490fd65d5a6098e689b24fae265f1955d7373e5c"
+    },
+    {
+      "path": "10/README.md",
+      "bytes": 25957,
+      "sha256": "70db1a61f3d37c1254db5cbcddbc8b3c5d21a7e1b14ae65234e033c9751ce39d",
+      "git_blob_sha": "102683a9313ebaea1dc631dc61637164103da032"
+    },
+    {
+      "path": "10/marked_response_certificate.json",
+      "bytes": 3381,
+      "sha256": "af2f5adc7a75702a48178cee0a252787f4b6954c3aa1069c9e2817afbb9c18ce",
+      "git_blob_sha": "530ace5692defbec08ab922267b0e5669a906495"
+    },
+    {
+      "path": "10/review_by_gap137.md",
+      "bytes": 5728,
+      "sha256": "55d8a0d49eab918a7c24d88f3795249a91ebfcf6dd0370bbabecd013a81801af",
+      "git_blob_sha": "b9892e1b12163affda123a9fb489b5cb23ab7248"
+    },
+    {
+      "path": "10/verify_marked_responses.py",
+      "bytes": 12867,
+      "sha256": "d2eca573564c5ee34276f5415f72ec047793947b29601692ac2e0878177da67b",
+      "git_blob_sha": "8e3aec7d664ea0f573b3bc9b957c2dba3ea390cd"
+    },
+    {
+      "path": "README.md",
+      "bytes": 8131,
+      "sha256": "85ba5b597baeb75fa60d14138890f4b0080aacf83d0a5bcaf223d942542ebfc3",
+      "git_blob_sha": "4c564bc03fd398380be21d67d7514dbffc7e49ff"
+    },
+    {
+      "path": "integrated_replay_receipt.json",
+      "bytes": 2225,
+      "sha256": "57829e323b4ff80328cc66c67f06b484abf0f2c1b24a04593931a97656aa2d49",
+      "git_blob_sha": "b68ac03e48b2c13c30664a01cd646c5f4cea1168"
+    },
+    {
+      "path": "reproduce.py",
+      "bytes": 3442,
+      "sha256": "9b1ea8c8f79078bbb13d335d2a16cf393159e5b749b807a0bda7162f3514efbc",
+      "git_blob_sha": "85f6d7c214b5306e1e0f0c52dbe34f8e1dd1f479"
+    },
+    {
+      "path": "review/integration_scope.md",
+      "bytes": 11265,
+      "sha256": "8b1f919420a21c3281c485cea8c5f7b8036b6e621b0188c20034d1c55b7e5ff0",
+      "git_blob_sha": "e84d0df4c748a18c4b71f991a9b792ed23d63707"
+    }
+  ],
+  "manifest_hash_policy": "This manifest does not include its own hash; the Git commit pins it."
+}

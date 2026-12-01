@@ -1,0 +1,436 @@
+{
+  "committee_commit": "b379615f559643d30b49fb2e05e1efb83d755fc8",
+  "toolchain": "Lean (version 4.32.0, arm64-apple-darwin24.6.0, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)",
+  "dependency_pins_checked": [
+    "plausible",
+    "LeanSearchClient",
+    "importGraph",
+    "proofwidgets",
+    "aesop",
+    "Qq",
+    "batteries",
+    "Cli",
+    "mathlib"
+  ],
+  "official_integrity": {
+    "submission_files": 9508,
+    "review_modules": 43,
+    "submission_manifest_sha256": "7b4aefb2b7554495342c87ae9123e3e4137d02f0c03a08ed3eefe5988f4d9329",
+    "passed": true
+  },
+  "upstream_modules": [
+    {
+      "unit": "YM/Next/STATIONARY/OneLoop/Lattice.lean",
+      "source_sha256": "e48813bb92b6557b5ccb50f5beb8b90f13a42b6780aae26e5850309e99a4f8d5",
+      "warnings": [
+        "Variable name `hv` is not explicitly referenced.",
+        "Variable name `hq` is not explicitly referenced.",
+        "Variable name `hq` is not explicitly referenced.",
+        "Variable name `hG` is not explicitly referenced."
+      ]
+    },
+    {
+      "unit": "YM/Next/STATIONARY/OneLoop/WilsonVertices.lean",
+      "source_sha256": "fbe3b20b42c72ab18700be092fa7f4f3af9b71efdfbf0fca426f88c7b5661697",
+      "warnings": [
+        "automatically included section variable(s) unused in theorem `YM.Stationary.furtiveP`:",
+        "This simp argument is unused:",
+        "This simp argument is unused:"
+      ]
+    },
+    {
+      "unit": "YM/Next/STATIONARY/OneLoop/Leading.lean",
+      "source_sha256": "4002707d0b1280e0d0d60e15f853269ef14285896e35d4a6247829f6e107f5ed",
+      "warnings": [
+        "This simp argument is unused:",
+        "'push_cast' tactic does nothing",
+        "automatically included section variable(s) unused in theorem `YM.Stationary.Barter.windowR`:",
+        "This simp argument is unused:"
+      ]
+    },
+    {
+      "unit": "YM/Next/STATIONARY/OneLoop/Weights.lean",
+      "source_sha256": "4314eb969394c326e4804255db2719146a385d764479336a379afb943df1bee9",
+      "warnings": [
+        "Variable name `i` is not explicitly referenced.",
+        "Variable name `j` is not explicitly referenced.",
+        "This simp argument is unused:",
+        "This simp argument is unused:"
+      ]
+    },
+    {
+      "unit": "YM/Next/STATIONARY/OneLoop/Propagators.lean",
+      "source_sha256": "a65352f0c7aba8f13ee1015266cd523b8de0f1dafe2c75c59db3217d5a702404",
+      "warnings": [
+        "Variable name `t` is not explicitly referenced.",
+        "This simp argument is unused:",
+        "Variable name `hv` is not explicitly referenced."
+      ]
+    },
+    {
+      "unit": "YM/Next/STATIONARY/OneLoop/Bubbles.lean",
+      "source_sha256": "6be711bb23ad45759d71d1872e2789874b016e251d295f2825927f5aaaad9fb3",
+      "warnings": [
+        "This simp argument is unused:",
+        "This simp argument is unused:",
+        "This simp argument is unused:"
+      ]
+    },
+    {
+      "unit": "YM/Next/STATIONARY/OneLoop/MomentumIntegral.lean",
+      "source_sha256": "064ef92d2f29bd56524a866e5c8848cea875254217b3280aded8c14f86d276c4",
+      "warnings": [
+        "automatically included section variable(s) unused in theorem `YM.Stationary.prismAx`:"
+      ]
+    }
+  ],
+  "su2_lie_projection": {
+    "original": "YM/Examples/SU2.lean",
+    "original_sha256": "3d9e140a0d1741287d742ecf5d85639c5ad5cb7b98bb294b3a7ccd6ed211a63c",
+    "projected_sha256": "8349ed84afd200401b13aa9f7001b8b575c7830d99414adadb435c7464ff7605",
+    "scope": "Lie algebra and simplicity up to the joint existence theorem; isolated namespace and 13 visibility changes."
+  },
+  "project_sources": {
+    "OctoberShell": "47be45367f09f6d36a3c79a079bae13066d2f54dc56f1f585b29c2b9922c17e7",
+    "OctoberPhysicalShell": "8d160c6cc24596cee27ce09315419ea0a6dcb83444b297d729b84423f9ca8f6a",
+    "OctoberFineStrip": "69ef0358faf1756ae15ac84bff9c2e7881d64a218f0f340010c9dc0f42865566",
+    "OctoberInversePrice": "a69906870eab3a087ae49deba294ac4f3c8741f39057b67686215b2b529fccbf",
+    "OctoberContourBounds": "dd3f8a55ba9c9071d765b28c6f3c5c908506aa71f24ae67658140b29b41d0c99",
+    "OctoberCurvatureWidth": "002a1d8d511bada6b34cb269ef7686163eef0bc87258920a0f8e2bb9461ee4b9",
+    "OctoberRadialWeights": "45c6e843a78d1bc99c7d65ff1823b81d8e8afac6fda546bd64cf648ebd83896a",
+    "OctoberTorusWeight": "30c7673df0d947fa96fadc67d00d9b1e40d6d685b74ec43916635bd0ffc3ed64",
+    "OctoberCenteredTabs": "bf2dbaafe1b65fb96a980314fa8805d7fe22c7f4ee620b8138027baa61fb22f2",
+    "OctoberFilmRegular": "ba4797fd919f6ed9c6cea3779093cad098831e998626f9d52bede68a6bb51274",
+    "OctoberMarkedRegulator": "4e703fb6d5819c45491c186219a1db08aaf378639b197faf989d166c4c22a5b4",
+    "OctoberHessianGrid": "c4ae62b6dbd3d68d7aff0ed7ebc69412db5bf8e4808395a163c452e0a523ce14",
+    "OctoberHessianLimit": "33ccffad3b3517c5809b9c4b3891c9bf0cd5f1ada9c0bb468aadce4ed0bcf6f6",
+    "OctoberSU2Slope": "0baf21fdca324b285ff6bf6b05c5a5af7e548ac2fe0448064212fc6a7e067465",
+    "OctoberHessianResponse": "2ba802f53f8813507e7c743bfb0f7cb2748e3ebf21817717acf309b21f394d7b",
+    "OctoberHessianWard": "634d714e3fb72966b05c0fa090e23528c8ebcb0b981af569e8ba02de39d81cd8"
+  },
+  "axioms": {
+    "pure_shell": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "shell_error": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "double_shell_error": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "pure_records": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "combined_integrand": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "combined_shell_at_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sphere_error": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "record_shell_integrable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "record_shell_difference": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "pure_record_integrals": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "unfolded_invertibility": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "physical_fine_strip": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "alias_inverse_price": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "unfolded_inverse_price": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "bare_vertices_at_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "opposite_regulator_weights": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "figure_endpoint_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "bothleg_width": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "veins_width": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "centered_lattice_weight_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "radial_weight_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "torus_weight_lipschitz": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "torus_weight_comparable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "real_center_weight": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "centered_regulator_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "centered_gauge_ghost_inverses": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "physical_inverse_germs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "physical_propagator_derivatives": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "physical_ghost_joint_regular": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "marked_ninth_regulator": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "bare_ghost_difference": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "routed_regulator_prices": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ghost_tab_at_regular_momentum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "physical_ghost_figure_on_centered_balls": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "physical_ghost_figure_polydisc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "physical_ghost_figure_derivatives": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "hessian_sample": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "grid_windings": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "axial_mode": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "hessian_alias": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "pole_test_alias": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "pole_opposite_sample": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "alpha_stock_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "common_bare_hessian_supplier": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "common_hessian_supplier_on_strip": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "common_hessian_supplier": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "two_sample_limit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "cofinal_hessian_limit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "wilson_startup_hessian_limit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "wilson_hessian_running": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "su2_casimir": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "su2_slope": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "su2_wilson_hessian_running": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "mixed_hessian_response": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "averaged_hessian_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "physical_response_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "invisible_internal_difference": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "invisible_difference_value": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "physical_response_symmetries": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "curvature_of_response_at_width": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "curvature_of_response": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "physical_curvature_supplier": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "su2_wilson_curvature_response_on_strip": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "su2_wilson_curvature_response": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "wilson_spin_check": "PASS: 16 Clifford relations, full Wilson spin trace, transverse Taylor coefficient, pointwise cancellation, three shell coefficients and five exact radial costs.",
+  "finite_hessian_grid_check": "Exact cyclotomic DFT passed for n=1..8, including separate external and internal aliases.\nExact folding-tail identity passed for n=1..64 and 501 signed frequencies per period.\nExact four-dimensional DFT passed for all external residues at n=1..4, with internal windings.",
+  "scope": "Seven unchanged October one-loop modules, an isolated SU(2) Lie algebra projection and sixteen project modules freshly compiled; other imports cached."
+}

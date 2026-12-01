@@ -1,0 +1,82 @@
+{
+  "task": "cliff40-05",
+  "issue": 139,
+  "parent_issue": 118,
+  "umbrella_issue": 134,
+  "base_commit": "1393f147044ca7e3357b55e805cbdd4beca172c6",
+  "declared_task_baseline": "8a3955f7e378c1e7779e4e9123f4a83a8ce63e84",
+  "route": "wilson_majorana",
+  "milestone": "C16",
+  "operator": "Li Botao (lbotao399-stack)",
+  "author": "Google Antigravity (Gemini main research agent)",
+  "sources": [
+    {
+      "label": "ROUTE",
+      "commit": "cfdabc5d342474f46eaf425c24367afaa7c2d2e3",
+      "path": "n1/research/october_recovery_20261125/ROUTE.md",
+      "git_blob": "afa5de471f474bf3beb66b2f3694ff5f44965bc6",
+      "use": "Route W-Oct specification, Proposition P retained-Grassmann structure, and j-substep ratio-3 blocking geometry."
+    },
+    {
+      "label": "Catalog",
+      "commit": "b1ad828db63243a62941cc7416fe970710ffc654",
+      "path": "n1/milestones/catalog.md",
+      "git_blob": "d2a6927ba4f102cfe3b3c1ca5ecd786b27b08886",
+      "use": "Unchanged frozen acceptance statements for C15, C16, and B08 on the Wilson-Majorana route."
+    },
+    {
+      "label": "N15",
+      "commit": "17afe8b9a789252b287ff4faab11af546ad16052",
+      "path": "n1/research/october_recovery_20261125/15_majorana_block.md",
+      "git_blob": "e1a695158d0d8dc34b9537e7fa439afc77c68f79",
+      "use": "Euclidean Clifford/charge/quaternionic-reality matrices, antiperiodic temporal seam, and symmetric shortest-path block Q_L."
+    },
+    {
+      "label": "W1",
+      "commit": "f01793f6d1f7635210d5a1b0de8629b5596e675c",
+      "path": "n1/research/october_route_20261125/w1_body_soul/README.md",
+      "git_blob": "f39236ae0ceb8008c12fcfa7235fa62fb7f955bc",
+      "use": "Definition N weighted exterior-algebra norm ||.||_{h,alpha} for the retained Majorana bilinear."
+    },
+    {
+      "label": "W4-README",
+      "commit": "6214ef4bd12e1bfae8d15e0c5611489f4ca7ee4f",
+      "path": "n1/research/october_route_20261125/w4_fermion_rg_map/README.md",
+      "git_blob": "14666fefff7d4610a3f7e19709aaf768a478c663",
+      "use": "Task #118 W4 overview, mass/kinetic coordinate conventions, and remaining covariant extension scope."
+    },
+    {
+      "label": "W4",
+      "commit": "6214ef4bd12e1bfae8d15e0c5611489f4ca7ee4f",
+      "path": "n1/research/october_route_20261125/w4_fermion_rg_map/free/free_invariant_family.md",
+      "git_blob": "90f291c7c02118caeefe61dd9f6e2abd41f908fa",
+      "use": "Free two-parameter invariant family D_{mu,z}, j-substep ratio-3 alias contraction, zero-momentum mass/kinetic maps, and free axial defect."
+    },
+    {
+      "label": "Bridge",
+      "commit": "8014eea95b68db9e201be6f1b2e8929e86e68a15",
+      "path": "n1/research/october_route_20261125/w5_soul_step/review/free_reference_bridge.md",
+      "git_blob": "96e4f88f2e2c52479e133e58e20f41558b168fe1",
+      "use": "Complex-momentum strip holomorphy and 3^{-j/2} exponential spatial contraction for the massless free orbit (mu=0, z=1)."
+    },
+    {
+      "label": "W2",
+      "commit": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4",
+      "path": "n1/research/october_route_20261125/w2_fermion_block/CONTINUE.md",
+      "git_blob": "51cd48092ea766cddad28858a88f7f72e42d0ca7",
+      "use": "W-Oct reusable results, sequential ratio-3 contact recurrence, and compact-history gap obstruction boundary."
+    },
+    {
+      "label": "C03",
+      "commit": "99659dfc3f2bd752fd64dc763bc05c4aa2155a59",
+      "reference_branch": "origin/work/134-cliff40-analytic-advance",
+      "path": "n1/research/cliff40_20261126/03/admitted_curved_history.md",
+      "git_blob": "75ed57ac564ec4296b8d05c090e3c1bb965c16db",
+      "use": "Open-PR dependency interface (explicitly reviewed at its operator-inequality scope): curved fluctuation admission test Eq. (19), curved gap Eq. (20), Schur propagation Eq. (22), and generated-quadratic slot Eq. (24)."
+    }
+  ],
+  "external_theorems_newly_imported": [],
+  "new_lean_declarations": [],
+  "lean_build_run": false,
+  "score_change_requested": false
+}

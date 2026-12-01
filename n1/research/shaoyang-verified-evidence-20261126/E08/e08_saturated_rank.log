@@ -1,0 +1,4 @@
+Actual Clifford/Darboux temporal overlap: unit charge cross pairing.
+Original h=0 O_T complementary coefficients both orientations: -2*sqrt(2) 2*sqrt(2)
+A3 selected h=0 complementary coefficient spin factor: sqrt(2)/2 ; Haar squared norm 3/512
+324-coordinate complementary checks: linear/one-hole survives, cubic/one-hole zero, cubic/three-hole survives; further Gaussian pair vanishes.

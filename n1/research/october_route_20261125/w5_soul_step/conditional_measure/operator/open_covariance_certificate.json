@@ -1,0 +1,184 @@
+{
+  "W2_pin": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4",
+  "arithmetic": "Exact rationals, Gaussian rationals and square roots in SymPy",
+  "author": "ChatGPT, GPT-6 Astra Pro, uniform_block agent",
+  "exact_ratio_constants": [
+    {
+      "L": 3,
+      "a_B_less_than_half_certified": true,
+      "gamma": "1/108",
+      "group_s_at_kappa1": 32659200,
+      "link_radius": "1/10368",
+      "native_B": 195955200,
+      "rho": "4665599/4665600"
+    },
+    {
+      "L": 5,
+      "a_B_less_than_half_certified": true,
+      "gamma": "1/1500",
+      "group_s_at_kappa1": 6300000000,
+      "link_radius": "1/240000",
+      "native_B": 63000000000,
+      "rho": "899999999/900000000"
+    },
+    {
+      "L": 7,
+      "a_B_less_than_half_certified": true,
+      "gamma": "1/8232",
+      "group_s_at_kappa1": 189744307200,
+      "link_radius": "1/1843968",
+      "native_B": 2656420300800,
+      "rho": "27106329599/27106329600"
+    },
+    {
+      "L": 9,
+      "a_B_less_than_half_certified": true,
+      "gamma": "1/29160",
+      "group_s_at_kappa1": 2380855680000,
+      "link_radius": "1/8398080",
+      "native_B": 42855402240000,
+      "rho": "340122239999/340122240000"
+    },
+    {
+      "L": 17,
+      "a_B_less_than_half_certified": true,
+      "gamma": "1/707472",
+      "group_s_at_kappa1": 1401446566195200,
+      "link_radius": "1/384864768",
+      "native_B": 47649183250636800,
+      "rho": "200206652313599/200206652313600"
+    },
+    {
+      "L": 33,
+      "a_B_less_than_half_certified": true,
+      "gamma": "1/19549728",
+      "group_s_at_kappa1": 1070137221647155200,
+      "link_radius": "1/20644512768",
+      "native_B": 70629056628712243200,
+      "rho": "152876745949593599/152876745949593600"
+    },
+    {
+      "L": 65,
+      "a_B_less_than_half_certified": true,
+      "gamma": "1/580008000",
+      "group_s_at_kappa1": 941945984179200000000,
+      "link_radius": "1/1206416640000",
+      "native_B": 122452977943296000000000,
+      "rho": "134563712025599999999/134563712025600000000"
+    }
+  ],
+  "excluded_claims": [
+    "enumeration of all 2^24 external monomials",
+    "actual complete Calendar/Fits instance",
+    "conditional gauge correlation decay",
+    "actual later input closure",
+    "new milestone credit",
+    "Lean verification"
+  ],
+  "full_gauge_source_jet_fixture": {
+    "Majorana_skew_and_quaternionic_reality_all_jets": true,
+    "fixture": "Auxiliary full-spin/color one-site Wilson Gaussian with a real spin-trivial contraction; not an October lattice/block realization",
+    "inverse_jet_both_products_identity": true,
+    "noncommuting_ordered_left_increment": true,
+    "physical_pfaffian_ratio": "427111321098248032009/81091461181640625",
+    "source_cases": [
+      {
+        "complete_source_quadratic_identity": true,
+        "external_quadratic_entries_per_jet": 576,
+        "fine_majorana_coordinates": 12,
+        "normalized_saturated_external_coefficient_times_body": "1",
+        "ordered_gauge_jet_coefficients": 4,
+        "original_source_coordinates": 12,
+        "physical_body": "427111321098248032009/59115675201416015625",
+        "ratio": 3,
+        "retained_majorana_coordinates": 12
+      },
+      {
+        "complete_source_quadratic_identity": true,
+        "external_quadratic_entries_per_jet": 576,
+        "fine_majorana_coordinates": 12,
+        "normalized_saturated_external_coefficient_times_body": "1",
+        "ordered_gauge_jet_coefficients": 4,
+        "original_source_coordinates": 12,
+        "physical_body": "427111321098248032009/1267054080963134765625",
+        "ratio": 5,
+        "retained_majorana_coordinates": 12
+      }
+    ]
+  },
+  "human_operator": "Li Botao",
+  "main_pin": "8a3955f7e378c1e7779e4e9123f4a83a8ce63e84",
+  "open_word_cases": [
+    {
+      "complete_36_coordinate_tensor_identity": true,
+      "endpoint_projection_factors": 2,
+      "n": 0,
+      "nonzero_open_words": 3,
+      "power": 0,
+      "residue": 0
+    },
+    {
+      "complete_36_coordinate_tensor_identity": true,
+      "endpoint_projection_factors": 2,
+      "n": 0,
+      "nonzero_open_words": 7,
+      "power": 1,
+      "residue": 1
+    },
+    {
+      "complete_36_coordinate_tensor_identity": true,
+      "endpoint_projection_factors": 3,
+      "n": 1,
+      "nonzero_open_words": 9,
+      "power": 2,
+      "residue": 0
+    },
+    {
+      "complete_36_coordinate_tensor_identity": true,
+      "endpoint_projection_factors": 3,
+      "n": 1,
+      "nonzero_open_words": 21,
+      "power": 3,
+      "residue": 1
+    },
+    {
+      "complete_36_coordinate_tensor_identity": true,
+      "endpoint_projection_factors": 4,
+      "n": 2,
+      "nonzero_open_words": 27,
+      "power": 4,
+      "residue": 0
+    },
+    {
+      "complete_36_coordinate_tensor_identity": true,
+      "endpoint_projection_factors": 4,
+      "n": 2,
+      "nonzero_open_words": 63,
+      "power": 5,
+      "residue": 1
+    },
+    {
+      "complete_36_coordinate_tensor_identity": true,
+      "endpoint_projection_factors": 5,
+      "n": 3,
+      "nonzero_open_words": 81,
+      "power": 6,
+      "residue": 0
+    },
+    {
+      "complete_36_coordinate_tensor_identity": true,
+      "endpoint_projection_factors": 5,
+      "n": 3,
+      "nonzero_open_words": 189,
+      "power": 7,
+      "residue": 1
+    }
+  ],
+  "proof_sha256": "a0838e76c05a66c98e28f293d38e08bfd63963135eb98753a036525420a49ce2",
+  "schema": 1,
+  "scope": "Finite algebra/constant controls; the written proof supplies actual all-volume bare locality, analytic germs and support prices.",
+  "script_sha256": "b0ed41a708c5f1e3c6940a52d37e5c02077541a9c48141660677f450d62e9987",
+  "status": "PASS",
+  "sympy": "1.14.0",
+  "task": "W5 Issue119 actual bare operator supplier"
+}

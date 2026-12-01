@@ -1,0 +1,86 @@
+{
+  "status": "PASS",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/repo_audit",
+  "human_operator": "Li Botao",
+  "review_type": "independent internal AI review",
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "reviewed_files": [
+    {
+      "file": "kernel_derivative_bound.md",
+      "bytes": 18232,
+      "sha256": "46614d3d914f661eaa646665ef7c74eed44030ea10e27046e1ea2280788b5d17"
+    },
+    {
+      "file": "verify_kernel_contact.py",
+      "bytes": 6043,
+      "sha256": "bf0eb9e78c15b3f1e0cc0c82e31003e5506cebeafa88c3dad985ca17e2c7e2e3"
+    },
+    {
+      "file": "kernel_contact_verification.json",
+      "bytes": 1753,
+      "sha256": "701b076989a7f99309f73caeb559ba0d1b54603edc445132e5b78a1e591ca584"
+    }
+  ],
+  "pinned_sources": [
+    {
+      "file": "exact_blocking.md",
+      "local_file": "ward/sources/exact_blocking.md",
+      "repository_path": "n1/research/stage30_20261124/wilson/exact_blocking.md",
+      "git_blob_sha1": "e002bf79664cbee709479407f7ae9a9728935fc1",
+      "bytes": 10334,
+      "sha256": "c59fe23cdfb0d054e952ed1a1dc447b1242fb057580f432ad06dd1033822d3b2"
+    },
+    {
+      "file": "joint_density_norm.md",
+      "local_file": "ward/sources/joint_density_norm.md",
+      "repository_path": "n1/research/stage30_20261124/wilson/joint_density_norm.md",
+      "git_blob_sha1": "e76e609360bb4f870dbfb05d60d320cd97fd4436",
+      "bytes": 8900,
+      "sha256": "519cba02d55478eddc33fc834816ceb3ccf560a2da960c753a080d8459b2f6c9"
+    },
+    {
+      "file": "exact_reference_transport.md",
+      "local_file": "ward/sources/exact_reference_transport.md",
+      "repository_path": "n1/research/stage35_followup_20261124/kernel_normalization/exact_reference_transport.md",
+      "git_blob_sha1": "bcfc147dc42f4520710912083532f73efab2f0f8",
+      "bytes": 8692,
+      "sha256": "f07f5067ee55e0a9c5902ce600c8459a12c6cc1b3e387e75d66002128bd5d02e"
+    },
+    {
+      "file": "current_and_ward.md",
+      "local_file": "ward/sources/current_and_ward.md",
+      "repository_path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "git_blob_sha1": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "bytes": 17273,
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "file": "coupled_physical_response.md",
+      "local_file": "ward/sources/coupled_physical_response.md",
+      "repository_path": "n1/research/cliff40_20261126/13/coupled_physical_response.md",
+      "git_blob_sha1": "4c32c93fbb9aa86f740e7f27ea96af07aa9c3f98",
+      "bytes": 20760,
+      "sha256": "2ac570f51d3c40dd34c72081d8c91b630321a509493e376757d68add900ef4ac"
+    },
+    {
+      "file": "w5_full_source_bound.md",
+      "local_file": "audit/sources/w5_full_source_bound.md",
+      "repository_path": "n1/research/october_route_20261125/w5_soul_step/gauge/complete_grassmann_cluster_bounds.md",
+      "git_blob_sha1": "f108388de21c0fa1cf7688ce0e691f41c31aa36f",
+      "bytes": 32698,
+      "sha256": "f36bb29479378e8fd97a854d7270c796edd9f5a99eb799aef70e3b2b1e2eed1a"
+    }
+  ],
+  "source_snapshot_correction": "The first five local copies initially contained one additional final LF each. Authors removed exactly that LF only after matching the canonical Git blob. All six final source files verified byte-exact.",
+  "command": "python -I -B verify_kernel_contact.py --check",
+  "command_exit_code": 0,
+  "kernel_derivative_norms": [
+    "C10 exterior decomposition at h=2",
+    "W5 complete coefficient value at h=1 or h=2"
+  ],
+  "Ward_contact_norm": "C10 exterior decomposition only",
+  "all_degree_proof_verified_analytically_not_by_finite_script": true,
+  "scope_excludes_physical_conditional_gauge_derivative_W5_ordered_jets_support_and_RG_closure": true,
+  "zero_input_correction": "Equation (13) uses a non-strict functional bound at zero test/input norms; its numerical coefficient inequality remains strict. Checker and certificate unchanged; no replay necessary for this weakening."
+}

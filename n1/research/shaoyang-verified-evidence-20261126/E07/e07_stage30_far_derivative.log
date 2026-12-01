@@ -1,0 +1,4 @@
+unit algebra axis 0 selected dF 0j dB 0j full-tensor FD error 0.0
+unit algebra axis 1 selected dF 0j dB 0j full-tensor FD error 0.0
+unit algebra axis 2 selected dF 0j dB (-1.1665724484559545e-09-1.2390629149987706e-08j) full-tensor FD error 1.430043285872588e-18
+uniform geodesic constants C_F'' C_B'' |log w|' at g=1 5.481328799976883 9016.122321110744 20.51063829787234

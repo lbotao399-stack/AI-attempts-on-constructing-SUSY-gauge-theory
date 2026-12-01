@@ -1,0 +1,37 @@
+{
+  "conditional_taylor_coefficient_checks": 96,
+  "controls": [
+    {
+      "det_covariance": "18439553429274449/72057594037927936",
+      "dimension": 2,
+      "tau": "1/64"
+    },
+    {
+      "det_covariance": "3920272684431674489/12177733392409821184",
+      "dimension": 2,
+      "tau": "1/13"
+    },
+    {
+      "det_covariance": "1889724995205356009/18446744073709551616",
+      "dimension": 3,
+      "tau": "1/64"
+    },
+    {
+      "det_covariance": "6023583835434641316701/40527496729939884900352",
+      "dimension": 3,
+      "tau": "1/13"
+    },
+    {
+      "det_covariance": "183793389395789622065766798693537/5192296858534827628530496329220096",
+      "dimension": 4,
+      "tau": "1/64"
+    },
+    {
+      "det_covariance": "8968655411197579617413288150654058033/148297190576613211898459505658855161856",
+      "dimension": 4,
+      "tau": "1/13"
+    }
+  ],
+  "exact_matrix_identities": 30,
+  "exact_quadratic_vectors": 14742
+}

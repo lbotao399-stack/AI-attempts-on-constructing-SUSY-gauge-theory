@@ -1,0 +1,37 @@
+{
+  "status": "passed",
+  "type": "exact finite arithmetic plus explicit analytic argument in README",
+  "source_commit": "b6da3a80ef3bb936fe933e0d1e50b116658e8965",
+  "source_npz_git_blob": "ede75016a600e5b6d40d3b74a3ce738e72592eb6",
+  "matrix_shape": [
+    81,
+    81
+  ],
+  "delta_cap": "2668113/10000000000000",
+  "outer_two_mark_cap": "1/500000000",
+  "right_ratio": "5172977182308362434491837753330918851109826850056159101210825755166018987985112094733083452052533/5747752580363671619330552710500828227989129461451509018399648754169085737354945188361187500000000",
+  "left_ratio": "22380152176001712655304024703937827647230083861061263697587726286517196402061511039036377668629/24866838677530086413675510263293923286087475314586190825996444627895331595325403528156250000000",
+  "both_ratio_upper_bound": "9/10",
+  "left_weight_ratio": "53151840787/36195923237",
+  "patch_sites": 6561,
+  "residual_footprint_sites": 6562,
+  "collar_sites": 5832,
+  "patch_inverse_range": 5,
+  "residual_range": 6,
+  "root_patch_incidence_max": 189,
+  "distance_weight_per_site": "100/99",
+  "footprint_weight_per_site": "1000001/1000000",
+  "paid_contraction_upper_bound": "50000000000000000/51961230925590591",
+  "strict_relaxed_contraction": "97/100",
+  "inverse_site_prefactor": "250000000000000000/1439949099501",
+  "relaxed_inverse_site_prefactor": 180000,
+  "normalized_residual_rooted_read_bound": "203700",
+  "normalized_inverse_rooted_read_bound": "344000000000000000000/479983033167",
+  "excludes": [
+    "actual conditional gauge measure admission",
+    "original W5 complete activity norm",
+    "new arbitrary gauge-mark or physical-source family",
+    "generated next-scale operator or continuum construction",
+    "milestone credit or formal proof-kernel verification"
+  ]
+}

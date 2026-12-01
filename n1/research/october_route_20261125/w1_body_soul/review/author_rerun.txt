@@ -1,0 +1,11 @@
+Rerun of the author's replay (25 Nov 2026), on a byte-identical copy in a scratch directory so that the committed JSON is not overwritten.
+sha256 verify_body_soul.py (original and copy):
+  31306c920df8376e353a5d33ae2c471483232daf11a636d795c6b9d6b0d366b3
+  31306c920df8376e353a5d33ae2c471483232daf11a636d795c6b9d6b0d366b3
+command: python3 -I -B verify_body_soul.py   (numpy 2.2.6, Python 3.13.2)
+stdout:
+  274/274 assertions passed, 38.2 s, wrote body_soul_verification.json
+  python3 -I -B verify_body_soul.py  40.48s user 1.50s system 109% cpu 38.415 total
+diff of regenerated JSON against committed body_soul_verification.json (all leaves):
+  1 differing leaves
+  /runtime_seconds: committed 39.6, rerun 38.2

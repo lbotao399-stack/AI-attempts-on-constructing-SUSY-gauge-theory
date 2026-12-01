@@ -1,0 +1,667 @@
+{
+  "arithmetic": "Exact Q(i,sqrt(3)) Grassmann coefficients and Fraction matrix entries",
+  "author": "ChatGPT, GPT-6 Astra Pro, body_soul agent",
+  "canonical_input": "82be13a88f2fc0b8f30fa39f2201da0fc538b63f",
+  "complete_convolutions": [
+    {
+      "all_initial_final_coefficient_slots_checked": 256,
+      "complete_coefficient_identity": true,
+      "contact": "4/9",
+      "generator_count_before_integration": 12,
+      "joint_quaternionic_reality": true,
+      "kernel": "canonical physical",
+      "mean_coefficient": "1/3",
+      "nonzero_output_coefficients": 25,
+      "normalized_final_integration": true,
+      "normalizing_scalar": "16/81",
+      "q1": "1",
+      "q2": "1",
+      "saturated_final_coefficient_retained": true
+    },
+    {
+      "all_initial_final_coefficient_slots_checked": 256,
+      "complete_coefficient_identity": true,
+      "contact": "2",
+      "different_from_physical_convolution": true,
+      "generator_count_before_integration": 12,
+      "joint_quaternionic_reality": true,
+      "kernel": "N15 unrescaled b=1",
+      "mean_coefficient": "1",
+      "nonzero_output_coefficients": 25,
+      "normalized_final_integration": true,
+      "normalizing_scalar": "4",
+      "physical_contact_for_comparison": "4/9",
+      "q1": "1",
+      "q2": "1",
+      "saturated_final_coefficient_retained": true
+    },
+    {
+      "all_initial_final_coefficient_slots_checked": 256,
+      "complete_coefficient_identity": true,
+      "contact": "28/81",
+      "contact_depends_on_second_block_not_first": true,
+      "generator_count_before_integration": 12,
+      "joint_quaternionic_reality": true,
+      "kernel": "canonical physical",
+      "mean_coefficient": "1/9",
+      "nonzero_output_coefficients": 25,
+      "normalized_final_integration": true,
+      "normalizing_scalar": "784/6561",
+      "q1": "1",
+      "q2": "1/3",
+      "saturated_final_coefficient_retained": true,
+      "wrong_coisometric_contact_rejected": {
+        "actual_constant_coefficient": "784/6561",
+        "wrong_constant_coefficient": "16/81",
+        "wrong_contact": "4/9"
+      }
+    },
+    {
+      "all_initial_final_coefficient_slots_checked": 256,
+      "complete_coefficient_identity": true,
+      "contact": "10/9",
+      "different_from_physical_convolution": true,
+      "generator_count_before_integration": 12,
+      "joint_quaternionic_reality": true,
+      "kernel": "N15 unrescaled b=1",
+      "mean_coefficient": "1/3",
+      "nonzero_output_coefficients": 25,
+      "normalized_final_integration": true,
+      "normalizing_scalar": "100/81",
+      "physical_contact_for_comparison": "28/81",
+      "q1": "1",
+      "q2": "1/3",
+      "saturated_final_coefficient_retained": true
+    },
+    {
+      "all_initial_final_coefficient_slots_checked": 256,
+      "complete_coefficient_identity": true,
+      "contact": "4/9",
+      "contact_depends_on_second_block_not_first": true,
+      "generator_count_before_integration": 12,
+      "joint_quaternionic_reality": true,
+      "kernel": "canonical physical",
+      "mean_coefficient": "1/9",
+      "nonzero_output_coefficients": 25,
+      "normalized_final_integration": true,
+      "normalizing_scalar": "16/81",
+      "q1": "1/3",
+      "q2": "1",
+      "saturated_final_coefficient_retained": true
+    },
+    {
+      "all_initial_final_coefficient_slots_checked": 256,
+      "complete_coefficient_identity": true,
+      "contact": "2",
+      "different_from_physical_convolution": true,
+      "generator_count_before_integration": 12,
+      "joint_quaternionic_reality": true,
+      "kernel": "N15 unrescaled b=1",
+      "mean_coefficient": "1/3",
+      "nonzero_output_coefficients": 25,
+      "normalized_final_integration": true,
+      "normalizing_scalar": "4",
+      "physical_contact_for_comparison": "4/9",
+      "q1": "1/3",
+      "q2": "1",
+      "saturated_final_coefficient_retained": true
+    },
+    {
+      "all_initial_final_coefficient_slots_checked": 256,
+      "complete_coefficient_identity": true,
+      "contact": "28/81",
+      "generator_count_before_integration": 12,
+      "joint_quaternionic_reality": true,
+      "kernel": "canonical physical",
+      "mean_coefficient": "1/27",
+      "nonzero_output_coefficients": 25,
+      "normalized_final_integration": true,
+      "normalizing_scalar": "784/6561",
+      "q1": "1/3",
+      "q2": "1/3",
+      "saturated_final_coefficient_retained": true,
+      "wrong_coisometric_contact_rejected": {
+        "actual_constant_coefficient": "784/6561",
+        "wrong_constant_coefficient": "16/81",
+        "wrong_contact": "4/9"
+      }
+    },
+    {
+      "all_initial_final_coefficient_slots_checked": 256,
+      "complete_coefficient_identity": true,
+      "contact": "10/9",
+      "different_from_physical_convolution": true,
+      "generator_count_before_integration": 12,
+      "joint_quaternionic_reality": true,
+      "kernel": "N15 unrescaled b=1",
+      "mean_coefficient": "1/9",
+      "nonzero_output_coefficients": 25,
+      "normalized_final_integration": true,
+      "normalizing_scalar": "100/81",
+      "physical_contact_for_comparison": "28/81",
+      "q1": "1/3",
+      "q2": "1/3",
+      "saturated_final_coefficient_retained": true
+    },
+    {
+      "all_initial_final_coefficient_slots_checked": 256,
+      "complete_coefficient_identity": true,
+      "contact": "244/729",
+      "generator_count_before_integration": 12,
+      "joint_quaternionic_reality": true,
+      "kernel": "canonical physical",
+      "mean_coefficient": "1/243",
+      "nonzero_output_coefficients": 25,
+      "normalized_final_integration": true,
+      "normalizing_scalar": "59536/531441",
+      "q1": "1/9",
+      "q2": "1/9",
+      "saturated_final_coefficient_retained": true,
+      "wrong_coisometric_contact_rejected": {
+        "actual_constant_coefficient": "59536/531441",
+        "wrong_constant_coefficient": "16/81",
+        "wrong_contact": "4/9"
+      }
+    },
+    {
+      "all_initial_final_coefficient_slots_checked": 256,
+      "complete_coefficient_identity": true,
+      "contact": "82/81",
+      "different_from_physical_convolution": true,
+      "generator_count_before_integration": 12,
+      "joint_quaternionic_reality": true,
+      "kernel": "N15 unrescaled b=1",
+      "mean_coefficient": "1/81",
+      "nonzero_output_coefficients": 25,
+      "normalized_final_integration": true,
+      "normalizing_scalar": "6724/6561",
+      "physical_contact_for_comparison": "244/729",
+      "q1": "1/9",
+      "q2": "1/9",
+      "saturated_final_coefficient_retained": true
+    },
+    {
+      "all_initial_final_coefficient_slots_checked": 256,
+      "complete_coefficient_identity": true,
+      "contact": "244/729",
+      "contact_depends_on_second_block_not_first": true,
+      "generator_count_before_integration": 12,
+      "joint_quaternionic_reality": true,
+      "kernel": "canonical physical",
+      "mean_coefficient": "2/81",
+      "nonzero_output_coefficients": 25,
+      "normalized_final_integration": true,
+      "normalizing_scalar": "59536/531441",
+      "q1": "2/3",
+      "q2": "1/9",
+      "saturated_final_coefficient_retained": true,
+      "wrong_coisometric_contact_rejected": {
+        "actual_constant_coefficient": "59536/531441",
+        "wrong_constant_coefficient": "16/81",
+        "wrong_contact": "4/9"
+      }
+    },
+    {
+      "all_initial_final_coefficient_slots_checked": 256,
+      "complete_coefficient_identity": true,
+      "contact": "82/81",
+      "different_from_physical_convolution": true,
+      "generator_count_before_integration": 12,
+      "joint_quaternionic_reality": true,
+      "kernel": "N15 unrescaled b=1",
+      "mean_coefficient": "2/27",
+      "nonzero_output_coefficients": 25,
+      "normalized_final_integration": true,
+      "normalizing_scalar": "6724/6561",
+      "physical_contact_for_comparison": "244/729",
+      "q1": "2/3",
+      "q2": "1/9",
+      "saturated_final_coefficient_retained": true
+    },
+    {
+      "all_initial_final_coefficient_slots_checked": 256,
+      "complete_coefficient_identity": true,
+      "contact": "28/81",
+      "generator_count_before_integration": 12,
+      "joint_quaternionic_reality": true,
+      "kernel": "canonical physical",
+      "mean_coefficient": "-1/27",
+      "nonzero_output_coefficients": 25,
+      "normalized_final_integration": true,
+      "normalizing_scalar": "784/6561",
+      "q1": "-1/3",
+      "q2": "1/3",
+      "saturated_final_coefficient_retained": true,
+      "wrong_coisometric_contact_rejected": {
+        "actual_constant_coefficient": "784/6561",
+        "wrong_constant_coefficient": "16/81",
+        "wrong_contact": "4/9"
+      }
+    },
+    {
+      "all_initial_final_coefficient_slots_checked": 256,
+      "complete_coefficient_identity": true,
+      "contact": "10/9",
+      "different_from_physical_convolution": true,
+      "generator_count_before_integration": 12,
+      "joint_quaternionic_reality": true,
+      "kernel": "N15 unrescaled b=1",
+      "mean_coefficient": "-1/9",
+      "nonzero_output_coefficients": 25,
+      "normalized_final_integration": true,
+      "normalizing_scalar": "100/81",
+      "physical_contact_for_comparison": "28/81",
+      "q1": "-1/3",
+      "q2": "1/3",
+      "saturated_final_coefficient_retained": true
+    }
+  ],
+  "engine_sha256": "be033e7bfc1d6d6ac2a44ea2643d4911a88a9c020188424418f19ee910f092ca",
+  "excluded_claims": [
+    "arbitrary-volume verification by finite testing",
+    "actual next-input closure",
+    "complete interacting RG trajectory",
+    "critical-mass tuning",
+    "new milestone score",
+    "Lean verification"
+  ],
+  "human_operator": "Li Botao",
+  "polar_input": "0d6283ea26755b4393ee75194c68b03fc33a6427",
+  "proof_sha256": "3b48179a36237f2b1cafa6106290f974ee21d8eddc67c1c5de5dd2e3327e42b3",
+  "raw_contact_matrix": {
+    "Gram_minus_I_over_81_all_principal_minors": [
+      "7073/23328",
+      "3299/11664",
+      "3013/5832",
+      "186638575/2176782336",
+      "340714063/2176782336",
+      "35162327/241864704",
+      "34942741757/793437161472"
+    ],
+    "I_minus_Gram_all_principal_minors": [
+      "15967/23328",
+      "8221/11664",
+      "2747/5832",
+      "1050085615/2176782336",
+      "701520463/2176782336",
+      "26705309/80621568",
+      "179814646603/793437161472"
+    ],
+    "all_shortest_paths": 633,
+    "contact_recurrence_steps": [
+      {
+        "all_seven_lower_principal_minors": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "all_seven_upper_principal_minors": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "coisometric_physical_contact": "1/3",
+        "coisometric_unrescaled_b1_contact": "1",
+        "normalizing_scalar_for_one_full_spin_color_cell": "1/729",
+        "raw_color_contact": [
+          [
+            "1/3",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "1/3",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "1/3"
+          ]
+        ],
+        "sharp_lower_bound": "1/3",
+        "sharp_upper_bound": "1/3",
+        "substeps": 1
+      },
+      {
+        "all_seven_lower_principal_minors": [
+          "7073/209952",
+          "3299/104976",
+          "3013/52488",
+          "186638575/176319369216",
+          "340714063/176319369216",
+          "35162327/19591041024",
+          "34942741757/578415690713088"
+        ],
+        "all_seven_upper_principal_minors": [
+          "15967/209952",
+          "8221/104976",
+          "2747/52488",
+          "1050085615/176319369216",
+          "701520463/176319369216",
+          "26705309/6530347008",
+          "179814646603/578415690713088"
+        ],
+        "coisometric_physical_contact": "4/9",
+        "coisometric_unrescaled_b1_contact": "2",
+        "normalizing_scalar_for_one_full_spin_color_cell": "935676568767363210057930625/334564711263098675609934495744",
+        "raw_color_contact": [
+          [
+            "77345/209952",
+            "179/419904",
+            "511/419904"
+          ],
+          [
+            "179/419904",
+            "38435/104976",
+            "1271/419904"
+          ],
+          [
+            "511/419904",
+            "1271/419904",
+            "20581/52488"
+          ]
+        ],
+        "sharp_lower_bound": "244/729",
+        "sharp_upper_bound": "4/9",
+        "substeps": 2
+      },
+      {
+        "all_seven_lower_principal_minors": [
+          "123539483/3265173504",
+          "116504137/3265173504",
+          "637050527/9795520512",
+          "4662356048064902243/3454279995636458717184",
+          "943597316616279467/383808888404050968576",
+          "7973835685749462083/3454279995636458717184",
+          "738069229497740372484562115/8459117637862050464804269719552"
+        ],
+        "all_seven_upper_principal_minors": [
+          "355692517/3265173504",
+          "362727863/3265173504",
+          "800645473/9795520512",
+          "41801415182692742243/3454279995636458717184",
+          "3416589845803095467/383808888404050968576",
+          "31323154839134934083/3454279995636458717184",
+          "8353836498957215498418733885/8459117637862050464804269719552"
+        ],
+        "coisometric_physical_contact": "13/27",
+        "coisometric_unrescaled_b1_contact": "3",
+        "normalizing_scalar_for_one_full_spin_color_cell": "217678241747672860139543992474780324720612026417349782474889/71556671211188836351362822479003991343736752726044252731080704",
+        "raw_color_contact": [
+          [
+            "1216428059/3265173504",
+            "30510131/58773123072",
+            "28520105/19591041024"
+          ],
+          [
+            "30510131/58773123072",
+            "1209392713/3265173504",
+            "204496153/58773123072"
+          ],
+          [
+            "28520105/19591041024",
+            "204496153/58773123072",
+            "3915716255/9795520512"
+          ]
+        ],
+        "sharp_lower_bound": "59293/177147",
+        "sharp_upper_bound": "13/27",
+        "substeps": 3
+      },
+      {
+        "all_seven_lower_principal_minors": [
+          "157755361610861/4113178245070848",
+          "74494401954781/2056589122535424",
+          "67872132423061/1028294561267712",
+          "10443989854288940507749655831/7519215678099600413159350861824",
+          "171165804214346992641430971311/67672941102896403718434157756416",
+          "160948062838304422002300639487/67672941102896403718434157756416",
+          "1585282446688242123162336561803087387353711/17396929320274642924666155472451995223665410048"
+        ],
+        "all_seven_upper_principal_minors": [
+          "496718822355859/4113178245070848",
+          "252742690028579/2056589122535424",
+          "95746413568619/1028294561267712",
+          "111590798771343483566751982871/7519215678099600413159350861824",
+          "760795452196766790542690542511/67672941102896403718434157756416",
+          "773527653611743530802427287807/67672941102896403718434157756416",
+          "24008835339675066837834446228746107069078929/17396929320274642924666155472451995223665410048"
+        ],
+        "coisometric_physical_contact": "40/81",
+        "coisometric_unrescaled_b1_contact": "4",
+        "normalizing_scalar_for_one_full_spin_color_cell": "930439314028673983585863143618643311521993417170181828091494534765084672284562561429285921/302653149774631549497385811436826315548198857816948360113812853987414309367507171939979362304",
+        "raw_color_contact": [
+          [
+            "1534480311012461/4113178245070848",
+            "4384273975243/8226356490141696",
+            "4072679773765/2742118830047232"
+          ],
+          [
+            "4384273975243/8226356490141696",
+            "762856876655581/2056589122535424",
+            "29102275130095/8226356490141696"
+          ],
+          [
+            "4072679773765/2742118830047232",
+            "29102275130095/8226356490141696",
+            "412053369773461/1028294561267712"
+          ]
+        ],
+        "sharp_lower_bound": "14408200/43046721",
+        "sharp_upper_bound": "40/81",
+        "substeps": 4
+      },
+      {
+        "all_seven_lower_principal_minors": [
+          "7372772249891317429/191904444202025484288",
+          "20893102982607881069/575713332606076452864",
+          "38070319853806888013/575713332606076452864",
+          "616034010344191936748615693100788079857/441927788453859750156636576549611218403328",
+          "3365266519489067756148078778629214202675/1325783365361579250469909729648833655209984",
+          "3164966790498123347155243575566621688979/1325783365361579250469909729648833655209984",
+          "17483052474811420510384936746536063516022234530143157848525/190817789896503563603634193277343976916631340602784673949548544"
+        ],
+        "all_seven_upper_principal_minors": [
+          "23952105481967688011/191904444202025484288",
+          "73081530212969135251/575713332606076452864",
+          "55904313341770128307/575713332606076452864",
+          "7001699732585601298002319601804273376497/441927788453859750156636576549611218403328",
+          "16065373067046080752399114220521744788275/1325783365361579250469909729648833655209984",
+          "16325629395439957072927809749943425385619/1325783365361579250469909729648833655209984",
+          "293214825686346941138550374916419524013595681798729771021875/190817789896503563603634193277343976916631340602784673949548544"
+        ],
+        "coisometric_physical_contact": "121/243",
+        "coisometric_unrescaled_b1_contact": "5",
+        "normalizing_scalar_for_one_full_spin_color_cell": "112087855848403002658886043316196106046292381395247190338202037567052536023172225084205337561586482296158989540800167874089/36411428940986177478651337805978262343310543742147963523886013922098594197718351008851064386966799712001467086974661412519936",
+        "raw_color_contact": [
+          [
+            "71605251507518252725/191904444202025484288",
+            "205222800048850457/383808888404050968576",
+            "1714366840130504443/1151426665212152905728"
+          ],
+          [
+            "205222800048850457/383808888404050968576",
+            "213590540755488686957/575713332606076452864",
+            "453541110438918433/127936296134683656192"
+          ],
+          [
+            "1714366840130504443/1151426665212152905728",
+            "453541110438918433/127936296134683656192",
+            "230767757626687693901/575713332606076452864"
+          ]
+        ],
+        "sharp_lower_bound": "3501192601/10460353203",
+        "sharp_upper_bound": "121/243",
+        "substeps": 5
+      },
+      {
+        "all_seven_lower_principal_minors": [
+          "3096521656819112991883049/80581443738207308954468352",
+          "1462531791267065260687679/40290721869103654477234176",
+          "148052106274457726253317/2238373437172425248735232",
+          "36222658884767060167501462079153514199164414138559/25973476299735479689383172791127049252970667878383616",
+          "7328743187843404144161323987550333338720250036967/2885941811081719965487019199014116583663407542042624",
+          "6892701323430948518564762701579464930948560614807/2885941811081719965487019199014116583663407542042624",
+          "222099857091317284426838959634859196768012664381867010055838997513478379/2422430809181476290611202009878662878273405786818359890517677121395687948288"
+        ],
+        "all_seven_upper_principal_minors": [
+          "10167456762128075816861911/80581443738207308954468352",
+          "5169457418206529143684801/40290721869103654477234176",
+          "220391738696297518434043/2238373437172425248735232",
+          "420474446227424668851695398050083815812862360230079/25973476299735479689383172791127049252970667878383616",
+          "35846773915976058342628544216534753459739131839207/2885941811081719965487019199014116583663407542042624",
+          "36421494805817047801233775078374219956123770189207/2885941811081719965487019199014116583663407542042624",
+          "3856665849636282434928736610026805768986342441061394648953731528266899221/2422430809181476290611202009878662878273405786818359890517677121395687948288"
+        ],
+        "coisometric_physical_contact": "364/729",
+        "coisometric_unrescaled_b1_contact": "6",
+        "normalizing_scalar_for_one_full_spin_color_cell": "18067440717405690037071838196329883619244307132991690169439120727892976783726488398540716837632556425969786244948242588091019192791450789016924886969/5868171025271621995992160022559592062868443882194637861633334339605524059612186618460619532487440350996213951262589262423112573564826390116366962130944",
+        "raw_color_contact": [
+          [
+            "30067996627045395320897321/80581443738207308954468352",
+            "86209273238348535139147/161162887476414617908936704",
+            "26670138984947148478223/17906987497379401989881856"
+          ],
+          [
+            "86209273238348535139147/161162887476414617908936704",
+            "14948269276380206425194815/40290721869103654477234176",
+            "190493744420329274681437/53720962492138205969645568"
+          ],
+          [
+            "26670138984947148478223/17906987497379401989881856",
+            "190493744420329274681437/53720962492138205969645568",
+            "897259744336298902059269/2238373437172425248735232"
+          ]
+        ],
+        "sharp_lower_bound": "850789802044/2541865828329",
+        "sharp_upper_bound": "364/729",
+        "substeps": 6
+      },
+      {
+        "all_seven_lower_principal_minors": [
+          "433425707472664523680234620379/11278823517149400619739026292736",
+          "409427642450242530934771123841/11278823517149400619739026292736",
+          "248678053133414816451430504247/3759607839049800206579675430912",
+          "709680245873432633712670046912931014993789698632034132937827/508847439724009502943024515406250605111016908274092463865462784",
+          "1292272706642757345787742056925452179841066713685518139459331/508847439724009502943024515406250605111016908274092463865462784",
+          "1215389349857813218079443807793430315916414696184554859137475/508847439724009502943024515406250605111016908274092463865462784",
+          "131560653092520735076374508455282727838891924236750958397464994510413158309148239711254329/1434800117450105123543162365330139570006276066687755188687705381866260429594108074382124384256"
+        ],
+        "all_seven_upper_principal_minors": [
+          "1428264036269762607101547887141/11278823517149400619739026292736",
+          "1452262101292184599847011383679/11278823517149400619739026292736",
+          "371885194780727560475830331593/3759607839049800206579675430912",
+          "8296709305574716232039676272693286779378399525547008173001827/508847439724009502943024515406250605111016908274092463865462784",
+          "6372674165213320840380415308106025571192340612800461881411331/508847439724009502943024515406250605111016908274092463865462784",
+          "6474498614516004326555161916803855565270152504771916516952515/508847439724009502943024515406250605111016908274092463865462784",
+          "2311364820659111183996415239489703199928144037203789223032633144581329019606065805816154311/1434800117450105123543162365330139570006276066687755188687705381866260429594108074382124384256"
+        ],
+        "coisometric_physical_contact": "1093/2187",
+        "coisometric_unrescaled_b1_contact": "7",
+        "normalizing_scalar_for_one_full_spin_color_cell": "6338491512989284268707756180938252867316723978852046190571039710764088927743166889346042314945386961904897347175648906453657949925855369637829653240114846246644568216143603512352410289/2058651377034835457046652254891167453149481351076497898288226102456782470026026932498948494053871685117258644069064679134223667638478582435578090910536125191962651711555210931027140673536",
+        "raw_color_contact": [
+          [
+            "4208569116105315068881422271963/11278823517149400619739026292736",
+            "12067165284911691134853898627/22557647034298801239478052585472",
+            "33598016378125098436175671355/22557647034298801239478052585472"
+          ],
+          [
+            "12067165284911691134853898627/22557647034298801239478052585472",
+            "4184571051082893076135958775425/11278823517149400619739026292736",
+            "79991739726979877581874853193/22557647034298801239478052585472"
+          ],
+          [
+            "33598016378125098436175671355/22557647034298801239478052585472",
+            "79991739726979877581874853193/22557647034298801239478052585472",
+            "1507059189344298331518493054775/3759607839049800206579675430912"
+          ]
+        ],
+        "sharp_lower_bound": "206741921896693/617673396283947",
+        "sharp_upper_bound": "1093/2187",
+        "substeps": 7
+      },
+      {
+        "all_seven_lower_principal_minors": [
+          "20221979173612033040264723663976359/526224790016122435314544010713890816",
+          "28653493298505742527602436317365445/789337185024183652971816016070836224",
+          "8701775012862151991909289973739761/131556197504030608828636002678472704",
+          "13903475457823330454614349475484943310411354545198912660315148628983119/9968851066590437409922642015961575630754756324355390495957519018089250816",
+          "25317149173767032838947353154988300180315869980608075392887477979109167/9968851066590437409922642015961575630754756324355390495957519018089250816",
+          "23810922370561574839566526705197261910138068960202469705566904931679295/9968851066590437409922642015961575630754756324355390495957519018089250816",
+          "90189725974804194729637240246137703576249314382814300478392601063202237295291415465421419972779773308403/983598104853478330973646301228576381570396493203341416128138992544977741567550055107213200509937409849294848"
+        ],
+        "all_seven_upper_principal_minors": [
+          "66717222477667706071943800221304921/526224790016122435314544010713890816",
+          "101755309178413866140710349510556475/789337185024183652971816016070836224",
+          "13033025399957782786142840997580559/131556197504030608828636002678472704",
+          "162929105601978983631829930740709213002632127292621336104891413966552399/9968851066590437409922642015961575630754756324355390495957519018089250816",
+          "125189809633650130599910489404579976362915559539063720005891079657281327/9968851066590437409922642015961575630754756324355390495957519018089250816",
+          "127187876970882358508788482739232281136856016071357626144691817022323775/9968851066590437409922642015961575630754756324355390495957519018089250816",
+          "1590739368222639781303214348288783433172452630645320582905824712175396591081909054224511298035564569383437/983598104853478330973646301228576381570396493203341416128138992544977741567550055107213200509937409849294848"
+        ],
+        "coisometric_physical_contact": "3280/6561",
+        "coisometric_unrescaled_b1_contact": "8",
+        "normalizing_scalar_for_one_full_spin_color_cell": "2978788298649916164225308875549806004884757576372239989261041623546127330153022916794176778596486412851930653958446313180060040910616470354629278599876979142387509859198006066979913087285510711033914182824887997609/967465231871354153029951213151642138378116823222488257526922828378604264321331009458797153033945186425737915340818072314158701878756854727851123705088772040780779512922825788590444666578278758994910253639402839343104",
+        "raw_color_contact": [
+          [
+            "196355070046776980383124688597710759/526224790016122435314544010713890816",
+            "1689028058805274598757094261154251/3157348740096734611887264064283344896",
+            "4702670546086960100795021099761183/3157348740096734611887264064283344896"
+          ],
+          [
+            "1689028058805274598757094261154251/3157348740096734611887264064283344896",
+            "292853129608253163541892383717967045/789337185024183652971816016070836224",
+            "11196330782397550478736194388505775/3157348740096734611887264064283344896"
+          ],
+          [
+            "4702670546086960100795021099761183/3157348740096734611887264064283344896",
+            "11196330782397550478736194388505775/3157348740096734611887264064283344896",
+            "52735047731153388827624281207173361/131556197504030608828636002678472704"
+          ]
+        ],
+        "sharp_lower_bound": "50238287020896400/150094635296999121",
+        "sharp_upper_bound": "3280/6561",
+        "substeps": 8
+      }
+    ],
+    "fine_sites": 81,
+    "fine_spin_color_coordinates": 972,
+    "fixture": "Centered 3^4 cell; noncommuting integer SO(3) adjoint links; prescribed thermal seam",
+    "raw_Gram_is_not_identity": true,
+    "raw_Gram_is_not_scalar": true,
+    "raw_Q_center_column": "I/9",
+    "raw_color_Gram": [
+      [
+        "7361/23328",
+        "179/46656",
+        "511/46656"
+      ],
+      [
+        "179/46656",
+        "3443/11664",
+        "1271/46656"
+      ],
+      [
+        "511/46656",
+        "1271/46656",
+        "3085/5832"
+      ]
+    ],
+    "recurrence_scope": "Exact block-diagonal algebraic inputs, not a proof of one common gauge realization or an interacting calendar"
+  },
+  "recovery_input": "17afe8b9a789252b287ff4faab11af546ad16052",
+  "schema": 1,
+  "script_sha256": "61a0413fb0286674079b6b7dd646b9f897d35e2af21562c9a0bb781ba1537a5e",
+  "status": "PASS",
+  "task": "W2 October route, Issue116"
+}

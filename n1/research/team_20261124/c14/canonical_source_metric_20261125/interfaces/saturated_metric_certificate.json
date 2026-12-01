@@ -1,0 +1,25 @@
+{
+  "exact_insertion_norm": "3",
+  "kappa": "1/8",
+  "metric": [
+    [
+      2,
+      1
+    ],
+    [
+      1,
+      2
+    ]
+  ],
+  "metric_and_pairing_commute": false,
+  "metric_determinant": "3",
+  "pairing_12": "I",
+  "scope": "complete auxiliary two-mode Fock source algebra",
+  "source_degree": 4,
+  "spatial_matrix_determinant": "1/48",
+  "squared_insertion_eigenvalues": {
+    "0": 3,
+    "9": 1
+  },
+  "transformed_vacuum_insertion_eigenvalue": "-3"
+}

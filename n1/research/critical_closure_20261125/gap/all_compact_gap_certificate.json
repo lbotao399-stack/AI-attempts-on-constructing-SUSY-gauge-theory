@@ -1,0 +1,114 @@
+{
+  "arithmetic": "Python fractions.Fraction; no floating point",
+  "certified_lifted_cell_gap": "1/108",
+  "compressed_pivots": [
+    {
+      "bracket_numerators_over_100": [
+        5300,
+        5300
+      ],
+      "coordinate": 2,
+      "last_nonzero_direction": 3,
+      "multiplicity": 27,
+      "pivot": "53/1"
+    },
+    {
+      "bracket_numerators_over_100": [
+        5198,
+        5199
+      ],
+      "coordinate": 1,
+      "last_nonzero_direction": 3,
+      "multiplicity": 27,
+      "pivot": "2755/53"
+    },
+    {
+      "bracket_numerators_over_100": [
+        5090,
+        5091
+      ],
+      "coordinate": 2,
+      "last_nonzero_direction": 2,
+      "multiplicity": 9,
+      "pivot": "140237/2755"
+    },
+    {
+      "bracket_numerators_over_100": [
+        4761,
+        4762
+      ],
+      "coordinate": 1,
+      "last_nonzero_direction": 2,
+      "multiplicity": 9,
+      "pivot": "18396961759/386352935"
+    },
+    {
+      "bracket_numerators_over_100": [
+        4366,
+        4367
+      ],
+      "coordinate": 2,
+      "last_nonzero_direction": 1,
+      "multiplicity": 3,
+      "pivot": "2213053515526013/50683629646045"
+    },
+    {
+      "bracket_numerators_over_100": [
+        3088,
+        3089
+      ],
+      "coordinate": 1,
+      "last_nonzero_direction": 1,
+      "multiplicity": 3,
+      "pivot": "3463838244134986585578045234859/112165584767798341179180068585"
+    },
+    {
+      "bracket_numerators_over_100": [
+        323,
+        324
+      ],
+      "coordinate": 2,
+      "last_nonzero_direction": 0,
+      "multiplicity": 1,
+      "pivot": "568553398464178005772296294943076066471666837/175559894719544464455601803908579657065482655"
+    },
+    {
+      "bracket_numerators_over_100": [
+        -84318,
+        -84317
+      ],
+      "coordinate": 1,
+      "last_nonzero_direction": 0,
+      "multiplicity": 1,
+      "pivot": "-84161570259708933159166702379094538190510254556074547043354293234735185512645518456370711641/99815174776810304102835065999447996000504527406148687638705801191779060679256135762212235"
+    }
+  ],
+  "constant_vector_eigenvalue_of_scaled_shifted_tree": -1,
+  "decay_exponent": "1/13824",
+  "input_commit": "a573a6a4aab8412655530317e6e4fae2dac7e617",
+  "matrix_identity_entries_checked": 6561,
+  "maximum_path_length": 8,
+  "root_bracket_numerators_over_100": [
+    669,
+    670
+  ],
+  "root_paths": 81,
+  "root_pivot": "98948994024609148903026260210274432799567257438197180048657189345925683078381972444724540561919569637065981133593498711807388760013474817/14775396414226044776541159734129875337899738444041945967030913225909838805971679779087438902205029221184010974994723993000342999492086855",
+  "route": "wilson_majorana",
+  "scaled_shifted_tree_inertia": {
+    "negative": 1,
+    "positive": 80,
+    "zero": 0
+  },
+  "schema_version": 1,
+  "scope": "Exact finite cell certificate. Arbitrary gauge fields, all spin/color components, and volume uniformity follow from the written proof; no interacting critical-mass or all-depth theorem is certified.",
+  "sites": 81,
+  "task_issue": 69,
+  "tree_edges": 80,
+  "uniform_inverse_bound": 216,
+  "uniform_signed_mass_interval": [
+    "-1/216",
+    "1/216"
+  ],
+  "weighted_inverse_bound": 432
+}

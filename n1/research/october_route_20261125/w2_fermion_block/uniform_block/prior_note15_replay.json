@@ -1,0 +1,2641 @@
+{
+ "seed": 20261125,
+ "numpy": "2.3.5",
+ "spin": {
+  "C_plus_C^T": 0.0,
+  "C_real": 0.0,
+  "C^2_plus_1": 0.0,
+  "C_gamma_C^-1_minus_gamma^T": [
+   2.0,
+   2.0,
+   2.0,
+   2.0
+  ],
+  "C_gamma_C^-1_plus_gamma^T": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "gamma_hermitian": 0.0,
+  "clifford": 0.0,
+  "gamma_real_entries": [
+   true,
+   false,
+   true,
+   false
+  ],
+  "B_gamma_B^-1_minus_conj_gamma": 0.0,
+  "B^T_C_B_minus_C": 0.0,
+  "det_B": 1.0,
+  "Pf_C4": -1.0,
+  "tensor_forms": 0.0,
+  "S_R_generator_formulas": 2.220446049250313e-16
+ },
+ "kappa": {
+  "3": {
+   "max_link_kappa": "27",
+   "central_link_kappa": "27",
+   "L^3(L^2-1)/8": "27"
+  },
+  "5": {
+   "max_link_kappa": "375",
+   "central_link_kappa": "375",
+   "L^3(L^2-1)/8": "375"
+  },
+  "7": {
+   "max_link_kappa": "2058",
+   "central_link_kappa": "2058",
+   "L^3(L^2-1)/8": "2058"
+  }
+ },
+ "pfaffian_selftest": {
+  "Pf^2_minus_det_8x8": 1.8481747108003694e-15,
+  "blocked_minus_dense_8x8": 2.799213746640164e-13,
+  "dense_minus_formula_4x4": 1.831026719408895e-15
+ },
+ "cases": [
+  {
+   "name": "G1 seam inside a block",
+   "fine_shape": [
+    6,
+    3,
+    3,
+    3
+   ],
+   "L": 3,
+   "coarse_shape": [
+    2,
+    1,
+    1,
+    1
+   ],
+   "seam": {
+    "axis": 0,
+    "tau": 5
+   },
+   "field": "near_identity",
+   "dim_fine": 1944,
+   "dim_coarse": 24,
+   "seam_crosses_a_block": true,
+   "Q_vs_bruteforce_paths_residual": 4.163336342344337e-17,
+   "bruteforce_paths_enumerated": 1266,
+   "Q_real": true,
+   "Q_gamma_commutator": 0.0,
+   "Q_C_commutator": 0.0,
+   "colour_space": {
+    "T_orthogonal_residual": 5.551115123125783e-16,
+    "QQ^T_minus_1": 0.1690265471925163,
+    "QQ^T_min_eig": 0.8215094818695654,
+    "norm_Q": 0.9458944116418534,
+    "B_L": 27.0,
+    "poincare_min_eig": 12.263559738858682,
+    "min_eig_sum_(T-1)^T(T-1)": 0.46475742388709634,
+    "B_optimal_numeric": 0.9402656801382157
+   },
+   "gauge": {
+    "Ad_homomorphism_residual": 4.440892098500626e-16,
+    "Q_gauge_covariance_residual": 9.71445146547012e-17,
+    "DW_gauge_covariance_residual": 3.552713678800501e-15
+   },
+   "Pf_C_fine": {
+    "phase_re": 1.0,
+    "log_abs": 0.0,
+    "expected": 1.0
+   },
+   "operators": [
+    {
+     "m": 0.05,
+     "b": 1.0,
+     "ReD_identity_residual": 8.881784197001252e-16,
+     "gamma_L_b": 0.018518518518518517,
+     "min_eig_Re_Lop": 0.735602913234401,
+     "m_plus_gamma": 0.06851851851851852,
+     "norm_Lop_inverse": 1.094751159909754,
+     "bound_Lop_inverse": 14.594594594594595,
+     "antisym_C_DW": 0.0,
+     "antisym_C_Lop": 0.0,
+     "antisym_C_Dprime": 2.2204780774526403e-16,
+     "conj_Lop_minus_B_Lop_B^-1": 0.0,
+     "conj_Dprime_minus_B_Dprime_B^-1": 1.1103267813128674e-16,
+     "Pf_C_Lop_over_Pf_C": {
+      "phase_re": 0.9999999999999982,
+      "phase_im": -9.769216240950707e-18,
+      "log_abs": 1357.6873807701004
+     },
+     "Pf_C_DW_over_Pf_C": {
+      "phase_re": 0.9999999999999891,
+      "phase_im": 5.120434707949243e-18,
+      "log_abs": 1349.4030186515097
+     },
+     "Pf_C_Dprime_over_Pf_C": {
+      "phase_re": 0.9999999999999998,
+      "phase_im": 4.336808689942018e-19,
+      "log_abs": -8.284362118590854
+     },
+     "Pf_identity_phase_residual": 8.881795961244107e-15,
+     "Pf_identity_log_residual": 2.2737367544323206e-13,
+     "Pf_matrix_identity_phase_residual": 8.881795961244107e-15,
+     "det_identity_log_residual": 1.9824142327706795e-12,
+     "det_identity_sign_residual": 3.552780932316289e-15,
+     "Pf^2_minus_det_Lop": {
+      "phase": 4.107841445545365e-15,
+      "log": 9.094947017729282e-13
+     },
+     "Pf^2_minus_det_DW": {
+      "phase": 1.7541524007714236e-14,
+      "log": 1.3642420526593924e-12
+     },
+     "det_DW_sign": 0.9999999999999958,
+     "cond_DW": 12.790158509927593,
+     "inverse_identity_residual": 6.661383313037904e-16
+    },
+    {
+     "m": -0.01,
+     "b": 1.0,
+     "ReD_identity_residual": 8.881784197001252e-16,
+     "gamma_L_b": 0.018518518518518517,
+     "min_eig_Re_Lop": 0.6756029132343983,
+     "m_plus_gamma": 0.008518518518518517,
+     "norm_Lop_inverse": 1.1609305972098982,
+     "bound_Lop_inverse": 117.39130434782611,
+     "antisym_C_DW": 0.0,
+     "antisym_C_Lop": 0.0,
+     "antisym_C_Dprime": 1.1103993324453376e-16,
+     "conj_Lop_minus_B_Lop_B^-1": 0.0,
+     "conj_Dprime_minus_B_Dprime_B^-1": 1.1102471449498036e-16,
+     "Pf_C_Lop_over_Pf_C": {
+      "phase_re": 0.9999999999999981,
+      "phase_im": -7.307206172724091e-18,
+      "log_abs": 1343.1124926719779
+     },
+     "Pf_C_DW_over_Pf_C": {
+      "phase_re": 0.9999999999999931,
+      "phase_im": 5.332339464276053e-18,
+      "log_abs": 1334.7647905518252
+     },
+     "Pf_C_Dprime_over_Pf_C": {
+      "phase_re": 0.9999999999999999,
+      "phase_im": -4.9873299934333204e-18,
+      "log_abs": -8.347702120152258
+     },
+     "Pf_identity_phase_residual": 4.885013110492141e-15,
+     "Pf_identity_log_residual": 4.547473508864641e-13,
+     "Pf_matrix_identity_phase_residual": 4.885013110492141e-15,
+     "det_identity_log_residual": 3.1441516057384433e-12,
+     "det_identity_sign_residual": 2.6645366102995635e-15,
+     "Pf^2_minus_det_Lop": {
+      "phase": 3.441695155798959e-15,
+      "log": 4.547473508864641e-13
+     },
+     "Pf^2_minus_det_DW": {
+      "phase": 1.1102258096650814e-14,
+      "log": 1.8189894035458565e-12
+     },
+     "det_DW_sign": 0.9999999999999973,
+     "cond_DW": 13.55994041038702,
+     "inverse_identity_residual": 4.441249955502383e-16
+    },
+    {
+     "m": -0.005,
+     "b": 0.01,
+     "ReD_identity_residual": 8.881784197001252e-16,
+     "gamma_L_b": 0.01,
+     "min_eig_Re_Lop": 0.23454582205326766,
+     "m_plus_gamma": 0.005,
+     "norm_Lop_inverse": 2.002715873176706,
+     "bound_Lop_inverse": 200.0,
+     "antisym_C_DW": 0.0,
+     "antisym_C_Lop": 5.551115123125783e-17,
+     "antisym_C_Dprime": 2.710551959723863e-20,
+     "conj_Lop_minus_B_Lop_B^-1": 0.0,
+     "conj_Dprime_minus_B_Dprime_B^-1": 5.421757858451536e-20,
+     "Pf_C_Lop_over_Pf_C": {
+      "phase_re": 0.9999999999999931,
+      "phase_im": 4.806465576527753e-18,
+      "log_abs": 1336.0758717548947
+     },
+     "Pf_C_DW_over_Pf_C": {
+      "phase_re": 0.9999999999999933,
+      "phase_im": -8.578670454541146e-18,
+      "log_abs": 1335.9893178078444
+     },
+     "Pf_C_Dprime_over_Pf_C": {
+      "phase_re": 0.9999999999999998,
+      "phase_im": -1.6940658945086007e-19,
+      "log_abs": -55.348596178907535
+     },
+     "Pf_identity_phase_residual": 4.442858109482308e-16,
+     "Pf_identity_log_residual": 0.0,
+     "Pf_matrix_identity_phase_residual": 4.442858109482308e-16,
+     "det_identity_log_residual": 1.1226575225009583e-12,
+     "det_identity_sign_residual": 2.66473559888358e-15,
+     "Pf^2_minus_det_Lop": {
+      "phase": 1.1213256969384948e-14,
+      "log": 1.3642420526593924e-12
+     },
+     "Pf^2_minus_det_DW": {
+      "phase": 1.3211654530202788e-14,
+      "log": 2.2737367544323206e-12
+     },
+     "det_DW_sign": 0.9999999999999999,
+     "cond_DW": 13.496489982419137,
+     "inverse_identity_residual": 2.220446259212007e-16
+    }
+   ],
+   "symmetry": [
+    {
+     "label": "origin-fixing: time reflection, spatial 3-cycle, reflection of axis 2",
+     "perm": [
+      0,
+      2,
+      3,
+      1
+     ],
+     "eps": [
+      -1,
+      1,
+      -1,
+      1
+     ],
+     "a": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "centres_to_centres": true,
+     "S_intertwiner_residual": 3.0287934084557967e-15,
+     "S^T_C_S_minus_C": 2.969846590872294e-15,
+     "S_unitary_residual": 1.9724042404289765e-15,
+     "Q_covariance_O3_residual": 2.7755575615628914e-17,
+     "DW_covariance_O3_residual": 1.5143967042278984e-15,
+     "time_axis_preserved": true,
+     "sigma_minus_sites": 135,
+     "tau_prime": 0,
+     "seam_of_pulled_signs_at_tau_prime": true,
+     "z_phi_formula_matches": true,
+     "Q_covariance_fixed_seam_residual": 1.962615573354719e-17,
+     "DW_covariance_fixed_seam_residual": 1.5143967042278984e-15,
+     "ghat^T_C_ghat_minus_C": 2.969846590872294e-15,
+     "Dprime_covariance_fixed_seam_residual": 1.8068013696453244e-16
+    },
+    {
+     "label": "time translation by L",
+     "perm": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "eps": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "a": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "centres_to_centres": true,
+     "S_intertwiner_residual": 5.551115123125783e-16,
+     "S^T_C_S_minus_C": 2.220446049250313e-16,
+     "S_unitary_residual": 8.881784197001252e-16,
+     "Q_covariance_O3_residual": 0.0,
+     "DW_covariance_O3_residual": 2.7755575615628914e-16,
+     "time_axis_preserved": true,
+     "sigma_minus_sites": 81,
+     "tau_prime": 2,
+     "seam_of_pulled_signs_at_tau_prime": true,
+     "z_phi_formula_matches": true,
+     "Q_covariance_fixed_seam_residual": 0.0,
+     "DW_covariance_fixed_seam_residual": 2.7755575615628914e-16,
+     "ghat^T_C_ghat_minus_C": 2.220446049250313e-16,
+     "Dprime_covariance_fixed_seam_residual": 2.22073428644207e-16
+    },
+    {
+     "label": "time reflection composed with time translation by L",
+     "perm": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "eps": [
+      -1,
+      1,
+      1,
+      1
+     ],
+     "a": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "centres_to_centres": true,
+     "S_intertwiner_residual": 8.595089875706151e-15,
+     "S^T_C_S_minus_C": 1.0093957272881231e-14,
+     "S_unitary_residual": 9.56351897754322e-15,
+     "Q_covariance_O3_residual": 0.0,
+     "DW_covariance_O3_residual": 4.297069251085373e-15,
+     "time_axis_preserved": true,
+     "sigma_minus_sites": 54,
+     "tau_prime": 3,
+     "seam_of_pulled_signs_at_tau_prime": true,
+     "z_phi_formula_matches": true,
+     "Q_covariance_fixed_seam_residual": 0.0,
+     "DW_covariance_fixed_seam_residual": 4.297069251085373e-15,
+     "ghat^T_C_ghat_minus_C": 1.0093957272881231e-14,
+     "Dprime_covariance_fixed_seam_residual": 6.390725482954694e-16
+    }
+   ],
+   "seconds": 70.82
+  },
+  {
+   "name": "G2 seam on a block boundary",
+   "fine_shape": [
+    6,
+    3,
+    3,
+    3
+   ],
+   "L": 3,
+   "coarse_shape": [
+    2,
+    1,
+    1,
+    1
+   ],
+   "seam": {
+    "axis": 0,
+    "tau": 1
+   },
+   "field": "near_identity",
+   "dim_fine": 1944,
+   "dim_coarse": 24,
+   "seam_crosses_a_block": false,
+   "Q_vs_bruteforce_paths_residual": 4.163336342344337e-17,
+   "bruteforce_paths_enumerated": 1266,
+   "Q_real": true,
+   "Q_gamma_commutator": 0.0,
+   "Q_C_commutator": 0.0,
+   "colour_space": {
+    "T_orthogonal_residual": 4.440892098500626e-16,
+    "QQ^T_minus_1": 0.17539708583362779,
+    "QQ^T_min_eig": 0.8145407104599396,
+    "norm_Q": 0.9467235354770602,
+    "B_L": 27.0,
+    "poincare_min_eig": 11.86934209024548,
+    "min_eig_sum_(T-1)^T(T-1)": 0.45124585670293516,
+    "B_optimal_numeric": 0.9796221179557194
+   },
+   "gauge": {
+    "Ad_homomorphism_residual": 4.440892098500626e-16,
+    "Q_gauge_covariance_residual": 6.938893903907228e-17,
+    "DW_gauge_covariance_residual": 4.440892098500626e-15
+   },
+   "Pf_C_fine": {
+    "phase_re": 1.0,
+    "log_abs": 0.0,
+    "expected": 1.0
+   },
+   "operators": [
+    {
+     "m": 0.05,
+     "b": 1.0,
+     "ReD_identity_residual": 8.881784197001252e-16,
+     "gamma_L_b": 0.018518518518518517,
+     "min_eig_Re_Lop": 0.7350662261397382,
+     "m_plus_gamma": 0.06851851851851852,
+     "norm_Lop_inverse": 1.1122535793998498,
+     "bound_Lop_inverse": 14.594594594594595,
+     "antisym_C_DW": 0.0,
+     "antisym_C_Lop": 0.0,
+     "antisym_C_Dprime": 1.1102453913636178e-16,
+     "conj_Lop_minus_B_Lop_B^-1": 0.0,
+     "conj_Dprime_minus_B_Dprime_B^-1": 1.1102420827028943e-16,
+     "Pf_C_Lop_over_Pf_C": {
+      "phase_re": 0.9999999999999958,
+      "phase_im": -2.279388625468037e-18,
+      "log_abs": 1357.4331350807765
+     },
+     "Pf_C_DW_over_Pf_C": {
+      "phase_re": 0.9999999999999968,
+      "phase_im": 1.3735797323133614e-17,
+      "log_abs": 1349.2903818388338
+     },
+     "Pf_C_Dprime_over_Pf_C": {
+      "phase_re": 0.9999999999999999,
+      "phase_im": 4.7704895589362195e-18,
+      "log_abs": -8.142753241942634
+     },
+     "Pf_identity_phase_residual": 1.110279968118279e-15,
+     "Pf_identity_log_residual": 0.0,
+     "Pf_matrix_identity_phase_residual": 1.110279968118279e-15,
+     "det_identity_log_residual": 7.467804152838653e-12,
+     "det_identity_sign_residual": 3.2197371439050597e-15,
+     "Pf^2_minus_det_Lop": {
+      "phase": 1.1990408892858428e-14,
+      "log": 4.547473508864641e-12
+     },
+     "Pf^2_minus_det_DW": {
+      "phase": 6.1064315849629604e-15,
+      "log": 2.7284841053187847e-12
+     },
+     "det_DW_sign": 0.9999999999999997,
+     "cond_DW": 12.882178161333131,
+     "inverse_identity_residual": 4.440908112688411e-16
+    },
+    {
+     "m": -0.01,
+     "b": 1.0,
+     "ReD_identity_residual": 8.881784197001252e-16,
+     "gamma_L_b": 0.018518518518518517,
+     "min_eig_Re_Lop": 0.6750662261397439,
+     "m_plus_gamma": 0.008518518518518517,
+     "norm_Lop_inverse": 1.1813005425557837,
+     "bound_Lop_inverse": 117.39130434782611,
+     "antisym_C_DW": 0.0,
+     "antisym_C_Lop": 0.0,
+     "antisym_C_Dprime": 1.1105279146216472e-16,
+     "conj_Lop_minus_B_Lop_B^-1": 0.0,
+     "conj_Dprime_minus_B_Dprime_B^-1": 2.2205741592878903e-16,
+     "Pf_C_Lop_over_Pf_C": {
+      "phase_re": 0.9999999999999958,
+      "phase_im": 1.609796060178906e-18,
+      "log_abs": 1342.847861774345
+     },
+     "Pf_C_DW_over_Pf_C": {
+      "phase_re": 0.9999999999999912,
+      "phase_im": 1.1079892395596786e-17,
+      "log_abs": 1334.6505729246092
+     },
+     "Pf_C_Dprime_over_Pf_C": {
+      "phase_re": 0.9999999999999997,
+      "phase_im": -3.903127820947816e-18,
+      "log_abs": -8.197288849735424
+     },
+     "Pf_identity_phase_residual": 4.21886868925467e-15,
+     "Pf_identity_log_residual": 2.2737367544323206e-13,
+     "Pf_matrix_identity_phase_residual": 4.21886868925467e-15,
+     "det_identity_log_residual": 1.6342482922482304e-12,
+     "det_identity_sign_residual": 5.107278410795121e-15,
+     "Pf^2_minus_det_Lop": {
+      "phase": 1.3544793841155088e-14,
+      "log": 5.4569682106375694e-12
+     },
+     "Pf^2_minus_det_DW": {
+      "phase": 1.6875424996797985e-14,
+      "log": 3.183231456205249e-12
+     },
+     "det_DW_sign": 0.9999999999999993,
+     "cond_DW": 13.643406280154144,
+     "inverse_identity_residual": 6.661341324123734e-16
+    }
+   ],
+   "symmetry": [
+    {
+     "label": "origin-fixing: time reflection, spatial 3-cycle, reflection of axis 2",
+     "perm": [
+      0,
+      2,
+      3,
+      1
+     ],
+     "eps": [
+      -1,
+      1,
+      -1,
+      1
+     ],
+     "a": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "centres_to_centres": true,
+     "S_intertwiner_residual": 3.0287934084557967e-15,
+     "S^T_C_S_minus_C": 2.969846590872294e-15,
+     "S_unitary_residual": 1.9724042404289765e-15,
+     "Q_covariance_O3_residual": 2.7755575615628914e-17,
+     "DW_covariance_O3_residual": 1.5143967042278984e-15,
+     "time_axis_preserved": true,
+     "sigma_minus_sites": 81,
+     "tau_prime": 4,
+     "seam_of_pulled_signs_at_tau_prime": true,
+     "z_phi_formula_matches": true,
+     "Q_covariance_fixed_seam_residual": 1.962615573354719e-17,
+     "DW_covariance_fixed_seam_residual": 1.5143967042278984e-15,
+     "ghat^T_C_ghat_minus_C": 2.969846590872294e-15,
+     "Dprime_covariance_fixed_seam_residual": 1.727117385890906e-16
+    },
+    {
+     "label": "time translation by L",
+     "perm": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "eps": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "a": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "centres_to_centres": true,
+     "S_intertwiner_residual": 5.551115123125783e-16,
+     "S^T_C_S_minus_C": 2.220446049250313e-16,
+     "S_unitary_residual": 8.881784197001252e-16,
+     "Q_covariance_O3_residual": 0.0,
+     "DW_covariance_O3_residual": 2.7755575615628914e-16,
+     "time_axis_preserved": true,
+     "sigma_minus_sites": 81,
+     "tau_prime": 4,
+     "seam_of_pulled_signs_at_tau_prime": true,
+     "z_phi_formula_matches": true,
+     "Q_covariance_fixed_seam_residual": 0.0,
+     "DW_covariance_fixed_seam_residual": 2.7755575615628914e-16,
+     "ghat^T_C_ghat_minus_C": 2.220446049250313e-16,
+     "Dprime_covariance_fixed_seam_residual": 2.220481055257896e-16
+    },
+    {
+     "label": "time reflection composed with time translation by L",
+     "perm": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "eps": [
+      -1,
+      1,
+      1,
+      1
+     ],
+     "a": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "centres_to_centres": true,
+     "S_intertwiner_residual": 8.595089875706151e-15,
+     "S^T_C_S_minus_C": 1.0093957272881231e-14,
+     "S_unitary_residual": 9.56351897754322e-15,
+     "Q_covariance_O3_residual": 0.0,
+     "DW_covariance_O3_residual": 4.297539734632423e-15,
+     "time_axis_preserved": true,
+     "sigma_minus_sites": 0,
+     "tau_prime": 1,
+     "seam_of_pulled_signs_at_tau_prime": true,
+     "z_phi_formula_matches": true,
+     "Q_covariance_fixed_seam_residual": 0.0,
+     "DW_covariance_fixed_seam_residual": 4.297539734632423e-15,
+     "ghat^T_C_ghat_minus_C": 1.0093957272881231e-14,
+     "Dprime_covariance_fixed_seam_residual": 6.317718996227363e-16
+    }
+   ],
+   "seconds": 53.48
+  },
+  {
+   "name": "G3 one coarse time slice, seam inside the block",
+   "fine_shape": [
+    3,
+    3,
+    3,
+    6
+   ],
+   "L": 3,
+   "coarse_shape": [
+    1,
+    1,
+    1,
+    2
+   ],
+   "seam": {
+    "axis": 0,
+    "tau": 2
+   },
+   "field": "near_identity",
+   "dim_fine": 1944,
+   "dim_coarse": 24,
+   "seam_crosses_a_block": true,
+   "Q_vs_bruteforce_paths_residual": 5.551115123125783e-17,
+   "bruteforce_paths_enumerated": 1266,
+   "Q_real": true,
+   "Q_gamma_commutator": 0.0,
+   "Q_C_commutator": 0.0,
+   "colour_space": {
+    "T_orthogonal_residual": 5.551115123125783e-16,
+    "QQ^T_minus_1": 0.14189824598861778,
+    "QQ^T_min_eig": 0.839357146881961,
+    "norm_Q": 0.9465983698578646,
+    "B_L": 27.0,
+    "poincare_min_eig": 29.870676347499423,
+    "min_eig_sum_(T-1)^T(T-1)": 1.1276047924006563,
+    "B_optimal_numeric": 0.8460247542970571
+   },
+   "gauge": {
+    "Ad_homomorphism_residual": 5.551115123125783e-16,
+    "Q_gauge_covariance_residual": 6.938893903907228e-17,
+    "DW_gauge_covariance_residual": 3.552713678800501e-15
+   },
+   "Pf_C_fine": {
+    "phase_re": 1.0,
+    "log_abs": 0.0,
+    "expected": 1.0
+   },
+   "operators": [
+    {
+     "m": 0.05,
+     "b": 1.0,
+     "ReD_identity_residual": 8.881784197001252e-16,
+     "gamma_L_b": 0.018518518518518517,
+     "min_eig_Re_Lop": 0.6416495176787558,
+     "m_plus_gamma": 0.06851851851851852,
+     "norm_Lop_inverse": 1.0668682417788373,
+     "bound_Lop_inverse": 14.594594594594595,
+     "antisym_C_DW": 0.0,
+     "antisym_C_Lop": 0.0,
+     "antisym_C_Dprime": 2.081754637323097e-17,
+     "conj_Lop_minus_B_Lop_B^-1": 0.0,
+     "conj_Dprime_minus_B_Dprime_B^-1": 2.0824932306197113e-17,
+     "Pf_C_Lop_over_Pf_C": {
+      "phase_re": 0.9999999999999944,
+      "phase_im": -8.104569512410085e-18,
+      "log_abs": 1367.0230878699292
+     },
+     "Pf_C_DW_over_Pf_C": {
+      "phase_re": 0.9999999999999968,
+      "phase_im": -6.522286398667582e-18,
+      "log_abs": 1362.7364579751354
+     },
+     "Pf_C_Dprime_over_Pf_C": {
+      "phase_re": 1.0,
+      "phase_im": 1.3823577699190182e-18,
+      "log_abs": -4.286629894793639
+     },
+     "Pf_identity_phase_residual": 2.331468360284711e-15,
+     "Pf_identity_log_residual": 2.2737367544323206e-13,
+     "Pf_matrix_identity_phase_residual": 2.331468360284711e-15,
+     "det_identity_log_residual": 5.790923296444817e-13,
+     "det_identity_sign_residual": 3.441737202112341e-15,
+     "Pf^2_minus_det_Lop": {
+      "phase": 5.5511615948362796e-15,
+      "log": 2.7284841053187847e-12
+     },
+     "Pf^2_minus_det_DW": {
+      "phase": 4.2190404752502e-15,
+      "log": 3.637978807091713e-12
+     },
+     "det_DW_sign": 0.9999999999999978,
+     "cond_DW": 7.2060511134821255,
+     "inverse_identity_residual": 4.440896474283911e-16
+    },
+    {
+     "m": -0.01,
+     "b": 1.0,
+     "ReD_identity_residual": 8.881784197001252e-16,
+     "gamma_L_b": 0.018518518518518517,
+     "min_eig_Re_Lop": 0.581649517678747,
+     "m_plus_gamma": 0.008518518518518517,
+     "norm_Lop_inverse": 1.1228478285181311,
+     "bound_Lop_inverse": 117.39130434782611,
+     "antisym_C_DW": 0.0,
+     "antisym_C_Lop": 0.0,
+     "antisym_C_Dprime": 1.110350204631681e-16,
+     "conj_Lop_minus_B_Lop_B^-1": 0.0,
+     "conj_Dprime_minus_B_Dprime_B^-1": 1.1102708015493303e-16,
+     "Pf_C_Lop_over_Pf_C": {
+      "phase_re": 0.9999999999999897,
+      "phase_im": 1.3806682068889214e-17,
+      "log_abs": 1352.9750553525478
+     },
+     "Pf_C_DW_over_Pf_C": {
+      "phase_re": 0.9999999999999952,
+      "phase_im": 7.008719315070756e-18,
+      "log_abs": 1348.7120768940458
+     },
+     "Pf_C_Dprime_over_Pf_C": {
+      "phase_re": 1.0000000000000004,
+      "phase_im": -2.846030702774449e-18,
+      "log_abs": -4.262978458502069
+     },
+     "Pf_identity_phase_residual": 5.107027442322651e-15,
+     "Pf_identity_log_residual": 2.2737367544323206e-13,
+     "Pf_matrix_identity_phase_residual": 5.107027442322651e-15,
+     "det_identity_log_residual": 2.0303758674344863e-12,
+     "det_identity_sign_residual": 7.993634083150338e-15,
+     "Pf^2_minus_det_Lop": {
+      "phase": 1.6320281294659317e-14,
+      "log": 9.094947017729282e-13
+     },
+     "Pf^2_minus_det_DW": {
+      "phase": 1.3100652669850467e-14,
+      "log": 1.3642420526593924e-12
+     },
+     "det_DW_sign": 1.0000000000000036,
+     "cond_DW": 7.436688008857127,
+     "inverse_identity_residual": 3.3307254567860536e-16
+    }
+   ],
+   "symmetry": [
+    {
+     "label": "origin-fixing: time reflection, swap of axes 1,2, reflection of axis 3",
+     "perm": [
+      0,
+      2,
+      1,
+      3
+     ],
+     "eps": [
+      -1,
+      1,
+      1,
+      -1
+     ],
+     "a": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "centres_to_centres": true,
+     "S_intertwiner_residual": 8.95090418262362e-16,
+     "S^T_C_S_minus_C": 1.0429598422709816e-15,
+     "S_unitary_residual": 4.440892098500626e-16,
+     "Q_covariance_O3_residual": 2.7755575615628914e-17,
+     "DW_covariance_O3_residual": 4.47545209131181e-16,
+     "time_axis_preserved": true,
+     "sigma_minus_sites": 108,
+     "tau_prime": 0,
+     "seam_of_pulled_signs_at_tau_prime": true,
+     "z_phi_formula_matches": true,
+     "Q_covariance_fixed_seam_residual": 3.925231146709438e-17,
+     "DW_covariance_fixed_seam_residual": 4.47545209131181e-16,
+     "ghat^T_C_ghat_minus_C": 1.0429598422709816e-15,
+     "Dprime_covariance_fixed_seam_residual": 1.2412670766236366e-16
+    },
+    {
+     "label": "translation by L along axis 3",
+     "perm": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "eps": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "a": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "centres_to_centres": true,
+     "S_intertwiner_residual": 5.551115123125783e-16,
+     "S^T_C_S_minus_C": 2.220446049250313e-16,
+     "S_unitary_residual": 8.881784197001252e-16,
+     "Q_covariance_O3_residual": 0.0,
+     "DW_covariance_O3_residual": 2.7755575615628914e-16,
+     "time_axis_preserved": true,
+     "sigma_minus_sites": 0,
+     "tau_prime": 2,
+     "seam_of_pulled_signs_at_tau_prime": true,
+     "z_phi_formula_matches": true,
+     "Q_covariance_fixed_seam_residual": 0.0,
+     "DW_covariance_fixed_seam_residual": 2.7755575615628914e-16,
+     "ghat^T_C_ghat_minus_C": 2.220446049250313e-16,
+     "Dprime_covariance_fixed_seam_residual": 1.11047343358775e-16
+    },
+    {
+     "label": "swap of time axis 0 and spatial axis 1 with a reflection (seam moves to axis 1)",
+     "perm": [
+      1,
+      0,
+      2,
+      3
+     ],
+     "eps": [
+      1,
+      -1,
+      1,
+      1
+     ],
+     "a": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "centres_to_centres": true,
+     "S_intertwiner_residual": 7.77735790775514e-16,
+     "S^T_C_S_minus_C": 8.88186293813904e-16,
+     "S_unitary_residual": 1.1102230246251565e-15,
+     "Q_covariance_O3_residual": 0.0,
+     "DW_covariance_O3_residual": 3.8886788334871295e-16,
+     "time_axis_preserved": false
+    }
+   ],
+   "seconds": 47.23
+  },
+  {
+   "name": "G1 seam inside a block",
+   "fine_shape": [
+    6,
+    3,
+    3,
+    3
+   ],
+   "L": 3,
+   "coarse_shape": [
+    2,
+    1,
+    1,
+    1
+   ],
+   "seam": {
+    "axis": 0,
+    "tau": 5
+   },
+   "field": "haar",
+   "dim_fine": 1944,
+   "dim_coarse": 24,
+   "seam_crosses_a_block": true,
+   "Q_vs_bruteforce_paths_residual": 2.0816681711721685e-17,
+   "bruteforce_paths_enumerated": 1266,
+   "Q_real": true,
+   "Q_gamma_commutator": 0.0,
+   "Q_C_commutator": 0.0,
+   "colour_space": {
+    "T_orthogonal_residual": 1.1102230246251565e-15,
+    "QQ^T_minus_1": 0.6911669819671531,
+    "QQ^T_min_eig": 0.2861395191691218,
+    "norm_Q": 0.6429150445447032,
+    "B_L": 27.0,
+    "poincare_min_eig": 73.31586450979701,
+    "min_eig_sum_(T-1)^T(T-1)": 2.746013147094095,
+    "B_optimal_numeric": 0.35332261474902205
+   },
+   "gauge": {
+    "Ad_homomorphism_residual": 4.440892098500626e-16,
+    "Q_gauge_covariance_residual": 6.938893903907228e-17,
+    "DW_gauge_covariance_residual": 3.552713678800501e-15
+   },
+   "Pf_C_fine": {
+    "phase_re": 1.0,
+    "log_abs": 0.0,
+    "expected": 1.0
+   },
+   "operators": [
+    {
+     "m": 0.05,
+     "b": 1.0,
+     "ReD_identity_residual": 8.881784197001252e-16,
+     "gamma_L_b": 0.018518518518518517,
+     "min_eig_Re_Lop": 1.4629679367292667,
+     "m_plus_gamma": 0.06851851851851852,
+     "norm_Lop_inverse": 0.5969657011307448,
+     "bound_Lop_inverse": 14.594594594594595,
+     "antisym_C_DW": 0.0,
+     "antisym_C_Lop": 0.0,
+     "antisym_C_Dprime": 1.1102498993979844e-16,
+     "conj_Lop_minus_B_Lop_B^-1": 0.0,
+     "conj_Dprime_minus_B_Dprime_B^-1": 8.679970447286331e-18,
+     "Pf_C_Lop_over_Pf_C": {
+      "phase_re": 0.999999999999996,
+      "phase_im": -3.863915892412564e-18,
+      "log_abs": 1361.3969166557215
+     },
+     "Pf_C_DW_over_Pf_C": {
+      "phase_re": 0.9999999999999994,
+      "phase_im": 6.712929537779947e-18,
+      "log_abs": 1359.8139259979735
+     },
+     "Pf_C_Dprime_over_Pf_C": {
+      "phase_re": 1.0,
+      "phase_im": -1.3823577699190182e-18,
+      "log_abs": -1.5829906577479422
+     },
+     "blocked_vs_pivoted_Pf_C_DW": 9.112710601537812e-13,
+     "Pf_identity_phase_residual": 3.441712154219239e-15,
+     "Pf_identity_log_residual": 0.0,
+     "Pf_matrix_identity_phase_residual": 3.441712154219239e-15,
+     "det_identity_log_residual": 7.109868249699502e-13,
+     "det_identity_sign_residual": 1.69864258588759e-14,
+     "Pf^2_minus_det_Lop": {
+      "phase": 4.1078256405506134e-15,
+      "log": 9.094947017729282e-13
+     },
+     "Pf^2_minus_det_DW": {
+      "phase": 5.995205957469987e-15,
+      "log": 1.8189894035458565e-12
+     },
+     "det_DW_sign": 1.0000000000000049,
+     "cond_DW": 4.201661750987224,
+     "inverse_identity_residual": 4.440892595325954e-16
+    },
+    {
+     "m": -0.01,
+     "b": 1.0,
+     "ReD_identity_residual": 8.881784197001252e-16,
+     "gamma_L_b": 0.018518518518518517,
+     "min_eig_Re_Lop": 1.4029679367292718,
+     "m_plus_gamma": 0.008518518518518517,
+     "norm_Lop_inverse": 0.6175461567056328,
+     "bound_Lop_inverse": 117.39130434782611,
+     "antisym_C_DW": 0.0,
+     "antisym_C_Lop": 0.0,
+     "antisym_C_Dprime": 1.1102231569740467e-16,
+     "conj_Lop_minus_B_Lop_B^-1": 0.0,
+     "conj_Dprime_minus_B_Dprime_B^-1": 1.1102233224101371e-16,
+     "Pf_C_Lop_over_Pf_C": {
+      "phase_re": 1.0000000000000018,
+      "phase_im": 6.30203296045077e-18,
+      "log_abs": 1346.9370713790947
+     },
+     "Pf_C_DW_over_Pf_C": {
+      "phase_re": 0.9999999999999952,
+      "phase_im": 1.0272703935722756e-17,
+      "log_abs": 1345.3183116008645
+     },
+     "Pf_C_Dprime_over_Pf_C": {
+      "phase_re": 0.9999999999999999,
+      "phase_im": -5.692061405548898e-19,
+      "log_abs": -1.6187597782303593
+     },
+     "Pf_identity_phase_residual": 6.3282728688082545e-15,
+     "Pf_identity_log_residual": 2.2737367544323206e-13,
+     "Pf_matrix_identity_phase_residual": 6.3282728688082545e-15,
+     "det_identity_log_residual": 6.1310956311899645e-12,
+     "det_identity_sign_residual": 8.890553740344904e-16,
+     "Pf^2_minus_det_Lop": {
+      "phase": 2.6646879761152027e-15,
+      "log": 9.094947017729282e-13
+     },
+     "Pf^2_minus_det_DW": {
+      "phase": 9.547918197657109e-15,
+      "log": 5.4569682106375694e-12
+     },
+     "det_DW_sign": 1.0,
+     "cond_DW": 4.313962020555905,
+     "inverse_identity_residual": 4.440909984177404e-16
+    },
+    {
+     "m": -0.005,
+     "b": 0.01,
+     "ReD_identity_residual": 8.881784197001252e-16,
+     "gamma_L_b": 0.01,
+     "min_eig_Re_Lop": 1.3697668958665103,
+     "m_plus_gamma": 0.005,
+     "norm_Lop_inverse": 0.6341906477881571,
+     "bound_Lop_inverse": 200.0,
+     "antisym_C_DW": 0.0,
+     "antisym_C_Lop": 1.3877787807814457e-17,
+     "antisym_C_Dprime": 1.2730285440600502e-21,
+     "conj_Lop_minus_B_Lop_B^-1": 0.0,
+     "conj_Dprime_minus_B_Dprime_B^-1": 8.493626512329538e-22,
+     "Pf_C_Lop_over_Pf_C": {
+      "phase_re": 0.9999999999999977,
+      "phase_im": 7.125447474370567e-18,
+      "log_abs": 1346.5518821845105
+     },
+     "Pf_C_DW_over_Pf_C": {
+      "phase_re": 1.0000000000000027,
+      "phase_im": 4.986148192801637e-18,
+      "log_abs": 1346.5345573751024
+     },
+     "Pf_C_Dprime_over_Pf_C": {
+      "phase_re": 1.0000000000000002,
+      "phase_im": 1.1434944787933055e-20,
+      "log_abs": -55.27936704126495
+     },
+     "Pf_identity_phase_residual": 4.773959490355831e-15,
+     "Pf_identity_log_residual": 2.2737367544323206e-13,
+     "Pf_matrix_identity_phase_residual": 4.773959490355831e-15,
+     "det_identity_log_residual": 4.860112312599085e-12,
+     "det_identity_sign_residual": 1.7763568394058167e-15,
+     "Pf^2_minus_det_Lop": {
+      "phase": 4.3298698419589904e-15,
+      "log": 5.002220859751105e-12
+     },
+     "Pf^2_minus_det_DW": {
+      "phase": 7.660539751466964e-15,
+      "log": 4.547473508864641e-13
+     },
+     "det_DW_sign": 0.9999999999999977,
+     "cond_DW": 4.304315811365757,
+     "inverse_identity_residual": 4.440892099017614e-16
+    }
+   ],
+   "symmetry": [
+    {
+     "label": "origin-fixing: time reflection, spatial 3-cycle, reflection of axis 2",
+     "perm": [
+      0,
+      2,
+      3,
+      1
+     ],
+     "eps": [
+      -1,
+      1,
+      -1,
+      1
+     ],
+     "a": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "centres_to_centres": true,
+     "S_intertwiner_residual": 3.0287934084557967e-15,
+     "S^T_C_S_minus_C": 2.969846590872294e-15,
+     "S_unitary_residual": 1.9724042404289765e-15,
+     "Q_covariance_O3_residual": 1.3877787807814457e-17,
+     "DW_covariance_O3_residual": 1.5143967042278984e-15,
+     "time_axis_preserved": true,
+     "sigma_minus_sites": 135,
+     "tau_prime": 0,
+     "seam_of_pulled_signs_at_tau_prime": true,
+     "z_phi_formula_matches": true,
+     "Q_covariance_fixed_seam_residual": 9.813077866773595e-18,
+     "DW_covariance_fixed_seam_residual": 1.5143967042278984e-15,
+     "ghat^T_C_ghat_minus_C": 2.969846590872294e-15,
+     "Dprime_covariance_fixed_seam_residual": 1.2412670766236366e-16
+    },
+    {
+     "label": "time translation by L",
+     "perm": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "eps": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "a": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "centres_to_centres": true,
+     "S_intertwiner_residual": 5.551115123125783e-16,
+     "S^T_C_S_minus_C": 2.220446049250313e-16,
+     "S_unitary_residual": 8.881784197001252e-16,
+     "Q_covariance_O3_residual": 0.0,
+     "DW_covariance_O3_residual": 2.7755575615628914e-16,
+     "time_axis_preserved": true,
+     "sigma_minus_sites": 81,
+     "tau_prime": 2,
+     "seam_of_pulled_signs_at_tau_prime": true,
+     "z_phi_formula_matches": true,
+     "Q_covariance_fixed_seam_residual": 0.0,
+     "DW_covariance_fixed_seam_residual": 2.7755575615628914e-16,
+     "ghat^T_C_ghat_minus_C": 2.220446049250313e-16,
+     "Dprime_covariance_fixed_seam_residual": 1.1102445393844242e-16
+    },
+    {
+     "label": "time reflection composed with time translation by L",
+     "perm": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "eps": [
+      -1,
+      1,
+      1,
+      1
+     ],
+     "a": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "centres_to_centres": true,
+     "S_intertwiner_residual": 8.595089875706151e-15,
+     "S^T_C_S_minus_C": 1.0093957272881231e-14,
+     "S_unitary_residual": 9.56351897754322e-15,
+     "Q_covariance_O3_residual": 0.0,
+     "DW_covariance_O3_residual": 4.2953919831287874e-15,
+     "time_axis_preserved": true,
+     "sigma_minus_sites": 54,
+     "tau_prime": 3,
+     "seam_of_pulled_signs_at_tau_prime": true,
+     "z_phi_formula_matches": true,
+     "Q_covariance_fixed_seam_residual": 0.0,
+     "DW_covariance_fixed_seam_residual": 4.2953919831287874e-15,
+     "ghat^T_C_ghat_minus_C": 1.0093957272881231e-14,
+     "Dprime_covariance_fixed_seam_residual": 1.1102659048400287e-16
+    }
+   ],
+   "seconds": 83.99
+  },
+  {
+   "name": "G2 seam on a block boundary",
+   "fine_shape": [
+    6,
+    3,
+    3,
+    3
+   ],
+   "L": 3,
+   "coarse_shape": [
+    2,
+    1,
+    1,
+    1
+   ],
+   "seam": {
+    "axis": 0,
+    "tau": 1
+   },
+   "field": "haar",
+   "dim_fine": 1944,
+   "dim_coarse": 24,
+   "seam_crosses_a_block": false,
+   "Q_vs_bruteforce_paths_residual": 2.0816681711721685e-17,
+   "bruteforce_paths_enumerated": 1266,
+   "Q_real": true,
+   "Q_gamma_commutator": 0.0,
+   "Q_C_commutator": 0.0,
+   "colour_space": {
+    "T_orthogonal_residual": 1.1102230246251565e-15,
+    "QQ^T_minus_1": 0.7192117608891964,
+    "QQ^T_min_eig": 0.27168955192882677,
+    "norm_Q": 0.6009809188706625,
+    "B_L": 27.0,
+    "poincare_min_eig": 74.62143969281456,
+    "min_eig_sum_(T-1)^T(T-1)": 2.7992787302745015,
+    "B_optimal_numeric": 0.3524791503061487
+   },
+   "gauge": {
+    "Ad_homomorphism_residual": 5.551115123125783e-16,
+    "Q_gauge_covariance_residual": 5.551115123125783e-17,
+    "DW_gauge_covariance_residual": 3.552713678800501e-15
+   },
+   "Pf_C_fine": {
+    "phase_re": 1.0,
+    "log_abs": 0.0,
+    "expected": 1.0
+   },
+   "operators": [
+    {
+     "m": 0.05,
+     "b": 1.0,
+     "ReD_identity_residual": 8.881784197001252e-16,
+     "gamma_L_b": 0.018518518518518517,
+     "min_eig_Re_Lop": 1.4664533330276408,
+     "m_plus_gamma": 0.06851851851851852,
+     "norm_Lop_inverse": 0.5965733522364273,
+     "bound_Lop_inverse": 14.594594594594595,
+     "antisym_C_DW": 0.0,
+     "antisym_C_Lop": 0.0,
+     "antisym_C_Dprime": 1.1102274004019737e-16,
+     "conj_Lop_minus_B_Lop_B^-1": 0.0,
+     "conj_Dprime_minus_B_Dprime_B^-1": 1.1102257046871064e-16,
+     "Pf_C_Lop_over_Pf_C": {
+      "phase_re": 0.9999999999999949,
+      "phase_im": -9.935028826009702e-19,
+      "log_abs": 1360.8787814517907
+     },
+     "Pf_C_DW_over_Pf_C": {
+      "phase_re": 0.9999999999999992,
+      "phase_im": 9.961636401422089e-18,
+      "log_abs": 1359.411004724249
+     },
+     "Pf_C_Dprime_over_Pf_C": {
+      "phase_re": 1.0,
+      "phase_im": -7.318364664277155e-19,
+      "log_abs": -1.46777672754132
+     },
+     "Pf_identity_phase_residual": 4.329885568470061e-15,
+     "Pf_identity_log_residual": 2.2737367544323206e-13,
+     "Pf_matrix_identity_phase_residual": 4.329885568470061e-15,
+     "det_identity_log_residual": 7.387868095065642e-12,
+     "det_identity_sign_residual": 1.4654956973500827e-14,
+     "Pf^2_minus_det_Lop": {
+      "phase": 6.66145439782123e-16,
+      "log": 3.637978807091713e-12
+     },
+     "Pf^2_minus_det_DW": {
+      "phase": 5.995209363740094e-15,
+      "log": 3.183231456205249e-12
+     },
+     "det_DW_sign": 1.0000000000000044,
+     "cond_DW": 4.111244256992987,
+     "inverse_identity_residual": 3.3306696143000924e-16
+    },
+    {
+     "m": -0.01,
+     "b": 1.0,
+     "ReD_identity_residual": 8.881784197001252e-16,
+     "gamma_L_b": 0.018518518518518517,
+     "min_eig_Re_Lop": 1.4064533330276494,
+     "m_plus_gamma": 0.008518518518518517,
+     "norm_Lop_inverse": 0.6171909907135126,
+     "bound_Lop_inverse": 117.39130434782611,
+     "antisym_C_DW": 0.0,
+     "antisym_C_Lop": 0.0,
+     "antisym_C_Dprime": 1.1102290547554458e-16,
+     "conj_Lop_minus_B_Lop_B^-1": 0.0,
+     "conj_Dprime_minus_B_Dprime_B^-1": 4.338163730965537e-18,
+     "Pf_C_Lop_over_Pf_C": {
+      "phase_re": 1.0000000000000007,
+      "phase_im": -1.507299665460019e-18,
+      "log_abs": 1346.3956371160566
+     },
+     "Pf_C_DW_over_Pf_C": {
+      "phase_re": 0.9999999999999967,
+      "phase_im": -1.1686675097624482e-17,
+      "log_abs": 1344.8948998429723
+     },
+     "Pf_C_Dprime_over_Pf_C": {
+      "phase_re": 0.9999999999999997,
+      "phase_im": -2.574980159653073e-19,
+      "log_abs": -1.5007372730842528
+     },
+     "Pf_identity_phase_residual": 3.5527275334857374e-15,
+     "Pf_identity_log_residual": 0.0,
+     "Pf_matrix_identity_phase_residual": 3.5527275334857374e-15,
+     "det_identity_log_residual": 8.775202786637237e-13,
+     "det_identity_sign_residual": 3.4417972555355014e-15,
+     "Pf^2_minus_det_Lop": {
+      "phase": 2.1095057486812204e-15,
+      "log": 4.547473508864641e-13
+     },
+     "Pf^2_minus_det_DW": {
+      "phase": 2.2204769697746925e-15,
+      "log": 1.3642420526593924e-12
+     },
+     "det_DW_sign": 0.9999999999999956,
+     "cond_DW": 4.2189233700444975,
+     "inverse_identity_residual": 3.3306724515279246e-16
+    }
+   ],
+   "symmetry": [
+    {
+     "label": "origin-fixing: time reflection, spatial 3-cycle, reflection of axis 2",
+     "perm": [
+      0,
+      2,
+      3,
+      1
+     ],
+     "eps": [
+      -1,
+      1,
+      -1,
+      1
+     ],
+     "a": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "centres_to_centres": true,
+     "S_intertwiner_residual": 3.0287934084557967e-15,
+     "S^T_C_S_minus_C": 2.969846590872294e-15,
+     "S_unitary_residual": 1.9724042404289765e-15,
+     "Q_covariance_O3_residual": 1.3877787807814457e-17,
+     "DW_covariance_O3_residual": 1.5143967042278984e-15,
+     "time_axis_preserved": true,
+     "sigma_minus_sites": 81,
+     "tau_prime": 4,
+     "seam_of_pulled_signs_at_tau_prime": true,
+     "z_phi_formula_matches": true,
+     "Q_covariance_fixed_seam_residual": 9.813077866773595e-18,
+     "DW_covariance_fixed_seam_residual": 1.5143967042278984e-15,
+     "ghat^T_C_ghat_minus_C": 2.969846590872294e-15,
+     "Dprime_covariance_fixed_seam_residual": 1.2412670766236366e-16
+    },
+    {
+     "label": "time translation by L",
+     "perm": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "eps": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "a": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "centres_to_centres": true,
+     "S_intertwiner_residual": 5.551115123125783e-16,
+     "S^T_C_S_minus_C": 2.220446049250313e-16,
+     "S_unitary_residual": 8.881784197001252e-16,
+     "Q_covariance_O3_residual": 0.0,
+     "DW_covariance_O3_residual": 2.7755575615628914e-16,
+     "time_axis_preserved": true,
+     "sigma_minus_sites": 81,
+     "tau_prime": 4,
+     "seam_of_pulled_signs_at_tau_prime": true,
+     "z_phi_formula_matches": true,
+     "Q_covariance_fixed_seam_residual": 0.0,
+     "DW_covariance_fixed_seam_residual": 2.7755575615628914e-16,
+     "ghat^T_C_ghat_minus_C": 2.220446049250313e-16,
+     "Dprime_covariance_fixed_seam_residual": 1.1102528027278582e-16
+    },
+    {
+     "label": "time reflection composed with time translation by L",
+     "perm": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "eps": [
+      -1,
+      1,
+      1,
+      1
+     ],
+     "a": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "centres_to_centres": true,
+     "S_intertwiner_residual": 8.595089875706151e-15,
+     "S^T_C_S_minus_C": 1.0093957272881231e-14,
+     "S_unitary_residual": 9.56351897754322e-15,
+     "Q_covariance_O3_residual": 0.0,
+     "DW_covariance_O3_residual": 4.296539252881959e-15,
+     "time_axis_preserved": true,
+     "sigma_minus_sites": 0,
+     "tau_prime": 1,
+     "seam_of_pulled_signs_at_tau_prime": true,
+     "z_phi_formula_matches": true,
+     "Q_covariance_fixed_seam_residual": 0.0,
+     "DW_covariance_fixed_seam_residual": 4.296539252881959e-15,
+     "ghat^T_C_ghat_minus_C": 1.0093957272881231e-14,
+     "Dprime_covariance_fixed_seam_residual": 1.1102311672836982e-16
+    }
+   ],
+   "seconds": 55.62
+  },
+  {
+   "name": "G3 one coarse time slice, seam inside the block",
+   "fine_shape": [
+    3,
+    3,
+    3,
+    6
+   ],
+   "L": 3,
+   "coarse_shape": [
+    1,
+    1,
+    1,
+    2
+   ],
+   "seam": {
+    "axis": 0,
+    "tau": 2
+   },
+   "field": "haar",
+   "dim_fine": 1944,
+   "dim_coarse": 24,
+   "seam_crosses_a_block": true,
+   "Q_vs_bruteforce_paths_residual": 1.3877787807814457e-17,
+   "bruteforce_paths_enumerated": 1266,
+   "Q_real": true,
+   "Q_gamma_commutator": 0.0,
+   "Q_C_commutator": 0.0,
+   "colour_space": {
+    "T_orthogonal_residual": 8.881784197001252e-16,
+    "QQ^T_minus_1": 0.7023889088843283,
+    "QQ^T_min_eig": 0.29090391537014987,
+    "norm_Q": 0.6226153706321618,
+    "B_L": 27.0,
+    "poincare_min_eig": 73.15522217510836,
+    "min_eig_sum_(T-1)^T(T-1)": 2.742774254838476,
+    "B_optimal_numeric": 0.35120525021064586
+   },
+   "gauge": {
+    "Ad_homomorphism_residual": 4.440892098500626e-16,
+    "Q_gauge_covariance_residual": 5.551115123125783e-17,
+    "DW_gauge_covariance_residual": 3.552713678800501e-15
+   },
+   "Pf_C_fine": {
+    "phase_re": 1.0,
+    "log_abs": 0.0,
+    "expected": 1.0
+   },
+   "operators": [
+    {
+     "m": 0.05,
+     "b": 1.0,
+     "ReD_identity_residual": 8.881784197001252e-16,
+     "gamma_L_b": 0.018518518518518517,
+     "min_eig_Re_Lop": 1.46745012694324,
+     "m_plus_gamma": 0.06851851851851852,
+     "norm_Lop_inverse": 0.595845117827869,
+     "bound_Lop_inverse": 14.594594594594595,
+     "antisym_C_DW": 0.0,
+     "antisym_C_Lop": 0.0,
+     "antisym_C_Dprime": 1.1102231569740467e-16,
+     "conj_Lop_minus_B_Lop_B^-1": 0.0,
+     "conj_Dprime_minus_B_Dprime_B^-1": 1.1102230246251565e-16,
+     "Pf_C_Lop_over_Pf_C": {
+      "phase_re": 1.000000000000001,
+      "phase_im": 2.908666675357684e-18,
+      "log_abs": 1361.8914029164264
+     },
+     "Pf_C_DW_over_Pf_C": {
+      "phase_re": 0.9999999999999996,
+      "phase_im": 1.3844050270620723e-18,
+      "log_abs": 1360.231360310408
+     },
+     "Pf_C_Dprime_over_Pf_C": {
+      "phase_re": 0.9999999999999994,
+      "phase_im": 2.913793338554793e-19,
+      "log_abs": -1.6600426060186118
+     },
+     "Pf_identity_phase_residual": 8.881802754920805e-16,
+     "Pf_identity_log_residual": 2.2737367544323206e-13,
+     "Pf_matrix_identity_phase_residual": 8.881802754920805e-16,
+     "det_identity_log_residual": 9.616751839303106e-12,
+     "det_identity_sign_residual": 3.552719118841723e-15,
+     "Pf^2_minus_det_Lop": {
+      "phase": 3.774760905005356e-15,
+      "log": 4.092726157978177e-12
+     },
+     "Pf^2_minus_det_DW": {
+      "phase": 3.1086294337218165e-15,
+      "log": 5.002220859751105e-12
+     },
+     "det_DW_sign": 1.0000000000000022,
+     "cond_DW": 4.18921119845045,
+     "inverse_identity_residual": 4.440892396285637e-16
+    },
+    {
+     "m": -0.01,
+     "b": 1.0,
+     "ReD_identity_residual": 8.881784197001252e-16,
+     "gamma_L_b": 0.018518518518518517,
+     "min_eig_Re_Lop": 1.4074501269432342,
+     "m_plus_gamma": 0.008518518518518517,
+     "norm_Lop_inverse": 0.6163708055381579,
+     "bound_Lop_inverse": 117.39130434782611,
+     "antisym_C_DW": 0.0,
+     "antisym_C_Lop": 0.0,
+     "antisym_C_Dprime": 9.759174710983446e-18,
+     "conj_Lop_minus_B_Lop_B^-1": 0.0,
+     "conj_Dprime_minus_B_Dprime_B^-1": 6.944185841882926e-18,
+     "Pf_C_Lop_over_Pf_C": {
+      "phase_re": 0.9999999999999953,
+      "phase_im": 3.991715454613658e-18,
+      "log_abs": 1347.4513777611041
+     },
+     "Pf_C_DW_over_Pf_C": {
+      "phase_re": 0.9999999999999916,
+      "phase_im": -6.509263880980577e-18,
+      "log_abs": 1345.753786632837
+     },
+     "Pf_C_Dprime_over_Pf_C": {
+      "phase_re": 1.0000000000000002,
+      "phase_im": 6.979551485375435e-19,
+      "log_abs": -1.6975911282672882
+     },
+     "Pf_identity_phase_residual": 3.996818578176781e-15,
+     "Pf_identity_log_residual": 2.2737367544323206e-13,
+     "Pf_matrix_identity_phase_residual": 3.996818578176781e-15,
+     "det_identity_log_residual": 2.752464922650688e-12,
+     "det_identity_sign_residual": 3.99687712756467e-15,
+     "Pf^2_minus_det_Lop": {
+      "phase": 9.214858320553894e-15,
+      "log": 2.2737367544323206e-12
+     },
+     "Pf^2_minus_det_DW": {
+      "phase": 1.2767568258505099e-14,
+      "log": 0.0
+     },
+     "det_DW_sign": 0.9999999999999959,
+     "cond_DW": 4.300641768619873,
+     "inverse_identity_residual": 4.44089217294688e-16
+    }
+   ],
+   "symmetry": [
+    {
+     "label": "origin-fixing: time reflection, swap of axes 1,2, reflection of axis 3",
+     "perm": [
+      0,
+      2,
+      1,
+      3
+     ],
+     "eps": [
+      -1,
+      1,
+      1,
+      -1
+     ],
+     "a": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "centres_to_centres": true,
+     "S_intertwiner_residual": 8.95090418262362e-16,
+     "S^T_C_S_minus_C": 1.0429598422709816e-15,
+     "S_unitary_residual": 4.440892098500626e-16,
+     "Q_covariance_O3_residual": 1.3877787807814457e-17,
+     "DW_covariance_O3_residual": 4.47545209131181e-16,
+     "time_axis_preserved": true,
+     "sigma_minus_sites": 108,
+     "tau_prime": 0,
+     "seam_of_pulled_signs_at_tau_prime": true,
+     "z_phi_formula_matches": true,
+     "Q_covariance_fixed_seam_residual": 1.962615573354719e-17,
+     "DW_covariance_fixed_seam_residual": 4.47545209131181e-16,
+     "ghat^T_C_ghat_minus_C": 1.0429598422709816e-15,
+     "Dprime_covariance_fixed_seam_residual": 2.220446049250313e-16
+    },
+    {
+     "label": "translation by L along axis 3",
+     "perm": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "eps": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "a": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "centres_to_centres": true,
+     "S_intertwiner_residual": 5.551115123125783e-16,
+     "S^T_C_S_minus_C": 2.220446049250313e-16,
+     "S_unitary_residual": 8.881784197001252e-16,
+     "Q_covariance_O3_residual": 0.0,
+     "DW_covariance_O3_residual": 2.7755575615628914e-16,
+     "time_axis_preserved": true,
+     "sigma_minus_sites": 0,
+     "tau_prime": 2,
+     "seam_of_pulled_signs_at_tau_prime": true,
+     "z_phi_formula_matches": true,
+     "Q_covariance_fixed_seam_residual": 0.0,
+     "DW_covariance_fixed_seam_residual": 2.7755575615628914e-16,
+     "ghat^T_C_ghat_minus_C": 2.220446049250313e-16,
+     "Dprime_covariance_fixed_seam_residual": 1.110250850632255e-16
+    },
+    {
+     "label": "swap of time axis 0 and spatial axis 1 with a reflection (seam moves to axis 1)",
+     "perm": [
+      1,
+      0,
+      2,
+      3
+     ],
+     "eps": [
+      1,
+      -1,
+      1,
+      1
+     ],
+     "a": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "centres_to_centres": true,
+     "S_intertwiner_residual": 7.77735790775514e-16,
+     "S^T_C_S_minus_C": 8.88186293813904e-16,
+     "S_unitary_residual": 1.1102230246251565e-15,
+     "Q_covariance_O3_residual": 0.0,
+     "DW_covariance_O3_residual": 3.888675211028219e-16,
+     "time_axis_preserved": false
+    }
+   ],
+   "seconds": 56.79
+  },
+  {
+   "name": "G1 at U = 1, seam inside a block",
+   "fine_shape": [
+    6,
+    3,
+    3,
+    3
+   ],
+   "L": 3,
+   "coarse_shape": [
+    2,
+    1,
+    1,
+    1
+   ],
+   "seam": {
+    "axis": 0,
+    "tau": 5
+   },
+   "field": "identity",
+   "dim_fine": 1944,
+   "dim_coarse": 24,
+   "seam_crosses_a_block": true,
+   "Q_vs_bruteforce_paths_residual": 0.0,
+   "bruteforce_paths_enumerated": 1266,
+   "Q_real": true,
+   "Q_gamma_commutator": 0.0,
+   "Q_C_commutator": 0.0,
+   "colour_space": {
+    "T_orthogonal_residual": 0.0,
+    "QQ^T_minus_1": 8.881784197001252e-16,
+    "QQ^T_min_eig": 0.9999999999999991,
+    "norm_Q": 0.9999999999999999,
+    "B_L": 27.0,
+    "poincare_min_eig": 7.0614419465441065,
+    "min_eig_sum_(T-1)^T(T-1)": 0.26794919243111615,
+    "B_optimal_numeric": 1.0000000000000009
+   },
+   "gauge": {
+    "Ad_homomorphism_residual": 4.440892098500626e-16,
+    "Q_gauge_covariance_residual": 6.938893903907228e-17,
+    "DW_gauge_covariance_residual": 3.552713678800501e-15
+   },
+   "Pf_C_fine": {
+    "phase_re": 1.0,
+    "log_abs": 0.0,
+    "expected": 1.0
+   },
+   "operators": [
+    {
+     "m": 0.05,
+     "b": 1.0,
+     "ReD_identity_residual": 0.0,
+     "gamma_L_b": 0.018518518518518517,
+     "min_eig_Re_Lop": 0.7613248654051858,
+     "m_plus_gamma": 0.06851851851851852,
+     "norm_Lop_inverse": 1.0515521132650856,
+     "bound_Lop_inverse": 14.594594594594595,
+     "antisym_C_DW": 0.0,
+     "antisym_C_Lop": 0.0,
+     "antisym_C_Dprime": 2.2204581267662186e-16,
+     "conj_Lop_minus_B_Lop_B^-1": 0.0,
+     "conj_Dprime_minus_B_Dprime_B^-1": 1.1102241436651409e-16,
+     "Pf_C_Lop_over_Pf_C": {
+      "phase_re": 0.9999999999999966,
+      "phase_im": 5.672632107200308e-18,
+      "log_abs": 1358.3406068118447
+     },
+     "Pf_C_DW_over_Pf_C": {
+      "phase_re": 0.9999999999999879,
+      "phase_im": -4.825580829598065e-19,
+      "log_abs": 1349.1383458291582
+     },
+     "Pf_C_Dprime_over_Pf_C": {
+      "phase_re": 1.0,
+      "phase_im": 6.437530026170235e-19,
+      "log_abs": -9.202260982686434
+     },
+     "Pf_identity_phase_residual": 8.659742261072264e-15,
+     "Pf_identity_log_residual": 0.0,
+     "Pf_matrix_identity_phase_residual": 8.659742261072264e-15,
+     "det_identity_log_residual": 1.2029488516418496e-11,
+     "det_identity_sign_residual": 4.757442738449528e-18,
+     "Pf^2_minus_det_Lop": {
+      "phase": 6.883390361746867e-15,
+      "log": 7.275957614183426e-12
+     },
+     "Pf^2_minus_det_DW": {
+      "phase": 2.4202861976997134e-14,
+      "log": 4.547473508864641e-12
+     },
+     "det_DW_sign": 1.0,
+     "cond_DW": 12.403000002393854,
+     "inverse_identity_residual": 6.893147175748728e-16
+    }
+   ],
+   "symmetry": [
+    {
+     "label": "origin-fixing: time reflection, spatial 3-cycle, reflection of axis 2",
+     "perm": [
+      0,
+      2,
+      3,
+      1
+     ],
+     "eps": [
+      -1,
+      1,
+      -1,
+      1
+     ],
+     "a": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "centres_to_centres": true,
+     "S_intertwiner_residual": 3.0287934084557967e-15,
+     "S^T_C_S_minus_C": 2.969846590872294e-15,
+     "S_unitary_residual": 1.9724042404289765e-15,
+     "Q_covariance_O3_residual": 0.0,
+     "DW_covariance_O3_residual": 1.5143967042278984e-15,
+     "time_axis_preserved": true,
+     "sigma_minus_sites": 135,
+     "tau_prime": 0,
+     "seam_of_pulled_signs_at_tau_prime": true,
+     "z_phi_formula_matches": true,
+     "Q_covariance_fixed_seam_residual": 0.0,
+     "DW_covariance_fixed_seam_residual": 1.5143967042278984e-15,
+     "ghat^T_C_ghat_minus_C": 2.969846590872294e-15,
+     "Dprime_covariance_fixed_seam_residual": 2.2879400794344187e-16
+    },
+    {
+     "label": "time translation by L",
+     "perm": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "eps": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "a": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "centres_to_centres": true,
+     "S_intertwiner_residual": 5.551115123125783e-16,
+     "S^T_C_S_minus_C": 2.220446049250313e-16,
+     "S_unitary_residual": 8.881784197001252e-16,
+     "Q_covariance_O3_residual": 0.0,
+     "DW_covariance_O3_residual": 2.7755575615628914e-16,
+     "time_axis_preserved": true,
+     "sigma_minus_sites": 81,
+     "tau_prime": 2,
+     "seam_of_pulled_signs_at_tau_prime": true,
+     "z_phi_formula_matches": true,
+     "Q_covariance_fixed_seam_residual": 0.0,
+     "DW_covariance_fixed_seam_residual": 2.7755575615628914e-16,
+     "ghat^T_C_ghat_minus_C": 2.220446049250313e-16,
+     "Dprime_covariance_fixed_seam_residual": 2.220456898604862e-16
+    },
+    {
+     "label": "time reflection composed with time translation by L",
+     "perm": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "eps": [
+      -1,
+      1,
+      1,
+      1
+     ],
+     "a": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "centres_to_centres": true,
+     "S_intertwiner_residual": 8.595089875706151e-15,
+     "S^T_C_S_minus_C": 1.0093957272881231e-14,
+     "S_unitary_residual": 9.56351897754322e-15,
+     "Q_covariance_O3_residual": 0.0,
+     "DW_covariance_O3_residual": 4.2975449378530755e-15,
+     "time_axis_preserved": true,
+     "sigma_minus_sites": 54,
+     "tau_prime": 3,
+     "seam_of_pulled_signs_at_tau_prime": true,
+     "z_phi_formula_matches": true,
+     "Q_covariance_fixed_seam_residual": 0.0,
+     "DW_covariance_fixed_seam_residual": 4.2975449378530755e-15,
+     "ghat^T_C_ghat_minus_C": 1.0093957272881231e-14,
+     "Dprime_covariance_fixed_seam_residual": 8.361332384046653e-16
+    }
+   ],
+   "seconds": 42.3
+  },
+  {
+   "name": "P1 periodic in all directions, U = 1",
+   "fine_shape": [
+    6,
+    3,
+    3,
+    3
+   ],
+   "L": 3,
+   "coarse_shape": [
+    2,
+    1,
+    1,
+    1
+   ],
+   "seam": null,
+   "field": "identity",
+   "dim_fine": 1944,
+   "dim_coarse": 24,
+   "Q_vs_bruteforce_paths_residual": 0.0,
+   "bruteforce_paths_enumerated": 1266,
+   "Q_real": true,
+   "Q_gamma_commutator": 0.0,
+   "Q_C_commutator": 0.0,
+   "colour_space": {
+    "T_orthogonal_residual": 0.0,
+    "QQ^T_minus_1": 8.881784197001252e-16,
+    "QQ^T_min_eig": 0.9999999999999991,
+    "norm_Q": 0.9999999999999999,
+    "B_L": 27.0,
+    "poincare_min_eig": -1.5655828567403296e-13,
+    "min_eig_sum_(T-1)^T(T-1)": -6.869504965098433e-15
+   },
+   "gauge": {
+    "Ad_homomorphism_residual": 3.3306690738754696e-16,
+    "Q_gauge_covariance_residual": 6.938893903907228e-17,
+    "DW_gauge_covariance_residual": 3.552713678800501e-15
+   },
+   "Pf_C_fine": {
+    "phase_re": 1.0,
+    "log_abs": 0.0,
+    "expected": 1.0
+   },
+   "operators": [
+    {
+     "m": 0.05,
+     "b": 1.0,
+     "ReD_identity_residual": 0.0,
+     "gamma_L_b": 0.018518518518518517,
+     "min_eig_Re_Lop": 0.5499999999999965,
+     "m_plus_gamma": 0.06851851851851852,
+     "norm_Lop_inverse": 1.13859535253597,
+     "bound_Lop_inverse": 14.594594594594595,
+     "antisym_C_DW": 0.0,
+     "antisym_C_Lop": 0.0,
+     "antisym_C_Dprime": 1.1102660447604554e-16,
+     "conj_Lop_minus_B_Lop_B^-1": 0.0,
+     "conj_Dprime_minus_B_Dprime_B^-1": 1.1102426798771924e-16,
+     "Pf_C_Lop_over_Pf_C": {
+      "phase_re": 0.9999999999999952,
+      "phase_im": 6.333680271887807e-18,
+      "log_abs": 1358.1959284718987
+     },
+     "Pf_C_DW_over_Pf_C": {
+      "phase_re": 0.9999999999999865,
+      "phase_im": -2.3690122755843953e-17,
+      "log_abs": 1337.4216535641765
+     },
+     "Pf_C_Dprime_over_Pf_C": {
+      "phase_re": 1.0,
+      "phase_im": -1.4404667719949016e-17,
+      "log_abs": -20.77427490772175
+     },
+     "Pf_identity_phase_residual": 8.770775801950504e-15,
+     "Pf_identity_log_residual": 4.547473508864641e-13,
+     "Pf_matrix_identity_phase_residual": 8.770775801950504e-15,
+     "det_identity_log_residual": 2.0904167286062147e-11,
+     "det_identity_sign_residual": 1.5510945152565404e-17,
+     "Pf^2_minus_det_Lop": {
+      "phase": 9.547923917524746e-15,
+      "log": 1.6370904631912708e-11
+     },
+     "Pf^2_minus_det_DW": {
+      "phase": 2.7089465894204125e-14,
+      "log": 3.637978807091713e-12
+     },
+     "det_DW_sign": 1.0,
+     "cond_DW": 134.391219951307,
+     "inverse_identity_residual": 4.296797399927606e-15
+    },
+    {
+     "m": -0.005,
+     "b": 0.01,
+     "ReD_identity_residual": 0.0,
+     "gamma_L_b": 0.01,
+     "min_eig_Re_Lop": 0.004999999999997928,
+     "m_plus_gamma": 0.005,
+     "norm_Lop_inverse": 200.00000000001086,
+     "bound_Lop_inverse": 200.0,
+     "antisym_C_DW": 0.0,
+     "antisym_C_Lop": 0.0,
+     "antisym_C_Dprime": 6.765503156999672e-17,
+     "conj_Lop_minus_B_Lop_B^-1": 0.0,
+     "conj_Dprime_minus_B_Dprime_B^-1": 2.2551480830414957e-17,
+     "Pf_C_Lop_over_Pf_C": {
+      "phase_re": 0.9999999999999751,
+      "phase_im": 1.1570915535674574e-16,
+      "log_abs": 1310.7274475246859
+     },
+     "Pf_C_DW_over_Pf_C": {
+      "phase_re": 0.9999999999999789,
+      "phase_im": -1.3114088987322585e-16,
+      "log_abs": 1310.6976479642638
+     },
+     "Pf_C_Dprime_over_Pf_C": {
+      "phase_re": 1.0,
+      "phase_im": -1.5302036614342793e-17,
+      "log_abs": -55.29184179227879
+     },
+     "Pf_identity_phase_residual": 3.781853326194498e-15,
+     "Pf_identity_log_residual": 4.547473508864641e-13,
+     "Pf_matrix_identity_phase_residual": 3.781853326194498e-15,
+     "det_identity_log_residual": 3.0027536013221834e-11,
+     "det_identity_sign_residual": 9.209861371162532e-17,
+     "Pf^2_minus_det_Lop": {
+      "phase": 4.973847182429105e-14,
+      "log": 2.6830093702301383e-11
+     },
+     "Pf^2_minus_det_DW": {
+      "phase": 4.218981774715674e-14,
+      "log": 4.092726157978177e-12
+     },
+     "det_DW_sign": 1.0,
+     "cond_DW": 1333.192034179829,
+     "inverse_identity_residual": 5.6621407379568555e-14
+    }
+   ],
+   "symmetry": [
+    {
+     "label": "origin-fixing: time reflection, spatial 3-cycle, reflection of axis 2",
+     "perm": [
+      0,
+      2,
+      3,
+      1
+     ],
+     "eps": [
+      -1,
+      1,
+      -1,
+      1
+     ],
+     "a": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "centres_to_centres": true,
+     "S_intertwiner_residual": 3.0287934084557967e-15,
+     "S^T_C_S_minus_C": 2.969846590872294e-15,
+     "S_unitary_residual": 1.9724042404289765e-15,
+     "Q_covariance_O3_residual": 0.0,
+     "DW_covariance_O3_residual": 1.5143967042278984e-15,
+     "time_axis_preserved": true,
+     "sigma_minus_sites": 0,
+     "Q_covariance_fixed_seam_residual": 0.0,
+     "DW_covariance_fixed_seam_residual": 1.5143967042278984e-15,
+     "ghat^T_C_ghat_minus_C": 2.969846590872294e-15,
+     "Dprime_covariance_fixed_seam_residual": 1.962615573354719e-16
+    },
+    {
+     "label": "time translation by L",
+     "perm": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "eps": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "a": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "centres_to_centres": true,
+     "S_intertwiner_residual": 5.551115123125783e-16,
+     "S^T_C_S_minus_C": 2.220446049250313e-16,
+     "S_unitary_residual": 8.881784197001252e-16,
+     "Q_covariance_O3_residual": 0.0,
+     "DW_covariance_O3_residual": 2.7755575615628914e-16,
+     "time_axis_preserved": true,
+     "sigma_minus_sites": 0,
+     "Q_covariance_fixed_seam_residual": 0.0,
+     "DW_covariance_fixed_seam_residual": 2.7755575615628914e-16,
+     "ghat^T_C_ghat_minus_C": 2.220446049250313e-16,
+     "Dprime_covariance_fixed_seam_residual": 3.330672456370622e-16
+    },
+    {
+     "label": "time reflection composed with time translation by L",
+     "perm": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "eps": [
+      -1,
+      1,
+      1,
+      1
+     ],
+     "a": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "centres_to_centres": true,
+     "S_intertwiner_residual": 8.595089875706151e-15,
+     "S^T_C_S_minus_C": 1.0093957272881231e-14,
+     "S_unitary_residual": 9.56351897754322e-15,
+     "Q_covariance_O3_residual": 0.0,
+     "DW_covariance_O3_residual": 4.2975449378530755e-15,
+     "time_axis_preserved": true,
+     "sigma_minus_sites": 0,
+     "Q_covariance_fixed_seam_residual": 0.0,
+     "DW_covariance_fixed_seam_residual": 4.2975449378530755e-15,
+     "ghat^T_C_ghat_minus_C": 1.0093957272881231e-14,
+     "Dprime_covariance_fixed_seam_residual": 2.2204658193696725e-16
+    }
+   ],
+   "seconds": 56.22
+  }
+ ],
+ "L5_cases": [
+  {
+   "name": "L = 5, colour space only",
+   "fine_shape": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "L": 5,
+   "coarse_shape": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "seam": {
+    "axis": 0,
+    "tau": 4
+   },
+   "field": "identity",
+   "dim_fine": 7500,
+   "dim_coarse": 12,
+   "seam_crosses_a_block": true,
+   "Q_real": true,
+   "Q_gamma_commutator": 0.0,
+   "Q_C_commutator": 0.0,
+   "colour_space": {
+    "T_orthogonal_residual": 0.0,
+    "QQ^T_minus_1": 1.5543122344752192e-15,
+    "QQ^T_min_eig": 0.9999999999999984,
+    "norm_Q": 0.9999999999999999,
+    "B_L": 375.0,
+    "poincare_min_eig": 142.23725421878663,
+    "min_eig_sum_(T-1)^T(T-1)": 0.3819660112500758,
+    "B_optimal_numeric": 2.6180339887498945
+   },
+   "seconds": 4.48
+  },
+  {
+   "name": "L = 5, colour space only",
+   "fine_shape": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "L": 5,
+   "coarse_shape": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "seam": {
+    "axis": 0,
+    "tau": 4
+   },
+   "field": "near_identity",
+   "dim_fine": 7500,
+   "dim_coarse": 12,
+   "seam_crosses_a_block": true,
+   "Q_real": true,
+   "Q_gamma_commutator": 0.0,
+   "Q_C_commutator": 0.0,
+   "colour_space": {
+    "T_orthogonal_residual": 5.551115123125783e-16,
+    "QQ^T_minus_1": 0.24013125009614966,
+    "QQ^T_min_eig": 0.7597861074514586,
+    "norm_Q": 0.8836583611329035,
+    "B_L": 375.0,
+    "poincare_min_eig": 214.3585639997991,
+    "min_eig_sum_(T-1)^T(T-1)": 0.5738605055011492,
+    "B_optimal_numeric": 1.7186546339677227
+   },
+   "seconds": 5.1
+  },
+  {
+   "name": "L = 5, colour space only",
+   "fine_shape": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "L": 5,
+   "coarse_shape": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "seam": {
+    "axis": 0,
+    "tau": 4
+   },
+   "field": "haar",
+   "dim_fine": 7500,
+   "dim_coarse": 12,
+   "seam_crosses_a_block": true,
+   "Q_real": true,
+   "Q_gamma_commutator": 0.0,
+   "Q_C_commutator": 0.0,
+   "colour_space": {
+    "T_orthogonal_residual": 9.992007221626409e-16,
+    "QQ^T_minus_1": 0.8938446821854534,
+    "QQ^T_min_eig": 0.10352607764501776,
+    "norm_Q": 0.348183328781194,
+    "B_L": 375.0,
+    "poincare_min_eig": 1025.345334432465,
+    "min_eig_sum_(T-1)^T(T-1)": 2.736899711344389,
+    "B_optimal_numeric": 0.36446733411782023
+   },
+   "seconds": 4.49
+  }
+ ],
+ "L5_Q_vs_bruteforce_paths_residual": 2.710505431213761e-18,
+ "sign_scan": {
+  "lattice": [
+   3,
+   3,
+   3,
+   3
+  ],
+  "L": 3,
+  "rows": [
+   {
+    "sample": 0,
+    "m": -2.9611176875541796,
+    "b": 1.0,
+    "real_eigenvalue_pairs_of_DW(0)_below_minus_m": 0,
+    "sign_Pf_C_DW_over_Pf_C": 0.9999999999999987,
+    "sign_Pf_C_Lop_over_Pf_C": 1.000000000000003,
+    "sign_Pf_C_Dprime_over_Pf_C": 0.9999999999999998,
+    "phase_residual": 5.551392671943436e-15,
+    "log_residual": 7.294165271787278e-14,
+    "Pf^2_minus_det_DW": 7.251193165543973e-13,
+    "min_singular_value_Lop": 0.005840683619668465
+   },
+   {
+    "sample": 0,
+    "m": -3.131185034040426,
+    "b": 1.0,
+    "real_eigenvalue_pairs_of_DW(0)_below_minus_m": 1,
+    "sign_Pf_C_DW_over_Pf_C": -1.0000000000000002,
+    "sign_Pf_C_Lop_over_Pf_C": -0.999999999999999,
+    "sign_Pf_C_Dprime_over_Pf_C": 0.9999999999999998,
+    "phase_residual": 1.5060182244913745e-12,
+    "log_residual": 2.744471316873387e-13,
+    "Pf^2_minus_det_DW": 6.653573736329774e-13,
+    "min_singular_value_Lop": 0.00030096955967946596
+   },
+   {
+    "sample": 0,
+    "m": -3.3012523805266722,
+    "b": 1.0,
+    "real_eigenvalue_pairs_of_DW(0)_below_minus_m": 2,
+    "sign_Pf_C_DW_over_Pf_C": 0.9999999999999966,
+    "sign_Pf_C_Lop_over_Pf_C": 1.000000000000001,
+    "sign_Pf_C_Dprime_over_Pf_C": 0.9999999999999999,
+    "phase_residual": 1.362238059654001e-13,
+    "log_residual": 5.329070518200751e-15,
+    "Pf^2_minus_det_DW": 3.2561268825684815e-13,
+    "min_singular_value_Lop": 0.002891320086783779
+   },
+   {
+    "sample": 1,
+    "m": -3.6237576879614553,
+    "b": 1.0,
+    "real_eigenvalue_pairs_of_DW(0)_below_minus_m": 0,
+    "sign_Pf_C_DW_over_Pf_C": 0.9999999999999964,
+    "sign_Pf_C_Lop_over_Pf_C": 0.9999999999999959,
+    "sign_Pf_C_Dprime_over_Pf_C": 0.9999999999999998,
+    "phase_residual": 7.01903469920003e-14,
+    "log_residual": 2.0655699373151037e-13,
+    "Pf^2_minus_det_DW": 9.262038411739702e-13,
+    "min_singular_value_Lop": 0.005815998498992988
+   },
+   {
+    "sample": 1,
+    "m": -3.779608975099592,
+    "b": 1.0,
+    "real_eigenvalue_pairs_of_DW(0)_below_minus_m": 1,
+    "sign_Pf_C_DW_over_Pf_C": -0.9999999999999986,
+    "sign_Pf_C_Lop_over_Pf_C": -1.0000000000000016,
+    "sign_Pf_C_Dprime_over_Pf_C": 0.9999999999999999,
+    "phase_residual": 1.5065507844409166e-13,
+    "log_residual": 5.704325900524054e-13,
+    "Pf^2_minus_det_DW": 7.300272963217509e-13,
+    "min_singular_value_Lop": 0.0007792801748241202
+   },
+   {
+    "sample": 1,
+    "m": -3.935460262237728,
+    "b": 1.0,
+    "real_eigenvalue_pairs_of_DW(0)_below_minus_m": 2,
+    "sign_Pf_C_DW_over_Pf_C": 0.9999999999999986,
+    "sign_Pf_C_Lop_over_Pf_C": 0.9999999999999999,
+    "sign_Pf_C_Dprime_over_Pf_C": 0.9999999999999999,
+    "phase_residual": 1.1713489560672853e-13,
+    "log_residual": 2.4202861936828413e-14,
+    "Pf^2_minus_det_DW": 4.662028587648976e-13,
+    "min_singular_value_Lop": 0.004412356741456408
+   }
+  ],
+  "rows_with_negative_Pf_C_DW": 2
+ },
+ "q6": {
+  "periodic_constants": {
+   "fine_shape": [
+    6,
+    3,
+    3,
+    3
+   ],
+   "L": 3,
+   "rows": [
+    {
+     "m": 0.05,
+     "b": 1.0,
+     "b_m_over_b_plus_m": 0.047619047619047616,
+     "residual_Dprime_on_constants": 2.7755839844467455e-16,
+     "residual_DW_on_constants": 1.8041124150158794e-16,
+     "rescaled_mass_L_b_m_over_b_plus_m": 0.14285714285714285
+    },
+    {
+     "m": -0.01,
+     "b": 1.0,
+     "b_m_over_b_plus_m": -0.010101010101010102,
+     "residual_Dprime_on_constants": 3.7990642549793975e-16,
+     "residual_DW_on_constants": 2.1337098754514727e-16,
+     "rescaled_mass_L_b_m_over_b_plus_m": -0.030303030303030304
+    },
+    {
+     "m": 0.3,
+     "b": 0.5,
+     "b_m_over_b_plus_m": 0.18749999999999997,
+     "residual_Dprime_on_constants": 1.942893057659476e-16,
+     "residual_DW_on_constants": 1.6653345369377348e-16,
+     "rescaled_mass_L_b_m_over_b_plus_m": 0.5624999999999999
+    },
+    {
+     "m": 0.0,
+     "b": 1.0,
+     "b_m_over_b_plus_m": 0.0,
+     "residual_Dprime_on_constants": 3.330717292029347e-16,
+     "residual_DW_on_constants": 0.0,
+     "rescaled_mass_L_b_m_over_b_plus_m": 0.0
+    },
+    {
+     "m": -0.005,
+     "b": 0.01,
+     "b_m_over_b_plus_m": -0.01,
+     "residual_Dprime_on_constants": 1.098080023518427e-15,
+     "residual_DW_on_constants": 1.0668549377257364e-16,
+     "rescaled_mass_L_b_m_over_b_plus_m": -0.03
+    }
+   ],
+   "Q_const_minus_L^2_const": 3.552713678800501e-15,
+   "Q^T_const_minus_L^-2_const": 0.0
+  },
+  "mass_map_derivative_at_0": {
+   "b": 1.0,
+   "delta": 0.0001,
+   "central_difference": 3.000000030009414,
+   "expected": 3.0
+  },
+  "antiperiodic_modes": {
+   "fine_shape": [
+    9,
+    3,
+    3,
+    3
+   ],
+   "L": 3,
+   "seam_tau": 8,
+   "rows": [
+    {
+     "m": 0.05,
+     "b": 1.0,
+     "P_0_over_pi": 0.3333333333333333,
+     "residual_Dprime_mode_formula": 3.3081863473783437e-16,
+     "mode_matrix_eigenvalues": [
+      [
+       0.19802178576424426,
+       0.263155186573153
+      ],
+      [
+       0.19802178576424426,
+       0.263155186573153
+      ],
+      [
+       0.19802178576424426,
+       -0.263155186573153
+      ],
+      [
+       0.19802178576424426,
+       -0.263155186573153
+      ]
+     ],
+     "b_m_over_b_plus_m": 0.047619047619047616
+    },
+    {
+     "m": 0.05,
+     "b": 1.0,
+     "P_0_over_pi": 1.0,
+     "residual_Dprime_mode_formula": 2.345463398843822e-16,
+     "mode_matrix_eigenvalues": [
+      [
+       0.6584565695611815,
+       0.0
+      ],
+      [
+       0.6584565695611815,
+       0.0
+      ],
+      [
+       0.6584565695611815,
+       0.0
+      ],
+      [
+       0.6584565695611815,
+       0.0
+      ]
+     ],
+     "b_m_over_b_plus_m": 0.047619047619047616
+    },
+    {
+     "m": 0.05,
+     "b": 1.0,
+     "P_0_over_pi": 1.6666666666666667,
+     "residual_Dprime_mode_formula": 2.8985978303982277e-16,
+     "mode_matrix_eigenvalues": [
+      [
+       0.1980217857642442,
+       -0.263155186573153
+      ],
+      [
+       0.1980217857642442,
+       -0.263155186573153
+      ],
+      [
+       0.1980217857642442,
+       0.263155186573153
+      ],
+      [
+       0.1980217857642442,
+       0.263155186573153
+      ]
+     ],
+     "b_m_over_b_plus_m": 0.047619047619047616
+    },
+    {
+     "m": -0.01,
+     "b": 1.0,
+     "P_0_over_pi": 0.3333333333333333,
+     "residual_Dprime_mode_formula": 6.061909215660398e-16,
+     "mode_matrix_eigenvalues": [
+      [
+       0.16014200323246583,
+       0.29420251337276904
+      ],
+      [
+       0.16014200323246583,
+       0.29420251337276904
+      ],
+      [
+       0.16014200323246583,
+       -0.29420251337276904
+      ],
+      [
+       0.16014200323246583,
+       -0.29420251337276904
+      ]
+     ],
+     "b_m_over_b_plus_m": -0.010101010101010102
+    },
+    {
+     "m": -0.01,
+     "b": 1.0,
+     "P_0_over_pi": 1.0,
+     "residual_Dprime_mode_formula": 2.373371399773526e-16,
+     "mode_matrix_eigenvalues": [
+      [
+       0.6685629785197638,
+       0.0
+      ],
+      [
+       0.6685629785197638,
+       0.0
+      ],
+      [
+       0.6685629785197638,
+       0.0
+      ],
+      [
+       0.6685629785197638,
+       0.0
+      ]
+     ],
+     "b_m_over_b_plus_m": -0.010101010101010102
+    },
+    {
+     "m": -0.01,
+     "b": 1.0,
+     "P_0_over_pi": 1.6666666666666667,
+     "residual_Dprime_mode_formula": 5.715222817774257e-16,
+     "mode_matrix_eigenvalues": [
+      [
+       0.16014200323246577,
+       -0.2942025133727689
+      ],
+      [
+       0.16014200323246577,
+       -0.2942025133727689
+      ],
+      [
+       0.16014200323246577,
+       0.2942025133727689
+      ],
+      [
+       0.16014200323246577,
+       0.2942025133727689
+      ]
+     ],
+     "b_m_over_b_plus_m": -0.010101010101010102
+    },
+    {
+     "m": 0.0,
+     "b": 1.0,
+     "P_0_over_pi": 0.3333333333333333,
+     "residual_Dprime_mode_formula": 4.0148899260917976e-16,
+     "mode_matrix_eigenvalues": [
+      [
+       0.16666666666666666,
+       0.2886751345948129
+      ],
+      [
+       0.16666666666666666,
+       0.2886751345948129
+      ],
+      [
+       0.16666666666666666,
+       -0.2886751345948129
+      ],
+      [
+       0.16666666666666666,
+       -0.2886751345948129
+      ]
+     ],
+     "b_m_over_b_plus_m": 0.0
+    },
+    {
+     "m": 0.0,
+     "b": 1.0,
+     "P_0_over_pi": 1.0,
+     "residual_Dprime_mode_formula": 3.431102756682634e-16,
+     "mode_matrix_eigenvalues": [
+      [
+       0.6666666666666666,
+       0.0
+      ],
+      [
+       0.6666666666666666,
+       0.0
+      ],
+      [
+       0.6666666666666666,
+       0.0
+      ],
+      [
+       0.6666666666666666,
+       0.0
+      ]
+     ],
+     "b_m_over_b_plus_m": 0.0
+    },
+    {
+     "m": 0.0,
+     "b": 1.0,
+     "P_0_over_pi": 1.6666666666666667,
+     "residual_Dprime_mode_formula": 3.9041950724163704e-16,
+     "mode_matrix_eigenvalues": [
+      [
+       0.16666666666666655,
+       -0.2886751345948128
+      ],
+      [
+       0.16666666666666655,
+       -0.2886751345948128
+      ],
+      [
+       0.16666666666666655,
+       0.2886751345948128
+      ],
+      [
+       0.16666666666666655,
+       0.2886751345948128
+      ]
+     ],
+     "b_m_over_b_plus_m": 0.0
+    }
+   ]
+  },
+  "antiperiodic_lowest_mode_formula_vs_n0": {
+   "m": 0.05,
+   "b": 1.0,
+   "L": 3,
+   "rows": [
+    {
+     "n_0": 2,
+     "norm_modeMatrix_minus_bm/(b+m)": 0.4297360672279844
+    },
+    {
+     "n_0": 8,
+     "norm_modeMatrix_minus_bm/(b+m)": 0.11801346065049259
+    },
+    {
+     "n_0": 32,
+     "norm_modeMatrix_minus_bm/(b+m)": 0.029671267141078605
+    },
+    {
+     "n_0": 128,
+     "norm_modeMatrix_minus_bm/(b+m)": 0.007420442510306763
+    },
+    {
+     "n_0": 512,
+     "norm_modeMatrix_minus_bm/(b+m)": 0.0018551516567157044
+    }
+   ]
+  }
+ },
+ "seconds_total": 516.7
+}

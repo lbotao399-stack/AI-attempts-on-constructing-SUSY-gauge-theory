@@ -1,0 +1,158 @@
+{
+  "schema_version": 1,
+  "task": "E01-native-original-spinor-basis",
+  "issue_number": 23,
+  "route": "native_original",
+  "input_main": "e8387786d2f736d44f940021a288f96c44c7aaa2",
+  "canonical_criterion": "a25ea6491ecb34f4d2ba52b31e75d47cc308b63a",
+  "human_operator": "李博滔",
+  "runner": "ChatGPT / GPT-6 Astra Pro, coordinating instance",
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "sympy": "1.14.0",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "scope": "Two exact finite scientific replays; coordination rendering, provenance check and existing coordination tests are separate and confer no scientific credit.",
+  "sources": [
+    {
+      "path": "n1/research/team_20261124/e01_native/README.md",
+      "bytes": 8182,
+      "sha256": "842bfdaac7f1268ed74236e7356f645281347999862be4a123905f216710ca23",
+      "git_blob_sha1": "509eec05cca7a2d79f061099b80554d89d5bb311"
+    },
+    {
+      "path": "n1/research/team_20261124/e01_native/derivative_basis.md",
+      "bytes": 15855,
+      "sha256": "353d5aa50a530a50b268cf42836d63f349cd3971ed5516a4d3412099cab5e5ab",
+      "git_blob_sha1": "a4c9c693caca8d4110439e28bb1140b29174f5f0"
+    },
+    {
+      "path": "n1/research/team_20261124/e01_native/derivative_basis.py",
+      "bytes": 9475,
+      "sha256": "d04fe48b9871337186fa451040c1afb0bd1312002415cf6f90ccac1923c0b78e",
+      "git_blob_sha1": "155a2b417876f1c767460f17b007874698903a62"
+    },
+    {
+      "path": "n1/research/team_20261124/e01_native/cubic_basis.md",
+      "bytes": 14109,
+      "sha256": "44b3e1eb51cd0bfb91fb17fa0c463ebdc27d402ff6555a649a5e286010006999",
+      "git_blob_sha1": "63b593fb9474e13dab32f8a106f6ec2d69da9bb5"
+    },
+    {
+      "path": "n1/research/team_20261124/e01_native/cubic_basis.py",
+      "bytes": 11673,
+      "sha256": "31a6204d1fc04b4b04e4268f4be27fe60094da6956da71ff90731c37a7062d6f",
+      "git_blob_sha1": "b9a4b6cdddbcdee5e76e51fa62e3afbc8243d790"
+    },
+    {
+      "path": "coordination/reviews/e01-native-23.md",
+      "bytes": 13290,
+      "sha256": "89fe5746717b2dd125c8bb2857041ac4bdc1f39af99d48b7d053df9fc1686f98",
+      "git_blob_sha1": "16e4c5ea26ecbc0a1ff04f760c13593ae5b52375"
+    },
+    {
+      "path": "coordination/manage.py",
+      "bytes": 21099,
+      "sha256": "7706885446fc2d80f83d29cffa1966e50bc4973c187cf93040fffe32f0878d8e",
+      "git_blob_sha1": "bcc8668832735733b8993d5dbc2c121152e36226"
+    },
+    {
+      "path": "coordination/test_manage.py",
+      "bytes": 5485,
+      "sha256": "7218bc9d806e746a7f00e647cf986ca4811270261495efe27bebdaec4193074c",
+      "git_blob_sha1": "59a598f16c19caafdb1fdf33e8da5ffbb6ad1e55"
+    },
+    {
+      "path": "coordination/project.json",
+      "bytes": 4518,
+      "sha256": "c88c8a68a162d99a4e0332a4c727bbecee3f0fecbf7e982d268ad06165469aa4",
+      "git_blob_sha1": "6f95de57ebc50a4ee3efc68ddf97462bb1c49cfa"
+    },
+    {
+      "path": "coordination/assessment.json",
+      "bytes": 2408,
+      "sha256": "94dcad8d631a5955cdd4c7758a819f4e528eee33433e4022433e8a73ae6a3853",
+      "git_blob_sha1": "e6a8175f4a215937dd333fcc8469eb393168297c"
+    },
+    {
+      "path": "coordination/tasks.json",
+      "bytes": 28189,
+      "sha256": "4d02a0bde65836b3c833945b7b607c11aab6c1d41e33a164cf1d8b3e72db2263",
+      "git_blob_sha1": "b4434c55fac71dee5c5959d956dc47e61919ce09"
+    },
+    {
+      "path": "COORDINATION.md",
+      "bytes": 11883,
+      "sha256": "1c98d023f69eac33215c1def1c8a8301eb8e0787d03ebbaeb37855853a4a80dc",
+      "git_blob_sha1": "be5de4f2e0fc5d67db1e663094e122dbcd6fb005"
+    }
+  ],
+  "runs": [
+    {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-I",
+        "-B",
+        "n1/research/team_20261124/e01_native/derivative_basis.py"
+      ],
+      "started_utc": "2026-11-24T12:38:20.297799+00:00",
+      "elapsed_seconds": 0.809207,
+      "exit_code": 0,
+      "stdout": "S4 character rows (cycle lengths, V, wedge2, wedge3, domain, odd; size):\n((1, 1, 1, 1), 4, 6, 4, 24, 8) 1\n((1, 1, 2), 2, 0, -2, 0, 0) 6\n((1, 3), 1, 0, 1, 0, 2) 8\n((2, 2), 0, -2, 0, 0, 0) 3\n((4,), 0, 0, 0, 0, 0) 6\nFull S4 derivative multiplicity: 8; A4-only negative control: 16.\nvector independence rows: [((0,), (0, 0, 1)), ((0,), (1, 0, 1)), ((0,), (1, 0, 2)), ((0,), (1, 1, 2))]\nvector minor: [[0, 1, -1, 1], [-1, 0, -1, -1], [0, 0, -1, 0], [0, 0, 0, 1]] determinant: -1\nthree-form independence rows: [((0, 1, 2), (0, 0, 1)), ((0, 1, 2), (0, 1, 2)), ((0, 1, 2), (0, 1, 3)), ((0, 1, 2), (3, 0, 1))]\nthree-form minor: [[0, 1, 1, 1], [1, 1, -2, 0], [0, 0, -1, 0], [0, 1, 0, 0]] determinant: -1\nBianchi kernel: DF column 5 and DF column 6 minus column 7; exactly two.\nBoth gluino-EOM Clifford products checked at all 24 derivative/plane labels.\nRaw derivative placements: 16; physical derivatives after Bianchi: 14.\nIncluding the allowed cubic: 17 raw columns, 13 independent relations.\nQuotient representatives: DF2, DF3, DF8, original trace cubic; determinant 1\nDF4 = -g^2 cubic; DF6 = DF7 = -DF3 + g^2 cubic. The cubic is retained.\nAll exact native S4 derivative-basis and coupled classical-EOM checks passed.\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-I",
+        "-B",
+        "n1/research/team_20261124/e01_native/cubic_basis.py"
+      ],
+      "started_utc": "2026-11-24T12:38:21.107109+00:00",
+      "elapsed_seconds": 5.793523,
+      "exit_code": 0,
+      "stdout": "S4 class sum (80 + 8*(-4))/24 = 2; exact intertwiner rank 78 of 80.\nAxial divergence character leaves rank 79: exactly one nonzero cubic channel.\nAdding the invalid proper double reversal gives rank 80 and incorrectly deletes it.\nPhysical trace/Grassmann control: word lambda^1_1 lambda^2_1 lambda^3_3 has outputs (0,0,2,2i).\nIsotropic cubic vanishes by exact Fierz identity; anisotropic contraction is nonzero.\nFermion-force contraction equals minus the displayed cubic; gauge EOM has DF + g^2*cubic = 0.\nPASS: full native S4, axial character, complete cubic tensor, physical trace and nonlinear EOM sign.\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-I",
+        "-B",
+        "coordination/manage.py",
+        "render"
+      ],
+      "started_utc": "2026-11-24T12:38:26.900755+00:00",
+      "elapsed_seconds": 0.048117,
+      "exit_code": 0,
+      "stdout": "Rendered COORDINATION.md; scientific status is unchanged.\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-I",
+        "-B",
+        "coordination/manage.py",
+        "check"
+      ],
+      "started_utc": "2026-11-24T12:38:26.948943+00:00",
+      "elapsed_seconds": 0.036322,
+      "exit_code": 0,
+      "stdout": "Coordination check passed: 11 tasks, 8 PR snapshots, pinned assessment intact. No scientific proof certification.\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-I",
+        "-B",
+        "coordination/test_manage.py"
+      ],
+      "started_utc": "2026-11-24T12:38:26.985318+00:00",
+      "elapsed_seconds": 0.085988,
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "..........\n----------------------------------------------------------------------\nRan 10 tests in 0.003s\n\nOK\n"
+    }
+  ],
+  "all_passed": true
+}

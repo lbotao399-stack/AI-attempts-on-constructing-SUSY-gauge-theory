@@ -1,0 +1,106 @@
+{
+  "all_coefficient_bounds_and_trace_factorials_pass": true,
+  "arithmetic": "SymPy exact rational and Gaussian-rational matrices",
+  "canonical_anticommutator_identities": 72,
+  "coherent_modes": 6,
+  "combined_source_kernel_rank": 6,
+  "common_frame_mixed_determinant_invariance": true,
+  "every_coefficient_attains_gram_budget_on_empty_occupation": true,
+  "fock_dimension": 64,
+  "full_saturation_annihilator_contacts": 12,
+  "full_saturation_coefficient": "81",
+  "grouped_multisource_coefficients": 27,
+  "independent_complete_density_grid_checks": 27,
+  "majorana_generators": 12,
+  "noncommuting_time_words": [
+    {
+      "degrees": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "denominator": "4491324100028464643/729000000",
+      "normalized_bound": "21299/8000",
+      "numerator": "255810022679478601/18225000 + 1721892022531*I/675000"
+    },
+    {
+      "degrees": [
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          2
+        ]
+      ],
+      "denominator": "4491324100028464643/729000000",
+      "normalized_bound": "453647401/4096000000",
+      "numerator": "46339817347610047/91125000 + 4776108948751*I/30375000"
+    },
+    {
+      "degrees": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "denominator": "4491324100028464643/729000000",
+      "normalized_bound": "3046776201/512000000",
+      "numerator": "10247108980254766721/364500000 + 447394168761151*I/121500000"
+    }
+  ],
+  "nonreal_pairing_source_coefficient_checks": 27,
+  "pairing_coefficients": [
+    "I/3",
+    "1/2",
+    "1/5"
+  ],
+  "physical_spacing_and_all_seven_single_profile_degrees": true,
+  "positive_budget_elimination_pivots": 1512,
+  "positive_coefficient_elimination_pivots": 512,
+  "proof_git_blob": "466f50ed4cc3d8a4df22689d18b2f76f1f62ad04",
+  "proof_sha256": "e643b134cc6a5cffabf911cf457559750f7f6eb549da09f2b4000d1f45e499aa",
+  "rank_one_subset_coefficients": 64,
+  "scope": "exact auxiliary full six-mode algebra; not a Wilson gauge ensemble",
+  "script_sha256": "28c890b1b5a1a9450fdc7cb6bd7a810276b5f0d8e22f4426ed041081faafc62c",
+  "source_kernel_ranks": [
+    2,
+    2,
+    2
+  ],
+  "source_kernels_noncommuting_with_base": true,
+  "source_kernels_pairwise_noncommuting": true,
+  "zero_budget_elimination_pivots": 216,
+  "zero_coefficient_elimination_pivots": 1216
+}

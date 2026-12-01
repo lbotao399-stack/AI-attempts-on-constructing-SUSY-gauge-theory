@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, delegated agent /root/milestone_route_audit",
+  "author_reviewed": "ChatGPT, GPT-6 Astra Pro, coordinating agent /root",
+  "human_operator": "Li Botao",
+  "date": "2026-11-24",
+  "timezone": "America/Los_Angeles",
+  "task": "C14-wilson",
+  "issue": 14,
+  "receiving_interface": "Issue 104, separate relative-conditioning problem",
+  "decision": "accepted at stated bounded scope",
+  "author_files_frozen_unchanged": true,
+  "author_files": [
+    {
+      "path": "complete_defect_and_mass_contacts.md",
+      "bytes": 11615,
+      "git_blob": "6ae87f74043291652a1dcc3ab7d5a59d363a0b69",
+      "sha256": "b9a60ef87170c8cc95ddd6a8ff4821648f5ec77a6387ef51414820d94dd9027f"
+    },
+    {
+      "path": "ward_defect.py",
+      "bytes": 13003,
+      "git_blob": "6d62e88257d1bb8727df7dc92c7831f5bf554b49",
+      "sha256": "9c9cd3a088a79609422deb5875e746beeaa02f7bab357ba9dea5156e1912cfcb"
+    },
+    {
+      "path": "verify_defect.py",
+      "bytes": 11120,
+      "git_blob": "eb283b57f39f6de72903d6ff8ea1e3b6f2c036b5",
+      "sha256": "23963827a12dc1ea83847b48e1455154ebe764c5e8b6387113c7937e32fe6a9d"
+    },
+    {
+      "path": "compiled_period6_residual.json",
+      "bytes": 773340,
+      "git_blob": "3db868d62392ada2c318c09919195b5d2bd607bf",
+      "sha256": "c2ebcd93ad4ad768d53662c2c4a31e1c5bf53b05fae5fac034dd1b51f0747ba1"
+    },
+    {
+      "path": "defect_certificate.json",
+      "bytes": 1304,
+      "git_blob": "3564a23675a53b6560efdb0ec66e8758c20be6fb",
+      "sha256": "ba4573adc162520d94fa12e1de996a3c24d611a40c25859f358eab3360e9c6ef"
+    }
+  ],
+  "source_manifest_at_review": {
+    "path": "source_manifest.json",
+    "bytes": 2851,
+    "git_blob": "0082f56bd691ac74ad0c5c19422fd50099e0d9cb",
+    "sha256": "33bab0d9350c90e017e665d27b3f51d6588ed901a0b431f4d185316719f9f90b"
+  },
+  "source_mirrors": [
+    {
+      "path": "inputs/current_ward.md",
+      "bytes": 17273,
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "source_commit": "255e23b6e4dfc9ea0522f70b12f82e95eaeb534a",
+      "source_path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md"
+    },
+    {
+      "path": "inputs/wilson_ward_compiler.py",
+      "bytes": 14633,
+      "git_blob": "3b2d176b17d4d129a81e4b4b02f587d4609c8a2f",
+      "sha256": "f100e360a8245a0740473cb034b40a389e2b726cb9f5e0b84bf28c7a0387362e",
+      "source_commit": "a8af6b60d3882775820939d081c5f858db3c3177",
+      "source_path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/physical_ward_compiler/wilson_ward_compiler.py"
+    },
+    {
+      "path": "inputs/ward_residual_and_conditioning.md",
+      "bytes": 13359,
+      "git_blob": "8fe9fc004ccb3df0d2483dd6ba31a15496e06bea",
+      "sha256": "6fe13c468722a9b95ca26d299ab8e86ca777e816dc3deda6c42bfb716b973f12",
+      "source_commit": "510b290145227725715cff8cd36b0842652beb48",
+      "source_path": "n1/research/stage45_curved_20261124/mass/ward_residual_and_conditioning.md"
+    },
+    {
+      "path": "inputs/wilson_mass_normalization.md",
+      "bytes": 9511,
+      "git_blob": "4ee9b8002ebc3b729d54cf3f2a25879079a0f901",
+      "sha256": "89bee8ace296063319cd807623e1bc6b8660e6a94cd988baa5f1a67ae5eb0e9c",
+      "source_commit": "510b290145227725715cff8cd36b0842652beb48",
+      "source_path": "n1/research/stage45_curved_20261124/mass/wilson_mass_normalization.md"
+    }
+  ],
+  "source_mirror_count": 4,
+  "independently_refetched_source_blobs": [
+    "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+    "4ee9b8002ebc3b729d54cf3f2a25879079a0f901"
+  ],
+  "review_files": [
+    {
+      "path": "review/independent_review.md",
+      "bytes": 11362,
+      "git_blob": "937fd47ed2c437923902d5dd56daf698907a9910",
+      "sha256": "ee27b608ba25fc44040ae726f972bdeedd873b23cbd8427ecacb41a58f5ce175"
+    },
+    {
+      "path": "review/verify_independent.py",
+      "bytes": 9347,
+      "git_blob": "8e0fad07084dd779d62b952271a9c1f2868cc5cd",
+      "sha256": "247f57e66f0b60ac7cd7ee2e6784a4a1024435dd5872e62c99e4c80a40592909"
+    },
+    {
+      "path": "review/independent_certificate.json",
+      "bytes": 841,
+      "git_blob": "1c8d31747e3f56b3b6beea446656f55806f5de2f",
+      "sha256": "1f08208bc5cc4ff8579ad8178374d9a807be62b9ae59f957d7d152ef43faf4f5"
+    },
+    {
+      "path": "review/author_replay_receipt.json",
+      "bytes": 3296,
+      "git_blob": "caa9a9f1e03a39f9047eed7ff8376fa37c8b15e4",
+      "sha256": "add52b113771ee875fc3fd558eefa5ffb81025226c2f1814763a02078f66bf51"
+    }
+  ],
+  "finite_replay_is_proof_of_analytic_inequality": false,
+  "compact_gauge_integral_executed": false,
+  "physical_critical_trajectory_established": false,
+  "milestone_or_score_change": false
+}

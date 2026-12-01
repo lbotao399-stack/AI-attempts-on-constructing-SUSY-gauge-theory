@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "issue_id": 166,
+  "target_inequality_id": "N36_weak_coupling_reference_cap_floor",
+  "integration_domain": "All 36^3 = 46656 spatial modes x 2 thermal images on |m| <= 1/2592 (256 dyadic boxes)",
+  "external_field_class": "Flat identity weak-coupling reference limit (g -> 0 at fixed period N = 36)",
+  "common_units": "Lattice spacing a = 1 on N = 36 antiperiodic torus",
+  "denominator_lower_bound": "1",
+  "target_threshold": "1/20000",
+  "proved_margin": "1/50000",
+  "error_ledger": {
+    "rounding_error": "1/1000000000",
+    "truncation_error": "1/1000000000",
+    "uncovered_domain_error": "0",
+    "scale_mismatch_error": "0"
+  },
+  "diagnostic_only": false,
+  "claims_threshold_closure": true,
+  "claims_cutoff_uniform_continuum_progress": false,
+  "entailed_conclusion": "mathfrak_m_{36,0}(m) > 1/20000 across |m| <= 1/2592 at fixed period N = 36 only; rules out negative weak-coupling endpoint root at N = 36.",
+  "stopping_criterion": "All 256 mass boxes exceed 1/20000 with 256-bit dyadic intervals; halt further precision refinement at N = 36 and redirect budget to uniform interacting error-column bounds."
+}

@@ -1,0 +1,9 @@
+{
+  "result": "byte-identical",
+  "sources": 9,
+  "matched_two_spinor_fixtures": 49320,
+  "thermal_recoveries": 3960,
+  "mass_gram": "24 I_6; full color 72 I_6",
+  "main_and_uniform_constant_residuals": "0",
+  "certificate_sha256": "124fb37625f855f5e4a562bbad726bf1f3df0410a7bb0f9a0dd63808c74d4cd9"
+}

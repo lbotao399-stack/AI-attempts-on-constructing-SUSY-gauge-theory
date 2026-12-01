@@ -1,0 +1,150 @@
+{
+  "schema_version": 1,
+  "issue": 149,
+  "task": "Cliff40-15",
+  "milestone": "C15",
+  "route": "wilson_majorana",
+  "human_operator": "Li Botao",
+  "ai_system": "ChatGPT, GPT-6 Astra Pro",
+  "date": "2026-11-25",
+  "timezone": "America/Los_Angeles",
+  "input_main": "aac65b7e7e20d09d761487254c62fb962c06301c",
+  "input_tree": "26db71e47f2b9aaddb7797451950390b6779c27d",
+  "branch": "work/149-supersymmetry-closure",
+  "environment": {
+    "python": "3.12.14",
+    "sympy": "1.14.0"
+  },
+  "review_type": "separate internal same-family AI reviews; no external human review or Lean proof",
+  "replay_commands": [
+    [
+      "paired_determinant/verify_paired_wilson_heat.py",
+      "--check"
+    ],
+    [
+      "ward_response/verify_supersymmetric_response.py",
+      "--check"
+    ],
+    [
+      "ward_response/independent_thermal_symbol_check.py"
+    ],
+    [
+      "block_transport/verify_ward_transport.py",
+      "--check",
+      "block_transport/ward_transport_certificate.json"
+    ]
+  ],
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "20ec335616e72089d870c8039adfef6d64060d582961aff5df537363d40c8356",
+      "bytes": 10511
+    },
+    {
+      "path": "block_transport/independent_review.md",
+      "sha256": "0afb33472bc0e056261af5d310abf1c00bfbd4b74854155bb693932c5bb9cb64",
+      "bytes": 7029
+    },
+    {
+      "path": "block_transport/source_audit.md",
+      "sha256": "da78546518bef8f3cb70a98959c1aaa307005f49eb21565291bde9d26942d5ab",
+      "bytes": 10902
+    },
+    {
+      "path": "block_transport/source_registry.json",
+      "sha256": "39d5699f51f9015968ba37ccb7c68a56e0de33bfac6f7c620e13f56445f34e70",
+      "bytes": 4332
+    },
+    {
+      "path": "block_transport/verify_ward_transport.py",
+      "sha256": "928a35859e77ca005ec70ad5548ad84b05e6763f3a42871af61810b0ec319e13",
+      "bytes": 11616
+    },
+    {
+      "path": "block_transport/ward_transport.md",
+      "sha256": "5319020d8c3ea1f2138646e1d16496c03fe3bda7050e3c881d82fc2729dfb89a",
+      "bytes": 28728
+    },
+    {
+      "path": "block_transport/ward_transport_certificate.json",
+      "sha256": "5b25bb17155f9342f5cadf4f4a048995c720f47d5c43d6498f63cb1b55d9d3af",
+      "bytes": 1824
+    },
+    {
+      "path": "integration_review.md",
+      "sha256": "c5ec4f34be80851e7494bced4adccbb73a90ffdba95536bd32bab1b3e3e334bc",
+      "bytes": 9010
+    },
+    {
+      "path": "paired_determinant/README.md",
+      "sha256": "2a38f390141b06d403c2d346d75007025a2eca0dc5e1a6c1d74ddf1abcde6a96",
+      "bytes": 3717
+    },
+    {
+      "path": "paired_determinant/independent_review.md",
+      "sha256": "5e5ef444320d5a9a43ce9cf5b88642c3f1c109002b5881956436890f906524d3",
+      "bytes": 5157
+    },
+    {
+      "path": "paired_determinant/paired_wilson_heat.md",
+      "sha256": "8f7614afff8936374c5f04dcdd031e28c9f5b54cf40a568f12c0cdc2216509fb",
+      "bytes": 22739
+    },
+    {
+      "path": "paired_determinant/paired_wilson_heat_certificate.json",
+      "sha256": "eab388406629244845dd7d04ed8c99448cf36639df3ad70e00efeac78053fbad",
+      "bytes": 2653
+    },
+    {
+      "path": "paired_determinant/verify_paired_wilson_heat.py",
+      "sha256": "33f3c1913e61ba5c8d9477f954aad199dc6055de350e4ef51a46fc6827bdeb08",
+      "bytes": 17037
+    },
+    {
+      "path": "reproduce.py",
+      "sha256": "f42b34b8637c7ed2764b011c9eab42f65ff0edd732bba1e298bfa1bc9214c30d",
+      "bytes": 1496
+    },
+    {
+      "path": "ward_response/independent_review.md",
+      "sha256": "281d843d6571a48b8cf24ee190fccc186811c7b7e8f351eca150166181e0ad64",
+      "bytes": 9583
+    },
+    {
+      "path": "ward_response/independent_thermal_symbol_check.py",
+      "sha256": "a9549c364e7cf81c516b15afdea18c6e7b72aead22ae7d18ec0b25e90009ed25",
+      "bytes": 2689
+    },
+    {
+      "path": "ward_response/supersymmetric_coupling_response.md",
+      "sha256": "c42b50ad9eb4987883323eddf53e58b69887b8ac58782d222ee17b49eceeea40",
+      "bytes": 21257
+    },
+    {
+      "path": "ward_response/supersymmetric_response_certificate.json",
+      "sha256": "ec50e0a4f313898014e85c91e47d9293efb2c3a2a52cfc6bdf5b9ece88028359",
+      "bytes": 3185
+    },
+    {
+      "path": "ward_response/verify_supersymmetric_response.py",
+      "sha256": "c82e396de6bb219ecc34b6601729b399a251576524720ac55544165a1fd13006",
+      "bytes": 25492
+    },
+    {
+      "path": "work_packet.md",
+      "sha256": "b2cc4336e3d89f33f999f5ddf456035d0af2566d8cfa16144cf1a5e071340249",
+      "bytes": 4407
+    }
+  ],
+  "hash_exclusions": [
+    "verification_manifest.json (self-reference)",
+    "later evidence-only publication records"
+  ],
+  "scientific_scope": "written analytic bounds plus exact finite controls; no full interacting one-step closure",
+  "unchanged_route_scores": {
+    "native_original": 25,
+    "native_corners": 26,
+    "wilson_majorana": 40
+  },
+  "full_C15_closure": false
+}

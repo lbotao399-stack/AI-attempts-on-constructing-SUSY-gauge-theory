@@ -1,0 +1,17 @@
+{
+  "command": "python3 -I -B n1/research/stage40_20261124/extraction/verify_forest_channels.py",
+  "downloaded_revision": "82be13a88f2fc0b8f30fa39f2201da0fc538b63f",
+  "exit_code": 0,
+  "output_sha256": "24ae1b8434f68966868468145449be9919a0a559f942790271f18d69e4daee52",
+  "replay_date": "2026-11-25",
+  "scope": "Replay of the prior finite verifier only; no uniform analytic estimate or new status.",
+  "source_sha256": "adf2d878cb607d2a9a87237b557bd8220a6eb69f57ff05cad79e8f6a5787196b",
+  "verified_result": {
+    "changed_endpoint_count": 12,
+    "coarse_majorana_coordinates": 12,
+    "fine_majorana_coordinates": 972,
+    "full_spin_color_frobenius_difference_squared": "429056/114075",
+    "raw_span": 68,
+    "thermal_invariants": 6
+  }
+}

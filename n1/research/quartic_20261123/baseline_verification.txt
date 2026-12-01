@@ -1,0 +1,80 @@
+
+n1/measure_transport.py
+Cylinder return = -i by Kato transport and curvature. Paired return determinant = 1.
+
+n1/ward_vertices.py
+Both Wilson energy sheets, Majorana transpose, free Ward matrices and Fierz identity passed.
+Cubic coefficient by varied gluino leg at cos(t)=1/5: [0, 0, 8]; total = 8
+Three polarizations cancel 16 arbitrary hard-leg variations. Residual = 16.
+
+n1/cubic_replay_claude.py
+Rotated Dirac basis: C, u, v solved from their relations; (u^T C gamma_mu v) = (2i, 0, 0, -2).
+4^4 lattice: central difference of 1 + gamma5 sign(H[U]) vs spectral vertex, max error 2.3e-11
+Free charge, (u,v,u), cos t = 1/5: contributions by varied leg [0, 0, 8]
+[u,v,u] + [v,u,u] - [u,u,v] = 16; each of the 16 hard-leg variation coefficients is 0.
+t in (0.01, 1.4), random hard-leg variations: |combination - 8(cosh E - cos t)/(cos t + cosh E - 1)| < 9.18e-40
+
+n1/blocked_dirac.py
+Exact blocked kinetic matrix: four zero modes, inverse lift, chiral identity and polarized derivative passed.
+Noncollinear on-shell three-gluino numerators = [0, -2, 2]; total = 0
+
+n1/mixed_ward.py
+Published single-plaquette kernel = 1. Both image zeros and the Maxwell pole division passed.
+Mixed continuum coefficients: 128 momentum and polarization choices, all 16 spin entries passed.
+Noncollinear on-shell contributions = (4, -4, 0). Off-shell contributions = (440 - 564*I, -240 + 250*I, -200 + 314*I).
+
+n1/quartic_ward.py
+Bietenholz-Wiese axis propagator, Craig path average, linear precision and projector derivative passed.
+All three-link/one-gluino coefficients vanish. Two noncommuting unit color directions give S_g,4 = 1/2.
+All 4 x 12 x 220 one-link/three-gluino coefficients vanish for the matched variation.
+Reduced commutator: gauge action and a common gluino-equation factor for all 16 parameter pairs.
+Dressed one-axis lift has slope -i*gamma_1/4. Four-site Cartan plaquette coefficient = -1/6.
+Three noncommuting unit color directions: det d = 16, lifting all twelve periodic gluino zero modes.
+
+n1/holonomy.py
+32 charged color-momentum modes at each holonomy on the periodic 2^4 torus
+704153/1000000 < exp(Gamma_1(2*pi/3) - Gamma_1(pi)) < 704154/1000000
+
+n1/su5_scalar_channels.py
+Sym^2(10)  (Dynkin labels, dimension, multiplicity)
+    (0, 0, 0, 1) 5 1
+    (0, 2, 0, 0) 50 1
+10 x 5bar  (Dynkin labels, dimension, multiplicity)
+    (0, 1, 0, 1) 45 1
+    (1, 0, 0, 0) 5 1
+Sym^2(5bar)  (Dynkin labels, dimension, multiplicity)
+    (0, 0, 0, 2) 15 1
+Independent Hermitian mass terms: 2
+Independent quartics with two fields and two conjugates: 5
+
+mssm/invariants.py
+Anomaly traces: {'SU(3)^3': 0, 'SU(3)^2 y': 0, 'SU(2)^2 y': 0, 'y^3': 0, 'gravity^2 y': 0}
+14 weak doublets. The adjoint wino adds 4 to the mod-two index.
+Holomorphic bilinears (matter parity even, odd): [1, 3]
+Holomorphic cubics (matter parity even, odd): [27, 45]
+Real Hermitian scalar invariants (1,1): 47 with matter parity, 53 with gauge symmetry alone
+Real Hermitian scalar invariants (2,2): 1987 with matter parity, 2509 with gauge symmetry alone
+
+mssm/higgs_mass.py
+Verified both polynomial identities in the pointwise lower-bound proof.
+Periodic 2^4 lattice: a^2 delta_m_Hu^2 / |y_t|^2 = 103/128
+Periodic 3^4 lattice: coefficient in (737916/1000000, 737917/1000000)
+Periodic 4^4 lattice: coefficient in (728081/1000000, 728082/1000000)
+
+n4/ward.py
+Q^2 = 0 on 27 independent field types and orientations
+Bianchi identity: six independent link words cancel on each of ten triples
+Q S_closed = 0: 240 closed paths, 960 signed variation terms
+
+n4/exact_q_regulator.py
+s^2 = Q^2 = sQ + Qs = 0 and div Q = 0 on 28 letter types (27 fields and the ghost)
+Random links on 2^4, N = 2: telescoping, Hermitian X_n, trace sum and S_B >= bound; min S_B/bound = 1.001
+Zero-action vacua: identity links and constant commuting links on the compact norm shell
+Fermion gauge Berezinian on 3^4, N = 3: |product - 1| = 3.1e-15
+
+n4/auxiliary_shift.py
+Auxiliary derivative: Gaussian moments 0 through 12, including the moving-contour term.
+Periodic 2^4 U(2): exact trace shift, square difference and strict trace bound.
+Periodic one-site U(1): generic fermion matrix rank 2 of 16, Pfaffian zero.
+
+13 calculations passed.

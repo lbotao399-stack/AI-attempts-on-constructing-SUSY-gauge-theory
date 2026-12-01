@@ -1,0 +1,177 @@
+{
+  "arithmetic": "Python Fraction, exact rational throughout",
+  "author": "ChatGPT, GPT-6 Astra Pro, uniform_block agent",
+  "calendar": {
+    "backward_windows": [
+      {
+        "bare_lower": "-1/325",
+        "bare_upper": "1/323",
+        "radius": "1/108",
+        "substeps": 1,
+        "zero_fluctuation_boundary": "-1"
+      },
+      {
+        "bare_lower": "-1/976",
+        "bare_upper": "1/968",
+        "radius": "1/108",
+        "substeps": 2,
+        "zero_fluctuation_boundary": "-1/4"
+      },
+      {
+        "bare_lower": "-1/2929",
+        "bare_upper": "1/2903",
+        "radius": "1/108",
+        "substeps": 3,
+        "zero_fluctuation_boundary": "-1/13"
+      },
+      {
+        "bare_lower": "-1/8788",
+        "bare_upper": "1/8708",
+        "radius": "1/108",
+        "substeps": 4,
+        "zero_fluctuation_boundary": "-1/40"
+      },
+      {
+        "bare_lower": "-1/26365",
+        "bare_upper": "1/26123",
+        "radius": "1/108",
+        "substeps": 5,
+        "zero_fluctuation_boundary": "-1/121"
+      },
+      {
+        "bare_lower": "-1/79096",
+        "bare_upper": "1/78368",
+        "radius": "1/108",
+        "substeps": 6,
+        "zero_fluctuation_boundary": "-1/364"
+      },
+      {
+        "bare_lower": "-1/237289",
+        "bare_upper": "1/235103",
+        "radius": "1/108",
+        "substeps": 7,
+        "zero_fluctuation_boundary": "-1/1093"
+      },
+      {
+        "bare_lower": "-1/711868",
+        "bare_upper": "1/705308",
+        "radius": "1/108",
+        "substeps": 8,
+        "zero_fluctuation_boundary": "-1/3280"
+      }
+    ],
+    "bare_accretivity_margin": "67/6534",
+    "fifth_fluctuation_constant_mode": "0",
+    "full_spin_color_constant_modes": 8,
+    "physical_constant_mode_orbit": [
+      "-1/121",
+      "-1/40",
+      "-1/13",
+      "-1/4",
+      "-1"
+    ],
+    "scope": "If preceding full Schur inverses exist, fifth has zero mode; earlier failure also disproves fixed-window all-step admission.",
+    "temporal_transports_checked": 1456,
+    "thermal_seam_adjoint": [
+      [
+        "1",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "-1"
+      ]
+    ]
+  },
+  "canonical_input": "82be13a88f2fc0b8f30fa39f2201da0fc538b63f",
+  "explicit_constants": {
+    "allowed_complex_perturbation": "1/216",
+    "bare_gap": "1/108",
+    "exact_complex_perturbation_at_radius": "30549201219060864856066630139526721/108461597594689316136621536013258326016",
+    "exponential_of_decay_rate": "1729/1728",
+    "fixed_mass_complex_link_radius": "1/56808",
+    "inverse_decay_prefactor": "216",
+    "inverse_norm": "108",
+    "operator_norm_upper_bound": "973/108"
+  },
+  "input_pr124": "17afe8b9a789252b287ff4faab11af546ad16052",
+  "paths_and_gram": {
+    "all_shortest_and_24_order_averages_identical": true,
+    "coarse_majorana_coordinates": 12,
+    "coordinate_orders": 24,
+    "fine_sites": 81,
+    "full_fine_majorana_coordinates": 972,
+    "gram": [
+      [
+        "34020679912777/111236572265625",
+        "125837978936/12359619140625",
+        "1087313734372/37078857421875"
+      ],
+      [
+        "125837978936/12359619140625",
+        "2261110148543/7415771484375",
+        "377820966028/12359619140625"
+      ],
+      [
+        "1087313734372/37078857421875",
+        "377820966028/12359619140625",
+        "18164077281331/37078857421875"
+      ]
+    ],
+    "gram_lower_bound": "1/81",
+    "gram_upper_bound": "1",
+    "jensen_identity_exact": true,
+    "maximum_exact_edge_congestion": "27",
+    "principal_minors_checked": 14,
+    "raw_block_is_not_coisometric": true,
+    "root_coefficient": "1/9",
+    "unique_shortest_paths_per_cell": 633
+  },
+  "polar_input": "0d6283ea26755b4393ee75194c68b03fc33a6427",
+  "schema": 1,
+  "scope": "Finite algebra only; uniform analytic estimates are proved in the separate note. No actual interacting calendar or next-input closure.",
+  "script_sha256": "059e06edd64a3169ed4531e9f5307e79d46681db81c2c5dba466e3d9ec8e18ad",
+  "status": "PASS",
+  "task": "W2 October route, Issue116",
+  "weighted_variance": {
+    "every_path_telescoping_identity_exact": true,
+    "full_spin_color_test_vectors": 3,
+    "poincare_inequalities": [
+      {
+        "blocked_norm_squared": "11914974227771378/5450592041015625",
+        "fine_norm_squared": "23064/49",
+        "internal_edge_energy": "3099826/1225",
+        "path_energy": "30046846/3675",
+        "root_error": "58742652679/57421875",
+        "sample": 0,
+        "weighted_variance": "2553645328506603622/5450592041015625"
+      },
+      {
+        "blocked_norm_squared": "15822471327507707/7119140625000000",
+        "fine_norm_squared": "23329/64",
+        "internal_edge_energy": "192963/100",
+        "path_energy": "342257/60",
+        "root_error": "13690857443/18750000",
+        "sample": 1,
+        "weighted_variance": "1289607761528628959/3559570312500000"
+      },
+      {
+        "blocked_norm_squared": "2096574562555039/1802032470703125",
+        "fine_norm_squared": "23333/81",
+        "internal_edge_energy": "206438/135",
+        "path_energy": "331334/75",
+        "root_error": "17488853557/31640625",
+        "sample": 2,
+        "weighted_variance": "517000013572210586/1802032470703125"
+      }
+    ],
+    "variance_identity_exact": true
+  }
+}

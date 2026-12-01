@@ -1,0 +1,1499 @@
+{
+  "C_preserving_single_axis_Pin_lifts": true,
+  "centered_block": {
+    "coarse_majorana_coordinates": 12,
+    "fine_majorana_coordinates": 972,
+    "gram_lower_bound": "1/81",
+    "gram_upper_bound": "1",
+    "lower_bound_gram_identity_checked": true,
+    "mean_color_gram": [
+      [
+        "13049/13689",
+        "544/68445",
+        "2176/205335"
+      ],
+      [
+        "544/68445",
+        "20904187/25666875",
+        "49024/2851875"
+      ],
+      [
+        "2176/205335",
+        "49024/2851875",
+        "21341563/25666875"
+      ]
+    ],
+    "mean_not_coisometric": true,
+    "path_orders": 24,
+    "polar_correction": "proved by functional calculus in symmetry_audit.md; not numerically approximated",
+    "root_coefficient": "1/9",
+    "sites": 81,
+    "upper_bound_jensen_identity_checked": true
+  },
+  "claim_scope": "exact finite symmetry, tensor projectors and centered-block Gram identities only",
+  "clifford_basis_orthogonality_and_C_transposes": true,
+  "clifford_derivative_index_sets": [
+    [
+      0
+    ],
+    [
+      1
+    ],
+    [
+      2
+    ],
+    [
+      3
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      2,
+      3
+    ]
+  ],
+  "clifford_mass_index_sets": [
+    [],
+    [
+      0,
+      1,
+      2
+    ],
+    [
+      0,
+      1,
+      3
+    ],
+    [
+      0,
+      2,
+      3
+    ],
+    [
+      1,
+      2,
+      3
+    ],
+    [
+      0,
+      1,
+      2,
+      3
+    ]
+  ],
+  "excluded_claims": [
+    "old retained action has ordinary coordinate covariance",
+    "new gauge-block kernel has been supplied",
+    "uniform interacting RG norm",
+    "critical mass trajectory",
+    "new construction score",
+    "Lean kernel verification"
+  ],
+  "fully_hypercubic": {
+    "all_group_elements_checked": true,
+    "group_order": 384,
+    "idempotence_checked": true,
+    "invariant_dimensions": {
+      "derivative": 1,
+      "gauge": 1,
+      "mass": 1,
+      "total": 4,
+      "vacuum": 1
+    },
+    "nonzero_columns": [
+      {
+        "image": [
+          {
+            "coefficient": "1",
+            "tensor": [
+              "vacuum"
+            ]
+          }
+        ],
+        "input": [
+          "vacuum"
+        ]
+      },
+      {
+        "image": [
+          {
+            "coefficient": "1",
+            "tensor": [
+              "mass",
+              []
+            ]
+          }
+        ],
+        "input": [
+          "mass",
+          []
+        ]
+      },
+      {
+        "image": [
+          {
+            "coefficient": "1/4",
+            "tensor": [
+              "derivative",
+              [
+                0
+              ],
+              0
+            ]
+          },
+          {
+            "coefficient": "1/4",
+            "tensor": [
+              "derivative",
+              [
+                1
+              ],
+              1
+            ]
+          },
+          {
+            "coefficient": "1/4",
+            "tensor": [
+              "derivative",
+              [
+                2
+              ],
+              2
+            ]
+          },
+          {
+            "coefficient": "1/4",
+            "tensor": [
+              "derivative",
+              [
+                3
+              ],
+              3
+            ]
+          }
+        ],
+        "input": [
+          "derivative",
+          [
+            0
+          ],
+          0
+        ]
+      },
+      {
+        "image": [
+          {
+            "coefficient": "1/4",
+            "tensor": [
+              "derivative",
+              [
+                0
+              ],
+              0
+            ]
+          },
+          {
+            "coefficient": "1/4",
+            "tensor": [
+              "derivative",
+              [
+                1
+              ],
+              1
+            ]
+          },
+          {
+            "coefficient": "1/4",
+            "tensor": [
+              "derivative",
+              [
+                2
+              ],
+              2
+            ]
+          },
+          {
+            "coefficient": "1/4",
+            "tensor": [
+              "derivative",
+              [
+                3
+              ],
+              3
+            ]
+          }
+        ],
+        "input": [
+          "derivative",
+          [
+            1
+          ],
+          1
+        ]
+      },
+      {
+        "image": [
+          {
+            "coefficient": "1/4",
+            "tensor": [
+              "derivative",
+              [
+                0
+              ],
+              0
+            ]
+          },
+          {
+            "coefficient": "1/4",
+            "tensor": [
+              "derivative",
+              [
+                1
+              ],
+              1
+            ]
+          },
+          {
+            "coefficient": "1/4",
+            "tensor": [
+              "derivative",
+              [
+                2
+              ],
+              2
+            ]
+          },
+          {
+            "coefficient": "1/4",
+            "tensor": [
+              "derivative",
+              [
+                3
+              ],
+              3
+            ]
+          }
+        ],
+        "input": [
+          "derivative",
+          [
+            2
+          ],
+          2
+        ]
+      },
+      {
+        "image": [
+          {
+            "coefficient": "1/4",
+            "tensor": [
+              "derivative",
+              [
+                0
+              ],
+              0
+            ]
+          },
+          {
+            "coefficient": "1/4",
+            "tensor": [
+              "derivative",
+              [
+                1
+              ],
+              1
+            ]
+          },
+          {
+            "coefficient": "1/4",
+            "tensor": [
+              "derivative",
+              [
+                2
+              ],
+              2
+            ]
+          },
+          {
+            "coefficient": "1/4",
+            "tensor": [
+              "derivative",
+              [
+                3
+              ],
+              3
+            ]
+          }
+        ],
+        "input": [
+          "derivative",
+          [
+            3
+          ],
+          3
+        ]
+      },
+      {
+        "image": [
+          {
+            "coefficient": "1/6",
+            "tensor": [
+              "gauge",
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          },
+          {
+            "coefficient": "1/6",
+            "tensor": [
+              "gauge",
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                2
+              ]
+            ]
+          },
+          {
+            "coefficient": "1/6",
+            "tensor": [
+              "gauge",
+              [
+                0,
+                3
+              ],
+              [
+                0,
+                3
+              ]
+            ]
+          },
+          {
+            "coefficient": "1/6",
+            "tensor": [
+              "gauge",
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ]
+          },
+          {
+            "coefficient": "1/6",
+            "tensor": [
+              "gauge",
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                3
+              ]
+            ]
+          },
+          {
+            "coefficient": "1/6",
+            "tensor": [
+              "gauge",
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                3
+              ]
+            ]
+          }
+        ],
+        "input": [
+          "gauge",
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "image": [
+          {
+            "coefficient": "1/6",
+            "tensor": [
+              "gauge",
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          },
+          {
+            "coefficient": "1/6",
+            "tensor": [
+              "gauge",
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                2
+              ]
+            ]
+          },
+          {
+            "coefficient": "1/6",
+            "tensor": [
+              "gauge",
+              [
+                0,
+                3
+              ],
+              [
+                0,
+                3
+              ]
+            ]
+          },
+          {
+            "coefficient": "1/6",
+            "tensor": [
+              "gauge",
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ]
+          },
+          {
+            "coefficient": "1/6",
+            "tensor": [
+              "gauge",
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                3
+              ]
+            ]
+          },
+          {
+            "coefficient": "1/6",
+            "tensor": [
+              "gauge",
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                3
+              ]
+            ]
+          }
+        ],
+        "input": [
+          "gauge",
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "image": [
+          {
+            "coefficient": "1/6",
+            "tensor": [
+              "gauge",
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          },
+          {
+            "coefficient": "1/6",
+            "tensor": [
+              "gauge",
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                2
+              ]
+            ]
+          },
+          {
+            "coefficient": "1/6",
+            "tensor": [
+              "gauge",
+              [
+                0,
+                3
+              ],
+              [
+                0,
+                3
+              ]
+            ]
+          },
+          {
+            "coefficient": "1/6",
+            "tensor": [
+              "gauge",
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ]
+          },
+          {
+            "coefficient": "1/6",
+            "tensor": [
+              "gauge",
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                3
+              ]
+            ]
+          },
+          {
+            "coefficient": "1/6",
+            "tensor": [
+              "gauge",
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                3
+              ]
+            ]
+          }
+        ],
+        "input": [
+          "gauge",
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            3
+          ]
+        ]
+      },
+      {
+        "image": [
+          {
+            "coefficient": "1/6",
+            "tensor": [
+              "gauge",
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          },
+          {
+            "coefficient": "1/6",
+            "tensor": [
+              "gauge",
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                2
+              ]
+            ]
+          },
+          {
+            "coefficient": "1/6",
+            "tensor": [
+              "gauge",
+              [
+                0,
+                3
+              ],
+              [
+                0,
+                3
+              ]
+            ]
+          },
+          {
+            "coefficient": "1/6",
+            "tensor": [
+              "gauge",
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ]
+          },
+          {
+            "coefficient": "1/6",
+            "tensor": [
+              "gauge",
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                3
+              ]
+            ]
+          },
+          {
+            "coefficient": "1/6",
+            "tensor": [
+              "gauge",
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                3
+              ]
+            ]
+          }
+        ],
+        "input": [
+          "gauge",
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      {
+        "image": [
+          {
+            "coefficient": "1/6",
+            "tensor": [
+              "gauge",
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          },
+          {
+            "coefficient": "1/6",
+            "tensor": [
+              "gauge",
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                2
+              ]
+            ]
+          },
+          {
+            "coefficient": "1/6",
+            "tensor": [
+              "gauge",
+              [
+                0,
+                3
+              ],
+              [
+                0,
+                3
+              ]
+            ]
+          },
+          {
+            "coefficient": "1/6",
+            "tensor": [
+              "gauge",
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ]
+          },
+          {
+            "coefficient": "1/6",
+            "tensor": [
+              "gauge",
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                3
+              ]
+            ]
+          },
+          {
+            "coefficient": "1/6",
+            "tensor": [
+              "gauge",
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                3
+              ]
+            ]
+          }
+        ],
+        "input": [
+          "gauge",
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            3
+          ]
+        ]
+      },
+      {
+        "image": [
+          {
+            "coefficient": "1/6",
+            "tensor": [
+              "gauge",
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          },
+          {
+            "coefficient": "1/6",
+            "tensor": [
+              "gauge",
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                2
+              ]
+            ]
+          },
+          {
+            "coefficient": "1/6",
+            "tensor": [
+              "gauge",
+              [
+                0,
+                3
+              ],
+              [
+                0,
+                3
+              ]
+            ]
+          },
+          {
+            "coefficient": "1/6",
+            "tensor": [
+              "gauge",
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ]
+          },
+          {
+            "coefficient": "1/6",
+            "tensor": [
+              "gauge",
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                3
+              ]
+            ]
+          },
+          {
+            "coefficient": "1/6",
+            "tensor": [
+              "gauge",
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                3
+              ]
+            ]
+          }
+        ],
+        "input": [
+          "gauge",
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      }
+    ]
+  },
+  "global_tag_obstruction": {
+    "global_tag_connected_correlation": "1/4",
+    "independent_local_tags_connected_correlation": "0",
+    "normalization": "1",
+    "one_site_means": [
+      "0",
+      "0"
+    ],
+    "separation": "arbitrary; no distance enters this exact counterexample"
+  },
+  "raw_dimensions": {
+    "derivative": 40,
+    "gauge": 21,
+    "mass": 6,
+    "total": 68,
+    "vacuum": 1
+  },
+  "schema": 1,
+  "script_sha256": "7746792cd307ad7adae349bc031967e28137a42ea89f35b786bfc2fe3c1eda80",
+  "source_commit": "82be13a88f2fc0b8f30fa39f2201da0fc538b63f",
+  "thermal": {
+    "all_group_elements_checked": true,
+    "group_order": 96,
+    "idempotence_checked": true,
+    "invariant_dimensions": {
+      "derivative": 2,
+      "gauge": 2,
+      "mass": 1,
+      "total": 6,
+      "vacuum": 1
+    },
+    "nonzero_columns": [
+      {
+        "image": [
+          {
+            "coefficient": "1",
+            "tensor": [
+              "vacuum"
+            ]
+          }
+        ],
+        "input": [
+          "vacuum"
+        ]
+      },
+      {
+        "image": [
+          {
+            "coefficient": "1",
+            "tensor": [
+              "mass",
+              []
+            ]
+          }
+        ],
+        "input": [
+          "mass",
+          []
+        ]
+      },
+      {
+        "image": [
+          {
+            "coefficient": "1",
+            "tensor": [
+              "derivative",
+              [
+                0
+              ],
+              0
+            ]
+          }
+        ],
+        "input": [
+          "derivative",
+          [
+            0
+          ],
+          0
+        ]
+      },
+      {
+        "image": [
+          {
+            "coefficient": "1/3",
+            "tensor": [
+              "derivative",
+              [
+                1
+              ],
+              1
+            ]
+          },
+          {
+            "coefficient": "1/3",
+            "tensor": [
+              "derivative",
+              [
+                2
+              ],
+              2
+            ]
+          },
+          {
+            "coefficient": "1/3",
+            "tensor": [
+              "derivative",
+              [
+                3
+              ],
+              3
+            ]
+          }
+        ],
+        "input": [
+          "derivative",
+          [
+            1
+          ],
+          1
+        ]
+      },
+      {
+        "image": [
+          {
+            "coefficient": "1/3",
+            "tensor": [
+              "derivative",
+              [
+                1
+              ],
+              1
+            ]
+          },
+          {
+            "coefficient": "1/3",
+            "tensor": [
+              "derivative",
+              [
+                2
+              ],
+              2
+            ]
+          },
+          {
+            "coefficient": "1/3",
+            "tensor": [
+              "derivative",
+              [
+                3
+              ],
+              3
+            ]
+          }
+        ],
+        "input": [
+          "derivative",
+          [
+            2
+          ],
+          2
+        ]
+      },
+      {
+        "image": [
+          {
+            "coefficient": "1/3",
+            "tensor": [
+              "derivative",
+              [
+                1
+              ],
+              1
+            ]
+          },
+          {
+            "coefficient": "1/3",
+            "tensor": [
+              "derivative",
+              [
+                2
+              ],
+              2
+            ]
+          },
+          {
+            "coefficient": "1/3",
+            "tensor": [
+              "derivative",
+              [
+                3
+              ],
+              3
+            ]
+          }
+        ],
+        "input": [
+          "derivative",
+          [
+            3
+          ],
+          3
+        ]
+      },
+      {
+        "image": [
+          {
+            "coefficient": "1/3",
+            "tensor": [
+              "gauge",
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          },
+          {
+            "coefficient": "1/3",
+            "tensor": [
+              "gauge",
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                2
+              ]
+            ]
+          },
+          {
+            "coefficient": "1/3",
+            "tensor": [
+              "gauge",
+              [
+                0,
+                3
+              ],
+              [
+                0,
+                3
+              ]
+            ]
+          }
+        ],
+        "input": [
+          "gauge",
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "image": [
+          {
+            "coefficient": "1/3",
+            "tensor": [
+              "gauge",
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          },
+          {
+            "coefficient": "1/3",
+            "tensor": [
+              "gauge",
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                2
+              ]
+            ]
+          },
+          {
+            "coefficient": "1/3",
+            "tensor": [
+              "gauge",
+              [
+                0,
+                3
+              ],
+              [
+                0,
+                3
+              ]
+            ]
+          }
+        ],
+        "input": [
+          "gauge",
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "image": [
+          {
+            "coefficient": "1/3",
+            "tensor": [
+              "gauge",
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          },
+          {
+            "coefficient": "1/3",
+            "tensor": [
+              "gauge",
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                2
+              ]
+            ]
+          },
+          {
+            "coefficient": "1/3",
+            "tensor": [
+              "gauge",
+              [
+                0,
+                3
+              ],
+              [
+                0,
+                3
+              ]
+            ]
+          }
+        ],
+        "input": [
+          "gauge",
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            3
+          ]
+        ]
+      },
+      {
+        "image": [
+          {
+            "coefficient": "1/3",
+            "tensor": [
+              "gauge",
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ]
+          },
+          {
+            "coefficient": "1/3",
+            "tensor": [
+              "gauge",
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                3
+              ]
+            ]
+          },
+          {
+            "coefficient": "1/3",
+            "tensor": [
+              "gauge",
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                3
+              ]
+            ]
+          }
+        ],
+        "input": [
+          "gauge",
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      {
+        "image": [
+          {
+            "coefficient": "1/3",
+            "tensor": [
+              "gauge",
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ]
+          },
+          {
+            "coefficient": "1/3",
+            "tensor": [
+              "gauge",
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                3
+              ]
+            ]
+          },
+          {
+            "coefficient": "1/3",
+            "tensor": [
+              "gauge",
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                3
+              ]
+            ]
+          }
+        ],
+        "input": [
+          "gauge",
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            3
+          ]
+        ]
+      },
+      {
+        "image": [
+          {
+            "coefficient": "1/3",
+            "tensor": [
+              "gauge",
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ]
+          },
+          {
+            "coefficient": "1/3",
+            "tensor": [
+              "gauge",
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                3
+              ]
+            ]
+          },
+          {
+            "coefficient": "1/3",
+            "tensor": [
+              "gauge",
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                3
+              ]
+            ]
+          }
+        ],
+        "input": [
+          "gauge",
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      }
+    ]
+  },
+  "upstream_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464"
+}

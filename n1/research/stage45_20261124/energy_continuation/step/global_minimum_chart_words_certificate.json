@@ -1,0 +1,3588 @@
+{
+  "all_face_lower_corners_in_residue_cube": true,
+  "all_filling_faces_distinct_per_link": true,
+  "counts": {
+    "boundary": 108,
+    "boundary_plaquettes": 648,
+    "boundary_zero_filling": 4,
+    "internal": 216,
+    "internal_plaquettes": 324,
+    "internal_zero_filling": 80
+  },
+  "exact_cover_free_group_identities": 324,
+  "global_minimum_coarse_action_constant": 1026,
+  "input_commit": "8316bf4e302d1e3c734f433907e174c983628666",
+  "largest_face_incidence_in_residue_table": 36,
+  "maximal_filling_sizes": {
+    "boundary": 18,
+    "internal": 6
+  },
+  "records": [
+    {
+      "direction": 0,
+      "kind": "internal",
+      "offset": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 1,
+      "kind": "internal",
+      "offset": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 2,
+      "kind": "internal",
+      "offset": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 3,
+      "kind": "internal",
+      "offset": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 0,
+      "kind": "internal",
+      "offset": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "plaquettes": 1
+    },
+    {
+      "direction": 1,
+      "kind": "internal",
+      "offset": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "plaquettes": 1
+    },
+    {
+      "direction": 2,
+      "kind": "internal",
+      "offset": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "plaquettes": 1
+    },
+    {
+      "direction": 3,
+      "kind": "internal",
+      "offset": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 0,
+      "kind": "internal",
+      "offset": [
+        0,
+        0,
+        0,
+        2
+      ],
+      "plaquettes": 2
+    },
+    {
+      "direction": 1,
+      "kind": "internal",
+      "offset": [
+        0,
+        0,
+        0,
+        2
+      ],
+      "plaquettes": 2
+    },
+    {
+      "direction": 2,
+      "kind": "internal",
+      "offset": [
+        0,
+        0,
+        0,
+        2
+      ],
+      "plaquettes": 2
+    },
+    {
+      "direction": 3,
+      "kind": "boundary",
+      "offset": [
+        0,
+        0,
+        0,
+        2
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 0,
+      "kind": "internal",
+      "offset": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "plaquettes": 1
+    },
+    {
+      "direction": 1,
+      "kind": "internal",
+      "offset": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "plaquettes": 1
+    },
+    {
+      "direction": 2,
+      "kind": "internal",
+      "offset": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 3,
+      "kind": "internal",
+      "offset": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 0,
+      "kind": "internal",
+      "offset": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "plaquettes": 2
+    },
+    {
+      "direction": 1,
+      "kind": "internal",
+      "offset": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "plaquettes": 2
+    },
+    {
+      "direction": 2,
+      "kind": "internal",
+      "offset": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "plaquettes": 1
+    },
+    {
+      "direction": 3,
+      "kind": "internal",
+      "offset": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 0,
+      "kind": "internal",
+      "offset": [
+        0,
+        0,
+        1,
+        2
+      ],
+      "plaquettes": 3
+    },
+    {
+      "direction": 1,
+      "kind": "internal",
+      "offset": [
+        0,
+        0,
+        1,
+        2
+      ],
+      "plaquettes": 3
+    },
+    {
+      "direction": 2,
+      "kind": "internal",
+      "offset": [
+        0,
+        0,
+        1,
+        2
+      ],
+      "plaquettes": 2
+    },
+    {
+      "direction": 3,
+      "kind": "boundary",
+      "offset": [
+        0,
+        0,
+        1,
+        2
+      ],
+      "plaquettes": 3
+    },
+    {
+      "direction": 0,
+      "kind": "internal",
+      "offset": [
+        0,
+        0,
+        2,
+        0
+      ],
+      "plaquettes": 2
+    },
+    {
+      "direction": 1,
+      "kind": "internal",
+      "offset": [
+        0,
+        0,
+        2,
+        0
+      ],
+      "plaquettes": 2
+    },
+    {
+      "direction": 2,
+      "kind": "boundary",
+      "offset": [
+        0,
+        0,
+        2,
+        0
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 3,
+      "kind": "internal",
+      "offset": [
+        0,
+        0,
+        2,
+        0
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 0,
+      "kind": "internal",
+      "offset": [
+        0,
+        0,
+        2,
+        1
+      ],
+      "plaquettes": 3
+    },
+    {
+      "direction": 1,
+      "kind": "internal",
+      "offset": [
+        0,
+        0,
+        2,
+        1
+      ],
+      "plaquettes": 3
+    },
+    {
+      "direction": 2,
+      "kind": "boundary",
+      "offset": [
+        0,
+        0,
+        2,
+        1
+      ],
+      "plaquettes": 1
+    },
+    {
+      "direction": 3,
+      "kind": "internal",
+      "offset": [
+        0,
+        0,
+        2,
+        1
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 0,
+      "kind": "internal",
+      "offset": [
+        0,
+        0,
+        2,
+        2
+      ],
+      "plaquettes": 4
+    },
+    {
+      "direction": 1,
+      "kind": "internal",
+      "offset": [
+        0,
+        0,
+        2,
+        2
+      ],
+      "plaquettes": 4
+    },
+    {
+      "direction": 2,
+      "kind": "boundary",
+      "offset": [
+        0,
+        0,
+        2,
+        2
+      ],
+      "plaquettes": 2
+    },
+    {
+      "direction": 3,
+      "kind": "boundary",
+      "offset": [
+        0,
+        0,
+        2,
+        2
+      ],
+      "plaquettes": 6
+    },
+    {
+      "direction": 0,
+      "kind": "internal",
+      "offset": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "plaquettes": 1
+    },
+    {
+      "direction": 1,
+      "kind": "internal",
+      "offset": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 2,
+      "kind": "internal",
+      "offset": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 3,
+      "kind": "internal",
+      "offset": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 0,
+      "kind": "internal",
+      "offset": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "plaquettes": 2
+    },
+    {
+      "direction": 1,
+      "kind": "internal",
+      "offset": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "plaquettes": 1
+    },
+    {
+      "direction": 2,
+      "kind": "internal",
+      "offset": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "plaquettes": 1
+    },
+    {
+      "direction": 3,
+      "kind": "internal",
+      "offset": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 0,
+      "kind": "internal",
+      "offset": [
+        0,
+        1,
+        0,
+        2
+      ],
+      "plaquettes": 3
+    },
+    {
+      "direction": 1,
+      "kind": "internal",
+      "offset": [
+        0,
+        1,
+        0,
+        2
+      ],
+      "plaquettes": 2
+    },
+    {
+      "direction": 2,
+      "kind": "internal",
+      "offset": [
+        0,
+        1,
+        0,
+        2
+      ],
+      "plaquettes": 2
+    },
+    {
+      "direction": 3,
+      "kind": "boundary",
+      "offset": [
+        0,
+        1,
+        0,
+        2
+      ],
+      "plaquettes": 3
+    },
+    {
+      "direction": 0,
+      "kind": "internal",
+      "offset": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "plaquettes": 2
+    },
+    {
+      "direction": 1,
+      "kind": "internal",
+      "offset": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "plaquettes": 1
+    },
+    {
+      "direction": 2,
+      "kind": "internal",
+      "offset": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 3,
+      "kind": "internal",
+      "offset": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 0,
+      "kind": "internal",
+      "offset": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "plaquettes": 3
+    },
+    {
+      "direction": 1,
+      "kind": "internal",
+      "offset": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "plaquettes": 2
+    },
+    {
+      "direction": 2,
+      "kind": "internal",
+      "offset": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "plaquettes": 1
+    },
+    {
+      "direction": 3,
+      "kind": "internal",
+      "offset": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 0,
+      "kind": "internal",
+      "offset": [
+        0,
+        1,
+        1,
+        2
+      ],
+      "plaquettes": 4
+    },
+    {
+      "direction": 1,
+      "kind": "internal",
+      "offset": [
+        0,
+        1,
+        1,
+        2
+      ],
+      "plaquettes": 3
+    },
+    {
+      "direction": 2,
+      "kind": "internal",
+      "offset": [
+        0,
+        1,
+        1,
+        2
+      ],
+      "plaquettes": 2
+    },
+    {
+      "direction": 3,
+      "kind": "boundary",
+      "offset": [
+        0,
+        1,
+        1,
+        2
+      ],
+      "plaquettes": 6
+    },
+    {
+      "direction": 0,
+      "kind": "internal",
+      "offset": [
+        0,
+        1,
+        2,
+        0
+      ],
+      "plaquettes": 3
+    },
+    {
+      "direction": 1,
+      "kind": "internal",
+      "offset": [
+        0,
+        1,
+        2,
+        0
+      ],
+      "plaquettes": 2
+    },
+    {
+      "direction": 2,
+      "kind": "boundary",
+      "offset": [
+        0,
+        1,
+        2,
+        0
+      ],
+      "plaquettes": 3
+    },
+    {
+      "direction": 3,
+      "kind": "internal",
+      "offset": [
+        0,
+        1,
+        2,
+        0
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 0,
+      "kind": "internal",
+      "offset": [
+        0,
+        1,
+        2,
+        1
+      ],
+      "plaquettes": 4
+    },
+    {
+      "direction": 1,
+      "kind": "internal",
+      "offset": [
+        0,
+        1,
+        2,
+        1
+      ],
+      "plaquettes": 3
+    },
+    {
+      "direction": 2,
+      "kind": "boundary",
+      "offset": [
+        0,
+        1,
+        2,
+        1
+      ],
+      "plaquettes": 4
+    },
+    {
+      "direction": 3,
+      "kind": "internal",
+      "offset": [
+        0,
+        1,
+        2,
+        1
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 0,
+      "kind": "internal",
+      "offset": [
+        0,
+        1,
+        2,
+        2
+      ],
+      "plaquettes": 5
+    },
+    {
+      "direction": 1,
+      "kind": "internal",
+      "offset": [
+        0,
+        1,
+        2,
+        2
+      ],
+      "plaquettes": 4
+    },
+    {
+      "direction": 2,
+      "kind": "boundary",
+      "offset": [
+        0,
+        1,
+        2,
+        2
+      ],
+      "plaquettes": 5
+    },
+    {
+      "direction": 3,
+      "kind": "boundary",
+      "offset": [
+        0,
+        1,
+        2,
+        2
+      ],
+      "plaquettes": 9
+    },
+    {
+      "direction": 0,
+      "kind": "internal",
+      "offset": [
+        0,
+        2,
+        0,
+        0
+      ],
+      "plaquettes": 2
+    },
+    {
+      "direction": 1,
+      "kind": "boundary",
+      "offset": [
+        0,
+        2,
+        0,
+        0
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 2,
+      "kind": "internal",
+      "offset": [
+        0,
+        2,
+        0,
+        0
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 3,
+      "kind": "internal",
+      "offset": [
+        0,
+        2,
+        0,
+        0
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 0,
+      "kind": "internal",
+      "offset": [
+        0,
+        2,
+        0,
+        1
+      ],
+      "plaquettes": 3
+    },
+    {
+      "direction": 1,
+      "kind": "boundary",
+      "offset": [
+        0,
+        2,
+        0,
+        1
+      ],
+      "plaquettes": 1
+    },
+    {
+      "direction": 2,
+      "kind": "internal",
+      "offset": [
+        0,
+        2,
+        0,
+        1
+      ],
+      "plaquettes": 1
+    },
+    {
+      "direction": 3,
+      "kind": "internal",
+      "offset": [
+        0,
+        2,
+        0,
+        1
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 0,
+      "kind": "internal",
+      "offset": [
+        0,
+        2,
+        0,
+        2
+      ],
+      "plaquettes": 4
+    },
+    {
+      "direction": 1,
+      "kind": "boundary",
+      "offset": [
+        0,
+        2,
+        0,
+        2
+      ],
+      "plaquettes": 2
+    },
+    {
+      "direction": 2,
+      "kind": "internal",
+      "offset": [
+        0,
+        2,
+        0,
+        2
+      ],
+      "plaquettes": 2
+    },
+    {
+      "direction": 3,
+      "kind": "boundary",
+      "offset": [
+        0,
+        2,
+        0,
+        2
+      ],
+      "plaquettes": 6
+    },
+    {
+      "direction": 0,
+      "kind": "internal",
+      "offset": [
+        0,
+        2,
+        1,
+        0
+      ],
+      "plaquettes": 3
+    },
+    {
+      "direction": 1,
+      "kind": "boundary",
+      "offset": [
+        0,
+        2,
+        1,
+        0
+      ],
+      "plaquettes": 1
+    },
+    {
+      "direction": 2,
+      "kind": "internal",
+      "offset": [
+        0,
+        2,
+        1,
+        0
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 3,
+      "kind": "internal",
+      "offset": [
+        0,
+        2,
+        1,
+        0
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 0,
+      "kind": "internal",
+      "offset": [
+        0,
+        2,
+        1,
+        1
+      ],
+      "plaquettes": 4
+    },
+    {
+      "direction": 1,
+      "kind": "boundary",
+      "offset": [
+        0,
+        2,
+        1,
+        1
+      ],
+      "plaquettes": 2
+    },
+    {
+      "direction": 2,
+      "kind": "internal",
+      "offset": [
+        0,
+        2,
+        1,
+        1
+      ],
+      "plaquettes": 1
+    },
+    {
+      "direction": 3,
+      "kind": "internal",
+      "offset": [
+        0,
+        2,
+        1,
+        1
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 0,
+      "kind": "internal",
+      "offset": [
+        0,
+        2,
+        1,
+        2
+      ],
+      "plaquettes": 5
+    },
+    {
+      "direction": 1,
+      "kind": "boundary",
+      "offset": [
+        0,
+        2,
+        1,
+        2
+      ],
+      "plaquettes": 3
+    },
+    {
+      "direction": 2,
+      "kind": "internal",
+      "offset": [
+        0,
+        2,
+        1,
+        2
+      ],
+      "plaquettes": 2
+    },
+    {
+      "direction": 3,
+      "kind": "boundary",
+      "offset": [
+        0,
+        2,
+        1,
+        2
+      ],
+      "plaquettes": 9
+    },
+    {
+      "direction": 0,
+      "kind": "internal",
+      "offset": [
+        0,
+        2,
+        2,
+        0
+      ],
+      "plaquettes": 4
+    },
+    {
+      "direction": 1,
+      "kind": "boundary",
+      "offset": [
+        0,
+        2,
+        2,
+        0
+      ],
+      "plaquettes": 2
+    },
+    {
+      "direction": 2,
+      "kind": "boundary",
+      "offset": [
+        0,
+        2,
+        2,
+        0
+      ],
+      "plaquettes": 6
+    },
+    {
+      "direction": 3,
+      "kind": "internal",
+      "offset": [
+        0,
+        2,
+        2,
+        0
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 0,
+      "kind": "internal",
+      "offset": [
+        0,
+        2,
+        2,
+        1
+      ],
+      "plaquettes": 5
+    },
+    {
+      "direction": 1,
+      "kind": "boundary",
+      "offset": [
+        0,
+        2,
+        2,
+        1
+      ],
+      "plaquettes": 3
+    },
+    {
+      "direction": 2,
+      "kind": "boundary",
+      "offset": [
+        0,
+        2,
+        2,
+        1
+      ],
+      "plaquettes": 7
+    },
+    {
+      "direction": 3,
+      "kind": "internal",
+      "offset": [
+        0,
+        2,
+        2,
+        1
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 0,
+      "kind": "internal",
+      "offset": [
+        0,
+        2,
+        2,
+        2
+      ],
+      "plaquettes": 6
+    },
+    {
+      "direction": 1,
+      "kind": "boundary",
+      "offset": [
+        0,
+        2,
+        2,
+        2
+      ],
+      "plaquettes": 4
+    },
+    {
+      "direction": 2,
+      "kind": "boundary",
+      "offset": [
+        0,
+        2,
+        2,
+        2
+      ],
+      "plaquettes": 8
+    },
+    {
+      "direction": 3,
+      "kind": "boundary",
+      "offset": [
+        0,
+        2,
+        2,
+        2
+      ],
+      "plaquettes": 12
+    },
+    {
+      "direction": 0,
+      "kind": "internal",
+      "offset": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 1,
+      "kind": "internal",
+      "offset": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 2,
+      "kind": "internal",
+      "offset": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 3,
+      "kind": "internal",
+      "offset": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 0,
+      "kind": "internal",
+      "offset": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "plaquettes": 1
+    },
+    {
+      "direction": 1,
+      "kind": "internal",
+      "offset": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "plaquettes": 1
+    },
+    {
+      "direction": 2,
+      "kind": "internal",
+      "offset": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "plaquettes": 1
+    },
+    {
+      "direction": 3,
+      "kind": "internal",
+      "offset": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 0,
+      "kind": "internal",
+      "offset": [
+        1,
+        0,
+        0,
+        2
+      ],
+      "plaquettes": 2
+    },
+    {
+      "direction": 1,
+      "kind": "internal",
+      "offset": [
+        1,
+        0,
+        0,
+        2
+      ],
+      "plaquettes": 2
+    },
+    {
+      "direction": 2,
+      "kind": "internal",
+      "offset": [
+        1,
+        0,
+        0,
+        2
+      ],
+      "plaquettes": 2
+    },
+    {
+      "direction": 3,
+      "kind": "boundary",
+      "offset": [
+        1,
+        0,
+        0,
+        2
+      ],
+      "plaquettes": 3
+    },
+    {
+      "direction": 0,
+      "kind": "internal",
+      "offset": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "plaquettes": 1
+    },
+    {
+      "direction": 1,
+      "kind": "internal",
+      "offset": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "plaquettes": 1
+    },
+    {
+      "direction": 2,
+      "kind": "internal",
+      "offset": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 3,
+      "kind": "internal",
+      "offset": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 0,
+      "kind": "internal",
+      "offset": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "plaquettes": 2
+    },
+    {
+      "direction": 1,
+      "kind": "internal",
+      "offset": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "plaquettes": 2
+    },
+    {
+      "direction": 2,
+      "kind": "internal",
+      "offset": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "plaquettes": 1
+    },
+    {
+      "direction": 3,
+      "kind": "internal",
+      "offset": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 0,
+      "kind": "internal",
+      "offset": [
+        1,
+        0,
+        1,
+        2
+      ],
+      "plaquettes": 3
+    },
+    {
+      "direction": 1,
+      "kind": "internal",
+      "offset": [
+        1,
+        0,
+        1,
+        2
+      ],
+      "plaquettes": 3
+    },
+    {
+      "direction": 2,
+      "kind": "internal",
+      "offset": [
+        1,
+        0,
+        1,
+        2
+      ],
+      "plaquettes": 2
+    },
+    {
+      "direction": 3,
+      "kind": "boundary",
+      "offset": [
+        1,
+        0,
+        1,
+        2
+      ],
+      "plaquettes": 6
+    },
+    {
+      "direction": 0,
+      "kind": "internal",
+      "offset": [
+        1,
+        0,
+        2,
+        0
+      ],
+      "plaquettes": 2
+    },
+    {
+      "direction": 1,
+      "kind": "internal",
+      "offset": [
+        1,
+        0,
+        2,
+        0
+      ],
+      "plaquettes": 2
+    },
+    {
+      "direction": 2,
+      "kind": "boundary",
+      "offset": [
+        1,
+        0,
+        2,
+        0
+      ],
+      "plaquettes": 3
+    },
+    {
+      "direction": 3,
+      "kind": "internal",
+      "offset": [
+        1,
+        0,
+        2,
+        0
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 0,
+      "kind": "internal",
+      "offset": [
+        1,
+        0,
+        2,
+        1
+      ],
+      "plaquettes": 3
+    },
+    {
+      "direction": 1,
+      "kind": "internal",
+      "offset": [
+        1,
+        0,
+        2,
+        1
+      ],
+      "plaquettes": 3
+    },
+    {
+      "direction": 2,
+      "kind": "boundary",
+      "offset": [
+        1,
+        0,
+        2,
+        1
+      ],
+      "plaquettes": 4
+    },
+    {
+      "direction": 3,
+      "kind": "internal",
+      "offset": [
+        1,
+        0,
+        2,
+        1
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 0,
+      "kind": "internal",
+      "offset": [
+        1,
+        0,
+        2,
+        2
+      ],
+      "plaquettes": 4
+    },
+    {
+      "direction": 1,
+      "kind": "internal",
+      "offset": [
+        1,
+        0,
+        2,
+        2
+      ],
+      "plaquettes": 4
+    },
+    {
+      "direction": 2,
+      "kind": "boundary",
+      "offset": [
+        1,
+        0,
+        2,
+        2
+      ],
+      "plaquettes": 5
+    },
+    {
+      "direction": 3,
+      "kind": "boundary",
+      "offset": [
+        1,
+        0,
+        2,
+        2
+      ],
+      "plaquettes": 9
+    },
+    {
+      "direction": 0,
+      "kind": "internal",
+      "offset": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "plaquettes": 1
+    },
+    {
+      "direction": 1,
+      "kind": "internal",
+      "offset": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 2,
+      "kind": "internal",
+      "offset": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 3,
+      "kind": "internal",
+      "offset": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 0,
+      "kind": "internal",
+      "offset": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "plaquettes": 2
+    },
+    {
+      "direction": 1,
+      "kind": "internal",
+      "offset": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "plaquettes": 1
+    },
+    {
+      "direction": 2,
+      "kind": "internal",
+      "offset": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "plaquettes": 1
+    },
+    {
+      "direction": 3,
+      "kind": "internal",
+      "offset": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 0,
+      "kind": "internal",
+      "offset": [
+        1,
+        1,
+        0,
+        2
+      ],
+      "plaquettes": 3
+    },
+    {
+      "direction": 1,
+      "kind": "internal",
+      "offset": [
+        1,
+        1,
+        0,
+        2
+      ],
+      "plaquettes": 2
+    },
+    {
+      "direction": 2,
+      "kind": "internal",
+      "offset": [
+        1,
+        1,
+        0,
+        2
+      ],
+      "plaquettes": 2
+    },
+    {
+      "direction": 3,
+      "kind": "boundary",
+      "offset": [
+        1,
+        1,
+        0,
+        2
+      ],
+      "plaquettes": 6
+    },
+    {
+      "direction": 0,
+      "kind": "internal",
+      "offset": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "plaquettes": 2
+    },
+    {
+      "direction": 1,
+      "kind": "internal",
+      "offset": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "plaquettes": 1
+    },
+    {
+      "direction": 2,
+      "kind": "internal",
+      "offset": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 3,
+      "kind": "internal",
+      "offset": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 0,
+      "kind": "internal",
+      "offset": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "plaquettes": 3
+    },
+    {
+      "direction": 1,
+      "kind": "internal",
+      "offset": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "plaquettes": 2
+    },
+    {
+      "direction": 2,
+      "kind": "internal",
+      "offset": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "plaquettes": 1
+    },
+    {
+      "direction": 3,
+      "kind": "internal",
+      "offset": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 0,
+      "kind": "internal",
+      "offset": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "plaquettes": 4
+    },
+    {
+      "direction": 1,
+      "kind": "internal",
+      "offset": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "plaquettes": 3
+    },
+    {
+      "direction": 2,
+      "kind": "internal",
+      "offset": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "plaquettes": 2
+    },
+    {
+      "direction": 3,
+      "kind": "boundary",
+      "offset": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "plaquettes": 9
+    },
+    {
+      "direction": 0,
+      "kind": "internal",
+      "offset": [
+        1,
+        1,
+        2,
+        0
+      ],
+      "plaquettes": 3
+    },
+    {
+      "direction": 1,
+      "kind": "internal",
+      "offset": [
+        1,
+        1,
+        2,
+        0
+      ],
+      "plaquettes": 2
+    },
+    {
+      "direction": 2,
+      "kind": "boundary",
+      "offset": [
+        1,
+        1,
+        2,
+        0
+      ],
+      "plaquettes": 6
+    },
+    {
+      "direction": 3,
+      "kind": "internal",
+      "offset": [
+        1,
+        1,
+        2,
+        0
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 0,
+      "kind": "internal",
+      "offset": [
+        1,
+        1,
+        2,
+        1
+      ],
+      "plaquettes": 4
+    },
+    {
+      "direction": 1,
+      "kind": "internal",
+      "offset": [
+        1,
+        1,
+        2,
+        1
+      ],
+      "plaquettes": 3
+    },
+    {
+      "direction": 2,
+      "kind": "boundary",
+      "offset": [
+        1,
+        1,
+        2,
+        1
+      ],
+      "plaquettes": 7
+    },
+    {
+      "direction": 3,
+      "kind": "internal",
+      "offset": [
+        1,
+        1,
+        2,
+        1
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 0,
+      "kind": "internal",
+      "offset": [
+        1,
+        1,
+        2,
+        2
+      ],
+      "plaquettes": 5
+    },
+    {
+      "direction": 1,
+      "kind": "internal",
+      "offset": [
+        1,
+        1,
+        2,
+        2
+      ],
+      "plaquettes": 4
+    },
+    {
+      "direction": 2,
+      "kind": "boundary",
+      "offset": [
+        1,
+        1,
+        2,
+        2
+      ],
+      "plaquettes": 8
+    },
+    {
+      "direction": 3,
+      "kind": "boundary",
+      "offset": [
+        1,
+        1,
+        2,
+        2
+      ],
+      "plaquettes": 12
+    },
+    {
+      "direction": 0,
+      "kind": "internal",
+      "offset": [
+        1,
+        2,
+        0,
+        0
+      ],
+      "plaquettes": 2
+    },
+    {
+      "direction": 1,
+      "kind": "boundary",
+      "offset": [
+        1,
+        2,
+        0,
+        0
+      ],
+      "plaquettes": 3
+    },
+    {
+      "direction": 2,
+      "kind": "internal",
+      "offset": [
+        1,
+        2,
+        0,
+        0
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 3,
+      "kind": "internal",
+      "offset": [
+        1,
+        2,
+        0,
+        0
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 0,
+      "kind": "internal",
+      "offset": [
+        1,
+        2,
+        0,
+        1
+      ],
+      "plaquettes": 3
+    },
+    {
+      "direction": 1,
+      "kind": "boundary",
+      "offset": [
+        1,
+        2,
+        0,
+        1
+      ],
+      "plaquettes": 4
+    },
+    {
+      "direction": 2,
+      "kind": "internal",
+      "offset": [
+        1,
+        2,
+        0,
+        1
+      ],
+      "plaquettes": 1
+    },
+    {
+      "direction": 3,
+      "kind": "internal",
+      "offset": [
+        1,
+        2,
+        0,
+        1
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 0,
+      "kind": "internal",
+      "offset": [
+        1,
+        2,
+        0,
+        2
+      ],
+      "plaquettes": 4
+    },
+    {
+      "direction": 1,
+      "kind": "boundary",
+      "offset": [
+        1,
+        2,
+        0,
+        2
+      ],
+      "plaquettes": 5
+    },
+    {
+      "direction": 2,
+      "kind": "internal",
+      "offset": [
+        1,
+        2,
+        0,
+        2
+      ],
+      "plaquettes": 2
+    },
+    {
+      "direction": 3,
+      "kind": "boundary",
+      "offset": [
+        1,
+        2,
+        0,
+        2
+      ],
+      "plaquettes": 9
+    },
+    {
+      "direction": 0,
+      "kind": "internal",
+      "offset": [
+        1,
+        2,
+        1,
+        0
+      ],
+      "plaquettes": 3
+    },
+    {
+      "direction": 1,
+      "kind": "boundary",
+      "offset": [
+        1,
+        2,
+        1,
+        0
+      ],
+      "plaquettes": 4
+    },
+    {
+      "direction": 2,
+      "kind": "internal",
+      "offset": [
+        1,
+        2,
+        1,
+        0
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 3,
+      "kind": "internal",
+      "offset": [
+        1,
+        2,
+        1,
+        0
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 0,
+      "kind": "internal",
+      "offset": [
+        1,
+        2,
+        1,
+        1
+      ],
+      "plaquettes": 4
+    },
+    {
+      "direction": 1,
+      "kind": "boundary",
+      "offset": [
+        1,
+        2,
+        1,
+        1
+      ],
+      "plaquettes": 5
+    },
+    {
+      "direction": 2,
+      "kind": "internal",
+      "offset": [
+        1,
+        2,
+        1,
+        1
+      ],
+      "plaquettes": 1
+    },
+    {
+      "direction": 3,
+      "kind": "internal",
+      "offset": [
+        1,
+        2,
+        1,
+        1
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 0,
+      "kind": "internal",
+      "offset": [
+        1,
+        2,
+        1,
+        2
+      ],
+      "plaquettes": 5
+    },
+    {
+      "direction": 1,
+      "kind": "boundary",
+      "offset": [
+        1,
+        2,
+        1,
+        2
+      ],
+      "plaquettes": 6
+    },
+    {
+      "direction": 2,
+      "kind": "internal",
+      "offset": [
+        1,
+        2,
+        1,
+        2
+      ],
+      "plaquettes": 2
+    },
+    {
+      "direction": 3,
+      "kind": "boundary",
+      "offset": [
+        1,
+        2,
+        1,
+        2
+      ],
+      "plaquettes": 12
+    },
+    {
+      "direction": 0,
+      "kind": "internal",
+      "offset": [
+        1,
+        2,
+        2,
+        0
+      ],
+      "plaquettes": 4
+    },
+    {
+      "direction": 1,
+      "kind": "boundary",
+      "offset": [
+        1,
+        2,
+        2,
+        0
+      ],
+      "plaquettes": 5
+    },
+    {
+      "direction": 2,
+      "kind": "boundary",
+      "offset": [
+        1,
+        2,
+        2,
+        0
+      ],
+      "plaquettes": 9
+    },
+    {
+      "direction": 3,
+      "kind": "internal",
+      "offset": [
+        1,
+        2,
+        2,
+        0
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 0,
+      "kind": "internal",
+      "offset": [
+        1,
+        2,
+        2,
+        1
+      ],
+      "plaquettes": 5
+    },
+    {
+      "direction": 1,
+      "kind": "boundary",
+      "offset": [
+        1,
+        2,
+        2,
+        1
+      ],
+      "plaquettes": 6
+    },
+    {
+      "direction": 2,
+      "kind": "boundary",
+      "offset": [
+        1,
+        2,
+        2,
+        1
+      ],
+      "plaquettes": 10
+    },
+    {
+      "direction": 3,
+      "kind": "internal",
+      "offset": [
+        1,
+        2,
+        2,
+        1
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 0,
+      "kind": "internal",
+      "offset": [
+        1,
+        2,
+        2,
+        2
+      ],
+      "plaquettes": 6
+    },
+    {
+      "direction": 1,
+      "kind": "boundary",
+      "offset": [
+        1,
+        2,
+        2,
+        2
+      ],
+      "plaquettes": 7
+    },
+    {
+      "direction": 2,
+      "kind": "boundary",
+      "offset": [
+        1,
+        2,
+        2,
+        2
+      ],
+      "plaquettes": 11
+    },
+    {
+      "direction": 3,
+      "kind": "boundary",
+      "offset": [
+        1,
+        2,
+        2,
+        2
+      ],
+      "plaquettes": 15
+    },
+    {
+      "direction": 0,
+      "kind": "boundary",
+      "offset": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 1,
+      "kind": "internal",
+      "offset": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 2,
+      "kind": "internal",
+      "offset": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 3,
+      "kind": "internal",
+      "offset": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 0,
+      "kind": "boundary",
+      "offset": [
+        2,
+        0,
+        0,
+        1
+      ],
+      "plaquettes": 1
+    },
+    {
+      "direction": 1,
+      "kind": "internal",
+      "offset": [
+        2,
+        0,
+        0,
+        1
+      ],
+      "plaquettes": 1
+    },
+    {
+      "direction": 2,
+      "kind": "internal",
+      "offset": [
+        2,
+        0,
+        0,
+        1
+      ],
+      "plaquettes": 1
+    },
+    {
+      "direction": 3,
+      "kind": "internal",
+      "offset": [
+        2,
+        0,
+        0,
+        1
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 0,
+      "kind": "boundary",
+      "offset": [
+        2,
+        0,
+        0,
+        2
+      ],
+      "plaquettes": 2
+    },
+    {
+      "direction": 1,
+      "kind": "internal",
+      "offset": [
+        2,
+        0,
+        0,
+        2
+      ],
+      "plaquettes": 2
+    },
+    {
+      "direction": 2,
+      "kind": "internal",
+      "offset": [
+        2,
+        0,
+        0,
+        2
+      ],
+      "plaquettes": 2
+    },
+    {
+      "direction": 3,
+      "kind": "boundary",
+      "offset": [
+        2,
+        0,
+        0,
+        2
+      ],
+      "plaquettes": 6
+    },
+    {
+      "direction": 0,
+      "kind": "boundary",
+      "offset": [
+        2,
+        0,
+        1,
+        0
+      ],
+      "plaquettes": 1
+    },
+    {
+      "direction": 1,
+      "kind": "internal",
+      "offset": [
+        2,
+        0,
+        1,
+        0
+      ],
+      "plaquettes": 1
+    },
+    {
+      "direction": 2,
+      "kind": "internal",
+      "offset": [
+        2,
+        0,
+        1,
+        0
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 3,
+      "kind": "internal",
+      "offset": [
+        2,
+        0,
+        1,
+        0
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 0,
+      "kind": "boundary",
+      "offset": [
+        2,
+        0,
+        1,
+        1
+      ],
+      "plaquettes": 2
+    },
+    {
+      "direction": 1,
+      "kind": "internal",
+      "offset": [
+        2,
+        0,
+        1,
+        1
+      ],
+      "plaquettes": 2
+    },
+    {
+      "direction": 2,
+      "kind": "internal",
+      "offset": [
+        2,
+        0,
+        1,
+        1
+      ],
+      "plaquettes": 1
+    },
+    {
+      "direction": 3,
+      "kind": "internal",
+      "offset": [
+        2,
+        0,
+        1,
+        1
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 0,
+      "kind": "boundary",
+      "offset": [
+        2,
+        0,
+        1,
+        2
+      ],
+      "plaquettes": 3
+    },
+    {
+      "direction": 1,
+      "kind": "internal",
+      "offset": [
+        2,
+        0,
+        1,
+        2
+      ],
+      "plaquettes": 3
+    },
+    {
+      "direction": 2,
+      "kind": "internal",
+      "offset": [
+        2,
+        0,
+        1,
+        2
+      ],
+      "plaquettes": 2
+    },
+    {
+      "direction": 3,
+      "kind": "boundary",
+      "offset": [
+        2,
+        0,
+        1,
+        2
+      ],
+      "plaquettes": 9
+    },
+    {
+      "direction": 0,
+      "kind": "boundary",
+      "offset": [
+        2,
+        0,
+        2,
+        0
+      ],
+      "plaquettes": 2
+    },
+    {
+      "direction": 1,
+      "kind": "internal",
+      "offset": [
+        2,
+        0,
+        2,
+        0
+      ],
+      "plaquettes": 2
+    },
+    {
+      "direction": 2,
+      "kind": "boundary",
+      "offset": [
+        2,
+        0,
+        2,
+        0
+      ],
+      "plaquettes": 6
+    },
+    {
+      "direction": 3,
+      "kind": "internal",
+      "offset": [
+        2,
+        0,
+        2,
+        0
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 0,
+      "kind": "boundary",
+      "offset": [
+        2,
+        0,
+        2,
+        1
+      ],
+      "plaquettes": 3
+    },
+    {
+      "direction": 1,
+      "kind": "internal",
+      "offset": [
+        2,
+        0,
+        2,
+        1
+      ],
+      "plaquettes": 3
+    },
+    {
+      "direction": 2,
+      "kind": "boundary",
+      "offset": [
+        2,
+        0,
+        2,
+        1
+      ],
+      "plaquettes": 7
+    },
+    {
+      "direction": 3,
+      "kind": "internal",
+      "offset": [
+        2,
+        0,
+        2,
+        1
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 0,
+      "kind": "boundary",
+      "offset": [
+        2,
+        0,
+        2,
+        2
+      ],
+      "plaquettes": 4
+    },
+    {
+      "direction": 1,
+      "kind": "internal",
+      "offset": [
+        2,
+        0,
+        2,
+        2
+      ],
+      "plaquettes": 4
+    },
+    {
+      "direction": 2,
+      "kind": "boundary",
+      "offset": [
+        2,
+        0,
+        2,
+        2
+      ],
+      "plaquettes": 8
+    },
+    {
+      "direction": 3,
+      "kind": "boundary",
+      "offset": [
+        2,
+        0,
+        2,
+        2
+      ],
+      "plaquettes": 12
+    },
+    {
+      "direction": 0,
+      "kind": "boundary",
+      "offset": [
+        2,
+        1,
+        0,
+        0
+      ],
+      "plaquettes": 1
+    },
+    {
+      "direction": 1,
+      "kind": "internal",
+      "offset": [
+        2,
+        1,
+        0,
+        0
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 2,
+      "kind": "internal",
+      "offset": [
+        2,
+        1,
+        0,
+        0
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 3,
+      "kind": "internal",
+      "offset": [
+        2,
+        1,
+        0,
+        0
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 0,
+      "kind": "boundary",
+      "offset": [
+        2,
+        1,
+        0,
+        1
+      ],
+      "plaquettes": 2
+    },
+    {
+      "direction": 1,
+      "kind": "internal",
+      "offset": [
+        2,
+        1,
+        0,
+        1
+      ],
+      "plaquettes": 1
+    },
+    {
+      "direction": 2,
+      "kind": "internal",
+      "offset": [
+        2,
+        1,
+        0,
+        1
+      ],
+      "plaquettes": 1
+    },
+    {
+      "direction": 3,
+      "kind": "internal",
+      "offset": [
+        2,
+        1,
+        0,
+        1
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 0,
+      "kind": "boundary",
+      "offset": [
+        2,
+        1,
+        0,
+        2
+      ],
+      "plaquettes": 3
+    },
+    {
+      "direction": 1,
+      "kind": "internal",
+      "offset": [
+        2,
+        1,
+        0,
+        2
+      ],
+      "plaquettes": 2
+    },
+    {
+      "direction": 2,
+      "kind": "internal",
+      "offset": [
+        2,
+        1,
+        0,
+        2
+      ],
+      "plaquettes": 2
+    },
+    {
+      "direction": 3,
+      "kind": "boundary",
+      "offset": [
+        2,
+        1,
+        0,
+        2
+      ],
+      "plaquettes": 9
+    },
+    {
+      "direction": 0,
+      "kind": "boundary",
+      "offset": [
+        2,
+        1,
+        1,
+        0
+      ],
+      "plaquettes": 2
+    },
+    {
+      "direction": 1,
+      "kind": "internal",
+      "offset": [
+        2,
+        1,
+        1,
+        0
+      ],
+      "plaquettes": 1
+    },
+    {
+      "direction": 2,
+      "kind": "internal",
+      "offset": [
+        2,
+        1,
+        1,
+        0
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 3,
+      "kind": "internal",
+      "offset": [
+        2,
+        1,
+        1,
+        0
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 0,
+      "kind": "boundary",
+      "offset": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "plaquettes": 3
+    },
+    {
+      "direction": 1,
+      "kind": "internal",
+      "offset": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "plaquettes": 2
+    },
+    {
+      "direction": 2,
+      "kind": "internal",
+      "offset": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "plaquettes": 1
+    },
+    {
+      "direction": 3,
+      "kind": "internal",
+      "offset": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 0,
+      "kind": "boundary",
+      "offset": [
+        2,
+        1,
+        1,
+        2
+      ],
+      "plaquettes": 4
+    },
+    {
+      "direction": 1,
+      "kind": "internal",
+      "offset": [
+        2,
+        1,
+        1,
+        2
+      ],
+      "plaquettes": 3
+    },
+    {
+      "direction": 2,
+      "kind": "internal",
+      "offset": [
+        2,
+        1,
+        1,
+        2
+      ],
+      "plaquettes": 2
+    },
+    {
+      "direction": 3,
+      "kind": "boundary",
+      "offset": [
+        2,
+        1,
+        1,
+        2
+      ],
+      "plaquettes": 12
+    },
+    {
+      "direction": 0,
+      "kind": "boundary",
+      "offset": [
+        2,
+        1,
+        2,
+        0
+      ],
+      "plaquettes": 3
+    },
+    {
+      "direction": 1,
+      "kind": "internal",
+      "offset": [
+        2,
+        1,
+        2,
+        0
+      ],
+      "plaquettes": 2
+    },
+    {
+      "direction": 2,
+      "kind": "boundary",
+      "offset": [
+        2,
+        1,
+        2,
+        0
+      ],
+      "plaquettes": 9
+    },
+    {
+      "direction": 3,
+      "kind": "internal",
+      "offset": [
+        2,
+        1,
+        2,
+        0
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 0,
+      "kind": "boundary",
+      "offset": [
+        2,
+        1,
+        2,
+        1
+      ],
+      "plaquettes": 4
+    },
+    {
+      "direction": 1,
+      "kind": "internal",
+      "offset": [
+        2,
+        1,
+        2,
+        1
+      ],
+      "plaquettes": 3
+    },
+    {
+      "direction": 2,
+      "kind": "boundary",
+      "offset": [
+        2,
+        1,
+        2,
+        1
+      ],
+      "plaquettes": 10
+    },
+    {
+      "direction": 3,
+      "kind": "internal",
+      "offset": [
+        2,
+        1,
+        2,
+        1
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 0,
+      "kind": "boundary",
+      "offset": [
+        2,
+        1,
+        2,
+        2
+      ],
+      "plaquettes": 5
+    },
+    {
+      "direction": 1,
+      "kind": "internal",
+      "offset": [
+        2,
+        1,
+        2,
+        2
+      ],
+      "plaquettes": 4
+    },
+    {
+      "direction": 2,
+      "kind": "boundary",
+      "offset": [
+        2,
+        1,
+        2,
+        2
+      ],
+      "plaquettes": 11
+    },
+    {
+      "direction": 3,
+      "kind": "boundary",
+      "offset": [
+        2,
+        1,
+        2,
+        2
+      ],
+      "plaquettes": 15
+    },
+    {
+      "direction": 0,
+      "kind": "boundary",
+      "offset": [
+        2,
+        2,
+        0,
+        0
+      ],
+      "plaquettes": 2
+    },
+    {
+      "direction": 1,
+      "kind": "boundary",
+      "offset": [
+        2,
+        2,
+        0,
+        0
+      ],
+      "plaquettes": 6
+    },
+    {
+      "direction": 2,
+      "kind": "internal",
+      "offset": [
+        2,
+        2,
+        0,
+        0
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 3,
+      "kind": "internal",
+      "offset": [
+        2,
+        2,
+        0,
+        0
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 0,
+      "kind": "boundary",
+      "offset": [
+        2,
+        2,
+        0,
+        1
+      ],
+      "plaquettes": 3
+    },
+    {
+      "direction": 1,
+      "kind": "boundary",
+      "offset": [
+        2,
+        2,
+        0,
+        1
+      ],
+      "plaquettes": 7
+    },
+    {
+      "direction": 2,
+      "kind": "internal",
+      "offset": [
+        2,
+        2,
+        0,
+        1
+      ],
+      "plaquettes": 1
+    },
+    {
+      "direction": 3,
+      "kind": "internal",
+      "offset": [
+        2,
+        2,
+        0,
+        1
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 0,
+      "kind": "boundary",
+      "offset": [
+        2,
+        2,
+        0,
+        2
+      ],
+      "plaquettes": 4
+    },
+    {
+      "direction": 1,
+      "kind": "boundary",
+      "offset": [
+        2,
+        2,
+        0,
+        2
+      ],
+      "plaquettes": 8
+    },
+    {
+      "direction": 2,
+      "kind": "internal",
+      "offset": [
+        2,
+        2,
+        0,
+        2
+      ],
+      "plaquettes": 2
+    },
+    {
+      "direction": 3,
+      "kind": "boundary",
+      "offset": [
+        2,
+        2,
+        0,
+        2
+      ],
+      "plaquettes": 12
+    },
+    {
+      "direction": 0,
+      "kind": "boundary",
+      "offset": [
+        2,
+        2,
+        1,
+        0
+      ],
+      "plaquettes": 3
+    },
+    {
+      "direction": 1,
+      "kind": "boundary",
+      "offset": [
+        2,
+        2,
+        1,
+        0
+      ],
+      "plaquettes": 7
+    },
+    {
+      "direction": 2,
+      "kind": "internal",
+      "offset": [
+        2,
+        2,
+        1,
+        0
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 3,
+      "kind": "internal",
+      "offset": [
+        2,
+        2,
+        1,
+        0
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 0,
+      "kind": "boundary",
+      "offset": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "plaquettes": 4
+    },
+    {
+      "direction": 1,
+      "kind": "boundary",
+      "offset": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "plaquettes": 8
+    },
+    {
+      "direction": 2,
+      "kind": "internal",
+      "offset": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "plaquettes": 1
+    },
+    {
+      "direction": 3,
+      "kind": "internal",
+      "offset": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 0,
+      "kind": "boundary",
+      "offset": [
+        2,
+        2,
+        1,
+        2
+      ],
+      "plaquettes": 5
+    },
+    {
+      "direction": 1,
+      "kind": "boundary",
+      "offset": [
+        2,
+        2,
+        1,
+        2
+      ],
+      "plaquettes": 9
+    },
+    {
+      "direction": 2,
+      "kind": "internal",
+      "offset": [
+        2,
+        2,
+        1,
+        2
+      ],
+      "plaquettes": 2
+    },
+    {
+      "direction": 3,
+      "kind": "boundary",
+      "offset": [
+        2,
+        2,
+        1,
+        2
+      ],
+      "plaquettes": 15
+    },
+    {
+      "direction": 0,
+      "kind": "boundary",
+      "offset": [
+        2,
+        2,
+        2,
+        0
+      ],
+      "plaquettes": 4
+    },
+    {
+      "direction": 1,
+      "kind": "boundary",
+      "offset": [
+        2,
+        2,
+        2,
+        0
+      ],
+      "plaquettes": 8
+    },
+    {
+      "direction": 2,
+      "kind": "boundary",
+      "offset": [
+        2,
+        2,
+        2,
+        0
+      ],
+      "plaquettes": 12
+    },
+    {
+      "direction": 3,
+      "kind": "internal",
+      "offset": [
+        2,
+        2,
+        2,
+        0
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 0,
+      "kind": "boundary",
+      "offset": [
+        2,
+        2,
+        2,
+        1
+      ],
+      "plaquettes": 5
+    },
+    {
+      "direction": 1,
+      "kind": "boundary",
+      "offset": [
+        2,
+        2,
+        2,
+        1
+      ],
+      "plaquettes": 9
+    },
+    {
+      "direction": 2,
+      "kind": "boundary",
+      "offset": [
+        2,
+        2,
+        2,
+        1
+      ],
+      "plaquettes": 13
+    },
+    {
+      "direction": 3,
+      "kind": "internal",
+      "offset": [
+        2,
+        2,
+        2,
+        1
+      ],
+      "plaquettes": 0
+    },
+    {
+      "direction": 0,
+      "kind": "boundary",
+      "offset": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "plaquettes": 6
+    },
+    {
+      "direction": 1,
+      "kind": "boundary",
+      "offset": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "plaquettes": 10
+    },
+    {
+      "direction": 2,
+      "kind": "boundary",
+      "offset": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "plaquettes": 14
+    },
+    {
+      "direction": 3,
+      "kind": "boundary",
+      "offset": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "plaquettes": 18
+    }
+  ],
+  "relative_link_scalar_constant": 114,
+  "scope": "Exact noncommuting link-word identities for all original 324 links per cell. Analytic minimum identification is proved separately; no fine integration field is removed."
+}

@@ -1,0 +1,60 @@
+{
+  "task": "C14-wilson spatial scalar-kernel source continuation",
+  "human_operator": "Li Botao (lbotao399-stack)",
+  "author": "ChatGPT GPT-6 Astra Pro / quartic_full_space_review",
+  "date": "2026-11-24",
+  "timezone": "America/Los_Angeles",
+  "initial_canonical_input": "8316bf4e302d1e3c734f433907e174c983628666",
+  "subsequently_observed_canonical_input": "6ff25ddf413ac4525122118588276d11563001b6",
+  "pr93_scientific_input": "0990c20ef270141628cdc9ca697c9189cbf3075d",
+  "pr93_final_merged_input": "7431c81c973e0fd799c0b650ab99604ebf8bf0c6",
+  "live_issue": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/14",
+  "disjoint_issue_scopes": [
+    {
+      "issue": 90,
+      "scope": "temporal clover and curvature-dressed gluino source minors"
+    },
+    {
+      "issue": 91,
+      "scope": "mixed good/rough histories and scalar normalization"
+    }
+  ],
+  "sources": [
+    {
+      "local": "pr93_local_mass_sources.md",
+      "sha": "e6b20fe67c6b3eb77cd533cd5a42bbae62d88544",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0990c20ef270141628cdc9ca697c9189cbf3075d/n1/research/intrinsic_covariance_20261125/local_mass_sources.md"
+    },
+    {
+      "local": "pr93_mass_source_scope_review.md",
+      "sha": "982d5903b7f56336d99625e2e8771f666948e48d",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0990c20ef270141628cdc9ca697c9189cbf3075d/n1/research/intrinsic_covariance_20261125/reviews/mass_source_scope_review.md"
+    },
+    {
+      "local": "physical_resolution_transfer_bound.md",
+      "sha": "f80e63cbe3f457d5cfd8ad9bb3bb58cbdbe28d77",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/sources/physical_resolution_transfer_bound.md"
+    },
+    {
+      "local": "mass_convexity.md",
+      "sha": "fff2a65b9b06e07de6a0fae4e316beab04e764ea",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/437bce05fdfb2d49052d14d78b1ffa0555028145/n1/research/team_20261124/b08/mass_convexity.md"
+    },
+    {
+      "local": "all_slab_majorana_transfer.md",
+      "sha": "e43f6139774cd87ca54f764fa8f9705667c8726c",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/continuum_20261124/all_slab_majorana_transfer.md"
+    },
+    {
+      "local": "source_transfer_theorem.md",
+      "sha": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/source_transfer_theorem.md"
+    },
+    {
+      "local": "canonical_source_metric.md",
+      "sha": "91f50ab3b1ba57f35e02bda2ca5e8f23baaf2db9",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ab7d5c1ea7550aa66f78f729cc6800caf2927723/n1/research/team_20261124/c14/canonical_source_metric_20261125/proof.md"
+    }
+  ],
+  "scope": "Physical same-denominator spatial scalar kernels with sharp determinant coefficients, arbitrary full-spinor spatial quadratic kernels with trace-norm bounds, all degrees and time words, plus established individually slice-physical linear sources; no C14 closure."
+}

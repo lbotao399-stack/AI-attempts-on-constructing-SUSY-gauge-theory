@@ -1,0 +1,2064 @@
+{
+  "schema_version": 1,
+  "task_id": "october-pure-reproduction",
+  "issue": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/112",
+  "human_operator": "Li Botao",
+  "project_input_commit": "682f6360f0271a86f725d44f710d76970e974520",
+  "source": {
+    "review_repository": "yang-mills-group/YM",
+    "review_commit": "b379615f559643d30b49fb2e05e1efb83d755fc8",
+    "review_relative_root": "submissions/openai-20261028",
+    "original_repository": "yang-mills-group/OpenAI-YM-20261028",
+    "original_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+    "mathlib_revision": "81a5d257c8e410db227a6665ed08f64fea08e997"
+  },
+  "author": "ChatGPT, GPT-6 Astra Pro, /root",
+  "scope": {
+    "description": "Actual Work.B02 norm derivative and all-order regularity for the same complete-word Spread, retaining full Gram norms and all raw label tuples. Full direct Analysis and Slab proofs, local buffer constants, all-exterior scalar derivative, dense-word remainder, noncircular regularity bootstrap and both Looms uses.",
+    "not_claimed": [
+      "Full transitive analytic reproduction",
+      "A proof of AllCopy or the upstream kernel-derivative producer",
+      "Boundary/contact extension or width derivatives",
+      "Lean elaboration or kernel verification by the registry",
+      "A physical field or label-component truncation"
+    ],
+    "declaration_identity": "Exact source-relative file, literal token, declaration kind and line; no namespace elaboration.",
+    "status_definition": "Direct reading records bounded source proof inspection, not all transitive reproduction. Native position basis and broad library operations retain their precise contracts. Supplier references are manually inspected and only their endpoints are checked mechanically.",
+    "analytic_frontier": [
+      "AllCopy from original slabs and its remaining mixed-cell producer",
+      "Production of the all-exterior P.Derivatives T kernels for the original and character tables",
+      "Original Gram completion and Hilbert/continuous-linear-map library",
+      "Native complete position basis and finite-dimensional map adapters, retained without physical component expansion",
+      "General scalar mean-value and smoothness library"
+    ]
+  },
+  "files": [
+    {
+      "path": "submission/YM/Work/B02.lean",
+      "archive_path": "YM/Work/B02.lean",
+      "sha256": "2a9a01c536b6ba9433f7f8d870c9c3b7bcecd64993b9e1b9710305d8a70ed555",
+      "source_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Work/B02.lean",
+      "declarations": [
+        {
+          "kind": "theorem",
+          "token": "answer",
+          "line": 17,
+          "id": "submission/YM/Work/B02.lean::answer",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_source_proof_read_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        }
+      ]
+    },
+    {
+      "path": "submission/YM/Work/B02/Analysis.lean",
+      "archive_path": "YM/Work/B02/Analysis.lean",
+      "sha256": "a89ef27ad74644cf4d65da5facd9e0e48b10a56cdeb28a6f6cf6ca4047f367e4",
+      "source_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Work/B02/Analysis.lean",
+      "declarations": [
+        {
+          "kind": "def",
+          "token": "observe",
+          "line": 26,
+          "id": "submission/YM/Work/B02/Analysis.lean::observe",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "observe_apply",
+          "line": 29,
+          "id": "submission/YM/Work/B02/Analysis.lean::observe_apply",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_source_proof_read_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "observe_add_left",
+          "line": 31,
+          "id": "submission/YM/Work/B02/Analysis.lean::observe_add_left",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_source_proof_read_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "observe_add_right",
+          "line": 36,
+          "id": "submission/YM/Work/B02/Analysis.lean::observe_add_right",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_source_proof_read_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "observe_smul_left",
+          "line": 41,
+          "id": "submission/YM/Work/B02/Analysis.lean::observe_smul_left",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_source_proof_read_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "observe_smul_right",
+          "line": 46,
+          "id": "submission/YM/Work/B02/Analysis.lean::observe_smul_right",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_source_proof_read_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "observe_zero_left",
+          "line": 51,
+          "id": "submission/YM/Work/B02/Analysis.lean::observe_zero_left",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_source_proof_read_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "observe_zero_right",
+          "line": 55,
+          "id": "submission/YM/Work/B02/Analysis.lean::observe_zero_right",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_source_proof_read_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "observe_norm_le",
+          "line": 59,
+          "id": "submission/YM/Work/B02/Analysis.lean::observe_norm_le",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_source_proof_read_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "norm_le_of_stem_bounds",
+          "line": 72,
+          "id": "submission/YM/Work/B02/Analysis.lean::norm_le_of_stem_bounds",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_source_proof_read_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "stem_derivs",
+          "line": 97,
+          "id": "submission/YM/Work/B02/Analysis.lean::stem_derivs",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_source_proof_read_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "norm_remainder",
+          "line": 134,
+          "id": "submission/YM/Work/B02/Analysis.lean::norm_remainder",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_source_proof_read_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "continuousAt_of_plant_derivs",
+          "line": 157,
+          "id": "submission/YM/Work/B02/Analysis.lean::continuousAt_of_plant_derivs",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_source_proof_read_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "hasFDerivAt_of_plant_derivs",
+          "line": 176,
+          "id": "submission/YM/Work/B02/Analysis.lean::hasFDerivAt_of_plant_derivs",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_source_proof_read_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        }
+      ]
+    },
+    {
+      "path": "submission/YM/Work/B02/Slab.lean",
+      "archive_path": "YM/Work/B02/Slab.lean",
+      "sha256": "61679472af02a7480f8bcde8f9670370cc758d0bae24a871bb5e1de59cde699e",
+      "source_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Work/B02/Slab.lean",
+      "declarations": [
+        {
+          "kind": "def",
+          "token": "region",
+          "line": 30,
+          "id": "submission/YM/Work/B02/Slab.lean::region",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "in_region",
+          "line": 33,
+          "id": "submission/YM/Work/B02/Slab.lean::in_region",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_source_proof_read_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "region_open",
+          "line": 51,
+          "id": "submission/YM/Work/B02/Slab.lean::region_open",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_source_proof_read_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "realize_spaced",
+          "line": 60,
+          "id": "submission/YM/Work/B02/Slab.lean::realize_spaced",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_source_proof_read_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "buffer_near",
+          "line": 74,
+          "id": "submission/YM/Work/B02/Slab.lean::buffer_near",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_source_proof_read_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "place_bound",
+          "line": 102,
+          "id": "submission/YM/Work/B02/Slab.lean::place_bound",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_source_proof_read_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "def",
+          "token": "nextToken",
+          "line": 124,
+          "id": "submission/YM/Work/B02/Slab.lean::nextToken",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "def",
+          "token": "nextLabels",
+          "line": 127,
+          "id": "submission/YM/Work/B02/Slab.lean::nextLabels",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "def",
+          "token": "columns",
+          "line": 132,
+          "id": "submission/YM/Work/B02/Slab.lean::columns",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "columns_eq",
+          "line": 135,
+          "id": "submission/YM/Work/B02/Slab.lean::columns_eq",
+          "inspection": "imported_contract_read_body_not_fully_expanded",
+          "proof_status": "explicit_native_or_analytic_boundary_not_expanded_in_this_unit",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "def",
+          "token": "columnD",
+          "line": 148,
+          "id": "submission/YM/Work/B02/Slab.lean::columnD",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "columnD_column",
+          "line": 153,
+          "id": "submission/YM/Work/B02/Slab.lean::columnD_column",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_source_proof_read_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "columnD_bound",
+          "line": 160,
+          "id": "submission/YM/Work/B02/Slab.lean::columnD_bound",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_source_proof_read_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "raw_slot",
+          "line": 177,
+          "id": "submission/YM/Work/B02/Slab.lean::raw_slot",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_source_proof_read_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "def",
+          "token": "headPoints",
+          "line": 206,
+          "id": "submission/YM/Work/B02/Slab.lean::headPoints",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "realize_headPoints",
+          "line": 209,
+          "id": "submission/YM/Work/B02/Slab.lean::realize_headPoints",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_source_proof_read_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "def",
+          "token": "headL",
+          "line": 218,
+          "id": "submission/YM/Work/B02/Slab.lean::headL",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "headPoints_deriv",
+          "line": 232,
+          "id": "submission/YM/Work/B02/Slab.lean::headPoints_deriv",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_source_proof_read_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "headL_column",
+          "line": 244,
+          "id": "submission/YM/Work/B02/Slab.lean::headL_column",
+          "inspection": "imported_contract_read_body_not_fully_expanded",
+          "proof_status": "explicit_native_or_analytic_boundary_not_expanded_in_this_unit",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "nextLabels_append",
+          "line": 260,
+          "id": "submission/YM/Work/B02/Slab.lean::nextLabels_append",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_source_proof_read_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "def",
+          "token": "exteriorWord",
+          "line": 278,
+          "id": "submission/YM/Work/B02/Slab.lean::exteriorWord",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "observed_placement",
+          "line": 281,
+          "id": "submission/YM/Work/B02/Slab.lean::observed_placement",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_source_proof_read_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "plant_deriv",
+          "line": 307,
+          "id": "submission/YM/Work/B02/Slab.lean::plant_deriv",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_source_proof_read_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "columnD_contDiff",
+          "line": 347,
+          "id": "submission/YM/Work/B02/Slab.lean::columnD_contDiff",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_source_proof_read_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "cont_place",
+          "line": 362,
+          "id": "submission/YM/Work/B02/Slab.lean::cont_place",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_source_proof_read_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "deriv_place",
+          "line": 369,
+          "id": "submission/YM/Work/B02/Slab.lean::deriv_place",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_source_proof_read_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "smooth_place",
+          "line": 379,
+          "id": "submission/YM/Work/B02/Slab.lean::smooth_place",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_source_proof_read_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        }
+      ]
+    },
+    {
+      "path": "submission/YM/Hilbert/Kolmogorov.lean",
+      "archive_path": "YM/Hilbert/Kolmogorov.lean",
+      "sha256": "60eecc122617b3e83ddee24409767848546f45340346d2ab65e956a4ec80f980",
+      "source_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Hilbert/Kolmogorov.lean",
+      "declarations": [
+        {
+          "kind": "structure",
+          "token": "Hilbert",
+          "line": 19,
+          "id": "submission/YM/Hilbert/Kolmogorov.lean::Hilbert",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "abbrev",
+          "token": "Op",
+          "line": 28,
+          "id": "submission/YM/Hilbert/Kolmogorov.lean::Op",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "structure",
+          "token": "Gram",
+          "line": 34,
+          "id": "submission/YM/Hilbert/Kolmogorov.lean::Gram",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "def",
+          "token": "stems",
+          "line": 97,
+          "id": "submission/YM/Hilbert/Kolmogorov.lean::stems",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "lemma",
+          "token": "whole",
+          "line": 99,
+          "id": "submission/YM/Hilbert/Kolmogorov.lean::whole",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_source_proof_read_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        }
+      ]
+    },
+    {
+      "path": "submission/YM/Space/Configurations.lean",
+      "archive_path": "YM/Space/Configurations.lean",
+      "sha256": "fe1c94f9ae1c5f5b41a6551bb258c4f7dff03579fe089c1c3c55233fc1b1a8e0",
+      "source_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Space/Configurations.lean",
+      "declarations": [
+        {
+          "kind": "abbrev",
+          "token": "E4",
+          "line": 24,
+          "id": "submission/YM/Space/Configurations.lean::E4",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "def",
+          "token": "cubedist",
+          "line": 51,
+          "id": "submission/YM/Space/Configurations.lean::cubedist",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "continuous_cubedist",
+          "line": 53,
+          "id": "submission/YM/Space/Configurations.lean::continuous_cubedist",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_source_proof_read_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "abbrev",
+          "token": "Points",
+          "line": 56,
+          "id": "submission/YM/Space/Configurations.lean::Points",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "def",
+          "token": "points",
+          "line": 59,
+          "id": "submission/YM/Space/Configurations.lean::points",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "def",
+          "token": "conf",
+          "line": 63,
+          "id": "submission/YM/Space/Configurations.lean::conf",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "def",
+          "token": "spaced",
+          "line": 70,
+          "id": "submission/YM/Space/Configurations.lean::spaced",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "conf_open",
+          "line": 83,
+          "id": "submission/YM/Space/Configurations.lean::conf_open",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_source_proof_read_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "def",
+          "token": "flatten",
+          "line": 133,
+          "id": "submission/YM/Space/Configurations.lean::flatten",
+          "inspection": "imported_contract_read_body_not_fully_expanded",
+          "proof_status": "explicit_native_or_analytic_boundary_not_expanded_in_this_unit",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        }
+      ]
+    },
+    {
+      "path": "submission/YM/Space/Index.lean",
+      "archive_path": "YM/Space/Index.lean",
+      "sha256": "49779c79540a93832f2bf2beffeb17a993f2a1d7439c16cdbf66b2d5dc2778ad",
+      "source_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Space/Index.lean",
+      "declarations": [
+        {
+          "kind": "abbrev",
+          "token": "Axis",
+          "line": 18,
+          "id": "submission/YM/Space/Index.lean::Axis",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "abbrev",
+          "token": "timeAxis",
+          "line": 20,
+          "id": "submission/YM/Space/Index.lean::timeAxis",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        }
+      ]
+    },
+    {
+      "path": "submission/YM/Euclid/Differential.lean",
+      "archive_path": "YM/Euclid/Differential.lean",
+      "sha256": "1c0dea98f5dcd9354d5f1d3a18e0ea5ccf71d53458d2fdd8df18e28ea3a2409a",
+      "source_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Euclid/Differential.lean",
+      "declarations": [
+        {
+          "kind": "structure",
+          "token": "DiffPlan",
+          "line": 20,
+          "id": "submission/YM/Euclid/Differential.lean::DiffPlan",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "def",
+          "token": "direction",
+          "line": 29,
+          "id": "submission/YM/Euclid/Differential.lean::direction",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "def",
+          "token": "gradient",
+          "line": 31,
+          "id": "submission/YM/Euclid/Differential.lean::gradient",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "def",
+          "token": "arrangeL",
+          "line": 33,
+          "id": "submission/YM/Euclid/Differential.lean::arrangeL",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "directed",
+          "line": 38,
+          "id": "submission/YM/Euclid/Differential.lean::directed",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_source_proof_read_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "arranged",
+          "line": 44,
+          "id": "submission/YM/Euclid/Differential.lean::arranged",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_source_proof_read_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "placement",
+          "line": 47,
+          "id": "submission/YM/Euclid/Differential.lean::placement",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_source_proof_read_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "structure",
+          "token": "Derivatives",
+          "line": 61,
+          "id": "submission/YM/Euclid/Differential.lean::Derivatives",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "lemma",
+          "token": "swap_fix",
+          "line": 102,
+          "id": "submission/YM/Euclid/Differential.lean::swap_fix",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_source_proof_read_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "derivative_slot",
+          "line": 118,
+          "id": "submission/YM/Euclid/Differential.lean::derivative_slot",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_source_proof_read_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        }
+      ]
+    },
+    {
+      "path": "submission/YM/Euclid/Lift.lean",
+      "archive_path": "YM/Euclid/Lift.lean",
+      "sha256": "64eaa79b9e7b4b0180384f9af8504916a822b6bae0998eab35f5eef008c2a1de",
+      "source_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Euclid/Lift.lean",
+      "declarations": [
+        {
+          "kind": "def",
+          "token": "respects",
+          "line": 20,
+          "id": "submission/YM/Euclid/Lift.lean::respects",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "agrees",
+          "line": 22,
+          "id": "submission/YM/Euclid/Lift.lean::agrees",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_source_proof_read_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "def",
+          "token": "classMoment",
+          "line": 58,
+          "id": "submission/YM/Euclid/Lift.lean::classMoment",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "class_agrees",
+          "line": 61,
+          "id": "submission/YM/Euclid/Lift.lean::class_agrees",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_source_proof_read_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "abbrev",
+          "token": "Tag",
+          "line": 66,
+          "id": "submission/YM/Euclid/Lift.lean::Tag",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "abbrev",
+          "token": "classTokens",
+          "line": 67,
+          "id": "submission/YM/Euclid/Lift.lean::classTokens",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "def",
+          "token": "useAt",
+          "line": 69,
+          "id": "submission/YM/Euclid/Lift.lean::useAt",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "at_project",
+          "line": 71,
+          "id": "submission/YM/Euclid/Lift.lean::at_project",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_source_proof_read_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "class_perm",
+          "line": 108,
+          "id": "submission/YM/Euclid/Lift.lean::class_perm",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_source_proof_read_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "class_smooth",
+          "line": 113,
+          "id": "submission/YM/Euclid/Lift.lean::class_smooth",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_source_proof_read_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        }
+      ]
+    },
+    {
+      "path": "submission/YM/Euclid/Null.lean",
+      "archive_path": "YM/Euclid/Null.lean",
+      "sha256": "287f1914a69c27519036b9d51395aa0fe1f0899b9d7b0e8699cbfbd5110bfa1a",
+      "source_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Euclid/Null.lean",
+      "declarations": [
+        {
+          "kind": "structure",
+          "token": "Exterior",
+          "line": 22,
+          "id": "submission/YM/Euclid/Null.lean::Exterior",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "def",
+          "token": "replies",
+          "line": 31,
+          "id": "submission/YM/Euclid/Null.lean::replies",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "def",
+          "token": "null",
+          "line": 34,
+          "id": "submission/YM/Euclid/Null.lean::null",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "criterion",
+          "line": 36,
+          "id": "submission/YM/Euclid/Null.lean::criterion",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_source_proof_read_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "lemma",
+          "token": "same_place",
+          "line": 44,
+          "id": "submission/YM/Euclid/Null.lean::same_place",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_source_proof_read_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "lemma",
+          "token": "each_place",
+          "line": 51,
+          "id": "submission/YM/Euclid/Null.lean::each_place",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_source_proof_read_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "abbrev",
+          "token": "Field",
+          "line": 74,
+          "id": "submission/YM/Euclid/Null.lean::Field",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "abbrev",
+          "token": "project",
+          "line": 75,
+          "id": "submission/YM/Euclid/Null.lean::project",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "def",
+          "token": "representative",
+          "line": 87,
+          "id": "submission/YM/Euclid/Null.lean::representative",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "rep",
+          "line": 90,
+          "id": "submission/YM/Euclid/Null.lean::rep",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_source_proof_read_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        }
+      ]
+    },
+    {
+      "path": "submission/YM/OS/Slabs.lean",
+      "archive_path": "YM/OS/Slabs.lean",
+      "sha256": "20124ccd750b4629af29d88044d7646173acc37ae9fc9130ee0b677e7ffe4093",
+      "source_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/OS/Slabs.lean",
+      "declarations": [
+        {
+          "kind": "def",
+          "token": "Slab",
+          "line": 19,
+          "id": "submission/YM/OS/Slabs.lean::Slab",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "def",
+          "token": "buffer",
+          "line": 21,
+          "id": "submission/YM/OS/Slabs.lean::buffer",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "def",
+          "token": "raised",
+          "line": 24,
+          "id": "submission/YM/OS/Slabs.lean::raised",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "def",
+          "token": "linked",
+          "line": 26,
+          "id": "submission/YM/OS/Slabs.lean::linked",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "def",
+          "token": "constrained",
+          "line": 31,
+          "id": "submission/YM/OS/Slabs.lean::constrained",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "lemma",
+          "token": "appendsFuture",
+          "line": 35,
+          "id": "submission/YM/OS/Slabs.lean::appendsFuture",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_source_proof_read_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "def",
+          "token": "entering",
+          "line": 79,
+          "id": "submission/YM/OS/Slabs.lean::entering",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "structure",
+          "token": "Spread",
+          "line": 101,
+          "id": "submission/YM/OS/Slabs.lean::Spread",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "def",
+          "token": "radius",
+          "line": 109,
+          "id": "submission/YM/OS/Slabs.lean::radius",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "def",
+          "token": "AllCopy",
+          "line": 111,
+          "id": "submission/YM/OS/Slabs.lean::AllCopy",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "lemma",
+          "token": "blank",
+          "line": 115,
+          "id": "submission/YM/OS/Slabs.lean::blank",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_source_proof_read_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "structure",
+          "token": "Laws",
+          "line": 153,
+          "id": "submission/YM/OS/Slabs.lean::Laws",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        }
+      ]
+    },
+    {
+      "path": "submission/YM/OS/Halves.lean",
+      "archive_path": "YM/OS/Halves.lean",
+      "sha256": "ceed208cf18b280d3e4f637d91d04ce2428fedd91f0832f472dba3ab7511ce84",
+      "source_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/OS/Halves.lean",
+      "declarations": [
+        {
+          "kind": "lemma",
+          "token": "affordable",
+          "line": 97,
+          "id": "submission/YM/OS/Halves.lean::affordable",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_source_proof_read_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        }
+      ]
+    },
+    {
+      "path": "submission/YM/OS/Dynamics.lean",
+      "archive_path": "YM/OS/Dynamics.lean",
+      "sha256": "2c5d6843f8f7bb7cc9ea313ca71aeb2aedb7c4fad6a13be886a3b2f1377910b2",
+      "source_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/OS/Dynamics.lean",
+      "declarations": [
+        {
+          "kind": "structure",
+          "token": "Chamber",
+          "line": 57,
+          "id": "submission/YM/OS/Dynamics.lean::Chamber",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        }
+      ]
+    },
+    {
+      "path": "submission/YM/OS/Schwinger.lean",
+      "archive_path": "YM/OS/Schwinger.lean",
+      "sha256": "3c7aba64e030ee20a3c65c23b135ae787e28a968101f39959b8c25438041c855",
+      "source_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/OS/Schwinger.lean",
+      "declarations": [
+        {
+          "kind": "abbrev",
+          "token": "Schwinger",
+          "line": 80,
+          "id": "submission/YM/OS/Schwinger.lean::Schwinger",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        }
+      ]
+    },
+    {
+      "path": "submission/YM/Euclid/Words.lean",
+      "archive_path": "YM/Euclid/Words.lean",
+      "sha256": "91d0f6b00a2a5272da45c204376e6a830916a58f57f138ec4aa5b3fcd7fd9bd9",
+      "source_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Euclid/Words.lean",
+      "declarations": [
+        {
+          "kind": "abbrev",
+          "token": "Plant",
+          "line": 20,
+          "id": "submission/YM/Euclid/Words.lean::Plant",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "abbrev",
+          "token": "Word",
+          "line": 21,
+          "id": "submission/YM/Euclid/Words.lean::Word",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "def",
+          "token": "positions",
+          "line": 27,
+          "id": "submission/YM/Euclid/Words.lean::positions",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "def",
+          "token": "tokens",
+          "line": 28,
+          "id": "submission/YM/Euclid/Words.lean::tokens",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "def",
+          "token": "realize",
+          "line": 30,
+          "id": "submission/YM/Euclid/Words.lean::realize",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "rebuilt",
+          "line": 32,
+          "id": "submission/YM/Euclid/Words.lean::rebuilt",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_source_proof_read_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "def",
+          "token": "distinct",
+          "line": 34,
+          "id": "submission/YM/Euclid/Words.lean::distinct",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "locations",
+          "line": 39,
+          "id": "submission/YM/Euclid/Words.lean::locations",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_source_proof_read_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "realized",
+          "line": 45,
+          "id": "submission/YM/Euclid/Words.lean::realized",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_source_proof_read_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "def",
+          "token": "carry",
+          "line": 49,
+          "id": "submission/YM/Euclid/Words.lean::carry",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "def",
+          "token": "Positive",
+          "line": 58,
+          "id": "submission/YM/Euclid/Words.lean::Positive",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "def",
+          "token": "reflect",
+          "line": 64,
+          "id": "submission/YM/Euclid/Words.lean::reflect",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "reflectedPoint",
+          "line": 66,
+          "id": "submission/YM/Euclid/Words.lean::reflectedPoint",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_source_proof_read_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "strictly",
+          "line": 70,
+          "id": "submission/YM/Euclid/Words.lean::strictly",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_source_proof_read_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "reflects",
+          "line": 75,
+          "id": "submission/YM/Euclid/Words.lean::reflects",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_source_proof_read_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "twoSides",
+          "line": 80,
+          "id": "submission/YM/Euclid/Words.lean::twoSides",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_source_proof_read_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "def",
+          "token": "expect",
+          "line": 93,
+          "id": "submission/YM/Euclid/Words.lean::expect",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "lemma",
+          "token": "readCast",
+          "line": 95,
+          "id": "submission/YM/Euclid/Words.lean::readCast",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_source_proof_read_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "readAt",
+          "line": 103,
+          "id": "submission/YM/Euclid/Words.lean::readAt",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_source_proof_read_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "order",
+          "line": 107,
+          "id": "submission/YM/Euclid/Words.lean::order",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_source_proof_read_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "def",
+          "token": "gram",
+          "line": 119,
+          "id": "submission/YM/Euclid/Words.lean::gram",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "structure",
+          "token": "Hierarchy",
+          "line": 141,
+          "id": "submission/YM/Euclid/Words.lean::Hierarchy",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        }
+      ]
+    },
+    {
+      "path": "submission/YM/Euclid/Table.lean",
+      "archive_path": "YM/Euclid/Table.lean",
+      "sha256": "4aa0a8c1b530b627c005ee629ff0a40c96d0169e27102bffc2dc14378fc6bc3e",
+      "source_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Euclid/Table.lean",
+      "declarations": [
+        {
+          "kind": "def",
+          "token": "rearrange",
+          "line": 27,
+          "id": "submission/YM/Euclid/Table.lean::rearrange",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "rearrange_in",
+          "line": 41,
+          "id": "submission/YM/Euclid/Table.lean::rearrange_in",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_source_proof_read_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "def",
+          "token": "read",
+          "line": 63,
+          "id": "submission/YM/Euclid/Table.lean::read",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "structure",
+          "token": "Symmetric",
+          "line": 71,
+          "id": "submission/YM/Euclid/Table.lean::Symmetric",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "structure",
+          "token": "Smooth",
+          "line": 88,
+          "id": "submission/YM/Euclid/Table.lean::Smooth",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "smooth_read",
+          "line": 91,
+          "id": "submission/YM/Euclid/Table.lean::smooth_read",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_source_proof_read_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        }
+      ]
+    },
+    {
+      "path": "submission/YM/Analysis/SmoothJets.lean",
+      "archive_path": "YM/Analysis/SmoothJets.lean",
+      "sha256": "f29b486299f3a7a003973eef531a3fcae5f0d61e89530702644b5f79e674326d",
+      "source_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Analysis/SmoothJets.lean",
+      "declarations": [
+        {
+          "kind": "def",
+          "token": "D",
+          "line": 22,
+          "id": "submission/YM/Analysis/SmoothJets.lean::D",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "GermD",
+          "line": 51,
+          "id": "submission/YM/Analysis/SmoothJets.lean::GermD",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_source_proof_read_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        }
+      ]
+    },
+    {
+      "path": "submission/YM/Bid/Phase.lean",
+      "archive_path": "YM/Bid/Phase.lean",
+      "sha256": "29ee3d324c1b363bf142101e7a615dff601ce09edb1b820ff1af352855b787d2",
+      "source_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Bid/Phase.lean",
+      "declarations": [
+        {
+          "kind": "def",
+          "token": "B02",
+          "line": 35,
+          "id": "submission/YM/Bid/Phase.lean::B02",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "def",
+          "token": "B13",
+          "line": 111,
+          "id": "submission/YM/Bid/Phase.lean::B13",
+          "inspection": "imported_contract_read_body_not_fully_expanded",
+          "proof_status": "explicit_native_or_analytic_boundary_not_expanded_in_this_unit",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        }
+      ]
+    },
+    {
+      "path": "submission/YM/Bid/Market.lean",
+      "archive_path": "YM/Bid/Market.lean",
+      "sha256": "3b31aae254dd84d89b70ee68123a171a2b122baf71cb65f4601dcff397169160",
+      "source_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Bid/Market.lean",
+      "declarations": [
+        {
+          "kind": "lemma",
+          "token": "Looms",
+          "line": 10,
+          "id": "submission/YM/Bid/Market.lean::Looms",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_source_proof_read_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        }
+      ]
+    },
+    {
+      "path": "submission/YM/Org/Phase.lean",
+      "archive_path": "YM/Org/Phase.lean",
+      "sha256": "33fc37dd96947971e429798c767bd40ea72450898564bad408a83468a98b8151",
+      "source_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Org/Phase.lean",
+      "declarations": [
+        {
+          "kind": "structure",
+          "token": "Scripts",
+          "line": 25,
+          "id": "submission/YM/Org/Phase.lean::Scripts",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "structure",
+          "token": "Vendor",
+          "line": 34,
+          "id": "submission/YM/Org/Phase.lean::Vendor",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "structure",
+          "token": "Loom",
+          "line": 50,
+          "id": "submission/YM/Org/Phase.lean::Loom",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "lemma",
+          "token": "cleanse",
+          "line": 60,
+          "id": "submission/YM/Org/Phase.lean::cleanse",
+          "inspection": "imported_contract_read_body_not_fully_expanded",
+          "proof_status": "explicit_native_or_analytic_boundary_not_expanded_in_this_unit",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        }
+      ]
+    },
+    {
+      "path": "submission/YM/Next/PHASE/Assembly.lean",
+      "archive_path": "YM/Next/PHASE/Assembly.lean",
+      "sha256": "5854ccbec87f0bc7f4804b3d3b58acd9e17ba5405a1b5be92ce653376c3f5d08",
+      "source_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Next/PHASE/Assembly.lean",
+      "declarations": [
+        {
+          "kind": "theorem",
+          "token": "vacuum",
+          "line": 69,
+          "id": "submission/YM/Next/PHASE/Assembly.lean::vacuum",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_source_proof_read_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "material",
+          "line": 82,
+          "id": "submission/YM/Next/PHASE/Assembly.lean::material",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_source_proof_read_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        }
+      ]
+    }
+  ],
+  "supplier_edges": [
+    {
+      "consumer": "submission/YM/Work/B02/Analysis.lean::observe_apply",
+      "supplier": "submission/YM/Work/B02/Analysis.lean::observe",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Analysis.lean::observe_add_left",
+      "supplier": "submission/YM/Work/B02/Analysis.lean::observe_apply",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Analysis.lean::observe_add_right",
+      "supplier": "submission/YM/Work/B02/Analysis.lean::observe_apply",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Analysis.lean::observe_smul_left",
+      "supplier": "submission/YM/Work/B02/Analysis.lean::observe_apply",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Analysis.lean::observe_smul_right",
+      "supplier": "submission/YM/Work/B02/Analysis.lean::observe_apply",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Analysis.lean::observe_zero_left",
+      "supplier": "submission/YM/Work/B02/Analysis.lean::observe_apply",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Analysis.lean::observe_zero_right",
+      "supplier": "submission/YM/Work/B02/Analysis.lean::observe_apply",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Analysis.lean::observe_norm_le",
+      "supplier": "submission/YM/Work/B02/Analysis.lean::observe_apply",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Analysis.lean::norm_le_of_stem_bounds",
+      "supplier": "submission/YM/Hilbert/Kolmogorov.lean::whole",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Analysis.lean::norm_le_of_stem_bounds",
+      "supplier": "submission/YM/Work/B02/Analysis.lean::observe",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Analysis.lean::stem_derivs",
+      "supplier": "submission/YM/Work/B02/Analysis.lean::observe_add_left",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Analysis.lean::stem_derivs",
+      "supplier": "submission/YM/Work/B02/Analysis.lean::observe_add_right",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Analysis.lean::stem_derivs",
+      "supplier": "submission/YM/Work/B02/Analysis.lean::observe_smul_left",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Analysis.lean::stem_derivs",
+      "supplier": "submission/YM/Work/B02/Analysis.lean::observe_smul_right",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Analysis.lean::stem_derivs",
+      "supplier": "submission/YM/Work/B02/Analysis.lean::observe_zero_left",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Analysis.lean::stem_derivs",
+      "supplier": "submission/YM/Work/B02/Analysis.lean::observe_zero_right",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Analysis.lean::stem_derivs",
+      "supplier": "submission/YM/Hilbert/Kolmogorov.lean::stems",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Analysis.lean::norm_remainder",
+      "supplier": "submission/YM/Work/B02/Analysis.lean::norm_le_of_stem_bounds",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Analysis.lean::norm_remainder",
+      "supplier": "submission/YM/Work/B02/Analysis.lean::stem_derivs",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Analysis.lean::norm_remainder",
+      "supplier": "submission/YM/Work/B02/Analysis.lean::observe_norm_le",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Analysis.lean::continuousAt_of_plant_derivs",
+      "supplier": "submission/YM/Work/B02/Analysis.lean::norm_remainder",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Analysis.lean::hasFDerivAt_of_plant_derivs",
+      "supplier": "submission/YM/Work/B02/Analysis.lean::norm_remainder",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Slab.lean::region",
+      "supplier": "submission/YM/Space/Configurations.lean::conf",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Slab.lean::in_region",
+      "supplier": "submission/YM/Work/B02/Slab.lean::region",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Slab.lean::in_region",
+      "supplier": "submission/YM/OS/Slabs.lean::Slab",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Slab.lean::in_region",
+      "supplier": "submission/YM/Euclid/Words.lean::realized",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Slab.lean::region_open",
+      "supplier": "submission/YM/Space/Configurations.lean::conf_open",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Slab.lean::realize_spaced",
+      "supplier": "submission/YM/Space/Configurations.lean::spaced",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Slab.lean::realize_spaced",
+      "supplier": "submission/YM/Euclid/Words.lean::realize",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Slab.lean::buffer_near",
+      "supplier": "submission/YM/Work/B02/Slab.lean::realize_spaced",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Slab.lean::buffer_near",
+      "supplier": "submission/YM/Space/Configurations.lean::continuous_cubedist",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Slab.lean::place_bound",
+      "supplier": "submission/YM/OS/Halves.lean::affordable",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Slab.lean::place_bound",
+      "supplier": "submission/YM/OS/Slabs.lean::AllCopy",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Slab.lean::place_bound",
+      "supplier": "submission/YM/OS/Slabs.lean::radius",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Slab.lean::place_bound",
+      "supplier": "submission/YM/Work/B02/Slab.lean::buffer_near",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Slab.lean::place_bound",
+      "supplier": "submission/YM/Work/B02/Slab.lean::region_open",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Slab.lean::nextToken",
+      "supplier": "submission/YM/Euclid/Differential.lean::DiffPlan",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Slab.lean::nextToken",
+      "supplier": "submission/YM/Euclid/Null.lean::representative",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Slab.lean::nextToken",
+      "supplier": "submission/YM/Euclid/Null.lean::project",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Slab.lean::nextLabels",
+      "supplier": "submission/YM/Work/B02/Slab.lean::nextToken",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Slab.lean::columns",
+      "supplier": "submission/YM/Space/Configurations.lean::flatten",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Slab.lean::columns_eq",
+      "supplier": "submission/YM/Work/B02/Slab.lean::columns",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Slab.lean::columns_eq",
+      "supplier": "submission/YM/Euclid/Differential.lean::direction",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Slab.lean::columnD",
+      "supplier": "submission/YM/Work/B02/Slab.lean::nextLabels",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Slab.lean::columnD",
+      "supplier": "submission/YM/Work/B02/Slab.lean::columns",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Slab.lean::columnD_column",
+      "supplier": "submission/YM/Work/B02/Slab.lean::columnD",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Slab.lean::columnD_column",
+      "supplier": "submission/YM/Work/B02/Slab.lean::columns_eq",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Slab.lean::columnD_bound",
+      "supplier": "submission/YM/Work/B02/Slab.lean::place_bound",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Slab.lean::columnD_bound",
+      "supplier": "submission/YM/Work/B02/Slab.lean::columnD",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Slab.lean::raw_slot",
+      "supplier": "submission/YM/Euclid/Differential.lean::derivative_slot",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Slab.lean::raw_slot",
+      "supplier": "submission/YM/Euclid/Lift.lean::at_project",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Slab.lean::raw_slot",
+      "supplier": "submission/YM/Euclid/Null.lean::rep",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Slab.lean::raw_slot",
+      "supplier": "submission/YM/Work/B02/Slab.lean::nextLabels",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Slab.lean::raw_slot",
+      "supplier": "submission/YM/Analysis/SmoothJets.lean::GermD",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Slab.lean::realize_headPoints",
+      "supplier": "submission/YM/Work/B02/Slab.lean::headPoints",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Slab.lean::headL",
+      "supplier": "submission/YM/Work/B02/Slab.lean::headPoints",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Slab.lean::headPoints_deriv",
+      "supplier": "submission/YM/Work/B02/Slab.lean::headL",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Slab.lean::headL_column",
+      "supplier": "submission/YM/Work/B02/Slab.lean::headL",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Slab.lean::nextLabels_append",
+      "supplier": "submission/YM/Work/B02/Slab.lean::nextLabels",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Slab.lean::exteriorWord",
+      "supplier": "submission/YM/Euclid/Words.lean::reflect",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Slab.lean::exteriorWord",
+      "supplier": "submission/YM/OS/Slabs.lean::raised",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Slab.lean::observed_placement",
+      "supplier": "submission/YM/Work/B02/Slab.lean::exteriorWord",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Slab.lean::observed_placement",
+      "supplier": "submission/YM/Work/B02/Slab.lean::realize_headPoints",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Slab.lean::observed_placement",
+      "supplier": "submission/YM/Euclid/Words.lean::rebuilt",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Slab.lean::observed_placement",
+      "supplier": "submission/YM/Euclid/Words.lean::twoSides",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Slab.lean::observed_placement",
+      "supplier": "submission/YM/OS/Slabs.lean::entering",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Slab.lean::observed_placement",
+      "supplier": "submission/YM/OS/Slabs.lean::Spread",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Slab.lean::observed_placement",
+      "supplier": "submission/YM/Euclid/Words.lean::order",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Slab.lean::observed_placement",
+      "supplier": "submission/YM/Euclid/Words.lean::readAt",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Slab.lean::plant_deriv",
+      "supplier": "submission/YM/Work/B02/Slab.lean::observed_placement",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Slab.lean::plant_deriv",
+      "supplier": "submission/YM/Euclid/Table.lean::smooth_read",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Slab.lean::plant_deriv",
+      "supplier": "submission/YM/Work/B02/Slab.lean::headPoints_deriv",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Slab.lean::plant_deriv",
+      "supplier": "submission/YM/Work/B02/Slab.lean::headL_column",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Slab.lean::plant_deriv",
+      "supplier": "submission/YM/Work/B02/Slab.lean::raw_slot",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Slab.lean::plant_deriv",
+      "supplier": "submission/YM/Work/B02/Slab.lean::nextLabels_append",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Slab.lean::plant_deriv",
+      "supplier": "submission/YM/Work/B02/Slab.lean::columnD_column",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Slab.lean::columnD_contDiff",
+      "supplier": "submission/YM/Work/B02/Slab.lean::columnD",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Slab.lean::cont_place",
+      "supplier": "submission/YM/Work/B02/Slab.lean::columnD_bound",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Slab.lean::cont_place",
+      "supplier": "submission/YM/Work/B02/Slab.lean::plant_deriv",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Slab.lean::cont_place",
+      "supplier": "submission/YM/Work/B02/Analysis.lean::continuousAt_of_plant_derivs",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Slab.lean::deriv_place",
+      "supplier": "submission/YM/Work/B02/Slab.lean::columnD_contDiff",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Slab.lean::deriv_place",
+      "supplier": "submission/YM/Work/B02/Slab.lean::cont_place",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Slab.lean::deriv_place",
+      "supplier": "submission/YM/Work/B02/Slab.lean::plant_deriv",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Slab.lean::deriv_place",
+      "supplier": "submission/YM/Work/B02/Analysis.lean::hasFDerivAt_of_plant_derivs",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Slab.lean::smooth_place",
+      "supplier": "submission/YM/Work/B02/Slab.lean::cont_place",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Slab.lean::smooth_place",
+      "supplier": "submission/YM/Work/B02/Slab.lean::deriv_place",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Slab.lean::smooth_place",
+      "supplier": "submission/YM/Work/B02/Slab.lean::columnD_contDiff",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02/Slab.lean::smooth_place",
+      "supplier": "submission/YM/Work/B02/Slab.lean::region_open",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02.lean::answer",
+      "supplier": "submission/YM/Work/B02/Slab.lean::in_region",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02.lean::answer",
+      "supplier": "submission/YM/Work/B02/Slab.lean::smooth_place",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02.lean::answer",
+      "supplier": "submission/YM/Work/B02/Slab.lean::deriv_place",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02.lean::answer",
+      "supplier": "submission/YM/Work/B02/Slab.lean::columnD_column",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02.lean::answer",
+      "supplier": "submission/YM/Bid/Phase.lean::B02",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Work/B02.lean::answer",
+      "supplier": "submission/YM/OS/Slabs.lean::Laws",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Euclid/Lift.lean::agrees",
+      "supplier": "submission/YM/Euclid/Null.lean::each_place",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Euclid/Lift.lean::class_agrees",
+      "supplier": "submission/YM/Euclid/Lift.lean::agrees",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Euclid/Lift.lean::class_agrees",
+      "supplier": "submission/YM/Euclid/Null.lean::rep",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Euclid/Lift.lean::at_project",
+      "supplier": "submission/YM/Euclid/Lift.lean::class_agrees",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Euclid/Differential.lean::derivative_slot",
+      "supplier": "submission/YM/Euclid/Differential.lean::Derivatives",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Euclid/Differential.lean::derivative_slot",
+      "supplier": "submission/YM/Euclid/Differential.lean::swap_fix",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Euclid/Differential.lean::derivative_slot",
+      "supplier": "submission/YM/Euclid/Differential.lean::placement",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Euclid/Differential.lean::derivative_slot",
+      "supplier": "submission/YM/Euclid/Lift.lean::class_perm",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Euclid/Differential.lean::derivative_slot",
+      "supplier": "submission/YM/Euclid/Lift.lean::class_smooth",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Euclid/Differential.lean::derivative_slot",
+      "supplier": "submission/YM/Analysis/SmoothJets.lean::GermD",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Bid/Market.lean::Looms",
+      "supplier": "submission/YM/Bid/Phase.lean::B02",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Bid/Market.lean::Looms",
+      "supplier": "submission/YM/Bid/Phase.lean::B13",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Bid/Market.lean::Looms",
+      "supplier": "submission/YM/Org/Phase.lean::Scripts",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Bid/Market.lean::Looms",
+      "supplier": "submission/YM/Org/Phase.lean::Vendor",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Org/Phase.lean::cleanse",
+      "supplier": "submission/YM/Org/Phase.lean::Loom",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Org/Phase.lean::cleanse",
+      "supplier": "submission/YM/Org/Phase.lean::Vendor",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Next/PHASE/Assembly.lean::vacuum",
+      "supplier": "submission/YM/Bid/Market.lean::Looms",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Next/PHASE/Assembly.lean::vacuum",
+      "supplier": "submission/YM/Work/B02.lean::answer",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Next/PHASE/Assembly.lean::material",
+      "supplier": "submission/YM/Next/PHASE/Assembly.lean::vacuum",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    },
+    {
+      "consumer": "submission/YM/Next/PHASE/Assembly.lean::material",
+      "supplier": "submission/YM/Org/Phase.lean::cleanse",
+      "relationship": "Selected original definition, direct theorem reference or actual Looms argument binding inspected; checker verifies endpoint identities only."
+    }
+  ],
+  "pinned_library_frontier": {
+    "repository": "leanprover-community/mathlib4",
+    "commit": "81a5d257c8e410db227a6665ed08f64fea08e997",
+    "checked_by_verify_source_registry": false,
+    "files": [
+      {
+        "path": "Mathlib/Analysis/Calculus/MeanValue.lean",
+        "sha256": "27a7aeff2b82764662161e427cd5cafa977430af16a3b24b2495f76c3ba36a97",
+        "inspected_contracts": "Convex.norm_image_sub_le_of_norm_hasFDerivWithin_le and its fixed-linear-map remainder variant, with direct subtraction and segment-reduction proof bodies. Underlying scalar interval calculus remains imported."
+      }
+    ]
+  },
+  "related_derivation": "understanding/slab_norm_derivatives_derivation.md",
+  "related_prior_units": [
+    "understanding/slab_steady_producer_derivation.md",
+    "understanding/norm_dense_algebra_producer_derivation.md"
+  ]
+}

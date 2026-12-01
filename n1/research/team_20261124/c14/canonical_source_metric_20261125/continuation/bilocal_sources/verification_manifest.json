@@ -1,0 +1,55 @@
+{
+  "author": "ChatGPT GPT-6 Astra Pro / quartic_full_space_review",
+  "command": "python3 -I -B verify_spatial_kernel_sources.py",
+  "date": "2026-11-24",
+  "files": [
+    {
+      "bytes": 4699,
+      "git_blob": "8c2ddd6803e20f5a9a54f01cb2cff2500b01fa1f",
+      "path": "README.md",
+      "sha256": "23895341aeb0139c45623d9523c8eb4dfe94901ef00ee75d09538af62a73ed8c"
+    },
+    {
+      "bytes": 26257,
+      "git_blob": "466f50ed4cc3d8a4df22689d18b2f76f1f62ad04",
+      "path": "spatial_kernel_sources.md",
+      "sha256": "e643b134cc6a5cffabf911cf457559750f7f6eb549da09f2b4000d1f45e499aa"
+    },
+    {
+      "bytes": 15289,
+      "git_blob": "b7b98dd6dd48b1abcf43820837afaa71650226cd",
+      "path": "verify_spatial_kernel_sources.py",
+      "sha256": "28c890b1b5a1a9450fdc7cb6bd7a810276b5f0d8e22f4426ed041081faafc62c"
+    },
+    {
+      "bytes": 2679,
+      "git_blob": "86e18afc3b616138155a1aee895663f5ca12633c",
+      "path": "spatial_kernel_sources_certificate.json",
+      "sha256": "ce8690f8acefa001ea0d9ec19f68116433fa67e1e1981b641a9681b1258f41a9"
+    },
+    {
+      "bytes": 3463,
+      "git_blob": "9614333c2443b414ebb5703c6b8394ec8fb0ed53",
+      "path": "sources_manifest.json",
+      "sha256": "569b5e5cb545871d3c4b3c9eff81b69fd432da81c778a96601e87dd1885dbd76"
+    },
+    {
+      "bytes": 9093,
+      "git_blob": "bae7fe4c1d0c320a1a90f1b252f7c3ada09f9ae0",
+      "path": "independent_review.md",
+      "sha256": "5d717de0f61c62b0c55f675b24e95910312d18f0910f044b9e5c29e464725b99"
+    }
+  ],
+  "finite_scope": "Complete six-mode auxiliary Fock algebra; no Wilson gauge ensemble or continuum execution",
+  "human_operator": "Li Botao (lbotao399-stack)",
+  "independent_review": {
+    "decision": "Accept equations (1)\u2013(24) at the stated full physical spatial-source scope; no milestone closure.",
+    "final_replay": "PASS; exact final certificate matched",
+    "path": "independent_review.md",
+    "reviewer": "ChatGPT GPT-6 Astra Pro, coordinating agent"
+  },
+  "proof_extension_after_replay": "The author added the full-spinor corollary after the initial finite run. The distinct reviewer then read the final proof and reran the unchanged complete finite script against the final certificate; PASS. The corollary uses the complete row proof, not an additional gauge-ensemble computation.",
+  "result": "PASS",
+  "source_archive_verification": "All seven files match the exact Git blobs in sources_manifest.json",
+  "timezone": "America/Los_Angeles"
+}

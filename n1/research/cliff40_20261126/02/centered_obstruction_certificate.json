@@ -1,0 +1,139 @@
+{
+  "arithmetic": "exact integers and fractions only",
+  "input_main": "8a3955f7e378c1e7779e4e9123f4a83a8ce63e84",
+  "issue": 136,
+  "local_tensor_constraints": {
+    "conservative_tensor_dimensions": {
+      "gauge_quadratic": 21,
+      "mass": 6,
+      "one_derivative": 40,
+      "vacuum": 1
+    },
+    "full_signed_tensor_dimension": 4,
+    "note": "Rechecks existing counts by mirror equations and permutation orbits, without deleting any field or source.",
+    "thermal_derivative_orbits": [
+      [
+        0
+      ],
+      [
+        1,
+        2,
+        3
+      ]
+    ],
+    "thermal_gauge_orbits": [
+      [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ]
+    ],
+    "thermal_tensor_dimensions": {
+      "gauge_quadratic": 2,
+      "mass": 1,
+      "one_derivative": 2,
+      "vacuum": 1
+    }
+  },
+  "route": "wilson_majorana",
+  "scope": {
+    "all_volume_proof_in_note": true,
+    "fixed_tuned_mass_noninvariance_claimed": false,
+    "full_determinant_computed": false,
+    "lean_build_run": false,
+    "october_rep_admission_proved": false
+  },
+  "spin_and_axial_covariance": {
+    "axial_pseudoscalar_law": true,
+    "charge_congruence": true,
+    "reflection_generators": 4,
+    "spin_matrices_are_exact_gaussian_integers_after_clearing_sqrt2": true,
+    "transposition_generators": 6
+  },
+  "task": "cliff40-02",
+  "thermal_seams": {
+    "exact_affine_cocycles": 82944,
+    "fine_period": 6,
+    "full_signed_group": 384,
+    "seam_edge_equalities": 155520,
+    "thermal_signed_group": 96,
+    "time_space_exchange_preserves_fixed_spin_structure": false
+  },
+  "trace_obstruction": {
+    "affected_endpoints_by_path_length": {
+      "1": 1,
+      "2": 6,
+      "3": 12,
+      "4": 8
+    },
+    "all_four_spin_and_three_color_coordinates": true,
+    "all_shortest_paths": 633,
+    "endpoint_count": 81,
+    "records": [
+      {
+        "adjoint_cosine": "1",
+        "cayley_parameter": "0",
+        "normalized_pfaffian_subleading_difference_divided_by_b": "0",
+        "spin_color_gram_boundary": "12",
+        "spin_color_gram_inside": "12",
+        "trace_deficit": "0"
+      },
+      {
+        "adjoint_cosine": "99940001/100020001",
+        "cayley_parameter": "1/100",
+        "normalized_pfaffian_subleading_difference_divided_by_b": "-10880000/24304860243",
+        "spin_color_gram_boundary": "12",
+        "spin_color_gram_inside": "291636562916/24304860243",
+        "trace_deficit": "21760000/24304860243"
+      },
+      {
+        "adjoint_cosine": "9401/10201",
+        "cayley_parameter": "1/10",
+        "normalized_pfaffian_subleading_difference_divided_by_b": "-108800/2478843",
+        "spin_color_gram_boundary": "12",
+        "spin_color_gram_inside": "29528516/2478843",
+        "trace_deficit": "217600/2478843"
+      },
+      {
+        "adjoint_cosine": "-7/25",
+        "cayley_parameter": "1/2",
+        "normalized_pfaffian_subleading_difference_divided_by_b": "-4352/6075",
+        "spin_color_gram_boundary": "12",
+        "spin_color_gram_inside": "64196/6075",
+        "trace_deficit": "8704/6075"
+      },
+      {
+        "adjoint_cosine": "-1",
+        "cayley_parameter": "1",
+        "normalized_pfaffian_subleading_difference_divided_by_b": "-272/243",
+        "spin_color_gram_boundary": "12",
+        "spin_color_gram_inside": "2372/243",
+        "trace_deficit": "544/243"
+      }
+    ]
+  },
+  "verifier_sha256": "35c6ec661ea45167deb5d0ad799caf6824d9924e9de965de215c3e07608892ac"
+}

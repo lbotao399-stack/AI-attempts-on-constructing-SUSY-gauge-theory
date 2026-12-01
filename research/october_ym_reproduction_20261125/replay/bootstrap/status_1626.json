@@ -1,0 +1,27 @@
+{
+  "observed_at_utc": "2026-11-25T16:26:24.653168+00:00",
+  "official_status": "running",
+  "fresh_completed_project_modules": 2808,
+  "fresh_completed_YM_modules": 2802,
+  "warning_lines": 56,
+  "error_lines": 0,
+  "workspace_available_bytes": 4388835328,
+  "tmpfs_available_bytes": 5225705472,
+  "mem_available_bytes": 7263952896,
+  "setup_cleanup_records": 2808,
+  "setup_cleanup_bytes": 6908019950,
+  "remaining_setup_inputs": 4,
+  "queues": {
+    "official_supplementary": {
+      "status": "waiting_for_official_all",
+      "command_count": 0
+    },
+    "original_inventory_and_signature": {
+      "status": "waiting_for_required_supplements",
+      "command_count": 0
+    }
+  },
+  "source_driver_and_threads_unchanged": true,
+  "proof_artifacts_deleted": false,
+  "limitation": "Passive, non-atomic observation; no endpoint pass or ETA."
+}

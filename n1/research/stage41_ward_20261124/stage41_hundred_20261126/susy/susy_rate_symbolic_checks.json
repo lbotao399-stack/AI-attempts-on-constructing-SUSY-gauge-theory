@@ -1,0 +1,14 @@
+{
+  "scope": "Exact scalar comparison-data identities only; no Wilson-model coefficient or physical source bound is verified.",
+  "sympy_version": "1.14.0",
+  "checks": {
+    "zero_argument_coefficient_identity": true,
+    "supersymmetric_critical_equation": true,
+    "chiral_critical_equation": true,
+    "root_difference": true,
+    "logarithmic_running_identity": true,
+    "beyond_all_orders_running_identity": true,
+    "critical_equation_derivatives": true
+  },
+  "all_passed": true
+}

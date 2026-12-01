@@ -1,0 +1,156 @@
+{
+  "status": "pass",
+  "scope": "Exact finite algebra only; no certification of analytic locality or uniform limits.",
+  "arithmetic": "fractions.Fraction and exact SymPy polynomial identities",
+  "jet_degree": 4,
+  "fine_periods": [
+    3,
+    3,
+    3,
+    3
+  ],
+  "fine_links": 324,
+  "fine_color_coordinates_retained": 972,
+  "terminal_links": 4,
+  "terminal_color_coordinates_retained": 12,
+  "ordered_paths": 324,
+  "wilson_plaquettes": 486,
+  "noncommuting_same_base_direction_pairs": 479,
+  "all_path_means_and_all_plaquette_words_gauge_covariant": true,
+  "positive_mean_norm_series_gauge_invariant": true,
+  "full_action_coefficients_degrees_zero_through_four": [
+    "0",
+    "0",
+    "433513/10368",
+    "-22459/5971968",
+    "-162040733/429981696"
+  ],
+  "wilson_quadratic_coefficient": "2667/64",
+  "transition_quadratic_coefficient": "1459/10368",
+  "transition_coefficients": [
+    {
+      "direction": 0,
+      "coefficients_degrees_zero_through_four": [
+        "0",
+        "0",
+        "9/512",
+        "211/248832",
+        "-8591471/13759414272"
+      ]
+    },
+    {
+      "direction": 1,
+      "coefficients_degrees_zero_through_four": [
+        "0",
+        "0",
+        "187/20736",
+        "-9623/5971968",
+        "51583/382205952"
+      ]
+    },
+    {
+      "direction": 2,
+      "coefficients_degrees_zero_through_four": [
+        "0",
+        "0",
+        "625/20736",
+        "1175/2985984",
+        "856765/3439853568"
+      ]
+    },
+    {
+      "direction": 3,
+      "coefficients_degrees_zero_through_four": [
+        "0",
+        "0",
+        "43/512",
+        "-61/73728",
+        "-33701/509607936"
+      ]
+    }
+  ],
+  "symbolic_checks": [
+    "full Pauli multiplication",
+    "determinant equals quaternion square",
+    "entire inverse geometric second-moment identity",
+    "57/199 < 1/2",
+    "nonlinear derivative ratio 120/49 < 4"
+  ],
+  "stencil_counts": [
+    {
+      "direction": 0,
+      "ordered_paths": 81,
+      "distinct_incoming_oriented_edges_on_cover": 291,
+      "maximum_incoming_word_length": 19
+    },
+    {
+      "direction": 1,
+      "ordered_paths": 81,
+      "distinct_incoming_oriented_edges_on_cover": 283,
+      "maximum_incoming_word_length": 19
+    },
+    {
+      "direction": 2,
+      "ordered_paths": 81,
+      "distinct_incoming_oriented_edges_on_cover": 259,
+      "maximum_incoming_word_length": 19
+    },
+    {
+      "direction": 3,
+      "ordered_paths": 81,
+      "distinct_incoming_oriented_edges_on_cover": 187,
+      "maximum_incoming_word_length": 19
+    }
+  ],
+  "depth_bookkeeping": [
+    {
+      "depth": 1,
+      "action_atoms_per_terminal_cell": 490,
+      "all_oriented_internal_scalar_coordinates_before_forests": 972,
+      "old_relative_coercivity_denominator_before_9_pi_squared": 163638
+    },
+    {
+      "depth": 2,
+      "action_atoms_per_terminal_cell": 39694,
+      "all_oriented_internal_scalar_coordinates_before_forests": 79704,
+      "old_relative_coercivity_denominator_before_9_pi_squared": 885316662
+    },
+    {
+      "depth": 3,
+      "action_atoms_per_terminal_cell": 3215218,
+      "all_oriented_internal_scalar_coordinates_before_forests": 6456996,
+      "old_relative_coercivity_denominator_before_9_pi_squared": 3593500111926
+    },
+    {
+      "depth": 4,
+      "action_atoms_per_terminal_cell": 260432662,
+      "all_oriented_internal_scalar_coordinates_before_forests": 523017648,
+      "old_relative_coercivity_denominator_before_9_pi_squared": 12965348403634230
+    },
+    {
+      "depth": 5,
+      "action_atoms_per_terminal_cell": 21095045626,
+      "all_oriented_internal_scalar_coordinates_before_forests": 42364430460,
+      "old_relative_coercivity_denominator_before_9_pi_squared": 43855290975292600374
+    },
+    {
+      "depth": 6,
+      "action_atoms_per_terminal_cell": 1708698695710,
+      "all_oriented_internal_scalar_coordinates_before_forests": 3431518868232,
+      "old_relative_coercivity_denominator_before_9_pi_squared": 142406900854970131759158
+    },
+    {
+      "depth": 7,
+      "action_atoms_per_terminal_cell": 138404594352514,
+      "all_oriented_internal_scalar_coordinates_before_forests": 277953028327764,
+      "old_relative_coercivity_denominator_before_9_pi_squared": 449578585999140705963491382
+    },
+    {
+      "depth": 8,
+      "action_atoms_per_terminal_cell": 11210772142553638,
+      "all_oriented_internal_scalar_coordinates_before_forests": 22514195294549856,
+      "old_relative_coercivity_denominator_before_9_pi_squared": 1390353889958485428956808609846
+    }
+  ],
+  "script_git_blob": "c93ef8eae4e0947ce70d532ed89e7be839b678bd"
+}

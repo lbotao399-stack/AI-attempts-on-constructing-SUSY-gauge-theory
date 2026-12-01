@@ -1,0 +1,117 @@
+{
+  "base_commit": "28125645cc2bddb0dd1553714eef54a1ef6475e2",
+  "continuum_existence_proved": false,
+  "exact_replays": 8,
+  "public_YM_source_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "sources": {
+    "README.md": {
+      "bytes": 5617,
+      "sha256": "b5fe25dbf77fa8c148162fc448c71030c4648c48ab473b29b48b88486ce19211"
+    },
+    "admissibility_support.md": {
+      "bytes": 7769,
+      "sha256": "8dc723aaa81cafc3cf35b321ceef1fa98e74ebc5e9a33c842ae6e8ba464103a1"
+    },
+    "chiral_selection.json": {
+      "bytes": 950,
+      "sha256": "37e6ea9098029f6059d18c5744eafe4e9127b7994f796f076fcdc21085ec3784"
+    },
+    "chiral_selection.py": {
+      "bytes": 6356,
+      "sha256": "e0a9b222cac5618c0e16d80ffacf872037439182eb730dee9fb307b031411ae2"
+    },
+    "conditional_restoration.md": {
+      "bytes": 21944,
+      "sha256": "ccc40b74115bae03336ef556b2459010e9e93c106892d965e1456d1ab64f939b"
+    },
+    "cross_review.md": {
+      "bytes": 3178,
+      "sha256": "b095c54037380a95aad274f068379225ded22442d09224818c9b9b82e6ba0f9b"
+    },
+    "independent_review.md": {
+      "bytes": 5703,
+      "sha256": "ccd138d66e802666b2f01135c99c9a769d9979fb133213cc60415266fb290a01"
+    },
+    "independent_route_review.md": {
+      "bytes": 2427,
+      "sha256": "a501684312f622e3446f2da3f85ef1d153c46475469a90968a188271155bdc2a"
+    },
+    "lift_certificate.json": {
+      "bytes": 778,
+      "sha256": "a0e0d078446d60fdc229c4c4fe50146b4c3dcf34a2bcf9a9e35c8c6b2d6d5171"
+    },
+    "lift_certificate.py": {
+      "bytes": 4412,
+      "sha256": "72aa481ae978850d78bac48dbe68bcfcded275c4cd41946d4a59666d246a38c6"
+    },
+    "native_free_covariance_audit.md": {
+      "bytes": 9109,
+      "sha256": "c03b4d2371ce1b316c818a0d0653682198ad1f27f2b3c7c428bc60c3ff1304f2"
+    },
+    "native_transfer.md": {
+      "bytes": 7735,
+      "sha256": "57734fcfc2957132a06fd552238b7bb0efd0b8ff3e5b751bfbc070ef36d81d17"
+    },
+    "native_transfer.py": {
+      "bytes": 3512,
+      "sha256": "52dd962c4c526dc9813ac51949f7cda4163cdc8ef464d0b38b1188e1cb5ba30b"
+    },
+    "public_theorem_audit.md": {
+      "bytes": 6879,
+      "sha256": "3427b36175a3eea2adf5aeff15dcab8f154cf848a963ee1d305b32e05f6909cb"
+    },
+    "reflection_positivity_audit.md": {
+      "bytes": 17342,
+      "sha256": "bc33e509c6dbcdb6f05cbd8d865e36db7065bd5548b391524cfc56a53ca069c3"
+    },
+    "separated_chirality.md": {
+      "bytes": 12455,
+      "sha256": "6e08c77874b9fc0a178292111dbdff0721136844ca1eb64a51a50a212c1d81d6"
+    },
+    "symmetry_certificate.json": {
+      "bytes": 1481,
+      "sha256": "77fae82371a7ded23a94e4a902e20fa3cb9cf8844676890014815d6b9710ddc5"
+    },
+    "symmetry_certificate.py": {
+      "bytes": 13596,
+      "sha256": "36b30a01f0703b0730a793dad2d241035c02af3c40a88fd52722fedac78d3280"
+    },
+    "transfer_bounds.md": {
+      "bytes": 11230,
+      "sha256": "5b5e2cec674011f621580c2fa3a6cb92af001b0ab58a626a100ef440f1e24f1a"
+    },
+    "verification.txt": {
+      "bytes": 5627,
+      "sha256": "51fc6fd776038596ba4050bf0cb8b4c254ab11210a7d245ba17bb386c6d59fbf"
+    },
+    "verify.py": {
+      "bytes": 1671,
+      "sha256": "a13d46f8f58bdef9907d996c776f355341c85133cf4d2727cbebac32d2304884"
+    },
+    "verify_character_calculation.py": {
+      "bytes": 3857,
+      "sha256": "37c8696fffc768c760c4ef611e90deae4fcb9b7bfd0830b415a67b611df440cd"
+    },
+    "verify_native_covariance.py": {
+      "bytes": 3346,
+      "sha256": "0fe74f74ba2b2751ca19b7a79110098059575340303d123dfb19f3ab9ac2e250"
+    },
+    "verify_transfer.py": {
+      "bytes": 5067,
+      "sha256": "a1e9cb46e5aeca0748947f34847141e778d12eebf3b637d91b2d878362cf6371"
+    },
+    "verify_wilson_majorana_reflection.py": {
+      "bytes": 6193,
+      "sha256": "7e06f0c7a4c11bfb48ad971d74911be9e19e5444ff0efa187b85e9472e9ae26c"
+    },
+    "wilson_majorana_independent_review.md": {
+      "bytes": 4079,
+      "sha256": "c5a935e8c9a3724e1aa38d9b09c4fefcd169dfb12308ee66a63e35607b7b0272"
+    },
+    "wilson_majorana_reflection.md": {
+      "bytes": 12130,
+      "sha256": "6b1c8854a5ea2aba800e5d01f0f6232bf194229a92ea23849125257a824ed85b"
+    }
+  },
+  "target": "Four-dimensional pure N=1 SU(2) supersymmetric Yang-Mills"
+}

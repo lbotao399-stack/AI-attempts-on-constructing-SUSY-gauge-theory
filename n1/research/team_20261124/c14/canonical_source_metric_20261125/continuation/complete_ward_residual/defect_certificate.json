@@ -1,0 +1,69 @@
+{
+  "author": "ChatGPT, GPT-6 Astra Pro, coordinating agent /root",
+  "human_operator": "Li Botao",
+  "period": 6,
+  "separation": 2,
+  "volume": 1296,
+  "full_majorana_dimension": 15552,
+  "all_original_links": 5184,
+  "evaluated_linear_B0_coefficient_counts": [
+    426,
+    426,
+    426
+  ],
+  "evaluated_cubic_B0_coefficient_counts_each_spinor": [
+    [
+      455,
+      455,
+      455,
+      455
+    ],
+    [
+      455,
+      455,
+      455,
+      455
+    ],
+    [
+      455,
+      455,
+      455,
+      455
+    ]
+  ],
+  "evaluated_traced_B0_probe_coefficient_counts": [
+    [
+      1292,
+      17540
+    ],
+    [
+      1296,
+      17540
+    ],
+    [
+      1292,
+      17540
+    ],
+    [
+      1296,
+      17540
+    ],
+    [
+      1292,
+      17540
+    ],
+    [
+      1296,
+      17540
+    ]
+  ],
+  "independent_adjoint_Lie_derivative_entry_checks": 216,
+  "original_mass_pairs": 7776,
+  "complete_source_mass_derivative_identities": 72,
+  "explicit_repeated_source_mass_contact_zeros": 559848,
+  "full_saturation_coefficient": "1",
+  "cubic_defect_nonzero_on_full_noncommuting_configuration": true,
+  "compiled_sha256": "c2ebcd93ad4ad768d53662c2c4a31e1c5bf53b05fae5fac034dd1b51f0747ba1",
+  "compact_gauge_integral_executed": false,
+  "physical_Ward_relative_bound_or_critical_root_proved": false
+}

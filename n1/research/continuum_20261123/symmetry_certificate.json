@@ -1,0 +1,52 @@
+{
+  "Clifford_and_Grassmann": {
+    "Fierz_nullspace_normalized": [
+      1,
+      -1,
+      0,
+      -4,
+      0
+    ],
+    "remaining_cubic_polynomial_coefficients_by_Clifford_grade": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "symmetric_Majorana_GW_generator_square_at_2pi_over_3": "1/4"
+  },
+  "color": {
+    "adjoint_tensor_invariant_dimensions": {
+      "1": 0,
+      "2": 1,
+      "3": 1
+    },
+    "symmetric_cubic_color_invariants": 0
+  },
+  "current_quotient": {
+    "divergences_and_equation_of_motion_spanning_determinant": 1,
+    "independent_Bianchi_relations": 4,
+    "nontrivial_gauge_invariant_dimension_9_over_2_breakings": 0,
+    "one_gluino_dimension_9_over_2_basis_after_Bianchi": 3
+  },
+  "minimal_supersymmetry_source_tensors": {
+    "A_antifield_epsilon_gluino": 1,
+    "ghost_antifield_epsilon_epsilon_A": 1,
+    "gluino_antifield_F_epsilon": 1,
+    "quantum_master_identity_certified": false,
+    "two_gluino_antifields_two_epsilon_before_master_identity": 2
+  },
+  "scope": "Exact algebra only; no continuum existence or cutoff bound is certified.",
+  "spacetime": {
+    "DF_times_lambda_before_Bianchi": 2,
+    "F_times_Dlambda_spinors": 2,
+    "cubic_spinor_contractions_before_Fierz": 5,
+    "dimension_7_over_2_spinors": 1,
+    "dimension_7_over_2_vector_spinors": 2,
+    "majorana_kinetic_scalars": 1,
+    "majorana_mass_scalars_after_Z4": 0,
+    "majorana_mass_scalars_before_chirality": 1,
+    "quadratic_curvature_scalars": 1
+  }
+}

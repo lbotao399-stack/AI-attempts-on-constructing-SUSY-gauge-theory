@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "scope": "exact finite Gaussian identities; analytic uniform bounds proved in note",
+  "rational_control_alpha": "1/2",
+  "holder_exponent": "257/256",
+  "density_exponent": "257/1",
+  "off_diagonal_norm_upper_bound": "1/1024",
+  "covariance_determinant": "67108859/67108864",
+  "holder_precision_determinant": "1019/1024",
+  "wick_coordinates_independently_enumerated": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "complete_cell_coordinates": 732,
+  "three_cell_dimension": 2196,
+  "complete_cell_nonfactorization_difference": "670695/8388608",
+  "source_scope": "no finite Grassmann-source claim; all-degree analytic norm in note"
+}

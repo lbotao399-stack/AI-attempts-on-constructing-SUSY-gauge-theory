@@ -33,7 +33,7 @@ $$
 =\mathcal W(L)\left|\det_{\mathbb C}\frac{D+(1-D/2)A}{2}\right|^{1/2}.
 $$
 
-The finite-rank determinant relative to $L$ follows from $BL^{-1}B^\dagger=(2-D)/4$. For strictly positive site mass, the kernel equation and the real part of the fine quadratic form first give $Bu=0$, then $\not D_f u=0$, hence $Lu=0$. The adjoint obeys the same argument. The positive-mass orientation extends along the positive cone, and continuity of the finite determinant gives the boundary values. More generally the weight increases when a positive Majorana-compatible source is increased in Hermitian order. On a strictly positive path with derivative $\dot A\ge0$ its log derivative is
+The finite-rank determinant relative to $L$ follows from $BL^{-1}B^\dagger=(2-D)/4$. For strictly positive site mass, the kernel equation and the real part of the fine quadratic form first give $Bu=0$, then $\not D_f u=0$, hence $Lu=0$. The adjoint obeys the same argument. The positive-mass orientation extends along the positive cone, and continuity of the finite determinant gives the boundary values. More generally the weight increases when a positive Majorana-compatible source preserving chirality and the adjoint charge/quaternionic reality is increased in Hermitian order. This includes the original real scalar chiral profiles, their scalar site floors and the filtered sources used below. Positivity and the Majorana transpose relation alone are insufficient for a positive oriented Pfaffian; the [exact complex-weight counterexample](curvature_source_control.md#4-a-doubled-finite-pfaffian-through-every-sourced-kernel) records this restriction. On a strictly positive path with derivative $\dot A\ge0$ its log derivative is
 
 $$
 \tfrac12\operatorname{Re}\operatorname{Tr}

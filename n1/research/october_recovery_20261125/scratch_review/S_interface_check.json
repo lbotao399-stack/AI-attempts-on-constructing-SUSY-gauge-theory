@@ -1,0 +1,99 @@
+{
+ "A1_gate_cases": 9000,
+ "A2_bottom_gate_cases": 16000,
+ "A3_remark32_cases": 500,
+ "A4_lemmaR_cases": 400,
+ "A5_free_mass_cases": 2800,
+ "A6_N2_subrectangles_checked": 8125,
+ "B1_one_parameter_example": {
+  "X_1_components": [
+   [
+    "5/44",
+    "5/12"
+   ],
+   [
+    "7/12",
+    "31/36"
+   ]
+  ],
+  "narrow_interval": [
+   "7/12",
+   "31/36"
+  ],
+  "statement": "Theorem S (n=1) needs c_0 on both components of X_1; `steps` calls Issues.advances on [z,w] only"
+ },
+ "B2_planar_preimage": {
+  "X_corners": [
+   [
+    "7/20",
+    "9/20"
+   ],
+   [
+    "9/20",
+    "13/20"
+   ],
+   [
+    "11/20",
+    "7/20"
+   ],
+   [
+    "13/20",
+    "11/20"
+   ]
+  ],
+  "bounding_rectangle": [
+   [
+    "7/20",
+    "13/20"
+   ],
+   [
+    "7/20",
+    "13/20"
+   ]
+  ],
+  "c_at_rectangle_corner": [
+   "-3/5",
+   "-9/5"
+  ],
+  "statement": "premise (window membership) of a rectangle-form `advances` fails on the bounding rectangle of X"
+ },
+ "C_toy_flow": {
+  "L": [
+   4.0,
+   5.0,
+   5.0,
+   3.0
+  ],
+  "beta_trail": [
+   1.5000000000000144,
+   1.742483820949421,
+   2.0408723296480447,
+   2.4246706735939516,
+   2.589982870610351
+  ],
+  "mu_trail": [
+   -4.0614213381306996e-16,
+   0.0002041422928445412,
+   0.004171047327763975,
+   0.002383118654119146,
+   0.0028290210320920032
+  ],
+  "raw_composite_sign_on_beta_faces_of_W_N": [
+   true,
+   true
+  ],
+  "residual": 2.3174923058653987e-14,
+  "rho": [
+   0.0,
+   0.017525069351261913,
+   0.02697181562277914,
+   0.01973999029986294,
+   0.02810764342506578
+  ],
+  "x_star": [
+   2.589982870610351,
+   0.0028290210320920032
+  ]
+ },
+ "status": "all assertions passed"
+}

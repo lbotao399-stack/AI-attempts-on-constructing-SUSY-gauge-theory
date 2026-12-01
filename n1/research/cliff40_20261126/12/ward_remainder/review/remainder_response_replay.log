@@ -1,0 +1,1 @@
+{"certificate_sha256": "5a4423efce96ec3629b3da0dc88b54b6e27d3e22ad2707f0584514096b5c29f9", "fermion_support_constant": 49896, "full_left_link_matrix_identities": 3, "gauge_constant": 16, "mode": "check", "momentum_checks": 5000, "proof_input_files_checked": 9, "root_offsets": 33, "source_monomial_checks": 65536, "status": "PASS"}

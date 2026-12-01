@@ -1,0 +1,125 @@
+{
+  "schema": 1,
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/cliff_task_audit",
+  "method": "Recomputed all thirteen supplier Git blobs from full UTF-8 source bytes and checked against the immutable source registry; recorded SHA-256 as an additional digest. The key law, replica, mass-jet and one-copy sources were read independently in mathematical review.",
+  "all_passed": true,
+  "sources": [
+    {
+      "id": "compact_inverse",
+      "commit": "dd8b8f0bfa02826bef7d94f874f9f5609e1be24b",
+      "path": "n1/research/stage40_followup_20261124/compact/global_compact_inverse_logarithm.md",
+      "git_blob_sha1": "26922ad399eb3af3e6b6218646b56d5688234a32",
+      "sha256": "872f705e8708da0e433f3998a4784864b30c91e9ec428e243b204ce0b4c47a20",
+      "bytes": 17343,
+      "verification_source": "local source bytes matched to the immutable registry Git blob"
+    },
+    {
+      "id": "complete_sources",
+      "commit": "dd8b8f0bfa02826bef7d94f874f9f5609e1be24b",
+      "path": "n1/research/stage40_followup_20261124/compact/global_compact_sources_and_surgery.md",
+      "git_blob_sha1": "e41927593f558cfb36b433cc26692d759b018342",
+      "sha256": "f52bcf4010894cc1f4e5fb46bd2ed4162682abcbdf6b6f4b780b46b10b749222",
+      "bytes": 11260,
+      "verification_source": "local source bytes matched to the immutable registry Git blob"
+    },
+    {
+      "id": "replica",
+      "commit": "dd8b8f0bfa02826bef7d94f874f9f5609e1be24b",
+      "path": "n1/research/stage40_followup_20261124/quartic/replica_swap_percolation.md",
+      "git_blob_sha1": "c9db9cd7a42cb2d58c61f27532d07cdc54209645",
+      "sha256": "dc06bfc5fb18f585ac1f11a6d6fb1068efd9266649466468d5a9ffe38a5df94f",
+      "bytes": 10130,
+      "verification_source": "local source bytes matched to the immutable registry Git blob"
+    },
+    {
+      "id": "actual_law",
+      "commit": "dd8b8f0bfa02826bef7d94f874f9f5609e1be24b",
+      "path": "n1/research/stage40_followup_20261124/quartic/finite_range_whitening_and_actual_law.md",
+      "git_blob_sha1": "6acfb3b93f7eb81027cc1a3a44627203b7ce51e5",
+      "sha256": "70bba6c9aa3f18159a47a8456a1dbdd7e212521ed2d48c4017907775761b086a",
+      "bytes": 14370,
+      "verification_source": "local source bytes matched to the immutable registry Git blob"
+    },
+    {
+      "id": "complete_quartic",
+      "commit": "dd8b8f0bfa02826bef7d94f874f9f5609e1be24b",
+      "path": "n1/research/stage40_followup_20261124/quartic/complete_compact_quartic.md",
+      "git_blob_sha1": "c428aceae088a078e41fa41fa555a8aead83b132",
+      "sha256": "bd174b47c26afe3e5bb4a408d350c01afd12f51969ce443b31258c51984e46bf",
+      "bytes": 15237,
+      "verification_source": "local source bytes matched to the immutable registry Git blob"
+    },
+    {
+      "id": "mass_jets",
+      "commit": "ba1906d3a787dd9e1a6137e9a1fffe980f33e77b",
+      "path": "n1/research/cliff40_20261126/15/b08_trajectory/complete_source_mass_jets.md",
+      "git_blob_sha1": "14ddee4801e9b11c5226dbef6ee916856d439765",
+      "sha256": "61a8f9c3a8f47167e9b8ae53e2f41df2e901d2a665b33655c845ecb3e88c5312",
+      "bytes": 17892,
+      "verification_source": "existing independently read exact-ref cache"
+    },
+    {
+      "id": "one_copy_log",
+      "commit": "a4d470c9c68d30df6db51bd42ad8749dffe54de9",
+      "path": "n1/research/stage40_followup_20261124/extraction/one_copy_connected_logarithm.md",
+      "git_blob_sha1": "d1af7457d302e225f5ddbf2010da2d315fc14202",
+      "sha256": "50b29d2de9c65f08d392513b1ceb9895bc08cd0b6038a157d96a722bbf04145a",
+      "bytes": 21512,
+      "verification_source": "local source bytes matched to the immutable registry Git blob"
+    },
+    {
+      "id": "one_copy_parameters",
+      "commit": "a4d470c9c68d30df6db51bd42ad8749dffe54de9",
+      "path": "n1/research/stage40_followup_20261124/quartic/one_copy_parameter_selection.md",
+      "git_blob_sha1": "583aba028e232960196da86dc281e7c1a6c74dd0",
+      "sha256": "82b06b5fb2ba672a5a452132ac04dc9a0806998777874167232f360bd7cf8ddd",
+      "bytes": 8594,
+      "verification_source": "local source bytes matched to the immutable registry Git blob"
+    },
+    {
+      "id": "coarse_response",
+      "commit": "a4d470c9c68d30df6db51bd42ad8749dffe54de9",
+      "path": "n1/research/stage40_followup_20261124/extraction/original_variable_coarse_response.md",
+      "git_blob_sha1": "e6337105657d6c2ff1d58329535c3d97aaca9f5d",
+      "sha256": "adf3f907e91b69a3a9b6c88939c4667737368113c4194c0838a31eb5574ea28c",
+      "bytes": 9979,
+      "verification_source": "local source bytes matched to the immutable registry Git blob"
+    },
+    {
+      "id": "reference_budget",
+      "commit": "a4d470c9c68d30df6db51bd42ad8749dffe54de9",
+      "path": "n1/research/stage40_connected_20261124/extraction/complete_reference_budget.md",
+      "git_blob_sha1": "df080d3215284ae1e0144d6dcb069a76c1ad977f",
+      "sha256": "6983b096a9eddd2fa345a4931e0ba2bf1e7ca17d9cc5db01a831fd88c6d9f9d2",
+      "bytes": 19398,
+      "verification_source": "local source bytes matched to the immutable registry Git blob"
+    },
+    {
+      "id": "kernel_paths",
+      "commit": "a4d470c9c68d30df6db51bd42ad8749dffe54de9",
+      "path": "n1/research/stage40_connected_20261124/compact/compact_cycle_homotopy.md",
+      "git_blob_sha1": "429570b79834236de30297935413da8b197e912a",
+      "sha256": "63b0675633510b4dcf180df637481da9e81aa2fcf792b44f0fbe6d6ae232f2fd",
+      "bytes": 14872,
+      "verification_source": "local source bytes matched to the immutable registry Git blob"
+    },
+    {
+      "id": "prior_interacting_ball",
+      "commit": "a4d470c9c68d30df6db51bd42ad8749dffe54de9",
+      "path": "n1/research/stage40_followup_20261124/extraction/global_compact_interaction_algebra.md",
+      "git_blob_sha1": "71a2075f796c443a08c8cc71f704ff73daaaed13",
+      "sha256": "d14c3418e4e3934b87f34b7953a5da3c86634c56e02b54767fc5b19230ccb382",
+      "bytes": 14175,
+      "verification_source": "local source bytes matched to the immutable registry Git blob"
+    },
+    {
+      "id": "one_step_mass",
+      "commit": "dd8b8f0bfa02826bef7d94f874f9f5609e1be24b",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/mass_root/one_step_mass.md",
+      "git_blob_sha1": "85e68972e77c939b29108a3137c704b42b267049",
+      "sha256": "14877056470c711c579cf93405f70b2e57cb750dba5ce746ec60640f854f900e",
+      "bytes": 11514,
+      "verification_source": "existing independently read exact-ref cache"
+    }
+  ]
+}

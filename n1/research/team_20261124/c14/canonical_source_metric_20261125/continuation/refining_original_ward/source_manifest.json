@@ -1,0 +1,164 @@
+[
+  {
+    "name": "separated_point_split_ward_mass.md",
+    "sha": "9e33d79897832395e6b10bca4ea80ae714ef62f8",
+    "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/548321c0d44bf166c895ad11d69bf25978425a54/n1/research/october_ym_majorana_20261124/wilson/mass_root/separated_point_split_ward_mass.md",
+    "commit": "548321c0d44bf166c895ad11d69bf25978425a54",
+    "path": "n1/research/october_ym_majorana_20261124/wilson/mass_root/separated_point_split_ward_mass.md",
+    "sha256": "61b05b4cc3f99b175afc14dce153acc33fc3b9765434abe3047654a963e94a5b",
+    "bytes": 9330
+  },
+  {
+    "name": "separated_ward_refinement.md",
+    "sha": "d1e731560dc229c9a76949717a23e679876dd00a",
+    "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/548321c0d44bf166c895ad11d69bf25978425a54/n1/research/october_ym_majorana_20261124/wilson/mass_root/separated_ward_refinement.md",
+    "commit": "548321c0d44bf166c895ad11d69bf25978425a54",
+    "path": "n1/research/october_ym_majorana_20261124/wilson/mass_root/separated_ward_refinement.md",
+    "sha256": "6db48e050ed4839fe1af76d03f3b718b2b864a66a83f4fff8ca5e50fad670020",
+    "bytes": 9154
+  },
+  {
+    "name": "certify_separated_ward.py",
+    "sha": "6f140f1f354fbf6f95a3246b25a28bac8cf685f0",
+    "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/548321c0d44bf166c895ad11d69bf25978425a54/n1/research/october_ym_majorana_20261124/wilson/mass_root/certify_separated_ward.py",
+    "commit": "548321c0d44bf166c895ad11d69bf25978425a54",
+    "path": "n1/research/october_ym_majorana_20261124/wilson/mass_root/certify_separated_ward.py",
+    "sha256": "451d459eaffebabbb8853e864a328a6da623e459c206b3fff86613ceab38d30c",
+    "bytes": 6634
+  },
+  {
+    "name": "simultaneous_free_hierarchy.md",
+    "sha": "616e557c96a716cde26fd09e705671b77601e3f1",
+    "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/548321c0d44bf166c895ad11d69bf25978425a54/n1/research/october_ym_majorana_20261124/wilson/mass_root/simultaneous_free_hierarchy.md",
+    "commit": "548321c0d44bf166c895ad11d69bf25978425a54",
+    "path": "n1/research/october_ym_majorana_20261124/wilson/mass_root/simultaneous_free_hierarchy.md",
+    "sha256": "a2f36512b93e024b750a3ec77f333a5fa28e9be5a76e99ea865ae936fde1e667",
+    "bytes": 7142
+  },
+  {
+    "name": "simultaneous_signed_ward.md",
+    "sha": "d95577c0388ff770cb75d2c8694b1193a5a62b20",
+    "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/548321c0d44bf166c895ad11d69bf25978425a54/n1/research/october_ym_majorana_20261124/wilson/mass_root/simultaneous_signed_ward.md",
+    "commit": "548321c0d44bf166c895ad11d69bf25978425a54",
+    "path": "n1/research/october_ym_majorana_20261124/wilson/mass_root/simultaneous_signed_ward.md",
+    "sha256": "cea3e0b21cd650b6980f56b7b780e2ad1daef2427081f91957840715b169d483",
+    "bytes": 9632
+  },
+  {
+    "name": "regular_ward_coefficient_refinement.md",
+    "sha": "de8947ea028a7535fd2483bd26c30dd5505c4a13",
+    "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/548321c0d44bf166c895ad11d69bf25978425a54/n1/research/october_ym_majorana_20261124/wilson/mass_root/regular_ward_coefficient_refinement.md",
+    "commit": "548321c0d44bf166c895ad11d69bf25978425a54",
+    "path": "n1/research/october_ym_majorana_20261124/wilson/mass_root/regular_ward_coefficient_refinement.md",
+    "sha256": "f642761eaa91124ba1c9d02376b09648ca3c122e934071a8ddd46a92798131b6",
+    "bytes": 15946
+  },
+  {
+    "name": "verify_ward_time_sums.py",
+    "sha": "951195d609b8e26258fd6f3e5616cbcf0c361dad",
+    "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/548321c0d44bf166c895ad11d69bf25978425a54/n1/research/october_ym_majorana_20261124/wilson/mass_root/verify_ward_time_sums.py",
+    "commit": "548321c0d44bf166c895ad11d69bf25978425a54",
+    "path": "n1/research/october_ym_majorana_20261124/wilson/mass_root/verify_ward_time_sums.py",
+    "sha256": "3c41a479339fb11daa9af5a6e63082e29a1294c672697985ef617d4fb25f9947",
+    "bytes": 1989
+  },
+  {
+    "name": "ward_scaling_series.py",
+    "sha": "5773790550f5a8bdde941d0285ffa99672f0f152",
+    "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/548321c0d44bf166c895ad11d69bf25978425a54/n1/research/october_ym_majorana_20261124/wilson/mass_root/ward_scaling_series.py",
+    "commit": "548321c0d44bf166c895ad11d69bf25978425a54",
+    "path": "n1/research/october_ym_majorana_20261124/wilson/mass_root/ward_scaling_series.py",
+    "sha256": "a5019fb259366711270b10e618fb69b87ae5808a84673674d96b07b39533251c",
+    "bytes": 2217
+  },
+  {
+    "name": "ward_residual_and_conditioning.md",
+    "sha": "8fe9fc004ccb3df0d2483dd6ba31a15496e06bea",
+    "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/510b290145227725715cff8cd36b0842652beb48/n1/research/stage45_curved_20261124/mass/ward_residual_and_conditioning.md",
+    "commit": "510b290145227725715cff8cd36b0842652beb48",
+    "path": "n1/research/stage45_curved_20261124/mass/ward_residual_and_conditioning.md",
+    "sha256": "6fe13c468722a9b95ca26d299ab8e86ca777e816dc3deda6c42bfb716b973f12",
+    "bytes": 13359
+  },
+  {
+    "name": "wilson_mass_normalization.md",
+    "sha": "4ee9b8002ebc3b729d54cf3f2a25879079a0f901",
+    "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/510b290145227725715cff8cd36b0842652beb48/n1/research/stage45_curved_20261124/mass/wilson_mass_normalization.md",
+    "commit": "510b290145227725715cff8cd36b0842652beb48",
+    "path": "n1/research/stage45_curved_20261124/mass/wilson_mass_normalization.md",
+    "sha256": "89bee8ace296063319cd807623e1bc6b8660e6a94cd988baa5f1a67ae5eb0e9c",
+    "bytes": 9511
+  },
+  {
+    "name": "pr81_ward_root.md",
+    "sha": "8e02e5bcfed5d3b941a5ea8b4121582cc4758ed5",
+    "path": "n1/research/wilson_compact_ward_root/README.md",
+    "commit": "43e9be571916c970549ea327bff3f362dd98b2b1",
+    "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/43e9be571916c970549ea327bff3f362dd98b2b1/n1/research/wilson_compact_ward_root/README.md",
+    "sha256": "30c660d449399a152378a47e540893f78cef1e4fcf55fe7f5ec86e0edd699e62",
+    "bytes": 29345
+  },
+  {
+    "name": "original_b08.md",
+    "sha": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+    "path": "n1/research/team_20261124/b08/README.md",
+    "commit": "437bce05fdfb2d49052d14d78b1ffa0555028145",
+    "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/437bce05fdfb2d49052d14d78b1ffa0555028145/n1/research/team_20261124/b08/README.md",
+    "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f",
+    "bytes": 15030
+  },
+  {
+    "name": "thermal_curvature_covariance.md",
+    "sha": "78660ef0b2ac44ae17358003af91832cd066a2a1",
+    "path": "n1/research/october_ym_majorana_20261124/wilson/mass_root/thermal_curvature_covariance.md",
+    "commit": "548321c0d44bf166c895ad11d69bf25978425a54",
+    "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/548321c0d44bf166c895ad11d69bf25978425a54/n1/research/october_ym_majorana_20261124/wilson/mass_root/thermal_curvature_covariance.md",
+    "sha256": "61b9cde71821c3997a662f80c9dd9b13eba0618ef745158f4cb2bca8dac85553",
+    "bytes": 6271
+  },
+  {
+    "name": "pr93_mass_sources.md",
+    "sha": "e6b20fe67c6b3eb77cd533cd5a42bbae62d88544",
+    "commit": "0990c20ef270141628cdc9ca697c9189cbf3075d",
+    "path": "n1/research/intrinsic_covariance_20261125/local_mass_sources.md",
+    "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0990c20ef270141628cdc9ca697c9189cbf3075d/n1/research/intrinsic_covariance_20261125/local_mass_sources.md",
+    "sha256": "64878b8b104f2fb50bb86ee2108def0a451ca90deca360361dc779c6c8ca8119",
+    "bytes": 19112
+  },
+  {
+    "name": "current_ward.md",
+    "sha": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+    "commit": "255e23b6e4dfc9ea0522f70b12f82e95eaeb534a",
+    "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+    "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+    "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+    "bytes": 17273
+  },
+  {
+    "name": "spatial_kernel_sources.md",
+    "sha": "466f50ed4cc3d8a4df22689d18b2f76f1f62ad04",
+    "commit": "516545e0043bc70a6a720ed11916fa3a50a08417",
+    "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/bilocal_sources/spatial_kernel_sources.md",
+    "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/516545e0043bc70a6a720ed11916fa3a50a08417/n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/bilocal_sources/spatial_kernel_sources.md",
+    "sha256": "e643b134cc6a5cffabf911cf457559750f7f6eb549da09f2b4000d1f45e499aa",
+    "bytes": 26257
+  },
+  {
+    "name": "all_compact_cell_gap.md",
+    "sha": "ff291e441416672ec4dea1d42301fc8ae18b6c9c",
+    "sha256": "3460c7a2b71ac2a75f1ffb1ca31070518360871cab4ac9f9180487ae78b867f2",
+    "bytes": 9861,
+    "commit": "666f5a0dbfa2b79e97d8958f76fa791bce7504b5",
+    "path": "n1/research/critical_closure_20261125/gap/all_compact_cell_gap.md",
+    "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/666f5a0dbfa2b79e97d8958f76fa791bce7504b5/n1/research/critical_closure_20261125/gap/all_compact_cell_gap.md"
+  },
+  {
+    "name": "signed_reference_kernel_normalization.md",
+    "sha": "51d819307e97743252ba08b46ed212fafa3d45fe",
+    "sha256": "1de51626edfe2a18717685891e4d2aaa51acdd5c1ec6c3c1d7323b53bbc74305",
+    "bytes": 21407,
+    "commit": "886a879ad7a07f7212bc5e38cd73ebfa63436216",
+    "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/signed_reference_kernel_normalization.md",
+    "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/886a879ad7a07f7212bc5e38cd73ebfa63436216/n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/signed_reference_kernel_normalization.md"
+  }
+]

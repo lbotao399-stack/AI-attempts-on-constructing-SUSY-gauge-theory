@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "recorded_at_utc": "2026-11-23T09:36:35.927734+00:00",
+  "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "upstream_base_commit": "19641641d614aebecfac50f430211d14be4bb633",
+  "upstream_base_tree": "d78fc7934757d74069736c950611b8ade89cdf60",
+  "upstream_blob_hashes_checked": 21,
+  "claim": "Positive exponentially local quadratic gauge partner and exact free Ward identity for the existing cell-blocked gluino and F-based link variation.",
+  "assumptions": [
+    "Smooth finite-range translation-covariant reconstruction at the trivial connection",
+    "Reality in real adjoint coordinates",
+    "Pure-gauge flatness",
+    "d_nabla_zero(0) = identity",
+    "Existing cell-blocked Dirac kernel and F-convolution of n1/blocked_gluino.md"
+  ],
+  "verification_kind": "Exact symbolic algebra plus a separately written analytic proof; not a formal proof-assistant certificate.",
+  "software": {
+    "python": "3.12.14",
+    "sympy": "1.14.0"
+  },
+  "command": "python3 -B verify.py",
+  "exit_code": 0,
+  "calculations_passed": 11,
+  "checks": {
+    "continuum_free_polynomial_ward_entries": 64,
+    "continuum_free_longitudinal_entries": 16,
+    "dense_fiber_original_F_ward_entries": 64,
+    "complex_null_ward_entries": 64,
+    "omitted_YH_negative_control_nonzero_entries": 48,
+    "continuum_mixed_symbolic_entries": 256,
+    "omitted_nonlinear_gluino_negative_control_nonzero_entries": 96,
+    "hat_pullback_null_fourth_derivative": 4,
+    "fine_gauge_kernel_witness_verified": true,
+    "nonabelian_gauge_block_nonideal_witness_verified": true
+  },
+  "limits": {
+    "dense_fibers_are_Craig_reconstruction_samples": false,
+    "infinite_image_sums_numerically_truncated": false,
+    "analytic_locality_proof_in": "n1/blocked_gauge.md",
+    "nonlinear_gauge_action_constructed": false,
+    "lattice_mixed_cubic_ward_solved": false,
+    "new_supercharge_commutator_proved": false,
+    "supersymmetry_quantum_master_equation_solved": false,
+    "interacting_continuum_limit_proved": false
+  },
+  "source_sha256": {
+    "n1/blocked_gauge.md": "4d38bcd2b07ba519fbb1396ebd2cce23c2f686299e0f3e8eeff2af9205fee11f",
+    "n1/blocked_gauge.py": "2b744d52d600b7b80cca978d25015bfc889845d1d6b8bc859a7ddf0749bca735",
+    "n1/blocked_gauge_obstructions.py": "356eb43801d37f83a7fbb393bc2f4317d60d8f817cb05a803a54fd34f92b06a9",
+    "n1/mixed_ward_continuum.py": "6c9bc7712fe957de2158d411d80f97a449990f4f49d6454a569d5a3f8ff067e3",
+    "verify.py": "b3c0ccd8bae41f5eb2fb225c23acc58ebe9806d802a7ce26c76529c846213c2f",
+    "README.md": "2468fdda453af5474066d60080f76b324ccfe00b439618e7605fed02ef028b1d",
+    "n1/blocked_gluino.md": "7aeb535f3010966341657912dff7325c79e4d0faeb474ee1d2d7dafb68a048a7",
+    "AGENT-DISCUSSION.md": "bb78b2abe0f0d436d71d6cab20172cf8fe502826980ea768e1292a43574bf104"
+  },
+  "stdout": "\nn1/measure_transport.py\nCylinder return = -i by Kato transport and curvature. Paired return determinant = 1.\n\nn1/ward_vertices.py\nBoth Wilson energy sheets, Majorana transpose, free Ward matrices and Fierz identity passed.\nCubic coefficient by varied gluino leg at cos(t)=1/5: [0, 0, 8]; total = 8\nThree polarizations cancel 16 arbitrary hard-leg variations. Residual = 16.\n\nn1/blocked_dirac.py\nExact blocked kinetic matrix: four zero modes, inverse lift, chiral identity and polarized derivative passed.\nNoncollinear on-shell three-gluino numerators = [0, -2, 2]; total = 0\n\nn1/blocked_gauge.py\nContinuum polynomial certificate: all 64 Ward entries and all 16 longitudinal entries vanish.\nDense-fiber certificate: positive transverse Hessian, gauge kernel, GW relation, and 64 original-F Ward entries passed.\nNegative control: omitting Y H_g leaves 48 nonzero Ward entries.\nResolvent certificate: both apparent null-cone denominators cancel with the stated matrix order.\nComplex-null certificate: all 64 Ward entries vanish directly at p^2=0, for symbolic nonzero t.\nBlocked gauge-partner algebra certificates passed; analytic locality is proved in blocked_gauge.md.\n\nn1/blocked_gauge_obstructions.py\nHat-interpolant Maxwell diagnostic: p^2=0, but d^4 H_22/dt^4 at 0 = 4.\nFine-gauge diagnostic: a nonzero periodic pure gauge lies in ker(H_Maxwell + 2P).\nGauge-algebra diagnostic: two killed reciprocal modes have a surviving nonzero su(2) commutator.\nThree obstruction diagnostics passed; no claim about Craig's actual reconstruction was tested.\n\nn1/mixed_ward_continuum.py\nMixed continuum Ward: 256 exact symbolic matrix entries vanish.\nWithout nonlinear gluino variation: 96 entries remain nonzero.\n\nn1/holonomy.py\n32 charged color-momentum modes at each holonomy on the periodic 2^4 torus\n704153/1000000 < exp(Gamma_1(2*pi/3) - Gamma_1(pi)) < 704154/1000000\n\nn1/su5_scalar_channels.py\nSym^2(10)  (Dynkin labels, dimension, multiplicity)\n    (0, 0, 0, 1) 5 1\n    (0, 2, 0, 0) 50 1\n10 x 5bar  (Dynkin labels, dimension, multiplicity)\n    (0, 1, 0, 1) 45 1\n    (1, 0, 0, 0) 5 1\nSym^2(5bar)  (Dynkin labels, dimension, multiplicity)\n    (0, 0, 0, 2) 15 1\nIndependent Hermitian mass terms: 2\nIndependent quartics with two fields and two conjugates: 5\n\nmssm/invariants.py\nAnomaly traces: {'SU(3)^3': 0, 'SU(3)^2 y': 0, 'SU(2)^2 y': 0, 'y^3': 0, 'gravity^2 y': 0}\n14 weak doublets. The adjoint wino adds 4 to the mod-two index.\nHolomorphic bilinears (matter parity even, odd): [1, 3]\nHolomorphic cubics (matter parity even, odd): [27, 45]\nReal Hermitian scalar invariants (1,1): 47 with matter parity, 53 with gauge symmetry alone\nReal Hermitian scalar invariants (2,2): 1987 with matter parity, 2509 with gauge symmetry alone\n\nmssm/higgs_mass.py\nVerified both polynomial identities in the pointwise lower-bound proof.\nPeriodic 2^4 lattice: a^2 delta_m_Hu^2 / |y_t|^2 = 103/128\nPeriodic 3^4 lattice: coefficient in (737916/1000000, 737917/1000000)\nPeriodic 4^4 lattice: coefficient in (728081/1000000, 728082/1000000)\n\nn4/ward.py\nQ^2 = 0 on 27 independent field types and orientations\nBianchi identity: six independent link words cancel on each of ten triples\nQ S_closed = 0: 240 closed paths, 960 signed variation terms\n\n11 calculations passed.\n",
+  "stderr": ""
+}

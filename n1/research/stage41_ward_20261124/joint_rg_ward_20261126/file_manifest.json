@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "task_id": "stage41-ward-20261124",
+  "human_operator": "Li Botao",
+  "ai_system": "ChatGPT, GPT-6 Astra Pro",
+  "prior_publication_commit": "c1d727399c8b0da79432c5fd9eed7464f4547ef2",
+  "main_scientific_input": "aac65b7e7e20d09d761487254c62fb962c06301c",
+  "scope": "Actual full Majorana kernel bounds, conditional marked gauge-cluster bridge, pinned joint-supplier audit, exact density/defect study, and distinct internal AI reviews. No milestone or score change.",
+  "entries_exclude_this_manifest": true,
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 8867,
+      "sha256": "fc54aba39ca08d9262de039241cc361f85a53183e28a98a26045e4951174b5cb",
+      "git_blob_sha1": "f77a5a79b6e267b2eff1681e940491e89ed7bb0a"
+    },
+    {
+      "path": "CONTINUE.md",
+      "bytes": 4129,
+      "sha256": "06700952a54808067ae34498634a3566500ab5a49c700b22cebb41133c9442ce",
+      "git_blob_sha1": "88c0a52ea630521264d90b1bcb95b4c9d27cef98"
+    },
+    {
+      "path": "marked_cluster_bridge.md",
+      "bytes": 12697,
+      "sha256": "6a7aea72d321cde0edbf6d0c827686f0a1d53522666788cbe46e91aba97d7ef8",
+      "git_blob_sha1": "d56d84b0763e485683779dcb2856bee18952e567"
+    },
+    {
+      "path": "marked_cluster_review.md",
+      "bytes": 7998,
+      "sha256": "3b7f9181401483e2cf130f7ce61de9425361b207128a0bfa2df6bd2f08a07335",
+      "git_blob_sha1": "89c74c03fdca944a88f1cce5596a594961189007"
+    },
+    {
+      "path": "verify_marked_clusters.py",
+      "bytes": 9123,
+      "sha256": "b31179147418dd4ca7cbdccdc37620dbd65c83f16996e9f118f3adf7acddd89c",
+      "git_blob_sha1": "9b9eb7b7bc5735370e71d93680bef16aa69d20d5"
+    },
+    {
+      "path": "marked_cluster_verification.json",
+      "bytes": 1403,
+      "sha256": "88dea79853919453fd4246fa72935d4b6b46035e67cf20b0dbb622abfbe98a30",
+      "git_blob_sha1": "23409346cf032087498620f877a46ca356cd33a8"
+    },
+    {
+      "path": "vendor/verify_grassmann_clusters.py",
+      "bytes": 15580,
+      "sha256": "ed16eda79f2218ed16aa53ffa2e9c54b6b254bce262438772c7a5be9380d87ba",
+      "git_blob_sha1": "b4a3b176bf27687deb52b9a856b5b761947fc670"
+    },
+    {
+      "path": "ward/kernel_derivative_bound.md",
+      "bytes": 18232,
+      "sha256": "46614d3d914f661eaa646665ef7c74eed44030ea10e27046e1ea2280788b5d17",
+      "git_blob_sha1": "328e090b6f96e4b49fe33e90480c5396bb6c7d32"
+    },
+    {
+      "path": "ward/verify_kernel_contact.py",
+      "bytes": 6043,
+      "sha256": "bf0eb9e78c15b3f1e0cc0c82e31003e5506cebeafa88c3dad985ca17e2c7e2e3",
+      "git_blob_sha1": "d1462bcda69b71e19a093a78fb5c74bcd1da6975"
+    },
+    {
+      "path": "ward/kernel_contact_verification.json",
+      "bytes": 1753,
+      "sha256": "701b076989a7f99309f73caeb559ba0d1b54603edc445132e5b78a1e591ca584",
+      "git_blob_sha1": "dcb84c128070094fba124e9aad47663288c3ed1d"
+    },
+    {
+      "path": "ward/independent_review.md",
+      "bytes": 9663,
+      "sha256": "04da37755cb8a1b10a5b14436a4d302c1e1cbf69e915dde2776e6ac429a17ed6",
+      "git_blob_sha1": "18a0722c5895769b90d8b35fd459ddbba5754c34"
+    },
+    {
+      "path": "ward/independent_review_receipt.json",
+      "bytes": 4037,
+      "sha256": "8ce49773235dff56a1973a1384e22f86e93a691a57d7109d0acb0d2b988fe197",
+      "git_blob_sha1": "3c5a76258e98028b06243c3f901b2e0becc6e25f"
+    },
+    {
+      "path": "ward/independent_verification.log",
+      "bytes": 852,
+      "sha256": "d203a86353118a854579205ef417f75983b1cb46601806552fef113d7edcc221",
+      "git_blob_sha1": "cd6344b7b58b2b1e48611870a5136e375bd92438"
+    },
+    {
+      "path": "study/joint_density_defect_transport.md",
+      "bytes": 14957,
+      "sha256": "6c98434020661e200c1715a47321694a883febc6dfb0f61042c21b3b9af6d9f5",
+      "git_blob_sha1": "b8f16688ca7e242175fb38ed9183ecd30001c527"
+    },
+    {
+      "path": "study/independent_review.md",
+      "bytes": 3946,
+      "sha256": "092e10c5aec748436480e572b920f5c3e643ea7f0888a9825a77419b3ee6a780",
+      "git_blob_sha1": "0acd4359eaa95e15d7c1bd5efd99605068ad8f3d"
+    },
+    {
+      "path": "audit/README.md",
+      "bytes": 14452,
+      "sha256": "67de73c33c23a03c4010f0fac37e59609cee0a5af68f31cda5ebce1f9e30a40f",
+      "git_blob_sha1": "a4efb0b817292387bdea490fc8a793bb55c436ba"
+    },
+    {
+      "path": "audit/source_manifest.json",
+      "bytes": 12462,
+      "sha256": "e31af0cc49791acacd54aaf0547d8ea867592fb9e92899e579a309d6cd88c807",
+      "git_blob_sha1": "393b489d3d982eb3b45edaed4719f35e8bed26a6"
+    },
+    {
+      "path": "audit/source_receipt.json",
+      "bytes": 4940,
+      "sha256": "d641fc1cd9f3f32db93259f155d1c765c86e785212ec674d1e95bb4129e95050",
+      "git_blob_sha1": "fee6ac68aedd34d6d0adf1cc90d60a425fd97d2f"
+    },
+    {
+      "path": "integration_review.md",
+      "bytes": 9173,
+      "sha256": "1743f4527dfd2e8b57acb531e9a9094b8b134561564ec1a7e436c35ce3e1f873",
+      "git_blob_sha1": "eb31b5749f8f5b9fb6084995beb8b2de4e2a0c71"
+    }
+  ]
+}

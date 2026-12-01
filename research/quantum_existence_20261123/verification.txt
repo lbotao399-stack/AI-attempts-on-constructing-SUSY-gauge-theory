@@ -1,0 +1,50 @@
+
+compact_lattice.py
+Periodic spatial lattice: sites=64, links=192, plaquettes=192.
+Noncommuting rational SU(2) configuration: exact W = 12425849/2112500
+All 576 force components transform by the endpoint adjoint action; W and |grad W|^2 invariant.
+Product-geodesic Hessian: exact second derivative = -15022011/33800000
+Verified |Hess W(v,v)| <= 2*kappa*||v||^2 = 1089/8
+Identity Hessian: W''=kappa*||curl v||^2/8 = 2157/64
+Exact lattice geometry, gauge covariance, Hessian and quadratic coefficient checks passed.
+
+independent_matrix_audit.py
+Independent 2x2 matrix audit: all twelve non-Abelian plaquette force components agree.
+Force components in oriented plaquette order: [-2737/208000, 511/208000, 1127/208000, 1127/208000, 511/208000, -2737/208000, -1127/208000, -511/208000, 2737/208000, 49/8320, -7/8320, 2737/208000]
+Independent 2x2 matrix audit: W' = -5383/104000 ; W'' = -3727/13000
+Both inverse-link derivative signs and the mixed second-derivative factor two verified.
+
+compact_link_checks.py
+SU(2) Lie brackets and tangency to the unit sphere: exact.
+All eight basis-form polarizations: d^2=delta^2=Q^2=(Q adjoint)^2=0.
+Removing the Maurer-Cartan term gives nonzero residual: {3: -q3/2, 5: q2/2, 6: -q1/2}
+Normalized-vacuum numerator exp[-kappa(1-q0)/2]: Q=Q adjoint=H=0 exactly.
+Haar normalization: Z=exp(-kappa) sum_m kappa^(2m)/(4^m m!(m+1)!).
+Checked 13 normalization coefficients and 26 exact integration-by-parts coefficients.
+At kappa=1/16: weighted Ricci lower bound=1/4, scalar Hamiltonian gap>=1/8.
+Dobrushin row sum <=12 tanh(1/16)<12/16=3/4<1.
+
+one_loop_blocking.py
+General SU(2) curvature: all 18 independent curvature entries retained.
+tr_ad(T_a T_b) = -2 delta_ab; all 27 cubic anomaly traces vanish.
+a4 / tr_ad(F_mu_nu F_mu_nu): vector=-5/3, ghost=1/12, squared Majorana=-2/3
+Determinant weights: vector=1/2, ghost=-1, squared Majorana=-1/4
+Weighted coefficient: -5/6 - 1/12 + 1/6 = -3/4
+SU(2): b0 = 3 * 2 = 6; coefficient of g^3 in beta = -3/(8*pi^2)
+Coefficient of hbar*log(Lambda^2/mu^2) in bare inverse coupling = 3/(8*pi^2)
+Bosonic finite-rank determinant ratio: 8354/4455
+Bosonic fine/coarse normalization identity passed exactly.
+Majorana fine Pfaffian: 8695/81
+Majorana coarse Pfaffian: 37422/1739
+Majorana fine/coarse product: 2310
+Majorana normalization and antisymmetry passed exactly.
+
+trace_sector_checks.py
+SL(2,C) tangent charge: trace constraint and nilpotence passed exactly.
+Five remaining fermions without radial insertion: exact integral = 0.
+With radial insertion, reduced fixture coefficient = -35021953/132300
+Restoring the trace coupling, full fixture coefficient = -595373201/1719900
+Determinant-one face curvature trace = -1/2
+All exact trace-sector checks passed.
+
+5 isolated calculations passed.

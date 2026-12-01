@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "scope": "Exact rational constants and the complete prescribed 81-site forest",
+  "main_input": "aac65b7e7e20d09d761487254c62fb962c06301c",
+  "ward_response_input": "9e1e1902bcf11ccf742f343225146f2ba6a837b8",
+  "source_blobs": {
+    "exact_blocking.md": "e002bf79664cbee709479407f7ae9a9728935fc1",
+    "joint_density_norm.md": "e76e609360bb4f870dbfb05d60d320cd97fd4436",
+    "exact_reference_transport.md": "bcfc147dc42f4520710912083532f73efab2f0f8",
+    "current_and_ward.md": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+    "coupled_physical_response.md": "4c32c93fbb9aa86f740e7f27ea96af07aa9c3f98",
+    "complete_grassmann_cluster_bounds.md": "f108388de21c0fa1cf7688ce0e691f41c31aa36f"
+  },
+  "full_fine_sites_per_cell": 81,
+  "forest_edges": 80,
+  "maximum_path_length": 8,
+  "maximum_vertex_degree": 5,
+  "sum_degrees": 160,
+  "one_link_occurrences_per_path": "at most one",
+  "one_link_holomorphic_radius": "1/16",
+  "covariance_norm_majorant": "353/675",
+  "input_radius_majorant": "359/180",
+  "complete_coefficient_value_input_radius_h1": "517/540",
+  "complete_coefficient_value_input_radius_h2": "629/540",
+  "one_link_kernel_derivative_constant": 16,
+  "all_links_scalar_direction_constant": 128,
+  "fermion_shift_constant": 66,
+  "forest_Ward_contact_coefficient_of_g_squared": 960,
+  "kernel_derivative_norms": [
+    "C10 exterior decomposition",
+    "W5 complete coefficient value"
+  ],
+  "Ward_contact_norm": "C10 exterior decomposition only",
+  "W5_gauge_jets_or_connected_support_proved": false,
+  "all_Grassmann_degrees_analytic_proof_required": true,
+  "physical_conditional_gauge_derivative_bound_proved": false,
+  "small_total_supersymmetry_defect_proved": false,
+  "interacting_RG_closure_proved": false
+}

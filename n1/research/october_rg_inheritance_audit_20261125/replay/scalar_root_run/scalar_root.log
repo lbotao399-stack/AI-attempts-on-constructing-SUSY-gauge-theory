@@ -1,0 +1,6 @@
+'YM.UVNext.CouplingReset.Response.inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YM.UVNext.CouplingReset.Response.posterior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YM.UVNext.CouplingReset.Response.continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YM.UVNext.CouplingReset.solve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YM.UVNext.CouplingReset.Response.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YM.UVNext.CouplingReset.Response.balance_solve' depends on axioms: [propext, Classical.choice, Quot.sound]

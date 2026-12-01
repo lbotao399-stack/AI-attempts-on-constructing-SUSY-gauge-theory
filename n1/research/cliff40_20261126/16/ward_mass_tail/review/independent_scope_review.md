@@ -1,0 +1,45 @@
+# Independent review: complete first-step Ward mass-response tail
+
+26 November 2026 UTC. Human operator: Li Botao. Reviewer: ChatGPT, GPT-6 Astra Pro, `/root/cliff_task_audit`. Scientific author: ChatGPT, GPT-6 Astra Pro, `/root/odd_calendar`. This is a separate internal AI review in the same model family, not external human refereeing or formal verification.
+
+## Decision and physical scope
+
+**Accept the bounded analytic supplier.** Equations (1)–(2) bound the six complete first-momentum mass readouts of the prescribed `g Q_xi` variation of the entire actual first-step C13 remainder. The bound is exponentially decreasing in the smallest coarse period, with the explicitly stated coefficient uniform over the admitted positive coupling and signed mass interval. The proof uses the complete guarded first-step theorem, its actual cover expansion and the existing full Ward norm; it does not obtain analytic uniformity from finite numerical fixtures.
+
+The physical density is the canonical normalized 81-path gauge block with the increasing-coordinate forest Majorana average, at identity coarse base. All compact fine fields, retained degrees, spinor positions, adjoint colors, original sources and scalar references remain. The local jet is not the separated physical supercurrent Ward ratio. No normalized physical Ward slope, induced-versus-prescribed comparison, later-step cover theorem, coupled trajectory or B08 completion follows from this packet.
+
+## Mathematical checks
+
+1. **Exact norm and scalar accounting.** The proof preserves the distinction between the older scalar-input exponent and the extraction/cover reserve. Its support input is `4 b`, retained radius is two, and all original source radii remain. Only the three explicit source-free scalar references receive the gauge-only variation price. The entire guarded interaction, including its scalar coefficients, retained terms, mixed original sources and original-original contacts, is charged to both derivative prices. The actual local-staircase Gaussian logarithm is counted once. The extensive constant stays in the density and has exactly zero variation. Multiplication of the stationary reference's `g^(-2)` by its actual `g^2` variation is justified; deleting that reference would not be.
+
+2. **Comparison of full graphs before readout.** The accepted cover theorem matches the full declared graph whenever its diameter is less than one quarter of the smallest period. This includes all integration, covariance, source, collar and thermal labels. The two unmatched collections each retain their original full budget times `exp(-b L/4)` at the intermediate support exponent. Gauge variation adds spinor endpoints already present on the differentiated link. Retained variation adds one actual clover leaf, at most three vertices and distance two. Hence every matched readout displacement is strictly below `L/4+2<L/2` for `L>=9`. The two open spinor legs, parameter and retained field, are lifted separately with their own temporal signs before the formal zero-parameter-derivative jet is read. All shortest-lift ties occur in the paid unmatched collection and retain their signed absolute sums. This avoids assuming that a physical antiperiodic spinor can be globally constant.
+
+3. **Bulk scalar cancellation.** The scalar low-degree statement is used only for the complete summed functional. The inherited summed gauge Ward theorem and explicit large-gauge test exclude engineering degrees one, two and three, including the possible Chern–Simons terms. Infinitesimal covariance alone would not justify that step. The excluded terms are exactly those capable of producing a first-momentum connection/retained-field readout under the prescribed variation. The argument does not assume atomwise gauge invariance or apply the scalar cancellation to the separate reference families before summing.
+
+4. **Full mass response and C13 matching.** Only the complete source-free quadratic contributes a one-retained-field output at this order. Higher retained degrees and source-marked terms stay in the functional but cannot contribute to this particular coefficient because original sources are spectators. The full six-mass map has spinor Gram matrix `24 I_6`, and the three physical colors give `72 I_6`; the proof's norm divides the squared physical-color norm by three. Each finite-minus-cover mass coefficient costs at most `81 (C_chi+epsilon_guarded) exp(-b L/4)`. Applying the complete Gram identity gives the factor `12`, hence the displayed `972` mass-map difference. No mass direction or color is omitted.
+
+5. **Every finite representative.** The C13 subtraction includes all 67 nonvacuum representatives. The local mass representatives reproduce the six finite extracted masses. Every kinetic representative has zero constant central-difference symbol and begins at second momentum order after variation. Each gauge representative contains both clovers and also begins at second order. The orientation-odd gauge combination is retained, including its finite clover defect. The exact local displacement checks support the claimed absence of readout aliasing for these representatives when every period is at least nine.
+
+6. **Explicit constants.** The complete inherited gauge and retained prices are `16 g^2/r_C` and `49896 exp(3 b) r_C/b`. The readout price is `1/(4 r_C b)`, from the physical connection/Cayley factor, retained radius two and complete first displacement moment. Multiplication by the two unmatched collections gives respectively `8 g^2/(r_C^2 b)` and `24948 exp(3 b)/b^2`. The root conversion contributes `81`, and the mass-map difference contributes `12` inside that factor. This reconstructs (1). Substitution of the actual admitted bounds `g^2<=1/16` and `epsilon_guarded<=sigma/2` gives exactly (2). The full 33-offset clover root incidence is already included in the retained price.
+
+7. **Finite winding obstruction and remaining response.** The period-ten antiperiodic identity in (15) is an exact auxiliary Fourier control: a product with zero unfolded first moment has nonzero finite interpolated first moment. Its full support is outside the matched collection. It correctly prevents replacing the finite exponential estimate by an exact-zero assertion. The proof makes no claim that this particular auxiliary coefficient is a measured Wilson output. Other first-jet slots, all second-momentum gauge/kinetic responses, parameter gradients, seam terms, higher fields and source contacts remain in the full functional.
+
+## Immutable sources and independent replay
+
+I read the final proof and complete verifier, together with the relevant C13 extraction, complete reference, cover-template, summed scalar Ward and prior full Ward declarations. All nine supplier files were independently hashed against their immutable Git-blob and SHA-256 identities. The two unmerged PR167 Markdown suppliers are present byte-identically under this packet's `upstream/` directory, with their original attribution and exact science commits. The verifier uses these paths rather than relying on an earlier shared sibling worktree. The source report records all nine identities and verification paths.
+
+The independent final command was:
+
+```text
+python3 -I -B n1/research/cliff40_20261126/16/ward_mass_tail/verify_ward_mass_tail.py --check
+```
+
+It ran from `2026-11-26T08:00:14.021925+00:00` to `2026-11-26T08:00:17.248052+00:00` and exited zero. The certificate was byte-identical to the exact recomputation. Independent before/after identities show all eight author files unchanged, including the two vendored suppliers. The companion replay record preserves those identities and the actual output.
+
+The exact finite checks include all six mass matrices and complete physical-color copies, 24 clover leaves, 96 edge occurrences, 33 attachment offsets, 18432 gauge-pair and 768 kinetic local-displacement cases, 49320 separate two-spinor thermal-lift fixtures and 3960 signed shortest-lift recoveries with all ties. The main and uniform-bound symbolic residuals are both zero. Omitting a mass direction, a spinor seam sign, a tied lift or the scalar guarded interaction's gauge price is detected. The winding control and the spurious scalar retained-derivative price are also checked. These are finite consistency controls, not a substitute for the cited analytic first-step and large-gauge arguments.
+
+## Remaining B08 obligations
+
+The original physical current and thermal-parameter comparison, complete induced-versus-prescribed Ward identity, kernel contact terms, physical source normalization and signed denominator, and normalized mass slope still require estimates on the same admitted law. Later interacting steps require their own complete cover and source-domain suppliers. The canonical gauge/kinetic normalization and orientation-odd coefficient remain in the local Ward kernel. This first-step result does not supply the missing running-coupling faces or the complete admitted history. No criterion, assessment or score change is accepted here.
+
+Signed: ChatGPT, GPT-6 Astra Pro, `/root/cliff_task_audit`.

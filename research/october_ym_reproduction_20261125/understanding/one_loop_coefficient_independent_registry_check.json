@@ -1,0 +1,110 @@
+{
+  "status": "pass",
+  "claim": "Whole-file identity and exact source-declaration token checks only",
+  "lean_run": false,
+  "proof_verified": false,
+  "supplier_edges_semantically_verified_by_checker": false,
+  "expected_review_commit": "b379615f559643d30b49fb2e05e1efb83d755fc8",
+  "expected_original_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "commit_authentication": "Expected pins recorded; this checker does not contact GitHub or authenticate Git history",
+  "files_checked": 11,
+  "declarations_checked": 167,
+  "inspection_counts": {
+    "definition_or_contract_read": 61,
+    "statement_and_proof_body_read": 106
+  },
+  "archive_files_checked": 11,
+  "supplier_edges_referentially_checked": 38,
+  "lexical_negative_controls": "pass",
+  "failures": [],
+  "files": [
+    {
+      "path": "submission/YM/Next/STATIONARY/Joint/Completion.lean",
+      "sha256": "009352832bb017a1908af9ec13800d48ff53175a692d25433c92b04ea9c2ca5e",
+      "hash_matches": true,
+      "declarations_checked": 1,
+      "archive_sha256": "009352832bb017a1908af9ec13800d48ff53175a692d25433c92b04ea9c2ca5e",
+      "archive_matches": true
+    },
+    {
+      "path": "submission/YM/Next/STATIONARY/Joint/OnShell.lean",
+      "sha256": "aa3b8fa084f97ed2f9c348b6a24a91c2adc5ed27a23e7665c682e7d0396523a2",
+      "hash_matches": true,
+      "declarations_checked": 17,
+      "archive_sha256": "aa3b8fa084f97ed2f9c348b6a24a91c2adc5ed27a23e7665c682e7d0396523a2",
+      "archive_matches": true
+    },
+    {
+      "path": "submission/YM/Next/STATIONARY/Loops/Fourier.lean",
+      "sha256": "af2e02c2669b7c08558568ccef943bceea631f124022bbc6cae597550484c4de",
+      "hash_matches": true,
+      "declarations_checked": 2,
+      "archive_sha256": "af2e02c2669b7c08558568ccef943bceea631f124022bbc6cae597550484c4de",
+      "archive_matches": true
+    },
+    {
+      "path": "submission/YM/Next/STATIONARY/OneLoop/Lattice.lean",
+      "sha256": "e48813bb92b6557b5ccb50f5beb8b90f13a42b6780aae26e5850309e99a4f8d5",
+      "hash_matches": true,
+      "declarations_checked": 10,
+      "archive_sha256": "e48813bb92b6557b5ccb50f5beb8b90f13a42b6780aae26e5850309e99a4f8d5",
+      "archive_matches": true
+    },
+    {
+      "path": "submission/YM/Next/STATIONARY/OneLoop/Weights.lean",
+      "sha256": "4314eb969394c326e4804255db2719146a385d764479336a379afb943df1bee9",
+      "hash_matches": true,
+      "declarations_checked": 1,
+      "archive_sha256": "4314eb969394c326e4804255db2719146a385d764479336a379afb943df1bee9",
+      "archive_matches": true
+    },
+    {
+      "path": "submission/YM/Next/STATIONARY/OneLoop/WilsonVertices.lean",
+      "sha256": "fbe3b20b42c72ab18700be092fa7f4f3af9b71efdfbf0fca426f88c7b5661697",
+      "hash_matches": true,
+      "declarations_checked": 5,
+      "archive_sha256": "fbe3b20b42c72ab18700be092fa7f4f3af9b71efdfbf0fca426f88c7b5661697",
+      "archive_matches": true
+    },
+    {
+      "path": "submission/YM/Next/STATIONARY/OneLoop/Propagators.lean",
+      "sha256": "a65352f0c7aba8f13ee1015266cd523b8de0f1dafe2c75c59db3217d5a702404",
+      "hash_matches": true,
+      "declarations_checked": 7,
+      "archive_sha256": "a65352f0c7aba8f13ee1015266cd523b8de0f1dafe2c75c59db3217d5a702404",
+      "archive_matches": true
+    },
+    {
+      "path": "submission/YM/Next/STATIONARY/OneLoop/Bubbles.lean",
+      "sha256": "6be711bb23ad45759d71d1872e2789874b016e251d295f2825927f5aaaad9fb3",
+      "hash_matches": true,
+      "declarations_checked": 54,
+      "archive_sha256": "6be711bb23ad45759d71d1872e2789874b016e251d295f2825927f5aaaad9fb3",
+      "archive_matches": true
+    },
+    {
+      "path": "submission/YM/Next/STATIONARY/OneLoop/MomentumIntegral.lean",
+      "sha256": "064ef92d2f29bd56524a866e5c8848cea875254217b3280aded8c14f86d276c4",
+      "hash_matches": true,
+      "declarations_checked": 55,
+      "archive_sha256": "064ef92d2f29bd56524a866e5c8848cea875254217b3280aded8c14f86d276c4",
+      "archive_matches": true
+    },
+    {
+      "path": "submission/YM/Gauge/Colors.lean",
+      "sha256": "b908d8de3831e5bc9ba719d85304463c6c7387fba188c35b395944d487e5ab9c",
+      "hash_matches": true,
+      "declarations_checked": 2,
+      "archive_sha256": "b908d8de3831e5bc9ba719d85304463c6c7387fba188c35b395944d487e5ab9c",
+      "archive_matches": true
+    },
+    {
+      "path": "submission/YM/Gauge/Casimir.lean",
+      "sha256": "4167d5ff7a460a0c5d71e8f3a76b0f920f5ac58ebe0b26f6aa046bff8169774d",
+      "hash_matches": true,
+      "declarations_checked": 13,
+      "archive_sha256": "4167d5ff7a460a0c5d71e8f3a76b0f920f5ac58ebe0b26f6aa046bff8169774d",
+      "archive_matches": true
+    }
+  ]
+}

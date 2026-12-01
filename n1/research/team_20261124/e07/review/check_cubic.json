@@ -1,0 +1,56 @@
+{
+ "conventions": {
+  "C_antisym": true,
+  "gT_C_eq_minus_C_g": true,
+  "clifford": true,
+  "adT3_12": -1.0,
+  "C(1-g1)/2_11": "0.5j",
+  "ad_is_eps": true
+ },
+ "E01_fierz": {
+  "max|O_T|": 4.0,
+  "max|O_S+O_T|": 0.0,
+  "max|O_E-O_T|": 0.0,
+  "max|O_B+O_T|": 0.0
+ },
+ "Bcubic_U1_constant": {
+  "nonzero_ordered_monomials": 0,
+  "max_coefficient": 0.0
+ },
+ "Bcubic_U1_linear_profile": {
+  "nonzero_ordered_monomials": 84,
+  "max_coefficient": 1.0
+ },
+ "Bcubic_U1_linear_eta_degree_max": {
+  "0": 0.0,
+  "1": 1.0,
+  "2": 0.0,
+  "3": 0.0
+ },
+ "Bcubic_U1_linear_minus_closed_form_max": 0.0,
+ "pure_gauge_constant_max": 5.551115123125783e-16,
+ "pure_gauge_linear_minus_U1_linear_max": 5.551115123125783e-16,
+ "pure_gauge_linear_with_wrong_transport_minus_U1_max": 1.3064600833411382,
+ "smooth_background_rows": {
+  "0.01": {
+   "|B|/a^4.5": 2.682380171426781,
+   "rel(B/a^5.5, prediction)": 0.006746363857749734
+  },
+  "0.02": {
+   "|B|/a^4.5": 5.372007328769378,
+   "rel(B/a^5.5, prediction)": 0.01347339398892965
+  },
+  "0.04": {
+   "|B|/a^4.5": 10.771944145374777,
+   "rel(B/a^5.5, prediction)": 0.026868797878521644
+  },
+  "0.08": {
+   "|B|/a^4.5": 21.646841244780738,
+   "rel(B/a^5.5, prediction)": 0.053421242535775355
+  }
+ },
+ "smooth_background_fitted_power": {
+  "|B|/a^4.5": 1.0041458147054998,
+  "rel(B/a^5.5, prediction)": 0.995151294983919
+ }
+}

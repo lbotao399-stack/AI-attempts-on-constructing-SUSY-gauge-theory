@@ -1,0 +1,57 @@
+{
+  "status": "PASS",
+  "independent_pfaffian_coefficients": 18,
+  "unblocked_model_dirac_zero_modes_retained": true,
+  "nonlinear_average_degree5_low_operator_contribution_required": true,
+  "nonlinear_curvature_counterterm": "s**6 + 2*s**5 + s**4",
+  "complex_form_coercivity": "47/64",
+  "complex_time_bound": "31/64",
+  "local_remainder_factor": "1/120",
+  "cases": [
+    {
+      "seed": 1,
+      "massless_dirac_determinant": 0,
+      "fine_block_invertible": true,
+      "full_link_coefficients_1_to_6": [
+        "-1476/2365",
+        "30604406/72711925",
+        "-50484144/168952375",
+        "-9949626420835862/89879408632495625",
+        "9655253308323242502/1062824007079260765625",
+        "-8393229058057925988121054/333300545796049096839234375"
+      ],
+      "degree5_from_operator_degrees_1_to_4": "1259115521105502/89879408632495625",
+      "degree5_det5_part": "-1821715185781176/369935261774890625"
+    },
+    {
+      "seed": 3,
+      "massless_dirac_determinant": 0,
+      "fine_block_invertible": true,
+      "full_link_coefficients_1_to_6": [
+        "670/2673",
+        "5438920/92884077",
+        "-6683291737744/12662236028871",
+        "-714823073857267/8627451760141929",
+        "10201510389177410/35640003221146308699",
+        "-4344859347820372517761832/694772958753634938430650111"
+      ],
+      "degree5_from_operator_degrees_1_to_4": "57941996183986280/1613333479146540723",
+      "degree5_det5_part": "-4861708478394610/136456677839404593"
+    },
+    {
+      "seed": 6,
+      "massless_dirac_determinant": 0,
+      "fine_block_invertible": true,
+      "full_link_coefficients_1_to_6": [
+        "1904/4125",
+        "136216096/221203125",
+        "-25263962543156/46535607421875",
+        "-2231648545195402/75620362060546875",
+        "2133769033210327677952/17156369642486572265625",
+        "-214043054651831432143752809/9384105285199092864990234375"
+      ],
+      "degree5_from_operator_degrees_1_to_4": "1103291325338905892/9150063809326171875",
+      "degree5_det5_part": "22658474834625524/5971587066650390625"
+    }
+  ]
+}

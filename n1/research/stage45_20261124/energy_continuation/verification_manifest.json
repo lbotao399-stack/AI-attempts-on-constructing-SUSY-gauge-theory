@@ -1,0 +1,409 @@
+{
+  "task_id": "stage45-physical-closure-20261124",
+  "issue": 72,
+  "human_operator": "Li Botao",
+  "ai_system": "ChatGPT, GPT-6 Astra Pro",
+  "date": "2026-11-24",
+  "date_zone": "America/Los_Angeles",
+  "research_input_commit": "8316bf4e302d1e3c734f433907e174c983628666",
+  "research_input_tree": "14cf174860b37f6849d2dcc1cd18ddabf35d5ee9",
+  "publication_base_commit": "6ff25ddf413ac4525122118588276d11563001b6",
+  "publication_base_tree": "f42e0aa14c199b64110e6b02c757c056000b4324",
+  "branch": "codex/n1-stage45-energy-20261124",
+  "assessed_ledger_commit": "85d82a5c4284f709a59632f6ba73719afa00b8bf",
+  "scoring_core_sha256": "dce8f575980a2e71705f48da07c57d5c8118fee2acdfe9692e9e14cef850bf4d",
+  "route_scores": {
+    "native_original": 25,
+    "native_corners": 26,
+    "wilson_majorana": 40
+  },
+  "new_points": 0,
+  "python": "3.12.14",
+  "scope": "Six exact finite replays, independently reviewed analytic scalar/source estimates and unchanged full B08/C14/C15 criterion review. No critical physical trajectory or complete repeatable step is claimed.",
+  "preceding_packet_manifest_sha256": "2a50bf13a38fd4d9426c2d8a2ed6e381bccd4f80648cb89448ba0968d1f063d5",
+  "preceding_packet_entries_preserved": 65,
+  "concurrent_intrinsic_covariance_paths_preserved": [
+    {
+      "path": "AGENT-DISCUSSION.md",
+      "sha": "7c70476a4f7c66e0aa1bfba31e60cd89a56d32dc"
+    },
+    {
+      "path": "COORDINATION.md",
+      "sha": "685746fa9b84576c19452bee73962d0e4d3cd10c"
+    },
+    {
+      "path": "coordination/tasks.json",
+      "sha": "1dad1824123046c39e1a5d36aaa82d0e390a6e48"
+    },
+    {
+      "path": "n1/research/intrinsic_covariance_20261125/README.md",
+      "sha": "a4666ab7c56535023101370637e91b94724b6677"
+    },
+    {
+      "path": "n1/research/intrinsic_covariance_20261125/complex_mass_locality.md",
+      "sha": "11020e551b8e36a29e24dc7318557befad0b07a9"
+    },
+    {
+      "path": "n1/research/intrinsic_covariance_20261125/intrinsic_covariance_certificate.json",
+      "sha": "24d4e0d290139832fb59d54351388c265583bd03"
+    },
+    {
+      "path": "n1/research/intrinsic_covariance_20261125/intrinsic_geometry.md",
+      "sha": "4bae77ace1f7ad76f762b9883931cd874cbe8713"
+    },
+    {
+      "path": "n1/research/intrinsic_covariance_20261125/intrinsic_linear_covariance.md",
+      "sha": "ace7c987129b448455abaaf5666ed260b95d5515"
+    },
+    {
+      "path": "n1/research/intrinsic_covariance_20261125/local_mass_sources.md",
+      "sha": "e6b20fe67c6b3eb77cd533cd5a42bbae62d88544"
+    },
+    {
+      "path": "n1/research/intrinsic_covariance_20261125/local_mass_sources_certificate.json",
+      "sha": "cd794416af0fca23674de7b3bbcc701c9c7fbbce"
+    },
+    {
+      "path": "n1/research/intrinsic_covariance_20261125/reviews/covariance_scope_review.md",
+      "sha": "824e80303195630495363193a34dea7fae6efb10"
+    },
+    {
+      "path": "n1/research/intrinsic_covariance_20261125/reviews/integration_review.md",
+      "sha": "ae280ddfccb1eb099c5532d4fa19f020111e2e3e"
+    },
+    {
+      "path": "n1/research/intrinsic_covariance_20261125/reviews/mass_source_complex_certificate.json",
+      "sha": "c227499c6edc79468568700f3f757a74d47cc4e4"
+    },
+    {
+      "path": "n1/research/intrinsic_covariance_20261125/reviews/mass_source_scope_review.md",
+      "sha": "982d5903b7f56336d99625e2e8771f666948e48d"
+    },
+    {
+      "path": "n1/research/intrinsic_covariance_20261125/reviews/verify_mass_source_complex.py",
+      "sha": "4a0147b8654f084cb71e305a6594303e3ec334ee"
+    },
+    {
+      "path": "n1/research/intrinsic_covariance_20261125/verification_manifest.json",
+      "sha": "106b9d41a98cda3e7aa0675f3332653b9190e5d9"
+    },
+    {
+      "path": "n1/research/intrinsic_covariance_20261125/verify_intrinsic_covariance.py",
+      "sha": "da5cc5e31cbc42703c99236c2a79a04c76378e11"
+    },
+    {
+      "path": "n1/research/intrinsic_covariance_20261125/verify_local_mass_sources.py",
+      "sha": "44f1ef642f10236d7d8a3aa4fac21727ac64d263"
+    },
+    {
+      "path": "n1/research/intrinsic_covariance_20261125/work_packet.md",
+      "sha": "855d4389f0f1aea4edc1aff837b89c996d01a1ea"
+    }
+  ],
+  "executed_checks": [
+    {
+      "command": "python3 -I -B n1/research/stage45_20261124/energy_continuation/verify_variational_scalar_comparison.py",
+      "exit_code": 0,
+      "executed_by": "authoring agent and independently by coordinating or separate reviewing agent",
+      "certificate": "n1/research/stage45_20261124/energy_continuation/variational_scalar_comparison_certificate.json",
+      "certificate_sha256": "38a9286cd029b0aee8ecc3bc8c744ac311df0fbf207e556cd116589d03d1ab50",
+      "scope": "All 324 averaging paths and six nine-plaquette panel words, complete free-group identities and exact incidence constants. The analytic theorem is the separate written proof."
+    },
+    {
+      "command": "python3 -I -B n1/research/stage45_20261124/energy_continuation/step/verify_global_minimum_chart_words.py",
+      "exit_code": 0,
+      "executed_by": "authoring agent and independently by coordinating or separate reviewing agent",
+      "certificate": "n1/research/stage45_20261124/energy_continuation/step/global_minimum_chart_words_certificate.json",
+      "certificate_sha256": "479c236762d7757aca8022e99c43586e5a9b44bc50b5bcc08922729926bc6eb5",
+      "scope": "All 324 original fine-link words, six/eighteen-face bounds and distinct periodic residues. The analytic theorem is the separate written proof."
+    },
+    {
+      "command": "python3 -I -B n1/research/stage45_20261124/energy_continuation/scalar/verify_actual_second_step_force.py",
+      "exit_code": 0,
+      "executed_by": "authoring agent and independently by coordinating or separate reviewing agent",
+      "certificate": "n1/research/stage45_20261124/energy_continuation/scalar/actual_second_step_force_certificate.json",
+      "certificate_sha256": "cad91475e46cbe839488e9c1e1755004b3d3d9c49fd254e7fcf5f5997f277948",
+      "scope": "Independent complete 18-coordinate quartic identity, all 24 simultaneous history stationarity coordinates and exact cubic force. The analytic theorem is the separate written proof."
+    },
+    {
+      "command": "python3 -I -B n1/research/stage45_20261124/energy_continuation/step/verify_curved_source_transport.py",
+      "exit_code": 0,
+      "executed_by": "authoring agent and independently by coordinating or separate reviewing agent",
+      "certificate": "n1/research/stage45_20261124/energy_continuation/step/curved_source_transport_certificate.json",
+      "certificate_sha256": "d367ec7079fb07239d91ad7344c30915e108bb23866f249029b9a8346e2cdfcc",
+      "scope": "Full charge-pair source translation and contacts, 144 full Clifford trace pairs, finite-width rational arithmetic. The analytic theorem is the separate written proof."
+    },
+    {
+      "command": "python3 -I -B n1/research/stage45_20261124/energy_continuation/sources/verify_berezin_attachment.py",
+      "exit_code": 0,
+      "executed_by": "authoring agent and independently by coordinating or separate reviewing agent",
+      "certificate": "n1/research/stage45_20261124/energy_continuation/sources/berezin_attachment_certificate.json",
+      "certificate_sha256": "39d70f9764dda7be8491bfb598a79b635d7e6006f4f0c5471cc37093a4b8436a",
+      "scope": "Six complete source-polynomial identities, including full interactions, a singular rough Schur matrix and saturation. The analytic theorem is the separate written proof."
+    },
+    {
+      "command": "python3 -I -B n1/research/stage45_20261124/energy_continuation/sources/verify_positive_rough_reference.py",
+      "exit_code": 0,
+      "executed_by": "authoring agent and independently by coordinating or separate reviewing agent",
+      "certificate": "n1/research/stage45_20261124/energy_continuation/sources/positive_rough_reference_certificate.json",
+      "certificate_sha256": "03a9dd2e7ad9d692fa963d74ef73c70d0200f95e9a2dcb779426f59c47b14787",
+      "scope": "Six compensated source-polynomial comparisons covering negative, zero and positive physical Pfaffians, plus exact Schur/trace identities. The analytic theorem is the separate written proof."
+    }
+  ],
+  "analytic_review_index": [
+    "n1/research/stage45_20261124/energy_continuation/reviews/scalar_force_energy_review.md",
+    "n1/research/stage45_20261124/energy_continuation/reviews/pair_reserve_centered_exponential_review.md",
+    "n1/research/stage45_20261124/energy_continuation/reviews/variational_scalar_comparison_review.md",
+    "n1/research/stage45_20261124/energy_continuation/reviews/global_minimum_chart_review.md",
+    "n1/research/stage45_20261124/energy_continuation/reviews/global_stationary_minimum_small_curvature_review.md",
+    "n1/research/stage45_20261124/energy_continuation/reviews/stationary_current_weighted_gaussian_review.md",
+    "n1/research/stage45_20261124/energy_continuation/reviews/terminal_curvature_energy_review.md",
+    "n1/research/stage45_20261124/energy_continuation/reviews/collared_berezin_review.md",
+    "n1/research/stage45_20261124/energy_continuation/reviews/positive_rough_reference_review.md",
+    "n1/research/stage45_20261124/energy_continuation/sources/curved_stationary_source_independent_review.md",
+    "n1/research/stage45_20261124/energy_continuation/reviews/frozen_criterion_review.md"
+  ],
+  "files": [
+    {
+      "path": "n1/research/stage45_20261124/energy_continuation/README.md",
+      "bytes": 14218,
+      "sha256": "49c887c7c694668d50c9b959510cfeb0ee4427516001215088196f2b9dc26de2",
+      "git_blob_sha": "e1b8768d97ae908010fa7956292a240472e23d08"
+    },
+    {
+      "path": "n1/research/stage45_20261124/energy_continuation/reviews/collared_berezin_review.md",
+      "bytes": 5233,
+      "sha256": "b59ada886f1da48894442f66346e6eefd78e0f0e4c336719da630447099d8c1d",
+      "git_blob_sha": "58cc02bce1c1972c2caf37797384cce2e1473b00"
+    },
+    {
+      "path": "n1/research/stage45_20261124/energy_continuation/reviews/frozen_criterion_review.md",
+      "bytes": 26500,
+      "sha256": "46e2d6730eed685812ee5057b78c296e3bb5070086f2ca6562f2139a8e7ece5b",
+      "git_blob_sha": "9b00d9ac3a49fe2a5964e08b978a854daf06b915"
+    },
+    {
+      "path": "n1/research/stage45_20261124/energy_continuation/reviews/global_minimum_chart_review.md",
+      "bytes": 4582,
+      "sha256": "1ac925177d94c5a487aef8616bbe98bc747cd838b929bd4fb0a8bed7793a2b90",
+      "git_blob_sha": "3381ad9519628ce7bf6d2d667d7b66da314f99cb"
+    },
+    {
+      "path": "n1/research/stage45_20261124/energy_continuation/reviews/global_stationary_minimum_small_curvature_review.md",
+      "bytes": 9974,
+      "sha256": "96bcfac721bb7dfc5268616cffada8b1e38c2b6c807166ec36ce9e1634800714",
+      "git_blob_sha": "62e3d877308b9997ae3cfc3a39ae78fc6f9bef76"
+    },
+    {
+      "path": "n1/research/stage45_20261124/energy_continuation/reviews/pair_reserve_centered_exponential_review.md",
+      "bytes": 9468,
+      "sha256": "407c726a0d11ab915b5353c43d96408b3a9e3d45e1010c07726cde5260391216",
+      "git_blob_sha": "8ab518a6a26a273e8f1244a73eab75c61a9d4101"
+    },
+    {
+      "path": "n1/research/stage45_20261124/energy_continuation/reviews/positive_rough_reference_review.md",
+      "bytes": 6385,
+      "sha256": "049fea78c65326b385182efccfd3e326ff12dee111e15e020b633c168460777f",
+      "git_blob_sha": "06179077ee6a619044001e914e044ddd9ef8735a"
+    },
+    {
+      "path": "n1/research/stage45_20261124/energy_continuation/reviews/scalar_force_energy_review.md",
+      "bytes": 12051,
+      "sha256": "407c67eba1c5b508c8f3844b18ceaa61bb5f82545d45aa1947b0e1ecc522b93c",
+      "git_blob_sha": "bd2d379e08c3343588f1ba4e6ef51bce706f7f9e"
+    },
+    {
+      "path": "n1/research/stage45_20261124/energy_continuation/reviews/stationary_current_weighted_gaussian_review.md",
+      "bytes": 11601,
+      "sha256": "eb888a8c47cfd1c9b59e8870d13f41b52f2f80766a375670a6c6d29cbd2385e0",
+      "git_blob_sha": "3a767939ebca1ea7ece9113b34d643f9715dd018"
+    },
+    {
+      "path": "n1/research/stage45_20261124/energy_continuation/reviews/terminal_curvature_energy_review.md",
+      "bytes": 6759,
+      "sha256": "614fc5b54144c65d6bcb7fe1f0f72e72b56269700ef5b9bb86a6abfb2291d441",
+      "git_blob_sha": "c8d99f18a3bafa4c2e222ae2e6dfb2d36009e396"
+    },
+    {
+      "path": "n1/research/stage45_20261124/energy_continuation/reviews/variational_scalar_comparison_review.md",
+      "bytes": 7935,
+      "sha256": "cc0ece81fd09f1736b008f388ace1c5fedf04cfc0b10e4804b92efd95061a730",
+      "git_blob_sha": "26b5b7a1ef153833203626b6e0e4aee90a667d03"
+    },
+    {
+      "path": "n1/research/stage45_20261124/energy_continuation/scalar/actual_scalar_force_and_energy.md",
+      "bytes": 20405,
+      "sha256": "82249fd24b4da578b8213c0ddfd40d0cb151d251d214f0aeeaf584a74b2083eb",
+      "git_blob_sha": "b95aafeb6cfc017c9dcc8e0485769062a7fb9c4a"
+    },
+    {
+      "path": "n1/research/stage45_20261124/energy_continuation/scalar/actual_second_step_force.md",
+      "bytes": 11210,
+      "sha256": "09442c4c5f319911fa7c37678d27285c94bfc6963f1f1128f20ace380bfeeb1b",
+      "git_blob_sha": "b94b5bbe98f92929a4bdc72cbc2e1ab49f392d5a"
+    },
+    {
+      "path": "n1/research/stage45_20261124/energy_continuation/scalar/actual_second_step_force_certificate.json",
+      "bytes": 28479,
+      "sha256": "cad91475e46cbe839488e9c1e1755004b3d3d9c49fd254e7fcf5f5997f277948",
+      "git_blob_sha": "4ca457171b390bcdfd83b9ad4912dafc3f36d56f"
+    },
+    {
+      "path": "n1/research/stage45_20261124/energy_continuation/scalar/global_stationary_minimum_small_curvature.md",
+      "bytes": 23210,
+      "sha256": "7ce8911271e8f95890193ef05f6941f387b66ab50f07cc443474701f375c3e2c",
+      "git_blob_sha": "850243d8d8b7f7f679fb087e0e46ea664f279d16"
+    },
+    {
+      "path": "n1/research/stage45_20261124/energy_continuation/scalar/pair_reserve_centered_exponential.md",
+      "bytes": 20249,
+      "sha256": "6376b73473c05276e1179ce2a94e9836f5d632072a69090ae31e26ff03046ebf",
+      "git_blob_sha": "bfa776e792683d9befbeb5e28a288f0af1a22962"
+    },
+    {
+      "path": "n1/research/stage45_20261124/energy_continuation/scalar/stationary_current_weighted_gaussian.md",
+      "bytes": 17899,
+      "sha256": "e60e77fd86a21ed19f6c5304b58918a8f4e2d1c2a3083b612c00c679430b5f58",
+      "git_blob_sha": "4c81606c5ca86778e6e76ac4bf4df4a5c9a197f4"
+    },
+    {
+      "path": "n1/research/stage45_20261124/energy_continuation/scalar/verify_actual_second_step_force.py",
+      "bytes": 10058,
+      "sha256": "14ecd3a87cae82266a532070a6909df086e2bc50f38d80ce48cad7dbb450e0ae",
+      "git_blob_sha": "9bff082e9f6b84a7564a6aeb24332c5606af15aa"
+    },
+    {
+      "path": "n1/research/stage45_20261124/energy_continuation/sources/README.md",
+      "bytes": 6354,
+      "sha256": "a5688630292b08ab7f719b9c50a2df5c3e88bc1594432d4a233a49edfbe801a4",
+      "git_blob_sha": "fa0a3ee3da4d89ee165de1e5bc4744f6d76f795f"
+    },
+    {
+      "path": "n1/research/stage45_20261124/energy_continuation/sources/berezin_attachment_certificate.json",
+      "bytes": 1447,
+      "sha256": "39d70f9764dda7be8491bfb598a79b635d7e6006f4f0c5471cc37093a4b8436a",
+      "git_blob_sha": "5c3540df10d4b00ba15f082bfa6c8ca2671977f1"
+    },
+    {
+      "path": "n1/research/stage45_20261124/energy_continuation/sources/collared_good_compression.md",
+      "bytes": 14268,
+      "sha256": "b12bad3afe09fa52e264c54fe4d5dc4e58fef87bd2fe5d92e0e86b3a9f171057",
+      "git_blob_sha": "58adcce4766e0ee39484a48b9ff174633fdc2881"
+    },
+    {
+      "path": "n1/research/stage45_20261124/energy_continuation/sources/curved_stationary_source_independent_review.md",
+      "bytes": 6609,
+      "sha256": "f45a37a6468fc46604650ff6e9dcdb32ea4e866b240ba68311ffc64558ce58c8",
+      "git_blob_sha": "a89754e031f2766901fd6d89da61492a197b78c9"
+    },
+    {
+      "path": "n1/research/stage45_20261124/energy_continuation/sources/positive_rough_diagonal_reference.md",
+      "bytes": 17235,
+      "sha256": "e0bdf34d50e1560be86197deb58726727af139aface7448014c0b8b9bfc8a9c6",
+      "git_blob_sha": "a78fd5eaf5e90ba3c9fe7da93f35d94e6ac82918"
+    },
+    {
+      "path": "n1/research/stage45_20261124/energy_continuation/sources/positive_rough_reference_certificate.json",
+      "bytes": 3834,
+      "sha256": "03a9dd2e7ad9d692fa963d74ef73c70d0200f95e9a2dcb779426f59c47b14787",
+      "git_blob_sha": "f526f05382a1a5aa8069fe8b9151f301fd258b53"
+    },
+    {
+      "path": "n1/research/stage45_20261124/energy_continuation/sources/rough_berezin_attachment.md",
+      "bytes": 15121,
+      "sha256": "566ae140049b6b7de0700808550c02e61746ac9af1db992266b7377d481ca8d6",
+      "git_blob_sha": "2182e5b2172f66a0a668be159873a2e82418f549"
+    },
+    {
+      "path": "n1/research/stage45_20261124/energy_continuation/sources/signed_source_input_audit.md",
+      "bytes": 9153,
+      "sha256": "f3cb37a6efbf066acb8aa1c37cb00ae105353893d71e1ed35cd407b1bcd1c2ab",
+      "git_blob_sha": "840e98951ff4c930549ec2be3e3155524555cfd4"
+    },
+    {
+      "path": "n1/research/stage45_20261124/energy_continuation/sources/verify_berezin_attachment.py",
+      "bytes": 8040,
+      "sha256": "ab0842e82bba761f76538c030c23f8282bfb57b9543aad164e3ea9b964158f0d",
+      "git_blob_sha": "0a01292c5bb5678b04f18a1755ec8686cdfd876c"
+    },
+    {
+      "path": "n1/research/stage45_20261124/energy_continuation/sources/verify_positive_rough_reference.py",
+      "bytes": 7499,
+      "sha256": "686ac426c2445b818e8b786cfccad69e721fcb89feeaae66d463ebbad3d72930",
+      "git_blob_sha": "24ffa3530301b921a9d48cbcb6fb0a0dfe93ddc9"
+    },
+    {
+      "path": "n1/research/stage45_20261124/energy_continuation/step/curved_source_transport_certificate.json",
+      "bytes": 2148,
+      "sha256": "d367ec7079fb07239d91ad7344c30915e108bb23866f249029b9a8346e2cdfcc",
+      "git_blob_sha": "a956412618092404fa0bcffc27c04372f9d5615d"
+    },
+    {
+      "path": "n1/research/stage45_20261124/energy_continuation/step/curved_stationary_source_transport.md",
+      "bytes": 24573,
+      "sha256": "cf4a8e7451b0a875a008ca133653927bc3a81bef7074c005f469828e95209059",
+      "git_blob_sha": "21c07cb88364f14ef00262429d618aa64b5b1b51"
+    },
+    {
+      "path": "n1/research/stage45_20261124/energy_continuation/step/global_minimum_chart_words_certificate.json",
+      "bytes": 50397,
+      "sha256": "479c236762d7757aca8022e99c43586e5a9b44bc50b5bcc08922729926bc6eb5",
+      "git_blob_sha": "6f82047d20f3db2bcbfedcc03019e9c39ab22126"
+    },
+    {
+      "path": "n1/research/stage45_20261124/energy_continuation/step/global_minimum_stationary_chart.md",
+      "bytes": 16105,
+      "sha256": "8b615ca0a796a06a8afb69f40035636f8125327b415049fc5e171515a7a98f29",
+      "git_blob_sha": "0eec8301c2f93bc75a53090084bc43d19baa5360"
+    },
+    {
+      "path": "n1/research/stage45_20261124/energy_continuation/step/stationary_current_radius_obstruction.md",
+      "bytes": 12425,
+      "sha256": "bdb7e9f319fcce5b80b3947fa01d1f61cda2db2e4b830c59ddde296587c806ca",
+      "git_blob_sha": "3e3dd32e807e1c1ac2b9a3272b87d84a1ccb353a"
+    },
+    {
+      "path": "n1/research/stage45_20261124/energy_continuation/step/verify_curved_source_transport.py",
+      "bytes": 10505,
+      "sha256": "2fb45db6ac6bf4b14737ccce5e162a0f378d1edaefe4a077c7020393ce2668f8",
+      "git_blob_sha": "890072a4ea6fa2213a3d58bf63d600836d2a8b4f"
+    },
+    {
+      "path": "n1/research/stage45_20261124/energy_continuation/step/verify_global_minimum_chart_words.py",
+      "bytes": 5811,
+      "sha256": "3c5070649e5d60c56362d2d33b254b58279b919cfdba9fba452f068f98ba0f69",
+      "git_blob_sha": "65d78216a2bc7160569e0497fef0a5e688ea4859"
+    },
+    {
+      "path": "n1/research/stage45_20261124/energy_continuation/terminal_curvature_energy.md",
+      "bytes": 13872,
+      "sha256": "17c947201a822d427e6b4498a10d738b874d2f82db2c49523b166e7549d53250",
+      "git_blob_sha": "40441c85f5f054f5c73ce456cb8df16ac10ed1e9"
+    },
+    {
+      "path": "n1/research/stage45_20261124/energy_continuation/variational_scalar_comparison.md",
+      "bytes": 11561,
+      "sha256": "188e79e39de5c40177ee0366ed03c25199ecb39e6d13e32ecb8b3ecbd1f4ec27",
+      "git_blob_sha": "19b78bb8006e431450413eefb53ce949248812f5"
+    },
+    {
+      "path": "n1/research/stage45_20261124/energy_continuation/variational_scalar_comparison_certificate.json",
+      "bytes": 38241,
+      "sha256": "38a9286cd029b0aee8ecc3bc8c744ac311df0fbf207e556cd116589d03d1ab50",
+      "git_blob_sha": "cbf37ac569c9eb1912b234ecb2a328d3c20fc79d"
+    },
+    {
+      "path": "n1/research/stage45_20261124/energy_continuation/verify_variational_scalar_comparison.py",
+      "bytes": 6205,
+      "sha256": "34078297981680adb23c07d4911ad772982855a07014f1832c0d4aed08822b9d",
+      "git_blob_sha": "d3c3aed78e0b17b69f854d8c6150a78fd472bb26"
+    },
+    {
+      "path": "n1/research/stage45_20261124/energy_continuation/work_packet.md",
+      "bytes": 5087,
+      "sha256": "1f1f14dfcf43db42c5542ca8f33f3316c58b81be40b2857dd2f573f4f7d0df57",
+      "git_blob_sha": "6ac1eff94ddc8062a1e6d7a160e9aaba0c4d219d"
+    }
+  ],
+  "manifest_self_exclusion": "This manifest is excluded from its own file hash list."
+}

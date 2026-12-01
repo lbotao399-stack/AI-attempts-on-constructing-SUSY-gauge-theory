@@ -1,0 +1,130 @@
+{
+  "human_operator": "Li Botao",
+  "ai_system": "ChatGPT, GPT-6 Astra Pro",
+  "project_date": "2026-11-24",
+  "project_timezone": "America/Los_Angeles",
+  "canonical_input": "8316bf4e302d1e3c734f433907e174c983628666",
+  "canonical_ledger_blob": "03127643a50d92eb1a24c614a22dd9025984aeef",
+  "prior_own_head": "ff9f764c10e2c1f52717f777ba68581081936e0e",
+  "pull_request": 71,
+  "route": "wilson_majorana",
+  "milestone_completion_claimed": false,
+  "physical_Wilson_mass_certificate_executed": false,
+  "assessment_route_scores": {
+    "native_original": 25,
+    "native_corners": 26,
+    "wilson_majorana": 40
+  },
+  "review_scope": "Separately attributed AI mathematical reviews at the stated finite-volume or fixed-depth scopes; no external human refereeing or formal verification.",
+  "file_hash_policy": "Every listed file is the exact staged byte sequence; this manifest excludes its own hash.",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 4507,
+      "git_blob_sha1": "d4a69b4d7ca22f4ab44f57d173a06530f2370e4e",
+      "sha256": "5b390d9445cdeb0ab9eec9ac809b3d8450e650cdfff08d50c83c256439030069"
+    },
+    {
+      "path": "grouped_history_certificate.json",
+      "bytes": 4015,
+      "git_blob_sha1": "e4e6cd561ca68d2a642c1cd41bfc27dee841d8b1",
+      "sha256": "48af3e334d6c5f0ff63dbb9b6e8e27692f837b61935b22de1413435bd1bdb470"
+    },
+    {
+      "path": "grouped_history_complement.md",
+      "bytes": 13827,
+      "git_blob_sha1": "1a8c3ae8c26ab2b3ebcdd6bb74a28cb717da6775",
+      "sha256": "9f2e646180b527d523f82ab7f9ea1f06aee93ed7ac8fe92a03ed3df25b372159"
+    },
+    {
+      "path": "grouped_history_independent_review.md",
+      "bytes": 12589,
+      "git_blob_sha1": "3286c7d309082b252cb846b8f65bc83810c336e5",
+      "sha256": "7de1d2ccc8ea3e56f0f36ab2eddeca05e8337c139481809462d63d095a384c93"
+    },
+    {
+      "path": "integration_review.md",
+      "bytes": 8812,
+      "git_blob_sha1": "c62b4fd31eaf96abdb2cdb07b7aa63e2f732e9bf",
+      "sha256": "59e5c37660029b38b64831de03ea8986457314196d4e2e9f95d7b3c59c5358fb"
+    },
+    {
+      "path": "nested_history_frames_certificate.json",
+      "bytes": 818,
+      "git_blob_sha1": "6ec092aaf44ef16718c0261a9e2d80730031400c",
+      "sha256": "d6129f8a82bbcc9d992c0ffd4cc372a346635f688cb0378782f66a63f11f5aa0"
+    },
+    {
+      "path": "nonlinear/README.md",
+      "bytes": 5122,
+      "git_blob_sha1": "31d7cfdd994ed3f8abaae09c63ceb5b85490d03f",
+      "sha256": "e6f1a45b26f8efa2af9591344413424a6d59d6b247d19824f6b170517fb3d28f"
+    },
+    {
+      "path": "nonlinear/finite_control_certificate.json",
+      "bytes": 4593,
+      "git_blob_sha1": "013c8e84e5317c4408110370bfa6a65400421e93",
+      "sha256": "4f929f945f9ff9ff4dd4b9d5e40964f4fe4e0f28460c2e86814b03507f6ffb02"
+    },
+    {
+      "path": "nonlinear/independent_review.md",
+      "bytes": 7230,
+      "git_blob_sha1": "ff4571243376abb94356bb3a71abaa9860181822",
+      "sha256": "351d6cf0d677b572ff89a87817ff133f670cd875293c4c55d0368bf3e088a084"
+    },
+    {
+      "path": "nonlinear/inputs/physical_history_coercivity.md",
+      "bytes": 9782,
+      "git_blob_sha1": "e99b5d635d461968b12c33f838c181633f0062f5",
+      "sha256": "b0886c7bb773ab2067387a6de7a5866f61eb093ebd68c45f6bf83d909af09253"
+    },
+    {
+      "path": "nonlinear/inputs/variational_constant_curvature.md",
+      "bytes": 7884,
+      "git_blob_sha1": "bbdd0a295db2d8dd126ed8036968e21a807462da",
+      "sha256": "f8675782013ea6c267a0d71aa8c04304793d6034f2bb5d614c945719a145469b"
+    },
+    {
+      "path": "nonlinear/inputs/variational_history.md",
+      "bytes": 7802,
+      "git_blob_sha1": "40339a127425271ec99f3b4e462276c3a55aefd6",
+      "sha256": "53798c2ccc5ffd944ad818e2e3f1d06f24888c168f5258059fb756c18b19a4c5"
+    },
+    {
+      "path": "nonlinear/nonlinear_variational_reference.md",
+      "bytes": 18831,
+      "git_blob_sha1": "f8fb9a64c1bc4e0d685a731d35a81d7a7fb13ada",
+      "sha256": "516c4462081422f38340c4850079f60f8992bd1a9ec42c5e0389d8476c213502"
+    },
+    {
+      "path": "nonlinear/source_manifest.json",
+      "bytes": 5823,
+      "git_blob_sha1": "67e51026f6e9862901b592756a059fe0a3a2de15",
+      "sha256": "baae01cfb9bccff822aeb99af013df433b1a65190ca34266fd167eca2eacdbef"
+    },
+    {
+      "path": "nonlinear/verify_nonlinear_reference.py",
+      "bytes": 12950,
+      "git_blob_sha1": "c93ef8eae4e0947ce70d532ed89e7be839b678bd",
+      "sha256": "2395d9d207105a6cccc400f87f568dd924945e130b0c9ce59598c158cb5ff78b"
+    },
+    {
+      "path": "signed_flat_terminal_history.md",
+      "bytes": 12156,
+      "git_blob_sha1": "b8c87287c1b823318bc032c92e5e1958da97e252",
+      "sha256": "15d321b4ef595dcba22c4d6ef056f6524ca78fa9e56582d4c7e67c1638916dad"
+    },
+    {
+      "path": "verify_grouped_history_bounds.py",
+      "bytes": 9710,
+      "git_blob_sha1": "3e6513f7fc6e741abaa8f494e504bf689fbae73c",
+      "sha256": "553b364598d071cd8e66a78cbe20884c338448913eb6ae700564e620660908c5"
+    },
+    {
+      "path": "verify_nested_history_frames.py",
+      "bytes": 7997,
+      "git_blob_sha1": "d4fa1672d1cf51aad3fdc0f03bfc02badde2b7bb",
+      "sha256": "e9d7c9439843fe1cea8b626b06cbcdadb5ae5e15584254ef2d7edf636a4272ba"
+    }
+  ]
+}

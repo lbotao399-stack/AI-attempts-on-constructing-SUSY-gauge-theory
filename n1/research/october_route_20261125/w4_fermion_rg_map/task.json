@@ -1,0 +1,22 @@
+{
+  "task_id": "october-route-w4",
+  "issue": 118,
+  "human_operator": "Li Botao (lbotao399-stack)",
+  "author": "ChatGPT GPT-6 Astra Pro, /root",
+  "reviewer": "ChatGPT GPT-6 Astra Pro, /root/closure_audit; separate internal AI review",
+  "branch": "work/118-october-free-fermion-map",
+  "publication_base_commit": "82be13a88f2fc0b8f30fa39f2201da0fc538b63f",
+  "route_input_commit": "17afe8b9a789252b287ff4faab11af546ad16052",
+  "prior_october_reconstruction": "42404cfdde804e3fbac854066dbb43e9c1c7cae3",
+  "file_scope": "n1/research/october_route_20261125/w4_fermion_rg_map/ plus append to AGENT-DISCUSSION.md",
+  "first_missing_estimate": "Exact full free reference invariant family and complete-remainder contraction for the proposed centred block",
+  "result_scope": "Free full-spinor/colour operator and mass family; exact thermal finite replay and separate analytic proof",
+  "score_change": 0,
+  "remaining": [
+    "Gauge-covariant background extension",
+    "Spatial analytic norm for the complete interacting class",
+    "Interacting additive mass and physical renormalization condition",
+    "Physical critical source normalization and final Berezin integral"
+  ],
+  "ownership": "Issue118 was read unassigned with no comments; root assigned the existing human operator and created the named branch; W1 and W2 ownership retained."
+}

@@ -1,0 +1,73 @@
+{
+  "task": "cliff40-08",
+  "input_main": "8a3955f7e378c1e7779e4e9123f4a83a8ce63e84",
+  "sources": [
+    {
+      "repository": "yang-mills-group/OpenAI-YM-20261028",
+      "commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Alert.lean",
+      "git_blob": "6ff277ff7c45830e058f40e48591e489c3436c41"
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-YM-20261028",
+      "commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Many.lean",
+      "git_blob": "eaa905e725ccdb81cd71e947bf0ea71fde4c1b1b"
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-YM-20261028",
+      "commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/ResponsePrice.lean",
+      "git_blob": "3b73c15ea704fdbe8c2e28b625a5c5ab3c6e39c7"
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-YM-20261028",
+      "commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Weaving.lean",
+      "git_blob": "a0dbc3e45ded8a65f5ee6d1913da7247b6e719cf"
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-YM-20261028",
+      "commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Batch.lean",
+      "git_blob": "9acb93d54542630672a76dd64c70c5291ccfdca6"
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-YM-20261028",
+      "commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/OptionCost.lean",
+      "git_blob": "3f1b288364fc088aa95195eba807447ced6b6f27"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "8014eea95b68db9e201be6f1b2e8929e86e68a15",
+      "path": "n1/research/october_route_20261125/w5_soul_step/fermion/connected_majorana_log.md",
+      "role": "Inherited complete Majorana log, Gram, original norms, fixed covariance marks"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "8014eea95b68db9e201be6f1b2e8929e86e68a15",
+      "path": "n1/research/october_route_20261125/w5_soul_step/gauge/complete_grassmann_cluster_bounds.md",
+      "role": "Complete coefficient algebra, scalar invoices, forced copy restore"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "a901387556ac578738baa8c5e0c5360bcc865656",
+      "path": "n1/research/october_route_20261125/w5_soul_step/conditional_measure/odd_ratio_and_complex_tube.md",
+      "role": "Literal physical normalization and complete sources at actual odd L"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "a901387556ac578738baa8c5e0c5360bcc865656",
+      "path": "n1/research/october_route_20261125/w5_soul_step/conditional_measure/determinant_gauge/local_pfaffian_reweight_and_invoice.md",
+      "role": "Existing bare finite rank oscillation, geometry census, common-event supplier"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "cfdabc5d342474f46eaf425c24367afaa7c2d2e3",
+      "path": "n1/research/october_recovery_20261125/04_large_field.md",
+      "role": "Original warning, seed, Haar and restoration source contracts"
+    }
+  ],
+  "formal_status": "No new Lean theorem or Lean build claimed; original source declarations inspected, not fully replayed."
+}

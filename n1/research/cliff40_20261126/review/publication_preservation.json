@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-26",
+  "timezone": "Asia/Shanghai",
+  "human_operator": "Li Botao",
+  "reviewer": "ChatGPT GPT-6 Astra Pro /root",
+  "pull_request": 156,
+  "input_main": "8a3955f7e378c1e7779e4e9123f4a83a8ce63e84",
+  "science_commit": "0e175ed47901ee45e0e6d9fbf9d54a6476915191",
+  "science_remote_preservation": {
+    "base": "8a3955f7e378c1e7779e4e9123f4a83a8ce63e84",
+    "science": "0e175ed47901ee45e0e6d9fbf9d54a6476915191",
+    "base_blobs": 868,
+    "science_blobs": 890,
+    "new_files": 22,
+    "all_inherited_blobs_unchanged": true,
+    "all_science_hashes_match": true
+  },
+  "science_files_checked_unchanged": 22,
+  "existing_evidence_records_preserved": 650,
+  "new_evidence_records": 22,
+  "old_evidence_sha256": "17e092688666a8ce1b1eca41c4c01cb51d64981c617da642a14a3adf6502c6bf",
+  "new_evidence_all_pinned_to_science_commit": true,
+  "milestones_preserved_except_C15_evidence_append": 75,
+  "acceptance_arrays_preserved": 75,
+  "acceptance_arrays_sha256": "f0c6ba8d341061a5eff76bc386ac2d73b3b96a2e29a9ada2f11d646c4923e4b1",
+  "entire_route_objects_preserved": 225,
+  "entire_route_objects_sha256": "7039418f47f80934e970284550e65005ad4d9087e70060760de1abad6882483a",
+  "previous_C15_evidence_refs_preserved": 76,
+  "appended_C15_evidence_refs": 9,
+  "assessment_bytes_unchanged": true,
+  "assessment_git_blob_sha": "e28fe3f28260cc4fa3f0dbc7969bb96ac854e729",
+  "discussion_original_bytes_preserved": true,
+  "changed_inherited_paths": [
+    "AGENT-DISCUSSION.md",
+    "n1/milestones/catalog.md",
+    "n1/milestones/ledger.json"
+  ],
+  "inherited_coordination_files_unchanged": true,
+  "commands_actually_run": [
+    {
+      "command": "python3 -I -B n1/milestones/manage.py render",
+      "exit_code": 0,
+      "stdout": "{\"valid\": true, \"milestones\": 75, \"total_points\": 100, \"route_scores\": {\"native_original\": 25, \"native_corners\": 26, \"wilson_majorana\": 40}, \"main_only_route_scores\": {\"native_original\": 20, \"native_corners\": 21, \"wilson_majorana\": 0}, \"headline\": 40, \"cross_route_coverage\": 40}"
+    },
+    {
+      "command": "python3 -I -B n1/milestones/manage.py check",
+      "exit_code": 0,
+      "stdout": "{\"valid\": true, \"milestones\": 75, \"total_points\": 100, \"route_scores\": {\"native_original\": 25, \"native_corners\": 26, \"wilson_majorana\": 40}, \"main_only_route_scores\": {\"native_original\": 20, \"native_corners\": 21, \"wilson_majorana\": 0}, \"headline\": 40, \"cross_route_coverage\": 40}"
+    },
+    {
+      "command": "python3 -I -B coordination/manage.py check",
+      "exit_code": 0,
+      "stdout": "Coordination check passed: 19 tasks, 21 PR snapshots, pinned assessment intact. No scientific proof certification."
+    }
+  ],
+  "route_scores": {
+    "native_original": 25,
+    "native_corners": 26,
+    "wilson_majorana": 40
+  },
+  "new_lean_declarations": [],
+  "lean_build_run": false,
+  "analytic_truth_certified_by_accounting": false,
+  "issues_remain_open": [
+    137,
+    142,
+    144
+  ],
+  "status": "passed"
+}

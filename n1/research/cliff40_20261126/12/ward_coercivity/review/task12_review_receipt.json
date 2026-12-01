@@ -1,0 +1,101 @@
+{
+  "accepted_bounds": {
+    "coupled_coordinate_squared_norm": "3/32",
+    "coupled_rank": 59,
+    "coupled_squared_norm": "13/48",
+    "full_68_coefficient_rank": 65,
+    "mass_rank": 6,
+    "mass_squared_norm": "1/24"
+  },
+  "author": "ChatGPT, GPT-6 Astra Pro, odd_calendar agent",
+  "complete_gate_accepted": false,
+  "decision": "Accept bounded exact coefficient-conditioning result; full C15 and Issue146 remain open",
+  "frozen_gate": "C15",
+  "human_operator": "Li Botao",
+  "independent_derivation": "Original-Q 640x61 map and the two anchor Gram constants were independently reconstructed before the author certificate replay. All source comparison, nonlinear completion and physical norm conventions were separately read and checked.",
+  "input_main": "aac65b7e7e20d09d761487254c62fb962c06301c",
+  "issue": 146,
+  "lean_build_performed": false,
+  "remaining_suppliers": [
+    "Complete action-density Ward response, not only expectations",
+    "Actual transported versus prescribed variation and all sources/contacts",
+    "Full finite-cutoff remainder response and actual-depth cover/current comparison",
+    "Strict irrelevant/source contraction and covariance/body admission",
+    "Separate normalization, orientation-odd and vacuum flows"
+  ],
+  "replay": {
+    "author_files_unchanged": true,
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "-I",
+      "-B",
+      "/workspace/scratch/7841cc900817/repo/n1/research/cliff40_20261126/12/ward_coercivity/verify_ward_coercivity.py",
+      "--check"
+    ],
+    "cwd": "/workspace/scratch/7841cc900817/repo",
+    "exit_code": 0,
+    "finished_utc": "2026-11-26T02:27:22.729924+00:00",
+    "frozen_files": [
+      {
+        "bytes": 4029,
+        "git_blob_sha1": "b107e9ad945f7680039ab79511866ebb994d5e12",
+        "path": "n1/research/cliff40_20261126/12/ward_coercivity/CONTINUE.md",
+        "sha256": "704e968531c40b548edb807fb7284c00be212b3a9b29e1e59cdf6a0f77480db7"
+      },
+      {
+        "bytes": 4771,
+        "git_blob_sha1": "dddc8d40f51409be90ac7cd44e2e259cd72ead21",
+        "path": "n1/research/cliff40_20261126/12/ward_coercivity/README.md",
+        "sha256": "1b72007b33f0a892ecfc9435ed5ef21735ff5fbf2fa588638d0b663c86e56209"
+      },
+      {
+        "bytes": 29728,
+        "git_blob_sha1": "c5becadfb32b4119e1158c45cb244470913acc68",
+        "path": "n1/research/cliff40_20261126/12/ward_coercivity/full_ward_coefficient_conditioning.md",
+        "sha256": "b7886bb52232c7c5fdad8db794c163e31f5ff8a39f9fa57ec62fd448d2f37853"
+      },
+      {
+        "bytes": 6021,
+        "git_blob_sha1": "b129e05dafaa2660bf1cc16712906a127f63032a",
+        "path": "n1/research/cliff40_20261126/12/ward_coercivity/source_registry.json",
+        "sha256": "6c39cc034cfefbb3583488086595ac3fb2db8c49a363c2fd8fa12e8849b0b207"
+      },
+      {
+        "bytes": 20420,
+        "git_blob_sha1": "353f20370c879d1766aa2a013ab0763d672f1d35",
+        "path": "n1/research/cliff40_20261126/12/ward_coercivity/verify_ward_coercivity.py",
+        "sha256": "ac1e6ecd14f3e93a559df60d04f80cbcfa82141ef4956bd631681fb1ced58dd0"
+      },
+      {
+        "bytes": 2408,
+        "git_blob_sha1": "facbd5b5b56afd8e5fbe478b5f6a9ad860587c14",
+        "path": "n1/research/cliff40_20261126/12/ward_coercivity/ward_coercivity_certificate.json",
+        "sha256": "f0f0a96f6034d0972860c8d6ec1497f3706d4d6a5d9cc50cb576841f1cf2900e"
+      },
+      {
+        "bytes": 771529,
+        "git_blob_sha1": "08a466ebd1af3d40725bc48b1911894fcd6061d5",
+        "path": "n1/research/cliff40_20261126/12/ward_coercivity/ward_matrix_data.json",
+        "sha256": "d764b4eadc5c9ef924071cbf3c12ba7a6dfe71b490fd34d5cbd46619e97e9720"
+      }
+    ],
+    "log_bytes": 593,
+    "log_sha256": "93594f7019548b23de73c535c2f230168cf9f433eeb950621db6f5968313ff5c",
+    "started_utc": "2026-11-26T02:27:20.317435+00:00"
+  },
+  "review_file": {
+    "bytes": 7878,
+    "git_blob_sha1": "593b9dd642016137263040fdc590f3f720a9ead7",
+    "name": "task12_scope_review.md",
+    "sha256": "93a3eb4865dc049f04018a67dadf16a20bab0dcc71b932fc9e1a138b1c7e4f3b"
+  },
+  "review_independence": "Separate internal agent in the same model family; not human refereeing or formal verification",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, cliff_task_audit agent",
+  "runtime": {
+    "python": "3.12.14",
+    "sympy": "1.14.0"
+  },
+  "schema": "cliff40-independent-ai-review-v1",
+  "score_change": 0,
+  "task": "cliff40-12"
+}

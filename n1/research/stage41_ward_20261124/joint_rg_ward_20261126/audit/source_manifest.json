@@ -1,0 +1,189 @@
+{
+  "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "as_of_utc": "2026-11-26",
+  "read_only": true,
+  "main": "aac65b7e7e20d09d761487254c62fb962c06301c",
+  "files": [
+    {
+      "local_file": "sources/one_step_mass.md",
+      "commit": "dd8b8f0bfa02826bef7d94f874f9f5609e1be24b",
+      "repository_path": "n1/research/october_ym_majorana_20261124/wilson/mass_root/one_step_mass.md",
+      "expected_git_blob_sha1": "85e68972e77c939b29108a3137c704b42b267049",
+      "expected_bytes": 11514,
+      "also_present_identically_on_main": false,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dd8b8f0bfa02826bef7d94f874f9f5609e1be24b/n1/research/october_ym_majorana_20261124/wilson/mass_root/one_step_mass.md"
+    },
+    {
+      "local_file": "sources/complete_compact_quartic.md",
+      "commit": "dd8b8f0bfa02826bef7d94f874f9f5609e1be24b",
+      "repository_path": "n1/research/stage40_followup_20261124/quartic/complete_compact_quartic.md",
+      "expected_git_blob_sha1": "c428aceae088a078e41fa41fa555a8aead83b132",
+      "expected_bytes": 15237,
+      "also_present_identically_on_main": true,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dd8b8f0bfa02826bef7d94f874f9f5609e1be24b/n1/research/stage40_followup_20261124/quartic/complete_compact_quartic.md"
+    },
+    {
+      "local_file": "sources/replica_swap_percolation.md",
+      "commit": "dd8b8f0bfa02826bef7d94f874f9f5609e1be24b",
+      "repository_path": "n1/research/stage40_followup_20261124/quartic/replica_swap_percolation.md",
+      "expected_git_blob_sha1": "c9db9cd7a42cb2d58c61f27532d07cdc54209645",
+      "expected_bytes": 10130,
+      "also_present_identically_on_main": true,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dd8b8f0bfa02826bef7d94f874f9f5609e1be24b/n1/research/stage40_followup_20261124/quartic/replica_swap_percolation.md"
+    },
+    {
+      "local_file": "sources/grouped_covariance_and_original_sources.md",
+      "commit": "aac65b7e7e20d09d761487254c62fb962c06301c",
+      "repository_path": "n1/research/stage45_20261124/sources/grouped_covariance_and_original_sources.md",
+      "expected_git_blob_sha1": "d8141b76eaedde151da3d72bfeeb5946086b76ab",
+      "expected_bytes": 10324,
+      "also_present_identically_on_main": true,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/aac65b7e7e20d09d761487254c62fb962c06301c/n1/research/stage45_20261124/sources/grouped_covariance_and_original_sources.md"
+    },
+    {
+      "local_file": "sources/connected_majorana_log.md",
+      "commit": "aac65b7e7e20d09d761487254c62fb962c06301c",
+      "repository_path": "n1/research/october_route_20261125/w5_soul_step/fermion/connected_majorana_log.md",
+      "expected_git_blob_sha1": "af77280d8d0ade43317527efff910db81137d688",
+      "expected_bytes": 30301,
+      "also_present_identically_on_main": true,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/aac65b7e7e20d09d761487254c62fb962c06301c/n1/research/october_route_20261125/w5_soul_step/fermion/connected_majorana_log.md"
+    },
+    {
+      "local_file": "sources/w5_exact_shell_kernel.md",
+      "commit": "8adcec023a7c4c5fedcd2550908bc58148dd5afc",
+      "repository_path": "n1/research/cliff40_20261126/10/independent_w2_collar_review/w5_exact_shell_kernel.md",
+      "expected_git_blob_sha1": "8199ccf25d8c2b4adbf9ac9749bf69be5612bd6b",
+      "expected_bytes": 4159,
+      "also_present_identically_on_main": false,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8adcec023a7c4c5fedcd2550908bc58148dd5afc/n1/research/cliff40_20261126/10/independent_w2_collar_review/w5_exact_shell_kernel.md"
+    },
+    {
+      "local_file": "sources/actual_law.md",
+      "commit": "dd8b8f0bfa02826bef7d94f874f9f5609e1be24b",
+      "repository_path": "n1/research/stage40_followup_20261124/quartic/finite_range_whitening_and_actual_law.md",
+      "expected_git_blob_sha1": "6acfb3b93f7eb81027cc1a3a44627203b7ce51e5",
+      "expected_bytes": 14370,
+      "also_present_identically_on_main": true,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dd8b8f0bfa02826bef7d94f874f9f5609e1be24b/n1/research/stage40_followup_20261124/quartic/finite_range_whitening_and_actual_law.md"
+    },
+    {
+      "local_file": "sources/global_compact_sources.md",
+      "commit": "dd8b8f0bfa02826bef7d94f874f9f5609e1be24b",
+      "repository_path": "n1/research/stage40_followup_20261124/compact/global_compact_sources_and_surgery.md",
+      "expected_git_blob_sha1": "e41927593f558cfb36b433cc26692d759b018342",
+      "expected_bytes": 11260,
+      "also_present_identically_on_main": true,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dd8b8f0bfa02826bef7d94f874f9f5609e1be24b/n1/research/stage40_followup_20261124/compact/global_compact_sources_and_surgery.md"
+    },
+    {
+      "local_file": "sources/full_clover_ward_force.md",
+      "commit": "dd8b8f0bfa02826bef7d94f874f9f5609e1be24b",
+      "repository_path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/full_clover_ward_force.md",
+      "expected_git_blob_sha1": "ea02425ab21443676ad2d39d79927568fe1e95da",
+      "expected_bytes": 11913,
+      "also_present_identically_on_main": false,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dd8b8f0bfa02826bef7d94f874f9f5609e1be24b/n1/research/october_ym_majorana_20261124/wilson/signed_window/full_clover_ward_force.md"
+    },
+    {
+      "local_file": "sources/AGENTS.md",
+      "commit": "dd8b8f0bfa02826bef7d94f874f9f5609e1be24b",
+      "repository_path": "AGENTS.md",
+      "expected_git_blob_sha1": "f3cfa403b37fea17207dea9300386b74529fda82",
+      "expected_bytes": 4245,
+      "also_present_identically_on_main": true,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dd8b8f0bfa02826bef7d94f874f9f5609e1be24b/AGENTS.md"
+    },
+    {
+      "local_file": "sources/n1_AGENTS.md",
+      "commit": "dd8b8f0bfa02826bef7d94f874f9f5609e1be24b",
+      "repository_path": "n1/AGENTS.md",
+      "expected_git_blob_sha1": "5efce59c0aca3b59c59d8708c23d299310c2145a",
+      "expected_bytes": 2605,
+      "also_present_identically_on_main": true,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dd8b8f0bfa02826bef7d94f874f9f5609e1be24b/n1/AGENTS.md"
+    },
+    {
+      "local_file": "sources/w5_full_source_bound.md",
+      "commit": "aac65b7e7e20d09d761487254c62fb962c06301c",
+      "repository_path": "n1/research/october_route_20261125/w5_soul_step/gauge/complete_grassmann_cluster_bounds.md",
+      "expected_git_blob_sha1": "f108388de21c0fa1cf7688ce0e691f41c31aa36f",
+      "expected_bytes": 32698,
+      "also_present_identically_on_main": true,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/aac65b7e7e20d09d761487254c62fb962c06301c/n1/research/october_route_20261125/w5_soul_step/gauge/complete_grassmann_cluster_bounds.md"
+    },
+    {
+      "local_file": "sources/coupled_physical_response.md",
+      "commit": "9e1e1902bcf11ccf742f343225146f2ba6a837b8",
+      "repository_path": "n1/research/cliff40_20261126/13/coupled_physical_response.md",
+      "expected_git_blob_sha1": "4c32c93fbb9aa86f740e7f27ea96af07aa9c3f98",
+      "expected_bytes": 20760,
+      "also_present_identically_on_main": false,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9e1e1902bcf11ccf742f343225146f2ba6a837b8/n1/research/cliff40_20261126/13/coupled_physical_response.md"
+    },
+    {
+      "local_file": "sources/hit_schur_score_worksheet.md",
+      "commit": "8adcec023a7c4c5fedcd2550908bc58148dd5afc",
+      "repository_path": "n1/research/cliff40_20261126/10/independent_w2_collar_review/hit_schur_score_worksheet.md",
+      "expected_git_blob_sha1": "931f331da6227ac971d324933be8bb02b5034014",
+      "expected_bytes": 6073,
+      "also_present_identically_on_main": false,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8adcec023a7c4c5fedcd2550908bc58148dd5afc/n1/research/cliff40_20261126/10/independent_w2_collar_review/hit_schur_score_worksheet.md"
+    },
+    {
+      "local_file": "sources/bad_event_ordered_mixed.md",
+      "commit": "8adcec023a7c4c5fedcd2550908bc58148dd5afc",
+      "repository_path": "n1/research/cliff40_20261126/10/independent_w2_collar_review/bad_event_ordered_mixed.md",
+      "expected_git_blob_sha1": "c56e667646ae97a646bed36e5cfac3bfec9b5cd7",
+      "expected_bytes": 4170,
+      "also_present_identically_on_main": false,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8adcec023a7c4c5fedcd2550908bc58148dd5afc/n1/research/cliff40_20261126/10/independent_w2_collar_review/bad_event_ordered_mixed.md"
+    },
+    {
+      "local_file": "sources/c14_c15_crossing_weight_bridge.md",
+      "commit": "8adcec023a7c4c5fedcd2550908bc58148dd5afc",
+      "repository_path": "n1/research/cliff40_20261126/10/independent_w2_collar_review/c14_c15_crossing_weight_bridge.md",
+      "expected_git_blob_sha1": "0c9d40077088f74a985d441d166d5346c98d1996",
+      "expected_bytes": 4956,
+      "also_present_identically_on_main": false,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8adcec023a7c4c5fedcd2550908bc58148dd5afc/n1/research/cliff40_20261126/10/independent_w2_collar_review/c14_c15_crossing_weight_bridge.md"
+    },
+    {
+      "local_file": "sources/uniform_bare_shooting.md",
+      "commit": "dd8b8f0bfa02826bef7d94f874f9f5609e1be24b",
+      "repository_path": "n1/research/october_ym_majorana_20261124/october/uniform_bare_shooting.md",
+      "expected_git_blob_sha1": "33e02bbf8abedb4271281f8ddcf2ad1618a95e9f",
+      "expected_bytes": 13729,
+      "also_present_identically_on_main": false,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dd8b8f0bfa02826bef7d94f874f9f5609e1be24b/n1/research/october_ym_majorana_20261124/october/uniform_bare_shooting.md"
+    },
+    {
+      "local_file": "sources/wilson_bare_shooting_derivative.md",
+      "commit": "dd8b8f0bfa02826bef7d94f874f9f5609e1be24b",
+      "repository_path": "n1/research/october_ym_majorana_20261124/october/wilson_bare_shooting_derivative.md",
+      "expected_git_blob_sha1": "d245d1d8e82dfdcb631cccfddbc0500ed90c57b8",
+      "expected_bytes": 6922,
+      "also_present_identically_on_main": false,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dd8b8f0bfa02826bef7d94f874f9f5609e1be24b/n1/research/october_ym_majorana_20261124/october/wilson_bare_shooting_derivative.md"
+    },
+    {
+      "local_file": "sources/wilson_majorana_transfer_compression.md",
+      "commit": "dd8b8f0bfa02826bef7d94f874f9f5609e1be24b",
+      "repository_path": "n1/research/october_ym_majorana_20261124/october/wilson_majorana_transfer_compression.md",
+      "expected_git_blob_sha1": "dc45b12d2cac8f4cc6c113393d185d79335e1135",
+      "expected_bytes": 13499,
+      "also_present_identically_on_main": false,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dd8b8f0bfa02826bef7d94f874f9f5609e1be24b/n1/research/october_ym_majorana_20261124/october/wilson_majorana_transfer_compression.md"
+    },
+    {
+      "local_file": "sources/actual_shooting_review.md",
+      "commit": "dd8b8f0bfa02826bef7d94f874f9f5609e1be24b",
+      "repository_path": "n1/research/october_ym_majorana_20261124/october/actual_shooting_review.md",
+      "expected_git_blob_sha1": "2c21fb973b3f95429cd4ff1aa766755f09a20a5e",
+      "expected_bytes": 3958,
+      "also_present_identically_on_main": false,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dd8b8f0bfa02826bef7d94f874f9f5609e1be24b/n1/research/october_ym_majorana_20261124/october/actual_shooting_review.md"
+    }
+  ],
+  "local_copy_note": "Local copies were used only for this read-only audit; retrieve the immutable canonical URL for publication and reproduction."
+}

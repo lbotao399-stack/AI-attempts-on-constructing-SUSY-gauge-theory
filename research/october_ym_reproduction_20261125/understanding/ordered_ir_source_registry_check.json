@@ -1,0 +1,206 @@
+{
+  "status": "pass",
+  "claim": "Whole-file identity and exact source-declaration token checks only",
+  "lean_run": false,
+  "proof_verified": false,
+  "supplier_edges_semantically_verified_by_checker": false,
+  "expected_review_commit": "b379615f559643d30b49fb2e05e1efb83d755fc8",
+  "expected_original_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "commit_authentication": "Expected pins recorded; this checker does not contact GitHub or authenticate Git history",
+  "files_checked": 23,
+  "declarations_checked": 214,
+  "inspection_counts": {
+    "definition_or_contract_read": 85,
+    "statement_and_proof_body_read": 129
+  },
+  "archive_files_checked": 23,
+  "supplier_edges_referentially_checked": 46,
+  "lexical_negative_controls": "pass",
+  "failures": [],
+  "files": [
+    {
+      "path": "submission/YM/Extraction/Orders.lean",
+      "sha256": "4d7f6f2f3fc092219d817344e9a0bd9f82cc81ccea9f11a7f4ce92060314f9c7",
+      "hash_matches": true,
+      "declarations_checked": 17,
+      "archive_sha256": "4d7f6f2f3fc092219d817344e9a0bd9f82cc81ccea9f11a7f4ce92060314f9c7",
+      "archive_matches": true
+    },
+    {
+      "path": "submission/YM/Extraction/Simultaneous.lean",
+      "sha256": "a02d3c6c14c936fcb365de342c485597e4758f0be223006c93ae00be5c9a1c98",
+      "hash_matches": true,
+      "declarations_checked": 2,
+      "archive_sha256": "a02d3c6c14c936fcb365de342c485597e4758f0be223006c93ae00be5c9a1c98",
+      "archive_matches": true
+    },
+    {
+      "path": "submission/YM/Extraction/Tame.lean",
+      "sha256": "0d6c9cb824a953a29b17ac75eb55375c0119bdd4efb8b9f223e06b5cccf01c02",
+      "hash_matches": true,
+      "declarations_checked": 5,
+      "archive_sha256": "0d6c9cb824a953a29b17ac75eb55375c0119bdd4efb8b9f223e06b5cccf01c02",
+      "archive_matches": true
+    },
+    {
+      "path": "submission/YM/Extraction/Center.lean",
+      "sha256": "e1a3d5a0a2c295f077cef1495391da4e0ea4f67492627cfbe0136a1644db6eea",
+      "hash_matches": true,
+      "declarations_checked": 8,
+      "archive_sha256": "e1a3d5a0a2c295f077cef1495391da4e0ea4f67492627cfbe0136a1644db6eea",
+      "archive_matches": true
+    },
+    {
+      "path": "submission/YM/Extraction/Around.lean",
+      "sha256": "1733246359e15ce2ca5622be00cd74ebee731a8bf6dc8db5eaf95a9f4e6b6406",
+      "hash_matches": true,
+      "declarations_checked": 14,
+      "archive_sha256": "1733246359e15ce2ca5622be00cd74ebee731a8bf6dc8db5eaf95a9f4e6b6406",
+      "archive_matches": true
+    },
+    {
+      "path": "submission/YM/Extraction/Held.lean",
+      "sha256": "33e277a79393f9779245ff6d68f2ce4906da8103c30953a92206d3a75d28bb84",
+      "hash_matches": true,
+      "declarations_checked": 10,
+      "archive_sha256": "33e277a79393f9779245ff6d68f2ce4906da8103c30953a92206d3a75d28bb84",
+      "archive_matches": true
+    },
+    {
+      "path": "submission/YM/Extraction/Difference.lean",
+      "sha256": "c2e5696cc97692bab9c8d63a12460958c83cf4a96ea5a408327d535e710bd783",
+      "hash_matches": true,
+      "declarations_checked": 4,
+      "archive_sha256": "c2e5696cc97692bab9c8d63a12460958c83cf4a96ea5a408327d535e710bd783",
+      "archive_matches": true
+    },
+    {
+      "path": "submission/YM/Extraction/Equicontinuity.lean",
+      "sha256": "3f5ab9bcc77c951118e23605eec08fa0d161aa20f989a66c60b40e07d0c27a43",
+      "hash_matches": true,
+      "declarations_checked": 13,
+      "archive_sha256": "3f5ab9bcc77c951118e23605eec08fa0d161aa20f989a66c60b40e07d0c27a43",
+      "archive_matches": true
+    },
+    {
+      "path": "submission/YM/Extraction/Round.lean",
+      "sha256": "eb3b181772bdaad2f05a2e868c3107579b7bc2a15bc09ddac8331c0e3c634ede",
+      "hash_matches": true,
+      "declarations_checked": 16,
+      "archive_sha256": "eb3b181772bdaad2f05a2e868c3107579b7bc2a15bc09ddac8331c0e3c634ede",
+      "archive_matches": true
+    },
+    {
+      "path": "submission/YM/Extraction/Patch.lean",
+      "sha256": "53d67c0651d33c1a8c2b8d33576c5c5d81d2683d1b43d015f46db834c871b0a1",
+      "hash_matches": true,
+      "declarations_checked": 15,
+      "archive_sha256": "53d67c0651d33c1a8c2b8d33576c5c5d81d2683d1b43d015f46db834c871b0a1",
+      "archive_matches": true
+    },
+    {
+      "path": "submission/YM/Extraction/Limits.lean",
+      "sha256": "19263f592cd454b1e51bf0e078fc34b825288bc76bb802d6343b955dba595450",
+      "hash_matches": true,
+      "declarations_checked": 12,
+      "archive_sha256": "19263f592cd454b1e51bf0e078fc34b825288bc76bb802d6343b955dba595450",
+      "archive_matches": true
+    },
+    {
+      "path": "submission/YM/Extraction/Stencil.lean",
+      "sha256": "7cbe66884857cc6501501404a2eee33eb30dfcde92b0cda8c3d9aaf3486c7d13",
+      "hash_matches": true,
+      "declarations_checked": 9,
+      "archive_sha256": "7cbe66884857cc6501501404a2eee33eb30dfcde92b0cda8c3d9aaf3486c7d13",
+      "archive_matches": true
+    },
+    {
+      "path": "submission/YM/Extraction/StepSum.lean",
+      "sha256": "800472b81dee6754ade2368d85be9d2293dc2f2871dd3d3d09af3917c5098f8a",
+      "hash_matches": true,
+      "declarations_checked": 12,
+      "archive_sha256": "800472b81dee6754ade2368d85be9d2293dc2f2871dd3d3d09af3917c5098f8a",
+      "archive_matches": true
+    },
+    {
+      "path": "submission/YM/Extraction/Ties.lean",
+      "sha256": "81ea20e14aff44969c4ec9f1ce02b3180cfcacdc710123627c185f5244fef229",
+      "hash_matches": true,
+      "declarations_checked": 3,
+      "archive_sha256": "81ea20e14aff44969c4ec9f1ce02b3180cfcacdc710123627c185f5244fef229",
+      "archive_matches": true
+    },
+    {
+      "path": "submission/YM/Extraction/Integrate.lean",
+      "sha256": "eea2e63b3fa90258ada46db1e882dbe187454da1937cb60d9c29fc1719795abf",
+      "hash_matches": true,
+      "declarations_checked": 9,
+      "archive_sha256": "eea2e63b3fa90258ada46db1e882dbe187454da1937cb60d9c29fc1719795abf",
+      "archive_matches": true
+    },
+    {
+      "path": "submission/YM/Extraction/Lipschitz.lean",
+      "sha256": "a0a9070574eae3237177f97e3e779fab067bfd7f319a4a621499ad786662cb50",
+      "hash_matches": true,
+      "declarations_checked": 16,
+      "archive_sha256": "a0a9070574eae3237177f97e3e779fab067bfd7f319a4a621499ad786662cb50",
+      "archive_matches": true
+    },
+    {
+      "path": "submission/YM/Extraction/Harvest.lean",
+      "sha256": "cc7c5466052563a936a295dbf14657db90233cade06565bb34fa76ec9dc7537e",
+      "hash_matches": true,
+      "declarations_checked": 3,
+      "archive_sha256": "cc7c5466052563a936a295dbf14657db90233cade06565bb34fa76ec9dc7537e",
+      "archive_matches": true
+    },
+    {
+      "path": "submission/YM/Next/EXTRACTION/Raw.lean",
+      "sha256": "a8a593937859f89190eb2e4452a622f2fcea3ff468bef3fdfa525fb0102177fe",
+      "hash_matches": true,
+      "declarations_checked": 11,
+      "archive_sha256": "a8a593937859f89190eb2e4452a622f2fcea3ff468bef3fdfa525fb0102177fe",
+      "archive_matches": true
+    },
+    {
+      "path": "submission/YM/Org/Input.lean",
+      "sha256": "fa953ddf85a3dba153dedcce23cb818094b89af27d0bc5aabefca0c4a0df3c3d",
+      "hash_matches": true,
+      "declarations_checked": 4,
+      "archive_sha256": "fa953ddf85a3dba153dedcce23cb818094b89af27d0bc5aabefca0c4a0df3c3d",
+      "archive_matches": true
+    },
+    {
+      "path": "submission/YM/Spec/Closed.lean",
+      "sha256": "07e85b6dd3719a7cc595bf711ca1e4cb86db30ee39aff3188a95fc8621f15b5a",
+      "hash_matches": true,
+      "declarations_checked": 9,
+      "archive_sha256": "07e85b6dd3719a7cc595bf711ca1e4cb86db30ee39aff3188a95fc8621f15b5a",
+      "archive_matches": true
+    },
+    {
+      "path": "submission/YM/FullVolume/Profiles.lean",
+      "sha256": "ddcec78fb024b75afc15a0b16dac58f2b626f22ea935641307e8af421835075e",
+      "hash_matches": true,
+      "declarations_checked": 4,
+      "archive_sha256": "ddcec78fb024b75afc15a0b16dac58f2b626f22ea935641307e8af421835075e",
+      "archive_matches": true
+    },
+    {
+      "path": "submission/YM/FullVolume/Finale/Program.lean",
+      "sha256": "e6e79b8f07bce6e52c841371de643e2daf211f77f8e3e56e4974e68e172c9e87",
+      "hash_matches": true,
+      "declarations_checked": 2,
+      "archive_sha256": "e6e79b8f07bce6e52c841371de643e2daf211f77f8e3e56e4974e68e172c9e87",
+      "archive_matches": true
+    },
+    {
+      "path": "submission/YM/Phase/Mixture.lean",
+      "sha256": "6f0f1e1465f5365231fe7f7749df7ae7c8c7357dfa971c554cf43794fd379c5e",
+      "hash_matches": true,
+      "declarations_checked": 16,
+      "archive_sha256": "6f0f1e1465f5365231fe7f7749df7ae7c8c7357dfa971c554cf43794fd379c5e",
+      "archive_matches": true
+    }
+  ]
+}

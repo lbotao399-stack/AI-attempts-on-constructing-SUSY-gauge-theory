@@ -1,0 +1,117 @@
+{
+  "schema": 1,
+  "task": "october-rg-inheritance-audit",
+  "issue": 110,
+  "human_operator": "Li Botao",
+  "author": "ChatGPT, GPT-6 Astra Pro, upstream_audit agent",
+  "scope": "Prepared patch only; neither PR53 nor GitHub modified.",
+  "source": {
+    "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+    "commit": "124467b82fc5ba98dd409255d531951a3e848a69",
+    "path": "n1/research/october_ym_majorana_20261124/october/reconstruction.md",
+    "git_blob_sha": "04db2729ce6319e59844a7b451d92ffcefc24cb5",
+    "sha256": "c8ad9a8427d25940411d443f650e075b621759187e7ca2ee745db8555b979a12",
+    "bytes": 20757,
+    "fetch_method": "GitHub connector fetch_file at explicit commit; returned blob 04db2729ce6319e59844a7b451d92ffcefc24cb5; complete local bytes independently matched with git hash-object.",
+    "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/124467b82fc5ba98dd409255d531951a3e848a69/n1/research/october_ym_majorana_20261124/october/reconstruction.md"
+  },
+  "patch": {
+    "path": "patches/pr53_beta_normalization.patch",
+    "sha256": "374e51eb2d07e3d908b67f08ccdaf5fa6dd56987cc772fa54222888be9e6696b",
+    "bytes": 2100,
+    "files_changed": 1,
+    "lines_added": 3,
+    "lines_removed": 1
+  },
+  "expected_result": {
+    "git_blob_sha": "a0a4bdc23e9acb2e82fa3874e0cf42ff382b78ed",
+    "sha256": "58001368d81ad45cf23aea2a8b7c93ed013c5d0f253ed79ed82a0432763fa554",
+    "bytes": 20947,
+    "new_display_line": "\\beta=\\frac{4}{g_a^2}.",
+    "added_explanation": "This equality matches the coefficient of the displayed $E(U)$ to $S_W(U)/g_a^2=4E(U)/g_a^2$, using the existing [Wilson action](../../stage30_20261124/wilson/ward/compact_one_loop.md), equation (1)."
+  },
+  "checks": {
+    "isolated_temporary_git_tree": true,
+    "git_apply_check": true,
+    "git_apply": true,
+    "git_diff_check": true,
+    "exact_full_result_matches_expected": true,
+    "reversing_only_the_two_intended_replacements_recovers_original": true,
+    "old_conversion_removed": true,
+    "new_display_occurs_exactly_once": true,
+    "qualification_occurs_exactly_once": true,
+    "original_local_file_unchanged": true,
+    "original_pr53_or_github_modified": false
+  },
+  "commands": [
+    {
+      "argv": [
+        "git",
+        "hash-object",
+        "--",
+        "n1/research/october_ym_majorana_20261124/october/reconstruction.md"
+      ],
+      "exit_code": 0,
+      "stdout": "04db2729ce6319e59844a7b451d92ffcefc24cb5\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "git",
+        "apply",
+        "--check",
+        "patches/pr53_beta_normalization.patch"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "git",
+        "apply",
+        "patches/pr53_beta_normalization.patch"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "git",
+        "diff",
+        "--check"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "git",
+        "diff",
+        "--numstat"
+      ],
+      "exit_code": 0,
+      "stdout": "3\t1\tn1/research/october_ym_majorana_20261124/october/reconstruction.md\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "git",
+        "hash-object",
+        "--",
+        "n1/research/october_ym_majorana_20261124/october/reconstruction.md"
+      ],
+      "exit_code": 0,
+      "stdout": "a0a4bdc23e9acb2e82fa3874e0cf42ff382b78ed\n",
+      "stderr": ""
+    }
+  ],
+  "status": "PASS",
+  "command_context": {
+    "working_directory": "Fresh isolated temporary Git tree, deleted after checking",
+    "patch_argument": "Receipt normalizes the actual absolute patch operand to patches/pr53_beta_normalization.patch; resolve this relative to the audit packet, not the temporary tree.",
+    "actual_patch_operand": "/workspace/scratch/0ad922780f4c/susy-lattice/n1/research/october_rg_inheritance_audit_20261125/patches/pr53_beta_normalization.patch"
+  }
+}

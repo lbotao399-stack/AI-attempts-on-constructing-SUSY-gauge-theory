@@ -1,0 +1,57 @@
+{
+  "analytic_proof_certification": false,
+  "arithmetic": "exact rational, integer and rational-complex symbolic algebra",
+  "human_operator": "Li Botao",
+  "input_main": "8a3955f7e378c1e7779e4e9123f4a83a8ce63e84",
+  "lean_build_run": false,
+  "new_lean_declarations": [],
+  "physical_chart_or_trajectory_verified": false,
+  "python": "3.12.14",
+  "replayed_by": "ChatGPT GPT-6 Astra Pro /root",
+  "results": [
+    {
+      "arguments": [],
+      "certificate": "03/exact_certificate.json",
+      "certificate_sha256": "07a813c6d79a440dbef9d9617f8d99a762783c083f4e6490e6dd3810c6ff3300",
+      "certificate_unchanged": true,
+      "exact_certificate_match": true,
+      "exit_code": 0,
+      "script": "03/verify_admitted_history.py",
+      "script_sha256": "3b8d9a496c0e756f62a8d9c630d8dbe737bc47d88d1916042d3b54b13d0a06d3",
+      "stderr": "",
+      "stdout": "Exact certificate bytes matched"
+    },
+    {
+      "arguments": [
+        "--check"
+      ],
+      "certificate": "08/moving_majorana_certificate.json",
+      "certificate_sha256": "93c97c7ae58c81c1ec40318e2ef3c8db0a7301e83cec6edf66c17f04c21257bc",
+      "certificate_unchanged": true,
+      "exact_certificate_match": true,
+      "exit_code": 0,
+      "script": "08/verify_moving_majorana_invoices.py",
+      "script_sha256": "d1aa022ef3d6ecc647e73104c9c760051218c34a5a31a933b05461ebc1ff15db",
+      "stderr": "",
+      "stdout": "{\"status\": \"passed\", \"finite_assertions\": 24910, \"certificate_sha256\": \"93c97c7ae58c81c1ec40318e2ef3c8db0a7301e83cec6edf66c17f04c21257bc\", \"negative_controls\": 9}"
+    },
+    {
+      "arguments": [
+        "--check"
+      ],
+      "certificate": "10/marked_response_certificate.json",
+      "certificate_sha256": "af2f5adc7a75702a48178cee0a252787f4b6954c3aa1069c9e2817afbb9c18ce",
+      "certificate_unchanged": true,
+      "exact_certificate_match": true,
+      "exit_code": 0,
+      "script": "10/verify_marked_responses.py",
+      "script_sha256": "d2eca573564c5ee34276f5415f72ec047793947b29601692ac2e0878177da67b",
+      "stderr": "",
+      "stdout": "PASS: exact marked-response certificate matches"
+    }
+  ],
+  "schema_version": 1,
+  "score_change_requested": false,
+  "status": "passed",
+  "sympy": "1.14.0"
+}

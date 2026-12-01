@@ -1,0 +1,140 @@
+{
+  "status": "pass",
+  "checked_at_utc": "2026-11-25T13:10:13.953141+00:00",
+  "source_pin": "82be13a88f2fc0b8f30fa39f2201da0fc538b63f",
+  "route124_pin": "17afe8b9a789252b287ff4faab11af546ad16052",
+  "sources": [
+    {
+      "local_path": "canonical/catalog.md",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "82be13a88f2fc0b8f30fa39f2201da0fc538b63f",
+      "source_path": "n1/milestones/catalog.md",
+      "git_blob_sha": "d2a6927ba4f102cfe3b3c1ca5ecd786b27b08886",
+      "bytes": 683463,
+      "sha256": "2b9a5235787ae99521939758ab8a42bb307901bae7d0b9dec92973d30d625c88",
+      "git_blob_matches": true
+    },
+    {
+      "local_path": "canonical/assessment.json",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "82be13a88f2fc0b8f30fa39f2201da0fc538b63f",
+      "source_path": "n1/milestones/assessment.json",
+      "git_blob_sha": "e28fe3f28260cc4fa3f0dbc7969bb96ac854e729",
+      "bytes": 2408,
+      "sha256": "6a9e4cefec6867c4ae4bc31e42ff22d46e797bd94849980e7b77d2b5278f8847",
+      "git_blob_matches": true
+    },
+    {
+      "local_path": "canonical/workflow.md",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "82be13a88f2fc0b8f30fa39f2201da0fc538b63f",
+      "source_path": "n1/milestones/workflow.md",
+      "git_blob_sha": "3f735d72c96156543597a3ac50c9511bd0bf2d4c",
+      "bytes": 7930,
+      "sha256": "f069fa1b60e6d773c6525a773b761c97d117e18c22a1d5385cd9fb4ddc4c94c0",
+      "git_blob_matches": true
+    },
+    {
+      "local_path": "canonical/obstructions.md",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "82be13a88f2fc0b8f30fa39f2201da0fc538b63f",
+      "source_path": "n1/milestones/obstructions.md",
+      "git_blob_sha": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+      "bytes": 43674,
+      "sha256": "a7642c0968860bdae97099cbf697e9c44e0ca7486a31ee5de0695bf3540dc710",
+      "git_blob_matches": true
+    },
+    {
+      "local_path": "canonical/ledger.json",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "82be13a88f2fc0b8f30fa39f2201da0fc538b63f",
+      "source_path": "n1/milestones/ledger.json",
+      "git_blob_sha": "e4de9bd123cb27b6aa89fdc5f597a5df0b913d74",
+      "bytes": 1179719,
+      "sha256": "79a312a4e18ad644d04fbc11f65fcf5c9cbecb44c9f1b7d031d22304ad8a51a7",
+      "git_blob_matches": true
+    },
+    {
+      "local_path": "route124/ROUTE.md",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "17afe8b9a789252b287ff4faab11af546ad16052",
+      "source_path": "n1/research/october_recovery_20261125/ROUTE.md",
+      "git_blob_sha": "afa5de471f474bf3beb66b2f3694ff5f44965bc6",
+      "bytes": 13191,
+      "sha256": "b26ee84abc33a5df179f63d24d0a8242db9a237b72981664947542d78856a321",
+      "git_blob_matches": true
+    },
+    {
+      "local_path": "route124/15_majorana_block.md",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "17afe8b9a789252b287ff4faab11af546ad16052",
+      "source_path": "n1/research/october_recovery_20261125/15_majorana_block.md",
+      "git_blob_sha": "e1a695158d0d8dc34b9537e7fa439afc77c68f79",
+      "bytes": 53183,
+      "sha256": "e22e2acfead29bab1f5a9aa0145ccd5cd23510dc827d647228435cd5062a02f1",
+      "git_blob_matches": true
+    },
+    {
+      "local_path": "route124/16_determinant_in_rep.md",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "17afe8b9a789252b287ff4faab11af546ad16052",
+      "source_path": "n1/research/october_recovery_20261125/16_determinant_in_rep.md",
+      "git_blob_sha": "3ee91c103f89c9590d418ac0e369bebe26ab8221",
+      "bytes": 53714,
+      "sha256": "cd94b5af669f04063b79cd0f26901c44d56224d0369d51c6ad71a409101338dc",
+      "git_blob_matches": true
+    },
+    {
+      "local_path": "route124/13_wilson_interface.md",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "17afe8b9a789252b287ff4faab11af546ad16052",
+      "source_path": "n1/research/october_recovery_20261125/13_wilson_interface.md",
+      "git_blob_sha": "b8dd2ee852b5f69cb5f2bdfe5d85a88688441084",
+      "bytes": 77110,
+      "sha256": "80f28b42b24838013e572b31bfca0def6b94f579574129fcb01fd3b0ca119e25",
+      "git_blob_matches": true
+    }
+  ],
+  "map_version": "1.0.0",
+  "assessed_main": "7c62ba71c9e4894236129c370281db5d34cac63b",
+  "milestone_count": 75,
+  "total_points": 100,
+  "recomputed_route_scores": {
+    "native_original": 25,
+    "native_corners": 26,
+    "wilson_majorana": 40
+  },
+  "main_only_route_scores_from_assessment": {
+    "native_original": 20,
+    "native_corners": 21,
+    "wilson_majorana": 0
+  },
+  "wilson_uncompleted_frontier_with_complete_dependencies": [
+    {
+      "id": "B08",
+      "weight": 1,
+      "title": "Nonperturbative zero soft-gluino-mass trajectory",
+      "status": "open",
+      "dependencies": [
+        "B01",
+        "C13",
+        "A09"
+      ]
+    },
+    {
+      "id": "C14",
+      "weight": 2,
+      "title": "Control the retained massless source sectors under the full gauge law",
+      "status": "partial",
+      "dependencies": [
+        "C08",
+        "C10"
+      ]
+    }
+  ],
+  "limitations": [
+    "Recomputes recorded ledger statuses; does not validate their mathematical proofs.",
+    "Source identity checks verify exactly the fetched Git blobs, not a current branch after the read.",
+    "No score, criterion, issue, pull request or publication repository was modified."
+  ]
+}

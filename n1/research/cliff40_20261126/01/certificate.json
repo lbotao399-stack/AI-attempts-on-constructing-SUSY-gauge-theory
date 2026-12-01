@@ -1,0 +1,259 @@
+{
+  "analytic_status": "Finite controls only; all-ratio, all-volume and calendar-extension claims are in the reviewed written proofs.",
+  "arithmetic": "exact integers, Fraction, SymPy Rational",
+  "calendar": {
+    "exact_admitted_entries": [
+      {
+        "L": 3,
+        "exact_integer_log_coupling_entry": "347478958080",
+        "fine_link_radius": "1/787968",
+        "gamma": "1/1296",
+        "grouping_s": "20123604384727066214400",
+        "j": 1,
+        "native_B": "120741626308362397286400",
+        "ordered_increment_radius": "1/1575936",
+        "source_norm_fixture": {
+          "allowance_share": 1,
+          "h": 1,
+          "kappa": 1,
+          "q": 2,
+          "r": 6,
+          "source_radius": 1
+        },
+        "strict_reserve_exponent_lower_bound": "29952686186495"
+      },
+      {
+        "L": 9,
+        "exact_integer_log_coupling_entry": "437723413240872960",
+        "fine_link_radius": "1/510603264",
+        "gamma": "1/839808",
+        "grouping_s": "10644543694402224297735819047731200",
+        "j": 2,
+        "native_B": "191601786499240037359244742859161600",
+        "ordered_increment_radius": "1/1021206528",
+        "source_norm_fixture": {
+          "allowance_share": 1,
+          "h": 1,
+          "kappa": 1,
+          "q": 2,
+          "r": 6,
+          "source_radius": 1
+        },
+        "strict_reserve_exponent_lower_bound": "37731758221363249151"
+      },
+      {
+        "L": 27,
+        "exact_integer_log_coupling_entry": "204757731609833997803520",
+        "fine_link_radius": "1/201624463872",
+        "gamma": "1/331619184",
+        "grouping_s": "776402382481570606031721905615993262676377600",
+        "j": 3,
+        "native_B": "41925728654004812725712982903263636184524390400",
+        "ordered_increment_radius": "1/403248927744",
+        "source_norm_fixture": {
+          "allowance_share": 1,
+          "h": 1,
+          "kappa": 1,
+          "q": 2,
+          "r": 6,
+          "source_radius": 1
+        },
+        "strict_reserve_exponent_lower_bound": "17650116464767690610663423"
+      },
+      {
+        "L": 81,
+        "exact_integer_log_coupling_entry": "67833207521811230780030976000",
+        "fine_link_radius": "1/67001360302080",
+        "gamma": "1/110199605760",
+        "grouping_s": "28403358288253751463828307969202534924501750120448000000",
+        "j": 4,
+        "native_B": "4601344042697107737140185891010810657769283519512576000000",
+        "ordered_increment_radius": "1/134002720604160",
+        "source_norm_fixture": {
+          "allowance_share": 1,
+          "h": 1,
+          "kappa": 1,
+          "q": 2,
+          "r": 6,
+          "source_radius": 1
+        },
+        "strict_reserve_exponent_lower_bound": "5847222488380128093238670131199"
+      }
+    ],
+    "negative_control_fast_gentle_calendar": "Algebraic fixture bar=2, slope=1, A=log(2+log(3))<2: at n=64, B<=2057<8192<=2L; grouping is zero. This fixture is not the admitted high-coupling calendar.",
+    "negative_control_old_two_r_collar_denominator": "fails cumulative operator increment by factor two",
+    "physical_period_floor_inequality_cases": 1000,
+    "transcendental_scope": "Rational sufficient majorants only; no floating or fitted calendar parameters."
+  },
+  "gaussian_composition": {
+    "cases": [
+      {
+        "fine_coordinates": 12,
+        "full_mixed_and_contact_matrices": "exactly equal",
+        "full_oriented_scalar": "exactly equal",
+        "intermediate_coordinates": 12,
+        "name": "positive",
+        "negative_controls": [
+          "direct_contact_substitution",
+          "omitted_contact_determinant"
+        ],
+        "original_source_rank": 12,
+        "physical_pfaffian_ratio": "2845969/5184",
+        "physical_zero_allowed": false,
+        "retained_coordinates": 12
+      },
+      {
+        "fine_coordinates": 12,
+        "full_mixed_and_contact_matrices": "exactly equal",
+        "full_oriented_scalar": "exactly equal",
+        "intermediate_coordinates": 12,
+        "name": "physical_zero",
+        "negative_controls": [
+          "direct_contact_substitution",
+          "omitted_contact_determinant"
+        ],
+        "original_source_rank": 12,
+        "physical_pfaffian_ratio": "0",
+        "physical_zero_allowed": true,
+        "retained_coordinates": 12
+      },
+      {
+        "fine_coordinates": 12,
+        "full_mixed_and_contact_matrices": "exactly equal",
+        "full_oriented_scalar": "exactly equal",
+        "intermediate_coordinates": 12,
+        "name": "negative_physical_sector",
+        "negative_controls": [
+          "direct_contact_substitution",
+          "omitted_contact_determinant"
+        ],
+        "original_source_rank": 12,
+        "physical_pfaffian_ratio": "9/250000",
+        "physical_zero_allowed": false,
+        "retained_coordinates": 12
+      }
+    ],
+    "noncommuting_color_averages": true,
+    "retained_color_contact_is_not_scalar": true,
+    "scope": "Complete Gaussian defining data; analytic source transform proves every coefficient, not sampled source values."
+  },
+  "geometry": {
+    "complete_endpoints": 6561,
+    "dimension": 4,
+    "edge_multiplicity_histogram": {
+      "0": 1,
+      "1": 350760,
+      "2": 49928
+    },
+    "general_odd_balanced_cells": [
+      {
+        "ratios": [
+          3,
+          5
+        ],
+        "sites": 15
+      },
+      {
+        "ratios": [
+          5,
+          3
+        ],
+        "sites": 15
+      },
+      {
+        "ratios": [
+          3,
+          3,
+          3
+        ],
+        "sites": 27
+      },
+      {
+        "ratios": [
+          5,
+          7
+        ],
+        "sites": 35
+      },
+      {
+        "ratios": [
+          3,
+          5,
+          3
+        ],
+        "sites": 45
+      }
+    ],
+    "max_fine_path_length": 16,
+    "maximum_exact_congestion": "8778",
+    "negative_control_shortest_or_no_repeat": {
+      "coarse_axis_word": [
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          2,
+          -1
+        ],
+        [
+          3,
+          -1
+        ]
+      ],
+      "coarse_digit": [
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "fine_axis_word": [
+        [
+          3,
+          1
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          2,
+          -1
+        ]
+      ],
+      "fine_digit": [
+        -1,
+        -1,
+        -1,
+        1
+      ]
+    },
+    "primitive_path_count": 633,
+    "proved_conservative_congestion": 209952,
+    "two_stage_path_count": 400689
+  },
+  "lean_status": "Not compiled or formalized in this packet.",
+  "task": "cliff40-01",
+  "thermal_seams": {
+    "all_seam_positions_tested": 936,
+    "coarse_periods": [
+      4,
+      8,
+      12
+    ],
+    "coarse_temporal_holonomy": -1,
+    "ratios": [
+      3,
+      9,
+      27
+    ]
+  }
+}

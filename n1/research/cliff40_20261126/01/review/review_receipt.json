@@ -1,0 +1,158 @@
+{
+  "reviewer": "ChatGPT GPT-6 Astra Pro /root/cliff_task_audit",
+  "human_operator": "Li Botao",
+  "attribution": "Distinct internal AI reviewer, same model family; no external human or Lean verification.",
+  "recorded_at_utc": "2026-11-25T17:15:10.415775+00:00",
+  "task": "cliff40-01",
+  "issue": 135,
+  "main_input": "8a3955f7e378c1e7779e4e9123f4a83a8ce63e84",
+  "command": "python3 -I -B n1/research/cliff40_20261126/01/verify_calendar_kernel.py --check",
+  "cwd_at_execution": "/workspace/scratch/7841cc900817/repo",
+  "exit_code": 0,
+  "python": "3.12.14",
+  "sympy": "1.14.0",
+  "result": {
+    "status": "PASS",
+    "paths": 400689,
+    "gaussian_cases": 3,
+    "exact_calendar_entries": 4,
+    "frozen_certificate_byte_equality": true
+  },
+  "reviewed_files": [
+    {
+      "path": "n1/research/cliff40_20261126/01/CONTINUE.md",
+      "bytes": 3191,
+      "sha256": "7558281ddf1fc084f95f6a92ffef49dbe41abc4afcd194bf6f90387ee8f81d1c",
+      "git_blob_sha1": "eea8fb4bdad695eddbe1407c626585b17ff710e6"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/01/README.md",
+      "bytes": 5743,
+      "sha256": "74916c31cc9b11fc555200c2672ac16e051db9f9959338222f826167fed248e2",
+      "git_blob_sha1": "20bd6f86b2f10f92d0d7e0e2f98e3c975cb763c5"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/01/calendar_admission.md",
+      "bytes": 15962,
+      "sha256": "ba709e018060734c60ae3571bcdb572d97b8528c6868cc33bf7abc1109dd54e2",
+      "git_blob_sha1": "d25e95e0a2a92bc0f46ed44bc695d90dfffd57c2"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/01/certificate.json",
+      "bytes": 6896,
+      "sha256": "6c4a83d8d2ca16f447b8ac0e3b2eeed88f5f9e16a8cb541f1c68b50e6e90114e",
+      "git_blob_sha1": "81ae655a8f436c41d4c83de08076dac406ffd236"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/01/composed_kernel_and_gap.md",
+      "bytes": 18165,
+      "sha256": "cf499425d5d6dd4baca0a8da7b4c04ff2bce82573a92d4e2b7e35c8927984441",
+      "git_blob_sha1": "46b6cabb52ad06fee881aea3240013379db37a42"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/01/source_registry.json",
+      "bytes": 6118,
+      "sha256": "e567cedc8fd7e873bbf504b31800306d08817b8327fd7d8984e5d80f062d5ef1",
+      "git_blob_sha1": "a1538bbb22a90dce35daa903314f43893b896115"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/01/verification_manifest.json",
+      "bytes": 2022,
+      "sha256": "9753deded12b631a99f047ee69c03b7891d17e49e75f3e2a34f7269b8028553c",
+      "git_blob_sha1": "765765195b4f9036069ea87405f9d2fd6dc7412c"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/01/verify_calendar_kernel.py",
+      "bytes": 11559,
+      "sha256": "79c031106cf61e19e3086d6488414d275835a075ecb95352bca8a07843efdf9e",
+      "git_blob_sha1": "339ec723cc6e2b18deb2305c5b6136a7032be3b0"
+    }
+  ],
+  "source_matches": [
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "ref": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4",
+      "path": "n1/research/october_route_20261125/w2_fermion_block/composition_and_normalization.md",
+      "matched": true,
+      "bytes": 9809,
+      "sha256": "3b48179a36237f2b1cafa6106290f974ee21d8eddc67c1c5de5dd2e3327e42b3",
+      "git_blob_sha1": "4585f4e80ab336a51bb0b718da561bca852b6c7f"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "ref": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4",
+      "path": "n1/research/october_route_20261125/w2_fermion_block/uniform_block/gap_decay_and_calendar.md",
+      "matched": true,
+      "bytes": 16832,
+      "sha256": "3e637b025372a704c6f29517ce875401db1a516b51efa5c8ec4d7ffb8064af4d",
+      "git_blob_sha1": "63ea5adf6a056187cce8ae06a28c12813acff48f"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "ref": "a901387556ac578738baa8c5e0c5360bcc865656",
+      "path": "n1/research/october_route_20261125/w5_soul_step/conditional_measure/operator/open_covariance_supplier.md",
+      "matched": true,
+      "bytes": 20326,
+      "sha256": "a0838e76c05a66c98e28f293d38e08bfd63963135eb98753a036525420a49ce2",
+      "git_blob_sha1": "d22e3ef62262c49bdce75d7f5fe1a6a9ae8e43f7"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "ref": "17afe8b9a789252b287ff4faab11af546ad16052",
+      "path": "n1/research/october_recovery_20261125/15_majorana_block.md",
+      "matched": true,
+      "bytes": 53183,
+      "sha256": "e22e2acfead29bab1f5a9aa0145ccd5cd23510dc827d647228435cd5062a02f1",
+      "git_blob_sha1": "e1a695158d0d8dc34b9537e7fa439afc77c68f79"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "ref": "a901387556ac578738baa8c5e0c5360bcc865656",
+      "path": "n1/research/october_route_20261125/w5_soul_step/conditional_measure/odd_ratio_and_complex_tube.md",
+      "matched": true,
+      "bytes": 12074,
+      "sha256": "325814d1bf18800b15bd79972ba134b57fd6f83126e7d03c27faae42c606c4c4",
+      "git_blob_sha1": "a85e733a157e928fbc1ba0a3dead1c15006f67ed"
+    },
+    {
+      "repository": "yang-mills-group/YM",
+      "ref": "b379615f559643d30b49fb2e05e1efb83d755fc8",
+      "path": "submissions/openai-20261028/submission/YM/RG/History.lean",
+      "matched": true,
+      "bytes": 9957,
+      "sha256": "ab604669cec205cd92020d34e4e672417ab40a0f484621067803548ba7bf81f6",
+      "git_blob_sha1": "33365810cb4e12dac569e2e3b8d5436268614c0f"
+    },
+    {
+      "repository": "yang-mills-group/YM",
+      "ref": "b379615f559643d30b49fb2e05e1efb83d755fc8",
+      "path": "submissions/openai-20261028/submission/YM/Lattice/Scale.lean",
+      "matched": true,
+      "bytes": 7658,
+      "sha256": "d395395835175af3aa44016340d78419345d5c92fcda42a1f6be7c8d11efd6b1",
+      "git_blob_sha1": "4efad799c5afc57f59cda001d6708a6f88de80df"
+    },
+    {
+      "repository": "yang-mills-group/YM",
+      "ref": "b379615f559643d30b49fb2e05e1efb83d755fc8",
+      "path": "submissions/openai-20261028/submission/YM/RG/Patch.lean",
+      "matched": true,
+      "bytes": 7151,
+      "sha256": "c85cca3ad0fe6c6394a1396f076121f38e254a45b1573126c9560d4c39577e2a",
+      "git_blob_sha1": "1ba0ee683120d9355e9501b8139a31e8b8b752b8"
+    },
+    {
+      "repository": "yang-mills-group/YM",
+      "ref": "b379615f559643d30b49fb2e05e1efb83d755fc8",
+      "path": "submissions/openai-20261028/submission/YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/IssuePlan.lean",
+      "matched": true,
+      "bytes": 6286,
+      "sha256": "8de6a0a98735b32b4cfd6a6ee3a0389727502bd369445a9654da64f18dce5f21",
+      "git_blob_sha1": "f727c7e530e92640bcfcc3354492027da83a4412"
+    }
+  ],
+  "decision": "ACCEPT_BOUNDED_TASK_RESULT",
+  "milestone_status": "Full C15 and C18 remain open; task acceptance does not prove actual interacting-history admission.",
+  "wilson_majorana_score": 40,
+  "review_file_sha256": "9d79ab11e37a1f4be400b8725ce4b1611f958a67dc733895fc888533c81f2906"
+}

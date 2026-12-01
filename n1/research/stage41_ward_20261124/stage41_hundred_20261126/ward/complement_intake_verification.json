@@ -1,0 +1,55 @@
+{
+  "status": "PASS",
+  "scope": "Exact constants and budget consequence of two imported analytic estimates",
+  "source_commit": "eb8655d04b08774af1b821c6e361fc0df7cdf431",
+  "source_sha256": {
+    "ward_global_tree_haar_upper.md": "de5ad26627d2521891fc67cb64c3e00d61497a2142f38c0f2f2886f002b4039d",
+    "ward_six_channel_curvature_power.md": "609f90da44b11c29dcea80d2f8ea8db2057317e90b46a36a8f0b54b5a06527f2"
+  },
+  "region": "Entire complement of the actual sixteen central gauge-saturated charts",
+  "V": 3111696,
+  "M": 9335085,
+  "P": 5166,
+  "L_W": "24112529847",
+  "eta_inverse": 5644800000000000,
+  "haar_power": "28005261/2",
+  "ordinary_link_power": "28005255/2",
+  "scaled_numerator_power": 28005263,
+  "C_integer_numerator_factors": [
+    {
+      "base": 2604,
+      "exponent": 1
+    },
+    {
+      "base": 42,
+      "exponent": 8
+    },
+    {
+      "base": 9,
+      "exponent": 18670175
+    },
+    {
+      "base": 5644800000000000,
+      "exponent": 6
+    },
+    {
+      "base": 2,
+      "exponent": 14002628
+    },
+    {
+      "base": 48225059694,
+      "exponent": 14002631
+    }
+  ],
+  "C_denominator": "z_0,min",
+  "log_condition": "log(1/g) >= 784148*C",
+  "complement_value_bound": "<1/10",
+  "complement_mass_derivative_bound": "<500",
+  "central_c_value_budget": "399/10",
+  "central_tau_s_value_budget": "1/10",
+  "central_tau_s_derivative_budget": "500",
+  "derivative_prefactor": 392073698,
+  "derivative_budget_strict_margin_numerator": 302,
+  "complete_finite_g_Ward_errors_certified": false,
+  "running_trajectory_certified": false
+}

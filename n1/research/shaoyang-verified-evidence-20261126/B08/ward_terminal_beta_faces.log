@@ -1,0 +1,13 @@
+test_binding (test_ward_terminal_beta_faces.TestFaces.test_binding) ... ok
+test_duplicate (test_ward_terminal_beta_faces.TestFaces.test_duplicate) ... ok
+test_gap_and_overlap (test_ward_terminal_beta_faces.TestFaces.test_gap_and_overlap) ... ok
+test_reversed_orientation (test_ward_terminal_beta_faces.TestFaces.test_reversed_orientation) ... ok
+test_rounded_or_non_strict (test_ward_terminal_beta_faces.TestFaces.test_rounded_or_non_strict) ... ok
+test_same_proof_cannot_authorize_changed_value_or_geometry (test_ward_terminal_beta_faces.TestFaces.test_same_proof_cannot_authorize_changed_value_or_geometry) ... ok
+test_same_row_cannot_authorize_changed_signed_context (test_ward_terminal_beta_faces.TestFaces.test_same_row_cannot_authorize_changed_signed_context) ... ok
+test_tiled (test_ward_terminal_beta_faces.TestFaces.test_tiled) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.005s
+
+OK

@@ -1,0 +1,19 @@
+{
+  "cocycle_orientation": {
+    "intertwiner_and_Gram_overlap_checks": 9,
+    "noncommuting_cocycle_triples_checked": 27,
+    "weighted_maps_have_positive_determinant": true
+  },
+  "constants": {
+    "Gram_lower_bound": "169546441/625000000",
+    "actual_cocycle_comparison_bound": "11979/25000",
+    "actual_cocycle_comparison_coefficient": 95832,
+    "adjoint_approximate_cocycle_coefficient": 1908,
+    "adjoint_transition_error_coefficient": 47700,
+    "fundamental_approximate_cocycle_coefficient": 954,
+    "fundamental_plaquette_bound": "1/200000",
+    "fundamental_transition_error_coefficient": 23850,
+    "intertwiner_minimum_singular_value_bound": "13021/25000"
+  },
+  "scope": "Exact algebra accompanying the analytic bundle proof; no continuum existence claim."
+}

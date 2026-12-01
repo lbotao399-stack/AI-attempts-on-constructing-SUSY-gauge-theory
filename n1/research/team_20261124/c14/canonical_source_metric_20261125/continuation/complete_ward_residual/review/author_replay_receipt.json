@@ -1,0 +1,117 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/milestone_route_audit",
+  "command": "python -B verify_defect.py in an isolated copy",
+  "exit_code": 0,
+  "generated_files_byte_identical": true,
+  "original_author_files_unchanged": true,
+  "author_files": {
+    "ward_defect.py": {
+      "git_blob": "6d62e88257d1bb8727df7dc92c7831f5bf554b49",
+      "sha256": "9c9cd3a088a79609422deb5875e746beeaa02f7bab357ba9dea5156e1912cfcb",
+      "bytes": 13003
+    },
+    "verify_defect.py": {
+      "git_blob": "eb283b57f39f6de72903d6ff8ea1e3b6f2c036b5",
+      "sha256": "23963827a12dc1ea83847b48e1455154ebe764c5e8b6387113c7937e32fe6a9d",
+      "bytes": 11120
+    },
+    "compiled_period6_residual.json": {
+      "git_blob": "3db868d62392ada2c318c09919195b5d2bd607bf",
+      "sha256": "c2ebcd93ad4ad768d53662c2c4a31e1c5bf53b05fae5fac034dd1b51f0747ba1",
+      "bytes": 773340
+    },
+    "defect_certificate.json": {
+      "git_blob": "3564a23675a53b6560efdb0ec66e8758c20be6fb",
+      "sha256": "ba4573adc162520d94fa12e1de996a3c24d611a40c25859f358eab3360e9c6ef",
+      "bytes": 1304
+    },
+    "complete_defect_and_mass_contacts.md": {
+      "git_blob": "6ae87f74043291652a1dcc3ab7d5a59d363a0b69",
+      "sha256": "b9a60ef87170c8cc95ddd6a8ff4821648f5ec77a6387ef51414820d94dd9027f",
+      "bytes": 11615
+    }
+  },
+  "generated_files": {
+    "compiled_period6_residual.json": {
+      "git_blob": "3db868d62392ada2c318c09919195b5d2bd607bf",
+      "sha256": "c2ebcd93ad4ad768d53662c2c4a31e1c5bf53b05fae5fac034dd1b51f0747ba1",
+      "bytes": 773340
+    },
+    "defect_certificate.json": {
+      "git_blob": "3564a23675a53b6560efdb0ec66e8758c20be6fb",
+      "sha256": "ba4573adc162520d94fa12e1de996a3c24d611a40c25859f358eab3360e9c6ef",
+      "bytes": 1304
+    }
+  },
+  "executed_scope": {
+    "author": "ChatGPT, GPT-6 Astra Pro, coordinating agent /root",
+    "human_operator": "Li Botao",
+    "period": 6,
+    "separation": 2,
+    "volume": 1296,
+    "full_majorana_dimension": 15552,
+    "all_original_links": 5184,
+    "evaluated_linear_B0_coefficient_counts": [
+      426,
+      426,
+      426
+    ],
+    "evaluated_cubic_B0_coefficient_counts_each_spinor": [
+      [
+        455,
+        455,
+        455,
+        455
+      ],
+      [
+        455,
+        455,
+        455,
+        455
+      ],
+      [
+        455,
+        455,
+        455,
+        455
+      ]
+    ],
+    "evaluated_traced_B0_probe_coefficient_counts": [
+      [
+        1292,
+        17540
+      ],
+      [
+        1296,
+        17540
+      ],
+      [
+        1292,
+        17540
+      ],
+      [
+        1296,
+        17540
+      ],
+      [
+        1292,
+        17540
+      ],
+      [
+        1296,
+        17540
+      ]
+    ],
+    "independent_adjoint_Lie_derivative_entry_checks": 216,
+    "original_mass_pairs": 7776,
+    "complete_source_mass_derivative_identities": 72,
+    "explicit_repeated_source_mass_contact_zeros": 559848,
+    "full_saturation_coefficient": "1",
+    "cubic_defect_nonzero_on_full_noncommuting_configuration": true,
+    "compiled_sha256": "c2ebcd93ad4ad768d53662c2c4a31e1c5bf53b05fae5fac034dd1b51f0747ba1",
+    "compact_gauge_integral_executed": false,
+    "physical_Ward_relative_bound_or_critical_root_proved": false
+  },
+  "compact_gauge_integral_executed": false,
+  "physical_Ward_root_executed": false
+}

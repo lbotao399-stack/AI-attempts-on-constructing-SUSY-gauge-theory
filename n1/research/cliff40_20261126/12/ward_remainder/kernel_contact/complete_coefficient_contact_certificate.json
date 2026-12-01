@@ -1,0 +1,175 @@
+{
+  "schema": "complete-w5-kernel-contact-finite-check-v1",
+  "scope": "Finite complete matrix identities and rational norm constants; analytic proof is separate.",
+  "author": "ChatGPT, GPT-6 Astra Pro, root coordinating agent",
+  "sources": [
+    {
+      "path": "n1/research/stage30_20261124/wilson/exact_blocking.md",
+      "commit": "aac65b7e7e20d09d761487254c62fb962c06301c",
+      "git_blob_sha1": "e002bf79664cbee709479407f7ae9a9728935fc1",
+      "sha256": "c59fe23cdfb0d054e952ed1a1dc447b1242fb057580f432ad06dd1033822d3b2"
+    },
+    {
+      "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "commit": "aac65b7e7e20d09d761487254c62fb962c06301c",
+      "git_blob_sha1": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "path": "n1/research/stage30_20261124/wilson/ward/verify_wilson_ward.py",
+      "commit": "aac65b7e7e20d09d761487254c62fb962c06301c",
+      "git_blob_sha1": "a5831d4dfdcbe37edbee9756490558128f055de7",
+      "sha256": "2d722ccbda0497d001a94faa5a1bcaaa582d559d701004260a112516d3e96d14"
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/kernel_normalization/exact_reference_transport.md",
+      "commit": "aac65b7e7e20d09d761487254c62fb962c06301c",
+      "git_blob_sha1": "bcfc147dc42f4520710912083532f73efab2f0f8",
+      "sha256": "f07f5067ee55e0a9c5902ce600c8459a12c6cc1b3e387e75d66002128bd5d02e"
+    },
+    {
+      "path": "n1/research/october_route_20261125/w5_soul_step/gauge/complete_grassmann_cluster_bounds.md",
+      "commit": "aac65b7e7e20d09d761487254c62fb962c06301c",
+      "git_blob_sha1": "f108388de21c0fa1cf7688ce0e691f41c31aa36f",
+      "sha256": "f36bb29479378e8fd97a854d7270c796edd9f5a99eb799aef70e3b2b1e2eed1a"
+    },
+    {
+      "path": "n1/research/stage41_ward_20261124/joint_rg_ward_20261126/ward/kernel_derivative_bound.md",
+      "commit": "c3085e621cdbabf77a9966a3fa21bb3af83e53e6",
+      "git_blob_sha1": "328e090b6f96e4b49fe33e90480c5396bb6c7d32",
+      "sha256": "46614d3d914f661eaa646665ef7c74eed44030ea10e27046e1ea2280788b5d17"
+    }
+  ],
+  "clifford": {
+    "full_spinor_dimension": 4,
+    "all_clifford_word_indices": [
+      [],
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        1,
+        3
+      ],
+      [
+        0,
+        2,
+        3
+      ],
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ]
+    ],
+    "six_plane_words_preserve_full_l1": true,
+    "charge_and_four_charge_gamma_words_are_unit_monomial": true
+  },
+  "complete_cell": {
+    "fine_sites": 81,
+    "adjoint_colors": 3,
+    "spinor_coordinates": 4,
+    "fine_coordinates": 972,
+    "coarse_coordinates": 12,
+    "averaging_weight": "1/9",
+    "forest_edges": 80,
+    "longest_root_path": 8,
+    "maximum_outdegree_plus_three_indegree": 7,
+    "nonconstant_compact_transports": true,
+    "complete_coisometry_and_charge_identities": true,
+    "full_covariance_skew_identity": true,
+    "full_Q_covariance_equals_one_third_Q_charge_inverse": true,
+    "maximum_Q_charge_inverse_entry": "1/9",
+    "negative_controls": [
+      "missing retained mean fails at full constant input",
+      "missing contraction fails at full degree-one input",
+      "reversed contraction sign fails full matrix identity"
+    ]
+  },
+  "constants": {
+    "complete_transported_clover_coefficient_budget": 4,
+    "scalar_original_link_derivative_import": 16,
+    "bounds_by_fermion_radius": {
+      "1": {
+        "effective_coordinate_price_upper": "17/18",
+        "fine_fermion_shift_rational_upper": "22/3",
+        "stated_fine_fermion_shift_bound": 8,
+        "gauge_average_contact_g_squared_bound": 168
+      },
+      "2": {
+        "effective_coordinate_price_upper": "41/36",
+        "fine_fermion_shift_rational_upper": "884/93",
+        "stated_fine_fermion_shift_bound": 10,
+        "gauge_average_contact_g_squared_bound": 336
+      }
+    },
+    "no_volume_or_fermion_degree_factor": true,
+    "source_radii_unchanged": true
+  },
+  "frozen_local_inputs": {
+    "complete_coefficient_contact.md": {
+      "git_blob_sha1": "305d25694eb4f5329a4db8a381b79e43df89dbd8",
+      "sha256": "83d2b6949a2485741115bfa4a0c6e233a2a8892b34c1244f2b46847eaf2d746b"
+    },
+    "source_registry.json": {
+      "git_blob_sha1": "07810ddcd203af4a2981d401df2e587cd85cfc91",
+      "sha256": "78727938700738f84ca9a1cb9c2826c99b30ab8fe33435ec7ea6e2137ee918b3"
+    },
+    "verify_complete_coefficient_contact.py": {
+      "git_blob_sha1": "f9ff5fe1bb375698257238b1cc39e0e7e66bb15c",
+      "sha256": "7347de345b54f0696ad2c622a1527921768e870221415521e8b4462a3c29f599"
+    }
+  },
+  "excluded_conclusions": [
+    "total supersymmetry-defect smallness",
+    "complete weighted ordered gauge jets",
+    "physical conditional gauge mixing",
+    "repeated interacting closure",
+    "formal proof certification or score change"
+  ]
+}

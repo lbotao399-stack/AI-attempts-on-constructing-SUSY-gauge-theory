@@ -1,0 +1,123 @@
+{
+  "human_operator": "Li Botao",
+  "ai_author": "ChatGPT, GPT-6 Astra Pro; /root/milestone_route_audit",
+  "project_date": "2026-11-24",
+  "project_timezone": "America/Los_Angeles",
+  "route": "Wilson–Majorana",
+  "milestones_unchanged": [
+    "B08",
+    "C14",
+    "C15",
+    "C16"
+  ],
+  "physical_Wilson_lattice_certificate_executed": false,
+  "remote_writes": false,
+  "canonical_commit": "042c354437f8d4571f4065fe6f34ebaf6e3433bc",
+  "sources": [
+    {
+      "name": "pr73_all_compact_tree",
+      "commit": "666f5a0dbfa2b79e97d8958f76fa791bce7504b5",
+      "path": "n1/research/critical_closure_20261125/gap/all_compact_cell_gap.md",
+      "git_blob_sha1": "ff291e441416672ec4dea1d42301fc8ae18b6c9c",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/666f5a0dbfa2b79e97d8958f76fa791bce7504b5/n1/research/critical_closure_20261125/gap/all_compact_cell_gap.md",
+      "local": "sources/pr73_all_compact_tree.md",
+      "sha256": "3460c7a2b71ac2a75f1ffb1ca31070518360871cab4ac9f9180487ae78b867f2",
+      "bytes": 9861
+    },
+    {
+      "name": "pr75_condition",
+      "commit": "9ce2bb410e7e9a41022872c9344317e1a4b7bab2",
+      "path": "n1/research/team_20261124/b08/README.md",
+      "git_blob_sha1": "6c366afb64c23c0f53ab4d67e72c604ea3f5f646",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9ce2bb410e7e9a41022872c9344317e1a4b7bab2/n1/research/team_20261124/b08/README.md",
+      "local": "sources/pr75_condition.md",
+      "sha256": "897de844eb0dc01e1021445313a5fd006108d44c4575ee30dad0dc06e0d66bfe",
+      "bytes": 14733
+    },
+    {
+      "name": "pr81_compact_ward",
+      "commit": "43e9be571916c970549ea327bff3f362dd98b2b1",
+      "path": "n1/research/wilson_compact_ward_root/README.md",
+      "git_blob_sha1": "8e02e5bcfed5d3b941a5ea8b4121582cc4758ed5",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/43e9be571916c970549ea327bff3f362dd98b2b1/n1/research/wilson_compact_ward_root/README.md",
+      "local": "sources/pr81_compact_ward.md",
+      "sha256": "30c660d449399a152378a47e540893f78cef1e4fcf55fe7f5ec86e0edd699e62",
+      "bytes": 29345
+    },
+    {
+      "name": "pr76_compact_mass",
+      "commit": "eb2eda478c50c07ba5a786666c6a0be128151c60",
+      "path": "n1/research/wilson_thermal_mass_root/README.md",
+      "git_blob_sha1": "e6828b86d42b4f9b2b3f33d1103c8f7bcbf0c371",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/eb2eda478c50c07ba5a786666c6a0be128151c60/n1/research/wilson_thermal_mass_root/README.md",
+      "local": "sources/pr76_compact_mass.md",
+      "sha256": "ceeecf07420dd95406101be88033443f4d0b5d67835e123f066b4584a1d30e76",
+      "bytes": 17955
+    },
+    {
+      "name": "pr86_magnetic_contact",
+      "commit": "374981d89e6b3d8f507ba6155529a9525410190b",
+      "path": "n1/research/wilson_signed_magnetic_contact/README.md",
+      "git_blob_sha1": "0abbd3a91a4703fc628123cb4ee857b5f7d7bd21",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/374981d89e6b3d8f507ba6155529a9525410190b/n1/research/wilson_signed_magnetic_contact/README.md",
+      "local": "sources/pr86_magnetic_contact.md",
+      "sha256": "3326699801e55b5a071c395c2341b4c350bfce41f459b683e7dd230a69d32a8b",
+      "bytes": 27348
+    },
+    {
+      "name": "pr89_electric_flux",
+      "commit": "c1d537708042d4b96cd1ae297a070bdf06e07c67",
+      "path": "n1/research/wilson_signed_electric_flux/README.md",
+      "git_blob_sha1": "a05dd65782d515e86dafe15a0d18e70575f8b251",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c1d537708042d4b96cd1ae297a070bdf06e07c67/n1/research/wilson_signed_electric_flux/README.md",
+      "local": "sources/pr89_electric_flux.md",
+      "sha256": "ca2cb43a5a9ff9d81eb11fec85306c22925cec50b0b0a64c430497176c8831e2",
+      "bytes": 11682
+    },
+    {
+      "name": "canonical_frozen_B08_criterion",
+      "commit": "042c354437f8d4571f4065fe6f34ebaf6e3433bc",
+      "path": "n1/milestones/catalog.md",
+      "git_blob_sha1": "7e0976f64be2b096c0dd0afcf75cdb95cf22ad73",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/042c354437f8d4571f4065fe6f34ebaf6e3433bc/n1/milestones/catalog.md#b08",
+      "local": null
+    },
+    {
+      "name": "pr82_terminal_reference_normalization",
+      "commit": "e51bd277c53871d6c9575017e9c8592c8a33c8f2",
+      "path": "n1/research/stage45_20261124/sources/terminal_reference_normalization.md",
+      "git_blob_sha1": "ccab22259bd5e3195a6250bad32fb61fb17bb869",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e51bd277c53871d6c9575017e9c8592c8a33c8f2/n1/research/stage45_20261124/sources/terminal_reference_normalization.md",
+      "local": "sources/pr82_terminal_reference_normalization.md",
+      "sha256": "0f5d87c659711e2374d1cc8a9621de3ebdfeda5a52e21d1a65fbb1bab15d1653",
+      "bytes": 16537
+    }
+  ],
+  "concurrent_local_sources": [
+    {
+      "name": "signed_reference_kernel_normalization",
+      "original_path": "/workspace/scratch/776bc781d3a4/continue45_sources/signed_reference_kernel_normalization.md",
+      "local": "sources/signed_reference_kernel_normalization.md",
+      "sha256": "1de51626edfe2a18717685891e4d2aaa51acdd5c1ec6c3c1d7323b53bbc74305",
+      "git_blob_sha1": "51d819307e97743252ba08b46ed212fafa3d45fe",
+      "bytes": 21407
+    },
+    {
+      "name": "signed_reference_kernel_review",
+      "original_path": "/workspace/scratch/776bc781d3a4/continue45_sources/signed_reference_kernel_review.md",
+      "local": "sources/signed_reference_kernel_review.md",
+      "sha256": "f6b2c4d0d0ce3129e6edd17ddd99348edc04a5075dddd9f54fbbf132bef186cd",
+      "git_blob_sha1": "e80c3aa673adf68de24061b14360b38ce3462412",
+      "bytes": 4800
+    },
+    {
+      "name": "signed_reference_sources",
+      "original_path": "/workspace/scratch/776bc781d3a4/continue45_sources/signed_reference_sources.json",
+      "local": "sources/signed_reference_sources.json",
+      "sha256": "2e26f4456aff5e445d40f365bb0c0924a28d1de2b7c8cfed26e1453d113345ad",
+      "git_blob_sha1": "e29b8b1aa2db0716c10fbf26a81f84de660db1c5",
+      "bytes": 3494
+    }
+  ],
+  "scope": "Exact sufficient certificate and conditional finite-period termination; no physical Wilson polynomial extraction or execution, no B08 closure."
+}

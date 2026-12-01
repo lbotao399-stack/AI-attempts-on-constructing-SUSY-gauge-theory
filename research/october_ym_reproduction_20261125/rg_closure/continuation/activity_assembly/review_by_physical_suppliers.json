@@ -1,0 +1,69 @@
+{
+  "author_agent": "/root/rg_closure_derivation",
+  "corrected_findings": [
+    {
+      "finding": "Comma where the exact source formula requires multiplication of abs(alpha+Delta) by 2*threshold.",
+      "location": "Equation (32)",
+      "resolution": "Corrected to explicit multiplication in reviewed bytes."
+    }
+  ],
+  "file_hashes_sha256": {
+    "full_activity_assembly.md": "993ac6b54f6ce80b96725b9b925bd17a92f0559198ac5467183d866712d1ff24",
+    "review_by_physical_suppliers.md": "5b928c02f16ab16694c9076e08d318d2c98807ea4978777f4a546bed23708d58",
+    "source_manifest.json": "bc1d798d8c4116a0ff39295e26d616de96a8f3481c12e4f7ec92194002fc4d2d",
+    "verify_source_manifest.py": "c629ae76b1b12efe246529f73b371cd0d6c204aaed5d369cf1c0c6daf6b6421b"
+  },
+  "human_operator": "Li Botao (lbotao399-stack)",
+  "identity_checks": {
+    "committee": {
+      "declaration_anchors_checked": 276,
+      "errors": [],
+      "inventory_sha256": "7b4aefb2b7554495342c87ae9123e3e4137d02f0c03a08ed3eefe5988f4d9329",
+      "passed": true,
+      "selected_files_checked": 45,
+      "source_root": "/workspace/scratch/9d222de56083/ym-review/submissions/openai-20261028/submission"
+    },
+    "original": {
+      "declaration_anchors_checked": 276,
+      "errors": [],
+      "inventory_sha256": "7b4aefb2b7554495342c87ae9123e3e4137d02f0c03a08ed3eefe5988f4d9329",
+      "passed": true,
+      "selected_files_checked": 45,
+      "source_root": "/workspace/scratch/9d222de56083/ym-source"
+    }
+  },
+  "independent_exact_scalar_checks": {
+    "curvature_multiplier": 54,
+    "dummy_radius_low_constant": 81,
+    "dummy_radius_reset_constant": 28561,
+    "enlargement_tile_constant": 81,
+    "factorial_four": 24,
+    "plaq_axes_count": 6,
+    "regular_budget_sum": "1/32"
+  },
+  "not_claimed": [
+    "New Lean kernel replay",
+    "Independent proof of all imported primitive or physical suppliers",
+    "Global scheduled iteration",
+    "Supersymmetric closure",
+    "Scientific milestone acceptance or score update"
+  ],
+  "outcome": "accepted_at_stated_conditional_reconstruction_scope",
+  "research_input": "42404cfdde804e3fbac854066dbb43e9c1c7cae3",
+  "reviewed_at_utc": "2026-11-25T13:21:26.893960+00:00",
+  "reviewed_sections": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "reviewer_agent": "/root/replay_recovery",
+  "reviewer_system": "OpenAI ChatGPT, GPT-6 Astra Pro",
+  "schema": "october-ym-activity-assembly-separate-ai-review-v1",
+  "self_hash_excluded": true,
+  "source_review_commit": "b379615f559643d30b49fb2e05e1efb83d755fc8",
+  "unresolved_findings": []
+}

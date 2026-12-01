@@ -1,0 +1,41 @@
+{
+  "utc": "2026-11-25T15:05:13.599441+00:00",
+  "status": "running",
+  "current_command": {
+    "name": "submission-build",
+    "command": [
+      "/workspace/scratch/6d835fcd6675/ym-replay/elan/bin/lake",
+      "build",
+      "WilsonReference",
+      "WilsonConstruction"
+    ],
+    "cwd": "/workspace/scratch/6d835fcd6675/ym-replay/openai-20261028/submission",
+    "started_utc": "2026-11-25T11:32:14.455557+00:00"
+  },
+  "fresh_project_modules": 2641,
+  "fresh_YM_modules": 2635,
+  "warnings": 47,
+  "errors": 0,
+  "workspace_free_bytes": 4488433664,
+  "tmpfs_free_bytes": 5225705472,
+  "MemTotal": 10451423232,
+  "MemAvailable": 7027240960,
+  "cleaned_setups": 2640,
+  "cleaned_bytes": 6351135277,
+  "tail": [
+    "\u2714 [11290/11299] Built YM.Planned.ATOM_REGULAR_ESTIMATE.Norm (57s)",
+    "\u2714 [11291/11303] Built YM.PhysicalNext.V9_JOINT_ENDPOINT_LOAD.Heir.Dissent (111s)",
+    "\u2714 [11292/11313] Built YM.Planned.ATOM_REGULAR_ESTIMATE.LogChart (94s)",
+    "\u2714 [11293/11313] Built YM.Planned.ATOM_REGULAR_ESTIMATE.Degree (39s)",
+    "\u2714 [11294/11314] Built YM.Push.STATIONARY_UNIFORM.Switches (18s)",
+    "\u2714 [11295/11314] Built YM.Planned.ATOM_REGULAR_ESTIMATE.Translations (12s)"
+  ],
+  "official_supplementary": {
+    "status": "waiting_for_official_all",
+    "commands": 0
+  },
+  "original_inventory_and_signature": {
+    "status": "waiting_for_required_supplements",
+    "commands": 0
+  }
+}

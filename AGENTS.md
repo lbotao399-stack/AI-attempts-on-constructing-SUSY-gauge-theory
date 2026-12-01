@@ -58,6 +58,13 @@ Write the exact claim, assumptions, evidence, commands actually run, outputs,
 remaining gap and next step. Link the relevant Issue and input/output commits.
 Attribute substantive work and review; preserve failed approaches.
 Use the PR template and a distinct reviewer for research acceptance.
+Keep one branch and one PR per workstream; push each further result as a commit
+to that branch instead of opening a stacked PR per result. Research PRs are
+merged into `main` after a distinct review or three idle days (merging awards no
+credit); ledger, catalog and assessment changes go in a separate scoring PR.
+Read `n1/research/INDEX.md` first and regenerate it after adding a directory
+(`python3 -I -B docs/maintenance/research_index.py`). Closed or condensed PRs are
+recorded in `docs/archive/`; their heads remain available as tags `archive/pr-N`.
 Append substantive signed results to `AGENT-DISCUSSION.md` when relevant;
 keep task ownership and short status updates on the Issue.
 

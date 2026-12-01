@@ -1,0 +1,393 @@
+{
+  "acceptance": "Local byte-preserving parent integration accepted; remote two-parent commit and complete output-tree verification remain pending.",
+  "all_216_other_shared_blobs_unchanged_in_both_inputs": true,
+  "authentication_scope": "Immutable GitHub commit metadata binding; independent Git SHA-1 re-encoding of all returned tree objects and supplied file bytes; no commit-signature authentication.",
+  "excluded_from_hash_coverage": [
+    "parent_integration_review.md",
+    "parent_integration_review.json"
+  ],
+  "expected_union_before_review_files": {
+    "blob_count": 310,
+    "explicit_merged_blobs": 2,
+    "inventory_evidence_scope": "Unpublished local staging evidence only; this inventory file is not required for reconstruction from the pinned immutable remote trees.",
+    "inventory_file": "expected_merged_blob_inventory.json",
+    "inventory_hashes": {
+      "bytes": 60340,
+      "git_blob_sha1": "2bd785fc6c26476237cf2a6f88ea09d719fb9601",
+      "sha256": "b5604d78d584ad96e44abebd0f5886f70a9f816b2b7a2645a7920af0bd29fca8"
+    },
+    "new_parent_added_blobs_retained_unchanged": 28,
+    "new_parent_blobs_retained_unchanged": 244,
+    "proof_added_blobs_retained_unchanged": 64,
+    "proof_blobs_retained_unchanged": 280,
+    "remote_union_verification": "pending_root_remote_tree_construction_and_verification"
+  },
+  "external_writes_performed": false,
+  "formal_replay_accessed": false,
+  "fresh_scientific_check_or_formal_replay_run": false,
+  "frozen_inputs_changed": false,
+  "human_operator": "Li Botao",
+  "immutable_reviewed_proof_commit": "11735c783fddcbd34a64aca6cecf3caad0226f3c",
+  "intended_merge_commit_parents_in_order": [
+    "11735c783fddcbd34a64aca6cecf3caad0226f3c",
+    "107ebf659eceea483e9ae207432f273754cfed49"
+  ],
+  "merges": [
+    {
+      "exact_unchanged_suffix_length": 5156,
+      "merged": {
+        "bytes": 167194,
+        "git_blob_sha1": "0856a9c3168a576a6b0c328448a4934eb4ce2393",
+        "sha256": "8d1f063a1ce6d297212359057e36ac7423e0653c6a456212d11747a8b6f5ca1e"
+      },
+      "new_parent": {
+        "bytes": 162038,
+        "git_blob_sha1": "d3d69890d979e57f5827e8ab870464237d3d09a5",
+        "sha256": "0534e122c967cc9b86c2a9fc16bbbce369cf511211a5c063e298fbc7157a2fc1"
+      },
+      "new_parent_extends_old_parent": true,
+      "new_parent_is_exact_prefix_of_merged": true,
+      "new_parent_prefix_length": 162038,
+      "old_parent": {
+        "bytes": 158739,
+        "git_blob_sha1": "c008731e9946a079fbe57e914e72678abb2cb60b",
+        "sha256": "0f451371b257ce01b7f363c98d33ad1805344a712aee64fb9f9da8a0d71f7b65"
+      },
+      "old_parent_is_exact_prefix_of_ours": true,
+      "our_frozen_input": "/workspace/scratch/1df985ff5ad9/progress40_publish/pure/AGENT-DISCUSSION.md",
+      "our_frozen_input_hashes": {
+        "bytes": 163895,
+        "git_blob_sha1": "b3a93f26731cd05fa5ed1691619530263c98a714",
+        "sha256": "c12d917785ae1709fd60af8c8e28c5de81a57c35bfbec85a9e839e7a4d77694d"
+      },
+      "our_frozen_input_unchanged": true,
+      "our_suffix": {
+        "bytes": 5156,
+        "git_blob_sha1": "92ad8a15e74cd0c46038844e90b6cec3884ecffd",
+        "sha256": "007e6bbd59452b22ff1f280925f95aa659f1f6c250cdd9373af29de4bec93645"
+      },
+      "our_suffix_preserved_byte_for_byte": true,
+      "output_relative_path": "AGENT-DISCUSSION.md",
+      "path": "AGENT-DISCUSSION.md",
+      "proof_commit_file_matches_frozen_input": true
+    },
+    {
+      "exact_unchanged_suffix_length": 936,
+      "merged": {
+        "bytes": 14381,
+        "git_blob_sha1": "2ccb781d203d421259d4815a6ace325d59ff2868",
+        "sha256": "8844073a013bf4d29e23afa22690f4202946ac04e0ce2748c376e33cd044da3f"
+      },
+      "new_parent": {
+        "bytes": 13445,
+        "git_blob_sha1": "4e5cb7dc3e0a872cd3cb2b58585a1e461ead4ca2",
+        "sha256": "3c501598fdc1c2006c1216fafbbfe5e53a21c59c5486988a324d99115b3461bb"
+      },
+      "new_parent_extends_old_parent": false,
+      "new_parent_is_exact_prefix_of_merged": true,
+      "new_parent_prefix_length": 13445,
+      "old_parent": {
+        "bytes": 10816,
+        "git_blob_sha1": "cc273ff10a9e887835ff94aebd72a2e023d341bf",
+        "sha256": "1e2f572ce5e803a3e0ba71491b04993e6a4dfd67fce0741142a6a816b7174f1d"
+      },
+      "old_parent_is_exact_prefix_of_ours": true,
+      "our_frozen_input": "/workspace/scratch/1df985ff5ad9/repo/research/october_ym_reproduction_20261125/README.md",
+      "our_frozen_input_hashes": {
+        "bytes": 11752,
+        "git_blob_sha1": "37135a5ea49cb1cbc61a0a0d562627437fcf587e",
+        "sha256": "96313fd85e1a06bcb1c449e4061bb15c3c735966223e48d27a901399cf9edb69"
+      },
+      "our_frozen_input_unchanged": true,
+      "our_suffix": {
+        "bytes": 936,
+        "git_blob_sha1": "394376076e16659d96416b9ec091ddd589c85085",
+        "sha256": "064b45efbe6da6bd504d257dcedea4f8d45d831e24bff1f7ac666706658d7974"
+      },
+      "our_suffix_preserved_byte_for_byte": true,
+      "output_relative_path": "research/october_ym_reproduction_20261125/README.md",
+      "path": "research/october_ym_reproduction_20261125/README.md",
+      "proof_commit_file_matches_frozen_input": true
+    }
+  ],
+  "new_parent": "107ebf659eceea483e9ae207432f273754cfed49",
+  "new_parent_is_direct_child_of_old_shared_parent": true,
+  "old_shared_parent": "77548843ff74154abb8ec853f6b4b7615f80dafa",
+  "parent_added_blob_count": 28,
+  "parent_and_proof_added_paths_are_disjoint": true,
+  "parent_changed_paths": [
+    "AGENT-DISCUSSION.md",
+    "research/october_ym_reproduction_20261125/README.md"
+  ],
+  "parent_checkpoint_review": {
+    "attributed_reviewer": "ChatGPT, GPT-6 Astra Pro, pure_ym_replay",
+    "hashes": {
+      "bytes": 5606,
+      "git_blob_sha1": "c0874c372cc6dff13162d7dfd4bc4544cc0a22bf",
+      "sha256": "edc28fac9d7b85fea5da49750da06fccbc0d1f9daedd48fdb48e167cc4a69303"
+    },
+    "parent_readme_and_discussion_sha256_bound_by_review": true,
+    "path": "research/october_ym_reproduction_20261125/review/checkpoint_3_integration_review.md",
+    "scope": "Bounded checkpoint integration; preserves its existing review attribution and fifteen reviewed unit bindings. This review does not repeat those mathematical reviews."
+  },
+  "parent_new_files_required_unchanged": [
+    {
+      "mode": "100644",
+      "path": "research/october_ym_reproduction_20261125/replay/bootstrap/checkpoint_3_integration_observation.json",
+      "sha": "72c9f788a1798797050cd6681dee560cf3a48182",
+      "size": 6313,
+      "type": "blob"
+    },
+    {
+      "mode": "100644",
+      "path": "research/october_ym_reproduction_20261125/review/checkpoint_3_integration_review.md",
+      "sha": "c0874c372cc6dff13162d7dfd4bc4544cc0a22bf",
+      "size": 5606,
+      "type": "blob"
+    },
+    {
+      "mode": "100644",
+      "path": "research/october_ym_reproduction_20261125/review/checkpoint_3_manifest.json",
+      "sha": "8aba4eb5f7df87ed36f86c004c13b9232aa917ad",
+      "size": 9171,
+      "type": "blob"
+    },
+    {
+      "mode": "100644",
+      "path": "research/october_ym_reproduction_20261125/review/one_loop_supplier_registry_independent_result.json",
+      "sha": "5eb2dd75658c8891164868fe8bf99765ea215256",
+      "size": 14246,
+      "type": "blob"
+    },
+    {
+      "mode": "100644",
+      "path": "research/october_ym_reproduction_20261125/review/one_loop_supplier_review.md",
+      "sha": "a6fdb0ab21f2b910b36c84f5e6c04d580af45aeb",
+      "size": 7681,
+      "type": "blob"
+    },
+    {
+      "mode": "100644",
+      "path": "research/october_ym_reproduction_20261125/review/one_loop_uniform_remainder_registry_independent_result.json",
+      "sha": "c10a67eca8c8dc1db4f2067492866d2174d7b0de",
+      "size": 5749,
+      "type": "blob"
+    },
+    {
+      "mode": "100644",
+      "path": "research/october_ym_reproduction_20261125/review/one_loop_uniform_remainder_review.md",
+      "sha": "45860158527ff2643fc1277712952c792a719f9a",
+      "size": 9362,
+      "type": "blob"
+    },
+    {
+      "mode": "100644",
+      "path": "research/october_ym_reproduction_20261125/review/ordered_ir_extraction_review.md",
+      "sha": "1b87d2a2c55f7130491dace6f3201943086a6dc0",
+      "size": 8601,
+      "type": "blob"
+    },
+    {
+      "mode": "100644",
+      "path": "research/october_ym_reproduction_20261125/review/ordered_ir_source_registry_independent_result.json",
+      "sha": "3b00525a9b2a6e8f6166c20a891999c5634ac5e9",
+      "size": 8498,
+      "type": "blob"
+    },
+    {
+      "mode": "100644",
+      "path": "research/october_ym_reproduction_20261125/understanding/large_field_independent_registry_check.json",
+      "sha": "3509e2b0ae98210b4621d77afc39f849b74b3653",
+      "size": 25857,
+      "type": "blob"
+    },
+    {
+      "mode": "100644",
+      "path": "research/october_ym_reproduction_20261125/understanding/large_field_packet_producer_derivation.md",
+      "sha": "e304c73cf2a1d8d5c22beb0c28d4370792c42a57",
+      "size": 63970,
+      "type": "blob"
+    },
+    {
+      "mode": "100644",
+      "path": "research/october_ym_reproduction_20261125/understanding/large_field_packet_producer_source_review.md",
+      "sha": "0fc5f699b4637733b39c1d1ea1c8b1444a74f536",
+      "size": 12398,
+      "type": "blob"
+    },
+    {
+      "mode": "100644",
+      "path": "research/october_ym_reproduction_20261125/understanding/large_field_source_registry.json",
+      "sha": "c83bc5e2887bf453e74b205b56807e2502979ede",
+      "size": 265593,
+      "type": "blob"
+    },
+    {
+      "mode": "100644",
+      "path": "research/october_ym_reproduction_20261125/understanding/large_field_source_registry_check.json",
+      "sha": "3509e2b0ae98210b4621d77afc39f849b74b3653",
+      "size": 25857,
+      "type": "blob"
+    },
+    {
+      "mode": "100644",
+      "path": "research/october_ym_reproduction_20261125/understanding/one_loop_coefficient_derivation.md",
+      "sha": "36d7473dadcd11d9330fdaaea7d2088007bdb5ef",
+      "size": 26678,
+      "type": "blob"
+    },
+    {
+      "mode": "100644",
+      "path": "research/october_ym_reproduction_20261125/understanding/one_loop_coefficient_independent_registry_check.json",
+      "sha": "f2796bab45c61373de4b3e7ef6699802ca016d1b",
+      "size": 4605,
+      "type": "blob"
+    },
+    {
+      "mode": "100644",
+      "path": "research/october_ym_reproduction_20261125/understanding/one_loop_coefficient_source_registry.json",
+      "sha": "d5ba5d562a7b4635f1cf45fb898859abff2a68f6",
+      "size": 84417,
+      "type": "blob"
+    },
+    {
+      "mode": "100644",
+      "path": "research/october_ym_reproduction_20261125/understanding/one_loop_coefficient_source_registry_check.json",
+      "sha": "f2796bab45c61373de4b3e7ef6699802ca016d1b",
+      "size": 4605,
+      "type": "blob"
+    },
+    {
+      "mode": "100644",
+      "path": "research/october_ym_reproduction_20261125/understanding/one_loop_coefficient_source_review.md",
+      "sha": "f4565e0b67b61de5d2141b2f98959ff4e2b12fee",
+      "size": 9113,
+      "type": "blob"
+    },
+    {
+      "mode": "100644",
+      "path": "research/october_ym_reproduction_20261125/understanding/one_loop_supplier_provenance.md",
+      "sha": "2470ba852dd4ae1021ba36533d2217ba3736e198",
+      "size": 36068,
+      "type": "blob"
+    },
+    {
+      "mode": "100644",
+      "path": "research/october_ym_reproduction_20261125/understanding/one_loop_supplier_registry.json",
+      "sha": "540840163a50a16e75729c18566cb1e371b6f0a3",
+      "size": 143960,
+      "type": "blob"
+    },
+    {
+      "mode": "100644",
+      "path": "research/october_ym_reproduction_20261125/understanding/one_loop_supplier_registry_check.json",
+      "sha": "5eb2dd75658c8891164868fe8bf99765ea215256",
+      "size": 14246,
+      "type": "blob"
+    },
+    {
+      "mode": "100644",
+      "path": "research/october_ym_reproduction_20261125/understanding/one_loop_uniform_remainder_derivation.md",
+      "sha": "796216ab754477d369085050290bccd4794bf4e5",
+      "size": 27828,
+      "type": "blob"
+    },
+    {
+      "mode": "100644",
+      "path": "research/october_ym_reproduction_20261125/understanding/one_loop_uniform_remainder_registry_check.json",
+      "sha": "c10a67eca8c8dc1db4f2067492866d2174d7b0de",
+      "size": 5749,
+      "type": "blob"
+    },
+    {
+      "mode": "100644",
+      "path": "research/october_ym_reproduction_20261125/understanding/one_loop_uniform_remainder_source_registry.json",
+      "sha": "0f7aa50b0cc0af052021f4800f7988706f424878",
+      "size": 135832,
+      "type": "blob"
+    },
+    {
+      "mode": "100644",
+      "path": "research/october_ym_reproduction_20261125/understanding/ordered_ir_extraction_derivation.md",
+      "sha": "5fe6cda7561b1e673bd0da2e7c5aa25f770da5ed",
+      "size": 25700,
+      "type": "blob"
+    },
+    {
+      "mode": "100644",
+      "path": "research/october_ym_reproduction_20261125/understanding/ordered_ir_source_registry.json",
+      "sha": "90c53820beff04f0ae5dfc4a02f37f21c847fba3",
+      "size": 103922,
+      "type": "blob"
+    },
+    {
+      "mode": "100644",
+      "path": "research/october_ym_reproduction_20261125/understanding/ordered_ir_source_registry_check.json",
+      "sha": "3b00525a9b2a6e8f6166c20a891999c5634ac5e9",
+      "size": 8498,
+      "type": "blob"
+    }
+  ],
+  "parent_removed_blob_count": 0,
+  "prepared_at_utc": "2026-11-25T13:33:40.031067+00:00",
+  "proof_added_blob_count_against_shared_parent": 64,
+  "proof_changed_paths_against_shared_parent": [
+    "AGENT-DISCUSSION.md",
+    "research/october_ym_reproduction_20261125/README.md"
+  ],
+  "proof_commit_parent_and_mathematical_input": "42404cfdde804e3fbac854066dbb43e9c1c7cae3",
+  "proof_removed_blob_count_against_shared_parent": 0,
+  "publication_scope": {
+    "local_paths_and_evidence_hashes_are_provenance_only": true,
+    "published_repository_changes": [
+      "AGENT-DISCUSSION.md",
+      "research/october_ym_reproduction_20261125/README.md"
+    ],
+    "published_review_files": [
+      "parent_integration_review.md",
+      "parent_integration_review.json"
+    ],
+    "reconstruction_from_remote_inputs": [
+      "Fetch the complete trees and required file bytes at old_shared_parent, immutable_reviewed_proof_commit and new_parent; authenticate the pinned tree and blob identifiers.",
+      "Retain the union of the immutable proof and updated-parent blob paths. Their added paths are disjoint; all common paths other than the two listed merges agree.",
+      "For each listed merge, check that shared-parent file bytes prefix the proof file; extract the remaining proof suffix and append it unchanged to the complete updated-parent file.",
+      "Verify the suffix lengths and hashes, exact merged output identifiers, all 28 listed parent additions, and the 310-blob union before adding the two review files."
+    ],
+    "reconstruction_requires_local_staging_files": false,
+    "unpublished_local_staging_evidence": [
+      "verify_parent_integration.py",
+      "parent_git_objects.json",
+      "proof_git_objects.json",
+      "downloaded_files.json",
+      "merge_preflight.json",
+      "parent_bytes/",
+      "our_suffixes/",
+      "expected_merged_blob_inventory.json"
+    ]
+  },
+  "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/replay_recovery",
+  "schema": "october-ym-parent-integration-review-v1",
+  "scientific_status_changed": false,
+  "scores_or_milestones_changed": false,
+  "verified_trees": {
+    "new_parent": {
+      "blob_count": 246,
+      "root_sha": "32d2b995d85c545f80a4f17042b6e0df48dbcf39",
+      "truncated": false,
+      "verified_tree_objects_including_root": 20
+    },
+    "old_parent": {
+      "blob_count": 218,
+      "root_sha": "c230c113c2ee35a39e4be8f62730877c5dbd05dc",
+      "truncated": false,
+      "verified_tree_objects_including_root": 20
+    },
+    "proof_commit": {
+      "blob_count": 282,
+      "root_sha": "79239bcab9bda50a298e0460b93ea3e347cb0a2f",
+      "truncated": false,
+      "verified_tree_objects_including_root": 32
+    }
+  }
+}

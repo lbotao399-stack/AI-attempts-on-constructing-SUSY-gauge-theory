@@ -1,0 +1,6 @@
+commuting pair 0.006 0.01 neutral comparator drift 0.0 cubic drift 1.669039740549233e-09
+commuting pair -0.01 0.014 neutral comparator drift 0.0 cubic drift 2.6584645709655524e-09
+commuting pair 0.016 -0.013 neutral comparator drift 0.0 cubic drift 3.490926359168786e-09
+Hessian trace norm 1.2871458548524104e-08 axis-averaged selected coefficient (8.483688758073005e-10-2.727001441740435e-10j)
+largest symmetry-forbidden mixed Hessian 0.0 allowed transverse-transverse mixed norm 1.0524978794799662e-10
+analytic vs finite-difference transverse Hessian norm error 5.236559893373987e-16

@@ -1,0 +1,41 @@
+{
+  "base_commit": "8cdb84423c3887104d2c60609cea53cc4a604908",
+  "calculation_base_commit": "94ee92aff3fed66efdfbf133fa4e779945c7138a",
+  "replay": "python3 -B n1/research/quartic_20261123/verify.py",
+  "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "results": {
+    "baseline_calculations": 13,
+    "baseline_passed": true,
+    "exact_quartic_ward_evaluations": 48,
+    "first_nonlinear_on_shell_closure": "passed",
+    "full_native_quartic_ward": "not established",
+    "native_four_gluino_difference": "-10*i/3",
+    "native_four_gluino_subtraction": "10*i/3",
+    "native_hessian_coefficient": "5/6",
+    "quantum_master_equation": "not established",
+    "quartic_action_sectors": 3,
+    "runner_passed": true,
+    "runner_scripts": 6
+  },
+  "runtime": {
+    "python": "3.12.14",
+    "sympy": "1.14.0"
+  },
+  "scope": "isolated classical research; full native quartic SUSY and quantum continuum existence remain open",
+  "sha256": {
+    "README.md": "12a80492ef107b8be2de981102c925bdcd0e779513fea9711bc6148295b688ad",
+    "baseline_verification.txt": "de8acc8f2de5af08401108005419dae0dbaa1db77e668aebe2755ecf683cb6bf",
+    "bv_sign_control.py": "69794e18f064ad02083d6018a63ddb76e27d59eaf95b0eb23990d48719f46d36",
+    "classical_bv_blocking.md": "e5100daa668a9f0683c613757a33c49777a543118fd7d7652202e925090df92c",
+    "closure_replay.py": "c5b076f32850fed5eb7a6753889b02e6f256884af5f5fdd14d8234e7c6cbc8df",
+    "fixed_action_four_gluino.py": "8aa9e90c228db45fe4be760878fc3b0a4ff2ae889349d5703ebf0693aa06bec1",
+    "fixed_action_matching.md": "9c4278407ead24b5fc4cf05fb590e3f5ba8ba782517461218dce3c9acc388ff2",
+    "independent_components.py": "109c80b1442aa7d1ea777c00a9ed87909c86b7153b25f01f57c39778fc541942",
+    "independent_fourpoint.py": "5b28b17ec16191b04fb142c3342403f7149da07032da9589b3f21dd9e20bf8ad",
+    "quartic_calculations.md": "585b0e3c2c74703af55620833771cb0fcff600c235fbc043a18f2e944fd82680",
+    "smooth_locality.md": "1df87666d0d5edef98658ed1831c041ca806df99df69de24eca600e8ce96bcb8",
+    "sym_quartic.py": "834c062140f01286c4c786ff2fb9b7abe669a5d2c79ef4591deabf256c9553da",
+    "verification.txt": "2868fc710aab7158c9606a05735fe249a895c4ec94bd880c12a9ce3de1c20035",
+    "verify.py": "42363c6bf64c3cd3dc98bac0fac1e224d7a2650264713db44639129a3273ad21"
+  }
+}

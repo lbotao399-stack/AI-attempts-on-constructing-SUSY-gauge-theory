@@ -1,0 +1,7 @@
+39338 0.04 certified |w| >= 0.9950 g0 observed 0.984771146293 oriented logPf 673.1835446592 673.2288553976 673.2741636098
+center transformed baseline: same g0 and oriented logPf
+gauge transformed baseline: same g0 and oriented logPf
+39338 0.21 certified |w| >= 0.8650 g0 observed 0.950848235801 oriented logPf 672.6799842255 672.7259196633 672.7718520084
+762913 0.12 certified |w| >= 0.9417 g0 observed 0.951534756327 oriented logPf 672.9650866442 673.0106298953 673.0561704286
+762913 0.35 certified |w| >= 0.5546 g0 observed 0.973163055811 oriented logPf 672.0854618820 672.1322103561 672.1789548779
+certified uniform oriented link perturbation radius <= 3/500 is strictly below 643/103680

@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "scope": "Exact displayed arithmetic only; no interacting closure claimed",
+  "commits": {
+    "PR73": "666f5a0dbfa2b79e97d8958f76fa791bce7504b5",
+    "PR71": "3aae42f8deee92525c2a2a6a4c19f953234942a4",
+    "PR80": "787fb8827a36e69d3ba0f25cefe5a3112d5ce82f",
+    "canonical": "a573a6a4aab8412655530317e6e4fae2dac7e617"
+  },
+  "old_mass_endpoints": [
+    "-2/(5185*b-1)",
+    "2/(5183*b+1)"
+  ],
+  "new_channel_test_endpoints": [
+    "-2/(433*b-1)",
+    "2/(431*b+1)"
+  ],
+  "sixth_mismatch_at_damping_one": "3965590897309056/337931541778439",
+  "compensator_norm_strict_lower_at_gap_endpoint": "15552",
+  "ratio_to_maximal_good_budget_strict_lower": "419904",
+  "singleton_mass_allowance_strict_upper": "1/90699264",
+  "linear_source_constant_squared_at_actual_mass_lower_endpoint": "216/215"
+}

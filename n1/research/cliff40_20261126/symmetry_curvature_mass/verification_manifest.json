@@ -1,0 +1,114 @@
+{
+  "schema": 1,
+  "input_main": "8a3955f7e378c1e7779e4e9123f4a83a8ce63e84",
+  "python_used": "3.12.14",
+  "arithmetic": "Exact integers, fractions and stated quadratic-field arithmetic; no floating-point acceptance.",
+  "verification": "four independent command replays, with hash and exact certificate comparison",
+  "artifacts": [
+    {
+      "path": "n1/research/cliff40_20261126/02/README.md",
+      "sha256": "acff51f34e041f6ca4bdbb01a15163e65a5a5cea5e0a1ddacde681437dc2e21a"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/02/centered_independent_review.md",
+      "sha256": "c5768a739d09b25183dafff58a96ab92dd2024c6d893c0b4a27517cf0f1010d2"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/02/centered_obstruction_certificate.json",
+      "sha256": "ebf04bc49ee58eafeb8bc1e9dfb88a5dd46eb4ce3fd54c274770b5999c515ec0"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/02/source_registry.json",
+      "sha256": "3c1059ae14a140169ff2919678eff836d6bba685fcda0d78c13dd9f72ee815ca"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/02/thermal_centered_obstruction.md",
+      "sha256": "ca360cee6287ed07117e602f634d9b40de7e7e3bf301150e90aa1bda4201a74b"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/02/thermal_winding_bound.md",
+      "sha256": "b6bb2695e4130d058c5bbc6bb1bdd84b9d15b0f3c3b0fb3767eb0a095a13d830"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/02/thermal_winding_certificate.json",
+      "sha256": "4c81d6f2129937692f56fb174c0b2cf32cd0b7546b2cade8c0e11182efe629ff"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/02/thermal_winding_independent_review.md",
+      "sha256": "1e9a044846e41563ee6176c71316b4773817e066ccf401619d47fb6df1207286"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/02/verify_centered_obstruction.py",
+      "sha256": "35c6ec661ea45167deb5d0ad799caf6824d9924e9de965de215c3e07608892ac"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/02/verify_thermal_winding_bound.py",
+      "sha256": "83466869b96564b087595dc97bf894d50bfbce25802a5b733c91ccb38dac211b"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/06/README.md",
+      "sha256": "27e9a11b3a8b38584562343c91a9dcb7566ff9a3bb23a67eefc2327ba549d4cc"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/06/determinant_curvature_certificate.json",
+      "sha256": "795858048431a99e972bfbc097b809d8b68f4421b9f7d829ef7186f7d6639488"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/06/determinant_curvature_comparison.md",
+      "sha256": "a83f457f562bdfccb2b6e8bfd5ab3b925eee496f239d6294826d574d9727e779"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/06/independent_mass_agent_review.md",
+      "sha256": "cf73b4df4e735196bc8bd45bb10711a4ad5a24df78a56d168c377eec2b88ae62"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/06/verify_determinant_curvature.py",
+      "sha256": "1a9e05e9d4de899b4904c369023f59402061f6261d99b57bf0860f83c82f8141"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/13/README.md",
+      "sha256": "ca285f2cf9764f58b0dc24502347dcbcae56ca0987586ba3905c59370c39896a"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/13/coupled_physical_response.md",
+      "sha256": "2ac570f51d3c40dd34c72081d8c91b630321a509493e376757d68add900ef4ac"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/13/coupled_response_certificate.json",
+      "sha256": "dd6929ee3998c821da03279075c5f83ec53a13ac667119765636840bcfb16fae"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/13/independent_curvature_agent_review.md",
+      "sha256": "a654ff43cee0576e825434b5b16f379256b08aca8e4f90ed2d8fca67164f93c3"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/13/verify_coupled_response.py",
+      "sha256": "cfb77848aa0c98064e997148f56027d1b9820956c2a433806de2cb3ae58a45ca"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/13/work_packet.json",
+      "sha256": "087ac8222043bf61d7ee41b1cdd0560b02a8f2681cbccf44c75673cadb3ffcc7"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/symmetry_curvature_mass/README.md",
+      "sha256": "172cc0b88a29aba5e778b5424994603d0d92db0747ba06e4974e3aebaeeea655"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/symmetry_curvature_mass/integration_scope_review.md",
+      "sha256": "c1844df0565ae75b60116702bdff5146f0403008e1df92ffc55a53df11969320"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/symmetry_curvature_mass/reproduce.py",
+      "sha256": "eda159a8dc9933f93ddc06f103e5ecfda82378bcbede817ea30c89c5044302c8"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/symmetry_curvature_mass/work_packet.json",
+      "sha256": "9e29378be8a7e621abfa03c58003261c7c4a2645463cf1fd6aba79770e833922"
+    }
+  ],
+  "score_change": 0,
+  "scope": "Analytic proofs and imported uniformities are separate from finite checks; see each review.",
+  "dependencies": {
+    "sympy": "1.14.0"
+  }
+}

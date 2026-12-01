@@ -1,0 +1,882 @@
+{
+  "status": "pass",
+  "task": "october-pure-reproduction",
+  "author": "ChatGPT, GPT-6 Astra Pro, closure_audit; operator Li Botao",
+  "source_pin": "yang-mills-group/YM@b379615f559643d30b49fb2e05e1efb83d755fc8",
+  "source_root": "/workspace/scratch/9d222de56083/ym-review/submissions/openai-20261028/submission",
+  "second_copy": "/workspace/scratch/9d222de56083/ym-source",
+  "registry_sha256": "bf3dffcfe336ab15eb63b4b1d78fe02af80d210faa6715efdce1e66ec20ef617",
+  "sources": [
+    {
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Many.lean",
+      "sha256": "fc128524438abb3d5753a1d88c1b6685e644e2e2f1324239be015bc2f5157fb2",
+      "manifest_match": true,
+      "second_copy_sha256": "fc128524438abb3d5753a1d88c1b6685e644e2e2f1324239be015bc2f5157fb2",
+      "declaration_tokens": [
+        {
+          "name": "Body",
+          "line": 24
+        },
+        {
+          "name": "sweep",
+          "line": 26
+        },
+        {
+          "name": "shading",
+          "line": 29
+        },
+        {
+          "name": "sound",
+          "line": 48
+        },
+        {
+          "name": "audible",
+          "line": 51
+        },
+        {
+          "name": "orthant",
+          "line": 61
+        },
+        {
+          "name": "rectangle",
+          "line": 89
+        }
+      ]
+    },
+    {
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Crash.lean",
+      "sha256": "da5f9ad077306c8efb6ce3e294434fc3edf4a26ed46633b542e2787f0b8c913b",
+      "manifest_match": true,
+      "second_copy_sha256": "da5f9ad077306c8efb6ce3e294434fc3edf4a26ed46633b542e2787f0b8c913b",
+      "declaration_tokens": [
+        {
+          "name": "Crash",
+          "line": 24
+        },
+        {
+          "name": "sounded",
+          "line": 29
+        },
+        {
+          "name": "count_for",
+          "line": 36
+        },
+        {
+          "name": "shattered",
+          "line": 49
+        }
+      ]
+    },
+    {
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/ResponsePrice.lean",
+      "sha256": "c54e349f22ec3c4d61026e53fbce69259701875772e03c4f15fa1f5532a415c4",
+      "manifest_match": true,
+      "second_copy_sha256": "c54e349f22ec3c4d61026e53fbce69259701875772e03c4f15fa1f5532a415c4",
+      "declaration_tokens": [
+        {
+          "name": "catastrophe",
+          "line": 27
+        },
+        {
+          "name": "dice",
+          "line": 30
+        },
+        {
+          "name": "shocks",
+          "line": 33
+        },
+        {
+          "name": "warning_count",
+          "line": 42
+        },
+        {
+          "name": "staffed",
+          "line": 44
+        },
+        {
+          "name": "charge_area",
+          "line": 48
+        },
+        {
+          "name": "alarm_bills",
+          "line": 64
+        }
+      ]
+    },
+    {
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Census.lean",
+      "sha256": "12072a033c3254742be9ed4f270db187f46444eb6069283848b59be46bf9ee3b",
+      "manifest_match": true,
+      "second_copy_sha256": "12072a033c3254742be9ed4f270db187f46444eb6069283848b59be46bf9ee3b",
+      "declaration_tokens": [
+        {
+          "name": "Census",
+          "line": 20
+        },
+        {
+          "name": "ordinary",
+          "line": 24
+        },
+        {
+          "name": "homeland",
+          "line": 28
+        },
+        {
+          "name": "withType",
+          "line": 33
+        },
+        {
+          "name": "added",
+          "line": 39
+        },
+        {
+          "name": "perch",
+          "line": 69
+        },
+        {
+          "name": "width_rate",
+          "line": 84
+        },
+        {
+          "name": "width_bound",
+          "line": 89
+        }
+      ]
+    },
+    {
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/FieldCount.lean",
+      "sha256": "691ab25771307a484d397c7d160c40b890557da59e7720833a339e4985f160cf",
+      "manifest_match": true,
+      "second_copy_sha256": "691ab25771307a484d397c7d160c40b890557da59e7720833a339e4985f160cf",
+      "declaration_tokens": [
+        {
+          "name": "tubularPrice",
+          "line": 25
+        },
+        {
+          "name": "along",
+          "line": 27
+        },
+        {
+          "name": "entering",
+          "line": 37
+        },
+        {
+          "name": "withinH",
+          "line": 40
+        },
+        {
+          "name": "count_near",
+          "line": 43
+        },
+        {
+          "name": "rates0",
+          "line": 53
+        },
+        {
+          "name": "price0",
+          "line": 55
+        },
+        {
+          "name": "summons",
+          "line": 56
+        }
+      ]
+    },
+    {
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Control.lean",
+      "sha256": "4e65b9cc61a25b697767590627a2d958faf5610e2c504799f944a0b4bd06036c",
+      "manifest_match": true,
+      "second_copy_sha256": "4e65b9cc61a25b697767590627a2d958faf5610e2c504799f944a0b4bd06036c",
+      "declaration_tokens": [
+        {
+          "name": "Price",
+          "line": 20
+        },
+        {
+          "name": "pure_pay",
+          "line": 38
+        },
+        {
+          "name": "top",
+          "line": 61
+        }
+      ]
+    },
+    {
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Resolvent.lean",
+      "sha256": "081e209b0dc74e87ba9510623934c2f0ac37e144a47bc8a88fc0bb21599a3736",
+      "manifest_match": true,
+      "second_copy_sha256": "081e209b0dc74e87ba9510623934c2f0ac37e144a47bc8a88fc0bb21599a3736",
+      "declaration_tokens": [
+        {
+          "name": "dim",
+          "line": 22
+        },
+        {
+          "name": "band",
+          "line": 23
+        },
+        {
+          "name": "payInv",
+          "line": 24
+        },
+        {
+          "name": "retain",
+          "line": 26
+        },
+        {
+          "name": "payE",
+          "line": 28
+        },
+        {
+          "name": "Allow",
+          "line": 34
+        },
+        {
+          "name": "weather",
+          "line": 46
+        },
+        {
+          "name": "initial",
+          "line": 73
+        },
+        {
+          "name": "primal",
+          "line": 89
+        }
+      ]
+    },
+    {
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/PressureC.lean",
+      "sha256": "3cb8918a08116815fce4dbc9b73c4a706f9aea862da2b79883b25fecbb1ffbad",
+      "manifest_match": true,
+      "second_copy_sha256": "3cb8918a08116815fce4dbc9b73c4a706f9aea862da2b79883b25fecbb1ffbad",
+      "declaration_tokens": [
+        {
+          "name": "frameMean",
+          "line": 20
+        },
+        {
+          "name": "distPay",
+          "line": 36
+        },
+        {
+          "name": "mate",
+          "line": 42
+        },
+        {
+          "name": "drift",
+          "line": 46
+        },
+        {
+          "name": "ground_C",
+          "line": 58
+        }
+      ]
+    },
+    {
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Shutter.lean",
+      "sha256": "cd6031718d5f625be79f862b758b6c085d5bfa9a2ebae415c0d4dc4c17e409dc",
+      "manifest_match": true,
+      "second_copy_sha256": "cd6031718d5f625be79f862b758b6c085d5bfa9a2ebae415c0d4dc4c17e409dc",
+      "declaration_tokens": [
+        {
+          "name": "relating",
+          "line": 30
+        },
+        {
+          "name": "Torch",
+          "line": 87
+        },
+        {
+          "name": "Rotator",
+          "line": 110
+        },
+        {
+          "name": "shoots",
+          "line": 118
+        }
+      ]
+    },
+    {
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Numerics.lean",
+      "sha256": "81eef9c85ca9b939a52b5edff90ce3890c2a943d348b27cffe68c467681034c6",
+      "manifest_match": true,
+      "second_copy_sha256": "81eef9c85ca9b939a52b5edff90ce3890c2a943d348b27cffe68c467681034c6",
+      "declaration_tokens": [
+        {
+          "name": "Rate",
+          "line": 22
+        },
+        {
+          "name": "mul",
+          "line": 40
+        },
+        {
+          "name": "add",
+          "line": 54
+        },
+        {
+          "name": "monitor_cutoff",
+          "line": 120
+        },
+        {
+          "name": "below",
+          "line": 130
+        }
+      ]
+    },
+    {
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Peak.lean",
+      "sha256": "40a87b7df4953b52c0d52e03cb77c3ab0389d10cdbd32d09a8d0d36e504e6859",
+      "manifest_match": true,
+      "second_copy_sha256": "40a87b7df4953b52c0d52e03cb77c3ab0389d10cdbd32d09a8d0d36e504e6859",
+      "declaration_tokens": [
+        {
+          "name": "gStep",
+          "line": 37
+        },
+        {
+          "name": "liftA",
+          "line": 40
+        },
+        {
+          "name": "watch",
+          "line": 41
+        },
+        {
+          "name": "watch_bonds",
+          "line": 44
+        },
+        {
+          "name": "Goals",
+          "line": 63
+        },
+        {
+          "name": "scopes",
+          "line": 71
+        },
+        {
+          "name": "ready",
+          "line": 92
+        }
+      ]
+    },
+    {
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Guards.lean",
+      "sha256": "11640c094b276e0e4a55cca85e49c940e1932fdc42cf08c78eaa5c00567df0ec",
+      "manifest_match": true,
+      "second_copy_sha256": "11640c094b276e0e4a55cca85e49c940e1932fdc42cf08c78eaa5c00567df0ec",
+      "declaration_tokens": [
+        {
+          "name": "watch_turn",
+          "line": 24
+        },
+        {
+          "name": "mandatory_far",
+          "line": 26
+        },
+        {
+          "name": "blowing",
+          "line": 34
+        }
+      ]
+    },
+    {
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Alert.lean",
+      "sha256": "9c5a854c6e53506a1529ff91c242623510da26bfd8dc29a599aefc91d77810a9",
+      "manifest_match": true,
+      "second_copy_sha256": "9c5a854c6e53506a1529ff91c242623510da26bfd8dc29a599aefc91d77810a9",
+      "declaration_tokens": [
+        {
+          "name": "Panic",
+          "line": 24
+        },
+        {
+          "name": "WarningAt",
+          "line": 25
+        },
+        {
+          "name": "shouting",
+          "line": 35
+        },
+        {
+          "name": "field_support",
+          "line": 36
+        },
+        {
+          "name": "mayor",
+          "line": 71
+        },
+        {
+          "name": "aura",
+          "line": 75
+        },
+        {
+          "name": "detect",
+          "line": 78
+        },
+        {
+          "name": "topStorm",
+          "line": 80
+        },
+        {
+          "name": "fires_at",
+          "line": 94
+        }
+      ]
+    },
+    {
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/OptionCost.lean",
+      "sha256": "2c32800d71945f92bed51fbd27045cf75542adf9bc84c398062f4cae9765e30c",
+      "manifest_match": true,
+      "second_copy_sha256": "2c32800d71945f92bed51fbd27045cf75542adf9bc84c398062f4cae9765e30c",
+      "declaration_tokens": [
+        {
+          "name": "footprints",
+          "line": 30
+        },
+        {
+          "name": "rates",
+          "line": 35
+        },
+        {
+          "name": "ratesCombine",
+          "line": 38
+        },
+        {
+          "name": "exponent_fee",
+          "line": 45
+        },
+        {
+          "name": "Target",
+          "line": 62
+        },
+        {
+          "name": "relative",
+          "line": 79
+        },
+        {
+          "name": "goal",
+          "line": 81
+        },
+        {
+          "name": "costs",
+          "line": 82
+        },
+        {
+          "name": "pay_for",
+          "line": 85
+        }
+      ]
+    },
+    {
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Quotation.lean",
+      "sha256": "9d70452b4f0a559cd4ae96581f0353d542351eec318669f36476dbcb354c446c",
+      "manifest_match": true,
+      "second_copy_sha256": "9d70452b4f0a559cd4ae96581f0353d542351eec318669f36476dbcb354c446c",
+      "declaration_tokens": [
+        {
+          "name": "Stamped",
+          "line": 25
+        },
+        {
+          "name": "Offer",
+          "line": 38
+        },
+        {
+          "name": "recommends",
+          "line": 47
+        }
+      ]
+    },
+    {
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Revenue.lean",
+      "sha256": "825cd6b02582c4fcac11ae0ab7b5aae0dad884f2b910fbc2e1ded19a7d7abb85",
+      "manifest_match": true,
+      "second_copy_sha256": "825cd6b02582c4fcac11ae0ab7b5aae0dad884f2b910fbc2e1ded19a7d7abb85",
+      "declaration_tokens": [
+        {
+          "name": "Pack",
+          "line": 23
+        },
+        {
+          "name": "ticket_cost",
+          "line": 25
+        },
+        {
+          "name": "upkeep",
+          "line": 53
+        },
+        {
+          "name": "steam_prices",
+          "line": 98
+        }
+      ]
+    },
+    {
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Issue.lean",
+      "sha256": "12e1ad73885c95ecd62f5392c209de6b546a94fdfc38445ef1801e301d6abe36",
+      "manifest_match": true,
+      "second_copy_sha256": "12e1ad73885c95ecd62f5392c209de6b546a94fdfc38445ef1801e301d6abe36",
+      "declaration_tokens": [
+        {
+          "name": "Order",
+          "line": 33
+        },
+        {
+          "name": "GrantBodies",
+          "line": 51
+        },
+        {
+          "name": "Invoices",
+          "line": 72
+        },
+        {
+          "name": "issue",
+          "line": 94
+        }
+      ]
+    },
+    {
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Batch.lean",
+      "sha256": "2377965f5dc2e52c83a82eb157d58bae836424dc137940951b1026a3551b6aa3",
+      "manifest_match": true,
+      "second_copy_sha256": "2377965f5dc2e52c83a82eb157d58bae836424dc137940951b1026a3551b6aa3",
+      "declaration_tokens": [
+        {
+          "name": "Molecule",
+          "line": 29
+        },
+        {
+          "name": "blaze",
+          "line": 30
+        },
+        {
+          "name": "body",
+          "line": 48
+        },
+        {
+          "name": "Cash",
+          "line": 82
+        },
+        {
+          "name": "circulates",
+          "line": 98
+        }
+      ]
+    },
+    {
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Weaving.lean",
+      "sha256": "32e4ebd3ae58d2516b41e8ff717e2abc1f46ec0ad4de22751c169eb8941bd3c2",
+      "manifest_match": true,
+      "second_copy_sha256": "32e4ebd3ae58d2516b41e8ff717e2abc1f46ec0ad4de22751c169eb8941bd3c2",
+      "declaration_tokens": [
+        {
+          "name": "text",
+          "line": 24
+        },
+        {
+          "name": "fair",
+          "line": 30
+        },
+        {
+          "name": "combined",
+          "line": 51
+        },
+        {
+          "name": "every",
+          "line": 82
+        },
+        {
+          "name": "lease",
+          "line": 86
+        },
+        {
+          "name": "integrated",
+          "line": 94
+        },
+        {
+          "name": "statements",
+          "line": 100
+        }
+      ]
+    },
+    {
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Threshold.lean",
+      "sha256": "07148c40221b4faa413481da8f2cc63fc98d23837c9b662936b9ed2d5e32e2d5",
+      "manifest_match": true,
+      "second_copy_sha256": "07148c40221b4faa413481da8f2cc63fc98d23837c9b662936b9ed2d5e32e2d5",
+      "declaration_tokens": [
+        {
+          "name": "gross",
+          "line": 24
+        },
+        {
+          "name": "goods",
+          "line": 37
+        },
+        {
+          "name": "thinPay",
+          "line": 49
+        },
+        {
+          "name": "broadPay",
+          "line": 51
+        },
+        {
+          "name": "quantum",
+          "line": 64
+        },
+        {
+          "name": "overture",
+          "line": 71
+        },
+        {
+          "name": "mergeScale",
+          "line": 73
+        },
+        {
+          "name": "tempo",
+          "line": 75
+        },
+        {
+          "name": "certify",
+          "line": 88
+        }
+      ]
+    },
+    {
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Fire.lean",
+      "sha256": "f859b92cd1598d402d32ae5183a4f59f474469766450b1b6ce73891d5db742b0",
+      "manifest_match": true,
+      "second_copy_sha256": "f859b92cd1598d402d32ae5183a4f59f474469766450b1b6ce73891d5db742b0",
+      "declaration_tokens": [
+        {
+          "name": "Renewed",
+          "line": 26
+        },
+        {
+          "name": "anew",
+          "line": 34
+        }
+      ]
+    },
+    {
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/IssuePlan.lean",
+      "sha256": "8de6a0a98735b32b4cfd6a6ee3a0389727502bd369445a9654da64f18dce5f21",
+      "manifest_match": true,
+      "second_copy_sha256": "8de6a0a98735b32b4cfd6a6ee3a0389727502bd369445a9654da64f18dce5f21",
+      "declaration_tokens": [
+        {
+          "name": "Expense",
+          "line": 34
+        },
+        {
+          "name": "Ledgered",
+          "line": 46
+        },
+        {
+          "name": "quotesTogether",
+          "line": 52
+        },
+        {
+          "name": "Need",
+          "line": 76
+        },
+        {
+          "name": "exists_floors",
+          "line": 79
+        },
+        {
+          "name": "Purchase",
+          "line": 88
+        },
+        {
+          "name": "waits",
+          "line": 98
+        }
+      ]
+    },
+    {
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Wall.lean",
+      "sha256": "56c8cac276c9e4a3422010db1d849aea0c2e3bd4ffd17fc8a651d19e2881ea00",
+      "manifest_match": true,
+      "second_copy_sha256": "56c8cac276c9e4a3422010db1d849aea0c2e3bd4ffd17fc8a651d19e2881ea00",
+      "declaration_tokens": [
+        {
+          "name": "testing",
+          "line": 49
+        },
+        {
+          "name": "walls",
+          "line": 63
+        }
+      ]
+    },
+    {
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Intake.lean",
+      "sha256": "57028686dfb6e0d194c92d99504040dbdb536b9ec655eb08939653b9e517bdc6",
+      "manifest_match": true,
+      "second_copy_sha256": "57028686dfb6e0d194c92d99504040dbdb536b9ec655eb08939653b9e517bdc6",
+      "declaration_tokens": [
+        {
+          "name": "Intake",
+          "line": 42
+        },
+        {
+          "name": "positive",
+          "line": 53
+        },
+        {
+          "name": "clock_next",
+          "line": 66
+        },
+        {
+          "name": "intake_at",
+          "line": 71
+        }
+      ]
+    },
+    {
+      "path": "YM/Push/ABSOLUTE_SUMS/Delay.lean",
+      "sha256": "d56f1e451af24d1fa444b1f8fd2bd5aca458088821960cd43ab7294c15d236a9",
+      "manifest_match": true,
+      "second_copy_sha256": "d56f1e451af24d1fa444b1f8fd2bd5aca458088821960cd43ab7294c15d236a9",
+      "declaration_tokens": [
+        {
+          "name": "fineMonitor",
+          "line": 23
+        },
+        {
+          "name": "bill",
+          "line": 26
+        },
+        {
+          "name": "small_bill",
+          "line": 53
+        },
+        {
+          "name": "monitor_pays",
+          "line": 74
+        }
+      ]
+    },
+    {
+      "path": "YM/Push/ABSOLUTE_SUMS/Animals.lean",
+      "sha256": "04aca5c0f6d3f69443097246fdb9d14434db83db99f8f0b690e4a05fb2ee918c",
+      "manifest_match": true,
+      "second_copy_sha256": "04aca5c0f6d3f69443097246fdb9d14434db83db99f8f0b690e4a05fb2ee918c",
+      "declaration_tokens": [
+        {
+          "name": "ballCost",
+          "line": 148
+        }
+      ]
+    },
+    {
+      "path": "YM/PhysicalNext/RG_NEXT_COMPLETE_REPEATABLE_NONLINEAR_STEP/Opera.lean",
+      "sha256": "fd49b3a503345b7dd339bd6e4df752c4643320349c32f9e38c5a5af979149a9e",
+      "manifest_match": true,
+      "second_copy_sha256": "fd49b3a503345b7dd339bd6e4df752c4643320349c32f9e38c5a5af979149a9e",
+      "declaration_tokens": [
+        {
+          "name": "protocol",
+          "line": 62
+        }
+      ]
+    },
+    {
+      "path": "YM/Space/Index.lean",
+      "sha256": "49779c79540a93832f2bf2beffeb17a993f2a1d7439c16cdbf66b2d5dc2778ad",
+      "manifest_match": true,
+      "second_copy_sha256": "49779c79540a93832f2bf2beffeb17a993f2a1d7439c16cdbf66b2d5dc2778ad",
+      "declaration_tokens": [
+        {
+          "name": "Axis",
+          "line": 17
+        }
+      ]
+    },
+    {
+      "path": "YM/Lattice/Faces.lean",
+      "sha256": "d4aecfebb20059aff568f693d224c504e70312777eb2850b4d5f6dc9cf8b60d3",
+      "manifest_match": true,
+      "second_copy_sha256": "d4aecfebb20059aff568f693d224c504e70312777eb2850b4d5f6dc9cf8b60d3",
+      "declaration_tokens": [
+        {
+          "name": "PlaqAxes",
+          "line": 12
+        }
+      ]
+    },
+    {
+      "path": "YM/Pressure/Seeds.lean",
+      "sha256": "ac93d1b5bfb48b696700dd199cbf525c6a25b3db2ae806a19d6ade203b1c69c3",
+      "manifest_match": true,
+      "second_copy_sha256": "ac93d1b5bfb48b696700dd199cbf525c6a25b3db2ae806a19d6ade203b1c69c3",
+      "declaration_tokens": [
+        {
+          "name": "radiusB",
+          "line": 21
+        },
+        {
+          "name": "betaF",
+          "line": 23
+        },
+        {
+          "name": "temp",
+          "line": 24
+        },
+        {
+          "name": "fiery",
+          "line": 26
+        }
+      ]
+    },
+    {
+      "path": "YM/Push/ABSOLUTE_SUMS/Charge.lean",
+      "sha256": "d03a5a86d1a222fdfcb08f787267fb6c040f3e6b5c7275b5020d1fd202570f4f",
+      "manifest_match": true,
+      "second_copy_sha256": "d03a5a86d1a222fdfcb08f787267fb6c040f3e6b5c7275b5020d1fd202570f4f",
+      "declaration_tokens": [
+        {
+          "name": "income",
+          "line": 21
+        }
+      ]
+    }
+  ],
+  "finite_combinatorics": {
+    "maximum_warnings": 3,
+    "maximum_coordinate_indices": 4,
+    "graphs_checked": 5058,
+    "witness_assignments_checked": 35800,
+    "overlapping_assignments_checked": 22202,
+    "empty_assignments_checked": 5,
+    "arithmetic": "exact nonnegative integers",
+    "claims_checked": [
+      "number of maps = product of forward neighborhood sizes",
+      "number of maps <= maximum forward degree ^ number of warnings",
+      "number of distinct chosen coordinates <= number of warnings",
+      "number of warnings <= distinct coordinates * maximum reverse degree"
+    ],
+    "scope": "finite regression check; all-cardinality argument is in the note"
+  },
+  "limitations": [
+    "Hashes and declaration tokens do not verify proof terms or semantic dependencies.",
+    "No Lean, Comparator, Gaussian integration or infinite-volume computation was run.",
+    "Finite graph enumeration is not a proof of uniform analytic RG closure."
+  ],
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "verify_closure_audit.py",
+    "--source-root",
+    "/workspace/scratch/9d222de56083/ym-review/submissions/openai-20261028/submission",
+    "--second-copy",
+    "/workspace/scratch/9d222de56083/ym-source",
+    "--output",
+    "physical_warning_check.json"
+  ]
+}

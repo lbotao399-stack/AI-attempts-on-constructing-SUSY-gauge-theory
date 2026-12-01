@@ -1,0 +1,32 @@
+{
+  "block_longitudinal_phase_cubic": [
+    "55/5308416",
+    "55/5308416",
+    "-43/10616832"
+  ],
+  "block_longitudinal_phase_linear": [
+    "-5/96",
+    "-5/96",
+    "5/48"
+  ],
+  "incoming_linear_profile": [
+    "61/96",
+    "29/48",
+    "29/48",
+    "61/96",
+    "2/3",
+    "67/96",
+    "35/48",
+    "35/48",
+    "67/96"
+  ],
+  "required_total_fine_longitudinal_angle_cubic": "-59/3538944",
+  "scope": "Finite exact Taylor coefficients; not a uniform nonlinear chart.",
+  "sum_phase_cubic": "59/3538944",
+  "sum_phase_linear": "0",
+  "terminal_profile": [
+    "1",
+    "2",
+    "3"
+  ]
+}

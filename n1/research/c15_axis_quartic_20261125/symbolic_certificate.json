@@ -1,0 +1,18 @@
+{
+  "first_depth_absolute_coefficient_sum": "316291/1889568",
+  "first_depth_correction_coefficient_sum": "28987/59049",
+  "reviewed_head": "55abb55d3b08115154a567aa79415c8a65211490",
+  "scope": "Exact algebra only; full-space stationarity and analytic estimates require separate proof.",
+  "symbolic_identities": [
+    "Haar quadratic and fourth coefficient",
+    "three-path transition polynomial",
+    "arbitrary positive integer interpolation sum",
+    "arbitrary positive integer transition sum",
+    "first-depth polynomial and equal-argument value"
+  ],
+  "transition_absolute_coefficient_sum": "19763/118098",
+  "two_profile_quadratic_difference": "-207/7616",
+  "two_profile_quartic_difference": "-7104764066755/3364400907943936",
+  "uniform_correction_coefficient_bound": "21/32",
+  "uniform_polynomial_bound": "511/2400"
+}

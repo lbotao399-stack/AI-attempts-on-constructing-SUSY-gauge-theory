@@ -1,0 +1,55 @@
+{
+  "task": "cliff40-01",
+  "main_input": "8a3955f7e378c1e7779e4e9123f4a83a8ce63e84",
+  "human_operator": "Li Botao",
+  "author": "ChatGPT GPT-6 Astra Pro /root/odd_calendar",
+  "command": "python3 -I -B n1/research/cliff40_20261126/01/verify_calendar_kernel.py",
+  "author_exit_code": 0,
+  "python": "3.12.14",
+  "sympy": "1.14.0",
+  "scope": "Exact finite controls; analytic quantifiers are in the separately reviewed written proofs. No Lean compilation.",
+  "files": [
+    {
+      "path": "CONTINUE.md",
+      "sha256": "7558281ddf1fc084f95f6a92ffef49dbe41abc4afcd194bf6f90387ee8f81d1c",
+      "git_blob_sha1": "eea8fb4bdad695eddbe1407c626585b17ff710e6",
+      "bytes": 3191
+    },
+    {
+      "path": "README.md",
+      "sha256": "74916c31cc9b11fc555200c2672ac16e051db9f9959338222f826167fed248e2",
+      "git_blob_sha1": "20bd6f86b2f10f92d0d7e0e2f98e3c975cb763c5",
+      "bytes": 5743
+    },
+    {
+      "path": "calendar_admission.md",
+      "sha256": "ba709e018060734c60ae3571bcdb572d97b8528c6868cc33bf7abc1109dd54e2",
+      "git_blob_sha1": "d25e95e0a2a92bc0f46ed44bc695d90dfffd57c2",
+      "bytes": 15962
+    },
+    {
+      "path": "certificate.json",
+      "sha256": "6c4a83d8d2ca16f447b8ac0e3b2eeed88f5f9e16a8cb541f1c68b50e6e90114e",
+      "git_blob_sha1": "81ae655a8f436c41d4c83de08076dac406ffd236",
+      "bytes": 6896
+    },
+    {
+      "path": "composed_kernel_and_gap.md",
+      "sha256": "cf499425d5d6dd4baca0a8da7b4c04ff2bce82573a92d4e2b7e35c8927984441",
+      "git_blob_sha1": "46b6cabb52ad06fee881aea3240013379db37a42",
+      "bytes": 18165
+    },
+    {
+      "path": "source_registry.json",
+      "sha256": "e567cedc8fd7e873bbf504b31800306d08817b8327fd7d8984e5d80f062d5ef1",
+      "git_blob_sha1": "a1538bbb22a90dce35daa903314f43893b896115",
+      "bytes": 6118
+    },
+    {
+      "path": "verify_calendar_kernel.py",
+      "sha256": "79c031106cf61e19e3086d6488414d275835a075ecb95352bca8a07843efdf9e",
+      "git_blob_sha1": "339ec723cc6e2b18deb2305c5b6136a7032be3b0",
+      "bytes": 11559
+    }
+  ]
+}

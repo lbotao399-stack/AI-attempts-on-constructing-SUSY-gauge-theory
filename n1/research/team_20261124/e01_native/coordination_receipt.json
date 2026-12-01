@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "scope": "Metadata handoff only; scientific proofs and signed review unchanged",
+  "proof_commit": "2e61b476a03d7e2618757117c27b3b56cd03898d",
+  "ledger_commit": "99e23106e5b3413743a944d3a04943d637e82802",
+  "frozen_scientific_and_review_hashes": [
+    {
+      "path": "n1/research/team_20261124/e01_native/derivative_basis.md",
+      "bytes": 15855,
+      "sha256": "353d5aa50a530a50b268cf42836d63f349cd3971ed5516a4d3412099cab5e5ab",
+      "git_blob_sha1": "a4c9c693caca8d4110439e28bb1140b29174f5f0"
+    },
+    {
+      "path": "n1/research/team_20261124/e01_native/derivative_basis.py",
+      "bytes": 9475,
+      "sha256": "d04fe48b9871337186fa451040c1afb0bd1312002415cf6f90ccac1923c0b78e",
+      "git_blob_sha1": "155a2b417876f1c767460f17b007874698903a62"
+    },
+    {
+      "path": "n1/research/team_20261124/e01_native/cubic_basis.md",
+      "bytes": 14109,
+      "sha256": "44b3e1eb51cd0bfb91fb17fa0c463ebdc27d402ff6555a649a5e286010006999",
+      "git_blob_sha1": "63b593fb9474e13dab32f8a106f6ec2d69da9bb5"
+    },
+    {
+      "path": "n1/research/team_20261124/e01_native/cubic_basis.py",
+      "bytes": 11673,
+      "sha256": "31a6204d1fc04b4b04e4268f4be27fe60094da6956da71ff90731c37a7062d6f",
+      "git_blob_sha1": "b9a4b6cdddbcdee5e76e51fa62e3afbc8243d790"
+    },
+    {
+      "path": "coordination/reviews/e01-native-23.md",
+      "bytes": 13290,
+      "sha256": "89fe5746717b2dd125c8bb2857041ac4bdc1f39af99d48b7d053df9fc1686f98",
+      "git_blob_sha1": "16e4c5ea26ecbc0a1ff04f760c13593ae5b52375"
+    }
+  ],
+  "sources": [
+    {
+      "path": "coordination/project.json",
+      "sha256": "4c0b66b7bc2e3b9bc0a581ad7c42d5c4b5b786eb234d469474888deb9dc142db",
+      "git_blob": "9936daceaa80fe1c054271ef5aaa83ad2d71c4d8"
+    },
+    {
+      "path": "coordination/assessment.json",
+      "sha256": "18be758bc25cc0ffcad6653314196c8a3a2ee77e4cb83611a6493e829b3fd0e5",
+      "git_blob": "228bb6d94014ee2667c4d212a3c8fd387889b24e"
+    },
+    {
+      "path": "coordination/tasks.json",
+      "sha256": "4d02a0bde65836b3c833945b7b607c11aab6c1d41e33a164cf1d8b3e72db2263",
+      "git_blob": "b4434c55fac71dee5c5959d956dc47e61919ce09"
+    },
+    {
+      "path": "COORDINATION.md",
+      "sha256": "b5afc0f0b90d0568f4abdf9e216fe3bcd4072c74c512b766564306f9c1813582",
+      "git_blob": "ab5b5a9fe660be28105a25daee3aaa41a69e93ed"
+    },
+    {
+      "path": "n1/research/team_20261124/e01_native/publication.md",
+      "sha256": "c22ceccbf59352fa782a594cbdf9a1abb6de6eec10ea746c13e7271a9252e669",
+      "git_blob": "6cddb05b22d80ce37b18bc4ef168276d2949390d"
+    },
+    {
+      "path": "n1/research/team_20261124/e01_native/ledger_integrity.json",
+      "sha256": "b9bc49bdd17e23e61b49e223b664d5568880334444b4f44c818805a4086fc2c7",
+      "git_blob": "b06cd5636ab2e251706ee86bee0e2e4f8c8e248a"
+    }
+  ],
+  "runs": [
+    {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-I",
+        "-B",
+        "coordination/manage.py",
+        "render"
+      ],
+      "started_utc": "2026-11-24T12:47:08.193585+00:00",
+      "elapsed_seconds": 0.04943,
+      "exit_code": 0,
+      "stdout": "Rendered COORDINATION.md; scientific status is unchanged.\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-I",
+        "-B",
+        "coordination/manage.py",
+        "check"
+      ],
+      "started_utc": "2026-11-24T12:47:08.243160+00:00",
+      "elapsed_seconds": 0.041416,
+      "exit_code": 0,
+      "stdout": "Coordination check passed: 11 tasks, 10 PR snapshots, pinned assessment intact. No scientific proof certification.\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-I",
+        "-B",
+        "coordination/test_manage.py"
+      ],
+      "started_utc": "2026-11-24T12:47:08.284621+00:00",
+      "elapsed_seconds": 0.101081,
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "..........\n----------------------------------------------------------------------\nRan 10 tests in 0.004s\n\nOK\n"
+    }
+  ],
+  "all_passed": true
+}

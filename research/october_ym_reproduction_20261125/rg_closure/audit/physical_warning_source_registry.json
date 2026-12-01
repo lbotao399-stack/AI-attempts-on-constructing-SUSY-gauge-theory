@@ -1,0 +1,342 @@
+{
+  "source_pin": "yang-mills-group/YM@b379615f559643d30b49fb2e05e1efb83d755fc8",
+  "package": "submissions/openai-20261028/submission",
+  "original_pin": "yang-mills-group/OpenAI-YM-20261028@3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "scope": "Inspected declarations and file identities; not formal proof verification.",
+  "sources": [
+    {
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Many.lean",
+      "sha256": "fc128524438abb3d5753a1d88c1b6685e644e2e2f1324239be015bc2f5157fb2",
+      "declarations": [
+        "Body",
+        "sweep",
+        "shading",
+        "sound",
+        "audible",
+        "orthant",
+        "rectangle"
+      ]
+    },
+    {
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Crash.lean",
+      "sha256": "da5f9ad077306c8efb6ce3e294434fc3edf4a26ed46633b542e2787f0b8c913b",
+      "declarations": [
+        "Crash",
+        "sounded",
+        "count_for",
+        "shattered"
+      ]
+    },
+    {
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/ResponsePrice.lean",
+      "sha256": "c54e349f22ec3c4d61026e53fbce69259701875772e03c4f15fa1f5532a415c4",
+      "declarations": [
+        "catastrophe",
+        "dice",
+        "shocks",
+        "warning_count",
+        "staffed",
+        "charge_area",
+        "alarm_bills"
+      ]
+    },
+    {
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Census.lean",
+      "sha256": "12072a033c3254742be9ed4f270db187f46444eb6069283848b59be46bf9ee3b",
+      "declarations": [
+        "Census",
+        "ordinary",
+        "homeland",
+        "withType",
+        "added",
+        "perch",
+        "width_rate",
+        "width_bound"
+      ]
+    },
+    {
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/FieldCount.lean",
+      "sha256": "691ab25771307a484d397c7d160c40b890557da59e7720833a339e4985f160cf",
+      "declarations": [
+        "tubularPrice",
+        "along",
+        "entering",
+        "withinH",
+        "count_near",
+        "rates0",
+        "price0",
+        "summons"
+      ]
+    },
+    {
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Control.lean",
+      "sha256": "4e65b9cc61a25b697767590627a2d958faf5610e2c504799f944a0b4bd06036c",
+      "declarations": [
+        "Price",
+        "pure_pay",
+        "top"
+      ]
+    },
+    {
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Resolvent.lean",
+      "sha256": "081e209b0dc74e87ba9510623934c2f0ac37e144a47bc8a88fc0bb21599a3736",
+      "declarations": [
+        "dim",
+        "band",
+        "payInv",
+        "retain",
+        "payE",
+        "Allow",
+        "weather",
+        "initial",
+        "primal"
+      ]
+    },
+    {
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/PressureC.lean",
+      "sha256": "3cb8918a08116815fce4dbc9b73c4a706f9aea862da2b79883b25fecbb1ffbad",
+      "declarations": [
+        "frameMean",
+        "distPay",
+        "mate",
+        "drift",
+        "ground_C"
+      ]
+    },
+    {
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Shutter.lean",
+      "sha256": "cd6031718d5f625be79f862b758b6c085d5bfa9a2ebae415c0d4dc4c17e409dc",
+      "declarations": [
+        "relating",
+        "Torch",
+        "Rotator",
+        "shoots"
+      ]
+    },
+    {
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Numerics.lean",
+      "sha256": "81eef9c85ca9b939a52b5edff90ce3890c2a943d348b27cffe68c467681034c6",
+      "declarations": [
+        "Rate",
+        "mul",
+        "add",
+        "monitor_cutoff",
+        "below"
+      ]
+    },
+    {
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Peak.lean",
+      "sha256": "40a87b7df4953b52c0d52e03cb77c3ab0389d10cdbd32d09a8d0d36e504e6859",
+      "declarations": [
+        "gStep",
+        "liftA",
+        "watch",
+        "watch_bonds",
+        "Goals",
+        "scopes",
+        "ready"
+      ]
+    },
+    {
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Guards.lean",
+      "sha256": "11640c094b276e0e4a55cca85e49c940e1932fdc42cf08c78eaa5c00567df0ec",
+      "declarations": [
+        "watch_turn",
+        "mandatory_far",
+        "blowing"
+      ]
+    },
+    {
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Alert.lean",
+      "sha256": "9c5a854c6e53506a1529ff91c242623510da26bfd8dc29a599aefc91d77810a9",
+      "declarations": [
+        "Panic",
+        "WarningAt",
+        "shouting",
+        "field_support",
+        "mayor",
+        "aura",
+        "detect",
+        "topStorm",
+        "fires_at"
+      ]
+    },
+    {
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/OptionCost.lean",
+      "sha256": "2c32800d71945f92bed51fbd27045cf75542adf9bc84c398062f4cae9765e30c",
+      "declarations": [
+        "footprints",
+        "rates",
+        "ratesCombine",
+        "exponent_fee",
+        "Target",
+        "relative",
+        "goal",
+        "costs",
+        "pay_for"
+      ]
+    },
+    {
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Quotation.lean",
+      "sha256": "9d70452b4f0a559cd4ae96581f0353d542351eec318669f36476dbcb354c446c",
+      "declarations": [
+        "Stamped",
+        "Offer",
+        "recommends"
+      ]
+    },
+    {
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Revenue.lean",
+      "sha256": "825cd6b02582c4fcac11ae0ab7b5aae0dad884f2b910fbc2e1ded19a7d7abb85",
+      "declarations": [
+        "Pack",
+        "ticket_cost",
+        "upkeep",
+        "steam_prices"
+      ]
+    },
+    {
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Issue.lean",
+      "sha256": "12e1ad73885c95ecd62f5392c209de6b546a94fdfc38445ef1801e301d6abe36",
+      "declarations": [
+        "Order",
+        "GrantBodies",
+        "Invoices",
+        "issue"
+      ]
+    },
+    {
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Batch.lean",
+      "sha256": "2377965f5dc2e52c83a82eb157d58bae836424dc137940951b1026a3551b6aa3",
+      "declarations": [
+        "Molecule",
+        "blaze",
+        "body",
+        "Cash",
+        "circulates"
+      ]
+    },
+    {
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Weaving.lean",
+      "sha256": "32e4ebd3ae58d2516b41e8ff717e2abc1f46ec0ad4de22751c169eb8941bd3c2",
+      "declarations": [
+        "text",
+        "fair",
+        "combined",
+        "every",
+        "lease",
+        "integrated",
+        "statements"
+      ]
+    },
+    {
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Threshold.lean",
+      "sha256": "07148c40221b4faa413481da8f2cc63fc98d23837c9b662936b9ed2d5e32e2d5",
+      "declarations": [
+        "gross",
+        "goods",
+        "thinPay",
+        "broadPay",
+        "quantum",
+        "overture",
+        "mergeScale",
+        "tempo",
+        "certify"
+      ]
+    },
+    {
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Fire.lean",
+      "sha256": "f859b92cd1598d402d32ae5183a4f59f474469766450b1b6ce73891d5db742b0",
+      "declarations": [
+        "Renewed",
+        "anew"
+      ]
+    },
+    {
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/IssuePlan.lean",
+      "sha256": "8de6a0a98735b32b4cfd6a6ee3a0389727502bd369445a9654da64f18dce5f21",
+      "declarations": [
+        "Expense",
+        "Ledgered",
+        "quotesTogether",
+        "Need",
+        "exists_floors",
+        "Purchase",
+        "waits"
+      ]
+    },
+    {
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Wall.lean",
+      "sha256": "56c8cac276c9e4a3422010db1d849aea0c2e3bd4ffd17fc8a651d19e2881ea00",
+      "declarations": [
+        "testing",
+        "walls"
+      ]
+    },
+    {
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Intake.lean",
+      "sha256": "57028686dfb6e0d194c92d99504040dbdb536b9ec655eb08939653b9e517bdc6",
+      "declarations": [
+        "Intake",
+        "positive",
+        "clock_next",
+        "intake_at"
+      ]
+    },
+    {
+      "path": "YM/Push/ABSOLUTE_SUMS/Delay.lean",
+      "sha256": "d56f1e451af24d1fa444b1f8fd2bd5aca458088821960cd43ab7294c15d236a9",
+      "declarations": [
+        "fineMonitor",
+        "bill",
+        "small_bill",
+        "monitor_pays"
+      ]
+    },
+    {
+      "path": "YM/Push/ABSOLUTE_SUMS/Animals.lean",
+      "sha256": "04aca5c0f6d3f69443097246fdb9d14434db83db99f8f0b690e4a05fb2ee918c",
+      "declarations": [
+        "ballCost"
+      ]
+    },
+    {
+      "path": "YM/PhysicalNext/RG_NEXT_COMPLETE_REPEATABLE_NONLINEAR_STEP/Opera.lean",
+      "sha256": "fd49b3a503345b7dd339bd6e4df752c4643320349c32f9e38c5a5af979149a9e",
+      "declarations": [
+        "protocol"
+      ]
+    },
+    {
+      "path": "YM/Space/Index.lean",
+      "sha256": "49779c79540a93832f2bf2beffeb17a993f2a1d7439c16cdbf66b2d5dc2778ad",
+      "declarations": [
+        "Axis"
+      ]
+    },
+    {
+      "path": "YM/Lattice/Faces.lean",
+      "sha256": "d4aecfebb20059aff568f693d224c504e70312777eb2850b4d5f6dc9cf8b60d3",
+      "declarations": [
+        "PlaqAxes"
+      ]
+    },
+    {
+      "path": "YM/Pressure/Seeds.lean",
+      "sha256": "ac93d1b5bfb48b696700dd199cbf525c6a25b3db2ae806a19d6ade203b1c69c3",
+      "declarations": [
+        "radiusB",
+        "betaF",
+        "temp",
+        "fiery"
+      ]
+    },
+    {
+      "path": "YM/Push/ABSOLUTE_SUMS/Charge.lean",
+      "sha256": "d03a5a86d1a222fdfcb08f787267fb6c040f3e6b5c7275b5020d1fd202570f4f",
+      "declarations": [
+        "income"
+      ]
+    }
+  ]
+}

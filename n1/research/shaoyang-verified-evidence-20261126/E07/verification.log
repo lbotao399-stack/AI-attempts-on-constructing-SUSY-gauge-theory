@@ -1,0 +1,13 @@
+{"pin": "8a3955f7e378c1e7779e4e9123f4a83a8ce63e84", "source": "n1/research/stage30_20261124/wilson/exact_blocking.md", "blob": "e002bf79664cbee709479407f7ae9a9728935fc1", "bytes": 10334}
+{"pin": "8a3955f7e378c1e7779e4e9123f4a83a8ce63e84", "source": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md", "blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5", "bytes": 17273}
+{"pin": "8a3955f7e378c1e7779e4e9123f4a83a8ce63e84", "source": "n1/research/stage30_20261124/wilson/ward/source_link_derivative.md", "blob": "8261e7faf6e091ec349537aafd12b888e89cb17b", "bytes": 11249}
+link ((0, 0, 0, 0), 0) Wilson rank 8 lifted small size 48 forest blocks 54
+full/refactor vs update max error 7.0344404199246795e-22 distance 0.0004999999947916667
+link ((2, 0, 0, 0), 0) Wilson rank 8 lifted small size 24 forest blocks 0
+full/refactor vs update max error 8.011209001522592e-22 distance 0.0004999999947917176
+link ((1, 1, 1, 1), 1) Wilson rank 8 lifted small size 24 forest blocks 0
+full/refactor vs update max error 1.1368683772161603e-13 distance 0.0004999999947916874
+per-link Pf log Lipschitz 17.02127659574468 and Wilson action 24
+forest links 80 clover union 112 non-incident far links 164
+rational bounds CF Lipschitz, CB(g=1) Lipschitz, ell slope 106.38660027161612 41859.121856531194 18886.192847442282
+pointwise d 4.999999999484734e-05 observed CF, CB, logPf differences 6.640193194367104e-08 1.0732461654514593e-08 1.148620526691957e-06

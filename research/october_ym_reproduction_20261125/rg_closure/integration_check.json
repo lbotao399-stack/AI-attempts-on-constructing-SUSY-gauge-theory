@@ -1,0 +1,316 @@
+{
+  "status": "passed_bounded_integration_review",
+  "observed_utc": "2026-11-25T12:37:44.607675+00:00",
+  "reviewer": "ChatGPT GPT-6 Astra Pro, /root/replay_recovery",
+  "human_operator": "Li Botao",
+  "review_type": "Distinct internal AI integration and scope review; not external human review or formal verification",
+  "research_input_commit": "b2ba9e673f985dfd852b977a58725540593ff1a6",
+  "integration_base_commit": "77548843ff74154abb8ec853f6b4b7615f80dafa",
+  "integration_base_tree": "c230c113c2ee35a39e4be8f62730877c5dbd05dc",
+  "authenticated_github_compare": {
+    "base": "b2ba9e673f985dfd852b977a58725540593ff1a6",
+    "head": "77548843ff74154abb8ec853f6b4b7615f80dafa",
+    "status": "ahead",
+    "ahead_by": 1,
+    "behind_by": 0,
+    "total_commits": 1,
+    "merge_base": "b2ba9e673f985dfd852b977a58725540593ff1a6"
+  },
+  "base_blob_count": 218,
+  "materialized_base_blobs": 192,
+  "unchanged_materialized_base_blobs": 190,
+  "unmaterialized_base_blobs": 26,
+  "appends": [
+    {
+      "path": "AGENT-DISCUSSION.md",
+      "base_bytes": 158739,
+      "final_bytes": 162092,
+      "appended_bytes": 3353,
+      "base_prefix_git_blob": "c008731e9946a079fbe57e914e72678abb2cb60b",
+      "prefix_verified": true,
+      "saved_pre_rebase_suffix_sha256": "e09b47a37f4a3fa71deeab804e5a09518c534e3ea70c69cb1cbd2bde00c0d390",
+      "suffix_unchanged": true
+    },
+    {
+      "path": "research/october_ym_reproduction_20261125/README.md",
+      "base_bytes": 10816,
+      "final_bytes": 11752,
+      "appended_bytes": 936,
+      "base_prefix_git_blob": "cc273ff10a9e887835ff94aebd72a2e023d341bf",
+      "prefix_verified": true,
+      "saved_pre_rebase_suffix_sha256": "064b45efbe6da6bd504d257dcedea4f8d45d831e24bff1f7ac666706658d7974",
+      "suffix_unchanged": true
+    }
+  ],
+  "new_packet_files_before_review": 38,
+  "additional_files_written_by_this_review": [
+    "research/october_ym_reproduction_20261125/rg_closure/integration_check.json",
+    "research/october_ym_reproduction_20261125/rg_closure/integration_review.md"
+  ],
+  "hash_coverage_excludes_self": true,
+  "covered_change_manifest_sha256": "686e38accc5ef924b4d0cfd380af6875fc5240604b60b235d589bd7b5757f1ff",
+  "integration_base_inventory_sha256": "b281ef2462e2b647c1f4e5564eacda3958486a028d697bf8c1afa6f418f354a1",
+  "covered_files": [
+    {
+      "path": "AGENT-DISCUSSION.md",
+      "git_blob_sha1": "aa970c8fd59050697a6917d8a3a47d53f17e1017",
+      "sha256": "d1ee26de9da4a2ae6d994b6a4b36000e5d7024e751c3aaa87a7988e573d16907"
+    },
+    {
+      "path": "research/october_ym_reproduction_20261125/README.md",
+      "git_blob_sha1": "37135a5ea49cb1cbc61a0a0d562627437fcf587e",
+      "sha256": "96313fd85e1a06bcb1c449e4061bb15c3c735966223e48d27a901399cf9edb69"
+    },
+    {
+      "path": "research/october_ym_reproduction_20261125/rg_closure/README.md",
+      "git_blob_sha1": "57eee863da7389a053ba705b545aeb9cd07ba6f8",
+      "sha256": "c09656e701e45453635e4a1609b6c8b2ff537c2ab52870f4bf50bce6fef16749"
+    },
+    {
+      "path": "research/october_ym_reproduction_20261125/rg_closure/audit/absolute_sums_review.md",
+      "git_blob_sha1": "dae7b1731acba3c7d35ab8768728ebe91a13a589",
+      "sha256": "149d9f42d36fb1072f74efbe36a846873f62213ae6a39d42a1c67023842f9d8d"
+    },
+    {
+      "path": "research/october_ym_reproduction_20261125/rg_closure/audit/calendar_source_check.json",
+      "git_blob_sha1": "3bca46283963391a7f3ffa0d1d621808fe830c6a",
+      "sha256": "5d12a193218971b022b4b0d661424a0f1e408b0d02711a2427927153323651c2"
+    },
+    {
+      "path": "research/october_ym_reproduction_20261125/rg_closure/audit/calendar_source_registry.json",
+      "git_blob_sha1": "89bbca02ab4ad35739005f20ac125cb9c6213086",
+      "sha256": "6a51f41981ba8ff469772245918d66bebca7b97f65eb45bf7abf1adb7b65166e"
+    },
+    {
+      "path": "research/october_ym_reproduction_20261125/rg_closure/audit/independent_source_and_overlap_check.json",
+      "git_blob_sha1": "1bce49321358144bb7eba7b03052cc1371b03f8d",
+      "sha256": "0c9a62b41261cc0ab059ba21fc5d7dc9273dde652108e2e5a4bb1ffb9eb400ca"
+    },
+    {
+      "path": "research/october_ym_reproduction_20261125/rg_closure/audit/physical_warning_and_closure_audit.md",
+      "git_blob_sha1": "2eb79239b185a9f090505700f3f1c12d8e85b0e0",
+      "sha256": "be11c4202dbc33a23db81fc5526f101bcd50149e8e07b6810889679dea80369e"
+    },
+    {
+      "path": "research/october_ym_reproduction_20261125/rg_closure/audit/physical_warning_check.json",
+      "git_blob_sha1": "e897b81da3418d6f035ca8ccb52a2df604f6dd72",
+      "sha256": "d967e52ccbff24be7149bd4a6378c949a9a78057fe635ba91ec26f69997ccf78"
+    },
+    {
+      "path": "research/october_ym_reproduction_20261125/rg_closure/audit/physical_warning_review.md",
+      "git_blob_sha1": "b7d64baaa8fe0daa44672ac53f1be7f34c21f84b",
+      "sha256": "1ff47daa4cae29eeb8cbf64556b58d44d8de1d75dd2160a4954f8479b9726849"
+    },
+    {
+      "path": "research/october_ym_reproduction_20261125/rg_closure/audit/physical_warning_source_registry.json",
+      "git_blob_sha1": "8be9a5f5ef8a1000b21e6a1dbb92aeff169f55bf",
+      "sha256": "bf3dffcfe336ab15eb63b4b1d78fe02af80d210faa6715efdce1e66ec20ef617"
+    },
+    {
+      "path": "research/october_ym_reproduction_20261125/rg_closure/audit/verify_closure_audit.py",
+      "git_blob_sha1": "9e1b6eadf431dc305274e19f8337d4815f448596",
+      "sha256": "7d032b55db3d723e96c11df2cd5941cab6565d5ecac2b906502356ba5c8aa4c6"
+    },
+    {
+      "path": "research/october_ym_reproduction_20261125/rg_closure/derivation/absolute_sums_rg_closure.md",
+      "git_blob_sha1": "c89d5d7a9dcaaa953118823da9304fbe75a9f3bc",
+      "sha256": "0ecd3f3b9ef7ed4e4f41211f73a3c2efabdb408ba746747b7ded340b52c2c2be"
+    },
+    {
+      "path": "research/october_ym_reproduction_20261125/rg_closure/derivation/independent_source_registry_check.json",
+      "git_blob_sha1": "993bd9f6e6d9d2267a65213954897993e475f0ae",
+      "sha256": "83ad0f9aa0e4fb64007a11779ff1323fd778bc354f79206834b05515c46c9ac8"
+    },
+    {
+      "path": "research/october_ym_reproduction_20261125/rg_closure/derivation/physical_warning_review_by_rg_closure.md",
+      "git_blob_sha1": "183f0d078af73d7c41b3817a18bc3da277691a52",
+      "sha256": "cbff3efb0ffceb1181f033e78790430c08ee7bc89b52844dc779dd155f38c185"
+    },
+    {
+      "path": "research/october_ym_reproduction_20261125/rg_closure/derivation/source_registry.json",
+      "git_blob_sha1": "edfe022b888acd1b7ef8ad62cd0794222a96020d",
+      "sha256": "0b583e0b0b2bc15d81e59a119e38f751982f5afdf6e078b1fd690077156fa441"
+    },
+    {
+      "path": "research/october_ym_reproduction_20261125/rg_closure/derivation/source_registry_check.json",
+      "git_blob_sha1": "993bd9f6e6d9d2267a65213954897993e475f0ae",
+      "sha256": "83ad0f9aa0e4fb64007a11779ff1323fd778bc354f79206834b05515c46c9ac8"
+    },
+    {
+      "path": "research/october_ym_reproduction_20261125/rg_closure/derivation/verify_source_registry.py",
+      "git_blob_sha1": "4c2cf186e965a2ffd938d504c40f92d2a4ef882d",
+      "sha256": "84f85039d92bf06982163639d478e024ad144a25bd40eea750c54278d58ad2a5"
+    },
+    {
+      "path": "research/october_ym_reproduction_20261125/rg_closure/replay/README.md",
+      "git_blob_sha1": "ce887bb7f0ff9bd365551e00d448296bd0beef8f",
+      "sha256": "e2700d58e8c3cd1d4cd70e327703979f1d752312a3a3571e5b5b6ebf337485c2"
+    },
+    {
+      "path": "research/october_ym_reproduction_20261125/rg_closure/replay/check_dependency_provenance.py",
+      "git_blob_sha1": "008c35101cae6c3a8ef440b2ec95c0d5232310de",
+      "sha256": "11ab959075ee488d701f84be66aa64d5d8465c512b6f96d0c94a578081e8e625"
+    },
+    {
+      "path": "research/october_ym_reproduction_20261125/rg_closure/replay/dependency_provenance.json",
+      "git_blob_sha1": "9c4f8426001d1919a8b5630bdc56388b8e6b8678",
+      "sha256": "6337d882ed139b48d40e19619e06ad5f67634f2b4f8a1606ed2ce7f46416443e"
+    },
+    {
+      "path": "research/october_ym_reproduction_20261125/rg_closure/replay/inspect_replay.py",
+      "git_blob_sha1": "3a780550ab45269a19f7f2b66a1a96f8e71c0c3e",
+      "sha256": "08515ef24d43df3603f12d4e1fb8a0fea737ebe4887f9a26d8dae6da499f8fc5"
+    },
+    {
+      "path": "research/october_ym_reproduction_20261125/rg_closure/replay/observed_before_publication.json",
+      "git_blob_sha1": "d73081fe06e51b21fe1e9f059b3db3cddd09eb97",
+      "sha256": "a6232f6004b45c8bcfe1f24fb4639d981c394bd82633a7bcb9710726fba3f5f4"
+    },
+    {
+      "path": "research/october_ym_reproduction_20261125/rg_closure/replay/observed_status.json",
+      "git_blob_sha1": "4588ce4268720e99e557385da3b29efe606e5eb9",
+      "sha256": "989f2344b6187224ba3207ee22f919f27fe624c72924548b31f4c02d59d6f7af"
+    },
+    {
+      "path": "research/october_ym_reproduction_20261125/rg_closure/replay/official_integrity/result.json",
+      "git_blob_sha1": "fae036bba4a102d35deaf596a4fc74c9267a3d6a",
+      "sha256": "f89c35da4c848e35ce1fa4c4861b6a2a344987ffe5add8e04c9de242e899c84c"
+    },
+    {
+      "path": "research/october_ym_reproduction_20261125/rg_closure/replay/official_integrity_after_inspection/result.json",
+      "git_blob_sha1": "fb246f615933a55d6823c262ded8443b7bcc445e",
+      "sha256": "53a83be7d97eaa437d09c60b44a1b55c322ddec45d97eae31f88db0bd9d61a08"
+    },
+    {
+      "path": "research/october_ym_reproduction_20261125/rg_closure/replay/older_cache_inventory.json",
+      "git_blob_sha1": "87296c0c7d53842b483a64dd3b26a969e92a04c2",
+      "sha256": "05aae266343767c1fb1908ba576ed3ca84a39450ced6927cc36d57fff98521db"
+    },
+    {
+      "path": "research/october_ym_reproduction_20261125/rg_closure/replay/prerequisite_status.json",
+      "git_blob_sha1": "e5313d5065ff806effebfffc5ee468802022c755",
+      "sha256": "489a29e9af90dac0bebe1df64391f5070250ce9e14070c8cf9d648b71ce057ec"
+    },
+    {
+      "path": "research/october_ym_reproduction_20261125/rg_closure/task.json",
+      "git_blob_sha1": "3cd29abb6764b10e6cdb5369efcf45166ec08971",
+      "sha256": "14cfd18b3d6a7b2f9d437d75a96b72f9c91142a370226131f65b0bbe9478adcc"
+    },
+    {
+      "path": "research/october_ym_reproduction_20261125/rg_closure/verification/coefficient_tables.json.gz",
+      "git_blob_sha1": "3e0af537d587b54c726b6a06140a6a4eef5d4eb9",
+      "sha256": "ee6c35b131daa3a549947ffc4c8c5e90d24c1434968b2f2190451a48788d2c73"
+    },
+    {
+      "path": "research/october_ym_reproduction_20261125/rg_closure/verification/exact_combinatorics.json",
+      "git_blob_sha1": "1ce16471a07e1c5e2577478e42bba2db757af01c",
+      "sha256": "03e6390dbc3dacaf12b7537923dbfd13366da0d7553d508e076d63fe30885efd"
+    },
+    {
+      "path": "research/october_ym_reproduction_20261125/rg_closure/verification/finite_checks.md",
+      "git_blob_sha1": "133ceb5d2a036f07610b1ca66033c2049150b86f",
+      "sha256": "66808d05c29e17601d72f5d24d0c69e09b0b6a303fde12a88fb9b52e6556f1c3"
+    },
+    {
+      "path": "research/october_ym_reproduction_20261125/rg_closure/verification/review.md",
+      "git_blob_sha1": "c43f96c9b997d05b9be72083964990f8157ab65b",
+      "sha256": "d857e77a1dbc7479721e488672bfd60bf19020cf343fe77044f31bdd524e86b9"
+    },
+    {
+      "path": "research/october_ym_reproduction_20261125/rg_closure/verification/review_receipt.json",
+      "git_blob_sha1": "b629ea7eef197ce2c4a198d45bf4276602429f30",
+      "sha256": "69c77795f4134992391cd05dd31d072f8978434c395cb91e50ee73b8fefe2a73"
+    },
+    {
+      "path": "research/october_ym_reproduction_20261125/rg_closure/verification/review_receipt_initial.json",
+      "git_blob_sha1": "b412b890d79dd5c24cd311a5bd4b9fce14c16b6b",
+      "sha256": "0f092f5f08aa662665640a0d8f8a137c2160e71ed7a243fb0ac5becb5772e2db"
+    },
+    {
+      "path": "research/october_ym_reproduction_20261125/rg_closure/verification/review_run/coefficient_tables.json.gz",
+      "git_blob_sha1": "3e0af537d587b54c726b6a06140a6a4eef5d4eb9",
+      "sha256": "ee6c35b131daa3a549947ffc4c8c5e90d24c1434968b2f2190451a48788d2c73"
+    },
+    {
+      "path": "research/october_ym_reproduction_20261125/rg_closure/verification/review_run/exact_combinatorics.json",
+      "git_blob_sha1": "12c5b6810038983e54e3cfdd542d998eec67752f",
+      "sha256": "13443636bc13b858c06e029ce2e3d8be446fde05bd6949b6cec11cb8eb102f36"
+    },
+    {
+      "path": "research/october_ym_reproduction_20261125/rg_closure/verification/review_run_final/coefficient_tables.json.gz",
+      "git_blob_sha1": "3e0af537d587b54c726b6a06140a6a4eef5d4eb9",
+      "sha256": "ee6c35b131daa3a549947ffc4c8c5e90d24c1434968b2f2190451a48788d2c73"
+    },
+    {
+      "path": "research/october_ym_reproduction_20261125/rg_closure/verification/review_run_final/exact_combinatorics.json",
+      "git_blob_sha1": "1ce16471a07e1c5e2577478e42bba2db757af01c",
+      "sha256": "03e6390dbc3dacaf12b7537923dbfd13366da0d7553d508e076d63fe30885efd"
+    },
+    {
+      "path": "research/october_ym_reproduction_20261125/rg_closure/verification/verify_exact_combinatorics.py",
+      "git_blob_sha1": "ce64c0e69b4c2726add7b4bc43451a44b960524e",
+      "sha256": "0a8ec240f2b6e6a82f60711929343d9c281f52b2893c4482c612ff7e2e9fc8c4"
+    }
+  ],
+  "local_links_checked": 15,
+  "unresolved_links": [],
+  "hash_and_receipt_checks": [
+    "audit/calendar_source_check.json registry hash",
+    "audit/physical_warning_check.json registry hash",
+    "audit/independent_source_and_overlap_check.json registry hash",
+    "derivation/source_registry_check.json registry hash",
+    "derivation/independent_source_registry_check.json registry hash",
+    "final verifier hash",
+    "finite explanation reviewed hash",
+    "exact_combinatorics.json final replay bytes",
+    "coefficient_tables.json.gz final replay bytes",
+    "exact_combinatorics.json historical rerun hash",
+    "coefficient_tables.json.gz historical rerun hash",
+    "compressed table hash",
+    "uncompressed table hash",
+    "certificate script hash",
+    "physical warning reviewed hash",
+    "replay/official_integrity/result.json integrity-only scope",
+    "replay/official_integrity_after_inspection/result.json integrity-only scope",
+    "full replay remains pending",
+    "task bounded claims"
+  ],
+  "mathematical_files_identical_to_reviewed_work": 26,
+  "scientific_ledgers_and_coordination_changes": false,
+  "coordination_check": {
+    "command": "python3 -I -B coordination/manage.py check",
+    "exit_code": 0,
+    "output": "Coordination check passed: 18 tasks, 8 PR snapshots, pinned assessment intact. No scientific proof certification."
+  },
+  "accepted_scope": "Publication of the separately reviewed pure-Yang-Mills cluster/logarithm and correlated-warning calculations, explicitly conditional physical interfaces, complete finite data and truthful provenance/replay observations.",
+  "excluded_claims": [
+    "Complete October construction reproduction",
+    "Completed official all-stage replay",
+    "Unconditional arbitrary-depth physical renormalization closure",
+    "Supersymmetric existence or score change"
+  ],
+  "full_official_replay_passed": false,
+  "remote_output_commit_or_tree_verified": false,
+  "publication_requirement": "Construct the new remote tree on c230c113c2ee35a39e4be8f62730877c5dbd05dc and verify the complete output tree, preserving all 218 inherited blobs except the two audited append replacements; do not construct a replacement tree from the partial local checkout.",
+  "remaining_obligations": "Remaining stationary/packet/inherited-activity producers, complete Activities.Valid/evaluator assembly, selected-history and continuum/source-limit derivations, and all official replay gates retain their separate open status.",
+  "pull_request_description_review": {
+    "path": "/workspace/scratch/1df985ff5ad9/pull_request_body.md",
+    "sha256": "74ae9fc158e94779f9405536449e6066208ac98d9c145ac1038bcd963bfa12a0",
+    "passed": true,
+    "scope": "Exact finite counts, source-registry sizes, conditional analytic claims, preserved source family and physical hypotheses, pending replay, separate research/integration pins, unchanged ledgers and bounded next steps."
+  },
+  "source_registry_sizes": {
+    "cluster": {
+      "files": 35,
+      "declaration_tokens": 135
+    },
+    "warning": {
+      "files": 31,
+      "declaration_tokens": 148
+    },
+    "calendar": {
+      "files": 4,
+      "declaration_tokens": 16
+    }
+  }
+}

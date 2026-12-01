@@ -1,0 +1,167 @@
+{
+  "arithmetic": "integers, exact rational and rational-complex symbolic algebra",
+  "author": "ChatGPT GPT-6 Astra Pro /root/gap137",
+  "base_commit": "8a3955f7e378c1e7779e4e9123f4a83a8ce63e84",
+  "issue": 137,
+  "lean": {
+    "build_run": false,
+    "new_declarations": []
+  },
+  "mixed_ratio_checks": {
+    "calendars": [
+      {
+        "contact": "1/3",
+        "four_dimensional_alias_count_from_tensor_product": 81,
+        "ratios": [
+          3
+        ],
+        "total_ratio": 3
+      },
+      {
+        "contact": "1/5",
+        "four_dimensional_alias_count_from_tensor_product": 625,
+        "ratios": [
+          5
+        ],
+        "total_ratio": 5
+      },
+      {
+        "contact": "1/7",
+        "four_dimensional_alias_count_from_tensor_product": 2401,
+        "ratios": [
+          7
+        ],
+        "total_ratio": 7
+      },
+      {
+        "contact": "4/15",
+        "four_dimensional_alias_count_from_tensor_product": 50625,
+        "ratios": [
+          3,
+          5
+        ],
+        "total_ratio": 15
+      },
+      {
+        "contact": "2/5",
+        "four_dimensional_alias_count_from_tensor_product": 50625,
+        "ratios": [
+          5,
+          3
+        ],
+        "total_ratio": 15
+      },
+      {
+        "contact": "4/21",
+        "four_dimensional_alias_count_from_tensor_product": 194481,
+        "ratios": [
+          3,
+          7
+        ],
+        "total_ratio": 21
+      },
+      {
+        "contact": "8/21",
+        "four_dimensional_alias_count_from_tensor_product": 194481,
+        "ratios": [
+          7,
+          3
+        ],
+        "total_ratio": 21
+      },
+      {
+        "contact": "19/45",
+        "four_dimensional_alias_count_from_tensor_product": 4100625,
+        "ratios": [
+          3,
+          5,
+          3
+        ],
+        "total_ratio": 45
+      },
+      {
+        "contact": "7/25",
+        "four_dimensional_alias_count_from_tensor_product": 31640625,
+        "ratios": [
+          5,
+          3,
+          5
+        ],
+        "total_ratio": 75
+      },
+      {
+        "contact": "43/105",
+        "four_dimensional_alias_count_from_tensor_product": 121550625,
+        "ratios": [
+          7,
+          5,
+          3
+        ],
+        "total_ratio": 105
+      },
+      {
+        "contact": "40/81",
+        "four_dimensional_alias_count_from_tensor_product": 43046721,
+        "ratios": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "total_ratio": 81
+      }
+    ],
+    "centered_digits": 393,
+    "complete_thermal_mode_alias_pairs": 9432,
+    "negative_controls": 2,
+    "ordered_filter_pairs": 26651
+  },
+  "noncommuting_matrix_checks": {
+    "dimension": 12,
+    "exact_matrix_entries": 864,
+    "negative_controls": 2,
+    "noncommuting_color": true,
+    "nonnormal_dirac": true,
+    "scope": "finite algebra only; not an October lattice specimen"
+  },
+  "operator": "Li Botao",
+  "python": "3.12.14",
+  "rational_curved_link_checks": {
+    "determinant_checks": 1,
+    "exact_matrix_entries": 22,
+    "half_angle_negative_control": true,
+    "nonflat_check": true
+  },
+  "recursion_checks": {
+    "depths_checked": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "link_and_residual_coefficient": 408216673,
+    "rational_inequalities": 1820,
+    "recurrence_coefficient": 51018336,
+    "signed_mass_splits": 10,
+    "strict_reserve_difference": 50948342,
+    "uniform_fluctuation_inverse_bound_on_admitted_tube": 5832
+  },
+  "result": "pass",
+  "scientific_scope": "Finite checks only. The analytic uniformities are the written proof. No physical conditional-gauge admission or score change.",
+  "source_hashes": {
+    "admitted_curved_history.md": "2aae2a74c228b53750063d89364b602f5117a53eed58b3c6f5f9b61944827300",
+    "source_registry.json": "0cac728a3be102e321125a339092e44472bd0f53dc5b28b077690daeda81c9a4",
+    "verify_admitted_history.py": "3b8d9a496c0e756f62a8d9c630d8dbe737bc47d88d1916042d3b54b13d0a06d3"
+  },
+  "sympy": "1.14.0",
+  "task": "cliff40-03"
+}

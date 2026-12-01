@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "date_utc": "2026-11-26",
+  "human_operator": "Li Botao",
+  "ai_author": "ChatGPT GPT-6 Astra Pro, /root/terminal_normalization",
+  "base_main": "aac65b7e7e20d09d761487254c62fb962c06301c",
+  "continuation_parent": "9ce8a0d8426c15488b61b60059a7ffa06b4021a0",
+  "issue": 148,
+  "task": "cliff40-14",
+  "route": "Wilson–Majorana",
+  "scope": "New two-step independent-coarse-link obstruction and explicit coherent open neighborhood; no full physical-history or milestone completion.",
+  "sources": [
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "revision": "17afe8b9a789252b287ff4faab11af546ad16052",
+      "path": "n1/research/october_recovery_20261125/15_majorana_block.md",
+      "git_blob": "e1a695158d0d8dc34b9537e7fa439afc77c68f79",
+      "used_for": "Actual centered shortest-path map, all-compact first gap, full source/Pfaffian and thermal Fourier conventions.",
+      "sha256": "e22e2acfead29bab1f5a9aa0145ccd5cd23510dc827d647228435cd5062a02f1",
+      "bytes": 53183,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/17afe8b9a789252b287ff4faab11af546ad16052/n1/research/october_recovery_20261125/15_majorana_block.md"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "revision": "0e175ed47901ee45e0e6d9fbf9d54a6476915191",
+      "path": "n1/research/cliff40_20261126/03/admitted_curved_history.md",
+      "git_blob": "75ed57ac564ec4296b8d05c090e3c1bb965c16db",
+      "used_for": "Earlier operator admission and compact-link perturbation estimates; not claimed anew.",
+      "sha256": "2aae2a74c228b53750063d89364b602f5117a53eed58b3c6f5f9b61944827300",
+      "bytes": 22314,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0e175ed47901ee45e0e6d9fbf9d54a6476915191/n1/research/cliff40_20261126/03/admitted_curved_history.md"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "revision": "dcca26f87e9dd50114da3be53f0aa06591ec14cc",
+      "path": "n1/research/cliff40_20261126/01/composed_kernel_and_gap.md",
+      "git_blob": "46b6cabb52ad06fee881aea3240013379db37a42",
+      "used_for": "Exact matrix-contact composition; explicitly restricted same-original-fine-field geometric gap.",
+      "sha256": "cf499425d5d6dd4baca0a8da7b4c04ff2bce82573a92d4e2b7e35c8927984441",
+      "bytes": 18165,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dcca26f87e9dd50114da3be53f0aa06591ec14cc/n1/research/cliff40_20261126/01/composed_kernel_and_gap.md"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "revision": "fe36a1e907970591eebf7bf74ef593c8575279b0",
+      "path": "n1/research/cliff40_20261126/15/joint_domain/complete_mass_recentering.md",
+      "git_blob": "17ac6f29e29976770db3f989dff9f553c019c93e",
+      "used_for": "Existing same-law complete bare mass recentering; quadratic compensation remains exact.",
+      "sha256": "2edd2dc9cc175d04d76d7a5963eb8f3570935b39d43730170349aefe034f3f80",
+      "bytes": 16528,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/fe36a1e907970591eebf7bf74ef593c8575279b0/n1/research/cliff40_20261126/15/joint_domain/complete_mass_recentering.md"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "revision": "fe36a1e907970591eebf7bf74ef593c8575279b0",
+      "path": "n1/research/cliff40_20261126/15/joint_domain/enlarged_free_mass_chart.md",
+      "git_blob": "f642dacedb54f5535840065c81de9e64be54f9fc",
+      "used_for": "Existing complete |m|<1/64 free chart; does not imply a next conditional gap.",
+      "sha256": "506f46931b963ebf37e4e45aae1b84419d3c8cc35d6ac210019c595531cf6679",
+      "bytes": 12821,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/fe36a1e907970591eebf7bf74ef593c8575279b0/n1/research/cliff40_20261126/15/joint_domain/enlarged_free_mass_chart.md"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "revision": "aac65b7e7e20d09d761487254c62fb962c06301c",
+      "path": "n1/research/stage30_20261124/wilson/exact_blocking.md",
+      "git_blob": "e002bf79664cbee709479407f7ae9a9728935fc1",
+      "sha256": "c59fe23cdfb0d054e952ed1a1dc447b1242fb057580f432ad06dd1033822d3b2",
+      "bytes": 10334,
+      "used_for": "Complete physical kernel normalization, original left source sign, Berezin identities; its forest-specific coisometry is not assumed for a curved centered map.",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/aac65b7e7e20d09d761487254c62fb962c06301c/n1/research/stage30_20261124/wilson/exact_blocking.md"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "revision": "aac65b7e7e20d09d761487254c62fb962c06301c",
+      "path": "n1/research/october_route_20261125/w5_soul_step/review/october_kernel_positivity.md",
+      "git_blob": "f22a60237ec92e9b301f1b787cf8e20698ebbf99",
+      "sha256": "4e385e4f251c80f460647561b68102a22275fd9851a5bdf5b0aea53229e2a51c",
+      "bytes": 5956,
+      "used_for": "Actual October soft-kernel positivity under the unchanged StepData Branches premise.",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/aac65b7e7e20d09d761487254c62fb962c06301c/n1/research/october_route_20261125/w5_soul_step/review/october_kernel_positivity.md"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "revision": "aac65b7e7e20d09d761487254c62fb962c06301c",
+      "path": "n1/research/stage30_20261124/wilson/joint_density_norm.md",
+      "git_blob": "e76e609360bb4f870dbfb05d60d320cd97fd4436",
+      "sha256": "519cba02d55478eddc33fc834816ceb3ccf560a2da960c753a080d8459b2f6c9",
+      "bytes": 8900,
+      "used_for": "Complete exterior decomposition norm and normalized Gaussian covariance/row estimate.",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/aac65b7e7e20d09d761487254c62fb962c06301c/n1/research/stage30_20261124/wilson/joint_density_norm.md"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "revision": "9ce8a0d8426c15488b61b60059a7ffa06b4021a0",
+      "path": "n1/research/cliff40_20261126/14/ward_period/ward_period_conditioning.md",
+      "git_blob": "66b037def6b842bd9be252cda2fd65161324dc80",
+      "sha256": "4bd79e9daf0cf210f93b95e10a1e71c21120c58400b60e380354bcc67f31eacf",
+      "bytes": 29551,
+      "used_for": "Prior period-48 root and the same original physical mass/source limitations; preserved unchanged.",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9ce8a0d8426c15488b61b60059a7ffa06b4021a0/n1/research/cliff40_20261126/14/ward_period/ward_period_conditioning.md"
+    }
+  ],
+  "reproduction": "Self-contained Python standard library; source files are pinned analytical inputs, not executable imports.",
+  "overlap_review": {
+    "PR163": "38af7adbc9f1ba51790abab66f26e0fdfead07d2",
+    "PR164": "f0f07b0b6490e98152d8af00b6ee3eeb6829008b",
+    "PR166": "fe36a1e907970591eebf7bf74ef593c8575279b0",
+    "finding": "No new Ward-root threshold, free mass chart, or scalar recentering theorem is claimed."
+  }
+}

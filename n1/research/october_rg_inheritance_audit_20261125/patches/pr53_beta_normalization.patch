@@ -1,0 +1,16 @@
+diff --git a/n1/research/october_ym_majorana_20261124/october/reconstruction.md b/n1/research/october_ym_majorana_20261124/october/reconstruction.md
+index 04db2729ce6319e59844a7b451d92ffcefc24cb5..a0a4bdc23e9acb2e82fa3874e0cf42ff382b78ed 100644
+--- a/n1/research/october_ym_majorana_20261124/october/reconstruction.md
++++ b/n1/research/october_ym_majorana_20261124/october/reconstruction.md
+@@ -8,8 +8,10 @@
+ E(U)=\sum_{\substack{\square\\\mathrm{unoriented\ plaquettes}}}
+   \left(1-\tfrac12\operatorname{ReTr} U_\square\right),\qquad
+ d\mu_\beta(U)=\frac{e^{-\beta E(U)}dH(U)}{\int e^{-\beta E(V)}dH(V)},\qquad
+-\beta_{\rm lgt}=\frac{\beta}{2}.
++\beta=\frac{4}{g_a^2}.
+ $$
++
++This equality matches the coefficient of the displayed $E(U)$ to $S_W(U)/g_a^2=4E(U)/g_a^2$, using the existing [Wilson action](../../stage30_20261124/wilson/ward/compact_one_loop.md), equation (1).
+ 
+ At level $m=N$ the history evaluates exactly to the bare weight $e^{-\beta E}$. At $m<N$ it applies `StepData.push` to the finer represented density. Its kernel integrates to one over the coarse Haar variables. Fubini gives equality of the two partition integrals at every step. `History.Transfer` controls the difference of consecutive inverse couplings after subtraction of `G.slopeConstant * log(block)`, with `G.slopeConstant = 11 * G.casimir / (24 π²)` in the source metric. This estimate and its uniform iteration are properties of the selected pure history. Coefficientwise linear transport of an integrable insertion alone supplies no analogous estimate for a changed fermion weight. [Bare law](https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/PublicWilson.lean#L21-L40) · [Pure history and induction](https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/RG/History.lean#L213-L250) · [Coupling slope](https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Gauge/Colors.lean#L178-L185)
+ 

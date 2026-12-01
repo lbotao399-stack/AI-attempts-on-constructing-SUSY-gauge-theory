@@ -1,0 +1,1917 @@
+{
+  "files": [
+    {
+      "bytes": 9645,
+      "declarations": [
+        {
+          "line": 22,
+          "name": "baseStroke"
+        },
+        {
+          "line": 26,
+          "name": "Grafted"
+        },
+        {
+          "line": 31,
+          "name": "replica_near"
+        },
+        {
+          "line": 37,
+          "name": "Grafted.spin"
+        },
+        {
+          "line": 48,
+          "name": "Grafted.in_channel"
+        },
+        {
+          "line": 56,
+          "name": "Grafted.less"
+        },
+        {
+          "line": 60,
+          "name": "Grafted.raise"
+        },
+        {
+          "line": 64,
+          "name": "within"
+        }
+      ],
+      "git_blob_sha1": "e03d197bb655084b9510db78ed654068ab62b2f8",
+      "immutable_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Accuracy.lean",
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Accuracy.lean",
+      "sha256": "f295466bfb7d02c464fcef3c544ead4e9e3021c0070e856283dedea4747fb918"
+    },
+    {
+      "bytes": 10603,
+      "declarations": [
+        {
+          "line": 29,
+          "name": "frozen_positive"
+        },
+        {
+          "line": 33,
+          "name": "noise_positive"
+        },
+        {
+          "line": 39,
+          "name": "reply_spotF"
+        },
+        {
+          "line": 43,
+          "name": "reply_spotI"
+        },
+        {
+          "line": 50,
+          "name": "turn_debit"
+        },
+        {
+          "line": 83,
+          "name": "Controlled"
+        },
+        {
+          "line": 86,
+          "name": "fosters"
+        },
+        {
+          "line": 103,
+          "name": "light_costs"
+        },
+        {
+          "line": 164,
+          "name": "annulus"
+        }
+      ],
+      "git_blob_sha1": "a53b60e4704358ccb11a989e6b7719d799917a7d",
+      "immutable_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Annulus.lean",
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Annulus.lean",
+      "sha256": "c183172e1565a5a97d1fd38b83e803408fb84e10497c39bc5ef8dea4ed8c2b5d"
+    },
+    {
+      "bytes": 4676,
+      "declarations": [
+        {
+          "line": 24,
+          "name": "expenses"
+        },
+        {
+          "line": 54,
+          "name": "earns"
+        }
+      ],
+      "git_blob_sha1": "4dbdb4d590ef1be946f4e602a946ac99723a8d4d",
+      "immutable_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/AssignedPrice.lean",
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/AssignedPrice.lean",
+      "sha256": "c8900cb1b3f09231c49b9c23029a62d3ffce9fd974bf2a969d174dcfac1d8dd8"
+    },
+    {
+      "bytes": 7665,
+      "declarations": [
+        {
+          "line": 22,
+          "name": "Spot"
+        },
+        {
+          "line": 24,
+          "name": "lead"
+        },
+        {
+          "line": 27,
+          "name": "parents"
+        },
+        {
+          "line": 33,
+          "name": "spot"
+        },
+        {
+          "line": 37,
+          "name": "cost_is_here"
+        },
+        {
+          "line": 39,
+          "name": "spots_sum"
+        },
+        {
+          "line": 44,
+          "name": "principal"
+        },
+        {
+          "line": 52,
+          "name": "yielding"
+        },
+        {
+          "line": 56,
+          "name": "posted"
+        },
+        {
+          "line": 58,
+          "name": "posted_charge"
+        },
+        {
+          "line": 75,
+          "name": "addr"
+        },
+        {
+          "line": 79,
+          "name": "selected"
+        },
+        {
+          "line": 81,
+          "name": "energy"
+        },
+        {
+          "line": 85,
+          "name": "surcharge"
+        },
+        {
+          "line": 88,
+          "name": "extracted"
+        },
+        {
+          "line": 91,
+          "name": "surcharge_nn"
+        },
+        {
+          "line": 94,
+          "name": "extracted_nn"
+        },
+        {
+          "line": 97,
+          "name": "parent_iff"
+        },
+        {
+          "line": 100,
+          "name": "uncaptured"
+        },
+        {
+          "line": 104,
+          "name": "debit"
+        },
+        {
+          "line": 106,
+          "name": "light"
+        },
+        {
+          "line": 109,
+          "name": "assigned"
+        },
+        {
+          "line": 112,
+          "name": "quoteNear"
+        },
+        {
+          "line": 114,
+          "name": "liftSq"
+        },
+        {
+          "line": 117,
+          "name": "covers_paths"
+        },
+        {
+          "line": 135,
+          "name": "core"
+        }
+      ],
+      "git_blob_sha1": "c5eb40fd07d410f28a46fb1038dbe391d1c39d04",
+      "immutable_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Assignment.lean",
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Assignment.lean",
+      "sha256": "4f749e5bb1759838fd6f77e3d6122c9afd791e9739cf6bca8d51dd1300dd6946"
+    },
+    {
+      "bytes": 5125,
+      "declarations": [
+        {
+          "line": 20,
+          "name": "Census"
+        },
+        {
+          "line": 24,
+          "name": "ordinary"
+        },
+        {
+          "line": 28,
+          "name": "homeland"
+        },
+        {
+          "line": 34,
+          "name": "withType"
+        },
+        {
+          "line": 40,
+          "name": "added"
+        },
+        {
+          "line": 46,
+          "name": "permute"
+        },
+        {
+          "line": 51,
+          "name": "prefix_counts"
+        },
+        {
+          "line": 63,
+          "name": "spots"
+        },
+        {
+          "line": 64,
+          "name": "anchors"
+        },
+        {
+          "line": 70,
+          "name": "perch"
+        },
+        {
+          "line": 73,
+          "name": "offset_bound"
+        },
+        {
+          "line": 79,
+          "name": "postedBound"
+        },
+        {
+          "line": 82,
+          "name": "posted_here"
+        },
+        {
+          "line": 85,
+          "name": "width_rate"
+        },
+        {
+          "line": 90,
+          "name": "width_bound"
+        }
+      ],
+      "git_blob_sha1": "c60ec13d3b37e9b706006c8e3e5dab52817cfe06",
+      "immutable_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Census.lean",
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Census.lean",
+      "sha256": "12072a033c3254742be9ed4f270db187f46444eb6069283848b59be46bf9ee3b"
+    },
+    {
+      "bytes": 4274,
+      "declarations": [
+        {
+          "line": 22,
+          "name": "covered"
+        },
+        {
+          "line": 24,
+          "name": "sealed"
+        },
+        {
+          "line": 27,
+          "name": "charges"
+        },
+        {
+          "line": 30,
+          "name": "order"
+        },
+        {
+          "line": 32,
+          "name": "ordinary"
+        },
+        {
+          "line": 34,
+          "name": "valid_pay"
+        },
+        {
+          "line": 40,
+          "name": "release"
+        },
+        {
+          "line": 66,
+          "name": "incidence"
+        },
+        {
+          "line": 68,
+          "name": "needs"
+        }
+      ],
+      "git_blob_sha1": "87bba4f7910c4eab85620fe086aaa86476768c13",
+      "immutable_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Eligibility.lean",
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Eligibility.lean",
+      "sha256": "86bc3bbbaa08e84611ab0d66cbb9f9685fd212f50df6f056fe85c02cc257589b"
+    },
+    {
+      "bytes": 7907,
+      "declarations": [
+        {
+          "line": 24,
+          "name": "readFine"
+        },
+        {
+          "line": 25,
+          "name": "readBonds"
+        },
+        {
+          "line": 27,
+          "name": "fine"
+        },
+        {
+          "line": 31,
+          "name": "noise"
+        },
+        {
+          "line": 35,
+          "name": "profiles"
+        },
+        {
+          "line": 40,
+          "name": "tickets"
+        },
+        {
+          "line": 44,
+          "name": "fine_range"
+        },
+        {
+          "line": 52,
+          "name": "noise_range"
+        },
+        {
+          "line": 60,
+          "name": "profiles_range"
+        },
+        {
+          "line": 68,
+          "name": "ticket_nonneg"
+        },
+        {
+          "line": 72,
+          "name": "masks_wide"
+        },
+        {
+          "line": 97,
+          "name": "dome_count"
+        },
+        {
+          "line": 110,
+          "name": "readBonds_count"
+        },
+        {
+          "line": 121,
+          "name": "tollFee"
+        },
+        {
+          "line": 125,
+          "name": "tickets_le"
+        }
+      ],
+      "git_blob_sha1": "0d016cfc03a38e3aeaf9c0f5ab04b0be681a7c61",
+      "immutable_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Mask.lean",
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Mask.lean",
+      "sha256": "a088e30fa7dc7d1f30ed9417e99ec835cfa775efd52018488628109b42819671"
+    },
+    {
+      "bytes": 10561,
+      "declarations": [
+        {
+          "line": 29,
+          "name": "Stream"
+        },
+        {
+          "line": 30,
+          "name": "Miniature"
+        },
+        {
+          "line": 32,
+          "name": "rowSite"
+        },
+        {
+          "line": 33,
+          "name": "caption"
+        },
+        {
+          "line": 34,
+          "name": "sleeve"
+        },
+        {
+          "line": 37,
+          "name": "voyage"
+        },
+        {
+          "line": 38,
+          "name": "visit"
+        },
+        {
+          "line": 40,
+          "name": "lives_in"
+        },
+        {
+          "line": 43,
+          "name": "without"
+        },
+        {
+          "line": 46,
+          "name": "touch_price"
+        },
+        {
+          "line": 51,
+          "name": "speck"
+        },
+        {
+          "line": 56,
+          "name": "undercurrent"
+        },
+        {
+          "line": 58,
+          "name": "solo"
+        },
+        {
+          "line": 61,
+          "name": "Short"
+        },
+        {
+          "line": 66,
+          "name": "original"
+        },
+        {
+          "line": 91,
+          "name": "lamplight"
+        },
+        {
+          "line": 106,
+          "name": "minute"
+        }
+      ],
+      "git_blob_sha1": "48c667a340c5714e5e2fa6d2985f965f5a2096b8",
+      "immutable_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Narrow.lean",
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Narrow.lean",
+      "sha256": "f3d764b06106be07830737b64081c3da59f54f68dcf54a88149e691e0fe4ec65"
+    },
+    {
+      "bytes": 6575,
+      "declarations": [
+        {
+          "line": 22,
+          "name": "Rate"
+        },
+        {
+          "line": 28,
+          "name": "weaken"
+        },
+        {
+          "line": 30,
+          "name": "compare"
+        },
+        {
+          "line": 34,
+          "name": "congr"
+        },
+        {
+          "line": 37,
+          "name": "const"
+        },
+        {
+          "line": 41,
+          "name": "mul"
+        },
+        {
+          "line": 49,
+          "name": "mul_left"
+        },
+        {
+          "line": 52,
+          "name": "mul_right"
+        },
+        {
+          "line": 55,
+          "name": "add"
+        },
+        {
+          "line": 68,
+          "name": "pow"
+        },
+        {
+          "line": 73,
+          "name": "power"
+        },
+        {
+          "line": 79,
+          "name": "hat"
+        },
+        {
+          "line": 82,
+          "name": "bill"
+        },
+        {
+          "line": 89,
+          "name": "rpow_monitor"
+        },
+        {
+          "line": 94,
+          "name": "monitor"
+        },
+        {
+          "line": 97,
+          "name": "radius_price"
+        },
+        {
+          "line": 103,
+          "name": "flame"
+        },
+        {
+          "line": 112,
+          "name": "cutoff"
+        },
+        {
+          "line": 121,
+          "name": "monitor_cutoff"
+        },
+        {
+          "line": 131,
+          "name": "below"
+        }
+      ],
+      "git_blob_sha1": "79555072c02b1b3f8791ed28f5b3fcb28eb671cf",
+      "immutable_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Numerics.lean",
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Numerics.lean",
+      "sha256": "81eef9c85ca9b939a52b5edff90ce3890c2a943d348b27cffe68c467681034c6"
+    },
+    {
+      "bytes": 7521,
+      "declarations": [
+        {
+          "line": 23,
+          "name": "letters_N"
+        },
+        {
+          "line": 47,
+          "name": "letters_C"
+        },
+        {
+          "line": 85,
+          "name": "letters_LD"
+        }
+      ],
+      "git_blob_sha1": "1b6f4f96c5287ec0fb9bbf8e79c03174160cb7f9",
+      "immutable_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Outer.lean",
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Outer.lean",
+      "sha256": "94f04903628a27418feaccde8deed31bb36b730373a505ad7844fc06cd4a8628"
+    },
+    {
+      "bytes": 9021,
+      "declarations": [
+        {
+          "line": 25,
+          "name": "Blanket"
+        },
+        {
+          "line": 32,
+          "name": "layered"
+        },
+        {
+          "line": 68,
+          "name": "strokes"
+        },
+        {
+          "line": 101,
+          "name": "tags_at"
+        },
+        {
+          "line": 115,
+          "name": "marks_here"
+        }
+      ],
+      "git_blob_sha1": "a108615f9d3f687233aa33da2de07af5c207237f",
+      "immutable_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/PatchCap.lean",
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/PatchCap.lean",
+      "sha256": "2e5bc033ae921791feca9f1ab600483948d2fa0bf50dc032961cfd92eb98d587"
+    },
+    {
+      "bytes": 11482,
+      "declarations": [
+        {
+          "line": 21,
+          "name": "tiny_flame"
+        },
+        {
+          "line": 34,
+          "name": "Air"
+        },
+        {
+          "line": 37,
+          "name": "gStep"
+        },
+        {
+          "line": 39,
+          "name": "atmos"
+        },
+        {
+          "line": 40,
+          "name": "liftA"
+        },
+        {
+          "line": 42,
+          "name": "watch"
+        },
+        {
+          "line": 45,
+          "name": "watch_bonds"
+        },
+        {
+          "line": 57,
+          "name": "canon_reply"
+        },
+        {
+          "line": 63,
+          "name": "Goals"
+        },
+        {
+          "line": 71,
+          "name": "scopes"
+        },
+        {
+          "line": 92,
+          "name": "ready"
+        }
+      ],
+      "git_blob_sha1": "616813ff455ba34cf04fbe169bf3895356d487fa",
+      "immutable_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Peak.lean",
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Peak.lean",
+      "sha256": "40a87b7df4953b52c0d52e03cb77c3ab0389d10cdbd32d09a8d0d36e504e6859"
+    },
+    {
+      "bytes": 10942,
+      "declarations": [
+        {
+          "line": 21,
+          "name": "bill"
+        },
+        {
+          "line": 24,
+          "name": "flaw"
+        },
+        {
+          "line": 26,
+          "name": "flaw_nonneg"
+        },
+        {
+          "line": 29,
+          "name": "crown_split"
+        },
+        {
+          "line": 39,
+          "name": "soft"
+        },
+        {
+          "line": 42,
+          "name": "splitF"
+        },
+        {
+          "line": 51,
+          "name": "softI"
+        },
+        {
+          "line": 54,
+          "name": "splitI"
+        },
+        {
+          "line": 60,
+          "name": "sqrt_compare"
+        },
+        {
+          "line": 69,
+          "name": "flaw_bound"
+        },
+        {
+          "line": 74,
+          "name": "request"
+        },
+        {
+          "line": 78,
+          "name": "reply"
+        },
+        {
+          "line": 81,
+          "name": "ticket_sq"
+        },
+        {
+          "line": 92,
+          "name": "paysGuide"
+        },
+        {
+          "line": 100,
+          "name": "accuracy2"
+        },
+        {
+          "line": 110,
+          "name": "soft_bills"
+        }
+      ],
+      "git_blob_sha1": "6598c901e50d0359afd9bad5e2396945e39e758d",
+      "immutable_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Remainder.lean",
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Remainder.lean",
+      "sha256": "7f0b4d3d027787134f35ec8efbedac93dca98c4984398837c2e3b1bce32a231b"
+    },
+    {
+      "bytes": 7906,
+      "declarations": [
+        {
+          "line": 23,
+          "name": "Pack"
+        },
+        {
+          "line": 26,
+          "name": "ticket_cost"
+        },
+        {
+          "line": 44,
+          "name": "sweeps"
+        },
+        {
+          "line": 54,
+          "name": "upkeep"
+        },
+        {
+          "line": 99,
+          "name": "steam_prices"
+        }
+      ],
+      "git_blob_sha1": "3a0c645c55dd636d2e25daab7c8699467f06c0b2",
+      "immutable_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Revenue.lean",
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Revenue.lean",
+      "sha256": "825cd6b02582c4fcac11ae0ab7b5aae0dad884f2b910fbc2e1ded19a7d7abb85"
+    },
+    {
+      "bytes": 6007,
+      "declarations": [
+        {
+          "line": 25,
+          "name": "Works"
+        },
+        {
+          "line": 30,
+          "name": "no_turn"
+        },
+        {
+          "line": 32,
+          "name": "Works.patch"
+        },
+        {
+          "line": 39,
+          "name": "Room"
+        },
+        {
+          "line": 50,
+          "name": "room"
+        },
+        {
+          "line": 72,
+          "name": "Room.larger"
+        },
+        {
+          "line": 78,
+          "name": "Room.sight"
+        },
+        {
+          "line": 83,
+          "name": "serves_void"
+        },
+        {
+          "line": 95,
+          "name": "max_prices"
+        }
+      ],
+      "git_blob_sha1": "0abc712b26df9b65fc48c350a3ba73a301a5b5c8",
+      "immutable_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Room.lean",
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Room.lean",
+      "sha256": "25351314a028eec13167415efea8ab5d398568d7df4878e095019b71aa0e5858"
+    },
+    {
+      "bytes": 7806,
+      "declarations": [
+        {
+          "line": 25,
+          "name": "siteMass"
+        },
+        {
+          "line": 28,
+          "name": "pinMass"
+        },
+        {
+          "line": 31,
+          "name": "site_nn"
+        },
+        {
+          "line": 34,
+          "name": "pin_nn"
+        },
+        {
+          "line": 37,
+          "name": "site_cap"
+        },
+        {
+          "line": 44,
+          "name": "pin_cap"
+        },
+        {
+          "line": 51,
+          "name": "likelihood_all"
+        },
+        {
+          "line": 65,
+          "name": "turns_site"
+        },
+        {
+          "line": 78,
+          "name": "Wide"
+        },
+        {
+          "line": 90,
+          "name": "frame_active"
+        },
+        {
+          "line": 94,
+          "name": "shrink"
+        },
+        {
+          "line": 99,
+          "name": "plot"
+        },
+        {
+          "line": 103,
+          "name": "rotate"
+        },
+        {
+          "line": 129,
+          "name": "bought"
+        }
+      ],
+      "git_blob_sha1": "dfe3a7f25cd30780c8fc2e9f66a9fac37be193a9",
+      "immutable_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Sector.lean",
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Sector.lean",
+      "sha256": "382c933f4b4157a6287fa0f361bf89fbf0a9e9dad46b73f36415b3f3e0a865cf"
+    },
+    {
+      "bytes": 7147,
+      "declarations": [
+        {
+          "line": 23,
+          "name": "shutter"
+        },
+        {
+          "line": 25,
+          "name": "kernelA"
+        },
+        {
+          "line": 27,
+          "name": "driftM"
+        },
+        {
+          "line": 29,
+          "name": "μ"
+        },
+        {
+          "line": 31,
+          "name": "relating"
+        },
+        {
+          "line": 33,
+          "name": "shreds"
+        },
+        {
+          "line": 35,
+          "name": "stays"
+        },
+        {
+          "line": 39,
+          "name": "no_b"
+        },
+        {
+          "line": 45,
+          "name": "cold_pad"
+        },
+        {
+          "line": 72,
+          "name": "uniform"
+        },
+        {
+          "line": 78,
+          "name": "not_e"
+        },
+        {
+          "line": 81,
+          "name": "μ_sleep"
+        },
+        {
+          "line": 88,
+          "name": "Torch"
+        },
+        {
+          "line": 96,
+          "name": "prices"
+        },
+        {
+          "line": 100,
+          "name": "physical"
+        },
+        {
+          "line": 110,
+          "name": "Rotator"
+        },
+        {
+          "line": 119,
+          "name": "shoots"
+        }
+      ],
+      "git_blob_sha1": "db411bed9bac1946f140620290c4f3c715a979d6",
+      "immutable_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Shutter.lean",
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Shutter.lean",
+      "sha256": "cd6031718d5f625be79f862b758b6c085d5bfa9a2ebae415c0d4dc4c17e409dc"
+    },
+    {
+      "bytes": 7550,
+      "declarations": [
+        {
+          "line": 25,
+          "name": "measure_g"
+        },
+        {
+          "line": 27,
+          "name": "existSeeds"
+        },
+        {
+          "line": 30,
+          "name": "far_bills"
+        },
+        {
+          "line": 34,
+          "name": "pens"
+        },
+        {
+          "line": 36,
+          "name": "steamLog"
+        },
+        {
+          "line": 40,
+          "name": "vias"
+        },
+        {
+          "line": 42,
+          "name": "steam"
+        },
+        {
+          "line": 49,
+          "name": "vapors"
+        },
+        {
+          "line": 55,
+          "name": "steam_le"
+        },
+        {
+          "line": 66,
+          "name": "aftermath"
+        },
+        {
+          "line": 89,
+          "name": "scaled"
+        }
+      ],
+      "git_blob_sha1": "dfb84a465b68d4cba4223c5e53125ba62c8f3b52",
+      "immutable_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Steam.lean",
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Steam.lean",
+      "sha256": "ac2941e75b65d43932dd9d0eb9134643eec9944dc9668730252063899be3de93"
+    },
+    {
+      "bytes": 7963,
+      "declarations": [
+        {
+          "line": 26,
+          "name": "frobInner"
+        },
+        {
+          "line": 41,
+          "name": "lieDim"
+        },
+        {
+          "line": 42,
+          "name": "ColorIndex"
+        },
+        {
+          "line": 43,
+          "name": "Color"
+        },
+        {
+          "line": 46,
+          "name": "colorScale"
+        },
+        {
+          "line": 48,
+          "name": "colorScale_pos"
+        },
+        {
+          "line": 49,
+          "name": "colorScale_sq"
+        },
+        {
+          "line": 52,
+          "name": "colorIso"
+        },
+        {
+          "line": 56,
+          "name": "inner_frob_color"
+        },
+        {
+          "line": 64,
+          "name": "colorMat"
+        },
+        {
+          "line": 66,
+          "name": "colorMat_mem"
+        },
+        {
+          "line": 68,
+          "name": "colorMat_skew"
+        },
+        {
+          "line": 71,
+          "name": "trace_color"
+        },
+        {
+          "line": 77,
+          "name": "trace_color_real"
+        },
+        {
+          "line": 88,
+          "name": "colorMat_injective"
+        },
+        {
+          "line": 91,
+          "name": "colorMat_norm"
+        },
+        {
+          "line": 96,
+          "name": "projectColor"
+        },
+        {
+          "line": 99,
+          "name": "colorMat_project"
+        },
+        {
+          "line": 103,
+          "name": "colorMat_project_self"
+        },
+        {
+          "line": 106,
+          "name": "project_colorMat"
+        },
+        {
+          "line": 109,
+          "name": "project_norm"
+        },
+        {
+          "line": 114,
+          "name": "adjoint"
+        },
+        {
+          "line": 119,
+          "name": "mat_adjoint"
+        },
+        {
+          "line": 123,
+          "name": "adjoint_one"
+        },
+        {
+          "line": 126,
+          "name": "adjoint_mul"
+        },
+        {
+          "line": 130,
+          "name": "norm_adjoint"
+        },
+        {
+          "line": 136,
+          "name": "ad"
+        },
+        {
+          "line": 152,
+          "name": "colorMat_ad"
+        },
+        {
+          "line": 156,
+          "name": "lieExp_mem"
+        },
+        {
+          "line": 160,
+          "name": "lieExp"
+        },
+        {
+          "line": 162,
+          "name": "mat_lieExp"
+        },
+        {
+          "line": 165,
+          "name": "lieExp_cont"
+        },
+        {
+          "line": 173,
+          "name": "curvature"
+        },
+        {
+          "line": 175,
+          "name": "curvature_inv"
+        },
+        {
+          "line": 180,
+          "name": "casimir"
+        },
+        {
+          "line": 184,
+          "name": "slopeConstant"
+        }
+      ],
+      "git_blob_sha1": "b220cc11047cb318a16a67eacc898ccb7763cc8f",
+      "immutable_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Gauge/Colors.lean",
+      "path": "YM/Gauge/Colors.lean",
+      "sha256": "b908d8de3831e5bc9ba719d85304463c6c7387fba188c35b395944d487e5ab9c"
+    },
+    {
+      "bytes": 9015,
+      "declarations": [
+        {
+          "line": 20,
+          "name": "GaugeU"
+        },
+        {
+          "line": 23,
+          "name": "Gauge"
+        },
+        {
+          "line": 34,
+          "name": "frob_sq"
+        },
+        {
+          "line": 45,
+          "name": "mul_frob_eq"
+        },
+        {
+          "line": 50,
+          "name": "frob_mul_eq"
+        },
+        {
+          "line": 55,
+          "name": "unitary_frob"
+        },
+        {
+          "line": 61,
+          "name": "compactGaugeU"
+        },
+        {
+          "line": 73,
+          "name": "repDim"
+        },
+        {
+          "line": 75,
+          "name": "dimPos"
+        },
+        {
+          "line": 78,
+          "name": "El"
+        },
+        {
+          "line": 92,
+          "name": "Mat"
+        },
+        {
+          "line": 94,
+          "name": "mat"
+        },
+        {
+          "line": 96,
+          "name": "continuous_mat"
+        },
+        {
+          "line": 99,
+          "name": "mat_injective"
+        },
+        {
+          "line": 102,
+          "name": "closed_matrices"
+        },
+        {
+          "line": 105,
+          "name": "mat_one"
+        },
+        {
+          "line": 106,
+          "name": "mat_mul"
+        },
+        {
+          "line": 107,
+          "name": "mat_inv"
+        },
+        {
+          "line": 108,
+          "name": "mat_mul_star"
+        },
+        {
+          "line": 109,
+          "name": "mat_star_mul"
+        },
+        {
+          "line": 112,
+          "name": "price"
+        },
+        {
+          "line": 115,
+          "name": "chord"
+        },
+        {
+          "line": 117,
+          "name": "chord_price"
+        },
+        {
+          "line": 128,
+          "name": "chord_one"
+        },
+        {
+          "line": 129,
+          "name": "price_one"
+        },
+        {
+          "line": 132,
+          "name": "chord_nonneg"
+        },
+        {
+          "line": 134,
+          "name": "chord_le_two"
+        },
+        {
+          "line": 141,
+          "name": "price_range"
+        },
+        {
+          "line": 146,
+          "name": "chord_triangle"
+        },
+        {
+          "line": 157,
+          "name": "price_inv"
+        },
+        {
+          "line": 160,
+          "name": "price_conj"
+        },
+        {
+          "line": 166,
+          "name": "chord_inv"
+        },
+        {
+          "line": 169,
+          "name": "chord_conj"
+        },
+        {
+          "line": 172,
+          "name": "continuous_chord"
+        },
+        {
+          "line": 173,
+          "name": "continuous_price"
+        },
+        {
+          "line": 183,
+          "name": "allElements"
+        },
+        {
+          "line": 187,
+          "name": "probHaar"
+        },
+        {
+          "line": 209,
+          "name": "preserve_inv"
+        },
+        {
+          "line": 212,
+          "name": "preserve_two_sided"
+        }
+      ],
+      "git_blob_sha1": "9db6c958d7502f354bb0562cec862ac6b7fd2364",
+      "immutable_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Gauge/MatrixGroup.lean",
+      "path": "YM/Gauge/MatrixGroup.lean",
+      "sha256": "6f711c96a30764ead7e4ceced4fd76a18c3ee307879945699b5059f3361a59d8"
+    },
+    {
+      "bytes": 3949,
+      "declarations": [
+        {
+          "line": 182,
+          "name": "reconstructionArcs"
+        },
+        {
+          "line": 216,
+          "name": "source_sections"
+        },
+        {
+          "line": 222,
+          "name": "pressure_grants"
+        },
+        {
+          "line": 229,
+          "name": "stationary_scene"
+        }
+      ],
+      "git_blob_sha1": "d0172fb53e0279a3f684543786bb5322e04a66d7",
+      "immutable_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Integrated.lean",
+      "path": "YM/Integrated.lean",
+      "sha256": "643e1ec0ca534fe15b85544bbe9be79a89242696d39600ad1fd5a9c6f0ef0294"
+    },
+    {
+      "bytes": 5885,
+      "declarations": [
+        {
+          "line": 23,
+          "name": "loss"
+        },
+        {
+          "line": 25,
+          "name": "lower_cost"
+        },
+        {
+          "line": 42,
+          "name": "delayed"
+        },
+        {
+          "line": 61,
+          "name": "patch_unique"
+        },
+        {
+          "line": 64,
+          "name": "bare"
+        }
+      ],
+      "git_blob_sha1": "d499b92ebf46563d68569b3dbcf9a498d5acb024",
+      "immutable_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Next/FLUCTUATIONS/Bare.lean",
+      "path": "YM/Next/FLUCTUATIONS/Bare.lean",
+      "sha256": "17b7009ed94033a5bd104160454267cd063f0370a30c78715811905d17e8e999"
+    },
+    {
+      "bytes": 1565,
+      "declarations": [
+        {
+          "line": 24,
+          "name": "grants"
+        },
+        {
+          "line": 26,
+          "name": "pressure_queries"
+        },
+        {
+          "line": 32,
+          "name": "pressure_pricing"
+        }
+      ],
+      "git_blob_sha1": "103e2d168d110cc53bc0baaaea75c103ba8d461d",
+      "immutable_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Next/FLUCTUATIONS/Grants.lean",
+      "path": "YM/Next/FLUCTUATIONS/Grants.lean",
+      "sha256": "2cb940bce4b11af6c18e4040c6c9384f5a5e4310995bd950a657d54991a8d436"
+    },
+    {
+      "bytes": 9860,
+      "declarations": [
+        {
+          "line": 22,
+          "name": "radiusB"
+        },
+        {
+          "line": 23,
+          "name": "betaF"
+        },
+        {
+          "line": 25,
+          "name": "temp"
+        },
+        {
+          "line": 26,
+          "name": "fiery"
+        },
+        {
+          "line": 27,
+          "name": "largeT"
+        },
+        {
+          "line": 31,
+          "name": "startPos"
+        },
+        {
+          "line": 32,
+          "name": "pinPos"
+        },
+        {
+          "line": 34,
+          "name": "Stores"
+        },
+        {
+          "line": 42,
+          "name": "place"
+        },
+        {
+          "line": 44,
+          "name": "dome"
+        },
+        {
+          "line": 46,
+          "name": "shares"
+        },
+        {
+          "line": 48,
+          "name": "SliceSet"
+        },
+        {
+          "line": 51,
+          "name": "Plot"
+        },
+        {
+          "line": 60,
+          "name": "limit"
+        },
+        {
+          "line": 61,
+          "name": "outs"
+        },
+        {
+          "line": 62,
+          "name": "intern"
+        },
+        {
+          "line": 63,
+          "name": "coordN"
+        },
+        {
+          "line": 64,
+          "name": "swell"
+        },
+        {
+          "line": 65,
+          "name": "drives"
+        },
+        {
+          "line": 67,
+          "name": "spend"
+        },
+        {
+          "line": 70,
+          "name": "tides"
+        },
+        {
+          "line": 72,
+          "name": "hit"
+        },
+        {
+          "line": 77,
+          "name": "till"
+        },
+        {
+          "line": 79,
+          "name": "tally"
+        },
+        {
+          "line": 80,
+          "name": "talli"
+        },
+        {
+          "line": 81,
+          "name": "tallc"
+        },
+        {
+          "line": 82,
+          "name": "talln"
+        },
+        {
+          "line": 83,
+          "name": "talll"
+        },
+        {
+          "line": 85,
+          "name": "assessed"
+        },
+        {
+          "line": 89,
+          "name": "Teller"
+        },
+        {
+          "line": 101,
+          "name": "Funds"
+        },
+        {
+          "line": 114,
+          "name": "live"
+        },
+        {
+          "line": 120,
+          "name": "Serves"
+        },
+        {
+          "line": 124,
+          "name": "cash"
+        },
+        {
+          "line": 129,
+          "name": "Grants"
+        },
+        {
+          "line": 142,
+          "name": "query"
+        },
+        {
+          "line": 144,
+          "name": "ships"
+        },
+        {
+          "line": 147,
+          "name": "proceeds"
+        },
+        {
+          "line": 155,
+          "name": "Stamp"
+        },
+        {
+          "line": 161,
+          "name": "Ringing"
+        },
+        {
+          "line": 166,
+          "name": "notation_ticket"
+        }
+      ],
+      "git_blob_sha1": "bc8fb0f106d0db6c7222e2e492f7a4faeb77de4d",
+      "immutable_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Pressure/Seeds.lean",
+      "path": "YM/Pressure/Seeds.lean",
+      "sha256": "ac93d1b5bfb48b696700dd199cbf525c6a25b3db2ae806a19d6ade203b1c69c3"
+    },
+    {
+      "bytes": 8895,
+      "declarations": [
+        {
+          "line": 22,
+          "name": "income"
+        },
+        {
+          "line": 24,
+          "name": "payment"
+        },
+        {
+          "line": 26,
+          "name": "oneCost"
+        },
+        {
+          "line": 28,
+          "name": "ratioCost"
+        },
+        {
+          "line": 34,
+          "name": "fit"
+        },
+        {
+          "line": 37,
+          "name": "totalCharge"
+        },
+        {
+          "line": 42,
+          "name": "cover_income"
+        },
+        {
+          "line": 55,
+          "name": "take"
+        },
+        {
+          "line": 59,
+          "name": "shares_nonzero"
+        },
+        {
+          "line": 66,
+          "name": "packet_income"
+        },
+        {
+          "line": 108,
+          "name": "packet_hit"
+        },
+        {
+          "line": 124,
+          "name": "packet_variants_tail"
+        },
+        {
+          "line": 177,
+          "name": "packet_variants"
+        }
+      ],
+      "git_blob_sha1": "4ca9792be1c57f779140dc86df5100a318dd84ab",
+      "immutable_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Push/ABSOLUTE_SUMS/Charge.lean",
+      "path": "YM/Push/ABSOLUTE_SUMS/Charge.lean",
+      "sha256": "d03a5a86d1a222fdfcb08f787267fb6c040f3e6b5c7275b5020d1fd202570f4f"
+    },
+    {
+      "bytes": 10876,
+      "declarations": [
+        {
+          "line": 24,
+          "name": "fineMonitor"
+        },
+        {
+          "line": 26,
+          "name": "bill"
+        },
+        {
+          "line": 28,
+          "name": "hatWin"
+        },
+        {
+          "line": 30,
+          "name": "retained"
+        },
+        {
+          "line": 32,
+          "name": "monitor_pos"
+        },
+        {
+          "line": 33,
+          "name": "bill_ge"
+        },
+        {
+          "line": 37,
+          "name": "win_pos"
+        },
+        {
+          "line": 40,
+          "name": "shift_pos"
+        },
+        {
+          "line": 43,
+          "name": "comparison"
+        },
+        {
+          "line": 54,
+          "name": "small_bill"
+        },
+        {
+          "line": 74,
+          "name": "monitor_pays"
+        },
+        {
+          "line": 103,
+          "name": "wins"
+        },
+        {
+          "line": 120,
+          "name": "bill_pays"
+        },
+        {
+          "line": 126,
+          "name": "degreeConst"
+        },
+        {
+          "line": 128,
+          "name": "step_delay"
+        },
+        {
+          "line": 165,
+          "name": "fits"
+        },
+        {
+          "line": 218,
+          "name": "sawn"
+        }
+      ],
+      "git_blob_sha1": "7cbb8771a6764aabc5f9b54788b69877b59027ff",
+      "immutable_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Push/ABSOLUTE_SUMS/Delay.lean",
+      "path": "YM/Push/ABSOLUTE_SUMS/Delay.lean",
+      "sha256": "d56f1e451af24d1fa444b1f8fd2bd5aca458088821960cd43ab7294c15d236a9"
+    },
+    {
+      "bytes": 14922,
+      "declarations": [
+        {
+          "line": 29,
+          "name": "PointCharge"
+        },
+        {
+          "line": 34,
+          "name": "PointCharge.charged"
+        },
+        {
+          "line": 37,
+          "name": "points_grant"
+        },
+        {
+          "line": 59,
+          "name": "choice"
+        },
+        {
+          "line": 61,
+          "name": "carry"
+        },
+        {
+          "line": 70,
+          "name": "faces"
+        },
+        {
+          "line": 74,
+          "name": "turnStore"
+        },
+        {
+          "line": 79,
+          "name": "same_price"
+        },
+        {
+          "line": 81,
+          "name": "wire_pulled"
+        },
+        {
+          "line": 90,
+          "name": "pull_seeded"
+        },
+        {
+          "line": 113,
+          "name": "rotatedStep"
+        },
+        {
+          "line": 115,
+          "name": "lands"
+        },
+        {
+          "line": 119,
+          "name": "in_leaf"
+        },
+        {
+          "line": 125,
+          "name": "turnForest"
+        },
+        {
+          "line": 135,
+          "name": "turn_sliced"
+        },
+        {
+          "line": 152,
+          "name": "averaged"
+        },
+        {
+          "line": 154,
+          "name": "av_add"
+        },
+        {
+          "line": 157,
+          "name": "av_sub"
+        },
+        {
+          "line": 160,
+          "name": "av_const"
+        },
+        {
+          "line": 164,
+          "name": "av_mono"
+        },
+        {
+          "line": 167,
+          "name": "wholeGap"
+        },
+        {
+          "line": 170,
+          "name": "meanEnergy"
+        },
+        {
+          "line": 174,
+          "name": "meanRest"
+        },
+        {
+          "line": 179,
+          "name": "enters"
+        },
+        {
+          "line": 182,
+          "name": "leaves"
+        },
+        {
+          "line": 185,
+          "name": "enters_eq"
+        },
+        {
+          "line": 210,
+          "name": "mean_pays"
+        },
+        {
+          "line": 224,
+          "name": "env_mean"
+        },
+        {
+          "line": 227,
+          "name": "pulling_meas"
+        },
+        {
+          "line": 230,
+          "name": "env_enters"
+        },
+        {
+          "line": 237,
+          "name": "env_leaves"
+        },
+        {
+          "line": 250,
+          "name": "turn_parts"
+        },
+        {
+          "line": 267,
+          "name": "turn_charge"
+        }
+      ],
+      "git_blob_sha1": "7f67b5ea4ec269f1915bdcb2681cf3777ff5df9f",
+      "immutable_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Push/SECTOR_MEASURE/Oriented.lean",
+      "path": "YM/Push/SECTOR_MEASURE/Oriented.lean",
+      "sha256": "4b2af6bfcee8cb1e1238d486923f4479d959988d827dbe73f5c76e8ef5dd77c3"
+    },
+    {
+      "bytes": 10615,
+      "declarations": [
+        {
+          "line": 28,
+          "name": "curvature_tangent"
+        },
+        {
+          "line": 49,
+          "name": "norm_difference"
+        },
+        {
+          "line": 52,
+          "name": "sq_deficit"
+        },
+        {
+          "line": 61,
+          "name": "normal_quadratic"
+        },
+        {
+          "line": 88,
+          "name": "curvature_lower"
+        },
+        {
+          "line": 125,
+          "name": "workC_eq"
+        },
+        {
+          "line": 152,
+          "name": "workC_small"
+        },
+        {
+          "line": 168,
+          "name": "workC_large"
+        },
+        {
+          "line": 182,
+          "name": "workC_mid"
+        },
+        {
+          "line": 201,
+          "name": "ultimately_cool"
+        },
+        {
+          "line": 211,
+          "name": "answer"
+        }
+      ],
+      "git_blob_sha1": "62d8c992a6e5e47b64e268bfb57cfc21c64de7be",
+      "immutable_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Work/E05.lean",
+      "path": "YM/Work/E05.lean",
+      "sha256": "a26769c753787ab953ce6e28476e891f80bd3c352846f264384da6953b3fe176"
+    }
+  ],
+  "research_input": "42404cfdde804e3fbac854066dbb43e9c1c7cae3",
+  "schema": "october-ym-physical-suppliers-source-v1",
+  "scope": "Files directly read or cited for this bounded physical-supplier reconstruction; not the entire source dependency closure.",
+  "source_review_commit": "b379615f559643d30b49fb2e05e1efb83d755fc8",
+  "standalone_source_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464"
+}

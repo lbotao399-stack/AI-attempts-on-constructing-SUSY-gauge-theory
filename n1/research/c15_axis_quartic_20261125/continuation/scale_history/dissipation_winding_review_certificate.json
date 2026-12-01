@@ -1,0 +1,100 @@
+{
+  "status": "PASS",
+  "reviewer": "ChatGPT GPT-6 Astra Pro; quartic_full_space_review",
+  "scope": "Exact complete cochain identities over formal integer deck translations; no spectral sampling or nonlinear inference.",
+  "holonomy_scope": "Identities precede substitution of the commuting unitary adjoint holonomies of any flat periodic connection; every original fine edge and every occurrence is retained.",
+  "quotients": [
+    {
+      "coarse_periods": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fine_periods": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "complete_paths_at_distinct_lifted_roots": 1296,
+      "coarse_plaquette_rows": 6,
+      "nonzero_formal_winding_rows": 6,
+      "rows_zero_only_after_trivial_holonomy_substitution": 6,
+      "filling_occurrences": 4374,
+      "selected_strip_occurrences": 18,
+      "original_fine_plaquette_columns": 486,
+      "column_occurrence_multiplicity": 9,
+      "maximum_outgoing_edge_charge": 3,
+      "winding_directions_checked": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "coarse_periods": [
+        1,
+        2,
+        1,
+        2
+      ],
+      "fine_periods": [
+        3,
+        6,
+        3,
+        6
+      ],
+      "complete_paths_at_distinct_lifted_roots": 4212,
+      "coarse_plaquette_rows": 24,
+      "nonzero_formal_winding_rows": 24,
+      "rows_zero_only_after_trivial_holonomy_substitution": 4,
+      "filling_occurrences": 17496,
+      "selected_strip_occurrences": 72,
+      "original_fine_plaquette_columns": 1944,
+      "column_occurrence_multiplicity": 9,
+      "maximum_outgoing_edge_charge": 3,
+      "winding_directions_checked": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "coarse_periods": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "fine_periods": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "complete_paths_at_distinct_lifted_roots": 12960,
+      "coarse_plaquette_rows": 96,
+      "nonzero_formal_winding_rows": 96,
+      "rows_zero_only_after_trivial_holonomy_substitution": 0,
+      "filling_occurrences": 69984,
+      "selected_strip_occurrences": 288,
+      "original_fine_plaquette_columns": 7776,
+      "column_occurrence_multiplicity": 9,
+      "maximum_outgoing_edge_charge": 3,
+      "winding_directions_checked": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  ],
+  "total_coarse_curl_rows": 126,
+  "total_filling_occurrences": 91854,
+  "source_normalizer_bound": "kappa >= 3*g^2/8 - g^4 >= 5*g^2/16 for 0 < g <= 1/4",
+  "actual_scalar_weight_inverse_bound": "4844652837",
+  "script_git_blob": "1e1b8c58d14d71be678c0726587f860549eb0285"
+}

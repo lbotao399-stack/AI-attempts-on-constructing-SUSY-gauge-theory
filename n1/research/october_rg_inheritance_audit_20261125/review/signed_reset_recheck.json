@@ -1,0 +1,11 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, upstream_audit agent",
+  "command": "python3 verify_signed_reset.py --output <temporary-review-path>",
+  "exit_code": 0,
+  "stored_certificate_reproduced_exactly": true,
+  "script_sha256": "3a3b5e7c895197aa8373a7f90ab21f4b655875c49c0d3a7bb351eb94fb842730",
+  "note_sha256": "051734987fb514c568c4c617607f04b6ebd8a40bf91506137a4516c0fbe9e923",
+  "certificate_sha256": "3733ad1d59a838f8b0c62afd91da81adc36d1add974e0834918041505560d70f",
+  "scope": "Finite auxiliary rational checks; no kernel proof of logarithmic transfer or physical hypotheses",
+  "subsequent_note_change_verified": "Only scalar L1 contraction changed to Banach-valued L1 contraction; reverse-replacement reproduces previous reviewed SHA256 fbf9c527444734312b0f44cfad7a32babad074d693a8f85b2ee88547595a8a61. No verifier change or repeated finite tests."
+}

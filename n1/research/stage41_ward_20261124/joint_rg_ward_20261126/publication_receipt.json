@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-26",
+  "timezone": "Asia/Shanghai",
+  "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "pull_request": 164,
+  "human_operator": "Li Botao",
+  "ai_system": "ChatGPT, GPT-6 Astra Pro",
+  "task_id": "stage41-ward-20261124",
+  "science_commit": "c3085e621cdbabf77a9966a3fa21bb3af83e53e6",
+  "science_tree": "a3c3b0d293468a7fc0f14d4bdde34790597268de",
+  "parent_commit": "c1d727399c8b0da79432c5fd9eed7464f4547ef2",
+  "parent_tree": "56fb134f2a38e3290de462c8c5766dd7500da817",
+  "input_preservation": {
+    "tree": "a3c3b0d293468a7fc0f14d4bdde34790597268de",
+    "inherited_blobs_preserved": 935,
+    "new_blobs_verified": 20
+  },
+  "science_manifest_sha256": "3a0421d9abfa1faf3f2978cb64b03ca1ac871296b654d9a1c691e377708d9d31",
+  "review_type": "Distinct-agent internal AI review; no human refereeing or formal verification",
+  "final_proof_sha256": "46614d3d914f661eaa646665ef7c74eed44030ea10e27046e1ea2280788b5d17",
+  "integration_review_sha256": "1743f4527dfd2e8b57acb531e9a9094b8b134561564ec1a7e436c35ce3e1f873",
+  "actual_kernel_bound": {
+    "single_link": 16,
+    "fixed_simultaneous_scalar_direction": 128,
+    "exterior_decomposition_radius": 2,
+    "coefficient_value_radii": [
+      1,
+      2
+    ],
+    "odd_contact_budget": "(66+960g^2) times displayed test-spinor cell sum, C10 only"
+  },
+  "status": {
+    "official_wilson_score": 40,
+    "operational_checklist": 37,
+    "criterion_changes": false,
+    "physical_closure_proved": false,
+    "full_susy_restoration_proved": false
+  },
+  "commands": [
+    "python3 -I -B verify_marked_clusters.py --check",
+    "python3 -I -B ward/verify_kernel_contact.py --check"
+  ],
+  "mutations": "Twenty new scientific files; integration adds this receipt and appends the signed discussion entry. No prior scientific file changed."
+}

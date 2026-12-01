@@ -1,0 +1,3 @@
+81 actual spatial plaquette characters; symmetric-difference size histogram: {6: 486, 8: 2754}
+Selected six-link pattern; A3 matching plaquette terms (i,j,dir,transport,clover slot): [(1, 2, 1, ((0, 0, 0), 0), 0), (1, 2, -1, ((2, 0, 0), 0), 1)]
+Exact quaternion Haar contraction controls: 1/4 1/8 1/24

@@ -1,0 +1,8 @@
+PASS full SU(2) matrix, ordered transport, fallback, conjugation and mass-mark identities
+PASS all 4096 twelve-source coefficients and independent complementary Pfaffian checks
+PASS retained quadratic, mixed source and complete contact covariance
+PASS all 262144 bonds and 393216 plaquettes of the actual period-16 stripe geometry
+PASS exact native residual sign and negative controls
+PASS proof, verifier, source registry and complete coefficient table hashes
+RESULT: bounded analytic first-body supplier; no physical integral, two-sided shooting or Lean build
+certificate_sha256 2c768882d1534ccceca186dd075ba5c4bc07ee7ec5e8dfa6290f3207407a4e1b

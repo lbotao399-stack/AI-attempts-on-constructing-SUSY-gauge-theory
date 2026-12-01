@@ -1,0 +1,104 @@
+{
+  "task": "cliff40-13",
+  "issue": 147,
+  "parent_issues": [
+    134,
+    120
+  ],
+  "route": "wilson_majorana",
+  "milestone": "B08",
+  "status": "bounded new coupled-response result; physical suppliers open",
+  "operator": "Li Botao",
+  "author": "ChatGPT GPT-6 Astra Pro, physical_mass",
+  "input_commit": "8a3955f7e378c1e7779e4e9123f4a83a8ce63e84",
+  "branch": "work/134-cliff40-symmetry-curvature-mass",
+  "output_directory": "n1/research/cliff40_20261126/13/",
+  "sources": [
+    {
+      "ref": "437bce05fdfb2d49052d14d78b1ffa0555028145",
+      "path": "n1/research/team_20261124/b08/README.md",
+      "use": "Original gauge-invariant Ward mass, physical period prescription, normalization and mass response"
+    },
+    {
+      "ref": "8a3955f7e378c1e7779e4e9123f4a83a8ce63e84",
+      "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "use": "Original full Wilson defect and beta=4/g^2 normalization"
+    },
+    {
+      "ref": "17afe8b9a789252b287ff4faab11af546ad16052",
+      "path": "n1/research/october_recovery_20261125/15_majorana_block.md",
+      "blob": "e1a695158d0d8dc34b9537e7fa439afc77c68f79",
+      "use": "Lemmas1.1(e),1.2(c): exact inherited quaternionic spin identities; full original Ward-contraction reality corollary proved without a background inverse"
+    },
+    {
+      "ref": "8a3955f7e378c1e7779e4e9123f4a83a8ce63e84",
+      "path": "n1/research/stage45_curved_20261124/mass/ward_residual_and_conditioning.md",
+      "use": "Inherited fixed-bare-coupling mass residual; not claimed new"
+    },
+    {
+      "ref": "8a3955f7e378c1e7779e4e9123f4a83a8ce63e84",
+      "path": "n1/research/stage45_curved_20261124/mass/wilson_mass_normalization.md",
+      "use": "Complete actual-model source bound used in equation13"
+    },
+    {
+      "ref": "8a3955f7e378c1e7779e4e9123f4a83a8ce63e84",
+      "path": "n1/research/stage41_domain_20261125/mass/symmetry_complete_ward_counterexample.md",
+      "use": "Determinant obstruction retained"
+    },
+    {
+      "ref": "cfdabc5d342474f46eaf425c24367afaa7c2d2e3",
+      "path": "n1/research/october_recovery_20261125/ROUTE.md",
+      "use": "Terminal beta_0 and mu_0 target; no physical matching silently assumed"
+    },
+    {
+      "ref": "cfdabc5d342474f46eaf425c24367afaa7c2d2e3",
+      "path": "n1/research/october_recovery_20261125/14_coupled_shooting.md",
+      "use": "Coupled shooting missing mass-condition identification"
+    },
+    {
+      "ref": "b1ad828db63243a62941cc7416fe970710ffc654",
+      "path": "n1/milestones/catalog.md",
+      "use": "Frozen B08 acceptance; no revision"
+    }
+  ],
+  "new_proved_statements": [
+    "Reality of all six original Ward contractions and their defined quotient by the full oriented Berezin change of variables, as a corollary of N15 spin identities",
+    "Full mixed gauge/mass source-mark formula and explicit beta derivative of the cubic Wilson defect",
+    "Exact physical Ward response at fixed output gauge coupling, with gauge-action and coupling-contact insertions",
+    "Jacobian ratio from original bare parameters to output physical-mass response",
+    "Complete transported-source matching identity retaining current mixing and all interactions",
+    "Conditional unique zero and displacement in output-mass coordinate with original physical normalization"
+  ],
+  "finite_verification": {
+    "commands": [
+      "python3 -I -B n1/research/cliff40_20261126/13/verify_coupled_response.py --write",
+      "python3 -I -B n1/research/cliff40_20261126/13/verify_coupled_response.py --check"
+    ],
+    "python_dependencies": "Python standard library; SymPy 1.14.0",
+    "status": "PASS",
+    "mixed_jet_checks": 55296,
+    "independent_mass_mark_checks": 18432,
+    "normalized_mixed_checks": 6144,
+    "auxiliary_scope": "Full twelve-generator compact SU(2) class integral at beta=0, not four-dimensional Wilson theory",
+    "exact_coefficient_sha256": "16fde45d2aa23d3475deb1dd49ae00a089a19818d552a6948c1d9994e11388ff",
+    "clifford_product_checks": 16,
+    "original_complete_source_rows": 3,
+    "independent_real_curvature_coefficients": 18,
+    "original_spin_contraction_checks": 2,
+    "reality_sign_negative_controls": 2
+  },
+  "open_estimates": [
+    "Physical determinant conditioning on the actual shifted thermal window",
+    "Relative mixed-source estimate18 or comparison17",
+    "Full transported Ward matching bounds22 with the original N*mfrak physical normalization",
+    "Global admitted coordinate domain and trajectory construction (task16)"
+  ],
+  "excluded_claims": [
+    "No Issue147 or B08 closure",
+    "No score change",
+    "No changed physical source or mass normalization",
+    "No Lean verification",
+    "No external human review"
+  ],
+  "review": "independent_curvature_agent_review.md: separately tasked GPT-6 Astra Pro determinant_curvature agent; see exact reviewed hashes and scope there; internal same-family AI review, not external human review"
+}

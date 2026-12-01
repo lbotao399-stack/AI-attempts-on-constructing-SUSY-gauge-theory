@@ -1,0 +1,5 @@
+Same-eigenvalue C gamma0 blocks zero; opposite blocks full rank.
+Physical color-epsilon O_T, exterior coefficients by number of P+ legs: {0: 0, 1: 36, 2: 36, 3: 0}
+First coefficient: ((0, (0, 5, 11)), 4)
+O_T on local spin-singlet pair: exactly zero (four spin rows).
+O_T on parallel-transported separated pair (at link identity), exact nonzero coordinate per spin: [((0, 3, 10), -2), ((0, 2, 10), -4), ((0, 2, 10), -4), ((0, 3, 10), -2)]

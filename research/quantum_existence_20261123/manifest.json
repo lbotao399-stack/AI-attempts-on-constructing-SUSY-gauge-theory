@@ -1,0 +1,41 @@
+{
+  "base_commit": "8e7332351ab84375cbb64908822373ab64acbc9d",
+  "base_pull_request": 2,
+  "replay": "python3 -B research/quantum_existence_20261123/verify.py",
+  "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "results": {
+    "adjoint_anomaly_traces": 27,
+    "compact_finite_volume_supersymmetry": "proved for specified Hamiltonian",
+    "compact_infinite_spatial_volume": "proved at fixed lattice spacing",
+    "dobrushin_row_sum_at_kappa_1_over_16": "less than 3/4",
+    "independent_plaquette_force_entries": 12,
+    "n1_first_beta_coefficient": 6,
+    "native_four_dimensional_quantum_existence": "not established",
+    "nonabelian_lattice_force_entries": 576,
+    "relativistic_continuum_limit": "not established",
+    "runner_passed": true,
+    "runner_scripts": 5,
+    "scalar_gap_at_kappa_1_over_16": "at least 1/8",
+    "symbolic_curvature_entries": 18,
+    "trace_pair_and_induced_shell_normalization": "both zero"
+  },
+  "runtime": {
+    "python": "3.12.14",
+    "sympy": "1.14.0"
+  },
+  "scope": "separate compact Hamiltonian existence; quantum and trace-sector steps for the original target; no nonperturbative relativistic Yang-Mills continuum theorem",
+  "sha256": {
+    "README.md": "2ee4823d832a04390a76438b56b2bdc941c97fb97a2e19b8695d74f218a649c5",
+    "compact_hamiltonian_exists.md": "5861cfb6bfe7bda8046a8e2865c52588c2827793043216e1f4cefbc8aa712f71",
+    "compact_lattice.py": "ac54c50a1a2f71c69f05f2e21e1718a58ad5c18aac7e839ef1f3b7b83f982faa",
+    "compact_link_checks.py": "5101c1e0435363619010026e7d4c659e4f793947b7e33b55e0f84d75febc44ee",
+    "independent_matrix_audit.py": "2b3f768b8f4cd87bacd9ce0434d36b9181e8e556b761cc52e667c0014c0c0ef6",
+    "one_loop_blocking.py": "b11b77cc29dcf05e857ee8804835b75e7c7dbec50636158520e57002664e7c69",
+    "quantum_blocking.md": "980ef41176eabff0de94a5201d73e89f70e1d94d5ea2ca6a3bd3f2cd28c22781",
+    "trace_sector_checks.py": "1a040283bf324b7f4e7f07702b327562c2aa66ae74c15210067356a52af40574",
+    "trace_sector_obstruction.md": "f05f6fcaad6201ffccff55a4d6bf47211c13bf2a56d27b28ff6cc61b125a2f0e",
+    "verification.txt": "f60673fb9a0ca2cf487581b62bcd73455199e9a411e5b8edc3cde248f66720a0",
+    "verify.py": "22e587839901b2b9c09050364d75d58644b61b8d8a42659f743bf492a34c88c2"
+  },
+  "upstream_main_commit": "8cdb84423c3887104d2c60609cea53cc4a604908"
+}

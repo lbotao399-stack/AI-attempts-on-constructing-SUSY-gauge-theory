@@ -1,0 +1,1989 @@
+{
+ "seed": 20261125,
+ "numpy": "2.2.6",
+ "python": "3.13.2",
+ "R1 spin algebra": {
+  "C_real_antisymmetric": true,
+  "C^2=-1": true,
+  "C_gamma_C^-1=-gamma^T": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "gamma5=-sigma1x1": true,
+  "C_gamma5=gamma5_C": true,
+  "B=-1xeps": true,
+  "B_real_orthogonal": true,
+  "B^2=-1": true,
+  "B_gamma_B^-1=conj_gamma": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "B^T_C_B=C": true,
+  "det_B": 1.0,
+  "Pf_C4": -1.0,
+  "Pf(1_3 x C)": -1.0,
+  "commutant_dimension": 1
+ },
+ "R2 the map J": {
+  "J(FG)-J(F)J(G), relative": 1.8043868149692757e-15,
+  "reversed variant: Jr(FG)-Jr(G)Jr(F), relative": 3.069029839744893e-15,
+  "reversed variant: Jr(FG)-Jr(F)Jr(G), relative (not an automorphism)": 1.5118098626395782,
+  "J(Omega_A) - Omega_{B^T conj(A) B}, random A": 0.0,
+  "J(cF)-conj(c)J(F)": 0.0,
+  "J(J(F))-parity(F)": 0.0,
+  "J(J(F))-F (odd part present)": 7.8174888458527825,
+  "int J(F) - det(B) conj(int F)": 0.0,
+  "det B_f (12 generators)": 1.0,
+  "int dpsi J(F) - J_c(int dpsi F)": 0.0
+ },
+ "R3/R4/S1 one site, 12 generators": {
+  "one-site links orthogonal": 4.440892098500626e-16,
+  "C_f D_W antisymmetric": 0.0,
+  "conj(D_W) - B D_W B^-1": 0.0,
+  "D_W^dagger - gamma5 D_W gamma5": 0.0,
+  "C_f Q^TQ antisymmetric": 0.0,
+  "J(Omega_{C D_W}) - Omega_{C D_W}": 0.0,
+  "J(Omega_{C Q^TQ}) - Omega_{C Q^TQ}": 0.0,
+  "reversed variant: Jr(Omega) + Omega": 0.0,
+  "control: complex mass, J(Omega) - Omega": 0.1,
+  "int e^{-Omega_{CM}} - Pf(CM), relative": 9.632655314644157e-16,
+  "Pf(CM)/Pf(C) phase": [
+   6609.251947290748,
+   -4.763572022308789e-16
+  ],
+  "lambda_min Re M (one site)": 1.6619804178141924,
+  "Gamma = ||M^-1||^{1/2}": 0.7624074262834424,
+  "R4/S1 random J-invariant quartics": [
+   {
+    "|W|_Gamma": 0.2,
+    "<e^-W>": [
+     1.000567124776926,
+     9.690343464328697e-21
+    ],
+    "|Im|/|.|": 9.684850945396726e-21,
+    "control non-invariant W0: |Im|/|.|": 4.275470147072109e-05,
+    "|<e^-W>-1|": 0.000567124776926109,
+    "bound e^{|W|}-1": 0.22140275816016985
+   },
+   {
+    "|W|_Gamma": 0.5,
+    "<e^-W>": [
+     1.0014257990298558,
+     -1.4445811405325673e-19
+    ],
+    "|Im|/|.|": 1.4425243906558269e-19,
+    "control non-invariant W0: |Im|/|.|": 0.0019111889423557558,
+    "|<e^-W>-1|": 0.0014257990298558454,
+    "bound e^{|W|}-1": 0.6487212707001282
+   },
+   {
+    "|W|_Gamma": 1.0,
+    "<e^-W>": [
+     1.0243255345309443,
+     2.0790605354692202e-19
+    ],
+    "|Im|/|.|": 2.0296873068006223e-19,
+    "control non-invariant W0: |Im|/|.|": 0.008043247742020612,
+    "|<e^-W>-1|": 0.024325534530944326,
+    "bound e^{|W|}-1": 1.718281828459045
+   },
+   {
+    "|W|_Gamma": 3.0,
+    "<e^-W>": [
+     1.0230161077762279,
+     -1.5848081944852137e-18
+    ],
+    "|Im|/|.|": 1.549152728328175e-18,
+    "control non-invariant W0: |Im|/|.|": 0.0775911786948927,
+    "|<e^-W>-1|": 0.023016107776227868,
+    "bound e^{|W|}-1": 19.085536923187668
+   }
+  ],
+  "S1 Wick and Gram, all 4096 monomials": [
+   {
+    "case": "D_W(0.1) + Q^TQ, one site, adjoint Haar links",
+    "Gamma^2 = ||M^-1||": 0.5812650836521426,
+    "max |<psi_I> - Pf(S_II)|": 1.3878397658136742e-16,
+    "max_{|I|>=2} |<psi_I>| / Gamma^|I|": 0.6503726775155213,
+    "max_{|I|>=2} |<psi_I>| / prod_i ||M^-1 C^-1 e_i||^(1/2)": 0.8819116341389979,
+    "max |<psi_I>|, |I| odd": 0.0
+   },
+   {
+    "case": "random complex C M (no reality)",
+    "Gamma^2 = ||M^-1||": 3.0257029678862812,
+    "max |<psi_I> - Pf(S_II)|": 1.1226435567921847e-15,
+    "max_{|I|>=2} |<psi_I>| / Gamma^|I|": 0.3517106361719093,
+    "max_{|I|>=2} |<psi_I>| / prod_i ||M^-1 C^-1 e_i||^(1/2)": 0.6895123332965368,
+    "max |<psi_I>|, |I| odd": 0.0
+   }
+  ]
+ },
+ "S2 4D lattices, N15 block map": [
+  {
+   "shape": [
+    3,
+    3,
+    3,
+    3
+   ],
+   "seam": [
+    0,
+    1
+   ],
+   "field": "haar",
+   "m": 0.05,
+   "a": 1.0,
+   "dim": 972,
+   "lambda_min(Re M)": 1.4224207843811307,
+   "m + gamma_{3,a}": 0.06851851851851852,
+   "||M^-1||": 0.6191844442938662,
+   "1/(m+gamma)": 14.594594594594595,
+   "C_f M antisymmetric": 0.0,
+   "conj(M) - B M B^-1": 0.0,
+   "M^dagger - gamma5 M gamma5": 0.0,
+   "phase Pf(C_f M)/Pf(C_f)": [
+    1.0,
+    5.162703381655097e-18
+   ],
+   "log Pf(C_f M)/Pf(C_f) - (1/2) log det M": -4.547473508864641e-13,
+   "max |Pf(S_II)| / ||M^-1||^(|I|/2) (280 random I, |I|<=16)": 0.029829226023208293,
+   "lambda_min(Re D' - S_H)": 0.021558251932639435,
+   "lambda_min(Re D')": 0.864970960157068,
+   "a m/(a+m)": 0.047619047619047616
+  },
+  {
+   "shape": [
+    3,
+    3,
+    3,
+    3
+   ],
+   "seam": [
+    0,
+    1
+   ],
+   "field": "haar",
+   "m": -0.005,
+   "a": 0.01,
+   "dim": 972,
+   "lambda_min(Re M)": 1.3582532277948751,
+   "m + gamma_{3,a}": 0.005,
+   "||M^-1||": 0.6430442246741717,
+   "1/(m+gamma)": 200.0,
+   "C_f M antisymmetric": 0.0,
+   "conj(M) - B M B^-1": 0.0,
+   "M^dagger - gamma5 M gamma5": 0.0,
+   "phase Pf(C_f M)/Pf(C_f)": [
+    0.9999999999999978,
+    -1.8080797565185833e-17
+   ],
+   "log Pf(C_f M)/Pf(C_f) - (1/2) log det M": 9.094947017729282e-13,
+   "max |Pf(S_II)| / ||M^-1||^(|I|/2) (280 random I, |I|<=16)": 0.015550606271222582,
+   "lambda_min(Re D' - S_H)": 3.0841368318905384e-06,
+   "lambda_min(Re D')": 0.009984046764674018,
+   "a m/(a+m)": null
+  },
+  {
+   "shape": [
+    3,
+    3,
+    3,
+    3
+   ],
+   "seam": [
+    0,
+    1
+   ],
+   "field": "haar",
+   "m": -0.01,
+   "a": 1.0,
+   "dim": 972,
+   "lambda_min(Re M)": 1.3624207843811273,
+   "m + gamma_{3,a}": 0.008518518518518517,
+   "||M^-1||": 0.6414533583122539,
+   "1/(m+gamma)": 117.39130434782611,
+   "C_f M antisymmetric": 0.0,
+   "conj(M) - B M B^-1": 0.0,
+   "M^dagger - gamma5 M gamma5": 0.0,
+   "phase Pf(C_f M)/Pf(C_f)": [
+    0.9999999999999979,
+    7.788987490930962e-18
+   ],
+   "log Pf(C_f M)/Pf(C_f) - (1/2) log det M": -6.821210263296962e-13,
+   "max |Pf(S_II)| / ||M^-1||^(|I|/2) (280 random I, |I|<=16)": 0.01280626065870103,
+   "lambda_min(Re D' - S_H)": 0.023075051176737593,
+   "lambda_min(Re D')": 0.8619518756587566,
+   "a m/(a+m)": null
+  },
+  {
+   "shape": [
+    3,
+    3,
+    3,
+    3
+   ],
+   "seam": [
+    0,
+    1
+   ],
+   "field": "haar",
+   "m": 0.2,
+   "a": 1.0,
+   "dim": 972,
+   "lambda_min(Re M)": 1.5724207843811318,
+   "m + gamma_{3,a}": 0.21851851851851853,
+   "||M^-1||": 0.5695199968170159,
+   "1/(m+gamma)": 4.576271186440677,
+   "C_f M antisymmetric": 0.0,
+   "conj(M) - B M B^-1": 0.0,
+   "M^dagger - gamma5 M gamma5": 0.0,
+   "phase Pf(C_f M)/Pf(C_f)": [
+    0.9999999999999996,
+    3.653489395613571e-18
+   ],
+   "log Pf(C_f M)/Pf(C_f) - (1/2) log det M": -5.684341886080801e-13,
+   "max |Pf(S_II)| / ||M^-1||^(|I|/2) (280 random I, |I|<=16)": 0.02879100250465212,
+   "lambda_min(Re D' - S_H)": 0.01831832275808492,
+   "lambda_min(Re D')": 0.8719720582773078,
+   "a m/(a+m)": 0.16666666666666669
+  },
+  {
+   "shape": [
+    3,
+    3,
+    3,
+    3
+   ],
+   "seam": [
+    0,
+    1
+   ],
+   "field": "near_identity",
+   "m": 0.05,
+   "a": 1.0,
+   "dim": 972,
+   "lambda_min(Re M)": 0.6519372061305229,
+   "m + gamma_{3,a}": 0.06851851851851852,
+   "||M^-1||": 1.043030665330488,
+   "1/(m+gamma)": 14.594594594594595,
+   "C_f M antisymmetric": 0.0,
+   "conj(M) - B M B^-1": 0.0,
+   "M^dagger - gamma5 M gamma5": 0.0,
+   "phase Pf(C_f M)/Pf(C_f)": [
+    0.9999999999999996,
+    5.548554379918881e-18
+   ],
+   "log Pf(C_f M)/Pf(C_f) - (1/2) log det M": 2.2737367544323206e-13,
+   "max |Pf(S_II)| / ||M^-1||^(|I|/2) (280 random I, |I|<=16)": 0.02742038759051599,
+   "lambda_min(Re D' - S_H)": 0.19829672632739445,
+   "lambda_min(Re D')": 0.6594347930221895,
+   "a m/(a+m)": 0.047619047619047616
+  },
+  {
+   "shape": [
+    3,
+    3,
+    3,
+    3
+   ],
+   "seam": [
+    0,
+    1
+   ],
+   "field": "near_identity",
+   "m": -0.005,
+   "a": 0.01,
+   "dim": 972,
+   "lambda_min(Re M)": 0.5647386586579859,
+   "m + gamma_{3,a}": 0.005,
+   "||M^-1||": 1.0365875358224395,
+   "1/(m+gamma)": 200.0,
+   "C_f M antisymmetric": 0.0,
+   "conj(M) - B M B^-1": 0.0,
+   "M^dagger - gamma5 M gamma5": 0.0,
+   "phase Pf(C_f M)/Pf(C_f)": [
+    0.999999999999994,
+    8.581500614814106e-18
+   ],
+   "log Pf(C_f M)/Pf(C_f) - (1/2) log det M": -4.547473508864641e-13,
+   "max |Pf(S_II)| / ||M^-1||^(|I|/2) (280 random I, |I|<=16)": 0.01406952905149575,
+   "lambda_min(Re D' - S_H)": 7.388807190761817e-05,
+   "lambda_min(Re D')": 0.009949404756443899,
+   "a m/(a+m)": null
+  },
+  {
+   "shape": [
+    3,
+    3,
+    3,
+    3
+   ],
+   "seam": [
+    0,
+    1
+   ],
+   "field": "near_identity",
+   "m": -0.01,
+   "a": 1.0,
+   "dim": 972,
+   "lambda_min(Re M)": 0.5919372061305341,
+   "m + gamma_{3,a}": 0.008518518518518517,
+   "||M^-1||": 1.0959903659204655,
+   "1/(m+gamma)": 117.39130434782611,
+   "C_f M antisymmetric": 0.0,
+   "conj(M) - B M B^-1": 0.0,
+   "M^dagger - gamma5 M gamma5": 0.0,
+   "phase Pf(C_f M)/Pf(C_f)": [
+    0.999999999999996,
+    6.783467660866982e-18
+   ],
+   "log Pf(C_f M)/Pf(C_f) - (1/2) log det M": -7.958078640513122e-13,
+   "max |Pf(S_II)| / ||M^-1||^(|I|/2) (280 random I, |I|<=16)": 0.010535272619841201,
+   "lambda_min(Re D' - S_H)": 0.22339799145131228,
+   "lambda_min(Re D')": 0.661707732991785,
+   "a m/(a+m)": null
+  },
+  {
+   "shape": [
+    3,
+    3,
+    3,
+    3
+   ],
+   "seam": [
+    0,
+    1
+   ],
+   "field": "near_identity",
+   "m": 0.2,
+   "a": 1.0,
+   "dim": 972,
+   "lambda_min(Re M)": 0.8019372061305355,
+   "m + gamma_{3,a}": 0.21851851851851853,
+   "||M^-1||": 0.9268818081594585,
+   "1/(m+gamma)": 4.576271186440677,
+   "C_f M antisymmetric": 0.0,
+   "conj(M) - B M B^-1": 0.0,
+   "M^dagger - gamma5 M gamma5": 0.0,
+   "phase Pf(C_f M)/Pf(C_f)": [
+    0.9999999999999976,
+    -1.0291368154004303e-17
+   ],
+   "log Pf(C_f M)/Pf(C_f) - (1/2) log det M": 9.094947017729282e-13,
+   "max |Pf(S_II)| / ||M^-1||^(|I|/2) (280 random I, |I|<=16)": 0.03409506736811498,
+   "lambda_min(Re D' - S_H)": 0.14944493509106205,
+   "lambda_min(Re D')": 0.6595380553274137,
+   "a m/(a+m)": 0.16666666666666669
+  },
+  {
+   "shape": [
+    3,
+    3,
+    3,
+    3
+   ],
+   "seam": null,
+   "field": "identity",
+   "m": 0.05,
+   "a": 1.0,
+   "dim": 972,
+   "lambda_min(Re M)": 1.0499999999999898,
+   "m + gamma_{3,a}": 0.06851851851851852,
+   "||M^-1||": 0.9523809523809529,
+   "1/(m+gamma)": 14.594594594594595,
+   "C_f M antisymmetric": 0.0,
+   "conj(M) - B M B^-1": 0.0,
+   "M^dagger - gamma5 M gamma5": 0.0,
+   "phase Pf(C_f M)/Pf(C_f)": [
+    0.9999999999999977,
+    -1.4650994571516768e-19
+   ],
+   "log Pf(C_f M)/Pf(C_f) - (1/2) log det M": -1.9326762412674725e-12,
+   "max |Pf(S_II)| / ||M^-1||^(|I|/2) (280 random I, |I|<=16)": 0.040051830247069035,
+   "lambda_min(Re D' - S_H)": -2.5379063548790215e-16,
+   "lambda_min(Re D')": 0.04761904761904841,
+   "a m/(a+m)": 0.047619047619047616
+  },
+  {
+   "shape": [
+    3,
+    3,
+    3,
+    3
+   ],
+   "seam": null,
+   "field": "identity",
+   "m": -0.005,
+   "a": 0.01,
+   "dim": 972,
+   "lambda_min(Re M)": 0.004999999999987399,
+   "m + gamma_{3,a}": 0.005,
+   "||M^-1||": 199.99999999995725,
+   "1/(m+gamma)": 200.0,
+   "C_f M antisymmetric": 0.0,
+   "conj(M) - B M B^-1": 0.0,
+   "M^dagger - gamma5 M gamma5": 0.0,
+   "phase Pf(C_f M)/Pf(C_f)": [
+    0.999999999999991,
+    -4.514990124837723e-16
+   ],
+   "log Pf(C_f M)/Pf(C_f) - (1/2) log det M": 3.410605131648481e-13,
+   "max |Pf(S_II)| / ||M^-1||^(|I|/2) (280 random I, |I|<=16)": 0.012480749730846724,
+   "lambda_min(Re D' - S_H)": 4.488474223828018e-15,
+   "lambda_min(Re D')": -0.009999999999995766,
+   "a m/(a+m)": null
+  },
+  {
+   "shape": [
+    3,
+    3,
+    3,
+    3
+   ],
+   "seam": null,
+   "field": "identity",
+   "m": -0.01,
+   "a": 1.0,
+   "dim": 972,
+   "lambda_min(Re M)": 0.9899999999999891,
+   "m + gamma_{3,a}": 0.008518518518518517,
+   "||M^-1||": 1.0101010101010122,
+   "1/(m+gamma)": 117.39130434782611,
+   "C_f M antisymmetric": 0.0,
+   "conj(M) - B M B^-1": 0.0,
+   "M^dagger - gamma5 M gamma5": 0.0,
+   "phase Pf(C_f M)/Pf(C_f)": [
+    0.999999999999993,
+    4.9125454803645526e-18
+   ],
+   "log Pf(C_f M)/Pf(C_f) - (1/2) log det M": -1.4779288903810084e-12,
+   "max |Pf(S_II)| / ||M^-1||^(|I|/2) (280 random I, |I|<=16)": 0.02139890529151318,
+   "lambda_min(Re D' - S_H)": -1.1135240549558164e-15,
+   "lambda_min(Re D')": -0.010101010101009725,
+   "a m/(a+m)": null
+  },
+  {
+   "shape": [
+    3,
+    3,
+    3,
+    3
+   ],
+   "seam": null,
+   "field": "identity",
+   "m": 0.2,
+   "a": 1.0,
+   "dim": 972,
+   "lambda_min(Re M)": 1.1999999999999913,
+   "m + gamma_{3,a}": 0.21851851851851853,
+   "||M^-1||": 0.8333333333333336,
+   "1/(m+gamma)": 4.576271186440677,
+   "C_f M antisymmetric": 0.0,
+   "conj(M) - B M B^-1": 0.0,
+   "M^dagger - gamma5 M gamma5": 0.0,
+   "phase Pf(C_f M)/Pf(C_f)": [
+    0.9999999999999993,
+    -5.333780302992643e-19
+   ],
+   "log Pf(C_f M)/Pf(C_f) - (1/2) log det M": -1.8189894035458565e-12,
+   "max |Pf(S_II)| / ||M^-1||^(|I|/2) (280 random I, |I|<=16)": 0.29161905360347196,
+   "lambda_min(Re D' - S_H)": 5.772411919080439e-16,
+   "lambda_min(Re D')": 0.1666666666666664,
+   "a m/(a+m)": 0.16666666666666669
+  },
+  {
+   "shape": [
+    6,
+    3,
+    3,
+    3
+   ],
+   "seam": [
+    0,
+    5
+   ],
+   "field": "haar",
+   "m": 0.05,
+   "a": 1.0,
+   "dim": 1944,
+   "lambda_min(Re M)": 1.4785140279526858,
+   "m + gamma_{3,a}": 0.06851851851851852,
+   "||M^-1||": 0.5941987131147449,
+   "1/(m+gamma)": 14.594594594594595,
+   "C_f M antisymmetric": 0.0,
+   "conj(M) - B M B^-1": 0.0,
+   "M^dagger - gamma5 M gamma5": 0.0,
+   "phase Pf(C_f M)/Pf(C_f)": [
+    0.9999999999999979,
+    -4.520303535679421e-18
+   ],
+   "log Pf(C_f M)/Pf(C_f) - (1/2) log det M": -1.5916157281026244e-12,
+   "max |Pf(S_II)| / ||M^-1||^(|I|/2) (280 random I, |I|<=16)": 0.08165261309817184,
+   "lambda_min(Re D' - S_H)": 0.020777832068952267,
+   "lambda_min(Re D')": 0.8455913557195676,
+   "a m/(a+m)": 0.047619047619047616
+  }
+ ],
+ "S3 rooted-norm counterexample": {
+  "mu": 1.0,
+  "w": 0.2,
+  "rows": [
+   {
+    "V": 1,
+    "<e^-W>": [
+     1.2,
+     -0.0
+    ],
+    "(1+w/mu^2)^V": 1.2,
+    "|<e^-W>-1|": 0.19999999999999996,
+    "rooted ||W||_h": 0.2,
+    "e^{rooted}-1": 0.22140275816016985,
+    "global |W|_h": 0.2,
+    "e^{global}-1": 0.22140275816016985
+   },
+   {
+    "V": 2,
+    "<e^-W>": [
+     1.44,
+     0.0
+    ],
+    "(1+w/mu^2)^V": 1.44,
+    "|<e^-W>-1|": 0.43999999999999995,
+    "rooted ||W||_h": 0.2,
+    "e^{rooted}-1": 0.22140275816016985,
+    "global |W|_h": 0.4,
+    "e^{global}-1": 0.49182469764127035
+   },
+   {
+    "V": 3,
+    "<e^-W>": [
+     1.7280000000000002,
+     -0.0
+    ],
+    "(1+w/mu^2)^V": 1.7279999999999998,
+    "|<e^-W>-1|": 0.7280000000000002,
+    "rooted ||W||_h": 0.2,
+    "e^{rooted}-1": 0.22140275816016985,
+    "global |W|_h": 0.6000000000000001,
+    "e^{global}-1": 0.8221188003905091
+   }
+  ],
+  "closed form (1+w/mu^2)^V - 1 for larger V": {
+   "4": 1.0735999999999999,
+   "8": 3.2998169599999985,
+   "16": 17.48842588950363,
+   "64": 116841.20576272637
+  }
+ },
+ "P1/C1 toy step and composition": {
+  "P1 exact step, toy (3,1,1,1) -> 1 site, colour 1": [
+   {
+    "m": 0.1,
+    "links": [
+     [
+      1.0,
+      -1.0,
+      -1.0,
+      -1.0
+     ],
+     [
+      1.0,
+      1.0,
+      -1.0,
+      -1.0
+     ],
+     [
+      1.0,
+      1.0,
+      -1.0,
+      -1.0
+     ]
+    ],
+    "lambda_min Re M": 5.241322108695825,
+    "Gamma": 0.4361324377683843,
+    "|W|_Gamma": 0.30000000000000004,
+    "rho": 0.36256795902538735,
+    "int dchi K - 1": 0.0,
+    "int dchi Y - int dpsi Z (relative)": 6.011171847111935e-16,
+    "body(Y) - rho f (relative)": 5.5013585963714944e-36,
+    "f": [
+     49436.88180915521,
+     -1.3728204048083873e-15
+    ],
+    "<e^-W>_M": [
+     0.9919212934328815,
+     -2.7544815565944716e-20
+    ],
+    "Pf(C_f M)/Pf(C_f)": 49839.52067211103,
+    "Pf(C_f)/Pf(a C_c)": 1.0,
+    "J_c(Y) - Y": 2.4775916524650136e-19,
+    "J_c(log E) - log E": 2.710505431213761e-19,
+    "conj(D1) - B D1 B^-1": 2.710505431213761e-19,
+    "W=0: Y/body - exp(-Omega_{C D'})": 1.1102230246251565e-16,
+    "exp(log E) - E": 1.9318986598191855e-36
+   },
+   {
+    "m": 0.05,
+    "links": [
+     [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     [
+      -1.0,
+      1.0,
+      1.0,
+      1.0
+     ]
+    ],
+    "lambda_min Re M": 0.5499999999999995,
+    "Gamma": 1.0670498360132807,
+    "|W|_Gamma": 0.3,
+    "rho": 0.28584225439297917,
+    "int dchi K - 1": 0.0,
+    "int dchi Y - int dpsi Z (relative)": 1.5977998393489533e-19,
+    "body(Y) - rho f (relative)": 0.0,
+    "f": [
+     10.679606268798961,
+     -7.032045469955534e-19
+    ],
+    "<e^-W>_M": [
+     0.9946208995108139,
+     -6.549136002478014e-20
+    ],
+    "Pf(C_f M)/Pf(C_f)": 10.737363626736107,
+    "Pf(C_f)/Pf(a C_c)": 1.0,
+    "J_c(Y) - Y": 5.707537429600221e-19,
+    "J_c(log E) - log E": 4.370558682921689e-19,
+    "conj(D1) - B D1 B^-1": 4.370558682921689e-19,
+    "W=0: Y/body - exp(-Omega_{C D'})": 1.1102230246251565e-16,
+    "exp(log E) - E": 6.018531076210112e-36
+   },
+   {
+    "m": -0.05,
+    "links": [
+     [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     [
+      -1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     [
+      -1.0,
+      1.0,
+      1.0,
+      1.0
+     ]
+    ],
+    "lambda_min Re M": 0.9500000000000003,
+    "Gamma": 1.0259783520851538,
+    "|W|_Gamma": 0.30000000000000004,
+    "rho": 0.20967745927747067,
+    "int dchi K - 1": 0.0,
+    "int dchi Y - int dpsi Z (relative)": 1.7302840853936855e-14,
+    "body(Y) - rho f (relative)": 3.1162931530877255e-35,
+    "f": [
+     7.3686926663082755,
+     1.2223232470991324e-18
+    ],
+    "<e^-W>_M": [
+     1.0034411952505111,
+     1.6645143929800128e-19
+    ],
+    "Pf(C_f M)/Pf(C_f)": 7.343422515625011,
+    "Pf(C_f)/Pf(a C_c)": 1.0,
+    "J_c(Y) - Y": 6.287535087863804e-17,
+    "J_c(log E) - log E": 6.245155095336132e-17,
+    "conj(D1) - B D1 B^-1": 6.245155095336132e-17,
+    "W=0: Y/body - exp(-Omega_{C D'})": 1.1102230246251565e-16,
+    "exp(log E) - E": 1.1053391495372316e-35
+   },
+   {
+    "m": 0.0,
+    "links": [
+     [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ]
+    ],
+    "lambda_min Re M": 1.0,
+    "Gamma": 0.9999999999999999,
+    "|W|_Gamma": 0.3,
+    "rho": 0.34977260498658963,
+    "int dchi K - 1": 0.0,
+    "int dchi Y - int dpsi Z (relative)": 1.907159483024614e-15,
+    "body(Y) - rho f (relative)": 0.0,
+    "f": [
+     9.064253133727886,
+     -6.66360819604958e-19
+    ],
+    "<e^-W>_M": [
+     1.0071392370808754,
+     -7.40400910672175e-20
+    ],
+    "Pf(C_f M)/Pf(C_f)": 9.000000000000007,
+    "Pf(C_f)/Pf(a C_c)": 1.0,
+    "J_c(Y) - Y": 4.267829309383112e-17,
+    "J_c(log E) - log E": 4.2500725161431774e-17,
+    "conj(D1) - B D1 B^-1": 4.2500725161431774e-17,
+    "W=0: Y/body - exp(-Omega_{C D'})": 1.6878522878781045e-16,
+    "exp(log E) - E": 4.890056499420716e-36
+   }
+  ],
+  "P1 average": {
+   "weights": [
+    0.28542572571304337,
+    0.2940533119562282,
+    0.28568915695860525,
+    0.1348318053721231
+   ],
+   "body": [
+    5117.802696279932,
+    -1.4208531024406958e-16
+   ],
+   "J_c(Z') - Z' (relative)": 2.603202406608205e-19,
+   "nu": [
+    0.9996548265528193,
+    0.00017539782616475674,
+    8.624867015997892e-05,
+    8.352695085577178e-05
+   ],
+   "body - sum p rho f (relative)": 2.776295193000497e-20
+  },
+  "C1 convolution": {
+   "Q1 row (site, colour)": [
+    0.7071067811865475,
+    -0.7071067811865475
+   ],
+   "q2": -0.9,
+   "A_2": 0.5524861878453039,
+   "int deta K2 K1 - K_comp": 1.355542290681184e-16,
+   "int dchi K_comp - 1": 3.0310013758120624e-17
+  },
+  "C1 two sub-steps": [
+   {
+    "sample": 0,
+    "rho^(1)/rho = f^(1)": 49436.88180915521,
+    "f^(1) formula": 49436.88180915521,
+    "lambda_min Re M^(2)": 1.6316383847530864,
+    "f^(2)": [
+     2.6627462975343574,
+     3.3084616341449926e-19
+    ],
+    "rho^(2)": 47727.67530624826,
+    "rho^(2) - rho^(1) f^(2) (relative)": 3.305674957597351e-35,
+    "sequential - one-shot (relative)": 6.09789501625021e-16,
+    "J_c(Y2) - Y2": 2.4849995188866123e-19,
+    "lambda_min Re M_bold (one-shot)": 4.797919720860105,
+    "f_bold": [
+     131637.87399897174,
+     -3.0138205707478404e-14
+    ],
+    "rho^(2) - rho f_bold (relative)": 6.097895016250214e-16,
+    "f^(1) f^(2) - f_bold (relative)": 6.632703736930344e-16,
+    "W=0 one-shot: Y/body - exp(-Omega_{C D'_bold})": 3.3306690738754696e-16
+   },
+   {
+    "sample": 1,
+    "rho^(1)/rho = f^(1)": 10.679606268798961,
+    "f^(1) formula": 10.679606268798961,
+    "lambda_min Re M^(2)": 1.4686572555530335,
+    "f^(2)": [
+     2.157689218643255,
+     1.6416806042936302e-19
+    ],
+    "rho^(2)": 6.586740618565299,
+    "rho^(2) - rho^(1) f^(2) (relative)": 0.0,
+    "sequential - one-shot (relative)": 5.393736089624077e-16,
+    "J_c(Y2) - Y2": 1.5217025604140634e-19,
+    "lambda_min Re M_bold (one-shot)": 0.5499999999999994,
+    "f_bold": [
+     23.043271305542447,
+     -3.994831867113918e-18
+    ],
+    "rho^(2) - rho f_bold (relative)": 2.696868910037243e-16,
+    "f^(1) f^(2) - f_bold (relative)": 3.083515583770559e-16,
+    "W=0 one-shot: Y/body - exp(-Omega_{C D'_bold})": 1.6653345369377348e-16
+   },
+   {
+    "sample": 2,
+    "rho^(1)/rho = f^(1)": 7.3686926663082755,
+    "f^(1) formula": 7.3686926663082755,
+    "lambda_min Re M^(2)": 0.7568490239788583,
+    "f^(2)": [
+     0.5725390971424043,
+     1.771585701298298e-19
+    ],
+    "rho^(2)": 0.8846008200692119,
+    "rho^(2) - rho^(1) f^(2) (relative)": 0.0,
+    "sequential - one-shot (relative)": 1.2550936877259587e-16,
+    "J_c(Y2) - Y2": 4.7067130362192584e-17,
+    "lambda_min Re M_bold (one-shot)": 0.39751381215469656,
+    "f_bold": [
+     4.2188646462879955,
+     -2.040755244563404e-20
+    ],
+    "rho^(2) - rho f_bold (relative)": 3.142633670652407e-19,
+    "f^(1) f^(2) - f_bold (relative)": 4.801439787900227e-19,
+    "W=0 one-shot: Y/body - exp(-Omega_{C D'_bold})": 5.117434254131581e-17
+   },
+   {
+    "sample": 3,
+    "rho^(1)/rho = f^(1)": 9.064253133727886,
+    "f^(1) formula": 9.064253133727886,
+    "lambda_min Re M^(2)": 0.8142830848106034,
+    "f^(2)": [
+     0.6691904365160002,
+     1.2978720548668456e-19
+    ],
+    "rho^(2)": 2.1216197163873662,
+    "rho^(2) - rho^(1) f^(2) (relative)": 1.134704967100946e-34,
+    "sequential - one-shot (relative)": 1.1774050083872483e-16,
+    "J_c(Y2) - Y2": 2.1258668566766888e-17,
+    "lambda_min Re M_bold (one-shot)": 0.4475138121546961,
+    "f_bold": [
+     6.065711511250887,
+     -1.0436642005397796e-18
+    ],
+    "rho^(2) - rho f_bold (relative)": 3.66006243533401e-19,
+    "f^(1) f^(2) - f_bold (relative)": 2.924909952527186e-19,
+    "W=0 one-shot: Y/body - exp(-Omega_{C D'_bold})": 1.2170356209924849e-17
+   }
+  ]
+ },
+ "assertions": {
+  "total": 274,
+  "passed": 274
+ },
+ "runtime_seconds": 39.6,
+ "assertion_list": [
+  [
+   "R1 C_real_antisymmetric",
+   true
+  ],
+  [
+   "R1 C^2=-1",
+   true
+  ],
+  [
+   "R1 C_gamma_C^-1=-gamma^T",
+   true
+  ],
+  [
+   "R1 gamma5=-sigma1x1",
+   true
+  ],
+  [
+   "R1 C_gamma5=gamma5_C",
+   true
+  ],
+  [
+   "R1 B=-1xeps",
+   true
+  ],
+  [
+   "R1 B_real_orthogonal",
+   true
+  ],
+  [
+   "R1 B^2=-1",
+   true
+  ],
+  [
+   "R1 B_gamma_B^-1=conj_gamma",
+   true
+  ],
+  [
+   "R1 B^T_C_B=C",
+   true
+  ],
+  [
+   "R1 det B = 1",
+   true
+  ],
+  [
+   "R1 Pf(C) = -1",
+   true
+  ],
+  [
+   "R1 Pf(1_3 x C) = -1",
+   true
+  ],
+  [
+   "R1 commutant of gammas is 1-dimensional",
+   true
+  ],
+  [
+   "R2 J(Omega_A) = Omega_{B^T conj(A) B}",
+   true
+  ],
+  [
+   "R2 J automorphism",
+   true
+  ],
+  [
+   "R2 reversed variant is an anti-automorphism",
+   true
+  ],
+  [
+   "R2 reversed variant is not an automorphism",
+   true
+  ],
+  [
+   "R2 J antilinear",
+   true
+  ],
+  [
+   "R2 J^2 = parity",
+   true
+  ],
+  [
+   "R2 J^2 != id on odd part",
+   true
+  ],
+  [
+   "R2 Berezin compatibility",
+   true
+  ],
+  [
+   "R2 partial Berezin compatibility",
+   true
+  ],
+  [
+   "R3 C D_W antisymmetric",
+   true
+  ],
+  [
+   "R3 B-reality of D_W",
+   true
+  ],
+  [
+   "R3 gamma5-hermiticity of D_W",
+   true
+  ],
+  [
+   "R3 J-invariance of psi^T C D_W psi",
+   true
+  ],
+  [
+   "R3 J-invariance of psi^T C Q^TQ psi",
+   true
+  ],
+  [
+   "R3 reversed variant flips the bilinear",
+   true
+  ],
+  [
+   "R3 control (complex mass) breaks invariance",
+   true
+  ],
+  [
+   "R4 W is J-invariant",
+   true
+  ],
+  [
+   "R4 <e^-W> real",
+   true
+  ],
+  [
+   "R4 control is not real",
+   true
+  ],
+  [
+   "S1 expectation bound",
+   true
+  ],
+  [
+   "S1 positivity under |W|_Gamma < log 2",
+   true
+  ],
+  [
+   "R4 W is J-invariant",
+   true
+  ],
+  [
+   "R4 <e^-W> real",
+   true
+  ],
+  [
+   "R4 control is not real",
+   true
+  ],
+  [
+   "S1 expectation bound",
+   true
+  ],
+  [
+   "S1 positivity under |W|_Gamma < log 2",
+   true
+  ],
+  [
+   "R4 W is J-invariant",
+   true
+  ],
+  [
+   "R4 <e^-W> real",
+   true
+  ],
+  [
+   "R4 control is not real",
+   true
+  ],
+  [
+   "S1 expectation bound",
+   true
+  ],
+  [
+   "R4 W is J-invariant",
+   true
+  ],
+  [
+   "R4 <e^-W> real",
+   true
+  ],
+  [
+   "R4 control is not real",
+   true
+  ],
+  [
+   "S1 expectation bound",
+   true
+  ],
+  [
+   "R4 Pf normalization",
+   true
+  ],
+  [
+   "R4 Pf(CM)/Pf(C) > 0",
+   true
+  ],
+  [
+   "S1 Wick formula",
+   true
+  ],
+  [
+   "S1 Gram bound",
+   true
+  ],
+  [
+   "S1 column Gram bound",
+   true
+  ],
+  [
+   "S1 odd moments vanish",
+   true
+  ],
+  [
+   "S1 Wick formula",
+   true
+  ],
+  [
+   "S1 Gram bound",
+   true
+  ],
+  [
+   "S1 column Gram bound",
+   true
+  ],
+  [
+   "S1 odd moments vanish",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) haar m=0.05 a=1.0 (Q4) gap",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) haar m=0.05 a=1.0 ||M^-1|| <= 1/(m+gamma)",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) haar m=0.05 a=1.0 reality",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) haar m=0.05 a=1.0 antisymmetry",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) haar m=0.05 a=1.0 gamma5-hermiticity",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) haar m=0.05 a=1.0 Pf ratio positive",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) haar m=0.05 a=1.0 Pf ratio = det^(1/2)",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) haar m=0.05 a=1.0 Gram bound",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) haar m=0.05 a=1.0 accretive Schur complement",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) haar m=0.05 a=1.0 Re D' >= a m/(a+m)",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) haar m=-0.005 a=0.01 (Q4) gap",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) haar m=-0.005 a=0.01 ||M^-1|| <= 1/(m+gamma)",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) haar m=-0.005 a=0.01 reality",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) haar m=-0.005 a=0.01 antisymmetry",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) haar m=-0.005 a=0.01 gamma5-hermiticity",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) haar m=-0.005 a=0.01 Pf ratio positive",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) haar m=-0.005 a=0.01 Pf ratio = det^(1/2)",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) haar m=-0.005 a=0.01 Gram bound",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) haar m=-0.005 a=0.01 accretive Schur complement",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) haar m=-0.01 a=1.0 (Q4) gap",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) haar m=-0.01 a=1.0 ||M^-1|| <= 1/(m+gamma)",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) haar m=-0.01 a=1.0 reality",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) haar m=-0.01 a=1.0 antisymmetry",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) haar m=-0.01 a=1.0 gamma5-hermiticity",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) haar m=-0.01 a=1.0 Pf ratio positive",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) haar m=-0.01 a=1.0 Pf ratio = det^(1/2)",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) haar m=-0.01 a=1.0 Gram bound",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) haar m=-0.01 a=1.0 accretive Schur complement",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) haar m=0.2 a=1.0 (Q4) gap",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) haar m=0.2 a=1.0 ||M^-1|| <= 1/(m+gamma)",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) haar m=0.2 a=1.0 reality",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) haar m=0.2 a=1.0 antisymmetry",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) haar m=0.2 a=1.0 gamma5-hermiticity",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) haar m=0.2 a=1.0 Pf ratio positive",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) haar m=0.2 a=1.0 Pf ratio = det^(1/2)",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) haar m=0.2 a=1.0 Gram bound",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) haar m=0.2 a=1.0 accretive Schur complement",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) haar m=0.2 a=1.0 Re D' >= a m/(a+m)",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) near_identity m=0.05 a=1.0 (Q4) gap",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) near_identity m=0.05 a=1.0 ||M^-1|| <= 1/(m+gamma)",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) near_identity m=0.05 a=1.0 reality",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) near_identity m=0.05 a=1.0 antisymmetry",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) near_identity m=0.05 a=1.0 gamma5-hermiticity",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) near_identity m=0.05 a=1.0 Pf ratio positive",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) near_identity m=0.05 a=1.0 Pf ratio = det^(1/2)",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) near_identity m=0.05 a=1.0 Gram bound",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) near_identity m=0.05 a=1.0 accretive Schur complement",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) near_identity m=0.05 a=1.0 Re D' >= a m/(a+m)",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) near_identity m=-0.005 a=0.01 (Q4) gap",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) near_identity m=-0.005 a=0.01 ||M^-1|| <= 1/(m+gamma)",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) near_identity m=-0.005 a=0.01 reality",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) near_identity m=-0.005 a=0.01 antisymmetry",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) near_identity m=-0.005 a=0.01 gamma5-hermiticity",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) near_identity m=-0.005 a=0.01 Pf ratio positive",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) near_identity m=-0.005 a=0.01 Pf ratio = det^(1/2)",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) near_identity m=-0.005 a=0.01 Gram bound",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) near_identity m=-0.005 a=0.01 accretive Schur complement",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) near_identity m=-0.01 a=1.0 (Q4) gap",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) near_identity m=-0.01 a=1.0 ||M^-1|| <= 1/(m+gamma)",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) near_identity m=-0.01 a=1.0 reality",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) near_identity m=-0.01 a=1.0 antisymmetry",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) near_identity m=-0.01 a=1.0 gamma5-hermiticity",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) near_identity m=-0.01 a=1.0 Pf ratio positive",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) near_identity m=-0.01 a=1.0 Pf ratio = det^(1/2)",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) near_identity m=-0.01 a=1.0 Gram bound",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) near_identity m=-0.01 a=1.0 accretive Schur complement",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) near_identity m=0.2 a=1.0 (Q4) gap",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) near_identity m=0.2 a=1.0 ||M^-1|| <= 1/(m+gamma)",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) near_identity m=0.2 a=1.0 reality",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) near_identity m=0.2 a=1.0 antisymmetry",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) near_identity m=0.2 a=1.0 gamma5-hermiticity",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) near_identity m=0.2 a=1.0 Pf ratio positive",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) near_identity m=0.2 a=1.0 Pf ratio = det^(1/2)",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) near_identity m=0.2 a=1.0 Gram bound",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) near_identity m=0.2 a=1.0 accretive Schur complement",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) near_identity m=0.2 a=1.0 Re D' >= a m/(a+m)",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) identity m=0.05 a=1.0 (Q4) gap",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) identity m=0.05 a=1.0 ||M^-1|| <= 1/(m+gamma)",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) identity m=0.05 a=1.0 reality",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) identity m=0.05 a=1.0 antisymmetry",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) identity m=0.05 a=1.0 gamma5-hermiticity",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) identity m=0.05 a=1.0 Pf ratio positive",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) identity m=0.05 a=1.0 Pf ratio = det^(1/2)",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) identity m=0.05 a=1.0 Gram bound",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) identity m=0.05 a=1.0 accretive Schur complement",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) identity m=0.05 a=1.0 Re D' >= a m/(a+m)",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) identity m=-0.005 a=0.01 (Q4) gap",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) identity m=-0.005 a=0.01 ||M^-1|| <= 1/(m+gamma)",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) identity m=-0.005 a=0.01 reality",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) identity m=-0.005 a=0.01 antisymmetry",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) identity m=-0.005 a=0.01 gamma5-hermiticity",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) identity m=-0.005 a=0.01 Pf ratio positive",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) identity m=-0.005 a=0.01 Pf ratio = det^(1/2)",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) identity m=-0.005 a=0.01 Gram bound",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) identity m=-0.005 a=0.01 accretive Schur complement",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) identity m=-0.01 a=1.0 (Q4) gap",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) identity m=-0.01 a=1.0 ||M^-1|| <= 1/(m+gamma)",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) identity m=-0.01 a=1.0 reality",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) identity m=-0.01 a=1.0 antisymmetry",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) identity m=-0.01 a=1.0 gamma5-hermiticity",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) identity m=-0.01 a=1.0 Pf ratio positive",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) identity m=-0.01 a=1.0 Pf ratio = det^(1/2)",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) identity m=-0.01 a=1.0 Gram bound",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) identity m=-0.01 a=1.0 accretive Schur complement",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) identity m=0.2 a=1.0 (Q4) gap",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) identity m=0.2 a=1.0 ||M^-1|| <= 1/(m+gamma)",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) identity m=0.2 a=1.0 reality",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) identity m=0.2 a=1.0 antisymmetry",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) identity m=0.2 a=1.0 gamma5-hermiticity",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) identity m=0.2 a=1.0 Pf ratio positive",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) identity m=0.2 a=1.0 Pf ratio = det^(1/2)",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) identity m=0.2 a=1.0 Gram bound",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) identity m=0.2 a=1.0 accretive Schur complement",
+   true
+  ],
+  [
+   "S2 (3, 3, 3, 3) identity m=0.2 a=1.0 Re D' >= a m/(a+m)",
+   true
+  ],
+  [
+   "S2 (6, 3, 3, 3) haar m=0.05 a=1.0 (Q4) gap",
+   true
+  ],
+  [
+   "S2 (6, 3, 3, 3) haar m=0.05 a=1.0 ||M^-1|| <= 1/(m+gamma)",
+   true
+  ],
+  [
+   "S2 (6, 3, 3, 3) haar m=0.05 a=1.0 reality",
+   true
+  ],
+  [
+   "S2 (6, 3, 3, 3) haar m=0.05 a=1.0 antisymmetry",
+   true
+  ],
+  [
+   "S2 (6, 3, 3, 3) haar m=0.05 a=1.0 gamma5-hermiticity",
+   true
+  ],
+  [
+   "S2 (6, 3, 3, 3) haar m=0.05 a=1.0 Pf ratio positive",
+   true
+  ],
+  [
+   "S2 (6, 3, 3, 3) haar m=0.05 a=1.0 Pf ratio = det^(1/2)",
+   true
+  ],
+  [
+   "S2 (6, 3, 3, 3) haar m=0.05 a=1.0 Gram bound",
+   true
+  ],
+  [
+   "S2 (6, 3, 3, 3) haar m=0.05 a=1.0 accretive Schur complement",
+   true
+  ],
+  [
+   "S2 (6, 3, 3, 3) haar m=0.05 a=1.0 Re D' >= a m/(a+m)",
+   true
+  ],
+  [
+   "S3 closed form V=1",
+   true
+  ],
+  [
+   "S3 global bound V=1",
+   true
+  ],
+  [
+   "S3 closed form V=2",
+   true
+  ],
+  [
+   "S3 global bound V=2",
+   true
+  ],
+  [
+   "S3 closed form V=3",
+   true
+  ],
+  [
+   "S3 global bound V=3",
+   true
+  ],
+  [
+   "S3 rooted bound violated at V=3",
+   true
+  ],
+  [
+   "P1 sample 0 (Gamma) in toy",
+   true
+  ],
+  [
+   "P1 sample 0 kernel normalized",
+   true
+  ],
+  [
+   "P1 sample 0 integral identity",
+   true
+  ],
+  [
+   "P1 sample 0 body formula",
+   true
+  ],
+  [
+   "P1 sample 0 f > 0",
+   true
+  ],
+  [
+   "P1 sample 0 Pf(C_f)/Pf(aC_c) > 0 (3 -> 1, even difference)",
+   true
+  ],
+  [
+   "P1 sample 0 output J-invariant",
+   true
+  ],
+  [
+   "P1 sample 0 log E J-invariant",
+   true
+  ],
+  [
+   "P1 sample 0 B-reality of output quadratic part",
+   true
+  ],
+  [
+   "P1 sample 0 Gaussian case D'",
+   true
+  ],
+  [
+   "P1 sample 0 exp(log E) = E",
+   true
+  ],
+  [
+   "P1 sample 1 (Gamma) in toy",
+   true
+  ],
+  [
+   "P1 sample 1 kernel normalized",
+   true
+  ],
+  [
+   "P1 sample 1 integral identity",
+   true
+  ],
+  [
+   "P1 sample 1 body formula",
+   true
+  ],
+  [
+   "P1 sample 1 f > 0",
+   true
+  ],
+  [
+   "P1 sample 1 Pf(C_f)/Pf(aC_c) > 0 (3 -> 1, even difference)",
+   true
+  ],
+  [
+   "P1 sample 1 output J-invariant",
+   true
+  ],
+  [
+   "P1 sample 1 log E J-invariant",
+   true
+  ],
+  [
+   "P1 sample 1 B-reality of output quadratic part",
+   true
+  ],
+  [
+   "P1 sample 1 Gaussian case D'",
+   true
+  ],
+  [
+   "P1 sample 1 exp(log E) = E",
+   true
+  ],
+  [
+   "P1 sample 2 (Gamma) in toy",
+   true
+  ],
+  [
+   "P1 sample 2 kernel normalized",
+   true
+  ],
+  [
+   "P1 sample 2 integral identity",
+   true
+  ],
+  [
+   "P1 sample 2 body formula",
+   true
+  ],
+  [
+   "P1 sample 2 f > 0",
+   true
+  ],
+  [
+   "P1 sample 2 Pf(C_f)/Pf(aC_c) > 0 (3 -> 1, even difference)",
+   true
+  ],
+  [
+   "P1 sample 2 output J-invariant",
+   true
+  ],
+  [
+   "P1 sample 2 log E J-invariant",
+   true
+  ],
+  [
+   "P1 sample 2 B-reality of output quadratic part",
+   true
+  ],
+  [
+   "P1 sample 2 Gaussian case D'",
+   true
+  ],
+  [
+   "P1 sample 2 exp(log E) = E",
+   true
+  ],
+  [
+   "P1 sample 3 (Gamma) in toy",
+   true
+  ],
+  [
+   "P1 sample 3 kernel normalized",
+   true
+  ],
+  [
+   "P1 sample 3 integral identity",
+   true
+  ],
+  [
+   "P1 sample 3 body formula",
+   true
+  ],
+  [
+   "P1 sample 3 f > 0",
+   true
+  ],
+  [
+   "P1 sample 3 Pf(C_f)/Pf(aC_c) > 0 (3 -> 1, even difference)",
+   true
+  ],
+  [
+   "P1 sample 3 output J-invariant",
+   true
+  ],
+  [
+   "P1 sample 3 log E J-invariant",
+   true
+  ],
+  [
+   "P1 sample 3 B-reality of output quadratic part",
+   true
+  ],
+  [
+   "P1 sample 3 Gaussian case D'",
+   true
+  ],
+  [
+   "P1 sample 3 exp(log E) = E",
+   true
+  ],
+  [
+   "P1 averaged output J-invariant",
+   true
+  ],
+  [
+   "P1 averaged body positive",
+   true
+  ],
+  [
+   "P1 averaged body = sum p rho f",
+   true
+  ],
+  [
+   "C1 convolution formula",
+   true
+  ],
+  [
+   "C1 composed kernel normalized",
+   true
+  ],
+  [
+   "C1 sample 0 one-shot body formula",
+   true
+  ],
+  [
+   "C1 sample 0 one-shot Gaussian D'",
+   true
+  ],
+  [
+   "C1 sample 0 (Gamma) one-shot",
+   true
+  ],
+  [
+   "C1 sample 0 (Gamma_2)",
+   true
+  ],
+  [
+   "C1 sample 0 body after sub-step 1 positive",
+   true
+  ],
+  [
+   "C1 sample 0 body after sub-step 2 = rho1 f2",
+   true
+  ],
+  [
+   "C1 sample 0 f2 > 0",
+   true
+  ],
+  [
+   "C1 sample 0 sequential = one-shot",
+   true
+  ],
+  [
+   "C1 sample 0 output J-invariant",
+   true
+  ],
+  [
+   "C1 sample 1 one-shot body formula",
+   true
+  ],
+  [
+   "C1 sample 1 one-shot Gaussian D'",
+   true
+  ],
+  [
+   "C1 sample 1 (Gamma) one-shot",
+   true
+  ],
+  [
+   "C1 sample 1 (Gamma_2)",
+   true
+  ],
+  [
+   "C1 sample 1 body after sub-step 1 positive",
+   true
+  ],
+  [
+   "C1 sample 1 body after sub-step 2 = rho1 f2",
+   true
+  ],
+  [
+   "C1 sample 1 f2 > 0",
+   true
+  ],
+  [
+   "C1 sample 1 sequential = one-shot",
+   true
+  ],
+  [
+   "C1 sample 1 output J-invariant",
+   true
+  ],
+  [
+   "C1 sample 2 one-shot body formula",
+   true
+  ],
+  [
+   "C1 sample 2 one-shot Gaussian D'",
+   true
+  ],
+  [
+   "C1 sample 2 (Gamma) one-shot",
+   true
+  ],
+  [
+   "C1 sample 2 (Gamma_2)",
+   true
+  ],
+  [
+   "C1 sample 2 body after sub-step 1 positive",
+   true
+  ],
+  [
+   "C1 sample 2 body after sub-step 2 = rho1 f2",
+   true
+  ],
+  [
+   "C1 sample 2 f2 > 0",
+   true
+  ],
+  [
+   "C1 sample 2 sequential = one-shot",
+   true
+  ],
+  [
+   "C1 sample 2 output J-invariant",
+   true
+  ],
+  [
+   "C1 sample 3 one-shot body formula",
+   true
+  ],
+  [
+   "C1 sample 3 one-shot Gaussian D'",
+   true
+  ],
+  [
+   "C1 sample 3 (Gamma) one-shot",
+   true
+  ],
+  [
+   "C1 sample 3 (Gamma_2)",
+   true
+  ],
+  [
+   "C1 sample 3 body after sub-step 1 positive",
+   true
+  ],
+  [
+   "C1 sample 3 body after sub-step 2 = rho1 f2",
+   true
+  ],
+  [
+   "C1 sample 3 f2 > 0",
+   true
+  ],
+  [
+   "C1 sample 3 sequential = one-shot",
+   true
+  ],
+  [
+   "C1 sample 3 output J-invariant",
+   true
+  ]
+ ]
+}

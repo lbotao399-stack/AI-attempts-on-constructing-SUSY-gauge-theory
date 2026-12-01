@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, delegated agent /root/milestone_route_audit",
+  "author": "ChatGPT, GPT-6 Astra Pro, delegated agent /root/quartic_reference_review",
+  "human_operator": "Li Botao",
+  "task_id": "C14-wilson",
+  "review_decision": "accepted at stated strict-subpole scope",
+  "mathematical_method": "Independent analytic reading and verification of the displayed inequalities; this integrity record is not a finite proof certificate.",
+  "proof": {
+    "path": "complex_mass_derivatives.md",
+    "bytes": 18075,
+    "git_blob": "07d7ec797306bae307854795da42a09ec565ec41",
+    "sha256": "6f7d853861abfe9ec69bfd1f850a108bdf4b08ffb0aede4e8abf3144470bd71a"
+  },
+  "review": {
+    "path": "review/independent_review.md",
+    "bytes": 10049,
+    "git_blob": "44eebaba8f96ed7c2814fa1a7cf78c9ef9763f71",
+    "sha256": "c435384950bd41eb1a8205febcdb2478a1fbf20b8d80d40b9bb71d3e697dfc68"
+  },
+  "author_source_manifest_at_review": {
+    "path": "source_manifest.json",
+    "bytes": 9386,
+    "git_blob": "db7227e0e09cc5cd58b1af82c2e45a0d97bc25b1",
+    "sha256": "cd9da8d1a3ad69cb3f05191d3915d17bba117ce9a2d03449c85971fd79de61c9"
+  },
+  "source_mirrors": [
+    {
+      "path": "input/critical_mass_subpole_separated_sources.md",
+      "bytes": 5444,
+      "git_blob": "d062cb9aca38896c799c9aab7014fcb0ee2d4127",
+      "sha256": "54a1f6453f35b5d7d0698aacd917da322135cd8eefc1ebed5c25caadcf386764",
+      "source_commit": "548321c0d44bf166c895ad11d69bf25978425a54",
+      "source_path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_subpole_separated_sources.md",
+      "role": "primary proof input"
+    },
+    {
+      "path": "input/critical_mass_subpole_signed_chessboard.md",
+      "bytes": 7208,
+      "git_blob": "f2f17d338387bba7ef075c905fcffe116fae9151",
+      "sha256": "7fda3c47385b0f2c214a3b1106ade02faca8e2ae7546c14739dd2bb8bc7e9e2d",
+      "source_commit": "548321c0d44bf166c895ad11d69bf25978425a54",
+      "source_path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_subpole_signed_chessboard.md",
+      "role": "primary proof input"
+    },
+    {
+      "path": "input/pr75_README.md",
+      "bytes": 15030,
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f",
+      "source_commit": "437bce05fdfb2d49052d14d78b1ffa0555028145",
+      "source_path": "n1/research/team_20261124/b08/README.md",
+      "role": "physical Ward condition and attribution"
+    },
+    {
+      "path": "input/pr93_local_mass_sources.md",
+      "bytes": 19112,
+      "git_blob": "e6b20fe67c6b3eb77cd533cd5a42bbae62d88544",
+      "sha256": "64878b8b104f2fb50bb86ee2108def0a451ca90deca360361dc779c6c8ca8119",
+      "source_commit": "0990c20ef270141628cdc9ca697c9189cbf3075d",
+      "source_path": "n1/research/intrinsic_covariance_20261125/local_mass_sources.md",
+      "role": "primary proof input"
+    },
+    {
+      "path": "input/pr93_mass_source_scope_review.md",
+      "bytes": 8773,
+      "git_blob": "982d5903b7f56336d99625e2e8771f666948e48d",
+      "sha256": "78c386120a3aba270194a95a906bed447d2f47f9e4aa32d14a0c332ed5024cf5",
+      "source_commit": "0990c20ef270141628cdc9ca697c9189cbf3075d",
+      "source_path": "n1/research/intrinsic_covariance_20261125/reviews/mass_source_scope_review.md",
+      "role": "independent review of imported input"
+    },
+    {
+      "path": "input/critical_mass_subpole_signed_chessboard_review.md",
+      "bytes": 3261,
+      "git_blob": "ac1c62074de335b7338d19a31d90f461d78eed5d",
+      "sha256": "b2de00a15953e6dc7c5fd82f0028b8c13f183597c3318b92981f710d8deab880",
+      "source_commit": "548321c0d44bf166c895ad11d69bf25978425a54",
+      "source_path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_subpole_signed_chessboard_review.md",
+      "role": "independent review of imported input"
+    },
+    {
+      "path": "input/critical_mass_subpole_separated_sources_review.md",
+      "bytes": 1877,
+      "git_blob": "955bb47b618728a0d4cc6637a9d794dd6aaecd94",
+      "sha256": "6d3b1d6cef4b03d812e4222c2cc109dcd258303a9ef1800afdc61741e26ee2ce",
+      "source_commit": "548321c0d44bf166c895ad11d69bf25978425a54",
+      "source_path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_subpole_separated_sources_review.md",
+      "role": "independent review of imported input"
+    },
+    {
+      "path": "input/pr101_ward_residual_and_conditioning.md",
+      "bytes": 13359,
+      "git_blob": "8fe9fc004ccb3df0d2483dd6ba31a15496e06bea",
+      "sha256": "6fe13c468722a9b95ca26d299ab8e86ca777e816dc3deda6c42bfb716b973f12",
+      "source_commit": "69a7af9016b7a02a9df451631da2b36521117231",
+      "source_path": "n1/research/stage45_curved_20261124/mass/ward_residual_and_conditioning.md",
+      "role": "complete residual interface"
+    },
+    {
+      "path": "input/pr80_spatial_kernel_sources.md",
+      "bytes": 26257,
+      "git_blob": "466f50ed4cc3d8a4df22689d18b2f76f1f62ad04",
+      "sha256": "e643b134cc6a5cffabf911cf457559750f7f6eb549da09f2b4000d1f45e499aa",
+      "source_commit": "516545e0043bc70a6a720ed11916fa3a50a08417",
+      "source_path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/bilocal_sources/spatial_kernel_sources.md",
+      "role": "comparison: existing scalar-source envelope"
+    }
+  ],
+  "source_mirror_count": 9,
+  "finite_lattice_or_Haar_execution": false,
+  "milestone_credit_claimed": false,
+  "author_proof_unchanged": true,
+  "receiving_interface": "Issue 104, separately owned relative-conditioning problem",
+  "mathematical_body_unchanged_after_metadata_header_correction": true,
+  "previous_mathematical_review_proof_git_blob": "81afc39ee4b8a5eb2e79961f0b8feb3bd123af16"
+}

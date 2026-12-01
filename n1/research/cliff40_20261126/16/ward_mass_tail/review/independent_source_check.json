@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/cliff_task_audit",
+  "method": "Independent byte hashing of all nine local supplier files at the registry verification paths, checking both immutable Git-blob and SHA-256 identities. The two unmerged suppliers are read from this packet upstream directory, not earlier sibling worktrees. The relevant full source declarations and proofs were read in the separate mathematical review.",
+  "all_passed": true,
+  "source_count": 9,
+  "sources": [
+    {
+      "commit": "d7bd2c16ec772371aa3fbef24efab61c61e97b0a",
+      "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "local_verification_path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "vendored_byte_identically": false,
+      "bytes": 17273,
+      "git_blob_sha1": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "commit": "d7bd2c16ec772371aa3fbef24efab61c61e97b0a",
+      "path": "n1/research/stage40_connected_20261124/extraction/full_output_finite_cutoff_extraction.md",
+      "local_verification_path": "n1/research/stage40_connected_20261124/extraction/full_output_finite_cutoff_extraction.md",
+      "vendored_byte_identically": false,
+      "bytes": 19066,
+      "git_blob_sha1": "3b701c067fb09af299a58fd8208c081eb902c5f2",
+      "sha256": "3ef84c463be370d739b21aef26412a9b0c14f8bbe191482236544132ecc2b219"
+    },
+    {
+      "commit": "d7bd2c16ec772371aa3fbef24efab61c61e97b0a",
+      "path": "n1/research/stage40_connected_20261124/extraction/full_covariant_extraction.md",
+      "local_verification_path": "n1/research/stage40_connected_20261124/extraction/full_covariant_extraction.md",
+      "vendored_byte_identically": false,
+      "bytes": 22264,
+      "git_blob_sha1": "2ff0d75d66f53abe8429c9195b546c42ab13ce0f",
+      "sha256": "20637569cccf2c3aa7f9eea6b9de489fa7ac4c443279cacfd4d4006833e23e79"
+    },
+    {
+      "commit": "d7bd2c16ec772371aa3fbef24efab61c61e97b0a",
+      "path": "n1/research/stage40_connected_20261124/extraction/complete_reference_budget.md",
+      "local_verification_path": "n1/research/stage40_connected_20261124/extraction/complete_reference_budget.md",
+      "vendored_byte_identically": false,
+      "bytes": 19398,
+      "git_blob_sha1": "df080d3215284ae1e0144d6dcb069a76c1ad977f",
+      "sha256": "6983b096a9eddd2fa345a4931e0ba2bf1e7ca17d9cc5db01a831fd88c6d9f9d2"
+    },
+    {
+      "commit": "d7bd2c16ec772371aa3fbef24efab61c61e97b0a",
+      "path": "n1/research/stage40_connected_20261124/compact/complete_coarse_analytic_first_step.md",
+      "local_verification_path": "n1/research/stage40_connected_20261124/compact/complete_coarse_analytic_first_step.md",
+      "vendored_byte_identically": false,
+      "bytes": 16396,
+      "git_blob_sha1": "2a30e6661cc2cf4fd015b340323c1e6dc43bcd1a",
+      "sha256": "2d72ffa5115452185d55bddc58d651ffed883659c31911128124906e9b609a62"
+    },
+    {
+      "commit": "d7bd2c16ec772371aa3fbef24efab61c61e97b0a",
+      "path": "n1/research/stage40_connected_20261124/extraction/cover_templates_and_bulk_jets.md",
+      "local_verification_path": "n1/research/stage40_connected_20261124/extraction/cover_templates_and_bulk_jets.md",
+      "vendored_byte_identically": false,
+      "bytes": 10377,
+      "git_blob_sha1": "3ff20beb76acd33692f4183f245df5f404adf714",
+      "sha256": "81c4565f2ea9dbc3c71250737c0d224b72f984f2acbfd95be3434da1940e040d"
+    },
+    {
+      "commit": "d7bd2c16ec772371aa3fbef24efab61c61e97b0a",
+      "path": "n1/research/stage40_connected_20261124/extraction/summed_scalar_ward_and_chern_simons.md",
+      "local_verification_path": "n1/research/stage40_connected_20261124/extraction/summed_scalar_ward_and_chern_simons.md",
+      "vendored_byte_identically": false,
+      "bytes": 12866,
+      "git_blob_sha1": "cb52063324be09f56871f9149d9218d4f744de34",
+      "sha256": "781066cbbbb9a51eaf0c488611579625f89e6993caf451e309c63c7846d5553f"
+    },
+    {
+      "commit": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb",
+      "path": "n1/research/cliff40_20261126/12/ward_remainder/remainder_response.md",
+      "local_verification_path": "n1/research/cliff40_20261126/16/ward_mass_tail/upstream/remainder_response.md",
+      "vendored_byte_identically": true,
+      "bytes": 26219,
+      "git_blob_sha1": "f11ad5cdfbdfbd51ac6608750f39a60e15b34ca4",
+      "sha256": "60e19e282ff5a25fcc295ae04670febb201cfc13b1dedc50f00fbc8fe3898423"
+    },
+    {
+      "commit": "3c92ebe98b97760e2f42b88dafa5c57f697938cb",
+      "path": "n1/research/cliff40_20261126/12/ward_coercivity/full_ward_coefficient_conditioning.md",
+      "local_verification_path": "n1/research/cliff40_20261126/16/ward_mass_tail/upstream/full_ward_coefficient_conditioning.md",
+      "vendored_byte_identically": true,
+      "bytes": 29728,
+      "git_blob_sha1": "c5becadfb32b4119e1158c45cb244470913acc68",
+      "sha256": "b7886bb52232c7c5fdad8db794c163e31f5ff8a39f9fa57ec62fd448d2f37853"
+    }
+  ]
+}

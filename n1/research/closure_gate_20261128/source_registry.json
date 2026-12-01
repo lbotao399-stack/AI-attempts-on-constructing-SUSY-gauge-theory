@@ -1,0 +1,49 @@
+{
+  "task": "closure-and-budget-gate",
+  "issue": 180,
+  "related_issues": [134, 149, 150, 151, 153],
+  "route": "wilson_majorana",
+  "base_commit": "1393f147044ca7e3357b55e805cbdd4beca172c6",
+  "operator": "Li Botao (lbotao399-stack)",
+  "author": "Google Antigravity (Gemini main agent)",
+  "sources": [
+    {
+      "label": "Catalog",
+      "commit": "1393f147044ca7e3357b55e805cbdd4beca172c6",
+      "path": "n1/milestones/catalog.md",
+      "git_blob": "d2a6927ba4f102cfe3b3c1ca5ecd786b27b08886",
+      "use": "Frozen acceptance criteria for B08, B09, B10, C14-C18, and D01."
+    },
+    {
+      "label": "Exploration-Rubric",
+      "commit": "1393f147044ca7e3357b55e805cbdd4beca172c6",
+      "path": "n1/milestones/exploration_rubric/README.md",
+      "git_blob": "84886349d7ac7e267ab22fe5a2d410541cdd9bfc",
+      "use": "Exploratory evidence caveats: finite vs cutoff-uniform, positive body vs signed physical law."
+    },
+    {
+      "label": "ROUTE",
+      "commit": "cfdabc5d342474f46eaf425c24367afaa7c2d2e3",
+      "path": "n1/research/october_recovery_20261125/ROUTE.md",
+      "git_blob": "afa5de471f474bf3beb66b2f3694ff5f44965bc6",
+      "use": "Proposition P exact step and Theorem T inductive architecture."
+    },
+    {
+      "label": "D06-Observables",
+      "commit": "cfdabc5d342474f46eaf425c24367afaa7c2d2e3",
+      "path": "n1/research/october_recovery_20261125/06_observables_uv_limit.md",
+      "git_blob": "ecaf41b6700d685705e899b99d53717b0904aca8",
+      "use": "October UV Cauchy comparison template for fixed-volume smeared gauge-invariant observables."
+    },
+    {
+      "label": "W5-Log",
+      "commit": "8014eea95b68db9e201be6f1b2e8929e86e68a15",
+      "path": "n1/research/october_route_20261125/w5_soul_step/fermion/connected_majorana_log.md",
+      "git_blob": "af77280d8d0ade43317527efff910db81137d688",
+      "use": "Volume-uniform connected Majorana logarithm norm ||.||_{h,alpha;src} on main."
+    }
+  ],
+  "score_change_requested": false,
+  "new_lean_declarations": [],
+  "lean_build_run": false
+}

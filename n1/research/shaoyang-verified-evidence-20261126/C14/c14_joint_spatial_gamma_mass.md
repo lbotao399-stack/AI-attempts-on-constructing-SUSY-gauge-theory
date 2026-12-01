@@ -1,0 +1,32 @@
+# C14: an original gauge-invariant non-scalar spatial hopping source
+
+Use the [original negative-mass coherent density, Eq. (1)–(2)](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8a3955f7e378c1e7779e4e9123f4a83a8ce63e84/n1/research/stage35_followup_20261124/sources/signed_mass_transfer_boundary.md#L10-L46), physical Gauss projection, t=−m∈[0,1/2592] and original signed Z>0. On one original spatial link e=(x,x+i) with distinct endpoints in a chosen slice mark just its **spatial gamma derivative**, not the accompanying spin-scalar Wilson hopping. In the original Wilson operator this is the bond term proportional to γ_i(T_e−T_e†)/2, with its charge pairing and both orientations; normalize the real parameter s so the canonical A_can changes by s ΔA_e as in Eq. (1), while B_m and temporal coherent overlap remain unchanged. The bilinear is jointly gauge invariant by adjoint transport and non-scalar in spin. It retains exactly both sites and the original link; it is not a local mass mark or a temporal hopping deformation.
+
+Let M=det B_m Γ(B_m^(-1)), S_a=exp(−c^T A_can c/2), X=−c^T ΔA_e c/2. Since even pure annihilator polynomials commute, S_a(s)=S_a exp(sX) exactly. In the frozen relative M coordinates the complete deformation of the middle is
+
+    P_e(s)=exp(sY) exp(sY*) ,    Y=M^(-1/2) X M^(1/2).
+
+For real s this is positive, but its individual derivative need not be. Pairing creation and annihilation pieces, including their mixed second-order contact, are both retained. Up to the standard conjugate anti-linear convention on annihilator arguments, the conjugation sends c(v) to c(B_m^(-1/2)v); this is the exact Γ identity and the scalar det cancels. The top-right endpoint block of ΔA_e is i(εσ_i)⊗Ad(U_e)/2, of norm 1/2 and rank six; the opposite block is its negative transpose. The factor 1/2 in X is canceled by the two oriented blocks and the anticommutation. Use a singular vector expansion of that block and ||B_m^(-1/2)||≤(1−t)^(-1/2). Each normalized annihilator pair has relative norm at most 1/(1−t); the trace norm of the block is at most 3. Thus
+
+    ||Y||≤d=3/(1−t),   ||[s^k]P_e(s)||≤(2d)^k/k!,
+    e^(−2d|s|) I ≤ P_e(s) ≤ e^(2d|s|) I  (real s).
+
+These bounds hold on every spatial background before Gauss projection. The lower inequality follows by bounding the inverse product, not assuming Y commutes with Y*. Multiple independent such link tags on one cut give exp(Σs_eY_e) exp(Σs_eY_e*) and the weighted coefficient norm cap exp(2d Σr_e); no contact cross terms are dropped. The tags need not have disjoint support. A chosen positive radius per lattice link would again be extensive.
+
+## Exact original signed adjacent-time trace and antipodal joint coefficients
+
+With J the frozen original lifted transfer factor and T=J*J, a relative source coefficient B_e=[s^k]P_e gives original marked slice transfer D_e=J*B_e J. It is self-adjoint on gauge-invariant states and satisfies −C_e T≤D_e≤C_e T, C_e=(2d)^k/k!. Thus one signed marked insertion uses the original Z and satisfies |Tr(D_e T^(N−1))/Z|≤C_e. For **adjacent** distinct slices, the original two-mark trace is Tr(D_e D_f T^(N−2))/Z, equivalently Tr(Bbar_e ρ^(1/N) Bbar_f ρ^(1−1/N)) with ρ=T^N/Z and Bbar the polar-conjugated relative coefficients. Weighted spectral Cauchy–Schwarz and the arithmetic mean bound for p^θ q^(1−θ) give absolute ≤C_e C_f, with no asserted sign. No temporal link in either original source is changed, so there is no additional cross-slice derivative of K. A same-slice mixed mark instead belongs to the full product P with its contacts; it is not the product of two relative first derivatives.
+
+For opposite cuts, include arbitrary nonnegative physical spatial gauge bins E,F. Relative B_e pointwise commutes with its own gauge multiplier E; the reflected bilinear trace is positive separately in two positive endpoint operators. Since |E B_e|≤C_e E and |F B_f|≤C_f F, positive/negative parts of the two signed operators imply the absolute marked cylinder mass is bounded by C_e C_f times the actual positive two-cut marginal. This gives a volume-uniform **signed physical** bound on a projected non-scalar source subset, with weighted cap exp[6 Σ r_e/(1−t)], using the original signed normalization. Under complete normalized Schur/Fubini transport one must keep the full two-orientation spin hopping in D, including its scalar Pfaffian and retained quadratic derivatives; no source-dependent normalization is inserted. This controls neither conditioning on a fixed terminal coarse gauge, temporal-jump sources changing K, unprojected gauge-history variation, nor general canonical C14 marks.
+
+
+## Combined scalar and \(\gamma_i\) source family
+
+At a cut allow unrelated local scalar variables \(s_x\) and spatial gamma link variables \(z_e\) at once. They affect the original \(B_m\) and \(A_{\rm can}\) respectively, leaving the temporal kinetic factor and spatial gauge weight unchanged. With \(M_0=\det B_m\,\Gamma(B_m^{-1})\) fixed at the base mass, let \(P_m(s)=M_0^{-1/2}M(s)M_0^{-1/2}\). The exact relative factor including every mixed contact is
+\[
+ P(s,z)=\exp\!\left(\sum_e z_eY_e\right)
+        P_m(s)\exp\!\left(\sum_e z_eY_e^\dagger\right).
+\]
+This follows by inserting \(M_0^{1/2}M_0^{-1/2}\) on both sides of the fully shifted \(M(s)\); there is no source-dependent conjugation. At complex source values this means the holomorphic continuation of the two independent coefficient expressions, not the adjoint of the evaluated complex left factor. Products over multiple sites and links may overlap. The weighted operator coefficient norm is submultiplicative, hence the scalar exterior coefficient cap gives \(\|P\|_r\le \exp[c(\sum r_x+\sum r_e)]\), \(c=6/(1-t)\). The trace Hölder proof from the all-cut scalar note consequently applies at arbitrary slices to the fully integrated original signed coefficients of this joint family. The same local zero-free and connected bounds use the combined total radius. This does not cover sources that change the temporal transfer kernel.
+
+Independent review verified the source insertion and both orientations against the pinned canonical density, the rank-six block and factor of two, and the scope of the physical signed trace. Run verify_mixed_spatial_source_contacts.py for the exact 16-state Fock comparison, including nonzero same-cut scalar/pair and \(Y Y^\dagger\) contact terms. This algebra check is not a signed gauge integration.

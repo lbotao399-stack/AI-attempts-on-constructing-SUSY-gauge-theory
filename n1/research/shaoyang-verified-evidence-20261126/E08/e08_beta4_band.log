@@ -1,0 +1,3 @@
+Actual side-3 Wilson analytic band above 2^-27904; triangular unfiltered sigma_min > 2^-6771.
+Projected 2x2 perturbation upper exponent -14643/2 < -6772.
+PASS: fixed finite band only, no physical low-energy threshold certified.

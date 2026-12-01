@@ -1,0 +1,135 @@
+{
+  "status": "pass",
+  "claim": "Whole-file identity and exact source-declaration token checks only",
+  "lean_run": false,
+  "proof_verified": false,
+  "supplier_edges_semantically_verified_by_checker": false,
+  "expected_review_commit": "b379615f559643d30b49fb2e05e1efb83d755fc8",
+  "expected_original_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "commit_authentication": "Expected pins recorded; this checker does not contact GitHub or authenticate Git history",
+  "files_checked": 14,
+  "declarations_checked": 228,
+  "inspection_counts": {
+    "definition_or_contract_read": 90,
+    "statement_and_proof_body_read": 136,
+    "imported_contract_read_body_not_fully_expanded": 2
+  },
+  "archive_files_checked": 14,
+  "supplier_edges_referentially_checked": 133,
+  "lexical_negative_controls": "pass",
+  "failures": [],
+  "files": [
+    {
+      "path": "submission/YM/Next/STATIONARY/Loops/UniformMatrix.lean",
+      "sha256": "63734b3356e33b89d28c8813fc6c16d7a605123205d0672f27026044f6a6304b",
+      "hash_matches": true,
+      "declarations_checked": 12,
+      "archive_sha256": "63734b3356e33b89d28c8813fc6c16d7a605123205d0672f27026044f6a6304b",
+      "archive_matches": true
+    },
+    {
+      "path": "submission/YM/Next/STATIONARY/OneLoop/Weights.lean",
+      "sha256": "4314eb969394c326e4804255db2719146a385d764479336a379afb943df1bee9",
+      "hash_matches": true,
+      "declarations_checked": 54,
+      "archive_sha256": "4314eb969394c326e4804255db2719146a385d764479336a379afb943df1bee9",
+      "archive_matches": true
+    },
+    {
+      "path": "submission/YM/Next/STATIONARY/OneLoop/Propagators.lean",
+      "sha256": "a65352f0c7aba8f13ee1015266cd523b8de0f1dafe2c75c59db3217d5a702404",
+      "hash_matches": true,
+      "declarations_checked": 80,
+      "archive_sha256": "a65352f0c7aba8f13ee1015266cd523b8de0f1dafe2c75c59db3217d5a702404",
+      "archive_matches": true
+    },
+    {
+      "path": "submission/YM/Next/STATIONARY/Spectral/RealGap.lean",
+      "sha256": "bf97157fd0a7eceef33717ad88ef172dda234e99da522e3f2fdb21e7107265a4",
+      "hash_matches": true,
+      "declarations_checked": 7,
+      "archive_sha256": "bf97157fd0a7eceef33717ad88ef172dda234e99da522e3f2fdb21e7107265a4",
+      "archive_matches": true
+    },
+    {
+      "path": "submission/YM/Next/STATIONARY/Spectral/AuxReferences.lean",
+      "sha256": "8fb997f7eeb53935e3a14781e04e1e467fbddb237a341083dfe96a65e19dbc78",
+      "hash_matches": true,
+      "declarations_checked": 3,
+      "archive_sha256": "8fb997f7eeb53935e3a14781e04e1e467fbddb237a341083dfe96a65e19dbc78",
+      "archive_matches": true
+    },
+    {
+      "path": "submission/YM/Next/STATIONARY/Spectral/Slabs.lean",
+      "sha256": "7d23dfa60189da051561fc05fa0b7dddd91899fe23387444d8391b3537eb08c0",
+      "hash_matches": true,
+      "declarations_checked": 10,
+      "archive_sha256": "7d23dfa60189da051561fc05fa0b7dddd91899fe23387444d8391b3537eb08c0",
+      "archive_matches": true
+    },
+    {
+      "path": "submission/YM/Next/STATIONARY/Block/Static.lean",
+      "sha256": "cfc7b30fc8bbd78ebd217baf6e29bccac83439491dc5d1c131e7bedddbe79bec",
+      "hash_matches": true,
+      "declarations_checked": 10,
+      "archive_sha256": "cfc7b30fc8bbd78ebd217baf6e29bccac83439491dc5d1c131e7bedddbe79bec",
+      "archive_matches": true
+    },
+    {
+      "path": "submission/YM/Next/STATIONARY/Spectral/ComplexGap.lean",
+      "sha256": "dc209490b96e77f86f3b7796c84fffd2faa792c2b94e721225f615433694a9ad",
+      "hash_matches": true,
+      "declarations_checked": 3,
+      "archive_sha256": "dc209490b96e77f86f3b7796c84fffd2faa792c2b94e721225f615433694a9ad",
+      "archive_matches": true
+    },
+    {
+      "path": "submission/YM/Next/STATIONARY/Shape/LocalOracle.lean",
+      "sha256": "735c7b85b9385b216ecdbb7df096900ab5ed420bd6c559beb517aca47d3fb0ff",
+      "hash_matches": true,
+      "declarations_checked": 2,
+      "archive_sha256": "735c7b85b9385b216ecdbb7df096900ab5ed420bd6c559beb517aca47d3fb0ff",
+      "archive_matches": true
+    },
+    {
+      "path": "submission/YM/Next/STATIONARY/Infrastructure/Jets.lean",
+      "sha256": "b8d77f94cc055a8fca08c4a307d7242f0f48576eb5de430323a39365305217b3",
+      "hash_matches": true,
+      "declarations_checked": 3,
+      "archive_sha256": "b8d77f94cc055a8fca08c4a307d7242f0f48576eb5de430323a39365305217b3",
+      "archive_matches": true
+    },
+    {
+      "path": "submission/YM/Next/STATIONARY/OneLoop/Bubbles.lean",
+      "sha256": "6be711bb23ad45759d71d1872e2789874b016e251d295f2825927f5aaaad9fb3",
+      "hash_matches": true,
+      "declarations_checked": 25,
+      "archive_sha256": "6be711bb23ad45759d71d1872e2789874b016e251d295f2825927f5aaaad9fb3",
+      "archive_matches": true
+    },
+    {
+      "path": "submission/YM/Next/STATIONARY/OneLoop/Lattice.lean",
+      "sha256": "e48813bb92b6557b5ccb50f5beb8b90f13a42b6780aae26e5850309e99a4f8d5",
+      "hash_matches": true,
+      "declarations_checked": 12,
+      "archive_sha256": "e48813bb92b6557b5ccb50f5beb8b90f13a42b6780aae26e5850309e99a4f8d5",
+      "archive_matches": true
+    },
+    {
+      "path": "submission/YM/Next/STATIONARY/OneLoop/Leading.lean",
+      "sha256": "4002707d0b1280e0d0d60e15f853269ef14285896e35d4a6247829f6e107f5ed",
+      "hash_matches": true,
+      "declarations_checked": 6,
+      "archive_sha256": "4002707d0b1280e0d0d60e15f853269ef14285896e35d4a6247829f6e107f5ed",
+      "archive_matches": true
+    },
+    {
+      "path": "submission/YM/Next/STATIONARY/Loops/Fourier.lean",
+      "sha256": "af2e02c2669b7c08558568ccef943bceea631f124022bbc6cae597550484c4de",
+      "hash_matches": true,
+      "declarations_checked": 1,
+      "archive_sha256": "af2e02c2669b7c08558568ccef943bceea631f124022bbc6cae597550484c4de",
+      "archive_matches": true
+    }
+  ]
+}

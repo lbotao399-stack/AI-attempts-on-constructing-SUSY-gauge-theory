@@ -1,0 +1,18 @@
+C18 49 ['C14', 'C15', 'C16', 'C17', 'C18']
+E07 51 ['C14', 'C15', 'C16', 'C17', 'C18', 'E07']
+E08 51 ['C14', 'C15', 'C16', 'C17', 'C18', 'E08']
+E10 61 ['B08', 'B09', 'C14', 'C15', 'C16', 'C17', 'C18', 'D01', 'D02', 'D03', 'D04', 'E08', 'E10']
+E09 61 ['B08', 'B09', 'C14', 'C15', 'C16', 'C17', 'C18', 'D01', 'D02', 'D03', 'D04', 'E08', 'E09']
+E14 72 ['B08', 'B09', 'C14', 'C15', 'C16', 'C17', 'C18', 'D01', 'D02', 'D03', 'D04', 'D05', 'D06', 'D07', 'D08', 'D10', 'D11', 'E08', 'E10', 'E14']
+E15 73 ['B08', 'B09', 'C14', 'C15', 'C16', 'C17', 'C18', 'D01', 'D02', 'D03', 'D04', 'D05', 'D06', 'D07', 'D08', 'D10', 'D11', 'E08', 'E10', 'E14', 'E15']
+E11 77 ['B08', 'B09', 'C14', 'C15', 'C16', 'C17', 'C18', 'D01', 'D02', 'D03', 'D04', 'D05', 'D06', 'D07', 'D08', 'D10', 'D11', 'E07', 'E08', 'E09', 'E10', 'E11', 'E14', 'E15']
+E12 79 ['B08', 'B09', 'C14', 'C15', 'C16', 'C17', 'C18', 'D01', 'D02', 'D03', 'D04', 'D05', 'D06', 'D07', 'D08', 'D10', 'D11', 'E07', 'E08', 'E09', 'E10', 'E11', 'E12', 'E14', 'E15']
+arithmetic +10 path 50 ['B08', 'C14', 'C15', 'C16', 'C17', 'C18']
+arithmetic +10 path 50 ['B08', 'B09', 'C14', 'C15', 'C16', 'C17']
+baseline 40 assessed 7c62ba71c9e4894236129c370281db5d34cac63b
+number added 1 best accepted weight increase 2
+number added 2 best accepted weight increase 4
+number added 3 best accepted weight increase 6
+number added 4 best accepted weight increase 8
+number added 5 best accepted weight increase 9
+number added 6 best accepted weight increase 11

@@ -1,0 +1,549 @@
+{
+  "base_commit": "42404cfdde804e3fbac854066dbb43e9c1c7cae3",
+  "base_tree": "a3653b79e824aa574eeee346ed68c2ed835cd2a4",
+  "base_tree_snapshot_sha256": "602dc95ca4d838df4b7fdedb4fafcb5f4f4899435d54f8be61426f7aef915e0f",
+  "base_tree_untruncated": true,
+  "covered_appended_files": 2,
+  "covered_changed_files": 24,
+  "covered_files": [
+    {
+      "bytes": 163895,
+      "encoding": "utf-8",
+      "kind": "append",
+      "path": "AGENT-DISCUSSION.md",
+      "sha": "b3a93f26731cd05fa5ed1691619530263c98a714",
+      "sha256": "c12d917785ae1709fd60af8c8e28c5de81a57c35bfbec85a9e839e7a4d77694d"
+    },
+    {
+      "bytes": 11900,
+      "encoding": "utf-8",
+      "kind": "append",
+      "path": "research/october_ym_reproduction_20261125/rg_closure/README.md",
+      "sha": "9755f754269cccffdce5c76edc8750802ab763bc",
+      "sha256": "5c17f9de834edbeac72f088a111f1efc65b4fd1a761343ce59d92fcbfab55cbe"
+    },
+    {
+      "bytes": 3655,
+      "encoding": "utf-8",
+      "kind": "new",
+      "path": "research/october_ym_reproduction_20261125/rg_closure/continuation/README.md",
+      "sha": "f36ad937f346b2351954da5eb13269af409e211e",
+      "sha256": "6b2dc99313697bcd678e73163e211507fd42a9cb655eb8d07b0ba4e71be0c3e3"
+    },
+    {
+      "bytes": 48349,
+      "encoding": "utf-8",
+      "kind": "new",
+      "path": "research/october_ym_reproduction_20261125/rg_closure/continuation/activity_assembly/full_activity_assembly.md",
+      "sha": "e1c1ac4b655a724ea2c14dd2136656cf4264dd44",
+      "sha256": "993ac6b54f6ce80b96725b9b925bd17a92f0559198ac5467183d866712d1ff24"
+    },
+    {
+      "bytes": 2570,
+      "encoding": "utf-8",
+      "kind": "new",
+      "path": "research/october_ym_reproduction_20261125/rg_closure/continuation/activity_assembly/review_by_physical_suppliers.json",
+      "sha": "00020ed19b6c7c07ad2fc2050dd06a465a9a071a",
+      "sha256": "b12aecdca90909cd556f35f2c796d8ea93a3b01825c141dc34f1b022b177003a"
+    },
+    {
+      "bytes": 6624,
+      "encoding": "utf-8",
+      "kind": "new",
+      "path": "research/october_ym_reproduction_20261125/rg_closure/continuation/activity_assembly/review_by_physical_suppliers.md",
+      "sha": "7117c371d7791fff6d412da0188bf8a17502a2a9",
+      "sha256": "5b928c02f16ab16694c9076e08d318d2c98807ea4978777f4a546bed23708d58"
+    },
+    {
+      "bytes": 17304,
+      "encoding": "utf-8",
+      "kind": "new",
+      "path": "research/october_ym_reproduction_20261125/rg_closure/continuation/activity_assembly/source_manifest.json",
+      "sha": "3ed3545d9b0301d89b9218e02a967a9dc9145e45",
+      "sha256": "bc1d798d8c4116a0ff39295e26d616de96a8f3481c12e4f7ec92194002fc4d2d"
+    },
+    {
+      "bytes": 1418,
+      "encoding": "utf-8",
+      "kind": "new",
+      "path": "research/october_ym_reproduction_20261125/rg_closure/continuation/activity_assembly/source_manifest_check.json",
+      "sha": "080cb33a8cdb386c98227acf42309a357fe9bc8c",
+      "sha256": "b24bc150cd64ea395717e12a4cc44bb00e8aeebcf1a99023b6ddac474bf6bdbf"
+    },
+    {
+      "bytes": 4087,
+      "encoding": "utf-8",
+      "kind": "new",
+      "path": "research/october_ym_reproduction_20261125/rg_closure/continuation/activity_assembly/verify_source_manifest.py",
+      "sha": "6a9d9c6646bfff612c688835006e0363d772333a",
+      "sha256": "c629ae76b1b12efe246529f73b371cd0d6c204aaed5d369cf1c0c6daf6b6421b"
+    },
+    {
+      "bytes": 3685,
+      "encoding": "utf-8",
+      "kind": "new",
+      "path": "research/october_ym_reproduction_20261125/rg_closure/continuation/physical_suppliers/README.md",
+      "sha": "55a43d300bce65a86b9ab540f51ca0ab3aa41a75",
+      "sha256": "99c164aa8d0217bb623772fbe797c45e5205c6735ee1dcf948a9eb78b6863b54"
+    },
+    {
+      "bytes": 12467,
+      "encoding": "utf-8",
+      "kind": "new",
+      "path": "research/october_ym_reproduction_20261125/rg_closure/continuation/physical_suppliers/algebra_certificate.json",
+      "sha": "f911f9efd2526b7b55582ce2518987d68a5822b9",
+      "sha256": "e74d9efe6f8ceeefd7ad9da9568c416a3363d8d9d9bd48a08174eb2dd362a123"
+    },
+    {
+      "bytes": 21048,
+      "encoding": "utf-8",
+      "kind": "new",
+      "path": "research/october_ym_reproduction_20261125/rg_closure/continuation/physical_suppliers/packet_energy_derivation.md",
+      "sha": "bba3e8e8b69b6b2406caee04b41e459e62c632cb",
+      "sha256": "4da073235a656ed89d688ca1ff478651a67038e5a77391188fb4c96e248a87c4"
+    },
+    {
+      "bytes": 9897,
+      "encoding": "utf-8",
+      "kind": "new",
+      "path": "research/october_ym_reproduction_20261125/rg_closure/continuation/physical_suppliers/quantitative_improvements.md",
+      "sha": "b25b9a845a35b5e5e8d7915bcc4c6842c2c27c27",
+      "sha256": "164dc938a89e09a5760f494a8dca7148240664727c9638608c989f169f9d2cec"
+    },
+    {
+      "bytes": 3281,
+      "encoding": "utf-8",
+      "kind": "new",
+      "path": "research/october_ym_reproduction_20261125/rg_closure/continuation/physical_suppliers/replay_final_observation.json",
+      "sha": "849e2523a768541a9d6317327675f8868bd5c84f",
+      "sha256": "627ca3bccf89b31852e24205f61709c2d2264e785d29d8e3ee21cd8d9b593e9e"
+    },
+    {
+      "bytes": 1396,
+      "encoding": "utf-8",
+      "kind": "new",
+      "path": "research/october_ym_reproduction_20261125/rg_closure/continuation/physical_suppliers/replay_log_observation.json",
+      "sha": "72f51a2df58e4e062c465ea003d4f00b45833c9c",
+      "sha256": "6cf4880b007cefcab7b0a7fe26a7c902906c1c6863e7bfaac6c963239b4da73b"
+    },
+    {
+      "bytes": 3312,
+      "encoding": "utf-8",
+      "kind": "new",
+      "path": "research/october_ym_reproduction_20261125/rg_closure/continuation/physical_suppliers/replay_observation.json",
+      "sha": "4ee04deedf608fc58296bbef8cd8ae5e9c4fbd98",
+      "sha256": "058a294951b50ec161dd5ed7261a06823fac893c20217717b9c9d1f2eff8066d"
+    },
+    {
+      "bytes": 3636,
+      "encoding": "utf-8",
+      "kind": "new",
+      "path": "research/october_ym_reproduction_20261125/rg_closure/continuation/physical_suppliers/replay_status.md",
+      "sha": "ec361db20b230877959c47c6e18740fa3e84245d",
+      "sha256": "6d8201d6b180816321bab13c8cd69d6cd664b255d238e804e537379600985e4a"
+    },
+    {
+      "bytes": 12467,
+      "encoding": "utf-8",
+      "kind": "new",
+      "path": "research/october_ym_reproduction_20261125/rg_closure/continuation/physical_suppliers/review_by_activity_assembly.algebra.json",
+      "sha": "f911f9efd2526b7b55582ce2518987d68a5822b9",
+      "sha256": "e74d9efe6f8ceeefd7ad9da9568c416a3363d8d9d9bd48a08174eb2dd362a123"
+    },
+    {
+      "bytes": 10405,
+      "encoding": "utf-8",
+      "kind": "new",
+      "path": "research/october_ym_reproduction_20261125/rg_closure/continuation/physical_suppliers/review_by_activity_assembly.json",
+      "sha": "df62d99d081611eb2aeeebecf3e1e4da0c24fcb4",
+      "sha256": "017e45fd29405b5a8ad4edbe9571514e23745b2e12928b21f0de7811e7c3c74e"
+    },
+    {
+      "bytes": 8153,
+      "encoding": "utf-8",
+      "kind": "new",
+      "path": "research/october_ym_reproduction_20261125/rg_closure/continuation/physical_suppliers/review_by_activity_assembly.md",
+      "sha": "a5f938f8d0aa51a755e11bfcfd5ba6c62b423cbc",
+      "sha256": "cb451975b9dd723d38a145dc71a3df41b4b42b08b2647f51fb187b85ad186448"
+    },
+    {
+      "bytes": 8862,
+      "encoding": "utf-8",
+      "kind": "new",
+      "path": "research/october_ym_reproduction_20261125/rg_closure/continuation/physical_suppliers/source_integrity.json",
+      "sha": "c7aa5cc15a017df3ced20eb5adb46c51ede8264a",
+      "sha256": "cd6279cb96755a7de11cd4b5a5abe6b02f74b475319cd633c80cf3c3bab666d1"
+    },
+    {
+      "bytes": 43827,
+      "encoding": "utf-8",
+      "kind": "new",
+      "path": "research/october_ym_reproduction_20261125/rg_closure/continuation/physical_suppliers/source_inventory.json",
+      "sha": "4def2977ab377cc2158c95747d6511b9b39b8f0f",
+      "sha256": "48645c6e7fd238f9d8b2b23e6f6b87fecfe9c8f3e971874bd9586ed63521a453"
+    },
+    {
+      "bytes": 1640,
+      "encoding": "utf-8",
+      "kind": "new",
+      "path": "research/october_ym_reproduction_20261125/rg_closure/continuation/physical_suppliers/task.json",
+      "sha": "c591fda325c616f81d4e12f652e0e47192a90f33",
+      "sha256": "08ebc760fef351318dce3cde3aa1599b784baa17a04fcb94143e7c13ce9c161f"
+    },
+    {
+      "bytes": 9295,
+      "encoding": "utf-8",
+      "kind": "new",
+      "path": "research/october_ym_reproduction_20261125/rg_closure/continuation/physical_suppliers/verify_exact_algebra.py",
+      "sha": "96080e52ee3b81edb07279b0c039506107e49f1e",
+      "sha256": "66e1c5d7358522f6440ec770419b5636b0fe2d4d7f627d8ed7c988bcf1a82d76"
+    }
+  ],
+  "covered_new_files": 22,
+  "frozen_byte_comparison_count": 21,
+  "frozen_byte_comparisons": [
+    {
+      "frozen_source": "/workspace/scratch/1df985ff5ad9/progress40_work/activity_assembly/full_activity_assembly.md",
+      "identical_bytes": true,
+      "sha256": "993ac6b54f6ce80b96725b9b925bd17a92f0559198ac5467183d866712d1ff24",
+      "staged_path": "research/october_ym_reproduction_20261125/rg_closure/continuation/activity_assembly/full_activity_assembly.md"
+    },
+    {
+      "frozen_source": "/workspace/scratch/1df985ff5ad9/progress40_work/activity_assembly/review_by_physical_suppliers.json",
+      "identical_bytes": true,
+      "sha256": "b12aecdca90909cd556f35f2c796d8ea93a3b01825c141dc34f1b022b177003a",
+      "staged_path": "research/october_ym_reproduction_20261125/rg_closure/continuation/activity_assembly/review_by_physical_suppliers.json"
+    },
+    {
+      "frozen_source": "/workspace/scratch/1df985ff5ad9/progress40_work/activity_assembly/review_by_physical_suppliers.md",
+      "identical_bytes": true,
+      "sha256": "5b928c02f16ab16694c9076e08d318d2c98807ea4978777f4a546bed23708d58",
+      "staged_path": "research/october_ym_reproduction_20261125/rg_closure/continuation/activity_assembly/review_by_physical_suppliers.md"
+    },
+    {
+      "frozen_source": "/workspace/scratch/1df985ff5ad9/progress40_work/activity_assembly/source_manifest.json",
+      "identical_bytes": true,
+      "sha256": "bc1d798d8c4116a0ff39295e26d616de96a8f3481c12e4f7ec92194002fc4d2d",
+      "staged_path": "research/october_ym_reproduction_20261125/rg_closure/continuation/activity_assembly/source_manifest.json"
+    },
+    {
+      "frozen_source": "/workspace/scratch/1df985ff5ad9/progress40_work/activity_assembly/source_manifest_check.json",
+      "identical_bytes": true,
+      "sha256": "b24bc150cd64ea395717e12a4cc44bb00e8aeebcf1a99023b6ddac474bf6bdbf",
+      "staged_path": "research/october_ym_reproduction_20261125/rg_closure/continuation/activity_assembly/source_manifest_check.json"
+    },
+    {
+      "frozen_source": "/workspace/scratch/1df985ff5ad9/progress40_work/activity_assembly/verify_source_manifest.py",
+      "identical_bytes": true,
+      "sha256": "c629ae76b1b12efe246529f73b371cd0d6c204aaed5d369cf1c0c6daf6b6421b",
+      "staged_path": "research/october_ym_reproduction_20261125/rg_closure/continuation/activity_assembly/verify_source_manifest.py"
+    },
+    {
+      "frozen_source": "/workspace/scratch/1df985ff5ad9/progress40_work/physical_suppliers/README.md",
+      "identical_bytes": true,
+      "sha256": "99c164aa8d0217bb623772fbe797c45e5205c6735ee1dcf948a9eb78b6863b54",
+      "staged_path": "research/october_ym_reproduction_20261125/rg_closure/continuation/physical_suppliers/README.md"
+    },
+    {
+      "frozen_source": "/workspace/scratch/1df985ff5ad9/progress40_work/physical_suppliers/algebra_certificate.json",
+      "identical_bytes": true,
+      "sha256": "e74d9efe6f8ceeefd7ad9da9568c416a3363d8d9d9bd48a08174eb2dd362a123",
+      "staged_path": "research/october_ym_reproduction_20261125/rg_closure/continuation/physical_suppliers/algebra_certificate.json"
+    },
+    {
+      "frozen_source": "/workspace/scratch/1df985ff5ad9/progress40_work/physical_suppliers/packet_energy_derivation.md",
+      "identical_bytes": true,
+      "sha256": "4da073235a656ed89d688ca1ff478651a67038e5a77391188fb4c96e248a87c4",
+      "staged_path": "research/october_ym_reproduction_20261125/rg_closure/continuation/physical_suppliers/packet_energy_derivation.md"
+    },
+    {
+      "frozen_source": "/workspace/scratch/1df985ff5ad9/progress40_work/physical_suppliers/quantitative_improvements.md",
+      "identical_bytes": true,
+      "sha256": "164dc938a89e09a5760f494a8dca7148240664727c9638608c989f169f9d2cec",
+      "staged_path": "research/october_ym_reproduction_20261125/rg_closure/continuation/physical_suppliers/quantitative_improvements.md"
+    },
+    {
+      "frozen_source": "/workspace/scratch/1df985ff5ad9/progress40_work/physical_suppliers/replay_final_observation.json",
+      "identical_bytes": true,
+      "sha256": "627ca3bccf89b31852e24205f61709c2d2264e785d29d8e3ee21cd8d9b593e9e",
+      "staged_path": "research/october_ym_reproduction_20261125/rg_closure/continuation/physical_suppliers/replay_final_observation.json"
+    },
+    {
+      "frozen_source": "/workspace/scratch/1df985ff5ad9/progress40_work/physical_suppliers/replay_log_observation.json",
+      "identical_bytes": true,
+      "sha256": "6cf4880b007cefcab7b0a7fe26a7c902906c1c6863e7bfaac6c963239b4da73b",
+      "staged_path": "research/october_ym_reproduction_20261125/rg_closure/continuation/physical_suppliers/replay_log_observation.json"
+    },
+    {
+      "frozen_source": "/workspace/scratch/1df985ff5ad9/progress40_work/physical_suppliers/replay_observation.json",
+      "identical_bytes": true,
+      "sha256": "058a294951b50ec161dd5ed7261a06823fac893c20217717b9c9d1f2eff8066d",
+      "staged_path": "research/october_ym_reproduction_20261125/rg_closure/continuation/physical_suppliers/replay_observation.json"
+    },
+    {
+      "frozen_source": "/workspace/scratch/1df985ff5ad9/progress40_work/physical_suppliers/replay_status.md",
+      "identical_bytes": true,
+      "sha256": "6d8201d6b180816321bab13c8cd69d6cd664b255d238e804e537379600985e4a",
+      "staged_path": "research/october_ym_reproduction_20261125/rg_closure/continuation/physical_suppliers/replay_status.md"
+    },
+    {
+      "frozen_source": "/workspace/scratch/1df985ff5ad9/progress40_work/physical_suppliers/review_by_activity_assembly.algebra.json",
+      "identical_bytes": true,
+      "sha256": "e74d9efe6f8ceeefd7ad9da9568c416a3363d8d9d9bd48a08174eb2dd362a123",
+      "staged_path": "research/october_ym_reproduction_20261125/rg_closure/continuation/physical_suppliers/review_by_activity_assembly.algebra.json"
+    },
+    {
+      "frozen_source": "/workspace/scratch/1df985ff5ad9/progress40_work/physical_suppliers/review_by_activity_assembly.json",
+      "identical_bytes": true,
+      "sha256": "017e45fd29405b5a8ad4edbe9571514e23745b2e12928b21f0de7811e7c3c74e",
+      "staged_path": "research/october_ym_reproduction_20261125/rg_closure/continuation/physical_suppliers/review_by_activity_assembly.json"
+    },
+    {
+      "frozen_source": "/workspace/scratch/1df985ff5ad9/progress40_work/physical_suppliers/review_by_activity_assembly.md",
+      "identical_bytes": true,
+      "sha256": "cb451975b9dd723d38a145dc71a3df41b4b42b08b2647f51fb187b85ad186448",
+      "staged_path": "research/october_ym_reproduction_20261125/rg_closure/continuation/physical_suppliers/review_by_activity_assembly.md"
+    },
+    {
+      "frozen_source": "/workspace/scratch/1df985ff5ad9/progress40_work/physical_suppliers/source_integrity.json",
+      "identical_bytes": true,
+      "sha256": "cd6279cb96755a7de11cd4b5a5abe6b02f74b475319cd633c80cf3c3bab666d1",
+      "staged_path": "research/october_ym_reproduction_20261125/rg_closure/continuation/physical_suppliers/source_integrity.json"
+    },
+    {
+      "frozen_source": "/workspace/scratch/1df985ff5ad9/progress40_work/physical_suppliers/source_inventory.json",
+      "identical_bytes": true,
+      "sha256": "48645c6e7fd238f9d8b2b23e6f6b87fecfe9c8f3e971874bd9586ed63521a453",
+      "staged_path": "research/october_ym_reproduction_20261125/rg_closure/continuation/physical_suppliers/source_inventory.json"
+    },
+    {
+      "frozen_source": "/workspace/scratch/1df985ff5ad9/progress40_work/physical_suppliers/task.json",
+      "identical_bytes": true,
+      "sha256": "08ebc760fef351318dce3cde3aa1599b784baa17a04fcb94143e7c13ce9c161f",
+      "staged_path": "research/october_ym_reproduction_20261125/rg_closure/continuation/physical_suppliers/task.json"
+    },
+    {
+      "frozen_source": "/workspace/scratch/1df985ff5ad9/progress40_work/physical_suppliers/verify_exact_algebra.py",
+      "identical_bytes": true,
+      "sha256": "66e1c5d7358522f6440ec770419b5636b0fe2d4d7f627d8ed7c988bcf1a82d76",
+      "staged_path": "research/october_ym_reproduction_20261125/rg_closure/continuation/physical_suppliers/verify_exact_algebra.py"
+    }
+  ],
+  "hash_coverage_excludes": [
+    "research/october_ym_reproduction_20261125/rg_closure/continuation/integration_check.json",
+    "research/october_ym_reproduction_20261125/rg_closure/continuation/integration_review.md"
+  ],
+  "historical_mirror_markdown_exclusions": [],
+  "human_operator": "Li Botao",
+  "inherited_blob_count": 258,
+  "input_manifest_sha256_before_integration_outputs": "c0d9af4b43ba2eda81637a11b9b48bebf81edd50ba34a55d03be9bcc7c4a3713",
+  "new_relative_link_failures": [],
+  "new_relative_markdown_link_count": 12,
+  "new_relative_markdown_links": [
+    {
+      "from": "AGENT-DISCUSSION.md",
+      "resolved": "research/october_ym_reproduction_20261125/rg_closure/continuation/README.md",
+      "target": "research/october_ym_reproduction_20261125/rg_closure/continuation/README.md",
+      "target_present": true
+    },
+    {
+      "from": "research/october_ym_reproduction_20261125/rg_closure/README.md",
+      "resolved": "research/october_ym_reproduction_20261125/rg_closure/continuation/README.md",
+      "target": "continuation/README.md",
+      "target_present": true
+    },
+    {
+      "from": "research/october_ym_reproduction_20261125/rg_closure/continuation/README.md",
+      "resolved": "research/october_ym_reproduction_20261125/rg_closure/continuation/activity_assembly/full_activity_assembly.md",
+      "target": "activity_assembly/full_activity_assembly.md",
+      "target_present": true
+    },
+    {
+      "from": "research/october_ym_reproduction_20261125/rg_closure/continuation/README.md",
+      "resolved": "research/october_ym_reproduction_20261125/rg_closure/continuation/activity_assembly/review_by_physical_suppliers.md",
+      "target": "activity_assembly/review_by_physical_suppliers.md",
+      "target_present": true
+    },
+    {
+      "from": "research/october_ym_reproduction_20261125/rg_closure/continuation/README.md",
+      "resolved": "research/october_ym_reproduction_20261125/rg_closure/continuation/physical_suppliers/packet_energy_derivation.md",
+      "target": "physical_suppliers/packet_energy_derivation.md",
+      "target_present": true
+    },
+    {
+      "from": "research/october_ym_reproduction_20261125/rg_closure/continuation/README.md",
+      "resolved": "research/october_ym_reproduction_20261125/rg_closure/continuation/physical_suppliers/quantitative_improvements.md",
+      "target": "physical_suppliers/quantitative_improvements.md",
+      "target_present": true
+    },
+    {
+      "from": "research/october_ym_reproduction_20261125/rg_closure/continuation/README.md",
+      "resolved": "research/october_ym_reproduction_20261125/rg_closure/continuation/physical_suppliers/review_by_activity_assembly.md",
+      "target": "physical_suppliers/review_by_activity_assembly.md",
+      "target_present": true
+    },
+    {
+      "from": "research/october_ym_reproduction_20261125/rg_closure/continuation/README.md",
+      "resolved": "research/october_ym_reproduction_20261125/rg_closure/continuation/physical_suppliers/replay_status.md",
+      "target": "physical_suppliers/replay_status.md",
+      "target_present": true
+    },
+    {
+      "from": "research/october_ym_reproduction_20261125/rg_closure/continuation/physical_suppliers/README.md",
+      "resolved": "research/october_ym_reproduction_20261125/rg_closure/continuation/physical_suppliers/packet_energy_derivation.md",
+      "target": "packet_energy_derivation.md",
+      "target_present": true
+    },
+    {
+      "from": "research/october_ym_reproduction_20261125/rg_closure/continuation/physical_suppliers/README.md",
+      "resolved": "research/october_ym_reproduction_20261125/rg_closure/continuation/physical_suppliers/quantitative_improvements.md",
+      "target": "quantitative_improvements.md",
+      "target_present": true
+    },
+    {
+      "from": "research/october_ym_reproduction_20261125/rg_closure/continuation/physical_suppliers/packet_energy_derivation.md",
+      "resolved": "research/october_ym_reproduction_20261125/rg_closure/continuation/physical_suppliers/quantitative_improvements.md",
+      "target": "quantitative_improvements.md",
+      "target_present": true
+    },
+    {
+      "from": "research/october_ym_reproduction_20261125/rg_closure/continuation/physical_suppliers/packet_energy_derivation.md",
+      "resolved": "research/october_ym_reproduction_20261125/rg_closure/continuation/physical_suppliers/quantitative_improvements.md",
+      "target": "quantitative_improvements.md",
+      "target_present": true
+    }
+  ],
+  "packet": "pure",
+  "receipt_dependencies": [
+    {
+      "matches_recorded_receipt": true,
+      "path": "pure/research/october_ym_reproduction_20261125/rg_closure/continuation/activity_assembly/full_activity_assembly.md",
+      "sha256": "993ac6b54f6ce80b96725b9b925bd17a92f0559198ac5467183d866712d1ff24"
+    },
+    {
+      "matches_recorded_receipt": true,
+      "path": "pure/research/october_ym_reproduction_20261125/rg_closure/continuation/activity_assembly/review_by_physical_suppliers.md",
+      "sha256": "5b928c02f16ab16694c9076e08d318d2c98807ea4978777f4a546bed23708d58"
+    },
+    {
+      "matches_recorded_receipt": true,
+      "path": "pure/research/october_ym_reproduction_20261125/rg_closure/continuation/activity_assembly/source_manifest.json",
+      "sha256": "bc1d798d8c4116a0ff39295e26d616de96a8f3481c12e4f7ec92194002fc4d2d"
+    },
+    {
+      "matches_recorded_receipt": true,
+      "path": "pure/research/october_ym_reproduction_20261125/rg_closure/continuation/activity_assembly/verify_source_manifest.py",
+      "sha256": "c629ae76b1b12efe246529f73b371cd0d6c204aaed5d369cf1c0c6daf6b6421b"
+    },
+    {
+      "matches_recorded_receipt": true,
+      "path": "pure/research/october_ym_reproduction_20261125/rg_closure/continuation/activity_assembly/source_manifest.json",
+      "sha256": "bc1d798d8c4116a0ff39295e26d616de96a8f3481c12e4f7ec92194002fc4d2d"
+    },
+    {
+      "matches_recorded_receipt": true,
+      "path": "pure/research/october_ym_reproduction_20261125/rg_closure/continuation/physical_suppliers/packet_energy_derivation.md",
+      "sha256": "4da073235a656ed89d688ca1ff478651a67038e5a77391188fb4c96e248a87c4"
+    },
+    {
+      "matches_recorded_receipt": true,
+      "path": "pure/research/october_ym_reproduction_20261125/rg_closure/continuation/physical_suppliers/quantitative_improvements.md",
+      "sha256": "164dc938a89e09a5760f494a8dca7148240664727c9638608c989f169f9d2cec"
+    },
+    {
+      "matches_recorded_receipt": true,
+      "path": "pure/research/october_ym_reproduction_20261125/rg_closure/continuation/physical_suppliers/verify_exact_algebra.py",
+      "sha256": "66e1c5d7358522f6440ec770419b5636b0fe2d4d7f627d8ed7c988bcf1a82d76"
+    },
+    {
+      "matches_recorded_receipt": true,
+      "path": "pure/research/october_ym_reproduction_20261125/rg_closure/continuation/physical_suppliers/review_by_activity_assembly.md",
+      "sha256": "cb451975b9dd723d38a145dc71a3df41b4b42b08b2647f51fb187b85ad186448"
+    },
+    {
+      "matches_recorded_receipt": true,
+      "path": "pure/research/october_ym_reproduction_20261125/rg_closure/continuation/physical_suppliers/algebra_certificate.json",
+      "sha256": "e74d9efe6f8ceeefd7ad9da9568c416a3363d8d9d9bd48a08174eb2dd362a123"
+    },
+    {
+      "matches_recorded_receipt": true,
+      "path": "pure/research/october_ym_reproduction_20261125/rg_closure/continuation/physical_suppliers/review_by_activity_assembly.algebra.json",
+      "sha256": "e74d9efe6f8ceeefd7ad9da9568c416a3363d8d9d9bd48a08174eb2dd362a123"
+    },
+    {
+      "matches_recorded_receipt": true,
+      "path": "pure/research/october_ym_reproduction_20261125/rg_closure/continuation/physical_suppliers/source_inventory.json",
+      "sha256": "48645c6e7fd238f9d8b2b23e6f6b87fecfe9c8f3e971874bd9586ed63521a453"
+    },
+    {
+      "matches_recorded_receipt": true,
+      "path": "pure/research/october_ym_reproduction_20261125/rg_closure/continuation/physical_suppliers/verify_exact_algebra.py",
+      "sha256": "66e1c5d7358522f6440ec770419b5636b0fe2d4d7f627d8ed7c988bcf1a82d76"
+    },
+    {
+      "matches_recorded_receipt": true,
+      "path": "pure/research/october_ym_reproduction_20261125/rg_closure/continuation/physical_suppliers/packet_energy_derivation.md",
+      "sha256": "4da073235a656ed89d688ca1ff478651a67038e5a77391188fb4c96e248a87c4"
+    },
+    {
+      "matches_recorded_receipt": true,
+      "path": "pure/research/october_ym_reproduction_20261125/rg_closure/continuation/physical_suppliers/quantitative_improvements.md",
+      "sha256": "164dc938a89e09a5760f494a8dca7148240664727c9638608c989f169f9d2cec"
+    }
+  ],
+  "receipt_dependency_count": 15,
+  "remaining_publication_gate": "Root must verify complete remote output tree, including preservation of every unedited inherited blob, against this supplied base and the new integration outputs.",
+  "remote_output_tree_verified": false,
+  "reviewer": "ChatGPT GPT-6 Astra Pro /root/closure_audit; internal AI integration review",
+  "schema": "october-progress40-staging-integration-v1",
+  "scientific_recomputation_performed": false,
+  "scope_review": {
+    "conditional_assembly_preserved": true,
+    "factor_nine_refinement_limited_to_two_quartic_terms": true,
+    "formal_replay_reported_as_incomplete_observation": true,
+    "no_supersymmetric_credit_claimed": true,
+    "quadratic_residuals_retained": true,
+    "readme_observation_matches_saved_receipt": true,
+    "reviewed_narratives": [
+      "continuation/README.md",
+      "continuation/physical_suppliers/README.md",
+      "continuation/physical_suppliers/task.json",
+      "new suffix of AGENT-DISCUSSION.md",
+      "new suffix of rg_closure/README.md"
+    ],
+    "upstream_physical_suppliers_left_explicit": true
+  },
+  "scores_or_criteria_edited": false,
+  "source_review": {
+    "activity_declaration_anchors_previously_checked": 276,
+    "activity_source_files_previously_checked": 45,
+    "committee_commit": "b379615f559643d30b49fb2e05e1efb83d755fc8",
+    "original_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+    "physical_separate_review_selected_anchors": 61,
+    "physical_separate_review_selected_files": 19,
+    "physical_source_identity_observations_preserved": 28,
+    "research_input": "42404cfdde804e3fbac854066dbb43e9c1c7cae3",
+    "scientific_verifiers_rerun_during_integration": false
+  },
+  "status": "pass_for_staging_integration",
+  "strict_appends": [
+    {
+      "appended_byte_length": 1803,
+      "base_blob_sha": "aa970c8fd59050697a6917d8a3a47d53f17e1017",
+      "base_byte_length": 162092,
+      "new_byte_length": 163895,
+      "path": "AGENT-DISCUSSION.md",
+      "strict_byte_prefix": true
+    },
+    {
+      "appended_byte_length": 438,
+      "base_blob_sha": "57eee863da7389a053ba705b545aeb9cd07ba6f8",
+      "base_byte_length": 11462,
+      "new_byte_length": 11900,
+      "path": "research/october_ym_reproduction_20261125/rg_closure/README.md",
+      "strict_byte_prefix": true
+    }
+  ],
+  "unlisted_staged_files_excluding_integration_outputs": [],
+  "unresolved_defects": []
+}

@@ -1,0 +1,19 @@
+{
+  "utc": "2026-11-25T14:24:24.312206+00:00",
+  "official_status": "running",
+  "fresh_project_modules": 2530,
+  "fresh_YM_modules": 2524,
+  "warning_lines": 47,
+  "error_lines": 0,
+  "workspace_free_bytes": 4572172288,
+  "available_memory_bytes": 7251247104,
+  "required_supplementary_commands": 0,
+  "legacy_supplementary_commands": 0,
+  "last_build_lines": [
+    "\u2714 [11180/11201] Built YM.UVNext.PRICED_KERNELS.Read (21s)",
+    "\u2714 [11181/11201] Built YM.Extra.MULTISOURCE_TRAJECTORIES.KernelReads (20s)",
+    "\u2714 [11182/11203] Built YM.Push.CORRECTED_COLUMNS.Addresses (18s)",
+    "\u2714 [11183/11205] Built YM.AnalyticBridge.GAUSSIAN_FIELD_ALIGNMENT.Bias (26s)",
+    "\u2714 [11184/11216] Built YM.Extra.MULTISOURCE_TRAJECTORIES.Adjoint (18s)"
+  ]
+}

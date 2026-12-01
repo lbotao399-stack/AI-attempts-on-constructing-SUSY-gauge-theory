@@ -1,0 +1,103 @@
+{
+  "actual_ratio_three_bare_constants": {
+    "a": 1,
+    "contraction_bound": "236195/236196",
+    "first_T_derivative_coefficient": "32/9",
+    "gap": "1/54",
+    "local_scalar_prefactor": 6,
+    "m": 0,
+    "normal_square_path_length_bound": 16,
+    "second_T_derivative_coefficient": "1808/81",
+    "upper_operator_bound": 9
+  },
+  "arithmetic": "integers and fractions in Q(sqrt(2)); no floating point",
+  "claim": "exact finite controls; analytic winding theorem is in the note",
+  "exact_tail_and_constant_checks": 147,
+  "excluded_claims": [
+    "No finite computation proves the all-compact ratio-three gap.",
+    "No interacting generated-operator admission or source bound.",
+    "No restoration of unit fine translations of a fixed centered block.",
+    "No Lean or external human verification."
+  ],
+  "full_lattice": {
+    "Q": "identity finite-range control only",
+    "a": 1,
+    "adjoint_color_coordinates_per_site": 3,
+    "all_momenta_per_sign_structure": 256,
+    "contraction_bound": "24/25",
+    "gap": 2,
+    "m": 1,
+    "periods": [
+      4,
+      4,
+      4,
+      4
+    ],
+    "sign_structures": 5,
+    "sites": 256,
+    "spinor_coordinates_per_site": 4,
+    "total_coordinates": 3072,
+    "upper_operator_bound": 10
+  },
+  "negative_control": {
+    "claim_rejected": "equality of all trace moments across spin structures",
+    "exact_difference": "-78048/390625",
+    "first_nonzero_order_in_this_control": 4
+  },
+  "normal_square_trace_moments_orders_0_through_6": {
+    "0": [
+      "3072",
+      "9216/5",
+      "747648/625",
+      "12782592/15625",
+      "227288376/390625",
+      "166745844/390625",
+      "78417469458/244140625"
+    ],
+    "1": [
+      "3072",
+      "9216/5",
+      "747648/625",
+      "12782592/15625",
+      "227288376/390625",
+      "166745844/390625",
+      "78417469458/244140625"
+    ],
+    "2": [
+      "3072",
+      "9216/5",
+      "747648/625",
+      "12782592/15625",
+      "227288376/390625",
+      "166745844/390625",
+      "78417469458/244140625"
+    ],
+    "3": [
+      "3072",
+      "9216/5",
+      "747648/625",
+      "12782592/15625",
+      "227288376/390625",
+      "166745844/390625",
+      "78417469458/244140625"
+    ],
+    "None": [
+      "3072",
+      "9216/5",
+      "747648/625",
+      "12782592/15625",
+      "227366424/390625",
+      "834684552/1953125",
+      "78610258638/244140625"
+    ]
+  },
+  "thermal_minus_periodic": [
+    "0",
+    "0",
+    "0",
+    "0",
+    "-78048/390625",
+    "-955332/1953125",
+    "-38557836/48828125"
+  ]
+}

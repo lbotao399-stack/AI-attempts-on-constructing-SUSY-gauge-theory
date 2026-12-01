@@ -1,0 +1,566 @@
+{
+  "absorption_log_coefficient": 67228,
+  "curvature_charge_ratio": "1/9",
+  "fifth_power_of_seven": 16807,
+  "fourth_power_constants": {
+    "25": 390625,
+    "403": 26376683281,
+    "405": 26904200625,
+    "603": 132211504881,
+    "605": 133974300625,
+    "613": 141202341361
+  },
+  "identities": [
+    {
+      "difference_coefficients": [],
+      "left_coefficients": [
+        {
+          "coefficient": "4/1",
+          "powers": {
+            "M": 2
+          }
+        },
+        {
+          "coefficient": "-3/1",
+          "powers": {
+            "a": 1,
+            "chord": 2
+          }
+        }
+      ],
+      "name": "curvature_nonnegative_combination",
+      "right_coefficients": [
+        {
+          "coefficient": "4/1",
+          "powers": {
+            "M": 2
+          }
+        },
+        {
+          "coefficient": "-3/1",
+          "powers": {
+            "a": 1,
+            "chord": 2
+          }
+        }
+      ],
+      "scope": "The two right summands are nonnegative only under the handwritten theorem's hypotheses."
+    },
+    {
+      "difference_coefficients": [],
+      "left_coefficients": [
+        {
+          "coefficient": "16/1",
+          "powers": {
+            "M": 4
+          }
+        },
+        {
+          "coefficient": "-9/1",
+          "powers": {
+            "a": 2,
+            "chord": 4
+          }
+        }
+      ],
+      "name": "quartic_lifting_factorization",
+      "right_coefficients": [
+        {
+          "coefficient": "16/1",
+          "powers": {
+            "M": 4
+          }
+        },
+        {
+          "coefficient": "-9/1",
+          "powers": {
+            "a": 2,
+            "chord": 4
+          }
+        }
+      ],
+      "scope": "Difference of squares; order preservation is argued in the proof."
+    },
+    {
+      "difference_coefficients": [],
+      "left_coefficients": [
+        {
+          "coefficient": "8/1",
+          "powers": {
+            "J": 1,
+            "M": 4,
+            "a": -1
+          }
+        }
+      ],
+      "name": "source_quartic_witness",
+      "right_coefficients": [
+        {
+          "coefficient": "8/1",
+          "powers": {
+            "J": 1,
+            "M": 4,
+            "a": -1
+          }
+        }
+      ],
+      "scope": "Uses a>0 and (sqrt(a))^4=a^2 in the handwritten interpretation."
+    },
+    {
+      "difference_coefficients": [],
+      "left_coefficients": [
+        {
+          "coefficient": "8/9",
+          "powers": {
+            "J": 1,
+            "M": 4,
+            "a": -1
+          }
+        }
+      ],
+      "name": "improved_quartic_witness",
+      "right_coefficients": [
+        {
+          "coefficient": "8/9",
+          "powers": {
+            "J": 1,
+            "M": 4,
+            "a": -1
+          }
+        }
+      ],
+      "scope": "The same identity applies to the positive source coefficient b."
+    },
+    {
+      "difference_coefficients": [],
+      "left_coefficients": [
+        {
+          "coefficient": "8/9",
+          "powers": {
+            "source_X": 1
+          }
+        },
+        {
+          "coefficient": "8/9",
+          "powers": {
+            "source_Y": 1
+          }
+        }
+      ],
+      "name": "whole_witness_reduction",
+      "right_coefficients": [
+        {
+          "coefficient": "8/9",
+          "powers": {
+            "source_X": 1
+          }
+        },
+        {
+          "coefficient": "8/9",
+          "powers": {
+            "source_Y": 1
+          }
+        }
+      ],
+      "scope": "Nonnegative when source X,Y are nonnegative."
+    },
+    {
+      "difference_coefficients": [],
+      "left_coefficients": [
+        {
+          "coefficient": "1/9",
+          "powers": {
+            "source_Y": 1
+          }
+        }
+      ],
+      "name": "fine_row_common_bound_gap",
+      "right_coefficients": [
+        {
+          "coefficient": "1/9",
+          "powers": {
+            "source_Y": 1
+          }
+        }
+      ],
+      "scope": "Fine row retains both quadratic terms."
+    },
+    {
+      "difference_coefficients": [],
+      "left_coefficients": [
+        {
+          "coefficient": "1/9",
+          "powers": {
+            "source_X": 1
+          }
+        },
+        {
+          "coefficient": "1/1",
+          "powers": {
+            "source_Z": 1
+          }
+        }
+      ],
+      "name": "noise_row_common_bound_gap",
+      "right_coefficients": [
+        {
+          "coefficient": "1/9",
+          "powers": {
+            "source_X": 1
+          }
+        },
+        {
+          "coefficient": "1/1",
+          "powers": {
+            "source_Z": 1
+          }
+        }
+      ],
+      "scope": "Noise row retains its quadratic term."
+    },
+    {
+      "difference_coefficients": [],
+      "left_coefficients": [
+        {
+          "coefficient": "1/1",
+          "powers": {
+            "v": 2
+          }
+        },
+        {
+          "coefficient": "-1/1",
+          "powers": {
+            "w": 2
+          }
+        }
+      ],
+      "name": "ticket_difference_of_squares",
+      "right_coefficients": [
+        {
+          "coefficient": "1/1",
+          "powers": {
+            "v": 2
+          }
+        },
+        {
+          "coefficient": "-1/1",
+          "powers": {
+            "w": 2
+          }
+        }
+      ],
+      "scope": "Reverse triangle and norm bounds remain mathematical inputs."
+    },
+    {
+      "difference_coefficients": [],
+      "left_coefficients": [
+        {
+          "coefficient": "2/1",
+          "powers": {
+            "letters_LD_M": 1
+          }
+        },
+        {
+          "coefficient": "1/1",
+          "powers": {
+            "letters_LD_V": 1
+          }
+        }
+      ],
+      "name": "all_mismatch_channels",
+      "right_coefficients": [
+        {
+          "coefficient": "2/1",
+          "powers": {
+            "letters_LD_M": 1
+          }
+        },
+        {
+          "coefficient": "1/1",
+          "powers": {
+            "letters_LD_V": 1
+          }
+        }
+      ],
+      "scope": "Both Boolean channels of both L and D are counted."
+    },
+    {
+      "difference_coefficients": [],
+      "left_coefficients": [
+        {
+          "coefficient": "-1/1",
+          "powers": {
+            "abs_condensation": 1,
+            "bill": 4,
+            "condensation_sweep": 1
+          }
+        },
+        {
+          "coefficient": "1/1",
+          "powers": {
+            "abs_condensation": 1,
+            "bill": 5,
+            "condensation_sweep": 1
+          }
+        },
+        {
+          "coefficient": "-1/1",
+          "powers": {
+            "bill": 4,
+            "chart_sweep": 1
+          }
+        },
+        {
+          "coefficient": "-1/1",
+          "powers": {
+            "bill": 4,
+            "tickets": 1
+          }
+        },
+        {
+          "coefficient": "1/1",
+          "powers": {
+            "bill": 5,
+            "chart_sweep": 1
+          }
+        },
+        {
+          "coefficient": "1/1",
+          "powers": {
+            "bill": 5,
+            "tickets": 1
+          }
+        }
+      ],
+      "name": "upkeep_fifth_power_gap",
+      "right_coefficients": [
+        {
+          "coefficient": "-1/1",
+          "powers": {
+            "abs_condensation": 1,
+            "bill": 4,
+            "condensation_sweep": 1
+          }
+        },
+        {
+          "coefficient": "1/1",
+          "powers": {
+            "abs_condensation": 1,
+            "bill": 5,
+            "condensation_sweep": 1
+          }
+        },
+        {
+          "coefficient": "-1/1",
+          "powers": {
+            "bill": 4,
+            "chart_sweep": 1
+          }
+        },
+        {
+          "coefficient": "-1/1",
+          "powers": {
+            "bill": 4,
+            "tickets": 1
+          }
+        },
+        {
+          "coefficient": "1/1",
+          "powers": {
+            "bill": 5,
+            "chart_sweep": 1
+          }
+        },
+        {
+          "coefficient": "1/1",
+          "powers": {
+            "bill": 5,
+            "tickets": 1
+          }
+        }
+      ],
+      "scope": "Nonnegative for bill>=1 and nonnegative source costs."
+    },
+    {
+      "difference_coefficients": [],
+      "left_coefficients": [
+        {
+          "coefficient": "-2/1",
+          "powers": {}
+        },
+        {
+          "coefficient": "2/1",
+          "powers": {
+            "v": 2
+          }
+        }
+      ],
+      "name": "small_bill_last_step",
+      "right_coefficients": [
+        {
+          "coefficient": "-2/1",
+          "powers": {}
+        },
+        {
+          "coefficient": "2/1",
+          "powers": {
+            "v": 2
+          }
+        }
+      ],
+      "scope": "Nonnegative for v=log(betaF)>=1."
+    },
+    {
+      "difference_coefficients": [],
+      "left_coefficients": [
+        {
+          "coefficient": "-25/2",
+          "powers": {}
+        },
+        {
+          "coefficient": "-1/1",
+          "powers": {
+            "nonnegative_log_level": 1
+          }
+        },
+        {
+          "coefficient": "1/2",
+          "powers": {
+            "radical": 2
+          }
+        }
+      ],
+      "name": "threshold_root_relation",
+      "right_coefficients": [
+        {
+          "coefficient": "-25/2",
+          "powers": {}
+        },
+        {
+          "coefficient": "-1/1",
+          "powers": {
+            "nonnegative_log_level": 1
+          }
+        },
+        {
+          "coefficient": "1/2",
+          "powers": {
+            "radical": 2
+          }
+        }
+      ],
+      "scope": "Zero under radical^2=25+2*level; nonnegative square root used in the proof."
+    },
+    {
+      "difference_coefficients": [],
+      "left_coefficients": [
+        {
+          "coefficient": "10/1",
+          "powers": {
+            "v": 1
+          }
+        },
+        {
+          "coefficient": "-2/1",
+          "powers": {
+            "v": 2
+          }
+        },
+        {
+          "coefficient": "-10/1",
+          "powers": {
+            "w": 1
+          }
+        },
+        {
+          "coefficient": "2/1",
+          "powers": {
+            "w": 2
+          }
+        }
+      ],
+      "name": "threshold_monotonicity",
+      "right_coefficients": [
+        {
+          "coefficient": "10/1",
+          "powers": {
+            "v": 1
+          }
+        },
+        {
+          "coefficient": "-2/1",
+          "powers": {
+            "v": 2
+          }
+        },
+        {
+          "coefficient": "-10/1",
+          "powers": {
+            "w": 1
+          }
+        },
+        {
+          "coefficient": "2/1",
+          "powers": {
+            "w": 2
+          }
+        }
+      ],
+      "scope": "Nonnegative for w>=v>=5."
+    },
+    {
+      "difference_coefficients": [],
+      "left_coefficients": [
+        {
+          "coefficient": "1/1",
+          "powers": {
+            "packet_expense": 1
+          }
+        },
+        {
+          "coefficient": "-1/2",
+          "powers": {
+            "physical_gain": 1
+          }
+        }
+      ],
+      "name": "retained_half_gain",
+      "right_coefficients": [
+        {
+          "coefficient": "1/1",
+          "powers": {
+            "packet_expense": 1
+          }
+        },
+        {
+          "coefficient": "-1/2",
+          "powers": {
+            "physical_gain": 1
+          }
+        }
+      ],
+      "scope": "Nonpositive only after the scalar absorption theorem is applied."
+    }
+  ],
+  "not_checked": [
+    "Infinite-dimensional or volume-uniform analytic premises",
+    "Norm/logarithm/exponential order implications",
+    "Fresh Lean replay or official acceptance",
+    "Joint warning/molecule integration",
+    "Supersymmetric construction or milestone scoring"
+  ],
+  "program_sha256": "66e1c5d7358522f6440ec770419b5636b0fe2d4d7f627d8ed7c988bcf1a82d76",
+  "proof_documents_sha256": {
+    "packet_energy_derivation.md": "4da073235a656ed89d688ca1ff478651a67038e5a77391188fb4c96e248a87c4",
+    "quantitative_improvements.md": "164dc938a89e09a5760f494a8dca7148240664727c9638608c989f169f9d2cec"
+  },
+  "rational_polynomial_identities": 14,
+  "research_input": "42404cfdde804e3fbac854066dbb43e9c1c7cae3",
+  "retained_monitor_coefficient": "1/4",
+  "retained_physical_gain_ratio": "1/2",
+  "schema": "october-ym-packet-exact-algebra-v1",
+  "scientific_scope": "Finite exact rational Laurent-polynomial identities and integer constants only.",
+  "source_review_commit": "b379615f559643d30b49fb2e05e1efb83d755fc8",
+  "status": "passed",
+  "unchanged_quadratic_residual_ratio": "1/1"
+}

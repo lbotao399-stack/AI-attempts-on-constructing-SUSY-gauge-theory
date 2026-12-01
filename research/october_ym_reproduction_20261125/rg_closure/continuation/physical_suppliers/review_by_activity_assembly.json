@@ -1,0 +1,300 @@
+{
+  "schema_version": 1,
+  "reviewer": "OpenAI ChatGPT GPT-6 Astra Pro /root/rg_closure_derivation",
+  "date": "2026-11-25",
+  "research_input": "42404cfdde804e3fbac854066dbb43e9c1c7cae3",
+  "source_pins": {
+    "committee": "b379615f559643d30b49fb2e05e1efb83d755fc8",
+    "original": "3456e5e75cf8d4cd558955a5c7638fba2d68f464"
+  },
+  "source_inventory_sha256": {
+    "/workspace/scratch/9d222de56083/ym-review/submissions/openai-20261028/submission": "7b4aefb2b7554495342c87ae9123e3e4137d02f0c03a08ed3eefe5988f4d9329",
+    "/workspace/scratch/9d222de56083/ym-source": "7b4aefb2b7554495342c87ae9123e3e4137d02f0c03a08ed3eefe5988f4d9329"
+  },
+  "reviewed_artifacts_sha256": {
+    "packet_energy_derivation.md": "4da073235a656ed89d688ca1ff478651a67038e5a77391188fb4c96e248a87c4",
+    "quantitative_improvements.md": "164dc938a89e09a5760f494a8dca7148240664727c9638608c989f169f9d2cec",
+    "verify_exact_algebra.py": "66e1c5d7358522f6440ec770419b5636b0fe2d4d7f627d8ed7c988bcf1a82d76"
+  },
+  "review_sha256": "cb451975b9dd723d38a145dc71a3df41b4b42b08b2647f51fb187b85ad186448",
+  "algebra_receipt_sha256": "e74d9efe6f8ceeefd7ad9da9568c416a3363d8d9d9bd48a08174eb2dd362a123",
+  "finite_check": {
+    "status": "passed",
+    "rational_polynomial_identities": 14,
+    "fourth_power_constants": 6
+  },
+  "selected_files_checked": 19,
+  "declaration_anchors_checked": 61,
+  "files": [
+    {
+      "path": "YM/Gauge/Colors.lean",
+      "sha256": "b908d8de3831e5bc9ba719d85304463c6c7387fba188c35b395944d487e5ab9c",
+      "explicit_declaration_anchors": [
+        "colorScale",
+        "colorMat_norm",
+        "trace_color"
+      ],
+      "committee_inventory_matches": true,
+      "original_inventory_matches": true,
+      "original_file_matches": true,
+      "declaration_anchors_present": true
+    },
+    {
+      "path": "YM/Work/E05.lean",
+      "sha256": "a26769c753787ab953ce6e28476e891f80bd3c352846f264384da6953b3fe176",
+      "explicit_declaration_anchors": [
+        "curvature_lower"
+      ],
+      "committee_inventory_matches": true,
+      "original_inventory_matches": true,
+      "original_file_matches": true,
+      "declaration_anchors_present": true
+    },
+    {
+      "path": "YM/Pressure/Seeds.lean",
+      "sha256": "ac93d1b5bfb48b696700dd199cbf525c6a25b3db2ae806a19d6ade203b1c69c3",
+      "explicit_declaration_anchors": [
+        "radiusB",
+        "betaF",
+        "temp",
+        "fiery",
+        "shares",
+        "SliceSet",
+        "Plot"
+      ],
+      "committee_inventory_matches": true,
+      "original_inventory_matches": true,
+      "original_file_matches": true,
+      "declaration_anchors_present": true
+    },
+    {
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Numerics.lean",
+      "sha256": "81eef9c85ca9b939a52b5edff90ce3890c2a943d348b27cffe68c467681034c6",
+      "explicit_declaration_anchors": [
+        "Rate"
+      ],
+      "committee_inventory_matches": true,
+      "original_inventory_matches": true,
+      "original_file_matches": true,
+      "declaration_anchors_present": true
+    },
+    {
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Room.lean",
+      "sha256": "25351314a028eec13167415efea8ab5d398568d7df4878e095019b71aa0e5858",
+      "explicit_declaration_anchors": [
+        "Room"
+      ],
+      "committee_inventory_matches": true,
+      "original_inventory_matches": true,
+      "original_file_matches": true,
+      "declaration_anchors_present": true
+    },
+    {
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Intake.lean",
+      "sha256": "57028686dfb6e0d194c92d99504040dbdb536b9ec655eb08939653b9e517bdc6",
+      "explicit_declaration_anchors": [
+        "Intake",
+        "positive"
+      ],
+      "committee_inventory_matches": true,
+      "original_inventory_matches": true,
+      "original_file_matches": true,
+      "declaration_anchors_present": true
+    },
+    {
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/PatchCap.lean",
+      "sha256": "2e5bc033ae921791feca9f1ab600483948d2fa0bf50dc032961cfd92eb98d587",
+      "explicit_declaration_anchors": [
+        "strokes",
+        "marks_here"
+      ],
+      "committee_inventory_matches": true,
+      "original_inventory_matches": true,
+      "original_file_matches": true,
+      "declaration_anchors_present": true
+    },
+    {
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Remainder.lean",
+      "sha256": "7f0b4d3d027787134f35ec8efbedac93dca98c4984398837c2e3b1bce32a231b",
+      "explicit_declaration_anchors": [
+        "flaw",
+        "crown_split",
+        "soft",
+        "splitF",
+        "softI",
+        "splitI",
+        "sqrt_compare",
+        "flaw_bound",
+        "ticket_sq",
+        "accuracy2",
+        "soft_bills"
+      ],
+      "committee_inventory_matches": true,
+      "original_inventory_matches": true,
+      "original_file_matches": true,
+      "declaration_anchors_present": true
+    },
+    {
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Outer.lean",
+      "sha256": "94f04903628a27418feaccde8deed31bb36b730373a505ad7844fc06cd4a8628",
+      "explicit_declaration_anchors": [
+        "letters_N",
+        "letters_C",
+        "letters_LD"
+      ],
+      "committee_inventory_matches": true,
+      "original_inventory_matches": true,
+      "original_file_matches": true,
+      "declaration_anchors_present": true
+    },
+    {
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Annulus.lean",
+      "sha256": "c183172e1565a5a97d1fd38b83e803408fb84e10497c39bc5ef8dea4ed8c2b5d",
+      "explicit_declaration_anchors": [
+        "turn_debit",
+        "Controlled",
+        "fosters",
+        "light_costs",
+        "annulus"
+      ],
+      "committee_inventory_matches": true,
+      "original_inventory_matches": true,
+      "original_file_matches": true,
+      "declaration_anchors_present": true
+    },
+    {
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Census.lean",
+      "sha256": "12072a033c3254742be9ed4f270db187f46444eb6069283848b59be46bf9ee3b",
+      "explicit_declaration_anchors": [
+        "spots",
+        "postedBound",
+        "width_bound"
+      ],
+      "committee_inventory_matches": true,
+      "original_inventory_matches": true,
+      "original_file_matches": true,
+      "declaration_anchors_present": true
+    },
+    {
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/AssignedPrice.lean",
+      "sha256": "c8900cb1b3f09231c49b9c23029a62d3ffce9fd974bf2a969d174dcfac1d8dd8",
+      "explicit_declaration_anchors": [
+        "expenses",
+        "earns"
+      ],
+      "committee_inventory_matches": true,
+      "original_inventory_matches": true,
+      "original_file_matches": true,
+      "declaration_anchors_present": true
+    },
+    {
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Sector.lean",
+      "sha256": "382c933f4b4157a6287fa0f361bf89fbf0a9e9dad46b73f36415b3f3e0a865cf",
+      "explicit_declaration_anchors": [
+        "bought"
+      ],
+      "committee_inventory_matches": true,
+      "original_inventory_matches": true,
+      "original_file_matches": true,
+      "declaration_anchors_present": true
+    },
+    {
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Steam.lean",
+      "sha256": "ac2941e75b65d43932dd9d0eb9134643eec9944dc9668730252063899be3de93",
+      "explicit_declaration_anchors": [
+        "measure_g",
+        "steamLog",
+        "steam",
+        "steam_le",
+        "aftermath",
+        "scaled"
+      ],
+      "committee_inventory_matches": true,
+      "original_inventory_matches": true,
+      "original_file_matches": true,
+      "declaration_anchors_present": true
+    },
+    {
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Revenue.lean",
+      "sha256": "825cd6b02582c4fcac11ae0ab7b5aae0dad884f2b910fbc2e1ded19a7d7abb85",
+      "explicit_declaration_anchors": [
+        "Pack",
+        "ticket_cost",
+        "sweeps",
+        "upkeep",
+        "steam_prices"
+      ],
+      "committee_inventory_matches": true,
+      "original_inventory_matches": true,
+      "original_file_matches": true,
+      "declaration_anchors_present": true
+    },
+    {
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Shutter.lean",
+      "sha256": "cd6031718d5f625be79f862b758b6c085d5bfa9a2ebae415c0d4dc4c17e409dc",
+      "explicit_declaration_anchors": [
+        "Rotator"
+      ],
+      "committee_inventory_matches": true,
+      "original_inventory_matches": true,
+      "original_file_matches": true,
+      "declaration_anchors_present": true
+    },
+    {
+      "path": "YM/Push/SECTOR_MEASURE/Oriented.lean",
+      "sha256": "4b2af6bfcee8cb1e1238d486923f4479d959988d827dbe73f5c76e8ef5dd77c3",
+      "explicit_declaration_anchors": [
+        "PointCharge",
+        "points_grant"
+      ],
+      "committee_inventory_matches": true,
+      "original_inventory_matches": true,
+      "original_file_matches": true,
+      "declaration_anchors_present": true
+    },
+    {
+      "path": "YM/Push/ABSOLUTE_SUMS/Delay.lean",
+      "sha256": "d56f1e451af24d1fa444b1f8fd2bd5aca458088821960cd43ab7294c15d236a9",
+      "explicit_declaration_anchors": [
+        "bill",
+        "comparison",
+        "small_bill",
+        "monitor_pays"
+      ],
+      "committee_inventory_matches": true,
+      "original_inventory_matches": true,
+      "original_file_matches": true,
+      "declaration_anchors_present": true
+    },
+    {
+      "path": "YM/Next/FLUCTUATIONS/Grants.lean",
+      "sha256": "2cb940bce4b11af6c18e4040c6c9384f5a5e4310995bd950a657d54991a8d436",
+      "explicit_declaration_anchors": [
+        "grants"
+      ],
+      "committee_inventory_matches": true,
+      "original_inventory_matches": true,
+      "original_file_matches": true,
+      "declaration_anchors_present": true
+    }
+  ],
+  "mathematical_review_result": "pass at stated conditional scope",
+  "claims_reviewed": [
+    "full nonlinear square and actual weighted curvature premise",
+    "same-hypothesis quartic refinement by 1/9 only",
+    "all annulus row species and one-sided unselected bound",
+    "same PointCharge under orientation averaging",
+    "complete packet product and both Rotator hypotheses",
+    "explicit threshold for final half-gain absorption"
+  ],
+  "resolved_edits": [
+    "flaw delimiter",
+    "multiplication by R.beta",
+    "joint warning/packet integral scope sentence"
+  ],
+  "unresolved_mathematical_corrections": [],
+  "kernel_replayed": false,
+  "milestone_credit_awarded": false,
+  "passed": true,
+  "errors": []
+}

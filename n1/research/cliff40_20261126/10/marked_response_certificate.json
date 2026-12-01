@@ -1,0 +1,174 @@
+{
+  "arithmetic": "exact integers and fractions; no floating point",
+  "complete_even_source_cumulants": {
+    "all_nonempty_subsets_checked": 7,
+    "connected_terms": 43,
+    "mark_count": 3,
+    "normalized_mgf_terms": 24,
+    "top_cumulant_all_coefficients": [
+      [
+        0,
+        0,
+        0,
+        "2081024/645196518721"
+      ],
+      [
+        0,
+        3,
+        0,
+        "2081024/645196518721"
+      ],
+      [
+        0,
+        9,
+        0,
+        "2178816/645196518721"
+      ],
+      [
+        0,
+        12,
+        0,
+        "-135266560/645196518721"
+      ],
+      [
+        0,
+        18,
+        0,
+        "2081024/645196518721"
+      ],
+      [
+        0,
+        27,
+        0,
+        "-2178816/645196518721"
+      ],
+      [
+        0,
+        30,
+        0,
+        "-135266560/645196518721"
+      ],
+      [
+        0,
+        36,
+        2,
+        "-276840192/645196518721"
+      ],
+      [
+        0,
+        39,
+        2,
+        "-276840192/645196518721"
+      ],
+      [
+        0,
+        45,
+        2,
+        "-2146048/645196518721"
+      ],
+      [
+        0,
+        48,
+        1,
+        "2081024/645196518721"
+      ],
+      [
+        0,
+        51,
+        1,
+        "2081024/645196518721"
+      ],
+      [
+        0,
+        60,
+        1,
+        "-135266560/645196518721"
+      ]
+    ]
+  },
+  "excluded_claims": [
+    "No actual Wilson--Majorana source-stable chart identity is checked.",
+    "No cutoff, volume, all-depth or continuum claim follows from these finite checks.",
+    "No Lean theorem is introduced or replayed."
+  ],
+  "finite_model": "three-label hard-core path with all repeated logarithm occurrences",
+  "negative_controls": {
+    "actual_covariance": "-33024/74666881",
+    "actual_mixed_log_coefficient": [
+      [
+        0,
+        0,
+        0,
+        "7/64"
+      ]
+    ],
+    "incorrect_affine_mixed_log_coefficient": [
+      [
+        0,
+        0,
+        0,
+        "-1/64"
+      ]
+    ],
+    "incorrect_uncentered_moment": "0",
+    "omitted_normalized_denominator_detected": true,
+    "omitted_same_activity_mixed_contact_detected": true
+  },
+  "partition_function": "8641/8192",
+  "repeated_occurrences": {
+    "exact_log_coefficients": [
+      "7/128",
+      "-45/32768",
+      "301/6291456",
+      "-2017/1073741824",
+      "13517/171798691840",
+      "-30195/8796093022208",
+      "86723/562949953421312",
+      "-4068257/576460752303423488"
+    ],
+    "maximum_occurrences": 8,
+    "same_label_four_occurrences": -6
+  },
+  "response_constants": {
+    "deformed_ratio": "1/2",
+    "exact_boundary_lipschitz_constant": "8/3",
+    "exact_mixed_response_coefficients": [
+      "1/784",
+      "1/43904",
+      "9/9834496",
+      "9/137682944",
+      "225/30840979456",
+      "2025/1727094849536",
+      "2025/7895290740736",
+      "2025/27633517592576"
+    ],
+    "mixed_response_orders": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "strict_reserve_cases": 8,
+    "unmarked_ratio": "1/4"
+  },
+  "scalar_marked_cumulants": {
+    "all_nonempty_subsets_checked": 63,
+    "connected_terms": 63,
+    "mark_count": 6,
+    "normalized_mgf_terms": 36,
+    "top_cumulant_all_coefficients": [
+      [
+        0,
+        0,
+        0,
+        "21290706009096906752/416278547769697703475841"
+      ]
+    ]
+  },
+  "schema_version": 1,
+  "task": "cliff40-10"
+}

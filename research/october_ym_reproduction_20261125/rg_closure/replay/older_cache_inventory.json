@@ -1,0 +1,42 @@
+{
+  "observed_utc": "2026-11-25T12:13:20.354970+00:00",
+  "agent": "replay_recovery",
+  "scope": "Read-only inventory of observed older source candidates; matching pin files alone do not validate every source file or any proof object.",
+  "candidates": [
+    {
+      "path": "/workspace/scratch/9d222de56083/ym-review/submissions/openai-20261028/submission",
+      "exists": true,
+      "pin_file_matches": {
+        "lean-toolchain": true,
+        "lake-manifest.json": true,
+        "SOURCES.sha256": true
+      },
+      "build_directory_present": false,
+      "existing_olean_files": 0
+    },
+    {
+      "path": "/workspace/scratch/9d222de56083/ym_archive/OpenAI-YM-20261028-main",
+      "exists": true,
+      "pin_file_matches": {
+        "lean-toolchain": true,
+        "lake-manifest.json": true,
+        "SOURCES.sha256": true
+      },
+      "build_directory_present": false,
+      "existing_olean_files": 0
+    },
+    {
+      "path": "/workspace/scratch/9d222de56083/ym-source",
+      "exists": true,
+      "pin_file_matches": {
+        "lean-toolchain": true,
+        "lake-manifest.json": true,
+        "SOURCES.sha256": true
+      },
+      "build_directory_present": false,
+      "existing_olean_files": 0
+    }
+  ],
+  "files_copied": false,
+  "active_builder_modified": false
+}

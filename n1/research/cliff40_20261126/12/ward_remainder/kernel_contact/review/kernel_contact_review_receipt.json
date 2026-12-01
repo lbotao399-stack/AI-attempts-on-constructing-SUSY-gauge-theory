@@ -1,0 +1,73 @@
+{
+  "schema": "independent-bounded-kernel-contact-review-v1",
+  "human_operator": "Li Botao",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/cliff_task_audit",
+  "author": "ChatGPT, GPT-6 Astra Pro, root coordinating agent",
+  "review_relationship": "Separate internal agent; same model family; not external human or formal verification",
+  "decision": "ACCEPT bounded analytic kernel-contact theorem only",
+  "scope": "n1/research/cliff40_20261126/12/ward_remainder/kernel_contact/",
+  "parent_commit": "9ce8a0d8426c15488b61b60059a7ffa06b4021a0",
+  "input_main": "aac65b7e7e20d09d761487254c62fb962c06301c",
+  "review": {
+    "bytes": 5779,
+    "sha256": "2e62285db2670830a6c43da72933b8b2a383b3336f0a78ecf137bc880c77c19c",
+    "git_blob_sha1": "537d03c6cb85b8cb9fc9cbd940b64944846c496c"
+  },
+  "replay": {
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "-I",
+      "-B",
+      "/workspace/scratch/7841cc900817/repo/n1/research/cliff40_20261126/12/ward_remainder/kernel_contact/verify_complete_coefficient_contact.py"
+    ],
+    "started_utc": "2026-11-26T04:49:18.639589+00:00",
+    "finished_utc": "2026-11-26T04:49:21.843334+00:00",
+    "exit_code": 0,
+    "author_files_unchanged": true
+  },
+  "author_files": {
+    "complete_coefficient_contact.md": {
+      "bytes": 12141,
+      "sha256": "83d2b6949a2485741115bfa4a0c6e233a2a8892b34c1244f2b46847eaf2d746b",
+      "git_blob_sha1": "305d25694eb4f5329a4db8a381b79e43df89dbd8"
+    },
+    "complete_coefficient_contact_certificate.json": {
+      "bytes": 5278,
+      "sha256": "71caaf3b6e5228c9802718efb61c96afa690ff5dee277060b18e28a46b7d964f",
+      "git_blob_sha1": "4f27f042e5d77a8fa4b4e5e04e20c7ee36c238e3"
+    },
+    "source_registry.json": {
+      "bytes": 4456,
+      "sha256": "78727938700738f84ca9a1cb9c2826c99b30ab8fe33435ec7ea6e2137ee918b3",
+      "git_blob_sha1": "07810ddcd203af4a2981d401df2e587cd85cfc91"
+    },
+    "upstream/kernel_derivative_bound.md": {
+      "bytes": 18232,
+      "sha256": "46614d3d914f661eaa646665ef7c74eed44030ea10e27046e1ea2280788b5d17",
+      "git_blob_sha1": "328e090b6f96e4b49fe33e90480c5396bb6c7d32"
+    },
+    "verify_complete_coefficient_contact.py": {
+      "bytes": 10648,
+      "sha256": "7347de345b54f0696ad2c622a1527921768e870221415521e8b4462a3c29f599",
+      "git_blob_sha1": "f9ff5fe1bb375698257238b1cc39e0e7e66bb15c"
+    }
+  },
+  "log": {
+    "bytes": 210,
+    "sha256": "37e961aea5897cdf3f827b3c76d7c7b8138590bb55e986d11af6c80d26bb333e",
+    "git_blob_sha1": "53723ec8c029f5b6aaf09fb9bdfe5e3072d66cef"
+  },
+  "replay_result": {
+    "bytes": 2944,
+    "sha256": "208f6d30b07146d4962855c5cffd446c86436ff94a045c622a2ee888423aa1f4",
+    "git_blob_sha1": "a94c3899f4b8b3f1277eace1449f21625cac1366"
+  },
+  "certificate_comparison": "Exact parsed JSON equality; no certificate rewriting during independent replay",
+  "score_or_milestone_change": false,
+  "remaining": [
+    "Complete ordered gauge jets and support norm",
+    "Centered shortest-path kernel extension",
+    "Physical normalized Ward density and gauge-kernel/reference contacts",
+    "Conditional mixing and repeated interacting closure"
+  ]
+}

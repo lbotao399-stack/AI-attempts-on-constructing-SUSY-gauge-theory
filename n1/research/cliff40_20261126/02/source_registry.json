@@ -1,0 +1,1542 @@
+{
+  "main_input": "8a3955f7e378c1e7779e4e9123f4a83a8ce63e84",
+  "october_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "october_source_status": "read at exact detached source commit; no Lean build run",
+  "october_sources": [
+    {
+      "declarations": [
+        {
+          "kind": "def",
+          "line": 30,
+          "name_in_file": "IsAffineDirection"
+        },
+        {
+          "kind": "def",
+          "line": 34,
+          "name_in_file": "logHessian"
+        },
+        {
+          "kind": "structure",
+          "line": 37,
+          "name_in_file": "RegularAddress"
+        },
+        {
+          "kind": "structure",
+          "line": 42,
+          "name_in_file": "ForcedAddress"
+        },
+        {
+          "kind": "def",
+          "line": 54,
+          "name_in_file": "eligible"
+        },
+        {
+          "kind": "def",
+          "line": 59,
+          "name_in_file": "SumBudget"
+        },
+        {
+          "kind": "structure",
+          "line": 62,
+          "name_in_file": "Activities"
+        },
+        {
+          "kind": "structure",
+          "line": 70,
+          "name_in_file": "RegularFamily"
+        },
+        {
+          "kind": "structure",
+          "line": 77,
+          "name_in_file": "ForcedFamily"
+        },
+        {
+          "kind": "structure",
+          "line": 87,
+          "name_in_file": "Moves"
+        },
+        {
+          "kind": "def",
+          "line": 98,
+          "name_in_file": "EBound"
+        },
+        {
+          "kind": "def",
+          "line": 102,
+          "name_in_file": "KBound"
+        },
+        {
+          "kind": "structure",
+          "line": 106,
+          "name_in_file": "Valid"
+        },
+        {
+          "kind": "def",
+          "line": 114,
+          "name_in_file": "admissible"
+        },
+        {
+          "kind": "theorem",
+          "line": 118,
+          "name_in_file": "admissible_borel"
+        },
+        {
+          "kind": "def",
+          "line": 125,
+          "name_in_file": "gasOccurrence"
+        },
+        {
+          "kind": "def",
+          "line": 129,
+          "name_in_file": "gas"
+        },
+        {
+          "kind": "def",
+          "line": 131,
+          "name_in_file": "regularOccurrence"
+        },
+        {
+          "kind": "def",
+          "line": 132,
+          "name_in_file": "additive"
+        },
+        {
+          "kind": "theorem",
+          "line": 135,
+          "name_in_file": "gas_one"
+        }
+      ],
+      "git_blob": "68d9b34b5ad48022c1717158da1978f67fffb7c8",
+      "path": "YM/RG/Activities.lean",
+      "sha256": "211d39efa8b42d83ac10953da13ff83de8a7540b0555938d6beda2e72563c1ce",
+      "url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/RG/Activities.lean"
+    },
+    {
+      "declarations": [
+        {
+          "kind": "structure",
+          "line": 38,
+          "name_in_file": "Slot"
+        },
+        {
+          "kind": "def",
+          "line": 45,
+          "name_in_file": "offset"
+        },
+        {
+          "kind": "def",
+          "line": 47,
+          "name_in_file": "stencil"
+        },
+        {
+          "kind": "def",
+          "line": 50,
+          "name_in_file": "length"
+        },
+        {
+          "kind": "def",
+          "line": 52,
+          "name_in_file": "eval"
+        },
+        {
+          "kind": "def",
+          "line": 55,
+          "name_in_file": "atSite"
+        },
+        {
+          "kind": "theorem",
+          "line": 58,
+          "name_in_file": "eval_norm"
+        },
+        {
+          "kind": "theorem",
+          "line": 63,
+          "name_in_file": "cont"
+        },
+        {
+          "kind": "theorem",
+          "line": 72,
+          "name_in_file": "covered"
+        },
+        {
+          "kind": "structure",
+          "line": 84,
+          "name_in_file": "Atom"
+        },
+        {
+          "kind": "def",
+          "line": 91,
+          "name_in_file": "length"
+        },
+        {
+          "kind": "def",
+          "line": 93,
+          "name_in_file": "magnitude"
+        },
+        {
+          "kind": "def",
+          "line": 95,
+          "name_in_file": "budget"
+        },
+        {
+          "kind": "def",
+          "line": 97,
+          "name_in_file": "poly"
+        },
+        {
+          "kind": "def",
+          "line": 99,
+          "name_in_file": "Invariant"
+        },
+        {
+          "kind": "def",
+          "line": 101,
+          "name_in_file": "stencil"
+        },
+        {
+          "kind": "def",
+          "line": 103,
+          "name_in_file": "footprint"
+        },
+        {
+          "kind": "def",
+          "line": 105,
+          "name_in_file": "unmasked"
+        },
+        {
+          "kind": "def",
+          "line": 107,
+          "name_in_file": "placed"
+        },
+        {
+          "kind": "theorem",
+          "line": 110,
+          "name_in_file": "lower_budget"
+        },
+        {
+          "kind": "theorem",
+          "line": 113,
+          "name_in_file": "unmasked_cont"
+        },
+        {
+          "kind": "theorem",
+          "line": 116,
+          "name_in_file": "unmasked_bound"
+        },
+        {
+          "kind": "lemma",
+          "line": 130,
+          "name_in_file": "placed_bound"
+        },
+        {
+          "kind": "structure",
+          "line": 139,
+          "name_in_file": "Clip"
+        },
+        {
+          "kind": "structure",
+          "line": 150,
+          "name_in_file": "PathData"
+        },
+        {
+          "kind": "def",
+          "line": 158,
+          "name_in_file": "symbol0"
+        },
+        {
+          "kind": "def",
+          "line": 161,
+          "name_in_file": "metric_zero"
+        },
+        {
+          "kind": "def",
+          "line": 164,
+          "name_in_file": "loop_coeff"
+        },
+        {
+          "kind": "def",
+          "line": 167,
+          "name_in_file": "loop_jets"
+        },
+        {
+          "kind": "structure",
+          "line": 173,
+          "name_in_file": "Bounds"
+        },
+        {
+          "kind": "def",
+          "line": 187,
+          "name_in_file": "ellTerms"
+        },
+        {
+          "kind": "def",
+          "line": 190,
+          "name_in_file": "ell"
+        },
+        {
+          "kind": "theorem",
+          "line": 192,
+          "name_in_file": "ell_dominated"
+        },
+        {
+          "kind": "theorem",
+          "line": 202,
+          "name_in_file": "ell_meas"
+        },
+        {
+          "kind": "def",
+          "line": 210,
+          "name_in_file": "kept"
+        },
+        {
+          "kind": "lemma",
+          "line": 213,
+          "name_in_file": "kept_closed"
+        },
+        {
+          "kind": "def",
+          "line": 218,
+          "name_in_file": "clipped"
+        },
+        {
+          "kind": "def",
+          "line": 221,
+          "name_in_file": "baseTerm"
+        },
+        {
+          "kind": "def",
+          "line": 226,
+          "name_in_file": "atomSeries"
+        },
+        {
+          "kind": "lemma",
+          "line": 229,
+          "name_in_file": "atom_dominated"
+        },
+        {
+          "kind": "def",
+          "line": 236,
+          "name_in_file": "principal"
+        },
+        {
+          "kind": "def",
+          "line": 241,
+          "name_in_file": "inChannels"
+        }
+      ],
+      "git_blob": "da99ef6eb9a0467e319ea476f6893d64c7b140de",
+      "path": "YM/RG/PathActions.lean",
+      "sha256": "ee960e9ac23b6aa3b1326d7cfe9beb7aa38921f2531401d63d7e920644448805",
+      "url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/RG/PathActions.lean"
+    },
+    {
+      "declarations": [
+        {
+          "kind": "structure",
+          "line": 45,
+          "name_in_file": "Stage"
+        },
+        {
+          "kind": "structure",
+          "line": 64,
+          "name_in_file": "Calendar"
+        },
+        {
+          "kind": "abbrev",
+          "line": 77,
+          "name_in_file": "params"
+        },
+        {
+          "kind": "def",
+          "line": 79,
+          "name_in_file": "hatBeta"
+        },
+        {
+          "kind": "def",
+          "line": 80,
+          "name_in_file": "hatCoupling"
+        },
+        {
+          "kind": "def",
+          "line": 81,
+          "name_in_file": "monitor"
+        },
+        {
+          "kind": "def",
+          "line": 82,
+          "name_in_file": "coverSize"
+        },
+        {
+          "kind": "def",
+          "line": 83,
+          "name_in_file": "threshold"
+        },
+        {
+          "kind": "def",
+          "line": 84,
+          "name_in_file": "allowance"
+        },
+        {
+          "kind": "def",
+          "line": 85,
+          "name_in_file": "forcedAllowance"
+        },
+        {
+          "kind": "def",
+          "line": 86,
+          "name_in_file": "loopCap"
+        },
+        {
+          "kind": "def",
+          "line": 88,
+          "name_in_file": "op"
+        },
+        {
+          "kind": "structure",
+          "line": 97,
+          "name_in_file": "Fits"
+        },
+        {
+          "kind": "structure",
+          "line": 120,
+          "name_in_file": "BlockControl"
+        },
+        {
+          "kind": "structure",
+          "line": 131,
+          "name_in_file": "Levels"
+        },
+        {
+          "kind": "abbrev",
+          "line": 138,
+          "name_in_file": "S"
+        },
+        {
+          "kind": "abbrev",
+          "line": 139,
+          "name_in_file": "params"
+        },
+        {
+          "kind": "def",
+          "line": 141,
+          "name_in_file": "budget"
+        },
+        {
+          "kind": "theorem",
+          "line": 158,
+          "name_in_file": "transition_mass"
+        },
+        {
+          "kind": "structure",
+          "line": 165,
+          "name_in_file": "Rep"
+        },
+        {
+          "kind": "def",
+          "line": 176,
+          "name_in_file": "exponent"
+        },
+        {
+          "kind": "def",
+          "line": 179,
+          "name_in_file": "eval"
+        },
+        {
+          "kind": "structure",
+          "line": 181,
+          "name_in_file": "Lawful"
+        },
+        {
+          "kind": "theorem",
+          "line": 185,
+          "name_in_file": "exponentEnv"
+        },
+        {
+          "kind": "theorem",
+          "line": 195,
+          "name_in_file": "envelope"
+        },
+        {
+          "kind": "structure",
+          "line": 204,
+          "name_in_file": "History"
+        },
+        {
+          "kind": "abbrev",
+          "line": 210,
+          "name_in_file": "S"
+        },
+        {
+          "kind": "abbrev",
+          "line": 211,
+          "name_in_file": "\u03b2"
+        },
+        {
+          "kind": "structure",
+          "line": 213,
+          "name_in_file": "Conv"
+        },
+        {
+          "kind": "def",
+          "line": 223,
+          "name_in_file": "Transfer"
+        },
+        {
+          "kind": "def",
+          "line": 229,
+          "name_in_file": "Running"
+        },
+        {
+          "kind": "structure",
+          "line": 234,
+          "name_in_file": "Selected"
+        },
+        {
+          "kind": "theorem",
+          "line": 242,
+          "name_in_file": "partition_eq"
+        }
+      ],
+      "git_blob": "33365810cb4e12dac569e2e3b8d5436268614c0f",
+      "path": "YM/RG/History.lean",
+      "sha256": "ab604669cec205cd92020d34e4e672417ab40a0f484621067803548ba7bf81f6",
+      "url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/RG/History.lean"
+    },
+    {
+      "declarations": [
+        {
+          "kind": "lemma",
+          "line": 13,
+          "name_in_file": "prediction_channel"
+        },
+        {
+          "kind": "lemma",
+          "line": 22,
+          "name_in_file": "mass_channel"
+        },
+        {
+          "kind": "lemma",
+          "line": 37,
+          "name_in_file": "noise_channel"
+        },
+        {
+          "kind": "lemma",
+          "line": 50,
+          "name_in_file": "channel"
+        },
+        {
+          "kind": "lemma",
+          "line": 56,
+          "name_in_file": "covary"
+        },
+        {
+          "kind": "lemma",
+          "line": 70,
+          "name_in_file": "Calendar.blocks_go"
+        }
+      ],
+      "git_blob": "175cb5db81464f02aefeec760e7d186569fa6493",
+      "path": "YM/Branch/Covariant.lean",
+      "sha256": "a869dc46a783000876d850727b634e828d6d961b75d9bbcc6197d46c35440357",
+      "url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Branch/Covariant.lean"
+    },
+    {
+      "declarations": [
+        {
+          "kind": "theorem",
+          "line": 22,
+          "name_in_file": "expand_translate"
+        },
+        {
+          "kind": "def",
+          "line": 25,
+          "name_in_file": "shift"
+        },
+        {
+          "kind": "theorem",
+          "line": 27,
+          "name_in_file": "face_translate"
+        },
+        {
+          "kind": "theorem",
+          "line": 30,
+          "name_in_file": "base_translate"
+        },
+        {
+          "kind": "theorem",
+          "line": 36,
+          "name_in_file": "masked_pull"
+        },
+        {
+          "kind": "theorem",
+          "line": 42,
+          "name_in_file": "atom_translate"
+        },
+        {
+          "kind": "theorem",
+          "line": 46,
+          "name_in_file": "series_translate"
+        },
+        {
+          "kind": "theorem",
+          "line": 49,
+          "name_in_file": "principal_translate"
+        },
+        {
+          "kind": "theorem",
+          "line": 54,
+          "name_in_file": "channels_pull"
+        },
+        {
+          "kind": "theorem",
+          "line": 66,
+          "name_in_file": "admissible_map"
+        },
+        {
+          "kind": "theorem",
+          "line": 81,
+          "name_in_file": "exponent_pull"
+        },
+        {
+          "kind": "theorem",
+          "line": 87,
+          "name_in_file": "eval_pull"
+        },
+        {
+          "kind": "theorem",
+          "line": 92,
+          "name_in_file": "footprint_turn"
+        },
+        {
+          "kind": "def",
+          "line": 101,
+          "name_in_file": "reorient"
+        },
+        {
+          "kind": "theorem",
+          "line": 107,
+          "name_in_file": "forced_reorient"
+        },
+        {
+          "kind": "theorem",
+          "line": 109,
+          "name_in_file": "format_reorient"
+        },
+        {
+          "kind": "theorem",
+          "line": 121,
+          "name_in_file": "density_reorient"
+        },
+        {
+          "kind": "theorem",
+          "line": 140,
+          "name_in_file": "parent_affine"
+        }
+      ],
+      "git_blob": "8a2c265bbfc74ea72984d923951b09720d8b1988",
+      "path": "YM/Push/LOCAL_SPLITTING/Transport.lean",
+      "sha256": "89c0f0c2eac6258bc05f8950b6c07839081a2418d96f0980a73eb3418a5ffe72",
+      "url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Push/LOCAL_SPLITTING/Transport.lean"
+    },
+    {
+      "declarations": [
+        {
+          "kind": "def",
+          "line": 28,
+          "name_in_file": "reduced"
+        },
+        {
+          "kind": "def",
+          "line": 33,
+          "name_in_file": "exposed"
+        },
+        {
+          "kind": "def",
+          "line": 37,
+          "name_in_file": "cutR"
+        },
+        {
+          "kind": "theorem",
+          "line": 40,
+          "name_in_file": "expel"
+        },
+        {
+          "kind": "structure",
+          "line": 58,
+          "name_in_file": "Fits"
+        },
+        {
+          "kind": "def",
+          "line": 63,
+          "name_in_file": "sieve"
+        },
+        {
+          "kind": "lemma",
+          "line": 66,
+          "name_in_file": "use_gap"
+        },
+        {
+          "kind": "lemma",
+          "line": 83,
+          "name_in_file": "env_exposed"
+        },
+        {
+          "kind": "lemma",
+          "line": 91,
+          "name_in_file": "sieve_env"
+        },
+        {
+          "kind": "lemma",
+          "line": 102,
+          "name_in_file": "maskgi"
+        },
+        {
+          "kind": "lemma",
+          "line": 109,
+          "name_in_file": "lawful_gi"
+        },
+        {
+          "kind": "def",
+          "line": 140,
+          "name_in_file": "leftOver"
+        },
+        {
+          "kind": "def",
+          "line": 145,
+          "name_in_file": "cutEntry"
+        },
+        {
+          "kind": "structure",
+          "line": 151,
+          "name_in_file": "PortionCost"
+        },
+        {
+          "kind": "theorem",
+          "line": 157,
+          "name_in_file": "portionCost"
+        }
+      ],
+      "git_blob": "f46f91d85d22f67f250fc99e560130b7e6aeccf9",
+      "path": "YM/Push/SECTOR_MEASURE/Presented.lean",
+      "sha256": "5307bb5a123b9ab97d9382a26ae8b4e21c4efa1af24cdc62c16a595437525563",
+      "url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Push/SECTOR_MEASURE/Presented.lean"
+    },
+    {
+      "declarations": [
+        {
+          "kind": "def",
+          "line": 23,
+          "name_in_file": "incomingE"
+        },
+        {
+          "kind": "def",
+          "line": 24,
+          "name_in_file": "incomingK"
+        },
+        {
+          "kind": "def",
+          "line": 25,
+          "name_in_file": "loopBill"
+        },
+        {
+          "kind": "lemma",
+          "line": 27,
+          "name_in_file": "incomingE_rate"
+        },
+        {
+          "kind": "lemma",
+          "line": 33,
+          "name_in_file": "incomingK_rate"
+        },
+        {
+          "kind": "lemma",
+          "line": 37,
+          "name_in_file": "loopBill_rate"
+        },
+        {
+          "kind": "structure",
+          "line": 42,
+          "name_in_file": "Intake"
+        },
+        {
+          "kind": "lemma",
+          "line": 54,
+          "name_in_file": "positive"
+        },
+        {
+          "kind": "lemma",
+          "line": 57,
+          "name_in_file": "allocation"
+        },
+        {
+          "kind": "lemma",
+          "line": 67,
+          "name_in_file": "clock_next"
+        },
+        {
+          "kind": "lemma",
+          "line": 72,
+          "name_in_file": "intake_at"
+        }
+      ],
+      "git_blob": "27f30ba000f0f37f95c7f236195ef21decef3ea7",
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Intake.lean",
+      "sha256": "57028686dfb6e0d194c92d99504040dbdb536b9ec655eb08939653b9e517bdc6",
+      "url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Intake.lean"
+    },
+    {
+      "declarations": [
+        {
+          "kind": "abbrev",
+          "line": 38,
+          "name_in_file": "normJ"
+        },
+        {
+          "kind": "structure",
+          "line": 40,
+          "name_in_file": "Color"
+        },
+        {
+          "kind": "structure",
+          "line": 44,
+          "name_in_file": "Brush"
+        },
+        {
+          "kind": "lemma",
+          "line": 51,
+          "name_in_file": "bound"
+        },
+        {
+          "kind": "lemma",
+          "line": 52,
+          "name_in_file": "nonneg"
+        },
+        {
+          "kind": "lemma",
+          "line": 53,
+          "name_in_file": "climb"
+        },
+        {
+          "kind": "lemma",
+          "line": 57,
+          "name_in_file": "offer"
+        },
+        {
+          "kind": "lemma",
+          "line": 61,
+          "name_in_file": "certified"
+        },
+        {
+          "kind": "lemma",
+          "line": 66,
+          "name_in_file": "smaller"
+        },
+        {
+          "kind": "lemma",
+          "line": 68,
+          "name_in_file": "shimmy"
+        },
+        {
+          "kind": "lemma",
+          "line": 71,
+          "name_in_file": "smul"
+        },
+        {
+          "kind": "lemma",
+          "line": 75,
+          "name_in_file": "gathering"
+        },
+        {
+          "kind": "lemma",
+          "line": 80,
+          "name_in_file": "opposite"
+        },
+        {
+          "kind": "lemma",
+          "line": 83,
+          "name_in_file": "separating"
+        },
+        {
+          "kind": "lemma",
+          "line": 86,
+          "name_in_file": "spree"
+        },
+        {
+          "kind": "theorem",
+          "line": 93,
+          "name_in_file": "tally"
+        },
+        {
+          "kind": "lemma",
+          "line": 101,
+          "name_in_file": "twins"
+        },
+        {
+          "kind": "lemma",
+          "line": 122,
+          "name_in_file": "paints"
+        },
+        {
+          "kind": "lemma",
+          "line": 126,
+          "name_in_file": "all_prod"
+        }
+      ],
+      "git_blob": "439b7d772312ba3adeed3a22c6cc7a9c4964a987",
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Brush.lean",
+      "sha256": "ca37db313382e60dc5f115ac12d3cd7aa40d8e732f083604b83faf14059df0a1",
+      "url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Brush.lean"
+    },
+    {
+      "declarations": [
+        {
+          "kind": "lemma",
+          "line": 19,
+          "name_in_file": "trim"
+        },
+        {
+          "kind": "lemma",
+          "line": 24,
+          "name_in_file": "pine"
+        },
+        {
+          "kind": "lemma",
+          "line": 32,
+          "name_in_file": "linearB"
+        },
+        {
+          "kind": "lemma",
+          "line": 41,
+          "name_in_file": "neighborhood"
+        },
+        {
+          "kind": "lemma",
+          "line": 53,
+          "name_in_file": "compact"
+        },
+        {
+          "kind": "lemma",
+          "line": 68,
+          "name_in_file": "trail"
+        }
+      ],
+      "git_blob": "a4009c565eed5cd42d68eb4c2b14bf86eb62a51a",
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Suites.lean",
+      "sha256": "6f36166431625c35014b7d7d3958e454b2a983e0545dd672588a9674916c52f7",
+      "url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Suites.lean"
+    },
+    {
+      "declarations": [
+        {
+          "kind": "structure",
+          "line": 27,
+          "name_in_file": "Sales"
+        },
+        {
+          "kind": "lemma",
+          "line": 34,
+          "name_in_file": "raise"
+        },
+        {
+          "kind": "lemma",
+          "line": 37,
+          "name_in_file": "shift"
+        },
+        {
+          "kind": "lemma",
+          "line": 47,
+          "name_in_file": "atom"
+        },
+        {
+          "kind": "lemma",
+          "line": 57,
+          "name_in_file": "price_fst"
+        },
+        {
+          "kind": "lemma",
+          "line": 64,
+          "name_in_file": "together"
+        },
+        {
+          "kind": "lemma",
+          "line": 72,
+          "name_in_file": "rotated"
+        },
+        {
+          "kind": "lemma",
+          "line": 93,
+          "name_in_file": "anchored_sale"
+        },
+        {
+          "kind": "lemma",
+          "line": 114,
+          "name_in_file": "paths"
+        },
+        {
+          "kind": "lemma",
+          "line": 140,
+          "name_in_file": "transfers"
+        },
+        {
+          "kind": "lemma",
+          "line": 144,
+          "name_in_file": "payment"
+        }
+      ],
+      "git_blob": "f484de99956122bb7ec5d60ef38622f5950ec7b7",
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Weights.lean",
+      "sha256": "de8495ebdafafd73a7693687ad7e669fb43694620b00414ef301d5ff02ec3345",
+      "url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Weights.lean"
+    },
+    {
+      "declarations": [
+        {
+          "kind": "lemma",
+          "line": 15,
+          "name_in_file": "spin_separation"
+        },
+        {
+          "kind": "lemma",
+          "line": 16,
+          "name_in_file": "spin_wrap"
+        },
+        {
+          "kind": "lemma",
+          "line": 19,
+          "name_in_file": "spin_coord"
+        },
+        {
+          "kind": "def",
+          "line": 31,
+          "name_in_file": "pullDir"
+        },
+        {
+          "kind": "lemma",
+          "line": 33,
+          "name_in_file": "pull_increment"
+        },
+        {
+          "kind": "lemma",
+          "line": 39,
+          "name_in_file": "hessian_pull"
+        },
+        {
+          "kind": "def",
+          "line": 47,
+          "name_in_file": "orderedDir"
+        },
+        {
+          "kind": "def",
+          "line": 49,
+          "name_in_file": "reframe"
+        },
+        {
+          "kind": "def",
+          "line": 56,
+          "name_in_file": "turn"
+        },
+        {
+          "kind": "lemma",
+          "line": 60,
+          "name_in_file": "coord_down"
+        },
+        {
+          "kind": "lemma",
+          "line": 63,
+          "name_in_file": "field_down"
+        },
+        {
+          "kind": "lemma",
+          "line": 66,
+          "name_in_file": "pull_field"
+        },
+        {
+          "kind": "lemma",
+          "line": 80,
+          "name_in_file": "curl_eq"
+        },
+        {
+          "kind": "lemma",
+          "line": 84,
+          "name_in_file": "positive_turn"
+        },
+        {
+          "kind": "lemma",
+          "line": 88,
+          "name_in_file": "hessian_turn"
+        },
+        {
+          "kind": "lemma",
+          "line": 96,
+          "name_in_file": "flux_hessian_pull"
+        }
+      ],
+      "git_blob": "490223ba605ab0752cf705d535bb656770b7686f",
+      "path": "YM/AnalyticBridge/VERIFIED_RESET_STEP/Spin.lean",
+      "sha256": "5e711e88cdbc70708acdf28b33fdb16729c8c26eb1e13b46902e2e4ce984a116",
+      "url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/AnalyticBridge/VERIFIED_RESET_STEP/Spin.lean"
+    },
+    {
+      "declarations": [
+        {
+          "kind": "def",
+          "line": 14,
+          "name_in_file": "spike"
+        },
+        {
+          "kind": "lemma",
+          "line": 15,
+          "name_in_file": "spike_norm"
+        },
+        {
+          "kind": "lemma",
+          "line": 18,
+          "name_in_file": "wedge_add"
+        },
+        {
+          "kind": "lemma",
+          "line": 20,
+          "name_in_file": "wedge_smul"
+        },
+        {
+          "kind": "lemma",
+          "line": 23,
+          "name_in_file": "wedge_adj"
+        },
+        {
+          "kind": "def",
+          "line": 27,
+          "name_in_file": "labelForm"
+        },
+        {
+          "kind": "def",
+          "line": 32,
+          "name_in_file": "coeff"
+        },
+        {
+          "kind": "lemma",
+          "line": 34,
+          "name_in_file": "label_color"
+        },
+        {
+          "kind": "lemma",
+          "line": 42,
+          "name_in_file": "flux_formula"
+        },
+        {
+          "kind": "lemma",
+          "line": 50,
+          "name_in_file": "coeff_diag"
+        },
+        {
+          "kind": "lemma",
+          "line": 55,
+          "name_in_file": "coeff_diagonal"
+        },
+        {
+          "kind": "lemma",
+          "line": 63,
+          "name_in_file": "coeff_avg"
+        },
+        {
+          "kind": "lemma",
+          "line": 73,
+          "name_in_file": "coeff_bound"
+        },
+        {
+          "kind": "def",
+          "line": 87,
+          "name_in_file": "expand"
+        },
+        {
+          "kind": "def",
+          "line": 88,
+          "name_in_file": "enlarges"
+        },
+        {
+          "kind": "def",
+          "line": 89,
+          "name_in_file": "projection"
+        },
+        {
+          "kind": "def",
+          "line": 92,
+          "name_in_file": "quad"
+        },
+        {
+          "kind": "lemma",
+          "line": 93,
+          "name_in_file": "projection_eq"
+        },
+        {
+          "kind": "lemma",
+          "line": 97,
+          "name_in_file": "projection_bound"
+        },
+        {
+          "kind": "lemma",
+          "line": 103,
+          "name_in_file": "projection_diag"
+        },
+        {
+          "kind": "lemma",
+          "line": 110,
+          "name_in_file": "halo_image"
+        },
+        {
+          "kind": "lemma",
+          "line": 114,
+          "name_in_file": "expand_moves"
+        },
+        {
+          "kind": "lemma",
+          "line": 117,
+          "name_in_file": "quad_moves"
+        }
+      ],
+      "git_blob": "7b6845dd07007123bf33cc0615504961942c1f6f",
+      "path": "YM/AnalyticBridge/VERIFIED_RESET_STEP/Projection.lean",
+      "sha256": "fb4a195ffdef8d19595bf86015ad19d04b7b2d6b21684ee142b6b35a920ca132",
+      "url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/AnalyticBridge/VERIFIED_RESET_STEP/Projection.lean"
+    },
+    {
+      "declarations": [
+        {
+          "kind": "structure",
+          "line": 20,
+          "name_in_file": "Projects"
+        },
+        {
+          "kind": "lemma",
+          "line": 24,
+          "name_in_file": "Projects.series"
+        },
+        {
+          "kind": "def",
+          "line": 30,
+          "name_in_file": "censusAt"
+        },
+        {
+          "kind": "lemma",
+          "line": 32,
+          "name_in_file": "Projects.seriesAt"
+        },
+        {
+          "kind": "def",
+          "line": 35,
+          "name_in_file": "total"
+        },
+        {
+          "kind": "lemma",
+          "line": 36,
+          "name_in_file": "quad_total"
+        },
+        {
+          "kind": "lemma",
+          "line": 45,
+          "name_in_file": "total_turn"
+        },
+        {
+          "kind": "def",
+          "line": 52,
+          "name_in_file": "ray"
+        },
+        {
+          "kind": "lemma",
+          "line": 53,
+          "name_in_file": "reframe_ray"
+        },
+        {
+          "kind": "lemma",
+          "line": 66,
+          "name_in_file": "tests_quad"
+        },
+        {
+          "kind": "def",
+          "line": 74,
+          "name_in_file": "axes01"
+        },
+        {
+          "kind": "def",
+          "line": 75,
+          "name_in_file": "delta"
+        },
+        {
+          "kind": "lemma",
+          "line": 77,
+          "name_in_file": "isotropic"
+        },
+        {
+          "kind": "lemma",
+          "line": 100,
+          "name_in_file": "identity"
+        },
+        {
+          "kind": "lemma",
+          "line": 103,
+          "name_in_file": "delta_bound"
+        }
+      ],
+      "git_blob": "3ce1476e61bce3dc6e0e1320873abc5df49e8c02",
+      "path": "YM/AnalyticBridge/VERIFIED_RESET_STEP/Isotropy.lean",
+      "sha256": "2a5fe9e01811eabfeed8a1c2be2115ee292873e5c4a28fec701752b6d5449ce9",
+      "url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/AnalyticBridge/VERIFIED_RESET_STEP/Isotropy.lean"
+    },
+    {
+      "declarations": [
+        {
+          "kind": "structure",
+          "line": 25,
+          "name_in_file": "Listing"
+        },
+        {
+          "kind": "structure",
+          "line": 29,
+          "name_in_file": "Source"
+        },
+        {
+          "kind": "def",
+          "line": 33,
+          "name_in_file": "Listing.read"
+        },
+        {
+          "kind": "structure",
+          "line": 35,
+          "name_in_file": "Local"
+        },
+        {
+          "kind": "abbrev",
+          "line": 42,
+          "name_in_file": "Faces"
+        },
+        {
+          "kind": "abbrev",
+          "line": 43,
+          "name_in_file": "Spikes"
+        },
+        {
+          "kind": "abbrev",
+          "line": 44,
+          "name_in_file": "EKey"
+        },
+        {
+          "kind": "abbrev",
+          "line": 45,
+          "name_in_file": "LKey"
+        },
+        {
+          "kind": "def",
+          "line": 47,
+          "name_in_file": "incoming"
+        },
+        {
+          "kind": "def",
+          "line": 49,
+          "name_in_file": "soft"
+        },
+        {
+          "kind": "def",
+          "line": 51,
+          "name_in_file": "shelves"
+        },
+        {
+          "kind": "def",
+          "line": 60,
+          "name_in_file": "archive"
+        },
+        {
+          "kind": "def",
+          "line": 62,
+          "name_in_file": "loses"
+        },
+        {
+          "kind": "def",
+          "line": 65,
+          "name_in_file": "fill"
+        },
+        {
+          "kind": "lemma",
+          "line": 71,
+          "name_in_file": "Local.unweighted"
+        },
+        {
+          "kind": "lemma",
+          "line": 74,
+          "name_in_file": "Local.projects"
+        },
+        {
+          "kind": "lemma",
+          "line": 75,
+          "name_in_file": "Local.H_nonneg"
+        },
+        {
+          "kind": "def",
+          "line": 78,
+          "name_in_file": "spins"
+        },
+        {
+          "kind": "def",
+          "line": 80,
+          "name_in_file": "knots"
+        },
+        {
+          "kind": "lemma",
+          "line": 86,
+          "name_in_file": "regFamily"
+        },
+        {
+          "kind": "lemma",
+          "line": 105,
+          "name_in_file": "hardFamily"
+        },
+        {
+          "kind": "lemma",
+          "line": 108,
+          "name_in_file": "loose"
+        },
+        {
+          "kind": "lemma",
+          "line": 116,
+          "name_in_file": "action"
+        },
+        {
+          "kind": "lemma",
+          "line": 133,
+          "name_in_file": "fittings"
+        }
+      ],
+      "git_blob": "066e8894778aaa7845d1ce495f2f75f67d703642",
+      "path": "YM/AnalyticBridge/VERIFIED_RESET_STEP/Trays.lean",
+      "sha256": "87e1982e8c1af592720626cec6257b33ec80b486b7ada5113eafa1a77e764e38",
+      "url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/AnalyticBridge/VERIFIED_RESET_STEP/Trays.lean"
+    },
+    {
+      "declarations": [
+        {
+          "kind": "def",
+          "line": 13,
+          "name_in_file": "untagged"
+        },
+        {
+          "kind": "def",
+          "line": 15,
+          "name_in_file": "dust"
+        },
+        {
+          "kind": "def",
+          "line": 16,
+          "name_in_file": "picked"
+        },
+        {
+          "kind": "lemma",
+          "line": 22,
+          "name_in_file": "raw_sum"
+        },
+        {
+          "kind": "lemma",
+          "line": 37,
+          "name_in_file": "picked_sum"
+        },
+        {
+          "kind": "lemma",
+          "line": 55,
+          "name_in_file": "first_split"
+        },
+        {
+          "kind": "def",
+          "line": 62,
+          "name_in_file": "fade"
+        },
+        {
+          "kind": "def",
+          "line": 64,
+          "name_in_file": "upperFade"
+        },
+        {
+          "kind": "lemma",
+          "line": 66,
+          "name_in_file": "fade_sum"
+        },
+        {
+          "kind": "lemma",
+          "line": 68,
+          "name_in_file": "loan_sum"
+        },
+        {
+          "kind": "lemma",
+          "line": 71,
+          "name_in_file": "high_fade_eq"
+        },
+        {
+          "kind": "lemma",
+          "line": 75,
+          "name_in_file": "high_fade_sum"
+        },
+        {
+          "kind": "lemma",
+          "line": 77,
+          "name_in_file": "path_split"
+        }
+      ],
+      "git_blob": "828d3e6ab5ce150a3a468dfb3d8c7741149af54c",
+      "path": "YM/AnalyticBridge/VERIFIED_RESET_STEP/Rewrites.lean",
+      "sha256": "592297db7bacb83f0b43cc2c702a4a4f4502627298587a97ae27e5e854dd8a1d",
+      "url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/AnalyticBridge/VERIFIED_RESET_STEP/Rewrites.lean"
+    },
+    {
+      "declarations": [
+        {
+          "kind": "lemma",
+          "line": 25,
+          "name_in_file": "yield_shape"
+        },
+        {
+          "kind": "lemma",
+          "line": 31,
+          "name_in_file": "physical_shape"
+        },
+        {
+          "kind": "lemma",
+          "line": 39,
+          "name_in_file": "earns"
+        },
+        {
+          "kind": "lemma",
+          "line": 44,
+          "name_in_file": "remainders"
+        },
+        {
+          "kind": "theorem",
+          "line": 65,
+          "name_in_file": "reset"
+        }
+      ],
+      "git_blob": "fe93fead01e474d203e2415e45df603ed4d12d6f",
+      "path": "YM/AnalyticBridge/VERIFIED_RESET_STEP/Advance.lean",
+      "sha256": "c0f079da90bbb19a19169c480b44af7fec9f1b076c035c7d5dbd199312586ebe",
+      "url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/AnalyticBridge/VERIFIED_RESET_STEP/Advance.lean"
+    }
+  ],
+  "project_sources": [
+    {
+      "commit": "cfdabc5d342474f46eaf425c24367afaa7c2d2e3",
+      "local_sha256": "69bb05af73677567bd62356116bb68645ef48fcf052161aaf1b215c5b3dff668",
+      "path": "n1/research/october_recovery_20261125/15_majorana_block.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/cfdabc5d342474f46eaf425c24367afaa7c2d2e3/n1/research/october_recovery_20261125/15_majorana_block.md"
+    },
+    {
+      "commit": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4",
+      "local_sha256": "840fd839f2e270e6adc49705e567468e3b49b1607448824ba650f8b847b41e9c",
+      "path": "n1/research/october_route_20261125/w2_fermion_block/uniform_block/gap_decay_and_calendar.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/72cd7b4a952082f23555239bfa7ea9eef3b4bca4/n1/research/october_route_20261125/w2_fermion_block/uniform_block/gap_decay_and_calendar.md"
+    },
+    {
+      "commit": "0d6283ea26755b4393ee75194c68b03fc33a6427",
+      "local_sha256": "80c08dd0c8529f4e925a6566a197bf3be35cf8690f070b435262a1f67b993ec1",
+      "path": "n1/research/october_rg_inheritance_audit_20261125/symmetry/symmetry_audit.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0d6283ea26755b4393ee75194c68b03fc33a6427/n1/research/october_rg_inheritance_audit_20261125/symmetry/symmetry_audit.md"
+    }
+  ],
+  "scope": "Selected literal Rep/Intake/reset/source-transport path. Not an exhaustive audit of all October modules.",
+  "task": "cliff40-02"
+}

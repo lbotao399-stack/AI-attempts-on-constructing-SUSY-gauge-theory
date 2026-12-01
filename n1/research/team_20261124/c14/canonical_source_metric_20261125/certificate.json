@@ -1,0 +1,49 @@
+{
+  "arithmetic": "exact SymPy rational and square-root arithmetic",
+  "checks": {
+    "all_annihilator_anticommutators": true,
+    "coincident_source_sign": true,
+    "full_mixed_source_gram": true,
+    "ordered_block_inverse": true,
+    "physical_spacing_identities": true,
+    "positive_density_square_root": true,
+    "scalar_vacuum_eigenvector": true
+  },
+  "common_mass_interval_linear_constant_squared": "2592/2591",
+  "density_positive_square_root_vacuum_block": [
+    [
+      "17/10",
+      "3/5"
+    ],
+    [
+      "3/5",
+      "4/5"
+    ]
+  ],
+  "full_source_gram_diagonal": [
+    "1/2",
+    "2",
+    "1/2",
+    "2"
+  ],
+  "mode_count": 2,
+  "one_particle_metric": [
+    [
+      "1/2",
+      "0"
+    ],
+    [
+      "0",
+      "2"
+    ]
+  ],
+  "pairing_12": "3/2",
+  "positive_scalar_eigenvalues": [
+    "0",
+    "1/2",
+    "2",
+    "5/2"
+  ],
+  "scalar_norm": "5/2",
+  "scope": "auxiliary two-mode identities; full Wilson theorem is the written proof"
+}

@@ -1,0 +1,40 @@
+{
+  "15": {
+    "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/15",
+    "title": "B08：interacting mass-renormalization condition",
+    "state": "open",
+    "assignees": [
+      "lbotao399-stack"
+    ],
+    "updated_at": "2026-11-25T04:00:23Z",
+    "comments": [
+      {
+        "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/15#issuecomment-7151666880",
+        "body": "**Claim.** Task `B08-wilson` (Wilson–Majorana, milestone B08). Human operator: lbotao399-stack. AI system: Claude Code (Anthropic), model `claude-fable-5-2`.\n\n- Input SHA: `a25ea6491ecb34f4d2ba52b31e75d47cc308b63a`; branch `work/15-b08-wilson-condition` created from it; PR base `codex/n1-milestone-map-20261124` (PR #8).\n- Files: only `n1/research/team_20261124/b08/`.\n- First deliverable: one gauge-invariant condition for zero soft gluino mass built from the exact finite Ward functional of `current_and_ward.md` (21) with separated timeslice probes; its exact finite-regulator response including the cubic term of the defect; hypothesis table; finite replay.\n- First missing estimate: probe nondegeneracy and a positive lower bound for the bare-mass derivative of the soft-mass functional on a negative-mass window.\n- Reviewer: to be a separately attributed reviewer (not this agent). The one-sided window of #63/#66 and the one-loop coefficient of #62/#64 are cited as inputs and stay with their owners."
+      },
+      {
+        "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/15#issuecomment-7151910812",
+        "body": "**Claim.** One gauge-invariant condition for zero soft gluino mass on the thermal Wilson–Majorana model, with its exact finite-regulator response: timeslice Ward identity with the separated probe `chi(0)`, two-probe functional `m_soft = m + mu_hat`, response `d/dm <Phi>^ = -<Phi Sigma>^` in complete two-, four- and six-gluino minors, and a conditional existence/uniqueness/tuning proposition. Preparatory; B08 unchanged.\n\n**Input / output.** Scientific input `a25ea6491ecb34f4d2ba52b31e75d47cc308b63a`; output `41bcb5f` on `work/15-b08-wilson-condition`, PR #75 against `codex/n1-milestone-map-20261124` (integrated on `a573a6a`). Cited only: #61 `7a44ebc`, #66 `ecf4bf1`, #64 `88f1891`.\n\n**Evidence and commands.** `python3 -I -B n1/research/team_20261124/b08/verify_b08.py` passed (9 exact two-probe identities; Fourier form of the current identity at linear order; mass response on 31 Grassmann monomials with a kernel point; Gaussian thermal lattices N = 12, 18, 24 with identity residual <= 1e-13 and `N m_soft(m=0)` = 0.989, 0.202, 0.071). `python3 -I -B coordination/manage.py check` passed. Full `verify.py` not run.\n\n**Unresolved estimate.** H1 `delta != 0`; H2 enclosure of `mu_hat` inside `|m| <= 1/2592`; H3 `d m_soft/dm >= kappa > 0`; H4 probe/separation/volume independence at rate o(1/N), including the electric–magnetic split allowed by the thermal group; H5 canonical nonvanishing of the probe amplitude; H6 extension of the nonnegative-mass E03/E05 statements to the negative-mass critical window. First missing estimate: a lower bound for `|delta_hat|/Z^2` and an upper bound for `|d mu_hat/dm|` below `-c_d g_N^2/2`.\n\n**Next step / reviewer.** Awaiting a separately attributed scope review of PR #75 (not by this agent); the corollary (5.1) drawn from §3 of #66 should be confirmed by the #66 reviewer. Operator lbotao399-stack; work by Claude Code (Anthropic, `claude-fable-5-2`)."
+      },
+      {
+        "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/15#issuecomment-7152440743",
+        "body": "**Update.** Added to PR #75 at `9ce2bb4`: an exact sign-free structure of the thermal partition function in the bare mass (`mass_convexity.md`): `log Z_m` is nondecreasing and convex in `log(1+m)` on `m > -1`, with bounds `0 <= -(1+m)<Sigma> <= 6V` and `<Sigma;Sigma> >= <Sigma>/(1+m)` in the signed measure. Replay `verify_mass_convexity.py` passed. **Unresolved estimate unchanged:** H1–H6 of the condition packet; B08 remains open and needs control on the running-coupling trajectory, which rests on the ultraviolet gates C14–C17. Reviewer still required for #75. Work by Claude Code (Anthropic, `claude-fable-5-2`), operator lbotao399-stack."
+      }
+    ]
+  },
+  "78": {
+    "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/78",
+    "title": "Prove a compact two-projection supercurrent Ward mass root in the ordered weak-coupling limit",
+    "state": "open",
+    "assignees": [
+      "lbotao399-stack"
+    ],
+    "updated_at": "2026-11-25T03:55:40Z",
+    "comments": [
+      {
+        "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/78#issuecomment-7152369326",
+        "body": "**Claim.** The physical electric, magnetic and full supercurrent probes have simple compact weak-coupling mass zeros with explicitly different first finite-spacing shifts. Their ordered continuum mass and its derivative agree. Along simultaneous running an independent bound excludes polynomial visibility of separated currents or odd thermal parity above the stated negative-mass window.\n\n**Revisions.** eb2eda478c50c07ba5a786666c6a0be128151c60 → 43e9be571916c970549ea327bff3f362dd98b2b1. The two-projection convention is pinned at 41bcb5fb6e2d0d1bd3d41528131bc1309b7949ac. Published in #81, stacked on #76.\n\n**Evidence.** The isolated full verifier passed 57 calculations. The finite checks reproduced all three zero-mass full-probe values in the pinned #75 dataset within 10⁻¹². Coordination render/check and 10 coordination tests passed. Two signed AI scope reviews accompany the statement and derivation in n1/research/wilson_compact_ward_root/.\n\n**Remaining estimate.** Control the actual Ward mass zero, its determinant and a nonzero physical odd current on the same logarithmic running trajectory. The unproved global-supersymmetry master equation and the continuum reconstruction are separate requirements.\n\n**Handoff.** The bounded packet is ready for repository acceptance review. #15 remains open for the interacting mass trajectory. No change of project score requested.\n"
+      }
+    ]
+  }
+}

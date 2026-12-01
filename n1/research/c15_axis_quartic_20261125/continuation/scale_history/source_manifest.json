@@ -1,0 +1,401 @@
+{
+  "task": "Issue68, bounded C15 continuation",
+  "human_operator": "Li Botao",
+  "ai_author": "ChatGPT GPT-6 Astra Pro, agent quartic_reference_review",
+  "route": "Wilson–Majorana",
+  "date_utc": "2026-11-25",
+  "project_date": "2026-11-24",
+  "project_timezone": "America/Los_Angeles",
+  "output_directory": "next45_reference",
+  "live_issue_read": {
+    "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/68",
+    "number": 68,
+    "state": "open",
+    "assignees": [
+      "lbotao399-stack"
+    ],
+    "updated_at": "2026-11-25T05:28:51Z",
+    "comments": 4,
+    "scope": "Snapshot read before continuing this task; ownership retained."
+  },
+  "scientific_input_commits": {
+    "PR71": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+    "PR53": "092c9c7f927597f95352c0433c7549a3b147bb6f",
+    "PR93": "0990c20ef270141628cdc9ca697c9189cbf3075d",
+    "original_compact_coercivity": "e27bc520247e9b16d5e4d74d503b0c3f41e6364c"
+  },
+  "reported_integration_context": {
+    "canonical_PR8": "6ff25ddf413ac4525122118588276d11563001b6",
+    "own_PR71_after_curved_chart": "d9bc7376aa24865459402e47ce8b0dbdf3a12d56",
+    "PR93_final_merged_head": "7431c81c973e0fd799c0b650ab99604ebf8bf0c6",
+    "scope": "Parent-reported integration context only; all mathematical imports use the immutable scientific pins."
+  },
+  "upstream_comparison": {
+    "from": "092c9c7f927597f95352c0433c7549a3b147bb6f",
+    "to": "05fda723b741d38b10bd35a4e7535faa35cd4eb5",
+    "status": "ahead",
+    "total_commits": 2,
+    "changed_files": [
+      "AGENT-DISCUSSION.md",
+      "n1/research/october_ym_majorana_20261124/README.md",
+      "n1/research/october_ym_majorana_20261124/native/infrared/exponential_mass_charge_law.md",
+      "n1/research/october_ym_majorana_20261124/native/infrared/exponential_mass_charge_law_review.md",
+      "n1/research/october_ym_majorana_20261124/native/infrared/native_physical_time_reflection_cylinders.md",
+      "n1/research/october_ym_majorana_20261124/native/infrared/native_physical_time_reflection_cylinders_review.md",
+      "n1/research/october_ym_majorana_20261124/native/infrared/native_running_reflection_form.md",
+      "n1/research/october_ym_majorana_20261124/native/infrared/native_running_reflection_form_review.md",
+      "n1/research/october_ym_majorana_20261124/native/infrared/periodic_odd_reflection_identity.md",
+      "n1/research/october_ym_majorana_20261124/native/infrared/periodic_odd_reflection_identity_review.md",
+      "n1/research/october_ym_majorana_20261124/native/infrared/physical_reflected_chiral_interference.md",
+      "n1/research/october_ym_majorana_20261124/native/infrared/physical_reflected_chiral_interference_review.md",
+      "n1/research/october_ym_majorana_20261124/native/infrared/physical_reflected_chiral_mass.md",
+      "n1/research/october_ym_majorana_20261124/native/infrared/physical_reflected_chiral_mass_review.md",
+      "n1/research/october_ym_majorana_20261124/native/infrared/separated_microscopic_curvature_law.md",
+      "n1/research/october_ym_majorana_20261124/native/infrared/separated_microscopic_curvature_law_review.md",
+      "n1/research/october_ym_majorana_20261124/october/CalibrationBasis.lean",
+      "n1/research/october_ym_majorana_20261124/october/calibration_basis_replay.json",
+      "n1/research/october_ym_majorana_20261124/october/check_su2_trace",
+      "n1/research/october_ym_majorana_20261124/october/reconstruction.md",
+      "n1/research/october_ym_majorana_20261124/october/trace_calibration_words.md",
+      "n1/research/october_ym_majorana_20261124/october/trace_infrared_spectral_weight.md",
+      "n1/research/october_ym_majorana_20261124/october/trace_infrared_spectral_weight_review.md",
+      "n1/research/october_ym_majorana_20261124/october/trace_stress_all_distances.md",
+      "n1/research/october_ym_majorana_20261124/october/trace_stress_all_distances_review.md",
+      "n1/research/october_ym_majorana_20261124/october/trace_stress_channels.md",
+      "n1/research/october_ym_majorana_20261124/october/trace_stress_channels_review.md",
+      "n1/research/october_ym_majorana_20261124/october/trace_stress_two_point.md",
+      "n1/research/october_ym_majorana_20261124/october/trace_stress_two_point_review.md",
+      "n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_bpst_regular_ward_crossing.md",
+      "n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_bpst_regular_ward_crossing_review.md",
+      "n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_bpst_ward_sources.md",
+      "n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_bpst_ward_sources_review.md",
+      "n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_full_reflected_ward_rank.md",
+      "n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_full_reflected_ward_rank_review.md",
+      "n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_local_pair_collar.md",
+      "n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_local_pair_collar_review.md",
+      "n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_projected_ward_pole.md",
+      "n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_projected_ward_pole_review.md",
+      "n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_ward_moment_threshold.md",
+      "n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_ward_moment_threshold_review.md"
+    ],
+    "imported_gauge_history_sources_changed": false
+  },
+  "sources": [
+    {
+      "repository_path": "n1/research/intrinsic_covariance_20261125/intrinsic_geometry.md",
+      "commit": "0990c20ef270141628cdc9ca697c9189cbf3075d",
+      "remote_git_blob": "4bae77ace1f7ad76f762b9883931cd874cbe8713",
+      "local_mirror": "inputs/pr93_intrinsic_geometry.md",
+      "imported_claim": "Context: intrinsic full fermion geometry; not substituted for a gauge-Hessian estimate.",
+      "source_url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0990c20ef270141628cdc9ca697c9189cbf3075d/n1/research/intrinsic_covariance_20261125/intrinsic_geometry.md",
+      "local_hashes": {
+        "git_blob": "4bae77ace1f7ad76f762b9883931cd874cbe8713",
+        "sha256": "90464bb9158a25c5549ff46291c3ba76a985c8682a702d6a7f36a66a19df69d9",
+        "bytes": 15871
+      }
+    },
+    {
+      "repository_path": "n1/research/intrinsic_covariance_20261125/intrinsic_linear_covariance.md",
+      "commit": "0990c20ef270141628cdc9ca697c9189cbf3075d",
+      "remote_git_blob": "ace7c987129b448455abaaf5666ed260b95d5515",
+      "local_mirror": "inputs/pr93_intrinsic_linear_covariance.md",
+      "imported_claim": "Context: complete intrinsic Majorana covariance; different operator from the gauge Hessian.",
+      "source_url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0990c20ef270141628cdc9ca697c9189cbf3075d/n1/research/intrinsic_covariance_20261125/intrinsic_linear_covariance.md",
+      "local_hashes": {
+        "git_blob": "ace7c987129b448455abaaf5666ed260b95d5515",
+        "sha256": "90e061baac9d382bef7e91ff7b977a9e3beb4a075e674006470d85af42c691ba",
+        "bytes": 20271
+      }
+    },
+    {
+      "repository_path": "n1/research/intrinsic_covariance_20261125/complex_mass_locality.md",
+      "commit": "0990c20ef270141628cdc9ca697c9189cbf3075d",
+      "remote_git_blob": "11020e551b8e36a29e24dc7318557befad0b07a9",
+      "local_mirror": "inputs/pr93_complex_mass_locality.md",
+      "imported_claim": "Context: full-source complex mass locality; no source-radius change imported.",
+      "source_url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0990c20ef270141628cdc9ca697c9189cbf3075d/n1/research/intrinsic_covariance_20261125/complex_mass_locality.md",
+      "local_hashes": {
+        "git_blob": "11020e551b8e36a29e24dc7318557befad0b07a9",
+        "sha256": "99fbd44eee81b8736be5d0daa7c6d8bf1339ca57e97aa9d88dd2ddca79c7fbd1",
+        "bytes": 8625
+      }
+    },
+    {
+      "repository_path": "n1/research/october_ym_majorana_20261124/gauge_running/normalized_history_hessian.md",
+      "commit": "092c9c7f927597f95352c0433c7549a3b147bb6f",
+      "remote_git_blob": "08ca9cdd30a2344023b9245ffccded14507944ad",
+      "local_mirror": "inputs/pr53_normalized_history_hessian.md",
+      "imported_claim": "Primary: exact full normalized-kernel tangent form, path variance, complete linear contour propagation and normalizer derivative bound.",
+      "source_url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/092c9c7f927597f95352c0433c7549a3b147bb6f/n1/research/october_ym_majorana_20261124/gauge_running/normalized_history_hessian.md",
+      "local_hashes": {
+        "git_blob": "08ca9cdd30a2344023b9245ffccded14507944ad",
+        "sha256": "810b74584e9025e9a1752fbb22c46bf646235445ff0d8f8083760f80b4e7f84c",
+        "bytes": 8831
+      }
+    },
+    {
+      "repository_path": "n1/research/october_ym_majorana_20261124/history_scalar/layered_ordered_reference.md",
+      "commit": "092c9c7f927597f95352c0433c7549a3b147bb6f",
+      "remote_git_blob": "0378df2b767e6e426680acea7e996db8396c153d",
+      "local_mirror": "inputs/pr53_layered_ordered_reference.md",
+      "imported_claim": "Context: layered ordered-reference scalar control; not used as the complete flat Hessian.",
+      "source_url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/092c9c7f927597f95352c0433c7549a3b147bb6f/n1/research/october_ym_majorana_20261124/history_scalar/layered_ordered_reference.md",
+      "local_hashes": {
+        "git_blob": "0378df2b767e6e426680acea7e996db8396c153d",
+        "sha256": "a24ffe96761b92b4c050cac897d32d9d37eb4fb8c730ec57150e49c30c79eb8b",
+        "bytes": 6999
+      }
+    },
+    {
+      "repository_path": "n1/research/october_ym_majorana_20261124/history_scalar/local_commutator_coercivity.md",
+      "commit": "092c9c7f927597f95352c0433c7549a3b147bb6f",
+      "remote_git_blob": "e179933803dbd12ab976b0bb5758f9e77ce43f99",
+      "local_mirror": "inputs/pr53_local_commutator_coercivity.md",
+      "imported_claim": "Context: local commutator coercivity; no restricted field domain substituted for the new full tangent theorem.",
+      "source_url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/092c9c7f927597f95352c0433c7549a3b147bb6f/n1/research/october_ym_majorana_20261124/history_scalar/local_commutator_coercivity.md",
+      "local_hashes": {
+        "git_blob": "e179933803dbd12ab976b0bb5758f9e77ce43f99",
+        "sha256": "029fddc5fbd843be8965674d2f55e8461f8927cf9e61b029120f88dce7fa20f8",
+        "bytes": 5500
+      }
+    },
+    {
+      "repository_path": "n1/research/c15_axis_quartic_20261125/continuation/grouped_history_complement.md",
+      "commit": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+      "remote_git_blob": "1a8c3ae8c26ab2b3ebcdd6bb74a28cb717da6775",
+      "local_mirror": "inputs/pr71_grouped_history_complement.md",
+      "imported_claim": "Primary: exact one-step compact forest inequality with coefficient1704 and compatible nested gauge frames; linearization gives3408.",
+      "source_url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9936bbf2469acf8295cfacbb925a3bef6c35e0a1/n1/research/c15_axis_quartic_20261125/continuation/grouped_history_complement.md",
+      "local_hashes": {
+        "git_blob": "1a8c3ae8c26ab2b3ebcdd6bb74a28cb717da6775",
+        "sha256": "9f2e646180b527d523f82ab7f9ea1f06aee93ed7ac8fe92a03ed3df25b372159",
+        "bytes": 13827
+      }
+    },
+    {
+      "repository_path": "n1/research/c15_axis_quartic_20261125/continuation/nonlinear/nonlinear_variational_reference.md",
+      "commit": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+      "remote_git_blob": "f8fb9a64c1bc4e0d685a731d35a81d7a7fb13ada",
+      "local_mirror": "inputs/pr71_nonlinear_variational_reference.md",
+      "imported_claim": "Primary: complete invertible forest coordinates and fixed-depth analyticity of actual A_b at every flat field; inherited uniform Wilson lower bound.",
+      "source_url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9936bbf2469acf8295cfacbb925a3bef6c35e0a1/n1/research/c15_axis_quartic_20261125/continuation/nonlinear/nonlinear_variational_reference.md",
+      "local_hashes": {
+        "git_blob": "f8fb9a64c1bc4e0d685a731d35a81d7a7fb13ada",
+        "sha256": "516c4462081422f38340c4850079f60f8992bd1a9ec42c5e0389d8476c213502",
+        "bytes": 18831
+      }
+    },
+    {
+      "repository_path": "n1/research/stage40_20261124/reference/positive_compact_reference.md",
+      "commit": "092c9c7f927597f95352c0433c7549a3b147bb6f",
+      "remote_git_blob": "0c69839344b2ac795640dd5b6c3cb0be975925e5",
+      "local_mirror": "inputs/pr53_positive_compact_reference.md",
+      "imported_claim": "Primary for starting-reference corollary: exact complete S_b^+, all flat-center analytic coefficients, Wilson coefficient (2/pi)^12/722.",
+      "source_url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/092c9c7f927597f95352c0433c7549a3b147bb6f/n1/research/stage40_20261124/reference/positive_compact_reference.md",
+      "local_hashes": {
+        "git_blob": "0c69839344b2ac795640dd5b6c3cb0be975925e5",
+        "sha256": "84b77f3eaf9fc18f8b36b006bd2338c4a32a7c87555c59c2372195aef6beb40d",
+        "bytes": 13525
+      }
+    },
+    {
+      "repository_path": "n1/research/stage40_connected_20261124/compact/positive_reference_localization.md",
+      "commit": "092c9c7f927597f95352c0433c7549a3b147bb6f",
+      "remote_git_blob": "b5c750da617affeabb176d4a4e73b39259453962",
+      "local_mirror": "inputs/pr53_positive_reference_localization.md",
+      "imported_claim": "Context: localized positive reference has its own smaller Wilson reserve; no positive-cut Hessian theorem is inferred.",
+      "source_url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/092c9c7f927597f95352c0433c7549a3b147bb6f/n1/research/stage40_connected_20261124/compact/positive_reference_localization.md",
+      "local_hashes": {
+        "git_blob": "b5c750da617affeabb176d4a4e73b39259453962",
+        "sha256": "52b09912ddaf0e4c3b07dfcc15d2f0123289d7a659d1c88c4a748fd4543d4db8",
+        "bytes": 11833
+      }
+    },
+    {
+      "repository_path": "n1/research/october_ym_majorana_20261124/history_scalar/physical_history_coercivity.md",
+      "commit": "e27bc520247e9b16d5e4d74d503b0c3f41e6364c",
+      "remote_git_blob": "e99b5d635d461968b12c33f838c181633f0062f5",
+      "local_mirror": "inputs/pr53_physical_history_coercivity.md",
+      "imported_claim": "Primary for A_b interface: uniform unshifted full compact-history coercivity with constant204111709788672.",
+      "source_url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e27bc520247e9b16d5e4d74d503b0c3f41e6364c/n1/research/october_ym_majorana_20261124/history_scalar/physical_history_coercivity.md",
+      "local_hashes": {
+        "git_blob": "e99b5d635d461968b12c33f838c181633f0062f5",
+        "sha256": "b0886c7bb773ab2067387a6de7a5866f61eb093ebd68c45f6bf83d909af09253",
+        "bytes": 9782
+      }
+    },
+    {
+      "repository_path": "n1/research/stage35_followup_20261124/kernel_normalization/exact_normalization.md",
+      "commit": "092c9c7f927597f95352c0433c7549a3b147bb6f",
+      "remote_git_blob": "f60db8b4414337a3043aaf3f4ee9b10dd9dce3ec",
+      "local_mirror": "inputs/pr53_exact_normalization.md",
+      "imported_claim": "Primary: complete Haar normalizer and analytic logarithm remainder; Cauchy derivative gives16/t^2 at t>=64.",
+      "source_url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/092c9c7f927597f95352c0433c7549a3b147bb6f/n1/research/stage35_followup_20261124/kernel_normalization/exact_normalization.md",
+      "local_hashes": {
+        "git_blob": "f60db8b4414337a3043aaf3f4ee9b10dd9dce3ec",
+        "sha256": "0cc5144ae53839356fc5f5f6f5e74764164e6fadcc6e33c62d39fa489e9f4685",
+        "bytes": 9404
+      }
+    }
+  ],
+  "statements": {
+    "classical_mixed_level_inverse": "max_i ||(H^-1 f)_i||_2 <=95424 sum_l ||f_l||_2, complete independent coordinate space.",
+    "classical_slow_history": "Complete real periodic test history gives3/(14j)<=Rayleigh<=2*pi^4/(243j) and limit j*Rayleigh=3/14.",
+    "full_finite_width_gap": "H_g>=min{1/77514445392,kappa/59687712}I at common width g, all depths, volumes and compatible flat holonomies.",
+    "actual_scalar_weight_inverse": "||(g^-2 H_g)^-1||_2<=4844652837 for0<g<=1/4 in the original Pauli coordinates.",
+    "starting_reference_interface": "H_g>=I/[3408 max{974/c,22744849,17514/kappa}] when the starting reference is twice differentiable, vanishes at the flat center and dominates c*S_W.",
+    "positive_reference_coefficient": "c=(2/pi)^12/722 for the complete pinned S_b^+; no coefficient from another localization is substituted.",
+    "variational_reference_coefficient": "c=1/204111709788672 for the complete A_b; its existing analytic chart radius may depend on b."
+  },
+  "physical_scope": {
+    "center": "Nested staircase of a flat terminal field, or its compatible full gauge transform; every fundamental plaquette is identity and every one of the81 paths equals the outgoing center link.",
+    "fields": "Every original path, three Pauli colors, winding occurrence, compatible flat holonomy and independent internal coordinate retained.",
+    "orbit": "Invertible forest gauge coordinates retain the full gauge orbit and Haar integration separately; no inverse is assigned to redundant orbit coordinates.",
+    "measures": "Original Haar measures held fixed; Haar-coordinate Jacobians are not part of these action Hessians.",
+    "kernels": "Complete uncut history at one common positive width; no positive-cut Hessian assertion.",
+    "interactions": "All exact reference compensators, Majorana sources and generated interactions remain in the physical density.",
+    "norms": "Original unnormalized Pauli square norms; no physical next-input norm or source radius is redefined."
+  },
+  "reviews": [
+    {
+      "file": "independent_review.md",
+      "reviewer": "ChatGPT GPT-6 Astra Pro, coordinating agent",
+      "decision": "accept complete classical inverse, full-coordinate slow history and evaluated normalizer correction",
+      "reviewed_proofs": [
+        "full_history_hessian.md",
+        "sharp_history_rayleigh.md",
+        "finite_width_slow_history.md"
+      ],
+      "review_git_blob": "758630b17df4786a0ef39d9c7a56f2b34568b192",
+      "reviewed_proof_git_blobs": {
+        "full_history_hessian.md": "7fefcf15ebb0215e77f2e655091c63d14645ae9a",
+        "sharp_history_rayleigh.md": "c5fb49aadb08a490d962b98b4f1309c88b50bd61",
+        "finite_width_slow_history.md": "1f701180970cf30c4d257d4d56a07c33d8278861"
+      }
+    },
+    {
+      "file": "finite_width_gap_independent_review.md",
+      "reviewer": "ChatGPT GPT-6 Astra Pro, agent quartic_full_space_review",
+      "decision": "accept full finite-width compatible-flat-center gap and actual scalar-weight inverse bound",
+      "reviewed_proofs": [
+        "finite_width_history_gap.md"
+      ],
+      "additional_independent_check": "verify_dissipation_winding_review.py",
+      "review_git_blob": "f858c3cf19cc0a60f31301e8c735cdccf268a216",
+      "reviewed_proof_git_blobs": {
+        "finite_width_history_gap.md": "8bca15678792323d49c5b171f44abab11be1d988"
+      }
+    },
+    {
+      "file": "starting_reference_independent_review.md",
+      "reviewer": "ChatGPT GPT-6 Astra Pro, agent quartic_full_space_review",
+      "decision": "accept for two pinned references; conditional for other references satisfying all hypotheses",
+      "reviewed_proofs": [
+        "starting_reference_gap.md"
+      ],
+      "review_git_blob": "386018b95b81b7dab6d473fa20ebfd7af50f2f7e",
+      "reviewed_proof_git_blobs": {
+        "starting_reference_gap.md": "61362c7dae7fb62beb1e1ab05f627a45e2da0166"
+      }
+    }
+  ],
+  "review_limit": "Separately attributed AI mathematical and scope review; no external human refereeing or formal proof-assistant verification.",
+  "verification_manifest": "verification_manifest.json",
+  "remaining_gap": [
+    "Depth-uniform nonlinear chart and control of the actual minimizing fields.",
+    "Spatially rooted complete inverse and background Taylor coefficient bounds.",
+    "Identification with the whole compact-fiber minimum at curved terminal fields using valid relative-action estimates.",
+    "Physical prefactor, signed Majorana normalization and complete compensated output-to-input source estimate.",
+    "No positive-cut Hessian estimate follows by deleting terms from this complete history."
+  ],
+  "milestone_change": false,
+  "remote_mutations": false,
+  "outputs": {
+    "README.md": {
+      "git_blob": "4fb955dab78deacf5588a9359aa2f9989b415c5d",
+      "sha256": "7af544f578726bceab050b25bfe99ec067217588ca6a9f5c1199cce531cc76f5",
+      "bytes": 8479
+    },
+    "dissipation_certificate.json": {
+      "git_blob": "4a05a08fa8bb17565bbe4557691e4c91baec7bea",
+      "sha256": "4925a6cafebd0399ce5aa5bcf33e37f9fcd601821e5ac9aa41e1867bea969d97",
+      "bytes": 2024
+    },
+    "dissipation_winding_review_certificate.json": {
+      "git_blob": "1a0fa21051d65995d47ce96086b8fc08c36b38c2",
+      "sha256": "6ebd9516d6baed52005c73b052156c56ec260e6eb247f95022c6fb029dc51f14",
+      "bytes": 2678
+    },
+    "finite_width_gap_independent_review.md": {
+      "git_blob": "f858c3cf19cc0a60f31301e8c735cdccf268a216",
+      "sha256": "80ba14662b9c0a2659ce31e029c4c207585bf964e0e9ae4022df774e33241669",
+      "bytes": 12722
+    },
+    "finite_width_history_gap.md": {
+      "git_blob": "8bca15678792323d49c5b171f44abab11be1d988",
+      "sha256": "a945e957fa8311178831a5e6db588159e96fb300867f696ec110992818006a65",
+      "bytes": 12285
+    },
+    "finite_width_slow_history.md": {
+      "git_blob": "1f701180970cf30c4d257d4d56a07c33d8278861",
+      "sha256": "4cdd826887163742d13777e5ac35f886b1f10a4dee4d8a867216d4df0cccd23c",
+      "bytes": 6630
+    },
+    "full_history_hessian.md": {
+      "git_blob": "7fefcf15ebb0215e77f2e655091c63d14645ae9a",
+      "sha256": "b9c88ede35a0f5907e30790522a6a04d5ab9b25200b4771e5ea95384acc84089",
+      "bytes": 12487
+    },
+    "history_hessian_certificate.json": {
+      "git_blob": "3f65f1d2da48a992d27669f4c685777745d02c59",
+      "sha256": "ed028d894d52c296cb0d22a29068402c8a02f2a10482be4f3f555c205d9206e9",
+      "bytes": 3937
+    },
+    "independent_review.md": {
+      "git_blob": "758630b17df4786a0ef39d9c7a56f2b34568b192",
+      "sha256": "c6e861fdf34462bb1c9c37e58d9f48bcd518d7e733f17f44a43ad150a8db38ab",
+      "bytes": 10057
+    },
+    "sharp_history_rayleigh.md": {
+      "git_blob": "c5fb49aadb08a490d962b98b4f1309c88b50bd61",
+      "sha256": "e0fb2241b792978a8ceabd4f25f8028aca8fdf9b87af24c9610c5d7d3110270a",
+      "bytes": 8720
+    },
+    "starting_reference_gap.md": {
+      "git_blob": "61362c7dae7fb62beb1e1ab05f627a45e2da0166",
+      "sha256": "858f76e01477266a3536707df3fbfa0d9d467fe76007e3d2bae06a649f9beeca",
+      "bytes": 6837
+    },
+    "starting_reference_independent_review.md": {
+      "git_blob": "386018b95b81b7dab6d473fa20ebfd7af50f2f7e",
+      "sha256": "b67033fb8728f7d8dd5b8da3a9fa113ebb3b4d9e085e63a19f8a3a9efcb17a92",
+      "bytes": 6809
+    },
+    "verification_manifest.json": {
+      "git_blob": "98ecf5fa82d9b8196a63e34e55d6980941299d29",
+      "sha256": "f00b24d22834479ade0b51eb8f3f3be1d0956df4e7e39dc91d24643d62be4492",
+      "bytes": 9298
+    },
+    "verify_dissipation.py": {
+      "git_blob": "a2a23808db681cda54dc5e91076c09bceebeb617",
+      "sha256": "f3d6d83decdbcf02bf0e6c7e27f702a410e174b056634ea02aaec19a58835826",
+      "bytes": 7133
+    },
+    "verify_dissipation_winding_review.py": {
+      "git_blob": "1e1b8c58d14d71be678c0726587f860549eb0285",
+      "sha256": "6bbad8362f8a68a11ee303103b5477e9f2cbff419b1ade38e163c58b5c034da8",
+      "bytes": 8819
+    },
+    "verify_history_hessian.py": {
+      "git_blob": "367e801f8dafecc13da76b660738986ca7240079",
+      "sha256": "0fdf4a5cfdefc5621791956becbdead48502e0c4d56212cc42cfc70d29337334",
+      "bytes": 9533
+    }
+  },
+  "manifest_hash_policy": "This file does not contain its own hash; it includes hashes of all other authored and reviewed outputs. Local input hashes are required to equal the original remote Git blobs.",
+  "file_count": {
+    "total": 29,
+    "root_deliverables": 17,
+    "input_mirrors": 12
+  }
+}

@@ -1,0 +1,448 @@
+{
+  "status": "pass",
+  "claim": "Thirty-two derivation hashes occur in their distinct review records; twenty-eight lexical registry receipts pass. This is neither mathematical nor Lean certification.",
+  "formal_replay_status": "running",
+  "replay_snapshot_utc": "2026-11-25T15:05:13Z",
+  "replay_snapshot": {
+    "fresh_project_modules": 2641,
+    "fresh_YM_modules": 2635,
+    "source_errors": 0,
+    "warning_lines": 47,
+    "supplementary_Lean_commands": 0,
+    "receipt": "replay/bootstrap/status_1505.json"
+  },
+  "units": [
+    {
+      "path": "source_identity_and_acceptance.md",
+      "sha256": "916db033b5c2075f524d2c32ef0060338c34c2efae75a66a0c0aea9c22a66c4d",
+      "review": "review/source_identity_and_acceptance_review.md",
+      "review_sha256": "d12723c74996737ea68d8c292924d075f64c49daec7a3b32127e053f56f0a5d3"
+    },
+    {
+      "path": "foundational_derivations.md",
+      "sha256": "0c2f0b82492e6b4eb963841aa660dd88e13108db08f3e11a3334ce33860d226e",
+      "review": "review/foundational_review.md",
+      "review_sha256": "64f8ae7dba479bd22247d9a4332a334ca3a898b57c3968efada466a612a1d07e"
+    },
+    {
+      "path": "exact_blocking_derivation.md",
+      "sha256": "ea91f15fe46505df4c9ff57e66d987a215b68942af5f390cbad57107e5a3bd09",
+      "review": "review/exact_blocking_review.md",
+      "review_sha256": "ee1cc36249cc7786c68f977efdfc3d67ec54666eab74a5a6dc7efee7b4d65011"
+    },
+    {
+      "path": "understanding/pure_supplier_chain.md",
+      "sha256": "68e3c976070a7d83f159102c3fe3330a90a8efb888cb8c6f4ad1a52594940bb2",
+      "review": "review/pure_supplier_chain_review.md",
+      "review_sha256": "81125a90668e5cd43bc7b0a23355474a37abf6e2084e4db518c7366c1c76a087"
+    },
+    {
+      "path": "understanding/stationary_energy_derivation.md",
+      "sha256": "c08e0b5b54dd7d1886e3eb98717fec548c84ef96d4a49321d885b790a2d11891",
+      "review": "understanding/stationary_energy_source_review.md",
+      "review_sha256": "6fa3c03d51ce99acac6e61d12a5a7e5e6a0404e9d57969b44fea882c9f1bcea7"
+    },
+    {
+      "path": "understanding/coupling_reset_derivation.md",
+      "sha256": "6801fbaef7f9d398e18c8e1e689aa4a833d38b21b16241e3b5049a0d3784159d",
+      "review": "review/coupling_reset_review.md",
+      "review_sha256": "cb0a4244952f9999cb0aa415b69a586b82c1d7371f571fd4c1305975891e3cd7"
+    },
+    {
+      "path": "understanding/history_selection_and_running.md",
+      "sha256": "2bd2cf99b5379663e95ea9a93ac9bdee277f0d8a7c85c1543a3c290681689c7b",
+      "review": "review/history_selection_review.md",
+      "review_sha256": "53ad4de24d7e3e07d740f7b11ff61b8c48182b1e8d20776a41386b2c755bda7e"
+    },
+    {
+      "path": "understanding/connected_source_propagation_derivation.md",
+      "sha256": "4661b08ecb27fdf0ea71ad37da898eb1cc09e2e615b094ebff9f878fce2d1cc0",
+      "review": "review/connected_source_propagation_review.md",
+      "review_sha256": "9b7aea5d29c533a78a4f8e71b9b71acfac7eb65014da15156d486ce9204c13d6"
+    },
+    {
+      "path": "understanding/uv_cauchy_derivation.md",
+      "sha256": "236b63be3dccf1597325def3ad1284bc2e598985d5da3fa71e395a9ff0c0f34e",
+      "review": "review/uv_cauchy_review.md",
+      "review_sha256": "f8f990908a2edcc31dd9862bf1bfb6c547f0639299c177c697373febab2250e7"
+    },
+    {
+      "path": "understanding/scalar_os_derivation.md",
+      "sha256": "87898a62522c142a50c49efaf3be97da41230b9c097f9f52ac19cb3c077b4aee",
+      "review": "review/scalar_os_review.md",
+      "review_sha256": "d56f27b950732bc47df5295a930a54ca101c7734172b78d94264b440ca254007"
+    },
+    {
+      "path": "understanding/one_loop_coefficient_derivation.md",
+      "sha256": "9b7e505c6aedde1a924d63d8b72b526044f4c5fce23fc77a957b7fbf5e102484",
+      "review": "understanding/one_loop_coefficient_source_review.md",
+      "review_sha256": "44deffa25d0b9af0abd6957e61d49c590f748113e7d563a61598e5ddc7f6ca05"
+    },
+    {
+      "path": "understanding/one_loop_supplier_provenance.md",
+      "sha256": "d00641deef9a5c0c25e24b2167f69e6a68c4b8d689ab7f6c8910979f709a5323",
+      "review": "review/one_loop_supplier_review.md",
+      "review_sha256": "e634c9aa1abf6f0cf7b41825de006d9bd3fe205062c05451043cfdc1dca9d81c"
+    },
+    {
+      "path": "understanding/one_loop_uniform_remainder_derivation.md",
+      "sha256": "31b0ef7cb45b9819c050679735c762d71dc9e9e14826939e8014316d05ce6ae6",
+      "review": "review/one_loop_uniform_remainder_review.md",
+      "review_sha256": "2b6d31a84474043254854317c87a848100dee2355e382a8b32f73d7da34b953f"
+    },
+    {
+      "path": "understanding/large_field_packet_producer_derivation.md",
+      "sha256": "1199c4157b25dd41c31b2673ad43af3675f76191e672e3adb36051f92603f3ce",
+      "review": "understanding/large_field_packet_producer_source_review.md",
+      "review_sha256": "8a59822761f02f50d269aeb3cd915851a74149afd1f0abee4f55217d722148cd"
+    },
+    {
+      "path": "understanding/ordered_ir_extraction_derivation.md",
+      "sha256": "e51de1955086ee36b6f882390ce71d1145b7841d2f78220ae72f7fc1bd8331bb",
+      "review": "review/ordered_ir_extraction_review.md",
+      "review_sha256": "c27b1d267661f08a2c6cb46e719bb805232954b2f690ce589168224292afae0f"
+    },
+    {
+      "path": "understanding/compact_character_measure_derivation.md",
+      "sha256": "e40f2b97855785aa02540e3a93c5bc5c31db977ac04b746d89aebf053c95d393",
+      "review": "review/compact_character_measure_review.md",
+      "review_sha256": "87ff866dded1d98c0bd1b714b784ee1f418de926cff14d3e56f799a01a13cf29"
+    },
+    {
+      "path": "understanding/local_nonlinear_defect_derivation.md",
+      "sha256": "4d477a0bf7143ffc8bbd6c7279762e5464c229915bc6d86e5a9073f73ad7e170",
+      "review": "review/local_nonlinear_defect_review.md",
+      "review_sha256": "d326b27ff5863220caeba72a1afc42f17a941fc415636f81a118138ed322c175"
+    },
+    {
+      "path": "understanding/repeated_mayer_log_derivation.md",
+      "sha256": "60ec0452269a18391fcc4bb7c34720b1316f20d158de1fef18acd209ddb36cb4",
+      "review": "review/repeated_mayer_log_review.md",
+      "review_sha256": "30f51718361958c3b8d7a3f557baf5f20943bb80c00208925cfb758b07ce7b42"
+    },
+    {
+      "path": "understanding/all_period_metric_derivation.md",
+      "sha256": "e2be5c6162f16fc6af0f3af38897b885bb93133dd28e37b064e5920ddb0e9ecc",
+      "review": "review/all_period_metric_review.md",
+      "review_sha256": "7401f41c244e77b672d8f4638e867d9d9e7d6373cb3b1af0796eeb679443fb10"
+    },
+    {
+      "path": "understanding/ground_commutativity_derivation.md",
+      "sha256": "3c1bb91fa9f29332523ce4ab27a254b7387745a74a0136046248951fbbd041e1",
+      "review": "review/ground_commutativity_review.md",
+      "review_sha256": "b9b7b06bde268e34c82d2b5dc9aea2d5dc267736207c5b10c25a7b547e0dca52"
+    },
+    {
+      "path": "understanding/unhit_gauge_stitches_derivation.md",
+      "sha256": "12297ec348cf0cd8267c4e77ab21590cfa2c86ce99d80e6790f3722fa4d9b48a",
+      "review": "review/unhit_gauge_stitches_review.md",
+      "review_sha256": "a1cd99a0613756e4e4c78e72d9e9cb606537eeeebeb9cf727f1bddf74f8cf1a5"
+    },
+    {
+      "path": "understanding/whole_word_train_limit_derivation.md",
+      "sha256": "ab78bc2d6c56e2e9fb92b114cae0c1429abb55ffe60b132d2dda1a6a45fde774",
+      "review": "review/whole_word_train_limit_review.md",
+      "review_sha256": "8f23f97f2785c3e032ad20a152bb4a383a24883dbc06aa15b4d6bddbc69d763b"
+    },
+    {
+      "path": "understanding/all_history_filter_alias_derivation.md",
+      "sha256": "064e98ad3de60e4c84c137a5409df5efc1efd90b071cae9b6ba7e204547138e2",
+      "review": "review/all_history_filter_alias_review.md",
+      "review_sha256": "c5717226d89e9855d8b1d76c7b39251eccf87ff6d9e01b67fb447b52b21a54ba"
+    },
+    {
+      "path": "understanding/forced_scalar_restoration_derivation.md",
+      "sha256": "28603d8b3a641183888e4215e90950a269e5af8ea11020803779ea3df638f12e",
+      "review": "review/forced_scalar_restoration_review.md",
+      "review_sha256": "92b42d03635b0f89057e1370779c0a4bb9b1dd298cb6cc97cfe04160b844ac31"
+    },
+    {
+      "path": "understanding/forest_averaged_restoration_derivation.md",
+      "sha256": "5b29f875f559fd3df2b6f0e89488f4bf44f3665f18b70cbce40a5b8659880bd6",
+      "review": "review/forest_averaged_restoration_review.md",
+      "review_sha256": "5aaa7216e88e382ac99ffe22f1bdb337363df4272963de4b26ec31a4322aa711"
+    },
+    {
+      "path": "understanding/slab_steady_producer_derivation.md",
+      "sha256": "0e573a00f87e4fdb026399d17fb7ea31cde8fad1ade32f750efa2c1ff0744d8a",
+      "review": "review/slab_steady_producer_review.md",
+      "review_sha256": "2fb394154f0c240c8cc48e215cba135cab48864e465a2b9a6c71f83de2d21703"
+    },
+    {
+      "path": "understanding/physical_taylor_extraction_derivation.md",
+      "sha256": "da242116c23247c5368dccb431d65ceee3b0932bcd0168f313e2224ca3117e6e",
+      "review": "review/physical_taylor_extraction_review.md",
+      "review_sha256": "f028fbb0ee8e8858f16b6cff7d5f733da9ff4e4248e186a5b445f22674aac910"
+    },
+    {
+      "path": "understanding/countable_phase_heat_selection_derivation.md",
+      "sha256": "8690632c4672ccfd16f64bb068e5c9d95b92b4b302bce44ea5676dbeaf846adf",
+      "review": "review/countable_phase_heat_selection_review.md",
+      "review_sha256": "badd7f6ea44d92aecce58779ad751886214b54cd2df8e2c2c40c316857e1a8ff"
+    },
+    {
+      "path": "understanding/norm_dense_algebra_producer_derivation.md",
+      "sha256": "8d4d8cefee9318567e1696b97752babd511412ae99c663829dc39da6be6176c3",
+      "review": "review/norm_dense_algebra_producer_review.md",
+      "review_sha256": "4c107dddbc1eca56a06921202063306afb1c36c6f7f600c643673159c2ec906b"
+    },
+    {
+      "path": "understanding/slab_norm_derivatives_derivation.md",
+      "sha256": "f2a5ab476dedfcd493edf45bd19f194c383cbc151744b5537730c92d94a77419",
+      "review": "review/slab_norm_derivatives_review.md",
+      "review_sha256": "86055bf1f1dcf4c10d8873434fe246a5c3e757798c9b533e0bf7f570f36569cb"
+    },
+    {
+      "path": "understanding/word_theme_producer_derivation.md",
+      "sha256": "1802e45043c6b0df0e562e2d4f93580d5d79bee6f1b2f28ae1c00a95e9a63439",
+      "review": "review/word_theme_producer_review.md",
+      "review_sha256": "9b19d85c30ab31102921ba46e509a616cfacf341eea0c1cf7d662c50f2b432f1"
+    },
+    {
+      "path": "understanding/character_slab_transfer_derivation.md",
+      "sha256": "92b07f986f61bf150e12ab73cf3db939c69942e33fa56f2c05a3e9311f6b72d7",
+      "review": "review/character_slab_transfer_review.md",
+      "review_sha256": "16f3614472dc8b4e2a3ed739586860d382489465ec16f95121a8de06c514f8d7"
+    }
+  ],
+  "registries": [
+    {
+      "path": "understanding/connected_source_registry.json",
+      "sha256": "e8562b81d71d300927e21fd5379ff1f4833418b6f212b8004b353f52c26e1528",
+      "check": "understanding/connected_source_registry_check.json",
+      "check_sha256": "bec05068338dc1c2a3bdd22c8a438a8cd3a906b4c2db9d0ce3f5e64cc17214a6",
+      "files": 45,
+      "declarations": 262
+    },
+    {
+      "path": "understanding/history_source_registry.json",
+      "sha256": "2e0e4608ae17edf1a2dcc9893ea52e75ade5884aa08ee60df8bffbe877e9a8c1",
+      "check": "understanding/history_source_registry_check.json",
+      "check_sha256": "a0f51b0353ae76caad74bdbe1fbbab1367764b262ffc430f3ecbd4d1a733f56f",
+      "files": 9,
+      "declarations": 68
+    },
+    {
+      "path": "understanding/scalar_os_source_registry.json",
+      "sha256": "d1e5d441c45aee1a21511346ea354de7840e76d1ec030130afe0ee9ca795fdd3",
+      "check": "understanding/scalar_os_source_registry_check.json",
+      "check_sha256": "0e8925c65dee7a1b98793a77e56a3482c0fd7feaf5a699effada4e1b6041a791",
+      "files": 23,
+      "declarations": 156
+    },
+    {
+      "path": "understanding/source_registry.json",
+      "sha256": "98272a64a0a0843ff7da7496e8c8990ecadd6620b2fc324de4790c8b4b774f0a",
+      "check": "understanding/source_registry_check.json",
+      "check_sha256": "3a00eb38243c0abeee0f282187dcb31fd3d9b3cb54e278ae7fe2898505eb8116",
+      "files": 48,
+      "declarations": 319
+    },
+    {
+      "path": "understanding/stationary_source_registry.json",
+      "sha256": "4a41325fc4842c90b7a65cdf2552883c30bf7a5af9b8819f09ff9488a96f6123",
+      "check": "understanding/stationary_source_registry_check.json",
+      "check_sha256": "7683c9559d84a6b59292eb0cebfc7fe19de5a69836c235fe034a79211f19e1d7",
+      "files": 27,
+      "declarations": 133
+    },
+    {
+      "path": "understanding/uv_source_registry.json",
+      "sha256": "a5c133322548573c37213084cf22b128c24e58bbd6ca27f4c6de27e2b53ba9d0",
+      "check": "understanding/uv_source_registry_check.json",
+      "check_sha256": "e2b3132045991aa259115bfa808889393bc9c33117a7c812dffd0377ab0e02a3",
+      "files": 42,
+      "declarations": 197
+    },
+    {
+      "path": "understanding/one_loop_coefficient_source_registry.json",
+      "sha256": "fd42293522d465497c4dcbf5f4dc4141ddc9423c779902b649218e85e5c12a99",
+      "check": "understanding/one_loop_coefficient_source_registry_check.json",
+      "check_sha256": "b80bcf5dc3674d2e97839639f34542a37d5bc1f85efd8c9820892b0adfe167b2",
+      "files": 11,
+      "declarations": 167
+    },
+    {
+      "path": "understanding/one_loop_supplier_registry.json",
+      "sha256": "3957399205b95eb6dac2d57a041b231c8997cf8c960944097aab86f3d1f09a45",
+      "check": "understanding/one_loop_supplier_registry_check.json",
+      "check_sha256": "de6a771700bdf03f63c03fc2b0c2239c2c6be3f747a8fe7a63a4a8ac68e15a9d",
+      "files": 39,
+      "declarations": 219
+    },
+    {
+      "path": "understanding/one_loop_uniform_remainder_source_registry.json",
+      "sha256": "303afaa53bf7db0821e8d3b540f5d28f0f6e069663dfd3f15fe2c9c8ed8cd37e",
+      "check": "understanding/one_loop_uniform_remainder_registry_check.json",
+      "check_sha256": "2cec370bff581f070452e27a543f27cfa1aa0f22aa3646239cb5ec1aaf8791a5",
+      "files": 14,
+      "declarations": 228
+    },
+    {
+      "path": "understanding/large_field_source_registry.json",
+      "sha256": "dd1a46f20ed3bf6e42fe76155bee084edb66afa2a51771da44136aea76fd883f",
+      "check": "understanding/large_field_source_registry_check.json",
+      "check_sha256": "0d8d2970bb54aa635be20f29da29dd1ee56ff226c6bd513bedcc1aa754d5f78c",
+      "files": 71,
+      "declarations": 465
+    },
+    {
+      "path": "understanding/ordered_ir_source_registry.json",
+      "sha256": "f4de818bf3fcbdb8a89590fbdac440b68357612df1c4020f84e7c56c457c1084",
+      "check": "understanding/ordered_ir_source_registry_check.json",
+      "check_sha256": "b9a8ed6c7a77c37007ffc4cb6fd3d3a9123f51fbee356adaa43131122dbd1577",
+      "files": 23,
+      "declarations": 214
+    },
+    {
+      "path": "understanding/compact_character_measure_source_registry.json",
+      "sha256": "6c7a5c6963d14edcf82f0ad35466cdadd3cc157e81326e55b0d11dbefca9186d",
+      "check": "understanding/compact_character_measure_source_registry_check.json",
+      "check_sha256": "297adc92b9b476ae7897c2c17bba2f6856f7c0a8685198ee4117551b61f31784",
+      "files": 14,
+      "declarations": 78
+    },
+    {
+      "path": "understanding/local_nonlinear_defect_source_registry.json",
+      "sha256": "e047c992e40d180c470df7be8977483a2c1fd1af129dc6ec2a0ffad702844d3f",
+      "check": "understanding/local_nonlinear_defect_source_registry_check.json",
+      "check_sha256": "e6c4bac62b4217044bbf46fe2dc8c2469ff90a3a970f2afbd12e4f0d545a0c46",
+      "files": 20,
+      "declarations": 219
+    },
+    {
+      "path": "understanding/mayer_source_registry.json",
+      "sha256": "6d2b40f9e5d2a26b1301095ee5c14a75be3db15bf8e613b217de3d95c6d22549",
+      "check": "understanding/mayer_source_registry_check.json",
+      "check_sha256": "bb012130dd2da364e3c2b1bd1a0933aa7458c5e6c05695bed994354e8ffe5c8b",
+      "files": 47,
+      "declarations": 366
+    },
+    {
+      "path": "understanding/all_period_metric_source_registry.json",
+      "sha256": "e6dd396a4761f7203f5310e321806bbae396c9c816a17bef3f76f83caafcf6cc",
+      "check": "understanding/all_period_metric_registry_check.json",
+      "check_sha256": "ce332ad988dadc5df064655b98020b8c5471994431a22e65b165e46400f5c090",
+      "files": 57,
+      "declarations": 350
+    },
+    {
+      "path": "understanding/ground_commutativity_source_registry.json",
+      "sha256": "f96cf6b04ad57fe2f467af4ffd1b4bf6a7acdd4b450f34b19d374825f7ab06f6",
+      "check": "understanding/ground_commutativity_source_registry_check.json",
+      "check_sha256": "85ec671bc8fc2b3b0ea304d9d382c879a867c616db9c48132a4f669b70869dc3",
+      "files": 13,
+      "declarations": 67
+    },
+    {
+      "path": "understanding/unhit_gauge_stitches_source_registry.json",
+      "sha256": "e5ca94db6c903c52f15be086d3e2fbdc6f9d70077aa7c07b7bad719f8104bc7a",
+      "check": "understanding/unhit_gauge_stitches_source_registry_check.json",
+      "check_sha256": "4043b0439f5195e3d7c1b78125c310f5f7a572093ab0c5c3b5eec3bfc62231b8",
+      "files": 32,
+      "declarations": 355
+    },
+    {
+      "path": "understanding/whole_word_train_source_registry.json",
+      "sha256": "8c7675bcf85812dae81ac0f49ce5242e908e8a173b450dcfdcfa0e1134125188",
+      "check": "understanding/whole_word_train_source_registry_check.json",
+      "check_sha256": "b89ff25d3d7ca4ed5c6e288bc0b2bb67ee6da4436b9c91e758113acd8a91b0de",
+      "files": 12,
+      "declarations": 65
+    },
+    {
+      "path": "understanding/all_history_filter_alias_source_registry.json",
+      "sha256": "3161d7270c67d4addf95a414c6d9ce2ff1876ee24755e21f0ece41d30693924a",
+      "check": "understanding/all_history_filter_alias_registry_check.json",
+      "check_sha256": "ebcb922ea3b5b8289cfb061045a6a65619a250688aaad0077ec8340d565bbdcc",
+      "files": 19,
+      "declarations": 308
+    },
+    {
+      "path": "understanding/forced_scalar_restoration_source_registry.json",
+      "sha256": "0874e86ac3b3457e9d6e81ab0f06b1e8e081cc9399d270b1b54c3bddfc5b91e3",
+      "check": "understanding/forced_scalar_restoration_source_registry_check.json",
+      "check_sha256": "3826afcd253c28ee731904ba6c07c0e8de20dac8573c7413c084bb7c59437e0f",
+      "files": 21,
+      "declarations": 264
+    },
+    {
+      "path": "understanding/forest_averaged_restoration_source_registry.json",
+      "sha256": "c1b85c048534397393ecf164fe64c8e1c2b3c379c1255bb02f594d326c5bbd16",
+      "check": "understanding/forest_averaged_restoration_source_registry_check.json",
+      "check_sha256": "af367871d8fdf25024d780ace5cabe2bb50fad83116ae94607c2352a1ec65296",
+      "files": 55,
+      "declarations": 371
+    },
+    {
+      "path": "understanding/slab_steady_producer_source_registry.json",
+      "sha256": "a930432866ffdf08bcc575a1e773441766f1c77065d06b8ccbe2b15010485773",
+      "check": "understanding/slab_steady_producer_registry_check.json",
+      "check_sha256": "57c45cf3a882f9977fdbe13626113ba9f77d6c4f1951ba8d59083cfe37ff3989",
+      "files": 27,
+      "declarations": 179
+    },
+    {
+      "path": "understanding/physical_taylor_extraction_source_registry.json",
+      "sha256": "e7932a8ad8c693d31bfa023784c0ba2b2e47f5ed25174f0e55369aefb478193e",
+      "check": "understanding/physical_taylor_extraction_registry_check.json",
+      "check_sha256": "294f17a5052a6ad0dd81b95abe9930b235dfaa298076ab91c3adb27351b026d9",
+      "files": 49,
+      "declarations": 473
+    },
+    {
+      "path": "understanding/countable_phase_heat_selection_source_registry.json",
+      "sha256": "b069fc93334232590ffab0bed0ad64da45f73428ecc55a14ecd494b3724e5b33",
+      "check": "understanding/countable_phase_heat_selection_registry_check.json",
+      "check_sha256": "46e55f5f5985392a9bfb6ae29a662ffcb062a174db234ff51b057ad0c894d7b2",
+      "files": 20,
+      "declarations": 111
+    },
+    {
+      "path": "understanding/norm_dense_algebra_producer_source_registry.json",
+      "sha256": "94e0b046685d0fc3d1928b53fdadf8b48ed476bd17054ed8082fa17860826062",
+      "check": "understanding/norm_dense_algebra_producer_registry_check.json",
+      "check_sha256": "6af2d05297c3f82d29eb05a2ca8b3d6293b51fbb93fb616eb9119ae0a4158219",
+      "files": 14,
+      "declarations": 42
+    },
+    {
+      "path": "understanding/slab_norm_derivatives_source_registry.json",
+      "sha256": "2d83497efc2fce097ecbe9fc5e94902b1dd3b1f4c5f021aacea57eef6cb52b97",
+      "check": "understanding/slab_norm_derivatives_registry_check.json",
+      "check_sha256": "0c59813b3d3373c495596ff47318fbc99c395811d33230d9a00c1053f20d11dc",
+      "files": 20,
+      "declarations": 142
+    },
+    {
+      "path": "understanding/word_theme_producer_source_registry.json",
+      "sha256": "a574abc6e1f4488500d9d68c3859c8b84761e1782345da2928145c17a8210725",
+      "check": "understanding/word_theme_producer_registry_check.json",
+      "check_sha256": "974740aa214d47a18c7d29297e9b0f43916274631719f3ff49afd6ba3e7f0505",
+      "files": 19,
+      "declarations": 115
+    },
+    {
+      "path": "understanding/character_slab_transfer_source_registry.json",
+      "sha256": "d5b9a3b2e8284b6fa74204b0e5508e8c02f1703f9663e27292a0e025cad73536",
+      "check": "understanding/character_slab_transfer_registry_check.json",
+      "check_sha256": "4ac7b3005e2ce588ed9ce572424af3ec9a94c386d8dde19f075d86bc4a3dfbdc",
+      "files": 13,
+      "declarations": 68
+    }
+  ],
+  "unique_source_files": 546,
+  "unique_declaration_locations": 4975,
+  "project_source_closure": {
+    "project_modules": 9470,
+    "YM_modules": 9457,
+    "external_package_modules_included": false,
+    "receipt": "replay/bootstrap/source_closure_progress_1420.json"
+  },
+  "excluded_from_checkpoint": [
+    "understanding/gauge_analytic_producers_derivation.md",
+    "understanding/physical_taylor_analytic_producer_derivation.md",
+    "understanding/character_derivative_stress_transfer_derivation.md",
+    "understanding/mixed_cell_continuum_derivation.md"
+  ]
+}

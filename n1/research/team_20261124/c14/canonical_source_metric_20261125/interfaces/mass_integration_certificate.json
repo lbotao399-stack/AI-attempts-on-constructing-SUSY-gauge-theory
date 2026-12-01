@@ -1,0 +1,34 @@
+{
+  "reviewer": "ChatGPT GPT-6 Astra Pro, quartic_reference_review",
+  "operator": "Li Botao",
+  "input_pr75": "41bcb5fb6e2d0d1bd3d41528131bc1309b7949ac",
+  "input_pr76": "eb2eda478c50c07ba5a786666c6a0be128151c60",
+  "input_pr80": "787fb8827a36e69d3ba0f25cefe5a3112d5ce82f",
+  "input_pr66": "ecf4bf18270a3bc73b8352c063baa08c694e0895",
+  "pr75_exact_checks": {
+    "two_probe_identities": 9,
+    "fourier_current_entries_zero": 16,
+    "mass_response_monomials": 31,
+    "kernel_point_included": true
+  },
+  "independent_clifford_reality_check": {
+    "gamma_conjugation": true,
+    "charge_congruence": true,
+    "time_gamma_commutation": true,
+    "determinant": "1"
+  },
+  "joined_local_magnetic_bound": {
+    "domain": "m > -1, g > 0, distinct insertion times; same-slice spatial magnetic rows of norm at most one",
+    "mass_pair_count": "6*N^4",
+    "mixed_complete_source_bound": "24*N^4/(m+1)^2",
+    "normalization_derivative_product_bound": "6*N^4/(m+1)^2",
+    "absolute_mass_derivative_bound": "30*N^4/(m+1)^2",
+    "claim_type": "Analytic consequence of pinned complete source and exact response theorems; no positive derivative lower bound"
+  },
+  "pr75_scope_corrections": [
+    "Specify N >= 6 when t = N/3 and 3 divides N.",
+    "Use a uniform infimum over J_N for a conclusion about the whole critical window."
+  ],
+  "milestone_change": false,
+  "score_change": 0
+}

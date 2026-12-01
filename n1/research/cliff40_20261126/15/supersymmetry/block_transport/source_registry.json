@@ -1,0 +1,98 @@
+{
+  "task": "cliff40-15 / issue149 / block_transport",
+  "author": "ChatGPT, GPT-6 Astra Pro; task_map_audit",
+  "operator": "Li Botao",
+  "main_ref": "aac65b7e7e20d09d761487254c62fb962c06301c",
+  "sources": [
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "ref": "aac65b7e7e20d09d761487254c62fb962c06301c",
+      "path": "n1/research/stage30_20261124/wilson/exact_blocking.md",
+      "git_blob": "e002bf79664cbee709479407f7ae9a9728935fc1"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "ref": "aac65b7e7e20d09d761487254c62fb962c06301c",
+      "path": "n1/research/stage30_20261124/wilson/joint_density_norm.md",
+      "git_blob": "e76e609360bb4f870dbfb05d60d320cd97fd4436"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "ref": "aac65b7e7e20d09d761487254c62fb962c06301c",
+      "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "ref": "aac65b7e7e20d09d761487254c62fb962c06301c",
+      "path": "n1/research/stage30_20261124/wilson/ward/source_link_derivative.md",
+      "git_blob": "8261e7faf6e091ec349537aafd12b888e89cb17b"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "ref": "aac65b7e7e20d09d761487254c62fb962c06301c",
+      "path": "n1/joint_bv.md",
+      "git_blob": "510430adf9926041e4d03df7f3427b0c2d6029c2"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "ref": "aac65b7e7e20d09d761487254c62fb962c06301c",
+      "path": "n1/finite_volume_quantum_bv.md",
+      "git_blob": "acab60ad474ea3705e1be3e651ffa492fde6d361"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "ref": "aac65b7e7e20d09d761487254c62fb962c06301c",
+      "path": "n1/rigid_susy_qme.md",
+      "git_blob": "db63feb7e1c8b1d0191e3794f867dfa49d63e4dd"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "ref": "aac65b7e7e20d09d761487254c62fb962c06301c",
+      "path": "n1/research/milestone25_20261124/regulated_ward_functional.md",
+      "git_blob": "f2c68a903d57d1f6e37704f9d7d16285c7af6fe1"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "ref": "17afe8b9a789252b287ff4faab11af546ad16052",
+      "path": "n1/research/october_recovery_20261125/15_majorana_block.md",
+      "git_blob": "e1a695158d0d8dc34b9537e7fa439afc77c68f79"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "ref": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4",
+      "path": "n1/research/october_route_20261125/w2_fermion_block/uniform_block/gap_decay_and_calendar.md",
+      "git_blob": "63ea5adf6a056187cce8ae06a28c12813acff48f"
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-YM-20261028",
+      "ref": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+      "path": "YM/RG/Block.lean",
+      "git_blob": "b5b53828c5fb3fe94e1a69a4b0a24625371290ad"
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-YM-20261028",
+      "ref": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+      "path": "YM/RG/Push.lean",
+      "git_blob": "abdd726af67d3be9f556bb6219a3e20442182ae4"
+    }
+  ],
+  "literature": [
+    "https://arxiv.org/abs/hep-th/9912262",
+    "https://arxiv.org/abs/hep-th/0101101",
+    "https://arxiv.org/abs/0807.1110",
+    "https://arxiv.org/abs/1202.2598",
+    "https://arxiv.org/abs/hep-th/9707133",
+    "https://arxiv.org/abs/2211.07660"
+  ],
+  "claim_comment": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/149#issuecomment-7179960669",
+  "scope": [
+    "complete physical Ward-defect transport",
+    "C10 exterior-norm nonexpansion of actual normalized block",
+    "exact 2+sqrt(3) fermion derivative price",
+    "full gauge/tag/noise commutator",
+    "conditional induced-current representation",
+    "no full C15 or score claim"
+  ],
+  "lean_status": "Read exact upstream declarations; no new Lean theorem, build or executable proof claimed."
+}

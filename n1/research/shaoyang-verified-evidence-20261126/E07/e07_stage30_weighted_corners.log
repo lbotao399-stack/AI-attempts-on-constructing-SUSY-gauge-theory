@@ -1,0 +1,7 @@
+corner log physical relative weight 1 0 -0.00043136130536303396 cert error 1.905947251441931e-11 weight error 5.717841754325793e-11
+corner log physical relative weight 0 1 -0.0005871168571701757 cert error 1.905947254341826e-11 weight error 5.7178417630254784e-11
+corner log physical relative weight 1 1 -0.0008499446259873161 cert error 1.9059472717411964e-11 weight error 5.717841815223589e-11
+equal-cell center weighted contrast / w00, center -1.334835856597619e-13 cert error 6.487541609564131e-17
+strict common-weight cap contrast (−1.34e−13,−1.33e−13) in units Haar(cap)*w00
+actual certified cap contrast interval -1.3392517911585755e-13 -1.3304199220366624e-13
+absolute exterior lower bound > 10^6000 times upper bound on all four cap absolute numerator

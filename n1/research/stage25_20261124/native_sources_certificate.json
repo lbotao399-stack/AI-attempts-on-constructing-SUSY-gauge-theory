@@ -1,0 +1,59 @@
+{
+  "gram": {
+    "gram_cases": [
+      {
+        "number_of_sources": 2,
+        "squared_gram_bound_slack": "1/27"
+      },
+      {
+        "number_of_sources": 4,
+        "squared_gram_bound_slack": "637/97200"
+      },
+      {
+        "number_of_sources": 6,
+        "squared_gram_bound_slack": "444949/385786800"
+      },
+      {
+        "number_of_sources": 8,
+        "squared_gram_bound_slack": "6686089/44998172352"
+      },
+      {
+        "number_of_sources": 10,
+        "squared_gram_bound_slack": "522594965353/30626881057080000"
+      },
+      {
+        "number_of_sources": 12,
+        "squared_gram_bound_slack": "4312566364889668941149/2294875307070710267904000000"
+      }
+    ],
+    "dependent_sources_vanish": true,
+    "weighted_all_even_subsets": 128,
+    "weighted_coefficient_sum": "3717373211/3048192000",
+    "finite_even_exponential_upper_bound": "70663642475372597887609/661153497088000000000"
+  },
+  "nonlinear_derivatives": {
+    "mixed_derivatives_through_order": 6,
+    "coefficients_checked": 28,
+    "nonlinear_operator_orders": [
+      0,
+      1,
+      2
+    ],
+    "nonlinear_endpoint_orders": [
+      0,
+      1,
+      2
+    ],
+    "sixth_x_derivative": "-855471427315989/394221083111975000"
+  },
+  "retained_coarse_zero_modes": {
+    "fine_operator_determinant": "36",
+    "coarse_kernel_is_zero_matrix": true,
+    "all_retained_coarse_and_source_coefficients_checked": 64,
+    "source_free_coarse_integral": 0,
+    "saturated_two_source_coefficient": "-6",
+    "no_coarse_inverse_used": true
+  },
+  "passed": true,
+  "scope": "Exact finite algebra; not a proof of analytic or infinite-volume hypotheses."
+}

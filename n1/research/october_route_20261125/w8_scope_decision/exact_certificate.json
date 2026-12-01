@@ -1,0 +1,49 @@
+{
+  "task": "w8-scope-decision",
+  "issue": 122,
+  "route": "wilson_majorana",
+  "frontier_obligation": "E2",
+  "status": "PASS",
+  "floating_point_used": false,
+  "scope_decision_file": {
+    "path": "n1/research/october_route_20261125/w8_scope_decision/scope_decision.md",
+    "git_blob": "f76cc847a3242a6a1a835c12e94fb758035b093b",
+    "sha256": "e14838186ae11e2bf13d9a8464567c5e656e68616f8501fb94ffec9677210a28"
+  },
+  "verifier_file": {
+    "path": "n1/research/october_route_20261125/w8_scope_decision/verify_w8_scope_decision.py",
+    "git_blob": "b8b81ba608f859d1ce3609c251b9a4de2aa074f4",
+    "sha256": "94833671ab506d489b2c7d201eb2742302e8e1728b8204bf77f8dc6df86f7b82"
+  },
+  "sources_and_clauses": {
+    "sources_verified": 10,
+    "catalog_git_blob": "d2a6927ba4f102cfe3b3c1ca5ecd786b27b08886",
+    "frozen_milestones_checked": {
+      "B08": 3,
+      "B09": 3,
+      "B10": 3,
+      "C14": 3,
+      "C15": 3,
+      "C16": 3,
+      "C17": 3,
+      "C18": 3
+    },
+    "total_numbered_clauses_verified": 24
+  },
+  "calendar_checks": {
+    "calendar_sequences_checked": 30
+  },
+  "nc1_level0_boundary_control": {
+    "nc1_periodic_partition_at_mu0": "0",
+    "nc1_antiperiodic_normalized_partition_at_mu0": "336/5"
+  },
+  "nc2_quartic_ward_shift_control": {
+    "nc2_free_mu0_gw_chiral_defect": "0",
+    "nc2_quartic_coupling_tested": "1/5",
+    "nc2_untuned_mu0_partition": "111/25",
+    "nc2_untuned_mu0_gw_chiral_defect": "-8/111",
+    "nc2_untuned_normalized_mass_shift": "1/10",
+    "nc2_untuned_z_eff": "222/221",
+    "nc2_mu_gw_one_fifth_chiral_defect": "1864/3837"
+  }
+}

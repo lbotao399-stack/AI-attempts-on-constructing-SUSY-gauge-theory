@@ -1,0 +1,381 @@
+{
+  "utc": "2026-11-25T13:44:46.736991+00:00",
+  "issues": [],
+  "review_scope": "Only checkpoint 4 README, manifest and the newly appended discussion section; no mathematical-body rereview or review of earlier discussion entries.",
+  "unit_count": 20,
+  "registry_count": 16,
+  "unique_files": 413,
+  "unique_declarations": 3140,
+  "units": [
+    {
+      "path": "source_identity_and_acceptance.md",
+      "file_hash_matches": true,
+      "review_hash_matches": true,
+      "accepted_hash_present": true
+    },
+    {
+      "path": "foundational_derivations.md",
+      "file_hash_matches": true,
+      "review_hash_matches": true,
+      "accepted_hash_present": true
+    },
+    {
+      "path": "exact_blocking_derivation.md",
+      "file_hash_matches": true,
+      "review_hash_matches": true,
+      "accepted_hash_present": true
+    },
+    {
+      "path": "understanding/pure_supplier_chain.md",
+      "file_hash_matches": true,
+      "review_hash_matches": true,
+      "accepted_hash_present": true
+    },
+    {
+      "path": "understanding/stationary_energy_derivation.md",
+      "file_hash_matches": true,
+      "review_hash_matches": true,
+      "accepted_hash_present": true
+    },
+    {
+      "path": "understanding/coupling_reset_derivation.md",
+      "file_hash_matches": true,
+      "review_hash_matches": true,
+      "accepted_hash_present": true
+    },
+    {
+      "path": "understanding/history_selection_and_running.md",
+      "file_hash_matches": true,
+      "review_hash_matches": true,
+      "accepted_hash_present": true
+    },
+    {
+      "path": "understanding/connected_source_propagation_derivation.md",
+      "file_hash_matches": true,
+      "review_hash_matches": true,
+      "accepted_hash_present": true
+    },
+    {
+      "path": "understanding/uv_cauchy_derivation.md",
+      "file_hash_matches": true,
+      "review_hash_matches": true,
+      "accepted_hash_present": true
+    },
+    {
+      "path": "understanding/scalar_os_derivation.md",
+      "file_hash_matches": true,
+      "review_hash_matches": true,
+      "accepted_hash_present": true
+    },
+    {
+      "path": "understanding/one_loop_coefficient_derivation.md",
+      "file_hash_matches": true,
+      "review_hash_matches": true,
+      "accepted_hash_present": true
+    },
+    {
+      "path": "understanding/one_loop_supplier_provenance.md",
+      "file_hash_matches": true,
+      "review_hash_matches": true,
+      "accepted_hash_present": true
+    },
+    {
+      "path": "understanding/one_loop_uniform_remainder_derivation.md",
+      "file_hash_matches": true,
+      "review_hash_matches": true,
+      "accepted_hash_present": true
+    },
+    {
+      "path": "understanding/large_field_packet_producer_derivation.md",
+      "file_hash_matches": true,
+      "review_hash_matches": true,
+      "accepted_hash_present": true
+    },
+    {
+      "path": "understanding/ordered_ir_extraction_derivation.md",
+      "file_hash_matches": true,
+      "review_hash_matches": true,
+      "accepted_hash_present": true
+    },
+    {
+      "path": "understanding/compact_character_measure_derivation.md",
+      "file_hash_matches": true,
+      "review_hash_matches": true,
+      "accepted_hash_present": true
+    },
+    {
+      "path": "understanding/local_nonlinear_defect_derivation.md",
+      "file_hash_matches": true,
+      "review_hash_matches": true,
+      "accepted_hash_present": true
+    },
+    {
+      "path": "understanding/repeated_mayer_log_derivation.md",
+      "file_hash_matches": true,
+      "review_hash_matches": true,
+      "accepted_hash_present": true
+    },
+    {
+      "path": "understanding/all_period_metric_derivation.md",
+      "file_hash_matches": true,
+      "review_hash_matches": true,
+      "accepted_hash_present": true
+    },
+    {
+      "path": "understanding/ground_commutativity_derivation.md",
+      "file_hash_matches": true,
+      "review_hash_matches": true,
+      "accepted_hash_present": true
+    }
+  ],
+  "registries": [
+    {
+      "path": "understanding/connected_source_registry.json",
+      "checks_match": true,
+      "files": 45,
+      "declarations": 262
+    },
+    {
+      "path": "understanding/history_source_registry.json",
+      "checks_match": true,
+      "files": 9,
+      "declarations": 68
+    },
+    {
+      "path": "understanding/scalar_os_source_registry.json",
+      "checks_match": true,
+      "files": 23,
+      "declarations": 156
+    },
+    {
+      "path": "understanding/source_registry.json",
+      "checks_match": true,
+      "files": 48,
+      "declarations": 319
+    },
+    {
+      "path": "understanding/stationary_source_registry.json",
+      "checks_match": true,
+      "files": 27,
+      "declarations": 133
+    },
+    {
+      "path": "understanding/uv_source_registry.json",
+      "checks_match": true,
+      "files": 42,
+      "declarations": 197
+    },
+    {
+      "path": "understanding/one_loop_coefficient_source_registry.json",
+      "checks_match": true,
+      "files": 11,
+      "declarations": 167
+    },
+    {
+      "path": "understanding/one_loop_supplier_registry.json",
+      "checks_match": true,
+      "files": 39,
+      "declarations": 219
+    },
+    {
+      "path": "understanding/one_loop_uniform_remainder_source_registry.json",
+      "checks_match": true,
+      "files": 14,
+      "declarations": 228
+    },
+    {
+      "path": "understanding/large_field_source_registry.json",
+      "checks_match": true,
+      "files": 71,
+      "declarations": 465
+    },
+    {
+      "path": "understanding/ordered_ir_source_registry.json",
+      "checks_match": true,
+      "files": 23,
+      "declarations": 214
+    },
+    {
+      "path": "understanding/compact_character_measure_source_registry.json",
+      "checks_match": true,
+      "files": 14,
+      "declarations": 78
+    },
+    {
+      "path": "understanding/local_nonlinear_defect_source_registry.json",
+      "checks_match": true,
+      "files": 20,
+      "declarations": 219
+    },
+    {
+      "path": "understanding/mayer_source_registry.json",
+      "checks_match": true,
+      "files": 47,
+      "declarations": 366
+    },
+    {
+      "path": "understanding/all_period_metric_source_registry.json",
+      "checks_match": true,
+      "files": 57,
+      "declarations": 350
+    },
+    {
+      "path": "understanding/ground_commutativity_source_registry.json",
+      "checks_match": true,
+      "files": 13,
+      "declarations": 67
+    }
+  ],
+  "local_links_checked": 25,
+  "local_links": [
+    {
+      "target": "replay/",
+      "exists": true
+    },
+    {
+      "target": "source_identity_and_acceptance.md",
+      "exists": true
+    },
+    {
+      "target": "foundational_derivations.md",
+      "exists": true
+    },
+    {
+      "target": "exact_blocking_derivation.md",
+      "exists": true
+    },
+    {
+      "target": "understanding/pure_supplier_chain.md",
+      "exists": true
+    },
+    {
+      "target": "source_identity_and_acceptance.md",
+      "exists": true
+    },
+    {
+      "target": "understanding/stationary_energy_derivation.md",
+      "exists": true
+    },
+    {
+      "target": "understanding/coupling_reset_derivation.md",
+      "exists": true
+    },
+    {
+      "target": "understanding/history_selection_and_running.md",
+      "exists": true
+    },
+    {
+      "target": "understanding/connected_source_propagation_derivation.md",
+      "exists": true
+    },
+    {
+      "target": "understanding/uv_cauchy_derivation.md",
+      "exists": true
+    },
+    {
+      "target": "understanding/scalar_os_derivation.md",
+      "exists": true
+    },
+    {
+      "target": "understanding/one_loop_coefficient_derivation.md",
+      "exists": true
+    },
+    {
+      "target": "understanding/one_loop_supplier_provenance.md",
+      "exists": true
+    },
+    {
+      "target": "understanding/one_loop_uniform_remainder_derivation.md",
+      "exists": true
+    },
+    {
+      "target": "understanding/large_field_packet_producer_derivation.md",
+      "exists": true
+    },
+    {
+      "target": "understanding/ordered_ir_extraction_derivation.md",
+      "exists": true
+    },
+    {
+      "target": "understanding/compact_character_measure_derivation.md",
+      "exists": true
+    },
+    {
+      "target": "understanding/local_nonlinear_defect_derivation.md",
+      "exists": true
+    },
+    {
+      "target": "understanding/repeated_mayer_log_derivation.md",
+      "exists": true
+    },
+    {
+      "target": "understanding/all_period_metric_derivation.md",
+      "exists": true
+    },
+    {
+      "target": "understanding/ground_commutativity_derivation.md",
+      "exists": true
+    },
+    {
+      "target": "understanding/",
+      "exists": true
+    },
+    {
+      "target": "review/",
+      "exists": true
+    },
+    {
+      "target": "understanding/stationary_energy_source_review.md",
+      "exists": true
+    }
+  ],
+  "readme_sha256": "b394030b5a7f0f44f4603c464d7787a2b57585b426bb384bc7f10d99ed2aaace",
+  "discussion_sha256": "d4f9ad92528bd893f018d51041ef1c5371b1ca134703f5e2fa628b3e11ed6e34",
+  "append_sha256": "d3f8694d42da994fd62403ffe3ce526fa91307a9726ee2349122d8d2fa5443be",
+  "manifest_sha256": "08be61dcdd41070a41118a0a14045dc79cd9f40cf4be2269ea571feaf87f4615",
+  "dated_observation": {
+    "utc": "2026-11-25T13:36:42.713233+00:00",
+    "official_status": "running",
+    "fresh_built_modules": 2348,
+    "fresh_built_ym_modules": 2342,
+    "warning_lines": 47,
+    "error_lines": 0,
+    "workspace_free_bytes": 4668702720,
+    "cleanup_records": 2344,
+    "cleanup_freed_bytes": 5434124585,
+    "memory_available_bytes": 7596077056,
+    "supplementary": [
+      {
+        "name": "official_supplementary",
+        "status": "waiting_for_official_all",
+        "issued_commands": 0
+      },
+      {
+        "name": "original_inventory_and_signature",
+        "status": "waiting_for_required_supplements",
+        "issued_commands": 0
+      }
+    ]
+  },
+  "official_status": "running",
+  "initial_integrity_status": "passed",
+  "source_build_present_at_start": false,
+  "supplementary": [
+    {
+      "name": "official_supplementary",
+      "status": "waiting_for_official_all",
+      "issued_commands": 0
+    },
+    {
+      "name": "original_inventory_and_signature",
+      "status": "waiting_for_required_supplements",
+      "issued_commands": 0
+    }
+  ],
+  "unreviewed_train_draft_excluded_from_manifest": true,
+  "previous_unaccepted_observation_utc": "2026-11-25T13:40:59.599509+00:00",
+  "superseded_unaccepted_manifest_sha256": "1e7ca4cdae0b0b4ac08d7399d6d05f6040f460252a7db0733007cc8df2e4e584",
+  "binding_refresh_reason": "Root corrected literal Train.area to area in the all-period metric note, updated its mathematical review and manifest; formula, other unit bindings, entrypoints, counts and dated replay snapshot unchanged.",
+  "updated_metric_note_sha256": "e2be5c6162f16fc6af0f3af38897b885bb93133dd28e37b064e5920ddb0e9ecc",
+  "updated_metric_review_sha256": "7401f41c244e77b672d8f4638e867d9d9e7d6373cb3b1af0796eeb679443fb10"
+}

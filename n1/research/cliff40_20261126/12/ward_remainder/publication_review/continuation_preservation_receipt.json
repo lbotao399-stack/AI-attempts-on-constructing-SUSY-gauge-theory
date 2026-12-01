@@ -1,0 +1,575 @@
+{
+  "schema": 1,
+  "review_date_utc": "2026-11-26",
+  "decision": "accept_metadata_preservation_only",
+  "human_operator": "Li Botao",
+  "reviewer": "ChatGPT GPT-6 Astra Pro, /root/terminal_normalization",
+  "reviewed_integrator": "ChatGPT GPT-6 Astra Pro, /root (coordinating author)",
+  "role_separation": "This is an independent publication/metadata review of the coordinator. The reviewer authored coarse_alignment; its mathematics is separately reviewed by /root/cliff_task_audit and is not recertified here.",
+  "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "pull_request": 167,
+  "parent_commit": "9ce8a0d8426c15488b61b60059a7ffa06b4021a0",
+  "parent_tree": "4f0164b0f2ea5559df72b96952e3d7f3b90b229a",
+  "science_commit": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb",
+  "science_tree": "b02cd6ec502e91e8a68ef26218f13e8cc1ad7b4b",
+  "remote_preservation": {
+    "complete_parent_blobs_preserved": 899,
+    "new_science_blobs": 30,
+    "science_blob_total": 929,
+    "sha_mode_type_and_size_preserved": true,
+    "both_recursive_tree_responses_untruncated": true,
+    "parent_tree_independently_fetched_and_matches_supplied_snapshot": true
+  },
+  "local_preservation": {
+    "materialized_parent_files": 897,
+    "unchanged_materialized_parent_files": 894,
+    "only_changed_parent_files": [
+      "AGENT-DISCUSSION.md",
+      "n1/milestones/catalog.md",
+      "n1/milestones/ledger.json"
+    ],
+    "unmaterialized_parent_blobs": [
+      "lattice_susy_sym_monograph.pdf",
+      "n1/research/october_route_20261125/w5_soul_step/grassmann_cluster_tables.json.gz"
+    ],
+    "all30_scientific_files_match_local_manifest_and_remote_tree": true
+  },
+  "ledger_preservation": {
+    "historical_evidence_objects_preserved": 670,
+    "new_evidence_objects": 29,
+    "total_evidence_objects": 699,
+    "all_acceptance_arrays_and_clauses_preserved": 75,
+    "entire_route_objects_preserved": 225,
+    "all_other_ledger_fields_preserved": true,
+    "only_milestone_appends": [
+      {
+        "id": "C15",
+        "evidence_appended": 18,
+        "input_notes_appended": 1
+      },
+      {
+        "id": "C16",
+        "evidence_appended": 11,
+        "input_notes_appended": 1
+      }
+    ],
+    "all_new_evidence_pinned_to_exact_science_commit_blob_and_PR": true,
+    "kind_counts": {
+      "finite_certificate": 3,
+      "proof_note": 3,
+      "scope_review": 3,
+      "status_note": 4,
+      "verification_record": 13,
+      "verification_script": 3
+    }
+  },
+  "bounded_scope_review": {
+    "identity_coarse_chart_qualifier_restored_in_all18_C15_scopes_input_note_and_discussion": true,
+    "original_fixed_forest_kernel_and_centered_average_not_identified": true,
+    "pointwise_lifted_obstruction_not_integrated_physical_singularity": true,
+    "no_new_status_score_or_full_criterion_credit": true,
+    "scientific_attribution_preserved_and_distinct_same_family_AI_reviews_labeled": true
+  },
+  "discussion": {
+    "preserved_prefix_bytes": 218839,
+    "append_bytes": 4203,
+    "prefix_sha256": "7834280b27edab5abbeac072256d617ff64d4bd28ac74ac81b3cde7daf243285",
+    "append_sha256": "396915f0db9292dfc3a2de6ad65ae9482a400d06f0b24813cd617e118f28c787"
+  },
+  "deterministic_generated_products": [
+    "README.md",
+    "catalog.md",
+    "assessment.json",
+    "obstructions.md"
+  ],
+  "route_scores": {
+    "native_original": 25,
+    "native_corners": 26,
+    "wilson_majorana": 40
+  },
+  "main_only_route_scores": {
+    "native_original": 20,
+    "native_corners": 21,
+    "wilson_majorana": 0
+  },
+  "validators": [
+    {
+      "command": "python -I -B n1/milestones/manage.py check",
+      "exit_code": 0,
+      "stdout": "{\"valid\": true, \"milestones\": 75, \"total_points\": 100, \"route_scores\": {\"native_original\": 25, \"native_corners\": 26, \"wilson_majorana\": 40}, \"main_only_route_scores\": {\"native_original\": 20, \"native_corners\": 21, \"wilson_majorana\": 0}, \"headline\": 40, \"cross_route_coverage\": 40}\n",
+      "stderr": ""
+    },
+    {
+      "command": "python -I -B coordination/manage.py check",
+      "exit_code": 0,
+      "stdout": "Coordination check passed: 19 tasks, 21 PR snapshots, pinned assessment intact. No scientific proof certification.\n",
+      "stderr": ""
+    }
+  ],
+  "candidate_metadata_files": [
+    {
+      "path": "AGENT-DISCUSSION.md",
+      "bytes": 223042,
+      "git_blob": "71bff6e96cc2d4d7dbc92ea3139d8cfdbc4ddda4",
+      "sha256": "ec2a68919ed87faeafb7abff1a146ec8ac959d75ef93fe7af34e7d42e1e1047c"
+    },
+    {
+      "path": "n1/milestones/catalog.md",
+      "bytes": 754839,
+      "git_blob": "621dbacea2997f585b901f61693aba3af0bb447b",
+      "sha256": "694fe2281e1bfaf8d7c5143fc6b02ae237ef2edb34152541e3c3b5db78667025"
+    },
+    {
+      "path": "n1/milestones/ledger.json",
+      "bytes": 1278184,
+      "git_blob": "dcec1dc608f679037b8e4ed241da0d870a40bc43",
+      "sha256": "00dea96485d2a132abfb7dc00c53160fd82ba8b360ce5181b6b3a84c7c4c7821"
+    }
+  ],
+  "preserved_baseline_files": [
+    {
+      "path": "n1/milestones/assessment.json",
+      "bytes": 2408,
+      "git_blob": "e28fe3f28260cc4fa3f0dbc7969bb96ac854e729",
+      "sha256": "6a9e4cefec6867c4ae4bc31e42ff22d46e797bd94849980e7b77d2b5278f8847"
+    },
+    {
+      "path": "n1/milestones/README.md",
+      "bytes": 35183,
+      "git_blob": "583117085ef38910345c8d7e402803b261f6cab6",
+      "sha256": "a963539c79b3d6e6b4b879a2b68992f03266101e060a195a5b6b337d76a8b7b6"
+    },
+    {
+      "path": "n1/milestones/obstructions.md",
+      "bytes": 43674,
+      "git_blob": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+      "sha256": "a7642c0968860bdae97099cbf697e9c44e0ca7486a31ee5de0695bf3540dc710"
+    },
+    {
+      "path": "coordination/tasks.json",
+      "bytes": 51971,
+      "git_blob": "0e6ee676d6251e8d88ed59bc87d25c401012cfb4",
+      "sha256": "f7805b736bf04a8df333e6bcf93c41a05f50cca7ee59794e6135a94cc267d390"
+    },
+    {
+      "path": "coordination/assessment.json",
+      "bytes": 2408,
+      "git_blob": "e28fe3f28260cc4fa3f0dbc7969bb96ac854e729",
+      "sha256": "6a9e4cefec6867c4ae4bc31e42ff22d46e797bd94849980e7b77d2b5278f8847"
+    }
+  ],
+  "scientific_files": [
+    {
+      "path": "n1/research/cliff40_20261126/12/ward_remainder/CONTINUE.md",
+      "bytes": 4832,
+      "git_blob": "57711ac6af95f770511a676e6e0c9d7de95aea96",
+      "sha256": "654d4ff05e7b4bd44ce6a85eec6551732cfa348eec153add09337677d0043811"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/12/ward_remainder/README.md",
+      "bytes": 5571,
+      "git_blob": "ad335d5f0a91afc8b26f67b15cbc234deb43ff91",
+      "sha256": "9a5aeefce427c39f0ca34d83909b1cee94526e09d8f59593223e3f2d0559f6d6"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/12/ward_remainder/kernel_contact/complete_coefficient_contact.md",
+      "bytes": 12141,
+      "git_blob": "305d25694eb4f5329a4db8a381b79e43df89dbd8",
+      "sha256": "83d2b6949a2485741115bfa4a0c6e233a2a8892b34c1244f2b46847eaf2d746b"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/12/ward_remainder/kernel_contact/complete_coefficient_contact_certificate.json",
+      "bytes": 5278,
+      "git_blob": "4f27f042e5d77a8fa4b4e5e04e20c7ee36c238e3",
+      "sha256": "71caaf3b6e5228c9802718efb61c96afa690ff5dee277060b18e28a46b7d964f"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/12/ward_remainder/kernel_contact/review/kernel_contact_replay.log",
+      "bytes": 210,
+      "git_blob": "53723ec8c029f5b6aaf09fb9bdfe5e3072d66cef",
+      "sha256": "37e961aea5897cdf3f827b3c76d7c7b8138590bb55e986d11af6c80d26bb333e"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/12/ward_remainder/kernel_contact/review/kernel_contact_replay_result.json",
+      "bytes": 2944,
+      "git_blob": "a94c3899f4b8b3f1277eace1449f21625cac1366",
+      "sha256": "208f6d30b07146d4962855c5cffd446c86436ff94a045c622a2ee888423aa1f4"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/12/ward_remainder/kernel_contact/review/kernel_contact_review_receipt.json",
+      "bytes": 3165,
+      "git_blob": "db24a44f159272195c4febdd146dd0aa964ba9fe",
+      "sha256": "9c1c8dd4e86f99e92f5aa91a330e1d3f28b05d71f9ec6150d11c229498e31243"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/12/ward_remainder/kernel_contact/review/kernel_contact_scope_review.md",
+      "bytes": 5779,
+      "git_blob": "537d03c6cb85b8cb9fc9cbd940b64944846c496c",
+      "sha256": "2e62285db2670830a6c43da72933b8b2a383b3336f0a78ecf137bc880c77c19c"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/12/ward_remainder/kernel_contact/source_registry.json",
+      "bytes": 4456,
+      "git_blob": "07810ddcd203af4a2981d401df2e587cd85cfc91",
+      "sha256": "78727938700738f84ca9a1cb9c2826c99b30ab8fe33435ec7ea6e2137ee918b3"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/12/ward_remainder/kernel_contact/upstream/kernel_derivative_bound.md",
+      "bytes": 18232,
+      "git_blob": "328e090b6f96e4b49fe33e90480c5396bb6c7d32",
+      "sha256": "46614d3d914f661eaa646665ef7c74eed44030ea10e27046e1ea2280788b5d17"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/12/ward_remainder/kernel_contact/verify_complete_coefficient_contact.py",
+      "bytes": 10648,
+      "git_blob": "f9ff5fe1bb375698257238b1cc39e0e7e66bb15c",
+      "sha256": "7347de345b54f0696ad2c622a1527921768e870221415521e8b4462a3c29f599"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/12/ward_remainder/remainder_response.md",
+      "bytes": 26219,
+      "git_blob": "f11ad5cdfbdfbd51ac6608750f39a60e15b34ca4",
+      "sha256": "60e19e282ff5a25fcc295ae04670febb201cfc13b1dedc50f00fbc8fe3898423"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/12/ward_remainder/remainder_response_certificate.json",
+      "bytes": 16332,
+      "git_blob": "6a9feddb4eb909d751bf710956e1b80dfb34a5ed",
+      "sha256": "5a4423efce96ec3629b3da0dc88b54b6e27d3e22ad2707f0584514096b5c29f9"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/12/ward_remainder/review/remainder_response_replay.log",
+      "bytes": 332,
+      "git_blob": "e8378b6b50314be8c9b6f09260a58fef6b5fca57",
+      "sha256": "6c3df0474775f840bb3c825a6be65f051fac809cca5e784fd5cc3e4ecdec91c5"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/12/ward_remainder/review/remainder_response_replay_result.json",
+      "bytes": 3220,
+      "git_blob": "7667fa38181f19b32a8190c36b789aae9a4b9e24",
+      "sha256": "8866fb65306e13114d70db2901576bd78c8556063a3959065015b14baac457a7"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/12/ward_remainder/review/remainder_response_review_receipt.json",
+      "bytes": 3270,
+      "git_blob": "f7e011b1081c99ba2ed7a078946561720bc1ae0f",
+      "sha256": "59989d8d0c1fafe8beb9ddbb260c100080ce2fb046750469de663b7f96bf7ff7"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/12/ward_remainder/review/remainder_response_scope_review.md",
+      "bytes": 7454,
+      "git_blob": "dd05b03d1dcafc0085d150498af269f17e2addbf",
+      "sha256": "96cc919e9c42091b27a985e43836d3e424d8af04866e5d1a7a83e5d982c5e2b5"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/12/ward_remainder/source_registry.json",
+      "bytes": 8231,
+      "git_blob": "c20ecc1b13017b7b4c5d24ef134ede38b1e5e593",
+      "sha256": "af1f13ea23521fba23ff290ac7f0ddda7b9f01cc31901ae056bd2962a5822eb6"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/12/ward_remainder/verify_remainder_response.py",
+      "bytes": 19185,
+      "git_blob": "b218f4732669ea174f480cf351dd3b80cd550906",
+      "sha256": "6475db997bc7e8378cc36411b7d9fe0fabfc4c8e3df146fe23a25b56ff6c6f8e"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/14/coarse_alignment/CONTINUE.md",
+      "bytes": 3447,
+      "git_blob": "db22fe323285abbd0f2759b208669a639d42156e",
+      "sha256": "5a8d2ab35a7237099f3365912ab891a33db31449844f10bec389d1f950765506"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/14/coarse_alignment/README.md",
+      "bytes": 5392,
+      "git_blob": "aa5da88aa645234f5a9176e6bbbca63db9d87e30",
+      "sha256": "01e923b1a9ca2cf354de3a165eda21c695de1736a9830aa5312f8c1ce4dce927"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/14/coarse_alignment/alignment_certificate.json",
+      "bytes": 237764,
+      "git_blob": "e69dba7a3b7675680a80e7e236daeb8c312bdae8",
+      "sha256": "2c97e9ee54b226feafa14b17779bb6b1fc6dd66143973f731362e54f80148b36"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/14/coarse_alignment/coarse_alignment.md",
+      "bytes": 27651,
+      "git_blob": "be9721c5c36e09b591f08b652e76715d6674fee1",
+      "sha256": "dc81290cbd4c3c6b7d320a153dbfd0271ade39e64850cc94069d967c4a3bfffa"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/14/coarse_alignment/review/coarse_alignment_replay.log",
+      "bytes": 282,
+      "git_blob": "ba5ec7d0699b3c95d9c06312e051aa5e31f40af6",
+      "sha256": "eda93c5a099605d8b5bfc67c86cf1fc98facf28ad804a16aea9f024b4d27da07"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/14/coarse_alignment/review/coarse_alignment_replay_result.json",
+      "bytes": 3196,
+      "git_blob": "ad19a8a43308c2edbe66a47b40de40cd0a2d791e",
+      "sha256": "d64857511d0ab95dc73dee5d239dbd35d90fa37ac303a73dc96ee11d3e68a40a"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/14/coarse_alignment/review/coarse_alignment_review_receipt.json",
+      "bytes": 3509,
+      "git_blob": "8f09cc694a7beb687a5e65eca6787850f270bf4d",
+      "sha256": "e931f3aed6580cab879539a3f99cd033175ab80384c4bd991beca1596537d453"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/14/coarse_alignment/review/coarse_alignment_scope_review.md",
+      "bytes": 8883,
+      "git_blob": "8d8cd6ccffcf4aa6df744848ee500dd6b64b9f0d",
+      "sha256": "105fe75ae326028bedf73061857b979cfe293ef83417fd94a102612333282179"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/14/coarse_alignment/review/coarse_alignment_source_check.json",
+      "bytes": 3815,
+      "git_blob": "1e4c0059268f1d1eaa59db30254aabb45bba9b32",
+      "sha256": "4728faf1e7cc2fd860163bacdfb74992047e1c3d7b2bbfa577e7eece8c2631b2"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/14/coarse_alignment/source_registry.json",
+      "bytes": 7596,
+      "git_blob": "59e5e2233c7f253fab99b1baa87f88426a6ae71d",
+      "sha256": "7c166801ef0da2289fb464b83da2ecddae10c4df84818a9fd740d03a0f58cb5e"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/14/coarse_alignment/verify_coarse_alignment.py",
+      "bytes": 15228,
+      "git_blob": "24d9a64c256071dadad346faf2914626fbeb706d",
+      "sha256": "f774e1fd842ddd66ae5d7f85744c34e02a36ff73dae1e33ce0f57f05adb3cc7a"
+    }
+  ],
+  "publication_inputs": [
+    {
+      "path": "continuation_parent_tree.json",
+      "bytes": 315296,
+      "git_blob": "25b8750def54977066169cc9d3208a936e41a15e",
+      "sha256": "2cb9cb520de587733f3448fd09c393968f2d0c835286f98d4db604e7e5c0c210"
+    },
+    {
+      "path": "continuation_science_manifest.json",
+      "bytes": 8925,
+      "git_blob": "d54cbb7d5fcc9681b20f0b8f9b69c677f801b261",
+      "sha256": "9e4cc0e8ad5d00bbc673b0de61edc57ef2ec6442846b17245e36cef94241756e"
+    },
+    {
+      "path": "continuation_new_evidence.json",
+      "bytes": 19847,
+      "git_blob": "a70afc8151fb1c8c538f8b0a5c6f8f80f62a7872",
+      "sha256": "ed6a342b7d9f5b208cce6b100bc45eb33bc60ff3272656f686ea8d7e3fc518ef"
+    },
+    {
+      "path": "continuation_metadata_manifest.json",
+      "bytes": 712,
+      "git_blob": "231445ec39c8e6fb90281afa86f9d201aa9437dc",
+      "sha256": "9109cbedcd860427fe59e2428187dd900153e0c83f0c4130cfda04ef26146297"
+    },
+    {
+      "path": "append_continuation_evidence.py",
+      "bytes": 12068,
+      "git_blob": "21769c9ddd717b511669e875444e4336172dc10a",
+      "sha256": "1fe6ea11aaa2f9c7c7cf79f39284f6d77e5bafe3e85d7f40e3a2a951388da637"
+    }
+  ],
+  "scientific_proofs_replayed_during_this_metadata_review": false,
+  "external_state_mutations_by_reviewer": false,
+  "concurrent_main_compatibility_observation": {
+    "base": "aac65b7e7e20d09d761487254c62fb962c06301c",
+    "head": "080e7f3fe5df9f5270023282b26617dd33681db4",
+    "compare_url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/compare/aac65b7e7e20d09d761487254c62fb962c06301c...080e7f3fe5df9f5270023282b26617dd33681db4",
+    "status": "ahead",
+    "ahead_by": 4,
+    "behind_by": 0,
+    "added_files": [
+      {
+        "path": "n1/research/continuum_20261124/README.md",
+        "status": "added",
+        "git_blob": "c40b06666daf9716b3a5c988cc7da194e39406c8"
+      },
+      {
+        "path": "n1/research/continuum_20261124/all_slab_majorana_transfer.md",
+        "status": "added",
+        "git_blob": "e43f6139774cd87ca54f764fa8f9705667c8726c"
+      },
+      {
+        "path": "n1/research/continuum_20261124/all_slabs_certificate.json",
+        "status": "added",
+        "git_blob": "b9d564cddbaba0b961a0f4d5418998d8e431e09b"
+      },
+      {
+        "path": "n1/research/continuum_20261124/audit_coherent_transfer.py",
+        "status": "added",
+        "git_blob": "5e5cd7dbd9eb2462bda5b6b0876b85c7da36dac9"
+      },
+      {
+        "path": "n1/research/continuum_20261124/audit_coherent_transfer_certificate.json",
+        "status": "added",
+        "git_blob": "74ba36d163ec4e0bb1fd961b9fcabb3d62a4d82f"
+      },
+      {
+        "path": "n1/research/continuum_20261124/background_locality.md",
+        "status": "added",
+        "git_blob": "b6fa52a9bd3f14e6dc35eb8b09e5485aaaef573e"
+      },
+      {
+        "path": "n1/research/continuum_20261124/background_locality_certificate.json",
+        "status": "added",
+        "git_blob": "20a02ebeae313efc5cbc3c32cc7a59a67a478884"
+      },
+      {
+        "path": "n1/research/continuum_20261124/construction_status.md",
+        "status": "added",
+        "git_blob": "6847c10c0be4b4e78072e6278ea860f37aeb2a3e"
+      },
+      {
+        "path": "n1/research/continuum_20261124/independent_review.md",
+        "status": "added",
+        "git_blob": "b8b053b2baebd313b975e1ca0cc28f6948caf6c3"
+      },
+      {
+        "path": "n1/research/continuum_20261124/manifest.json",
+        "status": "added",
+        "git_blob": "66c9095e3614374d8c1d279974f3a5444e33b6a7"
+      },
+      {
+        "path": "n1/research/continuum_20261124/verification.md",
+        "status": "added",
+        "git_blob": "234d16f53538f1362bfd6d31d3348b5115bdd792"
+      },
+      {
+        "path": "n1/research/continuum_20261124/verify.py",
+        "status": "added",
+        "git_blob": "858bc30b8445b38c2b1b82faf01fcae2edf47d59"
+      },
+      {
+        "path": "n1/research/continuum_20261124/verify_all_slabs.py",
+        "status": "added",
+        "git_blob": "1780c69810db0604397d22f39489938ac14019f0"
+      },
+      {
+        "path": "n1/research/continuum_20261124/verify_background_locality.py",
+        "status": "added",
+        "git_blob": "0257455b09b3b515b488653b78ebb32d9e69e71e"
+      },
+      {
+        "path": "n1/research/stage25_20261124/README.md",
+        "status": "added",
+        "git_blob": "aeccca3198838dcb720cee876bb244fa4c0fde92"
+      },
+      {
+        "path": "n1/research/stage25_20261124/full_native_determinant.md",
+        "status": "added",
+        "git_blob": "8bea064394978cdfe98f37915c4c7d519d8d8d72"
+      },
+      {
+        "path": "n1/research/stage25_20261124/full_native_determinant_certificate.json",
+        "status": "added",
+        "git_blob": "3e5cf67274214c4758eec3a87fa2d340a88470d7"
+      },
+      {
+        "path": "n1/research/stage25_20261124/independent_review.md",
+        "status": "added",
+        "git_blob": "1b1dcb83b69289c820ef314cf2a360a541b4bbb6"
+      },
+      {
+        "path": "n1/research/stage25_20261124/manifest.json",
+        "status": "added",
+        "git_blob": "50f24196945567109ed5ce3c37f0f879a8b1c67c"
+      },
+      {
+        "path": "n1/research/stage25_20261124/native_analytic_review.md",
+        "status": "added",
+        "git_blob": "e2589903c7ec4fa09b5dd19c5deaa62eb63ef966"
+      },
+      {
+        "path": "n1/research/stage25_20261124/native_review_notes.md",
+        "status": "added",
+        "git_blob": "ee252486849236313cc2ed29e1d19238094773fc"
+      },
+      {
+        "path": "n1/research/stage25_20261124/native_source_module.md",
+        "status": "added",
+        "git_blob": "3decc7a628a0e4d97517eef10ada6d80877cadb9"
+      },
+      {
+        "path": "n1/research/stage25_20261124/native_sources_certificate.json",
+        "status": "added",
+        "git_blob": "608f4b89e66bb01eb06198cd57fbebda254fbead"
+      },
+      {
+        "path": "n1/research/stage25_20261124/physical_sources_certificate.json",
+        "status": "added",
+        "git_blob": "c52f7bf81b48c0016a38c369751a09d52f7039e5"
+      },
+      {
+        "path": "n1/research/stage25_20261124/source_signs_certificate.json",
+        "status": "added",
+        "git_blob": "2cbc7ae4938e8116ce58691fbb6755045c070b6c"
+      },
+      {
+        "path": "n1/research/stage25_20261124/source_transfer_theorem.md",
+        "status": "added",
+        "git_blob": "75324f1cb1179284b54652d2eb2dc8f16e2087a5"
+      },
+      {
+        "path": "n1/research/stage25_20261124/stage_targets.md",
+        "status": "added",
+        "git_blob": "20fb3d392f3d14996684094958d7158ab97d05c6"
+      },
+      {
+        "path": "n1/research/stage25_20261124/story_and_roadmap.md",
+        "status": "added",
+        "git_blob": "ce9019568355ef0df773ccac9aa4833aa47a6f43"
+      },
+      {
+        "path": "n1/research/stage25_20261124/upstream_compatibility_review.md",
+        "status": "added",
+        "git_blob": "37869494096e5d0f37b663aecd8b3e20dc5b629d"
+      },
+      {
+        "path": "n1/research/stage25_20261124/upstream_update.md",
+        "status": "added",
+        "git_blob": "0246d87f3c7ca5228ccfe76766d8e2a8e0e9c729"
+      },
+      {
+        "path": "n1/research/stage25_20261124/verification.md",
+        "status": "added",
+        "git_blob": "a9e94c49299d77eae650d7f6dc636c41ef21082a"
+      },
+      {
+        "path": "n1/research/stage25_20261124/verify.py",
+        "status": "added",
+        "git_blob": "9da765eb0fbeba5f09529df53cf25ab558a11c98"
+      },
+      {
+        "path": "n1/research/stage25_20261124/verify_full_native_determinant.py",
+        "status": "added",
+        "git_blob": "bdf035328040a86dbef90b9f633fafc4a8c65d21"
+      },
+      {
+        "path": "n1/research/stage25_20261124/verify_native_sources.py",
+        "status": "added",
+        "git_blob": "d773e3041e5b1097ffeba1eaee3e3e672b51b77d"
+      },
+      {
+        "path": "n1/research/stage25_20261124/verify_physical_sources.py",
+        "status": "added",
+        "git_blob": "fc4554720cadbbdee6f665202a4986263a377c9c"
+      },
+      {
+        "path": "n1/research/stage25_20261124/verify_source_signs.py",
+        "status": "added",
+        "git_blob": "83df92032ac9b53c0d6e96858420f4b490f9690e"
+      },
+      {
+        "path": "n1/research/stage25_20261124/wilson_source_locality.md",
+        "status": "added",
+        "git_blob": "f37728aca631a1df23a32d17fbf766ceb417d6b2"
+      }
+    ],
+    "modified_or_removed_files": 0,
+    "pinned_publication_inputs_changed": false,
+    "overlap_with_science_or_metadata_paths": []
+  }
+}

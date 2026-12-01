@@ -1,0 +1,21 @@
+# Independent N48 first-StepData axis audit
+
+**Result:** the positive zero-coarse-Grassmann body and real-axis formulas in [the draft](ward_B08_n48_stepdata_axis_response.md) check out on the specified bare input. They do not prove sign of the physical gauge marginal after coarse Grassmann integration, next-step admission, or a physical coupling face. In addition the two axis tests jointly sharpen positive pure-Wilson compatibility to β₀≤k/7, even without assuming equal posterior laws on the two links.
+
+## Source and signs
+
+- [#167 Eq. (29), (36), at 9ce8a0d8](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9ce8a0d8426c15488b61b60059a7ffa06b4021a0/n1/research/cliff40_20261126/14/ward_period/ward_period_conditioning.md#L520-L632): Re(D_W+Q†Q)≥1/2592 on the full cap for every compact U. The actual zero-χ zero-source body is 3^(−6Vc) times the charge-normalized Pfaffian. The proof of its orientation is a homotopy at each fixed fine U through charge-compatible real coefficients: increase m to m₀>0, then interpolate the massless accretive part to zero while holding m₀I. Nonvanishing holds throughout, and Pf(C m₀I)/Pf(C)=m₀^(6V)>0. The gap floor follows via |Pf(CL)/Pf(C)|=|det L|^(1/2)≥2592^(−6V), without needing a unitary convention for C beyond its invertibility and charge pairing. Integrating coarse χ instead introduces the field-dependent oriented Pf(CD′)/Pf(C) of the coarse quadratic, and only the full signed physical partition gets the separate thermal-trace floor (30).
+- [Pinned tagged gauge kernel, (3)–(4), at a9013875](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a901387556ac578738baa8c5e0c5360bcc865656/n1/research/october_route_20261125/w5_soul_step/conditional_measure/body_gauge/normalized_conditional_gauge_derivatives.md#L45-L85): each bond weight includes its actual noise normalizer, its deficit is in [0,2], and tags are nonnegative summing to one. With positive fine body all comparison operations on this real gauge law preserve signs; C_k exp(−2kM_c) multiplies the original pure Haar/Wilson integral, not a normalized 1. This uses exactly bare fine input, not a general effective factor R.
+- [#156 (22)–(24), at 99659dfc](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/99659dfc3f2bd752fd64dc763bc05c4aa2155a59/n1/research/cliff40_20261126/10/README.md#L415-L459): at fixed beta, tags/likelihood/noise normalizer do not vary across the coarse-field ratio. The true axis log-kernel jet is kY and −kX. Thus −(log Z)″=k EX−k²Var Y with the negative sign on variance; for distinct bonds +∂_{s,t} log Z=k² Cov(Y_b,Y_b′), with no direct contact. The contrast is well-defined without singular paths.
+
+## Exact Wilson geometry and a stronger joint check
+
+The coarse N16 four-dimensional periodic torus has six plaquettes through one bond (three perpendicular orientations, two sides each), all distinct. A center flip sets all six products to −I and incurs 2 each, total 12. A mark exp(sA) with A²=−I instead gives deficit 1−cos(s) on each, so the single-link Hessian is 6. For two axes on perpendicular outgoing bonds at the same vertex, the only joint plaquette has one marked bond in reverse: its trace is cos(s−t), yielding mixed Hessian −1. The other plaquettes do not contribute to the mixed derivative.
+
+Now assume, only as a necessary-condition check, an exact pure body Z=A₀ exp(−β₀S_g) with β₀≥0. At the identity the two diagonal axis identities give
+
+    k² Var Y_i = k E X_i − 6β₀ ≤ k − 6β₀,   i=1,2.
+
+The mixed identity gives k² Cov(Y₁,Y₂)=β₀. Hence β₀ ≤ k² sqrt(Var Y₁ Var Y₂) ≤ k−6β₀, so **β₀≤k/7**. This improves the independent contrast/Hessian cap k/6 and uses no unproved isotropy or independence. For an action plus an admitted remainder, only the full measured log-body jets belong in that inequality: one cannot apply k/7 to the declared β alone.
+
+No one of these observations establishes that a pure Wilson body is realized, matches #157's gauge projection, or supplies the actual lower/upper coupling faces required by B08. In particular a first positive conditional gauge body stays distinct from the fully integrated signed Pfaffian measure.

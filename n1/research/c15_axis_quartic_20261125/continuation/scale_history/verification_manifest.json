@@ -1,0 +1,180 @@
+{
+  "task": "Issue68 / C15 / Wilson–Majorana",
+  "project_date": "2026-11-24",
+  "project_timezone": "America/Los_Angeles",
+  "author": "ChatGPT GPT-6 Astra Pro, agent quartic_reference_review",
+  "physical_scope": "Full written operator; exact finite programs execute only the cochain or test-vector statements explicitly recorded below.",
+  "executed_independent_replays": [
+    {
+      "name": "Classical complete-block and slow-history verifier",
+      "executed_by": "ChatGPT GPT-6 Astra Pro, coordinating agent",
+      "cwd": "/workspace/scratch/776bc781d3a4",
+      "command": "python3 -I -B next45_reference/verify_history_hessian.py",
+      "evidence": "independent_review.md, section5",
+      "script": "verify_history_hessian.py",
+      "certificate": "history_hessian_certificate.json",
+      "result": "PASS",
+      "regenerated_certificate_byte_identical": true,
+      "exact_checked_totals": {
+        "ordered_paths": 324,
+        "ordered_edge_occurrences": 3564,
+        "fine_relative_links": 324,
+        "forest_zeros": 80,
+        "independent_nonforest_slots": 244,
+        "plaquette_curls": 486,
+        "terminal_amplitude_cyclotomic_depths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "limit": "The executed vector has two nonzero real colors, with the other full operator coordinates retained at zero. The full Hessian is not assembled. All-depth inverse and asymptotic statements use the analytic proofs."
+    },
+    {
+      "name": "Full dissipation incidence verifier, separately replayed",
+      "executed_by": "ChatGPT GPT-6 Astra Pro, agent quartic_full_space_review",
+      "cwd": "/workspace/scratch/776bc781d3a4",
+      "command": "python - <<'PY'\nfrom pathlib import Path\nimport hashlib, json, shutil, subprocess, sys, tempfile, time\nbase=Path('/workspace/scratch/776bc781d3a4/next45_reference')\ndef blob(data):\n return hashlib.sha1(b'blob '+str(len(data)).encode()+b'\\0'+data).hexdigest()\noriginal=(base/'dissipation_certificate.json').read_bytes()\nstart=time.monotonic()\nwith tempfile.TemporaryDirectory(prefix='dissipation_author_replay_') as directory:\n script=Path(directory)/'verify_dissipation.py'\n shutil.copyfile(base/'verify_dissipation.py',script)\n result=subprocess.run([sys.executable,str(script)],check=True,capture_output=True,text=True)\n regenerated=(Path(directory)/'dissipation_certificate.json').read_bytes()\n assert regenerated==original\n print(result.stdout)\n print(json.dumps({'certificate_byte_identical':True,'script_git_blob':blob(script.read_bytes()),'certificate_git_blob':blob(regenerated),'elapsed_seconds':round(time.monotonic()-start,3)},indent=2))\nPY",
+      "execution_note": "The heredoc body records the exact reviewer invocation; Python generates its temporary directory at runtime.",
+      "evidence": "finite_width_gap_independent_review.md, section6; reviewer supplied exact replay body",
+      "script": "verify_dissipation.py",
+      "certificate": "dissipation_certificate.json",
+      "result": "PASS",
+      "regenerated_certificate_byte_identical": true,
+      "exact_checked_totals": {
+        "complete_path_words": 5832,
+        "complete_coarse_curl_rows": 108,
+        "selected_strip_identities": 108,
+        "filling_occurrences": 78732
+      },
+      "limit": "Complete fine-edge coefficient identities on the stated finite quotient shapes; geometric proof establishes all quotient sizes and the full spectral estimate."
+    },
+    {
+      "name": "Independent formal deck-winding verifier",
+      "executed_by": "ChatGPT GPT-6 Astra Pro, agent quartic_full_space_review",
+      "cwd": "/workspace/scratch/776bc781d3a4",
+      "command": "python next45_reference/verify_dissipation_winding_review.py",
+      "evidence": "finite_width_gap_independent_review.md, section6",
+      "script": "verify_dissipation_winding_review.py",
+      "certificate": "dissipation_winding_review_certificate.json",
+      "result": "PASS",
+      "exact_checked_totals": {
+        "complete_paths_at_distinct_lifted_roots": 18468,
+        "complete_coarse_curl_rows": 126,
+        "selected_strip_identities": 126,
+        "filling_occurrences": 91854,
+        "period_one_nonzero_formal_winding_curl_rows": 6
+      },
+      "limit": "Identities hold as full coefficient vectors keyed by periodic fine edge and formal integer deck winding, before substituting commuting unitary adjoint holonomies. This is not a nonlinear or sampled spectral test."
+    }
+  ],
+  "author_execution_results": {
+    "verify_history_hessian_py": "PASS, final certificate frozen and independently replayed",
+    "verify_dissipation_py": "PASS, final certificate frozen and independently replayed"
+  },
+  "portable_reproduction_commands": [
+    {
+      "cwd": "next45_reference",
+      "command": "python3 -I -B verify_history_hessian.py"
+    },
+    {
+      "cwd": "next45_reference",
+      "command": "python3 -I -B verify_dissipation.py"
+    },
+    {
+      "cwd": "next45_reference",
+      "command": "python3 -I -B verify_dissipation_winding_review.py"
+    }
+  ],
+  "certificate_policy": "Each program deterministically regenerates its certificate. Compare original and regenerated bytes. The stored receipts are not independent substitutes for the written proof.",
+  "starting_reference_check": {
+    "proof": "starting_reference_gap.md",
+    "review": "starting_reference_independent_review.md",
+    "scope": "Exact coefficient comparison plus independently fetched original reference theorems; no additional spectral program required.",
+    "integer_results": {
+      "wilson_comparison_denominator": "204111709788672",
+      "initial_curvature_coefficient": "198804805334166528",
+      "positive_reference_actual_weight_factor": "149787564",
+      "variational_reference_actual_weight_bound": "42345423536177470464"
+    }
+  },
+  "source_bytes": "Every local source mirror is byte-exact to its declared remote Git blob; an extra trailing newline in initial connector-rendered copies was removed before review acceptance.",
+  "scientific_scope_limit": "Finite exact checks do not certify analytic uniformity, a common nonlinear chart, signed-source normalization or physical next-input membership.",
+  "milestone_change": false,
+  "remote_mutations": false,
+  "frozen_artifacts": {
+    "dissipation_certificate.json": {
+      "git_blob": "4a05a08fa8bb17565bbe4557691e4c91baec7bea",
+      "sha256": "4925a6cafebd0399ce5aa5bcf33e37f9fcd601821e5ac9aa41e1867bea969d97",
+      "bytes": 2024
+    },
+    "dissipation_winding_review_certificate.json": {
+      "git_blob": "1a0fa21051d65995d47ce96086b8fc08c36b38c2",
+      "sha256": "6ebd9516d6baed52005c73b052156c56ec260e6eb247f95022c6fb029dc51f14",
+      "bytes": 2678
+    },
+    "finite_width_gap_independent_review.md": {
+      "git_blob": "f858c3cf19cc0a60f31301e8c735cdccf268a216",
+      "sha256": "80ba14662b9c0a2659ce31e029c4c207585bf964e0e9ae4022df774e33241669",
+      "bytes": 12722
+    },
+    "finite_width_history_gap.md": {
+      "git_blob": "8bca15678792323d49c5b171f44abab11be1d988",
+      "sha256": "a945e957fa8311178831a5e6db588159e96fb300867f696ec110992818006a65",
+      "bytes": 12285
+    },
+    "finite_width_slow_history.md": {
+      "git_blob": "1f701180970cf30c4d257d4d56a07c33d8278861",
+      "sha256": "4cdd826887163742d13777e5ac35f886b1f10a4dee4d8a867216d4df0cccd23c",
+      "bytes": 6630
+    },
+    "full_history_hessian.md": {
+      "git_blob": "7fefcf15ebb0215e77f2e655091c63d14645ae9a",
+      "sha256": "b9c88ede35a0f5907e30790522a6a04d5ab9b25200b4771e5ea95384acc84089",
+      "bytes": 12487
+    },
+    "history_hessian_certificate.json": {
+      "git_blob": "3f65f1d2da48a992d27669f4c685777745d02c59",
+      "sha256": "ed028d894d52c296cb0d22a29068402c8a02f2a10482be4f3f555c205d9206e9",
+      "bytes": 3937
+    },
+    "independent_review.md": {
+      "git_blob": "758630b17df4786a0ef39d9c7a56f2b34568b192",
+      "sha256": "c6e861fdf34462bb1c9c37e58d9f48bcd518d7e733f17f44a43ad150a8db38ab",
+      "bytes": 10057
+    },
+    "sharp_history_rayleigh.md": {
+      "git_blob": "c5fb49aadb08a490d962b98b4f1309c88b50bd61",
+      "sha256": "e0fb2241b792978a8ceabd4f25f8028aca8fdf9b87af24c9610c5d7d3110270a",
+      "bytes": 8720
+    },
+    "starting_reference_gap.md": {
+      "git_blob": "61362c7dae7fb62beb1e1ab05f627a45e2da0166",
+      "sha256": "858f76e01477266a3536707df3fbfa0d9d467fe76007e3d2bae06a649f9beeca",
+      "bytes": 6837
+    },
+    "starting_reference_independent_review.md": {
+      "git_blob": "386018b95b81b7dab6d473fa20ebfd7af50f2f7e",
+      "sha256": "b67033fb8728f7d8dd5b8da3a9fa113ebb3b4d9e085e63a19f8a3a9efcb17a92",
+      "bytes": 6809
+    },
+    "verify_dissipation.py": {
+      "git_blob": "a2a23808db681cda54dc5e91076c09bceebeb617",
+      "sha256": "f3d6d83decdbcf02bf0e6c7e27f702a410e174b056634ea02aaec19a58835826",
+      "bytes": 7133
+    },
+    "verify_dissipation_winding_review.py": {
+      "git_blob": "1e1b8c58d14d71be678c0726587f860549eb0285",
+      "sha256": "6bbad8362f8a68a11ee303103b5477e9f2cbff419b1ade38e163c58b5c034da8",
+      "bytes": 8819
+    },
+    "verify_history_hessian.py": {
+      "git_blob": "367e801f8dafecc13da76b660738986ca7240079",
+      "sha256": "0fdf4a5cfdefc5621791956becbdead48502e0c4d56212cc42cfc70d29337334",
+      "bytes": 9533
+    }
+  }
+}

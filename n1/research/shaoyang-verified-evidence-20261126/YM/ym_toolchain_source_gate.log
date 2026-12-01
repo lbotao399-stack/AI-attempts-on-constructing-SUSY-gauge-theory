@@ -1,0 +1,18 @@
+test_portable_pin_rejects_mutated_bytes (test_ym_exact_endpoint_manifest.EndpointManifestTests.test_portable_pin_rejects_mutated_bytes) ... ok
+test_source_map_and_partial_receipt_do_not_pass (test_ym_exact_endpoint_manifest.EndpointManifestTests.test_source_map_and_partial_receipt_do_not_pass) ... ok
+test_wrong_control_source_cannot_be_made_right_with_same_config (test_ym_exact_endpoint_manifest.EndpointManifestTests.test_wrong_control_source_cannot_be_made_right_with_same_config) ... ok
+test_bound_coverage_and_mutation (test_ym_replay_status_map.StatusMapTests.test_bound_coverage_and_mutation) ... ok
+test_rehashed_wrong_source_and_toolchain_cannot_pass (test_ym_replay_status_map.StatusMapTests.test_rehashed_wrong_source_and_toolchain_cannot_pass) ... ok
+test_unbound_candidate_has_no_final_credit (test_ym_replay_status_map.StatusMapTests.test_unbound_candidate_has_no_final_credit) ... ok
+test_wrong_result_binding (test_ym_replay_status_map.StatusMapTests.test_wrong_result_binding) ... ok
+test_kernel_marker_required (test_ym_replay_receipt.ReplayReceiptTests.test_kernel_marker_required) ... ok
+test_passing_three_endpoints (test_ym_replay_receipt.ReplayReceiptTests.test_passing_three_endpoints) ... ok
+test_reused_build_rejected (test_ym_replay_receipt.ReplayReceiptTests.test_reused_build_rejected) ... ok
+test_single_target_pass_is_incomplete (test_ym_replay_receipt.ReplayReceiptTests.test_single_target_pass_is_incomplete) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.030s
+
+OK
+pinned_standalone_integrity 09cd3d3c47072a9b63d61ad3a69ece2d01e581a3a846293ab45bc363dcc58b54 not_evidenced
+pinned_running_observation aae4e368c7daa861c884c0fbb146b81da9be02c62ac3ba06bfe72f24a64c5f1a not_evidenced

@@ -1,0 +1,71 @@
+{
+  "date": "2026-11-24",
+  "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "base_commit": "11cdc3207decc85fb4fb053057bf122dde6e9be2",
+  "base_tree": "9caf6815ca8b6269a3930e37add9480c067dfb88",
+  "initial_main": "f554a6aee0f0eb2e94b859e9d5c4d917a316ff73",
+  "reviewed_newer_main": "918102f0e7b1760d0ef2eda197b018b5b2d87963",
+  "milestone_score": {
+    "weights": [
+      10,
+      10,
+      25,
+      20,
+      20,
+      15
+    ],
+    "before": [
+      10,
+      4,
+      4,
+      0,
+      2,
+      0
+    ],
+    "after": [
+      10,
+      7,
+      6,
+      0,
+      2,
+      0
+    ],
+    "total": 25,
+    "interpretation": "Declared research-program milestones, not proof fraction or time estimate."
+  },
+  "claims": {
+    "wilson_scope": "Fixed positive spacing, bounded gauge-invariant link-function and canonical-fermion algebra, integer-time correlations.",
+    "native_scope": "Complete gapped fine-fermion determinant and source output; coarse variables retained.",
+    "joint_gauge_blocking_closed": false,
+    "interacting_critical_mass_trajectory_proved": false,
+    "continuum_limit_proved": false,
+    "supercharge_algebra_proved": false,
+    "single_regulator_combines_both_routes": false,
+    "external_human_peer_review": false,
+    "machine_checked_formal_proof": false
+  },
+  "sha256": {
+    "README.md": "fec6762966bead8c408e92d31f924409c81782ee1270e6ee53ca0df6f0e81409",
+    "full_native_determinant.md": "12796729343bc7805fb7b61df1a0027253946ee079ddd9cfde20cd78b6a9e341",
+    "full_native_determinant_certificate.json": "4231025346fc481ac81586409ac00111f2f5cd6db20adcc77d0ae5b536dd244d",
+    "independent_review.md": "20d123ed83f81783cd5c92422fcb20dd6be60a78e11fcb8c24a50d737752390b",
+    "native_analytic_review.md": "f435492e8a769fe4d2a2c551aca9b15fbafd34e75c5218bfa799f9d5877e0f37",
+    "native_review_notes.md": "33a44ecd00c14170d9992c336f197f9317893432abf2bd110e7a34e02c1550fa",
+    "native_source_module.md": "9ad72466a6a0bb79776cf8fb27ddd89b9397e34364b81f02fa79ccb0c8c1d52c",
+    "native_sources_certificate.json": "b14ff85a8a40028f04e8c3141de6a96247c7f605c478ac8d799d11ce986d9c77",
+    "physical_sources_certificate.json": "c892df845ac6d5245e32999d74039746fed2b366a081f29e0183516500956a26",
+    "source_signs_certificate.json": "bd9df4e8c485617de7846844ca82090e21d71eb20972d78a93685433fc11f799",
+    "source_transfer_theorem.md": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3",
+    "stage_targets.md": "b55201ebf0d4b854b6f71be069d47430578daf2660ca27f03f01f8c39ad247c0",
+    "story_and_roadmap.md": "3813579c141ad63f2f2d0f7d7e2cff104de786a771da87ee369bd7af63cd3e44",
+    "upstream_compatibility_review.md": "2a29a606aea61b97589443a9d2e6c2a9facfca1e98a1b37f7694c9d06cc38479",
+    "upstream_update.md": "200632942a7eedb7188bebb3fbf2d696671504f9c2d6083480abb21be5035714",
+    "verification.md": "66f77845826f3c8167d96d2524b7926d8b7005151fe2b3428de01b4e545ee2d0",
+    "verify.py": "0328ba02bad9fe53d8cd758d4af9bbe1fc2dd28fc18a7c86d62d4dc09c9afa5e",
+    "verify_full_native_determinant.py": "b56dd1d100d97ffd4989c2e1e9f887266f0caa120641b9870c10bed74fb913c2",
+    "verify_native_sources.py": "a6fdeb0e44793995b413df48c62bda6a471b12596c889beb2e8508e79627e41a",
+    "verify_physical_sources.py": "d0e7624c168d390d210de59db12ff1553a88708966d959c731fbe9ee9525aa47",
+    "verify_source_signs.py": "3e46ebccc5942dfb4cc5c22e5be7d1aa84ea4bf82835e6b39ef6678fa24afc4a",
+    "wilson_source_locality.md": "c126f7a66ce0907e7fd07d3a6055fd1259fa1f66e8666d6a703e033c84750177"
+  }
+}

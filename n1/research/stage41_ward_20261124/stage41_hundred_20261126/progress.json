@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "date": "2026-11-26",
+  "timezone": "Asia/Shanghai",
+  "baseline_path": "audit/coverage_map.json",
+  "baseline_sha256": "82cad149bbbd2665093923e68c1f381c4e018b53b14bee9840ec4eda9f9b8002",
+  "interpretation": "Chosen weighted proof-coverage units inside B08. Not official fractional score, proof difficulty, probability or elapsed time.",
+  "updates": [
+    {
+      "leaf_id": "B03a",
+      "old_credit": 0,
+      "new_credit": 1,
+      "reason": "Explicit full-compact action floor outside an explicitly specified tube covering the gauge orbit of every flat configuration, separately reviewed at its stated scope.",
+      "author": "ChatGPT, GPT-6 Astra Pro, /root",
+      "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/locality_review",
+      "evidence": [
+        {
+          "path": "geometry/global_flat_cover.md",
+          "sha256": "a0f5cd0f72944a2f6b88755c0b31b803a307b85eb4c821ffa06582e6f9f51e5e"
+        },
+        {
+          "path": "geometry/verify_flat_cover.py",
+          "sha256": "00ae11d92f707fa9b17ba394521ab7c5c01a0c766da6026418d601b7949b134b"
+        },
+        {
+          "path": "geometry/flat_cover_verification.json",
+          "sha256": "e0369aedd6d13212405c8018243c06374e3a38f41ecf3493bf843b9d5d89fd48"
+        },
+        {
+          "path": "geometry/review.md",
+          "sha256": "f9a799bea31a7b4c28fcbfd09b410d6806c63bd1003b4d1da8bb9d1b8413e92e"
+        },
+        {
+          "path": "geometry/independent_flat_cover_verification.json",
+          "sha256": "e816a628c58be5ebb373662961bc1b7e11bb046734b85788c313c8b78efb21df"
+        }
+      ]
+    }
+  ],
+  "current_coverage": 37,
+  "remaining_coverage": 63,
+  "official_wilson_score": 40,
+  "official_B08_credit": 0,
+  "unchanged": {
+    "all_baseline_weights": true,
+    "all_baseline_acceptance": false,
+    "canonical_ledger": true,
+    "canonical_acceptance": true
+  },
+  "uncounted_new_work": [
+    "Sharper period-42 root localization and enlarged anisotropic error intake improve the already credited B02 tool.",
+    "Supersymmetry rate study supplies no physical error bound or trajectory."
+  ],
+  "live_map_path": "audit/coverage_map_v1_1.json",
+  "live_map_sha256": "28096788f40d5ee5e009dfb20f3e7453d096c6f1223e2eb1a01dbc69509affe2",
+  "live_map_version": "1.1.0",
+  "method_revisions": [
+    "B03c",
+    "B03d"
+  ],
+  "revision_reason": "Two operational supplier methods accept equivalent direct bounds; historical baseline is preserved, every weight and baseline credit is unchanged, and no extra unit is awarded."
+}

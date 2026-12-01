@@ -1,0 +1,44 @@
+{
+  "observed_utc": "2026-11-25T12:18:40.379304+00:00",
+  "reviewer": "ChatGPT GPT-6 Astra Pro, /root/replay_recovery",
+  "review_type": "Distinct AI code and mathematical scope review; not external human review or formal verification",
+  "human_operator": "Li Botao",
+  "input_project_commit": "b2ba9e673f985dfd852b977a58725540593ff1a6",
+  "branch": "work/112-october-rg-closure-20261125",
+  "script_sha256_at_review": "0a8ec240f2b6e6a82f60711929343d9c281f52b2893c4482c612ff7e2e9fc8c4",
+  "rerun_command": "python3 verify_exact_combinatorics.py --output review_run_final",
+  "rerun_passed": true,
+  "byte_comparisons": [
+    {
+      "path": "exact_combinatorics.json",
+      "original_sha256": "03e6390dbc3dacaf12b7537923dbfd13366da0d7553d508e076d63fe30885efd",
+      "rerun_sha256": "03e6390dbc3dacaf12b7537923dbfd13366da0d7553d508e076d63fe30885efd",
+      "identical_bytes": true
+    },
+    {
+      "path": "coefficient_tables.json.gz",
+      "original_sha256": "ee6c35b131daa3a549947ffc4c8c5e90d24c1434968b2f2190451a48788d2c73",
+      "rerun_sha256": "ee6c35b131daa3a549947ffc4c8c5e90d24c1434968b2f2190451a48788d2c73",
+      "identical_bytes": true
+    }
+  ],
+  "independent_closed_count_formulas": {
+    "potential_graphs": 1099,
+    "subgraphs_enumerated": 59809,
+    "parent_maps": 126126,
+    "hard_core_models": 75,
+    "coefficients_checked": 33024,
+    "exhaustive_graph_cross_checks": 8485
+  },
+  "independent_closed_form_coefficients_checked": 1420,
+  "all_independent_checks_passed": true,
+  "scope": "Finite exact combinatorial checks only; no Lean replay, physical bounds, all-order analytic convergence or RG closure certification.",
+  "clarification": "Resolved: the ratio one half and forced pledge multiplier ten are explicitly imported_source_constants; restoration and combined multipliers are calculated with Fraction and asserted. No physical forced-history theorem is claimed.",
+  "documentation_review": {
+    "path": "finite_checks.md",
+    "sha256": "66808d05c29e17601d72f5d24d0c69e09b0b6a303fde12a88fb9b52e6556f1c3",
+    "passed": true,
+    "scope": "Exact formulas, finite enumeration counts, occurrence normalization, signed cancellation, source attribution and explicit analytic/replay limitations."
+  },
+  "initial_review_receipt": "review_receipt_initial.json"
+}

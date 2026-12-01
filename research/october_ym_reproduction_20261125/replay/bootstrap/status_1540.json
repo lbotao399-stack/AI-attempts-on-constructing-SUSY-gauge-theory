@@ -1,0 +1,37 @@
+{
+  "utc": "2026-11-25T15:40:18.314960+00:00",
+  "status": "running",
+  "official_source_build_command": {
+    "name": "submission-build",
+    "command": [
+      "/workspace/scratch/6d835fcd6675/ym-replay/elan/bin/lake",
+      "build",
+      "WilsonReference",
+      "WilsonConstruction"
+    ],
+    "cwd": "/workspace/scratch/6d835fcd6675/ym-replay/openai-20261028/submission",
+    "started_utc": "2026-11-25T11:32:14.455557+00:00"
+  },
+  "fresh_project_modules": 2760,
+  "fresh_YM_modules": 2754,
+  "warnings": 47,
+  "errors": 0,
+  "workspace_free_bytes": 4419878912,
+  "tmpfs_free_bytes": 5225705472,
+  "MemTotal": 10451423232,
+  "MemAvailable": 7157735424,
+  "completion_gated_removed_setups": 2760,
+  "completion_gated_released_setup_bytes": 6691785229,
+  "setup_inputs_remaining": 4,
+  "proof_artifact_deletions": false,
+  "official_target_or_concurrency_changes": false,
+  "limitation": "Passive non-atomic filesystem snapshot while the unchanged build runs; no duration estimate or external package count inferred.",
+  "official_supplementary": {
+    "status": "waiting_for_official_all",
+    "commands": 0
+  },
+  "original_inventory_and_signature": {
+    "status": "waiting_for_required_supplements",
+    "commands": 0
+  }
+}

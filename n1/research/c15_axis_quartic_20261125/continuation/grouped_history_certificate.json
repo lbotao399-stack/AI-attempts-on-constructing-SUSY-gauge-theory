@@ -1,0 +1,88 @@
+{
+  "ai_author": "ChatGPT GPT-6 Astra Pro; coordinating agent",
+  "all_fine_plaquettes_checked": 39852,
+  "all_original_link_directions_and_81_paths_kept": true,
+  "all_path_products_checked": 26568,
+  "bad_history_barrier_denominator": "5715127874082817",
+  "exact_Haar_ball_integral": "(g - sin(g))/(2*pi)",
+  "exact_canceled_81_path_mean_residue_counts": {
+    "0": 27,
+    "3": 27,
+    "6": 27
+  },
+  "grouping_counts": [
+    {
+      "conditional_inverse_g_power": "972",
+      "full_inverse_g_power": "984",
+      "integrated_conditional_links": "324",
+      "k": 1,
+      "kernel_edges": "4",
+      "nested_forest_chord_constant": "163638",
+      "new_linear_nested_forest_chord_constant": "347806353479897088",
+      "older_nested_forest_chord_constant": "163638",
+      "starting_sites": "81",
+      "terminal_sites": 1
+    },
+    {
+      "conditional_inverse_g_power": "79704",
+      "full_inverse_g_power": "79716",
+      "integrated_conditional_links": "26568",
+      "k": 2,
+      "kernel_edges": "328",
+      "nested_forest_chord_constant": "885316662",
+      "new_linear_nested_forest_chord_constant": "695612706959794176",
+      "older_nested_forest_chord_constant": "885316662",
+      "starting_sites": "6561",
+      "terminal_sites": 1
+    },
+    {
+      "conditional_inverse_g_power": "6456996",
+      "full_inverse_g_power": "6457008",
+      "integrated_conditional_links": "2152332",
+      "k": 3,
+      "kernel_edges": "26572",
+      "nested_forest_chord_constant": "3593500111926",
+      "new_linear_nested_forest_chord_constant": "1043419060439691264",
+      "older_nested_forest_chord_constant": "3593500111926",
+      "starting_sites": "531441",
+      "terminal_sites": 1
+    },
+    {
+      "conditional_inverse_g_power": "1688952696382308503094018409494384832837759037323629026597998616824938282451662196683171495222431755690011736317669128141568",
+      "full_inverse_g_power": "1688952696382308503094018409494384832837759037323629026597998616824938282451662196683171495222431755690011736317669128141580",
+      "integrated_conditional_links": "562984232127436167698006136498128277612586345774543008865999538941646094150554065561057165074143918563337245439223042713856",
+      "k": 64,
+      "kernel_edges": "6950422618857236638246989339483065155710942540426456899580241221501803631488321797050088457705480476090583277027444971776",
+      "nested_forest_chord_constant": "22259606622713413632",
+      "new_linear_nested_forest_chord_constant": "22259606622713413632",
+      "older_nested_forest_chord_constant": "18053928157840251108791895046439754989308518284943055546317861974041893138535965568755574174052786491090897941125450308220568039002079692465660260806874878128917154357970516603861172016042014351037413450322818697122981871670",
+      "starting_sites": "139008452377144732764939786789661303114218850808529137991604824430036072629766435941001769154109609521811665540548899435521",
+      "terminal_sites": 1
+    }
+  ],
+  "history_constant": "204111709788672",
+  "human_operator": "Li Botao",
+  "logarithm_majorant_quadratic_slack": "t**2/8 - t/2 + 1",
+  "noncommuting_full_path_cases": [
+    {
+      "actual_ordered_81_path_products": 324,
+      "all_fine_gauge_links": 324,
+      "all_fine_plaquettes": 486,
+      "complete_outgoing_edge_tests": 4,
+      "exact_Wilson_energy_of_full_noncommuting_test_field": 1904,
+      "fine_period_each_direction": 3
+    },
+    {
+      "actual_ordered_81_path_products": 26244,
+      "all_fine_gauge_links": 26244,
+      "all_fine_plaquettes": 39366,
+      "complete_outgoing_edge_tests": 324,
+      "exact_Wilson_energy_of_full_noncommuting_test_field": 150392,
+      "fine_period_each_direction": 9
+    }
+  ],
+  "scope": "Exact finite full-path tests and analytic-constant arithmetic; not a probability simulation or proof of uniform analytic estimates",
+  "script_sha256": "553b364598d071cd8e66a78cbe20884c338448913eb6ae700564e620660908c5",
+  "signed_conditional_coupling_threshold_yields_exact_error": "p_flat/2",
+  "status": "passed"
+}

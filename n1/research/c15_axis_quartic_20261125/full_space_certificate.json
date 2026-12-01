@@ -1,0 +1,44 @@
+[
+  {
+    "coarse_sizes": [
+      1,
+      2,
+      1,
+      1
+    ],
+    "fine_links_checked": 648,
+    "plaquettes": 972,
+    "path_products": 648,
+    "nonzero_euler_residuals": 0,
+    "quadratic_per_transverse_site": "108/119",
+    "quartic_per_transverse_site": "-2846619/200533921"
+  },
+  {
+    "coarse_sizes": [
+      1,
+      2,
+      2,
+      1
+    ],
+    "fine_links_checked": 1296,
+    "plaquettes": 1944,
+    "path_products": 1296,
+    "nonzero_euler_residuals": 0,
+    "quadratic_per_transverse_site": "108/119",
+    "quartic_per_transverse_site": "-2846619/200533921"
+  },
+  {
+    "coarse_sizes": [
+      2,
+      3,
+      2,
+      2
+    ],
+    "fine_links_checked": 7776,
+    "plaquettes": 11664,
+    "path_products": 7776,
+    "nonzero_euler_residuals": 0,
+    "quadratic_per_transverse_site": "81/128",
+    "quartic_per_transverse_site": "-811053/134217728"
+  }
+]

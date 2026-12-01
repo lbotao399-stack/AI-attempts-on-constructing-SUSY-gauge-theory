@@ -1,0 +1,60 @@
+{
+  "human_operator": "Li Botao",
+  "ai_author": "ChatGPT, GPT-6 Astra Pro; /root/quartic_full_space_review",
+  "route": "Wilson–Majorana",
+  "milestones_unchanged": [
+    "C14",
+    "C15"
+  ],
+  "source_pr82_commit": "e51bd277c53871d6c9575017e9c8592c8a33c8f2",
+  "source_pr80_commit": "a83f926f4582c0e9a34ad8e75c95493c4bcdc058",
+  "canonical_commit": "dc83e119eb1fd5ed4f85ca69f6e56087546cc824",
+  "remote_writes": false,
+  "sources": [
+    {
+      "title": "terminal_reference_normalization.md",
+      "blob_sha": "ccab22259bd5e3195a6250bad32fb61fb17bb869",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e51bd277c53871d6c9575017e9c8592c8a33c8f2/n1/research/stage45_20261124/sources/terminal_reference_normalization.md"
+    },
+    {
+      "title": "complete_terminal_source_interface.md",
+      "blob_sha": "a1280b7aa41a4f4e7b89d54a992902e57d4935fe",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e51bd277c53871d6c9575017e9c8592c8a33c8f2/n1/research/stage45_20261124/sources/complete_terminal_source_interface.md"
+    },
+    {
+      "title": "terminal_kernel_minorization.md",
+      "blob_sha": "b44c707117a3d45491856999d071f34d8ad9234f",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e51bd277c53871d6c9575017e9c8592c8a33c8f2/n1/research/stage45_20261124/compact/terminal_kernel_minorization.md"
+    },
+    {
+      "title": "averaged_compact_block.md",
+      "blob_sha": "6344e448e447f0f84770451e227539759b0bad19",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e51bd277c53871d6c9575017e9c8592c8a33c8f2/n1/research/stage35_followup_20261124/gauge/averaged_compact_block.md"
+    },
+    {
+      "title": "curved_fermion_reference.md",
+      "blob_sha": "f48ec5f0d8fe66dd541bceff5869ac7cfb942d92",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e51bd277c53871d6c9575017e9c8592c8a33c8f2/n1/research/stage35_followup_20261124/gauge/curved_fermion_reference.md"
+    },
+    {
+      "title": "static_charge_partition_bound.md",
+      "blob_sha": "77ffe1d1ffd721d7fe5e1aba7c023623b9de831f",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e51bd277c53871d6c9575017e9c8592c8a33c8f2/n1/research/stage35_followup_20261124/sources/static_charge_partition_bound.md"
+    },
+    {
+      "title": "physical_contact_norm.md",
+      "blob_sha": "49682752fdf9402867dcbeeb8bb3492bc3dd9209",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/270710e6ce458e376997b17bdf79bb1b84af8bbe/n1/research/october_ym_majorana_20261124/wilson/signed_window/physical_contact_norm.md"
+    },
+    {
+      "title": "polynomial_spectator_duality.md",
+      "blob_sha": "59071f676a0a5b7673281f39bdb097f2fd8385fb",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a/n1/research/stage45_interface_20261124/sources/polynomial_spectator_duality.md"
+    },
+    {
+      "title": "proof.md",
+      "blob_sha": "91f50ab3b1ba57f35e02bda2ca5e8f23baaf2db9",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a83f926f4582c0e9a34ad8e75c95493c4bcdc058/n1/research/team_20261124/c14/canonical_source_metric_20261125/proof.md"
+    }
+  ]
+}

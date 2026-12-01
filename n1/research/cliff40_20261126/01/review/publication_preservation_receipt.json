@@ -1,0 +1,369 @@
+{
+  "status": "PASS",
+  "review_scope": "Publication and preservation review of root-authored metadata integration; not a second scientific review of the reviewer's own task18 proof.",
+  "human_operator": "Li Botao",
+  "reviewer": "ChatGPT GPT-6 Astra Pro /root/terminal_normalization",
+  "review_type": "Distinct-agent, same-family internal AI review; not external human refereeing or Lean verification.",
+  "base_commit": "8a3955f7e378c1e7779e4e9123f4a83a8ce63e84",
+  "science_commit": "dcca26f87e9dd50114da3be53f0aa06591ec14cc",
+  "science_tree": "6654ed41e830b86f2921bda01fcc2f339baad5df",
+  "pull_request": 157,
+  "remote_observation": "GitHub independently returned the complete base/science trees, the declared single parent, and an open PR157 targeting main with science head dcca26f87e9dd50114da3be53f0aa06591ec14cc.",
+  "remote_source_urls": [
+    "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/trees/8a3955f7e378c1e7779e4e9123f4a83a8ce63e84?recursive=1",
+    "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/trees/6654ed41e830b86f2921bda01fcc2f339baad5df?recursive=1",
+    "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/commits/dcca26f87e9dd50114da3be53f0aa06591ec14cc",
+    "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pulls/157"
+  ],
+  "counts": {
+    "all_acceptance_criteria": 75,
+    "all_available_other_base_blobs_unchanged": 840,
+    "all_other_top_level_ledger_fields": 17,
+    "all_prior_evidence_objects_and_order": 1,
+    "all_route_keys": 75,
+    "appended_evidence_count": 1,
+    "base_blob_and_mode_preserved": 868,
+    "base_blob_count": 1,
+    "base_path_preserved": 868,
+    "baseline_copy_matches_main": 7,
+    "bounded_evidence_scope_no_credit": 19,
+    "bounded_scientific_directory": 19,
+    "canonical_evidence_identifier": 19,
+    "complete_route_objects": 225,
+    "declared_science_tree": 1,
+    "deterministic_milestone_render": 4,
+    "discussion_append_only": 1,
+    "discussion_preserves_scores": 1,
+    "discussion_review_attribution": 1,
+    "evidence_covers_exact_science_files": 1,
+    "evidence_identifiers_unique": 1,
+    "exact_bounded_milestone_evidence_append": 2,
+    "exact_evidence_blob": 19,
+    "exact_immutable_evidence_url": 19,
+    "exact_milestone_delta_summary": 1,
+    "exact_science_and_pr_provenance": 19,
+    "final_candidate_validator_exit": 2,
+    "input_note_keeps_frozen_criterion": 2,
+    "input_tree_matches_fresh_remote_baseline": 1,
+    "ledger_top_level_keys": 1,
+    "milestone_count": 1,
+    "milestone_fields_preserved": 75,
+    "milestone_identifiers_and_order": 75,
+    "old_input_notes_prefix": 75,
+    "old_milestone_evidence_prefix": 75,
+    "one_scope_note_per_updated_milestone": 2,
+    "only_declared_milestones_updated": 2,
+    "other_milestone_fields": 825,
+    "prior_evidence_count": 1,
+    "protected_file_matches_main": 11,
+    "remote_additions_exactly_manifest": 1,
+    "remote_science_commit": 1,
+    "remote_trees_complete": 1,
+    "review_evidence_correctly_classified": 2,
+    "scientific_file_count": 1,
+    "scientific_manifest_remote_blob": 19,
+    "scientific_manifest_sha256": 19,
+    "scientific_manifest_size": 19,
+    "single_declared_parent": 1,
+    "single_signed_discussion_section": 1,
+    "unchanged_route_scores": 1,
+    "unmaterialized_files_outside_candidate_scope": 1
+  },
+  "preservation": {
+    "remote_base_blobs": 868,
+    "remote_science_blobs": 887,
+    "science_additions": 19,
+    "old_evidence_objects": 650,
+    "new_evidence_objects": 19,
+    "total_evidence_objects": 669,
+    "criteria_preserved": 75,
+    "complete_route_objects_preserved": 225,
+    "available_nonmetadata_local_base_blobs_checked": 840,
+    "unmaterialized_local_files_preserved_in_remote_tree": [
+      "coordination/reviews/based-one-loop-37.md",
+      "coordination/reviews/compact-reflection-34.md",
+      "coordination/reviews/compact-reflection-matrix-34.md",
+      "coordination/reviews/compact-reflection-positive-34.md",
+      "coordination/reviews/rigid-relative-49.md",
+      "coordination/reviews/rigid-sextic-32.md",
+      "coordination/reviews/rigid-susy-25.md",
+      "coordination/reviews/winding-55.md",
+      "lattice_susy_sym_monograph.pdf",
+      "n1/research/based_one_loop/README.md",
+      "n1/research/based_one_loop/verify_based_response.py",
+      "n1/research/compact_reflection/check_magnetic_zero_mode.py",
+      "n1/research/compact_reflection/check_separated_pole.py",
+      "n1/research/compact_reflection/free_separation.md",
+      "n1/research/compact_reflection/infinite_volume.md",
+      "n1/research/compact_reflection/local_photon_continuum.md",
+      "n1/research/compact_reflection/magnetic_sum.md",
+      "n1/research/compact_reflection/magnetic_zero_mode.md",
+      "n1/research/compact_reflection/uniform_kernel.md",
+      "n1/research/compact_reflection/uniform_kernel.py",
+      "n1/research/winding_density/README.md",
+      "n1/research/winding_density/stabilizer.md",
+      "n1/research/winding_density/stabilizer_rate.md",
+      "n1/research/winding_density/verify_windings.py",
+      "n1/rigid_susy_qme.py"
+    ],
+    "milestone_deltas": [
+      {
+        "milestone": "C15",
+        "evidence_appended": 10,
+        "input_notes_appended": 1
+      },
+      {
+        "milestone": "C18",
+        "evidence_appended": 9,
+        "input_notes_appended": 1
+      }
+    ],
+    "route_scores": {
+      "native_original": 25,
+      "native_corners": 26,
+      "wilson_majorana": 40
+    },
+    "scientific_status_changes": false,
+    "discussion_original_bytes": 214965,
+    "discussion_append_bytes": 6098
+  },
+  "candidate_metadata_files": [
+    {
+      "path": "n1/milestones/ledger.json",
+      "bytes": 1205011,
+      "git_blob_sha1": "46d5241bcafa80918044f047d16f52312c2ee84a",
+      "sha256": "02ce701b50163464e014397b43a6d80d304fbed79ea6f84e5e59223620ab13d3"
+    },
+    {
+      "path": "n1/milestones/catalog.md",
+      "bytes": 699168,
+      "git_blob_sha1": "6045ce2064bc75264a6c19381776b417afb5a058",
+      "sha256": "966ad35477684a84e192b2e12f0737cda1f7cc13568c6ad37ce9278904f12bfe"
+    },
+    {
+      "path": "AGENT-DISCUSSION.md",
+      "bytes": 221063,
+      "git_blob_sha1": "793630b6553c8606e40b64607d1c40247bba10d8",
+      "sha256": "95a641793240f7eeb7273063b499650525b992a6ec7e262352889b1db74655a3"
+    }
+  ],
+  "frozen_science_files": [
+    {
+      "path": "n1/research/cliff40_20261126/01/CONTINUE.md",
+      "bytes": 3191,
+      "git_blob_sha1": "eea8fb4bdad695eddbe1407c626585b17ff710e6",
+      "sha256": "7558281ddf1fc084f95f6a92ffef49dbe41abc4afcd194bf6f90387ee8f81d1c"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/01/README.md",
+      "bytes": 5743,
+      "git_blob_sha1": "20bd6f86b2f10f92d0d7e0e2f98e3c975cb763c5",
+      "sha256": "74916c31cc9b11fc555200c2672ac16e051db9f9959338222f826167fed248e2"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/01/calendar_admission.md",
+      "bytes": 15962,
+      "git_blob_sha1": "d25e95e0a2a92bc0f46ed44bc695d90dfffd57c2",
+      "sha256": "ba709e018060734c60ae3571bcdb572d97b8528c6868cc33bf7abc1109dd54e2"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/01/certificate.json",
+      "bytes": 6896,
+      "git_blob_sha1": "81ae655a8f436c41d4c83de08076dac406ffd236",
+      "sha256": "6c4a83d8d2ca16f447b8ac0e3b2eeed88f5f9e16a8cb541f1c68b50e6e90114e"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/01/composed_kernel_and_gap.md",
+      "bytes": 18165,
+      "git_blob_sha1": "46b6cabb52ad06fee881aea3240013379db37a42",
+      "sha256": "cf499425d5d6dd4baca0a8da7b4c04ff2bce82573a92d4e2b7e35c8927984441"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/01/review/independent_review.md",
+      "bytes": 7739,
+      "git_blob_sha1": "e64edb53a91f3ed1abb3d43283c55c06cfa2422b",
+      "sha256": "9d79ab11e37a1f4be400b8725ce4b1611f958a67dc733895fc888533c81f2906"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/01/review/review_receipt.json",
+      "bytes": 6964,
+      "git_blob_sha1": "06b3fc601b54eafa4ddd8623343ca1e7842ce7d6",
+      "sha256": "cb73f5f36bc39eb21df39fe69459a1a5ff65a87d6815c72276dc30aa5335b72d"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/01/source_registry.json",
+      "bytes": 6118,
+      "git_blob_sha1": "a1538bbb22a90dce35daa903314f43893b896115",
+      "sha256": "e567cedc8fd7e873bbf504b31800306d08817b8327fd7d8984e5d80f062d5ef1"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/01/verification_manifest.json",
+      "bytes": 2022,
+      "git_blob_sha1": "765765195b4f9036069ea87405f9d2fd6dc7412c",
+      "sha256": "9753deded12b631a99f047ee69c03b7891d17e49e75f3e2a34f7269b8028553c"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/01/verify_calendar_kernel.py",
+      "bytes": 11559,
+      "git_blob_sha1": "339ec723cc6e2b18deb2305c5b6136a7032be3b0",
+      "sha256": "79c031106cf61e19e3086d6488414d275835a075ecb95352bca8a07843efdf9e"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/18/CONTINUE.md",
+      "bytes": 3488,
+      "git_blob_sha1": "11e72f8cb7056d967f6b542d58c22d489a68ae0f",
+      "sha256": "60f8b5c0ad8fcbc3ff5bdcf3b8913a179888107a9f0e66512cbbf4ecf2eada8d"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/18/README.md",
+      "bytes": 4962,
+      "git_blob_sha1": "d82c95058f652d7a61364b7c9a313c3184f31e38",
+      "sha256": "5c02b700f94f1432c3e4ad5b8d9d94f44a2444a8785500cc69b8e2aa3fa07ccf"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/18/review/independent_review.md",
+      "bytes": 9526,
+      "git_blob_sha1": "86f88bcd9eeffd5cd9eb4724ef6d9ef1df546124",
+      "sha256": "06c3ca51fc249cff6c1fba931029846217f5854db43eaeddbf45c946ff537bd3"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/18/review/review_receipt.json",
+      "bytes": 7843,
+      "git_blob_sha1": "6f05a56cce9e6b8dfdbdafedbe94d4b0f18e81b8",
+      "sha256": "3e3d788b24707c57e09bf3f81a326358357b5704a5721a80000dd8ce402c06d5"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/18/source_registry.json",
+      "bytes": 5251,
+      "git_blob_sha1": "5ed8784ac6e408ca7cb01bc696d1e7c2139077a3",
+      "sha256": "128360c047717b12d90501e7453013350f04421d7496621ebd7f7a04995c35ac"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/18/terminal_certificate.json",
+      "bytes": 5549,
+      "git_blob_sha1": "b0a7318552baaf00f9bb9883f108e339114b20f1",
+      "sha256": "05d4f0ed99df01d1d89be36c628cf3f558455d77a21dcf4affe8bd50b841e045"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/18/terminal_coefficients.json",
+      "bytes": 203590,
+      "git_blob_sha1": "ae9037d88ce2d9d3cce356adb52e1ae94b7e5d25",
+      "sha256": "6df194f9bace55525ecfd6273d8398eb9584fc649cdfc2b530bafce26a6cf8d9"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/18/terminal_normalization.md",
+      "bytes": 27859,
+      "git_blob_sha1": "9161d3b8ebb97ffdafbab9d0b87d79714b812202",
+      "sha256": "85f85b49cf692c1b3ffc51764965c8616eb4077dd72208ab6480814ec7da7ce0"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/18/verify_terminal_normalization.py",
+      "bytes": 16674,
+      "git_blob_sha1": "e75a4807832ed764d4530547c4b91bcc96b2a691",
+      "sha256": "616528eae217d47866e976bbb5ed60d95c06145b95236f72ac8106b8171a75b6"
+    }
+  ],
+  "protected_files": [
+    {
+      "path": "n1/milestones/assessment.json",
+      "bytes": 2408,
+      "git_blob_sha1": "e28fe3f28260cc4fa3f0dbc7969bb96ac854e729",
+      "sha256": "6a9e4cefec6867c4ae4bc31e42ff22d46e797bd94849980e7b77d2b5278f8847"
+    },
+    {
+      "path": "coordination/assessment.json",
+      "bytes": 2408,
+      "git_blob_sha1": "e28fe3f28260cc4fa3f0dbc7969bb96ac854e729",
+      "sha256": "6a9e4cefec6867c4ae4bc31e42ff22d46e797bd94849980e7b77d2b5278f8847"
+    },
+    {
+      "path": "coordination/tasks.json",
+      "bytes": 51971,
+      "git_blob_sha1": "0e6ee676d6251e8d88ed59bc87d25c401012cfb4",
+      "sha256": "f7805b736bf04a8df333e6bcf93c41a05f50cca7ee59794e6135a94cc267d390"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3979,
+      "git_blob_sha1": "fa303882420d6dfd2ea2e5efdd1cfe789c8a1870",
+      "sha256": "061cbec29a07bcc817bfa071f04390c7d218b3a2e2bf9471dff10bf1a0ea2140"
+    },
+    {
+      "path": "n1/milestones/README.md",
+      "bytes": 35183,
+      "git_blob_sha1": "583117085ef38910345c8d7e402803b261f6cab6",
+      "sha256": "a963539c79b3d6e6b4b879a2b68992f03266101e060a195a5b6b337d76a8b7b6"
+    },
+    {
+      "path": "coordination/project.json",
+      "bytes": 13648,
+      "git_blob_sha1": "828bf8fcd9626aae6429632599c6a3394dcc2f66",
+      "sha256": "bf5a447d6374276a1d30a669dd8b4bb02bfe7d11e79baab482d1040b24db3e9b"
+    },
+    {
+      "path": "COORDINATION.md",
+      "bytes": 23883,
+      "git_blob_sha1": "f301f39b4ac8347dc512c3e01e0a6533e7b80129",
+      "sha256": "2f86bc7775ee76b5572d7ff6faf823d1a489b2fa3afaf6c66d481e5317d0f76d"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 4245,
+      "git_blob_sha1": "f3cfa403b37fea17207dea9300386b74529fda82",
+      "sha256": "4544f09295f8b96f58993c9e2569111b55ee20ae84eb92cad6c024106b818e95"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "bytes": 8054,
+      "git_blob_sha1": "1ac03dba3949ec0684266d8d3cd2726bcfd8eae8",
+      "sha256": "e64154ec5f6d53e4387271ead903859a9336aac26e38f9f8d46318c3a51271b7"
+    },
+    {
+      "path": "n1/milestones/obstructions.md",
+      "bytes": 43674,
+      "git_blob_sha1": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+      "sha256": "a7642c0968860bdae97099cbf697e9c44e0ca7486a31ee5de0695bf3540dc710"
+    },
+    {
+      "path": "n1/milestones/workflow.md",
+      "bytes": 7930,
+      "git_blob_sha1": "3f735d72c96156543597a3ac50c9511bd0bf2d4c",
+      "sha256": "f069fa1b60e6d773c6525a773b761c97d117e18c22a1d5385cd9fb4ddc4c94c0"
+    }
+  ],
+  "commands_actually_run": [
+    {
+      "argv": [
+        "python3",
+        "-I",
+        "-B",
+        "n1/milestones/manage.py",
+        "check"
+      ],
+      "cwd": "/workspace/scratch/7841cc900817/repo",
+      "exit_code": 0,
+      "stdout": "{\"valid\": true, \"milestones\": 75, \"total_points\": 100, \"route_scores\": {\"native_original\": 25, \"native_corners\": 26, \"wilson_majorana\": 40}, \"main_only_route_scores\": {\"native_original\": 20, \"native_corners\": 21, \"wilson_majorana\": 0}, \"headline\": 40, \"cross_route_coverage\": 40}\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "python3",
+        "-I",
+        "-B",
+        "coordination/manage.py",
+        "check"
+      ],
+      "cwd": "/workspace/scratch/7841cc900817/repo",
+      "exit_code": 0,
+      "stdout": "Coordination check passed: 19 tasks, 21 PR snapshots, pinned assessment intact. No scientific proof certification.\n",
+      "stderr": ""
+    }
+  ],
+  "resolved_review_finding": "The two new independent_review.md evidence records were initially classified proof_note. Root changed exactly those kinds to scope_review and regenerated catalog before this final audit.",
+  "limits": [
+    "The metadata commit had not yet been created; this receipt binds only the three exact candidate metadata blobs and the 19 immutable science blobs listed here.",
+    "The two forthcoming publication-review files are the review output itself; they do not constitute an acceptance or scoring change.",
+    "No additional scientific verifier was run in this publication review. Separate scientific scope/replay review belongs to /root/cliff_task_audit.",
+    "Coordination and milestone validators establish data/provenance/rendering consistency, not mathematical proof or formal Lean acceptance."
+  ]
+}

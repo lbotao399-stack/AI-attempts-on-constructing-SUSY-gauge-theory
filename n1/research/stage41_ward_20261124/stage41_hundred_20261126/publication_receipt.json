@@ -1,0 +1,19 @@
+{
+  "parent": "b821052b7fdfa08f2d743ae25e694efef1b0e5fa",
+  "parent_tree": "34332dc4e8e360f0e56c817eb2f04e6bc6a37e06",
+  "science_tree": "f1dc33f19832456df2f976c69eee6e1ae873682e",
+  "preserved_inherited_blobs": 888,
+  "new_files": 46,
+  "new_content_hashes_verified": true,
+  "canonical_ledger_unchanged": true,
+  "science_commit": "697fe91cf90a2dd6cf99095e697c95ada3f594f4",
+  "new_scientific_files": 46,
+  "discussion_parent_git_blob": "cc6ebaf18b34baadc8b48fac951496465364352f",
+  "discussion_update": "Exact previous contents followed by one signed continuation entry",
+  "official_wilson_score": 40,
+  "official_B08_credit": 0,
+  "operational_current": 37,
+  "operational_remaining": 63,
+  "live_operational_map_version": "1.1.0",
+  "verification_scope": "Remote scientific tree compared against all inherited blobs and all 46 exact local content hashes. Publication metadata is appended in the child commit; it does not update scientific acceptance."
+}

@@ -1,0 +1,25 @@
+Command: OPENBLAS_NUM_THREADS=1 python3 buffered_wilson_weighted.py --all --cert 1
+1 81 max col 0.7564287864388359 max row 1.1722012980448897 solve error 1.928363465525975e-11
+certificate 1 189205297/250000000 732992229/625000000 product 138686012386637013/156250000000000000 0.8875904792744769
+weighted 7115852783738598919/10083416493750000000 0.7056985881867733 w range 100000000 8066733195 worst output 0
+
+Command: OPENBLAS_NUM_THREADS=1 python3 local_curvature_radius.py
+uniform scalar inverse diagonal bound: 0.30869919815656804
+upper q=0.900 mark=0.00e+00 curvature=2.6799690000e-07 bound_R=0.899999953 bound_L=0.899999870 verified_grid=2679969/10000000000000
+upper q=0.900 mark=1.00e-09 curvature=2.6740410000e-07 bound_R=0.899999964 bound_L=0.899999882 verified_grid=2674041/10000000000000
+upper q=0.900 mark=2.00e-09 curvature=2.6681130000e-07 bound_R=0.899999976 bound_L=0.899999894 verified_grid=2668113/10000000000000
+upper q=0.950 mark=0.00e+00 curvature=3.3463250000e-07 bound_R=0.949999957 bound_L=0.949999854 verified_grid=3346325/10000000000000
+upper q=0.950 mark=1.00e-09 curvature=3.3403970000e-07 bound_R=0.949999968 bound_L=0.949999866 verified_grid=3340397/10000000000000
+upper q=0.950 mark=2.00e-09 curvature=3.3344690000e-07 bound_R=0.949999980 bound_L=0.949999878 verified_grid=3334469/10000000000000
+upper q=0.990 mark=0.00e+00 curvature=3.8789780000e-07 bound_R=0.989999977 bound_L=0.989999858 verified_grid=3878978/10000000000000
+upper q=0.990 mark=1.00e-09 curvature=3.8730500000e-07 bound_R=0.989999988 bound_L=0.989999870 verified_grid=3873050/10000000000000
+upper q=0.990 mark=2.00e-09 curvature=3.8671220000e-07 bound_R=0.990000000 bound_L=0.989999883 verified_grid=3867122/10000000000000
+upper q=0.999 mark=0.00e+00 curvature=3.9987770000e-07 bound_R=0.998999954 bound_L=0.998999830 verified_grid=3998777/10000000000000
+upper q=0.999 mark=1.00e-09 curvature=3.9928490000e-07 bound_R=0.998999966 bound_L=0.998999842 verified_grid=3992849/10000000000000
+upper q=0.999 mark=2.00e-09 curvature=3.9869210000e-07 bound_R=0.998999977 bound_L=0.998999855 verified_grid=3986921/10000000000000
+
+Command: python3 hit_footprint.py
+input sites per patch: 81 interior sites: 6561 collar sites: 5832
+one-hop patch incidences across residues: [81, 108, 135, 162, 189]
+single-outlet transition label hits across residues: [38263752, 38265939, 38268126, 38270313, 38272500]
+conditional one-label ceilings: [1.4015522751121697e-05, 7.421113555463616e-06]

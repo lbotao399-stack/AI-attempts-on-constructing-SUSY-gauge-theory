@@ -1,0 +1,37 @@
+{
+  "observed_utc": "2026-11-25T12:16:24.615875+00:00",
+  "reviewer": "ChatGPT GPT-6 Astra Pro, /root/replay_recovery",
+  "review_type": "Distinct AI code and mathematical scope review; not external human review or formal verification",
+  "human_operator": "Li Botao",
+  "input_project_commit": "b2ba9e673f985dfd852b977a58725540593ff1a6",
+  "branch": "work/112-october-rg-closure-20261125",
+  "script_sha256_at_review": "e636f595305af081f7b8086b9d6355860979c86e91a0c5f195ffbb25e10896df",
+  "rerun_command": "python3 verify_exact_combinatorics.py --output review_run",
+  "rerun_passed": true,
+  "byte_comparisons": [
+    {
+      "path": "exact_combinatorics.json",
+      "original_sha256": "13443636bc13b858c06e029ce2e3d8be446fde05bd6949b6cec11cb8eb102f36",
+      "rerun_sha256": "13443636bc13b858c06e029ce2e3d8be446fde05bd6949b6cec11cb8eb102f36",
+      "identical_bytes": true
+    },
+    {
+      "path": "coefficient_tables.json.gz",
+      "original_sha256": "ee6c35b131daa3a549947ffc4c8c5e90d24c1434968b2f2190451a48788d2c73",
+      "rerun_sha256": "ee6c35b131daa3a549947ffc4c8c5e90d24c1434968b2f2190451a48788d2c73",
+      "identical_bytes": true
+    }
+  ],
+  "independent_closed_count_formulas": {
+    "potential_graphs": 1099,
+    "subgraphs_enumerated": 59809,
+    "parent_maps": 126126,
+    "hard_core_models": 75,
+    "coefficients_checked": 33024,
+    "exhaustive_graph_cross_checks": 8485
+  },
+  "independent_closed_form_coefficients_checked": 1420,
+  "all_independent_checks_passed": true,
+  "scope": "Finite exact combinatorial checks only; no Lean replay, physical bounds, all-order analytic convergence or RG closure certification.",
+  "clarification": "The original exact_reserve_checks executes geometric-tail identities; forced-history multipliers 10, 2 and 20 are returned literals, not independent checks of forced-history estimates."
+}

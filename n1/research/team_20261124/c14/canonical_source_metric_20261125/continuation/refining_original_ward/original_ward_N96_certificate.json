@@ -1,0 +1,279 @@
+{
+  "period": 96,
+  "separation": 32,
+  "original_sites": 84934656,
+  "original_links": 339738624,
+  "original_majorana_generators": 1019215872,
+  "spatial_modes_with_multiplicity": 884736,
+  "signed_permutation_orbits": 20825,
+  "root_scaled_mass_bracket": [
+    "-781",
+    "-777"
+  ],
+  "root_mass_bracket": [
+    "-781/84934656",
+    "-259/28311552"
+  ],
+  "entire_bracket_within_fixed_transfer_window": true,
+  "entire_bracket_within_old_signed_flat_window": false,
+  "entire_bracket_within_all_compact_first_block_gap_window": true,
+  "normalized_six_entries": {
+    "s1": {
+      "value": {
+        "lower_numerator": "21675792547688430254701743417392573527084213222",
+        "upper_numerator": "21676940482835679940216657884478279328084317156",
+        "denominator_power_of_two": 192,
+        "outward_decimal_bounds": [
+          "0.000000000003",
+          "0.000000000004"
+        ]
+      },
+      "mass_derivative": {
+        "lower_numerator": "-32586535462993432716141842634042166721911164922",
+        "upper_numerator": "-32527684198814735395644718243413115878545382861",
+        "denominator_power_of_two": 192,
+        "outward_decimal_bounds": [
+          "-0.000000000006",
+          "-0.000000000005"
+        ]
+      },
+      "display_scaling_power": 7,
+      "scaled_value": {
+        "lower_numerator": "1628821964595611936663250334955129128088217747197558261809152",
+        "upper_numerator": "1628908225892755186211450548321385206365366539035393231159296",
+        "denominator_power_of_two": 192,
+        "outward_decimal_bounds": [
+          "259.486309647213",
+          "259.500051864687"
+        ]
+      }
+    },
+    "tau1": {
+      "value": {
+        "lower_numerator": "-11910570026465744113085015959060938676783363566393",
+        "upper_numerator": "-11909869327484028462838687001869440141119806828359",
+        "denominator_power_of_two": 192,
+        "outward_decimal_bounds": [
+          "-0.000000001898",
+          "-0.000000001897"
+        ]
+      },
+      "mass_derivative": {
+        "lower_numerator": "11911277464733528389439213544835387080090518777562",
+        "upper_numerator": "11913317743755964786079227199396618373155330623021",
+        "denominator_power_of_two": 192,
+        "outward_decimal_bounds": [
+          "0.000000001897",
+          "0.000000001898"
+        ]
+      },
+      "display_scaling_power": 5,
+      "scaled_value": {
+        "lower_numerator": "-97115536124330771714774489206785687316770256419314171117568",
+        "upper_numerator": "-97109822816141501086599615743563416508665815784299780112384",
+        "denominator_power_of_two": 192,
+        "outward_decimal_bounds": [
+          "-15.471397504497",
+          "-15.470487321990"
+        ]
+      }
+    },
+    "c1": {
+      "value": {
+        "lower_numerator": "5391003782822560339192599937390179833086296433",
+        "upper_numerator": "5419055955044356375681701999650067511456803813",
+        "denominator_power_of_two": 192,
+        "outward_decimal_bounds": [
+          "0.000000000000",
+          "0.000000000001"
+        ]
+      },
+      "mass_derivative": {
+        "lower_numerator": "-592546917066417915143317386850354781308615512890293",
+        "upper_numerator": "-592544129021380392710592894336076123657030842177403",
+        "denominator_power_of_two": 192,
+        "outward_decimal_bounds": [
+          "-0.000000094399",
+          "-0.000000094397"
+        ]
+      },
+      "display_scaling_power": 7,
+      "scaled_value": {
+        "lower_numerator": "405105619707356365753919190550188014676728026168485979619328",
+        "upper_numerator": "407213593114508806873683308397833300229610263325880151441408",
+        "denominator_power_of_two": 192,
+        "outward_decimal_bounds": [
+          "64.537048591008",
+          "64.872868129391"
+        ]
+      }
+    },
+    "s2": {
+      "value": {
+        "lower_numerator": "-14073784482632604249351830826264880158968033",
+        "upper_numerator": "12090522392582710470260599062710129361968435",
+        "denominator_power_of_two": 192,
+        "outward_decimal_bounds": [
+          "-0.000000000001",
+          "0.000000000001"
+        ]
+      },
+      "mass_derivative": {
+        "lower_numerator": "-258629885080189705684535073363039867449906242237021",
+        "upper_numerator": "-258621440299255092133088879279355999963149914620795",
+        "denominator_power_of_two": 192,
+        "outward_decimal_bounds": [
+          "-0.000000041203",
+          "-0.000000041200"
+        ]
+      },
+      "display_scaling_power": 8,
+      "scaled_value": {
+        "lower_numerator": "-101526814626355447616534965293017226024936738417261661913088",
+        "upper_numerator": "87219768584798540076127364475898338707785509006215384924160",
+        "denominator_power_of_two": 192,
+        "outward_decimal_bounds": [
+          "-16.174154714430",
+          "13.894910782329"
+        ]
+      }
+    },
+    "tau2": {
+      "value": {
+        "lower_numerator": "-172784358406094161327458851296940411693744138",
+        "upper_numerator": "-158815098440123739490033558797757671057638088",
+        "denominator_power_of_two": 192,
+        "outward_decimal_bounds": [
+          "-0.000000000001",
+          "0.000000000000"
+        ]
+      },
+      "mass_derivative": {
+        "lower_numerator": "147901323644168563422703226775819056422863882156825",
+        "upper_numerator": "147905637529151391371619159294703985418686623113134",
+        "denominator_power_of_two": 192,
+        "outward_decimal_bounds": [
+          "0.000000023562",
+          "0.000000023563"
+        ]
+      },
+      "display_scaling_power": 8,
+      "scaled_value": {
+        "lower_numerator": "-1246448355655640770226373412272392168062299031739321567674368",
+        "upper_numerator": "-1145675569999969527311985672548944739433419554232987516141568",
+        "denominator_power_of_two": 192,
+        "outward_decimal_bounds": [
+          "-198.570679303935",
+          "-182.516648334901"
+        ]
+      }
+    },
+    "c2": {
+      "value": {
+        "lower_numerator": "257989163599017239034027406598736122752493437214395",
+        "upper_numerator": "257997520757958891738714117641829346103120943603248",
+        "denominator_power_of_two": 192,
+        "outward_decimal_bounds": [
+          "0.000000041100",
+          "0.000000041102"
+        ]
+      },
+      "mass_derivative": {
+        "lower_numerator": "-255550081792365946451836289369085571269173992668173",
+        "upper_numerator": "-255466027826525765650208307074593269206995783495473",
+        "denominator_power_of_two": 192,
+        "outward_decimal_bounds": [
+          "-0.000000040712",
+          "-0.000000040698"
+        ]
+      },
+      "display_scaling_power": 4,
+      "scaled_value": {
+        "lower_numerator": "21912220862010251135424890074035782620756803232062237573120",
+        "upper_numerator": "21912930674430097731968925464252306721973517871337269362688",
+        "denominator_power_of_two": 192,
+        "outward_decimal_bounds": [
+          "3.490818181021",
+          "3.490931260665"
+        ]
+      }
+    }
+  },
+  "scaled_ward_mass_left": {
+    "lower_numerator": "-9898838689395683260511151304642683045998599114576550166528",
+    "upper_numerator": "-9898838689395683260511151304642680867762352979961021726720",
+    "denominator_power_of_two": 192,
+    "outward_decimal_bounds": [
+      "-1.576975984569",
+      "-1.576975984568"
+    ]
+  },
+  "scaled_ward_mass_right": {
+    "lower_numerator": "15244909760459322039528780856005278512977362456935406764032",
+    "upper_numerator": "15244909760459322039528780856005280691213834601638425264128",
+    "denominator_power_of_two": 192,
+    "outward_decimal_bounds": [
+      "2.428654242533",
+      "2.428654242534"
+    ]
+  },
+  "mass_response_on_whole_bracket": {
+    "lower_numerator": "6285361368667654238243459226943672976944656972992134953715",
+    "upper_numerator": "6286512908924214538148023987602791769641104245118523916673",
+    "denominator_power_of_two": 192,
+    "outward_decimal_bounds": [
+      "1.001315835496",
+      "1.001499286444"
+    ]
+  },
+  "scaled_determinant_N9": {
+    "lower_numerator": "338992734939073575779463454924944926884799424467790785937408",
+    "upper_numerator": "339023660858118833893501874738703511595035306900864075038720",
+    "denominator_power_of_two": 192,
+    "outward_decimal_bounds": [
+      "54.004658396410",
+      "54.009585179559"
+    ]
+  },
+  "coefficientwise_C1_perturbation_radius": "1/721389578983833600",
+  "perturbed_scaled_ward_mass_left": {
+    "lower_numerator": "-9916853143789223540152230092840655681398196874167614177280",
+    "upper_numerator": "-9880824235029680812417787113473698587240846005304474730496",
+    "denominator_power_of_two": 192,
+    "outward_decimal_bounds": [
+      "-1.579845852726",
+      "-1.574106116414"
+    ]
+  },
+  "perturbed_scaled_ward_mass_right": {
+    "lower_numerator": "15226895308715831075108713139709514449528512392349142220800",
+    "upper_numerator": "15262924212282898618297858965748738446652999451036683862016",
+    "denominator_power_of_two": 192,
+    "outward_decimal_bounds": [
+      "2.425784374797",
+      "2.431524110282"
+    ]
+  },
+  "perturbed_mass_response_on_whole_bracket": {
+    "lower_numerator": "6285361355791243001218865242551400437740983781950677859770",
+    "upper_numerator": "6286512921802605660509825537002749454215449862254606929333",
+    "denominator_power_of_two": 192,
+    "outward_decimal_bounds": [
+      "1.001315833445",
+      "1.001499288496"
+    ]
+  },
+  "perturbed_scaled_determinant_N9": {
+    "lower_numerator": "338992734679965136003321325695437948233801021767734534340608",
+    "upper_numerator": "339023661117235928872675537333146215180046574491980575801344",
+    "denominator_power_of_two": 192,
+    "outward_decimal_bounds": [
+      "54.004658355132",
+      "54.009585220838"
+    ]
+  },
+  "passed": true,
+  "checker_git_blob": "d244fb7d1bb45e634053ae45aaf57ee6595fc627",
+  "arithmetic": "192-bit fixed-denominator integer intervals; rational Machin/Taylor bounds; outward rounding after every operation",
+  "computed_scope": "Complete compact weak-coupling limiting six-channel coefficient, including the original harmonic curvature residue, and conditional C1 stability; no positive-coupling coefficient integral evaluated"
+}

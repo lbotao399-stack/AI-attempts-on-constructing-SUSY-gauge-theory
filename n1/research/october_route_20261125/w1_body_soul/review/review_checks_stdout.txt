@@ -1,0 +1,2 @@
+98/98 checks passed, 9.8 s
+python3 -I -B review_checks.py  11.57s user 0.41s system 121% cpu 9.889 total

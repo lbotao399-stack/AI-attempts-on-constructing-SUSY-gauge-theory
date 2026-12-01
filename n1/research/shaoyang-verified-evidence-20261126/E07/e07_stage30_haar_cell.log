@@ -1,0 +1,5 @@
+restricted per-link exact cap mass 2.12204999232657662e-7
+log10 restricted product over 324 links -2162.13118203120005
+one-link comparator and cubic selected magnitudes 1.04743294655171e-7 8.999726379538667e-10
+F 10% cap radius 5.011640893e-9 relative weight error 2.055839284e-7 one-link restricted coverage lower bound 7.944323306e+18
+B 10% cap radius 3.975144161e-14 relative weight error 1.630654881e-12 one-link restricted coverage lower bound 1.591981781e+34

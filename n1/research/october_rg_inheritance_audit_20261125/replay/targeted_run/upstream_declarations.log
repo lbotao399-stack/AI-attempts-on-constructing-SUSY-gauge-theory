@@ -1,0 +1,28 @@
+YM.RG.StepData.isKernel {c f : YM.Lattice.Side} (S : YM.RG.StepData c f) {G : YM.Gauge}
+  (h : S.patch.Branches S.kernel G) (β : ℝ) : S.IsKernel β G
+YM.RG.StepData.push_integral.{u_1} {X : Type u_1} [NormedAddCommGroup X] [NormedSpace ℝ X] {c f : YM.Lattice.Side}
+  {S : YM.RG.StepData c f} {G : YM.Gauge} {β : ℝ} [CompleteSpace X] (h : S.IsKernel β G) (F : YM.Wilson.Config G f → X)
+  (hf : MeasureTheory.Integrable F (YM.Wilson.prior G f)) :
+  ∫ (V : YM.Wilson.Config G c), S.push β F V ∂YM.Wilson.prior G c =
+    ∫ (x : YM.Wilson.Config G f), F x ∂YM.Wilson.prior G f
+YM.RG.StepData.push_integrable.{u_1} {X : Type u_1} [NormedAddCommGroup X] [NormedSpace ℝ X] {c f : YM.Lattice.Side}
+  {S : YM.RG.StepData c f} {G : YM.Gauge} {β : ℝ} (h : S.IsKernel β G) (F : YM.Wilson.Config G f → X)
+  (hf : MeasureTheory.Integrable F (YM.Wilson.prior G f)) : MeasureTheory.Integrable (S.push β F) (YM.Wilson.prior G c)
+YM.RG.StepData.channel {G : YM.Gauge} {c f : YM.Lattice.Side} (S : YM.RG.StepData c f) (h : S.patch.Branches S.kernel G)
+  (s : YM.Signed) (b : YM.Lattice.Site c) (β : ℝ) (U : YM.Wilson.Config G f) (V : YM.Wilson.Config G c) :
+  S.density β (YM.Lattice.pull s (S.ratio.embed b) U) (YM.Lattice.pull s b V) = S.density β U V
+YM.RG.StepData.covary {G : YM.Gauge} {c f : YM.Lattice.Side} (S : YM.RG.StepData c f) (h : S.patch.Branches S.kernel G)
+  (k : YM.Lattice.Site f → G.El) (β : ℝ) (U : YM.Wilson.Config G f) (V : YM.Wilson.Config G c) :
+  S.density β (YM.Lattice.gauge k U) (YM.Lattice.gauge (k ∘ S.ratio.embed) V) = S.density β U V
+YM.RG.Calendar.blocks_go {G : YM.Gauge} (A : YM.RG.Calendar G) (h : ∀ (P : YM.RG.Patch), P.Branches A.kernel G)
+  (m p : ℕ) : A.BlockControl m p
+YM.RG.History.partition_eq {G : YM.Gauge} (A : YM.RG.History G) (h : A.Selected) (N p m : ℕ) (hv : m ≤ N) :
+  ∫ (U : YM.Wilson.Config G (A.S.side m p)), (A.rep N p m).eval U ∂YM.Wilson.prior G (A.S.side m p) =
+    YM.Wilson.partition G (A.S.side N p) (A.β N p N)
+'YM.RG.StepData.isKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YM.RG.StepData.push_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YM.RG.StepData.push_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YM.RG.StepData.channel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YM.RG.StepData.covary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YM.RG.Calendar.blocks_go' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YM.RG.History.partition_eq' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,279 @@
+{
+  "scope": "Exact files of the B08 100-unit continuation; self excluded from manifest",
+  "main_input": "aac65b7e7e20d09d761487254c62fb962c06301c",
+  "parent_followup": "b821052b7fdfa08f2d743ae25e694efef1b0e5fa",
+  "current_coverage": 37,
+  "official_score": 40,
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 9715,
+      "sha256": "b5c7ac4345ec5e165c3b4e5e32512237d381c0adf97752c01ec2b798978bc6a9",
+      "git_blob": "44610732f7897b729d514c04a2111892af8e2bf4"
+    },
+    {
+      "path": "audit/B08_coverage_audit.md",
+      "bytes": 21810,
+      "sha256": "a82c1e59ec7c874055920b7049010ad302f8b0bb6661ffc42ec0a998263c2553",
+      "git_blob": "41e6128bfd38df3233b495a15a832f19f140cef8"
+    },
+    {
+      "path": "audit/concurrent_guo_review.md",
+      "bytes": 10426,
+      "sha256": "26679bd062a68889357ed3421f921e6392570f1239d12e26c946571a14bb9937",
+      "git_blob": "b9de0da745b78f826cc90a9bd677c2285209d9f7"
+    },
+    {
+      "path": "audit/concurrent_guo_sources/extracted_six_channel_fixture.py",
+      "bytes": 1365,
+      "sha256": "fbe778740049a32af8ef60ae5b654fc2196318b1a2fd5b3b491b67b83191882e",
+      "git_blob": "713958dee7ff2eee0c2447c21cc7a789b3799d34"
+    },
+    {
+      "path": "audit/concurrent_guo_sources/independent_global_tree_haar_fixture.log",
+      "bytes": 235,
+      "sha256": "331a075a4b5c522a0cc30fa01a864759d21560afcc5393debaa20f583fe36941",
+      "git_blob": "9b1815fc51563841bc37ccaa92d26d6e9639c33b"
+    },
+    {
+      "path": "audit/concurrent_guo_sources/independent_six_channel_fixture.log",
+      "bytes": 82,
+      "sha256": "12f040c3a419b74ecad994ee6723f842181a71381449782333f6dcd08547723a",
+      "git_blob": "c1baf0446c452b46b20cbb1d2cf6e3f586d981e2"
+    },
+    {
+      "path": "audit/concurrent_guo_sources/ward_global_tree_haar_fixture.py",
+      "bytes": 2687,
+      "sha256": "bb7eb6703c41d58e66b4e5ef65553ba25fd2d972fd173528b82b67ac4abd25d0",
+      "git_blob": "3428ce0c98de08aff4427698f5a1fbfff09ce29f"
+    },
+    {
+      "path": "audit/concurrent_guo_sources/ward_global_tree_haar_upper.md",
+      "bytes": 9707,
+      "sha256": "a42d0ad37a1e0a59e91d60395c4ffa237c856c6dcad885ea10e22f946513ac8b",
+      "git_blob": "70ad089942af7746b677bab0b7bc592a0190bcaa"
+    },
+    {
+      "path": "audit/concurrent_guo_sources/ward_six_channel_curvature_power.md",
+      "bytes": 10943,
+      "sha256": "dbbf13dde61f73dfacdee2eccda30c38b4627d497d6a3cb2504ae2c9e7586932",
+      "git_blob": "7e5c376c43e3d020db617ec4972e92dae4ec9684"
+    },
+    {
+      "path": "audit/concurrent_guo_update.md",
+      "bytes": 4959,
+      "sha256": "c8ce8e2716c771214d5089d511e2af6c82c5fc908fcf1c07642c2aee6d6c96e2",
+      "git_blob": "b4d493ee317b87e02c973ed84b2a4fe7e5157851"
+    },
+    {
+      "path": "audit/concurrent_guo_verification.json",
+      "bytes": 2074,
+      "sha256": "3fe3546942b44a1740d1735685d06dc199b705c872c032a276e919a9aaec35cd",
+      "git_blob": "68f355929cdd24b5a840c834a1b5a58747e03423"
+    },
+    {
+      "path": "audit/coverage_map.json",
+      "bytes": 36175,
+      "sha256": "82cad149bbbd2665093923e68c1f381c4e018b53b14bee9840ec4eda9f9b8002",
+      "git_blob": "3a4db6ebb66f67d8f135cb28f7e43c6f6da343fd"
+    },
+    {
+      "path": "audit/coverage_map_v1_1.json",
+      "bytes": 39969,
+      "sha256": "28096788f40d5ee5e009dfb20f3e7453d096c6f1223e2eb1a01dbc69509affe2",
+      "git_blob": "f04db0194794eea4fb70533f03a03ad3fbfdd303"
+    },
+    {
+      "path": "audit/independent_review.md",
+      "bytes": 3010,
+      "sha256": "07cf83f395e672405b1913542ae3439e0b4c7dbf67a4397a64401eb3f29a5f90",
+      "git_blob": "85b6cc9ed71611f703ac2e4d437426d2be6bda31"
+    },
+    {
+      "path": "audit/verification.json",
+      "bytes": 525,
+      "sha256": "c02ad8bb60821bc9e883ae6e1e4a864ca9c360ab03da87fde05bfb61418af0ea",
+      "git_blob": "ad5334de93874beb726506f9b9bfbec6d3f50971"
+    },
+    {
+      "path": "audit/verify_coverage_map.py",
+      "bytes": 2793,
+      "sha256": "7c2b734828f1ea28449b01fc12912823413b5ac91cb8402f21bca0e8cebe5a40",
+      "git_blob": "dafa5e7a72a3dec6c3130428ac662f120f71a60c"
+    },
+    {
+      "path": "geometry/flat_cover_verification.json",
+      "bytes": 1891,
+      "sha256": "e0369aedd6d13212405c8018243c06374e3a38f41ecf3493bf843b9d5d89fd48",
+      "git_blob": "411c79b7ae121f2fcef623096b6ef12a999eabb2"
+    },
+    {
+      "path": "geometry/global_flat_cover.md",
+      "bytes": 14545,
+      "sha256": "a0f5cd0f72944a2f6b88755c0b31b803a307b85eb4c821ffa06582e6f9f51e5e",
+      "git_blob": "b21692e8ea76aeda5af92ab7956cbf0b9ad2ee66"
+    },
+    {
+      "path": "geometry/independent_flat_cover_verification.json",
+      "bytes": 1930,
+      "sha256": "e816a628c58be5ebb373662961bc1b7e11bb046734b85788c313c8b78efb21df",
+      "git_blob": "9a14091ef7d1d457ef99aca2b6aaf2b2ff83a93e"
+    },
+    {
+      "path": "geometry/review.md",
+      "bytes": 7738,
+      "sha256": "f9a799bea31a7b4c28fcbfd09b410d6806c63bd1003b4d1da8bb9d1b8413e92e",
+      "git_blob": "3a95f0e5ab4f58e809ab2d725be4a71e651cd7f9"
+    },
+    {
+      "path": "geometry/verify_flat_cover.py",
+      "bytes": 8977,
+      "sha256": "00ae11d92f707fa9b17ba394521ab7c5c01a0c766da6026418d601b7949b134b",
+      "git_blob": "fb03204ff2e54d0fa59037134b8d781361a40201"
+    },
+    {
+      "path": "independent_progress_verification.json",
+      "bytes": 947,
+      "sha256": "e8d42010d7db1cce457fdab4afa60133d296cbdc175b0498e11a4ecd80d415e5",
+      "git_blob": "4d94c85225acfcf0f8443916ab1bc08324b503e0"
+    },
+    {
+      "path": "integration_review.md",
+      "bytes": 8849,
+      "sha256": "0107e499cbd3d80148f41ccd7b10fb490079edbd473b1e61077aac1a076dbaa2",
+      "git_blob": "eed557d93ba865534a98d65a80c3ac62d85f362b"
+    },
+    {
+      "path": "progress.json",
+      "bytes": 2544,
+      "sha256": "551c21a7a6316f05052ccd42d751899325060b1d1207e858e4ee1b69b0563f7a",
+      "git_blob": "7ab8bbe84c69916a8d141dd98d8da5e713e93c1c"
+    },
+    {
+      "path": "progress_verification.json",
+      "bytes": 947,
+      "sha256": "e8d42010d7db1cce457fdab4afa60133d296cbdc175b0498e11a4ecd80d415e5",
+      "git_blob": "4d94c85225acfcf0f8443916ab1bc08324b503e0"
+    },
+    {
+      "path": "susy/independent_review.md",
+      "bytes": 1982,
+      "sha256": "b589ddd8309ee87408413c3751196a5aa5cace7575d58d9b2fed952732e49ae8",
+      "git_blob": "96ccf498d37b6ff99e818a67946475e6dcdd527b"
+    },
+    {
+      "path": "susy/susy_identity_rate_obstruction.md",
+      "bytes": 10136,
+      "sha256": "9fe03c763e184920cda39a557441e0aabb5b09a0fd4bd8cf357ee510793797fd",
+      "git_blob": "b26360d72cb7f722b5ff1ec45a8dbc6576638122"
+    },
+    {
+      "path": "susy/susy_rate_symbolic_checks.json",
+      "bytes": 492,
+      "sha256": "82f735a39a4c495e77088958ef8e3c337d9a145ac26705f6fd32f2086f173c03",
+      "git_blob": "bc97d9d9e669d07e473e1966a8cb0924adde00f3"
+    },
+    {
+      "path": "verify_progress.py",
+      "bytes": 2919,
+      "sha256": "112b16a8c8c290020aa7e9ca3b411fc8e25b46878b06de822aa224b857a58c92",
+      "git_blob": "63854bd29c6998ec399632363238ce96b6f0d36a"
+    },
+    {
+      "path": "ward/README.md",
+      "bytes": 13965,
+      "sha256": "e43bbd237075197afd60500e61ec7b25022ec53bfbf62f64e1347e19171efe46",
+      "git_blob": "ebe2387807f6303c07fd2283ece3f9357903b882"
+    },
+    {
+      "path": "ward/certificate.json",
+      "bytes": 7683,
+      "sha256": "b0aea6bdd2558092189608d4ee573ddf840ede645d86e95d55f1cb616416fa7b",
+      "git_blob": "cfb5594fa9e0614f74364f167bbd69b4dee47aff"
+    },
+    {
+      "path": "ward/complement_intake_verification.json",
+      "bytes": 1562,
+      "sha256": "75aaaf9265894123b810ec2cca8ab44b159b6e575b645000d4de3b2cdfba143f",
+      "git_blob": "c5db73266cde9b95381fc015ebb5694adc98a300"
+    },
+    {
+      "path": "ward/global_complement_intake.md",
+      "bytes": 7439,
+      "sha256": "b5ced48d8d42d367c44de262228c4279eee778d8804f933431f913afad0a62a7",
+      "git_blob": "b1875e233d062b3ca9bd8e3efd47d8f52ca87821"
+    },
+    {
+      "path": "ward/global_complement_review.md",
+      "bytes": 3304,
+      "sha256": "325e31f6d1d111ae76f594a0f2d65f3720fb50fa505c6320cfce92637310b0b7",
+      "git_blob": "c2357b5ee3c93a158b61543a6f7227ece538ea53"
+    },
+    {
+      "path": "ward/independent_certificate.json",
+      "bytes": 7683,
+      "sha256": "b0aea6bdd2558092189608d4ee573ddf840ede645d86e95d55f1cb616416fa7b",
+      "git_blob": "cfb5594fa9e0614f74364f167bbd69b4dee47aff"
+    },
+    {
+      "path": "ward/independent_input_identity.json",
+      "bytes": 1158,
+      "sha256": "3fb46308f71e4bd5c6456a42bcb331cc747042936c9641a4ca7f92ddbbc38537",
+      "git_blob": "b3df287db3b775285cb32472e150411b2c74d38d"
+    },
+    {
+      "path": "ward/independent_review.md",
+      "bytes": 8540,
+      "sha256": "61d333ab79c60816a47531357383431dcabd94e1c2e436addbceb04ae402ae7f",
+      "git_blob": "6ddc657d75dff87f3e4409a960a800a12998bbf2"
+    },
+    {
+      "path": "ward/independent_verification.log",
+      "bytes": 3474,
+      "sha256": "3b16fb646ed2d7c1381a2039109f53c5bd0b13e54bb66f9d5f97835cc07e4a72",
+      "git_blob": "5fcf60f571ae43aef1b481fcce13faaa7be2eb39"
+    },
+    {
+      "path": "ward/off_flat_bridge_review.md",
+      "bytes": 1958,
+      "sha256": "7c72b8ce7c07bc4f5481ce0be6ff4d02a5e0de7e10ed77b767cd4627bb6dfcf7",
+      "git_blob": "9ac4405449d3c4296b768bc881e2e387203db740"
+    },
+    {
+      "path": "ward/off_flat_intake_bridge.md",
+      "bytes": 6318,
+      "sha256": "a5b210205fce55c4601f99f1fd18aae0311465fe7fa7a6a7b75c1fb248942e73",
+      "git_blob": "641071e4f3f7f282c1923b61dacf4be84cdf9e0a"
+    },
+    {
+      "path": "ward/requirements.txt",
+      "bytes": 28,
+      "sha256": "96464f405b58137236b9c10c698be08a780ff7d062dd918ac40c0460f1b0831f",
+      "git_blob": "7336df4d0ecf96e14bf5a85c08c47d331d7aa725"
+    },
+    {
+      "path": "ward/vendor/ward_finite_tree_interval.py",
+      "bytes": 6763,
+      "sha256": "2db5d2914dcf66a6be847b347bba0c76a53e8574011753a272a500797817095a",
+      "git_blob": "9c7962c316e36d885f130d6bd80a36193ad1cb82"
+    },
+    {
+      "path": "ward/verification.log",
+      "bytes": 3462,
+      "sha256": "58fc68509996b33b96d350bdcf27b68aecbe5b310d1a44622f17705b3b5eb5bc",
+      "git_blob": "acded672b7cd61fea2a1aaceaf6288ce1783d60a"
+    },
+    {
+      "path": "ward/verify_complement_intake.py",
+      "bytes": 3696,
+      "sha256": "f2a5b6a6d7cc950e318acaa9e02bdb83ca60afe51d4cd3bc45008a3e85738eef",
+      "git_blob": "1ff7c5bddc522560e058e9fc69721780bca65d58"
+    },
+    {
+      "path": "ward/verify_ward_intake.py",
+      "bytes": 15194,
+      "sha256": "92c8bd67fa0f5a0b7c0127e1f022e41e6f57b0c434eeeccce5acc9d6c566f0ea",
+      "git_blob": "3c48462e4c8059d0e38a10742a4ab677e4d8d142"
+    }
+  ]
+}

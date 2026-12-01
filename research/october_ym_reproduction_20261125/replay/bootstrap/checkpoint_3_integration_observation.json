@@ -1,0 +1,220 @@
+{
+  "utc": "2026-11-25T13:02:12.078999+00:00",
+  "issues": [],
+  "unit_count": 15,
+  "registry_count": 11,
+  "unique_files": 310,
+  "unique_declarations": 2231,
+  "units": [
+    {
+      "path": "source_identity_and_acceptance.md",
+      "file_hash": true,
+      "review_hash": true,
+      "accepted_hash_present": true
+    },
+    {
+      "path": "foundational_derivations.md",
+      "file_hash": true,
+      "review_hash": true,
+      "accepted_hash_present": true
+    },
+    {
+      "path": "exact_blocking_derivation.md",
+      "file_hash": true,
+      "review_hash": true,
+      "accepted_hash_present": true
+    },
+    {
+      "path": "understanding/pure_supplier_chain.md",
+      "file_hash": true,
+      "review_hash": true,
+      "accepted_hash_present": true
+    },
+    {
+      "path": "understanding/stationary_energy_derivation.md",
+      "file_hash": true,
+      "review_hash": true,
+      "accepted_hash_present": true
+    },
+    {
+      "path": "understanding/coupling_reset_derivation.md",
+      "file_hash": true,
+      "review_hash": true,
+      "accepted_hash_present": true
+    },
+    {
+      "path": "understanding/history_selection_and_running.md",
+      "file_hash": true,
+      "review_hash": true,
+      "accepted_hash_present": true
+    },
+    {
+      "path": "understanding/connected_source_propagation_derivation.md",
+      "file_hash": true,
+      "review_hash": true,
+      "accepted_hash_present": true
+    },
+    {
+      "path": "understanding/uv_cauchy_derivation.md",
+      "file_hash": true,
+      "review_hash": true,
+      "accepted_hash_present": true
+    },
+    {
+      "path": "understanding/scalar_os_derivation.md",
+      "file_hash": true,
+      "review_hash": true,
+      "accepted_hash_present": true
+    },
+    {
+      "path": "understanding/one_loop_coefficient_derivation.md",
+      "file_hash": true,
+      "review_hash": true,
+      "accepted_hash_present": true
+    },
+    {
+      "path": "understanding/one_loop_supplier_provenance.md",
+      "file_hash": true,
+      "review_hash": true,
+      "accepted_hash_present": true
+    },
+    {
+      "path": "understanding/one_loop_uniform_remainder_derivation.md",
+      "file_hash": true,
+      "review_hash": true,
+      "accepted_hash_present": true
+    },
+    {
+      "path": "understanding/large_field_packet_producer_derivation.md",
+      "file_hash": true,
+      "review_hash": true,
+      "accepted_hash_present": true
+    },
+    {
+      "path": "understanding/ordered_ir_extraction_derivation.md",
+      "file_hash": true,
+      "review_hash": true,
+      "accepted_hash_present": true
+    }
+  ],
+  "registries": [
+    {
+      "path": "understanding/connected_source_registry.json",
+      "checks_match": true,
+      "files": 45,
+      "declarations": 262
+    },
+    {
+      "path": "understanding/history_source_registry.json",
+      "checks_match": true,
+      "files": 9,
+      "declarations": 68
+    },
+    {
+      "path": "understanding/scalar_os_source_registry.json",
+      "checks_match": true,
+      "files": 23,
+      "declarations": 156
+    },
+    {
+      "path": "understanding/source_registry.json",
+      "checks_match": true,
+      "files": 48,
+      "declarations": 319
+    },
+    {
+      "path": "understanding/stationary_source_registry.json",
+      "checks_match": true,
+      "files": 27,
+      "declarations": 133
+    },
+    {
+      "path": "understanding/uv_source_registry.json",
+      "checks_match": true,
+      "files": 42,
+      "declarations": 197
+    },
+    {
+      "path": "understanding/one_loop_coefficient_source_registry.json",
+      "checks_match": true,
+      "files": 11,
+      "declarations": 167
+    },
+    {
+      "path": "understanding/one_loop_supplier_registry.json",
+      "checks_match": true,
+      "files": 39,
+      "declarations": 219
+    },
+    {
+      "path": "understanding/one_loop_uniform_remainder_source_registry.json",
+      "checks_match": true,
+      "files": 14,
+      "declarations": 228
+    },
+    {
+      "path": "understanding/large_field_source_registry.json",
+      "checks_match": true,
+      "files": 71,
+      "declarations": 465
+    },
+    {
+      "path": "understanding/ordered_ir_source_registry.json",
+      "checks_match": true,
+      "files": 23,
+      "declarations": 214
+    }
+  ],
+  "local_links_checked": 20,
+  "readme_sha256": "3c501598fdc1c2006c1216fafbbfe5e53a21c59c5486988a324d99115b3461bb",
+  "discussion_sha256": "0534e122c967cc9b86c2a9fc16bbbce369cf511211a5c063e298fbc7157a2fc1",
+  "append_sha256": "852843fb5b053db08291275cbc91d42456e8c803929058d3200d01c98117c315",
+  "manifest_sha256": "4980a3622234100398ea3a6830adb32dbd9ce18fa62b3deb55e56f8452aa7546",
+  "dated_observation": [
+    {
+      "utc": "2026-11-25T12:57:51.371422+00:00",
+      "official_status": "running",
+      "fresh_built_modules": 2194,
+      "fresh_built_ym_modules": 2188,
+      "warning_lines": 45,
+      "error_lines": 0,
+      "workspace_free_bytes": 4793307136,
+      "memory_bytes": {
+        "MemTotal": 10451423232,
+        "MemAvailable": 7537041408,
+        "SwapTotal": 0
+      },
+      "cleanup_records": 2194,
+      "cleanup_last": {
+        "module": "YM.SectorTools.ACTUAL_SCALAR_LEDGER.Charts",
+        "olean_mtime_ns": 1795611451128266216,
+        "olean_sha256": "4a1899fcda5d4154121e4b6f133d6b0b4430b170960eda20350a3bf934ecf966",
+        "proof_artifact_removed": false,
+        "setup_bytes": 2524035,
+        "setup_mtime_ns": 1795611419128789206,
+        "setup_path": ".lake/build/ir/YM/SectorTools/ACTUAL_SCALAR_LEDGER/Charts.setup.json",
+        "setup_sha256": "5f1bfa58f25755f932fa5f9b7f67e09048a399428400ef1373aadb8b6fb80d47",
+        "source_changed": false,
+        "successful_build_log_line_required": true,
+        "successful_trace_sha256": "4380d65df473c9990de7572d6cd91d4aeb436ff7d3b2cb6aa6a61904e5deb2e5",
+        "trace_mtime_ns": 1795611451815734703,
+        "utc": "2026-11-25T12:57:38.612184+00:00"
+      }
+    }
+  ],
+  "official_status": "running",
+  "initial_integrity_status": "passed",
+  "supplementary": [
+    {
+      "path": "official_supplementary",
+      "status": "waiting_for_official_all",
+      "commands": 0
+    },
+    {
+      "path": "original_inventory_and_signature",
+      "status": "waiting_for_required_supplements",
+      "commands": 0
+    }
+  ],
+  "source_build_present_at_start": false
+}

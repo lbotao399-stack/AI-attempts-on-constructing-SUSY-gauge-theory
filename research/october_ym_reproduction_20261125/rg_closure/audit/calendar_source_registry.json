@@ -1,0 +1,48 @@
+{
+  "task": "october-pure-reproduction",
+  "scope": "Additional source identities for the support-exponent reserve allocation in absolute_sums_review.md; no proof-kernel claim.",
+  "source_pin": "b379615f559643d30b49fb2e05e1efb83d755fc8",
+  "original_archive_pin": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "sources": [
+    {
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/IssuePlan.lean",
+      "sha256": "8de6a0a98735b32b4cfd6a6ee3a0389727502bd369445a9654da64f18dce5f21",
+      "declarations": [
+        "Expense",
+        "Ledgered",
+        "quotesTogether",
+        "Need",
+        "exists_floors",
+        "Purchase",
+        "waits"
+      ]
+    },
+    {
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Wall.lean",
+      "sha256": "56c8cac276c9e4a3422010db1d849aea0c2e3bd4ffd17fc8a651d19e2881ea00",
+      "declarations": [
+        "aim_budget",
+        "testing",
+        "walls"
+      ]
+    },
+    {
+      "path": "YM/PhysicalNext/RG_NEXT_COMPLETE_REPEATABLE_NONLINEAR_STEP/Instruments.lean",
+      "sha256": "c5e914025365c2d336e957bd160d4fae1214b710b02be46a41286f72dff45f43",
+      "declarations": [
+        "Base",
+        "budgets",
+        "Concert",
+        "Base.width"
+      ]
+    },
+    {
+      "path": "YM/PhysicalNext/RG_NEXT_COMPLETE_REPEATABLE_NONLINEAR_STEP/Height/Highway.lean",
+      "sha256": "717b9bfeda7526f3b0ec6248d8e2259df61557a18d83b3dfb11fabffd0e66b2e",
+      "declarations": [
+        "asset",
+        "asset_pos"
+      ]
+    }
+  ]
+}

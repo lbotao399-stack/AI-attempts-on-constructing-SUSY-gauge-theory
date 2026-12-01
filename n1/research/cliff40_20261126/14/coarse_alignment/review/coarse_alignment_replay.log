@@ -1,0 +1,3 @@
+PASS: exact certificate matched byte-for-byte
+81 second aliases; 72 exact zero weights; 729 complete first-alias traversals per mass; all 4 Clifford-odd coefficients canceled
+Three full 4096-label source tables; physical contact/holonomy controls; exact two-step 1/72 gap constants

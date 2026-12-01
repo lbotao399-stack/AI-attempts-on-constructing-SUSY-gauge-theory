@@ -1,0 +1,54 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/cliff_task_audit",
+  "mechanism": "Git blob identifiers observed in this reviewer's direct exact-ref GitHub connector fetches; source bytes are independently checked against these identities in the source-check report.",
+  "sources": {
+    "YM/RG/Patch.lean": {
+      "git_blob": "1ba0ee683120d9355e9501b8139a31e8b8b752b8",
+      "url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/RG/Patch.lean"
+    },
+    "YM/RG/Block.lean": {
+      "git_blob": "b5b53828c5fb3fe94e1a69a4b0a24625371290ad",
+      "url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/RG/Block.lean"
+    },
+    "YM/RG/Measurable.lean": {
+      "git_blob": "b39b7e077249f12e3da3725d5cb06123b48e1e5a",
+      "url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/RG/Measurable.lean"
+    },
+    "Probe.lean": {
+      "git_blob": "98a5c59689607487a413f12133222c7ab923c599",
+      "url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/UVNext/COUPLING_RESET/Probe.lean"
+    },
+    "Reset.lean": {
+      "git_blob": "10a78f31179f31f9bc9934c60a21b2259ebe59db",
+      "url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/UVNext/COUPLING_RESET/Reset.lean"
+    },
+    "Advance.lean": {
+      "git_blob": "9a73e4525765300dcdcfdf6aa90e6d9fa0d756c6",
+      "url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/UVNext/COUPLING_RESET/Advance.lean"
+    },
+    "firstbody": {
+      "git_blob": "66b037def6b842bd9be252cda2fd65161324dc80",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9ce8a0d8426c15488b61b60059a7ffa06b4021a0/n1/research/cliff40_20261126/14/ward_period/ward_period_conditioning.md"
+    },
+    "axis": {
+      "git_blob": "7efec101881e6d8509b0c361a71570ae78b6748b",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8d327f12e7cda01c2be73b72d1013fe9f0e835a4/n1/research/shaoyang-verified-evidence-20261126/B08/ward_B08_n48_stepdata_axis_response.md"
+    },
+    "stripe": {
+      "git_blob": "0b6c10ddaed13eb06c5b277f07db741b6cbe6b97",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8d327f12e7cda01c2be73b72d1013fe9f0e835a4/n1/research/shaoyang-verified-evidence-20261126/B08/ward_B08_native_stripe_contrast.md"
+    },
+    "native_audit": {
+      "git_blob": "2c0aa7c6c8d6355cb8ad14fd4aa2235cf8860771",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8d327f12e7cda01c2be73b72d1013fe9f0e835a4/n1/research/shaoyang-verified-evidence-20261126/B08/ward_B08_PR169_native_reset_audit.md"
+    },
+    "w6": {
+      "git_blob": "10b4c08494055fb777690534cb217f6c1725a60f",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/6cc8edebc458bf817b5332e6231cea9f8f771eb0/n1/research/october_route_20261125/w6_two_parameter_shooting/README.md"
+    },
+    "response": {
+      "git_blob": "b87daed94a7e569aea587fe8b4033055e2efeb62",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a901387556ac578738baa8c5e0c5360bcc865656/n1/research/october_route_20261125/w5_soul_step/conditional_measure/body_gauge/normalized_conditional_gauge_derivatives.md"
+    }
+  }
+}

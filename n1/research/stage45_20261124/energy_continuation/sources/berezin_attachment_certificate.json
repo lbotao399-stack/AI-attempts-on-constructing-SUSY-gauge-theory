@@ -1,0 +1,50 @@
+{
+  "scope": "Exact finite exterior algebra, not a uniform analytic proof",
+  "fine_coordinates": 6,
+  "original_sources": 6,
+  "good_coordinates": 4,
+  "rough_coordinates": 2,
+  "good_pfaffian": "5",
+  "higher_interactions": "Complete nilpotent exponential; degrees 2, 4, 6 and odd fine/external parity",
+  "cases": [
+    {
+      "case": "singular_interior",
+      "complete_interaction": false,
+      "nonzero_output_coefficients": 27,
+      "all_coefficients_agree": true
+    },
+    {
+      "case": "singular_interior",
+      "complete_interaction": true,
+      "nonzero_output_coefficients": 28,
+      "all_coefficients_agree": true
+    },
+    {
+      "case": "singular_schur",
+      "complete_interaction": false,
+      "nonzero_output_coefficients": 27,
+      "all_coefficients_agree": true
+    },
+    {
+      "case": "singular_schur",
+      "complete_interaction": true,
+      "nonzero_output_coefficients": 29,
+      "all_coefficients_agree": true
+    },
+    {
+      "case": "nonzero_schur",
+      "complete_interaction": false,
+      "nonzero_output_coefficients": 28,
+      "all_coefficients_agree": true
+    },
+    {
+      "case": "nonzero_schur",
+      "complete_interaction": true,
+      "nonzero_output_coefficients": 29,
+      "all_coefficients_agree": true
+    }
+  ],
+  "singular_schur_empty_coefficient": "0",
+  "singular_schur_selected_saturated_coefficient": "5",
+  "gaussian_fully_saturated_original_source_coefficient": "1"
+}

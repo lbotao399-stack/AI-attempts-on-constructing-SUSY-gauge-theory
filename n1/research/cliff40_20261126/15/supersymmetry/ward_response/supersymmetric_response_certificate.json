@@ -1,0 +1,85 @@
+{
+  "actual_compact": {
+    "clover_leaves": 1944,
+    "coefficient_sha256": "6e8fb148df0bbf0b31f5b822afd925da127bea008695f64fc7d2ccfa0e4b5711",
+    "colors": 3,
+    "compact_link_quaternion_denominator": 5,
+    "complete_bosonic_spin_matrix_checks": 81,
+    "complete_spin_trace_polynomial_checks": 81,
+    "curvature_sha256": "5708f6f513eac3ebe5df4bca43f8fd5eec1bd534091dcba7a17350fd302879e0",
+    "exact_cayley_derivative_checks": 23328,
+    "full_mismatch_coefficients": 86574,
+    "full_original_thermal_charge_wilson_coefficients": 17334,
+    "global_kinetic_coefficients": 78312,
+    "links": 324,
+    "majorana_generators": 972,
+    "negative_controls": {
+      "missing_transported_endpoint_detected": true,
+      "omitted_scalar_wilson_term_detected": true,
+      "one_uncancelled_velocity_seam_sign_detected": true,
+      "periodic_wilson_spin_structure_detected": true,
+      "reversed_odd_order_detected": true
+    },
+    "nonzero_curvature_leaves": 1936,
+    "nonzero_full_4_by_4_fermion_source_coefficients": 980724,
+    "nonzero_original_curvature_derivative_entries": 51969,
+    "periods": [
+      3,
+      3,
+      3,
+      3
+    ],
+    "scope": "actual full compact local polynomial identity, not an interacting expectation",
+    "sites": 81,
+    "spin_positions": 4,
+    "test": "f(x)=(-1)^x0, antiperiodic on the N=3 torus"
+  },
+  "actual_free_thermal": {
+    "all_spin_symbol_coefficients": 5184,
+    "all_thermal_momenta": 1296,
+    "coefficient_sha256": "d10fdb5a05dd5a0be886c0e90057559d8f74ce0c319b2ab682da6cf658f9c5dd",
+    "colors_retained": 3,
+    "exact_norm_bound_checks": 1296,
+    "incorrect_periodic_symbol_detected_at_modes": 1290,
+    "number_field": "Q(sqrt(3)); exact rational arithmetic",
+    "periods": [
+      6,
+      6,
+      6,
+      6
+    ],
+    "scope": "actual U=1 thermal Wilson quadratic algebra at every momentum",
+    "spin_positions_retained": 4
+  },
+  "auxiliary_source_integral": {
+    "even_source_monomials": 2048,
+    "four_full_odd_shift_ward_checks": 16384,
+    "full_euler_identity_checks": 4096,
+    "majorana_generators": 12,
+    "odd_source_monomials": 2048,
+    "omitted_source_contact_detected": 8182,
+    "scope": "full twelve-generator auxiliary Gaussian integration-by-parts check; no physical gauge integration",
+    "source_coefficients_sha256": "119008c6978f338d30fa336ba2bed6a4d0bb7d0313706f0a0c2ec55a74d15428",
+    "source_monomials": 4096,
+    "supersymmetric_vacuum_center_per_site": "9/2",
+    "vacuum_fermion_action": "-6"
+  },
+  "not_proved": [
+    "uniform interacting connected defect estimates",
+    "vanishing Wilson or thermal breaking",
+    "complete normalized RG closure",
+    "physical mass determinant conditioning",
+    "C15 completion",
+    "Lean verification"
+  ],
+  "original_spin": {
+    "clifford_products": 16,
+    "complete_curvature_trace": true,
+    "coupling_derivative_contacts": true,
+    "curvature_derivative_coefficient": "1/16",
+    "kinetic_trace_coefficient": "3/8",
+    "mass_contact_sign": true
+  },
+  "physical_input_commit": "aac65b7e7e20d09d761487254c62fb962c06301c",
+  "scope": "exact local original-model and thermal quadratic identities; full auxiliary source algebra"
+}

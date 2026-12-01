@@ -1,0 +1,81 @@
+{
+  "input_main": "aac65b7e7e20d09d761487254c62fb962c06301c",
+  "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "route": "Wilson-Majorana",
+  "issue": 146,
+  "frozen_gate": "C15",
+  "human_operator": "Li Botao",
+  "actual_ai_system": "ChatGPT, GPT-6 Astra Pro",
+  "branch": "work/146-148-ward-coercivity",
+  "scope": "n1/research/cliff40_20261126/12/ward_coercivity/",
+  "sources": [
+    {
+      "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "git_blob_sha1": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "commit": "aac65b7e7e20d09d761487254c62fb962c06301c",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/aac65b7e7e20d09d761487254c62fb962c06301c/n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "use": "Sections 1 and 5: physical normalization, full odd Q, thermal parameter and nonzero cutoff/source defects."
+    },
+    {
+      "path": "n1/research/stage30_20261124/wilson/ward/verify_wilson_ward.py",
+      "git_blob_sha1": "a5831d4dfdcbe37edbee9756490558128f055de7",
+      "sha256": "2d722ccbda0497d001a94faa5a1bcaaa582d559d701004260a112516d3e96d14",
+      "commit": "aac65b7e7e20d09d761487254c62fb962c06301c",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/aac65b7e7e20d09d761487254c62fb962c06301c/n1/research/stage30_20261124/wilson/ward/verify_wilson_ward.py",
+      "use": "clifford_data(): literal four-spinor gamma and charge matrices; no spinor restriction."
+    },
+    {
+      "path": "n1/research/stage40_20261124/extraction/forest_symmetry_and_channels.md",
+      "git_blob_sha1": "81a06e59237b124aa93e0633a1f7adc43344d933",
+      "sha256": "94fa8c28995ce8efd0df75a4ce2507f8a2df8f996d758aaad8752fa17f9db478",
+      "commit": "aac65b7e7e20d09d761487254c62fb962c06301c",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/aac65b7e7e20d09d761487254c62fb962c06301c/n1/research/stage40_20261124/extraction/forest_symmetry_and_channels.md",
+      "use": "Section 4: all six mass, forty kinetic and twenty-one gauge tensor types; complete transpose identity."
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/extraction/full_output_finite_cutoff_extraction.md",
+      "git_blob_sha1": "3b701c067fb09af299a58fd8208c081eb902c5f2",
+      "sha256": "3ef84c463be370d739b21aef26412a9b0c14f8bbe191482236544132ecc2b219",
+      "commit": "aac65b7e7e20d09d761487254c62fb962c06301c",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/aac65b7e7e20d09d761487254c62fb962c06301c/n1/research/stage40_connected_20261124/extraction/full_output_finite_cutoff_extraction.md",
+      "use": "Sections 1-4 and 7: accepted complete 68-term finite-cutoff extraction, exact full remainder, norm costs and classification caveat."
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/extraction/full_covariant_extraction.md",
+      "git_blob_sha1": "2ff0d75d66f53abe8429c9195b546c42ab13ce0f",
+      "sha256": "20637569cccf2c3aa7f9eea6b9de489fa7ac4c443279cacfd4d4006833e23e79",
+      "commit": "aac65b7e7e20d09d761487254c62fb962c06301c",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/aac65b7e7e20d09d761487254c62fb962c06301c/n1/research/stage40_connected_20261124/extraction/full_covariant_extraction.md",
+      "use": "Section 5 only: already checked individual representative support/norm costs; its atomwise-invariance extraction hypothesis is not imported."
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/extraction/summed_scalar_ward_and_chern_simons.md",
+      "git_blob_sha1": "cb52063324be09f56871f9149d9218d4f744de34",
+      "sha256": "781066cbbbb9a51eaf0c488611579625f89e6993caf451e309c63c7846d5553f",
+      "commit": "aac65b7e7e20d09d761487254c62fb962c06301c",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/aac65b7e7e20d09d761487254c62fb962c06301c/n1/research/stage40_connected_20261124/extraction/summed_scalar_ward_and_chern_simons.md",
+      "use": "Sections 2-4: summed bulk classification and large-gauge exclusion of four bulk Chern-Simons channels."
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/extraction/cover_templates_and_bulk_jets.md",
+      "git_blob_sha1": "3ff20beb76acd33692f4183f245df5f404adf714",
+      "sha256": "81c4565f2ea9dbc3c71250737c0d224b72f984f2acbfd95be3434da1940e040d",
+      "commit": "aac65b7e7e20d09d761487254c62fb962c06301c",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/aac65b7e7e20d09d761487254c62fb962c06301c/n1/research/stage40_connected_20261124/extraction/cover_templates_and_bulk_jets.md",
+      "use": "Sections 1-3: actual cover consistency, finite-volume/winding errors and bounded local jet extraction."
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/extraction/finite_cutoff_gauge_probes_certificate.json",
+      "git_blob_sha1": "4d7d4cac645fbbbff8a41714a8ae44df8e96c615",
+      "sha256": "5f14faec4982db5b56e6f00270164140345aee9268325047c4247b9d14be37e3",
+      "commit": "aac65b7e7e20d09d761487254c62fb962c06301c",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/aac65b7e7e20d09d761487254c62fb962c06301c/n1/research/stage40_connected_20261124/extraction/finite_cutoff_gauge_probes_certificate.json",
+      "use": "Last complete physical clover probe: independent exact replay of the nonzero fourth-order orientation-odd response."
+    }
+  ],
+  "excluded_premises": [
+    "Unreviewed simultaneous Issue149 ward transport, coupling response and paired determinant work are not proof premises.",
+    "No physical complete Ward norm, mass root, all-depth closure or score increase is assumed."
+  ]
+}

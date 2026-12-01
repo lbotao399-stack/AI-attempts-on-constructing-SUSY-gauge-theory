@@ -1,0 +1,90 @@
+{
+  "base_commit": "aac65b7e7e20d09d761487254c62fb962c06301c",
+  "files": [
+    {
+      "path": "n1/research/cliff40_20261126/10/guo_collar_locality/INTEGRATION.md",
+      "bytes": 4636,
+      "sha256": "30234b112241f4a3ea43eddc3c5ba78eb99afc8e5b6765871c805f19e1bc21b6",
+      "git_blob_sha1": "f0eaff6aac99668aa87130dad495016553c4f619"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/10/guo_collar_locality/README.md",
+      "bytes": 13252,
+      "sha256": "9e354dd5d099c8381bf27b7af30a48c2fbf267cff0411d996dcd4dbedf9e3d5f",
+      "git_blob_sha1": "ff1998caabff9e4a444c976be72bba64fec4ca2f"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/10/guo_collar_locality/identity_fold_and_weights.json",
+      "bytes": 110684,
+      "sha256": "93a8debc1e939ce19590309deb1f595628fa21bca9821a2367de54f08ab8c319",
+      "git_blob_sha1": "1d6137ed356f42a198c73e3a03f1e146ef147b34"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/10/guo_collar_locality/independent_collar_replay.log",
+      "bytes": 2470,
+      "sha256": "c6fd2cfea2886ca71df304b1986f990ef3599ea31b3a011031fba75c173a9058",
+      "git_blob_sha1": "376ec208de7b19ce759157a72f8a6f7049a17f2c"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/10/guo_collar_locality/independent_replay_receipt.json",
+      "bytes": 2965,
+      "sha256": "439877a5a3616183e3258bf9115092c6da34c29c9a88f4e5435504a5529a7c13",
+      "git_blob_sha1": "9fd24bb3603ab2abf3b4adc546bfa4285ad73113"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/10/guo_collar_locality/independent_review.md",
+      "bytes": 6497,
+      "sha256": "5ed032763b16b8c3bc81c83d5e88d6e3dcec6d63673af7e0396d35475b0b06f9",
+      "git_blob_sha1": "6fb5c31d99ff4187a46bf8e15707ea3b0cae8ac0"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/10/guo_collar_locality/verification.json",
+      "bytes": 1777,
+      "sha256": "cf9f7545e8a022ec19478cdefd49b5b9d8b2d07f6556f5d42cbd5c03c34de667",
+      "git_blob_sha1": "d3fe02b7fc4b8a2481db3cfabc733544ef9c05ee"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/10/guo_collar_locality/verify.py",
+      "bytes": 8020,
+      "sha256": "383670def1efa9279a40c08ff17f492db9e733c4e458001366d3590dcd60f81b",
+      "git_blob_sha1": "563bf358a6e7b36347f0539dc7af03bd2ec56f19"
+    },
+    {
+      "path": "n1/research/stage41_ward_20261124/guo_n42_uniqueness/README.md",
+      "bytes": 11019,
+      "sha256": "3ec5a35006f7e2f9969b01290fafd355f02a48d6fb69df5f9a4d84b1d59100e9",
+      "git_blob_sha1": "6a0806ca3825e4492970a020940b63b22acfd0b2"
+    },
+    {
+      "path": "n1/research/stage41_ward_20261124/guo_n42_uniqueness/independent_review.md",
+      "bytes": 5468,
+      "sha256": "0bc958fbe7f5c1959335d287d35b7f79414d2f435a04e4c8d0ed19eeaf972364",
+      "git_blob_sha1": "e3b570589453acf7b9d00caaad931ddf77230c76"
+    },
+    {
+      "path": "n1/research/stage41_ward_20261124/guo_n42_uniqueness/requirements.txt",
+      "bytes": 28,
+      "sha256": "96464f405b58137236b9c10c698be08a780ff7d062dd918ac40c0460f1b0831f",
+      "git_blob_sha1": "7336df4d0ecf96e14bf5a85c08c47d331d7aa725"
+    },
+    {
+      "path": "n1/research/stage41_ward_20261124/guo_n42_uniqueness/vendor/ward_finite_tree_interval.py",
+      "bytes": 6763,
+      "sha256": "2db5d2914dcf66a6be847b347bba0c76a53e8574011753a272a500797817095a",
+      "git_blob_sha1": "9c7962c316e36d885f130d6bd80a36193ad1cb82"
+    },
+    {
+      "path": "n1/research/stage41_ward_20261124/guo_n42_uniqueness/verification.log",
+      "bytes": 1328,
+      "sha256": "40814d9a957bca605c1bdf04767a612705d80a7ef778d6eb3a1c09026b884a5e",
+      "git_blob_sha1": "70f4523ff3634c5dbb5dd5eaca4f8fe85fb6629f"
+    },
+    {
+      "path": "n1/research/stage41_ward_20261124/guo_n42_uniqueness/verify_n42_uniqueness.py",
+      "bytes": 8721,
+      "sha256": "7ac659b1a669d87e3d0ad559e428ea1fd4af95f8841bdcbdd0206a34e9d1dee6",
+      "git_blob_sha1": "cb6e313f7d06dd0ba8201cb1a57244a0cedb466c"
+    }
+  ],
+  "scope": "New bounded proof/check/review files; this manifest excludes itself and the shared discussion append."
+}

@@ -1,0 +1,66 @@
+{
+  "full_clifford_current": {
+    "all_four_current_directions_checked": true,
+    "all_six_curvature_planes_retained": true,
+    "full_spinor_trace_orthogonality": true,
+    "trace_pairs_checked": 144
+  },
+  "gaussian_translation": {
+    "cubic_source_term_nonzero": true,
+    "even_nilpotent_gaussian_shift": true,
+    "linear_and_cubic_odd_insertions_checked": true,
+    "scope": "Exact Gaussian algebra; no assertion that a full physical Ward coefficient is nonzero."
+  },
+  "input_commit": "8316bf4e302d1e3c734f433907e174c983628666",
+  "input_tree": "14cf174860b37f6849d2dcc1cd18ddabf35d5ee9",
+  "scientific_scope": "Exact algebra and finite arithmetic. No C14/C15 completion, physical Ward cancellation, signed trajectory or score change.",
+  "source_translation": {
+    "both_full_translated_conditional_means": true,
+    "complete_charge_pair_generating_identity": true,
+    "nonzero_external_coefficients_checked": 14,
+    "retained_source_mixed_contact_and_current_squared_contact": true,
+    "scope": "Universal full charge-pair algebra; six pairs tensor to all twelve Majorana coordinates. No field or source quotient."
+  },
+  "stationary_current": {
+    "complete_clover_linear_coefficients": [
+      "4/119",
+      "0",
+      "-4/119",
+      "-4/119",
+      "0",
+      "4/119"
+    ],
+    "exact_finite_width_quadratic_identity": true,
+    "fine_profile": [
+      "3/119",
+      "5/119",
+      "3/119",
+      "-3/119",
+      "-5/119",
+      "-3/119"
+    ],
+    "finite_width_curvature_error_constant": 445354374485046067200,
+    "full_nonforest_real_dimension": 9605304,
+    "full_space_stationarity_input": "PR 71 ff9f764c10e2c1f52717f777ba68581081936e0e, full_space_review.md",
+    "longitudinal_correction": [
+      "-22/1071",
+      "22/1071"
+    ],
+    "plaquette_fluxes": [
+      "2/119",
+      "-2/119",
+      "-6/119",
+      "-2/119",
+      "2/119",
+      "6/119"
+    ],
+    "retained_periods": [
+      9,
+      18,
+      9,
+      9
+    ],
+    "retained_volume": 13122,
+    "scope": "Finite rational checks. Full-space stationarity is the separately pinned analytical input, not inferred from the six-coordinate solve."
+  }
+}

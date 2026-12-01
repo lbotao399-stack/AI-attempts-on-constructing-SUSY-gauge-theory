@@ -1,0 +1,65 @@
+{
+  "scope": "Independent exact rerun of the root verifier; not formal verification or a physical Ward integration.",
+  "geometry": {
+    "rooted_link_word_identities": 1412,
+    "distinct_plaquette_swaps": 5676,
+    "cycle_rectangles": 18
+  },
+  "rational_fields": [
+    {
+      "N": 2,
+      "rational_link_parameter_denominator": 17,
+      "constant_noncommuting": false,
+      "link_inequalities": 64,
+      "cycle_inequalities": 6,
+      "strict_global_link_reserve": true,
+      "positive_action": true
+    },
+    {
+      "N": 2,
+      "rational_link_parameter_denominator": 2000,
+      "constant_noncommuting": false,
+      "link_inequalities": 64,
+      "cycle_inequalities": 6,
+      "strict_global_link_reserve": true,
+      "positive_action": true
+    },
+    {
+      "N": 3,
+      "rational_link_parameter_denominator": 101,
+      "constant_noncommuting": false,
+      "link_inequalities": 324,
+      "cycle_inequalities": 6,
+      "strict_global_link_reserve": true,
+      "positive_action": true
+    },
+    {
+      "N": 3,
+      "rational_link_parameter_denominator": 500,
+      "constant_noncommuting": true,
+      "link_inequalities": 324,
+      "cycle_inequalities": 6,
+      "strict_global_link_reserve": true,
+      "positive_action": true
+    }
+  ],
+  "SU2_lemma": {
+    "quadruple_branches": {
+      "central": 9,
+      "circle": 171
+    },
+    "exact_centralizer_commutator_identities": 684
+  },
+  "constants": {
+    "flat_tube_floor_N42": "epsilon^4/14112",
+    "finite_cover_floor_N42": "epsilon^4/225792",
+    "epsilon": "1/1000000000000",
+    "finite_cover_action_floor": "1/(225792*10^48)",
+    "representative_count_bound": "((16*10^12+1)^3-1)*(16*10^12)^4",
+    "full_original_majorana_coordinates_N42": 37340352,
+    "mass_derivative_cauchy_radius": "1/2"
+  },
+  "passed": true,
+  "verifier_sha256": "00ae11d92f707fa9b17ba394521ab7c5c01a0c766da6026418d601b7949b134b",
+  "matches_root_receipt": true
+}

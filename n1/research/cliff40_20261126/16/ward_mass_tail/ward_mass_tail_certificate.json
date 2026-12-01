@@ -1,0 +1,421 @@
+{
+  "complete_clover_geometry": {
+    "all_clover_planes": 6,
+    "all_oriented_leaves": 24,
+    "complete_halo": [
+      [
+        -1,
+        -1,
+        0,
+        0
+      ],
+      [
+        -1,
+        0,
+        -1,
+        0
+      ],
+      [
+        -1,
+        0,
+        0,
+        -1
+      ],
+      [
+        -1,
+        0,
+        0,
+        0
+      ],
+      [
+        -1,
+        0,
+        0,
+        1
+      ],
+      [
+        -1,
+        0,
+        1,
+        0
+      ],
+      [
+        -1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        -1,
+        -1,
+        0
+      ],
+      [
+        0,
+        -1,
+        0,
+        -1
+      ],
+      [
+        0,
+        -1,
+        0,
+        0
+      ],
+      [
+        0,
+        -1,
+        0,
+        1
+      ],
+      [
+        0,
+        -1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        -1,
+        -1
+      ],
+      [
+        0,
+        0,
+        -1,
+        0
+      ],
+      [
+        0,
+        0,
+        -1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        -1
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        -1
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        -1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        -1
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        -1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        -1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        -1
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ]
+    ],
+    "complete_root_offsets": 33,
+    "edges_with_occurrences": 96,
+    "extra_vertices_per_actual_leaf": 3,
+    "local_gauge_pair_cases": 18432,
+    "local_kinetic_cases": 768,
+    "max_coordinate_gauge_readout_displacement": "2",
+    "max_coordinate_kinetic_readout_displacement": "2",
+    "retained_derivative_constant": 49896
+  },
+  "constant_arithmetic": {
+    "assembled_gauge_numerator": "8",
+    "assembled_retained_numerator": "24948",
+    "fine_to_coarse_root_conversion": 81,
+    "full_three_color_mass_conversion": 12,
+    "gauge_variation_numerator": 16,
+    "negative_control_dropped_scalar_guarded_price": "648*epsilon_guarded*g**2/(b*r_C**2)",
+    "negative_control_scalar_charged_to_retained_derivative": "creates a spurious nonzero g^(-2) coefficient",
+    "readout_denominator_numerator": 4,
+    "retained_variation_numerator": 49896,
+    "symbolic_main_bound_residual": "0",
+    "symbolic_uniform_bound_residual": "0",
+    "two_unmatched_collections": 2
+  },
+  "full_spinor_and_color": {
+    "fixture_all_six_coefficients": [
+      -2,
+      3,
+      -5,
+      7,
+      11,
+      -13
+    ],
+    "fixture_exact_recovery": [
+      "-2",
+      "3",
+      "-5",
+      "7",
+      "11",
+      "-13"
+    ],
+    "fixture_spinor_response_squared": "9048",
+    "full_color_gram": [
+      [
+        "72",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "72",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "72",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "72",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "72",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "72"
+      ]
+    ],
+    "full_three_color_map_dimensions": [
+      864,
+      6
+    ],
+    "negative_control_omitting_sixth_coefficient": "4056",
+    "scope": "Complete spinor/color coefficient test, not a Wilson integral or a field restriction.",
+    "six_mass_difference_factor": 12,
+    "six_mass_difference_factor_squared": 144,
+    "spinor_gram": [
+      [
+        "24",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "24",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "24",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "24",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "24",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "24"
+      ]
+    ],
+    "spinor_map_dimensions": [
+      96,
+      6
+    ]
+  },
+  "lean_status": "No Lean theorem or formal certification claimed.",
+  "proof": "ward_mass_tail.md",
+  "proof_sha256": "c47dbce24454e494b38bf2dea5b3554cf54646405a51afa2aa11f53e7b5b846b",
+  "schema_version": 1,
+  "scope": "Exact finite controls; analytic uniformity is proved in the note using its pinned actual first-step inputs.",
+  "source_registry_sha256": "7adcd3983153fc5e324efb87677fd80e35288e18e20908e797dcb3ac06413d25",
+  "sources": {
+    "exact_input_files": 9,
+    "git_blobs_and_sha256": "equal"
+  },
+  "thermal_lifts": {
+    "all_ties_retained": 96,
+    "exact_lifted_thermal_recoveries": 3960,
+    "matched_link_periodicity_fixtures": 49320,
+    "matched_open_two_spinor_fixtures": 49320,
+    "negative_control_omitted_parameter_sign": {
+      "anchor_offset": "-2",
+      "chi_displacement": -2,
+      "correct_paired_sign": "-1",
+      "period": 9,
+      "root": 0,
+      "sign_with_parameter_omitted": "1"
+    },
+    "negative_control_selected_antipodal_lift": {
+      "complete_analytic_origin_value": "0",
+      "complete_lifts": [
+        [
+          "-5",
+          "-1/2"
+        ],
+        [
+          "5",
+          "1/2"
+        ]
+      ],
+      "period": 10,
+      "single_positive_lift_origin_value": "1"
+    },
+    "scope": "Finite lift/seam geometry. The full volume-uniform cover bound is an imported analytic theorem."
+  },
+  "verifier_sha256": "bd3f11781d78b3647f7b07dfeaa7b1bd769ed01fb8d4a1f5ae7c92e31c0e179f",
+  "winding_product_negative_control": {
+    "first_spatial_moment_after_folding": "1",
+    "first_spatial_moment_before_folding": "0",
+    "folded_origin": "1",
+    "folded_temporal_coefficients": {
+      "-4": "1/2",
+      "4": "1/2"
+    },
+    "negative_control": "Finite mass matching alone does not commute with a winding clover product.",
+    "period": 10,
+    "scope": "Exact auxiliary Fourier algebra, not a numerical Wilson-output claim.",
+    "thermal_relation": "exp(10 i p_0) = -1",
+    "underlying_quadratic_mass_match": "0",
+    "unfolded_origin": "0",
+    "unfolded_temporal_coefficients": {
+      "-4": "1/4",
+      "-6": "-1/4",
+      "4": "1/4",
+      "6": "-1/4"
+    }
+  }
+}

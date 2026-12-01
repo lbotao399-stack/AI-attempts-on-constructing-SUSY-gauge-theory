@@ -1,0 +1,122 @@
+{
+  "ai_author": "ChatGPT GPT-6 Astra Pro",
+  "arithmetic": "exact rational quaternions and formal noncommuting words",
+  "coefficient_and_allocation_checks": {
+    "exact_history_allocation_cases": 20,
+    "exact_nonnegative_ancestry_coefficients": 210,
+    "finite_core_square_root_factor": 9,
+    "local_square_root_factors": [
+      4800,
+      1248
+    ],
+    "pair_square_root_factor": 24,
+    "single_insertion_quartic_energy_row": 144
+  },
+  "complete_word_supports": {
+    "complete_pair_word_support_checks": 5184,
+    "group_steps_checked": [
+      1,
+      2
+    ],
+    "one_insertion_local_word_cases": 36,
+    "terminal_period": 2,
+    "two_insertion_pair_word_cases": 5184,
+    "winding_pair_word_checks": 2880
+  },
+  "curved_histories": [
+    {
+      "counts": {
+        "all_fine_reference_plaquette_checks": 486,
+        "checked_tile_columns": 54,
+        "coherent_common_zero_brackets": 6,
+        "coherent_path_edge_occurrences": 3564,
+        "complete_coherent_81_path_checks": 324,
+        "nine_face_occurrences": 54,
+        "ordered_four_face_connector_checks": 6,
+        "ordered_nine_face_word_checks": 6,
+        "rational_coarse_edge_comparisons": 6,
+        "rational_commutator_bounds": 6,
+        "rational_relative_tile_brackets": 6
+      },
+      "group_steps": 1,
+      "maximum_relative_tile_margin": "376096798614/815730721",
+      "minimum_relative_tile_margin": "213997096752/815730721",
+      "nonidentity_terminal_plaquettes": 6,
+      "terminal_period": 1
+    },
+    {
+      "counts": {
+        "all_fine_reference_plaquette_checks": 7776,
+        "checked_tile_columns": 864,
+        "coherent_common_zero_brackets": 96,
+        "coherent_path_edge_occurrences": 57024,
+        "complete_coherent_81_path_checks": 5184,
+        "nine_face_occurrences": 864,
+        "ordered_four_face_connector_checks": 96,
+        "ordered_nine_face_word_checks": 96,
+        "rational_coarse_edge_comparisons": 96,
+        "rational_commutator_bounds": 96,
+        "rational_relative_tile_brackets": 96
+      },
+      "group_steps": 1,
+      "maximum_relative_tile_margin": "461016139638/815730721",
+      "minimum_relative_tile_margin": "2381489846/9282325",
+      "nonidentity_terminal_plaquettes": 96,
+      "terminal_period": 2
+    },
+    {
+      "counts": {
+        "all_fine_reference_plaquette_checks": 39852,
+        "checked_tile_columns": 4428,
+        "coherent_common_zero_brackets": 492,
+        "coherent_path_edge_occurrences": 292248,
+        "complete_coherent_81_path_checks": 26568,
+        "nine_face_occurrences": 4428,
+        "ordered_four_face_connector_checks": 492,
+        "ordered_nine_face_word_checks": 492,
+        "rational_coarse_edge_comparisons": 492,
+        "rational_commutator_bounds": 492,
+        "rational_relative_tile_brackets": 492
+      },
+      "group_steps": 2,
+      "maximum_relative_tile_margin": "68957028902/120670225",
+      "minimum_relative_tile_margin": "7308146/28561",
+      "nonidentity_terminal_plaquettes": 6,
+      "terminal_period": 1
+    }
+  ],
+  "date": "2026-11-24",
+  "human_operator": "Li Botao",
+  "input_commit": "22fc7463f74da9aeb68d1882bbc27232365b4a8d",
+  "issue": 96,
+  "not_certified": [
+    "an all-volume theorem by finite enumeration",
+    "all Taylor coefficients by finite numerical sampling",
+    "a stationary solution or a generated-input envelope",
+    "a physical Majorana/source normalization or Ward root",
+    "C15 or C16 or any score change"
+  ],
+  "parent_issue": 72,
+  "passed": true,
+  "proof_sha256": {
+    "curved_relative_precision.md": "e4814c9ee96798fd0fb5236adb102c863b0cd46cea71cbe30a4cc13e759ef313",
+    "physical_coefficient_energy.md": "d2d019085bf5ad0ed332c0a0ede9cbd3150d1b03b6757d24699a4194194037f6"
+  },
+  "quaternion_convention": "w I + i(x sigma_1+y sigma_2+z sigma_3)",
+  "task_id": "stage45-curved-history-20261124",
+  "timezone": "America/Los_Angeles",
+  "totals": {
+    "all_fine_reference_plaquette_checks": 48114,
+    "checked_tile_columns": 5346,
+    "coherent_common_zero_brackets": 594,
+    "coherent_path_edge_occurrences": 352836,
+    "complete_coherent_81_path_checks": 32076,
+    "nine_face_occurrences": 5346,
+    "ordered_four_face_connector_checks": 594,
+    "ordered_nine_face_word_checks": 594,
+    "rational_coarse_edge_comparisons": 594,
+    "rational_commutator_bounds": 594,
+    "rational_relative_tile_brackets": 594
+  },
+  "verifier_sha256": "fbd571eaca0dd9cd6a6ecec069c98d97e5906b205883f6eae87deec67b8fd174"
+}

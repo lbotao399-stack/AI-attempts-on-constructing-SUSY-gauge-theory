@@ -1,0 +1,635 @@
+{
+  "schema_version": 1,
+  "task": "october_ym_full_activity_assembly",
+  "mathematical_input": {
+    "pull_request": 114,
+    "commit": "42404cfdde804e3fbac854066dbb43e9c1c7cae3"
+  },
+  "source_pins": {
+    "committee": {
+      "repository": "yang-mills-group/YM",
+      "commit": "b379615f559643d30b49fb2e05e1efb83d755fc8",
+      "subdirectory": "submissions/openai-20261028/submission"
+    },
+    "original": {
+      "repository": "yang-mills-group/OpenAI-YM-20261028",
+      "commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464"
+    }
+  },
+  "source_inventory": {
+    "path": "SOURCES.sha256",
+    "sha256": "7b4aefb2b7554495342c87ae9123e3e4137d02f0c03a08ed3eefe5988f4d9329"
+  },
+  "verification_scope": "File identity and explicit textual declaration anchors only; no Lean kernel replay.",
+  "mathematical_scope": {
+    "reconstructed": [
+      "exact residual and full-mask identity",
+      "anchored +3 to site +1 support payment",
+      "all-species regular and discrepancy invoices",
+      "distinct-label exp(gamma)-1 forced merger",
+      "complete activity validity assembly",
+      "complete unnormalized evaluator equality",
+      "finite stage budget arithmetic"
+    ],
+    "imported": [
+      "primitive Lie-invariant Hessian and holonomy derivative estimates",
+      "physical full-field stationary and inherited-activity derivative producers",
+      "physical packet-energy producer",
+      "eventual numerical threshold suppliers",
+      "full repeated-scale calendar and convergence construction"
+    ]
+  },
+  "files": [
+    {
+      "path": "YM/RG/Masks.lean",
+      "sha256": "4f2a9b761b1a170ec4527dad7c1cc0062c0385d871c8831c54e684a13ef87a5f",
+      "scope": "input_contract",
+      "declarations": [
+        "flags",
+        "Healthy",
+        "masked",
+        "UsesFinal",
+        "leftDerivs",
+        "BudgetPoint",
+        "dirBound",
+        "mass",
+        "Regular",
+        "supBounds"
+      ]
+    },
+    {
+      "path": "YM/RG/Activities.lean",
+      "sha256": "211d39efa8b42d83ac10953da13ff83de8a7540b0555938d6beda2e72563c1ce",
+      "scope": "input_contract",
+      "declarations": [
+        "ForcedAddress",
+        "eligible",
+        "RegularFamily",
+        "ForcedFamily",
+        "Moves",
+        "EBound",
+        "KBound",
+        "Valid",
+        "admissible",
+        "gas",
+        "additive"
+      ]
+    },
+    {
+      "path": "YM/Lattice/Faces.lean",
+      "sha256": "d4aecfebb20059aff568f693d224c504e70312777eb2850b4d5f6dc9cf8b60d3",
+      "scope": "definition",
+      "declarations": [
+        "PlaqAxes"
+      ]
+    },
+    {
+      "path": "YM/Space/Index.lean",
+      "sha256": "49779c79540a93832f2bf2beffeb17a993f2a1d7439c16cdbf66b2d5dc2778ad",
+      "scope": "definition",
+      "declarations": [
+        "Axis"
+      ]
+    },
+    {
+      "path": "YM/AnalyticBridge/VERIFIED_RESET_STEP/Trays.lean",
+      "sha256": "87e1982e8c1af592720626cec6257b33ec80b486b7ada5113eafa1a77e764e38",
+      "scope": "assembly",
+      "declarations": [
+        "Listing",
+        "Source",
+        "Local",
+        "EKey",
+        "LKey",
+        "incoming",
+        "soft",
+        "archive",
+        "loses",
+        "fill",
+        "regFamily",
+        "loose",
+        "fittings"
+      ]
+    },
+    {
+      "path": "YM/AnalyticBridge/VERIFIED_RESET_STEP/Projection.lean",
+      "sha256": "fb4a195ffdef8d19595bf86015ad19d04b7b2d6b21684ee142b6b35a920ca132",
+      "scope": "coefficient_calculation",
+      "declarations": [
+        "coeff",
+        "label_color",
+        "coeff_diagonal",
+        "coeff_avg",
+        "coeff_bound",
+        "expand",
+        "projection"
+      ]
+    },
+    {
+      "path": "YM/AnalyticBridge/VERIFIED_RESET_STEP/Calculus.lean",
+      "sha256": "d12c682e7518a5c9683dbb65231bf67c196ca78b14d08a04805cac9c5f54a44c",
+      "scope": "derivative_calculus",
+      "declarations": [
+        "pairingCost",
+        "Bill.pair",
+        "reg_larger",
+        "left_sub",
+        "sup_sub",
+        "hessian_sub"
+      ]
+    },
+    {
+      "path": "YM/AnalyticBridge/VERIFIED_RESET_STEP/Clover.lean",
+      "sha256": "65cb899ffe1675cb642f42643de684bce54685e23a2d8e59d4914ba664d3f99a",
+      "scope": "primitive_import_and_prices",
+      "declarations": [
+        "colorBill",
+        "curvature_bill",
+        "pairBill",
+        "pair_paid",
+        "counter",
+        "counter_bill"
+      ]
+    },
+    {
+      "path": "YM/AnalyticBridge/VERIFIED_RESET_STEP/Lines.lean",
+      "sha256": "3707259254d9b50ae83dcc0d5f7de1667f2a103a1171c671f507bd0bf20f2390",
+      "scope": "primitive_import_and_affine_equality",
+      "declarations": [
+        "petals_deriv",
+        "hessian_limit",
+        "counter_limit",
+        "counter_diag",
+        "affine_zero"
+      ]
+    },
+    {
+      "path": "YM/AnalyticBridge/VERIFIED_RESET_STEP/Residual.lean",
+      "sha256": "5f856540a23f4b297e05a66c9ee9a21ac6a8d80420eac48e0e41332e6cdb3d4b",
+      "scope": "reconstructed_identity_and_norms",
+      "declarations": [
+        "payout",
+        "rebate",
+        "fault",
+        "multiplier",
+        "resetLoss",
+        "rebate_vanish",
+        "rebate_sup",
+        "fault_sup",
+        "splits"
+      ]
+    },
+    {
+      "path": "YM/AnalyticBridge/VERIFIED_RESET_STEP/Rows.lean",
+      "sha256": "21f74e2a5acc4428f40cdfd33fe432562e77f1865f3a034c37110f9491db3f89",
+      "scope": "complete_low_rows",
+      "declarations": [
+        "Low",
+        "mark",
+        "plain",
+        "proxy",
+        "live",
+        "home",
+        "live_plain"
+      ]
+    },
+    {
+      "path": "YM/AnalyticBridge/VERIFIED_RESET_STEP/Quadratic.lean",
+      "sha256": "c4b97c49e52d3bdc981ba1f1cf7df6b8bf5d0d885b26e41ff5247ac8defa2947",
+      "scope": "complete_low_rows",
+      "declarations": [
+        "faceCost",
+        "rowCost",
+        "lowCost",
+        "shapeLoss",
+        "fresh",
+        "maskedPlain",
+        "loan",
+        "fresh_bill",
+        "fresh_vanish",
+        "loan_bound",
+        "loans_identity"
+      ]
+    },
+    {
+      "path": "YM/AnalyticBridge/VERIFIED_RESET_STEP/Higher.lean",
+      "sha256": "e6900db80a0e286b77f90ba8dfa17b0814d8ac95ff2ae4a48e840d48491e8ca7",
+      "scope": "complete_high_rows",
+      "declarations": [
+        "High",
+        "arity",
+        "term",
+        "home",
+        "price",
+        "fresh",
+        "fresh_bill",
+        "fresh_vanish"
+      ]
+    },
+    {
+      "path": "YM/AnalyticBridge/VERIFIED_RESET_STEP/Geometry.lean",
+      "sha256": "4b1a80fbe11f14674285f0bd845343ecd163faaf69ec79f9a985c6aa7acf1b06",
+      "scope": "geometry_and_prices",
+      "declarations": [
+        "tiles",
+        "enlarge",
+        "enlarged_dist",
+        "lowCount",
+        "low_geometry",
+        "low_dist",
+        "highCount",
+        "high_geometry",
+        "Width",
+        "lowerSize",
+        "highFee",
+        "both",
+        "rowDegree",
+        "lowFee",
+        "kept_debit"
+      ]
+    },
+    {
+      "path": "YM/AnalyticBridge/VERIFIED_RESET_STEP/Quotes.lean",
+      "sha256": "97be4ce77bfe791d6a7332baedd9c4e1b9c53070c9925a7ef5a46c4f631aac59",
+      "scope": "reconstructed_support_price",
+      "declarations": [
+        "preExponent",
+        "early",
+        "resetFee",
+        "softReset",
+        "enlarging",
+        "anchoredFee",
+        "lowBase",
+        "highBase",
+        "lowHard",
+        "rows"
+      ]
+    },
+    {
+      "path": "YM/AnalyticBridge/VERIFIED_RESET_STEP/Investor.lean",
+      "sha256": "fd05d02066ab8f50157f578f860f3a97fbb73761d9c214f113ae20b6ce47bf9e",
+      "scope": "reconstructed_complete_invoices",
+      "declarations": [
+        "turnFee",
+        "regularNeed",
+        "hitPower",
+        "hitNeed",
+        "softNeed",
+        "Fees",
+        "quoteE",
+        "quoteL",
+        "quote_regular",
+        "quote_soft",
+        "quote_family",
+        "renew"
+      ]
+    },
+    {
+      "path": "YM/AnalyticBridge/VERIFIED_RESET_STEP/Placement.lean",
+      "sha256": "43948747ce1d528ba37bc73cfce77de4ccfdb388f02673d05b875e5866604ebd",
+      "scope": "whole_label_transport",
+      "declarations": [
+        "Seat",
+        "view",
+        "spread"
+      ]
+    },
+    {
+      "path": "YM/AnalyticBridge/VERIFIED_RESET_STEP/Isotropy.lean",
+      "sha256": "2a5fe9e01811eabfeed8a1c2be2115ee292873e5c4a28fec701752b6d5449ce9",
+      "scope": "coefficient_sum_and_isotropy",
+      "declarations": [
+        "delta",
+        "delta_bound",
+        "identity"
+      ]
+    },
+    {
+      "path": "YM/AnalyticBridge/VERIFIED_RESET_STEP/Channels.lean",
+      "sha256": "778084eb0cb837dd17bbf023a1ba26ff8ca1685347deabed0f6e8e1dca7f658e",
+      "scope": "complete_evaluator",
+      "declarations": [
+        "factor",
+        "layer",
+        "summit",
+        "true_base",
+        "heads",
+        "sketch_sum"
+      ]
+    },
+    {
+      "path": "YM/AnalyticBridge/VERIFIED_RESET_STEP/Rewrites.lean",
+      "sha256": "592297db7bacb83f0b43cc2c702a4a4f4502627298587a97ae27e5e854dd8a1d",
+      "scope": "reconstructed_evaluator",
+      "declarations": [
+        "untagged",
+        "dust",
+        "raw_sum",
+        "first_split",
+        "fade",
+        "upperFade",
+        "path_split"
+      ]
+    },
+    {
+      "path": "YM/AnalyticBridge/VERIFIED_RESET_STEP/Evaluation.lean",
+      "sha256": "d8976d4144ebd932b6f3a00f1ca269b08874e24f05bcfbea0f06404361fe10d1",
+      "scope": "reconstructed_evaluator",
+      "declarations": [
+        "branch",
+        "frozen",
+        "receipt",
+        "earlyValue",
+        "vac",
+        "exponent",
+        "raw_evaluator",
+        "actual"
+      ]
+    },
+    {
+      "path": "YM/AnalyticBridge/VERIFIED_RESET_STEP/Tables.lean",
+      "sha256": "d8597a7b35be6ab83897a173e11a04033c2b692215a71528ba374bcf5e5f3c5b",
+      "scope": "reconstructed_stage_fractions",
+      "declarations": [
+        "probe",
+        "base",
+        "top",
+        "credit",
+        "Same",
+        "authorized",
+        "table",
+        "lowSoft_exp",
+        "softReset_exp",
+        "softCeiling",
+        "soft_table"
+      ]
+    },
+    {
+      "path": "YM/AnalyticBridge/VERIFIED_RESET_STEP/Currency.lean",
+      "sha256": "995265611a56ec1c4c080b3dd97e6226d266a347b7d825ebd2751e39d7afc268",
+      "scope": "eventual_supplier_import",
+      "declarations": [
+        "Forecast",
+        "Forecast.pair",
+        "small_expenses",
+        "cash"
+      ]
+    },
+    {
+      "path": "YM/AnalyticBridge/VERIFIED_RESET_STEP/Opening.lean",
+      "sha256": "ce4f4895f53256f623cfa3a437b9fc767c27ea5ad0a96fbcd5be109d0f2118a3",
+      "scope": "actual_stage_quantifiers",
+      "declarations": [
+        "late_force",
+        "shop",
+        "Opened",
+        "open_shop",
+        "forecastK",
+        "forecastE",
+        "fraction",
+        "quoteHard",
+        "now"
+      ]
+    },
+    {
+      "path": "YM/Push/ABSOLUTE_SUMS/Footprint.lean",
+      "sha256": "89dc529a5cb36e654cc9366d52e5cb8273253d3255adc16aec76efa15e404b3b",
+      "scope": "reconstructed_support_price",
+      "declarations": [
+        "reserve",
+        "payment",
+        "assigned"
+      ]
+    },
+    {
+      "path": "YM/Push/LOCAL_SPLITTING/Orientation.lean",
+      "sha256": "26572d7b935d7ab56cc8ee78369c9e8a7cc180fadabb0d9b4953b2a84ae7ca6c",
+      "scope": "definition",
+      "declarations": [
+        "turnCost"
+      ]
+    },
+    {
+      "path": "YM/UVNext/PRICED_KERNELS/MaskE.lean",
+      "sha256": "8b427a9e68b0846eddf564238bf74e6753e28b2c557eabfb269525a42ad40daf",
+      "scope": "primitive_derivative_import",
+      "declarations": [
+        "feeWalk",
+        "word_fund"
+      ]
+    },
+    {
+      "path": "YM/Next/SCHEDULE/SlotPay.lean",
+      "sha256": "172bd28a97c7f49a116bb846883095b12c4fca3fba14fa9ab6f26915d0d00897",
+      "scope": "primitive_slot_import_and_constants",
+      "declarations": [
+        "margin",
+        "slotCost",
+        "slotPays"
+      ]
+    },
+    {
+      "path": "YM/Next/SCHEDULE/TensorCost.lean",
+      "sha256": "c054c19f32cbefa7e78c7c98ad6a7bf8354474f0ff20fa66136f1d9be095fb28",
+      "scope": "complete_atom_import_and_constants",
+      "declarations": [
+        "price",
+        "fin",
+        "startup",
+        "grade",
+        "scan"
+      ]
+    },
+    {
+      "path": "YM/Extra/ITERATION_NO_LOSS/Sums.lean",
+      "sha256": "8ebd2569310a7f3d1c4d09e18b8701c3213a58b08c57229fef87f2b2c1b5b1eb",
+      "scope": "reconstructed_moment_inequality",
+      "declarations": [
+        "momentPrice",
+        "spendMoment"
+      ]
+    },
+    {
+      "path": "YM/Ovens/Coffee.lean",
+      "sha256": "63062c70abaf31c92c6c8e836df790a5da8044f8dbc179944080174e1fcbc2d6",
+      "scope": "complete_merger_contract",
+      "declarations": [
+        "Pipes",
+        "Tap",
+        "Label",
+        "reach",
+        "patch",
+        "skin",
+        "plot",
+        "contains",
+        "Pellet",
+        "condition",
+        "addr",
+        "solid",
+        "fused",
+        "Digests",
+        "Buys"
+      ]
+    },
+    {
+      "path": "YM/Ac/Table.lean",
+      "sha256": "f50d5a00c343b91046d0d961f220edf71e4ddc2eb3ccd3ffd990791ebd067c7a",
+      "scope": "reconstructed_distinct_label_recursion",
+      "declarations": [
+        "pouch",
+        "buds",
+        "film",
+        "lookup"
+      ]
+    },
+    {
+      "path": "YM/Ac/Tree.lean",
+      "sha256": "f381388e580ae35f5ab93517e01677de1f28bdeea9fa1170695e1c3903776d43",
+      "scope": "reconstructed_distinct_label_bound",
+      "declarations": [
+        "Hit",
+        "demand",
+        "step",
+        "all_pack",
+        "cover",
+        "roots",
+        "forest"
+      ]
+    },
+    {
+      "path": "YM/Work/H01.lean",
+      "sha256": "588f698fb99fb8da83835f817008a58292116e6718ded13151d4b6cdfb7be04e",
+      "scope": "reconstructed_nonzero_term_bijection",
+      "declarations": [
+        "answer"
+      ]
+    },
+    {
+      "path": "YM/Work/H02.lean",
+      "sha256": "bdee481e0054b79bb00113a6b6955c914fe0ba5ba38b46c61b1c787ecd536bdf",
+      "scope": "reconstructed_forced_norm",
+      "declarations": [
+        "answer"
+      ]
+    },
+    {
+      "path": "YM/Work/H03.lean",
+      "sha256": "42b2705fadc09990f8d5e0582340c045bb9300a8550189446210be854ba17517",
+      "scope": "complete_structural_transport",
+      "declarations": [
+        "fused_forcedFamily",
+        "fused_moves",
+        "answer"
+      ]
+    },
+    {
+      "path": "YM/Progress/DIRECTED_RECIPE/Tender.lean",
+      "sha256": "3289eccd188fc4b13216c94e211f411d09520097f1ff77d032ec9569b8eb94c8",
+      "scope": "reconstructed_final_invoice",
+      "declarations": [
+        "inflation",
+        "Rates",
+        "hardCost",
+        "softCost",
+        "Fittings",
+        "blend",
+        "shares",
+        "tender"
+      ]
+    },
+    {
+      "path": "YM/Progress/DIRECTED_RECIPE/Batch.lean",
+      "sha256": "f03192fae59ecbcf3da6dc177353a3806ba9569dba9e78cb22bd281a27416168",
+      "scope": "complete_valid_and_evaluator",
+      "declarations": [
+        "Ingredients",
+        "trunk",
+        "finish",
+        "gates",
+        "unshifted",
+        "exact_eval"
+      ]
+    },
+    {
+      "path": "YM/PhysicalNext/RG_NEXT_COMPLETE_REPEATABLE_NONLINEAR_STEP/Rain/Inn.lean",
+      "sha256": "fa248a5b89461950ec628bd730238117ee24592447be2e9927afe03b69d4ecd0",
+      "scope": "physical_derivative_supplier_import",
+      "declarations": [
+        "uptick",
+        "beacons",
+        "lights",
+        "gleam",
+        "shoePay"
+      ]
+    },
+    {
+      "path": "YM/PhysicalNext/RG_NEXT_COMPLETE_REPEATABLE_NONLINEAR_STEP/Rain/Innings.lean",
+      "sha256": "2cf28567079c7892c3ab573920da775d12f2d7a4c8de0f1b6c5904929d786abb",
+      "scope": "physical_supplier_and_exact_fractions",
+      "declarations": [
+        "opening",
+        "paint",
+        "innings",
+        "above",
+        "topped"
+      ]
+    },
+    {
+      "path": "YM/PhysicalNext/RG_NEXT_COMPLETE_REPEATABLE_NONLINEAR_STEP/Rain/Mir.lean",
+      "sha256": "94a20437d128ff1efd3a452627344ebea66626f55b01361dab693704a652e4bd",
+      "scope": "fixed_label_comparison_supplier_import",
+      "declarations": [
+        "arete",
+        "blinking"
+      ]
+    },
+    {
+      "path": "YM/PhysicalNext/RG_NEXT_COMPLETE_REPEATABLE_NONLINEAR_STEP/Rain/Glazing.lean",
+      "sha256": "e73632a3f2a2b22ee3f14096e17ef5d12d75e698a34921afe7bd1ba1854f1c45",
+      "scope": "physical_endpoint_and_quantifiers",
+      "declarations": [
+        "varnish",
+        "stanzaFee",
+        "sprint",
+        "glazing"
+      ]
+    },
+    {
+      "path": "YM/MergeProof/Switch.lean",
+      "sha256": "5f7903acfb90173b026f52291463e2fd654b2b293628fe09578ff182ff4426a2",
+      "scope": "complete_external_source_contract",
+      "declarations": [
+        "Score",
+        "Ways",
+        "value",
+        "Models",
+        "high",
+        "Bounded",
+        "Paid",
+        "Models.exact"
+      ]
+    },
+    {
+      "path": "YM/MergeProof/Garden.lean",
+      "sha256": "f3dd285611ef9747301072ffb995330169e82877c4f35db8749993cc5bf36f71",
+      "scope": "physical_source_majorant_supplier_import",
+      "declarations": [
+        "aca",
+        "ack",
+        "field"
+      ]
+    },
+    {
+      "path": "YM/MergeProof/Dreams.lean",
+      "sha256": "0ebba2cb01103afa7d23ca0779290e28657e680521668304fadf2071f7e1a913",
+      "scope": "complete_external_source_propagation",
+      "declarations": [
+        "fair",
+        "awake",
+        "fairs",
+        "lucent",
+        "bright"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "arithmetic": "exact rational",
+  "issue": 110,
+  "missing_hypotheses": {
+    "auxiliary_two_coordinate_mass_values_checked": 17,
+    "product_source_normalization": [
+      {
+        "Z": "1",
+        "Z_abs": "1",
+        "sites": 0
+      },
+      {
+        "Z": "1",
+        "Z_abs": "2",
+        "sites": 1
+      },
+      {
+        "Z": "1",
+        "Z_abs": "4",
+        "sites": 2
+      },
+      {
+        "Z": "1",
+        "Z_abs": "8",
+        "sites": 3
+      },
+      {
+        "Z": "1",
+        "Z_abs": "16",
+        "sites": 4
+      },
+      {
+        "Z": "1",
+        "Z_abs": "32",
+        "sites": 5
+      },
+      {
+        "Z": "1",
+        "Z_abs": "64",
+        "sites": 6
+      },
+      {
+        "Z": "1",
+        "Z_abs": "128",
+        "sites": 7
+      },
+      {
+        "Z": "1",
+        "Z_abs": "256",
+        "sites": 8
+      },
+      {
+        "Z": "1",
+        "Z_abs": "512",
+        "sites": 9
+      },
+      {
+        "Z": "1",
+        "Z_abs": "1024",
+        "sites": 10
+      }
+    ],
+    "saturated_complementary_minor_at_zero_vacuum": "1",
+    "scope": "counterexamples to generic implications, not Wilson counterexamples",
+    "third_configuration_mismatch": "1/2",
+    "two_probe_equality": true
+  },
+  "positive_calibration": {
+    "absolute_contrast_bound": "log(8)",
+    "contrast_difference": "log(4/31)",
+    "exact_comparison_before_monotone_log": [
+      "1/8",
+      "4/31",
+      "8"
+    ],
+    "negative_fractions": [
+      "7/16",
+      "1/64"
+    ],
+    "r": "7/16",
+    "signed_coarse_values": [
+      "1/4",
+      "31/4"
+    ]
+  },
+  "response_stability": {
+    "gain_lower_bound": "1",
+    "rational_root_pairs": 1089,
+    "response": "d+d^3-contrast",
+    "root_stability_bound_checked": "|a-b| <= |(a+a^3)-(b+b^3)|",
+    "scope": "finite auxiliary scalar service, not Majorana activity membership"
+  },
+  "schema": 1,
+  "scope": "Finite controls plus the separately reviewed conditional proof; no full RG theorem.",
+  "script_sha256": "3a3b5e7c895197aa8373a7f90ab21f4b655875c49c0d3a7bb351eb94fb842730",
+  "signed_push": {
+    "absolute_coarse_values": [
+      "5/4",
+      "11/4"
+    ],
+    "coarse_L1": "3/2",
+    "exhaustive_rational_push_checks": 1377,
+    "fine_L1": "2",
+    "kernel": [
+      [
+        "1/4",
+        "7/4"
+      ],
+      [
+        "7/4",
+        "1/4"
+      ]
+    ],
+    "negative_fractions": [
+      "7/10",
+      "1/22"
+    ],
+    "positive_total_vacuum": "1",
+    "signed_coarse_values": [
+      "-1/2",
+      "5/2"
+    ],
+    "signed_fine_values": [
+      "3",
+      "-1"
+    ]
+  },
+  "status": "PASS",
+  "task": "october-rg-inheritance-audit"
+}

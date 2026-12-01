@@ -1,0 +1,22 @@
+{
+  "created_utc": "2026-11-25T11:22:45.057990+00:00",
+  "human_operator": "Li Botao",
+  "ai_system": "ChatGPT GPT-6 Astra Pro",
+  "agent": "pure_ym_replay",
+  "archive_url": "https://github.com/leanprover/lean4/releases/download/v4.32.0/lean-4.32.0-linux.tar.zst",
+  "archive_bytes": 559392068,
+  "archive_sha256": "fca846f3588724a38ad19ee40292c67cb7438d7555903372e3308eef795ba516",
+  "lean_version": "Lean (version 4.32.0, x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)",
+  "lake_version": "Lake version 5.0.0-src+8c9756b (Lean version 4.32.0)",
+  "cpu_count": 9,
+  "memory": "               total        used        free      shared  buff/cache   available\nMem:     10451423232  1318694912  3349131264       24576  6135611392  9132728320\nSwap:              0           0           0\n",
+  "workspace_disk": {
+    "total": 20957446144,
+    "used": 8399560704,
+    "free": 11467366400
+  },
+  "installed_toolchain_path": "/workspace/scratch/6d835fcd6675/ym-replay/lean-4.32.0-linux",
+  "official_release_api": "https://api.github.com/repos/leanprover/lean4/releases/tags/v4.32.0",
+  "official_asset_sha256": "fca846f3588724a38ad19ee40292c67cb7438d7555903372e3308eef795ba516",
+  "official_digest_matches": true
+}

@@ -1,0 +1,2487 @@
+{
+  "schema_version": 1,
+  "task_id": "october-pure-reproduction",
+  "issue": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/112",
+  "human_operator": "Li Botao",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/pure_ym_replay",
+  "project_input_commit": "682f6360f0271a86f725d44f710d76970e974520",
+  "source": {
+    "review_repository": "yang-mills-group/YM",
+    "review_commit": "b379615f559643d30b49fb2e05e1efb83d755fc8",
+    "review_relative_root": "submissions/openai-20261028",
+    "original_repository": "yang-mills-group/OpenAI-YM-20261028",
+    "original_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464"
+  },
+  "scope": {
+    "description": "Actual bounded slab construction from full reflected replica estimates, quantitative covered sub-width and all finite word sums; independent full-Ortho proof that every transverse translation fixes the entire unselected heat ground space.",
+    "not_claimed": [
+      "Full Lean elaboration or kernel verification by the registry",
+      "Full reproduction of CellHyp.centered and mixed-cell point_bound suppliers",
+      "Full reproduction of the generic Gram completion and original chamber realization",
+      "The B02 norm-regularity and derivative proof or the remaining character/selection suppliers",
+      "Any new physical field reduction, selected-phase cutoff limit, mass gap, or supersymmetric extension"
+    ],
+    "declaration_identity": "Exact source-relative file, literal declaration token, kind and line; no namespace elaboration.",
+    "status_definition": "statement_and_proof_body_read records direct source reading; imported_contract_read_body_not_fully_expanded records an explicit boundary even where its body was inspected. Neither means formal replay by this checker.",
+    "analytic_frontier": [
+      "CellHyp.centered on the actual Seed, including its same-order centered cell bounds",
+      "Next.Phase.point_bound and its mixed-cell root/generic-point passage suppliers",
+      "OS.realization and Kernel.host original chamber/Gram construction; general completion/extendOfNorm and orthogonal-reflection library proofs",
+      "Core.emerges is supplied by the separately reviewed whole_word_train_limit_derivation.md, not newly re-proved in this unit",
+      "Spec.Locals.motion supplies complete R.Oriented S; no derivation of that covariance in this unit",
+      "Bid.B02 adds norm regularity/derivative laws; selected-phase slab construction B13 and shared-horizon selection B14 remain separate steps"
+    ],
+    "scope_of_routes": "OS.Halves.irons is an inspected auxiliary route; active phase assembly uses Next.Phase.seats then Work.B01.answer. Ground.inert is separate from slab boundedness and requires neither commutativity nor unique heat ground."
+  },
+  "files": [
+    {
+      "path": "submission/YM/OS/Slabs.lean",
+      "archive_path": "YM/OS/Slabs.lean",
+      "sha256": "20124ccd750b4629af29d88044d7646173acc37ae9fc9130ee0b677e7ffe4093",
+      "source_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/OS/Slabs.lean",
+      "declarations": [
+        {
+          "kind": "def",
+          "token": "Slab",
+          "line": 19,
+          "id": "submission/YM/OS/Slabs.lean::Slab",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "def",
+          "token": "buffer",
+          "line": 21,
+          "id": "submission/YM/OS/Slabs.lean::buffer",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "def",
+          "token": "raised",
+          "line": 24,
+          "id": "submission/YM/OS/Slabs.lean::raised",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "def",
+          "token": "linked",
+          "line": 26,
+          "id": "submission/YM/OS/Slabs.lean::linked",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "def",
+          "token": "opposite",
+          "line": 28,
+          "id": "submission/YM/OS/Slabs.lean::opposite",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "def",
+          "token": "constrained",
+          "line": 31,
+          "id": "submission/YM/OS/Slabs.lean::constrained",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "lemma",
+          "token": "appendsFuture",
+          "line": 35,
+          "id": "submission/YM/OS/Slabs.lean::appendsFuture",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "lemma",
+          "token": "mirrorsSlab",
+          "line": 52,
+          "id": "submission/YM/OS/Slabs.lean::mirrorsSlab",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "lemma",
+          "token": "connects",
+          "line": 63,
+          "id": "submission/YM/OS/Slabs.lean::connects",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "lemma",
+          "token": "vacuum_width",
+          "line": 71,
+          "id": "submission/YM/OS/Slabs.lean::vacuum_width",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "lemma",
+          "token": "invol",
+          "line": 73,
+          "id": "submission/YM/OS/Slabs.lean::invol",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "def",
+          "token": "entering",
+          "line": 79,
+          "id": "submission/YM/OS/Slabs.lean::entering",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "lemma",
+          "token": "when_empty",
+          "line": 82,
+          "id": "submission/YM/OS/Slabs.lean::when_empty",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "lemma",
+          "token": "connected",
+          "line": 84,
+          "id": "submission/YM/OS/Slabs.lean::connected",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "lemma",
+          "token": "realignment",
+          "line": 88,
+          "id": "submission/YM/OS/Slabs.lean::realignment",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "structure",
+          "token": "Spread",
+          "line": 101,
+          "id": "submission/YM/OS/Slabs.lean::Spread",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "def",
+          "token": "radius",
+          "line": 109,
+          "id": "submission/YM/OS/Slabs.lean::radius",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "def",
+          "token": "AllCopy",
+          "line": 111,
+          "id": "submission/YM/OS/Slabs.lean::AllCopy",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "lemma",
+          "token": "blank",
+          "line": 115,
+          "id": "submission/YM/OS/Slabs.lean::blank",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "lemma",
+          "token": "concatenate",
+          "line": 118,
+          "id": "submission/YM/OS/Slabs.lean::concatenate",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "lemma",
+          "token": "adjoints",
+          "line": 123,
+          "id": "submission/YM/OS/Slabs.lean::adjoints",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "lemma",
+          "token": "over_word",
+          "line": 138,
+          "id": "submission/YM/OS/Slabs.lean::over_word",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "lemma",
+          "token": "perpendicular",
+          "line": 144,
+          "id": "submission/YM/OS/Slabs.lean::perpendicular",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "structure",
+          "token": "Laws",
+          "line": 153,
+          "id": "submission/YM/OS/Slabs.lean::Laws",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        }
+      ]
+    },
+    {
+      "path": "submission/YM/OS/Train.lean",
+      "archive_path": "YM/OS/Train.lean",
+      "sha256": "58c3649a0cc98890c8e55861fcbde2f0a1a2a20db8c13f5ddc4d853aebfa4200",
+      "source_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/OS/Train.lean",
+      "declarations": [
+        {
+          "kind": "lemma",
+          "token": "against",
+          "line": 20,
+          "id": "submission/YM/OS/Train.lean::against",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "abbrev",
+          "token": "Up",
+          "line": 67,
+          "id": "submission/YM/OS/Train.lean::Up",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "def",
+          "token": "ride",
+          "line": 68,
+          "id": "submission/YM/OS/Train.lean::ride",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "def",
+          "token": "QRead",
+          "line": 70,
+          "id": "submission/YM/OS/Train.lean::QRead",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "lemma",
+          "token": "enroll",
+          "line": 75,
+          "id": "submission/YM/OS/Train.lean::enroll",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "lemma",
+          "token": "fed",
+          "line": 86,
+          "id": "submission/YM/OS/Train.lean::fed",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "size",
+          "line": 95,
+          "id": "submission/YM/OS/Train.lean::size",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "producer",
+          "line": 116,
+          "id": "submission/YM/OS/Train.lean::producer",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        }
+      ]
+    },
+    {
+      "path": "submission/YM/OS/Halves.lean",
+      "archive_path": "YM/OS/Halves.lean",
+      "sha256": "ceed208cf18b280d3e4f637d91d04ce2428fedd91f0832f472dba3ab7511ce84",
+      "source_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/OS/Halves.lean",
+      "declarations": [
+        {
+          "kind": "def",
+          "token": "At",
+          "line": 21,
+          "id": "submission/YM/OS/Halves.lean::At",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "lemma",
+          "token": "turn",
+          "line": 22,
+          "id": "submission/YM/OS/Halves.lean::turn",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "lemma",
+          "token": "thickness",
+          "line": 29,
+          "id": "submission/YM/OS/Halves.lean::thickness",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "def",
+          "token": "Covered",
+          "line": 41,
+          "id": "submission/YM/OS/Halves.lean::Covered",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "def",
+          "token": "Tiled",
+          "line": 44,
+          "id": "submission/YM/OS/Halves.lean::Tiled",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "lemma",
+          "token": "narrow",
+          "line": 48,
+          "id": "submission/YM/OS/Halves.lean::narrow",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "lemma",
+          "token": "priced",
+          "line": 70,
+          "id": "submission/YM/OS/Halves.lean::priced",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "lemma",
+          "token": "affordable",
+          "line": 97,
+          "id": "submission/YM/OS/Halves.lean::affordable",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "irons",
+          "line": 122,
+          "id": "submission/YM/OS/Halves.lean::irons",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        }
+      ]
+    },
+    {
+      "path": "submission/YM/Next/PHASE/Trains.lean",
+      "archive_path": "YM/Next/PHASE/Trains.lean",
+      "sha256": "7b1759f718ba49b439f4458c280139e33833308537ffd298008c9eea42d35b9e",
+      "source_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Next/PHASE/Trains.lean",
+      "declarations": [
+        {
+          "kind": "def",
+          "token": "apart",
+          "line": 23,
+          "id": "submission/YM/Next/PHASE/Trains.lean::apart",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "lemma",
+          "token": "from_buffer",
+          "line": 26,
+          "id": "submission/YM/Next/PHASE/Trains.lean::from_buffer",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "lemma",
+          "token": "apart_raise",
+          "line": 32,
+          "id": "submission/YM/Next/PHASE/Trains.lean::apart_raise",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "lemma",
+          "token": "reflect_dist",
+          "line": 40,
+          "id": "submission/YM/Next/PHASE/Trains.lean::reflect_dist",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "lemma",
+          "token": "apart_reflect",
+          "line": 49,
+          "id": "submission/YM/Next/PHASE/Trains.lean::apart_reflect",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "lemma",
+          "token": "apart_join",
+          "line": 57,
+          "id": "submission/YM/Next/PHASE/Trains.lean::apart_join",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "lemma",
+          "token": "gap_time",
+          "line": 66,
+          "id": "submission/YM/Next/PHASE/Trains.lean::gap_time",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "def",
+          "token": "limits",
+          "line": 70,
+          "id": "submission/YM/Next/PHASE/Trains.lean::limits",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "lemma",
+          "token": "across_link",
+          "line": 73,
+          "id": "submission/YM/Next/PHASE/Trains.lean::across_link",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "lemma",
+          "token": "across_mirror",
+          "line": 88,
+          "id": "submission/YM/Next/PHASE/Trains.lean::across_mirror",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "def",
+          "token": "train",
+          "line": 95,
+          "id": "submission/YM/Next/PHASE/Trains.lean::train",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "lemma",
+          "token": "train_zero",
+          "line": 97,
+          "id": "submission/YM/Next/PHASE/Trains.lean::train_zero",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "lemma",
+          "token": "train_next",
+          "line": 98,
+          "id": "submission/YM/Next/PHASE/Trains.lean::train_next",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "def",
+          "token": "ends",
+          "line": 101,
+          "id": "submission/YM/Next/PHASE/Trains.lean::ends",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "lemma",
+          "token": "ends_next",
+          "line": 102,
+          "id": "submission/YM/Next/PHASE/Trains.lean::ends_next",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "lemma",
+          "token": "train_buffer",
+          "line": 104,
+          "id": "submission/YM/Next/PHASE/Trains.lean::train_buffer",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "lemma",
+          "token": "train_length",
+          "line": 111,
+          "id": "submission/YM/Next/PHASE/Trains.lean::train_length",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "lemma",
+          "token": "ride_train",
+          "line": 119,
+          "id": "submission/YM/Next/PHASE/Trains.lean::ride_train",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "def",
+          "token": "twins",
+          "line": 131,
+          "id": "submission/YM/Next/PHASE/Trains.lean::twins",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "lemma",
+          "token": "pair_length",
+          "line": 133,
+          "id": "submission/YM/Next/PHASE/Trains.lean::pair_length",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "lemma",
+          "token": "pair_gap",
+          "line": 135,
+          "id": "submission/YM/Next/PHASE/Trains.lean::pair_gap",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "lemma",
+          "token": "exterior_gap",
+          "line": 142,
+          "id": "submission/YM/Next/PHASE/Trains.lean::exterior_gap",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "lemma",
+          "token": "cross_gap",
+          "line": 148,
+          "id": "submission/YM/Next/PHASE/Trains.lean::cross_gap",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "lemma",
+          "token": "train_twins",
+          "line": 166,
+          "id": "submission/YM/Next/PHASE/Trains.lean::train_twins",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "def",
+          "token": "suit",
+          "line": 173,
+          "id": "submission/YM/Next/PHASE/Trains.lean::suit",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "lemma",
+          "token": "suit_init",
+          "line": 175,
+          "id": "submission/YM/Next/PHASE/Trains.lean::suit_init",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "lemma",
+          "token": "suit_raise",
+          "line": 179,
+          "id": "submission/YM/Next/PHASE/Trains.lean::suit_raise",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "lemma",
+          "token": "train_suit",
+          "line": 188,
+          "id": "submission/YM/Next/PHASE/Trains.lean::train_suit",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "lemma",
+          "token": "suit_pairs",
+          "line": 203,
+          "id": "submission/YM/Next/PHASE/Trains.lean::suit_pairs",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "lemma",
+          "token": "pair_rep",
+          "line": 220,
+          "id": "submission/YM/Next/PHASE/Trains.lean::pair_rep",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "lemma",
+          "token": "words_bound",
+          "line": 232,
+          "id": "submission/YM/Next/PHASE/Trains.lean::words_bound",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "travel_price",
+          "line": 273,
+          "id": "submission/YM/Next/PHASE/Trains.lean::travel_price",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        }
+      ]
+    },
+    {
+      "path": "submission/YM/Next/PHASE/Seats.lean",
+      "archive_path": "YM/Next/PHASE/Seats.lean",
+      "sha256": "3517304bfe601de0b1c39e0019e5258b0772e8edab0ed02737ad95f382af25a9",
+      "source_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Next/PHASE/Seats.lean",
+      "declarations": [
+        {
+          "kind": "lemma",
+          "token": "mirror_ball",
+          "line": 24,
+          "id": "submission/YM/Next/PHASE/Seats.lean::mirror_ball",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "lemma",
+          "token": "one_side",
+          "line": 37,
+          "id": "submission/YM/Next/PHASE/Seats.lean::one_side",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "lemma",
+          "token": "one_grade",
+          "line": 40,
+          "id": "submission/YM/Next/PHASE/Seats.lean::one_grade",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "lemma",
+          "token": "rates",
+          "line": 55,
+          "id": "submission/YM/Next/PHASE/Seats.lean::rates",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "lemma",
+          "token": "room_for",
+          "line": 81,
+          "id": "submission/YM/Next/PHASE/Seats.lean::room_for",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "lemma",
+          "token": "ext_room",
+          "line": 113,
+          "id": "submission/YM/Next/PHASE/Seats.lean::ext_room",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "replicas",
+          "line": 119,
+          "id": "submission/YM/Next/PHASE/Seats.lean::replicas",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "seats",
+          "line": 154,
+          "id": "submission/YM/Next/PHASE/Seats.lean::seats",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        }
+      ]
+    },
+    {
+      "path": "submission/YM/Work/B01.lean",
+      "archive_path": "YM/Work/B01.lean",
+      "sha256": "8cde02ed6a56c31589ab6a65731379c69b084b486d1a44d964a2e20c4d2899dc",
+      "source_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Work/B01.lean",
+      "declarations": [
+        {
+          "kind": "lemma",
+          "token": "with_cost",
+          "line": 22,
+          "id": "submission/YM/Work/B01.lean::with_cost",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "answer",
+          "line": 50,
+          "id": "submission/YM/Work/B01.lean::answer",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        }
+      ]
+    },
+    {
+      "path": "submission/YM/Ground/Lean.lean",
+      "archive_path": "YM/Ground/Lean.lean",
+      "sha256": "4718d3066142af257436fee7b74ef444737239d2b9ca62d160178503996829ff",
+      "source_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Ground/Lean.lean",
+      "declarations": [
+        {
+          "kind": "lemma",
+          "token": "columns",
+          "line": 20,
+          "id": "submission/YM/Ground/Lean.lean::columns",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "lemma",
+          "token": "orients",
+          "line": 27,
+          "id": "submission/YM/Ground/Lean.lean::orients",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "lemma",
+          "token": "happens",
+          "line": 38,
+          "id": "submission/YM/Ground/Lean.lean::happens",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "def",
+          "token": "rotate",
+          "line": 50,
+          "id": "submission/YM/Ground/Lean.lean::rotate",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "lemma",
+          "token": "rotated",
+          "line": 52,
+          "id": "submission/YM/Ground/Lean.lean::rotated",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "lemma",
+          "token": "trans",
+          "line": 57,
+          "id": "submission/YM/Ground/Lean.lean::trans",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "lemma",
+          "token": "going",
+          "line": 72,
+          "id": "submission/YM/Ground/Lean.lean::going",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "lemma",
+          "token": "released",
+          "line": 77,
+          "id": "submission/YM/Ground/Lean.lean::released",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "lemma",
+          "token": "settles",
+          "line": 86,
+          "id": "submission/YM/Ground/Lean.lean::settles",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "def",
+          "token": "ing",
+          "line": 107,
+          "id": "submission/YM/Ground/Lean.lean::ing",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "lemma",
+          "token": "overtops",
+          "line": 109,
+          "id": "submission/YM/Ground/Lean.lean::overtops",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "lemma",
+          "token": "across_axis",
+          "line": 135,
+          "id": "submission/YM/Ground/Lean.lean::across_axis",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "lemma",
+          "token": "rays",
+          "line": 153,
+          "id": "submission/YM/Ground/Lean.lean::rays",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "inert",
+          "line": 185,
+          "id": "submission/YM/Ground/Lean.lean::inert",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        }
+      ]
+    },
+    {
+      "path": "submission/YM/Hilbert/Kolmogorov.lean",
+      "archive_path": "YM/Hilbert/Kolmogorov.lean",
+      "sha256": "60eecc122617b3e83ddee24409767848546f45340346d2ab65e956a4ec80f980",
+      "source_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Hilbert/Kolmogorov.lean",
+      "declarations": [
+        {
+          "kind": "structure",
+          "token": "Hilbert",
+          "line": 19,
+          "id": "submission/YM/Hilbert/Kolmogorov.lean::Hilbert",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "abbrev",
+          "token": "Op",
+          "line": 28,
+          "id": "submission/YM/Hilbert/Kolmogorov.lean::Op",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "structure",
+          "token": "Gram",
+          "line": 34,
+          "id": "submission/YM/Hilbert/Kolmogorov.lean::Gram",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "host",
+          "line": 67,
+          "id": "submission/YM/Hilbert/Kolmogorov.lean::host",
+          "inspection": "imported_contract_read_body_not_fully_expanded",
+          "proof_status": "imported_boundary_not_reproduced_in_this_unit",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "def",
+          "token": "stems",
+          "line": 97,
+          "id": "submission/YM/Hilbert/Kolmogorov.lean::stems",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "lemma",
+          "token": "whole",
+          "line": 99,
+          "id": "submission/YM/Hilbert/Kolmogorov.lean::whole",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "one",
+          "line": 104,
+          "id": "submission/YM/Hilbert/Kolmogorov.lean::one",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "lemma",
+          "token": "by_bud",
+          "line": 106,
+          "id": "submission/YM/Hilbert/Kolmogorov.lean::by_bud",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "lemma",
+          "token": "by_bound",
+          "line": 117,
+          "id": "submission/YM/Hilbert/Kolmogorov.lean::by_bound",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        }
+      ]
+    },
+    {
+      "path": "submission/YM/Euclid/Words.lean",
+      "archive_path": "YM/Euclid/Words.lean",
+      "sha256": "91d0f6b00a2a5272da45c204376e6a830916a58f57f138ec4aa5b3fcd7fd9bd9",
+      "source_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Euclid/Words.lean",
+      "declarations": [
+        {
+          "kind": "abbrev",
+          "token": "Plant",
+          "line": 20,
+          "id": "submission/YM/Euclid/Words.lean::Plant",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "abbrev",
+          "token": "Word",
+          "line": 21,
+          "id": "submission/YM/Euclid/Words.lean::Word",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "def",
+          "token": "positions",
+          "line": 27,
+          "id": "submission/YM/Euclid/Words.lean::positions",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "def",
+          "token": "tokens",
+          "line": 28,
+          "id": "submission/YM/Euclid/Words.lean::tokens",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "def",
+          "token": "distinct",
+          "line": 34,
+          "id": "submission/YM/Euclid/Words.lean::distinct",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "def",
+          "token": "carry",
+          "line": 49,
+          "id": "submission/YM/Euclid/Words.lean::carry",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "def",
+          "token": "Positive",
+          "line": 58,
+          "id": "submission/YM/Euclid/Words.lean::Positive",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "def",
+          "token": "conjugate",
+          "line": 60,
+          "id": "submission/YM/Euclid/Words.lean::conjugate",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "def",
+          "token": "act",
+          "line": 62,
+          "id": "submission/YM/Euclid/Words.lean::act",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "def",
+          "token": "reflect",
+          "line": 64,
+          "id": "submission/YM/Euclid/Words.lean::reflect",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "reflectedPoint",
+          "line": 66,
+          "id": "submission/YM/Euclid/Words.lean::reflectedPoint",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "reflects",
+          "line": 75,
+          "id": "submission/YM/Euclid/Words.lean::reflects",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "twoSides",
+          "line": 80,
+          "id": "submission/YM/Euclid/Words.lean::twoSides",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "def",
+          "token": "expect",
+          "line": 93,
+          "id": "submission/YM/Euclid/Words.lean::expect",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "readAt",
+          "line": 103,
+          "id": "submission/YM/Euclid/Words.lean::readAt",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "order",
+          "line": 107,
+          "id": "submission/YM/Euclid/Words.lean::order",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "def",
+          "token": "gram",
+          "line": 119,
+          "id": "submission/YM/Euclid/Words.lean::gram",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "structure",
+          "token": "Hierarchy",
+          "line": 141,
+          "id": "submission/YM/Euclid/Words.lean::Hierarchy",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        }
+      ]
+    },
+    {
+      "path": "submission/YM/OS/Schwinger.lean",
+      "archive_path": "YM/OS/Schwinger.lean",
+      "sha256": "3c7aba64e030ee20a3c65c23b135ae787e28a968101f39959b8c25438041c855",
+      "source_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/OS/Schwinger.lean",
+      "declarations": [
+        {
+          "kind": "abbrev",
+          "token": "Schwinger",
+          "line": 80,
+          "id": "submission/YM/OS/Schwinger.lean::Schwinger",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "schwinger_ready",
+          "line": 82,
+          "id": "submission/YM/OS/Schwinger.lean::schwinger_ready",
+          "inspection": "imported_contract_read_body_not_fully_expanded",
+          "proof_status": "imported_boundary_not_reproduced_in_this_unit",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "def",
+          "token": "travel",
+          "line": 89,
+          "id": "submission/YM/OS/Schwinger.lean::travel",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "def",
+          "token": "over",
+          "line": 95,
+          "id": "submission/YM/OS/Schwinger.lean::over",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        }
+      ]
+    },
+    {
+      "path": "submission/YM/OS/Flow.lean",
+      "archive_path": "YM/OS/Flow.lean",
+      "sha256": "8e6bcae44d03d93981c448dab7673379a7f86edfd27449359110c04ac32aba3b",
+      "source_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/OS/Flow.lean",
+      "declarations": [
+        {
+          "kind": "abbrev",
+          "token": "Voice",
+          "line": 16,
+          "id": "submission/YM/OS/Flow.lean::Voice",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "structure",
+          "token": "Semigroup",
+          "line": 94,
+          "id": "submission/YM/OS/Flow.lean::Semigroup",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        }
+      ]
+    },
+    {
+      "path": "submission/YM/OS/Dynamics.lean",
+      "archive_path": "YM/OS/Dynamics.lean",
+      "sha256": "2c5d6843f8f7bb7cc9ea313ca71aeb2aedb7c4fad6a13be886a3b2f1377910b2",
+      "source_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/OS/Dynamics.lean",
+      "declarations": [
+        {
+          "kind": "structure",
+          "token": "Chamber",
+          "line": 57,
+          "id": "submission/YM/OS/Dynamics.lean::Chamber",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "lemma",
+          "token": "implement",
+          "line": 63,
+          "id": "submission/YM/OS/Dynamics.lean::implement",
+          "inspection": "imported_contract_read_body_not_fully_expanded",
+          "proof_status": "imported_boundary_not_reproduced_in_this_unit",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "lemma",
+          "token": "realization",
+          "line": 106,
+          "id": "submission/YM/OS/Dynamics.lean::realization",
+          "inspection": "imported_contract_read_body_not_fully_expanded",
+          "proof_status": "imported_boundary_not_reproduced_in_this_unit",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        }
+      ]
+    },
+    {
+      "path": "submission/YM/OS/Core.lean",
+      "archive_path": "YM/OS/Core.lean",
+      "sha256": "289b405c558dc86bb24157dbd55c31e81b255e97a960ecd95a18e8893de7d24f",
+      "source_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/OS/Core.lean",
+      "declarations": [
+        {
+          "kind": "def",
+          "token": "ground",
+          "line": 14,
+          "id": "submission/YM/OS/Core.lean::ground",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "lemma",
+          "token": "fixed",
+          "line": 16,
+          "id": "submission/YM/OS/Core.lean::fixed",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "abbrev",
+          "token": "orth",
+          "line": 25,
+          "id": "submission/YM/OS/Core.lean::orth",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "emerges",
+          "line": 38,
+          "id": "submission/YM/OS/Core.lean::emerges",
+          "inspection": "imported_contract_read_body_not_fully_expanded",
+          "proof_status": "imported_boundary_not_reproduced_in_this_unit",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        }
+      ]
+    },
+    {
+      "path": "submission/YM/Phase/Mixture.lean",
+      "archive_path": "YM/Phase/Mixture.lean",
+      "sha256": "6f0f1e1465f5365231fe7f7749df7ae7c8c7357dfa971c554cf43794fd379c5e",
+      "source_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Phase/Mixture.lean",
+      "declarations": [
+        {
+          "kind": "abbrev",
+          "token": "H",
+          "line": 26,
+          "id": "submission/YM/Phase/Mixture.lean::H",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "abbrev",
+          "token": "D",
+          "line": 27,
+          "id": "submission/YM/Phase/Mixture.lean::D",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "abbrev",
+          "token": "VacuumOp",
+          "line": 28,
+          "id": "submission/YM/Phase/Mixture.lean::VacuumOp",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        }
+      ]
+    },
+    {
+      "path": "submission/YM/Ground/Compress.lean",
+      "archive_path": "YM/Ground/Compress.lean",
+      "sha256": "5b2e7d4acb849b46ac79145f8e0e9a1bb3107399c39347441a89eb2538d55033",
+      "source_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Ground/Compress.lean",
+      "declarations": [
+        {
+          "kind": "def",
+          "token": "Steady",
+          "line": 20,
+          "id": "submission/YM/Ground/Compress.lean::Steady",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "future_reach",
+          "line": 93,
+          "id": "submission/YM/Ground/Compress.lean::future_reach",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        }
+      ]
+    },
+    {
+      "path": "submission/YM/Heat/Lift.lean",
+      "archive_path": "YM/Heat/Lift.lean",
+      "sha256": "41f9fe83a73d3d4de2be44cd85f62de8b0364153aaf7563543866c6a3dab8e2e",
+      "source_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Heat/Lift.lean",
+      "declarations": [
+        {
+          "kind": "def",
+          "token": "SEP",
+          "line": 23,
+          "id": "submission/YM/Heat/Lift.lean::SEP",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        }
+      ]
+    },
+    {
+      "path": "submission/YM/Euclid/Stress.lean",
+      "archive_path": "YM/Euclid/Stress.lean",
+      "sha256": "a442cd3240a1500e3da8000cf6656d22578f9739ba221b5fa23af77b66c287e8",
+      "source_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Euclid/Stress.lean",
+      "declarations": [
+        {
+          "kind": "structure",
+          "token": "Rotation",
+          "line": 22,
+          "id": "submission/YM/Euclid/Stress.lean::Rotation",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "def",
+          "token": "label",
+          "line": 29,
+          "id": "submission/YM/Euclid/Stress.lean::label",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "def",
+          "token": "Oriented",
+          "line": 46,
+          "id": "submission/YM/Euclid/Stress.lean::Oriented",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        }
+      ]
+    },
+    {
+      "path": "submission/YM/Space/Orthogonal.lean",
+      "archive_path": "YM/Space/Orthogonal.lean",
+      "sha256": "c0528038b0a63ab7d8c5ba4fc8cade1a296c10d3da50df3d9a308a912788ccb8",
+      "source_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Space/Orthogonal.lean",
+      "declarations": [
+        {
+          "kind": "abbrev",
+          "token": "Ortho",
+          "line": 20,
+          "id": "submission/YM/Space/Orthogonal.lean::Ortho",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "def",
+          "token": "motion",
+          "line": 63,
+          "id": "submission/YM/Space/Orthogonal.lean::motion",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        }
+      ]
+    },
+    {
+      "path": "submission/YM/Lattice/Scale.lean",
+      "archive_path": "YM/Lattice/Scale.lean",
+      "sha256": "d395395835175af3aa44016340d78419345d5c92fcda42a1f6be7c8d11efd6b1",
+      "source_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Lattice/Scale.lean",
+      "declarations": [
+        {
+          "kind": "structure",
+          "token": "Schedule",
+          "line": 28,
+          "id": "submission/YM/Lattice/Scale.lean::Schedule",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "def",
+          "token": "a",
+          "line": 99,
+          "id": "submission/YM/Lattice/Scale.lean::a",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "a_zero",
+          "line": 101,
+          "id": "submission/YM/Lattice/Scale.lean::a_zero",
+          "inspection": "imported_contract_read_body_not_fully_expanded",
+          "proof_status": "imported_boundary_not_reproduced_in_this_unit",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "a_step",
+          "line": 103,
+          "id": "submission/YM/Lattice/Scale.lean::a_step",
+          "inspection": "imported_contract_read_body_not_fully_expanded",
+          "proof_status": "imported_boundary_not_reproduced_in_this_unit",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "a_pos",
+          "line": 106,
+          "id": "submission/YM/Lattice/Scale.lean::a_pos",
+          "inspection": "imported_contract_read_body_not_fully_expanded",
+          "proof_status": "imported_boundary_not_reproduced_in_this_unit",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "shrinks",
+          "line": 108,
+          "id": "submission/YM/Lattice/Scale.lean::shrinks",
+          "inspection": "imported_contract_read_body_not_fully_expanded",
+          "proof_status": "imported_boundary_not_reproduced_in_this_unit",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "strictAnti",
+          "line": 111,
+          "id": "submission/YM/Lattice/Scale.lean::strictAnti",
+          "inspection": "imported_contract_read_body_not_fully_expanded",
+          "proof_status": "imported_boundary_not_reproduced_in_this_unit",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "def",
+          "token": "scale",
+          "line": 115,
+          "id": "submission/YM/Lattice/Scale.lean::scale",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "def",
+          "token": "Gentle",
+          "line": 129,
+          "id": "submission/YM/Lattice/Scale.lean::Gentle",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "mesh_inequality",
+          "line": 133,
+          "id": "submission/YM/Lattice/Scale.lean::mesh_inequality",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        }
+      ]
+    },
+    {
+      "path": "submission/YM/Cells/Packing.lean",
+      "archive_path": "YM/Cells/Packing.lean",
+      "sha256": "39da8c67ab5024c6c1f21417b4af2d4839c8191c7432ca8cdcd8fd738b148a6a",
+      "source_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Cells/Packing.lean",
+      "declarations": [
+        {
+          "kind": "structure",
+          "token": "CellHyp",
+          "line": 68,
+          "id": "submission/YM/Cells/Packing.lean::CellHyp",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        }
+      ]
+    },
+    {
+      "path": "submission/YM/Next/PHASE/Roots.lean",
+      "archive_path": "YM/Next/PHASE/Roots.lean",
+      "sha256": "53fd6a9bc5ac8b4bde1ebab6759362bd2ed20bc1500449cc86e7b5a6691972c5",
+      "source_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Next/PHASE/Roots.lean",
+      "declarations": [
+        {
+          "kind": "def",
+          "token": "Single",
+          "line": 25,
+          "id": "submission/YM/Next/PHASE/Roots.lean::Single",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "lemma",
+          "token": "Single.moves",
+          "line": 28,
+          "id": "submission/YM/Next/PHASE/Roots.lean::Single.moves",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        }
+      ]
+    },
+    {
+      "path": "submission/YM/Next/PHASE/Passage.lean",
+      "archive_path": "YM/Next/PHASE/Passage.lean",
+      "sha256": "58669b42f97c8d992f607e5ef9521a85e9b8b82bf4d0baede36f2558e4a5e0e3",
+      "source_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Next/PHASE/Passage.lean",
+      "declarations": [
+        {
+          "kind": "def",
+          "token": "Pattern",
+          "line": 24,
+          "id": "submission/YM/Next/PHASE/Passage.lean::Pattern",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "def",
+          "token": "Gapped",
+          "line": 84,
+          "id": "submission/YM/Next/PHASE/Passage.lean::Gapped",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "point_bound",
+          "line": 187,
+          "id": "submission/YM/Next/PHASE/Passage.lean::point_bound",
+          "inspection": "imported_contract_read_body_not_fully_expanded",
+          "proof_status": "imported_boundary_not_reproduced_in_this_unit",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        }
+      ]
+    },
+    {
+      "path": "submission/YM/Spec/Closed.lean",
+      "archive_path": "YM/Spec/Closed.lean",
+      "sha256": "07e85b6dd3719a7cc595bf711ca1e4cb86db30ee39aff3188a95fc8621f15b5a",
+      "source_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Spec/Closed.lean",
+      "declarations": [
+        {
+          "kind": "structure",
+          "token": "Seed",
+          "line": 20,
+          "id": "submission/YM/Spec/Closed.lean::Seed",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "structure",
+          "token": "Algebra",
+          "line": 28,
+          "id": "submission/YM/Spec/Closed.lean::Algebra",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "structure",
+          "token": "Locals",
+          "line": 34,
+          "id": "submission/YM/Spec/Closed.lean::Locals",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        }
+      ]
+    },
+    {
+      "path": "submission/YM/Bid/Phase.lean",
+      "archive_path": "YM/Bid/Phase.lean",
+      "sha256": "29ee3d324c1b363bf142101e7a615dff601ce09edb1b820ff1af352855b787d2",
+      "source_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Bid/Phase.lean",
+      "declarations": [
+        {
+          "kind": "def",
+          "token": "FitsSeat",
+          "line": 19,
+          "id": "submission/YM/Bid/Phase.lean::FitsSeat",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "def",
+          "token": "Bench",
+          "line": 21,
+          "id": "submission/YM/Bid/Phase.lean::Bench",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "def",
+          "token": "Seats",
+          "line": 27,
+          "id": "submission/YM/Bid/Phase.lean::Seats",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "def",
+          "token": "B01",
+          "line": 29,
+          "id": "submission/YM/Bid/Phase.lean::B01",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "def",
+          "token": "B02",
+          "line": 35,
+          "id": "submission/YM/Bid/Phase.lean::B02",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        }
+      ]
+    },
+    {
+      "path": "submission/YM/Bid/Market.lean",
+      "archive_path": "YM/Bid/Market.lean",
+      "sha256": "3b31aae254dd84d89b70ee68123a171a2b122baf71cb65f4601dcff397169160",
+      "source_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Bid/Market.lean",
+      "declarations": [
+        {
+          "kind": "lemma",
+          "token": "Looms",
+          "line": 10,
+          "id": "submission/YM/Bid/Market.lean::Looms",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        }
+      ]
+    },
+    {
+      "path": "submission/YM/Org/Phase.lean",
+      "archive_path": "YM/Org/Phase.lean",
+      "sha256": "33fc37dd96947971e429798c767bd40ea72450898564bad408a83468a98b8151",
+      "source_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Org/Phase.lean",
+      "declarations": [
+        {
+          "kind": "structure",
+          "token": "Vendor",
+          "line": 34,
+          "id": "submission/YM/Org/Phase.lean::Vendor",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "structure",
+          "token": "Stall",
+          "line": 42,
+          "id": "submission/YM/Org/Phase.lean::Stall",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "structure",
+          "token": "Loom",
+          "line": 50,
+          "id": "submission/YM/Org/Phase.lean::Loom",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "lemma",
+          "token": "cleanse",
+          "line": 60,
+          "id": "submission/YM/Org/Phase.lean::cleanse",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        }
+      ]
+    },
+    {
+      "path": "submission/YM/Next/PHASE/Assembly.lean",
+      "archive_path": "YM/Next/PHASE/Assembly.lean",
+      "sha256": "5854ccbec87f0bc7f4804b3d3b58acd9e17ba5405a1b5be92ce653376c3f5d08",
+      "source_url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Next/PHASE/Assembly.lean",
+      "declarations": [
+        {
+          "kind": "theorem",
+          "token": "vacuum",
+          "line": 69,
+          "id": "submission/YM/Next/PHASE/Assembly.lean::vacuum",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        },
+        {
+          "kind": "theorem",
+          "token": "material",
+          "line": 82,
+          "id": "submission/YM/Next/PHASE/Assembly.lean::material",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "source_proof_term_read_not_formally_replayed_by_registry",
+          "transitive_analytic_dependencies_fully_reproduced": false
+        }
+      ]
+    }
+  ],
+  "supplier_edges": [
+    {
+      "consumer": "submission/YM/OS/Slabs.lean::mirrorsSlab",
+      "supplier": "submission/YM/OS/Slabs.lean::Slab",
+      "role": "Original whole-word slab identity or contract"
+    },
+    {
+      "consumer": "submission/YM/OS/Slabs.lean::entering",
+      "supplier": "submission/YM/OS/Slabs.lean::linked",
+      "role": "Original whole-word slab identity or contract"
+    },
+    {
+      "consumer": "submission/YM/OS/Slabs.lean::entering",
+      "supplier": "submission/YM/OS/Slabs.lean::appendsFuture",
+      "role": "Original whole-word slab identity or contract"
+    },
+    {
+      "consumer": "submission/YM/OS/Slabs.lean::connected",
+      "supplier": "submission/YM/OS/Slabs.lean::connects",
+      "role": "Original whole-word slab identity or contract"
+    },
+    {
+      "consumer": "submission/YM/OS/Slabs.lean::realignment",
+      "supplier": "submission/YM/OS/Slabs.lean::opposite",
+      "role": "Original whole-word slab identity or contract"
+    },
+    {
+      "consumer": "submission/YM/OS/Slabs.lean::Spread",
+      "supplier": "submission/YM/OS/Slabs.lean::entering",
+      "role": "Original whole-word slab identity or contract"
+    },
+    {
+      "consumer": "submission/YM/OS/Slabs.lean::AllCopy",
+      "supplier": "submission/YM/OS/Slabs.lean::radius",
+      "role": "Original whole-word slab identity or contract"
+    },
+    {
+      "consumer": "submission/YM/OS/Slabs.lean::AllCopy",
+      "supplier": "submission/YM/OS/Slabs.lean::buffer",
+      "role": "Original whole-word slab identity or contract"
+    },
+    {
+      "consumer": "submission/YM/OS/Slabs.lean::AllCopy",
+      "supplier": "submission/YM/OS/Slabs.lean::constrained",
+      "role": "Original whole-word slab identity or contract"
+    },
+    {
+      "consumer": "submission/YM/OS/Slabs.lean::blank",
+      "supplier": "submission/YM/OS/Slabs.lean::vacuum_width",
+      "role": "Original whole-word slab identity or contract"
+    },
+    {
+      "consumer": "submission/YM/OS/Slabs.lean::concatenate",
+      "supplier": "submission/YM/OS/Slabs.lean::connected",
+      "role": "Original whole-word slab identity or contract"
+    },
+    {
+      "consumer": "submission/YM/OS/Slabs.lean::adjoints",
+      "supplier": "submission/YM/OS/Slabs.lean::realignment",
+      "role": "Original whole-word slab identity or contract"
+    },
+    {
+      "consumer": "submission/YM/OS/Slabs.lean::adjoints",
+      "supplier": "submission/YM/OS/Slabs.lean::mirrorsSlab",
+      "role": "Original whole-word slab identity or contract"
+    },
+    {
+      "consumer": "submission/YM/OS/Slabs.lean::perpendicular",
+      "supplier": "submission/YM/OS/Slabs.lean::over_word",
+      "role": "Original whole-word slab identity or contract"
+    },
+    {
+      "consumer": "submission/YM/OS/Slabs.lean::Slab",
+      "supplier": "submission/YM/Euclid/Words.lean::Positive",
+      "role": "Complete word semantics"
+    },
+    {
+      "consumer": "submission/YM/OS/Slabs.lean::opposite",
+      "supplier": "submission/YM/Euclid/Words.lean::reflect",
+      "role": "Complete word semantics"
+    },
+    {
+      "consumer": "submission/YM/OS/Slabs.lean::realignment",
+      "supplier": "submission/YM/Euclid/Words.lean::gram",
+      "role": "Complete word semantics"
+    },
+    {
+      "consumer": "submission/YM/OS/Slabs.lean::blank",
+      "supplier": "submission/YM/Hilbert/Kolmogorov.lean::by_bud",
+      "role": "Bounded maps agree by dense complete-word span"
+    },
+    {
+      "consumer": "submission/YM/OS/Slabs.lean::concatenate",
+      "supplier": "submission/YM/Hilbert/Kolmogorov.lean::by_bud",
+      "role": "Bounded maps agree by dense complete-word span"
+    },
+    {
+      "consumer": "submission/YM/OS/Slabs.lean::adjoints",
+      "supplier": "submission/YM/Hilbert/Kolmogorov.lean::by_bud",
+      "role": "Bounded maps agree by dense complete-word span"
+    },
+    {
+      "consumer": "submission/YM/OS/Slabs.lean::perpendicular",
+      "supplier": "submission/YM/Hilbert/Kolmogorov.lean::by_bud",
+      "role": "Bounded maps agree by dense complete-word span"
+    },
+    {
+      "consumer": "submission/YM/OS/Train.lean::Up",
+      "supplier": "submission/YM/OS/Slabs.lean::entering",
+      "role": "Actual formal word action and adjoint pairing"
+    },
+    {
+      "consumer": "submission/YM/OS/Train.lean::ride",
+      "supplier": "submission/YM/OS/Slabs.lean::entering",
+      "role": "Actual formal word action and adjoint pairing"
+    },
+    {
+      "consumer": "submission/YM/OS/Train.lean::ride",
+      "supplier": "submission/YM/OS/Slabs.lean::mirrorsSlab",
+      "role": "Actual formal word action and adjoint pairing"
+    },
+    {
+      "consumer": "submission/YM/OS/Train.lean::enroll",
+      "supplier": "submission/YM/OS/Slabs.lean::realignment",
+      "role": "Actual formal word action and adjoint pairing"
+    },
+    {
+      "consumer": "submission/YM/OS/Train.lean::QRead",
+      "supplier": "submission/YM/OS/Train.lean::ride",
+      "role": "Full finite-word-sum growth argument"
+    },
+    {
+      "consumer": "submission/YM/OS/Train.lean::fed",
+      "supplier": "submission/YM/OS/Train.lean::ride",
+      "role": "Full finite-word-sum growth argument"
+    },
+    {
+      "consumer": "submission/YM/OS/Train.lean::fed",
+      "supplier": "submission/YM/OS/Train.lean::Up",
+      "role": "Full finite-word-sum growth argument"
+    },
+    {
+      "consumer": "submission/YM/OS/Train.lean::size",
+      "supplier": "submission/YM/OS/Train.lean::against",
+      "role": "Full finite-word-sum growth argument"
+    },
+    {
+      "consumer": "submission/YM/OS/Train.lean::size",
+      "supplier": "submission/YM/OS/Train.lean::enroll",
+      "role": "Full finite-word-sum growth argument"
+    },
+    {
+      "consumer": "submission/YM/OS/Train.lean::size",
+      "supplier": "submission/YM/OS/Train.lean::fed",
+      "role": "Full finite-word-sum growth argument"
+    },
+    {
+      "consumer": "submission/YM/OS/Train.lean::size",
+      "supplier": "submission/YM/OS/Train.lean::QRead",
+      "role": "Full finite-word-sum growth argument"
+    },
+    {
+      "consumer": "submission/YM/OS/Train.lean::producer",
+      "supplier": "submission/YM/OS/Train.lean::size",
+      "role": "Full finite-word-sum growth argument"
+    },
+    {
+      "consumer": "submission/YM/OS/Train.lean::producer",
+      "supplier": "submission/YM/Hilbert/Kolmogorov.lean::by_bound",
+      "role": "Continuous extension after the all-sum norm inequality"
+    },
+    {
+      "consumer": "submission/YM/OS/Halves.lean::thickness",
+      "supplier": "submission/YM/Lattice/Scale.lean::mesh_inequality",
+      "role": "Gentle schedule gives an all-scale quadratic mesh inequality"
+    },
+    {
+      "consumer": "submission/YM/OS/Halves.lean::priced",
+      "supplier": "submission/YM/OS/Halves.lean::turn",
+      "role": "Original auxiliary slab construction"
+    },
+    {
+      "consumer": "submission/YM/OS/Halves.lean::priced",
+      "supplier": "submission/YM/OS/Halves.lean::narrow",
+      "role": "Original auxiliary slab construction"
+    },
+    {
+      "consumer": "submission/YM/OS/Halves.lean::priced",
+      "supplier": "submission/YM/OS/Halves.lean::Tiled",
+      "role": "Original auxiliary slab construction"
+    },
+    {
+      "consumer": "submission/YM/OS/Halves.lean::irons",
+      "supplier": "submission/YM/OS/Halves.lean::affordable",
+      "role": "Original auxiliary slab construction"
+    },
+    {
+      "consumer": "submission/YM/OS/Halves.lean::irons",
+      "supplier": "submission/YM/OS/Halves.lean::priced",
+      "role": "Original auxiliary slab construction"
+    },
+    {
+      "consumer": "submission/YM/OS/Halves.lean::priced",
+      "supplier": "submission/YM/OS/Train.lean::producer",
+      "role": "Constructs the sub-width operator before padding"
+    },
+    {
+      "consumer": "submission/YM/Next/PHASE/Trains.lean::train_buffer",
+      "supplier": "submission/YM/Next/PHASE/Trains.lean::across_link",
+      "role": "Complete reflected train, exact counts and geometric margins"
+    },
+    {
+      "consumer": "submission/YM/Next/PHASE/Trains.lean::train_buffer",
+      "supplier": "submission/YM/Next/PHASE/Trains.lean::across_mirror",
+      "role": "Complete reflected train, exact counts and geometric margins"
+    },
+    {
+      "consumer": "submission/YM/Next/PHASE/Trains.lean::train_buffer",
+      "supplier": "submission/YM/Next/PHASE/Trains.lean::train",
+      "role": "Complete reflected train, exact counts and geometric margins"
+    },
+    {
+      "consumer": "submission/YM/Next/PHASE/Trains.lean::ride_train",
+      "supplier": "submission/YM/Next/PHASE/Trains.lean::train",
+      "role": "Complete reflected train, exact counts and geometric margins"
+    },
+    {
+      "consumer": "submission/YM/Next/PHASE/Trains.lean::ride_train",
+      "supplier": "submission/YM/Next/PHASE/Trains.lean::ends",
+      "role": "Complete reflected train, exact counts and geometric margins"
+    },
+    {
+      "consumer": "submission/YM/Next/PHASE/Trains.lean::train_twins",
+      "supplier": "submission/YM/Next/PHASE/Trains.lean::ride_train",
+      "role": "Complete reflected train, exact counts and geometric margins"
+    },
+    {
+      "consumer": "submission/YM/Next/PHASE/Trains.lean::train_twins",
+      "supplier": "submission/YM/Next/PHASE/Trains.lean::twins",
+      "role": "Complete reflected train, exact counts and geometric margins"
+    },
+    {
+      "consumer": "submission/YM/Next/PHASE/Trains.lean::train_suit",
+      "supplier": "submission/YM/Next/PHASE/Trains.lean::suit_init",
+      "role": "Complete reflected train, exact counts and geometric margins"
+    },
+    {
+      "consumer": "submission/YM/Next/PHASE/Trains.lean::train_suit",
+      "supplier": "submission/YM/Next/PHASE/Trains.lean::suit_raise",
+      "role": "Complete reflected train, exact counts and geometric margins"
+    },
+    {
+      "consumer": "submission/YM/Next/PHASE/Trains.lean::suit_pairs",
+      "supplier": "submission/YM/Next/PHASE/Trains.lean::suit",
+      "role": "Complete reflected train, exact counts and geometric margins"
+    },
+    {
+      "consumer": "submission/YM/Next/PHASE/Trains.lean::travel_price",
+      "supplier": "submission/YM/Next/PHASE/Trains.lean::train_twins",
+      "role": "Complete reflected train, exact counts and geometric margins"
+    },
+    {
+      "consumer": "submission/YM/Next/PHASE/Trains.lean::travel_price",
+      "supplier": "submission/YM/Next/PHASE/Trains.lean::train_buffer",
+      "role": "Complete reflected train, exact counts and geometric margins"
+    },
+    {
+      "consumer": "submission/YM/Next/PHASE/Trains.lean::travel_price",
+      "supplier": "submission/YM/Next/PHASE/Trains.lean::pair_gap",
+      "role": "Complete reflected train, exact counts and geometric margins"
+    },
+    {
+      "consumer": "submission/YM/Next/PHASE/Trains.lean::travel_price",
+      "supplier": "submission/YM/Next/PHASE/Trains.lean::exterior_gap",
+      "role": "Complete reflected train, exact counts and geometric margins"
+    },
+    {
+      "consumer": "submission/YM/Next/PHASE/Trains.lean::travel_price",
+      "supplier": "submission/YM/Next/PHASE/Trains.lean::cross_gap",
+      "role": "Complete reflected train, exact counts and geometric margins"
+    },
+    {
+      "consumer": "submission/YM/Next/PHASE/Trains.lean::travel_price",
+      "supplier": "submission/YM/Next/PHASE/Trains.lean::train_suit",
+      "role": "Complete reflected train, exact counts and geometric margins"
+    },
+    {
+      "consumer": "submission/YM/Next/PHASE/Trains.lean::travel_price",
+      "supplier": "submission/YM/Next/PHASE/Trains.lean::suit_pairs",
+      "role": "Complete reflected train, exact counts and geometric margins"
+    },
+    {
+      "consumer": "submission/YM/Next/PHASE/Trains.lean::travel_price",
+      "supplier": "submission/YM/Next/PHASE/Trains.lean::pair_rep",
+      "role": "Complete reflected train, exact counts and geometric margins"
+    },
+    {
+      "consumer": "submission/YM/Next/PHASE/Trains.lean::travel_price",
+      "supplier": "submission/YM/Next/PHASE/Trains.lean::words_bound",
+      "role": "Complete reflected train, exact counts and geometric margins"
+    },
+    {
+      "consumer": "submission/YM/Next/PHASE/Trains.lean::travel_price",
+      "supplier": "submission/YM/Next/PHASE/Trains.lean::train_length",
+      "role": "Complete reflected train, exact counts and geometric margins"
+    },
+    {
+      "consumer": "submission/YM/Next/PHASE/Trains.lean::travel_price",
+      "supplier": "submission/YM/Next/PHASE/Trains.lean::pair_length",
+      "role": "Complete reflected train, exact counts and geometric margins"
+    },
+    {
+      "consumer": "submission/YM/Next/PHASE/Trains.lean::words_bound",
+      "supplier": "submission/YM/Next/PHASE/Passage.lean::point_bound",
+      "role": "Explicit retained mixed-cell continuum bound"
+    },
+    {
+      "consumer": "submission/YM/Next/PHASE/Trains.lean::pair_rep",
+      "supplier": "submission/YM/Next/PHASE/Roots.lean::Single.moves",
+      "role": "All signed and conjugated token budgets"
+    },
+    {
+      "consumer": "submission/YM/Next/PHASE/Trains.lean::travel_price",
+      "supplier": "submission/YM/Euclid/Words.lean::order",
+      "role": "Permutation of the entire Gram word under hierarchy symmetry"
+    },
+    {
+      "consumer": "submission/YM/Next/PHASE/Seats.lean::one_grade",
+      "supplier": "submission/YM/Cells/Packing.lean::CellHyp",
+      "role": "Actual centered-test family contract retained at boundary"
+    },
+    {
+      "consumer": "submission/YM/Next/PHASE/Seats.lean::rates",
+      "supplier": "submission/YM/Cells/Packing.lean::CellHyp",
+      "role": "Actual centered-test family contract retained at boundary"
+    },
+    {
+      "consumer": "submission/YM/Next/PHASE/Seats.lean::rates",
+      "supplier": "submission/YM/Next/PHASE/Seats.lean::mirror_ball",
+      "role": "Uniform scale and rate supply; referential edge only"
+    },
+    {
+      "consumer": "submission/YM/Next/PHASE/Seats.lean::rates",
+      "supplier": "submission/YM/Next/PHASE/Seats.lean::one_grade",
+      "role": "Uniform scale and rate supply; referential edge only"
+    },
+    {
+      "consumer": "submission/YM/Next/PHASE/Seats.lean::one_grade",
+      "supplier": "submission/YM/Next/PHASE/Seats.lean::one_side",
+      "role": "Uniform scale and rate supply; referential edge only"
+    },
+    {
+      "consumer": "submission/YM/Next/PHASE/Seats.lean::replicas",
+      "supplier": "submission/YM/Next/PHASE/Seats.lean::rates",
+      "role": "Uniform scale and rate supply; referential edge only"
+    },
+    {
+      "consumer": "submission/YM/Next/PHASE/Seats.lean::replicas",
+      "supplier": "submission/YM/Next/PHASE/Seats.lean::room_for",
+      "role": "Uniform scale and rate supply; referential edge only"
+    },
+    {
+      "consumer": "submission/YM/Next/PHASE/Seats.lean::replicas",
+      "supplier": "submission/YM/Next/PHASE/Seats.lean::ext_room",
+      "role": "Uniform scale and rate supply; referential edge only"
+    },
+    {
+      "consumer": "submission/YM/Next/PHASE/Seats.lean::seats",
+      "supplier": "submission/YM/Next/PHASE/Seats.lean::replicas",
+      "role": "Uniform scale and rate supply; referential edge only"
+    },
+    {
+      "consumer": "submission/YM/Next/PHASE/Seats.lean::room_for",
+      "supplier": "submission/YM/OS/Halves.lean::thickness",
+      "role": "Fixed family thresholds, quantitative scale choice and covered sub-width"
+    },
+    {
+      "consumer": "submission/YM/Next/PHASE/Seats.lean::room_for",
+      "supplier": "submission/YM/OS/Halves.lean::turn",
+      "role": "Fixed family thresholds, quantitative scale choice and covered sub-width"
+    },
+    {
+      "consumer": "submission/YM/Next/PHASE/Seats.lean::replicas",
+      "supplier": "submission/YM/OS/Halves.lean::affordable",
+      "role": "Fixed family thresholds, quantitative scale choice and covered sub-width"
+    },
+    {
+      "consumer": "submission/YM/Next/PHASE/Seats.lean::seats",
+      "supplier": "submission/YM/OS/Halves.lean::turn",
+      "role": "Fixed family thresholds, quantitative scale choice and covered sub-width"
+    },
+    {
+      "consumer": "submission/YM/Next/PHASE/Seats.lean::seats",
+      "supplier": "submission/YM/OS/Halves.lean::narrow",
+      "role": "Fixed family thresholds, quantitative scale choice and covered sub-width"
+    },
+    {
+      "consumer": "submission/YM/Next/PHASE/Seats.lean::replicas",
+      "supplier": "submission/YM/Next/PHASE/Trains.lean::travel_price",
+      "role": "All four-q main copies and both full exterior copies"
+    },
+    {
+      "consumer": "submission/YM/Next/PHASE/Seats.lean::replicas",
+      "supplier": "submission/YM/Ground/Compress.lean::future_reach",
+      "role": "Places every exterior positive word inside a finite slab"
+    },
+    {
+      "consumer": "submission/YM/Next/PHASE/Seats.lean::seats",
+      "supplier": "submission/YM/Spec/Closed.lean::Seed",
+      "role": "Same cutoff, hierarchy, generic limit and CellHyp witnesses"
+    },
+    {
+      "consumer": "submission/YM/Next/PHASE/Seats.lean::seats",
+      "supplier": "submission/YM/Bid/Phase.lean::Bench",
+      "role": "Exact active sub-width endpoint"
+    },
+    {
+      "consumer": "submission/YM/Work/B01.lean::with_cost",
+      "supplier": "submission/YM/Bid/Phase.lean::Bench",
+      "role": "Exact active B01 input/output contract"
+    },
+    {
+      "consumer": "submission/YM/Work/B01.lean::answer",
+      "supplier": "submission/YM/Bid/Phase.lean::B01",
+      "role": "Exact active B01 input/output contract"
+    },
+    {
+      "consumer": "submission/YM/Work/B01.lean::with_cost",
+      "supplier": "submission/YM/OS/Train.lean::producer",
+      "role": "Bounded sub-width operator derived from QRead"
+    },
+    {
+      "consumer": "submission/YM/Work/B01.lean::answer",
+      "supplier": "submission/YM/OS/Halves.lean::affordable",
+      "role": "Every valid finite slab has finite caps and positive buffer"
+    },
+    {
+      "consumer": "submission/YM/Work/B01.lean::answer",
+      "supplier": "submission/YM/Work/B01.lean::with_cost",
+      "role": "One family inherits every uniform cap bound"
+    },
+    {
+      "consumer": "submission/YM/Work/B01.lean::answer",
+      "supplier": "submission/YM/Hilbert/Kolmogorov.lean::by_bud",
+      "role": "Uniqueness on the full dense word span"
+    },
+    {
+      "consumer": "submission/YM/Ground/Lean.lean::orients",
+      "supplier": "submission/YM/Ground/Lean.lean::columns",
+      "role": "Full covariance and complete matrix-element derivation"
+    },
+    {
+      "consumer": "submission/YM/Ground/Lean.lean::trans",
+      "supplier": "submission/YM/Ground/Lean.lean::rotate",
+      "role": "Full covariance and complete matrix-element derivation"
+    },
+    {
+      "consumer": "submission/YM/Ground/Lean.lean::settles",
+      "supplier": "submission/YM/Ground/Lean.lean::released",
+      "role": "Full covariance and complete matrix-element derivation"
+    },
+    {
+      "consumer": "submission/YM/Ground/Lean.lean::settles",
+      "supplier": "submission/YM/Ground/Lean.lean::going",
+      "role": "Full covariance and complete matrix-element derivation"
+    },
+    {
+      "consumer": "submission/YM/Ground/Lean.lean::overtops",
+      "supplier": "submission/YM/Ground/Lean.lean::settles",
+      "role": "Full covariance and complete matrix-element derivation"
+    },
+    {
+      "consumer": "submission/YM/Ground/Lean.lean::across_axis",
+      "supplier": "submission/YM/Ground/Lean.lean::orients",
+      "role": "Full covariance and complete matrix-element derivation"
+    },
+    {
+      "consumer": "submission/YM/Ground/Lean.lean::across_axis",
+      "supplier": "submission/YM/Ground/Lean.lean::overtops",
+      "role": "Full covariance and complete matrix-element derivation"
+    },
+    {
+      "consumer": "submission/YM/Ground/Lean.lean::across_axis",
+      "supplier": "submission/YM/Ground/Lean.lean::rotated",
+      "role": "Full covariance and complete matrix-element derivation"
+    },
+    {
+      "consumer": "submission/YM/Ground/Lean.lean::across_axis",
+      "supplier": "submission/YM/Ground/Lean.lean::trans",
+      "role": "Full covariance and complete matrix-element derivation"
+    },
+    {
+      "consumer": "submission/YM/Ground/Lean.lean::across_axis",
+      "supplier": "submission/YM/Ground/Lean.lean::happens",
+      "role": "Full covariance and complete matrix-element derivation"
+    },
+    {
+      "consumer": "submission/YM/Ground/Lean.lean::rays",
+      "supplier": "submission/YM/Ground/Lean.lean::across_axis",
+      "role": "Full covariance and complete matrix-element derivation"
+    },
+    {
+      "consumer": "submission/YM/Ground/Lean.lean::rays",
+      "supplier": "submission/YM/Ground/Lean.lean::overtops",
+      "role": "Full covariance and complete matrix-element derivation"
+    },
+    {
+      "consumer": "submission/YM/Ground/Lean.lean::rays",
+      "supplier": "submission/YM/Ground/Lean.lean::going",
+      "role": "Full covariance and complete matrix-element derivation"
+    },
+    {
+      "consumer": "submission/YM/Ground/Lean.lean::inert",
+      "supplier": "submission/YM/Ground/Lean.lean::rays",
+      "role": "Full covariance and complete matrix-element derivation"
+    },
+    {
+      "consumer": "submission/YM/Ground/Lean.lean::trans",
+      "supplier": "submission/YM/Euclid/Stress.lean::Oriented",
+      "role": "All orthogonal matrices with actual quotient-label action"
+    },
+    {
+      "consumer": "submission/YM/Ground/Lean.lean::rotate",
+      "supplier": "submission/YM/Euclid/Stress.lean::label",
+      "role": "Full original field-label transport"
+    },
+    {
+      "consumer": "submission/YM/Ground/Lean.lean::columns",
+      "supplier": "submission/YM/Space/Orthogonal.lean::Ortho",
+      "role": "Actual source orthogonal matrix type"
+    },
+    {
+      "consumer": "submission/YM/Ground/Lean.lean::going",
+      "supplier": "submission/YM/Heat/Lift.lean::SEP",
+      "role": "Original full transverse displacement"
+    },
+    {
+      "consumer": "submission/YM/Ground/Lean.lean::settles",
+      "supplier": "submission/YM/Heat/Lift.lean::SEP",
+      "role": "Original full transverse displacement"
+    },
+    {
+      "consumer": "submission/YM/Ground/Lean.lean::overtops",
+      "supplier": "submission/YM/Heat/Lift.lean::SEP",
+      "role": "Original full transverse displacement"
+    },
+    {
+      "consumer": "submission/YM/Ground/Lean.lean::overtops",
+      "supplier": "submission/YM/OS/Core.lean::emerges",
+      "role": "Original heat limit separately reconstructed in whole-word train unit"
+    },
+    {
+      "consumer": "submission/YM/Ground/Lean.lean::rays",
+      "supplier": "submission/YM/OS/Core.lean::emerges",
+      "role": "Original heat limit separately reconstructed in whole-word train unit"
+    },
+    {
+      "consumer": "submission/YM/Ground/Lean.lean::inert",
+      "supplier": "submission/YM/OS/Core.lean::ground",
+      "role": "Whole heat-fixed subspace, with no dimension assumption"
+    },
+    {
+      "consumer": "submission/YM/Ground/Lean.lean::inert",
+      "supplier": "submission/YM/Hilbert/Kolmogorov.lean::by_bud",
+      "role": "Extends equality of bounded maps from all complete positive words"
+    },
+    {
+      "consumer": "submission/YM/Ground/Compress.lean::Steady",
+      "supplier": "submission/YM/Phase/Mixture.lean::D",
+      "role": "Original chamber heat-fixed space"
+    },
+    {
+      "consumer": "submission/YM/Bid/Market.lean::Looms",
+      "supplier": "submission/YM/Bid/Phase.lean::B01",
+      "role": "Abstract B01 argument consumed by Looms; concrete binding recorded at Assembly.vacuum"
+    },
+    {
+      "consumer": "submission/YM/Bid/Market.lean::Looms",
+      "supplier": "submission/YM/Bid/Phase.lean::Seats",
+      "role": "Abstract Seats argument consumed by Looms; concrete binding recorded at Assembly.vacuum"
+    },
+    {
+      "consumer": "submission/YM/Bid/Market.lean::Looms",
+      "supplier": "submission/YM/Ground/Lean.lean::inert",
+      "role": "Supplies Steady from hierarchy and full covariance"
+    },
+    {
+      "consumer": "submission/YM/Bid/Market.lean::Looms",
+      "supplier": "submission/YM/Bid/Phase.lean::B02",
+      "role": "Explicit remaining norm regularity and derivative supplier"
+    },
+    {
+      "consumer": "submission/YM/Next/PHASE/Assembly.lean::vacuum",
+      "supplier": "submission/YM/Bid/Market.lean::Looms",
+      "role": "Actual B-series assembly with original concrete answers"
+    },
+    {
+      "consumer": "submission/YM/Next/PHASE/Assembly.lean::material",
+      "supplier": "submission/YM/Org/Phase.lean::cleanse",
+      "role": "Actual whole-phase constructor after local inputs"
+    },
+    {
+      "consumer": "submission/YM/Org/Phase.lean::cleanse",
+      "supplier": "submission/YM/Ground/Lean.lean::inert",
+      "role": "Same unselected Steady inside phase selection"
+    },
+    {
+      "consumer": "submission/YM/Org/Phase.lean::cleanse",
+      "supplier": "submission/YM/OS/Dynamics.lean::realization",
+      "role": "Original chamber realization retained as upstream contract"
+    },
+    {
+      "consumer": "submission/YM/Next/PHASE/Assembly.lean::vacuum",
+      "supplier": "submission/YM/Next/PHASE/Seats.lean::seats",
+      "role": "Literal concrete argument passed to Bid.Looms in the original active assembly"
+    },
+    {
+      "consumer": "submission/YM/Next/PHASE/Assembly.lean::vacuum",
+      "supplier": "submission/YM/Work/B01.lean::answer",
+      "role": "Literal concrete argument passed to Bid.Looms in the original active assembly"
+    }
+  ]
+}

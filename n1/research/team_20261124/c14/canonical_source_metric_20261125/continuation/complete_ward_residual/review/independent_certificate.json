@@ -1,0 +1,18 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/milestone_route_audit",
+  "period": 6,
+  "separation": 2,
+  "full_original_volume": 1296,
+  "full_original_links": 5184,
+  "full_original_Majorana_dimension": 15552,
+  "background": "full noncommuting rational SU(2), quaternion entries with denominator 3",
+  "independent_fundamental_force_components": 24,
+  "complete_link_derivative_entries_checked": 13824,
+  "exact_complete_link_derivative_norm_one_rank_eight_checks": 24,
+  "local_gauge_covariance_full_linear_and_cubic_spinor_checks": 16,
+  "nonzero_cubic_spinor_polynomials": 8,
+  "exact_observed_full_row_norm_upper_bound_checks": 32,
+  "all_original_spinor_positions_and_seam_signs_retained": true,
+  "analytic_derivative_inequality_proved_by_finite_replay": false,
+  "compact_gauge_integral_or_physical_Ward_root_executed": false
+}

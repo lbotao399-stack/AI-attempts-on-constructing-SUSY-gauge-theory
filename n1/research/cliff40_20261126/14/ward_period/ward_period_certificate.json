@@ -1,0 +1,315 @@
+{
+  "all_six_channels": {
+    "c1_star": {
+      "lower_exact": "-496425525803171495333004877166773/2596148429267413814265248164610048",
+      "outward_decimal_display": "[-0.1912161570605012789984487696230387909, 0.1905714625598756624219557740725693423]",
+      "upper_exact": "494751803188014961125338102891071/2596148429267413814265248164610048"
+    },
+    "c2_star": {
+      "lower_exact": "846733941453881965845949019385005/20282409603651670423947251286016",
+      "outward_decimal_display": "[41.74720647104153377778286015222029167, 42.4810476019105367257357085494541527]",
+      "upper_exact": "215404501963543508383351628592973/5070602400912917605986812821504"
+    },
+    "s1_star": {
+      "lower_exact": "-330263110391594289259303931023755/20282409603651670423947251286016",
+      "outward_decimal_display": "[-16.28322851403875135665409662510683658, 19.12881379434071338887954837720145021]",
+      "upper_exact": "775956873217601268974894533165913/40564819207303340847894502572032"
+    },
+    "s2_star": {
+      "lower_exact": "-387434240244647756024590268390937/40564819207303340847894502572032",
+      "outward_decimal_display": "[-9.550991421031493473080264606331778525, 8.920356954111838213322808582171665535]",
+      "upper_exact": "723705334216315642047711072481029/81129638414606681695789005144064"
+    },
+    "tau1_star": {
+      "lower_exact": "-257032242067703293671078333278169/1267650600228229401496703205376",
+      "outward_decimal_display": "[-202.7626871485146513852551797123514014, -179.8274801063199260534732259204308988]",
+      "upper_exact": "-911833652377225744843866662972065/5070602400912917605986812821504"
+    },
+    "tau2_star": {
+      "lower_exact": "-933186171352943814339256632780995/162259276829213363391578010288128",
+      "outward_decimal_display": "[-5.751203811509480408670240408644189355, 6.072161183980587035465647338457287902]",
+      "upper_exact": "492632241251555024426985678486999/81129638414606681695789005144064"
+    }
+  },
+  "all_six_first_mass_derivatives": {
+    "c1_star": {
+      "lower_exact": "-1174751234273241779653346926819527/20282409603651670423947251286016",
+      "outward_decimal_display": "[-57.91970762989315117359596950899521548, -38.95511887390557586002978994976017138]",
+      "upper_exact": "-395051838579747448385093406138033/10141204801825835211973625643008"
+    },
+    "c2_star": {
+      "lower_exact": "-725196037009513377351949420327511/10141204801825835211973625643008",
+      "outward_decimal_display": "[-71.5098502772518877355460751000844341, -13.74990145221156854611354702114457468]",
+      "upper_exact": "-1115524533054399870303927173692779/81129638414606681695789005144064"
+    },
+    "s1_star": {
+      "lower_exact": "-440542895007296112759185560952771/316912650057057350374175801344",
+      "outward_decimal_display": "[-1390.108267776563094804261059333623527, 1387.279998541302151664999907855404743]",
+      "upper_exact": "219823290354437360139357102257105/158456325028528675187087900672"
+    },
+    "s2_star": {
+      "lower_exact": "-791273236443933206568000828575543/316912650057057350374175801344",
+      "outward_decimal_display": "[-2496.81808631328343061296132536644771, -1584.998948990476402447348194409427992]",
+      "upper_exact": "-1004612434524445083674611224784191/633825300114114700748351602688"
+    },
+    "tau1_star": {
+      "lower_exact": "-914716816731005593794371199536377/1267650600228229401496703205376",
+      "outward_decimal_display": "[-721.5843360673034293868788367144869623, 1106.822845338746827125206811422380306]",
+      "upper_exact": "350766161059994783551976243783061/316912650057057350374175801344"
+    },
+    "tau2_star": {
+      "lower_exact": "1097739062034257621934888638558233/1267650600228229401496703205376",
+      "outward_decimal_display": "[865.9634301728089006138728804123392721, 1470.334187685389457387492200852464788]",
+      "upper_exact": "465967503888867512136626659303615/316912650057057350374175801344"
+    }
+  },
+  "arithmetic": {
+    "interval_decimal_precision": 32,
+    "interval_endpoints": "exact dyadic fractions; decimal text is display only",
+    "mass_domain_exact": [
+      "-1/2592",
+      "1/2592"
+    ],
+    "mass_domain_method": "one interval, analytic first derivatives, no mass samples",
+    "pi": "inherited rational Machin alternating-tail enclosure",
+    "trigonometry": "inherited degree-63 Taylor enclosure with 4^64/64! remainder"
+  },
+  "endpoint_value_replays": [
+    {
+      "D_star": {
+        "lower_exact": "1277457996244341472503827896786015/158456325028528675187087900672",
+        "outward_decimal_display": "[8061.89337039304890572810694799997513, 8061.893370393048905728106948111286559]",
+        "upper_exact": "1277457996244341472503827896803653/158456325028528675187087900672"
+      },
+      "H_star": {
+        "lower_exact": "-919157704613040372487145668068345/10141204801825835211973625643008",
+        "outward_decimal_display": "[-90.63594736273880084954689935367834707, -90.63594736273880084954689934886777466]",
+        "upper_exact": "-114894713076630046560893208502445/1267650600228229401496703205376"
+      },
+      "mass_exact": "-1/2592",
+      "maximum_absolute_channel": {
+        "lower_exact": "242589341071068411476094354169743/1267650600228229401496703205376",
+        "outward_decimal_display": "[191.3692471942918046377026023466357994, 191.3692471942918046377026023466357994]",
+        "upper_exact": "242589341071068411476094354169743/1267650600228229401496703205376"
+      },
+      "ward_quotient": {
+        "lower_exact": "-622661002839413011049396687562349/2658455991569831745807614120560689152",
+        "outward_decimal_display": "[-0.0002342190372208225011645403798692519112, -0.0002342190372208225011645403798535864271]",
+        "upper_exact": "-622661002839413011049396687520703/2658455991569831745807614120560689152"
+      }
+    },
+    {
+      "D_star": {
+        "lower_exact": "319124908527626358304718618359805/39614081257132168796771975168",
+        "outward_decimal_display": "[8055.84525502962939838905694714393545, 8055.845255029629398389056947254262381]",
+        "upper_exact": "638249817055252716609437236728351/79228162514264337593543950336"
+      },
+      "H_star": {
+        "lower_exact": "1206002288981014650096819895391633/20282409603651670423947251286016",
+        "outward_decimal_display": "[59.46050358651096799450043318874374013, 59.46050358651096799450043318987920679]",
+        "upper_exact": "1206002288981014650096819895414663/20282409603651670423947251286016"
+      },
+      "mass_exact": "0",
+      "maximum_absolute_channel": {
+        "lower_exact": "969983594503076640401717199188243/5070602400912917605986812821504",
+        "outward_decimal_display": "[191.2955341023069723181352983417034296, 191.2955341023069723181352983417034296]",
+        "upper_exact": "969983594503076640401717199188243/5070602400912917605986812821504"
+      },
+      "ward_quotient": {
+        "lower_exact": "204397561409714850854025156775097/1329227995784915872903807060280344576",
+        "outward_decimal_display": "[0.0001537716344057416983657474961237391287, 0.0001537716344057416983657474961287819055]",
+        "upper_exact": "25549695176214356356753144597725/166153499473114484112975882535043072"
+      }
+    },
+    {
+      "D_star": {
+        "lower_exact": "1275476322734678569986856310405457/158456325028528675187087900672",
+        "outward_decimal_display": "[8049.387252323567491611529523125895113, 8049.38725232356749161152952323875902]",
+        "upper_exact": "1275476322734678569986856310423341/158456325028528675187087900672"
+      },
+      "H_star": {
+        "lower_exact": "1061102926026899013552574015930555/5070602400912917605986812821504",
+        "outward_decimal_display": "[209.2656536895609708958909045437143645, 209.2656536895609708958909045541492194]",
+        "upper_exact": "530551463013449506776287007991733/2535301200456458802993406410752"
+      },
+      "mass_exact": "1/2592",
+      "maximum_absolute_channel": {
+        "lower_exact": "242400883749371238486470693605731/1267650600228229401496703205376",
+        "outward_decimal_display": "[191.2205805809022453242551747361830976, 191.2205805809022453242551747361830976]",
+        "upper_exact": "242400883749371238486470693605731/1267650600228229401496703205376"
+      },
+      "ward_quotient": {
+        "lower_exact": "719935145167157899292614532937067/1329227995784915872903807060280344576",
+        "outward_decimal_display": "[0.0005416190055055472592607681453017085028, 0.0005416190055055472592607681453363112949]",
+        "upper_exact": "359967572583578949646307266491531/664613997892457936451903530140172288"
+      }
+    }
+  ],
+  "exact_interface_results": {
+    "admitted_H_mass_derivative_lower_bound": "1182967/5",
+    "admitted_actual_D_lower_bound": "1493079/200",
+    "admitted_actual_slope_lower_bound": "79309527025/174569703882",
+    "admitted_negative_endpoint_upper_bound": "-9879/200",
+    "admitted_zero_endpoint_lower_bound": "3679/200",
+    "bare_lifted_gap_lower_bound": "1/2592",
+    "bare_lifted_inverse_upper_bound": 2592,
+    "canonical_integration_constant": {
+      "base": "20735/2591",
+      "exponent": 31850496
+    },
+    "canonical_mass_derivative_factor": "1925712583852032/53724385",
+    "complete_derivative_budget_after_rescaling": "1/2",
+    "complete_value_budget_after_rescaling": "1/40",
+    "coupling_centered_action_bound": 31850496,
+    "derivative_error": "6558/5",
+    "excluded_chart_rational_upper_bound": "1/6291456",
+    "leading_root_absolute_lower_bound": "59/548518",
+    "leading_slope_lower_bound": "829244893/1781237400",
+    "maximum_source_rescaling_integer": 254803968,
+    "negative_controls": {
+      "N42_four_divisibility": "rejected",
+      "N48_direct_small_chart_admission": "rejected",
+      "incorrect_3V_over_2_coupling_range": "rejected on 96 center plaquette parity checks",
+      "missing_source_normalization_derivative": "rejected by exact derivative -1",
+      "source_only_contact_omission": "rejected by exact derivative 1"
+    },
+    "root_displacement_bound": "8121/47318680",
+    "root_lipschitz_per_scaled_channel_error": "4061/1182967",
+    "value_error": "8121/200"
+  },
+  "full_spin_trace_counts": {
+    "c1_star": 6,
+    "c2_star": 18,
+    "s1_star": 18,
+    "s2_star": 6,
+    "tau1_star": 9,
+    "tau2_star": 3
+  },
+  "grid": {
+    "multiplicity_histogram": {
+      "1": 2,
+      "12": 69,
+      "24": 1012,
+      "3": 2,
+      "48": 1771,
+      "6": 46,
+      "8": 23
+    },
+    "nonzero_representatives": 2924,
+    "period": 48,
+    "representatives_including_zero": 2925,
+    "separation": 16,
+    "sum_of_exact_signed_permutation_multiplicities": 110592,
+    "temporal_evaluation_slices": [
+      15,
+      16,
+      17
+    ],
+    "temporal_sum": "exact periodic boson and antiperiodic Wilson pole sums; both finite images retained"
+  },
+  "human_operator": "Li Botao",
+  "input_main": "aac65b7e7e20d09d761487254c62fb962c06301c",
+  "issue": 148,
+  "mass_interval_results": {
+    "D_star": {
+      "lower_exact": "594697192191952203719478900532321/79228162514264337593543950336",
+      "outward_decimal_display": "[7506.133845838999188200345221423925335, 8614.728545285075221916709193322905345]",
+      "upper_exact": "682529113202117944753426683310407/79228162514264337593543950336"
+    },
+    "H_star": {
+      "lower_exact": "-38125954267920842825709682394099/19807040628566084398385987584",
+      "outward_decimal_display": "[-1924.868786957243809641617973854148488, 2046.598392264423526446672270124432522]",
+      "upper_exact": "1297185840190062884062432183916469/633825300114114700748351602688"
+    },
+    "channel_cap": {
+      "lower_exact": "257032242067703293671078333278169/1267650600228229401496703205376",
+      "outward_decimal_display": "[202.7626871485146513852551797123514014, 202.7626871485146513852551797123514014]",
+      "upper_exact": "257032242067703293671078333278169/1267650600228229401496703205376"
+    },
+    "dD_star": {
+      "lower_exact": "-1231034766823251099388948609760455/19807040628566084398385987584",
+      "outward_decimal_display": "[-62151.37283294253143337113389412331251, 28794.36017928823947517434849738529645]",
+      "upper_exact": "1140662123889455122932747077402709/39614081257132168796771975168"
+    },
+    "dH_star": {
+      "lower_exact": "1178051346543388768293507902114963/4951760157141521099596496896",
+      "outward_decimal_display": "[237905.5748175486823654717958466815856, 548517.5484024887586842894865936527335]",
+      "upper_exact": "679031835418097410372786835014049/1237940039285380274899124224"
+    },
+    "derivative_cap": {
+      "lower_exact": "791273236443933206568000828575543/316912650057057350374175801344",
+      "outward_decimal_display": "[2496.81808631328343061296132536644771, 2496.81808631328343061296132536644771]",
+      "upper_exact": "791273236443933206568000828575543/316912650057057350374175801344"
+    }
+  },
+  "packet_files": {
+    "source_registry.json": {
+      "bytes": 12387,
+      "git_blob": "cfd56d2d2a0effd6b80e8db2be917c6bfdcffe66",
+      "sha256": "9de3f35105edccef00d6be75c9fa0539c00b677b9169477409af51cc55818e37"
+    },
+    "verify_ward_period.py": {
+      "bytes": 18904,
+      "git_blob": "a2ed6250c0c67e35505beee2086d3206b9bcc5dd",
+      "sha256": "4d6321ade129637a46ff21a5120f6c02bdd479cd8e7290e99167f15b02c87446"
+    },
+    "ward_period_conditioning.md": {
+      "bytes": 29551,
+      "git_blob": "66b037def6b842bd9be252cda2fd65161324dc80",
+      "sha256": "4bd79e9daf0cf210f93b95e10a1e71c21120c58400b60e380354bcc67f31eacf"
+    }
+  },
+  "runtime": {
+    "mpmath": "1.3.0",
+    "python": "3.12.14",
+    "sympy": "1.14.0"
+  },
+  "schema": "cliff40-14-ward-period-1",
+  "scientific_author": "ChatGPT, GPT-6 Astra Pro, terminal_normalization agent",
+  "scope": {
+    "actual_compact_positive_coupling_comparison_computed": false,
+    "calendar_fits_proved": false,
+    "complete_blocked_history_admission_proved": false,
+    "complete_susy_restoration_proved": false,
+    "finite_reference_expression_certified": true,
+    "lean_build_performed": false,
+    "official_score_change": 0,
+    "period_divisibility_only": true,
+    "positive_coupling_root": "conditional on the stated full normalized C1 intake; PR81 analytic claim is a separate input",
+    "quantitative_positive_coupling_threshold": null,
+    "small_chart_direct_use": "excluded for the leading N48 root in the unchanged coordinate"
+  },
+  "spatial_zero_exact_control": {
+    "channels": {
+      "c1_star": "0",
+      "c2_star": "18",
+      "s1_star": "0",
+      "s2_star": "0",
+      "tau1_star": "0",
+      "tau2_star": "0"
+    },
+    "deletion_control": "rejected: c2_star, derivative c1_star and derivative s2_star would change",
+    "first_mass_derivatives": {
+      "c1_star": "-48",
+      "c2_star": "-18",
+      "s1_star": "0",
+      "s2_star": "-864",
+      "tau1_star": "0",
+      "tau2_star": "576"
+    },
+    "mass": "0"
+  },
+  "task": "cliff40-14",
+  "upstream_files": {
+    "upstream/guo_n42_uniqueness/vendor/ward_finite_tree_interval.py": {
+      "bytes": 6763,
+      "git_blob": "9c7962c316e36d885f130d6bd80a36193ad1cb82",
+      "sha256": "2db5d2914dcf66a6be847b347bba0c76a53e8574011753a272a500797817095a"
+    },
+    "upstream/guo_n42_uniqueness/verify_n42_uniqueness.py": {
+      "bytes": 8721,
+      "git_blob": "cb6e313f7d06dd0ba8201cb1a57244a0cedb466c",
+      "sha256": "7ac659b1a669d87e3d0ad559e428ea1fd4af95f8841bdcbdd0206a34e9d1dee6"
+    }
+  }
+}

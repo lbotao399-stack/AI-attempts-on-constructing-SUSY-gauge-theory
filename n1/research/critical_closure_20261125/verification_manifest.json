@@ -1,0 +1,234 @@
+{
+  "schema_version": 1,
+  "task_issue": 69,
+  "date": "2026-11-25",
+  "timezone": "Asia/Shanghai",
+  "input_commit": "a573a6a4aab8412655530317e6e4fae2dac7e617",
+  "environment": {
+    "python": "3.12.14",
+    "implementation": "CPython",
+    "sympy": "1.14.0",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41"
+  },
+  "commands": [
+    {
+      "command": [
+        "python3",
+        "-I",
+        "-B",
+        "n1/research/critical_closure_20261125/gap/verify_all_compact_gap.py"
+      ],
+      "python_executable": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "exit_code": 0,
+      "stdout": "PASS: 81 root paths, 80 tree edges, 6561 exact matrix identities;\nshifted tree inertia (80 positive, 1 negative, 0 zero); cell gap 1/108.\nCertificate SHA-256: 8c095c0ea3d13c04bb480b618931dad698b133ce36d216604ec7be2842eb7b9d\n",
+      "stderr": "",
+      "wall_seconds": 0.052096
+    },
+    {
+      "command": [
+        "python3",
+        "-I",
+        "-B",
+        "n1/research/critical_closure_20261125/closure/verify_tree_gap_independently.py"
+      ],
+      "python_executable": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "exit_code": 0,
+      "stdout": "PASS independent dense rational LDL: all 80 zero-mean pivots positive;\nall 6400 reconstruction entries verified; tree-plus-average gap > 1/108.\n",
+      "stderr": "",
+      "wall_seconds": 1.346857
+    },
+    {
+      "command": [
+        "python3",
+        "-I",
+        "-B",
+        "n1/research/critical_closure_20261125/closure/verify_wilson_cell_gap.py"
+      ],
+      "python_executable": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "exit_code": 0,
+      "stdout": "{\"arithmetic\": \"Python integers and fractions.Fraction\", \"cell_laplacian_eigenvalue_multiplicities\": {\"0\": 1, \"1\": 6, \"1/2\": 4, \"2\": 13, \"3\": 10, \"3/2\": 8, \"4\": 6, \"5\": 4, \"5/2\": 12, \"6\": 1, \"7/2\": 12, \"9/2\": 4}, \"claim\": \"Exact finite algebra for the complete first Wilson cell gap\", \"eigenvector_equations\": 6561, \"exact_nonabelian_plaquette_swaps\": 324, \"internal_edges\": 216, \"inverse_bound_from_neumann_series\": \"985908/146849\", \"maximizing_sites\": [[1, 1, 2, 2]], \"maximum_twice_curvature_coefficient\": 20, \"orthogonality_checks\": 6561, \"passed\": true, \"reduced_row_budget_table\": [[8, 13, 14], [12, 18, 20], [12, 17, 18]], \"row_budgets_checked\": 81, \"schema_version\": 1, \"scientific_input\": \"a573a6a4aab8412655530317e6e4fae2dac7e617\", \"task_issue\": 69, \"tensor_modes\": 81, \"uniformity_source\": \"The written quadratic-form and resolvent proof; not finite sampling\", \"weighted_complex_operator_majorant\": \"24907/246477\"}\n",
+      "stderr": "",
+      "wall_seconds": 0.09987
+    },
+    {
+      "command": [
+        "python3",
+        "-I",
+        "-B",
+        "n1/research/critical_closure_20261125/mass/verify_mass_precision.py"
+      ],
+      "python_executable": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "exit_code": 0,
+      "stdout": "{\n  \"arithmetic\": \"fractions.Fraction; exact integer Grassmann masks\",\n  \"counterterm_assertions\": 44,\n  \"full_source_cases\": [\n    {\n      \"b\": 9,\n      \"complete_output_coefficients\": 625,\n      \"integrand_coefficients\": 28561,\n      \"m\": \"0\",\n      \"resonance\": false\n    },\n    {\n      \"b\": 9,\n      \"complete_output_coefficients\": 1296,\n      \"integrand_coefficients\": 38416,\n      \"m\": \"1/29\",\n      \"resonance\": false\n    },\n    {\n      \"b\": 9,\n      \"complete_output_coefficients\": 1296,\n      \"integrand_coefficients\": 38416,\n      \"m\": \"-1/41\",\n      \"resonance\": false\n    },\n    {\n      \"b\": 9,\n      \"complete_output_coefficients\": 625,\n      \"integrand_coefficients\": 28561,\n      \"m\": \"-1/4\",\n      \"resonance\": true\n    },\n    {\n      \"b\": 81,\n      \"complete_output_coefficients\": 625,\n      \"integrand_coefficients\": 28561,\n      \"m\": \"-1/40\",\n      \"resonance\": true\n    },\n    {\n      \"b\": 6561,\n      \"complete_output_coefficients\": 625,\n      \"integrand_coefficients\": 28561,\n      \"m\": \"-1/3280\",\n      \"resonance\": true\n    }\n  ],\n  \"mass_map_assertions\": 420,\n  \"scope\": \"finite identities only; no interacting trajectory certified\",\n  \"status\": \"PASS\"\n}\n",
+      "stderr": "",
+      "wall_seconds": 0.763973
+    },
+    {
+      "command": [
+        "python3",
+        "-I",
+        "-B",
+        "n1/research/critical_closure_20261125/sources/verify_smooth_spectator.py"
+      ],
+      "python_executable": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "exit_code": 0,
+      "stdout": "{\"claims_excluded\": [\"uniform signed partition ratio\", \"continuum limit\", \"milestone completion\"], \"exact_symbolic_identities\": 7, \"rational_controls\": 576, \"sharp_error_constant\": \"((sqrt(5)-1)/2)^(5/2)\", \"status\": \"passed\"}\n",
+      "stderr": "",
+      "wall_seconds": 0.511348
+    },
+    {
+      "command": [
+        "python3",
+        "-I",
+        "-B",
+        "n1/milestones/manage.py",
+        "check"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"valid\": true, \"milestones\": 75, \"total_points\": 100, \"route_scores\": {\"native_original\": 25, \"native_corners\": 26, \"wilson_majorana\": 40}, \"main_only_route_scores\": {\"native_original\": 20, \"native_corners\": 21, \"wilson_majorana\": 0}, \"headline\": 40, \"cross_route_coverage\": 40}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python3",
+        "-I",
+        "-B",
+        "coordination/manage.py",
+        "check"
+      ],
+      "exit_code": 0,
+      "stdout": "Coordination check passed: 11 tasks, 12 PR snapshots, pinned assessment intact. No scientific proof certification.\n",
+      "stderr": ""
+    }
+  ],
+  "files": [
+    {
+      "path": "n1/research/critical_closure_20261125/README.md",
+      "bytes": 7013,
+      "sha256": "c6f89b38b459b81a3ff234c73a4133325301681b1b3480c2bc783b2e6e5e5cd7",
+      "git_blob_sha": "e315f35e7c60bdd81b76a50a2692b19c86de8db1"
+    },
+    {
+      "path": "n1/research/critical_closure_20261125/closure/all_compact_gap_review.md",
+      "bytes": 4509,
+      "sha256": "6b65c17291e82f7f66df9870eb1bb007ddde43fd79836f37527516fe5a5c6a36",
+      "git_blob_sha": "e7a4d213655a8b8ed83f8947c42ed9c959ef96f4"
+    },
+    {
+      "path": "n1/research/critical_closure_20261125/closure/all_depth_reference_gap.md",
+      "bytes": 9409,
+      "sha256": "275e90eb81ac1822cfe070b1492b798689063d8ba2a15f3e2e3dabcc3b9de574",
+      "git_blob_sha": "f0ca29919a933c17dd364b3a98937a436b1c154b"
+    },
+    {
+      "path": "n1/research/critical_closure_20261125/closure/verify_tree_gap_independently.py",
+      "bytes": 1611,
+      "sha256": "c863a85b0e228b8acc660ff66eb4912fda699af8eb93a6739f75f04c914cfa49",
+      "git_blob_sha": "e513e647c7155f1d84e8ac7576eb5588b652771e"
+    },
+    {
+      "path": "n1/research/critical_closure_20261125/closure/verify_wilson_cell_gap.py",
+      "bytes": 6182,
+      "sha256": "f9ee504c5a24983dfec410849c531a17d727f08749d382147429ee0c71c7ce83",
+      "git_blob_sha": "ee7a5f84172399df7f30f3f6fc069469cbc35d85"
+    },
+    {
+      "path": "n1/research/critical_closure_20261125/closure/wilson_cell_gap.md",
+      "bytes": 12310,
+      "sha256": "6df49a5612d3bf544deee33e3a074fdde6debe294c3b7b9369391d5e8e814b60",
+      "git_blob_sha": "3cfb5d73454e6858d271dec54a02577e460ad6fa"
+    },
+    {
+      "path": "n1/research/critical_closure_20261125/closure/wilson_cell_gap_certificate.json",
+      "bytes": 1144,
+      "sha256": "2f13ead943a796ee93878fb847998c9b01234028064553264d362dd061f438f6",
+      "git_blob_sha": "b4b4a9db1d56a66963622228f983d8b7ded4083b"
+    },
+    {
+      "path": "n1/research/critical_closure_20261125/gap/all_compact_cell_gap.md",
+      "bytes": 9861,
+      "sha256": "3460c7a2b71ac2a75f1ffb1ca31070518360871cab4ac9f9180487ae78b867f2",
+      "git_blob_sha": "ff291e441416672ec4dea1d42301fc8ae18b6c9c"
+    },
+    {
+      "path": "n1/research/critical_closure_20261125/gap/all_compact_gap_certificate.json",
+      "bytes": 3208,
+      "sha256": "8c095c0ea3d13c04bb480b618931dad698b133ce36d216604ec7be2842eb7b9d",
+      "git_blob_sha": "847df1505b1cc6b58a956724838142b72e6f3fa2"
+    },
+    {
+      "path": "n1/research/critical_closure_20261125/gap/verify_all_compact_gap.py",
+      "bytes": 7236,
+      "sha256": "da96d34fce0ca3cd7729a90e392f823cf3208836ab8ba471eb1de5fa983693d8",
+      "git_blob_sha": "966554ea8191c79a5f311bfee5d68298092ee43b"
+    },
+    {
+      "path": "n1/research/critical_closure_20261125/mass/critical_mass_precision.md",
+      "bytes": 18046,
+      "sha256": "a0a242ccbb067401660402f10302a0607e5e78a82aee98e257ae3fe7c0e870bc",
+      "git_blob_sha": "98950081d0b53f4c50cd5677eaefac7e3b779cb5"
+    },
+    {
+      "path": "n1/research/critical_closure_20261125/mass/reference_gap_independent_review.md",
+      "bytes": 9296,
+      "sha256": "c08b38cc7b1f470769c41121649f577a31f50959981cf9732e7430808492a039",
+      "git_blob_sha": "5d1b26372ba1620457e461fec348a9a4060b8229"
+    },
+    {
+      "path": "n1/research/critical_closure_20261125/mass/verification_result.json",
+      "bytes": 1180,
+      "sha256": "bb7470bff9dc25dde1bbc9d7bb031cb340eb79c7c4a78f6d9116f8069671ff14",
+      "git_blob_sha": "fe2f3cbb448e615e134bdc7245e014d1672f211c"
+    },
+    {
+      "path": "n1/research/critical_closure_20261125/mass/verify_mass_precision.py",
+      "bytes": 6947,
+      "sha256": "8f0493eb5f9160392906cf3acde4e7714f5fa64038952e40402e6fa425ed22d2",
+      "git_blob_sha": "3aa6e39db5ac973433d6d0e4d688f31de9a3d138"
+    },
+    {
+      "path": "n1/research/critical_closure_20261125/review/source_and_locality_review.md",
+      "bytes": 4621,
+      "sha256": "f872994cca6e59fa48a1705a543d3fc900d1e0a7c61f0d254282b0085695e489",
+      "git_blob_sha": "5f1bfc22cd415cf124a80869d550fb38697ed873"
+    },
+    {
+      "path": "n1/research/critical_closure_20261125/sources/final_scope_review.md",
+      "bytes": 7913,
+      "sha256": "c29e10a34a83329e78770bd7175ed88d42659a7d167c6e85b40b9f85de77454a",
+      "git_blob_sha": "2bab97bd79939c355782366ebb3086c4a58ec940"
+    },
+    {
+      "path": "n1/research/critical_closure_20261125/sources/first_block_independent_review.md",
+      "bytes": 5221,
+      "sha256": "02b71591856b4ff4a1af66ac391f217340b42a57f7daa5a0422d71c985fe9001",
+      "git_blob_sha": "cdc30de8e947663bb2eb522d62458258a20437fc"
+    },
+    {
+      "path": "n1/research/critical_closure_20261125/sources/mass_independent_review.md",
+      "bytes": 5564,
+      "sha256": "56b7fd98259ae6d945c28ccbd786349106e3b50ed300a69e92bfabc52b96c261",
+      "git_blob_sha": "e9b924d8e195e927fe2485c7cc96338dad076665"
+    },
+    {
+      "path": "n1/research/critical_closure_20261125/sources/smooth_spectator_normalization.md",
+      "bytes": 5478,
+      "sha256": "03b2bb1209d245b09519f5c551c553c07c54aa1a2536550d468f36e1741fd45b",
+      "git_blob_sha": "6dd528994bc30fee38a82c78aecc5400a3d213cd"
+    },
+    {
+      "path": "n1/research/critical_closure_20261125/sources/verify_smooth_spectator.py",
+      "bytes": 2412,
+      "sha256": "ee461eac9489f6c81521e559befdcfcc986e90cdac7396fbdb9f7ee95fa1c7c5",
+      "git_blob_sha": "3721cb3393e0e3ee63c6986aeb949bd9d8dd3f2d"
+    },
+    {
+      "path": "n1/research/critical_closure_20261125/work_packet.md",
+      "bytes": 4871,
+      "sha256": "8319970e4c306762d011cdf9e30cdecfcfb33a487ad636988437be735743bda4",
+      "git_blob_sha": "d3897582d5ab41af7b7aad80f3572b228a5e265b"
+    }
+  ],
+  "self_hash_excluded": true,
+  "scope": "Exact finite algebra and metadata checks. Analytic gauge/depth/volume uniformities follow from the cited written proofs; no critical trajectory, physical mass gap, continuum existence or milestone completion certified."
+}

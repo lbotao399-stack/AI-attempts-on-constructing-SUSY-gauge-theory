@@ -1,0 +1,2971 @@
+{
+  "schema_version": 1,
+  "task_id": "october-pure-reproduction",
+  "issue": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/112",
+  "human_operator": "Li Botao",
+  "project_input_commit": "682f6360f0271a86f725d44f710d76970e974520",
+  "source": {
+    "review_repository": "yang-mills-group/YM",
+    "review_commit": "b379615f559643d30b49fb2e05e1efb83d755fc8",
+    "review_relative_root": "submissions/openai-20261028",
+    "original_repository": "yang-mills-group/OpenAI-YM-20261028",
+    "original_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+    "mathlib_revision": "81a5d257c8e410db227a6665ed08f64fea08e997"
+  },
+  "author": "ChatGPT, GPT-6 Astra Pro, root",
+  "scope": {
+    "description": "Full local nonlinear lGap and dGap estimates on actual fields and complete color operators, true path tails, all-period tagged predictor transplantation, full roll identities, row-and-adjoint-row perturbation, gauge covariance, exact locality and scale payment for the unhit-row energy loss in Next.Fluctuations.bare.",
+    "not_claimed": [
+      "Complete transitive analytic reproduction",
+      "Lean elaboration or kernel verification by this checker",
+      "An exhaustive semantic dependency graph",
+      "A uniform constant over arbitrary block factors",
+      "Derivation here of the E01 payments, E04 maximum or E08 stitches producers"
+    ],
+    "declaration_identity": "Exact relative path, literal token, kind and line. Namespace elaboration is not performed.",
+    "status_definition": "statement_and_proof_body_read records complete direct source reading, not reproduction of all suppliers. imported_contract records the explicit unexpanded E01 answer. Supplier-edge checking is referential only.",
+    "analytic_frontier": [
+      "Concrete gauge analytic charts and imported analytic-series bounds",
+      "Funds, Deep and Attached supplies underlying the full roll identities",
+      "Transitive nonlinear branching derivative suppliers of Push.prices",
+      "The global E04 maximum and E08 Stitches producers",
+      "Work.E01.answer payments and macro-store producer"
+    ]
+  },
+  "files": [
+    {
+      "path": "submission/YM/Next/FLUCTUATIONS/Defs.lean",
+      "sha256": "cfe1b7857a889af78a26c591584a6dcfc130cf273e65e669ad7553327cd2648a",
+      "archive_path": "YM/Next/FLUCTUATIONS/Defs.lean",
+      "source_url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Next/FLUCTUATIONS/Defs.lean",
+      "declarations": [
+        {
+          "kind": "def",
+          "token": "lGap",
+          "line": 29,
+          "id": "submission/YM/Next/FLUCTUATIONS/Defs.lean::lGap",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "def",
+          "token": "dGap",
+          "line": 33,
+          "id": "submission/YM/Next/FLUCTUATIONS/Defs.lean::dGap",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "workL_gap",
+          "line": 37,
+          "id": "submission/YM/Next/FLUCTUATIONS/Defs.lean::workL_gap",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "workD_gap",
+          "line": 41,
+          "id": "submission/YM/Next/FLUCTUATIONS/Defs.lean::workD_gap",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "abbrev",
+          "token": "LogField",
+          "line": 45,
+          "id": "submission/YM/Next/FLUCTUATIONS/Defs.lean::LogField",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "def",
+          "token": "xLin",
+          "line": 48,
+          "id": "submission/YM/Next/FLUCTUATIONS/Defs.lean::xLin",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "def",
+          "token": "zLin",
+          "line": 53,
+          "id": "submission/YM/Next/FLUCTUATIONS/Defs.lean::zLin",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "def",
+          "token": "scalar",
+          "line": 57,
+          "id": "submission/YM/Next/FLUCTUATIONS/Defs.lean::scalar",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "def",
+          "token": "flatF",
+          "line": 59,
+          "id": "submission/YM/Next/FLUCTUATIONS/Defs.lean::flatF",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "def",
+          "token": "flatI",
+          "line": 62,
+          "id": "submission/YM/Next/FLUCTUATIONS/Defs.lean::flatI",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "def",
+          "token": "flatN",
+          "line": 65,
+          "id": "submission/YM/Next/FLUCTUATIONS/Defs.lean::flatN",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "def",
+          "token": "widen",
+          "line": 70,
+          "id": "submission/YM/Next/FLUCTUATIONS/Defs.lean::widen",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "widen_nonneg",
+          "line": 72,
+          "id": "submission/YM/Next/FLUCTUATIONS/Defs.lean::widen_nonneg",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "le_widen",
+          "line": 75,
+          "id": "submission/YM/Next/FLUCTUATIONS/Defs.lean::le_widen",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "widen_anti",
+          "line": 79,
+          "id": "submission/YM/Next/FLUCTUATIONS/Defs.lean::widen_anti",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "def",
+          "token": "AgreeNear",
+          "line": 85,
+          "id": "submission/YM/Next/FLUCTUATIONS/Defs.lean::AgreeNear",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "AgreeNear.shrink",
+          "line": 88,
+          "id": "submission/YM/Next/FLUCTUATIONS/Defs.lean::AgreeNear.shrink",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        }
+      ]
+    },
+    {
+      "path": "submission/YM/Next/FLUCTUATIONS/Charts.lean",
+      "sha256": "05f6a96f68377ea43df433745e0bf56e30924337aab3a4e147df00d33dd79b59",
+      "archive_path": "YM/Next/FLUCTUATIONS/Charts.lean",
+      "source_url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Next/FLUCTUATIONS/Charts.lean",
+      "declarations": [
+        {
+          "kind": "lemma",
+          "token": "chart_linear_cost",
+          "line": 23,
+          "id": "submission/YM/Next/FLUCTUATIONS/Charts.lean::chart_linear_cost",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "chart_quadratic_cost",
+          "line": 35,
+          "id": "submission/YM/Next/FLUCTUATIONS/Charts.lean::chart_quadratic_cost",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "chord_dist",
+          "line": 56,
+          "id": "submission/YM/Next/FLUCTUATIONS/Charts.lean::chord_dist",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "log_chart_cost",
+          "line": 59,
+          "id": "submission/YM/Next/FLUCTUATIONS/Charts.lean::log_chart_cost",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "chord_chart_cost",
+          "line": 77,
+          "id": "submission/YM/Next/FLUCTUATIONS/Charts.lean::chord_chart_cost",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "extend_interior",
+          "line": 89,
+          "id": "submission/YM/Next/FLUCTUATIONS/Charts.lean::extend_interior",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "adjoint_norm_sub",
+          "line": 110,
+          "id": "submission/YM/Next/FLUCTUATIONS/Charts.lean::adjoint_norm_sub",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "travel_chord",
+          "line": 126,
+          "id": "submission/YM/Next/FLUCTUATIONS/Charts.lean::travel_chord",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "abbrev",
+          "token": "quadSpace",
+          "line": 141,
+          "id": "submission/YM/Next/FLUCTUATIONS/Charts.lean::quadSpace",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "def",
+          "token": "read4",
+          "line": 143,
+          "id": "submission/YM/Next/FLUCTUATIONS/Charts.lean::read4",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "def",
+          "token": "circulation4",
+          "line": 146,
+          "id": "submission/YM/Next/FLUCTUATIONS/Charts.lean::circulation4",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "circulation_deriv",
+          "line": 148,
+          "id": "submission/YM/Next/FLUCTUATIONS/Charts.lean::circulation_deriv",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "curvature_diff_mat",
+          "line": 159,
+          "id": "submission/YM/Next/FLUCTUATIONS/Charts.lean::curvature_diff_mat",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "read4_cost",
+          "line": 167,
+          "id": "submission/YM/Next/FLUCTUATIONS/Charts.lean::read4_cost",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "def",
+          "token": "coords4",
+          "line": 182,
+          "id": "submission/YM/Next/FLUCTUATIONS/Charts.lean::coords4",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "read_coords4",
+          "line": 186,
+          "id": "submission/YM/Next/FLUCTUATIONS/Charts.lean::read_coords4",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "face_chart_cost",
+          "line": 200,
+          "id": "submission/YM/Next/FLUCTUATIONS/Charts.lean::face_chart_cost",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        }
+      ]
+    },
+    {
+      "path": "submission/YM/Next/FLUCTUATIONS/Kernel.lean",
+      "sha256": "58871d22fab7cd0bf70de12c3da8d0e102ca2d6577319256817024315a69881c",
+      "archive_path": "YM/Next/FLUCTUATIONS/Kernel.lean",
+      "source_url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Next/FLUCTUATIONS/Kernel.lean",
+      "declarations": [
+        {
+          "kind": "structure",
+          "token": "Both",
+          "line": 22,
+          "id": "submission/YM/Next/FLUCTUATIONS/Kernel.lean::Both",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "Both.mono",
+          "line": 26,
+          "id": "submission/YM/Next/FLUCTUATIONS/Kernel.lean::Both.mono",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "structure",
+          "token": "NearFlat",
+          "line": 29,
+          "id": "submission/YM/Next/FLUCTUATIONS/Kernel.lean::NearFlat",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "NearFlat.mono",
+          "line": 34,
+          "id": "submission/YM/Next/FLUCTUATIONS/Kernel.lean::NearFlat.mono",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "scalar_bound",
+          "line": 40,
+          "id": "submission/YM/Next/FLUCTUATIONS/Kernel.lean::scalar_bound",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "scalar_zero",
+          "line": 43,
+          "id": "submission/YM/Next/FLUCTUATIONS/Kernel.lean::scalar_zero",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "rated_norm_sub",
+          "line": 45,
+          "id": "submission/YM/Next/FLUCTUATIONS/Kernel.lean::rated_norm_sub",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "covered_prices",
+          "line": 61,
+          "id": "submission/YM/Next/FLUCTUATIONS/Kernel.lean::covered_prices",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "def",
+          "token": "routedTerm",
+          "line": 91,
+          "id": "submission/YM/Next/FLUCTUATIONS/Kernel.lean::routedTerm",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "def",
+          "token": "bothPrice",
+          "line": 96,
+          "id": "submission/YM/Next/FLUCTUATIONS/Kernel.lean::bothPrice",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "routed_price",
+          "line": 99,
+          "id": "submission/YM/Next/FLUCTUATIONS/Kernel.lean::routed_price",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "route_size",
+          "line": 194,
+          "id": "submission/YM/Next/FLUCTUATIONS/Kernel.lean::route_size",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "size_scaled",
+          "line": 198,
+          "id": "submission/YM/Next/FLUCTUATIONS/Kernel.lean::size_scaled",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "max_lift",
+          "line": 201,
+          "id": "submission/YM/Next/FLUCTUATIONS/Kernel.lean::max_lift",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "def",
+          "token": "elasticity",
+          "line": 205,
+          "id": "submission/YM/Next/FLUCTUATIONS/Kernel.lean::elasticity",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "elasticity_pos",
+          "line": 206,
+          "id": "submission/YM/Next/FLUCTUATIONS/Kernel.lean::elasticity_pos",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "lane_prices",
+          "line": 213,
+          "id": "submission/YM/Next/FLUCTUATIONS/Kernel.lean::lane_prices",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "mf_prices",
+          "line": 226,
+          "id": "submission/YM/Next/FLUCTUATIONS/Kernel.lean::mf_prices",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "kernel_chart_cost",
+          "line": 264,
+          "id": "submission/YM/Next/FLUCTUATIONS/Kernel.lean::kernel_chart_cost",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        }
+      ]
+    },
+    {
+      "path": "submission/YM/Next/FLUCTUATIONS/Slots.lean",
+      "sha256": "32e7183cf7a9afda57c7ab83e5b373b2aa367f78be1f023ce5b5429d87d4d5dd",
+      "archive_path": "YM/Next/FLUCTUATIONS/Slots.lean",
+      "source_url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Next/FLUCTUATIONS/Slots.lean",
+      "declarations": [
+        {
+          "kind": "lemma",
+          "token": "sum_path_cost",
+          "line": 22,
+          "id": "submission/YM/Next/FLUCTUATIONS/Slots.lean::sum_path_cost",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "shorten_summable",
+          "line": 29,
+          "id": "submission/YM/Next/FLUCTUATIONS/Slots.lean::shorten_summable",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "slot_within",
+          "line": 35,
+          "id": "submission/YM/Next/FLUCTUATIONS/Slots.lean::slot_within",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "tail_price",
+          "line": 69,
+          "id": "submission/YM/Next/FLUCTUATIONS/Slots.lean::tail_price",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "x_chart_cost",
+          "line": 83,
+          "id": "submission/YM/Next/FLUCTUATIONS/Slots.lean::x_chart_cost",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        }
+      ]
+    },
+    {
+      "path": "submission/YM/Next/FLUCTUATIONS/Prediction.lean",
+      "sha256": "ed749bb9678688e0c1d9957eb63fa327bc20e2859fc33bae7cdcdf50519afa4f",
+      "archive_path": "YM/Next/FLUCTUATIONS/Prediction.lean",
+      "source_url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Next/FLUCTUATIONS/Prediction.lean",
+      "declarations": [
+        {
+          "kind": "def",
+          "token": "frameSites",
+          "line": 27,
+          "id": "submission/YM/Next/FLUCTUATIONS/Prediction.lean::frameSites",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "def",
+          "token": "alongBond",
+          "line": 30,
+          "id": "submission/YM/Next/FLUCTUATIONS/Prediction.lean::alongBond",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "def",
+          "token": "bondShift",
+          "line": 31,
+          "id": "submission/YM/Next/FLUCTUATIONS/Prediction.lean::bondShift",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "def",
+          "token": "predSites",
+          "line": 33,
+          "id": "submission/YM/Next/FLUCTUATIONS/Prediction.lean::predSites",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "frame_eq",
+          "line": 36,
+          "id": "submission/YM/Next/FLUCTUATIONS/Prediction.lean::frame_eq",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "def",
+          "token": "predictionAt",
+          "line": 58,
+          "id": "submission/YM/Next/FLUCTUATIONS/Prediction.lean::predictionAt",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "predAt_eq",
+          "line": 62,
+          "id": "submission/YM/Next/FLUCTUATIONS/Prediction.lean::predAt_eq",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "reads_at",
+          "line": 77,
+          "id": "submission/YM/Next/FLUCTUATIONS/Prediction.lean::reads_at",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "def",
+          "token": "predReach",
+          "line": 85,
+          "id": "submission/YM/Next/FLUCTUATIONS/Prediction.lean::predReach",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "prediction_near_eq",
+          "line": 87,
+          "id": "submission/YM/Next/FLUCTUATIONS/Prediction.lean::prediction_near_eq",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "abbrev",
+          "token": "PairLogs",
+          "line": 108,
+          "id": "submission/YM/Next/FLUCTUATIONS/Prediction.lean::PairLogs",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "def",
+          "token": "zTest",
+          "line": 110,
+          "id": "submission/YM/Next/FLUCTUATIONS/Prediction.lean::zTest",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "zTest_diff",
+          "line": 117,
+          "id": "submission/YM/Next/FLUCTUATIONS/Prediction.lean::zTest_diff",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "zTest_deriv",
+          "line": 131,
+          "id": "submission/YM/Next/FLUCTUATIONS/Prediction.lean::zTest_deriv",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "zTest_zero",
+          "line": 151,
+          "id": "submission/YM/Next/FLUCTUATIONS/Prediction.lean::zTest_zero",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "fixed_z_price",
+          "line": 155,
+          "id": "submission/YM/Next/FLUCTUATIONS/Prediction.lean::fixed_z_price",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "reference_exists",
+          "line": 181,
+          "id": "submission/YM/Next/FLUCTUATIONS/Prediction.lean::reference_exists",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "transplant_z",
+          "line": 196,
+          "id": "submission/YM/Next/FLUCTUATIONS/Prediction.lean::transplant_z",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "z_chart_cost",
+          "line": 243,
+          "id": "submission/YM/Next/FLUCTUATIONS/Prediction.lean::z_chart_cost",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        }
+      ]
+    },
+    {
+      "path": "submission/YM/Next/FLUCTUATIONS/Linear.lean",
+      "sha256": "3607e693c3b13922b36d36143100be9658b28cf03a7616eed6b9fa05aeaa1607",
+      "archive_path": "YM/Next/FLUCTUATIONS/Linear.lean",
+      "source_url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Next/FLUCTUATIONS/Linear.lean",
+      "declarations": [
+        {
+          "kind": "lemma",
+          "token": "xLin_component",
+          "line": 23,
+          "id": "submission/YM/Next/FLUCTUATIONS/Linear.lean::xLin_component",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "adjoint_scalar",
+          "line": 37,
+          "id": "submission/YM/Next/FLUCTUATIONS/Linear.lean::adjoint_scalar",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "component_sum",
+          "line": 44,
+          "id": "submission/YM/Next/FLUCTUATIONS/Linear.lean::component_sum",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "scalar_zip",
+          "line": 51,
+          "id": "submission/YM/Next/FLUCTUATIONS/Linear.lean::scalar_zip",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "scalar_unzip",
+          "line": 57,
+          "id": "submission/YM/Next/FLUCTUATIONS/Linear.lean::scalar_unzip",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "scalar_unzip_zip",
+          "line": 62,
+          "id": "submission/YM/Next/FLUCTUATIONS/Linear.lean::scalar_unzip_zip",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "roll_d",
+          "line": 69,
+          "id": "submission/YM/Next/FLUCTUATIONS/Linear.lean::roll_d",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "roll_l",
+          "line": 89,
+          "id": "submission/YM/Next/FLUCTUATIONS/Linear.lean::roll_l",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        }
+      ]
+    },
+    {
+      "path": "submission/YM/Next/FLUCTUATIONS/Global.lean",
+      "sha256": "53072d07f5949897c223807dcf5619ad5ccdad0d8d6e176e8d448bb00595ad86",
+      "archive_path": "YM/Next/FLUCTUATIONS/Global.lean",
+      "source_url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Next/FLUCTUATIONS/Global.lean",
+      "declarations": [
+        {
+          "kind": "def",
+          "token": "InputCost",
+          "line": 29,
+          "id": "submission/YM/Next/FLUCTUATIONS/Global.lean::InputCost",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "InputCost.mono",
+          "line": 33,
+          "id": "submission/YM/Next/FLUCTUATIONS/Global.lean::InputCost.mono",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "unzip_cost",
+          "line": 42,
+          "id": "submission/YM/Next/FLUCTUATIONS/Global.lean::unzip_cost",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "unzip_zip_cost",
+          "line": 52,
+          "id": "submission/YM/Next/FLUCTUATIONS/Global.lean::unzip_zip_cost",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "l_three",
+          "line": 62,
+          "id": "submission/YM/Next/FLUCTUATIONS/Global.lean::l_three",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "d_three",
+          "line": 67,
+          "id": "submission/YM/Next/FLUCTUATIONS/Global.lean::d_three",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "global_chart_cost",
+          "line": 76,
+          "id": "submission/YM/Next/FLUCTUATIONS/Global.lean::global_chart_cost",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        }
+      ]
+    },
+    {
+      "path": "submission/YM/Next/FLUCTUATIONS/Covariance.lean",
+      "sha256": "29f8f42c95e962b07fb4e2db9ce7d374bc3827393873df96c05c4b1133c7df88",
+      "archive_path": "YM/Next/FLUCTUATIONS/Covariance.lean",
+      "source_url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Next/FLUCTUATIONS/Covariance.lean",
+      "declarations": [
+        {
+          "kind": "lemma",
+          "token": "slot_at_gauge",
+          "line": 20,
+          "id": "submission/YM/Next/FLUCTUATIONS/Covariance.lean::slot_at_gauge",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "shorten_gauge",
+          "line": 29,
+          "id": "submission/YM/Next/FLUCTUATIONS/Covariance.lean::shorten_gauge",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "plotted_gauge",
+          "line": 40,
+          "id": "submission/YM/Next/FLUCTUATIONS/Covariance.lean::plotted_gauge",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "def",
+          "token": "turnData",
+          "line": 51,
+          "id": "submission/YM/Next/FLUCTUATIONS/Covariance.lean::turnData",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "def",
+          "token": "Turned",
+          "line": 54,
+          "id": "submission/YM/Next/FLUCTUATIONS/Covariance.lean::Turned",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "ad_inner",
+          "line": 57,
+          "id": "submission/YM/Next/FLUCTUATIONS/Covariance.lean::ad_inner",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "Turned.flip",
+          "line": 64,
+          "id": "submission/YM/Next/FLUCTUATIONS/Covariance.lean::Turned.flip",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "Turned.roll_zip",
+          "line": 76,
+          "id": "submission/YM/Next/FLUCTUATIONS/Covariance.lean::Turned.roll_zip",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "Turned.roll_unzip",
+          "line": 81,
+          "id": "submission/YM/Next/FLUCTUATIONS/Covariance.lean::Turned.roll_unzip",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "turn_rated",
+          "line": 88,
+          "id": "submission/YM/Next/FLUCTUATIONS/Covariance.lean::turn_rated",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "turn_summed",
+          "line": 94,
+          "id": "submission/YM/Next/FLUCTUATIONS/Covariance.lean::turn_summed",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "turn_lane",
+          "line": 104,
+          "id": "submission/YM/Next/FLUCTUATIONS/Covariance.lean::turn_lane",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "turn_leap",
+          "line": 123,
+          "id": "submission/YM/Next/FLUCTUATIONS/Covariance.lean::turn_leap",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "pred_gauge",
+          "line": 145,
+          "id": "submission/YM/Next/FLUCTUATIONS/Covariance.lean::pred_gauge",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "gauge_gaps",
+          "line": 151,
+          "id": "submission/YM/Next/FLUCTUATIONS/Covariance.lean::gauge_gaps",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        }
+      ]
+    },
+    {
+      "path": "submission/YM/Next/FLUCTUATIONS/Locality.lean",
+      "sha256": "a94cf7663df16b4113956a7f64d3ee729f9a56e8501c34a5da7e55746f5982f2",
+      "archive_path": "YM/Next/FLUCTUATIONS/Locality.lean",
+      "source_url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Next/FLUCTUATIONS/Locality.lean",
+      "declarations": [
+        {
+          "kind": "lemma",
+          "token": "travel_near",
+          "line": 24,
+          "id": "submission/YM/Next/FLUCTUATIONS/Locality.lean::travel_near",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "plotted_near",
+          "line": 41,
+          "id": "submission/YM/Next/FLUCTUATIONS/Locality.lean::plotted_near",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "structure",
+          "token": "RowNear",
+          "line": 75,
+          "id": "submission/YM/Next/FLUCTUATIONS/Locality.lean::RowNear",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "RowNear.unzip_eq",
+          "line": 82,
+          "id": "submission/YM/Next/FLUCTUATIONS/Locality.lean::RowNear.unzip_eq",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "RowNear.unzip_zip_eq",
+          "line": 93,
+          "id": "submission/YM/Next/FLUCTUATIONS/Locality.lean::RowNear.unzip_zip_eq",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "lane_near",
+          "line": 103,
+          "id": "submission/YM/Next/FLUCTUATIONS/Locality.lean::lane_near",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "f_near",
+          "line": 125,
+          "id": "submission/YM/Next/FLUCTUATIONS/Locality.lean::f_near",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "local_gaps",
+          "line": 151,
+          "id": "submission/YM/Next/FLUCTUATIONS/Locality.lean::local_gaps",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        }
+      ]
+    },
+    {
+      "path": "submission/YM/Next/FLUCTUATIONS/Interior.lean",
+      "sha256": "1499eff06cdf00b7a2fdf24ad983d65350fac403d3a4114e1d91271d0c2761d0",
+      "archive_path": "YM/Next/FLUCTUATIONS/Interior.lean",
+      "source_url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Next/FLUCTUATIONS/Interior.lean",
+      "declarations": [
+        {
+          "kind": "lemma",
+          "token": "interior_cost",
+          "line": 22,
+          "id": "submission/YM/Next/FLUCTUATIONS/Interior.lean::interior_cost",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        }
+      ]
+    },
+    {
+      "path": "submission/YM/Next/FLUCTUATIONS/Scales.lean",
+      "sha256": "ea9b9940857dcd286ac4edce85a70eea67e2009754335b9eb484bca08ec977ca",
+      "archive_path": "YM/Next/FLUCTUATIONS/Scales.lean",
+      "source_url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Next/FLUCTUATIONS/Scales.lean",
+      "declarations": [
+        {
+          "kind": "lemma",
+          "token": "temp_ge",
+          "line": 20,
+          "id": "submission/YM/Next/FLUCTUATIONS/Scales.lean::temp_ge",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "radius_largeT",
+          "line": 25,
+          "id": "submission/YM/Next/FLUCTUATIONS/Scales.lean::radius_largeT",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "radius_sq_largeT_fiery",
+          "line": 31,
+          "id": "submission/YM/Next/FLUCTUATIONS/Scales.lean::radius_sq_largeT_fiery",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "tail_delay",
+          "line": 48,
+          "id": "submission/YM/Next/FLUCTUATIONS/Scales.lean::tail_delay",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "radius_tail_fiery",
+          "line": 74,
+          "id": "submission/YM/Next/FLUCTUATIONS/Scales.lean::radius_tail_fiery",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "radius_tail",
+          "line": 91,
+          "id": "submission/YM/Next/FLUCTUATIONS/Scales.lean::radius_tail",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "def",
+          "token": "stitchCost",
+          "line": 102,
+          "id": "submission/YM/Next/FLUCTUATIONS/Scales.lean::stitchCost",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "radius_stitch",
+          "line": 104,
+          "id": "submission/YM/Next/FLUCTUATIONS/Scales.lean::radius_stitch",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "radius_sq_stitch_fiery",
+          "line": 110,
+          "id": "submission/YM/Next/FLUCTUATIONS/Scales.lean::radius_sq_stitch_fiery",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "radius_stitch_errors",
+          "line": 116,
+          "id": "submission/YM/Next/FLUCTUATIONS/Scales.lean::radius_stitch_errors",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        }
+      ]
+    },
+    {
+      "path": "submission/YM/Next/FLUCTUATIONS/Bare.lean",
+      "sha256": "17b7009ed94033a5bd104160454267cd063f0370a30c78715811905d17e8e999",
+      "archive_path": "YM/Next/FLUCTUATIONS/Bare.lean",
+      "source_url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Next/FLUCTUATIONS/Bare.lean",
+      "declarations": [
+        {
+          "kind": "def",
+          "token": "loss",
+          "line": 23,
+          "id": "submission/YM/Next/FLUCTUATIONS/Bare.lean::loss",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "lower_cost",
+          "line": 25,
+          "id": "submission/YM/Next/FLUCTUATIONS/Bare.lean::lower_cost",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "delayed",
+          "line": 42,
+          "id": "submission/YM/Next/FLUCTUATIONS/Bare.lean::delayed",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "patch_unique",
+          "line": 61,
+          "id": "submission/YM/Next/FLUCTUATIONS/Bare.lean::patch_unique",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "theorem",
+          "token": "bare",
+          "line": 64,
+          "id": "submission/YM/Next/FLUCTUATIONS/Bare.lean::bare",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        }
+      ]
+    },
+    {
+      "path": "submission/YM/Work/E09/Scales.lean",
+      "sha256": "15eaa87d7b19362f9ab20f6445b037ad72dced859073624cabed3fabb7ee8836",
+      "archive_path": "YM/Work/E09/Scales.lean",
+      "source_url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Work/E09/Scales.lean",
+      "declarations": [
+        {
+          "kind": "lemma",
+          "token": "temp_pos",
+          "line": 19,
+          "id": "submission/YM/Work/E09/Scales.lean::temp_pos",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "betaF_growth",
+          "line": 21,
+          "id": "submission/YM/Work/E09/Scales.lean::betaF_growth",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "temp_ratio",
+          "line": 27,
+          "id": "submission/YM/Work/E09/Scales.lean::temp_ratio",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "radiusB_small",
+          "line": 69,
+          "id": "submission/YM/Work/E09/Scales.lean::radiusB_small",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "radiusB_shift",
+          "line": 81,
+          "id": "submission/YM/Work/E09/Scales.lean::radiusB_shift",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "temp_cost",
+          "line": 96,
+          "id": "submission/YM/Work/E09/Scales.lean::temp_cost",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "radiusB_temp",
+          "line": 103,
+          "id": "submission/YM/Work/E09/Scales.lean::radiusB_temp",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "largeT_eq",
+          "line": 114,
+          "id": "submission/YM/Work/E09/Scales.lean::largeT_eq",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "radiusB_fiery_largeT",
+          "line": 120,
+          "id": "submission/YM/Work/E09/Scales.lean::radiusB_fiery_largeT",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        }
+      ]
+    },
+    {
+      "path": "submission/YM/Pressure/Seeds.lean",
+      "sha256": "ac93d1b5bfb48b696700dd199cbf525c6a25b3db2ae806a19d6ade203b1c69c3",
+      "archive_path": "YM/Pressure/Seeds.lean",
+      "source_url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Pressure/Seeds.lean",
+      "declarations": [
+        {
+          "kind": "def",
+          "token": "radiusB",
+          "line": 22,
+          "id": "submission/YM/Pressure/Seeds.lean::radiusB",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "def",
+          "token": "betaF",
+          "line": 23,
+          "id": "submission/YM/Pressure/Seeds.lean::betaF",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "def",
+          "token": "temp",
+          "line": 25,
+          "id": "submission/YM/Pressure/Seeds.lean::temp",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "def",
+          "token": "fiery",
+          "line": 26,
+          "id": "submission/YM/Pressure/Seeds.lean::fiery",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "def",
+          "token": "largeT",
+          "line": 27,
+          "id": "submission/YM/Pressure/Seeds.lean::largeT",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "def",
+          "token": "till",
+          "line": 77,
+          "id": "submission/YM/Pressure/Seeds.lean::till",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "def",
+          "token": "talll",
+          "line": 83,
+          "id": "submission/YM/Pressure/Seeds.lean::talll",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "structure",
+          "token": "Teller",
+          "line": 89,
+          "id": "submission/YM/Pressure/Seeds.lean::Teller",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "structure",
+          "token": "Funds",
+          "line": 101,
+          "id": "submission/YM/Pressure/Seeds.lean::Funds",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "def",
+          "token": "live",
+          "line": 114,
+          "id": "submission/YM/Pressure/Seeds.lean::live",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "structure",
+          "token": "Serves",
+          "line": 120,
+          "id": "submission/YM/Pressure/Seeds.lean::Serves",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        }
+      ]
+    },
+    {
+      "path": "submission/YM/Bid/Energy.lean",
+      "sha256": "2ea9305da4f4dcba2c4b99315eeb664b15b9990ab8630d17e382779f15f8d1b6",
+      "archive_path": "YM/Bid/Energy.lean",
+      "source_url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Bid/Energy.lean",
+      "declarations": [
+        {
+          "kind": "structure",
+          "token": "Payments",
+          "line": 27,
+          "id": "submission/YM/Bid/Energy.lean::Payments",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "def",
+          "token": "E01",
+          "line": 40,
+          "id": "submission/YM/Bid/Energy.lean::E01",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "structure",
+          "token": "Anchored",
+          "line": 54,
+          "id": "submission/YM/Bid/Energy.lean::Anchored",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "structure",
+          "token": "Allowance",
+          "line": 61,
+          "id": "submission/YM/Bid/Energy.lean::Allowance",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "def",
+          "token": "E03",
+          "line": 67,
+          "id": "submission/YM/Bid/Energy.lean::E03",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "structure",
+          "token": "LaneCounts",
+          "line": 74,
+          "id": "submission/YM/Bid/Energy.lean::LaneCounts",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "structure",
+          "token": "Maximum",
+          "line": 83,
+          "id": "submission/YM/Bid/Energy.lean::Maximum",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "def",
+          "token": "E04",
+          "line": 89,
+          "id": "submission/YM/Bid/Energy.lean::E04",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "def",
+          "token": "Stitches",
+          "line": 134,
+          "id": "submission/YM/Bid/Energy.lean::Stitches",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "def",
+          "token": "E08",
+          "line": 140,
+          "id": "submission/YM/Bid/Energy.lean::E08",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "def",
+          "token": "Belly",
+          "line": 142,
+          "id": "submission/YM/Bid/Energy.lean::Belly",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "def",
+          "token": "EBare",
+          "line": 148,
+          "id": "submission/YM/Bid/Energy.lean::EBare",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        }
+      ]
+    },
+    {
+      "path": "submission/YM/Work/E03.lean",
+      "sha256": "889ef21b1a38f711769112bacf833a0473d2d34bfa966441e7d787ec2836bb22",
+      "archive_path": "YM/Work/E03.lean",
+      "source_url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Work/E03.lean",
+      "declarations": [
+        {
+          "kind": "lemma",
+          "token": "norm_rated_le",
+          "line": 21,
+          "id": "submission/YM/Work/E03.lean::norm_rated_le",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "anchored_of_terms",
+          "line": 39,
+          "id": "submission/YM/Work/E03.lean::anchored_of_terms",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "sep_step",
+          "line": 94,
+          "id": "submission/YM/Work/E03.lean::sep_step",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "sep_walk",
+          "line": 98,
+          "id": "submission/YM/Work/E03.lean::sep_walk",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "parent_step",
+          "line": 117,
+          "id": "submission/YM/Work/E03.lean::parent_step",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "stop_add_left",
+          "line": 124,
+          "id": "submission/YM/Work/E03.lean::stop_add_left",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "stop_route",
+          "line": 130,
+          "id": "submission/YM/Work/E03.lean::stop_route",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "casted_endpoint",
+          "line": 134,
+          "id": "submission/YM/Work/E03.lean::casted_endpoint",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "def",
+          "token": "meshEquiv",
+          "line": 152,
+          "id": "submission/YM/Work/E03.lean::meshEquiv",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "def",
+          "token": "poleEquiv",
+          "line": 162,
+          "id": "submission/YM/Work/E03.lean::poleEquiv",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        }
+      ]
+    },
+    {
+      "path": "submission/YM/Work/E07/Columns.lean",
+      "sha256": "583ebd7f393011cd2f9adfdff4dd255a637450fac39319c132a0ef948bf4f588",
+      "archive_path": "YM/Work/E07/Columns.lean",
+      "source_url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Work/E07/Columns.lean",
+      "declarations": [
+        {
+          "kind": "lemma",
+          "token": "small_sum",
+          "line": 25,
+          "id": "submission/YM/Work/E07/Columns.lean::small_sum",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "excess_sum",
+          "line": 40,
+          "id": "submission/YM/Work/E07/Columns.lean::excess_sum",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "unzip_norm",
+          "line": 52,
+          "id": "submission/YM/Work/E07/Columns.lean::unzip_norm",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "unzip_total",
+          "line": 58,
+          "id": "submission/YM/Work/E07/Columns.lean::unzip_total",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "unzip_uniform",
+          "line": 72,
+          "id": "submission/YM/Work/E07/Columns.lean::unzip_uniform",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "zip_uniform",
+          "line": 80,
+          "id": "submission/YM/Work/E07/Columns.lean::zip_uniform",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        }
+      ]
+    },
+    {
+      "path": "submission/YM/Pressure/Rows.lean",
+      "sha256": "1507f62d21bb29f5f630f6bb1d2d16673dbc0e5d582f320c63d16e0b19e143d3",
+      "archive_path": "YM/Pressure/Rows.lean",
+      "source_url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Pressure/Rows.lean",
+      "declarations": [
+        {
+          "kind": "abbrev",
+          "token": "Cell",
+          "line": 21,
+          "id": "submission/YM/Pressure/Rows.lean::Cell",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "abbrev",
+          "token": "Twin",
+          "line": 22,
+          "id": "submission/YM/Pressure/Rows.lean::Twin",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "abbrev",
+          "token": "Bond",
+          "line": 23,
+          "id": "submission/YM/Pressure/Rows.lean::Bond",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "abbrev",
+          "token": "Pay",
+          "line": 29,
+          "id": "submission/YM/Pressure/Rows.lean::Pay",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "def",
+          "token": "rated",
+          "line": 31,
+          "id": "submission/YM/Pressure/Rows.lean::rated",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "def",
+          "token": "priced",
+          "line": 33,
+          "id": "submission/YM/Pressure/Rows.lean::priced",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "def",
+          "token": "lane",
+          "line": 36,
+          "id": "submission/YM/Pressure/Rows.lean::lane",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "def",
+          "token": "casted",
+          "line": 41,
+          "id": "submission/YM/Pressure/Rows.lean::casted",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "def",
+          "token": "leap",
+          "line": 46,
+          "id": "submission/YM/Pressure/Rows.lean::leap",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "def",
+          "token": "kick",
+          "line": 49,
+          "id": "submission/YM/Pressure/Rows.lean::kick",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "def",
+          "token": "gk",
+          "line": 51,
+          "id": "submission/YM/Pressure/Rows.lean::gk",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "def",
+          "token": "toll",
+          "line": 55,
+          "id": "submission/YM/Pressure/Rows.lean::toll",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "def",
+          "token": "shoot",
+          "line": 57,
+          "id": "submission/YM/Pressure/Rows.lean::shoot",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "def",
+          "token": "shortenTerm",
+          "line": 59,
+          "id": "submission/YM/Pressure/Rows.lean::shortenTerm",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "def",
+          "token": "shorten",
+          "line": 61,
+          "id": "submission/YM/Pressure/Rows.lean::shorten",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "def",
+          "token": "plotted",
+          "line": 63,
+          "id": "submission/YM/Pressure/Rows.lean::plotted",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "def",
+          "token": "thinned",
+          "line": 71,
+          "id": "submission/YM/Pressure/Rows.lean::thinned",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "def",
+          "token": "cuff",
+          "line": 75,
+          "id": "submission/YM/Pressure/Rows.lean::cuff",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "def",
+          "token": "zip",
+          "line": 82,
+          "id": "submission/YM/Pressure/Rows.lean::zip",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "def",
+          "token": "unzip",
+          "line": 84,
+          "id": "submission/YM/Pressure/Rows.lean::unzip",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "arity",
+          "line": 86,
+          "id": "submission/YM/Pressure/Rows.lean::arity",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "structure",
+          "token": "Tube",
+          "line": 94,
+          "id": "submission/YM/Pressure/Rows.lean::Tube",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "def",
+          "token": "vision",
+          "line": 104,
+          "id": "submission/YM/Pressure/Rows.lean::vision",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "def",
+          "token": "Xf",
+          "line": 106,
+          "id": "submission/YM/Pressure/Rows.lean::Xf",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "def",
+          "token": "Xn",
+          "line": 108,
+          "id": "submission/YM/Pressure/Rows.lean::Xn",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "def",
+          "token": "Z",
+          "line": 110,
+          "id": "submission/YM/Pressure/Rows.lean::Z",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "abbrev",
+          "token": "Φ",
+          "line": 115,
+          "id": "submission/YM/Pressure/Rows.lean::Φ",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "abbrev",
+          "token": "Φ'",
+          "line": 116,
+          "id": "submission/YM/Pressure/Rows.lean::Φ'",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "abbrev",
+          "token": "N",
+          "line": 117,
+          "id": "submission/YM/Pressure/Rows.lean::N",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "def",
+          "token": "Mv",
+          "line": 119,
+          "id": "submission/YM/Pressure/Rows.lean::Mv",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "def",
+          "token": "Mw",
+          "line": 120,
+          "id": "submission/YM/Pressure/Rows.lean::Mw",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "def",
+          "token": "workL",
+          "line": 133,
+          "id": "submission/YM/Pressure/Rows.lean::workL",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "def",
+          "token": "workD",
+          "line": 138,
+          "id": "submission/YM/Pressure/Rows.lean::workD",
+          "inspection": "definition_or_contract_read",
+          "proof_status": "definition_or_contract_not_a_supply_proof",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        }
+      ]
+    },
+    {
+      "path": "submission/YM/PREC/Derivative.lean",
+      "sha256": "706050d524da4969c2cef4ece58478ce14749c2920222456bb817bc6548be9ab",
+      "archive_path": "YM/PREC/Derivative.lean",
+      "source_url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/PREC/Derivative.lean",
+      "declarations": [
+        {
+          "kind": "theorem",
+          "token": "settled",
+          "line": 113,
+          "id": "submission/YM/PREC/Derivative.lean::settled",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "prediction_cont",
+          "line": 118,
+          "id": "submission/YM/PREC/Derivative.lean::prediction_cont",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "decks",
+          "line": 126,
+          "id": "submission/YM/PREC/Derivative.lean::decks",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "income_eq",
+          "line": 136,
+          "id": "submission/YM/PREC/Derivative.lean::income_eq",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "lemma",
+          "token": "prices",
+          "line": 147,
+          "id": "submission/YM/PREC/Derivative.lean::prices",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        }
+      ]
+    },
+    {
+      "path": "submission/YM/Work/E01.lean",
+      "sha256": "80c0912c1a8b6fab9afd14a63538c8b538b06eed6892cca43f5b2e7bcf11a7d8",
+      "archive_path": "YM/Work/E01.lean",
+      "source_url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Work/E01.lean",
+      "declarations": [
+        {
+          "kind": "lemma",
+          "token": "radiusB_tendsto",
+          "line": 210,
+          "id": "submission/YM/Work/E01.lean::radiusB_tendsto",
+          "inspection": "statement_and_proof_body_read",
+          "proof_status": "direct_body_inspected_transitive_suppliers_not_claimed_complete",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        },
+        {
+          "kind": "theorem",
+          "token": "answer",
+          "line": 289,
+          "id": "submission/YM/Work/E01.lean::answer",
+          "inspection": "imported_contract",
+          "proof_status": "explicit_imported_boundary",
+          "transitive_analytic_dependencies_fully_reproduced": false,
+          "role_in_derivation": "actual_local_defect_or_exact_bare_energy_interface"
+        }
+      ]
+    }
+  ],
+  "supplier_edges": [
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Interior.lean::interior_cost",
+      "supplier": "submission/YM/Next/FLUCTUATIONS/Defs.lean::lGap",
+      "relation": "Literal full-field target or error scale",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Interior.lean::interior_cost",
+      "supplier": "submission/YM/Next/FLUCTUATIONS/Defs.lean::dGap",
+      "relation": "Literal full-field target or error scale",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Interior.lean::interior_cost",
+      "supplier": "submission/YM/Next/FLUCTUATIONS/Defs.lean::widen",
+      "relation": "Literal full-field target or error scale",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Interior.lean::interior_cost",
+      "supplier": "submission/YM/Next/FLUCTUATIONS/Global.lean::global_chart_cost",
+      "relation": "Local analytic supplier explicitly assembled",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Interior.lean::interior_cost",
+      "supplier": "submission/YM/Next/FLUCTUATIONS/Charts.lean::extend_interior",
+      "relation": "Local analytic supplier explicitly assembled",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Interior.lean::interior_cost",
+      "supplier": "submission/YM/Next/FLUCTUATIONS/Covariance.lean::gauge_gaps",
+      "relation": "Local analytic supplier explicitly assembled",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Interior.lean::interior_cost",
+      "supplier": "submission/YM/Next/FLUCTUATIONS/Locality.lean::local_gaps",
+      "relation": "Local analytic supplier explicitly assembled",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Global.lean::global_chart_cost",
+      "supplier": "submission/YM/Next/FLUCTUATIONS/Charts.lean::log_chart_cost",
+      "relation": "Common global ball and full linear comparison",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Global.lean::global_chart_cost",
+      "supplier": "submission/YM/Next/FLUCTUATIONS/Charts.lean::chord_chart_cost",
+      "relation": "Common global ball and full linear comparison",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Global.lean::global_chart_cost",
+      "supplier": "submission/YM/Next/FLUCTUATIONS/Charts.lean::face_chart_cost",
+      "relation": "Common global ball and full linear comparison",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Global.lean::global_chart_cost",
+      "supplier": "submission/YM/Next/FLUCTUATIONS/Slots.lean::x_chart_cost",
+      "relation": "Common global ball and full linear comparison",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Global.lean::global_chart_cost",
+      "supplier": "submission/YM/Next/FLUCTUATIONS/Prediction.lean::z_chart_cost",
+      "relation": "Common global ball and full linear comparison",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Global.lean::global_chart_cost",
+      "supplier": "submission/YM/Next/FLUCTUATIONS/Kernel.lean::kernel_chart_cost",
+      "relation": "Common global ball and full linear comparison",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Global.lean::global_chart_cost",
+      "supplier": "submission/YM/Next/FLUCTUATIONS/Linear.lean::roll_l",
+      "relation": "Common global ball and full linear comparison",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Global.lean::global_chart_cost",
+      "supplier": "submission/YM/Next/FLUCTUATIONS/Linear.lean::roll_d",
+      "relation": "Common global ball and full linear comparison",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Global.lean::global_chart_cost",
+      "supplier": "submission/YM/Next/FLUCTUATIONS/Global.lean::unzip_cost",
+      "relation": "Exact common coefficient 6*C^2+C",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Global.lean::global_chart_cost",
+      "supplier": "submission/YM/Next/FLUCTUATIONS/Global.lean::unzip_zip_cost",
+      "relation": "Exact common coefficient 6*C^2+C",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Global.lean::global_chart_cost",
+      "supplier": "submission/YM/Next/FLUCTUATIONS/Global.lean::l_three",
+      "relation": "Exact common coefficient 6*C^2+C",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Global.lean::global_chart_cost",
+      "supplier": "submission/YM/Next/FLUCTUATIONS/Global.lean::d_three",
+      "relation": "Exact common coefficient 6*C^2+C",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Linear.lean::roll_d",
+      "supplier": "submission/YM/Next/FLUCTUATIONS/Linear.lean::scalar_zip",
+      "relation": "Complete color-valued kernel identity",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Linear.lean::roll_d",
+      "supplier": "submission/YM/Next/FLUCTUATIONS/Linear.lean::scalar_unzip",
+      "relation": "Complete color-valued kernel identity",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Linear.lean::roll_d",
+      "supplier": "submission/YM/Next/FLUCTUATIONS/Linear.lean::scalar_unzip_zip",
+      "relation": "Complete color-valued kernel identity",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Linear.lean::roll_l",
+      "supplier": "submission/YM/Next/FLUCTUATIONS/Linear.lean::xLin_component",
+      "relation": "Complete color-valued linear cancellation",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Linear.lean::roll_l",
+      "supplier": "submission/YM/Next/FLUCTUATIONS/Linear.lean::scalar_unzip",
+      "relation": "Complete color-valued linear cancellation",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Kernel.lean::kernel_chart_cost",
+      "supplier": "submission/YM/Next/FLUCTUATIONS/Kernel.lean::lane_prices",
+      "relation": "Joint row and adjoint-row kernel costs",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Kernel.lean::kernel_chart_cost",
+      "supplier": "submission/YM/Next/FLUCTUATIONS/Kernel.lean::mf_prices",
+      "relation": "Joint row and adjoint-row kernel costs",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Kernel.lean::mf_prices",
+      "supplier": "submission/YM/Next/FLUCTUATIONS/Kernel.lean::routed_price",
+      "relation": "True fine length and coarse row bound",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Kernel.lean::mf_prices",
+      "supplier": "submission/YM/Next/FLUCTUATIONS/Kernel.lean::route_size",
+      "relation": "True fine length and coarse row bound",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Kernel.lean::mf_prices",
+      "supplier": "submission/YM/Next/FLUCTUATIONS/Kernel.lean::size_scaled",
+      "relation": "True fine length and coarse row bound",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Kernel.lean::mf_prices",
+      "supplier": "submission/YM/Next/FLUCTUATIONS/Kernel.lean::max_lift",
+      "relation": "True fine length and coarse row bound",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Kernel.lean::mf_prices",
+      "supplier": "submission/YM/Next/FLUCTUATIONS/Kernel.lean::elasticity_pos",
+      "relation": "True fine length and coarse row bound",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Kernel.lean::routed_price",
+      "supplier": "submission/YM/Next/FLUCTUATIONS/Kernel.lean::covered_prices",
+      "relation": "No period cardinality in row or column estimate",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Kernel.lean::routed_price",
+      "supplier": "submission/YM/Next/FLUCTUATIONS/Kernel.lean::rated_norm_sub",
+      "relation": "No period cardinality in row or column estimate",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Kernel.lean::routed_price",
+      "supplier": "submission/YM/Next/FLUCTUATIONS/Kernel.lean::bothPrice",
+      "relation": "No period cardinality in row or column estimate",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Slots.lean::x_chart_cost",
+      "supplier": "submission/YM/Next/FLUCTUATIONS/Slots.lean::slot_within",
+      "relation": "Retained and removed paths both paid",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Slots.lean::x_chart_cost",
+      "supplier": "submission/YM/Next/FLUCTUATIONS/Slots.lean::tail_price",
+      "relation": "Retained and removed paths both paid",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Slots.lean::x_chart_cost",
+      "supplier": "submission/YM/Next/FLUCTUATIONS/Slots.lean::sum_path_cost",
+      "relation": "Retained and removed paths both paid",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Slots.lean::x_chart_cost",
+      "supplier": "submission/YM/Next/FLUCTUATIONS/Charts.lean::adjoint_norm_sub",
+      "relation": "Whole-color analytic and transport bounds",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Slots.lean::x_chart_cost",
+      "supplier": "submission/YM/Next/FLUCTUATIONS/Charts.lean::travel_chord",
+      "relation": "Whole-color analytic and transport bounds",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Slots.lean::x_chart_cost",
+      "supplier": "submission/YM/Next/FLUCTUATIONS/Charts.lean::face_chart_cost",
+      "relation": "Whole-color analytic and transport bounds",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Slots.lean::x_chart_cost",
+      "supplier": "submission/YM/Next/FLUCTUATIONS/Charts.lean::chord_chart_cost",
+      "relation": "Whole-color analytic and transport bounds",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Prediction.lean::z_chart_cost",
+      "supplier": "submission/YM/Next/FLUCTUATIONS/Prediction.lean::fixed_z_price",
+      "relation": "Fixed finite reference period retains actual predictor tags",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Prediction.lean::z_chart_cost",
+      "supplier": "submission/YM/Next/FLUCTUATIONS/Prediction.lean::reference_exists",
+      "relation": "Fixed finite reference period retains actual predictor tags",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Prediction.lean::z_chart_cost",
+      "supplier": "submission/YM/Next/FLUCTUATIONS/Prediction.lean::transplant_z",
+      "relation": "Fixed finite reference period retains actual predictor tags",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Prediction.lean::transplant_z",
+      "supplier": "submission/YM/Next/FLUCTUATIONS/Prediction.lean::predictionAt",
+      "relation": "Exact local curve transplantation",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Prediction.lean::transplant_z",
+      "supplier": "submission/YM/Next/FLUCTUATIONS/Prediction.lean::predAt_eq",
+      "relation": "Exact local curve transplantation",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Prediction.lean::transplant_z",
+      "supplier": "submission/YM/Next/FLUCTUATIONS/Prediction.lean::reads_at",
+      "relation": "Exact local curve transplantation",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Prediction.lean::transplant_z",
+      "supplier": "submission/YM/Next/FLUCTUATIONS/Prediction.lean::predSites",
+      "relation": "Exact local curve transplantation",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Prediction.lean::transplant_z",
+      "supplier": "submission/YM/Next/FLUCTUATIONS/Prediction.lean::zTest",
+      "relation": "Exact local curve transplantation",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Prediction.lean::fixed_z_price",
+      "supplier": "submission/YM/Next/FLUCTUATIONS/Prediction.lean::zTest_diff",
+      "relation": "Full nonlinear predictor curve and derivative",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Prediction.lean::fixed_z_price",
+      "supplier": "submission/YM/Next/FLUCTUATIONS/Prediction.lean::zTest_deriv",
+      "relation": "Full nonlinear predictor curve and derivative",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Prediction.lean::fixed_z_price",
+      "supplier": "submission/YM/Next/FLUCTUATIONS/Prediction.lean::zTest_zero",
+      "relation": "Full nonlinear predictor curve and derivative",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Prediction.lean::zTest_deriv",
+      "supplier": "submission/YM/PREC/Derivative.lean::prices",
+      "relation": "Actual Push nonlinear derivative supply; its upstream analytic inputs remain frontier",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Prediction.lean::fixed_z_price",
+      "supplier": "submission/YM/Next/FLUCTUATIONS/Charts.lean::chart_quadratic_cost",
+      "relation": "Finite local analytic estimate",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Prediction.lean::fixed_z_price",
+      "supplier": "submission/YM/Next/FLUCTUATIONS/Charts.lean::chart_linear_cost",
+      "relation": "Finite local analytic estimate",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Covariance.lean::gauge_gaps",
+      "supplier": "submission/YM/Next/FLUCTUATIONS/Covariance.lean::slot_at_gauge",
+      "relation": "Actual coarse gauge and block-constant fine gauge",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Covariance.lean::gauge_gaps",
+      "supplier": "submission/YM/Next/FLUCTUATIONS/Covariance.lean::shorten_gauge",
+      "relation": "Actual coarse gauge and block-constant fine gauge",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Covariance.lean::gauge_gaps",
+      "supplier": "submission/YM/Next/FLUCTUATIONS/Covariance.lean::plotted_gauge",
+      "relation": "Actual coarse gauge and block-constant fine gauge",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Covariance.lean::gauge_gaps",
+      "supplier": "submission/YM/Next/FLUCTUATIONS/Covariance.lean::pred_gauge",
+      "relation": "Actual coarse gauge and block-constant fine gauge",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Covariance.lean::gauge_gaps",
+      "supplier": "submission/YM/Next/FLUCTUATIONS/Covariance.lean::turn_leap",
+      "relation": "Actual coarse gauge and block-constant fine gauge",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Covariance.lean::gauge_gaps",
+      "supplier": "submission/YM/Next/FLUCTUATIONS/Covariance.lean::turn_lane",
+      "relation": "Actual coarse gauge and block-constant fine gauge",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Locality.lean::local_gaps",
+      "supplier": "submission/YM/Next/FLUCTUATIONS/Locality.lean::travel_near",
+      "relation": "Same original fields on exact halo; arbitrary w identical",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Locality.lean::local_gaps",
+      "supplier": "submission/YM/Next/FLUCTUATIONS/Locality.lean::plotted_near",
+      "relation": "Same original fields on exact halo; arbitrary w identical",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Locality.lean::local_gaps",
+      "supplier": "submission/YM/Next/FLUCTUATIONS/Locality.lean::f_near",
+      "relation": "Same original fields on exact halo; arbitrary w identical",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Locality.lean::local_gaps",
+      "supplier": "submission/YM/Next/FLUCTUATIONS/Locality.lean::lane_near",
+      "relation": "Same original fields on exact halo; arbitrary w identical",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Locality.lean::local_gaps",
+      "supplier": "submission/YM/Next/FLUCTUATIONS/Locality.lean::RowNear.unzip_eq",
+      "relation": "Same original fields on exact halo; arbitrary w identical",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Locality.lean::local_gaps",
+      "supplier": "submission/YM/Next/FLUCTUATIONS/Locality.lean::RowNear.unzip_zip_eq",
+      "relation": "Same original fields on exact halo; arbitrary w identical",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Locality.lean::local_gaps",
+      "supplier": "submission/YM/Next/FLUCTUATIONS/Prediction.lean::prediction_near_eq",
+      "relation": "Actual predictor locality with all tags",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Bare.lean::bare",
+      "supplier": "submission/YM/Next/FLUCTUATIONS/Bare.lean::lower_cost",
+      "relation": "Exact unhit-row energy and common patch",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Bare.lean::bare",
+      "supplier": "submission/YM/Next/FLUCTUATIONS/Bare.lean::delayed",
+      "relation": "Exact unhit-row energy and common patch",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Bare.lean::bare",
+      "supplier": "submission/YM/Next/FLUCTUATIONS/Bare.lean::patch_unique",
+      "relation": "Exact unhit-row energy and common patch",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Bare.lean::bare",
+      "supplier": "submission/YM/Next/FLUCTUATIONS/Interior.lean::interior_cost",
+      "relation": "Common local full-field defect supply",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Bare.lean::bare",
+      "supplier": "submission/YM/Next/FLUCTUATIONS/Scales.lean::radius_stitch_errors",
+      "relation": "All polynomially many rows paid at fiery squared scale",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Scales.lean::radius_stitch_errors",
+      "supplier": "submission/YM/Next/FLUCTUATIONS/Scales.lean::radius_stitch",
+      "relation": "Every chart and tail term goes to zero",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Scales.lean::radius_stitch_errors",
+      "supplier": "submission/YM/Next/FLUCTUATIONS/Scales.lean::radius_sq_stitch_fiery",
+      "relation": "Every chart and tail term goes to zero",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Scales.lean::radius_stitch_errors",
+      "supplier": "submission/YM/Next/FLUCTUATIONS/Scales.lean::radius_tail",
+      "relation": "Every chart and tail term goes to zero",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Scales.lean::radius_stitch_errors",
+      "supplier": "submission/YM/Next/FLUCTUATIONS/Scales.lean::radius_tail_fiery",
+      "relation": "Every chart and tail term goes to zero",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Scales.lean::radius_sq_largeT_fiery",
+      "supplier": "submission/YM/Work/E09/Scales.lean::radiusB_shift",
+      "relation": "Exact negative exponent and logarithmic factor control",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Scales.lean::radius_sq_largeT_fiery",
+      "supplier": "submission/YM/Work/E09/Scales.lean::largeT_eq",
+      "relation": "Exact negative exponent and logarithmic factor control",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Scales.lean::radius_tail_fiery",
+      "supplier": "submission/YM/Next/FLUCTUATIONS/Scales.lean::tail_delay",
+      "relation": "Explicit exponential cutoff tail payment",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Scales.lean::radius_tail",
+      "supplier": "submission/YM/Next/FLUCTUATIONS/Scales.lean::tail_delay",
+      "relation": "Explicit exponential cutoff tail payment",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Bare.lean::bare",
+      "supplier": "submission/YM/Bid/Energy.lean::E03",
+      "relation": "Literal producer hypothesis or output contract",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Bare.lean::bare",
+      "supplier": "submission/YM/Bid/Energy.lean::E04",
+      "relation": "Literal producer hypothesis or output contract",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Bare.lean::bare",
+      "supplier": "submission/YM/Bid/Energy.lean::Stitches",
+      "relation": "Literal producer hypothesis or output contract",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Bare.lean::bare",
+      "supplier": "submission/YM/Bid/Energy.lean::Belly",
+      "relation": "Literal producer hypothesis or output contract",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Bare.lean::bare",
+      "supplier": "submission/YM/Bid/Energy.lean::EBare",
+      "relation": "Literal producer hypothesis or output contract",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Bare.lean::bare",
+      "supplier": "submission/YM/Work/E01.lean::answer",
+      "relation": "Imported E01 producer used only for common payments and row count",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Bare.lean::bare",
+      "supplier": "submission/YM/Work/E01.lean::radiusB_tendsto",
+      "relation": "Halo and common large-coupling threshold",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Global.lean::unzip_zip_cost",
+      "supplier": "submission/YM/Work/E07/Columns.lean::unzip_uniform",
+      "relation": "Full operator row and column norm bounds",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Global.lean::unzip_zip_cost",
+      "supplier": "submission/YM/Work/E07/Columns.lean::zip_uniform",
+      "relation": "Full operator row and column norm bounds",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Bare.lean::lower_cost",
+      "supplier": "submission/YM/Pressure/Rows.lean::workL",
+      "relation": "Actual cutoff data, both Bool channels, quadratic factor one half",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Bare.lean::lower_cost",
+      "supplier": "submission/YM/Pressure/Rows.lean::workD",
+      "relation": "Actual cutoff data, both Bool channels, quadratic factor one half",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Bare.lean::lower_cost",
+      "supplier": "submission/YM/Pressure/Rows.lean::vision",
+      "relation": "Actual cutoff data, both Bool channels, quadratic factor one half",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Bare.lean::bare",
+      "supplier": "submission/YM/Pressure/Seeds.lean::Funds",
+      "relation": "Actual common tube and quantifier order",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Bare.lean::bare",
+      "supplier": "submission/YM/Pressure/Seeds.lean::Serves",
+      "relation": "Actual common tube and quantifier order",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Bare.lean::bare",
+      "supplier": "submission/YM/Bid/Energy.lean::Payments",
+      "relation": "Counted rows and actual cutoff norm",
+      "semantically_verified_by_checker": false
+    },
+    {
+      "consumer": "submission/YM/Next/FLUCTUATIONS/Bare.lean::bare",
+      "supplier": "submission/YM/Bid/Energy.lean::Maximum",
+      "relation": "Counted rows and actual cutoff norm",
+      "semantically_verified_by_checker": false
+    }
+  ]
+}

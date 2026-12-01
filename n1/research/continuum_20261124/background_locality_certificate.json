@@ -1,0 +1,106 @@
+{
+  "status": "PASS",
+  "independent_pfaffian_derivative_checks": 12,
+  "degrees": [
+    5,
+    6,
+    7,
+    8
+  ],
+  "seeds": [
+    1,
+    3,
+    7
+  ],
+  "both_derivative_contributions_required": true,
+  "rooted_derivative_series": "-t**5*(4*t - 5)/(t - 1)**2",
+  "scale_sum": "3/2",
+  "dimensionless_envelope_integral_constant": "2/3",
+  "dimensionless_envelope_factor_at_half_radius": 12,
+  "checks": [
+    {
+      "seed": 1,
+      "degree": 5,
+      "coefficient": "30121244981/155086068121600",
+      "inverse_term": "-1398183489/14098733465600",
+      "varying_perturbation_term": "2539133/8654356480"
+    },
+    {
+      "seed": 1,
+      "degree": 6,
+      "coefficient": "-135454086209/17369639629619200",
+      "inverse_term": "7337013661/1579058148147200",
+      "varying_perturbation_term": "-12062569/969287925760"
+    },
+    {
+      "seed": 1,
+      "degree": 7,
+      "coefficient": "12519021541277/1945399638517350400",
+      "inverse_term": "539270893047/176854512592486400",
+      "varying_perturbation_term": "367580453/108560247685120"
+    },
+    {
+      "seed": 1,
+      "degree": 8,
+      "coefficient": "-35046980608009/217884759513943244800",
+      "inverse_term": "-21724957087419/19807705410358476800",
+      "varying_perturbation_term": "2275977091/2431749548146688"
+    },
+    {
+      "seed": 3,
+      "degree": 5,
+      "coefficient": "445167161782176221/217862785032470703125",
+      "inverse_term": "33326064941951536/19805707730224609375",
+      "varying_perturbation_term": "34540856009103/95763861552734375"
+    },
+    {
+      "seed": 3,
+      "degree": 6,
+      "coefficient": "329605002432451819691/495637835948870849609375",
+      "inverse_term": "24674964587393049556/45057985086260986328125",
+      "varying_perturbation_term": "25573798668627813/217862785032470703125"
+    },
+    {
+      "seed": 3,
+      "degree": 7,
+      "coefficient": "244042819836040189722311/1127576076783681182861328125",
+      "inverse_term": "18269412336211219968976/102506916071243743896484375",
+      "varying_perturbation_term": "18935949071523854973/495637835948870849609375"
+    },
+    {
+      "seed": 3,
+      "degree": 8,
+      "coefficient": "3687545361863854409906369/52351746422099483489990234375",
+      "inverse_term": "276054970246645501337404/4759249674736316680908203125",
+      "varying_perturbation_term": "2002894428156165831369/161082296683383026123046875"
+    },
+    {
+      "seed": 7,
+      "degree": 5,
+      "coefficient": "1876634160075366/140935107814523435",
+      "inverse_term": "456679617678416/140935107814523435",
+      "varying_perturbation_term": "53171860790/5277480165307"
+    },
+    {
+      "seed": 7,
+      "degree": 6,
+      "coefficient": "1354048618063062963/236573671977459037991",
+      "inverse_term": "35633747735050001/21506697452496276181",
+      "varying_perturbation_term": "1260914014387304/310057237191951557"
+    },
+    {
+      "seed": 7,
+      "degree": 7,
+      "coefficient": "2219067447362244883623/902528558594006229935665",
+      "inverse_term": "52997862865621915343/82048050781273293630515",
+      "varying_perturbation_term": "428857393405086190/236573671977459037991"
+    },
+    {
+      "seed": 7,
+      "degree": 8,
+      "coefficient": "727597090565494395430524/688629290207226753440912395",
+      "inverse_term": "18404869555643203745764/62602662746111523040082945",
+      "varying_perturbation_term": "137652300249913277648/180505711718801245987133"
+    }
+  ]
+}

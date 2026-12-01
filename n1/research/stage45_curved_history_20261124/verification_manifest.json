@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "task_id": "stage45-curved-history-20261124",
+  "issue": 96,
+  "parent_issue": 72,
+  "date": "2026-11-24",
+  "timezone": "America/Los_Angeles",
+  "human_operator": "Li Botao",
+  "ai_system": "ChatGPT GPT-6 Astra Pro",
+  "scientific_input": {
+    "commit": "22fc7463f74da9aeb68d1882bbc27232365b4a8d",
+    "tree": "e8a8545bd20b04b725e2041ca9bc21eda8d198a9",
+    "blob_count": 738
+  },
+  "publication_preservation_base": {
+    "commit": "22fc7463f74da9aeb68d1882bbc27232365b4a8d",
+    "tree": "e8a8545bd20b04b725e2041ca9bc21eda8d198a9",
+    "blob_count": 738,
+    "verified_local_non_pdf_files": 737,
+    "modified_inherited_files_before_proof": []
+  },
+  "runtime": {
+    "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41"
+  },
+  "executed_commands": [
+    {
+      "command": "python3 -I -B n1/research/stage45_curved_history_20261124/verify_curved_history.py",
+      "exit_code": 0,
+      "result": {
+        "all_fine_reference_plaquettes": 48114,
+        "complete_coherent_kernel_paths": 32076,
+        "complete_pair_word_supports": 5184,
+        "relative_tile_checks": 594,
+        "passed": true
+      },
+      "scope": "Exact rational-quaternion, complete noncommuting-word, incidence and support identities only; not an all-volume analytic or stationary-solution certificate."
+    },
+    {
+      "command": "python3 -I -B n1/milestones/manage.py check",
+      "exit_code": 0,
+      "result": {
+        "milestones": 75,
+        "total_points": 100,
+        "route_scores": {
+          "native_original": 25,
+          "native_corners": 26,
+          "wilson_majorana": 40
+        },
+        "headline": 40
+      },
+      "scope": "Frozen ledger consistency; no scientific proof certification."
+    }
+  ],
+  "exact_verification_counts": {
+    "geometry": {
+      "all_fine_reference_plaquette_checks": 48114,
+      "checked_tile_columns": 5346,
+      "coherent_common_zero_brackets": 594,
+      "coherent_path_edge_occurrences": 352836,
+      "complete_coherent_81_path_checks": 32076,
+      "nine_face_occurrences": 5346,
+      "ordered_four_face_connector_checks": 594,
+      "ordered_nine_face_word_checks": 594,
+      "rational_coarse_edge_comparisons": 594,
+      "rational_commutator_bounds": 594,
+      "rational_relative_tile_brackets": 594
+    },
+    "complete_word_supports": {
+      "complete_pair_word_support_checks": 5184,
+      "group_steps_checked": [
+        1,
+        2
+      ],
+      "one_insertion_local_word_cases": 36,
+      "terminal_period": 2,
+      "two_insertion_pair_word_cases": 5184,
+      "winding_pair_word_checks": 2880
+    },
+    "coefficient_and_allocation_checks": {
+      "exact_history_allocation_cases": 20,
+      "exact_nonnegative_ancestry_coefficients": 210,
+      "finite_core_square_root_factor": 9,
+      "local_square_root_factors": [
+        4800,
+        1248
+      ],
+      "pair_square_root_factor": 24,
+      "single_insertion_quartic_energy_row": 144
+    }
+  },
+  "independent_reviews": [
+    {
+      "path": "reviews/curved_precision_review.md",
+      "scope": "Curved positive decomposition, actual coherent compensation, precision, support rank and forest estimates; independent read-only finite replay."
+    },
+    {
+      "path": "reviews/coefficient_energy_review.md",
+      "scope": "Complete coarse Taylor/energy envelopes, actual word and support counts, constant/linear terms and half-decay square-root moment; independent read-only finite replay."
+    },
+    {
+      "path": "reviews/stationary_map_review.md",
+      "scope": "Actual canonical grouped stationary solution, complete connected coefficient norm, full shifted Hessian and verified intrinsic covariance input domain."
+    }
+  ],
+  "review_limit": "Internal separately attributed AI reviews, not external human refereeing or formal certification. Reviewer-contributed curved upper bound was independently checked by the coordinating agent.",
+  "frozen_accounting": {
+    "prior_evidence_records": 575,
+    "milestones": 75,
+    "entire_route_records": 225,
+    "core_sha256": "0c0056bd5155cd9e9f9f86e0c83ae608388f4a18d7750526cb9a2856b974f68d",
+    "route_scores": {
+      "native_original": 25,
+      "native_corners": 26,
+      "wilson_majorana": 40
+    },
+    "new_completion_credit": 0
+  },
+  "remaining_physical_requirements": [
+    "Global positive cuts and exact compensation after the full multiplicative stationary shift.",
+    "Normalized complete rough/source joining under the same physical signed law.",
+    "Actual generated interacting scalar, interaction and source output-to-next-input membership.",
+    "Ward-defined interacting critical trajectory and the complete critically normalized physical source/composite hierarchy."
+  ],
+  "monograph": "Not read or modified; preservation checked only by inherited Git blob metadata.",
+  "files": [
+    {
+      "path": "n1/research/stage45_curved_history_20261124/README.md",
+      "bytes": 10286,
+      "git_blob_sha": "8ea4ec869f729a41abc3aa989088376d8eb6dff0",
+      "sha256": "de0d26ce1f98126c97ea3d1cb26646baf6164006dcd08b04146385fcf63388b3"
+    },
+    {
+      "path": "n1/research/stage45_curved_history_20261124/complete_grouped_stationary_map.md",
+      "bytes": 23624,
+      "git_blob_sha": "9c05f66ff1ab6bb792d6de39bcf94d41a881f674",
+      "sha256": "bc952ba92ef88a822a7a36aff891ef2436009f86f0eda8dfa05071839609cb2c"
+    },
+    {
+      "path": "n1/research/stage45_curved_history_20261124/curved_history_certificate.json",
+      "bytes": 4478,
+      "git_blob_sha": "d3ccb05988f6b7ead8da194dee8c92c36371481f",
+      "sha256": "975dbc734dd6cfbe975ba7e8a8d03784c3ba9f2d5acc533c9f76b9fb66e98b14"
+    },
+    {
+      "path": "n1/research/stage45_curved_history_20261124/curved_relative_precision.md",
+      "bytes": 19562,
+      "git_blob_sha": "36767d73fdf976705aa132fce336c2a27394d1d7",
+      "sha256": "e4814c9ee96798fd0fb5236adb102c863b0cd46cea71cbe30a4cc13e759ef313"
+    },
+    {
+      "path": "n1/research/stage45_curved_history_20261124/physical_coefficient_energy.md",
+      "bytes": 18225,
+      "git_blob_sha": "897d8991dac155acda6c736fd821a600ff18cfd3",
+      "sha256": "d2d019085bf5ad0ed332c0a0ede9cbd3150d1b03b6757d24699a4194194037f6"
+    },
+    {
+      "path": "n1/research/stage45_curved_history_20261124/reviews/coefficient_energy_review.md",
+      "bytes": 14584,
+      "git_blob_sha": "b68d8586b7ac0fb22948f243c3a595d667199874",
+      "sha256": "0c3b662108afe2c56afeaed7f0eec3caaae83cb48af184a9783b8ebcc2e44bd7"
+    },
+    {
+      "path": "n1/research/stage45_curved_history_20261124/reviews/curved_precision_review.md",
+      "bytes": 13053,
+      "git_blob_sha": "7d59d4e42c325da65a75f801c59baedb4f9121f7",
+      "sha256": "742a4fee9e9922eb96cd5ed6f393f521bf888658e4068f0f37b9a051b62a91ef"
+    },
+    {
+      "path": "n1/research/stage45_curved_history_20261124/reviews/stationary_map_review.md",
+      "bytes": 9473,
+      "git_blob_sha": "bcb2dc384ea793330bc4e79db14d5755795067dc",
+      "sha256": "22ea9827c9c35d1edc1dde2d7e624eb9d9deb6d22ae114e2a80c39655968bb95"
+    },
+    {
+      "path": "n1/research/stage45_curved_history_20261124/verify_curved_history.py",
+      "bytes": 21346,
+      "git_blob_sha": "7fcbe511f7077cd096798a82712340a48333e299",
+      "sha256": "fbd571eaca0dd9cd6a6ecec069c98d97e5906b205883f6eae87deec67b8fd174"
+    }
+  ],
+  "self_hash": "The manifest does not hash itself; its Git blob is checked in the separate publication snapshot."
+}

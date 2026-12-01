@@ -1,0 +1,120 @@
+{
+  "status": "PASS",
+  "scope": "Exact complete-block algebra and finite multilevel cyclotomic identities; not an analytic closure theorem.",
+  "arithmetic": "SymPy over rational polynomial and Laurent polynomial rings; fractions.Fraction.",
+  "ordered_paths": 324,
+  "ordered_edge_occurrences": 3564,
+  "fine_links_retained": 324,
+  "forest_edges": 80,
+  "independent_nonforest_edges": 244,
+  "fine_plaquettes": 486,
+  "operator_definition": "The written theorem concerns the full three-color independent-coordinate Hessian. The finite program does not assemble that matrix.",
+  "executed_test_vector": "Exactly two nonzero real Pauli colors, represented by one complex Fourier amplitude. The remaining coordinates have zero values in this vector; no operator sector is substituted for the full Hessian.",
+  "complete_means": [
+    "-a*z**5/3 - a*z**4/3 - a*z**3/3 + a*z**2/3 + a*z/3 + a/3 + c*z**2 + c*z + c",
+    "a*z**2 + a*z + a",
+    "0",
+    "0"
+  ],
+  "relative_coordinate_square_over_curvature_square": "d**4/27 - 4*d**3/9 + 16*d**2/9 - 3*d + 14/3",
+  "polynomial_at_zero": "14/3",
+  "polynomial_at_three": "8/3",
+  "polynomial_derivative_times_27": "4*(d-2)**2*(d-5)-1",
+  "depth_independent_level_l1_to_level_linf_inverse_bound": 95424,
+  "geometrically_summable_forcing_factor": 11928,
+  "depth_one_rayleigh_quotient": "3/8",
+  "all_depth_rayleigh_upper_bound": "2*pi**4/(243*depth)",
+  "scaled_rayleigh_limit": "3/14",
+  "complete_path_variance_over_curvature_square": "-d**4/729 + 4*d**3/243 - 13*d**2/243 + d/81 + 4/27",
+  "variance_ratio_bounds": [
+    "1/27",
+    "49/324"
+  ],
+  "finite_width_rayleigh_increment_bounds": [
+    "kappa/126",
+    "49*kappa/864"
+  ],
+  "finite_width_depth_one_rayleigh": "3/8+kappa/72",
+  "finite_width_rayleigh_limit": "2*kappa/63",
+  "scale_checks": [
+    {
+      "depth": 1,
+      "fine_period_in_each_direction": 3,
+      "terminal_period_in_each_direction": 1,
+      "all_level_complete_mean_residuals": "zero",
+      "terminal_amplitudes_after_exact_cyclotomic_reduction": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "full_inverse_euclidean_bound": "3408"
+    },
+    {
+      "depth": 2,
+      "fine_period_in_each_direction": 9,
+      "terminal_period_in_each_direction": 1,
+      "all_level_complete_mean_residuals": "zero",
+      "terminal_amplitudes_after_exact_cyclotomic_reduction": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "full_inverse_euclidean_bound": "88608"
+    },
+    {
+      "depth": 3,
+      "fine_period_in_each_direction": 27,
+      "terminal_period_in_each_direction": 1,
+      "all_level_complete_mean_residuals": "zero",
+      "terminal_amplitudes_after_exact_cyclotomic_reduction": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "full_inverse_euclidean_bound": "182896"
+    },
+    {
+      "depth": 4,
+      "fine_period_in_each_direction": 81,
+      "terminal_period_in_each_direction": 1,
+      "all_level_complete_mean_residuals": "zero",
+      "terminal_amplitudes_after_exact_cyclotomic_reduction": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "full_inverse_euclidean_bound": "2503744/9"
+    },
+    {
+      "depth": 5,
+      "fine_period_in_each_direction": 243,
+      "terminal_period_in_each_direction": 1,
+      "all_level_complete_mean_residuals": "zero",
+      "terminal_amplitudes_after_exact_cyclotomic_reduction": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "full_inverse_euclidean_bound": "30261904/81"
+    },
+    {
+      "depth": 6,
+      "fine_period_in_each_direction": 729,
+      "terminal_period_in_each_direction": 1,
+      "all_level_complete_mean_residuals": "zero",
+      "terminal_amplitudes_after_exact_cyclotomic_reduction": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "full_inverse_euclidean_bound": "341920096/729"
+    }
+  ],
+  "script_git_blob": "367e801f8dafecc13da76b660738986ca7240079"
+}

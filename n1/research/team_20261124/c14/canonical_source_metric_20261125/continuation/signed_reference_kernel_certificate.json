@@ -1,0 +1,57 @@
+{
+  "ai_author": "ChatGPT, GPT-6 Astra Pro; /root/quartic_full_space_review",
+  "all_majorana_coordinates_retained": true,
+  "all_signed_and_zero_fibers_retained": true,
+  "finite_complete_source_check": {
+    "absolute_error_mean": "1/8",
+    "absolute_partition": "9/8",
+    "all_degree_normalized_kernel_identity": true,
+    "all_external_coefficient_labels_checked_per_fiber": 4096,
+    "comparison_flat_mean": "1",
+    "complete_conditional_bound": "4251528",
+    "complete_source_input_norm_at_half_radius": "531441/4096",
+    "exact_average_sign_inverse": "9/7",
+    "external_generators": 12,
+    "full_pfaffians": [
+      "4",
+      "-1/2",
+      "0"
+    ],
+    "full_source_norms_conditioned_on_outgoing_gauge": [
+      "96",
+      "288/5"
+    ],
+    "fully_saturated_conditional_coefficients": [
+      "2",
+      "4/5"
+    ],
+    "incoming_scalar_weights": [
+      "1/4",
+      "1/4",
+      "1/2"
+    ],
+    "original_majorana_generators": 12,
+    "outgoing_normalized_gauge_marginals": [
+      "4/7",
+      "10/7"
+    ],
+    "sharp_signed_kernel_bounds_attained": true,
+    "signed_partition": "7/8",
+    "zero_fiber_complete_normalized_source_norm": "128/7",
+    "zero_fiber_fully_saturated_normalized_contribution": "4/7",
+    "zero_fiber_vacuum_contribution": "0"
+  },
+  "human_operator": "Li Botao",
+  "scope": "Exact algebra and a finite full-source auxiliary quadrature only",
+  "script_sha256": "5f36fc676ecdcc97983ccc84e12c27eea935ca444a0a386e29f0fa9299c7e003",
+  "source_commit": "e51bd277c53871d6c9575017e9c8592c8a33c8f2",
+  "status": "passed",
+  "symbolic_checks": {
+    "actual_flat_integral_monotonicity": true,
+    "coupling_threshold_identity": true,
+    "error_to_coupling_identity": true,
+    "half_kernel_bound_slack_at_threshold": "kernel_min/(2*(2*oscillation - 1))",
+    "signed_kernel_lower_and_upper_algebra": true,
+    "three_halves_kernel_bound_slack_at_threshold": "kernel_min/(2*(2*oscillation - 1))"
+  }
+}

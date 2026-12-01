@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "scope": "Exact finite soft-label algebra; no analytic QFT or convergence claim",
+  "python": "3.12.14",
+  "sympy": "1.14.0",
+  "cells": 4,
+  "overlapping_interaction_supports": 5,
+  "binary_assignments": 16,
+  "exact_gate_identities": 80,
+  "cylinder_identities": 81,
+  "exterior_label_derivatives": 108,
+  "naive_soft_gate_discrepancy_at_control": "1/2",
+  "marginal_bad_probability": "1/2",
+  "joint_bad_probability": "5/16",
+  "marginal_label_covariance": "1/16"
+}

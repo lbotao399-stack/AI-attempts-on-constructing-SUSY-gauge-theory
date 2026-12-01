@@ -1,0 +1,55 @@
+{
+  "arithmetic": "exact Fraction and integer",
+  "author": "ChatGPT, GPT-6 Astra Pro, determinant_rep agent",
+  "constant_checks": {
+    "bare_mass_window": "[-1/108,1/108]",
+    "complex_contraction": "4665599/4665600",
+    "complex_operator_perturbation": "1/432",
+    "far_allowance_constant": 972,
+    "gap": "1/108",
+    "integer_power_series_majorizations": 1817,
+    "multiplicative_chart_budget": "1/227232",
+    "quadratic_extraction_constant": 1152
+  },
+  "excluded_claims": [
+    "complete physical next-input closure",
+    "full October Rep membership",
+    "large-field forced-family bound",
+    "all-scale Majorana induction",
+    "new milestone score",
+    "Lean verification"
+  ],
+  "geometry_checks": {
+    "adjacent_covering_balls_intersect": true,
+    "collars_checked": 3458,
+    "fine_collar_radius_bound": "6s",
+    "four_dimensional_neighbor_bound": 81,
+    "full_collars_not_only_endpoints_checked": true,
+    "integer_period_partitions": 262,
+    "maximum_one_coordinate_neighbors": 3,
+    "native_ball_radius": "B >= 6s"
+  },
+  "human_operator": "Li Botao",
+  "input_pr124": "17afe8b9a789252b287ff4faab11af546ad16052",
+  "matrix_checks": {
+    "anchored_absolute_bounds": 360,
+    "exact_grouped_trace_coefficients": 180,
+    "fine_absolute_row_sum": "3/2",
+    "gauge_block_conjugation_invariant": true,
+    "grouped_third_power_absolute_row_sum": "27/32",
+    "incorrect_log_shortcut_rejected": {
+      "group_length": 3,
+      "incorrect_coefficient": "0",
+      "original_coefficient": "-9/16",
+      "power": 2
+    },
+    "paired_closed_words": 2700,
+    "rational_symmetric_matrix_examples": 3,
+    "scope": "Exact finite matrix identities; not physical Wilson matrices."
+  },
+  "schema": 1,
+  "script_sha256": "8a4fa4f9d51be69486fe70fa93ff28faa7164b3e055d53121b8a7c175c532f92",
+  "status": "PASS",
+  "task": "october-route-w2",
+  "upstream": "3456e5e75cf8d4cd558955a5c7638fba2d68f464"
+}

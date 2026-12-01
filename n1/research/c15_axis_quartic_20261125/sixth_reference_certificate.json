@@ -1,0 +1,27 @@
+{
+  "normalized_actual_minus_repaired_sixth_coefficient_ell": "-7104764066755/841100226985984",
+  "normalized_actual_minus_repaired_sixth_constant": "-2745244749468437684880229/10032110808596950000418684928",
+  "normalized_quadratic_difference": "-207/7616",
+  "period_three": {
+    "actual4": "-811053/134217728",
+    "actual6": "-10905981723/175921860444160",
+    "delta4": "-27353133/134217728",
+    "delta6": "82059399*(24*ell + 1)/1073741824",
+    "old2": "81/128",
+    "old4": "405/2048",
+    "old6": "-1701/81920",
+    "repaired6": "243*(40523160*ell + 1229713)/5368709120"
+  },
+  "period_two": {
+    "actual4": "-2846619/200533921",
+    "actual6": "39747622863/3379315417784390",
+    "delta4": "-142714816/200533921",
+    "delta6": "285429632*(24*ell + 1)/601601763",
+    "old2": "108/119",
+    "old4": "83/119",
+    "old6": "-451/3570",
+    "repaired6": "(22834370560*ell + 698096537)/2005339210"
+  },
+  "period_two_repaired_minus_actual_sixth_at_ell_one": "3965590897309056/337931541778439",
+  "scope": "Fixed ell; exact scalar reference mismatch. No C15 closure or coupling-dependent-ell theorem."
+}

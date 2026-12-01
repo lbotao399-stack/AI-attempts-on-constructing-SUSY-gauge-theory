@@ -1,0 +1,8805 @@
+{
+ "digest": "11_usage_spine",
+ "source_root": "submissions/openai-20261028/submission/",
+ "headlines": [
+  {
+   "code": "H1",
+   "headline": "YangMills.jointExistence",
+   "file": "Solution.lean",
+   "line": 4,
+   "witness_rows": 1,
+   "cumulative_union": 100168,
+   "import_closure_modules": 9467
+  },
+  {
+   "code": "H2",
+   "headline": "YangMills.constructed",
+   "file": "Construction.lean",
+   "line": 15,
+   "witness_rows": 1,
+   "cumulative_union": 100167,
+   "import_closure_modules": 9466
+  },
+  {
+   "code": "H3",
+   "headline": "YangMills.su2Simple",
+   "file": "ConcreteSU2.lean",
+   "line": 12,
+   "witness_rows": 1,
+   "cumulative_union": 100166,
+   "import_closure_modules": 9469
+  },
+  {
+   "code": "H4",
+   "headline": "YangMills.su2Theory",
+   "file": "ConcreteSU2.lean",
+   "line": 15,
+   "witness_rows": 344,
+   "cumulative_union": 100165,
+   "import_closure_modules": 9469
+  },
+  {
+   "code": "H5",
+   "headline": "YM.Nonperturbative.existence",
+   "file": "YM/Nonperturbative/Headlines.lean",
+   "line": 19,
+   "witness_rows": 36,
+   "cumulative_union": 99821,
+   "import_closure_modules": 9456
+  },
+  {
+   "code": "H6",
+   "headline": "YM.Nonperturbative.continuum",
+   "file": "YM/Nonperturbative/Continuum.lean",
+   "line": 52,
+   "witness_rows": 1,
+   "cumulative_union": 99785,
+   "import_closure_modules": 9454
+  },
+  {
+   "code": "H7",
+   "headline": "YM.Nonperturbative.continuum_with_position_tests",
+   "file": "YM/Nonperturbative/Continuum.lean",
+   "line": 28,
+   "witness_rows": 27484,
+   "cumulative_union": 99784,
+   "import_closure_modules": 9454
+  },
+  {
+   "code": "H8",
+   "headline": "YM.Contacts.Solstice.celestial",
+   "file": "YM/Contacts/Solstice/Result.lean",
+   "line": 78,
+   "witness_rows": 1683,
+   "cumulative_union": 72300,
+   "import_closure_modules": 5632
+  },
+  {
+   "code": "H9",
+   "headline": "YM.Pert.Position.finite_leading",
+   "file": "YM/Pert/Position/Crest.lean",
+   "line": 13,
+   "witness_rows": 1,
+   "cumulative_union": 70617,
+   "import_closure_modules": 5375
+  },
+  {
+   "code": "H10",
+   "headline": "YM.Pert.Position.normalized_four",
+   "file": "YM/Pert/Position/Four.lean",
+   "line": 56,
+   "witness_rows": 5,
+   "cumulative_union": 70616,
+   "import_closure_modules": 5382
+  },
+  {
+   "code": "H11",
+   "headline": "YM.Pert.Parity.parityEndpoint",
+   "file": "YM/Pert/Parity/End.lean",
+   "line": 21,
+   "witness_rows": 1795,
+   "cumulative_union": 70611,
+   "import_closure_modules": 5391
+  },
+  {
+   "code": "H12",
+   "headline": "YM.Pert.Parity.low_read",
+   "file": "YM/Pert/Parity/EvenLow.lean",
+   "line": 44,
+   "witness_rows": 491,
+   "cumulative_union": 68816,
+   "import_closure_modules": 5386
+  },
+  {
+   "code": "H13",
+   "headline": "YM.Pert.Asymptotics.comparison",
+   "file": "YM/Pert/Asymptotics/RawAxis.lean",
+   "line": 36,
+   "witness_rows": 9,
+   "cumulative_union": 68325,
+   "import_closure_modules": 5392
+  },
+  {
+   "code": "H14",
+   "headline": "YM.SharpGram.habitat",
+   "file": "YM/SharpGram/Measured.lean",
+   "line": 11,
+   "witness_rows": 63770,
+   "cumulative_union": 68316,
+   "import_closure_modules": 6118
+  },
+  {
+   "code": "H15",
+   "headline": "YM.SharpGram.inletFirst",
+   "file": "YM/SharpGram/Clauses.lean",
+   "line": 126,
+   "witness_rows": 132,
+   "cumulative_union": 4546,
+   "import_closure_modules": 5506
+  },
+  {
+   "code": "H16",
+   "headline": "YM.SharpGram.outletFirst",
+   "file": "YM/SharpGram/Clauses.lean",
+   "line": 120,
+   "witness_rows": 199,
+   "cumulative_union": 4414,
+   "import_closure_modules": 5506
+  },
+  {
+   "code": "H17",
+   "headline": "YM.Independent.Core.point",
+   "file": "YM/Independent/Core.lean",
+   "line": 49,
+   "witness_rows": 4215,
+   "cumulative_union": 4215,
+   "import_closure_modules": 6184
+  }
+ ],
+ "usage_file_semantics": {
+  "pointer": "verification/Usage.lean:24-39",
+  "traversal": "depth-first, roots taken from the back of the list (H17 first)",
+  "one_row_per_declaration": true,
+  "witness_set_formula": "W_k = cl(H_k) minus union of cl(H_j), j>k",
+  "usage_log": "USAGE_PASS headlines=17 project=250319 used=100168 outside=150151 modules=9469 modulesWithNoUsedDeclaration=2946"
+ },
+ "import_graph": {
+  "files": 9473,
+  "internal_import_edges": 22449,
+  "mathlib_import_lines": 2221,
+  "lean_import_lines": 5
+ },
+ "textual_graph_validation": {
+  "nodes_source_level": 119601,
+  "nodes_used": 63002,
+  "edges_total": 1120897,
+  "tsv_pairs_checked": 70377,
+  "tsv_pairs_recovered": 62532,
+  "recall": 0.8885,
+  "recovered_by_kind": {
+   "N": 50347,
+   "P3": 8300,
+   "P1": 2506,
+   "P4": 587,
+   "V": 108,
+   "P2": 684
+  },
+  "edges_from_used": {
+   "N": 380985,
+   "P3": 100497,
+   "P1": 29077,
+   "V": 147247,
+   "P4": 10730,
+   "P2": 11301
+  },
+  "edges_from_used_total": 679837,
+  "edges_from_used_into_outside": {
+   "P3": 156,
+   "P1": 224,
+   "N": 464,
+   "P2": 436,
+   "P4": 24,
+   "V": 108
+  },
+  "edges_from_used_into_outside_total": 1412,
+  "outside_rate_by_kind": {
+   "N": 0.0012,
+   "P3": 0.0016,
+   "P1": 0.0077,
+   "V": 0.0007,
+   "P4": 0.0022,
+   "P2": 0.0386
+  },
+  "closure_calibration_H17": {
+   "exact_source_level_nodes": 2312,
+   "textual_closure_nodes": 6086
+  }
+ },
+ "a_directories": [
+  {
+   "directory": "YM/FullVolume",
+   "files": 653,
+   "files_with_used": 632,
+   "declarations": 23548,
+   "used": 6826,
+   "outside": 16722,
+   "headlines": 0,
+   "witness": {
+    "H7": 6826
+   }
+  },
+  {
+   "directory": "YM/Next",
+   "files": 693,
+   "files_with_used": 542,
+   "declarations": 23424,
+   "used": 15655,
+   "outside": 7769,
+   "headlines": 0,
+   "witness": {
+    "H4": 5,
+    "H7": 37,
+    "H11": 50,
+    "H14": 15448,
+    "H16": 3,
+    "H17": 112
+   }
+  },
+  {
+   "directory": "YM/PhysicalNext",
+   "files": 874,
+   "files_with_used": 709,
+   "declarations": 20949,
+   "used": 8743,
+   "outside": 12206,
+   "headlines": 0,
+   "witness": {
+    "H7": 13,
+    "H11": 4,
+    "H14": 8690,
+    "H17": 36
+   }
+  },
+  {
+   "directory": "YM/RG08",
+   "files": 857,
+   "files_with_used": 467,
+   "declarations": 20187,
+   "used": 6915,
+   "outside": 13272,
+   "headlines": 0,
+   "witness": {
+    "H7": 6915
+   }
+  },
+  {
+   "directory": "YM/Push",
+   "files": 553,
+   "files_with_used": 225,
+   "declarations": 15009,
+   "used": 4833,
+   "outside": 10176,
+   "headlines": 0,
+   "witness": {
+    "H7": 494,
+    "H11": 37,
+    "H12": 2,
+    "H14": 4265,
+    "H16": 1,
+    "H17": 34
+   }
+  },
+  {
+   "directory": "YM/TraceExtension",
+   "files": 718,
+   "files_with_used": 708,
+   "declarations": 14551,
+   "used": 9051,
+   "outside": 5500,
+   "headlines": 0,
+   "witness": {
+    "H7": 8850,
+    "H11": 1,
+    "H17": 200
+   }
+  },
+  {
+   "directory": "YM/UVExtension",
+   "files": 509,
+   "files_with_used": 491,
+   "declarations": 13112,
+   "used": 5742,
+   "outside": 7370,
+   "headlines": 0,
+   "witness": {
+    "H14": 5742
+   }
+  },
+  {
+   "directory": "YM/RemainderComparison",
+   "files": 322,
+   "files_with_used": 128,
+   "declarations": 12492,
+   "used": 1295,
+   "outside": 11197,
+   "headlines": 0,
+   "witness": {
+    "H7": 1295
+   }
+  },
+  {
+   "directory": "YM/AnalyticNext",
+   "files": 554,
+   "files_with_used": 352,
+   "declarations": 10615,
+   "used": 4671,
+   "outside": 5944,
+   "headlines": 0,
+   "witness": {
+    "H7": 307,
+    "H14": 4348,
+    "H17": 16
+   }
+  },
+  {
+   "directory": "YM/AnalyticBridge",
+   "files": 421,
+   "files_with_used": 254,
+   "declarations": 10245,
+   "used": 4413,
+   "outside": 5832,
+   "headlines": 0,
+   "witness": {
+    "H7": 11,
+    "H14": 4402
+   }
+  },
+  {
+   "directory": "YM/MergeProof",
+   "files": 428,
+   "files_with_used": 426,
+   "declarations": 8534,
+   "used": 3291,
+   "outside": 5243,
+   "headlines": 0,
+   "witness": {
+    "H7": 6,
+    "H11": 50,
+    "H14": 3060,
+    "H16": 3,
+    "H17": 172
+   }
+  },
+  {
+   "directory": "YM/Further",
+   "files": 284,
+   "files_with_used": 51,
+   "declarations": 7982,
+   "used": 789,
+   "outside": 7193,
+   "headlines": 0,
+   "witness": {
+    "H7": 28,
+    "H14": 761
+   }
+  },
+  {
+   "directory": "YM/Extra",
+   "files": 232,
+   "files_with_used": 120,
+   "declarations": 6648,
+   "used": 1973,
+   "outside": 4675,
+   "headlines": 0,
+   "witness": {
+    "H7": 38,
+    "H11": 17,
+    "H12": 49,
+    "H14": 1816,
+    "H15": 1,
+    "H16": 6,
+    "H17": 46
+   }
+  },
+  {
+   "directory": "YM/Planned",
+   "files": 197,
+   "files_with_used": 81,
+   "declarations": 4841,
+   "used": 1315,
+   "outside": 3526,
+   "headlines": 0,
+   "witness": {
+    "H7": 87,
+    "H11": 2,
+    "H14": 1222,
+    "H17": 4
+   }
+  },
+  {
+   "directory": "YM/OPE",
+   "files": 211,
+   "files_with_used": 186,
+   "declarations": 4410,
+   "used": 2216,
+   "outside": 2194,
+   "headlines": 0,
+   "witness": {
+    "H5": 5,
+    "H7": 601,
+    "H8": 28,
+    "H14": 1318,
+    "H16": 6,
+    "H17": 258
+   }
+  },
+  {
+   "directory": "YM/WilsonBulk",
+   "files": 161,
+   "files_with_used": 46,
+   "declarations": 4065,
+   "used": 386,
+   "outside": 3679,
+   "headlines": 0,
+   "witness": {
+    "H7": 386
+   }
+  },
+  {
+   "directory": "YM/Work",
+   "files": 169,
+   "files_with_used": 166,
+   "declarations": 3442,
+   "used": 2990,
+   "outside": 452,
+   "headlines": 0,
+   "witness": {
+    "H7": 3,
+    "H11": 47,
+    "H14": 2650,
+    "H16": 5,
+    "H17": 285
+   }
+  },
+  {
+   "directory": "YM/MultipleContact",
+   "files": 150,
+   "files_with_used": 8,
+   "declarations": 3300,
+   "used": 131,
+   "outside": 3169,
+   "headlines": 0,
+   "witness": {
+    "H4": 9,
+    "H8": 122
+   }
+  },
+  {
+   "directory": "YM/SectorNext",
+   "files": 133,
+   "files_with_used": 67,
+   "declarations": 3269,
+   "used": 1249,
+   "outside": 2020,
+   "headlines": 0,
+   "witness": {
+    "H7": 14,
+    "H11": 1,
+    "H14": 1234
+   }
+  },
+  {
+   "directory": "YM/Pert",
+   "files": 115,
+   "files_with_used": 114,
+   "declarations": 3147,
+   "used": 2140,
+   "outside": 1007,
+   "headlines": 5,
+   "witness": {
+    "H7": 168,
+    "H9": 1,
+    "H10": 5,
+    "H11": 1491,
+    "H12": 440,
+    "H13": 9,
+    "H14": 26
+   }
+  },
+  {
+   "directory": "YM/Contacts",
+   "files": 75,
+   "files_with_used": 62,
+   "declarations": 2748,
+   "used": 1561,
+   "outside": 1187,
+   "headlines": 1,
+   "witness": {
+    "H4": 29,
+    "H8": 1532
+   }
+  },
+  {
+   "directory": "YM/RG05Readout",
+   "files": 70,
+   "files_with_used": 19,
+   "declarations": 2640,
+   "used": 134,
+   "outside": 2506,
+   "headlines": 0,
+   "witness": {
+    "H7": 134
+   }
+  },
+  {
+   "directory": "YM/UVNext",
+   "files": 96,
+   "files_with_used": 51,
+   "declarations": 2481,
+   "used": 1097,
+   "outside": 1384,
+   "headlines": 0,
+   "witness": {
+    "H7": 185,
+    "H11": 57,
+    "H14": 738,
+    "H15": 6,
+    "H16": 111
+   }
+  },
+  {
+   "directory": "YM/MultiNext",
+   "files": 89,
+   "files_with_used": 26,
+   "declarations": 2264,
+   "used": 370,
+   "outside": 1894,
+   "headlines": 0,
+   "witness": {
+    "H14": 370
+   }
+  },
+  {
+   "directory": "YM/Progress",
+   "files": 63,
+   "files_with_used": 22,
+   "declarations": 1559,
+   "used": 391,
+   "outside": 1168,
+   "headlines": 0,
+   "witness": {
+    "H7": 4,
+    "H14": 387
+   }
+  },
+  {
+   "directory": "YM/RG12",
+   "files": 75,
+   "files_with_used": 64,
+   "declarations": 1531,
+   "used": 588,
+   "outside": 943,
+   "headlines": 0,
+   "witness": {
+    "H7": 588
+   }
+  },
+  {
+   "directory": "YM/ProjectorNext",
+   "files": 66,
+   "files_with_used": 4,
+   "declarations": 1449,
+   "used": 18,
+   "outside": 1431,
+   "headlines": 0,
+   "witness": {
+    "H14": 18
+   }
+  },
+  {
+   "directory": "YM/Primitives",
+   "files": 56,
+   "files_with_used": 15,
+   "declarations": 1295,
+   "used": 220,
+   "outside": 1075,
+   "headlines": 0,
+   "witness": {
+    "H7": 2,
+    "H14": 218
+   }
+  },
+  {
+   "directory": "YM/Extension",
+   "files": 57,
+   "files_with_used": 0,
+   "declarations": 1239,
+   "used": 0,
+   "outside": 1239,
+   "headlines": 0,
+   "witness": {}
+  },
+  {
+   "directory": "YM/PertExtension",
+   "files": 33,
+   "files_with_used": 6,
+   "declarations": 1150,
+   "used": 98,
+   "outside": 1052,
+   "headlines": 0,
+   "witness": {
+    "H7": 95,
+    "H16": 3
+   }
+  },
+  {
+   "directory": "YM/Bid",
+   "files": 18,
+   "files_with_used": 18,
+   "declarations": 870,
+   "used": 611,
+   "outside": 259,
+   "headlines": 0,
+   "witness": {
+    "H7": 1,
+    "H11": 5,
+    "H14": 537,
+    "H16": 2,
+    "H17": 66
+   }
+  },
+  {
+   "directory": "YM/EveryPhase",
+   "files": 34,
+   "files_with_used": 34,
+   "declarations": 833,
+   "used": 628,
+   "outside": 205,
+   "headlines": 0,
+   "witness": {
+    "H4": 1,
+    "H5": 2,
+    "H14": 528,
+    "H17": 97
+   }
+  },
+  {
+   "directory": "YM/SectorTools",
+   "files": 34,
+   "files_with_used": 20,
+   "declarations": 774,
+   "used": 210,
+   "outside": 564,
+   "headlines": 0,
+   "witness": {
+    "H14": 210
+   }
+  },
+  {
+   "directory": "YM/RG",
+   "files": 10,
+   "files_with_used": 10,
+   "declarations": 766,
+   "used": 524,
+   "outside": 242,
+   "headlines": 0,
+   "witness": {
+    "H7": 8,
+    "H11": 4,
+    "H14": 242,
+    "H16": 1,
+    "H17": 269
+   }
+  },
+  {
+   "directory": "YM/SharpGram",
+   "files": 27,
+   "files_with_used": 27,
+   "declarations": 720,
+   "used": 337,
+   "outside": 383,
+   "headlines": 3,
+   "witness": {
+    "H7": 34,
+    "H14": 268,
+    "H15": 6,
+    "H16": 29
+   }
+  },
+  {
+   "directory": "YM/R2I",
+   "files": 20,
+   "files_with_used": 14,
+   "declarations": 704,
+   "used": 136,
+   "outside": 568,
+   "headlines": 0,
+   "witness": {
+    "H7": 136
+   }
+  },
+  {
+   "directory": "YM/ProofPorts",
+   "files": 18,
+   "files_with_used": 5,
+   "declarations": 594,
+   "used": 58,
+   "outside": 536,
+   "headlines": 0,
+   "witness": {
+    "H14": 56,
+    "H16": 2
+   }
+  },
+  {
+   "directory": "YM/Euclid",
+   "files": 14,
+   "files_with_used": 13,
+   "declarations": 585,
+   "used": 381,
+   "outside": 204,
+   "headlines": 0,
+   "witness": {
+    "H8": 1,
+    "H14": 172,
+    "H15": 6,
+    "H16": 4,
+    "H17": 198
+   }
+  },
+  {
+   "directory": "YM/Slice",
+   "files": 15,
+   "files_with_used": 15,
+   "declarations": 534,
+   "used": 443,
+   "outside": 91,
+   "headlines": 0,
+   "witness": {
+    "H14": 443
+   }
+  },
+  {
+   "directory": "YM/Cells",
+   "files": 17,
+   "files_with_used": 17,
+   "declarations": 505,
+   "used": 364,
+   "outside": 141,
+   "headlines": 0,
+   "witness": {
+    "H14": 271,
+    "H17": 93
+   }
+  },
+  {
+   "directory": "YM/Trace",
+   "files": 16,
+   "files_with_used": 1,
+   "declarations": 472,
+   "used": 18,
+   "outside": 454,
+   "headlines": 0,
+   "witness": {
+    "H7": 18
+   }
+  },
+  {
+   "directory": "YM/Lattice",
+   "files": 10,
+   "files_with_used": 10,
+   "declarations": 422,
+   "used": 346,
+   "outside": 76,
+   "headlines": 0,
+   "witness": {
+    "H7": 2,
+    "H14": 136,
+    "H16": 6,
+    "H17": 202
+   }
+  },
+  {
+   "directory": "YM/Extraction",
+   "files": 22,
+   "files_with_used": 22,
+   "declarations": 392,
+   "used": 313,
+   "outside": 79,
+   "headlines": 0,
+   "witness": {
+    "H14": 264,
+    "H16": 3,
+    "H17": 46
+   }
+  },
+  {
+   "directory": "YM/Pressure",
+   "files": 7,
+   "files_with_used": 7,
+   "declarations": 390,
+   "used": 270,
+   "outside": 120,
+   "headlines": 0,
+   "witness": {
+    "H14": 265,
+    "H17": 5
+   }
+  },
+  {
+   "directory": "YM/Shift",
+   "files": 8,
+   "files_with_used": 8,
+   "declarations": 388,
+   "used": 263,
+   "outside": 125,
+   "headlines": 0,
+   "witness": {
+    "H14": 169,
+    "H17": 94
+   }
+  },
+  {
+   "directory": "YM/Fields",
+   "files": 7,
+   "files_with_used": 7,
+   "declarations": 382,
+   "used": 253,
+   "outside": 129,
+   "headlines": 0,
+   "witness": {
+    "H5": 4,
+    "H14": 141,
+    "H17": 108
+   }
+  },
+  {
+   "directory": "YM/Org",
+   "files": 4,
+   "files_with_used": 4,
+   "declarations": 325,
+   "used": 163,
+   "outside": 162,
+   "headlines": 0,
+   "witness": {
+    "H11": 1,
+    "H14": 147,
+    "H17": 15
+   }
+  },
+  {
+   "directory": "YM/Branch",
+   "files": 9,
+   "files_with_used": 9,
+   "declarations": 320,
+   "used": 234,
+   "outside": 86,
+   "headlines": 0,
+   "witness": {
+    "H14": 232,
+    "H17": 2
+   }
+  },
+  {
+   "directory": "YM/Integration",
+   "files": 32,
+   "files_with_used": 21,
+   "declarations": 308,
+   "used": 135,
+   "outside": 173,
+   "headlines": 0,
+   "witness": {
+    "H5": 7,
+    "H7": 116,
+    "H17": 12
+   }
+  },
+  {
+   "directory": "YM/Maxwell",
+   "files": 9,
+   "files_with_used": 9,
+   "declarations": 307,
+   "used": 278,
+   "outside": 29,
+   "headlines": 0,
+   "witness": {
+    "H7": 1,
+    "H14": 31,
+    "H15": 95,
+    "H17": 151
+   }
+  },
+  {
+   "directory": "YM/Source",
+   "files": 6,
+   "files_with_used": 6,
+   "declarations": 296,
+   "used": 211,
+   "outside": 85,
+   "headlines": 0,
+   "witness": {
+    "H7": 6,
+    "H14": 57,
+    "H15": 2,
+    "H16": 3,
+    "H17": 143
+   }
+  },
+  {
+   "directory": "YM/Climb",
+   "files": 4,
+   "files_with_used": 4,
+   "declarations": 285,
+   "used": 185,
+   "outside": 100,
+   "headlines": 0,
+   "witness": {
+    "H14": 185
+   }
+  },
+  {
+   "directory": "YM/Mink",
+   "files": 4,
+   "files_with_used": 4,
+   "declarations": 282,
+   "used": 233,
+   "outside": 49,
+   "headlines": 0,
+   "witness": {
+    "H7": 1,
+    "H14": 59,
+    "H17": 173
+   }
+  },
+  {
+   "directory": "YM/Overlay",
+   "files": 9,
+   "files_with_used": 7,
+   "declarations": 279,
+   "used": 56,
+   "outside": 223,
+   "headlines": 0,
+   "witness": {
+    "H14": 50,
+    "H17": 6
+   }
+  },
+  {
+   "directory": "YM/Gauge",
+   "files": 8,
+   "files_with_used": 8,
+   "declarations": 277,
+   "used": 257,
+   "outside": 20,
+   "headlines": 0,
+   "witness": {
+    "H14": 47,
+    "H16": 1,
+    "H17": 209
+   }
+  },
+  {
+   "directory": "YM/Ward",
+   "files": 12,
+   "files_with_used": 12,
+   "declarations": 276,
+   "used": 240,
+   "outside": 36,
+   "headlines": 0,
+   "witness": {
+    "H7": 1,
+    "H14": 239
+   }
+  },
+  {
+   "directory": "YM/Phase",
+   "files": 6,
+   "files_with_used": 6,
+   "declarations": 272,
+   "used": 209,
+   "outside": 63,
+   "headlines": 0,
+   "witness": {
+    "H14": 143,
+    "H17": 66
+   }
+  },
+  {
+   "directory": "YM/PREC",
+   "files": 6,
+   "files_with_used": 6,
+   "declarations": 269,
+   "used": 177,
+   "outside": 92,
+   "headlines": 0,
+   "witness": {
+    "H14": 111,
+    "H17": 66
+   }
+  },
+  {
+   "directory": "YM/Price",
+   "files": 3,
+   "files_with_used": 3,
+   "declarations": 264,
+   "used": 140,
+   "outside": 124,
+   "headlines": 0,
+   "witness": {
+    "H14": 110,
+    "H17": 30
+   }
+  },
+  {
+   "directory": "PublicTheory.lean",
+   "files": 1,
+   "files_with_used": 1,
+   "declarations": 262,
+   "used": 89,
+   "outside": 173,
+   "headlines": 0,
+   "witness": {
+    "H4": 89
+   }
+  },
+  {
+   "directory": "YM/Labels",
+   "files": 6,
+   "files_with_used": 6,
+   "declarations": 246,
+   "used": 210,
+   "outside": 36,
+   "headlines": 0,
+   "witness": {
+    "H7": 1,
+    "H14": 8,
+    "H16": 6,
+    "H17": 195
+   }
+  },
+  {
+   "directory": "YM/Dash",
+   "files": 7,
+   "files_with_used": 7,
+   "declarations": 214,
+   "used": 149,
+   "outside": 65,
+   "headlines": 0,
+   "witness": {
+    "H14": 73,
+    "H17": 76
+   }
+  },
+  {
+   "directory": "YM/Analysis",
+   "files": 11,
+   "files_with_used": 11,
+   "declarations": 208,
+   "used": 177,
+   "outside": 31,
+   "headlines": 0,
+   "witness": {
+    "H7": 1,
+    "H14": 109,
+    "H15": 14,
+    "H17": 53
+   }
+  },
+  {
+   "directory": "YM/PCalc",
+   "files": 4,
+   "files_with_used": 4,
+   "declarations": 204,
+   "used": 123,
+   "outside": 81,
+   "headlines": 0,
+   "witness": {
+    "H7": 1,
+    "H14": 65,
+    "H17": 57
+   }
+  },
+  {
+   "directory": "YM/OS",
+   "files": 8,
+   "files_with_used": 8,
+   "declarations": 199,
+   "used": 144,
+   "outside": 55,
+   "headlines": 0,
+   "witness": {
+    "H14": 91,
+    "H17": 53
+   }
+  },
+  {
+   "directory": "YM/RG17",
+   "files": 11,
+   "files_with_used": 8,
+   "declarations": 197,
+   "used": 37,
+   "outside": 160,
+   "headlines": 0,
+   "witness": {
+    "H7": 37
+   }
+  },
+  {
+   "directory": "YM/Marker",
+   "files": 3,
+   "files_with_used": 3,
+   "declarations": 188,
+   "used": 171,
+   "outside": 17,
+   "headlines": 0,
+   "witness": {
+    "H7": 1,
+    "H14": 54,
+    "H17": 116
+   }
+  },
+  {
+   "directory": "YM/Space",
+   "files": 3,
+   "files_with_used": 3,
+   "declarations": 180,
+   "used": 154,
+   "outside": 26,
+   "headlines": 0,
+   "witness": {
+    "H7": 3,
+    "H14": 24,
+    "H17": 127
+   }
+  },
+  {
+   "directory": "YM/SNAG",
+   "files": 5,
+   "files_with_used": 5,
+   "declarations": 173,
+   "used": 161,
+   "outside": 12,
+   "headlines": 0,
+   "witness": {
+    "H14": 161
+   }
+  },
+  {
+   "directory": "YM/Ground",
+   "files": 5,
+   "files_with_used": 5,
+   "declarations": 163,
+   "used": 139,
+   "outside": 24,
+   "headlines": 0,
+   "witness": {
+    "H14": 136,
+    "H17": 3
+   }
+  },
+  {
+   "directory": "ChallengeSpec.lean",
+   "files": 1,
+   "files_with_used": 1,
+   "declarations": 158,
+   "used": 67,
+   "outside": 91,
+   "headlines": 0,
+   "witness": {
+    "H4": 67
+   }
+  },
+  {
+   "directory": "YM/Spin",
+   "files": 6,
+   "files_with_used": 6,
+   "declarations": 157,
+   "used": 141,
+   "outside": 16,
+   "headlines": 0,
+   "witness": {
+    "H14": 141
+   }
+  },
+  {
+   "directory": "YM/Frontier6",
+   "files": 3,
+   "files_with_used": 3,
+   "declarations": 131,
+   "used": 6,
+   "outside": 125,
+   "headlines": 0,
+   "witness": {
+    "H7": 6
+   }
+  },
+  {
+   "directory": "YM/Distribution",
+   "files": 2,
+   "files_with_used": 2,
+   "declarations": 130,
+   "used": 103,
+   "outside": 27,
+   "headlines": 0,
+   "witness": {
+    "H7": 1,
+    "H14": 51,
+    "H17": 51
+   }
+  },
+  {
+   "directory": "YM/Compact",
+   "files": 3,
+   "files_with_used": 3,
+   "declarations": 125,
+   "used": 119,
+   "outside": 6,
+   "headlines": 0,
+   "witness": {
+    "H14": 119
+   }
+  },
+  {
+   "directory": "YM/Corona",
+   "files": 4,
+   "files_with_used": 4,
+   "declarations": 119,
+   "used": 119,
+   "outside": 0,
+   "headlines": 0,
+   "witness": {
+    "H14": 116,
+    "H17": 3
+   }
+  },
+  {
+   "directory": "YM/Heat",
+   "files": 5,
+   "files_with_used": 5,
+   "declarations": 119,
+   "used": 106,
+   "outside": 13,
+   "headlines": 0,
+   "witness": {
+    "H7": 1,
+    "H14": 26,
+    "H17": 79
+   }
+  },
+  {
+   "directory": "YM/Complex",
+   "files": 3,
+   "files_with_used": 3,
+   "declarations": 118,
+   "used": 86,
+   "outside": 32,
+   "headlines": 0,
+   "witness": {
+    "H14": 86
+   }
+  },
+  {
+   "directory": "YM/Shoot",
+   "files": 3,
+   "files_with_used": 3,
+   "declarations": 117,
+   "used": 74,
+   "outside": 43,
+   "headlines": 0,
+   "witness": {
+    "H11": 24,
+    "H14": 31,
+    "H17": 19
+   }
+  },
+  {
+   "directory": "YM/CellFourier",
+   "files": 4,
+   "files_with_used": 4,
+   "declarations": 116,
+   "used": 86,
+   "outside": 30,
+   "headlines": 0,
+   "witness": {
+    "H14": 75,
+    "H17": 11
+   }
+  },
+  {
+   "directory": "YM/UVExt",
+   "files": 6,
+   "files_with_used": 1,
+   "declarations": 115,
+   "used": 2,
+   "outside": 113,
+   "headlines": 0,
+   "witness": {
+    "H7": 2
+   }
+  },
+  {
+   "directory": "YM/Laurent",
+   "files": 4,
+   "files_with_used": 4,
+   "declarations": 110,
+   "used": 94,
+   "outside": 16,
+   "headlines": 0,
+   "witness": {
+    "H7": 1,
+    "H14": 84,
+    "H17": 9
+   }
+  },
+  {
+   "directory": "YM/Boundary",
+   "files": 1,
+   "files_with_used": 1,
+   "declarations": 105,
+   "used": 50,
+   "outside": 55,
+   "headlines": 0,
+   "witness": {
+    "H14": 19,
+    "H17": 31
+   }
+  },
+  {
+   "directory": "YM/Contact",
+   "files": 3,
+   "files_with_used": 1,
+   "declarations": 96,
+   "used": 7,
+   "outside": 89,
+   "headlines": 0,
+   "witness": {
+    "H7": 7
+   }
+  },
+  {
+   "directory": "YM/Spec",
+   "files": 1,
+   "files_with_used": 1,
+   "declarations": 90,
+   "used": 49,
+   "outside": 41,
+   "headlines": 0,
+   "witness": {
+    "H5": 1,
+    "H11": 4,
+    "H14": 16,
+    "H15": 1,
+    "H16": 4,
+    "H17": 23
+   }
+  },
+  {
+   "directory": "YM/Exterior",
+   "files": 3,
+   "files_with_used": 3,
+   "declarations": 85,
+   "used": 74,
+   "outside": 11,
+   "headlines": 0,
+   "witness": {
+    "H7": 2,
+    "H14": 47,
+    "H17": 25
+   }
+  },
+  {
+   "directory": "YM/Ovens",
+   "files": 1,
+   "files_with_used": 1,
+   "declarations": 83,
+   "used": 50,
+   "outside": 33,
+   "headlines": 0,
+   "witness": {
+    "H14": 50
+   }
+  },
+  {
+   "directory": "YM/Ac",
+   "files": 3,
+   "files_with_used": 3,
+   "declarations": 71,
+   "used": 59,
+   "outside": 12,
+   "headlines": 0,
+   "witness": {
+    "H14": 58,
+    "H17": 1
+   }
+  },
+  {
+   "directory": "YM/Tree",
+   "files": 2,
+   "files_with_used": 2,
+   "declarations": 70,
+   "used": 55,
+   "outside": 15,
+   "headlines": 0,
+   "witness": {
+    "H14": 41,
+    "H17": 14
+   }
+  },
+  {
+   "directory": "YM/Nonperturbative",
+   "files": 3,
+   "files_with_used": 3,
+   "declarations": 69,
+   "used": 22,
+   "outside": 47,
+   "headlines": 3,
+   "witness": {
+    "H4": 5,
+    "H5": 14,
+    "H6": 1,
+    "H7": 2
+   }
+  },
+  {
+   "directory": "YM/Paley",
+   "files": 4,
+   "files_with_used": 4,
+   "declarations": 61,
+   "used": 39,
+   "outside": 22,
+   "headlines": 0,
+   "witness": {
+    "H14": 39
+   }
+  },
+  {
+   "directory": "PublicView.lean",
+   "files": 1,
+   "files_with_used": 1,
+   "declarations": 60,
+   "used": 49,
+   "outside": 11,
+   "headlines": 0,
+   "witness": {
+    "H4": 46,
+    "H7": 3
+   }
+  },
+  {
+   "directory": "YM/Spectral",
+   "files": 2,
+   "files_with_used": 2,
+   "declarations": 56,
+   "used": 24,
+   "outside": 32,
+   "headlines": 0,
+   "witness": {
+    "H14": 16,
+    "H17": 8
+   }
+  },
+  {
+   "directory": "YM/Hilbert",
+   "files": 1,
+   "files_with_used": 1,
+   "declarations": 54,
+   "used": 26,
+   "outside": 28,
+   "headlines": 0,
+   "witness": {
+    "H14": 15,
+    "H17": 11
+   }
+  },
+  {
+   "directory": "YM/Vac",
+   "files": 3,
+   "files_with_used": 3,
+   "declarations": 52,
+   "used": 43,
+   "outside": 9,
+   "headlines": 0,
+   "witness": {
+    "H14": 37,
+    "H17": 6
+   }
+  },
+  {
+   "directory": "YM/Trace2",
+   "files": 1,
+   "files_with_used": 1,
+   "declarations": 51,
+   "used": 1,
+   "outside": 50,
+   "headlines": 0,
+   "witness": {
+    "H15": 1
+   }
+  },
+  {
+   "directory": "PublicWilson.lean",
+   "files": 1,
+   "files_with_used": 1,
+   "declarations": 48,
+   "used": 30,
+   "outside": 18,
+   "headlines": 0,
+   "witness": {
+    "H4": 30
+   }
+  },
+  {
+   "directory": "YM/Wilson",
+   "files": 2,
+   "files_with_used": 2,
+   "declarations": 43,
+   "used": 41,
+   "outside": 2,
+   "headlines": 0,
+   "witness": {
+    "H7": 1,
+    "H14": 19,
+    "H17": 21
+   }
+  },
+  {
+   "directory": "YM/TimeKernel",
+   "files": 2,
+   "files_with_used": 2,
+   "declarations": 39,
+   "used": 32,
+   "outside": 7,
+   "headlines": 0,
+   "witness": {
+    "H14": 32
+   }
+  },
+  {
+   "directory": "YM/Axis",
+   "files": 2,
+   "files_with_used": 2,
+   "declarations": 33,
+   "used": 32,
+   "outside": 1,
+   "headlines": 0,
+   "witness": {
+    "H14": 32
+   }
+  },
+  {
+   "directory": "YM/LocalH",
+   "files": 2,
+   "files_with_used": 2,
+   "declarations": 28,
+   "used": 26,
+   "outside": 2,
+   "headlines": 0,
+   "witness": {
+    "H14": 26
+   }
+  },
+  {
+   "directory": "YM/Examples",
+   "files": 1,
+   "files_with_used": 1,
+   "declarations": 24,
+   "used": 21,
+   "outside": 3,
+   "headlines": 0,
+   "witness": {
+    "H4": 21
+   }
+  },
+  {
+   "directory": "YM/Spark",
+   "files": 2,
+   "files_with_used": 2,
+   "declarations": 20,
+   "used": 18,
+   "outside": 2,
+   "headlines": 0,
+   "witness": {
+    "H14": 18
+   }
+  },
+  {
+   "directory": "HierarchyBridge.lean",
+   "files": 1,
+   "files_with_used": 1,
+   "declarations": 18,
+   "used": 13,
+   "outside": 5,
+   "headlines": 0,
+   "witness": {
+    "H4": 13
+   }
+  },
+  {
+   "directory": "WilsonBridge.lean",
+   "files": 1,
+   "files_with_used": 1,
+   "declarations": 17,
+   "used": 14,
+   "outside": 3,
+   "headlines": 0,
+   "witness": {
+    "H4": 13,
+    "H17": 1
+   }
+  },
+  {
+   "directory": "YM/Analytic",
+   "files": 3,
+   "files_with_used": 2,
+   "declarations": 16,
+   "used": 13,
+   "outside": 3,
+   "headlines": 0,
+   "witness": {
+    "H14": 13
+   }
+  },
+  {
+   "directory": "YM/Lane",
+   "files": 1,
+   "files_with_used": 1,
+   "declarations": 16,
+   "used": 15,
+   "outside": 1,
+   "headlines": 0,
+   "witness": {
+    "H14": 12,
+    "H17": 3
+   }
+  },
+  {
+   "directory": "TraceBridge.lean",
+   "files": 1,
+   "files_with_used": 1,
+   "declarations": 15,
+   "used": 7,
+   "outside": 8,
+   "headlines": 0,
+   "witness": {
+    "H4": 7
+   }
+  },
+  {
+   "directory": "YM/Independent",
+   "files": 2,
+   "files_with_used": 2,
+   "declarations": 15,
+   "used": 10,
+   "outside": 5,
+   "headlines": 1,
+   "witness": {
+    "H5": 3,
+    "H7": 3,
+    "H17": 4
+   }
+  },
+  {
+   "directory": "ContactSpec.lean",
+   "files": 1,
+   "files_with_used": 1,
+   "declarations": 5,
+   "used": 5,
+   "outside": 0,
+   "headlines": 0,
+   "witness": {
+    "H4": 5
+   }
+  },
+  {
+   "directory": "ConcreteSU2.lean",
+   "files": 1,
+   "files_with_used": 1,
+   "declarations": 4,
+   "used": 4,
+   "outside": 0,
+   "headlines": 2,
+   "witness": {
+    "H3": 1,
+    "H4": 3
+   }
+  },
+  {
+   "directory": "YM/Integrated.lean",
+   "files": 1,
+   "files_with_used": 1,
+   "declarations": 4,
+   "used": 4,
+   "outside": 0,
+   "headlines": 0,
+   "witness": {
+    "H14": 3,
+    "H17": 1
+   }
+  },
+  {
+   "directory": "Construction.lean",
+   "files": 1,
+   "files_with_used": 1,
+   "declarations": 1,
+   "used": 1,
+   "outside": 0,
+   "headlines": 1,
+   "witness": {
+    "H2": 1
+   }
+  },
+  {
+   "directory": "ContactBridge.lean",
+   "files": 1,
+   "files_with_used": 1,
+   "declarations": 1,
+   "used": 1,
+   "outside": 0,
+   "headlines": 0,
+   "witness": {
+    "H4": 1
+   }
+  },
+  {
+   "directory": "Solution.lean",
+   "files": 1,
+   "files_with_used": 1,
+   "declarations": 1,
+   "used": 1,
+   "outside": 0,
+   "headlines": 1,
+   "witness": {
+    "H1": 1
+   }
+  },
+  {
+   "directory": "YM/B70FreeStationaryConnection.lean",
+   "files": 1,
+   "files_with_used": 0,
+   "declarations": 1,
+   "used": 0,
+   "outside": 1,
+   "headlines": 0,
+   "witness": {}
+  },
+  {
+   "directory": "YM/B70NonflatLogdetConnection.lean",
+   "files": 1,
+   "files_with_used": 1,
+   "declarations": 1,
+   "used": 1,
+   "outside": 0,
+   "headlines": 0,
+   "witness": {
+    "H14": 1
+   }
+  }
+ ],
+ "a_single_witness_directories": {
+  "H1": [
+   {
+    "directory": "Solution",
+    "used": 1
+   }
+  ],
+  "H2": [
+   {
+    "directory": "Construction",
+    "used": 1
+   }
+  ],
+  "H4": [
+   {
+    "directory": "PublicTheory",
+    "used": 89
+   },
+   {
+    "directory": "ChallengeSpec",
+    "used": 67
+   },
+   {
+    "directory": "PublicWilson",
+    "used": 30
+   },
+   {
+    "directory": "YM/Examples",
+    "used": 21
+   },
+   {
+    "directory": "HierarchyBridge",
+    "used": 13
+   },
+   {
+    "directory": "TraceBridge",
+    "used": 7
+   },
+   {
+    "directory": "ContactSpec",
+    "used": 5
+   },
+   {
+    "directory": "ContactBridge",
+    "used": 1
+   }
+  ],
+  "H7": [
+   {
+    "directory": "YM/FullVolume",
+    "used": 6826
+   },
+   {
+    "directory": "YM/RG08",
+    "used": 6915
+   },
+   {
+    "directory": "YM/RemainderComparison",
+    "used": 1295
+   },
+   {
+    "directory": "YM/WilsonBulk",
+    "used": 386
+   },
+   {
+    "directory": "YM/RG05Readout",
+    "used": 134
+   },
+   {
+    "directory": "YM/RG12",
+    "used": 588
+   },
+   {
+    "directory": "YM/R2I",
+    "used": 136
+   },
+   {
+    "directory": "YM/Trace",
+    "used": 18
+   },
+   {
+    "directory": "YM/RG17",
+    "used": 37
+   },
+   {
+    "directory": "YM/Frontier6",
+    "used": 6
+   },
+   {
+    "directory": "YM/UVExt",
+    "used": 2
+   },
+   {
+    "directory": "YM/Contact",
+    "used": 7
+   }
+  ],
+  "H14": [
+   {
+    "directory": "YM/UVExtension",
+    "used": 5742
+   },
+   {
+    "directory": "YM/MultiNext",
+    "used": 370
+   },
+   {
+    "directory": "YM/ProjectorNext",
+    "used": 18
+   },
+   {
+    "directory": "YM/SectorTools",
+    "used": 210
+   },
+   {
+    "directory": "YM/Slice",
+    "used": 443
+   },
+   {
+    "directory": "YM/Climb",
+    "used": 185
+   },
+   {
+    "directory": "YM/SNAG",
+    "used": 161
+   },
+   {
+    "directory": "YM/Spin",
+    "used": 141
+   },
+   {
+    "directory": "YM/Compact",
+    "used": 119
+   },
+   {
+    "directory": "YM/Complex",
+    "used": 86
+   },
+   {
+    "directory": "YM/Ovens",
+    "used": 50
+   },
+   {
+    "directory": "YM/Paley",
+    "used": 39
+   },
+   {
+    "directory": "YM/TimeKernel",
+    "used": 32
+   },
+   {
+    "directory": "YM/Axis",
+    "used": 32
+   },
+   {
+    "directory": "YM/LocalH",
+    "used": 26
+   },
+   {
+    "directory": "YM/Spark",
+    "used": 18
+   },
+   {
+    "directory": "YM/Analytic",
+    "used": 13
+   },
+   {
+    "directory": "YM/B70NonflatLogdetConnection.lean",
+    "used": 1
+   }
+  ],
+  "H15": [
+   {
+    "directory": "YM/Trace2",
+    "used": 1
+   }
+  ]
+ },
+ "a_import_closure_branch_table": [
+  {
+   "directory": "YM/RG08",
+   "files": 857,
+   "import_closure_files": {
+    "H1": 857,
+    "H2": 857,
+    "H3": 857,
+    "H4": 857,
+    "H5": 857,
+    "H6": 857,
+    "H7": 857,
+    "H8": 0,
+    "H9": 0,
+    "H10": 0,
+    "H11": 0,
+    "H12": 0,
+    "H13": 0,
+    "H14": 0,
+    "H15": 0,
+    "H16": 0,
+    "H17": 0
+   }
+  },
+  {
+   "directory": "YM/TraceExtension",
+   "files": 718,
+   "import_closure_files": {
+    "H1": 718,
+    "H2": 718,
+    "H3": 718,
+    "H4": 718,
+    "H5": 718,
+    "H6": 718,
+    "H7": 718,
+    "H8": 0,
+    "H9": 0,
+    "H10": 0,
+    "H11": 0,
+    "H12": 0,
+    "H13": 0,
+    "H14": 0,
+    "H15": 0,
+    "H16": 0,
+    "H17": 718
+   }
+  },
+  {
+   "directory": "YM/FullVolume",
+   "files": 653,
+   "import_closure_files": {
+    "H1": 653,
+    "H2": 653,
+    "H3": 653,
+    "H4": 653,
+    "H5": 653,
+    "H6": 653,
+    "H7": 653,
+    "H8": 0,
+    "H9": 0,
+    "H10": 0,
+    "H11": 0,
+    "H12": 0,
+    "H13": 0,
+    "H14": 0,
+    "H15": 0,
+    "H16": 0,
+    "H17": 0
+   }
+  },
+  {
+   "directory": "YM/UVExtension",
+   "files": 509,
+   "import_closure_files": {
+    "H1": 509,
+    "H2": 509,
+    "H3": 509,
+    "H4": 509,
+    "H5": 509,
+    "H6": 509,
+    "H7": 509,
+    "H8": 0,
+    "H9": 0,
+    "H10": 0,
+    "H11": 0,
+    "H12": 0,
+    "H13": 0,
+    "H14": 509,
+    "H15": 0,
+    "H16": 0,
+    "H17": 0
+   }
+  },
+  {
+   "directory": "YM/RemainderComparison",
+   "files": 322,
+   "import_closure_files": {
+    "H1": 322,
+    "H2": 322,
+    "H3": 322,
+    "H4": 322,
+    "H5": 322,
+    "H6": 322,
+    "H7": 322,
+    "H8": 0,
+    "H9": 0,
+    "H10": 0,
+    "H11": 0,
+    "H12": 0,
+    "H13": 0,
+    "H14": 0,
+    "H15": 0,
+    "H16": 0,
+    "H17": 0
+   }
+  },
+  {
+   "directory": "YM/OPE",
+   "files": 211,
+   "import_closure_files": {
+    "H1": 211,
+    "H2": 211,
+    "H3": 211,
+    "H4": 211,
+    "H5": 211,
+    "H6": 211,
+    "H7": 211,
+    "H8": 116,
+    "H9": 0,
+    "H10": 0,
+    "H11": 0,
+    "H12": 0,
+    "H13": 0,
+    "H14": 205,
+    "H15": 133,
+    "H16": 133,
+    "H17": 138
+   }
+  },
+  {
+   "directory": "YM/WilsonBulk",
+   "files": 161,
+   "import_closure_files": {
+    "H1": 161,
+    "H2": 161,
+    "H3": 161,
+    "H4": 161,
+    "H5": 161,
+    "H6": 161,
+    "H7": 161,
+    "H8": 0,
+    "H9": 0,
+    "H10": 0,
+    "H11": 0,
+    "H12": 0,
+    "H13": 0,
+    "H14": 0,
+    "H15": 0,
+    "H16": 0,
+    "H17": 0
+   }
+  },
+  {
+   "directory": "YM/MultipleContact",
+   "files": 150,
+   "import_closure_files": {
+    "H1": 150,
+    "H2": 150,
+    "H3": 150,
+    "H4": 150,
+    "H5": 150,
+    "H6": 150,
+    "H7": 150,
+    "H8": 150,
+    "H9": 0,
+    "H10": 0,
+    "H11": 0,
+    "H12": 0,
+    "H13": 0,
+    "H14": 0,
+    "H15": 0,
+    "H16": 0,
+    "H17": 0
+   }
+  },
+  {
+   "directory": "YM/Pert",
+   "files": 115,
+   "import_closure_files": {
+    "H1": 115,
+    "H2": 115,
+    "H3": 115,
+    "H4": 115,
+    "H5": 115,
+    "H6": 115,
+    "H7": 115,
+    "H8": 0,
+    "H9": 84,
+    "H10": 91,
+    "H11": 100,
+    "H12": 95,
+    "H13": 101,
+    "H14": 9,
+    "H15": 0,
+    "H16": 0,
+    "H17": 0
+   }
+  },
+  {
+   "directory": "YM/Contacts",
+   "files": 75,
+   "import_closure_files": {
+    "H1": 75,
+    "H2": 75,
+    "H3": 75,
+    "H4": 75,
+    "H5": 75,
+    "H6": 75,
+    "H7": 75,
+    "H8": 75,
+    "H9": 0,
+    "H10": 0,
+    "H11": 0,
+    "H12": 0,
+    "H13": 0,
+    "H14": 0,
+    "H15": 0,
+    "H16": 0,
+    "H17": 0
+   }
+  },
+  {
+   "directory": "YM/RG12",
+   "files": 75,
+   "import_closure_files": {
+    "H1": 75,
+    "H2": 75,
+    "H3": 75,
+    "H4": 75,
+    "H5": 75,
+    "H6": 75,
+    "H7": 75,
+    "H8": 0,
+    "H9": 0,
+    "H10": 0,
+    "H11": 0,
+    "H12": 0,
+    "H13": 0,
+    "H14": 0,
+    "H15": 0,
+    "H16": 0,
+    "H17": 0
+   }
+  },
+  {
+   "directory": "YM/RG05Readout",
+   "files": 70,
+   "import_closure_files": {
+    "H1": 70,
+    "H2": 70,
+    "H3": 70,
+    "H4": 70,
+    "H5": 70,
+    "H6": 70,
+    "H7": 70,
+    "H8": 0,
+    "H9": 0,
+    "H10": 0,
+    "H11": 0,
+    "H12": 0,
+    "H13": 0,
+    "H14": 0,
+    "H15": 0,
+    "H16": 0,
+    "H17": 0
+   }
+  },
+  {
+   "directory": "YM/Extension",
+   "files": 57,
+   "import_closure_files": {
+    "H1": 57,
+    "H2": 57,
+    "H3": 57,
+    "H4": 57,
+    "H5": 57,
+    "H6": 57,
+    "H7": 57,
+    "H8": 0,
+    "H9": 0,
+    "H10": 0,
+    "H11": 0,
+    "H12": 0,
+    "H13": 0,
+    "H14": 0,
+    "H15": 0,
+    "H16": 0,
+    "H17": 0
+   }
+  },
+  {
+   "directory": "YM/EveryPhase",
+   "files": 34,
+   "import_closure_files": {
+    "H1": 34,
+    "H2": 34,
+    "H3": 34,
+    "H4": 34,
+    "H5": 34,
+    "H6": 34,
+    "H7": 34,
+    "H8": 0,
+    "H9": 0,
+    "H10": 0,
+    "H11": 0,
+    "H12": 0,
+    "H13": 0,
+    "H14": 34,
+    "H15": 34,
+    "H16": 34,
+    "H17": 34
+   }
+  },
+  {
+   "directory": "YM/PertExtension",
+   "files": 33,
+   "import_closure_files": {
+    "H1": 33,
+    "H2": 33,
+    "H3": 33,
+    "H4": 33,
+    "H5": 33,
+    "H6": 33,
+    "H7": 33,
+    "H8": 0,
+    "H9": 0,
+    "H10": 0,
+    "H11": 0,
+    "H12": 0,
+    "H13": 0,
+    "H14": 30,
+    "H15": 30,
+    "H16": 30,
+    "H17": 0
+   }
+  },
+  {
+   "directory": "YM/Integration",
+   "files": 32,
+   "import_closure_files": {
+    "H1": 32,
+    "H2": 32,
+    "H3": 32,
+    "H4": 32,
+    "H5": 32,
+    "H6": 32,
+    "H7": 32,
+    "H8": 0,
+    "H9": 0,
+    "H10": 0,
+    "H11": 0,
+    "H12": 0,
+    "H13": 0,
+    "H14": 0,
+    "H15": 0,
+    "H16": 0,
+    "H17": 1
+   }
+  },
+  {
+   "directory": "YM/SharpGram",
+   "files": 27,
+   "import_closure_files": {
+    "H1": 27,
+    "H2": 27,
+    "H3": 27,
+    "H4": 27,
+    "H5": 27,
+    "H6": 27,
+    "H7": 27,
+    "H8": 0,
+    "H9": 0,
+    "H10": 0,
+    "H11": 0,
+    "H12": 0,
+    "H13": 0,
+    "H14": 25,
+    "H15": 3,
+    "H16": 3,
+    "H17": 0
+   }
+  },
+  {
+   "directory": "YM/R2I",
+   "files": 20,
+   "import_closure_files": {
+    "H1": 20,
+    "H2": 20,
+    "H3": 20,
+    "H4": 20,
+    "H5": 20,
+    "H6": 20,
+    "H7": 20,
+    "H8": 0,
+    "H9": 0,
+    "H10": 0,
+    "H11": 0,
+    "H12": 0,
+    "H13": 0,
+    "H14": 0,
+    "H15": 0,
+    "H16": 0,
+    "H17": 0
+   }
+  },
+  {
+   "directory": "YM/Trace",
+   "files": 16,
+   "import_closure_files": {
+    "H1": 16,
+    "H2": 16,
+    "H3": 16,
+    "H4": 16,
+    "H5": 16,
+    "H6": 16,
+    "H7": 16,
+    "H8": 0,
+    "H9": 0,
+    "H10": 0,
+    "H11": 0,
+    "H12": 0,
+    "H13": 0,
+    "H14": 13,
+    "H15": 13,
+    "H16": 13,
+    "H17": 0
+   }
+  },
+  {
+   "directory": "YM/RG17",
+   "files": 11,
+   "import_closure_files": {
+    "H1": 11,
+    "H2": 11,
+    "H3": 11,
+    "H4": 11,
+    "H5": 11,
+    "H6": 11,
+    "H7": 11,
+    "H8": 0,
+    "H9": 0,
+    "H10": 0,
+    "H11": 0,
+    "H12": 0,
+    "H13": 0,
+    "H14": 0,
+    "H15": 0,
+    "H16": 0,
+    "H17": 0
+   }
+  },
+  {
+   "directory": "YM/UVExt",
+   "files": 6,
+   "import_closure_files": {
+    "H1": 6,
+    "H2": 6,
+    "H3": 6,
+    "H4": 6,
+    "H5": 6,
+    "H6": 6,
+    "H7": 6,
+    "H8": 0,
+    "H9": 0,
+    "H10": 0,
+    "H11": 0,
+    "H12": 0,
+    "H13": 0,
+    "H14": 0,
+    "H15": 0,
+    "H16": 0,
+    "H17": 0
+   }
+  },
+  {
+   "directory": "YM/Contact",
+   "files": 3,
+   "import_closure_files": {
+    "H1": 3,
+    "H2": 3,
+    "H3": 3,
+    "H4": 3,
+    "H5": 3,
+    "H6": 3,
+    "H7": 3,
+    "H8": 0,
+    "H9": 0,
+    "H10": 0,
+    "H11": 0,
+    "H12": 0,
+    "H13": 0,
+    "H14": 0,
+    "H15": 0,
+    "H16": 0,
+    "H17": 0
+   }
+  },
+  {
+   "directory": "YM/Frontier6",
+   "files": 3,
+   "import_closure_files": {
+    "H1": 3,
+    "H2": 3,
+    "H3": 3,
+    "H4": 3,
+    "H5": 3,
+    "H6": 3,
+    "H7": 3,
+    "H8": 0,
+    "H9": 0,
+    "H10": 0,
+    "H11": 0,
+    "H12": 0,
+    "H13": 0,
+    "H14": 0,
+    "H15": 0,
+    "H16": 0,
+    "H17": 0
+   }
+  },
+  {
+   "directory": "YM/Nonperturbative",
+   "files": 3,
+   "import_closure_files": {
+    "H1": 3,
+    "H2": 3,
+    "H3": 3,
+    "H4": 3,
+    "H5": 3,
+    "H6": 1,
+    "H7": 1,
+    "H8": 0,
+    "H9": 0,
+    "H10": 0,
+    "H11": 0,
+    "H12": 0,
+    "H13": 0,
+    "H14": 0,
+    "H15": 0,
+    "H16": 0,
+    "H17": 0
+   }
+  },
+  {
+   "directory": "YM/Independent",
+   "files": 2,
+   "import_closure_files": {
+    "H1": 2,
+    "H2": 2,
+    "H3": 2,
+    "H4": 2,
+    "H5": 2,
+    "H6": 2,
+    "H7": 2,
+    "H8": 0,
+    "H9": 0,
+    "H10": 0,
+    "H11": 0,
+    "H12": 0,
+    "H13": 0,
+    "H14": 0,
+    "H15": 0,
+    "H16": 0,
+    "H17": 1
+   }
+  },
+  {
+   "directory": "ChallengeSpec.lean",
+   "files": 1,
+   "import_closure_files": {
+    "H1": 1,
+    "H2": 1,
+    "H3": 1,
+    "H4": 1,
+    "H5": 0,
+    "H6": 0,
+    "H7": 0,
+    "H8": 0,
+    "H9": 0,
+    "H10": 0,
+    "H11": 0,
+    "H12": 0,
+    "H13": 0,
+    "H14": 0,
+    "H15": 0,
+    "H16": 0,
+    "H17": 0
+   }
+  },
+  {
+   "directory": "ConcreteSU2.lean",
+   "files": 1,
+   "import_closure_files": {
+    "H1": 0,
+    "H2": 0,
+    "H3": 1,
+    "H4": 1,
+    "H5": 0,
+    "H6": 0,
+    "H7": 0,
+    "H8": 0,
+    "H9": 0,
+    "H10": 0,
+    "H11": 0,
+    "H12": 0,
+    "H13": 0,
+    "H14": 0,
+    "H15": 0,
+    "H16": 0,
+    "H17": 0
+   }
+  },
+  {
+   "directory": "Construction.lean",
+   "files": 1,
+   "import_closure_files": {
+    "H1": 1,
+    "H2": 1,
+    "H3": 1,
+    "H4": 1,
+    "H5": 0,
+    "H6": 0,
+    "H7": 0,
+    "H8": 0,
+    "H9": 0,
+    "H10": 0,
+    "H11": 0,
+    "H12": 0,
+    "H13": 0,
+    "H14": 0,
+    "H15": 0,
+    "H16": 0,
+    "H17": 0
+   }
+  },
+  {
+   "directory": "ContactBridge.lean",
+   "files": 1,
+   "import_closure_files": {
+    "H1": 1,
+    "H2": 1,
+    "H3": 1,
+    "H4": 1,
+    "H5": 0,
+    "H6": 0,
+    "H7": 0,
+    "H8": 0,
+    "H9": 0,
+    "H10": 0,
+    "H11": 0,
+    "H12": 0,
+    "H13": 0,
+    "H14": 0,
+    "H15": 0,
+    "H16": 0,
+    "H17": 0
+   }
+  },
+  {
+   "directory": "ContactSpec.lean",
+   "files": 1,
+   "import_closure_files": {
+    "H1": 1,
+    "H2": 1,
+    "H3": 1,
+    "H4": 1,
+    "H5": 0,
+    "H6": 0,
+    "H7": 0,
+    "H8": 0,
+    "H9": 0,
+    "H10": 0,
+    "H11": 0,
+    "H12": 0,
+    "H13": 0,
+    "H14": 0,
+    "H15": 0,
+    "H16": 0,
+    "H17": 0
+   }
+  },
+  {
+   "directory": "HierarchyBridge.lean",
+   "files": 1,
+   "import_closure_files": {
+    "H1": 1,
+    "H2": 1,
+    "H3": 1,
+    "H4": 1,
+    "H5": 0,
+    "H6": 0,
+    "H7": 0,
+    "H8": 0,
+    "H9": 0,
+    "H10": 0,
+    "H11": 0,
+    "H12": 0,
+    "H13": 0,
+    "H14": 0,
+    "H15": 0,
+    "H16": 0,
+    "H17": 0
+   }
+  },
+  {
+   "directory": "PublicTheory.lean",
+   "files": 1,
+   "import_closure_files": {
+    "H1": 1,
+    "H2": 1,
+    "H3": 1,
+    "H4": 1,
+    "H5": 0,
+    "H6": 0,
+    "H7": 0,
+    "H8": 0,
+    "H9": 0,
+    "H10": 0,
+    "H11": 0,
+    "H12": 0,
+    "H13": 0,
+    "H14": 0,
+    "H15": 0,
+    "H16": 0,
+    "H17": 0
+   }
+  },
+  {
+   "directory": "PublicView.lean",
+   "files": 1,
+   "import_closure_files": {
+    "H1": 1,
+    "H2": 1,
+    "H3": 1,
+    "H4": 1,
+    "H5": 0,
+    "H6": 0,
+    "H7": 0,
+    "H8": 0,
+    "H9": 0,
+    "H10": 0,
+    "H11": 0,
+    "H12": 0,
+    "H13": 0,
+    "H14": 0,
+    "H15": 0,
+    "H16": 0,
+    "H17": 0
+   }
+  },
+  {
+   "directory": "PublicWilson.lean",
+   "files": 1,
+   "import_closure_files": {
+    "H1": 1,
+    "H2": 1,
+    "H3": 1,
+    "H4": 1,
+    "H5": 0,
+    "H6": 0,
+    "H7": 0,
+    "H8": 0,
+    "H9": 0,
+    "H10": 0,
+    "H11": 0,
+    "H12": 0,
+    "H13": 0,
+    "H14": 0,
+    "H15": 0,
+    "H16": 0,
+    "H17": 0
+   }
+  },
+  {
+   "directory": "Solution.lean",
+   "files": 1,
+   "import_closure_files": {
+    "H1": 1,
+    "H2": 0,
+    "H3": 1,
+    "H4": 1,
+    "H5": 0,
+    "H6": 0,
+    "H7": 0,
+    "H8": 0,
+    "H9": 0,
+    "H10": 0,
+    "H11": 0,
+    "H12": 0,
+    "H13": 0,
+    "H14": 0,
+    "H15": 0,
+    "H16": 0,
+    "H17": 0
+   }
+  },
+  {
+   "directory": "TraceBridge.lean",
+   "files": 1,
+   "import_closure_files": {
+    "H1": 1,
+    "H2": 1,
+    "H3": 1,
+    "H4": 1,
+    "H5": 0,
+    "H6": 0,
+    "H7": 0,
+    "H8": 0,
+    "H9": 0,
+    "H10": 0,
+    "H11": 0,
+    "H12": 0,
+    "H13": 0,
+    "H14": 0,
+    "H15": 0,
+    "H16": 0,
+    "H17": 0
+   }
+  },
+  {
+   "directory": "WilsonBridge.lean",
+   "files": 1,
+   "import_closure_files": {
+    "H1": 1,
+    "H2": 1,
+    "H3": 1,
+    "H4": 1,
+    "H5": 0,
+    "H6": 0,
+    "H7": 0,
+    "H8": 0,
+    "H9": 0,
+    "H10": 0,
+    "H11": 0,
+    "H12": 0,
+    "H13": 0,
+    "H14": 0,
+    "H15": 0,
+    "H16": 0,
+    "H17": 0
+   }
+  },
+  {
+   "directory": "YM/Examples",
+   "files": 1,
+   "import_closure_files": {
+    "H1": 0,
+    "H2": 0,
+    "H3": 1,
+    "H4": 1,
+    "H5": 0,
+    "H6": 0,
+    "H7": 0,
+    "H8": 0,
+    "H9": 0,
+    "H10": 0,
+    "H11": 0,
+    "H12": 0,
+    "H13": 0,
+    "H14": 0,
+    "H15": 0,
+    "H16": 0,
+    "H17": 0
+   }
+  },
+  {
+   "directory": "YM/Trace2",
+   "files": 1,
+   "import_closure_files": {
+    "H1": 1,
+    "H2": 1,
+    "H3": 1,
+    "H4": 1,
+    "H5": 1,
+    "H6": 1,
+    "H7": 1,
+    "H8": 0,
+    "H9": 0,
+    "H10": 0,
+    "H11": 0,
+    "H12": 0,
+    "H13": 0,
+    "H14": 1,
+    "H15": 1,
+    "H16": 1,
+    "H17": 0
+   }
+  }
+ ],
+ "a_import_closure_files_all": {
+  "Challenge.lean": {
+   "H1": 0,
+   "H2": 0,
+   "H3": 0,
+   "H4": 0,
+   "H5": 0,
+   "H6": 0,
+   "H7": 0,
+   "H8": 0,
+   "H9": 0,
+   "H10": 0,
+   "H11": 0,
+   "H12": 0,
+   "H13": 0,
+   "H14": 0,
+   "H15": 0,
+   "H16": 0,
+   "H17": 0
+  },
+  "ChallengeSpec.lean": {
+   "H1": 1,
+   "H2": 1,
+   "H3": 1,
+   "H4": 1,
+   "H5": 0,
+   "H6": 0,
+   "H7": 0,
+   "H8": 0,
+   "H9": 0,
+   "H10": 0,
+   "H11": 0,
+   "H12": 0,
+   "H13": 0,
+   "H14": 0,
+   "H15": 0,
+   "H16": 0,
+   "H17": 0
+  },
+  "ConcreteSU2.lean": {
+   "H1": 0,
+   "H2": 0,
+   "H3": 1,
+   "H4": 1,
+   "H5": 0,
+   "H6": 0,
+   "H7": 0,
+   "H8": 0,
+   "H9": 0,
+   "H10": 0,
+   "H11": 0,
+   "H12": 0,
+   "H13": 0,
+   "H14": 0,
+   "H15": 0,
+   "H16": 0,
+   "H17": 0
+  },
+  "Construction.lean": {
+   "H1": 1,
+   "H2": 1,
+   "H3": 1,
+   "H4": 1,
+   "H5": 0,
+   "H6": 0,
+   "H7": 0,
+   "H8": 0,
+   "H9": 0,
+   "H10": 0,
+   "H11": 0,
+   "H12": 0,
+   "H13": 0,
+   "H14": 0,
+   "H15": 0,
+   "H16": 0,
+   "H17": 0
+  },
+  "ContactBridge.lean": {
+   "H1": 1,
+   "H2": 1,
+   "H3": 1,
+   "H4": 1,
+   "H5": 0,
+   "H6": 0,
+   "H7": 0,
+   "H8": 0,
+   "H9": 0,
+   "H10": 0,
+   "H11": 0,
+   "H12": 0,
+   "H13": 0,
+   "H14": 0,
+   "H15": 0,
+   "H16": 0,
+   "H17": 0
+  },
+  "ContactSpec.lean": {
+   "H1": 1,
+   "H2": 1,
+   "H3": 1,
+   "H4": 1,
+   "H5": 0,
+   "H6": 0,
+   "H7": 0,
+   "H8": 0,
+   "H9": 0,
+   "H10": 0,
+   "H11": 0,
+   "H12": 0,
+   "H13": 0,
+   "H14": 0,
+   "H15": 0,
+   "H16": 0,
+   "H17": 0
+  },
+  "HierarchyBridge.lean": {
+   "H1": 1,
+   "H2": 1,
+   "H3": 1,
+   "H4": 1,
+   "H5": 0,
+   "H6": 0,
+   "H7": 0,
+   "H8": 0,
+   "H9": 0,
+   "H10": 0,
+   "H11": 0,
+   "H12": 0,
+   "H13": 0,
+   "H14": 0,
+   "H15": 0,
+   "H16": 0,
+   "H17": 0
+  },
+  "PublicTheory.lean": {
+   "H1": 1,
+   "H2": 1,
+   "H3": 1,
+   "H4": 1,
+   "H5": 0,
+   "H6": 0,
+   "H7": 0,
+   "H8": 0,
+   "H9": 0,
+   "H10": 0,
+   "H11": 0,
+   "H12": 0,
+   "H13": 0,
+   "H14": 0,
+   "H15": 0,
+   "H16": 0,
+   "H17": 0
+  },
+  "PublicView.lean": {
+   "H1": 1,
+   "H2": 1,
+   "H3": 1,
+   "H4": 1,
+   "H5": 0,
+   "H6": 0,
+   "H7": 0,
+   "H8": 0,
+   "H9": 0,
+   "H10": 0,
+   "H11": 0,
+   "H12": 0,
+   "H13": 0,
+   "H14": 0,
+   "H15": 0,
+   "H16": 0,
+   "H17": 0
+  },
+  "PublicWilson.lean": {
+   "H1": 1,
+   "H2": 1,
+   "H3": 1,
+   "H4": 1,
+   "H5": 0,
+   "H6": 0,
+   "H7": 0,
+   "H8": 0,
+   "H9": 0,
+   "H10": 0,
+   "H11": 0,
+   "H12": 0,
+   "H13": 0,
+   "H14": 0,
+   "H15": 0,
+   "H16": 0,
+   "H17": 0
+  },
+  "Solution.lean": {
+   "H1": 1,
+   "H2": 0,
+   "H3": 1,
+   "H4": 1,
+   "H5": 0,
+   "H6": 0,
+   "H7": 0,
+   "H8": 0,
+   "H9": 0,
+   "H10": 0,
+   "H11": 0,
+   "H12": 0,
+   "H13": 0,
+   "H14": 0,
+   "H15": 0,
+   "H16": 0,
+   "H17": 0
+  },
+  "TraceBridge.lean": {
+   "H1": 1,
+   "H2": 1,
+   "H3": 1,
+   "H4": 1,
+   "H5": 0,
+   "H6": 0,
+   "H7": 0,
+   "H8": 0,
+   "H9": 0,
+   "H10": 0,
+   "H11": 0,
+   "H12": 0,
+   "H13": 0,
+   "H14": 0,
+   "H15": 0,
+   "H16": 0,
+   "H17": 0
+  },
+  "Verify.lean": {
+   "H1": 0,
+   "H2": 0,
+   "H3": 0,
+   "H4": 0,
+   "H5": 0,
+   "H6": 0,
+   "H7": 0,
+   "H8": 0,
+   "H9": 0,
+   "H10": 0,
+   "H11": 0,
+   "H12": 0,
+   "H13": 0,
+   "H14": 0,
+   "H15": 0,
+   "H16": 0,
+   "H17": 0
+  },
+  "VerifyJoint.lean": {
+   "H1": 0,
+   "H2": 0,
+   "H3": 0,
+   "H4": 0,
+   "H5": 0,
+   "H6": 0,
+   "H7": 0,
+   "H8": 0,
+   "H9": 0,
+   "H10": 0,
+   "H11": 0,
+   "H12": 0,
+   "H13": 0,
+   "H14": 0,
+   "H15": 0,
+   "H16": 0,
+   "H17": 0
+  },
+  "WilsonBridge.lean": {
+   "H1": 1,
+   "H2": 1,
+   "H3": 1,
+   "H4": 1,
+   "H5": 0,
+   "H6": 0,
+   "H7": 0,
+   "H8": 0,
+   "H9": 0,
+   "H10": 0,
+   "H11": 0,
+   "H12": 0,
+   "H13": 0,
+   "H14": 0,
+   "H15": 0,
+   "H16": 0,
+   "H17": 0
+  },
+  "YM.lean": {
+   "H1": 0,
+   "H2": 0,
+   "H3": 0,
+   "H4": 0,
+   "H5": 0,
+   "H6": 0,
+   "H7": 0,
+   "H8": 0,
+   "H9": 0,
+   "H10": 0,
+   "H11": 0,
+   "H12": 0,
+   "H13": 0,
+   "H14": 0,
+   "H15": 0,
+   "H16": 0,
+   "H17": 0
+  },
+  "YM/Ac": {
+   "H1": 3,
+   "H2": 3,
+   "H3": 3,
+   "H4": 3,
+   "H5": 3,
+   "H6": 3,
+   "H7": 3,
+   "H8": 3,
+   "H9": 3,
+   "H10": 3,
+   "H11": 3,
+   "H12": 3,
+   "H13": 3,
+   "H14": 3,
+   "H15": 3,
+   "H16": 3,
+   "H17": 3
+  },
+  "YM/Analysis": {
+   "H1": 11,
+   "H2": 11,
+   "H3": 11,
+   "H4": 11,
+   "H5": 11,
+   "H6": 11,
+   "H7": 11,
+   "H8": 11,
+   "H9": 11,
+   "H10": 11,
+   "H11": 11,
+   "H12": 11,
+   "H13": 11,
+   "H14": 11,
+   "H15": 11,
+   "H16": 11,
+   "H17": 11
+  },
+  "YM/Analytic": {
+   "H1": 3,
+   "H2": 3,
+   "H3": 3,
+   "H4": 3,
+   "H5": 3,
+   "H6": 3,
+   "H7": 3,
+   "H8": 3,
+   "H9": 3,
+   "H10": 3,
+   "H11": 3,
+   "H12": 3,
+   "H13": 3,
+   "H14": 3,
+   "H15": 3,
+   "H16": 3,
+   "H17": 3
+  },
+  "YM/AnalyticBridge": {
+   "H1": 421,
+   "H2": 421,
+   "H3": 421,
+   "H4": 421,
+   "H5": 421,
+   "H6": 421,
+   "H7": 421,
+   "H8": 421,
+   "H9": 421,
+   "H10": 421,
+   "H11": 421,
+   "H12": 421,
+   "H13": 421,
+   "H14": 421,
+   "H15": 421,
+   "H16": 421,
+   "H17": 421
+  },
+  "YM/AnalyticNext": {
+   "H1": 554,
+   "H2": 554,
+   "H3": 554,
+   "H4": 554,
+   "H5": 554,
+   "H6": 554,
+   "H7": 554,
+   "H8": 554,
+   "H9": 554,
+   "H10": 554,
+   "H11": 554,
+   "H12": 554,
+   "H13": 554,
+   "H14": 554,
+   "H15": 554,
+   "H16": 554,
+   "H17": 554
+  },
+  "YM/Axis": {
+   "H1": 2,
+   "H2": 2,
+   "H3": 2,
+   "H4": 2,
+   "H5": 2,
+   "H6": 2,
+   "H7": 2,
+   "H8": 2,
+   "H9": 2,
+   "H10": 2,
+   "H11": 2,
+   "H12": 2,
+   "H13": 2,
+   "H14": 2,
+   "H15": 2,
+   "H16": 2,
+   "H17": 2
+  },
+  "YM/B70FreeStationaryConnection.lean": {
+   "H1": 1,
+   "H2": 1,
+   "H3": 1,
+   "H4": 1,
+   "H5": 1,
+   "H6": 1,
+   "H7": 1,
+   "H8": 1,
+   "H9": 1,
+   "H10": 1,
+   "H11": 1,
+   "H12": 1,
+   "H13": 1,
+   "H14": 1,
+   "H15": 1,
+   "H16": 1,
+   "H17": 1
+  },
+  "YM/B70NonflatLogdetConnection.lean": {
+   "H1": 1,
+   "H2": 1,
+   "H3": 1,
+   "H4": 1,
+   "H5": 1,
+   "H6": 1,
+   "H7": 1,
+   "H8": 1,
+   "H9": 1,
+   "H10": 1,
+   "H11": 1,
+   "H12": 1,
+   "H13": 1,
+   "H14": 1,
+   "H15": 1,
+   "H16": 1,
+   "H17": 1
+  },
+  "YM/Bid": {
+   "H1": 18,
+   "H2": 18,
+   "H3": 18,
+   "H4": 18,
+   "H5": 18,
+   "H6": 18,
+   "H7": 18,
+   "H8": 18,
+   "H9": 18,
+   "H10": 18,
+   "H11": 18,
+   "H12": 18,
+   "H13": 18,
+   "H14": 18,
+   "H15": 18,
+   "H16": 18,
+   "H17": 18
+  },
+  "YM/Boundary": {
+   "H1": 1,
+   "H2": 1,
+   "H3": 1,
+   "H4": 1,
+   "H5": 1,
+   "H6": 1,
+   "H7": 1,
+   "H8": 1,
+   "H9": 1,
+   "H10": 1,
+   "H11": 1,
+   "H12": 1,
+   "H13": 1,
+   "H14": 1,
+   "H15": 1,
+   "H16": 1,
+   "H17": 1
+  },
+  "YM/Branch": {
+   "H1": 9,
+   "H2": 9,
+   "H3": 9,
+   "H4": 9,
+   "H5": 9,
+   "H6": 9,
+   "H7": 9,
+   "H8": 9,
+   "H9": 9,
+   "H10": 9,
+   "H11": 9,
+   "H12": 9,
+   "H13": 9,
+   "H14": 9,
+   "H15": 9,
+   "H16": 9,
+   "H17": 9
+  },
+  "YM/CellFourier": {
+   "H1": 4,
+   "H2": 4,
+   "H3": 4,
+   "H4": 4,
+   "H5": 4,
+   "H6": 4,
+   "H7": 4,
+   "H8": 4,
+   "H9": 4,
+   "H10": 4,
+   "H11": 4,
+   "H12": 4,
+   "H13": 4,
+   "H14": 4,
+   "H15": 4,
+   "H16": 4,
+   "H17": 4
+  },
+  "YM/Cells": {
+   "H1": 17,
+   "H2": 17,
+   "H3": 17,
+   "H4": 17,
+   "H5": 17,
+   "H6": 17,
+   "H7": 17,
+   "H8": 17,
+   "H9": 17,
+   "H10": 17,
+   "H11": 17,
+   "H12": 17,
+   "H13": 17,
+   "H14": 17,
+   "H15": 17,
+   "H16": 17,
+   "H17": 17
+  },
+  "YM/Climb": {
+   "H1": 4,
+   "H2": 4,
+   "H3": 4,
+   "H4": 4,
+   "H5": 4,
+   "H6": 4,
+   "H7": 4,
+   "H8": 4,
+   "H9": 4,
+   "H10": 4,
+   "H11": 4,
+   "H12": 4,
+   "H13": 4,
+   "H14": 4,
+   "H15": 4,
+   "H16": 4,
+   "H17": 4
+  },
+  "YM/Compact": {
+   "H1": 3,
+   "H2": 3,
+   "H3": 3,
+   "H4": 3,
+   "H5": 3,
+   "H6": 3,
+   "H7": 3,
+   "H8": 3,
+   "H9": 3,
+   "H10": 3,
+   "H11": 3,
+   "H12": 3,
+   "H13": 3,
+   "H14": 3,
+   "H15": 3,
+   "H16": 3,
+   "H17": 3
+  },
+  "YM/Complex": {
+   "H1": 3,
+   "H2": 3,
+   "H3": 3,
+   "H4": 3,
+   "H5": 3,
+   "H6": 3,
+   "H7": 3,
+   "H8": 3,
+   "H9": 3,
+   "H10": 3,
+   "H11": 3,
+   "H12": 3,
+   "H13": 3,
+   "H14": 3,
+   "H15": 3,
+   "H16": 3,
+   "H17": 3
+  },
+  "YM/Contact": {
+   "H1": 3,
+   "H2": 3,
+   "H3": 3,
+   "H4": 3,
+   "H5": 3,
+   "H6": 3,
+   "H7": 3,
+   "H8": 0,
+   "H9": 0,
+   "H10": 0,
+   "H11": 0,
+   "H12": 0,
+   "H13": 0,
+   "H14": 0,
+   "H15": 0,
+   "H16": 0,
+   "H17": 0
+  },
+  "YM/Contacts": {
+   "H1": 75,
+   "H2": 75,
+   "H3": 75,
+   "H4": 75,
+   "H5": 75,
+   "H6": 75,
+   "H7": 75,
+   "H8": 75,
+   "H9": 0,
+   "H10": 0,
+   "H11": 0,
+   "H12": 0,
+   "H13": 0,
+   "H14": 0,
+   "H15": 0,
+   "H16": 0,
+   "H17": 0
+  },
+  "YM/Corona": {
+   "H1": 4,
+   "H2": 4,
+   "H3": 4,
+   "H4": 4,
+   "H5": 4,
+   "H6": 4,
+   "H7": 4,
+   "H8": 4,
+   "H9": 4,
+   "H10": 4,
+   "H11": 4,
+   "H12": 4,
+   "H13": 4,
+   "H14": 4,
+   "H15": 4,
+   "H16": 4,
+   "H17": 4
+  },
+  "YM/Dash": {
+   "H1": 7,
+   "H2": 7,
+   "H3": 7,
+   "H4": 7,
+   "H5": 7,
+   "H6": 7,
+   "H7": 7,
+   "H8": 7,
+   "H9": 7,
+   "H10": 7,
+   "H11": 7,
+   "H12": 7,
+   "H13": 7,
+   "H14": 7,
+   "H15": 7,
+   "H16": 7,
+   "H17": 7
+  },
+  "YM/Distribution": {
+   "H1": 2,
+   "H2": 2,
+   "H3": 2,
+   "H4": 2,
+   "H5": 2,
+   "H6": 2,
+   "H7": 2,
+   "H8": 2,
+   "H9": 2,
+   "H10": 2,
+   "H11": 2,
+   "H12": 2,
+   "H13": 2,
+   "H14": 2,
+   "H15": 2,
+   "H16": 2,
+   "H17": 2
+  },
+  "YM/Euclid": {
+   "H1": 14,
+   "H2": 14,
+   "H3": 14,
+   "H4": 14,
+   "H5": 14,
+   "H6": 14,
+   "H7": 14,
+   "H8": 14,
+   "H9": 14,
+   "H10": 14,
+   "H11": 14,
+   "H12": 14,
+   "H13": 14,
+   "H14": 14,
+   "H15": 14,
+   "H16": 14,
+   "H17": 14
+  },
+  "YM/EveryPhase": {
+   "H1": 34,
+   "H2": 34,
+   "H3": 34,
+   "H4": 34,
+   "H5": 34,
+   "H6": 34,
+   "H7": 34,
+   "H8": 0,
+   "H9": 0,
+   "H10": 0,
+   "H11": 0,
+   "H12": 0,
+   "H13": 0,
+   "H14": 34,
+   "H15": 34,
+   "H16": 34,
+   "H17": 34
+  },
+  "YM/Examples": {
+   "H1": 0,
+   "H2": 0,
+   "H3": 1,
+   "H4": 1,
+   "H5": 0,
+   "H6": 0,
+   "H7": 0,
+   "H8": 0,
+   "H9": 0,
+   "H10": 0,
+   "H11": 0,
+   "H12": 0,
+   "H13": 0,
+   "H14": 0,
+   "H15": 0,
+   "H16": 0,
+   "H17": 0
+  },
+  "YM/Extension": {
+   "H1": 57,
+   "H2": 57,
+   "H3": 57,
+   "H4": 57,
+   "H5": 57,
+   "H6": 57,
+   "H7": 57,
+   "H8": 0,
+   "H9": 0,
+   "H10": 0,
+   "H11": 0,
+   "H12": 0,
+   "H13": 0,
+   "H14": 0,
+   "H15": 0,
+   "H16": 0,
+   "H17": 0
+  },
+  "YM/Exterior": {
+   "H1": 3,
+   "H2": 3,
+   "H3": 3,
+   "H4": 3,
+   "H5": 3,
+   "H6": 3,
+   "H7": 3,
+   "H8": 3,
+   "H9": 3,
+   "H10": 3,
+   "H11": 3,
+   "H12": 3,
+   "H13": 3,
+   "H14": 3,
+   "H15": 3,
+   "H16": 3,
+   "H17": 3
+  },
+  "YM/Extra": {
+   "H1": 232,
+   "H2": 232,
+   "H3": 232,
+   "H4": 232,
+   "H5": 232,
+   "H6": 232,
+   "H7": 232,
+   "H8": 232,
+   "H9": 232,
+   "H10": 232,
+   "H11": 232,
+   "H12": 232,
+   "H13": 232,
+   "H14": 232,
+   "H15": 232,
+   "H16": 232,
+   "H17": 232
+  },
+  "YM/Extraction": {
+   "H1": 22,
+   "H2": 22,
+   "H3": 22,
+   "H4": 22,
+   "H5": 22,
+   "H6": 22,
+   "H7": 22,
+   "H8": 22,
+   "H9": 22,
+   "H10": 22,
+   "H11": 22,
+   "H12": 22,
+   "H13": 22,
+   "H14": 22,
+   "H15": 22,
+   "H16": 22,
+   "H17": 22
+  },
+  "YM/Fields": {
+   "H1": 7,
+   "H2": 7,
+   "H3": 7,
+   "H4": 7,
+   "H5": 7,
+   "H6": 7,
+   "H7": 7,
+   "H8": 7,
+   "H9": 7,
+   "H10": 7,
+   "H11": 7,
+   "H12": 7,
+   "H13": 7,
+   "H14": 7,
+   "H15": 7,
+   "H16": 7,
+   "H17": 7
+  },
+  "YM/Frontier6": {
+   "H1": 3,
+   "H2": 3,
+   "H3": 3,
+   "H4": 3,
+   "H5": 3,
+   "H6": 3,
+   "H7": 3,
+   "H8": 0,
+   "H9": 0,
+   "H10": 0,
+   "H11": 0,
+   "H12": 0,
+   "H13": 0,
+   "H14": 0,
+   "H15": 0,
+   "H16": 0,
+   "H17": 0
+  },
+  "YM/FullVolume": {
+   "H1": 653,
+   "H2": 653,
+   "H3": 653,
+   "H4": 653,
+   "H5": 653,
+   "H6": 653,
+   "H7": 653,
+   "H8": 0,
+   "H9": 0,
+   "H10": 0,
+   "H11": 0,
+   "H12": 0,
+   "H13": 0,
+   "H14": 0,
+   "H15": 0,
+   "H16": 0,
+   "H17": 0
+  },
+  "YM/Further": {
+   "H1": 284,
+   "H2": 284,
+   "H3": 284,
+   "H4": 284,
+   "H5": 284,
+   "H6": 284,
+   "H7": 284,
+   "H8": 284,
+   "H9": 284,
+   "H10": 284,
+   "H11": 284,
+   "H12": 284,
+   "H13": 284,
+   "H14": 284,
+   "H15": 284,
+   "H16": 284,
+   "H17": 284
+  },
+  "YM/Gauge": {
+   "H1": 8,
+   "H2": 8,
+   "H3": 8,
+   "H4": 8,
+   "H5": 8,
+   "H6": 8,
+   "H7": 8,
+   "H8": 8,
+   "H9": 8,
+   "H10": 8,
+   "H11": 8,
+   "H12": 8,
+   "H13": 8,
+   "H14": 8,
+   "H15": 8,
+   "H16": 8,
+   "H17": 8
+  },
+  "YM/Ground": {
+   "H1": 5,
+   "H2": 5,
+   "H3": 5,
+   "H4": 5,
+   "H5": 5,
+   "H6": 5,
+   "H7": 5,
+   "H8": 5,
+   "H9": 5,
+   "H10": 5,
+   "H11": 5,
+   "H12": 5,
+   "H13": 5,
+   "H14": 5,
+   "H15": 5,
+   "H16": 5,
+   "H17": 5
+  },
+  "YM/Heat": {
+   "H1": 5,
+   "H2": 5,
+   "H3": 5,
+   "H4": 5,
+   "H5": 5,
+   "H6": 5,
+   "H7": 5,
+   "H8": 5,
+   "H9": 5,
+   "H10": 5,
+   "H11": 5,
+   "H12": 5,
+   "H13": 5,
+   "H14": 5,
+   "H15": 5,
+   "H16": 5,
+   "H17": 5
+  },
+  "YM/Hilbert": {
+   "H1": 1,
+   "H2": 1,
+   "H3": 1,
+   "H4": 1,
+   "H5": 1,
+   "H6": 1,
+   "H7": 1,
+   "H8": 1,
+   "H9": 1,
+   "H10": 1,
+   "H11": 1,
+   "H12": 1,
+   "H13": 1,
+   "H14": 1,
+   "H15": 1,
+   "H16": 1,
+   "H17": 1
+  },
+  "YM/Independent": {
+   "H1": 2,
+   "H2": 2,
+   "H3": 2,
+   "H4": 2,
+   "H5": 2,
+   "H6": 2,
+   "H7": 2,
+   "H8": 0,
+   "H9": 0,
+   "H10": 0,
+   "H11": 0,
+   "H12": 0,
+   "H13": 0,
+   "H14": 0,
+   "H15": 0,
+   "H16": 0,
+   "H17": 1
+  },
+  "YM/Integrated.lean": {
+   "H1": 1,
+   "H2": 1,
+   "H3": 1,
+   "H4": 1,
+   "H5": 1,
+   "H6": 1,
+   "H7": 1,
+   "H8": 1,
+   "H9": 1,
+   "H10": 1,
+   "H11": 1,
+   "H12": 1,
+   "H13": 1,
+   "H14": 1,
+   "H15": 1,
+   "H16": 1,
+   "H17": 1
+  },
+  "YM/Integration": {
+   "H1": 32,
+   "H2": 32,
+   "H3": 32,
+   "H4": 32,
+   "H5": 32,
+   "H6": 32,
+   "H7": 32,
+   "H8": 0,
+   "H9": 0,
+   "H10": 0,
+   "H11": 0,
+   "H12": 0,
+   "H13": 0,
+   "H14": 0,
+   "H15": 0,
+   "H16": 0,
+   "H17": 1
+  },
+  "YM/Labels": {
+   "H1": 6,
+   "H2": 6,
+   "H3": 6,
+   "H4": 6,
+   "H5": 6,
+   "H6": 6,
+   "H7": 6,
+   "H8": 6,
+   "H9": 6,
+   "H10": 6,
+   "H11": 6,
+   "H12": 6,
+   "H13": 6,
+   "H14": 6,
+   "H15": 6,
+   "H16": 6,
+   "H17": 6
+  },
+  "YM/Lane": {
+   "H1": 1,
+   "H2": 1,
+   "H3": 1,
+   "H4": 1,
+   "H5": 1,
+   "H6": 1,
+   "H7": 1,
+   "H8": 1,
+   "H9": 1,
+   "H10": 1,
+   "H11": 1,
+   "H12": 1,
+   "H13": 1,
+   "H14": 1,
+   "H15": 1,
+   "H16": 1,
+   "H17": 1
+  },
+  "YM/Lattice": {
+   "H1": 10,
+   "H2": 10,
+   "H3": 10,
+   "H4": 10,
+   "H5": 10,
+   "H6": 10,
+   "H7": 10,
+   "H8": 10,
+   "H9": 10,
+   "H10": 10,
+   "H11": 10,
+   "H12": 10,
+   "H13": 10,
+   "H14": 10,
+   "H15": 10,
+   "H16": 10,
+   "H17": 10
+  },
+  "YM/Laurent": {
+   "H1": 4,
+   "H2": 4,
+   "H3": 4,
+   "H4": 4,
+   "H5": 4,
+   "H6": 4,
+   "H7": 4,
+   "H8": 4,
+   "H9": 4,
+   "H10": 4,
+   "H11": 4,
+   "H12": 4,
+   "H13": 4,
+   "H14": 4,
+   "H15": 4,
+   "H16": 4,
+   "H17": 4
+  },
+  "YM/LocalH": {
+   "H1": 2,
+   "H2": 2,
+   "H3": 2,
+   "H4": 2,
+   "H5": 2,
+   "H6": 2,
+   "H7": 2,
+   "H8": 2,
+   "H9": 2,
+   "H10": 2,
+   "H11": 2,
+   "H12": 2,
+   "H13": 2,
+   "H14": 2,
+   "H15": 2,
+   "H16": 2,
+   "H17": 2
+  },
+  "YM/Marker": {
+   "H1": 3,
+   "H2": 3,
+   "H3": 3,
+   "H4": 3,
+   "H5": 3,
+   "H6": 3,
+   "H7": 3,
+   "H8": 3,
+   "H9": 3,
+   "H10": 3,
+   "H11": 3,
+   "H12": 3,
+   "H13": 3,
+   "H14": 3,
+   "H15": 3,
+   "H16": 3,
+   "H17": 3
+  },
+  "YM/Maxwell": {
+   "H1": 9,
+   "H2": 9,
+   "H3": 9,
+   "H4": 9,
+   "H5": 9,
+   "H6": 9,
+   "H7": 9,
+   "H8": 9,
+   "H9": 9,
+   "H10": 9,
+   "H11": 9,
+   "H12": 9,
+   "H13": 9,
+   "H14": 9,
+   "H15": 9,
+   "H16": 9,
+   "H17": 9
+  },
+  "YM/MergeProof": {
+   "H1": 428,
+   "H2": 428,
+   "H3": 428,
+   "H4": 428,
+   "H5": 428,
+   "H6": 428,
+   "H7": 428,
+   "H8": 428,
+   "H9": 428,
+   "H10": 428,
+   "H11": 428,
+   "H12": 428,
+   "H13": 428,
+   "H14": 428,
+   "H15": 428,
+   "H16": 428,
+   "H17": 428
+  },
+  "YM/Mink": {
+   "H1": 4,
+   "H2": 4,
+   "H3": 4,
+   "H4": 4,
+   "H5": 4,
+   "H6": 4,
+   "H7": 4,
+   "H8": 4,
+   "H9": 4,
+   "H10": 4,
+   "H11": 4,
+   "H12": 4,
+   "H13": 4,
+   "H14": 4,
+   "H15": 4,
+   "H16": 4,
+   "H17": 4
+  },
+  "YM/MultiNext": {
+   "H1": 89,
+   "H2": 89,
+   "H3": 89,
+   "H4": 89,
+   "H5": 89,
+   "H6": 89,
+   "H7": 89,
+   "H8": 89,
+   "H9": 89,
+   "H10": 89,
+   "H11": 89,
+   "H12": 89,
+   "H13": 89,
+   "H14": 89,
+   "H15": 89,
+   "H16": 89,
+   "H17": 89
+  },
+  "YM/MultipleContact": {
+   "H1": 150,
+   "H2": 150,
+   "H3": 150,
+   "H4": 150,
+   "H5": 150,
+   "H6": 150,
+   "H7": 150,
+   "H8": 150,
+   "H9": 0,
+   "H10": 0,
+   "H11": 0,
+   "H12": 0,
+   "H13": 0,
+   "H14": 0,
+   "H15": 0,
+   "H16": 0,
+   "H17": 0
+  },
+  "YM/Next": {
+   "H1": 693,
+   "H2": 693,
+   "H3": 693,
+   "H4": 693,
+   "H5": 693,
+   "H6": 693,
+   "H7": 693,
+   "H8": 692,
+   "H9": 692,
+   "H10": 692,
+   "H11": 692,
+   "H12": 692,
+   "H13": 692,
+   "H14": 693,
+   "H15": 693,
+   "H16": 693,
+   "H17": 693
+  },
+  "YM/Nonperturbative": {
+   "H1": 3,
+   "H2": 3,
+   "H3": 3,
+   "H4": 3,
+   "H5": 3,
+   "H6": 1,
+   "H7": 1,
+   "H8": 0,
+   "H9": 0,
+   "H10": 0,
+   "H11": 0,
+   "H12": 0,
+   "H13": 0,
+   "H14": 0,
+   "H15": 0,
+   "H16": 0,
+   "H17": 0
+  },
+  "YM/OPE": {
+   "H1": 211,
+   "H2": 211,
+   "H3": 211,
+   "H4": 211,
+   "H5": 211,
+   "H6": 211,
+   "H7": 211,
+   "H8": 116,
+   "H9": 0,
+   "H10": 0,
+   "H11": 0,
+   "H12": 0,
+   "H13": 0,
+   "H14": 205,
+   "H15": 133,
+   "H16": 133,
+   "H17": 138
+  },
+  "YM/OS": {
+   "H1": 8,
+   "H2": 8,
+   "H3": 8,
+   "H4": 8,
+   "H5": 8,
+   "H6": 8,
+   "H7": 8,
+   "H8": 8,
+   "H9": 8,
+   "H10": 8,
+   "H11": 8,
+   "H12": 8,
+   "H13": 8,
+   "H14": 8,
+   "H15": 8,
+   "H16": 8,
+   "H17": 8
+  },
+  "YM/Org": {
+   "H1": 4,
+   "H2": 4,
+   "H3": 4,
+   "H4": 4,
+   "H5": 4,
+   "H6": 4,
+   "H7": 4,
+   "H8": 4,
+   "H9": 4,
+   "H10": 4,
+   "H11": 4,
+   "H12": 4,
+   "H13": 4,
+   "H14": 4,
+   "H15": 4,
+   "H16": 4,
+   "H17": 4
+  },
+  "YM/Ovens": {
+   "H1": 1,
+   "H2": 1,
+   "H3": 1,
+   "H4": 1,
+   "H5": 1,
+   "H6": 1,
+   "H7": 1,
+   "H8": 1,
+   "H9": 1,
+   "H10": 1,
+   "H11": 1,
+   "H12": 1,
+   "H13": 1,
+   "H14": 1,
+   "H15": 1,
+   "H16": 1,
+   "H17": 1
+  },
+  "YM/Overlay": {
+   "H1": 9,
+   "H2": 9,
+   "H3": 9,
+   "H4": 9,
+   "H5": 9,
+   "H6": 9,
+   "H7": 9,
+   "H8": 9,
+   "H9": 9,
+   "H10": 9,
+   "H11": 9,
+   "H12": 9,
+   "H13": 9,
+   "H14": 9,
+   "H15": 9,
+   "H16": 9,
+   "H17": 9
+  },
+  "YM/PCalc": {
+   "H1": 4,
+   "H2": 4,
+   "H3": 4,
+   "H4": 4,
+   "H5": 4,
+   "H6": 4,
+   "H7": 4,
+   "H8": 4,
+   "H9": 4,
+   "H10": 4,
+   "H11": 4,
+   "H12": 4,
+   "H13": 4,
+   "H14": 4,
+   "H15": 4,
+   "H16": 4,
+   "H17": 4
+  },
+  "YM/PREC": {
+   "H1": 6,
+   "H2": 6,
+   "H3": 6,
+   "H4": 6,
+   "H5": 6,
+   "H6": 6,
+   "H7": 6,
+   "H8": 6,
+   "H9": 6,
+   "H10": 6,
+   "H11": 6,
+   "H12": 6,
+   "H13": 6,
+   "H14": 6,
+   "H15": 6,
+   "H16": 6,
+   "H17": 6
+  },
+  "YM/Paley": {
+   "H1": 4,
+   "H2": 4,
+   "H3": 4,
+   "H4": 4,
+   "H5": 4,
+   "H6": 4,
+   "H7": 4,
+   "H8": 4,
+   "H9": 4,
+   "H10": 4,
+   "H11": 4,
+   "H12": 4,
+   "H13": 4,
+   "H14": 4,
+   "H15": 4,
+   "H16": 4,
+   "H17": 4
+  },
+  "YM/Pert": {
+   "H1": 115,
+   "H2": 115,
+   "H3": 115,
+   "H4": 115,
+   "H5": 115,
+   "H6": 115,
+   "H7": 115,
+   "H8": 0,
+   "H9": 84,
+   "H10": 91,
+   "H11": 100,
+   "H12": 95,
+   "H13": 101,
+   "H14": 9,
+   "H15": 0,
+   "H16": 0,
+   "H17": 0
+  },
+  "YM/PertExtension": {
+   "H1": 33,
+   "H2": 33,
+   "H3": 33,
+   "H4": 33,
+   "H5": 33,
+   "H6": 33,
+   "H7": 33,
+   "H8": 0,
+   "H9": 0,
+   "H10": 0,
+   "H11": 0,
+   "H12": 0,
+   "H13": 0,
+   "H14": 30,
+   "H15": 30,
+   "H16": 30,
+   "H17": 0
+  },
+  "YM/Phase": {
+   "H1": 6,
+   "H2": 6,
+   "H3": 6,
+   "H4": 6,
+   "H5": 6,
+   "H6": 6,
+   "H7": 6,
+   "H8": 6,
+   "H9": 6,
+   "H10": 6,
+   "H11": 6,
+   "H12": 6,
+   "H13": 6,
+   "H14": 6,
+   "H15": 6,
+   "H16": 6,
+   "H17": 6
+  },
+  "YM/PhysicalNext": {
+   "H1": 874,
+   "H2": 874,
+   "H3": 874,
+   "H4": 874,
+   "H5": 874,
+   "H6": 874,
+   "H7": 874,
+   "H8": 874,
+   "H9": 874,
+   "H10": 874,
+   "H11": 874,
+   "H12": 874,
+   "H13": 874,
+   "H14": 874,
+   "H15": 874,
+   "H16": 874,
+   "H17": 874
+  },
+  "YM/Planned": {
+   "H1": 197,
+   "H2": 197,
+   "H3": 197,
+   "H4": 197,
+   "H5": 197,
+   "H6": 197,
+   "H7": 197,
+   "H8": 197,
+   "H9": 197,
+   "H10": 197,
+   "H11": 197,
+   "H12": 197,
+   "H13": 197,
+   "H14": 197,
+   "H15": 197,
+   "H16": 197,
+   "H17": 197
+  },
+  "YM/Pressure": {
+   "H1": 7,
+   "H2": 7,
+   "H3": 7,
+   "H4": 7,
+   "H5": 7,
+   "H6": 7,
+   "H7": 7,
+   "H8": 7,
+   "H9": 7,
+   "H10": 7,
+   "H11": 7,
+   "H12": 7,
+   "H13": 7,
+   "H14": 7,
+   "H15": 7,
+   "H16": 7,
+   "H17": 7
+  },
+  "YM/Price": {
+   "H1": 3,
+   "H2": 3,
+   "H3": 3,
+   "H4": 3,
+   "H5": 3,
+   "H6": 3,
+   "H7": 3,
+   "H8": 3,
+   "H9": 3,
+   "H10": 3,
+   "H11": 3,
+   "H12": 3,
+   "H13": 3,
+   "H14": 3,
+   "H15": 3,
+   "H16": 3,
+   "H17": 3
+  },
+  "YM/Primitives": {
+   "H1": 56,
+   "H2": 56,
+   "H3": 56,
+   "H4": 56,
+   "H5": 56,
+   "H6": 56,
+   "H7": 56,
+   "H8": 56,
+   "H9": 56,
+   "H10": 56,
+   "H11": 56,
+   "H12": 56,
+   "H13": 56,
+   "H14": 56,
+   "H15": 56,
+   "H16": 56,
+   "H17": 56
+  },
+  "YM/Progress": {
+   "H1": 63,
+   "H2": 63,
+   "H3": 63,
+   "H4": 63,
+   "H5": 63,
+   "H6": 63,
+   "H7": 63,
+   "H8": 63,
+   "H9": 63,
+   "H10": 63,
+   "H11": 63,
+   "H12": 63,
+   "H13": 63,
+   "H14": 63,
+   "H15": 63,
+   "H16": 63,
+   "H17": 63
+  },
+  "YM/ProjectorNext": {
+   "H1": 66,
+   "H2": 66,
+   "H3": 66,
+   "H4": 66,
+   "H5": 66,
+   "H6": 66,
+   "H7": 66,
+   "H8": 66,
+   "H9": 66,
+   "H10": 66,
+   "H11": 66,
+   "H12": 66,
+   "H13": 66,
+   "H14": 66,
+   "H15": 66,
+   "H16": 66,
+   "H17": 66
+  },
+  "YM/ProofPorts": {
+   "H1": 18,
+   "H2": 18,
+   "H3": 18,
+   "H4": 18,
+   "H5": 18,
+   "H6": 18,
+   "H7": 18,
+   "H8": 18,
+   "H9": 18,
+   "H10": 18,
+   "H11": 18,
+   "H12": 18,
+   "H13": 18,
+   "H14": 18,
+   "H15": 18,
+   "H16": 18,
+   "H17": 18
+  },
+  "YM/Push": {
+   "H1": 553,
+   "H2": 553,
+   "H3": 553,
+   "H4": 553,
+   "H5": 553,
+   "H6": 553,
+   "H7": 553,
+   "H8": 553,
+   "H9": 553,
+   "H10": 553,
+   "H11": 553,
+   "H12": 553,
+   "H13": 553,
+   "H14": 553,
+   "H15": 553,
+   "H16": 553,
+   "H17": 553
+  },
+  "YM/R2I": {
+   "H1": 20,
+   "H2": 20,
+   "H3": 20,
+   "H4": 20,
+   "H5": 20,
+   "H6": 20,
+   "H7": 20,
+   "H8": 0,
+   "H9": 0,
+   "H10": 0,
+   "H11": 0,
+   "H12": 0,
+   "H13": 0,
+   "H14": 0,
+   "H15": 0,
+   "H16": 0,
+   "H17": 0
+  },
+  "YM/RG": {
+   "H1": 10,
+   "H2": 10,
+   "H3": 10,
+   "H4": 10,
+   "H5": 10,
+   "H6": 10,
+   "H7": 10,
+   "H8": 10,
+   "H9": 10,
+   "H10": 10,
+   "H11": 10,
+   "H12": 10,
+   "H13": 10,
+   "H14": 10,
+   "H15": 10,
+   "H16": 10,
+   "H17": 10
+  },
+  "YM/RG05Readout": {
+   "H1": 70,
+   "H2": 70,
+   "H3": 70,
+   "H4": 70,
+   "H5": 70,
+   "H6": 70,
+   "H7": 70,
+   "H8": 0,
+   "H9": 0,
+   "H10": 0,
+   "H11": 0,
+   "H12": 0,
+   "H13": 0,
+   "H14": 0,
+   "H15": 0,
+   "H16": 0,
+   "H17": 0
+  },
+  "YM/RG08": {
+   "H1": 857,
+   "H2": 857,
+   "H3": 857,
+   "H4": 857,
+   "H5": 857,
+   "H6": 857,
+   "H7": 857,
+   "H8": 0,
+   "H9": 0,
+   "H10": 0,
+   "H11": 0,
+   "H12": 0,
+   "H13": 0,
+   "H14": 0,
+   "H15": 0,
+   "H16": 0,
+   "H17": 0
+  },
+  "YM/RG12": {
+   "H1": 75,
+   "H2": 75,
+   "H3": 75,
+   "H4": 75,
+   "H5": 75,
+   "H6": 75,
+   "H7": 75,
+   "H8": 0,
+   "H9": 0,
+   "H10": 0,
+   "H11": 0,
+   "H12": 0,
+   "H13": 0,
+   "H14": 0,
+   "H15": 0,
+   "H16": 0,
+   "H17": 0
+  },
+  "YM/RG17": {
+   "H1": 11,
+   "H2": 11,
+   "H3": 11,
+   "H4": 11,
+   "H5": 11,
+   "H6": 11,
+   "H7": 11,
+   "H8": 0,
+   "H9": 0,
+   "H10": 0,
+   "H11": 0,
+   "H12": 0,
+   "H13": 0,
+   "H14": 0,
+   "H15": 0,
+   "H16": 0,
+   "H17": 0
+  },
+  "YM/RemainderComparison": {
+   "H1": 322,
+   "H2": 322,
+   "H3": 322,
+   "H4": 322,
+   "H5": 322,
+   "H6": 322,
+   "H7": 322,
+   "H8": 0,
+   "H9": 0,
+   "H10": 0,
+   "H11": 0,
+   "H12": 0,
+   "H13": 0,
+   "H14": 0,
+   "H15": 0,
+   "H16": 0,
+   "H17": 0
+  },
+  "YM/SNAG": {
+   "H1": 5,
+   "H2": 5,
+   "H3": 5,
+   "H4": 5,
+   "H5": 5,
+   "H6": 5,
+   "H7": 5,
+   "H8": 5,
+   "H9": 5,
+   "H10": 5,
+   "H11": 5,
+   "H12": 5,
+   "H13": 5,
+   "H14": 5,
+   "H15": 5,
+   "H16": 5,
+   "H17": 5
+  },
+  "YM/SectorNext": {
+   "H1": 133,
+   "H2": 133,
+   "H3": 133,
+   "H4": 133,
+   "H5": 133,
+   "H6": 133,
+   "H7": 133,
+   "H8": 133,
+   "H9": 133,
+   "H10": 133,
+   "H11": 133,
+   "H12": 133,
+   "H13": 133,
+   "H14": 133,
+   "H15": 133,
+   "H16": 133,
+   "H17": 133
+  },
+  "YM/SectorTools": {
+   "H1": 34,
+   "H2": 34,
+   "H3": 34,
+   "H4": 34,
+   "H5": 34,
+   "H6": 34,
+   "H7": 34,
+   "H8": 34,
+   "H9": 34,
+   "H10": 34,
+   "H11": 34,
+   "H12": 34,
+   "H13": 34,
+   "H14": 34,
+   "H15": 34,
+   "H16": 34,
+   "H17": 34
+  },
+  "YM/SharpGram": {
+   "H1": 27,
+   "H2": 27,
+   "H3": 27,
+   "H4": 27,
+   "H5": 27,
+   "H6": 27,
+   "H7": 27,
+   "H8": 0,
+   "H9": 0,
+   "H10": 0,
+   "H11": 0,
+   "H12": 0,
+   "H13": 0,
+   "H14": 25,
+   "H15": 3,
+   "H16": 3,
+   "H17": 0
+  },
+  "YM/Shift": {
+   "H1": 8,
+   "H2": 8,
+   "H3": 8,
+   "H4": 8,
+   "H5": 8,
+   "H6": 8,
+   "H7": 8,
+   "H8": 8,
+   "H9": 8,
+   "H10": 8,
+   "H11": 8,
+   "H12": 8,
+   "H13": 8,
+   "H14": 8,
+   "H15": 8,
+   "H16": 8,
+   "H17": 8
+  },
+  "YM/Shoot": {
+   "H1": 3,
+   "H2": 3,
+   "H3": 3,
+   "H4": 3,
+   "H5": 3,
+   "H6": 3,
+   "H7": 3,
+   "H8": 3,
+   "H9": 3,
+   "H10": 3,
+   "H11": 3,
+   "H12": 3,
+   "H13": 3,
+   "H14": 3,
+   "H15": 3,
+   "H16": 3,
+   "H17": 3
+  },
+  "YM/Slice": {
+   "H1": 15,
+   "H2": 15,
+   "H3": 15,
+   "H4": 15,
+   "H5": 15,
+   "H6": 15,
+   "H7": 15,
+   "H8": 15,
+   "H9": 15,
+   "H10": 15,
+   "H11": 15,
+   "H12": 15,
+   "H13": 15,
+   "H14": 15,
+   "H15": 15,
+   "H16": 15,
+   "H17": 15
+  },
+  "YM/Source": {
+   "H1": 6,
+   "H2": 6,
+   "H3": 6,
+   "H4": 6,
+   "H5": 6,
+   "H6": 6,
+   "H7": 6,
+   "H8": 6,
+   "H9": 6,
+   "H10": 6,
+   "H11": 6,
+   "H12": 6,
+   "H13": 6,
+   "H14": 6,
+   "H15": 6,
+   "H16": 6,
+   "H17": 6
+  },
+  "YM/Space": {
+   "H1": 3,
+   "H2": 3,
+   "H3": 3,
+   "H4": 3,
+   "H5": 3,
+   "H6": 3,
+   "H7": 3,
+   "H8": 3,
+   "H9": 3,
+   "H10": 3,
+   "H11": 3,
+   "H12": 3,
+   "H13": 3,
+   "H14": 3,
+   "H15": 3,
+   "H16": 3,
+   "H17": 3
+  },
+  "YM/Spark": {
+   "H1": 2,
+   "H2": 2,
+   "H3": 2,
+   "H4": 2,
+   "H5": 2,
+   "H6": 2,
+   "H7": 2,
+   "H8": 2,
+   "H9": 2,
+   "H10": 2,
+   "H11": 2,
+   "H12": 2,
+   "H13": 2,
+   "H14": 2,
+   "H15": 2,
+   "H16": 2,
+   "H17": 2
+  },
+  "YM/Spec": {
+   "H1": 1,
+   "H2": 1,
+   "H3": 1,
+   "H4": 1,
+   "H5": 1,
+   "H6": 1,
+   "H7": 1,
+   "H8": 1,
+   "H9": 1,
+   "H10": 1,
+   "H11": 1,
+   "H12": 1,
+   "H13": 1,
+   "H14": 1,
+   "H15": 1,
+   "H16": 1,
+   "H17": 1
+  },
+  "YM/Spectral": {
+   "H1": 2,
+   "H2": 2,
+   "H3": 2,
+   "H4": 2,
+   "H5": 2,
+   "H6": 2,
+   "H7": 2,
+   "H8": 2,
+   "H9": 2,
+   "H10": 2,
+   "H11": 2,
+   "H12": 2,
+   "H13": 2,
+   "H14": 2,
+   "H15": 2,
+   "H16": 2,
+   "H17": 2
+  },
+  "YM/Spin": {
+   "H1": 6,
+   "H2": 6,
+   "H3": 6,
+   "H4": 6,
+   "H5": 6,
+   "H6": 6,
+   "H7": 6,
+   "H8": 6,
+   "H9": 6,
+   "H10": 6,
+   "H11": 6,
+   "H12": 6,
+   "H13": 6,
+   "H14": 6,
+   "H15": 6,
+   "H16": 6,
+   "H17": 6
+  },
+  "YM/TimeKernel": {
+   "H1": 2,
+   "H2": 2,
+   "H3": 2,
+   "H4": 2,
+   "H5": 2,
+   "H6": 2,
+   "H7": 2,
+   "H8": 2,
+   "H9": 2,
+   "H10": 2,
+   "H11": 2,
+   "H12": 2,
+   "H13": 2,
+   "H14": 2,
+   "H15": 2,
+   "H16": 2,
+   "H17": 2
+  },
+  "YM/Trace": {
+   "H1": 16,
+   "H2": 16,
+   "H3": 16,
+   "H4": 16,
+   "H5": 16,
+   "H6": 16,
+   "H7": 16,
+   "H8": 0,
+   "H9": 0,
+   "H10": 0,
+   "H11": 0,
+   "H12": 0,
+   "H13": 0,
+   "H14": 13,
+   "H15": 13,
+   "H16": 13,
+   "H17": 0
+  },
+  "YM/Trace2": {
+   "H1": 1,
+   "H2": 1,
+   "H3": 1,
+   "H4": 1,
+   "H5": 1,
+   "H6": 1,
+   "H7": 1,
+   "H8": 0,
+   "H9": 0,
+   "H10": 0,
+   "H11": 0,
+   "H12": 0,
+   "H13": 0,
+   "H14": 1,
+   "H15": 1,
+   "H16": 1,
+   "H17": 0
+  },
+  "YM/TraceExtension": {
+   "H1": 718,
+   "H2": 718,
+   "H3": 718,
+   "H4": 718,
+   "H5": 718,
+   "H6": 718,
+   "H7": 718,
+   "H8": 0,
+   "H9": 0,
+   "H10": 0,
+   "H11": 0,
+   "H12": 0,
+   "H13": 0,
+   "H14": 0,
+   "H15": 0,
+   "H16": 0,
+   "H17": 718
+  },
+  "YM/Tree": {
+   "H1": 2,
+   "H2": 2,
+   "H3": 2,
+   "H4": 2,
+   "H5": 2,
+   "H6": 2,
+   "H7": 2,
+   "H8": 2,
+   "H9": 2,
+   "H10": 2,
+   "H11": 2,
+   "H12": 2,
+   "H13": 2,
+   "H14": 2,
+   "H15": 2,
+   "H16": 2,
+   "H17": 2
+  },
+  "YM/UVExt": {
+   "H1": 6,
+   "H2": 6,
+   "H3": 6,
+   "H4": 6,
+   "H5": 6,
+   "H6": 6,
+   "H7": 6,
+   "H8": 0,
+   "H9": 0,
+   "H10": 0,
+   "H11": 0,
+   "H12": 0,
+   "H13": 0,
+   "H14": 0,
+   "H15": 0,
+   "H16": 0,
+   "H17": 0
+  },
+  "YM/UVExtension": {
+   "H1": 509,
+   "H2": 509,
+   "H3": 509,
+   "H4": 509,
+   "H5": 509,
+   "H6": 509,
+   "H7": 509,
+   "H8": 0,
+   "H9": 0,
+   "H10": 0,
+   "H11": 0,
+   "H12": 0,
+   "H13": 0,
+   "H14": 509,
+   "H15": 0,
+   "H16": 0,
+   "H17": 0
+  },
+  "YM/UVNext": {
+   "H1": 96,
+   "H2": 96,
+   "H3": 96,
+   "H4": 96,
+   "H5": 96,
+   "H6": 96,
+   "H7": 96,
+   "H8": 96,
+   "H9": 96,
+   "H10": 96,
+   "H11": 96,
+   "H12": 96,
+   "H13": 96,
+   "H14": 96,
+   "H15": 96,
+   "H16": 96,
+   "H17": 96
+  },
+  "YM/Vac": {
+   "H1": 3,
+   "H2": 3,
+   "H3": 3,
+   "H4": 3,
+   "H5": 3,
+   "H6": 3,
+   "H7": 3,
+   "H8": 3,
+   "H9": 3,
+   "H10": 3,
+   "H11": 3,
+   "H12": 3,
+   "H13": 3,
+   "H14": 3,
+   "H15": 3,
+   "H16": 3,
+   "H17": 3
+  },
+  "YM/Ward": {
+   "H1": 12,
+   "H2": 12,
+   "H3": 12,
+   "H4": 12,
+   "H5": 12,
+   "H6": 12,
+   "H7": 12,
+   "H8": 12,
+   "H9": 12,
+   "H10": 12,
+   "H11": 12,
+   "H12": 12,
+   "H13": 12,
+   "H14": 12,
+   "H15": 12,
+   "H16": 12,
+   "H17": 12
+  },
+  "YM/Wilson": {
+   "H1": 2,
+   "H2": 2,
+   "H3": 2,
+   "H4": 2,
+   "H5": 2,
+   "H6": 2,
+   "H7": 2,
+   "H8": 2,
+   "H9": 2,
+   "H10": 2,
+   "H11": 2,
+   "H12": 2,
+   "H13": 2,
+   "H14": 2,
+   "H15": 2,
+   "H16": 2,
+   "H17": 2
+  },
+  "YM/WilsonBulk": {
+   "H1": 161,
+   "H2": 161,
+   "H3": 161,
+   "H4": 161,
+   "H5": 161,
+   "H6": 161,
+   "H7": 161,
+   "H8": 0,
+   "H9": 0,
+   "H10": 0,
+   "H11": 0,
+   "H12": 0,
+   "H13": 0,
+   "H14": 0,
+   "H15": 0,
+   "H16": 0,
+   "H17": 0
+  },
+  "YM/Work": {
+   "H1": 169,
+   "H2": 169,
+   "H3": 169,
+   "H4": 169,
+   "H5": 169,
+   "H6": 169,
+   "H7": 169,
+   "H8": 169,
+   "H9": 169,
+   "H10": 169,
+   "H11": 169,
+   "H12": 169,
+   "H13": 169,
+   "H14": 169,
+   "H15": 169,
+   "H16": 169,
+   "H17": 169
+  }
+ },
+ "b_dir_edges": {
+  "TraceBridge": {
+   "HierarchyBridge": 1,
+   "YM/TraceExtension": 1
+  },
+  "ContactBridge": {
+   "PublicWilson": 1,
+   "YM/Contacts": 2
+  },
+  "Construction": {
+   "ContactBridge": 1,
+   "ContactSpec": 1,
+   "TraceBridge": 1,
+   "YM/Nonperturbative": 1
+  },
+  "ChallengeSpec": {
+   "PublicWilson": 1
+  },
+  "YM": {
+   "YM/Nonperturbative": 1
+  },
+  "WilsonBridge": {
+   "PublicWilson": 1,
+   "YM/Extraction": 1
+  },
+  "PublicView": {
+   "PublicTheory": 1,
+   "YM/Fields": 1
+  },
+  "Solution": {
+   "Construction": 1
+  },
+  "ContactSpec": {
+   "ChallengeSpec": 1
+  },
+  "HierarchyBridge": {
+   "ChallengeSpec": 1,
+   "PublicView": 1,
+   "WilsonBridge": 1,
+   "YM/Nonperturbative": 1,
+   "YM/Pert": 1
+  },
+  "PublicWilson": {
+   "PublicTheory": 1
+  },
+  "Verify": {
+   "YM": 1
+  },
+  "VerifyJoint": {
+   "ConcreteSU2": 1
+  },
+  "ConcreteSU2": {
+   "Solution": 1,
+   "YM/Examples": 1
+  },
+  "Challenge": {
+   "ChallengeSpec": 1
+  },
+  "YM/B70NonflatLogdetConnection.lean": {
+   "YM/AnalyticBridge": 2,
+   "YM/Extra": 6,
+   "YM/Next": 3,
+   "YM/Progress": 1,
+   "YM/ProjectorNext": 1,
+   "YM/Push": 9,
+   "YM/SectorNext": 1,
+   "YM/UVNext": 3
+  },
+  "YM/Integrated.lean": {
+   "YM/Ac": 1,
+   "YM/Bid": 4,
+   "YM/Work": 50
+  },
+  "YM/B70FreeStationaryConnection.lean": {
+   "YM/Next": 2
+  },
+  "YM/PertExtension": {
+   "YM/Source": 3,
+   "YM/Wilson": 2,
+   "YM/Bid": 1,
+   "YM/Extra": 1,
+   "YM/Next": 3,
+   "YM/Gauge": 2,
+   "YM/Lattice": 2,
+   "YM/Work": 1,
+   "YM/Further": 1,
+   "YM/Extraction": 1,
+   "YM/LocalH": 1,
+   "YM/RG": 1
+  },
+  "YM/Tree": {
+   "YM/Exterior": 1,
+   "YM/Lattice": 1
+  },
+  "YM/CellFourier": {
+   "YM/Laurent": 1
+  },
+  "YM/PREC": {
+   "YM/Pressure": 2,
+   "YM/PCalc": 1,
+   "YM/Tree": 1
+  },
+  "YM/Next": {
+   "YM/Ac": 21,
+   "YM/Org": 18,
+   "YM/Pressure": 18,
+   "YM/Work": 263,
+   "YM/Corona": 5,
+   "YM/Shift": 2,
+   "YM/Bid": 72,
+   "YM/Laurent": 4,
+   "YM/Ovens": 2,
+   "YM/PREC": 4,
+   "YM/Integrated.lean": 5,
+   "YM/Analysis": 15,
+   "YM/Cells": 8,
+   "YM/Dash": 2,
+   "YM/OS": 3,
+   "YM/Lane": 3,
+   "YM/Compact": 3,
+   "YM/Heat": 3,
+   "YM/Mink": 3,
+   "YM/Axis": 2,
+   "YM/SNAG": 1,
+   "YM/Ward": 1,
+   "YM/Climb": 2,
+   "YM/Distribution": 2,
+   "YM/LocalH": 3,
+   "YM/Analytic": 1,
+   "YM/Exterior": 2,
+   "YM/Marker": 5,
+   "YM/Space": 1,
+   "YM/Shoot": 3,
+   "YM/RG": 4,
+   "YM/EveryPhase": 1,
+   "YM/CellFourier": 3,
+   "YM/Spark": 1,
+   "YM/Source": 5,
+   "YM/Branch": 1,
+   "YM/Slice": 2,
+   "YM/Gauge": 4,
+   "YM/Vac": 2,
+   "YM/PCalc": 3,
+   "YM/Maxwell": 6,
+   "YM/Euclid": 9,
+   "YM/Tree": 1,
+   "YM/Extraction": 2,
+   "YM/Overlay": 2
+  },
+  "YM/RG12": {
+   "YM/PhysicalNext": 14,
+   "YM/UVExtension": 4,
+   "YM/Work": 1,
+   "YM/OPE": 3,
+   "YM/Planned": 2,
+   "YM/Push": 1,
+   "YM/Next": 2,
+   "YM/AnalyticBridge": 2,
+   "YM/Pert": 1,
+   "YM/MergeProof": 1,
+   "YM/MultiNext": 1
+  },
+  "YM/Wilson": {
+   "YM/Gauge": 1,
+   "YM/Lattice": 1
+  },
+  "YM/Cells": {
+   "YM/Slice": 3,
+   "YM/Extraction": 1,
+   "YM/Euclid": 1,
+   "YM/Lattice": 2,
+   "YM/Wilson": 1
+  },
+  "YM/Lane": {
+   "YM/Extraction": 1
+  },
+  "YM/Heat": {
+   "YM/Analysis": 1,
+   "YM/OS": 2,
+   "YM/Paley": 3,
+   "YM/SNAG": 1
+  },
+  "YM/Climb": {
+   "YM/Spin": 2,
+   "YM/Ward": 1,
+   "YM/Dash": 1
+  },
+  "YM/Contact": {
+   "YM/Euclid": 2
+  },
+  "YM/Corona": {
+   "YM/Lattice": 2
+  },
+  "YM/Phase": {
+   "YM/Cells": 3,
+   "YM/Ground": 4,
+   "YM/Euclid": 1,
+   "YM/OS": 1,
+   "YM/Dash": 1
+  },
+  "YM/AnalyticBridge": {
+   "YM/Next": 208,
+   "YM/Push": 231,
+   "YM/SectorNext": 165,
+   "YM/Work": 32,
+   "YM/Extra": 41,
+   "YM/Progress": 24,
+   "YM/Ac": 1,
+   "YM/Pressure": 3,
+   "YM/UVNext": 36,
+   "YM/ProjectorNext": 12,
+   "YM/Bid": 2,
+   "YM/Analysis": 2,
+   "YM/Dash": 1,
+   "YM/Fields": 1,
+   "YM/Overlay": 1,
+   "YM/Ward": 1,
+   "YM/PREC": 1,
+   "YM/Org": 1
+  },
+  "YM/Compact": {
+   "YM/Hilbert": 1,
+   "YM/Spectral": 1
+  },
+  "YM/SNAG": {
+   "YM/Distribution": 1,
+   "YM/Spectral": 2,
+   "YM/Compact": 1
+  },
+  "YM/Branch": {
+   "YM/RG": 2,
+   "YM/Lattice": 2,
+   "YM/Gauge": 1
+  },
+  "YM/Trace": {
+   "YM/MergeProof": 3,
+   "YM/UVNext": 1,
+   "YM/Fields": 1,
+   "YM/Work": 1,
+   "YM/Mink": 1,
+   "YM/Gauge": 1,
+   "YM/Next": 3,
+   "YM/Spec": 1,
+   "YM/Corona": 1,
+   "YM/ProjectorNext": 2,
+   "YM/Push": 2,
+   "YM/Planned": 1,
+   "YM/MultiNext": 1
+  },
+  "YM/Ac": {
+   "YM/Gauge": 1,
+   "YM/Corona": 1,
+   "YM/RG": 1,
+   "YM/Lattice": 1
+  },
+  "YM/Extension": {
+   "YM/PCalc": 1,
+   "YM/Source": 1,
+   "YM/Next": 6,
+   "YM/Planned": 2,
+   "YM/MergeProof": 12,
+   "YM/AnalyticBridge": 1,
+   "YM/PhysicalNext": 9,
+   "YM/Further": 2,
+   "YM/MultiNext": 1,
+   "YM/SectorNext": 1,
+   "YM/AnalyticNext": 1,
+   "YM/Push": 1,
+   "YM/Progress": 2,
+   "YM/Extra": 2
+  },
+  "YM/Analysis": {
+   "YM/Shoot": 1
+  },
+  "YM/PCalc": {
+   "YM/Shoot": 1,
+   "YM/PREC": 2
+  },
+  "YM/Laurent": {
+   "YM/Shoot": 1
+  },
+  "YM/Progress": {
+   "YM/PCalc": 4,
+   "YM/Work": 12,
+   "YM/Next": 37,
+   "YM/Bid": 4,
+   "YM/Extraction": 1,
+   "YM/Overlay": 1,
+   "YM/Source": 1,
+   "YM/TimeKernel": 1,
+   "YM/Ovens": 2,
+   "YM/Ac": 1,
+   "YM/Pressure": 4,
+   "YM/Analytic": 1,
+   "YM/Analysis": 6,
+   "YM/Laurent": 1,
+   "YM/Exterior": 1
+  },
+  "YM/Ovens": {
+   "YM/Ac": 1,
+   "YM/Pressure": 1
+  },
+  "YM/OPE": {
+   "YM/MergeProof": 68,
+   "YM/Work": 9,
+   "YM/Euclid": 2,
+   "YM/Ground": 1,
+   "YM/Extraction": 1,
+   "YM/Push": 5,
+   "YM/Next": 4,
+   "YM/Extra": 1,
+   "YM/Primitives": 1,
+   "YM/Pert": 1,
+   "YM/SectorNext": 1,
+   "YM/Vac": 1,
+   "YM/Cells": 1,
+   "YM/RG": 1
+  },
+  "YM/MergeProof": {
+   "YM/AnalyticNext": 85,
+   "YM/Next": 91,
+   "YM/PhysicalNext": 208,
+   "YM/Planned": 15,
+   "YM/Extra": 23,
+   "YM/Further": 40,
+   "YM/UVNext": 9,
+   "YM/Work": 2,
+   "YM/MultiNext": 11,
+   "YM/ProjectorNext": 16,
+   "YM/Progress": 4,
+   "YM/Push": 11,
+   "YM/SectorNext": 6,
+   "YM/AnalyticBridge": 6,
+   "YM/Marker": 1,
+   "YM/Ac": 1,
+   "YM/ProofPorts": 2,
+   "YM/Primitives": 3
+  },
+  "YM/Ground": {
+   "YM/Euclid": 1,
+   "YM/Heat": 2,
+   "YM/OS": 1,
+   "YM/Ward": 2,
+   "YM/Phase": 1,
+   "YM/Axis": 1
+  },
+  "YM/Frontier6": {
+   "YM/Analysis": 1,
+   "YM/Euclid": 1
+  },
+  "YM/PhysicalNext": {
+   "YM/AnalyticBridge": 256,
+   "YM/Extra": 138,
+   "YM/Next": 161,
+   "YM/Progress": 63,
+   "YM/ProjectorNext": 34,
+   "YM/Push": 266,
+   "YM/UVNext": 65,
+   "YM/Further": 125,
+   "YM/SectorTools": 30,
+   "YM/SectorNext": 64,
+   "YM/AnalyticNext": 163,
+   "YM/Primitives": 33,
+   "YM/Planned": 70,
+   "YM/ProofPorts": 12,
+   "YM/MultiNext": 23,
+   "YM/Bid": 4,
+   "YM/Ovens": 1,
+   "YM/Work": 11,
+   "YM/Axis": 1,
+   "YM/Price": 1,
+   "YM/Analytic": 1,
+   "YM/B70FreeStationaryConnection.lean": 1,
+   "YM/Org": 3,
+   "YM/Ac": 1,
+   "YM/Pressure": 2,
+   "YM/Complex": 1,
+   "YM/Overlay": 1,
+   "YM/Slice": 1,
+   "YM/Vac": 1,
+   "YM/B70NonflatLogdetConnection.lean": 1
+  },
+  "YM/Org": {
+   "YM/Spin": 1,
+   "YM/Shift": 2,
+   "YM/Phase": 3,
+   "YM/Climb": 1,
+   "YM/Dash": 1,
+   "YM/Extraction": 1,
+   "YM/Fields": 1,
+   "YM/Overlay": 1,
+   "YM/Spec": 1
+  },
+  "YM/Integration": {
+   "YM/RG08": 5,
+   "YM/FullVolume": 4,
+   "YM/R2I": 9,
+   "YM/RemainderComparison": 2,
+   "YM/WilsonBulk": 1,
+   "YM/TraceExtension": 1,
+   "YM/RG17": 1,
+   "YM/PhysicalNext": 1,
+   "YM/RG05Readout": 3
+  },
+  "YM/Slice": {
+   "YM/TimeKernel": 1,
+   "YM/Cells": 2,
+   "YM/Analysis": 1
+  },
+  "YM/Boundary": {
+   "YM/Distribution": 1,
+   "YM/Euclid": 1
+  },
+  "YM/Contacts": {
+   "YM/MultipleContact": 3,
+   "YM/OPE": 3,
+   "YM/Space": 2
+  },
+  "YM/UVNext": {
+   "YM/Push": 76,
+   "YM/Next": 86,
+   "YM/Maxwell": 3,
+   "YM/Labels": 1,
+   "YM/Work": 14,
+   "YM/Gauge": 1,
+   "YM/Bid": 4,
+   "YM/Pressure": 3,
+   "YM/Ac": 3,
+   "YM/Ovens": 1,
+   "YM/Axis": 1
+  },
+  "YM/Source": {
+   "YM/Analysis": 2,
+   "YM/PCalc": 2,
+   "YM/RG": 2,
+   "YM/Pressure": 1,
+   "YM/Labels": 1
+  },
+  "YM/Shift": {
+   "YM/Distribution": 1,
+   "YM/Fields": 1,
+   "YM/Boundary": 1
+  },
+  "YM/RemainderComparison": {
+   "YM/AnalyticNext": 13,
+   "YM/PhysicalNext": 47,
+   "YM/MergeProof": 14,
+   "YM/EveryPhase": 1,
+   "YM/UVExtension": 6,
+   "YM/Pert": 2,
+   "YM/Next": 4,
+   "YM/Push": 3,
+   "YM/Extra": 2,
+   "YM/AnalyticBridge": 4,
+   "YM/Work": 1,
+   "YM/ProjectorNext": 1,
+   "YM/Primitives": 1,
+   "YM/Extension": 1,
+   "YM/SectorTools": 1
+  },
+  "YM/Spec": {
+   "YM/Cells": 1,
+   "YM/Euclid": 1,
+   "YM/Fields": 1,
+   "YM/PCalc": 1,
+   "YM/Phase": 1
+  },
+  "YM/Distribution": {
+   "YM/Mink": 1
+  },
+  "YM/Labels": {
+   "YM/Analysis": 1,
+   "YM/Gauge": 1,
+   "YM/Space": 1
+  },
+  "YM/ProjectorNext": {
+   "YM/Bid": 3,
+   "YM/Pressure": 5,
+   "YM/Work": 13,
+   "YM/Next": 28,
+   "YM/Push": 13,
+   "YM/Overlay": 1,
+   "YM/Ac": 2,
+   "YM/Org": 1,
+   "YM/RG": 2,
+   "YM/Analysis": 1,
+   "YM/Cells": 1
+  },
+  "YM/RG": {
+   "YM/Gauge": 2,
+   "YM/Lattice": 3,
+   "YM/Wilson": 3
+  },
+  "YM/RG08": {
+   "YM/Extra": 3,
+   "YM/Next": 21,
+   "YM/AnalyticBridge": 2,
+   "YM/Planned": 11,
+   "YM/Push": 7,
+   "YM/UVExtension": 3,
+   "YM/Lattice": 1,
+   "YM/AnalyticNext": 4,
+   "YM/Gauge": 1,
+   "YM/Analysis": 3,
+   "YM/Pert": 5,
+   "YM/PertExtension": 4,
+   "YM/Work": 7,
+   "YM/Space": 1,
+   "YM/Contact": 1,
+   "YM/Branch": 1,
+   "YM/UVExt": 1,
+   "YM/Frontier6": 1,
+   "YM/SectorNext": 1,
+   "YM/Corona": 1,
+   "YM/Laurent": 1,
+   "YM/EveryPhase": 1
+  },
+  "YM/Spin": {
+   "YM/Euclid": 2,
+   "YM/Climb": 1,
+   "YM/Fields": 1,
+   "YM/Ward": 1
+  },
+  "YM/Nonperturbative": {
+   "YM/Contacts": 2,
+   "YM/FullVolume": 1,
+   "YM/Independent": 3,
+   "YM/OPE": 1,
+   "YM/Pert": 2
+  },
+  "YM/Spectral": {
+   "YM/Distribution": 1,
+   "YM/Hilbert": 1
+  },
+  "YM/Exterior": {
+   "YM/CellFourier": 1
+  },
+  "YM/MultiNext": {
+   "YM/Next": 30,
+   "YM/Push": 18,
+   "YM/Corona": 1,
+   "YM/Work": 26,
+   "YM/Ac": 3,
+   "YM/Bid": 11,
+   "YM/Pressure": 5,
+   "YM/Source": 1,
+   "YM/Analysis": 2,
+   "YM/Org": 2
+  },
+  "YM/Pressure": {
+   "YM/Branch": 4,
+   "YM/PCalc": 1,
+   "YM/RG": 2
+  },
+  "YM/Primitives": {
+   "YM/Push": 13,
+   "YM/Next": 7,
+   "YM/Work": 6,
+   "YM/SectorNext": 5,
+   "YM/CellFourier": 3,
+   "YM/Laurent": 2,
+   "YM/Progress": 8,
+   "YM/AnalyticNext": 3,
+   "YM/MultiNext": 2,
+   "YM/Corona": 1,
+   "YM/Extra": 3
+  },
+  "YM/Lattice": {
+   "YM/Space": 2
+  },
+  "YM/UVExt": {
+   "YM/Next": 2
+  },
+  "YM/UVExtension": {
+   "YM/Extraction": 5,
+   "YM/MergeProof": 54,
+   "YM/PhysicalNext": 59,
+   "YM/AnalyticNext": 12,
+   "YM/AnalyticBridge": 5,
+   "YM/Next": 14,
+   "YM/Push": 17,
+   "YM/Progress": 2,
+   "YM/Work": 4,
+   "YM/Further": 4,
+   "YM/MultiNext": 2,
+   "YM/SectorNext": 3,
+   "YM/Extra": 5,
+   "YM/Analysis": 1,
+   "YM/Ac": 1,
+   "YM/Planned": 2
+  },
+  "YM/Independent": {
+   "YM/EveryPhase": 1,
+   "YM/Integration": 3,
+   "YM/OPE": 1,
+   "YM/R2I": 1,
+   "YM/RG12": 1
+  },
+  "YM/RG17": {
+   "YM/FullVolume": 7,
+   "YM/OPE": 4,
+   "YM/SharpGram": 5,
+   "YM/Pert": 1,
+   "YM/PertExtension": 1
+  },
+  "YM/Push": {
+   "YM/Corona": 6,
+   "YM/Gauge": 3,
+   "YM/Ac": 17,
+   "YM/Work": 207,
+   "YM/Next": 134,
+   "YM/RG": 2,
+   "YM/Overlay": 5,
+   "YM/Slice": 1,
+   "YM/Bid": 46,
+   "YM/Pressure": 13,
+   "YM/Laurent": 6,
+   "YM/Analysis": 5,
+   "YM/LocalH": 1,
+   "YM/Org": 10,
+   "YM/Analytic": 2,
+   "YM/Shift": 4,
+   "YM/Spark": 1,
+   "YM/PREC": 3,
+   "YM/CellFourier": 2,
+   "YM/Integrated.lean": 1,
+   "YM/Ovens": 4,
+   "YM/Vac": 2,
+   "YM/Cells": 4,
+   "YM/Complex": 2,
+   "YM/Shoot": 1,
+   "YM/Source": 1,
+   "YM/Lattice": 1
+  },
+  "YM/Further": {
+   "YM/Next": 111,
+   "YM/Push": 135,
+   "YM/SectorNext": 31,
+   "YM/Extra": 84,
+   "YM/Work": 38,
+   "YM/Bid": 9,
+   "YM/Progress": 42,
+   "YM/ProjectorNext": 11,
+   "YM/Ac": 5,
+   "YM/Ovens": 1,
+   "YM/Org": 3,
+   "YM/Complex": 1,
+   "YM/UVNext": 6,
+   "YM/Pressure": 3,
+   "YM/CellFourier": 1,
+   "YM/Maxwell": 1,
+   "YM/PREC": 3,
+   "YM/Analysis": 3,
+   "YM/Gauge": 1,
+   "YM/Space": 1,
+   "YM/Laurent": 1,
+   "YM/RG": 2,
+   "YM/PCalc": 1
+  },
+  "YM/TraceExtension": {
+   "YM/Heat": 1,
+   "YM/Work": 10,
+   "YM/Next": 53,
+   "YM/MergeProof": 104,
+   "YM/PhysicalNext": 56,
+   "YM/Push": 13,
+   "YM/Fields": 1,
+   "YM/AnalyticNext": 6,
+   "YM/Planned": 10,
+   "YM/Progress": 2,
+   "YM/Corona": 1,
+   "YM/SectorNext": 3,
+   "YM/Extra": 7,
+   "YM/Analysis": 1,
+   "YM/Shift": 1,
+   "YM/Further": 3,
+   "YM/MultiNext": 2,
+   "YM/AnalyticBridge": 2,
+   "YM/Vac": 1,
+   "YM/ProofPorts": 1,
+   "YM/UVNext": 4,
+   "YM/Bid": 1,
+   "YM/Overlay": 1,
+   "YM/Gauge": 1
+  },
+  "YM/Price": {
+   "YM/Branch": 1
+  },
+  "YM/FullVolume": {
+   "YM/Push": 7,
+   "YM/MergeProof": 145,
+   "YM/Extraction": 1,
+   "YM/Next": 23,
+   "YM/EveryPhase": 1,
+   "YM/Vac": 1,
+   "YM/Extra": 8,
+   "YM/PhysicalNext": 84,
+   "YM/AnalyticNext": 12,
+   "YM/Planned": 5,
+   "YM/Shoot": 1,
+   "YM/Work": 1,
+   "YM/Further": 11,
+   "YM/MultiNext": 4,
+   "YM/SectorNext": 5,
+   "YM/Analysis": 1
+  },
+  "YM/Extra": {
+   "YM/Next": 68,
+   "YM/Work": 86,
+   "YM/Bid": 13,
+   "YM/Corona": 4,
+   "YM/Integrated.lean": 1,
+   "YM/Laurent": 3,
+   "YM/Ac": 3,
+   "YM/Pressure": 3,
+   "YM/Analysis": 4,
+   "YM/Maxwell": 4,
+   "YM/PREC": 1,
+   "YM/Axis": 2
+  },
+  "YM/Trace2": {
+   "YM/EveryPhase": 1,
+   "YM/OPE": 1,
+   "YM/Trace": 1
+  },
+  "YM/Examples": {
+   "YM/Gauge": 1,
+   "YM/Next": 1,
+   "YM/Nonperturbative": 1
+  },
+  "YM/Work": {
+   "YM/Bid": 107,
+   "YM/Corona": 8,
+   "YM/OS": 3,
+   "YM/Complex": 2,
+   "YM/Slice": 2,
+   "YM/Vac": 4,
+   "YM/Analysis": 31,
+   "YM/Org": 9,
+   "YM/Shift": 3,
+   "YM/Pressure": 5,
+   "YM/Axis": 1,
+   "YM/TimeKernel": 2,
+   "YM/Euclid": 4,
+   "YM/PREC": 4,
+   "YM/Spark": 5,
+   "YM/Laurent": 3,
+   "YM/Extraction": 1,
+   "YM/Maxwell": 1,
+   "YM/Gauge": 1,
+   "YM/RG": 2,
+   "YM/PCalc": 4,
+   "YM/Source": 2,
+   "YM/Distribution": 2,
+   "YM/Mink": 1,
+   "YM/Hilbert": 1,
+   "YM/Overlay": 1,
+   "YM/CellFourier": 1,
+   "YM/Exterior": 2,
+   "YM/Phase": 1,
+   "YM/Ward": 1
+  },
+  "YM/Euclid": {
+   "YM/Labels": 1,
+   "YM/Maxwell": 1,
+   "YM/Analysis": 1,
+   "YM/Space": 1
+  },
+  "YM/LocalH": {
+   "YM/PCalc": 1
+  },
+  "YM/Mink": {
+   "YM/Space": 1
+  },
+  "YM/Axis": {
+   "YM/Heat": 1
+  },
+  "YM/Ward": {
+   "YM/Euclid": 1,
+   "YM/Heat": 2,
+   "YM/OS": 1,
+   "YM/Hilbert": 1,
+   "YM/Analysis": 2
+  },
+  "YM/Paley": {
+   "YM/Hilbert": 3,
+   "YM/Analysis": 1,
+   "YM/Distribution": 2
+  },
+  "YM/Hilbert": {
+   "YM/Analysis": 1
+  },
+  "YM/R2I": {
+   "YM/PhysicalNext": 9,
+   "YM/AnalyticBridge": 4,
+   "YM/RG12": 4,
+   "YM/AnalyticNext": 1,
+   "YM/TraceExtension": 3,
+   "YM/RG17": 2,
+   "YM/FullVolume": 1,
+   "YM/OPE": 4
+  },
+  "YM/Bid": {
+   "YM/Pressure": 1,
+   "YM/Org": 3,
+   "YM/Analysis": 2,
+   "YM/Shift": 2,
+   "YM/Overlay": 1,
+   "YM/Lane": 1,
+   "YM/OS": 1,
+   "YM/PCalc": 1,
+   "YM/Source": 1,
+   "YM/Ovens": 1
+  },
+  "YM/Dash": {
+   "YM/Distribution": 1,
+   "YM/Euclid": 3,
+   "YM/Extraction": 4,
+   "YM/Mink": 2,
+   "YM/Source": 2,
+   "YM/TimeKernel": 1,
+   "YM/Shift": 1,
+   "YM/Slice": 1
+  },
+  "YM/Fields": {
+   "YM/OS": 1,
+   "YM/Shift": 2,
+   "YM/Analysis": 1,
+   "YM/Boundary": 1,
+   "YM/Euclid": 1,
+   "YM/Mink": 1,
+   "YM/Spectral": 1,
+   "YM/Heat": 1,
+   "YM/Phase": 1
+  },
+  "YM/OS": {
+   "YM/Euclid": 2,
+   "YM/Hilbert": 1,
+   "YM/Lattice": 1
+  },
+  "YM/EveryPhase": {
+   "YM/Euclid": 1,
+   "YM/Next": 5,
+   "YM/Work": 3,
+   "YM/Paley": 1
+  },
+  "YM/SectorNext": {
+   "YM/Pressure": 10,
+   "YM/PREC": 1,
+   "YM/Analysis": 7,
+   "YM/Corona": 3,
+   "YM/Work": 39,
+   "YM/Bid": 9,
+   "YM/Org": 2,
+   "YM/Ac": 5,
+   "YM/RG": 3,
+   "YM/Next": 40,
+   "YM/Push": 21,
+   "YM/Shift": 1,
+   "YM/Euclid": 1,
+   "YM/Complex": 3,
+   "YM/Source": 1,
+   "YM/Vac": 1,
+   "YM/Space": 1,
+   "YM/Gauge": 1,
+   "YM/Shoot": 1,
+   "YM/LocalH": 1
+  },
+  "YM/RG05Readout": {
+   "YM/MergeProof": 13,
+   "YM/OPE": 3,
+   "YM/Next": 1,
+   "YM/Pert": 1,
+   "YM/Push": 2,
+   "YM/Work": 1,
+   "YM/Extra": 1,
+   "YM/UVExtension": 9,
+   "YM/Trace": 3,
+   "YM/PhysicalNext": 8,
+   "YM/Planned": 2
+  },
+  "YM/Planned": {
+   "YM/Push": 49,
+   "YM/Extra": 29,
+   "YM/Corona": 2,
+   "YM/Progress": 20,
+   "YM/Next": 51,
+   "YM/Work": 35,
+   "YM/Analysis": 4,
+   "YM/Pressure": 7,
+   "YM/Ac": 7,
+   "YM/Bid": 14,
+   "YM/Source": 1,
+   "YM/Ovens": 1,
+   "YM/Euclid": 1,
+   "YM/OS": 1
+  },
+  "YM/Pert": {
+   "YM/MergeProof": 5,
+   "YM/Next": 6,
+   "YM/Extra": 4,
+   "YM/UVNext": 4,
+   "YM/PREC": 1,
+   "YM/Maxwell": 2,
+   "YM/Labels": 1,
+   "YM/Space": 1,
+   "YM/Gauge": 1,
+   "YM/Lattice": 1,
+   "YM/Work": 1,
+   "YM/SectorNext": 1,
+   "YM/AnalyticBridge": 1,
+   "YM/LocalH": 1,
+   "YM/Primitives": 1,
+   "YM/Push": 4,
+   "YM/Extraction": 1,
+   "YM/Analysis": 1
+  },
+  "YM/Shoot": {
+   "YM/Price": 1
+  },
+  "YM/AnalyticNext": {
+   "YM/Next": 113,
+   "YM/Progress": 38,
+   "YM/Work": 84,
+   "YM/Push": 89,
+   "YM/Source": 1,
+   "YM/Analytic": 1,
+   "YM/Bid": 29,
+   "YM/Org": 13,
+   "YM/Pressure": 10,
+   "YM/Analysis": 9,
+   "YM/Ac": 5,
+   "YM/Laurent": 2,
+   "YM/Exterior": 2,
+   "YM/CellFourier": 1,
+   "YM/PREC": 2,
+   "YM/Shift": 1,
+   "YM/Euclid": 1,
+   "YM/Extraction": 1
+  },
+  "YM/Marker": {
+   "YM/Shoot": 1
+  },
+  "YM/Maxwell": {
+   "YM/Labels": 2,
+   "YM/Analysis": 3
+  },
+  "YM/Overlay": {
+   "YM/Shoot": 1,
+   "YM/Marker": 1,
+   "YM/Cells": 2,
+   "YM/Extraction": 2,
+   "YM/TimeKernel": 1,
+   "YM/Vac": 3,
+   "YM/PCalc": 1,
+   "YM/Analysis": 1,
+   "YM/Complex": 1
+  },
+  "YM/TimeKernel": {
+   "YM/Analysis": 1,
+   "YM/Complex": 1
+  },
+  "YM/SharpGram": {
+   "YM/OPE": 10,
+   "YM/Trace2": 1,
+   "YM/EveryPhase": 1,
+   "YM/UVExtension": 7,
+   "YM/ProofPorts": 1,
+   "YM/PertExtension": 1,
+   "YM/UVNext": 1,
+   "YM/Pert": 2,
+   "YM/MergeProof": 2,
+   "YM/Extra": 2,
+   "YM/Push": 2,
+   "YM/Next": 1,
+   "YM/Dash": 1
+  },
+  "YM/Extraction": {
+   "YM/Source": 2,
+   "YM/TimeKernel": 2,
+   "YM/Analysis": 1,
+   "YM/Euclid": 7,
+   "YM/Cells": 8,
+   "YM/Slice": 1,
+   "YM/Lattice": 1,
+   "YM/Complex": 1
+  },
+  "YM/ProofPorts": {
+   "YM/AnalyticNext": 6,
+   "YM/Next": 22,
+   "YM/ProjectorNext": 3,
+   "YM/Push": 38,
+   "YM/UVNext": 1,
+   "YM/MultiNext": 8,
+   "YM/Marker": 1,
+   "YM/Pressure": 1,
+   "YM/SectorNext": 6
+  },
+  "YM/Analytic": {
+   "YM/PREC": 1
+  },
+  "YM/Vac": {
+   "YM/Branch": 1,
+   "YM/RG": 1,
+   "YM/Analysis": 1,
+   "YM/Cells": 1,
+   "YM/Extraction": 1,
+   "YM/Overlay": 1,
+   "YM/Source": 1,
+   "YM/Gauge": 1,
+   "YM/Shoot": 1
+  },
+  "YM/Spark": {
+   "YM/Analysis": 1,
+   "YM/Distribution": 1
+  },
+  "YM/SectorTools": {
+   "YM/AnalyticBridge": 31,
+   "YM/Next": 21,
+   "YM/MultiNext": 2,
+   "YM/Extra": 22,
+   "YM/Progress": 9,
+   "YM/ProjectorNext": 8,
+   "YM/Push": 32,
+   "YM/SectorNext": 9,
+   "YM/UVNext": 10,
+   "YM/Further": 4
+  },
+  "YM/MultipleContact": {
+   "YM/Work": 6,
+   "YM/MergeProof": 163,
+   "YM/Next": 6,
+   "YM/Spec": 1,
+   "YM/Progress": 1,
+   "YM/Push": 3,
+   "YM/Cells": 1,
+   "YM/Extraction": 2,
+   "YM/Ward": 1,
+   "YM/Euclid": 2,
+   "YM/AnalyticNext": 15,
+   "YM/PhysicalNext": 23,
+   "YM/MultiNext": 1,
+   "YM/Further": 2,
+   "YM/Extra": 2,
+   "YM/Planned": 2,
+   "YM/SectorNext": 1
+  },
+  "YM/WilsonBulk": {
+   "YM/Work": 11,
+   "YM/Analysis": 1,
+   "YM/Next": 6,
+   "YM/Push": 7,
+   "YM/Primitives": 1,
+   "YM/Pert": 3,
+   "YM/AnalyticNext": 2,
+   "YM/Progress": 1,
+   "YM/Branch": 1,
+   "YM/Lattice": 1,
+   "YM/MultiNext": 1,
+   "YM/UVExtension": 1
+  },
+  "PublicTheory": {},
+  "YM/Gauge": {},
+  "YM/Space": {},
+  "YM/Complex": {}
+ },
+ "b_strong_components": [
+  [
+   "YM/PCalc",
+   "YM/PREC",
+   "YM/Pressure"
+  ],
+  [
+   "YM/Cells",
+   "YM/Extraction",
+   "YM/Slice"
+  ],
+  [
+   "YM/Dash",
+   "YM/Fields",
+   "YM/Ground",
+   "YM/Phase",
+   "YM/Shift"
+  ],
+  [
+   "YM/Climb",
+   "YM/Spin"
+  ],
+  [
+   "YM/Overlay",
+   "YM/Vac"
+  ],
+  [
+   "YM/EveryPhase",
+   "YM/Next"
+  ]
+ ],
+ "b_layer_of_directory": {
+  "PublicTheory": 0,
+  "YM/Gauge": 0,
+  "YM/Space": 0,
+  "YM/Complex": 0,
+  "PublicWilson": 1,
+  "YM/Lattice": 1,
+  "YM/Mink": 1,
+  "ChallengeSpec": 2,
+  "YM/Wilson": 2,
+  "YM/Distribution": 2,
+  "YM/Corona": 2,
+  "Challenge": 3,
+  "YM/RG": 3,
+  "ContactSpec": 3,
+  "YM/Branch": 4,
+  "YM/Ac": 4,
+  "YM/Price": 5,
+  "YM/Shoot": 6,
+  "YM/Laurent": 7,
+  "YM/Analysis": 7,
+  "YM/Marker": 7,
+  "YM/CellFourier": 8,
+  "YM/Labels": 8,
+  "YM/Hilbert": 8,
+  "YM/TimeKernel": 8,
+  "YM/Spark": 8,
+  "YM/Exterior": 9,
+  "YM/Maxwell": 9,
+  "YM/Paley": 9,
+  "YM/Spectral": 9,
+  "YM/Tree": 10,
+  "YM/Euclid": 10,
+  "YM/Compact": 10,
+  "YM/PCalc": 11,
+  "YM/PREC": 11,
+  "YM/Pressure": 11,
+  "YM/OS": 11,
+  "YM/SNAG": 11,
+  "YM/Boundary": 11,
+  "YM/Contact": 11,
+  "YM/Frontier6": 11,
+  "YM/Heat": 12,
+  "YM/Source": 12,
+  "YM/Ovens": 12,
+  "YM/LocalH": 12,
+  "YM/Analytic": 12,
+  "YM/Ward": 13,
+  "YM/Cells": 13,
+  "YM/Extraction": 13,
+  "YM/Slice": 13,
+  "YM/Axis": 13,
+  "YM/Dash": 14,
+  "YM/Fields": 14,
+  "YM/Ground": 14,
+  "YM/Phase": 14,
+  "YM/Shift": 14,
+  "YM/Overlay": 14,
+  "YM/Vac": 14,
+  "YM/Lane": 14,
+  "WilsonBridge": 14,
+  "YM/Climb": 15,
+  "YM/Spin": 15,
+  "YM/Spec": 15,
+  "PublicView": 15,
+  "YM/Org": 16,
+  "YM/Bid": 17,
+  "YM/Work": 18,
+  "YM/Integrated.lean": 19,
+  "YM/EveryPhase": 20,
+  "YM/Next": 20,
+  "YM/Progress": 21,
+  "YM/Push": 21,
+  "YM/Extra": 21,
+  "YM/B70FreeStationaryConnection.lean": 21,
+  "YM/UVExt": 21,
+  "YM/AnalyticNext": 22,
+  "YM/SectorNext": 22,
+  "YM/UVNext": 22,
+  "YM/ProjectorNext": 22,
+  "YM/MultiNext": 22,
+  "YM/Planned": 22,
+  "YM/AnalyticBridge": 23,
+  "YM/Further": 23,
+  "YM/Primitives": 23,
+  "YM/ProofPorts": 23,
+  "YM/SectorTools": 24,
+  "YM/B70NonflatLogdetConnection.lean": 24,
+  "YM/PertExtension": 24,
+  "YM/PhysicalNext": 25,
+  "YM/MergeProof": 26,
+  "YM/MultipleContact": 27,
+  "YM/Pert": 27,
+  "YM/FullVolume": 27,
+  "YM/UVExtension": 27,
+  "YM/TraceExtension": 27,
+  "YM/Trace": 27,
+  "YM/Extension": 27,
+  "YM/OPE": 28,
+  "YM/RG08": 28,
+  "YM/RemainderComparison": 28,
+  "YM/WilsonBulk": 28,
+  "YM/Contacts": 29,
+  "YM/RG12": 29,
+  "YM/Trace2": 29,
+  "YM/RG05Readout": 29,
+  "ContactBridge": 30,
+  "YM/SharpGram": 30,
+  "YM/RG17": 31,
+  "YM/R2I": 32,
+  "YM/Integration": 33,
+  "YM/Independent": 34,
+  "YM/Nonperturbative": 35,
+  "HierarchyBridge": 36,
+  "YM/Examples": 36,
+  "YM": 36,
+  "TraceBridge": 37,
+  "Verify": 37,
+  "Construction": 38,
+  "Solution": 39,
+  "ConcreteSU2": 40,
+  "VerifyJoint": 41
+ },
+ "b_bands": [
+  {
+   "band": "B0",
+   "layer_min": 0,
+   "layer_max": 3,
+   "directories": [
+    {
+     "layer": 0,
+     "component": [
+      "PublicTheory"
+     ]
+    },
+    {
+     "layer": 0,
+     "component": [
+      "YM/Gauge"
+     ]
+    },
+    {
+     "layer": 0,
+     "component": [
+      "YM/Space"
+     ]
+    },
+    {
+     "layer": 0,
+     "component": [
+      "YM/Complex"
+     ]
+    },
+    {
+     "layer": 1,
+     "component": [
+      "PublicWilson"
+     ]
+    },
+    {
+     "layer": 1,
+     "component": [
+      "YM/Lattice"
+     ]
+    },
+    {
+     "layer": 1,
+     "component": [
+      "YM/Mink"
+     ]
+    },
+    {
+     "layer": 2,
+     "component": [
+      "ChallengeSpec"
+     ]
+    },
+    {
+     "layer": 2,
+     "component": [
+      "YM/Wilson"
+     ]
+    },
+    {
+     "layer": 2,
+     "component": [
+      "YM/Distribution"
+     ]
+    },
+    {
+     "layer": 2,
+     "component": [
+      "YM/Corona"
+     ]
+    },
+    {
+     "layer": 3,
+     "component": [
+      "Challenge"
+     ]
+    },
+    {
+     "layer": 3,
+     "component": [
+      "YM/RG"
+     ]
+    },
+    {
+     "layer": 3,
+     "component": [
+      "ContactSpec"
+     ]
+    }
+   ],
+   "hubs": [
+    "YM.Gauge",
+    "YM.Lattice.Side",
+    "YM.Lattice.Site",
+    "YM.RG.StepData",
+    "YM.Wilson.Config",
+    "YM.Axis",
+    "YM.RG.Rep",
+    "YM.E4",
+    "YM.Lattice.Support",
+    "YM.RG.BudgetPoint",
+    "YM.Points",
+    "YM.RG.StepData.ratio",
+    "YM.Signed",
+    "YM.Lattice.Cover",
+    "YM.RG.StepData.patch",
+    "YM.RG.Patch",
+    "YM.Gauge.Color",
+    "YM.RG.Directions",
+    "YM.RG.Clip",
+    "YM.RG.PathData",
+    "YM.Lattice.separation",
+    "YM.RG.Patch.L",
+    "YM.Gauge.ColorIndex",
+    "YM.RG.Levels",
+    "YM.RG.Rep.p",
+    "YM.RG.StepData.Choices",
+    "YM.Gauge.El",
+    "YM.RG.KernelChoices",
+    "YM.RG.BudgetPoint.threshold",
+    "YM.Lattice.step",
+    "YM.RG.Rep.activities",
+    "YM.RG.Patch.Branches",
+    "YM.RG.Healthy"
+   ],
+   "chain_declarations": [
+    "YM.RG.History.Selected"
+   ]
+  },
+  {
+   "band": "B1",
+   "layer_min": 4,
+   "layer_max": 6,
+   "directories": [
+    {
+     "layer": 4,
+     "component": [
+      "YM/Branch"
+     ]
+    },
+    {
+     "layer": 4,
+     "component": [
+      "YM/Ac"
+     ]
+    },
+    {
+     "layer": 5,
+     "component": [
+      "YM/Price"
+     ]
+    },
+    {
+     "layer": 6,
+     "component": [
+      "YM/Shoot"
+     ]
+    }
+   ],
+   "hubs": [
+    "YM.RG.Supply.Rolls"
+   ],
+   "chain_declarations": [
+    "YM.RG.Shoot.Recipe.Issues",
+    "YM.RG.Shoot.Recipe.races"
+   ]
+  },
+  {
+   "band": "B2",
+   "layer_min": 7,
+   "layer_max": 10,
+   "directories": [
+    {
+     "layer": 7,
+     "component": [
+      "YM/Laurent"
+     ]
+    },
+    {
+     "layer": 7,
+     "component": [
+      "YM/Analysis"
+     ]
+    },
+    {
+     "layer": 7,
+     "component": [
+      "YM/Marker"
+     ]
+    },
+    {
+     "layer": 8,
+     "component": [
+      "YM/CellFourier"
+     ]
+    },
+    {
+     "layer": 8,
+     "component": [
+      "YM/Labels"
+     ]
+    },
+    {
+     "layer": 8,
+     "component": [
+      "YM/Hilbert"
+     ]
+    },
+    {
+     "layer": 8,
+     "component": [
+      "YM/TimeKernel"
+     ]
+    },
+    {
+     "layer": 8,
+     "component": [
+      "YM/Spark"
+     ]
+    },
+    {
+     "layer": 9,
+     "component": [
+      "YM/Exterior"
+     ]
+    },
+    {
+     "layer": 9,
+     "component": [
+      "YM/Maxwell"
+     ]
+    },
+    {
+     "layer": 9,
+     "component": [
+      "YM/Paley"
+     ]
+    },
+    {
+     "layer": 9,
+     "component": [
+      "YM/Spectral"
+     ]
+    },
+    {
+     "layer": 10,
+     "component": [
+      "YM/Tree"
+     ]
+    },
+    {
+     "layer": 10,
+     "component": [
+      "YM/Euclid"
+     ]
+    },
+    {
+     "layer": 10,
+     "component": [
+      "YM/Compact"
+     ]
+    }
+   ],
+   "hubs": [
+    "YM.Tree.Forest",
+    "YM.Table",
+    "YM.Register",
+    "YM.Labels.Frame",
+    "YM.Bloch.Momentum",
+    "YM.DiffPlan"
+   ],
+   "chain_declarations": []
+  },
+  {
+   "band": "B3",
+   "layer_min": 11,
+   "layer_max": 13,
+   "directories": [
+    {
+     "layer": 11,
+     "component": [
+      "YM/PCalc",
+      "YM/PREC",
+      "YM/Pressure"
+     ]
+    },
+    {
+     "layer": 11,
+     "component": [
+      "YM/OS"
+     ]
+    },
+    {
+     "layer": 11,
+     "component": [
+      "YM/SNAG"
+     ]
+    },
+    {
+     "layer": 11,
+     "component": [
+      "YM/Boundary"
+     ]
+    },
+    {
+     "layer": 11,
+     "component": [
+      "YM/Contact"
+     ]
+    },
+    {
+     "layer": 11,
+     "component": [
+      "YM/Frontier6"
+     ]
+    },
+    {
+     "layer": 12,
+     "component": [
+      "YM/Heat"
+     ]
+    },
+    {
+     "layer": 12,
+     "component": [
+      "YM/Source"
+     ]
+    },
+    {
+     "layer": 12,
+     "component": [
+      "YM/Ovens"
+     ]
+    },
+    {
+     "layer": 12,
+     "component": [
+      "YM/LocalH"
+     ]
+    },
+    {
+     "layer": 12,
+     "component": [
+      "YM/Analytic"
+     ]
+    },
+    {
+     "layer": 13,
+     "component": [
+      "YM/Ward"
+     ]
+    },
+    {
+     "layer": 13,
+     "component": [
+      "YM/Cells",
+      "YM/Extraction",
+      "YM/Slice"
+     ]
+    },
+    {
+     "layer": 13,
+     "component": [
+      "YM/Axis"
+     ]
+    }
+   ],
+   "hubs": [
+    "YM.Pressure.Tube",
+    "YM.Family",
+    "YM.Pressure.Teller",
+    "YM.Pressure.radiusB",
+    "YM.Pressure.Stores",
+    "YM.Extraction.Order",
+    "YM.Pressure.Bond",
+    "YM.Source.Hol",
+    "YM.Precision.ChartRatio",
+    "YM.Pressure.temp",
+    "YM.Family.S"
+   ],
+   "chain_declarations": [
+    "YM.Family.Makes",
+    "YM.Input.Directed"
+   ]
+  },
+  {
+   "band": "B4",
+   "layer_min": 14,
+   "layer_max": 19,
+   "directories": [
+    {
+     "layer": 14,
+     "component": [
+      "YM/Dash",
+      "YM/Fields",
+      "YM/Ground",
+      "YM/Phase",
+      "YM/Shift"
+     ]
+    },
+    {
+     "layer": 14,
+     "component": [
+      "YM/Overlay",
+      "YM/Vac"
+     ]
+    },
+    {
+     "layer": 14,
+     "component": [
+      "YM/Lane"
+     ]
+    },
+    {
+     "layer": 14,
+     "component": [
+      "WilsonBridge"
+     ]
+    },
+    {
+     "layer": 15,
+     "component": [
+      "YM/Climb",
+      "YM/Spin"
+     ]
+    },
+    {
+     "layer": 15,
+     "component": [
+      "YM/Spec"
+     ]
+    },
+    {
+     "layer": 15,
+     "component": [
+      "PublicView"
+     ]
+    },
+    {
+     "layer": 16,
+     "component": [
+      "YM/Org"
+     ]
+    },
+    {
+     "layer": 17,
+     "component": [
+      "YM/Bid"
+     ]
+    },
+    {
+     "layer": 18,
+     "component": [
+      "YM/Work"
+     ]
+    },
+    {
+     "layer": 19,
+     "component": [
+      "YM/Integrated.lean"
+     ]
+    }
+   ],
+   "hubs": [
+    "YM.Org.Metals",
+    "YM.Org.Alloy",
+    "YM.Org.Alloy.B"
+   ],
+   "chain_declarations": [
+    "YM.Org.Bolt"
+   ]
+  },
+  {
+   "band": "B5",
+   "layer_min": 20,
+   "layer_max": 21,
+   "directories": [
+    {
+     "layer": 20,
+     "component": [
+      "YM/EveryPhase",
+      "YM/Next"
+     ]
+    },
+    {
+     "layer": 21,
+     "component": [
+      "YM/Progress"
+     ]
+    },
+    {
+     "layer": 21,
+     "component": [
+      "YM/Push"
+     ]
+    },
+    {
+     "layer": 21,
+     "component": [
+      "YM/Extra"
+     ]
+    },
+    {
+     "layer": 21,
+     "component": [
+      "YM/B70FreeStationaryConnection.lean"
+     ]
+    },
+    {
+     "layer": 21,
+     "component": [
+      "YM/UVExt"
+     ]
+    }
+   ],
+   "hubs": [],
+   "chain_declarations": []
+  },
+  {
+   "band": "B6",
+   "layer_min": 22,
+   "layer_max": 24,
+   "directories": [
+    {
+     "layer": 22,
+     "component": [
+      "YM/AnalyticNext"
+     ]
+    },
+    {
+     "layer": 22,
+     "component": [
+      "YM/SectorNext"
+     ]
+    },
+    {
+     "layer": 22,
+     "component": [
+      "YM/UVNext"
+     ]
+    },
+    {
+     "layer": 22,
+     "component": [
+      "YM/ProjectorNext"
+     ]
+    },
+    {
+     "layer": 22,
+     "component": [
+      "YM/MultiNext"
+     ]
+    },
+    {
+     "layer": 22,
+     "component": [
+      "YM/Planned"
+     ]
+    },
+    {
+     "layer": 23,
+     "component": [
+      "YM/AnalyticBridge"
+     ]
+    },
+    {
+     "layer": 23,
+     "component": [
+      "YM/Further"
+     ]
+    },
+    {
+     "layer": 23,
+     "component": [
+      "YM/Primitives"
+     ]
+    },
+    {
+     "layer": 23,
+     "component": [
+      "YM/ProofPorts"
+     ]
+    },
+    {
+     "layer": 24,
+     "component": [
+      "YM/SectorTools"
+     ]
+    },
+    {
+     "layer": 24,
+     "component": [
+      "YM/B70NonflatLogdetConnection.lean"
+     ]
+    },
+    {
+     "layer": 24,
+     "component": [
+      "YM/PertExtension"
+     ]
+    }
+   ],
+   "hubs": [
+    "YM.ConnectedActivityE6.Target",
+    "YM.ConnectedActivityE6.Target.Order",
+    "YM.ConnectedActivityE6.Cash",
+    "YM.ConnectedActivityE6.Coat"
+   ],
+   "chain_declarations": [
+    "YM.AnalyticBridge.VerifiedReset.Use.Machine.run"
+   ]
+  },
+  {
+   "band": "B7",
+   "layer_min": 25,
+   "layer_max": 26,
+   "directories": [
+    {
+     "layer": 25,
+     "component": [
+      "YM/PhysicalNext"
+     ]
+    },
+    {
+     "layer": 26,
+     "component": [
+      "YM/MergeProof"
+     ]
+    }
+   ],
+   "hubs": [
+    "YM.PhysicalNext.Repeat.Roost.Factor"
+   ],
+   "chain_declarations": [
+    "YM.PhysicalNext.Repeat.Mallow.Spring.moves",
+    "YM.PhysicalNext.Repeat.Graces.winnow",
+    "YM.PhysicalNext.Repeat.Legato.bally"
+   ]
+  },
+  {
+   "band": "B8",
+   "layer_min": 27,
+   "layer_max": 29,
+   "directories": [
+    {
+     "layer": 27,
+     "component": [
+      "YM/MultipleContact"
+     ]
+    },
+    {
+     "layer": 27,
+     "component": [
+      "YM/Pert"
+     ]
+    },
+    {
+     "layer": 27,
+     "component": [
+      "YM/FullVolume"
+     ]
+    },
+    {
+     "layer": 27,
+     "component": [
+      "YM/UVExtension"
+     ]
+    },
+    {
+     "layer": 27,
+     "component": [
+      "YM/TraceExtension"
+     ]
+    },
+    {
+     "layer": 27,
+     "component": [
+      "YM/Trace"
+     ]
+    },
+    {
+     "layer": 27,
+     "component": [
+      "YM/Extension"
+     ]
+    },
+    {
+     "layer": 28,
+     "component": [
+      "YM/OPE"
+     ]
+    },
+    {
+     "layer": 28,
+     "component": [
+      "YM/RG08"
+     ]
+    },
+    {
+     "layer": 28,
+     "component": [
+      "YM/RemainderComparison"
+     ]
+    },
+    {
+     "layer": 28,
+     "component": [
+      "YM/WilsonBulk"
+     ]
+    },
+    {
+     "layer": 29,
+     "component": [
+      "YM/Contacts"
+     ]
+    },
+    {
+     "layer": 29,
+     "component": [
+      "YM/RG12"
+     ]
+    },
+    {
+     "layer": 29,
+     "component": [
+      "YM/Trace2"
+     ]
+    },
+    {
+     "layer": 29,
+     "component": [
+      "YM/RG05Readout"
+     ]
+    }
+   ],
+   "hubs": [
+    "YM.FullVolume.Ray.sun"
+   ],
+   "chain_declarations": [
+    "YM.Pert.deeper",
+    "YM.FullVolume.rodB",
+    "YM.FullVolume.Arc.bought",
+    "YM.UVExtension.Spire.Uses.exists_bolt",
+    "YM.Contacts.Solstice.celestial"
+   ]
+  },
+  {
+   "band": "B9",
+   "layer_min": 30,
+   "layer_max": 35,
+   "directories": [
+    {
+     "layer": 30,
+     "component": [
+      "ContactBridge"
+     ]
+    },
+    {
+     "layer": 30,
+     "component": [
+      "YM/SharpGram"
+     ]
+    },
+    {
+     "layer": 31,
+     "component": [
+      "YM/RG17"
+     ]
+    },
+    {
+     "layer": 32,
+     "component": [
+      "YM/R2I"
+     ]
+    },
+    {
+     "layer": 33,
+     "component": [
+      "YM/Integration"
+     ]
+    },
+    {
+     "layer": 34,
+     "component": [
+      "YM/Independent"
+     ]
+    },
+    {
+     "layer": 35,
+     "component": [
+      "YM/Nonperturbative"
+     ]
+    }
+   ],
+   "hubs": [],
+   "chain_declarations": [
+    "YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.engageWithCustodyFactor",
+    "YM.Independent.constructionRun",
+    "YM.Nonperturbative.continuum",
+    "YM.SharpGram.habitat"
+   ]
+  },
+  {
+   "band": "B10",
+   "layer_min": 36,
+   "layer_max": 41,
+   "directories": [
+    {
+     "layer": 36,
+     "component": [
+      "HierarchyBridge"
+     ]
+    },
+    {
+     "layer": 36,
+     "component": [
+      "YM/Examples"
+     ]
+    },
+    {
+     "layer": 36,
+     "component": [
+      "YM"
+     ]
+    },
+    {
+     "layer": 37,
+     "component": [
+      "TraceBridge"
+     ]
+    },
+    {
+     "layer": 37,
+     "component": [
+      "Verify"
+     ]
+    },
+    {
+     "layer": 38,
+     "component": [
+      "Construction"
+     ]
+    },
+    {
+     "layer": 39,
+     "component": [
+      "Solution"
+     ]
+    },
+    {
+     "layer": 40,
+     "component": [
+      "ConcreteSU2"
+     ]
+    },
+    {
+     "layer": 41,
+     "component": [
+      "VerifyJoint"
+     ]
+    }
+   ],
+   "hubs": [],
+   "chain_declarations": [
+    "YangMills.constructed",
+    "YangMills.jointExistence",
+    "YangMills.su2Theory"
+   ]
+  }
+ ],
+ "c_tsv_immediate_user_fanout": [
+  {
+   "declaration": "YM.UVExtension.Lacing.repriseQ",
+   "rows_naming_it_as_immediate_user": 49,
+   "module": "YM.UVExtension.Lacing.Reprise",
+   "status": "used",
+   "line": "48"
+  },
+  {
+   "declaration": "YM.UVExtension.Reward.ceilings",
+   "rows_naming_it_as_immediate_user": 44,
+   "module": "YM.UVExtension.Reward.Heal",
+   "status": "used",
+   "line": "25"
+  },
+  {
+   "declaration": "YM.PhysicalNext.Repeat.Legato.uv_log",
+   "rows_naming_it_as_immediate_user": 41,
+   "module": "YM.SharpGram.Assembly.Flowers",
+   "status": "used",
+   "line": "75"
+  },
+  {
+   "declaration": "YM.MergeProof.Acme.glistens",
+   "rows_naming_it_as_immediate_user": 38,
+   "module": "YM.MergeProof.Summit",
+   "status": "used",
+   "line": "17"
+  },
+  {
+   "declaration": "YM.RG.Supply.Wait.engine",
+   "rows_naming_it_as_immediate_user": 38,
+   "module": "YM.PhysicalNext.RG_NEXT_COMPLETE_REPEATABLE_NONLINEAR_STEP.Pane.Divisors",
+   "status": "used",
+   "line": "26"
+  },
+  {
+   "declaration": "YM.PhysicalNext.Repeat.Legato.havens_log",
+   "rows_naming_it_as_immediate_user": 37,
+   "module": "YM.SharpGram.Assembly.SameFactory",
+   "status": "used",
+   "line": "60"
+  },
+  {
+   "declaration": "_private.YM.Corona.Fit.0.YM.Lattice.Corona.enlarge",
+   "rows_naming_it_as_immediate_user": 36,
+   "module": "YM.Corona.Fit",
+   "status": "used",
+   "line": "9"
+  },
+  {
+   "declaration": "YM.UVExtension.Case.sailsV",
+   "rows_naming_it_as_immediate_user": 34,
+   "module": "YM.UVExtension.Case.Wing",
+   "status": "used",
+   "line": "95"
+  },
+  {
+   "declaration": "YM.Next.Rank.East.minting",
+   "rows_naming_it_as_immediate_user": 34,
+   "module": "YM.MergeProof.East.Eupho",
+   "status": "used",
+   "line": "17"
+  },
+  {
+   "declaration": "YM.RG08.Sideshow.harbor",
+   "rows_naming_it_as_immediate_user": 31,
+   "module": "YM.RG08.Sideshow.Orbit",
+   "status": "used",
+   "line": "81"
+  },
+  {
+   "declaration": "YM.PhysicalNext.Repeat.Sienna.reaches",
+   "rows_naming_it_as_immediate_user": 30,
+   "module": "YM.PhysicalNext.RG_NEXT_COMPLETE_REPEATABLE_NONLINEAR_STEP.Sienna.Canvas",
+   "status": "used",
+   "line": "44"
+  },
+  {
+   "declaration": "YM.PhysicalNext.InteractingRank.Pump.foreshadows",
+   "rows_naming_it_as_immediate_user": 29,
+   "module": "YM.PhysicalNext.AFTERNOON_INTERACTING_RANK_COMPARISON.Opacity.Gush",
+   "status": "used",
+   "line": "96"
+  },
+  {
+   "declaration": "YM.Integrated.reconstructionArcs",
+   "rows_naming_it_as_immediate_user": 29,
+   "module": "YM.Integrated",
+   "status": "used",
+   "line": "182"
+  },
+  {
+   "declaration": "YM.Bid.Arcs.mk",
+   "rows_naming_it_as_immediate_user": 28,
+   "module": "YM.Bid.Arena",
+   "status": "used",
+   "line": "15"
+  },
+  {
+   "declaration": "Vintage.YM.MergeProof.Accent.embracing",
+   "rows_naming_it_as_immediate_user": 28,
+   "module": "YM.UVExtension.Orchard.Apple",
+   "status": "used",
+   "line": ""
+  },
+  {
+   "declaration": "YM.Trace.Target.assembled",
+   "rows_naming_it_as_immediate_user": 28,
+   "module": "YM.TraceExtension.Endpoint",
+   "status": "used",
+   "line": "138"
+  },
+  {
+   "declaration": "YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.joinExpensesShipWithPrediction",
+   "rows_naming_it_as_immediate_user": 27,
+   "module": "YM.Integration.RG05Preconstruction.Expenses",
+   "status": "used",
+   "line": "28"
+  },
+  {
+   "declaration": "YM.UVNext.PricedKernels.complete_roll",
+   "rows_naming_it_as_immediate_user": 27,
+   "module": "YM.UVNext.PRICED_KERNELS.Tori",
+   "status": "used",
+   "line": "109"
+  },
+  {
+   "declaration": "YM.RG08.Camera.Rail.scanned",
+   "rows_naming_it_as_immediate_user": 27,
+   "module": "YM.RG08.Camera.Due",
+   "status": "used",
+   "line": "55"
+  },
+  {
+   "declaration": "YM.Work.A05.answer",
+   "rows_naming_it_as_immediate_user": 26,
+   "module": "YM.Work.A05",
+   "status": "used",
+   "line": "95"
+  },
+  {
+   "declaration": "YM.MergeProof.Accent.rated",
+   "rows_naming_it_as_immediate_user": 26,
+   "module": "YM.MergeProof.Powder",
+   "status": "used",
+   "line": "48"
+  },
+  {
+   "declaration": "YM.PhysicalNext.InteractingRank.y_purchases",
+   "rows_naming_it_as_immediate_user": 25,
+   "module": "YM.MergeProof.West.Kilo",
+   "status": "used",
+   "line": "23"
+  },
+  {
+   "declaration": "YM.Next.Rank.Flux.cloud",
+   "rows_naming_it_as_immediate_user": 25,
+   "module": "YM.Next.RANK.Flux.Valor",
+   "status": "used",
+   "line": "69"
+  },
+  {
+   "declaration": "YM.Stationary.dimensionShift",
+   "rows_naming_it_as_immediate_user": 25,
+   "module": "YM.Next.STATIONARY.Lift.ManyLegs",
+   "status": "used",
+   "line": "319"
+  },
+  {
+   "declaration": "YM.RG08.Dart.arose",
+   "rows_naming_it_as_immediate_user": 25,
+   "module": "YM.RG08.Dart.Verge",
+   "status": "used",
+   "line": "62"
+  }
+ ],
+ "c_top60": [
+  {
+   "rank": 1,
+   "declaration": "YM.Gauge",
+   "file": "YM/Gauge/MatrixGroup.lean",
+   "line": 23,
+   "users_all_kinds": 32487,
+   "users_N_V_P3": 32487,
+   "edge_kinds": {
+    "V": 29694,
+    "N": 2793
+   },
+   "statement": "`structure Gauge where n : ℕ; imageGroup : Subgroup (GaugeU n); closed_imageGroup : IsClosed (imageGroup : Set (GaugeU n))`, `GaugeU n := Matrix.unitaryGroup (Fin (n+1)) ℂ` (l.21)",
+   "paraphrase": "closed subgroup $G\\subseteq U(n+1)$ given in a fixed unitary representation"
+  },
+  {
+   "rank": 2,
+   "declaration": "YM.Lattice.Side",
+   "file": "YM/Lattice/Site.lean",
+   "line": 17,
+   "users_all_kinds": 22138,
+   "users_N_V_P3": 22138,
+   "edge_kinds": {
+    "V": 18858,
+    "N": 3280
+   },
+   "statement": "`abbrev Side := ℕ+`",
+   "paraphrase": "lattice side length $n\\in\\mathbb N_{>0}$"
+  },
+  {
+   "rank": 3,
+   "declaration": "YM.Lattice.Site",
+   "file": "YM/Lattice/Site.lean",
+   "line": 19,
+   "users_all_kinds": 8551,
+   "users_N_V_P3": 8551,
+   "edge_kinds": {
+    "N": 5920,
+    "V": 2631
+   },
+   "statement": "`abbrev Site (n : Side) := Four (Per n)`, `Per n := ZMod n.val` (l.18), `Four R := Axis → R` (`YM/Space/Index.lean:21`)",
+   "paraphrase": "$\\Lambda_n=(\\mathbb Z/n)^4$"
+  },
+  {
+   "rank": 4,
+   "declaration": "YM.RG.StepData",
+   "file": "YM/RG/Block.lean",
+   "line": 22,
+   "users_all_kinds": 7583,
+   "users_N_V_P3": 7583,
+   "edge_kinds": {
+    "V": 6203,
+    "N": 1380
+   },
+   "statement": "`structure StepData (c f : Side) where patch : Patch; kernel : KernelChoices; sizes : f.val = c.val * patch.L.val`",
+   "paraphrase": "data of one blocking step from fine side $f$ to coarse side $c$, $f=c\\,L$"
+  },
+  {
+   "rank": 5,
+   "declaration": "YM.Wilson.Config",
+   "file": "YM/Wilson/Law.lean",
+   "line": 24,
+   "users_all_kinds": 7248,
+   "users_N_V_P3": 7248,
+   "edge_kinds": {
+    "V": 2080,
+    "N": 5168
+   },
+   "statement": "`abbrev Config (G : Gauge) (n : Side) := Links (Per n) G.El`, `Links R K := Edge (Four R) → K` (`YM/Lattice/Path.lean:21`), `Edge X := X × Axis` (`YM/Lattice/Site.lean:21`)",
+   "paraphrase": "link configurations $U:\\Lambda_n\\times\\{0,1,2,3\\}\\to G$"
+  },
+  {
+   "rank": 6,
+   "declaration": "YM.Axis",
+   "file": "YM/Space/Index.lean",
+   "line": 18,
+   "users_all_kinds": 4839,
+   "users_N_V_P3": 4839,
+   "edge_kinds": {
+    "N": 4301,
+    "V": 538
+   },
+   "statement": "`abbrev Axis := Fin 4`",
+   "paraphrase": "index set of the four coordinate directions"
+  },
+  {
+   "rank": 7,
+   "declaration": "YM.Pressure.Tube",
+   "file": "YM/Pressure/Rows.lean",
+   "line": 94,
+   "users_all_kinds": 4117,
+   "users_N_V_P3": 4117,
+   "edge_kinds": {
+    "V": 3248,
+    "N": 869
+   },
+   "statement": "`structure Tube (G : Gauge) {c f : Side} (S : StepData c f) where R : Towers S.patch.L; up : PathData G; high : Clip; down : PathData G; low : Clip`",
+   "paraphrase": "per-step record: a `Towers` at block size $L$, and path data with clip constants twice (`up`,`high`; `down`,`low`)"
+  },
+  {
+   "rank": 8,
+   "declaration": "YM.RG.Rep",
+   "file": "YM/RG/History.lean",
+   "line": 165,
+   "users_all_kinds": 4029,
+   "users_N_V_P3": 4029,
+   "edge_kinds": {
+    "V": 3132,
+    "N": 897
+   },
+   "statement": "`structure Rep (G : Gauge) (n : Side) where path : PathData G; clip : Clip; activities : Activities G n; p : BudgetPoint; beta : ℝ; v : ℝ`",
+   "paraphrase": "parametrisation of a density on configurations of $\\Lambda_n$: leading-action data, remainder activities, norm point, real $\\beta$, real $v$ (`eval`, l.179)"
+  },
+  {
+   "rank": 9,
+   "declaration": "YM.Family",
+   "file": "YM/Source/Construction.lean",
+   "line": 24,
+   "users_all_kinds": 3505,
+   "users_N_V_P3": 3505,
+   "edge_kinds": {
+    "N": 398,
+    "V": 3107
+   },
+   "statement": "`structure Family (G : Gauge) where path : History G; params : Hol G; labels : Frames G; localSection (d : ℕ) : SectionData (labels.level d); ref : ℕ → ℕ; factory (d N p : ℕ) : TransferData (labels.level d) path N p`",
+   "paraphrase": "a `History` together with `Hol`, `Frames`, and for each degree $d$ a `SectionData` and `TransferData` (observables `Family.O`, l.42)"
+  },
+  {
+   "rank": 10,
+   "declaration": "YM.Tree.Forest",
+   "file": "YM/Tree/Pines.lean",
+   "line": 24,
+   "users_all_kinds": 3505,
+   "users_N_V_P3": 3505,
+   "edge_kinds": {
+    "N": 1011,
+    "V": 2494
+   },
+   "statement": "`structure Forest (g : Ratio c f) where up : Site f → Step; height : Site f → ℕ; bound i : height i ≤ 4*g.count.val; rise i : leaf g i → height (i+(up i).vec) < height i; stays i : leaf g i → g.parent (i+(up i).vec) = g.parent i`",
+   "paraphrase": "spanning forest of the fine lattice: every non-centre site has a step to a site of the same block with smaller height $\\le 4L$"
+  },
+  {
+   "rank": 11,
+   "declaration": "YM.Pressure.Teller",
+   "file": "YM/Pressure/Seeds.lean",
+   "line": 89,
+   "users_all_kinds": 3187,
+   "users_N_V_P3": 3187,
+   "edge_kinds": {
+    "N": 519,
+    "V": 2668
+   },
+   "statement": "`structure Teller (G : Gauge) where bind : KernelChoices; top : Stage; below : Stage; j : ℕ; η : ℝ; C : ℝ; width : 0 < η`",
+   "paraphrase": "parameter record of one step: kernel constants, stage constants of the two levels, stage index $j$, reals $\\eta>0$, $C$"
+  },
+  {
+   "rank": 12,
+   "declaration": "YM.Table",
+   "file": "YM/Euclid/Table.lean",
+   "line": 55,
+   "users_all_kinds": 3135,
+   "users_N_V_P3": 3135,
+   "edge_kinds": {
+    "N": 392,
+    "V": 2743
+   },
+   "statement": "`structure Table where value {n : ℕ} (d : Caps n) (x : Points n) : Moment L n d`, with `variable {G : Gauge} (L : Register G)`, `Moment L n d := MultilinearMap ℂ (fun i => L.Ref (d i)) ℂ` (l.51), `Caps n := Fin n → ℕ` (l.19)",
+   "paraphrase": "table of $n$-point functions: for degrees $d\\in\\mathbb N^n$ and points $x\\in(\\mathbb R^4)^n$ a $\\mathbb C$-multilinear form on the coefficient spaces of the labels"
+  },
+  {
+   "rank": 13,
+   "declaration": "YM.E4",
+   "file": "YM/Space/Configurations.lean",
+   "line": 24,
+   "users_all_kinds": 3001,
+   "users_N_V_P3": 3001,
+   "edge_kinds": {
+    "N": 2502,
+    "V": 499
+   },
+   "statement": "`abbrev E4 := EuclideanSpace ℝ Axis`",
+   "paraphrase": "$\\mathbb R^4$ with the Euclidean norm"
+  },
+  {
+   "rank": 14,
+   "declaration": "YM.Lattice.Support",
+   "file": "YM/Lattice/Support.lean",
+   "line": 16,
+   "users_all_kinds": 2538,
+   "users_N_V_P3": 2538,
+   "edge_kinds": {
+    "N": 1339,
+    "V": 1199
+   },
+   "statement": "`abbrev Support (n : Side) := Finset (Site n)`",
+   "paraphrase": "finite subsets of $\\Lambda_n$"
+  },
+  {
+   "rank": 15,
+   "declaration": "YM.RG.BudgetPoint",
+   "file": "YM/RG/Masks.lean",
+   "line": 125,
+   "users_all_kinds": 2485,
+   "users_N_V_P3": 2485,
+   "edge_kinds": {
+    "N": 1038,
+    "V": 1447
+   },
+   "statement": "`structure BudgetPoint where power : ℕ; order : ℕ; supportExponent : ℝ; B : ℕ; threshold : ℝ; power_ge : 2 ≤ power; order_ge : 6 ≤ order; exponent_pos : 0 < supportExponent; B_pos : 0 < B; threshold_pos : 0 < threshold; threshold_le : threshold ≤ 1`",
+   "paraphrase": "norm parameters: `power` $\\ge2$, `order` $\\ge6$, `supportExponent` $>0$, `B` $>0$, `threshold` $\\in(0,1]$"
+  },
+  {
+   "rank": 16,
+   "declaration": "YM.Points",
+   "file": "YM/Space/Configurations.lean",
+   "line": 56,
+   "users_all_kinds": 2204,
+   "users_N_V_P3": 2204,
+   "edge_kinds": {
+    "N": 1453,
+    "V": 751
+   },
+   "statement": "`abbrev Points (n : ℕ) := PiLp 2 (fun _ : Fin n => E4)`",
+   "paraphrase": "$(\\mathbb R^4)^n$ with the $\\ell^2$ product norm"
+  },
+  {
+   "rank": 17,
+   "declaration": "YM.RG.StepData.ratio",
+   "file": "YM/RG/Block.lean",
+   "line": 30,
+   "users_all_kinds": 2182,
+   "users_N_V_P3": 1825,
+   "edge_kinds": {
+    "P4": 327,
+    "P3": 1823,
+    "P1": 30,
+    "N": 2
+   },
+   "statement": "`def ratio : Ratio c f := ⟨S.patch.L, S.sizes⟩` (for `S : StepData c f`)",
+   "paraphrase": "the subdivision $f=c\\cdot L$ of the step"
+  },
+  {
+   "rank": 18,
+   "declaration": "YM.Signed",
+   "file": "YM/Space/Index.lean",
+   "line": 23,
+   "users_all_kinds": 2005,
+   "users_N_V_P3": 2005,
+   "edge_kinds": {
+    "N": 1659,
+    "V": 346
+   },
+   "statement": "`structure Signed where perm : Equiv.Perm Axis; flip : Axis → Bool`",
+   "paraphrase": "element of the hyperoctahedral group $B_4$ (axis permutation and sign flips)"
+  },
+  {
+   "rank": 19,
+   "declaration": "YM.Lattice.Cover",
+   "file": "YM/Lattice/Site.lean",
+   "line": 20,
+   "users_all_kinds": 1935,
+   "users_N_V_P3": 1935,
+   "edge_kinds": {
+    "N": 1789,
+    "V": 146
+   },
+   "statement": "`abbrev Cover := Four ℤ`",
+   "paraphrase": "$\\mathbb Z^4$"
+  },
+  {
+   "rank": 20,
+   "declaration": "YM.Register",
+   "file": "YM/Euclid/Register.lean",
+   "line": 17,
+   "users_all_kinds": 1911,
+   "users_N_V_P3": 1911,
+   "edge_kinds": {
+    "V": 1808,
+    "N": 103
+   },
+   "statement": "`structure Register (G : Gauge) where grid : Frames G; space (d : ℕ) : ℝ; positive (d) : 0 < space d`",
+   "paraphrase": "coherent bases of the local-field labels of each degree with a positive real `space d` per degree"
+  },
+  {
+   "rank": 21,
+   "declaration": "YM.ConnectedActivityE6.Target",
+   "file": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/OptionCost.lean",
+   "line": 62,
+   "users_all_kinds": 1826,
+   "users_N_V_P3": 1826,
+   "edge_kinds": {
+    "V": 1654,
+    "N": 172
+   },
+   "statement": "`structure Target (G : Gauge) (P : Teller G) where ε exp δ rate : ℝ; halo : ℕ; buys : 500 ≤ halo; table : ChartRatio G; table_exists : LocalRatio table; usable : 0<ε; pos : 0<δ; bound : 0 ≤ exp; start : -(1/2) < rate; stop : rate < 0; grants : 4*ε < P.top.supportExponent ∧ 8*ε < P.top.width ∧ 8*ε < P.below.width`",
+   "paraphrase": "record of constants: $\\varepsilon,\\delta>0$, `exp` $\\ge0$, rate $\\in(-\\tfrac12,0)$, halo $\\ge500$, a `ChartRatio` with `LocalRatio`, and $4\\varepsilon<$ `P.top.supportExponent`, $8\\varepsilon<$ `P.top.width`, `P.below.width`"
+  },
+  {
+   "rank": 22,
+   "declaration": "YM.RG.StepData.patch",
+   "file": "YM/RG/Block.lean",
+   "line": 23,
+   "users_all_kinds": 1786,
+   "users_N_V_P3": 1498,
+   "edge_kinds": {
+    "P3": 1498,
+    "P4": 250,
+    "P1": 38
+   },
+   "statement": "field `patch : Patch` of `StepData c f`",
+   "paraphrase": "the `Patch` of the step (block side $L$, integer $J$)"
+  },
+  {
+   "rank": 23,
+   "declaration": "YM.RG.Patch",
+   "file": "YM/RG/Patch.lean",
+   "line": 29,
+   "users_all_kinds": 1783,
+   "users_N_V_P3": 1783,
+   "edge_kinds": {
+    "N": 964,
+    "V": 819
+   },
+   "statement": "`structure Patch where L : Side; J : ℕ; order_cut : 4 ≤ J; coarse : 3 ≤ L.val; odd_side : Odd L.val`",
+   "paraphrase": "block side $L\\ge3$ odd and integer $J\\ge4$"
+  },
+  {
+   "rank": 24,
+   "declaration": "YM.ConnectedActivityE6.Target.Order",
+   "file": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Issue.lean",
+   "line": 33,
+   "users_all_kinds": 1725,
+   "users_N_V_P3": 1725,
+   "edge_kinds": {
+    "V": 1607,
+    "N": 118
+   },
+   "statement": "`structure Order (G : Gauge) (W : ℝ) where eta gap ample indexPay K γ cap a ξ : ℝ; f : Torch eta gap ample; large : 0<a; gamma : γ*K ≤ a; rare : 0<ξ`",
+   "paraphrase": "record of nine real constants indexed by $W$, with a `Torch eta gap ample`, $a>0$, $\\gamma K\\le a$, $\\xi>0$"
+  },
+  {
+   "rank": 25,
+   "declaration": "YM.Org.Metals",
+   "file": "YM/Org/Input.lean",
+   "line": 37,
+   "users_all_kinds": 1650,
+   "users_N_V_P3": 1650,
+   "edge_kinds": {
+    "V": 1623,
+    "N": 27
+   },
+   "statement": "`structure Metals (G : Gauge) where p : Sheet G; K : MapPrices; O : ChartRatio G; oga : LocalRatio O`",
+   "paraphrase": "record `Sheet G` (kernel constants, `Branches`, stage profile, `floorL`), `MapPrices`, `ChartRatio` with `LocalRatio`"
+  },
+  {
+   "rank": 26,
+   "declaration": "YM.Org.Alloy",
+   "file": "YM/Org/Input.lean",
+   "line": 47,
+   "users_all_kinds": 1642,
+   "users_N_V_P3": 1642,
+   "edge_kinds": {
+    "V": 1572,
+    "N": 70
+   },
+   "statement": "`structure Alloy {G : Gauge} (M : Metals G) (D : Rolls M.p) where post : PostCost D; θ : Protection D; delay : Delays θ; bar : Bar delay; asks : Wait bar; prices : Priced delay; B : Directed G asks M.O M.K post`",
+   "paraphrase": "constants fixed after the block ratios `D`, ending with `B : Directed …` (levels `B.a`, recipe `B.bake`)"
+  },
+  {
+   "rank": 27,
+   "declaration": "YM.Gauge.Color",
+   "file": "YM/Gauge/Colors.lean",
+   "line": 43,
+   "users_all_kinds": 1576,
+   "users_N_V_P3": 1131,
+   "edge_kinds": {
+    "P3": 1131,
+    "P1": 393,
+    "P4": 51,
+    "P2": 1
+   },
+   "statement": "`abbrev Color := EuclideanSpace ℝ G.ColorIndex`",
+   "paraphrase": "$\\mathbb R^{\\dim\\mathfrak g}$ (Euclidean), $\\mathfrak g=$ `G.Alg`"
+  },
+  {
+   "rank": 28,
+   "declaration": "YM.ConnectedActivityE6.Cash",
+   "file": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Batch.lean",
+   "line": 82,
+   "users_all_kinds": 1558,
+   "users_N_V_P3": 1558,
+   "edge_kinds": {
+    "N": 272,
+    "V": 1286
+   },
+   "statement": "`structure Cash (W x μ : ℝ) (L : Side) (R : Target G P) (o : Target.Order G W) (C : ℝ) (T : Tube G S) (I : Rep G f) where alarms : ℝ; laws : Target.Invoices W x μ L R o C T I; v : ℕ→ℝ; w : LogIndex c f→ℝ; fares : …; pos : 0 ≤ alarms; quotes : ∀ (F : Forest S.ratio) (Y : Coat T F), Y.x=x → Y.width=o.K → Y.manifest → …` (l.82-97)",
+   "paraphrase": "for one representation `I` and real $x$: constants `alarms` $\\ge0$, $v_i$, $w_p$ with $\\lvert$`bag`$\\rvert\\le v_i$, $\\lvert$`farLog`$\\rvert,\\lvert$`raiseAir`$\\rvert\\le w_p$, $\\lvert$`Pack`$\\rvert\\le$ `steamP`, for every forest `F` and every `Coat T F` with `Y.x = x`, `Y.width = o.K`, `Y.manifest`"
+  },
+  {
+   "rank": 29,
+   "declaration": "YM.RG.Directions",
+   "file": "YM/RG/Masks.lean",
+   "line": 115,
+   "users_all_kinds": 1477,
+   "users_N_V_P3": 1477,
+   "edge_kinds": {
+    "N": 1238,
+    "V": 239
+   },
+   "statement": "`abbrev Directions (G : Gauge) (n : Side) := Edge (Site n) → G.Color`",
+   "paraphrase": "Lie-algebra valued link fields (directions of left-increments $U_e\\mapsto e^{A_e}U_e$)"
+  },
+  {
+   "rank": 30,
+   "declaration": "YM.Pressure.radiusB",
+   "file": "YM/Pressure/Seeds.lean",
+   "line": 22,
+   "users_all_kinds": 1425,
+   "users_N_V_P3": 1422,
+   "edge_kinds": {
+    "N": 1288,
+    "V": 134,
+    "P2": 3
+   },
+   "statement": "`def radiusB (x : ℝ) := Nat.ceil ((Real.log x)^2)`",
+   "paraphrase": "$B(x)=\\lceil(\\log x)^2\\rceil$"
+  },
+  {
+   "rank": 31,
+   "declaration": "YM.RG.Clip",
+   "file": "YM/RG/PathActions.lean",
+   "line": 139,
+   "users_all_kinds": 1402,
+   "users_N_V_P3": 1402,
+   "edge_kinds": {
+    "N": 593,
+    "V": 809
+   },
+   "statement": "`structure Clip where direct linear relaxation : ℝ; quadratic_pos : 0 < direct; tail_pos : 0 < linear; kink : linear < direct / 16; radius_pos : 0 < relaxation`",
+   "paraphrase": "constants of `clipped c t s` $=$ direct$\\cdot s^2/2$ if $s\\le t$, else linear$\\cdot t\\,s$, and of `kept` (chord $\\le t\\,e^{\\mathrm{sep}/\\mathrm{relaxation}}$) (l.210-219); linear $<$ direct$/16$"
+  },
+  {
+   "rank": 32,
+   "declaration": "YM.Pressure.Stores",
+   "file": "YM/Pressure/Seeds.lean",
+   "line": 34,
+   "users_all_kinds": 1394,
+   "users_N_V_P3": 1394,
+   "edge_kinds": {
+    "N": 835,
+    "V": 559
+   },
+   "statement": "`structure Stores (S : StepData c f) where costs : Finset (Cell f); aisles : Finset (Bond c); flags : Support c`",
+   "paraphrase": "a finite set of fine plaquettes, of coarse bonds and of coarse sites"
+  },
+  {
+   "rank": 33,
+   "declaration": "YM.ConnectedActivityE6.Coat",
+   "file": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Coat.lean",
+   "line": 49,
+   "users_all_kinds": 1375,
+   "users_N_V_P3": 1375,
+   "edge_kinds": {
+    "N": 360,
+    "V": 1015
+   },
+   "statement": "`structure Coat {S : StepData c f} (T : Tube G S) (F : Forest S.ratio) where seeds : Stores S; x : ℝ; χ : Chi; width : ℝ; V : Config G c; k : S.Choices; Y : F.Slice G`",
+   "paraphrase": "record: `Stores`, real $x$, `Chi`, real `width`, coarse configuration $V$, tags $k$, `Y : F.Slice G` (`Slice G := A.Free → G.El`, `YM/Tree/Cut.lean:19`)"
+  },
+  {
+   "rank": 34,
+   "declaration": "YM.Labels.Frame",
+   "file": "YM/Labels/Basis.lean",
+   "line": 50,
+   "users_all_kinds": 1354,
+   "users_N_V_P3": 1354,
+   "edge_kinds": {
+    "N": 315,
+    "V": 1039
+   },
+   "statement": "`structure Frame (G : Gauge) (d : ℕ) where extra : ℕ; basis : Module.Basis (Fin (extra+1)) ℂ (Label G d); starts_unit : basis 0 = unit G d; grades : Fin (extra+1) → ℕ × ℕ; realForm i : realBar (basis i) = basis i; bound i : (grades i).1 ≤ d; pure i : basis i ∈ Grade (grades i)`",
+   "paraphrase": "basis of the finite-dimensional space `Label G d`, real (`realBar`-fixed), graded with first grade $\\le d$, first vector `unit G d`"
+  },
+  {
+   "rank": 35,
+   "declaration": "YM.RG.PathData",
+   "file": "YM/RG/PathActions.lean",
+   "line": 150,
+   "users_all_kinds": 1256,
+   "users_N_V_P3": 1256,
+   "edge_kinds": {
+    "N": 542,
+    "V": 714
+   },
+   "statement": "`structure PathData (G : Gauge) where row : PlaqAxes → ℕ → (ℝ × Slot); loop : ℕ → Atom G 2; cubic : ℕ → Atom G 3; quartic : ℕ → Atom G 4`",
+   "paraphrase": "for each plaquette type a sequence of (real, `Slot`); sequences of `Atom G k`, $k=2,3,4$ ($k$ `Slot`s and real coefficients indexed by colour indices, l.84-86); `Slot.eval U` $=\\mathrm{Ad}(\\text{transport along walk})\\,\\mathcal F(U_p)\\in\\mathfrak g$ (l.52-53)"
+  },
+  {
+   "rank": 36,
+   "declaration": "YM.Lattice.separation",
+   "file": "YM/Lattice/Site.lean",
+   "line": 81,
+   "users_all_kinds": 1252,
+   "users_N_V_P3": 1252,
+   "edge_kinds": {
+    "N": 1241,
+    "V": 11
+   },
+   "statement": "`def separation (x y : Site n) := pdist (x-y)`, `pdist x := Finset.univ.sup fun i => (lift x i).natAbs` (l.78)",
+   "paraphrase": "$\\ell^\\infty$ distance on the torus $\\Lambda_n$"
+  },
+  {
+   "rank": 37,
+   "declaration": "YM.Extraction.Order",
+   "file": "YM/Extraction/Orders.lean",
+   "line": 34,
+   "users_all_kinds": 1249,
+   "users_N_V_P3": 1249,
+   "edge_kinds": {
+    "N": 180,
+    "V": 1069
+   },
+   "statement": "`structure Order where mesh : Sequence; per : Sequence`, `Sequence` = strictly monotone $\\mathbb N\\to\\mathbb N$ (l.20-22)",
+   "paraphrase": "a pair (`mesh`, `per`) of strictly increasing maps $\\mathbb N\\to\\mathbb N$"
+  },
+  {
+   "rank": 38,
+   "declaration": "YM.Pressure.Bond",
+   "file": "YM/Pressure/Rows.lean",
+   "line": 23,
+   "users_all_kinds": 1207,
+   "users_N_V_P3": 1207,
+   "edge_kinds": {
+    "N": 1141,
+    "V": 66
+   },
+   "statement": "`abbrev Bond (n : Side) := Edge (Site n)`",
+   "paraphrase": "links of $\\Lambda_n$"
+  },
+  {
+   "rank": 39,
+   "declaration": "YM.Bloch.Momentum",
+   "file": "YM/CellFourier/Mesh.lean",
+   "line": 15,
+   "users_all_kinds": 1192,
+   "users_N_V_P3": 1192,
+   "edge_kinds": {
+    "N": 939,
+    "V": 253
+   },
+   "statement": "`abbrev Momentum := Laurent.Phase Axis`, `Phase α := α → ℂ` (`YM/Laurent/Eval.lean:26`)",
+   "paraphrase": "$\\mathbb C^4$"
+  },
+  {
+   "rank": 40,
+   "declaration": "YM.RG.Patch.L",
+   "file": "YM/RG/Patch.lean",
+   "line": 30,
+   "users_all_kinds": 1172,
+   "users_N_V_P3": 750,
+   "edge_kinds": {
+    "P2": 92,
+    "P3": 713,
+    "N": 37,
+    "P4": 314,
+    "P1": 16
+   },
+   "statement": "field `L : Side` of `Patch`",
+   "paraphrase": "block side"
+  },
+  {
+   "rank": 41,
+   "declaration": "YM.Gauge.ColorIndex",
+   "file": "YM/Gauge/Colors.lean",
+   "line": 42,
+   "users_all_kinds": 1167,
+   "users_N_V_P3": 904,
+   "edge_kinds": {
+    "P3": 902,
+    "P1": 263,
+    "N": 2
+   },
+   "statement": "`abbrev ColorIndex := Fin G.lieDim`, `lieDim := Module.finrank ℝ G.Alg` (l.41)",
+   "paraphrase": "index set $\\{1,\\dots,\\dim\\mathfrak g\\}$"
+  },
+  {
+   "rank": 42,
+   "declaration": "YM.RG.Levels",
+   "file": "YM/RG/History.lean",
+   "line": 131,
+   "users_all_kinds": 1087,
+   "users_N_V_P3": 1087,
+   "edge_kinds": {
+    "N": 566,
+    "V": 521
+   },
+   "statement": "`structure Levels (G : Gauge) where clock : Calendar G; fits : clock.Fits; blocks : ∀ m p : ℕ, clock.BlockControl m p`",
+   "paraphrase": "a `Calendar` (schedule, kernel constants, $\\bar\\beta>0$, stages, `J`, …; l.64-73) with `Fits` and, for all $m,p$, `BlockControl m p` (`Branches`; invariance of `density` under `pull s b` and under gauge transformations; l.120-128)"
+  },
+  {
+   "rank": 43,
+   "declaration": "YM.RG.Rep.p",
+   "file": "YM/RG/History.lean",
+   "line": 169,
+   "users_all_kinds": 1078,
+   "users_N_V_P3": 878,
+   "edge_kinds": {
+    "P4": 162,
+    "P3": 877,
+    "N": 1,
+    "P1": 38
+   },
+   "statement": "field `p : BudgetPoint` of `Rep G n`",
+   "paraphrase": "norm point of a representation"
+  },
+  {
+   "rank": 44,
+   "declaration": "YM.RG.StepData.Choices",
+   "file": "YM/RG/Block.lean",
+   "line": 34,
+   "users_all_kinds": 1074,
+   "users_N_V_P3": 856,
+   "edge_kinds": {
+    "P3": 854,
+    "P1": 215,
+    "N": 2,
+    "P4": 3
+   },
+   "statement": "`abbrev Choices := S.SitesChoice × S.BondChoice`, `SitesChoice := Site c → S.patch.FrameTag`, `BondChoice := Edge (Site c) → S.patch.Points` (l.32-33)",
+   "paraphrase": "index set of the sum in `density β U V = ∑ t, likelihood U t * noise β (prediction U t) V` (l.71-72)"
+  },
+  {
+   "rank": 45,
+   "declaration": "YM.Gauge.El",
+   "file": "YM/Gauge/MatrixGroup.lean",
+   "line": 78,
+   "users_all_kinds": 1069,
+   "users_N_V_P3": 732,
+   "edge_kinds": {
+    "P3": 732,
+    "P1": 337
+   },
+   "statement": "`abbrev El := ↥G.imageGroup`",
+   "paraphrase": "the group $G$ as a type"
+  },
+  {
+   "rank": 46,
+   "declaration": "YM.Source.Hol",
+   "file": "YM/Source/Local.lean",
+   "line": 55,
+   "users_all_kinds": 1049,
+   "users_N_V_P3": 1049,
+   "edge_kinds": {
+    "N": 330,
+    "V": 719
+   },
+   "statement": "`structure Hol (G : Gauge) where flow (d : ℕ) (J : Jet G) (h : ℝ) (l : Edge Cover) : ℝ → G.El; solves d J h l : SolvesLink (flow d J h l) (partConnection d J h l)`",
+   "paraphrase": "for each degree $d$, jet $J$, real $h$ and link $l$ of $\\mathbb Z^4$ a curve $\\mathbb R\\to G$ satisfying `SolvesLink` for `partConnection d J h l`"
+  },
+  {
+   "rank": 47,
+   "declaration": "YM.Org.Alloy.B",
+   "file": "YM/Org/Input.lean",
+   "line": 54,
+   "users_all_kinds": 999,
+   "users_N_V_P3": 920,
+   "edge_kinds": {
+    "P3": 920,
+    "P4": 79
+   },
+   "statement": "field `B : Directed G asks M.O M.K post` of `Alloy M D`",
+   "paraphrase": "the `Directed` record (levels, kinetic data, recipe) of an `Alloy`"
+  },
+  {
+   "rank": 48,
+   "declaration": "YM.Precision.ChartRatio",
+   "file": "YM/PCalc/Loop.lean",
+   "line": 23,
+   "users_all_kinds": 970,
+   "users_N_V_P3": 970,
+   "edge_kinds": {
+    "V": 530,
+    "N": 440
+   },
+   "statement": "`structure ChartRatio (G : Gauge) where J : G.Color → ℝ; scale : ℝ; radius : ℝ`",
+   "paraphrase": "a function $J$ on $\\mathfrak g$, a scale and a radius; `LocalRatio` (l.28-31): scale $>0$, radius $>0$, `lieExp` injective on the ball of that radius"
+  },
+  {
+   "rank": 49,
+   "declaration": "YM.PhysicalNext.Repeat.Roost.Factor",
+   "file": "YM/PhysicalNext/RG_NEXT_COMPLETE_REPEATABLE_NONLINEAR_STEP/Roost/Foundry.lean",
+   "line": 26,
+   "users_all_kinds": 964,
+   "users_N_V_P3": 964,
+   "edge_kinds": {
+    "V": 920,
+    "N": 44
+   },
+   "statement": "`structure Factor {G} {M : Metals G} {D : Rolls M.p} (A : Alloy M D) where exchange book scout scoutL post walls rider target expense duration shape house v t span booth prices menu recordP auxiliary; pledging : Roof.Sheltered … A house v t span booth menu recordP auxiliary shape scout (1/16) (1/16) (1/8) exchange post scoutL; settles : ∀ j i, (target j i).table = M.O; inn : WorksIn shape A.post A.delay scout; floor : AsDivisors A.B.a.S` (l.26-50)",
+   "paraphrase": "record of constants with `pledging : Roof.Sheltered …`, `settles`, `inn`, `floor`; argument of `Mallow.Spring.moves`, `Graces.hops` (4.3 A17, 4.5 B4)"
+  },
+  {
+   "rank": 50,
+   "declaration": "YM.RG.KernelChoices",
+   "file": "YM/RG/Patch.lean",
+   "line": 37,
+   "users_all_kinds": 921,
+   "users_N_V_P3": 921,
+   "edge_kinds": {
+    "N": 372,
+    "V": 549
+   },
+   "statement": "`structure KernelChoices where penalty frame_cut predictor_cut axial_factor : ℝ` with all four $>0$ (l.37-45)",
+   "paraphrase": "constants of the block kernel"
+  },
+  {
+   "rank": 51,
+   "declaration": "YM.RG.BudgetPoint.threshold",
+   "file": "YM/RG/Masks.lean",
+   "line": 130,
+   "users_all_kinds": 900,
+   "users_N_V_P3": 780,
+   "edge_kinds": {
+    "P3": 773,
+    "P4": 114,
+    "N": 7,
+    "P1": 6
+   },
+   "statement": "field `threshold : ℝ` of `BudgetPoint`",
+   "paraphrase": "small-field threshold $t\\in(0,1]$"
+  },
+  {
+   "rank": 52,
+   "declaration": "YM.Lattice.step",
+   "file": "YM/Lattice/Site.lean",
+   "line": 26,
+   "users_all_kinds": 882,
+   "users_N_V_P3": 874,
+   "edge_kinds": {
+    "N": 865,
+    "V": 9,
+    "P2": 8
+   },
+   "statement": "`def step {S : Type*} [Zero S] [One S] (i : Axis) : Four S := Pi.single i 1`",
+   "paraphrase": "unit vector $\\hat\\imath$"
+  },
+  {
+   "rank": 53,
+   "declaration": "YM.FullVolume.Ray.sun",
+   "file": "YM/FullVolume/Ray/Gain.lean",
+   "line": 22,
+   "users_all_kinds": 848,
+   "users_N_V_P3": 848,
+   "edge_kinds": {
+    "N": 633,
+    "V": 215
+   },
+   "statement": "`def sun := Set.Icc (-1:ℝ) 1`",
+   "paraphrase": "$[-1,1]$"
+  },
+  {
+   "rank": 54,
+   "declaration": "YM.Pressure.temp",
+   "file": "YM/Pressure/Seeds.lean",
+   "line": 25,
+   "users_all_kinds": 824,
+   "users_N_V_P3": 815,
+   "edge_kinds": {
+    "N": 655,
+    "V": 160,
+    "P2": 9
+   },
+   "statement": "`def temp (x : ℝ) := (Real.sqrt x)⁻¹ * Real.exp ((Real.log (Real.log x))^2)`",
+   "paraphrase": "$x^{-1/2}\\exp((\\log\\log x)^2)$"
+  },
+  {
+   "rank": 55,
+   "declaration": "YM.RG.Rep.activities",
+   "file": "YM/RG/History.lean",
+   "line": 168,
+   "users_all_kinds": 816,
+   "users_N_V_P3": 529,
+   "edge_kinds": {
+    "P1": 237,
+    "P3": 524,
+    "P4": 50,
+    "N": 5
+   },
+   "statement": "field `activities : Activities G n` of `Rep G n`",
+   "paraphrase": "remainder activities $(E_i,K_i)$ with their addresses"
+  },
+  {
+   "rank": 56,
+   "declaration": "YM.Family.S",
+   "file": "YM/Source/Construction.lean",
+   "line": 34,
+   "users_all_kinds": 811,
+   "users_N_V_P3": 674,
+   "edge_kinds": {
+    "P3": 672,
+    "P4": 135,
+    "P2": 2,
+    "N": 2
+   },
+   "statement": "`abbrev S := C.path.levels.S` (for `C : Family G`)",
+   "paraphrase": "the schedule (block ratios and periods) of a family"
+  },
+  {
+   "rank": 57,
+   "declaration": "YM.RG.Patch.Branches",
+   "file": "YM/RG/Patch.lean",
+   "line": 182,
+   "users_all_kinds": 783,
+   "users_N_V_P3": 423,
+   "edge_kinds": {
+    "P1": 346,
+    "P3": 423,
+    "P4": 14
+   },
+   "statement": "`structure Branches (C : KernelChoices) (G : Gauge) : Prop where frame_unique : ∀ U, P.usesMin C U → ∃! h, P.minimizing U h; predictor_unique : ∀ Y, P.usesBest C Y → ∃! u, ∀ v, P.bondCost Y u ≤ P.bondCost Y v; axial_exists : ∀ U, (P.eligible C U).Nonempty`",
+   "paraphrase": "unique `minimizing` frame when `usesMin`; unique minimiser of `bondCost` when `usesBest`; `eligible` nonempty"
+  },
+  {
+   "rank": 58,
+   "declaration": "YM.RG.Supply.Rolls",
+   "file": "YM/Price/Intent.lean",
+   "line": 50,
+   "users_all_kinds": 772,
+   "users_N_V_P3": 772,
+   "edge_kinds": {
+    "V": 657,
+    "N": 115
+   },
+   "statement": "`structure Rolls (p : Sheet G) where L : ℕ → Side; large : ∀ j, Large p j (L j); grow : Monotone fun j => (L j).val`",
+   "paraphrase": "block ratios $L_j$ per stage, monotone, each satisfying `Large p j` (odd, $\\ge3$, $\\ge$ `floorL j`, drift$_j/\\log L_j\\le b_\\ast/4$ and $\\le j^{-2}$, …; `YM/Price/Intent.lean:39-48`)"
+  },
+  {
+   "rank": 59,
+   "declaration": "YM.RG.Healthy",
+   "file": "YM/RG/Masks.lean",
+   "line": 41,
+   "users_all_kinds": 766,
+   "users_N_V_P3": 766,
+   "edge_kinds": {
+    "N": 675,
+    "V": 91
+   },
+   "statement": "`def Healthy (t : ℝ) (X : Support n) (U : Config G n) := Disjoint X (flags t U)`, `flags t U` = sites touching a plaquette $p$ with `t < G.chord (faceValue U p)` (l.34-36)",
+   "paraphrase": "small-field condition on $X$: no plaquette touching $X$ has chord norm $>t$"
+  },
+  {
+   "rank": 60,
+   "declaration": "YM.DiffPlan",
+   "file": "YM/Euclid/Differential.lean",
+   "line": 20,
+   "users_all_kinds": 763,
+   "users_N_V_P3": 763,
+   "edge_kinds": {
+    "N": 250,
+    "V": 513
+   },
+   "statement": "`structure DiffPlan (S : Table L) where rise {d e : ℕ} (h : d ≤ e) : S.Field d →ₗ[ℂ] S.Field e; deriv (d : ℕ) (a : Axis) : S.Field d →ₗ[ℂ] S.Field (d+1)`",
+   "paraphrase": "degree-raising and coordinate-derivative maps on the field spaces of a table"
+  }
+ ],
+ "c_top_lemmas": [
+  {
+   "declaration": "YM.Lattice.separation_comm",
+   "file": "YM/Lattice/Site.lean",
+   "line": 93,
+   "users_all_kinds": 373,
+   "users_N_V_P3": 373,
+   "first_line": "theorem separation_comm (x y : Site n) : separation x y = separation y x := by"
+  },
+  {
+   "declaration": "YM.Lattice.separation_triangle",
+   "file": "YM/Lattice/Site.lean",
+   "line": 103,
+   "users_all_kinds": 330,
+   "users_N_V_P3": 330,
+   "first_line": "theorem separation_triangle (x y z : Site n) :"
+  },
+  {
+   "declaration": "YM.Lattice.halo_spec",
+   "file": "YM/Lattice/Support.lean",
+   "line": 46,
+   "users_all_kinds": 253,
+   "users_N_V_P3": 253,
+   "first_line": "theorem halo_spec {M : ℕ} {X : Support n} {y} : y ∈ halo M X ↔ ∃ x ∈ X, separation x y ≤ M := by"
+  },
+  {
+   "declaration": "YM.ConnectedActivityE6.Rate.mul_left",
+   "file": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Numerics.lean",
+   "line": 49,
+   "users_all_kinds": 256,
+   "users_N_V_P3": 215,
+   "first_line": "theorem mul_left (h : Rate G L a w) (c : ℝ) : Rate G L a (fun x => c * w x) := by"
+  },
+  {
+   "declaration": "YM.RG.masked_eq",
+   "file": "YM/RG/Masks.lean",
+   "line": 74,
+   "users_all_kinds": 190,
+   "users_N_V_P3": 190,
+   "first_line": "@[simp] theorem masked_eq [Zero X] (t : ℝ) (P : Support n) (F : Config G n → X) (U : Config G n)"
+  },
+  {
+   "declaration": "YM.ConnectedActivityE6.Rate.add",
+   "file": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Numerics.lean",
+   "line": 55,
+   "users_all_kinds": 180,
+   "users_N_V_P3": 180,
+   "first_line": "theorem add (h : Rate G L a w) (k : Rate G L a v) : Rate G L a (fun x => w x + v x) := by"
+  },
+  {
+   "declaration": "YM.Push.AbsoluteSums.budget_mono",
+   "file": "YM/Push/ABSOLUTE_SUMS/Basic.lean",
+   "line": 48,
+   "users_all_kinds": 180,
+   "users_N_V_P3": 180,
+   "first_line": "lemma budget_mono (h : SumBudget f C) (hg : ∀ i, 0 ≤ g i) (he : ∀ i, g i ≤ f i) :"
+  },
+  {
+   "declaration": "YM.ConnectedActivityE6.Rate.mul",
+   "file": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Numerics.lean",
+   "line": 41,
+   "users_all_kinds": 176,
+   "users_N_V_P3": 176,
+   "first_line": "theorem mul (h : Rate G L a w) (k : Rate G L b v) : Rate G L (a+b) (fun x => w x*v x) := by"
+  },
+  {
+   "declaration": "YM.Lattice.separation_self",
+   "file": "YM/Lattice/Site.lean",
+   "line": 83,
+   "users_all_kinds": 172,
+   "users_N_V_P3": 172,
+   "first_line": "@[simp] theorem separation_self (x : Site n) : separation x x = 0 := by"
+  },
+  {
+   "declaration": "YM.RG.masked_ne",
+   "file": "YM/RG/Masks.lean",
+   "line": 77,
+   "users_all_kinds": 159,
+   "users_N_V_P3": 159,
+   "first_line": "@[simp] theorem masked_ne [Zero X] (t : ℝ) (P : Support n) (F : Config G n → X) (U : Config G n)"
+  },
+  {
+   "declaration": "YM.ConnectedActivityE6.Blaze.Brush.climb",
+   "file": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Brush.lean",
+   "line": 53,
+   "users_all_kinds": 195,
+   "users_N_V_P3": 149,
+   "first_line": "lemma climb (hx : u ≤ v) (hh : d ≤ e) : Brush k v e f x := by"
+  },
+  {
+   "declaration": "YM.Gauge.mat_mul",
+   "file": "YM/Gauge/MatrixGroup.lean",
+   "line": 106,
+   "users_all_kinds": 186,
+   "users_N_V_P3": 135,
+   "first_line": "@[simp] theorem mat_mul (u v : G.El) : G.mat (u*v) = G.mat u * G.mat v := rfl"
+  },
+  {
+   "declaration": "YM.Work.E01.radiusB_tendsto",
+   "file": "YM/Work/E01.lean",
+   "line": 210,
+   "users_all_kinds": 134,
+   "users_N_V_P3": 134,
+   "first_line": "lemma radiusB_tendsto : Tendsto radiusB atTop atTop :="
+  },
+  {
+   "declaration": "YM.Push.AbsoluteSums.budget_scale",
+   "file": "YM/Push/ABSOLUTE_SUMS/Basic.lean",
+   "line": 52,
+   "users_all_kinds": 125,
+   "users_N_V_P3": 125,
+   "first_line": "lemma budget_scale {x : ℝ} (hx : 0 ≤ x) (h : SumBudget f C) :"
+  },
+  {
+   "declaration": "YM.Lattice.wrap_lift",
+   "file": "YM/Lattice/Site.lean",
+   "line": 53,
+   "users_all_kinds": 124,
+   "users_N_V_P3": 124,
+   "first_line": "@[simp] theorem wrap_lift (x : Site n) : wrap n (lift x) = x := by"
+  }
+ ],
+ "d_selected_proofs": [
+  {
+   "site": "YM/Shoot/Race.lean:75-82",
+   "decl": "`YM.RG.Shoot.Recipe.races` (l.67)",
+   "status": "used, witness H11",
+   "consumer": "`Graces.winnow`, YM/PhysicalNext/RG_NEXT_COMPLETE_REPEATABLE_NONLINEAR_STEP/Graces/Eagles.lean:46"
+  },
+  {
+   "site": "YM/FullVolume/Stage/Rods.lean:39-45",
+   "decl": "`YM.FullVolume.rodB` (l.26)",
+   "status": "used, witness H7",
+   "consumer": "`…RG05Joint.engageWithCustodyFactor`, YM/Integration/RG05Preconstruction/PeriodConstruction.lean:40"
+  },
+  {
+   "site": "YM/UVExtension/Spire/Spark.lean:84",
+   "decl": "`YM.UVExtension.Spire.Uses.exists_bolt` (l.78): `∃ Q : Bolt A, Q.history = S.realBeat 0 ∧ Graces.Nest R Q`",
+   "status": "used, witness H14",
+   "consumer": "`Legato.havens_log`, YM/SharpGram/Assembly/SameFactory.lean:96"
+  },
+  {
+   "site": "YM/FullVolume/Shroud/Vigil.lean:54-68",
+   "decl": "`YM.PhysicalNext.Repeat.Legato.Campaign.Spirit.bornMeet`: `(R.alloy.B.bake.make (spirit T F)).Selected`",
+   "status": "used, witness H7",
+   "consumer": "`Legato.Campaign.cant`, YM/FullVolume/Shroud/Script.lean:48 (TSV immediate user); proof of `bornMeet` not read"
+  },
+  {
+   "site": "YM/Planned/ATOM_GUARDED_LAYOUT/Guards.lean:263",
+   "decl": "private `GuardedAtom.Guard.choice (h : H.Selected) : (display H).Selected` (transport of a given `Selected`)",
+   "status": "used, witness H11",
+   "consumer": "not traced"
+  },
+  {
+   "site": "YM/FullVolume/Rods.lean:72-78",
+   "decl": "`YM.FullVolume.rod` (l.61)",
+   "status": "outside",
+   "consumer": "`Legato.Run.ramp`, YM/FullVolume/Cross.lean:57 (outside)"
+  },
+  {
+   "site": "YM/Progress/DIRECTED_RECIPE/Rollout.lean:222",
+   "decl": "`YM.Progress.DirectedRecipe.fresh` (l.203)",
+   "status": "outside",
+   "consumer": "—"
+  },
+  {
+   "site": "YM/Extra/MULTISOURCE_TRAJECTORIES/Hangers.lean:136-140",
+   "decl": "`YM.Extra.Trajectories.Hangers.selected` (transport of a given `Selected`)",
+   "status": "outside",
+   "consumer": "—"
+  },
+  {
+   "site": "YM/Extra/SOURCE_HISTORIES/PaddedBolt.lean:105",
+   "decl": "`YM.Extra.Histories.Pads.enriched` (transport of a given `Selected`)",
+   "status": "outside",
+   "consumer": "—"
+  }
+ ],
+ "d_chain_continuum": [
+  {
+   "id": "A0",
+   "decl": "YM.Nonperturbative.continuum",
+   "ptr": "YM/Nonperturbative/Continuum.lean:52-66",
+   "kind": "theorem (headline H6)",
+   "tag": "FORMAL",
+   "stmt": "$\\forall G$, `hG : G.Simple`, $b>0$; $R:=$ `fundedRun hG hb`: `R.family.path.levels.clock.kernel.penalty = b` $\\wedge\\ \\forall p$ `: Extraction.Order` $\\exists\\,q$, `S : Table R.family.book`, `F : Final R.family (p.refine q) S`, `L : EveryPhase.Almanac F`, `Q : Reader F.sector.derivatives F.sector.turns F.room.kernel.spin`, `M : Contacts.Devices F.sector.derivatives`: `(Order.mk Sequence.full (p.refine q).per).Ordered R.family S` $\\wedge$ `FullVolume.PositionsUV R.family Sequence.full` $\\wedge$ `Core hG F L Q` $\\wedge$ `OPE.Nesting.Uniform F Q` $\\wedge$ `M.basis = Q.port` $\\wedge$ `MultipleLight F M` $\\wedge$ `Nonempty (Contacts.Transport.SystemBasis M)` $\\wedge$ `Nonempty (Thresholds M)`.",
+   "uses": "A1 at l.63 (the last conjunct of A1 is dropped, l.65-66)."
+  },
+  {
+   "id": "A1",
+   "decl": "YM.Nonperturbative.continuum_with_position_tests",
+   "ptr": "YM/Nonperturbative/Continuum.lean:28-48",
+   "kind": "theorem (headline H7)",
+   "tag": "FORMAL",
+   "stmt": "Same hypotheses and conclusion as A0, with the additional conjunct `∃ X : Climb.Scaling S, Pert.FirstExtension F X ∧ Pert.Position.FourMeters F X` (l.39).",
+   "uses": "`fundedRun` (l.29); `(constructionRun hG hb).choose_spec` $\\to$ `T, W, penalty, funded` (l.40); `(R2IGoals.fromFunded W hG funded).refine p` (l.44; `YM/R2I/Campaign/Accepted.lean:150`); `contacts_on` (l.45); `Core.of_receipts` (l.47); `Pert.Position.four_on` (l.48). TSV rows: `constructionRun`, `fundedRun`, `R2IGoals.fromFunded` have immediate user A1."
+  },
+  {
+   "id": "A2",
+   "decl": "YM.Independent.constructionRun  (and YM.Independent.fundedRun)",
+   "ptr": "YM/Independent/ConstructionRun.lean:14-28, 30-31",
+   "kind": "theorem, def",
+   "tag": "FORMAL",
+   "stmt": "$\\forall G$, `hG : G.Simple`, $b>0$: $\\exists$ `R : Run G`, `T : Campaign R`, `W : Campaign.Pillars R T`: `R.family.path.levels.clock.kernel.penalty = b` $\\wedge$ `R2I.Funded (garment10 G) R T` $\\wedge$ `ActualRunNativeComponentRecipe.Attached R`. `fundedRun hG hb : Run G := (constructionRun hG hb).choose`.",
+   "uses": "A3 at l.21-27, with arguments `(RiderResourceDynamics.defaultDynamics G).cultivate`, `CustodyR.minted G`, `garment10 G`, `b`, `hb`, `hG`, `hTrue : R2I.EventuallyPaid (fun _ : RG.Levels G => True)` (l.18-19), `Demand := fun s _ => NativeComponentRecipe.Choice s`, `NativeComponentRecipe.available hG`, `NativeComponentRecipe.floor`, `.numeric`, `ActualRunNativeComponentRecipe.postnumeric`."
+  },
+  {
+   "id": "A3",
+   "decl": "YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.selectRunWithTreasuryPeriod_preselected_quote_orders_postnumeric",
+   "ptr": "YM/Integration/NativePreselectedPostnumericPeriodRun.lean:99-114",
+   "kind": "theorem",
+   "tag": "FORMAL",
+   "stmt": "$\\forall$ `Ω : RemainderComparison.Chron.Contemple G`, `ℋ : CustodyR G`, `Λ : Levels G → Prop`, `Δ : Decal G`, $b>0$, `h : G.Simple`, `hL : EventuallyPaid Λ`, `Demand : Sheet G → Precision.MapPrices → Type v` with `∀ s q, Nonempty (Demand s q)`, `extra`, `numeric`, `postnumeric`: $\\exists$ `R : Run G`, `T : Campaign R`: penalty $=b$ $\\wedge$ `PostnumericPreselection Demand extra numeric postnumeric R` $\\wedge$ $(\\forall j:\\ j\\le$ `(R.metals.p.profile j).order` $\\wedge\\ j\\le$ `(R.metals.p.profile j).power`$)$ $\\wedge$ `Λ R.family.path.levels` $\\wedge$ `CalendarTreasuryPurchase.TreasuryFunded R.family.path.levels` $\\wedge$ `CommonPeriodPurchase.Funded R.metals.K R.metals.O R.family.path.levels` $\\wedge$ `Nonempty (Pillars R T)` $\\wedge$ `Funded Δ R T` $\\wedge$ `Stagehands.News R.kit Ω` $\\wedge$ `ReadoutPurchase R.b` $\\wedge\\ \\exists\\,Θ,v$: `ℋ.items R.alloy.post R.y R.w Θ R.family.path.levels ∧ Sky R T Θ v`.",
+   "uses": "A4 at l.111-114 with `prediction := FundedPredictionSupply.Always`."
+  },
+  {
+   "id": "A4",
+   "decl": "YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.selectRunWithTreasuryPeriod_preselected_quote_orders_postnumeric_of_prediction",
+   "ptr": "YM/Integration/NativePreselectedPostnumericPeriodRun.lean:49-96",
+   "kind": "theorem",
+   "tag": "FORMAL",
+   "stmt": "As A3 with the additional hypotheses `prediction : FundedCompanySelection.Prediction G`, `paid : FundedPredictionSupply.AllPrices prediction` and the additional first conjunct `prediction R.kit`.",
+   "uses": "A5 at l.64-65 (with `Q i := i+2`, l.63); A6 at l.66-67."
+  },
+  {
+   "id": "A5",
+   "decl": "YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.allFactorWithTreasuryPeriod_preselected_quote_orders_postnumeric_of_prediction",
+   "ptr": "YM/Integration/NativePreselectedPostnumericPeriodClock.lean:44-65 (statement)",
+   "kind": "theorem",
+   "tag": "FORMAL (statement), DERIVED (first proof lines)",
+   "stmt": "Hypotheses: `hG : G.Simple`, `Ω`, `ℋ`, $0<\\beta$, `δ : Decal G`, `PB : ℕ→ℕ` monotone with $\\forall i,\\ 2\\le$ `PB i`, `Λ` with `EventuallyPaid Λ`, `Demand` (nonempty), `extra`, `numeric`, `postnumeric`, `prediction`, `paid`. Conclusion: $\\exists$ `s : Sheet G`, `T : MapPrices`, `chosen`, `n`, $\\exists$ `M : Metals G`, `P : Rolls M.p`, `A : Alloy M P`, `X : Factor A`, `Y : ℕ→ℝ`, `K : Bid.Worth`, `b : Bandage X Y K`: `prediction X` $\\wedge$ `M.p = ThroughLaunch.raise s n` $\\wedge$ `M.K = ThroughLaunch.raging s T` $\\wedge\\ \\dots\\ \\wedge$ `A.B.a.clock.kernel.penalty = β` $\\wedge\\ \\dots\\ \\wedge\\ (\\forall i,$ `(A.B.a.params i).supportExponent = 100`$)\\ \\wedge\\ \\dots\\ \\wedge\\ \\exists\\,\\xi,t,\\tau,a,\\ \\exists$ `V : Roof.Lyrics X t t`: `Muse.Plato V ξ a a τ` $\\wedge\\ \\dots$ (l.53-65).",
+   "uses": "`YM.Axial.viable G β h` (l.66); `v : Orders := ⟨4, fun i => 6+i, fun i => 2+i, fun _ => 100⟩` (l.67); `Muse.concert.exists` (l.72); `plentifulWithPrediction` (l.76; `YM/Integration/RG05Preconstruction/Bardo.lean:26`). Remainder of the proof not read."
+  },
+  {
+   "id": "A6",
+   "decl": "YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.engageWithCustodyFactor",
+   "ptr": "YM/Integration/RG05Preconstruction/PeriodConstruction.lean:30-47",
+   "kind": "lemma",
+   "tag": "FORMAL (statement), DERIVED (proof lines)",
+   "stmt": "Section variables (l.28): `M : Metals G`, `P : Rolls M.p`, `A : Alloy M P`, `X : Factor A`, `Y`, `K`, `b : Bandage X Y K`. Hypotheses (l.30-33) include `h : G.Simple`, `L : Roof.Lyrics X u u`, `Φ : Muse.Plato L c t t τ`, `h100 : ∀ i, (A.B.a.params i).supportExponent = 100`, `hv : ∀ i, 100 ≤ (A.B.a.budget i).supportExponent`, `prediction`, `hPrediction : prediction X`. Conclusion (l.34-36): $\\exists$ `R : Run G`, `T : Campaign R`: `prediction R.kit` $\\wedge$ `R.metals = M` $\\wedge$ `Locrian R` $\\wedge$ `Jams.Wild R.kit.shape R.alloy.delay` $\\wedge$ `Nonempty (Pillars R T)` $\\wedge$ `R.family.path.levels = A.B.a` $\\wedge$ `Mallow.AccordV R.kit.shape R.Q R.alloy.delay` $\\wedge$ `Extras Ω Δ R.b` $\\wedge$ `Attentive R.b R.Q` $\\wedge\\ (\\forall i,$ `(R.alloy.B.a.params i).supportExponent = 100`$)$ $\\wedge$ `Tendsto R.Q atTop atTop` $\\wedge$ `Mallow.FrameAccord R.kit.target R.rolls R.alloy.delay` $\\wedge\\ \\exists Θ$: `ℋ.items R.alloy.post R.y R.w Θ R.family.path.levels ∧ Sky R T Θ v`.",
+   "uses": "`obtain ⟨T,⟨Z⟩,hD⟩ := FullVolume.rodB X Φ` (l.40) = A8; `Boutique.taste h hZ (hD N p) hm` (l.43); `Bandage.coming h b hZ s ht U` (l.45); the run is the literal `R : Run G := ⟨M,P,A,X,Y,K,b,q,hU.ahead,T,Z,s,ht,ease U,V,hC,…,hY⟩` (l.45). TSV: `FullVolume.rodB` has immediate user A6."
+  },
+  {
+   "id": "A7",
+   "decl": "YM.PhysicalNext.Repeat.Legato.Run",
+   "ptr": "YM/FullVolume/Cross.lean:30-48, 53",
+   "kind": "structure",
+   "tag": "FORMAL",
+   "stmt": "Fields: `metals : Metals G`, `rolls : Rolls metals.p`, `alloy : Alloy metals rolls`, `kit : Factor alloy`, `y`, `w`, `b : Bandage kit y w`, `Q`, `bought : Ahead b Q`, `T : Bolt alloy`, `tuning : FullVolume.Chosen kit T`, `t : ℕ→ℕ`, `accepts`, `doors`, `stories`, `makes : (Family.mk (Issue.trail T) (hol G) (Labels.frames G) (localSection G) t stories).Makes`, `carries`, `books`. `Run.family := Family.mk (Issue.trail R.T) (hol G) (Labels.frames G) (localSection G) R.t R.stories` (l.53); `Issue.trail V := A.B.bake.make V.history` (`YM/Extra/SOURCE_HISTORIES/Issue.lean:102`); `Family.Makes.wilson : C.path.Selected` (`YM/Source/Construction.lean:45`).",
+   "uses": "The field `T` is filled by A8 (A6, l.40, l.45)."
+  },
+  {
+   "id": "A8",
+   "decl": "YM.FullVolume.rodB",
+   "ptr": "YM/FullVolume/Stage/Rods.lean:26-47",
+   "kind": "lemma",
+   "tag": "FORMAL (statement), DERIVED (proof)",
+   "stmt": "$\\forall$ `X : Factor A`, reals $\\xi,t,\\tau,a$, `V : Roof.Lyrics X t t`, `Φ : Muse.Plato V ξ a a τ`: $\\exists$ `T : Bolt A`: `Nonempty (Chosen X T)` $\\wedge\\ \\forall N\\,n$: `Competes V.tunes n N 0 (T.history N n)`.",
+   "uses": "(1) $C_{p,N}:=$ `Classical.choice (Arc.bought p N (V.supplier Φ.SimpleR) Φ.SimpleR Φ.firm 0 _)` `: Arc V.tunes p N 0` (l.28) = A11 applied to A15; (2) $E_{p,N}$ `: Arc (still X) p N 0` with the same data, `trials` through `V.disappears` (l.29); (3) `(E p N).covers (interior_subset (centers A.B.a))` (l.30) and choice of $k_{p,N}\\in[\\text{left},\\text{right}]$ with `((E p N).replay (k p N) 0).beta = B.a.clock.bar` (l.31); (4) $Y_{N,p}:=$ `(E p N).replay (k p N)` (l.32), `A.B.Move` for $m<N$ (l.34), `A.B.bake.Stays Y` (l.35); (5) `U := A.B.bake.make Y`, `hd : U.Selected` (l.36-45) with `steps := hP` from `Move.ident` and `(A.B.links hm _).drift` (l.38), `reaches := fun N p => hz p N`, `running := trajectory U (fun N p => hz p N) hP` (l.45; statements in A10); (6) `⟨⟨X.worksNow h, Y, he, hd, fun N m p => hg N p m⟩, ⟨E,k,hx,…⟩, …⟩` (l.46-47). TSV: `Arc.bought` and `Roof.Lyrics.supplier` have immediate user A8."
+  },
+  {
+   "id": "A9",
+   "decl": "YM.Org.Bolt  (and YM.FullVolume.Chosen)",
+   "ptr": "YM/Org/Input.lean:57-62; YM/FullVolume/Rods.lean:53-58",
+   "kind": "structures",
+   "tag": "FORMAL",
+   "stmt": "`Bolt A`: `program : A.B.Program`, `history : ℕ → ∀ i, Trail A.B.a i`, `sticks : A.B.bake.Stays history`, `choice : (A.B.bake.make history).Selected`, `moves N m p : m < N → A.B.Move N m p (history N p m) (history N p (m+1))`. `Chosen X T`: `arc (p N) : Arc (still X) p N 0`, `beta (p N) : ℝ`, `found : beta p N ∈ Icc (arc p N).left (arc p N).right`, `central : (arc p N).replay (beta p N) = T.history N p`, `receipts : Nest X T`.",
+   "uses": "`choice` is `hd` of A8."
+  },
+  {
+   "id": "A10",
+   "decl": "YM.RG.History.Selected  (with Conv, Transfer, Running)",
+   "ptr": "YM/RG/History.lean:234-240 (213-218, 223-227, 229-230)",
+   "kind": "structure, defs",
+   "tag": "FORMAL",
+   "stmt": "For `A : History G`, $\\beta_{N,p}(m):=$ `(A.rep N p m).beta`. `Selected`: (`path_shared`) $m\\le N\\Rightarrow$ `(A.rep N p m).path = (A.rep N q m).path`; (`represents`) $m\\le N\\Rightarrow$ `A.Conv N p m`; (`starts`) `(A.rep N p N).v = 0 ∧ (A.rep N p N).eval = bare (A.β N p N)`; (`steps`) $m<N\\Rightarrow$ `A.Transfer N p m`; (`reaches`) $\\beta_{N,p}(0)=$ `A.levels.clock.bar`; (`running`) `A.Running`. `Transfer N p m`: `(A.rep N p m).eval = (C.op m p).push (A.β N p (m+1)) (A.rep N p (m+1)).eval` $\\wedge\\ \\lvert\\beta_{N,p}(m+1)-\\beta_{N,p}(m)-b_\\ast\\log L_m\\rvert\\le$ `(C.params (m+1)).drift`, $b_\\ast=$ `G.slopeConstant`, $L_m=$ `(A.S.block m).val`. `Running`: $\\forall\\varepsilon>0\\ \\forall^\\infty m\\ \\forall N,p:\\ m\\le N\\Rightarrow\\lvert\\beta_{N,p}(m)-\\hat\\beta_m\\rvert\\le\\varepsilon\\,s_m$ (`hatBeta`, `scale`). `Conv N p m`: `p = budget m`, `clip = (params m).clip`, `Lawful …`, $\\beta_{N,p}(m)\\in[\\hat\\beta_m/2,2\\hat\\beta_m]$.",
+   "uses": "`running` is proved by `RG.Shoot.trajectory` (`YM/Shoot/Race.lean:23-24`): `(∀ i j, H.β i j 0 = H.levels.clock.bar) → (∀ N p j, j<N → H.Transfer N p j) → H.Running`."
+  },
+  {
+   "id": "A11",
+   "decl": "YM.FullVolume.Arc.bought  (with Arc, low, high, nearby)",
+   "ptr": "YM/FullVolume/Arc.lean:95-128 (58-67, 21-24)",
+   "kind": "theorem, structure",
+   "tag": "FORMAL (statement), DERIVED (proof)",
+   "stmt": "`bought (p N) (hh : R.Issues N p) (h : G.Simple) (H : Drifting a) (m : ℕ) (hm : m ≤ N) : Nonempty (Arc R p N m)`. `Arc R p N m`: reals `left ≤ right`, `replay : ℝ → Trail a p` with, for $x\\in[\\text{left},\\text{right}]$: `Competes R p N m (replay x)`, `(replay x N).beta = x`; for $m\\le i\\le N$: `Curve (a.budget i) (fun x => replay x i) (Icc left right)`; `(replay left m).beta = low a m`, `(replay right m).beta = high a m`. `low a m` $=\\tfrac34\\bar\\beta+\\tfrac58 b_\\ast s_m$, `high a m` $=\\tfrac54\\bar\\beta+\\tfrac32 b_\\ast s_m$, `nearby a` $=[\\texttt{low }a\\,0,\\texttt{high }a\\,0]$.",
+   "uses": "`Nat.decreasingInduction` on $m\\le N$ (l.96). Base: `hh.initial` (l.98) on `Icc (low a N) (high a N) ⊆ band a N` (`fits`, l.31, l.99). Step $k+1\\to k$: `hh.advances k hk W.left W.right W.nonempty (fun x => W.replay x (k+1)) (W.priced _ le_rfl hk) (fun x hx => (W.trials x hx).prices _ le_rfl hk)` (l.108-109) = A13.`advances`; `crosses` (l.75-82) at both ends (l.110-111); `narrow W.nonempty ht.beta …` (l.112) = A12."
+  },
+  {
+   "id": "A12",
+   "decl": "YM.RG.Shoot.narrow",
+   "ptr": "YM/Shoot/Reach.lean:18-20",
+   "kind": "lemma",
+   "tag": "FORMAL",
+   "stmt": "$f:\\mathbb R\\to\\mathbb R$ continuous on $[x,y]$, $x\\le y$, $f(x)\\le d\\le u\\le f(y)$ $\\Rightarrow$ $\\exists z\\in[x,y],\\ \\exists w\\in[z,y]$: $f(z)=d$, $f(w)=u$, $f([z,w])\\subseteq[d,u]$.",
+   "uses": "`intermediate_value_Icc` (l.23)."
+  },
+  {
+   "id": "A13",
+   "decl": "YM.RG.Shoot.Recipe.Issues  (fields initial, advances)",
+   "ptr": "YM/Shoot/Criteria.lean:99-106 (Recipe 67-71, Lives 74-79, Relays 88-91, Starter 93-96, Curve 51-57, band 63); YM/Shoot/Reach.lean:95-98 (Competes), 70-71 (Drifting)",
+   "kind": "structure (Prop)",
+   "tag": "FORMAL",
+   "stmt": "For `R : Recipe a`, $N,p$. (`initial`) $\\exists F$: `Curve (a.budget N) F (band a N)` $\\wedge\\ \\forall\\beta\\in$ `band a N`: `(F β).beta = β` $\\wedge$ `Lives R N N p (F β)` $\\wedge$ `R.Starter N p (F β)`. (`advances`) $\\forall m<N,\\ \\forall l\\le u,\\ \\forall Q$: `Curve (a.budget (m+1)) Q (Icc l u)` $\\to$ $(\\forall x\\in[l,u]$: `Lives R N (m+1) p (Q x)` $\\wedge$ `(Q x).beta ∈ band a (m+1)`$)$ $\\to\\ \\exists T$: `Curve (a.budget m) T (Icc l u)` $\\wedge\\ \\forall x\\in[l,u]$: `Lives R N m p (T x)` $\\wedge$ `R.Relays N m p (T x) (Q x)`. `Relays N m p u v`: `u.eval = (a.clock.op m p).push v.beta v.eval` $\\wedge\\ \\lvert v.\\beta-u.\\beta-b_\\ast\\log L_m\\rvert\\le$ `(a.params (m+1)).drift` $\\wedge$ `R.next N m p u v`. `Starter N p u`: `u.v = 0`, `u.eval = bare u.beta`, `R.first N p u`. `band a m` $=[\\hat\\beta_m/2,\\,2\\hat\\beta_m]$. `Drifting a` $:\\ \\forall i$: `(a.params (i+1)).drift` $/\\log L_i\\le b_\\ast/4$.",
+   "uses": "Instance on this chain: A15."
+  },
+  {
+   "id": "A14",
+   "decl": "YM.PhysicalNext.Repeat.Roof.Lyrics  (with Lyrics.tunes, FullVolume.still)",
+   "ptr": "YM/FullVolume/C/Songbook.lean:62-66, 71-74; YM/FullVolume/Rods.lean:26-29",
+   "kind": "structure, defs",
+   "tag": "FORMAL",
+   "stmt": "`Lyrics R c c₁` (for `R : Factor A`): `prim N m n : m<N → Chord R N m n c c₁`; `start (N p) : ℝ → Rep G (A.B.a.S.side N p)`; `origins (N p)`: `Curve (A.B.a.budget N) (start N p) (band A.B.a N)` $\\wedge\\ \\forall\\beta\\in$ band: `X.beta = β ∧ Lives A.B.bake N N p X ∧ A.B.bake.Starter N p X ∧ HasSlots X.p X.activities` with `X := start N p β`. `still X : Recipe A.B.a := { A.B.bake with next := fun N m p u v => A.B.Move N m p u v ∧ Protected X N m p u v ∧ Accurate A.B X.post N m p u v, first := fun N p v => A.B.bake.first N p v ∧ HasSlots v.p v.activities }`. `V.tunes := { still R with next := fun N m p r u => (still R).next N m p r u ∧ ∃ h : m<N, (V.prim N m p h).sails r u, first := fun N p u => (still R).first N p u ∧ V.start N p u.beta = u }`.",
+   "uses": "`Lyrics.disappears : Competes V.tunes n N m u → Competes (still R) n N m u` (Songbook.lean:93-95); `Lyrics.deterministic` (l.89-92): two `Competes V.tunes n N 0` trails with equal $\\beta$ at level $N$ agree at all $m\\le N$."
+  },
+  {
+   "id": "A15",
+   "decl": "YM.PhysicalNext.Repeat.Roof.Lyrics.supplier",
+   "ptr": "YM/FullVolume/C/Songbook.lean:76-88",
+   "kind": "lemma",
+   "tag": "FORMAL (statement), DERIVED (proof)",
+   "stmt": "`supplier (hG : G.Simple) : V.tunes.Issues N n` (for `V : Lyrics R c c₁`, all $N,n$).",
+   "uses": "`initial`: `V.origins N n` (l.78-80). `advances`: `(V.prim N m n hm).spores a s H Q hv …` (l.82) = A16 gives `X : Spring R N m n a s Q`; `X.moves hG hm` (l.83) = A17; `Relays.drift` from `(A.B.links hm h).drift` (l.86; `Directed.links`, `YM/PCalc/Band.lean:57-63`, uses `B.support.kinetic N m hk`)."
+  },
+  {
+   "id": "A16",
+   "decl": "YM.PhysicalNext.Repeat.Roof.Chord.spores  (with Chord, Roofing)",
+   "ptr": "YM/FullVolume/C/Songbook.lean:53-58; YM/FullVolume/C/Ribbon.lean:30-37, 29",
+   "kind": "lemma, structure",
+   "tag": "FORMAL",
+   "stmt": "For `W : Chord R N m n c c₁`: $\\forall r\\le v,\\ \\forall Q$, `Curve (A.B.a.budget (m+1)) Q (Icc r v)`, $(\\forall x\\in[r,v]$: `Lives A.B.bake N (m+1) n (Q x) ∧ (Q x).beta ∈ band A.B.a (m+1)`$)$: $\\exists$ `H : Spring R N m n r v Q`: `(H.ordinal = W.order (listIn (Q r)) ∧ H.W = W.tone)` $\\wedge\\ \\forall x\\in[r,v]$: `W.sails (H.result x) (Q x)`. `Chord R N m n c c₁`: `paid : m<N`, `earns : Roofing R c c₁`, `tone : Zeal R.target R.shape A N m`, `order`, `city`, `credit`, `towards`. `Roofing R c c₁ := Roof.Sheltered … R.shape R.scout c c₁ (1/8) R.exchange R.post R.scoutL`.",
+   "uses": "`Chord.acquires (h : Roofing R c c₁) (ht : m<N) : Nonempty (Chord R N m n c c₁)` (Ribbon.lean:40-43; TSV immediate user `Tent.verses`)."
+  },
+  {
+   "id": "A17",
+   "decl": "YM.PhysicalNext.Repeat.Mallow.Spring  (with Spring.result, Spring.moves)",
+   "ptr": "YM/PhysicalNext/RG_NEXT_COMPLETE_REPEATABLE_NONLINEAR_STEP/Mallow/Pediment.lean:33-40, 52, 58-59",
+   "kind": "structure, def, lemma",
+   "tag": "FORMAL (statements), DERIVED (proof term)",
+   "stmt": "`Spring R N m n l v Q`: `waves : Curve (A.B.a.budget (m+1)) Q (Icc l v)`, `knows : ∀ x ∈ Icc l v, Lives A.B.bake N (m+1) n (Q x) ∧ (Q x).beta ∈ band A.B.a (m+1)`, `H : Roof.Embrasure … Q (Icc l v) l`, `W : Zeal R.target R.shape A N m`, `ordinal : ℕ`, `O : Return.Wood A.B m n`, `funds`. `Spring.moves` (hypotheses `g : G.Simple`, `hm : m<N`): `Curve (A.B.a.budget m) H.result (Icc l v)` $\\wedge\\ \\forall x\\in[l,v]$: `A.B.Move N m n (H.result x) (Q x)` $\\wedge\\ \\lvert$`(H.result x).beta`$-$`predictor A.B N Q x`$\\rvert\\le$ `width A.B.a m R.post` $\\wedge$ `threshold`$^2\\cdot\\lvert\\cdot\\rvert\\le$ `forecastE A.B.a m` $\\wedge$ `(H.result x).v = Collection.vac (H.V' x) (H.τ x)`.",
+   "uses": "Proof term (l.59): `R.machine.run hm H.knows g H.O (Opera.forum A.B R.shape) Chi.canonical (H.spans hm _) (H.core hm) (H.cmpd hm) H.waves` = A18, with `core := Rain.varnish R.pledging …` (l.54), `spans := Rain.sprint R.pledging …` (l.55), `cmpd := Rain.blinking R.pledging …` (l.56)."
+  },
+  {
+   "id": "A18",
+   "decl": "YM.AnalyticBridge.VerifiedReset.Use.Machine  (with Machine.run)",
+   "ptr": "YM/AnalyticBridge/VERIFIED_RESET_STEP/Downstream.lean:41-49, 65-69",
+   "kind": "structure (Prop), lemma",
+   "tag": "FORMAL",
+   "stmt": "`Machine B E A η q f r b`: `ready : B.bake = recipe B.kin E F (permissions B.a)`, `shops`, `coverage`, `cubic`, `prices : PricedReset B.a η q`, `ring`, `bill`. `Machine.run`: given `hm : m<N`, `hL : ∀ x∈l, Lives B.bake N (m+1) p (Q x) ∧ (Q x).beta ∈ band B.a (m+1)`, `g : G.Simple`, `ha : ∀ x∈l, atlas B N T d χ r (Q x) X (v x) (τ x)`, `hh : ∀ x∈l, Local X (B.a.budget m) (v x) (forecastE B.a m) (forecastK B.a m A (Q x).beta)`, `hr : Compared X (B.a.budget m) v l`, `hc : Curve (B.a.budget (m+1)) Q l`; with `z := result B N Q X v`: `Curve (B.a.budget m) z l` $\\wedge\\ \\forall x\\in l$: `licensed B N T d χ r (Q x)` $\\wedge$ `B.Move N m p (z x) (Q x)` $\\wedge\\ \\lvert$`(z x).beta`$-$`predictor B N Q x`$\\rvert\\le$ `width B.a m q` $\\wedge$ `threshold`$^2\\lvert\\cdot\\rvert\\le$ `forecastE B.a m` $\\wedge$ `(z x).v = vac (v x) (τ x)`.",
+   "uses": "Proof term (l.69): `reset g hm (M.passes hm hL).1 hh hr M.prices T d χ M.ring M.bill ha (M.passes hm hL).2 hc hL`. `reset` not read."
+  },
+  {
+   "id": "A19",
+   "decl": "YM.PhysicalNext.Repeat.Roost.Factor  (with Factor.machine, Factor.worksNow) and YM.PhysicalNext.Repeat.Roof.Sheltered",
+   "ptr": "YM/PhysicalNext/RG_NEXT_COMPLETE_REPEATABLE_NONLINEAR_STEP/Roost/Foundry.lean:26-50, 57, 59; YM/PhysicalNext/RG_NEXT_COMPLETE_REPEATABLE_NONLINEAR_STEP/Roof/Income.lean:20-29",
+   "kind": "structures, lemmas",
+   "tag": "FORMAL",
+   "stmt": "`Factor A` (20 data fields, l.27-46) with `pledging : Roof.Sheltered (C:=prices) (B:=rider) A house v t span booth menu recordP auxiliary shape scout (1/16) (1/16) (1/8) exchange post scoutL`, `settles : ∀ j i, (target j i).table = M.O`, `inn : WorksIn shape A.post A.delay scout`, `floor : AsDivisors A.B.a.S`. `Factor.machine := R.pledging.conducts.machine : Use.Machine A.B …` (l.57). `Factor.worksNow (hG) : A.B.Program := UVNext.CouplingReset.program R.machine.prices (Use.supplier hG R.machine R.offering R.originsHere)` (l.59). `Sheltered` (Prop): `conducts : Touring …`, `agenda`, `range : Opera.Treble U.delay`, `pipes : Pew …`, `peak : Height.Rich Y c₁ U.delay`, `jewels : Height.Tenement Y U.delay`.",
+   "uses": "On this chain `X : Factor A` is produced by A5. Producers of `Sheltered` in the text: `YM/FullVolume/Stage/Tap.lean:32,58`, `YM/FullVolume/Stage/Trading.lean:33`, `YM/FullVolume/Roll/{Spindle,Linger}.lean`, `YM/MergeProof/{Retreat,Trading}.lean`, `YM/UVExtension/Case/{Retreat,Trading}.lean`, `YM/Integration/NativeSelection/FundedCompanySelection.lean:40-65` (statements containing `Sheltered` in the conclusion; not read)."
+  },
+  {
+   "id": "A20",
+   "decl": "YM.PhysicalNext.Repeat.Muse.Plato",
+   "ptr": "YM/FullVolume/Gain/Motion.lean:49-60",
+   "kind": "structure (Prop)",
+   "tag": "FORMAL",
+   "stmt": "`Plato (L : Lyrics R t t) (q v d a : ℝ)`: `Shears : Degree R.shape R.scout A.delay`, `Saved : Savvy R.scout R.target A.delay q v d t`, `earn : 2*d ≤ FullVolume.Amp.glint`, `voices : choir q`, `Clever : Tent.Credit A.delay a`, `Lead : Planned.Port.AtTop A.B.kin`, `largeG : Search A.B.a q v`, `gate : 2*(4*a) ≤ FullVolume.Amp.glint`, `begins : L.start = launch (A:=A)`, `SimpleR : G.Simple`, `firm : Drifting A.B.a`.",
+   "uses": "A8 uses `Φ.SimpleR` and `Φ.firm` (Stage/Rods.lean:27-28)."
+  }
+ ],
+ "d_chain_constructed": [
+  {
+   "id": "K0",
+   "decl": "YangMills.constructed",
+   "ptr": "Construction.lean:15-40",
+   "kind": "theorem (headline H2)",
+   "tag": "FORMAL",
+   "stmt": "$\\forall$ `g : GaugeGroup`, `hg : g.IsSimple`, $b>0$: $\\exists$ `C : YM.Family g.core`: `C.path.levels.clock.kernel.penalty = b` $\\wedge$ `C.Makes` $\\wedge$ `WilsonRegularity (wilsonFamily C)` $\\wedge\\ \\forall p\\ \\exists\\,q,S,F,L,Q,M,X$: `(hierarchy F Q).Properties (p.refine q).per` $\\wedge$ `(hierarchy F Q).Contacts` $\\wedge$ `(Order.mk Sequence.full (p.refine q).per).Ordered C S` $\\wedge$ `FullVolume.PositionsUV C Sequence.full` $\\wedge$ `Spec.Calibrated C` $\\wedge$ `Independent.Core (GaugeGroup.coreSimple hg) F L Q` $\\wedge$ `Headline.Reconstruction F L` $\\wedge\\ (\\forall i,$ `(view (L.actors i)).Axioms`$)$ $\\wedge$ `Headline.SeparatedOPE F Q` $\\wedge$ `Headline.NestedOPE F Q` $\\wedge$ `Headline.TraceExclusions F` $\\wedge$ `M.basis = Q.port` $\\wedge$ `Contacts.Solstice.MultipleLight F M` $\\wedge$ `Nonempty (Contacts.Transport.SystemBasis M)` $\\wedge$ `Nonempty (Contacts.Solstice.Thresholds M)` $\\wedge$ `Pert.FirstExtension F X` $\\wedge$ `Pert.Position.FourMeters F X`.",
+   "uses": "K1 at l.32 (`Nonperturbative.existence g.core (GaugeGroup.coreSimple hg) b hb`); `regular C hg makes` (l.33; `HierarchyBridge.lean:16`); `wilsonLimit`, `publicReconstruction`, `publicOPE`, `publicTrace`, `contactDistribution`, `view_axioms` (l.36-39)."
+  },
+  {
+   "id": "K1",
+   "decl": "YM.Nonperturbative.existence",
+   "ptr": "YM/Nonperturbative/Headlines.lean:19-36",
+   "kind": "theorem (headline H5)",
+   "tag": "FORMAL",
+   "stmt": "`existence (G) (hG : G.Simple) (b) (hb : 0 < b) : Headline.WilsonExistence G hG b`; `WilsonExistence G hG b` $:=\\ \\exists$ `C : Family G`: penalty $=b$ $\\wedge$ `C.Makes` $\\wedge\\ \\forall p\\ \\exists\\,q,S,F,L,Q,M,X$: `Ordered` $\\wedge$ `PositionsUV` $\\wedge$ `Spec.Calibrated C` $\\wedge$ `Independent.Core hG F L Q` $\\wedge$ `Reconstruction F L` $\\wedge$ `SeparatedOPE F Q` $\\wedge$ `NestedOPE F Q` $\\wedge$ `TraceExclusions F` $\\wedge$ `M.basis = Q.port` $\\wedge$ `MultipleLight F M` $\\wedge$ `Nonempty (SystemBasis M)` $\\wedge$ `Nonempty (Thresholds M)` $\\wedge$ `Pert.FirstExtension F X` $\\wedge$ `Pert.Position.FourMeters F X` (`YM/Nonperturbative/HeadlineSpec.lean:143-155`).",
+   "uses": "`R := Independent.fundedRun hG hb` (l.21) = A2; A1 at l.22; witness `⟨R.family, penalty, R.makes, …⟩` (l.23), `R.makes` = field `makes` of A7; `F.calibration` (l.26)."
+  },
+  {
+   "id": "K2",
+   "decl": "YM.Family.Makes",
+   "ptr": "YM/Source/Construction.lean:44-62",
+   "kind": "structure (Prop)",
+   "tag": "FORMAL",
+   "stmt": "`Makes` (for `C : Family G`): `wilson : C.path.Selected` (l.45), `sections`, `stages`, `places`, `priced`, `calibrated`.",
+   "uses": "For the witness `C = R.family`: `C.path = Issue.trail R.T = R.alloy.B.bake.make R.T.history` (A7), whose `Selected` is `R.T.choice` (A9) = `hd` of A8. Then A1–A20."
+  }
+ ],
+ "d_chain_races": [
+  {
+   "id": "B0",
+   "decl": "YM.Pert.Parity.parityEndpoint",
+   "ptr": "YM/Pert/Parity/End.lean:21-25",
+   "kind": "theorem (headline H11)",
+   "tag": "FORMAL",
+   "stmt": "$\\forall G$ simple, $c>0$: $\\exists$ `C : Family G`: penalty $=c$ $\\wedge$ `Extraction.Wcmain C` $\\wedge$ `MergeProof.Ribbons.Materials C` $\\wedge$ `MergeProof.Ribbons.Plenty C` $\\wedge\\ \\forall f\\ \\exists g,S,$ `b : Final C (f.refine g) S`, `X : Scaling S`: `FirstExtension b X ∧ Crest X ∧ ∃ n Q φ J, CleanProfiles Q ∧ BoardAttains Q X φ ∧ Resident b X φ ∧ Fair Q J ∧ ParityFields φ`.",
+   "uses": "`crestTarget hg hc` (l.25; `YM/Pert/Position/Crest.lean:55`), which uses B1 (Crest.lean:59). H10 `YM.Pert.Position.normalized_four` (`YM/Pert/Position/Four.lean:56`) uses B1 at Four.lean:60."
+  },
+  {
+   "id": "B1",
+   "decl": "YM.Pert.firstTarget",
+   "ptr": "YM/Pert/FirstTarget.lean:62-65",
+   "kind": "theorem",
+   "tag": "FORMAL",
+   "stmt": "$\\forall G$ simple, $b>0$: $\\exists$ `C : Family G`: penalty $=b$ $\\wedge$ `Extraction.Wcmain C` $\\wedge$ `Materials C` $\\wedge$ `Plenty C` $\\wedge\\ \\forall f\\ \\exists g,S,$ `h : Final C (f.refine g) S`, `X : Scaling S`: `FirstExtension h X`.",
+   "uses": "`fromBaseline hg hb` (l.65; `YM/Pert/Construction.lean:34`), which uses B2 (Construction.lean:41)."
+  },
+  {
+   "id": "B2",
+   "decl": "YM.Pert.deeper",
+   "ptr": "YM/Pert/Deeper.lean:25-33",
+   "kind": "theorem",
+   "tag": "FORMAL (statement), DERIVED (proof lines)",
+   "stmt": "$\\forall G$ simple, $b>0$: $\\exists$ `C : Family G`: penalty $=b$ $\\wedge$ `Ribbons.Plenty C` $\\wedge$ `Ribbons.Materials C` $\\wedge$ `Spec.Calibrated C` $\\wedge$ `C.Makes` $\\wedge$ `Extraction.Wcmain C` $\\wedge$ `Acme.Aroma C` $\\wedge\\ (\\forall F,$ `Cells.CellHyp C F → Grill C F ∧ MergeProof.East.CompleteWeak C F`$)\\ \\wedge\\ \\forall f\\ \\exists g,A,L,R,T,E$: `Next.Extract.Base C (f.refine g) A L R T E` $\\wedge\\ \\exists$ `s : Spec.Seed C (f.refine g) T`: `Maxwell.Ranks T s.kernel.spin`.",
+   "uses": "`YM.Axial.viable G b h` (l.27); `v : Orders := ⟨4, fun i => 6+i, fun i => 2+i, fun i => 100+i⟩` (l.28); `himalayas hG hp he (fun _ => 1) … hE` (l.33) = B3."
+  },
+  {
+   "id": "B3",
+   "decl": "YM.PhysicalNext.Repeat.Legato.himalayas  (and Legato.bally)",
+   "ptr": "YM/MergeProof/North/Bardo.lean:24-25; YM/MergeProof/North/Bourse.lean:22, 50",
+   "kind": "lemmas",
+   "tag": "FORMAL (statement prefix), DERIVED",
+   "stmt": "`himalayas` (hypotheses `hG : G.Simple`, `hK : ∀ p : Patch, p.Branches K G`, `hp : ThroughLaunch.Draft v`, `Q` monotone $\\ge1$, `he : ∀ i, 100 ≤ v.supportExp i`): $\\exists$ `s : Sheet G`, `T : MapPrices`, `Y`, `K'`: `s.kernel = K` $\\wedge$ `WithStage s v` $\\wedge\\ \\exists\\tau\\ge$ `s.floorL` $\\forall k\\ge\\tau$, `M := ThroughLaunch.currency s T k`: `Nonempty (Rolls M.p)` $\\wedge\\ \\forall P\\ \\exists U\\ \\forall w\\ge U\\ \\forall Qt,E\\ \\exists F\\ \\forall\\theta_0>0\\ \\exists\\theta\\le\\theta_0\\ \\dots\\ \\forall$ `a : Levels G`, `Paid W' a → AsDivisors a.S →` $\\exists$ `h`, `B : Directed G W' M.O M.K F`, `B.a = a` $\\wedge\\ \\exists$ `X : Factor (Alloy.mk F θ V' D W' h B)` $\\dots$ (l.24).",
+   "uses": "`bally hG hK hp Q hQ hQ' he` (Bardo.lean:25); `bally` contains `obtain ⟨Y,hy⟩ := Graces.winnow hG R` (Bourse.lean:50) = B4."
+  },
+  {
+   "id": "B4",
+   "decl": "YM.PhysicalNext.Repeat.Graces.winnow  (with Nest, hops; Mallow.faces)",
+   "ptr": "YM/PhysicalNext/RG_NEXT_COMPLETE_REPEATABLE_NONLINEAR_STEP/Graces/Eagles.lean:33-49 (29-31, 22-23); YM/PhysicalNext/RG_NEXT_COMPLETE_REPEATABLE_NONLINEAR_STEP/Mallow/Pediment.lean:41",
+   "kind": "lemma, structure",
+   "tag": "FORMAL (statements), DERIVED (proof)",
+   "stmt": "`winnow` (variables `g : G.Simple`, `R : Factor A`): `∃ V : Bolt A, Nest R V`. `Nest R V`: `born N p : HasSlots (V.history N p N).p (V.history N p N).activities`; `held N m p (h : m<N) : Protected R N m p (V.history N p m) (V.history N p (m+1)) ∧ Accurate A.B R.post N m p (V.history N p m) (V.history N p (m+1))`. `hops (N p)`: $\\exists F$: `Curve (A.B.a.budget N) F (band A.B.a N)` $\\wedge\\ \\forall\\beta\\in$ band: `(F β).beta = β ∧ Lives A.B.bake N N p (F β) ∧ A.B.bake.Starter N p (F β) ∧ HasSlots (F β).p (F β).activities`. `Mallow.faces`: $l\\le v$, `Curve (A.B.a.budget (m+1)) Q (Icc l v)`, $(\\forall x\\in[l,v]$: `Lives … (Q x) ∧ (Q x).beta ∈ band A.B.a (m+1)`$)$, $m<N$ $\\Rightarrow$ `Nonempty (Spring R N m n l v Q)`.",
+   "uses": "Recipe `Y := { A.B.bake with next := Move ∧ Protected ∧ Accurate, first := A.B.bake.first ∧ HasSlots }` (l.35-36; same record as `FullVolume.still`); `hp N p : Y.Issues N p` (l.38-45): `initial` from `hops R N p` (l.40), `advances` from `faces R Q hl hc … hm` (l.43) and `H.moves g hm` (l.44) = A17; `Y.races g hp (Drifting.pay A.B.valid)` (l.46) = B5; Bolt `⟨R.worksNow g, T, hz, H, hM⟩` (l.49)."
+  },
+  {
+   "id": "B5",
+   "decl": "YM.RG.Shoot.Recipe.races",
+   "ptr": "YM/Shoot/Race.lean:67-82",
+   "kind": "lemma",
+   "tag": "FORMAL",
+   "stmt": "`races (h : G.Simple) (H : ∀ N p, R.Issues N p) (hA : Drifting a) : ∃ T, R.Stays T ∧ (R.make T).Selected`; `R.make T := ⟨a, T⟩ : History G` (l.56), `R.Stays T := ∀ N p, Competes R p N 0 (T N p)` (l.61).",
+   "uses": "`choose f hf hZ using fun N p => successful p N (H N p) h hA` (l.69) = B6; `Selected` literal (l.75-82) with `running := trajectory X hZ ht` (l.82)."
+  },
+  {
+   "id": "B6",
+   "decl": "YM.RG.Shoot.successful  (and YM.RG.Shoot.steps)",
+   "ptr": "YM/Shoot/Reach.lean:156-159, 112-116",
+   "kind": "lemmas",
+   "tag": "FORMAL (statements), DERIVED (proof)",
+   "stmt": "`successful (p N) (hh : R.Issues N p) (h : G.Simple) (hA : Drifting a) : ∃ T, Competes R p N 0 T ∧ (T 0).beta = a.clock.bar`. `steps (p N) (hh) (h) (hA) (m) (hm : m ≤ N)`: $\\exists l\\le u,\\ \\exists F:\\mathbb R\\to$ `Trail a p`: $(\\forall x\\in[l,u]$: `Competes R p N m (F x)`$)$ $\\wedge$ `Curve (a.budget m) (fun x => F x m) (Icc l u)` $\\wedge$ `(F l m).beta = floorBeta a m` $\\wedge$ `(F u m).beta = ceilBeta a m`; `floorBeta a m` $=\\bar\\beta+\\tfrac{b_\\ast}{2}s_m$, `ceilBeta a m` $=\\bar\\beta+2b_\\ast s_m$ (l.57-58).",
+   "uses": "`successful` := `steps … 0` at the left end (l.158-159). `steps`: `Nat.decreasingInduction` (l.117); base `hh.initial` (l.119); step `hh.advances i ik l u hw (fun x => F x (i+1)) hc …` (l.133) = A13.`advances`; `gates` (l.81), `narrow` (l.18)."
+  }
+ ],
+ "d_tsv_parent_chains": {
+  "advances": [
+   "YM.RG.Shoot.Recipe.Issues.advances",
+   "YM.RG.Shoot.steps",
+   "YM.RG.Shoot.successful",
+   "YM.RG.Shoot.Recipe.races",
+   "YM.PhysicalNext.Repeat.Graces.winnow",
+   "YM.PhysicalNext.Repeat.Legato.bally",
+   "YM.PhysicalNext.Repeat.Legato.himalayas",
+   "YM.Pert.deeper",
+   "YM.Pert.fromBaseline",
+   "YM.Pert.firstTarget",
+   "YM.Pert.Position.crestTarget",
+   "YM.Pert.Parity.parityEndpoint"
+  ],
+  "arc_bought": [
+   "YM.FullVolume.Arc.bought",
+   "YM.FullVolume.rodB",
+   "YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.engageWithCustodyFactor",
+   "YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.selectRunWithTreasuryPeriod_preselected_quote_orders_postnumeric_of_prediction",
+   "YM.PhysicalNext.Repeat.Legato.R2I.RG05Joint.selectRunWithTreasuryPeriod_preselected_quote_orders_postnumeric",
+   "YM.Independent.constructionRun",
+   "YM.Nonperturbative.continuum_with_position_tests"
+  ],
+  "exists_bolt": [
+   "YM.UVExtension.Spire.Uses.exists_bolt",
+   "YM.PhysicalNext.Repeat.Legato.havens_log",
+   "YM.PhysicalNext.Repeat.Legato.jointOffers",
+   "YM.PhysicalNext.Repeat.Legato.uv_log",
+   "YM.SharpGram.coordination",
+   "YM.SharpGram.common",
+   "YM.SharpGram.habitat"
+  ]
+ },
+ "d_reverse_closure_of_races_used": [
+  "YM.RG.Shoot.Recipe.races",
+  "YM.PhysicalNext.Repeat.Graces.winnow",
+  "YM.PhysicalNext.Repeat.Legato.bally",
+  "YM.PhysicalNext.Repeat.Legato.bally_columns",
+  "YM.PhysicalNext.Repeat.Legato.himalayas",
+  "YM.PhysicalNext.Repeat.Legato.himalayas_columns",
+  "YM.Pert.deeper",
+  "YM.PhysicalNext.Repeat.Legato.noel_columns",
+  "YM.Pert.fromBaseline",
+  "YM.OPE.through_final",
+  "YM.Pert.firstTarget",
+  "YM.OPE.single",
+  "YM.Pert.Position.crestTarget",
+  "YM.Pert.Position.normalized_four",
+  "YM.Contacts.Layers.signed_placements",
+  "YM.Pert.Parity.parityEndpoint",
+  "YM.Contacts.Solstice.celestial"
+ ]
+}

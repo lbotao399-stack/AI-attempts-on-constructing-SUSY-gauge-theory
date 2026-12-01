@@ -1,0 +1,85 @@
+{
+  "schema": "independent-coarse-alignment-review-v1",
+  "human_operator": "Li Botao",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/cliff_task_audit",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/terminal_normalization",
+  "review_relationship": "Separate internal agent; same model family; not external human or formal verification",
+  "decision": "ACCEPT exact independent-history obstruction and explicit coherent two-step neighborhood only",
+  "scope": "n1/research/cliff40_20261126/14/coarse_alignment/",
+  "parent_commit": "9ce8a0d8426c15488b61b60059a7ffa06b4021a0",
+  "input_main": "aac65b7e7e20d09d761487254c62fb962c06301c",
+  "review": {
+    "bytes": 8883,
+    "sha256": "105fe75ae326028bedf73061857b979cfe293ef83417fd94a102612333282179",
+    "git_blob_sha1": "8d8cd6ccffcf4aa6df744848ee500dd6b64b9f0d"
+  },
+  "replay": {
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "-I",
+      "-B",
+      "/workspace/scratch/7841cc900817/repo/n1/research/cliff40_20261126/14/coarse_alignment/verify_coarse_alignment.py",
+      "--check"
+    ],
+    "started_utc": "2026-11-26T04:54:49.971491+00:00",
+    "finished_utc": "2026-11-26T04:54:52.431995+00:00",
+    "exit_code": 0,
+    "author_files_unchanged": true
+  },
+  "author_files": {
+    "CONTINUE.md": {
+      "bytes": 3447,
+      "sha256": "5a8d2ab35a7237099f3365912ab891a33db31449844f10bec389d1f950765506",
+      "git_blob_sha1": "db22fe323285abbd0f2759b208669a639d42156e"
+    },
+    "README.md": {
+      "bytes": 5392,
+      "sha256": "01e923b1a9ca2cf354de3a165eda21c695de1736a9830aa5312f8c1ce4dce927",
+      "git_blob_sha1": "aa5da88aa645234f5a9176e6bbbca63db9d87e30"
+    },
+    "alignment_certificate.json": {
+      "bytes": 237764,
+      "sha256": "2c97e9ee54b226feafa14b17779bb6b1fc6dd66143973f731362e54f80148b36",
+      "git_blob_sha1": "e69dba7a3b7675680a80e7e236daeb8c312bdae8"
+    },
+    "coarse_alignment.md": {
+      "bytes": 27651,
+      "sha256": "dc81290cbd4c3c6b7d320a153dbfd0271ade39e64850cc94069d967c4a3bfffa",
+      "git_blob_sha1": "be9721c5c36e09b591f08b652e76715d6674fee1"
+    },
+    "source_registry.json": {
+      "bytes": 7596,
+      "sha256": "7c166801ef0da2289fb464b83da2ecddae10c4df84818a9fd740d03a0f58cb5e",
+      "git_blob_sha1": "59e5e2233c7f253fab99b1baa87f88426a6ae71d"
+    },
+    "verify_coarse_alignment.py": {
+      "bytes": 15228,
+      "sha256": "f774e1fd842ddd66ae5d7f85744c34e02a36ff73dae1e33ce0f57f05adb3cc7a",
+      "git_blob_sha1": "24d9a64c256071dadad346faf2914626fbeb706d"
+    }
+  },
+  "log": {
+    "bytes": 282,
+    "sha256": "eda93c5a099605d8b5bfc67c86cf1fc98facf28ad804a16aea9f024b4d27da07",
+    "git_blob_sha1": "ba5ec7d0699b3c95d9c06312e051aa5e31f40af6"
+  },
+  "replay_result": {
+    "bytes": 3196,
+    "sha256": "d64857511d0ab95dc73dee5d239dbd35d90fa37ac303a73dc96ee11d3e68a40a",
+    "git_blob_sha1": "ad19a8a43308c2edbe66a47b40de40cd0a2d791e"
+  },
+  "certificate_comparison": "Exact byte equality during independent replay; no author file rewritten",
+  "score_or_milestone_change": false,
+  "remaining": [
+    "Actual weighted complement estimate",
+    "Complete inverse-free source control in the complement",
+    "Generated activity and Ward response norms",
+    "All-depth history and Calendar.Fits",
+    "Physical running Ward root"
+  ],
+  "independent_source_check": {
+    "bytes": 3815,
+    "sha256": "4728faf1e7cc2fd860163bacdfb74992047e1c3d7b2bbfa577e7eece8c2631b2",
+    "git_blob_sha1": "1e4c0059268f1d1eaa59db30254aabb45bba9b32"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "result": "passed",
+  "arithmetic": "Python fractions.Fraction; no floating-point tests",
+  "finite_scope": "Six odd ratios and the listed finite grouping ranges. Exact scalar inequalities only.",
+  "excluded_claims": [
+    "No finite matrix ensemble or source projection is substituted for the analytic proof.",
+    "These controls do not prove a physical calendar, later generated gap, or milestone completion."
+  ],
+  "rows": [
+    {
+      "L": 3,
+      "B_L": 27,
+      "mass_window_and_gamma": "1/108",
+      "inverse_bound": "108",
+      "full_oriented_link_radius": "1/5184",
+      "grouped_power_oriented_link_radius": "1/10368",
+      "one_minus_rho": "1/4665600",
+      "exact_binomial_error_check": "passed",
+      "grouping_integer_cases": 25
+    },
+    {
+      "L": 5,
+      "B_L": 375,
+      "mass_window_and_gamma": "1/1500",
+      "inverse_bound": "1500",
+      "full_oriented_link_radius": "1/120000",
+      "grouped_power_oriented_link_radius": "1/240000",
+      "one_minus_rho": "1/900000000",
+      "exact_binomial_error_check": "passed",
+      "grouping_integer_cases": 41
+    },
+    {
+      "L": 7,
+      "B_L": 2058,
+      "mass_window_and_gamma": "1/8232",
+      "inverse_bound": "8232",
+      "full_oriented_link_radius": "1/921984",
+      "grouped_power_oriented_link_radius": "1/1843968",
+      "one_minus_rho": "1/27106329600",
+      "exact_binomial_error_check": "passed",
+      "grouping_integer_cases": 57
+    },
+    {
+      "L": 9,
+      "B_L": 7290,
+      "mass_window_and_gamma": "1/29160",
+      "inverse_bound": "29160",
+      "full_oriented_link_radius": "1/4199040",
+      "grouped_power_oriented_link_radius": "1/8398080",
+      "one_minus_rho": "1/340122240000",
+      "exact_binomial_error_check": "passed",
+      "grouping_integer_cases": 73
+    },
+    {
+      "L": 15,
+      "B_L": 94500,
+      "mass_window_and_gamma": "1/378000",
+      "inverse_bound": "378000",
+      "full_oriented_link_radius": "1/90720000",
+      "grouped_power_oriented_link_radius": "1/181440000",
+      "one_minus_rho": "1/57153600000000",
+      "exact_binomial_error_check": "passed",
+      "grouping_integer_cases": 121
+    },
+    {
+      "L": 27,
+      "B_L": 1791153,
+      "mass_window_and_gamma": "1/7164612",
+      "inverse_bound": "7164612",
+      "full_oriented_link_radius": "1/3095112384",
+      "grouped_power_oriented_link_radius": "1/6190224768",
+      "one_minus_rho": "1/20532666044217600",
+      "exact_binomial_error_check": "passed",
+      "grouping_integer_cases": 217
+    }
+  ]
+}

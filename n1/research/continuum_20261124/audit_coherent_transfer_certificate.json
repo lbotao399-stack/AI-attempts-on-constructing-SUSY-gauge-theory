@@ -1,0 +1,31 @@
+{
+  "gaussian_inverse_orientation": {
+    "determinant": 5,
+    "unnormalized_contractions": "Matrix([[3, -I], [I, 2]])",
+    "inverse_not_transpose": true
+  },
+  "non_diagonal_spatial_blocks": true,
+  "exact_results": [
+    {
+      "time_word": [
+        0
+      ],
+      "ratio": "-1"
+    },
+    {
+      "time_word": [
+        0,
+        1
+      ],
+      "ratio": "1"
+    },
+    {
+      "time_word": [
+        0,
+        1,
+        0
+      ],
+      "ratio": "-1"
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "scope": "Exact finite algebraic certificates; all-volume theorem is in the proof note.",
+  "certificates": [
+    {
+      "kappa": "1/7",
+      "slices": [
+        {
+          "one_slice_pfaffian": "-680625/5746094809",
+          "fock_vacuum": "680625/5746094809"
+        },
+        {
+          "one_slice_pfaffian": "-1089/19882681",
+          "fock_vacuum": "1089/19882681"
+        }
+      ],
+      "word_checks": [
+        {
+          "word": [
+            0
+          ],
+          "Majorana_dimension": 12,
+          "Pfaffian": "-680625/5746094809",
+          "Fock_vacuum_product": "680625/5746094809",
+          "Pfaffian_to_Fock_ratio": "-1",
+          "orientation_checked": true
+        },
+        {
+          "word": [
+            0,
+            1
+          ],
+          "Majorana_dimension": 24,
+          "Pfaffian": "1993533201/114247770083102929",
+          "Fock_vacuum_product": "1993533201/114247770083102929",
+          "Pfaffian_to_Fock_ratio": "1",
+          "orientation_checked": true
+        },
+        {
+          "word": [
+            0,
+            1,
+            0
+          ],
+          "Majorana_dimension": 36,
+          "Pfaffian": "-5585094378113121/656478518614343238939595561",
+          "Fock_vacuum_product": "5585094378113121/656478518614343238939595561",
+          "Pfaffian_to_Fock_ratio": "-1",
+          "orientation_checked": true
+        },
+        {
+          "word": [
+            0,
+            0,
+            1
+          ],
+          "Majorana_dimension": 36,
+          "Pfaffian": "-4697777796073569/656478518614343238939595561",
+          "Fock_vacuum_product": "4697777796073569/656478518614343238939595561",
+          "Pfaffian_to_Fock_ratio": "-1",
+          "orientation_checked": true
+        },
+        {
+          "word": [
+            0,
+            1,
+            0,
+            1,
+            1,
+            0
+          ],
+          "Majorana_dimension": 72,
+          "Pfaffian": "6700796098553211249613526300971161/23300391728053773922047404089538829995305625770485765625",
+          "Fock_vacuum_product": "6700796098553211249613526300971161/23300391728053773922047404089538829995305625770485765625",
+          "Pfaffian_to_Fock_ratio": "1",
+          "orientation_checked": true
+        }
+      ]
+    },
+    {
+      "kappa": "83/500",
+      "slices": [
+        {
+          "one_slice_pfaffian": "-27200845686249/11924072265625000000",
+          "fock_vacuum": "27200845686249/11924072265625000000"
+        },
+        {
+          "one_slice_pfaffian": "-503394507009/1611709594726562500",
+          "fock_vacuum": "503394507009/1611709594726562500"
+        }
+      ],
+      "word_checks": [
+        {
+          "word": [
+            0
+          ],
+          "Majorana_dimension": 12,
+          "Pfaffian": "-27200845686249/11924072265625000000",
+          "Fock_vacuum_product": "27200845686249/11924072265625000000",
+          "Pfaffian_to_Fock_ratio": "-1",
+          "orientation_checked": true
+        },
+        {
+          "word": [
+            0,
+            1
+          ],
+          "Majorana_dimension": 24,
+          "Pfaffian": "253323648749066312480292441/19218141678720712661743164062500000000",
+          "Fock_vacuum_product": "253323648749066312480292441/19218141678720712661743164062500000000",
+          "Pfaffian_to_Fock_ratio": "1",
+          "orientation_checked": true
+        },
+        {
+          "word": [
+            0,
+            1,
+            0
+          ],
+          "Majorana_dimension": 36,
+          "Pfaffian": "-143368160421575765304056148760035591751809/229158510188085529080126434564590454101562500000000000000",
+          "Fock_vacuum_product": "143368160421575765304056148760035591751809/229158510188085529080126434564590454101562500000000000000",
+          "Pfaffian_to_Fock_ratio": "-1",
+          "orientation_checked": true
+        },
+        {
+          "word": [
+            0,
+            0,
+            1
+          ],
+          "Majorana_dimension": 36,
+          "Pfaffian": "-23400330537005530557316461149217379590609/57289627547021382270031608641147613525390625000000000000",
+          "Fock_vacuum_product": "23400330537005530557316461149217379590609/57289627547021382270031608641147613525390625000000000000",
+          "Pfaffian_to_Fock_ratio": "-1",
+          "orientation_checked": true
+        }
+      ]
+    },
+    {
+      "kappa": "1/6",
+      "slices": [
+        {
+          "one_slice_pfaffian": "-64/35605089",
+          "fock_vacuum": "64/35605089"
+        },
+        {
+          "one_slice_pfaffian": "-16/77000625",
+          "fock_vacuum": "16/77000625"
+        }
+      ],
+      "word_checks": [
+        {
+          "word": [
+            0
+          ],
+          "Majorana_dimension": 12,
+          "Pfaffian": "-64/35605089",
+          "Fock_vacuum_product": "64/35605089",
+          "Pfaffian_to_Fock_ratio": "-1",
+          "orientation_checked": true
+        },
+        {
+          "word": [
+            0,
+            1
+          ],
+          "Majorana_dimension": 24,
+          "Pfaffian": "20164/2741614106180625",
+          "Fock_vacuum_product": "20164/2741614106180625",
+          "Pfaffian_to_Fock_ratio": "1",
+          "orientation_checked": true
+        },
+        {
+          "word": [
+            0,
+            1,
+            0
+          ],
+          "Majorana_dimension": 36,
+          "Pfaffian": "-28601104/97615414254216603200625",
+          "Fock_vacuum_product": "28601104/97615414254216603200625",
+          "Pfaffian_to_Fock_ratio": "-1",
+          "orientation_checked": true
+        },
+        {
+          "word": [
+            0,
+            0,
+            1
+          ],
+          "Majorana_dimension": 36,
+          "Pfaffian": "-18421264/97615414254216603200625",
+          "Fock_vacuum_product": "18421264/97615414254216603200625",
+          "Pfaffian_to_Fock_ratio": "-1",
+          "orientation_checked": true
+        }
+      ]
+    }
+  ],
+  "passed": true
+}

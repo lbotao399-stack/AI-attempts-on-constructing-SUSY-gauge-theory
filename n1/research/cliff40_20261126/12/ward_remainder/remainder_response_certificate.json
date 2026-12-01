@@ -1,0 +1,1060 @@
+{
+  "actual_ai_system": "ChatGPT, GPT-6 Astra Pro, odd_calendar agent",
+  "actual_first_step_input": {
+    "complete_connected_interaction_budget": "epsilon_guarded(g)<=sigma/2 on the admitted source domain",
+    "complete_reference_budget": "epsilon_full,E(g), source equation(23)",
+    "independent_volume_remainder": "accepted C13 equation(12), all coarse periods>=9",
+    "separate_stationary_Haar_or_stationary_Hessian_added": false,
+    "smaller_torus_remainder": "accepted C13 equation(18)"
+  },
+  "analytic_derivative_controls": {
+    "all_three_coordinate_monomial_checks": 343,
+    "input_radius": "1/24",
+    "output_radius": "1/48",
+    "radius_free_degree_independent_derivative_bound_fails": true,
+    "safe_summed_derivative_price": "2/r_C",
+    "same_radius_ratios_for_degree_n": {
+      "1": "24",
+      "128": "3072",
+      "2": "48",
+      "32": "768",
+      "8": "192"
+    }
+  },
+  "cayley": {
+    "determinant_and_full_inverse": "exact",
+    "full_left_link_matrix_identities": 3,
+    "jacobian": [
+      [
+        "-w0**2/4 + w1**2/4 + w2**2/4 - 1/4",
+        "-w0*w1/2 - w2/2",
+        "-w0*w2/2 + w1/2"
+      ],
+      [
+        "-w0*w1/2 + w2/2",
+        "w0**2/4 - w1**2/4 + w2**2/4 - 1/4",
+        "-w0/2 - w1*w2/2"
+      ],
+      [
+        "-w0*w2/2 - w1/2",
+        "w0/2 - w1*w2/2",
+        "w0**2/4 + w1**2/4 - w2**2/4 - 1/4"
+      ]
+    ],
+    "missing_one_quarter_detected": 3,
+    "physical_A_to_Cayley_linear_factor": "-1/4",
+    "small_real_SU2_color_control": {
+      "Cayley_coordinates": [
+        "1/96",
+        "1/144",
+        "0"
+      ],
+      "all_Hilbert_row_norms": "1",
+      "canonical_coefficient_row_norms": [
+        "7074263977/6881863849",
+        "1023783247/983123407",
+        "7350920233/6881863849"
+      ],
+      "full_adjoint_matrix": [
+        [
+          "6879209641/6881863849",
+          "3981312/6881863849",
+          "-191073024/6881863849"
+        ],
+        [
+          "3981312/6881863849",
+          "6875891881/6881863849",
+          "286609536/6881863849"
+        ],
+        [
+          "191073024/6881863849",
+          "-286609536/6881863849",
+          "6873237673/6881863849"
+        ]
+      ],
+      "unit_Hilbert_row_price_is_not_the_canonical_price": true
+    },
+    "wrong_left_cross_sign_detected": 3
+  },
+  "complete_sources": {
+    "all_monomial_derivative_checks": 65536,
+    "complete_retained_monomials": 4096,
+    "complete_spectator_source_monomials": 16,
+    "graded_source_order_sign_checks": 196608,
+    "saturated_support_controls": [
+      {
+        "retained_coordinates": 12,
+        "summed_derivative_ratio": 6,
+        "support_vertices": 1
+      },
+      {
+        "retained_coordinates": 24,
+        "summed_derivative_ratio": 12,
+        "support_vertices": 2
+      },
+      {
+        "retained_coordinates": 36,
+        "summed_derivative_ratio": 18,
+        "support_vertices": 3
+      },
+      {
+        "retained_coordinates": 48,
+        "summed_derivative_ratio": 24,
+        "support_vertices": 4
+      },
+      {
+        "retained_coordinates": 60,
+        "summed_derivative_ratio": 30,
+        "support_vertices": 5
+      },
+      {
+        "retained_coordinates": 72,
+        "summed_derivative_ratio": 36,
+        "support_vertices": 6
+      },
+      {
+        "retained_coordinates": 84,
+        "summed_derivative_ratio": 42,
+        "support_vertices": 7
+      },
+      {
+        "retained_coordinates": 96,
+        "summed_derivative_ratio": 48,
+        "support_vertices": 8
+      }
+    ],
+    "single_site_exact_maximum_price_at_h2": "6",
+    "spectator_source_radii": [
+      "1/3",
+      "2/5",
+      "3/7",
+      "4/9"
+    ],
+    "support_free_same_radius_price_is_unbounded": true
+  },
+  "date_utc": "2026-11-26",
+  "finite_check_scope": "Exact coordinate, Clifford, coefficient, source, geometry and readout identities; analytic uniformity is proved in remainder_response.md.",
+  "frozen_gate": "C15",
+  "human_operator": "Li Botao",
+  "issue": 146,
+  "majorants": {
+    "Cayley_matrix_majorant_at_cap": "865/767",
+    "Cayley_vector_field_column_majorant_at_cap": "2503/9216",
+    "adjoint_row_majorant": "192/49",
+    "complete_gauge_price_at_h2": "16 g^2/r_C",
+    "complete_shift_price_per_retained_coordinate": "252 r_C",
+    "fermion_support_constant": 49896,
+    "full_open_xi_velocity_price_at_retained_radius_h": "10 g^2 h",
+    "full_three_coordinate_exponential_inclusion_factor": "32/63",
+    "half_support_reserve_constant": 99792,
+    "input_Cayley_radius": "min(rho,1)/24",
+    "output_Cayley_radius_cap": "1/48",
+    "quartic_word_minus_constant_linear_majorant": "2048/49"
+  },
+  "norm": "canonical analytic coefficient sum before rooted supremum; not C10",
+  "not_proved": [
+    "small physical Ward defect",
+    "induced-versus-prescribed Ward comparison",
+    "normalized physical conditional law derivative",
+    "later-depth admission",
+    "strict irrelevant contraction",
+    "physical mass root",
+    "C15 completion",
+    "Lean verification"
+  ],
+  "open_xi_coefficients": "all four positions, all sites where they occur, coefficient weight1",
+  "original_main": "aac65b7e7e20d09d761487254c62fb962c06301c",
+  "original_source_radii": "all unchanged",
+  "parent_head": "9ce8a0d8426c15488b61b60059a7ffa06b4021a0",
+  "prior_coefficient_science": "3c92ebe98b97760e2f42b88dafa5c57f697938cb",
+  "proof_input_files_checked": 9,
+  "retained_radius": "2 unchanged",
+  "route": "Wilson-Majorana",
+  "schema": "complete-ward-remainder-certificate-v1",
+  "spinor_and_thermal": {
+    "adjoint_colors": 3,
+    "color_response_entries_at_momentum_degree2": 5760,
+    "complete_monomial_spin_matrices": 10,
+    "coupled_response_entries": 640,
+    "endpoint_thermal_coefficients_checked": 48,
+    "full_open_xi_bilinear_coefficients_per_color_direction": 4,
+    "mass_response_entries": 96,
+    "single_missing_seam_sign_detected": 12,
+    "spinor_positions": 4
+  },
+  "support_and_readouts": {
+    "A_chi_coefficient_price": "1/(8 s)",
+    "added_vertices_per_leaf": 3,
+    "all_clover_leaves": [
+      [
+        [
+          -1,
+          -1,
+          0,
+          0
+        ],
+        [
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          -1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          -1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          -1,
+          0,
+          -1,
+          0
+        ],
+        [
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          -1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          -1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ]
+      ],
+      [
+        [
+          -1,
+          0,
+          0,
+          -1
+        ],
+        [
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          -1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      [
+        [
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          -1
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ]
+      ],
+      [
+        [
+          0,
+          -1,
+          -1,
+          0
+        ],
+        [
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          -1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          -1,
+          0,
+          -1
+        ],
+        [
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      [
+        [
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          -1
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      [
+        [
+          0,
+          0,
+          -1,
+          -1
+        ],
+        [
+          0,
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          -1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      [
+        [
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          -1
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1
+        ]
+      ]
+    ],
+    "degree_j_momentum_price": "b^(-j)",
+    "dimension_four_readout_at_half_radius_half_exponent": "1/(r_C a_ext^2)",
+    "full_color_squared_norm_factor": 3,
+    "full_momentum_monomial_checks": 5000,
+    "full_root_offsets": [
+      [
+        -1,
+        -1,
+        0,
+        0
+      ],
+      [
+        -1,
+        0,
+        -1,
+        0
+      ],
+      [
+        -1,
+        0,
+        0,
+        -1
+      ],
+      [
+        -1,
+        0,
+        0,
+        0
+      ],
+      [
+        -1,
+        0,
+        0,
+        1
+      ],
+      [
+        -1,
+        0,
+        1,
+        0
+      ],
+      [
+        -1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        -1,
+        -1,
+        0
+      ],
+      [
+        0,
+        -1,
+        0,
+        -1
+      ],
+      [
+        0,
+        -1,
+        0,
+        0
+      ],
+      [
+        0,
+        -1,
+        0,
+        1
+      ],
+      [
+        0,
+        -1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        -1,
+        -1
+      ],
+      [
+        0,
+        0,
+        -1,
+        0
+      ],
+      [
+        0,
+        0,
+        -1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        -1
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        -1
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        -1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        -1
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        -1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        -1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        -1
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ]
+    ],
+    "mass_readout_at_half_radius_half_exponent": "1/(2 r_C a_ext)",
+    "missing_mixed_momentum_factor_detected": true,
+    "periodic_geometry_controls": [
+      {
+        "periods": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "root_offsets": 11
+      },
+      {
+        "periods": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "root_offsets": 33
+      },
+      {
+        "periods": [
+          9,
+          9,
+          9,
+          9
+        ],
+        "root_offsets": 33
+      },
+      {
+        "periods": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "root_offsets": 26
+      }
+    ],
+    "root_offset_count": 33
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "created_utc": "2026-11-26",
+  "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "branch_base": "a4d470c9c68d30df6db51bd42ad8749dffe54de9",
+  "mathematical_main": "d7bd2c16ec772371aa3fbef24efab61c61e97b0a",
+  "issue": 150,
+  "scope": "Wilson\u2013Majorana actual first-step C13 remainder mass-response tail; no B08 completion",
+  "sources": [
+    {
+      "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "commit": "d7bd2c16ec772371aa3fbef24efab61c61e97b0a",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d7bd2c16ec772371aa3fbef24efab61c61e97b0a/n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "use": "Original odd variation, full endpoint transports, scalar normalization, source signs, and thermal parameter convention.",
+      "local_verification_path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/extraction/full_output_finite_cutoff_extraction.md",
+      "commit": "d7bd2c16ec772371aa3fbef24efab61c61e97b0a",
+      "git_blob": "3b701c067fb09af299a58fd8208c081eb902c5f2",
+      "sha256": "3ef84c463be370d739b21aef26412a9b0c14f8bbe191482236544132ecc2b219",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d7bd2c16ec772371aa3fbef24efab61c61e97b0a/n1/research/stage40_connected_20261124/extraction/full_output_finite_cutoff_extraction.md",
+      "use": "Actual finite C13 extraction, all six mass tests, all 68 representatives, exact complete remainder, and coefficient bound (5).",
+      "local_verification_path": "n1/research/stage40_connected_20261124/extraction/full_output_finite_cutoff_extraction.md"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/extraction/full_covariant_extraction.md",
+      "commit": "d7bd2c16ec772371aa3fbef24efab61c61e97b0a",
+      "git_blob": "2ff0d75d66f53abe8429c9195b546c42ab13ce0f",
+      "sha256": "20637569cccf2c3aa7f9eea6b9de489fa7ac4c443279cacfd4d4006833e23e79",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d7bd2c16ec772371aa3fbef24efab61c61e97b0a/n1/research/stage40_connected_20261124/extraction/full_covariant_extraction.md",
+      "use": "Only the complete canonical rooted Taylor/Grassmann norm definition; no atomwise covariance hypothesis.",
+      "local_verification_path": "n1/research/stage40_connected_20261124/extraction/full_covariant_extraction.md"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/extraction/complete_reference_budget.md",
+      "commit": "d7bd2c16ec772371aa3fbef24efab61c61e97b0a",
+      "git_blob": "df080d3215284ae1e0144d6dcb069a76c1ad977f",
+      "sha256": "6983b096a9eddd2fa345a4931e0ba2bf1e7ca17d9cc5db01a831fd88c6d9f9d2",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d7bd2c16ec772371aa3fbef24efab61c61e97b0a/n1/research/stage40_connected_20261124/extraction/complete_reference_budget.md",
+      "use": "Actual local-staircase reference split (23), retained reference (18), stationary action (9), and full scalar factors.",
+      "local_verification_path": "n1/research/stage40_connected_20261124/extraction/complete_reference_budget.md"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/compact/complete_coarse_analytic_first_step.md",
+      "commit": "d7bd2c16ec772371aa3fbef24efab61c61e97b0a",
+      "git_blob": "2a30e6661cc2cf4fd015b340323c1e6dc43bcd1a",
+      "sha256": "2d72ffa5115452185d55bddc58d651ffed883659c31911128124906e9b609a62",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d7bd2c16ec772371aa3fbef24efab61c61e97b0a/n1/research/stage40_connected_20261124/compact/complete_coarse_analytic_first_step.md",
+      "use": "Actual first compact block and fixed positive domains; complete guarded interaction and epsilon_guarded <= sigma/2.",
+      "local_verification_path": "n1/research/stage40_connected_20261124/compact/complete_coarse_analytic_first_step.md"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/extraction/cover_templates_and_bulk_jets.md",
+      "commit": "d7bd2c16ec772371aa3fbef24efab61c61e97b0a",
+      "git_blob": "3ff20beb76acd33692f4183f245df5f404adf714",
+      "sha256": "81c4565f2ea9dbc3c71250737c0d224b72f984f2acbfd95be3434da1940e040d",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d7bd2c16ec772371aa3fbef24efab61c61e97b0a/n1/research/stage40_connected_20261124/extraction/cover_templates_and_bulk_jets.md",
+      "use": "Actual first-step full labelled cover expansion and the matched/unmatched graph estimates (1)-(2).",
+      "local_verification_path": "n1/research/stage40_connected_20261124/extraction/cover_templates_and_bulk_jets.md"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/extraction/summed_scalar_ward_and_chern_simons.md",
+      "commit": "d7bd2c16ec772371aa3fbef24efab61c61e97b0a",
+      "git_blob": "cb52063324be09f56871f9149d9218d4f744de34",
+      "sha256": "781066cbbbb9a51eaf0c488611579625f89e6993caf451e309c63c7846d5553f",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d7bd2c16ec772371aa3fbef24efab61c61e97b0a/n1/research/stage40_connected_20261124/extraction/summed_scalar_ward_and_chern_simons.md",
+      "use": "Full summed scalar engineering degrees below four and the explicit large-gauge exclusion of all four bulk Chern-Simons coefficients.",
+      "local_verification_path": "n1/research/stage40_connected_20261124/extraction/summed_scalar_ward_and_chern_simons.md"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/12/ward_remainder/remainder_response.md",
+      "commit": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb",
+      "git_blob": "f11ad5cdfbdfbd51ac6608750f39a60e15b34ca4",
+      "sha256": "60e19e282ff5a25fcc295ae04670febb201cfc13b1dedc50f00fbc8fe3898423",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb/n1/research/cliff40_20261126/12/ward_remainder/remainder_response.md",
+      "use": "Complete prescribed gQ prices (19), fixed retained/source radii, support enlargement, and the exact first-momentum readout norm.",
+      "local_verification_path": "n1/research/cliff40_20261126/16/ward_mass_tail/upstream/remainder_response.md",
+      "vendored_byte_identically": true
+    },
+    {
+      "path": "n1/research/cliff40_20261126/12/ward_coercivity/full_ward_coefficient_conditioning.md",
+      "commit": "3c92ebe98b97760e2f42b88dafa5c57f697938cb",
+      "git_blob": "c5becadfb32b4119e1158c45cb244470913acc68",
+      "sha256": "b7886bb52232c7c5fdad8db794c163e31f5ff8a39f9fa57ec62fd448d2f37853",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/3c92ebe98b97760e2f42b88dafa5c57f697938cb/n1/research/cliff40_20261126/12/ward_coercivity/full_ward_coefficient_conditioning.md",
+      "use": "Full six-mass Gram map (7),(15)-(16), all spinors/colors, normalization, and the physical comparison obligations.",
+      "local_verification_path": "n1/research/cliff40_20261126/16/ward_mass_tail/upstream/full_ward_coefficient_conditioning.md",
+      "vendored_byte_identically": true
+    }
+  ]
+}

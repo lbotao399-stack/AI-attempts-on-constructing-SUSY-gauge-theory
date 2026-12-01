@@ -1,0 +1,82 @@
+{
+  "ai_author": "ChatGPT, GPT-6 Astra Pro, odd_calendar agent",
+  "anchored_inverse_absolute_row_sum_maximum": "13/48",
+  "anchored_inverse_diagonal_maximum": "3/32",
+  "anchored_inverse_trace": "20641/10920",
+  "both_inverse_residuals": "zero",
+  "clifford": {
+    "complete_clifford_words": 16,
+    "fierz_tensor_entries": 256
+  },
+  "complete_coefficient_reconstruction_residual": "zero",
+  "coupled_rank": 59,
+  "coupled_shape": [
+    640,
+    61
+  ],
+  "frozen_gate": "C15",
+  "full_adjoint_rank": 65,
+  "full_adjoint_shape": [
+    6624,
+    68
+  ],
+  "gram_block_sizes": [
+    9,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    2,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "human_operator": "Li Botao",
+  "input_main": "aac65b7e7e20d09d761487254c62fb962c06301c",
+  "issue": 146,
+  "mass_gram": "24 I_6",
+  "mass_shape": [
+    96,
+    6
+  ],
+  "mass_squared_norm_constant": "1/24",
+  "matrix_data_sha256": "d764b4eadc5c9ef924071cbf3c12ba7a6dfe71b490fd34d5cbd46619e97e9720",
+  "negative_controls": {
+    "canonical_scaling_is_invisible_but_retained": true,
+    "each_omitted_mass_word_response_squared_norm": "24",
+    "finite_clover_orientation_odd_is_not_an_exact_topological_constant": {
+      "fourth_theta_response": "-13/128",
+      "physical_period": 9,
+      "probe_serial": 1,
+      "raw_fourth_numerator": -78
+    },
+    "finite_extraction_does_not_equal_bulk_engineering_extraction": {
+      "all_probe_responses_and_coefficients": "ward_matrix_data.json",
+      "bulk_dimension_four_Ward_response": "zero",
+      "finite_extracted_dimension_four_response_squared_norm": "65448880464767638406877049327453435048669054755585232059113912/289404943207467454524994330384588403419284863995532381505625"
+    },
+    "gauge_without_matching_kinetic_response_squared_norm": "96",
+    "omitted_gamma01_derivative0_response_squared_norm": "48",
+    "orientation_odd_coefficient_is_invisible_but_retained": true,
+    "vacuum_is_invisible_but_retained": true
+  },
+  "operator_counts": {
+    "gauge": 21,
+    "kinetic": 40,
+    "mass": 6,
+    "total": 68,
+    "vacuum": 1
+  },
+  "retained_kernel_dimension": 3,
+  "schema": "ward-coercivity-certificate-v1",
+  "scientific_credit_claimed": false,
+  "scope": "Exact local coefficient conditioning, conditional on complete Ward and remainder response admission; no physical contraction or mass tuning supplied.",
+  "source_files_checked": 8
+}

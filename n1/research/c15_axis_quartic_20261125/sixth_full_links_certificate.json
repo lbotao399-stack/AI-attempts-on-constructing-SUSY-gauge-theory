@@ -1,0 +1,64 @@
+[
+  {
+    "cartan_link_coordinates_checked": 648,
+    "coarse_sizes": [
+      1,
+      2,
+      1,
+      1
+    ],
+    "longitudinal_sixth_with_phase_correction": "0",
+    "longitudinal_sixth_without_phase_correction": "160000/18631670971498641",
+    "nonzero_cubic_euler_residuals": 0,
+    "nonzero_linear_euler_residuals": 0,
+    "ordered_paths_checked": 648,
+    "plaquettes_checked": 972,
+    "profile": [
+      "1",
+      "-1"
+    ],
+    "sixth_minimized_per_transverse_site": "39747622863/3379315417784390"
+  },
+  {
+    "cartan_link_coordinates_checked": 7776,
+    "coarse_sizes": [
+      2,
+      3,
+      2,
+      2
+    ],
+    "longitudinal_sixth_with_phase_correction": "0",
+    "longitudinal_sixth_without_phase_correction": "289/9895604649984",
+    "nonzero_cubic_euler_residuals": 0,
+    "nonzero_linear_euler_residuals": 0,
+    "ordered_paths_checked": 7776,
+    "plaquettes_checked": 11664,
+    "profile": [
+      "1",
+      "-1/2",
+      "-1/2"
+    ],
+    "sixth_minimized_per_transverse_site": "-10905981723/175921860444160"
+  },
+  {
+    "cartan_link_coordinates_checked": 972,
+    "coarse_sizes": [
+      1,
+      3,
+      1,
+      1
+    ],
+    "longitudinal_sixth_with_phase_correction": "0",
+    "longitudinal_sixth_without_phase_correction": "5654141672393/19334620599770790494208",
+    "nonzero_cubic_euler_residuals": 0,
+    "nonzero_linear_euler_residuals": 0,
+    "ordered_paths_checked": 972,
+    "plaquettes_checked": 1458,
+    "profile": [
+      "2",
+      "-1/3",
+      "1/7"
+    ],
+    "sixth_minimized_per_transverse_site": "-351580015794035717/909329599048596848640"
+  }
+]

@@ -1,0 +1,96 @@
+{
+  "status": "PASS",
+  "physical_lattice_period": 6,
+  "physical_time_separation": 2,
+  "sites": 1296,
+  "original_SU2_links": 5184,
+  "real_quaternion_variables": 20736,
+  "majorana_coordinates": 15552,
+  "full_skew_matrix_shape": [
+    15552,
+    15552
+  ],
+  "forward_plus_reverse_hops": 10368,
+  "antiperiodic_forward_seam_links": 216,
+  "gauge_action_plaquettes": 7776,
+  "original_oriented_clover_words": 31104,
+  "distinct_ordered_words_checked_by_2x2_matrices": 31104,
+  "all_clover_covariance_checks": 7776,
+  "nonzero_clover_planes_in_full_field": 7776,
+  "noncommuting_same_base_direction_pairs": 6480,
+  "exact_gauge_energy_S_W_over_4": "5121792/625",
+  "gauge_transformed_energy_identical": true,
+  "all_four_spinor_Clifford_and_reality_identities": true,
+  "original_charge_Pfaffian_per_color": "-1",
+  "full_charge_orientation": "1",
+  "all_six_current_source_tensors": 2160,
+  "all_source_tensor_entries_checked": 311040,
+  "nonzero_source_coefficients": {
+    "c1": 28080,
+    "c2": 29808,
+    "s1": 56160,
+    "s2": 59616,
+    "tau1": 59616,
+    "tau2": 59616
+  },
+  "retained_imaginary_intermediate_coefficients": {
+    "c1": 25056,
+    "c2": 28080,
+    "s1": 50112,
+    "s2": 56160,
+    "tau1": 54432,
+    "tau2": 54432
+  },
+  "exact_source_tensor_sha256": {
+    "c1": "c4a92c27df3841105f88d5af10bfb2c36b0aa94674a2f84412c32c8abd9a4d5c",
+    "c2": "1761448d09ccafa737e6ce8aaf458062b7361ab4a7ecad2bddca88f13fa2bba5",
+    "s1": "82b5478b1bb867d0f71174b9ac6177b1726b565e53b5f47ea0843a0279366a70",
+    "s2": "6a955360b024159d6adb089e39bc18f67a7cf7b414569391e943e758b8230218",
+    "tau1": "a98d70cf50a46c493f779d5df813c4dc5f8f8585a8a35e039bf02fb7e2262c9f",
+    "tau2": "c39265c8a3201af042d4c97e0226db0e6b7839d3ac15797e5af2f0ed1837a5bb"
+  },
+  "actual_polynomial_leading_coefficients_at_declared_full_gauge_field": {
+    "c1": {
+      "mass_degree": 7773,
+      "coefficient": "-50073224/244140625",
+      "independent_full_operator_power_agrees": true
+    },
+    "c2": {
+      "mass_degree": 7773,
+      "coefficient": "15472552/244140625",
+      "independent_full_operator_power_agrees": true
+    },
+    "s1": {
+      "mass_degree": 7774,
+      "coefficient": "-59108/9765625",
+      "independent_full_operator_power_agrees": true
+    },
+    "s2": {
+      "mass_degree": 7774,
+      "coefficient": "440692/9765625",
+      "independent_full_operator_power_agrees": true
+    },
+    "tau1": {
+      "mass_degree": 7774,
+      "coefficient": "9996/390625",
+      "independent_full_operator_power_agrees": true
+    },
+    "tau2": {
+      "mass_degree": 7774,
+      "coefficient": "-9996/390625",
+      "independent_full_operator_power_agrees": true
+    }
+  },
+  "unconstrained_quaternion_scalar_reality": "proved by full-spinor congruence, not numerical sampling",
+  "certificate_adapter_budget_failure_returns_no_partial_input": true,
+  "pfaffian_backend": "explicit work stack; long frame allocations charged before construction; no recursion-limit change",
+  "actual_full_15552_generator_saturation_coefficient": "1",
+  "full_saturation_single_swap_coefficient": "-1",
+  "complete_original_source_oracle_includes_all_degrees": true,
+  "compiled_circuit_sha256": "6a040e15692978a0db5c712af4034b4d361dea15f45dd72c46d5022ca0a29160",
+  "physical_Wilson_source_circuit_compiled": true,
+  "complete_expanded_haar_input_materialized": false,
+  "physical_compact_integral_evaluated": false,
+  "physical_mass_root_certified": false,
+  "milestone_completion_points_claimed": 0
+}

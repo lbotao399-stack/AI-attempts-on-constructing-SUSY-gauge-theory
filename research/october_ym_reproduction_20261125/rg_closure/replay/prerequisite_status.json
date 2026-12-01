@@ -1,0 +1,39 @@
+{
+  "observed_utc": "2026-11-25T12:11:03.519094+00:00",
+  "tools": [
+    {
+      "name": "comparator",
+      "url": "https://github.com/leanprover/comparator.git",
+      "revision": "d03acab154d269c06e60e4de7e4cc85deebff94b",
+      "toolchain": "leanprover/lean4:v4.34.0",
+      "actual_revision": "d03acab154d269c06e60e4de7e4cc85deebff94b",
+      "revision_matches": true,
+      "tracked_changes": false,
+      "binary_present": false
+    },
+    {
+      "name": "lean4export",
+      "url": "https://github.com/leanprover/lean4export.git",
+      "revision": "4e7915201d3f9f04470d9eae002fa695f7cdc589",
+      "toolchain": "leanprover/lean4:v4.32.0",
+      "actual_revision": "4e7915201d3f9f04470d9eae002fa695f7cdc589",
+      "revision_matches": true,
+      "tracked_changes": false,
+      "binary_present": false
+    }
+  ],
+  "unchanged_source": true,
+  "new_toolchain_installed": false,
+  "reason_no_install": "A healthy official all-stage source build is already running; preserve its owner and resource plan.",
+  "lean_4_34_asset": {
+    "name": "lean-4.34.0-linux.tar.zst",
+    "size": 580367391,
+    "digest": "sha256:caaa98356098c85dc0fcbbd28e1ec66f39eb6551829972b752ff20e1286b646b",
+    "browser_download_url": "https://github.com/leanprover/lean4/releases/download/v4.34.0/lean-4.34.0-linux.tar.zst"
+  },
+  "lean_4_34_release_api": "https://api.github.com/repos/leanprover/lean4/releases/tags/v4.34.0",
+  "lean_4_34_release_tag": "v4.34.0",
+  "prior_elan_toolchain_entries": [
+    "leanprover--lean4---v4.32.0"
+  ]
+}

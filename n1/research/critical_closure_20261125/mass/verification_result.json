@@ -1,0 +1,51 @@
+{
+  "arithmetic": "fractions.Fraction; exact integer Grassmann masks",
+  "counterterm_assertions": 44,
+  "full_source_cases": [
+    {
+      "b": 9,
+      "complete_output_coefficients": 625,
+      "integrand_coefficients": 28561,
+      "m": "0",
+      "resonance": false
+    },
+    {
+      "b": 9,
+      "complete_output_coefficients": 1296,
+      "integrand_coefficients": 38416,
+      "m": "1/29",
+      "resonance": false
+    },
+    {
+      "b": 9,
+      "complete_output_coefficients": 1296,
+      "integrand_coefficients": 38416,
+      "m": "-1/41",
+      "resonance": false
+    },
+    {
+      "b": 9,
+      "complete_output_coefficients": 625,
+      "integrand_coefficients": 28561,
+      "m": "-1/4",
+      "resonance": true
+    },
+    {
+      "b": 81,
+      "complete_output_coefficients": 625,
+      "integrand_coefficients": 28561,
+      "m": "-1/40",
+      "resonance": true
+    },
+    {
+      "b": 6561,
+      "complete_output_coefficients": 625,
+      "integrand_coefficients": 28561,
+      "m": "-1/3280",
+      "resonance": true
+    }
+  ],
+  "mass_map_assertions": 420,
+  "scope": "finite identities only; no interacting trajectory certified",
+  "status": "PASS"
+}

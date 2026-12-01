@@ -1,0 +1,42 @@
+{
+  "scope": "fixed-map arithmetic and exact reviewed file provenance only",
+  "live_map_version": "1.1.0",
+  "equivalent_supplier_methods": [
+    "B03c",
+    "B03d"
+  ],
+  "baseline": 36,
+  "new_bounded_supplier": 1,
+  "current": 37,
+  "remaining": 63,
+  "official_wilson_score": 40,
+  "official_B08_credit": 0,
+  "groups": [
+    {
+      "title": "Physical definition and complete algebra",
+      "weight": 16,
+      "credited": 16
+    },
+    {
+      "title": "Finite-period calibration and explicit finite-g supplier",
+      "weight": 10,
+      "credited": 7
+    },
+    {
+      "title": "Complete comparison and actual output membership",
+      "weight": 18,
+      "credited": 8
+    },
+    {
+      "title": "Coupled interacting critical trajectory",
+      "weight": 36,
+      "credited": 6
+    },
+    {
+      "title": "Critical domain and physical soft-mass identification",
+      "weight": 20,
+      "credited": 0
+    }
+  ],
+  "passed": true
+}

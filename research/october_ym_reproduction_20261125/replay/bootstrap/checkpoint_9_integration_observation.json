@@ -1,0 +1,588 @@
+{
+  "status": "pass",
+  "claim": "Frozen integration identity, recorded scope and dated replay presentation only; no new mathematical or formal certification.",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/ym_proof_understanding",
+  "integration_author": "ChatGPT, GPT-6 Astra Pro, /root",
+  "human_operator": "Li Botao",
+  "task_id": "october-pure-reproduction",
+  "issue": 112,
+  "project_input_commit": "682f6360f0271a86f725d44f710d76970e974520",
+  "observed_at_utc": "2026-11-25T17:25:36.188232+00:00",
+  "entrypoint_sha256": {
+    "README.md": "172c75412278acb9e1867ed324b3d2287c5ff6b198ee5b93dceab17af36006fa",
+    "review/checkpoint_9_manifest.json": "da9bad879c578216455d2b16f536fe65c8b72ee7ef88763c106ac90cc133bd2f",
+    "AGENT-DISCUSSION.md": "32ea3113057b7411eabc3c7fe973ffca135a687c1c3cd758442cd0900ec102f6"
+  },
+  "previous_manifest": {
+    "path": "review/checkpoint_8_manifest.json",
+    "sha256": "2c7600fe9d0f603737c35fe7630b8a3a9ac1bc861dae27c44cc55ac75ec850c7"
+  },
+  "discussion_append": {
+    "prior_prefix_bytes": 186523,
+    "prior_prefix_sha256": "ee833c370948e2f9ff876fb36f3401e9d783dd98d43fd12c053f46396cd2cdb9",
+    "separator_hex": "0a0a",
+    "heading_offset_bytes": 186525,
+    "heading_to_end_sha256": "2e66ba7f7f2965abf0c326070b286eb047b1dd76e3bccdff3117de9dfc60775e",
+    "total_bytes": 192918,
+    "prior_prefix_unchanged": true
+  },
+  "retained_rows": {
+    "units": {
+      "previous_rows": 40,
+      "unchanged_rows": 40
+    },
+    "registries": {
+      "previous_rows": 36,
+      "unchanged_rows": 36
+    }
+  },
+  "counts": {
+    "units": 44,
+    "distinct_review_records": 44,
+    "registries": 40,
+    "distinct_source_files": 708,
+    "distinct_declaration_locations": 6893,
+    "source_hash_conflicts": 0
+  },
+  "declaration_union_key": [
+    "source path",
+    "declaration kind",
+    "literal token",
+    "source line"
+  ],
+  "unit_binding_checks": [
+    {
+      "path": "source_identity_and_acceptance.md",
+      "note_review_hash_and_binding_match": true
+    },
+    {
+      "path": "foundational_derivations.md",
+      "note_review_hash_and_binding_match": true
+    },
+    {
+      "path": "exact_blocking_derivation.md",
+      "note_review_hash_and_binding_match": true
+    },
+    {
+      "path": "understanding/pure_supplier_chain.md",
+      "note_review_hash_and_binding_match": true
+    },
+    {
+      "path": "understanding/stationary_energy_derivation.md",
+      "note_review_hash_and_binding_match": true
+    },
+    {
+      "path": "understanding/coupling_reset_derivation.md",
+      "note_review_hash_and_binding_match": true
+    },
+    {
+      "path": "understanding/history_selection_and_running.md",
+      "note_review_hash_and_binding_match": true
+    },
+    {
+      "path": "understanding/connected_source_propagation_derivation.md",
+      "note_review_hash_and_binding_match": true
+    },
+    {
+      "path": "understanding/uv_cauchy_derivation.md",
+      "note_review_hash_and_binding_match": true
+    },
+    {
+      "path": "understanding/scalar_os_derivation.md",
+      "note_review_hash_and_binding_match": true
+    },
+    {
+      "path": "understanding/one_loop_coefficient_derivation.md",
+      "note_review_hash_and_binding_match": true
+    },
+    {
+      "path": "understanding/one_loop_supplier_provenance.md",
+      "note_review_hash_and_binding_match": true
+    },
+    {
+      "path": "understanding/one_loop_uniform_remainder_derivation.md",
+      "note_review_hash_and_binding_match": true
+    },
+    {
+      "path": "understanding/large_field_packet_producer_derivation.md",
+      "note_review_hash_and_binding_match": true
+    },
+    {
+      "path": "understanding/ordered_ir_extraction_derivation.md",
+      "note_review_hash_and_binding_match": true
+    },
+    {
+      "path": "understanding/compact_character_measure_derivation.md",
+      "note_review_hash_and_binding_match": true
+    },
+    {
+      "path": "understanding/local_nonlinear_defect_derivation.md",
+      "note_review_hash_and_binding_match": true
+    },
+    {
+      "path": "understanding/repeated_mayer_log_derivation.md",
+      "note_review_hash_and_binding_match": true
+    },
+    {
+      "path": "understanding/all_period_metric_derivation.md",
+      "note_review_hash_and_binding_match": true
+    },
+    {
+      "path": "understanding/ground_commutativity_derivation.md",
+      "note_review_hash_and_binding_match": true
+    },
+    {
+      "path": "understanding/unhit_gauge_stitches_derivation.md",
+      "note_review_hash_and_binding_match": true
+    },
+    {
+      "path": "understanding/whole_word_train_limit_derivation.md",
+      "note_review_hash_and_binding_match": true
+    },
+    {
+      "path": "understanding/all_history_filter_alias_derivation.md",
+      "note_review_hash_and_binding_match": true
+    },
+    {
+      "path": "understanding/forced_scalar_restoration_derivation.md",
+      "note_review_hash_and_binding_match": true
+    },
+    {
+      "path": "understanding/forest_averaged_restoration_derivation.md",
+      "note_review_hash_and_binding_match": true
+    },
+    {
+      "path": "understanding/slab_steady_producer_derivation.md",
+      "note_review_hash_and_binding_match": true
+    },
+    {
+      "path": "understanding/physical_taylor_extraction_derivation.md",
+      "note_review_hash_and_binding_match": true
+    },
+    {
+      "path": "understanding/countable_phase_heat_selection_derivation.md",
+      "note_review_hash_and_binding_match": true
+    },
+    {
+      "path": "understanding/norm_dense_algebra_producer_derivation.md",
+      "note_review_hash_and_binding_match": true
+    },
+    {
+      "path": "understanding/slab_norm_derivatives_derivation.md",
+      "note_review_hash_and_binding_match": true
+    },
+    {
+      "path": "understanding/word_theme_producer_derivation.md",
+      "note_review_hash_and_binding_match": true
+    },
+    {
+      "path": "understanding/character_slab_transfer_derivation.md",
+      "note_review_hash_and_binding_match": true
+    },
+    {
+      "path": "understanding/gauge_analytic_producers_derivation.md",
+      "note_review_hash_and_binding_match": true
+    },
+    {
+      "path": "understanding/physical_taylor_analytic_producer_derivation.md",
+      "note_review_hash_and_binding_match": true
+    },
+    {
+      "path": "understanding/character_derivative_stress_transfer_derivation.md",
+      "note_review_hash_and_binding_match": true
+    },
+    {
+      "path": "understanding/mixed_cell_continuum_derivation.md",
+      "note_review_hash_and_binding_match": true
+    },
+    {
+      "path": "understanding/density_covariance_producer_derivation.md",
+      "note_review_hash_and_binding_match": true
+    },
+    {
+      "path": "understanding/physical_stationary_branch_derivation.md",
+      "note_review_hash_and_binding_match": true
+    },
+    {
+      "path": "understanding/character_hierarchy_producer_derivation.md",
+      "note_review_hash_and_binding_match": true
+    },
+    {
+      "path": "understanding/relativistic_continuation_derivation.md",
+      "note_review_hash_and_binding_match": true
+    },
+    {
+      "path": "understanding/weighted_inverse_producer_derivation.md",
+      "note_review_hash_and_binding_match": true
+    },
+    {
+      "path": "understanding/ordinary_reflection_producer_derivation.md",
+      "note_review_hash_and_binding_match": true
+    },
+    {
+      "path": "understanding/individual_rotation_producer_derivation.md",
+      "note_review_hash_and_binding_match": true
+    },
+    {
+      "path": "understanding/relativistic_spectral_support_derivation.md",
+      "note_review_hash_and_binding_match": true
+    }
+  ],
+  "registry_binding_checks": [
+    {
+      "path": "understanding/connected_source_registry.json",
+      "hash_receipt_and_count_match": true,
+      "files": 45,
+      "declarations": 262
+    },
+    {
+      "path": "understanding/history_source_registry.json",
+      "hash_receipt_and_count_match": true,
+      "files": 9,
+      "declarations": 68
+    },
+    {
+      "path": "understanding/scalar_os_source_registry.json",
+      "hash_receipt_and_count_match": true,
+      "files": 23,
+      "declarations": 156
+    },
+    {
+      "path": "understanding/source_registry.json",
+      "hash_receipt_and_count_match": true,
+      "files": 48,
+      "declarations": 319
+    },
+    {
+      "path": "understanding/stationary_source_registry.json",
+      "hash_receipt_and_count_match": true,
+      "files": 27,
+      "declarations": 133
+    },
+    {
+      "path": "understanding/uv_source_registry.json",
+      "hash_receipt_and_count_match": true,
+      "files": 42,
+      "declarations": 197
+    },
+    {
+      "path": "understanding/one_loop_coefficient_source_registry.json",
+      "hash_receipt_and_count_match": true,
+      "files": 11,
+      "declarations": 167
+    },
+    {
+      "path": "understanding/one_loop_supplier_registry.json",
+      "hash_receipt_and_count_match": true,
+      "files": 39,
+      "declarations": 219
+    },
+    {
+      "path": "understanding/one_loop_uniform_remainder_source_registry.json",
+      "hash_receipt_and_count_match": true,
+      "files": 14,
+      "declarations": 228
+    },
+    {
+      "path": "understanding/large_field_source_registry.json",
+      "hash_receipt_and_count_match": true,
+      "files": 71,
+      "declarations": 465
+    },
+    {
+      "path": "understanding/ordered_ir_source_registry.json",
+      "hash_receipt_and_count_match": true,
+      "files": 23,
+      "declarations": 214
+    },
+    {
+      "path": "understanding/compact_character_measure_source_registry.json",
+      "hash_receipt_and_count_match": true,
+      "files": 14,
+      "declarations": 78
+    },
+    {
+      "path": "understanding/local_nonlinear_defect_source_registry.json",
+      "hash_receipt_and_count_match": true,
+      "files": 20,
+      "declarations": 219
+    },
+    {
+      "path": "understanding/mayer_source_registry.json",
+      "hash_receipt_and_count_match": true,
+      "files": 47,
+      "declarations": 366
+    },
+    {
+      "path": "understanding/all_period_metric_source_registry.json",
+      "hash_receipt_and_count_match": true,
+      "files": 57,
+      "declarations": 350
+    },
+    {
+      "path": "understanding/ground_commutativity_source_registry.json",
+      "hash_receipt_and_count_match": true,
+      "files": 13,
+      "declarations": 67
+    },
+    {
+      "path": "understanding/unhit_gauge_stitches_source_registry.json",
+      "hash_receipt_and_count_match": true,
+      "files": 32,
+      "declarations": 355
+    },
+    {
+      "path": "understanding/whole_word_train_source_registry.json",
+      "hash_receipt_and_count_match": true,
+      "files": 12,
+      "declarations": 65
+    },
+    {
+      "path": "understanding/all_history_filter_alias_source_registry.json",
+      "hash_receipt_and_count_match": true,
+      "files": 19,
+      "declarations": 308
+    },
+    {
+      "path": "understanding/forced_scalar_restoration_source_registry.json",
+      "hash_receipt_and_count_match": true,
+      "files": 21,
+      "declarations": 264
+    },
+    {
+      "path": "understanding/forest_averaged_restoration_source_registry.json",
+      "hash_receipt_and_count_match": true,
+      "files": 55,
+      "declarations": 371
+    },
+    {
+      "path": "understanding/slab_steady_producer_source_registry.json",
+      "hash_receipt_and_count_match": true,
+      "files": 27,
+      "declarations": 179
+    },
+    {
+      "path": "understanding/physical_taylor_extraction_source_registry.json",
+      "hash_receipt_and_count_match": true,
+      "files": 49,
+      "declarations": 473
+    },
+    {
+      "path": "understanding/countable_phase_heat_selection_source_registry.json",
+      "hash_receipt_and_count_match": true,
+      "files": 20,
+      "declarations": 111
+    },
+    {
+      "path": "understanding/norm_dense_algebra_producer_source_registry.json",
+      "hash_receipt_and_count_match": true,
+      "files": 14,
+      "declarations": 42
+    },
+    {
+      "path": "understanding/slab_norm_derivatives_source_registry.json",
+      "hash_receipt_and_count_match": true,
+      "files": 20,
+      "declarations": 142
+    },
+    {
+      "path": "understanding/word_theme_producer_source_registry.json",
+      "hash_receipt_and_count_match": true,
+      "files": 19,
+      "declarations": 115
+    },
+    {
+      "path": "understanding/character_slab_transfer_source_registry.json",
+      "hash_receipt_and_count_match": true,
+      "files": 13,
+      "declarations": 68
+    },
+    {
+      "path": "understanding/gauge_analytic_producers_source_registry.json",
+      "hash_receipt_and_count_match": true,
+      "files": 40,
+      "declarations": 358
+    },
+    {
+      "path": "understanding/physical_taylor_analytic_producer_source_registry.json",
+      "hash_receipt_and_count_match": true,
+      "files": 58,
+      "declarations": 475
+    },
+    {
+      "path": "understanding/character_derivative_stress_transfer_source_registry.json",
+      "hash_receipt_and_count_match": true,
+      "files": 24,
+      "declarations": 134
+    },
+    {
+      "path": "understanding/mixed_cell_continuum_source_registry.json",
+      "hash_receipt_and_count_match": true,
+      "files": 32,
+      "declarations": 231
+    },
+    {
+      "path": "understanding/density_covariance_producer_source_registry.json",
+      "hash_receipt_and_count_match": true,
+      "files": 93,
+      "declarations": 545
+    },
+    {
+      "path": "understanding/physical_stationary_branch_source_registry.json",
+      "hash_receipt_and_count_match": true,
+      "files": 49,
+      "declarations": 434
+    },
+    {
+      "path": "understanding/character_hierarchy_producer_source_registry.json",
+      "hash_receipt_and_count_match": true,
+      "files": 24,
+      "declarations": 191
+    },
+    {
+      "path": "understanding/relativistic_continuation_source_registry.json",
+      "hash_receipt_and_count_match": true,
+      "files": 33,
+      "declarations": 319
+    },
+    {
+      "path": "understanding/weighted_inverse_producer_source_registry.json",
+      "hash_receipt_and_count_match": true,
+      "files": 26,
+      "declarations": 229
+    },
+    {
+      "path": "understanding/ordinary_reflection_producer_source_registry.json",
+      "hash_receipt_and_count_match": true,
+      "files": 28,
+      "declarations": 152
+    },
+    {
+      "path": "understanding/individual_rotation_producer_source_registry.json",
+      "hash_receipt_and_count_match": true,
+      "files": 25,
+      "declarations": 131
+    },
+    {
+      "path": "understanding/relativistic_spectral_support_source_registry.json",
+      "hash_receipt_and_count_match": true,
+      "files": 28,
+      "declarations": 318
+    }
+  ],
+  "added_units": [
+    "understanding/weighted_inverse_producer_derivation.md",
+    "understanding/ordinary_reflection_producer_derivation.md",
+    "understanding/individual_rotation_producer_derivation.md",
+    "understanding/relativistic_spectral_support_derivation.md"
+  ],
+  "excluded_units": [
+    "understanding/physical_centered_budget_derivation.md",
+    "understanding/relativistic_covariance_producer_derivation.md",
+    "understanding/relativistic_full_tube_derivation.md"
+  ],
+  "readme_links": {
+    "local_occurrences": 50,
+    "distinct_local_targets": 49,
+    "repeated_targets": {
+      "source_identity_and_acceptance.md": 2
+    },
+    "broken_targets": []
+  },
+  "frozen_replay_snapshot": {
+    "path": "replay/bootstrap/status_1716.json",
+    "sha256": "aae4e368c7daa861c884c0fbb146b81da9be02c62ac3ba06bfe72f24a64c5f1a",
+    "observed_at_utc": "2026-11-25T17:16:45.242333+00:00",
+    "official_status": "running",
+    "fresh_completed_project_modules": 2943,
+    "fresh_completed_YM_modules": 2937,
+    "warning_lines": 60,
+    "error_lines": 0,
+    "workspace_available_bytes": 4123533312,
+    "tmpfs_available_bytes": 5225705472,
+    "mem_available_bytes": 7575015424,
+    "setup_cleanup_records": 2942,
+    "setup_cleanup_bytes": 7316695318,
+    "remaining_setup_inputs": 5,
+    "queues": {
+      "official_supplementary": {
+        "status": "waiting_for_official_all",
+        "command_count": 0
+      },
+      "original_inventory_and_signature": {
+        "status": "waiting_for_required_supplements",
+        "command_count": 0
+      }
+    },
+    "source_driver_and_threads_unchanged": true,
+    "proof_artifacts_deleted": false,
+    "limitation": "Passive, non-atomic observation; no endpoint pass or ETA."
+  },
+  "retained_spectral_review_snapshot": {
+    "path": "replay/bootstrap/status_1646.json",
+    "sha256": "9163c604d63ad9efe4245a15257684b5b4d96dcd5ea5ffeaefb312a15545efff",
+    "reason": "The frozen spectral-support review links this separate earlier observation."
+  },
+  "project_source_closure": {
+    "path": "replay/bootstrap/source_closure_progress_1420.json",
+    "sha256": "9e2ce26971b7de96d937fe7e86f7570286ee67033c0db427fd25946178239202",
+    "project_modules": 9470,
+    "YM_modules": 9457,
+    "external_packages_included": false,
+    "module_list_sha256": "2d40fcbaa89c780c750b9244b8aaafa3a5618ad22cb76db67e84440f1984b52e"
+  },
+  "passively_read_official_receipt": {
+    "path": "replay/official_all_elan/result.json",
+    "sha256": "6540c6b37dfc66b96ede8266faaa03353a14d29599cb557411415fd6f254d4ec",
+    "status": "running",
+    "completed_commands": [
+      "dependency-cache"
+    ],
+    "current_command": {
+      "name": "submission-build",
+      "command": [
+        "/workspace/scratch/6d835fcd6675/ym-replay/elan/bin/lake",
+        "build",
+        "WilsonReference",
+        "WilsonConstruction"
+      ],
+      "cwd": "/workspace/scratch/6d835fcd6675/ym-replay/openai-20261028/submission",
+      "started_utc": "2026-11-25T11:32:14.455557+00:00"
+    },
+    "dependency_revisions": 9
+  },
+  "supplement_receipts": [
+    {
+      "path": "replay/official_supplementary/result.json",
+      "sha256": "3cecf63c919da54581583928fd72d6256248a11e61bde875910277b4313a199b",
+      "status": "waiting_for_official_all",
+      "issued_commands": 0
+    },
+    {
+      "path": "replay/original_inventory_and_signature/result.json",
+      "sha256": "50f3b0dc5c8dd515e8f61d61bc7bed7130a9f894510fca3260bc03f10cd23c2e",
+      "status": "waiting_for_required_supplements",
+      "issued_commands": 0
+    }
+  ],
+  "coordination_check": {
+    "command": "python3 -I -B coordination/manage.py check",
+    "exit_code": 0,
+    "output": "Coordination check passed: 18 tasks, 8 PR snapshots, pinned assessment intact. No scientific proof certification."
+  },
+  "scope_checks": {
+    "four_new_note_summaries_match_distinct_reviews": true,
+    "actual_Grill_supplier_distinguished_from_earlier_conditional_Furnace": true,
+    "full_original_fields_and_words_retained_in_summaries": true,
+    "source_review_lexical_check_and_formal_replay_kept_separate": true,
+    "no_mass_gap_or_complete_reproduction_claim": true,
+    "pending_official_gates_explicit": true
+  },
+  "lean_commands_run_by_this_review": 0,
+  "entrypoints_edited": false,
+  "official_sources_or_replay_settings_edited": false,
+  "mathematical_reviews_repeated_for_integration": false,
+  "source_registry_checkers_rerun_for_integration": false,
+  "remote_Git_history_authenticated": false,
+  "failures": []
+}

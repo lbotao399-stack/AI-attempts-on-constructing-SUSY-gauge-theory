@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "author_replay_executed_independently": true,
+  "author_files_modified": false,
+  "generated_files_identical": [
+    "compiled_period6.json",
+    "physical_compiler_certificate.json"
+  ],
+  "command": "python3 -I -B verify_physical_compiler.py",
+  "physical_Wilson_Haar_integral_executed": false,
+  "physical_root_certified": false,
+  "elapsed_seconds": "24.808"
+}

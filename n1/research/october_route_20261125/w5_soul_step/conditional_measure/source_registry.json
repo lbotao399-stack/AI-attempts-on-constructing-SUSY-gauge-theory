@@ -1,0 +1,999 @@
+{
+  "schema_version": 1,
+  "task": "october-route-w5-soul-step / Issue119 continuation",
+  "human_operator": "Li Botao",
+  "author": "ChatGPT, GPT-6 Astra Pro, coordinating agent",
+  "input_main": "8a3955f7e378c1e7779e4e9123f4a83a8ce63e84",
+  "october_source_read_scope": "Listed source declarations and their relevant proofs inspected; no fresh Lean build or physical invoice certification. Archive files match their immutable Git blobs. Historical byte matches are asserted only for files in the inherited W5 manifest.",
+  "original_submission": {
+    "repository": "yang-mills-group/YM",
+    "commit": "b379615f559643d30b49fb2e05e1efb83d755fc8",
+    "prefix": "submissions/openai-20261028/submission/"
+  },
+  "october_sources": [
+    {
+      "repository": "yang-mills-group/OpenAI-YM-20261028",
+      "commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+      "path": "YM/RG/Block.lean",
+      "git_blob_sha": "b5b53828c5fb3fe94e1a69a4b0a24625371290ad",
+      "sha256": "f6c75b9e072cf30c89a7a5974d62584d37e429cc575f0c2203dea0a6a7a3c341",
+      "anchors": [
+        {
+          "name": "likelihood",
+          "token_lines": [
+            49,
+            72,
+            105,
+            106,
+            107,
+            114,
+            123,
+            166,
+            180,
+            181,
+            188,
+            189
+          ]
+        },
+        {
+          "name": "prediction",
+          "token_lines": [
+            44,
+            72,
+            100,
+            101,
+            172,
+            173,
+            174,
+            176,
+            178,
+            189,
+            195
+          ]
+        },
+        {
+          "name": "penaltyWeight",
+          "token_lines": [
+            53,
+            55,
+            56,
+            58,
+            61,
+            62,
+            63,
+            65,
+            69,
+            139,
+            148,
+            150,
+            154
+          ]
+        },
+        {
+          "name": "penaltyZ",
+          "token_lines": [
+            58,
+            60,
+            69,
+            148,
+            151,
+            153,
+            168
+          ]
+        },
+        {
+          "name": "noise",
+          "token_lines": [
+            68,
+            72,
+            138,
+            139,
+            142,
+            143,
+            146,
+            147,
+            152,
+            176,
+            177,
+            179,
+            185,
+            195,
+            200,
+            201
+          ]
+        },
+        {
+          "name": "density",
+          "token_lines": [
+            9,
+            71,
+            79,
+            159,
+            160,
+            161,
+            162,
+            163,
+            165,
+            170,
+            171,
+            184,
+            192,
+            193,
+            197,
+            198,
+            204,
+            205,
+            206,
+            207,
+            208
+          ]
+        },
+        {
+          "name": "chosen",
+          "token_lines": [
+            123,
+            190,
+            200
+          ]
+        },
+        {
+          "name": "isKernel",
+          "token_lines": [
+            203
+          ]
+        }
+      ],
+      "immutable_url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/RG/Block.lean",
+      "historical_manifest_match": "archive commit verified; historical manifest not asserted"
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-YM-20261028",
+      "commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+      "path": "YM/RG/History.lean",
+      "git_blob_sha": "33365810cb4e12dac569e2e3b8d5436268614c0f",
+      "sha256": "ab604669cec205cd92020d34e4e672417ab40a0f484621067803548ba7bf81f6",
+      "anchors": [
+        {
+          "name": "Calendar",
+          "token_lines": [
+            64,
+            74,
+            75,
+            129,
+            132,
+            152
+          ]
+        },
+        {
+          "name": "Fits",
+          "token_lines": [
+            94,
+            97,
+            133
+          ]
+        },
+        {
+          "name": "op",
+          "token_lines": [
+            27,
+            36,
+            40,
+            41,
+            79,
+            86,
+            88,
+            97,
+            103,
+            110,
+            120,
+            121,
+            124,
+            125,
+            127,
+            128,
+            158,
+            159,
+            181,
+            185,
+            187,
+            189,
+            192,
+            195,
+            196,
+            197,
+            213,
+            217,
+            221,
+            222,
+            225,
+            226,
+            229,
+            234,
+            249
+          ]
+        },
+        {
+          "name": "Rep",
+          "token_lines": [
+            6,
+            165,
+            173,
+            174,
+            199,
+            206
+          ]
+        },
+        {
+          "name": "exponent",
+          "token_lines": [
+            149,
+            176,
+            179,
+            185,
+            189,
+            190,
+            196
+          ]
+        },
+        {
+          "name": "eval",
+          "token_lines": [
+            179,
+            195,
+            225,
+            237,
+            243
+          ]
+        },
+        {
+          "name": "Lawful",
+          "token_lines": [
+            164,
+            181,
+            185,
+            195,
+            216
+          ]
+        }
+      ],
+      "immutable_url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/RG/History.lean",
+      "historical_manifest_match": "archive commit verified; historical manifest not asserted"
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-YM-20261028",
+      "commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+      "path": "YM/RG/Masks.lean",
+      "git_blob_sha": "67be3989459e1cba1f9840ab4187c817b6738a4a",
+      "sha256": "4f2a9b761b1a170ec4527dad7c1cc0062c0385d871c8831c54e684a13ef87a5f",
+      "anchors": [
+        {
+          "name": "Healthy",
+          "token_lines": [
+            41,
+            53,
+            54,
+            55,
+            72,
+            75,
+            78,
+            158,
+            160,
+            165
+          ]
+        },
+        {
+          "name": "UsesFinal",
+          "token_lines": [
+            84,
+            108,
+            109
+          ]
+        },
+        {
+          "name": "inspected",
+          "token_lines": [
+            88,
+            91,
+            109
+          ]
+        },
+        {
+          "name": "leftDerivs",
+          "token_lines": [
+            120,
+            123,
+            161,
+            166
+          ]
+        },
+        {
+          "name": "dirBound",
+          "token_lines": [
+            141,
+            166
+          ]
+        },
+        {
+          "name": "mass",
+          "token_lines": [
+            144,
+            146
+          ]
+        },
+        {
+          "name": "Regular",
+          "token_lines": [
+            12,
+            154
+          ]
+        },
+        {
+          "name": "supBounds",
+          "token_lines": [
+            164
+          ]
+        }
+      ],
+      "immutable_url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/RG/Masks.lean",
+      "historical_manifest_match": true
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-YM-20261028",
+      "commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+      "path": "YM/RG/Patch.lean",
+      "git_blob_sha": "1ba0ee683120d9355e9501b8139a31e8b8b752b8",
+      "sha256": "c85cca3ad0fe6c6394a1396f076121f38e254a45b1573126c9560d4c39577e2a",
+      "anchors": [
+        {
+          "name": "KernelChoices",
+          "token_lines": [
+            37,
+            109,
+            143,
+            148,
+            153,
+            171,
+            173,
+            177,
+            182
+          ]
+        },
+        {
+          "name": "radius",
+          "token_lines": [
+            51,
+            53,
+            65,
+            146
+          ]
+        },
+        {
+          "name": "frameMass",
+          "token_lines": [
+            148
+          ]
+        },
+        {
+          "name": "predictorMass",
+          "token_lines": [
+            177
+          ]
+        }
+      ],
+      "immutable_url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/RG/Patch.lean",
+      "historical_manifest_match": "archive commit verified; historical manifest not asserted"
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-YM-20261028",
+      "commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+      "path": "YM/Gauge/MatrixGroup.lean",
+      "git_blob_sha": "9db6c958d7502f354bb0562cec862ac6b7fd2364",
+      "sha256": "6f711c96a30764ead7e4ceced4fd76a18c3ee307879945699b5059f3361a59d8",
+      "anchors": [
+        {
+          "name": "price",
+          "token_lines": [
+            112,
+            117,
+            118,
+            129,
+            130,
+            141,
+            142,
+            157,
+            158,
+            160,
+            163,
+            167,
+            170,
+            173,
+            174,
+            175
+          ]
+        },
+        {
+          "name": "chord",
+          "token_lines": [
+            114,
+            115,
+            117,
+            118,
+            128,
+            130,
+            132,
+            134,
+            135,
+            142,
+            143,
+            144,
+            146,
+            153,
+            166,
+            167,
+            169,
+            170,
+            172,
+            174,
+            175
+          ]
+        }
+      ],
+      "immutable_url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Gauge/MatrixGroup.lean",
+      "historical_manifest_match": "archive commit verified; historical manifest not asserted"
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-YM-20261028",
+      "commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+      "path": "YM/Gauge/Colors.lean",
+      "git_blob_sha": "b220cc11047cb318a16a67eacc898ccb7763cc8f",
+      "sha256": "b908d8de3831e5bc9ba719d85304463c6c7387fba188c35b395944d487e5ab9c",
+      "anchors": [
+        {
+          "name": "colorMat",
+          "token_lines": [
+            64,
+            66,
+            68,
+            69,
+            72,
+            74,
+            75,
+            77,
+            78,
+            79,
+            82,
+            88,
+            91,
+            99,
+            103,
+            104,
+            106,
+            107,
+            110,
+            115,
+            120,
+            121,
+            124,
+            128,
+            132,
+            138,
+            152,
+            153,
+            154,
+            156,
+            157,
+            162,
+            170
+          ]
+        }
+      ],
+      "immutable_url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Gauge/Colors.lean",
+      "historical_manifest_match": "archive commit verified; historical manifest not asserted"
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-YM-20261028",
+      "commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+      "path": "YM/Lattice/Support.lean",
+      "git_blob_sha": "ece22c8bb6a0bcec62a91fdc99309a6c1613b696",
+      "sha256": "19e62f803b78e583503cab5c5074f1b2b883a5ef6e282eedee409b60eecc1cfe",
+      "anchors": [
+        {
+          "name": "coverNumber",
+          "token_lines": [
+            71,
+            73,
+            74
+          ]
+        }
+      ],
+      "immutable_url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Lattice/Support.lean",
+      "historical_manifest_match": true
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-YM-20261028",
+      "commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+      "path": "YM/Lattice/Path.lean",
+      "git_blob_sha": "291500b577e05471526c6ec9c517ebcab037e0f9",
+      "sha256": "6bc18bbce32d65bc47db4815c14a1b34d71cd080db62a1e1a460477db8aa4f89",
+      "anchors": [
+        {
+          "name": "LocalOn",
+          "token_lines": [
+            196,
+            201,
+            254,
+            255
+          ]
+        },
+        {
+          "name": "Agrees",
+          "token_lines": [
+            192,
+            197
+          ]
+        }
+      ],
+      "immutable_url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Lattice/Path.lean",
+      "historical_manifest_match": "archive commit verified; historical manifest not asserted"
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-YM-20261028",
+      "commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+      "path": "YM/Lattice/Scale.lean",
+      "git_blob_sha": "4efad799c5afc57f59cda001d6708a6f88de80df",
+      "sha256": "d395395835175af3aa44016340d78419345d5c92fcda42a1f6be7c8d11efd6b1",
+      "anchors": [
+        {
+          "name": "Schedule",
+          "token_lines": [
+            12,
+            28,
+            36,
+            37,
+            199
+          ]
+        },
+        {
+          "name": "block_large",
+          "token_lines": [
+            31,
+            64
+          ]
+        },
+        {
+          "name": "block_odd",
+          "token_lines": [
+            30,
+            58,
+            81,
+            96
+          ]
+        }
+      ],
+      "immutable_url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Lattice/Scale.lean",
+      "historical_manifest_match": "archive commit verified; historical manifest not asserted"
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-YM-20261028",
+      "commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Reach.lean",
+      "git_blob_sha": "ba17cc1ecd5b8425130d559bb2ce176816d1e82c",
+      "sha256": "daca21b3b7f171f9c858f8bbe7c74698621e665799c9d50d2c12b8d3d85f04b9",
+      "anchors": [
+        {
+          "name": "frames_agree",
+          "token_lines": [
+            73,
+            86,
+            87
+          ]
+        },
+        {
+          "name": "choices",
+          "token_lines": [
+            80
+          ]
+        }
+      ],
+      "immutable_url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Reach.lean",
+      "historical_manifest_match": "archive commit verified; historical manifest not asserted"
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-YM-20261028",
+      "commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Issue.lean",
+      "git_blob_sha": "57db92d25ccd61b2dffc19ffe46482048f269e44",
+      "sha256": "12e1ad73885c95ecd62f5392c209de6b546a94fdfc38445ef1801e301d6abe36",
+      "anchors": [
+        {
+          "name": "GrantBodies",
+          "token_lines": [
+            51,
+            76,
+            98,
+            145
+          ]
+        },
+        {
+          "name": "Invoices",
+          "token_lines": [
+            73,
+            99
+          ]
+        },
+        {
+          "name": "issue",
+          "token_lines": [
+            94
+          ]
+        }
+      ],
+      "immutable_url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Issue.lean",
+      "historical_manifest_match": true
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-YM-20261028",
+      "commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Intake.lean",
+      "git_blob_sha": "27f30ba000f0f37f95c7f236195ef21decef3ea7",
+      "sha256": "57028686dfb6e0d194c92d99504040dbdb536b9ec655eb08939653b9e517bdc6",
+      "anchors": [
+        {
+          "name": "Intake",
+          "token_lines": [
+            42,
+            51,
+            54,
+            57,
+            60,
+            75
+          ]
+        }
+      ],
+      "immutable_url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Intake.lean",
+      "historical_manifest_match": "archive commit verified; historical manifest not asserted"
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-YM-20261028",
+      "commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/ResponsePrice.lean",
+      "git_blob_sha": "3b73c15ea704fdbe8c2e28b625a5c5ab3c6e39c7",
+      "sha256": "c54e349f22ec3c4d61026e53fbce69259701875772e03c4f15fa1f5532a415c4",
+      "anchors": [
+        {
+          "name": "dice",
+          "token_lines": [
+            31,
+            32,
+            69,
+            94
+          ]
+        },
+        {
+          "name": "catastrophe",
+          "token_lines": [
+            28,
+            36,
+            69,
+            94
+          ]
+        },
+        {
+          "name": "alarm_bills",
+          "token_lines": [
+            65
+          ]
+        }
+      ],
+      "immutable_url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/ResponsePrice.lean",
+      "historical_manifest_match": "archive commit verified; historical manifest not asserted"
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-YM-20261028",
+      "commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Weaving.lean",
+      "git_blob_sha": "a0dbc3e45ded8a65f5ee6d1913da7247b6e719cf",
+      "sha256": "32e4ebd3ae58d2516b41e8ff717e2abc1f46ec0ad4de22751c169eb8941bd3c2",
+      "anchors": [
+        {
+          "name": "statements",
+          "token_lines": [
+            101
+          ]
+        }
+      ],
+      "immutable_url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Weaving.lean",
+      "historical_manifest_match": "archive commit verified; historical manifest not asserted"
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-YM-20261028",
+      "commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Splay.lean",
+      "git_blob_sha": "36e16fc030c9df18444500456e0fe77f8636ea8e",
+      "sha256": "d922eacf2fa056faa29a4ac8916b4fb62b7509ed3d3e2a77dd25119c62a72460",
+      "anchors": [
+        {
+          "name": "crewsC",
+          "token_lines": [
+            30
+          ]
+        }
+      ],
+      "immutable_url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Splay.lean",
+      "historical_manifest_match": "archive commit verified; historical manifest not asserted"
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-YM-20261028",
+      "commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Tax.lean",
+      "git_blob_sha": "d8db2ed40ad128c6eb4ca43e6e72eba27a18b240",
+      "sha256": "440f59b3f4b32aebabc6a5168b9970300aa09fab61cf82c75f8e4282973f6b60",
+      "anchors": [
+        {
+          "name": "density",
+          "token_lines": [
+            35,
+            37,
+            77,
+            141,
+            142
+          ]
+        }
+      ],
+      "immutable_url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Tax.lean",
+      "historical_manifest_match": "archive commit verified; historical manifest not asserted"
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-YM-20261028",
+      "commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Alert.lean",
+      "git_blob_sha": "6ff277ff7c45830e058f40e48591e489c3436c41",
+      "sha256": "9c5a854c6e53506a1529ff91c242623510da26bfd8dc29a599aefc91d77810a9",
+      "anchors": [
+        {
+          "name": "sigh",
+          "token_lines": [
+            46
+          ]
+        }
+      ],
+      "immutable_url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Alert.lean",
+      "historical_manifest_match": "archive commit verified; historical manifest not asserted"
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-YM-20261028",
+      "commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Tropolis.lean",
+      "git_blob_sha": "91a52f22207c5de726d84bade4b5b963b469f2e5",
+      "sha256": "3ee9c9fe67613695326b619264545831f78595bc19e490825b3142ae5772515e",
+      "anchors": [
+        {
+          "name": "slab",
+          "token_lines": [
+            66,
+            82
+          ]
+        },
+        {
+          "name": "transition",
+          "token_lines": [
+            72
+          ]
+        }
+      ],
+      "immutable_url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Tropolis.lean",
+      "historical_manifest_match": "archive commit verified; historical manifest not asserted"
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-YM-20261028",
+      "commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Batch.lean",
+      "git_blob_sha": "9acb93d54542630672a76dd64c70c5291ccfdca6",
+      "sha256": "2377965f5dc2e52c83a82eb157d58bae836424dc137940951b1026a3551b6aa3",
+      "anchors": [
+        {
+          "name": "circulates",
+          "token_lines": [
+            99
+          ]
+        }
+      ],
+      "immutable_url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Batch.lean",
+      "historical_manifest_match": true
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-YM-20261028",
+      "commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+      "path": "YM/Push/ABSOLUTE_SUMS/Delay.lean",
+      "git_blob_sha": "7cbb8771a6764aabc5f9b54788b69877b59027ff",
+      "sha256": "d56f1e451af24d1fa444b1f8fd2bd5aca458088821960cd43ab7294c15d236a9",
+      "anchors": [
+        {
+          "name": "fineMonitor",
+          "token_lines": [
+            24,
+            28,
+            32,
+            45,
+            47,
+            75,
+            104,
+            107,
+            169,
+            222,
+            225,
+            227
+          ]
+        },
+        {
+          "name": "monitor_pays",
+          "token_lines": [
+            74,
+            106
+          ]
+        }
+      ],
+      "immutable_url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Push/ABSOLUTE_SUMS/Delay.lean",
+      "historical_manifest_match": "archive commit verified; historical manifest not asserted"
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-YM-20261028",
+      "commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+      "path": "YM/Pressure/Seeds.lean",
+      "git_blob_sha": "bc8fb0f106d0db6c7222e2e492f7a4faeb77de4d",
+      "sha256": "ac93d1b5bfb48b696700dd199cbf525c6a25b3db2ae806a19d6ade203b1c69c3",
+      "anchors": [
+        {
+          "name": "radiusB",
+          "token_lines": [
+            22,
+            52,
+            54,
+            57,
+            58,
+            60,
+            61,
+            62,
+            63,
+            73,
+            77,
+            116,
+            178
+          ]
+        }
+      ],
+      "immutable_url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Pressure/Seeds.lean",
+      "historical_manifest_match": "archive commit verified; historical manifest not asserted"
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-YM-20261028",
+      "commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Numerics.lean",
+      "git_blob_sha": "79555072c02b1b3f8791ed28f5b3fcb28eb671cf",
+      "sha256": "81eef9c85ca9b939a52b5edff90ce3890c2a943d348b27cffe68c467681034c6",
+      "anchors": [
+        {
+          "name": "monitor_cutoff",
+          "token_lines": [
+            121
+          ]
+        }
+      ],
+      "immutable_url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Numerics.lean",
+      "historical_manifest_match": "archive commit verified; historical manifest not asserted"
+    }
+  ],
+  "related_project_sources": [
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "8a3955f7e378c1e7779e4e9123f4a83a8ce63e84",
+      "path": "n1/research/october_route_20261125/w5_soul_step/gauge/complete_grassmann_cluster_bounds.md",
+      "git_blob_sha": "f108388de21c0fa1cf7688ce0e691f41c31aa36f",
+      "sha256": "f36bb29479378e8fd97a854d7270c796edd9f5a99eb799aef70e3b2b1e2eed1a",
+      "scope": "Inherited whole-algebra, ordered jets, native support conversions and missing actual supplier (41).",
+      "immutable_url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8a3955f7e378c1e7779e4e9123f4a83a8ce63e84/n1/research/october_route_20261125/w5_soul_step/gauge/complete_grassmann_cluster_bounds.md",
+      "remote_tree_blob_verified": true
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "8a3955f7e378c1e7779e4e9123f4a83a8ce63e84",
+      "path": "n1/research/october_route_20261125/w5_soul_step/fermion/connected_majorana_log.md",
+      "git_blob_sha": "af77280d8d0ade43317527efff910db81137d688",
+      "sha256": "9f2e4bc0e446621ded14bdb0c104daba9cfed36add88636a797a58912ec342c4",
+      "scope": "Inherited connected logarithm under its complete covariance and interaction hypotheses.",
+      "immutable_url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8a3955f7e378c1e7779e4e9123f4a83a8ce63e84/n1/research/october_route_20261125/w5_soul_step/fermion/connected_majorana_log.md",
+      "remote_tree_blob_verified": true
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "8a3955f7e378c1e7779e4e9123f4a83a8ce63e84",
+      "path": "n1/research/october_route_20261125/w5_soul_step/review/free_reference_bridge.md",
+      "git_blob_sha": "96e4f88f2e2c52479e133e58e20f41558b168fe1",
+      "sha256": "d9511c1f2c49e1ae20aa59ac51476defd64f2c28953878870459875be41be0ab",
+      "scope": "Inherited free Dirac spatial contraction; not a curved or conditional-measure result.",
+      "immutable_url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8a3955f7e378c1e7779e4e9123f4a83a8ce63e84/n1/research/october_route_20261125/w5_soul_step/review/free_reference_bridge.md",
+      "remote_tree_blob_verified": true
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "8a3955f7e378c1e7779e4e9123f4a83a8ce63e84",
+      "path": "n1/research/october_route_20261125/w5_soul_step/review/october_kernel_positivity.md",
+      "git_blob_sha": "f22a60237ec92e9b301f1b787cf8e20698ebbf99",
+      "sha256": "4e385e4f251c80f460647561b68102a22275fd9851a5bdf5b0aea53229e2a51c",
+      "scope": "Inherited actual kernel positivity with its original volume-dependent envelope.",
+      "immutable_url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8a3955f7e378c1e7779e4e9123f4a83a8ce63e84/n1/research/october_route_20261125/w5_soul_step/review/october_kernel_positivity.md",
+      "remote_tree_blob_verified": true
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4",
+      "path": "n1/research/october_route_20261125/w2_fermion_block/uniform_block/gap_decay_and_calendar.md",
+      "git_blob_sha": "63ea5adf6a056187cce8ae06a28c12813acff48f",
+      "sha256": "3e637b025372a704c6f29517ce875401db1a516b51efa5c8ec4d7ffb8064af4d",
+      "scope": "Bare compact gap and inverse decay; not later effective-input closure.",
+      "immutable_url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/72cd7b4a952082f23555239bfa7ea9eef3b4bca4/n1/research/october_route_20261125/w2_fermion_block/uniform_block/gap_decay_and_calendar.md",
+      "remote_tree_blob_verified": true
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4",
+      "path": "n1/research/october_route_20261125/w2_fermion_block/body_soul/reality_and_complete_sources.md",
+      "git_blob_sha": "46b114f10f44bcd16871c29b5e9f96cf2acb7509",
+      "sha256": "b12738fbca78d784087708e88d9cc42a858c8834e2f19ca8918cc2ca5fa37439",
+      "scope": "Quaternionic reality, oriented Pfaffian and complete physical source identity.",
+      "immutable_url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/72cd7b4a952082f23555239bfa7ea9eef3b4bca4/n1/research/october_route_20261125/w2_fermion_block/body_soul/reality_and_complete_sources.md",
+      "remote_tree_blob_verified": true
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4",
+      "path": "n1/research/october_route_20261125/w2_fermion_block/determinant_rep/connected_far_determinant.md",
+      "git_blob_sha": "2237933040d4873dd00d1b587eb9ef4227d3ed0a",
+      "sha256": "f5cc09eed16fd51ddfd501ac4ee2f04a41b09dc05eb612e5f83dac8aa2c86545",
+      "scope": "Closed-word collars and literal October support prices.",
+      "immutable_url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/72cd7b4a952082f23555239bfa7ea9eef3b4bca4/n1/research/october_route_20261125/w2_fermion_block/determinant_rep/connected_far_determinant.md",
+      "remote_tree_blob_verified": true
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4",
+      "path": "n1/research/october_route_20261125/w2_fermion_block/composition_and_normalization.md",
+      "git_blob_sha": "4585f4e80ab336a51bb0b718da561bca852b6c7f",
+      "sha256": "3b48179a36237f2b1cafa6106290f974ee21d8eddc67c1c5de5dd2e3327e42b3",
+      "scope": "Composed raw-block matrix contact differs from direct ratio-L contact.",
+      "immutable_url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/72cd7b4a952082f23555239bfa7ea9eef3b4bca4/n1/research/october_route_20261125/w2_fermion_block/composition_and_normalization.md",
+      "remote_tree_blob_verified": true
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "8a3955f7e378c1e7779e4e9123f4a83a8ce63e84",
+      "path": "n1/milestones/ledger.json",
+      "git_blob_sha": "e4de9bd123cb27b6aa89fdc5f597a5df0b913d74",
+      "sha256": "79a312a4e18ad644d04fbc11f65fcf5c9cbecb44c9f1b7d031d22304ad8a51a7",
+      "scope": "Unchanged complete acceptance statements and route records.",
+      "immutable_url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8a3955f7e378c1e7779e4e9123f4a83a8ce63e84/n1/milestones/ledger.json",
+      "remote_tree_blob_verified": true
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "17afe8b9a789252b287ff4faab11af546ad16052",
+      "path": "n1/research/october_recovery_20261125/15_majorana_block.md",
+      "git_blob_sha": "e1a695158d0d8dc34b9537e7fa439afc77c68f79",
+      "sha256": "e22e2acfead29bab1f5a9aa0145ccd5cd23510dc827d647228435cd5062a02f1",
+      "scope": "Inherited general-ratio raw block and literal Rep compatibility requirements.",
+      "immutable_url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/17afe8b9a789252b287ff4faab11af546ad16052/n1/research/october_recovery_20261125/15_majorana_block.md",
+      "remote_tree_blob_verified": true
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "17afe8b9a789252b287ff4faab11af546ad16052",
+      "path": "n1/research/october_recovery_20261125/16_determinant_in_rep.md",
+      "git_blob_sha": "3ee91c103f89c9590d418ac0e369bebe26ab8221",
+      "sha256": "cd94b5af669f04063b79cd0f26901c44d56224d0369d51c6ad71a409101338dc",
+      "scope": "Inherited general-ratio raw block and literal Rep compatibility requirements.",
+      "immutable_url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/17afe8b9a789252b287ff4faab11af546ad16052/n1/research/october_recovery_20261125/16_determinant_in_rep.md",
+      "remote_tree_blob_verified": true
+    }
+  ],
+  "physical_supplier_status": "Actual posterior calculus and bare preconditional suppliers proved at their displayed scope; W5 (41), full modified Rep/Intake, correlated source/score decay, actual calendar and interacting next-input closure remain open."
+}

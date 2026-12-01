@@ -1,0 +1,22 @@
+{
+  "ai_reviewer": "ChatGPT, GPT-6 Astra Pro; /root/quartic_full_space_review",
+  "all_level_gauge_frames_recovered_exactly": true,
+  "all_original_links_and_holonomies_kept": true,
+  "ancestor_factors_per_fine_link": {
+    "0": 0,
+    "1": 17496,
+    "2": 8748
+  },
+  "fine_forest_links": 6480,
+  "fine_links_checked": 26244,
+  "fine_right_endpoint_conjugation_checks": 26244,
+  "human_operator": "Li Botao",
+  "intermediate_forest_links": 80,
+  "intermediate_links_checked": 324,
+  "noncommuting_relative_links_used": true,
+  "scope": "Exact finite complete nested gauge-frame reconstruction; no integration or uniformity claim",
+  "script_sha256": "e9d7c9439843fe1cea8b626b06cbcdadb5ae5e15584254ef2d7edf636a4272ba",
+  "status": "passed",
+  "terminal_field_preserved_exactly": true,
+  "terminal_links_retained": 4
+}

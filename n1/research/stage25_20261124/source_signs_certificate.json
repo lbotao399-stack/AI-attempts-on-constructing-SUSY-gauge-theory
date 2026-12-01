@@ -1,0 +1,17 @@
+{
+  "one_mode_bar_sign": "positive creation map",
+  "one_mode_psi_sign": "positive annihilation map",
+  "antiperiodic_results": [
+    {
+      "complex_modes_per_slice": 1,
+      "time_slices": 3,
+      "all_monomials_checked": 64
+    },
+    {
+      "complex_modes_per_slice": 2,
+      "time_slices": 2,
+      "all_monomials_checked": 256
+    }
+  ],
+  "passed": true
+}

@@ -1,0 +1,175 @@
+{
+  "reviewer": "ChatGPT GPT-6 Astra Pro /root/cliff_task_audit",
+  "human_operator": "Li Botao",
+  "attribution": "Distinct internal AI reviewer, same model family; no external human or Lean verification.",
+  "recorded_at_utc": "2026-11-25T17:18:41.912112+00:00",
+  "task": "cliff40-18",
+  "issue": 152,
+  "main_input": "8a3955f7e378c1e7779e4e9123f4a83a8ce63e84",
+  "command": "python3 -I -B n1/research/cliff40_20261126/18/verify_terminal_normalization.py --check",
+  "cwd_at_execution": "/workspace/scratch/7841cc900817/repo",
+  "exit_code": 0,
+  "python": "3.12.14",
+  "sympy": "1.14.0",
+  "result": {
+    "status": "PASS",
+    "frozen_certificate_byte_equality": true,
+    "frozen_complete_coefficient_byte_equality": true,
+    "stored_complete_coefficients": 49152,
+    "actual_4pow4_zero_mode_entries": 24576,
+    "complete_exterior_minor_identities": 24576,
+    "even_minor_bounds": 12288,
+    "normalized_source_contact_coefficients": 20480,
+    "negative_controls": 5,
+    "signed_mass_constants_checked": 3
+  },
+  "reviewed_files": [
+    {
+      "path": "n1/research/cliff40_20261126/18/CONTINUE.md",
+      "bytes": 3488,
+      "sha256": "60f8b5c0ad8fcbc3ff5bdcf3b8913a179888107a9f0e66512cbbf4ecf2eada8d",
+      "git_blob_sha1": "11e72f8cb7056d967f6b542d58c22d489a68ae0f"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/18/README.md",
+      "bytes": 4962,
+      "sha256": "5c02b700f94f1432c3e4ad5b8d9d94f44a2444a8785500cc69b8e2aa3fa07ccf",
+      "git_blob_sha1": "d82c95058f652d7a61364b7c9a313c3184f31e38"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/18/source_registry.json",
+      "bytes": 5251,
+      "sha256": "128360c047717b12d90501e7453013350f04421d7496621ebd7f7a04995c35ac",
+      "git_blob_sha1": "5ed8784ac6e408ca7cb01bc696d1e7c2139077a3"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/18/terminal_certificate.json",
+      "bytes": 5549,
+      "sha256": "05d4f0ed99df01d1d89be36c628cf3f558455d77a21dcf4affe8bd50b841e045",
+      "git_blob_sha1": "b0a7318552baaf00f9bb9883f108e339114b20f1"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/18/terminal_coefficients.json",
+      "bytes": 203590,
+      "sha256": "6df194f9bace55525ecfd6273d8398eb9584fc649cdfc2b530bafce26a6cf8d9",
+      "git_blob_sha1": "ae9037d88ce2d9d3cce356adb52e1ae94b7e5d25"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/18/terminal_normalization.md",
+      "bytes": 27859,
+      "sha256": "85f85b49cf692c1b3ffc51764965c8616eb4077dd72208ab6480814ec7da7ce0",
+      "git_blob_sha1": "9161d3b8ebb97ffdafbab9d0b87d79714b812202"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/18/verify_terminal_normalization.py",
+      "bytes": 16674,
+      "sha256": "616528eae217d47866e976bbb5ed60d95c06145b95236f72ac8106b8171a75b6",
+      "git_blob_sha1": "e75a4807832ed764d4530547c4b91bcc96b2a691"
+    }
+  ],
+  "source_matches": [
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "ref": "6214ef4bd12e1bfae8d15e0c5611489f4ca7ee4f",
+      "path": "n1/research/october_route_20261125/w4_fermion_rg_map/free/free_invariant_family.md",
+      "matched": true,
+      "bytes": 17534,
+      "sha256": "7a056952a99fd13145af35b82d5aa468bd80ee69598a092e9a1db077ad959237",
+      "git_blob_sha1": "90f291c7c02118caeefe61dd9f6e2abd41f908fa"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "ref": "8014eea95b68db9e201be6f1b2e8929e86e68a15",
+      "path": "n1/research/october_route_20261125/w5_soul_step/review/free_reference_bridge.md",
+      "matched": true,
+      "bytes": 21309,
+      "sha256": "d9511c1f2c49e1ae20aa59ac51476defd64f2c28953878870459875be41be0ab",
+      "git_blob_sha1": "96e4f88f2e2c52479e133e58e20f41558b168fe1"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "ref": "8014eea95b68db9e201be6f1b2e8929e86e68a15",
+      "path": "n1/research/october_route_20261125/w5_soul_step/fermion/connected_majorana_log.md",
+      "matched": true,
+      "bytes": 30301,
+      "sha256": "9f2e4bc0e446621ded14bdb0c104daba9cfed36add88636a797a58912ec342c4",
+      "git_blob_sha1": "af77280d8d0ade43317527efff910db81137d688"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "ref": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4",
+      "path": "n1/research/october_route_20261125/w2_fermion_block/body_soul/reality_and_complete_sources.md",
+      "matched": true,
+      "bytes": 13920,
+      "sha256": "b12738fbca78d784087708e88d9cc42a858c8834e2f19ca8918cc2ca5fa37439",
+      "git_blob_sha1": "46b114f10f44bcd16871c29b5e9f96cf2acb7509"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "ref": "8a3955f7e378c1e7779e4e9123f4a83a8ce63e84",
+      "path": "n1/research/stage45_curved_20261124/mass/wilson_mass_normalization.md",
+      "matched": true,
+      "bytes": 9511,
+      "sha256": "89bee8ace296063319cd807623e1bc6b8660e6a94cd988baa5f1a67ae5eb0e9c",
+      "git_blob_sha1": "4ee9b8002ebc3b729d54cf3f2a25879079a0f901"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "ref": "8a3955f7e378c1e7779e4e9123f4a83a8ce63e84",
+      "path": "n1/research/stage30_20261124/wilson/axial_mass/thermal_mass_endpoint.md",
+      "matched": true,
+      "bytes": 12322,
+      "sha256": "ca268e23a6f5322ccfba1a14e022572c14a73d2da77b2274ff98a548f9bb32e9",
+      "git_blob_sha1": "14dc55340136eef63fb2fbaab020697ac6f6c223"
+    },
+    {
+      "repository": "yang-mills-group/YM",
+      "ref": "b379615f559643d30b49fb2e05e1efb83d755fc8",
+      "path": "submissions/openai-20261028/submission/YM/Lattice/Scale.lean",
+      "matched": true,
+      "bytes": 7658,
+      "sha256": "d395395835175af3aa44016340d78419345d5c92fcda42a1f6be7c8d11efd6b1",
+      "git_blob_sha1": "4efad799c5afc57f59cda001d6708a6f88de80df"
+    }
+  ],
+  "decision": "ACCEPT_BOUNDED_TASK_RESULT",
+  "milestone_status": "Full C15 and C18 remain open; task acceptance does not prove actual interacting-history admission.",
+  "wilson_majorana_score": 40,
+  "review_file_sha256": "06c3ca51fc249cff6c1fba931029846217f5854db43eaeddbf45c946ff537bd3",
+  "publication_markup_correction": {
+    "scope": "One literal carriage return in equation (10) replaced by LaTeX mathrm{in}; certificate changes only proof_sha256. Mathematical statement, verifier, and complete coefficient table unchanged.",
+    "exact_reconstruction_of_previous_proof_and_certificate_verified": true,
+    "final_replay_exit_code": 0,
+    "final_replay_status": "PASS",
+    "changes": [
+      {
+        "before": {
+          "path": "n1/research/cliff40_20261126/18/terminal_certificate.json",
+          "bytes": 5549,
+          "sha256": "5252a121cd2a1bc12a8632272df75606c21cdec4c0992542b85792ff00b45b19",
+          "git_blob_sha1": "0f41ecb1102066ae0e9491eddede76baaa175f3f"
+        },
+        "after": {
+          "path": "n1/research/cliff40_20261126/18/terminal_certificate.json",
+          "bytes": 5549,
+          "sha256": "05d4f0ed99df01d1d89be36c628cf3f558455d77a21dcf4affe8bd50b841e045",
+          "git_blob_sha1": "b0a7318552baaf00f9bb9883f108e339114b20f1"
+        }
+      },
+      {
+        "before": {
+          "path": "n1/research/cliff40_20261126/18/terminal_normalization.md",
+          "bytes": 27855,
+          "sha256": "a5ecbf02c0b0f3fdbaf77620773f662750dd176680e1644a417cdb96a64d3857",
+          "git_blob_sha1": "886251adc1d08487d5b66cce5ddb18816c760102"
+        },
+        "after": {
+          "path": "n1/research/cliff40_20261126/18/terminal_normalization.md",
+          "bytes": 27859,
+          "sha256": "85f85b49cf692c1b3ffc51764965c8616eb4077dd72208ab6480814ec7da7ce0",
+          "git_blob_sha1": "9161d3b8ebb97ffdafbab9d0b87d79714b812202"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+test_archived_bound_receipt_with_endpoint_bytes_is_not_live (test_ym_execution_projection.ExecutionProjectionTests.test_archived_bound_receipt_with_endpoint_bytes_is_not_live) ... ok
+test_dated_progress_is_not_live (test_ym_execution_projection.ExecutionProjectionTests.test_dated_progress_is_not_live) ... ok
+test_stored_package_does_not_imply_deployment (test_ym_execution_projection.ExecutionProjectionTests.test_stored_package_does_not_imply_deployment) ... ok
+test_axiom_reports_independent_of_export_list (test_ym_endpoint_log_identity.EndpointLogTests.test_axiom_reports_independent_of_export_list) ... ok
+test_each_endpoint_without_invented_axiom_report (test_ym_endpoint_log_identity.EndpointLogTests.test_each_endpoint_without_invented_axiom_report) ... ok
+test_marker_must_follow_exports (test_ym_endpoint_log_identity.EndpointLogTests.test_marker_must_follow_exports) ... ok
+test_relabelled_module_with_wrong_theorem_rejected (test_ym_endpoint_log_identity.EndpointLogTests.test_relabelled_module_with_wrong_theorem_rejected) ... ok
+test_whole_log_splice_rejected (test_ym_endpoint_log_identity.EndpointLogTests.test_whole_log_splice_rejected) ... ok
+test_portable_pin_rejects_mutated_bytes (test_ym_exact_endpoint_manifest.EndpointManifestTests.test_portable_pin_rejects_mutated_bytes) ... ok
+test_source_map_and_partial_receipt_do_not_pass (test_ym_exact_endpoint_manifest.EndpointManifestTests.test_source_map_and_partial_receipt_do_not_pass) ... ok
+test_wrong_control_source_cannot_be_made_right_with_same_config (test_ym_exact_endpoint_manifest.EndpointManifestTests.test_wrong_control_source_cannot_be_made_right_with_same_config) ... ok
+test_bound_coverage_and_mutation (test_ym_replay_status_map.StatusMapTests.test_bound_coverage_and_mutation) ... ok
+test_rehashed_wrong_source_and_toolchain_cannot_pass (test_ym_replay_status_map.StatusMapTests.test_rehashed_wrong_source_and_toolchain_cannot_pass) ... ok
+test_unbound_candidate_has_no_final_credit (test_ym_replay_status_map.StatusMapTests.test_unbound_candidate_has_no_final_credit) ... ok
+test_wrong_result_binding (test_ym_replay_status_map.StatusMapTests.test_wrong_result_binding) ... ok
+test_kernel_marker_required (test_ym_replay_receipt.ReplayReceiptTests.test_kernel_marker_required) ... ok
+test_passing_three_endpoints (test_ym_replay_receipt.ReplayReceiptTests.test_passing_three_endpoints) ... ok
+test_reused_build_rejected (test_ym_replay_receipt.ReplayReceiptTests.test_reused_build_rejected) ... ok
+test_single_target_pass_is_incomplete (test_ym_replay_receipt.ReplayReceiptTests.test_single_target_pass_is_incomplete) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.032s
+
+OK
+77e679b601b1dabd331276e7224e68e9d4ee95d1f59dec71511baed6caf700cf  susy-upload/ym_endpoint_log_identity.py
+09e60ef6e679f7632063fe056dfb0e5c81e2c83f4c42cd9e10afc46a24b17851  susy-upload/test_ym_endpoint_log_identity.py
+b7653f7cf214f1693d572396f3125d7065f9196dcb0dd5bb6d50346cb991a22b  susy-upload/ym_exact_endpoint_manifest.py
+d9ecb25d97a51ce39724dc07400017125d658a0b
+{
+  "schema": "ym-execution-projection/v1",
+  "committee_commit": "b379615f559643d30b49fb2e05e1efb83d755fc8",
+  "stored_source": {
+    "state": "not_checked"
+  },
+  "deployed_source": {
+    "state": "not_evidenced",
+    "requires": "independent readback from actual owner run host"
+  },
+  "execution": {
+    "state": "historical_running_observation",
+    "live": "not_observed",
+    "receipt_sha256": "aae4e368c7daa861c884c0fbb146b81da9be02c62ac3ba06bfe72f24a64c5f1a",
+    "observed_at": "2026-11-25T17:16:45.242333+00:00",
+    "completed_project_modules": 2943
+  },
+  "result_evidence": "not_evidenced"
+}

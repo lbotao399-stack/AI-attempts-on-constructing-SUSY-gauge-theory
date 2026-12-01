@@ -1,0 +1,102 @@
+{
+  "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "base_commit": "a4d470c9c68d30df6db51bd42ad8749dffe54de9",
+  "task": "cliff40-16",
+  "issue": 150,
+  "route": "wilson_majorana",
+  "scope": "Explicit first canonical 81-path/forest law mass/coarse/source domain and normalized mixed response; no transfer to tagged October law.",
+  "sources": [
+    {
+      "id": "compact_inverse",
+      "commit": "dd8b8f0bfa02826bef7d94f874f9f5609e1be24b",
+      "path": "n1/research/stage40_followup_20261124/compact/global_compact_inverse_logarithm.md",
+      "git_blob_sha": "26922ad399eb3af3e6b6218646b56d5688234a32",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dd8b8f0bfa02826bef7d94f874f9f5609e1be24b/n1/research/stage40_followup_20261124/compact/global_compact_inverse_logarithm.md"
+    },
+    {
+      "id": "complete_sources",
+      "commit": "dd8b8f0bfa02826bef7d94f874f9f5609e1be24b",
+      "path": "n1/research/stage40_followup_20261124/compact/global_compact_sources_and_surgery.md",
+      "git_blob_sha": "e41927593f558cfb36b433cc26692d759b018342",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dd8b8f0bfa02826bef7d94f874f9f5609e1be24b/n1/research/stage40_followup_20261124/compact/global_compact_sources_and_surgery.md"
+    },
+    {
+      "id": "replica",
+      "commit": "dd8b8f0bfa02826bef7d94f874f9f5609e1be24b",
+      "path": "n1/research/stage40_followup_20261124/quartic/replica_swap_percolation.md",
+      "git_blob_sha": "c9db9cd7a42cb2d58c61f27532d07cdc54209645",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dd8b8f0bfa02826bef7d94f874f9f5609e1be24b/n1/research/stage40_followup_20261124/quartic/replica_swap_percolation.md"
+    },
+    {
+      "id": "actual_law",
+      "commit": "dd8b8f0bfa02826bef7d94f874f9f5609e1be24b",
+      "path": "n1/research/stage40_followup_20261124/quartic/finite_range_whitening_and_actual_law.md",
+      "git_blob_sha": "6acfb3b93f7eb81027cc1a3a44627203b7ce51e5",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dd8b8f0bfa02826bef7d94f874f9f5609e1be24b/n1/research/stage40_followup_20261124/quartic/finite_range_whitening_and_actual_law.md"
+    },
+    {
+      "id": "complete_quartic",
+      "commit": "dd8b8f0bfa02826bef7d94f874f9f5609e1be24b",
+      "path": "n1/research/stage40_followup_20261124/quartic/complete_compact_quartic.md",
+      "git_blob_sha": "c428aceae088a078e41fa41fa555a8aead83b132",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dd8b8f0bfa02826bef7d94f874f9f5609e1be24b/n1/research/stage40_followup_20261124/quartic/complete_compact_quartic.md"
+    },
+    {
+      "id": "mass_jets",
+      "commit": "ba1906d3a787dd9e1a6137e9a1fffe980f33e77b",
+      "path": "n1/research/cliff40_20261126/15/b08_trajectory/complete_source_mass_jets.md",
+      "git_blob_sha": "14ddee4801e9b11c5226dbef6ee916856d439765",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ba1906d3a787dd9e1a6137e9a1fffe980f33e77b/n1/research/cliff40_20261126/15/b08_trajectory/complete_source_mass_jets.md"
+    },
+    {
+      "id": "one_copy_log",
+      "commit": "a4d470c9c68d30df6db51bd42ad8749dffe54de9",
+      "path": "n1/research/stage40_followup_20261124/extraction/one_copy_connected_logarithm.md",
+      "git_blob_sha": "d1af7457d302e225f5ddbf2010da2d315fc14202",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a4d470c9c68d30df6db51bd42ad8749dffe54de9/n1/research/stage40_followup_20261124/extraction/one_copy_connected_logarithm.md"
+    },
+    {
+      "id": "one_copy_parameters",
+      "commit": "a4d470c9c68d30df6db51bd42ad8749dffe54de9",
+      "path": "n1/research/stage40_followup_20261124/quartic/one_copy_parameter_selection.md",
+      "git_blob_sha": "583aba028e232960196da86dc281e7c1a6c74dd0",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a4d470c9c68d30df6db51bd42ad8749dffe54de9/n1/research/stage40_followup_20261124/quartic/one_copy_parameter_selection.md"
+    },
+    {
+      "id": "coarse_response",
+      "commit": "a4d470c9c68d30df6db51bd42ad8749dffe54de9",
+      "path": "n1/research/stage40_followup_20261124/extraction/original_variable_coarse_response.md",
+      "git_blob_sha": "e6337105657d6c2ff1d58329535c3d97aaca9f5d",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a4d470c9c68d30df6db51bd42ad8749dffe54de9/n1/research/stage40_followup_20261124/extraction/original_variable_coarse_response.md"
+    },
+    {
+      "id": "reference_budget",
+      "commit": "a4d470c9c68d30df6db51bd42ad8749dffe54de9",
+      "path": "n1/research/stage40_connected_20261124/extraction/complete_reference_budget.md",
+      "git_blob_sha": "df080d3215284ae1e0144d6dcb069a76c1ad977f",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a4d470c9c68d30df6db51bd42ad8749dffe54de9/n1/research/stage40_connected_20261124/extraction/complete_reference_budget.md"
+    },
+    {
+      "id": "kernel_paths",
+      "commit": "a4d470c9c68d30df6db51bd42ad8749dffe54de9",
+      "path": "n1/research/stage40_connected_20261124/compact/compact_cycle_homotopy.md",
+      "git_blob_sha": "429570b79834236de30297935413da8b197e912a",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a4d470c9c68d30df6db51bd42ad8749dffe54de9/n1/research/stage40_connected_20261124/compact/compact_cycle_homotopy.md"
+    },
+    {
+      "id": "prior_interacting_ball",
+      "commit": "a4d470c9c68d30df6db51bd42ad8749dffe54de9",
+      "path": "n1/research/stage40_followup_20261124/extraction/global_compact_interaction_algebra.md",
+      "git_blob_sha": "71a2075f796c443a08c8cc71f704ff73daaaed13",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a4d470c9c68d30df6db51bd42ad8749dffe54de9/n1/research/stage40_followup_20261124/extraction/global_compact_interaction_algebra.md"
+    },
+    {
+      "id": "one_step_mass",
+      "commit": "dd8b8f0bfa02826bef7d94f874f9f5609e1be24b",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/mass_root/one_step_mass.md",
+      "git_blob_sha": "85e68972e77c939b29108a3137c704b42b267049",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dd8b8f0bfa02826bef7d94f874f9f5609e1be24b/n1/research/october_ym_majorana_20261124/wilson/mass_root/one_step_mass.md"
+    }
+  ],
+  "verification": "Git blobs fetched at immutable commits during authoring; internal independent mathematical review separate."
+}

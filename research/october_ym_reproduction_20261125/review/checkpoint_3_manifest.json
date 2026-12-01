@@ -1,0 +1,197 @@
+{
+  "status": "pass",
+  "claim": "Fifteen derivation hashes occur in their distinct review records; eleven lexical registry receipts pass. This is neither mathematical nor Lean certification.",
+  "formal_replay_status": "running",
+  "replay_snapshot_utc": "2026-11-25T12:57:51Z",
+  "replay_snapshot": {
+    "fresh_project_modules": 2194,
+    "fresh_YM_modules": 2188,
+    "source_errors": 0,
+    "warning_lines": 45,
+    "supplementary_Lean_commands": 0
+  },
+  "units": [
+    {
+      "path": "source_identity_and_acceptance.md",
+      "sha256": "916db033b5c2075f524d2c32ef0060338c34c2efae75a66a0c0aea9c22a66c4d",
+      "review": "review/source_identity_and_acceptance_review.md",
+      "review_sha256": "d12723c74996737ea68d8c292924d075f64c49daec7a3b32127e053f56f0a5d3"
+    },
+    {
+      "path": "foundational_derivations.md",
+      "sha256": "0c2f0b82492e6b4eb963841aa660dd88e13108db08f3e11a3334ce33860d226e",
+      "review": "review/foundational_review.md",
+      "review_sha256": "64f8ae7dba479bd22247d9a4332a334ca3a898b57c3968efada466a612a1d07e"
+    },
+    {
+      "path": "exact_blocking_derivation.md",
+      "sha256": "ea91f15fe46505df4c9ff57e66d987a215b68942af5f390cbad57107e5a3bd09",
+      "review": "review/exact_blocking_review.md",
+      "review_sha256": "ee1cc36249cc7786c68f977efdfc3d67ec54666eab74a5a6dc7efee7b4d65011"
+    },
+    {
+      "path": "understanding/pure_supplier_chain.md",
+      "sha256": "68e3c976070a7d83f159102c3fe3330a90a8efb888cb8c6f4ad1a52594940bb2",
+      "review": "review/pure_supplier_chain_review.md",
+      "review_sha256": "81125a90668e5cd43bc7b0a23355474a37abf6e2084e4db518c7366c1c76a087"
+    },
+    {
+      "path": "understanding/stationary_energy_derivation.md",
+      "sha256": "c08e0b5b54dd7d1886e3eb98717fec548c84ef96d4a49321d885b790a2d11891",
+      "review": "understanding/stationary_energy_source_review.md",
+      "review_sha256": "6fa3c03d51ce99acac6e61d12a5a7e5e6a0404e9d57969b44fea882c9f1bcea7"
+    },
+    {
+      "path": "understanding/coupling_reset_derivation.md",
+      "sha256": "6801fbaef7f9d398e18c8e1e689aa4a833d38b21b16241e3b5049a0d3784159d",
+      "review": "review/coupling_reset_review.md",
+      "review_sha256": "cb0a4244952f9999cb0aa415b69a586b82c1d7371f571fd4c1305975891e3cd7"
+    },
+    {
+      "path": "understanding/history_selection_and_running.md",
+      "sha256": "2bd2cf99b5379663e95ea9a93ac9bdee277f0d8a7c85c1543a3c290681689c7b",
+      "review": "review/history_selection_review.md",
+      "review_sha256": "53ad4de24d7e3e07d740f7b11ff61b8c48182b1e8d20776a41386b2c755bda7e"
+    },
+    {
+      "path": "understanding/connected_source_propagation_derivation.md",
+      "sha256": "4661b08ecb27fdf0ea71ad37da898eb1cc09e2e615b094ebff9f878fce2d1cc0",
+      "review": "review/connected_source_propagation_review.md",
+      "review_sha256": "9b7aea5d29c533a78a4f8e71b9b71acfac7eb65014da15156d486ce9204c13d6"
+    },
+    {
+      "path": "understanding/uv_cauchy_derivation.md",
+      "sha256": "236b63be3dccf1597325def3ad1284bc2e598985d5da3fa71e395a9ff0c0f34e",
+      "review": "review/uv_cauchy_review.md",
+      "review_sha256": "f8f990908a2edcc31dd9862bf1bfb6c547f0639299c177c697373febab2250e7"
+    },
+    {
+      "path": "understanding/scalar_os_derivation.md",
+      "sha256": "87898a62522c142a50c49efaf3be97da41230b9c097f9f52ac19cb3c077b4aee",
+      "review": "review/scalar_os_review.md",
+      "review_sha256": "d56f27b950732bc47df5295a930a54ca101c7734172b78d94264b440ca254007"
+    },
+    {
+      "path": "understanding/one_loop_coefficient_derivation.md",
+      "sha256": "9b7e505c6aedde1a924d63d8b72b526044f4c5fce23fc77a957b7fbf5e102484",
+      "review": "understanding/one_loop_coefficient_source_review.md",
+      "review_sha256": "44deffa25d0b9af0abd6957e61d49c590f748113e7d563a61598e5ddc7f6ca05"
+    },
+    {
+      "path": "understanding/one_loop_supplier_provenance.md",
+      "sha256": "d00641deef9a5c0c25e24b2167f69e6a68c4b8d689ab7f6c8910979f709a5323",
+      "review": "review/one_loop_supplier_review.md",
+      "review_sha256": "e634c9aa1abf6f0cf7b41825de006d9bd3fe205062c05451043cfdc1dca9d81c"
+    },
+    {
+      "path": "understanding/one_loop_uniform_remainder_derivation.md",
+      "sha256": "31b0ef7cb45b9819c050679735c762d71dc9e9e14826939e8014316d05ce6ae6",
+      "review": "review/one_loop_uniform_remainder_review.md",
+      "review_sha256": "2b6d31a84474043254854317c87a848100dee2355e382a8b32f73d7da34b953f"
+    },
+    {
+      "path": "understanding/large_field_packet_producer_derivation.md",
+      "sha256": "1199c4157b25dd41c31b2673ad43af3675f76191e672e3adb36051f92603f3ce",
+      "review": "understanding/large_field_packet_producer_source_review.md",
+      "review_sha256": "8a59822761f02f50d269aeb3cd915851a74149afd1f0abee4f55217d722148cd"
+    },
+    {
+      "path": "understanding/ordered_ir_extraction_derivation.md",
+      "sha256": "e51de1955086ee36b6f882390ce71d1145b7841d2f78220ae72f7fc1bd8331bb",
+      "review": "review/ordered_ir_extraction_review.md",
+      "review_sha256": "c27b1d267661f08a2c6cb46e719bb805232954b2f690ce589168224292afae0f"
+    }
+  ],
+  "registries": [
+    {
+      "path": "understanding/connected_source_registry.json",
+      "sha256": "e8562b81d71d300927e21fd5379ff1f4833418b6f212b8004b353f52c26e1528",
+      "check": "understanding/connected_source_registry_check.json",
+      "check_sha256": "bec05068338dc1c2a3bdd22c8a438a8cd3a906b4c2db9d0ce3f5e64cc17214a6",
+      "files": 45,
+      "declarations": 262
+    },
+    {
+      "path": "understanding/history_source_registry.json",
+      "sha256": "2e0e4608ae17edf1a2dcc9893ea52e75ade5884aa08ee60df8bffbe877e9a8c1",
+      "check": "understanding/history_source_registry_check.json",
+      "check_sha256": "a0f51b0353ae76caad74bdbe1fbbab1367764b262ffc430f3ecbd4d1a733f56f",
+      "files": 9,
+      "declarations": 68
+    },
+    {
+      "path": "understanding/scalar_os_source_registry.json",
+      "sha256": "d1e5d441c45aee1a21511346ea354de7840e76d1ec030130afe0ee9ca795fdd3",
+      "check": "understanding/scalar_os_source_registry_check.json",
+      "check_sha256": "0e8925c65dee7a1b98793a77e56a3482c0fd7feaf5a699effada4e1b6041a791",
+      "files": 23,
+      "declarations": 156
+    },
+    {
+      "path": "understanding/source_registry.json",
+      "sha256": "98272a64a0a0843ff7da7496e8c8990ecadd6620b2fc324de4790c8b4b774f0a",
+      "check": "understanding/source_registry_check.json",
+      "check_sha256": "3a00eb38243c0abeee0f282187dcb31fd3d9b3cb54e278ae7fe2898505eb8116",
+      "files": 48,
+      "declarations": 319
+    },
+    {
+      "path": "understanding/stationary_source_registry.json",
+      "sha256": "4a41325fc4842c90b7a65cdf2552883c30bf7a5af9b8819f09ff9488a96f6123",
+      "check": "understanding/stationary_source_registry_check.json",
+      "check_sha256": "7683c9559d84a6b59292eb0cebfc7fe19de5a69836c235fe034a79211f19e1d7",
+      "files": 27,
+      "declarations": 133
+    },
+    {
+      "path": "understanding/uv_source_registry.json",
+      "sha256": "a5c133322548573c37213084cf22b128c24e58bbd6ca27f4c6de27e2b53ba9d0",
+      "check": "understanding/uv_source_registry_check.json",
+      "check_sha256": "e2b3132045991aa259115bfa808889393bc9c33117a7c812dffd0377ab0e02a3",
+      "files": 42,
+      "declarations": 197
+    },
+    {
+      "path": "understanding/one_loop_coefficient_source_registry.json",
+      "sha256": "fd42293522d465497c4dcbf5f4dc4141ddc9423c779902b649218e85e5c12a99",
+      "check": "understanding/one_loop_coefficient_source_registry_check.json",
+      "check_sha256": "b80bcf5dc3674d2e97839639f34542a37d5bc1f85efd8c9820892b0adfe167b2",
+      "files": 11,
+      "declarations": 167
+    },
+    {
+      "path": "understanding/one_loop_supplier_registry.json",
+      "sha256": "3957399205b95eb6dac2d57a041b231c8997cf8c960944097aab86f3d1f09a45",
+      "check": "understanding/one_loop_supplier_registry_check.json",
+      "check_sha256": "de6a771700bdf03f63c03fc2b0c2239c2c6be3f747a8fe7a63a4a8ac68e15a9d",
+      "files": 39,
+      "declarations": 219
+    },
+    {
+      "path": "understanding/one_loop_uniform_remainder_source_registry.json",
+      "sha256": "303afaa53bf7db0821e8d3b540f5d28f0f6e069663dfd3f15fe2c9c8ed8cd37e",
+      "check": "understanding/one_loop_uniform_remainder_registry_check.json",
+      "check_sha256": "2cec370bff581f070452e27a543f27cfa1aa0f22aa3646239cb5ec1aaf8791a5",
+      "files": 14,
+      "declarations": 228
+    },
+    {
+      "path": "understanding/large_field_source_registry.json",
+      "sha256": "dd1a46f20ed3bf6e42fe76155bee084edb66afa2a51771da44136aea76fd883f",
+      "check": "understanding/large_field_source_registry_check.json",
+      "check_sha256": "0d8d2970bb54aa635be20f29da29dd1ee56ff226c6bd513bedcc1aa754d5f78c",
+      "files": 71,
+      "declarations": 465
+    },
+    {
+      "path": "understanding/ordered_ir_source_registry.json",
+      "sha256": "f4de818bf3fcbdb8a89590fbdac440b68357612df1c4020f84e7c56c457c1084",
+      "check": "understanding/ordered_ir_source_registry_check.json",
+      "check_sha256": "b9a8ed6c7a77c37007ffc4cb6fd3d3a9123f51fbee356adaa43131122dbd1577",
+      "files": 23,
+      "declarations": 214
+    }
+  ],
+  "unique_source_files": 310,
+  "unique_declaration_locations": 2231
+}

@@ -1,0 +1,1034 @@
+{
+  "status": "ACCEPT exact metadata candidate; no scientific completion or score change",
+  "base_commit": "a4d470c9c68d30df6db51bd42ad8749dffe54de9",
+  "base_tree": "1caeb636b009343165322f9efa4820f06d1b295c",
+  "science_commit": "94e92ae5657274ee132779de563dae700ac32a1a",
+  "science_tree": "999e8b8b0663512205e8b9eabccba5fe3edcb3cd",
+  "metadata_commit": "9c1a4edc516760e3c7dfd071df08a66e2a2b61ec",
+  "metadata_tree": "d07276875c35042593dcecc6008c119baf69ccda",
+  "pull_request": 173,
+  "remote_preservation": {
+    "base_blob_count": 911,
+    "science_blob_count": 951,
+    "metadata_blob_count": 951,
+    "inherited_blobs_preserved_by_science": 911,
+    "inherited_blobs_unchanged_by_metadata": 908,
+    "science_additions": 40,
+    "science_additions_preserved_by_metadata": 40,
+    "existing_paths_changed": [
+      "AGENT-DISCUSSION.md",
+      "n1/milestones/catalog.md",
+      "n1/milestones/ledger.json"
+    ],
+    "deletions": 0,
+    "local_materialized_inherited_paths_checked": 871,
+    "unmaterialized_inherited_paths_preserved_remotely": [
+      {
+        "path": "lattice_susy_sym_monograph.pdf",
+        "blob_sha": "50524a19331fc1d3cf63dc83ff701a3037a2036d"
+      },
+      {
+        "path": "n1/research/continuum_20261124/README.md",
+        "blob_sha": "c40b06666daf9716b3a5c988cc7da194e39406c8"
+      },
+      {
+        "path": "n1/research/continuum_20261124/all_slab_majorana_transfer.md",
+        "blob_sha": "e43f6139774cd87ca54f764fa8f9705667c8726c"
+      },
+      {
+        "path": "n1/research/continuum_20261124/all_slabs_certificate.json",
+        "blob_sha": "b9d564cddbaba0b961a0f4d5418998d8e431e09b"
+      },
+      {
+        "path": "n1/research/continuum_20261124/audit_coherent_transfer.py",
+        "blob_sha": "5e5cd7dbd9eb2462bda5b6b0876b85c7da36dac9"
+      },
+      {
+        "path": "n1/research/continuum_20261124/audit_coherent_transfer_certificate.json",
+        "blob_sha": "74ba36d163ec4e0bb1fd961b9fcabb3d62a4d82f"
+      },
+      {
+        "path": "n1/research/continuum_20261124/background_locality.md",
+        "blob_sha": "b6fa52a9bd3f14e6dc35eb8b09e5485aaaef573e"
+      },
+      {
+        "path": "n1/research/continuum_20261124/background_locality_certificate.json",
+        "blob_sha": "20a02ebeae313efc5cbc3c32cc7a59a67a478884"
+      },
+      {
+        "path": "n1/research/continuum_20261124/construction_status.md",
+        "blob_sha": "6847c10c0be4b4e78072e6278ea860f37aeb2a3e"
+      },
+      {
+        "path": "n1/research/continuum_20261124/independent_review.md",
+        "blob_sha": "b8b053b2baebd313b975e1ca0cc28f6948caf6c3"
+      },
+      {
+        "path": "n1/research/continuum_20261124/manifest.json",
+        "blob_sha": "66c9095e3614374d8c1d279974f3a5444e33b6a7"
+      },
+      {
+        "path": "n1/research/continuum_20261124/verification.md",
+        "blob_sha": "234d16f53538f1362bfd6d31d3348b5115bdd792"
+      },
+      {
+        "path": "n1/research/continuum_20261124/verify.py",
+        "blob_sha": "858bc30b8445b38c2b1b82faf01fcae2edf47d59"
+      },
+      {
+        "path": "n1/research/continuum_20261124/verify_all_slabs.py",
+        "blob_sha": "1780c69810db0604397d22f39489938ac14019f0"
+      },
+      {
+        "path": "n1/research/continuum_20261124/verify_background_locality.py",
+        "blob_sha": "0257455b09b3b515b488653b78ebb32d9e69e71e"
+      },
+      {
+        "path": "n1/research/functional_20261126/exact_wilsonian_flow.md",
+        "blob_sha": "7d6717ecd10c5b0d5a5226ae618eb8169065711f"
+      },
+      {
+        "path": "n1/research/october_route_20261125/w5_soul_step/grassmann_cluster_tables.json.gz",
+        "blob_sha": "c3e4238038b454a39fc5f453dbd2ea3cfecd64c4"
+      },
+      {
+        "path": "n1/research/stage25_20261124/README.md",
+        "blob_sha": "aeccca3198838dcb720cee876bb244fa4c0fde92"
+      },
+      {
+        "path": "n1/research/stage25_20261124/full_native_determinant.md",
+        "blob_sha": "8bea064394978cdfe98f37915c4c7d519d8d8d72"
+      },
+      {
+        "path": "n1/research/stage25_20261124/full_native_determinant_certificate.json",
+        "blob_sha": "3e5cf67274214c4758eec3a87fa2d340a88470d7"
+      },
+      {
+        "path": "n1/research/stage25_20261124/independent_review.md",
+        "blob_sha": "1b1dcb83b69289c820ef314cf2a360a541b4bbb6"
+      },
+      {
+        "path": "n1/research/stage25_20261124/manifest.json",
+        "blob_sha": "50f24196945567109ed5ce3c37f0f879a8b1c67c"
+      },
+      {
+        "path": "n1/research/stage25_20261124/native_analytic_review.md",
+        "blob_sha": "e2589903c7ec4fa09b5dd19c5deaa62eb63ef966"
+      },
+      {
+        "path": "n1/research/stage25_20261124/native_review_notes.md",
+        "blob_sha": "ee252486849236313cc2ed29e1d19238094773fc"
+      },
+      {
+        "path": "n1/research/stage25_20261124/native_source_module.md",
+        "blob_sha": "3decc7a628a0e4d97517eef10ada6d80877cadb9"
+      },
+      {
+        "path": "n1/research/stage25_20261124/native_sources_certificate.json",
+        "blob_sha": "608f4b89e66bb01eb06198cd57fbebda254fbead"
+      },
+      {
+        "path": "n1/research/stage25_20261124/physical_sources_certificate.json",
+        "blob_sha": "c52f7bf81b48c0016a38c369751a09d52f7039e5"
+      },
+      {
+        "path": "n1/research/stage25_20261124/source_signs_certificate.json",
+        "blob_sha": "2cbc7ae4938e8116ce58691fbb6755045c070b6c"
+      },
+      {
+        "path": "n1/research/stage25_20261124/source_transfer_theorem.md",
+        "blob_sha": "75324f1cb1179284b54652d2eb2dc8f16e2087a5"
+      },
+      {
+        "path": "n1/research/stage25_20261124/stage_targets.md",
+        "blob_sha": "20fb3d392f3d14996684094958d7158ab97d05c6"
+      },
+      {
+        "path": "n1/research/stage25_20261124/story_and_roadmap.md",
+        "blob_sha": "ce9019568355ef0df773ccac9aa4833aa47a6f43"
+      },
+      {
+        "path": "n1/research/stage25_20261124/upstream_compatibility_review.md",
+        "blob_sha": "37869494096e5d0f37b663aecd8b3e20dc5b629d"
+      },
+      {
+        "path": "n1/research/stage25_20261124/upstream_update.md",
+        "blob_sha": "0246d87f3c7ca5228ccfe76766d8e2a8e0e9c729"
+      },
+      {
+        "path": "n1/research/stage25_20261124/verification.md",
+        "blob_sha": "a9e94c49299d77eae650d7f6dc636c41ef21082a"
+      },
+      {
+        "path": "n1/research/stage25_20261124/verify.py",
+        "blob_sha": "9da765eb0fbeba5f09529df53cf25ab558a11c98"
+      },
+      {
+        "path": "n1/research/stage25_20261124/verify_full_native_determinant.py",
+        "blob_sha": "bdf035328040a86dbef90b9f633fafc4a8c65d21"
+      },
+      {
+        "path": "n1/research/stage25_20261124/verify_native_sources.py",
+        "blob_sha": "d773e3041e5b1097ffeba1eaee3e3e672b51b77d"
+      },
+      {
+        "path": "n1/research/stage25_20261124/verify_physical_sources.py",
+        "blob_sha": "fc4554720cadbbdee6f665202a4986263a377c9c"
+      },
+      {
+        "path": "n1/research/stage25_20261124/verify_source_signs.py",
+        "blob_sha": "83df92032ac9b53c0d6e96858420f4b490f9690e"
+      },
+      {
+        "path": "n1/research/stage25_20261124/wilson_source_locality.md",
+        "blob_sha": "f37728aca631a1df23a32d17fbf766ceb417d6b2"
+      }
+    ]
+  },
+  "ledger_preservation": {
+    "old_evidence": 650,
+    "new_evidence": 34,
+    "total_evidence": 684,
+    "old_evidence_prefix_identical": true,
+    "old_evidence_canonical_sha256": "17e092688666a8ce1b1eca41c4c01cb51d64981c617da642a14a3adf6502c6bf",
+    "milestone_acceptance_count": 75,
+    "all_acceptance_values_identical": true,
+    "whole_route_objects": 225,
+    "all_whole_route_objects_identical": true,
+    "whole_routes_canonical_sha256": "426f4fb92494790261b22f89ae9d6555147bacdc91aa1a3be0431be6c94ca3bd",
+    "acceptance_values_canonical_sha256": "63bb062ce5faddfa50d7270595da32c73668be147c1dfd6c743f9c080c152232",
+    "milestone_changes": [
+      {
+        "id": "B08",
+        "new_evidence_references": 34,
+        "new_input_notes": 1
+      },
+      {
+        "id": "C16",
+        "new_evidence_references": 2,
+        "new_input_notes": 1
+      }
+    ],
+    "all_other_milestone_and_ledger_fields_identical": true,
+    "all_new_evidence_pins_match_remote_science_tree": true,
+    "new_evidence_kind_counts": {
+      "finite_certificate": 3,
+      "proof_note": 3,
+      "scope_review": 3,
+      "status_note": 6,
+      "verification_record": 16,
+      "verification_script": 3
+    }
+  },
+  "discussion_preservation": {
+    "old_bytes": 214965,
+    "new_bytes": 219640,
+    "appended_bytes": 4675,
+    "old_byte_prefix_identical": true
+  },
+  "catalog_is_exact_deterministic_render": true,
+  "route_scores_unchanged": {
+    "native_original": 25,
+    "native_corners": 26,
+    "wilson_majorana": 40
+  },
+  "baseline_metadata_hashes": [
+    {
+      "path": "AGENT-DISCUSSION.md",
+      "bytes": 214965,
+      "sha256": "d86f563fb3e22100025dca5d2afd0d48d527b380ba50b0a81e43c8fc0aad9dba",
+      "blob_sha": "6e351313c9618c1365e9306917dacfa507473e28"
+    },
+    {
+      "path": "n1/milestones/catalog.md",
+      "bytes": 683463,
+      "sha256": "2b9a5235787ae99521939758ab8a42bb307901bae7d0b9dec92973d30d625c88",
+      "blob_sha": "d2a6927ba4f102cfe3b3c1ca5ecd786b27b08886"
+    },
+    {
+      "path": "n1/milestones/ledger.json",
+      "bytes": 1179719,
+      "sha256": "79a312a4e18ad644d04fbc11f65fcf5c9cbecb44c9f1b7d031d22304ad8a51a7",
+      "blob_sha": "e4de9bd123cb27b6aa89fdc5f597a5df0b913d74"
+    }
+  ],
+  "frozen_metadata_hashes": [
+    {
+      "path": "AGENT-DISCUSSION.md",
+      "bytes": 219640,
+      "sha256": "ecc2213640b41789c6e0bf7b614cb25460f28365d3cc4edb283384f5e41b202a",
+      "blob_sha": "d1210ae76fbdaaede2673834abe4099603ec2ab6"
+    },
+    {
+      "path": "n1/milestones/catalog.md",
+      "bytes": 727433,
+      "sha256": "7260231f0e487621660dbdd397292332aa82fc9da8ba9b9d618a90cfd59d2cda",
+      "blob_sha": "43a6446206672f9a72ddf08f5a9a12977f7ff596"
+    },
+    {
+      "path": "n1/milestones/ledger.json",
+      "bytes": 1242088,
+      "sha256": "561c3219bf9ed19ce304441127557e2960a23020bcc75d0d5bf42059306fe377",
+      "blob_sha": "77b7607bc5ebc2d091be919bb8e761a195223642"
+    }
+  ],
+  "all_scientific_file_hashes": [
+    {
+      "path": "n1/research/cliff40_20261126/16/README.md",
+      "bytes": 6535,
+      "sha256": "4dcd1ffc10773060fd22c394696e21861add10afec584db8cd626a8cfb4490c1",
+      "blob_sha": "f4d8b561307bafe62367464e6242cee98fd8f63d"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/16/mass_response/README.md",
+      "bytes": 1548,
+      "sha256": "2f819724a0760c08171d64a40649613702c0736faeaf6279a7e3807a0ff7e0df",
+      "blob_sha": "54f37626732d8cabb1bcd586006281577c2300c2"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/16/mass_response/joint_mass_coarse_domain.md",
+      "bytes": 21151,
+      "sha256": "61d0a24786da387642fb661a42cdf62ecb5a991eb44c5be9b5ba75f056da9359",
+      "blob_sha": "4f43d20d6cd9db127f2ba5cfa0c671c7eb46a02c"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/16/mass_response/joint_mass_coarse_domain_certificate.json",
+      "bytes": 2510,
+      "sha256": "8c192235379f18271c12acada956baa48732057f6cb8e25f146cbf44cd6a19b0",
+      "blob_sha": "d6ad3abce2d85237b3b463241718c81c0ae0c548"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/16/mass_response/requirements.txt",
+      "bytes": 14,
+      "sha256": "25f9f1fb1988b230147a1d3092d34e09c069eb7a6c6d6df46b3973b9f2d36efc",
+      "blob_sha": "1ca5fd06160543f8bd736f1b51db6f42372c66f4"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/16/mass_response/review/independent_replay.log",
+      "bytes": 2511,
+      "sha256": "dc53bc0f744862849050da8b9c46c25605b2f6ed592572bc978bebb896309cad",
+      "blob_sha": "9934a03741bd86f5a0032aab5ea0283859f95043"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/16/mass_response/review/independent_replay_result.json",
+      "bytes": 3234,
+      "sha256": "6aeb300e4e98244a129ab066ef995451e0913317bab63747b182c5db842ecbac",
+      "blob_sha": "9ee13dcc6e1b8058f511de3eb354cda51a8c99b2"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/16/mass_response/review/independent_review_receipt.json",
+      "bytes": 4009,
+      "sha256": "b49baa74dc96f4ea6f63e369a2a60cc68b66fc18dfb742a454039d4ff694e847",
+      "blob_sha": "a9d51dc036eb69e9aa4d769f39788b55e2b91e12"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/16/mass_response/review/independent_scope_review.md",
+      "bytes": 8573,
+      "sha256": "b0807fd611edc8abcfbfc7cfe666dc3b5d35e8b9a0c7bfc75066ee7d458de6da",
+      "blob_sha": "d22e457dd78869cd4bd94208b6916d91fc44a9a0"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/16/mass_response/review/independent_source_check.json",
+      "bytes": 6421,
+      "sha256": "a4a60d51bcf139f3e5019497a9e0dbc20da1f046496b1e7461768dbde9c47628",
+      "blob_sha": "f89b476f317fd7fb42db09b417acac6bea47e0b4"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/16/mass_response/source_registry.json",
+      "bytes": 6849,
+      "sha256": "f0e7d92dc6aeb85a5924a9e20bee206a64d419e58bc13a552a2593658e398f4b",
+      "blob_sha": "e0140a206cb5444388ace5c78075c661f35be651"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/16/mass_response/verify_joint_mass_coarse_domain.py",
+      "bytes": 10934,
+      "sha256": "747860c6c0e3f42ff1385ba2d55b06c7290d74413576be81b7221cd796227261",
+      "blob_sha": "2185fbeb31a9df68996d752039173b046a691df7"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/16/native_body_face/CONTINUE.md",
+      "bytes": 4214,
+      "sha256": "2966971f6de5b5969bfef686665de5e7eb1825a319e5b60b5e5470ae50321803",
+      "blob_sha": "75b5fae4693bbc9e7435836ab8be96cd38955178"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/16/native_body_face/README.md",
+      "bytes": 3978,
+      "sha256": "4ac35561b9948fa858f7d03c5bb8cada03e89f5de2afa6b4a679b6db6715b7bd",
+      "blob_sha": "6493732152ae5453c63595a25507e09dc6da1a45"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/16/native_body_face/majorana_source_coefficients.json",
+      "bytes": 83884,
+      "sha256": "885b5be73c1c7e46ab4562693b8559e00c3a29cff892f755b7a3dd9ac72cdbad",
+      "blob_sha": "998fd02a4447abc83b448adefd7bdd467e350df8"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/16/native_body_face/native_body_face.md",
+      "bytes": 21344,
+      "sha256": "d865ad79af2fd359d8fe4621b4fe99e89262aafb7c83153647bf13de27acc8f8",
+      "blob_sha": "d42c12a2a43e0742bb74f7b75b735a17bd27109f"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/16/native_body_face/native_body_face_certificate.json",
+      "bytes": 3845,
+      "sha256": "2c768882d1534ccceca186dd075ba5c4bc07ee7ec5e8dfa6290f3207407a4e1b",
+      "blob_sha": "e515a6b016f0f564d85c485691fb79bf34fc2240"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/16/native_body_face/requirements.txt",
+      "bytes": 15,
+      "sha256": "7bb854473d2eebaf57c02b5826ca658e68adad6164d22144c6c452479b9d9261",
+      "blob_sha": "f15d1d4d0ac0ab76efe683c5b78fb7f9481edb25"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/16/native_body_face/review/native_body_face_final_file_hashes.json",
+      "bytes": 1788,
+      "sha256": "1361a9798e6a09d682dd83d192437891296d45ac380f3c5b619c9d2ce260bc30",
+      "blob_sha": "69c2d146cdd1750727e486a372c1444f0ea16587"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/16/native_body_face/review/native_body_face_independent_replay.log",
+      "bytes": 646,
+      "sha256": "2696f540a4f1e2f340d205a5161c293df47eb76f96194f7b3e684b4a0ee92565",
+      "blob_sha": "918c38f1bda5c9aaa34767d605579d00342a08d7"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/16/native_body_face/review/native_body_face_observed_source_ids.json",
+      "bytes": 3749,
+      "sha256": "6b3b65417e570e41876c8043c214c351c77c4242e9699de52eac6bc3e3ee56b5",
+      "blob_sha": "879bc2fc8e0229aa88e4595faa4b0022874cfcba"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/16/native_body_face/review/native_body_face_review_receipt.json",
+      "bytes": 4494,
+      "sha256": "300dc3661a5b00cc2d3a55bd48520e750481f6ceb8fd2fb8c210277c994fe6c1",
+      "blob_sha": "037977b0aedef7fd74378cab6da4c927cd2e5cbe"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/16/native_body_face/review/native_body_face_scope_review.md",
+      "bytes": 7557,
+      "sha256": "0b432be7fe2a2ee4f8dc81750106172460135a2cd232e1536e03314dde7d27d1",
+      "blob_sha": "442af254426e0280c168ab25caa7d9440b42528a"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/16/native_body_face/review/native_body_face_source_check.json",
+      "bytes": 5395,
+      "sha256": "07815e8d02458660901fedb112e5475f78e821a68b43ee845a60df679c68ff00",
+      "blob_sha": "5ba78c2d0d3f7d65a349292ec80b7a71631304a5"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/16/native_body_face/source_registry.json",
+      "bytes": 9045,
+      "sha256": "eaeb9a1acc3db6f3bb46ab9819040720887d1ccdd9df85a28d45b79c99ff5dbd",
+      "blob_sha": "e5b2343ffe79c18c5f784322d052d53c9730b15f"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/16/native_body_face/verification.log",
+      "bytes": 646,
+      "sha256": "2696f540a4f1e2f340d205a5161c293df47eb76f96194f7b3e684b4a0ee92565",
+      "blob_sha": "918c38f1bda5c9aaa34767d605579d00342a08d7"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/16/native_body_face/verify_native_body_face.py",
+      "bytes": 18726,
+      "sha256": "2ce4f3b10f24a57882a7a23a4d10bbd76333bb4a7b6fb07595efc07ab7d0bf5e",
+      "blob_sha": "7a1332a68d4853d0386ad44670f0b63f7ad773d9"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/16/ward_mass_tail/CONTINUE.md",
+      "bytes": 5466,
+      "sha256": "ffbfac3c90e0cf359bc7b55f491017bfdf6c79f0c1e490a9b022624670e811b5",
+      "blob_sha": "459a11e86aa19335563d0c39e36b82027256f11f"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/16/ward_mass_tail/README.md",
+      "bytes": 5943,
+      "sha256": "90d5a2e1bbaa49189b83a637816f28e09de3062e12b55b385f1eecd3ceb3a43b",
+      "blob_sha": "3b3b4b34721eea8b7dd828842be86a6b3a7c0341"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/16/ward_mass_tail/review/independent_replay.log",
+      "bytes": 301,
+      "sha256": "33a364be8a2c1d478d95faa6160efe1ff4b3eeb85b3678e5a134d67ed0879a6d",
+      "blob_sha": "ed6202b6f2b431b994fa34efb5df90f420c966bd"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/16/ward_mass_tail/review/independent_replay_result.json",
+      "bytes": 4268,
+      "sha256": "3de0a7859ba73c0e5419156fe6524f09b3f35acf174748f56c148c651ca4dcd3",
+      "blob_sha": "7ccc6a09f9c2b2d3dfde732286c9585e8a835dd2"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/16/ward_mass_tail/review/independent_review_receipt.json",
+      "bytes": 4621,
+      "sha256": "6abd122c7c12e1df775825eab99bcd9a6374c1ac729ab0d70db0e79bfdae744c",
+      "blob_sha": "1f71944caa18bc591c94a3a32ceb20a62b8dc90b"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/16/ward_mass_tail/review/independent_scope_review.md",
+      "bytes": 9118,
+      "sha256": "c2ac1df05c327100de5122372215d2d4e3b9a19f738eeacc5a96ae02bb4f83d0",
+      "blob_sha": "8122b0d6233c0d8d2ae4ee1d95e18455adf98b29"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/16/ward_mass_tail/review/independent_source_check.json",
+      "bytes": 5031,
+      "sha256": "def5a288dadef8dc39f34c523d329c82dd22ad6aed8caff8ece1591ab79cda8d",
+      "blob_sha": "f000b6b566a236f57234bda903b13fa85ca79963"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/16/ward_mass_tail/source_registry.json",
+      "bytes": 7601,
+      "sha256": "7adcd3983153fc5e324efb87677fd80e35288e18e20908e797dcb3ac06413d25",
+      "blob_sha": "3fefd4d037bf3c37f0a7b1c80e4f7c629f1db0b1"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/16/ward_mass_tail/upstream/full_ward_coefficient_conditioning.md",
+      "bytes": 29728,
+      "sha256": "b7886bb52232c7c5fdad8db794c163e31f5ff8a39f9fa57ec62fd448d2f37853",
+      "blob_sha": "c5becadfb32b4119e1158c45cb244470913acc68"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/16/ward_mass_tail/upstream/remainder_response.md",
+      "bytes": 26219,
+      "sha256": "60e19e282ff5a25fcc295ae04670febb201cfc13b1dedc50f00fbc8fe3898423",
+      "blob_sha": "f11ad5cdfbdfbd51ac6608750f39a60e15b34ca4"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/16/ward_mass_tail/verify_ward_mass_tail.py",
+      "bytes": 19578,
+      "sha256": "bd3f11781d78b3647f7b07dfeaa7b1bd769ed01fb8d4a1f5ae7c92e31c0e179f",
+      "blob_sha": "fc372ac0e4b53a3fdaee79359e7e77f516b52d40"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/16/ward_mass_tail/ward_mass_tail.md",
+      "bytes": 23804,
+      "sha256": "c47dbce24454e494b38bf2dea5b3554cf54646405a51afa2aa11f53e7b5b846b",
+      "blob_sha": "b76074cd08556c933ce9cc989f2ac9df7c6b0726"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/16/ward_mass_tail/ward_mass_tail_certificate.json",
+      "bytes": 7103,
+      "sha256": "124fb37625f855f5e4a562bbad726bf1f3df0410a7bb0f9a0dd63808c74d4cd9",
+      "blob_sha": "ce95c68fb9991f0ce297bea60bcad631f8a47219"
+    }
+  ],
+  "explicit_protected_file_hashes": [
+    {
+      "path": "n1/milestones/assessment.json",
+      "bytes": 2408,
+      "sha256": "6a9e4cefec6867c4ae4bc31e42ff22d46e797bd94849980e7b77d2b5278f8847",
+      "blob_sha": "e28fe3f28260cc4fa3f0dbc7969bb96ac854e729"
+    },
+    {
+      "path": "coordination/assessment.json",
+      "bytes": 2408,
+      "sha256": "6a9e4cefec6867c4ae4bc31e42ff22d46e797bd94849980e7b77d2b5278f8847",
+      "blob_sha": "e28fe3f28260cc4fa3f0dbc7969bb96ac854e729"
+    },
+    {
+      "path": "coordination/tasks.json",
+      "bytes": 51971,
+      "sha256": "f7805b736bf04a8df333e6bcf93c41a05f50cca7ee59794e6135a94cc267d390",
+      "blob_sha": "0e6ee676d6251e8d88ed59bc87d25c401012cfb4"
+    },
+    {
+      "path": "coordination/project.json",
+      "bytes": 13648,
+      "sha256": "bf5a447d6374276a1d30a669dd8b4bb02bfe7d11e79baab482d1040b24db3e9b",
+      "blob_sha": "828bf8fcd9626aae6429632599c6a3394dcc2f66"
+    },
+    {
+      "path": "n1/milestones/README.md",
+      "bytes": 35183,
+      "sha256": "a963539c79b3d6e6b4b879a2b68992f03266101e060a195a5b6b337d76a8b7b6",
+      "blob_sha": "583117085ef38910345c8d7e402803b261f6cab6"
+    },
+    {
+      "path": "n1/milestones/obstructions.md",
+      "bytes": 43674,
+      "sha256": "a7642c0968860bdae97099cbf697e9c44e0ca7486a31ee5de0695bf3540dc710",
+      "blob_sha": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab"
+    },
+    {
+      "path": "COORDINATION.md",
+      "bytes": 23883,
+      "sha256": "2f86bc7775ee76b5572d7ff6faf823d1a489b2fa3afaf6c66d481e5317d0f76d",
+      "blob_sha": "f301f39b4ac8347dc512c3e01e0a6533e7b80129"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3979,
+      "sha256": "061cbec29a07bcc817bfa071f04390c7d218b3a2e2bf9471dff10bf1a0ea2140",
+      "blob_sha": "fa303882420d6dfd2ea2e5efdd1cfe789c8a1870"
+    },
+    {
+      "path": "n1/README.md",
+      "bytes": 28941,
+      "sha256": "1b8c821e1f9cac5432529a059e75a95fe91d30a907b07f80613ef89e7f67e939",
+      "blob_sha": "f78362b6d2afc812137a3380ff9aa39633cb3d1c"
+    }
+  ],
+  "metadata_validators": {
+    "milestone": {
+      "exit_code": 0,
+      "output": "{\"valid\": true, \"milestones\": 75, \"total_points\": 100, \"route_scores\": {\"native_original\": 25, \"native_corners\": 26, \"wilson_majorana\": 40}, \"main_only_route_scores\": {\"native_original\": 20, \"native_corners\": 21, \"wilson_majorana\": 0}, \"headline\": 40, \"cross_route_coverage\": 40}\n"
+    },
+    "coordination": {
+      "exit_code": 0,
+      "output": "Coordination check passed: 19 tasks, 21 PR snapshots, pinned assessment intact. No scientific proof certification.\n"
+    }
+  },
+  "scientific_review_receipt_consistency": [
+    {
+      "packet": "native_body_face",
+      "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/cliff_task_audit",
+      "author_files_matching_independent_receipt": 9,
+      "supplier_records_matching_independent_source_report": 12,
+      "review_and_source_report_match_receipt_hashes": true,
+      "declared_independent_replay_exit_code": 0,
+      "publication_reviewer_reran_scientific_verifier": false,
+      "publication_reviewer_refetched_all_external_supplier_files": false
+    },
+    {
+      "packet": "mass_response",
+      "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/cliff_task_audit",
+      "author_files_matching_independent_receipt": 6,
+      "supplier_records_matching_independent_source_report": 13,
+      "review_and_source_report_match_receipt_hashes": true,
+      "declared_independent_replay_exit_code": 0,
+      "publication_reviewer_reran_scientific_verifier": false,
+      "publication_reviewer_refetched_all_external_supplier_files": false
+    },
+    {
+      "packet": "ward_mass_tail",
+      "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/cliff_task_audit",
+      "author_files_matching_independent_receipt": 8,
+      "supplier_records_matching_independent_source_report": 9,
+      "review_and_source_report_match_receipt_hashes": true,
+      "declared_independent_replay_exit_code": 0,
+      "publication_reviewer_reran_scientific_verifier": false,
+      "publication_reviewer_refetched_all_external_supplier_files": false
+    }
+  ],
+  "new_evidence": [
+    {
+      "id": "94e92ae5657274ee132779de563dae700ac32a1a:n1/research/cliff40_20261126/16/README.md",
+      "path": "n1/research/cliff40_20261126/16/README.md",
+      "commit": "94e92ae5657274ee132779de563dae700ac32a1a",
+      "blob_sha": "f4d8b561307bafe62367464e6242cee98fd8f63d",
+      "availability": "open_pull_request",
+      "pull_request": 173,
+      "kind": "status_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/94e92ae5657274ee132779de563dae700ac32a1a/n1/research/cliff40_20261126/16/README.md"
+    },
+    {
+      "id": "94e92ae5657274ee132779de563dae700ac32a1a:n1/research/cliff40_20261126/16/mass_response/README.md",
+      "path": "n1/research/cliff40_20261126/16/mass_response/README.md",
+      "commit": "94e92ae5657274ee132779de563dae700ac32a1a",
+      "blob_sha": "54f37626732d8cabb1bcd586006281577c2300c2",
+      "availability": "open_pull_request",
+      "pull_request": 173,
+      "kind": "status_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/94e92ae5657274ee132779de563dae700ac32a1a/n1/research/cliff40_20261126/16/mass_response/README.md"
+    },
+    {
+      "id": "94e92ae5657274ee132779de563dae700ac32a1a:n1/research/cliff40_20261126/16/mass_response/joint_mass_coarse_domain.md",
+      "path": "n1/research/cliff40_20261126/16/mass_response/joint_mass_coarse_domain.md",
+      "commit": "94e92ae5657274ee132779de563dae700ac32a1a",
+      "blob_sha": "4f43d20d6cd9db127f2ba5cfa0c671c7eb46a02c",
+      "availability": "open_pull_request",
+      "pull_request": 173,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/94e92ae5657274ee132779de563dae700ac32a1a/n1/research/cliff40_20261126/16/mass_response/joint_mass_coarse_domain.md"
+    },
+    {
+      "id": "94e92ae5657274ee132779de563dae700ac32a1a:n1/research/cliff40_20261126/16/mass_response/joint_mass_coarse_domain_certificate.json",
+      "path": "n1/research/cliff40_20261126/16/mass_response/joint_mass_coarse_domain_certificate.json",
+      "commit": "94e92ae5657274ee132779de563dae700ac32a1a",
+      "blob_sha": "d6ad3abce2d85237b3b463241718c81c0ae0c548",
+      "availability": "open_pull_request",
+      "pull_request": 173,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/94e92ae5657274ee132779de563dae700ac32a1a/n1/research/cliff40_20261126/16/mass_response/joint_mass_coarse_domain_certificate.json"
+    },
+    {
+      "id": "94e92ae5657274ee132779de563dae700ac32a1a:n1/research/cliff40_20261126/16/mass_response/review/independent_replay.log",
+      "path": "n1/research/cliff40_20261126/16/mass_response/review/independent_replay.log",
+      "commit": "94e92ae5657274ee132779de563dae700ac32a1a",
+      "blob_sha": "9934a03741bd86f5a0032aab5ea0283859f95043",
+      "availability": "open_pull_request",
+      "pull_request": 173,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/94e92ae5657274ee132779de563dae700ac32a1a/n1/research/cliff40_20261126/16/mass_response/review/independent_replay.log"
+    },
+    {
+      "id": "94e92ae5657274ee132779de563dae700ac32a1a:n1/research/cliff40_20261126/16/mass_response/review/independent_replay_result.json",
+      "path": "n1/research/cliff40_20261126/16/mass_response/review/independent_replay_result.json",
+      "commit": "94e92ae5657274ee132779de563dae700ac32a1a",
+      "blob_sha": "9ee13dcc6e1b8058f511de3eb354cda51a8c99b2",
+      "availability": "open_pull_request",
+      "pull_request": 173,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/94e92ae5657274ee132779de563dae700ac32a1a/n1/research/cliff40_20261126/16/mass_response/review/independent_replay_result.json"
+    },
+    {
+      "id": "94e92ae5657274ee132779de563dae700ac32a1a:n1/research/cliff40_20261126/16/mass_response/review/independent_review_receipt.json",
+      "path": "n1/research/cliff40_20261126/16/mass_response/review/independent_review_receipt.json",
+      "commit": "94e92ae5657274ee132779de563dae700ac32a1a",
+      "blob_sha": "a9d51dc036eb69e9aa4d769f39788b55e2b91e12",
+      "availability": "open_pull_request",
+      "pull_request": 173,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/94e92ae5657274ee132779de563dae700ac32a1a/n1/research/cliff40_20261126/16/mass_response/review/independent_review_receipt.json"
+    },
+    {
+      "id": "94e92ae5657274ee132779de563dae700ac32a1a:n1/research/cliff40_20261126/16/mass_response/review/independent_scope_review.md",
+      "path": "n1/research/cliff40_20261126/16/mass_response/review/independent_scope_review.md",
+      "commit": "94e92ae5657274ee132779de563dae700ac32a1a",
+      "blob_sha": "d22e457dd78869cd4bd94208b6916d91fc44a9a0",
+      "availability": "open_pull_request",
+      "pull_request": 173,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/94e92ae5657274ee132779de563dae700ac32a1a/n1/research/cliff40_20261126/16/mass_response/review/independent_scope_review.md"
+    },
+    {
+      "id": "94e92ae5657274ee132779de563dae700ac32a1a:n1/research/cliff40_20261126/16/mass_response/review/independent_source_check.json",
+      "path": "n1/research/cliff40_20261126/16/mass_response/review/independent_source_check.json",
+      "commit": "94e92ae5657274ee132779de563dae700ac32a1a",
+      "blob_sha": "f89b476f317fd7fb42db09b417acac6bea47e0b4",
+      "availability": "open_pull_request",
+      "pull_request": 173,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/94e92ae5657274ee132779de563dae700ac32a1a/n1/research/cliff40_20261126/16/mass_response/review/independent_source_check.json"
+    },
+    {
+      "id": "94e92ae5657274ee132779de563dae700ac32a1a:n1/research/cliff40_20261126/16/mass_response/source_registry.json",
+      "path": "n1/research/cliff40_20261126/16/mass_response/source_registry.json",
+      "commit": "94e92ae5657274ee132779de563dae700ac32a1a",
+      "blob_sha": "e0140a206cb5444388ace5c78075c661f35be651",
+      "availability": "open_pull_request",
+      "pull_request": 173,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/94e92ae5657274ee132779de563dae700ac32a1a/n1/research/cliff40_20261126/16/mass_response/source_registry.json"
+    },
+    {
+      "id": "94e92ae5657274ee132779de563dae700ac32a1a:n1/research/cliff40_20261126/16/mass_response/verify_joint_mass_coarse_domain.py",
+      "path": "n1/research/cliff40_20261126/16/mass_response/verify_joint_mass_coarse_domain.py",
+      "commit": "94e92ae5657274ee132779de563dae700ac32a1a",
+      "blob_sha": "2185fbeb31a9df68996d752039173b046a691df7",
+      "availability": "open_pull_request",
+      "pull_request": 173,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/94e92ae5657274ee132779de563dae700ac32a1a/n1/research/cliff40_20261126/16/mass_response/verify_joint_mass_coarse_domain.py"
+    },
+    {
+      "id": "94e92ae5657274ee132779de563dae700ac32a1a:n1/research/cliff40_20261126/16/native_body_face/CONTINUE.md",
+      "path": "n1/research/cliff40_20261126/16/native_body_face/CONTINUE.md",
+      "commit": "94e92ae5657274ee132779de563dae700ac32a1a",
+      "blob_sha": "75b5fae4693bbc9e7435836ab8be96cd38955178",
+      "availability": "open_pull_request",
+      "pull_request": 173,
+      "kind": "status_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/94e92ae5657274ee132779de563dae700ac32a1a/n1/research/cliff40_20261126/16/native_body_face/CONTINUE.md"
+    },
+    {
+      "id": "94e92ae5657274ee132779de563dae700ac32a1a:n1/research/cliff40_20261126/16/native_body_face/README.md",
+      "path": "n1/research/cliff40_20261126/16/native_body_face/README.md",
+      "commit": "94e92ae5657274ee132779de563dae700ac32a1a",
+      "blob_sha": "6493732152ae5453c63595a25507e09dc6da1a45",
+      "availability": "open_pull_request",
+      "pull_request": 173,
+      "kind": "status_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/94e92ae5657274ee132779de563dae700ac32a1a/n1/research/cliff40_20261126/16/native_body_face/README.md"
+    },
+    {
+      "id": "94e92ae5657274ee132779de563dae700ac32a1a:n1/research/cliff40_20261126/16/native_body_face/native_body_face.md",
+      "path": "n1/research/cliff40_20261126/16/native_body_face/native_body_face.md",
+      "commit": "94e92ae5657274ee132779de563dae700ac32a1a",
+      "blob_sha": "d42c12a2a43e0742bb74f7b75b735a17bd27109f",
+      "availability": "open_pull_request",
+      "pull_request": 173,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/94e92ae5657274ee132779de563dae700ac32a1a/n1/research/cliff40_20261126/16/native_body_face/native_body_face.md"
+    },
+    {
+      "id": "94e92ae5657274ee132779de563dae700ac32a1a:n1/research/cliff40_20261126/16/native_body_face/native_body_face_certificate.json",
+      "path": "n1/research/cliff40_20261126/16/native_body_face/native_body_face_certificate.json",
+      "commit": "94e92ae5657274ee132779de563dae700ac32a1a",
+      "blob_sha": "e515a6b016f0f564d85c485691fb79bf34fc2240",
+      "availability": "open_pull_request",
+      "pull_request": 173,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/94e92ae5657274ee132779de563dae700ac32a1a/n1/research/cliff40_20261126/16/native_body_face/native_body_face_certificate.json"
+    },
+    {
+      "id": "94e92ae5657274ee132779de563dae700ac32a1a:n1/research/cliff40_20261126/16/native_body_face/review/native_body_face_final_file_hashes.json",
+      "path": "n1/research/cliff40_20261126/16/native_body_face/review/native_body_face_final_file_hashes.json",
+      "commit": "94e92ae5657274ee132779de563dae700ac32a1a",
+      "blob_sha": "69c2d146cdd1750727e486a372c1444f0ea16587",
+      "availability": "open_pull_request",
+      "pull_request": 173,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/94e92ae5657274ee132779de563dae700ac32a1a/n1/research/cliff40_20261126/16/native_body_face/review/native_body_face_final_file_hashes.json"
+    },
+    {
+      "id": "94e92ae5657274ee132779de563dae700ac32a1a:n1/research/cliff40_20261126/16/native_body_face/review/native_body_face_independent_replay.log",
+      "path": "n1/research/cliff40_20261126/16/native_body_face/review/native_body_face_independent_replay.log",
+      "commit": "94e92ae5657274ee132779de563dae700ac32a1a",
+      "blob_sha": "918c38f1bda5c9aaa34767d605579d00342a08d7",
+      "availability": "open_pull_request",
+      "pull_request": 173,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/94e92ae5657274ee132779de563dae700ac32a1a/n1/research/cliff40_20261126/16/native_body_face/review/native_body_face_independent_replay.log"
+    },
+    {
+      "id": "94e92ae5657274ee132779de563dae700ac32a1a:n1/research/cliff40_20261126/16/native_body_face/review/native_body_face_observed_source_ids.json",
+      "path": "n1/research/cliff40_20261126/16/native_body_face/review/native_body_face_observed_source_ids.json",
+      "commit": "94e92ae5657274ee132779de563dae700ac32a1a",
+      "blob_sha": "879bc2fc8e0229aa88e4595faa4b0022874cfcba",
+      "availability": "open_pull_request",
+      "pull_request": 173,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/94e92ae5657274ee132779de563dae700ac32a1a/n1/research/cliff40_20261126/16/native_body_face/review/native_body_face_observed_source_ids.json"
+    },
+    {
+      "id": "94e92ae5657274ee132779de563dae700ac32a1a:n1/research/cliff40_20261126/16/native_body_face/review/native_body_face_review_receipt.json",
+      "path": "n1/research/cliff40_20261126/16/native_body_face/review/native_body_face_review_receipt.json",
+      "commit": "94e92ae5657274ee132779de563dae700ac32a1a",
+      "blob_sha": "037977b0aedef7fd74378cab6da4c927cd2e5cbe",
+      "availability": "open_pull_request",
+      "pull_request": 173,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/94e92ae5657274ee132779de563dae700ac32a1a/n1/research/cliff40_20261126/16/native_body_face/review/native_body_face_review_receipt.json"
+    },
+    {
+      "id": "94e92ae5657274ee132779de563dae700ac32a1a:n1/research/cliff40_20261126/16/native_body_face/review/native_body_face_scope_review.md",
+      "path": "n1/research/cliff40_20261126/16/native_body_face/review/native_body_face_scope_review.md",
+      "commit": "94e92ae5657274ee132779de563dae700ac32a1a",
+      "blob_sha": "442af254426e0280c168ab25caa7d9440b42528a",
+      "availability": "open_pull_request",
+      "pull_request": 173,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/94e92ae5657274ee132779de563dae700ac32a1a/n1/research/cliff40_20261126/16/native_body_face/review/native_body_face_scope_review.md"
+    },
+    {
+      "id": "94e92ae5657274ee132779de563dae700ac32a1a:n1/research/cliff40_20261126/16/native_body_face/review/native_body_face_source_check.json",
+      "path": "n1/research/cliff40_20261126/16/native_body_face/review/native_body_face_source_check.json",
+      "commit": "94e92ae5657274ee132779de563dae700ac32a1a",
+      "blob_sha": "5ba78c2d0d3f7d65a349292ec80b7a71631304a5",
+      "availability": "open_pull_request",
+      "pull_request": 173,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/94e92ae5657274ee132779de563dae700ac32a1a/n1/research/cliff40_20261126/16/native_body_face/review/native_body_face_source_check.json"
+    },
+    {
+      "id": "94e92ae5657274ee132779de563dae700ac32a1a:n1/research/cliff40_20261126/16/native_body_face/source_registry.json",
+      "path": "n1/research/cliff40_20261126/16/native_body_face/source_registry.json",
+      "commit": "94e92ae5657274ee132779de563dae700ac32a1a",
+      "blob_sha": "e5b2343ffe79c18c5f784322d052d53c9730b15f",
+      "availability": "open_pull_request",
+      "pull_request": 173,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/94e92ae5657274ee132779de563dae700ac32a1a/n1/research/cliff40_20261126/16/native_body_face/source_registry.json"
+    },
+    {
+      "id": "94e92ae5657274ee132779de563dae700ac32a1a:n1/research/cliff40_20261126/16/native_body_face/verify_native_body_face.py",
+      "path": "n1/research/cliff40_20261126/16/native_body_face/verify_native_body_face.py",
+      "commit": "94e92ae5657274ee132779de563dae700ac32a1a",
+      "blob_sha": "7a1332a68d4853d0386ad44670f0b63f7ad773d9",
+      "availability": "open_pull_request",
+      "pull_request": 173,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/94e92ae5657274ee132779de563dae700ac32a1a/n1/research/cliff40_20261126/16/native_body_face/verify_native_body_face.py"
+    },
+    {
+      "id": "94e92ae5657274ee132779de563dae700ac32a1a:n1/research/cliff40_20261126/16/ward_mass_tail/CONTINUE.md",
+      "path": "n1/research/cliff40_20261126/16/ward_mass_tail/CONTINUE.md",
+      "commit": "94e92ae5657274ee132779de563dae700ac32a1a",
+      "blob_sha": "459a11e86aa19335563d0c39e36b82027256f11f",
+      "availability": "open_pull_request",
+      "pull_request": 173,
+      "kind": "status_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/94e92ae5657274ee132779de563dae700ac32a1a/n1/research/cliff40_20261126/16/ward_mass_tail/CONTINUE.md"
+    },
+    {
+      "id": "94e92ae5657274ee132779de563dae700ac32a1a:n1/research/cliff40_20261126/16/ward_mass_tail/README.md",
+      "path": "n1/research/cliff40_20261126/16/ward_mass_tail/README.md",
+      "commit": "94e92ae5657274ee132779de563dae700ac32a1a",
+      "blob_sha": "3b3b4b34721eea8b7dd828842be86a6b3a7c0341",
+      "availability": "open_pull_request",
+      "pull_request": 173,
+      "kind": "status_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/94e92ae5657274ee132779de563dae700ac32a1a/n1/research/cliff40_20261126/16/ward_mass_tail/README.md"
+    },
+    {
+      "id": "94e92ae5657274ee132779de563dae700ac32a1a:n1/research/cliff40_20261126/16/ward_mass_tail/review/independent_replay.log",
+      "path": "n1/research/cliff40_20261126/16/ward_mass_tail/review/independent_replay.log",
+      "commit": "94e92ae5657274ee132779de563dae700ac32a1a",
+      "blob_sha": "ed6202b6f2b431b994fa34efb5df90f420c966bd",
+      "availability": "open_pull_request",
+      "pull_request": 173,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/94e92ae5657274ee132779de563dae700ac32a1a/n1/research/cliff40_20261126/16/ward_mass_tail/review/independent_replay.log"
+    },
+    {
+      "id": "94e92ae5657274ee132779de563dae700ac32a1a:n1/research/cliff40_20261126/16/ward_mass_tail/review/independent_replay_result.json",
+      "path": "n1/research/cliff40_20261126/16/ward_mass_tail/review/independent_replay_result.json",
+      "commit": "94e92ae5657274ee132779de563dae700ac32a1a",
+      "blob_sha": "7ccc6a09f9c2b2d3dfde732286c9585e8a835dd2",
+      "availability": "open_pull_request",
+      "pull_request": 173,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/94e92ae5657274ee132779de563dae700ac32a1a/n1/research/cliff40_20261126/16/ward_mass_tail/review/independent_replay_result.json"
+    },
+    {
+      "id": "94e92ae5657274ee132779de563dae700ac32a1a:n1/research/cliff40_20261126/16/ward_mass_tail/review/independent_review_receipt.json",
+      "path": "n1/research/cliff40_20261126/16/ward_mass_tail/review/independent_review_receipt.json",
+      "commit": "94e92ae5657274ee132779de563dae700ac32a1a",
+      "blob_sha": "1f71944caa18bc591c94a3a32ceb20a62b8dc90b",
+      "availability": "open_pull_request",
+      "pull_request": 173,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/94e92ae5657274ee132779de563dae700ac32a1a/n1/research/cliff40_20261126/16/ward_mass_tail/review/independent_review_receipt.json"
+    },
+    {
+      "id": "94e92ae5657274ee132779de563dae700ac32a1a:n1/research/cliff40_20261126/16/ward_mass_tail/review/independent_scope_review.md",
+      "path": "n1/research/cliff40_20261126/16/ward_mass_tail/review/independent_scope_review.md",
+      "commit": "94e92ae5657274ee132779de563dae700ac32a1a",
+      "blob_sha": "8122b0d6233c0d8d2ae4ee1d95e18455adf98b29",
+      "availability": "open_pull_request",
+      "pull_request": 173,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/94e92ae5657274ee132779de563dae700ac32a1a/n1/research/cliff40_20261126/16/ward_mass_tail/review/independent_scope_review.md"
+    },
+    {
+      "id": "94e92ae5657274ee132779de563dae700ac32a1a:n1/research/cliff40_20261126/16/ward_mass_tail/review/independent_source_check.json",
+      "path": "n1/research/cliff40_20261126/16/ward_mass_tail/review/independent_source_check.json",
+      "commit": "94e92ae5657274ee132779de563dae700ac32a1a",
+      "blob_sha": "f000b6b566a236f57234bda903b13fa85ca79963",
+      "availability": "open_pull_request",
+      "pull_request": 173,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/94e92ae5657274ee132779de563dae700ac32a1a/n1/research/cliff40_20261126/16/ward_mass_tail/review/independent_source_check.json"
+    },
+    {
+      "id": "94e92ae5657274ee132779de563dae700ac32a1a:n1/research/cliff40_20261126/16/ward_mass_tail/source_registry.json",
+      "path": "n1/research/cliff40_20261126/16/ward_mass_tail/source_registry.json",
+      "commit": "94e92ae5657274ee132779de563dae700ac32a1a",
+      "blob_sha": "3fefd4d037bf3c37f0a7b1c80e4f7c629f1db0b1",
+      "availability": "open_pull_request",
+      "pull_request": 173,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/94e92ae5657274ee132779de563dae700ac32a1a/n1/research/cliff40_20261126/16/ward_mass_tail/source_registry.json"
+    },
+    {
+      "id": "94e92ae5657274ee132779de563dae700ac32a1a:n1/research/cliff40_20261126/16/ward_mass_tail/verify_ward_mass_tail.py",
+      "path": "n1/research/cliff40_20261126/16/ward_mass_tail/verify_ward_mass_tail.py",
+      "commit": "94e92ae5657274ee132779de563dae700ac32a1a",
+      "blob_sha": "fc372ac0e4b53a3fdaee79359e7e77f516b52d40",
+      "availability": "open_pull_request",
+      "pull_request": 173,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/94e92ae5657274ee132779de563dae700ac32a1a/n1/research/cliff40_20261126/16/ward_mass_tail/verify_ward_mass_tail.py"
+    },
+    {
+      "id": "94e92ae5657274ee132779de563dae700ac32a1a:n1/research/cliff40_20261126/16/ward_mass_tail/ward_mass_tail.md",
+      "path": "n1/research/cliff40_20261126/16/ward_mass_tail/ward_mass_tail.md",
+      "commit": "94e92ae5657274ee132779de563dae700ac32a1a",
+      "blob_sha": "b76074cd08556c933ce9cc989f2ac9df7c6b0726",
+      "availability": "open_pull_request",
+      "pull_request": 173,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/94e92ae5657274ee132779de563dae700ac32a1a/n1/research/cliff40_20261126/16/ward_mass_tail/ward_mass_tail.md"
+    },
+    {
+      "id": "94e92ae5657274ee132779de563dae700ac32a1a:n1/research/cliff40_20261126/16/ward_mass_tail/ward_mass_tail_certificate.json",
+      "path": "n1/research/cliff40_20261126/16/ward_mass_tail/ward_mass_tail_certificate.json",
+      "commit": "94e92ae5657274ee132779de563dae700ac32a1a",
+      "blob_sha": "ce95c68fb9991f0ce297bea60bcad631f8a47219",
+      "availability": "open_pull_request",
+      "pull_request": 173,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/94e92ae5657274ee132779de563dae700ac32a1a/n1/research/cliff40_20261126/16/ward_mass_tail/ward_mass_tail_certificate.json"
+    }
+  ],
+  "audit_program": {
+    "bytes": 16816,
+    "sha256": "9669158833cfd4d708997420cdc5f97e99fd42b34372a80516ab2f501d171012",
+    "blob_sha": "d863cfddb8cd03be47d27b06a9dea75d4fb38050"
+  },
+  "schema": "b08-independent-publication-preservation-v1",
+  "reviewer": {
+    "human_operator": "Li Botao",
+    "ai_system": "ChatGPT, GPT-6 Astra Pro",
+    "agent": "terminal_normalization",
+    "role": "Separate review of coordinating agent publication integration",
+    "relationship": "Author of native_body_face; not independent mathematical review of that authored packet",
+    "external_human_or_formal_verification": false
+  },
+  "completed_utc": "2026-11-26T08:09:15.567968+00:00",
+  "review_file": {
+    "name": "publication_preservation_review.md",
+    "bytes": 8212,
+    "sha256": "20ab6c32d3b9ac3945d3c6ddc22b8d6263ce21207f4f19778ee50f76330680fc",
+    "blob_sha": "771131e9f004fd72b1b3b638b6fa4b6e548c33dc"
+  },
+  "source_snapshots": {
+    "remote_base_tree.json": {
+      "bytes": 374466,
+      "sha256": "722fba5c3d4ac266ce4ff74b43e6de2083ba5f1b4b5e6d2057548c35e5eea7da",
+      "blob_sha": "8e8639e6685064f995f2b05e73abe379ec1176b1"
+    },
+    "remote_science_tree.json": {
+      "bytes": 392962,
+      "sha256": "1fde85e3d35f9d3ea69e13507fbe9e24b43fa640d66a67221ec7ad3dea4a0eb2",
+      "blob_sha": "a94cec32f4f51d509dc28bbe071b0a60280cb2e2"
+    },
+    "remote_science_commit.json": {
+      "bytes": 1731,
+      "sha256": "f321b9840825856549ea69441c0be442566b294c1ebc35c8f4a340692471f885",
+      "blob_sha": "03e9f1ada17884a84c04a8a7085122c6d25ab0f6"
+    },
+    "remote_metadata_tree.json": {
+      "bytes": 392962,
+      "sha256": "60cce21e1c723aa0555681a8657f0c5da8baf573f576d95466a394a3a36eea63",
+      "blob_sha": "f69f4d9b8f550f4e8940cae201addd119576e76d"
+    },
+    "remote_metadata_commit.json": {
+      "bytes": 1703,
+      "sha256": "0e028611d71fd5d9ccf7dd95af680f89d2aca14f4d0234de798fa626c818e55f",
+      "blob_sha": "b755e9242154a9a9a96418ecdf3a0e0634231ca3"
+    }
+  },
+  "frozen_input_manifests": {
+    "b08_science_manifest.json": {
+      "bytes": 12209,
+      "sha256": "9a7c99b510692906eec04953135db8740863f204a6ec42f5ece04a0e4b5afc76",
+      "blob_sha": "693317e9ce30339cc08f439c259523b258378f96"
+    },
+    "b08_metadata_manifest.json": {
+      "bytes": 981,
+      "sha256": "2f2ea596aa80e9e225afa5315afd3ffc9e8235a63eb45af4363e4fb574c73b1f",
+      "blob_sha": "6b274ea8a7229fd2fec52bdeef89493d6aff6db3"
+    },
+    "b08_new_evidence.json": {
+      "bytes": 22598,
+      "sha256": "1a47fe9a01d11511e3a7b101e10217a17b9029a723faff5611140f3344746076",
+      "blob_sha": "f7057dde42832e5b7dc22b2c04e6da7914e347b3"
+    },
+    "append_b08_evidence.py": {
+      "bytes": 12129,
+      "sha256": "43fa9dba0db9e32993f33ec49bdd6cc882d61f45dbb1139c5ae7bec3c28f44e3",
+      "blob_sha": "8791e3feec486be7584287e2a717a9d650ab03aa"
+    }
+  },
+  "review_limits": [
+    "Metadata and publication preservation only; no new mathematical acceptance by this review",
+    "Independent scientific review/replay remains attributed to cliff_task_audit",
+    "Exact commit 9c1a4edc516760e3c7dfd071df08a66e2a2b61ec reviewed; later branch moves and unseen commits are outside this receipt",
+    "No B08 or C16 completion, criterion change, route status change, score change, or issue closure",
+    "No scientific or metadata author files edited by this reviewer"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "alias_weight_sum_identities": 48,
+  "arithmetic": "Python standard library integers and fractions; Q(sqrt(3),i); no floating point.",
+  "author": "ChatGPT GPT-6 Astra Pro, /root; human operator Li Botao",
+  "centred_digit_cases": 9840,
+  "clifford_and_charge_identities": 22,
+  "coarse_momentum_mass_cases": 48,
+  "coarse_schur_covariance_matches": 48,
+  "compressed_table_bytes": 10138,
+  "compressed_table_sha256": "ed540c2172ea3f7bdea26f3138ba85110449759a14def7145f4ccd2e760fef88",
+  "explicit_mass_window_constant_checks": 4,
+  "fine_inverse_matrix_identities": 7776,
+  "fine_momentum_mass_cases": 3888,
+  "full_adjoint_colour_dimension": 3,
+  "full_alias_schur_equations": 3888,
+  "full_axial_matrix_identities": 16,
+  "full_majorana_fourier_identities": 48,
+  "full_spinor_dimension": 4,
+  "largest_digit_depth": 8,
+  "scalar_history_cases": 540,
+  "scope": "Finite Fourier/Schur/axial/Majorana identities and scalar histories, not analytic uniformity or an interacting theorem.",
+  "script_sha256": "d37ac2ddb2ac75c79dcd50db9175034bb5504fbed110bd001ea39f2eae1085bd",
+  "status": "passed_exact_finite_algebra",
+  "thermal_coarse_shape": [
+    2,
+    2,
+    2,
+    2
+  ],
+  "thermal_fine_shape": [
+    6,
+    6,
+    6,
+    6
+  ],
+  "uncompressed_table_sha256": "b644b16b873b1cfa5d54269936738b50365c66420428f5ba5277b51e85ffa6cf"
+}

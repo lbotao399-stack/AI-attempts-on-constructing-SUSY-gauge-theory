@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "status": "PASS",
+  "input_main": "8a3955f7e378c1e7779e4e9123f4a83a8ce63e84",
+  "python": "3.12.14",
+  "sympy": "1.14.0",
+  "checks": [
+    {
+      "check": "odd_ratio",
+      "script": "verify_odd_ratio_tube.py",
+      "certificate": "odd_ratio_tube_certificate.json",
+      "exit_code": 0,
+      "certificate_byte_identical": true,
+      "certificate_sha256": "b2dc2461c470dcc5ef156884bc5f2291d966b3cdd1b4fd6e96aac83df5771a43",
+      "stdout": "{\n  \"schema_version\": 1,\n  \"result\": \"passed\",\n  \"arithmetic\": \"Python fractions.Fraction; no floating-point tests\",\n  \"finite_scope\": \"Six odd ratios and the listed finite grouping ranges. Exact scalar inequalities only.\",\n  \"excluded_claims\": [\n    \"No finite matrix ensemble or source projection is substituted for the analytic proof.\",\n    \"These controls do not prove a physical calendar, later generated gap, or milestone completion.\"\n  ],\n  \"rows\": [\n    {\n      \"L\": 3,\n      \"B_L\": 27,\n      \"mass_window_and_gamma\": \"1/108\",\n      \"inverse_bound\": \"108\",\n      \"full_oriented_link_radius\": \"1/5184\",\n      \"grouped_power_oriented_link_radius\": \"1/10368\",\n      \"one_minus_rho\": \"1/4665600\",\n      \"exact_binomial_error_check\": \"passed\",\n      \"grouping_integer_cases\": 25\n    },\n    {\n      \"L\": 5,\n      \"B_L\": 375,\n      \"mass_window_and_gamma\": \"1/1500\",\n      \"inverse_bound\": \"1500\",\n      \"full_oriented_link_radius\": \"1/120000\",\n      \"grouped_power_oriented_link_radius\": \"1/240000\",\n      \"one_minus_rho\": \"1/900000000\",\n      \"exact_binomial_error_check\": \"passed\",\n      \"grouping_integer_cases\": 41\n    },\n    {\n      \"L\": 7,\n      \"B_L\": 2058,\n      \"mass_window_and_gamma\": \"1/8232\",\n      \"inverse_bound\": \"8232\",\n      \"full_oriented_link_radius\": \"1/921984\",\n      \"grouped_power_oriented_link_radius\": \"1/1843968\",\n      \"one_minus_rho\": \"1/27106329600\",\n      \"exact_binomial_error_check\": \"passed\",\n      \"grouping_integer_cases\": 57\n    },\n    {\n      \"L\": 9,\n      \"B_L\": 7290,\n      \"mass_window_and_gamma\": \"1/29160\",\n      \"inverse_bound\": \"29160\",\n      \"full_oriented_link_radius\": \"1/4199040\",\n      \"grouped_power_oriented_link_radius\": \"1/8398080\",\n      \"one_minus_rho\": \"1/340122240000\",\n      \"exact_binomial_error_check\": \"passed\",\n      \"grouping_integer_cases\": 73\n    },\n    {\n      \"L\": 15,\n      \"B_L\": 94500,\n      \"mass_window_and_gamma\": \"1/378000\",\n      \"inverse_bound\": \"378000\",\n      \"full_oriented_link_radius\": \"1/90720000\",\n      \"grouped_power_oriented_link_radius\": \"1/181440000\",\n      \"one_minus_rho\": \"1/57153600000000\",\n      \"exact_binomial_error_check\": \"passed\",\n      \"grouping_integer_cases\": 121\n    },\n    {\n      \"L\": 27,\n      \"B_L\": 1791153,\n      \"mass_window_and_gamma\": \"1/7164612\",\n      \"inverse_bound\": \"7164612\",\n      \"full_oriented_link_radius\": \"1/3095112384\",\n      \"grouped_power_oriented_link_radius\": \"1/6190224768\",\n      \"one_minus_rho\": \"1/20532666044217600\",\n      \"exact_binomial_error_check\": \"passed\",\n      \"grouping_integer_cases\": 217\n    }\n  ]\n}"
+    },
+    {
+      "check": "conditional_gauge",
+      "script": "body_gauge/verify_conditional_gauge_derivatives.py",
+      "certificate": "body_gauge/conditional_gauge_certificate.json",
+      "exit_code": 0,
+      "certificate_byte_identical": true,
+      "certificate_sha256": "92e0b094aebd297aa39b79a6f5830d43cb1dda3111d6d8bfe4f7d8c9e54691d9",
+      "stdout": "{\"complete_24_generator_cases\": 3, \"maximum_order\": 5, \"missing_denominator_control\": true, \"noncommuting_order_control\": true, \"normalized_atoms_per_case\": 6, \"ordered_response_cases\": 8, \"status\": \"PASS\"}"
+    },
+    {
+      "check": "local_pfaffian",
+      "script": "determinant_gauge/verify_local_pfaffian_reweight.py",
+      "certificate": "determinant_gauge/local_pfaffian_reweight_certificate.json",
+      "exit_code": 0,
+      "certificate_byte_identical": true,
+      "certificate_sha256": "ade6347ac7317a432cc4baeeaba09b0a744b7cc8c88d39cc6c2e19b61f289207",
+      "stdout": "{\"status\": \"PASS\", \"all_shortest_paths\": 162048, \"full_spin_color_updates\": 8, \"Q_update_fixtures\": 4, \"complete_input_coefficients\": 6672}"
+    },
+    {
+      "check": "open_covariance",
+      "script": "operator/verify_open_covariance.py",
+      "certificate": "operator/open_covariance_certificate.json",
+      "exit_code": 0,
+      "certificate_byte_identical": true,
+      "certificate_sha256": "8a191083332f77ad0df0a198793dbbccd798b49d522c4ccee998e8f01d923687",
+      "stdout": "{\"status\": \"PASS\", \"full_spin_color_gauge_source_cases\": 2, \"ordered_gauge_jets_per_case\": 4, \"open_word_cases\": 8, \"exact_ratio_cases\": 7}"
+    }
+  ],
+  "scope": "Independent invocation of the frozen finite verifiers only; no full physical invoice, later-input, continuum or Lean certification."
+}

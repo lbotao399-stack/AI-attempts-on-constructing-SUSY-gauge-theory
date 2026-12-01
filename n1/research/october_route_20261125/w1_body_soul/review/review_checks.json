@@ -1,0 +1,682 @@
+{
+ "seed": 771125,
+ "numpy": "2.2.6",
+ "R0_spin": {
+  "C real, C^T=-C, C^2=-1": 0.0,
+  "Pf(C) cofactor": -1.0,
+  "C g_mu C^-1 + g_mu^T": 0.0,
+  "C g5 - g5 C, B^T C B uses g5^T = g5": [
+   0.0,
+   0.0
+  ],
+  "g5 + s1 x 1": 0.0,
+  "B + 1 x eps": 0.0,
+  "B real, B^T B=1, B^2=-1": 0.0,
+  "det B": 1.0,
+  "B g B^-1 - conj g": 0.0,
+  "B^T C B - C": 0.0,
+  "commutant dimension": 1,
+  "intertwiner dimension (S g S^-1 = conj g)": 1,
+  "intertwiner - c B": 1.1102230246251565e-16,
+  "S conj(S) + |c|^2 for S=cB": 8.326672684688674e-17
+ },
+ "pfaffian": {
+  "PR vs cofactor (rel)": 2.2970280318803373e-15,
+  "PR vs Grassmann definition n=8 (rel)": 1.3406164835832087e-15,
+  "Pf^2 - det (rel)": 2.0632461181705665e-15
+ },
+ "S1_S2_wick": {
+  "n=8: Z_A - (-1)^(n/2) Pf A (rel)": 3.0392151828716923e-16,
+  "n=8: max |<psi_I> - Pf S_II| (ordered I, sampled)": 3.3766115072321297e-16,
+  "n=8: max |<psi_tuple> - Pf S_tt| (arbitrary tuples)": 3.3766115072321297e-16,
+  "n=12: Z_A - (-1)^(n/2) Pf A (rel)": 5.749265174620481e-16,
+  "n=12: max |<psi_I> - Pf S_II| (ordered I, sampled)": 3.469446951953614e-16,
+  "n=12: max |<psi_tuple> - Pf S_tt| (arbitrary tuples)": 3.469446951953614e-16,
+  "n=2: Z=-a, <psi1 psi2>=-1/a": [
+   -1.7,
+   -0.5882352941176471
+  ],
+  "S.1 source formula (eta_first), rel": 1.9709880021817783e-16,
+  "S.1 source formula (psi_first), rel": 2.2000902959197139e-16,
+  "self-test sparse vs dense product": 0.0
+ },
+ "S3_S4_gram": {
+  "max |det G| / prod |u||v|": 0.9980051441817523,
+  "n=12, 12 non-normal M, all 2048 even I: max |Pf S_II| / prod col^(1/2)": 0.8796205096844167,
+  "max |Pf S_II| / ||M^-1||^(|I|/2)": 0.6436323386401722,
+  "max |Pf S_II| * gamma^(|I|/2)": 0.4877620598247352,
+  "departure from normality ||[M,M^+]||/||M||^2 (min,max)": [
+   0.13109214214865916,
+   0.25476175764181624
+  ],
+  "n=48 random I (|I|<=16): max |Pf S_II| / ||M^-1||^(|I|/2)": 0.328979338684527
+ },
+ "S5_expectation": {
+  "max |<F>_M| / |F|_Gamma": 0.6559761160917362,
+  "max |<e^-W>-1| / (e^{|W|_Gamma}-1)": 0.03631627123282064,
+  "N.1(i): max |FG|_h / (|F|_h |G|_h)": 0.9064573907114674
+ },
+ "C5_C6_schur": {
+  "C.5 random: min lambda_min(Re Sigma - S_H)/max(1,|N|)": -5.091082085293157e-12,
+  "C.5 random: samples with H indefinite (of 4000)": 3999,
+  "identity Re Sigma - S_H = K^+ H11 K (residual, scaled)": 4.4593805017547235e-13,
+  "adversarial: min over search of lambda_min(R)/||R||": 1.5821465124971664e-11,
+  "application: min lambda_min(Re D' - s_a(Re D))": 1.6003894761800383e-14,
+  "application: samples with Re D indefinite (of 1500)": 401,
+  "control: max lambda_max(Re D' - s_a(Re D)) (reverse inequality fails if > 0)": 1120.6299785957156,
+  "variational formula for s_a (rel)": 2.646422754879918e-13,
+  "C.6: min lambda_min(Re D') - a delta/(a+delta)": 9.974631302751141e-05,
+  "Re(M^-1) <= (Re M)^-1: max violation": -1.5228989216742285e-08,
+  "reverse Re(M^-1) >= (Re M)^-1: max violation (control)": 9.973632123530843
+ },
+ "R1_R5_reality": {
+  "B_Lambda signed permutation; per quadruple (B psi)_1..4": [
+   "-1 psi_2",
+   "+1 psi_1",
+   "-1 psi_4",
+   "+1 psi_3"
+  ],
+  "J(FG)-J(F)J(G) rel": 0.0,
+  "Jtilde(FG)-Jtilde(G)Jtilde(F) rel": 1.5054547213280697e-16,
+  "Jtilde(FG)-Jtilde(F)Jtilde(G) rel (control, nonzero)": 1.514847644261149,
+  "J^2 F - P F": 0.0,
+  "J^2 F - F (control, nonzero)": 5.303869807590861,
+  "J(Omega_A) - Omega_{B^T conj A B}": 0.0,
+  "odd F: J((F+JF)/2) - (F+JF)/2 (nonzero: no odd fixed points of this form)": 5.2719017236111,
+  "sigma_B(psi_top) coefficient (= det B_Lambda)": 1.0,
+  "det B_Lambda (numpy)": 1.0,
+  "R.3(a): int J(F) - conj int F": 0.0,
+  "R.3(b): int dpsi J(F) - J(int dpsi F)": 0.0,
+  "one-site D_W: CD antisym, conj D - B D B^-1, D^+ - g5 D g5": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "reality row 1": {
+   "M": "random B-real",
+   "Z imag/abs": 1.0653146142626856e-17,
+   "<e^-W> (|W|_Gamma=1)": [
+    0.962872144554802,
+    -4.575124446678778e-19
+   ],
+   "J W - W": 0.0,
+   "control W0 not invariant: imag/abs": 0.009552892336016378,
+   "control M not B-real: imag/abs": 0.0018123990015483885,
+   "log e^-W + W": 4.996980148919819e-18,
+   "J log - log": 1.748381065539852e-18
+  },
+  "reality row 2": {
+   "M": "random B-real",
+   "Z imag/abs": 2.8072232853923257e-17,
+   "<e^-W> (|W|_Gamma=1)": [
+    1.0014225604353504,
+    -1.1597230012444348e-18
+   ],
+   "J W - W": 0.0,
+   "control W0 not invariant: imag/abs": 0.022014965344578263,
+   "control M not B-real: imag/abs": 0.0009956031556850324,
+   "log e^-W + W": 6.938893903907228e-18,
+   "J log - log": 1.3028087528429931e-18
+  },
+  "reality row 3": {
+   "M": "random B-real",
+   "Z imag/abs": 2.384351815027654e-18,
+   "<e^-W> (|W|_Gamma=1)": [
+    1.0442247222911079,
+    3.5420405879051766e-19
+   ],
+   "J W - W": 0.0,
+   "control W0 not invariant: imag/abs": 0.010678396654885302,
+   "control M not B-real: imag/abs": 0.02394866073109667,
+   "log e^-W + W": 1.3877787807814457e-17,
+   "J log - log": 3.553347533772893e-18
+  },
+  "reality row 4": {
+   "M": "one-site D_W(0.1)+a Q^TQ, seam",
+   "Z imag/abs": 1.5315384729511407e-19,
+   "<e^-W> (|W|_Gamma=1)": [
+    1.032960483307643,
+    1.469772131550368e-17
+   ],
+   "J W - W": 0.0,
+   "control W0 not invariant: imag/abs": 0.02022985780582502,
+   "control M not B-real: imag/abs": 0.0048221301816268195,
+   "log e^-W + W": 2.0148056618675608e-17,
+   "J log - log": 5.222209201006511e-18
+  }
+ },
+ "S6_counterexample": {
+  "V=1 mu=1.0": {
+   "V": 1,
+   "mu": 1.0,
+   "w": 0.2,
+   "<e^-W>": 1.2,
+   "closed form (1+w/mu^2)^V": 1.2,
+   "|W|_Gamma": 0.2,
+   "rooted norm": 0.2,
+   "JW-W": 0.0,
+   "|<e^-W>-1|": 0.19999999999999996,
+   "rooted bound e^{rooted}-1": 0.22140275816016985
+  },
+  "V=2 mu=1.0": {
+   "V": 2,
+   "mu": 1.0,
+   "w": 0.2,
+   "<e^-W>": 1.44,
+   "closed form (1+w/mu^2)^V": 1.44,
+   "|W|_Gamma": 0.4,
+   "rooted norm": 0.2,
+   "JW-W": 0.0,
+   "|<e^-W>-1|": 0.43999999999999995,
+   "rooted bound e^{rooted}-1": 0.22140275816016985
+  },
+  "V=3 mu=1.0": {
+   "V": 3,
+   "mu": 1.0,
+   "w": 0.2,
+   "<e^-W>": 1.728,
+   "closed form (1+w/mu^2)^V": 1.7279999999999998,
+   "|W|_Gamma": 0.6000000000000001,
+   "rooted norm": 0.2,
+   "JW-W": 0.0,
+   "|<e^-W>-1|": 0.728,
+   "rooted bound e^{rooted}-1": 0.22140275816016985
+  },
+  "V=3 mu=0.7": {
+   "V": 3,
+   "mu": 0.7,
+   "w": 0.15,
+   "<e^-W>": 2.2281872349106244,
+   "closed form (1+w/mu^2)^V": 2.2281872349106244,
+   "|W|_Gamma": 0.9183673469387759,
+   "rooted norm": 0.30612244897959195,
+   "JW-W": 0.0,
+   "|<e^-W>-1|": 1.2281872349106244,
+   "rooted bound e^{rooted}-1": 0.35814860027667406
+  },
+  "V=4,mu=1,w=0.2 closed form |<e^-W>-1| vs rooted bound": [
+   1.0735999999999999,
+   0.22140275816016985
+  ],
+  "V=2, mu=1, w=-2: g(t)=<e^{-tW}> at t=0,1/4,1/2,3/4,1 (closed form (1-2t)^2)": [
+   1.0,
+   0.25,
+   0.0,
+   0.25,
+   1.0
+  ]
+ },
+ "S9_pfaffian_ratio": {
+  "n=12 trial 0": {
+   "n": 12,
+   "gamma": 0.40670851302526667,
+   "ratio phase-1": 1.4602607276882565e-16,
+   "log ratio - logdet/2": 0.0,
+   "det M phase": 1.1489695423756964e-16,
+   "homotopy max imag/abs": 1.8907774848715822e-16,
+   "bounds lo<=log<=hi": [
+    true,
+    true
+   ],
+   "control non-B-real phase-1": 0.794398327815263
+  },
+  "n=12 trial 1": {
+   "n": 12,
+   "gamma": 0.39124121801245304,
+   "ratio phase-1": 9.686619544878237e-17,
+   "log ratio - logdet/2": 0.0,
+   "det M phase": 1.1166286520734075e-16,
+   "homotopy max imag/abs": 1.887479546667249e-16,
+   "bounds lo<=log<=hi": [
+    true,
+    true
+   ],
+   "control non-B-real phase-1": 0.02555995718843951
+  },
+  "n=12 trial 2": {
+   "n": 12,
+   "gamma": 0.9650261787434959,
+   "ratio phase-1": 3.0078438194745674e-17,
+   "log ratio - logdet/2": 1.7763568394002505e-15,
+   "det M phase": 3.138465576389937e-16,
+   "homotopy max imag/abs": 8.0170024293226e-17,
+   "bounds lo<=log<=hi": [
+    true,
+    true
+   ],
+   "control non-B-real phase-1": 0.276475493962599
+  },
+  "n=24 trial 0": {
+   "n": 24,
+   "gamma": 0.9209898383829841,
+   "ratio phase-1": 1.6615157976968147e-16,
+   "log ratio - logdet/2": 0.0,
+   "det M phase": 1.4065378093417257e-16,
+   "homotopy max imag/abs": 2.1689717744249448e-16,
+   "bounds lo<=log<=hi": [
+    true,
+    true
+   ],
+   "control non-B-real phase-1": 0.7089544628737036
+  },
+  "n=24 trial 1": {
+   "n": 24,
+   "gamma": 0.9927842375372516,
+   "ratio phase-1": 1.1655658854650148e-16,
+   "log ratio - logdet/2": 3.552713678800501e-15,
+   "det M phase": 2.325056560670172e-16,
+   "homotopy max imag/abs": 2.7532846124493424e-16,
+   "bounds lo<=log<=hi": [
+    true,
+    true
+   ],
+   "control non-B-real phase-1": 0.14647971081781996
+  },
+  "n=24 trial 2": {
+   "n": 24,
+   "gamma": 0.1501800357720035,
+   "ratio phase-1": 3.995231231319623e-17,
+   "log ratio - logdet/2": 3.552713678800501e-15,
+   "det M phase": 2.3776446871721383e-16,
+   "homotopy max imag/abs": 1.9767484936136134e-16,
+   "bounds lo<=log<=hi": [
+    true,
+    true
+   ],
+   "control non-B-real phase-1": 0.11633382676070672
+  },
+  "n=48 trial 0": {
+   "n": 48,
+   "gamma": 0.7902563490354393,
+   "ratio phase-1": 1.1517105835967583e-16,
+   "log ratio - logdet/2": 0.0,
+   "det M phase": 4.447983667973402e-16,
+   "homotopy max imag/abs": 1.4955038683595857e-16,
+   "bounds lo<=log<=hi": [
+    true,
+    true
+   ],
+   "control non-B-real phase-1": 0.14873127721616589
+  },
+  "n=48 trial 1": {
+   "n": 48,
+   "gamma": 0.885658921633905,
+   "ratio phase-1": 1.5906942991524636e-16,
+   "log ratio - logdet/2": 1.4210854715202004e-14,
+   "det M phase": 2.6708011065476182e-17,
+   "homotopy max imag/abs": 2.404518993895624e-16,
+   "bounds lo<=log<=hi": [
+    true,
+    true
+   ],
+   "control non-B-real phase-1": 0.05974820651603872
+  },
+  "n=48 trial 2": {
+   "n": 48,
+   "gamma": 0.44173635456986754,
+   "ratio phase-1": 2.0866389473968357e-17,
+   "log ratio - logdet/2": 1.4210854715202004e-14,
+   "det M phase": 7.050240483834593e-16,
+   "homotopy max imag/abs": 3.329293651169516e-16,
+   "bounds lo<=log<=hi": [
+    true,
+    true
+   ],
+   "control non-B-real phase-1": 0.5691024737429634
+  },
+  "n=96 trial 0": {
+   "n": 96,
+   "gamma": 0.1654668096912847,
+   "ratio phase-1": 3.0950371958002247e-17,
+   "log ratio - logdet/2": 1.4210854715202004e-14,
+   "det M phase": 3.3702136623887894e-16,
+   "homotopy max imag/abs": 3.1326044427681433e-16,
+   "bounds lo<=log<=hi": [
+    true,
+    true
+   ],
+   "control non-B-real phase-1": 0.4031765074928247
+  },
+  "n=96 trial 1": {
+   "n": 96,
+   "gamma": 0.6143760866574031,
+   "ratio phase-1": 2.3006085674067294e-16,
+   "log ratio - logdet/2": 5.684341886080802e-14,
+   "det M phase": 1.0151158293493142e-16,
+   "homotopy max imag/abs": 3.6352581814644176e-16,
+   "bounds lo<=log<=hi": [
+    true,
+    true
+   ],
+   "control non-B-real phase-1": 0.04773796602259309
+  },
+  "n=96 trial 2": {
+   "n": 96,
+   "gamma": 0.7318928417295008,
+   "ratio phase-1": 2.26455210337882e-16,
+   "log ratio - logdet/2": 2.842170943040401e-14,
+   "det M phase": 2.3388756634464505e-16,
+   "homotopy max imag/abs": 3.2717379635379453e-16,
+   "bounds lo<=log<=hi": [
+    true,
+    true
+   ],
+   "control non-B-real phase-1": 0.3780740847362416
+  },
+  "Pf(C_Lambda) for |Lambda|=1,2,3 (3 colours)": [
+   -1.0,
+   1.0,
+   -1.0
+  ]
+ },
+ "C1_C2_composition": {
+  "C.1 scalar case: int deta K2 K1 - formula (rel)": 2.220446049250313e-16,
+  "C.1: int dchi of composed kernel - 1": 1.6129146231872515e-16,
+  "C.1 matrix A, 1x2 Q: formula (rel)": 3.6251745507521546e-16,
+  "unrolled A_j^-1 = sum Q_{j,i} Q_{j,i}^T": 4.440892098500626e-16,
+  "min lambda_min(A_j) - 1/j": 0.0,
+  "min 1 - lambda_max(A_j)": 0.0,
+  "Pf(a C A_j) - a^{n/2} det(A_col)^2 Pf C (rel)": 6.391244058117609e-16
+ },
+ "P_step_toy": {
+  "trial 0": {
+   "flat Y - rho Pf(C_f M)/Pf(aC_c) <e^-W> (rel)": 1.2366670616698037e-16,
+   "int dchi K - 1": 8.673617379884035e-19,
+   "int dchi Y - int dpsi Z (rel)": 4.615634393531449e-24,
+   "J Y - Y (rel)": 1.7628408882947658e-17,
+   "<e^-W> imag": 1.77659839776597e-19,
+   "Pf(C_f)/Pf(aC_c) in this toy (|Lf|-|Lc|=1, colour 1)": -4.0,
+   "W=0: Y/flatY - e^{-Omega_{CD'}}": 5.599859614134626e-17,
+   "C.5 gap lambda_min(Re D' - s_a)": 0.13751945108064548
+  },
+  "trial 1": {
+   "flat Y - rho Pf(C_f M)/Pf(aC_c) <e^-W> (rel)": 4.3055940178308567e-16,
+   "int dchi K - 1": 1.1550408514892735e-17,
+   "int dchi Y - int dpsi Z (rel)": 4.0788711049666995e-22,
+   "J Y - Y (rel)": 1.0194853073474064e-16,
+   "<e^-W> imag": 2.0602270995820798e-19,
+   "Pf(C_f)/Pf(aC_c) in this toy (|Lf|-|Lc|=1, colour 1)": -1.0,
+   "W=0: Y/flatY - e^{-Omega_{CD'}}": 1.1372439870867293e-16,
+   "C.5 gap lambda_min(Re D' - s_a)": 0.10934334155076873
+  },
+  "trial 2": {
+   "flat Y - rho Pf(C_f M)/Pf(aC_c) <e^-W> (rel)": 2.936854247657216e-18,
+   "int dchi K - 1": 9.25185853854297e-18,
+   "int dchi Y - int dpsi Z (rel)": 1.2598554215017234e-22,
+   "J Y - Y (rel)": 6.34915844839132e-18,
+   "<e^-W> imag": 8.586647707624622e-20,
+   "Pf(C_f)/Pf(aC_c) in this toy (|Lf|-|Lc|=1, colour 1)": -1.0,
+   "W=0: Y/flatY - e^{-Omega_{CD'}}": 3.332294980281256e-16,
+   "C.5 gap lambda_min(Re D' - s_a)": 0.029970667313983547
+  },
+  "trial 3": {
+   "flat Y - rho Pf(C_f M)/Pf(aC_c) <e^-W> (rel)": 1.840965469637629e-16,
+   "int dchi K - 1": 3.021875751790032e-17,
+   "int dchi Y - int dpsi Z (rel)": 6.527100136231368e-22,
+   "J Y - Y (rel)": 4.1571040967947905e-17,
+   "<e^-W> imag": 2.6655331737818277e-19,
+   "Pf(C_f)/Pf(aC_c) in this toy (|Lf|-|Lc|=1, colour 1)": -1.0,
+   "W=0: Y/flatY - e^{-Omega_{CD'}}": 3.337167946540778e-16,
+   "C.5 gap lambda_min(Re D' - s_a)": 0.4586093151541494
+  }
+ },
+ "C3_C4_two_substeps": {
+  "trial 0": {
+   "a": 0.5,
+   "q1": -0.6394604023697761,
+   "q2": -0.01962217062670102,
+   "w": -0.1384572740668083,
+   "rho1 - rho0 f1 (rel)": 8.805816094290311e-17,
+   "flat Z2 - rho1 f2 (rel)": 1.4663312458050594e-16,
+   "conj D1 - B D1 B^-1": 0.0,
+   "J W1 - W1": 9.4039548065783e-36,
+   "lambda_min Re M2": 0.4462918875370781,
+   "f1, f2 (real parts)": [
+    9.093709062376288,
+    0.8261928058997481
+   ],
+   "Im f1, Im f2": [
+    8.007752961826678e-16,
+    7.258763098444376e-18
+   ],
+   "K2*K1 composed - C.2 formula (rel)": 2.773421451815241e-17,
+   "sequential - one-shot (rel)": 7.318483958070546e-17,
+   "flat Z2 - rho0 fbold (rel)": 2.003810210048958e-17,
+   "f1 f2 - fbold (rel)": 2.564430602429084e-16
+  },
+  "trial 1": {
+   "a": 1.0,
+   "q1": 0.8171702344220098,
+   "q2": -0.7504129525276542,
+   "w": -0.09731725870770103,
+   "rho1 - rho0 f1 (rel)": 2.0581008044234132e-16,
+   "flat Z2 - rho1 f2 (rel)": 2.177399786238836e-16,
+   "conj D1 - B D1 B^-1": 0.0,
+   "J W1 - W1": 7.222237291452134e-35,
+   "lambda_min Re M2": 1.257137571906965,
+   "f1, f2 (real parts)": [
+    5.618364618945752,
+    1.8664541934858896
+   ],
+   "Im f1, Im f2": [
+    1.8359753605212003e-16,
+    1.6177972302282098e-18
+   ],
+   "K2*K1 composed - C.2 formula (rel)": 4.543869110238456e-17,
+   "sequential - one-shot (rel)": 1.088691266968412e-16,
+   "flat Z2 - rho0 fbold (rel)": 2.2486629258436633e-16,
+   "f1 f2 - fbold (rel)": 3.3966629017681467e-16
+  },
+  "trial 2": {
+   "a": 1.0,
+   "q1": -0.9996275401642594,
+   "q2": -0.008603443516894016,
+   "w": 0.24574390717278893,
+   "rho1 - rho0 f1 (rel)": 3.238889922155949e-16,
+   "flat Z2 - rho1 f2 (rel)": 2.061510889698745e-16,
+   "conj D1 - B D1 B^-1": 0.0,
+   "J W1 - W1": 0.0,
+   "lambda_min Re M2": 0.5216682811944033,
+   "f1, f2 (real parts)": [
+    1.4049261602591063,
+    0.8179614656924514
+   ],
+   "Im f1, Im f2": [
+    1.3712533213634592e-17,
+    4.724119438342222e-17
+   ],
+   "K2*K1 composed - C.2 formula (rel)": 2.2201173742835707e-16,
+   "sequential - one-shot (rel)": 6.0392934293357e-21,
+   "flat Z2 - rho0 fbold (rel)": 1.9833561173927146e-16,
+   "f1 f2 - fbold (rel)": 2.094037688774381e-16
+  },
+  "trial 3": {
+   "a": 1.0,
+   "q1": 0.8783437890096777,
+   "q2": 0.34001923984283144,
+   "w": 0.13243192186719066,
+   "rho1 - rho0 f1 (rel)": 1.20405834410324e-16,
+   "flat Z2 - rho1 f2 (rel)": 1.328095625724149e-16,
+   "conj D1 - B D1 B^-1": 0.0,
+   "J W1 - W1": 0.0,
+   "lambda_min Re M2": 0.751776558893063,
+   "f1, f2 (real parts)": [
+    2.937924292098971,
+    0.8810085569137656
+   ],
+   "Im f1, Im f2": [
+    8.427891683059145e-17,
+    3.980177531024192e-18
+   ],
+   "K2*K1 composed - C.2 formula (rel)": 1.1150466701391565e-17,
+   "sequential - one-shot (rel)": 1.3273270069615885e-16,
+   "flat Z2 - rho0 fbold (rel)": 7.509859345758809e-17,
+   "f1 f2 - fbold (rel)": 1.0830289634196121e-16
+  }
+ },
+ "S8_lattice": {
+  "(3, 3, 3, 3) seam=1 haar": {
+   "sides": [
+    3,
+    3,
+    3,
+    3
+   ],
+   "seam": 1,
+   "field": "haar",
+   "lambda_min(Q^TQ + B_3 sum (T-1)^T(T-1)) (A.2 needs >= 1)": 76.05790047895816,
+   "||Q||": 0.5881785136431175,
+   "Q Q^T - 1 (U=1 only)": null,
+   "m=0.05,a=1.0": {
+    "CD antisym": 0.0,
+    "conj D - BDB^-1": 0.0,
+    "D^+ - g5 D g5": 0.0,
+    "Re D_W - A.1 formula": 8.881784197001252e-16,
+    "lambda_min Re M": 1.5111918634412496,
+    "m + min(a,1/54)": 0.06851851851851852,
+    "||M^-1|| * (m+gamma)": 0.04003051559580648
+   },
+   "m=-0.005,a=0.01": {
+    "CD antisym": 0.0,
+    "conj D - BDB^-1": 0.0,
+    "D^+ - g5 D g5": 0.0,
+    "Re D_W - A.1 formula": 8.881784197001252e-16,
+    "lambda_min Re M": 1.4026259174959206,
+    "m + min(a,1/54)": 0.005,
+    "||M^-1|| * (m+gamma)": 0.0031050492774074598
+   },
+   "m=-0.01,a=1.0": {
+    "CD antisym": 0.0,
+    "conj D - BDB^-1": 0.0,
+    "D^+ - g5 D g5": 0.0,
+    "Re D_W - A.1 formula": 8.881784197001252e-16,
+    "lambda_min Re M": 1.451191863441261,
+    "m + min(a,1/54)": 0.008518518518518517,
+    "||M^-1|| * (m+gamma)": 0.005145968377185391
+   },
+   "m=0.2,a=1.0": {
+    "CD antisym": 0.0,
+    "conj D - BDB^-1": 0.0,
+    "D^+ - g5 D g5": 0.0,
+    "Re D_W - A.1 formula": 8.881784197001252e-16,
+    "lambda_min Re M": 1.661191863441257,
+    "m + min(a,1/54)": 0.21851851851851853,
+    "||M^-1|| * (m+gamma)": 0.11793033591341207
+   }
+  },
+  "(3, 3, 3, 3) seam=1 near": {
+   "sides": [
+    3,
+    3,
+    3,
+    3
+   ],
+   "seam": 1,
+   "field": "near",
+   "lambda_min(Q^TQ + B_3 sum (T-1)^T(T-1)) (A.2 needs >= 1)": 30.277141304582287,
+   "||Q||": 0.9547629772763624,
+   "Q Q^T - 1 (U=1 only)": null,
+   "m=0.05,a=1.0": {
+    "CD antisym": 0.0,
+    "conj D - BDB^-1": 0.0,
+    "D^+ - g5 D g5": 0.0,
+    "Re D_W - A.1 formula": 3.552713678800501e-15,
+    "lambda_min Re M": 0.6345214538425915,
+    "m + min(a,1/54)": 0.06851851851851852,
+    "||M^-1|| * (m+gamma)": 0.07378374949540967
+   },
+   "m=-0.005,a=0.01": {
+    "CD antisym": 0.0,
+    "conj D - BDB^-1": 0.0,
+    "D^+ - g5 D g5": 0.0,
+    "Re D_W - A.1 formula": 3.552713678800501e-15,
+    "lambda_min Re M": 0.5523338661839245,
+    "m + min(a,1/54)": 0.005,
+    "||M^-1|| * (m+gamma)": 0.005269473052993384
+   },
+   "m=-0.01,a=1.0": {
+    "CD antisym": 0.0,
+    "conj D - BDB^-1": 0.0,
+    "D^+ - g5 D g5": 0.0,
+    "Re D_W - A.1 formula": 3.552713678800501e-15,
+    "lambda_min Re M": 0.574521453842583,
+    "m + min(a,1/54)": 0.008518518518518517,
+    "||M^-1|| * (m+gamma)": 0.009660686833439132
+   },
+   "m=0.2,a=1.0": {
+    "CD antisym": 0.0,
+    "conj D - BDB^-1": 0.0,
+    "D^+ - g5 D g5": 0.0,
+    "Re D_W - A.1 formula": 3.552713678800501e-15,
+    "lambda_min Re M": 0.7845214538425713,
+    "m + min(a,1/54)": 0.21851851851851853,
+    "||M^-1|| * (m+gamma)": 0.20811166901952846
+   }
+  },
+  "(3, 3, 3, 3) seam=None one": {
+   "sides": [
+    3,
+    3,
+    3,
+    3
+   ],
+   "seam": null,
+   "field": "one",
+   "lambda_min(Q^TQ + B_3 sum (T-1)^T(T-1)) (A.2 needs >= 1)": 0.9999999999999147,
+   "||Q||": 0.9999999999999999,
+   "Q Q^T - 1 (U=1 only)": 1.1102230246251565e-16,
+   "m=0.05,a=1.0": {
+    "CD antisym": 0.0,
+    "conj D - BDB^-1": 0.0,
+    "D^+ - g5 D g5": 0.0,
+    "Re D_W - A.1 formula": 0.0,
+    "lambda_min Re M": 1.0499999999999898,
+    "m + min(a,1/54)": 0.06851851851851852,
+    "||M^-1|| * (m+gamma)": 0.06525573192239863
+   },
+   "m=-0.005,a=0.01": {
+    "CD antisym": 0.0,
+    "conj D - BDB^-1": 0.0,
+    "D^+ - g5 D g5": 0.0,
+    "Re D_W - A.1 formula": 0.0,
+    "lambda_min Re M": 0.004999999999987399,
+    "m + min(a,1/54)": 0.005,
+    "||M^-1|| * (m+gamma)": 0.9999999999997863
+   },
+   "m=-0.01,a=1.0": {
+    "CD antisym": 0.0,
+    "conj D - BDB^-1": 0.0,
+    "D^+ - g5 D g5": 0.0,
+    "Re D_W - A.1 formula": 0.0,
+    "lambda_min Re M": 0.9899999999999891,
+    "m + min(a,1/54)": 0.008518518518518517,
+    "||M^-1|| * (m+gamma)": 0.008604564160119732
+   },
+   "m=0.2,a=1.0": {
+    "CD antisym": 0.0,
+    "conj D - BDB^-1": 0.0,
+    "D^+ - g5 D g5": 0.0,
+    "Re D_W - A.1 formula": 0.0,
+    "lambda_min Re M": 1.1999999999999913,
+    "m + min(a,1/54)": 0.21851851851851853,
+    "||M^-1|| * (m+gamma)": 0.18209876543209882
+   }
+  },
+  "(6, 3, 3, 3) seam=5 haar": {
+   "sides": [
+    6,
+    3,
+    3,
+    3
+   ],
+   "seam": 5,
+   "field": "haar",
+   "lambda_min(Q^TQ + B_3 sum (T-1)^T(T-1)) (A.2 needs >= 1)": 74.65804640451428,
+   "||Q||": 0.6012230469046868,
+   "Q Q^T - 1 (U=1 only)": null
+  }
+ },
+ "checks": 98,
+ "failed": [],
+ "runtime_s": 9.5
+}

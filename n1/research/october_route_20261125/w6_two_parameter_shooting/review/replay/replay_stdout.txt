@@ -1,0 +1,37 @@
+check_A ok
+check_B ok
+check_C ok
+check_D ok
+check_E ok
+{
+ "A_weighted_monotonicity": {
+  "pairs": 63400,
+  "min_ratio_to_mu_w": 1.0014194076052079,
+  "eigen_formula_error": 4.440892098500626e-16
+ },
+ "B_two_unknown_reset": {
+  "parameter_points": 925,
+  "components_of_X": 2,
+  "box": [
+   3.087538259539109,
+   4.820332860836543
+  ],
+  "mu_w": 0.1755002001601602,
+  "max_residual": 1.942890293094024e-16,
+  "max_posterior_ratio": 0.3601760171378886,
+  "max_modulus_ratio": 0.3487399461885955,
+  "multistart_spread": 3.3306690738754696e-16
+ },
+ "C_sharpness": {
+  "exact_cases": 3,
+  "det": 0
+ },
+ "D_n3_ball": {
+  "min_monotonicity_ratio": 1.001964440677941,
+  "max_residual": 9.71445146547012e-17,
+  "max_bound_ratio": 0.5367485426701494
+ },
+ "runtime_seconds": 32.9
+}
+E bare parameters [2.493135604458389, -0.0005357938028499974]
+python3 -I -B verify_coupled_reset.py  32.30s user 0.39s system 98% cpu 33.178 total

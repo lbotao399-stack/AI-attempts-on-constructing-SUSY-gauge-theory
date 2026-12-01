@@ -1,0 +1,199 @@
+{
+  "date": "2026-11-24",
+  "scientific_input_commit": "4afe352b91ec4deee2944fc347680fc0d9c4bc6d",
+  "integration_base_commit": "3a1ef24ce9aa14136449c3935b159c9be1332f9c",
+  "operator": "Li Botao (lbotao399-stack)",
+  "ai_system": "ChatGPT, GPT-6 Astra Pro",
+  "environment": {
+    "python": "3.12.14",
+    "sympy": "1.14.0",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41"
+  },
+  "commands": [
+    {
+      "command": [
+        "python3",
+        "-I",
+        "-B",
+        "n1/research/c12_joined_compensators_20261124/boson/verify_correlated_collars.py"
+      ],
+      "exit_code": 0,
+      "stdout_json": "n1/research/c12_joined_compensators_20261124/boson/correlated_collars_certificate.json",
+      "stderr": "",
+      "scope": "exact finite Gaussian identities; analytic uniform bounds proved in note"
+    },
+    {
+      "command": [
+        "python3",
+        "-I",
+        "-B",
+        "n1/research/c12_joined_compensators_20261124/boson/verify_connected_cumulants.py"
+      ],
+      "exit_code": 0,
+      "stdout_json": "n1/research/c12_joined_compensators_20261124/boson/connected_cumulants_certificate.json",
+      "stderr": "",
+      "scope": "exact finite Wick, connected tree, and degree-count controls"
+    },
+    {
+      "command": [
+        "python3",
+        "-I",
+        "-B",
+        "n1/research/c12_joined_compensators_20261124/labels/verify_soft_labels.py"
+      ],
+      "exit_code": 0,
+      "stdout_json": "n1/research/c12_joined_compensators_20261124/labels/soft_labels_certificate.json",
+      "stderr": "",
+      "scope": "Exact finite soft-label algebra; no analytic QFT or convergence claim",
+      "execution_note": "Executed by the coordinating agent and separately replayed during AI review; recorded output is the script-generated receipt."
+    },
+    {
+      "command": [
+        "python3",
+        "-I",
+        "-B",
+        "n1/research/c12_joined_compensators_20261124/fermion/verify_joint_strong_cumulants.py"
+      ],
+      "exit_code": 0,
+      "stdout_json": "n1/research/c12_joined_compensators_20261124/fermion/finite_verification.json",
+      "stderr": "",
+      "scope": "Exact finite algebra only; no uniform analytic or physical C12 completion certificate.",
+      "execution_note": "Executed by the coordinating agent and separately replayed during AI review; recorded output is the script-generated receipt."
+    }
+  ],
+  "scope": "Finite exact algebraic controls and separately written analytic proofs. No physical C12/C13 completion, machine-checked proof, or milestone score change.",
+  "artifacts": [
+    {
+      "path": "n1/research/c12_joined_compensators_20261124/README.md",
+      "sha256": "ca8bc0bebd629aafb60d4954cf68b36c45565fa7b60112e0fb59014c050acc4f",
+      "git_blob_sha": "8afbd37da7f0cb5f638d10589b985f4702df5a8a",
+      "bytes": 6904
+    },
+    {
+      "path": "n1/research/c12_joined_compensators_20261124/boson/connected_cumulants.md",
+      "sha256": "58b24e41c340c0ef3029c074bc3b971072c13833244b9f8227b374c143507428",
+      "git_blob_sha": "a044d8ca66196de8f799c6c45885e7840f591cc9",
+      "bytes": 23257
+    },
+    {
+      "path": "n1/research/c12_joined_compensators_20261124/boson/connected_cumulants_certificate.json",
+      "sha256": "cb71b3b42128ab298c447089164cd53e286ab53a0c9564811e11f163b43993b0",
+      "git_blob_sha": "6b7da8da9df4dff8acd172fc75980699d1ecfb73",
+      "bytes": 950
+    },
+    {
+      "path": "n1/research/c12_joined_compensators_20261124/boson/correlated_collar_bound.md",
+      "sha256": "fc2de5ec8f143ce649ec0ac194e62d2c0201949985acbbbf3d6c64cf19481667",
+      "git_blob_sha": "7c139c9d8a3fba81b9ce513b440015d823d0f9d6",
+      "bytes": 15501
+    },
+    {
+      "path": "n1/research/c12_joined_compensators_20261124/boson/correlated_collars_certificate.json",
+      "sha256": "7df86274bad756c4b68279e6670df2c7a3c3b55202c4b51bd6fd3e389c1f2b1d",
+      "git_blob_sha": "047a77ff9c73c97669ff69c4c6c69b0a74b63cc7",
+      "bytes": 653
+    },
+    {
+      "path": "n1/research/c12_joined_compensators_20261124/boson/verify_connected_cumulants.py",
+      "sha256": "c6a2146c366999b9be14bdd15c7f928f4df3eae981e607febd4ed55241e32969",
+      "git_blob_sha": "20fcf9c07d8a98778756f2d683b240b264160e82",
+      "bytes": 10446
+    },
+    {
+      "path": "n1/research/c12_joined_compensators_20261124/boson/verify_correlated_collars.py",
+      "sha256": "a94c39c02666339ecad3b17c69a9aa05a8aa34e6d1e713d81e5cda1d3fb185df",
+      "git_blob_sha": "f0a71c7e6da294ec61a357a8c7d1bc10fc2fa6a8",
+      "bytes": 6105
+    },
+    {
+      "path": "n1/research/c12_joined_compensators_20261124/fermion/finite_verification.json",
+      "sha256": "c16bb3210842b8ec5dec4ff7ff58b286df65e1ab3406853eab7c5e33d482d6ad",
+      "git_blob_sha": "28e5a520cac1a3db5113d06a441a9a51034258ab",
+      "bytes": 5235
+    },
+    {
+      "path": "n1/research/c12_joined_compensators_20261124/fermion/joint_strong_cumulants.md",
+      "sha256": "15bf6604cbc3e35f9d2d7d0109c78d480c441def24260aa47b69e8fa0dc1d13b",
+      "git_blob_sha": "53b7d1202cecdddae9dbf3a7cdbf8183907062dd",
+      "bytes": 21946
+    },
+    {
+      "path": "n1/research/c12_joined_compensators_20261124/fermion/verify_joint_strong_cumulants.py",
+      "sha256": "40f5f3d0c5110ba2c5f3561b0a502a5c7a42169998aa85b6a273b9b642dc3303",
+      "git_blob_sha": "06eb0c58c6cacdf560332fe8942d2a185b5ce4f8",
+      "bytes": 12856
+    },
+    {
+      "path": "n1/research/c12_joined_compensators_20261124/labels/analytic_good_damping.md",
+      "sha256": "168c8aa291e90493dd99c6861cc160a6b647594092122f2b4b3c8d026bbe9c35",
+      "git_blob_sha": "e7f96eb3151cabde46d81dab718ed56370792a24",
+      "bytes": 6495
+    },
+    {
+      "path": "n1/research/c12_joined_compensators_20261124/labels/exact_soft_labels.md",
+      "sha256": "dd53c194032a99245e29ea8ba51edc7b952f5cbdf8a08fa98b12161622975072",
+      "git_blob_sha": "17c7908507ef99915e89e1a8c2ad6595aade4da6",
+      "bytes": 7153
+    },
+    {
+      "path": "n1/research/c12_joined_compensators_20261124/labels/soft_labels_certificate.json",
+      "sha256": "585f594bdbb54a6a980baaf8879c57f8a455e8763ee9e9a2ff448f89855c99cd",
+      "git_blob_sha": "ee1e0b1b7828872eda9f19a256ec7a1aad75bfca",
+      "bytes": 493
+    },
+    {
+      "path": "n1/research/c12_joined_compensators_20261124/labels/verify_soft_labels.py",
+      "sha256": "f8b4a67b96020c67b4c600e31f6ab4ea63f2bf0211f42883d21a74abdec4d009",
+      "git_blob_sha": "e288921ed408c64e0143654200515c782694670a",
+      "bytes": 3521
+    },
+    {
+      "path": "n1/research/c12_joined_compensators_20261124/review/good_damping_review.md",
+      "sha256": "2da463f48a42541b91a5d348c56605e0449f0f5d0b9fd0963107be393f583cfa",
+      "git_blob_sha": "734f2f0c64336f10d7fac5ab6015f0257859b166",
+      "bytes": 2558
+    },
+    {
+      "path": "n1/research/c12_joined_compensators_20261124/review/independent_boson_review.md",
+      "sha256": "bdf25bf1d077a96081cf61c34efa48778343b8cd6346f617c312a228d13e5819",
+      "git_blob_sha": "727ac8d04c4406c7d2ec9dc7b731f500ea332dd2",
+      "bytes": 9302
+    },
+    {
+      "path": "n1/research/c12_joined_compensators_20261124/review/independent_joining_review.md",
+      "sha256": "328743c39f6a0f2d7dc0ae0cd20dd1e6342cdee01e117be8b429ede39c10d3fc",
+      "git_blob_sha": "cbd51831c96dcbb9474736b5b28d287596d4267c",
+      "bytes": 14214
+    },
+    {
+      "path": "n1/research/c12_joined_compensators_20261124/work_packet.md",
+      "sha256": "c238784e4c99b5ee0d05cba73175e64228fe9bc77c055812eebc095aa437aa44",
+      "git_blob_sha": "ee7e199703b63b7422cc7d1590054c60b2ace92a",
+      "bytes": 6121
+    }
+  ],
+  "coordination_checks": [
+    {
+      "command": [
+        "python3",
+        "-I",
+        "-B",
+        "coordination/manage.py",
+        "render"
+      ],
+      "exit_code": 0,
+      "result": "Rendered COORDINATION.md; scientific status is unchanged."
+    },
+    {
+      "command": [
+        "python3",
+        "-I",
+        "-B",
+        "coordination/manage.py",
+        "check"
+      ],
+      "exit_code": 0,
+      "result": "12 tasks, 10 PR snapshots, pinned assessment intact; no scientific proof certification."
+    }
+  ]
+}

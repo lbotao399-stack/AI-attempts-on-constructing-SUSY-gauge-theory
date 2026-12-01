@@ -1,0 +1,72 @@
+{
+  "task": "cliff40-18",
+  "issue": 152,
+  "input_commit": "8a3955f7e378c1e7779e4e9123f4a83a8ce63e84",
+  "acceptance_pin": "b1ad828db63243a62941cc7416fe970710ffc654",
+  "acceptance_path": "n1/milestones/catalog.md#c18",
+  "sources": [
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "6214ef4bd12e1bfae8d15e0c5611489f4ca7ee4f",
+      "path": "n1/research/october_route_20261125/w4_fermion_rg_map/free/free_invariant_family.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/6214ef4bd12e1bfae8d15e0c5611489f4ca7ee4f/n1/research/october_route_20261125/w4_fermion_rg_map/free/free_invariant_family.md",
+      "git_blob_sha1": "90f291c7c02118caeefe61dd9f6e2abd41f908fa",
+      "sha256": "7a056952a99fd13145af35b82d5aa468bd80ee69598a092e9a1db077ad959237",
+      "purpose": "Complete continuum-blocked free reference, equations4-7; local blob matches the pinned W5 bridge record."
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "8014eea95b68db9e201be6f1b2e8929e86e68a15",
+      "path": "n1/research/october_route_20261125/w5_soul_step/review/free_reference_bridge.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8014eea95b68db9e201be6f1b2e8929e86e68a15/n1/research/october_route_20261125/w5_soul_step/review/free_reference_bridge.md",
+      "git_blob_sha1": "96e4f88f2e2c52479e133e58e20f41558b168fe1",
+      "sha256": "d9511c1f2c49e1ae20aa59ac51476defd64f2c28953878870459875be41be0ab",
+      "purpose": "Thermal periodization and complete Dirac convention."
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "8014eea95b68db9e201be6f1b2e8929e86e68a15",
+      "path": "n1/research/october_route_20261125/w5_soul_step/fermion/connected_majorana_log.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8014eea95b68db9e201be6f1b2e8929e86e68a15/n1/research/october_route_20261125/w5_soul_step/fermion/connected_majorana_log.md",
+      "git_blob_sha1": "af77280d8d0ade43317527efff910db81137d688",
+      "sha256": "9f2e4bc0e446621ded14bdb0c104daba9cfed36add88636a797a58912ec342c4",
+      "purpose": "Complete rooted logarithm and source norm; imported bounded theorem."
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4",
+      "path": "n1/research/october_route_20261125/w2_fermion_block/body_soul/reality_and_complete_sources.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/72cd7b4a952082f23555239bfa7ea9eef3b4bca4/n1/research/october_route_20261125/w2_fermion_block/body_soul/reality_and_complete_sources.md",
+      "git_blob_sha1": "46b114f10f44bcd16871c29b5e9f96cf2acb7509",
+      "sha256": "b12738fbca78d784087708e88d9cc42a858c8834e2f19ca8918cc2ca5fa37439",
+      "purpose": "Original C/B conventions, full-source reality and accretive Pfaffian sign."
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "8a3955f7e378c1e7779e4e9123f4a83a8ce63e84",
+      "path": "n1/research/stage45_curved_20261124/mass/wilson_mass_normalization.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8a3955f7e378c1e7779e4e9123f4a83a8ce63e84/n1/research/stage45_curved_20261124/mass/wilson_mass_normalization.md",
+      "git_blob_sha1": "4ee9b8002ebc3b729d54cf3f2a25879079a0f901",
+      "sha256": "89bee8ace296063319cd807623e1bc6b8660e6a94cd988baa5f1a67ae5eb0e9c",
+      "purpose": "Imported physical-transfer scalar lower bound and inverse-free complete minors; not new results here."
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "8a3955f7e378c1e7779e4e9123f4a83a8ce63e84",
+      "path": "n1/research/stage30_20261124/wilson/axial_mass/thermal_mass_endpoint.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8a3955f7e378c1e7779e4e9123f4a83a8ce63e84/n1/research/stage30_20261124/wilson/axial_mass/thermal_mass_endpoint.md",
+      "git_blob_sha1": "14dc55340136eef63fb2fbaab020697ac6f6c223",
+      "sha256": "ca268e23a6f5322ccfba1a14e022572c14a73d2da77b2274ff98a548f9bb32e9",
+      "purpose": "Canonical Wilson mass, temporal seam, normalized Berezin measure and exact hopping conversion."
+    },
+    {
+      "repository": "yang-mills-group/YM",
+      "commit": "b379615f559643d30b49fb2e05e1efb83d755fc8",
+      "path": "submissions/openai-20261028/submission/YM/Lattice/Scale.lean",
+      "url": "https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Lattice/Scale.lean",
+      "git_blob_sha1": "4efad799c5afc57f59cda001d6708a6f88de80df",
+      "sha256": "d395395835175af3aa44016340d78419345d5c92fcda42a1f6be7c8d11efd6b1",
+      "purpose": "Schedule.period_four requires 4 dividing the terminal period; read source only, no Lean build."
+    }
+  ]
+}

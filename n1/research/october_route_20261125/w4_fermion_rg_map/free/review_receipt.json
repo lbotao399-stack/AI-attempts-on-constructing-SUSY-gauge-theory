@@ -1,0 +1,49 @@
+{
+  "analytic_proof_scope": "Full real-momentum operators, mass holomorphy, explicit free gaps, covariance and Dirac remainders; constants independent of thermal volume with current mass-window hypothesis.",
+  "author_proof_sha256": "7a056952a99fd13145af35b82d5aa468bd80ee69598a092e9a1db077ad959237",
+  "canonical_acceptance_commit": "82be13a88f2fc0b8f30fa39f2201da0fc538b63f",
+  "comparisons": [
+    {
+      "bytes": 1340,
+      "file": "exact_certificate.json",
+      "identical_bytes": true,
+      "sha256": "75a9d78b4809ef52a0108a424bd3ebf803d9ae39f141ee90fe73994501a67097"
+    },
+    {
+      "bytes": 10138,
+      "file": "exact_tables.json.gz",
+      "identical_bytes": true,
+      "sha256": "ed540c2172ea3f7bdea26f3138ba85110449759a14def7145f4ccd2e760fef88"
+    }
+  ],
+  "finite_verification_scope": "Finite Clifford, complete 81-alias thermal Schur, Majorana and axial identities and scalar histories. Does not establish analytic uniformity or an interacting theorem.",
+  "human_operator": "Li Botao",
+  "independent_command": "python3 -I -B verify_free_fermion_map.py --output review_run",
+  "independent_replay": "completed successfully; both outputs identical byte for byte to author outputs",
+  "independently_recomputed_exact_constants": {
+    "complex_mass_full_symbol_bound": "126/47",
+    "complex_mass_large_momentum_perturbation": "8/63",
+    "complex_mass_neumann": "11525/45076",
+    "complex_mass_small_momentum_bound": "195/191",
+    "diagonal_trigonometric_limit": "-1/12",
+    "real_mass_neumann": "6347/24448",
+    "real_mass_small_momentum_derivative": "294912/36481"
+  },
+  "note15_git_blob": "e1a695158d0d8dc34b9537e7fa439afc77c68f79",
+  "note15_source_commit": "17afe8b9a789252b287ff4faab11af546ad16052",
+  "proof_author": "GPT-6 Astra Pro /root",
+  "review_sha256": "6f17d56d878e2aa1e7719a367b0e80dcee81ee6f6e63d6e51ec758c392b18816",
+  "reviewer": "GPT-6 Astra Pro closure_audit; distinct agent within same GPT team; internal AI review",
+  "score_change": 0,
+  "status": "pass_at_stated_free_flat_complete_operator_scope",
+  "supplement_sha256": "584e12c006d799c4fa401dc401ca617bf9a6d9f11a371c5e27fc859da612a109",
+  "unproved_interfaces": [
+    "Covariant gauge-background extension",
+    "Spatial analytic norm of complete interacting class",
+    "Full generated interactions and physical sources",
+    "Interacting additive critical-mass trajectory",
+    "Final physical Berezin normalization"
+  ],
+  "verified_equations": "All author equations (1)-(29), exact finite replay code semantics, and supplement H1-H12",
+  "verifier_sha256": "d37ac2ddb2ac75c79dcd50db9175034bb5504fbed110bd001ea39f2eae1085bd"
+}

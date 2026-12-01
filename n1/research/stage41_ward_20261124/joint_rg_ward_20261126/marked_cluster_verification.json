@@ -1,0 +1,26 @@
+{
+  "arithmetic": "integers and fractions only",
+  "author": "ChatGPT, GPT-6 Astra Pro, coordinating agent; operator Li Botao",
+  "complete_finite_tables_sha256": "521a667da097f2b9791fc8c50e6a264a432a50c814a513c4d1146242af521f0d",
+  "conditional_one_third_gain": {
+    "geometric_sum_at_q_one_quarter": "27/11",
+    "physical_one_third_gain_proved": false,
+    "q_one_half_multiplier": "4/3",
+    "q_one_quarter_multiplier": "16/27"
+  },
+  "conflict_graphs": 8,
+  "exact_tail_identities": 420,
+  "formal_occurrence_order": 6,
+  "full_internal_saturation_retained": true,
+  "input_commit": "aac65b7e7e20d09d761487254c62fb962c06301c",
+  "majorana_generators": 12,
+  "nonzero_marked_coefficients": 14852,
+  "omitted_repeated_label_failures_detected": 8,
+  "omitted_source_contact_failures_detected": 8,
+  "repeated_occurrence_multisets": 364,
+  "scope": "Exact finite marked gas/log identities through occurrence order six on eight conflict graphs, with twelve Majorana algebra generators and four additional source generators. The examples retain source-only contacts and full internal saturation. No physical conditional-law, full supersymmetry transformation, or scale-uniform estimate is certified.",
+  "source_generators": 4,
+  "status": "passed",
+  "vendor_git_blob": "b4a3b176bf27687deb52b9a856b5b761947fc670",
+  "vendor_sha256": "ed16eda79f2218ed16aa53ffa2e9c54b6b254bce262438772c7a5be9380d87ba"
+}

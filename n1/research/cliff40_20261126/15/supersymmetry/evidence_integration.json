@@ -1,0 +1,206 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-25",
+  "timezone": "America/Los_Angeles",
+  "human_operator": "Li Botao",
+  "ai_system": "ChatGPT, GPT-6 Astra Pro",
+  "input_main": "aac65b7e7e20d09d761487254c62fb962c06301c",
+  "pull_request": 165,
+  "science_commit": "6bcf0fb269960e7d478165b55d6c7605ed9a4b6b",
+  "science_tree": "49aee0268a981a990d0534cc47b22e2aa5c631a8",
+  "science_manifest_sha256": "cef90db8254a81e39d95eadec59a7a17bae4b129f84bd5ba75657421401a6400",
+  "baseline_ledger_git_blob": "e4de9bd123cb27b6aa89fdc5f597a5df0b913d74",
+  "preservation": {
+    "old_evidence_records": 650,
+    "new_evidence_records": 21,
+    "total_evidence_records": 671,
+    "criteria": 75,
+    "entire_route_records": 225,
+    "criteria_weights_dependencies_routes_unchanged": true,
+    "existing_evidence_prefix_unchanged": true,
+    "discussion_prefix_bytes": 214965,
+    "discussion_prefix_git_blob": "6e351313c9618c1365e9306917dacfa507473e28"
+  },
+  "milestone_level_append_scope": [
+    "C15",
+    "E07"
+  ],
+  "route_scores": {
+    "native_original": 25,
+    "native_corners": 26,
+    "wilson_majorana": 40
+  },
+  "assessment_git_blob_unchanged": "e28fe3f28260cc4fa3f0dbc7969bb96ac854e729",
+  "coordination_assessment_git_blob_unchanged": "e28fe3f28260cc4fa3f0dbc7969bb96ac854e729",
+  "changed_generated_and_ledger_files": [
+    {
+      "path": "n1/milestones/ledger.json",
+      "old_git_blob": "e4de9bd123cb27b6aa89fdc5f597a5df0b913d74",
+      "new_git_blob": "83fedfb71cefdcb7bffb6e8f2945392118143a14",
+      "sha256": "1dea3d95efb3a1a43530134fceab024d12aac813ae6e6ef64027dcb310a5170c",
+      "bytes": 1215868
+    },
+    {
+      "path": "n1/milestones/catalog.md",
+      "old_git_blob": "d2a6927ba4f102cfe3b3c1ca5ecd786b27b08886",
+      "new_git_blob": "56011ab784af0a8ae6847ec3279d250d759ed65c",
+      "sha256": "8d809ac1ac77c5664d1b7dd49f51138953b1ede1dbab98636862396664b2acb8",
+      "bytes": 709366
+    },
+    {
+      "path": "n1/milestones/README.md",
+      "old_git_blob": "583117085ef38910345c8d7e402803b261f6cab6",
+      "new_git_blob": "45bd717d4b389fca73857f204de112f12873718d",
+      "sha256": "e7fd81622f2cdeb4992c6b19ffbf370c92624e26549ea04d242039eaf4f4f0c8",
+      "bytes": 36683
+    }
+  ],
+  "validation": {
+    "science_replay": {
+      "command": "python3 -I -B n1/research/cliff40_20261126/15/supersymmetry/reproduce.py --check",
+      "exit_code": 0,
+      "file_hashes": 20,
+      "replays": 4,
+      "status": "PASS"
+    },
+    "milestone_render_and_check": {
+      "status": "PASS",
+      "milestones": 75,
+      "points": 100,
+      "route_scores": [
+        25,
+        26,
+        40
+      ]
+    },
+    "coordination_check": {
+      "status": "PASS",
+      "stable_registry_tasks": 19,
+      "historical_PR_snapshots": 21,
+      "assessment_intact": true
+    },
+    "remote_science_tree": {
+      "baseline_blobs": 873,
+      "published_blobs": 894,
+      "changed_files": 22,
+      "deleted_files": 0,
+      "every_uploaded_blob_matches_local": true
+    }
+  },
+  "scope": "evidence-only integration after immutable science commit; all original route records unchanged",
+  "review_type": "separate internal same-family AI metadata review; not scientific completion or formal verification",
+  "not_claimed": [
+    "C15 completion",
+    "C16 trajectory",
+    "Wilson E07 restoration",
+    "new score",
+    "Lean verification"
+  ],
+  "science_frozen_files": [
+    {
+      "path": "n1/research/cliff40_20261126/15/supersymmetry/README.md",
+      "git_blob": "a1fdd9e2715a4c919c7de8fface2e06f9e4294df",
+      "sha256": "20ec335616e72089d870c8039adfef6d64060d582961aff5df537363d40c8356"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/supersymmetry/block_transport/independent_review.md",
+      "git_blob": "c35b4367c79007de5b816cda398f66376309ca71",
+      "sha256": "0afb33472bc0e056261af5d310abf1c00bfbd4b74854155bb693932c5bb9cb64"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/supersymmetry/block_transport/source_audit.md",
+      "git_blob": "148ff76a2392120cfc9cb60e49f15871553f5180",
+      "sha256": "da78546518bef8f3cb70a98959c1aaa307005f49eb21565291bde9d26942d5ab"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/supersymmetry/block_transport/source_registry.json",
+      "git_blob": "9b641034d62c34f73d24f26f9009511c06aa1d0f",
+      "sha256": "39d5699f51f9015968ba37ccb7c68a56e0de33bfac6f7c620e13f56445f34e70"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/supersymmetry/block_transport/verify_ward_transport.py",
+      "git_blob": "b8175038cdd62776ffe2c15c539426f778bd810b",
+      "sha256": "928a35859e77ca005ec70ad5548ad84b05e6763f3a42871af61810b0ec319e13"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/supersymmetry/block_transport/ward_transport.md",
+      "git_blob": "67983d3f990df4b91a9234e6fdbd87fb66c54e48",
+      "sha256": "5319020d8c3ea1f2138646e1d16496c03fe3bda7050e3c881d82fc2729dfb89a"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/supersymmetry/block_transport/ward_transport_certificate.json",
+      "git_blob": "822fcc6b777ca24e20140c74574771db050e4610",
+      "sha256": "5b25bb17155f9342f5cadf4f4a048995c720f47d5c43d6498f63cb1b55d9d3af"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/supersymmetry/integration_review.md",
+      "git_blob": "36fce7ae028c505f2c061d6943d81149f5475f9c",
+      "sha256": "c5ec4f34be80851e7494bced4adccbb73a90ffdba95536bd32bab1b3e3e334bc"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/supersymmetry/paired_determinant/README.md",
+      "git_blob": "01f2a127d0acdf95d9238e820a91b7f7060cf2fa",
+      "sha256": "2a38f390141b06d403c2d346d75007025a2eca0dc5e1a6c1d74ddf1abcde6a96"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/supersymmetry/paired_determinant/independent_review.md",
+      "git_blob": "d9b7273cedf74426e763b44167536c81e8904cec",
+      "sha256": "5e5ef444320d5a9a43ce9cf5b88642c3f1c109002b5881956436890f906524d3"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/supersymmetry/paired_determinant/paired_wilson_heat.md",
+      "git_blob": "38a8b370366a7ac89cd89e959717c30e942dc6ed",
+      "sha256": "8f7614afff8936374c5f04dcdd031e28c9f5b54cf40a568f12c0cdc2216509fb"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/supersymmetry/paired_determinant/paired_wilson_heat_certificate.json",
+      "git_blob": "757ae01a4d8a45128c7d56600f2b90ff4e6287e5",
+      "sha256": "eab388406629244845dd7d04ed8c99448cf36639df3ad70e00efeac78053fbad"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/supersymmetry/paired_determinant/verify_paired_wilson_heat.py",
+      "git_blob": "9fd78266d6a07e671252f548aec071042b174dd0",
+      "sha256": "33f3c1913e61ba5c8d9477f954aad199dc6055de350e4ef51a46fc6827bdeb08"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/supersymmetry/reproduce.py",
+      "git_blob": "52b8ac85ee6a01e34f47edaa06516de9b910ffea",
+      "sha256": "f42b34b8637c7ed2764b011c9eab42f65ff0edd732bba1e298bfa1bc9214c30d"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/supersymmetry/verification_manifest.json",
+      "git_blob": "70b9b793a034e3b5fcf112380ec83e84d9e5972a",
+      "sha256": "cef90db8254a81e39d95eadec59a7a17bae4b129f84bd5ba75657421401a6400"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/supersymmetry/ward_response/independent_review.md",
+      "git_blob": "360498a3a3c65f6ed5bf25aa9a0118d1b73e96ef",
+      "sha256": "281d843d6571a48b8cf24ee190fccc186811c7b7e8f351eca150166181e0ad64"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/supersymmetry/ward_response/independent_thermal_symbol_check.py",
+      "git_blob": "f364615a946e14d15a18c7e64a25f6c5985bc058",
+      "sha256": "a9549c364e7cf81c516b15afdea18c6e7b72aead22ae7d18ec0b25e90009ed25"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/supersymmetry/ward_response/supersymmetric_coupling_response.md",
+      "git_blob": "adb2c16f3e275aca2a90a20f276f9b73e170c1a4",
+      "sha256": "c42b50ad9eb4987883323eddf53e58b69887b8ac58782d222ee17b49eceeea40"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/supersymmetry/ward_response/supersymmetric_response_certificate.json",
+      "git_blob": "c7a356fef7ce894ed4168b3e6a005574af4c5e1f",
+      "sha256": "ec50e0a4f313898014e85c91e47d9293efb2c3a2a52cfc6bdf5b9ece88028359"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/supersymmetry/ward_response/verify_supersymmetric_response.py",
+      "git_blob": "61b781c503fe615361f46e58e76ef8268e0867a8",
+      "sha256": "c82e396de6bb219ecc34b6601729b399a251576524720ac55544165a1fd13006"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/supersymmetry/work_packet.md",
+      "git_blob": "cb2016c5b7ba90912555d986e3a4ef81f69290a1",
+      "sha256": "b2cc4336e3d89f33f999f5ddf456035d0af2566d8cfa16144cf1a5e071340249"
+    }
+  ]
+}

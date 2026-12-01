@@ -1,0 +1,177 @@
+{
+  "all_author_files_unchanged_by_replay": true,
+  "base_blob_count": 873,
+  "branch": "work/146-148-ward-coercivity",
+  "complete_gate_claimed": false,
+  "executed_independent_commands": [
+    "python3 -I -B n1/research/cliff40_20261126/12/ward_coercivity/verify_ward_coercivity.py --check",
+    "python3 -I -B n1/research/cliff40_20261126/14/ward_period/verify_ward_period.py --check"
+  ],
+  "exit_codes": [
+    0,
+    0
+  ],
+  "files": [
+    {
+      "blob_sha": "b107e9ad945f7680039ab79511866ebb994d5e12",
+      "bytes": 4029,
+      "path": "n1/research/cliff40_20261126/12/ward_coercivity/CONTINUE.md",
+      "sha256": "704e968531c40b548edb807fb7284c00be212b3a9b29e1e59cdf6a0f77480db7"
+    },
+    {
+      "blob_sha": "dddc8d40f51409be90ac7cd44e2e259cd72ead21",
+      "bytes": 4771,
+      "path": "n1/research/cliff40_20261126/12/ward_coercivity/README.md",
+      "sha256": "1b72007b33f0a892ecfc9435ed5ef21735ff5fbf2fa588638d0b663c86e56209"
+    },
+    {
+      "blob_sha": "c5becadfb32b4119e1158c45cb244470913acc68",
+      "bytes": 29728,
+      "path": "n1/research/cliff40_20261126/12/ward_coercivity/full_ward_coefficient_conditioning.md",
+      "sha256": "b7886bb52232c7c5fdad8db794c163e31f5ff8a39f9fa57ec62fd448d2f37853"
+    },
+    {
+      "blob_sha": "c7eece9a9618be8b8c2bc7cd0620cf5e440d50a8",
+      "bytes": 593,
+      "path": "n1/research/cliff40_20261126/12/ward_coercivity/review/task12_replay.log",
+      "sha256": "93594f7019548b23de73c535c2f230168cf9f433eeb950621db6f5968313ff5c"
+    },
+    {
+      "blob_sha": "8596d8c15b70b33f5ae9f9a21fa68c9de5e55b15",
+      "bytes": 4468,
+      "path": "n1/research/cliff40_20261126/12/ward_coercivity/review/task12_review_receipt.json",
+      "sha256": "73b7fc9125faddd1ffb6119704599052792c6586158abab5e4e52b3e30aa2382"
+    },
+    {
+      "blob_sha": "593b9dd642016137263040fdc590f3f720a9ead7",
+      "bytes": 7878,
+      "path": "n1/research/cliff40_20261126/12/ward_coercivity/review/task12_scope_review.md",
+      "sha256": "93a3eb4865dc049f04018a67dadf16a20bab0dcc71b932fc9e1a138b1c7e4f3b"
+    },
+    {
+      "blob_sha": "b129e05dafaa2660bf1cc16712906a127f63032a",
+      "bytes": 6021,
+      "path": "n1/research/cliff40_20261126/12/ward_coercivity/source_registry.json",
+      "sha256": "6c39cc034cfefbb3583488086595ac3fb2db8c49a363c2fd8fa12e8849b0b207"
+    },
+    {
+      "blob_sha": "353f20370c879d1766aa2a013ab0763d672f1d35",
+      "bytes": 20420,
+      "path": "n1/research/cliff40_20261126/12/ward_coercivity/verify_ward_coercivity.py",
+      "sha256": "ac1e6ecd14f3e93a559df60d04f80cbcfa82141ef4956bd631681fb1ced58dd0"
+    },
+    {
+      "blob_sha": "facbd5b5b56afd8e5fbe478b5f6a9ad860587c14",
+      "bytes": 2408,
+      "path": "n1/research/cliff40_20261126/12/ward_coercivity/ward_coercivity_certificate.json",
+      "sha256": "f0f0a96f6034d0972860c8d6ec1497f3706d4d6a5d9cc50cb576841f1cf2900e"
+    },
+    {
+      "blob_sha": "08a466ebd1af3d40725bc48b1911894fcd6061d5",
+      "bytes": 771529,
+      "path": "n1/research/cliff40_20261126/12/ward_coercivity/ward_matrix_data.json",
+      "sha256": "d764b4eadc5c9ef924071cbf3c12ba7a6dfe71b490fd34d5cbd46619e97e9720"
+    },
+    {
+      "blob_sha": "300d2244ff8bac58374969e174bcb48b7e437729",
+      "bytes": 3976,
+      "path": "n1/research/cliff40_20261126/14/ward_period/CONTINUE.md",
+      "sha256": "cca4a671ee2f1d9bb24835fe0843e283c7a2634f359041511d1fc6d09ca28ffc"
+    },
+    {
+      "blob_sha": "93f423c7c5e16ee3e0af95ddef716c47c433f6ec",
+      "bytes": 6382,
+      "path": "n1/research/cliff40_20261126/14/ward_period/README.md",
+      "sha256": "93f45604e77e092aec4133210a06b99035c8622db96200817b3001f298cf1cd3"
+    },
+    {
+      "blob_sha": "7336df4d0ecf96e14bf5a85c08c47d331d7aa725",
+      "bytes": 28,
+      "path": "n1/research/cliff40_20261126/14/ward_period/requirements.txt",
+      "sha256": "96464f405b58137236b9c10c698be08a780ff7d062dd918ac40c0460f1b0831f"
+    },
+    {
+      "blob_sha": "79fd5c8c83e81d781b6b26312be9d3175c6c6788",
+      "bytes": 2882,
+      "path": "n1/research/cliff40_20261126/14/ward_period/review/task14_replay.log",
+      "sha256": "cff7a1759fe4c6151982ad0b00d14074c033ea3caec80d2669913e84d8897171"
+    },
+    {
+      "blob_sha": "60e465589f9e205189e1119d3e7a26c091e1cee7",
+      "bytes": 9957,
+      "path": "n1/research/cliff40_20261126/14/ward_period/review/task14_review_receipt.json",
+      "sha256": "434609a09b2eda6a92c63284fe828a58ca499d94c6517ad931bd52fad0a16e4f"
+    },
+    {
+      "blob_sha": "8c0c5683fa41c146210b7edd82967af5e2fad5a0",
+      "bytes": 10079,
+      "path": "n1/research/cliff40_20261126/14/ward_period/review/task14_scope_review.md",
+      "sha256": "913c87995b71dd64a052a7487186c01fcff236ec402562c6753126b51bc8fde7"
+    },
+    {
+      "blob_sha": "cfd56d2d2a0effd6b80e8db2be917c6bfdcffe66",
+      "bytes": 12387,
+      "path": "n1/research/cliff40_20261126/14/ward_period/source_registry.json",
+      "sha256": "9de3f35105edccef00d6be75c9fa0539c00b677b9169477409af51cc55818e37"
+    },
+    {
+      "blob_sha": "9c7962c316e36d885f130d6bd80a36193ad1cb82",
+      "bytes": 6763,
+      "path": "n1/research/cliff40_20261126/14/ward_period/upstream/guo_n42_uniqueness/vendor/ward_finite_tree_interval.py",
+      "sha256": "2db5d2914dcf66a6be847b347bba0c76a53e8574011753a272a500797817095a"
+    },
+    {
+      "blob_sha": "cb6e313f7d06dd0ba8201cb1a57244a0cedb466c",
+      "bytes": 8721,
+      "path": "n1/research/cliff40_20261126/14/ward_period/upstream/guo_n42_uniqueness/verify_n42_uniqueness.py",
+      "sha256": "7ac659b1a669d87e3d0ad559e428ea1fd4af95f8841bdcbdd0206a34e9d1dee6"
+    },
+    {
+      "blob_sha": "c2eb114112417549ebc1d113b2a753d6741e15f4",
+      "bytes": 3326,
+      "path": "n1/research/cliff40_20261126/14/ward_period/verification.log",
+      "sha256": "699449e484b97fff1ddbd188819397830229ca1f04766c61e86df0ac6558a7fb"
+    },
+    {
+      "blob_sha": "a2ed6250c0c67e35505beee2086d3206b9bcc5dd",
+      "bytes": 18904,
+      "path": "n1/research/cliff40_20261126/14/ward_period/verify_ward_period.py",
+      "sha256": "4d6321ade129637a46ff21a5120f6c02bdd479cd8e7290e99167f15b02c87446"
+    },
+    {
+      "blob_sha": "86b51e7b19ea1a1ac9379d1e40c07e7c30b677c6",
+      "bytes": 15441,
+      "path": "n1/research/cliff40_20261126/14/ward_period/ward_period_certificate.json",
+      "sha256": "c35916de5950c370a416822f36a2a8ffad2fde9fad47e729bca66176d8c2d5e5"
+    },
+    {
+      "blob_sha": "66b037def6b842bd9be252cda2fd65161324dc80",
+      "bytes": 29551,
+      "path": "n1/research/cliff40_20261126/14/ward_period/ward_period_conditioning.md",
+      "sha256": "4bd79e9daf0cf210f93b95e10a1e71c21120c58400b60e380354bcc67f31eacf"
+    }
+  ],
+  "frozen_gates": [
+    "C15",
+    "C16"
+  ],
+  "human_operator": "Li Botao",
+  "independent_mathematical_reviewer": "ChatGPT, GPT-6 Astra Pro, cliff_task_audit agent",
+  "input_main": "aac65b7e7e20d09d761487254c62fb962c06301c",
+  "input_tree": "26db71e47f2b9aaddb7797451950390b6779c27d",
+  "integrator": "ChatGPT, GPT-6 Astra Pro, coordinating agent",
+  "issues": [
+    146,
+    148
+  ],
+  "manifest_self_hash_excluded": true,
+  "mathematical_scope": "Complete local coefficient conditioning; full finite period-48 Ward reference and admitted physical comparison; no complete generated-history or uniform renormalization closure",
+  "official_score_change": 0,
+  "publication_method": "Create a Git tree from the immutable full base tree plus only these new paths; preserve every inherited blob including the two unmaterialized binary files",
+  "review_scope": "Distinct internal AI agents within one model family; not external human refereeing or Lean verification",
+  "schema": "cliff40-joint-ward-publication-manifest-v1",
+  "scientific_authors": [
+    "ChatGPT, GPT-6 Astra Pro, odd_calendar agent",
+    "ChatGPT, GPT-6 Astra Pro, terminal_normalization agent"
+  ]
+}

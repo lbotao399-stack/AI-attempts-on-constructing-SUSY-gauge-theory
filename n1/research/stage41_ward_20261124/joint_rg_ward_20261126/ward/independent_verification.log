@@ -1,0 +1,17 @@
+Command: python -I -B verify_kernel_contact.py
+Working directory: joint-rg-ward/ward
+Exit code: 0
+PASS complete 81-site forest: 80 edges, maximal path 8, maximal degree 5
+PASS covariance 353/675, radius 359/180, derivative constants 16 and 128
+PASS radius-two Ward multiplication costs and local constants 66 and 960
+Certificate: kernel_contact_verification.json
+
+Final strengthened proof replay
+Command: python -I -B verify_kernel_contact.py --check
+Working directory: joint-rg-ward/ward
+Exit code: 0
+PASS complete 81-site forest: 80 edges, maximal path 8, maximal degree 5
+PASS covariance 353/675, radius 359/180, derivative constants 16 and 128
+PASS complete coefficient-value radii: h=1 gives 517/540, h=2 gives 629/540
+PASS radius-two Ward multiplication costs and local constants 66 and 960
+Certificate verified: kernel_contact_verification.json

@@ -1,0 +1,78 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/cliff_task_audit",
+  "sources_checked": 9,
+  "checks": [
+    {
+      "revision": "17afe8b9a789252b287ff4faab11af546ad16052",
+      "path": "n1/research/october_recovery_20261125/15_majorana_block.md",
+      "bytes": 53183,
+      "sha256": "e22e2acfead29bab1f5a9aa0145ccd5cd23510dc827d647228435cd5062a02f1",
+      "git_blob": "e1a695158d0d8dc34b9537e7fa439afc77c68f79",
+      "verification": "Independent GitHub connector fetch at exact stated commit"
+    },
+    {
+      "revision": "0e175ed47901ee45e0e6d9fbf9d54a6476915191",
+      "path": "n1/research/cliff40_20261126/03/admitted_curved_history.md",
+      "bytes": 22314,
+      "sha256": "2aae2a74c228b53750063d89364b602f5117a53eed58b3c6f5f9b61944827300",
+      "git_blob": "75ed57ac564ec4296b8d05c090e3c1bb965c16db",
+      "verification": "Independent GitHub connector fetch at exact stated commit"
+    },
+    {
+      "revision": "dcca26f87e9dd50114da3be53f0aa06591ec14cc",
+      "path": "n1/research/cliff40_20261126/01/composed_kernel_and_gap.md",
+      "bytes": 18165,
+      "sha256": "cf499425d5d6dd4baca0a8da7b4c04ff2bce82573a92d4e2b7e35c8927984441",
+      "git_blob": "46b6cabb52ad06fee881aea3240013379db37a42",
+      "verification": "Independent GitHub connector fetch at exact stated commit"
+    },
+    {
+      "revision": "fe36a1e907970591eebf7bf74ef593c8575279b0",
+      "path": "n1/research/cliff40_20261126/15/joint_domain/complete_mass_recentering.md",
+      "bytes": 16528,
+      "sha256": "2edd2dc9cc175d04d76d7a5963eb8f3570935b39d43730170349aefe034f3f80",
+      "git_blob": "17ac6f29e29976770db3f989dff9f553c019c93e",
+      "verification": "Independent GitHub connector fetch at exact stated commit"
+    },
+    {
+      "revision": "fe36a1e907970591eebf7bf74ef593c8575279b0",
+      "path": "n1/research/cliff40_20261126/15/joint_domain/enlarged_free_mass_chart.md",
+      "bytes": 12821,
+      "sha256": "506f46931b963ebf37e4e45aae1b84419d3c8cc35d6ac210019c595531cf6679",
+      "git_blob": "f642dacedb54f5535840065c81de9e64be54f9fc",
+      "verification": "Independent GitHub connector fetch at exact stated commit"
+    },
+    {
+      "revision": "aac65b7e7e20d09d761487254c62fb962c06301c",
+      "path": "n1/research/stage30_20261124/wilson/exact_blocking.md",
+      "bytes": 10334,
+      "sha256": "c59fe23cdfb0d054e952ed1a1dc447b1242fb057580f432ad06dd1033822d3b2",
+      "git_blob": "e002bf79664cbee709479407f7ae9a9728935fc1",
+      "verification": "Local pinned main or previously independently reviewed PR167 bytes"
+    },
+    {
+      "revision": "aac65b7e7e20d09d761487254c62fb962c06301c",
+      "path": "n1/research/october_route_20261125/w5_soul_step/review/october_kernel_positivity.md",
+      "bytes": 5956,
+      "sha256": "4e385e4f251c80f460647561b68102a22275fd9851a5bdf5b0aea53229e2a51c",
+      "git_blob": "f22a60237ec92e9b301f1b787cf8e20698ebbf99",
+      "verification": "Local pinned main or previously independently reviewed PR167 bytes"
+    },
+    {
+      "revision": "aac65b7e7e20d09d761487254c62fb962c06301c",
+      "path": "n1/research/stage30_20261124/wilson/joint_density_norm.md",
+      "bytes": 8900,
+      "sha256": "519cba02d55478eddc33fc834816ceb3ccf560a2da960c753a080d8459b2f6c9",
+      "git_blob": "e76e609360bb4f870dbfb05d60d320cd97fd4436",
+      "verification": "Local pinned main or previously independently reviewed PR167 bytes"
+    },
+    {
+      "revision": "9ce8a0d8426c15488b61b60059a7ffa06b4021a0",
+      "path": "n1/research/cliff40_20261126/14/ward_period/ward_period_conditioning.md",
+      "bytes": 29551,
+      "sha256": "4bd79e9daf0cf210f93b95e10a1e71c21120c58400b60e380354bcc67f31eacf",
+      "git_blob": "66b037def6b842bd9be252cda2fd65161324dc80",
+      "verification": "Local pinned main or previously independently reviewed PR167 bytes"
+    }
+  ]
+}

@@ -1,0 +1,407 @@
+{
+  "schema_version": 2,
+  "document_role": "historical_internal_execution_checklist",
+  "is_canonical_score": false,
+  "purpose": "Preserve the former 13-item execution checklist and its bounded proof/replay findings. Its 7-to-8 completed-item change is not a construction score or a canonical point increment. Scientific status is governed only by the pinned 75-milestone ledger.",
+  "correction": {
+    "date": "2026-11-24",
+    "historical_document_commit": "a2f216badd57bb149553180bbb9ffd41689599a4",
+    "reason": "The current main coordination instructions identify a pre-existing canonical route-specific 75-milestone map. The provisional 13-item checklist cannot replace it or award scientific credit.",
+    "withdrawn_interpretation": "Any implication that closing internal item G06 adds one canonical construction point.",
+    "retained_finding": "The finite certified algorithm meets the historical internal G06 requirement; the internal completed-item count changes from 7 to 8.",
+    "identifier_warning": "Historical internal G01-G13 are unrelated to canonical obstruction G01-G29. Canonical scientific milestone identifiers are the category-specific A01-F10 identifiers."
+  },
+  "canonical_assessment": {
+    "map_version": "1.0.0",
+    "milestone_count": 75,
+    "total_weight": 100,
+    "source_commit": "a25ea6491ecb34f4d2ba52b31e75d47cc308b63a",
+    "assessment_blob_sha": "e6a8175f4a215937dd333fcc8469eb393168297c",
+    "assessment_url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a25ea6491ecb34f4d2ba52b31e75d47cc308b63a/n1/milestones/assessment.json",
+    "governance_commit_read": "e8387786d2f736d44f940021a288f96c44c7aaa2",
+    "assessed_main_commit": "56d3c3d41039713b0c9928c83086028f0065b81b",
+    "pinned_route_scores": {
+      "native_original": 24,
+      "native_corners": 26,
+      "wilson_majorana": 32
+    },
+    "historical_main_only_route_scores": {
+      "native_original": 20,
+      "native_corners": 21,
+      "wilson_majorana": 0
+    },
+    "points_added_by_this_contribution": {
+      "native_original": 0,
+      "native_corners": 0,
+      "wilson_majorana": 0
+    },
+    "newly_completed_milestones": [],
+    "scope": "The pinned historical assessment is reproduced for provenance only. This file neither edits nor regenerates the canonical ledger or coordination assessment. No current-main retally or cross-route transfer is claimed.",
+    "scope_review": "coordination/reviews/pr1-finite-source-errors.md"
+  },
+  "historical_internal_checklist": {
+    "checklist_id": "susy-current-route-13-v1",
+    "created_date": "2026-11-24",
+    "item_count": 13,
+    "counting_unit": "bounded internal execution items; no canonical scientific points",
+    "baseline": {
+      "repository_commit": "6eda9b504546c313b0f1a614fe41bccf51299ad6",
+      "assessment_kind": "Review of documented theorem scope and recorded verification, not independent re-proving of every inherited analytic argument.",
+      "repository_tree": "68dc9b951fb59928fa01cd06f31c199a502718c1",
+      "evidence_check": "All covered-gate evidence paths were checked in the exact restored baseline tree; physical curvature-row and contact-subtraction scope was checked directly for G09.",
+      "completed_item_count": 7,
+      "covered_internal_item_ids": [
+        "G01",
+        "G02",
+        "G03",
+        "G04",
+        "G05",
+        "G09",
+        "G13"
+      ]
+    },
+    "output_assessment": {
+      "status": "independent_analytic_and_replay_review_complete",
+      "assessment_kind": "Separately attributed AI review by distinct ChatGPT / GPT-6 Astra Pro instances of the two new written arguments and exact replays. This assesses internal execution items only, not canonical scientific completion, external human refereeing or formal verification.",
+      "evidence_updates": [
+        {
+          "evidence": [
+            "n1/stationary_ward_convergence.md",
+            "n1/stationary_ward_convergence.py"
+          ],
+          "result": "Constructive finite algorithm for the actual Craig block: certified Fourier multiplier evaluation, full omitted-alias and coefficient errors, rational finite Picard iteration, full-residual termination and field/action/response certificates.",
+          "implementation_scope": "Constructive general finite algorithm theorem and executable accuracy schedule plus runnable actual R=1 nonlinear replay; not a general production solver CLI and no efficient-complexity claim.",
+          "field_and_full_residual_domain": "Original coarse ball of radius 1/1228800 on the physical zero-ghost, zero-antifield slice.",
+          "generic_response_domain": "Half-radius coarse ball of radius 1/2457600; uniform Cauchy estimates apply to the field and full-residual maps.",
+          "a_posteriori_response_domain": "Specified directions, or induced finite column norm, on the full original ball when the complete tangent residual is enclosed.",
+          "input_and_derivative_conditions": "Rational-coefficient symbolic maps or computable point data with certified enclosure errors; cutoff, precision and iteration count are frozen before differentiation.",
+          "remaining_limits": [
+            "Full graded BV responses remain G07.",
+            "Feynman gauge-fixing Ward variation is retained explicitly.",
+            "The finite replay alone is not the proof of general termination."
+          ],
+          "internal_item_ids": [
+            "G06"
+          ],
+          "newly_covered_internal_items": 1,
+          "canonical_points_added": 0
+        },
+        {
+          "evidence": [
+            "n1/curvature_source_control.md",
+            "n1/curvature_source_control.py"
+          ],
+          "result": "Actual positive chiral-source probability; separated covariance rank at most C N^3; full normalized curvature-coefficient error at most C N^4 a exp(-eta d/(2a)) + N^(-V) exp(C V), including saturated source kernels.",
+          "source_scope": "Actual real scalar chiral profiles, their common positive site floors, and their stated interpolation paths to zero and 2I; Hermitian positivity plus the Majorana transpose relation alone is insufficient.",
+          "audit_points": [
+            "Noncommuting Woodbury matrix order.",
+            "Inverse determinant moment in the actual sourced measure.",
+            "Strict left-singular spectral projector with repeated singular values.",
+            "Doubled Pfaffian phase, reference orientation and kernel saturation.",
+            "Unnormalized polynomial bound before removal of the site floor and division by both partition functions."
+          ],
+          "corrected_overclaim": "An excluded positive Hermitian Majorana-compatible source has oriented Pfaffian ratio 7/20 + i/5; the claim was restricted to the chiral charge-compatible real source class and the counterexample was retained.",
+          "remaining_limits": [
+            "Retained normalized integrals have no proved continuum limit here.",
+            "Complete source variations and renormalized SUSY Ward cancellation remain G10.",
+            "No full gauge-measure sampler or physical deterministic spectral gap is supplied."
+          ],
+          "internal_item_ids": [
+            "G02",
+            "G03",
+            "G09"
+          ],
+          "newly_covered_internal_items": 0,
+          "canonical_points_added": 0
+        }
+      ],
+      "independent_replay_commands": [
+        {
+          "command": "python3 -I -B n1/stationary_ward_convergence.py",
+          "result": "passed",
+          "scope": "Actual Craig bump, finite nonlinear solve, accuracy schedule, full residual and response budgets, nonzero omitted-alias control."
+        },
+        {
+          "command": "python3 -I -B n1/curvature_source_control.py",
+          "result": "passed",
+          "scope": "Exact finite source identities, wrong-order and phase controls, kernel saturation, floor error, source reality restriction, repeated singular values and sourced normalization."
+        }
+      ],
+      "completed_item_count": 8,
+      "newly_covered_item_count": 1,
+      "newly_covered_internal_item_ids": [
+        "G06"
+      ],
+      "covered_internal_item_ids": [
+        "G01",
+        "G02",
+        "G03",
+        "G04",
+        "G05",
+        "G06",
+        "G09",
+        "G13"
+      ],
+      "open_internal_item_ids": [
+        "G07",
+        "G08",
+        "G10",
+        "G11",
+        "G12"
+      ],
+      "output_commit": "a2f216badd57bb149553180bbb9ffd41689599a4"
+    },
+    "integration_history": {
+      "main_commit": "a3eea9cfaed4185718b40d410fa59f5ce72e2090",
+      "explanation": "New upstream source, stronger constants/rank estimates, and additional replay programs do not automatically close another gate.",
+      "additional_main_commit": "3287c5d9ddcb8c2b53ce05b93586fa6d3d6a69bb",
+      "additional_main_tree": "dae87daf5999cd5562b6f1b3869c17b2190d74cb",
+      "additional_main_scope": "One further upstream commit changed three files and strengthened the prescribed singular-window estimates; it earns no additional gate.",
+      "canonical_points_added": 0
+    },
+    "items": [
+      {
+        "id": "G01",
+        "title": "Actual finite-cutoff massless measure",
+        "scope": "Original compact SU(2) gauge law",
+        "criterion": "The fundamental-admissible Haar integral with exactly massless adjoint Majorana weight is well defined, gauge invariant, and has a strictly positive source-free partition function at the stated finite cutoffs; all sectors and kernel strata are accounted for.",
+        "evidence": [
+          "n1/gauge_measure.md",
+          "n1/massless_partition_bound.md",
+          "n1/sector_normalization.md"
+        ],
+        "next": "Retain the exact law and its hypotheses when importing further estimates.",
+        "id_namespace": "historical_internal_checklist_only",
+        "baseline_covered": true,
+        "output_covered": true
+      },
+      {
+        "id": "G02",
+        "title": "Physical finite-source identities through kernels",
+        "scope": "Original compact measure and original source rows",
+        "criterion": "Every fixed finite ordered gluino insertion has an exact unnormalized formula including zero-mode saturation, and the original normalization is explicit. A formula valid only where the physical Dirac inverse exists does not suffice.",
+        "evidence": [
+          "n1/fermion_refinement.md",
+          "n1/gluino_source_mass_endpoint.md"
+        ],
+        "next": "Preserve the physical rows, index sectors, Majorana orientation and contact prescription in each new approximation.",
+        "id_namespace": "historical_internal_checklist_only",
+        "baseline_covered": true,
+        "output_covered": true
+      },
+      {
+        "id": "G03",
+        "title": "Normalized auxiliary-cutoff and mass removal",
+        "scope": "Fixed physical gauge spacing, full gauge integral",
+        "criterion": "Quantitative removal of the auxiliary heat cutoff and gluino regulator mass is established for the stated fixed finite source lists after division by the actual partition function. The order of limits and admissible error trajectory are explicit.",
+        "evidence": [
+          "n1/fermion_refinement.md",
+          "n1/gluino_source_mass_endpoint.md"
+        ],
+        "next": "Do not identify auxiliary refinement with the physical continuum limit.",
+        "id_namespace": "historical_internal_checklist_only",
+        "baseline_covered": true,
+        "output_covered": true
+      },
+      {
+        "id": "G04",
+        "title": "All-orders local classical BV construction",
+        "scope": "Joint stationary block near its specified reference",
+        "criterion": "An analytic classical master-action germ, with every required canonical field/ghost/antifield slot, is constructed to all field orders in the stated neighborhood. Finite Taylor cancellation alone is insufficient.",
+        "evidence": [
+          "n1/joint_bv.md",
+          "n1/flat_background_block.md"
+        ],
+        "next": "Keep this germ distinct from a global compact-link construction.",
+        "id_namespace": "historical_internal_checklist_only",
+        "baseline_covered": true,
+        "output_covered": true
+      },
+      {
+        "id": "G05",
+        "title": "All-mode physical stationary and Ward-error estimates",
+        "scope": "Physical zero-ghost/zero-antifield slice and explicit small-field ball",
+        "criterion": "Full-alias stationary convergence, actual field/action error, tangent response and the corresponding physical Ward residual are quantitatively bounded uniformly in the stated periods. Omitted nonlinear modes and the physical gauge-fixing variation are retained.",
+        "evidence": [
+          "n1/nonconstant_stationary_control.md",
+          "n1/nonconstant_stationary_control.py"
+        ],
+        "next": "A sharper constant or another finite example does not earn a second point for this gate.",
+        "id_namespace": "historical_internal_checklist_only",
+        "baseline_covered": true,
+        "output_covered": true
+      },
+      {
+        "id": "G06",
+        "title": "Finite certified algorithm for the actual smooth block",
+        "scope": "Same actual Craig weight and stationary equations as G05",
+        "criterion": "A finite executable procedure encloses the actual smooth-block multipliers, controls every omitted alias, certifies full residuals and stopping, and supplies field, action and response errors. A proof of finite termination for a requested attainable tolerance is included. Exact-Fourier-multiplier or infinite-inverse oracles and finite toy replays alone do not close this gate.",
+        "evidence": [],
+        "next": "Preserve the finite algorithm's actual-weight, full-residual, computable-input and half-ball response scope. The full graded BV extension remains the distinct G07 obligation.",
+        "id_namespace": "historical_internal_checklist_only",
+        "baseline_covered": false,
+        "output_covered": true
+      },
+      {
+        "id": "G07",
+        "title": "Quantitative full graded BV response control",
+        "scope": "Joint block with gauge, antifield and rigid-ghost data retained",
+        "criterion": "The full graded stationary approximation has explicit bounds for all required canonical response slots and the complete off-stationary master-equation defect, including its linear and quadratic residual terms. Physical-slice estimates cannot be reused as unstated full BV estimates.",
+        "evidence": [
+          "n1/stationary_residual_control.md",
+          "n1/stationary_bv_residual.py"
+        ],
+        "next": "Prove the missing ghost, antifield and rigid-ghost derivative estimates in a specified function space.",
+        "id_namespace": "historical_internal_checklist_only",
+        "baseline_covered": false,
+        "output_covered": false
+      },
+      {
+        "id": "G08",
+        "title": "Physical compact quantum density versus BV density",
+        "scope": "A single identified interacting quantum theory",
+        "criterion": "The chosen local quantum BV density is identified with the physical compact Haar-Berezin construction for the needed normalized sources, or the current route is replaced by an explicitly documented equivalent direct construction. Existence of a quantum germ for a freely chosen density does not identify it with the physical measure.",
+        "evidence": [
+          "n1/finite_volume_quantum_bv.md",
+          "n1/quantum_ward_control.md"
+        ],
+        "next": "Control the change of density, source/contact transport and any domain terms; do not silently combine results from different measures.",
+        "id_namespace": "historical_internal_checklist_only",
+        "baseline_covered": false,
+        "output_covered": false
+      },
+      {
+        "id": "G09",
+        "title": "Physical supercurrent high-spectrum error",
+        "scope": "Original fluctuating measure, physical source rows and stated tests",
+        "criterion": "The omitted high-spectrum part of an actual supercurrent insertion has a cutoff-dependent error tending to zero at fixed physical tests, including its local contact subtraction and quantum normalization. Bounds for uniformly bounded artificial test rows alone are insufficient.",
+        "evidence": [
+          "n1/supercurrent_contact_subtraction.md",
+          "n1/separated_gluino_spectrum.md"
+        ],
+        "next": "Current-main rank and time-slab improvements strengthen this covered gate; they do not by themselves close the remaining signed low-spectrum limit.",
+        "id_namespace": "historical_internal_checklist_only",
+        "baseline_covered": true,
+        "output_covered": true
+      },
+      {
+        "id": "G10",
+        "title": "Normalized nonperturbative SUSY Ward limit",
+        "scope": "Renormalized physical composite-source hierarchy",
+        "criterion": "The complete supersymmetry Ward defect tends to zero for the required generating family of renormalized physical insertions along the specified continuum trajectory, including the retained low spectrum, source variations, contact terms and measure/domain terms. One background, one temporal channel or a fixed-cutoff weak-coupling cancellation is insufficient.",
+        "evidence": [
+          "n1/quantum_ward_control.md",
+          "n1/supercurrent_channels.md"
+        ],
+        "next": "Control the remaining signed low-spectrum contributions with the original curvature rows and establish their renormalized Ward cancellation.",
+        "id_namespace": "historical_internal_checklist_only",
+        "baseline_covered": false,
+        "output_covered": false
+      },
+      {
+        "id": "G11",
+        "title": "Nontrivial four-dimensional continuum hierarchy",
+        "scope": "Actual adjoint-Majorana theory with the chosen regulator or a proved transfer",
+        "criterion": "A common continuum hierarchy for the required normalized bosonic and fermionic correlations exists on an explicitly stated renormalized trajectory and in a stated order of cutoff/volume limits, with the claimed nontriviality. An imported theorem must match field content, regulator or universality comparison, and the source hierarchy. A common subsequence is acceptable if it matches the stated existence target; uniqueness is not silently required.",
+        "evidence": [
+          "n1/ym_transfer_interfaces.md",
+          "n1/ym_inheritance.md"
+        ],
+        "next": "Instantiate a suitable released gauge-fermion theorem or prove the missing physical source/limit estimates.",
+        "id_namespace": "historical_internal_checklist_only",
+        "baseline_covered": false,
+        "output_covered": false
+      },
+      {
+        "id": "G12",
+        "title": "Graded reconstruction and supersymmetry on physical states",
+        "scope": "The same limiting hierarchy as G10-G11",
+        "criterion": "The limiting correlations satisfy the required reconstruction, positivity/unitarity and graded locality conditions, and give the claimed supersymmetry generators/algebra on physical states. Purely bosonic reconstruction or a formal classical charge does not suffice. A mass-gap theorem is not required by this gate.",
+        "evidence": [
+          "n1/ym_transfer_interfaces.md"
+        ],
+        "next": "Verify the fermionic reconstruction and operator/charge hypotheses in the actual limiting theory.",
+        "id_namespace": "historical_internal_checklist_only",
+        "baseline_covered": false,
+        "output_covered": false
+      },
+      {
+        "id": "G13",
+        "title": "Reproducible computational evidence with scoped audits",
+        "scope": "Computational checks used by the stated analytic claims",
+        "criterion": "The exact calculations have source-controlled entry points, stated dependencies, machine-readable results/source hashes, meaningful failure controls, and explicit distinctions between finite replay, written analysis and independently audited scope. Extra files or extra passing tests earn no further points.",
+        "evidence": [
+          "verify.py",
+          "n1/interacting_certificate.json",
+          "AGENT-DISCUSSION.md"
+        ],
+        "next": "Update the receipt and audit new mathematical arguments; preserve failures and limits.",
+        "id_namespace": "historical_internal_checklist_only",
+        "baseline_covered": true,
+        "output_covered": true
+      }
+    ],
+    "limitations": "These internal items combine different scoped methods. A local BV germ, a finite solver and an actual finite-cutoff compact quantum measure are not automatically one identified continuum theory. The full graded response, physical measure match, continuum Ward limit, interacting hierarchy and reconstructed supercharges remain unresolved."
+  },
+  "canonical_evidence_mapping": [
+    {
+      "result": "stationary_ward_convergence",
+      "route": "auxiliary_joint_BV_method",
+      "related_milestones": [
+        "B10",
+        "C11",
+        "E07"
+      ],
+      "related_obstructions": [
+        "G09",
+        "G21"
+      ],
+      "canonical_points_added": 0,
+      "reason": "A finite stationary algorithm on a physical small-field slice does not identify its density with the compact Haar-Berezin law, integrate full-source gauge fluctuations, or control the complete source-weighted physical Ward defect."
+    },
+    {
+      "result": "curvature_source_control",
+      "route": "native_original",
+      "strengthens_already_complete": [
+        "A03",
+        "A04",
+        "C08",
+        "E05"
+      ],
+      "additional_partial_evidence": [
+        "C14",
+        "D01",
+        "E07"
+      ],
+      "not_closed": [
+        "B05",
+        "B10",
+        "C14",
+        "C18",
+        "D01",
+        "E07"
+      ],
+      "related_obstructions": [
+        "G07",
+        "G11",
+        "G16",
+        "G22"
+      ],
+      "canonical_points_added": 0,
+      "reason": "The sourced rank/error reduction and kernel-safe floor comparison retain an uncontrolled low-source contribution. An exp(C V) envelope does not provide the required full-source partition ratio, volume-uniform source norm, scale induction, physical-cutoff convergence or full Ward-defect control."
+    }
+  ],
+  "review_attribution": {
+    "human_operator": "李博滔",
+    "system": "ChatGPT / GPT-6 Astra Pro",
+    "reviewer_instance": "score_audit",
+    "author_instances": [
+      "classical_completion",
+      "quantum_endpoint"
+    ],
+    "review_type": "Separate AI scope review by distinct instances; not external human refereeing or formal verification.",
+    "task_id": "audit-baseline",
+    "issue_url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/10",
+    "issue_observation": "Read open and unassigned with zero comments on 2026-11-24; this reviewer made no ownership claim or issue mutation."
+  }
+}

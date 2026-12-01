@@ -1,0 +1,123 @@
+{
+  "scope": "Exact finite certificates; the all-volume theorem is proved in dyadic_majorana_normalization.md.",
+  "floating_point_used": false,
+  "color_representation": "Three-dimensional adjoint of SU(2)",
+  "one_Majorana_generators_per_spatial_site_and_time": 12,
+  "one_site_charge_Pfaffian": "-1",
+  "all_Pfaffian_squares_equal_exact_determinants": true,
+  "negative_background_inside_kappa_less_than_one_sixth": true,
+  "dyadic_seam_exponent_identity": true,
+  "endpoint_kappa_one_sixth_example": {
+    "quaternion_representatives": [
+      [
+        20,
+        1,
+        0,
+        0
+      ],
+      [
+        20,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ]
+    ],
+    "Hermitian_part_color_eigenvalues": [
+      "2/1203",
+      "2/1203",
+      "4/1203"
+    ],
+    "one_slice_Pfaffian": "-256/18849725007129",
+    "strictly_nonzero": true
+  },
+  "quaternion_representatives": [
+    [
+      [
+        20,
+        2,
+        0,
+        -1
+      ],
+      [
+        20,
+        -1,
+        -3,
+        1
+      ],
+      [
+        20,
+        -2,
+        0,
+        -1
+      ]
+    ],
+    [
+      [
+        20,
+        0,
+        -1,
+        1
+      ],
+      [
+        20,
+        0,
+        1,
+        3
+      ],
+      [
+        20,
+        1,
+        1,
+        0
+      ]
+    ]
+  ],
+  "certificates": [
+    {
+      "kappa": "1/7",
+      "one_slice_Pfaffians_in_canonical_orientation": [
+        "-25506291956840089/534677583655228505625",
+        "-239122785483689/8070123703317579225"
+      ],
+      "reflected_two_slice_backgrounds": [
+        {
+          "Pfaffian": "2104347410899935351097494053719921/285880118463393876829878203333570656640625",
+          "Pfaffian_minus_half_Pfaffian_squared": "184606537334904118673617795072/36302237265192873248238502010612146875",
+          "strictly_positive_remainder": true
+        },
+        {
+          "Pfaffian": "167663717680775198386668933521/65126896586848239471606596914151600625",
+          "Pfaffian_minus_half_Pfaffian_squared": "631337206533124866542765056/372153694781989939837751982366580575",
+          "strictly_positive_remainder": true
+        }
+      ],
+      "mixed_two_slice_background_Pfaffian": "5026053404784964972322568286721/4314914241488627435767681465389295640625"
+    },
+    {
+      "kappa": "83/500",
+      "one_slice_Pfaffians_in_canonical_orientation": [
+        "-42270348159866318004001/44381684314215087890625000000",
+        "-48720962256531085009/408458696539306640625000000"
+      ],
+      "reflected_two_slice_backgrounds": [
+        {
+          "Pfaffian": "2741538386247074580140922616117872774588913947841/1969733902566645576319012083113193511962890625000000000000",
+          "Pfaffian_minus_half_Pfaffian_squared": "475651320123874699014644062701566041720878809/341967691417820412555384042207151651382446289062500000",
+          "strictly_positive_remainder": true
+        },
+        {
+          "Pfaffian": "39372088478477809286429216231557141390537966961/280455529894808765663331784307956695556640625000000000000",
+          "Pfaffian_minus_half_Pfaffian_squared": "24605061396694666359681525986139916411089313/175284706184255478539582365192472934722900390625000000",
+          "strictly_positive_remainder": true
+        }
+      ],
+      "mixed_two_slice_background_Pfaffian": "-220971956323202198937139040911795322960363162791/743251481933334731580455638468265533447265625000000000000"
+    }
+  ]
+}

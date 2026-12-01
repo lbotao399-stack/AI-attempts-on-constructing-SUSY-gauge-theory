@@ -1,0 +1,671 @@
+{
+  "utc": "2026-11-25T14:36:32.410667+00:00",
+  "issues": [],
+  "review_scope": "Only checkpoint 5 README, manifest, accepted-file bindings, status and newly appended discussion; no mathematical-body rereview or fresh formal compilation.",
+  "frozen_hashes": {
+    "readme": "9cb8a3d7b2db60943573ba3fde071617dff34aa3317b3d04b66b924ce80d0145",
+    "manifest": "c2c43a0de267848f505f6347a4d4037f16d808e47ac07ad766537307b2c252b1",
+    "discussion": "dabdd9345d752006748987e4c889698bd1f62ee42a049d8a3ad3e726cd558859",
+    "append": "34be773c6f24922d06c607cfe2c2baeb762ff0a33ba905ec2ad90ffe0e1d8d43"
+  },
+  "all_frozen_hashes_match": true,
+  "unit_count": 26,
+  "registry_count": 22,
+  "unique_source_files": 495,
+  "unique_declaration_locations": 4366,
+  "units": [
+    {
+      "path": "source_identity_and_acceptance.md",
+      "file_hash_matches": true,
+      "review": "review/source_identity_and_acceptance_review.md",
+      "review_hash_matches": true,
+      "accepted_hash_present": true,
+      "distinct_internal_author_reviewer_attribution_manually_checked": true
+    },
+    {
+      "path": "foundational_derivations.md",
+      "file_hash_matches": true,
+      "review": "review/foundational_review.md",
+      "review_hash_matches": true,
+      "accepted_hash_present": true,
+      "distinct_internal_author_reviewer_attribution_manually_checked": true
+    },
+    {
+      "path": "exact_blocking_derivation.md",
+      "file_hash_matches": true,
+      "review": "review/exact_blocking_review.md",
+      "review_hash_matches": true,
+      "accepted_hash_present": true,
+      "distinct_internal_author_reviewer_attribution_manually_checked": true
+    },
+    {
+      "path": "understanding/pure_supplier_chain.md",
+      "file_hash_matches": true,
+      "review": "review/pure_supplier_chain_review.md",
+      "review_hash_matches": true,
+      "accepted_hash_present": true,
+      "distinct_internal_author_reviewer_attribution_manually_checked": true
+    },
+    {
+      "path": "understanding/stationary_energy_derivation.md",
+      "file_hash_matches": true,
+      "review": "understanding/stationary_energy_source_review.md",
+      "review_hash_matches": true,
+      "accepted_hash_present": true,
+      "distinct_internal_author_reviewer_attribution_manually_checked": true
+    },
+    {
+      "path": "understanding/coupling_reset_derivation.md",
+      "file_hash_matches": true,
+      "review": "review/coupling_reset_review.md",
+      "review_hash_matches": true,
+      "accepted_hash_present": true,
+      "distinct_internal_author_reviewer_attribution_manually_checked": true
+    },
+    {
+      "path": "understanding/history_selection_and_running.md",
+      "file_hash_matches": true,
+      "review": "review/history_selection_review.md",
+      "review_hash_matches": true,
+      "accepted_hash_present": true,
+      "distinct_internal_author_reviewer_attribution_manually_checked": true
+    },
+    {
+      "path": "understanding/connected_source_propagation_derivation.md",
+      "file_hash_matches": true,
+      "review": "review/connected_source_propagation_review.md",
+      "review_hash_matches": true,
+      "accepted_hash_present": true,
+      "distinct_internal_author_reviewer_attribution_manually_checked": true
+    },
+    {
+      "path": "understanding/uv_cauchy_derivation.md",
+      "file_hash_matches": true,
+      "review": "review/uv_cauchy_review.md",
+      "review_hash_matches": true,
+      "accepted_hash_present": true,
+      "distinct_internal_author_reviewer_attribution_manually_checked": true
+    },
+    {
+      "path": "understanding/scalar_os_derivation.md",
+      "file_hash_matches": true,
+      "review": "review/scalar_os_review.md",
+      "review_hash_matches": true,
+      "accepted_hash_present": true,
+      "distinct_internal_author_reviewer_attribution_manually_checked": true
+    },
+    {
+      "path": "understanding/one_loop_coefficient_derivation.md",
+      "file_hash_matches": true,
+      "review": "understanding/one_loop_coefficient_source_review.md",
+      "review_hash_matches": true,
+      "accepted_hash_present": true,
+      "distinct_internal_author_reviewer_attribution_manually_checked": true
+    },
+    {
+      "path": "understanding/one_loop_supplier_provenance.md",
+      "file_hash_matches": true,
+      "review": "review/one_loop_supplier_review.md",
+      "review_hash_matches": true,
+      "accepted_hash_present": true,
+      "distinct_internal_author_reviewer_attribution_manually_checked": true
+    },
+    {
+      "path": "understanding/one_loop_uniform_remainder_derivation.md",
+      "file_hash_matches": true,
+      "review": "review/one_loop_uniform_remainder_review.md",
+      "review_hash_matches": true,
+      "accepted_hash_present": true,
+      "distinct_internal_author_reviewer_attribution_manually_checked": true
+    },
+    {
+      "path": "understanding/large_field_packet_producer_derivation.md",
+      "file_hash_matches": true,
+      "review": "understanding/large_field_packet_producer_source_review.md",
+      "review_hash_matches": true,
+      "accepted_hash_present": true,
+      "distinct_internal_author_reviewer_attribution_manually_checked": true
+    },
+    {
+      "path": "understanding/ordered_ir_extraction_derivation.md",
+      "file_hash_matches": true,
+      "review": "review/ordered_ir_extraction_review.md",
+      "review_hash_matches": true,
+      "accepted_hash_present": true,
+      "distinct_internal_author_reviewer_attribution_manually_checked": true
+    },
+    {
+      "path": "understanding/compact_character_measure_derivation.md",
+      "file_hash_matches": true,
+      "review": "review/compact_character_measure_review.md",
+      "review_hash_matches": true,
+      "accepted_hash_present": true,
+      "distinct_internal_author_reviewer_attribution_manually_checked": true
+    },
+    {
+      "path": "understanding/local_nonlinear_defect_derivation.md",
+      "file_hash_matches": true,
+      "review": "review/local_nonlinear_defect_review.md",
+      "review_hash_matches": true,
+      "accepted_hash_present": true,
+      "distinct_internal_author_reviewer_attribution_manually_checked": true
+    },
+    {
+      "path": "understanding/repeated_mayer_log_derivation.md",
+      "file_hash_matches": true,
+      "review": "review/repeated_mayer_log_review.md",
+      "review_hash_matches": true,
+      "accepted_hash_present": true,
+      "distinct_internal_author_reviewer_attribution_manually_checked": true
+    },
+    {
+      "path": "understanding/all_period_metric_derivation.md",
+      "file_hash_matches": true,
+      "review": "review/all_period_metric_review.md",
+      "review_hash_matches": true,
+      "accepted_hash_present": true,
+      "distinct_internal_author_reviewer_attribution_manually_checked": true
+    },
+    {
+      "path": "understanding/ground_commutativity_derivation.md",
+      "file_hash_matches": true,
+      "review": "review/ground_commutativity_review.md",
+      "review_hash_matches": true,
+      "accepted_hash_present": true,
+      "distinct_internal_author_reviewer_attribution_manually_checked": true
+    },
+    {
+      "path": "understanding/unhit_gauge_stitches_derivation.md",
+      "file_hash_matches": true,
+      "review": "review/unhit_gauge_stitches_review.md",
+      "review_hash_matches": true,
+      "accepted_hash_present": true,
+      "distinct_internal_author_reviewer_attribution_manually_checked": true
+    },
+    {
+      "path": "understanding/whole_word_train_limit_derivation.md",
+      "file_hash_matches": true,
+      "review": "review/whole_word_train_limit_review.md",
+      "review_hash_matches": true,
+      "accepted_hash_present": true,
+      "distinct_internal_author_reviewer_attribution_manually_checked": true
+    },
+    {
+      "path": "understanding/all_history_filter_alias_derivation.md",
+      "file_hash_matches": true,
+      "review": "review/all_history_filter_alias_review.md",
+      "review_hash_matches": true,
+      "accepted_hash_present": true,
+      "distinct_internal_author_reviewer_attribution_manually_checked": true
+    },
+    {
+      "path": "understanding/forced_scalar_restoration_derivation.md",
+      "file_hash_matches": true,
+      "review": "review/forced_scalar_restoration_review.md",
+      "review_hash_matches": true,
+      "accepted_hash_present": true,
+      "distinct_internal_author_reviewer_attribution_manually_checked": true
+    },
+    {
+      "path": "understanding/forest_averaged_restoration_derivation.md",
+      "file_hash_matches": true,
+      "review": "review/forest_averaged_restoration_review.md",
+      "review_hash_matches": true,
+      "accepted_hash_present": true,
+      "distinct_internal_author_reviewer_attribution_manually_checked": true
+    },
+    {
+      "path": "understanding/slab_steady_producer_derivation.md",
+      "file_hash_matches": true,
+      "review": "review/slab_steady_producer_review.md",
+      "review_hash_matches": true,
+      "accepted_hash_present": true,
+      "distinct_internal_author_reviewer_attribution_manually_checked": true
+    }
+  ],
+  "registries": [
+    {
+      "path": "understanding/connected_source_registry.json",
+      "registry_hash_matches": true,
+      "check_hash_matches": true,
+      "status_pass": true,
+      "nonformal": true,
+      "file_counts_match": true,
+      "declaration_counts_match": true,
+      "files": 45,
+      "declarations": 262
+    },
+    {
+      "path": "understanding/history_source_registry.json",
+      "registry_hash_matches": true,
+      "check_hash_matches": true,
+      "status_pass": true,
+      "nonformal": true,
+      "file_counts_match": true,
+      "declaration_counts_match": true,
+      "files": 9,
+      "declarations": 68
+    },
+    {
+      "path": "understanding/scalar_os_source_registry.json",
+      "registry_hash_matches": true,
+      "check_hash_matches": true,
+      "status_pass": true,
+      "nonformal": true,
+      "file_counts_match": true,
+      "declaration_counts_match": true,
+      "files": 23,
+      "declarations": 156
+    },
+    {
+      "path": "understanding/source_registry.json",
+      "registry_hash_matches": true,
+      "check_hash_matches": true,
+      "status_pass": true,
+      "nonformal": true,
+      "file_counts_match": true,
+      "declaration_counts_match": true,
+      "files": 48,
+      "declarations": 319
+    },
+    {
+      "path": "understanding/stationary_source_registry.json",
+      "registry_hash_matches": true,
+      "check_hash_matches": true,
+      "status_pass": true,
+      "nonformal": true,
+      "file_counts_match": true,
+      "declaration_counts_match": true,
+      "files": 27,
+      "declarations": 133
+    },
+    {
+      "path": "understanding/uv_source_registry.json",
+      "registry_hash_matches": true,
+      "check_hash_matches": true,
+      "status_pass": true,
+      "nonformal": true,
+      "file_counts_match": true,
+      "declaration_counts_match": true,
+      "files": 42,
+      "declarations": 197
+    },
+    {
+      "path": "understanding/one_loop_coefficient_source_registry.json",
+      "registry_hash_matches": true,
+      "check_hash_matches": true,
+      "status_pass": true,
+      "nonformal": true,
+      "file_counts_match": true,
+      "declaration_counts_match": true,
+      "files": 11,
+      "declarations": 167
+    },
+    {
+      "path": "understanding/one_loop_supplier_registry.json",
+      "registry_hash_matches": true,
+      "check_hash_matches": true,
+      "status_pass": true,
+      "nonformal": true,
+      "file_counts_match": true,
+      "declaration_counts_match": true,
+      "files": 39,
+      "declarations": 219
+    },
+    {
+      "path": "understanding/one_loop_uniform_remainder_source_registry.json",
+      "registry_hash_matches": true,
+      "check_hash_matches": true,
+      "status_pass": true,
+      "nonformal": true,
+      "file_counts_match": true,
+      "declaration_counts_match": true,
+      "files": 14,
+      "declarations": 228
+    },
+    {
+      "path": "understanding/large_field_source_registry.json",
+      "registry_hash_matches": true,
+      "check_hash_matches": true,
+      "status_pass": true,
+      "nonformal": true,
+      "file_counts_match": true,
+      "declaration_counts_match": true,
+      "files": 71,
+      "declarations": 465
+    },
+    {
+      "path": "understanding/ordered_ir_source_registry.json",
+      "registry_hash_matches": true,
+      "check_hash_matches": true,
+      "status_pass": true,
+      "nonformal": true,
+      "file_counts_match": true,
+      "declaration_counts_match": true,
+      "files": 23,
+      "declarations": 214
+    },
+    {
+      "path": "understanding/compact_character_measure_source_registry.json",
+      "registry_hash_matches": true,
+      "check_hash_matches": true,
+      "status_pass": true,
+      "nonformal": true,
+      "file_counts_match": true,
+      "declaration_counts_match": true,
+      "files": 14,
+      "declarations": 78
+    },
+    {
+      "path": "understanding/local_nonlinear_defect_source_registry.json",
+      "registry_hash_matches": true,
+      "check_hash_matches": true,
+      "status_pass": true,
+      "nonformal": true,
+      "file_counts_match": true,
+      "declaration_counts_match": true,
+      "files": 20,
+      "declarations": 219
+    },
+    {
+      "path": "understanding/mayer_source_registry.json",
+      "registry_hash_matches": true,
+      "check_hash_matches": true,
+      "status_pass": true,
+      "nonformal": true,
+      "file_counts_match": true,
+      "declaration_counts_match": true,
+      "files": 47,
+      "declarations": 366
+    },
+    {
+      "path": "understanding/all_period_metric_source_registry.json",
+      "registry_hash_matches": true,
+      "check_hash_matches": true,
+      "status_pass": true,
+      "nonformal": true,
+      "file_counts_match": true,
+      "declaration_counts_match": true,
+      "files": 57,
+      "declarations": 350
+    },
+    {
+      "path": "understanding/ground_commutativity_source_registry.json",
+      "registry_hash_matches": true,
+      "check_hash_matches": true,
+      "status_pass": true,
+      "nonformal": true,
+      "file_counts_match": true,
+      "declaration_counts_match": true,
+      "files": 13,
+      "declarations": 67
+    },
+    {
+      "path": "understanding/unhit_gauge_stitches_source_registry.json",
+      "registry_hash_matches": true,
+      "check_hash_matches": true,
+      "status_pass": true,
+      "nonformal": true,
+      "file_counts_match": true,
+      "declaration_counts_match": true,
+      "files": 32,
+      "declarations": 355
+    },
+    {
+      "path": "understanding/whole_word_train_source_registry.json",
+      "registry_hash_matches": true,
+      "check_hash_matches": true,
+      "status_pass": true,
+      "nonformal": true,
+      "file_counts_match": true,
+      "declaration_counts_match": true,
+      "files": 12,
+      "declarations": 65
+    },
+    {
+      "path": "understanding/all_history_filter_alias_source_registry.json",
+      "registry_hash_matches": true,
+      "check_hash_matches": true,
+      "status_pass": true,
+      "nonformal": true,
+      "file_counts_match": true,
+      "declaration_counts_match": true,
+      "files": 19,
+      "declarations": 308
+    },
+    {
+      "path": "understanding/forced_scalar_restoration_source_registry.json",
+      "registry_hash_matches": true,
+      "check_hash_matches": true,
+      "status_pass": true,
+      "nonformal": true,
+      "file_counts_match": true,
+      "declaration_counts_match": true,
+      "files": 21,
+      "declarations": 264
+    },
+    {
+      "path": "understanding/forest_averaged_restoration_source_registry.json",
+      "registry_hash_matches": true,
+      "check_hash_matches": true,
+      "status_pass": true,
+      "nonformal": true,
+      "file_counts_match": true,
+      "declaration_counts_match": true,
+      "files": 55,
+      "declarations": 371
+    },
+    {
+      "path": "understanding/slab_steady_producer_source_registry.json",
+      "registry_hash_matches": true,
+      "check_hash_matches": true,
+      "status_pass": true,
+      "nonformal": true,
+      "file_counts_match": true,
+      "declaration_counts_match": true,
+      "files": 27,
+      "declarations": 179
+    }
+  ],
+  "local_links_checked": 31,
+  "local_links": [
+    {
+      "target": "replay/",
+      "exists": true
+    },
+    {
+      "target": "source_identity_and_acceptance.md",
+      "exists": true
+    },
+    {
+      "target": "foundational_derivations.md",
+      "exists": true
+    },
+    {
+      "target": "exact_blocking_derivation.md",
+      "exists": true
+    },
+    {
+      "target": "understanding/pure_supplier_chain.md",
+      "exists": true
+    },
+    {
+      "target": "source_identity_and_acceptance.md",
+      "exists": true
+    },
+    {
+      "target": "understanding/stationary_energy_derivation.md",
+      "exists": true
+    },
+    {
+      "target": "understanding/coupling_reset_derivation.md",
+      "exists": true
+    },
+    {
+      "target": "understanding/history_selection_and_running.md",
+      "exists": true
+    },
+    {
+      "target": "understanding/connected_source_propagation_derivation.md",
+      "exists": true
+    },
+    {
+      "target": "understanding/uv_cauchy_derivation.md",
+      "exists": true
+    },
+    {
+      "target": "understanding/scalar_os_derivation.md",
+      "exists": true
+    },
+    {
+      "target": "understanding/one_loop_coefficient_derivation.md",
+      "exists": true
+    },
+    {
+      "target": "understanding/one_loop_supplier_provenance.md",
+      "exists": true
+    },
+    {
+      "target": "understanding/one_loop_uniform_remainder_derivation.md",
+      "exists": true
+    },
+    {
+      "target": "understanding/large_field_packet_producer_derivation.md",
+      "exists": true
+    },
+    {
+      "target": "understanding/ordered_ir_extraction_derivation.md",
+      "exists": true
+    },
+    {
+      "target": "understanding/compact_character_measure_derivation.md",
+      "exists": true
+    },
+    {
+      "target": "understanding/local_nonlinear_defect_derivation.md",
+      "exists": true
+    },
+    {
+      "target": "understanding/repeated_mayer_log_derivation.md",
+      "exists": true
+    },
+    {
+      "target": "understanding/all_period_metric_derivation.md",
+      "exists": true
+    },
+    {
+      "target": "understanding/ground_commutativity_derivation.md",
+      "exists": true
+    },
+    {
+      "target": "understanding/unhit_gauge_stitches_derivation.md",
+      "exists": true
+    },
+    {
+      "target": "understanding/whole_word_train_limit_derivation.md",
+      "exists": true
+    },
+    {
+      "target": "understanding/all_history_filter_alias_derivation.md",
+      "exists": true
+    },
+    {
+      "target": "understanding/forced_scalar_restoration_derivation.md",
+      "exists": true
+    },
+    {
+      "target": "understanding/forest_averaged_restoration_derivation.md",
+      "exists": true
+    },
+    {
+      "target": "understanding/slab_steady_producer_derivation.md",
+      "exists": true
+    },
+    {
+      "target": "understanding/",
+      "exists": true
+    },
+    {
+      "target": "review/",
+      "exists": true
+    },
+    {
+      "target": "understanding/stationary_energy_source_review.md",
+      "exists": true
+    }
+  ],
+  "append_only_against_checkpoint_4": {
+    "matches": true,
+    "prior_snapshot_sha256": "d4f9ad92528bd893f018d51041ef1c5371b1ca134703f5e2fa628b3e11ed6e34",
+    "unchanged_prefix_bytes": 165336,
+    "separator_bytes": [
+      10,
+      10
+    ],
+    "new_section_offset": 165338
+  },
+  "prior_accepted_unit_bindings_unchanged": true,
+  "new_accepted_units": [
+    "understanding/all_history_filter_alias_derivation.md",
+    "understanding/forced_scalar_restoration_derivation.md",
+    "understanding/forest_averaged_restoration_derivation.md",
+    "understanding/slab_steady_producer_derivation.md",
+    "understanding/unhit_gauge_stitches_derivation.md",
+    "understanding/whole_word_train_limit_derivation.md"
+  ],
+  "excluded_unreviewed_drafts": [
+    "understanding/physical_taylor_extraction_derivation.md",
+    "understanding/countable_phase_heat_selection_derivation.md",
+    "understanding/norm_dense_algebra_producer_derivation.md"
+  ],
+  "drafts_excluded": true,
+  "dated_replay_snapshot_matches": true,
+  "dated_replay_snapshot": {
+    "utc": "2026-11-25T14:24:24.312206+00:00",
+    "official_status": "running",
+    "fresh_project_modules": 2530,
+    "fresh_YM_modules": 2524,
+    "warning_lines": 47,
+    "error_lines": 0,
+    "workspace_free_bytes": 4572172288,
+    "available_memory_bytes": 7251247104,
+    "required_supplementary_commands": 0,
+    "legacy_supplementary_commands": 0,
+    "last_build_lines": [
+      "✔ [11180/11201] Built YM.UVNext.PRICED_KERNELS.Read (21s)",
+      "✔ [11181/11201] Built YM.Extra.MULTISOURCE_TRAJECTORIES.KernelReads (20s)",
+      "✔ [11182/11203] Built YM.Push.CORRECTED_COLUMNS.Addresses (18s)",
+      "✔ [11183/11205] Built YM.AnalyticBridge.GAUSSIAN_FIELD_ALIGNMENT.Bias (26s)",
+      "✔ [11184/11216] Built YM.Extra.MULTISOURCE_TRAJECTORIES.Adjoint (18s)"
+    ]
+  },
+  "project_closure_matches": true,
+  "project_closure": {
+    "project_modules": 9470,
+    "YM_modules": 9457,
+    "external_package_modules_included": false,
+    "receipt": "replay/bootstrap/source_closure_progress_1420.json"
+  },
+  "live_official_status": "running",
+  "live_official_stage": "all",
+  "source_build_present_at_start": false,
+  "initial_integrity_status": "passed",
+  "supplementary": [
+    {
+      "name": "official_supplementary",
+      "status": "waiting_for_official_all",
+      "issued_commands": 0
+    },
+    {
+      "name": "original_inventory_and_signature",
+      "status": "waiting_for_required_supplements",
+      "issued_commands": 0
+    }
+  ],
+  "scope_notes": [
+    "Four accepted mathematical units are authored by this integration reviewer and have distinct mathematical reviews by other agents.",
+    "This reviewer operates the ongoing replay; this integration review is not an independent second replay.",
+    "Warning lines refer to original source diagnostics, not review/supplementary acceptance.",
+    "The source-only closure excludes cached external packages; no elapsed-time estimate is inferred."
+  ]
+}

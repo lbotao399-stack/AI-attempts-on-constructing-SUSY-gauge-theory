@@ -1,0 +1,14 @@
+corner 0 0 exact-arithmetic center -8.979475041349635e-10 -6.034093870194425e-11 error 1.6082681815379367e-17 max lift residual 1.0861441883307102e-18
+corner 1 0 exact-arithmetic center -9.119464163814908e-10 8.834270596927684e-11 error 1.6501270875885393e-17 max lift residual 1.3477627937047316e-18
+corner 0 1 exact-arithmetic center -8.565147989599846e-10 1.708882947392576e-10 error 1.6278133105141474e-17 max lift residual 1.2032541980459986e-18
+corner 1 1 exact-arithmetic center -8.705138496852973e-10 3.195715571967483e-10 error 1.6010508382119488e-17 max lift residual 1.0451056088340118e-18
+common max inverse refinement residual 2.4915820897174476e-18
+mixed exact-arithmetic center -1.3847878534751868e-16 -3.822137303524684e-16 error disk 6.487259417852572e-17
+strict magnitude lower via component 3.1734113617394265e-16
+strict rational enclosure Re=(-2.04e-16,-7.35e-17), Im=(-4.48e-16,-3.17e-16)
+strict rational complex magnitude (3.41e-16,4.72e-16)
+rigorous two-link transverse Hessian slope 211.25770102594822
+four-cell difference variation bound 1.15056e-16 strict Im upper -2.01944e-16
+all-other-link extension 1e-23 strict Im upper -2.002696e-16
+positive reference Haar lower per link 9.943181818181818e-42 two-link 9.886686466942148e-83
+larger test simultaneous transverse reflection parity error 0.0

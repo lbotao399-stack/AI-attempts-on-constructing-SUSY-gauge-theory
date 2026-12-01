@@ -1,0 +1,3 @@
+field 65537, i=256, mixed source (2,0)=53995
+field 40961, i=14541, mixed source (2,0)=26157
+exact check: both original clover read sets omit the varied links and each includes one fixed mark

@@ -1,0 +1,30 @@
+{
+  "date": "2026-11-24",
+  "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "initial_main_commit": "a906e910d2fc2071a1dd763c7529450d75d7cdbc",
+  "publication_parent": "f554a6aee0f0eb2e94b859e9d5c4d917a316ff73",
+  "prior_native_inverse_bounds_commit": "dd40dd2cf16359a2d37e3fa16a2da7d1ccc0a7a8",
+  "prior_wilson_reflection_commit": "7dd2f9a1126e1532cb0ecde08b77e271f8076fa1",
+  "python_version": "3.12.14",
+  "sympy_version": "1.14.0",
+  "verification": "three exact certificate programs match their recorded JSON outputs; 27 unchanged upstream programs and 2 newly added upstream programs passed",
+  "review": "coordinating-agent proof review and separate audit-agent review; not external human refereeing or proof-assistant formalization",
+  "scope": "positive one-Majorana transfer on finite open slabs; local gauge-background derivative bounds under stated native gapped-operator hypotheses",
+  "continuum_existence_proved": false,
+  "supersymmetry_algebra_constructed": false,
+  "sha256": {
+    "README.md": "ac98370a1a27930aed4d57569673469f8ad39da57e6874d7c9c3956224f03577",
+    "all_slab_majorana_transfer.md": "f8501a10badae173cfc3708bfc841ac4042108e7fca0bc33caf35f2a36cd6656",
+    "all_slabs_certificate.json": "e31e5c63b67b67d9badba886e0672a2a6bed2d78e9ca02f657ca81745acbe430",
+    "audit_coherent_transfer.py": "dabd86df799f5ec9c3827a9241e20d666ed04dc33726f07098b1c5c95cd5a592",
+    "audit_coherent_transfer_certificate.json": "14bb93ca94d243fe68a46fedf7c8ebbe7ef590ac9b90cb5c9f8a21bbbd9dd5d6",
+    "background_locality.md": "59a9fcab2b706c9063f173acccaad18541860158d1c656b2f121201875de3a82",
+    "background_locality_certificate.json": "6d49161ed37dcaca36f3531de9a1ae91ab5cf7db3dddbfa42e246a71f218baf3",
+    "construction_status.md": "caa76050d60e8db67e7deff0cdb4d1fa3117b1e394dbe4b4154723d800695654",
+    "independent_review.md": "214e6adb6513b63f9936d0ca4835c4bb6bfc96dbeeb0c902ad6360c23df56b84",
+    "verification.md": "e39eec7b27723de4a48f5632b3f2a38cd504be6f6334169bbe4ae7f6f176918d",
+    "verify.py": "586dbebb0d96d95c114727e4328e0e6a7aa3aed11b2560b9036ffee32a0a2efe",
+    "verify_all_slabs.py": "d7c319f9cebfe0cdf4f5cf5adfe4e410971fef4871ddf04d35633c6e9273a1da",
+    "verify_background_locality.py": "7f21e7c8d78009af80899d7c5d07e755d94e397f65c3a69678a9beb720126857"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "task": "cliff40-03",
+  "issue": 137,
+  "parent_issue": 116,
+  "base_commit": "8a3955f7e378c1e7779e4e9123f4a83a8ce63e84",
+  "route": "wilson_majorana",
+  "milestone": "C15",
+  "operator": "Li Botao",
+  "author": "ChatGPT GPT-6 Astra Pro /root/gap137",
+  "sources": [
+    {
+      "label": "N15",
+      "commit": "17afe8b9a789252b287ff4faab11af546ad16052",
+      "path": "n1/research/october_recovery_20261125/15_majorana_block.md",
+      "git_blob": "e1a695158d0d8dc34b9537e7fa439afc77c68f79",
+      "use": "Literal centered blocks, Clifford and charge matrices, thermal transports, bare Poincare bound and exact Majorana kernel."
+    },
+    {
+      "label": "W2",
+      "commit": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4",
+      "path": "n1/research/october_route_20261125/w2_fermion_block/uniform_block/gap_decay_and_calendar.md",
+      "git_blob": "63ea5adf6a056187cce8ae06a28c12813acff48f",
+      "use": "Existing bare gap, the previous generic effective-operator perturbation implication, and the distinction between admission and its consequences."
+    },
+    {
+      "label": "W4",
+      "commit": "6214ef4bd12e1bfae8d15e0c5611489f4ca7ee4f",
+      "path": "n1/research/october_route_20261125/w4_fermion_rg_map/free/free_invariant_family.md",
+      "git_blob": "90f291c7c02118caeefe61dd9f6e2abd41f908fa",
+      "use": "Full flat Wilson alias covariance, physical contact/dilation and the ratio-three free gap generalized here to a changing odd calendar."
+    },
+    {
+      "label": "Odd",
+      "commit": "a901387556ac578738baa8c5e0c5360bcc865656",
+      "path": "n1/research/october_route_20261125/w5_soul_step/conditional_measure/odd_ratio_and_complex_tube.md",
+      "git_blob": "a85e733a157e928fbc1ba0a3dead1c15006f67ed",
+      "use": "Physical direct ratio-L kernel, all source/scalar factors and the general odd-ratio bare margin."
+    },
+    {
+      "label": "Obstruction",
+      "commit": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4",
+      "path": "n1/research/october_route_20261125/w2_fermion_block/uniform_block/compact_massless_calendar_obstruction.md",
+      "git_blob": "c5843871e21c3fc71222225b8237d4f789627ac2",
+      "use": "Actual compact massless history and tested coarse plaquette used for the gauge-invariant domain exclusion."
+    }
+  ],
+  "external_theorems_newly_imported": [],
+  "new_lean_declarations": [],
+  "lean_build_run": false,
+  "score_change_requested": false
+}

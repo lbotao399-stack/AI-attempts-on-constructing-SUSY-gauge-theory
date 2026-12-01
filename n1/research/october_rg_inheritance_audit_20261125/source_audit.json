@@ -1,0 +1,627 @@
+{
+  "scope": "Independent source-byte integrity and declaration-contract audit, not Lean replay",
+  "archive_repository": "yang-mills-group/OpenAI-YM-20261028",
+  "archive_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "assessment_repository": "yang-mills-group/YM",
+  "assessment_commit": "b379615f559643d30b49fb2e05e1efb83d755fc8",
+  "cross_repository_comparison": {
+    "submission_files": 9508,
+    "missing": 0,
+    "changed": 0
+  },
+  "integrity_receipt": {
+    "started_utc": "2026-11-25T10:40:13.508527+00:00",
+    "stage": "integrity",
+    "status": "passed",
+    "source": "/workspace/scratch/0ad922780f4c/upstream_ym_assessment/submissions/openai-20261028/submission",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "run_directory": "/workspace/scratch/0ad922780f4c/upstream_ym_assessment/submissions/openai-20261028/runs/20261125T104013.508251Z",
+    "commands": [],
+    "source_build_present_at_start": false,
+    "LEAN_NUM_THREADS": null,
+    "mathlib_cache_directory": "/workspace/scratch/0ad922780f4c/upstream_ym_assessment/submissions/openai-20261028/runs/cache/mathlib",
+    "input_manifest_hashes": {
+      "provenance/package-files.json": "dbfae791e08c90190d1e4d9f26ffb15ac6729ebe78ca59abaf72c4a51935b861",
+      "provenance/review-imports.json": "f1045a64c01149afb0c0c9d97714ded36e725373ce0f127a3e477e0584860507",
+      "provenance/october-import.json": "1ee2d290dfa6786ccd7888a4db7be48cbb55aad72a53e2533b2e1834b2ff1bb8"
+    },
+    "comparator_mode": "upstream development launcher; no Landrun isolation or external kernel",
+    "integrity_before": {
+      "submission_files": 9508,
+      "review_modules": 43,
+      "submission_manifest_sha256": "7b4aefb2b7554495342c87ae9123e3e4137d02f0c03a08ed3eefe5988f4d9329",
+      "passed": true
+    },
+    "os_correspondence": {
+      "passed": true,
+      "declarations": [
+        {
+          "name": "OSInnerProduct",
+          "upstream": "Specification.lean",
+          "local": "YangMills/OSRecon/Vendored/Axioms.lean",
+          "whole_declaration_matches": true
+        },
+        {
+          "name": "OsterwalderSchraderAxioms",
+          "upstream": "Specification.lean",
+          "local": "YangMills/OSRecon/Vendored/Axioms.lean",
+          "whole_declaration_matches": true
+        },
+        {
+          "name": "OSArityLinearGrowthCondition",
+          "upstream": "Specification.lean",
+          "local": "YangMills/OSRecon/Growth.lean",
+          "whole_declaration_matches": true
+        },
+        {
+          "name": "BorchersSequence",
+          "upstream": "Specification/Wightman.lean",
+          "local": "YangMills/OSRecon/Vendored/OSConj.lean",
+          "whole_declaration_matches": true
+        }
+      ],
+      "limitation": "Text correspondence after documented normalization; full upstream projects are not jointly compiled."
+    },
+    "integrity_after": {
+      "submission_files": 9508,
+      "review_modules": 43,
+      "submission_manifest_sha256": "7b4aefb2b7554495342c87ae9123e3e4137d02f0c03a08ed3eefe5988f4d9329",
+      "passed": true
+    },
+    "finished_utc": "2026-11-25T10:40:14.566736+00:00"
+  },
+  "source_contracts": [
+    {
+      "path": "YM/RG/Block.lean",
+      "sha256": "f6c75b9e072cf30c89a7a5974d62584d37e429cc575f0c2203dea0a6a7a3c341",
+      "bytes": 9856,
+      "url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/RG/Block.lean",
+      "declarations": [
+        {
+          "name_hint": "StepData.isKernel",
+          "source_lines": [
+            203
+          ]
+        }
+      ]
+    },
+    {
+      "path": "YM/RG/Push.lean",
+      "sha256": "df7e045d7ba8d9e8968025fb37b04af9634ed85bca8efbefc1f1032c29b16018",
+      "bytes": 2665,
+      "url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/RG/Push.lean",
+      "declarations": [
+        {
+          "name_hint": "StepData.push_integral",
+          "source_lines": [
+            37
+          ]
+        },
+        {
+          "name_hint": "StepData.push_integrable",
+          "source_lines": [
+            33
+          ]
+        }
+      ]
+    },
+    {
+      "path": "YM/Branch/Covariant.lean",
+      "sha256": "a869dc46a783000876d850727b634e828d6d961b75d9bbcc6197d46c35440357",
+      "bytes": 4537,
+      "url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Branch/Covariant.lean",
+      "declarations": [
+        {
+          "name_hint": "StepData.channel",
+          "source_lines": [
+            50
+          ]
+        },
+        {
+          "name_hint": "StepData.covary",
+          "source_lines": [
+            56
+          ]
+        }
+      ]
+    },
+    {
+      "path": "YM/AnalyticBridge/VERIFIED_RESET_STEP/Isotropy.lean",
+      "sha256": "2a5fe9e01811eabfeed8a1c2be2115ee292873e5c4a28fec701752b6d5449ce9",
+      "bytes": 7412,
+      "url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/AnalyticBridge/VERIFIED_RESET_STEP/Isotropy.lean",
+      "declarations": [
+        {
+          "name_hint": "Averaging.isotropic",
+          "source_lines": [
+            77
+          ]
+        },
+        {
+          "name_hint": "Averaging.identity",
+          "source_lines": [
+            100
+          ]
+        },
+        {
+          "name_hint": "Averaging.delta_bound",
+          "source_lines": [
+            103
+          ]
+        }
+      ]
+    },
+    {
+      "path": "YM/UVNext/COUPLING_RESET/Advance.lean",
+      "sha256": "9363d03405318050658008b1848e01f39713650b8f914631012de8165679e5cd",
+      "bytes": 11994,
+      "url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/UVNext/COUPLING_RESET/Advance.lean",
+      "declarations": [
+        {
+          "name_hint": "Income",
+          "source_lines": [
+            78
+          ]
+        },
+        {
+          "name_hint": "Remainder",
+          "source_lines": [
+            97
+          ]
+        },
+        {
+          "name_hint": "correct",
+          "source_lines": [
+            157
+          ]
+        },
+        {
+          "name_hint": "advance",
+          "source_lines": [
+            175
+          ]
+        }
+      ]
+    },
+    {
+      "path": "YM/UVNext/COUPLING_RESET/Stability.lean",
+      "sha256": "927cafa5b8feb475134dd13cc255fb5cd5f5571672b0328e2960ff6582d38aa9",
+      "bytes": 3689,
+      "url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/UVNext/COUPLING_RESET/Stability.lean",
+      "declarations": [
+        {
+          "name_hint": "Supplier",
+          "source_lines": [
+            41
+          ]
+        },
+        {
+          "name_hint": "program",
+          "source_lines": [
+            67
+          ]
+        }
+      ]
+    },
+    {
+      "path": "YM/AnalyticBridge/VERIFIED_RESET_STEP/Advance.lean",
+      "sha256": "c0f079da90bbb19a19169c480b44af7fec9f1b076c035c7d5dbd199312586ebe",
+      "bytes": 7126,
+      "url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/AnalyticBridge/VERIFIED_RESET_STEP/Advance.lean",
+      "declarations": [
+        {
+          "name_hint": "Return.reset",
+          "source_lines": [
+            65
+          ]
+        }
+      ]
+    },
+    {
+      "path": "YM/AnalyticBridge/VERIFIED_RESET_STEP/Trays.lean",
+      "sha256": "87e1982e8c1af592720626cec6257b33ec80b486b7ada5113eafa1a77e764e38",
+      "bytes": 9820,
+      "url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/AnalyticBridge/VERIFIED_RESET_STEP/Trays.lean",
+      "declarations": [
+        {
+          "name_hint": "Collection.Local",
+          "source_lines": [
+            35
+          ]
+        }
+      ]
+    },
+    {
+      "path": "YM/AnalyticBridge/VERIFIED_RESET_STEP/Inputs.lean",
+      "sha256": "965ced1105dd4765c49e6d1030ed7c2e719baa186962cbb0caad24e4b80d1ab8",
+      "bytes": 5781,
+      "url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/AnalyticBridge/VERIFIED_RESET_STEP/Inputs.lean",
+      "declarations": [
+        {
+          "name_hint": "Return.atlas",
+          "source_lines": [
+            70
+          ]
+        },
+        {
+          "name_hint": "Return.licensed",
+          "source_lines": [
+            50
+          ]
+        },
+        {
+          "name_hint": "Return.earnings",
+          "source_lines": [
+            56
+          ]
+        }
+      ]
+    },
+    {
+      "path": "YM/Next/FLUCTUATIONS/Grants.lean",
+      "sha256": "2cb940bce4b11af6c18e4040c6c9384f5a5e4310995bd950a657d54991a8d436",
+      "bytes": 1565,
+      "url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Next/FLUCTUATIONS/Grants.lean",
+      "declarations": [
+        {
+          "name_hint": "Fluctuations.grants",
+          "source_lines": [
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Issue.lean",
+      "sha256": "12e1ad73885c95ecd62f5392c209de6b546a94fdfc38445ef1801e301d6abe36",
+      "bytes": 10819,
+      "url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Issue.lean",
+      "declarations": [
+        {
+          "name_hint": "Target.Invoices",
+          "source_lines": [
+            73
+          ]
+        },
+        {
+          "name_hint": "Target.issue",
+          "source_lines": [
+            94
+          ]
+        }
+      ]
+    },
+    {
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/IssuePlan.lean",
+      "sha256": "8de6a0a98735b32b4cfd6a6ee3a0389727502bd369445a9654da64f18dce5f21",
+      "bytes": 6286,
+      "url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/IssuePlan.lean",
+      "declarations": [
+        {
+          "name_hint": "Target.quotesTogether",
+          "source_lines": [
+            53
+          ]
+        }
+      ]
+    },
+    {
+      "path": "YM/PhysicalNext/V9_JOINT_ENDPOINT_LOAD/Costs.lean",
+      "sha256": "83f651acb13c27ad555911d5987a1c4c1f57d68bf6131e080fcee0c237266939",
+      "bytes": 9004,
+      "url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/PhysicalNext/V9_JOINT_ENDPOINT_LOAD/Costs.lean",
+      "declarations": [
+        {
+          "name_hint": "YM.PhysicalNext.JointLoad.capital",
+          "source_lines": [
+            92
+          ]
+        }
+      ]
+    },
+    {
+      "path": "YM/RG/History.lean",
+      "sha256": "ab604669cec205cd92020d34e4e672417ab40a0f484621067803548ba7bf81f6",
+      "bytes": 9957,
+      "url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/RG/History.lean",
+      "declarations": [
+        {
+          "name_hint": "Rep",
+          "source_lines": [
+            165
+          ]
+        },
+        {
+          "name_hint": "Rep.eval",
+          "source_lines": [
+            179
+          ]
+        },
+        {
+          "name_hint": "History.Transfer",
+          "source_lines": [
+            223
+          ]
+        },
+        {
+          "name_hint": "History.Selected",
+          "source_lines": [
+            234
+          ]
+        }
+      ]
+    },
+    {
+      "path": "YM/Gauge/Colors.lean",
+      "sha256": "b908d8de3831e5bc9ba719d85304463c6c7387fba188c35b395944d487e5ab9c",
+      "bytes": 7963,
+      "url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Gauge/Colors.lean",
+      "declarations": [
+        {
+          "name_hint": "Gauge.slopeConstant",
+          "source_lines": [
+            184
+          ]
+        }
+      ]
+    },
+    {
+      "path": "PublicWilson.lean",
+      "sha256": "c1542c816cd42d23448b66b4cb021c7f3bdad64b64f1c643dde27147ce0c3233",
+      "bytes": 4244,
+      "url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/PublicWilson.lean",
+      "declarations": [
+        {
+          "name_hint": "wilsonLaw",
+          "source_lines": [
+            29
+          ]
+        }
+      ]
+    },
+    {
+      "path": "lean-toolchain",
+      "sha256": "2773c517aa90b66ea8a2c52bddddf84393157797f8341be0df45294fff7fd32e",
+      "bytes": 25,
+      "url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/lean-toolchain",
+      "declarations": []
+    },
+    {
+      "path": "lake-manifest.json",
+      "sha256": "389c72d12e69c19b8a699df76405b2b1538f8f46ae77837fd2e972dda52724c3",
+      "bytes": 3549,
+      "url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/lake-manifest.json",
+      "declarations": []
+    },
+    {
+      "path": "YM/UVNext/COUPLING_RESET/Reset.lean",
+      "sha256": "7295b35461869bdb0806c319b461a3e8f6af60a347e51605fd6bf202d77719ad",
+      "bytes": 7975,
+      "url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/UVNext/COUPLING_RESET/Reset.lean",
+      "declarations": [
+        {
+          "name_hint": "YM.UVNext.CouplingReset.Template.ShapeControl",
+          "source_lines": [
+            115
+          ]
+        },
+        {
+          "name_hint": "YM.UVNext.CouplingReset.Template.realizes",
+          "source_lines": [
+            119
+          ]
+        }
+      ]
+    },
+    {
+      "path": "YM/Wilson/Law.lean",
+      "sha256": "8ed074914398a6fe8202cd4bf6ed72e1d8d5263375269c67dc7da1df91bd365c",
+      "bytes": 5641,
+      "url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Wilson/Law.lean",
+      "declarations": [
+        {
+          "name_hint": "YM.Wilson.energy",
+          "source_lines": [
+            29
+          ]
+        },
+        {
+          "name_hint": "YM.Wilson.bare",
+          "source_lines": [
+            58
+          ]
+        }
+      ]
+    },
+    {
+      "path": "YM/Gauge/MatrixGroup.lean",
+      "sha256": "6f711c96a30764ead7e4ceced4fd76a18c3ee307879945699b5059f3361a59d8",
+      "bytes": 9015,
+      "url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Gauge/MatrixGroup.lean",
+      "declarations": [
+        {
+          "name_hint": "YM.Gauge.price",
+          "source_lines": [
+            112
+          ]
+        }
+      ]
+    },
+    {
+      "path": "WilsonBridge.lean",
+      "sha256": "e927fd2762c57175faa74f26bbf6cbc9999c20f2bbe4e7bce326b17092814298",
+      "bytes": 2498,
+      "url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/WilsonBridge.lean",
+      "declarations": [
+        {
+          "name_hint": "YangMills.wilsonFamily",
+          "source_lines": [
+            20
+          ]
+        },
+        {
+          "name_hint": "YangMills.energy_eq",
+          "source_lines": [
+            32
+          ]
+        },
+        {
+          "name_hint": "YangMills.law_eq",
+          "source_lines": [
+            43
+          ]
+        }
+      ]
+    },
+    {
+      "path": "YM/UVNext/COUPLING_RESET/Root.lean",
+      "sha256": "53bd70a7217f1bc9cd62bcf037a481a58c2acbd15695f36a6cd09f44d914ff11",
+      "bytes": 4042,
+      "url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/UVNext/COUPLING_RESET/Root.lean",
+      "declarations": [
+        {
+          "name_hint": "YM.UVNext.CouplingReset.Response",
+          "source_lines": [
+            27
+          ]
+        },
+        {
+          "name_hint": "YM.UVNext.CouplingReset.TestsBracket",
+          "source_lines": [
+            33
+          ]
+        },
+        {
+          "name_hint": "YM.UVNext.CouplingReset.Zeroes",
+          "source_lines": [
+            36
+          ]
+        },
+        {
+          "name_hint": "YM.UVNext.CouplingReset.Response.inverse",
+          "source_lines": [
+            42
+          ]
+        },
+        {
+          "name_hint": "YM.UVNext.CouplingReset.Response.posterior",
+          "source_lines": [
+            49
+          ]
+        },
+        {
+          "name_hint": "YM.UVNext.CouplingReset.Response.continuous",
+          "source_lines": [
+            54
+          ]
+        },
+        {
+          "name_hint": "YM.UVNext.CouplingReset.solve",
+          "source_lines": [
+            60
+          ]
+        },
+        {
+          "name_hint": "YM.UVNext.CouplingReset.Response.balance_solve",
+          "source_lines": [
+            80
+          ]
+        }
+      ]
+    }
+  ],
+  "task": {
+    "id": "october-rg-inheritance-audit",
+    "issue": 110,
+    "human_operator": "Li Botao (lbotao399-stack)",
+    "ai_author": "ChatGPT, GPT-6 Astra Pro, upstream_audit agent",
+    "route": "wilson_majorana interface",
+    "milestones": [
+      "C13",
+      "C14",
+      "C15",
+      "C16",
+      "C17"
+    ],
+    "input_pr8": "82be13a88f2fc0b8f30fa39f2201da0fc538b63f",
+    "input_pr53": "124467b82fc5ba98dd409255d531951a3e848a69",
+    "prior_issue85": "20c520299e98e1c669942e54bbc4b8cd8f663b15",
+    "prior_work_credit": "Issue #85 October recovery by Claude Code and labelled Claude agents; this audit does not claim their recovery map as new work."
+  },
+  "commands_run": [
+    {
+      "command": "git clone --depth 1 https://github.com/yang-mills-group/OpenAI-YM-20261028.git upstream_october_ym",
+      "exit_code": 0
+    },
+    {
+      "command": "git clone --depth 1 https://github.com/yang-mills-group/YM.git upstream_ym_assessment",
+      "exit_code": 0
+    },
+    {
+      "command": "python3 scripts/verify.py integrity",
+      "working_directory": "upstream_ym_assessment/submissions/openai-20261028",
+      "exit_code": 0
+    },
+    {
+      "command": "Python pathlib byte comparison of every file in the pinned review submission/ subtree against the standalone archive",
+      "exit_code": 0,
+      "compared_files": 9508,
+      "different_files": 0
+    }
+  ],
+  "scope_exclusions": [
+    "No Lean kernel replay was performed as part of this source subaudit. Consult the separate runtime/replay receipt in this packet.",
+    "No full October endpoint verification is inferred from successful integrity checks.",
+    "No pure-gauge estimate is declared valid for the full Majorana density without its input hypotheses.",
+    "No milestone or score change is requested."
+  ],
+  "normalization_input_receipts": [
+    {
+      "path": "n1/research/stage30_20261124/wilson/scope_and_packets.md",
+      "commit": "82be13a88f2fc0b8f30fa39f2201da0fc538b63f",
+      "git_blob_sha": "c845963c19bcebc787cc6ddb26e0b7c98f6037ce",
+      "source": "GitHub connector fetch_file; returned UTF-8 content read on 2026-11-25",
+      "verified_fact": "Gauge weight exp[-beta sum_p(1-Re tr_2 U_p/2)]",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/82be13a88f2fc0b8f30fa39f2201da0fc538b63f/n1/research/stage30_20261124/wilson/scope_and_packets.md"
+    },
+    {
+      "path": "n1/research/stage30_20261124/wilson/ward/compact_one_loop.md",
+      "commit": "82be13a88f2fc0b8f30fa39f2201da0fc538b63f",
+      "git_blob_sha": "c36e2e025e723702047675494696c84c477c9d86",
+      "source": "GitHub connector fetch_file; returned UTF-8 content read on 2026-11-25",
+      "verified_fact": "Section 1 equation (1): gauge action S_W/g_a^2; S_W=2 sum_p(2-tr_2 U_p)",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/82be13a88f2fc0b8f30fa39f2201da0fc538b63f/n1/research/stage30_20261124/wilson/ward/compact_one_loop.md"
+    },
+    {
+      "path": "n1/research/october_ym_majorana_20261124/october/PureRunning.lean",
+      "commit": "124467b82fc5ba98dd409255d531951a3e848a69",
+      "git_blob_sha": "b3aa52bff01e8f8fcc36ec8320af95065b812c4e",
+      "source": "GitHub connector fetch_file; returned UTF-8 content read on 2026-11-25",
+      "verified_fact": "su2_selected_running has limit11/(3*pi^2); su2_selected_excess subtracts3/pi^2",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/124467b82fc5ba98dd409255d531951a3e848a69/n1/research/october_ym_majorana_20261124/october/PureRunning.lean"
+    },
+    {
+      "path": "n1/research/october_ym_majorana_20261124/october/su2_dimension_and_trace.md",
+      "commit": "124467b82fc5ba98dd409255d531951a3e848a69",
+      "git_blob_sha": "eb0a63b19cdddcad12f6b1ee0fd8da0035e6cd40",
+      "source": "GitHub connector fetch_file; returned UTF-8 content read on 2026-11-25",
+      "verified_fact": "Existing PR53 metric/Casimir derivation gives actual source C_A=8",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/124467b82fc5ba98dd409255d531951a3e848a69/n1/research/october_ym_majorana_20261124/october/su2_dimension_and_trace.md"
+    }
+  ],
+  "normalization_correction": {
+    "input_path": "n1/research/october_ym_majorana_20261124/october/reconstruction.md",
+    "input_commit": "124467b82fc5ba98dd409255d531951a3e848a69",
+    "input_line": 11,
+    "input_text": "beta_lgt = beta/2",
+    "finding": "This unexplained rescaling is not the common Wilson coefficient in the pinned source actions. WilsonBridge keeps beta exactly; the canonical private action gives S_W=4E and beta=4/g_a^2. The later slope comparison is consistent with beta=4/g_a^2. No PR53 file was changed."
+  },
+  "blocking_input_receipt": {
+    "path": "n1/research/stage30_20261124/wilson/exact_blocking.md",
+    "commit": "82be13a88f2fc0b8f30fa39f2201da0fc538b63f",
+    "git_blob_sha": "e002bf79664cbee709479407f7ae9a9728935fc1",
+    "source": "GitHub connector fetch_file; returned UTF-8 content read on 2026-11-25",
+    "verified_fact": "Section2 fixes coarse gauge link to ordered product of three fine links and performs Haar fiber disintegration; this is not the October branch-weighted gauge-noise density.",
+    "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/82be13a88f2fc0b8f30fa39f2201da0fc538b63f/n1/research/stage30_20261124/wilson/exact_blocking.md"
+  }
+}

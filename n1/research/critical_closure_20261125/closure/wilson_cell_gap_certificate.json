@@ -1,0 +1,57 @@
+{
+  "arithmetic": "Python integers and fractions.Fraction",
+  "cell_laplacian_eigenvalue_multiplicities": {
+    "0": 1,
+    "1": 6,
+    "1/2": 4,
+    "2": 13,
+    "3": 10,
+    "3/2": 8,
+    "4": 6,
+    "5": 4,
+    "5/2": 12,
+    "6": 1,
+    "7/2": 12,
+    "9/2": 4
+  },
+  "claim": "Exact finite algebra for the complete first Wilson cell gap",
+  "eigenvector_equations": 6561,
+  "exact_nonabelian_plaquette_swaps": 324,
+  "internal_edges": 216,
+  "inverse_bound_from_neumann_series": "985908/146849",
+  "maximizing_sites": [
+    [
+      1,
+      1,
+      2,
+      2
+    ]
+  ],
+  "maximum_twice_curvature_coefficient": 20,
+  "orthogonality_checks": 6561,
+  "passed": true,
+  "reduced_row_budget_table": [
+    [
+      8,
+      13,
+      14
+    ],
+    [
+      12,
+      18,
+      20
+    ],
+    [
+      12,
+      17,
+      18
+    ]
+  ],
+  "row_budgets_checked": 81,
+  "schema_version": 1,
+  "scientific_input": "a573a6a4aab8412655530317e6e4fae2dac7e617",
+  "task_issue": 69,
+  "tensor_modes": 81,
+  "uniformity_source": "The written quadratic-form and resolvent proof; not finite sampling",
+  "weighted_complex_operator_majorant": "24907/246477"
+}

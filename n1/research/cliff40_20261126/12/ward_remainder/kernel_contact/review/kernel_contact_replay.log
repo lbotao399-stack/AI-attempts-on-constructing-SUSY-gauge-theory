@@ -1,0 +1,2 @@
+PASS: all pinned inputs, full 972-to-12 matrix identities, all Clifford words, forest geometry, and exact constants.
+Bounds: h=1 (8+168*g^2); h=2 (10+336*g^2), each times the displayed full test-spinor l1 sum.

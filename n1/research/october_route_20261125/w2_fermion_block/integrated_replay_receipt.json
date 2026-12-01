@@ -1,0 +1,56 @@
+{
+  "author": "ChatGPT, GPT-6 Astra Pro, coordinating root",
+  "entry_point": "reproduce.py:replay_exact() at integrated packet paths",
+  "exact_replays": [
+    {
+      "byte_identical_certificate": true,
+      "certificate": "uniform_block/gap_calendar_certificate.json",
+      "certificate_sha256": "1b5eec5832dbee82a52fd9396b4470bc8b725a02ed2d3b9e2f93c8a46ee6efcb",
+      "command": "python -I -B uniform_block/verify_gap_calendar.py --output <temporary.json>",
+      "exit_code": 0,
+      "script": "uniform_block/verify_gap_calendar.py",
+      "script_sha256": "059e06edd64a3169ed4531e9f5307e79d46681db81c2c5dba466e3d9ec8e18ad",
+      "stderr": "",
+      "stdout": "{\"edge_congestion\": \"27\", \"exact_backward_windows\": 8, \"fifth_fluctuation_mode\": \"0\", \"fine_coordinates\": 972, \"paths\": 633, \"status\": \"PASS\"}\n"
+    },
+    {
+      "byte_identical_certificate": true,
+      "certificate": "body_soul/reality_sources_certificate.json",
+      "certificate_sha256": "d50dcfbd3278ae4d9d15bb950e1c56d9c717d28fc70849302e39d6c66c628401",
+      "command": "python -I -B body_soul/verify_reality_sources.py --output <temporary.json>",
+      "exit_code": 0,
+      "script": "body_soul/verify_reality_sources.py",
+      "script_sha256": "be033e7bfc1d6d6ac2a44ea2643d4911a88a9c020188424418f19ee910f092ca",
+      "stderr": "",
+      "stdout": "{\"J_basis_cases\": 4096, \"first_local_global_failure_volume\": 12, \"moment_cases\": 256, \"quartic_cases\": 12, \"source_cases\": 6, \"status\": \"PASS\"}\n"
+    },
+    {
+      "byte_identical_certificate": true,
+      "certificate": "composition_certificate.json",
+      "certificate_sha256": "ca5855720f8629f4600e8717dae4c88676f260dcfd21fd0535a485048886390b",
+      "command": "python -I -B verify_composition.py --output <temporary.json>",
+      "exit_code": 0,
+      "script": "verify_composition.py",
+      "script_sha256": "61a0413fb0286674079b6b7dd646b9f897d35e2af21562c9a0bb781ba1537a5e",
+      "stderr": "",
+      "stdout": "{\"complete_12_generator_convolutions\": 14, \"external_coefficient_slots_per_case\": 256, \"matrix_contact_steps\": 8, \"raw_block_paths\": 633, \"status\": \"PASS\", \"wrong_coisometric_contact_rejected\": 5}\n"
+    },
+    {
+      "byte_identical_certificate": true,
+      "certificate": "determinant_rep/certificate.json",
+      "certificate_sha256": "b6f1ee4ebde2fd9d1e0395a4c00c087627f6bb020578d77540bffbbeb7ce3aff",
+      "command": "python -I -B determinant_rep/verify_connected_far.py --output <temporary.json>",
+      "exit_code": 0,
+      "script": "determinant_rep/verify_connected_far.py",
+      "script_sha256": "8a4fa4f9d51be69486fe70fa93ff28faa7164b3e055d53121b8a7c175c532f92",
+      "stderr": "",
+      "stdout": "{\"geometry_partitions\": 262, \"grouped_coefficients\": 180, \"matrix_words\": 2700, \"status\": \"PASS\", \"wrong_log_identity_rejected\": true}\n"
+    }
+  ],
+  "human_operator": "Li Botao",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "python": "3.12.14",
+  "schema": 1,
+  "scope": "Finite exact controls after integration, with byte-identical certificates; analytic claims are covered by the distinct signed mathematical reviews.",
+  "status": "PASS"
+}

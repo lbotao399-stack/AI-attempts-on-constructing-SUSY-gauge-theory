@@ -1,0 +1,5 @@
+exact weighted perturbation 0.00016000720052004104 one half inverse gap 0.00019290123456790122
+signed-seam forest Q Gram max l1 support 8
+row tail log prefactor 125.15247334870166 exponents 2.5e-06 249
+100M fine-step row tail threshold certified below one; bound is deliberately coarse
+ordered lambda0 lambda1 lambda2 with identity retained mean: linear [Fraction(-1, 2), Fraction(-7, 5), Fraction(2, 3)] and cubic +1

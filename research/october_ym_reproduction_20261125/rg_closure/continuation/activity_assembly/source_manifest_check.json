@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "task": "october_ym_full_activity_assembly",
+  "mathematical_input": {
+    "pull_request": 114,
+    "commit": "42404cfdde804e3fbac854066dbb43e9c1c7cae3"
+  },
+  "source_pins": {
+    "committee": {
+      "repository": "yang-mills-group/YM",
+      "commit": "b379615f559643d30b49fb2e05e1efb83d755fc8",
+      "subdirectory": "submissions/openai-20261028/submission"
+    },
+    "original": {
+      "repository": "yang-mills-group/OpenAI-YM-20261028",
+      "commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464"
+    }
+  },
+  "source_manifest_sha256": "bc1d798d8c4116a0ff39295e26d616de96a8f3481c12e4f7ec92194002fc4d2d",
+  "checks": {
+    "committee": {
+      "source_root": "/workspace/scratch/9d222de56083/ym-review/submissions/openai-20261028/submission",
+      "inventory_sha256": "7b4aefb2b7554495342c87ae9123e3e4137d02f0c03a08ed3eefe5988f4d9329",
+      "selected_files_checked": 45,
+      "declaration_anchors_checked": 276,
+      "passed": true,
+      "errors": []
+    },
+    "original": {
+      "source_root": "/workspace/scratch/9d222de56083/ym-source",
+      "inventory_sha256": "7b4aefb2b7554495342c87ae9123e3e4137d02f0c03a08ed3eefe5988f4d9329",
+      "selected_files_checked": 45,
+      "declaration_anchors_checked": 276,
+      "passed": true,
+      "errors": []
+    }
+  },
+  "passed": true,
+  "kernel_replayed": false,
+  "scope": "Selected file identity and declaration anchors only"
+}

@@ -1,0 +1,14 @@
+test_bound_coverage_and_mutation (test_ym_replay_status_map.StatusMapTests.test_bound_coverage_and_mutation) ... ok
+test_unbound_candidate_has_no_final_credit (test_ym_replay_status_map.StatusMapTests.test_unbound_candidate_has_no_final_credit) ... ok
+test_wrong_result_binding (test_ym_replay_status_map.StatusMapTests.test_wrong_result_binding) ... ok
+test_kernel_marker_required (test_ym_replay_receipt.ReplayReceiptTests.test_kernel_marker_required) ... ok
+test_passing_three_endpoints (test_ym_replay_receipt.ReplayReceiptTests.test_passing_three_endpoints) ... ok
+test_reused_build_rejected (test_ym_replay_receipt.ReplayReceiptTests.test_reused_build_rejected) ... ok
+test_single_target_pass_is_incomplete (test_ym_replay_receipt.ReplayReceiptTests.test_single_target_pass_is_incomplete) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.021s
+
+OK
+a31a39cc5c9fa62651b78da7a22f3a0b48e8a95e 09cd3d3c47072a9b63d61ad3a69ece2d01e581a3a846293ab45bc363dcc58b54 pinned_standalone_integrity - not_evidenced not_evidenced
+d9ecb25d97a51ce39724dc07400017125d658a0b aae4e368c7daa861c884c0fbb146b81da9be02c62ac3ba06bfe72f24a64c5f1a pinned_running_observation 2943 running_at_observation not_evidenced

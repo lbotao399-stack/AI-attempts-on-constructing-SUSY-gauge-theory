@@ -1,0 +1,90 @@
+{
+  "constant_flux_correction": "5/486",
+  "covariant_quartic_absolute_coefficient_sum": "28987/59049",
+  "depth_history_controls": [
+    {
+      "depth": 1,
+      "quadratic": "108/119",
+      "quartic": "-2846619/200533921",
+      "scalar_history_coordinates": 6,
+      "terminal_cells": 2
+    },
+    {
+      "depth": 2,
+      "quadratic": "972/1163",
+      "quartic": "-18675521307/1829442899761",
+      "scalar_history_coordinates": 24,
+      "terminal_cells": 2
+    },
+    {
+      "depth": 3,
+      "quadratic": "8748/10559",
+      "quartic": "-122529858256539/12430573319535361",
+      "scalar_history_coordinates": 78,
+      "terminal_cells": 2
+    },
+    {
+      "depth": 4,
+      "quadratic": "78732/95123",
+      "quartic": "-803918381335211547/81873273442708346641",
+      "scalar_history_coordinates": 240,
+      "terminal_cells": 2
+    },
+    {
+      "depth": 3,
+      "quadratic": "162891/138278",
+      "quartic": "-435634989532548287/24668072279383613472",
+      "scalar_history_coordinates": 117,
+      "terminal_cells": 3
+    }
+  ],
+  "profiles": [
+    {
+      "K": "27/50",
+      "actual_quartic": "-179901/80000000",
+      "cells": 6,
+      "path_products_checked": 1944,
+      "plaquettes_checked": 2916,
+      "quadratic": "81/100",
+      "reference_quartic": "63/3200",
+      "required_local_quartic_correction": "-194989/20000000"
+    },
+    {
+      "K": "27/119",
+      "actual_quartic": "-8539857/200533921",
+      "cells": 6,
+      "path_products_checked": 1944,
+      "plaquettes_checked": 2916,
+      "quadratic": "324/119",
+      "reference_quartic": "249/119",
+      "required_local_quartic_correction": "-4459838/200533921"
+    },
+    {
+      "K": "9/32",
+      "actual_quartic": "-811053/67108864",
+      "cells": 6,
+      "path_products_checked": 1944,
+      "plaquettes_checked": 2916,
+      "quadratic": "81/64",
+      "reference_quartic": "405/1024",
+      "required_local_quartic_correction": "-337693/16777216"
+    },
+    {
+      "actual_quartic": "-1043938031046097581/4991192399670577408",
+      "cells": 5,
+      "path_products_checked": 1620,
+      "plaquettes_checked": 2430,
+      "quadratic": "207063/40964"
+    },
+    {
+      "actual_quartic": "-2846619/200533921",
+      "cells": 2,
+      "path_products_checked": 648,
+      "plaquettes_checked": 972,
+      "quadratic": "108/119"
+    }
+  ],
+  "total_path_products": 8100,
+  "total_plaquettes": 12150
+}
+

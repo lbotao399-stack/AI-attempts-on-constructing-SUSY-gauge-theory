@@ -1,0 +1,24 @@
+{
+  "even_index_is_not_sufficient_test": {
+    "dimension_of_zero_mode_space": 2,
+    "index": 2,
+    "nonzero_separated_monomials": 12,
+    "nonzero_separated_monomials_odd_under_ordinary_Z4": 12,
+    "separated_monomials_checked": 625,
+    "vacuum_Berezin_integral": "0"
+  },
+  "index_four_zero_mode_test": {
+    "coincident_example_exact_axial_charge": "4",
+    "coincident_example_integral": "8",
+    "coincident_example_missing_contact_term": "16",
+    "coincident_example_ordinary_axial_charge": "2",
+    "dimension_of_zero_mode_space": 4,
+    "example_nonzero_separated_four_gluino_integral": "-16",
+    "index": 4,
+    "nonzero_separated_monomials": 4,
+    "nonzero_separated_monomials_odd_under_ordinary_Z4": 0,
+    "separated_monomials_checked": 625,
+    "vacuum_Berezin_integral": "0"
+  },
+  "scope": "Exact finite Berezin coefficients; neither index divisibility for reconstructed SU(2) bundles nor continuum convergence is certified."
+}

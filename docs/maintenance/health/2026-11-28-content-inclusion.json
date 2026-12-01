@@ -1,0 +1,487 @@
+{
+ "schema": "susy-content-inclusion-v1",
+ "health_report": "2026-11-28T14:16:44Z",
+ "main": "1393f147044ca7e3357b55e805cbdd4beca172c6",
+ "rows": [
+  {
+   "number": 160,
+   "base": "main",
+   "head_moved_since_report": true,
+   "changed_paths": 9863,
+   "identical_to_main": 0,
+   "included_fraction": 0.0
+  },
+  {
+   "number": 166,
+   "base": "main",
+   "head_moved_since_report": false,
+   "changed_paths": 2055,
+   "identical_to_main": 0,
+   "included_fraction": 0.0
+  },
+  {
+   "number": 175,
+   "base": "main",
+   "head_moved_since_report": false,
+   "changed_paths": 3,
+   "identical_to_main": 0,
+   "included_fraction": 0.0
+  },
+  {
+   "number": 177,
+   "base": "main",
+   "head_moved_since_report": false,
+   "changed_paths": 7,
+   "identical_to_main": 0,
+   "included_fraction": 0.0
+  },
+  {
+   "number": 176,
+   "base": "main",
+   "head_moved_since_report": false,
+   "changed_paths": 10,
+   "identical_to_main": 0,
+   "included_fraction": 0.0
+  },
+  {
+   "number": 173,
+   "base": "main",
+   "head_moved_since_report": false,
+   "changed_paths": 45,
+   "identical_to_main": 0,
+   "included_fraction": 0.0
+  },
+  {
+   "number": 53,
+   "base": "main",
+   "head_moved_since_report": false,
+   "changed_paths": 1991,
+   "identical_to_main": 0,
+   "included_fraction": 0.0
+  },
+  {
+   "number": 163,
+   "base": "main",
+   "head_moved_since_report": false,
+   "changed_paths": 319,
+   "identical_to_main": 0,
+   "included_fraction": 0.0
+  },
+  {
+   "number": 167,
+   "base": "main",
+   "head_moved_since_report": false,
+   "changed_paths": 61,
+   "identical_to_main": 0,
+   "included_fraction": 0.0
+  },
+  {
+   "number": 75,
+   "base": "main",
+   "head_moved_since_report": false,
+   "changed_paths": 7,
+   "identical_to_main": 0,
+   "included_fraction": 0.0
+  },
+  {
+   "number": 161,
+   "base": "main",
+   "head_moved_since_report": false,
+   "changed_paths": 7,
+   "identical_to_main": 0,
+   "included_fraction": 0.0
+  },
+  {
+   "number": 169,
+   "base": "main",
+   "head_moved_since_report": false,
+   "changed_paths": 9,
+   "identical_to_main": 0,
+   "included_fraction": 0.0
+  },
+  {
+   "number": 164,
+   "base": "main",
+   "head_moved_since_report": false,
+   "changed_paths": 84,
+   "identical_to_main": 0,
+   "included_fraction": 0.0
+  },
+  {
+   "number": 165,
+   "base": "main",
+   "head_moved_since_report": false,
+   "changed_paths": 27,
+   "identical_to_main": 0,
+   "included_fraction": 0.0
+  },
+  {
+   "number": 159,
+   "base": "main",
+   "head_moved_since_report": false,
+   "changed_paths": 3,
+   "identical_to_main": 0,
+   "included_fraction": 0.0
+  },
+  {
+   "number": 158,
+   "base": "main",
+   "head_moved_since_report": false,
+   "changed_paths": 31,
+   "identical_to_main": 0,
+   "included_fraction": 0.0
+  },
+  {
+   "number": 113,
+   "base": "main",
+   "head_moved_since_report": false,
+   "changed_paths": 247,
+   "identical_to_main": 0,
+   "included_fraction": 0.0
+  },
+  {
+   "number": 157,
+   "base": "main",
+   "head_moved_since_report": false,
+   "changed_paths": 24,
+   "identical_to_main": 0,
+   "included_fraction": 0.0
+  },
+  {
+   "number": 156,
+   "base": "main",
+   "head_moved_since_report": false,
+   "changed_paths": 27,
+   "identical_to_main": 0,
+   "included_fraction": 0.0
+  },
+  {
+   "number": 155,
+   "base": "main",
+   "head_moved_since_report": false,
+   "changed_paths": 2,
+   "identical_to_main": 0,
+   "included_fraction": 0.0
+  },
+  {
+   "number": 133,
+   "base": "main",
+   "head_moved_since_report": false,
+   "changed_paths": 29,
+   "identical_to_main": 0,
+   "included_fraction": 0.0
+  },
+  {
+   "number": 127,
+   "base": "work/october-pure-reproduction-20261125",
+   "head_moved_since_report": false,
+   "changed_paths": 42,
+   "identical_to_main": 0,
+   "included_fraction": 0.0
+  },
+  {
+   "number": 131,
+   "base": "codex/n1-milestone-map-20261124",
+   "head_moved_since_report": false,
+   "changed_paths": 43,
+   "identical_to_main": 0,
+   "included_fraction": 0.0
+  },
+  {
+   "number": 129,
+   "base": "main",
+   "head_moved_since_report": false,
+   "changed_paths": 8,
+   "identical_to_main": 0,
+   "included_fraction": 0.0
+  },
+  {
+   "number": 124,
+   "base": "main",
+   "head_moved_since_report": false,
+   "changed_paths": 34,
+   "identical_to_main": 0,
+   "included_fraction": 0.0
+  },
+  {
+   "number": 28,
+   "base": "main",
+   "head_moved_since_report": false,
+   "changed_paths": 4,
+   "identical_to_main": 0,
+   "included_fraction": 0.0
+  },
+  {
+   "number": 52,
+   "base": "main",
+   "head_moved_since_report": false,
+   "changed_paths": 27,
+   "identical_to_main": 0,
+   "included_fraction": 0.0
+  },
+  {
+   "number": 54,
+   "base": "main",
+   "head_moved_since_report": false,
+   "changed_paths": 3,
+   "identical_to_main": 0,
+   "included_fraction": 0.0
+  },
+  {
+   "number": 57,
+   "base": "main",
+   "head_moved_since_report": false,
+   "changed_paths": 6,
+   "identical_to_main": 0,
+   "included_fraction": 0.0
+  },
+  {
+   "number": 59,
+   "base": "main",
+   "head_moved_since_report": false,
+   "changed_paths": 7,
+   "identical_to_main": 0,
+   "included_fraction": 0.0
+  },
+  {
+   "number": 71,
+   "base": "main",
+   "head_moved_since_report": false,
+   "changed_paths": 77,
+   "identical_to_main": 0,
+   "included_fraction": 0.0
+  },
+  {
+   "number": 73,
+   "base": "main",
+   "head_moved_since_report": false,
+   "changed_paths": 22,
+   "identical_to_main": 0,
+   "included_fraction": 0.0
+  },
+  {
+   "number": 80,
+   "base": "main",
+   "head_moved_since_report": false,
+   "changed_paths": 201,
+   "identical_to_main": 0,
+   "included_fraction": 0.0
+  },
+  {
+   "number": 94,
+   "base": "main",
+   "head_moved_since_report": false,
+   "changed_paths": 45,
+   "identical_to_main": 0,
+   "included_fraction": 0.0
+  },
+  {
+   "number": 102,
+   "base": "main",
+   "head_moved_since_report": false,
+   "changed_paths": 13,
+   "identical_to_main": 0,
+   "included_fraction": 0.0
+  },
+  {
+   "number": 111,
+   "base": "main",
+   "head_moved_since_report": false,
+   "changed_paths": 39,
+   "identical_to_main": 0,
+   "included_fraction": 0.0
+  },
+  {
+   "number": 128,
+   "base": "main",
+   "head_moved_since_report": false,
+   "changed_paths": 28,
+   "identical_to_main": 0,
+   "included_fraction": 0.0
+  },
+  {
+   "number": 114,
+   "base": "work/october-pure-reproduction-20261125",
+   "head_moved_since_report": false,
+   "changed_paths": 68,
+   "identical_to_main": 0,
+   "included_fraction": 0.0
+  },
+  {
+   "number": 105,
+   "base": "work/98-wilson-spin-winding",
+   "head_moved_since_report": false,
+   "changed_paths": 46,
+   "identical_to_main": 0,
+   "included_fraction": 0.0
+  },
+  {
+   "number": 29,
+   "base": "main",
+   "head_moved_since_report": false,
+   "changed_paths": 25,
+   "identical_to_main": 0,
+   "included_fraction": 0.0
+  },
+  {
+   "number": 100,
+   "base": "work/90-temporal-clover-sources",
+   "head_moved_since_report": false,
+   "changed_paths": 11,
+   "identical_to_main": 0,
+   "included_fraction": 0.0
+  },
+  {
+   "number": 97,
+   "base": "work/88-signed-electric-flux",
+   "head_moved_since_report": false,
+   "changed_paths": 10,
+   "identical_to_main": 0,
+   "included_fraction": 0.0
+  },
+  {
+   "number": 89,
+   "base": "work/84-signed-magnetic-contact",
+   "head_moved_since_report": false,
+   "changed_paths": 7,
+   "identical_to_main": 0,
+   "included_fraction": 0.0
+  },
+  {
+   "number": 86,
+   "base": "work/78-compact-ward-root",
+   "head_moved_since_report": false,
+   "changed_paths": 8,
+   "identical_to_main": 0,
+   "included_fraction": 0.0
+  },
+  {
+   "number": 76,
+   "base": "work/63-wilson-local-gauge-marginal",
+   "head_moved_since_report": false,
+   "changed_paths": 10,
+   "identical_to_main": 0,
+   "included_fraction": 0.0
+  },
+  {
+   "number": 81,
+   "base": "work/70-wilson-thermal-mass-root",
+   "head_moved_since_report": false,
+   "changed_paths": 8,
+   "identical_to_main": 0,
+   "included_fraction": 0.0
+  },
+  {
+   "number": 61,
+   "base": "work/56-wilson-current-band",
+   "head_moved_since_report": false,
+   "changed_paths": 7,
+   "identical_to_main": 0,
+   "included_fraction": 0.0
+  },
+  {
+   "number": 67,
+   "base": "main",
+   "head_moved_since_report": false,
+   "changed_paths": 1,
+   "identical_to_main": 0,
+   "included_fraction": 0.0
+  },
+  {
+   "number": 66,
+   "base": "work/58-wilson-bare-coupling-window",
+   "head_moved_since_report": false,
+   "changed_paths": 8,
+   "identical_to_main": 0,
+   "included_fraction": 0.0
+  },
+  {
+   "number": 64,
+   "base": "work/58-wilson-bare-coupling-window",
+   "head_moved_since_report": false,
+   "changed_paths": 7,
+   "identical_to_main": 0,
+   "included_fraction": 0.0
+  },
+  {
+   "number": 44,
+   "base": "codex/n1-stage40-followup-20261124",
+   "head_moved_since_report": false,
+   "changed_paths": 7,
+   "identical_to_main": 0,
+   "included_fraction": 0.0
+  },
+  {
+   "number": 40,
+   "base": "codex/n1-stage40-20261124",
+   "head_moved_since_report": false,
+   "changed_paths": 4,
+   "identical_to_main": 0,
+   "included_fraction": 0.0
+  },
+  {
+   "number": 42,
+   "base": "codex/n1-stage40-followup-20261124",
+   "head_moved_since_report": false,
+   "changed_paths": 3,
+   "identical_to_main": 0,
+   "included_fraction": 0.0
+  },
+  {
+   "number": 26,
+   "base": "main",
+   "head_moved_since_report": false,
+   "changed_paths": 15,
+   "identical_to_main": 0,
+   "included_fraction": 0.0
+  },
+  {
+   "number": 1,
+   "base": "main",
+   "head_moved_since_report": false,
+   "changed_paths": 58,
+   "identical_to_main": 0,
+   "included_fraction": 0.0
+  },
+  {
+   "number": 24,
+   "base": "main",
+   "head_moved_since_report": false,
+   "changed_paths": 1,
+   "identical_to_main": 0,
+   "included_fraction": 0.0
+  },
+  {
+   "number": 5,
+   "base": "main",
+   "head_moved_since_report": false,
+   "changed_paths": 13,
+   "identical_to_main": 0,
+   "included_fraction": 0.0
+  },
+  {
+   "number": 4,
+   "base": "main",
+   "head_moved_since_report": false,
+   "changed_paths": 30,
+   "identical_to_main": 0,
+   "included_fraction": 0.0
+  },
+  {
+   "number": 3,
+   "base": "codex/n1-quartic-joint-blocking-20261123",
+   "head_moved_since_report": false,
+   "changed_paths": 13,
+   "identical_to_main": 0,
+   "included_fraction": 0.0
+  },
+  {
+   "number": 2,
+   "base": "main",
+   "head_moved_since_report": false,
+   "changed_paths": 16,
+   "identical_to_main": 0,
+   "included_fraction": 0.0
+  }
+ ]
+}

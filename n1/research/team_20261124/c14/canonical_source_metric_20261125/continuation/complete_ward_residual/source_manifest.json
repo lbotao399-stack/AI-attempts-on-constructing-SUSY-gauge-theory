@@ -1,0 +1,50 @@
+{
+  "human_operator": "Li Botao",
+  "ai_author": "ChatGPT, GPT-6 Astra Pro, /root",
+  "date": "2026-11-24",
+  "timezone": "America/Los_Angeles",
+  "task": "C14-wilson",
+  "issue": 14,
+  "pull_request": 80,
+  "canonical_input": "510b290145227725715cff8cd36b0842652beb48",
+  "own_input": "142bad0080b4ea32ebae6426d870f1d0d2dc4c07",
+  "sources": [
+    {
+      "local": "inputs/current_ward.md",
+      "commit": "255e23b6e4dfc9ea0522f70b12f82e95eaeb534a",
+      "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "git_blob_sha1": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "bytes": 17273,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage30_20261124/wilson/ward/current_and_ward.md"
+    },
+    {
+      "local": "inputs/wilson_ward_compiler.py",
+      "commit": "a8af6b60d3882775820939d081c5f858db3c3177",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/physical_ward_compiler/wilson_ward_compiler.py",
+      "git_blob_sha1": "3b2d176b17d4d129a81e4b4b02f587d4609c8a2f",
+      "sha256": "f100e360a8245a0740473cb034b40a389e2b726cb9f5e0b84bf28c7a0387362e",
+      "bytes": 14633,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a8af6b60d3882775820939d081c5f858db3c3177/n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/physical_ward_compiler/wilson_ward_compiler.py"
+    },
+    {
+      "local": "inputs/ward_residual_and_conditioning.md",
+      "commit": "510b290145227725715cff8cd36b0842652beb48",
+      "path": "n1/research/stage45_curved_20261124/mass/ward_residual_and_conditioning.md",
+      "git_blob_sha1": "8fe9fc004ccb3df0d2483dd6ba31a15496e06bea",
+      "sha256": "6fe13c468722a9b95ca26d299ab8e86ca777e816dc3deda6c42bfb716b973f12",
+      "bytes": 13359,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/510b290145227725715cff8cd36b0842652beb48/n1/research/stage45_curved_20261124/mass/ward_residual_and_conditioning.md"
+    },
+    {
+      "local": "inputs/wilson_mass_normalization.md",
+      "commit": "510b290145227725715cff8cd36b0842652beb48",
+      "path": "n1/research/stage45_curved_20261124/mass/wilson_mass_normalization.md",
+      "git_blob_sha1": "4ee9b8002ebc3b729d54cf3f2a25879079a0f901",
+      "sha256": "89bee8ace296063319cd807623e1bc6b8660e6a94cd988baa5f1a67ae5eb0e9c",
+      "bytes": 9511,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/510b290145227725715cff8cd36b0842652beb48/n1/research/stage45_curved_20261124/mass/wilson_mass_normalization.md"
+    }
+  ],
+  "score_change": 0
+}

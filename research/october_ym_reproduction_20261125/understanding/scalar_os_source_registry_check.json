@@ -1,0 +1,162 @@
+{
+  "status": "pass",
+  "claim": "Whole-file identity and exact source-declaration token checks only",
+  "lean_run": false,
+  "proof_verified": false,
+  "supplier_edges_semantically_verified_by_checker": false,
+  "expected_review_commit": "b379615f559643d30b49fb2e05e1efb83d755fc8",
+  "expected_original_commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "commit_authentication": "Expected pins recorded; this checker does not contact GitHub or authenticate Git history",
+  "files_checked": 23,
+  "declarations_checked": 156,
+  "inspection_counts": {
+    "definition_or_contract_read": 39,
+    "statement_and_proof_body_read": 117
+  },
+  "archive_files_checked": 1,
+  "supplier_edges_referentially_checked": 19,
+  "lexical_negative_controls": "pass",
+  "failures": [],
+  "files": [
+    {
+      "path": "checks/SourceScalar.lean",
+      "sha256": "8c39b1a21513d5270c2dacf27857614b2e282dd292b8afe09cafa808dc39be37",
+      "hash_matches": true,
+      "declarations_checked": 9
+    },
+    {
+      "path": "checks/Coordinates.lean",
+      "sha256": "58e73fa62750293ff0770f795de30485ffa79334acf7b4ca1c4daadc28e5c0e1",
+      "hash_matches": true,
+      "declarations_checked": 13
+    },
+    {
+      "path": "checks/TargetKernel.lean",
+      "sha256": "e8510fa51b8dd8bf19696fa8003042ecd0b1a3205088dbddee445fd6b842d685",
+      "hash_matches": true,
+      "declarations_checked": 12
+    },
+    {
+      "path": "checks/Temperedness.lean",
+      "sha256": "cdc87faf64a63b8070a2dcbb55097c2a4d35bee84fdcb34cfc9a7ce60fd6913a",
+      "hash_matches": true,
+      "declarations_checked": 8
+    },
+    {
+      "path": "checks/ArityGrowth.lean",
+      "sha256": "cefb98ba14f6da76bb189a669a8e31f9f8ef2d8ad1ac749df9050820a8fa7a5c",
+      "hash_matches": true,
+      "declarations_checked": 4
+    },
+    {
+      "path": "checks/ImportedDiagonalFlatBounds.lean",
+      "sha256": "0dfa0b6b39af9009d848e0d9293cf695a9e69735e6e32d3a8c0ef218651b5ecb",
+      "hash_matches": true,
+      "declarations_checked": 15
+    },
+    {
+      "path": "checks/ImportedCenterWeights.lean",
+      "sha256": "0df3139e83cc4dea488b032f686689e1b6546aecebb49eb5a60240e725583961",
+      "hash_matches": true,
+      "declarations_checked": 4
+    },
+    {
+      "path": "checks/ImportedSchwartzCutoffs.lean",
+      "sha256": "6f6fdb12027c5de0654c8733a8a7f25d37c033cbbd8ffb1db9cdced1eb9077ad",
+      "hash_matches": true,
+      "declarations_checked": 8
+    },
+    {
+      "path": "checks/ReflectionTransport.lean",
+      "sha256": "21c7c59a934a1eb5988d33b5b977bc39c21f6f8c9a34c08586f42c6e8b665d9c",
+      "hash_matches": true,
+      "declarations_checked": 11
+    },
+    {
+      "path": "checks/ReflectionPositivity.lean",
+      "sha256": "a5a1e3456b05c69d0357ceea09c9162ea38a0574099213412e7bbc5f09c88ea0",
+      "hash_matches": true,
+      "declarations_checked": 3
+    },
+    {
+      "path": "checks/ImportedReflectionApproximation.lean",
+      "sha256": "9f6ad873fd0df355dcb3a02d62478dda666a5f323bcd72007d5d4d012d3df20f",
+      "hash_matches": true,
+      "declarations_checked": 8
+    },
+    {
+      "path": "checks/ClusterDomination.lean",
+      "sha256": "03a2d2c42b486907a9b068d3c2c07334e2b366c143941ff3481c165d792e49c1",
+      "hash_matches": true,
+      "declarations_checked": 3
+    },
+    {
+      "path": "checks/ClusterTarget.lean",
+      "sha256": "fa4330a75ad94b410324fb943f5d7cee59164ae11c9b23995e614a85cfca9ee3",
+      "hash_matches": true,
+      "declarations_checked": 8
+    },
+    {
+      "path": "checks/ClusterKernel.lean",
+      "sha256": "dc25d6d7dc572fecdf2fabccbef8cfcd2861ef497799044259cfb791a01b4c66",
+      "hash_matches": true,
+      "declarations_checked": 6
+    },
+    {
+      "path": "checks/ClusterSchwartz.lean",
+      "sha256": "9ac62c789edac0662fe1ebbe7af9dd16781ddf5fe4330ff6cc724869b69307f5",
+      "hash_matches": true,
+      "declarations_checked": 6
+    },
+    {
+      "path": "checks/CompleteOS.lean",
+      "sha256": "4c4fdc2170e3443c86c55b66407752744f46783abf7a255476f8bc6b2e31936e",
+      "hash_matches": true,
+      "declarations_checked": 5
+    },
+    {
+      "path": "checks/RemainingObligations.lean",
+      "sha256": "03c85631c118dce51b71f8d85ece01866e7fb62d250ef019d3e10cffba48cc02",
+      "hash_matches": true,
+      "declarations_checked": 7
+    },
+    {
+      "path": "checks/YangMills/OSRecon/Growth.lean",
+      "sha256": "9ceba1c37449effbb1aae62623ceb8aa7ad333f75e1ba95d76c005e3a9f29840",
+      "hash_matches": true,
+      "declarations_checked": 5
+    },
+    {
+      "path": "checks/YangMills/OSRecon/Vendored/Spacetime.lean",
+      "sha256": "efcaee7bec7c942981d730ad127950a1d3862fc33380d17258d03fe1692f0668",
+      "hash_matches": true,
+      "declarations_checked": 3
+    },
+    {
+      "path": "checks/YangMills/OSRecon/Vendored/ZeroDiagonal.lean",
+      "sha256": "160576436d6e809bdf249d1029033ec11f08c7836f63f488d297296dcdc4284d",
+      "hash_matches": true,
+      "declarations_checked": 5
+    },
+    {
+      "path": "submission/YM/Work/B11.lean",
+      "sha256": "9ad4e6dde1454244ed66e91e4d563155ac06c5e8b3675a0afd786b4eb0de27fb",
+      "hash_matches": true,
+      "declarations_checked": 7,
+      "archive_sha256": "9ad4e6dde1454244ed66e91e4d563155ac06c5e8b3675a0afd786b4eb0de27fb",
+      "archive_matches": true
+    },
+    {
+      "path": "checks/AcceptanceSpec.lean",
+      "sha256": "c303146d967bda49354b97ef6b7c6a4c94bd3952835a50aabeaa55a233b4f2e9",
+      "hash_matches": true,
+      "declarations_checked": 3
+    },
+    {
+      "path": "checks/CombinedAcceptance.lean",
+      "sha256": "40f8c57aa96db688784fe57491c87ad6cc69f061d58174802b8593ac83ef0d92",
+      "hash_matches": true,
+      "declarations_checked": 3
+    }
+  ]
+}

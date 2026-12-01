@@ -1,0 +1,70 @@
+{
+  "human_operator": "Li Botao",
+  "actual_ai_system": "ChatGPT, GPT-6 Astra Pro",
+  "author": "root coordinating agent",
+  "issue": 146,
+  "task": "Cliff40-12",
+  "route": "wilson_majorana",
+  "frozen_gate": "C15",
+  "parent_commit": "9ce8a0d8426c15488b61b60059a7ffa06b4021a0",
+  "input_main": "aac65b7e7e20d09d761487254c62fb962c06301c",
+  "scope": "n1/research/cliff40_20261126/12/ward_remainder/kernel_contact/",
+  "sources": [
+    {
+      "path": "n1/research/stage30_20261124/wilson/exact_blocking.md",
+      "commit": "aac65b7e7e20d09d761487254c62fb962c06301c",
+      "git_blob_sha1": "e002bf79664cbee709479407f7ae9a9728935fc1",
+      "sha256": "c59fe23cdfb0d054e952ed1a1dc447b1242fb057580f432ad06dd1033822d3b2",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/aac65b7e7e20d09d761487254c62fb962c06301c/n1/research/stage30_20261124/wilson/exact_blocking.md",
+      "verification": "local exact pinned main bytes"
+    },
+    {
+      "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "commit": "aac65b7e7e20d09d761487254c62fb962c06301c",
+      "git_blob_sha1": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/aac65b7e7e20d09d761487254c62fb962c06301c/n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "verification": "local exact pinned main bytes"
+    },
+    {
+      "path": "n1/research/stage30_20261124/wilson/ward/verify_wilson_ward.py",
+      "commit": "aac65b7e7e20d09d761487254c62fb962c06301c",
+      "git_blob_sha1": "a5831d4dfdcbe37edbee9756490558128f055de7",
+      "sha256": "2d722ccbda0497d001a94faa5a1bcaaa582d559d701004260a112516d3e96d14",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/aac65b7e7e20d09d761487254c62fb962c06301c/n1/research/stage30_20261124/wilson/ward/verify_wilson_ward.py",
+      "verification": "local exact pinned main bytes"
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/kernel_normalization/exact_reference_transport.md",
+      "commit": "aac65b7e7e20d09d761487254c62fb962c06301c",
+      "git_blob_sha1": "bcfc147dc42f4520710912083532f73efab2f0f8",
+      "sha256": "f07f5067ee55e0a9c5902ce600c8459a12c6cc1b3e387e75d66002128bd5d02e",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/aac65b7e7e20d09d761487254c62fb962c06301c/n1/research/stage35_followup_20261124/kernel_normalization/exact_reference_transport.md",
+      "verification": "local exact pinned main bytes"
+    },
+    {
+      "path": "n1/research/october_route_20261125/w5_soul_step/gauge/complete_grassmann_cluster_bounds.md",
+      "commit": "aac65b7e7e20d09d761487254c62fb962c06301c",
+      "git_blob_sha1": "f108388de21c0fa1cf7688ce0e691f41c31aa36f",
+      "sha256": "f36bb29479378e8fd97a854d7270c796edd9f5a99eb799aef70e3b2b1e2eed1a",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/aac65b7e7e20d09d761487254c62fb962c06301c/n1/research/october_route_20261125/w5_soul_step/gauge/complete_grassmann_cluster_bounds.md",
+      "verification": "local exact pinned main bytes"
+    },
+    {
+      "path": "n1/research/stage41_ward_20261124/joint_rg_ward_20261126/ward/kernel_derivative_bound.md",
+      "commit": "c3085e621cdbabf77a9966a3fa21bb3af83e53e6",
+      "git_blob_sha1": "328e090b6f96e4b49fe33e90480c5396bb6c7d32",
+      "sha256": "46614d3d914f661eaa646665ef7c74eed44030ea10e27046e1ea2280788b5d17",
+      "local_copy": "upstream/kernel_derivative_bound.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c3085e621cdbabf77a9966a3fa21bb3af83e53e6/n1/research/stage41_ward_20261124/joint_rg_ward_20261126/ward/kernel_derivative_bound.md",
+      "use": "Equations 3,4,8b,8c,9,10,15,16. Actual fixed forest reference Gaussian, scalar kernel derivative16 in W5 value norm, original odd kernel contact. Its C10 odd-contact estimate is not imported into W5."
+    }
+  ],
+  "excluded_claims": [
+    "No physical conditional Pfaffian division",
+    "No complete weighted ordered-gauge-jet estimate",
+    "No total supersymmetry-defect smallness",
+    "No actual conditional gauge mixing or repeated interacting closure",
+    "No milestone credit"
+  ]
+}

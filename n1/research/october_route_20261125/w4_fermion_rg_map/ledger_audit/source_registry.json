@@ -1,0 +1,69 @@
+{
+  "source_pin": "82be13a88f2fc0b8f30fa39f2201da0fc538b63f",
+  "route124_pin": "17afe8b9a789252b287ff4faab11af546ad16052",
+  "sources": [
+    {
+      "local_path": "canonical/catalog.md",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "82be13a88f2fc0b8f30fa39f2201da0fc538b63f",
+      "source_path": "n1/milestones/catalog.md",
+      "git_blob_sha": "d2a6927ba4f102cfe3b3c1ca5ecd786b27b08886"
+    },
+    {
+      "local_path": "canonical/assessment.json",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "82be13a88f2fc0b8f30fa39f2201da0fc538b63f",
+      "source_path": "n1/milestones/assessment.json",
+      "git_blob_sha": "e28fe3f28260cc4fa3f0dbc7969bb96ac854e729"
+    },
+    {
+      "local_path": "canonical/workflow.md",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "82be13a88f2fc0b8f30fa39f2201da0fc538b63f",
+      "source_path": "n1/milestones/workflow.md",
+      "git_blob_sha": "3f735d72c96156543597a3ac50c9511bd0bf2d4c"
+    },
+    {
+      "local_path": "canonical/obstructions.md",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "82be13a88f2fc0b8f30fa39f2201da0fc538b63f",
+      "source_path": "n1/milestones/obstructions.md",
+      "git_blob_sha": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab"
+    },
+    {
+      "local_path": "canonical/ledger.json",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "82be13a88f2fc0b8f30fa39f2201da0fc538b63f",
+      "source_path": "n1/milestones/ledger.json",
+      "git_blob_sha": "e4de9bd123cb27b6aa89fdc5f597a5df0b913d74"
+    },
+    {
+      "local_path": "route124/ROUTE.md",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "17afe8b9a789252b287ff4faab11af546ad16052",
+      "source_path": "n1/research/october_recovery_20261125/ROUTE.md",
+      "git_blob_sha": "afa5de471f474bf3beb66b2f3694ff5f44965bc6"
+    },
+    {
+      "local_path": "route124/15_majorana_block.md",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "17afe8b9a789252b287ff4faab11af546ad16052",
+      "source_path": "n1/research/october_recovery_20261125/15_majorana_block.md",
+      "git_blob_sha": "e1a695158d0d8dc34b9537e7fa439afc77c68f79"
+    },
+    {
+      "local_path": "route124/16_determinant_in_rep.md",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "17afe8b9a789252b287ff4faab11af546ad16052",
+      "source_path": "n1/research/october_recovery_20261125/16_determinant_in_rep.md",
+      "git_blob_sha": "3ee91c103f89c9590d418ac0e369bebe26ab8221"
+    },
+    {
+      "local_path": "route124/13_wilson_interface.md",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "17afe8b9a789252b287ff4faab11af546ad16052",
+      "source_path": "n1/research/october_recovery_20261125/13_wilson_interface.md",
+      "git_blob_sha": "b8dd2ee852b5f69cb5f2bdfe5d85a88688441084"
+    }
+  ]
+}

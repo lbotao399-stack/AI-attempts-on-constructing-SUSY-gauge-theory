@@ -1,0 +1,5 @@
+Unfiltered witness at y=3/8, both endpoints above x=1/4: powers fail, exact binomial lower margin = 0.6153460810119885
+beta 4 exact rational one-link absolute trace-tail upper from n 40 is 5.8156922E-35
+beta 16 exact rational one-link absolute trace-tail upper from n 100 is 2.3962101E-66
+beta 100 exact rational one-link absolute trace-tail upper from n 600 is 1.2484713E-386
+PASS; no Wilson transfer moments evaluated.

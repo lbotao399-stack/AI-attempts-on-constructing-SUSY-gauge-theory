@@ -1,0 +1,81 @@
+{
+  "human_operator": "Li Botao",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, delegated agent /root/quartic_reference_review",
+  "review_decision": "Accepted at finite original-prescription and conditional real C1 stability scope",
+  "project_date": "2026-11-24 America/Los_Angeles",
+  "task": "C14-wilson; Issue14/PR80",
+  "review": {
+    "path": "review/independent_review.md",
+    "git_blob": "cc855ee5191e1f578d0ce9663eca1086461b225a",
+    "sha256": "444a5f2909638cbf8db1c98431f36d8aad82fee36635a37960cbb94ea9c5c6a4",
+    "bytes": 13598
+  },
+  "proof": {
+    "path": "original_ward_refinement_interface.md",
+    "git_blob": "81d58761c4040b5eb3b83fe41916cf15d2def01c",
+    "sha256": "85de7d38d1c9b3de487326b8cded11cf3e9eb14cd2b361e89a38d655d5c91a6e",
+    "bytes": 22956
+  },
+  "replay_receipt": {
+    "path": "review/replay_receipt.json",
+    "git_blob": "cfa939ac91f8f0a934eb028703cde8f2ce23cf34",
+    "sha256": "532cbfbf49802ef68d1df660bb17249646634d1abbc675e81ae14bc59d354fc2",
+    "bytes": 5876
+  },
+  "author_executables": [
+    {
+      "path": "certify_original_ward.py",
+      "git_blob": "d244fb7d1bb45e634053ae45aaf57ee6595fc627",
+      "sha256": "71ef09339a9026c99fae6d1fa0c1c824fcb9544cf3ca3cbbf37d7069be98fbd8",
+      "bytes": 13874
+    },
+    {
+      "path": "verify_original_ward_formula.py",
+      "git_blob": "4403ce41e029f7de09a554a253ad6b6dd55e6c63",
+      "sha256": "521f5c88fdbc99910c20612f2d0105f07598cf599d5cc62918997cdedb46209d",
+      "bytes": 10720
+    }
+  ],
+  "certificates": [
+    {
+      "path": "original_ward_N24_certificate.json",
+      "git_blob": "01f6924f5c5c3601e9a38019b5efda7b45d9966e",
+      "sha256": "db372a0ab31e05504db46e47e36f31becb8f0b33ff39336a2c9f03a3cb8fd3f4",
+      "bytes": 10323
+    },
+    {
+      "path": "original_ward_N48_certificate.json",
+      "git_blob": "61c66e8e111f4bc5bbc25730fd0278dc513036a4",
+      "sha256": "7634baa35f8b9d7757ad510b0bf7e76580af704ab2314a203c4493fa43cc47f5",
+      "bytes": 10295
+    },
+    {
+      "path": "original_ward_N96_certificate.json",
+      "git_blob": "79caf9354a52cf0470bb167093a8d0ca45b7e21a",
+      "sha256": "e947502066284e7cb0f17e964b8c95d7c686a42ea24b341075a5b531046bd4c3",
+      "bytes": 10267
+    },
+    {
+      "path": "original_ward_formula_certificate.json",
+      "git_blob": "3e7040ef47a7fbed710d9dbbffb42f99304cc140",
+      "sha256": "e64ce9079e7d6f82d25abfa47d6488bce31a9db33472f0086816649576abc07a",
+      "bytes": 242148
+    }
+  ],
+  "reviewer_authored_result_excluded_from_this_review": {
+    "path": "review/log_running_incompatibility.md",
+    "git_blob": "b8bfe9e1b732e60b145362065d1044b1f63c6c7c",
+    "sha256": "70a06c9158ed170a372f4e2482f42e7ecb3345dc39c76291d2eaa62200f3d431",
+    "bytes": 8334
+  },
+  "distinct_review_of_added_result": {
+    "path": "review/log_running_independent_review.md",
+    "git_blob": "10ee25b5b1291687350b7f31ac753772e17fbfd6",
+    "sha256": "62902bad1d5cdbab368f61800bb839e2c7d4d63f31e2af8a47613808ff4aba2c",
+    "bytes": 5615
+  },
+  "all_four_scientific_replays_passed_and_byte_identical": true,
+  "original_positive_coupling_Haar_integral_evaluated": false,
+  "critical_running_trajectory_proved": false,
+  "milestone_points": 0
+}

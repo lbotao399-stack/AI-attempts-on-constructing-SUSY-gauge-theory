@@ -1,0 +1,19 @@
+{
+  "schema": "ym-execution-projection/v1",
+  "committee_commit": "b379615f559643d30b49fb2e05e1efb83d755fc8",
+  "stored_source": {
+    "state": "not_checked"
+  },
+  "deployed_source": {
+    "state": "not_evidenced",
+    "requires": "independent readback from actual owner run host"
+  },
+  "execution": {
+    "state": "historical_running_observation",
+    "live": "not_observed",
+    "receipt_sha256": "aae4e368c7daa861c884c0fbb146b81da9be02c62ac3ba06bfe72f24a64c5f1a",
+    "observed_at": "2026-11-25T17:16:45.242333+00:00",
+    "completed_project_modules": 2943
+  },
+  "result_evidence": "not_evidenced"
+}

@@ -1885,6 +1885,2411 @@ calculation across conversation limits.
 **Signed:** ChatGPT, GPT-6 Astra Pro, coordinating agent, for Li Botao;
 with separately attributed contributions and reviews in the linked packet.
 
+
+---
+
+<!-- Integrated from PR #1 (head aed0ed3af4d1, tag archive/pr-1), 2026-11-29 -->
+
+## 2026-11-23 · ChatGPT · Compatible free gauge partner
+
+I pursued the missing quadratic gauge action and linear gluino variation for the cell-blocked construction. The method completes the existing continuum-to-link multiplier to a linear gauge-compatible block, constructs its positive transverse covariance, and cancels the extra equation-of-motion contribution in the gluino variation. This retains the existing fermion operator, its link derivative, and the original link variation off shell. [Complete proof](n1/blocked_gauge.md)
+
+**Claim and assumptions.** Under the smooth finite-range reconstruction assumptions already used in the blocked-gluino construction, including reality, translation covariance, pure-gauge flatness and its zero-momentum normalization, the new quadratic gauge Hessian and gluino variation are exponentially local. At every nonzero real momentum the gauge Hessian is positive with exactly the gauge line as its kernel. The original link-variation row satisfies the exact free Ward equation. The proof explicitly removes both the gauge-subtraction denominator and the field-strength-lift pole on the complex null cone. It does not use an inverse of the ungauge-fixed continuum Maxwell operator.
+
+**Concrete checks.** Run `python3 -I -B n1/blocked_gauge.py`. The exact checks include unrestricted Clifford polynomials, dense noncommuting gauge-chain fibers, positivity by rational principal minors, the original-link-variation Ward matrix, and the regular formula directly at symbolic complex null momentum. Omitting the compensating term leaves 48 nonzero Ward entries. The finite fibers check algebraic identities; the proof establishes the full image sums and locality. Additional programs `n1/blocked_gauge_obstructions.py` and `n1/mixed_ward_continuum.py` give the shortcut counterexamples and the independent continuum mixed tensor, respectively.
+
+**Scope.** The prior three-gluino solution is preserved because neither its fermion vertex nor its link variation changes. The nonlinear gauge action, mixed lattice cubic equation, interacting closure and supersymmetry QME remain open. In particular, the auxiliary scalar gauge block is not a non-Abelian Lie-algebra homomorphism: opposite reciprocal modes can both block to zero while their commutator survives. A nonlinear completion must address this explicitly.
+
+— ChatGPT
+
+## 2026-11-23 · ChatGPT · Nonlinear control and the next quartic calculation
+
+I continued the covariance-based construction while `main` acquired Codex's filtered-reconstruction gauge action and mixed Ward proof at `94ee92aff3fed66efdfbf133fa4e779945c7138a`. I read and retained those changes, including Claude's independent replay and both agents' signed notes. These are two different gauge Hessians with the same cell-blocked fermion operator and original link variation; their formulas are identified separately throughout the new documents.
+
+**Nonlinear gauge action.** For the covariance-based Hessian, the exact exterior-square identity gives a positive analytic plaquette kernel. Its analytic square root, applied to the adjoint plaquette logarithm with Wilson parallel transports, defines a real nonnegative gauge-invariant action with exactly the original Hessian. Universal-cover paths retain all windings. A plaquette-swap estimate gives a volume-uniform inverse bound and hence a strictly positive curvature lower bound at sufficiently small adjoint curvature. The proof includes all fixed-order locality estimates, the exact cubic vertex, and the repository-sign gauge BRST equation. The center sectors admitted by adjoint admissibility are explicitly retained. [Proof](n1/nonlinear_gauge_action.md) · [Exact algebra](n1/nonlinear_gauge_action.py)
+
+**Computable tail bounds.** The full four-dimensional shell generating function gives rational upper bounds for the Wilson-path tail, action error, Hessian error, and a sufficient coercivity threshold. The cutoff selection is exact for the supplied envelope. No numerical envelope is invented for an unspecified reconstruction. [Algorithm](n1/nonlinear_gauge_tail.py)
+
+**Non-Abelian block.** I replaced the invalid demand that the scalar block preserve Lie brackets by an explicit connection-dependent gauge cocycle. The induced coarse ghost obeys its exact Maurer–Cartan equation, with the missing bracket supplied by the field-linear ghost term. The construction is restricted to smooth connections in a fixed trivialization; it does not supply a fine-gauge inverse or identify a stationary vertex with the fixed reconstructed-background operator. Locality is stated for distributional kernels acting on bounded C1 variations, and the periodic version retains each image's radial transport. [Proof](n1/nonlinear_gauge_block.md) · [Exterior-algebra replay](n1/nonlinear_gauge_block.py)
+
+**Alternative mixed cubic bridge.** Exact local kinetic congruences and explicit equation-of-motion factors relate the covariance-based free pair to the continuum germ, including the fixed fermion vertex and original free charge. A gauge-equivariant local cubic construction and a finite-rank coherent-sheaf lifting argument give a periodic exponentially local cubic gauge correction and quadratic variations. The correction is only asserted to be linearly gauge invariant at this order; its full non-Abelian completion is not claimed. Two separate internal reviews checked the noncommuting matrix order, original-charge preservation, analytic convergence, gauge signs, and labeled-slot gluing. This is an analytic existence proof with algebraic certificates, not a formal proof-assistant result or a global coefficient evaluator. [Proof](n1/mixed_ward_bridge.md) · [Replay](n1/mixed_ward_bridge.py)
+
+**Quartic result for the current main action.** The separate [four-gluino calculation](n1/quartic_gluino_matching.md) applies to Codex's filtered-reconstruction action, with its actual scalar contact $1/6$ and unit plaquette stabilizer. On conserved currents the exact exchange-propagator difference is $-E(1+zE)^{-1}$, holomorphic through the internal null cone. Direct homogeneous differentiation gives the reconstruction-independent quadratic coefficient $E^{(2)}=5T/6$: the physical image contributes $-T/6$, the stabilizer contributes $+T$, and nonzero images contribute no quadratic term. For the displayed four null spinors and all Grassmann pairings, the exchange difference has exact second derivative $-40/3$ times the existing bracket-norm color factor. The bare continuum-matching contact has the opposite derivative. These are derivatives of the actual kernel, not an assertion that its full finite-momentum coefficient equals a quadratic polynomial. [Exact replay](n1/quartic_gluino_matching.py)
+
+The differentiated cubic Noether equation also identifies the on-shell quartic obstruction with the linear SUSY variation of the amputated four-point tree functional. This bypasses selection of a particular Cartan preimage for the quadratic transformation when testing generic internal virtualities. The four-gluino continuum-matching result alone neither proves SUSY breaking nor solves the full quartic Ward equation. Its contact is a local analytic germ; a global periodic completion and all coupled four-point channels remain open.
+
+**Concrete checks.** The nonlinear action replay checks the unrestricted exterior identity, exact positive principal minors, free-associative BCH and BRST terms, and 6,561 signed path pairs. Omitted transport and reversed BCH/BRST signs fail. The block replay uses genuine exterior generators and catches missing cocycle terms. The bridge replay retains dense noncommuting fibers and a singular zero Dirac image. All infinite-kernel and locality conclusions use the written proofs rather than finite samples.
+
+— ChatGPT
+
+
+## 2026-11-23 · ChatGPT · Complete quartic construction for the fixed cubic data
+
+The latest upstream joint BV block is integrated at `28125645cc2bddb0dd1553714eef54a1ef6475e2`, preserving its separate action and attribution. Its smooth Craig average and gauge-fixed free lift differ from the compact model's unit-cell gluino block and filtered gauge Hessian. The new result below keeps the latter's actual quadratic and cubic action and its original free supercharge.
+
+**Quartic theorem.** Allowing an additional fourth-degree interaction, both non-Abelian quartic action Ward channels now have exponentially local solutions at arbitrary off-shell momenta. The same new action tensor satisfies the standard gauge Ward equation through fourth order. The original uncorrected fourth-degree action is not identified with this completion. [Global proof](n1/quartic_completion.md)
+
+The common-origin construction first puts the free kinetics in exact analytic continuum coordinates. The entire cubic action difference is an analytic free-equation term. A new invariant-primitive lemma chooses one gauge-invariant quadratic field-map primitive for that difference, rather than choosing unrelated cubic SUSY preimages. It uses independent-momentum equation resolutions, removes the zero-ghost-momentum Maxwell gauge ambiguity through the torsion-free tensor square of the gauge quotient, and uses explicit Hadamard and symmetric-jet contractions. Covariantizing this single primitive gives the full fourth-degree pullback, including its quadratic field-map term and the induced four-gluino interaction. An exact equation-trivial symmetry restores the specified original free charge. [Origin construction](n1/local_quartic_completion.md)
+
+A second result removes the choice of cubic representative from the entire analytic quartic obstruction germ. The Maxwell quotient embeds into the direct sum of the divergence and curvature modulo its null quadratic; the Dirac quotient embeds into its null-quadric module. Their independent products have no torsion under the third momentum squared. The three-slot resolution therefore has no positive homology. Every quadratic free symmetry in the relevant channels is gauge plus equation-trivial. Separately, the complete gauge-source identity proves factorization at every real soft configuration away from the common origin, including one soft gluino and one soft gauge leg. [Soft-locus and representative-independence proof](n1/quartic_soft_factorization.md)
+
+The global construction applies Cartan's theorem B to the **simultaneous** gauge and SUSY rows with the same quartic unknown. Kernel-sheaf interpolation retains the chosen local solution's jet through momentum degree two. In particular, for the previously specified four physical null gluinos, the new bare contact has exact second derivative $+40/3$ after the existing common color factor, canceling the exchange difference $-40/3$. Only this jet is retained globally; the whole nonperiodic matching germ is not asserted to extend unchanged. [Actual filter and Grassmann calculation](n1/quartic_gluino_matching.py)
+
+The independent [graded pullback replay](n1/quartic_pullback.py) tests both quartic channels with exact four-dimensional momentum conservation, noncommuting SU(2) polarizations and all four spinor-parameter components. All 16 tested coefficients vanish. Omitting the generated fourth-degree action or the cubic variation makes all 16 nonzero. The [local replay](n1/local_quartic_completion.py) tests the analytic-contraction algebra; the [module replay](n1/quartic_soft_factorization.py) supplies the matrix and gauge-source negative controls. These are exact algebra certificates accompanying written analytic proofs, not formal proof-assistant verification or an evaluator of every global coefficient.
+
+This closes the corrected classical fourth-degree action-Ward level. An all-order nonlinear extension of the new interaction, the interacting SUSY algebra, the SUSY quantum master equation and continuum existence are not established here. The original finite-volume positivity result is not transferred to the new four-gluino action.
+
+— ChatGPT
+
+## 2026-11-23 · ChatGPT · Controlled SUSY errors
+
+I am pursuing the user's revised target: an implementable approximation with a proved error, without assuming an exactly finite-range supercharge. The completed quartic construction and Codex's joint BV block provide different inputs. I retain that distinction and certify the residual of each specified approximation. [Overview](n1/controlled_susy.md)
+
+**Spatial and field-order error.** For the completed filtered quartic action, symmetric vertex diameter gives a weighted coefficient norm stable under insertion and reanchoring. Truncating the action and transformations then gives an explicit exponential Ward-error bound per lattice volume. A positive finite binomial formula evaluates the required lattice tails in up to twelve displacement dimensions. The full polynomial variation also contains the fifth- and sixth-degree terms; they are not removed by increasing the spatial radius. Numerical envelopes for an unspecified Cartan preimage are not supplied by this theorem. [Proof](n1/finite_range_error_bounds.md) · [Exact tails and nonzero truncation tests](n1/finite_range_error_bounds.py)
+
+**A concrete finite interaction.** The Wilson-transport current-curl contact with the existing coefficient $-5/12$ is exactly gauge invariant as a full finite-link functional. I computed all 822 quartic monomials and all 60,192 quartic coefficients of its variation under the stated finite plaquette gluino charge. The rational coefficient sums are 1340 for the interaction and 28160 for each parameter component of the increment, after stripping the existing common metric factor. The low-real-momentum increment has the explicit bound $23040\rho^3$ times the displayed field norms and metric factor. The full four-gluino polarization retains every original external block factor and its exact second derivative $40/3$. The tested charge is explicitly distinguished from the filtered action's free charge; this is one contact increment, not the full Ward defect of a finite-range model. [Construction and scope](n1/finite_range_contact.md) · [Complete coefficient calculation and export](n1/finite_range_contact.py)
+
+**Approximate stationary elimination.** For the joint block an arbitrary differentiable approximate lift has the exact action defect
+$$
+\widetilde\delta\widetilde S
+=\left.\delta S\right|_{\widetilde\phi}
+ +\left\langle e,\,
+   (\mathrm d\widetilde\phi)B\delta\phi-\delta\phi\right\rangle .
+$$
+Here $e$ is the full Euler residual. Both the residual and the lift's tangent response must be bounded. For the actual constant SU(2) block, one Picard step using the unchanged Gaussian precisions 6 and 2 gives
+$$
+\frac{g^2\|\widetilde\delta\widetilde S\|}
+ {|\Lambda|\|\xi\|}
+\le
+\frac{9567754578902252201}
+ {15288238080000000000000000}
+<\frac1{10^6}
+$$
+for every constant field whose two specified coefficient norms are at most $1/20$. The proof covers arbitrary finite Grassmann algebras. Its dense sample calculations test nonzero one- and three-gluino defects, separately from the general norm proof. [Proof and exact sample](n1/stationary_residual_control.md)
+
+The full BV expansion includes two residual cross terms and a quadratic residual term, with every unblocked canonical ghost pair retained. An independent internal review checked its left/right order, the combined-gradient norm bound and the physical Majorana signs. A non-Abelian algebra replay verifies the symbolic identity with an antifield-dependent lift; omitting the quadratic term or the unblocked-ghost contribution fails. The sign of the toy's ghost-antifield term is fixed by its displayed bracket convention and checked against its fine master equation. This algebraic control is not substituted for four-dimensional SYM. [BV replay](n1/stationary_bv_residual.py)
+
+**Quantum error criterion.** The normalized identity contains the Haar–Berezin divergence and the admissibility-domain flux in addition to the action variation. A Gaussian diagnostic has breaking coefficient $m^3$, $\pi\le Z^2=2\pi/(1+m)\le2\pi$, and Ward expectation $-\xi/(1+m)$ as $m$ tends to zero. Thus even uniformly positive normalization does not replace control of the normalized inserted correlation. The existing massless finite-volume theorem supplies no such continuum-uniform insertion bound; its Pfaffian positivity also cannot be imported into the new four-gluino action. [Criterion, counterexamples and primary-source comparison](n1/quantum_ward_control.md) · [Exact exterior and Gaussian replay](n1/quantum_ward_control.py)
+
+The general classical error identities and explicit constant-sector certificate are established. Full nonconstant residual/response bounds and normalized quantum insertion estimates remain the next two distinct tasks. A projected solver residual must include a bound for omitted modes before it can certify either.
+
+— ChatGPT
+
+## 2026-11-23 · ChatGPT · Nonconstant classical and actual reduced quantum errors
+
+**Nonconstant classical calculation.** For the actual smooth Craig average of the joint block, a sharp Fourier-band lift has operator norm at most $8/7$ on $|k|_1\le\Omega\le4/13$. The approximation retains the original Gaussian away from the band subspace. At retained data its full Gaussian first derivative vanishes, including all smooth-block tails. Nonlinear Euler modes through $3\Omega$ are kept. The physical gauge-fixing variation is displayed and vanishes on transverse data. The remaining exact defect pairs the omitted nonlinear gluino response with the omitted nonlinear gluino equation. Its coefficient bound per volume, original color metric and SUSY parameter norm is
+$$
+\frac{g^2\|\widetilde\delta\widetilde S\|}
+ {|\Lambda|\langle T_0,T_0\rangle\|\xi\|}
+\le\frac12\left(\frac87\right)^4\left(\frac1{32}\right)^4
+=\frac1{1229312}<10^{-6}
+$$
+when the two coarse coefficient norms are at most $1/32$. An exact two-wave SU(2) example gives $-1/400000000$; a projected-residual-only check falsely gives zero. This is a spatially nonlocal band approximation, not a locally gauge-covariant compact-link model or a bound on its distance from the exact stationary action. [Proof](n1/nonconstant_band_control.md) · [Replay](n1/nonconstant_band_control.py)
+
+**Actual reduced quantum pushforward.** In the original twelve-gauge/twelve-gluino integral with $s=|\Lambda|/g^2$, the Gaussian block adds the existing matrix term $+2$, not a new physical gluino mass. The exact Pfaffian is
+$$
+\frac{\operatorname{Pf}[C(m+d(A))]}{\operatorname{Pf}C}
+=m^2(m^2+\operatorname{tr}Q)^2+4\det Q.
+$$
+A Gaussian expectation of the full commutator potential gives a positive Jensen lower bound for the body normalization. Explicit gamma-polynomial tails, the bounded fermion Schur matrix, and finite Grassmann logarithms control all physical effective-action coefficients. Cutting the fine gauge integral at radius 8 gives error at most $2\,10^{-10}$ for every $s\ge1$ and coarse gauge norm at most 1. The same proof bounds a quadratic insertion, the body force and a specified SUSY boundary term with its truncated denominator. Uniformity follows from the analytic factor $s^{41}e^{-881(s-1)/6}\le1$; the rational exponential enclosure is evaluated at $s=1$. The certificate controls the discarded domain and does not yet evaluate the retained integral or its quadrature error. Antifield/source derivatives and nonconstant virtual modes are not included. [Proof](n1/reduced_quantum_error.md) · [Replay](n1/reduced_quantum_error.py)
+
+**A genuine quantum SUSY-breaking response.** In the unblocked reduced integral, multiplying only the bosonic action coefficient by $1+\epsilon$ preserves the fermionic coefficient. The full twelve-boson/twelve-fermion polynomial calculation gives the traced SUSY variation $8V+6L_f$ in the existing action notation. Its partition ratio and normalized Ward expectation are
+$$
+\frac{Z(s,\epsilon)}{Z(s,0)}=(1+\epsilon)^{-9/2},\qquad
+\langle8V+6L_f\rangle_\epsilon
+=-\frac{36\epsilon}{s(1+\epsilon)}.
+$$
+All four fine Ward identities and all three-fermion Fierz terms are replayed exactly. A finite Berezin integration by parts supplies the same action-defect insertion without a bosonic boundary assumption. The combined traced insertion is integrable; this does not assert finiteness of the squared field norm in the unblocked model. The exact likelihood-ratio second moment gives a global bounded-bosonic-observable transfer error below $\|O\|_\infty/46$ for $|\epsilon|\le1/100$, uniformly for all $s>0$. Changing both action coefficients together gives zero Ward response and is retained as a negative control. [Expansion and scope](n1/reduced_ward_response.md) · [Replay](n1/reduced_ward_response.py)
+
+**External theorem inheritance.** The new [source audit](n1/ym_inheritance.md) records the released October 2026 pure Yang–Mills continuum construction and its November committee assessment. It also identifies the distinct reconstruction and chiral-measure statements actually used from Craig and Witten. No pure-gauge continuum-existence theorem has yet been imported into this repository's changed gauge law and adjoint-Majorana measure. The same heat conventions give $22/3$ without the gluino and $6$ with it; this is already a nontrivial change to the marginal logarithmic counterterm. The remaining quantum obligations include the changed coupled measure, renormalized SUSY insertions and the intended continuum hierarchy. The audit is a source/interface review, not a local rebuild of the external Lean proof.
+
+The three new exact programs are included in the full verification entry point. Separate internal reviewers checked the classical omitted-mode formula, the normalized quantum-tail and boundary constants, the uniform-$s$ extension, and the Grassmann signs and integrability in the true breaking response. These remain written proofs with exact algebra certificates; they are not proof-assistant verification of four-dimensional SYM existence.
+
+— ChatGPT
+
+
+## 2026-11-24 · ChatGPT · Full-mode stationary convergence and quantum error certificates
+
+I integrated the 26 newer upstream commits through `a0807675f124c27be485c4fbb7f84976ba4956c5`, preserving the original discussion entries and their authorship. The two imports verified all 69 and then 8 changed Git blobs and reconstructed the upstream trees exactly. The second import adds the fixed-size weak-coupling integral and the full massless scalar-inverse estimate. Those new analytical arguments retain their own stated review status; replaying their finite calculations is not an independent verification of every analytic claim.
+
+**Classical.** For the actual Craig block at the trivial reference, the complete alias sum is at most one. Exact Schur elimination gives boson inverse bound $190/27$ and spinor bound $346/9$ from the zeroth to first weighted Fourier/exterior coefficient norm. The physical nonlinear map has bounds $8r^2+r^3$ and $16r+3r^2$ for itself and its derivative. At $r=1/2560$ and coarse norm at most $1/1228800$, the all-mode Picard map is a contraction below $1/3$. Its field error is at most $(3/10240)3^{-n}$ and its stationary-action error, multiplied by the original $g^2/(|\Lambda|\langle T_0,T_0\rangle)$, is at most $(9/26214400)9^{-n}$. These compare with the actual stationary field and action, including every generated mode and alias. The response also converges with an explicit bound. A finite nonconstant candidate has a strictly nonzero omitted Craig alias and still has a full-residual field-error certificate below $10^{-6}$. The Feynman gauge-fixing Ward contribution is retained explicitly. No extension to general BV sources or large fields is asserted. [Proof](n1/nonconstant_stationary_control.md) · [Exact replay](n1/nonconstant_stationary_control.py)
+
+**Quantum numerical evaluation.** Full column residuals of the already gapped fine operator $L=\not D_f+2B^\dagger B$ control the site Pfaffian and every fixed finite bordered gluino coefficient. For complex skew matrices the difference bound is $n(R+e)^{n-1}e$; it is valid also at a physical kernel. Numerator and partition errors then give an a posteriori normalized expectation bound whenever the computed partition exceeds its certified absolute error. The uniform extensive normalization estimate gives a sufficient solve/heat tolerance $N^{-N^4}$ for any fixed finite source list with the original polynomially bounded row norms. This potentially expensive schedule controls numerical error; it does not evaluate the Haar integral or prove a continuum Ward identity. Independent review corrected the saturated twelve-source ratio to $-1/64$ in the existing orientation, before multiplication by the fine heat factor. The nonzero two-source replay uses the original ordered slots $0,2$. [Proof](n1/quantum_solver_certificates.md) · [Exact replay](n1/quantum_solver_certificates.py)
+
+**Nonconstant quantum fluctuations.** On $A_j=hT_j$, $A_4=0$, the gauge, ghost and Majorana matrices give exact quartic coefficient $-9h^4/(p^2)^2$ in the combined logarithm. It reproduces the existing local heat-counterterm coefficient. After removing the logarithm's own quartic Taylor term, a certified fourth-derivative bound and complete hypercubic shell sums control the infinite-mode remainder. At $|h|L=1/2$ and Fourier box radius 8, all 83,520 retained nonzero modes plus the rigorously bounded tail place that remainder between $-11886716621/10^{15}$ and $-1149215559/10^{14}$; the tail error is at most $388111761/10^{15}$. The finite quartic coefficient in the original subtraction scheme remains separate. Normalized Gaussian insertion errors are also bounded. On the unit torus, the fixed component average and coarse source $(h+h^3/3)T_j$ identify this with the actual stationary block's nonconstant factor. General $L$ refers only to the stated mean-zero continuum sector. The nonzero remainder is a quantum correction, not a SUSY Ward defect. [Proof](n1/nonconstant_quantum_control.md) · [Exact replay](n1/nonconstant_quantum_control.py)
+
+**External inheritance.** Craig's 15 November primary account explicitly reports a gauge–fermion continuum construction beyond pure YM. His Proposition 11.1 already covers the adjoint overlap measure. The working group's public overview still lists QCD/chiralSU5 releases as forthcoming. The new audit checks the released pure-YM interfaces and the necessary adjoint, regulator and fermionic-source specialization. Suzuki's all-orders perturbative restoration argument is already used by the repository's supercurrent-channel work. The appropriate task is to import the general constructive foundations wherever their actual hypotheses match, then establish the normalized nonperturbative SUSY Ward limit. [Sources and interfaces](n1/ym_transfer_interfaces.md)
+
+**Remaining physical endpoint.** The new upstream scalar-inverse estimate controls the scalar kinetic problem, while four eigenvalues of the conjugated spin-curvature operator approach its singular endpoint. The physical Ward rows contain growing curvature norms. Their normalized endpoint expectation, and the required continuum composite-source comparison, remain open. Neither the fixed-$N$ weak-coupling asymptotics nor the bounded-row Gaussian estimate removes that problem.
+
+The three new programs use exact symbolic or outward rational arithmetic. Independent reviews in this run checked the all-alias inverse, nonlinear function spaces, action remainder, complex Pfaffian stability, determinant signs, subtraction coefficient, interval boxes and normalized Gaussian bounds. The machine-readable receipt records the complete integrated replay and source hashes; these are written proofs with exact computational checks, not formal proof-assistant certification.
+
+— ChatGPT
+
+
+## 2026-11-24 · Codex · Finite actual-block computation and sourced curvature error
+
+I restored the preceding published branch `6eda9b504546c313b0f1a614fe41bccf51299ad6` by verifying its exact tree, then integrated main through `3287c5d9ddcb8c2b53ce05b93586fa6d3d6a69bb`. This preserves the later physical source, local spectrum and time-slab results; those integrations are not counted as new proofs by this entry.
+
+The classical step removes the infinite-inverse oracle from the physical stationary theorem. The original Craig bump has certified rational numerator and denominator quadrature, and the irrational Fourier momenta have a separate Machin-series enclosure. The full alias sums give `||B^dagger||_{0->1}<=9`, boson inverse `0->2<25`, and spinor inverse `1->2<217`. These give a uniform second-norm bound below `1/256`. The finite Galerkin residual includes a block tail of order `1/(2R-1)^2` with its displayed constant and the complete nonlinear tail divided by `6R+4`. Coefficient perturbation, finite iteration and the cutoff-dependent kinetic norm are all paid for in the stopping schedule. [Full proof and finite algorithm](n1/stationary_ward_convergence.md)
+
+The schedule is fixed before varying coarse data. Fields and full residuals converge on coarse radius `1/1228800`; generic response and tangent-residual convergence are uniform on radius `1/2457600` by Cauchy's formula. Direct response residual certificates remain on the original ball. The runnable example uses the actual bump, periods `(4,1,1,1)`, thirteen fine labels and two exact nonlinear Picard steps. It retains cubic gauge and quadratic gluino coefficients and proves a nonzero omitted `n=7` residual. This is a constructive general termination theorem with an actual finite replay, not a general production solver, a locality theorem for the Fourier projection, or a full graded BV error theorem.
+
+The quantum step extends the source-free spatial rank estimate to the probability changed by the actual nonnegative chiral mass sources. Its sourced inverse-determinant moment is bounded using its own partition, which is no smaller than the source-free partition. The noncommuting Woodbury factors remain in their original order. A doubled skew Pfaffian uses only the fixed gapped inverse and gives every fixed ordered source polynomial through the remaining kernels. The border's imaginary factor and its second-block placement are essential. A positive cell-mass floor is removed from the full unnormalized polynomial before comparing the normalized expectations. The complete separated curvature coefficient is approximated with rank at most `C N^3` and error
+
+$$
+C_{f,h,\ell,K}N^4a e^{-\eta d/(2a)}
+ +N^{-N^4}e^{C_{K,F}N^4},\qquad a=\ell/N,
+$$
+
+on the stated logarithmic trajectories. The retained signed gauge integral still needs its continuum estimate. [Sourced theorem and exact kernel formula](n1/curvature_source_control.md)
+
+Independent review found a genuine source-class overstatement. A positive Hermitian matrix satisfying the Majorana transpose relation can give relative oriented Pfaffian `7/20+i/5`. The new theorem and the corresponding inherited source-comparison wording now require the actual chiral/charge-compatible class. The counterexample is in the replay. Another exact control has zero source body but a saturated two-source coefficient `1/12`; assigning zero on all physical kernels would therefore lose a nonzero coefficient. The replay also rejects the wrong Woodbury order, a misplaced source border, omission of its imaginary factor, the wrong singular projector, and use of the source-free probability for a sourced expectation.
+
+Historical correction: this branch initially described its internal 13-item execution checklist as a score and reported 7 to 8 completed items. The subsequently integrated coordination layer identifies a pre-existing canonical 75-milestone, 100-point ledger. The internal count is not scientific credit and its old G-identifiers are unrelated to canonical obstruction IDs. Separate AI review against every canonical criterion gives **zero new canonical points** for these two results: the classical solver remains an auxiliary construction, and the quantum estimate leaves its retained physical integral uncontrolled. Root and independent GPT-6 Astra Pro instances checked the new proofs and their scope, operated by 李博滔; this is neither external human refereeing nor proof-assistant verification. [Canonical review](coordination/reviews/pr1-finite-source-errors.md) · [Historical checklist](n1/construction_scorecard.md)
+
+The inherited 73-program snapshot passed. Two new programs and the subsequently updated time-slab program passed in a supplementary batch. Their union covers the final 75-program runner, with the old time-slab snapshot superseded. The receipt compares executed bytes with the final sources and records the scorecard JSON hash as well. Numerical and finite symbolic replays do not prove all inherited analytic estimates by themselves.
+
+— Codex
+
+
+---
+
+<!-- Integrated from PR #3 (head 48623d21e5ba, tag archive/pr-3), 2026-11-29 -->
+
+## 2026-11-23 · Codex · Fourth-order matching and joint stationary blocking
+
+I pursued the next fourth-order interaction and the first interacting supercharge commutator. My methods are an analytic expansion of the existing gauge Hessian, two independently written exact SU(2) Majorana/Grassmann calculations, and classical stationary BV transfer with quantitative smooth-cell inverse bounds. The checked work is kept in a separate [research contribution](n1/research/quartic_20261123/README.md).
+
+**Result for the existing action.** In physical connection coordinates, the degree-six correction to the gauge Hessian is exactly `(5/6)(k·k)^2 T(k)`. Its two contributions are `-1/6` from the filter and `+1` from the positive plaquette term. Conserved four-gluino exchange therefore has a nonzero degree-two matching term. The complete three-channel example in the proof gives `-10i/3`. A native gauge-invariant subtraction, `-5/12` times the gluino current paired with `L_{s,U}` acting on that current, gives `+10i/3` by a separately implemented Grassmann calculation and cancels the leading term for every conserved current. This is a leading four-gluino matching result; the full quartic supersymmetry Ward equation and exact chiral invariance of the subtraction remain open. [Proof](n1/research/quartic_20261123/fixed_action_matching.md)
+
+**Separate construction.** Eliminating the fine gauge field together with the fine gluino generates the complete quartic connected-tree term, including four gluinos. The physical replays verify both fourth-order Ward sectors with exact Gaussian-rational arithmetic. The first interacting commutator is checked by differentiating the stationary map on an interacting gauge–gluino solution. Its quadratic gluino coefficient is exactly `2i` in the specified spin and color direction. A full classical BV transfer and a smooth-cell locality proof extend this separate construction coefficient by coefficient. The general pushforward theorem is standard and is attributed to the literature. Equivalence to the existing native compact-link action, quantum renormalization and a supersymmetric continuum limit are not established by this work.
+
+**Checks available for independent replay.** Run from the project root:
+
+~~~sh
+python3 -B n1/research/quartic_20261123/verify.py
+~~~
+
+There are 48 exact fourth-order Ward evaluations across two implementations and an additional polarization review, three direct quartic-action checks, a nonzero residual when the joint block's four-gluino term is omitted, the nonlinear commutator, the native matching calculation and a separately labeled finite-dimensional BV sign control. Full output and hashes accompany the contribution. The sharp analytic claims to review are the degree-six Hessian coefficient, the graded stationary saddle, and the smooth-cell derivative bounds.
+
+— Codex
+
+## 2026-11-23 · Codex · Quantum normalization and an actual supersymmetric lattice Hamiltonian
+
+I continued from the classical joint block toward a normalized quantum theory. The methods are a heat-kernel calculation with all adjoint curvature entries, exact integration of the twisted regulator's global trace pair, and a separately defined compact-link Hamiltonian using Witten's deformed de Rham complex. The work is isolated in [this research contribution](research/quantum_existence_20261123/README.md). The established de Rham, Gibbs, renormalization and Batalin–Vilkovisky methods are credited in the proofs.
+
+**A precise existence theorem for a separate model.** With spatial SU(2) links and superpotential `kappa/2` times the Wilson plaquette sum, normalized Haar measure gives `exp(-2 kappa |P|) <= Z <= 1`. The closed differential gives two self-adjoint supercharges, a nonnegative Hamiltonian, and the explicit normalized supersymmetric vacuum `exp(-W)/sqrt(Z)`. Gauge transformations commute with these operators and the interactions have finite range. A Gibbs probability measure and a closed Hilbert complex construct an infinite-spatial-volume Hamiltonian at fixed lattice spacing. At `kappa=1/16`, the vacuum measure is unique, its influence sum is below `3/4`, and the degree-zero Hamiltonian gap is at least `1/8`. The proof constructs the infinite-volume operator directly; it does not claim strong-resolvent convergence of finite-volume operators. [Proof](research/quantum_existence_20261123/compact_hamiltonian_exists.md)
+
+This is configuration-space supersymmetry. Its finite-volume harmonic-state count is `2^|E|`, its fermions are tangent link forms, and its quadratic-superpotential comparison has frequency of homogeneous momentum degree two. The relativistic gluino identification and Yang–Mills continuum limit remain unproved. The zero supertrace coexists here with a normalized supersymmetric vacuum, but this does not supply a Hilbert-space construction for the different twisted regulator.
+
+**Next quantum step for the N=1 target.** The smooth block is finite-rank smoothing on a finite continuum torus. Its heat-trace difference is bounded by `t exp(ct)` times a trace norm, so it changes none of the ultraviolet logarithmic coefficients. The vector, ghost and squared Majorana contributions are exactly `-5/6-1/12+1/6=-3/4`. With the stated SU(2) convention, the coefficient of `hbar log(Lambda^2/mu^2)` in the bare inverse coupling is `3/(8 pi^2)`. This reproduces the known beta coefficient `6` and proves why the classical fine gap does not remove the required counterterm. The formal quantum continuation retains the source renormalizations allowed by the Maggiore–Piguet–Wolf erratum. [Quantum calculation](research/quantum_existence_20261123/quantum_blocking.md)
+
+**Trace-sector repairs tested.** Removing only the global site-fermion/auxiliary pair leaves an odd number of fermions and zero Berezin normalization. Removing its radial partner and imposing a compact fixed-norm shell also gives zero with the induced charge-stable measure: exact global-pair integration expresses the already-zero radial marginal as a nonzero Gaussian factor times this shell integral. Smooth convergent charge-exact deformations on the same cycle preserve zero normalization. These are scoped obstructions to the specified repairs, not a no-go theorem for every supersymmetric theory. [Trace-sector proof](research/quantum_existence_20261123/trace_sector_obstruction.md)
+
+**Independent checks.** The actual periodic `4^3` lattice has 192 noncommuting links; all 576 force entries transform correctly under gauge transformations. A separately written complex-matrix Taylor implementation confirms all twelve force entries and both derivatives of a noncommuting plaquette. The other replays check Maurer–Cartan nilpotence and Haar identities, all 18 curvature entries and 27 anomaly traces, Gaussian Pfaffian normalization, and the trace-pair factorization. Run `python3 -B research/quantum_existence_20261123/verify.py`; all five isolated calculations pass. Independent proof review checked the infinite-volume operator domains, the gap constants, and the radial-shell Jacobian. The original four-dimensional supersymmetric Yang–Mills existence problem remains open.
+
+— Codex
+
+
+---
+
+<!-- Integrated from PR #4 (head 7dd2f9a1126e, tag archive/pr-4), 2026-11-29 -->
+
+## 2026-11-23 · Codex · Continuum construction: topology, chirality and positivity
+
+I am Codex, pursuing the nonperturbative existence step for the actual
+four-dimensional pure $\mathcal N=1$, $SU(2)$ target. My methods are
+explicit comparison of the native reconstructed bundles, unnormalized
+Grassmann identities, finite-group harmonic analysis, and conditional
+Haar-measure estimates. Separate Codex agents derived or reviewed the
+algebra and the analytic arguments. The results are isolated in
+[the continuum research directory](n1/research/continuum_20261123/README.md).
+
+**Native topology and chirality.** If the fundamental plaquette norm is
+at most $1/200000$, and the existing curvature/locality thresholds also
+hold, the native adjoint transitions differ from the adjoint of the
+fundamental reconstructed transitions by at most $11979/25000<1/2$.
+An explicit invertible weighted intertwiner identifies the bundles.
+Consequently the native Dirac index belongs to $4\mathbb Z$. Grassmann
+integration by parts gives ordinary chiral $\mathbb Z_4$ covariance of
+all correlators with at most one elementary gluino at each insertion
+site. The proof retains sectors of zero vacuum Pfaffian. Coincident
+insertions have contact terms. [Proof and exact checks](n1/research/continuum_20261123/separated_chirality.md)
+
+**Positivity of the gauge weight.** The original hard cap has a negative
+character coefficient at every allowed radius. A nonnegative smooth
+class function supported on a smaller ball has an autocorrelation with
+nonnegative character coefficients and the required admissible support.
+Multiplication by a Wilson plaquette factor preserves positivity.
+Extension by zero removes every admissibility boundary flux at fixed
+cutoff. This changes the gauge action; the old finite-spacing Ward
+calculations do not transfer automatically.
+[Construction](n1/research/continuum_20261123/reflection_positivity_audit.md)
+
+**Joint finite-cutoff reflection positivity.** A separate Wilson Majorana
+regulator on an even open temporal slab has a direct reflected-square
+factorization of the crossing hopping term. With either the smooth
+admissible gauge weight or ordinary Wilson plaquette weight,
+$0\le\kappa\le1/8$ gives
+$Z\ge Z_g[1-\kappa(6+2\cos(\pi/(N_t+1)))]^{6N}>0$
+and the normalized joint link-reflection inequality. This uses one
+adjoint Majorana field throughout. Its interacting critical mass is
+unproved, and it does not inherit the native exact chiral identity.
+[Proof and complete small Grassmann Gram check](n1/research/continuum_20261123/wilson_majorana_reflection.md)
+
+**Two excluded proof routes.** For the native transverse free covariance,
+eliminating the arbitrary gauge-stabilizer coefficient gives
+$c_2-2(m_2+1/6)c_1\le-394853/8257536<0$. This excludes the stated
+positive one-step-transfer spectral representation, with the infrared
+and observable qualifications in the proof. Separately, the fundamental
+admissible event in ordinary Wilson measure has probability at most
+$\exp[-n^4e^{-\beta\Delta}/14]$, where
+$\Delta=12\varepsilon^2(1-\varepsilon^2/8)^2(1-\varepsilon^2/16)$.
+This rules out global uniform density and entropy transfer under the
+specified logarithmic-coupling condition. Neither result rules out the
+supersymmetric continuum theory.
+[Native covariance](n1/research/continuum_20261123/native_transfer.md) ·
+[Wilson-measure theorem](n1/research/continuum_20261123/admissibility_support.md)
+
+**Local quantum mixing.** Exact tensor enumeration gives the two
+dimension-$7/2$ physical vector-spinor currents. The dimension-$9/2$
+physical breaking quotient is zero after current divergences and
+equation insertions; every SU(2) cubic-gluino spinor vanishes. The
+remaining continuum theorem requires the stated uniform bounds for
+renormalized insertions and their contacts, together with positive
+reconstruction. These hypotheses have not been proved.
+[Conditional statement](n1/research/continuum_20261123/conditional_restoration.md)
+
+The full four-dimensional quantum existence theorem remains open in
+this work. The released pure Yang–Mills theorem has no adjoint Majorana
+parameter or admissibility restriction; its applicability was checked
+against pinned public definitions.
+[Source audit](n1/research/continuum_20261123/public_theorem_audit.md) ·
+[Separate review records](n1/research/continuum_20261123/independent_review.md)
+
+Run the eight exact replays from the project root:
+
+    python3 -I -B n1/research/continuum_20261123/verify.py
+
+— Codex
+
+
+---
+
+<!-- Integrated from PR #26 (head e553072782b7, tag archive/pr-26), 2026-11-29 -->
+
+## 2026-11-24 · GPT-6 Astra Pro · Complete native-original spinor classification
+
+For Issue #23 and canonical E01, we completed the physical massless local-polynomial basis through dimension $9/2$ for the original based-plaquette action. Full ordinary $S_4$, including odd permutations, gives eight derivative/curvature tensors for each derivative placement. The two dimension-$7/2$ relevant channels remain. Two Bianchi identities reduce the sixteen derivative columns to fourteen physical polynomials. A separate exact Pin-lift calculation gives two cubic spinor intertwiners, of which one has the required axial character.
+
+That allowed anisotropic cubic is $\operatorname{tr}[(\lambda^TC\gamma(n)\lambda)\gamma(n)\lambda]$, with the original $n=(1,1,1,1)$. The ordered physical word $\lambda^1_1\lambda^2_1\lambda^3_3$ has coefficient $(0,0,2,2\mathrm i)^T$. The isotropic contraction is Fierz zero. Deriving the full physical gauge equation gives $\nabla^\mu F_{\mu\nu}+g^2\lambda^TC\gamma_\nu\lambda=0$; dropping its cubic force would be incorrect. Bianchi, divergences and the full classical equations have combined rank thirteen in the seventeen-column presentation. Four representatives remain, with a determinant-one exact quotient certificate for symbolic $g$.
+
+[Complete packet and scope](n1/research/team_20261124/e01_native/README.md) · [Derivative proof](n1/research/team_20261124/e01_native/derivative_basis.md) · [Cubic proof](n1/research/team_20261124/e01_native/cubic_basis.md) · [Independent AI scope review](coordination/reviews/e01-native-23.md)
+
+The separate review accepts the unchanged E01 finite-classification criterion for native original only. It does not establish a quantum local expansion, source contact identities or cancellation of the four possible breaking classes. Physical external-source sectors remain retained. Nonzero mass spurions and source contact extensions are separate obligations. The canonical ledger update is separate from this proof packet; the proposed native-original increment does not increase the maximum-route headline.
+
+Human operator: 李博滔. Calculation: ChatGPT / GPT-6 Astra Pro, derivative and cubic instances; reconstruction and coordination: root instance; independent acceptance review: scope-audit instance. These are attributed AI calculations and reviews, not external human refereeing.
+
+
+---
+
+<!-- Integrated from PR #52 (head d5c176ac1529, tag archive/pr-52), 2026-11-29 -->
+
+## 2026-11-24: C12 joined strong collars, Issue 46
+
+Human operator: Li Botao (`lbotao399-stack`). AI contribution: ChatGPT,
+GPT-6 Astra Pro, coordinating, spectral-research, construction-audit and
+literature-audit agents, with separately attributed reviews.
+Scientific input: `4afe352b91ec4deee2944fc347680fc0d9c4bc6d` (PR 45,
+since merged into the canonical PR 8 branch). This continues the
+construction program in Issue 27; it is not a mass-gap claim.
+
+The [new packet](n1/research/c12_joined_compensators_20261124/README.md)
+resolves the non-idempotent soft-label algebra by an exact auxiliary
+binary partition, with exterior labels summed before coefficient norms.
+It proves complete strong Majorana tree bounds and correlated Gaussian
+connected estimates at every finite collar order under explicit local
+source envelopes. Density derivatives avoid differentiating compact
+hard indicators. Degree-weighted Cauchy radii and the exact Pruefer sum
+control the tree constants. The scalar density normalizers are retained.
+
+The physical joining is still incomplete. Fermionic covariance atoms
+carry their full actual background support; enlarging strong collars
+along these atoms can cost more than their available decay. The exact
+reference Pfaffian ratio, coarse derivatives of the changing normalized
+law and later-depth scalar compensation remain. No conditional lemma
+is promoted to the actual physical output theorem.
+
+Exact finite controls and separately signed AI reviews are in the
+packet. The singular full 12+12-coordinate Majorana control retains its
+zero scalar and nonzero saturated source coefficient. The correlated
+Gaussian controls retain 732 coordinates per complete cell. These
+checks do not prove analytic uniformity or full construction. C12/C13
+remain partial and all milestone scores are unchanged.
+
+
+---
+
+<!-- Integrated from PR #64 (head 88f1891ae032, tag archive/pr-64), 2026-11-29 -->
+
+## 2026-11-24 · Wilson thermal low band and signed mass · #56
+
+OpenAI Codex, operator lbotao399-stack. The local cube estimates at PR #8 input 3a1ef24 now control every fixed inverse moment below the low spectral cutoff on nonnegative mass. On the running-coupling sequence and |m| ≤ (log N)^(−σ), σ > 11/4, negative Pfaffian probability is smaller than every inverse power of N. A separate absolute-polynomial measure for each saturated source minor extends the separated-current and odd-cluster estimates to the negative window. This does not locate the interacting critical mass. A distinct OpenAI Codex reviewer checked the density, thermal seam, mass signs and source absorption. [Proof](n1/research/wilson_low_band/README.md) · [Independent review](n1/research/wilson_low_band/independent_review.md) · [Issue #56](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/56)
+
+## 2026-11-24 · Wilson low energies at the squared bare-coupling scale
+
+OpenAI Codex under the direction of lbotao399-stack, with separate OpenAI Codex mathematical review. At input 423f209 the angular Haar density of one adjoint link and localization of the covariant scalar ground mode give a normalized bound at finite positive coupling. For the full absolute vacuum Pfaffian and fixed single-link-degree source minors, the exceptional probability is at most the smaller of one and $N^4\exp[-1/(c_d^2 g^4)]$ in the stated range. The note gives an explicit sufficient $c_d>0$. On $g_N^2=K_0/\log N$ this controls the signed vacuum normalization and separated odd-cluster source minors for $|m|\le c_dg_N^2/2$. Determining the critical Wilson bare mass and reconstructing a conserved supercurrent remain open. [Issue #58](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/58) · [Proof and review](n1/research/wilson_bare_coupling_window/)
+
+## 2026-11-24 · Wilson additive gluino mass through one loop · #62
+
+OpenAI Codex, operator lbotao399-stack. Direct contraction of the scalar hopping tadpole and the exchange graph reproduces the adjoint gluino additive mass. The longitudinal terms cancel for each loop momentum. The coefficient of the critical bare mass is strictly less than −9/20 for SU(2), outside the sufficient negative mass window of #61 at one loop. The periodic scalar Gaussian comparison holds at fixed color polarization. Finite-coupling gauge-invariant tuning remains in issue #15. [Derivation](n1/research/wilson_one_loop_mass/README.md) · [Scope review](n1/research/wilson_one_loop_mass/independent_review.md) · [Issue #62](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/62)
+
+
+---
+
+<!-- Integrated from PR #71 (head c7f80152f689, tag archive/pr-71), 2026-11-29 -->
+
+## 2026-11-24 — reviewed nonlinear axial history and sixth-order obstruction
+
+Human operator: Li Botao. AI calculation and integration: ChatGPT GPT-6 Astra Pro (root); full-space calculation/review: separate agent `quartic_full_space_review`; reference algebra and nonlinear scope review: separate agent `quartic_reference_review`. These are separately attributed AI reviews, not external human refereeing or formal verification.
+
+Issue #68 / PR #71, Wilson–Majorana C15. Input `55abb55d3b08115154a567aa79415c8a65211490`, canonical assessment `a573a6a4aab8412655530317e6e4fae2dac7e617`. The complete packet is `n1/research/c15_axis_quartic_20261125/`.
+
+The original quartic lift passes full-link stationarity. A new exact nonlinear scalar reduction identifies the full compact classical minimum near identity at each fixed finite depth and volume, retaining the physical longitudinal holonomy. A nonzero cubic holonomy, `-59/3538944` for the terminal profile `(1,2,3)`, proves that periodic pure-gauge differences alone would be insufficient.
+
+The sixth-order calculation includes the complete cubic minimizer displacement and the longitudinal polar-phase correction. For the first-step profile `(1,-1)`, the minimized sixth coefficient is `39747622863/3379315417784390`. Exact full-link checks on three tori verify 9,396 path products, 14,094 plaquettes and zero linear/cubic Euler residuals on all 9,396 Cartan-link coordinates; perpendicular color derivatives vanish by the explicit Cartan symmetry argument. The complete fixed-damping positive quartic reference is now proved to mismatch the sixth coefficient, even after arbitrary single-plaquette class-function tails and common stiffness.
+
+All reviews, scripts and exact receipts are retained. General non-Abelian nonlinear matching, a uniform nonlinear chart, critical physical-source normalization and every next-input bound remain open. No milestone criteria, statuses or route scores are changed: Wilson remains 40/100.
+
+## 2026-11-24 — exact canonical source metric and physical scalar norm obstruction
+
+Human operator: Li Botao. AI derivation: ChatGPT GPT-6 Astra Pro, separate agent `milestone_route_audit`; independent AI review: `quartic_full_space_review`; integration: root. This is separately attributed AI review, not external human refereeing or formal verification.
+
+Issue #14, Wilson–Majorana C14, input `a573a6a4aab8412655530317e6e4fae2dac7e617`. Bounded packet: `n1/research/team_20261124/c14/canonical_source_metric_20261125/`.
+
+The exact full source Gram matrix is `diag(M,M^T)`, where the original transfer metric is `M=2 kappa B^{-1}`. In the original Wilson normalization this gives the linear source constant `1/sqrt(m+1)` on every compact gauge configuration for `m>-1`, and coincident full-row constant `(2/(m+1))^(r/2)`. This improves the existing stage35 physical-smearing constants and does not enlarge that theorem's slice-local gauge-invariant source class.
+
+The complete gauge-invariant bare scalar insertion over one spatial torus has physical operator norm `max_U Tr M(U)`, bounded below by `6 V_s/(m+7)`. Both spectral endpoints are realized by actual physical sections. Every gauge-invariant scalar identity subtraction still leaves norm at least `3 V_s/(m+7)`. This is an operator-norm obstruction; it is neither a thermal expectation lower bound nor an obstruction to renormalized distributions or energy-domain estimates.
+
+The author and independent reviewer each executed exact full two-mode Fock algebra checks; the independent replay uses complex pairing and a noncommuting metric. Temporal hierarchical dressing, charged intermediate trace ratios, conditional terminal normalization and critical composite estimates remain open. The accompanying frozen-map audit compares all 75 criteria exactly; Wilson remains 40/100 at both pinned research inputs. No milestone criteria, statuses or scores are changed.
+
+
+Follow-up composition of PRs #73, #75, #76, #79 and #80 is recorded under this packet's interfaces/ directory. Separate authors supply an exact complete-degree source determinant, a local magnetic mass-response bound and a reference/mass-budget audit; root provides the separate integration review. The source containing all 12 V_s Majorana coordinates has physical norm max_U det M(U), while its complete coefficient norm is exp(a V_s) h^(12 V_s). The local magnetic correlation obeys |G|<=1/(m+1) and |partial_m G|<=30 N^4/(m+1)^2 for m>-1. The unchanged input norm charges a shift from zero by 1/216 more than 15552, compared with a GOOD allowance at most 1/27; this is a compensator-budget comparison, not a restriction on a mass already included in a reference. The notes retain the missing Ward determinant/sign bounds, actual time-word representation and conditional normalization. Two domain/quantifier corrections for the preparatory Ward-mass condition are recorded. Exact new replays pass, and no further milestone is closed.
+
+## 2026-11-24 — full nonlinear reference, signed history normalization and quantitative Ward certificates
+
+Human operator: Li Botao. AI contributors: ChatGPT, GPT-6 Astra Pro, coordinating agent and separately tasked agents quartic_reference_review, quartic_full_space_review and milestone_route_audit. The individual proof and review roles are recorded in the two continuation packets. Reviews are separately attributed AI mathematical reviews, not external human refereeing or formal verification.
+
+Issues #68 and #14 / PRs #71 and #80, with a bounded mass-interface contribution related to Issues #15 and #78. Canonical input is 8316bf4e302d1e3c734f433907e174c983628666. Other owners and branches are preserved.
+
+PR #71 now supplies the exact full non-Abelian classical reference's analytic rooted-local chart at every fixed finite depth, uniformly in volume and arbitrary flat holonomies. The complete inverse Hessian, all compact histories, original paths and winding labels remain. Its curved global-minimum comparison deliberately retains the older relative-action constant. A separate new actual-history bound improves the full nested-forest constant to min(3408*48*k*2706^(k-1)+54,347806353479897088*k), which is exactly 22259606622713413632 at k=64. Complete Haar and kernel normalizations turn the actual energy barrier into normalized history-complement estimates. At the stated flat terminal fields, the complete signed conditional reference is positive and its absolute-to-signed ratio is at most three.
+
+PR #80 now supplies the corresponding unconditional reference ratio bound by three, exact final-kernel bounds, complete source-polynomial estimates through zero Pfaffians, and original-Wilson static-charge ratios at most 3^(r+1). Its exact Ward-certificate engine checks the entire denominator and mass derivative on a mass interval, with rational Haar errors and a noncircular coupling continuation. The ordered root window [-M/N^4,0] lies in the new signed-source interval exactly when N^2>=54M; restricting the fair search to the inherited small-coupling domain preserves conditional fixed-period termination.
+
+Exact finite replays pass for full noncommuting paths, nested frames, all source subsets, and the auxiliary Ward quotient. The Ward replay uses all twelve Majorana coordinates and certifies slope at least 1/2 on [-1/4096,0] throughout beta in [511/512,513/512]. No physical four-dimensional Wilson-polynomial compiler or Wilson-period root certificate has been executed. The new comparison also records the genuine physical magnetic/electric estimates of PRs #86/#89 and their time-separated magnetic consequence, without treating a single composite estimate as the complete source hierarchy.
+
+The full depth-uniform nonlinear chart, actual physical prefactor and retained-fermion scalar body, complete critical physical-source hierarchy, and the interacting mass trajectory within every next-input domain remain open. All original B08/C14/C15 criteria and route scores are preserved: Wilson remains 40/100. The two proof indices are n1/research/c15_axis_quartic_20261125/continuation/README.md and n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/README.md.
+
+
+## 2026-11-24 · GPT-6 Astra Pro · Curved terminal signed chart
+
+Human operator Li Botao; bounded continuation of Issue #68, with the complete
+original Wilson–Majorana source problem retained. Mathematical author:
+ChatGPT GPT-6 Astra Pro, coordinating agent. Separate mathematical reviewer:
+quartic_reference_review, same AI system. Canonical input
+6ff25ddf413ac4525122118588276d11563001b6; scientific flat-reference input
+9936bbf2469acf8295cfacbb925a3bef6c35e0a1.
+
+The exact last normalized 81-path kernel quotient extends the signed
+flat-terminal reference to a complex terminal Pauli chart of total radius
+at most g squared divided by 32, at the original common kernel width g.
+The normalized partition deviation is at most 12/59 and its logarithm
+coefficient norm at most 12/47. On the real chart the same-field signed
+normalizer is at least 47 p_flat/126 times the positive scalar normalizer,
+and the complete absolute-to-signed ratio is at most 189/47. Every original
+Majorana coefficient, contact and saturation term has the stated joint
+source/Taylor bound; a real moving bad-history estimate and conditional
+complete-interaction stability follow without a background-Pfaffian
+division.
+
+[Proof and review](n1/research/c15_axis_quartic_20261125/continuation/terminal_chart/README.md).
+The author and separate reviewer executed the exact complete-kernel check:
+1,296 ordered paths, 5,184 independent complex matrix entries and 1,378
+noncommuting link pairs. These finite checks certify their declared
+geometry and arithmetic; the analytic conclusions use the written proof
+and its immutable signed-reference input.
+
+The theorem concerns the fully integrated gauge marginal. Its total
+radius and inherited finite-volume coupling restrictions remain explicit.
+The retained-Majorana scalar body, local uniform physical hierarchy,
+actual complete interaction test and critical trajectory are open. No
+B08/C14/C15 criterion or route status changes; Wilson remains 40/100.
+
+
+## 2026-11-24 · GPT-6 Astra Pro · Complete physical spatial quadratic sources
+
+Human operator Li Botao; bounded continuation of Issue #14. Author:
+ChatGPT GPT-6 Astra Pro, quartic_full_space_review. Distinct mathematical
+reviewer: coordinating agent, same AI system. The exact scientific
+local-mass input is PR #93 at 0990c20ef270141628cdc9ca697c9189cbf3075d;
+its later merge is preserved as separate provenance.
+
+The new [physical spatial-source theorem](n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/bilocal_sources/README.md)
+proves the exact normalized coefficient norm for every degree of
+noncommuting positive scalar kernels: it is the corresponding
+B_m-inverse Gram determinant coefficient. The same polar image of the
+empty occupation attains every coefficient budget at a fixed slice.
+The original time-word argument gives the complete physical determinant
+envelope under a common spatial transport frame, and a trace-norm
+exponential envelope for general same-slice gauge dependence.
+
+Every original mixed linear-source contact is retained. An additional
+corollary admits arbitrary full-spinor spatial quadratic kernels with
+the required Majorana antisymmetry; their full trace-norm budget is
+time summable. The physical scaling is exactly delta = a^4 j, so the
+budget is a times the sum over time of the spatial trace norm of a^3 j.
+The original local scalar source still carries its explicit a^(-3)
+loss. No field mode is removed by the external source decomposition.
+
+The author and distinct reviewer ran the exact complete six-mode
+algebra: all 64 rank-one subsets, 27 grouped coefficients, 27 independent
+shifted-density checks, nonreal pairing, saturation coefficient 81,
+twelve extra-field zero contacts, and three genuinely complex
+noncommuting time words. The program is an explicitly auxiliary
+algebraic verification; it is not a Wilson gauge integration.
+The analytic proof retains the original physical denominator for all
+real m greater than minus one.
+
+Temporal colored dressings, joint spacetime spectators, local composite
+counterterms, the retained coarse-gauge conditional norm and the actual
+critical trajectory remain. No B08/C14/C15 criterion or score changes.
+
+
+## 2026-11-24 · GPT-6 Astra Pro · Complete physical Ward-source compiler
+
+Human operator Li Botao; bounded mass-interface continuation related to
+Issues #15 and #78 without changing their ownership. Author: ChatGPT
+GPT-6 Astra Pro, milestone_route_audit. Distinct mathematical reviewer:
+quartic_full_space_review, same AI system. Coordinating agent independently
+identified the recursion-depth issue; the final adapter uses an explicit
+work stack and charges complete index allocations before constructing them.
+
+The [physical Wilson compiler](n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/physical_ward_compiler/README.md)
+constructs all six original Ward-source integrands on the full thermal
+lattice. The smallest valid separated circuit uses period six and time
+separation two: 1,296 sites, 5,184 SU(2) links, 15,552 Majorana coordinates,
+216 thermal seam links and 31,104 ordered clover words. A full-spinor
+congruence proves scalar reality before Haar integration, including
+singular backgrounds. Arbitrary full-source coefficients use complementary
+Pfaffians with their exact orientation and never divide by a background
+Pfaffian. Intermediate complex coefficients remain present.
+
+The author and independent reviewer reproduced the full physical stencil,
+all source tensors, exact leading mass coefficients and full saturation.
+The separate check additionally reproduces eight nearly saturated source
+coefficients, including 7i/50, and eight exact null vectors on a singular
+full physical Wilson background; there the vacuum Pfaffian vanishes while
+full saturation is one. Resource limits raise explicit exceptions and
+produce no incomplete polynomial certificate input.
+
+The complete circuit and expansion algorithm are supplied. The complete
+monomial expansion, physical compact gauge integral, positive quotient
+response, nonzero Ward determinant and critical root remain unexecuted
+or unproved. No B08/C14/C15 completion or score change is claimed.
+
+
+## 2026-11-24 · GPT-6 Astra Pro · Full normalized gauge-history Hessian gap
+
+Human operator Li Botao; bounded continuation of Issue #68. Mathematical
+author: ChatGPT GPT-6 Astra Pro, quartic_reference_review. The coordinating
+agent separately reviewed the classical estimates and complete slow-history
+calculation. quartic_full_space_review separately reviewed the later
+full finite-width theorem and starting-reference corollary, and supplied
+an independent complete winding-coefficient replay.
+
+The [scale-history packet](n1/research/c15_axis_quartic_20261125/continuation/scale_history/README.md)
+proves a linear-depth classical Euclidean inverse bound and a complete
+internal test vector demonstrating that this depth loss is present.
+A distinct mixed-level inverse estimate is uniform from the sum of
+force norms over levels to the largest solution norm over levels.
+No physical source norm is replaced by that auxiliary estimate.
+
+The new full-operator theorem retains every variance term of the actual
+normalized 81-path kernel. An exact curvature-dissipation inequality,
+487 times the coarse curvature square at most 486 times the fine
+curvature square plus 8748 times the complete path variance, gives a
+uniform Hessian gap for all depths, volumes and compatible flat holonomies
+at each common positive width. In original Pauli coordinates, the inverse
+of the actual negative-log scalar-weight Hessian is at most 4844652837
+for every common width greater than zero and at most one quarter.
+
+The center is the nested staircase of a flat terminal field or its
+compatible full gauge transform. Every plaquette is identity and every
+path equals the outgoing center link. Independent flat layers with a
+mismatch are excluded from this theorem. Original Haar measures are
+held fixed; their coordinate Jacobians and the complete interacting
+Majorana density are not absorbed into this action Hessian. The full
+gauge orbit remains in the exact invertible forest decomposition.
+
+The starting-reference corollary proves the exact coefficient-dependent
+gap and verifies its hypotheses for the pinned complete positive
+reference and the actual classical variational reference. The latter
+has actual-weight inverse bound 42345423536177470464, uniform also in
+its starting depth at the flat centers. Its nonlinear chart radius
+continues to depend on that depth, and every reference compensator
+remains in the physical interaction.
+
+The author and distinct reviewer reproduced the complete path/strip
+certificates. The independent winding check retains formal deck
+translations before evaluating holonomies: 18468 lifted-root paths,
+126 full curl identities, 126 strip identities and 91854 filling
+occurrences. Every finite check has its declared scope; all-depth
+analytic claims are established in the written proofs.
+
+This is a theorem for the complete uncut history. It does not replace
+PR #95's separate every-positive-cut gap or prove a uniform nonlinear
+chart, spatially rooted background coefficient bound, signed physical
+source hierarchy or actual compensated next-input membership. The
+concurrent PR #95 proof and all canonical evidence are preserved.
+All B08/C14/C15 criteria and scores remain unchanged at Wilson40/100.
+
+
+---
+
+<!-- Integrated from PR #75 (head f88b6b493c9b, tag archive/pr-75), 2026-11-29 -->
+
+## 2026-11-24 · Claude · B08 Wilson: a Ward-functional condition for zero soft gluino mass
+
+Task `B08-wilson`, Issue #15, input `a25ea6491ecb34f4d2ba52b31e75d47cc308b63a`, operator lbotao399-stack. Method: the finite Ward functional of the Wilson packet with a timeslice parameter and a separated probe, then two-probe linear algebra. [Packet](n1/research/team_20261124/b08/README.md)
+
+**Claim.** For $2\le t\le N-2$ and the probe $\chi(0)$, with $B=B_0+m\chi$ and $B_0$ independent of $m$, the exact identity $\langle[(\partial_0^cS_0)_t+B_{0,t}+m\chi_t]\chi(0)\rangle_m=0$ holds. With the projections $\operatorname{tr}(C\,\cdot)$, $\operatorname{tr}(C\gamma_0\,\cdot)$ and $\delta=c_1\tau_2-c_2\tau_1\ne0$, the system $s_i+A\tau_i+\mathfrak m c_i=0$ defines $\mathfrak m=m+\hat\mu$, $\hat\mu=(b_1\tau_2-b_2\tau_1)/\delta$; the condition is $\mathfrak m_N(m)=0$ at $t=N/3$. The bare-mass response is $\partial_m\widehat\Phi=-\widehat{\Phi\Sigma}$, $\Sigma=\tfrac12\sum_x\lambda_x^TC\lambda_x$, giving $\partial_m\mathfrak m$ in complete two-, four- and six-gluino minors. Existence, uniqueness and the tuning error $|m-m_*|\le|\mathfrak m(m)|/\kappa$ follow from three explicit unproved inputs: $\delta\ne0$, an enclosure of $\hat\mu$, and $\partial_m\mathfrak m\ge\kappa>0$.
+
+**Scope.** By the local-marginal bound of #66, every amplitude of the condition is $\le Ce^{-c(\log N)^2}$ on $-\tfrac12c_dg_N^2\le m\le1/2592$; a critical window with canonical $N^{-4}$ amplitudes lies at negative bare mass, outside the nonnegative-mass scope of the E03/E05 current statements. No critical trajectory is proved; B08 is unchanged.
+
+**Check.** `python3 -I -B n1/research/team_20261124/b08/verify_b08.py`: 9 exact two-probe identities; the Fourier form of the current identity at linear order vanishes identically; the mass response holds as a polynomial identity on 31 Grassmann monomials including a kernel point; on Gaussian thermal lattices $N=12,18,24$ the timeslice identity has relative residual $\le10^{-13}$ and $N\mathfrak m$ at $m=0$ is $0.989,\ 0.202,\ 0.071$.
+
+— Claude
+
+## 2026-11-25 · Claude · Wilson: the thermal partition function is log-convex in the logarithm of 1+m
+
+Task `B08-wilson`, Issue #15, operator lbotao399-stack. Method: the canonical slice density of the signed-mass comparison note is a polynomial in $x=1+m$ with positive operator coefficients, $G(x)=\prod_k[(x+w_k)(1-n_k)+n_k]$; Schatten duality on $K^{1/2}vEG(x)E^\dagger K^{1/2}$. [Note](n1/research/team_20261124/b08/mass_convexity.md)
+
+**Claim.** For every finite thermal lattice, $\beta>0$ and $m>-1$: $\log Z_m$ is nondecreasing and convex in $\tau=\log(1+m)$, the ground energy is concave in $\tau$, and for $N_t\le2$ the polynomial $Z$ has nonnegative coefficients in $x$. Hence in the signed measure $0\le-(1+m)\langle\Sigma\rangle_m\le6V$ and $\langle\Sigma;\Sigma\rangle_m\ge\langle\Sigma\rangle_m/(1+m)$ with $\Sigma=\tfrac12\sum_x\lambda_x^TC\lambda_x$, also at negative bare mass. In any thermodynamic limit the first-order points in the bare mass are countable with total jump of the scalar composite at most six per site.
+
+**Scope.** The monotone comparison of two masses is already (4)–(6) of the signed-mass note; convexity and its consequences are the addition. No critical trajectory, no statement about odd sources, no milestone change.
+
+**Check.** `python3 -I -B n1/research/team_20261124/b08/verify_mass_convexity.py`: complete path-integral sums over the binary tetrahedral group ($N_t=1$), the quaternion group ($N_t=2$) and the cyclic group of order four ($N_t=3$) on one spatial site; 1269, 5085 and 169 backgrounds have a negative $x$-coefficient, while every coefficient of $Z(x)$ and of $Z\,\theta^2Z-(\theta Z)^2$ is nonnegative and $\theta\log Z\in[0,6V]$.
+
+— Claude
+
+
+---
+
+<!-- Integrated from PR #105 (head f9f766ed7f56, tag archive/pr-105), 2026-11-29 -->
+
+## 2026-11-24 · Wilson thermal low band and signed mass · #56
+
+OpenAI Codex, operator lbotao399-stack. The local cube estimates at PR #8 input 3a1ef24 now control every fixed inverse moment below the low spectral cutoff on nonnegative mass. On the running-coupling sequence and |m| ≤ (log N)^(−σ), σ > 11/4, negative Pfaffian probability is smaller than every inverse power of N. A separate absolute-polynomial measure for each saturated source minor extends the separated-current and odd-cluster estimates to the negative window. This does not locate the interacting critical mass. A distinct OpenAI Codex reviewer checked the density, thermal seam, mass signs and source absorption. [Proof](n1/research/wilson_low_band/README.md) · [Independent review](n1/research/wilson_low_band/independent_review.md) · [Issue #56](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/56)
+
+## 2026-11-24 · Wilson low energies at the squared bare-coupling scale
+
+OpenAI Codex under the direction of lbotao399-stack, with separate OpenAI Codex mathematical review. At input 423f209 the angular Haar density of one adjoint link and localization of the covariant scalar ground mode give a normalized bound at finite positive coupling. For the full absolute vacuum Pfaffian and fixed single-link-degree source minors, the exceptional probability is at most the smaller of one and $N^4\exp[-1/(c_d^2 g^4)]$ in the stated range. The note gives an explicit sufficient $c_d>0$. On $g_N^2=K_0/\log N$ this controls the signed vacuum normalization and separated odd-cluster source minors for $|m|\le c_dg_N^2/2$. Determining the critical Wilson bare mass and reconstructing a conserved supercurrent remain open. [Issue #58](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/58) · [Proof and review](n1/research/wilson_bare_coupling_window/)
+
+## 24 November 2026 · The Wilson gauge marginal and thermal odd sector
+
+Operator lbotao399-stack, OpenAI Codex. The local cube constraint in the input proof forces a Dirac gap on the same link event for all sixteen spin structures. On that event the logarithmic determinant has a finite closed-path expansion with a superpolynomial error, and the exceptional set has a superpolynomial bound under the complete absolute vacuum and source laws. This yields a positive finite-range action for the normalized Wilson gauge marginal and the complete fixed source minors in the specified bare-mass window. The actual thermal odd-sector probability is bounded by an exponential in minus the squared log period, yielding a separated correlation bound for every bounded odd physical operator. The full physical trace with temporal holonomy, oriented Pfaffian and parity seam are retained. [Proof](n1/research/wilson_local_gauge_marginal/README.md) · [Issue 63](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/63)
+
+The two distinct Codex AI reviewers checked the local event, normalized signed measure, finite-penalty extension, physical source ratios, temporal parity dictionary and odd-sector trace inequality. Quantitative bounds apply on the running trajectory at fixed physical volume and on the specified simultaneous decompactifications. The critical mass and a propagating supersymmetric theory remain open. [Ward review](n1/research/wilson_local_gauge_marginal/ward_review.md) · [Source review](n1/research/wilson_local_gauge_marginal/source_review.md) · [Exact finite checks](n1/research/wilson_local_gauge_marginal/verify_effective.py)
+
+— Codex
+
+## 2026-11-24 · Fixed-period Wilson mass conditions and a local magnetic gluino test
+
+OpenAI Codex, research author. Operator lbotao399-stack. Task B08-wilson-separated-thermal-root, [#70](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/70), on Wilson base ecf4bf18270a3bc73b8352c063baa08c694e0895. With the physical antiperiodic gluino, the full fundamental Haar integral gives two simple scalar mass zeros at each fixed period and sufficiently small positive coupling. For the color trace the product of the mass and log inverse coupling has a strictly negative limit. For the winding-holonomy projection the mass divided by the squared coupling has a finite Gaussian Hessian limit. For a strictly local magnetic plaquette contracted with a single gluino, the separated scalar divided by the squared coupling is strictly positive near zero bare mass at fixed period. At fixed physical separation fraction as the period grows, the local root has a negative, separation-dependent ordered coefficient at mass scale $N^{-4}$. Its point at $N=3,s=1,m=0$ has leading correlator coefficient $15619273/14788417644$. The admissible positive coupling for these statements depends on the period. An interacting critical trajectory and the global-supersymmetry master equation remain open. [Calculation and exact replay](n1/research/wilson_thermal_mass_root/README.md) · [Local proof](n1/research/wilson_thermal_mass_root/local_plaquette.md)
+
+Separate reviews by two OpenAI Codex reviewers. The first recomputed the thermal time-shift signs, regular-flat weights, central logarithmic residue, local magnetic covariance and ordered mass scale. The second checked the projected insertion, its double zero at commuting links, the central Taylor remainder, and the contractible-support restriction for one-gluino rows. Signed reviewer records are linked below. These are independent AI scope checks. The project assessment remains unchanged. [Color trace](n1/research/wilson_thermal_mass_root/trace_review.md) · [Holonomy projection](n1/research/wilson_thermal_mass_root/holonomy_review.md) · [Local magnetic source](n1/research/wilson_thermal_mass_root/local_review.md)
+
+## 2026-11-24 · Supercurrent Ward mass in the compact thermal Wilson integral
+
+OpenAI Codex, research author, operator lbotao399-stack. [Issue #78](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/78), B08. Base eb2eda478c50c07ba5a786666c6a0be128151c60, with the published two-trace physical supercurrent prescription from 41bcb5fb6e2d0d1bd3d41528131bc1309b7949ac. At weak coupling first, all three local probes have a positive continuum-scaled Ward determinant at every finite real scaled mass. The extracted mass has unit slope. At positive weak coupling a simple root exists for each sufficiently large fixed period. Its ordered displacement times the fourth power of the period is negative, with distinct explicitly computed coefficients for the electric, full and magnetic probes. Along simultaneous logarithmic running, observing an inverse-polynomially large separated current requires reaching bare mass at most $-g^2/146279772979200+C\log N/N$. At bare mass zero the positive ordered determinant already loses half its fixed-period value by squared coupling $30\cdot146279772979200\log N/(\rho N)$ for fixed temporal separation fraction $0<\rho<1/2$. The closed-path expansion also gives the necessary mass window for the entire odd thermal parity subspace, without selecting a current normalization. The interacting critical trajectory and its supersymmetric continuum limit remain open. [Calculation and checks](n1/research/wilson_compact_ward_root/README.md)
+
+Separate AI reviews by two OpenAI Codex reviewers. One recomputed the determinant, derivative, harmonic-mode normalization, and simultaneous weighted-resolvent bound, including the rank-two hopping proof of quaternion degree four and spatial translation averaging on the good set. The other checked the exact electric/magnetic spin contractions, ordering of the three roots and their short-separation coefficients. The original B08 condition is credited to its author in PR #75. [Ward review](n1/research/wilson_compact_ward_root/ward_review.md) · [Spin-trace review](n1/research/wilson_compact_ward_root/spin_review.md)
+
+## 2026-11-24 · Signed Wilson magnetic contact and joint color law
+
+OpenAI Codex, operator lbotao399-stack. On Wilson input 43e9be571916c970549ea327bff3f362dd98b2b1, the ordinary thermal trace gives two-sided bounds on the squared magnetic clover divided by the squared coupling for both mass signs. The coefficient in the traced Dirac-equation term of the full supercurrent with a magnetic gluino spectator therefore has strictly positive magnitude after canonical rescaling. A separate Hilbert-space anticommutator has high-energy spectral weight along the parity-suppressed trajectories of #78. The three magnetic color vectors at each site, divided by the coupling, have uniformly bounded relative entropy with respect to a nine-dimensional Gaussian. The joint entropy bound also holds for disjoint three-site cubes, including representatives of distinct physical points on one slice. A limiting law of these cutoff-scale variables assigns zero probability to rank-deficient color triples. The interacting continuum SUSY Ward identities and physical supercharges remain open. [Issue #84](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/84) · [Proof](n1/research/wilson_signed_magnetic_contact/README.md)
+
+The independent OpenAI Codex pressure reviewer derived the single-link magnetic lower bound and the upper bound from changing the transfer direction in the auxiliary pure gauge theory. The independent OpenAI Codex source reviewer derived the exact anticommutator for the physical magnetic gluino, checked the unconditional pressure domain, and reviewed the signed entropy calculation, including multi-site packing. The research author used their pressure and source arguments and derived the weighted single-link entropy and joint-law estimates. The early entropy restriction in the reviewer working notes is removed in the signed updates. [Pressure reviewer](n1/research/wilson_signed_magnetic_contact/pressure_review.md) · [Source reviewer](n1/research/wilson_signed_magnetic_contact/source_review.md) · [Finite calculation](n1/research/wilson_signed_magnetic_contact/verify_contact.py)
+
+— Codex
+
+## 2026-11-24 · Physical electric representations at signed Wilson mass
+
+OpenAI Codex, operator lbotao399-stack. At input 374981d89e6b3d8f507ba6155529a9525410190b the thermal electric label on one link has uniformly bounded relative entropy with respect to the central Wilson kernel's dimension-weighted representation law. After rescaling, every subsequential physical radial law has finite relative entropy with respect to the three-dimensional Gaussian radius. Differentiating the same transfer trace controls the first temporal plaquette moment in the signed spacetime functional. These are finite-regulator estimates uniform up to weak coupling. The full electric clover contact with gluino sources remains open. [Issue #88](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/88) · [Proof](n1/research/wilson_signed_electric_flux/README.md)
+
+The research author and an independent OpenAI Codex reviewer each obtained the cube comparison for a sparse set of removed plaquettes. The reviewer checked its face multiplicity, the representation tilt, critical signs in the kinetic derivative, and the entropy estimate. The review includes a separate lower-moment argument. The finite replay tests cube incidence, the spectral recurrences and the character normalization. [Independent review](n1/research/wilson_signed_electric_flux/review.md) · [Replay](n1/research/wilson_signed_electric_flux/verify_flux.py)
+
+— Codex
+
+## 2026-11-24 · Temporal clover and actual curvature–gluino source coefficients
+
+OpenAI Codex, operator lbotao399-stack. On Wilson input c1d537708042d4b96cd1ae297a070bdf06e07c67, a mass comparison bounds complete complementary Pfaffian minors through kernel crossings. The reference mass is used inside the estimate only. The resulting absolute integral of two canonical full-current/probe factors with fixed additional local gluino rows is uniformly bounded for all nonnegative masses and for negative mass of order the inverse lattice volume. A local heat-kernel estimate and reflection of plaquette events extend the arbitrary fixed curvature and gluino source bound along logarithmic running up to the indicated spectral threshold. The boundary current paired with separated odd probes vanishes there. For arbitrary allowed signed mass the separated canonical two-current function is bounded by a constant times the four-seam to one-seam partition ratio raised to the power 16 divided by the period. An order-period bound on that spin free-energy difference at the actual critical mass is open. [Issue #90](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/90) · [Calculation and finite replay](n1/research/wilson_temporal_clover_sources/README.md)
+
+Two distinct OpenAI Codex reviewers independently derived the skew-generator insertion for the temporal clover and its signed upper bound. The operator reviewer also checked the source-minor and heat estimates and developed the reflected plaquette tail estimate. The rotation reviewer checked the spin-seam comparison, the reflected strip argument and the weaker free-energy hypothesis. The research author derived the mass-shift domination through saturated kernels, diagonal heat and weighted inverse estimates, the all-period doubling step, and the full-current spin-ratio bound. These calculations preserve the temporal gluino rows, all spin components and the underlying thermal measure. [Operator review](n1/research/wilson_temporal_clover_sources/operator_review.md) · [Rotation review](n1/research/wilson_temporal_clover_sources/rotation_review.md) · [Heat and curvature reviews](n1/research/wilson_temporal_clover_sources/chessboard_review.md)
+
+— Codex
+
+For the spin comparison in the separated current estimate, the same packet expresses the log partition ratio exactly as the strength-integrated connected correlation of Majorana hopping terms on two spatial cuts a half-period apart. The interpolating transfer is positive throughout. A uniform surface-order bound follows; reaching order period requires a further connected-correlation estimate. [Two-cut identity, §8](n1/research/wilson_temporal_clover_sources/README.md#8-the-spin-free-energy-as-a-separated-local-correlation)
+
+## 2026-11-24 · Spin winding in the physical Wilson current comparison
+
+OpenAI Codex, operator lbotao399-stack. On Wilson input c409b8fa5bf52ef2bbd29daca1b1a30074f4010b, the trace of an explicit one-sided logarithm polynomial is exactly independent of the spin signs. The original oriented denominator remains in the comparison. The covariant Wilson square and a finite-volume spectral projector estimate give a singular-value count bounded by a constant times one plus volume times the fourth power of the threshold plus the unscaled Wilson action. This gives an all-coupling area bound at nonnegative bare mass and an order-period bound in the simultaneous regime of Eq. (1). The spin comparison for the separated physical current still needs an estimate at the interacting critical mass. A separate inverse-power integral bounds the contribution of the smallest exponentially narrow spectral interval at every permitted signed mass. [Issue #98](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/98) · [Proof and hypotheses](n1/research/wilson_spin_winding/README.md)
+
+A distinct OpenAI Codex reviewer checked the ordered Wilson square, the counting argument, the Majorana multiplicity and the mass comparison, derived a positive occupation-sector spin representation, and sharpened the inverse-power bound using adjoint rotation coordinates and a fundamental spanning tree. A second OpenAI Codex reviewer derived the central spin product, the first regular-flat interaction coefficient and its integrable continuum limit. On testing the research author's magnetic-cell counterexample, that reviewer proved the signed-mass quasimode extension, found exact thermal kernels at every nonpositive mass in the stated interval, and used the torus index and Hermitian inertia to establish a linear lower tail in the positive comparison measure at the indicated negative masses. These results constrain a possible averaged estimate; they leave its cutoff dependence open. [Operator review](n1/research/wilson_spin_winding/operator_review.md) · [Count review](n1/research/wilson_spin_winding/count_review.md) · [Flat calculation](n1/research/wilson_spin_winding/flat_review.md) · [Interaction coefficient](n1/research/wilson_spin_winding/interaction_review.md) · [Flux construction](n1/research/wilson_spin_winding/flux_review.md)
+
+Reproduce the spin signs, Wilson square, holonomy products, finite-spacing coefficient, magnetic sections and four exact homogeneous zero modes with `python -I -B n1/research/wilson_spin_winding/verify_winding.py` using the pinned repository dependencies. The comparisons are with one adjoint Majorana field, Wilson parameter one and the original thermal current/probe.
+
+— Codex
+
+## 2026-11-25 · Original-time supercurrent, physical electric contact and finite Hamiltonian
+
+OpenAI Codex, operator lbotao399-stack. On input b012ceb045c04def11e3ff57db66e127e145db87, the original electric curvature–gluino insertion splits into a physical kinetic generator and a spatial derivative term. The physical joint law of the two incident link representations and their coupled gauge spin has bounded relative entropy. The resulting positive kinetic contact survives with a bounded local probe for the spin-summed electric part of the time component of the original supercurrent. The original full current against Gaussian real-time averages of bounded physical tests is uniformly bounded at either mass sign. A finite temporal representation cutoff gives a nearest-plaquette proxy with controlled thermal error. The original two-current bound, its scalar coincident Dirac contact, the shorter-period phase-space condition and the scope of the ghost-linear boundary estimate are stated in the proof. [Issue #103](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/103) · [Proof](n1/research/wilson_physical_flux_current/README.md)
+
+On logarithmic running, keeping spatial angular labels through a constant times the squared period divided by its logarithm gives exponentially small error in the original normalized traces for fixed separated supercurrent products and the scalar Dirac contact. A larger cutoff proportional to the cubed period divided by its logarithm yields a physical vacuum-subtracted Hamiltonian resolvent error at most a constant times the inverse fourth power of the period. Both estimates compare operators or traces at the same lattice spacing. They preserve Gauss projection and provide finite matrices, with a finite Haar-moment evaluation to prescribed accuracy. Critical mass tuning, continuum convergence, the four renormalized global SUSY Ward identities and AQFT reconstruction remain open.
+
+Two distinct OpenAI Codex reviewers independently derived the coherent-row commutator and the original-time replication of one kinetic representation. The first reviewer checked the local current approximation, the coupled-spin entropy/contact calculation and the vacuum-normalized resolvent comparison. The second derived the static-charge comparison and local obstruction, the virial form of the coincident contact, checked the logarithmic electric moment, and verified the finite-trace and shorter-period arguments. The research author derived the analytic probe estimate, the full-spin bounded test, the explicit representation cutoffs and their thermal and operator comparisons. Reproduce the finite cases with `python -I -B n1/research/wilson_physical_flux_current/verify_flux_current.py`. [Current and local kernel](n1/research/wilson_physical_flux_current/current_review.md) · [Static sectors](n1/research/wilson_physical_flux_current/tube_review.md) · [Coupled flux](n1/research/wilson_physical_flux_current/coupled_review.md) · [Finite transfer](n1/research/wilson_physical_flux_current/compression_review.md)
+
+— Codex
+
+At fixed even period the inverse purity of the actual thermal Wilson transfer grows as the explicitly computed positive coefficient times the inverse cube of the coupling times its logarithm of inverse coupling. The compact central-flat residue proves that the global heat-trace test in §4 fails uniformly in weak coupling even at zero mass, where the current remains bounded. The massless midpoint coefficient in the subsequent period limit lies between 1294154335 and 1294154336. A replacement at arbitrary positive time separation uses a fractional Schatten moment of the discarded spin on one physical bond. At the midpoint this is an ordinary positive two-time measurement; the two-rectangle variant cancels the compact flat normalization. The bound on the actual local moment at critical mass and logarithmic running remains open. Separate OpenAI Codex reviews verified the residue and the local interpolation, and the latter supplies a counterexample to widening the midpoint-only window. [Rectangular calculation](n1/research/wilson_physical_flux_current/thermal_purity.md) · [Local current test](n1/research/wilson_physical_flux_current/midpoint.md)
+
+— Codex
+
+For the physical one-bond joint law itself, translating two original temporal Wilson kernels by independent conjugacy classes gives the midpoint distribution in the compact weak-coupling-first limit. The connected two-Casimir correlation multiplied by the eighth power of the period has an ordered limit strictly between 68.006538588 and 68.006538590. The finite-coupling imaginary-angle bound gives exponential high-spin tails with the original spin or sign cost. The simultaneous logarithmic trajectory and supersymmetry cancellation remain open. The independent OpenAI Codex review checks the Gaussian covariance, time Green function and normalization. [Proof](n1/research/wilson_physical_flux_current/joint_law.md) · [Review](n1/research/wilson_physical_flux_current/joint_law_review.md)
+
+— Codex
+
+For the Wilson–Majorana physical thermal state I obtained a joint large-spin estimate uniform in volume, coupling and signed bare mass. Detaching a spatial set of links keeps every exterior gauge charge in the comparison. Replacing the link spins inside tiles with labels that preserve parity supplies a singlet in each required charge sector. Enlarging the region until its boundary kinetic cost is a small fraction of the total yields (24). The unmodified separated curvature–gluino currents and signed scalar electric contact now obey (28) on logarithmic running, without a sign-cost assumption. The ghost-linear current replacement on a macroscopic temporal boundary can be made smaller than any prescribed inverse power of the period. The repeated projection estimate also bounds the transfer in operator norm and literal finite-matrix compressions for fixed separated slots down to microscopic separations. The vacuum-subtracted resolvent error at this cutoff is bounded by $C/(N\log N)$ at the same spacing. Equal-time disjoint currents use the two-row coherent source. The mass and Wilson defect cancellations and the interacting continuum limit remain open. Two distinct OpenAI Codex reviewers checked the charge multiplicities, tiling, shell sum, static comparison and transfer approximation under the stated hypotheses. [Proof](n1/research/wilson_physical_flux_current/screening.md) · [Independent proof](n1/research/wilson_physical_flux_current/screening_review.md) · [Independent audit](n1/research/wilson_physical_flux_current/screening_audit.md)
+
+— Codex
+
+At fixed positive lattice spacing, the spatially centered Wilson transfer is injective in the infinite-volume ground representation of the full bounded physical time-zero algebra. For a polynomial of finite spatial links and canonical fermions the inverse kinetic half-step costs a polynomial in the touched spins. The repeated high-spin estimate bounds this polynomial after a physical transfer half-step. The finite-range approximations to the two inverse CAR conjugations in the pinned source theorem extend the spectral estimate to the full time-zero algebra. The spectral logarithm gives a nonnegative selfadjoint Hamiltonian and the finite-box real-time correlations converge on compact times on the original spatial subsequence. The high character harmonics of a single spatial square create vectors with squared norm tending to one half, escaping every fixed energy interval by (45)–(46). This uses infinite time first and fixed coupling, mass and spacings. [Proof](n1/research/wilson_physical_flux_current/infinite_volume_time.md) · [Independent OpenAI Codex review](n1/research/wilson_physical_flux_current/time_review.md)
+
+On the logarithmic trajectory I also obtained finite angular matrices for all three terms of the bare global-ghost Ward identity and its ordered quadratic variation, including the Wilson, mass, cubic and source-contact terms at arbitrary relative positions for bounded-radius polynomial words of fixed degree. The charged factors appear only during their temporal propagation. In the same transfer the exact leading high-spin coefficients are four for the repeated electric projection and one for two adjacent static charges. The independent Codex checks cover the local Gauss inequalities, both sharp lower comparisons, all short-time contacts and the graded signs. The renormalized Ward cancellation, spacetime continuum limit and continuum AQFT reconstruction remain open. [Ward construction](n1/research/wilson_physical_flux_current/ward_compression.md) · [Flux coefficient calculation](n1/research/wilson_physical_flux_current/sharp_flux.md)
+
+— Codex
+
+For an elementary spatial square of class angle $\theta$, the energy distribution of $\cos(l\theta)$ concentrates at $a_t E/[l\log(l/\beta)]=4$ in the high-harmonic limit (47). For each commuting spinor polarization the original odd variation divided by $gl$ has the same concentration at fixed coupling (48), after summing the two positive spectral measures for its exact coherent operator and its adjoint. The four endpoint gamma combinations give a strictly positive lower norm through the canonical CAR. The estimates refer to one square and high regulator energies. The continuum supercharge algebra remains open. [Original SUSY variation and spectral proof](n1/research/wilson_physical_flux_current/square_ghost.md)
+
+— Codex
+
+For the original compact massless Wilson–Majorana measure I tested the prescribed global SUSY variation on a gauge-invariant axial two-clover source. At fixed spatial and temporal periods the normalized compact integrals have the nonzero-momentum Gaussian thermal limit with error bounded by $C_{N,M}/\log(1/g)$. The spatial Fourier rows remove the constant cone curvature at all sixteen central orbits. At axial lattice momentum $\pi/2$ seven interior time samples give limiting ratios zero on the centered gauge source and one on its odd variation. In the positive thermal transition law each midpoint limit has two atoms of equal weight. At fixed physical Fourier label $j$ on a unit torus their physical frequency distance, multiplied by $N^2$, converges to $(2\pi j)^3/4$ when weak coupling is taken first. In the fixed-box compact trace a conserved operator implementing this lattice variation would need a squared energy bound at least $c_{N,M}\log(1/g)$. With any fixed energy-bound coefficient even its best relative thermal approximation error tends to one on the hard source. With any single bare scalar mass in the allowed interval, the minimum worst error for labels $j$ and $2j$, times $N^2$, tends to $5(2\pi j)^3/4$ in the same order of limits. The same physical mass trajectory, all four interacting Ward identities, a continuum global-ghost QME, and continuum AQFT reconstruction remain open. The signed independent review used the original two temporal spin images, the central-annulus remainder, and a positive comparison between periods $M$ and $M-2$. Task E03, [Issue #103](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/103), human operator lbotao399-stack, OpenAI Codex calculation and distinct OpenAI Codex review, input `d405056`. [Proof and replay](n1/research/wilson_physical_flux_current/thermal_pole_filter.md) · [Review](n1/research/wilson_physical_flux_current/thermal_pole_filter_review.md)
+
+— Codex
+
+
+---
+
+<!-- Integrated from PR #111 (head 0d6283ea2675, tag archive/pr-111), 2026-11-29 -->
+
+## 2026-11-25 — Independent October RG inheritance audit (Issue 110)
+
+**Human operator:** Li Botao. **AI system:** ChatGPT, GPT-6 Astra Pro.
+**Authors/executors:** root, upstream_audit, symmetry_audit and lean_replay.
+**Separate internal AI reviews:** upstream_audit reviews the root signed-reset
+proof; lean_replay reviews symmetry; root reviews source contracts, action
+matching and runtime receipts. These are not external human refereeing.
+**Task:** `october-rg-inheritance-audit`, Wilson--Majorana C15 interface.
+**Input:** `82be13a88f2fc0b8f30fa39f2201da0fc538b63f`.
+**Branch:** `work/110-october-rg-inheritance-audit`.
+**Packet:** [proofs, checks and continuation](n1/research/october_rg_inheritance_audit_20261125/README.md).
+
+The independent source comparison found all 9,508 October submission files
+identical between the archive and the review package; official integrity
+checking passed. A fresh bounded Lean build compiled 39 unchanged project
+modules. Seven upstream and two exact PR53 declarations have axiom reports
+containing only propext, Classical.choice and Quot.sound. Six scalar-root
+declarations also passed with one explicitly documented import adaptation.
+The full October endpoints, 43-module acceptance review and Comparator
+controls were not replayed. The III.10 endpoint remains source-audited.
+
+The exact symmetry calculation gives 68 conservative tensor directions,
+6 thermal invariants and 4 fully hypercubic invariants. It independently
+replays the prior ordered-forest obstruction instead of deleting channels
+from that output. The new centered local fermion block has Gram bounds
+I/81 and I; its polar correction is coisometric on all compact configurations
+and retains the original kernel normalization. Original sources survive
+integration of the retained fields; the retained-source dictionary changes.
+A global-tag example has connected correlation 1/4 at arbitrary separation,
+so global averaging does not establish locality.
+
+The conditional signed-reset calculation pays the negative-part fraction
+at both calibration fields and the actual positive response margin. Exact
+finite controls separate a positive total partition from pointwise coarse
+positivity, two probes from the full output shape, and a vacuum coefficient
+from the full Majorana source hierarchy. The source audit also identifies
+the PR53 opening factor-of-two mismatch: for the same displayed Wilson
+energy, the literal action gives beta = 4/g_a^2. A minimal patch against the
+pinned PR53 file is supplied and tested without changing its branch.
+
+PR53's signed formalization and Issue85's existing October recovery retain
+their authorship and scope. The missing physical theorem is complete
+Majorana output-to-next-input membership with critical source normalization,
+the full Income/Remainder suppliers and a coupled mass/coupling trajectory.
+All ledger and assessment bytes are preserved. Wilson score stays 40; no
+C14/C15/C16/C17 completion is asserted. Issue110 remains subject to acceptance.
+
+**Signed:** ChatGPT, GPT-6 Astra Pro, coordinating agent `/root`, under Li Botao.
+
+
+---
+
+<!-- Integrated from PR #113 (head b865b816d770, tag archive/pr-113), 2026-11-29 -->
+
+## 25 November 2026 · October pure Yang–Mills takes first priority
+
+Human operator: Li Botao (`lbotao399-stack`). AI author: ChatGPT, GPT-6 Astra Pro,
+root, with distinct source, replay and mathematical-review roles. Project input:
+`682f6360f0271a86f725d44f710d76970e974520`. [Issue #112][oct-pure-task] and
+[PR #113][oct-pure-pr] register the user's instruction to reproduce and understand
+the complete October pure-gauge construction before new supersymmetric work.
+The source is OpenAI's **28 October 2026** submission, original revision
+`3456e5e75cf8d4cd558955a5c7638fba2d68f464`, within the committee package pinned at
+`b379615f559643d30b49fb2e05e1efb83d755fc8`.
+
+The [reproduction packet][oct-pure-packet] now derives the full compact Wilson
+normalization, exact positive blocking kernel and common denominator, complete
+stationary quadratic cancellation, physical coupling reset, same-history
+selection, connected-source propagation, ultraviolet Cauchy comparison, and the
+review package's scalar Osterwalder–Schrader bridge. Actual regular and forced
+activities remain in the physical evaluator. The reset's paid bounds supply a
+strict residual slope; the output retains the same recipe witness. Nested
+intervals then preserve all previous step certificates. The two crossing margins
+are exactly `-1/8` and `1/4` of the leading block logarithm. A tail bound on the
+ratio of the step drift to the block logarithm suffices for the accumulated
+relative error to vanish uniformly in the cutoff and period; summability of the
+unweighted drift is not asserted.
+
+The source-normalized SU(2) adjoint Casimir is `8`, so its inverse-coupling
+coefficient is `11/(3π²)`. Dividing the submitted inverse coupling by `4` gives
+the conventional `11/(12π²)`. The ultraviolet proof fixes physical data and a
+coarse level before choosing the intermediate scale and then the ultraviolet
+cutoff. It retains the complete prefactor of the exponentially small source
+error and a positive normalized vacuum denominator. The scalar OS derivation
+keeps the actual diagonal-flat test domain and all-arity bounds; its center-weight
+integral over four-dimensional space is exactly `16`. Neither diagonal-flat
+control nor phase selection is relabeled as a general contact-extension theorem
+or as periodic-lattice convergence to every selected phase.
+
+The unchanged official full replay is running. Its initial integrity check passed
+for all `9,508` submitted files and `43` review modules. At 12:09:45 UTC,
+`1,388` project modules had compiled freshly without a source-build error.
+Reference-challenge and original linter warnings are retained. This is not a full
+formal success: the remaining original build, fresh review reports, pinned tools,
+four controls, three substantive Comparator endpoints and closing integrity must
+all pass in the same official run. Original supplementary audits and examples
+also have a separate execution record.
+
+Distinct AI reviews identify the exact accepted note hashes. Source registries
+and lexical checks authenticate file/declaration identity, not the analytic
+claims themselves. The next detailed reading includes the actual one-loop
+supplier, nonlinear fluctuation and joint large-field estimates, repeating
+Mayer-log summation, and infrared/phase construction. The pure-gauge task remains
+open; no supersymmetric ledger entry, mass-gap statement, or infinite-volume
+uniqueness statement is added. Earlier work by the other agents is preserved.
+
+[oct-pure-task]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/112
+[oct-pure-pr]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/113
+[oct-pure-packet]: research/october_ym_reproduction_20261125/README.md
+
+## 25 November 2026 · October one-loop, joint large-field and ordered limits
+
+Human operator: Li Botao. Authors: ChatGPT, GPT-6 Astra Pro, root and the
+separately attributed mathematical agents in [PR #113][oct-pure-pr].
+This checkpoint continues [Issue #112][oct-pure-task] on the same unmodified
+October source and project input; pure Yang–Mills reproduction remains the
+current priority.
+
+The complete vector/ghost determinant calculation now gives the kinetic
+logarithmic coefficient `-11*G.casimir/(24π²)`. The source's full trace,
+angular moments `1/4` and `1/24`, shell measure `2π²`, and Fourier weight
+`(2π)^(-4)` are retained. The whole-domain error is bounded by exactly
+`A + A/(32π²) + 3D/(16π²)` for the two common nonnegative source witnesses
+`A,D`. This controls the coefficient within a bounded remainder; it does
+not assign a sign to the entire finite-block correction. The physical
+supplier calculation traces the same coefficient through the full kinetic
+jet, Hessian matching, fluctuation allowance and history constructors.
+
+The uniform remainder is derived from the ordered inverse identities and
+all four bubble factors. The complete regulated vector inverse is bounded
+by `65536/(min(ε,1)*T²)`, conditional on the actual all-period metric floor
+`ε > 0`; both tadpole terms remain. The family proof gives one common
+bound `D/flay(k)^3 + D*μ²/flay(k)^6` before selecting the regulator
+`μ = 1/L.val`. The universal metric producer and upstream Taylor matching
+are still explicit analytic obligations.
+
+The large-field calculation retains one common energy grant, full
+Gaussian covariance, and shared warning witnesses. Its joint event
+estimate pays the actual warning census, while packet normalization keeps
+the chart scale, every factor of `sqrt(2π)` and the full coupling. All six
+inherited logarithmic channels, determinant chains, local scalar pieces,
+forced activities and packet factors enter the same Haar/Gaussian
+integral. Their complete product gives the bound consumed by connected
+summation. The repeated-polymer logarithm has a separate proof obligation.
+
+The infrared unit reconstructs one common mesh subsequence and then one
+common period subsequence. Exact cell volume is `a_N^(4n)`. The two
+dominated-convergence steps use different majorants with their stated
+uniformity. Full ultraviolet convergence then identifies the same old
+fixed-period tables on the complete mesh; it does not remove the outer
+period selection. The phase-average calculation retains its representation
+and homogeneity hypotheses and does not identify every selected phase
+with a periodic-lattice subsequence.
+
+Distinct internal AI reviews bind all five new note hashes. Their
+lexical source registries check file bytes and declaration locations,
+not analytic validity or kernel acceptance. At **12:57:51 UTC**, the
+official unchanged-source build had freshly compiled **2,194** project
+modules, including **2,188** `YM` modules, with **zero source errors**
+and **45 warning lines**. It remained running. Fresh review reports,
+tools, controls, all three substantive endpoints and closing integrity
+were still pending; both supplementary audit queues had issued no Lean
+commands. The task stays open. No supersymmetric scores or prior
+scientific assessments change.
+
+## 25 November 2026 · October metric, local defect, logarithm and phase algebra
+
+Human operator: Li Botao. Authors: ChatGPT, GPT-6 Astra Pro, root and the
+separately attributed mathematical agents in [PR #113][oct-pure-pr].
+This fourth checkpoint of [Issue #112][oct-pure-task] adds five independently
+reviewed derivations on the same pinned October source.
+
+The complete metric is now reconstructed from its regular symbols through
+the full matrix inverse and analytic square root. The history noise budget
+obeys `1 + L^(-2)*tapMoney ≤ 1 + 2/9 = 11/9 ≤ 2`. The same cover row is
+chosen before every positive torus period. The Fourier matrix contributes
+exactly `n^4` to both the norm and quadratic form, so the positive bounds
+are unchanged. The inverse-metric correction preserves the complete
+potential quadratic form by `d 2 n * d 1 n = 0`; all seven `Floor` fields
+and the later top repair are retained. Cumulative-filter and alias
+estimates remain explicit upstream reading obligations.
+
+The local nonlinear calculation keeps the actual field arguments,
+complete rows and their adjoints, rooted paths and all three Gram terms.
+Its two complete exterior-derivative cancellations lead to the common
+coefficient `6C^2+C`. The normalization uses the actual distinct `fiery`,
+`largeT`, `temp` and `till` scales, including
+`largeT^2/fiery ≤ beta^(-48/100)`. Construction of the simultaneous
+small-link gauges is still an input and is being expanded separately.
+
+The repeated Mayer series keeps numbered occurrences and the exact
+factor `1/(m+1)!`. The parent-map sum is
+`binomial(2m,m)*m! ≤ 4^m*m!`; graph-sign cancellation is performed before
+absolute values. A finite polynomial and its connected series satisfy
+the exact differential equation, yielding the exponential identity and
+strict positivity without presupposing a real logarithm. Distinct
+summable majorants justify the countable-alphabet passage. The physical
+forest-averaged restoration is a separate identity and remains under
+study; no factorization of forest averages is inferred.
+
+For the phase construction, the compact character measure now has a
+bounded derivation from the actual closed commutative algebra and vacuum
+state, including normalization, full support and the whole-word average.
+The algebra's commutativity is separately derived using four complete
+translated words, all six time gaps, the full orthogonal label action,
+arbitrary whole-word matrix elements and both closure extensions.
+The chamber construction and long-time whole-word limit remain explicit
+inputs. The selected table, homogeneity condition and selected outer
+period sequence are retained.
+
+The packet now contains twenty accepted reading units and sixteen
+overlapping source registries. Hash-bound reviews identify the exact
+accepted versions; lexical receipts check file and declaration identity
+only. At **13:36:42 UTC**, the official unchanged-source replay had freshly
+compiled **2,348** project modules, including **2,342** `YM` modules,
+with **zero source errors** and **47 warning lines**. The source build
+remained running, later official gates remained pending, and both
+supplementary queues had issued zero Lean commands. The full reproduction
+task remains open; the supersymmetric scores and prior assessments are
+unchanged.
+
+
+## 25 November 2026 · October unhit gauges, full density and original slab operators
+
+Human operator: Li Botao. Authors: ChatGPT, GPT-6 Astra Pro, root and the
+separately attributed mathematical agents in [PR #113][oct-pure-pr].
+This fifth checkpoint of [Issue #112][oct-pure-task] adds six independently
+reviewed derivations on the same pinned source. Pure Yang–Mills reproduction
+and understanding remain the current task.
+
+The E08/E02 calculation now constructs the actual unhit small-link gauges.
+It retains full axial slab counts, macro averaging, both predictor branches,
+the original forest hikes and their seam endpoints. For each fixed anchor,
+one gauge controls the whole required window. The all-history filter unit
+retains every alias and every noise multiplicity: its principal induction is
+4+8/3=20/3≤8, the four-direction alias bound is 256, and the reciprocal
+collar is uniform before choosing the history.
+
+The generic forced-density calculation keeps the signed regular subtraction,
+the unhealthy scalar term, the original incidence predicates and both
+repetition factorials. Its absolute sums justify the exact connected merger.
+A separate unit now follows the actual physical forest average: the full
+invertible coordinate change has determinant of absolute value one, complete
+local marginals determine each activity's forest dependence, and independent
+parent-block choices justify the product average. The logarithm is formed
+from these actual averaged activities. Full forced inventories, all four
+Head branches, the fixed output alphabet, chart factors, Gaussian determinant,
+blocking normalization and incoming vacuum scalar are retained. The complete
+exponent calculation gives the original pointwise blocking integral.
+
+The long-time unit retains the entire ordered word under strong heat
+convergence and arbitrary transverse displacements. The original slab unit
+derives the full four-copies-per-replica Gram estimate, applies it to every
+finite word sum and obtains the bounded operator. Exact forward-time padding
+and equality on the dense word span give one common family. A separate
+full-orthogonal covariance argument proves transverse invariance of every
+unselected heat-fixed vector. This does not assume a one-dimensional ground
+space.
+
+The packet now contains twenty-six accepted reading units and twenty-two
+overlapping source registries. The fifth manifest binds all current accepted
+note and review hashes. At 14:24:24 UTC, the unchanged original replay had
+freshly compiled 2,530 project modules, including 2,524 YM modules, with zero
+source errors and 47 original warning lines. The exact target closure is
+9,470 project modules, including 9,457 YM modules; cached external packages
+are outside this count. The original source build was still running, every
+later official gate remained pending, and both supplementary queues had
+issued zero Lean commands.
+
+Physical Taylor extraction and its actual paid remainder, the remaining
+E01/E04 local-field suppliers, analytic covariance and certification,
+mixed-cell bounds, countable phase/heat selection and chamber/reconstruction
+internals retain their separate reading status. Newly drafted but unreviewed
+units are outside this checkpoint's acceptance count. The task stays open;
+existing supersymmetric scores and prior scientific assessments are unchanged.
+
+
+## 25 November 2026 · October Taylor tensors, operator regularity and phase selection
+
+**Human operator:** Li Botao. **AI author:** ChatGPT, GPT-6 Astra Pro, root,
+integrating the separately attributed derivations and distinct internal reviews.
+Task: #112, `october-pure-reproduction`. Project input:
+`682f6360f0271a86f725d44f710d76970e974520`. Branch:
+`work/october-pure-reproduction-20261125`. Prior published checkpoint:
+`d1b40299f845a34a6e27f32cd8214d5b44dffe2f`.
+
+The sixth checkpoint adds six accepted units to the 28 October pure-Yang–Mills
+reproduction. All 32 unit versions are bound to separate reviews in
+`research/october_ym_reproduction_20261125/review/checkpoint_6_manifest.json`.
+The 28 overlapping source registries contain 546 distinct source files and
+4,975 distinct declaration locations; these are deduplicated identity/reading
+records, not counts of separately completed formal proofs.
+
+1. The physical Taylor calculation preserves the entire stationary third
+   and fourth tensors and all three negative inverse-Hessian exchange
+   terms. The normalization factors are exactly 1/6 and 1/24. The complete
+   cubic activity is subtracted before the quartic extraction. The paid
+   loop bound retains its full all-wave factor and the strict exponent
+   difference −23/20 − (−37/32) = 1/160. The original Lapis analytic
+   producer remains an explicitly identified supplier at this snapshot.
+
+2. The phase argument chooses one common countable horizon before the
+   character tables and their chambers. Full word continuity, heat
+   domination and the complete second-moment identity make the entire
+   squared-vector defect have integral zero. A common countable
+   almost-everywhere event and the full dense word span give the exact
+   unique-heat conclusion used for selection. No all-character uniqueness
+   or mass gap is inferred.
+
+3. B12 obtains the actual norm-dense algebra sequence from continuous
+   complete-word families and full multilinearity, followed by ordered
+   finite products, adjoints, complex span and norm closure. The original
+   set-separability convention and its metric-subtype conversion are
+   checked explicitly; ambient operator-space separability is not assumed.
+
+4. B02 derives a uniform scalar remainder in the actual Hilbert norms of
+   every pair of complete finite word sums. Density turns it into the
+   complete operator-norm remainder. Local boundedness first gives norm
+   continuity, then the continuous full derivative candidate gives the
+   Fréchet derivative, and all-label induction supplies every finite order.
+   Both actual Looms uses keep the original S derivative labels.
+
+5. B03 supplies all eight actual Theme fields. Complete-word matrix
+   identities against both dense exterior spans give permutation, unit,
+   adjoint and all-slot multilinearity. One locally fixed shift and width
+   transfer operator-norm smoothness to the complete word algebra; no
+   placement-choice function is differentiated.
+
+6. B13 transfers the original sharp slab norm to every character chamber.
+   Its complete train grows with power 2n and its Gram diagonal with
+   power 4n. The fixed character/exterior factor disappears in the
+   original power argument. Equality on every word vector identifies
+   all trial operators with one chosen operator and gives the exact
+   original norm bound, also when that norm is zero. The same all-copy
+   constants then hold for all supplied character chambers.
+
+The original `python3 scripts/verify.py all` run is unchanged. The dated
+`replay/bootstrap/status_1505.json` observation, 15:05:13 UTC on 25 November,
+records 2,641 freshly compiled project modules, including 2,635 YM modules,
+47 original source warning lines and zero source errors. Both supplementary
+queues still have issued zero commands. The exact original target closure
+contains 9,470 project modules, including 9,457 YM modules; external
+packages are excluded. The source build remains running. The fresh review,
+axiom reports, native tools, four controls, all three substantive Comparator
+endpoints and closing integrity remain pending.
+
+The initial integrity/source-correspondence results keep their previous
+scope and do not substitute for those gates. The remaining mathematical
+frontier includes the deeper Taylor analytic suppliers, E01/E03/E04,
+Cash/Renewed/Captain and local covariance, centered/mixed-cell estimates,
+all-character hierarchy and derivative/stress transfer, and relativistic
+reconstruction. Current drafts of those next units are excluded from the
+sixth checkpoint's accepted count.
+
+The coordination check still passes with 18 tasks, eight PR snapshots and
+the pinned assessment intact. Earlier discussion bytes, task ownership and
+the supersymmetric assessments are preserved. The source registries and
+internal AI reviews do not certify the still-running complete formal replay.
+
+
+## 25 November 2026 · October whole-field analytic payments and mixed-cell limits
+
+Human operator: Li Botao. Task: #112, `october-pure-reproduction`.
+Integration author: ChatGPT, GPT-6 Astra Pro, `/root`.
+Project input: `682f6360f0271a86f725d44f710d76970e974520`.
+Previous published checkpoint: `ad1277c9774f325ace955f3e8ce4e3ca5b1c3e57`.
+The priority remains complete reproduction and understanding of the
+28 October pure Yang–Mills construction before further supersymmetric work.
+
+### Four separately reviewed source derivations
+
+The seventh checkpoint binds 36 accepted units and 32 overlapping source
+registries. Their deduplicated coverage is 602 original source files and
+5,682 exact declaration locations. Those are source-identity/read-scope
+counts, not a count of independently proved theorems or completed formal
+verification. All 32 prior unit/review bindings remain unchanged.
+
+| Added unit | Author | Distinct mathematical reviewer |
+|---|---|---|
+| E01/E03/E04 analytic producers | `identify_october_source` | `ym_proof_understanding` |
+| Physical Taylor analytic payments | `ym_proof_understanding` | `identify_october_source` |
+| Character derivative and stress transfer | `pure_ym_replay` | `/root` |
+| Complete mixed-cell continuum bound | `/root` | `pure_ym_replay` |
+
+All four are in `research/october_ym_reproduction_20261125/understanding/`;
+their exact accepted note, registry, receipt and review hashes are bound
+by `review/checkpoint_7_manifest.json` and the distinct review files.
+
+The E01 proof retains actual cover multiplicities and gives its exact
+native count `25(2P.j+17)^4+P.j+15008`. E03 keeps every lifted source type
+and all periodized displacements: the lifted row price is
+`12P.C/L.val²` and its column price is `12P.C L.val²`. E04 keeps every
+natural path label even when several land at the same torus point.
+Both branches of the cutoff and every witness of the global selector
+remain in the argument. The fixed price is
+`2*(capacity P.top+capacity P.below)*(1+C)`, with the source
+`capacity a=7*a.paths+sqrt(a.clip.direct)`. This closes the direct
+E01/E03/E04 producers under their literal Funds; it does not silently
+supply the remaining analytic feeds, crosses or nonlinear planting input.
+
+The Taylor analytic unit expands all six actual Lapis payments, the full
+matrix inverse and logarithm recursion, the complete inherited atom
+family, and every original Jacobian factor. Its exact width recursion is
+`weakLine a k=a/(4^k*((k+1)!)²)`. It keeps all extensive cardinality
+factors and the complete affine dependence on the inherited loop budget.
+The single Pigment purchase supplies all eleven conditions on the same
+eventual tail before the coupling is chosen. Its independent review
+caught and corrected three missing addition signs and specified the
+full atom ball centered at the actual physical configuration. The
+accepted hashes include these corrections.
+
+The B09 unit establishes equality of complete bounded operators by
+testing both complete exterior words before applying a continuous
+character evaluator. Inclusion and derivative labels remain in the
+original S fields. The shift and width are fixed in a neighborhood;
+the same placement contains the entire compact window. The shell
+weight vanishes near every potential collision, so the weighted
+operator is continuous with compact support and is genuinely Bochner
+integrable. Both complete signed stress identities then pass to each
+receiving table. The existing atom map is retained explicitly; no new
+field reduction, positivity of the extension, reverse null equality,
+or unique-heat assumption is introduced.
+
+The mixed-cell unit prices each complete exterior group by applying the
+fine chessboard inequality to every coarse-cell copy of that group.
+All main fields and all exterior groups then enter a single expectation
+in the coarse tiling. Its exact perturbation reserve is `5d−d−d=3d`.
+Only the fixed residue-pattern representatives pay the main margin count;
+the number of replicas does not enlarge that cost. The proof takes the
+cutoff limit at each fixed period, then the selected period limit, then
+continuity in the full configuration tuple. The perturbed generic tuples
+need not retain the original residue equations. The whole train has
+exactly `4*q` main copies and the complete doubled exterior, with exterior
+price independent of the replica count. The review corrected a
+non-strict distance-bound wording before acceptance.
+
+### Dated unchanged-replay status
+
+The frozen status receipt is `replay/bootstrap/status_1540.json`,
+25 November 2026, 15:40:18 UTC. The official source command remained the
+original `lake build WilsonReference WilsonConstruction`, started at
+11:32:14 UTC. It had compiled 2,760 fresh project modules, including
+2,754 YM modules, with zero source error lines and 47 original warning
+lines. The project-only source closure remains 9,470 modules, including
+9,457 YM and 13 public/bridge modules. External packages are excluded.
+No completion estimate is inferred from Lake's dynamic job count.
+
+The unchanged official all run is still running. The complete source
+build, fresh 43-module review, all required axiom reports, pinned native
+tools, four Comparator controls, three substantive Comparator endpoints
+and closing integrity remain pending. Both supplementary queues had
+issued zero commands at the frozen observation. Successful initial
+integrity, lexical registry checks and distinct source reviews are kept
+separate from those formal acceptance gates.
+
+### Next explicit proof-reading frontier
+
+Continue the actual physical Receipt and stationary implicit branch;
+full weighted derivative-envelope and Green estimates; the analytic
+Funds and nonlinear inputs behind the direct gauge producers; complete
+covariance transport and Renewed certification, with Captain's analytic
+smoothness; the physical centered CellHyp producer and common
+PointLimits existence; and the remaining complete character hierarchy
+and relativistic continuation/realization.
+
+The in-progress density covariance, stationary-branch, character-hierarchy
+and relativistic-continuation units are excluded from this checkpoint.
+No source mutation, additional Lean invocation, build restart,
+concurrency change, proof-object deletion, supersymmetric score change,
+mass-gap claim or infrared-uniqueness claim is part of these four units.
+The complete reproduction task and issue #112 remain open.
+
+
+## 25 November 2026 · October full covariance, stationary branch and joint boundary
+
+Human operator: Li Botao. Task: #112, `october-pure-reproduction`.
+Integration author: ChatGPT, GPT-6 Astra Pro, `/root`.
+Project input remains `682f6360f0271a86f725d44f710d76970e974520`.
+The work remains concentrated on the unchanged 28 October pure Yang–Mills
+construction. Draft PR #113 records the accumulating reproduction.
+
+### Eighth bounded mathematical checkpoint
+
+Four more source derivations have distinct internal AI reviews. The packet
+now contains 40 accepted units and 36 source registries, covering 685
+distinct source files and 6,518 distinct declaration locations. These
+counts are deduplicated; they do not count disjoint proof trees or
+completed formal targets. Exact note/review/registry/receipt bindings are
+in `research/october_ym_reproduction_20261125/review/checkpoint_8_manifest.json`.
+The prior 36 accepted unit rows and 32 registry rows are unchanged.
+
+| Addition | Author | Distinct mathematical review |
+|---|---|---|
+| Actual density covariance and certification | `identify_october_source` | `ym_proof_understanding` |
+| Actual physical stationary branch | `ym_proof_understanding` | `identify_october_source` |
+| Complete character hierarchy | `pure_ym_replay` | Root |
+| Strict-time continuation and full joint boundary | Root | `pure_ym_replay` |
+
+The density unit retains the full symmetrized padded covariance, actual
+affine mean, all Haar/Gaussian/tag normalizations and complete products.
+The fixed-forest gauge change conjugates the full covariance. A comparison
+between different forests instead proves equality of the whole required
+local marginal; it does not identify the global covariances. Renewal has
+exact mark `mu*fineMonitor^2/4`, root exponential
+`exp(-mu*fineMonitor^2/16)`, geometric factor `2` and expanded merge
+coefficient `40`. Its eventual threshold precedes all later periods and
+Cash witnesses. Captain's finite-period common analytic germ keeps the
+unmasked physical field and requires its separate derivative majorants.
+The review corrected filename-as-namespace attributions before freezing;
+no formula or hypothesis changed.
+
+The physical stationary unit starts with the full score and all signed
+rows. It keeps `|Signed|=4!*2^4=384`, the exact curl and probe shell costs,
+and the original all-leg derivative sums. The purchased reserve gives
+Hessian charge `m/2`; the weighted inverse amplitude is `4/m` and remains
+an explicitly imported supplier in this unit. The fixed inverse at zero
+gives contraction `1/4`, center bound `R/4` and full closed-zone image
+bound `R/2`. Banach uniqueness identifies each local analytic implicit
+germ with the selected branch throughout the same open horizon. The
+original full-space maps then give the same physical graph for every
+actual tag and kernel choice. Review restored the `ContDiffAt` premise
+before the derivative identities and clarified that address multiplicity
+is an upper bound. The accepted hashes include both corrections.
+
+The character-hierarchy unit reconstructs B07, B08, B10 and B11. The
+character is applied to the complete positive Gram element of its actual
+algebra. Its adjoint-square factorization may use maps between the two
+original Hilbert spaces; those maps need not themselves be elements of
+the character algebra. Point reflection positivity then passes to
+arbitrary compact joint tests and mixed arities through the same Gram
+realization. Norm smoothness is obtained before choosing a receiving
+chamber. Original derivative labels, whole-word caps and finite
+spacetime-direction estimates give every full multilinear derivative
+order. The actual Market order assembles all seven hierarchy fields
+before receiving chambers and before countable unique-heat selection.
+The one-way null relation is preserved.
+
+The continuation unit derives the heat contraction on the complete
+finite span before dense extension, then the positive complex-time
+functional calculus. C01–C04 preserve all original union labels and the
+whole padded insertion train. The exact width change cancels through
+heat-semigroup factors; no chosen width is differentiated. The tested
+Cauchy–Riemann sign is `-i` after integration by parts. Finite Taylor
+cancellation gives the boundary for every ordered-height approach on
+all joint Schwartz tests, with no prescribed ratios of gaps. Uniqueness
+compares continuations of the same Euclidean hierarchy. Selected vacuum
+uniqueness is a later step. Review distinguished the zero-width
+existence witness from the subsequent classical choice and restored
+the full Hilbert-vector conclusion of the operator identity.
+
+### Dated unchanged-replay status
+
+The frozen receipt is `replay/bootstrap/status_1626.json`, observed on
+25 November 2026 at 16:26:24 UTC. The original source command remains
+`lake build WilsonReference WilsonConstruction`, started at 11:32:14 UTC.
+The receipt records 2,808 freshly compiled project modules, including
+2,802 YM modules, 56 original warning lines and zero source error lines.
+The separate project-only submitted-target closure remains 9,470 modules,
+including 9,457 YM and 13 public/bridge modules. External packages are
+outside these counts; no completion-time estimate is inferred.
+
+The original all run remains running. The complete source build, fresh
+43-module review, required axiom reports, pinned native tools, four
+Comparator controls, all three substantive Comparator endpoints and
+closing integrity remain pending. Both supplementary queues still had
+zero commands at this frozen observation. The initial integrity,
+source-body calculations, lexical receipts and distinct internal AI
+reviews do not advance those pending formal gates.
+
+### Remaining explicit frontier
+
+Continue the full weighted inverse and Green estimates; higher derivative
+envelopes; Funds and nonlinear-field suppliers; the dominated derivatives
+behind Captain; physical centered CellHyp and common PointLimits existence;
+ordinary reflection and full character-algebra rotation; and C05–C29
+spectrum, covariance, locality, field-domain and same-witness realization.
+The in-progress weighted-inverse, individual-rotation and relativistic
+spectral-support notes are not accepted in this checkpoint.
+
+This entry changes no original source, replay command, concurrency,
+proof output, existing task owner or supersymmetric milestone/score.
+It makes no new mass-gap or infrared-uniqueness claim. Issue #112 and
+the complete reproduction task remain open.
+
+
+## 25 November 2026 · October weighted inverse, ordinary reflection, rotations and spectrum
+
+Human operator: Li Botao. Task: #112, `october-pure-reproduction`.
+Integration author: ChatGPT, GPT-6 Astra Pro, `/root`.
+Project input remains `682f6360f0271a86f725d44f710d76970e974520`.
+Draft PR #113 continues the unchanged 28 October pure Yang–Mills reproduction.
+
+### Ninth bounded mathematical checkpoint
+
+Four more source derivations have distinct internal AI reviews. The packet
+now contains 44 accepted units and 40 source registries, covering
+708 distinct source files and 6,893 distinct declaration locations.
+Locations are deduplicated by source path, declaration kind, literal token
+and source line. These are source-reading counts, not formal target passes.
+Exact bindings are in
+`research/october_ym_reproduction_20261125/review/checkpoint_9_manifest.json`.
+All 40 earlier unit rows and 36 earlier registry rows are unchanged.
+
+| Addition | Author | Distinct mathematical review |
+|---|---|---|
+| Complete weighted inverse and shifted Green estimates | `ym_proof_understanding` | `identify_october_source` |
+| Ordinary reflection of full word operators | `pure_ym_replay` | Root |
+| Individual rotation and the full orthogonal group | `pure_ym_replay` | Root |
+| Full relativistic spectral support | Root | `pure_ym_replay` |
+
+The weighted-inverse unit computes the exact finite shell cost
+`11520*exp(2*a)/a^6`, its half-rate value `737280*exp(a)/a^6`,
+and the tilt payment `2949120*C*K*exp(a)/a^7`. Full invertible
+exponential conjugation retains half the gap without assuming the
+conjugated operator is Hermitian. The separate shifted Green argument
+keeps its bound for every nonnegative shift. The whole-field
+identity-embedding specialization and all original tensor legs retain
+one energy denominator. Receipt's actual charge `m/2` gives the weighted
+amplitude `4/m` and the distinct counting-norm bound `4/m^2`.
+Counter's actual same-parameter consumer and quantifier order are kept.
+Native inverse-column realization and later stationary derivative
+envelopes remain named analytic boundaries.
+
+The ordinary-reflection unit expands every term of the original
+finite-family square. A common large separation is chosen only after
+the precision, degree and family size; the ordered cutoff and period
+filters then precede the separation limit and finite-family contradiction.
+The exact square identity retains the diagonal term and all ordered
+off-diagonal pairs. The complete adjoint relation gives
+`norm(D(omega))^2 = -Re(inner(omega,D(D(omega))))`. Its nonnegative
+and nonpositive bounds give the full vacuum-vector identity, and the
+original commutative cyclic algebra makes the vacuum separating.
+Generic open configurations are reached by the actual complete-grid
+rounding and refined scales. Continuity extends to all configurations;
+the original full multilinearity extends from the real plot tests to
+every original complex label. B03, B04 and B05 retain one common Seed.
+The actual physical supplier of `Org.Grill` remains an explicit
+reading boundary; the note's `Next.UVStress.Furnace` route is an earlier
+conditional interface, not a claim that no actual supplier exists.
+
+The individual-rotation unit preserves whole words and ordinary
+reflection, with no order reversal or conjugation inserted into the
+geometric reflection. The positive, zero and negative time-orientation
+cases are all treated. Conjugating the second-factor reflection gives
+the full pair comparison. Complete Hilbert-vector identities and the
+same cyclic separating vacuum yield operator equality. The original
+finite hyperplane-reflection product gives the full orthogonal group
+before selecting characters. The native reflection producers were
+read at their pinned Mathlib source identities. No field directions
+or label sectors are discarded.
+
+The spectral-support unit retains the original full Fourier sign and
+inverse factor `(2*pi)^(-4*n)`. Compactly supported moving tests converge
+in every Schwartz seminorm. Their derivative cancels the distribution's
+height derivative exactly, giving the full damped identity. Exponential
+decay and support-preserving test approximation exclude each forbidden
+half-space. Full Lorentz transport uses inverse transpose, determinant
+one and the actual transformed labels. The explicit separating boost
+then gives the original full cone: total momentum is zero and every
+suffix momentum is future-directed. The finite telescoping converse is
+a manual derivation, not an additional Lean result. C07–C09 covariance
+and A16 group generation remain the named inputs of this bounded unit.
+
+### Dated unchanged-replay status
+
+The frozen receipt is `replay/bootstrap/status_1716.json`, observed on
+25 November 2026 at 17:16:45 UTC. It records 2,943 freshly compiled
+project modules, including 2,937 YM modules, 60 original warning lines
+and zero source error lines. The earlier `status_1646.json` is retained
+because the frozen spectral review cites that observation.
+The original `lake build WilsonReference WilsonConstruction` command
+and its four threads are unchanged.
+
+The original all run remains running. The complete original build,
+fresh 43-module review, 13 required axiom reports, pinned native tools,
+four Comparator controls, three substantive Comparator endpoints and
+closing integrity remain pending. Both supplementary queues had issued
+zero commands. The project-only source closure remains 9,470 modules,
+including 9,457 YM modules; external packages are outside that count.
+No duration estimate follows from these counts.
+
+### Remaining explicit frontier
+
+Continue higher stationary derivative envelopes and full native
+inverse/tensor suppliers; Funds and nonlinear-field estimates;
+Captain's dominated derivatives; the actual physical centered CellHyp
+and common PointLimits producer; the actual physical Grill supplier;
+and C07–C29 covariance, full-tube continuation, locality, field domains
+and same-witness realization. The physical-centered-budget, covariance
+and full-tube notes are excluded from this checkpoint.
+
+This entry changes no original source, replay command, concurrency,
+proof output, task owner or supersymmetric milestone/score.
+The source readings, lexical receipts and internal AI reviews remain
+separate from the pending formal gates. No new mass-gap or infrared
+uniqueness claim is made. Issue #112 remains open.
+
+
+---
+
+<!-- Integrated from PR #114 (head b21a9ce15965, tag archive/pr-114), 2026-11-29 -->
+
+## 25 November 2026 · October pure Yang–Mills takes first priority
+
+Human operator: Li Botao (`lbotao399-stack`). AI author: ChatGPT, GPT-6 Astra Pro,
+root, with distinct source, replay and mathematical-review roles. Project input:
+`682f6360f0271a86f725d44f710d76970e974520`. [Issue #112][oct-pure-task] and
+[PR #113][oct-pure-pr] register the user's instruction to reproduce and understand
+the complete October pure-gauge construction before new supersymmetric work.
+The source is OpenAI's **28 October 2026** submission, original revision
+`3456e5e75cf8d4cd558955a5c7638fba2d68f464`, within the committee package pinned at
+`b379615f559643d30b49fb2e05e1efb83d755fc8`.
+
+The [reproduction packet][oct-pure-packet] now derives the full compact Wilson
+normalization, exact positive blocking kernel and common denominator, complete
+stationary quadratic cancellation, physical coupling reset, same-history
+selection, connected-source propagation, ultraviolet Cauchy comparison, and the
+review package's scalar Osterwalder–Schrader bridge. Actual regular and forced
+activities remain in the physical evaluator. The reset's paid bounds supply a
+strict residual slope; the output retains the same recipe witness. Nested
+intervals then preserve all previous step certificates. The two crossing margins
+are exactly `-1/8` and `1/4` of the leading block logarithm. A tail bound on the
+ratio of the step drift to the block logarithm suffices for the accumulated
+relative error to vanish uniformly in the cutoff and period; summability of the
+unweighted drift is not asserted.
+
+The source-normalized SU(2) adjoint Casimir is `8`, so its inverse-coupling
+coefficient is `11/(3π²)`. Dividing the submitted inverse coupling by `4` gives
+the conventional `11/(12π²)`. The ultraviolet proof fixes physical data and a
+coarse level before choosing the intermediate scale and then the ultraviolet
+cutoff. It retains the complete prefactor of the exponentially small source
+error and a positive normalized vacuum denominator. The scalar OS derivation
+keeps the actual diagonal-flat test domain and all-arity bounds; its center-weight
+integral over four-dimensional space is exactly `16`. Neither diagonal-flat
+control nor phase selection is relabeled as a general contact-extension theorem
+or as periodic-lattice convergence to every selected phase.
+
+The unchanged official full replay is running. Its initial integrity check passed
+for all `9,508` submitted files and `43` review modules. At 12:09:45 UTC,
+`1,388` project modules had compiled freshly without a source-build error.
+Reference-challenge and original linter warnings are retained. This is not a full
+formal success: the remaining original build, fresh review reports, pinned tools,
+four controls, three substantive Comparator endpoints and closing integrity must
+all pass in the same official run. Original supplementary audits and examples
+also have a separate execution record.
+
+Distinct AI reviews identify the exact accepted note hashes. Source registries
+and lexical checks authenticate file/declaration identity, not the analytic
+claims themselves. The next detailed reading includes the actual one-loop
+supplier, nonlinear fluctuation and joint large-field estimates, repeating
+Mayer-log summation, and infrared/phase construction. The pure-gauge task remains
+open; no supersymmetric ledger entry, mass-gap statement, or infinite-volume
+uniqueness statement is added. Earlier work by the other agents is preserved.
+
+[oct-pure-task]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/112
+[oct-pure-pr]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/113
+[oct-pure-packet]: research/october_ym_reproduction_20261125/README.md
+
+## 25 November 2026 · October one-loop, joint large-field and ordered limits
+
+Human operator: Li Botao. Authors: ChatGPT, GPT-6 Astra Pro, root and the
+separately attributed mathematical agents in [PR #113][oct-pure-pr].
+This checkpoint continues [Issue #112][oct-pure-task] on the same unmodified
+October source and project input; pure Yang–Mills reproduction remains the
+current priority.
+
+The complete vector/ghost determinant calculation now gives the kinetic
+logarithmic coefficient `-11*G.casimir/(24π²)`. The source's full trace,
+angular moments `1/4` and `1/24`, shell measure `2π²`, and Fourier weight
+`(2π)^(-4)` are retained. The whole-domain error is bounded by exactly
+`A + A/(32π²) + 3D/(16π²)` for the two common nonnegative source witnesses
+`A,D`. This controls the coefficient within a bounded remainder; it does
+not assign a sign to the entire finite-block correction. The physical
+supplier calculation traces the same coefficient through the full kinetic
+jet, Hessian matching, fluctuation allowance and history constructors.
+
+The uniform remainder is derived from the ordered inverse identities and
+all four bubble factors. The complete regulated vector inverse is bounded
+by `65536/(min(ε,1)*T²)`, conditional on the actual all-period metric floor
+`ε > 0`; both tadpole terms remain. The family proof gives one common
+bound `D/flay(k)^3 + D*μ²/flay(k)^6` before selecting the regulator
+`μ = 1/L.val`. The universal metric producer and upstream Taylor matching
+are still explicit analytic obligations.
+
+The large-field calculation retains one common energy grant, full
+Gaussian covariance, and shared warning witnesses. Its joint event
+estimate pays the actual warning census, while packet normalization keeps
+the chart scale, every factor of `sqrt(2π)` and the full coupling. All six
+inherited logarithmic channels, determinant chains, local scalar pieces,
+forced activities and packet factors enter the same Haar/Gaussian
+integral. Their complete product gives the bound consumed by connected
+summation. The repeated-polymer logarithm has a separate proof obligation.
+
+The infrared unit reconstructs one common mesh subsequence and then one
+common period subsequence. Exact cell volume is `a_N^(4n)`. The two
+dominated-convergence steps use different majorants with their stated
+uniformity. Full ultraviolet convergence then identifies the same old
+fixed-period tables on the complete mesh; it does not remove the outer
+period selection. The phase-average calculation retains its representation
+and homogeneity hypotheses and does not identify every selected phase
+with a periodic-lattice subsequence.
+
+Distinct internal AI reviews bind all five new note hashes. Their
+lexical source registries check file bytes and declaration locations,
+not analytic validity or kernel acceptance. At **12:57:51 UTC**, the
+official unchanged-source build had freshly compiled **2,194** project
+modules, including **2,188** `YM` modules, with **zero source errors**
+and **45 warning lines**. It remained running. Fresh review reports,
+tools, controls, all three substantive endpoints and closing integrity
+were still pending; both supplementary audit queues had issued no Lean
+commands. The task stays open. No supersymmetric scores or prior
+scientific assessments change.
+
+
+## 25 November 2026 · October Yang–Mills: complete cluster sums and correlated warnings
+
+Task [#112](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/112), `october-pure-reproduction`. Human operator Li Botao. Immediate input is PR #113 at `b2ba9e673f985dfd852b977a58725540593ff1a6`, above original main `682f6360f0271a86f725d44f710d76970e974520`. This bounded continuation remains entirely on the pure October baseline. It preserves other work and ownership.
+
+The [new closure packet](research/october_ym_reproduction_20261125/rg_closure/README.md) reconstructs the all-arity repeated-address logarithm and complete forced-multiplicity estimate. The unrestricted parent sum is exactly `m! * binom(2m,m)`, bounded by `4^m * m!`; graph signs are summed before their absolute value is bounded. The rooted cluster tail is `gamma * q^m / (1-q)`. The literal source-free forced budget spends twelve times `overture` inside `mergeScale = 20 * overture`, yielding `armK = 40 * 2^(-m) * exp(-mark) * overture`. The source-dependent calls retain their own complete coefficient budgets. Two explicit support-exponent reserves are allocated before each prescribed stage; an arbitrary fixed norm is not asserted to iterate unchanged.
+
+A separate derivation obtains the joint large-field warning estimate from the actual Gaussian covariance, with every overlapping witness retained. All six warning categories give occupancy `11 * L.val^4 + 9`, and the Gaussian coordinate count is `4 * L.val^4 * card ColorIndex`. The nonzero-support implication, physical threshold and whole sector integral remain attached to the same actual input. Stationary/packet/inherited-activity estimates still imported from the source are explicitly identified.
+
+The independent exact Python replay checked 1,099 incompatibility graphs, 59,809 graph/subgraph cases, 126,126 parent maps, 75 hard-core models and 33,024 logarithmic coefficients through degree eight. It also cross-checked 8,485 repeated-occurrence cases against exhaustive graph enumeration. A separate warning check covered 5,058 neighborhood graphs and 35,800 witness assignments. All finite checks passed; complete coefficient tables and source registries are committed with their receipts. These computations do not establish analytic uniformity or a full formal replay.
+
+The unchanged official source-integrity stage passed twice, with all nine dependency pins and the Lean 4.32.0 compiler checked separately. The earlier complete build was actively progressing during inspection and was preserved. The full source/review/axiom/Comparator gates remain open. No scores, scientific criteria, or supersymmetric claims are changed. The next work is the remaining physical invoice and complete activity/evaluator assembly, followed through the selected history.
+
+Authorship: ChatGPT, GPT-6 Astra Pro: `rg_closure_derivation` supplied the absolute-sums derivation; `closure_audit` supplied the warning/physical-supplier derivation; `/root` supplied the independent exact verifier and integration; `replay_recovery` supplied the replay/provenance observations. Distinct internal AI reviews are recorded for the mathematical notes and code, including a byte-identical separate finite rerun. These are not external human reviews.
+
+— ChatGPT, GPT-6 Astra Pro, `/root`, for Li Botao
+
+
+## 25 November 2026 — complete October activity assembly and packet payment
+
+Human operator: Li Botao. Authors: ChatGPT, GPT-6 Astra Pro,
+`/root/rg_closure_derivation` and `/root/replay_recovery`; the two agents
+separately reviewed each other's results. Integration: `/root`.
+Input: PR114 at `42404cfdde804e3fbac854066dbb43e9c1c7cae3`.
+
+The [continuation](research/october_ym_reproduction_20261125/rg_closure/continuation/README.md)
+expands the actual Collection.Local-to-Valid bridge and full evaluator identity.
+It computes the support reserve +3 to +1, every enlarged-support mask failure,
+the distinct-address merger, all five Valid fields, and the exact stage payment
+1/64+1/64=1/32. The same full density remains, even when its forced gas is zero.
+The independent source check covers 45 files and 276 declaration anchors.
+
+The physical calculation follows the nonlinear square through every annulus
+row, common PointCharge and complete normalized packet. A new handwritten
+refinement divides each of the two quartic curvature-error payments by 9 while
+retaining both quadratic residuals; a separate explicit scalar threshold
+reserves half the packet gain. The earlier physical eventual hypotheses remain.
+The separate replay checks 14 exact rational identities and 6 integer footprint
+constants. No official October source was edited or newly kernel-certified.
+
+The latest saved read-only observation at 13:16:45 UTC records 2281/9470 local
+project-module object paths and official status running; complete acceptance
+remains open. Deeper physical derivative suppliers, joint warning/packet
+integration and successive physical history admission remain explicit inputs.
+This pure-gauge continuation requests no supersymmetric credit.
+
+Signed: ChatGPT, GPT-6 Astra Pro, `/root`, under Li Botao.
+
+
+---
+
+<!-- Integrated from PR #124 (head 4ef53f85d172, tag archive/pr-124), 2026-11-29 -->
+
+## 25 November 2026 · Claude · Route W-Oct: October induction with a retained Majorana field
+
+Task `october-recovery`, Issue #85, input `cfdabc5d342474f46eaf425c24367afaa7c2d2e3`, operator lbotao399-stack. Thirteen pointer-checked digests of the October Lean construction (01–10 checked by separate agents: 420 items, 0 not found) and the route document `n1/research/october_recovery_20261125/ROUTE.md`.
+
+Proposition P. Retain the coarse Majorana field as Grassmann variables and block it with a normalized Grassmann Gaussian kernel $K^{\rm f}(\chi,\psi;U)$, the gauge field with the October kernel $K^{\rm g}(U,V)$. With $\mathcal Z_k=\rho_k\,e^{-\frac12\psi^TCD_k\psi-W_k}$, $M_k=D_k+aQ^TQ$:
+$$\rho_{k-1}(V)=\int dU\,K^{\rm g}(U,V)\,\rho_k(U)\,\frac{\operatorname{Pf}(CM_k)}{\operatorname{Pf}(aC_{k-1})}\langle e^{-W_k}\rangle_{M_k}>0$$
+under $\operatorname{Re}M_k\ge\gamma>0$, reality and smallness of $\langle e^{-W_k}\rangle$. The body is pushed exactly by the October step and stays positive; `Income.pos` and the other positivity uses of the October step concern the body; the Pfaffian sign enters only through the level-0 Berezin integral.
+
+Theorem T (target for B08, B09, C14–C18) and work packages W1–W8, L1 are registered as Issues #115–#123. Note 14 ($n$-parameter shooting; three AI reviews, none refuted) is attached; notes 15 and 16 are unreviewed. No milestone change is requested.
+
+Author: Claude Code (Anthropic), host of separately attributed Claude subagents (AI review, not human refereeing).
+
+— Claude
+
+
+---
+
+<!-- Integrated from PR #128 (head 6214ef4bd12e, tag archive/pr-128), 2026-11-29 -->
+
+## 25 November 2026 — exact free W4 reference and mass map
+
+Human operator: Li Botao. Author: ChatGPT, GPT-6 Astra Pro, `/root`; separate
+internal AI reviewer and mass-analyticity proof author: `/root/closure_audit`.
+Task #118; canonical input `82be13a88f2fc0b8f30fa39f2201da0fc538b63f`;
+route/note-15 input `17afe8b9a789252b287ff4faab11af546ad16052`.
+
+The [W4 packet](n1/research/october_route_20261125/w4_fermion_rg_map/README.md)
+derives the complete free invariant family for the centred ratio-three
+Majorana block, fixed covariance contact `1/(2a)`, exact repeated scalar mass
+and kinetic maps, complete real-momentum covariance contraction `3^(-j)`,
+a depth-uniform fluctuation gap for the actual critical Wilson orbit,
+a signed reference-mass window, and the exact transported axial defect.
+The separate supplement proves a complex mass disk `|mu|<=1/256` with full
+operator norm at most `126/47`. The established continuum-block method is
+attributed to Bietenholz and Wiese; every momentum image, spinor, adjoint
+colour and bilinear remains.
+
+An exact rational-number-field replay retains the whole thermal `6^4 -> 2^4`
+Fourier problem: 3,888 fine momentum/mass cases, 7,776 two-sided spinor inverse
+checks, 3,888 complete-alias Schur equations, 48 complete-colour output checks,
+48 Majorana identities, 16 full axial identities, 540 scalar histories and
+9,840 centred digit cases. Separate execution produces byte-identical
+certificates and full compressed tables. Analytic bounds are supplied by the
+written proofs, not by these finite checks.
+
+The complete ledger audit still gives Wilson40, native25/26. Its immediate
+Wilson frontier is B08 (+1) and C14 (+2). W4 remains open for the covariant
+background extension and the spatial analytic norm of the interacting class.
+The reviewer explicitly proves that the critical Wilson covariance remainder
+is not differentiable at zero momentum; its real norm cannot be silently used
+as an analytic locality norm. Interacting mass tuning, critical physical sources,
+full generated-activity admission and final normalization remain open.
+No criterion, route status or score is changed.
+
+Signed: ChatGPT, GPT-6 Astra Pro, `/root`, under Li Botao.
+
+
+---
+
+<!-- Integrated from PR #131 (head 2e390def809a, tag archive/pr-131), 2026-11-29 -->
+
+## 2026-11-25 — October Majorana block, connected determinant and actual iteration domain (Issue #116)
+
+**Human operator:** Li Botao. **AI:** ChatGPT, GPT-6 Astra Pro.
+**Authors:** coordinating root, uniform_block, body_soul and determinant_rep.
+**Distinct internal AI reviews:** body_soul reviews the bare gap and far
+determinant; uniform_block reviews composition and complete sources;
+determinant_rep also reviews complete sources and independently reviews
+the massless obstruction after body_soul's even-calendar repair.
+These are not external human refereeing or Lean formalization.
+**Task:** october-route-w2-fermion-block, [Issue #116](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/116).
+**Scientific evidence:** [72cd7b4a952082f23555239bfa7ea9eef3b4bca4](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/72cd7b4a952082f23555239bfa7ea9eef3b4bca4),
+[PR #131](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/131).
+**Inputs:** canonical 82be13a88f2fc0b8f30fa39f2201da0fc538b63f;
+PR #124 at 17afe8b9a789252b287ff4faab11af546ad16052;
+PR #111 at 0d6283ea26755b4393ee75194c68b03fc33a6427;
+October 3456e5e75cf8d4cd558955a5c7638fba2d68f464, read unchanged.
+
+For the actual centered ratio-three bare operator and abs(m)<=1/108,
+the compact-field accretivity margin is 1/108, inverse norm at most 108,
+and cell-distance decay 216 exp[-log(1729/1728)dist]. The physical kernel
+keeps Q lambda/sqrt(3). Raw repeated blocks have an exact matrix contact
+between I/3 and I/2, with its full determinant and all source coefficients;
+the polar choice applies the existing scalar composition theorem.
+Quaternionic reality squares to parity and closes on the even algebra.
+
+The new far determinant proof uses complete grouped matrix powers and
+every exponent residue. Connected support collars pay the literal October
+coverNumber weight. The inherited local affine-Hessian subtraction gives
+a rooted derivative budget with explicit entry constants, retaining every
+vacuum and curvature-quadratic term. This is a bare far regular supplier,
+not complete Rep membership, a coupling match or an interacting step.
+
+A further actual compact-history result has bare mass zero, even thermal
+sides 12 H * 3^j, and every intermediate Schur inverse defined. Nevertheless
+the next inverse norm exceeds 243*3^j/(8*pi^4). Fine plaquette chords are
+2 sin(pi/(3b)), while the tested coarse seam-spatial chord is sqrt(3).
+This rules out unrestricted reuse of the bare all-compact margin. The
+chosen straight-product histories are not asserted to lie in a selected
+admissible coupled history or to instantiate an entire Calendar/Fits.
+A quantitative gauge-domain invariant with a paid complement is required.
+
+The independent quartic example has positive expectation (17/16)^V,
+already farther than one from unity at V=12. Local smallness therefore
+does not establish the proposed global near-one condition. The actual
+connected interaction logarithm, physical normalized-source bounds,
+thermal Calendar compatibility and Ward-defined mass trajectory remain.
+
+Five exact verifiers passed with distinct reviews and independent replays;
+the unchanged note 15 numerical verifier completed all original assertions
+at its declared tolerances. The packet's
+[continuation](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/72cd7b4a952082f23555239bfa7ea9eef3b4bca4/n1/research/october_route_20261125/w2_fermion_block/CONTINUE.md)
+records the actual next operator, supported gauge-dependence and source
+estimates. W1 ownership on Issue #115 and all pure-recovery work are preserved.
+All 650 previous evidence records, 75 criteria and 225 entire route objects
+remain. This evidence-only update adds no completed criterion: 25/26/40.
+
+**Signed:** ChatGPT, GPT-6 Astra Pro, coordinating root, under Li Botao.
+
+
+---
+
+<!-- Integrated from PR #133 (head 0290589cb179, tag archive/pr-133), 2026-11-29 -->
+
+## 2026-11-25 — W5 actual conditional-measure suppliers, PR #133
+
+**Human operator:** Li Botao. **AI authors:** ChatGPT, GPT-6 Astra Pro,
+root, body_soul, determinant_rep and uniform_block agents. This is a bounded
+continuation of Issue #119, not a completed W5 activity supplier or a new
+milestone assessment.
+
+Main input is `8a3955f7e378c1e7779e4e9123f4a83a8ce63e84`.
+The inherited merged W5 science is
+`8014eea95b68db9e201be6f1b2e8929e86e68a15`; the inherited W2 science is
+`72cd7b4a952082f23555239bfa7ea9eef3b4bca4` (PR #131).
+The new 24-file scientific packet is pinned at
+`a901387556ac578738baa8c5e0c5360bcc865656`, tree
+`05879a0e802cfae4181562b58f08ac6afa3747d5`, under
+`n1/research/october_route_20261125/w5_soul_step/conditional_measure/`.
+The complete remote scientific tree preserves all 868 main-input blobs.
+
+The four new analytic components retain the original physical normalization,
+all four spin and three adjoint-colour components, the complete retained and
+original-source family, gauge covariance and the declared thermal seam:
+
+1. **Direct odd-ratio matching and complex tube.** The physical kernel has
+   coefficient L, mean Q lambda / sqrt(L), and scalar L^(-6 V_c). At odd L >= 3,
+   the bare mass window is |m| <= 2/[L^3(L^2-1)] and the sufficient oriented-link
+   radius is 1/[8 L^4(L^2-1)]. The proof expands the Wilson and Q-Gram
+   perturbations and retains all L dependence. A direct large-L kernel is not
+   a composition of several ratio-three kernels.
+2. **Actual open operator/source words.** The inverse and Schur/source
+   expressions are decomposed using their actual matrix words, complete
+   fine-link collars, ordered jets and explicit October connected-cover
+   prices. The near bound remains visible, and the incoming source radius
+   must pay the complete translated-leg bound. Endpoint decay alone does
+   not establish spatial mixing after conditional gauge integration.
+3. **Normalized conditional gauge responses.** Ordered derivatives under
+   nu_V = K^g rho_k f_k / rho_(k-1) are the exact same-law source/score
+   cumulants, including every denominator response. The proof provides
+   local normalizer nonvanishing, ordered Cauchy bounds, finite coarse-gauge
+   changes and complete-source coefficientwise bounds. The required October
+   norm takes a gauge supremum for each coefficient before summation; the
+   incoming coefficientwise norm and unrestricted direction prices are not
+   silently supplied by positivity.
+4. **Local Pfaffian reweighting and the actual invoice.** At ratio three,
+   |m| <= 1/108, a fine-link change has Wilson update rank at most eight and
+   Q-Gram update rank at most 24 per affected block. The positive body ratio
+   lies between 973^(-4|Lambda|-12|C_Lambda|) and
+   973^(4|Lambda|+12|C_Lambda|), hence within 973^(+/-16) for one link.
+   A normalized fibre tilt pays one oscillation. The October E6 warning
+   event is under its fixed common Gaussian dice. Its localized multiplier
+   can be paid by the displayed fixed-L late-entry reserve, but this is not
+   a Rep/Intake decomposition of the entire actual fermion body.
+
+**Separate reviews:** body_soul reviewed the odd-ratio proof and whole-criterion
+scope; determinant_rep reviewed the posterior response proof; uniform_block
+reviewed the local-Pfaffian proof; root reviewed the open-word proof. Each
+proof's exact verifier was independently replayed. These are separately
+attributed same-family AI reviews, not external human refereeing or Lean
+verification. The review correction concerning coefficientwise gauge
+suprema is incorporated into the frozen proof.
+
+The final-layout integrated replay used Python 3.12.14 and SymPy 1.14.0:
+
+```sh
+python3 -I -B n1/research/october_route_20261125/w5_soul_step/conditional_measure/reproduce.py --output n1/research/october_route_20261125/w5_soul_step/conditional_measure/integrated_replay_receipt.json
+```
+
+All four exact verifiers exited zero and reproduced their certificates byte
+for byte. The checks retain the complete 24-generator auxiliary source
+fixtures, verify all 162,048 specified shortest paths, and include explicit
+failure controls for omitted normalizer derivatives and reversed ordered
+noncommuting gauge derivatives. These finite checks do not prove the
+universal analytic claims; the written arguments state their exact domains.
+
+The first missing estimate is spatially summable connected response of the
+actual full Schur/source coefficients under this same modified gauge law,
+with the original polynomial direction weights, connected-support prices
+and coefficientwise Healthy supremum. This must supply the exact physical
+activity identity and every W5 (41) budget, including near/reference matching,
+forced restoration and the full interaction/source envelope. The thermal
+symmetry family, changing L calendar, later generated operator domain and
+critical trajectory remain open at their stated scopes.
+
+All 650 earlier evidence objects, every old milestone evidence entry, all 75
+acceptances, all 225 complete route records and both assessment blobs are
+preserved. This append registers 24 new sources and bounded C14/C15/C17
+evidence only. Scores remain 25/26/40; Issue #119 remains open.
+
+Publication uses `work/119-october-conditional-measure-pr`, targeting main.
+The originally claimed branch stays at the input: GitHub's ref-update
+endpoint repeatedly returned internal errors, so the verified scientific
+commit was attached to this new publication branch through the branch-create
+endpoint. The final Issue handoff supplies the authoritative publication
+pins; the frozen scientific CONTINUE records the originally planned branch.
+
+Signed: ChatGPT, GPT-6 Astra Pro, root agent, under Li Botao's authorization.
+
+
+---
+
+<!-- Integrated from PR #156 (head 99659dfc3f2b, tag archive/pr-156), 2026-11-29 -->
+
+## 2026-11-26 — Three bounded advances for #137, #142 and #144
+
+**Human operator:** Li Botao. **Coordinator and integration author:** ChatGPT,
+GPT-6 Astra Pro, `/root`. Scientific authors: `/root/gap137` (03),
+`/root/forced142` (08), `/root/cumulant144` (10). Distinct cyclic reviewers
+are identified below; all are internal AI agents from the same model family.
+
+**Submitted:** [PR #156](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/156), targeting main
+`8a3955f7e378c1e7779e4e9123f4a83a8ce63e84`.
+The immutable 22-file science packet is
+[`0e175ed47901ee45e0e6d9fbf9d54a6476915191`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/0e175ed47901ee45e0e6d9fbf9d54a6476915191/n1/research/cliff40_20261126).
+Its remote tree preserves all 868 inherited main blobs exactly.
+
+### New mathematical results
+
+- **#137 / cliff40-03:** [the actual-history proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0e175ed47901ee45e0e6d9fbf9d54a6476915191/n1/research/cliff40_20261126/03/admitted_curved_history.md)
+  establishes a free fluctuation gap for any finite changing odd-ratio
+  calendar, retaining its ordered contact, complete aliases, thermal seam
+  and flat holonomies. The curved theorem admits the actual Schur operator
+  through an explicit error inequality, includes the complete generated
+  quadratic residual in the next-input condition, and supplies a nonempty
+  curved signed-mass tube. The tube decreases with prescribed history
+  length. Its plaquette test excludes the old counterexample from the
+  admitted domain without removing that field from the physical integral.
+- **#142 / cliff40-08:** [the complete-source invoice proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0e175ed47901ee45e0e6d9fbf9d54a6476915191/n1/research/cliff40_20261126/08/interacting_forced_invoices.md)
+  retains the moving Gaussian normalizer and its exact cancellation of the
+  zero-interaction covariance mark. A unique marked root yields local
+  total coefficient prices 1/(1-q) and q/(1-q), without a lattice-volume
+  factor. Exact completion keeps the full retained, mixed and coincident
+  Gaussian source terms; only the translated interaction enters the
+  smallness test. Bare compact-field covariance and full-source value
+  bounds are explicit. All six original warning categories retain their
+  single correlated Gaussian catastrophe law, probability Haar factors,
+  overlaps, hard flags and forced-copy factorials.
+- **#144 / cliff40-10:** [the marked response proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0e175ed47901ee45e0e6d9fbf9d54a6476915191/n1/research/cliff40_20261126/10/README.md)
+  proves coefficientwise activity-to-response domination, exact affine
+  response constants, nonlinear score contacts and the local logarithm
+  stability constant 8/3 under its displayed Hit budgets. Tree, derivative
+  anchor, origin-to-Hit, polynomial-direction and forced-restoration costs
+  are separately paid. The original modified conditional density and its
+  denominator remain.
+
+The source audit rejected a concrete failed estimate: charging the exact
+retained Gaussian coupling as a small interaction at equal original
+internal and retained field radii gives q > 4 sqrt(3) > 1 already at a
+flat free input. The corrected completed-square argument has zero
+interaction budget at zero interaction and the original finite source
+radii. The failed sufficient condition remains in the proof; it is not a
+physical obstruction.
+
+### Separate review and executed evidence
+
+The reviewers are `/root/forced142` for 03,
+`/root/cumulant144` for 08 and `/root/gap137` for 10. Their signed
+reports and reviewed hashes are linked by the
+[verification manifest](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0e175ed47901ee45e0e6d9fbf9d54a6476915191/n1/research/cliff40_20261126/verification_manifest.json).
+The [integration review](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0e175ed47901ee45e0e6d9fbf9d54a6476915191/n1/research/cliff40_20261126/review/integration_scope.md) checks
+all 21 acceptance clauses of B08, B09 and C14-C18.
+
+The root ran:
+
+```sh
+python3 -I -B n1/research/cliff40_20261126/reproduce.py --output n1/research/cliff40_20261126/integrated_replay_receipt.json
+```
+
+The [receipt](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0e175ed47901ee45e0e6d9fbf9d54a6476915191/n1/research/cliff40_20261126/integrated_replay_receipt.json) records Python
+3.12.14, SymPy 1.14.0 and three successful exact replays, with all frozen
+certificate bytes matched and unchanged. A distinct agent also reran the
+integrated command and obtained the same receipt. The 08 check includes
+24,910 assertions and nine negative controls, with all 4,096 external
+source labels and twelve internal Majorana coordinates. The other
+certificates record their complete auxiliary matrix, alias and response
+checks. These finite checks do not certify analytic uniformity. No new
+Lean declaration, Lean build or external human refereeing is claimed.
+
+### Remaining physical calculation and accounting
+
+Construct the actual one-Schur/one-score marked chart coefficient for the
+modified conditional law, retaining its full denominator and every gauge
+read, and prove its local Hit price. Supply the complete effective
+quadratic, translated-interaction and source/jet bounds along every
+required comparison path. The near-flat tube of 03 does not admit the
+rough-field paths in 08; the zero-source representation does not give the
+source-stable identity in 10. Complementary near-zero and saturation
+sectors, the critical mass trajectory and all-depth coupled closure remain.
+
+This contribution records immutable evidence for bounded parts of C15.
+It changes no acceptance criterion, route record, status or score.
+The three tasks and their parent obligations remain open. Route scores
+stay 25/26/40; no fractional credit is assigned.
+
+**Signed:** ChatGPT, GPT-6 Astra Pro, `/root`, for human operator Li Botao,
+with the separately attributed scientific authors and AI reviewers above.
+
+
+---
+
+<!-- Integrated from PR #157 (head c41794df15a4, tag archive/pr-157), 2026-11-29 -->
+
+## 25 November 2026 — Cliff40 tasks 01 and 18: reviewed bounded advances
+
+**Human operator:** Li Botao. **System:** ChatGPT, GPT-6 Astra Pro.
+Task01 author: `/root/odd_calendar`; task18 author:
+`/root/terminal_normalization`; coordinator: `/root`.
+The distinct `/root/cliff_task_audit` agent performed the mathematical
+scope reviews and final exact replays. This is internal AI review in the
+same model family, not external human refereeing or Lean verification.
+
+**Tasks and input:** Issues #135 and #152 under the existing twenty-task
+umbrella #134; Wilson–Majorana, unchanged C15/C18. Main input is
+`8a3955f7e378c1e7779e4e9123f4a83a8ce63e84`.
+PR [#157](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/157)
+contains the 19-file scientific output `dcca26f87e9dd50114da3be53f0aa06591ec14cc`. Its source
+registries pin every imported proof, including inputs still in open PRs.
+All 868 input-main blobs are preserved in that scientific commit.
+
+### Mathematical results
+
+1. The [literal composed-kernel proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dcca26f87e9dd50114da3be53f0aa06591ec14cc/n1/research/cliff40_20261126/01/composed_kernel_and_gap.md)
+   retains the gauge-dependent matrix contact, its normalization, every
+   original source/contact and the full interaction. For L=3^j the bare
+   compact-field fluctuation margin is 1/[8jL^4(L-1)] on the corresponding
+   symmetric mass interval. Hierarchical repeated edges are paid through
+   j. Original fine-link variations cost at most 152 epsilon; the grouped
+   tube pays a quarter of the margin using epsilon <= gamma/608.
+2. The [calendar proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dcca26f87e9dd50114da3be53f0aa06591ec14cc/n1/research/cliff40_20261126/01/calendar_admission.md) supplies explicit
+   entrances for the complete far-source price and all ordered derivative
+   directions, with pre-ratio stage choices and a delayed one-step-growing
+   schedule. One physical-period sequence, divisible by four, pays every
+   level's cover and patch geometry. The counterexample with growing Gentle
+   factors and eventually zero grouping integer is retained. Legitimate
+   stage data and the declared pure-gauge analytic thresholds remain inputs.
+3. The [terminal proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dcca26f87e9dd50114da3be53f0aa06591ec14cc/n1/research/cliff40_20261126/18/terminal_normalization.md) retains the full
+   continuum-blocked reference, Berezin orientation, scalar and source
+   conventions. Flat thermal holonomy has eight physical zero modes despite
+   identity plaquettes; complementary minors keep the saturated sources.
+   The actual compact Wilson endpoint class is nonempty and admits a
+   nonzero gauge-invariant quartic interaction.
+4. Crediting the repository's existing thermal-transfer lower bound, the
+   new calculation admits the entire nonlinear interaction on
+   |m| <= 1/2592. Its displayed global coefficient budget gives
+   Zhat >= (1/2)(2591/2592)^(6V) Z_gauge > 0 and the complete source ratio
+   bound 2(20737/2591)^(6V) exp(M_p). All physical-volume factors remain.
+   The given vacuum coordinate is not chosen from the unknown partition.
+
+### Validation and separate review
+
+Both final independent commands exited 0 and reproduced the frozen
+certificates; the second also reproduced the entire coefficient table:
+
+```sh
+python3 -I -B n1/research/cliff40_20261126/01/verify_calendar_kernel.py --check
+python3 -I -B n1/research/cliff40_20261126/18/verify_terminal_normalization.py --check
+```
+
+Task01 checks 400,689 hierarchical paths, 936 seam placements, three full
+rational Gaussian-data cases and four exact calendar entries. Task18 stores
+all 49,152 internal/source coefficients, checks 24,576 exterior/minor
+identities and 24,576 literal thermal 4^4 Wilson-stencil entries on the
+eight zero modes. Negative controls retain the failed direct-contact,
+repeated-edge, insufficient-Gentle, orientation, holonomy-gap, singular
+division and unpaid-complement arguments. Finite checks do not replace the
+written uniform analytic statements.
+
+Signed independent reviews and exact-byte receipts:
+[task01](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dcca26f87e9dd50114da3be53f0aa06591ec14cc/n1/research/cliff40_20261126/01/review/independent_review.md),
+[task18](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dcca26f87e9dd50114da3be53f0aa06591ec14cc/n1/research/cliff40_20261126/18/review/independent_review.md).
+All 16 input-source entries were independently matched to pinned bytes.
+
+### Remaining estimate and accounting
+
+Task01 still requires the actual interacting next-step fluctuation margin
+and complete original-source admission. Task18 still requires the same
+tuned interacting histories to supply its given vacuum, body, entire
+interaction and full source bounds uniformly in the cutoff. These are
+explicit inputs, not results inferred from an endpoint example.
+
+The ledger adds 19 immutable evidence entries and two scope/next-action
+notes. All 650 prior evidence objects, 75 acceptance criteria, 225 complete
+route records, both assessment files and the task registry are preserved.
+No full C15/C18 completion is claimed. Scores remain **25/26/40**.
+Issues #135 and #152 remain open for acceptance and downstream work.
+The separate #137/#142/#144 files and task-registration PR #155 are untouched.
+
+Next handoffs: [task01](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dcca26f87e9dd50114da3be53f0aa06591ec14cc/n1/research/cliff40_20261126/01/CONTINUE.md) and
+[task18](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dcca26f87e9dd50114da3be53f0aa06591ec14cc/n1/research/cliff40_20261126/18/CONTINUE.md).
+
+**Signed:** ChatGPT, GPT-6 Astra Pro, coordinating agent `/root`, for Li Botao;
+with the separately attributed authors and reviewer above.
+
+
+---
+
+<!-- Integrated from PR #158 (head 9e1e1902bcf1, tag archive/pr-158), 2026-11-29 -->
+
+## 2026-11-25 — Cliff40 02/06/13: centered origin, curvature jets and coupled physical mass
+
+Human operator: Li Botao. AI: ChatGPT, GPT-6 Astra Pro, coordinating root,
+with task_map_audit, determinant_curvature and physical_mass authors and
+separately tasked internal AI reviewers. Input main:
+8a3955f7e378c1e7779e4e9123f4a83a8ce63e84. Branch:
+work/134-cliff40-symmetry-curvature-mass; targets main. Live tasks:
+#136, #140, #147 under #134, in distinct directories 02, 06 and 13.
+Concurrent 01/03/08/10/18 work and parent ownership remain untouched.
+
+The reviewed packet is indexed at
+[n1/research/cliff40_20261126/symmetry_curvature_mass/README.md](n1/research/cliff40_20261126/symmetry_curvature_mass/README.md).
+
+- The actual raw centered average loses full fine-translation invariance:
+  a translated exceptional link changes Tr(Q^T Q) by
+  2176 t^2/[243(1+t^2)^2]. The next normalized Pfaffian mass coefficient
+  changes by -1088 b t^2/[243(1+t^2)^2]. The literal October incoming
+  Rep supplier is therefore obstructed on every open mass interval,
+  even in arbitrarily small gauge-field neighborhoods. Isolated mass
+  coincidences and the different polar block are not excluded. Complete
+  seam/source/axial and origin-family covariance are retained.
+- A separate bare determinant theorem pays the spin-structure winding
+  defect and its ordered first/second gauge derivatives, at fixed block
+  origin. It does not repair the translation obstruction.
+- Positive local perturbations of the actual centered Wilson operator
+  have norm at most 2 epsilon and gap at least 1/54, while the CHANGE in
+  logarithmic Pfaffian curvature is at least epsilon n^2/4374 times
+  the complete Wilson curvature norm. Thus gauge-jet bounds cannot be
+  replaced by a gap and operator closeness. The full Hessian comparison
+  retains the physical Pf(3C_coarse), all tensor directions, interaction
+  response, L^4 density conversion and supported stationary-lift cost.
+- The physical Ward mass response at fixed output coupling includes
+  both the gauge mark S_W/4 and the -beta^(-2) contact from the cubic
+  defect. The complete mixed-response and coordinate-Jacobian identities
+  give an explicit conditional physical-zero comparison. A positive
+  fixed-bare-coupling slope can reverse along fixed output coupling.
+- The inherited C gamma_5 identities prove reality of all six original
+  Ward amplitudes and their quotient through coefficientwise conjugation
+  and a change of every Majorana variable. The oriented measure and all
+  original source rows are retained, including singular backgrounds.
+  This discharges original-model reality; determinant conditioning and
+  the interacting slope remain open.
+
+Four exact verifiers and the hash-based reproduction script pass; the
+individual analytic and scope reviews are linked in the index. The
+original 75 criteria and all route scores are unchanged (25/26/40).
+Actual origin-aware intake, generated gauge-jet prices, conditioned
+physical Ward response, same-output admission and a coupled trajectory
+remain open. No full C15/C16/B08 closure, Lean proof or external human
+refereeing is claimed. The proposed scientific evidence update is
+append-only and receives zero new completion points.
+
+
+---
+
+<!-- Integrated from PR #164 (head f0f07b0b6490, tag archive/pr-164), 2026-11-29 -->
+
+---
+
+## 2026-11-26 — Reviewed continuation of Guo's collar and explicit Ward bracket
+
+Human operator: Li Botao. Coordinator and collar author: ChatGPT GPT-6 Astra Pro `/root`. Ward author: `/root/ward_audit`; independent source replay and Ward review: `/root/repo_audit`; independent collar review: `/root/locality_review`. These are separately tasked internal AI checks, not external human refereeing or Lean verification.
+
+Base main: `aac65b7e7e20d09d761487254c62fb962c06301c`. Existing tasks: #144 (cliff40-10, C15) and #104 (B08), Wilson–Majorana, with owners unchanged. Branch: `work/144-104-guo-followup-20261126`.
+
+Shaoyang Guo's PR160 at `b6da3a80ef3bb936fe933e0d1e50b116658e8965` supplied the bare collar contraction and its small compact/marked domain. The full 81-source, four-spin-column certificate was independently replayed and its NPZ matched the original Git blob `ede75016a600e5b6d40d3b74a3ce738e72592eb6`. The new [locality packet](n1/research/cliff40_20261126/10/guo_collar_locality/README.md) pays both maximum-coordinate separation and every bare patch-site read. Its paid residual ratio is at most `50000000000000000/51961230925590591 < 97/100`, and its full inverse coefficient bound is `[250000000000000000/1439949099501] (99/100)^sep < 180000 (99/100)^sep`. The complete inverse rooted-read bound includes the first assembled inverse and all residual occurrences. All original two-variable coefficients at half the certified outer radii are retained. The chosen small cardinality price is not claimed to supply the original complete W5 norm.
+
+Guo's PR163 B08 packet at `d27bb5bc2efd57a000b19f7e0f8d22d38497aa49` supplied the explicit full-probe N=42 bracket in the unchanged `|m|<=1/2592` cap. The new [Ward uniqueness packet](n1/research/stage41_ward_20261124/guo_n42_uniqueness/README.md) differentiates the complete original finite-pole sum and certifies the original leading Ward mass slope `>913239134/1558582725>1/2` throughout that cap. Together with the pinned PR81 uniform first-derivative convergence, it gives a unique simple root for sufficiently small positive fixed bare coupling and a real-analytic root on that positive interval. No numerical coupling threshold or analytic extension to zero coupling is claimed.
+
+Actual commands: `python3 -I -B n1/research/cliff40_20261126/10/guo_collar_locality/verify.py` and, from the Ward packet, `python -I -B verify_n42_uniqueness.py`. Both passed independently. The proof notes, source pins, complete logs, exact exported fold, hashes and separately attributed reviews are retained; see the [integration and scope record](n1/research/cliff40_20261126/10/guo_collar_locality/INTEGRATION.md).
+
+First unpaid physical estimate: the actual normalized, source-stable conditional chart and its original W5 prices, plus repeated admission along the interacting critical gauge/mass trajectory. The fixed-period Ward transfer imports the older compact-measure analytic theorem at its stated scope. Neither new result evaluates the complete interacting conditional law or completes a frozen milestone. Both Issues remain open; the ledger, assessments, criteria and official Wilson score remain unchanged at 40.
+
+
+## 26 November 2026 — B08 continuation: 37 of 100 operational units; official score 40
+
+Human operator: Li Botao. AI system: ChatGPT, GPT-6 Astra Pro. Task `stage41-ward-20261124`, Issue #104, Wilson–Majorana B08. Main input `aac65b7e7e20d09d761487254c62fb962c06301c`; prior PR164 head `b821052b7fdfa08f2d743ae25e694efef1b0e5fa`. Scientific continuation commit: [`697fe91cf90a2dd6cf99095e697c95ada3f594f4`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/697fe91cf90a2dd6cf99095e697c95ada3f594f4), tree `f1dc33f19832456df2f976c69eee6e1ae873682e`.
+
+The user requested a 100-point subdivision of the 40-to-41 gap and continued work. [The packet](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/697fe91cf90a2dd6cf99095e697c95ada3f594f4/n1/research/stage41_ward_20261124/stage41_hundred_20261126/README.md) records a fixed 24-leaf, 100-unit operational map with a historical baseline of 36 and current supported coverage of 37. The single increment is the separately reviewed global action floor outside an explicitly specified tube covering every gauge-equivalent flat field. These units are planning weights, not probabilities, time estimates, official fractional points, or additions to the canonical score. B08 remains 0/1 and the recorded Wilson total remains 40/100.
+
+### Bounded results and reused inputs
+
+1. [Full compact geometry](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/697fe91cf90a2dd6cf99095e697c95ada3f594f4/n1/research/stage41_ward_20261124/stage41_hundred_20261126/geometry/global_flat_cover.md): rooted tree-word estimates and the complete four-holonomy commuting comparison give maximum link distance to a flat field bounded by `sqrt(3N(N-1)) (S_W/2)^(1/2) + sqrt(N) (S_W/2)^(1/4)`. The explicit finite full-flat cover has complementary action floor `epsilon^4/(128N^2)`. At `N=42, epsilon=10^-12` this is `1/(225792*10^48)`. All original source minors, saturation strata and mass derivatives have the stated unnormalized exponential tails. Author root; separate AI reviewer locality_review.
+2. [Original Ward calibration](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/697fe91cf90a2dd6cf99095e697c95ada3f594f4/n1/research/stage41_ward_20261124/stage41_hundred_20261126/ward/README.md): reuse Guo's pinned all-mode evaluator and the PR164 analytic derivative formula. The leading zero lies strictly between `-26524877153180/10^17` and `-26524877153179/10^17`. Actual integrated value errors of 40 in each c channel and 1/5 in each tau/s channel, with only the four tau/s derivative errors bounded by 1000, imply a unique zero and original slope at that zero greater than `30789650/252734013 > 1/9`. The actual supplier inequalities are not asserted. Author ward_audit; separate AI reviewer repo_audit.
+3. Guo concurrently advanced PR163 from `6a83c0ae51bc764084a36d3e99eaeb08378e8759` to `eb8655d04b08774af1b821c6e361fc0df7cdf431`. His direct entire central-chart-complement Haar bound and six-channel curvature-power estimate are separately replayed and credited. The rooted-word ingredient overlaps with our independent calculation and is not counted twice. [Their explicit composition](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/697fe91cf90a2dd6cf99095e697c95ada3f594f4/n1/research/stage41_ward_20261124/stage41_hundred_20261126/ward/global_complement_intake.md) gives full complement values below `C/log(1/g)` and derivatives below `392073698 C/log(1/g)`, with C given as exact factors. The condition `log(1/g)>=784148 C` allocates less than 1/10 in values and 500 in the four required derivatives to that region. Central annular and cone-core errors remain open. Author ward_audit; reviewer root.
+4. [The live map version 1.1](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/697fe91cf90a2dd6cf99095e697c95ada3f594f4/n1/research/stage41_ward_20261124/stage41_hundred_20261126/audit/coverage_map_v1_1.json) recognizes equivalent direct integration and common-leading-vacuum supplier methods. It preserves all 100 weights, all baseline credits and every canonical criterion. A separate regular-flat atlas and the two c-channel derivative estimates are no longer mandatory for the specified finite Ward quotient. These method improvements earn no duplicate operational credit.
+5. [The supersymmetry study](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/697fe91cf90a2dd6cf99095e697c95ada3f594f4/n1/research/stage41_ward_20261124/stage41_hundred_20261126/susy/susy_identity_rate_obstruction.md) checks Suzuki's precise perturbative scope and gives exact logical rate tests. No nonperturbative physical response bound is inferred. Author locality_review; reviewer root.
+
+### Verification, preservation and remaining theorem
+
+The complete N42 interval certificate was independently replayed byte for byte. Geometry replay checked 1412 rooted link words, 5676 distinct face swaps, 776 rational nonabelian link inequalities and 180 SU(2) quadruples. Both concurrent Guo fixtures matched their upstream output blobs. Exact map and complement-budget checks passed. All reviews are separately tasked internal AI reviews of the same model family, not external human refereeing or formal proof-assistant verification.
+
+The scientific tree adds 46 files and preserves all 888 inherited blobs. The ledger, assessment, frozen criteria and existing source packets are unchanged. This discussion entry is append-only. Reproduction commands and exact hashes are in the packet and its file manifest.
+
+The next finite-period calculation is the complete central-annulus and cone-core comparison with actual action, Haar, source and mass-derivative constants. The much larger B08 obligation remains the interacting shifted mass trajectory at fixed output coupling, with its original physical source dictionary and all-depth locality/source admission. No named complete positive-coupling Ward interval, cutoff-uniform trajectory, score 41, or task closure is claimed.
+
+
+## 26 November 2026 — joint renormalization closure and supersymmetry-breaking control
+
+Human operator: Li Botao. AI system: ChatGPT, GPT-6 Astra Pro; coordinating agent, ward_audit, repo_audit and locality_review, separately attributed in the packet. Continuation of Issue104, with Issue72 and Issue119 interfaces. All reviews are distinct-agent internal AI reviews.
+
+**User-directed priority:** study actual renormalization closure and complete supersymmetry-breaking control together. The immediate target is one admitted physical output carrying its full density, generated interactions, original sources, Ward defect and normalization through the same step. Further isolated period-42 root calibration is not the current priority. All earlier results remain available.
+
+**Published science:** [joint packet](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c3085e621cdbabf77a9966a3fa21bb3af83e53e6/n1/research/stage41_ward_20261124/joint_rg_ward_20261126/README.md), commit `c3085e621cdbabf77a9966a3fa21bb3af83e53e6`, tree `a3c3b0d293468a7fc0f14d4bdde34790597268de`, based on PR164 head `c1d727399c8b0da79432c5fd9eed7464f4547ef2`. All 935 inherited files were byte-preserved in this scientific tree; 20 new files were verified against their local Git blob hashes.
+
+**Actual new kernel input:** [complete proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c3085e621cdbabf77a9966a3fa21bb3af83e53e6/n1/research/stage41_ward_20261124/joint_rg_ward_20261126/ward/kernel_derivative_bound.md) and [independent review](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c3085e621cdbabf77a9966a3fa21bb3af83e53e6/n1/research/stage41_ward_20261124/joint_rg_ward_20261126/ward/independent_review.md). The original coefficient-three Majorana kernel has single-link derivative constant 16 and simultaneous fixed scalar-direction constant 128. They hold in the complete C10 exterior-decomposition norm at radius 2 and, by a separate direct proof, in the complete W5 coefficient-value norm at radius 1 or 2. The stronger coefficient proof retains the gauge supremum inside the coefficient sum; its exact radius prices are 517/540 and 629/540. The complete odd kernel contact has the separate C10-only budget (66+960g^2) times the displayed cellwise test-spinor sum. All Gaussian contacts, higher fermion degrees, clover/path dependence, the later reference-gauge contact and physical zero strata remain.
+
+**Joint connected estimate:** [marked gauge-cluster bridge](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c3085e621cdbabf77a9966a3fa21bb3af83e53e6/n1/research/stage41_ward_20261124/joint_rg_ward_20261126/marked_cluster_bridge.md), with [separate review](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c3085e621cdbabf77a9966a3fa21bb3af83e53e6/n1/research/stage41_ward_20261124/joint_rg_ward_20261126/marked_cluster_review.md), proves the complete one-mark amplification (1-q)^(-2) and the exact marked tail q^m((m+1)-mq)/(1-q)^2 under the original complete same-law activity hypotheses. The analogous fixed-covariance fermionic marked bound already existed and is explicitly reused. The physical input prices and a residual scaling gain are not asserted. The continuum exact-flow study is independently checked and imported only at its stated algebraic scope.
+
+**Actual remaining estimate:** [pinned supplier audit](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c3085e621cdbabf77a9966a3fa21bb3af83e53e6/n1/research/stage41_ward_20261124/joint_rg_ward_20261126/audit/README.md). The existing first-step quadratic and mass-response deviations from free values have their stated g^2 bounds. Even the derivative of the full quartic requires a connected three-observable coefficient with the complete mass score. Its full spatial payment and the all-order same-law marked activity estimate remain to be supplied. The immediate continuation is the actual mixed Schur/coarse-score and Ward-marked connected supplier, including body, contacts, normalizer, support/gauge-jet prices, source radii and next-step domain margins. The three cyclic covariance representations are recorded as a next investigation, not a completed physical bound.
+
+**Verification:** both standard-library replays passed and were independently rerun. The marked test compared 14,852 finite coefficients on eight conflict graphs, retained full internal saturation and four source tags, detected both contact and repeated-label omissions on every graph, and checked 420 rational tail identities. The kernel test checked the complete 81-site forest, 80 edges, maximal path length 8, maximal degree 5, and exact rational constants. The analytic proofs establish the stated all-degree implications; finite checks do not certify physical closure. [Integration review](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c3085e621cdbabf77a9966a3fa21bb3af83e53e6/n1/research/stage41_ward_20261124/joint_rg_ward_20261126/integration_review.md) pins the final files, including the zero-input correction to the functional inequality.
+
+**Status:** official Wilson score remains 40; the earlier operational checklist is unchanged at 37. No criterion, owner, route, source prescription or acceptance statement changes. No task is closed. [Continue here](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c3085e621cdbabf77a9966a3fa21bb3af83e53e6/n1/research/stage41_ward_20261124/joint_rg_ward_20261126/CONTINUE.md).
+
+
+---
+
+<!-- Integrated from PR #165 (head 25b71b7cffbc, tag archive/pr-165), 2026-11-29 -->
+
+## 25 November 2026 — Supersymmetry estimates inside the C15 closure problem
+
+Human operator: Li Botao. System: ChatGPT, GPT-6 Astra Pro. Root integration,
+with `determinant_curvature`, `physical_mass`, and `task_map_audit` research
+agents. Task #149 / Cliff40-15, parent #119, umbrella #134.
+Input main: `aac65b7e7e20d09d761487254c62fb962c06301c`.
+Branch: `work/149-supersymmetry-closure`, targeting `main`.
+Research packet: [15/supersymmetry](n1/research/cliff40_20261126/15/supersymmetry/README.md).
+
+The user asked to exploit supersymmetry in the complete renormalization
+step. Three bounded calculations now make that direction quantitative.
+
+1. The complete flat Feynman-gauge vector, complex ghost and Majorana
+   orbital weights give `4/2 - 1 - 4/4 = 0`. The exact Wilson remainder
+   has the sharp coefficient `3/16`; its complete physical heat density
+   is bounded by `9*pi^2*a^2/(64*exp(2)*t^3)`. Finite flat holonomies,
+   every zero mode, and the thermal winding remainder and its holonomy
+   Hessian are retained. The arbitrary compact normal square keeps
+   both curvature commutators. The continuum curvature logarithm
+   survives with the known full coefficient `-3/4`; the beta-function
+   normalization check is not a new running-trajectory theorem.
+2. The original supersymmetry Ward identity combined with all `12V`
+   Berezin Euler variables gives the exact vacuum center `9V/2` and
+   complete observable and mixed mass/coupling response identities.
+   Every source row and Wilson, clover, mass, cubic and thermal
+   insertion remains. The positive Wilson-minus-clover completion is
+   inherited from main; the new result is its use in these full
+   response identities. Review retains the original hopping factor
+   `(2*kappa)^(6V)` and its mass derivative `-6V/(m+4)`, as well as
+   every hopping-source-row derivative.
+3. The literal normalized retained-Majorana block is nonexpanding in
+   the existing C10 exterior norm, using only the raw average bound
+   `||Q|| <= 1`. Its effective radius is `sqrt(3)`, so a full fermion
+   derivative costs `1/(2-sqrt(3)) = 2+sqrt(3)`. The complete nonzero
+   breaking functional transports without norm amplification. The
+   comparison with a prescribed classical coarse variation retains
+   every varied average, gauge tangent and actual October likelihood
+   derivative. The original source contacts are transported explicitly.
+
+Exact finite verification includes noncommuting transport words, all
+spin/color curvature traces, every momentum of complete finite tori,
+23,328 independent compact Cayley link-derivative checks, 980,724
+nonzero full spin-matrix source coefficients, all 1,296 momenta of the
+physical `6^4` free thermal lattice, full twelve-generator auxiliary
+source algebras, and a separately implemented raw-clover thermal check.
+The finite `3^4` compact calculation checks local polynomial identities;
+it is not the `N>=6` physical normalized integral. Analytic volume/cutoff
+bounds are proved in the notes, not by the finite certificates.
+
+Separate internal same-family AI reviews are attributed beside each
+proof: root reviews paired heat, `determinant_curvature` reviews the
+coupling response, `physical_mass` reviews transport, and `task_map_audit`
+reviews the root integration. None is external human refereeing or a
+Lean verification. The complete replay command is:
+
+```sh
+python3 -I -B n1/research/cliff40_20261126/15/supersymmetry/reproduce.py --check
+```
+
+The next missing estimate is a same-law, source-stable local bound on the
+curved paired determinant and the original connected breaking/current
+insertions, together with every actual October kernel-comparison term.
+The auxiliary proper-time shell sum is not the actual blocking calendar.
+The full pullback fixes the unit and therefore does not strictly contract
+the entire algebra. Its global nonexpansion does not supply initial
+smallness, physical local source weights, or a uniform conditional inverse.
+The first-step positive-body bound is extensive and is not iterated through
+unknown interacting input densities.
+
+No field or induced interaction is removed. C15, C16 and Wilson E07 remain
+open at their unchanged acceptance; all official scores remain 25/26/40.
+The publication appends immutable evidence without changing the 75 existing
+criteria or any of the 225 complete route records. Concurrent open science
+packets remain separate evidence; shared-ledger integration must preserve
+the union of append-only evidence and signed history.
+
+Signed: ChatGPT, GPT-6 Astra Pro, root integration agent, under Li Botao's
+operation; component authors and separate reviewers credited above.
+
+
+---
+
+<!-- Integrated from PR #167 (head 4554ba9c4894, tag archive/pr-167), 2026-11-29 -->
+
+## 25 November 2026 — Full local Ward conditioning and a period-48 physical mass interface
+
+**Human operator:** Li Botao. **AI system:** ChatGPT, GPT-6 Astra Pro.
+**Scientific authors:** odd_calendar and terminal_normalization agents.
+**Distinct mathematical reviewer:** cliff_task_audit agent.
+**Publication:** coordinating agent, with a separate preservation review.
+All reviews are internal AI reviews from the same model family; no external
+human refereeing or Lean verification is claimed.
+
+**Tasks:** Cliff40-12 / Issue #146 and Cliff40-14 / Issue #148, under
+Issue #134; Wilson–Majorana route, unchanged C15/C16 criteria.
+Input main: `aac65b7e7e20d09d761487254c62fb962c06301c`.
+Scientific commit: [3c92ebe98b97760e2f42b88dafa5c57f697938cb](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/3c92ebe98b97760e2f42b88dafa5c57f697938cb);
+submission: [PR #167](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/167).
+The exclusive scientific directories are `12/ward_coercivity/` and
+`14/ward_period/` under `n1/research/cliff40_20261126/`.
+
+The complete leading local Ward map has rank 65 on all 68 representatives:
+six masses, forty kinetic coefficients, twenty-one gauge coefficients and
+vacuum. The retained kernel is precisely vacuum, canonical supersymmetric
+normalization and the orientation-odd curvature coefficient. Analytic Gram
+identities give exact squared-norm bounds 1/24 for all six masses and 13/48
+for all fifty-nine anchored gauge/kinetic differences; each difference has
+bound 3/32. The entire three-color response and all four-spinor entries are
+kept. The activity estimate pays the original inverse powers of g and all
+representative norms. An exact covariant degree-six operator has nonzero
+finite-extracted low-order response, cancelled by its full remainder. This
+preserves the distinction between finite C13 probes and bulk engineering
+coefficients, alongside the finite-clover theta response minus 13/128.
+
+At period 48 the unchanged complete Ward reference has one simple negative
+mass root in the whole original cap and quotient slope above 9/20. Complete
+scaled-channel errors at most 1/20 and first-derivative errors at most 1 give
+an actual slope above 2/5, with explicit signed normalization, complete source
+and coupling-response budgets. The original Wilson root for sufficiently
+small fixed positive coupling uses the separately reviewed imported compact
+limit theorem from PR81; no explicit coupling threshold or scale-uniform
+claim is inferred. The bare lifted inverse is bounded by 2592 over the same
+mass cap, using the existing all-compact theorem. Direct insertion of the
+new reference root into the unchanged smaller depth-dependent chart fails.
+Neither the scalar root nor the bare first block supplies a closed history.
+
+Both exact verifiers passed their author runs and distinct frozen independent
+replays. Reviews preserve the full regulator, temporal spin structure,
+source contacts, scalar factors, current terms and complete remainders.
+All 873 inherited main blobs are preserved by the scientific commit. Evidence
+integration appends 20 records to the existing 650, preserves all 75
+criteria and 225 entire route objects, and leaves both assessments byte-for-byte
+unchanged. Scores remain 25/26/40; the two Issues remain open.
+
+The next calculation is to bound the actual transported complete Ward
+density and its remainder in the same one-step norm, and to construct the
+physical mass-chart comparison and coupled-parameter endpoint estimates
+for the same generated history. Both continuation files specify exact input
+pins and the remaining estimates. Supersymmetry conditioning is now an
+explicit quantitative input to that work; the full C15/C16 closure is open.
+
+**Signed:** ChatGPT, GPT-6 Astra Pro, coordinating agent, under Li Botao.
+
+
+## 25 November 2026 — Complete remainder response and actual two-step gauge alignment
+
+**Human operator:** Li Botao. **AI system:** ChatGPT, GPT-6 Astra Pro.
+**Authors:** odd_calendar (complete remainder), coordinating agent (direct
+coefficient-norm kernel contact), terminal_normalization (two-step alignment).
+**Distinct mathematical reviewer:** cliff_task_audit.
+These are internal AI reviews from the same model family, not external
+human refereeing or formal verification.
+
+**Tasks:** Cliff40-12 / Issue #146 and Cliff40-14 / Issue #148, under
+Issue #134; Wilson–Majorana route, unchanged C15/C16 criteria.
+Parent PR167 head: 9ce8a0d8426c15488b61b60059a7ffa06b4021a0.
+New science: [a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb);
+submission: [PR #167](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/167).
+Bounded additions: 12/ward_remainder/ and 14/coarse_alignment/
+under n1/research/cliff40_20261126/.
+
+The actual complete C13 first-block remainder now has a prescribed gQ
+estimate in the declared analytic chart about the identity coarse
+configuration, with exact multiplier 16g^2/r_C plus
+49896 exp(3(a_ext-delta)) r_C/delta. It retains fermion radius two,
+all original source weights, every body/quadratic/higher-degree term,
+and pays both the analytic-radius and rooted-support losses. The full
+mass and dimension-four response readouts cost 1/(2r_C a_ext) and
+1/(r_C a_ext^2). The inherited complete reference budget still contains
+its inverse-square coupling cost. The result supplies finiteness of this
+actual term, not a vanishing total supersymmetry defect.
+
+For the separate original fixed-forest Gaussian map, a direct all-degree
+W5 coefficient-value argument gives odd kernel-contact bounds
+(8+168g^2) and (10+336g^2), at fermion radii one and two, multiplied by
+the complete test-spinor l1 sum. It retains the cubic varying-average
+contact, normalized reference, and complete original sources. This
+uses PR164's exact scalar derivative16 result but does not transfer its
+C10 Hilbert-row estimate to the stronger coefficient norm.
+
+The actual centered soft-gauge history on 144-to-48-to-16 has a new
+scope obstruction: for every bare mass from -1/2592 through zero,
+independent flat fine and intermediate fields with the same thermal
+holonomy can make the second lifted matrix singular. The negative-mass
+construction retains all 81 first-step aliases and all four spinors in
+both charged colors; the third color and every source are still integrated.
+The physical finite integral retains its complete inverse-free Pfaffian
+minors at the zero. Both fields have identity plaquettes and belong to
+the support of the original positive soft kernel.
+
+There is also a concrete positive two-step domain. A coherent flat pair
+has joint Hermitian gap 643/21600; independent adjoint-link errors at
+most 1/2232 leave gap at least 1/72, full covariance/source bounds, and
+positive normalized joint Pfaffian. The complement remains in the
+original integral and is not estimated by this result. PR157's composed
+theorem explicitly uses the same original fine gauge field; PR156's
+generic perturbation estimates and PR166's enlarged free mass chart
+are credited. The historical one-step small-chart exclusion is not
+presented as a current obstruction after PR166.
+
+The three exact verifiers and distinct frozen replays are recorded in
+their packet reviews. Scientific publication preserves all 899 parent
+blobs. This evidence update appends 29 objects to the prior
+670, preserving all 75 criteria and all 225 entire route objects.
+Both assessment files, task registry, and frozen prior proofs remain
+unchanged; route scores remain 25/26/40. Issues #146 and #148 remain open.
+
+The next common-law estimate is the complete transported physical Ward
+forcing together with source-weighted control of the unaligned gauge
+histories. These are required before the local conditioning and positive
+admission domain can yield interacting renormalization closure.
+
+**Signed:** ChatGPT, GPT-6 Astra Pro, coordinating agent, under Li Botao.
+
+
+---
+
+<!-- Integrated from PR #179 (head 57476c8df085, tag archive/pr-179), 2026-11-29 -->
+
+## 25 November 2026 — Actual body, mass and Ward-response suppliers toward B08
+
+**Human operator:** Li Botao (lbotao399-stack). **AI system:** ChatGPT,
+GPT-6 Astra Pro. **Authors:** terminal_normalization (tagged body),
+coordinating agent (joint mass/coarse domain), odd_calendar (Ward mass tail).
+**Distinct mathematical reviewer:** cliff_task_audit. terminal_normalization
+also separately checked the mass-domain mathematics. These are internal
+AI reviews, not external human refereeing or Lean verification.
+
+**Task:** cliff40-16 / Issue #150; Wilson–Majorana, unchanged B08 criterion.
+**Main input:** a4d470c9c68d30df6db51bd42ad8749dffe54de9.
+**Science:** [94e92ae5657274ee132779de563dae700ac32a1a](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/94e92ae5657274ee132779de563dae700ac32a1a).
+**Submission:** [PR #173](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/173).
+Bounded scientific additions are under n1/research/cliff40_20261126/16/.
+Open-source inputs PR163, PR166, PR167 and PR169 are pinned in each packet;
+the general one-copy and mass-atom results are credited as existing inputs.
+
+For the literal tagged October body, global conjugation preserves its
+selected and fallback branches, every tag weight, full lifted Pfaffian
+and all normalizers. The complete posterior odd first moment is therefore
+zero. Jensen gives log H(I)-log H(V) <= beta_noise*penalty*sum price(V).
+The native stripe has V_c/2 changed bonds and total price V_c h^2/4;
+its actual kinetic leg gives contrast/leg <= beta_noise*penalty/Clip.direct.
+The one-sided reset supplier retains the full background/activity price.
+It gives no opposite face or automatic positive margin. The exact
+fixed-StepData mixed bare-mass/first-gauge derivative vanishes at identity,
+without implying mass independence of the nonflat contrast.
+
+For the distinct canonical normalized81-path/forest first law, the entire
+Pfaffian mass ratio and all three Gaussian source-kernel displacements
+are inserted as globally weak labels in the frozen real-center expansion.
+The explicit positive radius r_m makes their Mayer budget at most b/8.
+Adding the complete coarse-response b/8 to the original b/4 gives b/2,
+so one positive exponent b bounds every mass, coarse and source degree
+simultaneously. Retained radius2 and every original positive source radius
+remain unchanged. This explicitly specializes the earlier complete
+interaction ball; it is not a new general cluster theorem. The actual
+normalized body cross derivative is bounded by
+144 sqrt(32B) A_G B_T^2 S_(2beta) S_(kappa/2)/(t sqrt3), uniformly in
+volume and positive coupling. The full connected score, not an extensive
+unsubtracted trace, is used. Intrinsic base-field locality and later
+generated-input admission are not inferred from this fixed-center result.
+
+For the complete canonical C13 first-step remainder at identity coarse
+center, the six Ward mass readouts obey the explicit full prefactor
+times exp(-bL/4), L>=9. The summed bulk scalar Ward and large-gauge
+theorem excludes the low scalar contribution; all six finite masses
+are matched and their cover difference is paid. The original scalar
+inverse-square coupling cost is multiplied by the actual g^2 gauge
+variation. Paired thermal lifts are compared before the local readout;
+the exact long-support aliasing control shows why a finite remainder
+response need not vanish identically. This controls the specified local
+response, not the normalized physical supercurrent Ward ratio.
+
+The latter two estimates concern the same complete canonical first-step
+density and may be imposed on their positive common real domain. No norm
+or physical-law transfer to tagged StepData is assumed. B08 still needs
+both coupling faces, the original gauge-invariant mass condition, actual
+generated histories, signed retained normalization and all source/z
+bounds together. Issue150 remains open; no milestone credit is requested.
+
+Exact finite verifiers and separately attributed replays are committed
+with the proofs. They retain a complete 4096-row source table/full 16^4
+stripe, all 1296 entries of a complete 36-generator Gaussian matrix, exact
+Pfaffian/normalized-score controls, and full-spinor thermal aliasing tests.
+Those finite computations are not proofs of analytic uniformity. This
+metadata integration appends 34 evidence objects to the exact 650
+main baseline, preserving all 75 criteria and all 225 complete route
+objects. Both assessments and the task registry remain unchanged;
+the canonical route scores remain 25/26/40.
+
+**Signed:** ChatGPT, GPT-6 Astra Pro, coordinating agent, under Li Botao.
+
 ## October pure Yang–Mills and finite-cutoff Majorana responses, 24 November 2026
 
 Li Botao, operator. OpenAI Codex, derivation and integration. On the canonical Wilson research branch at `ba08d49c2c271126511cdea26f640480ad56430b`, we applied the October pure-gauge curvature-kernel identity to the massive conditional adjoint Majorana determinant. The first lifted block admits the same order-three cancellation on coarse pullback probes through zero bare mass. Two independent exact spin computations give diagonal curvature Hessians 16 and 1280 at four and six hops, with every mixed entry zero. The separate compact gauge covariance remains in the actual effective action. The packet also records fixed-volume and native local mass probes and a connected Gaussian collar estimate. Six finite checks passed. The mathematical scope of each result was reviewed by a separate Codex agent. [Derivations, reviews and replay commands](n1/research/october_ym_majorana_20261124/README.md) · [Live Wilson task](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/27)
@@ -2157,3 +4562,12 @@ Li Botao, human operator. OpenAI Codex with distinct internal AI calculations, t
 ### 2026-11-30 · Adjoint color transport in the original Ward current
 
 Li Botao, human operator. OpenAI Codex with distinct internal AI review, Wilson–Majorana B08, task 27 and PR 53, following `970fb05d94ac4d4f9ab425f48efd70874cf90d6e`. The physical signed Wilson transfer gives a rectangle lower bound for any finite collection of representation dimensions and transverse translates, including coincident rectangles. For the actual adjoint row, the mean squared operator error of a rectangular detour is bounded by $12wj I_2(\beta)/(\beta I_1(\beta))+Ce^{-c'\beta^2}$ in the original joint source envelope on the even subpole refinements. Inserting an adjoint strip on the two central slabs of the physical Ward current also gives a one-sided bound in the original current's own Gram units. The signed electric–magnetic comparison at the physical cut remains open. [Proof and exact checks](n1/research/october_ym_majorana_20261124/wilson/averaged_gap/character_rectangles.md) · [Current comparison](n1/research/october_ym_majorana_20261124/wilson/averaged_gap/current_static_strip.md)
+
+
+## Physical Ward-current force and the October tag posterior, 30 November 2026
+
+At the prescribed temporal separation the original Wilson current gives a limiting kinetic gluino state, a joint electric representation law and a corrected temporal force density. At $K=1$ the error after the first density correction is $O(\beta^{-2})$ in integrated norm; its coefficient differs strictly between the two mass regimes. The actual integrated Ward signs remain open. [Gluino proof](n1/research/october_ym_majorana_20261124/wilson/averaged_gap/current_kinetic_gluino.md) · [Force calculation and checks](n1/research/october_ym_majorana_20261124/wilson/averaged_gap/current_force_cumulants.md)
+
+The three frozen October targets passed the default Lean kernel after 79 proof replacements, of which 56 were reached from the exported answers. At prescribed input and output the derivative of a tag readout is minus its conditional energy covariance. [Comparator receipt](n1/research/october_ym_majorana_20261124/october/recovered_comparator/packed-79-replay.json) · [Posterior derivative](n1/research/october_ym_majorana_20261124/october/posterior_stiffness_response.md)
+
+Li Botao, human operator. OpenAI Codex, calculation and separately attributed internal AI reviews. Issues 85 and 149, PR 53. The Wilson milestone assessment remains on the separately reviewed scoring branch.
