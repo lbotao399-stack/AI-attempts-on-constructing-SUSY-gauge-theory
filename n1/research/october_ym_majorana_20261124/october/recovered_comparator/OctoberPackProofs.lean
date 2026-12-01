@@ -36,6 +36,7 @@ run_cmd do
     | "39" => pure (39, #[{module := `OctoberJoint39Replay}])
     | "40" => pure (40, #[{module := `OctoberJoint40Replay}])
     | "41" => pure (41, #[{module := `OctoberJoint41Replay}])
+    | "87" => pure (87, #[{module := `OctoberJoint87Replay}])
     | "86" => pure (86, #[{module := `OctoberJoint86Replay}])
     | "85" => pure (85, #[{module := `OctoberJoint85Replay}])
     | "83" => pure (83, #[{module := `OctoberJoint83Replay}])
