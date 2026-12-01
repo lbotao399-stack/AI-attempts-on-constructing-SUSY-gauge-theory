@@ -1,0 +1,72 @@
+{
+  "chiral_upstream_acceptance_record_retained": true,
+  "manuscript_pages": 1147,
+  "scope": "source level only; no local final theorem check",
+  "sources": {
+    "OpenAI-QCD-20261104": {
+      "HEAD": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "official_input_check": [
+        "Verified 222 frozen inputs and 7597 submission inputs.",
+        "Frozen manifest SHA-256  6a98f62012d4b760e7ef10a72ed05de8539dbcc5859a5a7567654186de635b5f",
+        "Submission manifest SHA-256  8f0c453cf4c389821a15f8151657bedb2999b8e9fdc54af43d872eb2b4b876ba",
+        "Proof root SHA-256  31971fb09df3b003695f86242577f050b1852d0a0faadca860bd37aa0fe4ff1e"
+      ]
+    },
+    "OpenAI-YM-20261104": {
+      "HEAD": "c1bb5a5566b2bad9d593980d470439f815895317",
+      "source_manifest_entries_checked": 37673,
+      "source_manifest_sha256": "c15ffe5e8ca808f5748170c2f3910a6000cf4a01c0757ece91bd5b5bf65e60f9"
+    },
+    "OpenAI-chiral-20261115": {
+      "HEAD": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+      "source_manifest_entries_checked": 16543,
+      "source_manifest_sha256": "8b8a0ea7b8ff2dc957d8e153de05b5dc4d27608861171d3266106d18aa3c0f0b"
+    },
+    "OpenAI-informal-20261115": {
+      "HEAD": "6ca21d98b4022263fd7f2a3de5b5913b8495ee02",
+      "source_manifest_entries_checked": 1,
+      "source_manifest_sha256": "01db7c503f7e95d020a9be1fb08f507364bef48e55fce204a1cf5a5d7613ccef"
+    },
+    "chiral": {
+      "HEAD": "d90e1031fbd7cd06372bf359678e60bb92065533"
+    }
+  },
+  "theorem_contracts": {
+    "ChiralSU5.exists_interacting_three_generation_theory_with_exact_running": {
+      "challenge_module": "SU5ExactJointChallenge",
+      "permitted_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "solution_module": "SU5ExactJointSolution"
+    },
+    "YM.Massive.interacting_six": {
+      "challenge_module": "Challenge",
+      "permitted_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "solution_module": "Solution"
+    },
+    "YangMills.jointExistence": {
+      "challenge_module": "Comparators.Existence.Challenge",
+      "permitted_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "solution_module": "Comparators.Existence.Solution"
+    },
+    "YangMills.perturbativeMatching": {
+      "challenge_module": "Comparators.Matching.Challenge",
+      "permitted_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "solution_module": "Comparators.Matching.Solution"
+    }
+  }
+}

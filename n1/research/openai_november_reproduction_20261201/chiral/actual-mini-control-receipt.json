@@ -1,0 +1,30 @@
+{
+  "controls_passed": [
+    [
+      "statement-mismatch",
+      1,
+      "statement do not match",
+      0.122
+    ],
+    [
+      "forbidden-axiom",
+      1,
+      "forged",
+      0.126
+    ],
+    [
+      "sorry-rejected",
+      1,
+      "sorryAx",
+      0.116
+    ],
+    [
+      "definition-mismatch",
+      1,
+      "Const does not match between challenge and target 'chosen'",
+      0.109
+    ]
+  ],
+  "local_positive_control": "kernel launch blocked by outer NETLINK_ROUTE policy",
+  "local_external_and_containment": "not run due to same sandbox prerequisite"
+}

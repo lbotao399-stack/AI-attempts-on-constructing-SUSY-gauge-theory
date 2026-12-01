@@ -1,0 +1,1 @@
+{"Clifford_checks": 16, "Lean_or_continuum_rerun": false, "exact_Wilson_wave_checks": 33, "free_adj_Majorana_log_Pf_mass_derivative": "8256/325", "free_quadratic_reads": 6, "manifest_files_rehashed": 7597, "original_AP_seam_checks": 66, "regular_ray_invertible": true, "singular_ray_even": true}

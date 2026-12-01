@@ -1,0 +1,1 @@
+288 exact beta/log recurrences; ghost poles (1/12,1/6), finite constants (8/3,5/3)

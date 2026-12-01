@@ -1,0 +1,41 @@
+# Use the November OpenAI constructions to build 4d N=1 SYM
+
+Human project owner: Li Botao. Independent calculation and review: Dot. This first packet authenticates the external inputs and redoes selected program and mathematical checks. The objective is the existence of the original untwisted 4d N=1 SU(2) Wilson–Majorana theory, not an independent full rerun for its own sake. No score or existing criterion changes.
+
+## Pinned sources and what we actually checked
+
+| Submission | Exact original | Independent first checks |
+|---|---|---|
+| Pure Yang–Mills and perturbative matching | [November 4](https://github.com/yang-mills-group/OpenAI-YM-20261104/tree/c1bb5a5566b2bad9d593980d470439f815895317) | All 37,673 manifest entries checked. The Matching-selected history supplies existence on that **same** history; this does not identify it with the separate Existence witness. [Endpoint map and independent ghost-loop calculation](ym/EXISTENCE_MATCHING.md). |
+| Massive QCD | [November 4](https://github.com/yang-mills-group/OpenAI-QCD-20261104/tree/53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7) | Official input verifier checked 222 frozen plus 7,597 submitted inputs. [Common shooting, trace-neutral flavor ray and exact tests](qcd/MASS_BRIDGE.md). A trace-neutral sea-mass response in the six-flavor ray is not a single-gluino mass estimate. |
+| Chiral SU(5) with three generations | [November 15](https://github.com/yang-mills-group/OpenAI-chiral-20261115/tree/986dd35e0c0c930b90b0cd5886fb066ff7126be0) | Strict check of 16,543 archive entries and source-list staging both passed. [Reflection/comparator evidence](chiral/TRUST_AND_RP.md), [independent group and full finite source checks](chiral/MAJORANA_SOURCE_BRIDGE.md). |
+| Informal combined manuscript | [1,147-page original](https://github.com/yang-mills-group/OpenAI-informal-20261115/tree/6ca21d98b4022263fd7f2a3de5b5913b8495ee02) | Author-distributed checksum reproduced. Part VI begins on PDF p.760 and Part VII on p.923. |
+
+The chiral archive concerns the specified gauge-invariant observables of left Weyl 10 + antifundamental 5, without a Higgs sector. Its regulated auxiliary reflection positivity for buffered even tests is passed to original observables in the UV limit, then the larger-volume representation. It is not finite-spacing positivity of the complete overlap Weyl algebra. The [group assessment](https://github.com/yang-mills-group/chiral/blob/d90e1031fbd7cd06372bf359678e60bb92065533/docs/assessment-1.pdf) reports dual-kernel acceptance and records unresolved questions on physical identification, phase and mirrors, free comparator, and the physical meaning of the fitted coefficient. It also distinguishes its fresh export digests from the authors' digests. Existence is not a mass gap, or uniqueness of the cutoff/volume limit.
+
+### Local replay boundary
+
+Pinned Lean 4.32.0/4.35.0 tool installations and checksums passed. Locally compiled and exported seven miniature control roots and reproduced four pre-kernel Comparator rejections (statement mismatch, forbidden axiom, sorry, changed definition). [Control receipt](chiral/actual-mini-control-receipt.json). The full chiral attempt stopped in sterile GitHub dependency DNS; the exact full namespace launch separately fails creating a NETLINK_ROUTE socket. No sandbox was disabled. The local positive kernel control could not complete; neither source authentication nor miniature negative controls are a fresh proof of the continuum theorem. The QCD wrapper also calls for a larger machine than this run. Those infrastructure issues are not the bottleneck of the mathematical transplant.
+
+## First transfer to the existing Wilson–Majorana program
+
+| Source technique | Transfer decision | Concrete target |
+|---|---|---|
+| YM common hierarchy before fixed-volume UV, volume subsequence and vacuum reconstruction | Use as proof architecture; retain our own physical lattice and source operators. | State the SUSY limit on one source hierarchy, keeping reflected products, insertion domains and stress/supercurrent compatibility on the same subsequence. |
+| SU(5) simultaneous gauge/wavefunction fit and exact endpoint telescoping | Import backward-dependent shooting and the rule that stationary increments must be matched as complete fitted endpoint responses. | Add the one relevant Wilson gluino mass to the same fit; identify a nonempty admitted domain with a controlled signed scalar Ward residual and original determinant on that history. |
+| QCD's calibrated mass/PCAC program | Import the joint calibration and verification discipline; do **not** rely on its exact trace-neutral six-flavor cancellation. | Replace this canceled derivative by a true single-Majorana signed response estimate, with the actual Ward source and coincident contacts. |
+| Chiral determinant-line and auxiliary-positive regulator | Its finite source transport is informative; a change of regulator requires a full source/limit comparison. | Preserve the existing signed Wilson–Majorana Pfaffian, both thermal arcs, projected physical law, and supercurrent. Do not identify a positive auxiliary weight with original reflection positivity. |
+
+The sharp early goal is a **single gauge, wave and gluino-mass trajectory**, not separate estimates at favorable points. Once such a history has matched signed joint sources and cutoff/volume control, use the YM construction pattern for reconstruction and prove the extra SUSY supercurrent, Ward and supercharge algebra/domain statements. Gauge/anomaly control in the chiral problem is technically distinct from these SUSY obligations. None of the November endpoints asserts those SUSY obligations.
+
+## Repeat the local checks
+
+Use exact pinned upstream checkouts in one directory. Run from this packet:
+```sh
+python3 -I -B reproduce_sources.py /path/to/pinned-checkouts
+python3 -I -B ym/replay_ghost_finite.py
+python3 -I -B qcd/verify_november_qcd_mass_bridge.py --source /path/to/pinned-checkouts/OpenAI-QCD-20261104
+python3 -I -B chiral/check_november_su5_majorana.py
+```
+
+See the frozen [source receipt](independent-source-replay.json) and the proof notes; no upstream source or binary is vendored.
