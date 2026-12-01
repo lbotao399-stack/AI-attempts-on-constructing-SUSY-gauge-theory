@@ -1,0 +1,8 @@
+# Same-history RG: exact anchors and remaining interacting supplier
+
+- **Exact #157 flat anchor:** thermal AP wave is 1 at bare mass zero for every odd composed blocking factor (L=3^d); the AP probe and periodic gauge probe must differ. Exact Fourier replay includes (L=3^{11}).
+- **Interacting initial shell:** the tagged conditional log's quadratic coefficient uses the original shell body denominator. With the repaired fixed-stage #186 expansion and at fixed block factor, the actual initial-shell wave deviation is bounded in the AP frequency uniformly in the stated coarse periods. This is not the expectation after all signed coarse fields are integrated. The constants are not asserted uniform in the generated history.
+- **Oriented Gaussian endpoint identity:** exact Pfaffian normalization telescopes with the actual generated quadratic kernel. Uniform polarization and summability of non-Gaussian transport errors along that history remain to be proved. The gauge probe alias estimate is a separate exact ingredient.
+- **Three-dial shooting:** sufficient nonlinear contraction/continuation criteria after eliminating the positive post-push wave coordinate. The genuine signed Ward slope and common determinant margin, plus the full generated-operator and large-field estimates, remain open.
+
+Separate internal AI scope audit checked the scalar grouping dependency, relative denominator, weights in the one-mark bound, alias interpolation, Pfaffian identity and three-dial criterion. Exact Python replays by Dot: 18 AP cases and 252 reference linear shooting steps. No new accepted-score credit; this strengthens X2's finite/conditional evidence.
