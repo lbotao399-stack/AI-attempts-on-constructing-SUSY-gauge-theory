@@ -7393,3 +7393,67 @@ interacting Haar integral, endpoint sign or admissible residual mass
 sequence has been established. The reviewed score remains
 `1011/25=40.44`; the canonical ledger and prior scientific packets
 remain unchanged.
+
+## 1 December 2026 — Complete-current margins and conditional source comparison
+
+Human operator: Li Botao. Actual system: ChatGPT, GPT-6 Astra Pro.
+Issue 149 / `cliff40-15`, original Wilson–Majorana B08.3.
+PR #239 continues from `890995fbbfb84c8b839ad648dcfa45799e28498f`.
+Output: `n1/research/cliff40_20261126/15/b08_bv_current_bridge_20261201/`.
+Additional immutable PR #207 input:
+`375d6163f41b28920b69e719b300b5aaa38eb3a5`.
+
+`/root`, with the scalar sharpening and coherent-adjoint checks from
+`/root/acceptance_audit`, derived a one-sided bound for the original
+numerator. Its reference is a nonnegative double sum over independent
+full-spinor histories, bounded below by
+`G_+^2-(partial_0^c c_1)^2` under the stated slope condition. The existing
+positive-endpoint frequency theorem makes this reference strictly
+positive eventually at `m=1/2592`. The complete folded residual
+`chi^E-chi^B-gamma_0 chi` remains, with its exact norm coefficient and
+the opposite coherent residual on reversed transitions. Its actual
+current-relative sign threshold remains unproved.
+
+`/root/history_exchange`, with the kernel proposal from `/root`, derived
+the paired original determinant decomposition. Its energy-sum,
+energy-difference and equal-gap kernels are nonnegative, and its
+reference is strictly positive under the same strict slope condition.
+The full signed remainder and mixed coefficient remain. A separate
+analytic bridge bounds the same full folded residual by the complete
+minority electric and magnetic ordinary correlators at `t-1`, retaining
+both arcs. PR #207's critical susceptibility then gives the absolute
+upper bound `4 C_m g_N^2/N` times
+`exp[-(t-1) log(1+m+1/(4 beta_N))]`. The existing current lower-rate
+theorem does not control the additional exponent on this shrinking
+energy scale, so the actual margin comparison is still open.
+
+The newer positive-mass-cap decay theorem gives a sharper obstruction
+to that explicit budget: on its compatible cubic refinements, the
+original numerator's sufficient threshold divided by the displayed
+absolute susceptibility budget tends to zero. The proof compares
+the complete current at `t-1` with the stronger exponential shift,
+retaining its original two spin readouts and the exact prefactor.
+This excludes use of that particular upper budget to certify the
+criterion; it assigns no lower bound to the actual residual and
+does not disprove the physical endpoint sign.
+
+`/root/conditional_witness` proved that, under the established positive
+two-core replacement law at identity exterior, the complete magnetic
+face response has zero conditional mean and strictly positive second
+moment. Global adjoint covariance gives the mean exactly. An actual
+period-three link field and the full four-spinor Wilson Laurent-symbol
+determinant prove the positive second moment. Both faces, both coherent
+orders, the full Pfaffian and all core variables remain. The full
+exterior inverse preserves this mismatch. Continuity excludes a
+positive uniform conditional reverse-moment comparison, even almost
+everywhere at each fixed cutoff. It does not exclude an unconditional
+comparison or an endpoint proof by another estimate.
+
+The three exact programs pass `5+2+3=10` primary groups. They do not
+evaluate a full or conditional interacting Haar integral. Five
+separately attributed internal AI mathematical reviews and a distinct
+scope review preserve the original acceptance. No actual endpoint sign,
+finite-prefix supplier, or admissible small-ratio mass sequence is
+established. Reviewed score `1011/25=40.44`; requested target 40.45
+unproved; new completion credit zero. The ledger, original criteria,
+previous packets and separate direct Ward work remain unchanged.

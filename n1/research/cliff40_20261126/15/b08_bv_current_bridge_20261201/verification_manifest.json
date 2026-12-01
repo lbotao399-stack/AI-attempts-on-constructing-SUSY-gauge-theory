@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 7574,
+      "sha256": "425f0bb068b280e2a74ee849187e4788132ee6e8874b382d4490b93f7c8d5980"
+    },
+    {
+      "path": "WORK_PACKET.md",
+      "bytes": 1926,
+      "sha256": "b4337ad7004ae801120e55148d2c466b45bd9265e7d6673faeb26fb9bc0f51db"
+    },
+    {
+      "path": "conditional/complete_two_core_mean_comparison.md",
+      "bytes": 15496,
+      "sha256": "9baf10b8a229044d7f6aa45ab8e43955bbc081fb9e35feb66afebd8a00a5b2ae"
+    },
+    {
+      "path": "conditional/two_core_mean_comparison_receipt.json",
+      "bytes": 2145,
+      "sha256": "c841f408ec99b5e8fd0a26c6baf6f215ea34f210c730245482968a94637ab44d"
+    },
+    {
+      "path": "conditional/verify_complete_two_core_mean_comparison.py",
+      "bytes": 10023,
+      "sha256": "8de3c937b7c9a696bacf252e64139edc0e762049c30817bda71825342c9e8b2c"
+    },
+    {
+      "path": "input_provenance.json",
+      "bytes": 4194,
+      "sha256": "253b05c2c4bc71ab20af1c56a1042f7ba3b662ce9c33a16033c0ff36b9a84db6"
+    },
+    {
+      "path": "reviews/acceptance_review.md",
+      "bytes": 10115,
+      "sha256": "0c0efa60602a43049634058cdfcffa90815a4d14c6eea68e40a9fb8cd57fdd46"
+    },
+    {
+      "path": "reviews/budget_obstruction_review.md",
+      "bytes": 6080,
+      "sha256": "b4fae4ac8cc6f4cde31ea8a987beee9530a59654c145fc2acfbd60ede4a5abb7"
+    },
+    {
+      "path": "reviews/conditional_review.md",
+      "bytes": 6258,
+      "sha256": "f1dafa20bcdb7488e2f1675c457cf5d9178e0415ddbc4d62e27dc802bfec5e1f"
+    },
+    {
+      "path": "reviews/determinant_review.md",
+      "bytes": 7070,
+      "sha256": "a49ddadd0c5dbc94bc2fb78edeabee8c69a93373f2f994882d00519e0af68f2c"
+    },
+    {
+      "path": "reviews/numerator_review.md",
+      "bytes": 5414,
+      "sha256": "60bf0ef67de54b972f02f2422c1e8e69c64dacc3335919056e7d08e6f4994281"
+    },
+    {
+      "path": "reviews/susceptibility_bridge_review.md",
+      "bytes": 4089,
+      "sha256": "09f519296b6c6fce3e8bb61718170446be3e9bc7d45bcd662f0a3b409c39664d"
+    },
+    {
+      "path": "signed/absolute_susceptibility_budget_obstruction.md",
+      "bytes": 7784,
+      "sha256": "d811e45e83d6f3dfebac3a524d90970961d2801d7b6b2b7282a9f4730700f531"
+    },
+    {
+      "path": "signed/complete_residual_susceptibility_bridge.md",
+      "bytes": 9550,
+      "sha256": "8ecd8e1cf47c30eb4e333a2f3443619c74ef5b66d12f5ff9d7389c14ba53d538"
+    },
+    {
+      "path": "signed/full_spinor_determinant_margin.md",
+      "bytes": 14864,
+      "sha256": "bde5a2241c73640dd9f199c4bd96944517ecb9eb4b0278e55d61f026cae97ded"
+    },
+    {
+      "path": "signed/full_spinor_determinant_margin_receipt.json",
+      "bytes": 2743,
+      "sha256": "1af460157351f231f4f80e76e720824f56395f355427544c39786a34d2da0c4e"
+    },
+    {
+      "path": "signed/full_spinor_endpoint_margin.md",
+      "bytes": 11930,
+      "sha256": "c7c71e7475d8a5d6a229dc34737cd24a541cafec54b51b3b2aa3236315eb6c1a"
+    },
+    {
+      "path": "signed/full_spinor_endpoint_margin_receipt.json",
+      "bytes": 1111,
+      "sha256": "05f2f9f364317520b677d6aedd10770e3649e82fb1ebbdada6d5ff15cb696f11"
+    },
+    {
+      "path": "signed/verify_full_spinor_determinant_margin.py",
+      "bytes": 11441,
+      "sha256": "cf5d7de67ce6a16b7cdc84f622a220c36e706528c0dfe22a947481e73ccc5a28"
+    },
+    {
+      "path": "signed/verify_full_spinor_endpoint_margin.py",
+      "bytes": 8095,
+      "sha256": "5836aa47ad87853dc3054185ef2a18331b14929c79686939625aac925fa8c43d"
+    },
+    {
+      "path": "verify_packet.py",
+      "bytes": 4458,
+      "sha256": "d8b0d441aaabb293fc2adcbc7509e5a9b9f0495f72a72b93322fb4e0604c393d"
+    }
+  ],
+  "workflow": {
+    "path": ".github/workflows/b08-bv-current-bridge-20261201.yml",
+    "bytes": 1849,
+    "sha256": "ad51bb65ea550a4eac2d4fda5876afa664d326b13bd90c4b044ee9e9ff2d7736"
+  },
+  "programs": [
+    {
+      "path": "signed/verify_full_spinor_endpoint_margin.py",
+      "receipt": "signed/full_spinor_endpoint_margin_receipt.json",
+      "group_path": [
+        "result",
+        "primary_exact_check_groups"
+      ],
+      "exact_groups": 5
+    },
+    {
+      "path": "signed/verify_full_spinor_determinant_margin.py",
+      "receipt": "signed/full_spinor_determinant_margin_receipt.json",
+      "group_path": [
+        "result",
+        "primary_exact_check_groups"
+      ],
+      "exact_groups": 2
+    },
+    {
+      "path": "conditional/verify_complete_two_core_mean_comparison.py",
+      "receipt": "conditional/two_core_mean_comparison_receipt.json",
+      "group_path": [
+        "primary_exact_groups"
+      ],
+      "exact_groups": 3
+    }
+  ],
+  "reviewed_score": "1011/25",
+  "new_completion_credit": 0
+}

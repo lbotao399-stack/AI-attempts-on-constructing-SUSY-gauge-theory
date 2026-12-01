@@ -1,0 +1,76 @@
+{
+  "result": {
+    "groups": {
+      "complete_four_spinor_determinants_and_remainders": [
+        {
+          "N": 36,
+          "common_momenta": [
+            -1,
+            0,
+            1
+          ],
+          "current_zero_electric_row_retained_in_residual_norm": true,
+          "full_spinor_rows": 4,
+          "negative_controls_reverse_arc_diagonal_history_and_cross_term": true,
+          "ordered_equal_gap_rows": 2,
+          "orientations": [
+            {
+              "complete_error_coefficient_and_thermal_bound": true,
+              "exact_actual_determinant_and_shared_remainder": true,
+              "positive_three_complete_kernel_terms": true,
+              "shared_two_column_gram_determinant": true,
+              "sign": -1
+            },
+            {
+              "complete_error_coefficient_and_thermal_bound": true,
+              "exact_actual_determinant_and_shared_remainder": true,
+              "positive_three_complete_kernel_terms": true,
+              "shared_two_column_gram_determinant": true,
+              "sign": 1
+            }
+          ],
+          "t": 12
+        },
+        {
+          "N": 39,
+          "common_momenta": [
+            -1,
+            0,
+            1
+          ],
+          "current_zero_electric_row_retained_in_residual_norm": true,
+          "full_spinor_rows": 4,
+          "negative_controls_reverse_arc_diagonal_history_and_cross_term": true,
+          "ordered_equal_gap_rows": 2,
+          "orientations": [
+            {
+              "complete_error_coefficient_and_thermal_bound": true,
+              "exact_actual_determinant_and_shared_remainder": true,
+              "positive_three_complete_kernel_terms": true,
+              "shared_two_column_gram_determinant": true,
+              "sign": -1
+            },
+            {
+              "complete_error_coefficient_and_thermal_bound": true,
+              "exact_actual_determinant_and_shared_remainder": true,
+              "positive_three_complete_kernel_terms": true,
+              "shared_two_column_gram_determinant": true,
+              "sign": 1
+            }
+          ],
+          "t": 13
+        }
+      ],
+      "independent_two_history_polynomial_identity": {
+        "both_orientation_determinant_identities": true,
+        "complete_equal_gap_current_term": true,
+        "exact_signed_cross_coefficient_and_joint_gram_determinant": true,
+        "independent_history_symmetrization_factors_one_fourth_one_eighth": true
+      }
+    },
+    "primary_exact_check_groups": 2,
+    "scope": "finite exact full-spinor algebra; no physical Haar integral or source-relative margin",
+    "status": "passed"
+  },
+  "verifier_sha256": "cf5d7de67ce6a16b7cdc84f622a220c36e706528c0dfe22a947481e73ccc5a28"
+}
