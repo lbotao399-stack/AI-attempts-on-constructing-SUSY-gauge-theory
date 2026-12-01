@@ -8,7 +8,7 @@ $$
 The absolute normalization of the Haar noise cancels in the conditional tag average: the weights are proportional to the published likelihood of $t$ times $e^{-\beta E_t}$. For any real tag readout $F_t$ independent of $\beta$,
 $$
  \frac{d}{d\beta}\mathbb E[F_t\mid U,V]
- =\mathbb E[F_t\mid U,V],\mathbb E[E_t\mid U,V]-\mathbb E[F_t E_t\mid U,V].
+ =\mathbb E[F_t\mid U,V]\cdot \mathbb E[E_t\mid U,V]-\mathbb E[F_t E_t\mid U,V].
 $$
 In particular the conditional energy derivative is negative precisely when some positive-likelihood tag has energy different from its conditional mean, and is zero otherwise. The result holds for every real $\beta$. The original noise normalization, positivity of the finite sum, differentiation and strictness criterion are [proved in Lean](OctoberPosteriorResponse.lean).
 
@@ -37,6 +37,34 @@ $$
  \ge \frac{2R^5}{15\pi}|a|^2 .
 $$
 Indeed the integral of $y_1^2$ over the Euclidean ball is $4\pi R^5/15$, and $(1-R^2)$ times the volume bounds the normal component before division by $2\pi^2$. Apply this to the difference of two independent prior predictions and use the half-mean-square formula for variance. The cap and the two lower bounds give (1).
+
+**Shared site frames also contribute.** The whole prior variance of the predicted link, including randomness of its endpoint frames, satisfies
+$$
+ \mathbb E_{V\mid U}\operatorname{Var}(E_t\mid U,V)
+ \ge \frac{p^2 e^{-16z}}{12}
+        \sum_{e\;\mathrm{coarse\ bonds}}\operatorname{Var}(Q_{t,e}\mid U).
+ \tag{2}
+$$
+By definition each connector uses just its two endpoint frames, the fixed fine path and its own bond tag. The site frames are independent given $U$. Properly color each spatial-time coordinate cycle of length at least two with at most three colors in $\mathbb Z/3\mathbb Z$ and add the four colors modulo three. Every oriented coarse bond has different endpoint colors, including across periodic seams. Fix a color and reveal all frames outside it. The unexposed vertex stars have disjoint bond sets and independent inner frames and independent bond draws. They remain conditionally independent after observing $V$: every likelihood is a product of the star likelihoods and the other single-bond likelihoods.
+
+For a star with $b\le8$ bonds let $\pi$ be its remaining tag law before observing the links, conditional on the revealed frames. For an output value on this star the unnormalized posterior variance of the star energy divided by $p^2$ is
+$$
+ \inf_{a\in\mathbb R}
+ \int \left(\sum_{e\;\mathrm{star\ bonds}} V_e\cdot Q_{t,e}-a\right)^2
+            \prod_{e\;\mathrm{star\ bonds}} k_z(V_e,Q_{t,e})\,d\pi(t).
+$$
+Here the constant $b$ in the star price has disappeared in the scalar minimization. Each normalized one-link density $k_z$ is at least $e^{-2z}$ with respect to probability Haar. Take out $e^{-2bz}$ before the infimum. Integrating the remaining variance against independent Haar outputs kills every cross term and gives $\frac14\sum_e\operatorname{Var}_\pi(Q_{t,e})$, by quaternion isotropy. Expectation over the revealed frames gives this lower bound for each color separately. For a bond with endpoints $x,y$, the sum over its two endpoint colors includes the prior variance averaged conditionally on the frame at $x$ and the one averaged conditionally on the frame at $y$. These add to at least the original variance: the two centered conditional expectations are orthogonal in $L^2$ by independence of the endpoint frames, and their sum is an orthogonal projection of the centered link prediction. Averaging the three color bounds proves (2). At side one take the single star of four distinct directed bonds. At $z=0$ the exact loss equals $p^2\sum_e\operatorname{Var}(Q_{t,e}\mid U)/4$ by the same independent Haar calculation without revealing frames.
+
+There is a stronger local estimate when the full supported predictions have small diameter. For each $e$ let $d_e$ be the largest supported prediction diameter (over *all* frames and bond tags at $U$) among the bonds meeting either endpoint of $e$. Then
+$$
+ \mathbb E_{V\mid U}\operatorname{Var}(E_t\mid U,V)\ge
+ \frac{p^2}{320(1+z)}
+ \left(\frac{e^{-1/8}}{288\pi}\right)^8
+ \sum_{\substack{e\;\mathrm{coarse\ bonds}\\d_e\le1/2}}
+      e^{-8z d_e^2}\operatorname{Var}(Q_{t,e}\mid U).
+ \tag{3}
+$$
+For a star contributing a selected bond, use the preceding tangent cap of radius $R$ on every one of its bonds, centered at any supported prediction for that bond. The product likelihood times Haar dominates uniform probability on these tangent balls times $(e^{-1/8}/(288\pi))^b\exp[-z\sum_{e'}\delta_{e'}^2]$, where $\delta_{e'}$ bounds the corresponding prediction diameter. The factor follows from the tangent volume $4\pi R^3/3$ and the bound on the single-link density. In the half-squared-difference formula for the variance let $a_{e'}$ be the difference between two joint tag predictions on that bond. The odd tangent terms in $\sum V_{e'}\cdot a_{e'}$ are orthogonal to each other and to the sum of the even parts. Each contributes $R^2|(a_{e'})_\perp|^2/5$ to its mean square. Since the midpoint of the two predictions is orthogonal to their difference, $|Q_{0,e'}\cdot a_{e'}|\le\delta_{e'}|a_{e'}|$. Every retained term with $d_e\le1/2$ thus gains at least $3R^2|a_e|^2/20$, and the full star diameter sum is at most $8d_e^2$ for that term. Divide the three-color sum by three as above. The side-one case follows with the same smaller constant from its one star. In particular a bound on $z d_e^2$ suffices to retain the full frame and bond variance of that edge with a cost of order $1/(1+z)$.
 
 **Information visible in the output.** The likelihood derivative of the joint tag and output law is its density times $-E_t+\mathbb E[E_t\mid U]$. The derivative of the marginal log density of $V$ is its conditional mean given $U,V$. Hence the difference between the joint and output Fisher information (the mean squared log-density derivatives) is exactly the left side of (1). If there are $b$ coarse bonds, the joint information at $U$ is
 $$
