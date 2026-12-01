@@ -35,6 +35,19 @@ def hermite_coefficients(exponents, power, nodes):
     return [row[-1] for row in matrix]
 
 
+def reflected_rules(period, time, nodes):
+    """Return each lower/upper rule as (opposite spin, short lag index, coefficient)."""
+    degree = len(nodes)
+    horizon = period - 6
+    for high_count in (degree - 1, degree):
+        low_count = 2 * degree - high_count
+        powers = [*range(low_count), *range(horizon - high_count + 1, horizon + 1)]
+        coefficients = hermite_coefficients(powers, time - 3, nodes)
+        rule = [(power >= low_count, horizon - power if power >= low_count else power, c)
+                for power, c in zip(powers, coefficients)]
+        yield high_count % 2, rule
+
+
 def enclose(period, nodes, moments):
     """moments[+,-][lag-3][EE,BB,full] contains rational [lower,upper] pairs."""
     if type(period) is not int or period < 36 or period % 3:
@@ -63,20 +76,13 @@ def enclose(period, nodes, moments):
     by_spin = [[], []]
     for time in (target - 1, target, target + 1):
         bounds = {}
-        for high_count in (degree - 1, degree):
-            low_count = 2 * degree - high_count
-            exponents = [*range(low_count), *range(horizon - high_count + 1, horizon + 1)]
-            coefficients = hermite_coefficients(exponents, time - 3, nodes)
+        for side, rule in reflected_rules(period, time, nodes):
             for spin in range(2):
                 for probe in range(3):
                     value = (0, 0)
-                    for exponent, c in zip(exponents, coefficients):
-                        if exponent < low_count:
-                            pair = rows[spin][exponent][probe]
-                        else:
-                            pair = rows[1 - spin][horizon - exponent][probe]
+                    for opposite, index, c in rule:
+                        pair = rows[1 - spin if opposite else spin][index][probe]
                         value = add(value, multiply((c, c), pair))
-                    side = high_count % 2  # even gives a lower polynomial
                     bounds[spin, probe, side] = value[side]
         for spin in range(2):
             squares = []

@@ -16,7 +16,7 @@ $$
  \operatorname{sgn}(m)\frac{P}{Z_N^2g^4}>\frac{2}{10^{17}},\qquad
  \frac{\widehat\delta}{Z_N^2g^4}>\frac{15}{10^{14}} .
 $$
-The reference inputs have zero discrepancy. Fixed-period convergence and strict positivity of these finitely many reference squares also imply the bounds for all sufficiently small positive couplings on this finite set. The coupling threshold obtained by convergence has no specified numerical value. Membership at a prescribed $g^2=K_0/\log N$ and the unbounded cutoff tail remain open.
+The reference inputs have zero discrepancy. Fixed-period convergence and strict positivity of these finitely many reference squares also imply the bounds for all sufficiently small positive couplings on this finite set. The coupling threshold obtained by convergence has no specified numerical value. The [whole-interval mass certificate](reflected_mass_cap.md) bounds the determinant through the interior and identifies the growing lags at which the unshifted comparison fails on the running family.
 
 **Calculation.** In the notation of the [finite-period determinant, equations (4)–(13)][reference], the contribution of a nonzero spatial Fourier mode to the three squares in temporal spin $\sigma=\pm1$ is respectively
 $$

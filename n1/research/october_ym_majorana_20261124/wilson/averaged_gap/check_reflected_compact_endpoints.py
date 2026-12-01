@@ -27,9 +27,8 @@ def dyadic_interval(ball):
     return Fraction(int(lower), scale), Fraction(int(upper), scale)
 
 
-def short_squares(period, sign, degree):
+def fourier_squares(period, mass, degree):
     """Return reference limits of (EE, BB, full)/g^2, including compact curvature."""
-    mass = arb(sign) / 2592
     gaps = range(3, 4 + degree)
     rows = [[[] for _ in gaps] for _ in range(2)]
     b = 1 + mass
@@ -79,6 +78,11 @@ def short_squares(period, sign, degree):
                 for probe, val in enumerate((ee, bb, ee + bb + mixed)):
                     rows[spin][index][probe] += factor * val
     assert total == period**3
+    return rows
+
+
+def short_squares(period, sign, degree):
+    rows = fourier_squares(period, arb(sign) / 2592, degree)
     return [[[dyadic_interval(v) for v in row] for row in spin] for spin in rows]
 
 

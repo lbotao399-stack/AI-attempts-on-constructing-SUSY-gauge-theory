@@ -29,8 +29,52 @@ With Python 3.13 and python-flint 0.9.0 I ran `python3 -B check_reflected_compac
 
 The compact residue identifies the positive reference squares at fixed period. Convergence then supplies the relative tolerance for sufficiently small $g>0$ simultaneously at this finite set of endpoints by taking the minimum of their finitely many thresholds. The threshold is qualitative. Applying these bounds at a specified coupling or along an unbounded sequence still requires quantitative short-input estimates. [Compact residue, §1][compact]
 
+## Continuation over the full mass interval
+
+The [full-cap extension](reflected_mass_cap.md) uses input revision `e54e699fbaa8944ffab0e5716b476cc7e3adaa63`. For each positive reference square $X_{\sigma,0}$ write its allowed divided physical value as $(1+e)X_{\sigma,0}$ with $|e|\le2^{-32}$. Multiplying by a signed interpolation coefficient $c$ gives the closed interval with endpoints $(c-2^{-32}|c|)X_{\sigma,0}$ and $(c+2^{-32}|c|)X_{\sigma,0}$. Adding these lower contributions for the even rule and upper contributions for the odd rule preserves the original enclosure. The extracted rule sends an exponent $j$ to the same spin and gap $3+j$ on the short side and to the opposite spin and gap $3+N-6-j$ on the reflected side. The shared Fourier routine retains the endpoint pole factors and the harmonic summand. The cap verifier may use the two raw polynomial bounds without the optional chord intersection.
+
+For each nonzero mode the dispersion identity gives $2b(\cosh\omega_f-1)=(w+m)^2+S^2$ in the source notation. If $S^2=0$, every component is zero or a Nyquist component, and a nonzero mode then has $w\ge2$. This proves strict positivity also at $m=0$. All inverse and square-root operations are analytic on a neighborhood of the real cap. The harmonic term uses the integer-power formula (13), which is regular through zero. The jet with input coefficients $(m,1,0,0,0)$ has coefficient of order four equal to the fourth derivative divided by $24$. Placing the entire cap in the constant slot encloses that coefficient for every real center. Taylor's theorem needs a fourth derivative at a point between zero and the target mass. Both lie in the cap, so Horner evaluation with the bounded fourth coefficient gives an enclosure on each closed panel. The Taylor operation acts on the reference linear functionals. The physical relative errors may vary freely with mass within their given bounds. [Original dispersions and harmonic term][reference]
+
+I ran `python3 -B check_reflected_mass_cap.py` with python-flint 0.9.0 at 200 bits. The eight panels at each period cover the closed cap, including the junction at mass zero. The certified floors of $10^{15}\widehat\delta/(Z_N^2g^4)$, rounded down and ordered by increasing period, are
+
+$$
+ 3418,\quad2034,\quad1241,\quad781,\quad498,\quad329,\quad218,\quad145 .
+$$
+
+The last is greater than the requested floor $140$. In a separate calculation at $N=51,72$, I checked 24 signed-weight identities and 310 harmonic Taylor coefficients through order four by exact division of the binomial polynomials in (13). At the same two periods 96 scalar Fourier evaluations at $m=\pm1/2592,\ \pm1/(4\cdot2592)$ lay inside independently evaluated short-square Taylor bounds. [Full-cap verifier](check_reflected_mass_cap.py)
+
+The strict endpoint signs and continuity give an interior zero of $P$ on each eligible ensemble family. The positive determinant throughout the cap makes the quotient defined there. For each of these eight fixed periods, the compact-residue convergence is uniform in mass. Each of the finitely many positive reference squares has a positive minimum on the closed cap. Thus a coupling threshold $g_*(N)>0$ exists for the relative-error test simultaneously at every mass at that period. Any $0<K_0<\min_{N\in\{51,54,57,60,63,66,69,72\}}g_*(N)^2\log N$ works for all eight at $g_N^2=K_0/\log N$. The numerical size of this interval, its extension to unbounded periods, and uniqueness of the interior zero remain undetermined. [Uniform compact residue, §1][compact]
+
+## Running-coupling obstruction at the positive endpoint
+
+For $m=1/2592$, $M=\log(1+m)$, the two thermal arcs in the sheet bound (4) have lengths $s$ and $N-s$. Since $s\le N/2$, their sum is at most $2e^{-Ms}\alpha_N^s$ times the stated $C_mg^2$. In the compact reference, $|(E-B)az|\le(E-B)x$ and $2Bry\ge0$, so the projected full square at every nonzero momentum is at least $pBx$ in either spin. On the chosen shell, $N/s\ge2$ implies $\lceil N/s\rceil\le3N/(2s)$. This gives at least $(N/s)^3$ momenta with $2\pi/s\le|\boldsymbol k|\le6\pi\sqrt3/s$. The exact boson dispersion gives $\omega_b=2\operatorname{arsinh}(\sqrt{\sum_{i\;\mathrm{axes}}\sin^2(k_i/2)})\le|\boldsymbol k|$. The fermion dispersion is smooth and even near zero with $\omega_f(0)=M>0$, hence $\omega_f\le M+C_m|\boldsymbol k|^2$ there. In (7) the two terms per fixed spatial axis give $B\ge4|\boldsymbol k|^2/\pi^2$ once $|k_i|\le\pi/2$, using $\cos^2(k_j/2)\ge1/2$ and $|\sin k_i|\ge2|k_i|/\pi$. The forward image therefore gives at least $c_m e^{-Ms}/(sN^3)$ per shell momentum. The full compact reference is at least $c_m e^{-Ms}s^{-4}$, including when $s=N/2$. [Physical sheet bound (4)][sheet] · [Compact dispersion and weights (4)–(14)][reference]
+
+Dividing the two estimates yields the factor $s^4\alpha_N^s$. Its logarithm divided by $\log s$ is $4+(\beta\log\alpha_N)s/(\beta\log s)$. Since $-\beta\log\alpha_N\to1/[4(1+m)]$, the strict threshold $16(1+m)$ in the [running-tail result](reflected_mass_cap.md) suffices. At $s=\lceil A\beta\log\beta\rceil$ the ratio $s/(\beta\log s)$ tends to $A$. Thus every $A>16(1+m)$ forces the relative approximation to the original compact full square to fail eventually.
+
+For a comparison normalized at gap three, the positive physical fixed-gap limit bounds $g^2/p_\sigma(3)$ from above. The compact $p_{\sigma,0}(3)$ is bounded uniformly because $N\omega_b$ is bounded below on every nonzero grid mode and the quotient of the clover strengths by $\sinh\omega_b$ is bounded near zero. The positive lower comparison factor at gap $s$ therefore implies $e^{-\Delta_N(s-3)}\le C_m s^4\alpha_N^s$. With $C_m$ independent of $N$, taking logarithms gives
+
+$$
+ \beta\Delta_N\ge
+ \frac{-\beta s\log\alpha_N-4\beta\log s-\beta\log C_m}{s-3}.
+$$
+
+At $s=\lceil A\beta\log\beta\rceil$ this forces $\liminf\beta\Delta_N\ge1/[4(1+m)]-4/A$. At $s/(\beta\log s)\to\infty$ it gives the full coefficient $1/[4(1+m)]$. These are lower bounds on the correction in a multiplicative comparison. The argument leaves its sufficiency and the sharp onset of the relative error open. [Positive fixed-gap physical projection][fixed]
+
+The neighboring-gap test follows without assuming a comparator. At positive mass every gap has a positive full square once its gap-three transfer measure is nonzero. Telescoping the $s-3$ consecutive logarithms gives exactly
+$$
+ \sum_{\substack{3\le j<s\\\mathrm{gaps}}}
+ \log\frac{p_{\sigma,0}(j+1)p_\sigma(j)}{p_{\sigma,0}(j)p_\sigma(j+1)}
+ =
+ \log\frac{p_{\sigma,0}(s)p_\sigma(3)}{p_{\sigma,0}(3)p_\sigma(s)}
+ \ge -s\log\alpha_N-4\log s-\log C_m .
+$$
+Their maximum is at least this lower bound divided by $s-3$. At $s=\lceil A\beta\log\beta\rceil$ the claimed lower limit follows after multiplication by $\beta$. For $A>16(1+m)$ each spin therefore has a strictly positive scaled departure at some gap, which may depend on spin and cutoff.
+
+
 [thermal]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/375d6163f41b28920b69e719b300b5aaa38eb3a5/n1/research/cliff40_20261126/15/b08_center_ward_20261128/physical_period/physical_ward_secants.md
 [fit]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/375d6163f41b28920b69e719b300b5aaa38eb3a5/n1/research/cliff40_20261126/15/b08_center_ward_20261128/physical_period/positive_mass_spin_order.md
 [reference]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/375d6163f41b28920b69e719b300b5aaa38eb3a5/n1/research/cliff40_20261126/15/b08_physical/determinant/all_period_reference_determinant.md
 [split]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/375d6163f41b28920b69e719b300b5aaa38eb3a5/n1/research/cliff40_20261126/15/b08_center_ward_20261128/reviews/split_probe_roots.md
 [compact]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/375d6163f41b28920b69e719b300b5aaa38eb3a5/n1/research/cliff40_20261126/15/b08_physical/determinant/sources/compact_ward_root.md
+[sheet]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/375d6163f41b28920b69e719b300b5aaa38eb3a5/n1/research/cliff40_20261126/15/b08_center_ward_20261128/physical_period/positive_endpoint_slice_shift.md
+[fixed]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/375d6163f41b28920b69e719b300b5aaa38eb3a5/n1/research/cliff40_20261126/15/b08_center_ward_20261128/reviews/positive_endpoint_frequency.md
