@@ -52,3 +52,13 @@ Use this in the longitudinal part; at \(L=3,c=1/3\) it gives the exact certified
 The independent #53 threshold (Eq. (1), pin e06f7e5fc21501a25af30fe8ba3a90ac63f25271) is \(b_{\rm pole}=8\int[(2W)^{-1}+2/D]\), with normalized Brillouin measure, \(W=\sum(1-\cos k_i)\), \(D=W^2+\sum\sin^2 k_i\). \(D\ge2W\), and \(W\ge2|k|^2/\pi^2\). Enclosing the cube in the four-ball of radius \(2\pi\) gives \(b_{\rm pole}\le3\pi^2/2<15\). Thus for every ratio-three StepData of the same Branches family with \(0<\lambda\le4/255\), **the true conditional coefficient exceeds the #53 physical pole threshold**. This refutes universal subpole inclusion of this conditional tuning; it proves neither crossing at some larger \(\lambda\) nor side-of-pole for an unspecified fixed numerical penalty.
 
 A gauge-independent wave rescaling cancels from the relevant coordinate \(A/W\), and its Berezin scalar cannot remove the longitudinal term. Even a \(\beta\)-dependent scalar only rescales the full Polyakov-independent two-leg coefficient and the wave together. Removing this term by changing the coarse external probe using the field-dependent root gauge would change the retained-coordinate observable; if done only as an internal covariant change of variables, the original source insertions must pull back as well, including their gauge factors. No physical Ward mass, full signed source, or #53 count is changed by an exact coordinate change.
+
+### Certified numerical margin
+
+The accompanying `verify_b_pole_brillouin.py` gives \(2.361<b_{\rm pole}<2.935\) using exact rational enclosures, rather than mesh convergence as evidence. In one positive octant both \(W=\sum y_i\) and \(D=2W+2\sum_{i<j}y_i y_j\), \(y_i=1-\cos k_i\), are coordinatewise increasing. Lower and upper corners of a \(24^4\) grid thus give upper and lower Riemann sums, respectively. The sole singular corner cube is upper bounded by the original \(W\) radial bound in a ball of radius \(2\pi/24\); its normalized contribution is at most \(3\pi^2/(2\cdot 24^2)\). Every cosine and term is enclosed by outward fixed-point rounding of exact Taylor/Machin rationals. Together with the exact shell bound this gives the improved threshold:
+\[
+ 0<\lambda\le 2/25
+ \quad\Longrightarrow\quad
+ b_{\rm cond}(3,J,\lambda)\ge 50/17>2.935>b_{\rm pole}.
+\]
+No evaluated numerical transverse trace or conclusion on the other side of the threshold is needed for this obstruction.
