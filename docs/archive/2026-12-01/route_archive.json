@@ -1,0 +1,26 @@
+{
+  "archive_date": "2026-12-01",
+  "parent_main_commit": "c926bd73b20bfa10a629bcedb10db691760f4741",
+  "operator": "lbotao399-stack",
+  "ai_system": "Google DeepMind Gemini (Antigravity)",
+  "active_core_route": "wilson_majorana",
+  "priority_directive": "NOVEMBER-CONSTRUCTION-PRIORITY.md",
+  "moved_directories": [
+    {"from": "n1/research/based_one_loop", "to": "archive/dormant_routes/native_25_26/based_one_loop", "route": "native_original"},
+    {"from": "n1/research/compact_reflection", "to": "archive/dormant_routes/native_25_26/compact_reflection", "route": "native_corners_and_original"},
+    {"from": "n1/research/winding_density", "to": "archive/dormant_routes/native_25_26/winding_density", "route": "native_corners"},
+    {"from": "n1/research/milestone25_20261124", "to": "archive/dormant_routes/native_25_26/milestone25_20261124", "route": "native_corners_and_original"},
+    {"from": "n1/research/stage25_20261124", "to": "archive/dormant_routes/native_25_26/stage25_20261124", "route": "native_corners_and_original"},
+    {"from": "n1/research/team_20261124/e01_native", "to": "archive/dormant_routes/native_25_26/e01_native", "route": "native_original"},
+    {"from": "n1/research/functional_20261126", "to": "archive/dormant_routes/continuum_flow_170/functional_20261126", "route": "continuum_flow_170"},
+    {"from": "n4", "to": "archive/dormant_routes/later_targets/n4", "route": "deferred_n4"},
+    {"from": "mssm", "to": "archive/dormant_routes/later_targets/mssm", "route": "deferred_mssm"}
+  ],
+  "archived_branches": [
+    {"branch": "work/e01-native-ledger-credit", "tag": "archive/branch/work/e01-native-ledger-credit", "sha": "99e23106"},
+    {"branch": "work/170-continuum-wilsonian-flow", "tag": "archive/branch/work/170-continuum-wilsonian-flow", "sha": "7a73cc47"},
+    {"branch": "work/170-weighted-flow-domain", "tag": "archive/branch/work/170-weighted-flow-domain", "sha": "3168068c"},
+    {"branch": "dot/lattice-q1-bb", "tag": "archive/branch/dot/lattice-q1-bb", "sha": "3bdc9dd7"}
+  ],
+  "archived_issues": [22, 23, 170]
+}

@@ -7,7 +7,6 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | directory | files | title | PRs |
 |---|---:|---|---|
 | [`n1/research/admissible_coarse_fold`](admissible_coarse_fold) | 3 | Local coarse-link coefficients on plaquette-admissible tori | #42 |
-| [`n1/research/based_one_loop`](based_one_loop) | 2 | The two angular coefficients of the original based-plaquette regulator |  |
 | [`n1/research/c12_joined_compensators_20261124`](c12_joined_compensators_20261124) | 19 | Joining strong compact collars: exact identities and connected bounds | #52 |
 | [`n1/research/c15_axis_quartic_20261125`](c15_axis_quartic_20261125) | 76 | C15: nonlinear reference, complete compact histories and exact axial obstructions | #71 |
 | [`n1/research/cliff40_20261126/01`](cliff40_20261126/01) | 12 | Cliff40 01 — the literal composed kernel and an admitted bare calendar | #157 |
@@ -26,14 +25,12 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/cliff40_20261126/review`](cliff40_20261126/review) | 3 | Integration review against the unchanged physical criteria | #156 |
 | [`n1/research/cliff40_20261126/symmetry_curvature_mass`](cliff40_20261126/symmetry_curvature_mass) | 6 | Cliff40 tasks 02, 06 and 13: reviewed research handoff | #158 |
 | [`n1/research/closure_gate_20261128`](closure_gate_20261128) | 7 | Closure Dependency Table, Two-Cutoff Cauchy Comparison, and Budget Gate (`#180`) | #182 |
-| [`n1/research/compact_reflection`](compact_reflection) | 10 | Local gauge observables with negative reflected expectation |  |
 | [`n1/research/continuum_20261123`](continuum_20261123) | 28 | The four-dimensional N=1 SU(2) continuum problem | #4 |
 | [`n1/research/continuum_20261124`](continuum_20261124) | 14 | Positive transfer and gauge-background locality |  |
 | [`n1/research/critical_closure_20261125`](critical_closure_20261125) | 22 | Critical Wilson blocking: stronger reference gaps and exact mass precision | #73 |
 | [`n1/research/flat_compact_gauge_response`](flat_compact_gauge_response) | 7 | Twenty curvature responses of the whole compact Wilson step at the flat field | #44 |
-| [`n1/research/functional_20261126`](functional_20261126) | 1 | A continuum Wilsonian route to four-dimensional supersymmetric Yang–Mills |  |
 | [`n1/research/intrinsic_covariance_20261125`](intrinsic_covariance_20261125) | 16 | Intrinsic linear covariance and complete local mass sources |  |
-| [`n1/research/milestone25_20261124`](milestone25_20261124) | 19 | Two completed obligations on the native N=1 SU(2) routes |  |
+| [`n1/research/november_majorana_transfer_20261201`](november_majorana_transfer_20261201) | 19 | November sources: Majorana pairs and pressure at the physical Ward mass |  |
 | [`n1/research/october_recovery_20261125`](october_recovery_20261125) | 33 | Recovery of the October Yang–Mills construction and its interface to the Wilson–Majorana measure | #124 |
 | [`n1/research/october_rg_inheritance_audit_20261125`](october_rg_inheritance_audit_20261125) | 36 | Independent October RG inheritance audit | #111 |
 | [`n1/research/october_route_20261125/w1_body_soul`](october_route_20261125/w1_body_soul) | 8 | W1 — Proposition P: reality, Gram bound, sub-step composition | #129 |
@@ -42,10 +39,9 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/october_route_20261125/w5_soul_step`](october_route_20261125/w5_soul_step) | 51 | W5: complete connected expansions and the free Dirac spatial bridge | #133, #159 |
 | [`n1/research/october_route_20261125/w6_two_parameter_shooting`](october_route_20261125/w6_two_parameter_shooting) | 9 | W6. Coupled reset on arbitrary parameter sets and its insertion into two-parameter shooting | #169 |
 | [`n1/research/october_route_20261125/w8_scope_decision`](october_route_20261125/w8_scope_decision) | 6 | W8: Scope Decision on `B08`, `B09`, `B10`, and `C14`–`C18` for `Route W-Oct` (`#122`) | #181 |
-| [`n1/research/openai_november_reproduction_20261201`](openai_november_reproduction_20261201) | 113 | Use the November OpenAI constructions to build 4d N=1 SYM |  |
+| [`n1/research/openai_november_reproduction_20261201`](openai_november_reproduction_20261201) | 115 | Use the November OpenAI constructions to build 4d N=1 SYM |  |
 | [`n1/research/quartic_20261123`](quartic_20261123) | 15 | Fourth-order SYM: an exact matching result and a joint-blocking construction | #2, #3 |
 | [`n1/research/shaoyang-verified-evidence-20261126`](shaoyang-verified-evidence-20261126) | 319 | Wilson–Majorana independently replayed companion assets | #163 |
-| [`n1/research/stage25_20261124`](stage25_20261124) | 23 | Stage 25: physical sources and complete fine-fermion locality |  |
 | [`n1/research/stage30_20261124`](stage30_20261124) | 63 | From the 25-point assessment to a coherent 30-point route |  |
 | [`n1/research/stage35_20261124`](stage35_20261124) | 47 | Research toward 35: two closures and the actual blocking obstructions |  |
 | [`n1/research/stage35_followup_20261124`](stage35_followup_20261124) | 65 | Wilson construction: 32 + 1 + 2 = 35 |  |
@@ -89,7 +85,6 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/stage45_wilson_signed_magnetic_20261128`](stage45_wilson_signed_magnetic_20261128) | 10 | Local capping of high electric representations in the signed physical state | #202 |
 | [`n1/research/team_20261124/b08`](team_20261124/b08) | 6 | B08, Wilson–Majorana: a Ward-functional condition for zero soft gluino mass | #75 |
 | [`n1/research/team_20261124/c14`](team_20261124/c14) | 158 | C14: canonical sources, signed normalization and finite Ward certificates | #80, #161 |
-| [`n1/research/team_20261124/e01_native`](team_20261124/e01_native) | 9 | E01: complete native-original spinor mixing basis | #26 |
 | [`n1/research/team_20261124/e07`](team_20261124/e07) | 9 | E07 Wilson: term-by-term inventory of the defect in the finite Ward identity |  |
 | [`n1/research/team_20261124/reproduce`](team_20261124/reproduce) | 1 | Replay receipt: finite Wilson non-Abelian fillings | #24 |
 | [`n1/research/two_cut_massive`](two_cut_massive) | 4 | Two local cuts in a uniformly massive Majorana integral | #40 |
@@ -105,8 +100,5 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/wilson_spin_winding`](wilson_spin_winding) | 7 | Spin free energy and low singular values of one Wilson–Majorana gluino |  |
 | [`n1/research/wilson_temporal_clover_sources`](wilson_temporal_clover_sources) | 6 | The temporal clover and the full gluino source integral |  |
 | [`n1/research/wilson_thermal_mass_root`](wilson_thermal_mass_root) | 6 | Two inequivalent mass conditions in the finite thermal Wilson integral |  |
-| [`n1/research/winding_density`](winding_density) | 4 | A compact winding correction for the four rigid supersymmetry ghosts |  |
 | [`research`](../../research) | 361 | October pure Yang–Mills: reproduction and understanding first | #3, #113, #114, #127 |
-| [`n4`](../../n4) | 6 | Four-dimensional twisted supersymmetric Yang–Mills |  |
-| [`mssm`](../../mssm) | 4 | Four-dimensional chiral gauge theory with MSSM field content |  |
 | [`lean`](../../lean) | 15 | Lean verification | #29 |

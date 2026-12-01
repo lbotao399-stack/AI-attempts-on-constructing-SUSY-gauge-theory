@@ -17,7 +17,7 @@ OUT = ROOT / 'n1' / 'research' / 'INDEX.md'
 ARCHIVE = ROOT / 'docs' / 'archive' / '2026-11-29' / 'pr_archive.json'
 # directories indexed one level deeper because they bundle many tasks
 DEEP = {'n1/research/cliff40_20261126', 'n1/research/october_route_20261125', 'n1/research/team_20261124'}
-ROOTS = ['n1/research', 'research', 'n4', 'mssm', 'lean']
+ROOTS = ['n1/research', 'research', 'lean']
 
 
 def title(d):

@@ -79,6 +79,27 @@ def validate(project, assessment, task_document, assessment_bytes, published=Fal
     sha(project["observed_main"], "project.observed_main")
     string(project["completion_target"], "project.completion_target")
 
+    if "research_priority" in project:
+        priority = project["research_priority"]
+        fields(priority, ("date", "title", "directive", "note_path", "workstreams"), "research_priority")
+        try:
+            datetime.date.fromisoformat(priority["date"])
+        except (TypeError, ValueError):
+            raise Invalid("research_priority.date: expected YYYY-MM-DD")
+        for name in ("title", "directive"):
+            string(priority[name], "research_priority." + name)
+        path(priority["note_path"], "research_priority.note_path")
+        require(isinstance(priority["workstreams"], list) and priority["workstreams"],
+                "research_priority.workstreams: expected nonempty list")
+        for lane in priority["workstreams"]:
+            fields(lane, ("title", "milestones", "issues", "next_result"), "research workstream")
+            for name in ("title", "milestones", "next_result"):
+                string(lane[name], "research workstream." + name)
+            require(isinstance(lane["issues"], list) and lane["issues"],
+                    "research workstream.issues: expected nonempty list")
+            for number in lane["issues"]:
+                integer(number, "research workstream issue")
+
     source = project["milestone_source"]
     fields(source, ("commit", "branch", "pull_request", "assessment_path", "assessment_blob",
                     "assessed_main", "proof_commit"), "milestone_source")
@@ -208,6 +229,27 @@ def file_link(project, path, ref, label=None):
     return "[{}]({}/blob/{}/{})".format(label or path, repo_url(project), ref, path)
 
 
+def render_priority(project):
+    priority = project.get("research_priority")
+    if priority is None:
+        return []
+    url = repo_url(project)
+    lines = ["## Current construction priority · 当前研究主线", "",
+             "**" + priority["date"] + ": " + priority["title"] + "**", "",
+             priority["directive"], "",
+             "Read [the central directive and pinned November sources](" + priority["note_path"] + ") "
+             "and [the current November transfer handoff](" + url + "/pull/268). "
+             "The dated scientific snapshot below remains a separate provenance record.", "",
+             "| Workstream | Existing milestones | Coordination entry points | Next required result |",
+             "|---|---|---|---|"]
+    for lane in priority["workstreams"]:
+        issues = ", ".join("[#{0}]({1}/issues/{0})".format(number, url) for number in lane["issues"])
+        lines.append("| {} | {} | {} | {} |".format(
+            table_text(lane["title"]), table_text(lane["milestones"]), issues,
+            table_text(lane["next_result"])))
+    return lines + [""]
+
+
 def render(project, assessment, task_document):
     url = repo_url(project)
     source = project["milestone_source"]
@@ -240,6 +282,8 @@ def render(project, assessment, task_document):
         "| Route | Scope | Main + reviewed PR evidence at assessment | Assessed main only |",
         "|---|---|---:|---:|",
     ]
+    baseline = lines.index("## Baseline and evidence · 基线与证据")
+    lines[baseline:baseline] = render_priority(project)
     for route in project["routes"]:
         lines.append("| {} | {} | {}/{} | {}/{} |".format(
             table_text(route["title"]), table_text(route["scope"]), assessment["route_scores"][route["id"]],

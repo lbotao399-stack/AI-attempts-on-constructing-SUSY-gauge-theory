@@ -1,0 +1,62 @@
+{
+  "repository": "yang-mills-group/OpenAI-chiral-20261115",
+  "commit": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+  "scope": "Source hashes were independently checked for exact retrieved bytes. Mathematical audit of complete operators only; no Lean build, field projection, determinant-line port, regulator activation, or score change.",
+  "sources": [
+    {
+      "path": "YM/CF/Matter/Rep.lean",
+      "git_blob_sha": "778ed64c0d1328d8cce57cc61311a77f8d766a48",
+      "url": "https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/CF/Matter/Rep.lean"
+    },
+    {
+      "path": "YM/CF/Matter/Anomaly.lean",
+      "git_blob_sha": "d149ddc6b89c62bd00530b0522a3084842af70a1",
+      "url": "https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/CF/Matter/Anomaly.lean"
+    },
+    {
+      "path": "YM/CF/Matter/Mass.lean",
+      "git_blob_sha": "5e0e1d6a688b5ab4b114ed8941518def2c1783f9",
+      "url": "https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/CF/Matter/Mass.lean"
+    },
+    {
+      "path": "YM/CF/Lattice/Frame.lean",
+      "git_blob_sha": "e422816d1e2a14c432510e05d4921517252b0fbc",
+      "url": "https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/CF/Lattice/Frame.lean"
+    },
+    {
+      "path": "YM/CF/Lattice/Overlap.lean",
+      "git_blob_sha": "87963f7dd352d0ef4ef29b075298251b2d95ad86",
+      "url": "https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/CF/Lattice/Overlap.lean"
+    },
+    {
+      "path": "YM/CF/Lattice/Local.lean",
+      "git_blob_sha": "26fdb72e7f23ce04b9faf07b8f989fa47b42e131",
+      "url": "https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/CF/Lattice/Local.lean"
+    },
+    {
+      "path": "YM/CF/Lattice/Cliff.lean",
+      "git_blob_sha": "aaea3fc5d8732937cb78b2bf3ab4575ca3fae30d",
+      "url": "https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/CF/Lattice/Cliff.lean"
+    },
+    {
+      "path": "YM/CF/Operator/Basic.lean",
+      "git_blob_sha": "ceb8f4d8a4d5aca32d6b0d02a447b7660f15323c",
+      "url": "https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/CF/Operator/Basic.lean"
+    },
+    {
+      "path": "YM/CF/Operator/Gap.lean",
+      "git_blob_sha": "db71bd3e8cf38dc64154e75552717e434acbc64d",
+      "url": "https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/CF/Operator/Gap.lean"
+    },
+    {
+      "path": "YM/CF/Operator/Series.lean",
+      "git_blob_sha": "1b15fc0b5224a50fdef22230ab250d9506651ff4",
+      "url": "https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/CF/Operator/Series.lean"
+    },
+    {
+      "path": "YM/CF/Fock/Compressed.lean",
+      "git_blob_sha": "600b261d9c206dd09cd0323c2e173e01b868a137",
+      "url": "https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/CF/Fock/Compressed.lean"
+    }
+  ]
+}

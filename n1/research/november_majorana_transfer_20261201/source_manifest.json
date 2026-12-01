@@ -1,0 +1,473 @@
+{
+  "repository": "yang-mills-group/OpenAI-chiral-20261115",
+  "commit": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+  "review_repository": "yang-mills-group/chiral",
+  "review_commit": "d90e1031fbd7cd06372bf359678e60bb92065533",
+  "retrieved_date": "2026-12-01",
+  "author": "ChatGPT GPT-6 Astra Pro /root/chiral_transfer",
+  "verification_scope": "Git blob identity, selected declaration ranges, exact four-case parity phase algebra; no Lean compilation or semantic theory certification.",
+  "files": [
+    {
+      "path": "YM/CF/Reflect/Cone.lean",
+      "blob_sha": "618a520c69521a266bde53acdafdab3b6a68c11e",
+      "url": "https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/CF/Reflect/Cone.lean",
+      "ranges": [
+        {
+          "start": 23,
+          "end": 39,
+          "markers": [
+            "def chord",
+            "lemma grade_phase",
+            "lemma multiplied"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "YM/CF/Buffered/Eligible.lean",
+      "blob_sha": "f0a83171a648de18f6588f66e70314cc4d407589",
+      "url": "https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/CF/Buffered/Eligible.lean",
+      "ranges": [
+        {
+          "start": 66,
+          "end": 71,
+          "markers": [
+            "structure TestFamily",
+            "InTest K wide S false",
+            "structure Eligible"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "YM/SU5/FiniteGaugeData/Marked/Chamber.lean",
+      "blob_sha": "9492783a7d475df91a5fde990f75ae9dcd93b410",
+      "url": "https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/SU5/FiniteGaugeData/Marked/Chamber.lean",
+      "ranges": [
+        {
+          "start": 26,
+          "end": 36,
+          "markers": [
+            "def rest",
+            "def stepgap",
+            "def addgap"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "YM/SU5/FiniteGaugeData/Marked/Journey/Smokestack.lean",
+      "blob_sha": "466da2a6ee3658581eb78247be2232defc31cde0",
+      "url": "https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/SU5/FiniteGaugeData/Marked/Journey/Smokestack.lean",
+      "ranges": [
+        {
+          "start": 22,
+          "end": 30,
+          "markers": [
+            "structure Metered",
+            "tally",
+            "fund"
+          ]
+        },
+        {
+          "start": 133,
+          "end": 160,
+          "markers": [
+            "lemma homestead",
+            "Real.exp"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "YM/SU5/FiniteGaugeData/Marked/Journey/Ignite.lean",
+      "blob_sha": "09416cef2bd7dfe62f8330f4510e05079e982504",
+      "url": "https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/SU5/FiniteGaugeData/Marked/Journey/Ignite.lean",
+      "ranges": [
+        {
+          "start": 24,
+          "end": 39,
+          "markers": [
+            ".X (Y.uv k)",
+            ".Q k p",
+            "abbrev solder",
+            "abbrev compass"
+          ]
+        },
+        {
+          "start": 42,
+          "end": 46,
+          "markers": [
+            "def heating",
+            "def duetCharge"
+          ]
+        },
+        {
+          "start": 75,
+          "end": 98,
+          "markers": [
+            "def collector",
+            "def listen",
+            "lemma boxprice"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "YM/SU5/FiniteGaugeData/Marked/Journey/Roll.lean",
+      "blob_sha": "3bcde97e8e8b547f63bd181e5b976043f372de2b",
+      "url": "https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/SU5/FiniteGaugeData/Marked/Journey/Roll.lean",
+      "ranges": [
+        {
+          "start": 26,
+          "end": 27,
+          "markers": [
+            "def sharp",
+            "def hot"
+          ]
+        },
+        {
+          "start": 50,
+          "end": 60,
+          "markers": [
+            "lemma rate",
+            "TestFamily"
+          ]
+        },
+        {
+          "start": 113,
+          "end": 123,
+          "markers": [
+            "lemma both",
+            "FigA"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "YM/SU5/FiniteGaugeData/Marked/Journey/Wake.lean",
+      "blob_sha": "914f737b8c60e3b322f4aa4c9d251d54b2371f1d",
+      "url": "https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/SU5/FiniteGaugeData/Marked/Journey/Wake.lean",
+      "ranges": [
+        {
+          "start": 29,
+          "end": 60,
+          "markers": [
+            "divisionBill",
+            "lemma awaken",
+            "Envelope g",
+            "p.fire.ratio_transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "YM/SU5/FiniteGaugeData/Tower/OnePlane.lean",
+      "blob_sha": "5557fca81a967423389408a78bdf0335b267dc29",
+      "url": "https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/SU5/FiniteGaugeData/Tower/OnePlane.lean",
+      "ranges": [
+        {
+          "start": 90,
+          "end": 95,
+          "markers": [
+            "def widthPair",
+            "structure clears"
+          ]
+        },
+        {
+          "start": 116,
+          "end": 121,
+          "markers": [
+            "lemma one_plane",
+            "clears"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "YM/SU5/FiniteGaugeData/Tower/Pairs.lean",
+      "blob_sha": "8c898eeb91d1cc7a31fded1cd4420953573f3e73",
+      "url": "https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/SU5/FiniteGaugeData/Tower/Pairs.lean",
+      "ranges": [
+        {
+          "start": 71,
+          "end": 82,
+          "markers": [
+            "def closefare",
+            "private lemma limited"
+          ]
+        },
+        {
+          "start": 94,
+          "end": 108,
+          "markers": [
+            "private lemma local_pair",
+            "private lemma split_pair"
+          ]
+        },
+        {
+          "start": 114,
+          "end": 140,
+          "markers": [
+            "lemma all_pair",
+            "S₀ ≤ U"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "YM/SU5/FiniteGaugeData/Tower/Distance.lean",
+      "blob_sha": "898aae48a70f3e4ad0ad05185cd02f6bcf212b6a",
+      "url": "https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/SU5/FiniteGaugeData/Tower/Distance.lean",
+      "ranges": [
+        {
+          "start": 43,
+          "end": 64,
+          "markers": [
+            "def Grip",
+            "lemma tandem",
+            "lemma transfers",
+            "awaken"
+          ]
+        },
+        {
+          "start": 67,
+          "end": 77,
+          "markers": [
+            "lemma pair_budget",
+            "lemma early"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "YM/SU5/Reconstruction/Quanta/Perseus.lean",
+      "blob_sha": "e269946317e2862f7be9533a6889d8e1da25368b",
+      "url": "https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/SU5/Reconstruction/Quanta/Perseus.lean",
+      "ranges": [
+        {
+          "start": 84,
+          "end": 131,
+          "markers": [
+            "theorem fixed_poles",
+            "theorem from_poles",
+            "theorem pole_positive",
+            "trace_mul_star"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "YM/SU5/Reconstruction/Quanta/Magneto.lean",
+      "blob_sha": "b267fc52efefbaf107810dc83751f4263efc3603",
+      "url": "https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/SU5/Reconstruction/Quanta/Magneto.lean",
+      "ranges": [
+        {
+          "start": 90,
+          "end": 100,
+          "markers": [
+            "lemma strata_trace",
+            "lemma strata_gram"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "YM/SU5/Reconstruction/Quanta/Lamplight.lean",
+      "blob_sha": "0ae62a3467ce55f848a06db09427304a11500ea4",
+      "url": "https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/SU5/Reconstruction/Quanta/Lamplight.lean",
+      "ranges": [
+        {
+          "start": 26,
+          "end": 63,
+          "markers": [
+            "lemma poly_num",
+            "lemma soot_pole",
+            "lemma polar_onward",
+            "AtSupport g₀"
+          ]
+        },
+        {
+          "start": 99,
+          "end": 103,
+          "markers": [
+            "lemma lamp_poles",
+            "chord g₀"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "YM/SU5/Reconstruction/Quanta/NorthTapes.lean",
+      "blob_sha": "6a0402835b9c9dff4cfdf8b7cdd06d9523808ad9",
+      "url": "https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/SU5/Reconstruction/Quanta/NorthTapes.lean",
+      "ranges": [
+        {
+          "start": 23,
+          "end": 58,
+          "markers": [
+            "def poleForm",
+            "lemma hot_positive",
+            "lemma I_positive",
+            "lemma election0"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "YM/SU5/Reconstruction/Quanta/Core.lean",
+      "blob_sha": "e3320dd20076d4c94d92ce7d3c80e11f22cffe9a",
+      "url": "https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/SU5/Reconstruction/Quanta/Core.lean",
+      "ranges": [
+        {
+          "start": 48,
+          "end": 81,
+          "markers": [
+            "lemma steel_grade",
+            "lemma steel_odd",
+            "lemma sharp_parity"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "YM/SU5/Reconstruction/AllGrades/GChess.lean",
+      "blob_sha": "69d8e6889e919100388ba39dbf2999be4b83be92",
+      "url": "https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/SU5/Reconstruction/AllGrades/GChess.lean",
+      "ranges": [
+        {
+          "start": 38,
+          "end": 58,
+          "markers": [
+            "private def spireMark",
+            "Complex.I",
+            "variable (φ:"
+          ]
+        },
+        {
+          "start": 66,
+          "end": 101,
+          "markers": [
+            "def pres_ent",
+            "def gradeWise",
+            "private lemma split_pair"
+          ]
+        },
+        {
+          "start": 104,
+          "end": 136,
+          "markers": [
+            "private lemma mark_comm",
+            "lemma pair_for_odd",
+            "S₀ ≤ U"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "YM/SU5/Reconstruction/AllGrades/ReachMarket.lean",
+      "blob_sha": "c37c584d01a23f6bdb039b04bb3ee409064c643d",
+      "url": "https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/SU5/Reconstruction/AllGrades/ReachMarket.lean",
+      "ranges": [
+        {
+          "start": 26,
+          "end": 55,
+          "markers": [
+            "lemma choral_hot",
+            "lemma hotChess",
+            "lemma root_budget_odd",
+            "lemma root_budget(b'"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "YM/SU5/FiniteGaugeData/LocalLimit/Transfer/Divide.lean",
+      "blob_sha": "5c2ef7b88527c13bd847d42abd6972982e35b180",
+      "url": "https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/SU5/FiniteGaugeData/LocalLimit/Transfer/Divide.lean",
+      "ranges": [
+        {
+          "start": 76,
+          "end": 92,
+          "markers": [
+            "lemma strip_difference",
+            "funded_ratio",
+            "p'.lower"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "YM/SU5/FiniteGaugeData/LocalLimit/Transfer/Bridge.lean",
+      "blob_sha": "a22f241a83a625063a44b09d645be7a8b43ab6cd",
+      "url": "https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/SU5/FiniteGaugeData/LocalLimit/Transfer/Bridge.lean",
+      "ranges": [
+        {
+          "start": 64,
+          "end": 67,
+          "markers": [
+            "def thermalCost",
+            "def outage"
+          ]
+        },
+        {
+          "start": 95,
+          "end": 124,
+          "markers": [
+            "def divisionBill",
+            "lemma shrinks",
+            "structure Gap",
+            "priceA",
+            "priceH",
+            "ratio_transfer"
+          ]
+        },
+        {
+          "start": 144,
+          "end": 153,
+          "markers": [
+            "lemma Gap.mark_bound",
+            "Marks.ratio"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "YM/SU5/FiniteGaugeData/LocalLimit/Transfer/Cone.lean",
+      "blob_sha": "9f46ac1f7fe923284644c7998940c3dadc8bd75b",
+      "url": "https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/SU5/FiniteGaugeData/LocalLimit/Transfer/Cone.lean",
+      "ranges": [
+        {
+          "start": 39,
+          "end": 39,
+          "markers": [
+            "def cone"
+          ]
+        },
+        {
+          "start": 54,
+          "end": 54,
+          "markers": [
+            "abbrev game"
+          ]
+        },
+        {
+          "start": 72,
+          "end": 73,
+          "markers": [
+            "def decay"
+          ]
+        },
+        {
+          "start": 80,
+          "end": 98,
+          "markers": [
+            "lemma collapse",
+            "def postage",
+            "lemma sites_postage"
+          ]
+        }
+      ]
+    }
+  ]
+}

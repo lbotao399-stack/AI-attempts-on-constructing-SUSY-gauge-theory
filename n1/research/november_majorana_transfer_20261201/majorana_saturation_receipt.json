@@ -1,0 +1,124 @@
+{
+  "free_thermal_checks": [
+    {
+      "exact_value": "19385957354585762199169/303256405652583481344",
+      "formula_checked": true,
+      "majorana_dimension": 12,
+      "time_extent": 1
+    },
+    {
+      "exact_value": "5872116038949034620856874275090077646890625/91964447569324266455397216763054796046336",
+      "formula_checked": true,
+      "majorana_dimension": 24,
+      "time_extent": 2
+    },
+    {
+      "exact_value": "1778697530678040755631999141109994117819856330653201511459925441/27888807817698744679193241387651928880622562346233834015555584",
+      "formula_checked": true,
+      "majorana_dimension": 36,
+      "time_extent": 3
+    },
+    {
+      "exact_value": "538777774704503765167541995234272397665908951057340415198639902853068137001783483649/8457459616730991980632630784883057249722913621640606510903064570467430057059024896",
+      "formula_checked": true,
+      "majorana_dimension": 48,
+      "time_extent": 4
+    }
+  ],
+  "mass_contact_checks": [
+    {
+      "case": "noncommuting",
+      "full_source_saturation_coefficient": "892116677318287823575225/36694025083962601242624",
+      "sixth_difference_divided_by_720": "892116677318287823575225/36694025083962601242624"
+    },
+    {
+      "case": "singular",
+      "full_source_saturation_coefficient": "1",
+      "sixth_difference_divided_by_720": "1"
+    }
+  ],
+  "noncommuting_backgrounds": [
+    {
+      "all_saturated": "1",
+      "alternating_saturation": "39192337012082970500611255801/9257091317798643632701440000",
+      "full_signed_pfaffian": "36369363847031301511413657828276413965807622336509181/67935988203967168281464338891855934317198835712000",
+      "majorana_dimension": 24,
+      "mass": "-1/2592",
+      "onsite_orientation": true,
+      "saturation_lower_bound": "302555099950284767041/303256405652583481344",
+      "spatial_factorization": true,
+      "temporal_holonomy_independence": true,
+      "time_extent": 2
+    },
+    {
+      "all_saturated": "1",
+      "alternating_saturation": "129454096/30525625",
+      "full_signed_pfaffian": "3159128244384930338/5888792429251875",
+      "majorana_dimension": 24,
+      "mass": "0",
+      "onsite_orientation": true,
+      "saturation_lower_bound": "1",
+      "spatial_factorization": true,
+      "temporal_holonomy_independence": true,
+      "time_extent": 2
+    },
+    {
+      "all_saturated": "1",
+      "alternating_saturation": "39323324778819054031428668281/9257091317798643632701440000",
+      "full_signed_pfaffian": "182606440469638189891772723658866960804735468694742513/339679941019835841407321694459279671585994178560000",
+      "majorana_dimension": 24,
+      "mass": "1/2592",
+      "onsite_orientation": true,
+      "saturation_lower_bound": "303959065487839328449/303256405652583481344",
+      "spatial_factorization": true,
+      "temporal_holonomy_independence": true,
+      "time_extent": 2
+    },
+    {
+      "all_saturated": "1",
+      "alternating_saturation": "1536039280468688703788028262810635695623247374654256151601/85693739666063028564953506606847512602952178073600000000",
+      "full_signed_pfaffian": "363943534560482058491803844190894180947068095218824983178461226464821201060895477822588091059919687116615991657/12037736912555849893621134749628430338352064369194401417010811327013352784288911112633575836903014400000000",
+      "majorana_dimension": 48,
+      "mass": "-1/2592",
+      "onsite_orientation": true,
+      "saturation_lower_bound": "91539588505926805443604522588167639895681/91964447569324266455397216763054796046336",
+      "spatial_factorization": true,
+      "temporal_holonomy_independence": true,
+      "time_extent": 4
+    },
+    {
+      "all_saturated": "1",
+      "alternating_saturation": "16758362971177216/931813781640625",
+      "full_signed_pfaffian": "2442060923362521449119326576649296530036/80397958975002013137147722588203125",
+      "majorana_dimension": 48,
+      "mass": "0",
+      "onsite_orientation": true,
+      "saturation_lower_bound": "1",
+      "spatial_factorization": true,
+      "temporal_holonomy_independence": true,
+      "time_extent": 4
+    },
+    {
+      "all_saturated": "1",
+      "alternating_saturation": "1546323871660484604661870333813979487164213537917135494961/85693739666063028564953506606847512602952178073600000000",
+      "full_signed_pfaffian": "367348905650711662448698945938865469352441746770953549974054243459178298051694026541246760711609291470003317609/12037736912555849893621134749628430338352064369194401417010811327013352784288911112633575836903014400000000",
+      "majorana_dimension": 48,
+      "mass": "1/2592",
+      "onsite_orientation": true,
+      "saturation_lower_bound": "92391113492240597529159090751571300745601/91964447569324266455397216763054796046336",
+      "spatial_factorization": true,
+      "temporal_holonomy_independence": true,
+      "time_extent": 4
+    }
+  ],
+  "passed": true,
+  "scope": "Exact finite original Wilson--Majorana identities; no gauge integration or continuum theorem is computed.",
+  "singular_background_control": {
+    "alternating_saturation": "1",
+    "full_signed_pfaffian": "0",
+    "majorana_dimension": 24,
+    "rank": 16,
+    "rejected_inference": "The gauge-integrated pressure bound is not a pointwise Pfaffian bound."
+  },
+  "sympy_version": "1.14.0"
+}

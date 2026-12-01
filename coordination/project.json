@@ -16,18 +16,18 @@
   "routes": [
     {
       "id": "native_original",
-      "title": "Native original",
-      "scope": "Fundamental-admissible compact measure, original based-plaquette gauge action, native blocked adjoint gluino."
+      "title": "Native original [ARCHIVED]",
+      "scope": "Archived / frozen at 25/100 (isolated under archive/dormant_routes/native_25_26/): fundamental-admissible compact measure, original based-plaquette gauge action, native blocked adjoint gluino."
     },
     {
       "id": "native_corners",
-      "title": "Native four-corner",
-      "scope": "Four-corner gauge-action variant with native fermion geometry and its own normalized measure."
+      "title": "Native four-corner [ARCHIVED]",
+      "scope": "Archived / frozen at 26/100 (isolated under archive/dormant_routes/native_25_26/): four-corner gauge-action variant with native fermion geometry and its own normalized measure."
     },
     {
       "id": "wilson_majorana",
-      "title": "Wilson–Majorana",
-      "scope": "Ordinary Wilson gauge action with one Wilson adjoint Majorana field, stated temporal boundary conditions; the interacting mass trajectory remains open."
+      "title": "Wilson–Majorana [ACTIVE CORE]",
+      "scope": "Active core route (prioritizing November OpenAI massive-QCD and chiral SU(5) transfer per NOVEMBER-CONSTRUCTION-PRIORITY.md): ordinary Wilson gauge action with one Wilson adjoint Majorana field and stated temporal boundary conditions."
     }
   ],
   "pull_requests": [
@@ -199,5 +199,80 @@
       "base_ref": "codex/n1-milestone-map-20261124",
       "role": "Separately reviewed ten-file Issue107 follow-up at science 38750b16933fdfb1198d8f589f0586d5e6f6af02 and evidence-only metadata b1ad828db63243a62941cc7416fe970710ffc654. Complete auxiliary Ward inference counterexamples and intrinsic-domain noninclusion retain their exact scopes, all 806 inherited blobs, the frozen PR108 packet, 640 prior evidence objects, 75 criteria and 225 whole route records. No new credit. Observed pre-provenance head."
     }
-  ]
+  ],
+  "research_priority": {
+    "date": "2026-12-01",
+    "title": "November OpenAI QCD and chiral SU(5) to the full N=1 SU(2) SYM construction",
+    "directive": "All active and queued research tasks serve the original 100-point target through the November massive-QCD and chiral-SU(5) constructions. Wilson–Majorana is the active core. October reproduction and finite calculations are supporting suppliers when needed by this program.",
+    "note_path": "NOVEMBER-CONSTRUCTION-PRIORITY.md",
+    "workstreams": [
+      {
+        "title": "Critical mass and physical normalization",
+        "milestones": "B08",
+        "issues": [
+          15,
+          104,
+          107,
+          120,
+          147,
+          148,
+          150
+        ],
+        "next_result": "One admissible physical massless trajectory with mass/current calibration and the actual denominator margin."
+      },
+      {
+        "title": "Complete gauge–Majorana integration",
+        "milestones": "C15–C17",
+        "issues": [
+          118,
+          119,
+          134,
+          139,
+          144,
+          146,
+          149,
+          151
+        ],
+        "next_result": "The full generated output satisfies the next input domain with constants uniform in the required scales."
+      },
+      {
+        "title": "Physical sources and signed normalization",
+        "milestones": "C14, C18",
+        "issues": [
+          14,
+          121,
+          145,
+          152,
+          153
+        ],
+        "next_result": "Full source and saturation bounds at physical resolution with the original signed normalization."
+      },
+      {
+        "title": "Continuum and local reconstruction",
+        "milestones": "D01–D12",
+        "issues": [
+          134
+        ],
+        "next_result": "One interacting graded hierarchy with both limits, reflection positivity, locality and positive reconstruction."
+      },
+      {
+        "title": "Supersymmetry restoration and currents",
+        "milestones": "E01–E16",
+        "issues": [
+          16,
+          147,
+          149
+        ],
+        "next_result": "Renormalized full supercurrent Ward identities, mixing and coincident contacts on that same hierarchy."
+      },
+      {
+        "title": "Supercharges and supersymmetric vacuum",
+        "milestones": "F01–F10",
+        "issues": [
+          134
+        ],
+        "next_result": "Four real charges on one dense domain, their exact algebra and the stated supersymmetric vacuum."
+      }
+    ]
+  }
 }

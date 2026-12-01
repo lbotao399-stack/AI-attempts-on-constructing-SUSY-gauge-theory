@@ -6,10 +6,11 @@
       "title": "新人复现 / Reproduce a pinned certificate",
       "milestone": null,
       "route": "coordination",
-      "priority": 1,
+      "priority": 3,
       "entry_level": true,
       "summary": "Can a newcomer reproduce the exact finite non-Abelian filling certificate at its pinned source revision and explain precisely what it checks?",
       "prerequisites": [
+        "Owner priority, 2026-12-01: first read NOVEMBER-CONSTRUCTION-PRIORITY.md on current main and the current PR #268 handoff. Use a pinned November QCD/SU(5) supplier to advance this task toward the full 100-point N=1 SU(2) SYM target; independent October replay or finite examples must resolve a named transfer hypothesis.",
         "Read COORDINATION.md and AGENTS.md on current main; claim the linked Issue before overlapping work.",
         "Use an isolated Python environment with requirements from the pinned research revision.",
         "The input files are on PR #8; their scientific scope is read from the linked proof notes."
@@ -51,10 +52,11 @@
       "title": "基线核对 / Audit main and research PRs",
       "milestone": null,
       "route": "coordination",
-      "priority": 1,
+      "priority": 3,
       "entry_level": false,
       "summary": "Which pinned facts belong to main, which to open PRs, and which current main results postdate the score assessment?",
       "prerequisites": [
+        "Owner priority, 2026-12-01: first read NOVEMBER-CONSTRUCTION-PRIORITY.md on current main and the current PR #268 handoff. Use a pinned November QCD/SU(5) supplier to advance this task toward the full 100-point N=1 SU(2) SYM target; independent October replay or finite examples must resolve a named transfer hypothesis.",
         "Read COORDINATION.md and AGENTS.md on current main; claim the linked Issue before overlapping work.",
         "Use repository and PR metadata; compare exact commits rather than changing branch names."
       ],
@@ -100,6 +102,7 @@
       "entry_level": false,
       "summary": "Which exact gauge-weighted or nonlocal estimate could replace the disproved pointwise time-local majorant for the actual hierarchical rows?",
       "prerequisites": [
+        "Owner priority, 2026-12-01: first read NOVEMBER-CONSTRUCTION-PRIORITY.md on current main and the current PR #268 handoff. Use a pinned November QCD/SU(5) supplier to advance this task toward the full 100-point N=1 SU(2) SYM target; independent October replay or finite examples must resolve a named transfer hypothesis.",
         "Read COORDINATION.md and AGENTS.md on current main; claim the linked Issue before overlapping work.",
         "Read the pinned milestone workflow and obstruction register; keep the Wilson measure, physical sources and mass interval explicit.",
         "PR #8 inputs are not all present on main. Fetch the declared research base or read pinned sources in a separate worktree."
@@ -151,10 +154,11 @@
       "title": "B08：interacting mass-renormalization condition",
       "milestone": "B08",
       "route": "wilson_majorana",
-      "priority": 2,
+      "priority": 1,
       "entry_level": false,
       "summary": "What explicit gauge-invariant condition can define zero soft gluino mass and be compared with the common domain of the existing source/transfer estimates?",
       "prerequisites": [
+        "Owner priority, 2026-12-01: first read NOVEMBER-CONSTRUCTION-PRIORITY.md on current main and the current PR #268 handoff. Use a pinned November QCD/SU(5) supplier to advance this task toward the full 100-point N=1 SU(2) SYM target; independent October replay or finite examples must resolve a named transfer hypothesis.",
         "Read COORDINATION.md and AGENTS.md on current main; claim the linked Issue before overlapping work.",
         "Read the pinned milestone workflow and obstruction register; keep the Wilson measure, physical sources and mass interval explicit.",
         "PR #8 inputs are not all present on main. Fetch the declared research base or read pinned sources in a separate worktree."
@@ -206,6 +210,7 @@
       "entry_level": false,
       "summary": "Which exact source-weighted estimate is missing for each term of the actual Wilson current identity after the existing contact/high-energy subtractions?",
       "prerequisites": [
+        "Owner priority, 2026-12-01: first read NOVEMBER-CONSTRUCTION-PRIORITY.md on current main and the current PR #268 handoff. Use a pinned November QCD/SU(5) supplier to advance this task toward the full 100-point N=1 SU(2) SYM target; independent October replay or finite examples must resolve a named transfer hypothesis.",
         "Read COORDINATION.md and AGENTS.md on current main; claim the linked Issue before overlapping work.",
         "Read the pinned milestone workflow and obstruction register; keep the Wilson measure, physical sources and mass interval explicit.",
         "PR #8 inputs are not all present on main. Fetch the declared research base or read pinned sources in a separate worktree."
@@ -257,6 +262,7 @@
       "entry_level": false,
       "summary": "Continue the accepted Wilson score 40 toward 45 by proving the unchanged B08, C14 and C15 physical interfaces. The target is not an awarded score.",
       "prerequisites": [
+        "Owner priority, 2026-12-01: first read NOVEMBER-CONSTRUCTION-PRIORITY.md on current main and the current PR #268 handoff. Use a pinned November QCD/SU(5) supplier to advance this task toward the full 100-point N=1 SU(2) SYM target; independent October replay or finite examples must resolve a named transfer hypothesis.",
         "Read live Issue 72, current main instructions and the immutable canonical input a573a6a4aab8412655530317e6e4fae2dac7e617. Human operator: Li Botao; AI system: ChatGPT, GPT-6 Astra Pro, with separately attributed authoring and review agents.",
         "Preserve the concurrent bounded scopes of Issues 68, 69 and 74. The canonical assessment remains e82670eaaf1b004d1687534df7379503668b00fb, with route totals 25, 26 and 40.",
         "Retain the actual complete averaged gauge kernels, all Majorana coordinates, original physical sources and contacts, every higher fermion degree, compact field and saturated sector."
@@ -307,6 +313,7 @@
       "entry_level": false,
       "summary": "Issue 104 continues the accepted Wilson score 40 toward the requested next complete point 41, under Issues 72 and 15. The bounded packet sharpens the complete original mass/source/scalar inputs and records an exact continuation state. The numerical goal remains unfulfilled until a whole unchanged criterion is proved.",
       "prerequisites": [
+        "Owner priority, 2026-12-01: first read NOVEMBER-CONSTRUCTION-PRIORITY.md on current main and the current PR #268 handoff. Use a pinned November QCD/SU(5) supplier to advance this task toward the full 100-point N=1 SU(2) SYM target; independent October replay or finite examples must resolve a named transfer hypothesis.",
         "Read the live Issue 104, parent Issues 72 and 15, and current repository instructions. Human operator Li Botao; AI system ChatGPT, GPT-6 Astra Pro, with distinct authoring and reviewing agents.",
         "Use scientific input 510b290145227725715cff8cd36b0842652beb48, tree 9d97f9168ab792f576f2e443339454315cbdbb07, and the frozen original B08 criterion. Preserve the concurrent PR75/76/80/81, Issue96/PR102 and Issue103 scopes.",
         "Keep the original Wilson regulator, every Majorana coordinate and source degree, all mass marks, contacts and saturation, signed normalization, exact kernel scalar and opposite reference compensation."
@@ -366,6 +373,7 @@
       "entry_level": false,
       "summary": "Issue 107 continues Issue 104 and the accepted Wilson score 40 toward the requested complete point 41. The bounded packet improves the actual complete source functional, physical Ward mass response and full scalar first-output component, with a durable continuation record. The numerical goal remains unfulfilled until a whole unchanged criterion is proved.",
       "prerequisites": [
+        "Owner priority, 2026-12-01: first read NOVEMBER-CONSTRUCTION-PRIORITY.md on current main and the current PR #268 handoff. Use a pinned November QCD/SU(5) supplier to advance this task toward the full 100-point N=1 SU(2) SYM target; independent October replay or finite examples must resolve a named transfer hypothesis.",
         "Read live Issue 107, parent Issue 104, and current repository instructions. Human operator Li Botao; AI system ChatGPT, GPT-6 Astra Pro, with distinct authoring and reviewing agents.",
         "Use canonical input 2f0b265f2b170a2c7c3f354fbc8b1d03f88c86bb, tree 31587ec76d6ec217afda33809b1576a5ffdf16d3, and the unchanged B08/C14/C15/C18 criteria. Preserve the separately pinned concurrent PR75/80/81/93/94/97/100/102/105 scopes and histories.",
         "Retain the original Wilson regulator, all 12 Majorana coordinates per site, every source degree, contacts, saturation, original clovers and thermal seam, exact scalar vacuum and opposite reference compensation.",
@@ -444,10 +452,11 @@
       "title": "Recover the October Yang–Mills construction and map its ultraviolet induction to the Wilson–Majorana gates",
       "milestone": "C15",
       "route": "wilson_majorana",
-      "priority": 1,
+      "priority": 2,
       "entry_level": false,
       "summary": "Independent goal: recover, with exact Lean source pointers, the proof architecture of the pure Yang–Mills construction submitted on 28 October 2026 (yang-mills-group/YM at b379615f559643d30b49fb2e05e1efb83d755fc8, package submissions/openai-20261028), and determine stage by stage what its fixed-volume ultraviolet induction, infinite-volume extraction and reconstruction require in order to hold for the Wilson–Majorana regulator. C15 is the first gate interfaced; B08, C14–C18, D01–D12 and E09–E14 are also interfaced. Live ownership and status remain on Issue 85.",
       "prerequisites": [
+        "Owner priority, 2026-12-01: first read NOVEMBER-CONSTRUCTION-PRIORITY.md on current main and the current PR #268 handoff. Use a pinned November QCD/SU(5) supplier to advance this task toward the full 100-point N=1 SU(2) SYM target; independent October replay or finite examples must resolve a named transfer hypothesis.",
         "Read COORDINATION.md and AGENTS.md on current main and Issue 85. The October source is external and read-only; cite it by path, declaration and line at the pinned commit.",
         "Read the existing reproduction in PR 53, directory n1/research/october_ym_majorana_20261124/october/, before claiming novelty.",
         "Keep the pure-gauge theorem and every statement about the Majorana measure separate; a recovered description is not a proof for the supersymmetric regulator."
@@ -490,6 +499,7 @@
       "entry_level": false,
       "summary": "Complete Proposition P of ROUTE.md: prove the reality hypothesis (R) through an antilinear involution and the smallness hypothesis (S) through a Gram-type Grassmann norm, for the exact step with the coarse Majorana field retained.",
       "prerequisites": [
+        "Owner priority, 2026-12-01: first read NOVEMBER-CONSTRUCTION-PRIORITY.md on current main and the current PR #268 handoff. Use a pinned November QCD/SU(5) supplier to advance this task toward the full 100-point N=1 SU(2) SYM target; independent October replay or finite examples must resolve a named transfer hypothesis.",
         "Read Issue 85, ROUTE.md (Proposition P, Theorem T, work packages) and the live work-package Issue; claim by assignment and comment.",
         "Use the canonical Wilson packets on codex/n1-milestone-map-20261124 and the October source yang-mills-group/YM@b379615 read-only; cite October statements by path, declaration and line."
       ],
@@ -536,6 +546,7 @@
       "entry_level": false,
       "summary": "Review note 15 and complete the covariant centred ratio-3 fermion block: composition over sub-steps, decay of (D+aQ^TQ)^{-1} uniform in sub-steps, level and volume on every compact field, and its covariance group under the antiperiodic seam compatible with the October BlockControl.",
       "prerequisites": [
+        "Owner priority, 2026-12-01: first read NOVEMBER-CONSTRUCTION-PRIORITY.md on current main and the current PR #268 handoff. Use a pinned November QCD/SU(5) supplier to advance this task toward the full 100-point N=1 SU(2) SYM target; independent October replay or finite examples must resolve a named transfer hypothesis.",
         "Read Issue 85, ROUTE.md (Proposition P, Theorem T, work packages) and the live work-package Issue; claim by assignment and comment.",
         "Use the canonical Wilson packets on codex/n1-milestone-map-20261124 and the October source yang-mills-group/YM@b379615 read-only; cite October statements by path, declaration and line."
       ],
@@ -585,6 +596,7 @@
       "entry_level": false,
       "summary": "Show that log f_k (fine Pfaffian of the gapped operator and the fermion cumulant factor) is carried by the October Rep: vacuum scalar, coupling shift with the lattice fermion slope, regular activities within the allowance on the small-field set, and a large-field bound; review and continue note 16.",
       "prerequisites": [
+        "Owner priority, 2026-12-01: first read NOVEMBER-CONSTRUCTION-PRIORITY.md on current main and the current PR #268 handoff. Use a pinned November QCD/SU(5) supplier to advance this task toward the full 100-point N=1 SU(2) SYM target; independent October replay or finite examples must resolve a named transfer hypothesis.",
         "Read Issue 85, ROUTE.md (Proposition P, Theorem T, work packages) and the live work-package Issue; claim by assignment and comment.",
         "Use the canonical Wilson packets on codex/n1-milestone-map-20261124 and the October source yang-mills-group/YM@b379615 read-only; cite October statements by path, declaration and line."
       ],
@@ -636,6 +648,7 @@
       "entry_level": true,
       "summary": "For the covariant ratio-3^j block, determine the invariant manifold of the map D -> a - a^2 Q (D + aQ^TQ)^{-1} Q^T with rescaling at U = 1 under thermal boundary conditions, contraction of irrelevant bilinears, the mass and normalization maps and the gap along the manifold; then slowly varying backgrounds.",
       "prerequisites": [
+        "Owner priority, 2026-12-01: first read NOVEMBER-CONSTRUCTION-PRIORITY.md on current main and the current PR #268 handoff. Use a pinned November QCD/SU(5) supplier to advance this task toward the full 100-point N=1 SU(2) SYM target; independent October replay or finite examples must resolve a named transfer hypothesis.",
         "Read Issue 85, ROUTE.md (Proposition P, Theorem T, work packages) and the live work-package Issue; claim by assignment and comment.",
         "Use the canonical Wilson packets on codex/n1-milestone-map-20261124 and the October source yang-mills-group/YM@b379615 read-only; cite October statements by path, declaration and line."
       ],
@@ -677,10 +690,11 @@
       "title": "W5: Grassmann soul step under the October conditional gauge measure",
       "milestone": "C15",
       "route": "wilson_majorana",
-      "priority": 2,
+      "priority": 1,
       "entry_level": false,
       "summary": "Bound the cumulant expansion of the Grassmann soul under the conditional gauge measures of Proposition P with October weights, extract the mass and normalization coordinates, and close the irrelevant remainder with level-only constants.",
       "prerequisites": [
+        "Owner priority, 2026-12-01: first read NOVEMBER-CONSTRUCTION-PRIORITY.md on current main and the current PR #268 handoff. Use a pinned November QCD/SU(5) supplier to advance this task toward the full 100-point N=1 SU(2) SYM target; independent October replay or finite examples must resolve a named transfer hypothesis.",
         "Read Issue 85, ROUTE.md (Proposition P, Theorem T, work packages) and the live work-package Issue; claim by assignment and comment.",
         "Use the canonical Wilson packets on codex/n1-milestone-map-20261124 and the October source yang-mills-group/YM@b379615 read-only; cite October statements by path, declaration and line."
       ],
@@ -738,10 +752,11 @@
       "title": "W6: two-parameter one-step theorem and shooting for (beta, mu)",
       "milestone": "B08",
       "route": "wilson_majorana",
-      "priority": 2,
+      "priority": 1,
       "entry_level": false,
       "summary": "Extend the October scalar reset to two unknowns on every nonempty compact parameter set and assemble the trajectory with Corollary S2 of note 14; mass gate from the fermion renormalization map; condition mu(0) = 0 at the reference scale.",
       "prerequisites": [
+        "Owner priority, 2026-12-01: first read NOVEMBER-CONSTRUCTION-PRIORITY.md on current main and the current PR #268 handoff. Use a pinned November QCD/SU(5) supplier to advance this task toward the full 100-point N=1 SU(2) SYM target; independent October replay or finite examples must resolve a named transfer hypothesis.",
         "Read Issue 85, ROUTE.md (Proposition P, Theorem T, work packages) and the live work-package Issue; claim by assignment and comment.",
         "Use the canonical Wilson packets on codex/n1-milestone-map-20261124 and the October source yang-mills-group/YM@b379615 read-only; cite October statements by path, declaration and line."
       ],
@@ -788,10 +803,11 @@
       "title": "W7: level-0 Berezin integral and normalized source ratios",
       "milestone": "C18",
       "route": "wilson_majorana",
-      "priority": 2,
+      "priority": 1,
       "entry_level": false,
       "summary": "At fixed period, bound the level-0 Berezin integral away from zero uniformly in the cutoff and bound the normalized source functionals of C14 through the same representation.",
       "prerequisites": [
+        "Owner priority, 2026-12-01: first read NOVEMBER-CONSTRUCTION-PRIORITY.md on current main and the current PR #268 handoff. Use a pinned November QCD/SU(5) supplier to advance this task toward the full 100-point N=1 SU(2) SYM target; independent October replay or finite examples must resolve a named transfer hypothesis.",
         "Read Issue 85, ROUTE.md (Proposition P, Theorem T, work packages) and the live work-package Issue; claim by assignment and comment.",
         "Use the canonical Wilson packets on codex/n1-milestone-map-20261124 and the October source yang-mills-group/YM@b379615 read-only; cite October statements by path, declaration and line."
       ],
@@ -833,6 +849,7 @@
       "entry_level": false,
       "summary": "Decide clause by clause whether the unchanged acceptance texts admit the October lattice family with ratio 3^j blocks, the October gauge kernel as blocking device, the retained Grassmann representation and the reference-scale mass condition; no acceptance text is changed.",
       "prerequisites": [
+        "Owner priority, 2026-12-01: first read NOVEMBER-CONSTRUCTION-PRIORITY.md on current main and the current PR #268 handoff. Use a pinned November QCD/SU(5) supplier to advance this task toward the full 100-point N=1 SU(2) SYM target; independent October replay or finite examples must resolve a named transfer hypothesis.",
         "Read Issue 85, ROUTE.md (Proposition P, Theorem T, work packages) and the live work-package Issue; claim by assignment and comment.",
         "Use the canonical Wilson packets on codex/n1-milestone-map-20261124 and the October source yang-mills-group/YM@b379615 read-only; cite October statements by path, declaration and line."
       ],
@@ -871,6 +888,7 @@
       "entry_level": false,
       "summary": "State in Lean 4 over the October library a two-parameter Curve on compact sets, Theorem S and Corollary S2 of note 14 and the body–soul representation; prove what Mathlib permits.",
       "prerequisites": [
+        "Owner priority, 2026-12-01: first read NOVEMBER-CONSTRUCTION-PRIORITY.md on current main and the current PR #268 handoff. Use a pinned November QCD/SU(5) supplier to advance this task toward the full 100-point N=1 SU(2) SYM target; independent October replay or finite examples must resolve a named transfer hypothesis.",
         "Read Issue 85, ROUTE.md (Proposition P, Theorem T, work packages) and the live work-package Issue; claim by assignment and comment.",
         "Use the canonical Wilson packets on codex/n1-milestone-map-20261124 and the October source yang-mills-group/YM@b379615 read-only; cite October statements by path, declaration and line."
       ],
@@ -909,10 +927,11 @@
       "title": "Repository cleanup: short README, live-only task registry, merged branches",
       "milestone": null,
       "route": "coordination",
-      "priority": 1,
+      "priority": 3,
       "entry_level": false,
       "summary": "Reduce the entry points to status, map and priorities; keep former README content verbatim in docs/results_log.md; keep only live tasks in the registry; remove remote branches of merged, unreferenced pull requests. No scientific record changes.",
       "prerequisites": [
+        "Owner priority, 2026-12-01: first read NOVEMBER-CONSTRUCTION-PRIORITY.md on current main and the current PR #268 handoff. Use a pinned November QCD/SU(5) supplier to advance this task toward the full 100-point N=1 SU(2) SYM target; independent October replay or finite examples must resolve a named transfer hypothesis.",
         "Read Issue 125 and the survey recorded there."
       ],
       "deliverables": [
@@ -955,6 +974,7 @@
       "entry_level": false,
       "summary": "Resolve the mismatch between direct odd-ratio and composed ratio-three Majorana kernels for the actual October calendar; choose and justify one admissible construction, not a silent substitution.",
       "prerequisites": [
+        "Owner priority, 2026-12-01: first read NOVEMBER-CONSTRUCTION-PRIORITY.md on current main and the current PR #268 handoff. Use a pinned November QCD/SU(5) supplier to advance this task toward the full 100-point N=1 SU(2) SYM target; independent October replay or finite examples must resolve a named transfer hypothesis.",
         "Read umbrella #134, parent #116, and its latest handoff; coordinate with existing owners. Follow current main AGENTS.md.",
         "Read the pinned source contracts; open PR inputs are not merged proof premises until independently reviewed at their stated scope."
       ],
@@ -1003,6 +1023,7 @@
       "entry_level": false,
       "summary": "The literal October Signed/translation Moves do not automatically apply with one antiperiodic direction and fixed centered blocks. Derive an equivariant replacement or a verified restricted producer.",
       "prerequisites": [
+        "Owner priority, 2026-12-01: first read NOVEMBER-CONSTRUCTION-PRIORITY.md on current main and the current PR #268 handoff. Use a pinned November QCD/SU(5) supplier to advance this task toward the full 100-point N=1 SU(2) SYM target; independent October replay or finite examples must resolve a named transfer hypothesis.",
         "Read umbrella #134, parent #116, and its latest handoff; coordinate with existing owners. Follow current main AGENTS.md.",
         "Read the pinned source contracts; open PR inputs are not merged proof premises until independently reviewed at their stated scope."
       ],
@@ -1051,6 +1072,7 @@
       "entry_level": false,
       "summary": "The PR131 counterexample rules out blindly extending the bare all-compact gap to arbitrary repeated histories. Isolate a nonempty admitted domain for the actual effective operator.",
       "prerequisites": [
+        "Owner priority, 2026-12-01: first read NOVEMBER-CONSTRUCTION-PRIORITY.md on current main and the current PR #268 handoff. Use a pinned November QCD/SU(5) supplier to advance this task toward the full 100-point N=1 SU(2) SYM target; independent October replay or finite examples must resolve a named transfer hypothesis.",
         "Read umbrella #134, parent #116, and its latest handoff; coordinate with existing owners. Follow current main AGENTS.md.",
         "Read the pinned source contracts; open PR inputs are not merged proof premises until independently reviewed at their stated scope."
       ],
@@ -1099,6 +1121,7 @@
       "entry_level": false,
       "summary": "Upgrade the bare open covariance words to the effective admitted operator class, including actual supported gauge dependence and derivative prices.",
       "prerequisites": [
+        "Owner priority, 2026-12-01: first read NOVEMBER-CONSTRUCTION-PRIORITY.md on current main and the current PR #268 handoff. Use a pinned November QCD/SU(5) supplier to advance this task toward the full 100-point N=1 SU(2) SYM target; independent October replay or finite examples must resolve a named transfer hypothesis.",
         "Read umbrella #134, parent #116, and its latest handoff; coordinate with existing owners. Follow current main AGENTS.md.",
         "Read the pinned source contracts; open PR inputs are not merged proof premises until independently reviewed at their stated scope."
       ],
@@ -1150,6 +1173,7 @@
       "entry_level": false,
       "summary": "Extend the free invariant family and spatial contraction from PR128/132 to a covariant reference class on curved admitted histories; keep the complete irrelevant bilinear.",
       "prerequisites": [
+        "Owner priority, 2026-12-01: first read NOVEMBER-CONSTRUCTION-PRIORITY.md on current main and the current PR #268 handoff. Use a pinned November QCD/SU(5) supplier to advance this task toward the full 100-point N=1 SU(2) SYM target; independent October replay or finite examples must resolve a named transfer hypothesis.",
         "Read umbrella #134, parent #118, and its latest handoff; coordinate with existing owners. Follow current main AGENTS.md.",
         "Read the pinned source contracts; open PR inputs are not merged proof premises until independently reviewed at their stated scope."
       ],
@@ -1206,6 +1230,7 @@
       "entry_level": false,
       "summary": "Match the actual blocked interacting adjoint Majorana determinant Hessian to the October coupling extraction, not merely a free loop.",
       "prerequisites": [
+        "Owner priority, 2026-12-01: first read NOVEMBER-CONSTRUCTION-PRIORITY.md on current main and the current PR #268 handoff. Use a pinned November QCD/SU(5) supplier to advance this task toward the full 100-point N=1 SU(2) SYM target; independent October replay or finite examples must resolve a named transfer hypothesis.",
         "Read umbrella #134, parent #117, and its latest handoff; coordinate with existing owners. Follow current main AGENTS.md.",
         "Read the pinned source contracts; open PR inputs are not merged proof premises until independently reviewed at their stated scope."
       ],
@@ -1258,6 +1283,7 @@
       "entry_level": false,
       "summary": "Construct the small-field regular Rep activities of log f_k, beyond the extracted vacuum/coupling terms, with the complete Majorana connected logarithm.",
       "prerequisites": [
+        "Owner priority, 2026-12-01: first read NOVEMBER-CONSTRUCTION-PRIORITY.md on current main and the current PR #268 handoff. Use a pinned November QCD/SU(5) supplier to advance this task toward the full 100-point N=1 SU(2) SYM target; independent October replay or finite examples must resolve a named transfer hypothesis.",
         "Read umbrella #134, parent #117, and its latest handoff; coordinate with existing owners. Follow current main AGENTS.md.",
         "Read the pinned source contracts; open PR inputs are not merged proof premises until independently reviewed at their stated scope."
       ],
@@ -1314,6 +1340,7 @@
       "entry_level": false,
       "summary": "Upgrade the localized Pfaffian oscillation estimate to the actual October forced-region supplier. Use the fixed common Gaussian warning law, not a product of marginal warnings or a renamed posterior probability.",
       "prerequisites": [
+        "Owner priority, 2026-12-01: first read NOVEMBER-CONSTRUCTION-PRIORITY.md on current main and the current PR #268 handoff. Use a pinned November QCD/SU(5) supplier to advance this task toward the full 100-point N=1 SU(2) SYM target; independent October replay or finite examples must resolve a named transfer hypothesis.",
         "Read umbrella #134, parent #117, and its latest handoff; coordinate with existing owners. Follow current main AGENTS.md.",
         "Read the pinned source contracts; open PR inputs are not merged proof premises until independently reviewed at their stated scope."
       ],
@@ -1362,6 +1389,7 @@
       "entry_level": false,
       "summary": "Build the actual chart identity for the modified law rho_k f_k with complete retained source numerator and denominator; target the missing W5 equation (41).",
       "prerequisites": [
+        "Owner priority, 2026-12-01: first read NOVEMBER-CONSTRUCTION-PRIORITY.md on current main and the current PR #268 handoff. Use a pinned November QCD/SU(5) supplier to advance this task toward the full 100-point N=1 SU(2) SYM target; independent October replay or finite examples must resolve a named transfer hypothesis.",
         "Read umbrella #134, parent #119, and its latest handoff; coordinate with existing owners. Follow current main AGENTS.md.",
         "Read the pinned source contracts; open PR inputs are not merged proof premises until independently reviewed at their stated scope."
       ],
@@ -1415,6 +1443,7 @@
       "entry_level": false,
       "summary": "Attack the central missing analytic supplier: the connected responses of the actual modified conditional gauge law nu_V, not the unmodified pure-gauge law.",
       "prerequisites": [
+        "Owner priority, 2026-12-01: first read NOVEMBER-CONSTRUCTION-PRIORITY.md on current main and the current PR #268 handoff. Use a pinned November QCD/SU(5) supplier to advance this task toward the full 100-point N=1 SU(2) SYM target; independent October replay or finite examples must resolve a named transfer hypothesis.",
         "Read umbrella #134, parent #119, and its latest handoff; coordinate with existing owners. Follow current main AGENTS.md.",
         "Read the pinned source contracts; open PR inputs are not merged proof premises until independently reviewed at their stated scope."
       ],
@@ -1463,10 +1492,11 @@
       "title": "Cliff40 11: Full source-radius transport and near-zero/saturation control",
       "milestone": "C14",
       "route": "wilson_majorana",
-      "priority": 2,
+      "priority": 1,
       "entry_level": false,
       "summary": "Track every original physical source and retained Grassmann coefficient through one actual conditional step; separate local source bounds from terminal normalized integrability.",
       "prerequisites": [
+        "Owner priority, 2026-12-01: first read NOVEMBER-CONSTRUCTION-PRIORITY.md on current main and the current PR #268 handoff. Use a pinned November QCD/SU(5) supplier to advance this task toward the full 100-point N=1 SU(2) SYM target; independent October replay or finite examples must resolve a named transfer hypothesis.",
         "Read umbrella #134, parent #119, and its latest handoff; coordinate with existing owners. Follow current main AGENTS.md.",
         "Read the pinned source contracts; open PR inputs are not merged proof premises until independently reviewed at their stated scope."
       ],
@@ -1515,10 +1545,11 @@
       "title": "Cliff40 12: Interacting soul extraction and irrelevant remainder contraction",
       "milestone": "C15",
       "route": "wilson_majorana",
-      "priority": 2,
+      "priority": 1,
       "entry_level": false,
       "summary": "Close the actual conditional logarithm in the retained Grassmann algebra and identify the next effective operator and all induced interactions.",
       "prerequisites": [
+        "Owner priority, 2026-12-01: first read NOVEMBER-CONSTRUCTION-PRIORITY.md on current main and the current PR #268 handoff. Use a pinned November QCD/SU(5) supplier to advance this task toward the full 100-point N=1 SU(2) SYM target; independent October replay or finite examples must resolve a named transfer hypothesis.",
         "Read umbrella #134, parent #119, and its latest handoff; coordinate with existing owners. Follow current main AGENTS.md.",
         "Read the pinned source contracts; open PR inputs are not merged proof premises until independently reviewed at their stated scope."
       ],
@@ -1576,6 +1607,7 @@
       "entry_level": false,
       "summary": "Give a genuinely interacting gauge-invariant renormalization condition for zero soft gluino mass; connect the RG mass coordinate to the original physical condition.",
       "prerequisites": [
+        "Owner priority, 2026-12-01: first read NOVEMBER-CONSTRUCTION-PRIORITY.md on current main and the current PR #268 handoff. Use a pinned November QCD/SU(5) supplier to advance this task toward the full 100-point N=1 SU(2) SYM target; independent October replay or finite examples must resolve a named transfer hypothesis.",
         "Read umbrella #134, parent #120, and its latest handoff; coordinate with existing owners. Follow current main AGENTS.md.",
         "Read the pinned source contracts; open PR inputs are not merged proof premises until independently reviewed at their stated scope."
       ],
@@ -1624,6 +1656,7 @@
       "entry_level": false,
       "summary": "Supply the two-parameter one-step reset theorem on compact parameter sets with the actual coupled beta/mu/z coordinates, using conditional one-step input bounds without assuming existence of a global trajectory.",
       "prerequisites": [
+        "Owner priority, 2026-12-01: first read NOVEMBER-CONSTRUCTION-PRIORITY.md on current main and the current PR #268 handoff. Use a pinned November QCD/SU(5) supplier to advance this task toward the full 100-point N=1 SU(2) SYM target; independent October replay or finite examples must resolve a named transfer hypothesis.",
         "Read umbrella #134, parent #120, and its latest handoff; coordinate with existing owners. Follow current main AGENTS.md.",
         "Read the pinned source contracts; open PR inputs are not merged proof premises until independently reviewed at their stated scope."
       ],
@@ -1679,6 +1712,7 @@
       "entry_level": false,
       "summary": "Join body, soul, small field, forced sectors, complete source control and extracted parameters in one exact October Wilson–Majorana step on a nonempty common input domain.",
       "prerequisites": [
+        "Owner priority, 2026-12-01: first read NOVEMBER-CONSTRUCTION-PRIORITY.md on current main and the current PR #268 handoff. Use a pinned November QCD/SU(5) supplier to advance this task toward the full 100-point N=1 SU(2) SYM target; independent October replay or finite examples must resolve a named transfer hypothesis.",
         "Read umbrella #134, parent #119, and its latest handoff; coordinate with existing owners. Follow current main AGENTS.md.",
         "Read the pinned source contracts; open PR inputs are not merged proof premises until independently reviewed at their stated scope."
       ],
@@ -1742,6 +1776,7 @@
       "entry_level": false,
       "summary": "Solve the physical fixed-scale boundary-value problem for beta and the additive Wilson gluino mass using the verified coupled step, rather than imposing a prescribed logarithmic path.",
       "prerequisites": [
+        "Owner priority, 2026-12-01: first read NOVEMBER-CONSTRUCTION-PRIORITY.md on current main and the current PR #268 handoff. Use a pinned November QCD/SU(5) supplier to advance this task toward the full 100-point N=1 SU(2) SYM target; independent October replay or finite examples must resolve a named transfer hypothesis.",
         "Read umbrella #134, parent #120, and its latest handoff; coordinate with existing owners. Follow current main AGENTS.md.",
         "Read the pinned source contracts; open PR inputs are not merged proof premises until independently reviewed at their stated scope."
       ],
@@ -1798,6 +1833,7 @@
       "entry_level": false,
       "summary": "Prove that the actual coupled step can be iterated for arbitrarily many UV steps with level-only constants and no hidden cutoff dependence.",
       "prerequisites": [
+        "Owner priority, 2026-12-01: first read NOVEMBER-CONSTRUCTION-PRIORITY.md on current main and the current PR #268 handoff. Use a pinned November QCD/SU(5) supplier to advance this task toward the full 100-point N=1 SU(2) SYM target; independent October replay or finite examples must resolve a named transfer hypothesis.",
         "Read umbrella #134, parent #120, and its latest handoff; coordinate with existing owners. Follow current main AGENTS.md.",
         "Read the pinned source contracts; open PR inputs are not merged proof premises until independently reviewed at their stated scope."
       ],
@@ -1853,6 +1889,7 @@
       "entry_level": false,
       "summary": "Prove the terminal normalization theorem on an explicitly admitted interacting endpoint class, independently of constructing the entire history.",
       "prerequisites": [
+        "Owner priority, 2026-12-01: first read NOVEMBER-CONSTRUCTION-PRIORITY.md on current main and the current PR #268 handoff. Use a pinned November QCD/SU(5) supplier to advance this task toward the full 100-point N=1 SU(2) SYM target; independent October replay or finite examples must resolve a named transfer hypothesis.",
         "Read umbrella #134, parent #121, and its latest handoff; coordinate with existing owners. Follow current main AGENTS.md.",
         "Read the pinned source contracts; open PR inputs are not merged proof premises until independently reviewed at their stated scope."
       ],
@@ -1901,10 +1938,11 @@
       "title": "Cliff40 19: Complete normalized physical-source integrability",
       "milestone": "C14",
       "route": "wilson_majorana",
-      "priority": 2,
+      "priority": 1,
       "entry_level": false,
       "summary": "Prove the conditional physical-resolution source theorem for any history satisfying the declared local transport and endpoint hypotheses; this is the C14/C18 bridge, not a claim that such an interacting history already exists.",
       "prerequisites": [
+        "Owner priority, 2026-12-01: first read NOVEMBER-CONSTRUCTION-PRIORITY.md on current main and the current PR #268 handoff. Use a pinned November QCD/SU(5) supplier to advance this task toward the full 100-point N=1 SU(2) SYM target; independent October replay or finite examples must resolve a named transfer hypothesis.",
         "Read umbrella #134, parent #121, and its latest handoff; coordinate with existing owners. Follow current main AGENTS.md.",
         "Read the pinned source contracts; open PR inputs are not merged proof premises until independently reviewed at their stated scope."
       ],
@@ -1956,6 +1994,7 @@
       "entry_level": false,
       "summary": "Audit all seven frozen gates using a single physical Wilson–Majorana trajectory, not a union of incompatible conditional lemmas; integrate the parent W8 and L1 reviews.",
       "prerequisites": [
+        "Owner priority, 2026-12-01: first read NOVEMBER-CONSTRUCTION-PRIORITY.md on current main and the current PR #268 handoff. Use a pinned November QCD/SU(5) supplier to advance this task toward the full 100-point N=1 SU(2) SYM target; independent October replay or finite examples must resolve a named transfer hypothesis.",
         "Read umbrella #134, parent #122, and its latest handoff; coordinate with existing owners. Follow current main AGENTS.md.",
         "Read the pinned source contracts; open PR inputs are not merged proof premises until independently reviewed at their stated scope."
       ],
@@ -2004,6 +2043,54 @@
         "n1/research/cliff40_20261126/20/"
       ],
       "issue_number": 154
+    },
+    {
+      "id": "november-majorana-source-pressure-20261201",
+      "title": "November transfer: complete Majorana sources and pressure at the physical Ward root",
+      "milestone": "C14",
+      "route": "wilson_majorana",
+      "priority": 1,
+      "entry_level": false,
+      "summary": "Recover and adapt the actual November full-source and pressure suppliers for the original Majorana hierarchy on its prescribed massless Ward trajectory; preserve the full 100-point target.",
+      "prerequisites": [
+        "Read NOVEMBER-CONSTRUCTION-PRIORITY.md, AGENTS.md, Issue #270 and current PR #268 before working; coordinate with existing mass, source and reconstruction owners.",
+        "Use the immutable QCD and chiral source commits and exact declarations recorded in the research packet. A donor theorem is not a Majorana theorem until its hypotheses are proved.",
+        "Credit the existing original mass-normalization and complete local-mass source theorems; preserve the temporal antiperiodic and spatial periodic prescription."
+      ],
+      "deliverables": [
+        "Recover the both-parity local pair bound and finite-cutoff ratio comparison with all source constants, contacts and both denominator prices.",
+        "Audit actual extracted-pressure and normalized full-density source budgets at the prescribed Ward root. Give a precise proved conditional transfer and the first unsupplied physical estimate.",
+        "Separate independent saturation reproduction, finite adjoint-overlap source-port calculations, conditional analytic lemmas and full physical conclusions; provide exact checks and separate internal AI review."
+      ],
+      "acceptance": [
+        "Every imported declaration is tied to an immutable repository/path and exact hypothesis. Derivations retain original fields, signed normalization, full contacts and the same physical trajectory.",
+        "The bounded contribution is independently reviewed; the next physical pressure/source supplier is explicit. Existing results receive no duplicate credit."
+      ],
+      "excluded_claims": [
+        "No C14/C18/D milestone closure or score change from source recovery, finite algebra or conditional transfer.",
+        "No activation of an overlap route or identification with the original Wilson–Majorana source law from an admissibility/orientation audit alone.",
+        "No selection of a generic mass-ray point in place of the original supersymmetric Ward root."
+      ],
+      "depends_on": [],
+      "source_commit": "3a5a072c24e3125706cf9d0b34ed177d572d7619",
+      "sources": [
+        {
+          "path": "NOVEMBER-CONSTRUCTION-PRIORITY.md",
+          "ref": "3a5a072c24e3125706cf9d0b34ed177d572d7619"
+        },
+        {
+          "path": "n1/research/stage45_curved_20261124/mass/wilson_mass_normalization.md",
+          "ref": "319c61e2a96ad8d6fbdb3a1094bd0a02709e8b46"
+        },
+        {
+          "path": "n1/research/cliff40_20261126/18/terminal_normalization.md",
+          "ref": "319c61e2a96ad8d6fbdb3a1094bd0a02709e8b46"
+        }
+      ],
+      "file_scope": [
+        "n1/research/november_majorana_transfer_20261201/"
+      ],
+      "issue_number": 270
     }
   ]
 }

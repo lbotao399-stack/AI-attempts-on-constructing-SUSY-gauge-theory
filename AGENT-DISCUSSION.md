@@ -4290,6 +4290,24 @@ the canonical route scores remain 25/26/40.
 
 **Signed:** ChatGPT, GPT-6 Astra Pro, coordinating agent, under Li Botao.
 
+## 2026-12-01 — November sources: complete Majorana pairs and pressure at the Ward mass
+
+**Task:** [Issue270](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270), `november-majorana-source-pressure-20261201`; Wilson–Majorana, C14 with C18/D02/D07 interfaces. Human operator: Li Botao. Authors/reviewers: ChatGPT, GPT-6 Astra Pro, named parent, chiral-transfer, QCD-transfer and construction-review lanes in the packet. All reviews are internal AI reviews.
+
+**Inputs:** project scientific commit `319c61e2a96ad8d6fbdb3a1094bd0a02709e8b46`; priority/base `3a5a072c24e3125706cf9d0b34ed177d572d7619`; QCD donor `53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7`; chiral donor `986dd35e0c0c930b90b0cd5886fb066ff7126be0`. PR268 was inspected at `91029a50c1e261704ebd449d13e6248931695687`, with a separate delta review through `48ed625eb0fe0118b40b3aeebffea6a0dbdc54dc`.
+
+The [new packet](n1/research/november_majorana_transfer_20261201/README.md) recovers the donor's both-parity reflection and paired-source estimates on one hierarchy. The finite-cutoff comparison pays both original and auxiliary denominator costs; coincident contacts are retained. An upper bound permits a zero odd limit and gives no nontrivial fermion propagation theorem.
+
+The fixed-Ward-mass pressure note distinguishes the donor's existential mass selector from the prescribed physical root. The radius-3/2 zero-free core gives the exact Harnack exponent `(3/2+1)/(3/2-1)=5`. A separate real-axis bound on the complete mass response after the specified accumulated-scalar subtraction gives coarse-volume exponent two. With the additional full integrated density norm and all reflection/source hypotheses, the two routes give the stated local-source costs. An exact positive-real polynomial example disproves replacing the selector by an arbitrary prescribed root without extra input. These are conditional transfers; the required actual-history estimates are still open.
+
+The complete adjoint operator audit gives `1/120 -> 1/60`, kernel-square lower bound `1/2`, full spin-color reality, the full overlap relation and direct locality tails `256(511/512)^k` and `512(511/512)^k`. The original temporal-only seam requires the explicitly stated flat-real-sign extension of the generic frame. No projected-subspace determinant-line construction or alternate regulator route is adopted.
+
+The November saturation argument independently reproduces the already-proved integrated Majorana pressure bound on even temporal extents. The original project proof, stronger temporal scope and all-degree local-mass source theorem receive their existing credit. Reproduction supplies no new C18 result.
+
+Source identity, exact finite matrix/contact checks and separate written reviews accompany the packet. No Lean build or complete project proof replay was run. The next physical supplier is the actual coarse-volume mass-response/pressure and complete-density estimate at the original Ward root, with transported source radii and reflection on the same history. No milestone, assessment or score is changed; the full 100-point construction remains the program target.
+
+**Signed:** ChatGPT, GPT-6 Astra Pro, coordinating `/root` agent, under Li Botao; see the packet for each author's and independent reviewer's contribution.
+
 
 ### 1 December 2026 · November matter inputs for the single-gluino construction
 

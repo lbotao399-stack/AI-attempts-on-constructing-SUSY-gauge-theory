@@ -1,0 +1,91 @@
+{
+  "passed": true,
+  "source_repository": "yang-mills-group/OpenAI-chiral-20261115",
+  "source_commit": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+  "sympy_version": "1.14.0",
+  "source_hashes_checked": true,
+  "verified_blob_count": 11,
+  "verified_blobs": [
+    {
+      "path": "YM/CF/Matter/Rep.lean",
+      "git_blob_sha": "778ed64c0d1328d8cce57cc61311a77f8d766a48"
+    },
+    {
+      "path": "YM/CF/Matter/Anomaly.lean",
+      "git_blob_sha": "d149ddc6b89c62bd00530b0522a3084842af70a1"
+    },
+    {
+      "path": "YM/CF/Matter/Mass.lean",
+      "git_blob_sha": "5e0e1d6a688b5ab4b114ed8941518def2c1783f9"
+    },
+    {
+      "path": "YM/CF/Lattice/Frame.lean",
+      "git_blob_sha": "e422816d1e2a14c432510e05d4921517252b0fbc"
+    },
+    {
+      "path": "YM/CF/Lattice/Overlap.lean",
+      "git_blob_sha": "87963f7dd352d0ef4ef29b075298251b2d95ad86"
+    },
+    {
+      "path": "YM/CF/Lattice/Local.lean",
+      "git_blob_sha": "26fdb72e7f23ce04b9faf07b8f989fa47b42e131"
+    },
+    {
+      "path": "YM/CF/Lattice/Cliff.lean",
+      "git_blob_sha": "aaea3fc5d8732937cb78b2bf3ab4575ca3fae30d"
+    },
+    {
+      "path": "YM/CF/Operator/Basic.lean",
+      "git_blob_sha": "ceb8f4d8a4d5aca32d6b0d02a447b7660f15323c"
+    },
+    {
+      "path": "YM/CF/Operator/Gap.lean",
+      "git_blob_sha": "db71bd3e8cf38dc64154e75552717e434acbc64d"
+    },
+    {
+      "path": "YM/CF/Operator/Series.lean",
+      "git_blob_sha": "1b15fc0b5224a50fdef22230ab250d9506651ff4"
+    },
+    {
+      "path": "YM/CF/Fock/Compressed.lean",
+      "git_blob_sha": "600b261d9c206dd09cd0323c2e173e01b868a137"
+    }
+  ],
+  "source_spin_identities_exact": true,
+  "fundamental_plaquette_cap": "1/120",
+  "adjoint_plaquette_cap": "1/60",
+  "abstract_kernel_square_lower_bound": "1/2",
+  "fixtures": [
+    {
+      "geometry": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "all_spin_and_color_dimension": 24,
+      "spin_boundary_conditions": "antiperiodic in all four directions",
+      "all_links_real_orthogonal": true,
+      "H_self_adjoint": true,
+      "H_pairing_intertwiner_defect": "0",
+      "gauge_covariance_defect": "0",
+      "gauge_pairing_congruence_defect": "0"
+    },
+    {
+      "geometry": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "all_spin_and_color_dimension": 24,
+      "spin_boundary_conditions": "periodic in space, antiperiodic in time",
+      "all_links_real_orthogonal": true,
+      "H_self_adjoint": true,
+      "H_pairing_intertwiner_defect": "0",
+      "gauge_covariance_defect": "0",
+      "gauge_pairing_congruence_defect": "0"
+    }
+  ],
+  "scope": "Independent source hashes and exact full-matrix identities; no occupied-band construction, no continuum or source-normalization theorem, no Lean build."
+}

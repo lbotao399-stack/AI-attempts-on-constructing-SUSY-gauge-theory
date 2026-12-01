@@ -1,0 +1,50 @@
+[
+  {
+    "path": "proof/YM/Massive/Pressure/Runs.lean",
+    "sha": "b12a6b350499b95c4c2f7d7b79d8650ce16da347",
+    "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+    "url": "https://github.com/yang-mills-group/OpenAI-QCD-20261104/blob/53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7/proof/YM/Massive/Pressure/Runs.lean"
+  },
+  {
+    "path": "proof/YM/Massive/Pressure/Disk.lean",
+    "sha": "8a0ca92e06ca0c4c1975f959a078364390e1a897",
+    "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+    "url": "https://github.com/yang-mills-group/OpenAI-QCD-20261104/blob/53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7/proof/YM/Massive/Pressure/Disk.lean"
+  },
+  {
+    "path": "proof/YM/Massive/Pressure/Interior.lean",
+    "sha": "b86bb6c1ef7bc0aa08598ab4ee7499800f88c40a",
+    "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+    "url": "https://github.com/yang-mills-group/OpenAI-QCD-20261104/blob/53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7/proof/YM/Massive/Pressure/Interior.lean"
+  },
+  {
+    "path": "proof/YM/Massive/Pressure/Selector.lean",
+    "sha": "b319e0086c6dfd5ef8c30f81edaec25c8ccd85fb",
+    "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+    "url": "https://github.com/yang-mills-group/OpenAI-QCD-20261104/blob/53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7/proof/YM/Massive/Pressure/Selector.lean"
+  },
+  {
+    "path": "proof/YM/Massive/Reservoir/Norm.lean",
+    "sha": "2e655bf3d33cb2863d9ae562be76097998a15899",
+    "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+    "url": "https://github.com/yang-mills-group/OpenAI-QCD-20261104/blob/53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7/proof/YM/Massive/Reservoir/Norm.lean"
+  },
+  {
+    "path": "proof/YM/Massive/Reservoir/Pixels.lean",
+    "sha": "a936323955675217d8411c3479c583acbffd609d",
+    "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+    "url": "https://github.com/yang-mills-group/OpenAI-QCD-20261104/blob/53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7/proof/YM/Massive/Reservoir/Pixels.lean"
+  },
+  {
+    "path": "proof/YM/QCD/Tide/Patron.lean",
+    "sha": "0856bc94fcbfe999e4a9caf5a5daa0fa9c9cab60",
+    "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+    "url": "https://github.com/yang-mills-group/OpenAI-QCD-20261104/blob/53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7/proof/YM/QCD/Tide/Patron.lean"
+  },
+  {
+    "path": "proof/YM/QCD/Plum/Fable.lean",
+    "sha": "5dafa5f5791389297bff37e64bc8a135727bc655",
+    "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+    "url": "https://github.com/yang-mills-group/OpenAI-QCD-20261104/blob/53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7/proof/YM/QCD/Plum/Fable.lean"
+  }
+]

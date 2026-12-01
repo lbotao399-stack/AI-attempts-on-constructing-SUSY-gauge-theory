@@ -1,4 +1,9 @@
-"""Replay the project's lattice calculations in isolated Python processes."""
+"""Replay the project's active lattice calculations in isolated Python processes.
+
+Dormant non-Wilson-Majorana routes (`native_original` 25/100, `native_corners` 26/100,
+and deferred `n4`/`mssm` side targets) are isolated under `archive/dormant_routes/`;
+pass `--include-archived` to replay them as well.
+"""
 
 from pathlib import Path
 import subprocess
@@ -17,7 +22,6 @@ if __name__ == "__main__":
         "n1/center_plaquettes.py",
         "n1/joint_bv.py",
         "n1/rigid_susy_qme.py",
-        "n1/research/winding_density/verify_windings.py",
         "n1/background_gap.py",
         "n1/joint_one_loop.py",
         "n1/zero_mode_quantum.py",
@@ -33,10 +37,6 @@ if __name__ == "__main__":
         "n1/gluino_source_determinant.py",
         "n1/vacuum_gauge_integral.py",
         "n1/weak_coupling_measure.py",
-        "n1/research/compact_reflection/uniform_kernel.py",
-        "n1/research/compact_reflection/check_separated_pole.py",
-        "n1/research/compact_reflection/check_magnetic_zero_mode.py",
-        "n1/research/based_one_loop/verify_based_response.py",
         "n1/flat_supercurrent_measure.py",
         "n1/site_mass_contact.py",
         "n1/local_pontryagin_charge.py",
@@ -61,13 +61,14 @@ if __name__ == "__main__":
         "n1/time_slab_propagator.py",
         "n1/holonomy.py",
         "n1/su5_scalar_channels.py",
-        "mssm/invariants.py",
-        "mssm/higgs_mass.py",
-        "n4/ward.py",
-        "n4/exact_q_regulator.py",
-        "n4/auxiliary_shift.py",
     )
     for calculation in calculations:
         print(f"\n{calculation}", flush=True)
         subprocess.run([sys.executable, "-I", "-B", str(project / calculation)], check=True)
-    print(f"\n{len(calculations)} calculations passed.")
+    print(f"\n{len(calculations)} active calculations passed.")
+
+    if "--include-archived" in sys.argv[1:]:
+        subprocess.run(
+            [sys.executable, "-I", "-B", str(project / "archive/dormant_routes/verify_archived.py")],
+            check=True,
+        )
