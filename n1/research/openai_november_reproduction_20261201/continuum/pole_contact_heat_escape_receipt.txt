@@ -1,0 +1,1 @@
+486 exact AP detailed-balance/contact/heat midpoint and positive band checks
