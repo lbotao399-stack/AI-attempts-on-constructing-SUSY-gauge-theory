@@ -119,7 +119,7 @@ of neighbor lists. A connected k-set is encoded injectively
 by the depth-first traversal of its deterministic spanning
 tree: the vertices visited reconstruct the set. The word has
 length \(2(k-1)\) over at most 20 neighbor labels.
-The precise conditional comparison is therefore
+The conditional ratio is therefore bounded above by
 \(\exp[-(8a/K+o(1))N^2\log N]\) on the logarithmic family.
 For \([s]\ne0\) the denominator \(\mathcal Z_0\) is the center
 bubble sum of the action *twisted by that flux class*, not
