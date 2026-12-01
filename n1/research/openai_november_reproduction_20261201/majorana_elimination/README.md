@@ -35,6 +35,8 @@ Li Botao, human operator. OpenAI Codex, calculation and Lean replay. The separat
 
 18. At every admitted cutoff and every $-1/5\le m<0$, two explicit link neighborhoods give a lower probability for each Pfaffian sign in the original absolute law. At fixed $m=-1/2592$ the negative probability is at least $\exp(-C N^4)$ for all sufficiently large $N$. [Gap, probability and earlier running-mass estimate](negative_pfaffian_probability.md)
 
+19. At the negative endpoint the undivided Ward numerator obeys a cutoff-explicit bound in the original positive short-time current norm. Signed mixed readings at earlier lags give a certified interval for the numerator. On a sublinear time horizon the centered derivative admits error below the physical lattice scale with exact input data. Positive thermal models quantify the precision needed to infer its sign. [Integrated numerator and clock bounds](ward_short_clocks.md) · [Precision and physical-unit residuals](ward_clock_stability.md)
+
 **Replay.** We built eight original massive-QCD Grassmann modules, fourteen more massive-QCD modules through the Wilson stencil, and the 56-module chiral dependency closure for the reflection-cone product with Lean 4.32.0. The new theorem `YM.QCD.Grass.majorana_degree_bound` uses the donor's blade coefficient norm. The site-decimation extension kernel-checks the four-shell inequality on any finite graph with these neighbor counts and checks every periodic residue. The third extension proves that a bound for a real-linear reading at every sign corner controls the same reading for every intermediate ordered product. This is the interpolation step in the averaged-density proof, including zero pair amplitudes. The fourth extension checks the submitted Wilson forward and backward double hops and the cyclic-time cofactor moment bound. Of nineteen named axiom checks, eighteen reported `propext`, `Classical.choice` and `Quot.sound`; the spin-factor product reported only `propext`. Input source blobs were compared with the two pinned Git trees. These are local slices of the two submissions. [Exact receipt](lean_receipt.json) · [Grassmann restriction](MajoranaRestriction.lean) · [Point-decimation certificate](PointDecimation.lean) · [Paired interpolation](GaussianCorners.lean) · [Temporal Ward moments](WardTemporalMoments.lean)
 
 Run in this directory, using a Lake project with the pinned Mathlib built for Lean 4.32.0.
@@ -61,6 +63,8 @@ python3 -I -B check_ward_gauge_poles.py
 python3 -I -B check_negative_mass_zero_pair.py
 python3 -I -B check_negative_pfaffian_probability.py
 python3 -I -B check_ward_spectral_cumulative.py
+python3 -I -B check_ward_short_clocks.py
+python3 -I -B check_ward_clock_stability.py
 python3 -I -B check_conditional_ward_envelope.py
 ```
 
