@@ -40,7 +40,19 @@ def run():
                            for i,k in product(range(2),repeat=2))
             assert f(0) == p(u+j) and f(1) >= alpha*p(u+j-1)
             assert f(j)*p(u+j)**(j-1) >= (alpha*p(u+j-1))**j
+            R = j+3
+            assert a+j-R >= 0
+            assert f(j)**R <= f(0)**(R-j)*f(R)**j
             cases += 1
+    # Distinct columns and the two adjacent orders, from the same
+    # positive one-slab excess. The matrix entries retain the original rational values.
+    for x,y in product((-2,-1,1,2),repeat=2):
+        lv, rv = (F(x),F(x*y-1)), (F(y+1),F(x-y))
+        def excess(v,w):
+            return sum(v[i]*(gram(1,i,k)-(alpha*physical[i] if i==k else 0))*w[k]
+                       for i,k in product(range(2),repeat=2))
+        assert excess(lv,rv)**2 <= excess(lv,lv)*excess(rv,rv)
+        assert excess(lv,rv) == excess(rv,lv)
     return cases
 
 
