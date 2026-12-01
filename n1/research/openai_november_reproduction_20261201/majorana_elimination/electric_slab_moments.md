@@ -4,6 +4,8 @@ Li Botao, human operator. OpenAI Codex, calculation. [Issue 107][issue], origina
 
 The November QCD [replicated insertion bound][tiles] requires the actual seam, reflection-copy hypotheses, link-plane positivity and homogeneous source parity. The November chiral [buffered test][chiral] uses normalized linear evaluation and positivity of reflected even marks. We use the positive *temporal* transfer of the Majorana theory in its electric frame, $T=K_\beta^{1/2} A K_\beta^{1/2}$ on the original invariant space. Here $A$ includes the full spatial Wilson and Fock weights. Repeating a projection on the thermal time slices admits the direct trace estimate below. It preserves the original Gauss constraint, including nonsinglet occupations, and the signed vacuum $Z=\operatorname{Tr}T^N$.
 
+The [endpoint pressure argument](endpoint_maxwell_ward.md) supplies the Maxwell law and the unbounded one-link input for every mass sequence on the cap, including both constant endpoints. The arguments below first establish the result with their original vanishing-mass inputs.
+
 ## A tail bound for a whole slice
 
 The link spin $j$ and its dimension $d=2j+1$ are measured by the commuting spectral projections of all link Casimirs $C_e=j_e(j_e+1)$. Let $\omega$ denote the state $T^N/Z$ and put $\psi(d)=\min(d^2/\beta,d)$. The one-link eigenvalue is $\lambda_d(b)=2e^{-b}I_d(b)/b$. The [original Bessel comparison][pressure], equations (5)–(6), gives absolute positive constants $c,C$ with
