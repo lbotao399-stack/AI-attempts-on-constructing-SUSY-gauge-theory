@@ -58,3 +58,18 @@ logarithmic mixing lower would imply polynomial contact with a
 logarithmic loss, without a higher exponential moment. The exact
 two-state example has vanishing logarithmic mixing in the limit,
 so it does not contradict this implication.
+
+For this fixed onsite \(Q\), the relative form upper is in fact uniform
+on the stated mass cap. Use the native [half-conjugated CAR bound](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5884e998493c44981587568f31c21cfe000da252/n1/research/stage25_20261124/source_transfer_theorem.md#3-a-volume-independent-bound-for-half-conjugated-fermions).
+In its equations (13)–(16), the positive single-particle spatial factor
+has spectrum in \([1+m,7+m]\) for \(\kappa=1/[2(4+m)]\). This follows
+from the canonical factor \(b=(4+m)I-\frac12\sum_{i=1}^3(T_i+T_i^\dagger)\).
+Both half conjugations by \(F_m\) have uniformly bounded action on
+each fixed canonical CAR generator. The fixed onsite polynomial for
+\(Q\) and multiplicativity give uniformly bounded
+\(F_m^{\pm1/2}QF_m^{\mp1/2}\); \(v\) cancels. Their difference
+is \(A^{-1/2}[Q,A]A^{-1/2}\), hence \(\|D\|\le C\) in the actual
+native theory. The physical transfer-log commutator is bounded
+uniformly by the preceding argument, not just at finite-volume
+constants. Its quantitative thermal **lower** bound, and thus a
+useful charge-contact floor, remain unproved.
