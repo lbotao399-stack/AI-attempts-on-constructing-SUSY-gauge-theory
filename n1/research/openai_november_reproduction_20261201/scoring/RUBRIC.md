@@ -1,4 +1,4 @@
-# Continuum-existence rubric v2.0.0-draft.1
+# Continuum-existence rubric v2.0.0-draft.2
 
 **Active for the November-to-SYM campaign; proposed, not merged, as a canonical map revision.** Target: one interacting untwisted 4d N=1 SU(2) SYM on the original Wilson–Majorana route, with complete physical sources, local positive reconstruction, four real supercharges and their algebra, and a supersymmetric vacuum in a specified sector. The target is unchanged; the order in which we measure progress is new.
 
@@ -9,11 +9,15 @@ The v1 scalar did not distinguish a stronger finite-cutoff identity from the fir
 | X1: Regulator | The actual finite signed measure, complete source and contact algebra, and regulator interfaces | 40/40 |
 | X2: Common massless RG history | Same-history gauge/mass/wave tuning and a uniform signed normalized massless blocking induction for physical sources | 0/11 |
 | X3: Interacting UV limit | One joint fixed-volume continuum hierarchy, with normalized contacts/covariance and an interaction witness on that history | 0/12 |
-| X4: Graded reconstruction | Joint volume limit, selected sector, and native graded OS/spacetime reconstruction, not just auxiliary buffered even positivity | 0/8 |
+| X4: Graded reconstruction | Joint volume limit, selected sector, native graded OS for positive-time supported tests, controlled contacts separately, and spacetime reconstruction | 0/8 |
 | X5: SUSY Ward hierarchy | Normalized renormalized Ward, stress and multi-current identities with all contacts on X3 | 0/14 |
 | X6: Physical SUSY algebra | Joint charge domain, physical translations and desired vacuum on the same X4/X5 theory | 0/15 |
 
 These are **marginal coverage counts** on a pinned ledger, not claims of dependent gate closure. Positive proof-gate closure also requires closed prerequisites and a common history; X4 and X5 can be pursued in parallel. No mixing routes, boundary prescriptions, or unrelated subsequences. X1 includes only finite results; its completion gives no continuum charge credit. The crosswalk preserves every v1 predicate and weight in this first migration. Native routes get the same historic recomputation, not transferred Wilson evidence. The effective research priority is **X2a/X2b**: the unsigned finite gauge axis and exact free blocking are useful scoped inputs, but do not supply the signed interacting mass response or the uniform joint induction.
+
+## X4 after the fixed-plane contact obstruction
+
+The mandated supplier is now native: original Wilson–Majorana transfer gives a finite positive Gram for supported mixed-parity tests, and a clover block can touch the near plane at gauge endpoints. A literal fermion collision on the fixed plane can instead give a **negative determinant even for even tests**; its contact is not the positive-time transfer limit. See the [exact obstruction](../finite_interfaces/literal_fixed_slice_contact_obstruction.md) and [near-cut extension](../finite_interfaces/near_cut_electric_clover_gram.md). Take the common UV/volume limit on the usual positive-time supported graded test family. Treat any needed boundary extension as a separate contact-controlled statement, not as positivity of the literal fixed-slice algebra. An auxiliary normalized comparison is still available if useful, not a required step on this route. X4 as a continuum gate is open.
 
 ## How an improvement is recorded
 

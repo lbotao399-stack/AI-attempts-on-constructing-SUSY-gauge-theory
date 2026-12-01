@@ -1,6 +1,6 @@
 {
   "rubric": "continuum-existence",
-  "version": "2.0.0-draft.1",
+  "version": "2.0.0-draft.2",
   "baseline_ledger_version": "1.0.0",
   "baseline_ref": "c926bd73b20bfa10a629bcedb10db691760f4741",
   "stages": [
@@ -192,8 +192,16 @@
     {
       "id": "X4a",
       "stage": "X4",
-      "evidence": "finite/conditional",
-      "next": "Match the original graded source Gram panel, including odd pins and collision marks, and bound comparison errors relative to actual signed normalization, uniformly for the stated limits."
+      "evidence": "closed",
+      "scope": "Finite supplier only, not the full X4 gate",
+      "next": "Original guarded antiperiodic marked Gram; strictly positive-time guarded fermions, gauge-only endpoint touching allowed. Independent audit and exact replay at finite cutoff.",
+      "evidence_commit": "529f656dc7aa0557c3e02a1dd14ade21a4bd1f84"
+    },
+    {
+      "id": "X4b",
+      "stage": "X4",
+      "evidence": "open",
+      "next": "Common positive-time UV and volume limit of graded Gram tests; control approaching-cut contacts separately by physical source extension. Never require positivity on the full literal fixed-plane Grassmann algebra."
     },
     {
       "id": "X5a",
