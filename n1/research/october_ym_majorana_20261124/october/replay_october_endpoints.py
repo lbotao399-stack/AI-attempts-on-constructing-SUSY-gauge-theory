@@ -366,6 +366,13 @@ JOINT74_DECLARATIONS = JOINT72_DECLARATIONS | {
     ),
     "OctoberJoint74Replay": (),
 }
+JOINT77_DECLARATIONS = JOINT74_DECLARATIONS | {
+    "OctoberObservedCovariance": (
+        "recovered_blocks_go", "observed_price_pull", "recovered_noise_channel",
+        "marked_channel", "recovered_channel",
+    ),
+    "OctoberJoint77Replay": (),
+}
 PHASE_DECLARATIONS = {
     "OctoberPhaseTrains": ("character_train", "prepared_reading", "character_distance"),
     "OctoberPhaseMoments": ("all_phase_bounds", "phase_edge"),
@@ -398,6 +405,7 @@ JOINT_RECEIPTS = {
     "OctoberJoint65Replay": "october_joint65_replay.json",
     "OctoberJoint67Replay": "october_joint67_replay.json",
     "OctoberJoint69Replay": "october_joint69_replay.json",
+    "OctoberJoint77Replay": "october_joint77_replay.json",
     "OctoberJoint74Replay": "october_joint74_replay.json",
     "OctoberJoint72Replay": "october_joint72_replay.json",
     "OctoberJoint45Replay": "october_joint45_replay.json",
@@ -553,6 +561,8 @@ def main():
                       help="Check the full and localized likelihood bounds for prescribed terminal links")
     suite.add_argument("--powered-cycles", action="store_true",
                        help="Check the class-angle projection for the powers of terminal Wilson loops")
+    suite.add_argument("--joint-77", action="store_true",
+                       help="Recover observed bond, marked tag and calendar covariance at the public targets")
     suite.add_argument("--joint-74", action="store_true",
                        help="Recover the periodic connector and density laws from patch gauge transport")
     suite.add_argument("--joint-72", action="store_true",
@@ -587,7 +597,7 @@ def main():
                        help="Check the normalized regular and forced activity readings")
     suite.add_argument("--replacement-controls", action="store_true",
                        help="Run the replacement replay on a two-root example and two negative controls")
-    parser.add_argument("--through", choices=tuple(DECLARATIONS | PUBLIC_WILSON_DECLARATIONS | FULL_DECLARATIONS | TRANSPORT_DECLARATIONS | JOINT_STATIONARY_DECLARATIONS | JOINT74_DECLARATIONS | OBSERVED_LINK_DECLARATIONS | POWERED_CYCLE_DECLARATIONS | INVERSE_SHOOTING_DECLARATIONS | COMPACT_RESET_DECLARATIONS | FINITE_HAAR_DECLARATIONS | STATIONARY_DECLARATIONS | PHASE_DECLARATIONS | PROBABILITY_DECLARATIONS | MIXTURE_DECLARATIONS | READING_DECLARATIONS | CONTROL_DECLARATIONS),
+    parser.add_argument("--through", choices=tuple(DECLARATIONS | PUBLIC_WILSON_DECLARATIONS | FULL_DECLARATIONS | TRANSPORT_DECLARATIONS | JOINT_STATIONARY_DECLARATIONS | JOINT77_DECLARATIONS | OBSERVED_LINK_DECLARATIONS | POWERED_CYCLE_DECLARATIONS | INVERSE_SHOOTING_DECLARATIONS | COMPACT_RESET_DECLARATIONS | FINITE_HAAR_DECLARATIONS | STATIONARY_DECLARATIONS | PHASE_DECLARATIONS | PROBABILITY_DECLARATIONS | MIXTURE_DECLARATIONS | READING_DECLARATIONS | CONTROL_DECLARATIONS),
                         help="Save a verified prefix through this module for a later --resume")
     parser.add_argument("--resume", action="store_true",
                         help="Continue an interrupted replay after verifying its completed prefix")
@@ -658,7 +668,9 @@ def replay(args, source, review, out):
         record["suite"] = "powered-cycles"
     if args.observed_links:
         record["suite"] = "observed-links"
-    if args.joint_74:
+    if args.joint_77:
+        record["suite"] = "joint-77"
+    elif args.joint_74:
         record["suite"] = "joint-74"
     elif args.joint_72:
         record["suite"] = "joint-72"
@@ -747,7 +759,9 @@ def replay(args, source, review, out):
         modules = POWERED_CYCLE_DECLARATIONS
     if args.observed_links:
         modules = OBSERVED_LINK_DECLARATIONS
-    if args.joint_74:
+    if args.joint_77:
+        modules = JOINT77_DECLARATIONS
+    elif args.joint_74:
         modules = JOINT74_DECLARATIONS
     elif args.joint_72:
         modules = JOINT72_DECLARATIONS
