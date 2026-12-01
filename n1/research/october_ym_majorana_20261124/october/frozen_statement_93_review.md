@@ -1,0 +1,15 @@
+# Independent review of the 93-proof archive
+
+Issue 85. OpenAI Codex AI review for Li Botao. I compared the three staged challenge sources from both runs with the original committee blobs at `b379615f559643d30b49fb2e05e1efb83d755fc8`. Their SHA-256 values are as follows. [Committee package](https://github.com/yang-mills-group/YM/tree/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028) · [Run record](recovered_comparator/packed-93-replay.json)
+
+| Source | SHA-256 |
+|---|---|
+| Challenge.lean | `d31b227db6e6e1f2aa5eaa66d3b004609fe7470dc2ac3825e0dce882a5fa4fe9` |
+| AcceptanceChallenge.lean | `538c790f012cf2636f4f9c970b4eed9249112514ba255231ed50f1e70af4a32c` |
+| OPEChallenge.lean | `257cb4ffe3f91bb5daad73a61cccba066e83cb650054a8528832304482d13e42` |
+
+The comparator checks full declaration equality recursively beneath target statement types. The packer starts with the three target types, follows their project dependencies including theorem bodies, and retains the originals where this closure meets a proposed substitution. The requested targets remain replaceable. Library dependencies are imported from the pinned environment. The first archive applied 65 replacements and failed with `Const does not match between challenge and target 'YM.Lattice.route_end'`. Its object hash was `c7373c106c7460b8bc950602457f813518fed01370144d987bec71ed527e10ed`. The accepted archive retains `YM.Lattice.route_end` and `YM.Lattice.axisRoute_end`. I checked the names directly in both pack logs. [Packer](recovered_comparator/OctoberPackProofs.lean)
+
+The joint kernel replay checked 93 distinct target–replacement pairs, 100,597 declarations, 14,449 external names and zero duplicate-theorem aliases. The three public roots reached 63 applied replacements among 95,667 project declarations with 1,470 library imports. Two candidate originals were retained and the other 28 candidates were outside the reached replacements and retained originals. Only `YM.Axial.vertical` adds a public replacement over the 89-proof archive. `YM.Axial.endpoint` is absent from the public replacement list. The three target names are `YangMills.jointExistence`, `YMReview.Acceptance.combined_acceptance` and `YMReview.OPE.constructed`. [Joint verdict](october_joint93_verdict.txt) · [Public verdict](recovered_comparator/packed-93-verdict.txt)
+
+I independently hashed the 509,051,748 compressed bytes (`5b24c75c957897319d126c8ecc0acd7d7325ce93d7f0a1dc06e9cad338f79a0f`), streamed their decompression, and matched the 1,510,206,440 raw bytes against the staged object (`38865bae112d2235bbbeba212ff6a248c65def9a5b1ad8a9c0c3fed35d98d776`). I also checked the compressor-output copy, comparator, exporter, launcher and transcript digests. The accepted transcript reports Lean's default kernel and the committee development launcher. This review verified the recorded run and artifacts without repeating the full comparison. The joint alias count gives no additional public substitutions or SUSY construction credit.

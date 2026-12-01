@@ -427,6 +427,10 @@ JOINT89_DECLARATIONS = JOINT87_DECLARATIONS | AXIAL_WINDOW_DECLARATIONS | {
     "OctoberAxialRootWindow": ("rooted_slab_cuts", "recovered_total_slab"),
     "OctoberJoint89Replay": (),
 }
+JOINT93_DECLARATIONS = JOINT89_DECLARATIONS | {
+    "OctoberAxialRouteFibers": ("counted_route_end", "traveller_successor", "recovered_vertical"),
+    "OctoberJoint93Replay": (),
+}
 PHASE_DECLARATIONS = {
     "OctoberPhaseTrains": ("character_train", "prepared_reading", "character_distance"),
     "OctoberPhaseMoments": ("all_phase_bounds", "phase_edge"),
@@ -460,6 +464,7 @@ JOINT_RECEIPTS = {
     "OctoberJoint67Replay": "october_joint67_replay.json",
     "OctoberJoint69Replay": "october_joint69_replay.json",
     "OctoberJoint79Replay": "october_joint79_replay.json",
+    "OctoberJoint93Replay": "october_joint93_replay.json",
     "OctoberJoint89Replay": "october_joint89_replay.json",
     "OctoberJoint87Replay": "october_joint87_replay.json",
     "OctoberJoint86Replay": "october_joint86_replay.json",
@@ -633,6 +638,8 @@ def main():
                       help="Verify the normalized tag response at prescribed October endpoints")
     suite.add_argument("--powered-cycles", action="store_true",
                        help="Check the class-angle projection for the powers of terminal Wilson loops")
+    suite.add_argument("--joint-93", action="store_true",
+                       help="Recover counted coordinate routes and the axial transport recurrence")
     suite.add_argument("--joint-89", action="store_true",
                        help="Recover the full axial slab from the cuts seen by its specified root")
     suite.add_argument("--joint-87", action="store_true",
@@ -681,7 +688,7 @@ def main():
                        help="Check the normalized regular and forced activity readings")
     suite.add_argument("--replacement-controls", action="store_true",
                        help="Run the replacement replay on a two-root example and two negative controls")
-    parser.add_argument("--through", choices=tuple(DECLARATIONS | PUBLIC_WILSON_DECLARATIONS | FULL_DECLARATIONS | TRANSPORT_DECLARATIONS | JOINT_STATIONARY_DECLARATIONS | JOINT89_DECLARATIONS | ROLL_CHARACTER_DECLARATIONS | CONNECTOR_PRICE_DECLARATIONS | CONDITIONAL_NOISE_DECLARATIONS | AXIAL_WINDOW_DECLARATIONS | FRAME_ACCEPTANCE_DECLARATIONS | OBSERVED_LINK_DECLARATIONS | POWERED_CYCLE_DECLARATIONS | POSTERIOR_RESPONSE_DECLARATIONS | INVERSE_SHOOTING_DECLARATIONS | COMPACT_RESET_DECLARATIONS | FINITE_HAAR_DECLARATIONS | STATIONARY_DECLARATIONS | PHASE_DECLARATIONS | PROBABILITY_DECLARATIONS | MIXTURE_DECLARATIONS | READING_DECLARATIONS | CONTROL_DECLARATIONS),
+    parser.add_argument("--through", choices=tuple(DECLARATIONS | PUBLIC_WILSON_DECLARATIONS | FULL_DECLARATIONS | TRANSPORT_DECLARATIONS | JOINT_STATIONARY_DECLARATIONS | JOINT93_DECLARATIONS | ROLL_CHARACTER_DECLARATIONS | CONNECTOR_PRICE_DECLARATIONS | CONDITIONAL_NOISE_DECLARATIONS | AXIAL_WINDOW_DECLARATIONS | FRAME_ACCEPTANCE_DECLARATIONS | OBSERVED_LINK_DECLARATIONS | POWERED_CYCLE_DECLARATIONS | POSTERIOR_RESPONSE_DECLARATIONS | INVERSE_SHOOTING_DECLARATIONS | COMPACT_RESET_DECLARATIONS | FINITE_HAAR_DECLARATIONS | STATIONARY_DECLARATIONS | PHASE_DECLARATIONS | PROBABILITY_DECLARATIONS | MIXTURE_DECLARATIONS | READING_DECLARATIONS | CONTROL_DECLARATIONS),
                         help="Save a verified prefix through this module for a later --resume")
     parser.add_argument("--resume", action="store_true",
                         help="Continue an interrupted replay after verifying its completed prefix")
@@ -764,7 +771,9 @@ def replay(args, source, review, out):
         record["suite"] = "powered-cycles"
     if args.observed_links:
         record["suite"] = "observed-links"
-    if args.joint_89:
+    if args.joint_93:
+        record["suite"] = "joint-93"
+    elif args.joint_89:
         record["suite"] = "joint-89"
     elif args.joint_87:
         record["suite"] = "joint-87"
@@ -879,7 +888,9 @@ def replay(args, source, review, out):
         modules = POWERED_CYCLE_DECLARATIONS
     if args.observed_links:
         modules = OBSERVED_LINK_DECLARATIONS
-    if args.joint_89:
+    if args.joint_93:
+        modules = JOINT93_DECLARATIONS
+    elif args.joint_89:
         modules = JOINT89_DECLARATIONS
     elif args.joint_87:
         modules = JOINT87_DECLARATIONS

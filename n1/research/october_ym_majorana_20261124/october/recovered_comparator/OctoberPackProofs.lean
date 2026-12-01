@@ -26,6 +26,27 @@ private def pairsFromVerdict (count : Nat) (lines : List String) : CommandElabM 
   unless pairs.size == count do throwError "Expected {count} distinct replacement pairs"
   return pairs
 
+/-- Comparator freezes dependencies of each target statement, including the bodies of
+    theorems used in types. `references` also follows projection owners and mutual blocks.
+    Library constants come from the unchanged Lean and Mathlib modules. -/
+private def frozenDependencies (env : Environment) (roots : Array Name) : CommandElabM NameSet := do
+  let mut pending := roots
+  let mut seen : NameSet := {}
+  while !pending.isEmpty do
+    let n := pending.back!
+    pending := pending.pop
+    if seen.contains n then continue
+    seen := seen.insert n
+    let some ix := env.getModuleIdxFor? n | throwError "Missing frozen dependency {n}"
+    unless library env.header.modules[ix]!.module do
+      let some ci := env.checked.get.find? n | throwError "Missing original declaration {n}"
+      if roots.contains n then
+        pending := pending ++ ci.type.getUsedConstants
+      else
+        pending := pending ++ (ProofGraph.references ci).toArray
+  for n in roots do seen := seen.erase n
+  return seen
+
 run_cmd do
   let some verdict ← IO.getEnv "OCTOBER_KERNEL_VERDICT" | throwError "Missing kernel verdict path"
   let some target ← IO.getEnv "OCTOBER_PACKED_OBJECT" | throwError "Missing output object path"
@@ -36,6 +57,7 @@ run_cmd do
     | "39" => pure (39, #[{module := `OctoberJoint39Replay}])
     | "40" => pure (40, #[{module := `OctoberJoint40Replay}])
     | "41" => pure (41, #[{module := `OctoberJoint41Replay}])
+    | "93" => pure (93, #[{module := `OctoberJoint93Replay}])
     | "89" => pure (89, #[{module := `OctoberJoint89Replay}])
     | "87" => pure (87, #[{module := `OctoberJoint87Replay}])
     | "86" => pure (86, #[{module := `OctoberJoint86Replay}])
@@ -69,6 +91,8 @@ run_cmd do
           some ((names.getD {}).insert recVal.name)
   let roots := #[`YangMills.jointExistence, `YMReview.Acceptance.combined_acceptance,
                  `YMReview.OPE.constructed]
+  let frozen ← frozenDependencies env roots
+  let mut retained : NameSet := {}
   let mut pending := roots
   let mut visited : NameSet := {}
   let mut boundary : NameSet := {}
@@ -86,7 +110,9 @@ run_cmd do
       continue
     let some ci := env.checked.get.find? n | throwError "Missing declaration {n}"
     if ci.isUnsafe || ci.isPartial || ci.isAxiom then throwError "Unsupported project declaration {n}"
-    let effective ← match replacements[n]? with
+    let replacement := if frozen.contains n then none else replacements[n]?
+    if frozen.contains n && replacements.contains n then retained := retained.insert n
+    let effective ← match replacement with
       | none => pure ci
       | some alt => do
         let .thmInfo original := ci | throwError "Expected a theorem at {n}"
@@ -94,7 +120,7 @@ run_cmd do
         unless proof.levelParams.length == original.levelParams.length do
           throwError "Universe mismatch at {n}"
         pure (.thmInfo {original with value := mkConst alt (original.levelParams.map Level.param)})
-    if replacements.contains n then applied := applied.insert n
+    if replacement.isSome then applied := applied.insert n
     constants := constants.push effective
     pending := pending ++ (ProofGraph.references effective).toArray
     if let .inductInfo ind := effective then
@@ -113,6 +139,7 @@ run_cmd do
   }
   liftIO <| saveModuleData target `OctoberRecoveredProofs data
   logInfo m!"PACKED_PUBLIC_ROOTS roots={roots.size} declarations={constants.size} library_imports={imports.size} effective_replacements={applied.size}"
+  for n in retained do logInfo m!"PACKED_FROZEN {n}"
   for n in applied do logInfo m!"PACKED_REPLACED {n} BY {replacements[n]!}"
 
 end OctoberRecovery.Packed
