@@ -70,7 +70,8 @@
       "WilsonMajorana.weighted_hopping_bound",
       "WilsonMajorana.three_cell_rows",
       "WilsonMajorana.three_cell_kinetic_bound",
-      "WilsonMajorana.residue_certificate"
+      "WilsonMajorana.residue_certificate",
+      "YM.QCD.Grass.paired_reading_le_of_corners"
     ],
     "axiom_output": [
       "'YM.QCD.Grass.push' depends on axioms: [propext, Classical.choice, Quot.sound]",
@@ -81,11 +82,13 @@
       "'WilsonMajorana.weighted_hopping_bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
       "'WilsonMajorana.three_cell_rows' depends on axioms: [propext, Classical.choice, Quot.sound]",
       "'WilsonMajorana.three_cell_kinetic_bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
-      "'WilsonMajorana.residue_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      "'WilsonMajorana.residue_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'YM.QCD.Grass.paired_reading_le_of_corners' depends on axioms: [propext, Classical.choice, Quot.sound]"
     ],
     "audit_imports": [
       "MajoranaRestriction",
-      "PointDecimation"
+      "PointDecimation",
+      "GaussianCorners"
     ]
   },
   "chiral": {
@@ -500,6 +503,7 @@
   },
   "extensions": {
     "MajoranaRestriction": "7eea773967c7340d50b6e444445f72a4134e0a72e17dd4c0945549f9d3429968",
-    "PointDecimation": "4fb6aaf8babcb5d78908abb884972e35a0db4c0f71b8fc07d270110f0942aa14"
+    "PointDecimation": "4fb6aaf8babcb5d78908abb884972e35a0db4c0f71b8fc07d270110f0942aa14",
+    "GaussianCorners": "31e72e6a54237d51b269f54eaac4fe930e024c5f0fde90009c1b118da92c784a"
   }
 }
