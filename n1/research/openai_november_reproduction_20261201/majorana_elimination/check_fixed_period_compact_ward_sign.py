@@ -35,5 +35,5 @@ if __name__ == '__main__':
     rows = thermal_ward(36,F(-1,2592),return_rows=True,compact_holonomy=True)
     determinant = rows[0][0]*rows[1][1]-rows[1][0]*rows[0][1]
     norm = iv.sqrt(sum(x*x for row in rows for x in row))
-    assert determinant > iv.mpf(30)/10**6 and determinant/norm > iv.mpf(7)/10**5
-    print('First lower-endpoint compact spin-matrix distance exceeds 7/100000.')
+    assert determinant > iv.mpf(30)/10**6 and determinant/norm > iv.mpf(19)/250000
+    print('First lower-endpoint compact spin-matrix distance exceeds 19/250000.')
