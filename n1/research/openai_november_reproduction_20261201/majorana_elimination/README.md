@@ -75,6 +75,8 @@ Li Botao, human operator. OpenAI Codex, calculation and Lean replay. The separat
 
 38. On the unrestricted signed measure, the adjoint-line transported hopping current has a positive correlation at least $e^{-CN^4}$ throughout the mass cap. At zero bare mass both this current and its local clover-marked singlet have zero logarithmic decay rate per $N$ at the physical separation $N/3$. Their refinement-first coefficients are $4/\pi^4$ at power six and $3/\pi^6$ at power ten, with the original gauge-coupling factor on the singlet. [Full Haar transfer and force identity](transported_hopping_current.md) · [Physical clock and low-energy spectral measures](massless_hopping_spectrum.md) · [Exact checks](check_transported_hopping.py)
 
+39. The gauge-force spinor in the original supersymmetry Ward breaking has refinement-first coefficient $252\gamma_0/\pi^6$ at power eleven after multiplication of its two-point function by $\beta^2$. A massless on-shell triple excludes eliminating its Wilson scalar as a total derivative. At the physical clock its reflected norm has zero exponential decay rate per period in every unit spin direction. [Exact local insertion, coefficient and chiral comparison](wilson_force_cubic_spectrum.md) · [Six-contraction replay](check_wilson_force_cubic.py)
+
 **Replay.** We built eight original massive-QCD Grassmann modules, fourteen more massive-QCD modules through the Wilson stencil, and the 56-module chiral dependency closure for the reflection-cone product with Lean 4.32.0. The new theorem `YM.QCD.Grass.majorana_degree_bound` uses the donor's blade coefficient norm. The site-decimation extension kernel-checks the four-shell inequality on any finite graph with these neighbor counts and checks every periodic residue. The third extension proves that a bound for a real-linear reading at every sign corner controls the same reading for every intermediate ordered product. This is the interpolation step in the averaged-density proof, including zero pair amplitudes. The fourth extension checks the submitted Wilson forward and backward double hops and the cyclic-time cofactor moment bound. Of nineteen named axiom checks, eighteen reported `propext`, `Classical.choice` and `Quot.sound`; the spin-factor product reported only `propext`. Input source blobs were compared with the two pinned Git trees. These are local slices of the two submissions. [Exact receipt](lean_receipt.json) · [Grassmann restriction](MajoranaRestriction.lean) · [Point-decimation certificate](PointDecimation.lean) · [Paired interpolation](GaussianCorners.lean) · [Temporal Ward moments](WardTemporalMoments.lean)
 
 Run in this directory, using a Lake project with the pinned Mathlib built for Lean 4.32.0.
@@ -122,6 +124,7 @@ python3 -I -B check_fixed_sector_absolute_pressure.py
 python3 -I -B check_cartan_holonomy_ward.py
 python3 -I -B check_charged_pulse_response.py
 python3 -I -B check_transported_hopping.py
+python3 -I -B check_wilson_force_cubic.py
 python3 -I -B check_conditional_ward_envelope.py
 ```
 
