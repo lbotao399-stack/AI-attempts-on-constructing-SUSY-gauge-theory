@@ -1,0 +1,411 @@
+{
+  "complete_fock_states_per_fixture": 4,
+  "complete_independent_history_pairs": 15360,
+  "complete_spinor_outputs_per_fixture": 4,
+  "exact_assertions": 4272,
+  "fixtures": [
+    {
+      "N": 36,
+      "beta": "1",
+      "version": "two_source"
+    },
+    {
+      "N": 36,
+      "beta": "1",
+      "version": "small_four_reader"
+    },
+    {
+      "N": 36,
+      "beta": "1",
+      "version": "strict_wronskian"
+    },
+    {
+      "N": 36,
+      "beta": "18",
+      "version": "two_source"
+    },
+    {
+      "N": 36,
+      "beta": "18",
+      "version": "small_four_reader"
+    },
+    {
+      "N": 36,
+      "beta": "18",
+      "version": "strict_wronskian"
+    },
+    {
+      "N": 36,
+      "beta": "36",
+      "version": "two_source"
+    },
+    {
+      "N": 36,
+      "beta": "36",
+      "version": "small_four_reader"
+    },
+    {
+      "N": 36,
+      "beta": "36",
+      "version": "strict_wronskian"
+    },
+    {
+      "N": 36,
+      "beta": "72",
+      "version": "two_source"
+    },
+    {
+      "N": 36,
+      "beta": "72",
+      "version": "small_four_reader"
+    },
+    {
+      "N": 36,
+      "beta": "72",
+      "version": "strict_wronskian"
+    },
+    {
+      "N": 36,
+      "beta": "1296",
+      "version": "two_source"
+    },
+    {
+      "N": 36,
+      "beta": "1296",
+      "version": "small_four_reader"
+    },
+    {
+      "N": 36,
+      "beta": "1296",
+      "version": "strict_wronskian"
+    },
+    {
+      "N": 39,
+      "beta": "1",
+      "version": "two_source"
+    },
+    {
+      "N": 39,
+      "beta": "1",
+      "version": "small_four_reader"
+    },
+    {
+      "N": 39,
+      "beta": "1",
+      "version": "strict_wronskian"
+    },
+    {
+      "N": 39,
+      "beta": "39/2",
+      "version": "two_source"
+    },
+    {
+      "N": 39,
+      "beta": "39/2",
+      "version": "small_four_reader"
+    },
+    {
+      "N": 39,
+      "beta": "39/2",
+      "version": "strict_wronskian"
+    },
+    {
+      "N": 39,
+      "beta": "39",
+      "version": "two_source"
+    },
+    {
+      "N": 39,
+      "beta": "39",
+      "version": "small_four_reader"
+    },
+    {
+      "N": 39,
+      "beta": "39",
+      "version": "strict_wronskian"
+    },
+    {
+      "N": 39,
+      "beta": "78",
+      "version": "two_source"
+    },
+    {
+      "N": 39,
+      "beta": "78",
+      "version": "small_four_reader"
+    },
+    {
+      "N": 39,
+      "beta": "78",
+      "version": "strict_wronskian"
+    },
+    {
+      "N": 39,
+      "beta": "1521",
+      "version": "two_source"
+    },
+    {
+      "N": 39,
+      "beta": "1521",
+      "version": "small_four_reader"
+    },
+    {
+      "N": 39,
+      "beta": "1521",
+      "version": "strict_wronskian"
+    },
+    {
+      "N": 48,
+      "beta": "1",
+      "version": "two_source"
+    },
+    {
+      "N": 48,
+      "beta": "1",
+      "version": "small_four_reader"
+    },
+    {
+      "N": 48,
+      "beta": "1",
+      "version": "strict_wronskian"
+    },
+    {
+      "N": 48,
+      "beta": "24",
+      "version": "two_source"
+    },
+    {
+      "N": 48,
+      "beta": "24",
+      "version": "small_four_reader"
+    },
+    {
+      "N": 48,
+      "beta": "24",
+      "version": "strict_wronskian"
+    },
+    {
+      "N": 48,
+      "beta": "48",
+      "version": "two_source"
+    },
+    {
+      "N": 48,
+      "beta": "48",
+      "version": "small_four_reader"
+    },
+    {
+      "N": 48,
+      "beta": "48",
+      "version": "strict_wronskian"
+    },
+    {
+      "N": 48,
+      "beta": "96",
+      "version": "two_source"
+    },
+    {
+      "N": 48,
+      "beta": "96",
+      "version": "small_four_reader"
+    },
+    {
+      "N": 48,
+      "beta": "96",
+      "version": "strict_wronskian"
+    },
+    {
+      "N": 48,
+      "beta": "2304",
+      "version": "two_source"
+    },
+    {
+      "N": 48,
+      "beta": "2304",
+      "version": "small_four_reader"
+    },
+    {
+      "N": 48,
+      "beta": "2304",
+      "version": "strict_wronskian"
+    },
+    {
+      "N": 96,
+      "beta": "1",
+      "version": "two_source"
+    },
+    {
+      "N": 96,
+      "beta": "1",
+      "version": "small_four_reader"
+    },
+    {
+      "N": 96,
+      "beta": "1",
+      "version": "strict_wronskian"
+    },
+    {
+      "N": 96,
+      "beta": "48",
+      "version": "two_source"
+    },
+    {
+      "N": 96,
+      "beta": "48",
+      "version": "small_four_reader"
+    },
+    {
+      "N": 96,
+      "beta": "48",
+      "version": "strict_wronskian"
+    },
+    {
+      "N": 96,
+      "beta": "96",
+      "version": "two_source"
+    },
+    {
+      "N": 96,
+      "beta": "96",
+      "version": "small_four_reader"
+    },
+    {
+      "N": 96,
+      "beta": "96",
+      "version": "strict_wronskian"
+    },
+    {
+      "N": 96,
+      "beta": "192",
+      "version": "two_source"
+    },
+    {
+      "N": 96,
+      "beta": "192",
+      "version": "small_four_reader"
+    },
+    {
+      "N": 96,
+      "beta": "192",
+      "version": "strict_wronskian"
+    },
+    {
+      "N": 96,
+      "beta": "9216",
+      "version": "two_source"
+    },
+    {
+      "N": 96,
+      "beta": "9216",
+      "version": "small_four_reader"
+    },
+    {
+      "N": 96,
+      "beta": "9216",
+      "version": "strict_wronskian"
+    }
+  ],
+  "groups": {
+    "actual stencil orientation": 120,
+    "all spinor outputs": 480,
+    "all-complex four-reader Gram inequality": 60,
+    "all-complex two-source Gram inequality": 60,
+    "all-period explicit Gram floor comparison": 2,
+    "all-period logarithmic ray proof": 3,
+    "both exact inverse forms": 120,
+    "both reflected norms positive": 60,
+    "bounded complete marks": 60,
+    "bounded-mark four-reader residual": 20,
+    "complete coherent adjoint": 480,
+    "complete four-spinor frame": 4,
+    "complete neighboring-time derivative domain": 60,
+    "complete odd Fock marks": 480,
+    "complete short Gram floor": 60,
+    "complete spatial inversion": 480,
+    "counterexample fails necessary weighted threshold": 6,
+    "derivative coherent sign": 480,
+    "exact Gram-normalized readout error": 60,
+    "exact beta residual scale": 20,
+    "exact both-arc reader amplification": 20,
+    "exact current Wronskian": 60,
+    "exact current-weighted Cauchy margin": 12,
+    "exact full-heavy-residual Ward identity": 60,
+    "exact heavy residual": 60,
+    "exact numerator orientation": 60,
+    "exact original denominator": 60,
+    "exact reader-weighted centered pairing": 60,
+    "exact reader-weighted current norm": 60,
+    "exact residual-weighted Cauchy margin": 12,
+    "exact same-Gram response decomposition": 60,
+    "explicit original-reader signed margin": 4,
+    "immutable source Git blob": 9,
+    "immutable source SHA-256": 9,
+    "negative numerator above threshold": 24,
+    "nonvacuous reader-margin verification": 1,
+    "orientation survives zero determinant error": 40,
+    "original Clifford frame": 5,
+    "original Ward current identity": 60,
+    "original determinant equals response determinant": 60,
+    "physical-unit four-Gram floor": 60,
+    "positive numerator below threshold": 24,
+    "retained common zero": 12,
+    "sharp four-reader Gram constant": 60,
+    "sharp two-source Gram constant": 60,
+    "sharp weighted-norm sign criterion": 4,
+    "small full four-reader residual at N=36": 1,
+    "strict Wronskian through crossing": 20,
+    "strictly positive original reader weight": 12,
+    "two complete independent histories": 60,
+    "unchanged Ward quotient": 48,
+    "unfolded equals folded exact rows": 60
+  },
+  "scope": "Exact finite positive-transfer algebra; no Wilson integral, numerical approximation, score, or all-period inference from fixtures.",
+  "source_blobs": [
+    {
+      "git_blob_sha1": "88d0782b3db2da1ed29b6cb37e6256500cdd0dcc",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_current_bridge_20261201/signed/full_spinor_endpoint_margin.md",
+      "sha256": "c7c71e7475d8a5d6a229dc34737cd24a541cafec54b51b3b2aa3236315eb6c1a"
+    },
+    {
+      "git_blob_sha1": "1fed9ac2c35b89221e3c11180cb2f1310bb707f6",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_longitudinal_20261130/spectral/complete_longitudinal_spectral_covariance.md",
+      "sha256": "433568877fe05204f37ea1768bb8b11f75f97ff5e70c52be11205e1ba9aa960c"
+    },
+    {
+      "git_blob_sha1": "8302b0a7d1e41c3c48877bc86c54815501490b69",
+      "path": "proof/YM/Massive/Target/Calibration.lean",
+      "sha256": "847cf32f30bbff346e5a2209d9ec85651006b9247ced9f709e3795ffce2364d7"
+    },
+    {
+      "git_blob_sha1": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_longitudinal_20261130/haar/inputs/source_transfer_theorem.md",
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3"
+    },
+    {
+      "git_blob_sha1": "115e3b38241d5a809d82b5552e2478d9fe8c377c",
+      "path": "n1/research/openai_november_reproduction_20261201/rg/WARD_LOG_RAY_ORIENTATION_OBSTRUCTION.md",
+      "sha256": "364007f4c985b518eb4f4c72e47e3b27a3cc118e0234ef559291676526d0ce67"
+    },
+    {
+      "git_blob_sha1": "077fc4d3bf04a1b9ab7bdcd376d2a9c358a4ad36",
+      "path": "n1/research/november_b08_ward_sign_20261202/native_heavy_spin_residual.md",
+      "sha256": "e5ababf889f232faa564e4fd1f751ba291e18ecc1bb4d249c527584b49310bbf"
+    },
+    {
+      "git_blob_sha1": "84c8dec1894e5f23b62966f5cb748b2b6e257329",
+      "path": "n1/research/november_b08_ward_sign_20261202/gaussian_slice_source_comparison_obstruction.md",
+      "sha256": "1aa12c83f0af1d20365c56ba8a7aba8e881211ebd3d6cfb3fed60fd9adfd7f92"
+    },
+    {
+      "git_blob_sha1": "2a8f3caa952f006a14ecb0e413dc485b4f856846",
+      "path": "n1/research/november_b08_ward_sign_20261202/negative_mass_source_plane_coercivity.md",
+      "sha256": "73bd160ff6cbde07ca7561f9e8b87f20bdcd1562a4aa72e9f2838c39b721cb78"
+    },
+    {
+      "git_blob_sha1": "8d97717cc2ecf82f8ecc222b25b7574faa74967f",
+      "path": "n1/research/november_b08_ward_sign_20261202/verify_negative_mass_source_plane_coercivity.py",
+      "sha256": "8271e1cfa5308cd0b245b9fac51370eceeab2328751c04f0f1bf1fe56ee902d2"
+    }
+  ],
+  "status": "PASS"
+}

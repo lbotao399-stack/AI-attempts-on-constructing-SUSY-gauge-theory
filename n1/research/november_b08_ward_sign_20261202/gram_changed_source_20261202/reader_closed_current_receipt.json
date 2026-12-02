@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "assertions": 354,
+  "groups": {
+    "immutable_sources": 8,
+    "original_spinor_reader_and_adjoint_identities": 98,
+    "full_64_state_density_and_higher_hole_reader_tests": 141,
+    "four_reader_gram_and_original_current_normalization": 86,
+    "unchanged_constants_and_original_reader_sign": 21
+  },
+  "details": {
+    "immutable_source_files": 7,
+    "canonical_modes": 6,
+    "complete_fock_states": 64,
+    "spinor_outputs": 4,
+    "independent_reader_columns": 4,
+    "retained_nonzero_hole_degrees": [
+      1,
+      3,
+      5
+    ],
+    "nonzero_density_entries": 1866,
+    "nonzero_density_derivative_entries": 2047,
+    "coefficient_vectors_checked": 10
+  },
+  "python": "3.12.16",
+  "sympy": "1.14.0",
+  "scope": "Complete finite algebra and rational budgets for the actual four-reader source theorem; no physical mode deletion, gauge quadrature, negative Ward sign or scoring claim",
+  "proof_sha256": "15341ef2337a9ee6c63bb5fd2454e671ff6b795e7be9beed009d56357a7df6ea",
+  "verifier_sha256": "e333a977769a37cbdc104eb8f73270561adebd74778e394e4edbf3e42c4c7515",
+  "source_manifest_sha256": "0fb97ed57956502ff0a8986cd481e1f1c45974e14f997d7114bdf06ed5fceab1",
+  "command": "python3 -I -B verify_reader_closed_current_gram.py --source-cache SOURCE_CACHE"
+}

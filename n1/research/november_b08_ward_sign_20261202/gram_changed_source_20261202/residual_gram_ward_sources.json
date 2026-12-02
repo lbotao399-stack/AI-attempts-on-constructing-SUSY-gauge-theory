@@ -1,0 +1,275 @@
+{
+  "source_policy": "Immutable complete source bytes; each Git blob and SHA-256 is replayed. QCD is a normalization donor, not a Majorana sign theorem.",
+  "sources": [
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_current_bridge_20261201/signed/full_spinor_endpoint_margin.md",
+      "git_blob_sha1": "88d0782b3db2da1ed29b6cb37e6256500cdd0dcc",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9942eea8a4cdf52620a997b54ae41ccb4e47ddd1/n1/research/cliff40_20261126/15/b08_bv_current_bridge_20261201/signed/full_spinor_endpoint_margin.md",
+      "sha256": "c7c71e7475d8a5d6a229dc34737cd24a541cafec54b51b3b2aa3236315eb6c1a",
+      "bytes": 11930,
+      "declarations": [
+        {
+          "line": 11,
+          "text": "## 1. Original data and the full folded sum"
+        },
+        {
+          "line": 66,
+          "text": "## 2. Exact positive part of the physical numerator"
+        },
+        {
+          "line": 140,
+          "text": "## 3. A lower bound using only the full current readouts"
+        },
+        {
+          "line": 184,
+          "text": "## 4. The full spinor residual and the actual sign criterion"
+        },
+        {
+          "line": 300,
+          "text": "## 5. What has and has not been supplied"
+        }
+      ]
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_longitudinal_20261130/spectral/complete_longitudinal_spectral_covariance.md",
+      "git_blob_sha1": "1fed9ac2c35b89221e3c11180cb2f1310bb707f6",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9942eea8a4cdf52620a997b54ae41ccb4e47ddd1/n1/research/cliff40_20261126/15/b08_bv_longitudinal_20261130/spectral/complete_longitudinal_spectral_covariance.md",
+      "sha256": "433568877fe05204f37ea1768bb8b11f75f97ff5e70c52be11205e1ba9aa960c",
+      "bytes": 20683,
+      "declarations": [
+        {
+          "line": 21,
+          "text": "## 1. Complete original rows and both thermal arcs"
+        },
+        {
+          "line": 99,
+          "text": "## 2. Antisymmetrization before any estimate"
+        },
+        {
+          "line": 218,
+          "text": "## 3. Complete physical parity resolution and the sign test"
+        },
+        {
+          "line": 299,
+          "text": "## 4. Exact covariance and determinant at the same physical mass"
+        },
+        {
+          "line": 421,
+          "text": "## 5. The polynomial history mismatch is a different signed covariance"
+        },
+        {
+          "line": 490,
+          "text": "## 6. Acceptance test and finite verification scope"
+        }
+      ]
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "path": "proof/YM/Massive/Target/Calibration.lean",
+      "git_blob_sha1": "8302b0a7d1e41c3c48877bc86c54815501490b69",
+      "url": "https://github.com/yang-mills-group/OpenAI-QCD-20261104/blob/53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7/proof/YM/Massive/Target/Calibration.lean",
+      "sha256": "847cf32f30bbff346e5a2209d9ec85651006b9247ced9f709e3795ffce2364d7",
+      "bytes": 10039,
+      "declarations": [
+        {
+          "line": 99,
+          "text": "def TaperHol.test (H : TaperHol) (d : \u2115) (f x : Density n 6) (J : Labels.Jet su)"
+        },
+        {
+          "line": 167,
+          "text": "def Transported {d : \u2115} (i : \u2115) (x : Label d) (u : Averaging) : Prop :="
+        }
+      ]
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_longitudinal_20261130/haar/inputs/source_transfer_theorem.md",
+      "git_blob_sha1": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9942eea8a4cdf52620a997b54ae41ccb4e47ddd1/n1/research/cliff40_20261126/15/b08_bv_longitudinal_20261130/haar/inputs/source_transfer_theorem.md",
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3",
+      "bytes": 23939,
+      "declarations": [
+        {
+          "line": 5,
+          "text": "## 1. The local operator and the scope of the sources"
+        },
+        {
+          "line": 39,
+          "text": "## 2. The exact source map, including odd signs and coincident terms"
+        },
+        {
+          "line": 131,
+          "text": "## 3. A volume-independent bound for half-conjugated fermions"
+        },
+        {
+          "line": 202,
+          "text": "## 4. All local source coefficients are uniformly bounded"
+        },
+        {
+          "line": 240,
+          "text": "## 5. Physical thermal traces, the temporal holonomy, and all source insertions"
+        },
+        {
+          "line": 311,
+          "text": "## 6. An actual selfadjoint finite-volume Hamiltonian"
+        },
+        {
+          "line": 362,
+          "text": "## 7. A fixed-spacing infinite-spacetime subsequential functional"
+        },
+        {
+          "line": 384,
+          "text": "## 8. Exact finite checks and limitations"
+        }
+      ]
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "30ef9cafee079b2ccc0cee05feab63dc65b0faeb",
+      "path": "n1/research/openai_november_reproduction_20261201/rg/WARD_LOG_RAY_ORIENTATION_OBSTRUCTION.md",
+      "git_blob_sha1": "115e3b38241d5a809d82b5552e2478d9fe8c377c",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/30ef9cafee079b2ccc0cee05feab63dc65b0faeb/n1/research/openai_november_reproduction_20261201/rg/WARD_LOG_RAY_ORIENTATION_OBSTRUCTION.md",
+      "sha256": "364007f4c985b518eb4f4c72e47e3b27a3cc118e0234ef559291676526d0ce67",
+      "bytes": 2262,
+      "declarations": []
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2c176c5f0366f673052eabea30a6cc0397d39f59",
+      "path": "n1/research/november_b08_ward_sign_20261202/native_heavy_spin_residual.md",
+      "git_blob_sha1": "077fc4d3bf04a1b9ab7bdcd376d2a9c358a4ad36",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2c176c5f0366f673052eabea30a6cc0397d39f59/n1/research/november_b08_ward_sign_20261202/native_heavy_spin_residual.md",
+      "sha256": "e5ababf889f232faa564e4fd1f751ba291e18ecc1bb4d249c527584b49310bbf",
+      "bytes": 9770,
+      "declarations": [
+        {
+          "line": 10,
+          "text": "## 1. Immutable conventions"
+        },
+        {
+          "line": 37,
+          "text": "## 2. Full-spinor temporal factorization"
+        },
+        {
+          "line": 96,
+          "text": "## 3. Original cofactor identity, including singular backgrounds"
+        },
+        {
+          "line": 145,
+          "text": "## 4. The full clover product has additional coefficient differences"
+        },
+        {
+          "line": 188,
+          "text": "## 5. Why the available current-weighted gauge forms do not finish (6)"
+        }
+      ]
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2c176c5f0366f673052eabea30a6cc0397d39f59",
+      "path": "n1/research/november_b08_ward_sign_20261202/gaussian_slice_source_comparison_obstruction.md",
+      "git_blob_sha1": "84c8dec1894e5f23b62966f5cb748b2b6e257329",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2c176c5f0366f673052eabea30a6cc0397d39f59/n1/research/november_b08_ward_sign_20261202/gaussian_slice_source_comparison_obstruction.md",
+      "sha256": "1aa12c83f0af1d20365c56ba8a7aba8e881211ebd3d6cfb3fed60fd9adfd7f92",
+      "bytes": 14973,
+      "declarations": [
+        {
+          "line": 3,
+          "text": "## Claim and source scope"
+        },
+        {
+          "line": 23,
+          "text": "## 1. Full bosonic and fermionic slice"
+        },
+        {
+          "line": 75,
+          "text": "## 2. Faithful elementary and differentiated source maps"
+        },
+        {
+          "line": 142,
+          "text": "## 3. Complete transfer spectrum and source selection"
+        },
+        {
+          "line": 195,
+          "text": "## 4. Exact relative obstruction with both arcs and the same partition"
+        },
+        {
+          "line": 265,
+          "text": "## 5. Consequence for the proposed local comparison"
+        },
+        {
+          "line": 275,
+          "text": "## 6. Exact verification and distinct review"
+        }
+      ]
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "050f5b88d1eb30f87de9e3dfc267c3a875352836",
+      "path": "n1/research/november_b08_ward_sign_20261202/negative_mass_source_plane_coercivity.md",
+      "git_blob_sha1": "2a8f3caa952f006a14ecb0e413dc485b4f856846",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/050f5b88d1eb30f87de9e3dfc267c3a875352836/n1/research/november_b08_ward_sign_20261202/negative_mass_source_plane_coercivity.md",
+      "sha256": "73bd160ff6cbde07ca7561f9e8b87f20bdcd1562a4aa72e9f2838c39b721cb78",
+      "bytes": 27843,
+      "declarations": [
+        {
+          "line": 5,
+          "text": "## 1. Exact statement"
+        },
+        {
+          "line": 59,
+          "text": "## 2. Complete current factors and absolute upper budgets"
+        },
+        {
+          "line": 102,
+          "text": "## 3. Two complete physical tests"
+        },
+        {
+          "line": 165,
+          "text": "## 4. A positive and quantitative electric overlap"
+        },
+        {
+          "line": 245,
+          "text": "## 5. Inverse smoothing and all outer factors"
+        },
+        {
+          "line": 301,
+          "text": "## 6. The actual thermal Gram and both source-energy moments"
+        },
+        {
+          "line": 349,
+          "text": "## 7. Uniform positive-form bounds on the complete source plane"
+        },
+        {
+          "line": 394,
+          "text": "## 8. Paid source scope and remaining Ward estimate"
+        },
+        {
+          "line": 402,
+          "text": "## 9. Verification and immutable inputs"
+        }
+      ]
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "050f5b88d1eb30f87de9e3dfc267c3a875352836",
+      "path": "n1/research/november_b08_ward_sign_20261202/verify_negative_mass_source_plane_coercivity.py",
+      "git_blob_sha1": "8d97717cc2ecf82f8ecc222b25b7574faa74967f",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/050f5b88d1eb30f87de9e3dfc267c3a875352836/n1/research/november_b08_ward_sign_20261202/verify_negative_mass_source_plane_coercivity.py",
+      "sha256": "8271e1cfa5308cd0b245b9fac51370eceeab2328751c04f0f1bf1fe56ee902d2",
+      "bytes": 35113,
+      "declarations": [
+        {
+          "line": 47,
+          "text": "def original_frame():"
+        }
+      ]
+    }
+  ]
+}

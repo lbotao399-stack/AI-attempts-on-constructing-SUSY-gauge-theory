@@ -1,0 +1,394 @@
+{
+  "schema": 1,
+  "human_operator": "李博滔 / Li Botao",
+  "ai_system": "OpenAI ChatGPT GPT-6 Astra Pro",
+  "task": "cliff40-16 / Issue150 / original Wilson–Majorana B08.3.3 / PR292",
+  "instruction_commit": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+  "n1_agents_git_blob": "5efce59c0aca3b59c59d8708c23d299310c2145a",
+  "source_packet_input": "2c176c5f0366f673052eabea30a6cc0397d39f59",
+  "publication_parent": "0cc69eaf93ccdea01af8da11e0e94fe8e6f4d172",
+  "publication_parent_tree": "9fd6889fbd7cfe095a8035898fb8383967fedbe2",
+  "authorship": {
+    "/root/ward_mass": "Actual four-reader complete current theorem and author verifier.",
+    "/root/acceptance_audit": "Complete finite residual/readout diagnostic, literal original reader calculation and author verifier.",
+    "/root": "Proposed four-reader extension; contributed running-coupling interpolation; derived the exact original-reader weighted negative-sign criterion; integration and coordinator replays.",
+    "/root/rg_supplier": "Distinct independent mathematical review of each packet, independent source retrieval and author-checker replays; separate full finite calculations."
+  },
+  "coordinator_validation": {
+    "reader_command": "python3 -I -B verify_reader_closed_current_gram.py --source-cache SOURCE_CACHE",
+    "reader_exit_code": 0,
+    "reader_exact_assertions": 354,
+    "reader_complete_fock_states": 64,
+    "reader_complete_spinor_outputs": 4,
+    "reader_nonzero_hole_degrees": [
+      1,
+      3,
+      5
+    ],
+    "residual_command": "python3 -I -B verify_residual_gram_ward_orientation.py --source-cache SOURCE_CACHE --output ROOT_REPLAY_RECEIPT",
+    "residual_exit_code": 0,
+    "residual_exact_assertions": 4272,
+    "residual_full_finite_fixtures": 60,
+    "residual_complete_fock_states_per_fixture": 4,
+    "residual_original_spinor_outputs_per_fixture": 4,
+    "residual_complete_independent_history_pairs": 15360,
+    "residual_replay_equals_frozen_author_receipt": true,
+    "primary_assertion_total": 4626,
+    "source_manifest_entries": 16,
+    "unique_immutable_source_files": 14,
+    "all_immutable_git_blob_and_sha256_hashes_match": true,
+    "root_proof_audit": "Read both complete proofs. Checked native c1/c2 orientation, the heavy coefficient3/4, exact factor3/2 identity, current-weighted Cauchy margin2/3 and independent-history cancellation. Required explicit real epsilon>=0; corrected proof and manifest were independently rebound before publication.",
+    "python": "3.12.16",
+    "sympy_for_reader_verifier": "1.14.0",
+    "residual_verifier_dependencies": "Python standard library"
+  },
+  "distinct_reviews": {
+    "reader": {
+      "reviewer": "/root/rg_supplier",
+      "file": "n1/research/november_b08_ward_sign_20261202/gram_changed_source_20261202/reader_closed_current_gram_independent_review.md",
+      "verdict": "Accepted within the stated actual-current scope.",
+      "independent_author_checker_assertions": 354,
+      "additional_independent_full_64_state_assertions": 96
+    },
+    "residual": {
+      "reviewer": "/root/rg_supplier",
+      "file": "n1/research/november_b08_ward_sign_20261202/gram_changed_source_20261202/changed_source_gram_readout_independent_review.md",
+      "verdict": "Accepted as a complete finite diagnostic and an exact conditional original-law sign criterion.",
+      "independent_author_checker_assertions": 4272,
+      "additional_independent_full_trace_assertions": 150,
+      "additional_independent_full_trace_cases": 12
+    },
+    "reader_cross_review": {
+      "reviewer": "/root/acceptance_audit",
+      "independent_replay_assertions": 354,
+      "proof_sha256": "15341ef2337a9ee6c63bb5fd2454e671ff6b795e7be9beed009d56357a7df6ea",
+      "findings": "Accepted full second-test output orthogonality including higher-hole terms; factor2 upper budgets; separate coherent-adjoint signs; original partition and physical Gram floor; gamma0 spatial covariance; exact scalar remainder denominator. No new ordered residual estimate or score atom follows."
+    },
+    "residual_native_domain_cross_review": {
+      "reviewer": "/root/ward_mass",
+      "proof_sha256": "196e0bdb53474ee1398dc2d31a853cb6ba247496eaa8f939a75c3cbbb2bb8009",
+      "findings": "Accepted exact centered multiplier orientation, original temporal source factors, t+/-2 traces with all exponents>=8, negative endpoint kappa=1/7 in(0,1/6), factor2/3 margin, field-independent reader-weight coefficients, and corrected epsilon>=0 premise. Negative-endpoint slope positivity is not inferred."
+    },
+    "review_type": "Separately attributed internal AI mathematical reviews; not human refereeing or a formal kernel certification.",
+    "counting_policy": "Independent re-executions of the same author checks are not added again to the4626 primary assertion count."
+  },
+  "immutable_source_audit": [
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "050f5b88d1eb30f87de9e3dfc267c3a875352836",
+      "path": "n1/research/november_b08_ward_sign_20261202/negative_mass_source_plane_coercivity.md",
+      "git_blob_sha1": "2a8f3caa952f006a14ecb0e413dc485b4f856846",
+      "sha256": "73bd160ff6cbde07ca7561f9e8b87f20bdcd1562a4aa72e9f2838c39b721cb78",
+      "bytes": 27843
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "7e9f165bab5eae628409d158ba6c9ec9f38cc2ce",
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/integrated/complete_current_short_time_lower_bound.md",
+      "git_blob_sha1": "4512df67272327851a26cf643faaedea4158a4e0",
+      "sha256": "31c10f08c89bc44994d7b432a8258701414461ebb832a3abc5acd49afec59153",
+      "bytes": 17496
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "7e9f165bab5eae628409d158ba6c9ec9f38cc2ce",
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/local_haar_current_transport.md",
+      "git_blob_sha1": "820f674de16035775130b823a60c11758a490cfb",
+      "sha256": "50105e8004662e81ce08fc589672b4caa4a6a631265adea99ba327c8f105c490",
+      "bytes": 18285
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "7e9f165bab5eae628409d158ba6c9ec9f38cc2ce",
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/complete_adjoint_bilinear_and_score.md",
+      "git_blob_sha1": "3ed2f6fe864bbe0926cdd6a2c53373b87c7237e7",
+      "sha256": "9f023ec3fdf721876e3634f00f7443f1390bb7ff453d1df3f03530e75fce6b81",
+      "bytes": 21607
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2c176c5f0366f673052eabea30a6cc0397d39f59",
+      "path": "n1/research/november_b08_ward_sign_20261202/changed_source_transport/free_wilson_density_mark_transport.md",
+      "git_blob_sha1": "748db1fcbefeb34634bb71583590514ca73637b7",
+      "sha256": "bbf130fa99c2a2c128fc8cc0ef165fd2d8e404da06d18646d88635a1280677a2",
+      "bytes": 17415
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_momentum_gram_20261129/signed/inputs/physical_current_discrete_wronskian.md",
+      "git_blob_sha1": "fea56c07aefea11f69174a4652f3d9c40f340e37",
+      "sha256": "6c87231700ab05dd655cc0944e5f5fae25eef3c21ec7c5818f85927b10db2528",
+      "bytes": 17900
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "path": "proof/YM/Massive/Target/Calibration.lean",
+      "git_blob_sha1": "8302b0a7d1e41c3c48877bc86c54815501490b69",
+      "sha256": "847cf32f30bbff346e5a2209d9ec85651006b9247ced9f709e3795ffce2364d7",
+      "bytes": 10039
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_current_bridge_20261201/signed/full_spinor_endpoint_margin.md",
+      "git_blob_sha1": "88d0782b3db2da1ed29b6cb37e6256500cdd0dcc",
+      "sha256": "c7c71e7475d8a5d6a229dc34737cd24a541cafec54b51b3b2aa3236315eb6c1a",
+      "bytes": 11930
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_longitudinal_20261130/spectral/complete_longitudinal_spectral_covariance.md",
+      "git_blob_sha1": "1fed9ac2c35b89221e3c11180cb2f1310bb707f6",
+      "sha256": "433568877fe05204f37ea1768bb8b11f75f97ff5e70c52be11205e1ba9aa960c",
+      "bytes": 20683
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_longitudinal_20261130/haar/inputs/source_transfer_theorem.md",
+      "git_blob_sha1": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3",
+      "bytes": 23939
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "30ef9cafee079b2ccc0cee05feab63dc65b0faeb",
+      "path": "n1/research/openai_november_reproduction_20261201/rg/WARD_LOG_RAY_ORIENTATION_OBSTRUCTION.md",
+      "git_blob_sha1": "115e3b38241d5a809d82b5552e2478d9fe8c377c",
+      "sha256": "364007f4c985b518eb4f4c72e47e3b27a3cc118e0234ef559291676526d0ce67",
+      "bytes": 2262
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2c176c5f0366f673052eabea30a6cc0397d39f59",
+      "path": "n1/research/november_b08_ward_sign_20261202/native_heavy_spin_residual.md",
+      "git_blob_sha1": "077fc4d3bf04a1b9ab7bdcd376d2a9c358a4ad36",
+      "sha256": "e5ababf889f232faa564e4fd1f751ba291e18ecc1bb4d249c527584b49310bbf",
+      "bytes": 9770
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2c176c5f0366f673052eabea30a6cc0397d39f59",
+      "path": "n1/research/november_b08_ward_sign_20261202/gaussian_slice_source_comparison_obstruction.md",
+      "git_blob_sha1": "84c8dec1894e5f23b62966f5cb748b2b6e257329",
+      "sha256": "1aa12c83f0af1d20365c56ba8a7aba8e881211ebd3d6cfb3fed60fd9adfd7f92",
+      "bytes": 14973
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "050f5b88d1eb30f87de9e3dfc267c3a875352836",
+      "path": "n1/research/november_b08_ward_sign_20261202/verify_negative_mass_source_plane_coercivity.py",
+      "git_blob_sha1": "8d97717cc2ecf82f8ecc222b25b7574faa74967f",
+      "sha256": "8271e1cfa5308cd0b245b9fac51370eceeab2328751c04f0f1bf1fe56ee902d2",
+      "bytes": 35113
+    }
+  ],
+  "scope": {
+    "actual_theorem": "Full four-reader original-current Gram, inherited positive forms at their stated cuts, c2-|c1| lower bound, and exact electric scalar-term ratio.",
+    "actual_conditional_theorem": "The complete heavy-source weighted inequality and original slope condition imply a quantitative negative bound for the original numerator. The physical premises are not supplied.",
+    "finite_diagnostic": "Complete bounded four-state positive transfer with native full-spinor/coherent readers, strict Wronskian, all complex four-source Gram directions and both independent histories; not an interacting Wilson realization.",
+    "remaining": [
+      "Original negative-endpoint slope inequality.",
+      "Weighted relative bound for the complete differentiated-density, cubic, spatial and transported-curvature residual at its original source placement.",
+      "Strict negative original integrated numerator at every required cutoff on beta=4 log N, with quantitative margin and finite prefix.",
+      "Compatible critical-cap tuning and all-depth trajectory."
+    ],
+    "complete_source_and_contacts_retained": true,
+    "original_signed_partition_and_both_histories_retained": true,
+    "unrestricted_interacting_gauge_integral_evaluated": false,
+    "new_lean_verification": false,
+    "repository_wide_test_or_hosted_ci_claim": false
+  },
+  "score": {
+    "reviewed_value": "1012/25 = 40.48",
+    "reviewed_assessment_commit": "62730ff0206b84aa915a358827b7b88c0dc86755",
+    "reviewed_assessment_git_blob": "e253fdda1645619f74d8a6841bd0f99ff0d7bf1a",
+    "reviewed_assessment_status": "Map1.5.0 reviewed snapshot on closed unmerged PR262; not a claim that main contains that assessment.",
+    "main_assessment_git_blob": "e28fe3f28260cc4fa3f0dbc7969bb96ac854e729",
+    "main_assessment_status": "Historical map1.0.0 Wilson score40; not used to manufacture an increase.",
+    "unpaid_criterion": "B08.3.3: strict complete original lower-face Ward sign at m=-1/2, beta=4 log N, every3|N and N>=36, on the same prescribed coupling family.",
+    "unpaid_increment": "1/25 = 0.04",
+    "next_value_if_criterion_is_proved": "1013/25 = 40.52",
+    "requested_increment": "0",
+    "score_files_changed": false,
+    "acceptance_criterion_changed": false
+  },
+  "parent_preservation_plan": {
+    "parent_blobs": 2974,
+    "expected_unchanged_parent_blobs": 2972,
+    "existing_paths_modified": [
+      "n1/research/november_b08_ward_sign_20261202/README.md",
+      "n1/research/INDEX.md"
+    ],
+    "new_files": 12,
+    "deletions": 0,
+    "readme_exact_parent_prefix_retained": true,
+    "concurrent_commits_retained": [
+      "1c655dd33e706636ba69a33f079fec8a8835dadf",
+      "7afea40e945d02113c0045ad58025cbc67d4ed1d",
+      "0cc69eaf93ccdea01af8da11e0e94fe8e6f4d172"
+    ],
+    "original_scientific_artifacts_and_shared_ledgers_unchanged": true
+  },
+  "artifacts": [
+    {
+      "path": "n1/research/november_b08_ward_sign_20261202/gram_changed_source_20261202/changed_source_gram_readout_independent_review.md",
+      "bytes": 13657,
+      "sha256": "928ac0945c25677b8ce2d279dd27cab7e306b4f33f8f38be883bb24a4191380f",
+      "git_blob_sha1": "c8ea582e5782ef7f2f1b59a5f37299145c4a0e05"
+    },
+    {
+      "path": "n1/research/november_b08_ward_sign_20261202/gram_changed_source_20261202/reader_closed_current_gram.md",
+      "bytes": 21561,
+      "sha256": "15341ef2337a9ee6c63bb5fd2454e671ff6b795e7be9beed009d56357a7df6ea",
+      "git_blob_sha1": "f1bfec2c8d7cfac1b7ce5e2afa662c71afab6465"
+    },
+    {
+      "path": "n1/research/november_b08_ward_sign_20261202/gram_changed_source_20261202/reader_closed_current_gram_independent_review.md",
+      "bytes": 10487,
+      "sha256": "2bc233d7284ba52b8b780c50ff8dc4f914ef7f2a2a66aad03bdcbf0afc7fd054",
+      "git_blob_sha1": "9de50bf102f571963a1b51bc072407e9b7fea450"
+    },
+    {
+      "path": "n1/research/november_b08_ward_sign_20261202/gram_changed_source_20261202/reader_closed_current_receipt.json",
+      "bytes": 1290,
+      "sha256": "61694f22469b7730c1f6b389a9e91e73a25e39f221c30d6da384fe1167c7cbf8",
+      "git_blob_sha1": "7716da5a9a9990ab0903b3b71096cfe1a0f3cfc0"
+    },
+    {
+      "path": "n1/research/november_b08_ward_sign_20261202/gram_changed_source_20261202/reader_closed_current_sources.json",
+      "bytes": 6415,
+      "sha256": "0fb97ed57956502ff0a8986cd481e1f1c45974e14f997d7114bdf06ed5fceab1",
+      "git_blob_sha1": "e92fe408d51f995d13229025b6f0a39b91f6675e"
+    },
+    {
+      "path": "n1/research/november_b08_ward_sign_20261202/gram_changed_source_20261202/residual_gram_ward_manifest.json",
+      "bytes": 1093,
+      "sha256": "817ad1359b6e84d1016e3c27ebdbe1e2b4e8522415615daa49853ec6942c2522",
+      "git_blob_sha1": "7ccaac34da390be1d52b5e19d5fe62696824ef7d"
+    },
+    {
+      "path": "n1/research/november_b08_ward_sign_20261202/gram_changed_source_20261202/residual_gram_ward_orientation.md",
+      "bytes": 24203,
+      "sha256": "196e0bdb53474ee1398dc2d31a853cb6ba247496eaa8f939a75c3cbbb2bb8009",
+      "git_blob_sha1": "a70cf20098b6fcba78c3d0688e1edb5530cc73e0"
+    },
+    {
+      "path": "n1/research/november_b08_ward_sign_20261202/gram_changed_source_20261202/residual_gram_ward_receipt.json",
+      "bytes": 10022,
+      "sha256": "21c112c4f370ba1c073e9ecbf4aa39555b009f6d3c987913da67d53ebe5dbba6",
+      "git_blob_sha1": "4f2e28115f56458ecdba167d340a510ad940c838"
+    },
+    {
+      "path": "n1/research/november_b08_ward_sign_20261202/gram_changed_source_20261202/residual_gram_ward_sources.json",
+      "bytes": 11454,
+      "sha256": "4db704157f85fbec7c7368deac76c99d6826774f76cdce254163087c1a286580",
+      "git_blob_sha1": "833f639082386abc4d002e1e189245724b30114e"
+    },
+    {
+      "path": "n1/research/november_b08_ward_sign_20261202/gram_changed_source_20261202/verify_reader_closed_current_gram.py",
+      "bytes": 24078,
+      "sha256": "e333a977769a37cbdc104eb8f73270561adebd74778e394e4edbf3e42c4c7515",
+      "git_blob_sha1": "049cb056428aa7e5db88523e4470b6c4ecd602e7"
+    },
+    {
+      "path": "n1/research/november_b08_ward_sign_20261202/gram_changed_source_20261202/verify_residual_gram_ward_orientation.py",
+      "bytes": 19776,
+      "sha256": "f9bb2edd59c8898211c396ac52792409a5b9f60ea768c52f0cf5bf0cac6362d1",
+      "git_blob_sha1": "50eeeb297d00b0d09904726f7538375beb7f3ab6"
+    },
+    {
+      "path": "n1/research/november_b08_ward_sign_20261202/README.md",
+      "bytes": 51857,
+      "sha256": "b60385a7e726d8e8139588197496383bd25c377db14fc3679d6c4ddae78b2bdc",
+      "git_blob_sha1": "2865e8ec6b40d13959860c3ba664706c10d2639b"
+    },
+    {
+      "path": "n1/research/INDEX.md",
+      "bytes": 15573,
+      "sha256": "71674cd9f055f134e754bdf0a659eddf56e09076e5992d988474e0bd801b028d",
+      "git_blob_sha1": "34c6b10689b216578fe1819cfe6ed147999ddc91"
+    }
+  ],
+  "index_validation": {
+    "input_commit": "0cc69eaf93ccdea01af8da11e0e94fe8e6f4d172",
+    "tree": "9fd6889fbd7cfe095a8035898fb8383967fedbe2",
+    "blobs": 2974,
+    "directories": 96,
+    "published_index_byte_identical": true,
+    "generation": "wrote n1/research/INDEX.md 96 directories",
+    "check": "research index current: 96 directories",
+    "scope": "Exact tree-path and published-heading metadata fixture; original generator and archive inputs; not a scientific checkout.",
+    "updated_generation_and_check_output": [
+      "wrote n1/research/INDEX.md 96 directories",
+      "research index current: 96 directories"
+    ],
+    "changed_rows": [
+      {
+        "before": "| [`n1/research/november_b08_ward_sign_20261202`](november_b08_ward_sign_20261202) | 138 | B08: physical-clock Ward localization and the remaining negative-face sign estimate |  |",
+        "after": "| [`n1/research/november_b08_ward_sign_20261202`](november_b08_ward_sign_20261202) | 150 | B08: physical-clock Ward localization and the remaining negative-face sign estimate |  |"
+      }
+    ],
+    "unrelated_rows_unchanged": true,
+    "packet_file_count_before": 138,
+    "packet_file_count_after": 150
+  },
+  "remote_staged_tree_validation": {
+    "status": "PASS",
+    "parent_commit": "0cc69eaf93ccdea01af8da11e0e94fe8e6f4d172",
+    "parent_tree": "9fd6889fbd7cfe095a8035898fb8383967fedbe2",
+    "audited_staged_tree": "63046e585a6cf919d2c490a9b0a62f870d4de1f6",
+    "parent_blobs": 2974,
+    "unchanged_parent_blobs": 2972,
+    "new_blobs": 12,
+    "deleted_blobs": 0,
+    "changed_existing_paths": [
+      "n1/research/INDEX.md",
+      "n1/research/november_b08_ward_sign_20261202/README.md"
+    ],
+    "added_paths": [
+      "n1/research/november_b08_ward_sign_20261202/gram_changed_source_20261202/changed_source_gram_readout_independent_review.md",
+      "n1/research/november_b08_ward_sign_20261202/gram_changed_source_20261202/integration_receipt.json",
+      "n1/research/november_b08_ward_sign_20261202/gram_changed_source_20261202/reader_closed_current_gram.md",
+      "n1/research/november_b08_ward_sign_20261202/gram_changed_source_20261202/reader_closed_current_gram_independent_review.md",
+      "n1/research/november_b08_ward_sign_20261202/gram_changed_source_20261202/reader_closed_current_receipt.json",
+      "n1/research/november_b08_ward_sign_20261202/gram_changed_source_20261202/reader_closed_current_sources.json",
+      "n1/research/november_b08_ward_sign_20261202/gram_changed_source_20261202/residual_gram_ward_manifest.json",
+      "n1/research/november_b08_ward_sign_20261202/gram_changed_source_20261202/residual_gram_ward_orientation.md",
+      "n1/research/november_b08_ward_sign_20261202/gram_changed_source_20261202/residual_gram_ward_receipt.json",
+      "n1/research/november_b08_ward_sign_20261202/gram_changed_source_20261202/residual_gram_ward_sources.json",
+      "n1/research/november_b08_ward_sign_20261202/gram_changed_source_20261202/verify_reader_closed_current_gram.py",
+      "n1/research/november_b08_ward_sign_20261202/gram_changed_source_20261202/verify_residual_gram_ward_orientation.py"
+    ],
+    "all_fourteen_uploaded_blob_hashes_match": true,
+    "all_unchanged_parent_modes_and_hashes_match": true,
+    "scope": "Remote staged-tree audit before recording this receipt. Final publication tree will change only integration_receipt.json to include this audit and the separate integration review."
+  },
+  "distinct_integration_review": {
+    "reviewer": "/root/rg_supplier",
+    "ai_system": "OpenAI ChatGPT GPT-6 Astra Pro",
+    "verdict": "Accepted within the exact published scopes; no sign or score increment.",
+    "publication_parent": "0cc69eaf93ccdea01af8da11e0e94fe8e6f4d172",
+    "parent_tree": "9fd6889fbd7cfe095a8035898fb8383967fedbe2",
+    "thirteen_artifact_bytes_sha256_and_git_hashes_match": true,
+    "independently_retrieved_parent_readme_bytes": 46733,
+    "parent_readme_sha256": "242f16717a2f0389a0b3603e65c4b06e06bb51875e5f327fe0b6ae692618fdb3",
+    "appended_readme_bytes": 5124,
+    "prepared_readme_sha256": "b60385a7e726d8e8139588197496383bd25c377db14fc3679d6c4ddae78b2bdc",
+    "prepared_index_sha256": "71674cd9f055f134e754bdf0a659eddf56e09076e5992d988474e0bd801b028d",
+    "index_only_change": "Existing packet file count138->150; every other row identical.",
+    "source_audit": "Sixteen manifest entries bind fourteen unique complete immutable files.",
+    "counting_audit": "354+4272=4626 primary assertions; independent repeated executions are not added again.",
+    "score_provenance_audit": "Independently retrieved reviewed map1.5.0 assessment at62730ff/blob e253, checked1012/25 and PR262 closed/unmerged; independently checked main historical assessment blob e28 and score40. No new criterion is claimed.",
+    "clarifications_verified": [
+      "The README weighted criterion explicitly states m=-1/2.",
+      "The tolerance is explicitly real epsilon>=0.",
+      "The finite-transfer example is not identified with the Wilson gauge integral.",
+      "Actual negative-endpoint slope and complete residual comparison remain unpaid."
+    ],
+    "remote_tree_audit_attribution": "Separate coordinator audit recorded in remote_staged_tree_validation; not claimed as this reviewer execution."
+  }
+}

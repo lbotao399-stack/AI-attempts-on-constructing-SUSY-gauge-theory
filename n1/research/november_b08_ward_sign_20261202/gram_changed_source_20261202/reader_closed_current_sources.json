@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "task": "cliff40-16 / Issue150 / original Wilson–Majorana B08.3",
+  "human_operator": "李博滔",
+  "system": "OpenAI ChatGPT GPT-6 Astra Pro",
+  "author": "/root/ward_mass",
+  "extension_proposed_by": "/root",
+  "main_instruction_pin": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+  "input_pr292": "2c176c5f0366f673052eabea30a6cc0397d39f59",
+  "scope": "Actual complete four-reader current Gram and original scalar-term normalization; no negative Ward sign or new score claim.",
+  "sources": [
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "050f5b88d1eb30f87de9e3dfc267c3a875352836",
+      "path": "n1/research/november_b08_ward_sign_20261202/negative_mass_source_plane_coercivity.md",
+      "git_blob_sha1": "2a8f3caa952f006a14ecb0e413dc485b4f856846",
+      "sha256": "73bd160ff6cbde07ca7561f9e8b87f20bdcd1562a4aa72e9f2838c39b721cb78",
+      "bytes": 27843,
+      "role": "Published complete source-plane lower tests, all inverse forms, original normalization, asymmetric two-arc interpolation and actual mass interval.",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/050f5b88d1eb30f87de9e3dfc267c3a875352836/n1/research/november_b08_ward_sign_20261202/negative_mass_source_plane_coercivity.md"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "7e9f165bab5eae628409d158ba6c9ec9f38cc2ce",
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/integrated/complete_current_short_time_lower_bound.md",
+      "git_blob_sha1": "4512df67272327851a26cf643faaedea4158a4e0",
+      "sha256": "31c10f08c89bc44994d7b432a8258701414461ebb832a3abc5acd49afec59153",
+      "bytes": 17496,
+      "role": "Entire canonical density, coherent source orders, all-state filled test, complete four-spinor frame, full kernel upper bounds and exact outer factors.",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7e9f165bab5eae628409d158ba6c9ec9f38cc2ce/n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/integrated/complete_current_short_time_lower_bound.md"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "7e9f165bab5eae628409d158ba6c9ec9f38cc2ce",
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/local_haar_current_transport.md",
+      "git_blob_sha1": "820f674de16035775130b823a60c11758a490cfb",
+      "sha256": "50105e8004662e81ce08fc589672b4caa4a6a631265adea99ba327c8f105c490",
+      "bytes": 18285,
+      "role": "Original one-link positive forms, complete polar presentation and exact spatial covariance averaging.",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7e9f165bab5eae628409d158ba6c9ec9f38cc2ce/n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/local_haar_current_transport.md"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "7e9f165bab5eae628409d158ba6c9ec9f38cc2ce",
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/complete_adjoint_bilinear_and_score.md",
+      "git_blob_sha1": "3ed2f6fe864bbe0926cdd6a2c53373b87c7237e7",
+      "sha256": "9f023ec3fdf721876e3634f00f7443f1390bb7ff453d1df3f03530e75fce6b81",
+      "bytes": 21607,
+      "role": "All adjoint-link absolute forms, centered score and exact negative scalar electric remainder with its ordered-source boundary.",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7e9f165bab5eae628409d158ba6c9ec9f38cc2ce/n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/complete_adjoint_bilinear_and_score.md"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2c176c5f0366f673052eabea30a6cc0397d39f59",
+      "path": "n1/research/november_b08_ward_sign_20261202/changed_source_transport/free_wilson_density_mark_transport.md",
+      "git_blob_sha1": "748db1fcbefeb34634bb71583590514ca73637b7",
+      "sha256": "bbf130fa99c2a2c128fc8cc0ef165fd2d8e404da06d18646d88635a1280677a2",
+      "bytes": 17415,
+      "role": "Actual Wilson density derivative and unchanged inverse-arc/source-placement obstruction; no imported small relative bound.",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2c176c5f0366f673052eabea30a6cc0397d39f59/n1/research/november_b08_ward_sign_20261202/changed_source_transport/free_wilson_density_mark_transport.md"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_momentum_gram_20261129/signed/inputs/physical_current_discrete_wronskian.md",
+      "git_blob_sha1": "fea56c07aefea11f69174a4652f3d9c40f340e37",
+      "sha256": "6c87231700ab05dd655cc0944e5f5fae25eef3c21ec7c5818f85927b10db2528",
+      "bytes": 17900,
+      "role": "Exact original canonical partition, odd ordering, both thermal arcs and I/gamma0 readout identities, equations8–12.",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9942eea8a4cdf52620a997b54ae41ccb4e47ddd1/n1/research/cliff40_20261126/15/b08_bv_momentum_gram_20261129/signed/inputs/physical_current_discrete_wronskian.md"
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "path": "proof/YM/Massive/Target/Calibration.lean",
+      "git_blob_sha1": "8302b0a7d1e41c3c48877bc86c54815501490b69",
+      "sha256": "847cf32f30bbff346e5a2209d9ec85651006b9247ced9f709e3795ffce2364d7",
+      "bytes": 10039,
+      "role": "Primary November declarations SourceRead.TaperHol.test99–105 and Calibration.Transported167–171 require the actual marked/unmarked same-run density. This note supplies a native Majorana source estimate, not those calibration laws.",
+      "url": "https://github.com/yang-mills-group/OpenAI-QCD-20261104/blob/53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7/proof/YM/Massive/Target/Calibration.lean"
+    }
+  ]
+}

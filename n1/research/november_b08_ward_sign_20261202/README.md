@@ -865,3 +865,113 @@ The [publication validation](toron_cone_publication_validation.json)
 records this bounded continuation over the already published Gauss/
 phase packet, the original index generator check and preservation of
 all earlier and concurrent scientific files.
+
+## Complete current Gram with independent readers and the exact signed threshold
+
+This continuation extends the published electric/magnetic source plane to all
+four independently weighted original columns
+`chi^E`, `chi^B`, `gamma_0 chi^E`, `gamma_0 chi^B`. The complete original
+source, signed partition, both thermal arcs and every spinor output remain.
+The input mathematics is pinned at `2c176c5f0366f673052eabea30a6cc0397d39f59`;
+publication preserves the subsequent Gauss/phase, current-halo and uniform
+toron-cone packets through `0cc69eaf93ccdea01af8da11e0e94fe8e6f4d172`.
+
+### Actual current theorem
+
+The [four-reader proof](gram_changed_source_20261202/reader_closed_current_gram.md)
+retains the earlier short-time, inverse-form and propagated energy constants.
+For `3 | N`, `N >= 36`, `t=N/3`, `-3/4 <= m <= 1/2592`, `beta >= 1`, its
+complete physical Gram has lower bound
+`exp(-2640 N^4) beta^(-80 N^4)` times the four-dimensional identity. In the
+original two scalar readers this gives exactly
+
+\[
+c_2(t)-|c_1(t)|\ge2e^{-2640N^4}\beta^{-80N^4}.
+\]
+
+All complete kinetic, plaquette, centered-score and transported-link forms
+therefore apply to these independently transformed sources at their original
+thermal cuts. With `G` the original electric/magnetic Gram, the complete
+electric scalar remainder satisfies
+
+\[
+\frac{\|-(\beta^{-1}+\partial_\beta\log\lambda_0)\chi^E\|_t^2}
+     {\|\chi^E+\chi^B\|_t^2}
+\le\frac{G_{11}}
+ {\beta^2(G_{11}+G_{22}+2\operatorname{Re}G_{12})}.
+\]
+
+The interference denominator is retained. Its ratio is not replaced by one.
+The additional differentiated-density, point-split cubic and transported-
+curvature marks still require their complete ordered source comparison.
+
+### Exact criterion on the original heavy source
+
+The [complete residual calculation](gram_changed_source_20261202/residual_gram_ward_orientation.md),
+Section 6, derives an exact signed criterion directly in the original marked
+transfer space. Keep the inherited readings
+`G_+=-partial_0^c c_2` and
+`W=c_1 partial_0^c c_1-c_2 partial_0^c c_2`.
+At `m=-1/2`, for real `epsilon >= 0`, suppose `G_+ > |partial_0^c c_1|` and
+
+\[
+\begin{aligned}
+&\left\langle\partial_0^c\chi+\tfrac34\gamma_0(\chi^E-\chi^B),
+ [G_+I+(\partial_0^c c_1)\gamma_0]
+ [\partial_0^c\chi+\tfrac34\gamma_0(\chi^E-\chi^B)]\right\rangle_t
+ \le\epsilon^2W,\\
+&\epsilon W<G_+^2-(\partial_0^c c_1)^2.
+\end{aligned}
+\]
+
+Then the complete original numerator obeys the quantitative bound
+
+\[
+\frac{P}{Z_N^2}\le-\frac23
+\frac{G_+^2-(\partial_0^c c_1)^2}{W}
+\left[G_+^2-(\partial_0^c c_1)^2-\epsilon W\right]<0.
+\]
+
+Every changed term and required contact is retained in this heavy residual.
+The full positive square root of the reader weight is a scalar combination
+of `I` and `gamma_0`, so the new four-reader theorem supplies its original-
+current side. The actual residual bound and the negative-endpoint slope
+condition are not proved here.
+
+The same note gives a complete finite-transfer diagnostic: even an
+exponentially small four-reader residual, a strictly positive Wronskian,
+the published numerical Gram floors, and a negative fixed-cutoff limiting
+sign do not imply the required sign at `beta=4 log N`. All four declared
+Fock states, four original spinor outputs and both independent history sums
+are retained. This example is not identified with the interacting Wilson
+gauge integral.
+
+### Verification, review and scope
+
+The two exact replays passed **354 + 4,272 = 4,626 checks**. The first retains
+the full 64-state canonical density with nonzero one-, three- and five-hole
+terms. The second checks 60 full finite fixtures and 15,360 independent
+ordered history pairs. Sixteen source-manifest entries bind fourteen unique
+immutable files; both SHA-256 and Git-blob hashes were checked.
+
+Distinct internal AI reviews cover the
+[actual four-reader theorem](gram_changed_source_20261202/reader_closed_current_gram_independent_review.md)
+and the [complete residual/readout calculation](gram_changed_source_20261202/changed_source_gram_readout_independent_review.md).
+The [integration receipt](gram_changed_source_20261202/integration_receipt.json)
+records the separate cross-reviews, coordinator replays, immutable source
+audit and preservation of concurrent work. The original index generator and
+its check passed in the declared metadata fixture, whose baseline reproduces
+the published index exactly. This is not a full scientific checkout or a
+hosted continuous-integration result.
+
+Human operator: Li Botao. OpenAI ChatGPT, GPT-6 Astra Pro: `ward_mass` authored
+the actual-current extension; `acceptance_audit` authored the complete finite
+diagnostic; `/root` proposed the reader extension and derived the weighted
+criterion; `rg_supplier` independently reviewed both packets. The two authors
+also reviewed each other's stated mathematical scopes.
+
+**Reviewed score remains `1012/25 = 40.48`.** No scoring file or acceptance
+criterion changes. The required original integrated sign
+`P_N(-1/2,4 log N)<0` at every admitted cutoff is still unproved. No
+unrestricted interacting gauge quadrature or new Lean verification was
+performed.

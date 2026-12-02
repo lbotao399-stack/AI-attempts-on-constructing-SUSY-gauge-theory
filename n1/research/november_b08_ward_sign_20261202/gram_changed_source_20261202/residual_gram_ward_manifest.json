@@ -1,0 +1,30 @@
+{
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/acceptance_audit",
+  "human_operator": "李博滔",
+  "coauthor_contributions": {
+    "/root": "Coupling-dependent interpolation and exact original-reader weighted sufficient criterion"
+  },
+  "scope": "Complete finite positive-transfer information-limit theorem and conditional exact full-law reader criterion; no Wilson sign or score claim.",
+  "artifacts": [
+    {
+      "path": "residual_gram_ward_orientation.md",
+      "bytes": 24203,
+      "sha256": "196e0bdb53474ee1398dc2d31a853cb6ba247496eaa8f939a75c3cbbb2bb8009"
+    },
+    {
+      "path": "verify_residual_gram_ward_orientation.py",
+      "bytes": 19776,
+      "sha256": "f9bb2edd59c8898211c396ac52792409a5b9f60ea768c52f0cf5bf0cac6362d1"
+    },
+    {
+      "path": "residual_gram_ward_sources.json",
+      "bytes": 11454,
+      "sha256": "4db704157f85fbec7c7368deac76c99d6826774f76cdce254163087c1a286580"
+    },
+    {
+      "path": "residual_gram_ward_receipt.json",
+      "bytes": 10022,
+      "sha256": "21c112c4f370ba1c073e9ecbf4aa39555b009f6d3c987913da67d53ebe5dbba6"
+    }
+  ]
+}
