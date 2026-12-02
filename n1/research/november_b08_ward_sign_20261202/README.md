@@ -1273,3 +1273,46 @@ The [frozen-gate audit](initial_transverse_clock/initial_clock_score_scope_revie
 retains the original acceptance and source normalization. **The actual
 all-cutoff sign at `beta=4 log N` remains unproved; reviewed score remains
 `1012/25=40.48`, new credit zero.** No score or criterion file changes.
+
+## Original colour–fermion contraction and quantitative transport leakage
+
+The [transport-leakage packet](transport_leakage_20261202/README.md)
+answers the source-placement gap left by the preceding null-reader
+comparison. Its [electric theorem](transport_leakage_20261202/spectral_transport_leakage.md),
+(14a)–(14c), bounds the actual contracted electric null contribution
+relative to `W` using only the original four-reader Gram and original
+neighboring-clock readings. The sharp derivative constant is
+`8(3-2 sqrt(2))/3`. The heavy-weighted null leakage has an exact square,
+and the spatial null terms cancel between their original force and
+explicit partners before any estimate.
+
+The [colour–fermion theorem](transport_leakage_20261202/original_color_fermion_contraction.md)
+uses the literal complete coherent source. Its full four-output CAR
+square is exactly `2 sum_(i<j) F_ij^T B_m^(-1) F_ij` times the full
+Fock identity. Spatial summation transfers a shifted gluino onto its
+curvature coefficient before the source map. The actual marked
+two-arc estimate retains the same period and physical partition,
+with both reflected Ward endpoints. At `m=-1/2`, the unweighted
+magnetic reading and its orthogonally transported or centered spatial
+coefficient variants are bounded by **48**; a complete forward
+difference is bounded by **192**, and the spatial Wilson coefficient
+by **1728/13**. These numerical bounds do not identify a contact
+expectation with the original long-distance current. The same actual contact endpoints also give the complete original-clock magnetic derivative bound `300000/823543` and the whole magnetic heavy-residual bound in equation (18) of the colour–fermion theorem.
+
+The [distinct internal AI review](transport_leakage_20261202/transport_leakage_independent_review.md),
+two author verifiers, independently written complete sixty-four-state
+contraction verifier, frozen receipts and root replays are retained
+with exact source hashes. The [integration record](transport_leakage_20261202/integration_receipt.json)
+records the distinct assertion count, unchanged concurrent initial-clock
+files, index regeneration and complete parent-tree preservation.
+Human operator: Li Botao. OpenAI ChatGPT GPT-6 Astra Pro authors and
+reviewer are separately attributed in the packet.
+
+The exact electric/spatial rearrangements still do not control the
+complete remaining signed heavy pairing. The negative-endpoint reader
+slope and sufficient original-current relative residual estimate
+remain unproved at `beta=4 log N`. Current main now contains the
+reviewed map `1.5.0` assessment `1012/25 = 40.48`; this packet awards
+no new credit and does not alter B08.3.3 or the already-paid B08.3.6.
+No unrestricted interacting gauge integral or new Lean verification
+is claimed.
