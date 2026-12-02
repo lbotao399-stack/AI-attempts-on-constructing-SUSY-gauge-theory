@@ -155,3 +155,114 @@ A separate ChatGPT RG reviewer also checked the added translation argument again
 ## Independent internal review and verification
 
 The separate ChatGPT RG lane checked the pinned Patch/Block predictor geometry, one-link local mismatch transfer (maximum of expectations, not the reverse), the two real oriented Pfaffian factors and full Berezin Fubini, and the finite-volume Gibbs budget on the original tagged law. The root reran `python3 -I -B verify_two_scale_common_collar.py`: 1,600 linked quadratic checks, seven AP/rotation controls, 1,080 path-weighted checks, and 53 signed-body/volume controls. These are finite algebra and geometry checks. Neither `beta` of order `log N` for the full body nor physical Ward shooting is concluded. No milestone credit.
+
+
+## Nonsymmetric admission and the remaining local exterior estimate
+
+B08 and C15 interface. Use the actual bare ratio-three Wilson–Majorana first step and the original smooth tagged October gauge law, with its deployed Branches/BlockControl. The notation is that of the common collar estimates above. No Lean result, signed full-body bound, Ward root or scoring claim.
+
+### 1. An actual nonsymmetric collar at logarithmic running
+
+Fix any flat reference V0 (or bounded-period reference already proved to have vanishing local mismatch at the stated rate) at the same finite geometry, beta, mass and first penalty k1. A common coarse gauge change can be used before measuring distance; all mismatch norms and scalar expectations transform equivariantly. Let delta_e=|V_e−V0_e| in quaternion chord, delta_max=max delta_e and B=beta*k1*sum_e delta_e. Write nu_V for the full positive conditional first-body law in U and its original tags. Its Wilson action, its positively oriented first Pfaffian p0, its likelihood weights, its prediction, and the link-independent noise normalization are unchanged by varying only the fixed output V. A fixed unit quaternion q satisfies
+
+    |price(V_e q^-1)−price(V0_e q^-1)|=|<V_e−V0_e,q>|<=delta_e.
+
+Thus the unnormalized density ratio lies in [exp(-B), exp(B)] on its same support; after dividing by the actual conditional normalization,
+
+    exp(-2B) <= d nu_V/d nu_V0 <= exp(2B).
+
+The actual A/C local mismatch obeys
+
+    D_loc(V) <= 2 exp(2B) D_loc(V0)+8 delta_max^2,
+
+since ||Ad V−Ad V0||<=2 delta_e and ||A+B||^2<=2||A||^2+2||B||^2. At flat V0 the #292 symmetric source gives D_loc(V0)<=C (1+log beta)/beta uniformly in N and in the admitted bare mass strip. Hence for any fixed 0<theta<1,
+
+    sum_e delta_e <= theta log(beta)/(2 beta k1)
+
+implies D_loc(V) <= 2 C (1+log beta) beta^(theta−1)+8 delta_max^2. In particular the L=3 second generated Gaussian pivot is >= gamma_*/2 for sufficiently large beta uniformly in N, by (A)/(D); this applies at beta proportional to log N. Perturbations may be at arbitrary locations, nonperiodic, and supported on any subset subject to the displayed total budget. For finitely many perturbed bonds their sizes can be of order log log N / log N, independently of spatial location. This proof does not divide a global energy by volume at the nonsymmetric V. It does not cover a volume-independent sup-radius neighborhood of every nonperiodic coarse orbit or estimate the signed second body.
+
+### 2. The exact local conditional pressure on the actual tagged law
+
+Let A be a set of editable positive fine links containing every edge of the target plaquette neighborhood B(e). It can be chosen with cardinality and diameter bounded in terms of the fixed original patch. Pin all fine links outside A. Activate every site tag x whose frame-patch reads intersect A. Activate every bond tag with an active endpoint site tag or whose straight three-hop connector bridge (for any connector offset) reads an edge of A; include target bond e even if redundant. Call these sets S_A,T_A. Pin all inactive tags. Directly from the original Patch/Block definitions, every inactive frame/predictor likelihood and inactive noise factor is then independent of U_A and of the active tags: any bond that could depend on an active endpoint was included. Any outside data of zero original conditional likelihood are irrelevant to the disintegration.
+
+For almost every outside data xi, the exact conditional law is proportional to
+
+    p0(U) exp(-beta E_A(U,t;V)) L_A(U,t) prod_{a in A} Haar(dU_a),
+
+where E_A sums every Wilson plaquette meeting A and every active bond noise term, and L_A is the product of active site frame masses and active bond predictor masses. For each fixed U and inactive tags the active weights sum to one: first sum the active bond tags at fixed site tags, then the active site tags. This explicitly handles zero-likelihood branches without pinning or inserting a fictitious active tag. The target nonnegative mark M_e=S_B(e)+k1 price(V_e prediction_t(U)_e^-1) is part of E_A.
+
+The dependency region of E_A and L_A includes just the one-plaquette Wilson boundary and the finite-radius patches and bridges of affected bonds. All frozen reads in that finite region form a local collar of A; there are no long-distance tag dependencies. The only remaining global factor is the same original p0(U). The actual finite-link Pfaffian rank oscillation on the bare accretive strip bounds its max/min across A at fixed exterior by
+
+    R_A = (1+9/g)^(16 |A|),       g=1/1296.
+
+This is the general-gap form of the pinned W5 conditional determinant bound, not the numerical 973^(16|A|) that requires the stronger stated g=1/108.
+
+Suppose an exterior xi supplies b(xi) and nonnegative epsilon(xi) with E_A>=b(xi)+M_e on all supported histories, and an r-product Haar ball on A on which every active tag has E_A<=b(xi)+epsilon(xi)+C_A r^2. It suffices more generally that at every point of the ball the favorable active tags have total likelihood at least a fixed c0>0; add log(1/c0) below. For r=beta^-1/2, Haar mass at least (r^3/24)^|A|, both parts of the normalized law give
+
+    Pr(M_e>x | xi) <= min[1, exp(H_A - beta (x−epsilon(xi)))],
+    H_A= log R_A + |A| log24 +(3/2)|A| log(beta)+C_A,
+    E(M_e | xi) <= epsilon(xi)+(H_A+1)/beta.
+
+The scalar p0 factor pays only one oscillation R_A: use its max in the numerator and min in the common denominator. All quantities here are local except this already-quoted finite-rank comparison. The exact fresh input to generalize the nonsymmetric physical collar is a uniformly small E_actual epsilon(xi) or an equivalent actual conditional bound. Integrating the inequality then gives the target (D) on the full original conditional law. It is not enough to call outside noise or boundary energy rare under a different measure.
+
+A proved restricted case is when the frozen reads in the local collar are epsilon_ext-close in chord to one flat comparison U_star and the retained V on affected bonds is zeta_ext-close to T(U_star). Take the product r-ball around U_star on A. Every needed local link is within u=max(r,epsilon_ext) of its flat value. Wilson price is then at most 8 u^2 per plaquette; the pinned predictor path estimate gives |prediction−T(U)|^2<=8 C_pr u^2, while |T(U)−T(U_star)|<=3u. Therefore every tag on the comparison ball satisfies
+
+    E_A <= 8 #P_A u^2
+            +(k_+/2) #T_A [3 zeta_ext^2+(27+24 C_pr) u^2].
+
+Take b=0 and epsilon(xi)<=C_A(epsilon_ext^2+zeta_ext^2). This is a genuine nonsymmetric conditional bound even when distant coarse/fine fields are not flat; unconditional use still requires control of the actual exterior collar cost.
+
+Locality does not make the boundary cost vanish uniformly. Freeze the perimeter of a lifted 1-by-2 plaquette rectangle to holonomy -I and leave their common middle link editable. The two boundary-conjugated plaquette products multiply to -I, so their real traces have opposite signs and the two Wilson prices sum exactly to 2 for every edit. More generally a fixed boundary loop -I filled by k plaquettes costs at least 2/k by chord and Cauchy. This is a local obstruction to a universal zero-baseline clean insertion, not a counterexample to (D) under the actual law; one could subtract the unavoidable boundary floor, or prove those exterior data rare.
+
+### Source pins and verification
+
+- Original October Patch and Block definitions at yang-mills-group/YM b379615f559643d30b49fb2e05e1efb83d755fc8: submissions/openai-20261028/submission/YM/RG/Patch.lean (frames, predictor and masses, especially lines 99–179), and YM/RG/Block.lean (connector, likelihood, noise, and chosen, lines 32–71 and 114–136).
+- First-body Pfaffian finite-link comparison at lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory 2bc49aaff6fcbe8e9540c05a3938772989327073: n1/research/october_route_20261125/w5_soul_step/conditional_measure/determinant_gauge/local_pfaffian_reweight_and_invoice.md, Eqs. (1)–(9).
+- Ward Mass two-scale common collar equations (A)–(G), reviewed independently; exact Python replay of that underlying proof passed 2,740 checks. Supplemental JavaScript replay checks normalized likelihood, active-tag sum, and two-plaquette boundary arithmetic; it is not a Haar simulation. No Lean run.
+
+```js
+// Exact algebra controls for the nonsymmetric likelihood and local pressure checkpoint.
+(() => {
+  let checks=0;
+  const check=(yes,why)=>{if(!yes) throw Error(why); ++checks;};
+  const sum=a=>a.reduce((p,q)=>p+q,0n);
+  for(let a=1n;a<=6n;a++) for(let b=1n;b<=6n;b++)
+    for(let r=1n;r<=6n;r++) for(let s=1n;s<=6n;s++) {
+      const weights=[a,b,1n], tilt=[r,s,2n], total=sum(weights);
+      const lo=tilt.reduce((m,x)=>x<m?x:m,tilt[0]);
+      const hi=tilt.reduce((m,x)=>x>m?x:m,tilt[0]);
+      const newTotal=sum(tilt.map((x,i)=>x*weights[i]));
+      for(const x of tilt) {
+        check(x*total*hi>=lo*newTotal,"lower normalized RN ratio");
+        check(x*total*lo<=hi*newTotal,"upper normalized RN ratio");
+      }
+      const marked=weights[0]*tilt[0]+4n*weights[2]*tilt[2];
+      check(marked*total*lo <= hi*newTotal*(weights[0]+4n*weights[2]),
+            "RN moment price for a nonnegative mark");
+    }
+  // Two active site tags, two active bond tags. Each bond's branch may use
+  // both site tags, including zero entries, but conditional tag sums are one.
+  for(let p=0n;p<=10n;p++) for(let q=0n;q<=10n;q++) {
+    let total=0n;
+    for(let i=0;i<2;i++) for(let j=0;j<2;j++){
+      const f=[p,10n-p][i], g=[q,10n-q][j];
+      const u=BigInt(3*i+7*j), v=BigInt(2*i+4*j);
+      for(let k=0;k<2;k++) for(let l=0;l<2;l++)
+        total+=f*g*[u,10n-u][k]*[v,10n-v][l];
+    }
+    check(total===10n**4n,"active likelihood including zero tags");
+  }
+  for(let a=-9n;a<=9n;a++) for(let b=-9n;b<=9n;b++)
+    check((a+b)**2n<=2n*a*a+2n*b*b,"mismatch squared triangle");
+  for(let j=0n;j<=40n;j++){
+    const q0=121n-j*j, q1=22n*j, d=121n+j*j; // q=(q0+i q1)/d
+    const r0=-q0, r1=q1; // r=-q^-1
+    check(q0*q0+q1*q1===d*d,"unit quaternion");
+    check(q0*r0-q1*r1===-d*d && q0*r1+q1*r0===0n,"fixed minus-one boundary product");
+    check((d-q0)+(d-r0)===2n*d,"two Wilson plaquette prices sum to 2");
+  }
+  check(1n+9n*1296n===11665n,"correct finite-link constant at stated g");
+  return {checks, scope:"exact algebra only, not a Haar simulation",noLean:true};
+})()
+
+```
