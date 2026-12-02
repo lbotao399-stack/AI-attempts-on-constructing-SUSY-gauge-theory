@@ -1449,3 +1449,44 @@ replays. Independently written review programs pass `130+215+134=479`
 additional exact assertions. The [scope audit](signed_propagated_current/signed_current_scope_audit.md)
 retains the full B08.3.3 acceptance: **the actual negative numerator
 at every prescribed cutoff is still unproved; score stays1012/25=40.48.**
+
+
+## Folded spin polarization in the original Ward weight (2 December 2026)
+
+The [folded-polarization continuation](folded_polarization_20261202/README.md)
+proves an actual bound relative to the original current, with
+`G_+=-partial_0^c c_2>0` and the inherited positive Wronskian `W`:
+
+\[
+\frac{W^2}{c_2}
+\le\|\text{complete folded Ward reader}\|_t^2
+\le\frac{W[W+(N/6)(\partial_0^cc_1)^2]}{c_2}.
+\]
+
+The bounded full reader multiplies each ordered current matrix element by
+`G_+ I-(partial_0^c c_1)(lambda_r^(N/3)-lambda_s^(N/3))/(lambda_r^(N/3)+lambda_s^(N/3)) gamma_0`.
+Complete Majorana adjunction preserves the original real signed Ward
+pairing and gives its exact complex derivative-null pairing. The proof
+retains every physical state, source output, contact and independent
+history. It uses no positive Ward-matrix premise or exponential
+normalization conversion. A second complete midpoint fold has an exact
+norm in three original source readings.
+
+The packet also proves a strict folded-polarization interval and an
+actual midpoint magnetic derivative bound. Its original-link calculation
+separates two flat modes of the one-slice Gaussian from their actual
+magnetic color contraction and the nonzero differentiated-density
+coupling. These are not claims about a gap of the integrated transfer.
+
+Three separately reviewed primary implementations pass
+`1424+2988+157=4569` exact assertions; their final receipts have
+byte-identical separate replays. The twenty manifest entries bind
+fourteen distinct immutable source addresses and Git blobs. The full
+residual Gram determinant is retained, including its complex mixed term.
+Its required strict current-relative comparison remains unproved, so
+B08.3.3 and the reviewed score `40.48` are unchanged. No interacting
+Wilson gauge integral or Lean verification is claimed.
+
+This append preserves the concurrent signed propagated-current results
+at `a71504f1fa804ea6d253277eee4e7a2974a13168`; the two signed approaches
+have distinct residuals and no unproved transfer between them is used.

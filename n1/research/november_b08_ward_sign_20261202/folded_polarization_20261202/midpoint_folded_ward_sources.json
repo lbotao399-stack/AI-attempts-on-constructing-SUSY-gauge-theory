@@ -1,0 +1,92 @@
+{
+  "task": "cliff40-16 / Issue150 / original Wilson–Majorana B08.3.3",
+  "human_operator": "李博滔 / Li Botao",
+  "author": "OpenAI ChatGPT GPT-6 Astra Pro /root",
+  "instruction_commit": "496b64b7c802cf87e13431a8b22630ea45a352a2",
+  "scientific_input_commit": "cd64048bb5eb0a85b91bf3d5ea5d71c5f403c55a",
+  "contributions": "Three-reader Gram by /root/null_reader_review, distinct check /root/transverse_physical_bound. Two full folds by /root. Relative covariance reader bound and magnetic midpoint constant by /root/null_reader_algebra, distinctly checked.",
+  "sources": [
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "cd64048bb5eb0a85b91bf3d5ea5d71c5f403c55a",
+      "path": "n1/research/november_b08_ward_sign_20261202/reader_slope_20261202/spectral_reader_slope.md",
+      "role": "Actual endpoint W>0, complete adjunction, centered derivative domain and native scalar slope.",
+      "bytes": 18426,
+      "sha256": "68d609530d6b39d078bc29d4ef0ffd760112eaacb452d95050c5c78ac81554ed",
+      "git_blob_sha1": "51e24fc8a044728217f9c1e604d6ac12117a8d5c"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "cd64048bb5eb0a85b91bf3d5ea5d71c5f403c55a",
+      "path": "n1/research/november_b08_ward_sign_20261202/reader_slope_20261202/verify_spectral_reader_slope.py",
+      "role": "Pinned native four-state full-spinor matrix constructors only; no inherited test groups executed.",
+      "bytes": 14594,
+      "sha256": "69ec26ef10b2821854aaab34dcbac202d0691014412edc72f4e151832735aba0",
+      "git_blob_sha1": "28dfc5104699d25f2b0a2abef1dbd60c591b0eff",
+      "helper_module": true
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "4c0b7dd456020c8b721e2b034e493e4e83934808",
+      "path": "n1/research/november_b08_ward_sign_20261202/null_reader_20261202/transverse_heavy_residual.md",
+      "role": "Original complete marked inner product, complex derivative null and signed numerator identity.",
+      "bytes": 23410,
+      "sha256": "5ab2915bc595e475221d755be5502d6fc62f91b502e0e23a1b90be9fa0d8ee6d",
+      "git_blob_sha1": "663da0bf81042bf45ef52e66587f3492e1c84f34"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "c851d09810471aafb3c927d4d61b08db0e80c834",
+      "path": "n1/research/openai_november_reproduction_20261201/rg/WARD_READER_NULL_DIRECTION.md",
+      "role": "Prior ordinary-metric alternative and its unproved positive signed derivative premise; novelty boundary.",
+      "bytes": 2372,
+      "sha256": "1a888184ba562a6ce13ab1d33d1353ec94aefd3a208a6675ba72524770222d53",
+      "git_blob_sha1": "17dc17b479facf26e28e3b1bc06e6a527b029f55"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "c10364a0abfb281db807ac599dd32e61ef0a7814",
+      "path": "n1/research/november_b08_ward_sign_20261202/opposite_cut_refit/full_opposite_cut_refit.md",
+      "role": "Concurrent full-source opposite-cut refit and its explicit positive Ward-matrix premise.",
+      "bytes": 17359,
+      "sha256": "05383c09f8fc884686531a5b5fa31b9d1d9f7b2cd9b91b9f46d9d90cb7c8e6ea",
+      "git_blob_sha1": "684e5a82705817fa1e5eff875407315be859653c"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_longitudinal_20261130/parity/complete_physical_parity_resolution.md",
+      "role": "Complete physical parity symmetry on every momentum orbit, all source outputs and transitions.",
+      "bytes": 20184,
+      "sha256": "623cc69eb32b168b9f7fa5f00c0429041d9bd277cd74e0f4cf85c68ddb6bdc4b",
+      "git_blob_sha1": "6d8373c070adf27d77abc49aa21d84881773df31"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "cd64048bb5eb0a85b91bf3d5ea5d71c5f403c55a",
+      "path": "n1/research/november_b08_ward_sign_20261202/transport_leakage_20261202/original_color_fermion_contraction.md",
+      "role": "Original exact magnetic mark and both complete contact endpoints bounded by48.",
+      "bytes": 23076,
+      "sha256": "226f6ca9a31659eb3891e6687a90533d20a8b1cfb9d949120a152eb841a33846",
+      "git_blob_sha1": "c7583abcece761d8ac4a7362f31b2bc2f6291110"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "7e9f165bab5eae628409d158ba6c9ec9f38cc2ce",
+      "path": "n1/research/cliff40_20261126/15/b08_signal/determinant/sources/source_transfer_theorem.md",
+      "role": "Original positive physical transfer, all coherent source orders and contacts for m>-1.",
+      "bytes": 23939,
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3",
+      "git_blob_sha1": "75324f1cb1179284b54652d2eb2dc8f16e2087a5"
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "path": "proof/YM/Massive/Target/Calibration.lean",
+      "role": "SourceRead.TaperHol.test and Calibration.Transported: marked and unmarked density on the same run, without QCD mass theorem transfer.",
+      "bytes": 10039,
+      "sha256": "847cf32f30bbff346e5a2209d9ec85651006b9247ced9f709e3795ffce2364d7",
+      "git_blob_sha1": "8302b0a7d1e41c3c48877bc86c54815501490b69"
+    }
+  ]
+}

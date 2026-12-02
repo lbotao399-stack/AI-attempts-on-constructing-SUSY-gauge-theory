@@ -1,0 +1,517 @@
+{
+  "acceptance": {
+    "already_complete_suppliers": "B08.1, B08.2 and B08.3.1–B08.3.2 remain complete; no duplicate credit is claimed.",
+    "canonical_assessment_blob": "e253fdda1645619f74d8a6841bd0f99ff0d7bf1a",
+    "canonical_assessment_path": "n1/milestones/assessment.json",
+    "canonical_assessment_source_commit": "6628e24b45b30b59b79c3093d7aa6bb2efc15138",
+    "ledger_or_assessment_modified": false,
+    "map_version": "1.5.0",
+    "new_credit_units": 0,
+    "next_negative_side_score_if_earned": "40.52",
+    "no_new_scoring_criterion_or_fractional_credit": true,
+    "reviewed_existing_suppliers": [
+      {
+        "assessed_status": "open",
+        "gate_closed_by_this_packet": false,
+        "id": "B08.3.3",
+        "reason": "Complete original signed negative numerator with strict margins for every required cutoff on the same prescribed coupling family. The complete physical residual comparison remains unproved."
+      },
+      {
+        "assessed_status": "complete",
+        "gate_closed_by_this_packet": false,
+        "id": "B08.3.4",
+        "reason": "Actual positive-side supplier is already credited; this packet supplies no new positive-side award."
+      },
+      {
+        "assessed_status": "open",
+        "gate_closed_by_this_packet": false,
+        "id": "B08.3.5",
+        "reason": "Actual admissible tuned masses or regular nearby witnesses with N-scaled physical mass tending to zero and the remaining prescribed-coupling existence quantifiers are not constructed."
+      },
+      {
+        "assessed_status": "complete",
+        "gate_closed_by_this_packet": false,
+        "id": "B08.3.6",
+        "reason": "Actual complete-current normalization and specified local-transport supplier is already credited. Stronger relative reader estimates do not earn duplicate fractional credit."
+      },
+      {
+        "assessed_status": "open",
+        "gate_closed_by_this_packet": false,
+        "id": "B08.4",
+        "reason": "Compatible interacting bare trajectory, additive tuning control and actual physical mass limit remain unproved."
+      },
+      {
+        "assessed_status": "partial",
+        "gate_closed_by_this_packet": false,
+        "id": "B08.5",
+        "reason": "Actual critical locality/source domain and physical soft-mass identification, including induced higher-fermion terms in physical units, remain unproved."
+      },
+      {
+        "assessed_status": "partial",
+        "gate_closed_by_this_packet": false,
+        "id": "C14",
+        "reason": "Physical-resolution retained massless-source integrability under the full gauge law is not established."
+      },
+      {
+        "assessed_status": "open",
+        "gate_closed_by_this_packet": false,
+        "id": "C15",
+        "reason": "The full quantitative physical blocking step is not closed."
+      },
+      {
+        "assessed_status": "open",
+        "gate_closed_by_this_packet": false,
+        "id": "C16",
+        "reason": "The actual fixed-physical-data ultraviolet running recursion is not constructed."
+      },
+      {
+        "assessed_status": "open",
+        "gate_closed_by_this_packet": false,
+        "id": "C17",
+        "reason": "Uniform analytic induction through arbitrary ultraviolet depth is not proved."
+      },
+      {
+        "assessed_status": "open",
+        "gate_closed_by_this_packet": false,
+        "id": "C18",
+        "reason": "Vacuum normalization and normalized retained-source ratios through the full induction are not controlled."
+      }
+    ],
+    "reviewed_score_decimal": "40.48",
+    "reviewed_score_rational": {
+      "denominator": 25,
+      "numerator": 1012
+    },
+    "sources": [
+      {
+        "bytes": 1794937,
+        "commit": "496b64b7c802cf87e13431a8b22630ea45a352a2",
+        "git_blob_sha1": "054ebaff99a26dfeb422657887209afeaa043915",
+        "path": "n1/milestones/ledger.json",
+        "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+        "sha256": "3f0e718b6c4952872e644d3fedf5c32d33482ec7ce6a31dec45548d2ddaecad4",
+        "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/496b64b7c802cf87e13431a8b22630ea45a352a2/n1/milestones/ledger.json"
+      },
+      {
+        "bytes": 21084,
+        "commit": "496b64b7c802cf87e13431a8b22630ea45a352a2",
+        "git_blob_sha1": "e253fdda1645619f74d8a6841bd0f99ff0d7bf1a",
+        "path": "n1/milestones/assessment.json",
+        "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+        "sha256": "8a8a3f2672dc727bda70412fe01a98e38be4e305dd755c43780cecd7716cf642",
+        "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/496b64b7c802cf87e13431a8b22630ea45a352a2/n1/milestones/assessment.json"
+      }
+    ],
+    "status": "UNCHANGED",
+    "unpaid_original_target": "P_N(-1/2,4 log N) < 0 for every 3|N, N>=36, on the same prescribed original family, or a complete equivalent construction meeting the unchanged original B08.3 clauses."
+  },
+  "accepted_scope": [
+    "Original-clock bounded full reader and midpoint full reader preserve the exact real Ward pairing and original normalization without assuming positivity of the Ward matrix.",
+    "The full current-relative original-clock reader inequality holds on the actual endpoint family, using all parity-resolved transitions and all independent covariance histories.",
+    "Original-clock generic heavy-source pairings can be complex; the full residual Gram retains complex absolute squares. Special reader/null pairs vanish as complex pairings, and midpoint same-adjunction pairings are real.",
+    "All physical states, source orders, spinor outputs, both thermal arcs, zero-energy transitions and complete Majorana densities remain included.",
+    "The native original-link density calculation and the absolute midpoint magnetic estimate are valid in their stated scopes.",
+    "The resulting full residual sufficient comparison still requires a physical estimate; strict negative original numerator is not established."
+  ],
+  "attribution_and_distinct_review": {
+    "folded_polarization_and_native_source_proofs": "Distinct authors /root/null_reader_algebra and /root/transverse_physical_bound; fully read and independently replayed by this reviewer.",
+    "ordinary_three_reader_gram_candidate": "Contributed by /root/null_reader_review, developed by /root; distinct review by /root/transverse_physical_bound. This reviewer does not claim an independent review of their own contribution.",
+    "prior_work": "Complete physical parity, corrected native frame, the c851 ordinary-metric alternative and c103 opposite-cut refit are explicitly attributed. No claim of the first positivity-free norm approach is made.",
+    "relative_covariance_reader_bound_and_magnetic_constant": "Contributed by /root/null_reader_algebra; independently checked here and by the coordinator/physical agent.",
+    "two_complete_adjunction_folds": "Authored by /root; independently reviewed here and by /root/transverse_physical_bound."
+  },
+  "concurrent_compatibility": {
+    "accepted_combination": "At zero opposite shift the donor bounded even current-form representative applies continuously to every ordinary folded-reader Hilbert–Schmidt column, giving (2^30 N^3/log N) W[W+(N/6)(partial_0^c c_1)^2]/c_2.",
+    "all_publication_parent_readme_bytes_preserved_as_prefix": true,
+    "concurrent_new_files_preserved_by_publication_coordinator": 39,
+    "domain_scope": "This uses the bounded quadratic-form extension; it does not assume that the hyperbolic Schur multiplier preserves a Haar-derivative domain.",
+    "other_concurrent_proofs": "Reviewed separately by the coordinator and physical agent; no new premise from them is imported into the frozen scientific proofs.",
+    "publication_parent_readme": {
+      "bytes": 77573,
+      "git_blob_sha1": "52e0b4ab10250accda7a522420a82827d051ed7d",
+      "path": "n1/research/november_b08_ward_sign_20261202/README.md at a71504f1fa804ea6d253277eee4e7a2974a13168",
+      "sha256": "1f0cef3930c1f8e1afb681ccc1cd6a8db33e5786045913f4751cf1c0c3156fa9"
+    },
+    "remaining_terms": "The gamma-zero first-order coefficient and both intervening-transfer commutators remain; the even added form is not the complete odd heavy residual.",
+    "source": {
+      "bytes": 17250,
+      "commit": "a71504f1fa804ea6d253277eee4e7a2974a13168",
+      "full_note_read_by_reviewer": true,
+      "git_blob_sha1": "5ddbee0cc7c8f7a15065c91274b1523cf41da4fb",
+      "path": "n1/research/november_b08_ward_sign_20261202/signed_propagated_current/signed_electric_magnetic_current_cut.md",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "sha256": "ad61047d6107a05578be7498377566d06f963fa76c1076a3d7f2d668d81ca9fd"
+    }
+  },
+  "date": "2026-12-02",
+  "human_operator": "李博滔 / Li Botao",
+  "instruction_and_assessment_main_commit": "496b64b7c802cf87e13431a8b22630ea45a352a2",
+  "primary_packets": [
+    {
+      "complete_proof_and_verifier_read": true,
+      "coordinator_replay": {
+        "bytes": 4633,
+        "git_blob_sha1": "2e454068cdfd330a2408d8cf2983d16cd90e87c6",
+        "path": "n1/research/november_b08_ward_sign_20261202/folded_polarization_20261202/root_folded_polarization_replay.json",
+        "sha256": "c371881e48475752c7705fd0392d1543c7eec43aab582586ae0e1625fc0dbaaa"
+      },
+      "coordinator_replay_byte_identical_to_author": true,
+      "exact_assertions": 1424,
+      "frozen_artifacts": [
+        {
+          "bytes": 14817,
+          "git_blob_sha1": "4b71db708ff92f3373ecbb6fb5070f4c93cf90c2",
+          "path": "n1/research/november_b08_ward_sign_20261202/folded_polarization_20261202/folded_polarization.md",
+          "sha256": "5e1fe583138b5d414f6b5b2961fe08fef1ae70588c262cf6972a11c69d045fc7"
+        },
+        {
+          "bytes": 13986,
+          "git_blob_sha1": "e30af20a1b00d2737c45c7f91637530d83dda1c7",
+          "path": "n1/research/november_b08_ward_sign_20261202/folded_polarization_20261202/verify_folded_polarization.py",
+          "sha256": "fefb09f3e52836b5dc802a8a03c877cbc62079c391ae91f7eacf0475001327b1"
+        },
+        {
+          "bytes": 2879,
+          "git_blob_sha1": "d68bdd4492d2cb38c09630740ba22e1f9c946e2a",
+          "path": "n1/research/november_b08_ward_sign_20261202/folded_polarization_20261202/folded_polarization_sources.json",
+          "sha256": "ebb88b1114ebea4d4b92ead4864b2a29afa6afc45538fa25610e72eb81762e78"
+        },
+        {
+          "bytes": 4633,
+          "git_blob_sha1": "2e454068cdfd330a2408d8cf2983d16cd90e87c6",
+          "path": "n1/research/november_b08_ward_sign_20261202/folded_polarization_20261202/folded_polarization_receipt.json",
+          "sha256": "c371881e48475752c7705fd0392d1543c7eec43aab582586ae0e1625fc0dbaaa"
+        }
+      ],
+      "packet": "folded_polarization",
+      "reviewer_command": "python3 -I -B verify_folded_polarization.py --source-cache /workspace/scratch/5efe8a5d4b15/source-cache --output /tmp/folded_polarization_independent_replay.json",
+      "reviewer_exit_code": 0,
+      "reviewer_replay": {
+        "bytes": 4633,
+        "git_blob_sha1": "2e454068cdfd330a2408d8cf2983d16cd90e87c6",
+        "path": "/tmp/folded_polarization_independent_replay.json",
+        "sha256": "c371881e48475752c7705fd0392d1543c7eec43aab582586ae0e1625fc0dbaaa"
+      },
+      "reviewer_replay_byte_identical_to_author": true,
+      "status": "PASS"
+    },
+    {
+      "complete_proof_and_verifier_read": true,
+      "coordinator_replay": {
+        "bytes": 6319,
+        "git_blob_sha1": "4372264c51c63707321d2d9ae7d353bf2d89479c",
+        "path": "n1/research/november_b08_ward_sign_20261202/folded_polarization_20261202/root_native_source_polarization_replay.json",
+        "sha256": "aba094abe14d36632024419c5447d22162767c491feaff879bb564759ccb2685"
+      },
+      "coordinator_replay_byte_identical_to_author": true,
+      "exact_assertions": 157,
+      "frozen_artifacts": [
+        {
+          "bytes": 16812,
+          "git_blob_sha1": "7d1a6aedd17dbc1b9f1dbca24afd3f4fe07a0b2e",
+          "path": "n1/research/november_b08_ward_sign_20261202/folded_polarization_20261202/native_source_polarization.md",
+          "sha256": "4bc9601ce2c6a28e7e388219d60229e4633a471cbfc8444672f8c0a2dff786aa"
+        },
+        {
+          "bytes": 16489,
+          "git_blob_sha1": "225404db535c519e9e7ce62abdb1f55ce8908528",
+          "path": "n1/research/november_b08_ward_sign_20261202/folded_polarization_20261202/verify_native_source_polarization.py",
+          "sha256": "0c0c323abc34ce9f32efe17b3ca7945fa8957e9d1d47dd96d368df3b54ce5811"
+        },
+        {
+          "bytes": 3186,
+          "git_blob_sha1": "803b271c85a4c4c9bae5e3503cea45c2770a9f0a",
+          "path": "n1/research/november_b08_ward_sign_20261202/folded_polarization_20261202/native_source_polarization_sources.json",
+          "sha256": "72d89b4e890b7f6105746124d89bb5579aec2d6a9695f1a1cdbbee4ad1b6492e"
+        },
+        {
+          "bytes": 6319,
+          "git_blob_sha1": "4372264c51c63707321d2d9ae7d353bf2d89479c",
+          "path": "n1/research/november_b08_ward_sign_20261202/folded_polarization_20261202/native_source_polarization_receipt.json",
+          "sha256": "aba094abe14d36632024419c5447d22162767c491feaff879bb564759ccb2685"
+        }
+      ],
+      "packet": "native_source_polarization",
+      "reviewer_command": "python3 -I -B verify_native_source_polarization.py --source-cache /workspace/scratch/5efe8a5d4b15/source-cache --output /tmp/native_source_polarization_independent_replay.json",
+      "reviewer_exit_code": 0,
+      "reviewer_replay": {
+        "bytes": 6319,
+        "git_blob_sha1": "4372264c51c63707321d2d9ae7d353bf2d89479c",
+        "path": "/tmp/native_source_polarization_independent_replay.json",
+        "sha256": "aba094abe14d36632024419c5447d22162767c491feaff879bb564759ccb2685"
+      },
+      "reviewer_replay_byte_identical_to_author": true,
+      "status": "PASS"
+    },
+    {
+      "complete_proof_and_verifier_read": true,
+      "exact_assertions": 2988,
+      "frozen_artifacts": [
+        {
+          "bytes": 25646,
+          "git_blob_sha1": "aa13d7072e710c1fb2d134048a89493bc542cc5c",
+          "path": "n1/research/november_b08_ward_sign_20261202/folded_polarization_20261202/midpoint_folded_ward_bound.md",
+          "sha256": "b01897db458428b472009ad36eac3a623113991bd408bcbfde935fc76049133e"
+        },
+        {
+          "bytes": 20346,
+          "git_blob_sha1": "2c4d324327030b9f0c8c9eb33c50660f4694f238",
+          "path": "n1/research/november_b08_ward_sign_20261202/folded_polarization_20261202/verify_midpoint_folded_ward_bound.py",
+          "sha256": "8c54ebf6d1c1fb8b7c4ddc6c5e777d46001da9057b8528878112f01e7a14ea66"
+        },
+        {
+          "bytes": 5545,
+          "git_blob_sha1": "8e03ad77354decda85217899e0eb0e78fc025c14",
+          "path": "n1/research/november_b08_ward_sign_20261202/folded_polarization_20261202/midpoint_folded_ward_sources.json",
+          "sha256": "6ce25351ae17a426fbc5eec3bc3ba92a2bbc8767aecec5b6aaef1575e3a24259"
+        },
+        {
+          "bytes": 6765,
+          "git_blob_sha1": "49289c11d5dc06b10598fe27b0b8bc68bf6aec04",
+          "path": "n1/research/november_b08_ward_sign_20261202/folded_polarization_20261202/midpoint_folded_ward_receipt.json",
+          "sha256": "0cf0462fe6b8cfa30ea165d6efc0a37cf7d6c8e9eaddd496e9676adcb5e26e1d"
+        }
+      ],
+      "packet": "midpoint_folded_ward",
+      "reviewer_command": "python3 -I -B verify_midpoint_folded_ward_bound.py --source-cache /workspace/scratch/5efe8a5d4b15/source-cache --output /workspace/scratch/5efe8a5d4b15/susy-lattice/n1/research/november_b08_ward_sign_20261202/folded_polarization_20261202/reviewer_midpoint_folded_ward_replay.json",
+      "reviewer_exit_code": 0,
+      "reviewer_replay": {
+        "bytes": 6765,
+        "git_blob_sha1": "49289c11d5dc06b10598fe27b0b8bc68bf6aec04",
+        "path": "n1/research/november_b08_ward_sign_20261202/folded_polarization_20261202/reviewer_midpoint_folded_ward_replay.json",
+        "sha256": "0cf0462fe6b8cfa30ea165d6efc0a37cf7d6c8e9eaddd496e9676adcb5e26e1d"
+      },
+      "reviewer_replay_byte_identical_to_author": true,
+      "status": "PASS"
+    }
+  ],
+  "publication_parent_commit": "a71504f1fa804ea6d253277eee4e7a2974a13168",
+  "readme_scope_review": {
+    "append_only_workstream_summary": {
+      "bytes": 79616,
+      "git_blob_sha1": "f0a2e14acb81b5d7f9bbf10288ab7d86129bdbf1",
+      "path": "n1/research/november_b08_ward_sign_20261202/README.md",
+      "sha256": "4c48a95d3136688ce58b2e0791aba97fdf6639267ebb825118761480733ad0fc"
+    },
+    "packet_summary": {
+      "bytes": 6922,
+      "git_blob_sha1": "ee0e53f876300cfc246897c6c3cbd838431edf84",
+      "path": "n1/research/november_b08_ward_sign_20261202/folded_polarization_20261202/README.md",
+      "sha256": "ccd9dbb03445b6baad491c9fa573c683c176aa1e3eee2b75079eec335317278b"
+    },
+    "scope": "Both summaries state the complete residual remains unproved, distinguish finite diagnostics from physical sign estimates, and leave acceptance unchanged.",
+    "status": "PASS"
+  },
+  "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "review_note": {
+    "bytes": 20537,
+    "git_blob_sha1": "2501a49e7da5319bd8d10266336f4ec8561ef26e",
+    "path": "n1/research/november_b08_ward_sign_20261202/folded_polarization_20261202/folded_polarization_independent_review.md",
+    "sha256": "6dd970de2dd56f668fa7a330e8ea688133f9a604a6df5622417caf0dbf7d7eca"
+  },
+  "review_type": "Internal AI mathematical, source-integrity and acceptance review; not external human refereeing or formal proof-assistant verification.",
+  "reviewer": "OpenAI ChatGPT GPT-6 Astra Pro /root/null_reader_review",
+  "scientific_input_commit": "cd64048bb5eb0a85b91bf3d5ea5d71c5f403c55a",
+  "source_integrity": {
+    "all_byte_counts_sha256_and_git_blob_hashes_verified": true,
+    "distinct_git_blobs": 14,
+    "entries": [
+      {
+        "bytes": 18426,
+        "commit": "cd64048bb5eb0a85b91bf3d5ea5d71c5f403c55a",
+        "git_blob_sha1": "51e24fc8a044728217f9c1e604d6ac12117a8d5c",
+        "manifest": "folded_polarization_sources.json",
+        "path": "n1/research/november_b08_ward_sign_20261202/reader_slope_20261202/spectral_reader_slope.md",
+        "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+        "sha256": "68d609530d6b39d078bc29d4ef0ffd760112eaacb452d95050c5c78ac81554ed"
+      },
+      {
+        "bytes": 14594,
+        "commit": "cd64048bb5eb0a85b91bf3d5ea5d71c5f403c55a",
+        "git_blob_sha1": "28dfc5104699d25f2b0a2abef1dbd60c591b0eff",
+        "manifest": "folded_polarization_sources.json",
+        "path": "n1/research/november_b08_ward_sign_20261202/reader_slope_20261202/verify_spectral_reader_slope.py",
+        "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+        "sha256": "69ec26ef10b2821854aaab34dcbac202d0691014412edc72f4e151832735aba0"
+      },
+      {
+        "bytes": 17900,
+        "commit": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+        "git_blob_sha1": "fea56c07aefea11f69174a4652f3d9c40f340e37",
+        "manifest": "folded_polarization_sources.json",
+        "path": "n1/research/cliff40_20261126/15/b08_bv_momentum_gram_20261129/signed/inputs/physical_current_discrete_wronskian.md",
+        "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+        "sha256": "6c87231700ab05dd655cc0944e5f5fae25eef3c21ec7c5818f85927b10db2528"
+      },
+      {
+        "bytes": 20184,
+        "commit": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+        "git_blob_sha1": "6d8373c070adf27d77abc49aa21d84881773df31",
+        "manifest": "folded_polarization_sources.json",
+        "path": "n1/research/cliff40_20261126/15/b08_bv_longitudinal_20261130/parity/complete_physical_parity_resolution.md",
+        "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+        "sha256": "623cc69eb32b168b9f7fa5f00c0429041d9bd277cd74e0f4cf85c68ddb6bdc4b"
+      },
+      {
+        "bytes": 20683,
+        "commit": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+        "git_blob_sha1": "1fed9ac2c35b89221e3c11180cb2f1310bb707f6",
+        "manifest": "folded_polarization_sources.json",
+        "path": "n1/research/cliff40_20261126/15/b08_bv_longitudinal_20261130/spectral/complete_longitudinal_spectral_covariance.md",
+        "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+        "sha256": "433568877fe05204f37ea1768bb8b11f75f97ff5e70c52be11205e1ba9aa960c"
+      },
+      {
+        "bytes": 20184,
+        "commit": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+        "git_blob_sha1": "6d8373c070adf27d77abc49aa21d84881773df31",
+        "manifest": "native_source_polarization_sources.json",
+        "path": "n1/research/cliff40_20261126/15/b08_bv_longitudinal_20261130/parity/complete_physical_parity_resolution.md",
+        "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+        "sha256": "623cc69eb32b168b9f7fa5f00c0429041d9bd277cd74e0f4cf85c68ddb6bdc4b"
+      },
+      {
+        "bytes": 17273,
+        "commit": "7e9f165bab5eae628409d158ba6c9ec9f38cc2ce",
+        "git_blob_sha1": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+        "manifest": "native_source_polarization_sources.json",
+        "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+        "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+        "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+      },
+      {
+        "bytes": 23939,
+        "commit": "7e9f165bab5eae628409d158ba6c9ec9f38cc2ce",
+        "git_blob_sha1": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+        "manifest": "native_source_polarization_sources.json",
+        "path": "n1/research/cliff40_20261126/15/b08_signal/determinant/sources/source_transfer_theorem.md",
+        "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+        "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3"
+      },
+      {
+        "bytes": 14557,
+        "commit": "7afea40e945d02113c0045ad58025cbc67d4ed1d",
+        "git_blob_sha1": "8207ea7906e681cf9bbcdbfe8bc8905e7dcfcb7b",
+        "manifest": "native_source_polarization_sources.json",
+        "path": "n1/research/november_b08_ward_sign_20261202/current_normalized_heavy_halo/connection/canonical_electric_metric_connection.md",
+        "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+        "sha256": "a11eede503f217134280cb098467f3114e7908c95c2b4d84703018e7621a49f1"
+      },
+      {
+        "bytes": 23873,
+        "commit": "4c0b7dd456020c8b721e2b034e493e4e83934808",
+        "git_blob_sha1": "4f815b2979b61e060ebbb6e5665692b1b1a53fe1",
+        "manifest": "native_source_polarization_sources.json",
+        "path": "n1/research/november_b08_ward_sign_20261202/complete_density_transfer_identity.md",
+        "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+        "sha256": "efa2ea12048da11f1a621cc8742b82535dc62c68aef2f45c73fd1d8bfd82456c"
+      },
+      {
+        "bytes": 18426,
+        "commit": "cd64048bb5eb0a85b91bf3d5ea5d71c5f403c55a",
+        "git_blob_sha1": "51e24fc8a044728217f9c1e604d6ac12117a8d5c",
+        "manifest": "native_source_polarization_sources.json",
+        "path": "n1/research/november_b08_ward_sign_20261202/reader_slope_20261202/spectral_reader_slope.md",
+        "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+        "sha256": "68d609530d6b39d078bc29d4ef0ffd760112eaacb452d95050c5c78ac81554ed"
+      },
+      {
+        "bytes": 18426,
+        "commit": "cd64048bb5eb0a85b91bf3d5ea5d71c5f403c55a",
+        "git_blob_sha1": "51e24fc8a044728217f9c1e604d6ac12117a8d5c",
+        "manifest": "midpoint_folded_ward_sources.json",
+        "path": "n1/research/november_b08_ward_sign_20261202/reader_slope_20261202/spectral_reader_slope.md",
+        "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+        "sha256": "68d609530d6b39d078bc29d4ef0ffd760112eaacb452d95050c5c78ac81554ed"
+      },
+      {
+        "bytes": 14594,
+        "commit": "cd64048bb5eb0a85b91bf3d5ea5d71c5f403c55a",
+        "git_blob_sha1": "28dfc5104699d25f2b0a2abef1dbd60c591b0eff",
+        "manifest": "midpoint_folded_ward_sources.json",
+        "path": "n1/research/november_b08_ward_sign_20261202/reader_slope_20261202/verify_spectral_reader_slope.py",
+        "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+        "sha256": "69ec26ef10b2821854aaab34dcbac202d0691014412edc72f4e151832735aba0"
+      },
+      {
+        "bytes": 23410,
+        "commit": "4c0b7dd456020c8b721e2b034e493e4e83934808",
+        "git_blob_sha1": "663da0bf81042bf45ef52e66587f3492e1c84f34",
+        "manifest": "midpoint_folded_ward_sources.json",
+        "path": "n1/research/november_b08_ward_sign_20261202/null_reader_20261202/transverse_heavy_residual.md",
+        "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+        "sha256": "5ab2915bc595e475221d755be5502d6fc62f91b502e0e23a1b90be9fa0d8ee6d"
+      },
+      {
+        "bytes": 2372,
+        "commit": "c851d09810471aafb3c927d4d61b08db0e80c834",
+        "git_blob_sha1": "17dc17b479facf26e28e3b1bc06e6a527b029f55",
+        "manifest": "midpoint_folded_ward_sources.json",
+        "path": "n1/research/openai_november_reproduction_20261201/rg/WARD_READER_NULL_DIRECTION.md",
+        "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+        "sha256": "1a888184ba562a6ce13ab1d33d1353ec94aefd3a208a6675ba72524770222d53"
+      },
+      {
+        "bytes": 17359,
+        "commit": "c10364a0abfb281db807ac599dd32e61ef0a7814",
+        "git_blob_sha1": "684e5a82705817fa1e5eff875407315be859653c",
+        "manifest": "midpoint_folded_ward_sources.json",
+        "path": "n1/research/november_b08_ward_sign_20261202/opposite_cut_refit/full_opposite_cut_refit.md",
+        "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+        "sha256": "05383c09f8fc884686531a5b5fa31b9d1d9f7b2cd9b91b9f46d9d90cb7c8e6ea"
+      },
+      {
+        "bytes": 20184,
+        "commit": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+        "git_blob_sha1": "6d8373c070adf27d77abc49aa21d84881773df31",
+        "manifest": "midpoint_folded_ward_sources.json",
+        "path": "n1/research/cliff40_20261126/15/b08_bv_longitudinal_20261130/parity/complete_physical_parity_resolution.md",
+        "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+        "sha256": "623cc69eb32b168b9f7fa5f00c0429041d9bd277cd74e0f4cf85c68ddb6bdc4b"
+      },
+      {
+        "bytes": 23076,
+        "commit": "cd64048bb5eb0a85b91bf3d5ea5d71c5f403c55a",
+        "git_blob_sha1": "c7583abcece761d8ac4a7362f31b2bc2f6291110",
+        "manifest": "midpoint_folded_ward_sources.json",
+        "path": "n1/research/november_b08_ward_sign_20261202/transport_leakage_20261202/original_color_fermion_contraction.md",
+        "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+        "sha256": "226f6ca9a31659eb3891e6687a90533d20a8b1cfb9d949120a152eb841a33846"
+      },
+      {
+        "bytes": 23939,
+        "commit": "7e9f165bab5eae628409d158ba6c9ec9f38cc2ce",
+        "git_blob_sha1": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+        "manifest": "midpoint_folded_ward_sources.json",
+        "path": "n1/research/cliff40_20261126/15/b08_signal/determinant/sources/source_transfer_theorem.md",
+        "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+        "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3"
+      },
+      {
+        "bytes": 10039,
+        "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+        "git_blob_sha1": "8302b0a7d1e41c3c48877bc86c54815501490b69",
+        "manifest": "midpoint_folded_ward_sources.json",
+        "path": "proof/YM/Massive/Target/Calibration.lean",
+        "repository": "yang-mills-group/OpenAI-QCD-20261104",
+        "sha256": "847cf32f30bbff346e5a2209d9ec85651006b9247ced9f709e3795ffce2364d7"
+      }
+    ],
+    "manifest_entries": 20,
+    "status": "PASS",
+    "unique_immutable_addresses": 14
+  },
+  "status": "PASS_WITH_UNCHANGED_ACCEPTANCE",
+  "task": "cliff40-16 / Issue 150 / original Wilson–Majorana B08 / existing PR292",
+  "verification": {
+    "all_independent_replays_byte_identical_to_author": true,
+    "all_independent_replays_exit_zero": true,
+    "distinct_exact_assertions": 4569,
+    "excludes": "Repeated executions, developmental checks, old or concurrent programs; this is not a count of new theorems or formal proof obligations.",
+    "finite_diagnostics_not_asserted_as_original_Wilson_family": true,
+    "includes": "Supporting Clifford/CAR identities and immutable-source integrity assertions in the three newly implemented programs.",
+    "lean_verification_performed": false,
+    "sum": "1424 + 157 + 2988 = 4569",
+    "unrestricted_interacting_gauge_integral_performed": false
+  }
+}

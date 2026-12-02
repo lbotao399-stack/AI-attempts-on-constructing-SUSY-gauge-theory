@@ -1,0 +1,59 @@
+{
+  "task": "cliff40-16",
+  "issue": 150,
+  "route": "original Wilson–Majorana B08.3.3",
+  "scientific_input_commit": "cd64048bb5eb0a85b91bf3d5ea5d71c5f403c55a",
+  "instructions_commit": "496b64b7c802cf87e13431a8b22630ea45a352a2",
+  "human_operator": "李博滔",
+  "author": "OpenAI ChatGPT, GPT-6 Astra Pro, /root/transverse_physical_bound",
+  "sources": [
+    {
+      "commit": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_longitudinal_20261130/parity/complete_physical_parity_resolution.md",
+      "bytes": 20184,
+      "git_blob_sha1": "6d8373c070adf27d77abc49aa21d84881773df31",
+      "sha256": "623cc69eb32b168b9f7fa5f00c0429041d9bd277cd74e0f4cf85c68ddb6bdc4b",
+      "purpose": "Inherited full native parity construction, complete source equivariance and transition identity; endpoint domain audited."
+    },
+    {
+      "commit": "7e9f165bab5eae628409d158ba6c9ec9f38cc2ce",
+      "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "bytes": 17273,
+      "git_blob_sha1": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "purpose": "Original SU(2) generators, four clover leaves, current and field normalization."
+    },
+    {
+      "commit": "7e9f165bab5eae628409d158ba6c9ec9f38cc2ce",
+      "path": "n1/research/cliff40_20261126/15/b08_signal/determinant/sources/source_transfer_theorem.md",
+      "bytes": 23939,
+      "git_blob_sha1": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3",
+      "purpose": "Complete Majorana Gaussian, inverse coherent conjugation, all contacts and both source orders."
+    },
+    {
+      "commit": "7afea40e945d02113c0045ad58025cbc67d4ed1d",
+      "path": "n1/research/november_b08_ward_sign_20261202/current_normalized_heavy_halo/connection/canonical_electric_metric_connection.md",
+      "bytes": 14557,
+      "git_blob_sha1": "8207ea7906e681cf9bbcdbfe8bc8905e7dcfcb7b",
+      "sha256": "a11eede503f217134280cb098467f3114e7908c95c2b4d84703018e7621a49f1",
+      "purpose": "Original complete canonical factor, normalized rows and density derivative with its cubic connection."
+    },
+    {
+      "commit": "4c0b7dd456020c8b721e2b034e493e4e83934808",
+      "path": "n1/research/november_b08_ward_sign_20261202/complete_density_transfer_identity.md",
+      "bytes": 23873,
+      "git_blob_sha1": "4f815b2979b61e060ebbb6e5665692b1b1a53fe1",
+      "sha256": "efa2ea12048da11f1a621cc8742b82535dc62c68aef2f45c73fd1d8bfd82456c",
+      "purpose": "Native Clifford frame, full spatial matrices and rooted electric derivative orders."
+    },
+    {
+      "commit": "cd64048bb5eb0a85b91bf3d5ea5d71c5f403c55a",
+      "path": "n1/research/november_b08_ward_sign_20261202/reader_slope_20261202/spectral_reader_slope.md",
+      "bytes": 18426,
+      "git_blob_sha1": "51e24fc8a044728217f9c1e604d6ac12117a8d5c",
+      "sha256": "68d609530d6b39d078bc29d4ef0ffd760112eaacb452d95050c5c78ac81554ed",
+      "purpose": "Original folded coefficients, positive scalar reader slope and its exact endpoint scope."
+    }
+  ]
+}

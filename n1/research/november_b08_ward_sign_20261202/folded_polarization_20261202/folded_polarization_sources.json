@@ -1,0 +1,54 @@
+{
+  "author": "OpenAI ChatGPT GPT-6 Astra Pro /root/null_reader_algebra",
+  "human_operator": "李博滔 / Li Botao",
+  "instruction_revision": "496b64b7c802cf87e13431a8b22630ea45a352a2",
+  "scientific_input": "cd64048bb5eb0a85b91bf3d5ea5d71c5f403c55a",
+  "sources": [
+    {
+      "bytes": 18426,
+      "commit": "cd64048bb5eb0a85b91bf3d5ea5d71c5f403c55a",
+      "git_blob_sha1": "51e24fc8a044728217f9c1e604d6ac12117a8d5c",
+      "path": "n1/research/november_b08_ward_sign_20261202/reader_slope_20261202/spectral_reader_slope.md",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "role": "actual_endpoint_slope_and_midpoint_comparison",
+      "sha256": "68d609530d6b39d078bc29d4ef0ffd760112eaacb452d95050c5c78ac81554ed"
+    },
+    {
+      "bytes": 14594,
+      "commit": "cd64048bb5eb0a85b91bf3d5ea5d71c5f403c55a",
+      "git_blob_sha1": "28dfc5104699d25f2b0a2abef1dbd60c591b0eff",
+      "path": "n1/research/november_b08_ward_sign_20261202/reader_slope_20261202/verify_spectral_reader_slope.py",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "role": "matrix_fixture_helpers_only",
+      "sha256": "69ec26ef10b2821854aaab34dcbac202d0691014412edc72f4e151832735aba0"
+    },
+    {
+      "bytes": 17900,
+      "commit": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+      "git_blob_sha1": "fea56c07aefea11f69174a4652f3d9c40f340e37",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_momentum_gram_20261129/signed/inputs/physical_current_discrete_wronskian.md",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "role": "complete_original_spectral_folding",
+      "sha256": "6c87231700ab05dd655cc0944e5f5fae25eef3c21ec7c5818f85927b10db2528"
+    },
+    {
+      "bytes": 20184,
+      "commit": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+      "git_blob_sha1": "6d8373c070adf27d77abc49aa21d84881773df31",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_longitudinal_20261130/parity/complete_physical_parity_resolution.md",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "role": "inherited_full_parity_resolution",
+      "sha256": "623cc69eb32b168b9f7fa5f00c0429041d9bd277cd74e0f4cf85c68ddb6bdc4b"
+    },
+    {
+      "bytes": 20683,
+      "commit": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+      "git_blob_sha1": "1fed9ac2c35b89221e3c11180cb2f1310bb707f6",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_longitudinal_20261130/spectral/complete_longitudinal_spectral_covariance.md",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "role": "inherited_complete_slope_weight_and_covariance",
+      "sha256": "433568877fe05204f37ea1768bb8b11f75f97ff5e70c52be11205e1ba9aa960c"
+    }
+  ],
+  "task": "cliff40-16 / Issue150 / original Wilson-Majorana B08.3.3"
+}

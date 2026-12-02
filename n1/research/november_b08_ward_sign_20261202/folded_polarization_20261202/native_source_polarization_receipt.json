@@ -1,0 +1,130 @@
+{
+  "status": "PASS",
+  "exact_assertions": 157,
+  "groups": {
+    "actual color-fermion clover contraction annihilates flat coefficients": 1,
+    "actual full density derivative does not preserve flat-mode decoupling": 2,
+    "actual full-density magnetic source has no flat annihilator coefficient": 8,
+    "actual full-density magnetic source has no flat creator coefficient": 8,
+    "actual original background is noncommuting": 1,
+    "all complete occupation weights are positive": 1,
+    "all original clover leaves remain unitary": 12,
+    "both full native coherent orders retain parity": 12,
+    "complete Gaussian inverse": 1,
+    "complete Gaussian retains a flat canonical mode": 2,
+    "complete Gaussian retains opposite flat coherent order": 2,
+    "complete derivative anomalous coefficient anticommutator": 1,
+    "complete derivative rows retain their anomalous contacts": 4,
+    "complete differentiated density selfadjointness": 1,
+    "complete four-leaf magnetic clover": 1,
+    "complete full-density inverse": 1,
+    "complete full-density selfadjointness": 1,
+    "complete original pairing antisymmetry": 1,
+    "complete orthonormal flat-mode coefficients": 1,
+    "complete pairing singular-value polynomial": 1,
+    "complete pairing singular-value trace": 1,
+    "complete real adjoint rotation": 3,
+    "complete sixty-four-state density derivative Hilbert-Schmidt diagnostic": 2,
+    "complete thirteen clover vanishes": 1,
+    "complete twentythree clover vanishes": 1,
+    "every full six-mode canonical contact": 36,
+    "exact full Gaussian exponential terminates": 1,
+    "exact full-CAR derivative norm and all cross contacts": 4,
+    "exact number of retained flat canonical modes": 1,
+    "exact original plaquette trace": 1,
+    "full conjugation derivative annihilation coefficient square": 1,
+    "full conjugation derivative creator coefficient square": 1,
+    "full flat-mode kernel lies in the number eigenvalue one": 1,
+    "full number matrix fixes both flat coefficients": 1,
+    "full pairing annihilates both flat coefficients": 1,
+    "immutable source Git blob": 6,
+    "immutable source SHA256": 6,
+    "immutable source bytes": 6,
+    "inherited native complete Gaussian parity law": 1,
+    "inherited parity square on every Fock state": 1,
+    "literal full-density derivative commutator equals full canonical row": 2,
+    "literal uniform original left-link derivative of number matrix": 1,
+    "literal uniform original left-link derivative of pairing": 1,
+    "number derivative couples every flat direction": 1,
+    "original adjoint curvature coefficients": 1,
+    "original fundamental link determinant": 3,
+    "original fundamental link unitarity": 3,
+    "original incoming-plus uniform derivative factor": 1,
+    "original negative-endpoint zero-momentum number block": 1,
+    "pairing derivative couples every flat direction": 1,
+    "retained flat rows are complete canonical modes": 4
+  },
+  "fixture": {
+    "canonical_modes_checked": 6,
+    "all_fock_states_retained": 64,
+    "exact_flat_modes": 2,
+    "full_density_derivative_hilbert_schmidt_square": "25285/128",
+    "normalized_derivative_operator_norm_square": "13/32",
+    "original_incoming_plus_uniform_derivative_square": "13/8",
+    "scope": "Exact original-link background and complete canonical block. No interacting physical transfer gap or Ward sign is inferred."
+  },
+  "python": "3.12.16",
+  "sympy": "1.14.0",
+  "artifacts": [
+    {
+      "path": "native_source_polarization.md",
+      "bytes": 16812,
+      "sha256": "4bc9601ce2c6a28e7e388219d60229e4633a471cbfc8444672f8c0a2dff786aa"
+    },
+    {
+      "path": "verify_native_source_polarization.py",
+      "bytes": 16489,
+      "sha256": "0c0c323abc34ce9f32efe17b3ca7945fa8957e9d1d47dd96d368df3b54ce5811"
+    },
+    {
+      "path": "native_source_polarization_sources.json",
+      "bytes": 3186,
+      "sha256": "72d89b4e890b7f6105746124d89bb5579aec2d6a9695f1a1cdbbee4ad1b6492e"
+    }
+  ],
+  "immutable_sources": [
+    {
+      "commit": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_longitudinal_20261130/parity/complete_physical_parity_resolution.md",
+      "bytes": 20184,
+      "sha256": "623cc69eb32b168b9f7fa5f00c0429041d9bd277cd74e0f4cf85c68ddb6bdc4b",
+      "git_blob_sha1": "6d8373c070adf27d77abc49aa21d84881773df31"
+    },
+    {
+      "commit": "7e9f165bab5eae628409d158ba6c9ec9f38cc2ce",
+      "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "bytes": 17273,
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "git_blob_sha1": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5"
+    },
+    {
+      "commit": "7e9f165bab5eae628409d158ba6c9ec9f38cc2ce",
+      "path": "n1/research/cliff40_20261126/15/b08_signal/determinant/sources/source_transfer_theorem.md",
+      "bytes": 23939,
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3",
+      "git_blob_sha1": "75324f1cb1179284b54652d2eb2dc8f16e2087a5"
+    },
+    {
+      "commit": "7afea40e945d02113c0045ad58025cbc67d4ed1d",
+      "path": "n1/research/november_b08_ward_sign_20261202/current_normalized_heavy_halo/connection/canonical_electric_metric_connection.md",
+      "bytes": 14557,
+      "sha256": "a11eede503f217134280cb098467f3114e7908c95c2b4d84703018e7621a49f1",
+      "git_blob_sha1": "8207ea7906e681cf9bbcdbfe8bc8905e7dcfcb7b"
+    },
+    {
+      "commit": "4c0b7dd456020c8b721e2b034e493e4e83934808",
+      "path": "n1/research/november_b08_ward_sign_20261202/complete_density_transfer_identity.md",
+      "bytes": 23873,
+      "sha256": "efa2ea12048da11f1a621cc8742b82535dc62c68aef2f45c73fd1d8bfd82456c",
+      "git_blob_sha1": "4f815b2979b61e060ebbb6e5665692b1b1a53fe1"
+    },
+    {
+      "commit": "cd64048bb5eb0a85b91bf3d5ea5d71c5f403c55a",
+      "path": "n1/research/november_b08_ward_sign_20261202/reader_slope_20261202/spectral_reader_slope.md",
+      "bytes": 18426,
+      "sha256": "68d609530d6b39d078bc29d4ef0ffd760112eaacb452d95050c5c78ac81554ed",
+      "git_blob_sha1": "51e24fc8a044728217f9c1e604d6ac12117a8d5c"
+    }
+  ],
+  "scope": "Exact native link/source/density algebra and source audits. The all-period background calculation is analytic; no physical integrated polarization bound is claimed."
+}
