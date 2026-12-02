@@ -105,6 +105,11 @@ Li Botao, human operator. OpenAI Codex, calculation and Lean replay. The separat
 
 53. At the fixed negative endpoint and on the angular strip, independent one-link Wilson heat baths give unbiased finite-variance estimators for both original Ward determinants. Five candidates suffice. On the strip the second moment retains the separated clover envelope. A stopped signed-vacuum estimator controls the full source polynomial through moment order $\kappa_b\beta^2$ there. At the fixed endpoint its logarithmic cost in exact independent clipped fields is subextensive. The mass quotient itself has an unbiased finite-variance estimator at each regular cutoff. [Local heat baths](physical_ward_heat_baths.md) · [Signed normalization and regular quotient](physical_ward_stopping.md) · [Exact replay](check_physical_ward_sampling.py)
 
+54. The original transfer-energy secants at $N/3$ have finite second moments under their own positive Wronskian probability. Five neighboring physical cuts suffice for the positive squared-error test. At the fixed positive endpoint dropping the complementary bands has second-moment rate at most $-a/6$ for band half-width $a$. [Signed secants and physical residual](physical_ward_secant_variance.md) · [Exact replay](check_physical_ward_secant_variance.py)
+
+55. The full periodic Maxwell and thermal Wilson comparator has no free critical mass in the cap at $N=36$ and exactly one at $N=39,42,45$ and all sufficiently large admitted periods. Its critical shift satisfies $-N^4m_N\to C$ with $76894802667/10^8<C<76894802668/10^8$. At the first required cutoff an interacting negative lower-side sign requires a spin-derivative matrix correction greater than $3/40000$ in operator norm. The original signed spin norms and denominator are exponentially smaller than their free counterparts at the free zero. [Physical-clock pole calculation](finite_thermal_negative_ward.md) · [Critical mass, finite interval enclosures and interacting obstruction](finite_thermal_critical_mass.md) · [Finite replay](check_finite_thermal_negative_ward.py)
+
+
 
 
 
@@ -172,6 +177,8 @@ python3 -I -B check_fixed_negative_clover_bulk.py
 python3 -I -B check_massive_shell_ward_fit.py
 python3 -I -B check_physical_clock_signed_low_overlap.py
 python3 -I -B check_physical_ward_sampling.py
+python3 -I -B check_physical_ward_secant_variance.py
+python3 -I -B check_finite_thermal_negative_ward.py
 python3 -I -B check_conditional_ward_envelope.py
 ```
 
