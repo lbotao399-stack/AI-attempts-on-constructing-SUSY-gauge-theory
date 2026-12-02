@@ -101,6 +101,25 @@ $$
 $$
 Subtracting the root of the entire lower expression here also retains the induced inverse-logarithmic and fractional shifts of the root. The weak-coupling neighborhood has been chosen at fixed period.
 
+## Mass calibration for each of the original normalized rows
+
+The bounds above also determine the leading additive mass shift that cancels the linear growth in $N$ in each of these normalized Ward rows. For each canonical reading divide the marked integral by its original vacuum. Extract its $g^2$ coefficient by subtracting the full rational zeroth term in $L$ and its full linear-$g$ variation in this **normalized** reading, just as in the mass quotient. Equivalently apply the ratio derivative to the raw marked and vacuum coefficients of [the central calculation][residue]. Uniformly for $|m|\le M/N$, its difference from $\alpha_*\partial_m c^0$ is $O_M((1+\log N)^2)$ in each component, including the scaled time differences.
+
+Indeed the error bound for each connected graph after removing the constant part of the gluino self-energy is already a row bound. For that constant part the inserted line is exactly $-\alpha_* G_0^2=\alpha_*\partial_m G_0$. The compact ordered tree clover covariance is mass-independent, and the tree vacuum cancels. This gives the indicated derivative for the entire ordered row. After the common vacuum subtraction used above, the vacuum's own remaining raw coefficient is the quartic differential of its leading relative density divided by $8N^4$, hence $O_M(1+\log N)$ by the vacuum estimates. Subtracting it times the bounded ordered marked row preserves the bound. These statements use the same normalization in all rows.
+
+For a bounded real constant $a$, take the bare mass $z/N-ag^2$ at fixed period, with $|z|\le M$. Subtract the two full lower terms of the *unshifted* normalized row at $m=z/N$ before taking its $g^2$ coefficient. The shift subtracts exactly $a\partial_m c^0$ from the preceding coefficient: at fixed period the mass derivative of the complete lower row tends to $\partial_m c^0$, and the finite-period expansion is uniform with one mass derivative. Thus the choice $a=\alpha_*$ leaves all these coefficients $O_M((1+\log N)^2)$. Dividing by $N$, each tends to zero.
+
+Conversely, already the full scalar row forces this choice in the cutoff limit. For the full canonical scalar $C_1$, the [ordered physical formula][window] has continuum value $-12z F_{|z|}(s)$ at physical time $s=j/N$, with $F_0(s)=(1-2s)/4$. The same source proves convergence of one $z$ derivative. At $s=1/3$ its slope at $z=0$ is $-1$. Hence
+$$
+ \lim_{N\to\infty,\,3\mid N}\frac1N
+ \big[\text{normalized full scalar }g^2\text{ coefficient on }m=-ag^2\big]
+ =a-\alpha_* .
+ \tag{5}
+$$
+For its canonical scaled centered difference the limit is $6(\alpha_*-a)$, since $\partial_s[-12zF_0(s)]=6z$ to first order. In particular the untuned normalized scalar coefficient grows linearly in $N$. The cancellation at $a=\alpha_*$ concerns the extracted quadratic coefficient on that bare-mass curve.
+
+[window]: ../../stage45_ordered_physical_ward_20261128/ordered_ward_physical_window.md
+
 [ordered]: ../../stage45_ordered_physical_ward_20261128/ordered_ward_next_coefficient.md
 
 [issue]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/107
@@ -117,4 +136,4 @@ Subtracting the root of the entire lower expression here also retains the induce
 [schur]: ../../stage45_20261128/thermal_schur_mass.md
 [tree]: ../../stage45_ordered_physical_ward_20261128/fixed_period_compact_ward_log.md
 
-Distinct internal OpenAI Codex reviewers `scope_review` and `transfer_review` checked the Gaussian placements, the vacuum subtraction, the endpoint cancellation and both types of Fourier sums. The matching plane/color operator was checked in all 324 entries using the exact quartic differential. The existing `verify_ward_source_graph_degrees.py`, `verify_ward_self_energy_projection.py` and `verify_ward_gauge_polarization.py` replays passed. The rational routine `exact_integral_brackets()` in `verify_thermal_schur_mass.py` separately reproduced the enclosure in (1). These finite checks supplement the analytic estimates.
+Distinct internal OpenAI Codex reviewers `scope_review` and `transfer_review` checked the Gaussian placements, the vacuum subtraction, the endpoint cancellation and both types of Fourier sums. The latter reviewer also checked the componentwise retuning and its two slope signs. The matching plane/color operator was checked in all 324 entries using the exact quartic differential. The existing `verify_ward_source_graph_degrees.py`, `verify_ward_self_energy_projection.py` and `verify_ward_gauge_polarization.py` replays passed. The rational routine `exact_integral_brackets()` in `verify_thermal_schur_mass.py` separately reproduced the enclosure in (1). These finite checks supplement the analytic estimates.
