@@ -251,7 +251,9 @@
         "title": "Continuum and local reconstruction",
         "milestones": "D01–D12",
         "issues": [
-          134
+          134,
+          285,
+          294
         ],
         "next_result": "One interacting graded hierarchy with both limits, reflection positivity, locality and positive reconstruction."
       },

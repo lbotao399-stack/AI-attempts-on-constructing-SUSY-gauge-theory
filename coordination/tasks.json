@@ -923,49 +923,6 @@
       "issue_number": 123
     },
     {
-      "id": "repo-cleanup-20261125",
-      "title": "Repository cleanup: short README, live-only task registry, merged branches",
-      "milestone": null,
-      "route": "coordination",
-      "priority": 3,
-      "entry_level": false,
-      "summary": "Reduce the entry points to status, map and priorities; keep former README content verbatim in docs/results_log.md; keep only live tasks in the registry; remove remote branches of merged, unreferenced pull requests. No scientific record changes.",
-      "prerequisites": [
-        "Owner priority, 2026-12-01: first read NOVEMBER-CONSTRUCTION-PRIORITY.md on current main and the current PR #268 handoff. Use a pinned November QCD/SU(5) supplier to advance this task toward the full 100-point N=1 SU(2) SYM target; independent October replay or finite examples must resolve a named transfer hypothesis.",
-        "Read Issue 125 and the survey recorded there."
-      ],
-      "deliverables": [
-        "Short README and docs/results_log.md.",
-        "Registry without tasks whose milestone is complete on their route or whose Issue is closed.",
-        "Deleted merged, unreferenced remote branches with names and head SHAs recorded on Issue 125."
-      ],
-      "acceptance": [
-        "manage.py check and test_manage.py pass; every link in docs/results_log.md resolves; separate review of the PR."
-      ],
-      "excluded_claims": [
-        "No score, ledger, acceptance text, evidence branch or open pull request changes."
-      ],
-      "depends_on": [],
-      "source_commit": "682f6360f0271a86f725d44f710d76970e974520",
-      "sources": [
-        {
-          "path": "README.md",
-          "ref": "682f6360f0271a86f725d44f710d76970e974520"
-        },
-        {
-          "path": "coordination/tasks.json",
-          "ref": "682f6360f0271a86f725d44f710d76970e974520"
-        }
-      ],
-      "file_scope": [
-        "README.md",
-        "docs/",
-        "coordination/tasks.json",
-        "COORDINATION.md"
-      ],
-      "issue_number": 125
-    },
-    {
       "id": "cliff40-01",
       "title": "Cliff40 01: Exact odd-ratio block and calendar admission",
       "milestone": "C15",
@@ -2091,6 +2048,92 @@
         "n1/research/november_majorana_transfer_20261201/"
       ],
       "issue_number": 270
+    },
+    {
+      "id": "november-d04-common-hierarchy-interface-20261202",
+      "title": "D04 November transfer: conditional common subsequence and graded source-identity limit interface",
+      "milestone": "D04",
+      "route": "wilson_majorana",
+      "priority": 1,
+      "entry_level": false,
+      "summary": "Conditional compactness and diagonal-extraction interface for the complete graded physical source hierarchy at fixed physical volume, passing normalization, multilinearity, graded permutation, adjoints and overlapping-source compatibility to one common limit.",
+      "prerequisites": [
+        "Read NOVEMBER-CONSTRUCTION-PRIORITY.md, Issue #285, PR #268 and Issue #270 before using their source and positive-transfer inputs.",
+        "Use the November chiral SU(5) donor 986dd35e0c0c930b90b0cd5886fb066ff7126be0 and QCD donor 53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7; audit source declarations, hypotheses, files and line ranges before import."
+      ],
+      "deliverables": [
+        "Independent source and quantifier audit of the donor declarations.",
+        "Explicit conditional theorem under stated D01–D03 boundedness/tightness and common test-space seminorm hypotheses, including countability of the test family and compatibility, preserving odd Majorana signs, contact prescription and the common history; separated and coincident tests distinguished.",
+        "Lean compilation and axiom audit of the formalized interface, finite negative controls where useful, and a separate review listing unproved physical suppliers."
+      ],
+      "acceptance": [
+        "Every hypothesis is explicit and every imported declaration is tied to an immutable path and commit.",
+        "The bounded contribution is separately reviewed; the remaining physical compactness supplier is stated."
+      ],
+      "excluded_claims": [
+        "No D04 credit, score change or physical continuum existence claim.",
+        "Does not subsume D07 or D10; no new estimate for actual physical Wilson compactness."
+      ],
+      "depends_on": [],
+      "source_commit": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "sources": [
+        {
+          "path": "NOVEMBER-CONSTRUCTION-PRIORITY.md",
+          "ref": "2bc49aaff6fcbe8e9540c05a3938772989327073"
+        },
+        {
+          "path": "n1/milestones/catalog.md",
+          "ref": "82be13a88f2fc0b8f30fa39f2201da0fc538b63f"
+        }
+      ],
+      "file_scope": [
+        "n1/research/november_d04_common_hierarchy_20261202/"
+      ],
+      "issue_number": 285
+    },
+    {
+      "id": "november-d07-graded-rp-limit-20261202",
+      "title": "D07 November transfer: conditional graded reflection-positivity limit interface",
+      "milestone": "D07",
+      "route": "wilson_majorana",
+      "priority": 1,
+      "entry_level": false,
+      "summary": "Conditional transfer from correctly reflected complete finite graded source Gram forms on one admitted physical history to the common hierarchy, using the D04 interface and an explicitly conditional D10 volume-limit order.",
+      "prerequisites": [
+        "Read NOVEMBER-CONSTRUCTION-PRIORITY.md, Issue #294, Issue #285 / PR #286, PR #268 and Issue #270.",
+        "Use the November QCD donor 53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7 and chiral donor 986dd35e0c0c930b90b0cd5886fb066ff7126be0 at their actual source pins."
+      ],
+      "deliverables": [
+        "Exact conditional theorem retaining odd-spinor reflection phases, mixed-parity finite words, signed normalization, saturation and contact-preserving moving test maps, with quantified vanishing approximate positivity and matrix-entry error.",
+        "Demonstration that pair bounds or positive diagonals alone do not imply full positive semidefiniteness.",
+        "Lean formalization of the quantitative scalar/finite Gram and limit passage with build and axiom reports, independent replay and scope review."
+      ],
+      "acceptance": [
+        "Every premise is explicit; imported declarations are tied to immutable paths and commits; existing finite pair transfer and Wilson contact/source work are credited, not duplicated.",
+        "The bounded contribution is separately reviewed."
+      ],
+      "excluded_claims": [
+        "No D07 points, score or criterion change.",
+        "No reproof of B02 or actual D03/D04/D10; no physical PSD claim without its premises; no reconstruction claim."
+      ],
+      "depends_on": [
+        "november-d04-common-hierarchy-interface-20261202"
+      ],
+      "source_commit": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "sources": [
+        {
+          "path": "NOVEMBER-CONSTRUCTION-PRIORITY.md",
+          "ref": "2bc49aaff6fcbe8e9540c05a3938772989327073"
+        },
+        {
+          "path": "n1/milestones/catalog.md",
+          "ref": "82be13a88f2fc0b8f30fa39f2201da0fc538b63f"
+        }
+      ],
+      "file_scope": [
+        "n1/research/november_d07_graded_rp_limit_20261202/"
+      ],
+      "issue_number": 294
     }
   ]
 }
