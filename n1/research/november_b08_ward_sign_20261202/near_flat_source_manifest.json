@@ -1,0 +1,59 @@
+{
+  "scope": "Original actual-link two-history near-flat obstruction; no unrestricted sign claim",
+  "sources": [
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "5884e998493c44981587568f31c21cfe000da252",
+      "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "role": "Original Wilson matrix, canonical orientation, all four clover leaves and complete currents",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5884e998493c44981587568f31c21cfe000da252/n1/research/stage30_20261124/wilson/ward/current_and_ward.md"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "1720a3f3f4ee8fa7eec212b41b415f98b860664a",
+      "path": "n1/research/cliff40_20261126/15/b08_critical_control/signal/sources/original_condition.md",
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "role": "Original complete scalar readers and two-history raw numerator",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/1720a3f3f4ee8fa7eec212b41b415f98b860664a/n1/research/cliff40_20261126/15/b08_critical_control/signal/sources/original_condition.md"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "375d6163f41b28920b69e719b300b5aaa38eb3a5",
+      "path": "n1/research/cliff40_20261126/15/b08_center_ward_20261128/physical_period/positive_mass_spin_order.md",
+      "git_blob": "d0e70d63e42be97a7132229cd4f6571a15226d41",
+      "role": "Original two-spin dictionary and centered determinant identity",
+      "sha256": "0cb6dee8b3632805bd853b03085cee135bb25ab4b968374f6a9bc994ac686ef3",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/375d6163f41b28920b69e719b300b5aaa38eb3a5/n1/research/cliff40_20261126/15/b08_center_ward_20261128/physical_period/positive_mass_spin_order.md"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "731ea6968ccb6b9f9aaf82b65c20de86a95c8619",
+      "path": "n1/research/november_b08_ward_sign_20261202/wide_negative_thermal_comparator.md",
+      "git_blob": "d3b501ffe24df72c76380287197ef331438d0868",
+      "role": "Wide negative face and complete comparator scope",
+      "sha256": "d819381dca302850cd6ef1d2f97dd27f31a671e8be3d3b2819e91fe7ff8a6fe6",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/731ea6968ccb6b9f9aaf82b65c20de86a95c8619/n1/research/november_b08_ward_sign_20261202/wide_negative_thermal_comparator.md"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "731ea6968ccb6b9f9aaf82b65c20de86a95c8619",
+      "path": "n1/research/november_b08_ward_sign_20261202/fixed_negative_face.md",
+      "git_blob": "25c22f42917483c0f48ddd35eda61d9a75fc10e5",
+      "role": "Prior actual nonflat soft-pole obstruction; novelty comparison",
+      "sha256": "19e02a37fb0a8e87623f4cd2ba4f35c685111576de99c4113ff0b0c1b26b0e27",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/731ea6968ccb6b9f9aaf82b65c20de86a95c8619/n1/research/november_b08_ward_sign_20261202/fixed_negative_face.md"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "731ea6968ccb6b9f9aaf82b65c20de86a95c8619",
+      "path": "n1/research/november_b08_ward_sign_20261202/full_spectral_sign_ambiguity.md",
+      "git_blob": "8f9080549257de4637015715db8fc00fc1327a7a",
+      "role": "Prior synthetic transfer ambiguity; novelty comparison",
+      "sha256": "32af3eeba83e7d860f1de4e75af6bd606792e132d83a9c15883ef74c86c021cf",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/731ea6968ccb6b9f9aaf82b65c20de86a95c8619/n1/research/november_b08_ward_sign_20261202/full_spectral_sign_ambiguity.md"
+    }
+  ]
+}

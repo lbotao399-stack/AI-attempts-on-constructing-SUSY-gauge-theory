@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "human_operator": "Li Botao",
+  "authors_and_reviewers_system": "OpenAI ChatGPT, GPT-6 Astra Pro",
+  "review_kind": "separately attributed internal AI mathematical and preservation reviews",
+  "task": "cliff40-16",
+  "pull_request": 292,
+  "branch": "dot/november-b08-ward-sign-20261202",
+  "input_commit": "510bba3054d5e6e555561947b875ad2d2da67017",
+  "input_tree": "e2fa18ae9c8d3e0aaf016e6ab0c14448434138bf",
+  "main_instruction_pin": "3e6e980e15db69fdbd3c2ebe2d620229217efa3a",
+  "accepted_new_scope": [
+    "Exact complete canonical and hopping source-map determinants, including all degrees and coincident contacts.",
+    "Actual positive two-history Ward numerator on open product regions with arbitrarily small curvature and total action at mass -1/2."
+  ],
+  "concurrent_work_preserved": {
+    "commit": "510bba3054d5e6e555561947b875ad2d2da67017",
+    "existing_current_positivity_credited": true,
+    "existing_compact_one_quarter_matrix_margin_preserved": true,
+    "existing_fixed_cutoff_eventual_negative_sign_preserved": true,
+    "weaker_parallel_Maxwell_packet_excluded_from_publication": true
+  },
+  "verification": {
+    "complete_source_map_exact_checks": 660,
+    "near_flat_exact_checks": 357,
+    "total_distinct_exact_checks": 1017,
+    "complete_source_coefficients": 336,
+    "complete_source_map_determinants": 12,
+    "additional_hopping_rescaling_checks": 24,
+    "original_clover_leaves_checked": 24,
+    "direct_antiperiodic_inverse_entries": 88,
+    "source_manifest_entries": 12,
+    "unique_immutable_sources": 10,
+    "all_declared_sha256_source_hashes_checked": 6,
+    "author_and_distinct_reviewer_replays_passed": true,
+    "unrestricted_physical_gauge_integral_evaluated": false,
+    "Lean_verified": false,
+    "repository_wide_build_performed": false
+  },
+  "reviews": [
+    "complete_source_map_independent_review.md",
+    "near_flat_two_history_independent_review.md",
+    "continuation_scope_review.md"
+  ],
+  "artifact_sha256": {
+    "complete_source_map_determinant.md": "b040f9387c1da40302559c961ac3acaa8c23e54f3ef44088d3ae35f8d231d296",
+    "verify_complete_source_map_determinant.py": "880ba977ab510a100d37ba8d9a592e6f86e5be14accc03ae5c285e1a65029aa3",
+    "complete_source_map_sources.json": "6208b8a24a311eb5bbd632c310c70ccee3df08333c6814ae12b47f36330e2ea6",
+    "complete_source_map_receipt.json": "9bec8c6cdae65e2638bcd023c966a2ad499fb6d4df0950e0a685e222a458c4d8",
+    "complete_source_map_independent_review.md": "c7c00641d9067e2a1b4ca80f6963ce74460cc350e10f07a4c0da50591e2705de",
+    "near_flat_two_history_obstruction.md": "602967e9ba40e936cc1b02418bb8bbf96a92598f8ceadf074973c518bc91d675",
+    "verify_near_flat_two_history.py": "15fb5fd35d21545a41cb54f5f5f06a87382f044f14a013266d3701ff2fb7757c",
+    "near_flat_source_manifest.json": "28a02a53653b60364840f1edff1d0edb793972fd10d8cdbbe466fb9db05d937f",
+    "near_flat_two_history_receipt.json": "59eb3062536f74389a8d73f7a01c14a172de6c18ff456a3f2da679f97732908b",
+    "near_flat_two_history_independent_review.md": "0c57beccc595d45d765a3766785afc7875d62d71ae987e2f8f3f08337eba3fa7",
+    "continuation_scope_review.md": "1862523bf06a85bade9611b0fab2b553002c400b5fbe1b58f32d19d6e962d9b6"
+  },
+  "index_validation": {
+    "scope": "index-only tree metadata mirror; not a full source checkout",
+    "input_commit": "510bba3054d5e6e555561947b875ad2d2da67017",
+    "tree_entries": 3203,
+    "baseline_index_sha256": "98e2d932b77522db6b8a9a58eed2877259083a9704c9563606d8dca305cc49a5",
+    "baseline_reproduced_exactly": true,
+    "updated_directory_count": 96,
+    "updated_packet_file_count": 40,
+    "updated_index_sha256": "d2bcd2059ccc5531cec34c3c0a4cc590ad25bf49a3bdd4101875b1ef3cbbb65e",
+    "updated_generator_check_passed": true
+  },
+  "publication_gate": {
+    "base_tree_entries": 3203,
+    "new_research_files": [
+      "complete_source_map_determinant.md",
+      "verify_complete_source_map_determinant.py",
+      "complete_source_map_sources.json",
+      "complete_source_map_receipt.json",
+      "complete_source_map_independent_review.md",
+      "near_flat_two_history_obstruction.md",
+      "verify_near_flat_two_history.py",
+      "near_flat_source_manifest.json",
+      "near_flat_two_history_receipt.json",
+      "near_flat_two_history_independent_review.md",
+      "continuation_scope_review.md",
+      "continuation_integration_receipt.json"
+    ],
+    "only_existing_paths_allowed_to_change": [
+      "n1/research/november_b08_ward_sign_20261202/README.md",
+      "n1/research/INDEX.md"
+    ],
+    "all_other_parent_blob_hashes_must_match_before_ref_update": true,
+    "deletions_permitted": false,
+    "force_push_permitted": false
+  },
+  "score_audit": {
+    "reference_pull_request": 262,
+    "reference_commit": "62730ff0206b84aa915a358827b7b88c0dc86755",
+    "assessment_blob": "e253fdda1645619f74d8a6841bd0f99ff0d7bf1a",
+    "map_version": "1.5.0",
+    "reviewed_score_numerator": 1012,
+    "reviewed_score_denominator": 25,
+    "new_points_claimed": 0,
+    "scoring_files_changed": false,
+    "missing_claim": "Strictly negative complete original interacting numerator for every required cutoff on the prescribed common coupling family; fixed-cutoff thresholds are not bounded by beta=4 log N."
+  },
+  "remote_scientific_tree_verification": {
+    "tree_sha": "2f47117b9b6e249c4908ae45219e062c396314f0",
+    "input_tree": "e2fa18ae9c8d3e0aaf016e6ab0c14448434138bf",
+    "new_blobs": 12,
+    "modified_existing_blobs": [
+      "n1/research/INDEX.md",
+      "n1/research/november_b08_ward_sign_20261202/README.md"
+    ],
+    "unchanged_parent_blobs": 2862,
+    "deletions": 0,
+    "all_reviewed_blob_hashes_match": true,
+    "receipt_only_finalization_follows": true
+  }
+}

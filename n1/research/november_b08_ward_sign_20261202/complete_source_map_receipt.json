@@ -1,0 +1,85 @@
+{
+  "arithmetic": "exact rational arithmetic; no floating-point assertions",
+  "source_map": {
+    "full_source_coefficients": 336,
+    "full_map_determinants": 12,
+    "mode_counts": [
+      1,
+      2,
+      3
+    ],
+    "masses": [
+      "-15/16",
+      "-1/2",
+      "0",
+      "3/2"
+    ]
+  },
+  "thermal": {
+    "periods": [
+      12,
+      15,
+      36,
+      39
+    ],
+    "complete_two_arc_cases": 24
+  },
+  "source_checks": {
+    "status": "exact_cache_verified",
+    "count": 6,
+    "sources": [
+      {
+        "path": "n1/research/cliff40_20261126/15/b08_running_domain/signal/full_physical_chi_faithfulness.md",
+        "git_blob_sha": "ee95a1b141c71ea87b3517a13e53c56088ebb60c"
+      },
+      {
+        "path": "n1/research/cliff40_20261126/15/b08_signal/determinant/sources/source_transfer_theorem.md",
+        "git_blob_sha": "75324f1cb1179284b54652d2eb2dc8f16e2087a5"
+      },
+      {
+        "path": "n1/research/stage35_followup_20261124/sources/signed_mass_transfer_boundary.md",
+        "git_blob_sha": "5505e61ed4326ebadd3e537e5408bbbfdee324da"
+      },
+      {
+        "path": "n1/research/cliff40_20261126/15/b08_center_ward_20261128/physical_period/positive_mass_spin_order.md",
+        "git_blob_sha": "d0e70d63e42be97a7132229cd4f6571a15226d41"
+      },
+      {
+        "path": "n1/research/november_b08_ward_sign_20261202/wide_negative_thermal_comparator.md",
+        "git_blob_sha": "d3b501ffe24df72c76380287197ef331438d0868"
+      },
+      {
+        "path": "n1/research/november_b08_ward_sign_20261202/compact_mass_domain_and_current_positivity.md",
+        "git_blob_sha": "593f72a6af25a2f269276baf11e03be727cd3e24"
+      }
+    ]
+  },
+  "checks_by_group": {
+    "canonical_q1_m-15/16": 19,
+    "complete_berezin": 16,
+    "canonical_q1_m-1/2": 20,
+    "canonical_q1_m0": 19,
+    "canonical_q1_m3/2": 19,
+    "canonical_q2_m-15/16": 33,
+    "canonical_q2_m-1/2": 34,
+    "canonical_q2_m0": 33,
+    "canonical_q2_m3/2": 33,
+    "canonical_q3_m-15/16": 85,
+    "canonical_q3_m-1/2": 86,
+    "canonical_q3_m0": 85,
+    "canonical_q3_m3/2": 85,
+    "full_spinor": 17,
+    "coincident_contacts": 17,
+    "two_arc_strictness": 52,
+    "two_independent_histories": 1,
+    "source_blobs": 6
+  },
+  "total_checks": 660,
+  "scope": "full finite algebra checks; no Wilson Haar computation, derivative sign, or Lean claim",
+  "score_change_requested": false,
+  "artifacts_sha256": {
+    "complete_source_map_determinant.md": "b040f9387c1da40302559c961ac3acaa8c23e54f3ef44088d3ae35f8d231d296",
+    "verify_complete_source_map_determinant.py": "880ba977ab510a100d37ba8d9a592e6f86e5be14accc03ae5c285e1a65029aa3",
+    "complete_source_map_sources.json": "6208b8a24a311eb5bbd632c310c70ccee3df08333c6814ae12b47f36330e2ea6"
+  }
+}

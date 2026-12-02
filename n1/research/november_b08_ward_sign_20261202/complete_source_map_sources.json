@@ -1,0 +1,60 @@
+{
+  "task": "B08 exact complete canonical and hopping source-map determinant certificate",
+  "human_operator": "Li Botao",
+  "ai_system": "ChatGPT GPT-6 Astra Pro",
+  "author_agent": "/root/ward_mass",
+  "base_pr_292": "510bba3054d5e6e555561947b875ad2d2da67017",
+  "domain": "m>-1; complete finite slice Fock and Grassmann algebras, every spatial gauge field",
+  "score_change_requested": false,
+  "scope": "Exact all-degree canonical/hopping map determinants and contacts; physical current positivity credited to the existing 510bba theorem",
+  "sources": [
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+      "path": "n1/research/cliff40_20261126/15/b08_running_domain/signal/full_physical_chi_faithfulness.md",
+      "git_blob_sha": "ee95a1b141c71ea87b3517a13e53c56088ebb60c",
+      "read_scope": "complete file",
+      "used_for": "inherited complete commutator witness and both-arc controls; no new mass-domain extension claim"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "74550a0e38db543b07de0ee34fc4efd85aec0222",
+      "path": "n1/research/cliff40_20261126/15/b08_signal/determinant/sources/source_transfer_theorem.md",
+      "git_blob_sha": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "read_scope": "complete file",
+      "used_for": "full coherent source map, odd signs and contacts, positive injective transfer on 0<kappa<1/6"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+      "path": "n1/research/stage35_followup_20261124/sources/signed_mass_transfer_boundary.md",
+      "git_blob_sha": "5505e61ed4326ebadd3e537e5408bbbfdee324da",
+      "read_scope": "complete file",
+      "used_for": "canonical density B_m, mass-independent pairing and exact canonical/hopping normalization"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "375d6163f41b28920b69e719b300b5aaa38eb3a5",
+      "path": "n1/research/cliff40_20261126/15/b08_center_ward_20261128/physical_period/positive_mass_spin_order.md",
+      "git_blob_sha": "d0e70d63e42be97a7132229cd4f6571a15226d41",
+      "read_scope": "complete file",
+      "used_for": "original p_sigma=(c2+sigma c1)/2 dictionary and independent-history determinant algebra"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "731ea6968ccb6b9f9aaf82b65c20de86a95c8619",
+      "path": "n1/research/november_b08_ward_sign_20261202/wide_negative_thermal_comparator.md",
+      "git_blob_sha": "d3b501ffe24df72c76380287197ef331438d0868",
+      "read_scope": "complete file",
+      "used_for": "original integrated two-history normalized-current determinant and its comparison scope"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "510bba3054d5e6e555561947b875ad2d2da67017",
+      "path": "n1/research/november_b08_ward_sign_20261202/compact_mass_domain_and_current_positivity.md",
+      "git_blob_sha": "593f72a6af25a2f269276baf11e03be727cd3e24",
+      "read_scope": "complete file",
+      "used_for": "already-published all-m>-1 physical current positivity, explicitly credited rather than claimed anew"
+    }
+  ]
+}

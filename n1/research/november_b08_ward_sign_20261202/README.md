@@ -155,3 +155,64 @@ mass-domain note. Fixed-cutoff convergence alone supplies no bound on
 that sequence. The final critical-mass cap, original coupling data,
 all scoring criteria and ledger remain unchanged. The reviewed score
 is still \(1012/25=40.48\).
+
+## Complete source-map determinant and near-flat signed histories
+
+This continuation uses the live parent 510bba3054d5e6e555561947b875ad2d2da67017
+and preserves its compact comparison, one-quarter matrix margin, mass-domain
+proof and reviews. Human operator: Li Botao. New derivations and separately
+attributed internal AI reviews: ChatGPT GPT-6 Astra Pro.
+
+The [complete source-map determinant](complete_source_map_determinant.md)
+gives an exact quantitative certificate for the already established
+coherent source isomorphism. With the original \(q=6N^3\) canonical modes,
+\[
+ \det F_m^{\rm can}=(\det B_m)^{2^{q-1}},\qquad
+ \left|\det[\mathcal O\longmapsto\widehat{\mathcal O}^{\rm can}_m]\right|
+ =(\det B_m)^{-2^{2q-1}}.
+\]
+Every source degree and coincident contact remains. The proof also
+accounts for the hopping-to-canonical Jacobian and the full pairing
+factors. The actual \(m>-1\) current-positivity theorem is credited to the
+preceding compact mass-domain packet; it is not claimed again as new.
+
+The [actual near-flat obstruction](near_flat_two_history_obstruction.md)
+proves that, at \(m=-1/2\) and every required cutoff, the original numerator
+has a strictly positive contribution on an open product region of two
+independent gauge histories. Both fields can be arbitrarily close to the
+identity and have arbitrarily small total Wilson action, while the complete
+fine singular floor stays at least \(1/4\) on the specified small-link
+family. All original clover leaves and both temporal arcs are retained.
+
+The unsymmetrized two-history expression keeps its antisymmetric electric
+cross term. Its cancellation is used only after history exchange or for
+the proportional leading rows in the explicit distinct-center construction.
+This result is compatible with the preceding fixed-cutoff negative
+integrated sign: it identifies a cancellation that a pointwise flatness
+argument cannot replace.
+
+Evidence and independent reviews:
+
+- [Source-map proof review](complete_source_map_independent_review.md),
+  [exact verifier](verify_complete_source_map_determinant.py),
+  [source pins](complete_source_map_sources.json), and
+  [execution receipt](complete_source_map_receipt.json).
+- [Near-flat proof review](near_flat_two_history_independent_review.md),
+  [exact verifier](verify_near_flat_two_history.py),
+  [source pins](near_flat_source_manifest.json), and
+  [execution receipt](near_flat_two_history_receipt.json).
+- [Separate integration and preservation review](continuation_scope_review.md)
+  and [integration receipt](continuation_integration_receipt.json).
+
+Run either verifier from this directory with Python's isolated mode and
+bytecode writing disabled. Both accept an optional --source-cache directory
+arranged as commit/repository-path to audit the pinned source bytes; the
+published receipts include that audit. The near-flat verifier uses SymPy
+for exact polynomial and Clifford arithmetic.
+
+The actual derivative comparison with the compact matrix at
+\(\beta_N=4\log N\) remains unproved. The fixed-cutoff weak-coupling thresholds
+have no verified bound placing that prescribed family above all thresholds.
+B08.3.3 and the reviewed score \(1012/25=40.48\) remain unchanged. No
+unrestricted interacting Haar-integral computation or Lean verification
+is claimed for this continuation.
