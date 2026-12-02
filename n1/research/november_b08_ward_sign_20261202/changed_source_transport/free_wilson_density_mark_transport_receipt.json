@@ -1,0 +1,128 @@
+{
+  "claim": "Actual two-incident Wilson density mark: exact free-slice inverse-arc obstruction",
+  "status": "PASS",
+  "assertions": 1555469,
+  "arithmetic": "integers, rational numbers, and Gaussian rationals; Python standard library",
+  "spatial_periods_with_every_corner_site_checked": [
+    6,
+    12,
+    36
+  ],
+  "source_commit": "7e9f165bab5eae628409d158ba6c9ec9f38cc2ce",
+  "source_response_blob": "30eacc3a0a63b289689f6081e673376358205ea8",
+  "mass_values_in_fock_fixtures": [
+    "-3/4",
+    "-1/2",
+    "0",
+    "3/2"
+  ],
+  "bounds": [
+    {
+      "N": 36,
+      "t": 12,
+      "arc_exponent": 5,
+      "operator_squared_lower_bound": {
+        "numerator": 112455406951957393129,
+        "denominator": 142657607172096
+      },
+      "thermal_squared_lower_bound": {
+        "numerator": 112455406951957393129,
+        "denominator": 570630428688384
+      }
+    },
+    {
+      "N": 36,
+      "t": 12,
+      "arc_exponent": 11,
+      "operator_squared_lower_bound": {
+        "numerator": 61040881526285814362156628321386486455989674569,
+        "denominator": 2393397489569403764736
+      },
+      "thermal_squared_lower_bound": {
+        "numerator": 61040881526285814362156628321386486455989674569,
+        "denominator": 9573589958277615058944
+      }
+    },
+    {
+      "N": 60,
+      "t": 20,
+      "arc_exponent": 9,
+      "operator_squared_lower_bound": {
+        "numerator": 74829695578286078013428929473144712489,
+        "denominator": 200385994162176000000
+      },
+      "thermal_squared_lower_bound": {
+        "numerator": 74829695578286078013428929473144712489,
+        "denominator": 801543976648704000000
+      }
+    },
+    {
+      "N": 60,
+      "t": 20,
+      "arc_exponent": 19,
+      "operator_squared_lower_bound": {
+        "numerator": 27027636582498189040621249864144468324898507852136260989871841246090732111847218889,
+        "denominator": 220326730624766167090200576000000
+      },
+      "thermal_squared_lower_bound": {
+        "numerator": 27027636582498189040621249864144468324898507852136260989871841246090732111847218889,
+        "denominator": 881306922499064668360802304000000
+      }
+    },
+    {
+      "N": 96,
+      "t": 32,
+      "arc_exponent": 15,
+      "operator_squared_lower_bound": {
+        "numerator": 40617616406773309930154634339905725588976750479274358606191163529,
+        "denominator": 56403643039940138775091347456
+      },
+      "thermal_squared_lower_bound": {
+        "numerator": 40617616406773309930154634339905725588976750479274358606191163529,
+        "denominator": 225614572159760555100365389824
+      }
+    },
+    {
+      "N": 96,
+      "t": 32,
+      "arc_exponent": 31,
+      "operator_squared_lower_bound": {
+        "numerator": 7963224900879025395346820043162415331565863966377678850272675955656068291969500994457135590819528933261536606524198760159504076681343369,
+        "denominator": 1040463567982644753291490471728681954423022288896
+      },
+      "thermal_squared_lower_bound": {
+        "numerator": 7963224900879025395346820043162415331565863966377678850272675955656068291969500994457135590819528933261536606524198760159504076681343369,
+        "denominator": 4161854271930579013165961886914727817692089155584
+      }
+    },
+    {
+      "N": 192,
+      "t": 64,
+      "arc_exponent": 31,
+      "operator_squared_lower_bound": {
+        "numerator": 7963224900879025395346820043162415331565863966377678850272675955656068291969500994457135590819528933261536606524198760159504076681343369,
+        "denominator": 66589668350889264210655390190635645083073426489344
+      },
+      "thermal_squared_lower_bound": {
+        "numerator": 7963224900879025395346820043162415331565863966377678850272675955656068291969500994457135590819528933261536606524198760159504076681343369,
+        "denominator": 266358673403557056842621560762542580332293705957376
+      }
+    },
+    {
+      "N": 192,
+      "t": 64,
+      "arc_exponent": 63,
+      "operator_squared_lower_bound": {
+        "numerator": 306082201744089321885497608093689332437768142345446080711020182228616158788218842811742078692945779305782714926607608267589545435987051654460410755407206682308788256032545545107537139144098475073480785833680856599224283184338096227114878307185881030233574028333967897238335546249,
+        "denominator": 22659289958920903883204603681189524527077033370704155375881139947194579582633551922724864
+      },
+      "thermal_squared_lower_bound": {
+        "numerator": 306082201744089321885497608093689332437768142345446080711020182228616158788218842811742078692945779305782714926607608267589545435987051654460410755407206682308788256032545545107537139144098475073480785833680856599224283184338096227114878307185881030233574028333967897238335546249,
+        "denominator": 90637159835683615532818414724758098108308133482816621503524559788778318330534207690899456
+      }
+    }
+  ],
+  "proof_sha256": "bbf130fa99c2a2c128fc8cc0ef165fd2d8e404da06d18646d88635a1280677a2",
+  "verifier_sha256": "6972e8bea75c618a550ed7dbbcb34bac183780fe58390015dcb17bed848a56db",
+  "scope": "Finite exact algebra and displayed rational bounds only. The proof supplies general N and complete spectators. No interacting gauge integration, physical Gauss projection, Ward sign, Lean verification, or score award."
+}

@@ -437,3 +437,76 @@ and replayed it. His earlier contribution to the inherited native
 residual is disclosed in the review; `rg_supplier` separately
 checked its degree-seven application. These are internal AI reviews.
 Same Issue #150, task `cliff40-16`, branch and bounded directory.
+
+## Actual density-mark transport and a bounded logarithmic derivative
+
+Continuation from `175d1825003cf957dd692fd52cec038b13e402d8`, with main
+instructions checked at `496b64b7c802cf87e13431a8b22630ea45a352a2`.
+Human operator: Li Botao. Author: ChatGPT, GPT-6 Astra Pro,
+`/root/source_transfer`; the coordinating agent supplied the logarithmic
+derivative corollary. Distinct internal AI mathematical and source review:
+`/root/score_audit`.
+
+The [full-density calculation](changed_source_transport/free_wilson_density_mark_transport.md)
+uses the original electric derivative
+\(D_1^3=L_{(0,1)}^3+R_{(-e_1,1)}^3\), both incident links, and all
+\(6N^3\) canonical modes. At the flat spatial field and corner
+\((\pi,\pi,\pi)\), the two original pairing contributions add to
+\(-2i/N^3\). The tempting longitudinal number-matrix example instead
+cancels; it is retained as a negative control. Every remaining Fock state
+is retained in the exact factorization and in the thermal trace.
+
+At \(m=-1/2\), the balanced density derivative has norm at most 24,
+but either inverse-arc conjugate in equation (8) has norm at least
+\[
+\frac4{13N^3}\left(\frac{169}{4}\right)^s.
+\]
+This grows on both prescribed arcs already on the subsequence \(6\mid N\).
+The ordered full free thermal square has the explicit lower bound in
+equation (10). Continuity gives the same operator lower bound as an
+essential supremum over spatial links. These are fixed-gauge density
+and kinematic multiplication statements; neither gauge integration nor
+Gauss projection is replaced by a chosen background.
+
+A positive companion holds at every spatial gauge field and \(m>-1\):
+\[
+\left\|D_1^3\log F_m^{\rm can}\right\|\le\frac{12}{1+m}.
+\]
+The proof integrates the complete Loewner inequality against the positive
+resolvent. It also gives the original finite-bond path estimate, without
+a volume-dependent smallest-density-eigenvalue bound. This logarithmic
+control does not bound the inverse-arc conjugates.
+
+Evidence:
+
+- [Exact verifier](changed_source_transport/verify_free_wilson_density_mark_transport.py)
+  and [execution receipt](changed_source_transport/free_wilson_density_mark_transport_receipt.json).
+- [Independent review](changed_source_transport/independent_review.md), including
+  a reproducible 16-state calculation with a nonreal paired spectator,
+  cross pairing derivatives and the complete number derivative; its
+  [receipt](changed_source_transport/review_receipt.json) pins the reviewed bytes.
+- [Immutable source registry](changed_source_transport/source_manifest.json)
+  and [publication validation](changed_source_transport/publication_validation.json).
+
+From the repository root:
+
+```sh
+python3 -I -B n1/research/november_b08_ward_sign_20261202/changed_source_transport/verify_free_wilson_density_mark_transport.py
+```
+
+The author, distinct reviewer and coordinator each obtained 1,555,469
+exact assertions passing. Most count complete spatial-site enumeration
+in finite fixtures; the written occupation and Fourier arguments establish
+the general statement. The reviewer and coordinator separately executed
+the complete 16-state spectator check. The five reviewed artifacts retain
+their original bytes; the review's historical execution command records
+the staging location, while the command above is their published location.
+
+The result does not lower-bound the fully contracted odd current or its
+physical source-column restriction. The actual two-arc changed-source
+estimate is still missing. Its source-frame conditioning and orientation
+must also be controlled before importing the compact matrix's one-quarter
+margin. The original integrated negative Ward sign at
+\(\beta_N=4\log N\) is unproved; B08.3.3, the score \(1012/25=40.48\),
+all criteria and the ledger are unchanged. No external human review or
+Lean certification is claimed.

@@ -1,0 +1,67 @@
+{
+  "scope": "Publication preparation and exact local replays, not a whole-repository build or an interacting gauge-integral certificate.",
+  "input_main": "496b64b7c802cf87e13431a8b22630ea45a352a2",
+  "parent_commit": "175d1825003cf957dd692fd52cec038b13e402d8",
+  "parent_git_tree": "b033d075951c5c097b77f2b07b60ded4e5d1bd6d",
+  "issue": 150,
+  "task": "cliff40-16",
+  "pull_request": 292,
+  "branch": "dot/november-b08-ward-sign-20261202",
+  "artifact_sha256": {
+    "free_wilson_density_mark_transport.md": "bbf130fa99c2a2c128fc8cc0ef165fd2d8e404da06d18646d88635a1280677a2",
+    "free_wilson_density_mark_transport_receipt.json": "055d2b5be204fc811db1dc854a35430b874aea8cddfdbb72ada4246eae03f1a6",
+    "independent_review.md": "ea0716d4f9125ae7852a533747047772b88da5d81c4072a00b10cef804b25bfe",
+    "review_receipt.json": "e5935cf23b34b4cc775ddbfaa3a46cffb90ad9acaafb392252843f24014f8f0c",
+    "source_manifest.json": "12d20e6310bde45451844a0af27b1e147dadb32c2a3d1f69135d01521db0ab83",
+    "verify_free_wilson_density_mark_transport.py": "6972e8bea75c618a550ed7dbbcb34bac183780fe58390015dcb17bed848a56db"
+  },
+  "checks": {
+    "author_verifier": {
+      "status": "PASS",
+      "assertions": 1555469,
+      "command": "python3 -I -B n1/research/november_b08_ward_sign_20261202/changed_source_transport/verify_free_wilson_density_mark_transport.py",
+      "exit_code": 0
+    },
+    "independent_paired_spectator": {
+      "status": "PASS",
+      "full_fock_states": 16,
+      "reproduction": "Execute the sole Python fenced block in independent_review.md. Requires SymPy.",
+      "exit_code": 0
+    },
+    "milestone_check": {
+      "valid": true,
+      "headline": 40.48,
+      "exact_score": "1012/25",
+      "command": "python3 -I -B n1/milestones/manage.py check",
+      "exit_code": 0
+    },
+    "coordination_check": {
+      "status": "PASS",
+      "tasks": 40,
+      "pr_snapshots": 24,
+      "command": "python3 -I -B coordination/manage.py check",
+      "exit_code": 0
+    }
+  },
+  "reviewed_bytes_preserved": true,
+  "review_staging_path": "n1/research/november_b08_uniform_endpoint_20261202/transfer",
+  "publication_path": "n1/research/november_b08_ward_sign_20261202/changed_source_transport",
+  "index_generation": {
+    "generator": "docs/maintenance/research_index.py",
+    "method": "Exact parent Git-tree path metadata fixture; original archive JSON and title metadata. Baseline regeneration was byte-identical to the original generated index. No placeholders were used for scientific tests or proofs.",
+    "only_intended_change": "Existing research directory file count: 64 to 71.",
+    "directory_rows": 96
+  },
+  "scientific_gate": "B08.3.3 remains open",
+  "score_files_changed": false,
+  "scoring_criteria_changed": false,
+  "score_increment": 0,
+  "source_byte_audit": "All four immutable Git blob hashes in source_manifest.json verified. Reviewer fetched and checked them independently.",
+  "limitations": [
+    "No fully contracted odd-current or source-range lower bound",
+    "No interacting gauge integration or physical Gauss-projected estimate",
+    "No common-family negative endpoint at beta_N=4 log N",
+    "No external human review or Lean build",
+    "Finite exact assertions verify fixtures; the analytic proof covers all admitted even periods and complete spectators"
+  ]
+}
