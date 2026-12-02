@@ -38,3 +38,49 @@ fraction of \(\beta\). All projections are defined in the stated
 canonical kinetic frame; no factor-centered cutoff is silently
 substituted. These are bounded-source errors. They do not control
 \(K^{-1/2}[K,D]K^{-1/2}\) at high spins or determine a Ward sign.
+
+## Two-sided gain and the complete omitted-source commutator
+
+Set \(A=V^{-1}\sum_e Q_e\), \(\mu=\omega_X(A)\).
+The two squared form bounds show that both \(D(A+\epsilon)^{-1/2}\)
+and \((A+\epsilon)^{-1/2}D\) are uniformly bounded.
+Three-lines applied to
+\((A+\epsilon)^{-z/2}D(A+\epsilon)^{-(1-z)/2}\)
+gives the two-sided factorization \(D=A^{1/4}B A^{1/4}\)
+with \(\|B\|\le C\), by a weak operator limit as
+\(\epsilon\downarrow0\). Now let \(m=\min(a,b)\), \(p=N/m\);
+split the extra time from the long arc and apply Schatten Hölder
+with both short powers in \(S_p\). Araki--Lieb--Thirring gives
+\[
+ Z^{-1}\|X^a D X^b\|_1
+ \le C[\omega_X(A^{p/4})]^{2/p}
+ \le C\,\mu^{\min(1/2,2m/N)}.
+\]
+The last inequality uses boundedness of \(A\) for \(p/4\ge1\)
+and scalar concavity for \(p/4\le1\).
+
+For the original \(a=N/3+O(1)\) clocks, the holomorphic
+trace-class sandwich \(X^z D X^{N-z}/Z\) has the same
+\(O(\sqrt\mu)\) bound in a disk of radius proportional to \(N\)
+around the real points \(a\pm1/2\), with
+\(\operatorname{Re}z/N\in[1/4,3/4]\).
+Imaginary powers are unitary. Cauchy's derivative estimate and
+integration over this unit time step give the **complete**
+commutator bound
+\[
+ Z^{-1}\|X^{a-1/2}[D,X]X^{b-1/2}\|_1
+ \le C N^{-1}\sqrt\mu .
+\]
+It can be transported by the actual canonical polar unitary;
+the transported cutoff is not a new factor-centered projection.
+
+This does not estimate the isolated unbounded \(K\)-relative
+commutator. In particular an aggregate exponential energy budget
+plus a per-link first moment does not force a local squared
+spin moment. A translation-invariant abstract link-degree law
+with one uniformly located degree of order \(V/\log V\) and
+all other degrees zero obeys those kinetic energy budgets
+(\(h_\ell=O(\ell\log(1+\ell/\beta))\)), but has averaged squared
+\((\ell/\beta)\) of order \(V/(\beta^2\log^2 V)\).
+This is a limitation of those budgets, not a claim about
+the actual Wilson high-tail law.
