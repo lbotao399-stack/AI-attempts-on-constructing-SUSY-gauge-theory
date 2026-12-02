@@ -1,0 +1,112 @@
+{
+  "status": "PASS",
+  "assertions": 1200,
+  "arithmetic": "exact integer, rational and Gaussian-rational matrices; symbolic rational identities",
+  "scope": "complex and four-reader completion, frozen positive reader weights, full mixed forms, complete Ward halo corollary, same-cut spatial constants and placement; no interacting Haar quadrature or score claim",
+  "certificates": [
+    {
+      "fixture": 0,
+      "period": 36,
+      "entire_fock_dimension": 4,
+      "complete_spinor_rows": 4,
+      "complex_form_and_mixed_bounds": "PASS"
+    },
+    {
+      "fixture": 0,
+      "period": 39,
+      "entire_fock_dimension": 4,
+      "complete_spinor_rows": 4,
+      "complex_form_and_mixed_bounds": "PASS"
+    },
+    {
+      "fixture": 0,
+      "period": 48,
+      "entire_fock_dimension": 4,
+      "complete_spinor_rows": 4,
+      "complex_form_and_mixed_bounds": "PASS"
+    },
+    {
+      "fixture": 1,
+      "period": 36,
+      "entire_fock_dimension": 4,
+      "complete_spinor_rows": 4,
+      "complex_form_and_mixed_bounds": "PASS"
+    },
+    {
+      "fixture": 1,
+      "period": 39,
+      "entire_fock_dimension": 4,
+      "complete_spinor_rows": 4,
+      "complex_form_and_mixed_bounds": "PASS"
+    },
+    {
+      "fixture": 1,
+      "period": 48,
+      "entire_fock_dimension": 4,
+      "complete_spinor_rows": 4,
+      "complex_form_and_mixed_bounds": "PASS"
+    }
+  ],
+  "complex_diagnostic": {
+    "auxiliary_period": 36,
+    "full_fixture_dimension": 2,
+    "complete_spinor_rows": 4,
+    "single_complex_norm_ratio": "16",
+    "conjugate_completed_form": "contractive",
+    "scope": "logical diagnostic only; not the physical Wilson current"
+  },
+  "frozen_reader_diagnostic": {
+    "full_fixture_dimension": 2,
+    "complete_spinor_rows": 4,
+    "frozen_weight": "5 I + 4 gamma_0",
+    "exact_endpoint_ratio": "30198989/3355445",
+    "condition_number": "9",
+    "scope": "logical frozen-weight diagnostic; no claim that this weight equals the physical Ward slopes"
+  },
+  "source_byte_audit": {
+    "performed": true,
+    "sources": [
+      {
+        "file": "negative_mass_source_plane_coercivity.md",
+        "git_blob": "2a8f3caa952f006a14ecb0e413dc485b4f856846",
+        "byte_count": 27843
+      },
+      {
+        "file": "temporal_cut_comparison.md",
+        "git_blob": "af66bb4dc2bd281e9ed87ce5e9a7ea149e3300cf",
+        "byte_count": 6416
+      },
+      {
+        "file": "current_spatial_halo.md",
+        "git_blob": "a48be83f321cd66f2aaadc0e9e7e1bc5b2dfdd95",
+        "byte_count": 10028
+      },
+      {
+        "file": "source_transfer_theorem.md",
+        "git_blob": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+        "byte_count": 23939
+      },
+      {
+        "file": "native_heavy_spin_residual.md",
+        "git_blob": "077fc4d3bf04a1b9ab7bdcd376d2a9c358a4ad36",
+        "byte_count": 9770
+      },
+      {
+        "file": "full_ward_defect_adjoint.md",
+        "git_blob": "fe4608211f6a5f446ec334451e326bb1cb7d63e3",
+        "byte_count": 17087
+      },
+      {
+        "file": "reader_closed_current_gram.md",
+        "git_blob": "f1bfec2c8d7cfac1b7ce5e2afa662c71afab6465",
+        "byte_count": 21561
+      },
+      {
+        "file": "residual_gram_ward_orientation.md",
+        "git_blob": "a70cf20098b6fcba78c3d0688e1edb5530cc73e0",
+        "byte_count": 24203
+      }
+    ]
+  },
+  "checker_sha256": "2f525b192f7dcebaa2b2f6b3b191d255d9685c6002f9019e9dd8e358d210fe16"
+}

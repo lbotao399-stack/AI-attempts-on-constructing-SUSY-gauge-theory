@@ -1,0 +1,1016 @@
+{
+  "stage": "Pre-publication exact artifact and scope audit. Final Git-tree preservation and remote readback are separate required checks.",
+  "human_operator": "Li Botao",
+  "coordinator": "OpenAI ChatGPT, GPT-6 Astra Pro, /root",
+  "task": "cliff40-16",
+  "issue": 150,
+  "pull_request": 292,
+  "metadata": {
+    "parent_commit": "e29f4c008f45ef84958ac43ecf7689e26127646a",
+    "parent_tree": "f732c5d1348445ee4848f603d0bd8d5bc9096008",
+    "scientific_input_commit": "7afea40e945d02113c0045ad58025cbc67d4ed1d",
+    "input_main": "496b64b7c802cf87e13431a8b22630ea45a352a2",
+    "parent_readme_blob": "2865e8ec6b40d13959860c3ba664706c10d2639b",
+    "parent_index_blob": "34c6b10689b216578fe1819cfe6ed147999ddc91",
+    "parent_leaf_count": 2986,
+    "concurrent_added_files": [
+      {
+        "path": "n1/research/november_b08_ward_sign_20261202/gram_changed_source_20261202/changed_source_gram_readout_independent_review.md",
+        "sha": "c8ea582e5782ef7f2f1b59a5f37299145c4a0e05"
+      },
+      {
+        "path": "n1/research/november_b08_ward_sign_20261202/gram_changed_source_20261202/integration_receipt.json",
+        "sha": "83fcec6f3262eaeae407bd0d27e0652a8b25ed0a"
+      },
+      {
+        "path": "n1/research/november_b08_ward_sign_20261202/gram_changed_source_20261202/reader_closed_current_gram.md",
+        "sha": "f1bfec2c8d7cfac1b7ce5e2afa662c71afab6465"
+      },
+      {
+        "path": "n1/research/november_b08_ward_sign_20261202/gram_changed_source_20261202/reader_closed_current_gram_independent_review.md",
+        "sha": "9de50bf102f571963a1b51bc072407e9b7fea450"
+      },
+      {
+        "path": "n1/research/november_b08_ward_sign_20261202/gram_changed_source_20261202/reader_closed_current_receipt.json",
+        "sha": "7716da5a9a9990ab0903b3b71096cfe1a0f3cfc0"
+      },
+      {
+        "path": "n1/research/november_b08_ward_sign_20261202/gram_changed_source_20261202/reader_closed_current_sources.json",
+        "sha": "e92fe408d51f995d13229025b6f0a39b91f6675e"
+      },
+      {
+        "path": "n1/research/november_b08_ward_sign_20261202/gram_changed_source_20261202/residual_gram_ward_manifest.json",
+        "sha": "7ccaac34da390be1d52b5e19d5fe62696824ef7d"
+      },
+      {
+        "path": "n1/research/november_b08_ward_sign_20261202/gram_changed_source_20261202/residual_gram_ward_orientation.md",
+        "sha": "a70cf20098b6fcba78c3d0688e1edb5530cc73e0"
+      },
+      {
+        "path": "n1/research/november_b08_ward_sign_20261202/gram_changed_source_20261202/residual_gram_ward_receipt.json",
+        "sha": "4f2e28115f56458ecdba167d340a510ad940c838"
+      },
+      {
+        "path": "n1/research/november_b08_ward_sign_20261202/gram_changed_source_20261202/residual_gram_ward_sources.json",
+        "sha": "833f639082386abc4d002e1e189245724b30114e"
+      },
+      {
+        "path": "n1/research/november_b08_ward_sign_20261202/gram_changed_source_20261202/verify_reader_closed_current_gram.py",
+        "sha": "049cb056428aa7e5db88523e4470b6c4ecd602e7"
+      },
+      {
+        "path": "n1/research/november_b08_ward_sign_20261202/gram_changed_source_20261202/verify_residual_gram_ward_orientation.py",
+        "sha": "50eeeb297d00b0d09904726f7538375beb7f3ab6"
+      },
+      {
+        "path": "n1/research/november_b08_ward_sign_20261202/temporal_projected_flat_toron_negative_cone.md",
+        "sha": "5222e0a5f1cfa026d2a45dc303aa5cb5aab11f58"
+      },
+      {
+        "path": "n1/research/november_b08_ward_sign_20261202/temporal_projected_flat_toron_negative_cone_review.md",
+        "sha": "7d6e24be0baa142c2c20b67b95676e85b210b80b"
+      },
+      {
+        "path": "n1/research/november_b08_ward_sign_20261202/temporal_projected_flat_toron_negative_cone_review_receipt.json",
+        "sha": "ec1523f8565963459e701a09bae1bd2e774b43a1"
+      },
+      {
+        "path": "n1/research/november_b08_ward_sign_20261202/toron_artifact_hash_receipt.json",
+        "sha": "005c1208a3d4f8864094f15fda6ef2ebb7555cd6"
+      },
+      {
+        "path": "n1/research/november_b08_ward_sign_20261202/toron_cone_publication_validation.json",
+        "sha": "066113f287e737173b44e07837bd3ec429110a72"
+      },
+      {
+        "path": "n1/research/november_b08_ward_sign_20261202/toron_independent_replay.json",
+        "sha": "648c36d5037ca40270532def3104be8628c41ee2"
+      },
+      {
+        "path": "n1/research/november_b08_ward_sign_20261202/toron_positive_complement_receipt.json",
+        "sha": "5f52351b91a997661e9167a8ad339c92a2c804d6"
+      },
+      {
+        "path": "n1/research/november_b08_ward_sign_20261202/toron_source_pin_manifest.json",
+        "sha": "5c317a4d7abd9d311c4a8486a7a4f8df8d853b09"
+      },
+      {
+        "path": "n1/research/november_b08_ward_sign_20261202/verify_toron_positive_complement.py",
+        "sha": "3f37dde3c954f32af1d5f08fe477cabf198d80d6"
+      }
+    ],
+    "score": {
+      "numerator": 1012,
+      "denominator": 25,
+      "canonical_source": "6628e24b45b30b59b79c3093d7aa6bb2efc15138",
+      "new_credit": 0
+    },
+    "index_baseline_check": "research index current: 96 directories",
+    "index_generator_blob": "3dc443f5f6b4144233ad2d437675d297c85325bf",
+    "parent_readme_preserved_bytes": 51857
+  },
+  "science_verification": {
+    "complete_current_author_and_distinct_reviewer": {
+      "result": "PASS",
+      "checks": {
+        "complete_car_annihilation": 36,
+        "complete_car_contact": 36,
+        "noncommuting_number_tangent": 1,
+        "full_pairing_nilpotency": 1,
+        "full_pairing_tangent_commutation": 1,
+        "complete_number_density_tangent": 1,
+        "complete_density_adjoint": 1,
+        "complete_density_derivative_adjoint": 1,
+        "four_spinor_unitarity": 1,
+        "four_spinor_reality": 1,
+        "electric_clifford_adjunction": 3,
+        "magnetic_clifford_adjunction": 3,
+        "complete_majorana_row_adjunction": 12,
+        "differentiated_majorana_row_adjunction": 12,
+        "complete_electric_derivative_coefficient": 36,
+        "complete_electric_multiplication_coefficient": 36,
+        "complete_magnetic_adjunction": 36,
+        "all_ordered_cubic_coefficients": 220,
+        "all_differentiated_ordered_cubic_coefficients": 220
+      },
+      "total_exact_identities": 658,
+      "canonical_modes": 6,
+      "retained_fock_states": 64,
+      "retained_spinor_outputs": 4,
+      "arithmetic": "exact Gaussian rational arithmetic in SymPy",
+      "scope": "Complete finite CAR source adjunction and ordered coefficients; not a physical gauge-integral or score calculation.",
+      "checker_sha256": "7b70fd8e7d4627e5bdbca5627366fe8f8c3dace908d769331fc41b1898b28f48",
+      "sympy_version": "1.14.0"
+    },
+    "coordinator_padding_command": "python -I -B verify_complete_temporal_source_padding.py --source-cache /workspace/scratch/e5a3ba5a48ac/temporal-intertwiner-next/source_cache --output /workspace/scratch/e5a3ba5a48ac/temporal-coordinator-padding-replay.json",
+    "coordinator_padding_replay": {
+      "status": "PASS",
+      "assertions": 471,
+      "arithmetic": "exact integer and rational matrix arithmetic",
+      "fixtures": "two full four-state parity-even transfers, all four source rows, linear and cubic odd marks",
+      "scope": "ordered operator algebra, entire Ward strip adjunction, and inward derivative estimate; no original interacting gauge quadrature or initial small Ward/full-current comparison",
+      "certificates": [
+        {
+          "fixture": 0,
+          "period": 36,
+          "inward_shift": 3,
+          "bound": "1/32"
+        },
+        {
+          "fixture": 0,
+          "period": 39,
+          "inward_shift": 3,
+          "bound": "1/32"
+        },
+        {
+          "fixture": 0,
+          "period": 48,
+          "inward_shift": 4,
+          "bound": "54/3125"
+        },
+        {
+          "fixture": 1,
+          "period": 36,
+          "inward_shift": 3,
+          "bound": "1/32"
+        },
+        {
+          "fixture": 1,
+          "period": 39,
+          "inward_shift": 3,
+          "bound": "1/32"
+        },
+        {
+          "fixture": 1,
+          "period": 48,
+          "inward_shift": 4,
+          "bound": "54/3125"
+        }
+      ],
+      "source_byte_audit": {
+        "performed": true,
+        "files": [
+          {
+            "cache_file": "source_transfer_theorem.md",
+            "git_blob": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+            "byte_count": 23939
+          },
+          {
+            "cache_file": "complete_current_transport_limit.md",
+            "git_blob": "3df23392760934406eace2455ef9a9f364cc95c5",
+            "byte_count": 7780
+          },
+          {
+            "cache_file": "negative_mass_source_plane_coercivity.md",
+            "git_blob": "2a8f3caa952f006a14ecb0e413dc485b4f856846",
+            "byte_count": 27843
+          },
+          {
+            "cache_file": "native_heavy_spin_residual.md",
+            "git_blob": "077fc4d3bf04a1b9ab7bdcd376d2a9c358a4ad36",
+            "byte_count": 9770
+          },
+          {
+            "cache_file": "full_ward_defect_adjoint.md",
+            "git_blob": "fe4608211f6a5f446ec334451e326bb1cb7d63e3",
+            "byte_count": 17087
+          },
+          {
+            "cache_file": "current_and_ward.md",
+            "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+            "byte_count": 17273
+          },
+          {
+            "cache_file": "polynomial_full_current_response.md",
+            "git_blob": "30eacc3a0a63b289689f6081e673376358205ea8",
+            "byte_count": 25730
+          },
+          {
+            "cache_file": "compact_mass_domain_and_current_positivity.md",
+            "git_blob": "593f72a6af25a2f269276baf11e03be727cd3e24",
+            "byte_count": 14376
+          }
+        ],
+        "byte_checks": 24
+      },
+      "checker_sha256": "64115910b5f45fc8fd7c6a50e607581ebbc259cb81eaaf37399b990488a9693d"
+    },
+    "coordinator_mixed_command": "python -I -B verify_complex_and_mixed_temporal_bounds.py --source-cache /workspace/scratch/e5a3ba5a48ac/thermal-relative-next/source_cache --output /workspace/scratch/e5a3ba5a48ac/temporal-coordinator-mixed-replay.json",
+    "coordinator_mixed_replay": {
+      "status": "PASS",
+      "assertions": 1200,
+      "arithmetic": "exact integer, rational and Gaussian-rational matrices; symbolic rational identities",
+      "scope": "complex and four-reader completion, frozen positive reader weights, full mixed forms, complete Ward halo corollary, same-cut spatial constants and placement; no interacting Haar quadrature or score claim",
+      "certificates": [
+        {
+          "fixture": 0,
+          "period": 36,
+          "entire_fock_dimension": 4,
+          "complete_spinor_rows": 4,
+          "complex_form_and_mixed_bounds": "PASS"
+        },
+        {
+          "fixture": 0,
+          "period": 39,
+          "entire_fock_dimension": 4,
+          "complete_spinor_rows": 4,
+          "complex_form_and_mixed_bounds": "PASS"
+        },
+        {
+          "fixture": 0,
+          "period": 48,
+          "entire_fock_dimension": 4,
+          "complete_spinor_rows": 4,
+          "complex_form_and_mixed_bounds": "PASS"
+        },
+        {
+          "fixture": 1,
+          "period": 36,
+          "entire_fock_dimension": 4,
+          "complete_spinor_rows": 4,
+          "complex_form_and_mixed_bounds": "PASS"
+        },
+        {
+          "fixture": 1,
+          "period": 39,
+          "entire_fock_dimension": 4,
+          "complete_spinor_rows": 4,
+          "complex_form_and_mixed_bounds": "PASS"
+        },
+        {
+          "fixture": 1,
+          "period": 48,
+          "entire_fock_dimension": 4,
+          "complete_spinor_rows": 4,
+          "complex_form_and_mixed_bounds": "PASS"
+        }
+      ],
+      "complex_diagnostic": {
+        "auxiliary_period": 36,
+        "full_fixture_dimension": 2,
+        "complete_spinor_rows": 4,
+        "single_complex_norm_ratio": "16",
+        "conjugate_completed_form": "contractive",
+        "scope": "logical diagnostic only; not the physical Wilson current"
+      },
+      "frozen_reader_diagnostic": {
+        "full_fixture_dimension": 2,
+        "complete_spinor_rows": 4,
+        "frozen_weight": "5 I + 4 gamma_0",
+        "exact_endpoint_ratio": "30198989/3355445",
+        "condition_number": "9",
+        "scope": "logical frozen-weight diagnostic; no claim that this weight equals the physical Ward slopes"
+      },
+      "source_byte_audit": {
+        "performed": true,
+        "sources": [
+          {
+            "file": "negative_mass_source_plane_coercivity.md",
+            "git_blob": "2a8f3caa952f006a14ecb0e413dc485b4f856846",
+            "byte_count": 27843
+          },
+          {
+            "file": "temporal_cut_comparison.md",
+            "git_blob": "af66bb4dc2bd281e9ed87ce5e9a7ea149e3300cf",
+            "byte_count": 6416
+          },
+          {
+            "file": "current_spatial_halo.md",
+            "git_blob": "a48be83f321cd66f2aaadc0e9e7e1bc5b2dfdd95",
+            "byte_count": 10028
+          },
+          {
+            "file": "source_transfer_theorem.md",
+            "git_blob": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+            "byte_count": 23939
+          },
+          {
+            "file": "native_heavy_spin_residual.md",
+            "git_blob": "077fc4d3bf04a1b9ab7bdcd376d2a9c358a4ad36",
+            "byte_count": 9770
+          },
+          {
+            "file": "full_ward_defect_adjoint.md",
+            "git_blob": "fe4608211f6a5f446ec334451e326bb1cb7d63e3",
+            "byte_count": 17087
+          },
+          {
+            "file": "reader_closed_current_gram.md",
+            "git_blob": "f1bfec2c8d7cfac1b7ce5e2afa662c71afab6465",
+            "byte_count": 21561
+          },
+          {
+            "file": "residual_gram_ward_orientation.md",
+            "git_blob": "a70cf20098b6fcba78c3d0688e1edb5530cc73e0",
+            "byte_count": 24203
+          }
+        ]
+      },
+      "checker_sha256": "2f525b192f7dcebaa2b2f6b3b191d255d9685c6002f9019e9dd8e358d210fe16"
+    },
+    "working_directory": "/workspace/scratch/e5a3ba5a48ac/temporal-publication-stage/n1/research/november_b08_ward_sign_20261202/temporal_source_transport",
+    "scope": "Exact finite algebra, source contracts and analytic scope. No interacting gauge quadrature or new Lean build."
+  },
+  "source_audit": {
+    "entries_verified": 24,
+    "unique_immutable_files": 16,
+    "records": [
+      {
+        "manifest": "complete_current_transport_source_manifest.json",
+        "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+        "commit": "7e9f165bab5eae628409d158ba6c9ec9f38cc2ce",
+        "repository_path": "n1/research/cliff40_20261126/15/b08_signal/determinant/sources/source_transfer_theorem.md",
+        "byte_count": 23939,
+        "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3",
+        "git_blob": "75324f1cb1179284b54652d2eb2dc8f16e2087a5"
+      },
+      {
+        "manifest": "complete_current_transport_source_manifest.json",
+        "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+        "commit": "7e9f165bab5eae628409d158ba6c9ec9f38cc2ce",
+        "repository_path": "n1/research/cliff40_20261126/15/b08_defect/strictness/full_ward_defect_adjoint.md",
+        "byte_count": 17087,
+        "sha256": "0a70368bc93f471edb4008fb0e7c5e5dc9ca6a91ecf35eff6c0e11fc9f5702e2",
+        "git_blob": "fe4608211f6a5f446ec334451e326bb1cb7d63e3"
+      },
+      {
+        "manifest": "complete_current_transport_source_manifest.json",
+        "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+        "commit": "7afea40e945d02113c0045ad58025cbc67d4ed1d",
+        "repository_path": "n1/research/november_b08_ward_sign_20261202/negative_mass_actual_current_moments.md",
+        "byte_count": 14587,
+        "sha256": "71c2ae46c96e708d7595d66c8ce3a7eb2b7d5eaccf724ad49bcfc77e57b7f9dc",
+        "git_blob": "d2f5ae701d9a543cf0525137374889a0ba318a21"
+      },
+      {
+        "manifest": "complete_current_transport_source_manifest.json",
+        "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+        "commit": "7afea40e945d02113c0045ad58025cbc67d4ed1d",
+        "repository_path": "n1/research/november_b08_ward_sign_20261202/negative_mass_source_plane_coercivity.md",
+        "byte_count": 27843,
+        "sha256": "73bd160ff6cbde07ca7561f9e8b87f20bdcd1562a4aa72e9f2838c39b721cb78",
+        "git_blob": "2a8f3caa952f006a14ecb0e413dc485b4f856846"
+      },
+      {
+        "manifest": "complete_current_transport_source_manifest.json",
+        "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+        "commit": "7e9f165bab5eae628409d158ba6c9ec9f38cc2ce",
+        "repository_path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+        "byte_count": 17273,
+        "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+        "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5"
+      },
+      {
+        "manifest": "complete_temporal_transport_sources.json",
+        "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+        "commit": "7e9f165bab5eae628409d158ba6c9ec9f38cc2ce",
+        "repository_path": "n1/research/cliff40_20261126/15/b08_signal/determinant/sources/source_transfer_theorem.md",
+        "byte_count": 23939,
+        "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3",
+        "git_blob": "75324f1cb1179284b54652d2eb2dc8f16e2087a5"
+      },
+      {
+        "manifest": "complete_temporal_transport_sources.json",
+        "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+        "commit": "7e9f165bab5eae628409d158ba6c9ec9f38cc2ce",
+        "repository_path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/complete_current_transport_limit.md",
+        "byte_count": 7780,
+        "sha256": "1a64d3f45b5a6dc43dcd849d8a3cbaca5693a6b6fa06dab8f3b9bf47097bf289",
+        "git_blob": "3df23392760934406eace2455ef9a9f364cc95c5"
+      },
+      {
+        "manifest": "complete_temporal_transport_sources.json",
+        "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+        "commit": "7afea40e945d02113c0045ad58025cbc67d4ed1d",
+        "repository_path": "n1/research/november_b08_ward_sign_20261202/negative_mass_source_plane_coercivity.md",
+        "byte_count": 27843,
+        "sha256": "73bd160ff6cbde07ca7561f9e8b87f20bdcd1562a4aa72e9f2838c39b721cb78",
+        "git_blob": "2a8f3caa952f006a14ecb0e413dc485b4f856846"
+      },
+      {
+        "manifest": "complete_temporal_transport_sources.json",
+        "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+        "commit": "7afea40e945d02113c0045ad58025cbc67d4ed1d",
+        "repository_path": "n1/research/november_b08_ward_sign_20261202/native_heavy_spin_residual.md",
+        "byte_count": 9770,
+        "sha256": "e5ababf889f232faa564e4fd1f751ba291e18ecc1bb4d249c527584b49310bbf",
+        "git_blob": "077fc4d3bf04a1b9ab7bdcd376d2a9c358a4ad36"
+      },
+      {
+        "manifest": "complete_temporal_transport_sources.json",
+        "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+        "commit": "7e9f165bab5eae628409d158ba6c9ec9f38cc2ce",
+        "repository_path": "n1/research/cliff40_20261126/15/b08_defect/strictness/full_ward_defect_adjoint.md",
+        "byte_count": 17087,
+        "sha256": "0a70368bc93f471edb4008fb0e7c5e5dc9ca6a91ecf35eff6c0e11fc9f5702e2",
+        "git_blob": "fe4608211f6a5f446ec334451e326bb1cb7d63e3"
+      },
+      {
+        "manifest": "complete_temporal_transport_sources.json",
+        "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+        "commit": "7e9f165bab5eae628409d158ba6c9ec9f38cc2ce",
+        "repository_path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+        "byte_count": 17273,
+        "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+        "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5"
+      },
+      {
+        "manifest": "complete_temporal_transport_sources.json",
+        "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+        "commit": "7e9f165bab5eae628409d158ba6c9ec9f38cc2ce",
+        "repository_path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/sources/polynomial_full_current_response.md",
+        "byte_count": 25730,
+        "sha256": "acd1864c37695048a1fb5bde78cb8810b98f31a8a1c46aa3d080da81a05feb60",
+        "git_blob": "30eacc3a0a63b289689f6081e673376358205ea8"
+      },
+      {
+        "manifest": "complete_temporal_transport_sources.json",
+        "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+        "commit": "7afea40e945d02113c0045ad58025cbc67d4ed1d",
+        "repository_path": "n1/research/november_b08_ward_sign_20261202/compact_mass_domain_and_current_positivity.md",
+        "byte_count": 14376,
+        "sha256": "03c90418d76b9bebbf4d306e64b33ed5cb1538ece6059f6df0521ae9fc538b3f",
+        "git_blob": "593f72a6af25a2f269276baf11e03be727cd3e24"
+      },
+      {
+        "manifest": "complex_mixed_temporal_source_manifest.json",
+        "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+        "commit": "7afea40e945d02113c0045ad58025cbc67d4ed1d",
+        "repository_path": "n1/research/november_b08_ward_sign_20261202/negative_mass_source_plane_coercivity.md",
+        "byte_count": 27843,
+        "sha256": "73bd160ff6cbde07ca7561f9e8b87f20bdcd1562a4aa72e9f2838c39b721cb78",
+        "git_blob": "2a8f3caa952f006a14ecb0e413dc485b4f856846"
+      },
+      {
+        "manifest": "complex_mixed_temporal_source_manifest.json",
+        "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+        "commit": "7afea40e945d02113c0045ad58025cbc67d4ed1d",
+        "repository_path": "n1/research/november_b08_ward_sign_20261202/current_normalized_heavy_halo/geometry/temporal_cut_comparison.md",
+        "byte_count": 6416,
+        "sha256": "725bdeabaca4e09583f0d02a068a6d9dd74b3dfa8deba8a5106e43abdc9dfc62",
+        "git_blob": "af66bb4dc2bd281e9ed87ce5e9a7ea149e3300cf"
+      },
+      {
+        "manifest": "complex_mixed_temporal_source_manifest.json",
+        "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+        "commit": "7afea40e945d02113c0045ad58025cbc67d4ed1d",
+        "repository_path": "n1/research/november_b08_ward_sign_20261202/current_normalized_heavy_halo/geometry/current_spatial_halo.md",
+        "byte_count": 10028,
+        "sha256": "6b10dc21894fee0501d49fe12d1582b9e43b0bfc887f2d8c299dfc28cb722418",
+        "git_blob": "a48be83f321cd66f2aaadc0e9e7e1bc5b2dfdd95"
+      },
+      {
+        "manifest": "complex_mixed_temporal_source_manifest.json",
+        "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+        "commit": "7e9f165bab5eae628409d158ba6c9ec9f38cc2ce",
+        "repository_path": "n1/research/cliff40_20261126/15/b08_signal/determinant/sources/source_transfer_theorem.md",
+        "byte_count": 23939,
+        "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3",
+        "git_blob": "75324f1cb1179284b54652d2eb2dc8f16e2087a5"
+      },
+      {
+        "manifest": "complex_mixed_temporal_source_manifest.json",
+        "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+        "commit": "7afea40e945d02113c0045ad58025cbc67d4ed1d",
+        "repository_path": "n1/research/november_b08_ward_sign_20261202/native_heavy_spin_residual.md",
+        "byte_count": 9770,
+        "sha256": "e5ababf889f232faa564e4fd1f751ba291e18ecc1bb4d249c527584b49310bbf",
+        "git_blob": "077fc4d3bf04a1b9ab7bdcd376d2a9c358a4ad36"
+      },
+      {
+        "manifest": "complex_mixed_temporal_source_manifest.json",
+        "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+        "commit": "7e9f165bab5eae628409d158ba6c9ec9f38cc2ce",
+        "repository_path": "n1/research/cliff40_20261126/15/b08_defect/strictness/full_ward_defect_adjoint.md",
+        "byte_count": 17087,
+        "sha256": "0a70368bc93f471edb4008fb0e7c5e5dc9ca6a91ecf35eff6c0e11fc9f5702e2",
+        "git_blob": "fe4608211f6a5f446ec334451e326bb1cb7d63e3"
+      },
+      {
+        "manifest": "complex_mixed_temporal_source_manifest.json",
+        "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+        "commit": "e29f4c008f45ef84958ac43ecf7689e26127646a",
+        "repository_path": "n1/research/november_b08_ward_sign_20261202/gram_changed_source_20261202/reader_closed_current_gram.md",
+        "byte_count": 21561,
+        "sha256": "15341ef2337a9ee6c63bb5fd2454e671ff6b795e7be9beed009d56357a7df6ea",
+        "git_blob": "f1bfec2c8d7cfac1b7ce5e2afa662c71afab6465"
+      },
+      {
+        "manifest": "complex_mixed_temporal_source_manifest.json",
+        "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+        "commit": "e29f4c008f45ef84958ac43ecf7689e26127646a",
+        "repository_path": "n1/research/november_b08_ward_sign_20261202/gram_changed_source_20261202/residual_gram_ward_orientation.md",
+        "byte_count": 24203,
+        "sha256": "196e0bdb53474ee1398dc2d31a853cb6ba247496eaa8f939a75c3cbbb2bb8009",
+        "git_blob": "a70cf20098b6fcba78c3d0688e1edb5530cc73e0"
+      },
+      {
+        "manifest": "november_source_contracts.json",
+        "repository": "yang-mills-group/OpenAI-QCD-20261104",
+        "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+        "repository_path": "proof/YM/Massive/Finite/Core.lean",
+        "byte_count": 3884,
+        "sha256": "62406729f75140b590fc0df4607e7a727d399faf8c241cb9813ff93731fa8c26",
+        "git_blob": "5d7023d99f5dd9d7de4e99da376785561095154a"
+      },
+      {
+        "manifest": "november_source_contracts.json",
+        "repository": "yang-mills-group/OpenAI-chiral-20261115",
+        "commit": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+        "repository_path": "YM/CF/Reflect/Cone.lean",
+        "byte_count": 6616,
+        "sha256": "3172391ff8c5a4ceaac6f81c3c789de1f8b774199d20d17f561b56a3be9a525d",
+        "git_blob": "618a520c69521a266bde53acdafdab3b6a68c11e"
+      },
+      {
+        "manifest": "november_source_contracts.json",
+        "repository": "yang-mills-group/OpenAI-QCD-20261104",
+        "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+        "repository_path": "proof/YM/Massive/Target/Calibration.lean",
+        "byte_count": 10039,
+        "sha256": "847cf32f30bbff346e5a2209d9ec85651006b9247ced9f709e3795ffce2364d7",
+        "git_blob": "8302b0a7d1e41c3c48877bc86c54815501490b69"
+      }
+    ]
+  },
+  "frozen_reviewed_bindings_verified": {
+    "README.md": "798cee2550eea3ebb24ba8e5d8847349dec0d31b173b978b4143e50e8ddd87ae",
+    "complete_current_forward_transport.md": "476e326de9faf156329c4c9271b1c3309ce4eb85507eb04f39068ede4def8a0e",
+    "complete_temporal_source_padding.md": "cc7ffe85255af8f72c1a5b79f1cf9f0474091a92c8bb70a34842d43f33e963de",
+    "complete_ward_temporal_transport.md": "4d0fae122d3e0e4be74ec06da74cc62d755c6bdb12f4e53af3ef6ca6bf318dbc",
+    "complex_and_mixed_temporal_bounds.md": "42ecc6b535b6f7171c0b38ef321987cc434db51247c6245ce39837445ef9740e",
+    "verify_full_current_adjunction.py": "7b70fd8e7d4627e5bdbca5627366fe8f8c3dace908d769331fc41b1898b28f48",
+    "verify_complete_temporal_source_padding.py": "64115910b5f45fc8fd7c6a50e607581ebbc259cb81eaaf37399b990488a9693d",
+    "verify_complex_and_mixed_temporal_bounds.py": "2f525b192f7dcebaa2b2f6b3b191d255d9685c6002f9019e9dd8e358d210fe16",
+    "independent_current_and_mixed_transport_review.md": "64d3e1e90f35ac9c65908ebbb0aff9131b1026430da7e91920a36f18e1445585",
+    "independent_temporal_transport_review.md": "65d2045423145515ab61a5505f756c149ac924fe9abe8b15235b943fb71de511",
+    "independent_temporal_padding_review.md": "84f9f705dc63aaa2de3559d96aec9db39b0e3688ff19c7c0661c820b663546ac"
+  },
+  "prospective_tree_scope": {
+    "new_files": 26,
+    "changed_existing_files": [
+      "n1/research/november_b08_ward_sign_20261202/README.md",
+      "n1/research/INDEX.md"
+    ],
+    "deleted_files": 0,
+    "parent_leaves_required_unchanged": 2984,
+    "concurrent_added_files_required_unchanged": [
+      {
+        "path": "n1/research/november_b08_ward_sign_20261202/gram_changed_source_20261202/changed_source_gram_readout_independent_review.md",
+        "sha": "c8ea582e5782ef7f2f1b59a5f37299145c4a0e05"
+      },
+      {
+        "path": "n1/research/november_b08_ward_sign_20261202/gram_changed_source_20261202/integration_receipt.json",
+        "sha": "83fcec6f3262eaeae407bd0d27e0652a8b25ed0a"
+      },
+      {
+        "path": "n1/research/november_b08_ward_sign_20261202/gram_changed_source_20261202/reader_closed_current_gram.md",
+        "sha": "f1bfec2c8d7cfac1b7ce5e2afa662c71afab6465"
+      },
+      {
+        "path": "n1/research/november_b08_ward_sign_20261202/gram_changed_source_20261202/reader_closed_current_gram_independent_review.md",
+        "sha": "9de50bf102f571963a1b51bc072407e9b7fea450"
+      },
+      {
+        "path": "n1/research/november_b08_ward_sign_20261202/gram_changed_source_20261202/reader_closed_current_receipt.json",
+        "sha": "7716da5a9a9990ab0903b3b71096cfe1a0f3cfc0"
+      },
+      {
+        "path": "n1/research/november_b08_ward_sign_20261202/gram_changed_source_20261202/reader_closed_current_sources.json",
+        "sha": "e92fe408d51f995d13229025b6f0a39b91f6675e"
+      },
+      {
+        "path": "n1/research/november_b08_ward_sign_20261202/gram_changed_source_20261202/residual_gram_ward_manifest.json",
+        "sha": "7ccaac34da390be1d52b5e19d5fe62696824ef7d"
+      },
+      {
+        "path": "n1/research/november_b08_ward_sign_20261202/gram_changed_source_20261202/residual_gram_ward_orientation.md",
+        "sha": "a70cf20098b6fcba78c3d0688e1edb5530cc73e0"
+      },
+      {
+        "path": "n1/research/november_b08_ward_sign_20261202/gram_changed_source_20261202/residual_gram_ward_receipt.json",
+        "sha": "4f2e28115f56458ecdba167d340a510ad940c838"
+      },
+      {
+        "path": "n1/research/november_b08_ward_sign_20261202/gram_changed_source_20261202/residual_gram_ward_sources.json",
+        "sha": "833f639082386abc4d002e1e189245724b30114e"
+      },
+      {
+        "path": "n1/research/november_b08_ward_sign_20261202/gram_changed_source_20261202/verify_reader_closed_current_gram.py",
+        "sha": "049cb056428aa7e5db88523e4470b6c4ecd602e7"
+      },
+      {
+        "path": "n1/research/november_b08_ward_sign_20261202/gram_changed_source_20261202/verify_residual_gram_ward_orientation.py",
+        "sha": "50eeeb297d00b0d09904726f7538375beb7f3ab6"
+      },
+      {
+        "path": "n1/research/november_b08_ward_sign_20261202/temporal_projected_flat_toron_negative_cone.md",
+        "sha": "5222e0a5f1cfa026d2a45dc303aa5cb5aab11f58"
+      },
+      {
+        "path": "n1/research/november_b08_ward_sign_20261202/temporal_projected_flat_toron_negative_cone_review.md",
+        "sha": "7d6e24be0baa142c2c20b67b95676e85b210b80b"
+      },
+      {
+        "path": "n1/research/november_b08_ward_sign_20261202/temporal_projected_flat_toron_negative_cone_review_receipt.json",
+        "sha": "ec1523f8565963459e701a09bae1bd2e774b43a1"
+      },
+      {
+        "path": "n1/research/november_b08_ward_sign_20261202/toron_artifact_hash_receipt.json",
+        "sha": "005c1208a3d4f8864094f15fda6ef2ebb7555cd6"
+      },
+      {
+        "path": "n1/research/november_b08_ward_sign_20261202/toron_cone_publication_validation.json",
+        "sha": "066113f287e737173b44e07837bd3ec429110a72"
+      },
+      {
+        "path": "n1/research/november_b08_ward_sign_20261202/toron_independent_replay.json",
+        "sha": "648c36d5037ca40270532def3104be8628c41ee2"
+      },
+      {
+        "path": "n1/research/november_b08_ward_sign_20261202/toron_positive_complement_receipt.json",
+        "sha": "5f52351b91a997661e9167a8ad339c92a2c804d6"
+      },
+      {
+        "path": "n1/research/november_b08_ward_sign_20261202/toron_source_pin_manifest.json",
+        "sha": "5c317a4d7abd9d311c4a8486a7a4f8df8d853b09"
+      },
+      {
+        "path": "n1/research/november_b08_ward_sign_20261202/verify_toron_positive_complement.py",
+        "sha": "3f37dde3c954f32af1d5f08fe477cabf198d80d6"
+      }
+    ]
+  },
+  "protected_scoring_pins": [
+    {
+      "path": "coordination/assessment.json",
+      "sha": "e28fe3f28260cc4fa3f0dbc7969bb96ac854e729",
+      "mode": "100644"
+    },
+    {
+      "path": "coordination/project.json",
+      "sha": "ef938e276e674dd5ed3f4724149c9bc0886ecc38",
+      "mode": "100644"
+    },
+    {
+      "path": "coordination/tasks.json",
+      "sha": "f1e6f76afe069b4ea84b67c7a26477c0a729aefc",
+      "mode": "100644"
+    },
+    {
+      "path": "n1/milestones/README.md",
+      "sha": "583117085ef38910345c8d7e402803b261f6cab6",
+      "mode": "100644"
+    },
+    {
+      "path": "n1/milestones/assessment.json",
+      "sha": "e28fe3f28260cc4fa3f0dbc7969bb96ac854e729",
+      "mode": "100644"
+    },
+    {
+      "path": "n1/milestones/catalog.md",
+      "sha": "d2a6927ba4f102cfe3b3c1ca5ecd786b27b08886",
+      "mode": "100644"
+    },
+    {
+      "path": "n1/milestones/connected36_integrity_certificate.json",
+      "sha": "592beb12124fe7d602a2a981e83f3e84f7e79498",
+      "mode": "100644"
+    },
+    {
+      "path": "n1/milestones/connected38_integrity_certificate.json",
+      "sha": "c9fb475f2ddb848f3548f9fa82b4c9a3101bfb54",
+      "mode": "100644"
+    },
+    {
+      "path": "n1/milestones/connected38_ledger_review.md",
+      "sha": "b8c8a7310949d71703efcc9bfa37f495ff301ee9",
+      "mode": "100644"
+    },
+    {
+      "path": "n1/milestones/connected40_integrity_certificate.json",
+      "sha": "4bcf32bda447b4f109f7a145882f1e1c80da9a02",
+      "mode": "100644"
+    },
+    {
+      "path": "n1/milestones/connected40_ledger_review.md",
+      "sha": "bed07a08caedf6b7a9958c030f95225780b7589d",
+      "mode": "100644"
+    },
+    {
+      "path": "n1/milestones/connected40_upstream_integration.json",
+      "sha": "6f223a934e2d8d29dd509bcdf7167f10d1a5503d",
+      "mode": "100644"
+    },
+    {
+      "path": "n1/milestones/connected40_upstream_review.md",
+      "sha": "29bd09dad48af1eb741c71e0e389a482501912b0",
+      "mode": "100644"
+    },
+    {
+      "path": "n1/milestones/exploration_rubric/INTEGRATION.md",
+      "sha": "6a9213d140996e0de8046320935aa227a66d710b",
+      "mode": "100644"
+    },
+    {
+      "path": "n1/milestones/exploration_rubric/README.md",
+      "sha": "84886349d7ac7e267ab22fe5a2d410541cdd9bfc",
+      "mode": "100644"
+    },
+    {
+      "path": "n1/milestones/exploration_rubric/check_receipt.py",
+      "sha": "fba9e6619d7f1807e9a9d8370c5f377fb5c66906",
+      "mode": "100644"
+    },
+    {
+      "path": "n1/milestones/exploration_rubric/example.json",
+      "sha": "cd980c8fb50447bc7b41b6fe3c7283d51a7d6dff",
+      "mode": "100644"
+    },
+    {
+      "path": "n1/milestones/exploration_rubric/test_check_receipt.py",
+      "sha": "3b922a51d216a5fdc27ce7b1f0aac476a5ef6426",
+      "mode": "100644"
+    },
+    {
+      "path": "n1/milestones/ledger.json",
+      "sha": "e4de9bd123cb27b6aa89fdc5f597a5df0b913d74",
+      "mode": "100644"
+    },
+    {
+      "path": "n1/milestones/manage.py",
+      "sha": "cc41678f81f75af08e8f921c6f98e110260cda5e",
+      "mode": "100644"
+    },
+    {
+      "path": "n1/milestones/obstructions.md",
+      "sha": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+      "mode": "100644"
+    },
+    {
+      "path": "n1/milestones/revisions.md",
+      "sha": "9bc4ce23d62048f1a7bc4653965ecc346aab5555",
+      "mode": "100644"
+    },
+    {
+      "path": "n1/milestones/scope_audit.md",
+      "sha": "120f23f7ca2931b0760c97fbe806e1658027b04b",
+      "mode": "100644"
+    },
+    {
+      "path": "n1/milestones/stage35_followup_integrity_certificate.json",
+      "sha": "1be691f8885d4e2bf96fc2eff8060d9158f633cf",
+      "mode": "100644"
+    },
+    {
+      "path": "n1/milestones/stage35_integrity_certificate.json",
+      "sha": "04d24360b643558effd6791860d643ce7ec26fe5",
+      "mode": "100644"
+    },
+    {
+      "path": "n1/milestones/stage40_integrity_certificate.json",
+      "sha": "eeed72d255ccb750db55b7b9c7f94e730fc2a956",
+      "mode": "100644"
+    },
+    {
+      "path": "n1/milestones/stage40_joining_integrity_certificate.json",
+      "sha": "91356a171095d1724b0be496c54b87b8b65e5373",
+      "mode": "100644"
+    },
+    {
+      "path": "n1/milestones/stage40_locality_integrity_certificate.json",
+      "sha": "a8f6e0e9fe0bfba98f28c64589bb2599d44d7e65",
+      "mode": "100644"
+    },
+    {
+      "path": "n1/milestones/stage40_locality_ledger_review.md",
+      "sha": "4a87ee80fc959047ccea9a84f6b32c2baf36f9cd",
+      "mode": "100644"
+    },
+    {
+      "path": "n1/milestones/workflow.md",
+      "sha": "3f735d72c96156543597a3ac50c9511bd0bf2d4c",
+      "mode": "100644"
+    }
+  ],
+  "index": {
+    "method": "Original generator in an explicitly synthetic Git-tree file-count and published-heading fixture. Baseline reproduced the parent index exactly. This is not a full checkout or a scientific test.",
+    "baseline_check": "research index current: 96 directories",
+    "generated_stdout": "wrote n1/research/INDEX.md 96 directories\n",
+    "check_stdout": "research index current: 96 directories\n",
+    "changed_row": "| [`n1/research/november_b08_ward_sign_20261202`](november_b08_ward_sign_20261202) | 176 | B08: physical-clock Ward localization and the remaining negative-face sign estimate |  |",
+    "new_index": {
+      "byte_count": 15573,
+      "sha256": "107d42e25cf46ffb37d813e512b2525bb553bb9253b591d9023256f8aa32219e",
+      "git_blob": "bd93651746e599ebd62c5f906edaff64ad1d24d1"
+    }
+  },
+  "local_links_checked": [
+    {
+      "from": "README.md",
+      "target": "complete_current_forward_transport.md"
+    },
+    {
+      "from": "README.md",
+      "target": "complete_ward_temporal_transport.md"
+    },
+    {
+      "from": "README.md",
+      "target": "complete_temporal_source_padding.md"
+    },
+    {
+      "from": "README.md",
+      "target": "complex_and_mixed_temporal_bounds.md"
+    },
+    {
+      "from": "README.md",
+      "target": "november_source_contracts.json"
+    }
+  ],
+  "files": {
+    "README.md": {
+      "byte_count": 9512,
+      "sha256": "798cee2550eea3ebb24ba8e5d8847349dec0d31b173b978b4143e50e8ddd87ae",
+      "git_blob": "d3d992317839e95135f058eb68ba8c838ded9a82"
+    },
+    "complete_current_adjunction_execution_receipt.json": {
+      "byte_count": 1260,
+      "sha256": "d675eadbef6c7f49ae8b32ce21b9308390e94b2891436fdb42d7f0e7d29096c5",
+      "git_blob": "63044557ea00fbad7a287438a6384588b9913f36"
+    },
+    "complete_current_forward_transport.md": {
+      "byte_count": 12351,
+      "sha256": "476e326de9faf156329c4c9271b1c3309ce4eb85507eb04f39068ede4def8a0e",
+      "git_blob": "db5fceb202180f44ab7221b14c61b6f24701935d"
+    },
+    "complete_current_transport_source_manifest.json": {
+      "byte_count": 2970,
+      "sha256": "0a9e87383a1820390185271ff726305e3064a608cd288bc499eccbd25f5e3347",
+      "git_blob": "20dab8b77c7743771dc83390372083c039424878"
+    },
+    "complete_temporal_source_padding.md": {
+      "byte_count": 12712,
+      "sha256": "cc7ffe85255af8f72c1a5b79f1cf9f0474091a92c8bb70a34842d43f33e963de",
+      "git_blob": "2b3bf8e1fd7f76de3ce943b79bc8701c1b3b79d4"
+    },
+    "complete_temporal_source_padding_receipt.json": {
+      "byte_count": 2554,
+      "sha256": "c9b1f62f24ad737a34dca40f51f0c5463c534084a36af0e3b95969e6f91ba689",
+      "git_blob": "9b3e5e424515387a51c94ea43c9696150ac5199a"
+    },
+    "complete_temporal_transport_sources.json": {
+      "byte_count": 3441,
+      "sha256": "b37d53adae313ec3fd6a967f908ad694aa6814239966f1e8ede23dda95c5eaeb",
+      "git_blob": "d1072cd8bae771cddd20dc7aa0944504c084569b"
+    },
+    "complete_ward_temporal_transport.md": {
+      "byte_count": 10063,
+      "sha256": "4d0fae122d3e0e4be74ec06da74cc62d755c6bdb12f4e53af3ef6ca6bf318dbc",
+      "git_blob": "aaa256b08597b5249005cab829c1ef9b9b65800e"
+    },
+    "complex_and_mixed_temporal_bounds.md": {
+      "byte_count": 19766,
+      "sha256": "42ecc6b535b6f7171c0b38ef321987cc434db51247c6245ce39837445ef9740e",
+      "git_blob": "a117a248ed7035d73b846acc27607a78eef6a91b"
+    },
+    "complex_and_mixed_temporal_bounds_receipt.json": {
+      "byte_count": 3419,
+      "sha256": "2116688679d406fb42e6bbe063e218343654820b566708acfb5e42a2e36edcf8",
+      "git_blob": "558657c399db736fcb3de3c70adffed123a35959"
+    },
+    "complex_mixed_temporal_source_manifest.json": {
+      "byte_count": 6080,
+      "sha256": "8bb229aa3f390dd4af2c1ad703f2f354531a751ad58888709eafc220eb4e687c",
+      "git_blob": "60d8611ea010a894895adc0f0dc55db088afd5c5"
+    },
+    "coordinator_review.md": {
+      "byte_count": 7961,
+      "sha256": "8f9671f02828ffa638f65c4827988f41c6664967d8a968c351cb20bb1a0c05bc",
+      "git_blob": "9e7d86ec99219b763f6ac4d7b0236a90d754fadd"
+    },
+    "corrected_padding_independent_replay.json": {
+      "byte_count": 2554,
+      "sha256": "c9b1f62f24ad737a34dca40f51f0c5463c534084a36af0e3b95969e6f91ba689",
+      "git_blob": "9b3e5e424515387a51c94ea43c9696150ac5199a"
+    },
+    "independent_complex_and_mixed_replay.json": {
+      "byte_count": 3419,
+      "sha256": "2116688679d406fb42e6bbe063e218343654820b566708acfb5e42a2e36edcf8",
+      "git_blob": "558657c399db736fcb3de3c70adffed123a35959"
+    },
+    "independent_complex_mixed_replay.json": {
+      "byte_count": 3419,
+      "sha256": "2116688679d406fb42e6bbe063e218343654820b566708acfb5e42a2e36edcf8",
+      "git_blob": "558657c399db736fcb3de3c70adffed123a35959"
+    },
+    "independent_current_and_mixed_transport_review.md": {
+      "byte_count": 8004,
+      "sha256": "64d3e1e90f35ac9c65908ebbb0aff9131b1026430da7e91920a36f18e1445585",
+      "git_blob": "0e8e78e969b0ca645f26c7ff28634da1dd2fc7ce"
+    },
+    "independent_current_and_mixed_transport_review_receipt.json": {
+      "byte_count": 2166,
+      "sha256": "0f2b5e452d837917564a8235615e1de3e629e4530ddbec7272edca483c3d89c8",
+      "git_blob": "51ca9b240c0a12bd2f5875975456f1d268a4d9b1"
+    },
+    "independent_full_current_adjunction_replay.json": {
+      "byte_count": 1260,
+      "sha256": "d675eadbef6c7f49ae8b32ce21b9308390e94b2891436fdb42d7f0e7d29096c5",
+      "git_blob": "63044557ea00fbad7a287438a6384588b9913f36"
+    },
+    "independent_temporal_padding_replay.json": {
+      "byte_count": 2554,
+      "sha256": "c9b1f62f24ad737a34dca40f51f0c5463c534084a36af0e3b95969e6f91ba689",
+      "git_blob": "9b3e5e424515387a51c94ea43c9696150ac5199a"
+    },
+    "independent_temporal_padding_review.md": {
+      "byte_count": 5710,
+      "sha256": "84f9f705dc63aaa2de3559d96aec9db39b0e3688ff19c7c0661c820b663546ac",
+      "git_blob": "1a193f4e312236ec27aadbead0c7cbf7ab819942"
+    },
+    "independent_temporal_transport_review.md": {
+      "byte_count": 10144,
+      "sha256": "65d2045423145515ab61a5505f756c149ac924fe9abe8b15235b943fb71de511",
+      "git_blob": "17bbe7a88511dea8fc785349a3bf48b0bae9c80a"
+    },
+    "november_source_contracts.json": {
+      "byte_count": 1269,
+      "sha256": "9a883acac023f2cf66dbb787e467dfe354dd56a0fecb68275a25a44aee5df1c7",
+      "git_blob": "876690210f77ff802b50ef4e1818287ebbc9ff40"
+    },
+    "verify_complete_temporal_source_padding.py": {
+      "byte_count": 12296,
+      "sha256": "64115910b5f45fc8fd7c6a50e607581ebbc259cb81eaaf37399b990488a9693d",
+      "git_blob": "c85e1fea5a75408285a46bc1834ea556be3d3a8b"
+    },
+    "verify_complex_and_mixed_temporal_bounds.py": {
+      "byte_count": 27276,
+      "sha256": "2f525b192f7dcebaa2b2f6b3b191d255d9685c6002f9019e9dd8e358d210fe16",
+      "git_blob": "66211f94ce90e9263a89d5dd3bb7622a610789ce"
+    },
+    "verify_full_current_adjunction.py": {
+      "byte_count": 10103,
+      "sha256": "7b70fd8e7d4627e5bdbca5627366fe8f8c3dace908d769331fc41b1898b28f48",
+      "git_blob": "2292e2e544c2e38eb4d817ac113fd3c3f361e518"
+    }
+  },
+  "parent_readme_existing_prefix_preserved_bytes": 51857,
+  "appended_parent_readme": {
+    "byte_count": 54260,
+    "sha256": "fd8c6d8e90f6ade8bfcc392439f0fd3478a7cc4778e13d24d319c873c3a5d672",
+    "git_blob": "2ce4329bc00022ce8e4695c7c34a051218c85cfc"
+  },
+  "score": {
+    "numerator": 1012,
+    "denominator": 25,
+    "new_credit": 0
+  },
+  "coordinator_distinct_review": {
+    "reviewer": "OpenAI ChatGPT, GPT-6 Astra Pro, /root/temporal_actual_test",
+    "human_operator": "Li Botao",
+    "file": "coordinator_review.md",
+    "sha256": "8f9671f02828ffa638f65c4827988f41c6664967d8a968c351cb20bb1a0c05bc",
+    "result": "Accepted for the narrow mathematical integration check.",
+    "scope": "Verified the exact midpoint identity, the resulting failure of the recomputed strict slope premise there, and the original-clock/frozen-reader and unchanged-score limits. No new scientific tests were required."
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "status": "PASS",
+  "assertions": 471,
+  "arithmetic": "exact integer and rational matrix arithmetic",
+  "fixtures": "two full four-state parity-even transfers, all four source rows, linear and cubic odd marks",
+  "scope": "ordered operator algebra, entire Ward strip adjunction, and inward derivative estimate; no original interacting gauge quadrature or initial small Ward/full-current comparison",
+  "certificates": [
+    {
+      "fixture": 0,
+      "period": 36,
+      "inward_shift": 3,
+      "bound": "1/32"
+    },
+    {
+      "fixture": 0,
+      "period": 39,
+      "inward_shift": 3,
+      "bound": "1/32"
+    },
+    {
+      "fixture": 0,
+      "period": 48,
+      "inward_shift": 4,
+      "bound": "54/3125"
+    },
+    {
+      "fixture": 1,
+      "period": 36,
+      "inward_shift": 3,
+      "bound": "1/32"
+    },
+    {
+      "fixture": 1,
+      "period": 39,
+      "inward_shift": 3,
+      "bound": "1/32"
+    },
+    {
+      "fixture": 1,
+      "period": 48,
+      "inward_shift": 4,
+      "bound": "54/3125"
+    }
+  ],
+  "source_byte_audit": {
+    "performed": true,
+    "files": [
+      {
+        "cache_file": "source_transfer_theorem.md",
+        "git_blob": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+        "byte_count": 23939
+      },
+      {
+        "cache_file": "complete_current_transport_limit.md",
+        "git_blob": "3df23392760934406eace2455ef9a9f364cc95c5",
+        "byte_count": 7780
+      },
+      {
+        "cache_file": "negative_mass_source_plane_coercivity.md",
+        "git_blob": "2a8f3caa952f006a14ecb0e413dc485b4f856846",
+        "byte_count": 27843
+      },
+      {
+        "cache_file": "native_heavy_spin_residual.md",
+        "git_blob": "077fc4d3bf04a1b9ab7bdcd376d2a9c358a4ad36",
+        "byte_count": 9770
+      },
+      {
+        "cache_file": "full_ward_defect_adjoint.md",
+        "git_blob": "fe4608211f6a5f446ec334451e326bb1cb7d63e3",
+        "byte_count": 17087
+      },
+      {
+        "cache_file": "current_and_ward.md",
+        "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+        "byte_count": 17273
+      },
+      {
+        "cache_file": "polynomial_full_current_response.md",
+        "git_blob": "30eacc3a0a63b289689f6081e673376358205ea8",
+        "byte_count": 25730
+      },
+      {
+        "cache_file": "compact_mass_domain_and_current_positivity.md",
+        "git_blob": "593f72a6af25a2f269276baf11e03be727cd3e24",
+        "byte_count": 14376
+      }
+    ],
+    "byte_checks": 24
+  },
+  "checker_sha256": "64115910b5f45fc8fd7c6a50e607581ebbc259cb81eaaf37399b990488a9693d"
+}

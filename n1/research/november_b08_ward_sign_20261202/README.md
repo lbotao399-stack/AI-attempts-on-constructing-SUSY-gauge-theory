@@ -975,3 +975,55 @@ criterion changes. The required original integrated sign
 `P_N(-1/2,4 log N)<0` at every admitted cutoff is still unproved. No
 unrestricted interacting gauge quadrature or new Lean verification was
 performed.
+
+
+## Complete temporal transport with the original current denominator
+
+Continuation from scientific input `7afea40e945d02113c0045ad58025cbc67d4ed1d`,
+retaining the concurrent toron and four-reader updates through
+`e29f4c008f45ef84958ac43ecf7689e26127646a`. Human operator: Li Botao.
+Derivations and distinct internal AI reviews: OpenAI ChatGPT, GPT-6 Astra Pro.
+
+The [complete temporal source calculation](temporal_source_transport/README.md)
+proves one-sided contraction of the whole original current and of the
+complete Ward defect, including its point-split cubic, differentiated
+density, contacts and cross terms. At `t=N/3`, `m=-1/2`, `beta=4 log N`,
+the entire four-step Ward source satisfies
+
+\[
+\frac{\sum_a\|T^{(t-4)/2+k}T_{B_{0,a}}^{(4)}
+                   T^{(N-t-4)/2-k}\|_2^2}{N^3Z_Nc_2(t)}
+\le
+\frac{\sum_a\|T^{(t-4)/2}T_{B_{0,a}}^{(4)}
+                   T^{(N-t-4)/2}\|_2^2}{N^3Z_Nc_2(t)},
+\qquad0\le k\le N/6.
+\]
+
+Thus inward motion preserves any established bound relative to the
+unchanged original current. The printed full Ward strip theorem's mass
+hypotheses are checked directly on `m>-1`. The full centered derivative,
+with its original commutator sign and both cross terms, additionally obeys
+
+\[
+\frac{\sum_a\|T^{(t+2k-4)/2}T_{\partial_0^c\chi_a}^{(4)}
+              T^{(N-t-2k-4)/2}\|_2^2}{N^3Z_Nc_2(t)}
+\le\frac{2}{k^2-1}\left(\frac{k-1}{k+1}\right)^k
+\le\frac1{32},\qquad k=\lfloor N/12\rfloor\ge3.
+\]
+
+The denominator remains at `t`, while this derivative is at `t+2k`.
+The [mixed halo proof](temporal_source_transport/complex_and_mixed_temporal_bounds.md)
+retains the same spatial constant for jointly inward columns and their
+coherent combinations. Complex and independently readout-transformed
+sources require the exact reflected partner. In particular reflection
+reverses the `gamma_0` part of the concurrent Ward sign criterion's
+positive reader weight.
+
+The fixed-separation multiplier comparison still requires opposite
+temporal shifts. The initial complete residual/current comparison,
+the necessary reader orientation and the prescribed-clock negative
+numerator remain unproved. The credited current supplier is counted
+once. **Reviewed score remains `1012/25 = 40.48`; scoring files and
+acceptance criteria are unchanged.** The new directory contains exact
+replays, immutable source manifests, separately attributed reviews and
+the publication validation record.

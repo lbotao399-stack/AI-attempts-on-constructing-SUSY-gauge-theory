@@ -1,0 +1,31 @@
+{
+  "sources": [
+    {
+      "cache_file": "massive_qcd_core.lean",
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "repository_path": "proof/YM/Massive/Finite/Core.lean",
+      "git_blob": "5d7023d99f5dd9d7de4e99da376785561095154a",
+      "byte_count": 3884,
+      "sha256": "62406729f75140b590fc0df4607e7a727d399faf8c241cb9813ff93731fa8c26"
+    },
+    {
+      "cache_file": "chiral_reflection_cone.lean",
+      "repository": "yang-mills-group/OpenAI-chiral-20261115",
+      "commit": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+      "repository_path": "YM/CF/Reflect/Cone.lean",
+      "git_blob": "618a520c69521a266bde53acdafdab3b6a68c11e",
+      "byte_count": 6616,
+      "sha256": "3172391ff8c5a4ceaac6f81c3c789de1f8b774199d20d17f561b56a3be9a525d"
+    },
+    {
+      "cache_file": "massive_qcd_calibration.lean",
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "repository_path": "proof/YM/Massive/Target/Calibration.lean",
+      "git_blob": "8302b0a7d1e41c3c48877bc86c54815501490b69",
+      "byte_count": 10039,
+      "sha256": "847cf32f30bbff346e5a2209d9ec85651006b9247ced9f709e3795ffce2364d7"
+    }
+  ]
+}

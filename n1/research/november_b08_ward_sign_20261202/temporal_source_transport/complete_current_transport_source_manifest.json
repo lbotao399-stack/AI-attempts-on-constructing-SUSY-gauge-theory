@@ -1,0 +1,53 @@
+{
+  "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "input_head": "7afea40e945d02113c0045ad58025cbc67d4ed1d",
+  "human_operator": "Li Botao",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/temporal_actual_test",
+  "sources": [
+    {
+      "local_path": "sources/source_transfer_theorem.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_signal/determinant/sources/source_transfer_theorem.md",
+      "commit": "7e9f165bab5eae628409d158ba6c9ec9f38cc2ce",
+      "git_blob_sha1": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3",
+      "byte_length": 23939,
+      "read_scope": "Complete source-map equations4,8,9,22; all sections read."
+    },
+    {
+      "local_path": "sources/full_ward_defect_adjoint.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_defect/strictness/full_ward_defect_adjoint.md",
+      "commit": "7e9f165bab5eae628409d158ba6c9ec9f38cc2ce",
+      "git_blob_sha1": "fe4608211f6a5f446ec334451e326bb1cb7d63e3",
+      "sha256": "0a70368bc93f471edb4008fb0e7c5e5dc9ca6a91ecf35eff6c0e11fc9f5702e2",
+      "byte_length": 17087,
+      "read_scope": "Full file read; original derivative sign, complete cubic reflection, physical strip identity and readouts."
+    },
+    {
+      "local_path": "sources/negative_mass_actual_current_moments.md",
+      "repository_path": "n1/research/november_b08_ward_sign_20261202/negative_mass_actual_current_moments.md",
+      "commit": "7afea40e945d02113c0045ad58025cbc67d4ed1d",
+      "git_blob_sha1": "d2f5ae701d9a543cf0525137374889a0ba318a21",
+      "sha256": "71c2ae46c96e708d7595d66c8ce3a7eb2b7d5eaccf724ad49bcfc77e57b7f9dc",
+      "byte_length": 14587,
+      "read_scope": "Complete source normalization, inverse-domain bounds, mass-domain extension and exact limitations."
+    },
+    {
+      "local_path": "sources/negative_mass_source_plane_coercivity.md",
+      "repository_path": "n1/research/november_b08_ward_sign_20261202/negative_mass_source_plane_coercivity.md",
+      "commit": "7afea40e945d02113c0045ad58025cbc67d4ed1d",
+      "git_blob_sha1": "2a8f3caa952f006a14ecb0e413dc485b4f856846",
+      "sha256": "73bd160ff6cbde07ca7561f9e8b87f20bdcd1562a4aa72e9f2838c39b721cb78",
+      "byte_length": 27843,
+      "read_scope": "Sections2,6,7: exact coherent adjunction, complex coefficients, original norm and energy/plaquette bounds."
+    },
+    {
+      "local_path": "sources/current_and_ward.md",
+      "repository_path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "commit": "7e9f165bab5eae628409d158ba6c9ec9f38cc2ce",
+      "git_blob_sha1": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "byte_length": 17273,
+      "read_scope": "Full original current and Ward source, all point-split action-variation cubic terms and ordered source contacts."
+    }
+  ]
+}

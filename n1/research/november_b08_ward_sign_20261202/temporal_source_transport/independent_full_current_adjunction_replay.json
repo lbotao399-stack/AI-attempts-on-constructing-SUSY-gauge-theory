@@ -1,0 +1,32 @@
+{
+  "result": "PASS",
+  "checks": {
+    "complete_car_annihilation": 36,
+    "complete_car_contact": 36,
+    "noncommuting_number_tangent": 1,
+    "full_pairing_nilpotency": 1,
+    "full_pairing_tangent_commutation": 1,
+    "complete_number_density_tangent": 1,
+    "complete_density_adjoint": 1,
+    "complete_density_derivative_adjoint": 1,
+    "four_spinor_unitarity": 1,
+    "four_spinor_reality": 1,
+    "electric_clifford_adjunction": 3,
+    "magnetic_clifford_adjunction": 3,
+    "complete_majorana_row_adjunction": 12,
+    "differentiated_majorana_row_adjunction": 12,
+    "complete_electric_derivative_coefficient": 36,
+    "complete_electric_multiplication_coefficient": 36,
+    "complete_magnetic_adjunction": 36,
+    "all_ordered_cubic_coefficients": 220,
+    "all_differentiated_ordered_cubic_coefficients": 220
+  },
+  "total_exact_identities": 658,
+  "canonical_modes": 6,
+  "retained_fock_states": 64,
+  "retained_spinor_outputs": 4,
+  "arithmetic": "exact Gaussian rational arithmetic in SymPy",
+  "scope": "Complete finite CAR source adjunction and ordered coefficients; not a physical gauge-integral or score calculation.",
+  "checker_sha256": "7b70fd8e7d4627e5bdbca5627366fe8f8c3dace908d769331fc41b1898b28f48",
+  "sympy_version": "1.14.0"
+}
