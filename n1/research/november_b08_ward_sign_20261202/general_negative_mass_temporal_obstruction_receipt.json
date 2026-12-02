@@ -1,0 +1,14 @@
+{
+  "exact_assertions": 19,
+  "full_physical_spinor_projection": false,
+  "gamma_eigenvalues_checked": [
+    -1,
+    1
+  ],
+  "interacting_integral_evaluated": false,
+  "method": "symbolic rational Laurent identities and integer arithmetic",
+  "proof_sha256": "d57781db462dea3b517f08fa0245ac104b7a418817e619222641ab34db391f8d",
+  "score_claim": false,
+  "status": "PASS",
+  "verifier_sha256": "0ca9c79785acc63756042a13b53d8b889974447f993eab69c1df061176e98166"
+}

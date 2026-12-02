@@ -1,0 +1,377 @@
+{
+  "artifacts_sha256": {
+    "heavy_admissible_sources.json": "f7f7fd8e1593a1fb8deda04d7e02a9194d871187a50d4bbc5a41cc18882cb8df",
+    "heavy_admissible_supplier.md": "d595a344c88d663c36ac108d0f042d921aa27e3d5d37718d9bccc74bbad4c09c",
+    "verify_heavy_admissible_supplier.py": "b58d9bb4005c663cc503ded56a3a63c85a82ab9e1e44410feb6b6cdff38c5a47"
+  },
+  "checks": [
+    "four dimensions have six unordered pairs",
+    "pair error gives full gap coefficient",
+    "fundamental threshold implies represented threshold",
+    "heavy kernel squared gap",
+    "heavy shifted gap strictly exceeds one quarter",
+    "interval represented threshold",
+    "interval kernel squared gap",
+    "interval shifted gap strictly exceeds one eighth",
+    "heavy weighted hopping error",
+    "heavy weighted inverse constant",
+    "heavy inverse decay ratio",
+    "interval weighted hopping error",
+    "interval weighted inverse constant",
+    "interval inverse decay ratio",
+    "direction 1 side 1: original path closes",
+    "direction 1 side 1: selected link occurs once",
+    "direction 1 side 1: selected orientation",
+    "direction 1 side 1: four distinct original links",
+    "direction 1 side 1: central staple sign",
+    "direction 1 side 1: complete selected-forward path",
+    "direction 1 side -1: original path closes",
+    "direction 1 side -1: selected link occurs once",
+    "direction 1 side -1: selected orientation",
+    "direction 1 side -1: four distinct original links",
+    "direction 1 side -1: central staple sign",
+    "direction 1 side -1: complete selected-forward path",
+    "direction 2 side 1: original path closes",
+    "direction 2 side 1: selected link occurs once",
+    "direction 2 side 1: selected orientation",
+    "direction 2 side 1: four distinct original links",
+    "direction 2 side 1: central staple sign",
+    "direction 2 side 1: complete selected-forward path",
+    "direction 2 side -1: original path closes",
+    "direction 2 side -1: selected link occurs once",
+    "direction 2 side -1: selected orientation",
+    "direction 2 side -1: four distinct original links",
+    "direction 2 side -1: central staple sign",
+    "direction 2 side -1: complete selected-forward path",
+    "direction 3 side 1: original path closes",
+    "direction 3 side 1: selected link occurs once",
+    "direction 3 side 1: selected orientation",
+    "direction 3 side 1: four distinct original links",
+    "direction 3 side 1: central staple sign",
+    "direction 3 side 1: complete selected-forward path",
+    "direction 3 side -1: original path closes",
+    "direction 3 side -1: selected link occurs once",
+    "direction 3 side -1: selected orientation",
+    "direction 3 side -1: four distinct original links",
+    "direction 3 side -1: central staple sign",
+    "direction 3 side -1: complete selected-forward path",
+    "all six incident original plaquettes are distinct",
+    "all incident links retained",
+    "six different parallel neighbors exclude selected link",
+    "all referenced tails lie in the unit coordinate box",
+    "distinct tails have nonzero coordinate difference of magnitude at most two",
+    "universal period lower bound exceeds every possible difference",
+    "direct minimal-period edge address check",
+    "three staples of each central sign",
+    "complete one-link action is constant six",
+    "the two squared chords have constant sum four",
+    "maximum squared chord is at least two",
+    "each individual incident plaquette reaches minus identity",
+    "free Wilson scalar never vanishes when every sine vanishes",
+    "manifest contains exactly the two reviewed immutable sources",
+    "YM/CF/Operator/Gap.lean: complete byte count",
+    "YM/CF/Operator/Gap.lean: Git blob hash",
+    "YM/CF/Operator/Gap.lean: SHA-256 hash",
+    "YM/CF/Lattice/Frame.lean: complete byte count",
+    "YM/CF/Lattice/Frame.lean: Git blob hash",
+    "YM/CF/Lattice/Frame.lean: SHA-256 hash"
+  ],
+  "complete_original_paths": [
+    {
+      "original_base": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "original_path": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          -1
+        ]
+      ],
+      "selected_forward_path": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          -1
+        ]
+      ],
+      "side": 1,
+      "trace_coefficient": -1,
+      "transverse_direction": 1
+    },
+    {
+      "original_base": [
+        0,
+        -1,
+        0,
+        0
+      ],
+      "original_path": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          -1
+        ]
+      ],
+      "selected_forward_path": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "side": -1,
+      "trace_coefficient": 1,
+      "transverse_direction": 1
+    },
+    {
+      "original_base": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "original_path": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          2,
+          -1
+        ]
+      ],
+      "selected_forward_path": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          2,
+          -1
+        ]
+      ],
+      "side": 1,
+      "trace_coefficient": -1,
+      "transverse_direction": 2
+    },
+    {
+      "original_base": [
+        0,
+        0,
+        -1,
+        0
+      ],
+      "original_path": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          2,
+          -1
+        ]
+      ],
+      "selected_forward_path": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          -1
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "side": -1,
+      "trace_coefficient": 1,
+      "transverse_direction": 2
+    },
+    {
+      "original_base": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "original_path": [
+        [
+          0,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          3,
+          -1
+        ]
+      ],
+      "selected_forward_path": [
+        [
+          0,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          3,
+          -1
+        ]
+      ],
+      "side": 1,
+      "trace_coefficient": -1,
+      "transverse_direction": 3
+    },
+    {
+      "original_base": [
+        0,
+        0,
+        0,
+        -1
+      ],
+      "original_path": [
+        [
+          0,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          3,
+          -1
+        ]
+      ],
+      "selected_forward_path": [
+        [
+          0,
+          1
+        ],
+        [
+          3,
+          -1
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "side": -1,
+      "trace_coefficient": 1,
+      "transverse_direction": 3
+    }
+  ],
+  "exact_checks": 70,
+  "period_domain": "every integer N >= 3; nonzero tail-coordinate differences have magnitude <= 2",
+  "scope": {
+    "all_six_original_oriented_paths": true,
+    "canonical_milestone_completed": false,
+    "complete_immutable_source_bytes": true,
+    "exact_arithmetic": true,
+    "interacting_gauge_integral": false,
+    "lean_build": false,
+    "pfaffian_orientation_on_all_good_components": false,
+    "score_increase_claimed": false
+  },
+  "source_files_verified": 2,
+  "status": "PASS"
+}

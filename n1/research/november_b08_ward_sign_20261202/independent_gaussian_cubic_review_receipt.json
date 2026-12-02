@@ -1,0 +1,14 @@
+{
+  "boson_states": 2,
+  "exact_assertions": 87,
+  "fock_states": 8,
+  "full_dimension": 16,
+  "linear_Hilbert_Schmidt_square_sum": 102,
+  "original_Wilson_transfer": false,
+  "relative_lower_bound": "(4225/1834827)*(24/7)^(N/3)",
+  "reviewer": "OpenAI ChatGPT, GPT-6 Astra Pro, /root/negative_bridge",
+  "score_claim": false,
+  "status": "PASS",
+  "top_cubic_square_sum": "8450/35977",
+  "verifier_sha256": "2b2fd030d1894331f90b5c48f4504160b8b4c45f7b4d48e5e659f216296ecb1f"
+}

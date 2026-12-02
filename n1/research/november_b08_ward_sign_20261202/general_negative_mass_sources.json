@@ -1,0 +1,54 @@
+{
+  "sources": [
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "7e9f165bab5eae628409d158ba6c9ec9f38cc2ce",
+      "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "verified_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "bytes": 17273,
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "verified": true
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "175d1825003cf957dd692fd52cec038b13e402d8",
+      "path": "n1/research/november_b08_ward_sign_20261202/native_heavy_spin_residual.md",
+      "git_blob": "077fc4d3bf04a1b9ab7bdcd376d2a9c358a4ad36",
+      "verified_blob": "077fc4d3bf04a1b9ab7bdcd376d2a9c358a4ad36",
+      "bytes": 9770,
+      "sha256": "e5ababf889f232faa564e4fd1f751ba291e18ecc1bb4d249c527584b49310bbf",
+      "verified": true
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/mass/complete_heavy_mass_polynomial_margin.md",
+      "git_blob": "0178745115361ae7ba320b086b4eeb1d8d71af35",
+      "verified_blob": "0178745115361ae7ba320b086b4eeb1d8d71af35",
+      "bytes": 12506,
+      "sha256": "35fe0d6ed80a5c67c127a7fd123172029a08df5ce29b03d3144cbde90551b3e2",
+      "verified": true
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+      "path": "n1/research/cliff40_20261126/15/b08_actual_tuning_20261128/tuning/sources/full_ward_numerator_calibration.md",
+      "git_blob": "7045cdbdfecc4a2fb134032bbe202d44d89764ef",
+      "verified_blob": "7045cdbdfecc4a2fb134032bbe202d44d89764ef",
+      "bytes": 15486,
+      "sha256": "5a1ae0486b6a85c8a820f0b79307e6d11bfc9a8360bd40194cf8246e6b393aa7",
+      "verified": true
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "path": "proof/YM/Massive/Target/Calibration.lean",
+      "git_blob": "8302b0a7d1e41c3c48877bc86c54815501490b69",
+      "verified_blob": "8302b0a7d1e41c3c48877bc86c54815501490b69",
+      "bytes": 10039,
+      "sha256": "847cf32f30bbff346e5a2209d9ec85651006b9247ced9f709e3795ffce2364d7",
+      "verified": true
+    }
+  ]
+}

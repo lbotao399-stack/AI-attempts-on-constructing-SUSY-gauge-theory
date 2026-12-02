@@ -1,0 +1,20 @@
+{
+  "sources": [
+    {
+      "repository": "yang-mills-group/OpenAI-chiral-20261115",
+      "commit": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+      "path": "YM/CF/Operator/Gap.lean",
+      "git_blob": "db71bd3e8cf38dc64154e75552717e434acbc64d",
+      "bytes": 12286,
+      "sha256": "397fe604231ed98f14f6488d466c8da8873d7b785066deab1ac07119af6d48e2"
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-chiral-20261115",
+      "commit": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+      "path": "YM/CF/Lattice/Frame.lean",
+      "git_blob": "e422816d1e2a14c432510e05d4921517252b0fbc",
+      "bytes": 6186,
+      "sha256": "20db608038e91bda86fa2b57f9d57dacc4436a0055b5297e8b8f8dd9f681b7d3"
+    }
+  ]
+}

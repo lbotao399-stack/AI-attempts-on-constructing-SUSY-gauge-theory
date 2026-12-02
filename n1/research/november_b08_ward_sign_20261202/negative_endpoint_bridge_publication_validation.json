@@ -1,0 +1,251 @@
+{
+  "kind": "prepublication_validation",
+  "date": "2026-12-02",
+  "timezone": "America/Los_Angeles",
+  "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "issue": 150,
+  "pull_request": 292,
+  "branch": "dot/november-b08-ward-sign-20261202",
+  "parent_commit": "8eb2c4806fa88fcea59b0bd29d91ccf4a3a1d900",
+  "parent_tree": "28a988cb428ee791ea6459437a8630db4c2f419c",
+  "current_main": "496b64b7c802cf87e13431a8b22630ea45a352a2",
+  "scope": "n1/research/november_b08_ward_sign_20261202",
+  "planned_preservation": {
+    "parent_leaf_count": 2907,
+    "unchanged_parent_leaves": 2905,
+    "modified_parent_paths": [
+      "n1/research/INDEX.md",
+      "n1/research/november_b08_ward_sign_20261202/README.md"
+    ],
+    "new_paths": [
+      "n1/research/november_b08_ward_sign_20261202/gaussian_slice_source_comparison_independent_review.md",
+      "n1/research/november_b08_ward_sign_20261202/gaussian_slice_source_comparison_obstruction.md",
+      "n1/research/november_b08_ward_sign_20261202/gaussian_slice_source_comparison_receipt.json",
+      "n1/research/november_b08_ward_sign_20261202/gaussian_slice_source_comparison_sources.json",
+      "n1/research/november_b08_ward_sign_20261202/general_negative_mass_sources.json",
+      "n1/research/november_b08_ward_sign_20261202/general_negative_mass_temporal_obstruction.md",
+      "n1/research/november_b08_ward_sign_20261202/general_negative_mass_temporal_obstruction_receipt.json",
+      "n1/research/november_b08_ward_sign_20261202/heavy_admissible_independent_review.md",
+      "n1/research/november_b08_ward_sign_20261202/heavy_admissible_sources.json",
+      "n1/research/november_b08_ward_sign_20261202/heavy_admissible_supplier.md",
+      "n1/research/november_b08_ward_sign_20261202/heavy_admissible_supplier_receipt.json",
+      "n1/research/november_b08_ward_sign_20261202/independent_author_gaussian_slice_replay.json",
+      "n1/research/november_b08_ward_sign_20261202/independent_gaussian_cubic_review.py",
+      "n1/research/november_b08_ward_sign_20261202/independent_gaussian_cubic_review_receipt.json",
+      "n1/research/november_b08_ward_sign_20261202/negative_endpoint_bridge_publication_validation.json",
+      "n1/research/november_b08_ward_sign_20261202/negative_endpoint_publication_independent_review.md",
+      "n1/research/november_b08_ward_sign_20261202/negative_mass_temporal_independent_review.md",
+      "n1/research/november_b08_ward_sign_20261202/verify_gaussian_slice_source_comparison.py",
+      "n1/research/november_b08_ward_sign_20261202/verify_general_negative_mass_temporal_obstruction.py",
+      "n1/research/november_b08_ward_sign_20261202/verify_heavy_admissible_supplier.py"
+    ],
+    "deletions": []
+  },
+  "index_validation": {
+    "original_generator_blob": "3dc443f5f6b4144233ad2d437675d297c85325bf",
+    "original_archive_blob": "54c7eb8f9a7cd05dd1488a6779603564b4de8aa5",
+    "baseline_byte_identical": true,
+    "directories": 96,
+    "fixture": "Exact parent Git-tree file paths/counts and pinned parent index headings; original generator/archive; not a complete proof checkout",
+    "only_changed_row_before": "| [`n1/research/november_b08_ward_sign_20261202`](november_b08_ward_sign_20261202) | 71 | B08: physical-clock Ward localization and the remaining negative-face sign estimate |  |",
+    "only_changed_row_after": "| [`n1/research/november_b08_ward_sign_20261202`](november_b08_ward_sign_20261202) | 91 | B08: physical-clock Ward localization and the remaining negative-face sign estimate |  |",
+    "check": "PASS"
+  },
+  "replays": {
+    "temporal_primary": {
+      "exact_checks": 19,
+      "root_replayed": true,
+      "distinct_reviewer_replayed": true
+    },
+    "gaussian_primary": {
+      "exact_checks": 191,
+      "source_blobs": 4,
+      "root_replayed": true,
+      "distinct_reviewer_replayed": true,
+      "without_optional_cache_checks": 187
+    },
+    "gaussian_independent_implementation": {
+      "exact_checks": 87,
+      "distinct_author": true
+    },
+    "heavy_supplier": {
+      "exact_checks": 70,
+      "source_blobs": 2,
+      "root_replayed": true,
+      "root_receipt_byte_identical": true
+    }
+  },
+  "source_cache_requirements": {
+    "heavy": "Explicit directory containing the exact Gap.lean and Frame.lean from the source manifest; required by verifier and not vendored",
+    "gaussian": "Optional four exact source files from its manifest; needed for 191 rather than 187 checks"
+  },
+  "runtime": {
+    "python": "3.12.16",
+    "sympy": "1.14.0"
+  },
+  "canonical_score_check": {
+    "valid": true,
+    "milestones": 75,
+    "total_points": 100,
+    "route_scores": {
+      "native_original": 25,
+      "native_corners": 26,
+      "wilson_majorana": 40.48
+    },
+    "main_only_route_scores": {
+      "native_original": 20,
+      "native_corners": 21,
+      "wilson_majorana": 0
+    },
+    "headline": 40.48,
+    "cross_route_coverage": 40.48,
+    "atomic_gates": 86,
+    "assessment_state": "reviewed"
+  },
+  "canonical_main_files": {
+    "n1/milestones/assessment.json": {
+      "git_blob": "e253fdda1645619f74d8a6841bd0f99ff0d7bf1a",
+      "sha256": "8a8a3f2672dc727bda70412fe01a98e38be4e305dd755c43780cecd7716cf642"
+    },
+    "n1/milestones/ledger.json": {
+      "git_blob": "054ebaff99a26dfeb422657887209afeaa043915",
+      "sha256": "3f0e718b6c4952872e644d3fedf5c32d33482ec7ce6a31dec45548d2ddaecad4"
+    }
+  },
+  "new_scientific_credit": 0,
+  "map_or_criteria_changed": false,
+  "score_files_changed": false,
+  "excluded_claims": [
+    "Actual original negative Ward numerator",
+    "Admissible critical root or compatible interacting trajectory",
+    "Full signed/current normalization comparison",
+    "SU(2) Wilson realization of the auxiliary Gaussian counterexample",
+    "Interacting Haar quadrature",
+    "Lean build or external human review"
+  ],
+  "artifacts": {
+    "n1/research/INDEX.md": {
+      "git_blob": "13d8f355192ce340c19c5c53906b9f8c1c643308",
+      "sha256": "bf6fa95a00fdee0553eef1f5f820335bf975ec66f98b1142e5f562e0ef7f32c3",
+      "bytes": 15572
+    },
+    "n1/research/november_b08_ward_sign_20261202/README.md": {
+      "git_blob": "ccf32cbc9bc124da4d791fdce8284bdae3e23da5",
+      "sha256": "fc9cfc3024da6376eacc8991c68b3a0c5cf6d9274c51e569475aba2852975111",
+      "bytes": 33754
+    },
+    "n1/research/november_b08_ward_sign_20261202/gaussian_slice_source_comparison_independent_review.md": {
+      "git_blob": "1767257e4ac1853f97c1a30bb360ef8f07b785d1",
+      "sha256": "95e1481b7b8f1b92a3644fb7424c8c17a096f6c2fd06258f187e56854ca65d4f",
+      "bytes": 9005
+    },
+    "n1/research/november_b08_ward_sign_20261202/gaussian_slice_source_comparison_obstruction.md": {
+      "git_blob": "84c8dec1894e5f23b62966f5cb748b2b6e257329",
+      "sha256": "1aa12c83f0af1d20365c56ba8a7aba8e881211ebd3d6cfb3fed60fd9adfd7f92",
+      "bytes": 14973
+    },
+    "n1/research/november_b08_ward_sign_20261202/gaussian_slice_source_comparison_receipt.json": {
+      "git_blob": "0b874897a11ec6eefcd74193ecc0795c0ebecd6b",
+      "sha256": "790da15c34c51975d8f153ce43018dd2b638cb97f8dd42b5cc924dd344927d76",
+      "bytes": 1558
+    },
+    "n1/research/november_b08_ward_sign_20261202/gaussian_slice_source_comparison_sources.json": {
+      "git_blob": "b6051bada2d7fdb73348f8bd2f21d1992d118045",
+      "sha256": "94acbb521b88d336ed6bf1ec2ff07addab74d6835d4b31f4f703252882c02b5d",
+      "bytes": 2848
+    },
+    "n1/research/november_b08_ward_sign_20261202/general_negative_mass_sources.json": {
+      "git_blob": "5dfcfe3ff4cd22cb9f158a14b4f3de5788b7e016",
+      "sha256": "55a98085f7e7aaf563b3e7bb2cede859f7c887de501ef87940ebbbe789b73a9a",
+      "bytes": 2555
+    },
+    "n1/research/november_b08_ward_sign_20261202/general_negative_mass_temporal_obstruction.md": {
+      "git_blob": "ebadce018f996d1e828f3cad90c071f18630dd50",
+      "sha256": "d57781db462dea3b517f08fa0245ac104b7a418817e619222641ab34db391f8d",
+      "bytes": 13289
+    },
+    "n1/research/november_b08_ward_sign_20261202/general_negative_mass_temporal_obstruction_receipt.json": {
+      "git_blob": "02a5413639a9618c62064461b4011a6232f3f97c",
+      "sha256": "247cd56b0680d48fecaf6df295b8b72c4f7599c7e184b0e38dbd8e767543a053",
+      "bytes": 462
+    },
+    "n1/research/november_b08_ward_sign_20261202/heavy_admissible_independent_review.md": {
+      "git_blob": "fdf54dc270c262fc90f26a4a4cf05f7e4a52b923",
+      "sha256": "013f90fb6398b818459bda72bd675e1bbacf89fc8e39ae04bd88ad595ecdf659",
+      "bytes": 7839
+    },
+    "n1/research/november_b08_ward_sign_20261202/heavy_admissible_sources.json": {
+      "git_blob": "81b711e7b2eae7d7c2c4708bb7dfe6d7e6b12f2e",
+      "sha256": "f7f7fd8e1593a1fb8deda04d7e02a9194d871187a50d4bbc5a41cc18882cb8df",
+      "bytes": 710
+    },
+    "n1/research/november_b08_ward_sign_20261202/heavy_admissible_supplier.md": {
+      "git_blob": "3395fa2771eaea6160afb00b53dac63b8bf98953",
+      "sha256": "d595a344c88d663c36ac108d0f042d921aa27e3d5d37718d9bccc74bbad4c09c",
+      "bytes": 15156
+    },
+    "n1/research/november_b08_ward_sign_20261202/heavy_admissible_supplier_receipt.json": {
+      "git_blob": "615c71fbbdf185fdd7458f9e341ee274df6fe3f7",
+      "sha256": "7026fe4034d7a80fa7a6ad5e3d4a6a3278732006b9ba4c43273498b21350e1f7",
+      "bytes": 8176
+    },
+    "n1/research/november_b08_ward_sign_20261202/independent_author_gaussian_slice_replay.json": {
+      "git_blob": "0b874897a11ec6eefcd74193ecc0795c0ebecd6b",
+      "sha256": "790da15c34c51975d8f153ce43018dd2b638cb97f8dd42b5cc924dd344927d76",
+      "bytes": 1558
+    },
+    "n1/research/november_b08_ward_sign_20261202/independent_gaussian_cubic_review.py": {
+      "git_blob": "1460e55d458470fd23599f93160f7c8039b18600",
+      "sha256": "2b2fd030d1894331f90b5c48f4504160b8b4c45f7b4d48e5e659f216296ecb1f",
+      "bytes": 6992
+    },
+    "n1/research/november_b08_ward_sign_20261202/independent_gaussian_cubic_review_receipt.json": {
+      "git_blob": "5f43a3ea42102f0b2ed2a076d0fb4ec217e364f8",
+      "sha256": "13d8ce8e5b0f4212eec9b1ef2dcf3625e2f2c25951a1b8dcdb34522c90b88526",
+      "bytes": 477
+    },
+    "n1/research/november_b08_ward_sign_20261202/negative_endpoint_publication_independent_review.md": {
+      "git_blob": "261f1e815360ebe0b04a4d504cd97aa22b7c62a9",
+      "sha256": "ce53fcc35b94d8acb48a9f314abbed57e4e88c20850f16ea516cd5d6f032e177",
+      "bytes": 9348
+    },
+    "n1/research/november_b08_ward_sign_20261202/negative_mass_temporal_independent_review.md": {
+      "git_blob": "2e55af784fa593261feca9bb2d220e8df60d9f52",
+      "sha256": "a047889eb32887431db1f268bed1df5b6c86570d526867ef0f451a0166a28f09",
+      "bytes": 7053
+    },
+    "n1/research/november_b08_ward_sign_20261202/verify_gaussian_slice_source_comparison.py": {
+      "git_blob": "d42359f61de40f9aac15d1e0300526291c5ceb4a",
+      "sha256": "f0a3df935b9eb288110469f4c146672a5488314a77757a9d3e0791a1e89283e4",
+      "bytes": 15163
+    },
+    "n1/research/november_b08_ward_sign_20261202/verify_general_negative_mass_temporal_obstruction.py": {
+      "git_blob": "b8e18e08a5893992b25f0bb8c6abc024cfb7d356",
+      "sha256": "0ca9c79785acc63756042a13b53d8b889974447f993eab69c1df061176e98166",
+      "bytes": 3180
+    },
+    "n1/research/november_b08_ward_sign_20261202/verify_heavy_admissible_supplier.py": {
+      "git_blob": "889712568a15f7981b2de67c45729b987cf98c30",
+      "sha256": "b58d9bb4005c663cc503ded56a3a63c85a82ab9e1e44410feb6b6cdff38c5a47",
+      "bytes": 10636
+    }
+  },
+  "postpublication_verification": "Pending immutable commit creation and remote tree/readback comparison; that outcome is reported separately.",
+  "concurrent_parent_preservation": {
+    "initial_review_parent": "175d1825003cf957dd692fd52cec038b13e402d8",
+    "new_parent": "8eb2c4806fa88fcea59b0bd29d91ccf4a3a1d900",
+    "new_parent_tree": "28a988cb428ee791ea6459437a8630db4c2f419c",
+    "new_parent_readme_preserved_as_exact_prefix": true,
+    "preserved_concurrent_blobs": {
+      "n1/research/november_b08_ward_sign_20261202/changed_source_transport/free_wilson_density_mark_transport.md": "748db1fcbefeb34634bb71583590514ca73637b7",
+      "n1/research/november_b08_ward_sign_20261202/changed_source_transport/free_wilson_density_mark_transport_receipt.json": "12be3782dcd8d0f9f0b10c18275ae8a5fca0cad1",
+      "n1/research/november_b08_ward_sign_20261202/changed_source_transport/independent_review.md": "204e45bac88506cb3ac9ea6895153f794c7cc6f9",
+      "n1/research/november_b08_ward_sign_20261202/changed_source_transport/publication_validation.json": "44dbc468d817b565284fe1c79b954d08014f39d4",
+      "n1/research/november_b08_ward_sign_20261202/changed_source_transport/review_receipt.json": "8165fec0c376be99776ccb94a1ab79a749596cc5",
+      "n1/research/november_b08_ward_sign_20261202/changed_source_transport/source_manifest.json": "29e6664b811e467b6448164879b037e379b1fbaf",
+      "n1/research/november_b08_ward_sign_20261202/changed_source_transport/verify_free_wilson_density_mark_transport.py": "5ff86598513bce53938e23c92f8a324c361aa40c"
+    },
+    "original_rejected_update_forced": false,
+    "scope": "The concurrent source-transport packet is preserved byte-for-byte; its own independent review and zero-credit scope remain authoritative."
+  }
+}

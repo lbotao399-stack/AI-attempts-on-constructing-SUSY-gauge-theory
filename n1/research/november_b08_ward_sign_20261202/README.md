@@ -510,3 +510,105 @@ margin. The original integrated negative Ward sign at
 \(\beta_N=4\log N\) is unproved; B08.3.3, the score \(1012/25=40.48\),
 all criteria and the ledger are unchanged. No external human review or
 Lean certification is claimed.
+
+
+## Negative-endpoint bridge audit: full sources and actual conditioning
+
+Continuation from `175d1825003cf957dd692fd52cec038b13e402d8`, with current
+main `496b64b7c802cf87e13431a8b22630ea45a352a2`. Human operator: Li Botao.
+Research and separately attributed internal AI reviews: OpenAI ChatGPT,
+GPT-6 Astra Pro. Same task `cliff40-16`, Issue #150 and PR #292.
+
+This packet proves one applicable November good-field supplier and
+preserves three failed shortcuts to the remaining signed/current
+comparison. **It earns no new canonical credit: map1.5.0 remains
+`1012/25 = 40.48`.** No required physical source or integration is
+replaced by an auxiliary model.
+
+1. [General negative-mass temporal identity](general_negative_mass_temporal_obstruction.md).
+   For every `-1<m<0`, the exact full temporal coefficient ratio is
+   `1/(-m)>1`; its limit at minus one is one. The full spatial,
+   curvature-difference and density marks remain. At the opposite
+   distant endpoint, the original numerator is strictly positive for
+   `m<=-m_N^+`, with the inherited quantitative coefficient margin;
+   the determinant is negative there. A negative quotient is not the
+   required negative numerator. Entire cofactors, contacts and a full
+   positive partition lower bound for `m<-8` are retained.
+2. [November heavy-kernel supplier](heavy_admissible_supplier.md).
+   The complete donor gap proof gives
+   `sigma_min(D_W(-1/2)) >= (sqrt(3)-1)/2 > 1/4` when every fundamental
+   plaquette chord is at most `1/240`, followed by inverse locality
+   `8(32/33)^dist` and the complete source-row bound. These are good-event
+   statements, without restricting the actual gauge integral. Six
+   allowed central staples give conditional action exactly six and a
+   necessarily bad incident plaquette. The
+   [independent review](heavy_admissible_independent_review.md) strengthens
+   that obstruction to an open exterior neighborhood with conditional
+   bad-event probability one. It is not an unconditional rarity claim.
+3. [Complete Gaussian-slice source obstruction](gaussian_slice_source_comparison_obstruction.md).
+   A strictly positive `T=MKM` is constructed from the same Gaussian
+   densities furnishing its true differentiated source. All sixteen
+   states, all six elementary CAR rows, both cubic derivative terms,
+   both adjoints and both thermal arcs remain. The marked/elementary
+   ratio is at least
+   `4225/1834827 * (24/7)^(N/3)` on the required periods. Thus the complete
+   source map and positive normalization alone do not give the missing
+   relative bound. This is an auxiliary model, expressly not a Wilson
+   counterexample. The complete ordered Wilson residual may still
+   have additional source-specific cancellations.
+
+### Independent review and exact reproduction
+
+- [Temporal independent review](negative_mass_temporal_independent_review.md):
+  `/root/criterion_frontier`, distinct from `/root/negative_bridge`.
+- [Heavy supplier independent review](heavy_admissible_independent_review.md):
+  `/root`, distinct from `/root/criterion_frontier`; the disclosed
+  open-exterior strengthening has a further independent publication audit.
+- [Gaussian independent review](gaussian_slice_source_comparison_independent_review.md):
+  `/root/negative_bridge`, distinct from `/root/signed_source` and the
+  coordinating instance that proposed its transfer architecture.
+
+From this directory, the following finite algebra replays are standalone:
+
+```sh
+python -I -B verify_general_negative_mass_temporal_obstruction.py
+python -I -B verify_gaussian_slice_source_comparison.py
+python -I -B independent_gaussian_cubic_review.py
+```
+
+The first and third require SymPy. The Gaussian author replay uses
+Python's standard library, with exact rational/quadratic-field arithmetic.
+It passes 187 assertions without the optional source cache. Supplying
+`--source-cache /path/to/four-pinned-inputs` checks the four complete
+source blobs in [its manifest](gaussian_slice_source_comparison_sources.json)
+and gives the recorded **191 assertions**. The temporal replay passes
+**19 assertions**; the separately written Gaussian reconstruction passes
+**87 assertions**. Author, reviewer and coordinator replays agree.
+
+For the heavy supplier, retrieve the exact `Gap.lean` and `Frame.lean`
+files at the repository/revision/paths in
+[the donor manifest](heavy_admissible_sources.json), put both basenames
+in one source directory, and run:
+
+```sh
+python -I -B verify_heavy_admissible_supplier.py --source-dir /path/to/pinned-donor-files
+```
+
+This passes **70 exact checks**, including the six original oriented
+paths, universal period geometry, every gap/locality constant and both
+complete donor byte hashes. The coordinator's output is byte-identical
+to [the recorded receipt](heavy_admissible_supplier_receipt.json).
+The source cache is an explicit reproduction input and is not silently
+vendored into this research directory. No Lean build or original
+interacting gauge quadrature was performed.
+
+The retained open estimate is the complete ordered changed-source
+residual relative to the actual propagated electric/magnetic current
+Gram, with the original signed denominator. In particular
+`P_N(-1/2,4 log N)<0` and an admissible critical trajectory remain
+unproved. The canonical criteria, weights and all route scores are
+unchanged. The [independent publication-scope audit](negative_endpoint_publication_independent_review.md)
+checks the frozen packet and open-exterior proof. The
+[publication validation](negative_endpoint_bridge_publication_validation.json)
+records the bounded file scope, frozen artifact bindings, exact index
+metadata fixture and score check.

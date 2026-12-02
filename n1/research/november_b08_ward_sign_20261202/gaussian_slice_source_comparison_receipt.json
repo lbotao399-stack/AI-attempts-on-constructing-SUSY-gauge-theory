@@ -1,0 +1,44 @@
+{
+  "status": "pass",
+  "checks": 191,
+  "arithmetic": "integers, fractions, exact quadratic-field projector; no floating-point assertions",
+  "complete_bosonic_states": 2,
+  "complete_canonical_modes": 3,
+  "complete_transfer_states": 16,
+  "elementary_rows_with_adjoints": 6,
+  "density_derivative_terms": 2,
+  "elementary_projector_coefficients": [
+    "0",
+    "51/4",
+    "51/4",
+    "153/2"
+  ],
+  "marked_top_coefficient": "8450/35977",
+  "excited_spectral_ratio_upper": "7/24",
+  "relative_ratio_lower": "4225/1834827 * (24/7)^(N/3)",
+  "examples": [
+    {
+      "N": 36,
+      "t": 12,
+      "exact_lower_bound": "51432822639113011200/8465455823716409"
+    },
+    {
+      "N": 39,
+      "t": 13,
+      "exact_lower_bound": "1234387743338712268800/59258190766014863"
+    },
+    {
+      "N": 72,
+      "t": 24,
+      "exact_lower_bound": "1878344552397483475265789740921651200/117172805343436844145381209"
+    }
+  ],
+  "source_cache_declared": true,
+  "immutable_source_blobs_checked": 4,
+  "artifact_sha256": {
+    "gaussian_slice_source_comparison_obstruction.md": "1aa12c83f0af1d20365c56ba8a7aba8e881211ebd3d6cfb3fed60fd9adfd7f92",
+    "verify_gaussian_slice_source_comparison.py": "f0a3df935b9eb288110469f4c146672a5488314a77757a9d3e0791a1e89283e4",
+    "gaussian_slice_source_comparison_sources.json": "94acbb521b88d336ed6bf1ec2ff07addab74d6835d4b31f4f703252882c02b5d"
+  },
+  "scope": "Complete auxiliary positive Gaussian-slice transfer counterexample to a generic relative-source lemma; not an SU(2) Wilson counterexample and no score claim."
+}
