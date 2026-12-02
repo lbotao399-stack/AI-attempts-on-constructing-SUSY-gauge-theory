@@ -83,7 +83,7 @@ In each surviving Wick product all three lines join the two supports. The center
 
 At first Maxwell order the same loss of a long-distance contraction holds for the [spatial block](spatial_block_one_loop_mass.md): its conditional face covariance is $P$, whose rows vanish between clovers supported on distinct cells with disjoint incident face sets. For such clovers the entire original separated Maxwell contraction is carried by $\Pi-P$. Here $\Pi$ is the full exact-face covariance. The mass graph in the same block tends to the whole one-loop coefficient as the side increases. The physical signed Ward sign requires that exterior contribution and the interacting remainder at the running stiffness.
 
-[Finite incidence, generator and Grassmann-moment checks](check_integrated_four_leaf_ward_source.py).
+[Error after signed physical integration](exterior_curvature_signed_ward_error.md). [Finite incidence, generator and Grassmann-moment checks](check_integrated_four_leaf_ward_source.py).
 
 [issue]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/107
 [input]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/bf1706a89a4ece2d93e8b62c1c451604c888a38f

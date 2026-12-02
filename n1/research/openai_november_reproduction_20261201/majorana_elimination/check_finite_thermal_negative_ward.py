@@ -7,7 +7,7 @@ from math import factorial, prod
 from mpmath import iv
 
 
-def thermal_ward(period, mass, return_rows=False):
+def thermal_ward(period, mass, return_rows=False, *, compact_holonomy=False, with_ratio_slope=False):
     h = period // 3
     zero = iv.mpf(0)
     ivmass = iv.mpf(mass.numerator) / mass.denominator if isinstance(mass, F) else mass
@@ -36,11 +36,20 @@ def thermal_ward(period, mass, return_rows=False):
                 log_slope = ((power-1) - period*a**period/(1+a**period))/a
                 time_slope = (1 if idx == 0 else -1)*(a-1/a)/2
                 mixed = (1 if idx == 0 else -1)*(1+1/a**2)/2
-                sums[idx][0] += value
-                derivatives[idx][0] += value*log_slope
-                for col in (1, 2):
-                    sums[idx][col] += value*time_slope
-                    derivatives[idx][col] += value*(log_slope*time_slope+mixed)
+                # Compact ordered covariance after the color sum is 2/N on
+                # reflected electric planes and 1/N on magnetic planes. A
+                # magnetic bivector interchanges the two electric spin weights.
+                electric_weight = iv.mpf(2)/3 if compact_holonomy else 1
+                magnetic_weight = 1-electric_weight
+                for target, weight, columns in ((idx, electric_weight, (0,1,2)),
+                                                (1-idx, magnetic_weight, (0,1))):
+                    for col in columns:
+                        if col == 0:
+                            sums[target][col] += weight*value
+                            derivatives[target][col] += weight*value*log_slope
+                        else:
+                            sums[target][col] += weight*value*time_slope
+                            derivatives[target][col] += weight*value*(log_slope*time_slope+mixed)
             continue
         # cosh(E)-1 avoids cancellation at both masses and near the thermal origin.
         offset = ((a-1)**2 + sum(v*(2-v) for v in y))/(2*a)
@@ -94,7 +103,11 @@ def thermal_ward(period, mass, return_rows=False):
         return [[r[1]/r[0], r[2]/r[0]] for r in sums]
     dp, dm = derivatives
     raw_slope = (dp[1]*minus[2]+plus[1]*dm[2]-dm[1]*plus[2]-minus[1]*dp[2])/scale
-    return num, den, num/den, raw_slope
+    result = (num, den, num/den, raw_slope)
+    if with_ratio_slope:
+        den_slope = -(dp[0]*minus[2]+plus[0]*dm[2]+dm[0]*plus[2]+minus[0]*dp[2])/scale
+        return (*result, (raw_slope-result[2]*den_slope)/den)
+    return result
 
 
 def rational_enclosure(value, denominator):

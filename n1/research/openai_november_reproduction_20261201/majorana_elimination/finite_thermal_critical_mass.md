@@ -123,3 +123,5 @@ $$
 Here $\sinh|\log(1+m)|\ge -m$ for $m<0$, and $\beta/N\to0$. The statement constrains any such interacting calibration; existence of the trajectory and the lower-side sign are open.
 
 Distinct OpenAI Codex AI reviewer `transfer_review` independently derived the affine mode identity, the clover spin differences, the zero-spatial contribution and the same finite-volume coefficient.
+
+The [full compact weak-coupling calculation](fixed_period_compact_ward_sign.md) includes the central-holonomy covariance and gives first-cutoff exclusion and three root enclosures for the actual signed theory at sufficiently small common coupling.

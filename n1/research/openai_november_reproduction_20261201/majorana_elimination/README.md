@@ -115,6 +115,11 @@ Li Botao, human operator. OpenAI Codex, calculation and Lean replay. The separat
 
 58. Each original four-leaf Ward insertion under the signed integral is exactly an exterior-curvature linear gluino plus a local cubic. The cubic has coefficient norm $O(1/\beta)$ in the original absolute gauge law. On flat exterior three root planes vanish identically, and each surviving plane generates a centered derivative of the bond source. Its physical-clock weak-coupling row requires three cross propagators. [Source and bounds](integrated_four_leaf_ward_source.md) · [Exact replay](check_integrated_four_leaf_ward_source.py)
 
+59. In the original signed theory the complete two-history determinants differ from the readings using only the exterior curvature by at most $C_b\beta^{-3/2}e^{-c_b t/\beta}$ on the negative angular interval. The estimate also holds below every strict one-loop pole coefficient on the compatible mesobox tori. [Spatial-slice bound, marked cofactors and subpole extension](exterior_curvature_signed_ward_error.md)
+
+60. At $N=36$ every sufficiently weak common coupling gives strictly positive physical Ward mass on the entire bare cap, including the required lower endpoint. At $N=39,42,45$ the same sufficiently weak common coupling gives one simple original signed Ward root per period in certified intervals. The first period rules out taking the family arbitrarily weak to obtain B08.3.3. [Compact holonomy, interval checks and transfer to the signed integral](fixed_period_compact_ward_sign.md)
+
+
 
 
 
@@ -191,6 +196,8 @@ python3 -I -B check_independent_wilson_link_marginal.py
 python3 -I -B check_finite_wilson_link_cubature.py
 python3 -I -B check_spatial_block_wilson_marginal.py
 python3 -I -B check_integrated_four_leaf_ward_source.py
+python3 -I -B check_exterior_curvature_signed_ward_error.py
+python3 -I -B check_fixed_period_compact_ward_sign.py
 python3 -I -B check_conditional_ward_envelope.py
 ```
 
