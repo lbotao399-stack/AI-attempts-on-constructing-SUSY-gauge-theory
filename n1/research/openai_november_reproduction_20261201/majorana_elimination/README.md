@@ -101,6 +101,9 @@ Li Botao, human operator. OpenAI Codex, calculation and Lean replay. The separat
 
 51. On the full spatial Ward sum in either original Pfaffian-sign sector, the massive-shell quotient tends to $15m/(15-4m^2)$ at fixed disjoint lag. At increasing lags its projected numerator changes sign, and varying only the width at fixed bare mass gives an exact finite-cutoff zero with strictly negative determinant. At the prescribed $N/3$ both tails of the retained low cofactor occur in every sign quadrant on fundamental lifts of the same adjoint histories. [Projected Ward fit and finite-cutoff zero](massive_shell_ward_fit.md) · [Physical-clock cofactor signs](physical_clock_center_low_pairs.md) · [Exact replay](check_massive_shell_ward_fit.py)
 
+52. On every admitted period and $m\ge-b/\beta$ with $b<77/100$ inside the bare cap, the entire weighted vacuum-divided source norm has genuine physical absolute moments of order $1+z$ for each $z<1/4$. For nonnegative mass the order grows to $1+\kappa\beta^2$. Sparse internal spatial changes also give the fixed-order estimate in the compatible strict subpole interval and with the original clover links fixed on the stated conditional interval. Both integrated physical-time Ward determinants have exponentially accurate signed low-pair approximations relative to the current Wronskian in the running strip, and the same low pair sees both physical mass-spinor sheets with quantitative original probability. [All-period normalization and odd terminal lattice](all_period_clipped_normalization.md) · [True inverse moments and clover conditioning](angular_physical_inverse_moments.md) · [Oriented physical-time overlap](physical_clock_signed_low_overlap.md) · [Exact replay](check_physical_clock_signed_low_overlap.py)
+
+
 
 
 **Replay.** We built eight original massive-QCD Grassmann modules, fourteen more massive-QCD modules through the Wilson stencil, and the 56-module chiral dependency closure for the reflection-cone product with Lean 4.32.0. The new theorem `YM.QCD.Grass.majorana_degree_bound` uses the donor's blade coefficient norm. The site-decimation extension kernel-checks the four-shell inequality on any finite graph with these neighbor counts and checks every periodic residue. The third extension proves that a bound for a real-linear reading at every sign corner controls the same reading for every intermediate ordered product. This is the interpolation step in the averaged-density proof, including zero pair amplitudes. The fourth extension checks the submitted Wilson forward and backward double hops and the cyclic-time cofactor moment bound. Of nineteen named axiom checks, eighteen reported `propext`, `Classical.choice` and `Quot.sound`; the spin-factor product reported only `propext`. Input source blobs were compared with the two pinned Git trees. These are local slices of the two submissions. [Exact receipt](lean_receipt.json) · [Grassmann restriction](MajoranaRestriction.lean) · [Point-decimation certificate](PointDecimation.lean) · [Paired interpolation](GaussianCorners.lean) · [Temporal Ward moments](WardTemporalMoments.lean)
@@ -164,6 +167,7 @@ python3 -I -B check_physical_clipped_source_locality.py
 python3 -I -B check_wilson_spectral_edge_count.py
 python3 -I -B check_fixed_negative_clover_bulk.py
 python3 -I -B check_massive_shell_ward_fit.py
+python3 -I -B check_physical_clock_signed_low_overlap.py
 python3 -I -B check_conditional_ward_envelope.py
 ```
 
