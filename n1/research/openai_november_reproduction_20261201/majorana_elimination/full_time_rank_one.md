@@ -66,7 +66,55 @@ The radius can also be chosen so that every event has the same prescribed small 
 
 For fixed $N,m$ there is also an assertion for an **unconditioned draw**. Near the center of the pulse family the two-determinant map on the full gauge manifold is a submersion, since its restriction to the two pulse parameters already has rank two. Local coordinates with the two determinants as their first coordinates and the strictly positive smooth physical density show that the joint pushforward dominates a positive constant times planar Lebesgue measure on a neighborhood of zero. For $m\ge0$ this holds for the original positive law. For negative $m$ it holds for the positive-Pfaffian part of the physical measure and for its absolute variation. With any fixed finite number of independent draws, the same calculation on their coincident pulse path proves the statement for the two determinants of their averaged columns. The constants depend on the sample size and the finite lattice.
 
-[Autocorrelation, thermal-image and Jacobian replay](check_full_time_rank_one.py). OpenAI Codex calculation. Independent internal OpenAI Codex reviewer `scope_review` checked the pulse lags, relative spin signs, original Jacobian and invariant tube construction.
+## Including every fundamental center lift
+
+At the physical stiffness $\beta=4\log N$, the open events in (1) and the events realizing an open neighborhood of determinant targets can simultaneously be invariant under independent sign flips of **every fundamental link**. Use $\varepsilon=2^{-100N}$. In this section divide all columns by $\varepsilon^2$ and their determinants by $\varepsilon^4$, so that the coefficient $k_B$ in (2) becomes $1/(8N)$. These positive factors preserve rank and map open neighborhoods of the origin to open neighborhoods.
+
+Let $c_*$ be the value of $c$ in (3). On the closed rectangle
+$$
+ x=b+c-(1+c)R,\qquad z=c-c_*,\qquad
+ |x|\le 2^{-15}q^t,\qquad |z|\le 2^{-8},
+$$
+the cap gives $2<a<3$, $1/4<q<1/2$, $2/3<d<4$ and $3/2<y<4$. For the bounds on $q$, compare $\cosh E$ at $12/5<a<13/5$ with $5/4$ and $17/8$. Hence $3/64<c_*<1/2$. Substitution of the two images into (3) gives
+$$
+ R=\frac{q^2+q^{2t}}{1+q^{2t+2}}<1/2,\qquad
+ \left.T\right|_{x=0}=
+ \frac{(1+c)q^t(1+q^2)}{1+q^{2t+2}}\,(S+T).
+$$
+In particular $0<c<1$ and $|b|<1$ throughout the rectangle. The image prefactor $1/[ay(1+q^N)]$ exceeds $1/24$, giving $J_t>q^t/32$, $V_t>q^t/16$, $V_{t-1}>V_t$ and $V_{t-1}<32q^t$. By (3), the absolute slopes in $x$ of $P$ and in $z$ of $\det(C,S+T)$ both exceed $2^{-16}q^{2t}/N^2$. The respective face magnitudes therefore exceed $2^{-31}q^{3t}/N^2$, with opposite signs on opposite faces. On $x=0$ the displayed coefficient multiplying $S+T$ is greater than $q^t$. Varying $x$ adds $xV_{t-1}/(8N)$ to $T_1$. Throughout the rectangle,
+$$
+ (S+T)_1<-2^{-10}q^t/N,\qquad T_1<-2^{-10}q^{2t}/N .                  \tag{4}
+$$
+
+For the [flat fiber of fundamental lifts][center], let $\xi_f$ denote the sign of the plaquette $f$ and $\kappa$ its Wilson mean. The relative price of a negative face is $N^{-8}$, giving $\kappa>1/2$. The cited two-replica bound gives $|\mathbb E(\xi_f\xi_{f'})-\kappa^2|\le(240N^{-8})^{t-1}$ between any source and sink leaves at the three lags. Each leaf on the pulse field acquires its own $\xi_f$. Every lift gives the same adjoint propagator and Pfaffian. The static magnetic plane and single electric plane are the only two planes with nonzero plaquette price at the fundamental representative. Their prices are at most $1-\sqrt{1-\varepsilon^2}\le\varepsilon^2$ per face, also on the fourth pulse. The signed change of action before multiplication by $\beta$ is therefore at most $2N^4\varepsilon^2$ in absolute value on **each** lift. Normalization changes each flat-fiber probability by relative error at most $e^{4\beta N^4\varepsilon^2}-1<64N^5\varepsilon^2$. Thus the leaf-pair error at finite amplitude is at most
+$$
+ \Delta=(240N^{-8})^{t-1}+64N^5\varepsilon^2 .
+$$
+
+Each term has leaf magnitude at most one in $\varepsilon$ units. The neutral thermal inverse has norm at most $N$ on the cap, spin traces cost four, each endpoint has at most 24 leaves, and the spatial sink has $N^3$ sites. The source average and centered difference each have total absolute weight one. Consequently every component of $C,T,S$ on a lift is bounded by $2^{12}N^5$, also before time averaging. Each component of its Wilson lift mean differs from $\kappa^2$ times the fundamental representative by at most $2^{12}N^5\Delta$. The bound for $S+T$ doubles. Expanding the two products in each determinant bounds the error against $\kappa^4$ times (3) by
+$$
+ 16(2^{12}N^5)^2\Delta=2^{28}N^{10}\Delta
+ <2^{-50}4^{-4t}/N .                                                     \tag{5}
+$$
+Indeed $240/N^8<2^{-32}(36/N)^8$, $36^{11}<2^{57}$ and $N^{16}\le2^{4N}$. After multiplication by $2^{50+8t}N$, the two summands on the left are bounded above by $2^{167-24t}$ and $2^{84+8t-196N}$, whose sum is less than one for $t\ge12$. Since $Nq^t<3t/2^t<1$, (5) is smaller than the face margins after multiplication by $\kappa^4>1/16$, and also smaller than the two component margins in (4) after multiplication by $\kappa^2$. The pulse remains in the positive-Pfaffian region. The free thermal inverse is bounded by $N$ throughout the cap and the two nonidentity link directions perturb the Wilson matrix by at most $32\varepsilon<1/N$ along the path from the flat field. Center flips preserve that matrix.
+
+Take tubes around the compact orbit under local gauge transformations, translations and all link signs. The normalized tube row is the integral of the **group average of the row times the Wilson density and Pfaffian**, divided by the integral of the group average of the density and Pfaffian. This follows from product Haar invariance of both the tube and the change of variables. At the generating field the quotient is exactly the Wilson-weighted lift mean of the full-origin row. The group-averaged integrands are continuous and invariant, and the averaged density is strictly positive throughout a common small neighborhood of this compact family. Uniform continuity then gives uniform convergence of the tube rows to these lift means as the radius decreases. The earlier distance-level argument gives continuity in $(x,z)$ at fixed radius. Choose the radius so the face signs and both component signs persist. The equal-mass choice above also applies, since adding finitely many sign flips preserves zero Haar mass of the orbit.
+
+For these tube columns the determinant identity
+$$
+ \widehat\delta
+ =\frac{T_1}{(S+T)_1}\det(C,S+T)
+  -\frac{C_1}{(S+T)_1}P
+$$
+holds throughout the rectangle. The tube radius can preserve face magnitudes greater than $2^{-37}q^{3t}/N^2$ and $|T_1|>2^{-14}q^{2t}/N$ by (4), (5). Also $J_t<q^t$, so (2) gives $|C_1|<3q^t/N$ and $|(S+T)_1|<2q^t/N$ at the fundamental representative. After the lift and tube errors both magnitudes are below $4q^t/N$. To prescribe $(P,\widehat\delta)=(u,v)$ in the scaled units, use the two continuous functions $P-u$ and $\det(C,S+T)-[v(S+T)_1+uC_1]/T_1$. The latter shift costs at most $2^{16}q^{-t}(|u|+|v|)$. Both opposite-face signs persist for $|u|+|v|\le 2^{-55}q^{4t}/N^2$. Poincaré–Miranda gives a common zero, and $T_1<0$ gives exact rank one at $u=v=0$. In the original units the realized targets therefore contain
+$$
+ |P|+|\widehat\delta|\le 2^{-55}\varepsilon^4 q^{4t}/N^2 .
+$$
+The construction includes the original Wilson probabilities of all lifts in each of the two independent histories. The unrestricted negative Ward endpoint remains open.
+
+[Autocorrelation, thermal-image, Jacobian and center-error replay](check_full_time_rank_one.py). OpenAI Codex calculation. Internal OpenAI Codex reviewer `scope_review` checked the pulse lags, relative spin signs, original Jacobian and invariant tube construction, then derived the all-lifts extension.
+
+[center]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/375d6163f41b28920b69e719b300b5aaa38eb3a5/n1/research/cliff40_20261126/15/b08_center_ward_20261128/reviews/center_covariance.md
 
 [issue]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/107
 [input]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/3b8a41f0ac63ea251f137d538906014e07d44d12

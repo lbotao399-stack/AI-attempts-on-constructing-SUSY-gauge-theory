@@ -42,7 +42,48 @@ $$
 $$
 To see this take $N=3\lceil e^{\beta/4}/3\rceil$, $\beta_N=4\log N$. At fixed $m$ the all-antiperiodic thermodynamic log pressure is 12-Lipschitz in stiffness. Indeed for each of the six plaquette orientations separately choose a transfer axis outside that plane. Its derivative with respect to that orientation's coupling is minus the mean of spatial plaquette defects per site, between $-2$ and zero by positivity of the one-slice thermal marginal. This argument works for six different positive couplings; telescope the six changes and pass to the volume limit. Thus on the mass cap $p(m,\beta)$ differs from the original finite pressure at $\beta_N$ by at most $C/N+C\log(2+\beta_N)/N^4+12|\beta_N-\beta|$. Take secants at $\tau\pm1/\beta$. The resulting error after division by the secant length is bounded by $C\beta e^{-\beta/4}$. The finite derivative throughout these secants is $(1+m)A+O_M(\beta^{-1/2}(1+\log\beta))$ by the donor on a slightly larger mass band. The factor $1+m$ varies by at most $C/\beta$ across a secant. Convexity traps both limiting slopes, proving (4) after dividing by $1+m$. This estimates a bare scalar insertion, including its contact normalization. The interacting signed Ward numerator with its two separated current projections is still open.
 
-[Finite trace, join-count and convexity checks](check_signed_thermal_pressure_limit.py). Internal OpenAI Codex reviewer `transfer_review` checked the spin comparison and exact thermal normalization and identified the sharper rectangular entropy input in (2). The finite-volume mass convexity and tangent are imported from their pinned proofs.
+## Both slopes on the whole cap, including the negative endpoint
+
+There is also a uniform comparison outside the shrinking band in (4). Write $W(p)=\sum_{\mu\,\mathrm{axes}}(1-\cos p_\mu)$ for the free Wilson term on $[-\pi,\pi]^4$ and $L=(W(p)+m)^2+\sum_{\mu\,\mathrm{axes}}\sin^2p_\mu$. For $|m|\le1/2592$, including both endpoints, the same physical pressure obeys
+$$
+ \left|\partial_m^\pm p(m,\beta)-
+     6\int_{[-\pi,\pi]^4}\frac{W(p)+m}{L}\frac{d^4p}{(2\pi)^4}\right|
+       \le C\beta^{-1/8}.                                                    \tag{5}
+$$
+In particular both slopes are greater than $119/100$ throughout the cap for sufficiently large $\beta$. The upper estimate for the difference of any two pressures divided by their mass difference follows by integrating (5); its error $C\beta^{-1/8}$ is independent of the width of the mass interval.
+
+For a proof let $p_{\rm g}(\beta)$ be the thermodynamic pure Wilson log pressure per site. The [quarter-power canonical comparison][routed] gives a uniform pressure error $C\beta_N^{-1/4}+C/N$ between the signed-minus-pure pressure on the running lattice and the free thermal pressure there. The proof of its first equation applies on the slightly larger interval $|m|\le2/2592$: the routed path lengths, Bessel eigenvalue shifts and Haar bounds are mass independent, the occupation matrix stays between $1-2/2592$ and $7+2/2592$, and the resulting Fock sandwich and one-bond relative bounds are uniform. This is precisely the [compact-subinterval hypothesis][form]; the curvature mask in later applications of the routed comparison is unnecessary here. Equation (1) and its pure counterpart, proved by taking the trivial Fock fiber in (2), transfer the estimate to the two thermodynamic pressures. Both are 12-Lipschitz in stiffness by the six one-slice comparisons above. Use the same $N=3\lceil e^{\beta/4}/3\rceil$ as in (4).
+
+In the free pressure $3\int\log L\,d^4p/(2\pi)^4$, write $w_\mu=1-\cos p_\mu$. Then
+$$
+ L=m^2+2(1+m)W+2\sum_{\mu<\nu\,\mathrm{axis\ pairs}} w_\mu w_\nu,
+ \qquad W\ge 2|p|^2/\pi^2 .
+$$
+The flat finite thermal pressure uses the corresponding momentum sum with an antiperiodic shift in time. Its difference from the integral is at most $C/N$ uniformly even at $m=0$. On cells farther than $C/N$ from the origin use $|\nabla_p\log L|\le C/|p|$ and sum the oscillations over spherical shells. The fixed number of central cells contribute at most $CN^{-4}(1+\log N)$, since the smallest sampled momentum norm is at least $\pi/N$ and the logarithmic singularity is integrable. Thus $p(m,\beta)-p_{\rm g}(\beta)$ is within $C\beta^{-1/4}$ of the displayed free pressure throughout the enlarged mass interval. Its free second mass derivative is bounded uniformly: $|\partial_m^2(3\log L)|\le6/L$, whose integral is bounded by the integrability of $1/W$. The first derivative is also bounded. The free second derivative in $\tau=\log(1+m)$ is therefore bounded. Trap both thermodynamic slopes by secants in $\tau$ of length $\beta^{-1/8}$; the free curvature cost and the pressure error divided by the length are both at most $C\beta^{-1/8}$. Converting the slopes to $m$ proves (5).
+
+For the strict sign take $d=1/2592$. The normalized integral of $W$ is 4. Enclosing the momentum cube in the four-ball of radius $2\pi$ gives $\int W^{-1}d^4p/(2\pi)^4\le\pi^2/8$. Since $\sum_{\mu\,\mathrm{axes}}w_\mu^2\ge W^2/4$, the expanded symbol gives $L/W\le m^2/W+2(1+m)+3W/4$ almost everywhere. Apply Jensen to the inverse of this positive quantity and use $L\ge2(1-d)W$ for the possible negative contribution $m/L$. The free integral in (5) is at least
+$$
+ 6\left[\frac1{5+2d+d^2\pi^2/8}-\frac{d\pi^2}{16(1-d)}\right]>\frac{119}{100}.
+$$
+The strict excess is independent of $m$. This supplies a sign for the original scalar derivative at fixed negative mass after the volume limit; the separated Ward fit involves its own current insertions.
+
+## Finite signed scalar and a complex neighborhood of the actual endpoint
+
+Write $F(m)=3\int\log L\,d^4p/(2\pi)^4$ for the free pressure just estimated. The original finite pressure differs from $p_{\rm g}(\beta)+F(m)$ by at most $C\beta^{-1/4}+\epsilon_N$ on the enlarged interval. Applying the same convex secants of length $(\beta^{-1/4}+\epsilon_N)^{1/2}$ now to the *finite* pressure gives
+$$
+ \left|V^{-1}\partial_m\log Z_m-F'(m)\right|
+ \le C(\beta^{-1/8}+\sqrt{\epsilon_N}) .
+$$
+This applies when the secants fit the enlarged interval, in particular on the running family at sufficiently large $N$. It holds on a fixed neighborhood of each cap endpoint by using a slightly smaller part of that enlarged interval. The finite bound is on the original signed insertion. At a possible infinite-volume kink, (5) bounds its slope jump by $2C\beta^{-1/8}$.
+
+On $\beta=4\log N$ the entire physical partition has no zero within complex mass distance $c\beta^{1/8}/V$ of *any* real point of the closed cap. To prove this, use the [original radial comparison][radial] $|Z_{m+z}|\le Z_{|1+m+z|-1}$. The new real mass is $m+\operatorname{Re} z+O(|z|^2)$ uniformly, and $F''$ is bounded. Integrate the finite scalar estimate along this real segment to get
+$$
+ \left|e^{-VF'(m)z}Z_{m+z}/Z_m\right|
+ \le \exp[CV(\beta^{-1/8}|z|+|z|^2)] .
+$$
+At radius $8c\beta^{1/8}/V$ this upper bound is at most two for a sufficiently small fixed $c$. The centered entire function equals one at zero. Summing its Cauchy coefficient bounds throughout the disk of one eighth the radius bounds its distance from one by $2/7$. All the original normalized finite Grassmann coefficients are consequently holomorphic on these endpoint disks since their undivided Berezin numerators are polynomials. In the shrinking critical-size band the [earlier disk][tangent] is larger. Zeros of the additional Ward calibration determinant are a separate condition.
+
+[Finite trace, join-count and convexity checks](check_signed_thermal_pressure_limit.py). Internal OpenAI Codex reviewer `transfer_review` checked the spin comparison and exact thermal normalization and identified the sharper rectangular entropy input in (2), and checked the whole-cap secants and Jensen lower bound. The finite-volume mass convexity and tangent are imported from their pinned proofs.
 
 [issue]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/107
 [input]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/4815a4bbfa5fa6b26557868588a5252b7536d3f7
@@ -55,3 +96,6 @@ To see this take $N=3\lceil e^{\beta/4}/3\rceil$, $\beta_N=4\log N$. At fixed $m
 [form]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5884e998493c44981587568f31c21cfe000da252/n1/research/october_ym_majorana_20261124/wilson/signed_window/fixed_negative_mass_pressure.md
 [convex]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5884e998493c44981587568f31c21cfe000da252/n1/research/team_20261124/b08/mass_convexity.md
 [tangent]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5884e998493c44981587568f31c21cfe000da252/n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_integrated_sea_zeros.md
+
+[routed]: routed_signed_pressure.md
+[radial]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5884e998493c44981587568f31c21cfe000da252/n1/research/october_ym_majorana_20261124/wilson/signed_window/wilson_complex_sea_sector.md

@@ -48,4 +48,14 @@ if __name__ == '__main__':
     test_concatenations()
     test_costs()
     test_kink_secants()
-    print('338 signed-transfer spectral joins, rectangular tree exponents and mass secants passed.')
+    d = F(1,2592)
+    assert 6*(1/(5+2*d+d*d*10/8)-d*10/(16*(1-d))) > F(119,100)
+    for w in product((F(0),F(1,4),F(1),F(2)),repeat=4):
+        for m in (-2*d,F(0),2*d):
+            kinetic = sum(w)
+            original = (kinetic+m)**2+sum(u*(2-u) for u in w)
+            split = m*m+2*(1+m)*kinetic+2*sum(w[i]*w[j] for i in range(4) for j in range(i))
+            assert original == split
+            if kinetic:
+                assert original/kinetic <= m*m/kinetic+2*(1+m)+3*kinetic/4
+    print('338 signed-transfer spectral joins, rectangular tree exponents and mass secants; 768 flat symbols and the rational slope floor passed.')
