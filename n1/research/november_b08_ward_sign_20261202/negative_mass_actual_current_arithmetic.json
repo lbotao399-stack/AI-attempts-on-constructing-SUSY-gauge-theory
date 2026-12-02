@@ -1,0 +1,16 @@
+{
+  "theorem_sha256": "71c2ae46c96e708d7595d66c8ce3a7eb2b7d5eaccf724ad49bcfc77e57b7f9dc",
+  "source_registry_sha256": "ab3f9a6337b520694e2e5b166f518f0c3ad0604e762fd485e0c10f763af3f970",
+  "exact_rational_checks": {
+    "energy_constant_plus_transfer_norm_constant": true,
+    "energy_log_coefficient_plus_transfer_norm_log_coefficient": true,
+    "haar_ball_denominator": true,
+    "single_bond_derivative_budget": true,
+    "both_bonds_derivative_budget": true,
+    "upper_source_exponent": true,
+    "inverse_source_exponent": true,
+    "finite_prefix_exp_five_bound": true,
+    "finite_prefix_bound": true
+  },
+  "scope": "Supplemental exact coefficient/provenance checks; analytic proof and distinct review are required. No evaluation of the full signed interacting integral."
+}

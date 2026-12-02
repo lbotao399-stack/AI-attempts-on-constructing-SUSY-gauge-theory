@@ -216,3 +216,71 @@ have no verified bound placing that prescribed family above all thresholds.
 B08.3.3 and the reviewed score \(1012/25=40.48\) remain unchanged. No
 unrestricted interacting Haar-integral computation or Lean verification
 is claimed for this continuation.
+
+
+## Actual current moments at the negative endpoint and the exact residual
+
+Continuation from `ec3d3baf853fc3dac03e77be2e987ff5e4de0125`, preserving
+the concurrent complete-source determinant and near-flat obstruction.
+The original complete-current suppliers are pinned at
+`7e9f165bab5eae628409d158ba6c9ec9f38cc2ce`.
+
+The [actual current-moment theorem](negative_mass_actual_current_moments.md)
+extends the full interacting energy and all four fundamental
+half-conjugation estimates to \(-3/4\le m\le-1/4\), \(\beta\ge1\).
+It also gives a stronger explicit current-relative plaquette bound.
+Here \(T\), \(T_{\chi_a}\), \(Z_N\), and \(c_2(t)\) retain the original
+complete transfer, two-step current mark, signed partition and current
+norm conventions, with \(t=N/3\):
+\[
+\frac{\displaystyle\sum_a\left\|
+\left(1-\frac12\operatorname{tr}U_p\right)^{1/2}
+T^{(t-2)/2}T_{\chi_a}T^{(N-t-2)/2}
+\right\|_2^2}{N^3Z_Nc_2(t)}
+\le
+\frac{\frac{14375}{2}+6\log(m+7)+3\log1536+
+\frac{2093}{10}\log\beta}{3\beta}.
+\]
+The norm and plaquette act at the original specified thermal cut.
+At \(m=-1/2\), \(\beta=4\log N\), the right side is exactly
+\[
+\frac{\frac{14375}{2}+6\log(13/2)+3\log1536+
+\frac{2093}{10}\log(4\log N)}{12\log N}
+\longrightarrow0.
+\]
+The proof retains the whole physical Fock space and uses the exact
+fully occupied-state expectation of the complete density to cancel the
+original Wilson convolution normalization. The four half-conjugation
+estimates retain their original energy constant; their mass term is
+exactly \(12\pi\) at the proposed endpoint. The displayed constants
+do not establish smallness for the finite prefix.
+
+The [native residual identity](native_heavy_spin_residual.md) gives the
+full temporal Wilson factorization with coefficient norm at most
+\(3/2\). Its Pfaffian-cofactor form extends through every singular
+background under the original signed integral. At the original
+separation \(N/3\ge12\), the two-source contact of temporal range one
+does not contribute. The full clover product still introduces its
+transported curvature differences and the spatial Wilson–Dirac
+operator acting on the gluino inside the source. All original force,
+coherent-source and cubic terms remain.
+
+These identities isolate the next required relative estimate for the
+changed complete sources. The new plaquette and kinetic bounds control
+the unchanged propagated current at their stated cut; they do not yet
+bound that changed-source residual. Therefore
+\(P_N(-1/2,4\log N)<0\) and B08.3.3 remain open.
+
+Evidence and distinct internal AI review:
+
+- [Current source registry](negative_mass_actual_current_sources.json) and [exact coefficient checks](negative_mass_actual_current_arithmetic.json).
+- [Current-moment review](negative_mass_actual_current_moments_review.md) and [source/hash receipt](negative_mass_actual_current_moments_review_receipt.json): `mass_bracket` authored the theorem; `rg_supplier` independently checked all six immutable source files and the complete analytic argument.
+- [Native residual review](native_heavy_spin_residual_review.md) and [source/hash receipt](native_heavy_spin_residual_review_receipt.json): `actual_sign` authored the identity; `mass_bracket` independently checked all three original source files, contacts, cofactor extension and complete product rule.
+- [Publication validation](negative_mass_current_publication_validation.json): coordinator checks, exact artifact bindings and index scope.
+
+All contributions are OpenAI ChatGPT, GPT-6 Astra Pro, under human
+operator Li Botao, on the existing Issue #150 task `cliff40-16` and
+PR #292. Earlier scientific files remain byte-identical. No numerical
+evaluation of the interacting integral or formal proof-assistant
+verification is claimed. The reviewed score remains
+\(1012/25=40.48\); no scoring change is requested.

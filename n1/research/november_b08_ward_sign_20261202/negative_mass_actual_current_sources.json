@@ -1,0 +1,49 @@
+{
+  "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "commit": "7e9f165bab5eae628409d158ba6c9ec9f38cc2ce",
+  "sources": [
+    {
+      "local_path": "current_moments/actual_current_logarithmic_normalization.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/normalization/actual_current_logarithmic_normalization.md",
+      "git_blob_sha1": "6ddfebdf8bf9503cf610cc08bca8af00546bdbca",
+      "sha256": "1fec807efe643cbd79644f564f2e6354aa1089f536d3b9082c19aa7e597f38cc",
+      "bytes": 22260
+    },
+    {
+      "local_path": "current_moments/complete_current_transport_limit.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/complete_current_transport_limit.md",
+      "git_blob_sha1": "3df23392760934406eace2455ef9a9f364cc95c5",
+      "sha256": "1a64d3f45b5a6dc43dcd849d8a3cbaca5693a6b6fa06dab8f3b9bf47097bf289",
+      "bytes": 7780
+    },
+    {
+      "local_path": "current_moments/complete_current_short_time_lower_bound.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/integrated/complete_current_short_time_lower_bound.md",
+      "git_blob_sha1": "4512df67272327851a26cf643faaedea4158a4e0",
+      "sha256": "31c10f08c89bc44994d7b432a8258701414461ebb832a3abc5acd49afec59153",
+      "bytes": 17496
+    },
+    {
+      "local_path": "current_moments/local_haar_current_transport.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/local_haar_current_transport.md",
+      "git_blob_sha1": "820f674de16035775130b823a60c11758a490cfb",
+      "sha256": "50105e8004662e81ce08fc589672b4caa4a6a631265adea99ba327c8f105c490",
+      "bytes": 18285
+    },
+    {
+      "local_path": "current_moments/polynomial_full_current_response.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/sources/polynomial_full_current_response.md",
+      "git_blob_sha1": "30eacc3a0a63b289689f6081e673376358205ea8",
+      "sha256": "acd1864c37695048a1fb5bde78cb8810b98f31a8a1c46aa3d080da81a05feb60",
+      "bytes": 25730
+    },
+    {
+      "local_path": "current_moments/complete_unpadded_source_energy.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/acceptance/complete_unpadded_source_energy.md",
+      "git_blob_sha1": "47e722dad64937daeee5eb2ed31ab0a076bca24a",
+      "sha256": "246147a5bea717fa886a45459ff773294f9f99149630527218ff694c3575ed34",
+      "bytes": 5823
+    }
+  ],
+  "claim": "Exact source-byte provenance only; not a new full interacting integral calculation."
+}

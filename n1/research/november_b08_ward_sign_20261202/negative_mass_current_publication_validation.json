@@ -1,0 +1,126 @@
+{
+  "parent_commit": "ec3d3baf853fc3dac03e77be2e987ff5e4de0125",
+  "parent_tree": "67e54876a440d6c7c84299a2b9313f66e8ad0caa",
+  "current_main_instructions": "3e6e980e15db69fdbd3c2ebe2d620229217efa3a",
+  "date": "2026-12-02",
+  "human_operator": "Li Botao",
+  "coordinator": "OpenAI ChatGPT, GPT-6 Astra Pro, /root",
+  "workstream": "Issue #150, task cliff40-16, PR #292, Wilson-Majorana B08.3.3",
+  "artifacts": [
+    {
+      "path": "n1/research/november_b08_ward_sign_20261202/negative_mass_actual_current_moments.md",
+      "sha256": "71c2ae46c96e708d7595d66c8ce3a7eb2b7d5eaccf724ad49bcfc77e57b7f9dc",
+      "git_blob_sha1": "d2f5ae701d9a543cf0525137374889a0ba318a21",
+      "bytes": 14587
+    },
+    {
+      "path": "n1/research/november_b08_ward_sign_20261202/negative_mass_actual_current_sources.json",
+      "sha256": "ab3f9a6337b520694e2e5b166f518f0c3ad0604e762fd485e0c10f763af3f970",
+      "git_blob_sha1": "4f60fcf6f4a7906848ee9628d7bb40b600c60f90",
+      "bytes": 2686
+    },
+    {
+      "path": "n1/research/november_b08_ward_sign_20261202/negative_mass_actual_current_arithmetic.json",
+      "sha256": "ed9c3c857bb16c68d197f115b80483366319a71f736fadd60496f3382852a760",
+      "git_blob_sha1": "793d026c32482aa9c63d39f365b905dc2155be63",
+      "bytes": 783
+    },
+    {
+      "path": "n1/research/november_b08_ward_sign_20261202/negative_mass_actual_current_moments_review.md",
+      "sha256": "1031542668eacd9f841afb887f5115ec6c2c8813b8c3899abcc4efce9d84481d",
+      "git_blob_sha1": "9644424de26c4155f625475c37998dbecb99ccdf",
+      "bytes": 5936
+    },
+    {
+      "path": "n1/research/november_b08_ward_sign_20261202/negative_mass_actual_current_moments_review_receipt.json",
+      "sha256": "55594a3245dfa7772724e0600d5466ada605d272bf1817ff812b563e7c9038fc",
+      "git_blob_sha1": "0dca64a6ce2294d17bd916138bb2a4a7bff2e0a0",
+      "bytes": 4063
+    },
+    {
+      "path": "n1/research/november_b08_ward_sign_20261202/native_heavy_spin_residual.md",
+      "sha256": "e5ababf889f232faa564e4fd1f751ba291e18ecc1bb4d249c527584b49310bbf",
+      "git_blob_sha1": "077fc4d3bf04a1b9ab7bdcd376d2a9c358a4ad36",
+      "bytes": 9770
+    },
+    {
+      "path": "n1/research/november_b08_ward_sign_20261202/native_heavy_spin_residual_review.md",
+      "sha256": "ed4f6c982b63a0127d548fdc30cb342b231bcb3c1f1076aea9d2bc7374586b20",
+      "git_blob_sha1": "4a9758f5dbafb19074817c7c2df421ac7c805a2e",
+      "bytes": 5533
+    },
+    {
+      "path": "n1/research/november_b08_ward_sign_20261202/native_heavy_spin_residual_review_receipt.json",
+      "sha256": "a64c12ad7b47f78f6ec70445aa79493718bd404c80a8a5d4bca00e9360eda1d6",
+      "git_blob_sha1": "2151ffb1e29613c201616254d6b15ae5d252c6a5",
+      "bytes": 2523
+    }
+  ],
+  "coordinator_exact_checks": {
+    "energy_plus_transfer_constant": true,
+    "energy_plus_transfer_log_coefficient": true,
+    "haar_ball_denominator": true,
+    "one_bond_mass_domain": true,
+    "both_bonds_mass_domain": true,
+    "source_energy_constant": true,
+    "thermal_contact_separation": true
+  },
+  "distinct_internal_reviews": {
+    "negative_mass_actual_current_moments": "Accepted by /root/rg_supplier; six original source byte checks and full analytic proof scope recorded in review receipt.",
+    "native_heavy_spin_residual": "Accepted by /root/mass_bracket; three original source byte checks, full-spinor algebra, entire cofactors and contacts recorded in review receipt."
+  },
+  "locally_available_prior_scientific_files_preserved": {
+    "n1/research/november_b08_ward_sign_20261202/compact_negative_thermal.md": "ec0c0039bd0e3fbf898e9deb2a6d14f9a11a39d2e866940a50d2375512ce754d",
+    "n1/research/november_b08_ward_sign_20261202/compact_negative_thermal_review_receipt.json": "053d81cbb68089a975eb59a3e837bfaf88b2f747ac352a8a59b8198aab9dee1b",
+    "n1/research/november_b08_ward_sign_20261202/compact_publication_validation.json": "809fbf6dabcc81a4f152685ca7e82dd58f1a163c2eb4af9097be0952289d6e7d",
+    "n1/research/november_b08_ward_sign_20261202/compact_uniform_matrix_receipt.jsonl": "8fb702d13607058fd13d5df6dada2bb371119b245d75fab5f98129a3e68e8871",
+    "n1/research/november_b08_ward_sign_20261202/compact_uniform_matrix_review_receipt.json": "ba95392c9a55b7a9cc28ce96efddcfdd9ee3a054055be57b0c50ef79f7231166",
+    "n1/research/november_b08_ward_sign_20261202/wide_negative_thermal_receipt.jsonl": "b9b5cbcbcb6ead782a44c10ec90a11623fb6505125970e278cde2e0aca3a8bfb",
+    "n1/research/november_b08_ward_sign_20261202/verify_compact_negative_thermal.py": "0c0361812ace2b7c1a8505a18b151345d1c30a600d9896d925aff50eb87be14e",
+    "n1/research/november_b08_ward_sign_20261202/verify_wide_negative_thermal.py": "aa7d0f68856d91d7c51407b716727946ce3e4b900ff75499b359ed4612376f25",
+    "n1/research/november_b08_ward_sign_20261202/wide_negative_thermal_comparator.md": "d819381dca302850cd6ef1d2f97dd27f31a671e8be3d3b2819e91fe7ff8a6fe6",
+    "n1/research/november_b08_ward_sign_20261202/wide_negative_thermal_independent_review.md": "651974bf9a27db09a99dcf78220913e57524140303851b3fc9753979effd6a15",
+    "n1/research/november_b08_ward_sign_20261202/wide_negative_thermal_publication_validation.json": "42683a9d3a699af4e9b164c3439758ddc68cd4546f6e54c54d41e473c0285599",
+    "n1/research/november_b08_ward_sign_20261202/wide_negative_thermal_independent_review_receipt.json": "52c7c240d787f7960f07d5623d4288f6bedb2ae29aedda62c0fdff9d11036137",
+    "n1/research/november_b08_ward_sign_20261202/compact_uniform_matrix_margin.md": "00d09ba9fb19d79d0affddfd9bcd937841e7ccff5f507b5dcf83536c0c48ca1a",
+    "n1/research/november_b08_ward_sign_20261202/verify_compact_uniform_matrix.py": "dca7ea276f08dd8bd98568edde28ec2736cd7a45fbf8603c6fe8cfb0097ac8a4",
+    "n1/research/november_b08_ward_sign_20261202/compact_mass_domain_and_current_positivity.md": "03c90418d76b9bebbf4d306e64b33ed5cb1538ece6059f6df0521ae9fc538b3f",
+    "n1/research/november_b08_ward_sign_20261202/compact_negative_thermal_review.md": "f8d6a54ef91e918f9330499b290bdeca30a342b7e39068c13a26a23eb65027b2",
+    "n1/research/november_b08_ward_sign_20261202/compact_uniform_matrix_review.md": "c95c4d984af5594a789b2ecf359d375805172a6d2966039b2031ac69c8943a60",
+    "n1/research/november_b08_ward_sign_20261202/compact_negative_thermal_receipt.jsonl": "31b4ae964eeead563220ec37642abbfb0932bdaa99b87c26ba296839843850a1",
+    "n1/research/november_b08_ward_sign_20261202/comparator_source_audit.md": "0be67c133c5b2b475889668fc28a61160196db75179c62e5beeb0da5e3474b27"
+  },
+  "all_other_prior_paths_preserved_by_base_tree": true,
+  "local_scientific_checkout_is_sparse": true,
+  "index_validation": {
+    "fixture": "Git-tree path/heading/archive metadata fixture, not a full scientific checkout",
+    "generator_git_blob": "3dc443f5f6b4144233ad2d437675d297c85325bf",
+    "baseline_index_git_blob": "f4e3865e3abd2c83647bbdd45a61afdf68ab98b9",
+    "baseline_generator_check_passed": true,
+    "expected_only_row_change": "november_b08_ward_sign_20261202 file count 40 to 49",
+    "expected_total_directories": 96,
+    "regenerated_index_check_required_before_commit": true
+  },
+  "interacting_integral_numerically_evaluated": false,
+  "new_proof_assistant_verification": false,
+  "changed_source_relative_error_proved": false,
+  "prescribed_coupling_negative_endpoint_proved": false,
+  "score": "1012/25",
+  "score_increment": "0",
+  "scoring_files_changed": false,
+  "reviewed_scientific_packet_parent": "510bba3054d5e6e555561947b875ad2d2da67017",
+  "concurrent_scientific_files_preserved": {
+    "n1/research/november_b08_ward_sign_20261202/complete_source_map_determinant.md": "c9ffab0e217345eb8afafa2081a29b9ff6ed3093",
+    "n1/research/november_b08_ward_sign_20261202/complete_source_map_independent_review.md": "ae74d7a0829cda09528c544815e163c8cf82be16",
+    "n1/research/november_b08_ward_sign_20261202/complete_source_map_receipt.json": "dd655ec9f65c8dd0855b96bb545cdc6fb4d83df5",
+    "n1/research/november_b08_ward_sign_20261202/complete_source_map_sources.json": "255c654680ecb41a82fc95224c114ea48e9ba270",
+    "n1/research/november_b08_ward_sign_20261202/continuation_integration_receipt.json": "591e3c55e655375c729d42a681d2342a42a187ca",
+    "n1/research/november_b08_ward_sign_20261202/continuation_scope_review.md": "eb159e38fba4814a7edffd0aad9326b8932cfa0b",
+    "n1/research/november_b08_ward_sign_20261202/near_flat_source_manifest.json": "06648867dfaf68894abd59387643371f30102351",
+    "n1/research/november_b08_ward_sign_20261202/near_flat_two_history_independent_review.md": "c9da73b3b93515753338929aa60412ece925a449",
+    "n1/research/november_b08_ward_sign_20261202/near_flat_two_history_obstruction.md": "eb112710eee8de65eac9f09c3496d14fb463bcf8",
+    "n1/research/november_b08_ward_sign_20261202/near_flat_two_history_receipt.json": "94951bff1993e6bfe76fe116c5137b73bf8fb5dc",
+    "n1/research/november_b08_ward_sign_20261202/verify_complete_source_map_determinant.py": "a266145cf15a6401c1acbf886e84a6d17c07a560",
+    "n1/research/november_b08_ward_sign_20261202/verify_near_flat_two_history.py": "52a81245f4c3aefa192a1b65aba7911df5d204cb"
+  }
+}

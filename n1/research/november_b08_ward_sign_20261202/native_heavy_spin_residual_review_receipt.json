@@ -1,0 +1,53 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/mass_bracket",
+  "author_reviewed": "ChatGPT, GPT-6 Astra Pro, /root/actual_sign",
+  "human_operator": "Li Botao",
+  "date": "2026-12-02",
+  "verdict": "Accepted as exact full-source cofactor reduction; no sign theorem or score credit.",
+  "reviewed_file": "native_heavy_spin_residual.md",
+  "reviewed_sha256": "e5ababf889f232faa564e4fd1f751ba291e18ecc1bb4d249c527584b49310bbf",
+  "review_file": "native_heavy_spin_residual_review.md",
+  "review_sha256": "ed4f6c982b63a0127d548fdc30cb342b231bcb3c1f1076aea9d2bc7374586b20",
+  "source_commit": "7e9f165bab5eae628409d158ba6c9ec9f38cc2ce",
+  "source_checks": [
+    {
+      "repository_path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "git_blob_sha1": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "bytes": 17273,
+      "independent_fetch_and_hash_match": true
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/complete_adjoint_bilinear_and_score.md",
+      "git_blob_sha1": "3ed2f6fe864bbe0926cdd6a2c53373b87c7237e7",
+      "sha256": "9f023ec3fdf721876e3634f00f7443f1390bb7ff453d1df3f03530e75fce6b81",
+      "bytes": 21607,
+      "independent_fetch_and_hash_match": true
+    },
+    {
+      "repository_path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/additive_sources/complete_color_traced_remainder.md",
+      "git_blob_sha1": "82d971e5d800ed2eab2121ef6b3b9adf6c194d92",
+      "sha256": "098d1a56b5ac393ca8fc06cbd39f0f4470455bb6b12938e21447f2d66dc606e4",
+      "bytes": 8183,
+      "independent_fetch_and_hash_match": true
+    }
+  ],
+  "checked": [
+    "full Wilson decomposition at mass -1/2",
+    "temporal factor multiplication and -3/4 sign",
+    "full coefficient norm <=3/2",
+    "temporal positive square >=I/4",
+    "oriented entire Pfaffian cofactor extension",
+    "separated contact range 0,+1,-1",
+    "complete transported clover product rule",
+    "electric/magnetic Clifford order",
+    "all native Wilson, product, Bianchi, force and cubic terms retained",
+    "flat spatial operator obstruction within its stated scope",
+    "unchanged-current versus changed-source moment distinction"
+  ],
+  "full_interacting_integral_evaluated": false,
+  "formal_proof_assistant_verification": false,
+  "external_human_review": false,
+  "score_increment": "0",
+  "final_full_mass_arguments_reread": true
+}
