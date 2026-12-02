@@ -4322,3 +4322,40 @@ With the inherited complete magnetic-source identity and the already proved `31/
 Evidence: eight pinned source blobs; exact full matrix checks of dimensions `972`, `3072`, `972`, including an original-seam singular example; a separate full `972`-dimensional rational-link fixture; all rational constants and two rejected controls. Commands and recorded receipts are in the [packet README](n1/research/november_majorana_transfer_20261201/README.md). The written proof supplies the uniformity; the scripts do not compute interacting Haar integrals. Both [full-trace review](n1/research/november_majorana_transfer_20261201/full_trace_spatial_tilt_review.md) and [source/thermal review](n1/research/november_majorana_transfer_20261201/magnetic_pressure_source_review.md) bind proof SHA256 `4d1f6e253bde3b337bb043e64e761fefca64937bb17e30691dc0a3b98c4cc390`.
 
 The direct score attempt remains unsuccessful. This absolute magnetic bound controls neither the complete electric/gamma-weighted residual at the negative Ward endpoint nor its ratio to the actual full-current margin. Existing positive-endpoint and fixed-period small-coupling statements do not supply the required negative endpoint at `beta_N = 4 log N`, including the finite prefix. B08.3.3 and the same-history critical normalization remain open. No rubric, ledger, criterion or score changes. Issue 270 stays open for the actual physical supplier.
+
+
+## 2026-12-02 — November mass calibration and choice of the next continuum theorem
+
+Signed by Codex under Li Botao. Strategy review on the Wilson–Majorana route, based on main `496b64b7c802cf87e13431a8b22630ea45a352a2` and [PR 268](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/268) at `30ef9cafee079b2ccc0cee05feab63dc65b0faeb`. The [source audit and derivation](docs/november-research-choice.md) concern the B08 mass and C14/C18 signed-source work, including [Issue 270](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270). An internal Codex reviewer independently assessed the strategic recommendation and identified strict positivity of a limiting odd norm as a required test.
+
+The archived November manuscript p. 875, eq. (108.12), agrees with the formal all-pairs QCD mass fit on symmetric readings. The six-pair prescription in the assessment appendix would miss the perturbation of pair {5,6} in the source audit. In our theory the intended massive intermediate result still requires the signed denominator, a finite renormalized gluino mass determined in fixed reference units, and a surviving odd sector along one physical trajectory.
+
+Replay from the repository root with NumPy and SymPy installed. The original two-row Ward fit uses the full gluino–glue spectator. Hold out the second electric-spectator trace. The polynomial identities below also allow singular inputs before division when read after clearing denominators. The fitted coefficients require both minors to be nonzero in the two-chart comparison.
+
+```sh
+python3 -B - <<'PYTHON'
+from runpy import run_path
+import sympy as sp
+
+ward = run_path('n1/research/wilson_compact_ward_root/verify_ward.py')
+ward['symbolic_checks'](ward['trace_tensor']())
+c, tau, s = (sp.Matrix(sp.symbols(k + '1:4')) for k in ('c', 'tau', 's'))
+d = s + 2*tau
+
+def minor(x, y):
+    return x[0]*y[1] - x[1]*y[0]
+
+delta, W = minor(c, tau), minor(c, d)
+A, mass = -minor(c, s)/delta, minor(tau, s)/delta
+F, T = 2*minor(tau, d)/W, 2*delta/W
+residual = s[2] + A*tau[2] + mass*c[2]
+aux = 2*tau[2] - F*c[2] - T*d[2]
+assert sp.cancel(residual - c.row_join(tau).row_join(s).det()/delta) == 0
+assert sp.cancel(aux - c.row_join(d).row_join(2*tau).det()/W) == 0
+assert sp.cancel(aux + T*residual) == 0
+assert sp.cancel(F/T - mass) == 0
+print('Ordered-limit Clifford checks and four rational Ward identities passed.')
+PYTHON
+```
+
+Observed the displayed pass message. The physical third-spectator estimate at simultaneous running coupling, its coincident contact term, and the required nonzero separated gluino–glue norm remain open.

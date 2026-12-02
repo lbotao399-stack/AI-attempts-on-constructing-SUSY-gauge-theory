@@ -4,6 +4,8 @@
 
 Wilson–Majorana remains the active core route. Existing ownership, branches, physical conventions, full source family and scientific acceptance criteria continue to apply. Archived routes stay archived. October pure Yang–Mills reproduction, formalization and finite examples are supporting tasks when they supply a specific missing step of this program.
 
+The [2 December research recommendation](docs/november-research-choice.md) compares the two November endpoints and proposes a first continuum theorem at a fixed positive renormalized gluino mass, with a separate spectator test of the current normalization.
+
 ## Pinned starting sources
 
 The [submission index](https://github.com/yang-mills-group/submissions) distinguishes receipt dates from the 25 November archive/update. The massive-QCD source was received on 4 November; the chiral source and updated manuscript on 15 November. Later assessments have limited human review.
