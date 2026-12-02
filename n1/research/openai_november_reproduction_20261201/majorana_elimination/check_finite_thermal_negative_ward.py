@@ -7,7 +7,8 @@ from math import factorial, prod
 from mpmath import iv
 
 
-def thermal_ward(period, mass, return_rows=False, *, compact_holonomy=False, with_ratio_slope=False):
+def thermal_ward(period, mass, return_rows=False, *, compact_holonomy=False, with_ratio_slope=False,
+                 return_amplitudes=False):
     h = period // 3
     zero = iv.mpf(0)
     ivmass = iv.mpf(mass.numerator) / mass.denominator if isinstance(mass, F) else mass
@@ -96,6 +97,8 @@ def thermal_ward(period, mass, return_rows=False, *, compact_holonomy=False, wit
                     sums[idx][2] += weight*derivative*(ee+em)
     plus, minus = sums
     assert plus[0] > 0 and minus[0] > 0
+    if return_amplitudes:
+        return sums
     scale = plus[0]*minus[0]
     num = (plus[1]*minus[2]-minus[1]*plus[2])/scale
     den = -(plus[0]*minus[2]+minus[0]*plus[2])/scale

@@ -56,6 +56,8 @@ $$
 $$
 Either energy insertion may be centered by the **same** constant at each stiffness. Along an interval on which both row denominators are nonzero, integrate these four responses from the candidate stiffness to a finite upper stiffness and then take the latter to infinity. The compact theorem supplies the boundary matrix. If the candidate has negative determinant, at least one of the four integrated responses has absolute value greater than $19/500000$, since a two-by-two matrix has operator norm at most twice its largest absolute entry. This is an improper integral of the actual response with its sign; the limit exists by the two boundary matrices. It is a necessary test at one specified cutoff and mass.
 
+[First logarithmic response at this endpoint and its critical-window limit](holonomy_ward_response.md).
+
 [issue]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/107
 [input]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/2884479e96bbbca2c66eced24fe7853116d2fd2a
 [nov]: https://github.com/yang-mills-group/QCD/blob/9b2971888b9d525431bdb398ae2cb3ac33bf28e5/docs/mass-current-normalization.md
