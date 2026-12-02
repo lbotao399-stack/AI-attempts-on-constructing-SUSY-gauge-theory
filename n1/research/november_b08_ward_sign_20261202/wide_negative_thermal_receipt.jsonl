@@ -1,0 +1,21 @@
+{"analytic_constants": {"all_N_ge": 96, "raw_P_upper_coefficient": "-4/25", "raw_P_scale": "N^-8 * 2^(-2N/3)", "normalized_matrix_smallest_singular_value_ge": "1/60000000000000000"}}
+{"N": 36, "mass": "-1/2", "P_over_2pp": [-945734141664, -945734141663, 1000000000000], "delta_over_2pp": [1191492778136, 1191492778137, 1000000000000], "normalized_matrix_smallest_singular_value_gt": "1/6"}
+{"N": 39, "mass": "-1/2", "P_over_2pp": [-913629454780, -913629454779, 1000000000000], "delta_over_2pp": [1152025970209, 1152025970210, 1000000000000], "normalized_matrix_smallest_singular_value_gt": "1/6"}
+{"N": 42, "mass": "-1/2", "P_over_2pp": [-886409847160, -886409847159, 1000000000000], "delta_over_2pp": [1119085346230, 1119085346231, 1000000000000], "normalized_matrix_smallest_singular_value_gt": "1/6"}
+{"N": 45, "mass": "-1/2", "P_over_2pp": [-863063281608, -863063281607, 1000000000000], "delta_over_2pp": [1091172025451, 1091172025452, 1000000000000], "normalized_matrix_smallest_singular_value_gt": "1/6"}
+{"N": 48, "mass": "-1/2", "P_over_2pp": [-842831368442, -842831368441, 1000000000000], "delta_over_2pp": [1067213512303, 1067213512304, 1000000000000], "normalized_matrix_smallest_singular_value_gt": "1/6"}
+{"N": 51, "mass": "-1/2", "P_over_2pp": [-825137332256, -825137332255, 1000000000000], "delta_over_2pp": [1046422153508, 1046422153509, 1000000000000], "normalized_matrix_smallest_singular_value_gt": "1/6"}
+{"N": 54, "mass": "-1/2", "P_over_2pp": [-809536154540, -809536154539, 1000000000000], "delta_over_2pp": [1028206530725, 1028206530726, 1000000000000], "normalized_matrix_smallest_singular_value_gt": "1/6"}
+{"N": 57, "mass": "-1/2", "P_over_2pp": [-795679765680, -795679765679, 1000000000000], "delta_over_2pp": [1012113987097, 1012113987098, 1000000000000], "normalized_matrix_smallest_singular_value_gt": "1/6"}
+{"N": 60, "mass": "-1/2", "P_over_2pp": [-783292445222, -783292445221, 1000000000000], "delta_over_2pp": [997792216590, 997792216591, 1000000000000], "normalized_matrix_smallest_singular_value_gt": "1/6"}
+{"N": 63, "mass": "-1/2", "P_over_2pp": [-772153201961, -772153201960, 1000000000000], "delta_over_2pp": [984962926450, 984962926451, 1000000000000], "normalized_matrix_smallest_singular_value_gt": "1/6"}
+{"N": 66, "mass": "-1/2", "P_over_2pp": [-762082981065, -762082981064, 1000000000000], "delta_over_2pp": [973403369903, 973403369904, 1000000000000], "normalized_matrix_smallest_singular_value_gt": "1/6"}
+{"N": 69, "mass": "-1/2", "P_over_2pp": [-752935251885, -752935251884, 1000000000000], "delta_over_2pp": [962933139265, 962933139266, 1000000000000], "normalized_matrix_smallest_singular_value_gt": "1/6"}
+{"N": 72, "mass": "-1/2", "P_over_2pp": [-744588994420, -744588994419, 1000000000000], "delta_over_2pp": [953404553242, 953404553243, 1000000000000], "normalized_matrix_smallest_singular_value_gt": "1/6"}
+{"N": 75, "mass": "-1/2", "P_over_2pp": [-736943409560, -736943409559, 1000000000000], "delta_over_2pp": [944695548463, 944695548464, 1000000000000], "normalized_matrix_smallest_singular_value_gt": "1/6"}
+{"N": 78, "mass": "-1/2", "P_over_2pp": [-729913883625, -729913883624, 1000000000000], "delta_over_2pp": [936704346734, 936704346735, 1000000000000], "normalized_matrix_smallest_singular_value_gt": "1/6"}
+{"N": 81, "mass": "-1/2", "P_over_2pp": [-723428876511, -723428876510, 1000000000000], "delta_over_2pp": [929345401693, 929345401694, 1000000000000], "normalized_matrix_smallest_singular_value_gt": "1/6"}
+{"N": 84, "mass": "-1/2", "P_over_2pp": [-717427497737, -717427497736, 1000000000000], "delta_over_2pp": [922546280717, 922546280718, 1000000000000], "normalized_matrix_smallest_singular_value_gt": "1/6"}
+{"N": 87, "mass": "-1/2", "P_over_2pp": [-711857600370, -711857600369, 1000000000000], "delta_over_2pp": [916245239710, 916245239711, 1000000000000], "normalized_matrix_smallest_singular_value_gt": "1/6"}
+{"N": 90, "mass": "-1/2", "P_over_2pp": [-706674268850, -706674268849, 1000000000000], "delta_over_2pp": [910389317537, 910389317538, 1000000000000], "normalized_matrix_smallest_singular_value_gt": "1/6"}
+{"N": 93, "mass": "-1/2", "P_over_2pp": [-701838609317, -701838609316, 1000000000000], "delta_over_2pp": [904932824639, 904932824640, 1000000000000], "normalized_matrix_smallest_singular_value_gt": "1/6"}

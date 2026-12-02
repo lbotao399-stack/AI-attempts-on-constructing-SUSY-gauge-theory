@@ -1,0 +1,176 @@
+{
+  "schema_version": 1,
+  "review_date": "2026-12-01",
+  "review_timezone": "America/Los_Angeles",
+  "human_operator": "Li Botao",
+  "reviewer": {
+    "system": "OpenAI ChatGPT",
+    "model": "GPT-6 Astra Pro",
+    "agent": "/root/score_audit",
+    "type": "distinct internal AI analytic and scope review",
+    "external_human_refereeing": false,
+    "formal_proof_kernel_verification": false
+  },
+  "research_author_agent": "/root/negative_endpoint",
+  "decision": {
+    "free_comparator_theorem": "accepted",
+    "actual_auxiliary_interval": "verified by inherited all-mass normalization and polynomiality",
+    "actual_interacting_lower_endpoint_sign": "unproved",
+    "actual_current_comparison": "unproved",
+    "new_construction_credit": "0",
+    "reviewed_score_unchanged": "1012/25",
+    "decimal_score_unchanged": "40.48",
+    "B08.3.3": "open"
+  },
+  "artifacts": [
+    {
+      "file": "wide_negative_thermal_comparator.md",
+      "bytes": 19015,
+      "sha256": "d819381dca302850cd6ef1d2f97dd27f31a671e8be3d3b2819e91fe7ff8a6fe6",
+      "git_blob": "d3b501ffe24df72c76380287197ef331438d0868"
+    },
+    {
+      "file": "verify_wide_negative_thermal.py",
+      "bytes": 9325,
+      "sha256": "aa7d0f68856d91d7c51407b716727946ce3e4b900ff75499b359ed4612376f25",
+      "git_blob": "441c19006c7c5ff4afc70555140a2cf40256bc77"
+    },
+    {
+      "file": "wide_negative_thermal_receipt.jsonl",
+      "bytes": 4299,
+      "sha256": "b9b5cbcbcb6ead782a44c10ec90a11623fb6505125970e278cde2e0aca3a8bfb",
+      "git_blob": "729d841712f0049eb7e430876f4f7f70960c05b4"
+    },
+    {
+      "file": "wide_negative_thermal_independent_review.md",
+      "bytes": 13359,
+      "sha256": "651974bf9a27db09a99dcf78220913e57524140303851b3fc9753979effd6a15",
+      "git_blob": "4f718668860a427c0cd897af0235da272fbd338c"
+    }
+  ],
+  "independent_execution": {
+    "command": "python -I -B verify_wide_negative_thermal.py",
+    "exit_code": 0,
+    "finite_periods": [
+      36,
+      39,
+      42,
+      45,
+      48,
+      51,
+      54,
+      57,
+      60,
+      63,
+      66,
+      69,
+      72,
+      75,
+      78,
+      81,
+      84,
+      87,
+      90,
+      93
+    ],
+    "finite_period_count": 20,
+    "analytic_constant_checks": "passed",
+    "every_prefix_det_lt": "-1/2",
+    "every_prefix_normalized_delta_gt": "3/4",
+    "every_prefix_frobenius_squared_lt": "9",
+    "every_prefix_norm_positive": true,
+    "every_prefix_smallest_singular_value_gt": "1/6",
+    "N36_P_over_2pp": [
+      -945734141664,
+      -945734141663,
+      1000000000000
+    ],
+    "N93_P_over_2pp": [
+      -701838609317,
+      -701838609316,
+      1000000000000
+    ],
+    "author_receipt_inspected": true,
+    "author_receipt_claimed_as_independent_transcript": false,
+    "unchanged_verifier_rerun_after_prose_amendment": false
+  },
+  "analytic_tail": {
+    "periods": "Every integer N >= 96 with 3 dividing N",
+    "mass": "-1/2",
+    "separation": "N/3",
+    "raw_free_numerator_upper_bound": "-(4/25) N^-8 2^(-2N/3)",
+    "raw_units": "pinned free comparator units; common positive color/spin and divided-clover unit and free vacuum removed",
+    "normalized_matrix_smallest_singular_value_ge": "1/60000000000000000",
+    "all_spatial_modes": true,
+    "all_four_fermion_photon_orientation_pairs": true,
+    "electric_spatial_zero_term": true,
+    "separated_contact_support_checked": true,
+    "constant_Maxwell_potential_mode": "omitted only as in the existing free comparator prescription; no claim about original compact holonomies"
+  },
+  "actual_interval": {
+    "coupling": "g_N^2=1/log N; beta_N=4 log N",
+    "required_periods": "Every integer N >= 36 with 3 dividing N",
+    "lower": "-1/2",
+    "upper": "1+2*24^(12*N^4)*N^(192*N^4)*(416*N)^(4*N/3)",
+    "partition_floor_strict": "[1/(2^63 N^6)]^(N^4)",
+    "both_temporal_parities": true,
+    "source_coefficients": "complete finite normalized mass-polynomial coefficients, real analytic on interval",
+    "interior_Ward_determinant_nonvanishing": false,
+    "old_manifest_modified": false,
+    "original_critical_cap_enlarged": false,
+    "inherited_upper_endpoint_awarded_again": false
+  },
+  "primary_sources": [
+    {
+      "commit": "8acf787e26b8e7dd12e973d5f33c1361e8da886e",
+      "path": "n1/research/openai_november_reproduction_20261201/majorana_elimination/finite_thermal_critical_mass.md",
+      "git_blob": "6f45b6c39dcb2e616b22adc95f71179c2846164f"
+    },
+    {
+      "commit": "8acf787e26b8e7dd12e973d5f33c1361e8da886e",
+      "path": "n1/research/openai_november_reproduction_20261201/majorana_elimination/finite_thermal_negative_ward.md",
+      "git_blob": "e86c93c640034b90700def4484004baaae9921f4"
+    },
+    {
+      "commit": "8acf787e26b8e7dd12e973d5f33c1361e8da886e",
+      "path": "n1/research/openai_november_reproduction_20261201/majorana_elimination/check_finite_thermal_negative_ward.py",
+      "git_blob": "04096aef5d5d6b30f118bc0bd90aebef5c900f00"
+    },
+    {
+      "commit": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/mass/complete_heavy_mass_polynomial_margin.md",
+      "git_blob": "0178745115361ae7ba320b086b4eeb1d8d71af35"
+    },
+    {
+      "commit": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+      "path": "n1/research/cliff40_20261126/15/b08_tuning_existence_20261128/normalization/explicit_signed_partition_floor.md",
+      "git_blob": "d69be5f68cfd7e2d4b1cea9757565efb5be63d92"
+    },
+    {
+      "commit": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+      "path": "n1/research/cliff40_20261126/15/b08_tuning_existence_20261128/inputs/wilson_mass_normalization.md",
+      "git_blob": "4ee9b8002ebc3b729d54cf3f2a25879079a0f901"
+    },
+    {
+      "commit": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/reviews/acceptance_scope_and_mass_domain_audit.md",
+      "git_blob": "0219964d4bd2e6d3b3cd7f08fc4e4d1e06a0876b"
+    },
+    {
+      "commit": "dca73e7869c364b5a1a712f1da1ce65a6974ef6a",
+      "path": "n1/research/stage25_20261124/source_transfer_theorem.md",
+      "git_blob": "75324f1cb1179284b54652d2eb2dc8f16e2087a5"
+    }
+  ],
+  "review_contributions": [
+    "Requested and independently checked the exact weighted-variance identity establishing nonnegative full-current mode weights.",
+    "Corrected contact-support wording and normalization scope wording before accepting the final draft.",
+    "At coordinator request independently verified inherited actual auxiliary interval, both temporal parities, all-degree finite source bounds, and finite mass-response bounds."
+  ],
+  "unproved": [
+    "Actual interacting negative numerator on the declared lower side.",
+    "Actual normalized current matrix comparison within the stated tolerance and required positive actual row norms.",
+    "Original critical or controlled-residual witness in [-1/2592,1/2592].",
+    "Admissibility at an original Ward root, compatible all-depth trajectory, critical source and locality identification."
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-01",
+  "timezone": "America/Los_Angeles",
+  "human_operator": "Li Botao",
+  "system": "OpenAI ChatGPT",
+  "model": "GPT-6 Astra Pro",
+  "task_issue": 150,
+  "task_id": "cliff40-16",
+  "route": "Wilson-Majorana",
+  "milestone": "B08.3.3",
+  "existing_pull_request": 292,
+  "parent_commit": "19e10c33f331228a425338449d3ecc6c88a646ef",
+  "main_instructions_read_at": "3e6e980e15db69fdbd3c2ebe2d620229217efa3a",
+  "artifacts": [
+    {
+      "path": "n1/research/november_b08_ward_sign_20261202/wide_negative_thermal_comparator.md",
+      "bytes": 19015,
+      "sha256": "d819381dca302850cd6ef1d2f97dd27f31a671e8be3d3b2819e91fe7ff8a6fe6",
+      "git_blob": "d3b501ffe24df72c76380287197ef331438d0868"
+    },
+    {
+      "path": "n1/research/november_b08_ward_sign_20261202/verify_wide_negative_thermal.py",
+      "bytes": 9325,
+      "sha256": "aa7d0f68856d91d7c51407b716727946ce3e4b900ff75499b359ed4612376f25",
+      "git_blob": "441c19006c7c5ff4afc70555140a2cf40256bc77"
+    },
+    {
+      "path": "n1/research/november_b08_ward_sign_20261202/wide_negative_thermal_receipt.jsonl",
+      "bytes": 4299,
+      "sha256": "b9b5cbcbcb6ead782a44c10ec90a11623fb6505125970e278cde2e0aca3a8bfb",
+      "git_blob": "729d841712f0049eb7e430876f4f7f70960c05b4"
+    },
+    {
+      "path": "n1/research/november_b08_ward_sign_20261202/wide_negative_thermal_independent_review.md",
+      "bytes": 13359,
+      "sha256": "651974bf9a27db09a99dcf78220913e57524140303851b3fc9753979effd6a15",
+      "git_blob": "4f718668860a427c0cd897af0235da272fbd338c"
+    },
+    {
+      "path": "n1/research/november_b08_ward_sign_20261202/wide_negative_thermal_independent_review_receipt.json",
+      "bytes": 7033,
+      "sha256": "52c7c240d787f7960f07d5623d4288f6bedb2ae29aedda62c0fdff9d11036137",
+      "git_blob": "0ee08f220e018c0df5876c2da37e2da50dd0017c"
+    },
+    {
+      "path": "n1/research/november_b08_ward_sign_20261202/comparator_source_audit.md",
+      "bytes": 6486,
+      "sha256": "0be67c133c5b2b475889668fc28a61160196db75179c62e5beeb0da5e3474b27",
+      "git_blob": "2a0e5a78a6bf7f6d381038e38a9d13131f6a3791"
+    }
+  ],
+  "verification": {
+    "author_full_prefix": "passed: N=36,39,...,93 and analytic constant checks",
+    "distinct_AI_review_full_prefix": "passed; exact hashes bound in independent review receipt",
+    "coordinator_command": "python -I -B verify_wide_negative_thermal.py --period 36 63 93",
+    "coordinator_result": "passed",
+    "verifier_float_literals": 0,
+    "receipt_finite_period_count": 20,
+    "original_source_cross_check": "see separately attributed comparator_source_audit.md",
+    "formal_proof_kernel_verified": false,
+    "external_human_refereed": false
+  },
+  "index_generation": {
+    "generator": "docs/maintenance/research_index.py",
+    "generator_git_blob": "3dc443f5f6b4144233ad2d437675d297c85325bf",
+    "base_git_tree": "e280cabee2b9a3b8ad545caea4a8cf3165e0ed89",
+    "base_archive_git_blob": "54c7eb8f9a7cd05dd1488a6779603564b4de8aa5",
+    "fixture": "Git-tree path inventory, unchanged indexed headings, exact original PR archive, and new scoped files",
+    "baseline_index_exactly_reproduced": true,
+    "commands": [
+      "python -I -B docs/maintenance/research_index.py",
+      "python -I -B docs/maintenance/research_index.py --check"
+    ],
+    "scientific_checkout": false,
+    "repository_wide_tests_claimed": false
+  },
+  "scientific_status": {
+    "free_comparator": "proved for every N>=36 divisible by 3 at mass -1/2",
+    "actual_auxiliary_interval": "available by inherited signed partition and source results",
+    "actual_negative_Ward_numerator": "unproved",
+    "critical_cap_tuning": "unproved",
+    "new_score_credit": "0",
+    "reviewed_score": "1012/25",
+    "milestone_changes": []
+  }
+}
