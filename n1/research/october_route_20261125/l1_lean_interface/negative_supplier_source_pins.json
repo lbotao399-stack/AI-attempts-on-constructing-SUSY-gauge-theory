@@ -1,0 +1,263 @@
+{
+  "checked_at": "2026-12-02 10:52 Asia/Shanghai",
+  "task": "Issue 123 / PR 277 / L1 / C16",
+  "scope": "Read-only source audit and source-conditioned supplier exclusion; physical fixed-negative endpoint unresolved",
+  "heads": {
+    "main": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+    "pr277": "0fa46f63364b291abf68f50a4f096535064f5f64",
+    "pr268": "332f34f82e2713a88061efed9420bbcc72c25cb1",
+    "pr281": "2bc57b5463c73de062896a27f60ef98e4bfe50db"
+  },
+  "sources": [
+    {
+      "repo": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "path": "AGENTS.md",
+      "git_blob_sha": "c213b7184d68cad5eeba65358e50b3eeffebd4c9",
+      "line_count": 85,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2bc49aaff6fcbe8e9540c05a3938772989327073/AGENTS.md",
+      "used_ranges": []
+    },
+    {
+      "repo": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "path": "NOVEMBER-CONSTRUCTION-PRIORITY.md",
+      "git_blob_sha": "2291965f892ce36cbf42b84f2bae7d3afae8bd76",
+      "line_count": 43,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2bc49aaff6fcbe8e9540c05a3938772989327073/NOVEMBER-CONSTRUCTION-PRIORITY.md",
+      "used_ranges": []
+    },
+    {
+      "repo": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "path": "COORDINATION.md",
+      "git_blob_sha": "7ce8c528b4c01424743b9e6ea04677cc25589c03",
+      "line_count": 143,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2bc49aaff6fcbe8e9540c05a3938772989327073/COORDINATION.md",
+      "used_ranges": []
+    },
+    {
+      "repo": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "path": "CONTRIBUTING.md",
+      "git_blob_sha": "102277df991646e9e8250bd7e91bef2d744495a8",
+      "line_count": 167,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2bc49aaff6fcbe8e9540c05a3938772989327073/CONTRIBUTING.md",
+      "used_ranges": []
+    },
+    {
+      "repo": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "0fa46f63364b291abf68f50a4f096535064f5f64",
+      "path": "n1/research/october_route_20261125/l1_lean_interface/PhysicalWard.lean",
+      "git_blob_sha": "c882724b8d4eae3c06329e5bd5798c2a9a441d3a",
+      "line_count": 187,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0fa46f63364b291abf68f50a4f096535064f5f64/n1/research/october_route_20261125/l1_lean_interface/PhysicalWard.lean",
+      "used_ranges": [
+        [
+          20,
+          35
+        ],
+        [
+          86,
+          102
+        ],
+        [
+          148,
+          165
+        ]
+      ]
+    },
+    {
+      "repo": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "0fa46f63364b291abf68f50a4f096535064f5f64",
+      "path": "n1/research/october_route_20261125/l1_lean_interface/NativeWardMargin.lean",
+      "git_blob_sha": "749a212d3645c9046d03c1057f24ca6971a475e9",
+      "line_count": 156,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0fa46f63364b291abf68f50a4f096535064f5f64/n1/research/october_route_20261125/l1_lean_interface/NativeWardMargin.lean",
+      "used_ranges": []
+    },
+    {
+      "repo": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "0fa46f63364b291abf68f50a4f096535064f5f64",
+      "path": "n1/research/october_route_20261125/l1_lean_interface/november_physical_input_audit.md",
+      "git_blob_sha": "89a5c23e01adac37c1c867bcc26fc6838c81611c",
+      "line_count": 424,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0fa46f63364b291abf68f50a4f096535064f5f64/n1/research/october_route_20261125/l1_lean_interface/november_physical_input_audit.md",
+      "used_ranges": []
+    },
+    {
+      "repo": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "332f34f82e2713a88061efed9420bbcc72c25cb1",
+      "path": "n1/research/openai_november_reproduction_20261201/majorana_elimination/two_probe_ward_calibration.md",
+      "git_blob_sha": "36e4303c4256f620cc2f1b4a397020831c05055d",
+      "line_count": 122,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/332f34f82e2713a88061efed9420bbcc72c25cb1/n1/research/openai_november_reproduction_20261201/majorana_elimination/two_probe_ward_calibration.md",
+      "used_ranges": [
+        [
+          3,
+          25
+        ],
+        [
+          41,
+          52
+        ],
+        [
+          80,
+          87
+        ]
+      ]
+    },
+    {
+      "repo": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "332f34f82e2713a88061efed9420bbcc72c25cb1",
+      "path": "n1/research/openai_november_reproduction_20261201/majorana_elimination/full_spatial_ward_mass.md",
+      "git_blob_sha": "a0993d28dedb3321bf13cab40b29fcae61662c9f",
+      "line_count": 98,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/332f34f82e2713a88061efed9420bbcc72c25cb1/n1/research/openai_november_reproduction_20261201/majorana_elimination/full_spatial_ward_mass.md",
+      "used_ranges": [
+        [
+          3,
+          9
+        ],
+        [
+          71,
+          81
+        ]
+      ]
+    },
+    {
+      "repo": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "332f34f82e2713a88061efed9420bbcc72c25cb1",
+      "path": "n1/research/openai_november_reproduction_20261201/majorana_elimination/full_ward_breaking_spectrum.md",
+      "git_blob_sha": "55371d8d21e012d30a486907fd7a2087fe13eb60",
+      "line_count": 90,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/332f34f82e2713a88061efed9420bbcc72c25cb1/n1/research/openai_november_reproduction_20261201/majorana_elimination/full_ward_breaking_spectrum.md",
+      "used_ranges": [
+        [
+          3,
+          7
+        ],
+        [
+          58,
+          58
+        ],
+        [
+          81,
+          81
+        ]
+      ]
+    },
+    {
+      "repo": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/signed/inputs/original_condition.md",
+      "git_blob_sha": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "line_count": 167,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9942eea8a4cdf52620a997b54ae41ccb4e47ddd1/n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/signed/inputs/original_condition.md",
+      "used_ranges": [
+        [
+          41,
+          63
+        ],
+        [
+          76,
+          90
+        ]
+      ]
+    },
+    {
+      "repo": "yang-mills-group/OpenAI-QCD-20261104",
+      "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "path": "proof/YM/Massive/Target/Calibration.lean",
+      "git_blob_sha": "8302b0a7d1e41c3c48877bc86c54815501490b69",
+      "line_count": 215,
+      "url": "https://github.com/yang-mills-group/OpenAI-QCD-20261104/blob/53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7/proof/YM/Massive/Target/Calibration.lean",
+      "used_ranges": [
+        [
+          158,
+          211
+        ]
+      ]
+    }
+  ],
+  "live_threads": [
+    {
+      "number": 123,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/123",
+      "latest_comments": [
+        {
+          "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/123#issuecomment-7320642539"
+        },
+        {
+          "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/123#issuecomment-7325193400"
+        },
+        {
+          "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/123#issuecomment-7325780885"
+        }
+      ]
+    },
+    {
+      "number": 154,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/154",
+      "latest_comments": [
+        {
+          "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/154#issuecomment-7319793829"
+        },
+        {
+          "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/154#issuecomment-7328577296"
+        }
+      ]
+    },
+    {
+      "number": 270,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270",
+      "latest_comments": [
+        {
+          "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270#issuecomment-7314943264"
+        },
+        {
+          "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270#issuecomment-7316299032"
+        }
+      ]
+    },
+    {
+      "number": 277,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/277",
+      "latest_comments": [
+        {
+          "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/277#issuecomment-7325777045"
+        },
+        {
+          "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/277#issuecomment-7327746296"
+        }
+      ]
+    },
+    {
+      "number": 268,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/268",
+      "latest_comments": [
+        {
+          "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/268#issuecomment-7331740694"
+        },
+        {
+          "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/268#issuecomment-7331921664"
+        },
+        {
+          "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/268#issuecomment-7332057872"
+        }
+      ]
+    },
+    {
+      "number": 281,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/281",
+      "latest_comments": []
+    }
+  ],
+  "verification": {
+    "command": "python -I -B outputs/verify_negative_supplier.py",
+    "result": "PASS: 4340 exact rational checks",
+    "lean": "Not run; not found on PATH or default elan toolchain path"
+  },
+  "original_archive_sha256": "4a56dbb4e4f03575aa59b74a0d126b59b5c9d4c92db2f896e241af680bb12b78",
+  "publication_note": "Exact native archived manifest verified against all source blobs. This compact publication view omits duplicate source and comment excerpts, preserving immutable pins and links."
+}
