@@ -1,0 +1,254 @@
+{
+  "status": "PASS",
+  "exact_assertions": 1319,
+  "groups": {
+    "affine numerator invariance": 24,
+    "affine original reader response": 24,
+    "affine physical denominator changes by original Wronskian": 24,
+    "all four source outputs": 72,
+    "all independent ordered history products": 24,
+    "all-period logarithmic-ray initial budget": 1,
+    "all-period logarithmic-ray monotonicity threshold": 1,
+    "all-period logarithmic-ray ratio algebra": 1,
+    "both-arc single-gap derivative square": 12,
+    "compensated squared-norm identity": 24,
+    "complete electric transverse nondegeneracy": 24,
+    "complete four-spinor frame": 1,
+    "complete original coherent adjoints": 72,
+    "complex electric Gram determinant": 24,
+    "complex electric Schur complement": 24,
+    "complex least-squares identity": 48,
+    "complex null reader equality": 24,
+    "complex optimal subtraction": 24,
+    "current Schur derivative pairing": 24,
+    "current-reader discriminant identity": 24,
+    "exact Pythagorean residual reduction": 24,
+    "exact current Schur denominator": 24,
+    "exact current and null norms": 24,
+    "exact current null overlap": 24,
+    "exact projected diagnostic multiplier": 12,
+    "exact projected diagnostic relative norm": 12,
+    "exact weighted derivative pairing": 24,
+    "full complex null-shift invariance": 48,
+    "full mass-shift and null decomposition": 96,
+    "improvement over unprojected denominator": 24,
+    "literal centered stencil": 48,
+    "literal transverse heavy source": 24,
+    "nonvacuous one-sided negative sign": 52,
+    "nonzero imaginary subtraction retained": 12,
+    "one-sided exact signed mass criterion": 96,
+    "one-sided mass criterion Cauchy control": 96,
+    "one-sided sufficient criterion is nonvacuous": 1,
+    "ordinary full Fock partition": 24,
+    "original Clifford matrices": 2,
+    "original Ward determinant": 24,
+    "original Ward reader direction": 24,
+    "positive original Ward weight": 24,
+    "positive original current data": 24,
+    "projected diagnostic retains numerator sign": 12,
+    "tightened derivative Cauchy lower bound": 24,
+    "unshortened projected Ward identity": 24
+  },
+  "fixtures": [
+    {
+      "N": 36,
+      "beta": "12",
+      "phase": "1",
+      "numerator_sign": 1,
+      "ward_weight_positive": true,
+      "nonzero_imaginary_subtraction": false
+    },
+    {
+      "N": 36,
+      "beta": "12",
+      "phase": "3/5 + 4*I/5",
+      "numerator_sign": -1,
+      "ward_weight_positive": true,
+      "nonzero_imaginary_subtraction": true
+    },
+    {
+      "N": 36,
+      "beta": "72",
+      "phase": "1",
+      "numerator_sign": -1,
+      "ward_weight_positive": true,
+      "nonzero_imaginary_subtraction": false
+    },
+    {
+      "N": 36,
+      "beta": "72",
+      "phase": "3/5 + 4*I/5",
+      "numerator_sign": -1,
+      "ward_weight_positive": true,
+      "nonzero_imaginary_subtraction": true
+    },
+    {
+      "N": 36,
+      "beta": "144",
+      "phase": "1",
+      "numerator_sign": -1,
+      "ward_weight_positive": true,
+      "nonzero_imaginary_subtraction": false
+    },
+    {
+      "N": 36,
+      "beta": "144",
+      "phase": "3/5 + 4*I/5",
+      "numerator_sign": -1,
+      "ward_weight_positive": true,
+      "nonzero_imaginary_subtraction": true
+    },
+    {
+      "N": 39,
+      "beta": "13",
+      "phase": "1",
+      "numerator_sign": 1,
+      "ward_weight_positive": true,
+      "nonzero_imaginary_subtraction": false
+    },
+    {
+      "N": 39,
+      "beta": "13",
+      "phase": "3/5 + 4*I/5",
+      "numerator_sign": -1,
+      "ward_weight_positive": true,
+      "nonzero_imaginary_subtraction": true
+    },
+    {
+      "N": 39,
+      "beta": "78",
+      "phase": "1",
+      "numerator_sign": -1,
+      "ward_weight_positive": true,
+      "nonzero_imaginary_subtraction": false
+    },
+    {
+      "N": 39,
+      "beta": "78",
+      "phase": "3/5 + 4*I/5",
+      "numerator_sign": -1,
+      "ward_weight_positive": true,
+      "nonzero_imaginary_subtraction": true
+    },
+    {
+      "N": 39,
+      "beta": "156",
+      "phase": "1",
+      "numerator_sign": -1,
+      "ward_weight_positive": true,
+      "nonzero_imaginary_subtraction": false
+    },
+    {
+      "N": 39,
+      "beta": "156",
+      "phase": "3/5 + 4*I/5",
+      "numerator_sign": -1,
+      "ward_weight_positive": true,
+      "nonzero_imaginary_subtraction": true
+    },
+    {
+      "N": 48,
+      "beta": "16",
+      "phase": "1",
+      "numerator_sign": 1,
+      "ward_weight_positive": true,
+      "nonzero_imaginary_subtraction": false
+    },
+    {
+      "N": 48,
+      "beta": "16",
+      "phase": "3/5 + 4*I/5",
+      "numerator_sign": -1,
+      "ward_weight_positive": true,
+      "nonzero_imaginary_subtraction": true
+    },
+    {
+      "N": 48,
+      "beta": "96",
+      "phase": "1",
+      "numerator_sign": -1,
+      "ward_weight_positive": true,
+      "nonzero_imaginary_subtraction": false
+    },
+    {
+      "N": 48,
+      "beta": "96",
+      "phase": "3/5 + 4*I/5",
+      "numerator_sign": -1,
+      "ward_weight_positive": true,
+      "nonzero_imaginary_subtraction": true
+    },
+    {
+      "N": 48,
+      "beta": "192",
+      "phase": "1",
+      "numerator_sign": -1,
+      "ward_weight_positive": true,
+      "nonzero_imaginary_subtraction": false
+    },
+    {
+      "N": 48,
+      "beta": "192",
+      "phase": "3/5 + 4*I/5",
+      "numerator_sign": -1,
+      "ward_weight_positive": true,
+      "nonzero_imaginary_subtraction": true
+    },
+    {
+      "N": 96,
+      "beta": "32",
+      "phase": "1",
+      "numerator_sign": 1,
+      "ward_weight_positive": true,
+      "nonzero_imaginary_subtraction": false
+    },
+    {
+      "N": 96,
+      "beta": "32",
+      "phase": "3/5 + 4*I/5",
+      "numerator_sign": -1,
+      "ward_weight_positive": true,
+      "nonzero_imaginary_subtraction": true
+    },
+    {
+      "N": 96,
+      "beta": "192",
+      "phase": "1",
+      "numerator_sign": -1,
+      "ward_weight_positive": true,
+      "nonzero_imaginary_subtraction": false
+    },
+    {
+      "N": 96,
+      "beta": "192",
+      "phase": "3/5 + 4*I/5",
+      "numerator_sign": -1,
+      "ward_weight_positive": true,
+      "nonzero_imaginary_subtraction": true
+    },
+    {
+      "N": 96,
+      "beta": "384",
+      "phase": "1",
+      "numerator_sign": -1,
+      "ward_weight_positive": true,
+      "nonzero_imaginary_subtraction": false
+    },
+    {
+      "N": 96,
+      "beta": "384",
+      "phase": "3/5 + 4*I/5",
+      "numerator_sign": -1,
+      "ward_weight_positive": true,
+      "nonzero_imaginary_subtraction": true
+    }
+  ],
+  "complete_fock_states_per_fixture": 4,
+  "original_spinor_outputs_per_fixture": 4,
+  "complete_independent_history_pairs": 6144,
+  "nonvacuous_one_sided_mass_cases": 52,
+  "nonreal_complete_fixtures": 12,
+  "python_sympy_version": "1.14.0",
+  "verifier_sha256": "e96efde10671bda8afc3bab20d87c9efbde71c6a5afa626d843c770d8e32a3af",
+  "scope": "Independent finite full-trace identities and exact scalar budgets. No interacting Wilson integral, physical uniform residual estimate or score credit."
+}

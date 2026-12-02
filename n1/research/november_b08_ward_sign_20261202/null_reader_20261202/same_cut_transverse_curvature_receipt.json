@@ -1,0 +1,280 @@
+{
+  "status": "PASS",
+  "exact_assertions": 335,
+  "groups": {
+    "actual full clover relative source square": 2,
+    "admissible mean upper bound": 16,
+    "all four clover leaves Cauchy coefficient one quarter": 4,
+    "all original spinor outputs retained": 1,
+    "both exact differentiated-density terms": 1,
+    "centered spatial difference exact normalization": 2,
+    "clover orthogonal to original null source after full auxiliary trace": 2,
+    "complete Gaussian transfer positivity": 1,
+    "complete Gaussian transfer selfadjointness": 1,
+    "complete auxiliary factor two": 4,
+    "complete auxiliary overlap with null reader": 4,
+    "complete centered spatial difference factor one": 2,
+    "complete current leaf Jensen bound": 8,
+    "complete differentiated three-occupation support": 2,
+    "complete electric transverse null pairing": 1,
+    "complete elementary one-occupation support": 6,
+    "complete fundamental determinant": 4,
+    "complete fundamental real trace": 4,
+    "complete fundamental unitarity": 4,
+    "complete retained source squares": 3,
+    "complete scalar spectral interval": 4,
+    "complete sixteen-state ordinary partition": 3,
+    "complete spatial Clifford Ward weight": 3,
+    "complete spatial Clifford norm": 3,
+    "complete spatial forward difference factor four": 2,
+    "complete three forward spatial planes factor thirty six": 2,
+    "complete three spatial Clifford planes factor nine": 2,
+    "complete uncentered holonomy chord": 4,
+    "complete unitary multiplier norm": 4,
+    "complete weighted column positivity": 4,
+    "complex optimal scalar subtraction": 12,
+    "correct piecewise transverse bound": 16,
+    "exact full Bessel Riccati equation": 1,
+    "exact full holonomy null orthogonality": 4,
+    "exact full holonomy transverse square": 4,
+    "exact scalar null orthogonality": 4,
+    "exact upper barrier domain": 1,
+    "full SU2 clover scalar square": 4,
+    "full clover auxiliary norm factor two": 2,
+    "full clover leaf SU2 determinant": 3,
+    "full clover leaf SU2 unitarity": 3,
+    "full four-leaf clover antiadjunction": 4,
+    "full four-leaf clover exact trace zero": 4,
+    "full reader commutation": 4,
+    "full three-mode canonical contacts": 9,
+    "full two-arc differentiated elementary mixed zero": 36,
+    "identity shift stays in exact null direction": 4,
+    "immutable source Git blob": 8,
+    "immutable source SHA-256": 8,
+    "immutable source byte count": 8,
+    "large upper bound cannot enter decreasing branch": 1,
+    "literal complete scalar projection": 4,
+    "original complete electric scalar sign": 1,
+    "original electric Schur scale from complete columns": 1,
+    "original full spinor frame": 2,
+    "original lambda0 logarithmic derivative": 1,
+    "outward rational scalar receipt enclosure": 8,
+    "positive original reader weight": 4,
+    "projected scalar square factor four improvement": 1,
+    "retained positive scalar remainder": 4,
+    "sharp bounded scalar variance": 4,
+    "sharp scalar variance equality": 1,
+    "small-mean clover branch exercised": 2,
+    "spatial clover transport complete trace zero": 8,
+    "spatial clover transport scalar-square preservation": 8,
+    "strict exact Bessel lower barrier enclosure": 8,
+    "strict exact Bessel upper barrier enclosure": 8,
+    "strict full electric Schur square": 1,
+    "strict improved electric scalar enclosure": 8,
+    "strict lower barrier crossing derivative": 1,
+    "strict positive electric scalar enclosure": 8,
+    "transfer retains every occupation pattern": 1,
+    "unchanged full Gaussian transverse ratio lower bound": 3,
+    "universal scalar transverse cap": 4,
+    "upper root endpoint equality at beta2": 1
+  },
+  "complete_curvature_fixture": {
+    "full_spinor_outputs": 4,
+    "full_auxiliary_dimension": 2,
+    "gauge_values_per_finite_ensemble": 4,
+    "complete_columns_per_gauge_value": 2,
+    "weight_cases": [
+      {
+        "G_plus": 5,
+        "c1_centered_derivative": 3,
+        "mean_deficit": "47351866/63417705",
+        "scalar_transverse_square": "2315494531706576/4021805307467025",
+        "full_holonomy_transverse_square": "3763694124693104/4021805307467025"
+      },
+      {
+        "G_plus": 5,
+        "c1_centered_derivative": -3,
+        "mean_deficit": "30355358/40485315",
+        "scalar_transverse_square": "928032663606224/1639060730649225",
+        "full_holonomy_transverse_square": "1536444701827376/1639060730649225"
+      },
+      {
+        "G_plus": 7,
+        "c1_centered_derivative": 0,
+        "mean_deficit": "1923986/2574165",
+        "scalar_transverse_square": "9879294798928/17228446162785",
+        "full_holonomy_transverse_square": "6203592715184/6626325447225"
+      },
+      {
+        "G_plus": 11,
+        "c1_centered_derivative": 10,
+        "mean_deficit": "489624578/655939245",
+        "scalar_transverse_square": "49600076372174992/86051258626234005",
+        "full_holonomy_transverse_square": "402595724671849136/430256293131170025"
+      }
+    ]
+  },
+  "complete_clover_fixture": {
+    "complete_leaves_per_clover": 4,
+    "retained_oriented_terms_per_clover": 8,
+    "complete_spatial_planes": 3,
+    "full_auxiliary_dimension": 2,
+    "source_cases": [
+      {
+        "source": "null current",
+        "source_square": "474127/50",
+        "largest_actual_leaf_mean": "378594968/943038603",
+        "clover_relative_square": "553120494163/5210288281575",
+        "forward_relative_square": "623539242496/5210288281575"
+      },
+      {
+        "source": "transverse electric",
+        "source_square": "147519179453/1920214350",
+        "largest_actual_leaf_mean": "66641905124823451004/139116280907063424159",
+        "clover_relative_square": "80703125252555818802089/768617452011525418478475",
+        "forward_relative_square": "21084250476909737947136/153723490402305083695695"
+      }
+    ],
+    "scope": "Full auxiliary multiplication at the same cut; no identification with the physical colour-contracted internal heavy mark."
+  },
+  "exact_bessel_coefficient_enclosures": [
+    {
+      "beta": 2,
+      "scalar_lower_numerator": 73527171898,
+      "scalar_upper_numerator": 73527171899,
+      "denominator": 1099511627776,
+      "positive_series_terms_per_Bessel": 36
+    },
+    {
+      "beta": 3,
+      "scalar_lower_numerator": 108569095748,
+      "scalar_upper_numerator": 108569095749,
+      "denominator": 1099511627776,
+      "positive_series_terms_per_Bessel": 38
+    },
+    {
+      "beta": 4,
+      "scalar_lower_numerator": 101103098744,
+      "scalar_upper_numerator": 101103098745,
+      "denominator": 1099511627776,
+      "positive_series_terms_per_Bessel": 40
+    },
+    {
+      "beta": 8,
+      "scalar_lower_numerator": 61298421569,
+      "scalar_upper_numerator": 61298421570,
+      "denominator": 1099511627776,
+      "positive_series_terms_per_Bessel": 48
+    },
+    {
+      "beta": 12,
+      "scalar_lower_numerator": 42680334500,
+      "scalar_upper_numerator": 42680334501,
+      "denominator": 1099511627776,
+      "positive_series_terms_per_Bessel": 56
+    },
+    {
+      "beta": 16,
+      "scalar_lower_numerator": 32639172126,
+      "scalar_upper_numerator": 32639172127,
+      "denominator": 1099511627776,
+      "positive_series_terms_per_Bessel": 64
+    },
+    {
+      "beta": 32,
+      "scalar_lower_numerator": 16764087264,
+      "scalar_upper_numerator": 16764087265,
+      "denominator": 1099511627776,
+      "positive_series_terms_per_Bessel": 96
+    },
+    {
+      "beta": 64,
+      "scalar_lower_numerator": 8487665280,
+      "scalar_upper_numerator": 8487665281,
+      "denominator": 1099511627776,
+      "positive_series_terms_per_Bessel": 160
+    }
+  ],
+  "complete_gaussian_transversality_fixture": {
+    "complete_bosonic_values": 2,
+    "complete_canonical_modes": 3,
+    "complete_fock_states": 8,
+    "complete_slice_states": 16,
+    "complete_elementary_rows": 6,
+    "complete_differentiated_rows": 2,
+    "direct_trace_periods": [
+      {
+        "N": 36,
+        "t": 12,
+        "complete_mixed_pairs": 12
+      },
+      {
+        "N": 39,
+        "t": 13,
+        "complete_mixed_pairs": 12
+      },
+      {
+        "N": 48,
+        "t": 16,
+        "complete_mixed_pairs": 12
+      }
+    ],
+    "scope": "Existing consistent auxiliary Gaussian-slice model; not Wilson gauge quadrature."
+  },
+  "immutable_source_files": [
+    {
+      "path": "n1/research/november_b08_ward_sign_20261202/gram_changed_source_20261202/reader_closed_current_gram.md",
+      "commit": "e29f4c008f45ef84958ac43ecf7689e26127646a",
+      "sha256": "15341ef2337a9ee6c63bb5fd2454e671ff6b795e7be9beed009d56357a7df6ea",
+      "git_blob_sha1": "f1bfec2c8d7cfac1b7ce5e2afa662c71afab6465"
+    },
+    {
+      "path": "n1/research/openai_november_reproduction_20261201/rg/WARD_READER_NULL_DIRECTION.md",
+      "commit": "c851d09810471aafb3c927d4d61b08db0e80c834",
+      "sha256": "1a888184ba562a6ce13ab1d33d1353ec94aefd3a208a6675ba72524770222d53",
+      "git_blob_sha1": "17dc17b479facf26e28e3b1bc06e6a527b029f55"
+    },
+    {
+      "path": "n1/research/november_b08_ward_sign_20261202/native_heavy_spin_residual.md",
+      "commit": "2c176c5f0366f673052eabea30a6cc0397d39f59",
+      "sha256": "e5ababf889f232faa564e4fd1f751ba291e18ecc1bb4d249c527584b49310bbf",
+      "git_blob_sha1": "077fc4d3bf04a1b9ab7bdcd376d2a9c358a4ad36"
+    },
+    {
+      "path": "n1/research/november_b08_ward_sign_20261202/gaussian_slice_source_comparison_obstruction.md",
+      "commit": "2c176c5f0366f673052eabea30a6cc0397d39f59",
+      "sha256": "1aa12c83f0af1d20365c56ba8a7aba8e881211ebd3d6cfb3fed60fd9adfd7f92",
+      "git_blob_sha1": "84c8dec1894e5f23b62966f5cb748b2b6e257329"
+    },
+    {
+      "path": "n1/research/november_b08_ward_sign_20261202/current_normalized_heavy_halo/connection/canonical_electric_metric_connection.md",
+      "commit": "7afea40e945d02113c0045ad58025cbc67d4ed1d",
+      "sha256": "a11eede503f217134280cb098467f3114e7908c95c2b4d84703018e7621a49f1",
+      "git_blob_sha1": "8207ea7906e681cf9bbcdbfe8bc8905e7dcfcb7b"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/complete_adjoint_bilinear_and_score.md",
+      "commit": "7e9f165bab5eae628409d158ba6c9ec9f38cc2ce",
+      "sha256": "9f023ec3fdf721876e3634f00f7443f1390bb7ff453d1df3f03530e75fce6b81",
+      "git_blob_sha1": "3ed2f6fe864bbe0926cdd6a2c53373b87c7237e7"
+    },
+    {
+      "path": "proof/YM/Massive/Target/Calibration.lean",
+      "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "sha256": "847cf32f30bbff346e5a2209d9ec85651006b9247ced9f709e3795ffce2364d7",
+      "git_blob_sha1": "8302b0a7d1e41c3c48877bc86c54815501490b69"
+    },
+    {
+      "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "commit": "7e9f165bab5eae628409d158ba6c9ec9f38cc2ce",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "git_blob_sha1": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5"
+    }
+  ],
+  "proof_sha256": "546e5d42c89642e289069f873f5bdeb49fb31ff78ce5d1df995e9d9b506bdc70",
+  "verifier_sha256": "92fc114e70205a3cdd42e8b6a93ad62e93c7ea6f279b0134bfdbd2754020983f",
+  "source_manifest_sha256": "69bfdcb7f79828ae096c62f282bfec93739ff12e5851d724bfb8a1235af73809",
+  "python": "3.12.16",
+  "sympy": "1.14.0",
+  "scope": "Exact finite full-row variance, unitary-auxiliary, complete-clover, electric-Schur, scalar Bessel and Gaussian transversality checks; all-period proofs are in the note. No original interacting gauge integral, physical heavy-residual closure, score increment or Lean certification."
+}

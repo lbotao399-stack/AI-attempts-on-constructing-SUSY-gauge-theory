@@ -1,0 +1,356 @@
+{
+  "schema": 1,
+  "date": "2026-12-02",
+  "human_operator": "李博滔 / Li Botao",
+  "reviewer": "OpenAI ChatGPT GPT-6 Astra Pro /root/null_reader_review",
+  "task": "cliff40-16 / Issue150 / PR292 / Wilson–Majorana B08.3.3",
+  "instruction_commit": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+  "original_scientific_input": "e29f4c008f45ef84958ac43ecf7689e26127646a",
+  "concurrent_scope_input": "adc7d29c6d646b400995891e069f0dcb967f2a25",
+  "disposition": "ACCEPTED within stated mathematical and source-placement scope; no physical all-cutoff Ward sign or score increment established.",
+  "frozen_review_targets": [
+    {
+      "path": "transverse_heavy_residual.md",
+      "bytes": 23410,
+      "sha256": "5ab2915bc595e475221d755be5502d6fc62f91b502e0e23a1b90be9fa0d8ee6d"
+    },
+    {
+      "path": "verify_transverse_heavy_residual.py",
+      "bytes": 13982,
+      "sha256": "f00287e53fa0ca984d8ecc3d5c630ed3b783176ee9bcc7dacc5c9f338a36d3e4"
+    },
+    {
+      "path": "transverse_heavy_sources.json",
+      "bytes": 4357,
+      "sha256": "41860bd35dd0a09a2229a2be370f5b9c9d8508fc3c814757efea03e08090b9c3"
+    },
+    {
+      "path": "transverse_heavy_receipt.json",
+      "bytes": 3731,
+      "sha256": "d56709c79238f27feec777c31217529b5fc89d26de8c88d5c67689b573ed0a98"
+    },
+    {
+      "path": "same_cut_transverse_curvature.md",
+      "bytes": 22464,
+      "sha256": "546e5d42c89642e289069f873f5bdeb49fb31ff78ce5d1df995e9d9b506bdc70"
+    },
+    {
+      "path": "verify_same_cut_transverse_curvature.py",
+      "bytes": 25401,
+      "sha256": "92fc114e70205a3cdd42e8b6a93ad62e93c7ea6f279b0134bfdbd2754020983f"
+    },
+    {
+      "path": "same_cut_transverse_curvature_sources.json",
+      "bytes": 6526,
+      "sha256": "69bfdcb7f79828ae096c62f282bfec93739ff12e5851d724bfb8a1235af73809"
+    },
+    {
+      "path": "same_cut_transverse_curvature_receipt.json",
+      "bytes": 11596,
+      "sha256": "60c115feeda73331db958326db2e63f2061e7f5e78f14b5c3bcc85aa532a0929"
+    },
+    {
+      "path": "verify_transverse_null_independently.py",
+      "bytes": 13541,
+      "sha256": "e96efde10671bda8afc3bab20d87c9efbde71c6a5afa626d843c770d8e32a3af"
+    },
+    {
+      "path": "transverse_null_independent_receipt.json",
+      "bytes": 7069,
+      "sha256": "605a20deeb0b47d6329b271b8fa9d2cbd4116c5879f0c0f2150d4fcdb250cd9d"
+    },
+    {
+      "path": "cross_review_source_placement.md",
+      "bytes": 12553,
+      "sha256": "f019e83ef1c4d71d92fff4f07a70e1ce69d60fe9c8cda10e92497da04bff8808",
+      "reviewed_scope": "Independent check of the final auxiliary contraction caveat and spectral multiplier leakage from the exact null span."
+    }
+  ],
+  "source_manifest_entries": 13,
+  "unique_imported_scientific_files": 9,
+  "independently_fetched_scientific_sources": [
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "e29f4c008f45ef84958ac43ecf7689e26127646a",
+      "path": "n1/research/november_b08_ward_sign_20261202/gram_changed_source_20261202/reader_closed_current_gram.md",
+      "git_blob_sha1": "f1bfec2c8d7cfac1b7ce5e2afa662c71afab6465",
+      "sha256": "15341ef2337a9ee6c63bb5fd2454e671ff6b795e7be9beed009d56357a7df6ea",
+      "bytes": 21561,
+      "role": "Complete original four-reader Gram, physical floor, source domain, and same-cut positive forms.",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e29f4c008f45ef84958ac43ecf7689e26127646a/n1/research/november_b08_ward_sign_20261202/gram_changed_source_20261202/reader_closed_current_gram.md",
+      "manifest_roles": {
+        "transverse_heavy_sources.json": "Complete original four-reader Gram, physical floor, source domain, and same-cut positive forms.",
+        "same_cut_transverse_curvature_sources.json": "Actual full four-reader source Gram and original-cut plaquette bound, Section5 equation20."
+      },
+      "independent_fetch_url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e29f4c008f45ef84958ac43ecf7689e26127646a/n1/research/november_b08_ward_sign_20261202/gram_changed_source_20261202/reader_closed_current_gram.md",
+      "verified": [
+        "remote bytes equal local immutable cache",
+        "byte count",
+        "SHA-256",
+        "Git blob SHA-1"
+      ]
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "e29f4c008f45ef84958ac43ecf7689e26127646a",
+      "path": "n1/research/november_b08_ward_sign_20261202/gram_changed_source_20261202/residual_gram_ward_orientation.md",
+      "git_blob_sha1": "a70cf20098b6fcba78c3d0688e1edb5530cc73e0",
+      "sha256": "196e0bdb53474ee1398dc2d31a853cb6ba247496eaa8f939a75c3cbbb2bb8009",
+      "bytes": 24203,
+      "role": "Original full heavy residual, centered derivative domain, complete reader convention and native complete finite fixture.",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e29f4c008f45ef84958ac43ecf7689e26127646a/n1/research/november_b08_ward_sign_20261202/gram_changed_source_20261202/residual_gram_ward_orientation.md",
+      "manifest_roles": {
+        "transverse_heavy_sources.json": "Original full heavy residual, centered derivative domain, complete reader convention and native complete finite fixture."
+      },
+      "independent_fetch_url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e29f4c008f45ef84958ac43ecf7689e26127646a/n1/research/november_b08_ward_sign_20261202/gram_changed_source_20261202/residual_gram_ward_orientation.md",
+      "verified": [
+        "remote bytes equal local immutable cache",
+        "byte count",
+        "SHA-256",
+        "Git blob SHA-1"
+      ]
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "c851d09810471aafb3c927d4d61b08db0e80c834",
+      "path": "n1/research/openai_november_reproduction_20261201/rg/WARD_READER_NULL_DIRECTION.md",
+      "git_blob_sha1": "17dc17b479facf26e28e3b1bc06e6a527b029f55",
+      "sha256": "1a888184ba562a6ce13ab1d33d1353ec94aefd3a208a6675ba72524770222d53",
+      "bytes": 2372,
+      "role": "Inherited exact null direction, complete weighted quotient norm and ordinary-metric alternative; not a new claim here.",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c851d09810471aafb3c927d4d61b08db0e80c834/n1/research/openai_november_reproduction_20261201/rg/WARD_READER_NULL_DIRECTION.md",
+      "manifest_roles": {
+        "transverse_heavy_sources.json": "Inherited exact null direction, complete weighted quotient norm and ordinary-metric alternative; not a new claim here.",
+        "same_cut_transverse_curvature_sources.json": "Inherited exact null-reader quotient and original Ward-weight domain."
+      },
+      "independent_fetch_url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c851d09810471aafb3c927d4d61b08db0e80c834/n1/research/openai_november_reproduction_20261201/rg/WARD_READER_NULL_DIRECTION.md",
+      "verified": [
+        "remote bytes equal local immutable cache",
+        "byte count",
+        "SHA-256",
+        "Git blob SHA-1"
+      ]
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2c176c5f0366f673052eabea30a6cc0397d39f59",
+      "path": "n1/research/november_b08_ward_sign_20261202/native_heavy_spin_residual.md",
+      "git_blob_sha1": "077fc4d3bf04a1b9ab7bdcd376d2a9c358a4ad36",
+      "sha256": "e5ababf889f232faa564e4fd1f751ba291e18ecc1bb4d249c527584b49310bbf",
+      "bytes": 9770,
+      "role": "Actual full Wilson heavy source with every density, cubic, spatial, curvature and contact contribution.",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2c176c5f0366f673052eabea30a6cc0397d39f59/n1/research/november_b08_ward_sign_20261202/native_heavy_spin_residual.md",
+      "manifest_roles": {
+        "transverse_heavy_sources.json": "Actual full Wilson heavy source with every density, cubic, spatial, curvature and contact contribution.",
+        "same_cut_transverse_curvature_sources.json": "Original temporal Clifford factorization and full spatial/curvature source placement, equations3–8."
+      },
+      "independent_fetch_url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2c176c5f0366f673052eabea30a6cc0397d39f59/n1/research/november_b08_ward_sign_20261202/native_heavy_spin_residual.md",
+      "verified": [
+        "remote bytes equal local immutable cache",
+        "byte count",
+        "SHA-256",
+        "Git blob SHA-1"
+      ]
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "path": "proof/YM/Massive/Target/Calibration.lean",
+      "git_blob_sha1": "8302b0a7d1e41c3c48877bc86c54815501490b69",
+      "sha256": "847cf32f30bbff346e5a2209d9ec85651006b9247ced9f709e3795ffce2364d7",
+      "bytes": 10039,
+      "role": "Primary November same-run marked/unmarked density declarations99–105 and167–171; no Majorana sign imported.",
+      "url": "https://github.com/yang-mills-group/OpenAI-QCD-20261104/blob/53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7/proof/YM/Massive/Target/Calibration.lean",
+      "manifest_roles": {
+        "transverse_heavy_sources.json": "Primary November same-run marked/unmarked density declarations99–105 and167–171; no Majorana sign imported.",
+        "same_cut_transverse_curvature_sources.json": "Primary November source requirement: actual marked/unmarked same-run density, lines99–105 and167–171; no Majorana sign supplier."
+      },
+      "independent_fetch_url": "https://github.com/yang-mills-group/OpenAI-QCD-20261104/blob/53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7/proof/YM/Massive/Target/Calibration.lean",
+      "verified": [
+        "remote bytes equal local immutable cache",
+        "byte count",
+        "SHA-256",
+        "Git blob SHA-1"
+      ]
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2c176c5f0366f673052eabea30a6cc0397d39f59",
+      "path": "n1/research/november_b08_ward_sign_20261202/gaussian_slice_source_comparison_obstruction.md",
+      "git_blob_sha1": "84c8dec1894e5f23b62966f5cb748b2b6e257329",
+      "role": "Consistent complete Gaussian-slice density derivative, all16states, both arcs and existing exponential ratio.",
+      "bytes": 14973,
+      "sha256": "1aa12c83f0af1d20365c56ba8a7aba8e881211ebd3d6cfb3fed60fd9adfd7f92",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2c176c5f0366f673052eabea30a6cc0397d39f59/n1/research/november_b08_ward_sign_20261202/gaussian_slice_source_comparison_obstruction.md",
+      "manifest_roles": {
+        "same_cut_transverse_curvature_sources.json": "Consistent complete Gaussian-slice density derivative, all16states, both arcs and existing exponential ratio."
+      },
+      "independent_fetch_url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2c176c5f0366f673052eabea30a6cc0397d39f59/n1/research/november_b08_ward_sign_20261202/gaussian_slice_source_comparison_obstruction.md",
+      "verified": [
+        "remote bytes equal local immutable cache",
+        "byte count",
+        "SHA-256",
+        "Git blob SHA-1"
+      ]
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "7afea40e945d02113c0045ad58025cbc67d4ed1d",
+      "path": "n1/research/november_b08_ward_sign_20261202/current_normalized_heavy_halo/connection/canonical_electric_metric_connection.md",
+      "git_blob_sha1": "8207ea7906e681cf9bbcdbfe8bc8905e7dcfcb7b",
+      "role": "Full canonical connection, all cubic terms and exact thermal placement, sections2–3 and6.",
+      "bytes": 14557,
+      "sha256": "a11eede503f217134280cb098467f3114e7908c95c2b4d84703018e7621a49f1",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7afea40e945d02113c0045ad58025cbc67d4ed1d/n1/research/november_b08_ward_sign_20261202/current_normalized_heavy_halo/connection/canonical_electric_metric_connection.md",
+      "manifest_roles": {
+        "same_cut_transverse_curvature_sources.json": "Full canonical connection, all cubic terms and exact thermal placement, sections2–3 and6."
+      },
+      "independent_fetch_url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7afea40e945d02113c0045ad58025cbc67d4ed1d/n1/research/november_b08_ward_sign_20261202/current_normalized_heavy_halo/connection/canonical_electric_metric_connection.md",
+      "verified": [
+        "remote bytes equal local immutable cache",
+        "byte count",
+        "SHA-256",
+        "Git blob SHA-1"
+      ]
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "7e9f165bab5eae628409d158ba6c9ec9f38cc2ce",
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/complete_adjoint_bilinear_and_score.md",
+      "git_blob_sha1": "3ed2f6fe864bbe0926cdd6a2c53373b87c7237e7",
+      "role": "Complete differentiated density/source and all centered-score/cubic orders, equations20–21.",
+      "bytes": 21607,
+      "sha256": "9f023ec3fdf721876e3634f00f7443f1390bb7ff453d1df3f03530e75fce6b81",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7e9f165bab5eae628409d158ba6c9ec9f38cc2ce/n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/complete_adjoint_bilinear_and_score.md",
+      "manifest_roles": {
+        "same_cut_transverse_curvature_sources.json": "Complete differentiated density/source and all centered-score/cubic orders, equations20–21."
+      },
+      "independent_fetch_url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7e9f165bab5eae628409d158ba6c9ec9f38cc2ce/n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/complete_adjoint_bilinear_and_score.md",
+      "verified": [
+        "remote bytes equal local immutable cache",
+        "byte count",
+        "SHA-256",
+        "Git blob SHA-1"
+      ]
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "7e9f165bab5eae628409d158ba6c9ec9f38cc2ce",
+      "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "git_blob_sha1": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "bytes": 17273,
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "role": "Exact original cloverdefinition withfourbasedleaves andcoefficient1/8, equation4; fullWilson source/current conventions.",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7e9f165bab5eae628409d158ba6c9ec9f38cc2ce/n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "manifest_roles": {
+        "same_cut_transverse_curvature_sources.json": "Exact original cloverdefinition withfourbasedleaves andcoefficient1/8, equation4; fullWilson source/current conventions."
+      },
+      "independent_fetch_url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7e9f165bab5eae628409d158ba6c9ec9f38cc2ce/n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "verified": [
+        "remote bytes equal local immutable cache",
+        "byte count",
+        "SHA-256",
+        "Git blob SHA-1"
+      ]
+    }
+  ],
+  "concurrent_scope_sources": [
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "adc7d29c6d646b400995891e069f0dcb967f2a25",
+      "path": "n1/research/november_b08_ward_sign_20261202/complete_density_transfer_identity.md",
+      "git_blob_sha1": "4f815b2979b61e060ebbb6e5665692b1b1a53fe1",
+      "bytes": 23873,
+      "sha256": "efa2ea12048da11f1a621cc8742b82535dc62c68aef2f45c73fd1d8bfd82456c",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/adc7d29c6d646b400995891e069f0dcb967f2a25/n1/research/november_b08_ward_sign_20261202/complete_density_transfer_identity.md",
+      "review_scope": "Bounded stated-hypothesis, original-cut and acceptance audit; not a second validation of every internal proof or replay."
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "adc7d29c6d646b400995891e069f0dcb967f2a25",
+      "path": "n1/research/november_b08_ward_sign_20261202/complete_electric_outer_cut_coercivity.md",
+      "git_blob_sha1": "9d2c37f1ecb3ae4d803d21a0ff0206a3ea02f2c7",
+      "bytes": 20538,
+      "sha256": "e86e3892efac98380d9a9dd8f7477242e91f82e3cb6cb72864430c09bfe91d1f",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/adc7d29c6d646b400995891e069f0dcb967f2a25/n1/research/november_b08_ward_sign_20261202/complete_electric_outer_cut_coercivity.md",
+      "review_scope": "Bounded stated-hypothesis, original-cut and acceptance audit; not a second validation of every internal proof or replay."
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "adc7d29c6d646b400995891e069f0dcb967f2a25",
+      "path": "n1/research/november_b08_ward_sign_20261202/temporal_source_transport/README.md",
+      "git_blob_sha1": "d3d992317839e95135f058eb68ba8c838ded9a82",
+      "bytes": 9512,
+      "sha256": "798cee2550eea3ebb24ba8e5d8847349dec0d31b173b978b4143e50e8ddd87ae",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/adc7d29c6d646b400995891e069f0dcb967f2a25/n1/research/november_b08_ward_sign_20261202/temporal_source_transport/README.md",
+      "review_scope": "Bounded stated-hypothesis, original-cut and acceptance audit; not a second validation of every internal proof or replay."
+    }
+  ],
+  "exact_replays": [
+    {
+      "implementation": "verify_transverse_heavy_residual.py",
+      "assertions": 5634,
+      "independent_execution": true,
+      "receipt_match": "All mathematical fields identical; only proof-hash metadata changed after a separately reviewed source-scope wording edit.",
+      "complete_fixtures": 40,
+      "independent_ordered_history_pairs": 10240
+    },
+    {
+      "implementation": "verify_same_cut_transverse_curvature.py",
+      "assertions": 335,
+      "independent_execution": true,
+      "receipt_match": "Final independent replay receipt is byte-identical to frozen author receipt."
+    },
+    {
+      "implementation": "verify_transverse_null_independently.py",
+      "assertions": 1319,
+      "independently_written": true,
+      "imports_author_verifiers": false,
+      "complete_fixtures": 24,
+      "nonreal_fixtures": 12,
+      "independent_ordered_history_pairs": 6144,
+      "nonvacuous_one_sided_criterion_cases": 52
+    }
+  ],
+  "distinct_final_assertions": 7288,
+  "counting_scope": "Count each distinct final implementation once; no developmental runs, repeated executions, or separate reviewers added again.",
+  "acceptance": {
+    "map_version": "1.5.0",
+    "commit": "62730ff0206b84aa915a358827b7b88c0dc86755",
+    "headline_score_exact": "1012/25",
+    "headline_score_decimal": "40.48",
+    "files": [
+      {
+        "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/62730ff0206b84aa915a358827b7b88c0dc86755/n1/milestones/ledger.json",
+        "git_blob_sha1": "054ebaff99a26dfeb422657887209afeaa043915",
+        "bytes": 1794937,
+        "sha256": "3f0e718b6c4952872e644d3fedf5c32d33482ec7ce6a31dec45548d2ddaecad4"
+      },
+      {
+        "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/62730ff0206b84aa915a358827b7b88c0dc86755/n1/milestones/assessment.json",
+        "git_blob_sha1": "e253fdda1645619f74d8a6841bd0f99ff0d7bf1a",
+        "bytes": 21084,
+        "sha256": "8a8a3f2672dc727bda70412fe01a98e38be4e305dd755c43780cecd7716cf642"
+      }
+    ],
+    "B08.3.3": {
+      "status": "open",
+      "available_credit_exact": "1/25",
+      "remaining": "Actual complete original negative numerator for every required cutoff on the common family, or a full equivalent original B08.3 construction; conditional relative-source estimates do not complete it."
+    },
+    "B08.3.6": {
+      "status": "complete",
+      "credited_exact": "1/50",
+      "boundary": "Existing complete-current normalization and local positive forms are one credited supplier; no duplicate credit for stronger quotients or constants."
+    },
+    "ledger_or_acceptance_modified": false,
+    "main_historical_map_used_as_new_baseline": false
+  },
+  "not_established": [
+    "Full physical reader-weight positivity at the negative endpoint",
+    "Complete same-reader-weight internal-to-outer-cut source comparison including density, cubic, spatial Wilson and transported curvature terms",
+    "Physical all-cutoff negative Ward sign or compatible tuned trajectory",
+    "Original interacting gauge quadrature or new Lean certification"
+  ],
+  "publication_scope": "Coordinator owns live instruction, branch, issue ownership, preservation and remote publication checks; reviewer made no remote mutation."
+}

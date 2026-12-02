@@ -1138,3 +1138,96 @@ localization and all-volume arguments remain in the written proofs.
 `B08.3.3` target is the full original signed, gauge-integrated numerator
 `P_N(-1/2,4 log N)<0` for every prescribed cutoff. Neither new theorem
 asserts that sign, admissible physical tuning, or a score increment.
+
+## Complete null-reader subtraction and transverse curvature — 2 December 2026
+
+The [complete transverse calculation](null_reader_20261202/transverse_heavy_residual.md)
+subtracts the single exact null direction `gamma_0 chi` from the whole
+heavy residual, using its full complex coefficient in the original
+integrated Ward weight. Every original source, contact, spinor output,
+thermal arc and independent history remains. The basic null identity is
+attributed to the immutable November donor at `c851d098`; the new result
+retains the electric/magnetic determinant in the transverse square.
+
+With the original two-source Gram `G`, its `gamma_0` reading `H`, and
+`W=c_1 partial_0^c c_1-c_2 partial_0^c c_2`, the exact electric transverse
+square is
+
+\[
+\frac{\det[G_+G+(\partial_0^c c_1)H]}{W}>0.
+\]
+
+Equation (14) identifies the complete transverse heavy square with the
+derivative square plus `3P/Z_N^2` plus `9/4` times this determinant ratio.
+The sharper derivative lower bound is
+
+\[
+\left\|[G_+I+(\partial_0^c c_1)\gamma_0]^{1/2}
+               \partial_0^c\chi\right\|_t^2
+\ge
+\frac{[G_+^2-(\partial_0^c c_1)^2]W}{c_2^2-c_1^2}.
+\]
+
+These comparisons require the stated original slope condition
+`G_+ >= |partial_0^c c_1|`, `G_+>0`; the nonzero semidefinite boundary
+is included. Equations (28)–(31) give an alternative one-sided coefficient
+criterion directly on the electric transverse scale. Equation (32) checks
+that changing the physical electric current by a total-current multiple
+would change the original Ward denominator, even though it preserves the
+numerator. The subtraction is used only to estimate the original source.
+
+The [curvature and scalar calculation](null_reader_20261202/same_cut_transverse_curvature.md)
+bounds the full four-leaf spatial clover and its complete spatial
+transports at the established outer thermal cut. It applies directly to
+the electric transverse source with the same relative constants; no
+electric-to-total-current conditioning factor is added. Complete auxiliary
+traces and all four spinor outputs are retained. Identifying an internal
+changed source with those outer-cut products is still necessary.
+The original scalar electric coefficient also satisfies the strict bound
+
+\[
+0<1-\frac{I_2(\beta)}{I_1(\beta)}-\frac1\beta
+<\frac1{2\beta},\qquad\beta\ge2.
+\]
+
+Thus its squared transverse coefficient improves from `1/beta^2` to
+`1/(4 beta^2)` on every prescribed `beta=4 log N`.
+
+The three exact verifiers and their receipts are in
+[`null_reader_20261202`](null_reader_20261202).
+They execute `5,634 + 335 + 1,319 = 7,288` distinct exact assertions;
+coordinator and reviewer re-executions are not counted again. From that
+directory, with Python and SymPy installed, run:
+
+```sh
+python3 -I -B verify_transverse_heavy_residual.py --source-cache SOURCE_CACHE
+python3 -I -B verify_same_cut_transverse_curvature.py --source-cache SOURCE_CACHE
+python3 -I -B verify_transverse_null_independently.py
+```
+
+Here `SOURCE_CACHE/<commit>/<path>` contains the exact original bytes
+specified by the two adjacent source manifests. Each manifest includes
+the immutable URL, Git blob, SHA-256 and byte count. The first two
+checkers verify those bytes before their finite algebra; the third
+implements the native traces independently of the author checker.
+The [distinct internal AI review](null_reader_20261202/transverse_null_independent_review.md)
+and [integration record](null_reader_20261202/integration_receipt.json)
+bind the final proofs, source audits and coordinator replays. The review
+also checks the concurrent complete-density and temporal-transport work
+at `adc7d29c`: the rooted spatial remainder, original-clock placement and
+reader-weight conditions remain explicit.
+
+Human operator: Li Botao. OpenAI ChatGPT GPT-6 Astra Pro:
+`null_reader_algebra` authored the transverse theorem and its verifier;
+`transverse_physical_bound` authored the curvature and scalar calculation;
+the coordinator contributed the sharper derivative floor, one-sided
+criterion and scalar-variance comparison; `null_reader_review` performed
+the distinct mathematical review and independently implemented the native
+finite traces. These are separately attributed internal AI reviews.
+
+**The reviewed score remains `1012/25 = 40.48`.** The complete
+differentiated-density, cubic and transported-curvature remainder still
+needs the required transverse estimate at its actual source placement,
+together with the original slope condition. No original interacting
+gauge integral or new Lean verification is claimed. The unchanged
+all-cutoff negative numerator criterion has not been awarded.
