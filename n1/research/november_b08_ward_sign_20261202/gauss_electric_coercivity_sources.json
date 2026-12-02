@@ -1,0 +1,56 @@
+[
+  {
+    "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+    "commit": "30ef9cafee079b2ccc0cee05feab63dc65b0faeb",
+    "path": "n1/research/openai_november_reproduction_20261201/continuum/LOCAL_ODD_NATIVE_PARITY_REDUCTION.md",
+    "git_blob": "d6327af1f2a973653a12088fe8ee575b84fc983e",
+    "sha256": "c1d7d86e5157f9cb93b4413f4c16638d987af5d5649b9b4101723e3afe288b6a",
+    "bytes": 8270,
+    "scope": "Full six-mode color decomposition, native charge spinor, exact contact and Gauss sign."
+  },
+  {
+    "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+    "commit": "30ef9cafee079b2ccc0cee05feab63dc65b0faeb",
+    "path": "n1/research/openai_november_reproduction_20261201/majorana_elimination/combined_electric_spin.md",
+    "git_blob": "a45c30fad93ad9d062c9003e8d14b74ac2f92162",
+    "sha256": "f25fac92c9c205ce712a3b4ad01a0f098504e171c1b0f2e3ec478be8f585a208",
+    "bytes": 10448,
+    "scope": "Actual outward endpoint rotation conventions and original electric Casimirs."
+  },
+  {
+    "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+    "commit": "30ef9cafee079b2ccc0cee05feab63dc65b0faeb",
+    "path": "n1/research/openai_november_reproduction_20261201/majorana_elimination/check_wilson_force_cubic.py",
+    "git_blob": "7a190ead156b1c9dfb2807e5ad69486bd3b0af3d",
+    "sha256": "f0cbee900b944009847ba7506ae573f2f04b4dbc88676c7f8ea473a7574c9d4f",
+    "bytes": 3638,
+    "scope": "Original Weyl gamma matrices and charge conjugation convention."
+  },
+  {
+    "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+    "commit": "30ef9cafee079b2ccc0cee05feab63dc65b0faeb",
+    "path": "n1/research/openai_november_reproduction_20261201/majorana_elimination/wilson_force_cubic_spectrum.md",
+    "git_blob": "02d23adb36f3000b96bc4cc07c9b3cdc1cfac269",
+    "sha256": "5bd1588fc9885a74fb6a76d7d5a280376e7b5d621da59ee51d948460a674b9b5",
+    "bytes": 13642,
+    "scope": "Complete actual four-direction point-split force and its scope."
+  },
+  {
+    "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+    "commit": "2c176c5f0366f673052eabea30a6cc0397d39f59",
+    "path": "n1/research/november_b08_ward_sign_20261202/negative_mass_source_plane_coercivity.md",
+    "git_blob": "2a8f3caa952f006a14ecb0e413dc485b4f856846",
+    "sha256": "73bd160ff6cbde07ca7561f9e8b87f20bdcd1562a4aa72e9f2838c39b721cb78",
+    "bytes": 27843,
+    "scope": "Original full source-plane columns, normalization, actual current mark and equation (29)."
+  },
+  {
+    "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+    "commit": "2c176c5f0366f673052eabea30a6cc0397d39f59",
+    "path": "n1/research/november_b08_ward_sign_20261202/complete_source_map_determinant.md",
+    "git_blob": "c9ffab0e217345eb8afafa2081a29b9ff6ed3093",
+    "sha256": "b040f9387c1da40302559c961ac3acaa8c23e54f3ef44088d3ae35f8d231d296",
+    "bytes": 10988,
+    "scope": "Full canonical source-map normalization and coincident-contact boundary."
+  }
+]

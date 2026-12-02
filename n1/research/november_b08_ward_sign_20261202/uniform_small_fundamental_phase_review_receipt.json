@@ -1,0 +1,35 @@
+{
+  "reviewer": "GPT-6 Astra Pro /root/actual_signed_face",
+  "author": "GPT-6 Astra Pro /root/november_relative_bridge",
+  "human_operator": "Li Botao",
+  "review_date": "2026-12-02",
+  "verdict": "accepted within the stated supplier scope",
+  "review_kind": "independent AI mathematical and scope review; not formal verification or external human review",
+  "review_path": "science-next/actual_signed_face/review/uniform_small_fundamental_phase_review.md",
+  "review_sha256": "cfd0922ec1716aec57f71633e25493db77a1be897e9ab6913ccf2e10b86e2d82",
+  "reviewed_files": {
+    "uniform_small_fundamental_phase.md": "c10f614557b9eae3b0c81c4041793aa24f3886a2c1c853a8b4b1b2baa5db7caf",
+    "check_uniform_small_fundamental_phase.py": "a6f475ecf074aa77f2863a94ed3dcac25352768ecebc71d6f8a0f0856aaafd42",
+    "uniform_small_fundamental_phase_sources.json": "5e1f80e079a69ac61e603f357b2248f3e8aef2eb452e53968a0c8389c489a98c"
+  },
+  "primary_source_versions_inspected": [
+    "arXiv:2009.03570v1",
+    "arXiv:math/0403257v4"
+  ],
+  "replay_command": "python science-next/november_relative_bridge/output/check_uniform_small_fundamental_phase.py",
+  "replay_exit_code": 0,
+  "replay_checks_passed": 299,
+  "validated_claims": [
+    "Universal existential sufficiently small fundamental plaquette threshold for positive original oriented Pfaffian at m=-1/2",
+    "All topological components and varying volumes/ranks/classes included",
+    "Original antiperiodic thermal seam and exact original shift monodromy retained",
+    "Compact negative mass interval as in proof equation (2)"
+  ],
+  "not_claimed": [
+    "Numerical rho_0 or rho_0=1/240",
+    "Complementary signed or source-weighted gauge integral bound",
+    "Negative original integrated Ward numerator",
+    "Score improvement",
+    "Lean build"
+  ]
+}

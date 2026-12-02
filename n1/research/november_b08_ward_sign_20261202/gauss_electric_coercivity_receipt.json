@@ -1,0 +1,21 @@
+{
+  "all_four_spinor_rows_retained": true,
+  "cross_site_car_checked": true,
+  "endpoint_fixture_dimension": 9,
+  "exact_assertions": 1065,
+  "full_onsite_fock_dimension": 64,
+  "interacting_haar_integral_evaluated": false,
+  "matter_spin_multiplicities": {
+    "0": 8,
+    "1": 36,
+    "2": 20
+  },
+  "physical_singlet_total_dimension": 576,
+  "proof_sha256": "a66ef9685ac90d8cb5ad09432ea9a087c0a5c7ebda7692b58ebbb1b938fd6197",
+  "sharp_canonical_electric_constant": "9/5",
+  "sharp_charge_contact_constant": "9",
+  "sharp_gauss_constant": "3",
+  "status": "PASS",
+  "verifier_sha256": "d4f35fcfc6e63b95d2eb7b02f180721e73c5c2a6dbd77e4c9d16db44b32b62e5",
+  "ward_sign_or_score_claim": false
+}

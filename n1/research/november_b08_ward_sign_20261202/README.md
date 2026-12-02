@@ -612,3 +612,117 @@ checks the frozen packet and open-exterior proof. The
 [publication validation](negative_endpoint_bridge_publication_validation.json)
 records the bounded file scope, frozen artifact bindings, exact index
 metadata fixture and score check.
+
+## Exact Gauss coercivity and a uniform fundamental-admissible Pfaffian phase
+
+2026-12-02 continuation of Issue #150, task `cliff40-16`, PR #292.
+Human operator: Li Botao. All contributors below are ChatGPT GPT-6
+Astra Pro. The original fields, source normalization, signed measure,
+two thermal arcs and common running family remain in force.
+
+### New exact positive-form estimates
+
+The [Gauss-electric proof](gauss_electric_coercivity.md) distinguishes
+the sum of outward electric endpoints in Gauss's law from their
+difference in the original symmetric electric derivative. On the full
+physical space it proves the sharp bounds
+
+```text
+rho_x^2 <= 3 sum_(i,a) (-i D_i^a(x))^2,
+complete onsite charge-spinor contact <= 9 sum_(i,a) (-i D_i^a(x))^2.
+```
+
+The square of all four explicitly displayed canonical electric-spinor
+rows is exactly `2 sum(-iD)^2 + sum rho^2`. The complete spatial charge
+contact is therefore at most `9/5` of that canonical square, again
+sharply. All 64 onsite Fock states, all endpoint representations and
+both adjoint source orders are retained. The canonical differential
+operator is not identified with the full coherently dressed electric
+clover mark.
+
+Haar integration by parts gives a second estimate on a positive column
+family with mean spatial plaquette deficit `epsilon` in `(0,1)`:
+
+```text
+electric derivative form / column norm
+  >= (27/32) N^3 (1-epsilon)^2 / epsilon,
+charge contact / canonical electric-spinor form
+  <= min(9/5, 96 epsilon / [9(1-epsilon)^2 + 32 epsilon]).
+```
+
+The original source-plane theorem supplies the stated epsilon bound
+on the complete propagated electric/magnetic current plane. At
+`m=-1/2, beta=4 log N` its right side tends to zero. The estimate acts
+at that exact outer cut; it does not move a changed source through an
+inverse thermal arc or estimate the complete ordered Ward residual.
+
+Author: `/root/actual_signed_face`; `/root` supplied the uncertainty
+subsection. [Distinct mathematical review](gauss_electric_coercivity_review.md)
+by `/root/november_relative_bridge` covers the entire result, including
+that subsection. The [source registry](gauss_electric_coercivity_sources.json),
+[exact replay](verify_gauss_electric_coercivity.py),
+[author receipt](gauss_electric_coercivity_receipt.json) and
+[review receipt](gauss_electric_coercivity_review_receipt.json) bind the
+unchanged original conventions and frozen artifact bytes.
+
+### All-component Pfaffian positivity at a uniform small threshold
+
+The [fundamental-admissible phase proof](uniform_small_fundamental_phase.md)
+proves the existence of `0 < rho_0 <= 1/240`, independent of the
+period, such that the original oriented Wilson--Majorana Pfaffian at
+`m=-1/2` is strictly positive whenever every fundamental plaquette
+chord is at most `rho_0`. It retains every admissible bundle component
+and the original antiperiodic temporal seam. It does not assert the
+numerical value `rho_0=1/240`.
+
+The proof constructs a fundamental SU(2) bundle with exactly the
+original edge transports and uniformly small curvature. A direct image
+puts all growing lattice volumes on one fixed torus without rescaling
+the original operator. The original-connection quotient index pairing,
+the factor-four adjoint index and the original Kramers/Pfaffian anchor
+then prove positivity uniformly over all components. The primary
+Hanke--Schick and Kubota results, their precise uses, the immutable
+November gap input and all normalization checks are recorded in the
+[source registry](uniform_small_fundamental_phase_sources.json).
+
+For each fixed `0 < d_0 <= 1/2`, the same result extends to
+`d_0 <= -m <= 2-d_0` when the chord threshold is at most
+`min(rho_0,d_0/120)`, with singular floor at least `d_0/2`.
+Outside `m>-1` this is a statement about the original Pfaffian
+polynomial, without extending the positive-transfer domain.
+
+Author: `/root/november_relative_bridge`. The coordinator requested and
+checked the original-connection monodromy clarification.
+[Distinct review](uniform_small_fundamental_phase_review.md) by
+`/root/actual_signed_face` checks the full interpolation, variable-rank
+index argument, exact Wilson conversion and orientation. Its
+[review receipt](uniform_small_fundamental_phase_review_receipt.json)
+binds the final proof and source bytes. The
+[finite replay](check_uniform_small_fundamental_phase.py) and
+[receipt](uniform_small_fundamental_phase_checks.json) check the local
+algebra; they do not formalize the analytic index theorems.
+
+### Reproduction, publication, and retained score gate
+
+Both replays require Python and SymPy, with their adjacent proof files:
+
+```sh
+python -I -B verify_gauss_electric_coercivity.py
+python -I -B check_uniform_small_fundamental_phase.py
+```
+
+The author and distinct reviewer passed **1,065** and **299** exact
+assertions respectively for these two programs. The phase replay
+writes its adjacent deterministic JSON receipt. Source manifests and
+reviews state which immutable source files were freshly verified;
+no raw PDF hash, Lean build, hosted CI pass or interacting Haar
+quadrature is claimed. The
+[publication validation](gauss_phase_publication_validation.json)
+records the bounded append-only integration and exact index check.
+
+These results supply actual Gauss/current-cut form control and a
+good-field Pfaffian orientation. They do not control the complementary
+signed gauge integral or prove `P_N(-1/2,4 log N)<0`. No complete frozen
+gate is newly closed. **Map 1.5.0 remains `1012/25 = 40.48`, with zero
+new accepted credit.** The canonical criteria, scores, all earlier
+proofs and the concurrent changed-source-transport packet are preserved.

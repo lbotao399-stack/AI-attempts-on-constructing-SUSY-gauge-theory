@@ -1,0 +1,124 @@
+{
+  "status": "PASS_prepublication",
+  "human_operator": "Li Botao",
+  "contributors": "ChatGPT GPT-6 Astra Pro; separately attributed authors and reviews in each packet",
+  "parent_commit": "2c176c5f0366f673052eabea30a6cc0397d39f59",
+  "parent_tree": "c036c4032cf17cc5b872baac2fb61ba46aad3b63",
+  "scope": "n1/research/november_b08_ward_sign_20261202/",
+  "main_instruction_commit": "496b64b7c802cf87e13431a8b22630ea45a352a2",
+  "canonical_map": "1.5.0",
+  "canonical_wilson_score": "1012/25",
+  "new_accepted_credit": "0",
+  "canonical_assessment_blob": "e253fdda1645619f74d8a6841bd0f99ff0d7bf1a",
+  "canonical_ledger_blob": "054ebaff99a26dfeb422657887209afeaa043915",
+  "new_files": 13,
+  "modified_parent_files": [
+    "n1/research/november_b08_ward_sign_20261202/README.md",
+    "n1/research/INDEX.md"
+  ],
+  "unchanged_parent_leaf_count": 2925,
+  "deletions": 0,
+  "parent_readme_preserved_as_exact_prefix": true,
+  "concurrent_transport_packet_preserved": true,
+  "independent_mathematical_reviews": [
+    "gauss_electric_coercivity_review.md",
+    "uniform_small_fundamental_phase_review.md"
+  ],
+  "exact_check_counts": {
+    "gauss_electric": 1065,
+    "fundamental_phase": 299
+  },
+  "index_validation": {
+    "original_generator_blob": "3dc443f5f6b4144233ad2d437675d297c85325bf",
+    "fixture_scope": "Exact Git-tree paths, parent README headings and pinned archive metadata; other parent scientific bodies are placeholders, not evidence.",
+    "baseline_byte_identical": true,
+    "generated_check_passed": true,
+    "only_changed_row_before": "| [`n1/research/november_b08_ward_sign_20261202`](november_b08_ward_sign_20261202) | 91 | B08: physical-clock Ward localization and the remaining negative-face sign estimate |  |",
+    "only_changed_row_after": "| [`n1/research/november_b08_ward_sign_20261202`](november_b08_ward_sign_20261202) | 104 | B08: physical-clock Ward localization and the remaining negative-face sign estimate |  |"
+  },
+  "retained_open_conditions": [
+    "Complementary signed gauge integral",
+    "Complete changed-source Ward residual at the original mark and thermal ordering",
+    "Original gauge-integrated P_N(-1/2,4 log N)<0 on all required cutoffs",
+    "Compatible interacting critical trajectory and physical source identification"
+  ],
+  "claims_not_made": [
+    "Numerical value of rho_0",
+    "Hosted CI pass",
+    "Lean build",
+    "Interacting Haar quadrature",
+    "New score gate"
+  ],
+  "artifacts": {
+    "n1/research/INDEX.md": {
+      "bytes": 15573,
+      "git_blob": "56a8920de44464385ee600d693798e61313b7556",
+      "sha256": "ad13077205d94ce86fc8139d9c6a42f79d0196441e49b3f83bcaa42b2a01e66c"
+    },
+    "n1/research/november_b08_ward_sign_20261202/README.md": {
+      "bytes": 39387,
+      "git_blob": "3beb888350b49c504d97c529d2c1409068bd7bd2",
+      "sha256": "f0303893fda5fd9e4c793331e326bd1c0e64a090142b16b0552be1f35807db22"
+    },
+    "n1/research/november_b08_ward_sign_20261202/check_uniform_small_fundamental_phase.py": {
+      "bytes": 7357,
+      "git_blob": "c707e2568a7824cecf1efd17ba12caa3b9daecfe",
+      "sha256": "a6f475ecf074aa77f2863a94ed3dcac25352768ecebc71d6f8a0f0856aaafd42"
+    },
+    "n1/research/november_b08_ward_sign_20261202/gauss_electric_coercivity.md": {
+      "bytes": 17146,
+      "git_blob": "4c3f85757d7eb0ed023a6681880960b396995328",
+      "sha256": "a66ef9685ac90d8cb5ad09432ea9a087c0a5c7ebda7692b58ebbb1b938fd6197"
+    },
+    "n1/research/november_b08_ward_sign_20261202/gauss_electric_coercivity_receipt.json": {
+      "bytes": 693,
+      "git_blob": "6b6bef1fe5865388d1b458a269696b18beec3161",
+      "sha256": "b0bd77b28100bd8742e0b0ed42e01cb2bcc690fb78bd9a0ee0d92e76d7c47ae1"
+    },
+    "n1/research/november_b08_ward_sign_20261202/gauss_electric_coercivity_review.md": {
+      "bytes": 8771,
+      "git_blob": "29df5960f4e5f063accdbe09f0852a5f39362035",
+      "sha256": "69329fd7d1ce755520d43c613bb7032f703bf724a402c161325e171fe1635f26"
+    },
+    "n1/research/november_b08_ward_sign_20261202/gauss_electric_coercivity_review_receipt.json": {
+      "bytes": 2156,
+      "git_blob": "b5642abf1f547bcfc1300d663df5f57c32796d03",
+      "sha256": "ecdbf2c5d14e485e12e24fe2b8a88aa3a850324e96cd0d326f26d5d4fa77eed2"
+    },
+    "n1/research/november_b08_ward_sign_20261202/gauss_electric_coercivity_sources.json": {
+      "bytes": 3067,
+      "git_blob": "5190adbc4f79b9034368c649ebcc9609f70e37f4",
+      "sha256": "ab101277442232e4104b5b60f1b853b8b59b73b1d4625e809bc7474d42aebc54"
+    },
+    "n1/research/november_b08_ward_sign_20261202/uniform_small_fundamental_phase.md": {
+      "bytes": 22678,
+      "git_blob": "6e7165835fdaf4c5c2fd9452c038bbb76aa54262",
+      "sha256": "c10f614557b9eae3b0c81c4041793aa24f3886a2c1c853a8b4b1b2baa5db7caf"
+    },
+    "n1/research/november_b08_ward_sign_20261202/uniform_small_fundamental_phase_checks.json": {
+      "bytes": 470,
+      "git_blob": "04dc85b807f21e666474dd59af32ddc486e35a57",
+      "sha256": "55a1d947875b4b3742a45f75f82101e43f662a2838098bafa8b023fb046677ca"
+    },
+    "n1/research/november_b08_ward_sign_20261202/uniform_small_fundamental_phase_review.md": {
+      "bytes": 12308,
+      "git_blob": "35c47f2e147d7120d52f73b8595e86a9dd203531",
+      "sha256": "cfd0922ec1716aec57f71633e25493db77a1be897e9ab6913ccf2e10b86e2d82"
+    },
+    "n1/research/november_b08_ward_sign_20261202/uniform_small_fundamental_phase_review_receipt.json": {
+      "bytes": 1797,
+      "git_blob": "042afe10d686f6c67d5ac5191351b4da47ce74ae",
+      "sha256": "ba8ce5877bb38400d4595931158152dbcb22d77cd0021bc55e40ce0623c37014"
+    },
+    "n1/research/november_b08_ward_sign_20261202/uniform_small_fundamental_phase_sources.json": {
+      "bytes": 5660,
+      "git_blob": "42d0c938113ca46154b2c1581be266e31c5bb358",
+      "sha256": "5e1f80e079a69ac61e603f357b2248f3e8aef2eb452e53968a0c8389c489a98c"
+    },
+    "n1/research/november_b08_ward_sign_20261202/verify_gauss_electric_coercivity.py": {
+      "bytes": 10049,
+      "git_blob": "436e68ac06597e12868a1bbb2e1741fd1ef4168c",
+      "sha256": "d4f35fcfc6e63b95d2eb7b02f180721e73c5c2a6dbd77e4c9d16db44b32b62e5"
+    }
+  }
+}

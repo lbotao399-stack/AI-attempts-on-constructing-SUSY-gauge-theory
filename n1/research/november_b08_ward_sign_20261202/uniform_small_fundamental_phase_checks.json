@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "checks_passed": 299,
+  "ordered_simplex_triangles": 240,
+  "maximum_adjacent_coordinate_swaps": 4,
+  "scope": "Exact finite local identities only; no numeric universal threshold and no integrated Ward sign.",
+  "claims_not_checked_by_this_script": [
+    "The Hanke-Schick/Kubota infinite-sequence index pairing",
+    "The value of the existential universal threshold rho_0",
+    "Any signed gauge-integrated partition or Ward numerator"
+  ]
+}

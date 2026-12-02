@@ -1,0 +1,128 @@
+{
+  "author_system": "GPT-6 Astra Pro",
+  "workstream": "november_relative_bridge",
+  "base_main": "496b64b7c802cf87e13431a8b22630ea45a352a2",
+  "pr268_audit_head": "30ef9cafee079b2ccc0cee05feab63dc65b0faeb",
+  "theorem_scope": "There exists a universal sufficiently small fundamental plaquette threshold rho_0 with positive original adjoint Wilson-Majorana Pfaffian at m=-1/2, for every N>=36 and all admissible topological components. No numeric value for rho_0, no integrated Ward sign.",
+  "repository_sources": [
+    {
+      "repository": "yang-mills-group/OpenAI-chiral-20261115",
+      "commit": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+      "path": "YM/CF/Operator/Gap.lean",
+      "git_blob": "db71bd3e8cf38dc64154e75552717e434acbc64d",
+      "bytes": 12286,
+      "sha256": "397fe604231ed98f14f6488d466c8da8873d7b785066deab1ac07119af6d48e2",
+      "declaration": "WilsonFrame.gap",
+      "lines": [
+        199,
+        220
+      ],
+      "read_scope": "Full proof; applied to original four-dimensional adjoint thermal covariant shifts with represented commutators <=2 rho.",
+      "local_path": "science-next/criterion_frontier/sources/Gap.lean"
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-chiral-20261115",
+      "commit": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+      "path": "YM/CF/Lattice/Frame.lean",
+      "git_blob": "e422816d1e2a14c432510e05d4921517252b0fbc",
+      "bytes": 6186,
+      "sha256": "20db608038e91bda86fa2b57f9d57dacc4436a0055b5297e8b8f8dd9f681b7d3",
+      "declarations": [
+        "shiftNear",
+        "band"
+      ],
+      "lines": [
+        92,
+        125
+      ],
+      "read_scope": "Covariant shift and admissibility context; no lattice-index divisibility claim imported.",
+      "local_path": "science-next/criterion_frontier/sources/Frame.lean"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "5884e998493c44981587568f31c21cfe000da252",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/mass_root/negative_flux_pfaffian.md",
+      "git_blob": "780d77dd10f2e144a04ca5a1f6a2266f9788dfc7",
+      "section": "Oriented Majorana sign",
+      "read_scope": "Full file. Original Kramers pair orientation argument is repeated in the new proof. Negative center-flux example is not an admissible-component counterexample.",
+      "local_path": "science-next/november_relative_bridge/sources/negative_flux_pfaffian.md",
+      "bytes": 9130,
+      "sha256": "13a3bdc9257d39782e7710cc18a4468e3f5334a524e0b839ec2687fd085ce569"
+    }
+  ],
+  "primary_papers": [
+    {
+      "author": "Yosuke Kubota",
+      "title": "The index theorem of lattice Wilson-Dirac operators via higher index theory",
+      "version_pin": "arXiv:2009.03570v1",
+      "immutable_url": "https://arxiv.org/pdf/2009.03570v1",
+      "retrieval_url": "https://arxiv.org/pdf/2009.03570",
+      "retrieved_version_header": "arXiv:2009.03570v1 [math-ph] 8 Sep 2020",
+      "declarations": [
+        {
+          "name": "Proposition 3.7",
+          "pages": "9-10"
+        },
+        {
+          "name": "Theorem 3.14",
+          "pages": "11-12"
+        },
+        {
+          "name": "Remark 4.1 and Lemma 4.2 proof",
+          "pages": "13-14"
+        }
+      ],
+      "read_scope": "Universal Wilson Bott class; varying-dimension almost-monodromy sequence; componentwise natural index pairing. The fixed-E conclusion of Lemma 4.2 is not itself asserted for varying input fields.",
+      "raw_pdf_sha256": null,
+      "raw_pdf_hash_status": "Not computed: paper was inspected through primary-source PDF text retrieval; no local raw PDF is claimed."
+    },
+    {
+      "authors": [
+        "Bernhard Hanke",
+        "Thomas Schick"
+      ],
+      "title": "Enlargeability and index theory",
+      "version_pin": "arXiv:math/0403257v4",
+      "immutable_url": "https://arxiv.org/pdf/math/0403257v4",
+      "retrieval_url": "https://arxiv.org/pdf/math/0403257",
+      "retrieved_version_header": "arXiv:math/0403257v4 [math.GT] 2 Dec 2004",
+      "declarations": [
+        {
+          "name": "Section 1.3",
+          "pages": "4"
+        },
+        {
+          "name": "Theorem 2.1 and its hypotheses",
+          "pages": "6-7"
+        },
+        {
+          "name": "Proposition 3.4",
+          "pages": "17"
+        },
+        {
+          "name": "Proposition 3.5",
+          "pages": "18-19"
+        },
+        {
+          "name": "Theorem 3.7 and proof",
+          "pages": "20-21"
+        }
+      ],
+      "read_scope": "Arbitrary rank and bundle classes; product/quotient construction and index pairing. New proof directly assembles original uniformly smooth connections so quotient holonomy is explicitly the original covariant-shift sequence. Published theorem numbering differs from arXiv v4.",
+      "raw_pdf_sha256": null,
+      "raw_pdf_hash_status": "Not computed: paper was inspected through primary-source PDF text retrieval; no local raw PDF is claimed."
+    }
+  ],
+  "local_dependency": {
+    "path": "science-next/criterion_frontier/heavy_admissible_supplier.md",
+    "sha256": "d595a344c88d663c36ac108d0f042d921aa27e3d5d37718d9bccc74bbad4c09c",
+    "git_blob": "3395fa2771eaea6160afb00b53dac63b8bf98953",
+    "scope": "Explicit specialization of the November Wilson gap to the original adjoint thermal operator."
+  },
+  "replay": {
+    "command": "python science-next/november_relative_bridge/output/check_uniform_small_fundamental_phase.py",
+    "checks_passed": 299,
+    "receipt": "uniform_small_fundamental_phase_checks.json",
+    "scope": "Exact local algebra only. Does not evaluate universal threshold or infinite-sequence theorem."
+  }
+}
