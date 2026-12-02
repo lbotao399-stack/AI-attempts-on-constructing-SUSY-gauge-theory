@@ -1,0 +1,17 @@
+# Signed defect of a native transverse heatbath step
+
+In the positive [transverse walk](RG_TRANSVERSE_KILLED_WALK_TRANSPORT.md), write \(u=U_x\) as a unit quaternion and \(S\) for its six transported neighbor sum. The exact one-link density is proportional to \(e^{\beta u\cdot S}\operatorname{Pf}(u)\) with complete exterior fixed. On the unit three-sphere put \(\mathcal L=\Delta+\nabla(\beta u\cdot S+\log\operatorname{Pf})\cdot\nabla\). Since \(\Delta u=-3u\), with tangent projection \(\Pi_u\),
+\[
+6\beta(u-S/6)=-\mathcal L u+[\beta(6-u\cdot S)-3]u+\Pi_u\nabla\log\operatorname{Pf}.
+\]
+The conditional mean of the generator term vanishes exactly by integration by parts. After further conditioning on the fixed transverse boundary, insert the remaining complete signed vectors into the ordered killed-walk error. The energy overshoot \(\beta(6-u\cdot S)-3\) must be paired with its link quaternion in the transported frame; neither its absolute mean nor the separate average of the generator settles the accumulated error.
+
+On a strong staple \(S=6a m\) with \(\kappa=6\beta a\), the conditional mean has expansion
+\[
+\mathbb E_{\rm sea}u-a m=
+\left[(1-a)-\frac{3}{2\kappa}\right]m
++\kappa^{-1}\nabla_T\log\operatorname{Pf}(m)+O(\kappa^{-3/2}).
+\]
+This uses uniform first and second one-link log-Pfaffian derivative bounds on the positive sea family. In normal coordinates near \(m\), the pure heatbath mean has radial component \(1-3/(2\kappa)+O(\kappa^{-2})\), covariance \(\kappa^{-1}I+O(\kappa^{-2})\) in the three tangent directions, and third absolute moments \(O(\kappa^{-3/2})\). Taylor expanding the positive Pfaffian ratio to first order shifts the tangent mean by its gradient times this covariance; the exponential heatbath tail controls outside the chart, and the normalization stays \(1+O(\kappa^{-1})\) when evaluated relative to the value at \(m\). This isolates two explicit marked measurements: the staple deficit centered by \(3/(2\kappa)\) and the transported tangent Pfaffian response. A signed walk sum or a boundary correction bound is still required at radius \(R\asymp\sqrt\beta\).
+
+A quantitative sufficient ambient test follows from the killed Green function \(G(x,y)\) for the scalar transverse walk. Let \(K_{xy}\) be its ordered transport occupation operator, so \(\|K_{xy}\|\le G(x,y)\). Write \(Q_y\) for the unscaled signed bracket plus Pfaffian term above, and \(Z_y=K_{xy}\mathbb E[Q_y\mid\mathcal E]/G(x,y)\) where the denominator is nonzero (zero otherwise). The error is \((6\beta)^{-1}\sum_y G(x,y)Z_y\). In dimension three the usual scalar Green estimate \(G(x,y)\le C/(1+d(x,y))\) on radius-\(R\) boxes gives \(\sum_y G(x,y)^2\le CR\). The one-site action already gives \(\mathbb E|Q_y|^2\le C\beta\log\beta\), using that local energy deficits are bounded and have mean \(O(\log\beta/\beta)\). A bound on the **uncentered** transported two-site product \(|\mathbb E\langle Z_y,Z_z\rangle|\le C\beta\log\beta\,w(y-z)\) for summable \(w\) pays RMS \(O(\sqrt{R\log\beta/\beta})\) by Young's inequality. A power profile with exponent \(p>2\) also suffices at \(R\asymp\sqrt\beta\) by summing up to \(2R\), allowing the logarithmic sum at \(p=3\). If only centered covariances are bounded, the mean of the transported sum must be treated separately. The \(K_{xy}\) share the frozen transports with the sources, so an untransported plaquette bound does not prove this hypothesis.
