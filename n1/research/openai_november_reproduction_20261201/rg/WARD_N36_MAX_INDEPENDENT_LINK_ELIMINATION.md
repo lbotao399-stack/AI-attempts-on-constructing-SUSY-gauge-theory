@@ -1,0 +1,19 @@
+# Maximum independent Wilson-link elimination at the physical \(N=36\) cutoff
+
+Use site parity \(x=\sum_{i=0}^3 2^i(x_i\bmod2)\) on the even torus. Select positive links in directions \(0,1,2,3\) with starting parities, respectively,
+\[
+ \{0,1,14,15\},\quad\{4,6,9,11\},\quad\{3,7,8,12\},\quad\{2,5,10,13\}.
+\]
+For a face \((x;i,j)\), the four edge indicators have sum
+\(a_i(x)+a_j(x\mathbin{\mathrm{xor}}2^i)+a_i(x\mathbin{\mathrm{xor}}2^j)+a_j(x)=1\).
+This was checked on all 96 parity plaquettes. Thus every Wilson plaquette involves exactly one selected link. The set is maximal by face incidence (six faces per link and \(6N^4\) faces). The complement is connected: its parity quotient reaches all 16 vertices by BFS. Furthermore for either parity along each axial two-step translation both edges of one such segment are unselected: use starting parity 2 for direction 0 and 0 for directions 1, 2, 3. Sending the root to that parity along a fixed complement path, shifting by two, and reversing the translated path yields all two-step translations in each direction. This lifts parity connectivity to the even torus.
+
+Restore the exact local Majorana Grassmann representation of the desired complete one-history cofactor (for products, use ordered independent Grassmann replicas at the same gauge history). Expand and retain every original clover leaf, centered time difference, and contact as appropriate. Fix the gauge spanning tree entirely in the complement. Conditional on remaining gauge links, each selected link enters exactly one scalar heatbath factor composed of its original six staples and its own even local hopping exponential, coefficientwise independent of the other selected links. Integrate selected links before Grassmann integration, retaining all coefficient orders and seam signs. Each Wilson factor is absorbed exactly in one quaternion integral, rather than truncated as a global plaquette polynomial. This is an exact rearrangement of the complete original signed observable, not an assertion that a pointwise Pfaffian factors across selected links.
+
+For conditional field \(h\) the Haar generating integral is \(\sum_{j\ge0}(h\cdot h)^j/[4^j j!(j+1)!]\), so all original monomial moments are its partial derivatives; no Pfaffian or \(h\) division is needed. The companion axial evaluator gives rational enclosures for \(h=(s,0,0,0)\) with \(s\ge0\). After rotating the polynomial to that frame, all transverse-odd integrals vanish. For axial exponent \(r\) and even transverse exponents \(2n_i\), let \(k=2j+(r\bmod2)\), \(p=(r+k)/2\), and \(L=\sum n_i\). The terms of the generating exponential in this monomial are nonnegative, with initial Haar factor \((1/2)_p\prod_i(1/2)_{n_i}/(2)_{p+L}\) and term ratio
+\[
+ \frac{s^2}{(k+1)(k+2)}\frac{p+1/2}{p+L+2}.
+\]
+The ratio is bounded above by the prefactor, decreasing in \(k\); thus the omitted series has a rigorous geometric upper bound once the first omitted ratio cap is less than one. Divide by the same interval enclosure of the heatbath partition only when a normalized conditional expectation is wanted. Generic rotated polynomial coefficients and a nonrational endpoint \(s\) still require outward interval enclosures. The central coefficient test was run in exact rational arithmetic: 673 checks of Haar limits, nesting and the unit sphere constraint, including \(s=87\), which exceeds the physical absolute maximum \(24\log36\). This tests the local integrals, not the full cofactor or signed endpoint.
+
+The gauge tree eliminates \(N^4-1\) of the original \(4N^4\) link coordinates in undirected-link count (each link variable is a unit quaternion). Elimination of the selected \(N^4\) leaves \(2N^4+1=3{,}359{,}233\) remaining SU(2) variables at \(N=36\), before any further symbolic contraction. It rules out neither a more efficient targeted algorithm nor the expected sign. No full \(N=36\) integral was evaluated.

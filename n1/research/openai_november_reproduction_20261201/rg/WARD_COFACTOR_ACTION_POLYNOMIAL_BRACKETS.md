@@ -1,0 +1,12 @@
+# A shared operator-norm sign test via action-polynomial brackets
+
+Let \(C(U)\) be the complete real one-history Ward cofactor matrix from [the envelope circuit](WARD_COMMON_POSITIVE_COFACTOR_ENVELOPE.md). Keep all insertion coefficients fixed at the intended target. For \(a>0\) use the common positive polynomial \(q=(a^2+\|C\|_{\rm F}^2)/(2a)\), which dominates \(\|C\|_{\rm F}\) by the square \((a-\|C\|_{\rm F})^2\). The stiffness tilt by \(d\ge0\) uses \(f(S)=e^{-dS}\) on \(0\le S\le L=12N^4\).
+
+Choose \(n\) distinct interior nodes and let \(p_-\) match value and slope at them, through degree \(2n-1\). Choose \(n-1\) interior nodes and let \(p_+\) match value and slope there and values at \(0,L\), again degree \(2n-1\). The Hermite remainder for \(f\) has nonnegative \(2n\)-th derivative and respective factors \(\prod_{i=1}^n(S-\xi_i)^2\) and \(S(S-L)\prod_{i=1}^{n-1}(S-\eta_i)^2\). Thus \(p_-\le f\le p_+\) even if the nodes are chosen as rational approximations rather than optimized roots; bracket the node values/slopes outward when evaluating the integral. Define \(M_0=\int\tfrac12(p_++p_-)(S)\,C\,e^{-b_0 S}dU\). Then
+\[
+ \left\|\int f(S) C e^{-b_0S}dU-M_0\right\|_{\rm op}
+ \le \tfrac12\int(p_+-p_-)(S)\,q e^{-b_0 S}dU.
+\]
+This is one shared error budget with no division by a small partition or Pfaffian. If the right side is strictly smaller than the verified least singular value of \(M_0\), the determinant has that of \(M_0\) by the straight nonsingular segment. Both sides use only one-history polynomial action moments through degree \(2n-1\) of \(q\) and the original signed \(C\).
+
+For exact moments, Gaussian and Lobatto quadrature nodes of the positive envelope action law optimize the scalar lower and upper bounds from those moments: each quadrature is itself an admissible atomic positive measure and the Hermite signs prove extremality. Their weights are positive, using squared cardinal polynomials (with the endpoint factors for Lobatto), and degenerate moments of finite support can be reconstructed there. Uniform polynomial approximation on the compact action interval makes the sharp scalar gap tend to zero as degree grows, when moments are exact. In a rational check on \(0,1,2,3,4\) with masses \(1/12,1/6,1/2,1/6,1/12\), the degree-three moments are \(1,2,5,14\); for \(f(S)=2^{-S}\) the bounds \(5/16\) (Gauss) and \(41/128\) (Lobatto) enclose the exact \(61/192\). This is an implementable certificate shape, not an evaluation of \(N=36\) moments or proof that their evaluation is tractable.

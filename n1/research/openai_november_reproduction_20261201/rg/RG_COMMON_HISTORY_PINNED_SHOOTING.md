@@ -1,0 +1,9 @@
+# Pinning the bare gauge coordinate on the common RG history
+
+In the original [three-knob same-history contract](../joint_rg/su2_same_history_three_knob.md), write the gauge fixed point as \(b_s=\bar b_s+e_b+\sum_{j<s}\Delta_j(p)\), where \(p=(b,y)\) includes the entire common history and \(y\) the wave/mass variables. To pin \(b_N=b_\star=4\log N\), eliminate \(e_b\) algebraically:
+\[
+ b_s^{\rm out}=\bar b_s+(b_\star-\bar b_N)-\sum_{j=s}^{N-1}\Delta_j(p).
+\]
+Keep the actual wave and mass rows. Subtracting adjacent output equations recovers the original recursion; the resulting \(e_b=b_\star-\bar b_N-\sum_j\Delta_j(p)\) must remain in the admitted physical chart. With a common gauge radius the maximal derivative cost of a backward suffix sum is no larger than the prior full forward sum bound. Thus a proven common contraction and suitable endpoint box margin would give the pinned solution directly, not by a separate bare shooting inversion.
+
+More strongly if the exact \(\Delta_j\) uses only finer gauge coordinates \(b_t,\ t>j\), the pinned gauge equations are strictly triangular: at each fixed \(y\) solve from \(b_N\) down by back substitution, assuming all iterates stay in their verified chart. For scaled differences suppose \(|\delta\Delta_j|\le k_j\sup_{t>j}|\delta b_t|+h_j\|\delta y\|\), \(\sum k_j\le K,\ \sum h_j\le H\). Backward induction on suffix maxima gives \(\sup_t|\delta b_t|\le H\prod_j(1+k_j)\|\delta y\|\le He^K\|\delta y\|\). Therefore a reduced wave/mass equation with own Lipschitz cost \(q_y\) and gauge-feedback cost \(G\) contracts if \(q_y+GHe^K<1\), even without separately requiring a gauge contraction. The original common marks, mass and gauge choices are not replaced. Physical uniform bounds and admissible boxes remain unproved; solving separately at each pinned depth would also leave a common endpoint drift from the omitted finer shell sums, so gives no nested compatibility by itself.
