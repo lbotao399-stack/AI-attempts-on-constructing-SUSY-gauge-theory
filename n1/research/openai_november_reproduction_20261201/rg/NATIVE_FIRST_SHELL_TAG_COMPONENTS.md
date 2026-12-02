@@ -1,6 +1,6 @@
 # Sum the native first-shell tags on their actual connected components
 
-The [first Wilson–Majorana body](../../../cliff40_20261126/16/native_body_face/native_body_face.md), especially its equations (2) and (4), uses the literal October StepData at this shell. Fix \(U,V\) and keep the exact positive first lifted Pfaffian. In [Block.lean](https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/RG/Block.lean#L34-L52), \(\mathrm{connector}(U,r,e)\) depends only on the two endpoint site tags of the oriented coarse edge \(e=xy\). Sum each bond tag \(s\) first, with
+The [first Wilson–Majorana body](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2bc49aaff6fcbe8e9540c05a3938772989327073/n1/research/cliff40_20261126/16/native_body_face/native_body_face.md), especially its equations (2) and (4), uses the literal October StepData at this shell. Fix \(U,V\) and keep the exact positive first lifted Pfaffian. In [Block.lean](https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/RG/Block.lean#L34-L52), \(\mathrm{connector}(U,r,e)\) depends only on the two endpoint site tags of the oriented coarse edge \(e=xy\). Sum each bond tag \(s\) first, with
 \[
  b_e(r_x,r_y)=\sum_s \mathrm{predictorMass}(Y_e(r),s)
              \exp[-k\,\mathrm{price}(V_e\,\mathrm{predict}(Y_e(r),s)^{-1})].
