@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-02",
+  "timezone": "America/Los_Angeles",
+  "human_operator": "Li Botao",
+  "reviewer": {
+    "system": "OpenAI ChatGPT",
+    "model": "GPT-6 Astra Pro",
+    "agent": "/root/rg_supplier",
+    "type": "distinct internal AI mathematical and implementation review",
+    "external_human_refereeing": false,
+    "formal_proof_kernel_verification": false
+  },
+  "author_agent": "/root",
+  "decision": {
+    "uniform_compact_leading_matrix_certificate": "accepted",
+    "domain": "m=-1/2; t=N/3; every integer N>=96 divisible by three",
+    "determinant_upper_strict": "-7/16",
+    "frobenius_squared_upper_strict": "49/16",
+    "smallest_singular_value_lower_strict": "1/4",
+    "original_finite_coupling_comparison": "unproved",
+    "new_construction_credit": "0"
+  },
+  "artifacts": [
+    {
+      "file": "verify_compact_uniform_matrix.py",
+      "bytes": 7710,
+      "sha256": "dca7ea276f08dd8bd98568edde28ec2736cd7a45fbf8603c6fe8cfb0097ac8a4",
+      "git_blob": "4045726cd8a729eae039462b69eece149e5298c9"
+    },
+    {
+      "file": "compact_uniform_matrix_margin.md",
+      "bytes": 9586,
+      "sha256": "00d09ba9fb19d79d0affddfd9bcd937841e7ccff5f507b5dcf83536c0c48ca1a",
+      "git_blob": "9a876a7fc5a074fc2965483c332bc1fa68525aa4"
+    },
+    {
+      "file": "compact_uniform_matrix_receipt.jsonl",
+      "bytes": 3302,
+      "sha256": "8fb702d13607058fd13d5df6dada2bb371119b245d75fab5f98129a3e68e8871",
+      "git_blob": "cbf7b470f4132d8f6a3e766b7be7ab9eb71192f3"
+    },
+    {
+      "file": "verify_wide_negative_thermal.py",
+      "bytes": 9325,
+      "sha256": "aa7d0f68856d91d7c51407b716727946ce3e4b900ff75499b359ed4612376f25",
+      "git_blob": "441c19006c7c5ff4afc70555140a2cf40256bc77"
+    },
+    {
+      "file": "compact_uniform_matrix_review.md",
+      "bytes": 10807,
+      "sha256": "c95c4d984af5594a789b2ecf359d375805172a6d2966039b2031ac69c8943a60",
+      "git_blob": "3e5c362e9e8e694fec3a5d8381013505f069ab60"
+    }
+  ],
+  "independent_execution": {
+    "snapshot_sha256": "280b100c47b6eda91ae09408b6eff3112c30893ed2405ad2998732370409b55e",
+    "snapshot_file": "review_uniform_compact_matrix.py",
+    "driver": "Python inline driver imported the frozen snapshot and called enclose(32, minimum, maximum) for each listed interval, saving and printing each result.",
+    "intervals": [
+      [
+        96,
+        128
+      ],
+      [
+        128,
+        192
+      ],
+      [
+        192,
+        384
+      ],
+      [
+        384,
+        null
+      ]
+    ],
+    "exit_code": 0,
+    "independent_jsonl_sha256": "fe06c3073d3ee96288852ab5f71a9e1401131b21fe23b1941425b34674cca03f",
+    "rational_decision_comparisons_independently_checked": true,
+    "final_publication_diff_inspected": true,
+    "all_arithmetic_function_ASTs_identical_after_assertions_and_result_label_removed": true,
+    "final_publication_script_rerun_by_reviewer": false,
+    "author_final_receipt_math_outputs_equal_independent_outputs": true,
+    "float_literals_in_snapshot_and_final_script": 0,
+    "finite_prefix_independently_replayed_in_this_review": false
+  },
+  "complete_sum": {
+    "explicit_cube": "Every centered spatial integer momentum with |n_i|<=32",
+    "nonzero_explicit_momenta": 274624,
+    "thermal_orientation_pairs": 4,
+    "complete_compact_electric_and_magnetic_zero_arcs": true,
+    "whole_complement_bound": "60320 sum_{q=33}^infinity q^3 (3/8)^q",
+    "whole_complement_exact_fraction": "1245406750845874976184579/38685626227668133590597632000",
+    "derivative_multiplier_bound": 63,
+    "spatial_truncation_of_observable": false,
+    "period_sampling_as_uniformity_proof": false
+  },
+  "source_dictionary": {
+    "commit": "5d1780556db6877e8de47bc1bfd4e7d08b2d101c",
+    "path": "n1/research/openai_november_reproduction_20261201/majorana_elimination/fixed_period_compact_ward_sign.md",
+    "git_blob": "3685dcf6dc4a67142e2020a03e584e81d3da3310",
+    "fetched_by_reviewer": true
+  },
+  "separate_reviews": {
+    "finite_prefix": "actual_sign author and mass_bracket review",
+    "compact_Laplace_mass_extension": "mass_bracket, separately reviewed by actual_sign",
+    "actual_row_norm_positivity": "separate compact_mass_domain_and_current_positivity.md; supplied, not reproved here"
+  },
+  "unproved": [
+    "Actual normalized matrix comparison within 1/4 at beta=4 log N.",
+    "Uniform control of the actual compact finite-coupling remainder on that running family.",
+    "Critical mass tuning, full compatible renormalization group trajectory and the original critical-source conditions."
+  ]
+}

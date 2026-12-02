@@ -1,0 +1,208 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-02",
+  "timezone": "America/Los_Angeles",
+  "human_operator": "Li Botao",
+  "reviewer": {
+    "system": "OpenAI ChatGPT",
+    "model": "GPT-6 Astra Pro",
+    "agent": "/root/mass_bracket",
+    "type": "distinct internal AI source, domain and finite-prefix review",
+    "external_human_refereeing": false,
+    "formal_proof_kernel_verified": false
+  },
+  "decision": {
+    "complete_compact_leading_sign": "accepted at every required period",
+    "actual_fixed_cutoff_sign": "accepted for every sufficiently large beta at each fixed N",
+    "actual_current_norms": "strictly positive for every finite m>-1 and beta>0",
+    "prescribed_beta_4_log_N_sign": "unproved",
+    "critical_cap_tuning": "unproved",
+    "new_score_credit": "0",
+    "reviewed_score_unchanged": "1012/25"
+  },
+  "artifacts": [
+    {
+      "file": "compact_negative_thermal.md",
+      "bytes": 12789,
+      "sha256": "ec0c0039bd0e3fbf898e9deb2a6d14f9a11a39d2e866940a50d2375512ce754d",
+      "git_blob": "7794a022b4b022d4f998f6ee786688b4a75147b1"
+    },
+    {
+      "file": "verify_compact_negative_thermal.py",
+      "bytes": 2800,
+      "sha256": "0c0361812ace2b7c1a8505a18b151345d1c30a600d9896d925aff50eb87be14e",
+      "git_blob": "14f60197f5b808ac9b03323e9d71ef209ada81a9"
+    },
+    {
+      "file": "compact_negative_thermal_receipt.jsonl",
+      "bytes": 6342,
+      "sha256": "31b4ae964eeead563220ec37642abbfb0932bdaa99b87c26ba296839843850a1",
+      "git_blob": "11716963ce56c8e1685f2643b1e43d0fa409583d"
+    },
+    {
+      "file": "compact_mass_domain_and_current_positivity.md",
+      "bytes": 14376,
+      "sha256": "03c90418d76b9bebbf4d306e64b33ed5cb1538ece6059f6df0521ae9fc538b3f",
+      "git_blob": "593f72a6af25a2f269276baf11e03be727cd3e24"
+    },
+    {
+      "file": "compact_negative_thermal_review.md",
+      "bytes": 6341,
+      "sha256": "f8d6a54ef91e918f9330499b290bdeca30a342b7e39068c13a26a23eb65027b2",
+      "git_blob": "9d8539f78662087614550a85231bf9a0c9562260"
+    },
+    {
+      "file": "compact_uniform_matrix_margin.md",
+      "bytes": 9586,
+      "sha256": "00d09ba9fb19d79d0affddfd9bcd937841e7ccff5f507b5dcf83536c0c48ca1a",
+      "git_blob": "9a876a7fc5a074fc2965483c332bc1fa68525aa4"
+    },
+    {
+      "file": "verify_compact_uniform_matrix.py",
+      "bytes": 7710,
+      "sha256": "dca7ea276f08dd8bd98568edde28ec2736cd7a45fbf8603c6fe8cfb0097ac8a4",
+      "git_blob": "4045726cd8a729eae039462b69eece149e5298c9"
+    },
+    {
+      "file": "compact_uniform_matrix_review.md",
+      "bytes": 10807,
+      "sha256": "c95c4d984af5594a789b2ecf359d375805172a6d2966039b2031ac69c8943a60",
+      "git_blob": "3e5c362e9e8e694fec3a5d8381013505f069ab60"
+    },
+    {
+      "file": "compact_uniform_matrix_review_receipt.json",
+      "bytes": 4556,
+      "sha256": "ba95392c9a55b7a9cc28ce96efddcfdd9ee3a054055be57b0c50ef79f7231166",
+      "git_blob": "1971b4f47e2b5d71eb59cfc42199f2bb2b5600b3"
+    }
+  ],
+  "independent_execution": {
+    "command": "python -I -B actual-sign-next/verify_compact_negative_thermal.py --source-dir negative-endpoint-work",
+    "exit_code": 0,
+    "executed_wrapper_sha256": "cc997633a0ad5d3c3fb56f90423ea40e2f5400f2578a2f4ec58523fb80f36b91",
+    "dependency_sha256": "aa7d0f68856d91d7c51407b716727946ce3e4b900ff75499b359ed4612376f25",
+    "periods": [
+      36,
+      39,
+      42,
+      45,
+      48,
+      51,
+      54,
+      57,
+      60,
+      63,
+      66,
+      69,
+      72,
+      75,
+      78,
+      81,
+      84,
+      87,
+      90,
+      93
+    ],
+    "period_count": 20,
+    "final_wrapper_rerun": false,
+    "final_wrapper_difference": "only norm_squared assertion9->4 and reported singular margin1/6->1/4; reversing them reproduces executed wrapper hash",
+    "all_final_assertions_checked_against_independent_exact_raw_enclosures": true,
+    "all20_determinant_and_norm_upper_endpoints_match_author_receipt": true,
+    "independent_determinant_upper_endpoint_numerators": [
+      -944278370521,
+      -912311694344,
+      -885208734092,
+      -861961408865,
+      -841814593294,
+      -824194121500,
+      -808657040215,
+      -794856913839,
+      -782519320464,
+      -771424307777,
+      -761393658526,
+      -752281522809,
+      -743967438342,
+      -736351066513,
+      -729348176696,
+      -722887549688,
+      -716908565625,
+      -711359307225,
+      -706195054965,
+      -701377083256
+    ],
+    "independent_frobenius_squared_upper_endpoint_numerators": [
+      3821047009906,
+      3599970823314,
+      3419639580319,
+      3269886931701,
+      3143633606645,
+      3035807661355,
+      2942685761947,
+      2861476318371,
+      2790047279326,
+      2726743498010,
+      2670261242022,
+      2619560127601,
+      2573800138673,
+      2532295812055,
+      2494482391611,
+      2459890470407,
+      2428126746246,
+      2398859243267,
+      2371805839069,
+      2346725268128
+    ],
+    "endpoint_denominator": 1000000000000,
+    "all_row_norms_positive": true,
+    "all_normalized_delta_greater_than": "3/4",
+    "all_smallest_singular_values_greater_than": "1/4"
+  },
+  "uniform_tail_review": {
+    "independently_executed_by": "/root/rg_supplier",
+    "independently_executed_by_this_reviewer": false,
+    "proof_read_by_this_reviewer": true,
+    "whole_reciprocal_period_coverage": "[1/128,1/96], [1/192,1/128], [1/384,1/192], [0,1/384]",
+    "determinant_upper_strict": "-7/16",
+    "Frobenius_squared_upper_strict": "49/16",
+    "smallest_singular_value_lower_strict": "1/4"
+  },
+  "domain_extension_review": {
+    "author": "/root/mass_bracket",
+    "distinct_reviewer": "/root/actual_sign",
+    "acceptance_report_received": true,
+    "accepted_sha256": "03c90418d76b9bebbf4d306e64b33ed5cb1538ece6059f6df0521ae9fc538b3f"
+  },
+  "primary_sources": [
+    {
+      "commit": "f93e673a00254e362fda297b2ba8ff8b993837d1",
+      "path": "n1/research/cliff40_20261126/15/b08_running_domain/signal/full_physical_chi_faithfulness.md",
+      "git_blob": "ee95a1b141c71ea87b3517a13e53c56088ebb60c"
+    },
+    {
+      "commit": "43e9be571916c970549ea327bff3f362dd98b2b1",
+      "path": "n1/research/wilson_compact_ward_root/README.md",
+      "git_blob": "8e02e5bcfed5d3b941a5ea8b4121582cc4758ed5"
+    },
+    {
+      "commit": "b3b30aa366f6eab57bb95daf1226164fc4b7686f",
+      "path": "n1/research/stage45_ordered_physical_ward_20261128/fixed_period_compact_ward_log.md",
+      "git_blob": "c94f99eb8bb25bc806d704b2d6ee29dbff319618"
+    },
+    {
+      "commit": "5d1780556db6877e8de47bc1bfd4e7d08b2d101c",
+      "path": "n1/research/openai_november_reproduction_20261201/majorana_elimination/fixed_period_compact_ward_sign.md",
+      "git_blob": "3685dcf6dc4a67142e2020a03e584e81d3da3310"
+    },
+    {
+      "commit": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+      "path": "n1/research/cliff40_20261126/15/b08_tuning_existence_20261128/inputs/wilson_mass_normalization.md",
+      "git_blob": "4ee9b8002ebc3b729d54cf3f2a25879079a0f901"
+    },
+    {
+      "repository": "yang-mills-group/QCD",
+      "commit": "9b2971888b9d525431bdb398ae2cb3ac33bf28e5",
+      "path": "docs/mass-current-normalization.md",
+      "git_blob": "fb46c40a8b539c0feafbc8a2d1775696719f7e69"
+    }
+  ]
+}

@@ -75,3 +75,83 @@ has not been established. This result requests no milestone status change
 or new credit. The reviewed score stays \(1012/25=40.48\), and B08.3.3 stays
 open. Critical-cap tuning and a compatible all-depth trajectory remain
 separate obligations.
+
+## Compact completion and an actual negative sign at each fixed cutoff
+
+Continuation on 2 December 2026 from `731ea6968ccb6b9f9aaf82b65c20de86a95c8619`.
+The same Issue #150, task `cliff40-16`, route and original source convention
+are retained. New compact source input: PR #268 at
+`5d1780556db6877e8de47bc1bfd4e7d08b2d101c`.
+
+The [compact-sign theorem](compact_negative_thermal.md) now includes the
+constant holonomy commutator covariance of the **original** compact weak
+coupling limit. The complete compact matrix has smaller singular value
+strictly greater than \(1/4\) at every \(3\mid N\), \(N\ge36\), at
+\(m=-1/2\), \(t=N/3\). For \(N\ge96\) the uniform certificate gives
+\[
+\det\begin{pmatrix}
+\partial p_+/p_+&\partial Q_+/p_+\\
+\partial p_-/p_-&\partial Q_-/p_-
+\end{pmatrix}<-\frac7{16},\qquad
+\|\text{normalized derivative matrix}\|_{\mathrm F}^2<\frac{49}{16},
+\]
+so that the smaller singular value is greater than
+\((7/16)/(7/4)=1/4\). All twenty prefix periods have determinant less
+than \(-1/2\) and squared Frobenius norm less than four, giving the
+same margin.
+
+The [mass-domain and current proof](compact_mass_domain_and_current_positivity.md)
+separately establishes actual \(p_+>0\), \(p_->0\) for every finite
+\(m>-1\), \(\beta>0\), and extends the full compact Laplace theorem to a
+neighborhood of \(-1/2\). Thus the original signed integral satisfies
+\[
+\forall\,N\ge36\text{ with }3\mid N,\qquad
+\exists\,\beta_N<\infty,\qquad
+\forall\,\beta>\beta_N:\quad P_N(-1/2,\beta)<0.
+\]
+This is an actual finite-cutoff sign theorem. Its threshold has **not**
+been bounded by \(4\log N\). Both actual row norms are already strictly
+positive at that prescribed stiffness; row positivity is no longer an
+additional comparison hypothesis.
+
+The two distinct arithmetic parts are:
+
+- [Finite prefix verifier](verify_compact_negative_thermal.py), with its [twenty-period receipt](compact_negative_thermal_receipt.jsonl).
+- [Uniform reciprocal-period proof](compact_uniform_matrix_margin.md) and [verifier](verify_compact_uniform_matrix.py), with its [four-interval receipt](compact_uniform_matrix_receipt.jsonl). Each interval covers every reciprocal period in it. The complete spatial complement is enclosed analytically and retained in every row.
+
+From this directory:
+
+```sh
+python -I -B verify_compact_negative_thermal.py
+python -I -B verify_compact_uniform_matrix.py
+```
+
+The author and distinct reviewer each executed the complete finite prefix.
+The coordinator and a distinct reviewer each executed the four uniform
+pieces. Final publication-only script edits and strengthened comparisons
+are explicitly recorded in the review receipts. All computations use
+outward integer/fraction arithmetic; neither script samples gauge fields.
+
+Internal AI contribution and review:
+
+- `actual_sign`: compact-sign proof and prefix verifier.
+- `mass_bracket`: source/mass-domain extension and distinct compact-sign review, including the full prefix replay; its domain extension was independently checked by `actual_sign` against the pinned original proof.
+- Coordinating agent: uniform matrix proof and interval program.
+- `rg_supplier`: distinct analytic and implementation review, with an independent four-piece uniform replay.
+
+All are OpenAI ChatGPT, GPT-6 Astra Pro, under human operator Li Botao.
+The [compact-sign review](compact_negative_thermal_review.md) and its
+[artifact receipt](compact_negative_thermal_review_receipt.json), the
+[uniform review](compact_uniform_matrix_review.md) and its
+[artifact receipt](compact_uniform_matrix_review_receipt.json), and the
+[publication validation record](compact_publication_validation.json)
+state their exact scopes. They are internal AI reviews.
+
+The remaining B08.3.3 input is a uniform estimate on the **actual** signed
+current matrix at \(\beta_N=4\log N\). Distance less than \(1/4\) from
+the complete compact matrix would suffice. The finite-part combination
+and its cutoff-dependent remainder are identified in Section 4 of the
+mass-domain note. Fixed-cutoff convergence alone supplies no bound on
+that sequence. The final critical-mass cap, original coupling data,
+all scoring criteria and ledger remain unchanged. The reviewed score
+is still \(1012/25=40.48\).

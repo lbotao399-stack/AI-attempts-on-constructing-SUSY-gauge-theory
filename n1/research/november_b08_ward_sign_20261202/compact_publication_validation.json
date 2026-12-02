@@ -1,0 +1,160 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-02",
+  "timezone": "America/Los_Angeles",
+  "human_operator": "Li Botao",
+  "system": "OpenAI ChatGPT",
+  "model": "GPT-6 Astra Pro",
+  "task": "cliff40-16",
+  "issue": 150,
+  "route": "Wilson-Majorana",
+  "milestone": "B08.3.3",
+  "existing_pull_request": 292,
+  "parent_commit": "731ea6968ccb6b9f9aaf82b65c20de86a95c8619",
+  "parent_tree": "f6d57a4a556bac4792f96497d66e6cf267cc8515",
+  "main_instructions_read_at": "3e6e980e15db69fdbd3c2ebe2d620229217efa3a",
+  "compact_source_commit": "5d1780556db6877e8de47bc1bfd4e7d08b2d101c",
+  "artifacts": [
+    {
+      "path": "n1/research/november_b08_ward_sign_20261202/compact_negative_thermal.md",
+      "bytes": 12789,
+      "sha256": "ec0c0039bd0e3fbf898e9deb2a6d14f9a11a39d2e866940a50d2375512ce754d",
+      "git_blob": "7794a022b4b022d4f998f6ee786688b4a75147b1"
+    },
+    {
+      "path": "n1/research/november_b08_ward_sign_20261202/verify_compact_negative_thermal.py",
+      "bytes": 2800,
+      "sha256": "0c0361812ace2b7c1a8505a18b151345d1c30a600d9896d925aff50eb87be14e",
+      "git_blob": "14f60197f5b808ac9b03323e9d71ef209ada81a9"
+    },
+    {
+      "path": "n1/research/november_b08_ward_sign_20261202/compact_negative_thermal_receipt.jsonl",
+      "bytes": 6342,
+      "sha256": "31b4ae964eeead563220ec37642abbfb0932bdaa99b87c26ba296839843850a1",
+      "git_blob": "11716963ce56c8e1685f2643b1e43d0fa409583d"
+    },
+    {
+      "path": "n1/research/november_b08_ward_sign_20261202/compact_mass_domain_and_current_positivity.md",
+      "bytes": 14376,
+      "sha256": "03c90418d76b9bebbf4d306e64b33ed5cb1538ece6059f6df0521ae9fc538b3f",
+      "git_blob": "593f72a6af25a2f269276baf11e03be727cd3e24"
+    },
+    {
+      "path": "n1/research/november_b08_ward_sign_20261202/compact_negative_thermal_review.md",
+      "bytes": 6341,
+      "sha256": "f8d6a54ef91e918f9330499b290bdeca30a342b7e39068c13a26a23eb65027b2",
+      "git_blob": "9d8539f78662087614550a85231bf9a0c9562260"
+    },
+    {
+      "path": "n1/research/november_b08_ward_sign_20261202/compact_negative_thermal_review_receipt.json",
+      "bytes": 7158,
+      "sha256": "053d81cbb68089a975eb59a3e837bfaf88b2f747ac352a8a59b8198aab9dee1b",
+      "git_blob": "1ae89fcdd75cebef90296927eb44e9fa823418ea"
+    },
+    {
+      "path": "n1/research/november_b08_ward_sign_20261202/compact_uniform_matrix_margin.md",
+      "bytes": 9586,
+      "sha256": "00d09ba9fb19d79d0affddfd9bcd937841e7ccff5f507b5dcf83536c0c48ca1a",
+      "git_blob": "9a876a7fc5a074fc2965483c332bc1fa68525aa4"
+    },
+    {
+      "path": "n1/research/november_b08_ward_sign_20261202/verify_compact_uniform_matrix.py",
+      "bytes": 7710,
+      "sha256": "dca7ea276f08dd8bd98568edde28ec2736cd7a45fbf8603c6fe8cfb0097ac8a4",
+      "git_blob": "4045726cd8a729eae039462b69eece149e5298c9"
+    },
+    {
+      "path": "n1/research/november_b08_ward_sign_20261202/compact_uniform_matrix_receipt.jsonl",
+      "bytes": 3302,
+      "sha256": "8fb702d13607058fd13d5df6dada2bb371119b245d75fab5f98129a3e68e8871",
+      "git_blob": "cbf7b470f4132d8f6a3e766b7be7ab9eb71192f3"
+    },
+    {
+      "path": "n1/research/november_b08_ward_sign_20261202/compact_uniform_matrix_review.md",
+      "bytes": 10807,
+      "sha256": "c95c4d984af5594a789b2ecf359d375805172a6d2966039b2031ac69c8943a60",
+      "git_blob": "3e5c362e9e8e694fec3a5d8381013505f069ab60"
+    },
+    {
+      "path": "n1/research/november_b08_ward_sign_20261202/compact_uniform_matrix_review_receipt.json",
+      "bytes": 4556,
+      "sha256": "ba95392c9a55b7a9cc28ce96efddcfdd9ee3a054055be57b0c50ef79f7231166",
+      "git_blob": "1971b4f47e2b5d71eb59cfc42199f2bb2b5600b3"
+    }
+  ],
+  "validation": {
+    "all_frozen_artifact_hashes_match": true,
+    "finite_prefix_periods": [
+      36,
+      39,
+      42,
+      45,
+      48,
+      51,
+      54,
+      57,
+      60,
+      63,
+      66,
+      69,
+      72,
+      75,
+      78,
+      81,
+      84,
+      87,
+      90,
+      93
+    ],
+    "finite_prefix_author_execution": "passed final wrapper",
+    "finite_prefix_distinct_review": "all20 independently executed; final stronger comparisons checked against exact same outputs; see review receipt",
+    "uniform_period_intervals": [
+      [
+        96,
+        128
+      ],
+      [
+        128,
+        192
+      ],
+      [
+        192,
+        384
+      ],
+      [
+        384,
+        null
+      ]
+    ],
+    "uniform_author_command": "python -I -B verify_compact_uniform_matrix.py",
+    "uniform_author_exit_code": 0,
+    "uniform_distinct_review": "all4 continuous reciprocal-period pieces independently executed; final arithmetic unchanged; see review receipt",
+    "floating_point_literals_in_new_verifiers": 0,
+    "original_verifier_dependency_sha256": "aa7d0f68856d91d7c51407b716727946ce3e4b900ff75499b359ed4612376f25",
+    "formal_proof_kernel_verified": false,
+    "external_human_refereeing": false,
+    "actual_physical_gauge_integral_numerically_evaluated": false
+  },
+  "index_generation": {
+    "method": "Original generator on declared Git-tree path/heading metadata fixture, actual PR archive and complete new scoped files",
+    "baseline_index_git_blob": "08278fcdbfed4189d89b703928579b6e5cdfad2f",
+    "baseline_exactly_reproduced": true,
+    "commands": [
+      "python -I -B docs/maintenance/research_index.py",
+      "python -I -B docs/maintenance/research_index.py --check"
+    ],
+    "only_indexed_workstream_row_changes": true,
+    "scientific_checkout": false,
+    "repository_wide_test_claimed": false
+  },
+  "scientific_status": {
+    "compact_matrix": "negative determinant; smallest singular value strictly greater than1/4 at all3-divisible N>=36",
+    "actual_current_row_norms": "positive for all finite m>-1 and beta>0 at admitted N",
+    "actual_negative_numerator": "proved for each fixed N at all sufficiently large beta, with N-dependent uncomputed threshold",
+    "prescribed_beta_4_log_N_sign": "unproved",
+    "critical_cap_tuning": "unproved",
+    "new_score_credit": "0",
+    "reviewed_score": "1012/25",
+    "milestone_changes": []
+  }
+}
