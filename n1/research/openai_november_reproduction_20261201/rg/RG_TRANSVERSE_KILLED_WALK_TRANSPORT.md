@@ -1,0 +1,11 @@
+# Native transverse transport before the mesoscopic block scale
+
+Freeze all links perpendicular to one direction \(\mu\), and freeze the \(\mu\)-links outside a transverse domain at one fixed longitudinal coordinate. Use the same positive-mass sea as [the native loop relation](RG_NATIVE_STAPLE_LOOP_RELATION.md). The six staples of an interior \(\mu\)-link are neighboring \(\mu\)-quaternions transformed by fixed orthogonal left/right transports in this exterior. On a good chart the derivative of a normalized staple center in one neighbor is bounded by \(1/|S_x|\); it need not produce strict row contraction after summing all six neighbors.
+
+There is an exact linear alternative. With the fixed exterior \(\mathcal E\), let \(M_x=\mathbb E[U_x\mid\mathcal E]\). The integrated one-link covariance estimate gives
+\[
+M_x=\tfrac16\sum_{y\sim x} \mathcal T_{xy}M_y+\varepsilon_x,\qquad \mathbb E|\varepsilon_x|\le C\log\beta/\beta.
+\]
+Indeed, before conditioning on \(\mathcal E\) the difference of the link mean and the mean of its six staple quaternions is bounded by the strong-staple and plaquette defects of the one-link estimate. Conditional expectation preserves each fixed transport and contracts the ambient \(L^1\) error. At exit \(M_y=U_y\) is exterior measurable.
+
+Iterate the exact identity along the ordinary killed simple random walk with exit time \(\tau\) and keep the ordered product of gauge transports. The exit term is \(\mathbb E_{\rm RW}[\mathcal T_{0:\tau}U_{X_\tau}]\) and the error is \(\mathbb E_{\rm RW}\sum_{j<\tau}\mathcal T_{0:j}\varepsilon_{X_j}\). For radius \(R\) boxes or transverse slabs of width \(O(R)\), the mean exit time is \(O(R^2)\). Transport is isometric and the walk's law is independent of the exterior; thus the ambient \(L^1\) remainder is \(O(R^2\log\beta/\beta)\), also against a fixed bounded exterior-measurable mark. For a single loop edge all other loop factors can be frozen by restricting the interior domain accordingly. This estimate pays submesoscopic \(R=o(\sqrt{\beta/\log\beta})\) movement. At \(R\asymp\sqrt\beta\) one still needs cancellation of the ordered residual or a bound on the boundary staple holonomy to control the native restoring force.
