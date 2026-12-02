@@ -1,0 +1,10 @@
+# Two-spin transverse Ward test on the complete cut
+
+Use the full reader \(B=G I+A\gamma_0\), derivative \(D\), original \(\chi\) and complete residual \(R\) of WARD_READER_NULL_DIRECTION, with \(G>|A|\). Spin projectors \(\Pi_s\) for \(s=\pm1\) commute with the centered derivative multiplier \(L\). Put \(x_s=\|\chi_s\|^2\), \(b_s=G+sA\), \(\Delta=G^2-A^2\). For \(x_s>0\), define \(Q_s\) to be the projection off \(\chi_s\), and \(r_s=\operatorname{Re}\langle\chi_s,R_s\rangle/x_s\). The original readers give \(\langle\chi_s,D_s\rangle=(-G+sA)/2\) with the original real pairings. If a sector vanishes the strict slope condition is impossible, so no division by a zero sector is made. The exact projected mixed term on the low plane is \(-\Delta(r_++r_-)/2\); this sum is invariant under adding the exact null reader to \(R\).
+\[
+\frac{3P}{2Z_N^2}\le-\|D\|_B^2-\frac{\Delta}{2}(r_++r_-)
+       +\sum_{s=\pm1}b_s\|Q_sD_s\|\|Q_sR_s\|.
+\]
+This follows by orthogonal projection and spinwise Cauchy–Schwarz; it is at least as sharp as bounding the complete residual modulo the null direction by Cauchy–Schwarz. The squared unweighted \(\|Q_sD_s\|^2=x_s\operatorname{Var}_{\chi_s}(L)\) is a current spectral variance, zero for a single occupied derivative eigenvalue in that sector. Both normalized scalar components and the transverse terms can be estimated separately instead of declaring the parallel part small.
+
+For an ordered transfer-pair energy band, the coefficient in the positive marked metric is exponential affine in the time separation. Hence for fixed projected vectors \(u,v\) cut at \(t\), \(|(u,v)_t|\le\|u\|_{t+h}\|v\|_{t-h}\), or symmetrically, when all traces are defined. Do not recompute the projection at the two neighboring cuts. On each fixed-sign gap band \(|\omega|\ge g\) the favored outward cut pays \(\|v\|_t\le e^{-hg/2}\|v\|_{\rm outward}\). This is conditional on the outward positive trace estimates for the same transported marks and original antiperiodic arcs. It is not the missing uniform time-transport estimate.
