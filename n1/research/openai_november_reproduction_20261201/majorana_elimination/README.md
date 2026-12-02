@@ -207,4 +207,6 @@ python3 -I -B check_conditional_ward_envelope.py
 
 The full-orbit replay reads its two immutable archives from Git input `375d6163f41b28920b69e719b300b5aaa38eb3a5`. A checkout with the two archives on disk can pass their directory via `--source-dir`.
 
+[Signed thermal pressure and thermodynamic scalar response](signed_thermal_pressure_limit.md) · [Independent sampling and strict reference-pressure separation](clipped_gauge_transfer_cost.md) · [Rank-one calibration on invariant events](rhmc_ward_rank_one.md) · [Eight-field full-cap mass response](rhmc_ward_eight_valence.md)
+
 The next B08 estimate is the denominator-relative error for signed and marked marginals on one interacting mass trajectory with the original temporal seam. The local fermion elimination leaves this denominator and the physical mass response in the retained gauge–Majorana integral.
