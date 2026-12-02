@@ -71,3 +71,28 @@ positive-order contraction and its tensor product strictly reduces
 every nonzero degenerate variance contribution. This proves strictness
 for a signed U-statistic contrast whenever its original variance is
 nonzero, without claiming an effective uniform contraction factor.
+
+
+### Fixed-size anchor update for the conditional weight
+
+If \(S_e\) is the common fixed set of rows and columns changed by
+the link, including every dependent regular mask site, use one
+anchor matrix \(A_0=A_*(q_0)\). Then
+\[
+ \frac{|p_*(q)|}{|p_*(q_0)|}=
+ \left|\det\!\left(I+(A_0^{-1})_{S_e,S_e}
+                    (A_*(q)-A_0)_{S_e,S_e}\right)\right|^{1/2}.
+\]
+This is the ordinary finite-rank determinant lemma for the invertible
+regular anchor, not a physical Pfaffian division. After obtaining the
+one global inverse block, all regular-weight evaluations are fixed-size.
+The native numerator polynomial can likewise be reconstructed by a
+fixed unisolvent interpolation in sphere harmonics of degree at most
+the linkwise degree, using **undivided** bordered Pfaffian evaluations
+even at physical zeros. Cells of maximum geodesic diameter \(h\)
+enclose the denominator by relative factors
+\(\exp[\pm(\lVert w\rVert+C_{d_0})h]\) times its anchor-rule integral
+with exact Haar cell masses; the mesh accuracy does not depend
+directly on volume. Any implementation must propagate quadrature
+error into the final signed enclosure. A finite set of exact conditional
+updates still does not constitute independent whole-volume sampling.

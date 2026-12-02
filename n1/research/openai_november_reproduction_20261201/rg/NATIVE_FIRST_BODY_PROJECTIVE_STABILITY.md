@@ -69,3 +69,52 @@ oscillation \(D\le6\delta/\eta\), giving the preceding local
 gauge-Hessian stability for this actual supported perturbation.
 A one-site mass perturbation is not the uniform physical mass
 knob, and the bound is on the common first body's gauge response.
+
+
+## Actual supported derivative of the same marked coarse step
+
+The genuinely new local supplier is not the output-noise projective
+modulus alone. In the same first-lift chart with a positive gap
+write \(L_\delta=L+\delta P_x\) for a mass mark on one fine site.
+For the actual fine-to-coarse map \(Q\), keep the original coarse
+Schur coefficient, mixed source map and direct source contact,
+respectively of the forms
+\[
+ 3-3QL_\delta^{-1}Q^\dagger,\qquad
+ \sqrt3\,L_\delta^{-1}Q^\dagger,\qquad
+ L_\delta^{-1}C^{-1}.
+\]
+Their explicit \(\delta\)-derivatives use
+\(L_\delta^{-1}P_xL_\delta^{-1}\), with respective signs \(+,-,-\)
+and the given coefficients. In the finite-range chart with uniform
+accretive gap, conjugation by a slowly growing exponential position
+weight changes \(L_\delta\) by operator norm less than half its gap.
+The geometric inverse bound then makes these direct response entries
+exponentially localized from **both** external supports to \(x\),
+including the mixed and direct contact terms.
+
+Let \(\nu_{\delta,V}\) be the actual positive first-shell conditional
+measure at the fixed coarse background with its original tagged kernel.
+For any complete marked coefficient \(F_\delta\), differentiate
+its normalized integral:
+\[
+ \partial_\delta \mathbb E_{\nu_{\delta,V}} F_\delta
+   =\mathbb E_{\nu_{\delta,V}}\partial_\delta F_\delta
+    +\operatorname{Cov}_{\nu_{\delta,V}}(F_\delta,\ell_x),\qquad
+ \ell_x=\tfrac12\operatorname{Re}\operatorname{tr}_x L_\delta^{-1}.
+\]
+This is coefficientwise for the full source polynomial as well.
+Using the same resolvent identity and gap, \(\ell_x\) is
+quasi-local under changes of links outside a ball about \(x\).
+This does **not** imply that its normalized covariance decays:
+the covariance is in the same actual conditional measure, not
+in an independent copy or under the bare positive-body projection.
+
+Summing the local derivatives over fine sites gives the uniform
+mass derivative in that chart. The direct part is summable for fixed
+local external marks, so a summable connected covariance with
+the score \(\ell_x\) is a concrete sufficient supplier for a
+volume-uniform normalized local source response at the first shell.
+It would still not prove later-shell gaps, cross-depth consistency
+or the signed Ward root. Existing projective and gauge cumulant
+identities should not be credited as giving this covariance.
