@@ -1,0 +1,19 @@
+# Common L² likelihood: a rank-free signed test and exact positive test
+
+Let the base law be positive, the finite-dimensional real matrix \(X\) have square-integrable entries, \(A=\mathbb E X\) be invertible, and \(r\) be the **same normalized density** in every matrix entry, with \(\mathbb E r=1,\ \mathbb E(r-1)^2\le\rho^2\). This differs from the [normalized interval certificate](WARD_NORMALIZED_WEIGHT_QUANTILE_CERTIFICATE.md): a budget for the actual common density is needed, not independent columnwise errors.
+
+For arbitrary real signed densities in this class, at fixed \(v\) the shifts from \(Av\) are precisely the covariance ellipsoid:
+\[
+ \{\mathbb E[(r-1)Xv]\}=\{\Sigma_v^{1/2}z:\|z\|\le\rho\},\qquad
+ \Sigma_v=\operatorname{Cov}(Xv).
+\]
+The support function in direction \(l\) is \(\rho(l^\mathsf{T}\Sigma_v l)^{1/2}\) by Cauchy; equality is attained by a scalar mean-zero density perturbation proportional to \(l^\mathsf{T}(Xv-Av)\). The equality of sets follows by projection onto the finite span of centered components, or directly by the pseudoinverse construction. Excluding zero from the translated ellipsoid for each \(v\ne0\) is equivalent to having some \(l\) with \(|l^\mathsf{T}Av|>\rho(l^\mathsf{T}\Sigma_v l)^{1/2}\). Thus the exact all-weights test is that \(\rho^2\Sigma_v-(Av)(Av)^\mathsf{T}\) have a strictly negative eigenvalue for all \(v\ne0\). In matrix size two, negative trace or negative determinant is equivalent; these expressions are homogeneous of degrees two and four in \(v\), with no division or rank restriction. All nonsingular matrices retain the sign of \(A\) by the continuous segment in the admissible ball from \(r=1\).
+
+There is a sharper **exact** criterion if the actual admissible density is known positive in the measure sense \(r\ge0\), without requiring a pointwise upper bound. Let \(s=\sqrt{1+\rho^2}>1\), and for each real \(Y=l^\mathsf{T}Xv\) define
+\[
+ m(Y)=\sup_{\lambda\in\mathbb R}
+       [\,\lambda-s\|(\lambda-Y)_+\|_2\,].
+\]
+This is the exact minimum of \(\mathbb E[rY]\) over \(r\ge0,\ \mathbb E r=1,\ \|r\|_2\le s\). The lower bound follows from the sign of \(r\) and Cauchy–Schwarz. The concave continuous function of \(\lambda\) tends to minus infinity at either end, since \(\|(\lambda-Y)_+\|_2\ge(\lambda-\mathbb EY)_+\) at the positive end. It has a maximizer. At a maximizer with \(u=(\lambda-Y)_+\not\equiv0\) its derivative is \(1-s\mathbb E u/\|u\|_2\), so \(r=s u/\|u\|_2\) is admissible and gives equality. If \(u=0\) at a maximizer, \(\lambda\) has to equal the essential infimum of \(Y\). At that point the right derivative is \(1-s\sqrt{\Pr(Y=\lambda)}\), by dominated convergence applied to \((\lambda+h-Y)_+/h\). It must be nonpositive, so normalizing the indicator of this atom is admissible and attains the bound. For \(\rho=0\) the only density is \(1\).
+
+The admissible nonnegative ball with normalization is weakly compact in \(L^2\) and convex; its image at fixed \(v\) is compact convex. Thus robust nonsingularity, and hence sign preservation, is exactly the assertion that for every nonzero \(v\) there is a unit \(l\) with \(m(l^\mathsf{T}Xv)>0\), by strict separation. To certify sufficient margin one supplies a particular scalar threshold \(\lambda\) at each direction witness, not the global optimizer. If \(\|X\|_{\rm op}\le B\), the net argument works with Lipschitz bound \(B\) due to positivity and \(\mathbb E r=1\). The expectation under the square root can be certified using \((x_+)^2=(x^2+x|x|)/2\) and the [uniform absolute-value polynomial bound](WARD_BOUNDED_WEIGHT_EVEN_MOMENT_CERTIFICATES.md) on the bounded shifted range. This requires moments of both parities in general, and no physical moments are currently evaluated. Neither test provides the original shared density budget or turns an absolute cofactor bound into the signed common response.
