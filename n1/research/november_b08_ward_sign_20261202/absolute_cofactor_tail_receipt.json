@@ -1,0 +1,196 @@
+{
+  "arithmetic": "Python integers and fractions.Fraction; no floating-point arithmetic",
+  "artifacts": [
+    {
+      "bytes": 23263,
+      "path": "finite_degree_cofactor_heatbath.md",
+      "sha256": "eec9c9289336c80d43bc0f7fe73ee2edee4ad5c8fada8cbd0466a03b0c425ebb"
+    },
+    {
+      "bytes": 16853,
+      "path": "coupled_block_cofactor_tail.md",
+      "sha256": "f3549ffeb700c6a725d073e6ae326f5d1f4c4c2905e5dd04c141ba1f7420cfa2"
+    },
+    {
+      "bytes": 2907,
+      "path": "finite_degree_cofactor_heatbath_sources.json",
+      "sha256": "d94d752c4b21d61d5d176ddd9106286431b9520893826a6e5ddc5da2fed5a69c"
+    },
+    {
+      "bytes": 11641,
+      "path": "verify_absolute_cofactor_tail.py",
+      "sha256": "bec7f32317e0839df5a9b462624158131908bb2071e6dea0b1ca7b4c1d65a7b3"
+    }
+  ],
+  "constants": {
+    "center_even_constants": [
+      {
+        "constant": 65880000,
+        "degree": 4,
+        "stiffness_power": 2
+      },
+      {
+        "constant": 821780121600,
+        "degree": 8,
+        "stiffness_power": 4
+      }
+    ],
+    "exponential_upper_bound": "87/32",
+    "generic_constants": [
+      {
+        "block_constant": 2449710955093248000,
+        "degree": 4,
+        "generic_one_link_constant": 2753629655040,
+        "weight": 11385
+      },
+      {
+        "block_constant": 4269796490447282995200,
+        "degree": 5,
+        "generic_one_link_constant": 293848201101312,
+        "weight": 33748
+      },
+      {
+        "block_constant": 8233581450904003065308774400,
+        "degree": 7,
+        "generic_one_link_constant": 2124002364883992576,
+        "weight": 188224
+      },
+      {
+        "block_constant": 9795067679916901799819123097600,
+        "degree": 8,
+        "generic_one_link_constant": 154703032074384703488,
+        "weight": 380817
+      },
+      {
+        "block_constant": 11260829136418462998614196693762048000,
+        "degree": 10,
+        "generic_one_link_constant": 666671827263313579868160,
+        "weight": 1266265
+      },
+      {
+        "block_constant": 8634613822509662070041712917591771715068755968000,
+        "degree": 14,
+        "generic_one_link_constant": 7182660701377865895493616271360,
+        "weight": 8122465
+      }
+    ],
+    "pi_interval": [
+      "3367720447004809249690544948/1071978712185331878662109375",
+      "16351242570542166037227701165133056/5204762161592759090489959716796875"
+    ]
+  },
+  "cube_geometry": [
+    {
+      "cube_side": 2,
+      "enumeration_period": 5,
+      "internal_plaquettes": 24,
+      "link_incidence": 6,
+      "mixed_plaquettes": 96,
+      "selected_links": 32
+    },
+    {
+      "cube_side": 3,
+      "enumeration_period": 6,
+      "internal_plaquettes": 216,
+      "link_incidence": 6,
+      "mixed_plaquettes": 432,
+      "selected_links": 216
+    },
+    {
+      "cube_side": 4,
+      "enumeration_period": 7,
+      "internal_plaquettes": 864,
+      "link_incidence": 6,
+      "mixed_plaquettes": 1152,
+      "selected_links": 768
+    },
+    {
+      "cube_side": 5,
+      "enumeration_period": 8,
+      "internal_plaquettes": 2400,
+      "link_incidence": 6,
+      "mixed_plaquettes": 2400,
+      "selected_links": 2000
+    },
+    {
+      "cube_side": 6,
+      "enumeration_period": 9,
+      "internal_plaquettes": 5400,
+      "link_incidence": 6,
+      "mixed_plaquettes": 4320,
+      "selected_links": 4320
+    },
+    {
+      "cube_side": 7,
+      "enumeration_period": 10,
+      "internal_plaquettes": 10584,
+      "link_incidence": 6,
+      "mixed_plaquettes": 7056,
+      "selected_links": 8232
+    }
+  ],
+  "legendre": {
+    "maximum_degree": 28,
+    "normalizations": 29,
+    "orthogonality_pairs": 435,
+    "parity_checks": 29,
+    "tensor_weight_identities": 29
+  },
+  "not_certified": [
+    "formal verification of the analytic proof",
+    "a signed gauge integral",
+    "the interacting Ward sign",
+    "a score increase"
+  ],
+  "scope": "Finite exact arithmetic, reconstruction weights, cube geometry, and immutable-source bytes",
+  "score_increment": "0",
+  "source_integrity": {
+    "count": 6,
+    "sources": [
+      {
+        "bytes": 3627,
+        "commit": "b60044d8e748ff2e07d1adbd28cc37a30a53533a",
+        "git_blob_sha1": "41aa8ac5bf163e9d6543dfe2fa4a0100db5570ff",
+        "repository_path": "n1/research/openai_november_reproduction_20261201/rg/FINE_WILSON_STAPLE_DEFICIT_TAILS.md",
+        "sha256": "6d132aae1d31a1371883e8ed85af1be9111b332f6de003839817fbc9e846f63f"
+      },
+      {
+        "bytes": 14373,
+        "commit": "b60044d8e748ff2e07d1adbd28cc37a30a53533a",
+        "git_blob_sha1": "5c31b39ef256e49bff90b72700fdbcaea2d6cd0a",
+        "repository_path": "n1/research/openai_november_reproduction_20261201/majorana_elimination/finite_wilson_link_cubature.md",
+        "sha256": "8ea590142c3d3437a9a46e136333f52d1b9f572350c650b0c7cd75dcaa5f7566"
+      },
+      {
+        "bytes": 13139,
+        "commit": "b60044d8e748ff2e07d1adbd28cc37a30a53533a",
+        "git_blob_sha1": "4d3519f6f1befd15730e109dd129b13bb173067e",
+        "repository_path": "n1/research/openai_november_reproduction_20261201/majorana_elimination/running_stiffness_ward_cubature.md",
+        "sha256": "4ad6c3cb043c350bb7fa0079d4c09de5776d4b73de5513d72c69ff157e14a5e8"
+      },
+      {
+        "bytes": 19485,
+        "commit": "b60044d8e748ff2e07d1adbd28cc37a30a53533a",
+        "git_blob_sha1": "eb097ffb6c39c5a7b8033e89b54e1a3be1817c70",
+        "repository_path": "n1/research/openai_november_reproduction_20261201/majorana_elimination/angular_physical_inverse_moments.md",
+        "sha256": "dfb46971404cf7c1d789e7241eabd4ff553a2ec5f5e9a2b402a0025ceddfd7a7"
+      },
+      {
+        "bytes": 9961,
+        "commit": "b60044d8e748ff2e07d1adbd28cc37a30a53533a",
+        "git_blob_sha1": "398eeef39ce529e4f0671e310c1c513b5189e2d1",
+        "repository_path": "n1/research/openai_november_reproduction_20261201/majorana_elimination/physical_ward_heat_baths.md",
+        "sha256": "13e5cc1f4e868eea1f72152b357a4ec0a918093c152642bd4e946a80a92bfce9"
+      },
+      {
+        "bytes": 9770,
+        "commit": "9a2f1dde337c2d8b9cfd75f07f4e14abcaa338ad",
+        "git_blob_sha1": "077fc4d3bf04a1b9ab7bdcd376d2a9c358a4ad36",
+        "repository_path": "n1/research/november_b08_ward_sign_20261202/native_heavy_spin_residual.md",
+        "sha256": "e5ababf889f232faa564e4fd1f751ba291e18ecc1bb4d249c527584b49310bbf"
+      }
+    ],
+    "status": "pass"
+  },
+  "status": "pass"
+}

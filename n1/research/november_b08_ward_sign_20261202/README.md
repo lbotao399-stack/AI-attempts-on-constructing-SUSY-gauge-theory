@@ -340,3 +340,100 @@ long-time Gram condition number, the differentiated-density and covariant
 difference rows, and their required operator placements still need estimates.
 The original negative Ward numerator at the prescribed coupling is not proved;
 this packet claims no additional scoring credit.
+
+## Conditional tails for the complete original cofactor
+
+This continuation retains scientific input
+`9a2f1dde337c2d8b9cfd75f07f4e14abcaa338ad` and the full-source
+degree and kinetic suppliers in November transfer PR #268 at
+`b60044d8e748ff2e07d1adbd28cc37a30a53533a`.
+Publication extends `050f5b88d1eb30f87de9e3dfc267c3a875352836`,
+preserving its complete electric/magnetic source-plane theorem and reviews.
+
+The [one-link theorem](finite_degree_cofactor_heatbath.md) proves an
+explicit supremum-to-mean inequality for the entire original inserted
+cofactor under its normalized conditional Wilson heatbath. The complete
+cofactor with gauge-independent external rows, and its full square, have
+the respective multipliers
+\[
+65880000(1+\beta|S|)^2,\qquad
+821780121600(1+\beta|S|)^4,
+\]
+where \(S\) is the original sum of six fundamental staples. The complete
+separated Ward polynomial has multiplier
+\[
+293848201101312(1+\beta|S|)^5.
+\]
+The exact native heavy-spin residual has degree seven and multiplier
+\[
+2124002364883992576(1+\beta|S|)^7.
+\]
+All original spinor outputs, both independent histories, every clover
+leaf, and every interference term in the complete square remain.
+The cofactor inequalities hold at negative mass and through Pfaffian
+zeros; no inverse fermion gap or lattice-volume factor is introduced.
+The residual application retains the original separated-clock and
+contact conditions.
+
+The [coupled-block theorem](coupled_block_cofactor_tail.md) then conditions
+on arbitrary fixed exterior links while allowing all selected links to
+interact through the complete Wilson action and cofactor. Its explicit
+upper bound for the normalizer cost per selected link is
+\[
+1800\,588^d(1+\beta)^{d+3/2}
+\sum_{k=0}^{3}\binom3k\binom{2d-k+6}{6},
+\]
+for the stated maximum quaternion degree \(d\) on each link.
+For an open \(\ell^4\)-vertex cube the proof counts exactly
+\(4(\ell-1)\ell^3\) varied links,
+\(6(\ell-1)^2\ell^2\) internal plaquettes, and
+\(24(\ell-1)\ell^2\) mixed boundary plaquettes.
+The flat interior competitor pays at most \(48(\ell-1)\ell^2\),
+including arbitrarily rough exterior data. The resulting exponential
+tail, explicit stiffness threshold, first moment, and product bound for
+intrinsic internal-action events are proved in that note.
+
+The probability normalization in these new theorems is the **absolute
+norm of the complete original cofactor**. The ratio to the original
+signed normalization, the relative changed-current estimate, and
+\(P_N(-1/2,4\log N)<0\) remain unproved. Existing local rough-field
+suppliers are already credited; these extensions do not complete a new
+scoring atom. The reviewed score remains \(1012/25=40.48\).
+
+### Evidence and verification
+
+- [Immutable sources](finite_degree_cofactor_heatbath_sources.json).
+- [Exact verifier](verify_absolute_cofactor_tail.py) and
+  [execution receipt](absolute_cofactor_tail_receipt.json).
+- [Distinct mathematical and source review](absolute_cofactor_tail_review.md)
+  and [review receipt](absolute_cofactor_tail_review_receipt.json).
+- [Publication validation](absolute_cofactor_tail_publication_validation.json).
+
+The coordinator and distinct reviewer each ran the verifier. It checks
+435 rational Legendre inner products through degree 28, all 29 cumulative
+reconstruction weights, both constant tables, exact series bounds,
+torus-link and plaquette enumeration for cube sides two through seven,
+and the bytes of all six pinned sources. The analytic notes prove the
+general degree and volume statements; the finite replay does not
+evaluate the interacting signed integral.
+
+From this directory:
+
+```sh
+python3 -I -B verify_absolute_cofactor_tail.py
+```
+
+For the source-byte audit, add `--source-cache PATH` with the six
+immutable source files arranged under the paths in the registry.
+The two complete executions recorded here included that audit.
+
+Human operator: Li Botao. All contributors: OpenAI ChatGPT, GPT-6
+Astra Pro. `mass_bracket` authored the one-link note; the coordinator
+supplied the normalized heatbath and center-invariance arguments;
+`rg_supplier` supplied the sharper Legendre estimate and coauthored
+the coupled-block proof. `actual_sign` independently reconstructed
+the two new proofs, fetched all six sources, inspected the verifier,
+and replayed it. His earlier contribution to the inherited native
+residual is disclosed in the review; `rg_supplier` separately
+checked its degree-seven application. These are internal AI reviews.
+Same Issue #150, task `cliff40-16`, branch and bounded directory.

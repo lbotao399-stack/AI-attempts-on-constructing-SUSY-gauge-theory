@@ -1,0 +1,154 @@
+{
+  "analytic_review": {
+    "claims_checked": [
+      "general reconstruction constants",
+      "center-invariance and mass/invariant-gauge derivative closure",
+      "no vector-value dimension factor",
+      "zero-stiffness Chernoff constant",
+      "zero conditional fibers",
+      "exact cube boundary cost",
+      "explicit eventual beta threshold",
+      "joint intrinsic internal-action events",
+      "integrated internal-action expectation"
+    ],
+    "normalization": "Absolute norm of the complete original polynomial cofactor; never a signed conditional denominator.",
+    "retained_scope": [
+      "all original spinor and source components",
+      "both independent original Ward histories",
+      "all cross terms in complete squares",
+      "all cofactor zero sets",
+      "all selected Wilson-link couplings",
+      "arbitrary conditioned boundary",
+      "exact source contacts with separated-clock restriction"
+    ],
+    "unresolved_corrections": []
+  },
+  "artifacts": [
+    {
+      "bytes": 23263,
+      "path": "finite_degree_cofactor_heatbath.md",
+      "sha256": "eec9c9289336c80d43bc0f7fe73ee2edee4ad5c8fada8cbd0466a03b0c425ebb"
+    },
+    {
+      "bytes": 16853,
+      "path": "coupled_block_cofactor_tail.md",
+      "sha256": "f3549ffeb700c6a725d073e6ae326f5d1f4c4c2905e5dd04c141ba1f7420cfa2"
+    },
+    {
+      "bytes": 2907,
+      "path": "finite_degree_cofactor_heatbath_sources.json",
+      "sha256": "d94d752c4b21d61d5d176ddd9106286431b9520893826a6e5ddc5da2fed5a69c"
+    },
+    {
+      "bytes": 11641,
+      "path": "verify_absolute_cofactor_tail.py",
+      "sha256": "bec7f32317e0839df5a9b462624158131908bb2071e6dea0b1ca7b4c1d65a7b3"
+    },
+    {
+      "bytes": 6403,
+      "path": "absolute_cofactor_tail_receipt.json",
+      "sha256": "48dc919b81b56b0a33348820d1b34f9a5765a40c4c910e8dae468dd13e492068"
+    },
+    {
+      "bytes": 7097,
+      "path": "absolute_cofactor_tail_review.md",
+      "sha256": "1a3f48acd2baa1ec586fb7daee328cd379661a463fda400d80dcd4b467096081"
+    }
+  ],
+  "date": "2026-12-02",
+  "human_operator": "Li Botao",
+  "independence": {
+    "disclosed_prior_contribution": "Reviewer previously authored the pinned native heavy-spin residual identity and supplied its degree-seven count; those inherited inputs are not represented as an independent review of the reviewer own earlier work.",
+    "new_arguments_independently_reconstructed": [
+      "normalized one-link heatbath reconstruction",
+      "center-invariant complete-cofactor refinement",
+      "conditional absolute-cofactor Chernoff tail",
+      "coupled-block Wilson Hessian and normalization",
+      "arbitrary-boundary internal-action tail and successive conditioning"
+    ],
+    "separate_degree_audit": "/root/rg_supplier independently checked degree seven and fourteen with transport contraction and contact scope."
+  },
+  "independent_finite_replay": {
+    "byte_identical_to_root_receipt": true,
+    "command": "python3 -I -B verify_absolute_cofactor_tail.py --source-cache /workspace/scratch/e5a3ba5a48ac/changed-source-next",
+    "enumerated_cube_sides": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "exit_code": 0,
+    "legendre": {
+      "maximum_degree": 28,
+      "normalizations": 29,
+      "orthogonality_pairs": 435,
+      "parity_checks": 29,
+      "tensor_weight_identities": 29
+    },
+    "output_sha256": "48dc919b81b56b0a33348820d1b34f9a5765a40c4c910e8dae468dd13e492068",
+    "scope": "Exact finite arithmetic and source-integrity checks; does not formally prove the analytic theorem or evaluate a signed gauge integral.",
+    "source_count": 6
+  },
+  "independent_remote_source_integrity": {
+    "count": 6,
+    "method": "Independent immutable GitHub file fetches; returned Git blob identifiers and recomputed Git blob SHA-1/SHA-256/byte counts matched the registry and cache.",
+    "sources": [
+      {
+        "bytes": 3627,
+        "commit": "b60044d8e748ff2e07d1adbd28cc37a30a53533a",
+        "git_blob_sha1": "41aa8ac5bf163e9d6543dfe2fa4a0100db5570ff",
+        "repository_path": "n1/research/openai_november_reproduction_20261201/rg/FINE_WILSON_STAPLE_DEFICIT_TAILS.md",
+        "sha256": "6d132aae1d31a1371883e8ed85af1be9111b332f6de003839817fbc9e846f63f"
+      },
+      {
+        "bytes": 14373,
+        "commit": "b60044d8e748ff2e07d1adbd28cc37a30a53533a",
+        "git_blob_sha1": "5c31b39ef256e49bff90b72700fdbcaea2d6cd0a",
+        "repository_path": "n1/research/openai_november_reproduction_20261201/majorana_elimination/finite_wilson_link_cubature.md",
+        "sha256": "8ea590142c3d3437a9a46e136333f52d1b9f572350c650b0c7cd75dcaa5f7566"
+      },
+      {
+        "bytes": 13139,
+        "commit": "b60044d8e748ff2e07d1adbd28cc37a30a53533a",
+        "git_blob_sha1": "4d3519f6f1befd15730e109dd129b13bb173067e",
+        "repository_path": "n1/research/openai_november_reproduction_20261201/majorana_elimination/running_stiffness_ward_cubature.md",
+        "sha256": "4ad6c3cb043c350bb7fa0079d4c09de5776d4b73de5513d72c69ff157e14a5e8"
+      },
+      {
+        "bytes": 19485,
+        "commit": "b60044d8e748ff2e07d1adbd28cc37a30a53533a",
+        "git_blob_sha1": "eb097ffb6c39c5a7b8033e89b54e1a3be1817c70",
+        "repository_path": "n1/research/openai_november_reproduction_20261201/majorana_elimination/angular_physical_inverse_moments.md",
+        "sha256": "dfb46971404cf7c1d789e7241eabd4ff553a2ec5f5e9a2b402a0025ceddfd7a7"
+      },
+      {
+        "bytes": 9961,
+        "commit": "b60044d8e748ff2e07d1adbd28cc37a30a53533a",
+        "git_blob_sha1": "398eeef39ce529e4f0671e310c1c513b5189e2d1",
+        "repository_path": "n1/research/openai_november_reproduction_20261201/majorana_elimination/physical_ward_heat_baths.md",
+        "sha256": "13e5cc1f4e868eea1f72152b357a4ec0a918093c152642bd4e946a80a92bfce9"
+      },
+      {
+        "bytes": 9770,
+        "commit": "9a2f1dde337c2d8b9cfd75f07f4e14abcaa338ad",
+        "git_blob_sha1": "077fc4d3bf04a1b9ab7bdcd376d2a9c358a4ad36",
+        "repository_path": "n1/research/november_b08_ward_sign_20261202/native_heavy_spin_residual.md",
+        "sha256": "e5ababf889f232faa564e4fd1f751ba291e18ecc1bb4d249c527584b49310bbf"
+      }
+    ],
+    "status": "pass"
+  },
+  "not_established": [
+    "absolute-to-signed normalization comparison",
+    "normalization of a propagated full current",
+    "comparison between changed current sources",
+    "interacting negative Ward endpoint at m=-1/2 and beta=4 log N",
+    "critical RG trajectory",
+    "completion of a scoring atom"
+  ],
+  "reviewer": "OpenAI ChatGPT, GPT-6 Astra Pro, /root/actual_sign",
+  "score_increment": "0",
+  "status": "accepted_with_stated_absolute_cofactor_scope"
+}

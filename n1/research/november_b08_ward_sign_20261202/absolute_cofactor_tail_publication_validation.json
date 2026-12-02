@@ -1,0 +1,187 @@
+{
+  "ai_system": "OpenAI ChatGPT, GPT-6 Astra Pro",
+  "artifacts": [
+    {
+      "bytes": 23263,
+      "git_blob_sha1": "261ba4f2c1bce796f21c64d897268c3d0dfa3957",
+      "path": "finite_degree_cofactor_heatbath.md",
+      "sha256": "eec9c9289336c80d43bc0f7fe73ee2edee4ad5c8fada8cbd0466a03b0c425ebb"
+    },
+    {
+      "bytes": 2907,
+      "git_blob_sha1": "e4df255414a12e255212ad0f4f2714c1e78b200e",
+      "path": "finite_degree_cofactor_heatbath_sources.json",
+      "sha256": "d94d752c4b21d61d5d176ddd9106286431b9520893826a6e5ddc5da2fed5a69c"
+    },
+    {
+      "bytes": 16853,
+      "git_blob_sha1": "02faeb939664b12514cb700ccc04c91556799ab3",
+      "path": "coupled_block_cofactor_tail.md",
+      "sha256": "f3549ffeb700c6a725d073e6ae326f5d1f4c4c2905e5dd04c141ba1f7420cfa2"
+    },
+    {
+      "bytes": 11641,
+      "git_blob_sha1": "a600eded6adbc2651be0584ffbd51f377e246d39",
+      "path": "verify_absolute_cofactor_tail.py",
+      "sha256": "bec7f32317e0839df5a9b462624158131908bb2071e6dea0b1ca7b4c1d65a7b3"
+    },
+    {
+      "bytes": 6403,
+      "git_blob_sha1": "b632e91f84128c6e65ab977befbf32acd9bd0ed9",
+      "path": "absolute_cofactor_tail_receipt.json",
+      "sha256": "48dc919b81b56b0a33348820d1b34f9a5765a40c4c910e8dae468dd13e492068"
+    },
+    {
+      "bytes": 7097,
+      "git_blob_sha1": "dce89210b45f4eee6fca458d79d290e08463f117",
+      "path": "absolute_cofactor_tail_review.md",
+      "sha256": "1a3f48acd2baa1ec586fb7daee328cd379661a463fda400d80dcd4b467096081"
+    },
+    {
+      "bytes": 6655,
+      "git_blob_sha1": "83bb9fc4138b440a7fa8a2d9eb5d76aaa9ed7e28",
+      "path": "absolute_cofactor_tail_review_receipt.json",
+      "sha256": "c723f5e03d5672922a757f5e532f32862bb74b665e9651b15f793552cb9cc071"
+    },
+    {
+      "bytes": 24270,
+      "git_blob_sha1": "226de1287cf12e6900652b7d5296aa2c70006e9c",
+      "path": "README.md",
+      "sha256": "a5c72d98e89a8c5ff331d24febb6a271ba46794b126593ebc255cc0281717d03"
+    },
+    {
+      "bytes": 15572,
+      "git_blob_sha1": "1ed806dc01b9e5b2966c3b15a64d20d72b03a1e9",
+      "path": "INDEX.md",
+      "sha256": "0f016e2ba5a8805fb28f59a9c64e0cd2a309a27f50451083f5a893301898e3e8"
+    }
+  ],
+  "base_commit": "050f5b88d1eb30f87de9e3dfc267c3a875352836",
+  "base_tree": "14ea4cff32877623e4bdda698c4ee52c632a59d8",
+  "concurrent_preservation": {
+    "added_files": [
+      {
+        "git_blob_sha1": "2a8f3caa952f006a14ecb0e413dc485b4f856846",
+        "path": "n1/research/november_b08_ward_sign_20261202/negative_mass_source_plane_coercivity.md"
+      },
+      {
+        "git_blob_sha1": "94ce91bab32ae50974d014c7789b4e7c2de90d92",
+        "path": "n1/research/november_b08_ward_sign_20261202/negative_mass_source_plane_independent_review.md"
+      },
+      {
+        "git_blob_sha1": "1dd9bb59dfa3e0f19a9323ed8d98391949521a7b",
+        "path": "n1/research/november_b08_ward_sign_20261202/negative_mass_source_plane_integration_receipt.json"
+      },
+      {
+        "git_blob_sha1": "67414f3dac355ec2ca4a5e0cfe3ba37ade3f6fcd",
+        "path": "n1/research/november_b08_ward_sign_20261202/negative_mass_source_plane_receipt.json"
+      },
+      {
+        "git_blob_sha1": "2b63648b7a8da5bdc7171201a6a6a18a84f383f4",
+        "path": "n1/research/november_b08_ward_sign_20261202/negative_mass_source_plane_scope_review.md"
+      },
+      {
+        "git_blob_sha1": "522f0e1f2668e253701aab601d96772c903b5d17",
+        "path": "n1/research/november_b08_ward_sign_20261202/negative_mass_source_plane_sources.json"
+      },
+      {
+        "git_blob_sha1": "8d97717cc2ecf82f8ecc222b25b7574faa74967f",
+        "path": "n1/research/november_b08_ward_sign_20261202/verify_negative_mass_source_plane_coercivity.py"
+      }
+    ],
+    "commit": "050f5b88d1eb30f87de9e3dfc267c3a875352836",
+    "complete_readme_prefix_preserved": true,
+    "readme_git_blob": "b166be7aba9620a04a76d5a7faf27daec9075720",
+    "source_plane_proof_and_reviews_unchanged": true
+  },
+  "exact_execution": {
+    "command": "python3 -I -B verify_absolute_cofactor_tail.py --source-cache /workspace/scratch/e5a3ba5a48ac/changed-source-next",
+    "cube_sides": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "exit_code": 0,
+    "formal_proof_verification_claimed": false,
+    "immutable_sources_checked": 6,
+    "independent_replay": "Byte-identical output; see bound distinct review receipt",
+    "legendre": {
+      "maximum_degree": 28,
+      "normalizations": 29,
+      "orthogonality_pairs": 435,
+      "parity_checks": 29,
+      "tensor_weight_identities": 29
+    },
+    "signed_gauge_integral_evaluated": false
+  },
+  "human_operator": "Li Botao",
+  "index_validation": {
+    "after_file_count": 64,
+    "archive_git_blob": "54c7eb8f9a7cd05dd1488a6779603564b4de8aa5",
+    "baseline_byte_match": true,
+    "baseline_check_exit_code": 0,
+    "baseline_check_stdout": "research index current: 96 directories",
+    "baseline_index_git_blob": "7cc8bd1b685bf4250e47a46f4d53a7787fbc89f3",
+    "before_file_count": 56,
+    "changed_rows": 1,
+    "commands": [
+      {
+        "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 -I -B docs/maintenance/research_index.py",
+        "exit_code": 0,
+        "stdout": "wrote n1/research/INDEX.md 96 directories"
+      },
+      {
+        "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 -I -B docs/maintenance/research_index.py --check",
+        "exit_code": 0,
+        "stdout": "research index current: 96 directories"
+      }
+    ],
+    "directories": 96,
+    "generator_git_blob": "3dc443f5f6b4144233ad2d437675d297c85325bf",
+    "kind": "Git-tree path/heading metadata fixture, not scientific source checkout"
+  },
+  "issue": 150,
+  "local_checkout": {
+    "full_repository_scientific_test_claimed": false,
+    "kind": "sparse scientific checkout",
+    "old_non_readme_scope_blobs_verified_after": 47,
+    "old_scope_blobs_not_downloaded": [
+      "n1/research/november_b08_ward_sign_20261202/fixed_negative_face.md",
+      "n1/research/november_b08_ward_sign_20261202/full_spectral_sign_ambiguity.md",
+      "n1/research/november_b08_ward_sign_20261202/opposite_spin_ward_window.md",
+      "n1/research/november_b08_ward_sign_20261202/two_scale_common_collar.md",
+      "n1/research/november_b08_ward_sign_20261202/verify_fixed_negative_face.py",
+      "n1/research/november_b08_ward_sign_20261202/verify_full_spectral_sign_ambiguity.py",
+      "n1/research/november_b08_ward_sign_20261202/verify_opposite_spin_ward_window.js",
+      "n1/research/november_b08_ward_sign_20261202/verify_two_scale_common_collar.py"
+    ],
+    "old_scope_blobs_verified_before": 48
+  },
+  "main_instructions_commit": "3e6e980e15db69fdbd3c2ebe2d620229217efa3a",
+  "original_scientific_input_commit": "9a2f1dde337c2d8b9cfd75f07f4e14abcaa338ad",
+  "publication_contract": {
+    "append_only_readme": "n1/research/november_b08_ward_sign_20261202/README.md",
+    "base_total_blobs": 2892,
+    "deletions": 0,
+    "expected_changed_paths": 10,
+    "generated_index": "n1/research/INDEX.md",
+    "method": "Create a tree on the fetched immutable base; lease the branch update; verify the published tree and fetched file hashes",
+    "new_files": 8,
+    "old_blobs_to_preserve": 2890,
+    "scoring_files_changed": false
+  },
+  "pull_request": 292,
+  "receipt_binding": "This validation file is excluded from its own artifact hashes",
+  "remaining_obligation": "Signed/current-relative normalization and the complete interacting negative Ward endpoint at beta=4 log N",
+  "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "scientific_scope": "Conditional estimates for the norm of the complete original cofactor with arbitrary exterior links",
+  "score": "1012/25",
+  "score_increment": "0",
+  "score_input_commit": "62730ff0206b84aa915a358827b7b88c0dc86755",
+  "source_supplier_commit": "b60044d8e748ff2e07d1adbd28cc37a30a53533a",
+  "status": "pass",
+  "task": "cliff40-16"
+}

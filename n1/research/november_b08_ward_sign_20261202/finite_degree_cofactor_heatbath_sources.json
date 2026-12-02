@@ -1,0 +1,54 @@
+{
+  "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "source_scope": "Immutable original degree, native residual, and qualitative predecessor inputs. The explicit norm reconstruction and conditional constants are proved in finite_degree_cofactor_heatbath.md.",
+  "sources": [
+    {
+      "local_path": "sources/fine_wilson_staple_deficit_tails.md",
+      "commit": "b60044d8e748ff2e07d1adbd28cc37a30a53533a",
+      "repository_path": "n1/research/openai_november_reproduction_20261201/rg/FINE_WILSON_STAPLE_DEFICIT_TAILS.md",
+      "git_blob_sha1": "41aa8ac5bf163e9d6543dfe2fa4a0100db5570ff",
+      "sha256": "6d132aae1d31a1371883e8ed85af1be9111b332f6de003839817fbc9e846f63f",
+      "bytes": 3627
+    },
+    {
+      "local_path": "sources/finite_wilson_link_cubature.md",
+      "commit": "b60044d8e748ff2e07d1adbd28cc37a30a53533a",
+      "repository_path": "n1/research/openai_november_reproduction_20261201/majorana_elimination/finite_wilson_link_cubature.md",
+      "git_blob_sha1": "5c31b39ef256e49bff90b72700fdbcaea2d6cd0a",
+      "sha256": "8ea590142c3d3437a9a46e136333f52d1b9f572350c650b0c7cd75dcaa5f7566",
+      "bytes": 14373
+    },
+    {
+      "local_path": "sources/running_stiffness_ward_cubature.md",
+      "commit": "b60044d8e748ff2e07d1adbd28cc37a30a53533a",
+      "repository_path": "n1/research/openai_november_reproduction_20261201/majorana_elimination/running_stiffness_ward_cubature.md",
+      "git_blob_sha1": "4d3519f6f1befd15730e109dd129b13bb173067e",
+      "sha256": "4ad6c3cb043c350bb7fa0079d4c09de5776d4b73de5513d72c69ff157e14a5e8",
+      "bytes": 13139
+    },
+    {
+      "local_path": "sources/angular_physical_inverse_moments.md",
+      "commit": "b60044d8e748ff2e07d1adbd28cc37a30a53533a",
+      "repository_path": "n1/research/openai_november_reproduction_20261201/majorana_elimination/angular_physical_inverse_moments.md",
+      "git_blob_sha1": "eb097ffb6c39c5a7b8033e89b54e1a3be1817c70",
+      "sha256": "dfb46971404cf7c1d789e7241eabd4ff553a2ec5f5e9a2b402a0025ceddfd7a7",
+      "bytes": 19485
+    },
+    {
+      "local_path": "sources/physical_ward_heat_baths.md",
+      "commit": "b60044d8e748ff2e07d1adbd28cc37a30a53533a",
+      "repository_path": "n1/research/openai_november_reproduction_20261201/majorana_elimination/physical_ward_heat_baths.md",
+      "git_blob_sha1": "398eeef39ce529e4f0671e310c1c513b5189e2d1",
+      "sha256": "13e5cc1f4e868eea1f72152b357a4ec0a918093c152642bd4e946a80a92bfce9",
+      "bytes": 9961
+    },
+    {
+      "local_path": "sources/native_heavy_spin_residual.md",
+      "commit": "9a2f1dde337c2d8b9cfd75f07f4e14abcaa338ad",
+      "repository_path": "n1/research/november_b08_ward_sign_20261202/native_heavy_spin_residual.md",
+      "git_blob_sha1": "077fc4d3bf04a1b9ab7bdcd376d2a9c358a4ad36",
+      "sha256": "e5ababf889f232faa564e4fd1f751ba291e18ecc1bb4d249c527584b49310bbf",
+      "bytes": 9770
+    }
+  ]
+}
