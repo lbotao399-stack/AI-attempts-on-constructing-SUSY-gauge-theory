@@ -68,4 +68,5 @@ def check_marks():
 if __name__=='__main__':
     check_rotations()
     check_marks()
+    assert F(32,31)**21 < 2 and F(1,1024)/(1-F(400,1024)) == F(1,624) < F(1,32)
     print('Exact rotation characters, order-four bare rows and degree-eight connected response passed.')

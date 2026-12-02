@@ -47,7 +47,7 @@ The entries below are rounded outputs for $10^9\ell_N(-1/2592)$ using every spat
 | 42 | 140074.334 | 140074.335 | 140074.335 |
 | 45 | 102163.808 | 102163.809 | 102163.809 |
 
-The first correction measured at the lower endpoint points toward a larger Ward mass at the first cutoff. The numerical sign of the whole coefficient, its rigorous harmonic summand, and the sign of the actual interacting numerator at $g^2=1/\log 36$ have different scopes. The last sign is open. At the opposite stiffness endpoint, both leading bare rows reduce to [finite signed Haar sums](strong_stiffness_ward_haar.md).
+The first correction measured at the lower endpoint points toward a larger Ward mass at the first cutoff. The numerical sign of the whole coefficient, its rigorous harmonic summand, and the sign of the actual interacting numerator at $g^2=1/\log 36$ have different scopes. The last sign is open. At $K=1$ the [finite sign test](running_stiffness_ward_cubature.md) gives a certified interval from three full gauge sums. At the opposite stiffness endpoint, both leading bare rows reduce to [finite signed Haar sums](strong_stiffness_ward_haar.md).
 
 The cluster used 16 independent shards per period and order, with 123200 twist readings per period at order 20. [Slurm job and shard digests](holonomy_ward_quadrature.json). A serial rerun from this directory is
 

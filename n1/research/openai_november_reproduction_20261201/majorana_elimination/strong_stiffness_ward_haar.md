@@ -42,6 +42,26 @@ There is a cutoff-independent restriction on which Taylor orders can connect the
 
 For $A\ne B$ the connected conditional covariance of $z_A,z_B$ is $\partial_{J_A}\partial_{J_B}\log Z$ at these sources. The independent $\log\cosh$ terms drop out. Let $L$ be the cyclic distance in time steps between the time supports of $A$ and $B$, with a temporal plaquette occupying its entire closed unit interval. Each contributing connected collection must meet at least $L$ mid-slabs. In every slab crossed, at least one of its closed components has a nonempty spatial one-cycle there, costing at least four temporal faces. If all $N$ slabs are crossed the cost is at least $4N$. Otherwise the projection of the connected collection is one proper interval. The first crossed slab requires a cap face on its outside slice in a component crossing that slab, and the last slab requires a distinct cap on its other outside slice. The cost is at least $4L+2$. For the separated clocks here $4N\ge 4L+2$. Two derivatives lower the degree by at most two. Hence this conditional covariance vanishes to order at least $4L$ at zero stiffness for every exterior. For two aligned spatial square marks at separation $L$, the boundary of their unit-square prism has $4L+2$ faces and gives a square-free monomial of this degree before differentiation. It has no nonempty proper closed subset, so its logarithmic coefficient is one. The bare signed Ward limit (2) includes the product of the separate conditional means.
 
+## A cutoff-independent finite-stiffness bound
+
+For $0\le\beta\le1/8192$ and every fixed exterior the conditional connected covariance obeys
+$$
+ \left|\mathbb E(z_A z_B)-\mathbb E(z_A)\mathbb E(z_B)\right|
+ \le \frac{8192^2}{31}(8192\beta)^{4L}.
+ \tag{3}
+$$
+The expectations use the center law with all couplings $J_p=\beta q_p$ in (1), normalized by its conditional partition. The bound is uniform in the signs and sizes of the $q_p$.
+
+Here is an elementary zero-free estimate for the required source derivatives. For any allowed face subset $S$ let $Z(S)$ be the closed-face polynomial above restricted to $S$. In its component expansion a component containing a specified face $p$ prevents all components touching its closed edge-neighborhood. A face has at most 20 edge-neighbors. There are at most $400^{j-1}$ connected sets of $j$ faces containing $p$: traverse a deterministically chosen spanning tree from $p$ and back in $2j-2$ steps, each with at most 20 choices. The walk determines its visited set.
+
+Inductively, if $|\tanh J_p|\le1/2048$ at all faces, then $Z(S)$ is nonzero and
+$$
+ \left|Z(S)/Z(S\setminus\{p\})-1\right|<1/32\qquad(p\in S).
+$$
+The empty partition is one. Partition configurations according to the component containing $p$, or leave $p$ empty. After dividing by $Z(S\setminus\{p\})$, remove the closed neighborhood of a chosen component one face at a time. Its $j$ faces remove at most $21j$ factors and the induction hypothesis bounds their product of inverse ratios by $(32/31)^{21j}<2^j$. The sum of absolute contributions is at most the geometric series with first term $1/1024$ and ratio $400/1024$, whose sum is $1/624<1/32$. This proves the induction and bounds the analytic logarithm of the single-face ratio by $1/31$.
+
+Allow complex $|\beta|\le1/8192$ and vary each of $J_A,J_B$ independently by at most $1/8192$. Throughout the two source discs $|J_p|\le1/4096$ implies $|\tanh J_p|\le2|J_p|$ by the power series bounds for $\sinh$ and $\cosh$ on this disc. The mixed derivative of the logarithm of the single-face ratio with $p=A$ is the connected covariance: the deleted partition has no $J_A$ and the factored $\log\cosh$ terms have zero mixed derivative. Cauchy's estimate on the two discs bounds this derivative by $8192^2/31$ uniformly in $\beta$. Its zero of order at least $4L$ at $\beta=0$ and the maximum modulus principle applied after dividing by $\beta^{4L}$ give (3). At the original lag, even the smallest separation after a centered derivative and both temporal clover offsets is at least $N/3-3$. This controls the conditional covariance of the lifts independently of the residual signed adjoint gluino measure.
+
 Distinct internal OpenAI Codex AI reviewer `transfer_review` checked the center projection, time-slice count, parity, two independent histories and finite group cubatures. No ledger change.
 
 [issue]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/107
