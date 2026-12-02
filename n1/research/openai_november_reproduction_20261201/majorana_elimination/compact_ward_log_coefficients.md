@@ -89,7 +89,7 @@ $$
  17.7590987&<\lim\big(B_N/A_N+b_{C,2}/C_2^0\big)<17.7590990 .
  \end{aligned}
 $$
-The second coefficient of the $N^4$-scaled measured mass lies in $(-7103.2994,-7103.2990)$ in the ordered cutoff limit. All subsequent coefficients in (4) alternate strictly. A bound on the power remainder in (2) uniform at $g^2=K/\log N$ remains open.
+The second coefficient of the $N^4$-scaled measured mass lies in $(-7103.2994,-7103.2990)$ in the ordered cutoff limit. All subsequent coefficients in (4) alternate strictly. The [first fractional term](compact_ward_fractional_bound.md) now has a cutoff-uniform bound on this window. Higher coupling powers at $g^2=K/\log N$ remain open.
 
 [Slurm shards and source hashes](vacuum_ward_certificate.json) · [Exact interval aggregation](check_vacuum_ward_certificate.py). Run `python3 -IB verify_ellipse.py`, `python3 -IB check_limiting_ward_center.py` and `python3 -IB check_vacuum_ward_certificate.py`. For full reproduction generate the order-64 nodes with `gauss_nodes.py 64`, compile `c++ -O3 -std=c++17 -fno-fast-math -ffp-contract=off ward_vacuum.cpp -o ward_vacuum`, then run `./ward_vacuum gauss64.txt 64 8 i 64` for each integer shard `i` from 0 through 63. Distinct internal OpenAI Codex reviewers `scope_review` and `transfer_review` derived the toron constant independently. The former checked the paired cubature against an uncompressed tensor rule. The latter checked the affine reduction, the neutral reading and the cancellation of the mixing-current row.
 
