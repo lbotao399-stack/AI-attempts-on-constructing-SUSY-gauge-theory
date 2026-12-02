@@ -1,0 +1,11 @@
+# Exactly conserved electric center sectors in the adjoint transfer
+
+For a closed spatial \(\mathbb Z_2\) one-cochain \(z\), transform links by \(U_e\mapsto(-1)^{z_e}U_e\). Haar and temporal convolution are invariant under simultaneous left multiplication by these signs. Closedness preserves every spatial Wilson plaquette. Adjoint hopping and the gauge projection commute with the transformation. Local contractible fundamental curvature paths used in the clover marks are unchanged, since their boundaries pair trivially with \(z\). Antiperiodic Majorana seam signs also commute. Exact cochains act trivially on gauge-invariant states by central site gauge transformations. The surviving finite abelian symmetry is therefore \(H^1(T^3;\mathbb Z_2)\), with character labels in its dual \(H_1(T^3;\mathbb Z_2)\).
+
+For invariant marked transfer products, sector projections can be slid through every slab. A sector tail is a single sum of whole-period trace contributions, not a sum of per-cut leakage terms and not an \(N\)th-root estimate. For instance, on an original positive transfer sector, trace Hölder bounds a term with \(N\) identical transfer factors and bounded norm marks by the product of the mark norms times the sector partition trace, keeping total length \(N\). This operator step uses only trace positivity and factorization into actual bounded operator marks; it does not produce the native occupation bound or pay the original normalized Ward reading. A winding fundamental mark need not preserve the sectors. Ordinary link parities cannot be substituted for the cohomological sectors because the spatial plaquette potential does not commute with individual link flips.
+
+For normalized positive AP trace this gives the exact nontrivial-sector fraction
+\[
+1-\frac{\sum_{z\in H^1}\operatorname{Tr}(T_z B^N)}{8\operatorname{Tr}(B^N)}.
+\]
+Here \(T_z\) implements the center transformation and \(B\) is the native physical one-step transfer. Inserting the same Fourier projection into a complete marked trace produces the marked sector estimate without altering its clocks. Thus the native problem can be tested by seven nonidentity twisted partition ratios; no bound on those ratios is assumed.
