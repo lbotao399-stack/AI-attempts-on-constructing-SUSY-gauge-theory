@@ -47,8 +47,7 @@ by the unrestricted kinetic partition yields merely
 up to adjusting \(C\). The adjoint multiplier is uniformly positive
 for \(\beta\ge4\) by continuity, strict positivity and concentration
 of the Wilson convolution at the identity as \(\beta\to\infty\).
-A useful target is a polynomial or stronger relative lower
-against the original \(Z\).
+The [canonical charge calculation](../majorana_elimination/local_gauss_charge_spectrum.md) now gives a constant relative lower bound against the original \(Z\) and its exact mass-dependent refinement limit.
 
 A limitation of extending the one-site gauge-independent CAR
 comparison is explicit already for the single-link multiplier

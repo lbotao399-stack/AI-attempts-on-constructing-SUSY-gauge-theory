@@ -167,6 +167,4 @@ as a \(64\)-state operator identity.
 Its native AP expectation is \(3\omega(\rho^2)\), equivalently
 \(3\omega(\sum_a(G_{\rm el}^a)^2)\) in the Gauss quadratic form.
 The contact has values \(0,6,18\) in the local charge
-\(j=0,1,2\) blocks. This identifies the charged-puncture prior
-needed for this concrete local spinor and supplies no statement
-about the separated diagonal.
+\(j=0,1,2\) blocks. The [physical charge law](../majorana_elimination/local_gauss_charge_spectrum.md) determines its limiting expectation. The [two spinor orientations](../majorana_elimination/local_charge_spinor_spectrum.md) give the separated diagonal at fixed clock and its exponential rate at a fixed fraction of the period.

@@ -71,5 +71,4 @@ each fixed canonical CAR generator. The fixed onsite polynomial for
 is \(A^{-1/2}[Q,A]A^{-1/2}\), hence \(\|D\|\le C\) in the actual
 native theory. The physical transfer-log commutator is bounded
 uniformly by the preceding argument, not just at finite-volume
-constants. Its quantitative thermal **lower** bound, and thus a
-useful charge-contact floor, remain unproved.
+constants. The [full signed charge calculation](../majorana_elimination/local_gauss_charge_spectrum.md) proves a strictly positive thermal lower bound for both logarithmic mixing and contact throughout this cap.

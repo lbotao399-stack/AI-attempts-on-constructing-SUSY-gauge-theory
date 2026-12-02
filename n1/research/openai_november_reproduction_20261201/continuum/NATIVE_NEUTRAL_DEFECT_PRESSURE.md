@@ -68,7 +68,4 @@ gap: an order-one gap on any polynomial-size block already
 provides a polynomial single-site lower bound. The cost of the
 comparison is to estimate the partition of the constrained
 native positive transfer relative to the same unconstrained one.
-The flat UV calculation shows contact but does not supply this
-comparison for fluctuating gauge links; pressure loss remains an
-open interacting estimate. Even if it is proved, the separate
-native low-energy odd witness remains necessary.
+The [original Gauss-trace charge floor](../majorana_elimination/local_gauss_charge_spectrum.md) gives a uniform loss for each nonempty time array via (1). A polynomial odd norm at fixed physical separation remains open.

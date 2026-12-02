@@ -130,5 +130,4 @@ commutator, since the vacuum has uniformly positive thermal
 probability and the commutator preserves global singlets. This is
 order-one **ultraviolet** charge mixing; it does not contradict the
 superpolynomially small separated odd weight at the logarithmic bare
-mass. For the fluctuating signed state the required lower comparison
-with this ultraviolet contact is still absent.
+mass. The [physical Gauss trace calculation](../majorana_elimination/local_gauss_charge_spectrum.md) transfers this ultraviolet contact and mixing floor to the fluctuating signed ensemble.
