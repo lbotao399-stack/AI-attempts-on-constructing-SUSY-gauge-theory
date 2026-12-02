@@ -1,0 +1,11 @@
+# Same-history relative transport for the common-root odd packet
+
+For each lattice profile point compare \(P_x,Q_x\) by a tiled loop of \(A_x\) plaquettes \(S_x\) on the same gauge history, with roots aligned by temporal links if needed. In the adjoint, a based product of plaquette conjugates represents the loop exactly; telescope the product and use Cauchy–Schwarz, and use \(\|\mathrm{Ad}U-I\|_F^2=8(1-(\operatorname{tr}U/2)^2)\le16(1-\operatorname{tr}U/2)\). The common-root packet estimate then yields
+\[
+\|O_P-O_Q\|^2\le48\sum_p W_p(1-\tfrac12\operatorname{tr}U_p),\qquad W_p=\sum_{x:p\in S_x}f_x^2 A_x .
+\]
+On a shell where the right side is at most \(\epsilon^2\), the operator norm is at most \(\epsilon\). For multiplication operators on one slice in the positive actual thermal trace, midpoint correlator difference is at most \(2\sqrt{\epsilon^2+4\Pr_{\rm phys}(\mathrm{outside})}\), since both operators are involutions and midpoint norms are at most equal-time norms. This does not identify distinct-history insertions with same-slice operators.
+
+If the actual law controls the local fundamental plaquette deficits on those strips by \(C/\beta\), the squared difference bound becomes \(48 C\sum_x f_x^2 A_x^2/\beta\). This scales as squared path length for one temporal step, and squared area for spatial rerouting. A coherent commuting plaquette strip with identical small angle has holonomy angle equal to area times plaquette angle and saturates this scaling before wrapping. Small local action alone cannot prove long-distance coherence.
+
+An improvement requires conditional cancellation on the same physical history. For adapted \(G_j\in SO(3)\) with \(H_j=H_{j-1}G_j\), the centered differences \(H_{j-1}(G_j-E[G_j|\mathcal F_{j-1}])\) are pairwise \(L^2\)-orthogonal; the predictable drift adds by triangle inequality. If \(E[G_j|\mathcal F_{j-1}]=\lambda_j I\) deterministically, then \(E\|H_A-I\|_F^2=6(1-\prod_j\lambda_j)\). This offers linear rather than squared area cost when the \(\lambda_j\) are close to one; it does not itself control a macroscopic strip on the logarithmic coupling ray. A pure-gauge independent single plaquette is not the native source-weighted conditional law. X3 remains open.
