@@ -1,0 +1,20 @@
+# Ordered temporal cap insertions and certified high tails
+
+Use the exact [full-Haar plaquette response](ward_full_haar_plaquette_response.md) at the original kinetic cut. Let \(I_n=I_n(\beta)\), \(S_n=\sum_{j=0}^{n-1}I_{|n-1-2j|}\), \(R_n=\beta S_n/(2n I_n)\). The factor \(R_n\) is strictly increasing for every \(\beta>0\). Couple \(j=\lfloor nu\rfloor\) and \(j'=\lfloor(n+1)u\rfloor\) using uniform \(u\in[0,1)\). Then \(j'\in\{j,j+1\}\), and \(k'=|n-2j'|\le k+1\) where \(k=|n-1-2j|\le n-1\). The positive \(I_j\) are strictly decreasing in order with successive ratios strictly decreasing, by the coefficient argument in the reference. Hence
+\[
+I_{k'}/I_{n+1}\ge I_{k+1}/I_{n+1}>I_k/I_n.
+\]
+Average over \(u\). The finite index coupling was replayed on all common elementary intervals for \(1\le n\le100\) (343,400 exact checks).
+
+At a native vacant kinetic cut a positive diagonal reading can therefore use lower and upper spin-bin endpoint values of \(R_n\). Under the kinetic normalization \(K_n=I_n/I_1\), the inserted convolution eigenvalues are \(K_n R_n=\beta S_n/(2nI_1)\). Their high-spin behavior differs from that of the bare convolution. The parity frequency sum is bounded above by \(\cosh\beta\) for odd \(n\) and \(\sinh\beta\) for even \(n\), and increases to these respective limits because \(e^{\beta\cos v}\) has absolutely convergent Fourier series \(\sum_{j\in\mathbb Z} I_{|j|}e^{ijv}\); evaluate at \(0,\pi\). At fixed \(\beta\), \(nK_n R_n\) tends to the corresponding \(\beta\cosh\beta/(2I_1)\) or \(\beta\sinh\beta/(2I_1)\), so it has an actual \(1/n\) inserted tail. One cannot bound that tail by the bare normalized spin probabilities without an additional estimate.
+
+For \(\beta\ge1\), integration by parts gives \(I_1=(\beta/\pi)\int_0^\pi e^{\beta\cos v}\sin^2v\,dv\). Integrating \(0\le v\le\beta^{-1/2}\) proves \(I_1\ge c e^\beta/\sqrt\beta\), using \(\cos v\ge1-v^2/2\) and \(\sin v\ge2v/\pi\). Thus the scaled kernel tail satisfies \(\sup_{n>J\sqrt\beta} K_n R_n/\beta\le C/J\). For a positive pre-kinetic density this bounds the omitted response by \(C/J\) times its actual positive high-spin trace. For two pre-kinetic endpoint vectors the corresponding error is bounded by \(C/J\) times the product of their high-spin norms; use the original same-cut weights. These bounds require control of the pre-kinetic reading relative to the actual physical normalized current. A mixed Ward pairing is not a probability in \(n\); compare its two positive polarized reads or bound the signed pairing itself. If a further original bare factor acts on the same unbroken spin leg, \(K_n^{a}R_n\le C\beta^{3/2}K_n^{a-1}/n\), but noncommuting source or spatial factors do not permit inserting this extra multiplier artificially.
+
+## Capped original gauge-space insertion
+
+Let \(Y=[2\beta(1-q_p^2)]^{-1}\). For the normalized absolute measure of a complete original one- or two-history mark, its conditional one-link density is bounded by \(C_d(1+\beta)^{3/2}\) relative to Haar. Translating or inverting that link takes Haar to Haar plaquette holonomy; \(\Pr_{\rm Haar}(1-q_p^2<x)\le Cx^{3/2}\). Hence \(\Pr(Y>L)\le C_d L^{-3/2}\) for \(L\ge1,\beta\ge1\) and
+\[
+\mathbb E (Y-L)_+\le 2C_d L^{-1/2},\qquad
+\mathbb E (Y\wedge L)^2\le 1+4C_d\sqrt L.
+\]
+The bias bound also holds when multiplying by the mark sign, with cost in the original absolute marked units. The raw square moment need not exist. If independent samples from the *actual normalized absolute law* are available, use the signed capped observable and its bounded variance in Bernstein's inequality. The statistical error for \(M\) samples at confidence \(1-\eta\) is \(O(\sqrt{(1+C_d\sqrt L)\log(2/\eta)/M}+L\log(2/\eta)/M)\). The choice \(L=(M/\log(2/\eta))^{2/3}\ge1\) balances this with the cap bias, giving order \((\log(2/\eta)/M)^{1/3}\) in absolute units. This is a conditional sampling criterion; it does not supply independent draws or divide by a possibly tiny signed vacuum automatically. Keep the marked and vacuum response terms separate until using the original signed normalization and the physical determinant-relative margin.
