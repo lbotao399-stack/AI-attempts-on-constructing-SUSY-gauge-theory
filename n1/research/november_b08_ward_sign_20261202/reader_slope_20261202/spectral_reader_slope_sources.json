@@ -1,0 +1,55 @@
+{
+  "task": "cliff40-16",
+  "instruction_commit": "496b64b7c802cf87e13431a8b22630ea45a352a2",
+  "scientific_input_commit": "36a8350b928c93aa84a1be1c319dff7405d2d341",
+  "author": "OpenAI ChatGPT, GPT-6 Astra Pro, /root/null_reader_algebra",
+  "human_operator": "Li Botao",
+  "contribution": "Original-clock W/(2c2) lower bound supplied by /root; distinct review separate.",
+  "sources": [
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_momentum_gram_20261129/signed/inputs/physical_current_discrete_wronskian.md",
+      "git_blob_sha1": "fea56c07aefea11f69174a4652f3d9c40f340e37",
+      "sha256": "6c87231700ab05dd655cc0944e5f5fae25eef3c21ec7c5818f85927b10db2528",
+      "bytes": 17900,
+      "role": "Original full-source Majorana adjunction, complete folded coefficients, nonnegative Wronskian and exact equality cases."
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "7e9f165bab5eae628409d158ba6c9ec9f38cc2ce",
+      "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/shape/strict_physical_wronskian.md",
+      "git_blob_sha1": "34f54280596bfc1cf3ee0f00cae5a18413ee9939",
+      "sha256": "7e1c4def2b2676ab96edc83b67eba417d3a1c075f677bc7faad03688cdf7b87f",
+      "bytes": 19266,
+      "role": "Entire physical polynomial and holomorphic pole proof; its mass-domain requirements are rechecked at m=-1/2."
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "f93e673a00254e362fda297b2ba8ff8b993837d1",
+      "path": "n1/research/cliff40_20261126/15/b08_running_domain/signal/full_physical_chi_faithfulness.md",
+      "git_blob_sha1": "ee95a1b141c71ea87b3517a13e53c56088ebb60c",
+      "sha256": "e3b314c69a94f438107aa726cf397376010fc1cad520c7f49825f6e467a03c17",
+      "bytes": 16185,
+      "role": "Complete differential current, physical test vectors, injective source map and strict current readout inequality."
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "7e9f165bab5eae628409d158ba6c9ec9f38cc2ce",
+      "path": "n1/research/cliff40_20261126/15/b08_signal/determinant/sources/source_transfer_theorem.md",
+      "git_blob_sha1": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3",
+      "bytes": 23939,
+      "role": "Original full Gaussian source orders, contacts, positive injective physical transfer for 0<kappa<1/6 and all positive beta."
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "path": "proof/YM/Massive/Target/Calibration.lean",
+      "git_blob_sha1": "8302b0a7d1e41c3c48877bc86c54815501490b69",
+      "sha256": "847cf32f30bbff346e5a2209d9ec85651006b9247ced9f709e3795ffce2364d7",
+      "bytes": 10039,
+      "role": "SourceRead.TaperHol.test and Calibration.Transported, actual marked and vacuum density on the same run; no imported QCD mass theorem."
+    }
+  ]
+}

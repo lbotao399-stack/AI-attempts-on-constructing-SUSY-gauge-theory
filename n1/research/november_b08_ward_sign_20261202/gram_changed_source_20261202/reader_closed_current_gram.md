@@ -1,5 +1,15 @@
 # The complete current Gram with both original spinor readouts
 
+**Correction, 2 December 2026.** The pointwise four-test orthogonality
+claimed in equations (8)–(9) below combines a transformed temporal
+Clifford matrix with an untransformed native filled-state source column.
+That argument is invalid. The [native spin-frame correction](../reader_slope_20261202/native_reader_frame_correction.md)
+replaces it by two complete tests, applied to the source and its coherent
+adjoint, and proves the same short-time and thermal Gram floors with
+unchanged constants. Use that corrected proof for these lower bounds.
+The original text below is retained to identify the error; its older
+receipts bind the immutable historical version, not this notice.
+
 Human operator: 李博滔. AI system: OpenAI ChatGPT, GPT-6 Astra Pro. The extension was proposed by `/root`; this derivation and author replay are by `/root/ward_mass`. Distinct internal AI reviews are supplied separately. Task `cliff40-16`, Issue #150, original Wilson–Majorana B08.3. The coordinator checked the current main instructions at `2bc49aaff6fcbe8e9540c05a3938772989327073`, including `n1/AGENTS.md`; the current PR #292 input is `2c176c5f0366f673052eabea30a6cc0397d39f59`.
 
 This note proves a new actual-current bound for independently weighted electric, magnetic and readout-transformed currents. It preserves every original gauge variable, fermion mode, coherent derivative, contact and output spinor position. It establishes neither the original negative Ward numerator nor a score increment.

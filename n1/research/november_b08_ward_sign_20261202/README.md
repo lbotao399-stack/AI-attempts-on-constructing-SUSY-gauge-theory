@@ -1362,3 +1362,49 @@ The [scope review](opposite_cut_refit/opposite_cut_scope_review.md)
 independently checks the two reviewer-contributed diagnostics and
 retains the frozen scoring requirements. **The actual all-cutoff
 negative numerator remains unproved; score remains 1012/25=40.48.**
+
+
+## Native reader-slope lower bound and source-frame correction
+
+The [reader-slope packet](reader_slope_20261202/README.md) proves, for the
+complete original current at `m=-1/2`, `beta=4 log N`, `3|N`, `N>=36`,
+and the original `t=N/3`,
+
+\[
+G_+=-\partial_0^c c_2\ge\frac{W}{2c_2}>0.
+\]
+
+Its [physical strictness argument](reader_slope_20261202/spectral_reader_slope.md)
+checks every mass-domain hypothesis of the original Wronskian supplier at
+`kappa=1/7`. The complete polynomial witness has a nonzero pole at
+`z=(1+sqrt(5))/2`; the original real gauge law is unchanged. The lower
+bound uses only original-clock readers. The note also gives complete
+thermal commutator-square formulas and the explicit stronger-slope bound
+
+\[
+G_+-|\partial_0^c c_1|
+\ge-\frac6{N+6}
+\left(\frac{N-6}{N+6}\right)^{(N-6)/12}
+\sqrt{c_2^2-c_1^2}.
+\]
+
+The last right side may be negative. Thus scalar reader-slope strictness
+is proved, while positivity of the full Ward spin weight remains open.
+No numerical lower rate for the physical Wronskian is inferred from the
+complex pole.
+
+The [native-frame repair](reader_slope_20261202/native_reader_frame_correction.md)
+corrects an incompatible Clifford/source frame in the earlier four-test
+argument. Two complete tests, on the source and its coherent adjoint,
+restore the original four-reader Gram constants. Both earlier live proof
+files now carry correction notices; their historical text and immutable
+source hashes remain available. Every original coherent density term,
+contact and output row stays in the corrected calculation.
+
+The [distinct internal AI review](reader_slope_20261202/reader_slope_independent_review.md),
+independent complete native diagnostic, author receipts and root replays
+are bound by the [integration record](reader_slope_20261202/integration_receipt.json).
+These finite checks do not evaluate the unrestricted interacting gauge
+integral or constitute Lean verification. The complete signed endpoint
+criterion remains unproved, and the reviewed map `1.5.0` score remains
+`1012/25=40.48`. No score or acceptance files are changed.

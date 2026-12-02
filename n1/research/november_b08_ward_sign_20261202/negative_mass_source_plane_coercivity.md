@@ -1,5 +1,16 @@
 # Complete electric/magnetic source-plane coercivity on the mass search interval
 
+**Correction, 2 December 2026.** The mixed-overlap calculation in
+equations (11)–(13) below uses incompatible Clifford and coherent-source
+frames. In the consistent native frame the full adjoint electric and
+magnetic filled-state vectors have disjoint output supports, so their
+mixed product vanishes pointwise. The two diagonal overlaps and scalar
+Haar estimates are unchanged. The [native spin-frame correction](reader_slope_20261202/native_reader_frame_correction.md)
+supplies the complete corrected two-Cauchy argument and its extension
+to all four reader coefficients, with the same numerical floors.
+The historical calculation is retained below; older receipts bind its
+immutable input bytes and do not certify the superseded mixed formula.
+
 Task cliff40-16, original Wilson–Majorana B08.3, Issue #150. Human operator: 李博滔. Source-plane derivation: ChatGPT GPT-6 Astra Pro, `/root/ward_mass`; quantitative physical Gram-floor contribution: ChatGPT GPT-6 Astra Pro, `/root`, independently checked by the source-plane author and mathematical reviewer. Input PR #292 is `9a2f1dde337c2d8b9cfd75f07f4e14abcaa338ad`; the complete-current donor files are read at `7e9f165bab5eae628409d158ba6c9ec9f38cc2ce`. This is a new uniform estimate for the whole original complex electric/magnetic source plane. It does not prove the negative Ward sign or change a score.
 
 ## 1. Exact statement

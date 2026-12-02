@@ -1,0 +1,51 @@
+{
+  "task": "cliff40-16",
+  "issue": 150,
+  "route": "original Wilson–Majorana B08.3.3",
+  "scientific_input_commit": "36a8350b928c93aa84a1be1c319dff7405d2d341",
+  "instructions_commit": "496b64b7c802cf87e13431a8b22630ea45a352a2",
+  "human_operator": "李博滔",
+  "author": "OpenAI ChatGPT, GPT-6 Astra Pro, /root/transverse_physical_bound",
+  "sources": [
+    {
+      "commit": "e29f4c008f45ef84958ac43ecf7689e26127646a",
+      "path": "n1/research/november_b08_ward_sign_20261202/gram_changed_source_20261202/reader_closed_current_gram.md",
+      "bytes": 21561,
+      "git_blob_sha1": "f1bfec2c8d7cfac1b7ce5e2afa662c71afab6465",
+      "sha256": "15341ef2337a9ee6c63bb5fd2454e671ff6b795e7be9beed009d56357a7df6ea",
+      "purpose": "Historical four-reader statement and erroneous frame argument; original upper budgets."
+    },
+    {
+      "commit": "4c0b7dd456020c8b721e2b034e493e4e83934808",
+      "path": "n1/research/november_b08_ward_sign_20261202/negative_mass_source_plane_coercivity.md",
+      "bytes": 27843,
+      "git_blob_sha1": "2a8f3caa952f006a14ecb0e413dc485b4f856846",
+      "sha256": "73bd160ff6cbde07ca7561f9e8b87f20bdcd1562a4aa72e9f2838c39b721cb78",
+      "purpose": "Original scalar electric and magnetic tests, inverse-form budgets, both Cauchy steps, and exact thermal normalization."
+    },
+    {
+      "commit": "7e9f165bab5eae628409d158ba6c9ec9f38cc2ce",
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/integrated/complete_current_short_time_lower_bound.md",
+      "bytes": 17496,
+      "git_blob_sha1": "4512df67272327851a26cf643faaedea4158a4e0",
+      "sha256": "31c10f08c89bc44994d7b432a8258701414461ebb832a3abc5acd49afec59153",
+      "purpose": "Complete original filled-state tests and full Fock/outer-factor norm bounds; mixed-frame test display corrected."
+    },
+    {
+      "commit": "4c0b7dd456020c8b721e2b034e493e4e83934808",
+      "path": "n1/research/november_b08_ward_sign_20261202/complete_density_transfer_identity.md",
+      "bytes": 23873,
+      "git_blob_sha1": "4f815b2979b61e060ebbb6e5665692b1b1a53fe1",
+      "sha256": "efa2ea12048da11f1a621cc8742b82535dc62c68aef2f45c73fd1d8bfd82456c",
+      "purpose": "Native spinor convention, complete ordered electric source, and simultaneous frame conversion."
+    },
+    {
+      "commit": "7e9f165bab5eae628409d158ba6c9ec9f38cc2ce",
+      "path": "n1/research/cliff40_20261126/15/b08_signal/determinant/sources/source_transfer_theorem.md",
+      "bytes": 23939,
+      "git_blob_sha1": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3",
+      "purpose": "Complete Majorana Gaussian and both original coherent source orders, including coincident contacts."
+    }
+  ]
+}

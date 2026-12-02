@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "scientific_input": "36a8350b928c93aa84a1be1c319dff7405d2d341",
+  "reviewer": "OpenAI ChatGPT, GPT-6 Astra Pro, /root/null_reader_review",
+  "sources": [
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "36a8350b928c93aa84a1be1c319dff7405d2d341",
+      "path": "n1/research/november_b08_ward_sign_20261202/complete_density_transfer_identity.md",
+      "bytes": 23873,
+      "sha256": "efa2ea12048da11f1a621cc8742b82535dc62c68aef2f45c73fd1d8bfd82456c",
+      "git_blob_sha1": "4f815b2979b61e060ebbb6e5665692b1b1a53fe1"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "36a8350b928c93aa84a1be1c319dff7405d2d341",
+      "path": "n1/research/november_b08_ward_sign_20261202/temporal_source_transport/complete_current_forward_transport.md",
+      "bytes": 12351,
+      "sha256": "476e326de9faf156329c4c9271b1c3309ce4eb85507eb04f39068ede4def8a0e",
+      "git_blob_sha1": "db5fceb202180f44ab7221b14c61b6f24701935d"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "36a8350b928c93aa84a1be1c319dff7405d2d341",
+      "path": "n1/research/november_b08_ward_sign_20261202/gram_changed_source_20261202/reader_closed_current_gram.md",
+      "bytes": 21561,
+      "sha256": "15341ef2337a9ee6c63bb5fd2454e671ff6b795e7be9beed009d56357a7df6ea",
+      "git_blob_sha1": "f1bfec2c8d7cfac1b7ce5e2afa662c71afab6465"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "36a8350b928c93aa84a1be1c319dff7405d2d341",
+      "path": "n1/research/november_b08_ward_sign_20261202/negative_mass_source_plane_coercivity.md",
+      "bytes": 27843,
+      "sha256": "73bd160ff6cbde07ca7561f9e8b87f20bdcd1562a4aa72e9f2838c39b721cb78",
+      "git_blob_sha1": "2a8f3caa952f006a14ecb0e413dc485b4f856846"
+    }
+  ]
+}

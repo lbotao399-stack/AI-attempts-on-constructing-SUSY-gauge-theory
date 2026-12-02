@@ -1,0 +1,132 @@
+{
+  "status": "PASS",
+  "exact_assertions": 370,
+  "groups": {
+    "all nonvanishing higher-hole terms remain in the original source": 3,
+    "all six-mode canonical contacts": 36,
+    "all-cutoff weakening of the raw short-time lower bound": 1,
+    "both complete coherent orders and native row adjunction": 36,
+    "changed full density retains higher-hole terms": 1,
+    "changed full density retains its constant filled coefficient": 1,
+    "complete Gaussian density selfadjointness": 3,
+    "complete Gaussian exponential terminates": 3,
+    "complete Gaussian factor is invertible": 3,
+    "complete adjunction readout anticommutation": 1,
+    "complete coherent adjunction unitarity": 1,
+    "complete complex Gaussian pairing antisymmetry": 1,
+    "complete density changes across the differential fixture": 1,
+    "complete filled annihilator-adjoint row retained": 18,
+    "complete four-reader coefficient adjunction": 36,
+    "complete higher-hole native electric magnetic overlap vanishes": 1,
+    "complete pairing and number coefficients do not commute": 1,
+    "entire complete magnetic test slots": 6,
+    "entire differentiated-density electric test slots": 6,
+    "entire electric anticommutator native adjunction": 36,
+    "entire magnetic mark native adjunction": 36,
+    "first full-vector coefficient pair with every occupation retained": 12,
+    "four-reader triangle factor fits the original upper budgets": 1,
+    "full creator-adjoint row vanishes on the filled test": 18,
+    "full kernel upper exponent": 1,
+    "full left inverse upper exponent": 1,
+    "full native spin-frame unitarity": 1,
+    "full-density filled coefficient equals one": 3,
+    "immutable source Git blob": 5,
+    "immutable source SHA256": 5,
+    "immutable source bytes": 5,
+    "native electric Haar-skew adjunction coefficient": 3,
+    "native electric filled-test lower output slots": 3,
+    "native full Clifford algebra": 16,
+    "native magnetic coherent adjunction coefficient": 3,
+    "native magnetic filled-test upper output slots": 3,
+    "native mixed overlap vanishes pointwise": 9,
+    "old claimed readout orthogonality is false": 2,
+    "original both-arc energy factor": 1,
+    "paired complete-adjoint parallelogram identity": 1,
+    "proper gamma-zero frame conversion": 1,
+    "proper spatial gamma frame conversion": 3,
+    "raw short-time beta exponent": 1,
+    "raw short-time exponential coefficient": 1,
+    "raw short-time power of cutoff": 1,
+    "raw short-time power of two": 1,
+    "remaining original spatial normalization is absorbed": 1,
+    "same-partition thermal floor exponent arithmetic": 1,
+    "second complete-adjoint coefficient pair with every occupation retained": 12,
+    "simultaneous complete-source rotation preserves the nonzero overlap": 2,
+    "the entire electric test is nonzero": 1,
+    "the entire magnetic test is nonzero": 1,
+    "three-position skew differential fixture": 1,
+    "two complete Cauchy steps preserve linear coefficient homogeneity": 1,
+    "unchanged electric scalar diagonal overlap": 9,
+    "unchanged magnetic scalar diagonal overlap": 9
+  },
+  "fixture": {
+    "canonical_modes": 6,
+    "all_fock_states": 64,
+    "gauge_algebra_positions": 3,
+    "full_differential_matrix_dimension": 192,
+    "all_original_output_rows": 4,
+    "higher_hole_degrees_checked": [
+      1,
+      3,
+      5
+    ],
+    "physical_scope": "Finite exact Gaussian and skew-operator algebra, not a gauge integral."
+  },
+  "python": "3.12.16",
+  "sympy": "1.14.0",
+  "artifacts": [
+    {
+      "path": "native_reader_frame_correction.md",
+      "bytes": 15394,
+      "sha256": "b4063b71adf4ec6e29e07797162735e3ba70348044faf7bee86887800631e2b3"
+    },
+    {
+      "path": "verify_native_reader_frame.py",
+      "bytes": 19754,
+      "sha256": "708fae574b020228e0df4738ad014742f8903a45a964bfbd885876dbcc5fffef"
+    },
+    {
+      "path": "native_reader_frame_sources.json",
+      "bytes": 2773,
+      "sha256": "62348f5e75954a30edd2b2b259f77c1cd6acaedd3491387fd97431c52bc8def1"
+    }
+  ],
+  "immutable_sources": [
+    {
+      "commit": "e29f4c008f45ef84958ac43ecf7689e26127646a",
+      "path": "n1/research/november_b08_ward_sign_20261202/gram_changed_source_20261202/reader_closed_current_gram.md",
+      "bytes": 21561,
+      "sha256": "15341ef2337a9ee6c63bb5fd2454e671ff6b795e7be9beed009d56357a7df6ea",
+      "git_blob_sha1": "f1bfec2c8d7cfac1b7ce5e2afa662c71afab6465"
+    },
+    {
+      "commit": "4c0b7dd456020c8b721e2b034e493e4e83934808",
+      "path": "n1/research/november_b08_ward_sign_20261202/negative_mass_source_plane_coercivity.md",
+      "bytes": 27843,
+      "sha256": "73bd160ff6cbde07ca7561f9e8b87f20bdcd1562a4aa72e9f2838c39b721cb78",
+      "git_blob_sha1": "2a8f3caa952f006a14ecb0e413dc485b4f856846"
+    },
+    {
+      "commit": "7e9f165bab5eae628409d158ba6c9ec9f38cc2ce",
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/integrated/complete_current_short_time_lower_bound.md",
+      "bytes": 17496,
+      "sha256": "31c10f08c89bc44994d7b432a8258701414461ebb832a3abc5acd49afec59153",
+      "git_blob_sha1": "4512df67272327851a26cf643faaedea4158a4e0"
+    },
+    {
+      "commit": "4c0b7dd456020c8b721e2b034e493e4e83934808",
+      "path": "n1/research/november_b08_ward_sign_20261202/complete_density_transfer_identity.md",
+      "bytes": 23873,
+      "sha256": "efa2ea12048da11f1a621cc8742b82535dc62c68aef2f45c73fd1d8bfd82456c",
+      "git_blob_sha1": "4f815b2979b61e060ebbb6e5665692b1b1a53fe1"
+    },
+    {
+      "commit": "7e9f165bab5eae628409d158ba6c9ec9f38cc2ce",
+      "path": "n1/research/cliff40_20261126/15/b08_signal/determinant/sources/source_transfer_theorem.md",
+      "bytes": 23939,
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3",
+      "git_blob_sha1": "75324f1cb1179284b54652d2eb2dc8f16e2087a5"
+    }
+  ],
+  "scope": "Finite exact algebra and immutable-byte audits. The original all-volume bound is the written paired-adjoint two-Cauchy proof."
+}
