@@ -80,7 +80,7 @@ There is also an exterior spectral test. Set each selected link to its maximizin
 
 It follows that if the smallest singular value of $D_m(J)$ **strictly exceeds** the largest $2\sqrt{1-x^2}$ among the three radial nodes on every selected bond, every vacuum Pfaffian in the exact 36-node product has the sign of the centered Pfaffian. This proves its conditional integrated sign on those exteriors by positivity of the quadrature weights, including when $m<0$. For $L>0$ the explicit upper bound on each such perturbation is $\min(2,\sqrt{57/(\beta L)})$. The proof is singular-value stability on the entire path and continuity of the oriented Majorana Pfaffian. The Ward cofactors retain separate signs. Applying this criterion over the remaining exterior gauge law at the physical endpoint is open.
 
-[Exact sphere moments, all minor sectors and Haar radial checks](check_finite_wilson_link_cubature.py).
+[Exact exterior-linear plus cubic reduction of the native four-leaf mark](integrated_four_leaf_ward_source.md). [Exact sphere moments, all minor sectors and Haar radial checks](check_finite_wilson_link_cubature.py).
 
 [issue]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/107
 [input]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/ce13f9ed3814340764c25597d0bb556e1c96a2a0

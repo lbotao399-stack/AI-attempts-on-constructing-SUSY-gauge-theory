@@ -113,6 +113,9 @@ Li Botao, human operator. OpenAI Codex, calculation and Lean replay. The separat
 
 57. For each fixed negative running-mass coefficient, a finite spatial block gives a positive quadratic floor on every exterior. Keeping its full leading quartic term recovers the complete one-loop scalar mass as the block grows. The residual exterior coefficient is bounded above and below by positive constants times $1/L$ at block side $L$. The signed physical-clock remainder remains open. [Block and interaction](spatial_block_wilson_marginal.md) · [Projected mass graph](spatial_block_one_loop_mass.md)
 
+58. Each original four-leaf Ward insertion under the signed integral is exactly an exterior-curvature linear gluino plus a local cubic. The cubic has coefficient norm $O(1/\beta)$ in the original absolute gauge law. On flat exterior three root planes vanish identically, and each surviving plane generates a centered derivative of the bond source. Its physical-clock weak-coupling row requires three cross propagators. [Source and bounds](integrated_four_leaf_ward_source.md) · [Exact replay](check_integrated_four_leaf_ward_source.py)
+
+
 
 
 
@@ -187,6 +190,7 @@ python3 -I -B check_finite_thermal_negative_ward.py
 python3 -I -B check_independent_wilson_link_marginal.py
 python3 -I -B check_finite_wilson_link_cubature.py
 python3 -I -B check_spatial_block_wilson_marginal.py
+python3 -I -B check_integrated_four_leaf_ward_source.py
 python3 -I -B check_conditional_ward_envelope.py
 ```
 
