@@ -17,6 +17,7 @@ def check_run(run):
     shards=len(rows)
     lower=upper=Q(0)
     count=0
+    assert shards > 0 and 5 <= cutoff <= 16
     for index,line in enumerate(rows):
         ident,parts,terms,lo,hi=line.split()
         assert (int(ident),int(parts))==(index,shards)
@@ -27,8 +28,16 @@ def check_run(run):
         lower+=a
         upper+=b
         count+=expected
+    if 'slurm_rows_sha256' in run:
+        groups=run['slurm_rows_sha256']
+        assert groups and shards%len(groups)==0
+        size=shards//len(groups)
+        actual={hashlib.sha256(('\n'.join(rows[start:start+size])+'\n').encode()).hexdigest()
+                for start in range(0,shards,size)}
+        assert len(set(job for job,_ in groups))==len(groups)
+        assert len(actual)==len(groups) and actual=={digest for _,digest in groups}
     assert count==4*total
-    error=Q(32*10**35,2**(2*order))
+    error=Q(32*2*10**29,2**(2*order))
     lower-=error
     upper+=error
     print(f'order {order}, cutoff {cutoff}, {count} sector evaluations')

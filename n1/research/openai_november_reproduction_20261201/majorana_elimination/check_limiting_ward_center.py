@@ -40,8 +40,8 @@ def main():
     norm, moment, ds, dt, cs0, cs1, ct0, ct1 = [s+error for s in sums]
     norm += iv.mpf(3)/2
     beta = moment/norm
-    assert iv.mpf(3.48465334) < norm and norm < iv.mpf(3.48465335)
-    assert iv.mpf(768.94802667) < beta and beta < iv.mpf(768.94802669)
+    assert iv.mpf(3.48465334508609) < norm and norm < iv.mpf(3.48465334508612)
+    assert iv.mpf(768.948026678249) < beta and beta < iv.mpf(768.948026678252)
     cs, ct = cs0 + beta*cs1, ct0 + beta*ct1
     def coefficient(variance):
         return 2*((3*cs+ct)/4 + 2*beta*(dt-ds-iv.mpf(2)/9)*variance)/(3*norm)
