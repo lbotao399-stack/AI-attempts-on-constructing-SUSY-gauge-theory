@@ -1,0 +1,41 @@
+# Uniform angular sign restoration on deep native histories
+
+Let \(L=3^d\le N\) be a compatible terminal ratio, and \(V=N^4\). Keep the original Wilson gauge density, native normalized tag/noise kernels, full collapsed lift \(L^{-1}Q^\mathsf{T}c_L^{-1}Q\) and its exact positive contact \(w=\det(c_L)^{1/2}\). This is an **integrated retained-zero** result; outgoing gauge links are still integrated. The terminal rows obey the ordinary block locality and normalization of the native construction, including the frozen-seed implementation of finite tag choices. No moving geometric mask is added.
+
+Choose \(b_0<\sup_{x>2}2\log(x/2)/(x-1)\), take \(b_0<u\) below that threshold and fix small \(\theta>0\) with \((1-\theta)u-b_0>0\). Work at \(-b_0/\beta\le m\le0\). Set \(\delta=u/\beta\), tile the fine torus with open angular boxes whose sides are comparable to \(B=c_*/\sqrt\delta\), and place the usual angular bonus \(\delta\) on boxes whose internal Neumann half-Laplacian has least eigenvalue at most \(\delta\). Force the bonus at the box under examination. Before adding the collapsed lift the real part is at least \(H_U=\theta W_U+hI\), \(h=((1-\theta)u-b_0)/\beta\); this uses the internal forms and the positive inter-box crossings. The target flag is forced throughout its internal-link fiber. This lower form is independent of depth and holds for every nonnegative collapsed lift, including the hybrids used below.
+
+## Freeze complete terminal blocks for one angular box only
+
+Fix exterior fine links and all primitive seeds. When the internal fine links of the target box change, only \(r\le C(1+B/L)^4\) terminal blocks of the collapsed \(Q,c_L\) may change. Indeed the forward dependency radius is bounded by a fixed scale-three geometric sum \(O(L)\) in fine units, and the terminal cell centers have spacing \(L\). This is a support statement even across native tag switches, not a smoothness assertion.
+
+Choose any reference assignment to the box interior and freeze its terminal lift and contact on this comparison fiber. For a given *actual* assignment \(U\), compare its actual versus frozen precisions at that same \(U\), replacing the affected terminal blocks one at a time. Each hybrid is positive in the same fine lower form and retains the complete real charge-compatible block rather than individual spin entries. Each endpoint block update has bounded rank; its normalized average rows have squared heat cost at most \(C(L^2+\beta L^4/V)\), from the [terminal-row estimate](POLYNOMIAL_BRANCH_JUMP_LIKELIHOOD.md). The \(1/L\) in the lift and determinant lemma compare the Pfaffians in both directions with per-block log cost \(C\log(2+L+\beta L^3/V)\). Each positive contact block has fixed size and bounded spectrum, so its log cost is \(O(1)\). The total likelihood comparison on the box fiber is bounded in both directions by
+\[
+ e^{K},\qquad K=C(1+B/L)^4\log(2+L).
+\]
+Here \(\beta L^3/V\le\beta/N\). Normalizing the two laws incurs at most \(e^{2K}\). This comparison does not replace the actual joint law; it estimates one bad-box probability under it.
+
+## Use the fixed-margin forest bound in the frozen comparison
+
+Inside the frozen forced law, changing one fine link now changes only the Wilson gauge staple and the local Wilson fermion hop. Interpolating that hop and using the common positive heat diagonals gives a uniform \(O(1)\) log-Pfaffian Lipschitz bound. The frozen lift/contact need not be locally gauge invariant on this fiber. Nonetheless the one-link orientation estimate of [the source forest calculation, Eq. (8)](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5c12a45b9af8253e236a7a7b3513906907ccb7db/n1/research/october_ym_majorana_20261124/wilson/signed_window/spacetime_forest_orientation_gap.md) applies to the reweighted Wilson staple for fixed \(\lambda\). Peel nonforest edges conditionally; for the surviving forest instead fix every remaining transport and integrate the independent trial sphere directions from the leaves, contributing \((1-e^{-4\lambda\beta})/(4\lambda\beta)\) per edge. This version of the [independent sphere-direction conditional forest](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/375d6163f41b28920b69e719b300b5aaa38eb3a5/n1/research/cliff40_20261126/15/b08_center_ward_20261128/physical_period/conditional_angular_forest.md) needs no invariant raw forest link marginal.
+
+The profile and entropy estimates from the cited proof therefore give the same frozen exponent, with arbitrarily small upper error,
+\[
+ 2\lambda u+\log 8+3\log\frac3{3+4\lambda}.
+\]
+The choice of \(u\) allows this to be strictly negative by putting \(x=1+4\lambda/3\). In particular the proof obtains \(e^{-cv}\) at target volume \(v\asymp B^4\), uniformly in the auxiliary reference, exterior, seeds and depth. The actual conditional bound pays only \(e^{2K}\). Since
+\[
+ K/v\le C\bigl(L^{-4}\log(2+L)+\beta^{-2}\log(2+L)\bigr),
+\]
+and \(\log(2+L)=O(\beta)\), choose a fixed \(L_0\) sufficiently large and then \(N\) large. For **all** \(L_0\le L\le N\) in the compatible calendar \(2K/v<c/2\). Thus the actual forced probability is \(e^{-c'v}\) on the same fixed mass strip. This does not require shrinking the strip with \(L\), in contrast to paying a separate branch-switch likelihood cost for every fine link.
+
+Return to the adaptive target bonus at cost \(e^{C\delta v}\) by the local heat-diagonal log-Pfaffian trace bound along positive mass interpolation. Since flags of all other boxes are exterior-measurable, successive conditioning yields product tails for fixed sets of flags. Expanding the original signed Pfaffian into its undivided angular correction costs \(O(1)\) per internal added site pair by the local heat diagonal, and at most \(C_j h^{-j}\) for \(j\) fixed extra unit row pairs. The defect volume weight \(e^{C\delta|E|}\), the polynomial row factor and the number of boxes are all absorbed by the per-box \(e^{-cv}\) at \(v\asymp\beta^2\). Therefore the original signed retained-zero normalization is positive, with its relative absolute/positive-angular comparison and the unit-row restoration defect bounded by \(C_j e^{-c''\beta^2}\). These constants are uniform for \(L\ge L_0\). A common smaller \(b_*>0\) can include the finitely many \(L<L_0\) using their separate fixed-depth estimates.
+
+The explicit donor threshold is about \(0.4639\), below the project's actual tuning target. This supplies neither a signed estimate at the sought trajectory, uniform locality of a retained effective action, nor an odd continuum norm. It does not assert signed positivity conditioned on an arbitrary final gauge configuration.
+
+There is a conditional variant at a prescribed final gauge \(V_d\). Keep earlier primitives and the final tag seeds fixed, but integrate the last noise exactly by its normalized conditional Haar density at \(V_d\). The final predictions altered by one angular box occupy \(O((1+B/L)^4)\) terminal bonds. Freeze them only in the comparison, using the actual factor \(\exp[k_d\operatorname{Re}(V_e Q_e^{-1})]/Z(k_d)\); its log oscillation pays at most \(2k_d\) per affected bond, with the same normalizer \(Z(k_d)\). Hence the identical proof works uniformly at \(V_d\) under the extra smallness condition
+\[
+  (\log(2+L)+k_d)\,(L^{-4}+\beta^{-2})=o(1).
+\]
+For example \(k_d=O(\beta)\), \(L\gg\beta^{1/4}\) suffice. Earlier primitives and tag seeds can be integrated after the uniform fixed-exterior estimate. This variant concerns only retained-zero division and fixed unit-row comparisons, not an arbitrary nonzero terminal Grassmann state.
+
+On the positive angular auxiliary, a linear distance weight changes the fine Wilson operator by \(O(\alpha)\). The terminal lift has support range \(O(L)\) and absolute row and column sums \(O(1/L)\), so it changes by at most \((C/L)(e^{CL\alpha}-1)\). Taking \(\alpha=c/\max(\beta,L)\) preserves half the angular lower form with small \(c\) and provides inverse decay on the length \(\max(\beta,L)\) for fixed fine-site rows. The signed cofactor restoration above supplies a separate additive exponential error, not preservation of this distance factor in arbitrary signed conditional products.

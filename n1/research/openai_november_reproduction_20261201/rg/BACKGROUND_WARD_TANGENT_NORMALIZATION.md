@@ -1,0 +1,25 @@
+# Background Ward identity separates connection transport from gauge stiffness
+
+Let \(\Phi_e(U)\) be a smooth effective group-valued predictor on trivial-flat backgrounds, with native step-three translation symmetry and exact background gauge covariance
+\[
+ \Phi_{xy}(U^g)=g(3x)\,\Phi_{xy}(U)\,g(3y)^{-1}.
+\]
+Assume \(\Phi(I)=I\). For example, in a positive auxiliary construction take the normalized quaternion mean of the **literal** gauge-covariant native predictor on fine links \(V_e=W_eU_e\), with independent central \(W_e\) sampled using a smooth central density concentrated near the identity. Fine gauge changes conjugate \(W_e\) by the initial-site gauge transformation, so integrating the correctly transformed native tags makes the mean equivariant. At flat global conjugation makes the mean quaternion real and positive for sufficiently concentrated noise; near flat it stays nonzero. The convolution of the bounded tag-summed predictor with the smooth finite-dimensional product density provides local smoothness across the hard branch thresholds. This example is an auxiliary forward-noise construction, not the physical signed effective density.
+
+Take link-centered Fourier coordinates, so that the infinitesimal pure-gauge columns are (up to the same overall sign) \(d_f(k)_\nu=2i\sin(k_\nu/2)\) and \(d_3(k)_\mu=2i\sin(3k_\mu/2)\). Differentiate \(\Phi(I^g)_{xy}=g(3x)g(3y)^{-1}\). The tangent map \(T(k)\) from the fine mode \(k\) to its coarse alias satisfies the exact identity
+\[
+ T(k)\,d_f(k)=d_3(k).
+\]
+For a uniform finite stencil the identity holds for the Fourier symbol, by direct pure-gauge tests or on a dense union of compatible tori. Taking \(k\to0\) along each coordinate direction gives \(T(0)=3I\) on orientation and adjoint color. Any difference \(S(k)\) of two such maps satisfies \(S(k)d_f(k)=0\) and \(S(0)=0\); continuity is enough for the latter, smoothness gives \(S(k)=O(|k|)\). If the local rules including the averaging kernel also commute with total spatial-and-time coordinate inversion, the link-centered symbols are even. Indeed both input and output links reverse sign at their reflected centers, so the stencil coefficients occur in reflected pairs of relative midpoint offsets \(z+\widehat\nu/2-3\widehat\mu/2\). Hence \(S(k)=O(|k|^2)\) with bounded second derivatives. This last strengthening does not apply to coordinates or filters that break inversion.
+
+The Gaussian Wick-contracted cubic scalar in [the prior note](NATIVE_QUADRATIC_LINK_JET.md) is a contraction in a **fixed** fluctuation chart. It cannot by itself shift the constant part of the complete background-covariant connection predictor. If a small-noise expansion of a covariant \(\Phi\) exists and individual diagrams generate a scalar at zero momentum, the sum of that order must obey \(S(0)=0\), including contributions from the background dependence of fluctuations and from matching coordinates. This is a Ward identity for connection transport, not a computation of any individual contraction or of the action stiffness.
+
+For comparison, let \(K(k)\) be the Hessian of a scalar gauge-invariant effective **action** at a stationary flat background. Gauge invariance gives \(K(k)d(k)=0\). For an analytic hypercubic-, reflection-, and global-color-invariant real action (no boundary or symmetry-breaking source in this Hessian), \(K(0)=0\) and the leading quadratic expansion is instead allowed to be
+\[
+ K_{\mu\nu}(k)=c\bigl(\delta_{\mu\nu}|k|^2-k_\mu k_\nu\bigr)+O(|k|^4).
+\]
+Indeed the diagonal quadratic terms have independent coefficients of \(k_\mu^2\) and \(\sum_{\nu\ne\mu}k_\nu^2\), while off-diagonal terms are a common coefficient times \(k_\mu k_\nu\); transversality eliminates the first and fixes the third to minus the second. Gauge symmetry does not fix \(c\). Its scale dependence, the Majorana wave factor, and the additive mass must be tracked in the actual signed history. In particular, setting the connection normalization by pure-gauge transport does not tune the inverse-action transverse coefficient or establish a common physical trajectory.
+
+Under individual signed coordinate reflections and permutations the leading quadratic part of the map difference \(S(k)\) has the same transverse tensor form (with its own coefficient): its diagonal entries have coefficients \(a k_\mu^2+b\sum_{\nu\ne\mu}k_\nu^2\) and its off-diagonals are \(c k_\mu k_\nu\); substitute \(d_f(k)=ik+O(|k|^3)\). Thus \(a=0,c=-b\). This statement needs symmetry of the complete background law and coordinates; it is not imposed by a gauge condition alone.
+
+For a normalized expectation, the first background derivative before the quaternion normalization has both \(\mathbb E[\partial_U Q]\) and the score term \(\operatorname{Cov}(Q,\partial_U\log w)\) when a differentiable positive density \(w\) is available. For a signed law on a nonzero partition use the quotient identity \((\int Q\,\partial_U w - \mathbb E Q\int \partial_U w)/\int w\) instead, without a fieldwise logarithm at zeros. Checking the Ward identity only for the fixed-flat Wick contraction misses precisely these dependencies.
