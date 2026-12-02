@@ -1,0 +1,192 @@
+{
+  "status": "PASS_prepublication",
+  "human_operator": "Li Botao",
+  "ai_system": "OpenAI ChatGPT GPT-6 Astra Pro",
+  "attribution": {
+    "electric_form_author": "november_relative_bridge",
+    "electric_form_independent_reviewer": "uniform_lower_face",
+    "transfer_author": "actual_signed_face",
+    "transfer_substantive_coauthors": [
+      "root",
+      "uniform_lower_face"
+    ],
+    "transfer_independent_reviewer": "november_relative_bridge",
+    "reviews_are_internal_ai": true
+  },
+  "parent_commit": "44c5c6d2a17620f9c2dc56019b0b56c15bcdac04",
+  "parent_tree": "4aa8f64d76eca209807042b9321a4164410b02b8",
+  "scope": "n1/research/november_b08_ward_sign_20261202/",
+  "new_files": 16,
+  "modified_parent_files": [
+    "n1/research/november_b08_ward_sign_20261202/README.md",
+    "n1/research/INDEX.md"
+  ],
+  "unchanged_parent_leaf_count": 3010,
+  "deletions": 0,
+  "parent_readme_preserved_as_exact_prefix": true,
+  "all_prior_science_and_concurrent_contributions_preserved": true,
+  "concurrent_parent_preservation": {
+    "initial_plan_parent": "e29f4c008f45ef84958ac43ecf7689e26127646a",
+    "actual_parent": "44c5c6d2a17620f9c2dc56019b0b56c15bcdac04",
+    "actual_parent_tree": "4aa8f64d76eca209807042b9321a4164410b02b8",
+    "preserved_temporal_source_transport_files": {
+      "n1/research/november_b08_ward_sign_20261202/temporal_source_transport/README.md": "d3d992317839e95135f058eb68ba8c838ded9a82",
+      "n1/research/november_b08_ward_sign_20261202/temporal_source_transport/complete_current_adjunction_execution_receipt.json": "63044557ea00fbad7a287438a6384588b9913f36",
+      "n1/research/november_b08_ward_sign_20261202/temporal_source_transport/complete_current_forward_transport.md": "db5fceb202180f44ab7221b14c61b6f24701935d",
+      "n1/research/november_b08_ward_sign_20261202/temporal_source_transport/complete_current_transport_source_manifest.json": "20dab8b77c7743771dc83390372083c039424878",
+      "n1/research/november_b08_ward_sign_20261202/temporal_source_transport/complete_temporal_source_padding.md": "2b3bf8e1fd7f76de3ce943b79bc8701c1b3b79d4",
+      "n1/research/november_b08_ward_sign_20261202/temporal_source_transport/complete_temporal_source_padding_receipt.json": "9b3e5e424515387a51c94ea43c9696150ac5199a",
+      "n1/research/november_b08_ward_sign_20261202/temporal_source_transport/complete_temporal_transport_sources.json": "d1072cd8bae771cddd20dc7aa0944504c084569b",
+      "n1/research/november_b08_ward_sign_20261202/temporal_source_transport/complete_ward_temporal_transport.md": "aaa256b08597b5249005cab829c1ef9b9b65800e",
+      "n1/research/november_b08_ward_sign_20261202/temporal_source_transport/complex_and_mixed_temporal_bounds.md": "a117a248ed7035d73b846acc27607a78eef6a91b",
+      "n1/research/november_b08_ward_sign_20261202/temporal_source_transport/complex_and_mixed_temporal_bounds_receipt.json": "558657c399db736fcb3de3c70adffed123a35959",
+      "n1/research/november_b08_ward_sign_20261202/temporal_source_transport/complex_mixed_temporal_source_manifest.json": "60d8611ea010a894895adc0f0dc55db088afd5c5",
+      "n1/research/november_b08_ward_sign_20261202/temporal_source_transport/coordinator_review.md": "9e7d86ec99219b763f6ac4d7b0236a90d754fadd",
+      "n1/research/november_b08_ward_sign_20261202/temporal_source_transport/corrected_padding_independent_replay.json": "9b3e5e424515387a51c94ea43c9696150ac5199a",
+      "n1/research/november_b08_ward_sign_20261202/temporal_source_transport/independent_complex_and_mixed_replay.json": "558657c399db736fcb3de3c70adffed123a35959",
+      "n1/research/november_b08_ward_sign_20261202/temporal_source_transport/independent_complex_mixed_replay.json": "558657c399db736fcb3de3c70adffed123a35959",
+      "n1/research/november_b08_ward_sign_20261202/temporal_source_transport/independent_current_and_mixed_transport_review.md": "0e8e78e969b0ca645f26c7ff28634da1dd2fc7ce",
+      "n1/research/november_b08_ward_sign_20261202/temporal_source_transport/independent_current_and_mixed_transport_review_receipt.json": "51ca9b240c0a12bd2f5875975456f1d268a4d9b1",
+      "n1/research/november_b08_ward_sign_20261202/temporal_source_transport/independent_full_current_adjunction_replay.json": "63044557ea00fbad7a287438a6384588b9913f36",
+      "n1/research/november_b08_ward_sign_20261202/temporal_source_transport/independent_temporal_padding_replay.json": "9b3e5e424515387a51c94ea43c9696150ac5199a",
+      "n1/research/november_b08_ward_sign_20261202/temporal_source_transport/independent_temporal_padding_review.md": "1a193f4e312236ec27aadbead0c7cbf7ab819942",
+      "n1/research/november_b08_ward_sign_20261202/temporal_source_transport/independent_temporal_transport_review.md": "17bbe7a88511dea8fc785349a3bf48b0bae9c80a",
+      "n1/research/november_b08_ward_sign_20261202/temporal_source_transport/november_source_contracts.json": "876690210f77ff802b50ef4e1818287ebbc9ff40",
+      "n1/research/november_b08_ward_sign_20261202/temporal_source_transport/publication_validation.json": "a90ae889639cf731fba81b2e652313ecebc16c21",
+      "n1/research/november_b08_ward_sign_20261202/temporal_source_transport/verify_complete_temporal_source_padding.py": "c85e1fea5a75408285a46bc1834ea556be3d3a8b",
+      "n1/research/november_b08_ward_sign_20261202/temporal_source_transport/verify_complex_and_mixed_temporal_bounds.py": "66211f94ce90e9263a89d5dd3bb7622a610789ce",
+      "n1/research/november_b08_ward_sign_20261202/temporal_source_transport/verify_full_current_adjunction.py": "2292e2e544c2e38eb4d817ac113fd3c3f361e518"
+    },
+    "fresh_parent_readme_preserved_as_exact_prefix": true,
+    "non_fast_forward_or_force_update_used": false
+  },
+  "canonical_map": "1.5.0",
+  "canonical_wilson_score": "1012/25",
+  "new_accepted_credit": "0",
+  "original_signed_ward_negative_numerator_proved": false,
+  "exact_verification": {
+    "electric_form_author_assertions": 409,
+    "electric_form_distinct_assertions": 91,
+    "density_transfer_author_assertions": 3144,
+    "author_primary_total": 3553,
+    "repeated_runs_double_counted": false,
+    "author_and_distinct_transfer_replay_identical": true,
+    "root_replays_identical_to_author_receipts": true,
+    "all_onsite_fock_states": 64,
+    "all_spinor_outputs": 4,
+    "transfer_fixture_dimension": 192,
+    "density_transfer_immutable_source_blobs": 8,
+    "additional_reviewer_symbolic_defect_identities": 4,
+    "gh_retrieval_recipe_executed": false,
+    "recipe_audited_and_independently_fetched_cache_exercised": true,
+    "source_cache_portability": "Explicit source-cache argument and eight immutable GitHub-blob retrieval recipe in proof"
+  },
+  "index_validation": {
+    "original_generator_blob": "3dc443f5f6b4144233ad2d437675d297c85325bf",
+    "fixture_scope": "Exact paths and README headings with pinned archive metadata; placeholder proof bodies are not scientific evidence",
+    "baseline_identical": true,
+    "generated_check_passed": true,
+    "only_changed_row_before": "| [`n1/research/november_b08_ward_sign_20261202`](november_b08_ward_sign_20261202) | 176 | B08: physical-clock Ward localization and the remaining negative-face sign estimate |  |",
+    "only_changed_row_after": "| [`n1/research/november_b08_ward_sign_20261202`](november_b08_ward_sign_20261202) | 192 | B08: physical-clock Ward localization and the remaining negative-face sign estimate |  |"
+  },
+  "remaining_estimates": [
+    "Actual native spin slopes G_+ > |partial_0^c c_1|",
+    "Complete spatial and magnetic residual in the same original positive reader weight",
+    "Full signed gauge-integrated negative numerator on every prescribed cutoff"
+  ],
+  "not_claimed": [
+    "Original interacting Ward sign",
+    "Changed-arc identification of outer-cut coercivity",
+    "Physical critical tuning",
+    "Hosted CI pass",
+    "External human review",
+    "Lean kernel verification"
+  ],
+  "artifacts": {
+    "n1/research/INDEX.md": {
+      "bytes": 15573,
+      "git_blob": "1c6aef2216588889d9416151c6b70d95a1129189",
+      "sha256": "bfdd885f46bc606df6b750247318cf05ea3b64577a87b6ffe791c700fb02b695"
+    },
+    "n1/research/november_b08_ward_sign_20261202/README.md": {
+      "bytes": 60147,
+      "git_blob": "c191bbf2cd681f8784cc00ed07f02311b4ca3438",
+      "sha256": "bdcaef55f9dd34c98810654acd6ddc2a445d64411259d2de9af9078ea4506420"
+    },
+    "n1/research/november_b08_ward_sign_20261202/complete_density_transfer_identity.md": {
+      "bytes": 23873,
+      "git_blob": "4f815b2979b61e060ebbb6e5665692b1b1a53fe1",
+      "sha256": "efa2ea12048da11f1a621cc8742b82535dc62c68aef2f45c73fd1d8bfd82456c"
+    },
+    "n1/research/november_b08_ward_sign_20261202/complete_density_transfer_identity_review.md": {
+      "bytes": 13678,
+      "git_blob": "32fb4aa9e04cc14d4430b0e4cb059533027349ce",
+      "sha256": "cc20eb98b8ddddcd78e252f5890a028a378b1aa7ca22227582c123dcfd58537a"
+    },
+    "n1/research/november_b08_ward_sign_20261202/complete_density_transfer_identity_review_receipt.json": {
+      "bytes": 6267,
+      "git_blob": "8794f092bd02d785795451dc529e29048a5f148b",
+      "sha256": "3d4cbcf7ab2e1975fecbd1f4b663129e65624714ed95d69ae60d42adebddadf7"
+    },
+    "n1/research/november_b08_ward_sign_20261202/complete_density_transfer_independent_replay.json": {
+      "bytes": 3181,
+      "git_blob": "db2e4e36e73d4373f47c68aae9977e4f24206134",
+      "sha256": "3512fb4e8ce85cba26aaa79ec66ac293101a168b62133147d30690637739a8f9"
+    },
+    "n1/research/november_b08_ward_sign_20261202/complete_density_transfer_receipt.json": {
+      "bytes": 3181,
+      "git_blob": "db2e4e36e73d4373f47c68aae9977e4f24206134",
+      "sha256": "3512fb4e8ce85cba26aaa79ec66ac293101a168b62133147d30690637739a8f9"
+    },
+    "n1/research/november_b08_ward_sign_20261202/complete_density_transfer_sources.json": {
+      "bytes": 4801,
+      "git_blob": "866175e262ad53872c3860382f3af9206ddc71fe",
+      "sha256": "68d0521732b55cd40cc702636b179775a843b301ff173f5c4d6cbf550fad4a7c"
+    },
+    "n1/research/november_b08_ward_sign_20261202/complete_electric_outer_cut_coercivity.md": {
+      "bytes": 20538,
+      "git_blob": "9d2c37f1ecb3ae4d803d21a0ff0206a3ea02f2c7",
+      "sha256": "e86e3892efac98380d9a9dd8f7477242e91f82e3cb6cb72864430c09bfe91d1f"
+    },
+    "n1/research/november_b08_ward_sign_20261202/complete_electric_outer_cut_coercivity_checks.json": {
+      "bytes": 16901,
+      "git_blob": "7839ced3e9dadf135b31bb5bc3a664ea96dc04ac",
+      "sha256": "b17911809c4a75a6f3ca1f47aa8ab45e1c083835ba453a4fa39e0cfc225452f3"
+    },
+    "n1/research/november_b08_ward_sign_20261202/complete_electric_outer_cut_coercivity_independent_review.md": {
+      "bytes": 7639,
+      "git_blob": "dde2c06d5f139e3152f2c675802811dc854fbca2",
+      "sha256": "7a20edbc36290b05198317f731c85456dffc45bf70ffb9d51e300c00096c49f2"
+    },
+    "n1/research/november_b08_ward_sign_20261202/complete_electric_outer_cut_coercivity_independent_review_receipt.json": {
+      "bytes": 1450,
+      "git_blob": "abe38b6e1abef031004d1d3238e7e43a3e14d26a",
+      "sha256": "bfbfefff7878ce5e539a39f2f661d188f34c8d772b97fcac0619e968a9e3f924"
+    },
+    "n1/research/november_b08_ward_sign_20261202/complete_electric_outer_cut_coercivity_sources.json": {
+      "bytes": 3128,
+      "git_blob": "b3d621f3ad227dc7c0fdb274469a066258ddf672",
+      "sha256": "f6bcffd778abc4d3d7d598a87e90766d1509cdf018378934582acbfe118ecc12"
+    },
+    "n1/research/november_b08_ward_sign_20261202/garding_independent_gamma_checks.json": {
+      "bytes": 388,
+      "git_blob": "7c30404ae3c804f136e0583d3f326cdbd15731ed",
+      "sha256": "424ab98e89eee6e99f7db36b868ca4936dd16da48aed6b48a6f20b6496fc8863"
+    },
+    "n1/research/november_b08_ward_sign_20261202/review_verify_complete_electric_outer_cut.py": {
+      "bytes": 2721,
+      "git_blob": "530a45df4671efdef43895907aab9b63cc370d0d",
+      "sha256": "c3d5d1bcd90f30e94090cba4bf7dd660e4763d80d75b23796285c1a5f32f57a4"
+    },
+    "n1/research/november_b08_ward_sign_20261202/verify_complete_density_transfer_identity.py": {
+      "bytes": 15285,
+      "git_blob": "c9c89a25ffba8e99e9c0752c105b9791d0cca612",
+      "sha256": "71b08a47c8d4a175d76df7c9cbf56c55c27e04bd03df2de2113d3ac64efd15ff"
+    },
+    "n1/research/november_b08_ward_sign_20261202/verify_complete_electric_outer_cut_coercivity.py": {
+      "bytes": 7864,
+      "git_blob": "378efea064f4148e75f4c0fa34e22b0fc2b6d19c",
+      "sha256": "ac8554e293eb0d1b9ad63ad427cb45443912363d2043f67c6a1a92162f4d5e41"
+    }
+  }
+}

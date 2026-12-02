@@ -1,0 +1,82 @@
+[
+  {
+    "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+    "commit": "30ef9cafee079b2ccc0cee05feab63dc65b0faeb",
+    "path": "n1/research/continuum_20261124/all_slab_majorana_transfer.md",
+    "git_blob": "e43f6139774cd87ca54f764fa8f9705667c8726c",
+    "cache_file": "all_slab_majorana_transfer.md",
+    "scope": "Native temporal-diagonal gamma matrices, coherent variables, full Fock transfer, positive domain; Sections 2\u20134.",
+    "sha256": "f8501a10badae173cfc3708bfc841ac4042108e7fca0bc33caf35f2a36cd6656",
+    "bytes": 17998
+  },
+  {
+    "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+    "commit": "74550a0e38db543b07de0ee34fc4efd85aec0222",
+    "path": "n1/research/cliff40_20261126/15/b08_signal/determinant/sources/source_transfer_theorem.md",
+    "git_blob": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+    "cache_file": "source_transfer_theorem.md",
+    "scope": "Complete ordered source map and full Nambu conjugation; equations (3), (8)\u2013(13).",
+    "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3",
+    "bytes": 23939
+  },
+  {
+    "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+    "commit": "7afea40e945d02113c0045ad58025cbc67d4ed1d",
+    "path": "n1/research/november_b08_ward_sign_20261202/current_normalized_heavy_halo/connection/canonical_electric_metric_connection.md",
+    "git_blob": "8207ea7906e681cf9bbcdbfe8bc8905e7dcfcb7b",
+    "cache_file": "canonical_electric_metric_connection.md",
+    "scope": "Inherited canonical factor and full electric primitive; equations (1)\u2013(7); prior curvature and locality are not new claims.",
+    "sha256": "a11eede503f217134280cb098467f3114e7908c95c2b4d84703018e7621a49f1",
+    "bytes": 14557
+  },
+  {
+    "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+    "commit": "e29f4c008f45ef84958ac43ecf7689e26127646a",
+    "path": "n1/research/november_b08_ward_sign_20261202/gram_changed_source_20261202/reader_closed_current_gram.md",
+    "git_blob": "f1bfec2c8d7cfac1b7ce5e2afa662c71afab6465",
+    "cache_file": "reader_closed_current_gram.md",
+    "scope": "Actual concurrent reader Clifford frame, complete four-reader plane and original marked moments.",
+    "sha256": "15341ef2337a9ee6c63bb5fd2454e671ff6b795e7be9beed009d56357a7df6ea",
+    "bytes": 21561
+  },
+  {
+    "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+    "commit": "e29f4c008f45ef84958ac43ecf7689e26127646a",
+    "path": "n1/research/november_b08_ward_sign_20261202/gram_changed_source_20261202/residual_gram_ward_orientation.md",
+    "git_blob": "a70cf20098b6fcba78c3d0688e1edb5530cc73e0",
+    "cache_file": "residual_gram_ward_orientation.md",
+    "scope": "Original reader-weighted signed numerator target; Section 6, equations (20)\u2013(27).",
+    "sha256": "196e0bdb53474ee1398dc2d31a853cb6ba247496eaa8f939a75c3cbbb2bb8009",
+    "bytes": 24203
+  },
+  {
+    "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+    "commit": "7e9f165bab5eae628409d158ba6c9ec9f38cc2ce",
+    "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/sources/concurrent_complete_temporal_clover_commutator.md",
+    "git_blob": "09eee1a790650358b7e953f08e343f08bb44705a",
+    "cache_file": "concurrent_complete_temporal_clover_commutator.md",
+    "scope": "Original normalized transfer and complete temporal electric clover; equations (1)\u2013(5), including both coherent orders.",
+    "sha256": "4b61ddcd7a98ea43388e5ecac9d01a8d222108b1f224cfbb23d4297bdfc45fb9",
+    "bytes": 18900
+  },
+  {
+    "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+    "commit": "7e9f165bab5eae628409d158ba6c9ec9f38cc2ce",
+    "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/sources/concurrent_complete_fermion_connection_bound.md",
+    "git_blob": "b7e7c968cc452a532f16d1cd9d17a63f1cb0ea88",
+    "cache_file": "concurrent_complete_fermion_connection_bound.md",
+    "scope": "Prior full-density electric connection calculation; no duplicate novelty claimed.",
+    "sha256": "39f5faca227c016530072a1ab02f39784387b5583a7352d0b9e4d7e3cd695a46",
+    "bytes": 16391
+  },
+  {
+    "repository": "yang-mills-group/OpenAI-QCD-20261104",
+    "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+    "path": "proof/YM/Massive/Target/Calibration.lean",
+    "git_blob": "8302b0a7d1e41c3c48877bc86c54815501490b69",
+    "cache_file": "Calibration.lean",
+    "scope": "November normalization discipline; SourceRead.TaperHol.test lines 98\u2013105 and Calibration.Transported lines 167\u2013171.",
+    "sha256": "847cf32f30bbff346e5a2209d9ec85651006b9247ced9f709e3795ffce2364d7",
+    "bytes": 10039
+  }
+]

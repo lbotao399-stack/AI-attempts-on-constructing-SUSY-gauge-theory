@@ -1,0 +1,94 @@
+{
+  "status": "PASS",
+  "exact_assertions": 3144,
+  "groups": {
+    "source_pins": 24,
+    "full_car": 72,
+    "full_gaussian": 24,
+    "ordered_transfer": 2179,
+    "spin_and_readers": 26,
+    "two_arc_weights": 816,
+    "clock_polynomials": 3
+  },
+  "full_gaussian": {
+    "canonical_modes": 6,
+    "fock_dimension": 64,
+    "all_gaussian_rows_checked": 12,
+    "number_matrix_leading_minors": [
+      "2",
+      "53/9",
+      "5282/225"
+    ]
+  },
+  "ordered_transfer": {
+    "gauge_algebra_positions": 3,
+    "fock_states": 64,
+    "full_algebra_dimension": 192,
+    "annihilation_and_creation_block_pairs": 192,
+    "physical_ensemble_claim": false
+  },
+  "spin_and_weights": {
+    "all_original_spin_outputs": 4,
+    "spin_frames_checked": 3,
+    "positive_spectral_pairs_and_masses": 48,
+    "reader_weights_per_pair": 3,
+    "both_arc_powers": [
+      6,
+      12
+    ]
+  },
+  "source_readbacks": [
+    {
+      "cache_file": "all_slab_majorana_transfer.md",
+      "git_blob": "e43f6139774cd87ca54f764fa8f9705667c8726c",
+      "sha256": "f8501a10badae173cfc3708bfc841ac4042108e7fca0bc33caf35f2a36cd6656",
+      "bytes": 17998
+    },
+    {
+      "cache_file": "source_transfer_theorem.md",
+      "git_blob": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3",
+      "bytes": 23939
+    },
+    {
+      "cache_file": "canonical_electric_metric_connection.md",
+      "git_blob": "8207ea7906e681cf9bbcdbfe8bc8905e7dcfcb7b",
+      "sha256": "a11eede503f217134280cb098467f3114e7908c95c2b4d84703018e7621a49f1",
+      "bytes": 14557
+    },
+    {
+      "cache_file": "reader_closed_current_gram.md",
+      "git_blob": "f1bfec2c8d7cfac1b7ce5e2afa662c71afab6465",
+      "sha256": "15341ef2337a9ee6c63bb5fd2454e671ff6b795e7be9beed009d56357a7df6ea",
+      "bytes": 21561
+    },
+    {
+      "cache_file": "residual_gram_ward_orientation.md",
+      "git_blob": "a70cf20098b6fcba78c3d0688e1edb5530cc73e0",
+      "sha256": "196e0bdb53474ee1398dc2d31a853cb6ba247496eaa8f939a75c3cbbb2bb8009",
+      "bytes": 24203
+    },
+    {
+      "cache_file": "concurrent_complete_temporal_clover_commutator.md",
+      "git_blob": "09eee1a790650358b7e953f08e343f08bb44705a",
+      "sha256": "4b61ddcd7a98ea43388e5ecac9d01a8d222108b1f224cfbb23d4297bdfc45fb9",
+      "bytes": 18900
+    },
+    {
+      "cache_file": "concurrent_complete_fermion_connection_bound.md",
+      "git_blob": "b7e7c968cc452a532f16d1cd9d17a63f1cb0ea88",
+      "sha256": "39f5faca227c016530072a1ab02f39784387b5583a7352d0b9e4d7e3cd695a46",
+      "bytes": 16391
+    },
+    {
+      "cache_file": "Calibration.lean",
+      "git_blob": "8302b0a7d1e41c3c48877bc86c54815501490b69",
+      "sha256": "847cf32f30bbff346e5a2209d9ec85651006b9247ced9f709e3795ffce2364d7",
+      "bytes": 10039
+    }
+  ],
+  "proof_sha256": "efa2ea12048da11f1a621cc8742b82535dc62c68aef2f45c73fd1d8bfd82456c",
+  "verifier_sha256": "71b08a47c8d4a175d76df7c9cbf56c55c27e04bd03df2de2113d3ac64efd15ff",
+  "manifest_sha256": "68d0521732b55cd40cc702636b179775a843b301ff173f5c4d6cbf550fad4a7c",
+  "scope": "Exact algebra and actual source placement only; no Ward numerator sign or score increment."
+}

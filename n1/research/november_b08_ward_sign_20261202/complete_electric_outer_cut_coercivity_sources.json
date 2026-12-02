@@ -1,0 +1,54 @@
+{
+  "schema": "source-pin-manifest-v1",
+  "author": "ChatGPT GPT-6 Astra Pro /root/november_relative_bridge",
+  "sources": [
+    {
+      "role": "canonical",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "7afea40e945d02113c0045ad58025cbc67d4ed1d",
+      "path": "n1/research/november_b08_ward_sign_20261202/current_normalized_heavy_halo/connection/canonical_electric_metric_connection.md",
+      "git_blob_sha1": "8207ea7906e681cf9bbcdbfe8bc8905e7dcfcb7b",
+      "sha256": "a11eede503f217134280cb098467f3114e7908c95c2b4d84703018e7621a49f1",
+      "bytes": 14557,
+      "fresh_utf8_readback_equals_cached_bytes": true,
+      "local_cache": "science-concurrent-halo/n1/research/november_b08_ward_sign_20261202/current_normalized_heavy_halo/connection/canonical_electric_metric_connection.md"
+    },
+    {
+      "role": "reader",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "e29f4c008f45ef84958ac43ecf7689e26127646a",
+      "path": "n1/research/november_b08_ward_sign_20261202/gram_changed_source_20261202/reader_closed_current_gram.md",
+      "git_blob_sha1": "f1bfec2c8d7cfac1b7ce5e2afa662c71afab6465",
+      "sha256": "15341ef2337a9ee6c63bb5fd2454e671ff6b795e7be9beed009d56357a7df6ea",
+      "bytes": 21561,
+      "fresh_utf8_readback_equals_cached_bytes": true,
+      "local_cache": "science-next/latest292_e29/reader_closed_current_gram.md"
+    },
+    {
+      "role": "residual",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "e29f4c008f45ef84958ac43ecf7689e26127646a",
+      "path": "n1/research/november_b08_ward_sign_20261202/gram_changed_source_20261202/residual_gram_ward_orientation.md",
+      "git_blob_sha1": "a70cf20098b6fcba78c3d0688e1edb5530cc73e0",
+      "sha256": "196e0bdb53474ee1398dc2d31a853cb6ba247496eaa8f939a75c3cbbb2bb8009",
+      "bytes": 24203,
+      "fresh_utf8_readback_equals_cached_bytes": true,
+      "local_cache": "science-next/latest292_e29/residual_gram_ward_orientation.md"
+    },
+    {
+      "role": "physical Gauss and original-current uncertainty",
+      "path": "n1/research/november_b08_ward_sign_20261202/gauss_electric_coercivity.md",
+      "sha256": "a66ef9685ac90d8cb5ad09432ea9a087c0a5c7ebda7692b58ebbb1b938fd6197",
+      "bytes": 17146,
+      "source_kind": "published immutable independently accepted supplier",
+      "independent_review": "science-next/november_relative_bridge/review/gauss_electric_coercivity_review.md",
+      "independent_review_sha256": "69329fd7d1ce755520d43c613bb7032f703bf724a402c161325e171fe1635f26",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "1c655dd33e706636ba69a33f079fec8a8835dadf",
+      "git_blob_sha1": "4c3f85757d7eb0ed023a6681880960b396995328",
+      "fresh_utf8_readback_equals_cached_bytes": true,
+      "local_cache": "science-next/actual_signed_face/output/gauss_electric_coercivity.md"
+    }
+  ],
+  "scope": "Complete electric differential middle at actual outer cut; no thermal-arc transport or Ward sign claim."
+}

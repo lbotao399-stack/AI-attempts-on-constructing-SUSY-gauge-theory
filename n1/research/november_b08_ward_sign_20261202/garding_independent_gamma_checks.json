@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "independent_checks": 91,
+  "full_fock_states": 64,
+  "native_original_gamma_coefficients": 81,
+  "native_to_current_reader_basis_verified": true,
+  "extensive_constant_checks": 3,
+  "basis_conversion": "(1/sqrt(2))*[[I,-I],[I,I]], determinant one",
+  "scope": "Independent direct original-gamma coefficient and localization-constant review; no Ward sign claim"
+}

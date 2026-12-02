@@ -1027,3 +1027,114 @@ once. **Reviewed score remains `1012/25 = 40.48`; scoring files and
 acceptance criteria are unchanged.** The new directory contains exact
 replays, immutable source manifests, separately attributed reviews and
 the publication validation record.
+
+
+## Complete electric coercivity and original two-arc density identities
+
+This continuation retains the full Majorana density and both original
+coherent source orders. It supplies two distinct microscopic estimates:
+a complete electric coercive form at the stated outer cut, and an exact
+density-force comparison in the original marked two-arc norm. Their
+placements are stated separately in the proofs. The original integrated
+negative Ward numerator remains open; no score change is requested.
+
+### Full-density electric form at the original outer cut
+
+[Complete electric outer-cut coercivity](complete_electric_outer_cut_coercivity.md)
+uses the original canonical factor `F_kappa=L L^dagger` and all four
+electric spinor outputs. At `m=-1/2`, the squared norm of the complete
+electric differential middle is at least
+
+```text
+(1/13) sum_(x,i,a) ||D_i^a(x) psi||^2 - 2^96 N^3 ||psi||^2.
+```
+
+The creator derivative, the full variable CAR metric, every cubic
+connection term and the physical Gauss constraint are retained. The
+connection sum has squared norm at most `2^47 N^3`; it is bounded by
+graded anticommutation and summable spatial localization, with no field
+truncation in the claimed operator. The complete current normalization
+and uncertainty theorem then give the lower bound
+
+```text
+[(27/416) (1-epsilon)^2/epsilon - 2^96] N^3
+```
+
+in normalized propagated-column units, at exactly the original outer
+cut. When `epsilon/(1-epsilon)^2 <= 27/(13*2^102)`, the complete electric
+middle controls at least `1/26` of the full derivative form. This is an
+explicit eventual-tail assertion, not a verified finite-prefix sign.
+It applies to the full four-reader plane after the same unitary frame
+change of transfer and sources. It does not identify this additional
+outer-cut operator with the original electric mark inside its two arcs.
+
+- [Exact verifier](verify_complete_electric_outer_cut_coercivity.py)
+  and [409-check receipt](complete_electric_outer_cut_coercivity_checks.json).
+- [Immutable sources](complete_electric_outer_cut_coercivity_sources.json).
+- [Distinct internal AI review](complete_electric_outer_cut_coercivity_independent_review.md)
+  and [review receipt](complete_electric_outer_cut_coercivity_independent_review_receipt.json).
+- [Independent original-spin implementation](review_verify_complete_electric_outer_cut.py)
+  and [91-check output](garding_independent_gamma_checks.json).
+
+### Complete density force in the same original thermal arcs
+
+[Complete-density transfer identities](complete_density_transfer_identity.md)
+combine the derivative of the spatial Wilson density and the derivative
+of the full Majorana density before estimation. With the original
+`M_g=(v F_kappa)^(1/2)`, the exact ordered identity is
+
+```text
+[M_g^(-1) D M_g + M_g D M_g^(-1), T]
+  = {M_g^(-1) [D(v F_kappa)] M_g^(-1), T}.
+```
+
+The complete coherent row has a mass-shifted version. After the full
+physical color/direction contraction, its two spectral multipliers have
+absolute values at most `1` for the electric column and `1/(1+m)` for
+the rooted spatial Wilson/pairing column. Thus the complete density-force
+column norm is at most the electric column norm plus `2` times the
+complete spatial-column norm at `m=-1/2`. The bound retains both original
+thermal arcs. It also holds in the actual positive reader weight
+`G_+ I + (partial_0^c c_1) gamma_0`, whenever the original slopes make
+that weight positive. The complete four-spin basis conversion is explicit.
+
+The proof gives the exact neighboring-clock electric heavy residual,
+retaining every `W_s` and `A_can` term, its original derivative root and
+the two distinct creator/annihilator orders. It does not identify the
+one-slice density force with the entire four-dimensional Ward force.
+The full magnetic residual, the spatial-column estimate and the actual
+slope condition `G_+ > |partial_0^c c_1|` remain necessary open inputs
+to the unchanged reader-weighted sign criterion.
+
+- [Exact verifier](verify_complete_density_transfer_identity.py),
+  [3,144-check receipt](complete_density_transfer_receipt.json), and
+  [eight immutable source pins](complete_density_transfer_sources.json).
+- The proof's replay section includes a portable GitHub-blob retrieval
+  recipe and an explicit `--source-cache` argument. The finite
+  differential-algebra fixture has dimension `192`, with all `64` Fock
+  states, and is explicitly distinguished from the physical gauge law.
+- [Distinct internal AI review](complete_density_transfer_identity_review.md),
+  [review receipt](complete_density_transfer_identity_review_receipt.json),
+  and [independent replay](complete_density_transfer_independent_replay.json).
+
+The [publication validation](complete_density_publication_validation.json)
+binds the exact submitted bytes, author and reviewer replays, preserved
+parent files and the generated research index.
+
+Human operator: Li Botao. OpenAI ChatGPT, GPT-6 Astra Pro:
+`november_relative_bridge` authored the full electric form;
+`uniform_lower_face` independently reviewed it. `actual_signed_face`
+authored the density identities, with substantive contributions from
+the coordinator and `uniform_lower_face`; `november_relative_bridge`
+independently reviewed that packet. These are internal AI reviews,
+not external human refereeing or formal kernel verification.
+
+The two author verifiers execute **409 + 3,144 = 3,553** exact assertions;
+repeated executions are not counted as new checks. The separate native
+spin implementation executes **91** additional checks. Analytic domain,
+localization and all-volume arguments remain in the written proofs.
+
+**Map 1.5.0 remains at Wilson `1012/25 = 40.48`.** The unchanged
+`B08.3.3` target is the full original signed, gauge-integrated numerator
+`P_N(-1/2,4 log N)<0` for every prescribed cutoff. Neither new theorem
+asserts that sign, admissible physical tuning, or a score increment.
