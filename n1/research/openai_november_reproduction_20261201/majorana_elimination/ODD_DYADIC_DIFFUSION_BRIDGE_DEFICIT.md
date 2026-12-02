@@ -1,0 +1,9 @@
+# Mesoscopic bridge deficit from a single-slice plaquette moment
+
+For the p_s²-weighted pair of independent diffusion bridges from a to x, reverse the second and concatenate. The exact resulting law is the continuous-time torus random-walk return bridge of length 2s from a to a; its normalization is p_2s(a,a). Assume the positive physical single-slice gauge marginal satisfies sup_p E(1−tr(U_p)/2)≤C/β with the auxiliary walk independent. Then for 1≤s≤N²,
+
+    E_phys D_s ≤ C' (1+s)² log²(2+s)/β + C's/N².
+
+Indeed each half-bridge is absolutely continuous with respect to unrestricted walk on that half with density ≤C by the standard periodic heat-kernel ratio p_s(X_s,a)/p_2s(a,a); time reversal treats the second. By the maximal inequality, the chance either lifted half travels distance N/4 is O(s/N²), where we use only the bounded adjoint defect.
+
+For nonwinding paired halves the lifts have the same endpoint. For an L-step unrestricted lift, build coordinate chords on the balanced dyadic tree of increments. At a merge, reordering the two child chord words and canceling backtracking takes at most |increment_1|₁ |increment_2|₁ plaquettes. Its L² norm is O(h) for child lengths ≤h from independent increments and second moments. Each tree level has O(L/h) terms, yielding area L² norm O(L log(2+L)) by the triangle inequality. Poisson jump-count averaging gives O((1+s)log(2+s)), and the parent chords for the two halves cancel. The group telescoping bound for a filling of area A gives adjoint deficit at most C A times the sum of squared fundamental plaquette deviations; taking the given moment costs C A²/β with no gauge independence assumption. This proves the estimate. It is mesoscopic, useful when s log(2+s)=o(√β); it proves neither the assumed physical plaquette moment nor macroscopic CAR or native fermion transfer.

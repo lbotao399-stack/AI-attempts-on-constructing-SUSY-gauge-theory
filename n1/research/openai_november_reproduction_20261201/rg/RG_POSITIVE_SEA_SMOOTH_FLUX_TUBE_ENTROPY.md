@@ -1,0 +1,9 @@
+# Native entropy bound for the smooth flux holdout
+
+On the positive-mass Wilson sea, conditional on the exterior of one link, the law has density p(u) exp[κ cos θ]/Z with respect to Haar on SU(2); p is the full restricted positive Pfaffian polynomial of fixed degree and κ≤Cβ. Let r=(1+κ)^−1/2 and M be the cap maximum of p at radius r about the gauge staple maximizer. Fixed-degree scaled polynomial norm equivalence gives Z≥c_D e^κ r³ M. Along any geodesic from the maximizer of the staple weight, polynomial growth from that cap gives p(u)≤C_D M (1+θ/r)^(2D) (use interpolation in exp(iθ) at fixed spaced nodes within the cap). Multiplication by the Gaussian upper e^κ exp(−c θ²/r²) for κ≥1 gives
+
+    sup_u dμ_d(u|exterior)/dHaar ≤ C_D(1+β)^(3/2)
+
+uniformly in the exterior; small κ is covered by fixed compact-radius norm equivalence. Haar probability of an SU(2) ball of radius d is O(d³). For any edge-disjoint collection ℘, require each plaquette holonomy in a preassigned radius Cd ball, or just require angle O(d) in a ball about identity. Hold all other links fixed and integrate one chosen edge per plaquette: the other plaquette events are outside that edge, so iteration gives probability ≤[C (1+β)^(3/2) d³]^|℘|. At d≈1/β this is exp[−(3/2+o(1))|℘| logβ]. A deterministic smooth-flux tube on a positive-density plaquette set is therefore rare under the actual positive sea, with the complete Pfaffian retained. This does not count rough microscopic Gaussian-scale fields carrying a coherent blocked flux, nor bound moments reweighted into the signed negative-mass law.
+
+If at least ηV plaquettes have small adjoint angle, a conflict graph of uniformly bounded degree supplies cηV edge-disjoint such plaquettes. Union over their selections costs at most 2^(6V), giving exp[−c_η V logβ+O(V)] at d≈1/β, including both SU(2) center neighborhoods. No union over gauge orientations is needed.
