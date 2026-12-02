@@ -1,7 +1,7 @@
 """Exact clipped determinants, skew Wick weights and conjugate-pair factors."""
 from fractions import Fraction
 from itertools import combinations, product
-from math import prod
+from math import comb, prod
 
 import sympy as sp
 
@@ -47,6 +47,29 @@ def skew_pairs():
     return tested
 
 
+def fixed_pole_filter():
+    y, z, t = sp.symbols('y z t')
+    tests = 0
+    for k in (1, 2, 4, 8):
+        n = 2*k+1
+        majority = sum(comb(n, j)*y**j*(1-y)**(n-j) for j in range(k+1, n+1))
+        coefficients = [sp.Rational(n, i+1) if i >= k else 0 for i in range(n)]
+        assert all(0 <= a <= 2 for a in coefficients)
+        # de Casteljau in the Bernstein basis, including both endpoints.
+        for _ in range(n-1):
+            coefficients = [sp.expand((1-y)*a+y*b) for a,b in zip(coefficients, coefficients[1:])]
+        assert sp.expand(majority-y*coefficients[0]) == 0
+        assert sp.expand(majority+majority.subs(y, 1-y)-1) == 0
+        numerator = sum(comb(n, j)*z**(2*j-1)*t**(2*(n-j)) for j in range(k+1,n+1))
+        assert sp.cancel(majority.subs(y, z*z/(z*z+t*t))/z-numerator/(z*z+t*t)**n) == 0
+        assert numerator.subs(z,0) == 0 and sp.expand(numerator.subs(z,-z)+numerator) == 0
+        for v in (sp.Rational(4,5), sp.Rational(9,10), sp.Rational(99,100), sp.S.One):
+            error = 1-majority.subs(y,v)
+            assert 0 <= error and error**2 <= (4*v*(1-v))**n <= sp.Rational(4,5)**(2*n)
+            tests += 1
+    return tests
+
+
 def charge_conversion():
     # A nonnormal real skew-congruence fixture for the original charge end.
     charge = sp.Matrix([[0,1,0,0],[-1,0,0,0],[0,0,0,1],[0,0,-1,0]])
@@ -66,4 +89,5 @@ if __name__ == '__main__':
     paired_factors()
     count = skew_pairs()
     charge_conversion()
-    print(f'{count} marked pair tests, six root factorizations and six charge conversions passed.')
+    fixed = fixed_pole_filter()
+    print(f'{count} marked pair tests, six root factorizations and six charge conversions and {fixed} fixed-pole error tests passed.')
