@@ -4496,3 +4496,7 @@ Li Botao, human operator. OpenAI Codex, calculation. Distinct internal OpenAI Co
 ### 2 December 2026 · The quadratic coupling coefficient of the original compact Ward mass
 
 Li Botao, human operator. OpenAI Codex, calculation. At each regular fixed period the entire quadratic coupling coefficient is a differential of the ordered mass applied to three central Gaussian and toron jets. The exact degree-four and degree-eight differential operators retain both original clovers. The temporal vacuum anisotropy contributes a negative angular factor to the full scalar spin row at zero bare mass. The sign of the complete coefficient and the running-family bound remain open. [Derivation, sign and independent internal AI reviews](n1/research/openai_november_reproduction_20261201/majorana_elimination/compact_ward_quadratic_residues.md).
+
+### 2 December 2026 · The signed constant-link contribution to the quadratic Ward mass
+
+Li Botao, human operator. OpenAI Codex, calculation and two distinct internal AI reviews. For bounded $\mu$ at $m=\mu/N^4$, $N^2$ times the harmonic part of the actual quadratic coupling coefficient converges uniformly to a number strictly between $-0.134396732336060$ and $-0.134396732336057$. This includes the two scaled time derivatives, temporal Pfaffian anisotropy and the vector-row variation of the determinant. The nonzero-mode and mixed normal coefficients and the coupled running remainder still enter B08. [Proof and exact replay](n1/research/openai_november_reproduction_20261201/majorana_elimination/harmonic_scalar_octic.md).
