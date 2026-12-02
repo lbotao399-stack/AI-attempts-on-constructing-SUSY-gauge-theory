@@ -1,0 +1,89 @@
+{
+  "schema": "independent-review-receipt-v1",
+  "reviewer": "ChatGPT GPT-6 Astra Pro /root/november_relative_bridge",
+  "author": "/root/uniform_lower_face",
+  "disposition": "ACCEPT within complete temporally projected flat Gaussian normal-theory scope",
+  "review_path": "science-next/november_relative_bridge/review/temporal_projected_flat_toron_negative_cone_review.md",
+  "review_sha256": "94b7bee5d48bde6578b0acefdc87e94a5f65eda69823400606a53c53e954bf0c",
+  "reviewed_artifacts": [
+    {
+      "path": "science-next/uniform_lower_face/temporal_projected_flat_toron_negative_cone.md",
+      "sha256": "46ac8098a14cc968bf3e0331408963fb7ceea29ec596ebb45f1d24b88ba9d6bc",
+      "bytes": 27654
+    },
+    {
+      "path": "science-next/uniform_lower_face/verify_toron_positive_complement.py",
+      "sha256": "d89c4380cc085187a5169fdb1811ed72c94550076c682c4a4dac14986731a22b",
+      "bytes": 7959
+    },
+    {
+      "path": "science-next/uniform_lower_face/toron_positive_complement_receipt.json",
+      "sha256": "467a612389e419649fd94560125deb3b6b80c7563739000011b378f1938ac6a8",
+      "bytes": 6293
+    },
+    {
+      "path": "science-next/uniform_lower_face/toron_source_pin_manifest.json",
+      "sha256": "133eae7eae7f34e01f50e70a2015e61095012bbd00db5d1da82f2fb2d556b3cc",
+      "bytes": 3958
+    },
+    {
+      "path": "science-next/uniform_lower_face/toron_artifact_hash_receipt.json",
+      "sha256": "4d0b8130f527fde5ba94726ed1d3301581cb849c0742a1f9205f0197c677c498",
+      "bytes": 1169
+    }
+  ],
+  "fresh_remote_source_count": 5,
+  "fresh_remote_utf8_content_equals_local_bytes": true,
+  "source_sha256_and_git_blob_checks": true,
+  "independent_replay": {
+    "command": "python science-next/uniform_lower_face/verify_toron_positive_complement.py",
+    "path": "science-next/november_relative_bridge/review/toron_independent_replay.json",
+    "sha256": "066e5904d75b232edf00d668592101c08f786e275b7bb350483a74df4f2756e1",
+    "matches_author_receipt_except_elapsed_seconds": true,
+    "periods": [
+      36,
+      39,
+      42,
+      45,
+      48,
+      51,
+      54,
+      57,
+      60,
+      63,
+      66,
+      69,
+      72,
+      75,
+      78,
+      81,
+      84,
+      87,
+      90,
+      93
+    ],
+    "full_spatial_modes": 6524820,
+    "symmetric_cells": 156230,
+    "exact_scalar_checks": 13,
+    "largest_endpoint": "67374051815942094181927948040013970692483/89202980794122492566142873090593446023921664",
+    "largest_endpoint_period": 36,
+    "every_complement_strictly_below_one_twentieth": true,
+    "sampled_holonomies": false,
+    "temporal_quadrature": false
+  },
+  "independent_symbolic_identities_checked": [
+    "Forward-forward and reverse-reverse Laurent reflection",
+    "Crossed-arc Laurent reflection",
+    "Exact real same-direction minus opposite-direction identity (19)",
+    "Complete clover weighted-variance identity",
+    "2A(A-cosh E_f)=w^2-w+sum y_i^2-3/4",
+    "2A(cosh E_f-cosh omega)=1/4-w^2-sum y_i^2"
+  ],
+  "author_clarifications_accepted": [
+    "Common positive spatial mixture uses probability normalization; raw P otherwise scales by total mass squared.",
+    "All-period central accumulation follows from Section 8 closed bounds, with no finite central Gaussian integral assigned."
+  ],
+  "remaining_scope_boundary": "No comparison to unrestricted nonlinear signed source integrals on the common coupling family.",
+  "b08_3_3_closed": false,
+  "score_change_claimed": false
+}

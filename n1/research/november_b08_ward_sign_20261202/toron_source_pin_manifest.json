@@ -1,0 +1,61 @@
+{
+  "schema": "source-pin-manifest-v1",
+  "scope": "Exact donor inputs of the temporally projected flat-toron Gaussian negative cone; no interacting sign or score claim.",
+  "sources": [
+    {
+      "local_cache": "inputs/holonomy_ward_response.md",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "30ef9cafee079b2ccc0cee05feab63dc65b0faeb",
+      "path": "n1/research/openai_november_reproduction_20261201/majorana_elimination/holonomy_ward_response.md",
+      "git_blob_sha1": "baafd1f50125f471e0d3fec0c660d4e91d236751",
+      "sha256": "d95e9fbfe43d4404cedc17d41cd0bc4aab20795203d5b8c832496d0047daafaa",
+      "bytes": 8726,
+      "blob_readback_exact": true,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/30ef9cafee079b2ccc0cee05feab63dc65b0faeb/n1/research/openai_november_reproduction_20261201/majorana_elimination/holonomy_ward_response.md"
+    },
+    {
+      "local_cache": "inputs/holonomy_ward_rows.cpp",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "30ef9cafee079b2ccc0cee05feab63dc65b0faeb",
+      "path": "n1/research/openai_november_reproduction_20261201/majorana_elimination/holonomy_ward_rows.cpp",
+      "git_blob_sha1": "8dcc9c3ecffc64db721528822dbaedc1573cffa9",
+      "sha256": "4676957312e8d934d1a30cd323136c8c7056e9c4afb12c5f62f66a39691b2888",
+      "bytes": 5937,
+      "blob_readback_exact": true,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/30ef9cafee079b2ccc0cee05feab63dc65b0faeb/n1/research/openai_november_reproduction_20261201/majorana_elimination/holonomy_ward_rows.cpp"
+    },
+    {
+      "local_cache": "inputs/flat_holonomy_finite_part.md",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "30ef9cafee079b2ccc0cee05feab63dc65b0faeb",
+      "path": "n1/research/stage45_ordered_physical_ward_20261128/flat_holonomy_finite_part.md",
+      "git_blob_sha1": "55464c02b7d48d06a978a21a3c6223683e9952aa",
+      "sha256": "68fc7cbcc930a2eb9758d0e09f18010d8ecf89a61142e5061cba0d42c09d4138",
+      "bytes": 21834,
+      "blob_readback_exact": true,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/30ef9cafee079b2ccc0cee05feab63dc65b0faeb/n1/research/stage45_ordered_physical_ward_20261128/flat_holonomy_finite_part.md"
+    },
+    {
+      "local_cache": "inputs/compact_negative_thermal.md",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2c176c5f0366f673052eabea30a6cc0397d39f59",
+      "path": "n1/research/november_b08_ward_sign_20261202/compact_negative_thermal.md",
+      "git_blob_sha1": "7794a022b4b022d4f998f6ee786688b4a75147b1",
+      "sha256": "ec0c0039bd0e3fbf898e9deb2a6d14f9a11a39d2e866940a50d2375512ce754d",
+      "bytes": 12789,
+      "blob_readback_exact": true,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2c176c5f0366f673052eabea30a6cc0397d39f59/n1/research/november_b08_ward_sign_20261202/compact_negative_thermal.md"
+    },
+    {
+      "local_cache": "inputs/wide_negative_thermal_comparator.md",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2c176c5f0366f673052eabea30a6cc0397d39f59",
+      "path": "n1/research/november_b08_ward_sign_20261202/wide_negative_thermal_comparator.md",
+      "git_blob_sha1": "d3b501ffe24df72c76380287197ef331438d0868",
+      "sha256": "d819381dca302850cd6ef1d2f97dd27f31a671e8be3d3b2819e91fe7ff8a6fe6",
+      "bytes": 19015,
+      "blob_readback_exact": true,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2c176c5f0366f673052eabea30a6cc0397d39f59/n1/research/november_b08_ward_sign_20261202/wide_negative_thermal_comparator.md"
+    }
+  ]
+}

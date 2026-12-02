@@ -1,0 +1,188 @@
+{
+  "claim": "Positive-x complement below (1/20) N^-4 2^(-N/3) for both folded L rows, every spatial holonomy",
+  "arithmetic": "integer dyadic outward intervals",
+  "precision_bits": 160,
+  "periods": [
+    {
+      "N": 36,
+      "symmetric_boxes": 1330,
+      "nonzero_upper_boxes": 1251,
+      "full_spatial_modes": 46656,
+      "upper_bound": "67374051815942094181927948040013970692483/89202980794122492566142873090593446023921664",
+      "strictly_below_1_over_20": true
+    },
+    {
+      "N": 39,
+      "symmetric_boxes": 1540,
+      "nonzero_upper_boxes": 1439,
+      "full_spatial_modes": 59319,
+      "upper_bound": "15680125187762825512222489424617107256071/89202980794122492566142873090593446023921664",
+      "strictly_below_1_over_20": true
+    },
+    {
+      "N": 42,
+      "symmetric_boxes": 2024,
+      "nonzero_upper_boxes": 1903,
+      "full_spatial_modes": 74088,
+      "upper_bound": "228832874106890070003434814531200343735/5575186299632655785383929568162090376495104",
+      "strictly_below_1_over_20": true
+    },
+    {
+      "N": 45,
+      "symmetric_boxes": 2300,
+      "nonzero_upper_boxes": 2152,
+      "full_spatial_modes": 91125,
+      "upper_bound": "213892093799200175315183403879571310565/22300745198530623141535718272648361505980416",
+      "strictly_below_1_over_20": true
+    },
+    {
+      "N": 48,
+      "symmetric_boxes": 2925,
+      "nonzero_upper_boxes": 2750,
+      "full_spatial_modes": 110592,
+      "upper_bound": "1539330858812714533283299891917679221/696898287454081973172991196020261297061888",
+      "strictly_below_1_over_20": true
+    },
+    {
+      "N": 51,
+      "symmetric_boxes": 3276,
+      "nonzero_upper_boxes": 3067,
+      "full_spatial_modes": 132651,
+      "upper_bound": "2893871046699983330909810762299300443/5575186299632655785383929568162090376495104",
+      "strictly_below_1_over_20": true
+    },
+    {
+      "N": 54,
+      "symmetric_boxes": 4060,
+      "nonzero_upper_boxes": 3818,
+      "full_spatial_modes": 157464,
+      "upper_bound": "170236068550145796257735013603923985/1393796574908163946345982392040522594123776",
+      "strictly_below_1_over_20": true
+    },
+    {
+      "N": 57,
+      "symmetric_boxes": 4495,
+      "nonzero_upper_boxes": 4215,
+      "full_spatial_modes": 185193,
+      "upper_bound": "4911271323890171085024204519024975/174224571863520493293247799005065324265472",
+      "strictly_below_1_over_20": true
+    },
+    {
+      "N": 60,
+      "symmetric_boxes": 5456,
+      "nonzero_upper_boxes": 5130,
+      "full_spatial_modes": 216000,
+      "upper_bound": "72083937286665191819227146227925/10889035741470030830827987437816582766592",
+      "strictly_below_1_over_20": true
+    },
+    {
+      "N": 63,
+      "symmetric_boxes": 5984,
+      "nonzero_upper_boxes": 5607,
+      "full_spatial_modes": 250047,
+      "upper_bound": "273240471769027614672506345842623/174224571863520493293247799005065324265472",
+      "strictly_below_1_over_20": true
+    },
+    {
+      "N": 66,
+      "symmetric_boxes": 7140,
+      "nonzero_upper_boxes": 6717,
+      "full_spatial_modes": 287496,
+      "upper_bound": "63944775307096515612367630629267/174224571863520493293247799005065324265472",
+      "strictly_below_1_over_20": true
+    },
+    {
+      "N": 69,
+      "symmetric_boxes": 7770,
+      "nonzero_upper_boxes": 7288,
+      "full_spatial_modes": 328509,
+      "upper_bound": "468809632875909724350641413629/5444517870735015415413993718908291383296",
+      "strictly_below_1_over_20": true
+    },
+    {
+      "N": 72,
+      "symmetric_boxes": 9139,
+      "nonzero_upper_boxes": 8593,
+      "full_spatial_modes": 373248,
+      "upper_bound": "223728675416751710428485377967/10889035741470030830827987437816582766592",
+      "strictly_below_1_over_20": true
+    },
+    {
+      "N": 75,
+      "symmetric_boxes": 9880,
+      "nonzero_upper_boxes": 9264,
+      "full_spatial_modes": 421875,
+      "upper_bound": "26354254425825576170821581975/5444517870735015415413993718908291383296",
+      "strictly_below_1_over_20": true
+    },
+    {
+      "N": 78,
+      "symmetric_boxes": 11480,
+      "nonzero_upper_boxes": 10796,
+      "full_spatial_modes": 474552,
+      "upper_bound": "6179938137919962159478013409/5444517870735015415413993718908291383296",
+      "strictly_below_1_over_20": true
+    },
+    {
+      "N": 81,
+      "symmetric_boxes": 12341,
+      "nonzero_upper_boxes": 11574,
+      "full_spatial_modes": 531441,
+      "upper_bound": "738113398802064258352653915/2722258935367507707706996859454145691648",
+      "strictly_below_1_over_20": true
+    },
+    {
+      "N": 84,
+      "symmetric_boxes": 14190,
+      "nonzero_upper_boxes": 13339,
+      "full_spatial_modes": 592704,
+      "upper_bound": "43999855016406878856995763/680564733841876926926749214863536422912",
+      "strictly_below_1_over_20": true
+    },
+    {
+      "N": 87,
+      "symmetric_boxes": 15180,
+      "nonzero_upper_boxes": 14243,
+      "full_spatial_modes": 658503,
+      "upper_bound": "641845493367911224374987/42535295865117307932921825928971026432",
+      "strictly_below_1_over_20": true
+    },
+    {
+      "N": 90,
+      "symmetric_boxes": 17296,
+      "nonzero_upper_boxes": 16259,
+      "full_spatial_modes": 729000,
+      "upper_bound": "1227410159505766299536625/340282366920938463463374607431768211456",
+      "strictly_below_1_over_20": true
+    },
+    {
+      "N": 93,
+      "symmetric_boxes": 18424,
+      "nonzero_upper_boxes": 17282,
+      "full_spatial_modes": 804357,
+      "upper_bound": "294629227081656086535705/340282366920938463463374607431768211456",
+      "strictly_below_1_over_20": true
+    }
+  ],
+  "period_count": 20,
+  "exact_scalar_checks": [
+    "analytic tail at N=96",
+    "low full coefficient lower",
+    "low full coefficient upper",
+    "electric coefficient error",
+    "low centered derivative upper",
+    "low centered derivative lower",
+    "neutral single-mode floor",
+    "N=4096 tail exponent",
+    "Frobenius cone",
+    "neutral negative floor after complement",
+    "all-period numerator margin",
+    "fractional shell budget",
+    "differentiated shell budget"
+  ],
+  "sampled_holonomies": false,
+  "temporal_quadrature": false,
+  "all_spatial_modes_retained": true,
+  "verifier_sha256": "d89c4380cc085187a5169fdb1811ed72c94550076c682c4a4dac14986731a22b",
+  "elapsed_seconds": 4.171
+}

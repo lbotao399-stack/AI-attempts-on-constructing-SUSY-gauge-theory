@@ -1,0 +1,161 @@
+{
+  "status": "PASS_prepublication",
+  "human_operator": "Li Botao",
+  "research_and_review": "ChatGPT GPT-6 Astra Pro; author uniform_lower_face, distinct reviewer november_relative_bridge",
+  "parent_commit": "7afea40e945d02113c0045ad58025cbc67d4ed1d",
+  "parent_tree": "412b5b992dbdd26af7e767b25983d6e5854b876a",
+  "parent_gauss_phase_remote_receipt": {
+    "sha256": "d059461184d1fff2a8fc97c7291e44d5cb4a082fe14be6198d18da014b58d29a",
+    "complete_tree_verified": true,
+    "exact_payload_readbacks": 15,
+    "new_files": 13,
+    "unchanged_parent_leaves": 2925,
+    "deletions": 0
+  },
+  "scope": "n1/research/november_b08_ward_sign_20261202/",
+  "new_files": 9,
+  "modified_parent_files": [
+    "n1/research/november_b08_ward_sign_20261202/README.md",
+    "n1/research/INDEX.md"
+  ],
+  "unchanged_parent_leaf_count": 2963,
+  "deletions": 0,
+  "parent_readme_preserved_as_exact_prefix": true,
+  "all_prior_science_and_concurrent_transport_files_preserved": true,
+  "concurrent_parent_preservation": {
+    "initial_plan_parent": "1c655dd33e706636ba69a33f079fec8a8835dadf",
+    "new_parent": "7afea40e945d02113c0045ad58025cbc67d4ed1d",
+    "new_parent_tree": "412b5b992dbdd26af7e767b25983d6e5854b876a",
+    "new_parent_readme_preserved_as_exact_prefix": true,
+    "preserved_halo_files": {
+      "n1/research/november_b08_ward_sign_20261202/current_normalized_heavy_halo/README.md": "de935f133b1487b964dd9cd3b3338dea3cb8b5f9",
+      "n1/research/november_b08_ward_sign_20261202/current_normalized_heavy_halo/canonical_and_spatial_independent_review.md": "34836bffed6bde60f000fa5e7b2a91e048b689ec",
+      "n1/research/november_b08_ward_sign_20261202/current_normalized_heavy_halo/connection/canonical_connection_execution_receipt.json": "27c9bb8e48e3e6acc116a6278cc5db69ac43eb9f",
+      "n1/research/november_b08_ward_sign_20261202/current_normalized_heavy_halo/connection/canonical_connection_source_manifest.json": "567412d2fd720ba965ddd90ae849895a1b25df55",
+      "n1/research/november_b08_ward_sign_20261202/current_normalized_heavy_halo/connection/canonical_electric_metric_connection.md": "8207ea7906e681cf9bbcdbfe8bc8905e7dcfcb7b",
+      "n1/research/november_b08_ward_sign_20261202/current_normalized_heavy_halo/connection/verify_canonical_electric_connection.py": "d58fb17277217ae460d8894f1ab1329b2dd4b23e",
+      "n1/research/november_b08_ward_sign_20261202/current_normalized_heavy_halo/connection/verify_temporal_cut_review.py": "626ccfe8fee42381f7047320e406951197fec043",
+      "n1/research/november_b08_ward_sign_20261202/current_normalized_heavy_halo/coordinator_review.md": "a9c43dcf273de4b80b548e41787c2a4d684f3e21",
+      "n1/research/november_b08_ward_sign_20261202/current_normalized_heavy_halo/geometry/current_spatial_halo.md": "a48be83f321cd66f2aaadc0e9e7e1bc5b2dfdd95",
+      "n1/research/november_b08_ward_sign_20261202/current_normalized_heavy_halo/geometry/current_spatial_halo_verification.json": "dbc2867b4480e1ae19eee68cf4d51e7f9fd4f3c9",
+      "n1/research/november_b08_ward_sign_20261202/current_normalized_heavy_halo/geometry/independent_spatial_replay.json": "0c16929f10e1ded1793b370307403ba86848c1fe",
+      "n1/research/november_b08_ward_sign_20261202/current_normalized_heavy_halo/geometry/source_manifest.json": "d33ba18a76415fdcd0ba1490a00f5f601e854633",
+      "n1/research/november_b08_ward_sign_20261202/current_normalized_heavy_halo/geometry/temporal_cut_comparison.md": "af66bb4dc2bd281e9ed87ce5e9a7ea149e3300cf",
+      "n1/research/november_b08_ward_sign_20261202/current_normalized_heavy_halo/geometry/temporal_cut_independent_review.md": "b0f6110ba06477a829d1740ce6a839200b9527ad",
+      "n1/research/november_b08_ward_sign_20261202/current_normalized_heavy_halo/geometry/verify_current_spatial_halo.py": "5888da37c942d883bcf8114cbe89b8dab253d022",
+      "n1/research/november_b08_ward_sign_20261202/current_normalized_heavy_halo/publication_stage_audit.json": "ef5ade6e13bc9768744d874672793484599865d0",
+      "n1/research/november_b08_ward_sign_20261202/current_normalized_heavy_halo/publication_stage_independent_review.md": "5db63cd93f8309d559a618d8bc09c57f6ba4b37b",
+      "n1/research/november_b08_ward_sign_20261202/current_normalized_heavy_halo/publication_validation.json": "b76acc320527d8f1adfa3dbadcd98b4ab4aa5ad9",
+      "n1/research/november_b08_ward_sign_20261202/current_normalized_heavy_halo/source_repair/complete_source_repair.md": "693e62db1e8414ab1bc90c1911e5c4d1d7485a8e",
+      "n1/research/november_b08_ward_sign_20261202/current_normalized_heavy_halo/source_repair/complete_source_repair_receipt.json": "b38bc6f3a5b0c623026611c5c214599928823a0d",
+      "n1/research/november_b08_ward_sign_20261202/current_normalized_heavy_halo/source_repair/immutable_sources.json": "352dfaab98f77774451c8aeb7b5cb03467416506",
+      "n1/research/november_b08_ward_sign_20261202/current_normalized_heavy_halo/source_repair/independent_review.md": "be71e0e04c54a0cce84c6a7cebfc28b947d984b4",
+      "n1/research/november_b08_ward_sign_20261202/current_normalized_heavy_halo/source_repair/smooth_repair_long_arc.md": "863d036485a0ce705d85b07fc5c3e479b3ef8a7c",
+      "n1/research/november_b08_ward_sign_20261202/current_normalized_heavy_halo/source_repair/source_repair_manifest.json": "2c8eeb8139cf8a502877d526c895c6504aab5ba1",
+      "n1/research/november_b08_ward_sign_20261202/current_normalized_heavy_halo/source_repair/verify_complete_source_repair.py": "c41c35b43026c5b3853a1d721d36a17bd9f76ca3"
+    },
+    "non_fast_forward_or_force_update_used": false
+  },
+  "theorem_scope": "Complete temporally projected flat Gaussian normal theory; central accumulation and compact completion distinguished",
+  "canonical_map": "1.5.0",
+  "canonical_wilson_score": "1012/25",
+  "new_accepted_credit": "0",
+  "new_original_ward_sign_claimed": false,
+  "exact_verification": {
+    "periods": [
+      36,
+      39,
+      42,
+      45,
+      48,
+      51,
+      54,
+      57,
+      60,
+      63,
+      66,
+      69,
+      72,
+      75,
+      78,
+      81,
+      84,
+      87,
+      90,
+      93
+    ],
+    "spatial_modes": 6524820,
+    "symmetric_cells": 156230,
+    "rational_scalar_checks": 13,
+    "additional_reviewer_symbolic_identities": 6,
+    "author_and_reviewer_mathematical_receipts_identical": true,
+    "ignored_runtime_only_field": "elapsed_seconds"
+  },
+  "index_validation": {
+    "original_generator_blob": "3dc443f5f6b4144233ad2d437675d297c85325bf",
+    "fixture_scope": "Exact paths and README headings with pinned archive metadata; placeholder scientific bodies are not evidence",
+    "baseline_identical": true,
+    "generated_check_passed": true,
+    "only_changed_row_before": "| [`n1/research/november_b08_ward_sign_20261202`](november_b08_ward_sign_20261202) | 129 | B08: physical-clock Ward localization and the remaining negative-face sign estimate |  |",
+    "only_changed_row_after": "| [`n1/research/november_b08_ward_sign_20261202`](november_b08_ward_sign_20261202) | 138 | B08: physical-clock Ward localization and the remaining negative-face sign estimate |  |"
+  },
+  "not_claimed": [
+    "Nonlinear common-family comparison",
+    "Original signed integrated negative Ward numerator",
+    "Finite value of the divergent central Gaussian vacuum integral",
+    "Hosted CI pass",
+    "Lean verification"
+  ],
+  "artifacts": {
+    "n1/research/INDEX.md": {
+      "bytes": 15573,
+      "git_blob": "d1cdcc673305ad7c52a7d3b928b38e08fddab343",
+      "sha256": "d03d1e539df59b6e56da5445760a3346d07070fdc6eb9c4349b016a2aa4aa10a"
+    },
+    "n1/research/november_b08_ward_sign_20261202/README.md": {
+      "bytes": 46733,
+      "git_blob": "c54f6b37eb02d4e51ea571ff8ede7a5fccfe4cfa",
+      "sha256": "242f16717a2f0389a0b3603e65c4b06e06bb51875e5f327fe0b6ae692618fdb3"
+    },
+    "n1/research/november_b08_ward_sign_20261202/temporal_projected_flat_toron_negative_cone.md": {
+      "bytes": 27654,
+      "git_blob": "5222e0a5f1cfa026d2a45dc303aa5cb5aab11f58",
+      "sha256": "46ac8098a14cc968bf3e0331408963fb7ceea29ec596ebb45f1d24b88ba9d6bc"
+    },
+    "n1/research/november_b08_ward_sign_20261202/temporal_projected_flat_toron_negative_cone_review.md": {
+      "bytes": 12795,
+      "git_blob": "7d6e24be0baa142c2c20b67b95676e85b210b80b",
+      "sha256": "94b7bee5d48bde6578b0acefdc87e94a5f65eda69823400606a53c53e954bf0c"
+    },
+    "n1/research/november_b08_ward_sign_20261202/temporal_projected_flat_toron_negative_cone_review_receipt.json": {
+      "bytes": 3434,
+      "git_blob": "ec1523f8565963459e701a09bae1bd2e774b43a1",
+      "sha256": "7f278761392e745b77168a5e55e5e74b28e41f2d2628daf893d517739e4fb3df"
+    },
+    "n1/research/november_b08_ward_sign_20261202/toron_artifact_hash_receipt.json": {
+      "bytes": 1169,
+      "git_blob": "005c1208a3d4f8864094f15fda6ef2ebb7555cd6",
+      "sha256": "4d0b8130f527fde5ba94726ed1d3301581cb849c0742a1f9205f0197c677c498"
+    },
+    "n1/research/november_b08_ward_sign_20261202/toron_independent_replay.json": {
+      "bytes": 6294,
+      "git_blob": "648c36d5037ca40270532def3104be8628c41ee2",
+      "sha256": "066e5904d75b232edf00d668592101c08f786e275b7bb350483a74df4f2756e1"
+    },
+    "n1/research/november_b08_ward_sign_20261202/toron_positive_complement_receipt.json": {
+      "bytes": 6293,
+      "git_blob": "5f52351b91a997661e9167a8ad339c92a2c804d6",
+      "sha256": "467a612389e419649fd94560125deb3b6b80c7563739000011b378f1938ac6a8"
+    },
+    "n1/research/november_b08_ward_sign_20261202/toron_source_pin_manifest.json": {
+      "bytes": 3958,
+      "git_blob": "5c317a4d7abd9d311c4a8486a7a4f8df8d853b09",
+      "sha256": "133eae7eae7f34e01f50e70a2015e61095012bbd00db5d1da82f2fb2d556b3cc"
+    },
+    "n1/research/november_b08_ward_sign_20261202/verify_toron_positive_complement.py": {
+      "bytes": 7959,
+      "git_blob": "3f37dde3c954f32af1d5f08fe477cabf198d80d6",
+      "sha256": "d89c4380cc085187a5169fdb1811ed72c94550076c682c4a4dac14986731a22b"
+    }
+  }
+}

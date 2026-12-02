@@ -1,0 +1,34 @@
+{
+  "schema": "artifact-hash-manifest-v1",
+  "status": "author-refrozen-after-independent-review-clarifications",
+  "excludes_self": true,
+  "artifacts": [
+    {
+      "path": "temporal_projected_flat_toron_negative_cone.md",
+      "bytes": 27654,
+      "sha256": "46ac8098a14cc968bf3e0331408963fb7ceea29ec596ebb45f1d24b88ba9d6bc"
+    },
+    {
+      "path": "verify_toron_positive_complement.py",
+      "bytes": 7959,
+      "sha256": "d89c4380cc085187a5169fdb1811ed72c94550076c682c4a4dac14986731a22b"
+    },
+    {
+      "path": "toron_positive_complement_receipt.json",
+      "bytes": 6293,
+      "sha256": "467a612389e419649fd94560125deb3b6b80c7563739000011b378f1938ac6a8"
+    },
+    {
+      "path": "toron_source_pin_manifest.json",
+      "bytes": 3958,
+      "sha256": "133eae7eae7f34e01f50e70a2015e61095012bbd00db5d1da82f2fb2d556b3cc"
+    }
+  ],
+  "source_pin_count": 5,
+  "runtime_receipt_verifier_hash_matches": true,
+  "score_change_claimed": false,
+  "clarifications": [
+    "Common spatial mixture normalized by total vacuum mass.",
+    "All-period central accumulation uses the closed Section 8 bounds; no finite central Gaussian integral is assigned."
+  ]
+}

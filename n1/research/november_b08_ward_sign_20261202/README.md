@@ -777,3 +777,91 @@ No finite-prefix Ward margin or interacting negative sign is proved.
 The score remains `1012/25 = 40.48`; all scientific criteria and scoring
 files are unchanged. Human operator: Li Botao. Contributors and distinct
 internal reviewers: OpenAI ChatGPT, GPT-6 Astra Pro, attributed per file.
+
+## Uniform negative cone after complete temporal holonomy projection
+
+2026-12-02, same Issue #150, task `cliff40-16`, branch and PR #292.
+Human operator: Li Botao. Derivation: ChatGPT GPT-6 Astra Pro,
+`/root/uniform_lower_face`; distinct mathematical review by
+`/root/november_relative_bridge`.
+
+The [projected flat-toron theorem](temporal_projected_flat_toron_negative_cone.md)
+extends the negative comparison from the central compact saddle to
+the entire noncentral spatial-toron Gaussian normal family. It uses
+the original common vacuum normalization and integrates the full
+temporal holonomy before multiplying the six original source rows.
+All spinor outputs, three colors, four-leaf clovers, spatial momenta,
+fermion vacuum factors and both photon/fermion thermal arcs remain.
+
+At `m=-1/2`, for every `3|N`, `N>=36`, in the donor's unchanged common
+comparison units, the complete projected rows satisfy
+
+```text
+p_+ > 0,  p_- > 0,
+P <= -(1/105) N^(-8) 2^(-2N/3),
+sigma_min([(partial p_+)/p_+, (partial Q_+)/p_+;
+           (partial p_-)/p_-, (partial Q_-)/p_-]) > 2^(-69).
+```
+
+For `N>=4096`, the normalized matrix has the stronger singular floor
+`1/4`. These bounds survive every common probability mixture of the
+spatial sectors. An unnormalized mixture scales all raw rows by its
+total weight and `P` by the square of that weight; it leaves the
+normalized derivative matrix unchanged.
+
+The proof first establishes nonnegative Laurent coefficients after
+the complete fermion-vacuum cancellation. Exact temporal projection
+also orders the same-direction and crossed-arc weights. These two
+facts preserve all three folded signs. Six unchanged neutral axial
+modes give the negative floor; the entire positive complement is
+bounded uniformly over continuous spatial twists. No pointwise
+temporal-holonomy positivity or fieldwise determinant is assumed.
+
+### Exact finite certificate and analytic tail
+
+The [outward-integer verifier](verify_toron_positive_complement.py)
+encloses all twenty periods `36,39,...,93` over complete spatial
+momentum cells. Its [author receipt](toron_positive_complement_receipt.json)
+and [independent replay](toron_independent_replay.json) cover
+**6,524,820 spatial modes, 156,230 symmetric cells and 13 exact scalar
+checks**. At `N=36`, the largest certified positive-complement budget,
+in `N^-4 2^(-N/3)` units, is less than `755290/10^9`, strictly below
+the permitted `1/20`. The analytic bound covers every `N>=96`.
+No sampled holonomy or numerical quadrature supplies a sign.
+
+Run from this directory with Python's standard library:
+
+```sh
+python -I -B verify_toron_positive_complement.py
+```
+
+The program prints the complete receipt. Its elapsed-time field is
+expected to differ between runs; all mathematical fields and exact
+endpoints agree in the two frozen executions. The
+[source manifest](toron_source_pin_manifest.json) contains five
+immutable source files, all freshly read back by the reviewer.
+The [artifact bindings](toron_artifact_hash_receipt.json),
+[independent mathematical review](temporal_projected_flat_toron_negative_cone_review.md)
+and [review receipt](temporal_projected_flat_toron_negative_cone_review_receipt.json)
+record the frozen theorem, normalization and central-limit clarifications.
+The reviewer additionally checked six symbolic identities independently.
+
+### Central sectors and the remaining actual sign
+
+At exactly central spatial holonomy the standalone temporal Gaussian
+vacuum integral diverges. The theorem controls its normalized
+accumulation rows without assigning that divergent integral a finite
+value. The original compact quartic central completion is a separate
+imported result, whose favorable zero-mode terms preserve the same
+cone. Finite-part subtraction is not treated as a positive mixture.
+
+This is a complete projected Gaussian supplier. The nonlinear error
+for the original signed gauge integral at `beta_N=4 log N` is still
+unbounded in the required relative matrix norm. The actual inequality
+`P_N(-1/2,4 log N)<0` therefore remains open. **No new gate or score
+credit is claimed: map 1.5.0 remains `1012/25 = 40.48`.**
+
+The [publication validation](toron_cone_publication_validation.json)
+records this bounded continuation over the already published Gauss/
+phase packet, the original index generator check and preservation of
+all earlier and concurrent scientific files.
