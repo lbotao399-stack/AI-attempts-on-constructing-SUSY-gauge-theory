@@ -284,3 +284,59 @@ PR #292. Earlier scientific files remain byte-identical. No numerical
 evaluation of the interacting integral or formal proof-assistant
 verification is claimed. The reviewed score remains
 \(1012/25=40.48\); no scoring change is requested.
+
+
+## Complete electric/magnetic source plane at negative mass
+
+The [source-plane coercivity theorem](negative_mass_source_plane_coercivity.md)
+now gives actual physical bounds for every complex scalar combination of the
+original complete electric and magnetic currents, uniformly for
+`-3/4 <= m <= 1/2592`, `beta >= 1`, and every admitted period. Coefficients may
+depend on the cutoff. The proof retains all four output spinors, every coherent
+source term and contact, the signed physical partition, and both thermal arcs.
+
+For a unit complex coefficient pair the complete short-time source norm obeys
+
+\[
+e^{-2400N^3}\beta^{-80N^3}
+\le \sum_a\|T_{\Phi_a}\|_2^2\le e^{200N^3}.
+\]
+
+Both closed inverse-transfer forms have the same upper bound. The propagated
+sum of the two logarithmic energy moments is at most
+
+\[
+\frac{16}{5}N^3(2640+80\log\beta).
+\]
+
+The electric lower bound comes from positivity of the original Wilson
+convolution and an explicit displaced-link Haar cap. Its cross term with the
+magnetic test cancels by the complete four-spinor trace and exact clover link
+support. These two tests prove strict positive definiteness of the full actual
+thermal source Gram. In the original signed partition units, its quadratic
+form on every unit complex coefficient pair is at least
+
+\[
+ e^{-2640N^4}\beta^{-80N^4}.
+\]
+
+This explicit finite-cutoff floor follows from complete spectral Jensen and
+the full kinematic bound on the physical two-step trace. They extend the kinetic, centered-score and plaquette
+bounds to that Gram, including its mixed forms, and make their constants vanish
+at `m=-1/2`, `beta=4 log N`.
+
+The [integration receipt](negative_mass_source_plane_integration_receipt.json)
+records the 702 exact assertions and their successful author, independent
+reviewer and integration replays. The separately attributed internal AI
+[mathematical review](negative_mass_source_plane_independent_review.md) and
+[source/scope review](negative_mass_source_plane_scope_review.md) bind the
+frozen proof, verifier, receipt and seven immutable sources.
+It also corrects the stale SHA-256 entry for `continuation_scope_review.md` in
+the earlier `continuation_integration_receipt.json`, identifying both original
+Git blobs and the correct final review hash.
+
+The bounds use the actual norm of each complete source combination. A uniform
+long-time Gram condition number, the differentiated-density and covariant
+difference rows, and their required operator placements still need estimates.
+The original negative Ward numerator at the prescribed coupling is not proved;
+this packet claims no additional scoring credit.

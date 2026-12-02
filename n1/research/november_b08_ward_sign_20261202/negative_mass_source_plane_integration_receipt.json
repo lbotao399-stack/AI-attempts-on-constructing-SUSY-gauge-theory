@@ -1,0 +1,163 @@
+{
+  "schema": 1,
+  "human_operator": "李博滔",
+  "integration_author": "ChatGPT GPT-6 Astra Pro /root",
+  "task": "cliff40-16 / original Wilson–Majorana B08.3 / Issue150",
+  "pull_request": 292,
+  "branch": "dot/november-b08-ward-sign-20261202",
+  "input_commit": "9a2f1dde337c2d8b9cfd75f07f4e14abcaa338ad",
+  "input_tree": "0807d9cd04d760936b61ca183e09223b00eff97a",
+  "main_instruction_pin": "3e6e980e15db69fdbd3c2ebe2d620229217efa3a",
+  "accepted_scope": [
+    "Complete complex scalar electric/magnetic current plane for -3/4 <= m <= 1/2592, beta >= 1, all N >= 36 divisible by three.",
+    "Both closed inverse-transfer forms and short-time coercivity exp(-2400 N^3) beta^(-80 N^3).",
+    "Actual signed-partition thermal Gram floor exp(-2640 N^4) beta^(-80 N^4), retaining all physical states and full original source marks.",
+    "Own-Gram kinetic, centered-score and plaquette positive forms, including mixed source directions."
+  ],
+  "contributions": {
+    "source_plane_proof": "ChatGPT GPT-6 Astra Pro /root/ward_mass",
+    "quantitative_physical_gram_floor": "ChatGPT GPT-6 Astra Pro /root",
+    "distinct_mathematical_review": "ChatGPT GPT-6 Astra Pro /root/acceptance_audit",
+    "distinct_source_and_scope_review": "ChatGPT GPT-6 Astra Pro /root/rg_supplier"
+  },
+  "artifact_hashes": {
+    "negative_mass_source_plane_coercivity.md": {
+      "bytes": 27843,
+      "sha256": "73bd160ff6cbde07ca7561f9e8b87f20bdcd1562a4aa72e9f2838c39b721cb78",
+      "git_blob_sha1": "2a8f3caa952f006a14ecb0e413dc485b4f856846"
+    },
+    "verify_negative_mass_source_plane_coercivity.py": {
+      "bytes": 35113,
+      "sha256": "8271e1cfa5308cd0b245b9fac51370eceeab2328751c04f0f1bf1fe56ee902d2",
+      "git_blob_sha1": "8d97717cc2ecf82f8ecc222b25b7574faa74967f"
+    },
+    "negative_mass_source_plane_sources.json": {
+      "bytes": 6214,
+      "sha256": "25e190a593f237c8eb41541b38729905b5a5c6aadd47ebd9ac333d344caa8d44",
+      "git_blob_sha1": "522f0e1f2668e253701aab601d96772c903b5d17"
+    },
+    "negative_mass_source_plane_receipt.json": {
+      "bytes": 1780,
+      "sha256": "3b3c4c424e5cb51a0845fac0698a984a2973b5a5f5934ce787df96409635a68b",
+      "git_blob_sha1": "67414f3dac355ec2ca4a5e0cfe3ba37ade3f6fcd"
+    },
+    "negative_mass_source_plane_independent_review.md": {
+      "bytes": 9272,
+      "sha256": "2bf712d54767f76091bfc9b98916fa3fc88dd375e1eb9658e29a724294c3b703",
+      "git_blob_sha1": "94ce91bab32ae50974d014c7789b4e7c2de90d92"
+    },
+    "negative_mass_source_plane_scope_review.md": {
+      "bytes": 13037,
+      "sha256": "c3df238a9daa1c7389de9e4e6abeb669a2fb9214b1347b46e206cf2be0fe2ebe",
+      "git_blob_sha1": "2b63648b7a8da5bdc7171201a6a6a18a84f383f4"
+    }
+  },
+  "verification": {
+    "command": "python3 -I -B n1/research/november_b08_ward_sign_20261202/verify_negative_mass_source_plane_coercivity.py --source-cache /workspace/scratch/5efe8a5d4b15/source-cache",
+    "working_directory": "susy-lattice",
+    "author_replay": "PASS",
+    "distinct_mathematical_reviewer_replay": "PASS",
+    "integration_replay": "PASS",
+    "distinct_exact_assertions": 702,
+    "complete_canonical_fixture_states": 64,
+    "spinor_outputs": 4,
+    "original_clover_leaves": 24,
+    "geometry_plaquettes": 2835,
+    "complex_coefficient_pairs": 6,
+    "immutable_sources": 7,
+    "all_declared_source_byte_lengths_git_blobs_sha256_verified": true,
+    "initial_integration_invocation_correction": {
+      "attempt": "same command with an unsupported --json flag",
+      "exit_code": 2,
+      "stage": "argument parser before mathematical checks",
+      "resolution": "removed unsupported flag; supported command passed all 702 assertions"
+    },
+    "unrestricted_physical_gauge_integral_evaluated": false,
+    "Lean_verified": false,
+    "repository_wide_build_performed": false
+  },
+  "prior_receipt_correction": {
+    "prior_receipt_path": "n1/research/november_b08_ward_sign_20261202/continuation_integration_receipt.json",
+    "prior_receipt_git_blob": "591e3c55e655375c729d42a681d2342a42a187ca",
+    "affected_field": "artifact_sha256.continuation_scope_review.md",
+    "recorded_stale_sha256": "1862523bf06a85bade9611b0fab2b553002c400b5fbe1b58f32d19d6e962d9b6",
+    "correct_final_review": {
+      "bytes": 12504,
+      "sha256": "737175a208d3aa8ff20ebe1bbd2e6fd7a54f15a60d0b941dc8834ad836b2b0da",
+      "git_blob_sha1": "eb159e38fba4814a7edffd0aad9326b8932cfa0b"
+    },
+    "reason": "The prior receipt retained the pre-final review hash. This receipt binds the actual published final review bytes.",
+    "historical_files_modified": false,
+    "other_prior_artifact_hashes_reverified": [
+      "complete_source_map_determinant.md",
+      "verify_complete_source_map_determinant.py",
+      "complete_source_map_sources.json",
+      "complete_source_map_receipt.json",
+      "complete_source_map_independent_review.md",
+      "near_flat_two_history_obstruction.md",
+      "verify_near_flat_two_history.py",
+      "near_flat_source_manifest.json",
+      "near_flat_two_history_receipt.json",
+      "near_flat_two_history_independent_review.md"
+    ]
+  },
+  "remaining_claims": [
+    "No cutoff-independent condition number or source-plane comparison to the full-current norm alone.",
+    "No field- or history-dependent coefficient extension.",
+    "Differentiated-density, cubic and transported-curvature source columns still require their exact placements and normalized comparisons.",
+    "No negative Ward numerator, determinant guard or compatible tuned trajectory is proved."
+  ],
+  "score_audit": {
+    "reviewed_scoring_pull_request": 262,
+    "reviewed_scoring_commit": "62730ff0206b84aa915a358827b7b88c0dc86755",
+    "assessment_blob": "e253fdda1645619f74d8a6841bd0f99ff0d7bf1a",
+    "reviewed_score_numerator": 1012,
+    "reviewed_score_denominator": 25,
+    "map_version": "1.5.0",
+    "new_points_claimed": 0,
+    "scoring_files_changed": false
+  },
+  "publication_gate": {
+    "only_existing_paths_allowed_to_change": [
+      "n1/research/november_b08_ward_sign_20261202/README.md",
+      "n1/research/INDEX.md"
+    ],
+    "new_files": [
+      "negative_mass_source_plane_coercivity.md",
+      "verify_negative_mass_source_plane_coercivity.py",
+      "negative_mass_source_plane_sources.json",
+      "negative_mass_source_plane_receipt.json",
+      "negative_mass_source_plane_independent_review.md",
+      "negative_mass_source_plane_scope_review.md",
+      "negative_mass_source_plane_integration_receipt.json"
+    ],
+    "deletions_permitted": false,
+    "force_push_permitted": false,
+    "all_other_parent_blob_hashes_must_match_before_ref_update": true
+  },
+  "index_validation": {
+    "scope": "index-only tree metadata mirror; not a full source checkout",
+    "input_commit": "9a2f1dde337c2d8b9cfd75f07f4e14abcaa338ad",
+    "tree_entries": 3224,
+    "baseline_index_sha256": "7a92e040493be4d437162d8f6226d437db00dbc4f18f5429586f0e309895bb1d",
+    "baseline_reproduced_exactly": true,
+    "updated_directory_count": 96,
+    "updated_packet_file_count": 56,
+    "updated_index_sha256": "9e398934ae247d0ba52114a05f4d772705e30f9807521f55df6606e7ef849b74",
+    "updated_generator_check_passed": true
+  },
+  "remote_scientific_tree_verification": {
+    "tree_sha": "32ec78463c9259adce9af265a73e11f902b85ce0",
+    "input_tree": "0807d9cd04d760936b61ca183e09223b00eff97a",
+    "tree_entries": 3231,
+    "new_blobs": 7,
+    "modified_existing_blobs": [
+      "n1/research/INDEX.md",
+      "n1/research/november_b08_ward_sign_20261202/README.md"
+    ],
+    "unchanged_parent_blobs": 2883,
+    "deletions": 0,
+    "all_reviewed_blob_hashes_match": true,
+    "receipt_only_finalization_follows": true
+  }
+}

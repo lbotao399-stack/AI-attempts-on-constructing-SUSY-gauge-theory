@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "task": "cliff40-16 / original B08.3 / Issue150",
+  "human_operator": "李博滔",
+  "author": "ChatGPT GPT-6 Astra Pro /root/ward_mass",
+  "scope": "Original signed Wilson–Majorana law; complete source-plane own-Gram energy supplier; no Ward sign, RG calibration, or score claim.",
+  "sources": [
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "7e9f165bab5eae628409d158ba6c9ec9f38cc2ce",
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/integrated/complete_current_short_time_lower_bound.md",
+      "git_blob_sha1": "4512df67272327851a26cf643faaedea4158a4e0",
+      "sha256": "31c10f08c89bc44994d7b432a8258701414461ebb832a3abc5acd49afec59153",
+      "bytes": 17496,
+      "role": "Complete canonical density and original two-step source; all-state filled-state test; exact cross cancellation, cap measure and full inverse smoothing.",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7e9f165bab5eae628409d158ba6c9ec9f38cc2ce/n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/integrated/complete_current_short_time_lower_bound.md"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "7e9f165bab5eae628409d158ba6c9ec9f38cc2ce",
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/acceptance/complete_unpadded_source_energy.md",
+      "git_blob_sha1": "47e722dad64937daeee5eb2ed31ab0a076bca24a",
+      "sha256": "246147a5bea717fa886a45459ff773294f9f99149630527218ff694c3575ed34",
+      "bytes": 5823,
+      "role": "Original two thermal arc exponents, inverse-form domains and normalization; the present proof supplies its own asymmetric complex-source interpolation.",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7e9f165bab5eae628409d158ba6c9ec9f38cc2ce/n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/acceptance/complete_unpadded_source_energy.md"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "7e9f165bab5eae628409d158ba6c9ec9f38cc2ce",
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/local_haar_current_transport.md",
+      "git_blob_sha1": "820f674de16035775130b823a60c11758a490cfb",
+      "sha256": "50105e8004662e81ce08fc589672b4caa4a6a631265adea99ba327c8f105c490",
+      "bytes": 18285,
+      "role": "Native one-link density comparison, total logarithmic kinetic inequality, all four fundamental half-conjugations and spatial covariance.",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7e9f165bab5eae628409d158ba6c9ec9f38cc2ce/n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/local_haar_current_transport.md"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "7e9f165bab5eae628409d158ba6c9ec9f38cc2ce",
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_20261128/normalization/actual_current_logarithmic_normalization.md",
+      "git_blob_sha1": "6ddfebdf8bf9503cf610cc08bca8af00546bdbca",
+      "sha256": "1fec807efe643cbd79644f564f2e6354aa1089f536d3b9082c19aa7e597f38cc",
+      "bytes": 22260,
+      "role": "Full canonical potential-centered normalization and source-placement boundaries.",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7e9f165bab5eae628409d158ba6c9ec9f38cc2ce/n1/research/cliff40_20261126/15/b08_complete_current_20261128/normalization/actual_current_logarithmic_normalization.md"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "7e9f165bab5eae628409d158ba6c9ec9f38cc2ce",
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/complete_adjoint_bilinear_and_score.md",
+      "git_blob_sha1": "3ed2f6fe864bbe0926cdd6a2c53373b87c7237e7",
+      "sha256": "9f023ec3fdf721876e3634f00f7443f1390bb7ff453d1df3f03530e75fce6b81",
+      "bytes": 21607,
+      "role": "Original coherent adjoint and centered one-link score; complete ordered residual columns remain unpaid.",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7e9f165bab5eae628409d158ba6c9ec9f38cc2ce/n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/complete_adjoint_bilinear_and_score.md"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "9a2f1dde337c2d8b9cfd75f07f4e14abcaa338ad",
+      "path": "n1/research/november_b08_ward_sign_20261202/negative_mass_actual_current_moments.md",
+      "git_blob_sha1": "d2f5ae701d9a543cf0525137374889a0ba318a21",
+      "sha256": "71c2ae46c96e708d7595d66c8ce3a7eb2b7d5eaccf724ad49bcfc77e57b7f9dc",
+      "bytes": 14587,
+      "role": "Actual negative-mass domain, complete density derivative budgets, physical transfer positivity and potential/kinetic moment comparison.",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9a2f1dde337c2d8b9cfd75f07f4e14abcaa338ad/n1/research/november_b08_ward_sign_20261202/negative_mass_actual_current_moments.md"
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "path": "proof/YM/Massive/Target/Calibration.lean",
+      "git_blob_sha1": "8302b0a7d1e41c3c48877bc86c54815501490b69",
+      "sha256": "847cf32f30bbff346e5a2209d9ec85651006b9247ced9f709e3795ffce2364d7",
+      "bytes": 10039,
+      "role": "Primary November source: SourceRead.TaperHol.test and Calibration.Transported require original marked/unmarked same-run density. This supplier does not assert those calibration laws or import a QCD flavor theorem.",
+      "url": "https://github.com/yang-mills-group/OpenAI-QCD-20261104/blob/53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7/proof/YM/Massive/Target/Calibration.lean"
+    }
+  ]
+}

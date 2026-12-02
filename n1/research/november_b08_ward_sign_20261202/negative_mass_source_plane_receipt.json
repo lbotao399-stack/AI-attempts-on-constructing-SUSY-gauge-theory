@@ -1,0 +1,41 @@
+{
+  "status": "PASS",
+  "claim": "Complete negative-mass electric/magnetic source-plane coercivity and own-Gram moment supplier",
+  "scope": "Exact algebra fixtures and rational budgets supporting the analytic proof; no interacting Ward sign or score increment",
+  "python": "3.12.16",
+  "sympy": "1.14.0",
+  "assertions": 702,
+  "groups": {
+    "immutable_primary_and_native_source_bytes": 8,
+    "all_spinors_and_separate_source_adjoints": 50,
+    "complete_canonical_density_and_source_rows": 245,
+    "complete_clover_and_outgoing_incoming_force": 96,
+    "positive_gradient_identity_and_exact_budgets": 63,
+    "full_outer_factors_and_complex_spectral_weights": 240
+  },
+  "details": {
+    "immutable_source_files": 7,
+    "primary_november_source": "https://github.com/yang-mills-group/OpenAI-QCD-20261104/blob/53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7/proof/YM/Massive/Target/Calibration.lean",
+    "spinor_outputs": 4,
+    "electric_directions": 3,
+    "magnetic_planes": 3,
+    "canonical_modes": 6,
+    "complete_fock_states": 64,
+    "nonzero_full_density_entries": 1866,
+    "nonzero_full_density_derivative_entries": 2047,
+    "complete_spatial_plaquettes_in_geometry_fixtures": 2835,
+    "complete_clover_leaves_checked": 24,
+    "complex_coefficient_pairs": 6,
+    "ordered_energy_values_per_fixture": 9,
+    "thermal_periods_checked": [
+      36,
+      39,
+      42,
+      96
+    ]
+  },
+  "proof_sha256": "73bd160ff6cbde07ca7561f9e8b87f20bdcd1562a4aa72e9f2838c39b721cb78",
+  "verifier_sha256": "8271e1cfa5308cd0b245b9fac51370eceeab2328751c04f0f1bf1fe56ee902d2",
+  "source_manifest_sha256": "25e190a593f237c8eb41541b38729905b5a5c6aadd47ebd9ac333d344caa8d44",
+  "command": "python3 -I -B verify_negative_mass_source_plane_coercivity.py --source-cache SOURCE_CACHE"
+}
