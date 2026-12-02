@@ -86,6 +86,8 @@ $$
 $$
 in the original undivided units, at each of the two negative masses. This compares the specified orbit measures; their transverse Haar neighborhoods carry additional measure factors.
 
+At either fixed negative mass, the [local logarithm estimate](ward_flux_vacuum_matching.md) further gives a raw signed numerator ratio tending to $-1/4$ after the full toron and center integrations.
+
 The same signs occur in restricted original Haar integrals. At fixed period take small neighborhoods of the gauge and translation orbits of the two representatives with the indicated nonsingular toron. The vacuum is strictly positive there. Gauge and translation averaging of each row is continuous and approaches its respective orbit value uniformly as the neighborhoods shrink. Invariant product-metric tubes have positive Haar measure. The normalized determinants thus retain their respective strict signs on sufficiently small tubes, with two independent integrations. The unrestricted measure still requires control of their weights and of the other fields.
 
 Distinct internal OpenAI Codex reviewer `scope_review` checked the charged gap, the original spin-trace normalization, the periodic source overlaps and the relative center-average bound, and derived both the limiting ratio from equal action and the trace-norm comparison of the unaveraged vacua. [Exact replay](check_ward_flux_orientation.py) checks the original Clifford traces, the finite temporal sums in both parities, the periodic corner links and the rational bounds.
