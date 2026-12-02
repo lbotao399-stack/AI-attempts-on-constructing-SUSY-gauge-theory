@@ -1,0 +1,15 @@
+# The heavy Ward numerator as an exact electric–magnetic clock contrast
+
+Use the [original coherent source identities and Eq. (23)](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e29f4c008f45ef84958ac43ecf7689e26127646a/n1/research/november_b08_ward_sign_20261202/gram_changed_source_20261202/residual_gram_ward_orientation.md) at \(m=-1/2,t=N/3\). Set \(Y=E,B\) for the complete electric and magnetic components, \(\chi=E+B\), \(D=L\chi\), where \(L=\partial_0^c\) is the self-adjoint ordered spectral multiplier of Eq. (20). It commutes with \(\gamma_0\). Write \(G=G_+(t), A=\partial_0^cc_1(t)\), and \(Q=GI+A\gamma_0\). The two derivative-squared terms cancel in Eq. (23); its remainder is \((3/4)\operatorname{Re}\langle L(E+B),Q\gamma_0(E-B)\rangle_t\). The two mixed terms cancel in the real part since \(LQ\gamma_0\) is self-adjoint. Equivalently, perform the cancellation on each ordered pair and then sum using the original derivative domains.
+
+Define \(C_2^Y(k)=\|Y\|_k^2\), \(C_1^Y(k)=\langle Y,\gamma_0Y\rangle_k\), \(\Delta C_j=C_j^E-C_j^B\), and \(\delta_tF=[F(t+1)-F(t-1)]/2\) with the original ordered centered-stencil convention. The weighted derivative identity at the two neighboring clocks gives
+\[
+ \frac{P_N(-1/2,4\log N)}{Z_N^2}=\frac12\left[G\,\delta_t\Delta C_1+A\,\delta_t\Delta C_2\right].
+\]
+This is a complete signed comparison based on differences of same-source spectral readouts. It does not require the full reader weight to be positive or an estimate of the electric–magnetic cross Gram. The original current readers \(G,A\) still contain their native interference. Every source row, thermal orientation and \(N^3Z_N\) normalization is unchanged.
+
+The diagonal cancellation also holds on the exact adverse band. Use \(\omega>0\) and the dominant orientation with \(L=-\sinh\omega\), spin \(s=\pm1\). In the coherent reversal \(s\) and \(L\) both flip. The two-source diagonal pairing there is \(-s\sinh\omega(\|E_s\|^2-\|B_s\|^2)\), with the appropriate full arc sum. With \(c_s=G+sA\tanh[(N/2-t)\omega]<0\) the contribution to \(3P/(2Z_N^2)\) is exactly \((3/4)s\int |c_s|\sinh\omega(d\nu_E-d\nu_B)\). This permits checking one signed spectral contrast on that band instead of bounding both sources separately.
+
+The two-source contrast cannot be inferred from clocks of the total current alone. Holding \(\chi\) fixed and splitting \(E=(1/2+u)\chi,\ B=(1/2-u)\chi\) with a real reversal-invariant spectral coefficient \(u\) leaves all full-current clocks unchanged but produces \(d\nu_E-d\nu_B=2u\,d\nu_\chi\), which reverses sign under \(u\mapsto-u\). This is an information obstruction, not a family of physical Wilson source definitions. The exact formula does not establish the native sign.
+
+[Exact two-arc finite fixture](check_electric_magnetic_clock_fixture.mjs): 52488 exact coherent two-arc cases passed. This verifies the coherent signs and diagonal cancellation for complex amplitudes and both weight signs, not a native gauge integral.
