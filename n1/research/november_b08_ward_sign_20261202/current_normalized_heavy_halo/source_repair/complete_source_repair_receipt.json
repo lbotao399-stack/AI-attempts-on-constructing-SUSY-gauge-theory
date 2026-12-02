@@ -1,0 +1,125 @@
+{
+  "kind": "exact finite Berezin algebra; not interacting integration",
+  "fixtures": [
+    {
+      "original_majorana_variables": 2,
+      "rank": 0,
+      "complex_entries": false,
+      "all_source_degrees_through": 2,
+      "nonzero_source_coefficients": 1,
+      "density_and_row_derivative_coefficients": 2,
+      "passed": true
+    },
+    {
+      "original_majorana_variables": 2,
+      "rank": 2,
+      "complex_entries": false,
+      "all_source_degrees_through": 2,
+      "nonzero_source_coefficients": 2,
+      "density_and_row_derivative_coefficients": 2,
+      "passed": true
+    },
+    {
+      "original_majorana_variables": 4,
+      "rank": 0,
+      "complex_entries": false,
+      "all_source_degrees_through": 4,
+      "nonzero_source_coefficients": 1,
+      "density_and_row_derivative_coefficients": 7,
+      "passed": true
+    },
+    {
+      "original_majorana_variables": 4,
+      "rank": 2,
+      "complex_entries": false,
+      "all_source_degrees_through": 4,
+      "nonzero_source_coefficients": 7,
+      "density_and_row_derivative_coefficients": 8,
+      "passed": true
+    },
+    {
+      "original_majorana_variables": 4,
+      "rank": 4,
+      "complex_entries": false,
+      "all_source_degrees_through": 4,
+      "nonzero_source_coefficients": 8,
+      "density_and_row_derivative_coefficients": 8,
+      "passed": true
+    },
+    {
+      "original_majorana_variables": 6,
+      "rank": 0,
+      "complex_entries": false,
+      "all_source_degrees_through": 6,
+      "nonzero_source_coefficients": 1,
+      "density_and_row_derivative_coefficients": 16,
+      "passed": true
+    },
+    {
+      "original_majorana_variables": 6,
+      "rank": 2,
+      "complex_entries": false,
+      "all_source_degrees_through": 6,
+      "nonzero_source_coefficients": 15,
+      "density_and_row_derivative_coefficients": 31,
+      "passed": true
+    },
+    {
+      "original_majorana_variables": 6,
+      "rank": 4,
+      "complex_entries": false,
+      "all_source_degrees_through": 6,
+      "nonzero_source_coefficients": 31,
+      "density_and_row_derivative_coefficients": 32,
+      "passed": true
+    },
+    {
+      "original_majorana_variables": 6,
+      "rank": 6,
+      "complex_entries": false,
+      "all_source_degrees_through": 6,
+      "nonzero_source_coefficients": 32,
+      "density_and_row_derivative_coefficients": 32,
+      "passed": true
+    },
+    {
+      "original_majorana_variables": 2,
+      "rank": 2,
+      "complex_entries": true,
+      "all_source_degrees_through": 2,
+      "nonzero_source_coefficients": 2,
+      "density_and_row_derivative_coefficients": 2,
+      "passed": true
+    },
+    {
+      "original_majorana_variables": 4,
+      "rank": 2,
+      "complex_entries": true,
+      "all_source_degrees_through": 4,
+      "nonzero_source_coefficients": 7,
+      "density_and_row_derivative_coefficients": 8,
+      "passed": true
+    }
+  ],
+  "scalar_certificates": {
+    "radius_six_plaquettes_per_plane_in_four_dimensions": 2128,
+    "all_six_plane_chord_square_sum_upper_bound": 51072,
+    "uniform_flux_coefficient": 7660800,
+    "threshold_supported_repair_positive_gap": true,
+    "both_arc_residual_fraction_at_least_half_when_Nv_ge_100": true
+  },
+  "exact_pole_and_flux_checks": {
+    "partial_fraction_symbolic": true,
+    "spin_coefficient_derivative_symbolic": true,
+    "periodic_flux_all_plaquettes_including_corner": true,
+    "exact_two_image_fixture": {
+      "N": 1080,
+      "t": 360,
+      "exp_Ev": "9/4",
+      "v": "7/72",
+      "Nv": 105,
+      "full_spinor_residual_ratio_strictly_above_half": true,
+      "full_spinor_contact_ratio_strictly_below_half": true
+    }
+  }
+}

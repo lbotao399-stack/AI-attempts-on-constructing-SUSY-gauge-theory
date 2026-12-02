@@ -1,0 +1,261 @@
+{
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/halo_geometry",
+  "human_operator": "Li Botao",
+  "stage": "/workspace/scratch/e5a3ba5a48ac/halo-publication-stage/n1/research/november_b08_ward_sign_20261202/current_normalized_heavy_halo",
+  "copied_frozen_files": [
+    {
+      "path": "geometry/current_spatial_halo.md",
+      "sha256": "6b10dc21894fee0501d49fe12d1582b9e43b0bfc887f2d8c299dfc28cb722418"
+    },
+    {
+      "path": "geometry/temporal_cut_comparison.md",
+      "sha256": "725bdeabaca4e09583f0d02a068a6d9dd74b3dfa8deba8a5106e43abdc9dfc62"
+    },
+    {
+      "path": "geometry/verify_current_spatial_halo.py",
+      "sha256": "e799f75de22c704e3c9629e3b1766a36eeaa181a9f504305941111790751d2a4"
+    },
+    {
+      "path": "geometry/source_manifest.json",
+      "sha256": "927b8a8ce341a45f387f03a8146faac5e39957ca7b8fcb7d51860119180bf42c"
+    },
+    {
+      "path": "geometry/current_spatial_halo_verification.json",
+      "sha256": "6b2a5509831c7feba0e93582ab434281552fefb19b5cec14f491c4a8076a8b66"
+    },
+    {
+      "path": "geometry/independent_spatial_replay.json",
+      "sha256": "4b6abc9becb3988a626dd3a9b234c294091b389b732428b20a2c83b530006cb8"
+    },
+    {
+      "path": "geometry/temporal_cut_independent_review.md",
+      "sha256": "89ae6f2b10f9bff787e31c66ddc0aee2e7144fdf74b5a93a6f4c1775ce937c98"
+    },
+    {
+      "path": "source_repair/complete_source_repair.md",
+      "sha256": "c3b19248dce80c48d0e40f40af1681acd1c6c9f1b6f18cb12222289bcfbc7e9e"
+    },
+    {
+      "path": "source_repair/smooth_repair_long_arc.md",
+      "sha256": "fc8970ca2435eabd5b6805524ba73ffb81cc5bf7adc711fc62566e4452e0fa12"
+    },
+    {
+      "path": "source_repair/verify_complete_source_repair.py",
+      "sha256": "a86dadd241ad3ccdfa865108bbe26d2a6cad5140b6c0594baa388983f757fec4"
+    },
+    {
+      "path": "source_repair/complete_source_repair_receipt.json",
+      "sha256": "6e89bf28da2ce144b4a342f17c58f93e282e4cb18fb4ebb85d9040464dc586e3"
+    },
+    {
+      "path": "source_repair/source_repair_manifest.json",
+      "sha256": "abd36d38058bd86ff81cf0d77a171b5c6a08ebcb28c6825af0c01a465e4518d7"
+    },
+    {
+      "path": "source_repair/independent_review.md",
+      "sha256": "bc912e7aeec35895b9da14d22838eb6bf418c4bb99063039d81a12899f59d811"
+    },
+    {
+      "path": "connection/canonical_electric_metric_connection.md",
+      "sha256": "a11eede503f217134280cb098467f3114e7908c95c2b4d84703018e7621a49f1"
+    },
+    {
+      "path": "connection/verify_canonical_electric_connection.py",
+      "sha256": "138bb2527f7952bb7dafe394d54dbdd30a20ba04a306a4ca609b28683c201f22"
+    },
+    {
+      "path": "connection/verify_temporal_cut_review.py",
+      "sha256": "7201668f39151cc0a37397ca39900fe52e258b36d0da90b1a26c6e311dca1863"
+    },
+    {
+      "path": "connection/canonical_connection_source_manifest.json",
+      "sha256": "63090b75009096d731de65aed0eeca7ed3c8f0f55aa8957f2a0ccc10bf32b301"
+    },
+    {
+      "path": "connection/canonical_connection_execution_receipt.json",
+      "sha256": "f0bbbc3c34eaaf570adea91eaf9a7568e20e1c6111aebf9fa6d01011aca40e75"
+    },
+    {
+      "path": "canonical_and_spatial_independent_review.md",
+      "sha256": "13112d92d47e07fee7a1f7c16250a0aa5a1001be9a8cf9c006f62d345bd6b437"
+    }
+  ],
+  "source_audits": [
+    {
+      "module": "geometry",
+      "input_count": 5,
+      "hashes_match": true
+    },
+    {
+      "module": "connection",
+      "input_count": 10,
+      "hashes_match": true
+    },
+    {
+      "module": "source_repair",
+      "input_count": 6,
+      "hashes_match": true
+    }
+  ],
+  "relative_markdown_links": [
+    {
+      "source": "README.md",
+      "target": "geometry/current_spatial_halo.md"
+    },
+    {
+      "source": "README.md",
+      "target": "source_repair/complete_source_repair.md"
+    },
+    {
+      "source": "README.md",
+      "target": "source_repair/smooth_repair_long_arc.md"
+    },
+    {
+      "source": "README.md",
+      "target": "connection/canonical_electric_metric_connection.md"
+    },
+    {
+      "source": "README.md",
+      "target": "geometry/temporal_cut_comparison.md"
+    },
+    {
+      "source": "README.md",
+      "target": "geometry/source_manifest.json"
+    },
+    {
+      "source": "README.md",
+      "target": "coordinator_review.md"
+    }
+  ],
+  "reproduction": {
+    "working_directory": "/workspace/scratch/e5a3ba5a48ac/halo-publication-stage/n1/research/november_b08_ward_sign_20261202/current_normalized_heavy_halo",
+    "commands": [
+      "python3 -I -B geometry/verify_current_spatial_halo.py",
+      "python3 -I -B source_repair/verify_complete_source_repair.py",
+      "python3 -I -B connection/verify_canonical_electric_connection.py",
+      "python3 -I -B connection/verify_temporal_cut_review.py"
+    ],
+    "all_exit_codes_zero": true,
+    "geometry_source_audit_without_flag": false,
+    "source_repair_fixture_count": 11,
+    "connection_stdout": "PASS: 53 exact full-Fock identities; all eight states, every elementary row and both source orders retained.\n",
+    "temporal_check_count": 11
+  },
+  "stage_files": [
+    {
+      "path": "README.md",
+      "bytes": 7635,
+      "sha256": "87b332f0a4dd864d4c13abdf9d38213dc412940597ee43320f2d901d6b1f710e"
+    },
+    {
+      "path": "canonical_and_spatial_independent_review.md",
+      "bytes": 9834,
+      "sha256": "13112d92d47e07fee7a1f7c16250a0aa5a1001be9a8cf9c006f62d345bd6b437"
+    },
+    {
+      "path": "connection/canonical_connection_execution_receipt.json",
+      "bytes": 2692,
+      "sha256": "f0bbbc3c34eaaf570adea91eaf9a7568e20e1c6111aebf9fa6d01011aca40e75"
+    },
+    {
+      "path": "connection/canonical_connection_source_manifest.json",
+      "bytes": 6144,
+      "sha256": "63090b75009096d731de65aed0eeca7ed3c8f0f55aa8957f2a0ccc10bf32b301"
+    },
+    {
+      "path": "connection/canonical_electric_metric_connection.md",
+      "bytes": 14557,
+      "sha256": "a11eede503f217134280cb098467f3114e7908c95c2b4d84703018e7621a49f1"
+    },
+    {
+      "path": "connection/verify_canonical_electric_connection.py",
+      "bytes": 6122,
+      "sha256": "138bb2527f7952bb7dafe394d54dbdd30a20ba04a306a4ca609b28683c201f22"
+    },
+    {
+      "path": "connection/verify_temporal_cut_review.py",
+      "bytes": 3137,
+      "sha256": "7201668f39151cc0a37397ca39900fe52e258b36d0da90b1a26c6e311dca1863"
+    },
+    {
+      "path": "coordinator_review.md",
+      "bytes": 5615,
+      "sha256": "2b09ca0e5de91007aa4f109c41b007fb10fd76e86ba579fa4247062ba26a83f2"
+    },
+    {
+      "path": "geometry/current_spatial_halo.md",
+      "bytes": 10028,
+      "sha256": "6b10dc21894fee0501d49fe12d1582b9e43b0bfc887f2d8c299dfc28cb722418"
+    },
+    {
+      "path": "geometry/current_spatial_halo_verification.json",
+      "bytes": 3844,
+      "sha256": "6b2a5509831c7feba0e93582ab434281552fefb19b5cec14f491c4a8076a8b66"
+    },
+    {
+      "path": "geometry/independent_spatial_replay.json",
+      "bytes": 3835,
+      "sha256": "4b6abc9becb3988a626dd3a9b234c294091b389b732428b20a2c83b530006cb8"
+    },
+    {
+      "path": "geometry/source_manifest.json",
+      "bytes": 4025,
+      "sha256": "927b8a8ce341a45f387f03a8146faac5e39957ca7b8fcb7d51860119180bf42c"
+    },
+    {
+      "path": "geometry/temporal_cut_comparison.md",
+      "bytes": 6416,
+      "sha256": "725bdeabaca4e09583f0d02a068a6d9dd74b3dfa8deba8a5106e43abdc9dfc62"
+    },
+    {
+      "path": "geometry/temporal_cut_independent_review.md",
+      "bytes": 3869,
+      "sha256": "89ae6f2b10f9bff787e31c66ddc0aee2e7144fdf74b5a93a6f4c1775ce937c98"
+    },
+    {
+      "path": "geometry/verify_current_spatial_halo.py",
+      "bytes": 6321,
+      "sha256": "e799f75de22c704e3c9629e3b1766a36eeaa181a9f504305941111790751d2a4"
+    },
+    {
+      "path": "source_repair/complete_source_repair.md",
+      "bytes": 16339,
+      "sha256": "c3b19248dce80c48d0e40f40af1681acd1c6c9f1b6f18cb12222289bcfbc7e9e"
+    },
+    {
+      "path": "source_repair/complete_source_repair_receipt.json",
+      "bytes": 3648,
+      "sha256": "6e89bf28da2ce144b4a342f17c58f93e282e4cb18fb4ebb85d9040464dc586e3"
+    },
+    {
+      "path": "source_repair/immutable_sources.json",
+      "bytes": 2583,
+      "sha256": "03df24954f8c71df55348749e4fd923e967cfc1c5cf52ba15b8c69eeb079c051"
+    },
+    {
+      "path": "source_repair/independent_review.md",
+      "bytes": 6391,
+      "sha256": "bc912e7aeec35895b9da14d22838eb6bf418c4bb99063039d81a12899f59d811"
+    },
+    {
+      "path": "source_repair/smooth_repair_long_arc.md",
+      "bytes": 8976,
+      "sha256": "fc8970ca2435eabd5b6805524ba73ffb81cc5bf7adc711fc62566e4452e0fa12"
+    },
+    {
+      "path": "source_repair/source_repair_manifest.json",
+      "bytes": 1338,
+      "sha256": "abd36d38058bd86ff81cf0d77a171b5c6a08ebcb28c6825af0c01a465e4518d7"
+    },
+    {
+      "path": "source_repair/verify_complete_source_repair.py",
+      "bytes": 10503,
+      "sha256": "a86dadd241ad3ccdfa865108bbe26d2a6cad5140b6c0594baa388983f757fec4"
+    }
+  ],
+  "not_checked": [
+    "The publication_validation file not yet present, parent README original-prefix preservation, and regenerated INDEX.",
+    "A final Git tree against the parent commit or scoring blobs.",
+    "Any original interacting integral or criterion completion."
+  ]
+}

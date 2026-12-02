@@ -1,0 +1,97 @@
+{
+  "human_operator": "Li Botao",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/halo_source_transport",
+  "sources": [
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/sources/polynomial_full_current_response.md",
+      "commit": "7e9f165bab5eae628409d158ba6c9ec9f38cc2ce",
+      "git_blob_sha1": "30eacc3a0a63b289689f6081e673376358205ea8",
+      "read_scope": "Full file read; canonical factor, complete gauge derivative, coherent orders and two-incident trace norm budgets in equations 21-23.",
+      "sha256": "acd1864c37695048a1fb5bde78cb8810b98f31a8a1c46aa3d080da81a05feb60",
+      "byte_length": 25730
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/sources/concurrent_complete_fermion_connection_bound.md",
+      "commit": "7e9f165bab5eae628409d158ba6c9ec9f38cc2ce",
+      "git_blob_sha1": "b7e7c968cc452a532f16d1cd9d17a63f1cb0ea88",
+      "read_scope": "Full file read; inherited exact electric source, scalar cancellation, positive-root connection, complete Gaussian norm proof.",
+      "sha256": "39f5faca227c016530072a1ab02f39784387b5583a7352d0b9e4d7e3cd695a46",
+      "byte_length": 16391
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/local_haar_current_transport.md",
+      "commit": "7e9f165bab5eae628409d158ba6c9ec9f38cc2ce",
+      "git_blob_sha1": "820f674de16035775130b823a60c11758a490cfb",
+      "read_scope": "Full file read; one-bond trace norms, full kinetic half-conjugation form and current placement.",
+      "sha256": "50105e8004662e81ce08fc589672b4caa4a6a631265adea99ba327c8f105c490",
+      "byte_length": 18285
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/complete_adjoint_bilinear_and_score.md",
+      "commit": "7e9f165bab5eae628409d158ba6c9ec9f38cc2ce",
+      "git_blob_sha1": "3ed2f6fe864bbe0926cdd6a2c53373b87c7237e7",
+      "read_scope": "Sections 1-5 read; complete first logarithmic moment, adjoint bilinear form and exact residual equations 20-21.",
+      "sha256": "9f023ec3fdf721876e3634f00f7443f1390bb7ff453d1df3f03530e75fce6b81",
+      "byte_length": 21607
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/additive_sources/complete_color_traced_remainder.md",
+      "commit": "7e9f165bab5eae628409d158ba6c9ec9f38cc2ce",
+      "git_blob_sha1": "82d971e5d800ed2eab2121ef6b3b9adf6c194d92",
+      "read_scope": "Full file read; original Haar brackets, all color-traced source derivatives and complete current remainder.",
+      "sha256": "098d1a56b5ac393ca8fc06cbd39f0f4470455bb6b12938e21447f2d66dc606e4",
+      "byte_length": 8183
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "commit": "7e9f165bab5eae628409d158ba6c9ec9f38cc2ce",
+      "git_blob_sha1": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "read_scope": "Full file read; original action, currents, complete Ward identity, separated contacts and point-split cubic convention.",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "byte_length": 17273
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "path": "n1/research/november_b08_ward_sign_20261202/native_heavy_spin_residual.md",
+      "commit": "2c176c5f0366f673052eabea30a6cc0397d39f59",
+      "git_blob_sha1": "077fc4d3bf04a1b9ab7bdcd376d2a9c358a4ad36",
+      "read_scope": "Full file read; actual temporal factorization and source-changing spatial/curvature residual.",
+      "sha256": "e5ababf889f232faa564e4fd1f751ba291e18ecc1bb4d249c527584b49310bbf",
+      "byte_length": 9770
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "path": "n1/research/november_b08_ward_sign_20261202/changed_source_transport/free_wilson_density_mark_transport.md",
+      "commit": "2c176c5f0366f673052eabea30a6cc0397d39f59",
+      "git_blob_sha1": "748db1fcbefeb34634bb71583590514ca73637b7",
+      "read_scope": "Full file read; actual Wilson two-incident density mark, log-density bound, inverse-arc obstruction and same-current acceptance boundary.",
+      "sha256": "bbf130fa99c2a2c128fc8cc0ef165fd2d8e404da06d18646d88635a1280677a2",
+      "byte_length": 17415
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "path": "n1/research/november_b08_ward_sign_20261202/heavy_admissible_supplier.md",
+      "commit": "2c176c5f0366f673052eabea30a6cc0397d39f59",
+      "git_blob_sha1": "3395fa2771eaea6160afb00b53dac63b8bf98953",
+      "read_scope": "Full file read; native full Wilson gap, exponential inverse localization and conditional gauge-tail obstruction.",
+      "sha256": "d595a344c88d663c36ac108d0f042d921aa27e3d5d37718d9bccc74bbad4c09c",
+      "byte_length": 15156
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "path": "n1/research/november_b08_ward_sign_20261202/gaussian_slice_source_comparison_obstruction.md",
+      "commit": "2c176c5f0366f673052eabea30a6cc0397d39f59",
+      "git_blob_sha1": "84c8dec1894e5f23b62966f5cb748b2b6e257329",
+      "read_scope": "Full file read; complete Gaussian density derivative and all-row sixteen-state two-arc obstruction.",
+      "sha256": "1aa12c83f0af1d20365c56ba8a7aba8e881211ebd3d6cfb3fed60fd9adfd7f92",
+      "byte_length": 14973
+    }
+  ],
+  "scope": "Exact fetched source bytes, read proof scopes, and inherited/new attribution; no score claim."
+}

@@ -1,0 +1,30 @@
+{
+  "author": "ChatGPT GPT-6 Astra Pro /root/halo_signed_comparison",
+  "scientific_scope": "Complete-source reconstruction and exact placement diagnostic; no interacting Ward sign or score credit",
+  "head": "2c176c5f0366f673052eabea30a6cc0397d39f59",
+  "independent_internal_algebra_review": "/root/halo_source_transport checked Sections 2-4; no issue found",
+  "files": [
+    {
+      "path": "complete_source_repair.md",
+      "bytes": 16339,
+      "sha256": "c3b19248dce80c48d0e40f40af1681acd1c6c9f1b6f18cb12222289bcfbc7e9e"
+    },
+    {
+      "path": "smooth_repair_long_arc.md",
+      "bytes": 8976,
+      "sha256": "fc8970ca2435eabd5b6805524ba73ffb81cc5bf7adc711fc62566e4452e0fa12"
+    },
+    {
+      "path": "verify_complete_source_repair.py",
+      "bytes": 10503,
+      "sha256": "a86dadd241ad3ccdfa865108bbe26d2a6cad5140b6c0594baa388983f757fec4"
+    },
+    {
+      "path": "complete_source_repair_receipt.json",
+      "bytes": 3648,
+      "sha256": "6e89bf28da2ce144b4a342f17c58f93e282e4cb18fb4ebb85d9040464dc586e3"
+    }
+  ],
+  "human_operator": "Li Botao",
+  "verification": "Eleven complete all-source fixtures, including two complex noncommuting fixtures; full simultaneous derivatives; symbolic partial fraction and coefficient derivative; all periodic flux plaquettes; exact rational both-image current ratio at N1080"
+}

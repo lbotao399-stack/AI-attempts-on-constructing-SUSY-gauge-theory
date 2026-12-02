@@ -1,0 +1,61 @@
+{
+  "human_operator": "Li Botao",
+  "derivation_agent": "ChatGPT, GPT-6 Astra Pro, /root/halo_geometry",
+  "sources": [
+    {
+      "key": "negative_mass_source_plane_coercivity.md",
+      "commit": "2c176c5f0366f673052eabea30a6cc0397d39f59",
+      "path": "n1/research/november_b08_ward_sign_20261202/negative_mass_source_plane_coercivity.md",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "git_blob_sha": "2a8f3caa952f006a14ecb0e413dc485b4f856846",
+      "local_path": "sources/negative_mass_source_plane_coercivity.md",
+      "byte_length": 27843,
+      "sha256": "73bd160ff6cbde07ca7561f9e8b87f20bdcd1562a4aa72e9f2838c39b721cb78",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2c176c5f0366f673052eabea30a6cc0397d39f59/n1/research/november_b08_ward_sign_20261202/negative_mass_source_plane_coercivity.md"
+    },
+    {
+      "key": "negative_mass_actual_current_moments.md",
+      "commit": "2c176c5f0366f673052eabea30a6cc0397d39f59",
+      "path": "n1/research/november_b08_ward_sign_20261202/negative_mass_actual_current_moments.md",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "git_blob_sha": "d2f5ae701d9a543cf0525137374889a0ba318a21",
+      "local_path": "sources/negative_mass_actual_current_moments.md",
+      "byte_length": 14587,
+      "sha256": "71c2ae46c96e708d7595d66c8ce3a7eb2b7d5eaccf724ad49bcfc77e57b7f9dc",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2c176c5f0366f673052eabea30a6cc0397d39f59/n1/research/november_b08_ward_sign_20261202/negative_mass_actual_current_moments.md"
+    },
+    {
+      "key": "heavy_admissible_supplier.md",
+      "commit": "2c176c5f0366f673052eabea30a6cc0397d39f59",
+      "path": "n1/research/november_b08_ward_sign_20261202/heavy_admissible_supplier.md",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "git_blob_sha": "3395fa2771eaea6160afb00b53dac63b8bf98953",
+      "local_path": "sources/heavy_admissible_supplier.md",
+      "byte_length": 15156,
+      "sha256": "d595a344c88d663c36ac108d0f042d921aa27e3d5d37718d9bccc74bbad4c09c",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2c176c5f0366f673052eabea30a6cc0397d39f59/n1/research/november_b08_ward_sign_20261202/heavy_admissible_supplier.md"
+    },
+    {
+      "key": "HEAVY_WILSON_LOW_PROJECTOR_HALO.md",
+      "commit": "30ef9cafee079b2ccc0cee05feab63dc65b0faeb",
+      "path": "n1/research/openai_november_reproduction_20261201/rg/HEAVY_WILSON_LOW_PROJECTOR_HALO.md",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "git_blob_sha": "f23f888bfc67fb2b1660d67cc93aabe7fcc7f757",
+      "local_path": "sources/HEAVY_WILSON_LOW_PROJECTOR_HALO.md",
+      "byte_length": 3616,
+      "sha256": "331c0762f40d44abb62ac76ca1be581dd40e7a00a8d298a341c4cc80a35391c6",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/30ef9cafee079b2ccc0cee05feab63dc65b0faeb/n1/research/openai_november_reproduction_20261201/rg/HEAVY_WILSON_LOW_PROJECTOR_HALO.md"
+    },
+    {
+      "key": "WARD_AVERAGED_KINETIC_LOG_TAIL.md",
+      "commit": "30ef9cafee079b2ccc0cee05feab63dc65b0faeb",
+      "path": "n1/research/openai_november_reproduction_20261201/rg/WARD_AVERAGED_KINETIC_LOG_TAIL.md",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "git_blob_sha": "90e425821649402aa1d0781194d25272613f0f62",
+      "local_path": "sources/WARD_AVERAGED_KINETIC_LOG_TAIL.md",
+      "byte_length": 3770,
+      "sha256": "f3c89ee7c5a1f31cc1c121c49ea7a7009d7f0b959907380a7bd2a730be500864",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/30ef9cafee079b2ccc0cee05feab63dc65b0faeb/n1/research/openai_november_reproduction_20261201/rg/WARD_AVERAGED_KINETIC_LOG_TAIL.md"
+    }
+  ]
+}

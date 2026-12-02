@@ -726,3 +726,54 @@ signed gauge integral or prove `P_N(-1/2,4 log N)<0`. No complete frozen
 gate is newly closed. **Map 1.5.0 remains `1012/25 = 40.48`, with zero
 new accepted credit.** The canonical criteria, scores, all earlier
 proofs and the concurrent changed-source-transport packet are preserved.
+
+
+## Current-normalized heavy-halo comparison at the prescribed coupling
+
+The [reviewed continuation](current_normalized_heavy_halo/README.md) retains
+`m=-1/2`, `beta=4 log N`, the complete original source family, and the
+original signed normalization. It proves the exact same-cut spatial
+halo bound in the actual electric/magnetic current Gram. The six-link
+spatial count is 1680, giving the smooth-repair multiplier
+`12096000 (1-1/sqrt(3))` times the inherited per-plaquette current bound.
+Its exponentially decaying halo-multiplier estimate has an explicit
+cutoff-independent constant and no additional logarithmic loss.
+
+The full November Wilson expansion gives a smooth positive curvature
+repair with coefficient 900 and a uniform squared gap
+`1-sqrt(3)/2`. A threshold-supported smooth version retains a positive
+gap and vanishes at sufficiently small local curvature. The new entire
+source-polynomial reconstruction keeps every source degree, all three
+vacuum and six two-source contacts in the cubic-current coefficient,
+and the full differentiated density, source and repair terms. It
+continues through every Pfaffian zero without dividing the original
+cofactor by that Pfaffian.
+
+An exact original periodic-flux calculation shows why small repair
+operator norm is insufficient: the complete long-distance repaired-row
+cofactor can retain more than one half of the original current cofactor norm,
+with both antiperiodic images and all charged fields retained. This
+fixed-field diagnostic does not assign an integrated probability, and
+the threshold-supported repair avoids its eventual smooth backgrounds.
+The separate canonical-frame calculation sharpens the full two-incident
+electric connection bound to 8 and proves its exact curvature and
+weighted spatial localization. It credits the inherited complete
+electric identity instead of claiming it again.
+
+Four exact programs verify spatial geometry and source hashes, eleven
+complete Berezin fixtures including genuinely complex and singular
+cases, the full rational both-arc calculation, 53 full-Fock electric
+identities, and eleven temporal-cut identities. The module manifests,
+execution receipts and separately attributed internal AI reviews are
+linked in the continuation README. The original research-index
+generator is replayed in the explicitly declared metadata fixture.
+
+The unpaid estimate is still the complete source-to-cut comparison:
+full fermionic row weights, spatial plaquettes at other times, temporal
+plaquettes, every reconstruction contact, and the changed density and
+cubic terms must be controlled relative to the original propagated
+current. The new spatial bound covers the same reflection cut only.
+No finite-prefix Ward margin or interacting negative sign is proved.
+The score remains `1012/25 = 40.48`; all scientific criteria and scoring
+files are unchanged. Human operator: Li Botao. Contributors and distinct
+internal reviewers: OpenAI ChatGPT, GPT-6 Astra Pro, attributed per file.

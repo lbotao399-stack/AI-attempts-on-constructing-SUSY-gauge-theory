@@ -1,0 +1,54 @@
+{
+  "human_operator": "Li Botao",
+  "compilation": "Exact immutable input records, assembled from the reviewed primary-source and module manifests; no scientific change.",
+  "sources": [
+    {
+      "repository": "yang-mills-group/OpenAI-chiral-20261115",
+      "commit": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+      "path": "YM/CF/Operator/Gap.lean",
+      "git_blob": "db71bd3e8cf38dc64154e75552717e434acbc64d",
+      "bytes": 12286,
+      "sha256": "397fe604231ed98f14f6488d466c8da8873d7b785066deab1ac07119af6d48e2"
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-chiral-20261115",
+      "commit": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+      "path": "YM/CF/Lattice/Frame.lean",
+      "git_blob": "e422816d1e2a14c432510e05d4921517252b0fbc",
+      "bytes": 6186,
+      "sha256": "20db608038e91bda86fa2b57f9d57dacc4436a0055b5297e8b8f8dd9f681b7d3"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2c176c5f0366f673052eabea30a6cc0397d39f59",
+      "path": "n1/research/november_b08_ward_sign_20261202/negative_mass_source_plane_coercivity.md",
+      "git_blob": "2a8f3caa952f006a14ecb0e413dc485b4f856846",
+      "bytes": 27843,
+      "sha256": "73bd160ff6cbde07ca7561f9e8b87f20bdcd1562a4aa72e9f2838c39b721cb78"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2c176c5f0366f673052eabea30a6cc0397d39f59",
+      "path": "n1/research/november_b08_ward_sign_20261202/heavy_admissible_supplier.md",
+      "git_blob": "3395fa2771eaea6160afb00b53dac63b8bf98953",
+      "bytes": 15156,
+      "sha256": "d595a344c88d663c36ac108d0f042d921aa27e3d5d37718d9bccc74bbad4c09c"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "7e9f165bab5eae628409d158ba6c9ec9f38cc2ce",
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/complete_adjoint_bilinear_and_score.md",
+      "git_blob": "3ed2f6fe864bbe0926cdd6a2c53373b87c7237e7",
+      "bytes": 21607,
+      "sha256": "9f023ec3fdf721876e3634f00f7443f1390bb7ff453d1df3f03530e75fce6b81"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "7e9f165bab5eae628409d158ba6c9ec9f38cc2ce",
+      "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "bytes": 17273,
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    }
+  ]
+}

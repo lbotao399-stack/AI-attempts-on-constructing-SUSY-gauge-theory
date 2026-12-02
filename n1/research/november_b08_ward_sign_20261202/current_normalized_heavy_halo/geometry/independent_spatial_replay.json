@@ -1,0 +1,136 @@
+{
+  "human_operator": "Li Botao",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root/halo_geometry",
+  "scope": "Exact spatial geometry, rational constants, and fetched source bytes; no interacting integral.",
+  "command": [
+    "python",
+    "halo-geometry-next/verify_current_spatial_halo.py",
+    "--source-cache",
+    "halo-geometry-next/sources",
+    "--output",
+    "halo-signed-next/independent_spatial_replay.json"
+  ],
+  "source_audit": {
+    "performed": true,
+    "detail": "All manifest cache files were required and rehashed."
+  },
+  "sources": [
+    {
+      "path": "n1/research/november_b08_ward_sign_20261202/negative_mass_source_plane_coercivity.md",
+      "commit": "2c176c5f0366f673052eabea30a6cc0397d39f59",
+      "git_blob_sha": "2a8f3caa952f006a14ecb0e413dc485b4f856846",
+      "sha256": "73bd160ff6cbde07ca7561f9e8b87f20bdcd1562a4aa72e9f2838c39b721cb78",
+      "bytes": 27843
+    },
+    {
+      "path": "n1/research/november_b08_ward_sign_20261202/negative_mass_actual_current_moments.md",
+      "commit": "2c176c5f0366f673052eabea30a6cc0397d39f59",
+      "git_blob_sha": "d2f5ae701d9a543cf0525137374889a0ba318a21",
+      "sha256": "71c2ae46c96e708d7595d66c8ce3a7eb2b7d5eaccf724ad49bcfc77e57b7f9dc",
+      "bytes": 14587
+    },
+    {
+      "path": "n1/research/november_b08_ward_sign_20261202/heavy_admissible_supplier.md",
+      "commit": "2c176c5f0366f673052eabea30a6cc0397d39f59",
+      "git_blob_sha": "3395fa2771eaea6160afb00b53dac63b8bf98953",
+      "sha256": "d595a344c88d663c36ac108d0f042d921aa27e3d5d37718d9bccc74bbad4c09c",
+      "bytes": 15156
+    },
+    {
+      "path": "n1/research/openai_november_reproduction_20261201/rg/HEAVY_WILSON_LOW_PROJECTOR_HALO.md",
+      "commit": "30ef9cafee079b2ccc0cee05feab63dc65b0faeb",
+      "git_blob_sha": "f23f888bfc67fb2b1660d67cc93aabe7fcc7f757",
+      "sha256": "331c0762f40d44abb62ac76ca1be581dd40e7a00a8d298a341c4cc80a35391c6",
+      "bytes": 3616
+    },
+    {
+      "path": "n1/research/openai_november_reproduction_20261201/rg/WARD_AVERAGED_KINETIC_LOG_TAIL.md",
+      "commit": "30ef9cafee079b2ccc0cee05feab63dc65b0faeb",
+      "git_blob_sha": "90e425821649402aa1d0781194d25272613f0f62",
+      "sha256": "f3c89ee7c5a1f31cc1c121c49ea7a7009d7f0b959907380a7bd2a730be500864",
+      "bytes": 3770
+    }
+  ],
+  "infinite_spatial_geometry": [
+    {
+      "radius": 0,
+      "per_orientation": [
+        4,
+        4,
+        4
+      ],
+      "total": 12
+    },
+    {
+      "radius": 1,
+      "per_orientation": [
+        20,
+        20,
+        20
+      ],
+      "total": 60
+    },
+    {
+      "radius": 2,
+      "per_orientation": [
+        56,
+        56,
+        56
+      ],
+      "total": 168
+    },
+    {
+      "radius": 6,
+      "per_orientation": [
+        560,
+        560,
+        560
+      ],
+      "total": 1680
+    },
+    {
+      "radius": 8,
+      "per_orientation": [
+        1140,
+        1140,
+        1140
+      ],
+      "total": 3420
+    }
+  ],
+  "periodic_spatial_geometry": {
+    "period": 36,
+    "radius": 6,
+    "per_orientation": [
+      560,
+      560,
+      560
+    ],
+    "total": 1680
+  },
+  "distance_weight_generating_numerator": [
+    1680,
+    -4272,
+    3708,
+    -1092
+  ],
+  "constants": {
+    "source_plane_constant": "16935/2",
+    "source_plane_log_beta": "521/2",
+    "full_current_constant": "14375/2",
+    "full_current_log_beta": "2093/10",
+    "bad_plaquette_action_factor": 115200,
+    "spatial_adjoint_chord_sum_factor": 13440,
+    "spatial_smooth_repair_factor_before_1_minus_1_over_sqrt3": 12096000
+  },
+  "proof_files": {
+    "current_spatial_halo.md": {
+      "bytes": 10028,
+      "sha256": "6b10dc21894fee0501d49fe12d1582b9e43b0bfc887f2d8c299dfc28cb722418"
+    },
+    "temporal_cut_comparison.md": {
+      "bytes": 6416,
+      "sha256": "725bdeabaca4e09583f0d02a068a6d9dd74b3dfa8deba8a5106e43abdc9dfc62"
+    }
+  }
+}

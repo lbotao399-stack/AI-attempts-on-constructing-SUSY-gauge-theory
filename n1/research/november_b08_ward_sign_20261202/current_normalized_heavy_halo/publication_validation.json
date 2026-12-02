@@ -1,0 +1,278 @@
+{
+  "human_operator": "Li Botao",
+  "coordinator": "OpenAI ChatGPT, GPT-6 Astra Pro, /root",
+  "scope": "Frozen staged finite algebra, source-byte audit, and artifact bindings; no interacting integral or criterion completion.",
+  "executions": [
+    {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-I",
+        "-B",
+        "geometry/verify_current_spatial_halo.py",
+        "--source-cache",
+        "/workspace/scratch/e5a3ba5a48ac/halo-geometry-next/sources"
+      ],
+      "working_directory": "/workspace/scratch/e5a3ba5a48ac/halo-publication-stage/n1/research/november_b08_ward_sign_20261202/current_normalized_heavy_halo",
+      "started_utc": "2026-12-02T14:45:20.501114+00:00",
+      "finished_utc": "2026-12-02T14:45:21.247166+00:00",
+      "exit_code": 0,
+      "stdout": "{\n  \"human_operator\": \"Li Botao\",\n  \"author\": \"ChatGPT, GPT-6 Astra Pro, /root/halo_geometry\",\n  \"scope\": \"Exact spatial geometry, rational constants, and fetched source bytes; no interacting integral.\",\n  \"command\": [\n    \"python\",\n    \"geometry/verify_current_spatial_halo.py\",\n    \"--source-cache\",\n    \"/workspace/scratch/e5a3ba5a48ac/halo-geometry-next/sources\"\n  ],\n  \"source_audit\": {\n    \"performed\": true,\n    \"detail\": \"All manifest cache files were required and rehashed.\"\n  },\n  \"sources\": [\n    {\n      \"path\": \"n1/research/november_b08_ward_sign_20261202/negative_mass_source_plane_coercivity.md\",\n      \"commit\": \"2c176c5f0366f673052eabea30a6cc0397d39f59\",\n      \"git_blob_sha\": \"2a8f3caa952f006a14ecb0e413dc485b4f856846\",\n      \"sha256\": \"73bd160ff6cbde07ca7561f9e8b87f20bdcd1562a4aa72e9f2838c39b721cb78\",\n      \"bytes\": 27843\n    },\n    {\n      \"path\": \"n1/research/november_b08_ward_sign_20261202/negative_mass_actual_current_moments.md\",\n      \"commit\": \"2c176c5f0366f673052eabea30a6cc0397d39f59\",\n      \"git_blob_sha\": \"d2f5ae701d9a543cf0525137374889a0ba318a21\",\n      \"sha256\": \"71c2ae46c96e708d7595d66c8ce3a7eb2b7d5eaccf724ad49bcfc77e57b7f9dc\",\n      \"bytes\": 14587\n    },\n    {\n      \"path\": \"n1/research/november_b08_ward_sign_20261202/heavy_admissible_supplier.md\",\n      \"commit\": \"2c176c5f0366f673052eabea30a6cc0397d39f59\",\n      \"git_blob_sha\": \"3395fa2771eaea6160afb00b53dac63b8bf98953\",\n      \"sha256\": \"d595a344c88d663c36ac108d0f042d921aa27e3d5d37718d9bccc74bbad4c09c\",\n      \"bytes\": 15156\n    },\n    {\n      \"path\": \"n1/research/openai_november_reproduction_20261201/rg/HEAVY_WILSON_LOW_PROJECTOR_HALO.md\",\n      \"commit\": \"30ef9cafee079b2ccc0cee05feab63dc65b0faeb\",\n      \"git_blob_sha\": \"f23f888bfc67fb2b1660d67cc93aabe7fcc7f757\",\n      \"sha256\": \"331c0762f40d44abb62ac76ca1be581dd40e7a00a8d298a341c4cc80a35391c6\",\n      \"bytes\": 3616\n    },\n    {\n      \"path\": \"n1/research/openai_november_reproduction_20261201/rg/WARD_AVERAGED_KINETIC_LOG_TAIL.md\",\n      \"commit\": \"30ef9cafee079b2ccc0cee05feab63dc65b0faeb\",\n      \"git_blob_sha\": \"90e425821649402aa1d0781194d25272613f0f62\",\n      \"sha256\": \"f3c89ee7c5a1f31cc1c121c49ea7a7009d7f0b959907380a7bd2a730be500864\",\n      \"bytes\": 3770\n    }\n  ],\n  \"infinite_spatial_geometry\": [\n    {\n      \"radius\": 0,\n      \"per_orientation\": [\n        4,\n        4,\n        4\n      ],\n      \"total\": 12\n    },\n    {\n      \"radius\": 1,\n      \"per_orientation\": [\n        20,\n        20,\n        20\n      ],\n      \"total\": 60\n    },\n    {\n      \"radius\": 2,\n      \"per_orientation\": [\n        56,\n        56,\n        56\n      ],\n      \"total\": 168\n    },\n    {\n      \"radius\": 6,\n      \"per_orientation\": [\n        560,\n        560,\n        560\n      ],\n      \"total\": 1680\n    },\n    {\n      \"radius\": 8,\n      \"per_orientation\": [\n        1140,\n        1140,\n        1140\n      ],\n      \"total\": 3420\n    }\n  ],\n  \"periodic_spatial_geometry\": {\n    \"period\": 36,\n    \"radius\": 6,\n    \"per_orientation\": [\n      560,\n      560,\n      560\n    ],\n    \"total\": 1680\n  },\n  \"distance_weight_generating_numerator\": [\n    1680,\n    -4272,\n    3708,\n    -1092\n  ],\n  \"constants\": {\n    \"source_plane_constant\": \"16935/2\",\n    \"source_plane_log_beta\": \"521/2\",\n    \"full_current_constant\": \"14375/2\",\n    \"full_current_log_beta\": \"2093/10\",\n    \"bad_plaquette_action_factor\": 115200,\n    \"spatial_adjoint_chord_sum_factor\": 13440,\n    \"spatial_smooth_repair_factor_before_1_minus_1_over_sqrt3\": 12096000\n  },\n  \"proof_files\": {\n    \"current_spatial_halo.md\": {\n      \"bytes\": 10028,\n      \"sha256\": \"6b10dc21894fee0501d49fe12d1582b9e43b0bfc887f2d8c299dfc28cb722418\"\n    },\n    \"temporal_cut_comparison.md\": {\n      \"bytes\": 6416,\n      \"sha256\": \"725bdeabaca4e09583f0d02a068a6d9dd74b3dfa8deba8a5106e43abdc9dfc62\"\n    }\n  }\n}\n",
+      "stderr": "",
+      "script_sha256": "e799f75de22c704e3c9629e3b1766a36eeaa181a9f504305941111790751d2a4"
+    },
+    {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-I",
+        "-B",
+        "source_repair/verify_complete_source_repair.py"
+      ],
+      "working_directory": "/workspace/scratch/e5a3ba5a48ac/halo-publication-stage/n1/research/november_b08_ward_sign_20261202/current_normalized_heavy_halo",
+      "started_utc": "2026-12-02T14:45:21.247376+00:00",
+      "finished_utc": "2026-12-02T14:45:38.921651+00:00",
+      "exit_code": 0,
+      "stdout": "{\n  \"kind\": \"exact finite Berezin algebra; not interacting integration\",\n  \"fixtures\": [\n    {\n      \"original_majorana_variables\": 2,\n      \"rank\": 0,\n      \"complex_entries\": false,\n      \"all_source_degrees_through\": 2,\n      \"nonzero_source_coefficients\": 1,\n      \"density_and_row_derivative_coefficients\": 2,\n      \"passed\": true\n    },\n    {\n      \"original_majorana_variables\": 2,\n      \"rank\": 2,\n      \"complex_entries\": false,\n      \"all_source_degrees_through\": 2,\n      \"nonzero_source_coefficients\": 2,\n      \"density_and_row_derivative_coefficients\": 2,\n      \"passed\": true\n    },\n    {\n      \"original_majorana_variables\": 4,\n      \"rank\": 0,\n      \"complex_entries\": false,\n      \"all_source_degrees_through\": 4,\n      \"nonzero_source_coefficients\": 1,\n      \"density_and_row_derivative_coefficients\": 7,\n      \"passed\": true\n    },\n    {\n      \"original_majorana_variables\": 4,\n      \"rank\": 2,\n      \"complex_entries\": false,\n      \"all_source_degrees_through\": 4,\n      \"nonzero_source_coefficients\": 7,\n      \"density_and_row_derivative_coefficients\": 8,\n      \"passed\": true\n    },\n    {\n      \"original_majorana_variables\": 4,\n      \"rank\": 4,\n      \"complex_entries\": false,\n      \"all_source_degrees_through\": 4,\n      \"nonzero_source_coefficients\": 8,\n      \"density_and_row_derivative_coefficients\": 8,\n      \"passed\": true\n    },\n    {\n      \"original_majorana_variables\": 6,\n      \"rank\": 0,\n      \"complex_entries\": false,\n      \"all_source_degrees_through\": 6,\n      \"nonzero_source_coefficients\": 1,\n      \"density_and_row_derivative_coefficients\": 16,\n      \"passed\": true\n    },\n    {\n      \"original_majorana_variables\": 6,\n      \"rank\": 2,\n      \"complex_entries\": false,\n      \"all_source_degrees_through\": 6,\n      \"nonzero_source_coefficients\": 15,\n      \"density_and_row_derivative_coefficients\": 31,\n      \"passed\": true\n    },\n    {\n      \"original_majorana_variables\": 6,\n      \"rank\": 4,\n      \"complex_entries\": false,\n      \"all_source_degrees_through\": 6,\n      \"nonzero_source_coefficients\": 31,\n      \"density_and_row_derivative_coefficients\": 32,\n      \"passed\": true\n    },\n    {\n      \"original_majorana_variables\": 6,\n      \"rank\": 6,\n      \"complex_entries\": false,\n      \"all_source_degrees_through\": 6,\n      \"nonzero_source_coefficients\": 32,\n      \"density_and_row_derivative_coefficients\": 32,\n      \"passed\": true\n    },\n    {\n      \"original_majorana_variables\": 2,\n      \"rank\": 2,\n      \"complex_entries\": true,\n      \"all_source_degrees_through\": 2,\n      \"nonzero_source_coefficients\": 2,\n      \"density_and_row_derivative_coefficients\": 2,\n      \"passed\": true\n    },\n    {\n      \"original_majorana_variables\": 4,\n      \"rank\": 2,\n      \"complex_entries\": true,\n      \"all_source_degrees_through\": 4,\n      \"nonzero_source_coefficients\": 7,\n      \"density_and_row_derivative_coefficients\": 8,\n      \"passed\": true\n    }\n  ],\n  \"scalar_certificates\": {\n    \"radius_six_plaquettes_per_plane_in_four_dimensions\": 2128,\n    \"all_six_plane_chord_square_sum_upper_bound\": 51072,\n    \"uniform_flux_coefficient\": 7660800,\n    \"threshold_supported_repair_positive_gap\": true,\n    \"both_arc_residual_fraction_at_least_half_when_Nv_ge_100\": true\n  },\n  \"exact_pole_and_flux_checks\": {\n    \"partial_fraction_symbolic\": true,\n    \"spin_coefficient_derivative_symbolic\": true,\n    \"periodic_flux_all_plaquettes_including_corner\": true,\n    \"exact_two_image_fixture\": {\n      \"N\": 1080,\n      \"t\": 360,\n      \"exp_Ev\": \"9/4\",\n      \"v\": \"7/72\",\n      \"Nv\": 105,\n      \"full_spinor_residual_ratio_strictly_above_half\": true,\n      \"full_spinor_contact_ratio_strictly_below_half\": true\n    }\n  }\n}\n",
+      "stderr": "",
+      "script_sha256": "a86dadd241ad3ccdfa865108bbe26d2a6cad5140b6c0594baa388983f757fec4"
+    },
+    {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-I",
+        "-B",
+        "connection/verify_canonical_electric_connection.py"
+      ],
+      "working_directory": "/workspace/scratch/e5a3ba5a48ac/halo-publication-stage/n1/research/november_b08_ward_sign_20261202/current_normalized_heavy_halo",
+      "started_utc": "2026-12-02T14:45:38.921965+00:00",
+      "finished_utc": "2026-12-02T14:45:40.100129+00:00",
+      "exit_code": 0,
+      "stdout": "PASS: 53 exact full-Fock identities; all eight states, every elementary row and both source orders retained.\n",
+      "stderr": "",
+      "script_sha256": "138bb2527f7952bb7dafe394d54dbdd30a20ba04a306a4ca609b28683c201f22"
+    },
+    {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-I",
+        "-B",
+        "connection/verify_temporal_cut_review.py"
+      ],
+      "working_directory": "/workspace/scratch/e5a3ba5a48ac/halo-publication-stage/n1/research/november_b08_ward_sign_20261202/current_normalized_heavy_halo",
+      "started_utc": "2026-12-02T14:45:40.100636+00:00",
+      "finished_utc": "2026-12-02T14:45:40.805222+00:00",
+      "exit_code": 0,
+      "stdout": "{\n  \"status\": \"PASS\",\n  \"checks\": 11,\n  \"scope\": \"Exact noncommuting multiplier recentering, complete two-state source norm, both inverse forms, positive growing-factor polynomial, and shifted interpolation constants.\",\n  \"remaining_relative_factor\": \"sqrt[Z(a+2k,b-2k) Z(a-2k,b+2k)] / Z(a,b)\",\n  \"positive_difference_coefficients\": [\n    \"1\",\n    \"1\",\n    \"2\",\n    \"1\",\n    \"1\",\n    \"1\",\n    \"1\"\n  ],\n  \"interacting_integral_evaluated\": false\n}\n",
+      "stderr": "",
+      "script_sha256": "7201668f39151cc0a37397ca39900fe52e258b36d0da90b1a26c6e311dca1863"
+    }
+  ],
+  "frozen_bindings_verified": [
+    "source_repair/complete_source_repair.md",
+    "source_repair/smooth_repair_long_arc.md",
+    "source_repair/verify_complete_source_repair.py",
+    "source_repair/complete_source_repair_receipt.json",
+    "connection/canonical_electric_metric_connection.md",
+    "connection/canonical_connection_source_manifest.json",
+    "connection/verify_canonical_electric_connection.py",
+    "connection/verify_temporal_cut_review.py",
+    "geometry/current_spatial_halo.md",
+    "geometry/temporal_cut_comparison.md"
+  ],
+  "score": {
+    "numerator": 1012,
+    "denominator": 25,
+    "new_credit": 0
+  },
+  "stage": "Pre-publication artifact and scope validation; final Git tree and remote readback are required separately.",
+  "task": "cliff40-16",
+  "issue": 150,
+  "pull_request": 292,
+  "metadata": {
+    "parent_commit": "1c655dd33e706636ba69a33f079fec8a8835dadf",
+    "parent_tree": "3eb78d05a4ececa4bcce1b8003485283a1d76910",
+    "scientific_input_commit": "2c176c5f0366f673052eabea30a6cc0397d39f59",
+    "input_main": "496b64b7c802cf87e13431a8b22630ea45a352a2",
+    "parent_readme_blob": "3beb888350b49c504d97c529d2c1409068bd7bd2",
+    "parent_index_blob": "56a8920de44464385ee600d693798e61313b7556",
+    "index_generator_blob": "3dc443f5f6b4144233ad2d437675d297c85325bf",
+    "parent_leaf_count": 2940,
+    "canonical_score_source": "6628e24b45b30b59b79c3093d7aa6bb2efc15138",
+    "canonical_score_assessment_blob": "e253fdda1645619f74d8a6841bd0f99ff0d7bf1a",
+    "concurrent_update_preserved": {
+      "commit": "1c655dd33e706636ba69a33f079fec8a8835dadf",
+      "new_scientific_and_review_files": 13,
+      "scope": "Gauss coercivity and uniform fundamental-admissible phase; no file overwritten"
+    }
+  },
+  "prospective_tree_scope": {
+    "new_files": 25,
+    "changed_existing_files": [
+      "n1/research/november_b08_ward_sign_20261202/README.md",
+      "n1/research/INDEX.md"
+    ],
+    "deleted_files": 0,
+    "parent_leaves_required_unchanged": 2938,
+    "parent_readme_existing_prefix_git_blob": "3beb888350b49c504d97c529d2c1409068bd7bd2"
+  },
+  "scoring_files_required_unchanged": [
+    {
+      "path": "coordination/assessment.json",
+      "git_blob": "e28fe3f28260cc4fa3f0dbc7969bb96ac854e729"
+    },
+    {
+      "path": "coordination/project.json",
+      "git_blob": "ef938e276e674dd5ed3f4724149c9bc0886ecc38"
+    },
+    {
+      "path": "n1/construction_scorecard.json",
+      "git_blob": "4f1cc9845556c895121a4fbbb9a8e41a8fd64a3c"
+    },
+    {
+      "path": "n1/milestones/assessment.json",
+      "git_blob": "e28fe3f28260cc4fa3f0dbc7969bb96ac854e729"
+    },
+    {
+      "path": "n1/milestones/ledger.json",
+      "git_blob": "e4de9bd123cb27b6aa89fdc5f597a5df0b913d74"
+    }
+  ],
+  "index": {
+    "method": "Original generator on an explicitly synthetic count-and-heading metadata fixture. Counts were checked against the complete immutable Git tree; headings were retained from its published index; archive scope records came from the pinned original archive. Not a full checkout or scientific test.",
+    "baseline_check": "research index current: 96 directories",
+    "generated_stdout": "wrote n1/research/INDEX.md 96 directories\n",
+    "check_stdout": "research index current: 96 directories\n",
+    "changed_row": "| [`n1/research/november_b08_ward_sign_20261202`](november_b08_ward_sign_20261202) | 129 | B08: physical-clock Ward localization and the remaining negative-face sign estimate |  |",
+    "new_index": {
+      "bytes": 15573,
+      "sha256": "1906181d9d45b1d1a0ae8719f0ede5ad3acd942f462076293c69fc9ad34c4a77",
+      "git_blob": "8f1927445104e27a186c0124442fb122bb947941"
+    }
+  },
+  "files": {
+    "README.md": {
+      "bytes": 7635,
+      "sha256": "87b332f0a4dd864d4c13abdf9d38213dc412940597ee43320f2d901d6b1f710e",
+      "git_blob": "de935f133b1487b964dd9cd3b3338dea3cb8b5f9"
+    },
+    "canonical_and_spatial_independent_review.md": {
+      "bytes": 9834,
+      "sha256": "13112d92d47e07fee7a1f7c16250a0aa5a1001be9a8cf9c006f62d345bd6b437",
+      "git_blob": "34836bffed6bde60f000fa5e7b2a91e048b689ec"
+    },
+    "connection/canonical_connection_execution_receipt.json": {
+      "bytes": 2692,
+      "sha256": "f0bbbc3c34eaaf570adea91eaf9a7568e20e1c6111aebf9fa6d01011aca40e75",
+      "git_blob": "27c9bb8e48e3e6acc116a6278cc5db69ac43eb9f"
+    },
+    "connection/canonical_connection_source_manifest.json": {
+      "bytes": 6144,
+      "sha256": "63090b75009096d731de65aed0eeca7ed3c8f0f55aa8957f2a0ccc10bf32b301",
+      "git_blob": "567412d2fd720ba965ddd90ae849895a1b25df55"
+    },
+    "connection/canonical_electric_metric_connection.md": {
+      "bytes": 14557,
+      "sha256": "a11eede503f217134280cb098467f3114e7908c95c2b4d84703018e7621a49f1",
+      "git_blob": "8207ea7906e681cf9bbcdbfe8bc8905e7dcfcb7b"
+    },
+    "connection/verify_canonical_electric_connection.py": {
+      "bytes": 6122,
+      "sha256": "138bb2527f7952bb7dafe394d54dbdd30a20ba04a306a4ca609b28683c201f22",
+      "git_blob": "d58fb17277217ae460d8894f1ab1329b2dd4b23e"
+    },
+    "connection/verify_temporal_cut_review.py": {
+      "bytes": 3137,
+      "sha256": "7201668f39151cc0a37397ca39900fe52e258b36d0da90b1a26c6e311dca1863",
+      "git_blob": "626ccfe8fee42381f7047320e406951197fec043"
+    },
+    "coordinator_review.md": {
+      "bytes": 5615,
+      "sha256": "2b09ca0e5de91007aa4f109c41b007fb10fd76e86ba579fa4247062ba26a83f2",
+      "git_blob": "a9c43dcf273de4b80b548e41787c2a4d684f3e21"
+    },
+    "geometry/current_spatial_halo.md": {
+      "bytes": 10028,
+      "sha256": "6b10dc21894fee0501d49fe12d1582b9e43b0bfc887f2d8c299dfc28cb722418",
+      "git_blob": "a48be83f321cd66f2aaadc0e9e7e1bc5b2dfdd95"
+    },
+    "geometry/current_spatial_halo_verification.json": {
+      "bytes": 3844,
+      "sha256": "6b2a5509831c7feba0e93582ab434281552fefb19b5cec14f491c4a8076a8b66",
+      "git_blob": "dbc2867b4480e1ae19eee68cf4d51e7f9fd4f3c9"
+    },
+    "geometry/independent_spatial_replay.json": {
+      "bytes": 3835,
+      "sha256": "4b6abc9becb3988a626dd3a9b234c294091b389b732428b20a2c83b530006cb8",
+      "git_blob": "0c16929f10e1ded1793b370307403ba86848c1fe"
+    },
+    "geometry/source_manifest.json": {
+      "bytes": 4025,
+      "sha256": "927b8a8ce341a45f387f03a8146faac5e39957ca7b8fcb7d51860119180bf42c",
+      "git_blob": "d33ba18a76415fdcd0ba1490a00f5f601e854633"
+    },
+    "geometry/temporal_cut_comparison.md": {
+      "bytes": 6416,
+      "sha256": "725bdeabaca4e09583f0d02a068a6d9dd74b3dfa8deba8a5106e43abdc9dfc62",
+      "git_blob": "af66bb4dc2bd281e9ed87ce5e9a7ea149e3300cf"
+    },
+    "geometry/temporal_cut_independent_review.md": {
+      "bytes": 3869,
+      "sha256": "89ae6f2b10f9bff787e31c66ddc0aee2e7144fdf74b5a93a6f4c1775ce937c98",
+      "git_blob": "b0f6110ba06477a829d1740ce6a839200b9527ad"
+    },
+    "geometry/verify_current_spatial_halo.py": {
+      "bytes": 6321,
+      "sha256": "e799f75de22c704e3c9629e3b1766a36eeaa181a9f504305941111790751d2a4",
+      "git_blob": "5888da37c942d883bcf8114cbe89b8dab253d022"
+    },
+    "publication_stage_audit.json": {
+      "bytes": 9171,
+      "sha256": "34a04cc633591fb57263a5574c49eae2bef3acd4183e008b3fe5e0d15e3701b2",
+      "git_blob": "ef5ade6e13bc9768744d874672793484599865d0"
+    },
+    "publication_stage_independent_review.md": {
+      "bytes": 5492,
+      "sha256": "7bd6dae95eefec05abd3629a78cacc17bd4c947732a43fa81ec4ddaa9901298b",
+      "git_blob": "5db63cd93f8309d559a618d8bc09c57f6ba4b37b"
+    },
+    "source_repair/complete_source_repair.md": {
+      "bytes": 16339,
+      "sha256": "c3b19248dce80c48d0e40f40af1681acd1c6c9f1b6f18cb12222289bcfbc7e9e",
+      "git_blob": "693e62db1e8414ab1bc90c1911e5c4d1d7485a8e"
+    },
+    "source_repair/complete_source_repair_receipt.json": {
+      "bytes": 3648,
+      "sha256": "6e89bf28da2ce144b4a342f17c58f93e282e4cb18fb4ebb85d9040464dc586e3",
+      "git_blob": "b38bc6f3a5b0c623026611c5c214599928823a0d"
+    },
+    "source_repair/immutable_sources.json": {
+      "bytes": 2583,
+      "sha256": "03df24954f8c71df55348749e4fd923e967cfc1c5cf52ba15b8c69eeb079c051",
+      "git_blob": "352dfaab98f77774451c8aeb7b5cb03467416506"
+    },
+    "source_repair/independent_review.md": {
+      "bytes": 6391,
+      "sha256": "bc912e7aeec35895b9da14d22838eb6bf418c4bb99063039d81a12899f59d811",
+      "git_blob": "be71e0e04c54a0cce84c6a7cebfc28b947d984b4"
+    },
+    "source_repair/smooth_repair_long_arc.md": {
+      "bytes": 8976,
+      "sha256": "fc8970ca2435eabd5b6805524ba73ffb81cc5bf7adc711fc62566e4452e0fa12",
+      "git_blob": "863d036485a0ce705d85b07fc5c3e479b3ef8a7c"
+    },
+    "source_repair/source_repair_manifest.json": {
+      "bytes": 1338,
+      "sha256": "abd36d38058bd86ff81cf0d77a171b5c6a08ebcb28c6825af0c01a465e4518d7",
+      "git_blob": "2c8eeb8139cf8a502877d526c895c6504aab5ba1"
+    },
+    "source_repair/verify_complete_source_repair.py": {
+      "bytes": 10503,
+      "sha256": "a86dadd241ad3ccdfa865108bbe26d2a6cad5140b6c0594baa388983f757fec4",
+      "git_blob": "c41c35b43026c5b3853a1d721d36a17bd9f76ca3"
+    }
+  },
+  "existing_readme_candidate": {
+    "bytes": 42365,
+    "sha256": "b8082e50bd6fa1b56de40f614fe5d3a8ccbb25b458157502264ba1dd8b4489e4",
+    "git_blob": "e5cf77d3e44eeedc6250c2b6f612b59c6bf1b3e5"
+  }
+}
