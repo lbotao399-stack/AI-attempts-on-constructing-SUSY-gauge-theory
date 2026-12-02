@@ -93,6 +93,8 @@ Li Botao, human operator. OpenAI Codex, calculation and Lean replay. The separat
 
 47. At fixed negative mass the complete ordered Majorana coefficient with odd source counts on two separated regions decays exponentially in their distance on every gauge field, including through physical zeros, in units of the regular vacuum magnitude. At the prescribed endpoint the damped curvature-only reference already exceeds the absolute vacuum by a factor at least $\exp(cN^{4-3/2^{34}})$. Keeping a finite number of terms from the reduced log determinant also incurs this power in the log partition cost. [Pointwise locality and both Ward histories](saturated_odd_source_locality.md) · [Actual normalization loss](curvature_reference_normalization_cost.md) · [Exact replay](check_saturated_odd_source_locality.py)
 
+48. Clipping only the physical singular pairs gives pointwise exponential decay for each separated odd region pair, including exact kernels. In the signed subpole strip the sum of all positive-degree terminal blades after removing the conditional contact tends to zero on $\beta M^5/N\to0$. Every fixed set of additional physical marks has unscaled convergence for $M=2^j$, $N=2^j3^{3j}$. The clipping pressure at $m=-d$ has cubic onset in $a^2-d^2$ above the flat Wilson edge. [Physical spectral comparison and full marked sum](physical_clipped_source_locality.md) · [Clipping pressure and edge coefficients](physical_clipping_pressure.md) · [Exact replay](check_physical_clipped_source_locality.py)
+
 **Replay.** We built eight original massive-QCD Grassmann modules, fourteen more massive-QCD modules through the Wilson stencil, and the 56-module chiral dependency closure for the reflection-cone product with Lean 4.32.0. The new theorem `YM.QCD.Grass.majorana_degree_bound` uses the donor's blade coefficient norm. The site-decimation extension kernel-checks the four-shell inequality on any finite graph with these neighbor counts and checks every periodic residue. The third extension proves that a bound for a real-linear reading at every sign corner controls the same reading for every intermediate ordered product. This is the interpolation step in the averaged-density proof, including zero pair amplitudes. The fourth extension checks the submitted Wilson forward and backward double hops and the cyclic-time cofactor moment bound. Of nineteen named axiom checks, eighteen reported `propext`, `Classical.choice` and `Quot.sound`; the spin-factor product reported only `propext`. Input source blobs were compared with the two pinned Git trees. These are local slices of the two submissions. [Exact receipt](lean_receipt.json) · [Grassmann restriction](MajoranaRestriction.lean) · [Point-decimation certificate](PointDecimation.lean) · [Paired interpolation](GaussianCorners.lean) · [Temporal Ward moments](WardTemporalMoments.lean)
 
 Run in this directory, using a Lake project with the pinned Mathlib built for Lean 4.32.0.
@@ -150,6 +152,7 @@ python3 -I -B check_full_spatial_ward_mass.py
 python3 -I -B check_two_probe_ward_calibration.py
 python3 -I -B check_full_ward_breaking_spectrum.py
 python3 -I -B check_saturated_odd_source_locality.py
+python3 -I -B check_physical_clipped_source_locality.py
 python3 -I -B check_conditional_ward_envelope.py
 ```
 
