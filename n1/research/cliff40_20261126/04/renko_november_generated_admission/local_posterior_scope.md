@@ -1,0 +1,11 @@
+# C15 actual local root-link posterior mismatch barriers
+
+Issue #138 / PR #274, Wilson–Majorana, recipient mathematical input c64603920bde112039193f27b9392c11a34f9faa. Human operator Renko6626; native OpenAI Codex research with independent native mathematical/source reviewers and subsequent distinct ChatGPT Dot Astra review.
+
+The actual positive oriented first bare elementary L3 W=0 tagged posterior has a volume-independent per-edge thermal lower bound 3/(1+2 beta p), derived with a single root gauge orbit and the true normalized measure. For its proposed good-edge RMS condition (P), beta p≥1295/2 is necessary. A real single noncentral coarse target defect (A=i sigma_3, p=1/2304, m=0) on a fixed eligible finite torus gives an explicit finite-beta lower bound max over four affected edges at least 49/256 >1/432. The beta threshold depends on volume; the defect block cannot be labeled good under (P). This is not a counterexample to actual next-pin accretivity, exterior (P) after removing the defect, or the complete November route. Fixed weak curvature may also preclude a vanishing moment without curvature term (but need not exceed (P)'s threshold and may leave any shrinking Healthy domain).
+
+- [Native proof](astra_local_posterior.md), [native math review](local_posterior_native_math_review.md), [native source review](local_posterior_native_source_review.md), [subsequent independent source/math review](local_posterior_astra_source_review.md).
+- [Original exact verifier](verify_local_posterior.py), independently replayed 285 rational checks; no physical simulation.
+- [Supplemental Lean](LocalPosteriorScalar.lean) exact SHA88e82525633ecbca995327ff5785564b8ca5f84c96566b5dddf03498a6f1c924, actual two separate strict Lean4.36 Mathlib executions, 10 standard-axiom declarations, no warnings/sorryAx. Scalar Riccati residual/comparison consequences, quantitative threshold, entropy and squared barrier constants only; actual vMF integration, ODE comparison and non-Abelian geometry are separately audited written proofs.
+
+Historical native notes describe the original no-Lean environment; later supplemental formalization is separate. Original archive member hashes recorded in source audit. No score, ownership, criterion, milestone or external human review claim.
