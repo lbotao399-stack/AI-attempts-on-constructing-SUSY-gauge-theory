@@ -103,6 +103,9 @@ Li Botao, human operator. OpenAI Codex, calculation and Lean replay. The separat
 
 52. On every admitted period and $m\ge-b/\beta$ with $b<77/100$ inside the bare cap, the entire weighted vacuum-divided source norm has genuine physical absolute moments of order $1+z$ for each $z<1/4$. For nonnegative mass the order grows to $1+\kappa\beta^2$. Sparse internal spatial changes also give the fixed-order estimate in the compatible strict subpole interval and with the original clover links fixed on the stated conditional interval. Both integrated physical-time Ward determinants have exponentially accurate signed low-pair approximations relative to the current Wronskian in the running strip, and the same low pair sees both physical mass-spinor sheets with quantitative original probability. [All-period normalization and odd terminal lattice](all_period_clipped_normalization.md) · [True inverse moments and clover conditioning](angular_physical_inverse_moments.md) · [Oriented physical-time overlap](physical_clock_signed_low_overlap.md) · [Exact replay](check_physical_clock_signed_low_overlap.py)
 
+53. At the fixed negative endpoint and on the angular strip, independent one-link Wilson heat baths give unbiased finite-variance estimators for both original Ward determinants. Five candidates suffice. On the strip the second moment retains the separated clover envelope. A stopped signed-vacuum estimator controls the full source polynomial through moment order $\kappa_b\beta^2$ there. At the fixed endpoint its logarithmic cost in exact independent clipped fields is subextensive. The mass quotient itself has an unbiased finite-variance estimator at each regular cutoff. [Local heat baths](physical_ward_heat_baths.md) · [Signed normalization and regular quotient](physical_ward_stopping.md) · [Exact replay](check_physical_ward_sampling.py)
+
+
 
 
 
@@ -168,6 +171,7 @@ python3 -I -B check_wilson_spectral_edge_count.py
 python3 -I -B check_fixed_negative_clover_bulk.py
 python3 -I -B check_massive_shell_ward_fit.py
 python3 -I -B check_physical_clock_signed_low_overlap.py
+python3 -I -B check_physical_ward_sampling.py
 python3 -I -B check_conditional_ward_envelope.py
 ```
 
