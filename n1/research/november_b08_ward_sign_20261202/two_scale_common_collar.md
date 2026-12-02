@@ -1,0 +1,132 @@
+# A common small-field collar for the first two actual ratio-three Wilson–Majorana steps
+
+Task cliff40-16, Issue #150; B08/C15/C16 remain open. Original compact SU(2) links, adjoint Wilson r=1 gluino, periodic space and antiperiodic time. Fine lattice side N=9n with n≥2, intermediate side N/3, output side N/9. The two stages use their actual centered fermion averages with the gauge field of that stage, not two averages along a single fine field. The initial bare chart has |m|≤1/839808, β≥1; the two bare-normalized gauge noise penalties obey k_i∈[k_-,k_+] with 0<k_-≤k_+<∞ and enter as β k_i. Both original StepData patches are required to satisfy their `Branches` hypotheses (uniqueness on the minimizing branches and nonempty admissible fallback) as in the source; this is not a construction of new tag kernels. These are chart conditions on the actual trial knobs, not predictions of their shooting solution.
+
+Pinned motivation: [November QCD tune, lines 42–62](https://github.com/yang-mills-group/OpenAI-QCD-20261104/blob/53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7/proof/YM/Massive/Tuner/Shoot.lean#L42-L62) obtains a terminal interior fiber only after constructing an admitted chart; an excluded parameter has a wall in the extended terminal map. [QCD actual iteration](https://github.com/yang-mills-group/OpenAI-QCD-20261104/blob/53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7/proof/YM/QCD/Glass/Slide.lean#L49-L84) provides chart costs and preserves previous step laws along each surviving parameter. Its formal quadratic coordinate is not our separated physical Ward scalar. The actual Wilson projected maps below are defined by [ROUTE §1](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/cfdabc5d342474f46eaf425c24367afaa7c2d2e3/n1/research/october_recovery_20261125/ROUTE.md), [the physical kernel](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dcca26f87e9dd50114da3be53f0aa06591ec14cc/n1/research/cliff40_20261126/01/composed_kernel_and_gap.md) and the [original tagged gauge kernel](https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/RG/Block.lean#L19-L71). In particular the gauge noise kernel is not a delta constraint on the adjoint product of three fine links.
+
+## 1. A linked-field gap is not a pointwise two-step gap
+
+Write Q=Q_1(U) for the raw first normalized block average, R(U) for the second raw average evaluated on three-link straight products T(U) of the fine links, and R'=Q_2(V) for the actual second average on the independent intermediate gauge field V. The physical mean in each kernel is Q_i/√3; its independent contact is I/3. All transposes act on the spin-trivial real averages. The actual first Wilson fast matrix and its Schur output at fixed fine U are
+
+    A=D_W(m;U)+QᵀQ,       D₁(U)=3I−3Q A⁻¹ Qᵀ.
+
+The pinned bare variance at L=3 implies Re A≥g I, g=1/1296, uniformly on our chart. Norms ‖D_W‖≤13, ‖A‖≤14 and ‖D₁(U)+R'ᵀR'‖≤B₂=4+3/g follow from the Wilson stencil and contractions of the averages. No inverse of the physical D_W is used. Here and below Re M means (M+M†)/2.
+
+Consider a fine flat gauge field with all nontrivial links on the temporal seam, where the fundamental link is iσ₃. In the adjoint two-plane perpendicular to σ₃ the seam gauge sign cancels the antiperiodic spin sign. A fixed nonzero constant spinor v in this color plane is a genuine thermal covariantly constant vector. QᵀQ v=v and u=Qv is uniform on the intermediate lattice in the same spin convention. Then D₁(U)u=3m u/(1+m). On the independently retained intermediate gauge field V, use the same temporal holonomy and identity links except in one spatial direction, where all links have adjoint angle θ=2π/3 around σ₃. Both gauge fields are flat. The commuting path rotations make R'u=0: the sum in that direction is I+A_θ+A_θ⁻¹=0 on this plane. Consequently:
+
+- At m=0, the **actual unaveraged joint two-stage fast operator** has a kernel, because its first pivot A is invertible and the second Schur complement kills u.
+- At any strictly negative m in the chart, the same vector has negative Hermitian Rayleigh quotient for the second pivot. At θ=0 the fields are linked and the pivot is strictly accretive. Varying θ therefore necessarily crosses the *accretivity* boundary. This does not imply a nonnormal operator zero at m<0.
+- The actual tagged gauge kernel has strictly positive density at every U,V: positive noise in each admissible tag, nonnegative likelihood, likelihood sum one. The configuration pair is in its support. For m<0 the negative Rayleigh quotient persists on an open neighborhood. This rules out an all-pairs accretive pivot premise, not positivity of the gauge-averaged generated operator or the full body.
+
+## 2. Exact generated second quadratic and a local mismatch price
+
+With V fixed, define the first-step positive probability law on fine U and tags t by
+
+    ν_V(dU,dt) = const · p₀(U) ℓ(U,t) exp[−β E₁(U,t;V)] dU,
+    p₀(U)=Pf(C A)/Pf(C),
+    E₁=S_W(U)+k₁∑_e price(V_e prediction_t(U)_e⁻¹).
+
+The noise normalization and physical fermion kernel normalization are independent of U,t and cancel. For n_j=6|Λ_j|, we have g^(n₀)≤p₀≤14^(n₀) by invertibility and singular values, with positive oriented sign: the straight line from A to identity is accretive and obeys the Wilson charge reality. Integrating U at the first step gives the exact normalized retained polynomial
+
+    E₁,ferm(V,χ)=∫ exp[−χᵀ C D₁(U)χ/2] dν_V.
+
+Its logarithmic degree-two coefficient is D_gen(V)=∫D₁(U)dν_V; the higher degrees are retained, not discarded. Thus the second fast matrix of the actually generated quadratic is M₂,gen=D_gen+R'ᵀR'.
+
+**Linked half-penalty computation.** In the joint block matrix for fast fine and intermediate variables replace the second penalty by h=1/2,
+
+    J_h = [[A,−√3 Qᵀ], [−√3 Q, 3I+hRᵀR]].
+
+Eliminating the lower variable in the form leaves a fine Hermitian penalty h Qᵀ Rᵀ (3I+hRRᵀ)⁻¹ RQ, at least (1/7)(RQ)ᵀ(RQ). The linked L=9 variance [equation (16)](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dcca26f87e9dd50114da3be53f0aa06591ec14cc/n1/research/cliff40_20261126/01/composed_kernel_and_gap.md) gives ‖u‖²≤‖RQu‖²+209952∑_μ‖(T_μ−1)u‖². Since 1/7≥1/419904, the completed fine form is at least d‖u‖², d=m+1/419904. More precisely for intermediate vector v,
+
+    Re⟨(u,v),J_h(u,v)⟩ ≥ d‖u‖²+3‖v−Ku‖²,
+    K=√3(3I+hRᵀR)⁻¹Q,     ‖K‖≤1/√3.
+
+Weighted Cauchy–Schwarz in ‖v‖≤‖u‖/√3+‖v−Ku‖ shows that this form is at least γ(m)‖v‖², γ(m)=3d/(1+d). Set u=√3 A⁻¹ Qᵀv to identify the Schur pivot; no normality of A is assumed. Hence Re(D₁(U)+RᵀR/2)≥γ(m)I≥γ_* I, with γ_*=3/839809.
+
+**Actual penalty.** The elementary inequality ‖R'v‖²≥‖Rv‖²/2−‖(R'−R)v‖² yields a pointwise lower bound even on bad pairs. Define
+
+    D_loc(V)=max_{positive coarse e} E_{ν_V}‖Ad(V_e)−Ad(T(U)_e)‖².
+
+Every endpoint of a ratio-three cell has a convex distribution of paths of length ≤4 inside that cell. Telescoping both transported path products and Cauchy–Schwarz give an expected square of the endpoint transport difference at most 16 D_loc(V). The same norm holds for reversed edges, and matching fermion seam signs have norm one. A row has 81 endpoints, prefactor 1/9 and weights summing to one per endpoint: its squared output is bounded by (1/81) times the sum of the endpoint matrix-difference squares, times the squared input norm in that cell. Sum over disjoint cells, keeping v deterministic. Thus
+
+    E_{ν_V}‖(R'−R)v‖²≤16 D_loc(V)‖v‖²,
+    Re M₂,gen(V)≥(γ_*−16 D_loc(V)) I.                 (A)
+
+The maximum is **outside** the expectation. Rare discrepancies at separated bonds need not be simultaneously excluded. This sandwich directly proves the needed second Gaussian pivot on the true, gauge-averaged Stage-1 history from local second moments.
+
+## 3. The actual tagged law supplies a finite-geometry collar
+
+Use SU(2) quaternion chord distance |U−V|, so |U−V|²=2 price(UV⁻¹); ‖Ad U−Ad V‖≤2|U−V|. Denote the fixed patch radius by R_p=3(J+3), its number of patch points by M=(2R_p+1)^4, and its number of path orders by o. The following convenient constants are deliberately nonoptimal:
+
+    ℓ=64(R_p+3),   C_path=2ℓ⁴,   C_pr=4(2Mo+1)² C_path,
+    C_*=max(8 C_pr,16/k_-).
+
+They depend on the fixed StepData patch and noise bounds, not on N. If the stages use different choices, take the larger constants and patch sizes. For each positive coarse bond e, fix a lifted neighborhood B(e) containing the two patches and all reordered paths used below (a sup-distance 2ℓ box about its initial fine center suffices). Count a fundamental plaquette at most once in S_{B(e)}; a walk can revisit it and the bound below accounts for that by counting swaps. Let T(U)_e be the straight three-link transporter, including the matching AP spin sign only after taking the adjoint.
+
+We claim for every fine U and every simultaneous tag t that
+
+    |prediction_t(U)_e − T(U)_e|² ≤ C_pr S_{B(e)}(U),                 (B)
+    ‖Ad V_e−Ad T(U)_e‖²
+      ≤ C_*[S_{B(e)}(U)+k₁ price(V_e prediction_t(U)_e⁻¹)].        (C)
+
+**Path and predictor calculation.** Every path comparison used here is a comparison of lifted words with identical endpoints. For total word length ≤ℓ, swapping adjacent steps in distinct coordinate directions and cancelling inverse pairs compares it to the grouped coordinate word in at most ℓ² swaps. Each nontrivial swap gives one plaquette holonomy, conjugated by unitary products. Telescoping costs at most ℓ² times the largest chord defect in the encompassing B(e), hence squared at most C_path S_{B(e)}. This works on the torus by doing the swaps on the lift and charging each traversal even when it is a repeated plaquette.
+
+For the minimizing frame branch, the centered axial frame is a competitor and its score is ≤C_path S_{B(e)}/2. For each site z the summand comparing the origin to z along that same axial order has squared chord |h(z)−h_axial(z)|² and weight 1/(M² o) in the score (the price includes 1/2). Thus the actual selected frame differs from the axial frame by squared chord at most M² o C_path S_{B(e)}. For a fallback frame the two normalized paths differ by a single lifted loop and satisfy the same bound. In either case replacing the two frames in the straight connector at z by centered axial frames costs at most 2 M√o times √(C_path S_{B(e)}); the axial connector differs from the central straight transporter by one more lifted loop. All lengths fit ℓ: paths from a patch origin have length at most 4R_p; a normalized fallback word is at most 12R_p, and both sides of any connector comparison add a three-link straight bridge. For the minimizing predictor v, weighted comparison with the central transporter H=T(U)_e gives
+`|v−H|² ≤ 2 Σ_z w_z |v−Y_z|² + 2 Σ_z w_z|Y_z−H|² ≤ 4 max_z |Y_z−H|²`.
+A fallback predictor equals one Y_z. This proves (B). The two-factor chord triangle and adjoint bound prove (C). Definitions used here: [gauge frames and predictors](https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/RG/Patch.lean#L94-L164).
+
+This calculation also proves the *scalable local intake test* for the generated second quadratic:
+
+    sup_{V in chart, e} E_{ν_V}[
+        S_{B(e)}(U)+k₁ price(V_e prediction_t(U)_e⁻¹)
+    ] ≤ γ_*/(32 C_*)   ⇒   Re M₂,gen(V) ≥ γ_*/2.                (D)
+
+This is a posterior expectation at fixed **actual** V, not the forward unconditioned bond-noise average. The latter alone does not prove (D). And (D) does not give positivity of an expectation of Pfaffians of these matrices.
+
+**Finite actual estimate.** Fix any flat intermediate V⁰ and take V within quaternion sup distance η of V⁰. There is a flat fine lift U⁰ satisfying T(U⁰)=V⁰. For example, gauge the commuting holonomies of V⁰ to periodic seams, put the same commuting holonomies on the fine seams, and extend the coarse gauge transformation to the fine centers. At S_W(U⁰)=0 (B) implies prediction_t(U⁰)=V⁰ for all tags, exactly in fundamental SU(2). If all fine links lie within chord radius r≤1 of U⁰, then each plaquette defect is ≤8r², and each lifted path comparison in the proof of (B) is bounded instead by squared chord 16ℓ⁴r² (every swap has chord ≤4r). Hence
+
+    |prediction_t(U)_e−T(U)_e|² ≤ 8 C_pr r²,
+    |T(U)_e−V⁰_e| ≤ 3r.
+
+Let P₀=6N⁴, E₀=4N⁴, E₁=4(N/3)⁴ count fine plaquettes, fine links and intermediate links. On this product ball the total energy in ν_V obeys E₁(U,t;V)≤K_η η²+K_r r², with volume constants
+
+    K_η=(3/2) k_+ E₁,
+    K_r=8P₀+(k_+/2) E₁(27+24 C_pr).
+
+Here E₁ without arguments denotes the link count, whereas E₁(U,t;V) is the tagged energy. This ball estimate holds for all tags including the fallback, so it requires no estimate on one tag's individual likelihood. Haar measure of a chord ball of radius r is ≥r³/24: the polar subball of angle r suffices and sin θ≥θ/2 for 0≤θ≤1. Choose r=β^(-1/2), use p₀≥g^(n₀) on the ball, p₀≤14^(n₀) everywhere, and sum tag likelihoods. The genuine posterior then satisfies, for any x≥0,
+
+    ν_V(E₁(U,t;V)>x) ≤ min(1, exp[H_β−β(x−K_η η²)]),
+    H_β=n₀ log(14/g)+E₀ log 24+(3/2) E₀ log β+K_r,
+    E_{ν_V} E₁(U,t;V) ≤ K_η η²+(H_β+1)/β.                   (E)
+
+The last inequality follows by integrating the tail, splitting where its exponential becomes one. The use of a product Haar ball is an actual finite-geometry estimate, uniform in the flat center, the mass strip and k_1. It has H_β=O(N⁴(1+log β)), not O(log β) uniformly in cutoff.
+
+## 4. Full second fermion body and full second output
+
+Put ε_*=γ_*/(32 C_*). On the event E₁(U,t;V)≤ε_* every link mismatch is ≤C_* ε_* in squared norm. The cellwise deterministic version of the same inequality used in (A) gives Re M₂(U,V)≥γ_*/2, where M₂(U,V)=D₁(U)+R'ᵀR'. Its oriented Pfaffian p₂(U,V) is then at least a=(γ_*/2)^(n₁); globally |p₂(U,V)|≤b=B₂^(n₁). Both Pfaffians p₀,p₂ use division by the charge Pfaffian in their own variable space; Wilson charge reality gives a real p₂ even on bad pairs. The exact second Berezin integral at zero second output, before the gauge average over V, is a positive prescribed kernel constant times the first body and E_{ν_V} p₂, by Fubini. This identity includes every higher term of the generated incoming Grassmann polynomial, not just its quadratic. In particular requiring the explicit bounds
+
+    K_η η² ≤ ε_*/4,
+    (H_β+1)/β ≤ ε_*/4,
+    exp[H_β−(3/4)β ε_*] ≤ a/[2(a+b)]                         (F)
+
+yields simultaneously Re M₂,gen≥3γ_*/4 and E_{ν_V}p₂≥a/2. This proves positivity of the full second fermion body at V in this finite small-field chart. It does not imply that the normalized full-body factor is within distance one of unity, or that the full-body relative estimate for the irrelevant polymer series holds.
+
+There is also a statement for the **actual second gauge-pushed output body**, without dropping any bad intermediate configurations. At fixed output W all fine and intermediate gauge integrations run over the full original compact group. Use both sets of joint tags, with law proportional to
+
+    p₀(U) ℓ₁(U,t₁) ℓ₂(V,t₂) exp[−β E₀₂],
+    E₀₂=S_W(U)+k₁ Σ_{e₁} price(V_{e₁} prediction¹_{t₁}(U)_{e₁}⁻¹)
+                +k₂ Σ_{e₂} price(W_{e₂} prediction²_{t₂}(V)_{e₂}⁻¹).
+
+After normalization this is a positive probability. The full second output body is its p₂ expectation times positive kernel/normalization factors. If W is within η of a flat W⁰, lift W⁰ first to flat V⁰ then to flat U⁰. On the product r-balls of U and V about those lifts we now have
+
+    E₀₂ ≤ K_η,out η² + K_r,out r²,
+    K_η,out=(3/2) k_+ E₂,
+    K_r,out=8P₀+(k_+/2)[E₁(3+27+24 C_pr)+E₂(27+24 C_pr)],
+
+where E₂=4(N/9)⁴. The E₁(3+27+24 C_pr) term uses |V−V⁰|≤r rather than a fixed η at the first stage. The Haar product now costs E₀+E₁ links; each tag likelihood sum is still one. Replace K_η,K_r in (E) and (F) by these constants and E₀ in the Haar factors of H_β by E₀+E₁. Since E₀₂≤ε_* implies the same good first-stage mismatch condition, the complete second gauge-pushed output body is strictly positive at such W. This is a full integrated result, not a restriction of its intermediate law. There is no claim that the conditional body at every possible V is positive or that all coarse output W are in this collar.
+
+Both sets of inequalities (F) hold uniformly on the explicit types η≤cN^(-2), β≥C N⁴ log N with c sufficiently small and C sufficiently large depending only on k_± and the fixed patch. This follows because K_η=O(N⁴), H_β=O(N⁴[1+log β]) and log((a+b)/a)=O(N⁴); for β≥C N⁴ log N the ratio (1+log β)/β decreases. In the whole strip m can be tuned continuously across zero without hitting either of these particular first- or second-step structural boundaries on the stated collars. Any m=O(β⁻¹) eventually belongs to the strip, but the actual chart's required β scale is much larger than the physical β≈const·log N trajectory. The finite result also leaves the topological role of this collar at the eventual tuned Ward root unpaid.
+
+## Independent internal review and verification
+
+The separate ChatGPT RG lane checked the pinned Patch/Block predictor geometry, one-link local mismatch transfer (maximum of expectations, not the reverse), the two real oriented Pfaffian factors and full Berezin Fubini, and the finite-volume Gibbs budget on the original tagged law. The root reran `python3 -I -B verify_two_scale_common_collar.py`: 1,600 linked quadratic checks, seven AP/rotation controls, 1,080 path-weighted checks, and 53 signed-body/volume controls. These are finite algebra and geometry checks. Neither `beta` of order `log N` for the full body nor physical Ward shooting is concluded. No milestone credit.
