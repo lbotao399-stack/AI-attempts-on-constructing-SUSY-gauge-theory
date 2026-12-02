@@ -21,13 +21,13 @@ def mean_rows(fields):
             for channel in range(3)]
 
 
-def read_rows(record):
+def read_rows(record, period=36, floor_threshold=Fraction(1, 78)):
     channels = []
     floors = []
     for line in record['ward'].splitlines():
         tag, *data = line.split()
         if tag == 'converted':
-            assert int(data[0]) == 36 and int(data[1]) == record['origin']
+            assert int(data[0]) == period and int(data[1]) == record['origin']
         elif tag == 'spatial_floor':
             floors.append(Fraction(float.fromhex(data[0])))
         elif tag == 'cert_row':
@@ -35,7 +35,7 @@ def read_rows(record):
             a, b, c, d = (Fraction(float.fromhex(x)) for x in data[1:])
             assert a <= b and c <= d
             channels.append([(a, b), (c, d)])
-    assert len(channels) == 3 and len(floors) == 1 and floors[0] > Fraction(1, 78)
+    assert len(channels) == 3 and len(floors) == 1 and floors[0] > floor_threshold
     return channels
 
 
