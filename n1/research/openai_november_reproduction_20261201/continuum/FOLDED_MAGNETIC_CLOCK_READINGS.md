@@ -86,3 +86,53 @@ uses no separately measured \(j\) or folded \(g_\pm\).
 Sharper spin data may improve it. This is an exact finite-data
 implication, not an assertion that the original input values
 satisfy it.
+
+## Direct endpoint test: the clock expression is exactly the numerator
+
+The above clock expression has a second, simpler role. In the
+[pinned original Ward identity](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ec52621d5f3b68c565bc20562091d8332c18b6bb/n1/research/cliff40_20261126/15/b08_bv_current_bridge_20261201/signed/full_spinor_endpoint_margin.md#L24-L63),
+\(w=GK\Gamma u-d_u u\), \((w,u)_D=0\), and
+\(P/Z_N^2=(w,e)_D\). With \(M=(u,b)_D=(G+B_0-E_0)/2\),
+real polarization of the same coherent \(K\Gamma\) gives
+\(2(u,K\Gamma b)_D=d_u+d_b-d_e\). Consequently
+\[
+ \boxed{\quad -P/Z_N^2=C_{\rm clock}
+ =\tfrac12\big[(E_0-B_0)d_u+G(d_b-d_e)\big].\quad}
+\]
+Equivalently this is \((u,K\Gamma(Gb-Mu))_D\), or one quarter of the
+difference of the two gamma diagonals for \(u+(Gb-Mu)\) and
+\(u-(Gb-Mu)\). This is a sign and orientation cross-check, not a
+change of the original physical numerator. The original two-history
+means are still combined *after* integration. If each read is
+undivided with the same \(Z_N\), the common \(Z_N^2\) cancels.
+The first test at \(m=-1/2592\) is therefore a strictly positive
+joint enclosure of the boxed bracket on the original measure.
+Neither a midpoint approximation nor an independently supplied
+spin margin is needed for that direct test. A finite-cutoff
+enclosure does not prove uniformity or determinant nonvanishing.
+
+### Optional midpoint difference for the independent spectral contrast
+
+If bounding \(C\) independently is useful, write
+\(\ell_0=\lfloor N/2\rfloor\), \(\xi=N/2-\ell_0\), and
+\(\Delta_k(v)=c_{2,v}(\ell_0-k)-c_{2,v}(\ell_0)\) for \(k\ge2\)
+with both lags admitted. The actual paired scalar error satisfies
+\[
+ [\sinh h\,e^{-th/2}]^2
+ \le \tfrac2{k^2}[\cosh((\xi+k)h)-\cosh(\xi h)] .
+\]
+Indeed the difference on the right before its prefactor is
+\(2\sinh((\xi+k/2)h)\sinh(kh/2)\), and
+\(\sinh h\le (2/k)\sinh(kh/2)\). It works on both midpoint
+parities and the difference vanishes at zero gap. In the same
+paired measure, Cauchy–Schwarz bounds
+\[
+ |C-C_{\rm clock}|\le \frac{G}{\sqrt2\,k}
+ \min\!\left\{
+  \sqrt{\Delta_k(u)c_{2,r}(\ell_0)},\,
+  \sqrt{c_{2,u}(\ell_0)\Delta_k(r)}
+ \right\}.
+\]
+Take the smaller of this and the previous midpoint-norm estimate.
+This compares the spectral contrast to the exact readout, not
+an additional uncertainty on the boxed endpoint formula.
