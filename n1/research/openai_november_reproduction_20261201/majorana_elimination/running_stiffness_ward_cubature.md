@@ -30,6 +30,8 @@ $$
 $$
 suffice for the strict original lower-side sign. All three inputs in this inequality are finite sums. For fixed $N,\beta,m$ with $I(F)\ne0$, the sign test in the appropriate direction eventually succeeds as $d$ increases: Haar integrals of $F$, $F^2$ and one converge by the pointwise weight bounds and compactness, and $\eta\to0$.
 
+[One-history evaluation of these three moments, the degree-55 test and rigorous bounds for the full gauge normalization](single_history_ward_moments.md).
+
 ## Explicit link rule and source degree
 
 In a single quaternion link, the [two-copy exterior-power calculation](finite_wilson_link_cubature.md) gives degree at most two in the adjoint rotation, hence degree at most four in the quaternion, for the full hopping exponential. This bound passes to every Berezin coefficient. A selected pair of original fundamental clover leaves in one history shares no edge, including at $t\pm1$. It adds at most one to the quaternion degree of a given link. Sums of such marks preserve this bound. Thus $F^2$ has degree at most ten per link even after summing all spatial sites and cross terms. Each link belongs to six plaquettes. Its degree after including all $w_d$ is at most $D=6d+10$ in each of the three integrals.
