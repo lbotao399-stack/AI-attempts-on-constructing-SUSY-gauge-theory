@@ -1,0 +1,59 @@
+{
+  "status": "PASS",
+  "reviewer": "OpenAI ChatGPT, GPT-6 Astra Pro, /root/signed_slope_bridge",
+  "human_operator": "Li Botao",
+  "scope": "Two complete compact ordered-leading coefficient cases N=36 and N=96; no interacting sign or score credit.",
+  "reviewed_files": [
+    {
+      "filename": "compact_signed_current_test.md",
+      "bytes": 8150,
+      "sha256": "bd0b9f7a43a753e783def7552a631e04a38e65abee3ef33f3106a2b21af5ddf1"
+    },
+    {
+      "filename": "verify_compact_signed_current.py",
+      "bytes": 11719,
+      "sha256": "4ba542df0dd1d5394aedb074401490912411fb2527a1aa07b6cb8f1bcaa28a5d"
+    },
+    {
+      "filename": "compact_signed_sources.json",
+      "bytes": 1434,
+      "sha256": "e2f08c7d170179790efc34f8395a2fd7ca1e865b5eedbdf85f86eb1d8aa24b3e"
+    },
+    {
+      "filename": "compact_signed_receipt.json",
+      "bytes": 3383,
+      "sha256": "b108d85d89f76ded05701e40d0ec32ca217b7743e8fc7fb5bfaafd22f802b6e3"
+    }
+  ],
+  "review_files": [
+    {
+      "filename": "compact_signed_independent_review.md",
+      "bytes": 7043,
+      "sha256": "5b63839b23956b7d5fdb90f78434a4e4620972afd40578551f69b17a17daf034"
+    },
+    {
+      "filename": "review_verify_compact_signed.py",
+      "bytes": 6580,
+      "sha256": "06a8e841d7a8e19790e8df695258f93a5820a145d5bcb6307cc3192ea24b2652"
+    },
+    {
+      "filename": "compact_signed_independent_algebra.json",
+      "bytes": 321,
+      "sha256": "2eabcc8e301e5fab094e7db22a4305764331408789055f582d806e9400b9d6a1"
+    },
+    {
+      "filename": "compact_signed_independent_final_replay.json",
+      "bytes": 3383,
+      "sha256": "b108d85d89f76ded05701e40d0ec32ca217b7743e8fc7fb5bfaafd22f802b6e3"
+    }
+  ],
+  "independent_source_retrieval": true,
+  "fresh_source_blobs": 3,
+  "full_replay_byte_identical": true,
+  "independent_exact_assertions": 134,
+  "original_seven_moment_ast_preserved": true,
+  "N96_strict_upper_improvement_gt": "2/125",
+  "N36_improves_prior_bound": false,
+  "full_sources_and_thermal_orientations_retained": true,
+  "canonical_score_change": false
+}

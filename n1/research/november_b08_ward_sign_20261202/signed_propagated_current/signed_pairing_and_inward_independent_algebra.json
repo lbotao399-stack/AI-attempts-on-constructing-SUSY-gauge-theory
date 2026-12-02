@@ -1,0 +1,29 @@
+{
+  "assertions": 130,
+  "checker": {
+    "bytes": 5926,
+    "git_blob": "4625dd13814af98569365610b6615ecc31adb967",
+    "sha256": "840e9edf4ed58186bc5912ad77f98b709273e0cc2a0363a1ea3298c3750e38c1"
+  },
+  "groups": {
+    "exact negative derivative-energy multiplier": 1,
+    "exact opposite shifts with unchanged pair": 9,
+    "exact propagated-reader square subtraction": 1,
+    "independent positive factorization of full two-energy difference": 1,
+    "midpoint exact equality": 1,
+    "non-null subtraction shifts only its paid anchor": 1,
+    "original-cut exact equality": 1,
+    "rational equality endpoints": 36,
+    "rational full paired-kernel comparison": 72,
+    "retained nonnegative hyperbolic difference": 1,
+    "signed anchor center without positivity": 1,
+    "strict derivative Gram from both coherent orientations": 1,
+    "universal complex two-anchor solution": 1,
+    "whole complex null subtraction invariance": 1,
+    "whole complex source-square subtraction": 1,
+    "whole six-step derivative padding": 1
+  },
+  "reviewer": "OpenAI ChatGPT, GPT-6 Astra Pro, /root/signed_current_form",
+  "scope": "independently written universal algebra and exact paired-kernel checks; no physical gauge quadrature",
+  "status": "PASS"
+}

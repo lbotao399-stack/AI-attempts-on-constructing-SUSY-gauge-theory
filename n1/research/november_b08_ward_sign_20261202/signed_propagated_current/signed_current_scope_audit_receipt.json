@@ -1,0 +1,73 @@
+{
+  "status": "PASS",
+  "kind": "coordinating integration and scoring-scope audit",
+  "coordinator": "OpenAI ChatGPT, GPT-6 Astra Pro, /root",
+  "human_operator": "Li Botao",
+  "not_a_replacement_for_distinct_scientific_reviews": true,
+  "parent_commit": "cd64048bb5eb0a85b91bf3d5ea5d71c5f403c55a",
+  "canonical_main": "496b64b7c802cf87e13431a8b22630ea45a352a2",
+  "canonical_assessment_pin": "6628e24b45b30b59b79c3093d7aa6bb2efc15138",
+  "canonical_score": "1012/25",
+  "score_increased": false,
+  "primary_proofs": [
+    {
+      "filename": "signed_propagated_current_bound.md",
+      "bytes": 14346,
+      "sha256": "a45f02f15938dc15a2a635767ab8c01fd7baa89ac71ae3577293077b69fdfcac",
+      "git_blob": "9f865be697bdba4e2d74abb02b38d4a3da280e78"
+    },
+    {
+      "filename": "inward_current_lower_bound.md",
+      "bytes": 11336,
+      "sha256": "933aa34e7c85209373e582fbd4c8a13f27742a39275f4393a56496edcc274822",
+      "git_blob": "765d8ee484ef72721a121234d234a75875b1d2a5"
+    },
+    {
+      "filename": "signed_electric_magnetic_current_cut.md",
+      "bytes": 17250,
+      "sha256": "ad61047d6107a05578be7498377566d06f963fa76c1076a3d7f2d668d81ca9fd",
+      "git_blob": "5ddbee0cc7c8f7a15065c91274b1523cf41da4fb"
+    },
+    {
+      "filename": "compact_signed_current_test.md",
+      "bytes": 8150,
+      "sha256": "bd0b9f7a43a753e783def7552a631e04a38e65abee3ef33f3106a2b21af5ddf1",
+      "git_blob": "6f397fc97482cb49948f6229dd38cf942b27681f"
+    }
+  ],
+  "scientific_review_receipts": [
+    {
+      "filename": "signed_propagated_current_independent_review_receipt.json",
+      "bytes": 2929,
+      "sha256": "922a42e371fb0597b0d05ec848b91a4de23110de6ca5991f54c593bb0d0911dd",
+      "git_blob": "5d84ca5c03fbe08d25ec8f85aca22eb006f563bb"
+    },
+    {
+      "filename": "inward_current_independent_review_receipt.json",
+      "bytes": 2629,
+      "sha256": "91a8c2de4c783e17b79d7da0eb65398534369ec9225805026a88e6e9ba5ded1a",
+      "git_blob": "197521cdd970159b1a1b9cb13ce9efb475f0c7d8"
+    },
+    {
+      "filename": "current_form_independent_review_receipt.json",
+      "bytes": 6070,
+      "sha256": "4344284c0c0338eec1915e821f07476b62f5126ff7735d290f31393a8b56713a",
+      "git_blob": "a91ed03fa4f3081caafaebf3a905b864d2f824b1"
+    },
+    {
+      "filename": "compact_signed_independent_review_receipt.json",
+      "bytes": 2047,
+      "sha256": "752faea09f800317f5b53e11bb60e795cc545ecf84693538000328ac30e3252d",
+      "git_blob": "0b0d43eb45691ac2bd10cf97394fa621817e303f"
+    }
+  ],
+  "audit": {
+    "filename": "signed_current_scope_audit.md",
+    "bytes": 7579,
+    "sha256": "0545e2c03365f2c25d6c6872c1cae9f381d79d9a6423b2123a87b5b2d774f92a",
+    "git_blob": "9c7317213faac68375c3405320a03c09ebe4b6cb"
+  },
+  "B08_3_3_closed": false,
+  "full_interacting_integral_executed": false,
+  "formal_proof_assistant_build_executed": false
+}

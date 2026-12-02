@@ -1,0 +1,115 @@
+{
+  "status": "PASS",
+  "arithmetic": "exact outward dyadic rational intervals, 176 bits",
+  "sources": [
+    {
+      "cache_file": "verify_wide_negative_thermal.py",
+      "git_blob": "441c19006c7c5ff4afc70555140a2cf40256bc77",
+      "sha256": "aa7d0f68856d91d7c51407b716727946ce3e4b900ff75499b359ed4612376f25",
+      "bytes": 9325
+    },
+    {
+      "cache_file": "verify_compact_initial_transverse.py",
+      "git_blob": "9e961e7b742127b7cee21b0b6d7e89ce7db26e62",
+      "sha256": "b9973aa875efb1e2e6cf9957c499ff0c7f6c7a2ddf374108bfcadcee4bb4dbc0",
+      "bytes": 7352
+    },
+    {
+      "cache_file": "compact_initial_transverse_bound.md",
+      "git_blob": "b567df2524643debdac0a0c93474fe48fc132ecf",
+      "sha256": "791f03bbe7c42117ef667292607865b9dcf44f0c4be9db1afb23236b607a83c2",
+      "bytes": 13398
+    }
+  ],
+  "periods": [
+    {
+      "N": 36,
+      "original_clock": 12,
+      "reader_cut": 11,
+      "residual_cut": 13,
+      "spatial_modes_per_cut": 46656,
+      "distinct_cuts": 3,
+      "temporal_orientations": 4,
+      "complete_moments_per_readout": 14,
+      "scope": "complete compact ordered leading coefficient; not the interacting logarithmic ray",
+      "signed_center_over_original_derivative": [
+        615550258161,
+        615550258162,
+        1000000000000
+      ],
+      "fluctuation_over_original_derivative": [
+        21492262023,
+        21492262024,
+        1000000000000
+      ],
+      "signed_upper_over_original_derivative": [
+        637042520184,
+        637042520185,
+        1000000000000
+      ],
+      "previous_positive_weight_cauchy_squared_ratio": [
+        380225993217,
+        380225993218,
+        1000000000000
+      ],
+      "improves_previous_upper_certificate": false,
+      "actual_pairing_over_original_derivative": [
+        597351107547,
+        597351107548,
+        1000000000000
+      ],
+      "numerator_upper_over_original_derivative": [
+        -241971653211,
+        -241971653210,
+        1000000000000
+      ],
+      "strict_compact_sign_certified": true,
+      "score_claim": false
+    },
+    {
+      "N": 96,
+      "original_clock": 32,
+      "reader_cut": 28,
+      "residual_cut": 36,
+      "spatial_modes_per_cut": 884736,
+      "distinct_cuts": 3,
+      "temporal_orientations": 4,
+      "complete_moments_per_readout": 14,
+      "scope": "complete compact ordered leading coefficient; not the interacting logarithmic ray",
+      "signed_center_over_original_derivative": [
+        261105907518,
+        261105907523,
+        1000000000000
+      ],
+      "fluctuation_over_original_derivative": [
+        31319404882,
+        31637154159,
+        1000000000000
+      ],
+      "signed_upper_over_original_derivative": [
+        292425312400,
+        292743061682,
+        1000000000000
+      ],
+      "previous_positive_weight_cauchy_squared_ratio": [
+        95548128558,
+        95548128563,
+        1000000000000
+      ],
+      "improves_previous_upper_certificate": true,
+      "actual_pairing_over_original_derivative": [
+        291928526548,
+        291928526549,
+        1000000000000
+      ],
+      "numerator_upper_over_original_derivative": [
+        -471716458400,
+        -471504625545,
+        1000000000000
+      ],
+      "strict_compact_sign_certified": true,
+      "score_claim": false
+    }
+  ],
+  "verifier_sha256": "4ba542df0dd1d5394aedb074401490912411fb2527a1aa07b6cb8f1bcaa28a5d"
+}

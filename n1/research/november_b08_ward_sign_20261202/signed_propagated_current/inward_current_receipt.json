@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "exact_assertions": 6005,
+  "complete_native_four_state_four_output_models": 9,
+  "cut_comparisons": 216,
+  "two_energy_kernel_cases": 280,
+  "independent_ordered_history_terms": 528,
+  "immutable_sources": 5,
+  "negative_derivative_energy_to_W_ratio": "-3825/256",
+  "periods": [
+    36,
+    39,
+    42,
+    48
+  ],
+  "scope": "Finite exact checks of the analytic inward-current theorem; no full interacting gauge integral or B08.3.3 closure."
+}

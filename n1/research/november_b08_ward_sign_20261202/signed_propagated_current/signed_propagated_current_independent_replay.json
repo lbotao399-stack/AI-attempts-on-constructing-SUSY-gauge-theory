@@ -1,0 +1,735 @@
+{
+  "status": "PASS",
+  "scope": "finite exact algebra; no interacting Wilson Haar quadrature",
+  "author": "OpenAI ChatGPT, GPT-6 Astra Pro, /root/signed_pairing",
+  "human_operator": "Li Botao",
+  "primary_assertions": 11700,
+  "inherited_coherent_source_assertions": 15360,
+  "full_fock_states_per_fixture": 4,
+  "complete_spinor_outputs": 4,
+  "independent_ordered_history_pairs": 5120,
+  "opposite_cut_cases": 75,
+  "fixtures": [
+    {
+      "period": 36,
+      "family": "complex_mixed",
+      "ward_weight": "positive",
+      "derivative_energy_sign": 1,
+      "cuts": [
+        {
+          "reader_cut": 12,
+          "residual_cut": 12,
+          "signed_null_positive": true,
+          "gram_positive": true,
+          "signed_remainder_verified": true
+        },
+        {
+          "reader_cut": 11,
+          "residual_cut": 13,
+          "signed_null_positive": true,
+          "gram_positive": true,
+          "signed_remainder_verified": true
+        },
+        {
+          "reader_cut": 9,
+          "residual_cut": 15,
+          "signed_null_positive": true,
+          "gram_positive": true,
+          "signed_remainder_verified": true
+        },
+        {
+          "reader_cut": 6,
+          "residual_cut": 18,
+          "signed_null_positive": true,
+          "gram_positive": true,
+          "signed_remainder_verified": true
+        }
+      ],
+      "coherent_source_assertions": 768
+    },
+    {
+      "period": 36,
+      "family": "polarized",
+      "ward_weight": "indefinite",
+      "derivative_energy_sign": -1,
+      "cuts": [
+        {
+          "reader_cut": 12,
+          "residual_cut": 12,
+          "signed_null_positive": true,
+          "gram_positive": true,
+          "signed_remainder_verified": true
+        },
+        {
+          "reader_cut": 11,
+          "residual_cut": 13,
+          "signed_null_positive": true,
+          "gram_positive": true,
+          "signed_remainder_verified": true
+        },
+        {
+          "reader_cut": 9,
+          "residual_cut": 15,
+          "signed_null_positive": true,
+          "gram_positive": true,
+          "signed_remainder_verified": true
+        },
+        {
+          "reader_cut": 6,
+          "residual_cut": 18,
+          "signed_null_positive": true,
+          "gram_positive": true,
+          "signed_remainder_verified": true
+        }
+      ],
+      "coherent_source_assertions": 768
+    },
+    {
+      "period": 36,
+      "family": "small_positive",
+      "ward_weight": "positive",
+      "derivative_energy_sign": 1,
+      "cuts": [
+        {
+          "reader_cut": 12,
+          "residual_cut": 12,
+          "signed_null_positive": true,
+          "gram_positive": true,
+          "signed_remainder_verified": true
+        },
+        {
+          "reader_cut": 11,
+          "residual_cut": 13,
+          "signed_null_positive": true,
+          "gram_positive": true,
+          "signed_remainder_verified": true
+        },
+        {
+          "reader_cut": 9,
+          "residual_cut": 15,
+          "signed_null_positive": true,
+          "gram_positive": true,
+          "signed_remainder_verified": true
+        },
+        {
+          "reader_cut": 6,
+          "residual_cut": 18,
+          "signed_null_positive": true,
+          "gram_positive": true,
+          "signed_remainder_verified": true
+        }
+      ],
+      "coherent_source_assertions": 768
+    },
+    {
+      "period": 36,
+      "family": "negative",
+      "ward_weight": "positive",
+      "derivative_energy_sign": 1,
+      "cuts": [
+        {
+          "reader_cut": 12,
+          "residual_cut": 12,
+          "signed_null_positive": true,
+          "gram_positive": true,
+          "signed_remainder_verified": true
+        },
+        {
+          "reader_cut": 11,
+          "residual_cut": 13,
+          "signed_null_positive": true,
+          "gram_positive": true,
+          "signed_remainder_verified": true
+        },
+        {
+          "reader_cut": 9,
+          "residual_cut": 15,
+          "signed_null_positive": true,
+          "gram_positive": true,
+          "signed_remainder_verified": true
+        },
+        {
+          "reader_cut": 6,
+          "residual_cut": 18,
+          "signed_null_positive": true,
+          "gram_positive": true,
+          "signed_remainder_verified": true
+        }
+      ],
+      "coherent_source_assertions": 768
+    },
+    {
+      "period": 36,
+      "family": "singular",
+      "ward_weight": "singular",
+      "derivative_energy_sign": 1,
+      "cuts": [
+        {
+          "reader_cut": 12,
+          "residual_cut": 12,
+          "signed_null_positive": true,
+          "gram_positive": true,
+          "signed_remainder_verified": true
+        },
+        {
+          "reader_cut": 11,
+          "residual_cut": 13,
+          "signed_null_positive": true,
+          "gram_positive": true,
+          "signed_remainder_verified": true
+        },
+        {
+          "reader_cut": 9,
+          "residual_cut": 15,
+          "signed_null_positive": true,
+          "gram_positive": true,
+          "signed_remainder_verified": true
+        },
+        {
+          "reader_cut": 6,
+          "residual_cut": 18,
+          "signed_null_positive": true,
+          "gram_positive": true,
+          "signed_remainder_verified": true
+        }
+      ],
+      "coherent_source_assertions": 768
+    },
+    {
+      "period": 39,
+      "family": "complex_mixed",
+      "ward_weight": "positive",
+      "derivative_energy_sign": 1,
+      "cuts": [
+        {
+          "reader_cut": 13,
+          "residual_cut": 13,
+          "signed_null_positive": true,
+          "gram_positive": true,
+          "signed_remainder_verified": true
+        },
+        {
+          "reader_cut": 12,
+          "residual_cut": 14,
+          "signed_null_positive": true,
+          "gram_positive": true,
+          "signed_remainder_verified": true
+        },
+        {
+          "reader_cut": 10,
+          "residual_cut": 16,
+          "signed_null_positive": true,
+          "gram_positive": true,
+          "signed_remainder_verified": true
+        }
+      ],
+      "coherent_source_assertions": 768
+    },
+    {
+      "period": 39,
+      "family": "polarized",
+      "ward_weight": "indefinite",
+      "derivative_energy_sign": -1,
+      "cuts": [
+        {
+          "reader_cut": 13,
+          "residual_cut": 13,
+          "signed_null_positive": true,
+          "gram_positive": true,
+          "signed_remainder_verified": true
+        },
+        {
+          "reader_cut": 12,
+          "residual_cut": 14,
+          "signed_null_positive": true,
+          "gram_positive": true,
+          "signed_remainder_verified": true
+        },
+        {
+          "reader_cut": 10,
+          "residual_cut": 16,
+          "signed_null_positive": true,
+          "gram_positive": true,
+          "signed_remainder_verified": true
+        }
+      ],
+      "coherent_source_assertions": 768
+    },
+    {
+      "period": 39,
+      "family": "small_positive",
+      "ward_weight": "positive",
+      "derivative_energy_sign": 1,
+      "cuts": [
+        {
+          "reader_cut": 13,
+          "residual_cut": 13,
+          "signed_null_positive": true,
+          "gram_positive": true,
+          "signed_remainder_verified": true
+        },
+        {
+          "reader_cut": 12,
+          "residual_cut": 14,
+          "signed_null_positive": true,
+          "gram_positive": true,
+          "signed_remainder_verified": true
+        },
+        {
+          "reader_cut": 10,
+          "residual_cut": 16,
+          "signed_null_positive": true,
+          "gram_positive": true,
+          "signed_remainder_verified": true
+        }
+      ],
+      "coherent_source_assertions": 768
+    },
+    {
+      "period": 39,
+      "family": "negative",
+      "ward_weight": "positive",
+      "derivative_energy_sign": 1,
+      "cuts": [
+        {
+          "reader_cut": 13,
+          "residual_cut": 13,
+          "signed_null_positive": true,
+          "gram_positive": true,
+          "signed_remainder_verified": true
+        },
+        {
+          "reader_cut": 12,
+          "residual_cut": 14,
+          "signed_null_positive": true,
+          "gram_positive": true,
+          "signed_remainder_verified": true
+        },
+        {
+          "reader_cut": 10,
+          "residual_cut": 16,
+          "signed_null_positive": true,
+          "gram_positive": true,
+          "signed_remainder_verified": true
+        }
+      ],
+      "coherent_source_assertions": 768
+    },
+    {
+      "period": 39,
+      "family": "singular",
+      "ward_weight": "singular",
+      "derivative_energy_sign": 1,
+      "cuts": [
+        {
+          "reader_cut": 13,
+          "residual_cut": 13,
+          "signed_null_positive": true,
+          "gram_positive": true,
+          "signed_remainder_verified": true
+        },
+        {
+          "reader_cut": 12,
+          "residual_cut": 14,
+          "signed_null_positive": true,
+          "gram_positive": true,
+          "signed_remainder_verified": true
+        },
+        {
+          "reader_cut": 10,
+          "residual_cut": 16,
+          "signed_null_positive": true,
+          "gram_positive": true,
+          "signed_remainder_verified": true
+        }
+      ],
+      "coherent_source_assertions": 768
+    },
+    {
+      "period": 48,
+      "family": "complex_mixed",
+      "ward_weight": "positive",
+      "derivative_energy_sign": 1,
+      "cuts": [
+        {
+          "reader_cut": 16,
+          "residual_cut": 16,
+          "signed_null_positive": true,
+          "gram_positive": true,
+          "signed_remainder_verified": true
+        },
+        {
+          "reader_cut": 15,
+          "residual_cut": 17,
+          "signed_null_positive": true,
+          "gram_positive": true,
+          "signed_remainder_verified": true
+        },
+        {
+          "reader_cut": 13,
+          "residual_cut": 19,
+          "signed_null_positive": true,
+          "gram_positive": true,
+          "signed_remainder_verified": true
+        },
+        {
+          "reader_cut": 8,
+          "residual_cut": 24,
+          "signed_null_positive": true,
+          "gram_positive": true,
+          "signed_remainder_verified": true
+        }
+      ],
+      "coherent_source_assertions": 768
+    },
+    {
+      "period": 48,
+      "family": "polarized",
+      "ward_weight": "indefinite",
+      "derivative_energy_sign": -1,
+      "cuts": [
+        {
+          "reader_cut": 16,
+          "residual_cut": 16,
+          "signed_null_positive": true,
+          "gram_positive": true,
+          "signed_remainder_verified": true
+        },
+        {
+          "reader_cut": 15,
+          "residual_cut": 17,
+          "signed_null_positive": true,
+          "gram_positive": true,
+          "signed_remainder_verified": true
+        },
+        {
+          "reader_cut": 13,
+          "residual_cut": 19,
+          "signed_null_positive": true,
+          "gram_positive": true,
+          "signed_remainder_verified": true
+        },
+        {
+          "reader_cut": 8,
+          "residual_cut": 24,
+          "signed_null_positive": true,
+          "gram_positive": true,
+          "signed_remainder_verified": true
+        }
+      ],
+      "coherent_source_assertions": 768
+    },
+    {
+      "period": 48,
+      "family": "small_positive",
+      "ward_weight": "positive",
+      "derivative_energy_sign": 1,
+      "cuts": [
+        {
+          "reader_cut": 16,
+          "residual_cut": 16,
+          "signed_null_positive": true,
+          "gram_positive": true,
+          "signed_remainder_verified": true
+        },
+        {
+          "reader_cut": 15,
+          "residual_cut": 17,
+          "signed_null_positive": true,
+          "gram_positive": true,
+          "signed_remainder_verified": true
+        },
+        {
+          "reader_cut": 13,
+          "residual_cut": 19,
+          "signed_null_positive": true,
+          "gram_positive": true,
+          "signed_remainder_verified": true
+        },
+        {
+          "reader_cut": 8,
+          "residual_cut": 24,
+          "signed_null_positive": true,
+          "gram_positive": true,
+          "signed_remainder_verified": true
+        }
+      ],
+      "coherent_source_assertions": 768
+    },
+    {
+      "period": 48,
+      "family": "negative",
+      "ward_weight": "positive",
+      "derivative_energy_sign": 1,
+      "cuts": [
+        {
+          "reader_cut": 16,
+          "residual_cut": 16,
+          "signed_null_positive": true,
+          "gram_positive": true,
+          "signed_remainder_verified": true
+        },
+        {
+          "reader_cut": 15,
+          "residual_cut": 17,
+          "signed_null_positive": true,
+          "gram_positive": true,
+          "signed_remainder_verified": true
+        },
+        {
+          "reader_cut": 13,
+          "residual_cut": 19,
+          "signed_null_positive": true,
+          "gram_positive": true,
+          "signed_remainder_verified": true
+        },
+        {
+          "reader_cut": 8,
+          "residual_cut": 24,
+          "signed_null_positive": true,
+          "gram_positive": true,
+          "signed_remainder_verified": true
+        }
+      ],
+      "coherent_source_assertions": 768
+    },
+    {
+      "period": 48,
+      "family": "singular",
+      "ward_weight": "singular",
+      "derivative_energy_sign": 1,
+      "cuts": [
+        {
+          "reader_cut": 16,
+          "residual_cut": 16,
+          "signed_null_positive": true,
+          "gram_positive": true,
+          "signed_remainder_verified": true
+        },
+        {
+          "reader_cut": 15,
+          "residual_cut": 17,
+          "signed_null_positive": true,
+          "gram_positive": true,
+          "signed_remainder_verified": true
+        },
+        {
+          "reader_cut": 13,
+          "residual_cut": 19,
+          "signed_null_positive": true,
+          "gram_positive": true,
+          "signed_remainder_verified": true
+        },
+        {
+          "reader_cut": 8,
+          "residual_cut": 24,
+          "signed_null_positive": true,
+          "gram_positive": true,
+          "signed_remainder_verified": true
+        }
+      ],
+      "coherent_source_assertions": 768
+    },
+    {
+      "period": 96,
+      "family": "complex_mixed",
+      "ward_weight": "positive",
+      "derivative_energy_sign": 1,
+      "cuts": [
+        {
+          "reader_cut": 32,
+          "residual_cut": 32,
+          "signed_null_positive": true,
+          "gram_positive": true,
+          "signed_remainder_verified": true
+        },
+        {
+          "reader_cut": 31,
+          "residual_cut": 33,
+          "signed_null_positive": true,
+          "gram_positive": true,
+          "signed_remainder_verified": true
+        },
+        {
+          "reader_cut": 29,
+          "residual_cut": 35,
+          "signed_null_positive": true,
+          "gram_positive": true,
+          "signed_remainder_verified": true
+        },
+        {
+          "reader_cut": 16,
+          "residual_cut": 48,
+          "signed_null_positive": true,
+          "gram_positive": true,
+          "signed_remainder_verified": true
+        }
+      ],
+      "coherent_source_assertions": 768
+    },
+    {
+      "period": 96,
+      "family": "polarized",
+      "ward_weight": "indefinite",
+      "derivative_energy_sign": -1,
+      "cuts": [
+        {
+          "reader_cut": 32,
+          "residual_cut": 32,
+          "signed_null_positive": true,
+          "gram_positive": true,
+          "signed_remainder_verified": true
+        },
+        {
+          "reader_cut": 31,
+          "residual_cut": 33,
+          "signed_null_positive": true,
+          "gram_positive": true,
+          "signed_remainder_verified": true
+        },
+        {
+          "reader_cut": 29,
+          "residual_cut": 35,
+          "signed_null_positive": true,
+          "gram_positive": true,
+          "signed_remainder_verified": true
+        },
+        {
+          "reader_cut": 16,
+          "residual_cut": 48,
+          "signed_null_positive": true,
+          "gram_positive": true,
+          "signed_remainder_verified": true
+        }
+      ],
+      "coherent_source_assertions": 768
+    },
+    {
+      "period": 96,
+      "family": "small_positive",
+      "ward_weight": "positive",
+      "derivative_energy_sign": 1,
+      "cuts": [
+        {
+          "reader_cut": 32,
+          "residual_cut": 32,
+          "signed_null_positive": true,
+          "gram_positive": true,
+          "signed_remainder_verified": true
+        },
+        {
+          "reader_cut": 31,
+          "residual_cut": 33,
+          "signed_null_positive": true,
+          "gram_positive": true,
+          "signed_remainder_verified": true
+        },
+        {
+          "reader_cut": 29,
+          "residual_cut": 35,
+          "signed_null_positive": true,
+          "gram_positive": true,
+          "signed_remainder_verified": true
+        },
+        {
+          "reader_cut": 16,
+          "residual_cut": 48,
+          "signed_null_positive": true,
+          "gram_positive": true,
+          "signed_remainder_verified": true
+        }
+      ],
+      "coherent_source_assertions": 768
+    },
+    {
+      "period": 96,
+      "family": "negative",
+      "ward_weight": "positive",
+      "derivative_energy_sign": 1,
+      "cuts": [
+        {
+          "reader_cut": 32,
+          "residual_cut": 32,
+          "signed_null_positive": true,
+          "gram_positive": true,
+          "signed_remainder_verified": true
+        },
+        {
+          "reader_cut": 31,
+          "residual_cut": 33,
+          "signed_null_positive": true,
+          "gram_positive": true,
+          "signed_remainder_verified": true
+        },
+        {
+          "reader_cut": 29,
+          "residual_cut": 35,
+          "signed_null_positive": true,
+          "gram_positive": true,
+          "signed_remainder_verified": true
+        },
+        {
+          "reader_cut": 16,
+          "residual_cut": 48,
+          "signed_null_positive": true,
+          "gram_positive": true,
+          "signed_remainder_verified": true
+        }
+      ],
+      "coherent_source_assertions": 768
+    },
+    {
+      "period": 96,
+      "family": "singular",
+      "ward_weight": "singular",
+      "derivative_energy_sign": 1,
+      "cuts": [
+        {
+          "reader_cut": 32,
+          "residual_cut": 32,
+          "signed_null_positive": true,
+          "gram_positive": true,
+          "signed_remainder_verified": true
+        },
+        {
+          "reader_cut": 31,
+          "residual_cut": 33,
+          "signed_null_positive": true,
+          "gram_positive": true,
+          "signed_remainder_verified": true
+        },
+        {
+          "reader_cut": 29,
+          "residual_cut": 35,
+          "signed_null_positive": true,
+          "gram_positive": true,
+          "signed_remainder_verified": true
+        },
+        {
+          "reader_cut": 16,
+          "residual_cut": 48,
+          "signed_null_positive": true,
+          "gram_positive": true,
+          "signed_remainder_verified": true
+        }
+      ],
+      "coherent_source_assertions": 768
+    }
+  ],
+  "source_files": 6,
+  "proof": {
+    "byte_length": 14346,
+    "sha256": "a45f02f15938dc15a2a635767ab8c01fd7baa89ac71ae3577293077b69fdfcac",
+    "git_blob_sha1": "9f865be697bdba4e2d74abb02b38d4a3da280e78"
+  },
+  "verifier": {
+    "byte_length": 16100,
+    "sha256": "61085d1f4f34c1441d0a7e2e6c40e19fdcf0ead7f6d8e90cb7996c8153876dbd",
+    "git_blob_sha1": "9adeba899dc4ddc1f4462d017fa27405b96cd0f9"
+  },
+  "source_manifest": {
+    "byte_length": 3004,
+    "sha256": "d0c97bb5d05d6faf963771734183344aab602a6221f5134bc07366d664a8a150",
+    "git_blob_sha1": "f023f2ef3c20267657edb2590c27ef3f6b817b4b"
+  }
+}

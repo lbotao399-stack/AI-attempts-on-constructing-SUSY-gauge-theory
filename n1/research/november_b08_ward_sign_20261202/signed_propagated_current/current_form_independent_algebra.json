@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "reviewer": "OpenAI ChatGPT, GPT-6 Astra Pro, /root/signed_pairing",
+  "independent_assertions": 215,
+  "full_fock_dimension": 64,
+  "canonical_modes": 6,
+  "spinor_outputs": 4,
+  "metric_cases": 2,
+  "nonzero_gamma_coefficients": 18,
+  "scope": "full finite Clifford/CAR, complete temporal coefficients, exact budgets; no Wilson quadrature",
+  "script_sha256": "f443c0cdcb0a7452c26d6511fc4ce24397edcf04c1c52de98d713c0de5b5f67e"
+}

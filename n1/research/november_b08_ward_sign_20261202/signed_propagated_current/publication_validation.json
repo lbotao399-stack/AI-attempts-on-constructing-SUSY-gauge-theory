@@ -1,0 +1,163 @@
+{
+  "status": "PASS",
+  "parent_commit": "cd64048bb5eb0a85b91bf3d5ea5d71c5f403c55a",
+  "primary_exact_assertions": 22493,
+  "inherited_coherent_source_assertions": 15360,
+  "independently_written_review_assertions": 479,
+  "all_four_primary_and_distinct_replay_receipts_byte_identical": true,
+  "reviewed_hash_bindings_verified": 35,
+  "manifest_source_records": 22,
+  "distinct_source_blobs": 14,
+  "source_records": [
+    {
+      "filename": "full_opposite_cut_refit.md",
+      "git_blob": "684e5a82705817fa1e5eff875407315be859653c",
+      "bytes": 17359,
+      "sha256": "05383c09f8fc884686531a5b5fa31b9d1d9f7b2cd9b91b9f46d9d90cb7c8e6ea"
+    },
+    {
+      "filename": "verify_full_opposite_cut_refit.py",
+      "git_blob": "17308f3e59aa6a2db728122507d2b6dc4cb81402",
+      "bytes": 21726,
+      "sha256": "6b80d61a17c91a62e3bad6f019a7ab305b023fda95150dc3b8b6bd87fa60fc9e"
+    },
+    {
+      "filename": "spectral_reader_slope.md",
+      "git_blob": "51e24fc8a044728217f9c1e604d6ac12117a8d5c",
+      "bytes": 18426,
+      "sha256": "68d609530d6b39d078bc29d4ef0ffd760112eaacb452d95050c5c78ac81554ed"
+    },
+    {
+      "filename": "native_reader_frame_correction.md",
+      "git_blob": "d1df40923feb50bac4c029e026af0e2fef08a5f0",
+      "bytes": 15394,
+      "sha256": "b4063b71adf4ec6e29e07797162735e3ba70348044faf7bee86887800631e2b3"
+    },
+    {
+      "filename": "residual_gram_ward_orientation.md",
+      "git_blob": "a70cf20098b6fcba78c3d0688e1edb5530cc73e0",
+      "bytes": 24203,
+      "sha256": "196e0bdb53474ee1398dc2d31a853cb6ba247496eaa8f939a75c3cbbb2bb8009"
+    },
+    {
+      "filename": "Calibration.lean",
+      "git_blob": "8302b0a7d1e41c3c48877bc86c54815501490b69",
+      "bytes": 10039,
+      "sha256": "847cf32f30bbff346e5a2209d9ec85651006b9247ced9f709e3795ffce2364d7"
+    },
+    {
+      "filename": "full_opposite_cut_refit.md",
+      "git_blob": "684e5a82705817fa1e5eff875407315be859653c",
+      "bytes": 17359,
+      "sha256": "05383c09f8fc884686531a5b5fa31b9d1d9f7b2cd9b91b9f46d9d90cb7c8e6ea"
+    },
+    {
+      "filename": "Calibration.lean",
+      "git_blob": "8302b0a7d1e41c3c48877bc86c54815501490b69",
+      "bytes": 10039,
+      "sha256": "847cf32f30bbff346e5a2209d9ec85651006b9247ced9f709e3795ffce2364d7"
+    },
+    {
+      "filename": "spectral_reader_slope.md",
+      "git_blob": "51e24fc8a044728217f9c1e604d6ac12117a8d5c",
+      "bytes": 18426,
+      "sha256": "68d609530d6b39d078bc29d4ef0ffd760112eaacb452d95050c5c78ac81554ed"
+    },
+    {
+      "filename": "native_reader_frame_correction.md",
+      "git_blob": "d1df40923feb50bac4c029e026af0e2fef08a5f0",
+      "bytes": 15394,
+      "sha256": "b4063b71adf4ec6e29e07797162735e3ba70348044faf7bee86887800631e2b3"
+    },
+    {
+      "filename": "residual_gram_ward_orientation.md",
+      "git_blob": "a70cf20098b6fcba78c3d0688e1edb5530cc73e0",
+      "bytes": 24203,
+      "sha256": "196e0bdb53474ee1398dc2d31a853cb6ba247496eaa8f939a75c3cbbb2bb8009"
+    },
+    {
+      "filename": "complete_electric_outer_cut_coercivity.md",
+      "git_blob": "9d2c37f1ecb3ae4d803d21a0ff0206a3ea02f2c7",
+      "bytes": 20538,
+      "sha256": "e86e3892efac98380d9a9dd8f7477242e91f82e3cb6cb72864430c09bfe91d1f"
+    },
+    {
+      "filename": "complete_density_transfer_identity.md",
+      "git_blob": "4f815b2979b61e060ebbb6e5665692b1b1a53fe1",
+      "bytes": 23873,
+      "sha256": "efa2ea12048da11f1a621cc8742b82535dc62c68aef2f45c73fd1d8bfd82456c"
+    },
+    {
+      "filename": "native_reader_frame_correction.md",
+      "git_blob": "d1df40923feb50bac4c029e026af0e2fef08a5f0",
+      "bytes": 15394,
+      "sha256": "b4063b71adf4ec6e29e07797162735e3ba70348044faf7bee86887800631e2b3"
+    },
+    {
+      "filename": "original_color_fermion_contraction.md",
+      "git_blob": "c7583abcece761d8ac4a7362f31b2bc2f6291110",
+      "bytes": 23076,
+      "sha256": "226f6ca9a31659eb3891e6687a90533d20a8b1cfb9d949120a152eb841a33846"
+    },
+    {
+      "filename": "canonical_electric_metric_connection.md",
+      "git_blob": "8207ea7906e681cf9bbcdbfe8bc8905e7dcfcb7b",
+      "bytes": 14557,
+      "sha256": "a11eede503f217134280cb098467f3114e7908c95c2b4d84703018e7621a49f1"
+    },
+    {
+      "filename": "current_and_ward.md",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "bytes": 17273,
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "filename": "full_opposite_cut_refit.md",
+      "git_blob": "684e5a82705817fa1e5eff875407315be859653c",
+      "bytes": 17359,
+      "sha256": "05383c09f8fc884686531a5b5fa31b9d1d9f7b2cd9b91b9f46d9d90cb7c8e6ea"
+    },
+    {
+      "filename": "Calibration.lean",
+      "git_blob": "8302b0a7d1e41c3c48877bc86c54815501490b69",
+      "bytes": 10039,
+      "sha256": "847cf32f30bbff346e5a2209d9ec85651006b9247ced9f709e3795ffce2364d7"
+    },
+    {
+      "filename": "verify_wide_negative_thermal.py",
+      "git_blob": "441c19006c7c5ff4afc70555140a2cf40256bc77",
+      "bytes": 9325,
+      "sha256": "aa7d0f68856d91d7c51407b716727946ce3e4b900ff75499b359ed4612376f25"
+    },
+    {
+      "filename": "verify_compact_initial_transverse.py",
+      "git_blob": "9e961e7b742127b7cee21b0b6d7e89ce7db26e62",
+      "bytes": 7352,
+      "sha256": "b9973aa875efb1e2e6cf9957c499ff0c7f6c7a2ddf374108bfcadcee4bb4dbc0"
+    },
+    {
+      "filename": "compact_initial_transverse_bound.md",
+      "git_blob": "b567df2524643debdac0a0c93474fe48fc132ecf",
+      "bytes": 13398,
+      "sha256": "791f03bbe7c42117ef667292607865b9dcf44f0c4be9db1afb23236b607a83c2"
+    }
+  ],
+  "compact_periods": [
+    36,
+    96
+  ],
+  "complete_cuts_per_compact_period": 3,
+  "protected_files_to_preserve": 30,
+  "concurrent_source_files_to_preserve": 21,
+  "parent_readme_prefix_bytes_preserved": 75047,
+  "index_parent_baseline": "research index current: 96 directories",
+  "index_generator_git_blob": "3dc443f5f6b4144233ad2d437675d297c85325bf",
+  "index_fixture_scope": "Published paths and title/archive metadata only; not a scientific checkout.",
+  "score_change": 0,
+  "full_interacting_integral_executed": false,
+  "formal_build_executed": false,
+  "relative_document_links_verified": 11,
+  "index_check": "research index current: 96 directories",
+  "packet_files": 39,
+  "workstream_files": 347
+}

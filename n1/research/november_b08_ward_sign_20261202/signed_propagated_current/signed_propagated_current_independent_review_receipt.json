@@ -1,0 +1,73 @@
+{
+  "authorship_independent": true,
+  "human_operator": "Li Botao",
+  "independently_written_algebra": {
+    "bytes": 1249,
+    "file": "signed_pairing_and_inward_independent_algebra.json",
+    "git_blob": "0e3ec04d0a1146ed273fdfbfe0f8c29364279c51",
+    "sha256": "c9a520118ee672416834383eac2f39593801a621ffc16bc198393c3b0eb4c544"
+  },
+  "independently_written_checker": {
+    "bytes": 5926,
+    "file": "review_verify_signed_pairing_and_inward.py",
+    "git_blob": "4625dd13814af98569365610b6615ecc31adb967",
+    "sha256": "840e9edf4ed58186bc5912ad77f98b709273e0cc2a0363a1ea3298c3750e38c1"
+  },
+  "replay": {
+    "bytes": 19648,
+    "file": "signed_propagated_current_independent_replay.json",
+    "git_blob": "80f52666ce6702afa92648843aaa6368a35254f5",
+    "sha256": "856c152a4550801ffb7f29a6871e2a45bc54516d7655ea2ebc18280c52e8f2c9"
+  },
+  "replay_matches_author_bytes": true,
+  "review": {
+    "bytes": 5183,
+    "file": "signed_propagated_current_independent_review.md",
+    "git_blob": "a76f1f29eac728ae6d6f08bd62adeb3ea791e07c",
+    "sha256": "396244a863cf5285a9462fca89b0f5ec878ecb2ed8067a74dc14062bd34b5b6f"
+  },
+  "review_scope": "Analytic universal theorem and exact finite implementation at the stated scope; physical Ward endpoint unproved",
+  "reviewed_companion_dependency": {
+    "bytes": 11336,
+    "file": "inward_current_lower_bound.md",
+    "git_blob": "765d8ee484ef72721a121234d234a75875b1d2a5",
+    "sha256": "933aa34e7c85209373e582fbd4c8a13f27742a39275f4393a56496edcc274822"
+  },
+  "reviewed_files": [
+    {
+      "bytes": 14346,
+      "file": "signed_propagated_current_bound.md",
+      "git_blob": "9f865be697bdba4e2d74abb02b38d4a3da280e78",
+      "sha256": "a45f02f15938dc15a2a635767ab8c01fd7baa89ac71ae3577293077b69fdfcac"
+    },
+    {
+      "bytes": 16100,
+      "file": "verify_signed_propagated_current.py",
+      "git_blob": "9adeba899dc4ddc1f4462d017fa27405b96cd0f9",
+      "sha256": "61085d1f4f34c1441d0a7e2e6c40e19fdcf0ead7f6d8e90cb7996c8153876dbd"
+    },
+    {
+      "bytes": 3004,
+      "file": "signed_propagated_current_sources.json",
+      "git_blob": "f023f2ef3c20267657edb2590c27ef3f6b817b4b",
+      "sha256": "d0c97bb5d05d6faf963771734183344aab602a6221f5134bc07366d664a8a150"
+    },
+    {
+      "bytes": 19648,
+      "file": "signed_propagated_current_receipt.json",
+      "git_blob": "80f52666ce6702afa92648843aaa6368a35254f5",
+      "sha256": "856c152a4550801ffb7f29a6871e2a45bc54516d7655ea2ebc18280c52e8f2c9"
+    }
+  ],
+  "reviewer": "OpenAI ChatGPT, GPT-6 Astra Pro, /root/signed_current_form",
+  "score_increased": false,
+  "shared_assertions_count_once": true,
+  "shared_independent_algebra_assertions": 130,
+  "source_readback": {
+    "bytes": 3741,
+    "file": "signed_current_independent_source_readback.json",
+    "git_blob": "004bb555e45220f9ebfbaae04a74fa0f0558e5d6",
+    "sha256": "cd57a705513909fcbe48288c5b267f96e9bbbc51b2b9b18bcce77a4dd91d49c6"
+  },
+  "status": "PASS"
+}

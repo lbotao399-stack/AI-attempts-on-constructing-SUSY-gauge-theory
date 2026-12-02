@@ -1408,3 +1408,44 @@ These finite checks do not evaluate the unrestricted interacting gauge
 integral or constitute Lean verification. The complete signed endpoint
 criterion remains unproved, and the reviewed map `1.5.0` score remains
 `1012/25=40.48`. No score or acceptance files are changed.
+
+
+## Signed opposite-cut residual through the propagated current
+
+The [signed-current packet](signed_propagated_current/README.md) continues
+directly over `cd64048`, preserving its negative-endpoint reader-slope
+theorem and native-frame correction. The original Ward pairing and weight
+stay fixed.
+
+- [Complete signed bound](signed_propagated_current/signed_propagated_current_bound.md):
+  six-step padding moves the centered derivative onto the entire residual.
+  The original propagated current, an exactly paid signed center, and
+  a complete two-current Gram give an upper certificate without assuming
+  the full Ward matrix positive. The differentiated physical remainder
+  is still present.
+- [Inward original-current lower bound](signed_propagated_current/inward_current_lower_bound.md):
+  the scalar null coefficient dominates the inward Wronskian plus
+  `c_2(N/2)G_+(N/2-(s-t))>0`, retaining the original weight at `t`.
+  This proves the inward scalar refit is well defined even for an
+  indefinite Ward matrix. A full coherent finite diagnostic keeps the
+  derivative reading negative despite a strictly positive Wronskian.
+- [Complete signed electric–magnetic form](signed_propagated_current/signed_electric_magnetic_current_cut.md):
+  the full identity-readout first-order terms cancel, leaving the exact
+  current-normalized outer-cut bound `2^32 N^3/beta`. The gamma-zero
+  first-order term and intervening-transfer commutators remain. This
+  added even form is not the original odd Ward residual.
+- [Complete compact tests](signed_propagated_current/compact_signed_current_test.md):
+  both periods36 and96 satisfy the signed sufficient comparison. At96
+  the normalized signed upper certificate is below `293/1000`, while
+  the earlier upper certificate is above `309/1000`, giving strict
+  improvement greater than `2/125`. At36 the new certificate is valid
+  but weaker. These reference calculations retain every mode and
+  thermal orientation; they are not interacting sign claims.
+
+The three primary algebraic programs pass `11700+6005+4788=22493`
+exact assertions, with `15360` inherited coherent-source checks reported
+separately. All four primary receipts have byte-identical separate
+replays. Independently written review programs pass `130+215+134=479`
+additional exact assertions. The [scope audit](signed_propagated_current/signed_current_scope_audit.md)
+retains the full B08.3.3 acceptance: **the actual negative numerator
+at every prescribed cutoff is still unproved; score stays1012/25=40.48.**

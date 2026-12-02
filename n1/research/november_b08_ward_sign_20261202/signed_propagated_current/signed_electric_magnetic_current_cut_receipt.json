@@ -1,0 +1,264 @@
+{
+  "assertions": 4788,
+  "canonical_modes": 6,
+  "checker": {
+    "bytes": 14951,
+    "git_blob": "635c9f800367601bbb5b1021d782d1d26aa2bc8e",
+    "sha256": "a010e63230e33aa738a65a670906fb049ac0d2c3c003036221b4054820890f94"
+  },
+  "clover_incidence": [
+    {
+      "direction": 0,
+      "occurrences": 32,
+      "period": 5
+    },
+    {
+      "direction": 1,
+      "occurrences": 32,
+      "period": 5
+    },
+    {
+      "direction": 2,
+      "occurrences": 32,
+      "period": 5
+    },
+    {
+      "direction": 0,
+      "occurrences": 32,
+      "period": 6
+    },
+    {
+      "direction": 1,
+      "occurrences": 32,
+      "period": 6
+    },
+    {
+      "direction": 2,
+      "occurrences": 32,
+      "period": 6
+    }
+  ],
+  "differentiated_fixture": {
+    "weighted_zero_order_nonzero_entries": 1935,
+    "zero_order_nonzero_entries": 1023
+  },
+  "fock_states": 64,
+  "groups": {
+    "all annihilation CAR": 36,
+    "all curvature derivative coefficients": 1,
+    "all finite transfer-commutator summands": 216,
+    "all mixed CAR": 36,
+    "both complete multiplication products": 1,
+    "coefficient derivative product budget": 1,
+    "complete clover leaf closure": 4092,
+    "complete creator and annihilator ordering": 36,
+    "complete derivative and cubic form retained": 1,
+    "complete principal CAR square": 54,
+    "complete skew connection": 9,
+    "connection and creator remainder budget": 1,
+    "creator spin identity": 3,
+    "differentiated identity cancellation": 9,
+    "divergence magnetic product budget": 1,
+    "entire derivative coefficient budget": 1,
+    "entire derivative magnetic column": 1,
+    "entire derivative magnetic row": 1,
+    "entire intervening-transfer commutators": 54,
+    "entire signed operator budget": 1,
+    "full Clifford relations": 16,
+    "full connection retained": 9,
+    "full product-rule Cauchy constant": 1,
+    "gamma readout antisymmetric coefficient": 54,
+    "identity readout first-order cancellation": 54,
+    "immutable source bytes": 8,
+    "immutable source git_blob": 8,
+    "immutable source sha256": 8,
+    "local CAR does not remove intervening transfer": 1,
+    "metric derivative full row budget": 1,
+    "noncommuting metric tangent": 9,
+    "prescribed coupling factor": 1,
+    "retained nonzero gamma coefficient": 54,
+    "signed form half factor": 1,
+    "two-incident full clover occurrence count": 6,
+    "weighted zero-order and first-order adjoint consistency": 1,
+    "whole signed zero-order Hermitian form": 1
+  },
+  "manifest": {
+    "bytes": 3704,
+    "git_blob": "d447f3b7b898333c959d3e41496c26daee7f559d",
+    "sha256": "0015c078b504e3de009e8a6f9011a911f15e693f990a3bf2eff3342138bdf04b"
+  },
+  "native_outputs": 4,
+  "nonzero_gamma_coefficients": 54,
+  "nonzero_separated_coefficients": [
+    {
+      "color": 0,
+      "direction": 0,
+      "nonzero_entries": 128,
+      "power": 1
+    },
+    {
+      "color": 1,
+      "direction": 0,
+      "nonzero_entries": 160,
+      "power": 1
+    },
+    {
+      "color": 2,
+      "direction": 0,
+      "nonzero_entries": 128,
+      "power": 1
+    },
+    {
+      "color": 0,
+      "direction": 1,
+      "nonzero_entries": 128,
+      "power": 1
+    },
+    {
+      "color": 1,
+      "direction": 1,
+      "nonzero_entries": 128,
+      "power": 1
+    },
+    {
+      "color": 2,
+      "direction": 1,
+      "nonzero_entries": 160,
+      "power": 1
+    },
+    {
+      "color": 0,
+      "direction": 2,
+      "nonzero_entries": 128,
+      "power": 1
+    },
+    {
+      "color": 1,
+      "direction": 2,
+      "nonzero_entries": 128,
+      "power": 1
+    },
+    {
+      "color": 2,
+      "direction": 2,
+      "nonzero_entries": 128,
+      "power": 1
+    },
+    {
+      "color": 0,
+      "direction": 0,
+      "nonzero_entries": 128,
+      "power": 2
+    },
+    {
+      "color": 1,
+      "direction": 0,
+      "nonzero_entries": 160,
+      "power": 2
+    },
+    {
+      "color": 2,
+      "direction": 0,
+      "nonzero_entries": 128,
+      "power": 2
+    },
+    {
+      "color": 0,
+      "direction": 1,
+      "nonzero_entries": 128,
+      "power": 2
+    },
+    {
+      "color": 1,
+      "direction": 1,
+      "nonzero_entries": 128,
+      "power": 2
+    },
+    {
+      "color": 2,
+      "direction": 1,
+      "nonzero_entries": 160,
+      "power": 2
+    },
+    {
+      "color": 0,
+      "direction": 2,
+      "nonzero_entries": 128,
+      "power": 2
+    },
+    {
+      "color": 1,
+      "direction": 2,
+      "nonzero_entries": 128,
+      "power": 2
+    },
+    {
+      "color": 2,
+      "direction": 2,
+      "nonzero_entries": 128,
+      "power": 2
+    },
+    {
+      "color": 0,
+      "direction": 0,
+      "nonzero_entries": 128,
+      "power": 3
+    },
+    {
+      "color": 1,
+      "direction": 0,
+      "nonzero_entries": 160,
+      "power": 3
+    },
+    {
+      "color": 2,
+      "direction": 0,
+      "nonzero_entries": 128,
+      "power": 3
+    },
+    {
+      "color": 0,
+      "direction": 1,
+      "nonzero_entries": 128,
+      "power": 3
+    },
+    {
+      "color": 1,
+      "direction": 1,
+      "nonzero_entries": 128,
+      "power": 3
+    },
+    {
+      "color": 2,
+      "direction": 1,
+      "nonzero_entries": 160,
+      "power": 3
+    },
+    {
+      "color": 0,
+      "direction": 2,
+      "nonzero_entries": 128,
+      "power": 3
+    },
+    {
+      "color": 1,
+      "direction": 2,
+      "nonzero_entries": 128,
+      "power": 3
+    },
+    {
+      "color": 2,
+      "direction": 2,
+      "nonzero_entries": 128,
+      "power": 3
+    }
+  ],
+  "proof": {
+    "bytes": 17250,
+    "git_blob": "5ddbee0cc7c8f7a15065c91274b1523cf41da4fb",
+    "sha256": "ad61047d6107a05578be7498377566d06f963fa76c1076a3d7f2d668d81ca9fd"
+  },
+  "scope": "exact full-Fock operator algebra and constants; no physical Haar quadrature or Ward-sign closure",
+  "source_count": 8,
+  "status": "PASS"
+}

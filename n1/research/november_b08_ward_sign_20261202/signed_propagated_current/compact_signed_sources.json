@@ -1,0 +1,29 @@
+[
+  {
+    "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+    "commit": "b598450bd1cd74a22597e4b5b17528f2383b9962",
+    "path": "n1/research/november_b08_ward_sign_20261202/verify_wide_negative_thermal.py",
+    "cache_file": "verify_wide_negative_thermal.py",
+    "git_blob": "441c19006c7c5ff4afc70555140a2cf40256bc77",
+    "bytes": 9325,
+    "sha256": "aa7d0f68856d91d7c51407b716727946ce3e4b900ff75499b359ed4612376f25"
+  },
+  {
+    "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+    "commit": "b598450bd1cd74a22597e4b5b17528f2383b9962",
+    "path": "n1/research/november_b08_ward_sign_20261202/initial_transverse_clock/verify_compact_initial_transverse.py",
+    "cache_file": "verify_compact_initial_transverse.py",
+    "git_blob": "9e961e7b742127b7cee21b0b6d7e89ce7db26e62",
+    "bytes": 7352,
+    "sha256": "b9973aa875efb1e2e6cf9957c499ff0c7f6c7a2ddf374108bfcadcee4bb4dbc0"
+  },
+  {
+    "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+    "commit": "b598450bd1cd74a22597e4b5b17528f2383b9962",
+    "path": "n1/research/november_b08_ward_sign_20261202/initial_transverse_clock/compact_initial_transverse_bound.md",
+    "cache_file": "compact_initial_transverse_bound.md",
+    "git_blob": "b567df2524643debdac0a0c93474fe48fc132ecf",
+    "bytes": 13398,
+    "sha256": "791f03bbe7c42117ef667292607865b9dcf44f0c4be9db1afb23236b607a83c2"
+  }
+]

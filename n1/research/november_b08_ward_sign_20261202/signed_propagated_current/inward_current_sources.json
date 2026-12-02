@@ -1,0 +1,49 @@
+{
+  "sources": [
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "repository_path": "n1/research/november_b08_ward_sign_20261202/opposite_cut_refit/full_opposite_cut_refit.md",
+      "commit": "c10364a0abfb281db807ac599dd32e61ef0a7814",
+      "filename": "full_opposite_cut_refit.md",
+      "git_blob_sha1": "684e5a82705817fa1e5eff875407315be859653c",
+      "byte_length": 17359,
+      "sha256": "05383c09f8fc884686531a5b5fa31b9d1d9f7b2cd9b91b9f46d9d90cb7c8e6ea"
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "repository_path": "proof/YM/Massive/Target/Calibration.lean",
+      "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "filename": "Calibration.lean",
+      "git_blob_sha1": "8302b0a7d1e41c3c48877bc86c54815501490b69",
+      "byte_length": 10039,
+      "sha256": "847cf32f30bbff346e5a2209d9ec85651006b9247ced9f709e3795ffce2364d7"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "repository_path": "n1/research/november_b08_ward_sign_20261202/reader_slope_20261202/spectral_reader_slope.md",
+      "commit": "cd64048bb5eb0a85b91bf3d5ea5d71c5f403c55a",
+      "filename": "spectral_reader_slope.md",
+      "git_blob_sha1": "51e24fc8a044728217f9c1e604d6ac12117a8d5c",
+      "byte_length": 18426,
+      "sha256": "68d609530d6b39d078bc29d4ef0ffd760112eaacb452d95050c5c78ac81554ed"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "repository_path": "n1/research/november_b08_ward_sign_20261202/reader_slope_20261202/native_reader_frame_correction.md",
+      "commit": "cd64048bb5eb0a85b91bf3d5ea5d71c5f403c55a",
+      "filename": "native_reader_frame_correction.md",
+      "git_blob_sha1": "d1df40923feb50bac4c029e026af0e2fef08a5f0",
+      "byte_length": 15394,
+      "sha256": "b4063b71adf4ec6e29e07797162735e3ba70348044faf7bee86887800631e2b3"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "repository_path": "n1/research/november_b08_ward_sign_20261202/gram_changed_source_20261202/residual_gram_ward_orientation.md",
+      "commit": "cd64048bb5eb0a85b91bf3d5ea5d71c5f403c55a",
+      "filename": "residual_gram_ward_orientation.md",
+      "git_blob_sha1": "a70cf20098b6fcba78c3d0688e1edb5530cc73e0",
+      "byte_length": 24203,
+      "sha256": "196e0bdb53474ee1398dc2d31a853cb6ba247496eaa8f939a75c3cbbb2bb8009"
+    }
+  ]
+}
