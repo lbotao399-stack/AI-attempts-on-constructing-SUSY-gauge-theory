@@ -1,0 +1,147 @@
+{
+  "status": "pass",
+  "exact_assertions": 3145,
+  "complete_cut_fixtures": 18,
+  "full_fock_states": 4,
+  "original_spinor_outputs": 4,
+  "immutable_source_files": 7,
+  "universal_full_spinor_positive_square": true,
+  "sharp_multiplier_bound_inherited": true,
+  "heavy_spatial_cancellation_inherited": true,
+  "inherited_supplier_commit": "36a8350b928c93aa84a1be1c319dff7405d2d341",
+  "assertion_count_is_algebra_checks_not_new_theorems": true,
+  "entire_spatial_force_retained": true,
+  "physical_gauge_integral_evaluated": false,
+  "whole_heavy_residual_absorption_proved": false,
+  "score_increment": 0,
+  "proof_sha256": "4322243c081294ffd69ec8c9ad0fd8114979c57ba63e1d5bbc7d94bde06cc94b",
+  "verifier_sha256": "19c2eb28ae888100871ed804fadb6532ca9b70ce70cd442d2bb0ff6a8c0865cc",
+  "fixtures": [
+    {
+      "N": 36,
+      "shift": "-3",
+      "opposite_clock": 18,
+      "reader_clock": 6,
+      "nonreal_force_fit": true
+    },
+    {
+      "N": 36,
+      "shift": "-1/2",
+      "opposite_clock": 13,
+      "reader_clock": 11,
+      "nonreal_force_fit": true
+    },
+    {
+      "N": 36,
+      "shift": "0",
+      "opposite_clock": 12,
+      "reader_clock": 12,
+      "nonreal_force_fit": true
+    },
+    {
+      "N": 36,
+      "shift": "1/2",
+      "opposite_clock": 11,
+      "reader_clock": 13,
+      "nonreal_force_fit": true
+    },
+    {
+      "N": 36,
+      "shift": "1",
+      "opposite_clock": 10,
+      "reader_clock": 14,
+      "nonreal_force_fit": true
+    },
+    {
+      "N": 36,
+      "shift": "3",
+      "opposite_clock": 6,
+      "reader_clock": 18,
+      "nonreal_force_fit": true
+    },
+    {
+      "N": 39,
+      "shift": "-3",
+      "opposite_clock": 19,
+      "reader_clock": 7,
+      "nonreal_force_fit": true
+    },
+    {
+      "N": 39,
+      "shift": "-1/2",
+      "opposite_clock": 14,
+      "reader_clock": 12,
+      "nonreal_force_fit": true
+    },
+    {
+      "N": 39,
+      "shift": "0",
+      "opposite_clock": 13,
+      "reader_clock": 13,
+      "nonreal_force_fit": true
+    },
+    {
+      "N": 39,
+      "shift": "1/2",
+      "opposite_clock": 12,
+      "reader_clock": 14,
+      "nonreal_force_fit": true
+    },
+    {
+      "N": 39,
+      "shift": "1",
+      "opposite_clock": 11,
+      "reader_clock": 15,
+      "nonreal_force_fit": true
+    },
+    {
+      "N": 39,
+      "shift": "3",
+      "opposite_clock": 7,
+      "reader_clock": 19,
+      "nonreal_force_fit": true
+    },
+    {
+      "N": 48,
+      "shift": "-3",
+      "opposite_clock": 22,
+      "reader_clock": 10,
+      "nonreal_force_fit": true
+    },
+    {
+      "N": 48,
+      "shift": "-1/2",
+      "opposite_clock": 17,
+      "reader_clock": 15,
+      "nonreal_force_fit": true
+    },
+    {
+      "N": 48,
+      "shift": "0",
+      "opposite_clock": 16,
+      "reader_clock": 16,
+      "nonreal_force_fit": true
+    },
+    {
+      "N": 48,
+      "shift": "1/2",
+      "opposite_clock": 15,
+      "reader_clock": 17,
+      "nonreal_force_fit": true
+    },
+    {
+      "N": 48,
+      "shift": "1",
+      "opposite_clock": 14,
+      "reader_clock": 18,
+      "nonreal_force_fit": true
+    },
+    {
+      "N": 48,
+      "shift": "3",
+      "opposite_clock": 10,
+      "reader_clock": 22,
+      "nonreal_force_fit": true
+    }
+  ]
+}

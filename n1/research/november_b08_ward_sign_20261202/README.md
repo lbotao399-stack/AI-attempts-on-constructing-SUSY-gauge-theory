@@ -1316,3 +1316,49 @@ reviewed map `1.5.0` assessment `1012/25 = 40.48`; this packet awards
 no new credit and does not alter B08.3.3 or the already-paid B08.3.6.
 No unrestricted interacting gauge integral or new Lean verification
 is claimed.
+
+
+## Opposite-cut refitting with the Ward pairing fixed
+
+The [opposite-cut packet](opposite_cut_refit/README.md) continues the
+same original-clock problem directly over concurrent `36a8350` and
+preserves all seventeen transport-leakage files. It inherits their
+real CAR contraction and sharp density constant without duplicate
+contribution credit. The original clock is still `t=N/3`; the Ward
+weight and both independent histories remain unchanged.
+
+1. [Complete refitting](opposite_cut_refit/full_opposite_cut_refit.md)
+   calculates the unique full complex null coefficient at the opposite
+   norm cut. Its mandatory cross-slope comes from freezing the original
+   Ward weight. The three-term determinant expansion and exact scalar
+   fitting gain retain all electric/magnetic interference. Opposite
+   reader/residual shifts preserve the original pairing exactly.
+2. [Signed density pairing](opposite_cut_refit/centered_complete_density_pairing.md)
+   gives a positive full-spinor factorization and a negative electric
+   self-pair, retaining the full magnetic derivative cross form.
+   Restoring the full heavy prefactor yields a matrix norm in `[1,4/3)`;
+   the inherited isolated-force constant below one half does not
+   provide residual absorption.
+3. [Weighted and complex contraction](opposite_cut_refit/complete_magnetic_contraction.md)
+   computes the entire occupation spectrum/multiplicities and the
+   sharp doubled upper bound for arbitrary complex curvature.
+   The specified outer-cut comparison retains its added output factor
+   and the physical electric `beta^2` normalization. Its available
+   upper certificate exceeds `1664(log beta)^2` whenever applicable,
+   so that certificate cannot prove the required smallness.
+4. [Complete compact tests](opposite_cut_refit/compact_opposite_cut_test.md)
+   give strict improvements with the Ward pairing fixed: at period 36,
+   reader/residual cuts 11/13 replace equal cuts 12/12; at period 96,
+   cuts 28/36 replace 32/32. The certified squared Cauchy-product ratios
+   are below `380225993218/10^12` and `95548128563/10^12`, respectively.
+   These are two ordered-reference calculations with every mode and
+   thermal orientation retained, not finite-coupling sign claims.
+
+The primary algebraic replays execute `12447+3145+368=15960` exact
+assertions, including supporting source checks. Each calculation has
+a distinct internal AI review and fresh-source replay; separately
+written density and magnetic checkers execute 166 and 111 assertions.
+The [scope review](opposite_cut_refit/opposite_cut_scope_review.md)
+independently checks the two reviewer-contributed diagnostics and
+retains the frozen scoring requirements. **The actual all-cutoff
+negative numerator remains unproved; score remains 1012/25=40.48.**

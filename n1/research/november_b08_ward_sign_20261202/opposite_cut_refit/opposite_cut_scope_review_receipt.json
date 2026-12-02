@@ -1,0 +1,31 @@
+{
+  "status": "PASS at stated scope; no new credit",
+  "reviewer": "OpenAI ChatGPT GPT-6 Astra Pro /root",
+  "human_operator": "Li Botao",
+  "parent_commit": "36a8350b928c93aa84a1be1c319dff7405d2d341",
+  "canonical_assessment": "6628e24b45b30b59b79c3093d7aa6bb2efc15138",
+  "reviewed_score": {
+    "numerator": 1012,
+    "denominator": 25
+  },
+  "new_credit": 0,
+  "proof_sha256": {
+    "full_opposite_cut_refit.md": "05383c09f8fc884686531a5b5fa31b9d1d9f7b2cd9b91b9f46d9d90cb7c8e6ea",
+    "centered_complete_density_pairing.md": "4322243c081294ffd69ec8c9ad0fd8114979c57ba63e1d5bbc7d94bde06cc94b",
+    "complete_magnetic_contraction.md": "b78c79dba90d74ef2c4974d048009d8a4b9352256e20d17661d8f2ee65aa8c5e",
+    "compact_opposite_cut_test.md": "ad938185becdcfdf2e3c503f3cd9df1efe57cc67af0243b53229ff63767c1ef0"
+  },
+  "review_sha256": "99ca0f8db021f7bf7ec53d54158fd09c258fa57a5dc465534cfccaa11116e4d3",
+  "independently_checked_reviewer_contributions": [
+    "full heavy prefactor diagnostic in centered-density equation18a",
+    "physical electric normalization certificate >1664(log beta)^2"
+  ],
+  "fresh_main_source_blobs": {
+    "catalog.md": "4f9b1d5eae96674ed677d5a1d0f54e9fd591e922",
+    "assessment.json": "e253fdda1645619f74d8a6841bd0f99ff0d7bf1a",
+    "ledger.json": "054ebaff99a26dfeb422657887209afeaa043915"
+  },
+  "full_interacting_integral_executed": false,
+  "formal_build_executed": false,
+  "scoring_validator_executed": false
+}

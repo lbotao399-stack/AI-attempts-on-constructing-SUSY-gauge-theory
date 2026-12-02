@@ -1,0 +1,68 @@
+{
+  "sources": [
+    {
+      "filename": "complete_density_transfer_identity.md",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "adc7d29c6d646b400995891e069f0dcb967f2a25",
+      "repository_path": "n1/research/november_b08_ward_sign_20261202/complete_density_transfer_identity.md",
+      "git_blob_sha1": "4f815b2979b61e060ebbb6e5665692b1b1a53fe1",
+      "sha256": "efa2ea12048da11f1a621cc8742b82535dc62c68aef2f45c73fd1d8bfd82456c",
+      "byte_length": 23873
+    },
+    {
+      "filename": "residual_gram_ward_orientation.md",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "e29f4c008f45ef84958ac43ecf7689e26127646a",
+      "repository_path": "n1/research/november_b08_ward_sign_20261202/gram_changed_source_20261202/residual_gram_ward_orientation.md",
+      "git_blob_sha1": "a70cf20098b6fcba78c3d0688e1edb5530cc73e0",
+      "sha256": "196e0bdb53474ee1398dc2d31a853cb6ba247496eaa8f939a75c3cbbb2bb8009",
+      "byte_length": 24203
+    },
+    {
+      "filename": "transverse_heavy_residual.md",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "4c0b7dd456020c8b721e2b034e493e4e83934808",
+      "repository_path": "n1/research/november_b08_ward_sign_20261202/null_reader_20261202/transverse_heavy_residual.md",
+      "git_blob_sha1": "663da0bf81042bf45ef52e66587f3492e1c84f34",
+      "sha256": "5ab2915bc595e475221d755be5502d6fc62f91b502e0e23a1b90be9fa0d8ee6d",
+      "byte_length": 23410
+    },
+    {
+      "filename": "original_clock_magnetic_residual.md",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "b598450bd1cd74a22597e4b5b17528f2383b9962",
+      "repository_path": "n1/research/november_b08_ward_sign_20261202/initial_transverse_clock/original_clock_magnetic_residual.md",
+      "git_blob_sha1": "9bb9f3238e59e2dd2b8af6403142a09f9d2e22b2",
+      "sha256": "cb3ef85dd2efa45d60766ca538a0c883c5203d30774ed029b2629951615d55ed",
+      "byte_length": 10759
+    },
+    {
+      "filename": "WARD_OPPOSITE_CUT_QUOTIENT.md",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "7173d3e10f20a3a8eb6522084cb1901fc5aaf7cb",
+      "repository_path": "n1/research/openai_november_reproduction_20261201/ward_mass/WARD_OPPOSITE_CUT_QUOTIENT.md",
+      "git_blob_sha1": "3708510b757c2f9c8fdf03dbfccea724c94d27e6",
+      "sha256": "cd1de6a92b715cde36fcc7dc63217e141670eb55a9a898c8a7e87d4881f4c901",
+      "byte_length": 1379
+    },
+    {
+      "filename": "compact_negative_thermal.md",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "b598450bd1cd74a22597e4b5b17528f2383b9962",
+      "repository_path": "n1/research/november_b08_ward_sign_20261202/compact_negative_thermal.md",
+      "git_blob_sha1": "7794a022b4b022d4f998f6ee786688b4a75147b1",
+      "sha256": "ec0c0039bd0e3fbf898e9deb2a6d14f9a11a39d2e866940a50d2375512ce754d",
+      "byte_length": 12789
+    },
+    {
+      "filename": "spectral_transport_leakage.md",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "36a8350b928c93aa84a1be1c319dff7405d2d341",
+      "repository_path": "n1/research/november_b08_ward_sign_20261202/transport_leakage_20261202/spectral_transport_leakage.md",
+      "git_blob_sha1": "7a870052ecd3264d64e160ac43fc42ad87471c4a",
+      "sha256": "fbe9bc6951233273a82f00916b35028e3d7b73d04bdb81806794a4ac0f81f020",
+      "byte_length": 21586,
+      "role": "Inherited sharp derivative constant and complete heavy/spatial cancellation; not new claims."
+    }
+  ]
+}

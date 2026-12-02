@@ -1,0 +1,164 @@
+{
+  "status": "pass",
+  "reviewer": "OpenAI ChatGPT GPT-6 Astra Pro /root/transverse_identity",
+  "reviewed_author": "/root/transverse_bound",
+  "review_type": "Distinct internal AI review, not external refereeing or formal verification",
+  "author_replay_exact_assertions": 368,
+  "independent_full_fock_assertions": 111,
+  "canonical_modes": 6,
+  "complete_fock_states": 64,
+  "original_spinor_outputs": 4,
+  "author_real_fixtures": 5,
+  "author_complex_fixtures": 3,
+  "author_reader_weights": 20,
+  "sources_freshly_fetched": true,
+  "author_receipt_matched_byte_for_byte": true,
+  "concurrent_inheritance_checked": "Original real scalar CAR square, factor16 and weighted endpoints inherited from 36a8350b928c93aa84a1be1c319dff7405d2d341 original_color_fermion_contraction.md; no recredit.",
+  "reviewer_contribution_disclosed": "Reviewer supplied bound-size diagnostic (18a); own check of that diagnostic is not counted as independent review. Coordinator separately reviews it. Separate opposite-cut determinant authorship also disclosed.",
+  "physical_gauge_integral_evaluated": false,
+  "interacting_sign_proved": false,
+  "score_increment": 0,
+  "bound_files": [
+    {
+      "filename": "complete_magnetic_contraction.md",
+      "byte_length": 20302,
+      "sha256": "b78c79dba90d74ef2c4974d048009d8a4b9352256e20d17661d8f2ee65aa8c5e"
+    },
+    {
+      "filename": "verify_complete_magnetic_contraction.py",
+      "byte_length": 17676,
+      "sha256": "116b0602ce5203c269e1316873f1113aed90f0997fd78b984d67bcd17e006dfa"
+    },
+    {
+      "filename": "complete_magnetic_contraction_sources.json",
+      "byte_length": 5235,
+      "sha256": "a047fd297aa7ac0f6f5cf7b704c54e35bc897bc701075e7ea064c3013906267e"
+    },
+    {
+      "filename": "complete_magnetic_contraction_receipt.json",
+      "byte_length": 3836,
+      "sha256": "a02621013c32d962f6cf38d13b0f37a030e4978ffbc4f560ffbd065e95e63318"
+    },
+    {
+      "filename": "magnetic_contraction_independent_review.md",
+      "byte_length": 7580,
+      "sha256": "d00eda0db1e346372bc419659543eeea74de7929628fc917d93f35b385e4d2b8"
+    },
+    {
+      "filename": "magnetic_contraction_independent_replay.json",
+      "byte_length": 3836,
+      "sha256": "a02621013c32d962f6cf38d13b0f37a030e4978ffbc4f560ffbd065e95e63318"
+    },
+    {
+      "filename": "review_verify_magnetic_contraction.py",
+      "byte_length": 10072,
+      "sha256": "8249fb7b49dc07e33af683ca96617ddfc6a054a25abad87d6a107eb130d8041a"
+    },
+    {
+      "filename": "magnetic_contraction_independent_algebra.json",
+      "byte_length": 738,
+      "sha256": "9c234dc62e673b48ef6703c4cbc393329685c27676477ab119c6171802f90986"
+    }
+  ],
+  "immutable_sources": [
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "b598450bd1cd74a22597e4b5b17528f2383b9962",
+      "path": "n1/research/november_b08_ward_sign_20261202/current_normalized_heavy_halo/connection/canonical_electric_metric_connection.md",
+      "git_blob": "8207ea7906e681cf9bbcdbfe8bc8905e7dcfcb7b",
+      "cache_file": "canonical_electric_metric_connection.md",
+      "bytes": 14557,
+      "sha256": "a11eede503f217134280cb098467f3114e7908c95c2b4d84703018e7621a49f1"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "7e9f165bab5eae628409d158ba6c9ec9f38cc2ce",
+      "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "cache_file": "current_and_ward.md",
+      "bytes": 17273,
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "b598450bd1cd74a22597e4b5b17528f2383b9962",
+      "path": "n1/research/november_b08_ward_sign_20261202/complete_density_transfer_identity.md",
+      "git_blob": "4f815b2979b61e060ebbb6e5665692b1b1a53fe1",
+      "cache_file": "complete_density_transfer_identity.md",
+      "bytes": 23873,
+      "sha256": "efa2ea12048da11f1a621cc8742b82535dc62c68aef2f45c73fd1d8bfd82456c"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "b598450bd1cd74a22597e4b5b17528f2383b9962",
+      "path": "n1/research/november_b08_ward_sign_20261202/null_reader_20261202/same_cut_transverse_curvature.md",
+      "git_blob": "7fc45fc69d56cc35a1f689e366ae402f814c38fc",
+      "cache_file": "same_cut_transverse_curvature.md",
+      "bytes": 22464,
+      "sha256": "546e5d42c89642e289069f873f5bdeb49fb31ff78ce5d1df995e9d9b506bdc70"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "b598450bd1cd74a22597e4b5b17528f2383b9962",
+      "path": "n1/research/november_b08_ward_sign_20261202/initial_transverse_clock/original_clock_magnetic_residual.md",
+      "git_blob": "9bb9f3238e59e2dd2b8af6403142a09f9d2e22b2",
+      "cache_file": "original_clock_magnetic_residual.md",
+      "bytes": 10759,
+      "sha256": "cb3ef85dd2efa45d60766ca538a0c883c5203d30774ed029b2629951615d55ed"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "7173d3e10f20a3a8eb6522084cb1901fc5aaf7cb",
+      "path": "n1/research/openai_november_reproduction_20261201/ward_mass/WARD_OPPOSITE_CUT_QUOTIENT.md",
+      "git_blob": "3708510b757c2f9c8fdf03dbfccea724c94d27e6",
+      "cache_file": "WARD_OPPOSITE_CUT_QUOTIENT.md",
+      "bytes": 1379,
+      "sha256": "cd1de6a92b715cde36fcc7dc63217e141670eb55a9a898c8a7e87d4881f4c901"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "b598450bd1cd74a22597e4b5b17528f2383b9962",
+      "path": "n1/research/november_b08_ward_sign_20261202/complete_electric_outer_cut_coercivity.md",
+      "git_blob": "9d2c37f1ecb3ae4d803d21a0ff0206a3ea02f2c7",
+      "cache_file": "complete_electric_outer_cut_coercivity.md",
+      "bytes": 20538,
+      "sha256": "e86e3892efac98380d9a9dd8f7477242e91f82e3cb6cb72864430c09bfe91d1f"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "b598450bd1cd74a22597e4b5b17528f2383b9962",
+      "path": "n1/research/november_b08_ward_sign_20261202/gram_changed_source_20261202/reader_closed_current_gram.md",
+      "git_blob": "f1bfec2c8d7cfac1b7ce5e2afa662c71afab6465",
+      "cache_file": "reader_closed_current_gram.md",
+      "bytes": 21561,
+      "sha256": "15341ef2337a9ee6c63bb5fd2454e671ff6b795e7be9beed009d56357a7df6ea"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "b598450bd1cd74a22597e4b5b17528f2383b9962",
+      "path": "n1/research/november_b08_ward_sign_20261202/negative_mass_source_plane_coercivity.md",
+      "git_blob": "2a8f3caa952f006a14ecb0e413dc485b4f856846",
+      "cache_file": "negative_mass_source_plane_coercivity.md",
+      "bytes": 27843,
+      "sha256": "73bd160ff6cbde07ca7561f9e8b87f20bdcd1562a4aa72e9f2838c39b721cb78"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "b598450bd1cd74a22597e4b5b17528f2383b9962",
+      "path": "n1/research/november_b08_ward_sign_20261202/negative_mass_actual_current_moments.md",
+      "git_blob": "d2f5ae701d9a543cf0525137374889a0ba318a21",
+      "cache_file": "negative_mass_actual_current_moments.md",
+      "bytes": 14587,
+      "sha256": "71c2ae46c96e708d7595d66c8ce3a7eb2b7d5eaccf724ad49bcfc77e57b7f9dc"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "36a8350b928c93aa84a1be1c319dff7405d2d341",
+      "path": "n1/research/november_b08_ward_sign_20261202/transport_leakage_20261202/original_color_fermion_contraction.md",
+      "git_blob": "c7583abcece761d8ac4a7362f31b2bc2f6291110",
+      "cache_file": "original_color_fermion_contraction.md",
+      "bytes": 23076,
+      "sha256": "226f6ca9a31659eb3891e6687a90533d20a8b1cfb9d949120a152eb841a33846"
+    }
+  ]
+}

@@ -1,0 +1,953 @@
+{
+  "status": "pass",
+  "author": "OpenAI ChatGPT GPT-6 Astra Pro /root/transverse_identity",
+  "exact_assertions": 12447,
+  "complete_finite_models": 12,
+  "opposite_cut_fits": 96,
+  "fock_states_per_model": 4,
+  "spinor_outputs_per_model": 4,
+  "complete_spin_fock_operator_dimension": 16,
+  "independent_ordered_history_pairs": 3072,
+  "immutable_sources": 7,
+  "scope": "Exact complete finite transfer algebra, not the Wilson gauge integral.",
+  "interacting_smallness_proved": false,
+  "score_increment": 0,
+  "fixtures": [
+    {
+      "N": 36,
+      "family": "complex_mixed",
+      "cuts": [
+        {
+          "shift": "-2",
+          "opposite_clock": "16",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": true,
+          "strict_refitting_gain": true,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "-1",
+          "opposite_clock": "14",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": true,
+          "strict_refitting_gain": true,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "-1/2",
+          "opposite_clock": "13",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": true,
+          "strict_refitting_gain": true,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "0",
+          "opposite_clock": "12",
+          "cross_slope_nonzero": false,
+          "refitted_coefficient_nonreal": true,
+          "strict_refitting_gain": false,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "1/2",
+          "opposite_clock": "11",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": true,
+          "strict_refitting_gain": true,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "1",
+          "opposite_clock": "10",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": true,
+          "strict_refitting_gain": true,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "2",
+          "opposite_clock": "8",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": true,
+          "strict_refitting_gain": true,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "3",
+          "opposite_clock": "6",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": true,
+          "strict_refitting_gain": true,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        }
+      ]
+    },
+    {
+      "N": 36,
+      "family": "0",
+      "cuts": [
+        {
+          "shift": "-2",
+          "opposite_clock": "16",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": false,
+          "strict_refitting_gain": false,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "-1",
+          "opposite_clock": "14",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": false,
+          "strict_refitting_gain": false,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "-1/2",
+          "opposite_clock": "13",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": false,
+          "strict_refitting_gain": false,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "0",
+          "opposite_clock": "12",
+          "cross_slope_nonzero": false,
+          "refitted_coefficient_nonreal": false,
+          "strict_refitting_gain": false,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "1/2",
+          "opposite_clock": "11",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": false,
+          "strict_refitting_gain": false,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "1",
+          "opposite_clock": "10",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": false,
+          "strict_refitting_gain": false,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "2",
+          "opposite_clock": "8",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": false,
+          "strict_refitting_gain": false,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "3",
+          "opposite_clock": "6",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": false,
+          "strict_refitting_gain": false,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        }
+      ]
+    },
+    {
+      "N": 36,
+      "family": "1/3",
+      "cuts": [
+        {
+          "shift": "-2",
+          "opposite_clock": "16",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": false,
+          "strict_refitting_gain": true,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "-1",
+          "opposite_clock": "14",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": false,
+          "strict_refitting_gain": true,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "-1/2",
+          "opposite_clock": "13",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": false,
+          "strict_refitting_gain": true,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "0",
+          "opposite_clock": "12",
+          "cross_slope_nonzero": false,
+          "refitted_coefficient_nonreal": false,
+          "strict_refitting_gain": false,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "1/2",
+          "opposite_clock": "11",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": false,
+          "strict_refitting_gain": true,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "1",
+          "opposite_clock": "10",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": false,
+          "strict_refitting_gain": true,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "2",
+          "opposite_clock": "8",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": false,
+          "strict_refitting_gain": true,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "3",
+          "opposite_clock": "6",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": false,
+          "strict_refitting_gain": true,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        }
+      ]
+    },
+    {
+      "N": 36,
+      "family": "2",
+      "cuts": [
+        {
+          "shift": "-2",
+          "opposite_clock": "16",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": false,
+          "strict_refitting_gain": true,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "-1",
+          "opposite_clock": "14",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": false,
+          "strict_refitting_gain": true,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "-1/2",
+          "opposite_clock": "13",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": false,
+          "strict_refitting_gain": true,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "0",
+          "opposite_clock": "12",
+          "cross_slope_nonzero": false,
+          "refitted_coefficient_nonreal": false,
+          "strict_refitting_gain": false,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "1/2",
+          "opposite_clock": "11",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": false,
+          "strict_refitting_gain": true,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "1",
+          "opposite_clock": "10",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": false,
+          "strict_refitting_gain": true,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "2",
+          "opposite_clock": "8",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": false,
+          "strict_refitting_gain": true,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "3",
+          "opposite_clock": "6",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": false,
+          "strict_refitting_gain": true,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        }
+      ]
+    },
+    {
+      "N": 39,
+      "family": "complex_mixed",
+      "cuts": [
+        {
+          "shift": "-2",
+          "opposite_clock": "17",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": true,
+          "strict_refitting_gain": true,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "-1",
+          "opposite_clock": "15",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": true,
+          "strict_refitting_gain": true,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "-1/2",
+          "opposite_clock": "14",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": true,
+          "strict_refitting_gain": true,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "0",
+          "opposite_clock": "13",
+          "cross_slope_nonzero": false,
+          "refitted_coefficient_nonreal": true,
+          "strict_refitting_gain": false,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "1/2",
+          "opposite_clock": "12",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": true,
+          "strict_refitting_gain": true,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "1",
+          "opposite_clock": "11",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": true,
+          "strict_refitting_gain": true,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "2",
+          "opposite_clock": "9",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": true,
+          "strict_refitting_gain": true,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "3",
+          "opposite_clock": "7",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": true,
+          "strict_refitting_gain": true,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        }
+      ]
+    },
+    {
+      "N": 39,
+      "family": "0",
+      "cuts": [
+        {
+          "shift": "-2",
+          "opposite_clock": "17",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": false,
+          "strict_refitting_gain": false,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "-1",
+          "opposite_clock": "15",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": false,
+          "strict_refitting_gain": false,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "-1/2",
+          "opposite_clock": "14",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": false,
+          "strict_refitting_gain": false,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "0",
+          "opposite_clock": "13",
+          "cross_slope_nonzero": false,
+          "refitted_coefficient_nonreal": false,
+          "strict_refitting_gain": false,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "1/2",
+          "opposite_clock": "12",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": false,
+          "strict_refitting_gain": false,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "1",
+          "opposite_clock": "11",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": false,
+          "strict_refitting_gain": false,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "2",
+          "opposite_clock": "9",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": false,
+          "strict_refitting_gain": false,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "3",
+          "opposite_clock": "7",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": false,
+          "strict_refitting_gain": false,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        }
+      ]
+    },
+    {
+      "N": 39,
+      "family": "1/3",
+      "cuts": [
+        {
+          "shift": "-2",
+          "opposite_clock": "17",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": false,
+          "strict_refitting_gain": true,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "-1",
+          "opposite_clock": "15",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": false,
+          "strict_refitting_gain": true,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "-1/2",
+          "opposite_clock": "14",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": false,
+          "strict_refitting_gain": true,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "0",
+          "opposite_clock": "13",
+          "cross_slope_nonzero": false,
+          "refitted_coefficient_nonreal": false,
+          "strict_refitting_gain": false,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "1/2",
+          "opposite_clock": "12",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": false,
+          "strict_refitting_gain": true,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "1",
+          "opposite_clock": "11",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": false,
+          "strict_refitting_gain": true,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "2",
+          "opposite_clock": "9",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": false,
+          "strict_refitting_gain": true,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "3",
+          "opposite_clock": "7",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": false,
+          "strict_refitting_gain": true,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        }
+      ]
+    },
+    {
+      "N": 39,
+      "family": "2",
+      "cuts": [
+        {
+          "shift": "-2",
+          "opposite_clock": "17",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": false,
+          "strict_refitting_gain": true,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "-1",
+          "opposite_clock": "15",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": false,
+          "strict_refitting_gain": true,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "-1/2",
+          "opposite_clock": "14",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": false,
+          "strict_refitting_gain": true,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "0",
+          "opposite_clock": "13",
+          "cross_slope_nonzero": false,
+          "refitted_coefficient_nonreal": false,
+          "strict_refitting_gain": false,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "1/2",
+          "opposite_clock": "12",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": false,
+          "strict_refitting_gain": true,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "1",
+          "opposite_clock": "11",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": false,
+          "strict_refitting_gain": true,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "2",
+          "opposite_clock": "9",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": false,
+          "strict_refitting_gain": true,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "3",
+          "opposite_clock": "7",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": false,
+          "strict_refitting_gain": true,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        }
+      ]
+    },
+    {
+      "N": 48,
+      "family": "complex_mixed",
+      "cuts": [
+        {
+          "shift": "-2",
+          "opposite_clock": "20",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": true,
+          "strict_refitting_gain": true,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "-1",
+          "opposite_clock": "18",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": true,
+          "strict_refitting_gain": true,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "-1/2",
+          "opposite_clock": "17",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": true,
+          "strict_refitting_gain": true,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "0",
+          "opposite_clock": "16",
+          "cross_slope_nonzero": false,
+          "refitted_coefficient_nonreal": true,
+          "strict_refitting_gain": false,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "1/2",
+          "opposite_clock": "15",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": true,
+          "strict_refitting_gain": true,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "1",
+          "opposite_clock": "14",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": true,
+          "strict_refitting_gain": true,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "2",
+          "opposite_clock": "12",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": true,
+          "strict_refitting_gain": true,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "3",
+          "opposite_clock": "10",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": true,
+          "strict_refitting_gain": true,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        }
+      ]
+    },
+    {
+      "N": 48,
+      "family": "0",
+      "cuts": [
+        {
+          "shift": "-2",
+          "opposite_clock": "20",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": false,
+          "strict_refitting_gain": false,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "-1",
+          "opposite_clock": "18",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": false,
+          "strict_refitting_gain": false,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "-1/2",
+          "opposite_clock": "17",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": false,
+          "strict_refitting_gain": false,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "0",
+          "opposite_clock": "16",
+          "cross_slope_nonzero": false,
+          "refitted_coefficient_nonreal": false,
+          "strict_refitting_gain": false,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "1/2",
+          "opposite_clock": "15",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": false,
+          "strict_refitting_gain": false,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "1",
+          "opposite_clock": "14",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": false,
+          "strict_refitting_gain": false,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "2",
+          "opposite_clock": "12",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": false,
+          "strict_refitting_gain": false,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "3",
+          "opposite_clock": "10",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": false,
+          "strict_refitting_gain": false,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        }
+      ]
+    },
+    {
+      "N": 48,
+      "family": "1/3",
+      "cuts": [
+        {
+          "shift": "-2",
+          "opposite_clock": "20",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": false,
+          "strict_refitting_gain": true,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "-1",
+          "opposite_clock": "18",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": false,
+          "strict_refitting_gain": true,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "-1/2",
+          "opposite_clock": "17",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": false,
+          "strict_refitting_gain": true,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "0",
+          "opposite_clock": "16",
+          "cross_slope_nonzero": false,
+          "refitted_coefficient_nonreal": false,
+          "strict_refitting_gain": false,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "1/2",
+          "opposite_clock": "15",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": false,
+          "strict_refitting_gain": true,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "1",
+          "opposite_clock": "14",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": false,
+          "strict_refitting_gain": true,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "2",
+          "opposite_clock": "12",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": false,
+          "strict_refitting_gain": true,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "3",
+          "opposite_clock": "10",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": false,
+          "strict_refitting_gain": true,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        }
+      ]
+    },
+    {
+      "N": 48,
+      "family": "2",
+      "cuts": [
+        {
+          "shift": "-2",
+          "opposite_clock": "20",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": false,
+          "strict_refitting_gain": true,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "-1",
+          "opposite_clock": "18",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": false,
+          "strict_refitting_gain": true,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "-1/2",
+          "opposite_clock": "17",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": false,
+          "strict_refitting_gain": true,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "0",
+          "opposite_clock": "16",
+          "cross_slope_nonzero": false,
+          "refitted_coefficient_nonreal": false,
+          "strict_refitting_gain": false,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "1/2",
+          "opposite_clock": "15",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": false,
+          "strict_refitting_gain": true,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "1",
+          "opposite_clock": "14",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": false,
+          "strict_refitting_gain": true,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "2",
+          "opposite_clock": "12",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": false,
+          "strict_refitting_gain": true,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        },
+        {
+          "shift": "3",
+          "opposite_clock": "10",
+          "cross_slope_nonzero": true,
+          "refitted_coefficient_nonreal": false,
+          "strict_refitting_gain": true,
+          "additional_complete_operator_leaks": true,
+          "wrong_weight_commutation_changes_adjoint": true
+        }
+      ]
+    }
+  ]
+}

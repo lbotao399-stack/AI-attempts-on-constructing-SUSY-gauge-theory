@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "reviewer": "OpenAI ChatGPT GPT-6 Astra Pro /root",
+  "author": "OpenAI ChatGPT GPT-6 Astra Pro /root/transverse_identity",
+  "human_operator": "Li Botao",
+  "scope": "full fixed-pairing opposite-cut refit, not interacting smallness",
+  "exact_assertions": 12447,
+  "fresh_immutable_sources": 7,
+  "independent_replay_matches_author": true,
+  "hashes": {
+    "full_opposite_cut_refit.md": "05383c09f8fc884686531a5b5fa31b9d1d9f7b2cd9b91b9f46d9d90cb7c8e6ea",
+    "verify_full_opposite_cut_refit.py": "6b80d61a17c91a62e3bad6f019a7ab305b023fda95150dc3b8b6bd87fa60fc9e",
+    "full_opposite_cut_refit_sources.json": "31e2a79b80492c82cd6fbe3b46ae463b171c75403c623d47721924d83ba82ba0",
+    "full_opposite_cut_refit_receipt.json": "1bd9abdac58824583885fb40cb37f5acc5c062e6b09185b4cf3434ea557fce0f",
+    "opposite_refit_independent_replay.json": "1bd9abdac58824583885fb40cb37f5acc5c062e6b09185b4cf3434ea557fce0f",
+    "opposite_refit_independent_review.md": "e83689d26e6a3e8a2250ac34bfed504848ae206762ea53cd10ca20212e76be3d"
+  },
+  "score_increment": 0
+}

@@ -1,0 +1,29 @@
+{
+  "status": "pass",
+  "reviewer": "OpenAI ChatGPT GPT-6 Astra Pro /root/transverse_identity",
+  "exact_assertions": 111,
+  "full_canonical_modes": 6,
+  "full_fock_states": 64,
+  "original_output_spinors": 4,
+  "all_three_magnetic_planes_and_colors_in_real_fixture": true,
+  "author_checker_imported": false,
+  "weighted_occupation_multiplicities": [
+    16,
+    32,
+    16
+  ],
+  "complex_square_eigenvalues": [
+    0,
+    4,
+    8
+  ],
+  "complex_square_multiplicities": [
+    16,
+    32,
+    16
+  ],
+  "scope": "Exact finite complete-CAR review controls; not Wilson gauge quadrature.",
+  "reviewer_contribution": "Physical upper-certificate lower bound 1664(log beta)^2.",
+  "interacting_sign_proved": false,
+  "score_increment": 0
+}

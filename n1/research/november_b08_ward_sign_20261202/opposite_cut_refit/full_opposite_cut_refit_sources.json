@@ -1,0 +1,67 @@
+{
+  "sources": [
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "repository_path": "n1/research/openai_november_reproduction_20261201/ward_mass/WARD_OPPOSITE_CUT_QUOTIENT.md",
+      "commit": "7173d3e10f20a3a8eb6522084cb1901fc5aaf7cb",
+      "filename": "WARD_OPPOSITE_CUT_QUOTIENT.md",
+      "git_blob_sha1": "3708510b757c2f9c8fdf03dbfccea724c94d27e6",
+      "byte_length": 1379,
+      "sha256": "cd1de6a92b715cde36fcc7dc63217e141670eb55a9a898c8a7e87d4881f4c901"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "repository_path": "n1/research/november_b08_ward_sign_20261202/null_reader_20261202/transverse_heavy_residual.md",
+      "commit": "4c0b7dd456020c8b721e2b034e493e4e83934808",
+      "filename": "transverse_heavy_residual.md",
+      "git_blob_sha1": "663da0bf81042bf45ef52e66587f3492e1c84f34",
+      "byte_length": 23410,
+      "sha256": "5ab2915bc595e475221d755be5502d6fc62f91b502e0e23a1b90be9fa0d8ee6d"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "repository_path": "n1/research/november_b08_ward_sign_20261202/temporal_source_transport/complete_temporal_source_padding.md",
+      "commit": "44c5c6d2a17620f9c2dc56019b0b56c15bcdac04",
+      "filename": "complete_temporal_source_padding.md",
+      "git_blob_sha1": "2b3bf8e1fd7f76de3ce943b79bc8701c1b3b79d4",
+      "byte_length": 12712,
+      "sha256": "cc7ffe85255af8f72c1a5b79f1cf9f0474091a92c8bb70a34842d43f33e963de"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "repository_path": "n1/research/november_b08_ward_sign_20261202/temporal_source_transport/complex_and_mixed_temporal_bounds.md",
+      "commit": "44c5c6d2a17620f9c2dc56019b0b56c15bcdac04",
+      "filename": "complex_and_mixed_temporal_bounds.md",
+      "git_blob_sha1": "a117a248ed7035d73b846acc27607a78eef6a91b",
+      "byte_length": 19766,
+      "sha256": "42ecc6b535b6f7171c0b38ef321987cc434db51247c6245ce39837445ef9740e"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "repository_path": "n1/research/november_b08_ward_sign_20261202/gram_changed_source_20261202/reader_closed_current_gram.md",
+      "commit": "e29f4c008f45ef84958ac43ecf7689e26127646a",
+      "filename": "reader_closed_current_gram.md",
+      "git_blob_sha1": "f1bfec2c8d7cfac1b7ce5e2afa662c71afab6465",
+      "byte_length": 21561,
+      "sha256": "15341ef2337a9ee6c63bb5fd2454e671ff6b795e7be9beed009d56357a7df6ea"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_signal/determinant/sources/source_transfer_theorem.md",
+      "commit": "7e9f165bab5eae628409d158ba6c9ec9f38cc2ce",
+      "filename": "source_transfer_theorem.md",
+      "git_blob_sha1": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "byte_length": 23939,
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "repository_path": "n1/research/november_b08_ward_sign_20261202/gram_changed_source_20261202/residual_gram_ward_orientation.md",
+      "commit": "e29f4c008f45ef84958ac43ecf7689e26127646a",
+      "filename": "residual_gram_ward_orientation.md",
+      "git_blob_sha1": "a70cf20098b6fcba78c3d0688e1edb5530cc73e0",
+      "byte_length": 24203,
+      "sha256": "196e0bdb53474ee1398dc2d31a853cb6ba247496eaa8f939a75c3cbbb2bb8009"
+    }
+  ]
+}

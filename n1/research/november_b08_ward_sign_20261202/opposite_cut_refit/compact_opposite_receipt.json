@@ -1,0 +1,121 @@
+{
+  "status": "PASS",
+  "arithmetic": "exact outward dyadic rational intervals, 176 bits",
+  "sources": [
+    {
+      "cache_file": "verify_wide_negative_thermal.py",
+      "git_blob": "441c19006c7c5ff4afc70555140a2cf40256bc77",
+      "sha256": "aa7d0f68856d91d7c51407b716727946ce3e4b900ff75499b359ed4612376f25",
+      "bytes": 9325
+    },
+    {
+      "cache_file": "verify_compact_initial_transverse.py",
+      "git_blob": "9e961e7b742127b7cee21b0b6d7e89ce7db26e62",
+      "sha256": "b9973aa875efb1e2e6cf9957c499ff0c7f6c7a2ddf374108bfcadcee4bb4dbc0",
+      "bytes": 7352
+    },
+    {
+      "cache_file": "compact_initial_transverse_bound.md",
+      "git_blob": "b567df2524643debdac0a0c93474fe48fc132ecf",
+      "sha256": "791f03bbe7c42117ef667292607865b9dcf44f0c4be9db1afb23236b607a83c2",
+      "bytes": 13398
+    }
+  ],
+  "periods": [
+    {
+      "N": 36,
+      "original_clock": 12,
+      "reader_cut": 11,
+      "residual_cut": 13,
+      "scope": "complete compact ordered leading coefficient; not the interacting logarithmic ray",
+      "spatial_modes_per_cut": 46656,
+      "distinct_cuts": 3,
+      "temporal_orientations": 4,
+      "original_ratio": [
+        397285775930,
+        397285775931,
+        1000000000000
+      ],
+      "opposite_refitted_ratio": [
+        380225993217,
+        380225993218,
+        1000000000000
+      ],
+      "original_coefficient": [
+        12567402149,
+        12567402150,
+        1000000000000
+      ],
+      "opposite_coefficient": [
+        11582134060,
+        11582134061,
+        1000000000000
+      ],
+      "mandatory_cross_slope_over_current": [
+        -4830892366,
+        -4830892365,
+        1000000000000
+      ],
+      "refitting_gain_over_opposite_current": [
+        970753,
+        970754,
+        1000000000000
+      ],
+      "fixed_pairing_over_original_derivative": [
+        597351107547,
+        597351107548,
+        1000000000000
+      ],
+      "strict_gain_certified": true,
+      "score_claim": false
+    },
+    {
+      "N": 96,
+      "original_clock": 32,
+      "reader_cut": 28,
+      "residual_cut": 36,
+      "scope": "complete compact ordered leading coefficient; not the interacting logarithmic ray",
+      "spatial_modes_per_cut": 884736,
+      "distinct_cuts": 3,
+      "temporal_orientations": 4,
+      "original_ratio": [
+        105748528517,
+        105748528518,
+        1000000000000
+      ],
+      "opposite_refitted_ratio": [
+        95548128558,
+        95548128563,
+        1000000000000
+      ],
+      "original_coefficient": [
+        4427957914,
+        4427957915,
+        1000000000000
+      ],
+      "opposite_coefficient": [
+        3670411558,
+        3670411559,
+        1000000000000
+      ],
+      "mandatory_cross_slope_over_current": [
+        -7897520963,
+        -7897520962,
+        1000000000000
+      ],
+      "refitting_gain_over_opposite_current": [
+        573876,
+        573877,
+        1000000000000
+      ],
+      "fixed_pairing_over_original_derivative": [
+        291928526548,
+        291928526549,
+        1000000000000
+      ],
+      "strict_gain_certified": true,
+      "score_claim": false
+    }
+  ],
+  "verifier_sha256": "77d1650f48de249d6b156c3b6bafba1a02d1f8fb9c71d47b050325da786b913c"
+}

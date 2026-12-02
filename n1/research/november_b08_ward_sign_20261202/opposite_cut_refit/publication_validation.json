@@ -1,0 +1,197 @@
+{
+  "status": "PASS",
+  "parent_commit": "36a8350b928c93aa84a1be1c319dff7405d2d341",
+  "reviewed_primary_proofs": 4,
+  "all_four_author_and_distinct_replay_receipts_match": true,
+  "primary_algebraic_assertions": 15960,
+  "separately_written_review_assertions": 277,
+  "complete_compact_periods": [
+    36,
+    96
+  ],
+  "complete_cuts_per_period": 3,
+  "manifest_records_verified": 28,
+  "distinct_source_blobs": 21,
+  "sources": [
+    {
+      "filename": "WARD_OPPOSITE_CUT_QUOTIENT.md",
+      "git_blob": "3708510b757c2f9c8fdf03dbfccea724c94d27e6",
+      "sha256": "cd1de6a92b715cde36fcc7dc63217e141670eb55a9a898c8a7e87d4881f4c901",
+      "bytes": 1379
+    },
+    {
+      "filename": "transverse_heavy_residual.md",
+      "git_blob": "663da0bf81042bf45ef52e66587f3492e1c84f34",
+      "sha256": "5ab2915bc595e475221d755be5502d6fc62f91b502e0e23a1b90be9fa0d8ee6d",
+      "bytes": 23410
+    },
+    {
+      "filename": "complete_temporal_source_padding.md",
+      "git_blob": "2b3bf8e1fd7f76de3ce943b79bc8701c1b3b79d4",
+      "sha256": "cc7ffe85255af8f72c1a5b79f1cf9f0474091a92c8bb70a34842d43f33e963de",
+      "bytes": 12712
+    },
+    {
+      "filename": "complex_and_mixed_temporal_bounds.md",
+      "git_blob": "a117a248ed7035d73b846acc27607a78eef6a91b",
+      "sha256": "42ecc6b535b6f7171c0b38ef321987cc434db51247c6245ce39837445ef9740e",
+      "bytes": 19766
+    },
+    {
+      "filename": "reader_closed_current_gram.md",
+      "git_blob": "f1bfec2c8d7cfac1b7ce5e2afa662c71afab6465",
+      "sha256": "15341ef2337a9ee6c63bb5fd2454e671ff6b795e7be9beed009d56357a7df6ea",
+      "bytes": 21561
+    },
+    {
+      "filename": "source_transfer_theorem.md",
+      "git_blob": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3",
+      "bytes": 23939
+    },
+    {
+      "filename": "residual_gram_ward_orientation.md",
+      "git_blob": "a70cf20098b6fcba78c3d0688e1edb5530cc73e0",
+      "sha256": "196e0bdb53474ee1398dc2d31a853cb6ba247496eaa8f939a75c3cbbb2bb8009",
+      "bytes": 24203
+    },
+    {
+      "filename": "complete_density_transfer_identity.md",
+      "git_blob": "4f815b2979b61e060ebbb6e5665692b1b1a53fe1",
+      "sha256": "efa2ea12048da11f1a621cc8742b82535dc62c68aef2f45c73fd1d8bfd82456c",
+      "bytes": 23873
+    },
+    {
+      "filename": "residual_gram_ward_orientation.md",
+      "git_blob": "a70cf20098b6fcba78c3d0688e1edb5530cc73e0",
+      "sha256": "196e0bdb53474ee1398dc2d31a853cb6ba247496eaa8f939a75c3cbbb2bb8009",
+      "bytes": 24203
+    },
+    {
+      "filename": "transverse_heavy_residual.md",
+      "git_blob": "663da0bf81042bf45ef52e66587f3492e1c84f34",
+      "sha256": "5ab2915bc595e475221d755be5502d6fc62f91b502e0e23a1b90be9fa0d8ee6d",
+      "bytes": 23410
+    },
+    {
+      "filename": "original_clock_magnetic_residual.md",
+      "git_blob": "9bb9f3238e59e2dd2b8af6403142a09f9d2e22b2",
+      "sha256": "cb3ef85dd2efa45d60766ca538a0c883c5203d30774ed029b2629951615d55ed",
+      "bytes": 10759
+    },
+    {
+      "filename": "WARD_OPPOSITE_CUT_QUOTIENT.md",
+      "git_blob": "3708510b757c2f9c8fdf03dbfccea724c94d27e6",
+      "sha256": "cd1de6a92b715cde36fcc7dc63217e141670eb55a9a898c8a7e87d4881f4c901",
+      "bytes": 1379
+    },
+    {
+      "filename": "compact_negative_thermal.md",
+      "git_blob": "7794a022b4b022d4f998f6ee786688b4a75147b1",
+      "sha256": "ec0c0039bd0e3fbf898e9deb2a6d14f9a11a39d2e866940a50d2375512ce754d",
+      "bytes": 12789
+    },
+    {
+      "filename": "spectral_transport_leakage.md",
+      "git_blob": "7a870052ecd3264d64e160ac43fc42ad87471c4a",
+      "sha256": "fbe9bc6951233273a82f00916b35028e3d7b73d04bdb81806794a4ac0f81f020",
+      "bytes": 21586
+    },
+    {
+      "filename": "canonical_electric_metric_connection.md",
+      "git_blob": "8207ea7906e681cf9bbcdbfe8bc8905e7dcfcb7b",
+      "sha256": "a11eede503f217134280cb098467f3114e7908c95c2b4d84703018e7621a49f1",
+      "bytes": 14557
+    },
+    {
+      "filename": "current_and_ward.md",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "bytes": 17273
+    },
+    {
+      "filename": "complete_density_transfer_identity.md",
+      "git_blob": "4f815b2979b61e060ebbb6e5665692b1b1a53fe1",
+      "sha256": "efa2ea12048da11f1a621cc8742b82535dc62c68aef2f45c73fd1d8bfd82456c",
+      "bytes": 23873
+    },
+    {
+      "filename": "same_cut_transverse_curvature.md",
+      "git_blob": "7fc45fc69d56cc35a1f689e366ae402f814c38fc",
+      "sha256": "546e5d42c89642e289069f873f5bdeb49fb31ff78ce5d1df995e9d9b506bdc70",
+      "bytes": 22464
+    },
+    {
+      "filename": "original_clock_magnetic_residual.md",
+      "git_blob": "9bb9f3238e59e2dd2b8af6403142a09f9d2e22b2",
+      "sha256": "cb3ef85dd2efa45d60766ca538a0c883c5203d30774ed029b2629951615d55ed",
+      "bytes": 10759
+    },
+    {
+      "filename": "WARD_OPPOSITE_CUT_QUOTIENT.md",
+      "git_blob": "3708510b757c2f9c8fdf03dbfccea724c94d27e6",
+      "sha256": "cd1de6a92b715cde36fcc7dc63217e141670eb55a9a898c8a7e87d4881f4c901",
+      "bytes": 1379
+    },
+    {
+      "filename": "complete_electric_outer_cut_coercivity.md",
+      "git_blob": "9d2c37f1ecb3ae4d803d21a0ff0206a3ea02f2c7",
+      "sha256": "e86e3892efac98380d9a9dd8f7477242e91f82e3cb6cb72864430c09bfe91d1f",
+      "bytes": 20538
+    },
+    {
+      "filename": "reader_closed_current_gram.md",
+      "git_blob": "f1bfec2c8d7cfac1b7ce5e2afa662c71afab6465",
+      "sha256": "15341ef2337a9ee6c63bb5fd2454e671ff6b795e7be9beed009d56357a7df6ea",
+      "bytes": 21561
+    },
+    {
+      "filename": "negative_mass_source_plane_coercivity.md",
+      "git_blob": "2a8f3caa952f006a14ecb0e413dc485b4f856846",
+      "sha256": "73bd160ff6cbde07ca7561f9e8b87f20bdcd1562a4aa72e9f2838c39b721cb78",
+      "bytes": 27843
+    },
+    {
+      "filename": "negative_mass_actual_current_moments.md",
+      "git_blob": "d2f5ae701d9a543cf0525137374889a0ba318a21",
+      "sha256": "71c2ae46c96e708d7595d66c8ce3a7eb2b7d5eaccf724ad49bcfc77e57b7f9dc",
+      "bytes": 14587
+    },
+    {
+      "filename": "original_color_fermion_contraction.md",
+      "git_blob": "c7583abcece761d8ac4a7362f31b2bc2f6291110",
+      "sha256": "226f6ca9a31659eb3891e6687a90533d20a8b1cfb9d949120a152eb841a33846",
+      "bytes": 23076
+    },
+    {
+      "filename": "verify_wide_negative_thermal.py",
+      "git_blob": "441c19006c7c5ff4afc70555140a2cf40256bc77",
+      "sha256": "aa7d0f68856d91d7c51407b716727946ce3e4b900ff75499b359ed4612376f25",
+      "bytes": 9325
+    },
+    {
+      "filename": "verify_compact_initial_transverse.py",
+      "git_blob": "9e961e7b742127b7cee21b0b6d7e89ce7db26e62",
+      "sha256": "b9973aa875efb1e2e6cf9957c499ff0c7f6c7a2ddf374108bfcadcee4bb4dbc0",
+      "bytes": 7352
+    },
+    {
+      "filename": "compact_initial_transverse_bound.md",
+      "git_blob": "b567df2524643debdac0a0c93474fe48fc132ecf",
+      "sha256": "791f03bbe7c42117ef667292607865b9dcf44f0c4be9db1afb23236b607a83c2",
+      "bytes": 13398
+    }
+  ],
+  "relative_document_links_checked": 10,
+  "parent_readme_prefix_preserved": true,
+  "protected_scoring_files": 30,
+  "concurrent_files_to_preserve": 17,
+  "score_change": 0,
+  "full_interacting_integral_executed": false,
+  "formal_build_executed": false,
+  "index_fixture_scope": "Only published file paths and title/archive metadata, not scientific source content.",
+  "index_generator": "3dc443f5f6b4144233ad2d437675d297c85325bf",
+  "index_check": "research index current: 96 directories",
+  "packet_files": 36,
+  "workstream_files": 289
+}

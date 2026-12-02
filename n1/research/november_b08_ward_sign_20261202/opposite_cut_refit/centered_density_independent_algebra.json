@@ -1,0 +1,11 @@
+{
+  "status": "pass",
+  "reviewer": "OpenAI ChatGPT GPT-6 Astra Pro /root/transverse_identity",
+  "exact_assertions": 166,
+  "symbolic_transfer_eigenvalues": "arbitrary positive lambda_r, lambda_s",
+  "full_original_spinor_dimension": 4,
+  "author_checker_imported": false,
+  "scope": "Independent universal four-output algebra; not Wilson gauge integration.",
+  "interacting_sign_proved": false,
+  "score_increment": 0
+}
