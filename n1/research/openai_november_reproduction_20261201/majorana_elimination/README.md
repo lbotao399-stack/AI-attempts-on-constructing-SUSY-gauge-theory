@@ -109,6 +109,11 @@ Li Botao, human operator. OpenAI Codex, calculation and Lean replay. The separat
 
 55. The full periodic Maxwell and thermal Wilson comparator has no free critical mass in the cap at $N=36$ and exactly one at $N=39,42,45$ and all sufficiently large admitted periods. Its critical shift satisfies $-N^4m_N\to C$ with $76894802667/10^8<C<76894802668/10^8$. At the first required cutoff an interacting negative lower-side sign requires a spin-derivative matrix correction greater than $3/40000$ in operator norm. The original signed spin norms and denominator are exponentially smaller than their free counterparts at the free zero. [Physical-clock pole calculation](finite_thermal_negative_ward.md) · [Critical mass, finite interval enclosures and interacting obstruction](finite_thermal_critical_mass.md) · [Finite replay](check_finite_thermal_negative_ward.py)
 
+56. An independent set of original gauge links gives the sharp quadratic stiffness shift $2/3$ and a mixed-spin quartic trace tending to $4$ in the same units. Positive quadrature on 13 adjoint rotations integrates the entire one-gluino bond polynomial. With a physical clover, 26 fundamental links suffice; an alternative 36-node rule has a proved optimal maximum radius among positive rules exact through degree five. The exterior spectral test gives a conditional Pfaffian sign. [Exact marginal](independent_wilson_link_marginal.md) · [Marked quadrature and first-cutoff certificate](finite_wilson_link_cubature.md)
+
+57. For each fixed negative running-mass coefficient, a finite spatial block gives a positive quadratic floor on every exterior. Keeping its full leading quartic term recovers the complete one-loop scalar mass as the block grows. The residual exterior coefficient is bounded above and below by positive constants times $1/L$ at block side $L$. The signed physical-clock remainder remains open. [Block and interaction](spatial_block_wilson_marginal.md) · [Projected mass graph](spatial_block_one_loop_mass.md)
+
+
 
 
 
@@ -179,6 +184,9 @@ python3 -I -B check_physical_clock_signed_low_overlap.py
 python3 -I -B check_physical_ward_sampling.py
 python3 -I -B check_physical_ward_secant_variance.py
 python3 -I -B check_finite_thermal_negative_ward.py
+python3 -I -B check_independent_wilson_link_marginal.py
+python3 -I -B check_finite_wilson_link_cubature.py
+python3 -I -B check_spatial_block_wilson_marginal.py
 python3 -I -B check_conditional_ward_envelope.py
 ```
 
