@@ -14,7 +14,7 @@ Here $d_0$ is the [native signed-window threshold][sign] with $d_0=O(1/\beta)$ o
 $$
  R^4(\mathfrak m_N-m)\ \longrightarrow\ \frac{21}{2}.             \tag{2}
 $$
-In particular at zero bare mass this finite-spacing displacement is strictly positive at all sufficiently large cutoffs. We compute it using the [November QCD same-vacuum calibration and normalization][qcd], with a single physical Majorana species.
+In particular at zero bare mass this finite-spacing displacement is strictly positive at all sufficiently large cutoffs. The coefficient at unspecified growing clocks for the full spatial sum was computed in [the prior Ward-residue calculation][residue]. The present smooth-window estimate quantifies the clock and the interacting bare-mass response. We compute it using the [November QCD same-vacuum calibration and normalization][qcd], with a single physical Majorana species.
 
 ## Accuracy of the spatial sum at all three lags
 
@@ -104,3 +104,5 @@ Li Botao, human operator. OpenAI Codex, Wilson–Majorana B08/C14 on [d993793d][
 [sign]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5884e998493c44981587568f31c21cfe000da252/n1/research/october_ym_majorana_20261124/wilson/signed_window/sign.md
 [moments]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5884e998493c44981587568f31c21cfe000da252/n1/research/october_ym_majorana_20261124/wilson/signed_window/rooted_plaquette_reflection.md
 [qcd]: https://github.com/yang-mills-group/OpenAI-QCD-20261104/blob/53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7/proof/YM/Massive/Finite/Core.lean#L55-L86
+
+[residue]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/375d6163f41b28920b69e719b300b5aaa38eb3a5/n1/research/cliff40_20261126/15/b08_center_ward_20261128/reviews/subpole_microscopic_residue.md
