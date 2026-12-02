@@ -1,0 +1,29 @@
+[
+  {
+    "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+    "commit": "adc7d29c6d646b400995891e069f0dcb967f2a25",
+    "path": "n1/research/november_b08_ward_sign_20261202/negative_mass_source_plane_coercivity.md",
+    "git_blob": "2a8f3caa952f006a14ecb0e413dc485b4f856846",
+    "cache_file": "negative_mass_source_plane_coercivity.md",
+    "bytes": 27843,
+    "sha256": "73bd160ff6cbde07ca7561f9e8b87f20bdcd1562a4aa72e9f2838c39b721cb78"
+  },
+  {
+    "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+    "commit": "adc7d29c6d646b400995891e069f0dcb967f2a25",
+    "path": "n1/research/november_b08_ward_sign_20261202/gram_changed_source_20261202/reader_closed_current_gram.md",
+    "git_blob": "f1bfec2c8d7cfac1b7ce5e2afa662c71afab6465",
+    "cache_file": "reader_closed_current_gram.md",
+    "bytes": 21561,
+    "sha256": "15341ef2337a9ee6c63bb5fd2454e671ff6b795e7be9beed009d56357a7df6ea"
+  },
+  {
+    "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+    "commit": "adc7d29c6d646b400995891e069f0dcb967f2a25",
+    "path": "n1/research/november_b08_ward_sign_20261202/temporal_source_transport/complete_temporal_source_padding.md",
+    "git_blob": "2b3bf8e1fd7f76de3ce943b79bc8701c1b3b79d4",
+    "cache_file": "complete_temporal_source_padding.md",
+    "bytes": 12712,
+    "sha256": "cc7ffe85255af8f72c1a5b79f1cf9f0474091a92c8bb70a34842d43f33e963de"
+  }
+]

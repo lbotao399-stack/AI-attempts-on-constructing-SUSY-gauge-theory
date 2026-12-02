@@ -1,0 +1,74 @@
+[
+  {
+    "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+    "commit": "adc7d29c6d646b400995891e069f0dcb967f2a25",
+    "path": "n1/research/november_b08_ward_sign_20261202/compact_negative_thermal.md",
+    "cache_file": "compact_negative_thermal.md",
+    "git_blob": "7794a022b4b022d4f998f6ee786688b4a75147b1",
+    "bytes": 12789,
+    "sha256": "ec0c0039bd0e3fbf898e9deb2a6d14f9a11a39d2e866940a50d2375512ce754d"
+  },
+  {
+    "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+    "commit": "adc7d29c6d646b400995891e069f0dcb967f2a25",
+    "path": "n1/research/november_b08_ward_sign_20261202/wide_negative_thermal_comparator.md",
+    "cache_file": "wide_negative_thermal_comparator.md",
+    "git_blob": "d3b501ffe24df72c76380287197ef331438d0868",
+    "bytes": 19015,
+    "sha256": "d819381dca302850cd6ef1d2f97dd27f31a671e8be3d3b2819e91fe7ff8a6fe6"
+  },
+  {
+    "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+    "commit": "adc7d29c6d646b400995891e069f0dcb967f2a25",
+    "path": "n1/research/november_b08_ward_sign_20261202/compact_uniform_matrix_margin.md",
+    "cache_file": "compact_uniform_matrix_margin.md",
+    "git_blob": "9a876a7fc5a074fc2965483c332bc1fa68525aa4",
+    "bytes": 9586,
+    "sha256": "00d09ba9fb19d79d0affddfd9bcd937841e7ccff5f507b5dcf83536c0c48ca1a"
+  },
+  {
+    "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+    "commit": "adc7d29c6d646b400995891e069f0dcb967f2a25",
+    "path": "n1/research/november_b08_ward_sign_20261202/verify_wide_negative_thermal.py",
+    "cache_file": "verify_wide_negative_thermal.py",
+    "git_blob": "441c19006c7c5ff4afc70555140a2cf40256bc77",
+    "bytes": 9325,
+    "sha256": "aa7d0f68856d91d7c51407b716727946ce3e4b900ff75499b359ed4612376f25"
+  },
+  {
+    "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+    "commit": "adc7d29c6d646b400995891e069f0dcb967f2a25",
+    "path": "n1/research/november_b08_ward_sign_20261202/verify_compact_uniform_matrix.py",
+    "cache_file": "verify_compact_uniform_matrix.py",
+    "git_blob": "4045726cd8a729eae039462b69eece149e5298c9",
+    "bytes": 7710,
+    "sha256": "dca7ea276f08dd8bd98568edde28ec2736cd7a45fbf8603c6fe8cfb0097ac8a4"
+  },
+  {
+    "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+    "commit": "8acf787e26b8e7dd12e973d5f33c1361e8da886e",
+    "path": "n1/research/openai_november_reproduction_20261201/majorana_elimination/finite_thermal_critical_mass.md",
+    "cache_file": "finite_thermal_critical_mass.md",
+    "git_blob": "6f45b6c39dcb2e616b22adc95f71179c2846164f",
+    "bytes": 15444,
+    "sha256": "646d31d1a6462b2ac2a7b7aeeeac6bef16a142e4c77c8d48c4eb3c51b499083b"
+  },
+  {
+    "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+    "commit": "adc7d29c6d646b400995891e069f0dcb967f2a25",
+    "path": "n1/research/november_b08_ward_sign_20261202/gram_changed_source_20261202/residual_gram_ward_orientation.md",
+    "cache_file": "residual_gram_ward_orientation.md",
+    "git_blob": "a70cf20098b6fcba78c3d0688e1edb5530cc73e0",
+    "bytes": 24203,
+    "sha256": "196e0bdb53474ee1398dc2d31a853cb6ba247496eaa8f939a75c3cbbb2bb8009"
+  },
+  {
+    "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+    "commit": "4c0b7dd456020c8b721e2b034e493e4e83934808",
+    "path": "n1/research/november_b08_ward_sign_20261202/null_reader_20261202/transverse_heavy_residual.md",
+    "cache_file": "transverse_heavy_residual.md",
+    "git_blob": "663da0bf81042bf45ef52e66587f3492e1c84f34",
+    "bytes": 23410,
+    "sha256": "5ab2915bc595e475221d755be5502d6fc62f91b502e0e23a1b90be9fa0d8ee6d"
+  }
+]

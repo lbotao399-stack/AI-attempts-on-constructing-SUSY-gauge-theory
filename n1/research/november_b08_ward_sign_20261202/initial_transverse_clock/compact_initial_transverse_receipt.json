@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "scope": "Complete compact ordered leading coefficients, not finite-beta original gauge integration",
+  "input_commit": "adc7d29c6d646b400995891e069f0dcb967f2a25",
+  "all_required_periods_covered": true,
+  "finite_prefix_periods": 20,
+  "finite_prefix_spatial_modes": 6524820,
+  "complete_uniform_intervals": 4,
+  "explicit_nonzero_modes_per_uniform_interval": 274624,
+  "entire_spatial_complement_bounded": true,
+  "full_squared_residual_over_derivative_floor_bound": "4/9",
+  "compact_leading_numerator_margin_factor": "-2/9",
+  "immutable_source_blobs": 8,
+  "sha256": {
+    "compact_initial_transverse_bound.md": "791f03bbe7c42117ef667292607865b9dcf44f0c4be9db1afb23236b607a83c2",
+    "verify_compact_initial_transverse.py": "b9973aa875efb1e2e6cf9957c499ff0c7f6c7a2ddf374108bfcadcee4bb4dbc0",
+    "verify_compact_uniform_transverse.py": "ec85931a42d087b8144d28a199db4eda1e074ccdda3f4eb5743e354c41acace8",
+    "compact_initial_sources.json": "93000bd3971f7a2c5f92050d4a014082dcd47e72f07a9b651fb709abafb20922",
+    "compact_initial_transverse_prefix.json": "e0471f936d656d3eed2e9c4a862c03877f42be3db0859ab122b83e6693f86d09",
+    "compact_initial_uniform_transverse.json": "8975c73c900050ed295d62ac4570e13cbd61ccfc0e3b091214445ce41ecd9d4d"
+  },
+  "interacting_logarithmic_ray_proved": false,
+  "new_score_credit": 0,
+  "inherited_null_reader_commit": "4c0b7dd456020c8b721e2b034e493e4e83934808"
+}

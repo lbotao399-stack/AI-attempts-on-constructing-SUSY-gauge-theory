@@ -1,0 +1,31 @@
+{
+  "reviewer": "OpenAI ChatGPT GPT-6 Astra Pro /root/transverse_identity",
+  "author": "OpenAI ChatGPT GPT-6 Astra Pro /root/transverse_density",
+  "verdict": "pass at explicitly scoped source-identity and same-clock form level",
+  "reviewed_files": {
+    "original_clock_magnetic_residual.md": {
+      "sha256": "cb3ef85dd2efa45d60766ca538a0c883c5203d30774ed029b2629951615d55ed",
+      "git_blob_sha1": "9bb9f3238e59e2dd2b8af6403142a09f9d2e22b2",
+      "bytes": 10759
+    },
+    "verify_original_clock_magnetic_residual.py": {
+      "sha256": "2adfc36691744fd1f230d7ee55eeb8ec0d72b7ff313e131f35e3569568eeacd8",
+      "git_blob_sha1": "f7c86588d7c473eb174a05e68cf25ee6916fa173",
+      "bytes": 6311
+    },
+    "original_clock_magnetic_sources.json": {
+      "sha256": "7c166a5f25434b8a104d27facabe81da7b8a5e10fe421255b286d1e780a59b3a",
+      "git_blob_sha1": "30202e2a17c769cff5352214a8b9f92311092c59",
+      "bytes": 2639
+    },
+    "original_clock_magnetic_residual_receipt.json": {
+      "sha256": "fb199582393e843f8d33fa0bc4394c7917395a50253aded8dbde051ba994093e",
+      "git_blob_sha1": "d3df55539869ce58cbb4d845ea55ed052306c3b6",
+      "bytes": 377
+    }
+  },
+  "independent_replay": "magnetic_residual_independent_replay.json",
+  "assertions": 825,
+  "independently_fetched_immutable_sources": 5,
+  "score_increment_certified": false
+}

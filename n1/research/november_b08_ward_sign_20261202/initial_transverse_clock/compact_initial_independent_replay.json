@@ -1,0 +1,42 @@
+{
+  "periods": [
+    {
+      "N": 36,
+      "mass": "-1/2",
+      "clock": 12,
+      "scope": "complete compact ordered leading coefficient; not interacting logarithmic ray",
+      "spatial_modes": 46656,
+      "temporal_orientations_per_nonzero_mode": 4,
+      "transverse_over_derivative_squared": [
+        397285775930,
+        397285775931,
+        1000000000000
+      ],
+      "transverse_over_derivative_floor": [
+        422184371330,
+        422184371331,
+        1000000000000
+      ],
+      "full_residual_over_derivative_squared": [
+        397391996319,
+        397391996320,
+        1000000000000
+      ],
+      "full_residual_over_derivative_floor": [
+        422297248737,
+        422297248738,
+        1000000000000
+      ],
+      "transverse_over_current_weighted": [
+        590726091790,
+        590726091791,
+        1000000000000
+      ],
+      "derivative_floor_over_current_weighted": [
+        1399213547219,
+        1399213547220,
+        1000000000000
+      ]
+    }
+  ]
+}

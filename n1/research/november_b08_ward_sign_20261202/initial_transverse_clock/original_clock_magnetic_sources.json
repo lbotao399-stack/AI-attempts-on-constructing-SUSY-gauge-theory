@@ -1,0 +1,49 @@
+{
+  "sources": [
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "repository_path": "n1/research/november_b08_ward_sign_20261202/gram_changed_source_20261202/residual_gram_ward_orientation.md",
+      "commit": "e29f4c008f45ef84958ac43ecf7689e26127646a",
+      "filename": "residual_gram_ward_orientation.md",
+      "git_blob_sha1": "a70cf20098b6fcba78c3d0688e1edb5530cc73e0",
+      "sha256": "196e0bdb53474ee1398dc2d31a853cb6ba247496eaa8f939a75c3cbbb2bb8009",
+      "byte_length": 24203
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "repository_path": "n1/research/november_b08_ward_sign_20261202/complete_density_transfer_identity.md",
+      "commit": "adc7d29c6d646b400995891e069f0dcb967f2a25",
+      "filename": "complete_density_transfer_identity.md",
+      "git_blob_sha1": "4f815b2979b61e060ebbb6e5665692b1b1a53fe1",
+      "sha256": "efa2ea12048da11f1a621cc8742b82535dc62c68aef2f45c73fd1d8bfd82456c",
+      "byte_length": 23873
+    },
+    {
+      "filename": "negative_mass_source_plane_coercivity.md",
+      "repository_path": "n1/research/november_b08_ward_sign_20261202/negative_mass_source_plane_coercivity.md",
+      "commit": "050f5b88d1eb30f87de9e3dfc267c3a875352836",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "git_blob_sha1": "2a8f3caa952f006a14ecb0e413dc485b4f856846",
+      "byte_length": 27843,
+      "sha256": "73bd160ff6cbde07ca7561f9e8b87f20bdcd1562a4aa72e9f2838c39b721cb78"
+    },
+    {
+      "filename": "complete_temporal_source_padding.md",
+      "repository_path": "n1/research/november_b08_ward_sign_20261202/temporal_source_transport/complete_temporal_source_padding.md",
+      "commit": "44c5c6d2a17620f9c2dc56019b0b56c15bcdac04",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "git_blob_sha1": "2b3bf8e1fd7f76de3ce943b79bc8701c1b3b79d4",
+      "byte_length": 12712,
+      "sha256": "cc7ffe85255af8f72c1a5b79f1cf9f0474091a92c8bb70a34842d43f33e963de"
+    },
+    {
+      "filename": "complete_color_traced_remainder.md",
+      "repository_path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/additive_sources/complete_color_traced_remainder.md",
+      "commit": "7e9f165bab5eae628409d158ba6c9ec9f38cc2ce",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "git_blob_sha1": "82d971e5d800ed2eab2121ef6b3b9adf6c194d92",
+      "byte_length": 8183,
+      "sha256": "098d1a56b5ac393ca8fc06cbd39f0f4470455bb6b12938e21447f2d66dc606e4"
+    }
+  ]
+}

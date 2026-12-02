@@ -1,0 +1,764 @@
+{
+  "periods": [
+    {
+      "N": 36,
+      "mass": "-1/2",
+      "clock": 12,
+      "scope": "complete compact ordered leading coefficient; not interacting logarithmic ray",
+      "spatial_modes": 46656,
+      "temporal_orientations_per_nonzero_mode": 4,
+      "transverse_over_derivative_squared": [
+        397285775930,
+        397285775931,
+        1000000000000
+      ],
+      "transverse_over_derivative_floor": [
+        422184371330,
+        422184371331,
+        1000000000000
+      ],
+      "full_residual_over_derivative_squared": [
+        397391996319,
+        397391996320,
+        1000000000000
+      ],
+      "full_residual_over_derivative_floor": [
+        422297248737,
+        422297248738,
+        1000000000000
+      ],
+      "transverse_over_current_weighted": [
+        590726091790,
+        590726091791,
+        1000000000000
+      ],
+      "derivative_floor_over_current_weighted": [
+        1399213547219,
+        1399213547220,
+        1000000000000
+      ]
+    },
+    {
+      "N": 39,
+      "mass": "-1/2",
+      "clock": 13,
+      "scope": "complete compact ordered leading coefficient; not interacting logarithmic ray",
+      "spatial_modes": 59319,
+      "temporal_orientations_per_nonzero_mode": 4,
+      "transverse_over_derivative_squared": [
+        363019527464,
+        363019527465,
+        1000000000000
+      ],
+      "transverse_over_derivative_floor": [
+        382922237387,
+        382922237388,
+        1000000000000
+      ],
+      "full_residual_over_derivative_squared": [
+        363113023007,
+        363113023008,
+        1000000000000
+      ],
+      "full_residual_over_derivative_floor": [
+        383020858866,
+        383020858867,
+        1000000000000
+      ],
+      "transverse_over_current_weighted": [
+        502477304723,
+        502477304724,
+        1000000000000
+      ],
+      "derivative_floor_over_current_weighted": [
+        1312217614082,
+        1312217614083,
+        1000000000000
+      ]
+    },
+    {
+      "N": 42,
+      "mass": "-1/2",
+      "clock": 14,
+      "scope": "complete compact ordered leading coefficient; not interacting logarithmic ray",
+      "spatial_modes": 74088,
+      "temporal_orientations_per_nonzero_mode": 4,
+      "transverse_over_derivative_squared": [
+        332902064904,
+        332902064905,
+        1000000000000
+      ],
+      "transverse_over_derivative_floor": [
+        349035567215,
+        349035567216,
+        1000000000000
+      ],
+      "full_residual_over_derivative_squared": [
+        332985322804,
+        332985322805,
+        1000000000000
+      ],
+      "full_residual_over_derivative_floor": [
+        349122860059,
+        349122860060,
+        1000000000000
+      ],
+      "transverse_over_current_weighted": [
+        433238748405,
+        433238748406,
+        1000000000000
+      ],
+      "derivative_floor_over_current_weighted": [
+        1241245274405,
+        1241245274406,
+        1000000000000
+      ]
+    },
+    {
+      "N": 45,
+      "mass": "-1/2",
+      "clock": 15,
+      "scope": "complete compact ordered leading coefficient; not interacting logarithmic ray",
+      "spatial_modes": 91125,
+      "temporal_orientations_per_nonzero_mode": 4,
+      "transverse_over_derivative_squared": [
+        306309182593,
+        306309182594,
+        1000000000000
+      ],
+      "transverse_over_derivative_floor": [
+        319545367562,
+        319545367563,
+        1000000000000
+      ],
+      "full_residual_over_derivative_squared": [
+        306384034849,
+        306384034850,
+        1000000000000
+      ],
+      "full_residual_over_derivative_floor": [
+        319623454321,
+        319623454322,
+        1000000000000
+      ],
+      "transverse_over_current_weighted": [
+        377800985424,
+        377800985425,
+        1000000000000
+      ],
+      "derivative_floor_over_current_weighted": [
+        1182307815341,
+        1182307815342,
+        1000000000000
+      ]
+    },
+    {
+      "N": 48,
+      "mass": "-1/2",
+      "clock": 16,
+      "scope": "complete compact ordered leading coefficient; not interacting logarithmic ray",
+      "spatial_modes": 110592,
+      "temporal_orientations_per_nonzero_mode": 4,
+      "transverse_over_derivative_squared": [
+        282724951542,
+        282724951543,
+        1000000000000
+      ],
+      "transverse_over_derivative_floor": [
+        293698420845,
+        293698420846,
+        1000000000000
+      ],
+      "full_residual_over_derivative_squared": [
+        282792784526,
+        282792784527,
+        1000000000000
+      ],
+      "full_residual_over_derivative_floor": [
+        293768886647,
+        293768886648,
+        1000000000000
+      ],
+      "transverse_over_current_weighted": [
+        332649822138,
+        332649822139,
+        1000000000000
+      ],
+      "derivative_floor_over_current_weighted": [
+        1132623802269,
+        1132623802270,
+        1000000000000
+      ]
+    },
+    {
+      "N": 51,
+      "mass": "-1/2",
+      "clock": 17,
+      "scope": "complete compact ordered leading coefficient; not interacting logarithmic ray",
+      "spatial_modes": 132651,
+      "temporal_orientations_per_nonzero_mode": 4,
+      "transverse_over_derivative_squared": [
+        261721370973,
+        261721370974,
+        1000000000000
+      ],
+      "transverse_over_derivative_floor": [
+        270903399459,
+        270903399460,
+        1000000000000
+      ],
+      "full_residual_over_derivative_squared": [
+        261783258009,
+        261783258010,
+        1000000000000
+      ],
+      "full_residual_over_derivative_floor": [
+        270967457691,
+        270967457692,
+        1000000000000
+      ],
+      "transverse_over_current_weighted": [
+        295338456632,
+        295338456633,
+        1000000000000
+      ],
+      "derivative_floor_over_current_weighted": [
+        1090198414717,
+        1090198414718,
+        1000000000000
+      ]
+    },
+    {
+      "N": 54,
+      "mass": "-1/2",
+      "clock": 18,
+      "scope": "complete compact ordered leading coefficient; not interacting logarithmic ray",
+      "spatial_modes": 157464,
+      "temporal_orientations_per_nonzero_mode": 4,
+      "transverse_over_derivative_squared": [
+        242941862008,
+        242941862009,
+        1000000000000
+      ],
+      "transverse_over_derivative_floor": [
+        250688519932,
+        250688519933,
+        1000000000000
+      ],
+      "full_residual_over_derivative_squared": [
+        242998650422,
+        242998650423,
+        1000000000000
+      ],
+      "full_residual_over_derivative_floor": [
+        250747119152,
+        250747119153,
+        1000000000000
+      ],
+      "transverse_over_current_weighted": [
+        264116934450,
+        264116934451,
+        1000000000000
+      ],
+      "derivative_floor_over_current_weighted": [
+        1053566132671,
+        1053566132672,
+        1000000000000
+      ]
+    },
+    {
+      "N": 57,
+      "mass": "-1/2",
+      "clock": 19,
+      "scope": "complete compact ordered leading coefficient; not interacting logarithmic ray",
+      "spatial_modes": 185193,
+      "temporal_orientations_per_nonzero_mode": 4,
+      "transverse_over_derivative_squared": [
+        226087981781,
+        226087981782,
+        1000000000000
+      ],
+      "transverse_over_derivative_floor": [
+        232672351064,
+        232672351065,
+        1000000000000
+      ],
+      "full_residual_over_derivative_squared": [
+        226140351891,
+        226140351892,
+        1000000000000
+      ],
+      "full_residual_over_derivative_floor": [
+        232726246350,
+        232726246351,
+        1000000000000
+      ],
+      "transverse_over_current_weighted": [
+        237704486489,
+        237704486490,
+        1000000000000
+      ],
+      "derivative_floor_over_current_weighted": [
+        1021627560827,
+        1021627560828,
+        1000000000000
+      ]
+    },
+    {
+      "N": 60,
+      "mass": "-1/2",
+      "clock": 20,
+      "scope": "complete compact ordered leading coefficient; not interacting logarithmic ray",
+      "spatial_modes": 216000,
+      "temporal_orientations_per_nonzero_mode": 4,
+      "transverse_over_derivative_squared": [
+        210908763367,
+        210908763368,
+        1000000000000
+      ],
+      "transverse_over_derivative_floor": [
+        216543045626,
+        216543045627,
+        1000000000000
+      ],
+      "full_residual_over_derivative_squared": [
+        210957269521,
+        210957269522,
+        1000000000000
+      ],
+      "full_residual_over_derivative_floor": [
+        216592847589,
+        216592847590,
+        1000000000000
+      ],
+      "transverse_over_current_weighted": [
+        215144763393,
+        215144763394,
+        1000000000000
+      ],
+      "derivative_floor_over_current_weighted": [
+        993542705426,
+        993542705427,
+        1000000000000
+      ]
+    },
+    {
+      "N": 63,
+      "mass": "-1/2",
+      "clock": 21,
+      "scope": "complete compact ordered leading coefficient; not interacting logarithmic ray",
+      "spatial_modes": 250047,
+      "temporal_orientations_per_nonzero_mode": 4,
+      "transverse_over_derivative_squared": [
+        197192164108,
+        197192164109,
+        1000000000000
+      ],
+      "transverse_over_derivative_floor": [
+        202043182580,
+        202043182581,
+        1000000000000
+      ],
+      "full_residual_over_derivative_squared": [
+        197237263932,
+        197237263933,
+        1000000000000
+      ],
+      "full_residual_over_derivative_floor": [
+        202089391880,
+        202089391881,
+        1000000000000
+      ],
+      "transverse_over_current_weighted": [
+        195711003161,
+        195711003162,
+        1000000000000
+      ],
+      "derivative_floor_over_current_weighted": [
+        968659277003,
+        968659277004,
+        1000000000000
+      ]
+    },
+    {
+      "N": 66,
+      "mass": "-1/2",
+      "clock": 22,
+      "scope": "complete compact ordered leading coefficient; not interacting logarithmic ray",
+      "spatial_modes": 287496,
+      "temporal_orientations_per_nonzero_mode": 4,
+      "transverse_over_derivative_squared": [
+        184758193528,
+        184758193529,
+        1000000000000
+      ],
+      "transverse_over_derivative_floor": [
+        188958469800,
+        188958469801,
+        1000000000000
+      ],
+      "full_residual_over_derivative_squared": [
+        184800269181,
+        184800269182,
+        1000000000000
+      ],
+      "full_residual_over_derivative_floor": [
+        189001501998,
+        189001501999,
+        1000000000000
+      ],
+      "transverse_over_current_weighted": [
+        178842271222,
+        178842271223,
+        1000000000000
+      ],
+      "derivative_floor_over_current_weighted": [
+        946463375848,
+        946463375849,
+        1000000000000
+      ]
+    },
+    {
+      "N": 69,
+      "mass": "-1/2",
+      "clock": 23,
+      "scope": "complete compact ordered leading coefficient; not interacting logarithmic ray",
+      "spatial_modes": 328509,
+      "temporal_orientations_per_nonzero_mode": 4,
+      "transverse_over_derivative_squared": [
+        173453374751,
+        173453374752,
+        1000000000000
+      ],
+      "transverse_over_derivative_floor": [
+        177109176058,
+        177109176059,
+        1000000000000
+      ],
+      "full_residual_over_derivative_squared": [
+        173492748669,
+        173492748670,
+        1000000000000
+      ],
+      "full_residual_over_derivative_floor": [
+        177149379843,
+        177149379844,
+        1000000000000
+      ],
+      "transverse_over_current_weighted": [
+        164099595991,
+        164099595992,
+        1000000000000
+      ],
+      "derivative_floor_over_current_weighted": [
+        926544855798,
+        926544855799,
+        1000000000000
+      ]
+    },
+    {
+      "N": 72,
+      "mass": "-1/2",
+      "clock": 24,
+      "scope": "complete compact ordered leading coefficient; not interacting logarithmic ray",
+      "spatial_modes": 373248,
+      "temporal_orientations_per_nonzero_mode": 4,
+      "transverse_over_derivative_squared": [
+        163146264294,
+        163146264295,
+        1000000000000
+      ],
+      "transverse_over_derivative_floor": [
+        166343536575,
+        166343536576,
+        1000000000000
+      ],
+      "full_residual_over_derivative_squared": [
+        163183211035,
+        163183211036,
+        1000000000000
+      ],
+      "full_residual_over_derivative_floor": [
+        166381207384,
+        166381207385,
+        1000000000000
+      ],
+      "transverse_over_current_weighted": [
+        151135169111,
+        151135169112,
+        1000000000000
+      ],
+      "derivative_floor_over_current_weighted": [
+        908572537428,
+        908572537429,
+        1000000000000
+      ]
+    },
+    {
+      "N": 75,
+      "mass": "-1/2",
+      "clock": 25,
+      "scope": "complete compact ordered leading coefficient; not interacting logarithmic ray",
+      "spatial_modes": 421875,
+      "temporal_orientations_per_nonzero_mode": 4,
+      "transverse_over_derivative_squared": [
+        153723813074,
+        153723813075,
+        1000000000000
+      ],
+      "transverse_over_derivative_floor": [
+        156532613135,
+        156532613136,
+        1000000000000
+      ],
+      "full_residual_over_derivative_squared": [
+        153758568372,
+        153758568373,
+        1000000000000
+      ],
+      "full_residual_over_derivative_floor": [
+        156568003472,
+        156568003473,
+        1000000000000
+      ],
+      "transverse_over_current_weighted": [
+        139670320134,
+        139670320135,
+        1000000000000
+      ],
+      "derivative_floor_over_current_weighted": [
+        892276167482,
+        892276167483,
+        1000000000000
+      ]
+    },
+    {
+      "N": 78,
+      "mass": "-1/2",
+      "clock": 26,
+      "scope": "complete compact ordered leading coefficient; not interacting logarithmic ray",
+      "spatial_modes": 474552,
+      "temporal_orientations_per_nonzero_mode": 4,
+      "transverse_over_derivative_squared": [
+        145088397820,
+        145088397821,
+        1000000000000
+      ],
+      "transverse_over_derivative_floor": [
+        147566243662,
+        147566243663,
+        1000000000000
+      ],
+      "full_residual_over_derivative_squared": [
+        145121165585,
+        145121165586,
+        1000000000000
+      ],
+      "full_residual_over_derivative_floor": [
+        147599571041,
+        147599571042,
+        1000000000000
+      ],
+      "transverse_over_current_weighted": [
+        129479504500,
+        129479504501,
+        1000000000000
+      ],
+      "derivative_floor_over_current_weighted": [
+        877433085552,
+        877433085553,
+        1000000000000
+      ]
+    },
+    {
+      "N": 81,
+      "mass": "-1/2",
+      "clock": 27,
+      "scope": "complete compact ordered leading coefficient; not interacting logarithmic ray",
+      "spatial_modes": 531441,
+      "temporal_orientations_per_nonzero_mode": 4,
+      "transverse_over_derivative_squared": [
+        137155388582,
+        137155388583,
+        1000000000000
+      ],
+      "transverse_over_derivative_floor": [
+        139349819248,
+        139349819249,
+        1000000000000
+      ],
+      "full_residual_over_derivative_squared": [
+        137186346397,
+        137186346398,
+        1000000000000
+      ],
+      "full_residual_over_derivative_floor": [
+        139381272375,
+        139381272376,
+        1000000000000
+      ],
+      "transverse_over_current_weighted": [
+        120378488352,
+        120378488353,
+        1000000000000
+      ],
+      "derivative_floor_over_current_weighted": [
+        863858231045,
+        863858231046,
+        1000000000000
+      ]
+    },
+    {
+      "N": 84,
+      "mass": "-1/2",
+      "clock": 28,
+      "scope": "complete compact ordered leading coefficient; not interacting logarithmic ray",
+      "spatial_modes": 592704,
+      "temporal_orientations_per_nonzero_mode": 4,
+      "transverse_over_derivative_squared": [
+        129851146599,
+        129851146600,
+        1000000000000
+      ],
+      "transverse_over_derivative_floor": [
+        131801697265,
+        131801697266,
+        1000000000000
+      ],
+      "full_residual_over_derivative_squared": [
+        129880450065,
+        129880450066,
+        1000000000000
+      ],
+      "full_residual_over_derivative_floor": [
+        131831440911,
+        131831440912,
+        1000000000000
+      ],
+      "transverse_over_current_weighted": [
+        112215511282,
+        112215511283,
+        1000000000000
+      ],
+      "derivative_floor_over_current_weighted": [
+        851396557176,
+        851396557177,
+        1000000000000
+      ]
+    },
+    {
+      "N": 87,
+      "mass": "-1/2",
+      "clock": 29,
+      "scope": "complete compact ordered leading coefficient; not interacting logarithmic ray",
+      "spatial_modes": 658503,
+      "temporal_orientations_per_nonzero_mode": 4,
+      "transverse_over_derivative_squared": [
+        123111369068,
+        123111369069,
+        1000000000000
+      ],
+      "transverse_over_derivative_floor": [
+        124851108702,
+        124851108703,
+        1000000000000
+      ],
+      "full_residual_over_derivative_squared": [
+        123139155290,
+        123139155291,
+        1000000000000
+      ],
+      "full_residual_over_derivative_floor": [
+        124879287584,
+        124879287585,
+        1000000000000
+      ],
+      "transverse_over_current_weighted": [
+        104864594154,
+        104864594155,
+        1000000000000
+      ],
+      "derivative_floor_over_current_weighted": [
+        839917204130,
+        839917204131,
+        1000000000000
+      ]
+    },
+    {
+      "N": 90,
+      "mass": "-1/2",
+      "clock": 30,
+      "scope": "complete compact ordered leading coefficient; not interacting logarithmic ray",
+      "spatial_modes": 729000,
+      "temporal_orientations_per_nonzero_mode": 4,
+      "transverse_over_derivative_squared": [
+        116879714741,
+        116879714742,
+        1000000000000
+      ],
+      "transverse_over_derivative_floor": [
+        118436453171,
+        118436453172,
+        1000000000000
+      ],
+      "full_residual_over_derivative_squared": [
+        116906105149,
+        116906105150,
+        1000000000000
+      ],
+      "full_residual_over_derivative_floor": [
+        118463195077,
+        118463195078,
+        1000000000000
+      ],
+      "transverse_over_current_weighted": [
+        98220413550,
+        98220413551,
+        1000000000000
+      ],
+      "derivative_floor_over_current_weighted": [
+        829308974732,
+        829308974733,
+        1000000000000
+      ]
+    },
+    {
+      "N": 93,
+      "mass": "-1/2",
+      "clock": 31,
+      "scope": "complete compact ordered leading coefficient; not interacting logarithmic ray",
+      "spatial_modes": 804357,
+      "temporal_orientations_per_nonzero_mode": 4,
+      "transverse_over_derivative_squared": [
+        111106657858,
+        111106657859,
+        1000000000000
+      ],
+      "transverse_over_derivative_floor": [
+        112503900628,
+        112503900629,
+        1000000000000
+      ],
+      "full_residual_over_derivative_squared": [
+        111131760499,
+        111131760500,
+        1000000000000
+      ],
+      "full_residual_over_derivative_floor": [
+        112529318952,
+        112529318953,
+        1000000000000
+      ],
+      "transverse_over_current_weighted": [
+        92194334917,
+        92194334918,
+        1000000000000
+      ],
+      "derivative_floor_over_current_weighted": [
+        819476786155,
+        819476786156,
+        1000000000000
+      ]
+    }
+  ]
+}

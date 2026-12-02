@@ -1231,3 +1231,45 @@ needs the required transverse estimate at its actual source placement,
 together with the original slope condition. No original interacting
 gauge integral or new Lean verification is claimed. The unchanged
 all-cutoff negative numerator criterion has not been awarded.
+
+
+## Initial residual bounds at the unchanged Ward clock
+
+The [initial-clock packet](initial_transverse_clock/README.md) adds three
+reviewed results at `t=N/3`, with the original Ward weight and full sources.
+It preserves concurrent `4c0b7dd` and uses its null-reader theorem as an
+inherited result; the duplicate parallel derivation is not published again.
+
+1. The [actual initial estimate](initial_transverse_clock/initial_complete_clock_bound.md)
+   gives explicit derivative and complete-residual upper bounds at
+   `m=-1/2`, `beta=4 log N`, conditional on the original weight being
+   positive. Convex interpolation uses the two original arcs and costs
+   exponent coefficients at most `32/5` and strictly less than `3`.
+   The frozen weighted source has no added reader condition-number cost.
+   Its electric/magnetic comparison remains too large for the sign.
+2. The [complete compact initial margin](initial_transverse_clock/compact_initial_transverse_bound.md)
+   proves, for every required period, that the whole heavy residual
+   squared norm is less than `4/9` of the inherited derivative lower bound.
+   Hence the transverse residual also satisfies that strict inequality.
+   The calculation covers all twenty finite-prefix periods and four
+   continuous reciprocal-period intervals with the entire spatial tail.
+   It concerns the compact ordered leading coefficient; its transfer to
+   the original finite-coupling readings remains unproved.
+3. The [magnetic companion](initial_transverse_clock/original_clock_magnetic_residual.md)
+   gives the exact full four-step factorization and curvature commutator
+   across the original Wilson kernel. Its unchanged-clock upper form has
+   the sharp universal multiplier `3 ||T||/2`, applied to the complete
+   rooted spatial and curvature defect. It retains the input that still
+   needs a small current-relative bound.
+
+The actual finite-bound and magnetic verifiers execute `673+825=1498`
+exact assertions. The compact prefix retains `6,524,820` spatial modes;
+each uniform interval encloses `274,624` explicit nonzero modes and the
+entire complement. Distinct internal AI mathematical reviews, independent
+replays, immutable source manifests and the publication validation are
+linked in the packet. Repeated executions are not counted as new checks.
+
+The [frozen-gate audit](initial_transverse_clock/initial_clock_score_scope_review.md)
+retains the original acceptance and source normalization. **The actual
+all-cutoff sign at `beta=4 log N` remains unproved; reviewed score remains
+`1012/25=40.48`, new credit zero.** No score or criterion file changes.

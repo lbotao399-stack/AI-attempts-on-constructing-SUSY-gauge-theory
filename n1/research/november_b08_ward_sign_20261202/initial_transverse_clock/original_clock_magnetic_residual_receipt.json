@@ -1,0 +1,10 @@
+{
+  "assertions": 825,
+  "immutable_sources": 5,
+  "physical_integral_evaluated": false,
+  "prescribed_coupling_smallness_proved": false,
+  "scope": "universal noncommutative full-spinor algebra and exact rational multiplier bounds",
+  "score_change_claimed": false,
+  "script_sha256": "2adfc36691744fd1f230d7ee55eeb8ec0d72b7ff313e131f35e3569568eeacd8",
+  "status": "passed"
+}
