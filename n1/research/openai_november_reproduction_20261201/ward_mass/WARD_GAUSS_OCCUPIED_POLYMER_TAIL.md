@@ -1,0 +1,11 @@
+# Auxiliary Gauss Schatten tail as an occupied-edge gas
+
+Use the positive kinetic trace on the Gauss-invariant cut with matter representation F_v and m_v=dim Inv F_v>0. Let M_v({n_e})=dim Inv(F_v⊗⊗_(e∋v)V_(n_e)). Normalize the occupancy polynomial Z_p(z) by ∏_v m_v. The resulting sum is exactly a hard-core gas of vertex-disjoint connected nonempty edge supports γ. At support γ the activity is w_γ z^|γ|, where w_γ sums over n_e≥1 the factors ∏_e λ_(n_e)^p ∏_v(M_v/m_v). Trivial links carry eigenvalue normalized to one; the zero-spin sector is normalized by the vacuum multiplicity. Multiplicity factorization between components proves the gas identity.
+
+The derivative of log partition with respect to a single nonnegative activity is the ratio of the compatible gas partition to the full partition and is at most one. Interpolation between w and z^|γ|w thus gives the normalized auxiliary tail
+
+    Pr(S>s) ≤ z^(−s−1) exp[Σ_γ (z^|γ|−1) w_γ], z>1.
+
+For maximum degree Δ, q=max_v dim F_v/m_v, q_p=Σ_(n≥1)(n+1)² λ_n^p, each k-edge support contributes ≤q^(k+1) q_p^k by the ambient dimension bound. There are at most Δ^(2k) k-edge connected supports through a fixed vertex by an Euler walk on doubled edges (pick a deterministic walk). The exponent is bounded by Vq Σ_(k≥1)(Δ² q q_p)^k(z^k−1), geometric when zΔ²q q_p<1. This only controls auxiliary kinetic occupation; AP sewing and the signed marked trace still require their separate operator norms and native denominator.
+
+When the site Fock space is r exterior copies of the adjoint, its character is (2+2χ₂)^r=2^r χ₁^(2r)≥0 (n=1 denotes the fundamental). Thus the normalized site character gives an independent positive angle law and center parity forces odd n edges into Eulerian supports. Bound even n edges independently and decompose the odd supports into edge-disjoint simple cycles. With b_o and b_e the respective odd and positive even sums of (n+1)² λ_n^p, this bounds the occupancy partition ratio by (1+z b_e)^E exp(Σ_C (z b_o)^|C|). The actual adjoint Fock permits isolated n=2 occupied edges. A loops-only estimate would discard those sectors. A trace mass tail enters the relative Schatten-p norm through its p-th root, not directly.
