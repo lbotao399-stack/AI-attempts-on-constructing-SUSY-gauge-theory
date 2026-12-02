@@ -4,6 +4,10 @@ from fractions import Fraction
 from itertools import combinations
 from math import floor
 from pathlib import Path
+import sys
+
+here = Path(__file__).resolve().parent
+sys.path.insert(0, str(here))
 
 from check_compact_electric_holdout import read_orbits, readings
 from check_winding_origins import add, determinant, times
@@ -62,6 +66,6 @@ if __name__ == '__main__':
     if not __debug__:
         raise RuntimeError('Enable certificate assertions')
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--source-dir', type=Path, default=Path(__file__).resolve().parent)
+    parser.add_argument('--source-dir', type=Path, required=True, help='directory containing the three hash-pinned orbit inputs')
     args = parser.parse_args()
     verify(read_orbits(args.source_dir.resolve()))
