@@ -65,6 +65,8 @@ $$
 $$
 uniformly with its first derivative, where $Z(w)=wZ_{\rm uniform}+(1-w)Z_{\rm pulse}$. This proves the same limit and derivative convergence for the raw ratio $P(w)/P_{\rm uniform}$. The two endpoints have opposite signs, and the normalized ratio has strictly positive derivative for all sufficiently large admitted periods. Its unique simple zero as a function of the **gauge prior** lies at $1/5+O_m(N^{-1})$. The denominator has the same leading dependence; its value at the numerator zero is unresolved. The original unrestricted Wilson measure has its own gauge weights. These two restricted families do not set its bare mass.
 
+The [equal-volume Haar estimate](ward_flux_haar_neighborhoods.md) extends the raw ratio and prior dependence to product balls of radius $N^{-4}$ in all nonabelian links.
+
 [Exact finite replay](check_flux_vacuum_matching.py). Distinct internal OpenAI Codex reviewer `scope_review` checked the gap localization, local trace comparison, curvature symmetries, vacuum normalization and the independent-history mixture.
 
 [issue]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/107

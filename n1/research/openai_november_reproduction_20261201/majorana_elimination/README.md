@@ -222,3 +222,5 @@ At the auxiliary mass $-1/2$ all compact periods give four strict linear margins
 At both negative endpoint masses two periodic Cartan fields have exactly equal Wilson action below $4\pi^2$ and opposite original Ward numerators. Both signs persist after summing all center lifts and integrating four Cartan holonomies, with relative error below $10^{-13}$ in each signed-normalized determinant. [Matched fluxes and original-spin replay](ward_matched_flux_orbits.md)
 
 The local Wilson trace expansion gives a pulse-to-uniform Pfaffian ratio $1+O_m(1/N)$ uniformly over all four Cartan holonomies at each fixed negative endpoint. The raw numerator ratio tends to $-1/4$, and a simple zero in the two-family gauge prior tends to $1/5$. [Vacuum comparison and independent-history mixture](ward_flux_vacuum_matching.md)
+
+Arbitrary nonabelian fluctuations of radius $N^{-4}$ preserve the opposite signs on two equal-volume ordinary Haar sets. Each set has one-history vacuum rate $-48$ and two-history numerator rate $-96$ in the full vacuum units on the $N^4\log N$ scale. [Time-slice bounds and unrestricted contribution](ward_flux_haar_neighborhoods.md)

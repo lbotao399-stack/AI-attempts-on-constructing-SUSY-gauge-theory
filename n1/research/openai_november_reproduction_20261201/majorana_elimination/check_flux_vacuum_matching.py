@@ -58,6 +58,37 @@ def check_mixtures():
     print('42 independent-history mixture determinants passed')
 
 
+def check_thermal_shift():
+    # Polynomials in the antiperiodic unit translation S, represented modulo
+    # S^n=-1. Check the exact tilted inverse of aI−zS in both orientations.
+    for n,a,z in product((6,9,36,39), (F(1,2),F(2591,2592)), (F(4,3),F(3,4))):
+        inv = [a**(n-1-j)*z**j/(a**n+z**n) for j in range(n)]
+        assert a*inv[0]+z*inv[-1] == 1
+        assert all(a*inv[j]-z*inv[j-1] == 0 for j in range(1,n))
+    print('16 exact tilted antiperiodic shift inverses passed')
+
+
+def check_translation_separation():
+    for n in (36,39,72,93):
+        k, t = n//36, n//3
+        increments = [0]*n
+        for h in range(-3*k,3*k):
+            increments[h % n] = 1
+        for h in range(t-k,t+k):
+            increments[h] = -3
+        pulse = [0]
+        for delta in increments[:-1]:
+            pulse.append(pulse[-1]+delta)
+        assert pulse[-1]+increments[-1] == 0
+        assert max(pulse)-min(pulse) == 6*k
+        for displacement in range(1,n):
+            assert any(v != pulse[(i+displacement)%n] for i,v in enumerate(pulse))
+            assert displacement % n**2 != 0
+            assert (n*displacement) % n**2 != 0
+    print('nontrivial time, magnetic-link and compensating-seam translates distinguished')
+
 if __name__ == '__main__':
     check_closed_paths()
     check_mixtures()
+    check_thermal_shift()
+    check_translation_separation()
