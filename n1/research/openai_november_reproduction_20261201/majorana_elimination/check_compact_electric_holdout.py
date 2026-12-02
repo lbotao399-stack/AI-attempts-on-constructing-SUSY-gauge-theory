@@ -3,7 +3,7 @@ import argparse
 from fractions import Fraction
 from hashlib import sha256
 from itertools import product
-from math import ceil, floor
+from math import ceil, factorial, floor
 from pathlib import Path
 import subprocess
 import sys
@@ -110,6 +110,12 @@ def verify(orbits):
 if __name__ == '__main__':
     if not __debug__:
         raise RuntimeError('Enable certificate assertions')
+    moment = Fraction(1)
+    for degree in range(65):
+        assert moment == Fraction(factorial(2*degree+2), 4**degree*factorial(degree+1)*factorial(degree+2))
+        following = moment * Fraction(2*degree+3, 2*degree+6)
+        assert 4*(1-following/moment) == Fraction(6, degree+3)
+        moment = following
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--source-dir', type=Path)
     args = parser.parse_args()
