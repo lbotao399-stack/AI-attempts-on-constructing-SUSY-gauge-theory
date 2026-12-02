@@ -64,7 +64,7 @@ def coefficients():
         assert difference == 2*(squared-overlap)
 
 
-def quadrature(planes, table, nodes):
+def quadrature(planes, table, nodes, contrast=False):
     """Unrestricted spatial integral of the free lattice kernel at disjoint lags."""
     import numpy as np
 
@@ -84,13 +84,15 @@ def quadrature(planes, table, nodes):
     clover = [cosine[i]*cosine[j] for i, j in planes]
 
     # Photon residue times each of the five possible gluino residue components.
-    # Row zero is the total source, row one its electric part. The probe is total.
+    # Row zero is the total source, row one its electric part. The probe is the total or electric-minus-magnetic source.
     summed = np.zeros((2, 2, 5, *w.shape), dtype=complex)
     for i, (a, b) in enumerate(planes):
         for j, (c, e) in enumerate(planes):
             curl = ((b == e)*wave[a]*wave[c] - (b == c)*wave[a]*wave[e]
                     -(a == e)*wave[b]*wave[c] + (a == c)*wave[b]*wave[e])
             photon = 3*weight*curl*clover[i]*clover[j]/(2*np.sinh(eg))
+            if contrast and c != 0:
+                photon = -photon
             for projection in range(2):
                 for idx, coeff in enumerate(table[i, j, projection]):
                     if coeff:
@@ -98,9 +100,12 @@ def quadrature(planes, table, nodes):
                         summed[0, projection, idx] += val
                         if a == 0:
                             summed[1, projection, idx] += val
-    print("free lattice quadrature: nodes, R, m R^4, R^4 (Ward mass - m)")
+    if contrast:
+        print("electric-minus-magnetic probe: nodes, R, m R^4, R^4 Ward mass, R^2 mixing")
+    else:
+        print("free lattice quadrature: nodes, R, m R^4, R^4 (Ward mass - m)")
     for lag in (12, 24, 48):
-        for mu in (0, 1):
+        for mu in ((0, 1, 60) if contrast else (0, 1)):
             mass = mu/lag**4
             occ = 1+mass+w
             ef = 2*np.arcsinh(np.sqrt(((mass+w)**2+d)/(4*occ)))
@@ -114,17 +119,23 @@ def quadrature(planes, table, nodes):
             dc1, dc2 = deriv[0]
             tau2, tau1 = deriv[1]
             ratio = (dc1*tau1-dc2*tau2)/(c1*tau2-c2*tau1)
-            print(f"{nodes:3d} {lag:3d} {mu:2d} {lag**4*(ratio-mass):.8f}")
+            if contrast:
+                mixing = -(dc2-2*tau1+ratio*c1)/tau1
+                print(f"{nodes:3d} {lag:3d} {mu:2d} {lag**4*ratio:.8f} {lag**2*mixing:.8f}")
+            else:
+                print(f"{nodes:3d} {lag:3d} {mu:2d} {lag**4*(ratio-mass):.8f}")
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--quadrature", type=int, metavar="NODES",
                         help="also integrate the two free lattice poles using NumPy")
+    parser.add_argument("--contrast", action="store_true",
+                        help="use the electric-minus-magnetic probe in the optional quadrature")
     args = parser.parse_args()
     planes, table = spin_table()
     coefficients()
     print("PASS: 36 plane pairs, transverse spin signs, Wilson pole, angular and "
           "radial moments, mass secant coefficient, and spatial overlap")
     if args.quadrature:
-        quadrature(planes, table, args.quadrature)
+        quadrature(planes, table, args.quadrature, args.contrast)

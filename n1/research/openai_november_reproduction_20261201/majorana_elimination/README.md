@@ -87,6 +87,8 @@ Li Botao, human operator. OpenAI Codex, calculation and Lean replay. The separat
 
 44. With the full unfiltered spatial sum, all original electric and magnetic plane entries in either spin have a common signed-to-free error $O(\beta^{-1/8})$ in divided-clover units. Uniformly from $-b/\beta$ for $0<b<77/100$ through $M/R^4$, the interacting Ward mass displacement is $(21/2+o(1))/R^4$ at $R=o(\beta^{1/64})$. The massive positive side allows $R^{20}\log^3(2+R)=o(\sqrt\beta)$ when $mR^4$ is bounded away from zero. At $N/3$ the full positive Wronskian has a quantitative lower bound on the running mass strip. [Full signed sum](full_spatial_ward_mass.md) · [Physical spin and Wronskian bounds](full_spatial_physical_clock.md) · [Exact filter and clock replay](check_full_spatial_ward_mass.py)
 
+45. On the full spatial sum the original simultaneous fit gives $R^2A\to3/2$ for the current mixing and $R^4(\mathfrak m_N-m)\to21/2$ for the mass when $R^7\log(2+R)\log\log(3+R)=o(\beta^{1/8})$. The electric-minus-magnetic probe has a regular zero at positive bare mass $R^4m\to1101/22$ on the smaller power-nine range, where the original probe reads $R^4\mathfrak m_N\to666/11$. The two original spin equations can also become rank one on the signed measure at an explicit moving clover direction. [Both original columns and their probe dependence](two_probe_ward_calibration.md) · [Exact replay](check_two_probe_ward_calibration.py)
+
 **Replay.** We built eight original massive-QCD Grassmann modules, fourteen more massive-QCD modules through the Wilson stencil, and the 56-module chiral dependency closure for the reflection-cone product with Lean 4.32.0. The new theorem `YM.QCD.Grass.majorana_degree_bound` uses the donor's blade coefficient norm. The site-decimation extension kernel-checks the four-shell inequality on any finite graph with these neighbor counts and checks every periodic residue. The third extension proves that a bound for a real-linear reading at every sign corner controls the same reading for every intermediate ordered product. This is the interpolation step in the averaged-density proof, including zero pair amplitudes. The fourth extension checks the submitted Wilson forward and backward double hops and the cyclic-time cofactor moment bound. Of nineteen named axiom checks, eighteen reported `propext`, `Classical.choice` and `Quot.sound`; the spin-factor product reported only `propext`. Input source blobs were compared with the two pinned Git trees. These are local slices of the two submissions. [Exact receipt](lean_receipt.json) · [Grassmann restriction](MajoranaRestriction.lean) · [Point-decimation certificate](PointDecimation.lean) · [Paired interpolation](GaussianCorners.lean) · [Temporal Ward moments](WardTemporalMoments.lean)
 
 Run in this directory, using a Lake project with the pinned Mathlib built for Lean 4.32.0.
@@ -141,6 +143,7 @@ python3 -I -B check_growing_clock_sources.py
 python3 -I -B check_quantitative_magnetic_probe.py
 python3 -I -B check_spatial_window_ward_mass.py
 python3 -I -B check_full_spatial_ward_mass.py
+python3 -I -B check_two_probe_ward_calibration.py
 python3 -I -B check_conditional_ward_envelope.py
 ```
 
