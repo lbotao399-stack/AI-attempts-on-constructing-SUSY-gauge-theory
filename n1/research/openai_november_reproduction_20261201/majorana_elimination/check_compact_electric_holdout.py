@@ -115,6 +115,11 @@ if __name__ == '__main__':
         assert moment == Fraction(factorial(2*degree+2), 4**degree*factorial(degree+1)*factorial(degree+2))
         following = moment * Fraction(2*degree+3, 2*degree+6)
         assert 4*(1-following/moment) == Fraction(6, degree+3)
+        if degree:
+            # Tilting a coordinate derivative reduces its beta exponent by one.
+            inverse_x_mean = Fraction(2*degree+4, 2*degree+1)
+            energy = degree**2 * (inverse_x_mean-1) / 4
+            assert energy == Fraction(3*degree**2, 4*(2*degree+1))
         moment = following
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--source-dir', type=Path)

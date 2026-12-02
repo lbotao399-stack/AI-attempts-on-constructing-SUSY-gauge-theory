@@ -50,6 +50,32 @@ $$
 $$
 This applies in particular with the cold-field polynomial alone at both endpoints. Transferring the minor bounds before forming the residual makes the estimate uniform in the two unbounded fit coefficients. At each mass separately, varying the convex combination also gives the exact second-electric zero and the divergences from the table. The polynomial can involve every link. A Ward identity varied with this spectator must include its own supersymmetry variation and contact terms. The result bounds the specified four separated-current readings with a gauge mark inserted; the unit-spectator continuum Ward estimate remains open.
 
+## The extra supersymmetry contact at this finite cutoff
+
+The [November normalization audit][qcd-audit] asks for the variation of the insertion itself in a Ward test. Here the [original Wilson variation, equations (15)–(16) and (21)][variation], determines the extra term for the polynomial $p$. Write $x_e=(1+\operatorname{tr}_{\mathbf2}(U_e(kV)_e^{-1})/2)/2$ for its single-link factor before taking the power, and keep the original endpoint gluino coefficient $v_e$ in $Q_\xi U_e=v_eU_e$. The product rule gives
+$$
+ Q_\xi p=\int_K\sum_{e\;\mathrm{positive\ links}}
+ \frac{\ell}{4}\,x_e^{\ell-1}
+ \operatorname{tr}_{\mathbf2}\!\big(v_eU_e(kV)_e^{-1}\big)
+ \prod_{e'\ne e\;\mathrm{positive\ links}}x_{e'}^\ell\,dk .
+$$
+Both endpoint gluinos and the two spinor seam signs in $v_e$ remain in this expression. Since $p$ is even, $Q_\xi(pO)=(Q_\xi p)O+pQ_\xi O$ for every original ordered insertion $O$.
+
+The explicit factor $\ell$ can be removed in the integrated contact. Let $L_{ej}$ differentiate by $U_e\mapsto e^{sT_j}U_e$ at $s=0$ in the original color basis $T_j=-i\sigma_j/2$. The components $v_e^j$ multiply from the left. Haar integration by parts for any ordered Grassmann coefficient function $F$ gives
+$$
+ \int (Q_\xi p)F\,dU
+ =-\int p\sum_{e\;\mathrm{positive\ links}}v_e^j L_{ej}F\,dU .
+$$
+The derivative of the first endpoint term in $v_e^j$ vanishes, and differentiating its transported endpoint term gives the adjoint action of $T_j$, whose output component along $T_j$ is zero by invariance of the color inner product. This proves the divergence cancellation on each link. The derivatives $L_{ej}$ are even. No odd coefficient has been moved past $F$.
+
+Take $F=O e^{-S_{\rm total}}$ and extract its full Berezin integral after differentiation, retaining the term from the action as well as the derivative of $O$. The resulting function of links is smooth through singular Wilson matrices. Divide the preceding identity by the integrated marked vacuum. As $\ell$ increases, the contact divided by $\langle p\rangle_m$ tends to **minus the orbit mean of that differentiated Berezin integral divided by the orbit mean of the undivided vacuum density**. This holds for each orbit at both endpoint masses. The quantitative error follows from the same chord estimate: for numerator and vacuum with orbit means $a,b$ ($b>0$) and Lipschitz constants $L_a,L_b$, put $d=\sqrt{24N^4/(\ell+3)}$. Once $L_b d<b/2$ the absolute error of the ratio is at most $2d(L_a/b+|a|L_b/b^2)$. The constants refer to the original *undifferentiated mark removed by integration by parts*. They are independent of its degree at this fixed cutoff. This gives the finite marked contact required by (21); taking a physical continuum limit of that identity still requires control of the differentiated insertions on the interacting trajectory.
+
+The size of the derivative before integration can also be computed. In the fixed color metric the sum of the three squared $L_{ej}x_e$ is $x_e(1-x_e)/4$, since each generator has quaternion speed $1/2$. Under the normalized one-link tilt the mean of $(1-x_e)/x_e$ is $3/(2\ell+1)$. Hence the Haar integral of the squared logarithmic gradient of the product kernel against its normalized tilt is exactly
+$$
+ 4N^4\frac{3\ell^2}{4(2\ell+1)} .
+$$
+The orbit average and convex mixtures obey the same upper bound by weighted Cauchy–Schwarz. This norm grows with the degree even though the integrated signed contact above has a finite limit.
+
 Human operator Li Botao, OpenAI Codex calculation, independent internal OpenAI Codex review by `scope_review`. Run `python3 -IB check_compact_electric_holdout.py` from a checkout containing the [archived commit][orbit]. An exported copy of the three pinned inputs can instead be supplied with `--source-dir`. The script verifies all three SHA-256 digests before loading the two-field replay. [Issue 107][issue] · [Ordered positive-mass control][ordered]
 
 [issue]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/107
@@ -57,3 +83,5 @@ Human operator Li Botao, OpenAI Codex calculation, independent internal OpenAI C
 [orbit]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/7b4b52cf6309354e63489009bdc02486cfc42303/n1/research/october_ym_majorana_20261124/wilson/averaged_gap
 [check]: check_compact_electric_holdout.py
 [ordered]: ordered_electric_holdout.md
+[variation]: ../../stage30_20261124/wilson/ward/current_and_ward.md
+[qcd-audit]: https://github.com/yang-mills-group/QCD/blob/9b2971888b9d525431bdb398ae2cb3ac33bf28e5/docs/mass-current-normalization.md
