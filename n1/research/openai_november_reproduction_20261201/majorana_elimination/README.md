@@ -212,3 +212,5 @@ The full-orbit replay reads its two immutable archives from Git input `375d6163f
 The next B08 estimate is the denominator-relative error for signed and marked marginals on one interacting mass trajectory with the original temporal seam. The local fermion elimination leaves this denominator and the physical mass response in the retained gauge–Majorana integral.
 
 The electric gluino–glue spectator tests the two full-current calibrations at the same bare parameters. The ordered electric residual has coefficient $3\beta_\chi$ in the $N^{-4}$ mass window. At fixed physical mass the logarithmic Wilson mass choice gives second-order control of the fit and independent reading. [Proof and Fourier replay](ordered_electric_holdout.md)
+
+At period 48, gauge- and translation-invariant open restrictions can pass the second electric Ward test while failing the first. All four rows together give a strict residual floor for every mass and mixing fit on the constructed family. [Finite compact proof and certificate](compact_electric_holdout.md)
