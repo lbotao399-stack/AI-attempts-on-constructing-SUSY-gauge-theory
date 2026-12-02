@@ -1,0 +1,21 @@
+# Independent source and scalar formal audit: E6 pre-L cutoff
+
+Read actual November QCD pinned source 53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7. Relevant paths under proof/YM:
+
+- Work/E03.lean 228–237 (explicit allowance witness C=max(1,max(a,max(b,d))), hence C≥1).
+- Work/E04.lean 205–215 (capacity(a)=((card PlaqAxes)+1)*a.paths+sqrt(a.clip.direct); paths_pos; capacity positive and bounds sqrt direct), 282–307 (answer chooses A=capacity(P.top)+capacity(P.below), exports exactly Amax=2*A*(1+C), applying max_paid with this same C).
+- AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Room.lean 95ff (max_prices obtains both E03.answer and E04.answer Work.E03.answer P, common pre-L A,C and all eventual Works).
+- AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Peak.lean 63–90 (Goals structure, scopes construction tau=sqrt(P.top.clip.direct)/32, exists_nat_gt(A/tau), n≤L; takes W after L), 92ff (ready takes Goals and proves actual tag/watch plateau).
+- AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Issue.lean 94–106 (Grant.order N, max_prices A,U, Coat.scopes n, Quotation.recommends M, exports N+n+M before L; uses all three independently), and later actually invokes Coat.ready with H2 and supplies GrantBodies.safety.
+- AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Quotation.lean 47ff (recommends cutoff M from Raw.inherit_bills independent of scopes n).
+
+Put s=sqrt(P.top.clip.direct)>0 (top.clip.quadratic_pos). capacity(top)≥s, capacity(below)>0. Thus for literal displayed witness Amax=2*(cap(top)+cap(below))*(1+C), C≥0 yields Amax>2s and actual E03 displayed C≥1 yields Amax>4s. This is explicit mathematical choice of constructive witnesses from source, not definitional reduction through opaque Lean theorem proof terms or a bound on every possible A admitted by max_prices.
+
+Peak.Goals.fine is (2/s)*(Amax/L²+tau)<1/4. At L=3 and tau≥0, already the weak Amax>2s gives the left side >4/9>1/4, and strong source Amax>4s gives >8/9. No positive tau, late x or W can fix this displayed witness at L3. For a *different* A, existence at L3 requires A<9s/8 for some positive tau, or A<27s/32 for fixed tau=s/32. Neither the existential E6 theorem nor a physical L3 chart is refuted.
+
+The source's specific tau=s/32 yields n>Amax/tau=32Amax/s>128, hence integer n≥129 (weaker C≥0 gives n≥65). This is a sufficient oversized cutoff used in donor proof. The exact fine gate is equivalent to 32Amax<3s L². It can instead be ensured by choosing natural n strictly greater than sqrt(32Amax/(3s)) and then all L≥n. Strong explicit witness implies L²>128/3, so even this scalar improvement needs integer L≥7. No assumption of monotone selected n is needed. Both unchanged noise gate and post-L W are served with exact same tau, and late geometry remains as original. Source Issue.issue sums three independent cutoffs N+n+M; replacing sum by max(N,n,M) suffices for its three uses (pure arithmetic improvement, not a change to theorem or proof done in repository). Other N/M may dominate.
+
+Actual SYM PR274 @c64603920bde112039193f27b9392c11a34f9faa, n1/research/cliff40_20261126/04/renko_november_generated_admission/actual_curved_center_full_noise.md §1 expressly assumes an admitted original L3 chart with E6 receipt and explicitly disclaims any automatic satisfaction of existential E6 side cutoff. Consequently the uncovered receipt is real and narrower than a counterexample to curved geometric tube or the native E6 theorem. The unconditional entropy / endpoint gap route doesn't require these old scalar invoices; no inference of physical failure or full C15/138 closure.
+
+## Formal check
+Exact file E6SideCutoff.lean in this note directory, SHA256 f5aef13c270b926813f5a0fb9389ed194904998dc3d6b1fbb41739af4a5fabd2. Independently authored in this audit, actual isolated cloud Lean4.36.0/Mathlib4.36.0 via lake env lean --stdin -DwarningAsError=true, exit0. 11 public axioms prints (all propext Classical.choice Quot.sound only, no sorryAx/warnings): explicit_E03_max, displayed_max_strong, source_linear_cutoff_strong, exact_cutoff_strong, capacity_strict, displayed_max_strict, three_impossible, fine_exact, source_linear_cutoff, square_root_cutoff, independent_max_cutoffs. Formalizes exact scalar implications from source; no upstream donor compile, no claim to prove full physical chart. No GH writes. Independent referee replay requested.
