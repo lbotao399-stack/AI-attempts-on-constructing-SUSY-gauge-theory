@@ -59,6 +59,21 @@ on the true original fixed negative mass and clocks. Constants absorb the finite
 \]
 because the two crossed determinants are bounded by \(2AB\) each and the regular–regular by \(2A^2\). Multiplication by \(Z_*^2>0\) gives the original undivided sign, without a signed-to-absolute ratio lower estimate. Conversely an inverse-polynomial negative margin in this same normalization would force a negative active-only determinant for large \(N\). This concrete signed two-row estimate, not the size of the active set or the magnitude of its Pfaffian, is unpaid. The cap-face determinant guard at a candidate root and admissibility of the actual all-depth trajectory remain independent.
 
+## Optional strengthened fixed-face control: equal bare gauge action
+
+The two homogeneous centers above can be chosen to have *exactly the same original Wilson gauge action* at each sufficiently large \(N\), while keeping their opposite signed numerators. This equality is an action-only obstruction; no equality of the Pfaffians, Haar neighborhoods, or averaged signs is asserted.
+
+For constant mutually orthogonal quaternion axes, the plaquette deficit in plane \(ij\) is exactly \(2\sin^2\theta_i\sin^2\theta_j=a_i a_j/2\). Here axes 0 and 3 are the **same** color axis and commute, while each is orthogonal to axes 1 and 2. Hence the correct action per four-volume is
+\[
+ {\cal A}(s;N,q,r)=\frac12\{p+s(a_0+a_3)\},\qquad s=a_1+a_2,\quad p=a_1a_2 .
+\]
+There is no \(a_0a_3\) term. For arbitrary \(a_1,a_2\), expanding the same exact spatial pole equation gives
+\[
+ p_{\rm sp}=(4-3x)p-2x(1-x)s-x^3 .
+\]
+Thus on the pole locus \(p(s)=[2x(1-x)s+x^3]/(4-3x)\), strictly increasing in \(s\). At the chosen anisotropic solution \(s_0=2a\), the two roots \(a_1,a_2\) of \(t^2-st+p(s)=0\) are distinct and remain positive and in the same \(M_i\)-sign domain on a fixed open interval about \(s_0\). The resulting \(k_x(s)\) is smooth and bounded away from zero there. Put \(d_0=r/(k_x(s)N)\), \(d_3=q/(k_x(s)N)\) as before. Then \(a_j=1-\sqrt{1-d_j^2}\) for \(j=0,3\), and \(s(a_0+a_3)=O_x(N^{-2})\), with the same bound on its first \(s\) derivative on any smaller compact interval. The target exact action density \(p(s_0)/2\) is therefore achieved uniquely nearby for both \(q\) choices (intermediate value theorem and nonzero \(p'(s)/2\)), at \(s_N=s_0+O_x(N^{-2})\). The bounds and soft Schur limits used above are uniform in this interval, and the limiting \(M_i,L,B_*,k_x\) are unchanged since \(s_N\to s_0\). Thus the strict sign conclusions persist. It is the signed source integration, not a comparison of the bare gauge actions of these two types of histories, that remains essential.
+
+
 ## Reproduction
 
 Run `python -I -B verify_fixed_negative_face.py` for exact Fraction brackets, or add `--numerical` for full AP Laurent-symbol residue comparisons at three admitted periods. Both modes were executed using Python and (only for the latter) NumPy 2.3.5. For the largest period the scaled positive/negative numerators were +0.002130671 and -0.001501219. No certified numerical Haar integral, Lean build, or score claim.
