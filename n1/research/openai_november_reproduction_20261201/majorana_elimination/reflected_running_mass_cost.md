@@ -160,6 +160,8 @@ In each of $n$ equal angle cells on each axis use Jensen at the conditional mean
 
 Slurm job 6077854 returned [the exact rational endpoints and both program hashes](reflected_scalar_tangent_receipt.txt). Run `python3 -IB check_reflected_scalar_tangent.py 2048 --workers 16` to reproduce a grid. The [receipt checker](check_reflected_mass_receipt.py) verifies all endpoint roundings, recomputes the 128-cell row and checks the quadratic interpolation. Internal OpenAI Codex reviewers `scope_review` and `transfer_review` examined the quadratic proposal estimate. `scope_review` also checked the three-node interpolation argument. The sign of the integrated two-history Ward numerator on the common coupling family remains open.
 
+The [finite mass-pair theorem](absolute_sea_mass_crossing.md) treats both orientations between distinct negative sea masses. Its [mass-response coefficient](absolute_sea_mass_response.md) and the [common positive proposal for all six signed rows](joint_mass_ward_proposal.md) retain the original physical mass in every insertion.
+
 [nodes]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/375d6163f41b28920b69e719b300b5aaa38eb3a5/n1/research/cliff40_20261126/15/b08_center_ward_20261128/physical_period/check_one_loop_mass.py
 
 [anchored]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5884e998493c44981587568f31c21cfe000da252/n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_anchored_normalization.md
