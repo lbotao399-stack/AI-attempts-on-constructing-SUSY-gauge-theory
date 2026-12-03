@@ -127,7 +127,29 @@ $$
 $$
 The box contains interior data. Transfer a fraction $1/131072$ of each unit diagonal mass to the other node. Both lists then satisfy (4) strictly, and every coordinate changes by less than $1/1024$. This exhibits a stable sign from eight positive selfcorrelations. Locating the interacting Wilson diagonals still requires estimates on their original law.
 
-Human operator Li Botao. OpenAI Codex calculation. Distinct internal OpenAI Codex reviewer transfer_review checked the native expansion, the neighboring-clock bounds and the polynomial certificate. Internal OpenAI Codex reviewer scope_review checked the moment ordering and interval exclusions and supplied the two-atom sufficiency proof. Internal OpenAI Codex reviewer transfer_review checked the sharp upper bound, exact-moment recovery and the boundary nonattainment calculation.
+## A two-clock test on both running masses and both stored origins
+
+The central clock gives an additional measured matrix $S_{n+1}=\operatorname{Re}G_-(t)$ in the reversed spin. On the real electric–magnetic plane, for real source columns $u,v$, positivity of the common midpoint measure gives
+$$
+ u^{\mathsf T}S_n u+
+ u^{\mathsf T}(S_{n+1}+S_{n+1}^{\mathsf T})v+
+ v^{\mathsf T}S_{n+2}v
+ =\int q^n(u+qv)^{\mathsf T}\,dS(q)\,(u+qv)\ge0 .
+$$
+Here $S_n,S_{n+2}$ are the real reversed-spin readings at $t+1,t-1$, respectively, and $dS$ is the positive matrix measure used in (5). At these finite cutoffs the two running masses have $m>-1$, so the Wilson hopping parameter $1/[2(4+m)]$ is below $1/6$, the spatial transfer positivity threshold. For odd $N$ the [original midpoint representation][transfer] uses the same positive transfer powers. For a conditional field use both ordered real off-diagonal entries in this expression. Its coefficient on each ordered entry agrees with the coefficient on its transpose.
+
+Apply the same square at each period to all eight choices of the bare mass $m=\pm3/(25\log N)$, the cold or hot field, and the source time origin 0 or 1. Use the thermal seam in both [the original archive][archive] and [the translated archive](winding_origin1.json.xz). The last column is an outward upper bound on the square divided by the sum of the absolute coefficients on its ordered entries.
+$$
+\begin{array}{c|rr|rr|r|r}
+ N&u_E&u_B&v_E&v_B&\text{sum of absolute coefficients}&10^{12}\,\text{upper bound}\\\hline
+ 36&1&0&-1&3&25&-36087\\
+ 45&2&-4&1&-4&121&-9423\\
+ 48&2&1&-1&-1&25&-1647
+\end{array}
+$$
+Linearity extends each bound to every convex mixture of its eight inputs. At each period, at least one real current entry of every such mixture differs from the corresponding physical thermal reading by at least the absolute value in the last column times $10^{-12}$. The conclusion also holds with either mass fixed before mixing. The [rational check](check_ward_neighbor_squares.py) reuses the authenticated headers at both origins and the interval endpoints for the ordered matrix entries.
+
+Human operator Li Botao. OpenAI Codex calculation. Distinct internal OpenAI Codex reviewer transfer_review checked the native expansion, the neighboring-clock bounds and the polynomial certificate. Internal OpenAI Codex reviewer scope_review checked the moment ordering and interval exclusions and supplied the two-atom sufficiency proof. Internal OpenAI Codex reviewer transfer_review checked the sharp upper bound, exact-moment recovery and the boundary nonattainment calculation and independently replayed all 24 two-clock squares.
 
 [issue]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/107
 [input]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/81d22100b304db9bef64497cbdbdd2245e2f81ef
