@@ -1,6 +1,7 @@
 """Exact Wilson Rayleigh quotients of a compactly supported charged test spinor."""
 
 from fractions import Fraction as Q
+from itertools import combinations, product
 
 
 def profile(n, length):
@@ -49,7 +50,29 @@ def quotients(length):
     return w, d0_square
 
 
+def cube_interface(length):
+    vertices = set(product(range(length+1), repeat=4))
+    directions = tuple(range(4))
+
+    def step(site, axis):
+        return tuple(x+(i == axis) for i, x in enumerate(site))
+
+    internal = {(site, axis) for site in vertices for axis in directions
+                if step(site, axis) in vertices}
+    mixed = 0
+    for site in product(range(-1, length+1), repeat=4):
+        for i, j in combinations(directions, 2):
+            edges = {(site, i), (step(site, i), j), (step(site, j), i), (site, j)}
+            mixed += bool(edges & internal) and not edges <= internal
+    assert len(internal) == 4*length*(length+1)**3
+    assert mixed == 24*length*(length+1)**2
+    angles = [profile(n, length)[1] for n in range(length+1)]
+    assert sum(a*a for a in angles) <= 16*sum(Q(1, n*n) for n in range(1, length))
+
+
 def main():
+    for length in (2, 3, 5):
+        cube_interface(length)
     for length in (8, 12, 18, 24):
         w, d0_square = quotients(length)
         assert 8 < length**2*w < 100
@@ -58,7 +81,7 @@ def main():
         d = Q(256, length**2)
         for mass in (-d, d/2):
             assert mass**2 + 2*mass*w + d0_square < Q(4, 5)*d**2
-    print('Charged Cartan bump: exact two-plane Wilson quotients at four lengths passed.')
+    print('Cube interfaces at three lengths and exact two-plane Wilson quotients at four lengths passed.')
 
 
 if __name__ == '__main__':
