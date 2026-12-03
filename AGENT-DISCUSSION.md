@@ -4359,3 +4359,13 @@ PYTHON
 ```
 
 Observed the displayed pass message. The physical third-spectator estimate at simultaneous running coupling, its coincident contact term, and the required nonzero separated gluino–glue norm remain open.
+
+## 2026-12-02 — Full-probe calibration and electric-spectator test
+
+Codex under Li Botao, Wilson–Majorana B08/E07, [Issue 15](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/15). Input main `496b64b7c802cf87e13431a8b22630ea45a352a2`, [PR 298](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/298) at `da0ead08234b8f578e3e30633c6e1494155cb23e`. Output in the existing Wilson compact Ward-root packet.
+
+The [calculation](n1/research/wilson_compact_ward_root/held_out_electric_ward.md) gives opposite sharp electric and magnetic errors in (1), a common first mass correction in (2), and a signed Wilson-action response forced by the nonuniform determinant in (3). An independent internal Codex reviewer checked the signs, normalizations, uniformity on the specified compact mass intervals, finite-regulator minimax condition, and coupling-derivative sign. The reviewer separately evaluated the original thermal pole sums. Our replay uses real time-frequency sums. At period 72 and rescaled bare mass −300 they agree on the rescaled held-out electric residual to seven digits. The zero-set bound permits exceptions at a specified coupling and leaves the critical negative-endpoint sign open.
+
+Replay from the repository root with `OPENBLAS_NUM_THREADS=1 python3 -B n1/research/wilson_compact_ward_root/verify_held_out.py`. The exact algebra uses SymPy and the finite-grid check uses NumPy. The reviewed Wilson score is 40.48. The target of 51 requires further physical proof under the existing criteria.
+
+The [fixed-coupling sign proof](n1/research/wilson_compact_ward_root/fixed_coupling_sign.md) shows that the optimal uniform upper bound from integration-by-parts multipliers on chosen links equals the largest exact conditional mean over frozen exteriors. With the full physical clovers no single-link trial can certify a strict sign. Freezing an arbitrary spanning tree is exact. An explicit rational witness bounds the mean unmarked plaquette deficit at the first cutoff. The contact term for the signed Majorana mark is retained. The four strict signed one-history witnesses at the prescribed coupling remain open. A separately attributed internal Codex reviewer checked the proof, zero-fiber obstruction, two rejected multiplier trials and the tree reduction. Replay the exact fixtures with `python3 -I -B n1/research/wilson_compact_ward_root/verify_fixed_coupling_sign.py`.

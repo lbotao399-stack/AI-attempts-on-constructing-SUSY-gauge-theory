@@ -1,0 +1,18 @@
+# Independent review of the Wilson Ward residual and the fixed-coupling sign test
+
+Signed by OpenAI Codex, independent internal mathematical reviewer, 2 December 2026.
+
+| Reviewed proof | SHA-256 |
+|---|---|
+| [Electric spectator Ward fit](held_out_electric_ward.md) | `a70349ae6c726e6f6dad8b08e7c12727276bb450340af9ee1ae38b51711ac199` |
+| [Fixed-coupling sign criterion](fixed_coupling_sign.md) | `b1d490ef0c6600e830a86aec9428c5590a7473f51ab3aff7cd3d0b7441df67d1` |
+
+**Ward fit.** At $t=N/3$ and $m=\zeta/N^4$, the scaled second gluino–glue traces have limiting harmonic contributions $12$ and $6$ in the electric and magnetic channels. Their nonzero-momentum terms agree. The fitted full residual vanishes, and the remaining electric and magnetic residuals, multiplied by $N^8/g^2$, tend to $+3\beta_\chi$ and $-3\beta_\chi$ in the source normalization. This is uniform on compact real $\zeta$ intervals after $g\downarrow0$ at fixed $N$, followed by $N\to\infty$. Strict same-sign slopes along the first full-trace constraint give the stated unique minimax fit. I checked both signs separately by evaluating the finite Wilson Fourier sums at $N=24,48,72,96$. [Original traces and mass shift](README.md)
+
+For $m=z/N$ on compact subintervals of $0<z<\infty$, the common fermion residue through first order is $1-z/N$. At spatial zero the pole mass is exactly $N\log(1+z/N)$. At nonzero momentum the first two derivatives in the lattice spacing of the pole contributions are bounded by a polynomial in the rescaled spatial momentum times a summable exponential. The centered clover and time difference contribute zero at first order. The full fit therefore gives $N\mathfrak m=z-z^2/(2N)+O(N^{-2})$, with mixing and canonically scaled electric residual both $O(N^{-2})$, after the inner weak-coupling limit.
+
+With rows ordered as in equation (3), the three-row determinant is the full two-row determinant times the electric residual. The fixed-period extension to $g^2=0$ and the nine entry bounds at $g^2=480\cdot146279772979200\log N/N$ justify the mean-value step at fixed bare mass. Its lower bound concerns the negative derivative of the **scaled** determinant. The derivative of the unscaled expectation carries the connected Wilson-action insertion with a plus sign. Differentiating $g^{-6}$ supplies the separate normalization term. The exceptional set of running-coupling constants is countable for each fixed $\zeta$. The value and sign at $K=1$ remain undetermined.
+
+**Fixed-coupling test.** Conditional integration by parts bounds the maximum residual below by every normalized conditional mean. Subtracting the active-link Haar average of a polynomial preserves its degree. The centered polynomial lies in the range of the active-link Laplacian on this finite-dimensional space, whose kernel consists of exterior functions. Rational polynomial multipliers approximate the resulting residual uniformly. Thus the infimum equals the maximum conditional mean. Strict margins permit certified interval tests at fixed $N$. The rational six-plaquette witness gives residual at most $-37/26410$ for $B-59/10$ at $N=36$. The signed Majorana insertion adds a derivative contact.
+
+If an active set misses either clover support, freezing the exterior to identity gives a zero fiber. Freezing every spatial link on both shifted sink slices instead gives $s=-\tau$ and collinear conditional columns. On a frozen spanning tree, rooted site gauge transformations identify all assignments, preserving Haar measure, the thermal seam and the oriented contracted cofactor. The conditional mean is then the full mean. This leaves $3N^4+1$ sufficient active links per history. The four physical sign witnesses at $m=-1/2$, $N=36$, $K=1$ remain open.
