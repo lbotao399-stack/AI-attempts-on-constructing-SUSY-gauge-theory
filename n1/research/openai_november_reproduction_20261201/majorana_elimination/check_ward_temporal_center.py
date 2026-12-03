@@ -111,6 +111,13 @@ def physical_fields():
                 6129825:(48,213041,9466),6129827:(48,213297,9461)}
     cube_jobs = {209969:6129895,210225:6129896,411505:6129897,
                  412273:6129899,213041:6129898,213297:6129900}
+    curvature_jobs = {209969:(6130417,8601,9997),210225:(6130418,8621,9997),
+                      411505:(6130421,8498,9996),412273:(6130422,8525,9996),
+                      213041:(6130420,8413,9995),213297:(6130419,8439,9996)}
+    # sqrt(6)<5/2 and sqrt(3)<7/4. Use both in the stacked
+    # cross-product operator error, with a half-grid per coordinate.
+    product_error = 4*F(4,4096)*(1+F(2,4096))**3
+    assert 5*(product_error+F(7,4*256)) < F(1,16)
     cold = {36:(F(96,10**7),F(103,10**27)),42:(F(71,10**7),F(303,10**28)),
             48:(F(155,10**8),F(574,10**32))}
     hot = {36:(6129993,F(1213,10**8),F(41,10**26),F(2,10**42)),
@@ -138,6 +145,20 @@ def physical_fields():
         scan = json.loads(output)
         price = F(scan.pop('least_cube_pair_sum'),2*65536)-F(1,250)
         assert scan==row
+        curvature,raw_curvature = record['curvature_metadata'],record['curvature_raw']
+        job,spatial,all_planes = curvature_jobs.pop(seed)
+        assert curvature['job']==job and curvature['account'].startswith('COMPLETED|1|')
+        assert all(curvature[k]==meta[k] for k in ('seed','hot','configuration','field_sha256'))
+        assert sha256(raw_curvature.encode()).hexdigest()==curvature['output_sha256']
+        scan = json.loads(raw_curvature)
+        counts = scan.pop('rounded_singular_above_j_over_16')
+        assert scan==json.loads(output) and set(counts)=={'spatial','all'}
+        for name,lower in (('spatial',spatial),('all',all_planes)):
+            values = counts[name]
+            assert len(values)==11 and all(type(v) is int and 0<=v<=n**4 for v in values)
+            assert values==sorted(values,reverse=True)
+            assert 10000*values[5]//n**4 == lower
+        assert all(a<=b for a,b in zip(counts['spatial'],counts['all'],strict=True))
         if meta['hot']:
             job,q,limit,lower = hot.pop(n)
             receipt,raw = record['price_metadata'],record['price_raw']
@@ -160,9 +181,10 @@ def physical_fields():
         assert (80/q)**1250 < n**floor(10000*price)
         total = F(6*n**4,80)*q**6/(1-q)
         assert 0<total<1 and total/(1-total)<limit
-    assert not expected and not cube_jobs and not hot
+    assert not expected and not cube_jobs and not hot and not curvature_jobs
     print('756 measured temporal layer sums on six Wilson fields exceed 15/16 per face.')
     print('Full-center upper bounds pass on six fields and single-link lower bounds on three.')
+    print('Six curvature scans reproduce the base fields and both certified site fractions.')
 
 
 def transfer():

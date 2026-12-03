@@ -62,7 +62,27 @@ def surface_prices(faces, rounds):
     return dict(least_star_sum=star,redistributed_floors=floors)
 
 
-def measure(path, rounds=0):
+def count_curvature(vectors):
+    """Count thresholds of the smallest singular value of the stacked adjoint differences."""
+    entries = {}
+    for scope,selected in (('spatial',[v for (mu,_),v in vectors.items() if mu>0]),
+                           ('all',list(vectors.values()))):
+        x,y,z = np.moveaxis(np.stack(selected),-1,0)
+        xx,yy,zz = ((a*a).sum(axis=0) for a in (x,y,z))
+        xy,xz,yz = (-(a*b).sum(axis=0) for a,b in ((x,y),(x,z),(y,z)))
+        entries[scope] = []
+        for j in range(11):
+            # True squared singular values on rounded inputs are eigenvalues
+            # of H/4096, where H is the sum of the cross-product Grams.
+            # Check H-16j² I > 0 by integer leading principal minors.
+            a,b,c = yy+zz-16*j*j, xx+zz-16*j*j, xx+yy-16*j*j
+            minor = a*b-xy*xy
+            det = minor*c + 2*xy*xz*yz - a*yz*yz - b*xz*xz
+            entries[scope].append(int(np.count_nonzero((a>0)&(minor>0)&(det>0))))
+    return entries
+
+
+def measure(path, rounds=0, curvature=False):
     with path.open('rb') as file:
         colors,*dims,plaquette = struct.unpack('>5Id',file.read(28))
         file.seek(0)
@@ -88,16 +108,26 @@ def measure(path, rounds=0):
     faces = {plane:np.empty((n,n,n,n),dtype=np.int32)
              for plane in combinations(range(4),2)}
     total = 0
+    counts = {scope:[0]*11 for scope in ('spatial','all')}
     current = layer(0)
     for time in range(n):
         following = layer((time+1)%n)
         temporal = []
+        vectors = {}
         for mu in range(3):
             for nu in range(mu+1,4):
                 after_mu = following[...,nu,:] if mu==0 else np.roll(current[...,nu,:],-1,axis=mu-1)
                 after_nu = np.roll(current[...,mu,:],-1,axis=nu-1)
                 forward = multiply(current[...,mu,:],after_mu)
                 other = multiply(current[...,nu,:],after_nu)
+                if curvature:
+                    conjugate = other.copy()
+                    conjugate[...,1:] *= -1
+                    imag = multiply(forward,conjugate)[...,1:]
+                    denominator = SCALE**4//128
+                    vec = (imag+denominator//2)//denominator
+                    assert (vec*vec).sum(axis=-1).max() <= 130**2
+                    vectors[mu,nu] = vec
                 # Scalar part of (AB)(DC)^*. Each integer dot product is
                 # bounded by (SCALE+2)^4, below the signed int64 limit.
                 face = (forward*other).sum(axis=-1) // (SCALE**4//UNITS)
@@ -107,6 +137,9 @@ def measure(path, rounds=0):
                 if mu==0:
                     temporal.append(value)
         layers.append(temporal)
+        if curvature:
+            for scope,values in count_curvature(vectors).items():
+                counts[scope] = [a+b for a,b in zip(counts[scope],values,strict=True)]
         current = following
     checksum = F(total,6*n**4*UNITS)
     assert abs(checksum-F(plaquette)) < F(1,250)
@@ -131,6 +164,8 @@ def measure(path, rounds=0):
     if rounds:
         assert 1<=rounds<=256
         result.update(surface_prices(faces,rounds))
+    if curvature:
+        result['rounded_singular_above_j_over_16'] = counts
     return result
 
 
@@ -138,5 +173,6 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('field',type=Path)
     parser.add_argument('--rounds',type=int,default=0)
+    parser.add_argument('--curvature',action='store_true')
     args = parser.parse_args()
-    print(json.dumps(measure(args.field,args.rounds)))
+    print(json.dumps(measure(args.field,args.rounds,args.curvature)))
