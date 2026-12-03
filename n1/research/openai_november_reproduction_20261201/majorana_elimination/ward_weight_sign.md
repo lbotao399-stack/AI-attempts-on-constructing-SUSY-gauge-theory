@@ -23,6 +23,22 @@ For the certificate, form the symmetrized coefficient matrix from both orders of
 
 Along the one-class paths the adverse numerator before normalization is a quadratic with strictly positive derivative on each displayed bracket. The checker bounds that affine derivative at both ends. The denominator in the table is enclosed over the entire bracket, including its own class-weight normalization. Thus the Ward quotient on each of these finite laws actually passes through zero as the likelihood is varied at fixed mass.
 
+**The physical mass quotient on the four-seed family at period 48.** For seed probabilities $w_i$, let $P_{ij},\widehat\delta_{ij}$ denote each symmetrized pair coefficient before averaging over seeds. Every $P_{ij}>0$. Thus the inverse mass reading $\widehat\delta/P$ is an average of $\widehat\delta_{ij}/P_{ij}$ with probabilities $w_iw_jP_{ij}/P$. Its least and largest pair values occur strictly at $(0,0)$ and $(1,1)$, respectively, by the certified entry bounds. Concentrating on those individual seeds attains both values. Continuity on the probability simplex gives the entire closed interval between them. Consequently the set of **all** regular mass readings $P/\widehat\delta$ is exactly
+$$
+ (-\infty,P_{00}/\widehat\delta_{00}]\;\cup\;
+ [P_{11}/\widehat\delta_{11},\infty).
+$$
+In units of $10^{-6}$ the two finite endpoints belong to $[-64003,-63059]$ and $[209635,209671]$. Thus every regular seed weighting satisfies $48|P/\widehat\delta|>3$. Both signs of the *quotient* are attained even though every numerator is strictly positive. Varying individual checkpoints as in the table changes this conclusion.
+
+The distance of the measured current means to a zero numerator can also be computed. Form the real two-by-two matrix $M_i$ with columns $\tau,s$ on seed $i$. Its determinant is $P_{ii}$ and the determinant of $M(w)=\sum_{i\;\mathrm{seeds}} w_iM_i$ is $P$. Let $z$ be the least singular value of $M_0$ and $\|\cdot\|$ the operator norm in the original two spin projections. The replay encloses $10^9 z$ strictly between $3.23$ and $3.29$ by applying the characteristic polynomial of $M_0^T M_0$ to both squared endpoints. Every $10^9\|M_i\|$ is below 816 by its Frobenius norm. For $(i,j)\ne(0,0)$ every $10^{18}P_{ij}$ exceeds $4\cdot816$. It follows that
+$$
+ P_{ij}\ge z\,\frac{\|M_i\|+\|M_j\|}{2},\qquad
+ P\ge z\sum_{i\;\mathrm{seeds}} w_i\|M_i\|\ge z\|M(w)\|.
+$$
+Only the first pair $(0,0)$ attains equality in the pair bound, since $P_{00}=z\|M_0\|$. For a positive two-by-two determinant, $P/\|M(w)\|$ is the least singular value. Its value is precisely the operator-norm distance to singularity: a singular perturbation must send some unit vector to zero, and subtracting the smallest singular component attains that distance. Hence $z$ is the exact minimum over the seed simplex. An unrestricted signed mean matrix with nonpositive numerator must differ from every matrix in this family by more than $3.23\cdot10^{-9}$ in the same absolute-vacuum units. The bounds use the recorded rows and their solve enclosures.
+
 The certificates allow *any* normalized positive law within a quaternion-chord radius $2^{-100}$ of each recorded field in its corresponding source frame. The [four-leaf perturbation bound](rhmc_ward_start_mixtures.md) gives entrywise error below $2^{-10}$ in the scaled symmetrized coefficients. The verifier includes that margin together with the stored solver intervals. The physical measure has its own weights within and outside these neighborhoods. Its unrestricted numerator and its critical mass remain open.
 
 [Exact replay](check_ward_weight_sign.py). Run `python3 -IB check_ward_weight_sign.py`. Distinct internal OpenAI Codex reviewer `scope_review` independently derived (1), reconstructed the seed coefficients from the archived rows, and checked the tangent, chord and with-replacement normalizations.
+
+Separate internal OpenAI Codex reviewer `transfer_review` reassembled all 32 period-48 origin readings from the original digested records, checked their solver intervals, and independently verified both attainable rays and the least singular value bound.

@@ -54,12 +54,50 @@ def root_denominator(matrix, lower, upper, distinguished):
     return floor(min(normalized)), ceil(max(normalized))
 
 
+def check_full_seed_hull(seeds):
+    numerator = scaled_matrix(seeds, 0, 1)
+    denominator = scaled_matrix(seeds, 1, 1)
+    inverse = {}
+    for i, row in enumerate(numerator):
+        for j, p in enumerate(row):
+            assert p[0] > 2058
+            inverse[i, j] = [v/u for v in denominator[i][j] for u in p]
+    for index, bounds in inverse.items():
+        if index != (0, 0):
+            assert min(bounds) > max(inverse[0, 0])
+        if index != (1, 1):
+            assert max(bounds) < min(inverse[1, 1])
+    for index, target in (((0, 0), (-64003, -63059)), ((1, 1), (209635, 209671))):
+        bounds = [10**6/v for v in inverse[index]]
+        assert (floor(min(bounds)), ceil(max(bounds))) == target
+    assert 48*F(63059, 10**6) > 3
+
+    # Scale rows by 10^9. Include the chord-ball error on each row entry.
+    entry_error = F(10**9, 2**74)
+    frobenius = []
+    for seed in seeds:
+        squared_bounds = []
+        for column in seed[1:]:
+            for lo, hi in column:
+                lo, hi = 10**9*lo - entry_error, 10**9*hi + entry_error
+                smallest = 0 if lo <= 0 <= hi else min(lo**2, hi**2)
+                squared_bounds.append((smallest, max(lo**2, hi**2)))
+        frobenius.append(tuple(sum(b[side] for b in squared_bounds) for side in (0, 1)))
+    assert all(hi < 816**2 for lo, hi in frobenius)
+    low, high = F(323, 100), F(329, 100)
+    assert 2*high**2 < frobenius[0][0]
+    assert numerator[0][0][0]**2 > low**2 * (frobenius[0][1] - low**2)
+    assert numerator[0][0][1]**2 < high**2 * (frobenius[0][0] - high**2)
+    assert high < 4 and all(numerator[i][j][0] > 4*816 for i, j in inverse if (i, j) != (0, 0))
+    print("N=48: exact inverse-ratio extrema at seeds 0 and 1, 48*|P/D| > 3; "
+          "nearest singular matrix distance in (3.23,3.29) times 10^-9.")
+
+
 def check(period, size, checkpoints, distinguished, lower, upper, denominator_bounds):
     histories = [measurements(run, period, size)[0] for run in expand_runs() if run["period"] == period]
     seeds = [mean_rows(one) for one in histories]
     if checkpoints:
-        seed_matrix = scaled_matrix(seeds, 0, 1)
-        assert all(value[0] > 2058 for row in seed_matrix for value in row)
+        check_full_seed_hull(seeds)
     rows = [v for one in histories for v in one] if checkpoints else seeds
     adverse = scaled_matrix(rows, 0, 1 if period == 36 else -1)
     lo, hi = F(lower), F(upper)
@@ -84,6 +122,7 @@ if __name__ == "__main__":
     singular_floor = F(1, 105)
     error = 4*eta*(576/(singular_floor-8*eta)
                    +1152/(singular_floor*(singular_floor-8*eta))+576/singular_floor)
+    assert error < F(1, 2**74)
     assert (4*error+2*error**2) * 10**18 < F(1, 1024)
     check(36, 8, False, 4, "9.14690", "9.14738", (504270, 505191))
     check(42, 1, False, 3, "3.29182", "3.29217", (1036201, 1036719))
