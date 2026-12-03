@@ -55,12 +55,19 @@ def main():
     assert hashlib.sha256(raw).hexdigest() == "6ee9fb84c389621bf20fb3102030c4c77d5c0b7adcd5c3080fbc86d42604ffe4"
     histories = json.loads(lzma.decompress(raw))
     assert [(item["N"],item["hot"]) for item in histories] == list(product((36,45,48),(0,1)))
+    from math import ceil, floor
+    magnetic = {(45,0):(-5124,-5111), (45,1):(-510343,-510331),
+                (48,0):(-56313,-56295), (48,1):(-56904,-56887)}
     count, flips = 0, 0
     for item in histories:
         n, hot = item["N"], item["hot"]
         header, thermal = read(item["thermal"],n,hot)
         other_header, all_ap = read(item["all_ap"],n,hot)
         assert header == other_header
+        if (n,hot) in magnetic:
+            spin = -1 if n==45 else 1
+            lo,hi = thermal[-1,-1,spin,"B","B"]
+            assert (floor(10**12*lo),ceil(10**12*hi)) == magnetic[n,hot]
         opposite = 0
         for key, (l,u) in thermal.items():
             a,b = all_ap[key]

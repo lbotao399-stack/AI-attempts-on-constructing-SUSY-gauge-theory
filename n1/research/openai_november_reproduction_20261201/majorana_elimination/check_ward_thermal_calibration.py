@@ -35,9 +35,14 @@ def check_thermal_calibration(common, calibrated):
         (-30901, -20784), (-26464, -1243)]
     assert (1+ratio)/(1-ratio) > F(7, 5)**12
 
-    # A positive midpoint mass measure at the same physical clock fits every
-    # point of the box. The four weights are linear in all six input readings.
-    support = (F(1, 10), F(9, 10), F(19, 10), F(9, 4))
+    bounds = midpoint_weight_bounds(box, (F(1,10),F(9,10),F(19,10),F(9,4)))
+    assert bounds == [(666, 5811), (784138637, 7793795929),
+                      (18226346682, 21311565765), (2028583087, 3085177750)]
+    print('Thermal spin obstruction, three signed marks and 64 positive moment-box corners passed.')
+
+
+def midpoint_weight_bounds(box, support):
+    """Use all corners since the fitted weights are linear in the six readings."""
     columns = []
     for x in support:
         slope = (x-1/x)/2
@@ -53,7 +58,15 @@ def check_thermal_calibration(common, calibrated):
             fitted = columns.copy()
             fitted[i] = readings
             weights[i].append(signed_volume(fitted)/volume)
-    bounds = [decimal_bounds((min(w), max(w)), 10**18) for w in weights]
-    assert bounds == [(666, 5811), (784138637, 7793795929),
-                      (18226346682, 21311565765), (2028583087, 3085177750)]
-    print('Thermal spin obstruction, three signed marks and 64 positive moment-box corners passed.')
+    return [decimal_bounds((min(w), max(w)), 10**18) for w in weights]
+
+
+def check_common_energies(calibrated, expected):
+    width = F(4, 10**9)
+    box = [[(lo-width, hi+width) for lo, hi in row] for row in calibrated]
+    support = (F(1,12), F(9,10), F(19,10), F(9,4))
+    bounds = midpoint_weight_bounds(box, support)
+    assert [value[0] for value in bounds] == expected
+    signs = cross([box,box])[0]
+    assert all(v[1]<0 for v in signs) or all(v[0]>0 for v in signs)
+    return [decimal_bounds(v,10**18) for v in signs]

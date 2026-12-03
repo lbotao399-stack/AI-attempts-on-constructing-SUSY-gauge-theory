@@ -12,7 +12,7 @@ sys.path.insert(0, str(here))
 from check_rhmc_ward_first_batches import mean_rows, read_rows
 from check_rhmc_ward_matched_endpoints import aggregate, secant
 from check_rhmc_ward_multiperiod import cross, decimal_bounds
-from check_ward_thermal_calibration import check_thermal_calibration
+from check_ward_thermal_calibration import check_common_energies, check_thermal_calibration
 
 
 def read_receipt(record):
@@ -90,7 +90,10 @@ def check_four_orbit_extrema(rows):
     # A simultaneous coordinate perturbation of 12/10^7 covers the same
     # perturbation to both stratum means at equal stratum weight.
     strata = [mean_rows(rows[0::2]), mean_rows(rows[1::2])]
-    check_thermal_calibration(common, mix(strata, F(7, 125)))
+    comparison = mix(strata, F(7,125))
+    check_thermal_calibration(common, comparison)
+    assert all(v[1]<0 for v in check_common_energies(
+        comparison,[184,1316442410,18210719469,2033048466]))
     width=F(12,10**7)
     widened=[[(x-width,y+width) for x,y in channel] for channel in common]
     assert all(v[1]<0 for v in cross([widened,widened])[0])
@@ -244,6 +247,25 @@ def replay():
                 if length==4:
                     assert bracket==((4796,4798),(5454,5455))[q]
                 print('Enclosed hot-weight root x 100000:',length,name,bracket)
+    if len(rows) >= 6:
+        cold,hot = mean_rows(rows[:6:2]),mean_rows(rows[1:6:2])
+        # The mass-spin norm fixes the allowed side of the affine boundary.
+        cold_upper = cold[0][1][1]-cold[0][0][0]
+        hot_upper = hot[0][1][1]-hot[0][0][0]
+        assert cold_upper*10**12 <= 421389 and hot_upper*10**12 <= -5482353
+        assert 13*cold_upper+hot_upper < 0 and hot_upper < cold_upper
+        for index,floor in enumerate((87916,348981)):
+            left,mixed,right = [cross([x,y])[0][index] for x,y in
+                                ((cold,cold),(cold,hot),(hot,hot))]
+            assert left[1]-2*mixed[0]+right[1] < 0
+            at_cut = (169*left[0]+26*mixed[0]+right[0])/196
+            assert min(left[0],at_cut)*10**18 >= floor
+        reference = mix([cold,hot],F(7,125))
+        assert [decimal_bounds(v,10**18) for v in cross([reference,reference])[0]] == [
+            (177590,177624), (475393,475479)]
+        assert all(v[0]>0 for v in check_common_energies(
+            reference,[10094,3362751534,27282872073,626199633]))
+        print('Six fields: positive numerator and denominator whenever the mass spin cone holds.')
     check_four_orbit_extrema(rows[:4])
     all_four = [center_rows(mean_rows([fields[36,c][h] for h in (0,9,18,27)]),defects[c]) for c in range(8)]
     mean_four = mean_rows(all_four)
