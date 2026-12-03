@@ -1,4 +1,5 @@
 """Compute the complete period-36 orbit and all four-origin coset pairs."""
+from fractions import Fraction
 from itertools import product
 import json
 import lzma
@@ -8,7 +9,7 @@ import sys
 
 here = Path(__file__).resolve().parent
 sys.path.insert(0, str(here))
-from check_heavy_ward_reflection import estimates, intersects, mean, read, readings
+from check_heavy_ward_reflection import difference, estimates, half, intersects, mean, read, readings, times
 
 def load(name):
     return json.loads(lzma.decompress((here/name).read_bytes()))
@@ -42,6 +43,25 @@ def budgets(rows, total):
     return (positive,negative,outward((low,high),10**26),outward(mean(squares),10**52),
             outward(absolute,10**26),outward(absolute_raw,10**26),raw_counts)
 
+def full_orbit_pulse(measured):
+    # Divide the analytic field's two slopes by 2*kappa*B^2*f (negative).
+    # The ordered electric/magnetic mixed entries vanish on this field.
+    ratio = Fraction(1,4096)
+    electric = Fraction(-27,5)
+    def exact(a,b):
+        return (a,a),(b,b)
+    full = exact((1-electric)*(1-ratio),-(1+electric)*(1+ratio))
+    diagonal = exact(-(1+electric)*(1-ratio),(1-electric)*(1+ratio))
+    def contrast(x,y):
+        return half(difference(times(x[1],y[0]),times(x[0],y[1])))
+    v,d,o,_ = measured
+    even = mean([contrast(full,d),contrast(v,diagonal)])
+    odd = half(contrast(full,o))
+    boxes = [outward(x,10**18) for x in (even,odd)]
+    assert boxes == [(-74305,37568),(205187,242476)]
+    assert odd[0]>max(abs(x) for x in even)
+    print('full-origin Cartan/measured pair in analytic field units x 10^18:',*boxes)
+
 def main():
     source = load('heavy_ward_reflection.json.xz')['36']
     additional = load('heavy_ward_time_orbits.json.xz')
@@ -61,6 +81,7 @@ def main():
         aligned = average(origins,range(36),True)
         assert fixed==aligned
         all_fields.append((origins,readings(fixed)))
+    full_orbit_pulse(all_fields[1][1])
     first, second = [row[0] for row in all_fields]
     single = estimates(readings(average(first,[14],True)),readings(average(second,[13],True)))
     four = readings(average(second,range(0,36,9),True))

@@ -38,6 +38,23 @@ The fixed-source four-origin raw mean absolute reading exceeds the magnitude of 
 
 Run `python3 -IB check_heavy_ward_time_orbits.py` to replay the [56 additional source origins](heavy_ward_time_orbits.json.xz) together with the [16 previously archived physical origins](heavy_ward_reflection.json.xz), the reflected sign witnesses and the 81 coset comparisons.
 
+**Strict reflection gain after all translations.** The first two comparisons leave a further question. Once all temporal origins have already been averaged, can the remaining reflection still strictly decrease the absolute marked integral? Pair the full orbit of seed 907127 with the [analytic Cartan pulse](ward_matched_flux_orbits.md) at $N=36$. This is a separate existence witness. In the source construction keep the magnetic flux $B=2\sin\theta$, $\theta=2\pi/36^2$, the direction-three toron and the temporal pulse of widths six and two. Choose its angle $0<u<\pi/6$ by
+$$
+ \sin u\sin(3u)=\tfrac{486}{5}\sin^2\theta .
+$$
+The left side increases from zero to $1/2$ on this interval, and $0<(486/5)\sin^2\theta<(486/5)(2\pi/36^2)^2<1/2$. The charged toron gap is independent of this angle, and the neutral antiperiodic propagator is free. The oriented Pfaffian is positive. All three original lags have electric clover product $X=-(2/36)(2\sin u)(2\sin 3u)$, so $X/B^2=-27/5$. The electric–magnetic entries vanish in the spin trace.
+
+In the pulse notation $b/f=2^{-12}$ and $\kappa=-3/4$. Divide the analytic field rows by $2\kappa B^2 f$. Direct differentiation of its two full-current readings gives
+$$
+ \frac{(\delta_t c_2,\delta_t c_1)}{2\kappa B^2 f}
+ =\big((1-X/B^2)(1-b/f),-(1+X/B^2)(1+b/f)\big).
+$$
+Subtract the pure magnetic slopes from the pure electric slopes to get the diagonal spin sum and spin difference
+$$
+ \big(-(1+X/B^2)(1-b/f),(1-X/B^2)(1+b/f)\big)
+$$
+in the same units. Its odd slope is zero. Insert these rows and the actual 36-origin rows of seed 907127 into the two orders of the determinant. In divided field units, multiplying by $10^{18}/(2\kappa B^2f)$ encloses the even pair term in $[-74305,37568]$ and the odd term in $[205187,242476]$. The odd magnitude strictly exceeds the even magnitude. Multiplication by the two actual positive Pfaffians preserves this comparison. Both fields are regular, hence their neighborhoods again have positive product Wilson probability at every finite $\beta>0$. This proves strict contraction of the absolute signed weight from **full-origin raw to full-origin reflected** at the first physical cutoff. The analytic pulse is used only in this proof and is excluded from the quoted RHMC pair reading. The mixed pulse calculation was supplied by the separate internal OpenAI Codex reviewer `scope_review` and independently recalculated in the spin-sum basis.
+
 **Quantitative neighborhoods.** Let $V=36^4$ and perturb every fundamental link of either field by quaternion chord at most $r=10^{-33}$. The four directional Wilson shifts change the full operator by at most $8r$. The certified central singular floors exceed $173/1000$, so throughout both balls $\|D_W^{-1}\|\le6$ and the inverse changes by at most $288r$. Each electric or magnetic blade contains three clovers of norm at most two. The four plaquette products in each clover change by at most $4r$ each, with coefficient $1/2$. Balancing the source-sheet and sink-sheet sums with $N^{-3/2}$ on each gives blade operator norm at most six and change at most $24r$. The spin projection has rank two. Each ordered projected plane entry has magnitude at most $432$ and changes by at most
 $$
  2(24\cdot6\cdot6+6\cdot288\cdot6+6\cdot6\cdot24)r=24192r.
