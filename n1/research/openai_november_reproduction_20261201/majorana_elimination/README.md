@@ -246,3 +246,5 @@ At the physical Ward time an explicit sum over the link-center signs in two disj
 At the fixed negative endpoint the logarithmic partition difference between the absolute physical Pfaffian and its gapped reference is $o(N^4/\beta)$. A nonpositive half-trace in the largest-cofactor probability has probability $o(\beta^{-2})$. [Endpoint entropy and signed-estimator variance](endpoint_reference_entropy.md)
 
 A single comparison controls the joint center data of all marked interiors, including coincident marks and contractible Wilson loops with a supported spanning surface. The bound holds simultaneously through Majorana saturation in the clipped coefficient norm, and for both conditional relative entropies. [All-degree signed source comparison](open_box_signed_source_family.md)
+
+At fixed nonzero bare mass the first curvature correction to the absolute Majorana pressure has an explicit momentum integral and is strictly below $-1/46$. At positive mass it is the coefficient of the original signed pressure. At the negative endpoint the signed upper limit is at most $-9/413$. [Pressure coefficient and rational bound](endpoint_pressure_curvature_coefficient.md)
