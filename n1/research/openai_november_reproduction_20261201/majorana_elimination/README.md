@@ -264,3 +264,5 @@ At Wilson mass $-1/2$, overlapping patch spectra localize the exceptional Majora
 A common Neumann projection recovers the original Pfaffian orientation from positive mass down to $-1/2$, with at most $C(1+\sqrt{VE})$ active coordinates on a field of Wilson energy $E$. [Mass-dependent singular floor and signed rank tails](heavy_mass_pfaffian_orientation.md)
 
 Three recorded period-36 histories have strictly positive numerator on every two-field mixture and a negative interior region. The interior zero curve contains both regular and singular readings. [Exact support counts and original field certificates](ward_three_histories.md)
+
+At periods 36 and 39 a single temporal orbit realizes both determinant signs with exactly the same Wilson action and Pfaffian at every mass. On the cold period-36 field two placements select any prescribed bare-mass root with either slope and either denominator sign. Full temporal averaging strictly reduces the variance of every cofactor contrast in the original pure-Wilson sampling representation. [Fixed probabilities, original integrals and interval replay](ward_translation_variance.md)
