@@ -129,6 +129,22 @@ def rescaling_contacts():
     return supports_checked, singular_marks, attachments
 
 
+def log_mass_floor():
+    # Upper bound exp(1/2) through degree two plus a geometric tail from 3!.
+    q = Fraction
+    assert 1 + q(1, 2) + q(1, 8) + q(1, 48) / (1-q(1, 8)) < q(5, 3)
+    assert q(22, 7) / 512 < q(1, 12)**2
+    assert q(1, 64) + q(1, 12) < q(1, 10)
+    low_zone = 6 * q(5, 3) * q(1, 10)**3
+    xmin, xmax = 1 - q(1, 2592), 1 + q(1, 2592)
+    target = (xmin/40 - low_zone) / (128*xmax + 1)
+    assert low_zone == q(1, 100)
+    assert xmin/40 - low_zone > q(1, 75)
+    assert 128*xmax+1 < 130
+    assert target > q(1, 9750) > q(1, 10000)
+    return target
+
+
 def mixed_depths():
     checked = 0
     for j, k in product(range(10), repeat=2):
@@ -145,6 +161,70 @@ def mixed_depths():
     return checked
 
 
+def contractive_block_fixture():
+    # Each level has two real colors and two spin entries, with charge matrix J.
+    # Scale chi_j by 3^(j/2) so all covariance blocks in this fixture are rational.
+    q = Fraction
+    one = [[1, 0], [0, 1]]
+    lower = [[q(1, 3), 0], [0, 1]]
+    upper = [[q(1, 2), q(1, 2)], [0, q(1, 2)]]
+    stages = [lower, upper]
+    assert matmul(lower, upper) != matmul(upper, lower)
+    transports = [[one]]
+    for stage in stages:
+        transports.append([matmul(stage, previous) for previous in transports[-1]] + [one])
+
+    def transpose(matrix):
+        return [list(col) for col in zip(*matrix)]
+
+    def add(a, b):
+        return [[u+v for u, v in zip(row_a, row_b)] for row_a, row_b in zip(a, b)]
+
+    cov = [[None]*3 for _ in range(3)]
+    cov[0][0] = [[1, 0], [0, q(1, 2)]]
+    for j, stage in enumerate(stages, 1):
+        for i in range(j):
+            cov[i][j] = matmul(cov[i][j-1], transpose(stage))
+            cov[j][i] = transpose(cov[i][j])
+        noise = [[3**(j-1)*v for v in row] for row in one]
+        cov[j][j] = add(matmul(stage, matmul(cov[j-1][j-1], transpose(stage))), noise)
+    blocks = []
+    for j, k in product(range(3), repeat=2):
+        direct = [[0, 0], [0, 0]]
+        for h in range(min(j, k)+1):
+            metric = cov[0][0] if h == 0 else [[3**(h-1)*v for v in row] for row in one]
+            direct = add(direct, matmul(transports[j][h], matmul(metric, transpose(transports[k][h]))))
+        assert direct == cov[j][k]
+        blocks.append(direct)
+    charge = [[0, 1], [-1, 0]]
+    modes = list(product(range(3), range(2), range(2)))
+
+    @lru_cache(maxsize=None)
+    def minor(indices):
+        if not indices:
+            return 1
+        i, *tail = indices
+        j, color, spin = modes[i]
+        value = 0
+        for pos, idx in enumerate(tail):
+            k, color2, spin2 = modes[idx]
+            entry = blocks[3*j+k][color][color2]*charge[spin][spin2]
+            value += (-1)**pos * entry * minor(tuple(tail[:pos]+tail[pos+1:]))
+        return value
+
+    tested = 0
+    for r in range(0, len(modes)+1, 2):
+        for indices in combinations(range(len(modes)), r):
+            bound_square = 1
+            for i in indices:
+                j, color, _ = modes[i]
+                bound_square *= sum((1 if h == 0 else 3**(h-1)) * sum(v*v for v in matrix[color])
+                                    for h, matrix in enumerate(transports[j]))
+            assert minor(indices)**2 <= bound_square
+            tested += 1
+    return tested
+
+
 if __name__ == "__main__":
     print("Antipodal marked word pairs:", thermal_bins(),
           "; unequal-arc TV = 16683/16339")
@@ -153,3 +233,5 @@ if __name__ == "__main__":
     print("Rescaled Pfaffian minors:", checked, "; nonzero singular-fixture marks:", nonzero,
           "; mixed contact graph identities:", derivatives)
     print("Mixed-depth geometric covariances and row prices:", mixed_depths())
+    print("Mixed-depth noncoisometric fixture, all even Pfaffian minors:", contractive_block_fixture())
+    print("All-coupling log-mass Hessian floor exceeds:", log_mass_floor(), "> 1/10000")

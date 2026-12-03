@@ -102,3 +102,23 @@ $$
 At fixed physical period the right side grows at least as a positive constant times $a^{-2}$, since $a^4\sum\phi^2\to\int\phi^2$. The particular excess itself on this test is of order $a^{-2}$ by (4)–(7). Equation (9) includes the contact coming from the second derivative of the exponential mass coordinate. A linear additive-mass perturbation has a different Hessian. [Full local logarithmic-mass Hessian, equation (4)](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/4421af32e6feb07f36907f27edde598c626f10e9/n1/research/openai_november_reproduction_20261201/majorana_elimination/signed_scalar_susceptibility.md#L90-L124)
 
 The exact coefficient $c$ depends on the state and may depend on the physical periods. A single prescribed local renormalization scheme requires control of that dependence at the precision of the $a^{-2}$ divergence, together with a bound for the cyclic covariance of the same Hessian at positive stiffness. Equation (7) supplies one local signed-law seminorm and leaves those estimates open.
+
+## A contact floor at every positive gauge coupling
+
+The [signed pressure bound](signed_pressure.md) also makes the quadratic contact obstruction uniform in the gauge coupling. For every \(\beta>0,\ |m|\le1/2592\), all spatial sides \(N_i\ge64\) and \(N_t\ge2\), on the actual signed law,
+\[
+  E(f,f)\ \ge\ \frac{r-1/100}{128x+1}\sum_y f_y^2
+             \ >\ \frac{1}{10000}\sum_y f_y^2                         \tag{10}
+\]
+for a nonzero real spatial profile on a single time slice. In particular \(c>1/10000\). The stronger \(1/16\) bound on the earlier running cubic family keeps its original scope.
+
+To prove (10), let \(P_<\) select eigenvalues of \(W_s\) below \(\delta=1/128\) on a fixed spatial gauge configuration. At each site, functional calculus gives \(P_<\le e^{64\delta}e^{-64W_s}\). Expand the latter heat kernel in walks. In each closed walk the spin-color transport is unitary, with absolute trace at most six. The positive scalar walk has return diagonal equal to the product of the three one-dimensional heat-kernel averages. For signed representatives of each momentum use \(1-\cos(2\pi k/N_i)\ge 8k^2/N_i^2\); the sum on each side of zero is bounded by its half-line Gaussian integral. This proves the sitewise inequality
+\[
+ \operatorname{tr} P_<(y,y)
+ \le 6e^{1/2}\prod_{i=1}^3 (N_i^{-1}+\sqrt{\pi/512}) < 1/100 .
+\]
+Indeed \(\pi<22/7,\ \sqrt{\pi/512}<1/12,\ 1/64+1/12<1/10,\ e^{1/2}<5/3\). This changes the heat time and the threshold in the earlier [local scalar susceptibility proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/08bc3c13cca38c738da264e87c6c21c447b149ab/n1/research/openai_november_reproduction_20261201/majorana_elimination/signed_scalar_susceptibility.md#L105-L128).
+
+Now \(W_s B^{-1}\ge(I-P_<)/(128x+1)\). In the one-particle expression \(Q-D^2=xB^{-1/2}fW_s B^{-1}fB^{-1/2}\), the normalized physical mean of the unprojected comparison term \(\mathrm d\Gamma(Q^{\mathsf T})\) is \(r\sum f^2\). The low-mode term has physical mean at most \(\operatorname{Tr}(P_<f^2)<\sum f^2/100\): use \(xB^{-1}\le I\), the hole occupation bound by the one-particle trace, and the sitewise estimate before gauge integration. This gives the first inequality in (10). The arbitrary-coupling slope gives \(r\ge x/40\), so \(r-1/100>1/75\) and \(128x+1<130\). Hence the lower coefficient exceeds \(1/9750>1/10000\).
+
+The centered cyclic trace covariance is positive semidefinite on a family of real, time-dependent profiles by the paired-transfer-eigenvalue argument in the same source. Summing (10) therefore gives the same \(1/10000\) lower bound times \(\sum_{t,y} f_t(y)^2\) for the **full** log-mass Hessian in that profile. In the convention \(f=a\phi/x\), the bound is \(a^{-2}(a^4\sum\phi^2)/(10000x^2)\) on the full rectangular family once the fixed physical spatial lengths contain 64 lattice spacings. Thus the need to pay the quadratic contact persists throughout the allowed coupling window, already at fixed physical period. This Hessian includes the nonlinear log-mass derivative's explicit same-site term. The result does not separate the linearly coupled scalar covariance or bound its renormalized residual from above.

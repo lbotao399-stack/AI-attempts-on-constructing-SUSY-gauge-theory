@@ -1,6 +1,6 @@
 # A zero of the collapsed Wilson fluctuation operator on the original gauge domain
 
-Fix the terminal torus at $M^4$ sites and take $N=3^j M$ fine sites per side, $j\ge1$. All matrix dimensions below count complex spin and adjoint-color coordinates. Keep the original periodic fundamental links, the fermion's antiperiodic time seam and the negative bare mass $m=-d_N$. For all sufficiently large admitted $N$, if
+Fix the terminal torus at $M^4$ sites and take $N=3^j M$ fine sites per side, $j\ge1$. For the admitted October calendar one may fix $4\mid M$; the finite matrix argument uses the stated ratio-three blocking and volume divisibility. All matrix dimensions below count complex spin and adjoint-color coordinates. Keep the original periodic fundamental links, the fermion's antiperiodic time seam and the negative bare mass $m=-d_N$. For all sufficiently large admitted $N$, if
 
 $$
   0<d_N\le 1/2592,\qquad
@@ -59,6 +59,22 @@ Write the preceding path as $U(s)$, $0\le s\le1$. For every $V$ in a sufficientl
 In particular $\int \sigma_{\min}(D_W+P)^{-p}\,d\mu_H=+\infty$ for $p\ge1$, with extended inverse size $+\infty$ at a singular matrix. Integrate the bound $\Pr(\sigma_{\min}^{-1}>z)\ge c/(2z)$ at large $z$; $p=1$ gives logarithmic divergence. The Wilson gauge density has a strictly positive minimum on every finite compact lattice, so this conclusion holds with pure Wilson gauge probability as well. The constant $c$ may decrease with $N$. An absolute-Pfaffian weight could vanish on the crossing.
 
 This is a failure of using an absolute inverse bound before accounting for the one-shot pinned Gaussian factors. The undivided Berezin polynomial with its full contact and saturation coefficients exists at the singular configuration. The integrated original AP partition, signed Pfaffian cancellations and stagewise integration of generated interactions are different estimates. The sufficient small bare domain in equation (18) of the composed-kernel proof is compatible with (1). At each fixed period the obstruction holds for fixed terminal dimension as the cutoff is removed. Increasing the physical period at fixed coarse resolution changes $M$. The proof supplies no uniform growing-$M$ threshold, no normalized source divergence and no D10 closure.
+
+## A necessary density of retained sites for the coordinate method
+
+A different proposed supplier first eliminates the complement \(E\) of a set of retained sites \(R\). Assume \(E\ne\varnothing\), let \(V=|E|+|R|\), and let \(\lambda_E\) be the lowest eigenvalue of the scalar periodic Wilson half-Laplacian killed on \(R\). The trial function which is one on \(E\) and zero on \(R\) gives
+\[
+  \lambda_E\le\frac{\#\{\text{crossing lattice bonds}\}}{2|E|}
+              \le\frac{4|R|}{V-|R|}.
+\]
+The quadratic form sums the squared forward differences with factor \(1/2\); a retained vertex meets at most eight bonds, counted with multiplicity. This upper bound also constrains the **actual uniform real-part method**. Choose identity spatial links and a temporal seam holonomy with fundamental eigenvalues \(i,-i\). In either transverse adjoint color its adjoint minus sign cancels the AP sign, so the compression of \(\operatorname{Re}D_W(-d)\) on that color is precisely the killed scalar half-Laplacian minus \(dI\), on every spin component. Hence a strictly positive real-part gap for every compact configuration requires
+\[
+ |R|/V > d/(4+d).
+\]
+The stronger input \(m\ge-\lambda_E/2\) instead requires \(|R|/V\ge d/(2+d)\). One retained site per fixed physical coarse cell has fraction \(O(a^4)\) in four dimensions. Such a one-shot coordinate proof cannot reach \(d\gg a^4\) by changing the root pattern alone. This does not imply singularity of that coordinate block; the finite-rank index argument above applies to the specified Hermitian collapsed **pin**. At a single ratio-three step a nonzero fraction of sites is retained, consistent with the earlier uniform gap. [Coordinate elimination](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/08bc3c13cca38c738da264e87c6c21c447b149ab/n1/research/openai_november_reproduction_20261201/majorana_elimination/coordinate_decimation.md) · [Signed averaged density and its mass hypothesis](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/08bc3c13cca38c738da264e87c6c21c447b149ab/n1/research/openai_november_reproduction_20261201/majorana_elimination/averaged_signed_source_norm.md)
+
+The singular-path argument uses all compact original link configurations. It gives no path within a single admissible topological component. The sector-resolved signed prices and full normalized source distributions remain separate physical questions.
+
 
 ## Formal scope
 
