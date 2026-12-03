@@ -55,3 +55,8 @@ On the same restricted signed mass window, arbitrary fixed scalar mass-source ar
 ### Pair-weighted physically normalized local contact
 
 [Nonzero spectator contact](spectator_contact.md) proves a bounded scalar plaquette pair-weighted intrinsic local contact on the actual strict-subpole trajectory after exact operator diagonal subtraction. The finite Spin(4)-invariant derivative coefficient has positive limit, error O(beta^(-1/16)+a²). This is not an arbitrary third derivative, full cyclic covariance, control of physical a^-3 fields, or tuned D06. [Independent native review/replay](spectator_contact_review.md).
+
+
+## Full logarithmic mass Hessian frozen-loop rotation reduction (native research, Dec 3)
+
+[Proof](frozen_loop_rotation.md) on the actual strict-subpole original signed law: the ordinary full two-mass Hessian decomposes, after frozen-lift marked comparison, into a direct fermionic loop and logarithmic diagonal contact, each isotropic up to O_P(a²β⁸), plus the exact unresolved scalar gauge covariance under the tagged all-AP mixture. No subtraction necessary for angular defect; no differentiation of the lift and no division on original singular backgrounds. [Separate review](frozen_loop_review.md); seven Lean4.36 scalar helpers and 27,582 exact finite tests. No tuned trajectory, complete D06 or score.

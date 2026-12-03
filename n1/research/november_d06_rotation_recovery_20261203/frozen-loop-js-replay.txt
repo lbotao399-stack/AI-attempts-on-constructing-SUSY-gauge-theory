@@ -1,0 +1,1 @@
+PASS Pfaffian=1332 mixture=3750 hypercubic=625 Taylor=21875 total=27582

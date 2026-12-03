@@ -1,0 +1,7 @@
+'FrozenLoop.covariance_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrozenLoop.tagged_mixture_covariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrozenLoop.symmetric_relative_cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrozenLoop.offdiagonal_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrozenLoop.isotropic_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrozenLoop.physical_fourth_remainder_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrozenLoop.source_chain_contact' depends on axioms: [propext, Classical.choice, Quot.sound]
