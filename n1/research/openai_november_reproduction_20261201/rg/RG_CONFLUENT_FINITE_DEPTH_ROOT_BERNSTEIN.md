@@ -1,0 +1,9 @@
+# Certify a finite-depth transported root from a single native mass contrast
+
+At fixed bare \(\beta_N\), take a proposed transported center \(m_0\), mixing \(y_0\), prior value \(R_0\), positive target slope \(\kappa\). With \(h=m-m_0\), form the full undivided source polynomial
+\[
+ E(h)=s_2(h)-y_0\tau_2(h)+(R_0+\kappa h)c_2(h)
+\]
+before any absolute estimation. With \(Q=\det(\tau_2,E)\) and \(D=\det(c_2,\tau_2)\), the ratio \(R_2=R_0+\kappa h+Q/D\) exactly. On \(|h|\le r\), certify \(|D|\ge D_{\min}>0,\ |Q(0)|\le q_0,\ \sup|Q'|\le q_1,\ \sup|D'|\le d_1\). The error slope is bounded by \(\eta=q_1/D_{\min}+(q_0+r q_1)d_1/D_{\min}^2\). If \(\eta<\kappa\) and \(|R_0|+q_0/D_{\min}<(\kappa-\eta)r\), there is one actual root in the test interval and its displacement is at most \((|R_0|+q_0/D_{\min})/(\kappa-\eta)\). This is monotonicity plus two endpoint signs from the margin. It does not assume that the current observed seed signs are ensemble signs.
+
+All original undivided entries are polynomial in the mass at fixed Wilson coupling. Take mass-Bernstein coefficients on the test interval at the integrand level. Contract \(E,E'\) as signed combined rows (keep all differentiated contacts), not by subtracting separate imprecise intervals. At the mean level, determinants use products with the Bernstein convolution binomial ratios, and \(Q'=\det(\tau_2',E)+\det(\tau_2,E')\). Sign-consistent coefficients of \(D\) bound the denominator; de Casteljau subdivision converges to range bounds given sufficiently sharp certified coefficient intervals. The common positive mass proposal can be used for the same mean vectors and contrasts, with independent pilot choice of the chart and simultaneous certified error bounds. It avoids direct signed Pfaffian importance ratios through their zeros. No native interval satisfying the premise has yet been found.

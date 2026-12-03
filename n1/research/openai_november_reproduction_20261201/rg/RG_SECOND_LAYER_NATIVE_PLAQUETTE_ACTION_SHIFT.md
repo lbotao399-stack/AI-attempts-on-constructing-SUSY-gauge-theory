@@ -1,0 +1,11 @@
+# The next plaquette action carries a pivot-noise term
+
+On one nonrepeating second-layer straight plaquette, freeze all links except the twelve independent original pivots under its four length-nine coarse edges. In the pure conditional gauge law, the mean ordered quaternion product is \((\prod_e\alpha_e)C_P\), where \(C_P\) is the product of the actual oriented random staple centers. Reversed edges conjugate their center and keep the scalar \(\alpha_e\). Here \(\alpha_e=1-3/(2\kappa_e)+O(\kappa_e^{-2})\), \(\kappa_e\) the unfrozen one-link coupling, from the one-link tangent Gaussian and Haar radial expansion. In the strong-staple finite patch,
+\[
+ \beta\,\mathbb E[A(U_P)-A(C_P)\mid\mathrm{ext}]
+   =\tfrac{3\beta}{2}\cos\theta(C_P)\sum_e\kappa_e^{-1}
+     +O(\beta^{-1})
+\]
+under the pure pivot law, with \(A(V)=1-\operatorname{Re}\operatorname{Tr}V/2\). When \(\kappa_e/\beta\to6\) and \(C_P\to I\) this is \(3\). To compare the full positive Majorana sea under the established fixed-patch heat bounds, apply the \(O(\beta^{-1/2})\) square-root conditional divergence to \(A(U_P)-A(C_P)\), whose \(L^2\) norm is \(O(\sin\theta(C_P)/\sqrt\beta+\beta^{-1})\). The error on this *scaled* mean is \(O(|\sin\theta(C_P)|+\beta^{-1/2})\). It is essential to center the action before this comparison. These claims require the positive-sea hypotheses in the first-block comparison and apply on the stated charts; they do not establish a contribution of uncontrolled weak-staple patches in total expectation.
+
+At flat centers the [adjacent-bridge covariance](RG_ADJACENT_BRIDGE_COVARIANCE_AND_BIANCHI.md) gives \(Y_P\) a tangent covariance \(2I\) and \(Y_P,Y_Q\) a cross covariance \(-I/2\) for neighboring outward faces. The scaled action fluctuations are \(|Y_P|^2/2\); variance is \(6\) and adjacent covariance \(3/8\). If the same chart has bounded scaled center displacement tending to \(c_P\), the centered scaled action instead tends to \(c_P\cdot Y_P+|Y_P|^2/2\), using the corresponding Lie coordinate convention. Its covariance with a linearized ordered source \(LX\) is \(L\Sigma B_P^\top c_P\), where \(Y_P=B_P X\). The center term and the shared edges survive the conditional law. No coarse-coupling identification follows without bounding the actual random centers and their source transport.
