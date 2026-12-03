@@ -47,7 +47,87 @@ $$
 $$
 Every convex mixture of the two stored readings at each of these periods has a strictly negative value in that coordinate. Its deviation from the corresponding unrestricted positive reading is at least $5111/10^{12}$ at period 45 and $56295/10^{12}$ at period 48. These fields, masses and fixed origins differ from the all-origin RHMC calibration at period 36. The [exact interval replay][replay] checks the signs and bounds against the archived solver output.
 
-Human operator Li Botao. OpenAI Codex calculation. Distinct internal OpenAI Codex reviewer transfer_review checked the native expansion (1), the neighboring-clock positivity bound and the scope of the sign test.
+## A common positive measure at both neighboring clocks
+
+Put $n=N-2t>2$, $q=e^{-E}$ for signed transition energy $E$ and $h=N/2-t$. Multiply the real part of the physical midpoint measure by $q^{-1}e^{hE}$, retaining positivity on the real electric–magnetic source plane. For either diagonal let $M_j$ be its integral against $q^j$. The eight inputs give, in each plane, exactly
+$$
+ M_0=G_+(t-1),\quad M_2=G_+(t+1),\quad
+ M_n=G_-(t+1),\quad M_{n+2}=G_-(t-1).
+$$
+Hölder's inequality implies
+$$
+ M_2^n\le M_0^{n-2}M_n^2,\qquad M_n^n\le M_2^2 M_{n+2}^{n-2}.
+ \tag{4}
+$$
+For positive values both strict inequalities suffice for a finite positive moment model of that diagonal. Divide by $M_0$ and put $x=q^2$, $\alpha=n/2$. Fix the first moment $m_1$ and $\alpha$ moment $m_\alpha>m_1^\alpha$. Take two points $0\le a<m_1<b$, with their probabilities fixed by their mean $m_1$. Their $\alpha$ moment is
+$$
+ a^\alpha+(m_1-a)(b^\alpha-a^\alpha)/(b-a).
+$$
+Strict convexity makes this continuous and strictly increasing from $m_1^\alpha$ to infinity in $b$, so the unique $b$ depends continuously on $a$. At $a=0$ the next moment equals $m_1(m_\alpha/m_1)^{\alpha/(\alpha-1)}$. As $a$ increases to $m_1$, $b$ tends to infinity, and the upper atom's contribution to the $\alpha$ moment tends to $m_\alpha-m_1^\alpha>0$. Its contribution to the next moment diverges. Continuity realizes every strictly larger next moment at $a>0$. For $q>0$ equality in either Hölder bound requires one energy and equality in both. A zero moment requires all four to vanish. Using the union of the two diagonal supports with positive semidefinite diagonal matrix weights realizes any two admissible diagonal lists at these clocks. This fits at most four energies at the level of the projected data.
+
+At the negative running masses in the archived pair at each period, widen each of the eight coordinates by the amount in this table. Even these enlarged data violate positivity or (4) for every cold/hot mixing fraction:
+$$
+ \begin{array}{c|r}
+ N & 10^{12}\ \mathrm{allowed\ deviation\ per\ coordinate}\\\hline
+ 36 &17563\\45 &12891\\48 &56295
+ \end{array}
+$$
+The [dyadic replay][replay] covers the entire unit interval by its 64 closed bins of width $1/64$. On each bin it bounds every affine reading by its two endpoint intervals, adds the allowance, and uses the monotonicity of the powers of nonnegative numbers in (4). In particular even the pair at period 36, where some mixtures have eight positive numbers, misses the physical moment set by the stated amount.
+
+## A polynomial certificate for the numerator from the same eight readings
+
+For the two by two moment measure just defined, write $S_j$ for its matrix integral against $q^j$. In (1) the part depending on mixed readings is half the integral of
+$$
+ K(q)=(e_--b_-)(q^2-1)+(b_+-e_+)(q^n-q^{n+2})
+$$
+against the real off-diagonal measure. Choose real polynomials $A,B$ supported on powers $0,2,n,n+2$. If $A\ge0$, $B\ge0$ and $16AB-K^2\ge0$ on $q\ge0$, the symmetric matrix with diagonals $A,B$ and off-diagonal $-K/4$ is positive semidefinite there. Integrating its trace pairing with the positive measure gives
+$$
+ \frac{P}{2Z_m^2}\le b_+e_--b_-e_+
+  +\sum_{\substack{j\in\{0,2,n,n+2\}\\\mathrm{moment\ orders}}}
+     \big([q^j]A\,(S_j)_{EE}+[q^j]B\,(S_j)_{BB}\big).
+ \tag{5}
+$$
+Here $[q^j]$ takes the monomial coefficient. For rational data the three polynomial signs can be checked by exact real-root counts. The same certificate bounds an interval of readings if its polynomial inequalities hold for every derivative coefficient in the interval, and the right side of (5) has a negative upper bound.
+
+For an exact replay at $n=12$ take the diagonal moment lists $M_j=(3/4)^j$ in the electric plane and $M_j=(4/3)^j$ in the magnetic plane. These are analytic test inputs. Use
+$$
+ A(q)=4(q^2-(3/4)^2)(q^{12}-(3/4)^{12})+(1+q^{14})/32 ,
+$$
+and use the same expression with $4/3$ in place of $3/4$ for $B(q)$. Both are strictly positive for $q\ge0$ since the two ordered differences have the same sign. The [rational replay](check_positive_diagonal_ward_sign.py) gives no nonnegative root of $16AB-K^2$, positive constant term, and
+$$
+ \frac{P}{2Z_m^2}\le-\frac{35579170732795975}{41085390865563648}.
+$$
+The upper endpoint from (2) is positive on these same eight readings. Estimate (5) uses the common temporal measure across both spins.
+
+## Sharp upper bound at fixed diagonal readings
+
+Fix the eight diagonals and hence the polynomial $K$ in (5). For two strict positive moment lists satisfying (4) strictly, the infimum of the right side of (5) over its polynomial prices is the supremum of $P/(2Z_m^2)$ over all positive real midpoint measures with those exact moments. The polynomial minimum is attained. Any strict negative upper bound has a rational polynomial certificate when the data are rational.
+
+Indeed, divide the moments and mixed objective of each unit real rank-one atom at $q$ by $1+q^{n+2}$. The nine resulting real coordinates extend continuously to $0$ and $+\infty$. Their four diagonal coordinates of orders zero and $n+2$ sum to one. Their convex hull is compact, and its cone is closed. A positive matrix measure gives a point in this cone by taking its trace as scalar measure and spectrally decomposing the positive matrix density. Conversely finite conic combinations give matrix atoms at the compactified energies. The sum of the four coordinates fixes the total normalized atom weight, so the maximum mixed objective at fixed data is attained.
+
+As a function of the eight diagonal coordinates this maximum, with $K$ frozen, is finite, concave and positively homogeneous. The strict scalar inequalities persist on an open neighborhood of the given coordinates. The two-atom construction after (4) realizes that entire neighborhood by diagonal measures. Thus the concave maximum has a supporting linear functional there. Homogeneity makes the supporting affine function linear and equal to the maximum at the given point. Its eight coefficients are precisely those of $A,B$. Domination on each real rank-one atom is equivalent to $A,B\ge0$, $16AB\ge K^2$ on the half-line. This proves attainment in the compact problem.
+
+To recover the exact prescribed moments with strictly positive finite $q$, move any endpoint atoms of a finite compact maximizer to $u$ and $1/u$, with $u\downarrow0$, preserving their normalized weights and directions. Write $d$ for the eight input coordinates and $d'$ for the eight perturbed ones. Choose $s\downarrow0$ with $\|d'-d\|/s\to0$. The vector $d+(1-s)(d-d')/s$ then satisfies (4) strictly in both planes. Give its diagonal realization weight $s$, and the moved measure weight $1-s$. Their combined vector is $d$ exactly. The correction has zero mixed objective and the moved objective tends to the optimum.
+
+For a strict upper bound at rational data, adding a sufficiently small positive rational multiple of $1+q^{n+2}$ to both price diagonals preserves the strict bound. After division by $1+q^{n+2}$ it gives a uniform positive eigenvalue margin. Each normalized monomial in (5) is at most one, so rational rounding of the coefficients preserves both strict inequalities. Reversing the magnetic source changes the sign of the mixed part at fixed diagonals. The same optimization bounds both ends.
+
+In the preceding two-energy example each scalar list saturates (4). The diagonal measures are concentrated at distinct points and positivity forces the mixed measure to vanish. The exact value is
+$$
+ \frac{P}{2Z_m^2}=b_+e_--b_-e_+=-\frac{13778434811534575}{5135673858195456}.
+$$
+Any price attaining this value would have $A(3/4)=B(4/3)=0$, forcing $K$ to vanish at both nodes. At each node $K=-13778434811534575/2567836929097728$. Thus the attainment assertion uses its interior hypothesis.
+
+## An open set of eight readings with a certified negative numerator
+
+Allow every diagonal coordinate of the same example to vary independently by at most $1/1024$. Each slope changes by at most $1/1024$. The change of $K(q)$ is bounded in absolute value by $(2/1024)(1+q^2+q^{12}+q^{14})$. Add $(1+q^2+q^{12}+q^{14})/2048$ to both original price diagonals. This compensates the change of the off-diagonal entry $-K/4$ throughout the half-line.
+
+The right side of (5) for these fixed enlarged prices is affine in each of the eight inputs separately. Its maximum over the closed box is its maximum over the 256 corners. The exact replay gives, for every physically realizable point of the box,
+$$
+ \frac{P}{2Z_m^2}\le-\frac{197322696728696209}{438244169232678912}<-\frac9{20}.
+$$
+The box contains interior data. Transfer a fraction $1/131072$ of each unit diagonal mass to the other node. Both lists then satisfy (4) strictly, and every coordinate changes by less than $1/1024$. This exhibits a stable sign from eight positive selfcorrelations. Locating the interacting Wilson diagonals still requires estimates on their original law.
+
+Human operator Li Botao. OpenAI Codex calculation. Distinct internal OpenAI Codex reviewer transfer_review checked the native expansion, the neighboring-clock bounds and the polynomial certificate. Internal OpenAI Codex reviewer scope_review checked the moment ordering and interval exclusions and supplied the two-atom sufficiency proof. Internal OpenAI Codex reviewer transfer_review checked the sharp upper bound, exact-moment recovery and the boundary nonattainment calculation.
 
 [issue]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/107
 [input]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/81d22100b304db9bef64497cbdbdd2245e2f81ef

@@ -50,6 +50,30 @@ def read(record, n, hot, expected_origin=0):
     return headers, rows
 
 
+def check_neighbor_moments(cold, hot, period, allowed_shift):
+    """Exclude every mixture even after eight independent coordinate shifts."""
+    n = period//3
+    clocks = ((1,-1),(1,1),(-1,1),(-1,-1))
+    for index in range(64):
+        weights = (Fraction(index,64), Fraction(index+1,64))
+        for plane in ("E","B"):
+            bounds = []
+            for spin,shift in clocks:
+                key = (-1,shift,spin,plane,plane)
+                values = [(1-w)*cold[key][end]+w*hot[key][end]
+                          for w in weights for end in (0,1)]
+                bounds.append((max(0,min(values)-allowed_shift),max(values)+allowed_shift))
+            if any(upper < 0 for _,upper in bounds):
+                break
+            first,second,third,last = bounds
+            if second[0]**n > first[1]**(n-2)*third[1]**2:
+                break
+            if third[0]**n > second[1]**2*last[1]**(n-2):
+                break
+        else:
+            raise AssertionError(f"unexcluded mixture at period {period}, bin {index}")
+
+
 def main():
     raw = Path(__file__).with_name("matched_seams.json.xz").read_bytes()
     assert hashlib.sha256(raw).hexdigest() == "6ee9fb84c389621bf20fb3102030c4c77d5c0b7adcd5c3080fbc86d42604ffe4"
@@ -58,11 +82,13 @@ def main():
     from math import ceil, floor
     magnetic = {(45,0):(-5124,-5111), (45,1):(-510343,-510331),
                 (48,0):(-56313,-56295), (48,1):(-56904,-56887)}
+    stored = {}
     count, flips = 0, 0
     for item in histories:
         n, hot = item["N"], item["hot"]
         header, thermal = read(item["thermal"],n,hot)
         other_header, all_ap = read(item["all_ap"],n,hot)
+        stored[n,hot] = thermal
         assert header == other_header
         if (n,hot) in magnetic:
             spin = -1 if n==45 else 1
@@ -76,6 +102,9 @@ def main():
         count += len(thermal)
         flips += opposite
         print(n, hot, len(thermal), opposite)
+    for n,numerator in ((36,17563),(45,12891),(48,56295)):
+        check_neighbor_moments(stored[n,0],stored[n,1],n,Fraction(numerator,10**12))
+    print("192 enlarged mixture intervals excluded by thermal moment constraints")
     assert (count,flips) == (288,100)
     print("288 separated real intervals; 100 opposite signs")
 
