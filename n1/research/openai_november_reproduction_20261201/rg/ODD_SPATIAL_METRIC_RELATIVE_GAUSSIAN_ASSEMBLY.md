@@ -1,0 +1,10 @@
+# Uniform spatial transfer margin and a relative Gaussian factor estimate
+
+The actual \(r=1\) spatial Wilson metric uses unitary adjoint covariant shifts \(S_i\). In canonical units
+\[
+ B=(4+m)I-\tfrac12\sum_{i=1}^3(S_i+S_i^\dagger)
+ =(1+m)I+\sum_i[I-\operatorname{Re}S_i].
+\]
+Therefore \((1+m)I\le B\le(7+m)I\) on every configuration and every lattice. At the heavy matched mass \(m=-1/2\) this is a \(1/2\) margin, or \(1/7\) after hopping normalization by \(4+m\). This bounds the spatial transfer metric, not the inverse full Dirac operator. A complex displacement of a single link changes \(B\) and the spatial pairing matrix by bounded rank and trace norm \(O(|\zeta|)\), with a small strip independent of volume. The [relative analytic estimate](ODD_FERMIONIC_COLLAR_POLYNOMIAL_AND_COHERENT_SCOPE.md) therefore applies to their individual inverses, square roots and determinant ratios, and to products of them with bounded one-particle matrices.
+
+The pairing factor can also be treated relatively when the original canonical form is a quadratic Gaussian. For a quadratic \(q(D)\) in bounded Clifford fields, rank-one SVD bounds its operator norm by \(C\|D\|_1\). Adjoint action of \(e^{tq(D)}\) on the Clifford generators is a bounded one-particle exponential for \(0\le t\le1\) if \(\|D\|\) is bounded uniformly. Suppose \(D_\zeta-D\) has trace norm \(O(|\zeta|)\). For \(F(t)=e^{tq(D_\zeta)}e^{-tq(D)}\), \(F'=F e^{tq(D)}(q(D_\zeta)-q(D))e^{-tq(D)}\); the conjugated quadratic stays \(O(|\zeta|)\) by the one-particle bound and trace norm ideal property. Thus \(\|F(1)\|\le e^{C|\zeta|}\) independently of volume; reversing the roles also controls the inverse relative product under the same assumptions. This replaces a naive global Fock bound. It applies to actual elementary metric and pairing factors after checking their canonical coefficient forms; moving the relative factors through other noncommuting Gaussians requires a bound on the transported one-particle maps. The original ordered AP slab, source-dependent contact normalization and the propagated odd denominator have not been assembled into a native spin-tail estimate.

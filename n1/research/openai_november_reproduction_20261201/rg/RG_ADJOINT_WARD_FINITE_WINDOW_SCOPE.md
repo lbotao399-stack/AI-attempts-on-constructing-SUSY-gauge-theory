@@ -1,0 +1,10 @@
+# What the adjoint-insertion error could certify at a finite mass window
+
+The [adjoint Ward insertion comparison](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/39da2c3def74384670280dabc00dacca40340db7/n1/research/openai_november_reproduction_20261201/majorana_elimination/adjoint_ward_insertions.md) retains thermal original units \(\mathcal P=N^2\beta^2P/Z^2\), \(\mathcal D=N\beta^2\widehat\delta/Z^2\); their ratio is \(N\) times the physical mass readout. Write primed quantities for by-adjoint replacements. If the stated joint absolute comparison is \(|\mathcal P-\mathcal P'|+|\mathcal D-\mathcal D'|\le\epsilon_N\), then for any fixed trial \(q\)
+\[
+ |(\mathcal P-q\mathcal D)-(\mathcal P'-q\mathcal D')|
+ \le\max(1,|q|)\epsilon_N.
+\]
+An adjoint denominator floor \(d>\epsilon_N\) and opposite endpoint signs of \(\mathcal P'\) at margin above \(\epsilon_N\) would certify the original finite-volume root by continuity at fixed bare coupling. If the adjoint ratio \(R'_{\rm th}=\mathcal P'/\mathcal D'\) has a local zero and slope \(\sigma>0\), its distance from the actual ratio on that window is at most \(\epsilon_N\max(1,|R'_{\rm th}|)/(d-\epsilon_N)\). In particular within \(|R'_{\rm th}|\le1\), a radius larger than \(\epsilon_N/((d-\epsilon_N)\sigma)\) suffices if the slope and bounds hold on both sides. This does not imply uniqueness without a derivative bound on the actual ratio.
+
+The donor's stated \(\beta^{-1/8}\) cap error and stronger shrinking-strip rate are asymptotic with unspecified finite constants. Even the prefactor \(\beta^{-1/8}\) alone is about \(0.718,0.712\) at \(N=36,48\). The clock-analytic Cauchy bound in that proof is not a complex mass estimate and cannot be converted into a mass derivative by differentiation. The stronger strip error cannot certify a fixed negative endpoint outside its domain. There are no full adjoint endpoint means or denominator floor of the needed size in the archived seed ratios. No finite native bracket supplied.
