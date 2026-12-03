@@ -1,0 +1,11 @@
+# One-pivot absolute Ward-mark tail on an aligned exterior
+
+Fix an exterior and let \(q\in S^3\) be an original active pivot, with Wilson weight \(e^{A v\cdot q}\) for \(v\) unit and \(A\ge0\). Keep the conditional signed Ward insertion \(F(q)\), including undivided complete cofactor copies and original contacts. It has fixed total quaternion degree at most \(d\) for this link. For instance the unmarked two-replica hopping part has degree at most 24 before multiplying the actual marked factors. Then for any \(\delta>0\),
+\[
+ \frac{\int_{v\cdot q\le1-\delta}|F(q)|e^{A v\cdot q}\,dq}
+      {\int |F(q)|e^{A v\cdot q}\,dq}
+ \le C_d (1+A)^{d+3/2}e^{-A\delta}.
+\]
+A zero conditional absolute mark contributes nothing. To prove the bound rotate to \(v=(1,0,0,0)\), write \(q=((1-|x|^2),2x)/(1+|x|^2)\), and let \(G=(1+|x|^2)^d F(q)\), polynomial of degree at most \(2d\). On the cube \(|x_i|\le r=[3(1+A)]^{-1/2}\), the gauge weight is at least \(e^{A-2}\), normalized Haar density at least \(1/(2\pi^2)\), and \((1+|x|^2)^d\le2^d\). Expand \(G(ry)\) in tensor Legendre polynomials. Orthogonality and \(|P_k|\le1\) on the cube bound each coefficient by \(\prod_i(2k_i+1)\int|G(ry)|dy/8\); globally \(|P_k(y)|\le(2\max(1,|y|))^k\). On dividing by \((1+|x|^2)^d\), the polynomial growth is bounded by \((2/r)^{2d}\), including the missing pole of the chart by continuity. This gives a conservative \(C_d=\pi^2 e^2 2^{3d-2}3^{d+3/2}\binom{2d+3}{3}(4d+1)^3\). The estimate is asymptotic in staple tilt and this constant is not a useful heavy-mass numerical certificate at the smallest periods.
+
+For \(k\) unit incident staples \(s_j\) in the orientation of the active link, \(A=\beta|\sum_j s_j|\) and \(\sum_j(1-s_j\cdot v)=k-A/\beta=:d_{\rm st}\). The chordal triangle inequality gives \(\sqrt{1-q\cdot s_j}\le\sqrt{1-q\cdot v}+\sqrt{d_{\rm st}}\). Thus on exterior class \(d_{\rm st}\le d_0<d_{\rm phys}\), any incident plaquette defect at least \(d_{\rm phys}\) enforces \(\delta\ge(\sqrt{d_{\rm phys}}-\sqrt{d_0})^2\). This identifies a native \(|F|\)-weighted bad fraction for those local defects after conditioning and union bounds. It does not estimate the total \(|F|\) mass of exterior class \(d_{\rm st}>d_0\); that is the remaining exterior obstruction in the [conditional sign test](WARD_ACTIVE_LINK_PRODUCT_TAYLOR_VARIANCE.md).
