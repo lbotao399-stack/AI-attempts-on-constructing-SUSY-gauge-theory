@@ -93,7 +93,28 @@ def variable_magnetic():
     assert mix1*s2-mix2*s1==2*(f*f*ax*ay-b*b*bx*by)
 
 
+def action_repair():
+    # Rational points on the two unit circles encode alpha and gamma exactly.
+    sa,ca = F(7,25),F(24,25)
+    sg,cg = F(20,101),F(99,101)
+    assert sa*sa+ca*ca==sg*sg+cg*cg==1
+    for n in (36,39,57,72):
+        t = n//3
+        before = [sa]*n
+        for j in (5,6,t+5):
+            before[j] = -sa
+        after = before.copy()
+        after[0],after[1] = sa*cg+ca*sg,sa*cg-ca*sg
+        assert 2*ca-(ca*cg-sa*sg)-(ca*cg+sa*sg)==2*ca*(1-cg)
+        x,y = ([v+values[j-1] for j,v in enumerate(values)] for values in (before,after))
+        for lag in (t-1,t,t+1):
+            change = sum(y[i]*y[(i+lag)%n]-x[i]*x[(i+lag)%n] for i in range(n))/n
+            assert change==16*sa**2*(cg-1)/n
+    print('Two-layer action repair and twelve separated autocorrelations passed.')
+
+
 if __name__=='__main__':
+    action_repair()
     columns()
     variable_magnetic()
     for n,repeats in ((36,1),(39,1),(60,2),(99,4),(120,5)):
