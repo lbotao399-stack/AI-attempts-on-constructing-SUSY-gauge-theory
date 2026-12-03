@@ -260,3 +260,5 @@ Two independently chosen masses in the running window have relative entropy in e
 Four original signed pressure evaluations recover the ordered additive Wilson mass coefficient from the cubic mass logarithm. The same coefficient controls three valence insertions on the running negative sea and a full third derivative at intermediate positive masses. [Derivation and exact checks](cubic_pressure_mass_shift.md)
 
 At Wilson mass $-1/2$, overlapping patch spectra localize the exceptional Majorana modes on every admitted period. Disjoint physical trials give source-sensitive counts and a lower tail under the absolute law. [Reduction with signed sources](heavy_patch_reduction.md) · [Disjoint cubes and marked laws](heavy_local_spectral_tail.md) · [Physical field certificates](heavy_patch_measurements.md)
+
+A common Neumann projection recovers the original Pfaffian orientation from positive mass down to $-1/2$, with at most $C(1+\sqrt{VE})$ active coordinates on a field of Wilson energy $E$. [Mass-dependent singular floor and signed rank tails](heavy_mass_pfaffian_orientation.md)
