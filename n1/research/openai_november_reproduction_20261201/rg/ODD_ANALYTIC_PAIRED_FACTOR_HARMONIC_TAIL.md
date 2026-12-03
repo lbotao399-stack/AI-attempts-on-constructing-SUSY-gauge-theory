@@ -1,0 +1,10 @@
+# Right-normalized analytic factors give a relative one-link spin tail
+
+Use the elementary [relative Gaussian assembly](ODD_SPATIAL_METRIC_RELATIVE_GAUSSIAN_ASSEMBLY.md) on a fixed link, freezing all spectator coordinates. Let \(F(U)=B_f(U)B_f(U_0)^{-1}\) be the relative **ordered actual** paired factor, with right normalization so \(B_f(U_0)\) can act on the incoming columns before spin decomposition. If all transported relative factors give uniform holomorphic norm bounds in a fixed complex tube around \(SU(2)\), and \(\|F^{-1}\|\) is uniformly bounded on the compact real group, one gets an exponential far-spin tail in the actual link Hilbert norm. This implication does not require the factors to commute.
+
+For example analytic Cauchy bounds along invariant fields give \(\|\Delta^kF\|_\infty\le C C_0^k(2k)!\): use \(2k\) successive complex group displacements of size \(c/k\) in a uniform tube, apply Cauchy to their product and absorb the \(3^k\) Laplacian sum and \((2k)^{2k}/(2k)!\) in \(C_0^k\). In Peter–Weyl, integration by parts and the character projector give \(\|(P_j F)\|_\infty\le C (2j+1)^2[j(j+1)]^{-k} C_0^k(2k)!\). Take \(k\) proportional to \(j\) with sufficiently small coefficient; summing over \(j>L\) gives \(C'e^{-c'L}\). Multiplication by the remaining band \(j\le L\) shifts spin by at most \(L\). Thus for incoming \(X\) with spin at most \(J\), \(B_f(U_0)X\) is also low spin and
+\[
+ \|P_{>J+L} B_f X\|_{\mathrm{HS},L^2(U,\mathrm{ext})}
+ \le C''e^{-c'L}\,\|B_f X\|_{\mathrm{HS},L^2(U,\mathrm{ext})}.
+\]
+The comparison uses the pointwise lower bound from \(F^{-1}\) before integrating spectators and keeps the unequal native AP columns in \(X\). It is a pre-collar output estimate for one assembled slab, not a bound on spin of the incoming fully propagated state. To apply it, one must check the holomorphic relative products of the original ordered factors, including conjugation by preceding Gaussians and source readouts; a separate holomorphic norm assumption on each unnormalized Fock factor is unnecessary and generally not volume uniform. That actual factor assembly is not verified here.

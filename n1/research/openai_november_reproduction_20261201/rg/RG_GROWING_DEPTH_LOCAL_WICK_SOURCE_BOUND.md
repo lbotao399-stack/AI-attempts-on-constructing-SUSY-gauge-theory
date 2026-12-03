@@ -1,0 +1,18 @@
+# Read the Wick-matched local quartic on a longer parent directly on the fine history
+
+Retain two parallel parent paths, with one two-star child pair as in the [Wick-matched quartic estimate](RG_WICK_MATCHED_TWO_STAR_QUARTIC_CONTRACTION.md) and \(m-1\) other isolated longitudinal layers (\(m=3^{r-1}\)). Freeze the rest. Require no winding or other adjacency in the chosen chain. The pure conditional gauge law factors by separate longitudinal layers. For exact center products \(C_j\), use the ordered relation
+\[
+ (C_1\cdots C_m)^{-1}\prod_{j=1}^m(C_j U_j)
+ =\prod_{j=1}^m \operatorname{Ad}_{(C_{j+1}\cdots C_m)^{-1}}U_j .
+\]
+These rotations are exterior-measurable and preserve the covariance comparison in the tangent spaces. Normalize the parent imaginary quaternion by \(\sqrt{\beta/m}\). The corresponding Gaussian is the true rotated normalized sum of child tangent increments, not a sequence of independently invented second-shell noises.
+
+Let \(\delta=(\log\beta/\beta)^{1/4}\) and restrict to good exteriors: the target star is within \(\delta\) of its aligned chart, and all other pivots have \(\kappa_j\ge c\beta\). The positive-sea input is the local plaquette expectation \(O(\log\beta/\beta)\) and the uniform conditional Pfaffian tilt bounds on the original positive-mass comparison domain. A union bound gives ambient bad-chart probability \(O(m\log\beta/\beta+\log\beta/(\beta\delta^2))\). On the good charts the isolated child tangent variances lie in \([1/6,C]\); exact equality is unnecessary. The maximal Gaussian canonical-correlation square of the two-star pair with the parent is at most \(C/m\), since all remaining tangent covariance is bounded below cumulatively in the same rotated chart. Consequently the Wick fourth-chaos reading against any bounded-Lipschitz parent tester is \(O(m^{-2})\) by Cauchy and Gaussian conditional contraction.
+
+Here are the finite-\(\beta\) terms needed in that comparison. The fixed star's polynomial-weighted Laplace error is \(O(\delta+\beta^{-1/2})\) in the aligned chart. The actual positive-sea product comparison has square-root \(\chi^2=O(\sqrt{m/\beta})\), using the local log-Pfaffian tilt bound; this is applied to the original test times the Wick polynomial by Cauchy, not to an unbounded mark by TV. Under the pure reference, isolated pivot Gaussian replacements cost \(O(m/\beta)\) with the fixed star moment left intact. To control the canonical quaternion product, expand each centered increment about its scalar mean under the independent normalized pure factors. Distinct nonconstant subsets of centered factors are \(L^2\)-orthogonal by conditioning on a link in their symmetric difference, irrespective of product order. Their moment bounds give \(O((m/\beta)^2)\) total squared size of terms of order at least two when \(m=o(\beta)\). The fixed star is handled as one vector block, or conditioned first with its bounded polynomial moments. The first-order scalar mean normalization and product error in the scaled imaginary quaternion then cost \(O(\sqrt{m/\beta})\) for bounded-Lipschitz tests, with the fixed-star Wick weight by Cauchy.
+
+The resulting localized contribution of the physical quartic coefficient of size \(1/\beta\) is bounded in these tests by
+\[
+ \frac{C}{\beta}\left[m^{-2}+\sqrt{m/\beta}+m/\beta+\delta+\beta^{-1/2}\right].
+\]
+This is a good-exterior estimate in the actual chart and is useful for \(m=o(\beta/\log\beta)\), so only a limited growing-depth range at \(\beta=4\log N\). For geometric \(m\), the \(\sqrt{m/\beta}\) terms sum at the largest-depth scale. The estimate cannot pay an unbounded bad-chart contribution by its probability alone and gives neither all-depth contraction nor the original negative-mass signed Ward readout.
