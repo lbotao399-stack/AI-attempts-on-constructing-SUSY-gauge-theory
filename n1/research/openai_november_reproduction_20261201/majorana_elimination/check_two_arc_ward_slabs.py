@@ -61,7 +61,27 @@ def check_ring(operator):
     return original
 
 
+def check_electric_projection():
+    """The mixing sink is electric. Each extra electric leaf has two temporal links."""
+    for pattern in range(1,16):
+        temporal_edges = sum(3 << (2*i) for i in range(4) if pattern & (1 << i))
+        character = [(-1)**((signs & temporal_edges).bit_count()) for signs in range(256)]
+        values = character.copy()
+        # Use 4(L-j I) so every coefficient in the flip replay is an integer.
+        for shift in (1,2,3):
+            values = [(8-4*shift)*value - sum(values[signs ^ (1 << e)] for e in range(8))
+                      for signs,value in enumerate(values)]
+        expected = 6*4**3 if pattern==15 else 0
+        assert all(v==expected*f for v,f in zip(values,character,strict=True))
+    plus,minus,dplus,dminus = sp.symbols('plus minus dplus dminus')
+    mass = sp.Matrix([plus-minus,plus+minus])
+    mixing = sp.Matrix([dplus+dminus,dplus-dminus])
+    assert (sp.det(mass.row_join(mixing))+2*(plus*dminus+minus*dplus)).expand()==0
+
+
 if __name__ == "__main__":
+    check_electric_projection()
+    print("15 leaf patterns on 256 center assignments and the projected spin determinant checked.")
     zero, one = ring(0).det(), ring(1).det()
     assert one != zero
     singular = ring(-zero/(one-zero))
