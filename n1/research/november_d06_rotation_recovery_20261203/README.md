@@ -47,3 +47,7 @@ On the actual Ward-tuned mass, coupling and source-mixing history, one sufficien
 ## Native follow-up: fixed-degree multipoint angular sector
 
 On the same restricted signed mass window, arbitrary fixed scalar mass-source arity has superalgebraically small rotation defect for simultaneous SO(4)-invariant compact weights times relative polynomials of degree <=3. The rank-four residual has one extra proper-hypercubic tensor, with at most binomial(k+2,4) label moments. This does not establish unrestricted angular estimates or the interacting Ward trajectory. [Proof](multipoint_harmonic.md) · [Native independent review and replay](multipoint_review.md).
+
+### Native strict-subpole continuation
+
+[Bounded bare scalar source estimate](subpole_bare_scalar_angles.md): under the original strict-subpole logarithmic running the complete fixed-arity bare scalar kernel converges weakly to a deterministic constant kernel with arbitrary angular defect O(B0 beta^(-1/16)); no engineering a^-3 price. [Four-normal local contact](subpole_average_contact.md): the original thermal averaged intrinsic mass Hessian excess admits an isotropic local expansion with O(a²) rotation defect under the same strict-subpole input, but not its cyclic covariance. Both retained original signed normalization and were independently reviewed; [16 Lean declarations and exact check receipts](subpole_rotation_review.md). No D06 credit or tuned-trajectory result.
