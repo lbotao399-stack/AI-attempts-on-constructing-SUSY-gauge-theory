@@ -1,0 +1,8 @@
+'ThermalTimeTube.cyclic_gap_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThermalTimeTube.gap_guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThermalTimeTube.wrap_guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThermalTimeTube.holder_exponents_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThermalTimeTube.normalized_log_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThermalTimeTube.tail_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThermalTimeTube.rounding_guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThermalTimeTube.ap_cross_cancel' depends on axioms: [propext, Quot.sound]

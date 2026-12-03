@@ -1,0 +1,1 @@
+PASS 600 complex trace, 2400 exact spectral tails, 600 cyclic, 600 AP/Koszul, 600 gap guards, 500 Fourier costs
