@@ -94,3 +94,39 @@ e5ff62aaa15620dc9c3cfbae6d0511031bf9db497c515f2062d9d1086e3d295a  verify_mixed_c
 aaeadf4d039f111ac0cb39a9fe66d698fbf1bdbe14508b3b36136c4b58c50fce  verify_weak_field.py
 7f4694bcda0ccb0da94d4121135cff21c869f81f7a8b705d1a2b3ea6fe253575  weak_field_comparison.md
 ~~~
+
+## Additional independent review of collision prescriptions
+
+For a pair with total engineering dimension $\sigma$, I checked the uniform small-distance version of the true signed/free kernel comparison at all nonzero relative grid displacements. With relative Taylor order $k$ the kernel error times the residual test is $O(a^2 r^{k-1-\sigma})$. The Hessian of the continuum integrand obeys the same bound without $a^2$. The four relative dimensions give $a^2\int_a^1 r^{k+2-\sigma}dr$. The innermost cells cost $O(a^{k+5-\sigma})$, and subtracting order zero or higher kills the true lattice atom exactly. With no subtraction that atom costs $O(a^{4-\sigma})$ in the integrable range. Thus the three orders in (D5) are $O(a)$, $O(a^2(1+|\log a|))$ and $O(a^2)$. The two extra Taylor orders in (D6) have convergent continuum moments. Restoring those moments leaves the power-counting continuum extension while keeping the improved $O(a^2)$ finite error. The coefficients are actual signed relative moments and their restored differences tend to zero in the stated range. Radial cutoff and complete tensor jets commute with Spin(4). The signed quadrature bound is a uniform finite-order test seminorm, sufficient also for the centered angular generator. The ordered-anchor convention and optional graded exchange average are well-defined. A tensor Lagrange stencil with $2Q\ge k+\sigma+3$ costs $O(a^{\sigma+4})$ per test derivative before multiplication by the crude $O(a^{-\sigma})$ moment bound.
+
+For arbitrary fixed arity, put $d=\min_P d_P$ and $J=\binom s2$. I recovered $d/\sqrt J\le\delta\le d$, positive partition denominator, and $D^j w_P=O(d^{-j})$ for $j\le2$ even at ties off the collision set. Each active midpoint is at most $2\sqrt J d$ away. Leibniz' rule for the moving-anchor Taylor remainder provides $D^j\mathcal R_Mf=O(d^{M+1-j})$. The continuum integrand extended by zero consequently has a continuous Hessian through every stratum, bounded near it by $C d^{M-1-\sigma}$ with an exponent at least one. Both integrands vanish exactly on colliding samples. Their difference is $O(a^2)$ pointwise on the remainder of the fixed compact envelope, and the symmetric cubes in the original $4s$ coordinates cost $O(a^2)$ as well. The prescription is equivariant under rotation, simultaneous translation and graded relabeling. Its complete test orbit including differentiated tests uses the **same** signed functional and calibration. The finite correction is a sum over jets at pair midpoints on the union of collision strata and also the raw terms exactly on that union. The optional sample-only implementation with $P_*\ge M+\lceil\sigma\rceil+2$ changes it by $O(a^3)$ using the full raw bound $O(a^{-\sigma})$; its finite contact support becomes an $O(a)$ tube. These operations can depend on all spectators. They establish the stated distributional extension separately for each fixed roster with graded covariance. They leave compatibility with local source differentiation, factorization, Ward contact identities and the interacting calibration open.
+
+I replayed the sampled two-slot and overlapping-diagonal calculations, including the signed finite (D3) array, all three dyadic rates, six permutations of the equidistant triple, a simultaneous double collision and half-grid derivatives. The native nonflat angular fixture checked 324 exact link tangents, 972 exclusions of the differentiated edge and the quadratic identities on 944,784 entries each in characteristic 65,537. Four public declarations in `ContactRestoration.lean` compiled under Lean 4.19.0 at trust zero; their sole foundation principles were `propext` and `Quot.sound`. The formal statements establish finite signed linear subtraction/restoration identities. The analytic and physical estimates use the written mathematical arguments.
+
+I checked the status of the separate commensurate result in the revised overview against its imported file. Its one-generator input bounds the same normalized functional on the complete orbit of all requisite tests, including the differentiated tests, with the lifted spin chart and its guard. The group spectral gap produces an all-angle bound under those hypotheses. The mathematical review of the full imported subtree is separately attributed and hash-bound in [the commensurate review](commensurate_review.md).
+
+**PASS for the bounded scientific work at `c55f809ff334d95e7ad0b5f737bd15b1fa1ddc76` to update existing PR #303.** This is an internal AI review under human operator Renko6626. It approves presentation of the stated research results with their qualifications. The frozen D06 milestone remains open at 0/1.
+
+I verified a clean archive of this exact commit. From the packet directory I ran the following commands in that archive. All exited zero.
+
+~~~sh
+python3 -I -B verify_native_angular.py
+python3 -I -B verify_two_slot.py
+python3 -I -B verify_multi_slot.py
+lean -t0 -DwarningAsError=true ContactRestoration.lean
+~~~
+
+I also ran the five Python checks and the three Lean 4.19.0 `-t0 -DwarningAsError=true` invocations from [the commensurate validation record](commensurate/validation.md) in the clean archive. All passed. The imported directory at the reviewed commit and at `ca416eae4609494df8ff25e62a18e8f9a54c5120` has the identical Git tree `a1058461b4dfadf3835497b12d32e18063a4b771`. The final archive's research index check reported 96 directories. The tracked patch passed `git diff --check`.
+
+Additional SHA-256 digests bind the substantive additions and revised public overview at the reviewed commit. The preceding hashes refer to the earlier continuation checkpoint.
+
+~~~text
+05f303f7c142bcd6d029584642ded47adae56f4066e371545a19601112a6b617  ContactRestoration.lean
+954aedc33fc3fa08c9aa0c79bdcb301c8084403efc5ba7e14f6dce5ae46e09e7  commensurate_review.md
+3f41feeac7648d94520fd6a845341dc34ca0acb6d7618de951a41a357e38928b  multi_slot_extension.md
+52a079e14029120e766a5b4ff143ce8faf97abe8c2782dde695a3bffcd3c61eb  separated_rotation.md
+db87c27ba12a8805d45ce207aa5bbfa2ee0cb6bf2f25472cba25dec847952c99  two_slot_extension.md
+f8be2b394701c646cebc896886a4c5ec8f935de19aaf374687d6dad0cd178088  verify_multi_slot.py
+c926270bef68bd482acbc1812e9688f9e0c76a93d76810f021c6b9e6b8dbf5c5  verify_native_angular.py
+62688033b10e0aeccb7c6066d9e2d59ca4490475bbba656cb3d643b79eeb9ba8  verify_two_slot.py
+~~~
