@@ -91,8 +91,41 @@ def check(period):
     print(period, optimum, low, high, 'magnetic-rich probability', probability)
 
 
+def check_first_period():
+    period = 36
+    profiles = [(5, 10, range(1, 9)), (3, 9, [*range(8), 24]),
+                (5, 9, [*range(8), 34]), (3, 9, [*range(8), 19]),
+                (3, 10, [*range(2, 9), 10]), (3, 9, [*range(7), 33, 34])]
+    lags = {('B','B'): range(11,14), ('B','E'): range(10,14),
+            ('E','B'): range(11,15), ('E','E'): range(10,15)}
+    correlations = {(left,right,d): Fraction(0) for (left,right), gaps in lags.items() for d in gaps}
+    x = np.indices((period,)*3)
+    spatial = [(sum(x[:i+1]) % 2).astype(bool) for i in range(3)]
+    checkerboard = (sum(x) % 2).astype(bool)
+    for i, j in combinations(range(3), 2):
+        assert (spatial[i] ^ np.roll(spatial[j],-1,i) ^ np.roll(spatial[i],-1,j) ^ spatial[j]).all()
+    for i in range(3):
+        assert 2*int(spatial[i].sum()) == period**3
+        assert (checkerboard ^ np.roll(checkerboard,-1,i)).all()
+    for weight, length, negative in profiles:
+        transitions = {length-1, period-1}
+        b = [1-2*(h < length) for h in range(period)]
+        e = [0 if h in transitions else 1-2*(h in negative) for h in range(period)]
+        assert not transitions.intersection(negative) and length+len(negative)+1 == 19
+        values = {'B': b, 'E': e}
+        for (left,right,d) in correlations:
+            # At distinct transition times the temporal checkerboards are independent.
+            assert d % period
+            total = sum(v*values[right][(h+d)%period] for h,v in enumerate(values[left]))
+            correlations[left,right,d] += Fraction(weight*total,22*period)
+    assert sum(p[0] for p in profiles) == 22
+    assert len(correlations) == 16 and set(correlations.values()) == {-Fraction(4,99)}
+    print(period, 57*period**3, 'flips; all sixteen pair means', -Fraction(4,99))
+
+
 if __name__ == '__main__':
     if not __debug__:
         raise RuntimeError('Enable certificate assertions')
+    check_first_period()
     for n in (39, 42, 45, 48, 51, 54):
         check(n)

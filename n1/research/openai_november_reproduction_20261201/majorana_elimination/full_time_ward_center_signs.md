@@ -45,6 +45,21 @@ Mix the two masks to obtain expected magnetic and electric counts $Q_*/2$ each. 
 
 More generally a random mask gives the action factor $\mathbb E[e^{2sQ}]/a$. Put $d(q)=2q/(3V)-1$. Necessity gave $a\le\mathbb E d(Q)$. For even $q$ with $d(q)>0$ the ratio $e^{2sq}/d(q)$ increases with $q$ at both stiffnesses, since its consecutive ratio is at least $e^{4s}/5>1$. For $d(q)\le0$ one has $e^{2sq}\ge R d(q)$ as well. Averaging proves $\mathbb E[e^{2sQ}]/a\ge R$. The sharpness concerns common reversal of all leaf characters with the universal Wilson action cost $2Q$.
 
+## Period 36
+
+At the first admitted period the following six temporal profiles give (1) with $R=(99/4)e^{38sL}$. On the first $l$ slices use spatial links $(-1)^{x_1+\cdots+x_i}$ in direction $i$, and use positive spatial links on the remaining slices. The magnetic sign $b_h$ at base time $h$ is $-1$ on those $l$ slices and $+1$ elsewhere. At each of the transition times $l-1,35$ choose the temporal links independently between the identity and $(-1)^{x_1+x_2+x_3}$ with probability one half. Every temporal face there has mean sign $e_h=0$, and exactly half flip per spatial orientation on every realization. At the other times use the temporal checkerboard on the listed set and the identity elsewhere, giving $e_h=-1$ on that set and $+1$ elsewhere.
+
+| Weight in units of $1/22$ | $l$ | Negative electric layers away from the transitions |
+|---:|---:|---|
+| 5 | 10 | $1,\ldots,8$ |
+| 3 | 9 | $0,\ldots,7,24$ |
+| 5 | 9 | $0,\ldots,7,34$ |
+| 3 | 9 | $0,\ldots,7,19$ |
+| 3 | 10 | $2,\ldots,8,10$ |
+| 3 | 9 | $0,\ldots,6,33,34$ |
+
+Each mask flips $19L=2659392$ faces. Uniform time translation turns each pair multiplier into its cyclic correlation. In source–sink order the base-time differences are $11,12,13$ for magnetic–magnetic, $10,\ldots,13$ for magnetic–electric, $11,\ldots,14$ for electric–magnetic and $10,\ldots,14$ for electric–electric. At distinct transition times the choices above are independent. The [exact replay](check_full_time_ward_center_signs.py) sums the cyclic products of $b_h,e_h$ with the six weights and gives $-4/99$ for every one of these sixteen entries. The resulting bound uses the original full-time kernel at this period. Optimality at $N=36$ is open.
+
 ## Separated source times
 
 For a normalized set of $k$ source-time weights, suppose distinct selected sheets are nonadjacent and no ordered pair of selected times differs by $t-2$ through $t+2$ modulo $N$. Use the same support for both histories with independently averaged origins. Every source leaf sees exactly its own [spatial sheet mask](spatial_probe_ward_center_signs.md), and every sink is untouched. Uniformly translating the complete support independently in each history gives the full temporal average. Convexity of absolute value and translation invariance of the original measure therefore bound the absolute integral for this sparse support below by the full one. Translating the antiperiodic cut is a fermion change of variables; the source and sink transform with the propagator. The cofactor bound of the same pressure theorem gives the upper bound for each support.
