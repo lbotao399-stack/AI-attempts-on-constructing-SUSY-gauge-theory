@@ -1,0 +1,9 @@
+# Spin selection in the native odd endpoint correction
+
+Take the original onsite color-singlet odd involution \(O_x=i c_{1x}(s)c_{2x}(s)c_{3x}(s)\) with a unit spin vector \(s\) and the normalized real Majoranas. Let \(x\ne y\) and let a quadratic term of an ordered local generator be \(q\) proportional to \(c_{a x}(u)c_{b y}(v)\) with its native adjoint transporter coefficient. Split \(u=(s\cdot u)s+u_\perp\). The \(u_\perp\) local Majorana and the other-site Majorana each anticommute with the blade, so their product commutes. The parallel local Majorana commutes and the other endpoint anticommutes. Hence
+\[
+ [q,O_x]=2(s\cdot u)\,q_{u=s}O_x .
+\]
+Apply this linearly to the spin rows of the actual Wilson hop, with the adjoint color rotations unchanged. At the other endpoint use the corresponding local spin projection. Both the original odd vector and the corrected one obey Gauss invariance; their overlap is gauge invariant, not forbidden by color or parity.
+
+At an infinitesimal ordered endpoint factor \(e^{h q}\) abutting \(K\), the derivative of the true spatial–electric norm involves \(q^\dagger K+Kq\), with all earlier/later factors retained in the physical trial. In the convention where the other factors are absorbed into a trial commuting with the move of \(O_x\), the odd/even derivative difference reads \(O_x(q^\dagger K+Kq)O_x-(q^\dagger K+Kq)\) in that trial. For anti-Hermitian \(q\), this is the difference of weighted commutators with \(K\), which vanishes when \(q\) commutes with \(K\) but not by parity alone. A Hermitian generator gives the anticommutator instead. This identifies the spin-projected native insertion of the [full slab comparison](ODD_FULL_SLAB_EVEN_TO_ODD_COMPARISON.md); no signed overlap bound at the critical clock follows without its evaluation.
