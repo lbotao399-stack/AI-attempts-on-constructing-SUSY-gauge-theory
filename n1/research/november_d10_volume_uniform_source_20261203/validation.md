@@ -77,3 +77,23 @@ git diff --check
 ```
 
 The scope of the scientific packet is the Issue #301 directory and its generated index entry. No score, coordination registry or other owner's research files are part of the change.
+
+## Reference-period results
+
+The scripts below run from this directory. The first checks the flat symbols against finite free-Fock readings. The second checks the signed good/bad decomposition, including exact negative-vacuum examples, the noncommuting resolvent identity and the SU(2) quaternion rounding used on the good gauge event.
+
+```sh
+python3 -I -B verify_reference_flat.py
+python3 -I -B verify_reference_window.py
+```
+
+The local two-sided inverse proof contains an additional reproducible isolated Python block with 24 displaced AP traces, three homogeneous excesses and 16 residual identities. The operator subtraction and temporal comparison each specify their exact example data. [Parametrix check](reference_locality.md) · [Operator check](reference_contact.md) · [Thermal check](reference_temporal.md)
+
+From the pinned Mathlib checkout with Lean 4.36.0, run the following with `packet` set to the absolute path of this research directory.
+
+```sh
+lake env lean -DwarningAsError=true --stdin < "$packet/ReferenceWindow.lean"
+lake env lean -DwarningAsError=true --stdin < "$packet/ReferenceParametrix.lean"
+```
+
+The seven ReferenceWindow declarations and two ReferenceParametrix declarations compiled strictly. All axiom outputs were subsets of the three standard axioms, with only `propext` needed for the noncommuting inverse identity. ReferenceWindow also passed the contributor's kernel replay. These are formal proofs of the stated algebraic assembly and norm steps. Their scientific application uses the analytic gauge, source and Fourier estimates in this directory. [Independent verification](reference_review.md)
