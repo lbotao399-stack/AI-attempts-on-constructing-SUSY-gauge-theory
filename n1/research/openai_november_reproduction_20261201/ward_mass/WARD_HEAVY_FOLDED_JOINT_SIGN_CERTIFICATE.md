@@ -1,0 +1,32 @@
+# Folded heavy Ward joint sign criterion and orientation obstruction
+
+Input: draft PR #268, heavy m=-1/2, t=N/3, beta=4 log N. All statements below refer to the original real two-source transfer form and its AP coherent reversal, except the explicitly labeled abstract comparators. No samples or inequalities verifying the supplier on the interacting heavy law are claimed.
+
+## Exact signs from the original tau contractions
+
+Use [Original two-spin algebra](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/375d6163f41b28920b69e719b300b5aaa38eb3a5/n1/research/cliff40_20261126/15/b08_center_ward_20261128/physical_period/positive_mass_spin_order.md). Its algebra uses the original normalized source and remains independent of the mass inside a transfer realization. Define the central physical full norms p_s=(c_2+s c_1)/2, the unmixed diagonal difference Delta_s=G_{s,EE}-G_{s,BB}, and u_s=partial(p_s+Delta_s) where partial denotes the original centered Ward derivative. Since p_s+Delta_s is twice the real E--full entry, u_s=tau_1+s tau_2, with the two factors fixed by the spin projection and polarization. Use s_1+2tau_1=partial c_2, s_2+2tau_2=partial c_1. Then
+- P/Z_N^2=s_2 tau_1-s_1 tau_2=(partial c_1)tau_1-(partial c_2)tau_2=(partial p_+)u_--(partial p_-)u_+=(partial p_+)partial Delta_--(partial p_-)partial Delta_+.
+- delta_hat/Z_N^2=c_1 tau_2-c_2 tau_1=-p_- u_+-p_+ u_-.
+
+Thus q_s=-partial p_s and D_s=-s partial Delta_s obey P/Z_N^2=-q_+ D_--q_-D_+ and delta_hat/Z_N^2=p_-(q_++D_+)+p_+(q_--D_-). Coherent reversal exchanges both the spin and the sign of the time derivative. With the folded convention of [the first-moment contrast](WARD_HEAVY_SIGNED_CROSS_CONTRAST.md), set F_{sY}=(I_s^Y+J_s^Y)/2 and R_{sY}=(I_s^Y-J_s^Y)/2, i.e. dominant and reverse weights with the centered sinh omega already included. Then -partial G_{s,YY}=F_{sY}-R_{-s,Y}. The real 2x2 integrated matrices F_s and R_s are positive because their folded weights are positive before integration on the native transfer-state pairs. All these readings retain the original vacuum and spatial normalization.
+
+## A phase-independent sufficient test for both signs
+
+Take the dominant source for spin + to be E and for spin - to be B. Set A_s=F_{s,dom}>0. Suppose simultaneously in each spin
+F_{s,wrong} <= eps^2 A_s, and R_{-s,E}+R_{-s,B} <= rho A_s,
+with 0<=eps<1. This uses exactly the eight existing folded diagonal moments. Write F_{s,chi},R_{s,chi} for the quadratic forms of the complete current (1,1). Gram Cauchy gives F_{s,chi}>=(1-eps)^2 A_s and R_{-s,chi}<=2rho A_s. The reverse contribution to D_s has magnitude at most rho A_s. Hence
+q_s>=[(1-eps)^2-2rho]A_s,
+D_s>=[1-eps^2-rho]A_s.
+Strict positivity of the two brackets proves P<0 with explicit margin 2 A_+ A_- times their product.
+
+For the orientation, q_s+D_s uses twice its own dominant forward diagonal plus twice its forward real cross; q_s-D_s uses the wrong forward diagonal plus the same cross. The lower bounds for these forward pieces are (2-2eps)A_s and -2eps A_s, respectively. The potentially adverse reverse piece for either combination is Tr(H R_{-s}), with H=[[2,1],[1,0]] or its simultaneous source swap. Since H <= (1+sqrt(2)) I and R is positive, the maximal cost is (1+sqrt(2))rho A_s. Therefore the native central norm ratio p_+ A_-/(p_- A_+) need only satisfy
+[2eps+(1+sqrt(2))rho] (p_+A_-)/(p_-A_+) < 2-2eps-(1+sqrt(2))rho.
+Together with the two bracket tests, this certifies both target signs. For example eps=1/8, rho=1/16, and central ratio <=3 give all strict signs using 1+sqrt(2)<=5/2. This permits electric and magnetic forward amplitudes to be arbitrarily imbalanced, as long as the respective central-to-derivative relative ratios match. It does not require separate full mixed slopes. The actual cutoff-uniform interacting diagonal leakage and central-to-slope conditions remain to be supplied.
+
+## Why even the exact centered matrices cannot determine orientation
+
+Positive folded transfer comparator, not claimed to come from the Wilson measure. Choose one common nonzero-gap pair energy omega with tanh[(N/2-t)omega]=99/100. The ratio of the reverse to forward weight is r=1/199. At fixed omega normalize the F Gram matrices using forward source amplitudes (E,B)=(1,0) at spin + and sqrt(20)(-1/8,1) at spin -. Coherent reversal fixes R_s=r F_s and swaps spin in the clock. Put U=F_{-,chi}=245/16, d=70/16. Then q_+=1-rU, q_-=U-r, D_+=1+r(315/16), D_-=315/16+r, all strictly positive. Also q_++D_+=2+rd and q_--D_-=-d-2r. The central norms are p_+=(1+rU)/sinh(omega) and p_-=(U+r)/sinh(omega). Direct substitution gives
+sinh(omega) delta_hat/Z_N^2=(1-r^2)(2U-d)=(1-r^2)105/4 >0.
+Add a coherent zero-gap E-only transition with equal contributions L/sinh(omega) to both p_s. It is invisible in the centered derivative of every entry, and in all eight folded diagonal moments. It adds -L(19/8)(1-r) to this normalized determinant. For L=12 the new value is strictly negative, while P is unchanged and strictly negative. The two tests have the same transition-state list and partition by putting zero source amplitude at the extra states in the baseline. A finite positive transfer can realize each folded atom by an even/odd pair of transfer eigenvalues and assigned gauge-neutral matrix elements with their coherent adjoints.
+
+Absence of exact zero-gap transitions does not resolve this information gap. First pad both models with arbitrarily small fixed positive-definite I-Gram weights at two distinct z values z1<z2 in (0,1) in each spin. All signs persist by continuity. Replace the extra zero-gap contribution by a small omega'>0 E-only equal-spin contribution, tuned so that it adds the same L/sinh(omega) to each central p before corrections. Its I matrix S in each spin is O(omega') and its J matrix is z0 S with z0 approaching zero. Subtract ((z2-z0)/(z2-z1)) S from the padding at z1 and ((z0-z1)/(z2-z1)) S from padding at z2. These perturbations preserve positive definiteness for small omega', and their I and J sums cancel precisely the newly added ones, including the off-diagonal data. Their central contributions tend to zero since the padding gaps are fixed and nonzero. The strict opposite orientations persist. This comparator shows why separate native measurements of p_s, or actual dynamical constraints relating p_s to derivatives, are necessary to certify determinant orientation by these inputs.
