@@ -27,6 +27,8 @@ $$
 $$
 For the lift error, each entry has two spin columns, sink and source norms at most six after the spatial normalization, and inverse norm at most 105. Twice the resulting bound times the [probability of a center defect](rhmc_ward_continued_fields.md#computations) bounds the change of the mean. The physical square is nonnegative for every temporal origin. Hence **every choice of the eight field weights** at these four origins misses a physical ordered entry by at least $10446/10^{12}$. The [six-coordinate calibration](ward_thermal_weight_floor.md) uses all 36 origins. Its positive projected moment representation does not supply the ordered matrices for the four-origin measurement.
 
+For chain 3 at origin 27 the [nine-mass interpolation](ward_mass_planes.md) gives the signatures at all three clocks throughout the bare cap.
+
 ## Period 42
 
 Give chain 3 probability $h$ and chain 0 probability $1-h$. At each field average over all 42 source origins and integrate all fundamental lifts with their Wilson weights. The four earlier origins and the two source-field digests come from the [matched-field archive](rhmc_ward_continued_fields.md). The [sixteen completed jobs](ward_complete_origins42.json.xz) supply the missing 38 origins on each field. The [exact replay](check_ward_complete_origins.py) checks both field hashes, all solver intervals, job identities and the center-error bounds.

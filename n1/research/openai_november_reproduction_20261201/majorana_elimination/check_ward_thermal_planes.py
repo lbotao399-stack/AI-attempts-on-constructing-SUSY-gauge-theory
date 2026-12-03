@@ -11,7 +11,7 @@ here = Path(__file__).resolve().parent
 sys.path.insert(0,str(here))
 from check_heavy_ward_reflection import box, intersects, readings
 from check_rhmc_ward_continued_fields import certified, read_receipt
-from check_rhmc_ward_first_batches import mean
+from check_rhmc_ward_first_batches import mean, read_rows
 from check_ward_neighbor_squares import square_coefficients, upper_endpoint
 
 
@@ -19,21 +19,34 @@ def load(path):
     return json.loads(lzma.decompress((here/path).read_bytes()))
 
 
-def read_planes(field, origin, ref):
-    direct = certified(field,origin,36,-1)
-    assert all(intersects(first,second) for line,other in zip(direct,ref,strict=True)
-               for first,second in zip(line,other,strict=True))
+def read_planes(field, origin, ref=None, mass=Fraction(-1,2592)):
+    if mass == Fraction(-1,2592):
+        direct = certified(field,origin,36,-1)
+    else:
+        lines = [line.split() for line in field.splitlines()]
+        assert [(int(v[1]),int(v[2])) for v in lines if v[0]=='converted'] == [(36, origin)]
+        for tag,expected in [('solve',range(4)),('row',range(3))]:
+            group = [v for v in lines if v[0] == tag]
+            assert [int(v[2]) for v in group] == list(expected)
+            assert all(float(v[1]) == float(mass) for v in group)
+        residuals = [v for v in lines if v[0] == 'cert_residual']
+        assert [int(v[1]) for v in residuals] == list(range(4))
+        assert all(0 <= float.fromhex(v[2]) < 1e-13 for v in residuals)
+        direct = read_rows(dict(ward=field,origin=origin),36,Fraction(1,100))
+    if ref is not None:
+        assert all(intersects(first,second) for line,other in zip(direct,ref,strict=True)
+                   for first,second in zip(line,other,strict=True))
     solves, planes = [],{}
     for line in field.splitlines():
         tag,*v = line.split()
         if tag=='plane_solve':
-            mass,col,iterations,residual,norm = v
-            assert float(mass)==-1/2592 and int(iterations)>0
+            label,col,iterations,residual,norm = v
+            assert float(label)==float(mass) and int(iterations)>0
             assert float(residual)<=1e-13*float(norm)
             solves.append(int(col))
         elif tag=='cert_plane_gram':
-            mass,lag,spin,sink,source = v[:5]
-            assert float(mass)==-1/2592
+            label,lag,spin,sink,source = v[:5]
+            assert float(label)==float(mass)
             key = int(lag),int(spin),sink,source
             assert key not in planes
             planes[key]=box(v[5:7]),box(v[7:9])
