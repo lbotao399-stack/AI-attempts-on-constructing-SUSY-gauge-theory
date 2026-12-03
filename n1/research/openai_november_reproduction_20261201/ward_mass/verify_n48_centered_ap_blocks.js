@@ -79,13 +79,17 @@ const block=(U,V)=>{
 };
 const ends=t=>[[t,0,0,0],[t,1,0,0]];
 function pins(t){return [0,1].flatMap(i=>[[t,i,0,0],[t,i,-1,0],[t,i,1,0],[t,i,0,-1],[t,i,0,1]]);}
-const A=[0,1,2].flatMap(ends),B=[17,18].flatMap(ends),X=pins(1);
+const reflected=process.argv.includes('--reflected');
+const A=[0,1,2].flatMap(ends),B=(reflected?[16,17]:[17,18]).flatMap(ends),X=pins(1);
 const bounds={g:block(A,B),lA:block(X,A),cB:block(X,B)};
 for(const t of [16,17,18]){
-  const Y=t===16?ends(16):pins(t);
+  const Y=t===(reflected?18:16)?ends(t):pins(t);
   bounds["lB"+t]=block(B,Y);bounds["cA"+t]=block(A,Y);bounds["s"+t]=block(X,Y);
 }
-const caps={g:[352,10**9],lA:[460,1000],cB:[301,10**9],
+const caps=reflected?{g:[777,10**9],lA:[460,1000],cB:[660,10**9],
+  lB16:[441,1000],cA16:[1480,10**9],s16:[1273,10**9],
+  lB17:[441,1000],cA17:[672,10**9],s17:[582,10**9],
+  lB18:[107,1000],cA18:[146,10**9],s18:[126,10**9]}:{g:[352,10**9],lA:[460,1000],cB:[301,10**9],
   lB16:[107,1000],cA16:[711,10**9],s16:[602,10**9],
   lB17:[441,1000],cA17:[711,10**9],s17:[602,10**9],
   lB18:[441,1000],cA18:[363,10**9],s18:[279,10**9]};
@@ -94,16 +98,16 @@ for(const [k,a] of Object.entries(bounds)){
   const [b,d]=caps[k]; if(a[1]*BigInt(d)>=BigInt(b)*Q)throw Error("guard "+k);
 }
 const x=id(I(383),100),y=id(I(2761),1000),g=up.g,U=ad(up.cB,mu(mu(g,x),up.lA));
-const tau=mu(mu(x,y),sq(g));if(tau[1]*10n**15n>=1311n*Q)throw Error("tau guard");
+const tau=mu(mu(x,y),sq(g));if(tau[1]*10n**15n>=(reflected?6385n:1311n)*Q)throw Error("tau guard");
 for(const t of [16,17,18]){
   const lB=up["lB"+t],cA=up["cA"+t],s=up["s"+t],V=ad(cA,mu(mu(lB,y),g));
   const M=ad(ad(s,mu(mu(cA,x),up.lA)),mu(mu(lB,y),U)), J=mu(mu(mu(mu(V,x),g),y),U);
-  // Round tails above their Taylor bounds, for tau < 1.311e-12:
+  // Round tails above their Taylor bounds, for either guarded tau:
   // (1-tau)^(-8)-1-8tau <= 36.01 tau^2, (1-tau)^(-9)-1 <=9.01 tau.
   // Use exact rational products at higher scale for the sub-ulp(<1e-28) tail.
   const m=M[1],j=J[1],u=tau[1];
   const hi=3601n*m*u*u+901n*j*u*Q;
-  if(hi*10n**28n>=250n*100n*Q**3n)throw Error("five-bridge guard");
+  if(hi*10n**28n>=(reflected?({16:12000n,17:7800n,18:1810n}[t]):250n)*100n*Q**3n)throw Error("five-bridge guard");
   console.log("higher",t,Number(hi)/Number(100n*Q**3n),"per unit isolated p_A p_B");
 }
 console.log("240 coefficients; directed widths <1e-22; expanded centered AP support and bridge guards passed");
