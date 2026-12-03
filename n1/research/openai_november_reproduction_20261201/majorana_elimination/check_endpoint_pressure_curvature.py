@@ -114,8 +114,30 @@ def check_moments():
         assert (generator**2).trace() == -8
 
 
+def check_mass_insertions():
+    # Two independent skew pairs on each history have one common dynamical sea mass.
+    u = sp.Symbol('u', positive=True)
+    weights = (2, 3, 5)
+    masses = ((1, 2), (3, 4), (2, 5))
+    vacua = [(u + x) * (u + y) for x, y in masses]
+    partition = sum(w * v for w, v in zip(weights, vacua))
+    laws = [w * v / partition for w, v in zip(weights, vacua)]
+    first = [sp.diff(sp.log(v), u) for v in vacua]
+    mean = sum(q * r for q, r in zip(laws, first))
+    assert sp.cancel(sp.diff(sp.log(partition), u) - mean) == 0
+    for j in range(1, 5):
+        for v, pair in zip(vacua, masses):
+            loop = (-1)**(j - 1) * sp.factorial(j - 1) * sum((u + x)**(-j) for x in pair)
+            assert sp.cancel(sp.diff(sp.log(v), u, j) - loop) == 0
+    same_loop = sum(q * sp.diff(r, u) for q, r in zip(laws, first))
+    variance = sum(q * (r - mean)**2 for q, r in zip(laws, first))
+    assert sp.cancel(sp.diff(mean, u) - same_loop - variance) == 0
+    assert all(variance.subs(u, at) > 0 for at in (sp.Rational(1, 2592), sp.Rational(1, 5184)))
+
+
 if __name__ == '__main__':
     check_moments()
+    check_mass_insertions()
     results = [check_matrices(m) for m in (-sp.Rational(1, 2592), sp.Rational(1, 2592))]
     print(sum(results), 'exact coordinate/Fourier Hessians on a thermal four-site fixture')
-    print('both one-link determinants, color traces and the rational pressure bound passed')
+    print('both one-link determinants, color traces, pressure bound and dynamical two-loop identity passed')

@@ -74,7 +74,35 @@ $$
 $$
 The bracket is at most $413$ for negative $m$ and strictly below $414$ on the full cap. This proves (1). The mass range keeps a positive distance from zero; the signed lower pressure at fixed negative mass and the clover-inserted Ward numerator remain open.
 
-[Exact finite determinant and moment checks](check_endpoint_pressure_curvature.py). Independent internal OpenAI Codex AI reviewer `scope_review` verified the two rooted gauges, Majorana factor, vertices, fixed-link trace, single-link Hessian and both mass domains, and derived the rational bound in (1).
+## Mass insertions and the full two-loop susceptibility
+
+At positive valence mass $u$ let $p_u(U)$ denote the physical Wilson–Majorana Pfaffian before integration. For any fixed integer $j\ge1$ its $j$ mass insertions on the same fermion loop give
+$$
+ \partial_u^j\log p_u(U)=\frac{(-1)^{j-1}(j-1)!}{2}
+                 \operatorname{Re}\operatorname{Tr}D_u(U)^{-j}.
+$$
+At positive sea mass $m$ take the physical probability $\nu_m$ proportional to $p_m(U)e^{-\beta E}dU$. At fixed negative sea mass one may instead use any of the three positive laws in [the entropy theorem][entropy]. For any one of these probabilities, here denoted by $\nu$,
+$$
+ \frac{\beta}{V}\,\mathbb E_\nu
+       \partial_u^j\log\frac{p_u(U)}{p_u(I)}-c^{(j)}(u)\longrightarrow0       \tag{3}
+$$
+uniformly for $d_0\le u\le1/2592$ and $d_0\le |m|\le1/2592$ in its specified sea law. Indeed $j$ derivatives of the positive-valence hop series cost at most a polynomial in the path length. The summable two-link Hessian, bounded fixed-patch third derivatives and zero first link derivative at flat persist. Apply the same rooted Maxwell expectation and uniform integrability to this differentiated *insertion* at fixed sea law. Its flat Hessian coefficient is the $j$th derivative of (2), since $\partial_u^l S=(-1)^l l!S^{l+1}$ and the positive fixed gap bounds all differentiated integrands.
+
+At $u=m>0$ the $j=1$ case gives the scaled first derivative of the actual log partition ratio in (1). Two physical mass insertions on the common sea also have a contribution from two fermion loops coupled by the gauge field. On every fixed interval $0<d_0\le m_1<m_2\le1/2592$,
+$$
+ \frac{\beta}{V}\int_{m_1}^{m_2}
+   \operatorname{Var}_{\nu_m}\!\left(\partial_m\log p_m(U)\right)\,dm
+       \longrightarrow0 .                                                  \tag{4}
+$$
+At each cutoff direct differentiation of the positive finite-volume integral gives $\partial_m^2\log Z_m=\mathbb E_{\nu_m}\partial_m^2\log p_m(U)+\operatorname{Var}_{\nu_m}(\partial_m\log p_m(U))$. Integrate the identity after subtracting $\partial_m^2\log p_m(I)$. The integrated second derivative on the left, scaled by $\beta/V$, converges to $c'(m_2)-c'(m_1)$ by (3) at the two endpoints. The integrated same-loop term converges to $\int_{m_1}^{m_2}c''(m)\,dm$ by (3) with $j=2$. Their difference proves (4). The variance is nonnegative, so the full susceptibility satisfies
+$$
+ \int_{m_1}^{m_2}
+ \left|\frac{\beta}{V}\partial_m^2\log\frac{Z_m}{p_m(I)Z_{\rm g}}-c''(m)\right|dm
+ \longrightarrow0 .                                                       \tag{5}
+$$
+Both loops and their common dynamical gauge field enter (5). The variance control is integrated over the indicated positive sea masses.
+
+[Exact finite determinant and moment checks](check_endpoint_pressure_curvature.py). Independent internal OpenAI Codex AI reviewer `scope_review` verified the two rooted gauges, Majorana factor, vertices, fixed-link trace, single-link Hessian and both mass domains, and derived the rational bound in (1). The reviewer also checked the same-loop derivatives and the integrated two-loop identity (4).
 
 [issue]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/107
 [input]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/c2934dfa1f6f9c671adf2ac97829dd509df3372c
