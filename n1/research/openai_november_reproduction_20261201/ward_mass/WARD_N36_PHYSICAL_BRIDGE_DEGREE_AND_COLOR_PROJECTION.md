@@ -1,0 +1,13 @@
+# N36 source angle leaves just three physical bridge orders
+
+Use the same native source/sink geometry and pins as [the one-bridge cancellation](WARD_N36_Q0_EXACT_ONE_BRIDGE_CANCELLATION.md). In the Wick expansion put \(z\) on every **bare physical** cross-cluster covariance, including pin lines, and keep all AP propagators in the noncolor indices. This grading need not identify coefficients with an auxiliary representation that scales artificial edges.
+
+The source link action is a skew update \(V\) with endpoint off-diagonal rank at most \(2\cdot2=4\) (Wilson half-spin projector and transverse adjoint difference), hence total rank at most eight. The marked source factor \(\ell\exp V\) has degree at most nine. The odd crossing count is therefore at most nine. At degree nine the source factor is exactly \(\ell\wedge V^4/4!\), with no local contraction. For fixed radial quaternion coordinate \(t\), reverse its axis \(n\). The support plane \(n^\perp\) is unchanged. On it the off-diagonal color update has determinant \(\det((R-I)|_{n^\perp})=4(1-t^2)\) for either sign of the axis. The top fourth exterior update depends on its square (two spin copies), hence is antipodally even, while the pin is odd. Thus \(z^9\) averages to zero for each frozen sink, including degenerate radii by continuity. The \(z^1\) term vanishes by the pin-orthogonality argument. At fixed radius the exact averaged polynomial is \(z^3c_3+z^5c_5+z^7c_7\); three distinct values of \(z^2\) on a balancing circle recover it from averaged samples. No infinite high-bridge tail in this grading.
+
+For the cubic term let \(A_{\alpha a,\beta b,\gamma c}(n)\) be the local source Wick tensor with ordered Grassmann derivatives in crossing slots (Greek indices include endpoint and spin). Color diagonality of the bare covariance and SO(3) equivariance yield
+\[
+ \langle A_{\alpha a,\beta b,\gamma c}(n)\rangle_n
+   =\epsilon_{abc}K_{\alpha\beta\gamma},\qquad
+ K_{\alpha\beta\gamma}=\tfrac16\sum_{abc}\epsilon_{abc}A_{\alpha a,\beta b,\gamma c}(e_3).
+\]
+The right contraction is rotation invariant, so evaluation at one axis is exact. \(K\) is symmetric in the combined noncolor labels because the full three-slot tensor is alternating. The pin is uncontractible inside the source by transverse-update orthogonality and must cross. At \(e_3\) it takes only color 3, leaving colors 1 and 2 in both orders on the updated legs. The cubic source coefficient pairs only with the corresponding epsilon-projected sink tensor; the remaining computation is an axial local two-leg cofactor with the original noncolor propagators. This is an exact reduction, not a cubic sign nor the full Haar sign.
