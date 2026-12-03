@@ -5,7 +5,7 @@ import json
 from math import ceil, floor
 from pathlib import Path
 
-from sympy import Poly, oo, symbols
+from sympy import Matrix, Poly, oo, symbols
 
 from check_ward_thermal_planes import field_means
 
@@ -25,15 +25,7 @@ def entries(fields, symmetric):
     return keys,rows
 
 
-def check_price(certificate, fields):
-    n = certificate['period']//3
-    keys,rows = entries(fields,certificate['symmetric'])
-    orders = [1+k if s==1 else n+1-k for k,s,i,j in keys]
-    coefficients = list(certificate['price'])
-    assert len(coefficients)==24 and certificate['pad']>=0
-    for i,(key,order) in enumerate(zip(keys,orders,strict=True)):
-        if order in (0,n+2) and key[2]==key[3]:
-            coefficients[i] += certificate['pad']
+def certify_polynomial(keys, orders, coefficients):
     physical = symbols('q')
     matrix = {(i,j):0 for i,j in product('EB',repeat=2)}
     for k,degree,value in zip(keys,orders,coefficients,strict=True):
@@ -44,15 +36,12 @@ def check_price(certificate, fields):
         exact = Poly(polynomial,physical)
         assert exact.eval(0)>0 and exact.count_roots(0,oo)==0
 
-    norm = sum(map(abs,coefficients))
-    allowance = Fraction(certificate['lift_error'])
-    prices = [sum(c*box[int(c>0)] for c,box in zip(coefficients,row,strict=True))/norm+allowance
-              for row in rows]
-    assert max(prices)<0
-    lower = floor(-max(prices)*10**12)
 
+def model_upper(certificate, keys, orders, rows):
+    allowance = Fraction(certificate['lift_error'])
+    n = certificate['period']//3
     totals = certificate['probabilities']
-    assert len(totals)==len(rows) and min(totals)>=0 and sum(totals)>0
+    assert len(totals)==len(rows) and sum(totals)>0
     probabilities = [Fraction(w,sum(totals)) for w in totals]
     model = [Fraction(0) for _ in keys]
     for raw,u,v,count in certificate['atoms']:
@@ -64,13 +53,70 @@ def check_price(certificate, fields):
             model[j] += w*q**degree*direction[a]*direction[b]
     residuals = []
     for j,value in enumerate(model):
-        interval = [sum(p*row[j][end] for p,row in zip(probabilities,rows,strict=True)) for end in (0,1)]
-        residuals.append(max(abs(x-value) for x in interval)+allowance)
+        interval = [sum(p*row[j][end if p>=0 else 1-end] for p,row in zip(probabilities,rows,strict=True)) for end in (0,1)]
+        residuals.append(max(abs(x-value) for x in interval)+allowance*sum(map(abs,probabilities)))
     upper = ceil(max(residuals)*10**12)
+    return upper
+
+
+def check_price(certificate, fields):
+    n = certificate['period']//3
+    keys,rows = entries(fields,certificate['symmetric'])
+    orders = [1+k if s==1 else n+1-k for k,s,i,j in keys]
+    coefficients = list(certificate['price'])
+    assert len(coefficients)==24 and certificate['pad']>=0
+    for i,(key,order) in enumerate(zip(keys,orders,strict=True)):
+        if order in (0,n+2) and key[2]==key[3]:
+            coefficients[i] += certificate['pad']
+    certify_polynomial(keys,orders,coefficients)
+
+    norm = sum(map(abs,coefficients))
+    allowance = Fraction(certificate['lift_error'])
+    prices = [sum(c*box[int(c>0)] for c,box in zip(coefficients,row,strict=True))/norm+allowance
+              for row in rows]
+    assert max(prices)<0
+    lower = floor(-max(prices)*10**12)
+
+    assert min(certificate['probabilities'])>=0
+    upper = model_upper(certificate,keys,orders,rows)
     print(certificate['name'],'symmetric' if certificate['symmetric'] else 'raw',
           'distance x 1e12',lower,upper,'finite atoms',len(certificate['atoms']))
     return lower,upper
 
+
+
+def affine_price(certificate, fields):
+    keys,rows = entries(fields,certificate['symmetric'])
+    n = certificate['period']//3
+    orders = [1+k if s==1 else n+1-k for k,s,i,j in keys]
+    # The moment intervals in this system are measured in units of 10^-12.
+    allowance = 10**12*Fraction(certificate['lift_error'])
+    centers = Matrix([[10**12*(a+b)/2 for a,b in row] for row in rows])
+    radii = Matrix([[10**12*(b-a)/2+allowance for a,b in row] for row in rows])
+    columns = certificate['columns']
+    count = len(rows)
+    assert len(set(columns))==len(columns)==count
+    inverse = centers[:,columns].inv().applyfunc(abs)
+    price = Matrix(certificate['price'])
+    target = -10**9*certificate['mass']*Matrix.ones(count,1)
+    error = inverse*((target-centers*price).applyfunc(abs)+radii*price.applyfunc(abs))
+    delta = inverse*radii[:,columns]
+    contraction = max(sum(delta.row(i)) for i in range(count))
+    assert contraction < 1
+    corrections = error + delta*Matrix.ones(count,1)*max(error)/(1-contraction)
+    cost = ceil(sum(corrections))
+    protected = list(price)
+    for i,(key,degree) in enumerate(zip(keys,orders,strict=True)):
+        if degree in (0,n+2) and key[2]==key[3]:
+            protected[i] -= cost
+    certify_polynomial(keys,orders,protected)
+    norm = sum(map(abs,price))+cost
+    floor_distance = floor(Fraction(10**9*certificate['mass'],norm))
+    upper = model_upper(certificate,keys,orders,rows)
+    print(certificate['name'],'signed symmetric' if certificate['symmetric'] else 'signed raw',
+          'affine distance x 1e12',floor_distance,upper)
+    assert floor_distance<=upper
+    return floor_distance
 
 def main():
     file=Path(__file__).with_name('ward_matrix_moment_prices.json')
@@ -80,8 +126,11 @@ def main():
     for certificate in json.loads(file.read_text()):
         assert certificate['period']==36 and Fraction(certificate['lift_error'])>=allowance
         fields = field_means() if certificate['name']=='four origins' else field_means(complete=True)
-        bounds = check_price(certificate,fields)
-        assert 0 < bounds[0] <= bounds[1]
+        if 'columns' in certificate:
+            assert affine_price(certificate,fields) == certificate['lower']
+        else:
+            bounds = check_price(certificate,fields)
+            assert 0 < bounds[0] <= bounds[1]
 
 
 if __name__=='__main__':

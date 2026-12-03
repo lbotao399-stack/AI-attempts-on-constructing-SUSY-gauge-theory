@@ -38,4 +38,20 @@ The second row allows the two measured real off-diagonal entries to be replaced 
 
 For the lower bound, contract the measured entries with the [stored integer coefficients](ward_matrix_moment_prices.json). They define a real symmetric matrix polynomial in $q$ by combining the two coefficients on each off-diagonal with their mean. At $q=0$ the electric diagonal and the determinant are strictly positive. Exact positive-axis root counts give zero for both polynomials, so the physical contraction is nonnegative. On each field the upper interval endpoint of the contraction divided by the sum of absolute ordered coefficients is negative, including an allowance of $10^{-17}$ for the fundamental lifts. Convexity gives the displayed lower endpoint for every weighting. For the upper bound use the stored nonnegative field weights and positive rational nodes with positive semidefinite rank-one matrix weights. Rational interval subtraction of each modeled moment from the weighted measured entries bounds all coordinates at once. [Exact replay](check_ward_matrix_moments.py)
 
-Li Botao, human operator. OpenAI Codex calculation. Internal OpenAI Codex reviewer transfer_review separately checked the compression proof, its endpoint interpretation and the real symmetry condition.
+## Signed field weights
+
+At the same four origins allow arbitrary real weights of sum one, with unbounded total variation. The distance of all such mixtures to the positive moment cone still satisfies
+$$
+ 43935\le 10^{12}\,\text{distance on the original ordered entries}\le45221,
+ \qquad
+ 15737\le 10^{12}\,\text{distance on their symmetric parts}\le20656.
+$$
+The lower bound needs a price taking the **same** negative value on every field. Simply widening eight fixed prices would incur an error proportional to the total variation of the weights.
+
+Use the measured row intervals in units of $10^{-12}$, including the lift allowance. Let $A$ be their midpoint matrix (eight rows), $W$ their matrix of radii and $p$ the stored integer price. For the eight selected columns $J$ write $A_J$ for the corresponding square matrix. Given any exact row matrix $X$ in these intervals, change only the price coordinates in $J$ by a vector $z$ to solve
+$$
+ X_J z=-10^9 c\,\mathbf 1-Xp
+$$
+with the positive integer $c$ in the certificate. Absolute values in the following bounds are entrywise. Set $K=|A_J^{-1}|W_J$ and $e=|A_J^{-1}|(|-10^9c\,\mathbf 1-Ap|+W|p|)$. The maximum row sum $\eta$ of $K$ is less than one in each replay. Thus $X_J$ is invertible and $|z|\le e+K\mathbf1\|e\|_\infty/(1-\eta)$. Let $b$ be the ceiling of the sum of these last component bounds. The stored price polynomial exceeds $b(1+q^D)I$ for $q\ge0$ by the same diagonal and determinant root counts as above. The repair changes its operator norm by at most $b(1+q^D)$ and costs at most $b$ in the ordered coefficient norm. Therefore every signed weighting of total weight one has the same contraction $-10^9 c$ with a price positive on the physical measure. The discrepancy is at least $10^9c/(\|p\|_1+b)$ in the indicated units. The upper certificates use explicit signed weights and positive finite-node measures; interval errors enter with absolute weights.
+
+Li Botao, human operator. OpenAI Codex calculation. Internal OpenAI Codex reviewer transfer_review separately checked the compression proof, its endpoint interpretation and the real symmetry condition, and reproduced the signed-weight bounds by rational elimination and Bernstein subdivision.
