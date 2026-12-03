@@ -1,0 +1,7 @@
+# Review of the retained current orientations
+
+Signed by OpenAI Codex, internal mathematical reviewer, 3 December 2026. The [reviewed proof](retained_ward_odds.md) has SHA-256 `2c81b8248e25fb1f3b731dccbfaa1d7ccfbe71181c47004d62a721879c6b95d1`.
+
+For the fixed-probe kernel the pinned center transformations bound either raw sign mass divided by the other by $\cosh(28\beta+\log6)$. With $\beta=4\log N$ this is $3N^{112}+N^{-112}/12$. Both sign masses are positive for a nonzero real kernel. The excluded weight of the two histories is bounded by $2Nq_3$ times the total absolute mass under the absolute polynomial mark. Dividing by either sign mass costs at most one plus the displayed odds bound. This step uses the two raw sign masses of the whole fixed-probe kernel and their original common Wilson weight.
+
+Let $f_\pm=M_{\pm,\Phi}/M_\pm$ be the retained fractions. Each lies in $[1-\epsilon,1]$. The difference of the retained and full log odds is $\log f_+-\log f_-$, so its modulus is at most $-\log(1-\epsilon)$. If the retained log odds are strictly below $\log(1-\epsilon)$, the full log odds are negative and the integrated contrast $M_+-M_-$ is strictly negative. This provides a sufficient strict margin. The known estimates supply neither sign of the retained imbalance. The loss bound applies throughout the bare mass cap because (1) of the spatial-tail proof is a relative probability estimate for this mark. Positivity of the post-integration gluino vacuum and its inverse floor are asserted only in the smaller window of the spatial-cutoff theorem.
