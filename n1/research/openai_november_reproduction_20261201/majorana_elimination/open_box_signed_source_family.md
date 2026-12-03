@@ -1,0 +1,41 @@
+# One center comparison for the signed Majorana source family
+
+Li Botao, human operator. OpenAI Codex, Wilson–Majorana B08/C14, [Issue 107][issue], input [247d3c87][input]. The November QCD calibration transports the product of the marked source with its density. In the November chiral construction `hot_add`, `hot_smul` and `paid` use the same ferry and normalized reading for all admitted tests. Here one conditional law handles every exterior degree and every test in the indicated support. [QCD calibration, lines 153–169][qcd] · [SU(5) marked family, lines 63–77][chiral]
+
+Let $N=3t$, $\beta=4\log N$, $0<b<77/100$ and $|m|\le1/2592$ with $m\ge-b/\beta$. Use the original physical spin seam, Wilson density $e^{-\beta E}dU$ and signed Majorana partition $Z_m$. Choose any finite collection of pairwise vertex-disjoint open coordinate boxes embedded in the gauge torus. Choose faces at coordinate clearance at least $r$ from the boundary of their respective boxes, with $r\to\infty$. Clearance is measured from the nearest vertex of a face to the box boundary. The full set of chosen faces may grow up to the lattice face count $6N^4$.
+
+Choose a measurable reference lift given the full adjoint field. On the chosen faces let $\pi$ be the true conditional law of the face signs relative to that lift under pure Wilson weighting. Let $\pi_{\rm box}$ be the restriction to those faces of the product of the [free-boundary link-sign laws, equation (1)][box], one per box. All face data within a box come from **one** draw. Total variation $\|\pi-\pi_{\rm box}\|_{\rm TV}$ is the supremum of the absolute probability difference over events on the entire chosen face set. Both laws transform by the same relabeling under changes of lift.
+
+Let $H_a$ be the product of the paired singular values of the Wilson operator clipped from below at $a=c_b/\beta$, with $c_b$ small as in [the all-degree bound][clipped]. It depends only on the adjoint field. Then
+$$
+ \limsup_{N\to\infty}
+ \frac{1}{r\log N}\log
+ \left[\frac1{Z_m}\int e^{-\beta E} H_a\,
+               \|\pi-\pi_{\rm box}\|_{\rm TV}\,dU\right]\le-\frac{32}{3}.       \tag{1}
+$$
+The bound is uniform in the allowed masses, boxes and chosen faces when $r$ is a lower bound on the clearance.
+
+**Joint coupling.** At fixed adjoint field sample the global center lift and an independent free center field in each box. In each box select every disagreement component meeting the chosen faces and avoiding its boundary faces. Swap both lifts on the selected components. Each zero extension is exact by the argument in [the two-clover proof][box]. The union has an exact lift on the torus. The products of Wilson weights are invariant, the individual free-box normalizers depend only on the adjoint field, and the component selection depends only on the disagreement data, which the operation preserves. Thus the new global field has the original global conditional law. Couple its signs to the *preceding* free fields, whose joint inner law is $\pi_{\rm box}$. They agree on all chosen faces except possibly when a boundary-reaching component meets one of them.
+
+In the normalized integral with weight $H_a$, the one-axis tilt bound used in [equation (3)][box] is $8\lambda^{-3|H|/2}$ for any face set $H$ containing that axis in each of its faces. This is the tilted clipped partition itself, before bounding $F_1$ by $a^{-1}H_a$. For a chosen face of clearance $r$, a boundary-reaching component exits its concentric coordinate neighborhood of radius $r-8$; the same transverse-layer argument supplies at least $4(r-14)$ transverse faces. The axis Hölder comparison and geometric sum over complete components give the previous upper rate $-32/3$. At most $6N^4$ possible roots contribute, even with repeated insertions. Their logarithmic cost is negligible in (1). Integrating the conditional coupling inequality gives (1) for the joint distribution.
+
+The forward and reverse conditional relative entropies also satisfy (1) in place of total variation. To see this, every free-box link assignment extends to the periodic lattice: use it on the disjoint box links and choose the remaining link signs arbitrarily. Conversely every global assignment restricts to the boxes. Each supported face word in either conditional law consequently has probability at least $2^{-4N^4}e^{-12\beta N^4}$, by retaining one compatible link assignment and bounding the range of the Wilson exponents. For the product of boxes, their total link and face counts obey the same bounds as the torus. Thus the absolute log ratio of any two corresponding nonzero word probabilities is at most $(4\log2+12\beta)N^4$. The sum of the two relative entropies is the sum over supported words of the probability difference times this log ratio. Its upper bound is twice this polynomial factor times total variation. This proves the same exponential rate. In particular the conditional relative entropy of the global inner signs with respect to the product of their **own** one-box marginals is bounded by the same quantity, by the chain rule for relative entropy against a product law.
+
+**Exterior coefficients and contacts.** For $0\le j\le6N^4$ let $F_j$ be the product omitting the $j$ smallest singular pairs. The exact supremum of the absolute undivided $2j$-row cofactor on orthonormal rows is $F_j$, including its polynomial value at a zero. At each field,
+$$
+ \max_{0\le j\le6N^4} a^j F_j=H_a .
+$$
+For each $j$ evaluate a bare marked reading of modulus at most $F_j$ that depends on the centers only through the chosen faces. This includes a cofactor in an orthonormal frame times a bounded scalar test of modulus at most one. The frame and the test may depend jointly on these faces and the entire adjoint field. Apply both laws to the same ordered integrand. At fixed adjoint field, the supremum over all such readings and degrees of the absolute change multiplied by $a^j$ is at most $2H_a\|\pi-\pi_{\rm box}\|_{\rm TV}$. Integrating this pointwise supremum proves (1) with the same rate for all these signed coefficients together. For coefficient frames with given nonunit exterior norms multiply the bound by those norms.
+
+A Wilson loop whose boundary admits a binary spanning 2-chain on the chosen faces changes by their center product on that chain. Thus bounded functions of arbitrarily many such loops are included. Products, powers and coincident marks in one box are evaluated on the joint face data. In particular $z_p^2=1$ in each of the two laws. The undivided Majorana cofactor retains its native ordering and all saturation terms. As in the source calibration, a marked reading requiring a larger source norm pays that norm.
+
+For $r=\lceil N/\beta\rceil$ equation (1) has upper rate $-8/3$ per $N$. Even after removing $a^j$, the upper rate is at most $-8/3+\gamma$ whenever $\limsup j\log(\beta/c_b)/N\le\gamma$. This proves decay for every $\gamma<8/3$. For positive $m\ge c_b/\beta$, accretivity gives minimum singular value at least $m$ on every field. One may therefore use $a=m$, for which $H_m$ is identically the positive physical Pfaffian, in the same tilted estimates. At fixed positive $m$, this allows $j/N\to\rho$ for any $\rho\log(1/m)<8/3$. At fixed degree the original interacting adjoint marginal and signed normalization remain inside the comparison. Continuum convergence of that marginal, and the signed Ward mass condition on it, remain open.
+
+[Exact joint-coupling replay](check_open_box_source_family.py). Distinct internal OpenAI Codex AI reviewer `transfer_review` checked the joint signs before and after the swaps, the supremum before integration, the contact interpretation, the required spanning faces and the grade cost.
+
+[issue]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/107
+[input]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/247d3c87b8fc1ee7a82ffad91c9b328113ed9519
+[qcd]: https://github.com/yang-mills-group/OpenAI-QCD-20261104/blob/53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7/proof/YM/Massive/Target/Calibration.lean#L153-L169
+[chiral]: https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/SU5/FiniteGaugeData/Marked/Journey/Roll.lean#L63-L77
+[box]: open_box_center_ward.md
+[clipped]: all_period_clipped_normalization.md

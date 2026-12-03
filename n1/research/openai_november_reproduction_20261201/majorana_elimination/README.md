@@ -244,3 +244,5 @@ At the fixed mass $m=-1/2592$ and throughout the bare cap, all six signed Ward r
 At the physical Ward time an explicit sum over the link-center signs in two disjoint open boxes gives adjoint clovers with signed error of upper exponential rate $-8/3$ per lattice period for box radius $\lceil N/\beta\rceil$ on the running mass interval. The two matched Cartan profiles still give opposite numerator signs. [Local adjoint clovers and orbit signs](open_box_center_ward.md)
 
 At the fixed negative endpoint the logarithmic partition difference between the absolute physical Pfaffian and its gapped reference is $o(N^4/\beta)$. A nonpositive half-trace in the largest-cofactor probability has probability $o(\beta^{-2})$. [Endpoint entropy and signed-estimator variance](endpoint_reference_entropy.md)
+
+A single comparison controls the joint center data of all marked interiors, including coincident marks and contractible Wilson loops with a supported spanning surface. The bound holds simultaneously through Majorana saturation in the clipped coefficient norm, and for both conditional relative entropies. [All-degree signed source comparison](open_box_signed_source_family.md)
