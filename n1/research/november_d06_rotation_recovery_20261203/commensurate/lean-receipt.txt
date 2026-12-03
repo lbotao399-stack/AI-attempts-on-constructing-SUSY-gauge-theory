@@ -1,0 +1,38 @@
+Lean finite-arithmetic receipt for Renko6626 / Issue 300 / PR 303
+Compiled and audited by the independent OpenAI Codex Lean lane.
+Working directory: /workspace/scratch/d06_commensurate
+Executable: /tmp/lean-4.19.0-linux/bin/lean
+Release asset: https://github.com/leanprover/lean4/releases/download/v4.19.0/lean-4.19.0-linux.tar.zst
+Asset SHA-256: 6fe3ce97a58f44e2b3567d455b994eacec5bfe9ae7774f2a573444480ba813fe
+Source SHA-256: 7ddc421ffbfdec2a54bb849acc4d71e51dd8e0f70f00d6db2163d7cfdc4e4d53
+Observed compiler version: Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Command: /tmp/lean-4.19.0-linux/bin/lean -t0 -DwarningAsError=true -o /tmp/d06-finite-rotation.olean FiniteRotation.lean
+Exit status: 0
+Source imports Std only. All 22 public theorem axiom reports follow.
+The finite statements concern the two quaternion lifts, determinant, parity,
+coincidence kernels, numerator power recurrences, graph distances and dyadic
+descent. The analytic closure of the Lie group and the signed Wilson
+correlation estimates are separate written arguments.
+
+'CommensurateSpin.spinNumerators' does not depend on any axioms
+'CommensurateSpin.properIsometry' does not depend on any axioms
+'CommensurateSpin.apCommonCover' depends on axioms: [propext, Quot.sound]
+'CommensurateSpin.forwardTemporalParity' depends on axioms: [propext, Quot.sound]
+'CommensurateSpin.liftConjugations' does not depend on any axioms
+'CommensurateSpin.separateSpinFactors' does not depend on any axioms
+'CommensurateSpin.separatedDisplacements' does not depend on any axioms
+'CommensurateSpin.oneStepLift' does not depend on any axioms
+'CommensurateSpin.oneStepSpinSquare' does not depend on any axioms
+'CommensurateSpin.oneStepSeparation' does not depend on any axioms
+'CommensurateSpin.oneStepAP' depends on axioms: [propext, Quot.sound]
+'CommensurateSpin.sourceCoincidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommensurateSpin.targetCoincidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommensurateSpin.oneStepDistance' does not depend on any axioms
+'CommensurateSpin.quaternionPowers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommensurateSpin.nonScalarPositivePowers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommensurateSpin.oneStepPurePowers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommensurateSpin.oneStepPureResidue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommensurateSpin.oneStepNonScalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommensurateSpin.transverseAxes' does not depend on any axioms
+'CommensurateSpin.fourSquareEven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommensurateSpin.primitiveDyadicExponent' depends on axioms: [propext, Classical.choice, Quot.sound]
