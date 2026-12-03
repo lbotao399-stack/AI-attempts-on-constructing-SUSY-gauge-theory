@@ -1,0 +1,12 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+D10RankCore.lean SHA256 93751b5b60df7f5f0d784f060f0378ab807aa2b594fefe0b0348b41dd3f282b9
+$ /workspace/d10_toolchain/lean-4.19.0-linux/bin/lean -DwarningAsError=true D10RankCore.lean
+'D10ReviewCore.exists_negativeIndex_subspace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D10ReviewCore.dim_le_negativeIndex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D10ReviewCore.dim_le_inter_kernel_add_rank' depends on axioms: [propext, Quot.sound]
+'D10ReviewCore.negativeIndex_bounds_of_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D10ReviewCore.pinned_endpoint_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+CorePath.lean SHA256 20da5a51fab384997548993785f337ce23dee3495013155245e5a0625a21f74e
+$ /workspace/d10_toolchain/lean-4.19.0-linux/bin/lean -DwarningAsError=true CorePath.lean
+'D10Core.zero_of_inertia_mismatch' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: both compiler exits 0.
