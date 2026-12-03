@@ -1,0 +1,11 @@
+# Ordered contact required in cross-depth source matching
+
+For deterministic polynomial path-product blocking on a finite retained graph, each polynomial tester \(h\) of an undivided source pushforward is an original integral of \(F h(B(U))\), not a new normalized coarse Pfaffian. In the two-copy Ward slot use both independent fine histories; comparison of two Ward numerator/determinant products at two depths uses four histories. At fixed bare \(\beta_N\) and for each finite graph the shifted positive Wilson Taylor approximation admits the same coefficientwise \(S^3\) Haar moments as the native polynomial certificate. A relative pointwise gauge-weight error \(\epsilon\) yields an absolute tester error bounded by \(\epsilon\) times a certified same-weight \(L^1\) bound, or by Cauchy in its zeroth and second moments. For the single four-history contrast polynomial \(F=P_2D_1-D_2P_1\) at the integrand level, compute \(I=\int W_JF\), \(Q=\int W_JF^2\), \(A_0=\int W_J\) under the common positive polynomial weight. The exact contrast then lies within \(\epsilon\sqrt{A_0Q}\) of \(I\) after factoring out the common known Wilson shift. This retains cancellation in the error norm as well as the central readout. Use the differentiated full contrast for first jets. To prove determinant-relative cross-depth control one must still divide by a lower enclosure on the original product of determinants, not by nominal gauge volumes.
+
+Separate plaquette traces cannot replace ordered source transport. For two based adjoining loops take \(A=i\), \(B=(1+j)/\sqrt2\), \(B'=(1+i)/\sqrt2\) in unit quaternions. Both choices have the same separate scalar traces. But
+\[
+ ABA^{-1}B^{-1}=-j,\qquad AB'A^{-1}(B')^{-1}=1,\qquad
+ |[\operatorname{Im}A,\operatorname{Im}B]|^2=2,\quad
+ |[\operatorname{Im}A,\operatorname{Im}B']|^2=0 .
+\]
+In particular the differing holonomy is noncentral. The choice can be realized with private links in the two based loops; it does not assert equality of all surrounding plaquette traces. It proves that the individually matched scalar readouts on those loops do not specify the mixed ordered contact. Carry their common based transport or pull back the full linked source in the [projective Jacobian comparison](RG_NATIVE_PROJECTIVE_TWO_DEPTH_JACOBIAN.md). No full cross-depth integral was evaluated.
