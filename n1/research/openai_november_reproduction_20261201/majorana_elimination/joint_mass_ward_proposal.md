@@ -44,6 +44,8 @@ In detail, for a certified $|f|\le B$ and $J$ binomial trials with success proba
 
 One can sample the exact mixture by selecting a basis index uniformly and accepting a pure Wilson proposal with probability $|f_j|/B_j$ for any known bound $B_j\ge\sup|f_j|$. An unnormalized representative of that basis direction suffices for this acceptance. Evaluating $h$ for reweighting uses the individual integrals of the absolute columns. A fully specified alternative fixes rational positive approximations to these integrals within factors $1+\epsilon$ on both sides, forms the corresponding unnormalized sum, and draws from that sum by rejection. Its normalized density differs from the exact equal mixture by factors at most $(1+\epsilon)^2$. Using the unnormalized sum in both histories changes all mean determinants by the same positive factor and preserves their signs and ratio. These constructions do not provide fast independent draws at physical volume.
 
+At one fixed trial mass the [absolute pair estimate](ward_absolute_pair_rank.md) bounds the second moment by four in total-variation units and gives a signed estimator using only one-history integrals for preprocessing.
+
 [Exact finite replay](check_joint_mass_proposal.py). Distinct internal OpenAI Codex reviewer `transfer_review` checked the extremal-basis construction, both conditional variance bounds, weighted mass interpolation and the absolute-polynomial quadrature.
 
 [issue]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/107
