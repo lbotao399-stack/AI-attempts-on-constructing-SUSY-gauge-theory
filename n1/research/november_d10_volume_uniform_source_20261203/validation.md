@@ -97,3 +97,24 @@ lake env lean -DwarningAsError=true --stdin < "$packet/ReferenceParametrix.lean"
 ```
 
 The seven ReferenceWindow declarations and two ReferenceParametrix declarations compiled strictly. All axiom outputs were subsets of the three standard axioms, with only `propext` needed for the noncommuting inverse identity. ReferenceWindow also passed the contributor's kernel replay. These are formal proofs of the stated algebraic assembly and norm steps. Their scientific application uses the analytic gauge, source and Fourier estimates in this directory. [Independent verification](reference_review.md)
+
+## Scalar cumulants, coincident sites and cycle estimates
+
+Run the following from the research directory.
+
+```sh
+python3 -I -B verify_massless_pair.py
+python3 -I -B verify_scalar_cycles.py
+python3 -I -B verify_scalar_mixture.py
+```
+
+The AP Wilson fixture passed for 256 complete connected pairs on a two-site-per-side torus, including 16 equal-site readings. At higher orders, 255 connected subsets through degree eight, 16,072 tagged cyclic orders and 256 reconstructed moments passed, including repeated site tags. The rational signed-mixture fixture checked 120 good-law conditional log coefficients through degree four against independent determinant differences. All 120 changed upon adding the undivided exceptional contributions, including a singular vacuum with a nonzero mark. The last fixture tests finite signed algebra and uses no gauge integration.
+
+With the same `packet` and pinned Mathlib environment as above, the additional formal checks are
+
+```sh
+lake env lean -DwarningAsError=true --stdin < "$packet/ScalarForest.lean"
+lake env lean -DwarningAsError=true --stdin < "$packet/ScalarShell.lean"
+```
+
+The forest module proves finite weighted path sums, cycle splitting and the spacing-power cancellation, including singleton paths. The shell module proves the dyadic power sums and Taylor exponent balance used in the free-cycle estimates. The scientific proofs supply the Wilson propagator bounds, the normalized signed good and bad contributions and the control of the continuum limit. [Review and independent replay](reference_review.md)
