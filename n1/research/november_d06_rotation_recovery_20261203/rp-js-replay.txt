@@ -1,0 +1,1 @@
+PASS 384 exact Green inverse/positivity entries, 24 reflection PSD rank-two cross matrices, 12 equal-radius angular differences, 985 range-four cross-precision zeros
