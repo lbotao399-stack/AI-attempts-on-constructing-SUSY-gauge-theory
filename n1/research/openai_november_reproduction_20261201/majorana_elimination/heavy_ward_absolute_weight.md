@@ -78,4 +78,6 @@ $$
 $$
 for the four-base estimator. At the required stiffness the exponential factor equals $36^{-96V}$. Neither bound fixes the sign of the common integral. The factors of the signed Pfaffian in the proof are those of the original Wilson–Majorana regulator.
 
+At the same heavy mass, and also at the scoring endpoint, the [full-origin reflected absolute-law estimator has two divergent one-sided second moments](reflected_ward_poles.md). A [two-field change of measure](two_field_ward_estimator.md) gives a bounded reading throughout the scoring mass cap.
+
 [issue]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/107
