@@ -1,0 +1,15 @@
+# Exact complement test using a common current ratio and signed projected means
+
+At the fixed original \(t=N/3\), define \(D_c f=[f(t+1)-f(t-1)]/2\) and \(c_1^Y,c_2^Y\) as the original gamma-weighted/unweighted AP Gram of \(Y\); \(c_j=c_j^\chi,\ \chi=E+B\). Set
+\[
+ G=-D_c c_2,\quad A=D_c c_1,\quad \Delta_j=D_c(c_j^E-c_j^B),\quad W=c_1A+c_2G.
+\]
+The native rows satisfy \(\tau_1=(-G+\Delta_2)/2,\ \tau_2=(A+\Delta_1)/2\); thus \(P/Z_N^2=(G\Delta_1+A\Delta_2)/2\), and \(\widehat\delta/Z_N^2=(W+c_1\Delta_1-c_2\Delta_2)/2\). Do not identify \(A,G\) with supercurrent rows; they are the complete \(\chi\) slopes. In particular the independent history products are products of **whole ensemble** means, not shell products.
+
+Partition the original law in measured gauge/translation invariant exterior shells. Aggregate all undivided Pf-signed one-history contributions \(G_j,A_j,\Delta_{1j},\Delta_{2j}\) first, preserving common normalization (verify a nonzero positive signed vacuum or correctly track signs for normalized comparisons). If \(G>0\) and an independently verified bracket \(A/G\in[a,b]\) is available, the two signed projected means \(S_j(a)=\Delta_{1j}+a\Delta_{2j}\) and \(S_j(b)=\Delta_{1j}+b\Delta_{2j}\) suffice: if both totals are strictly negative then \(P<0\). The maximization is taken **after summing shells**, since the ratio is common, not independently chosen in each shell. No tiny-tube probability lower bound is needed for this test. The determinant can be read with one additional scalar projection \(T=G-\Delta_2\):
+\[
+ \widehat\delta/Z_N^2=(W/(2G))T+(c_1/G)(P/Z_N^2).
+\]
+For \(c_1\le0,W>0,T>0\) and \(P<0\) it is positive; if \(c_1>0\) prove \(WT>2c_1|P/Z_N^2|\) instead. Those sign/bracket assumptions are measurements required at the original heavy endpoint, not properties of the pure-Wilson marginal.
+
+Choose the conditioning so the shell indicator is measurable in the retained exterior \(\mathcal E\). Then exact signed integration over selected link stars may precede absolute reweighting, with outputs \(\bar r_\ell(\mathcal E)\) covering both projected endpoints, the \(T\) read, and all quantities needed for the bracket. In the original positive marginal \(\mu_\mathcal E\), use the common envelope \(q_\mathcal E=\sum_\ell|\bar r_\ell|\) and normalize each output by it. The readouts lie in \([-1,1]\) and retain their original means up to a common positive normalizer; Jensen ensures the envelope mass is no greater than absolute reweighting before integration. An exact IID sampler of \(q_\mathcal E\,d\mu_\mathcal E\) would allow a bounded-vector concentration test at any prescribed confidence without approximating Pfaffian signs; a certified accept/reject implementation requires actually available bounds on this envelope. This is an executable target for complement data, not a certificate inferred from Hoeffding without a sampler or from current results. If shell labels depend on integrated links, include those indicators inside the integral; previous finite-degree polynomial rules then do not by themselves integrate the indicator. No ensemble means measured here.
