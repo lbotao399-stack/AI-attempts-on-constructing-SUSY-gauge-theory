@@ -33,6 +33,16 @@ For two basic subtractions this remaining volume estimate has a definite power. 
 
 The immediate physical case is the centered cyclic scalar covariance with the same renormalization across volumes, then mixed local gauge, gluino and current composites and their collision schemes. C17 must admit the complete all-depth induction and rescalings, C18 must control its actual normalized source costs, D03 must extend the full family across coincidences, and D04 must provide their common cutoff hierarchy. Only then can the complete cutoff-first volume limit earn D10. The restricted construction here uses no interchange of limits. D07 passes finite full-vector graded positivity conditional on that common hierarchy. PR #289 uses separated reflected data to obtain conditional time contractivity; it does not estimate this missing covariance. [D04 interface](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/286) · [D07 interface](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/295) · [Temporal contractivity](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/289)
 
+A separate earlier strict-subpole argument on specially tiled running cubic tori already controls the signed vacuum price and undivided minor weights \((c/\beta)^k F_k\) at \(-b/\beta\le m\le0\) with fixed \(b<b_{\rm pole}\). Its rare-event and all-seam estimates have a strict mass margin. Applying that theorem to a raw order-\(2k\) source by itself can lose \((\beta/c)^k\). The comparison \(Z_{+d}/Z_{-d}\) studied here has a different numerator. Neither bound identifies a tuned critical trajectory. [Prior strict-subpole theorem, equation (1)](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/47bf07a45261bb319df64f3a45fade773c4c2f70/n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/strict_subpole_mass_derivatives/input/critical_mass_subpole_signed_chessboard.md)
+
+Concretely, if \(T|k\rangle=\lambda_k|k\rangle\) and \(\widetilde A_t\) is a centered physical first mass insertion for the chosen profile on slice \(t\), the residual cyclic term contains
+\[
+ \frac{1}{Z}\sum_{k,\ell}\lambda_k^{\,N_t-h}\lambda_\ell^{\,h}
+ \langle k|\widetilde A_t|\ell\rangle
+ \langle\ell|\widetilde A_{t+h}|k\rangle .
+\]
+The needed spectral estimate is an upper bound for the physical time- and space-smeared sum, with its coincident counterterms on the **same** trajectory. Positivity of a real quadratic form gives a lower bound only. The calculated local hole contact and the pure-gauge inverse-moment counterexample give no uniform estimate on this weighted spectral sum or on its analogues with mixed source words.
+
 ## Evidence and attribution
 
 See [validation commands and formal scope](validation.md) and the [independent internal AI review](review.md). The physical estimates are mathematical arguments with pinned inputs. The Lean files prove the stated algebraic/variational steps. Finite exact checks evaluate named controls.
