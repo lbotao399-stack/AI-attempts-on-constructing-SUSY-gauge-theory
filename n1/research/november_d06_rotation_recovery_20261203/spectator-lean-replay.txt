@@ -1,0 +1,8 @@
+'SpectatorContact.wilson_denominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectatorContact.transverse_pair_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectatorContact.scalar_derivative_numerator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectatorContact.derivative_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectatorContact.positive_pair_derivatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectatorContact.polarized_contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectatorContact.four_normal_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectatorContact.pair_extension' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -51,3 +51,7 @@ On the same restricted signed mass window, arbitrary fixed scalar mass-source ar
 ### Native strict-subpole continuation
 
 [Bounded bare scalar source estimate](subpole_bare_scalar_angles.md): under the original strict-subpole logarithmic running the complete fixed-arity bare scalar kernel converges weakly to a deterministic constant kernel with arbitrary angular defect O(B0 beta^(-1/16)); no engineering a^-3 price. [Four-normal local contact](subpole_average_contact.md): the original thermal averaged intrinsic mass Hessian excess admits an isotropic local expansion with O(a²) rotation defect under the same strict-subpole input, but not its cyclic covariance. Both retained original signed normalization and were independently reviewed; [16 Lean declarations and exact check receipts](subpole_rotation_review.md). No D06 credit or tuned-trajectory result.
+
+### Pair-weighted physically normalized local contact
+
+[Nonzero spectator contact](spectator_contact.md) proves a bounded scalar plaquette pair-weighted intrinsic local contact on the actual strict-subpole trajectory after exact operator diagonal subtraction. The finite Spin(4)-invariant derivative coefficient has positive limit, error O(beta^(-1/16)+a²). This is not an arbitrary third derivative, full cyclic covariance, control of physical a^-3 fields, or tuned D06. [Independent native review/replay](spectator_contact_review.md).
