@@ -1,6 +1,6 @@
 # Both Ward signs after all 36 source times and all fundamental lifts
 
-Wilson–Majorana B08, [Issue 107][issue]. At $N=36$, $\beta=4\log 36$, $m=-1/2592$ and separation $12$, six saved adjoint gauge fields have all six Wilson–Majorana source coordinates at every temporal origin. Integrate the fundamental lifts on each field with their original Wilson weights and then average the 36 origins uniformly. The Pfaffian is positive and constant on each field's lifts.
+Wilson–Majorana B08, [Issue 107][issue]. At $N=36$, $\beta=4\log 36$, $m=-1/2592$ and separation $12$, eight saved adjoint gauge fields have all six Wilson–Majorana source coordinates at every temporal origin. Integrate the fundamental lifts on each field with their original Wilson weights and then average the 36 origins uniformly. The Pfaffian is positive and constant on each field's lifts.
 
 Let $h$ be the probability assigned to the hot-start fields. In the first table the fields have equal weights within each initialization group. The two histories are independent draws with replacement. For the original mass, mixing and supercurrent columns $c,\tau,s$, the numerator is $P=\det(\bar\tau,\bar s)$ and the denominator is $\widehat\delta=\det(\bar c,\bar\tau)$, where bars are the means under this discrete law. Both use the [same insertions][qcd] and [same vacuum normalization][su5]. The field probabilities are specified inputs.
 
@@ -9,6 +9,7 @@ Let $h$ be the probability assigned to the hot-start fields. In the first table 
 | 0, 1 | $[-5638661,-5638462]$ | $[-8252058,-8251634]$ | $[15357,15359]$ | $[18590,18593]$ |
 | 0, 1, 2, 3 | $[-10648917,-10648719]$ | $[-27060909,-27060450]$ | $[4796,4798]$ | $[5454,5455]$ |
 | 0 through 5 | $[-9666082,-9665862]$ | $[-25415562,-25415039]$ | $[10696,10698]$ | $[10268,10270]$ |
+| 0 through 7 | $[-11114738,-11114522]$ | $[-29871608,-29871095]$ | $[11073,11075]$ | $[10861,10862]$ |
 
 Even chains started cold and odd chains started hot. For either determinant its polynomial in $h$ has coefficients in order cold–cold, mixed, hot–hot. In the four-field calculation the enclosing intervals multiplied by $10^{18}$ are
 $$
@@ -45,6 +46,8 @@ $$
  10^{18}P\ge87916,\qquad 10^{18}\widehat\delta\ge348981 .
 $$
 This result applies to the six-field law with one variable initialization weight and equal probabilities within each group. The four-field and six-field boxes at $h=7/125$ also admit strictly positive midpoint weights on the **same four energies**. Take $e^E=1/12,9/10,19/10,9/4$ in the [thermal moment construction](three_readings_negative_ward_signal.md). After widening all six coordinates by $4/10^9$, the lower endpoints of the weights multiplied by $10^{18}$ are $(184,1316442410,18210719469,2033048466)$ for four fields and $(10094,3362751534,27282872073,626199633)$ for six. The two boxes preserve opposite determinant signs throughout.
+
+The [eight-field calculation](ward_thermal_weight_floor.md) gives opposite thermal-compatible signs on the full bank, a strictly positive denominator at an intermediate mixture zero, and bounds on the least field probability.
 
 ## Computations
 

@@ -267,6 +267,8 @@ def replay():
             reference,[10094,3362751534,27282872073,626199633]))
         print('Six fields: positive numerator and denominator whenever the mass spin cone holds.')
     check_four_orbit_extrema(rows[:4])
+    from check_ward_thermal_weight_floor import check_weight_floor
+    check_weight_floor(rows)
     all_four = [center_rows(mean_rows([fields[36,c][h] for h in (0,9,18,27)]),defects[c]) for c in range(8)]
     mean_four = mean_rows(all_four)
     print('Eight starts, four origins, independent draws:', placed([mean_four,mean_four]))
