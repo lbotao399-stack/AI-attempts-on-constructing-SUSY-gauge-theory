@@ -1,0 +1,5 @@
+'mass_log_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'paired_hs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'dyadic_count_payment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'density_variance_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'engineering_a_two' depends on axioms: [propext, Classical.choice, Quot.sound]
