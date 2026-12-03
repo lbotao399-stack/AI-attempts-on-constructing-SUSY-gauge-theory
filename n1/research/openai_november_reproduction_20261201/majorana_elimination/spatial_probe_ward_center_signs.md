@@ -59,4 +59,6 @@ $$
 $$
 These inequalities include zero masses by continuity. The signs concern the full marked cofactor at the fixed temporal source. At $\beta=4\log N$ this bounds cancellation on the entire mass cap. The sign of $M_+-M_-$ still requires an exterior estimate.
 
+For independent temporal-origin averages in the two histories, the [full-time construction](full_time_ward_center_signs.md) determines the optimal universal number of flips at every admitted $N\ge39$.
+
 [Exact sheet-count replay](check_spatial_probe_ward_center_signs.py). Li Botao, human operator. OpenAI Codex calculation, with independent internal OpenAI Codex review by transfer_review.
