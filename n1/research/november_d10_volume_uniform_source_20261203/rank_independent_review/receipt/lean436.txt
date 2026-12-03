@@ -1,0 +1,46 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+
+D10Rank.lean  SHA256 982a5f9b5d4894c4be41fefd538a3d1758bf9cad450544c6a47e145d0667c70a
+$ /workspace/d10_toolchain/lean-mathlib436 -DwarningAsError=true -o /tmp/d10-lean-jvlr7_u8/D10Rank.olean D10Rank.lean
+'D10Review.inertia_add_inertia_neg_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D10Review.finrank_le_finrank_inf_ker_add_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D10Review.negativeIndex_bounds_of_eq_on_ker' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D10Review.inertia_add_rank_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D10Review.rank_left_comp_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D10Review.inertia_gamma_pin_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D10Review.rank_factored_pin_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D10Review.inertia_factored_pin_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D10Review.pinned_endpoint_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+D10Spectral.lean  SHA256 4f6311b7e9fbb16a61276e2a93a2cb4ff4991ddb1fe705dfe18dfc836d1c1079
+$ /workspace/d10_toolchain/lean-mathlib436 -DwarningAsError=true -o /tmp/d10-lean-jvlr7_u8/D10Spectral.olean D10Spectral.lean
+'D10Review.negativeIndex_eq_card_of_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D10Review.spectral_quadratic_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D10Review.inertia_eq_card_negative_eigenvalues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D10Review.inertia_add_inertia_neg_eq_of_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+D10Stability.lean  SHA256 47444ecb5fde0f28969af5c321c81c734d0980654189221471f6712726feb00a
+$ /workspace/d10_toolchain/lean-mathlib436 -DwarningAsError=true -o /tmp/d10-lean-jvlr7_u8/D10Stability.olean D10Stability.lean
+'D10Review.eventually_strictly_negative_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+D10Path.lean  SHA256 5d1f3608fdf4d0de51dca8076f8a7cd86e9db2ae7a73c9abf16e144bc32e4954
+$ /workspace/d10_toolchain/lean-mathlib436 -DwarningAsError=true -o /tmp/d10-lean-jvlr7_u8/D10Path.olean D10Path.lean
+'D10Review.eventually_inertia_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D10Review.inertia_isLocallyConstant_of_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D10Review.zero_mode_of_inertia_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+D10MatrixPath.lean  SHA256 322fa6d1a3a1a192acc8be265e5026508864ddece012be06dca232167e604390
+$ /workspace/d10_toolchain/lean-mathlib436 -DwarningAsError=true -o /tmp/d10-lean-jvlr7_u8/D10MatrixPath.olean D10MatrixPath.lean
+'D10Review.det_zero_of_matrix_inertia_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+D10MassWindow.lean  SHA256 beaab3ebb046c13b761fae1e16bacc3cf1e17036cd725794c27478724e89ea22
+$ /workspace/d10_toolchain/lean-mathlib436 -DwarningAsError=true -o /tmp/d10-lean-jvlr7_u8/D10MassWindow.olean D10MassWindow.lean
+'D10Review.strict_gap_between_masses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D10Review.eventually_mass_continuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+D10OneShot.lean  SHA256 6ddfab61bbcd513643526ea063312f20a9d6bf375f7e7307244514ff0871fdc7
+$ /workspace/d10_toolchain/lean-mathlib436 -DwarningAsError=true -o /tmp/d10-lean-jvlr7_u8/D10OneShot.olean D10OneShot.lean
+'D10Review.zero_of_rank_bounded_pin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'D10Review.one_shot_zero_of_flat_flux_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PASS: 7 modules, 22 axiom audits, all compiler exits 0.
