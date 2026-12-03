@@ -27,7 +27,7 @@ For the denominator a cold field paired with hot field 1 always exceeds the same
 
 Write $d_{ij}$ for the denominator coefficient on fields $i,j$. With hot field 1, the derivative toward cold field 2 evaluated at cold field 0, divided by $2(1-h)$ for $h<1$, is $(1-h)(d_{02}-d_{00})+h(d_{21}-d_{01})$. It is negative at $h=1/20$ and $h=1$ by the interval checks. Concavity makes field 0 the maximizing cold field throughout this range. Thus all denominators are negative for $10^5h\ge18593$. For $15359\le10^5h\le18590$ every numerator is negative, while the denominator takes both signs and vanishes at an intermediate assignment.
 
-At $h=1/2$ with equal within-group weights, outward enlargement of each of the six mean coordinates by $12/10^7$ in both directions preserves both negative determinant signs. This supplies a sufficient tolerance for a comparison to the six unrestricted vacuum-normalized means, whose deviations from these measured means are unknown.
+At $h=1/2$ with equal within-group weights, outward enlargement of each of the six mean coordinates by $12/10^7$ in both directions preserves both negative determinant signs. The exact physical spin inequality $c_2\ge |c_1|$ forces at least one mass-coordinate deviation above this tolerance. The [three-reading sign test and thermal calibration](three_readings_negative_ward_signal.md) give the lower bound and a different finite reference that meets the projected moment constraints.
 
 ## Computations
 

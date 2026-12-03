@@ -12,6 +12,7 @@ sys.path.insert(0, str(here))
 from check_rhmc_ward_first_batches import mean_rows, read_rows
 from check_rhmc_ward_matched_endpoints import aggregate, secant
 from check_rhmc_ward_multiperiod import cross, decimal_bounds
+from check_ward_thermal_calibration import check_thermal_calibration
 
 
 def read_receipt(record):
@@ -88,6 +89,8 @@ def check_four_orbit_extrema(rows):
     common=mean_rows(rows)
     # A simultaneous coordinate perturbation of 12/10^7 covers the same
     # perturbation to both stratum means at equal stratum weight.
+    strata = [mean_rows(rows[0::2]), mean_rows(rows[1::2])]
+    check_thermal_calibration(common, mix(strata, F(7, 125)))
     width=F(12,10**7)
     widened=[[(x-width,y+width) for x,y in channel] for channel in common]
     assert all(v[1]<0 for v in cross([widened,widened])[0])
