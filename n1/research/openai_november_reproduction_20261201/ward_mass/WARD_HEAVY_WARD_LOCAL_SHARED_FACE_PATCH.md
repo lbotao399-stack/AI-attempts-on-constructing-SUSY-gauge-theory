@@ -39,3 +39,7 @@ For a \(3\times3\) connected late patch, the corner, noncorner boundary and cent
 The original signed conditional vacuum tends to one for fixed \(\Lambda\), by the unique pure Wilson maximum and bounded finite-rank coefficient polynomial, with the same reference sign. As in the smaller geometry, the interval in \(N\) is eventual and the fully integrated exterior is not addressed.
 
 [Exact replay](verify_heavy_ward_local_shared_face_graph.py) verifies all the stated trace and wedge constants.
+
+## An analytic sign-reversal control
+
+There is no unconditional negative-sign conclusion even within the family of flat exteriors. For a connected \(\ell\times\ell\) square patch, \(\mathbf1^\mathsf T M_\Lambda\mathbf1=2\ell^2+4\ell\) by counting the two edge directions. By Cauchy–Schwarz in the positive form, \(T_\Lambda\ge\ell^4/(2\ell^2+4\ell)\). For \(\ell=28\) this gives \(5488/15\le T_\Lambda\le392\); hence \(224/5\le u_+\le448/3\). The original limiting \(P/\mathcal A_N^2=1024u_+\) is now strictly **positive**, while the same formula for \(\widehat\delta\) is still strictly positive because \(u_+<4096/3\). This is a shared-face, fully active, finite-patch comparison with the same physical clocks and the same signed AP fermionic cofactor. Only the selected set of active bonds changes. In particular it warns against replacing the actual exterior-weighted measure by a representative favorable flat conditional.

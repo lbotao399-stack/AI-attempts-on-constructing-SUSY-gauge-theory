@@ -118,3 +118,11 @@ assert (T,late,up,P,delta)==(F(58,21),F(464,21),F(-29560,21),F(-30269440,21),F(5
 assert F(709,2)<F(1064,3)
 print('Four independent affine-axis fixtures and all 81 patch coefficients passed.')
 
+
+n=28
+lower,upper=F(n*n,2+F(4,n)),F(n*n,2)
+u=lambda total: (8*total-F(8512,3))/2
+assert (lower,upper)==(F(5488,15),F(392))
+assert (u(lower),u(upper))==(F(224,5),F(448,3))
+assert 0<u(lower)<=u(upper)<F(4096,3)
+print("Exact connected 28x28 sign-reversal bounds passed.")
