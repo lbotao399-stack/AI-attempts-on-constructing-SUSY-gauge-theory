@@ -43,3 +43,7 @@ Both local Lean modules and their two repository dependencies were rebuilt with 
 ## Handoff
 
 On the actual Ward-tuned mass, coupling and source-mixing history, one sufficient next input is a uniform estimate on (8)'s signed angular term along every plane-rotation orbit, with an explicit bulk error and a thermal/volume remainder. It must cover nonradial relative-coordinate tests, all fixed arities and actual physical contact choices. D10 must supply the common four-space distributional limit on the same history, with the specified spatial and temporal exhaustion, justified limit order and volume-uniform continuity. The local contact bounds and finite thermal obstruction require no D10 assumption. No score change is requested. [Frozen D10 acceptance](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/496b64b7c802cf87e13431a8b22630ea45a352a2/n1/milestones/catalog.md#d10)
+
+## Native follow-up: fixed-degree multipoint angular sector
+
+On the same restricted signed mass window, arbitrary fixed scalar mass-source arity has superalgebraically small rotation defect for simultaneous SO(4)-invariant compact weights times relative polynomials of degree <=3. The rank-four residual has one extra proper-hypercubic tensor, with at most binomial(k+2,4) label moments. This does not establish unrestricted angular estimates or the interacting Ward trajectory. [Proof](multipoint_harmonic.md) · [Native independent review and replay](multipoint_review.md).

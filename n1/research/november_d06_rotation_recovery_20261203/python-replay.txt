@@ -1,0 +1,1 @@
+group 192 rank projectors [16, 256, 4096, 65536] mixed rational rotation 6144

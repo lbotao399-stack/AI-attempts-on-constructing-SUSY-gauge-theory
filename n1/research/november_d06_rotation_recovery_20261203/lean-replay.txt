@@ -1,0 +1,7 @@
+'MultiScalarAngular.extra_norm' does not depend on any axioms
+'MultiScalarAngular.extra_pairings' does not depend on any axioms
+'MultiScalarAngular.extra_alternating' does not depend on any axioms
+'MultiScalarAngular.alternating_norm' does not depend on any axioms
+'MultiScalarAngular.pairing_gram' does not depend on any axioms
+'MultiScalarAngular.trace_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiScalarAngular.symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
