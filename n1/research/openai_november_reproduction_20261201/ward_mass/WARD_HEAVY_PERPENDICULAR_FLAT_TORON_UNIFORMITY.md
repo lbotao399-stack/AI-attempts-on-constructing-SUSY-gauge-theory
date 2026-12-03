@@ -19,3 +19,5 @@ To apply the bare Wick proof, first replace *only* local covariance blocks by th
  \widehat\delta_{\rm raw}/\mathcal A_N^2\longrightarrow163840/9.
 \]
 Here the fermion vacuum and source coefficients are divided by the positive *flat-toron* reference Pfaffian in that conditional. This Pfaffian is positive: its untwisted coefficient is positive and it has no zero along commuting twist interpolation, by the real-momentum heavy symbol gap. The conditional signed vacuum in these units tends uniformly to one as the three tilted link laws concentrate at the unchanged local identity. Actual conditional signs after vacuum division are the same. This argument adds no claim about nonflat complements or the canonical score.
+
+The [boundary-phase image replay](verify_flat_toron_boundary_phase_images.py) checks the discrete sums and winding envelopes in 162 high-precision fixtures. It is a convention check, separate from the analytic uniform estimate above.
