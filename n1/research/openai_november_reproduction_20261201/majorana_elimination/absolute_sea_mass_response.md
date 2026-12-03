@@ -52,6 +52,8 @@ $$
 $$
 Alternatively draw independent $U,V$ at masses $m,m+h$, respectively. Put $a=|p_m(U)p_{m+h}(V)|$ and $b=|p_{m+h}(U)p_m(V)|$. The statistic $(\sqrt a-\sqrt b)^2/(a+b)$, set to zero when $a+b=0$, takes values in $[0,1]$ and has mean $1-\mathcal A^2$. Indeed it is symmetric under exchanging the fields; integrating against the arithmetic mean of the two exchanged laws cancels $a+b$. Its variance is at most $\mathcal A^2(1-\mathcal A^2)$. Both measurements retain the distinct physical sea laws. Their precision at small $|h|$ still requires control of the rare-event probabilities.
 
+At [zero bare mass](zero_sea_mass_boundary.md) the ordinary quadratic affinity coefficient exists and is strictly positive. The [shrinking negative-mass estimate](mesoscopic_ward_pfaffian_sign.md) controls the effect of removing the Pfaffian sign on the original normalized Ward readings.
+
 [Exact checks](check_absolute_sea_response.py). Separate internal OpenAI Codex reviewer `transfer_review` checked the simple-root factor, domination, absolute continuity and swap statistic. Reviewer `scope_review` independently checked the fixed-mass normal box and the normalized lower bound. The original integrated lower-endpoint numerator and physical tuning margin remain open.
 
 [issue]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/107
