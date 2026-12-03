@@ -102,7 +102,20 @@ $$
 $$
 Both loops and their common dynamical gauge field enter (5). The variance control is integrated over the indicated positive sea masses.
 
-[Exact finite determinant and moment checks](check_endpoint_pressure_curvature.py). Independent internal OpenAI Codex AI reviewer `scope_review` verified the two rooted gauges, Majorana factor, vertices, fixed-link trace, single-link Hessian and both mass domains, and derived the rational bound in (1). The reviewer also checked the same-loop derivatives and the integrated two-loop identity (4).
+## Massive probes in the original running negative sea
+
+For the absolute physical measure the [full-cap entropy bound, equation (5)](endpoint_pfaffian_pressure.md) gives $H(\nu_{\rm abs}\mid\mu)/V\to0$ uniformly for $|m|\le1/2592$, where $\mu$ is pure Wilson probability. The rooted Maxwell limit and the uniform-integrability estimate (3) of [the entropy proof][entropy] therefore apply throughout this cap. They suffice for the local positive-valence Hessian used to prove (3) above. Let $R=Z_{\rm abs}/Z_m$. The signed physical density relative to $\nu_{\rm abs}$ is $R\,\mathrm{sgn}(p_m)$; the mean sign is $1/R$. Its integrated absolute difference from density one is exactly $R-1/R$. For $m\ge-b/\beta$, $0<b<77/100$, [all-degree normalization, equation (1)](all_period_clipped_normalization.md) bounds $R-1$ by $C_b e^{-c_b\beta^2}$. The modulus of the scaled, flat-subtracted $j$th positive-valence reading is at most $12(j-1)!\beta/u^j$ since $D_u$ has singular floor $u$ and dimension $12V$. Hence (3) holds in the **original signed vacuum** for every sea mass on this running interval, uniformly for valence mass bounded away from zero. In particular it holds at $m=-12/(25\beta)$ for all sufficiently large admitted $N$.
+
+The right side of (2) has a common twice continuously differentiable extension across zero mass. To see this, let $w(p)=1+\operatorname{dist}(p,0)^{-1}$ using periodic momentum distance. The free denominator identity yields $\|S(p)\|\le C/(|m|+\operatorname{dist}(p,0))$ on the bare cap, off the point $(p,m)=(0,0)$. The spin factors of both vertices are bounded. At second derivative order the tadpole is dominated by $Cw^3$, integrable in four dimensions. In the bubble with three resolvents on one leg and one on the other, convolution of $\widehat k^{-2}\in L^{3/2}$ with $w\in L^3$ is bounded, and $w^3\in L^1$. With two resolvents on each leg, the triple integral is finite by Young's inequality with all three exponents $3/2$. These mass-independent majorants also cover the lower derivatives. Dominated convergence proves the extension. In particular $c(0)\le-9/413$.
+
+The third derivative at $m\ne0$ costs at most $C(1+|\log |m||)$. Four resolvents on one leg give the radial integral of $(|m|+|p|)^{-4}$, with the other leg integrated against $\widehat k^{-2}$ as above. For three and two resolvents on different legs use $w^3\in L^{5/4}$ and $w^2,\widehat k^{-2}\in L^{5/3}$. Integrating this bound three times about the common derivatives at zero gives
+$$
+ \left|c(m)-c(0)-m c'(0)-\tfrac12m^2c''(0)\right|
+       \le C|m|^3(1+|\log |m||).
+$$
+In the signed negative sea $m=-12/(25\beta)$ the two ordered valence limits of (3), first $N\to\infty$ at fixed $u>0$ and then $u\downarrow0$, are consequently $c'(0)$ and $c''(0)$ for $j=1,2$. This order keeps the positive valence probe distinct from the mass in the sea Pfaffian. Estimating the same-mass physical Ward current still requires the signed long-time cofactor.
+
+[Exact finite determinant and moment checks](check_endpoint_pressure_curvature.py). Independent internal OpenAI Codex AI reviewer `scope_review` verified the two rooted gauges, Majorana factor, vertices, fixed-link trace, single-link Hessian and both mass domains, and derived the rational bound in (1). The reviewer also checked the same-loop derivatives and the integrated two-loop identity (4), the signed running-sea transfer and the twice differentiable zero-mass extension.
 
 [issue]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/107
 [input]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/c2934dfa1f6f9c671adf2ac97829dd509df3372c

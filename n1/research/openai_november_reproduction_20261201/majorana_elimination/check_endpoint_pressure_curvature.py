@@ -138,6 +138,16 @@ def check_mass_insertions():
 if __name__ == '__main__':
     check_moments()
     check_mass_insertions()
+    # L1 cost for the normalized signed vacuum in terms of its absolute partition.
+    for excess in (0, 1, 5, 37):
+        positive, negative = 41 + excess, excess
+        signed, absolute = positive - negative, positive + negative
+        ratio = sp.Rational(absolute, signed)
+        cost = (positive * abs(ratio - 1) + negative * (ratio + 1)) / absolute
+        assert cost == ratio - 1 / ratio
+    # Three-factor Young at the borderline of the differentiated lattice bubble.
+    assert sum(1 / q for q in (sp.Rational(5, 4), sp.Rational(5, 3), sp.Rational(5, 3))) == 2
+    assert 3 * sp.Rational(5, 4) < 4 and 2 * sp.Rational(5, 3) < 4
     results = [check_matrices(m) for m in (-sp.Rational(1, 2592), sp.Rational(1, 2592))]
     print(sum(results), 'exact coordinate/Fourier Hessians on a thermal four-site fixture')
     print('both one-link determinants, color traces, pressure bound and dynamical two-loop identity passed')
