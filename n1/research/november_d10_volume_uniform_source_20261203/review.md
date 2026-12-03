@@ -104,3 +104,32 @@ de43dc1fd6c66f0049c113deb955ebee8a51d8e5d9110ea6f8216c1335afb6a1  TwoCuts.lean
 aa6e9c4410f7dede0f979f847a2539a971b9889b1be67fca80f17949fba5148b  verify_scalar.py
 ab12346a1d3bfb68aa7914b17a3a40ecc196137a9fc44e03eaad52599af10dff  ../INDEX.md
 ```
+
+## Independent review addendum for the strict-subpole physical probe
+
+I approve this additional bound on the original thermal signed law with a fixed strict mass margin, admissible cubic tilings and a uniformly funded time-slice majorant. The preceding review is preserved verbatim as recorded in commit `eaf549d35c75842caa368fcfb575dd0276863000`. The addendum does not change the frozen D10 assessment.
+
+I verified the unnormalized exceptional-event comass inequality and the good-field sign and strict accretivity in the original PR #53 note. Its native event is common to all spin seams. The source estimate here integrates and normalizes only the intended periodic-space, antiperiodic-time Majorana law. On the good fields the inverse covariance differs by a scalar contact. The external two-form under left-tag Berezin ordering has the opposite sign to that covariance difference. Both the explicit signed expansion and the unweighted norm of its generator were checked. A Takagi pair acts by wedge multiplication with weighted cost t. Accordingly its exponential costs at most exp(λt B/2), independently of the number of source pairs.
+
+The good-field real-probe step uses the strict positive Hermitian part of D′, initially majorizes F†F by R at this precision, and uses H=tR(I+λtR)⁻¹. Expanding the ordered product verifies the Möbius identity without interchanging R and D. Positive sign at t=0, invertibility on the whole nonnegative t path, and charge/chirality symmetry fix the sign of the restored Pfaffian. The remaining scalar determinant costs exp(λt B/2). Thus no extensive determinant is left in the source price. H inherits gauge covariance and slice support. The physical trace bounds its signed whole-space insertion on both mass signs. Only its contribution on the good event has the pointwise positive sign needed for the comparison.
+
+On the exceptional event every output minor is dominated by the undivided degree comass times its row-volume factor, including at a singular field. The sum of the squared row-volume factors is the corresponding elementary symmetric polynomial of FF†. Bounding it by B^(2k)/(2k)! gives the stated exp(βtB/(2c)) factor in the source norm. Expanding CH in orthonormal skew pairs gives the same exponent for the unnormalized restored probe. Each multiplies the native exp(−cβ²) exceptional estimate. This proves the complete physical source price for fixed tB. The strict margin, tiling and specified running coupling are essential imported conditions. No Ward trajectory, volume-independent renormalized field normalization, or statement at the first-pair pole follows.
+
+I independently ran `python3 -I -B verify_subpole.py` and obtained six noncommuting Möbius cases, 96 signed contact coefficients, 18 oriented probe/norm checks and 24 undivided comass checks including singular saturation, all passed. I separately checked 24 strict-majorant rational fixtures with R>F†F. They verified the probe ordering, oriented determinant factorization and complete source-norm comparison with noncommuting R and D. These fixtures check the finite algebra; the volume-uniform assertion uses the cited exceptional-event and thermal-trace arguments.
+
+I ran the following from the same pinned Mathlib checkout with Lean 4.36.0. The process exited zero. The two ring identities printed `propext` alone. The signed good/bad combination and the large-β error bound printed `propext, Classical.choice, Quot.sound`.
+
+```sh
+lake env lean -DwarningAsError=true --stdin < /workspace/d10-301/n1/research/november_d10_volume_uniform_source_20261203/SubpolePhysicalProbe.lean
+```
+
+The primary 43-entry manifest above records the original reviewed checkpoint at `eaf549d35c75842caa368fcfb575dd0276863000`. These six current SHA-256 digests supplement it and supersede its README and index entries. The three new scientific files, the updated receipt, the README and the regenerated index were checked together.
+
+```text
+de8a312ef1f4cfecbce96270f8c490ca713728f3961418d71ac0db1817f779d8  strict_subpole.md
+af3cdb0d9d6e241f5af34a957d3d66e437d16b62ec757d23b5716dfaddaf0c82  SubpolePhysicalProbe.lean
+09316782f2b363749d781774fd7783185bf85802e51187a9d1f9e8ef021834ae  verify_subpole.py
+d65109bc9883f30fa09663042f604a8ead7d12e33bcfb2fe41ee7440b156d73f  README.md
+a29f4ad713383351bdfb40f5af5fb35d4ec0f84ebd3de2f96c1749fbe851a126  validation.md
+b42da8b2245c3c30aeef9eefbeedb7b9bb6e8a5673a67c77c86517d64cc81f6d  ../INDEX.md
+```

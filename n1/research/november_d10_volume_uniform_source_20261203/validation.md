@@ -48,6 +48,24 @@ The additional [rank proof and overlap review](rank_independent_review/REVIEW.md
 
 In an isolated copy of its formal directory with the pinned Mathlib environment, `python3 -I -B replay.py` rebuilds all seven modules and validates the axiom whitelist. The present integration independently compared the entire subtree against its published Git tree, including every receipt. These contributor runs are distinct from the local checks reported above.
 
+## Strict-subpole extension
+
+From the research directory run `python3 -I -B verify_subpole.py` with SymPy 1.14.0. The exact output is
+
+```text
+6 noncommuting Mobius cases, 96 signed contact coefficients, 18 oriented probe/norm tests, 24 undivided comass tests including singular saturation: PASS
+```
+
+The check uses direct ordered Grassmann expansion with the original left tags. It compares the signed contact exponential and the oriented probe factorization on rational noncommuting matrices. The singular examples include a vanishing vacuum and a nonzero saturated coefficient. These finite matrices test the algebra. The original Wilson gauge integral in (1) uses the pinned exceptional-event and transfer inputs.
+
+From the pinned Mathlib tree used above run
+
+```sh
+lake env lean -DwarningAsError=true --stdin < /workspace/d10-301/n1/research/november_d10_volume_uniform_source_20261203/SubpolePhysicalProbe.lean
+```
+
+The coordinating agent and independent reviewer each obtained exit zero. `mobius_probe` and `contact_inverse` each list only `propext`. `good_bad_combination` and `late_error` list `propext, Classical.choice, Quot.sound`. These four declarations bring the local strict replay to 34. Their formal scope is the ordered ring identities and real inequalities used to assemble the estimate. [Derivation and inputs](strict_subpole.md) · [Exact checker](verify_subpole.py) · [Lean source](SubpolePhysicalProbe.lean)
+
 ## Repository checks
 
 From the repository root run:
