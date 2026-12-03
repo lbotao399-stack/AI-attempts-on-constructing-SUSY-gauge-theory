@@ -1,0 +1,1 @@
+PASS midpoint=114 telescope=6720 aliasPrimes=9 noise=160 quaternion=300

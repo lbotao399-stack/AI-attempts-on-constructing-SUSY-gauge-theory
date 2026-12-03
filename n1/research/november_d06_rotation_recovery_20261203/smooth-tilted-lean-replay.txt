@@ -1,0 +1,8 @@
+'SmoothTiltedCovariance.axial_quartic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothTiltedCovariance.axial_direction_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothTiltedCovariance.alias_offset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothTiltedCovariance.inverse_second_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothTiltedCovariance.scalar_covariance_match' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothTiltedCovariance.noise_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothTiltedCovariance.baseline_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothTiltedCovariance.nonzero_base_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
