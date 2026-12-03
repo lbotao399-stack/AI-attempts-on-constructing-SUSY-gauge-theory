@@ -45,3 +45,11 @@ These are operator-norm estimates by bounding the row and column sums of the exp
 This can pay a split resonant sector where the two marks lie near different groups, not only an all-good physical corner. In particular a forced bridge factor remains when each pin is near some soft pair and the earlier unqualified soft-count bound would lose one entire soft factor.
 
 The needed physical occupancy and normalization remain open: the probability of finding a useful split of defect groups and the weighted mean of the bound are not inferred from a pointwise cluster estimate. Dividing an integrated absolute estimate by the original signed partition still requires comparison to that partition (and a genuinely current-relative bound for the heavy Ward gate). No unrestricted Ward sign or proof-gate accounting follows.
+
+## Multiple pins
+
+For \(2p\) reduced pin columns each supported within its specified even-dimensional defect group, let \(2b\) be the number of groups receiving an odd number of columns. Let \(\eta\) bound the norm of the full off-group part, and count \(k\) soft pairs in the block-diagonal part as above. The absolute cofactor is bounded by
+\[
+ \min(1,\eta)^b\, r^{(k-p-b)_+}\prod_{i=1}^{2p}\|v_i\|.
+\]
+In each group use a frame for the pin span; linear dependence in a group gives zero and otherwise the exterior volume is at most the product of its column norms. The complementary block-diagonal compression has at least \(2b\) forced zeros by odd-dimensional skew parity and at least \(2k-2p\) singular values at most \(a\) by the same min-max restriction. After restoring the off-group part these give \(b\) singular pairs at most \(\min(1,\eta)\) and \((k-p-b)_+\) additional pairs at most \(r\). Expand mixed group allocations by multilinearity. In the original marked Schur expansion, count \(p,b\) on the defect-attached pins in each term, not on pins already paired in the regular contraction.
