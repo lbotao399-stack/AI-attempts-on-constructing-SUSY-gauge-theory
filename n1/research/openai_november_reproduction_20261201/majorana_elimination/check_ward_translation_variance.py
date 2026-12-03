@@ -74,6 +74,14 @@ def certify_triangle(rows, image_radius):
 def certify_fixed_mass_root(curves):
     from replay_mass_curve import evaluate, num_tangent, ward
 
+    # The complete center sum and the normalized open adjoint tube at radius
+    # 2^-96 cost less than 2^-52 per projected row and scaled-mass derivative.
+    radius = F(1,2**96)
+    pad = F(1,2**52)
+    assert (2**34+2**20)*radius + F(1,2**53) < pad
+    def enclosed(curve, cell, derivative=False):
+        return [(a-pad,b+pad) for a,b in evaluate(curve,cell,derivative)]
+
     # (origins, weights in thousandths, orientation of dP/dw,
     #  scaled denominator bounds, bounds for the derivative of the fitted mass)
     families = [
@@ -92,15 +100,15 @@ def certify_fixed_mass_root(curves):
         signs = []
         for endpoint in bracket:
             point = (F(endpoint,1000),)*2
-            left,right = (evaluate(curves[h],point) for h in (i,j))
+            left,right = (enclosed(curves[h],point) for h in (i,j))
             p = ward(at_weight(left,right,F(example,1000)))[0]
             assert p[0]*p[1] > 0
             signs.append(p[0] > 0)
         assert signs[0] != signs[1]
         for k in range(16):
             cell = F(k,8)-1,F(k+1,8)-1
-            left,right = (evaluate(curves[h],cell) for h in (i,j))
-            dl,dr = (evaluate(curves[h],cell,True) for h in (i,j))
+            left,right = (enclosed(curves[h],cell) for h in (i,j))
+            dl,dr = (enclosed(curves[h],cell,True) for h in (i,j))
             dw = [difference(v,u) for u,v in zip(left,right,strict=True)]
             for weight,side in ((low,-orientation),(high,orientation)):
                 value = ward(at_weight(left,right,F(weight,1000)))[0]
@@ -125,6 +133,7 @@ def certify_fixed_mass_root(curves):
 
 def cap(directory):
     from replay_mass_curve import evaluate, read_curves, records
+    from replay_center_root import center_probability, field_identity
     from replay_complete_curve import mean_curve
     fixtures = [
         ('complete_cold36.xz',36,16000320,0,(0,2,6),239,73,91),
@@ -143,6 +152,15 @@ def cap(directory):
         rows = [[(a*10**9,b*10**9) for a,b in evaluate(curve,(F(-1),F(1)))]
                 for curve in placements]
         if seed == 16000320:
+            meta = (directory/'center_field36.txt').read_text().split()
+            evidence = dict(zip(meta[5::2],meta[6::2],strict=True))
+            assert field_identity(path,range(n)) == evidence['untranslated_sha256']
+            floor = F(float.fromhex(evidence['cube_pair']))
+            assert floor-4*F(1,2**96) > F(131,250)
+            assert center_probability(floor-4*F(1,2**96)) < F(3,10**23)
+            raw_bound = max(abs(x) for curve in curves.values()
+                            for entry in evaluate(curve,(F(-1),F(1))) for x in entry)
+            assert raw_bound + 2**34*F(1,2**96) + F(1,2**53) < F(1,2**17)
             certify_fixed_mass_root(placements)
         certify_covariance(rows,F(midpoint,10),F(error,10))
         certify_triangle([rows[h] for h in triple],square)
@@ -173,7 +191,7 @@ if __name__ == '__main__':
         directory = Path(tmp)
         for name in ('replay_bond.py','replay_periods.py','replay_mass_curve.py',
                      'replay_center_root.py','replay_complete_curve.py',
-                     'complete_cold36.xz','complete_hot36.xz','complete_cold39.xz'):
+                     'complete_cold36.xz','complete_hot36.xz','complete_cold39.xz','center_field36.txt'):
             data = subprocess.check_output(['git','show',f'{REVISION}:{PACKET}/{name}'],cwd=HERE)
             (directory/name).write_bytes(data)
         sys.path.insert(0,str(directory))
