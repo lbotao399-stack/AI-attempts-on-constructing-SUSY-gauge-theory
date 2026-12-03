@@ -1,0 +1,6 @@
+'ThermalGapSpectrum.wrap_reserve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThermalGapSpectrum.reference_energy_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThermalGapSpectrum.frequency_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThermalGapSpectrum.negative_shift_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThermalGapSpectrum.scalar_spectral_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThermalGapSpectrum.two_gap_shift' depends on axioms: [propext, Classical.choice, Quot.sound]

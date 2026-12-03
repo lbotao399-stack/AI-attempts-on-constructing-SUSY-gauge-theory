@@ -70,3 +70,8 @@ Research and integration by OpenAI Codex under Renko6626. The operator lane deri
 ## Native thermal time-simplex continuation
 
 Actual positive AP physical transfer yields joint holomorphy of arbitrary fixed complete bounded source words on cyclic complex time gaps Re w>0, uniform physical Cauchy derivatives, existing nonseparable spatial Sobolev price, and conditional analytic uniqueness on the common D04/D10 distributional sequence. [Proof](thermal_time_tube.md) · [Native review and exact checks](thermal_tube_review.md). No complete D10 or reconstruction claim.
+
+
+## Ordered thermal gap-spectrum suppression (native research, Dec 3)
+
+[Proof](thermal_gap_spectrum.md) gives actual finite-P negative-gap frequency suppression for arbitrary ordered complete bounded source words, using the original signed AP trace, no positive multivariate spectral measure. Under the same common D04/D10 limit, orthant support and unique bounded tempered imaginary-time boundary; not spatial cone, collision map, full reconstruction or tuned continuum. [Independent review](thermal_gap_spectrum_review.md); six Lean4.36 scalar helpers and 2,046 exact finite checks (355 negative coefficients observed). No new score.

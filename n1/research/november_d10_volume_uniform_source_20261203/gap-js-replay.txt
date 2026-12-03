@@ -1,0 +1,1 @@
+PASS 730 gap-shift, 188 negative-frequency bounds, 355 negative signed coefficients, 648 exact DFT, 240 direct complex traces, 240 wrap reserves
