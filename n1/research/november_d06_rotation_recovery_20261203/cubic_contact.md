@@ -13,7 +13,7 @@ $$
 
 The normalized antisymmetric color tensor and reverse order at the second endpoint fix the sign. The spin indices of each are symmetric by fermion anticommutation. Let $V=\operatorname{Sym}^3(\mathbb C^4)$ with the induced Hilbert norm. For a lift $S$ of $R\in SO(4)$ we use $S\gamma(v)S^{-1}=\gamma(Rv)$ and $S^TCS=C$. The labels are $U=S^{\otimes3}|_V$ and its dual; the central lift $-1$ acts by $-1$ on each odd singlet. For a matrix test $F(x,y)$ dual to $X(x)\bar X(y)$ we write the bilinear trace pairing $\operatorname{tr}(K_{xy}F(x,y))$. Its rotated test is $F^S(x,y)=U F(R^{-1}x,R^{-1}y)U^{-1}$. These are the target source transformations. They require no continuous rotation map on the lattice links.
 
-**Exact kernel.** In a common chart the signed normalized spin matrix $\langle X(x)\bar X(y)\rangle$ is
+**Exact kernel.** In the spin trivialization of the lifted chart the signed normalized spin matrix $\langle X(x)\bar X(y)\rangle$ is
 
 $$
  K_{xy}^{(3)}=\begin{cases}
@@ -34,6 +34,8 @@ Give $\chi$ dimension $3/2$ and $D_{\rm phys}=D/a$. The engineering-normalized l
 $$
  T_a(F)=a^4\sum_x a^{-11}\left[b^3\operatorname{tr} F(x,x)+\sum_{\mu,\sigma=\pm1}\operatorname{tr}(A_{\sigma\mu} F(x,x+\sigma ae_\mu))\right]. \tag{2}
 $$
+
+Equations (1) and (2) use the same lifted spin frame for the test and its rotation. The raw seam-coded components already give these formulas if both supports and their one-bond collars avoid the chosen AP cut. Otherwise let $s(x)\in\{\pm1\}$ be the transition from the lifted frame to the raw frame. On a nearest-neighbor bond in the chart, the raw kernel has block $\epsilon_{xy}A_{\sigma\mu}$ with $\epsilon_{xy}=s(x)s(y)$, equal to $-1$ across the temporal cut. Each cubic endpoint is odd. The raw dual tests are therefore $s(y)F(x,y)s(x)$ and $s(y)U F(R^{-1}x,R^{-1}y)U^{-1}s(x)$, with $F$ in the lifted frame. The bond and dual-test signs cancel in the trace. The jets below differentiate the smooth lifted test. The compact witnesses can be placed with their collars away from the cut.
 
 Define the jet densities at the anchor, including the matrix trace,
 
