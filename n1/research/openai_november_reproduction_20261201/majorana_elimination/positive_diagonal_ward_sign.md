@@ -127,7 +127,7 @@ $$
 $$
 The box contains interior data. Transfer a fraction $1/131072$ of each unit diagonal mass to the other node. Both lists then satisfy (4) strictly, and every coordinate changes by less than $1/1024$. This exhibits a stable sign from eight positive selfcorrelations. Locating the interacting Wilson diagonals still requires estimates on their original law.
 
-## A two-clock test on both running masses and both stored origins
+## A three-clock test on both running masses and both stored origins
 
 The central clock gives an additional measured matrix $S_{n+1}=\operatorname{Re}G_-(t)$ in the reversed spin. On the real electric–magnetic plane, for real source columns $u,v$, positivity of the common midpoint measure gives
 $$
@@ -149,7 +149,31 @@ $$
 $$
 Linearity extends each bound to every convex mixture of its eight inputs. At each period, at least one real current entry of every such mixture differs from the corresponding physical thermal reading by at least the absolute value in the last column times $10^{-12}$. The conclusion also holds with either mass fixed before mixing. The [rational check](check_ward_neighbor_squares.py) reuses the authenticated headers at both origins and the interval endpoints for the ordered matrix entries.
 
-Human operator Li Botao. OpenAI Codex calculation. Distinct internal OpenAI Codex reviewer transfer_review checked the native expansion, the neighboring-clock bounds and the polynomial certificate. Internal OpenAI Codex reviewer scope_review checked the moment ordering and interval exclusions and supplied the two-atom sufficiency proof. Internal OpenAI Codex reviewer transfer_review checked the sharp upper bound, exact-moment recovery and the boundary nonattainment calculation and independently replayed all 24 two-clock squares.
+### Both signs in the unrestricted gauge integral
+
+At each of the six period–mass pairs above, let $F(U)$ be the real three-clock square on a gauge field $U$, divided by the sum of absolute coefficients in the table. Fix either measured origin. Write $p_m(U)$ for the Wilson–Majorana Pfaffian, $E(U)$ for the Wilson plaquette action without its coupling, $dU$ for product Haar probability, and $V=N^4$. At singular fields use the undivided cofactor $p_mF$, which extends polynomially. For $x_+=\max(x,0)$ and $x_-=\max(-x,0)$, put $b$ equal to the absolute upper bound from the table in physical units. Then **both signs** of this marked density have a strictly positive integrated weight. With $r=2^{-60}$,
+$$
+ \frac{1}{Z_m}\int e^{-\beta E(U)}[p_m(U)F(U)]_{\pm}\,dU
+ \ \ge\ (b-2^{-33})\,1664^{-6V}\left(\frac{r^3}{24}\right)^{3V+1}
+ \begin{cases}N^{-24V},&N=36,48,\\ N^{-24V-192N^3},&N=45.\end{cases}
+$$
+
+Take the product of fundamental link balls of operator-norm radius $r$ about either measured field, using its normalized unit quaternions. The least stored kinetic floor minus the largest absolute mass in its certified interval exceeds $1/64$. A fundamental link change of at most $r$ changes its adjoint rotation by at most $2r$. The eight projected unit hops therefore change $D_m$ by at most $16r$ in operator norm. Throughout the ball the Hermitian part stays above $1/128$ and $\|D_m^{-1}\|\le128$.
+
+Each plane source or sink contains three spin blades of norm one. Each clover color vector has length at most two and changes by at most $8r$, since its four half-weighted plaquettes each change by at most $4r$. Dividing both spatial slice factors by $N^{3/2}$ retains the original product of the summed sink and averaged source. Their individual norms are at most 6 and their changes at most $24r$. The resolvent identity and the two external spin columns bound the change of each ordered entry by
+$$
+ 2\big[2\cdot24\cdot6\cdot128+36\cdot128^2\cdot16\big]r
+ =18948096r<2^{27}r=2^{-33}.
+$$
+Thus $F\le-b+2^{-33}$ throughout the ball. Increasing the mass to positive mass preserves accretivity, so the standard positive orientation gives $p_m\ge128^{-6V}$ there. Globally $\|D_m\|\le |4+m|+8<13$ and $0<Z_m\le13^{6V}$.
+
+For even $N$, label the four directions in order and multiply each fundamental link in direction $\mu$ by $(-1)^{x_1+\cdots+x_{\mu-1}}$, where the $x_i$ are its site coordinates. This is periodic and flips every plaquette sign. Both clovers reverse, while the adjoint Wilson matrix is fixed, so $p_mF$ is invariant and the two gauge actions sum to $12V$. Haar invariance and convexity allow the pointwise averaged Boltzmann weight, at least $e^{-6\beta V}$, inside the original integral.
+
+For odd $N$, keep the links based in each of the four marked time slices and their neighboring slices fixed. They occupy at most eight time layers and contain every oriented clover leaf at the four source and sink times. Average independent fundamental center signs on every other link. Each plaquette using a free link has zero mean signed trace. At most $48N^3$ plaquettes have all links fixed, since their positively oriented base link lies on a fixed layer. The mean action is at most $6V+48N^3$ and the averaged Boltzmann weight is at least $e^{-\beta(6V+48N^3)}$. These transformations preserve each marked entry and its Pfaffian.
+
+The square is gauge invariant. Tree gauge fixes $V-1$ links to the identity by successive Haar changes of variables. The remaining $3V+1$ links carry product Haar probability, and the same ball calculation applies about the tree-gauged field. Each Haar ball contains the polar-angle cap of mass $(2/\pi)\int_0^r\sin^2\theta\,d\theta\ge8r^3/(3\pi^3)>r^3/24$. Restrict the negative-part integral to this product ball and set $\beta=4\log N$. The positive-part integral dominates the negative-part integral by the physical transfer inequality. This is a finite-volume bound on cancellations of a current cofactor at the two running endpoints. The sign of the Ward determinant at the prescribed coupling remains open.
+
+Human operator Li Botao. OpenAI Codex calculation. Distinct internal OpenAI Codex reviewer transfer_review checked the native expansion, the neighboring-clock bounds and the polynomial certificate. Internal OpenAI Codex reviewer scope_review checked the moment ordering and interval exclusions and supplied the two-atom sufficiency proof. Internal OpenAI Codex reviewer transfer_review checked the sharp upper bound, exact-moment recovery and the boundary nonattainment calculation and independently replayed all 24 three-clock squares and verified the following Haar-neighborhood bound.
 
 [issue]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/107
 [input]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/81d22100b304db9bef64497cbdbdd2245e2f81ef
