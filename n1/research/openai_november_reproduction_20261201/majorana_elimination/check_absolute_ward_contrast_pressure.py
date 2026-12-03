@@ -1,7 +1,7 @@
 """Exact moments for the centered cap and both physical source directions."""
 
 from fractions import Fraction
-from itertools import product
+from itertools import combinations, product
 from math import comb
 from pathlib import Path
 from runpy import run_path
@@ -105,12 +105,41 @@ def check_mass_cap():
         assert ((q-p)*h).trace() == ((q-p)*h*q + p*h*(q-p)).trace()
 
 
+def axis_trees():
+    edges = list(combinations(range(4),2))
+    trees = []
+    for trial in combinations(range(6),3):
+        groups = [{i} for i in range(4)]
+        for idx in trial:
+            x,y = edges[idx]
+            joined = [part for part in groups if x in part or y in part]
+            groups = [part for part in groups if part not in joined]+[set.union(*joined)]
+        if len(groups)==1:
+            trees.append(trial)
+    assert len(trees)==16
+    for weights in product(range(3),repeat=6):
+        tree = max(trees,key=lambda t:sum(weights[i] for i in t))
+        for i,(x,y) in enumerate(edges):
+            reached = {x}
+            for _ in range(3):
+                for j in tree:
+                    if weights[j]>=weights[i] and reached.intersection(edges[j]):
+                        reached.update(edges[j])
+            assert y in reached
+    triangle = {0,1,3}  # 01, 02, 12
+    assert max(len(triangle.intersection(t)) for t in trees)==2
+    assert max(len({0,1,2}.intersection(t)) for t in trees)==3
+    assert max(len({0,5}.intersection(t)) for t in trees)==2
+    print('Six-plane bottleneck paths passed for 729 weight assignments on 16 axis trees.')
+
+
 if __name__ == "__main__":
     if not __debug__:
         raise RuntimeError("Run with assertions enabled")
     count = centered_cap()
     check_anchors()
     check_mass_cap()
+    axis_trees()
     print(f"{count} quaternion monomials, 11 reproducing moments, "
           "two spin-trace anchors at four periods, 12 cap pulse recurrences, "
           "and three projection trace identities passed.")
