@@ -2,6 +2,31 @@
 
 Wilson–Majorana B08.3.3, [Issue 107](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/107). At $m=-1/2592$, $\beta=4\log N$, $t=N/3$, use the mass, mixing and supercurrent columns of the [three-reading transfer calculation](three_readings_negative_ward_signal.md). The two histories in each determinant are independent draws. The following weights describe finite field populations.
 
+## Ordered matrices at four period-36 source times
+
+At the four source times $0,9,18,27$ on each of the eight [complete period-36 backgrounds](rhmc_ward_continued_fields.md), resolve all four ordered electric and magnetic entries at $t-1,t,t+1$ in each spin. Here the field measurement averages only these four time origins. The [eight completed Slurm outputs](ward_thermal_planes36.json.xz) contain all 32 original and split-source solves. The [interval replay](check_ward_thermal_planes.py) matches the direct six readings to the previous field records and independently reconstructs them from the ordered entries.
+
+Sum the reversed-spin [positive three-clock squares](positive_diagonal_ward_sign.md#a-three-clock-test-on-both-running-masses-and-both-stored-origins) with the following vectors and weights.
+$$
+\begin{array}{r|rrrr}
+ \text{weight}&u_E&u_B&v_E&v_B\\\hline
+ 21&0&1&0&-1\\
+ 1&0&3&1&-3\\
+ 2&1&3&1&-3
+\end{array}
+$$
+The three coefficient matrices at $t+1,t,t-1$ in electric–magnetic order are
+$$
+ \begin{pmatrix}2&6\\6&48\end{pmatrix},\qquad
+ \begin{pmatrix}4&3\\3&-96\end{pmatrix},\qquad
+ \begin{pmatrix}3&-9\\-9&48\end{pmatrix}.
+$$
+The sum of the absolute coefficients on the ordered real entries is $62+106+69=237$. After division by $237$ and averaging all Wilson-weighted fundamental lifts, the upper endpoints on fields $0,\ldots,7$ in units of $10^{-12}$ are
+$$
+ (-11669,-11431,-60157,-111375,-10446,-39834,-10803,-13307).
+$$
+For the lift error, each entry has two spin columns, sink and source norms at most six after the spatial normalization, and inverse norm at most 105. Twice the resulting bound times the [probability of a center defect](rhmc_ward_continued_fields.md#computations) bounds the change of the mean. The physical square is nonnegative for every temporal origin. Hence **every choice of the eight field weights** at these four origins misses a physical ordered entry by at least $10446/10^{12}$. The [six-coordinate calibration](ward_thermal_weight_floor.md) uses all 36 origins. Its positive projected moment representation does not supply the ordered matrices for the four-origin measurement.
+
 ## Period 42
 
 Give chain 3 probability $h$ and chain 0 probability $1-h$. At each field average over all 42 source origins and integrate all fundamental lifts with their Wilson weights. The four earlier origins and the two source-field digests come from the [matched-field archive](rhmc_ward_continued_fields.md). The [sixteen completed jobs](ward_complete_origins42.json.xz) supply the missing 38 origins on each field. The [exact replay](check_ward_complete_origins.py) checks both field hashes, all solver intervals, job identities and the center-error bounds.
@@ -37,4 +62,4 @@ $$
 $$
 for every thermally admissible point of the widened segment. The unrestricted Wilson law would therefore have to leave this entire neighborhood to have nonpositive numerator at this period and mass.
 
-Li Botao, human operator. OpenAI Codex calculation. Internal OpenAI Codex reviewer scope_review independently reconstructed the 84 field–origin readings, both zeros, the tangent exclusions and the widened determinant bounds.
+Li Botao, human operator. OpenAI Codex calculation. Internal OpenAI Codex reviewer scope_review independently verified the period-36 ordered coefficients and all eight upper endpoints, and reconstructed the 84 period-42 field–origin readings, both zeros, the tangent exclusions and the widened determinant bounds.
