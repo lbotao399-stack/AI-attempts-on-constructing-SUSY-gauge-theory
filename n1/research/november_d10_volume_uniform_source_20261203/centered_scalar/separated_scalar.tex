@@ -1,0 +1,112 @@
+\documentclass[11pt]{article}
+\usepackage[margin=0.9in]{geometry}
+\setlength{\emergencystretch}{2em}
+\usepackage{amsmath,amssymb,mathtools,booktabs}
+\usepackage[hypertexnames=false]{hyperref}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\id}{\mathbf1}
+\newcommand{\E}{\mathbb E}
+\newcommand{\HS}{\mathrm{HS}}
+\newcommand{\HH}{\mathrm{HH}}
+\newcommand{\vol}{\mathrm{vol}}
+\title{Which spatial modes can carry the separated scalar mass covariance?}
+\author{Local research for Renko6626 \quad Wilson--Majorana, Issue 301}
+\date{3 December 2026}
+\begin{document}
+\maketitle
+\paragraph{Result.}
+On the original signed, temporally antiperiodic Wilson--Majorana trajectory, the part of the centered scalar insertion with at least one leg of bounded physical covariant spatial frequency has cutoff- and volume-uniform norm. On the running cubes the entire transfer spectral measure of the true scalar agrees in total variation, to superalgebraic accuracy, with that of the insertion restricted on both legs to frequencies above $\sqrt\eta\,\beta^{2/5}/\ell$. This threshold tends to infinity at each fixed physical period. High transfer-energy contributions also admit quantitative removal. What remains is a specified slow-transfer matrix element between two high spatial legs. Its thermal Laplace budget is open. The original pressure gives a logarithmic improvement for arbitrary compact profiles. On fixed positive bare-mass intervals a local Haar integration-by-parts argument proves that the positive-sea two-loop self variances diverge in physical units, even for zero-mean smears. At negative cap mass regular Pfaffian zeros make two absolute-moment estimates fail at finite lattice size for disjoint temporal supports. These results identify losses in the candidate proofs; they leave the separated physical covariance open.
+
+\paragraph{Scope and normalizations.}
+Take spatial cubic side $N_s$, temporal extent $N_t$, physical units $aN_s=\ell_s$, $aN_t=\ell_t$, periodic space and AP time. Write $x=1+m>0$, $W=\sum_{i=1}^3[I-(T_i+T_i^*)/2]$, $0\le W\le6I$, $B=xI+W$. The six spin--color coordinates per spatial site are the two canonical spins times three adjoint colors. For real $\phi$ with compact support in a cube of physical diameter $R$, write $\Phi_{yy}=\phi(ay)I_6$, $D=xB^{-1/2}\Phi B^{-1/2}$. Use the actual hole insertion $A=U^*\mathrm d\Gamma(D^{\mathsf T})U$ of the polar decomposition $G^{1/2}L=UT^{1/2}$. Here $T$ is the positive transfer of the original signed law on the Gauss subspace, $Z=\Tr T^{N_t}$, and $\omega(O)=\Tr(T^{N_t}O)/Z$. The path integral with marks is compared only to its own partition. For a log-mass perturbation $x\exp(u f_i(y))-1$ the first insertion is $-x\sum_y f_i(y)\Sigma_{iy}$. The second derivative contains the mass-coordinate contact $-x\sum f_i g_i\langle\Sigma_i\rangle$ with the spatial sum understood. In the transfer Hessian subtract the full equal-slice excess
+\[
+ \omega\big[U^* \mathrm d\Gamma((Q-D^2)^{\mathsf T})U+
+ U^* M(I-UU^*)M U\big],\quad
+ M=\mathrm d\Gamma(D^{\mathsf T}),\quad
+ Q=x B^{-1/2}\Phi^2 B^{-1/2}
+\]
+for a diagonal quadratic test and polarize for two tests. The second term vanishes for the injective dense-range Wilson realization on the Gauss subspace. The first is generally nonzero. Do this once for the original source. No spectral pieces below define alternate contact prescriptions.
+
+The eigenvalues $\lambda_i>0$ of $T$ define $E_{ij}=a^{-1}\log(\lambda_i/\lambda_j)$ for $\lambda_i>\lambda_j$. For a self-adjoint $O$, let $v(O)$ be the vector of its centered entries $(O-\omega(O)I)_{ij}$ with weights $\lambda_i^{N_t}/Z$ for $\lambda_i>\lambda_j$. At degeneracies include the whole compressed block with weight $\lambda_i^{N_t}/(2Z)$ per ordered entry and energy zero. Thus $\nu_O(F)=\|\id_F(E)v(O)\|^2$, $L_s(O)=\|e^{-sE/2}v(O)\|^2$ and $\|v(O)\|^2\le\omega((O-\omega(O))^2)\le\|O\|^2$. The exact real cyclic covariance satisfies
+\[
+ C_d=L_{ad}(A)+L_{\ell_t-ad}(A).
+\]
+If both physical gaps between temporal supports exceed $s>0$, the two-clock weights are at most $2 e^{-sE}$. For disjoint physical smears $f_i(y)=a b(ai)\phi(ay)$, $g_i(y)=a c(ai)\psi(ay)$, summation costs $2(a\sum |b|)(a\sum |c|)\sqrt{L_s(A_\phi)L_s(A_\psi)}$ by cyclic Cauchy--Schwarz (use the full two-clock kernel for different real profiles). There is no $a^3$ multiplying the spatial sum at a dimension-three scalar insertion: $a^3$ from the slice measure cancels $a^{-3}$. In the prescribed additive physical mass convention use $f_i(y)=a b(ai)\phi(ay)/x$ in the log-mass coordinate. Each scalar leg then gives $-A/x$ for the original $\Sigma$ convention, and each pair carries $x^{-2}$. Any prescribed further multiplicative matching factor acts on its own leg. Uniform bounds here are for the specified logarithmic bare mark; the task does not supply a multiplicative scalar renormalization bound or a Ward root.
+
+\section*{1. A local one-particle trace norm on every gauge field}
+Let $P_\kappa=\id_{[0,(a\kappa)^2]}(W)$ and $Q_\kappa=I-P_\kappa$ at every spatial link history. Then
+\begin{equation}
+ \|P_\kappa\Phi\|_{1}\le C(1+R\kappa)^3\|\phi\|_\infty .
+ \tag{1}
+\end{equation}
+The constant is independent of $N_s,N_t,a,\kappa,m,\beta$ and of the field. If $a\kappa>1$, use $\|P_\kappa\Phi\|_1\le 6\sum |\phi(ay)|$ and count the sites of its physical support. Otherwise set $t=(a\kappa)^{-2}\ge1$. The Poisson walk expansion of the heat kernel gives
+$\|[e^{-vW}]_{zy}\|\le p_v(z,y)$, where $p_v$ is the scalar continuous-time torus walk with rate one per axis. On the cubic torus $h=\sup_{zy}p_{t/2}(z,y)\le C(t^{-3/2}+N_s^{-3})$ by the Fourier sum and $1-\cos(2\pi k/N_s)\ge8 k^2/N_s^2$ on centered labels.
+
+Cut the support cube into $O((1+R\kappa)^3)$ lattice boxes of side at most $\lceil\sqrt t\rceil$, using physical coordinates or their periodic lift. Each meets at most $C\min(t^{3/2},N_s^3)$ sites. For one such box $J$ choose a site $y_0$ in it, let $d$ be the periodic graph distance, set $w(z)=\exp(-d(z,y_0)/\sqrt t)$ and $K=e^{-tW/2}$. We have $\sum_z w(z)^2\le C\min(t^{3/2},N_s^3)$. The squared Hilbert--Schmidt norms obey
+\begin{align*}
+ \|K w\|_2^2&\le 6 h\sum_z w(z)^2\le C,\\
+ \|w^{-1}K\Phi_J\|_2^2
+ &\le 6 h |J|\|\phi\|_\infty^2
+   \sup_{y\in J}\E_y\exp(2d(X_{t/2},y_0)/\sqrt{t})\le C\|\phi\|_\infty^2 .
+\end{align*}
+Indeed $p^2\le hp$, the walk lifts from an independent walk in each coordinate, and the expectation is at most a fixed factor times $8\exp[(3t/2)(\cosh(2/\sqrt t)-1)]$. As $t\ge1$ this is bounded. The factorization
+$P_\kappa\Phi_J=(P_\kappa e^{tW})(K w)(w^{-1}K\Phi_J)$ and $\|P_\kappa e^{tW}\|\le e$ prove (1). The actual projection can have arbitrarily large rank as the spatial period grows. For flat links, nonnegative $\phi$ and $1/\ell_s\ll\kappa\ll1/a$, its trace against $\Phi$ grows like $\kappa^3\int\phi$, so that power is sharp for this method.
+
+Define $A^{\HH}_\kappa=U^*\mathrm d\Gamma((Q_\kappa D Q_\kappa)^{\mathsf T})U$. The projections commute with $B$. Since $\Phi-Q\Phi Q=P\Phi+Q\Phi P$, $x\|B^{-1/2}\|^2\le1$, and $\|\mathrm d\Gamma(J)\|\le\|J\|_1$ for self-adjoint $J$ on the hole space,
+\begin{equation}
+ \|A-A^{\HH}_\kappa\|\le 2C(1+R\kappa)^3\|\phi\|_\infty .                 \tag{2}
+\end{equation}
+It includes mixed terms between low and arbitrarily high spatial modes.
+
+\section*{2. The physical measure carried by those modes}
+On the actual cubic family $N=N_s=N_t$, $3\mid N$, $N\ge36$, $\beta=4\log N$, $|m|\le1/2592$, take $a=\ell/N$. A pinned native theorem gives absolute $c,\eta>0$ such that, uniformly in the mass,
+\begin{equation}
+ p_N=\Pr_{\rm slice}\{N^2\lambda_{\min}(W)\le\eta\beta^{4/5}\}
+        \le\exp[-cN^3\beta^{-1/5}].                                     \tag{3}
+\end{equation}
+Use $\kappa_* = \sqrt\eta\,\beta^{2/5}/\ell$. The middle operator for $A-A^{\HH}_{\kappa_*}$ vanishes outside the event in (3), and its norm is at most $12 S$, with $S=\sum_y|\phi(ay)|$. To identify its thermal event probability, let $J=G^{1/2}E^*v^{1/2}K_g^{1/2}$ on the physical space, $T=J^*J$. The notation $E$ here denotes the mass-independent pair shear and $K_g$ the Wilson kinetic convolution. If $M^2=vEGE^*$, then $J=V M K_g^{1/2}$ with $V$ a fiberwise unitary. The hole state is $(JJ^*)^{N}/Z=V(MK_gM)^NV^*/Z$. Scalar multiplication by the gauge event commutes with $V$, so (3) is the probability in this very pairing. All factors except $K_g^{1/2}$ are invertible on the finite-volume compact gauge fiber. The strictly positive character coefficients at $\beta>0$ make $K_g^{1/2}$ injective with dense range on the Gauss subspace. Thus the polar unitary is legitimate, including in the preceding contact calculation.
+It follows that
+\[
+ \|v(A)-v(A^{\HH}_{\kappa_*})\|\le12S\sqrt{p_N},\qquad
+ \|\nu_A-\nu_{A^{\HH}_{\kappa_*}}\|_{\rm TV}
+   \le144 S^2\sqrt{p_N}.                                                \tag{4}
+\]
+For the second inequality factor the difference of the squared weighted entries and use Cauchy--Schwarz, $\|v(A)\|,\|v(A^{\HH})\|\le6S$. Each observable has its own true thermal centering. Equation (4) holds for arbitrary bounded energy filters, includes the zero atom and both cyclic arcs. At every fixed $\ell$ it is $O_{\ell,\phi,M}(N^{-M})$ for each $M>0$. This remains so through any fixed polynomial engineering factors. Uniformity of a prescribed renormalization still requires its actual growth bound.
+
+\paragraph{A quantitative upper transfer-energy cutoff.}
+Fix physical $s>0$ and reference length $r_0>0$ and take $a<r_0$. For $M>0$ set $E_{\max}=(6+M)s^{-1}\log(r_0/a)$. Since $\|v(A^{\HH})\|^2\le36 S^2=O_{R,\phi}(a^{-6})$, the contribution to $L_s(A^{\HH})$ at $E>E_{\max}$ is $O_{R,\phi,r_0}(a^M)$. Thus on running cubes the exact missing budget can already be restricted to $E\le E_{\max}$ and $W>(a\kappa_*)^2$ on both legs. These are transfer \emph{differences}, including the thermally weighted equal-eigenvalue block.
+
+\paragraph{Removing a larger spatial region at high transfer energy.}
+At every cutoff, for any physical $\kappa_0>0$, $\delta>0$, set $\kappa_n=2^n\kappa_0$ and $sE_n=6n\log2+(1+\delta)\log(1+n)$. In the disjoint energy interval $[E_n,E_{n+1})$ form the amplitude of $A-A^{\HH}_{\kappa_n}$ with its own centering. The sum of its squared Laplace norms over the bands is at most
+\[
+ 4C^2(1+R\kappa_0)^6\|\phi\|_\infty^2
+           \sum_{n\ge0}(1+n)^{-1-\delta}.
+\]
+This is an actual same-law, volume-independent bound, including both mixed spatial legs. At fixed $\ell$ along the running cubes this amplitude tends to zero in the weighted norm: each fixed band is dominated by the rare event (3) eventually, and the displayed sum is a common summable majorant. Alternatively replace $\kappa_n$ by $\max(\kappa_*,\kappa_n)$; on the bands with $\kappa_n\le\kappa_*$ the same operator and (4) apply jointly, and the remaining band tail tends to zero as $\kappa_*\to\infty$. The complementary amplitude is precisely the pair of centered high-spatial legs in each band. The two amplitudes interfere. Boundedness of the complementary weighted norm is equivalent to the requested bound by the Hilbert-space triangle inequality. Vanishing of the difference of their squared norms only follows once the complementary norms are bounded. Equation (4) separately gives unconditional total-variation control for the fixed $\kappa_*$ cut.
+
+\section*{3. Why a uniform operator norm cannot pay the remainder}
+Take a nonzero real smooth compact $\phi$ and fix its sign $\epsilon$ and nested physical cubes $J\Subset J'$ on which $\epsilon\phi\ge b>0$. Let $r$ be the distance of $J$ to the complement of $J'$. The empty hole sector and the state filling all six hole modes at every site of $J$ are Gauss singlets, because each adjoint rotation has determinant one. Either may be tested with a constant gauge wavefunction. On the filled state the expectation of $\epsilon\,\mathrm d\Gamma(D^{\mathsf T})$ is $\tr(\id_J\epsilon D)$. Since $B=(x+3)I-H$ with $\|H\|\le3$ and $H$ of range one, the binomial series gives
+\[
+ \|\id_{(J')^c}B^{-1/2}\id_J\|\le C_x[3/(3+x)]^{\lfloor r/a\rfloor}.
+\]
+Consequently that expectation is at least
+\[
+ 6|J|\{b x/(x+6)-C_xx(b+\|\phi\|_\infty)
+             [3/(3+x)]^{2\lfloor r/a\rfloor}\},
+\]
+where $|J|$ counts its lattice sites and constants are uniform on the bare cap. The empty state gives zero. The polar unitary preserves both tests. Every centered operator norm $\inf_c\|A-cI\|$ thus grows at least as $c_\phi a^{-3}$. Removing one soft leg at any fixed $\kappa$ leaves this divergence by (2), and even the growing $\kappa_*$ costs only $O_\ell(\beta^{6/5})$ there. It holds for zero-spatial-mean profiles as well. It proves nothing divergent about the thermal Hilbert norm, which weights these states very differently.
+
+\input{pressure_and_crossings.tex}
+\input{positive_two_loop.tex}
+
+\paragraph{The signed law and the limiting order.}
+The newer same-sea two-loop theorem is integrated on a fixed strictly positive mass interval and has uniform spatial insertions. Its negative-sea extension first holds the valence mass strictly positive and takes the valence-to-zero limit after the running-lattice limit. In a proved strict subpole band the original undivided coefficients permit replacement, with superalgebraic accuracy at fixed separated physical times, by connected covariance of two explicit gauge condensates on the same sea. That two-condensate covariance and membership of the prescribed Ward mass in that band are separate analytic conditions. A homogeneous scalar pressure derivative, a gap for a valence probe or a mass calibration on a different history cannot evaluate it.
+
+First let $a=\ell/N\to0$ on each admitted physical torus with common coupling, wavefunction and mass calibration, then increase $\ell$. The spatial edge input (3) is a theorem for the stated cubic running family. Equation (1) and its energy-band bound apply more generally at the actual source mass $x>0$. Neither step identifies a Ward root, a continuum distributional extension at contact, or an interacting volume limit.
+
+\paragraph{Provenance.} Local checkpoint based on the existing Issue 301 PR 304, head \href{https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/ba2b6a1023e0e1a560862e2364f9c134c8185799}{\texttt{ba2b6a1023e0}}. Upstream PR 268 was also inspected at \href{https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/60051f903ef3031c005fed1e5e0ab4eabbeaa576}{\texttt{60051f903ef3}}; its added Ward diagonal contrasts and single-link conditional identities do not estimate the scalar covariance here.
+Frozen catalog and Issue 301 input main \href{https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/496b64b7c802cf87e13431a8b22630ea45a352a2}{\texttt{496b64b7c802}}. Transfer and scalar pins \href{https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/08bc3c13cca38c738da264e87c6c21c447b149ab}{\texttt{08bc3c13cca3}}; see \href{https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/08bc3c13cca38c738da264e87c6c21c447b149ab/n1/research/openai_november_reproduction_20261201/majorana_elimination/signed_scalar_susceptibility.md#L68-L124}{signed scalar susceptibility, lines 68--124}, \href{https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/08bc3c13cca38c738da264e87c6c21c447b149ab/n1/research/openai_november_reproduction_20261201/majorana_elimination/physical_spatial_resolvent.md#L47-L84}{physical spatial resolvent, lines 47--84}, \href{https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/08bc3c13cca38c738da264e87c6c21c447b149ab/n1/research/openai_november_reproduction_20261201/majorana_elimination/even_gauge_representatives.md#L5-L34}{even gauge representatives}, and the \href{https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/754083e61b016004fcf2ecfa3fafdd1ecddb4b28/n1/research/openai_november_reproduction_20261201/majorana_elimination/endpoint_pressure_curvature_coefficient.md#L77-L116}{updated susceptibility, lines 77--116}. The \href{https://github.com/yang-mills-group/OpenAI-QCD-20261104/blob/53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7/proof/YM/Massive/Reservoir/Norm.lean#L14-L32}{November QCD normalized density norm} and \href{https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/SU5/FiniteGaugeData/LocalLimit/Transfer/Bridge.lean#L105-L140}{chiral ratio transfer} each require supplied physical prices. The former's integrated normalized full-coefficient norm and the latter's two priced densities have not been proved here for the Majorana hierarchy.
+
+Local derivation by OpenAI Codex under the Issue 301 operator Renko6626; the covariant spatial estimate and the rare-event source transfer were developed with the C14 research agent; the energy-band partition and centered conventions were independently audited by a separate OpenAI Codex review agent. These are analytic arguments and finite replays, not a formalization or an external refereeing claim.
+\end{document}

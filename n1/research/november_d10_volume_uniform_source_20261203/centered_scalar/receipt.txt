@@ -1,0 +1,58 @@
+Local replay on the pinned Issue 301 worktree. Exact unless a floating-point tolerance is explicitly reported. These checks do not establish cutoff uniformity.
+
+$ OPENBLAS_NUM_THREADS=1 python3 -I -B replay.py
+exact centered transfer: all 13 lags, full degeneracy atom, asymmetric pair weights and rare-event TV
+exact 4^3 spatial Wilson trace: total 381/28, both-high 90/7, soft trace 3/4
+native nonflat 4^3: 3 soft color modes, 4096 heat blocks, one-leg S1=1.0548513609, factored bound=28.8850953738, max identity error=5e-17
+exit=0
+
+$ OPENBLAS_NUM_THREADS=1 python3 -I -B check_haar_score.py
+225 exact SU(2) Haar Casimir pairings; both integration-by-parts identities use this adjointness
+true AP 2^3 x 4 thermal link, m=1/2592: exact native trace derivative agrees with 48 x h'(1+2h), numerical value 5.4589283349
+true AP 2^3 x 4 thermal link, m=1/5184: exact native trace derivative agrees with 48 x h'(1+2h), numerical value 5.4586408722
+exit=0
+
+$ OPENBLAS_NUM_THREADS=1 python3 -I -B pressure/check_pressure.py
+Heterogeneous hole excess and four noncommuting complex relative contractions passed.
+1875 rational folded-time count checks passed, including equal energies.
+Flat 2^4 Wilson cube passed all three seam changes, profile dissemination, and radial phase.
+Two colored AP Wilson histories passed the full connected mixed derivative, smooth time subtraction, and spatial difference identity.
+Nonnormal AP Wilson inverse passed the coordinate-phase commutator and weighted Hilbert–Schmidt bounds.
+exit=0
+
+$ OPENBLAS_NUM_THREADS=1 python3 -I -B seams/check_symbol.py
+PASS (3, 3, 3, 3), 324 coordinate inequalities, F(0)=1.133903497, log-mass coordinate contact=1.344612084
+PASS (3, 3, 3, 2), 216 coordinate inequalities, F(0)=1.098766012, log-mass coordinate contact=1.304266572
+exit=0
+
+$ OPENBLAS_NUM_THREADS=1 python3 -I -B seams/check_variance.py
+PASS nonnormal Wilson-resolvent trace comparison and mixed resolvent identity
+PASS Pauli single-edge coefficient 48h(1+h) and h' integrand
+PASS four exact compact SU(2) score integration-by-parts readings
+PASS flat Wilson incidence, diagonal 252, off-diagonal 24, summed 1296
+exit=0
+
+$ OPENBLAS_NUM_THREADS=1 python3 -I -B crossings/replay.py
+AP Matsubara vs residue, 64 momenta × 3 cap masses × 7 lags: max norm error 2.56e-15
+Exact 2³ × 4 two-cut mixed Majorana coefficient: direct temporal inversion agrees; lim ε² C₂(δ₀)=1/16
+exit=0
+
+$ OPENBLAS_NUM_THREADS=1 python3 -I -B crossings/check_split_response.py
+Both homogeneous split root branches: exact d/d(log z) det(I−M) = −2σq.
+N_t=6, σ=-1: full 12×12 stencil is singular; 4 exact independent unmarked-layer mass cofactors agree and are nonzero.
+N_t=6, σ=+1: full 12×12 stencil is singular; 4 exact independent unmarked-layer mass cofactors agree and are nonzero.
+N_t=9, σ=-1: full 18×18 stencil is singular; 7 exact independent unmarked-layer mass cofactors agree and are nonzero.
+N_t=9, σ=+1: full 18×18 stencil is singular; 7 exact independent unmarked-layer mass cofactors agree and are nonzero.
+N_t=9, unsplit two-spin charge, disjoint zero-mean probes: first cofactors vanish and direct mixed cofactor -2/9999 agrees exactly.
+exit=0
+
+$ OPENBLAS_NUM_THREADS=1 python3 -I -B crossings/check_spatial_crossing.py
+Exact N_t=36 AP Fourier sector, full 12-dimensional spin-color Wilson symbol: two x/y angles and three temporal slab marks reduce to the periodic x3 recurrence.
+Exact mean-zero spatial fixture: product-one x3 layer change gives weighted scalar response −2/10001.
+exit=0
+
+$ OPENBLAS_NUM_THREADS=1 python3 -I -B crossings/check_joint_crossing.py
+Joint mean-zero separated probe: two-spin Schur = Fourier root second derivative 121/624; mixed derivative in w direction 103/624.
+Joint mean-zero separated probe: two-spin Schur = Fourier root second derivative 121/624; mixed derivative in w direction 233/624.
+Exact two-root product identity BF²−4B AF².
+exit=0
