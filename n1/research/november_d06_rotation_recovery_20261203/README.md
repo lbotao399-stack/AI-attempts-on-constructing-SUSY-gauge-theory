@@ -1,5 +1,7 @@
 # D06 rotation defects in the original Wilson–Majorana source functional
 
+The continuation establishes a sharp $O(a^2)$ arbitrary-rotation bound for separated, propagating gluino and curvature sources at a signed Ward mass calibrated at fixed physical distance. It also treats nonradial mass tests at logarithmic gauge coupling on a different, restricted signed mass window. [Theorems, calendars, verification and remaining interacting estimate](separated_rotation.md)
+
 An exactly computable three-gluino equation-of-motion source distinguishes a diagonal rotation defect from a thermal one. After all power-divergent contacts are removed, a compact, spin-polarized test still has an order-one rotation defect. An explicit finite contact subtraction restores arbitrary physical rotations for this ordered pair with a sharp $O(a)$ error. A second example has separated ordinary gluino sources and a nonzero defect after gauge integration. [Local contact theorem](cubic_contact.md), [thermal theorem](thermal_obstruction.md)
 
 | Assignment | Record |
