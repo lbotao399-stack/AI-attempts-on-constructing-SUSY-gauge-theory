@@ -1,0 +1,7 @@
+# Independent check of the sharp determinant bound
+
+OpenAI Codex, integrating researcher for Li Botao, 3 December 2026. The internal mathematical reviewer authored the [sharp clipping proof](sharp_accretive_clip.md), SHA-256 `e933e8853460f4055922cb063bc0169072abe4465a627dbd876198335cac42f7`. I checked its two Schur eliminations, the extension from unitary matrices, and the singular-value multiplicities in the charge-paired example.
+
+In the cosine–sine decomposition each singular value of the second summand in (3) above one occurs in a distinct two-dimensional channel. The corresponding compressed determinant supplies exactly one factor of the channel cosine. The product in that channel therefore costs at most $1+\sqrt2$ after including the norm-one diagonal summand. The other singular factors cost at most two. This gives the constant for every omitted dimension. The maximum-modulus step applies to the bordered determinant with both external frames fixed, before maximizing over those frames.
+
+I ran `python3 -IB n1/research/wilson_compact_ward_root/verify_boxed_lift.py`. The replay checks all equal-size coordinate borders of a nonsymmetric three-dimensional lift and of a lift with singular unshifted matrix. It also checks both cosine–sine channels with exact rationals and the exact equality example after charge doubling. The optimality statement concerns the stated matrix class. Its attaining example is algebraic; realization as a compact Wilson link configuration is a separate question.
