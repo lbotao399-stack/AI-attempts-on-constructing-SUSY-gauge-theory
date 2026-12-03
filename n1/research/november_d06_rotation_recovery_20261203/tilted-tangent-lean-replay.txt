@@ -1,0 +1,8 @@
+'TiltedTangentMixture.periodic_green_recurrence_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TiltedTangentMixture.four_label_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TiltedTangentMixture.variance_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TiltedTangentMixture.positive_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TiltedTangentMixture.mixture_kurtosis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TiltedTangentMixture.noise_retune' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TiltedTangentMixture.explicit_mode_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TiltedTangentMixture.mode_lower_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
