@@ -1,0 +1,15 @@
+# Forward even/odd PW overlap as a three-slice rank-two Pfaffian
+
+Use the [even area-cost forward trial](WARD_FORWARD_PW_TRIAL_AREA_NORM.md) with its plaquette character polynomial \(h\). An odd partner of the same cost is \(h c^\dagger(w_p)\zeta\), with \(\zeta\) the Fock vacuum and \(w_p\) the pure-creation color/spin coefficient of the [native scalar-plaquette commutator](WARD_NATIVE_CURRENT_NONZERO_BY_LINK_COMMUTATOR.md). Divide the coefficient only by its stated local coherent factors (use \(w_p\) before multiplication by \(vF\)); this is a local finite PW polynomial. The tree-gauge Haar lower cap can choose a single non-tree edge at angle of order \(\beta^{-1/2}\) in a subcap, with other edges sufficiently near identity, so the independent corner spin coefficient \(\gamma_0(\gamma_i\pm\gamma_j)\) yields \(\|w_p\|\ge c\beta^{-1/2}\). This incurs only a fixed subcap pressure and a factor \(\beta^{-1}\) in the lower native \(A\)-norm. Touched spin caps increase by \(O(1)\), leaving \(e^{CV}\) normalized inverse-form cost. For the upper plain Haar norm use the bounded local coefficient and the same triangular integration. Gauge covariance of the coefficient makes the trial physical. These are two bona fide native form-domain trials; their overlap with \(J_\chi\) is not supplied by the unpadded commutator.
+
+For their actual padded overlap, keep the original chronological leaf kernels. Integrate the three spatial fields \(U,V,W\) with scalar \(h(U)h(W)v(U)v(V)v(W)k(U,V)k(V,W)\). Insert the complete coherent linear pin at \(V\), with its original magnetic clovers and literal four oriented electric leaves on \(U\to V,V\to W\). Evaluate \(F_U F_V[\chi] F_W\) by the pinned three coherent Berezin slice actions and the two consecutive coherent overlaps, left boundary \(\langle c^\dagger(w_p(U))\zeta|\psi_U\rangle\) and right vacuum boundary \(\langle\bar\psi_W|\zeta\rangle=1\). There is no additional seam or thermal closure inside this open slot; both AP arcs enter the later physical Gram, not this kernel. The Fock scalar on each triple is the ordered two-pin coefficient of the combined skew matrix \(Q\) of dimension \(36V\):
+\[
+ [z]\operatorname{Pf}(Q+z(u v^{\mathsf T}-v u^{\mathsf T})),
+\]
+with \(u,v\) the original ordered pin columns. This is coefficient extraction at singular blocks as well as invertible ones, and keeps the full Fock pairing. Do not replace \(F\) by an unpaired vacuum/one-particle compression: its left annihilator and right creator exponentials contribute through intermediate sectors.
+
+The integrand reduces to finite skew elimination rather than enumeration of Fock occupancy, but remains a signed three-field integral in genuine Wilson units. In the deconvolved shorthand the exact identity
+\[
+ [AKL_\chi KA,f]=A(K[L_\chi,f]K+[K,f]L_\chi K+KL_\chi[K,f])A
+\]
+exhibits why retaining only the scalar-potential commutator would be wrong. The chronological supplier includes the added terms automatically. A nonzero uniform lower bound in these particular trials is still missing.
