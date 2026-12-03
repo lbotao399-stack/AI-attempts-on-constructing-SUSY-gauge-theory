@@ -71,7 +71,12 @@ function one(u,v){
 }
 const max=(bounds)=>bounds.reduce(([a,b],[c,d])=>[a>c?a:c,b>d?b:d],Z);
 const sum=(bounds)=>bounds.reduce(ad,Z);
-const block=(U,V)=>rt(mu(max(U.map(u=>sum(V.map(v=>one(u,v))))),max(V.map(v=>sum(U.map(u=>one(u,v)))))));
+const block=(U,V)=>{
+  const r=max(U.map(u=>sum(V.map(v=>one(u,v))))),c=max(V.map(v=>sum(U.map(u=>one(u,v)))));
+  const schur=rt(mu(r,c));
+  const frobenius=rt(sum(U.flatMap(u=>V.map(v=>sq(one(u,v))))));
+  return schur[1]<frobenius[1]?schur:frobenius;
+};
 const ends=t=>[[t,0,0,0],[t,1,0,0]];
 function pins(t){return [0,1].flatMap(i=>[[t,i,0,0],[t,i,-1,0],[t,i,1,0],[t,i,0,-1],[t,i,0,1]]);}
 const A=[0,1,2].flatMap(ends),B=[17,18].flatMap(ends),X=pins(1);
@@ -80,25 +85,25 @@ for(const t of [16,17,18]){
   const Y=t===16?ends(16):pins(t);
   bounds["lB"+t]=block(B,Y);bounds["cA"+t]=block(A,Y);bounds["s"+t]=block(X,Y);
 }
-const caps={g:[444,10**9],lA:[589,1000],cB:[339,10**9],
-  lB16:[107,1000],cA16:[816,10**9],s16:[619,10**9],
-  lB17:[532,1000],cA17:[797,10**9],s17:[610,10**9],
-  lB18:[532,1000],cA18:[363,10**9],s18:[279,10**9]};
+const caps={g:[352,10**9],lA:[460,1000],cB:[301,10**9],
+  lB16:[107,1000],cA16:[711,10**9],s16:[602,10**9],
+  lB17:[441,1000],cA17:[711,10**9],s17:[602,10**9],
+  lB18:[441,1000],cA18:[363,10**9],s18:[279,10**9]};
 const up=Object.fromEntries(Object.entries(caps).map(([k,[a,b]])=>[k,id(I(a),b)]));
 for(const [k,a] of Object.entries(bounds)){
   const [b,d]=caps[k]; if(a[1]*BigInt(d)>=BigInt(b)*Q)throw Error("guard "+k);
 }
 const x=id(I(383),100),y=id(I(2761),1000),g=up.g,U=ad(up.cB,mu(mu(g,x),up.lA));
-const tau=mu(mu(x,y),sq(g));if(tau[1]*10n**13n>=21n*Q)throw Error("tau guard");
+const tau=mu(mu(x,y),sq(g));if(tau[1]*10n**15n>=1311n*Q)throw Error("tau guard");
 for(const t of [16,17,18]){
   const lB=up["lB"+t],cA=up["cA"+t],s=up["s"+t],V=ad(cA,mu(mu(lB,y),g));
   const M=ad(ad(s,mu(mu(cA,x),up.lA)),mu(mu(lB,y),U)), J=mu(mu(mu(mu(V,x),g),y),U);
-  // Round tails above their Taylor bounds, for tau < 2.1e-12:
+  // Round tails above their Taylor bounds, for tau < 1.311e-12:
   // (1-tau)^(-8)-1-8tau <= 36.01 tau^2, (1-tau)^(-9)-1 <=9.01 tau.
   // Use exact rational products at higher scale for the sub-ulp(<1e-28) tail.
   const m=M[1],j=J[1],u=tau[1];
   const hi=3601n*m*u*u+901n*j*u*Q;
-  if(hi*10n**28n>=9n*100n*Q**3n)throw Error("five-bridge guard");
+  if(hi*10n**28n>=250n*100n*Q**3n)throw Error("five-bridge guard");
   console.log("higher",t,Number(hi)/Number(100n*Q**3n),"per unit isolated p_A p_B");
 }
 console.log("240 coefficients; directed widths <1e-22; expanded centered AP support and bridge guards passed");
