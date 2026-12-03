@@ -1,0 +1,13 @@
+# Massive covariant dressing on the constant non-Abelian obstruction field
+
+Replace the [root-stopped harmonic extension](ODD_STOPPED_WALK_CONDITIONING_AND_CURVATURE_OBSTRUCTION.md) by the massive spatial Green row \(K_\mu(a,x)=(\Delta_U+\mu^2)^{-1}(a,x)\), where \(\mu=1/L\) and \(1\ll L\le N/(1+M_0)\). The covariant Laplacian transforms at both endpoints, so whitening the row Gram \(M=\sum_x K_\mu(a,x)K_\mu(a,x)^\ast\) defines three orthonormal covariant root vectors and hence a unit odd Clifford blade. This is globally defined: the diagonal block at \(a\) is bounded below by \((12+\mu^2)^{-1}I\), by the operator bound for the three-dimensional covariant Laplacian.
+
+On the previously problematic constant spatial links of angle \(O(M_0/N)\), the joint symbol satisfies two-sided comparability
+\[
+ c(|k|^2+\mu^2)\le\Delta_U(k)+\mu^2\le C(|k|^2+\mu^2).
+\]
+Here the lower claim follows from the explicitly polarized adjoint gap test, and the upper one from \(\|I-e^{ik_j}R_j\|\le C(|k_j|+M_0/N)\) and \(M_0/N\le\mu\). Parseval gives \(M=N^{-3}\sum_k(\Delta_U(k)+\mu^2)^{-2}\asymp L I\); compare low-mode balls and 3D shells including the zero mode. Therefore the rescaled row \(K_\mu/\sqrt L\) has uniform whitening at these same bounded-action backgrounds. It does not claim uniform whitening on arbitrary bounded-action configurations.
+
+The massive inverse admits the geometrically killed walk expansion of \((6+\mu^2-\text{covariant adjacency})^{-1}\); orthogonal rotations along any walk give pointwise domination by the positive ordinary massive Green. The usual three-dimensional lattice massive Green estimate \(C e^{-c d/L}/(1+d)\) and its periodic image sum then give, up to constants, squared row mass \(\le C L e^{-cR}\) outside \(RL\) for \(1\ll L\ll N\). With a whitening floor like the one above, the normalized packet thus retains an exponential spatial tail rather than full support in its norm.
+
+At flat links the variation formula is \(\delta K=-K\,\delta\Delta\,K\). For the link \(\ell=(u,v)\) its scalar coefficient in the adjoint generator convention is \(a_{\ell x}=h_u G(v,x)-h_v G(u,x)\) with \(h_y=G(a,y)\). Split as \(h_u(G(v,x)-G(u,x))+(h_u-h_v)G(u,x)\), square and sum over \(\ell,x\); translation invariance bounds the result by \(C\|h\|_2^2\|\nabla h\|_2^2\). The finite torus norms obey \(\|h\|_2^2\asymp L,\ \|\nabla h\|_2^2=O(1)\) by the 3D Fourier sums. Whitening divides the squared frame cost by \(\|h\|_2^2\); projection off the common internal color rotation can only reduce it. Thus the normalized-Fock flat derivative cost stays \(O(1)\) at scale \(L\). The separated actual AP Gram, physical measure tail, and thermal kinetic response of the massive dresser remain to be proved.
