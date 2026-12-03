@@ -1,0 +1,11 @@
+# The spatial part of the marked pre-collar electric gradient
+
+Use the [one-link soft response tests](ODD_SOFT_COLLAR_RESPONSE_SOURCE_TESTS.md) with the original positive pre-collar norm, not a phase-quenched measure. At a link where the actual state has a spatial Wilson multiplication, separate just \(Y=e^{-c\beta S_\ell}B_f X\), with \(S_\ell\) the sum of incident spatial plaquette defects and \(X\) retaining spectator Wilson factors, independent AP arcs and the remaining transport. Keep the exact fermionic/spin contact map in \(B_f\). Product rule gives
+\[
+ \sqrt M\le c\beta(\mathbb E_Y|\nabla_\ell S_\ell|^2)^{1/2}
+ + \|e^{-c\beta S_\ell}(\nabla_\ell B_f)X\|/\|Y\|
+ + \|e^{-c\beta S_\ell}B_f\nabla_\ell X\|/\|Y\| .
+\]
+Here \(\mathbb E_Y\) is the normalized positive \(\|Y\|^2\) readout and \(M\) is the link electric Casimir in that same state. Exactly for a plaquette quaternion \(q\), the link gradient of \(1-\operatorname{Re}q\) is bounded in squared norm by \(C(1-(\operatorname{Re}q)^2)\le2C(1-\operatorname{Re}q)\), with inverse links treated by a tangent isometry. Cauchy across the bounded number of incident plaquettes yields \(|\nabla S_\ell|^2\le C'S_\ell\). Thus an actual marked local action of order \(\beta^{-1}\) pays the spatial term at order \(\sqrt\beta\); without this marked estimate the deterministic supremum pays order \(\beta\), sufficient for polynomial soft response at \(\beta=4\log N\) *if* the remaining terms also have that bound. Differentiating the Pfaffian independently or shifting the spatial term to another arc loses the displayed normalization. Both fermionic and differentiated propagated-source terms still need native relative control.
+
+A weaker sufficient readout avoids requiring a finite first Casimir moment. The one-link bound \(r_j(\beta)\ge e^{-6j(j+1)/\beta}\) directly gives \(D_\beta/\|Y\|^2\ge\langle Y,e^{-(6/\beta)C_2}Y\rangle/\|Y\|^2\). A polynomial lower bound on this single local heat overlap bounds \(D_\gamma/D_\beta\) polynomially. The overlap is one Brownian-link contraction of the same original marked state and is nonnegative after integration; its pointwise translated integrand need not be nonnegative. A polynomial incoming weight below a fixed multiple of \(\sqrt\beta\) suffices. This overlap is not yet estimated.
