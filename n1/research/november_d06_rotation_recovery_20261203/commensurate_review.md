@@ -1,0 +1,13 @@
+# Independent reviews of the rational rotation comparison
+
+The independent Codex calculation on [the review branch at `ca416eae4609494df8ff25e62a18e8f9a54c5120`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/ca416eae4609494df8ff25e62a18e8f9a54c5120) was incorporated with its provenance at `9cff86d9b8b64f017cce7af0bb6a39e973c2f143`. Both commits contain the identical 23-file Git tree `a1058461b4dfadf3835497b12d32e18063a4b771` under `commensurate/`. Human operator Renko6626 supplied the following independent native AI review results through the coordinating research thread.
+
+| Independent reviewer | Scope and reported outcome |
+|---|---|
+| `proof_audit` | Passed the independent dense SU(2) factor construction, the algebraic hypotheses for the Bourgain–Gamburd spectral gap, the one-derivative loss in the Morrey estimate and the requirement to evaluate the same functional along the full test orbit. |
+| `counterexample` | Passed the Haar macro-loop obstruction, the two-cutoff comparison and the exact deck and coincidence geometry. |
+| `fresh_scope_audit` | Passed the original signed gauge comparison with $O(q^4/\beta)$ cost for the stated bare trace rows, whose limiting reading is the identity, and checked the donor and comparison inputs. All five exact Python programs passed on independently obtained source. Under Lean 4.36 the 22 declarations of `FiniteRotation.lean` and three of `HaarShell.lean` passed the strict check. The one `HoppingCut.lean` declaration passed at trust level zero with the existing `if_neg` deprecation under that newer compiler. |
+
+The integrating author reran the five Python commands and all three separate Lean invocations listed in the [pinned validation record](commensurate/validation.md) on the imported tree. All exited zero with Python 3.12.14, pinned Lean 4.19.0, `-t0` and `-DwarningAsError=true` for the Lean modules. The bridge check counted 1,152 dyadic orthogonal frames and gave $2/81$ for the coincidence mask. The geometry program checked $1847628740140688/104810746006828125<1/16$ at $d=4096$. The two other path checks verified a nine-hop minimum, the staircase areas and the signed coefficient $-4^{-234}$. The gauge checker verified six noncommuting rational path disks and 75 exact transfer inequalities. The printed Lean axiom lists were subsets of `propext`, `Classical.choice`, `Quot.sound`.
+
+The result reduces covariance on a controlled orbit to one calibrated generator and proves a finite separated Wilson–Majorana obstruction to exact commensurate substitution. The physical estimate for that generator on the tuned interacting measure remains open. [Scientific scope and proof](commensurate/README.md)
