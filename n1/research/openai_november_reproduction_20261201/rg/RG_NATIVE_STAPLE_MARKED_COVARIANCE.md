@@ -33,3 +33,26 @@ To obtain the analogous small remainder, subtract \(M_*\), the same mark evaluat
  \end{aligned}
 \]
 All expectations here are on the same original good exterior. If physical source sheets stay distance of order \(N\) from every pivot of the active square, the additive bound is exponentially small in \(N/\beta\), with the original explicit polynomial spatial sum factors. This is absolute control, not relative to a possibly smaller signed current. The exterior-averaged signed Ward lower bound, prefix-dependent marks, heavy endpoint and compatible critical mass history are not addressed.
+
+## Longer heat times with a directly computable subtraction
+
+On the middle of each side keep a pivot every \(K\) bonds, with \(K\) above a fixed large constant and \(K=o(\beta)\). The retained transverse-volume proof is unchanged even for side lengths greater than \(\beta\): the cubes remain disjoint, \(\ell=o(N)\), and their inverse-volume expense is \(o(\beta^{-1})\). The upper scale in the uncompensated construction was for a vanishing path-to-anchor error, not positivity. On each straight side the distance from any fixed pivot is bounded below by distance in that side's coordinate, so
+\[
+ \sup_i\sum_{j\ne i}e^{-2c d(i,j)/\beta}\le C(1+\beta/K)
+\]
+and likewise for columns. Thus the native conditional covariance proof still applies, even at \(J=O(\beta\log\beta)\), with heat time of order \(\log\beta\).
+
+There is a useful alternative to computing all predictable conditional drifts. Set \(g_i^*\) to the actual full AP log-Pfaffian derivative with all pivots set to their fixed staple centers, and \(m_i^*=g_i^*/s_i\). The first and second derivatives of \(g_i\) in \(j\ne i\) both retain the two off-diagonal site Green factors, by the finite-rank formulas; mixed Wilson derivatives of separate links vanish. The one-coordinate weak comparison in the [native staple action lemma](RG_NATIVE_STAPLE_ACTION_DROP_AND_WEAK_COMPARISON.md), applied telescopically, gives \(|Eg_i-g_i^*|\le C(\beta^{-1}+K^{-1})\). The conditional covariance estimate using the two row/column bounds gives
+\[
+ \operatorname{Var}(g_i)\le C\beta^{-1}\sum_{j\ne i} e^{-4c d(i,j)/\beta}\le C/K.
+\]
+The operator \((I-C^\mathsf{T})^{-1}\) has bounded \(\ell^2\) norm by its row and column contraction. The predictable drift thus differs in mean from \(m_i^*\) by \(O((\beta\sqrt K)^{-1}+\beta^{-2})\), by conditional Jensen and the original first-moment expansion. Unitary path telescoping bounds the error in replacing all predictable drifts by \(m_i^*\) by \(O(J/(\beta\sqrt K)+J/\beta^2)\) times the Lipschitz norm of the test. The resulting compensation uses one directly specified all-center inverse, with no conditional-expectation oracle.
+
+For the fixed-exterior compensation the product test \(F=f(\prod e^{-m_i^*}h_i)\) is uniformly Lipschitz in each pivot with constant \(\operatorname{Lip}(f)\). The native covariance estimate directly gives \(|\operatorname{Cov}(M,F)|\le C\beta^{-1}(\sum b_j)\operatorname{Lip}(f)\). Thus
+\[
+ |E[MF]-EM\,(e^{T\Delta/2}f)(1)|\le
+ C\left[|EM|\left(\frac{J}{\beta^2}+\frac{J}{\beta\sqrt K}\right)+\frac{\sum b_j}{\beta}\right]\|f\|_{C^4}.
+\]
+The subtraction in this marked comparison is held fixed from the vacuum. Varying the subtraction with the source would require its derivative as a separate contact.
+
+For example take \(K=\lceil\beta^\kappa\rceil\), \(0<\kappa<1\), \(J=\lfloor a\beta\log\beta\rfloor\), and \(\ell\) of order \(JK\). At fixed spin \(j\) and \(2a j(j+1)/3<\kappa/2\), multiplying the anchored character test by \(e^{2j(j+1)T}\) still gives vanishing conditional unmarked error as \(\beta\to\infty\): \(T\le(a/3)\log\beta\) and the error before this factor is \(O(\log\beta/\sqrt K)\). Remote Wick contacts remain absolutely suppressed after this polynomial amplification. This gives a directly computable same-history scale comparison at diverging heat time, not concentration of the anchors or control of a signed scalar with unknown normalization.
