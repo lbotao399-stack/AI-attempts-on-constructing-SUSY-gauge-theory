@@ -1,0 +1,5 @@
+'mixed_odds_reset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'minorization_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'involution_even_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'decomposed_negative_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'source_price' depends on axioms: [propext, Classical.choice, Quot.sound]
