@@ -1,0 +1,1 @@
+PASS Schur=387 reset=774 conditional=4096 near=12 total=5269

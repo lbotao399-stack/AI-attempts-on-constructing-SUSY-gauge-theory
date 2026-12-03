@@ -60,3 +60,8 @@ On the same restricted signed mass window, arbitrary fixed scalar mass-source ar
 ## Full logarithmic mass Hessian frozen-loop rotation reduction (native research, Dec 3)
 
 [Proof](frozen_loop_rotation.md) on the actual strict-subpole original signed law: the ordinary full two-mass Hessian decomposes, after frozen-lift marked comparison, into a direct fermionic loop and logarithmic diagonal contact, each isotropic up to O_P(a²β⁸), plus the exact unresolved scalar gauge covariance under the tagged all-AP mixture. No subtraction necessary for angular defect; no differentiation of the lift and no division on original singular backgrounds. [Separate review](frozen_loop_review.md); seven Lean4.36 scalar helpers and 27,582 exact finite tests. No tuned trajectory, complete D06 or score.
+
+
+## Disjoint-collar reduction of the lifted mass Hessian gauge covariance (native research, Dec 3)
+
+[Proof](disjoint_collar_covariance.md) uses actual positive strict-subpole lift, full alarm read collars, reset-based two-patch Schur determinant odds, and near-field hypercubic Taylor. With R=C_p β² the full signed H3 angular defect reduces up to O_P(a²β^16)+O(a^p) to unconditional covariance of bounded disjoint annular cylinders under the SAME tagged lift. No marginal mixing/decay follows. [Independent review](collar_covariance_review.md), eight Lean4.36 helpers and 5,269 finite exact fixtures. No new score.
