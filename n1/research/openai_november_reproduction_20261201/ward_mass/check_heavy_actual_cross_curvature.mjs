@@ -43,5 +43,23 @@ for(let N=3;N<30;N++)for(let l=0;l<10;l++){
  if(lhs!==rhs)throw Error("AP reindex");
  ap++;
 }
-console.log({spin,ap});
+
+let bianchi=0;
+for(let n=3;n<9;n++)for(let l=0;l<8;l++){
+ const V=n**3;
+ const sh=(r,i,d)=>{const p=n**i,a=Math.floor(r/p)%n;return r+((a+d+n)%n-a)*p;};
+ const a=Array.from({length:3},()=>Array.from({length:V},()=>rnd(63)-31));
+ const p=(i,j,r)=>a[j][sh(r,i,1)]-a[j][r]-a[i][sh(r,j,1)]+a[i][r];
+ const f=(i,j,r)=>p(i,j,r)+p(i,j,sh(r,i,-1))+p(i,j,sh(r,j,-1))+p(i,j,sh(sh(r,i,-1),j,-1));
+ const s=(i,j,k,r)=>f(j,k,sh(r,i,1))-f(j,k,sh(r,i,-1));
+ for(let r=0;r<V;r++){
+   const e=s(0,1,2,r)+s(2,0,1,r)-s(1,0,2,r);
+   if(e) throw Error('linear clover Bianchi sign');
+   const avg=(i,r)=>a[i][r]+a[i][sh(r,i,-1)];
+   if(f(0,1,r)!==(avg(1,sh(r,0,1))-avg(1,sh(r,0,-1)))-(avg(0,sh(r,1,1))-avg(0,sh(r,1,-1)))) throw Error('four-leaf/centered mismatch');
+   bianchi+=2;
+ }
+}
+console.log({spin,ap,bianchi});
+
 
