@@ -1,0 +1,20 @@
+# Covariant endpoint cancellation recovers bounded kinetic gradient on a buffered chart
+
+Use the [near-Coulomb whitening chart](ODD_MASSIVE_DRESSER_NEAR_COULOMB_CHART_BOUND.md) and replace the endpoint-separated \(O(L)\) estimate by the actual covariant differences. Write \(K=(\Delta_R+L^{-2})^{-1}\), and \(D,D_R\) for the scalar and covariant oriented edge difference operators, respectively. On a **global** chart with \(\|I-R_{xy}\|\lesssim L^{-1}\) and \(\|\sum_{y\sim x}(I-R_{xy})\|\lesssim L^{-2}\), one has for any \(g\)
+\[
+  (\Delta_R-\Delta_0)g=D^\ast F_g+Wg,\qquad
+  \|F_g\|\lesssim L^{-1}\|g\|,\quad \|W\|\lesssim L^{-2}.
+\]
+Indeed the skew connection coefficient \(K_{xy}^{\rm skew}=(R_{xy}-R_{yx})/2\) is antisymmetric on oriented edges. Write \(\sum_y K_{xy}^{\rm skew}g_y=\sum_y K_{xy}^{\rm skew}(g_x+g_y)-(\sum_y K_{xy}^{\rm skew})g_x\). The first sum is the divergence of the antisymmetric edge flux; the second uses the near-Coulomb condition. The symmetric part is a finite-range coefficient \(O(L^{-2})\), because \(R\) is orthogonal. The resolvent energy bound and \(D=D_R+O(L^{-1})\) give \(\|K D^\ast\|\lesssim L\), while \(\|KW\|\lesssim1\). In 3D the scalar massive response to an edge dipole, \((\Delta_0+L^{-2})^{-1}D_e^\ast\), has norm \(O(1)\) by the Fourier sum (its numerator vanishes at zero momentum). The resolvent identity thus bounds \(\|K D_e^\ast\|\) uniformly; passing to the actual covariant dipole costs only \(O(L^{-1})\|K(\cdot,v)\|_2=O(L^{-1/2})\).
+
+For an edge \((u,v)\) with rotation \(R\) and left infinitesimal generator \(J\), the exact row derivative splits into \(K(a,u)J[R K(v,\cdot)-K(u,\cdot)]\) and \([K(a,u)-K(a,v)R^\ast]J K(u,\cdot)\). The first uses the uniform covariant dipole norm, the second the root covariant-gradient energy
+\[
+ \sum_e \|D_{R,e}K(\cdot,a)\|^2 \le \operatorname{Tr}K(a,a)=O(1)
+\]
+and squared scalar-dominated row norm \(O(L)\). Summing gives \(O(L)\) squared derivative for the unwhitened row. The whitening differential costs \(L^{-1/2}\) in norm by the [polar estimate](ODD_MASSIVE_DRESSER_NONFLAT_GRADIENT_BOUND.md). Hence the normalized fermion-trace gradient of the exact odd blade is \(O(1)\), also on noncommuting global near-Coulomb charts.
+
+## Buffered local chart version
+
+It suffices that a chosen gauge chart satisfy the same estimates on a ball of radius \(2R_0 L\) about the packet root, with \(R_0\ge C\log L\) and \(2R_0 L\) smaller than a fixed fraction of the torus size. Extend the chart to a comparison connection \(R'\) globally by exponentiating the small skew logarithm of each chart link multiplied by an edge cutoff, equal to one on radius \(3R_0 L/2\) and zero before the chart boundary. Neighboring cutoff values differ by \(O((R_0L)^{-1})\). The skew logarithms are \(O(L^{-1})\) and their oriented divergence is \(O(L^{-2})\) by the original chart (replace the skew link part by the logarithm, differing at cubic order). The cutoff preserves this bound and the quadratic symmetric residual, so the comparison field has the global chart estimate.
+
+For edges within radius \(R_0 L\) the actual and comparison covariant dipoles agree. Their response difference is bounded by \(\|K\|\|\Delta_R-\Delta_{R'}\|\,\|\mathbf1_{\mathrm{outside}}K' D_{R,e}^\ast\|\), since the operator difference is supported away from the inner region. By scalar massive row domination the right tail is \(O(\sqrt L e^{-cR_0})\), giving error \(O(L^{5/2}e^{-cR_0})=O(1)\) with the logarithmic buffer. For more distant edges use the crude dipole \(O(\sqrt L)\) and the actual root row tail \(O(L e^{-cR_0})\) in squared norm; their part of the first derivative term is \(O(L^2 e^{-cR_0})\). The exact root gradient-energy bound above treats the second term globally. This proves the same \(O(1)\) normalized kinetic estimate and local whitening on a sufficiently buffered chart, without restrictions on links beyond the buffer. It remains a tracial link-coordinate estimate, not an estimate of chart occurrence or of the unequal-arc physical AP norm.
