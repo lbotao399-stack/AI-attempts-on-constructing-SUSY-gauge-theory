@@ -115,6 +115,8 @@ $$
 $$
 In the signed negative sea $m=-12/(25\beta)$ the two ordered valence limits of (3), first $N\to\infty$ at fixed $u>0$ and then $u\downarrow0$, are consequently $c'(0)$ and $c''(0)$ for $j=1,2$. This order keeps the positive valence probe distinct from the mass in the sea Pfaffian. Estimating the same-mass physical Ward current still requires the signed long-time cofactor.
 
+[Simultaneous cutoff and valence limit](simultaneous_pressure_curvature.md) · [Physical pressure across zero mass](running_signed_pressure_curvature.md)
+
 [Exact finite determinant and moment checks](check_endpoint_pressure_curvature.py). Independent internal OpenAI Codex AI reviewer `scope_review` verified the two rooted gauges, Majorana factor, vertices, fixed-link trace, single-link Hessian and both mass domains, and derived the rational bound in (1). The reviewer also checked the same-loop derivatives and the integrated two-loop identity (4), the signed running-sea transfer and the twice differentiable zero-mass extension.
 
 [issue]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/107
