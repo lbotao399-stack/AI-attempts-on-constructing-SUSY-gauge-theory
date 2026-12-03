@@ -1,0 +1,1 @@
+PASS HessianSpan=495 pair=1296 axial=441 diagonal=441 triangular=360 rebase=240
