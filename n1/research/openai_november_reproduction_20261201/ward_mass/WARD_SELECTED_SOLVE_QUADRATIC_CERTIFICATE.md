@@ -1,0 +1,11 @@
+# Quadratic-residual precision for selected Ward inverses
+
+Use the heavy \(N=36\) archived near-flat chart with certified \(\sum_\mu r_\mu\le0.327\) and \(\sigma(D)\ge0.173\) in the [matrix-free setup](WARD_ARCHIVED_CHART_MATRIX_FREE_SELECTED_SOLVES.md). Free preconditioning gives \(q\le0.327/\sqrt{0.25+1-\cos(\pi/36)}<0.649079\). If \(D=D_0+V\), Fourier-apply \(D_0^{-1}\) to the residual and update the solution by that vector. The residual recursion is \(r_{j+1}=-V D_0^{-1}r_j\), so 70 exact steps suffice for relative residual \(7.3\,10^{-14}\), 80 for \(9.7\,10^{-16}\). This is an analytic count for these charts, not a run or a floating residual certificate. An outward replay must use the original stencil and AP seam. The same archive bound cannot prove convergence at the light endpoint \(-1/2592\).
+
+There is also a quadratic-residual identity after solving in the original complex skew convention. For \(M^\top=-M\), selected columns \(J\), approximate \(X\), and \(R=J-MX\), write
+\[
+ J^\top M^{-1}J=J^\top X-X^\top R+R^\top M^{-1}R.
+\]
+Indeed decompose \(J=MX+R\) on both sides; the centered selected matrix is skew exactly. Use transpose, not complex conjugation. The certificate is \(\|R^\top M^{-1}R\|_2\le\|R\|_2^2/\sigma_{\min}(M)\); independent outward column errors can also use the Frobenius norm. This allows the same selected solves and pinned-source columns to certify the [small bordered Pfaffian](WARD_ONE_LINK_RANK_REDUCED_PFAFFIAN.md) without requiring linear-level accuracy in every primal solve. For 24 unit endpoint columns and the above heavy-chart numbers the ideal 70-step block error is less than \(7.4\,10^{-25}\); an actual certificate is limited by the measured residual floor. This does not estimate the partition weights or solve the global signed integration problem.
+
+For the actual differentiated pin path let \(R'\) be the outward derivative of the same residual, including \(J'\) if relevant. Differentiating the quadratic identity bounds the derivative remainder by \(2\|R'\|\|R\|/\sigma+\|M'\|\|R\|^2/\sigma^2\). This retains quadratic-residual accuracy when both residuals are small. Any final normalized slope interval still needs an independently certified positive denominator margin; a signed pair-kernel interval is not that margin.
