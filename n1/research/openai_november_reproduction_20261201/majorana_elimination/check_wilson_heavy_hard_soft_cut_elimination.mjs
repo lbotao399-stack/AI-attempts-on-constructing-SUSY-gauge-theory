@@ -35,3 +35,15 @@ for(let it=0;it<512;it++){
  checks+=2;
 }
 console.log(checks+" exact hard/soft Pfaffian and bridge parity checks");
+
+// Integer-scaled 4x4 example: J,J sides and G=diag(a,1/(4a)) along z=s/v.
+for (let i=1n;i<=256n;i++) {
+ const a=i+10n, bden=4n*a, s=2n*i+1n, v=2n*i+2n;
+ const d=bden*v, g11=d*a*s/v, g22=d*s/(v*bden);
+ const hard=[[0n,d,g11,0n],[-d,0n,0n,g22],[-g11,0n,0n,d],[0n,-g22,-d,0n]];
+ const pf4=M=>M[0][1]*M[2][3]-M[0][2]*M[1][3]+M[0][3]*M[1][2];
+ if (pf4(hard)*4n*v*v!==d*d*(4n*v*v-s*s)||pf4(hard)<=0n) throw Error("large-channel loop branch");
+ hard[1][3]=0n;hard[3][1]=0n;
+ if(pf4(hard)!==d*d)throw Error("rank-one hard factor");
+}
+console.log("512 large-leading-channel and rank-one checks passed");

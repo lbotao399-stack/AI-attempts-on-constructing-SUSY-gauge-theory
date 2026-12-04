@@ -33,3 +33,18 @@ The two diagonal blocks of \(H^{-1}\) have norm at most \(1/(1-q^2)\), and the t
 A sufficient physical route is to integrate the resulting pointwise hard factor error plus soft polynomial/cofactor error in the *original* signed partition units. E.g. with \(\widetilde L=L+F^{\mathsf T}H^{-1}F\), \(L_0=\mathrm{diag}(A_s,D_s)\), the normalized difference from the cut comparator is bounded by \(|r_H-1||\operatorname{Pf}\widetilde L|+|\operatorname{Pf}\widetilde L-\operatorname{Pf}L_0|\). Restore the exact clipped chart determinant factors, oriented regular multiplier and all transported pins before integration. In soft sectors this can be combined with the existing even-cut bridge estimate to preserve rank-one cancellation; the separate hard/soft triangle bound need not see it. No physical expected budget, Ward sign or score increase is inferred.
 
 An exact 512-fixture finite-field replay passed 2,560 signed hard Pfaffian, full Schur Pfaffian, soft cross update and even/odd interpolation identities, with both odd and even soft side dimensions.
+
+## Stronger symplectic loop criterion for one large hard channel
+
+The sufficient \(q<1\) can be replaced by \(\epsilon<1\), where
+\[
+ \epsilon=\max\bigl(\|J_D^{-1}G^{\mathsf T}J_A^{-1}G\|,
+                      \|J_A^{-1}GJ_D^{-1}G^{\mathsf T}\|\bigr).
+\]
+The two Schur diagonals of \(H^{-1}\) are bounded by \(1/(1-\epsilon)\); the off-diagonal bound is \(q/(1-\epsilon)\). The log ratio bound is \(\tfrac12\|J_D^{-1}G^{\mathsf T}J_A^{-1}G\|_1[-\log(1-\epsilon)/\epsilon]\). This follows from the same convergent series along \(zG\), since each loop acquires \(z^2\), rather than bounding each bridge independently. If \(G=G_1+T\) with \(G_1\) its leading rank-one singular part, either loop has trace norm at most
+\[
+ 2s_1(G)\|T\|_F+\|T\|_F^2 .
+\]
+Indeed the rank-one self-loop is zero by skewness and each surviving product obeys the Hilbert–Schmidt product inequality. For exactly rank one, both loops vanish and the oriented hard factor equals one even when \(q\) is large. This statement concerns the hard factor; mixed legs can still induce soft updates. The full restored original-sign budget remains the physical target.
+
+The separate large-channel integer replay also passed 512 checks of the small-loop and exact rank-one formulas.
