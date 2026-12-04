@@ -1,0 +1,22 @@
+# Independent native heavy Ward pairs on two conditional Wilson–Haar boxes
+
+Keep the original 36^4, m=-1/2, beta=4 log 36, AP fermion transport, bilateral spatial average and all 36 temporal origins. This extends WARD_NATIVE_ORTHOGONAL_COMPLETE_STENCIL from one field in both slots to genuinely independent fields with conditional Haar variation. Outside the original same direction-one bond at clocks 0 and 11 leave every link at identity. Vary both links independently in three-dimensional quaternion chart coordinates v_0,v_11, with q(v)=(sqrt(1-|v|²),v). The two six-dimensional boxes, radius 10^-17 in every coordinate, have centers (s e_1,s e_1) and (s e_1,s e_2), s=40/401. Each box has strictly positive product Haar measure on the two-variable-link fiber. This is not the full lattice Haar measure. Their relative Wilson factor is exp[-6 beta(2-sqrt(1-|v_0|²)-sqrt(1-|v_11|²))]; retain it or absorb it into the positive density. The oriented Pfaffian is computed separately in the undivided cofactor rows.
+
+All source support remains exactly the prior six cases at clocks 11, 12, 13, including the purely mixed central clock. At each pulse the clover anti-Hermitian color vector is now the full v, rather than a unit color axis times an external constant sin(epsilon). Consequently the free color contraction uses v_0 dot v_11, each occupied right source column carries the corresponding component of v_0, and each left contraction carries v_11. The 24x24 matrix uses the exact adjoint update
+\[
+ (\operatorname{Ad}q(v)-I)_{cd}=2(v_cv_d-\delta_{cd}|v|^2)
+       +2\sqrt{1-|v|^2}\sum_a\varepsilon_{cad}v_a .
+\]
+The backward update has the opposite epsilon piece. For every v on either box, with the radial path from v=0, the norm of the full Dirac perturbation is bounded by \(4\max_i|v_i|<0.4\); the original heavy flat anchor has minimum singular value at least 1/2. The positive orientation from flat therefore still gives p(U)/p(flat)=det K, not a fieldwise arbitrary modulus. All three adjoint colors and physical spin conventions remain as in the prior selected AP replay; no changed reference determinant is divided out.
+
+Use the same raw signed \(\tau(X),s(X),c(X)\) for each field X (the color chart does not change the Ward dictionary). Define ordered \(P(X,Y)=\det(\tau(X),s(Y))\) and \(D(X,Y)=\det(c(X),\tau(Y))\), and symmetrize them in X,Y. Directed interval values of the symmetrized quantities are bounded by the following coarsened windows in common \(p(\mathrm{flat})^2\) units; no gauge Boltzmann factor is in the table.
+
+| pair of boxes | symmetrized P | symmetrized D |
+| --- | ---: | ---: |
+| aligned / aligned | [-1.3410,-1.3409]e-28 | [1.5205,1.5206]e-28 |
+| aligned / transverse | [-6.074,-6.049]e-41 | [5.772,5.781]e-41 |
+| transverse / transverse | [-3.827,-3.512]e-54 | [4.165,4.280]e-54 |
+
+The replay separately recalibrates both exact central same-field signs before using the independent interval boxes. The ordered mixed P is genuinely **positive** in the aligned-first order, about +6.98e-41, and negative in reverse, about -1.91e-40. This is why a test requiring every ordered pair to have P<0 would miss this genuine restricted conditional sign. For two iid draws from the exact native pure-Wilson conditional on the union, the original two-history expression equals the expectation of the symmetrized integrand. Every pointwise symmetric P is negative and every symmetric D positive, hence the restricted numerator and orientation have strict respective signs. This conclusion is unchanged for any shared positive law on the union (with common positive reweighting in each slot), or with independent conditional draws within the same box. For two *different* choices of history law, the ordered test cannot be replaced by the symmetric one unless the two orderings are actually averaged.
+
+The bounds on the compact boxes have strict margin. By continuity of finite-volume undivided cofactor polynomials the restriction also persists on a sufficiently small open tube in the full link space around each compact box, with positive full Haar measure and exact Wilson weight; neither a useful tube radius nor its measure relative to the full signed integrals is claimed. The ambient complementary field, canonical Ward thermal inequalities, and full heavy endpoint sign remain uncontrolled. No archived-field mixture is presumed physical and no score gate closes.
