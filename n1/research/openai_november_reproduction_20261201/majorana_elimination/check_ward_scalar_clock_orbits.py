@@ -112,12 +112,12 @@ def stencil_floor(fields, spin, group, tests):
     return floor(1/norm)
 
 
-def ordered_wronskians(fields, clocks, plane_error):
-    """One normalized full-spin factor per history, in the period-36 convention."""
+def ordered_wronskians(fields, clocks, plane_error, target=12):
+    """Use one normalized full-spin factor per history and offsets from the measured target."""
     full = {}
     for i, field in enumerate(fields):
         for lag, spin in product(range(min(clocks)-1,max(clocks)+2), (-1,1)):
-            marks = [field[lag-12,spin,x,y] for x,y in product('EB',repeat=2)]
+            marks = [field[lag-target,spin,x,y] for x,y in product('EB',repeat=2)]
             full[i,lag,spin] = (sum(a for a,b in marks)-4*plane_error,
                                 sum(b for a,b in marks)+4*plane_error)
     ordered = {}
