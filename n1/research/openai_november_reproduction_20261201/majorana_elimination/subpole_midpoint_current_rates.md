@@ -118,9 +118,42 @@ $$
  \liminf\frac{-\beta^2 P}{2D_+(j)D_-(j)}
  \ge\gamma(1-\sqrt r)^2(\gamma-\Gamma r)>0 .
 $$
-At the saturated absolute rate $\kappa=(b_{\rm pole}-b)/3$ this allows every $r<1$. The actual four expectations in (5) and the finite prefix at one common coupling remain open. On this strict strip the [separated-source upper bound][box] already implies that the absolute Ward denominator at $N/3$ decays faster than every inverse power of $N$.
+At the saturated absolute rate $\kappa=(b_{\rm pole}-b)/3$ this allows every $r<1$. The actual four expectations in (5) and the finite prefix at one common coupling remain open. The declared lower endpoint $-1/2592$ eventually lies below this running strip. On this strict strip the [separated-source upper bound][box] already implies that the absolute Ward denominator at $N/3$ decays faster than every inverse power of $N$.
 
-Human operator Li Botao. OpenAI Codex derived the midpoint and four-reading estimates. Internal OpenAI Codex reviewers transfer_review and scope_review independently checked the all-period filter estimates and the physical-cut secants, respectively. The latter reviewer derived the fixed minority contrast estimate. The projected-shell symbolic check at `375d6163` and [the exact spatial filter, power and clock checks](check_full_spatial_ward_mass.py) passed.
+## Sharpness of the one-clock contrast from transfer data
+
+Take $(b_{\rm pole}-b)/3<\kappa<(b_{\rm pole}-b)/2$. Assign the two rates
+$$
+ w_d=3(b_{\rm pole}-b)-6\kappa,\qquad w_m=3\kappa
+$$
+to dominant and minority forward atoms, respectively, and exchange the rates for a second model. In each model the allowed temporal orientations are those of the [two-shell projected measure][band]. The models have identical four readings at $j=N/3-1$. They give opposite numerator signs for every fixed
+$$
+ \frac{3(b_{\rm pole}-b)-6\kappa}{3\kappa}<r<1 .
+$$
+
+Start both models with the same massless free forward projected matrices in physical clover units $g^2$, restricted to total transfer energy $E\ge\beta^{-1/2}$. Reflect the opposite-spin matrices on the reverse thermal arc. The omitted forward weight in divided-clover units is bounded by $C\beta^{-2}$: the photon energy is at least $c|k|$ and its squared clover residue times the bounded Wilson pole factor is at most $C|k|$ near zero three-momentum $k$. Its integral over $|k|\le C\beta^{-1/2}$ pays four powers of this radius. On the forward half of the torus the reverse contribution after truncation is at most $C g^2 e^{-N/(2\sqrt\beta)}$. The reference can also be chosen discrete at each cutoff. Move each retained matrix weight to the upper endpoint of its energy bin of width $N^{-2}$ before reflecting it. Through $N$ steps the Laplace-transform change in divided-clover units is at most $N^{-1}$ times the total trace mass by the mean value inequality. This preserves the $C_{b,K}\beta^{-1/8}$ comparison and the two fixed-shell lower bounds. The added matrix weights are diagonal in the electric–magnetic plane.
+
+Put $S_N=N^{-2}e^{-\kappa N/\beta}$. Choose the forward contributions $F_d,F_m$ at $j$ by solving
+$$
+ F_d+e^{-w_m(N-2j)/\beta}F_m=S_N,\qquad
+ F_m+e^{-w_d(N-2j)/\beta}F_d=rS_N.
+$$
+These are the actual opposite-spin arc factors since each unmixed clover switches its role under spin reflection. The coefficient matrix tends to the identity, so eventually $F_d,F_m>0$, $F_d/S_N\to1$ and $F_m/S_N\to r$. The four added readings at $j$ are independent of the rate assignment, and the common truncated free part there is $o(S_N/\beta^k)$ for every fixed $k>0$.
+
+For either rate $w$ and $0\le u\le1/2$ the linear function
+$$
+              \kappa+w(u-1/3)-(b_{\rm pole}-b)u
+$$
+is nonnegative at both ends, hence throughout. The new forward and reverse readings at each integer $l$ are bounded by $C N^{-2}\exp[-(b_{\rm pole}-b)\min(l,N-l)/\beta]$, by using $u=l/N$ on the first half and reflecting on the second. In divided-clover units the perturbation to the short-clock bounds costs at most $C\beta N^{-2}$. The resulting positive matrix measures satisfy the absolute screened upper bounds, the two thermal orientations and the absolute rate floor in (5).
+
+At $j,j+1,j+2$ the two new forward readings with rate $w$ have multiplier $e^{-hw/\beta}$ at shift $h$; the reverse and free errors are negligible even after multiplying by $\beta^2/S_N$. Substitution into the original independent-history products gives
+$$
+ \frac{-\beta^2P}{2S_N^2}\longrightarrow w_d^2-r^2w_m^2,\qquad
+ \frac{\beta\widehat\delta}{2S_N^2}\longrightarrow(1+r)(w_d+rw_m)>0 .
+$$
+At the threshold $r=[3(b_{\rm pole}-b)-6\kappa]/(3\kappa)$ one can obtain both strict signs under the logarithmic floor in (5). In the construction of the atoms replace $\kappa$ by $\kappa+\beta^{-1/2}$ everywhere, holding $r$ fixed. This preserves (5) and the affine screening inequalities. In the first assignment $w_d-rw_m=-(6+3r)\beta^{-1/2}$. The centered multiplier $\beta(1-e^{-2w/\beta})/2$ differs from $w$ by $O(\beta^{-1})$ uniformly for these bounded rates. Since $w_d+rw_m$ stays positive, the first numerator is eventually positive. Exchanging the rates again gives a strictly negative numerator. Both models have the same full projected matrices at $j$, including their mixed entries. Convex interpolation of the two measures keeps both early matrices fixed. Its two original products vary continuously, and its denominator stays positive uniformly along the segment, since both full central norms equal $(1+r+o(1))S_N$ there and the sum of the two electric slopes has a strictly positive leading coefficient after negation. The segment therefore contains an exact zero of the numerator. A sign inference at or above the threshold requires further control of the interacting current matrix elements. [Exact odd- and even-period thermal sign replay](check_subpole_midpoint_current_rates.py)
+
+Human operator Li Botao. OpenAI Codex derived the midpoint and four-reading estimates. Internal OpenAI Codex reviewers transfer_review and scope_review independently checked the all-period filter estimates and the physical-cut secants, respectively. The latter reviewer derived the fixed minority contrast estimate, checked the two rate assignments and supplied the threshold perturbation. The projected-shell symbolic check at `375d6163` and [the exact spatial filter, power and clock checks](check_full_spatial_ward_mass.py) passed.
 
 [issue]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/107
 [qcd]: https://github.com/yang-mills-group/OpenAI-QCD-20261104/blob/53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7/proof/YM/Massive/Target/Calibration.lean#L158-L171
