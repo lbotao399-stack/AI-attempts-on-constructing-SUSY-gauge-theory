@@ -87,6 +87,25 @@ These six-coordinate neighborhoods admit finite positive matrix measures. At $t-
 
 The complete fixed-field mixture itself gives $-715337\le10^{18}P/Z_m^2\le-714451$ from the ordered reconstruction. Its reverse electric reading at $t-1$ is at most $-196719/10^{12}$ and its reverse full reading is at most $-331490/10^{12}$. The forward full readings at $t-1,t-3,t-5$ also violate log-convexity. The reduced box tests a physical implication even though appending these measured quantities makes it inconsistent. Across the whole mass interval the [sharp four-reading criterion](ward_one_clock_sharp_sign.md) uses only $t-1$.
 
+### All 36 origins
+
+At the same lower bare mass use all 36 origins on each of the three selected fields with their original weights. The 108 records contain 31,104 complex plane intervals. The original four origins per field and the [32 additional origins per field](ward_earlier_planes_full36.json.xz) give the following bounds. At independent width $10^{-8}$ in the two mixing readings and the four forward norms at $t-1,t-3$,
+$$
+ \eta^2\le\frac{713177}{10^6},\qquad
+ \eta\le\frac{84449789}{10^8},\qquad
+ 10^{18}P/Z_m^2\le-1682953
+$$
+for every compatible positive thermal measure. The last two bounds use the unrounded rational bound on $\eta^2$. With only the two norms at $t-1$ and the same mixing box the sharp one-clock test gives $10^{18}P/Z_m^2\le-1350823$. For two clocks the four-node construction above still realizes every choice in the six-coordinate box. After the $q=8,16$ subtraction the earlier/later norm ratios lie in $[47254,48701]/10^4$ (electric) and $[42454,42554]/10^4$ (full). The two absolute mixed weights are at most $41749/10^{12}$ and $3/10^{12}$, respectively.
+
+The direct three-field calculation gives
+$$
+ 10^{18}P/Z_m^2\in[-1063359,-1062466],\qquad
+ 10^{18}\widehat\delta/Z_m^2\in[-406703,-405704].
+$$
+Its reverse full reading at $t-1$ lies in $[-103680,-103614]/10^{12}$. Its forward combination $10^{18}[p_+(t-3)^2-p_+(t-1)p_+(t-5)]$ lies in $[145150199,145168042]$. Either sign excludes a positive transfer representation of these complete measurements. Application of the reduced-box bound to the unrestricted theory requires its six gauge-integrated readings in the box. [Receipt and rational interval replay](check_ward_earlier_orbits.py)
+
+Internal OpenAI Codex reviewer `scope_review` independently reconstructed the determinants, both signs of the positivity defect, the reciprocal two-clock bound and its feasibility from the raw Slurm receipts. The 5,184 real/imaginary comparisons with the central three clocks and all 648 direct-coordinate comparisons overlapped.
+
 ## A case with opposite derivative coefficients
 
 For any $n\ge4$ use the two forward atoms at $q=2,4$ with real current vectors $(-1,2)^{\mathsf T}$ and $(1,0)^{\mathsf T}$. Give the corresponding outer products weights $1$ and $r=2(2^n+1)/(5(4^n+1))$. The full-source projection is one for both vectors. The original mixing currents then give
