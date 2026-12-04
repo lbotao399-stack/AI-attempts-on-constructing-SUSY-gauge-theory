@@ -90,6 +90,8 @@ At a fixed $N$ the [compact theorem][transfer] is uniform in the whole mass inte
 
 On the compatible fixed-physical-period tori of the [separated odd-source theorem](../continuum/x3_b08_full_tube_odd_source_vanishing.md), $\beta=4\log(N)/K$ for any fixed $K>0$. Any hypothetical sequence inside this $N^{-4}$ bracket there has $-\beta m\le3360\log(N)/(KN^4)\to0$. The theorem forces its fixed-degree separated odd-source limits to vanish under its stated smearing, support and polynomial-normalization hypotheses. An interacting calibration that retains a nonzero such limit must leave the bracket on that running trajectory.
 
+The [running determinant estimate](running_ward_denominator_window.md) gives an explicit necessary mass window for maintaining a positive floor in the canonical determinant units on all required periods.
+
 Human operator Li Botao. OpenAI Codex calculation. Internal OpenAI Codex reviewers `transfer_review` and `scope_review` checked the spin parity, finite grids and shell bounds; the latter independently evaluated the period enclosures. Internal reviewer `scoring` checked the nonnegative-mass sign identity and the trace normalization.
 
 [issue]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/107

@@ -84,7 +84,7 @@ equals the magnetic residual at the full fit. The residual triples fill this aff
 
 In the ordered critical-window limit $\alpha\to0$, while the full-fit electric error tends to $3\beta_\chi$ in the displayed scaling. The minimized error has the same limit, including along the compact full-fit roots. On the prescribed running coupling $g_N^2=K/\log N$, $K>0$ fixed, the same scaled infimum instead tends to zero, uniformly for bounded $N^4m$. Use the trial coefficients $(0,0)$ and the [signed complete-channel estimate, (1)–(3)](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/1393f147044ca7e3357b55e805cbdd4beca172c6/n1/research/stage41_ward_20261124/mass/ordered_limit_separation.md). In its notation $u=g_N^2/146279772979200$, $b=m+u$ and $\eta=N^4\exp[-1/(1016064u^2)]$. Eventually $b\ge u/2$, $\eta N^{3/2}\le1$, $N>2\lceil u^{-1/2}\rceil+2$, and the exponential in (3) is at most $e^{-Nu/40}$. Multiplication by the scaled prefactor $N^8/(g_N^2 b)$ still gives zero in the limit.
 
-The weak-coupling interval has a quantitative upper limit. At
+The [running denominator and six-trace estimate](running_ward_denominator_window.md) sharpens the following upper limit on the weak-coupling interval. At
 $$
  g_N^2=120\cdot146279772979200\,\frac{\log N}{N}
 $$
