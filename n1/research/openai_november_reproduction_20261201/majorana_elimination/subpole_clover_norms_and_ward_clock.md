@@ -1,0 +1,84 @@
+# Physical clover lower bounds and the centered Ward mass on a longer range of separations
+
+Wilson–Majorana B08, [issue 107][issue], input `06f2fa4386c78d2372b168042d9f8b9f9cc8034f`. The November [QCD calibration][qcd] transports the inserted density and the [SU(5) marked reading][chiral] divides by its own vacuum. Here the physical vacuum, thermal seam, full spatial clover sum and two independent histories are those of [the signed subpole comparison][mid]. Take $3\mid N$, $\beta=4\log N/K$ with fixed $K>0$, and $-b/\beta\le m\le0$ inside the bare cap, with $0<b<b_{\rm pole}$, the Wilson one-loop coefficient.
+
+## The norm of each propagated current
+
+Let $G_\sigma(j)$ be the signed-vacuum-normalized electric–magnetic current matrix at separated lag $j$ and temporal spin $\sigma$. The massless Wilson–Maxwell matrix is $G_\sigma^{\rm free}(j)$ in the same clover units. Uniformly over disjoint lags through the midpoint and two-current coefficients $v$,
+$$
+ \left|\sqrt{v^*G_\sigma(j)v/g^2}-
+       \sqrt{v^*G_\sigma^{\rm free}(j)v/g^2}\right|
+       \le C_{b,K}\beta^{-3/28}\|v\|.                                      \tag{1}
+$$
+
+Indeed, use precisely the [two spatial filters and the two-ended inverse estimate, (4)–(7)][filter]. At integer filter radius $H$ the complete source is the sum of its high and low rows. In divided-clover units the squared low-row norm at a disjoint lag is bounded by
+$$
+ C\{H^{-3}+h+\delta_0 H^2\log(2+\beta)+\delta_0 H^3\}\|v\|^2,
+ \qquad \delta_0=\beta^{-1/2},\quad h=[\delta_0\log(2+\beta)]^{2/3}.
+$$
+Both endpoint orderings obey this bound, hence so does the separated positive thermal Gram form by interpolation between them. The free bound is $CH^{-3}\|v\|^2$. On the same cut the high–high squared norm differs between the two laws by at most
+$$
+ C\{\delta_0(H^3+H^4)+hH+\delta_0 H^3\log(2+\beta)+H^4\delta_0^{3/2}\}\|v\|^2 .
+$$
+These are the strict-subpole estimates, with the mass error $|m|H$ paid as in [the full-strip extension][mid]. Write $L_H^2$ for the displayed low bound and $e_H$ for the high discrepancy, each at unit $v$ with the constant included. Taking the difference of the two high norms costs at most $\sqrt{e_H}$. Adding the two low norms by the triangle inequality in the respective propagated Hilbert spaces costs $2L_H$, increasing the common constant to cover the free bound. At $H=\lfloor\beta^{1/14}\rfloor$, $L_H^2+e_H\le C\beta^{-3/14}$. This proves (1).
+
+At each of the four unmixed spin and clover projections separately, put $R=2\lfloor c\beta^{3/56}/2\rfloor$ with $c>0$ sufficiently small at fixed $b,K$. At every integer $R\le j\le\lfloor N/2\rfloor$ the corresponding original diagonal satisfies
+$$
+ G_{\sigma,ii}(j)\ge c_{b,K}g^2 R^{-4}\exp[-32(j-R)/R],
+ \qquad i\in\{E,B\}.                                                       \tag{2}
+$$
+Here $E,B$ label the original electric and magnetic clovers. Each has squared projection $1/2$ on the leading free direction $(E+B)/\sqrt 2$. Thus at $s=1/2,1,8$ the limit of $R^4G^{\rm free}_{\sigma,ii}(sR)/g^2$ is a strictly positive constant times $s^{-4}$ by the [two-plane residue][band]. In these square-root units (1) costs at most $C R^2\beta^{-3/28}$. Choosing $c$ small retains $G_{\sigma,ii}(8R)<G_{\sigma,ii}(R)/16$, $G_{\sigma,ii}(R/2)<1024G_{\sigma,ii}(R)$, and $G_{\sigma,ii}(R)\ge c_{b,K}g^2R^{-4}$. In the positive transfer measure at $R$, the energy below $1/(8R)$ contributes at most $e^{7/8}G_{\sigma,ii}(8R)$ and the energy above $32/R$ contributes at most $e^{-16}G_{\sigma,ii}(R/2)$. Their sum costs less than half the norm. Propagating the retained band gives (2), including the physical lag $j=N/3-1$.
+
+For the entire matrix use $R=2\lfloor c\beta^{3/112}/2\rfloor$. In the ordered basis $(E+B)/\sqrt2,(E-B)/\sqrt2$, test (1) on $R^2\operatorname{diag}(1,R^2)v$ for each unit $v$. Its cost is at most $CR^4\beta^{-3/28}$. The limiting matrices at the same three lags are the positive matrices $A(s)$ in [the two-plane calculation][band], with the strict form ratios just used. Uniform square-root closeness on the unit sphere preserves all three strict margins for small $c$. Undoing the scaling and propagating the band yields
+$$
+ G_\sigma(j)\succeq c_{b,K}g^2R^{-8}\exp[-32(j-R)/R]I .
+$$
+The [signed midpoint bound][mid] and the chord of the logarithm from $j$ to $\lfloor N/2\rfloor$ now imply, for every $0<\gamma<b_{\rm pole}-b$, a unit-step ratio at most $e^{-\gamma/\beta}$ through $j=o(NR/\beta)$, using the respective $R$ for each scalar or matrix assertion. For $j<R$ the fixed-band lower bound (3) of that proof suffices. The absolute bound (2) still allows a decay exponent larger than $N/\beta$ at the prescribed physical cut.
+
+## Centered difference on the original clock
+
+For a positive oriented transfer measure a shift by $x$ multiplies its weight by $e^{-xE}$ at energy $E$. We first compare the centered unit differences of the two high–high readings at integer $R\to\infty$, using the absolute node error $e_H$. Take $p=\lceil6\log_2 R\rceil$, $h_R=\lfloor R/(64p)\rfloor$ and the $2p$ offsets $\pm(2i-1)h_R$, $1\le i\le p$. Eventually $h_R\ge2$. For the node polynomial $\omega$ with these roots, the centered coefficient of the Lagrange interpolant at the positive offset $a=(2i-1)h_R$ is $\omega(1)/[(1-a^2)\omega'(a)]$; the negative offset has opposite coefficient. Direct multiplication gives
+$$
+ \frac{|\omega(0)|}{|\omega'(a)|}\le
+ 2h_Rp\left[\binom{2p}{p}/4^p\right]^2\le2h_R.
+$$
+The factorial denominator is smallest for the innermost pair, and the last inequality follows by multiplying $[(2k-1)/(2k)]^2\le k/(k+1)$. Since $|\omega(1)|\le|\omega(0)|$, the total absolute coefficient is at most $7/h_R$, using the sum of inverse odd squares $\pi^2/8$. Thus errors in the interpolated centered difference cost $Ce_H\log(2+R)/R$.
+
+For each high source separately the derivative of order $2p$ on this interpolation interval divided by $(2p)!$ is at most $(8/R)^{2p}$ times the sum of its norms squared at $\lfloor R/2\rfloor,\lceil3R/2\rceil$. Split the two signs of $E$ and use $u^{2p}/(2p)!\le e^u$ for $u\ge0$. The two endpoint norms are bounded by the thermal estimates above. The real interpolation remainder at either unit offset therefore costs at most $C[(8/R)2ph_R]^{2p}\le C R^{-24}$. Polarization gives the same bounds for all entries.
+
+The low terms can be differenced directly. For $d=\lfloor R/3\rfloor$,
+$$
+ |\sinh E| e^{-d|E|}\le |E|e^{-(d-1)|E|}\le [e(d-1)]^{-1}.
+$$
+The original centered multiplier is $-\sinh E$. On each orientation apply Cauchy–Schwarz to the propagated low and high rows at $R-d$ or $R+d$. The free full norm there is $O(R^{-2})$ by the clover residues. Its high norm is at most $C(R^{-2}+L_H)$; the actual high norm is at most $C(R^{-2}+L_H+\sqrt{e_H})$. Including low–low gives the following bounds on the absolute errors in the full divided readings, respectively before and after a centered unit difference:
+$$
+ C\{e_H+L_H R^{-2}+L_H^2\},\qquad
+ \frac C R\{e_H\log(2+R)+L_H R^{-2}+L_H^2\}+C R^{-24}.                 \tag{3}
+$$
+The first follows by expanding the full norm at $R$ itself; in both bounds $2L_H\sqrt{e_H}\le L_H^2+e_H$.
+
+Choose $H=\lfloor\beta^{5/61}(\log\beta)^{-10/61}\rfloor$. The filter estimates give $e_H\le C\beta^{-21/122}(\log\beta)^{-40/61}$ and $L_H\le C\beta^{-15/122}(\log\beta)^{15/61}$. If
+$$
+ R^{61}[\log(2+R)]^3=o(\beta^{3/2}),                                   \tag{4}
+$$
+the undifferenced errors in (3) times $R^7$ and the centered errors times $R^8$ tend uniformly to zero. For $R\le\beta^{1/60}$ each term has spare algebraic decay. Above that scale $\log R$ and $\log\beta$ are comparable, and (4) gives $R=o(\beta^{3/122}(\log\beta)^{-3/61})$. In $R^7 e_H\log(2+R)$ the net logarithmic exponent is $1-21/61-40/61=0$; in $R^5 L_H$ it is $-15/61+15/61=0$.
+
+Use the original centered full-spatial Ward numerator $P$ and denominator $\widehat\delta$, each divided by the two signed vacua. With $b_0=9/(32\pi^2)$ from the [free trace calculation][trace], substitution of (3) into its six physical readings gives, uniformly on the strict subpole strip,
+$$
+ \frac{R^{13}P}{(4g^2)^2}\longrightarrow336 b_0^2,
+ \qquad
+ \frac{R^9\widehat\delta}{(4g^2)^2}\longrightarrow32 b_0^2>0,
+ \qquad
+ R^4(P/\widehat\delta-m)\longrightarrow\frac{21}{2}.                     \tag{5}
+$$
+Here $R^4|m|\to0$ by (4). The sign in (5) is positive at these growing separations. The four-reading comparison giving a negative sign at $N/3$ on the interacting endpoint remains open.
+
+Human operator Li Botao. OpenAI Codex derived the propagated norm, interpolation and differentiated low-row estimates. Internal OpenAI Codex reviewer transfer_review independently checked the original source split, interpolation coefficients, signed energy orientations and band exponents. [Exact arithmetic replay](check_subpole_clover_norms.py)
+
+[issue]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/107
+[mid]: subpole_midpoint_current_rates.md
+[filter]: full_spatial_ward_mass.md
+[trace]: spatial_window_ward_mass.md#temporal-ward-quotient
+[band]: full_spatial_physical_clock.md#oppositely-oriented-bands-in-the-physical-wronskian
+[qcd]: https://github.com/yang-mills-group/OpenAI-QCD-20261104/blob/53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7/proof/YM/Massive/Target/Calibration.lean#L158-L171
+[chiral]: https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/SU5/FiniteGaugeData/Marked/Journey/Roll.lean#L70-L77

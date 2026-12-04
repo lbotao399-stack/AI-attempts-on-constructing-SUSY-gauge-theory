@@ -1,0 +1,261 @@
+{
+  "mass": "-1/2",
+  "clock_shift": -1,
+  "lower_billionths_order": [
+    "compact",
+    "relative error 1/3"
+  ],
+  "normalized_quantity": "-P/(A_plus A_minus)",
+  "finite_ranges": [
+    {
+      "periods": [
+        36,
+        36
+      ],
+      "lower_billionths": [
+        29306330,
+        2865469
+      ]
+    },
+    {
+      "periods": [
+        39,
+        39
+      ],
+      "lower_billionths": [
+        31049983,
+        6232336
+      ]
+    },
+    {
+      "periods": [
+        42,
+        42
+      ],
+      "lower_billionths": [
+        32131391,
+        8968444
+      ]
+    },
+    {
+      "periods": [
+        45,
+        45
+      ],
+      "lower_billionths": [
+        32731132,
+        11157340
+      ]
+    },
+    {
+      "periods": [
+        48,
+        48
+      ],
+      "lower_billionths": [
+        32979098,
+        12888325
+      ]
+    },
+    {
+      "periods": [
+        51,
+        51
+      ],
+      "lower_billionths": [
+        32969555,
+        14242608
+      ]
+    },
+    {
+      "periods": [
+        54,
+        54
+      ],
+      "lower_billionths": [
+        32771551,
+        15289515
+      ]
+    },
+    {
+      "periods": [
+        57,
+        57
+      ],
+      "lower_billionths": [
+        32436100,
+        16086535
+      ]
+    },
+    {
+      "periods": [
+        60,
+        60
+      ],
+      "lower_billionths": [
+        32001194,
+        16680681
+      ]
+    },
+    {
+      "periods": [
+        63,
+        63
+      ],
+      "lower_billionths": [
+        31495311,
+        17110162
+      ]
+    },
+    {
+      "periods": [
+        66,
+        66
+      ],
+      "lower_billionths": [
+        30939920,
+        17405957
+      ]
+    },
+    {
+      "periods": [
+        69,
+        69
+      ],
+      "lower_billionths": [
+        30351273,
+        17593188
+      ]
+    },
+    {
+      "periods": [
+        72,
+        72
+      ],
+      "lower_billionths": [
+        29741706,
+        17692252
+      ]
+    },
+    {
+      "periods": [
+        75,
+        75
+      ],
+      "lower_billionths": [
+        29120597,
+        17719742
+      ]
+    },
+    {
+      "periods": [
+        78,
+        78
+      ],
+      "lower_billionths": [
+        28495076,
+        17689190
+      ]
+    },
+    {
+      "periods": [
+        81,
+        81
+      ],
+      "lower_billionths": [
+        27870545,
+        17611661
+      ]
+    },
+    {
+      "periods": [
+        84,
+        84
+      ],
+      "lower_billionths": [
+        27251085,
+        17496218
+      ]
+    },
+    {
+      "periods": [
+        87,
+        87
+      ],
+      "lower_billionths": [
+        26639751,
+        17350312
+      ]
+    },
+    {
+      "periods": [
+        90,
+        90
+      ],
+      "lower_billionths": [
+        26038805,
+        17180071
+      ]
+    },
+    {
+      "periods": [
+        93,
+        93
+      ],
+      "lower_billionths": [
+        25449895,
+        16990554
+      ]
+    },
+    {
+      "periods": [
+        96,
+        128
+      ],
+      "lower_billionths": [
+        12201184,
+        6521141
+      ]
+    },
+    {
+      "periods": [
+        128,
+        192
+      ],
+      "lower_billionths": [
+        7947951,
+        4823072
+      ]
+    },
+    {
+      "periods": [
+        192,
+        384
+      ],
+      "lower_billionths": [
+        2990173,
+        1958797
+      ]
+    },
+    {
+      "periods": [
+        384,
+        6000
+      ],
+      "lower_billionths": [
+        12393,
+        2582
+      ]
+    }
+  ],
+  "all_larger_periods": {
+    "start": 6000,
+    "compact_scaled_minority_ratio_ceil": [
+      15352,
+      16374
+    ],
+    "compact_reverse_dominant_ratio_upper": "8/7",
+    "relative_perturbation": "1/3",
+    "perturbed_scaled_numerator_floor": 182
+  }
+}
