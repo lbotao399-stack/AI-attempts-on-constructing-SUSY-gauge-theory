@@ -1,0 +1,8 @@
+'WilsonCompensatedPairSource.literal_pair_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WilsonCompensatedPairSource.optimal_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WilsonCompensatedPairSource.nonzero_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WilsonCompensatedPairSource.gaussian_orthogonality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WilsonCompensatedPairSource.gaussian_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WilsonCompensatedPairSource.gaussian_inverse_simplify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WilsonCompensatedPairSource.arbitrary_scalar_mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WilsonCompensatedPairSource.gaussian_uniform_margin' depends on axioms: [propext, Classical.choice, Quot.sound]

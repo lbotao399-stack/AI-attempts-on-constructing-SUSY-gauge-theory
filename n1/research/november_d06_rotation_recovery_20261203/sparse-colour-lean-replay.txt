@@ -1,0 +1,5 @@
+'ScalarSparseFiniteColour.residual_certificate' depends on axioms: [propext]
+'ScalarSparseFiniteColour.compressed_error' depends on axioms: [propext]
+'ScalarSparseFiniteColour.colour_path_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarSparseFiniteColour.clamp_inactive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarSparseFiniteColour.clamp_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
