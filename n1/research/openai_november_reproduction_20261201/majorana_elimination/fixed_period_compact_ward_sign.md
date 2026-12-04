@@ -58,6 +58,29 @@ Either energy insertion may be centered by the **same** constant at each stiffne
 
 [First logarithmic response at this endpoint and its critical-window limit](holonomy_ward_response.md).
 
+## Exactly one physical zero on the entire mass cap at large fixed period
+
+For every sufficiently large $N$ divisible by three there is $g_N^*>0$ such that, throughout $0<g<g_N^*$, the original full-probe denominator is strictly positive at **every** $|m|\le1/2592$ and the physical Ward ratio has exactly one zero on this whole interval. The zero is simple. For any fixed $M$ larger than the full-probe coefficient $\beta_\chi$ in the [compact central-window theorem, (2)][compact], it lies in $(-M/N^4,0)$ after reducing $g_N^*$ and increasing the initial period if necessary.
+
+First take the compact ordered coefficients at fixed $N$. For $m\ne0$ put $S=\sinh|\log(1+m)|$. At zero spatial momentum let $J$ be the electric-selected spin, positive for $m<0$ and negative for $m>0$. In the source units of the zero-mode calculation above, the two periodic electric readings are $V_J$ and $V_{-J}=V_J e^{-(N-2t)|\log(1+m)|}$. Their centered derivatives are $-S V_J$ and $S V_{-J}$. The compact zero-mode full norms, ordered as $J,-J$, and the two electric–full marks are
+$$
+ \left(\frac{2V_J+V_{-J}}3,\frac{V_J+2V_{-J}}3\right),
+ \qquad
+ \left(\frac{2V_J}3,\frac{2V_{-J}}3\right).
+$$
+Thus the zero-mode errors $-\partial p_\sigma-Sp_\sigma$ are $-2SV_{-J}/3,-4SV_{-J}/3$ in this order. The mixed errors $-\partial Q_\sigma-S{\bf1}_{\sigma=J}p_\sigma$ are $-SV_{-J}/3,-2SV_{-J}/3$. On the whole cap $S\le2|\log(1+m)|$ and $t=N/3$, so $NS V_{-J}/V_J\le 6/e$.
+
+The nonzero spatial modes agree term by term with the [outer-mass pole estimate](finite_thermal_critical_mass.md#outer-masses-and-the-whole-cap) and their full spin norms are nonnegative by the transverse-polarization Gram formula. In each spin the compact full norm is at least two thirds of the periodic Maxwell full norm and at least $V_J/3$. In the periodic zero mode the two full errors are $0,-2SV_{-J}$ and the two mixed errors are $0,-SV_{-J}$. Replacing that zero mode therefore changes each total error by at most $2SV_{-J}$. The periodic outer estimate bounds each initial error by its full spin norm times $C/N$, with a common $C$ for both signs of $m$. The two norm comparisons and $NSV_{-J}/V_J\le6/e$ give
+$$
+ \left|-\partial p_\sigma/p_\sigma-S\right|\le C'/N,\qquad
+ \left|-\partial Q_\sigma/p_\sigma-S{\bf1}_{\sigma=J}\right|\le C'/N .
+$$
+Inserting these four bounds into the [two-spin determinants (1)](finite_thermal_negative_ward.md) gives an error bounded by $2C'/N$ around $S$ for $\widehat\delta/(2p_+p_-)$ and by $4C'S/N+2(C'/N)^2$ around $\operatorname{sgn}(m)S^2$ for $P/(2p_+p_-)$. All determinants here use the ordered vacuum units. On the cap $S\ge |m|/2$. Choose a fixed $K$ large enough to make the first error less than $S/2$ and the second less than $S^2/2$ for $N|m|\ge K$. Both outer intervals then have a positive denominator and the strict numerator sign of $m$.
+
+On $|Nm|\le K$ the [compact physical-scaling theorem, (1)][compact] gives a positive limiting scaled denominator, uniformly on this compact interval, and convergence of the mass derivative of the ordered Ward ratio to one. For all sufficiently large periods its derivative exceeds $1/2$ there. At each such fixed period all the outer sign margins have positive minima in absolute value by compactness. The [compact expansion with one mass derivative][log] transfers those margins, the positive inner denominator and the strictly positive inner derivative simultaneously to sufficiently small $g>0$. The two inner endpoints have opposite signs, and strict monotonicity there proves existence, uniqueness and simplicity. The local root enclosure comes from the same full-probe central-window theorem. This fixed-period quantifier leaves the size of $g_N^*$ on the required common running family open.
+
+Internal OpenAI Codex reviewers `transfer_review` and `scoring` checked both mass signs, the compact zero-mode errors relative to the full norms, and the whole-cap scope of the result.
+
 [issue]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/107
 [input]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/2884479e96bbbca2c66eced24fe7853116d2fd2a
 [nov]: https://github.com/yang-mills-group/QCD/blob/9b2971888b9d525431bdb398ae2cb3ac33bf28e5/docs/mass-current-normalization.md
