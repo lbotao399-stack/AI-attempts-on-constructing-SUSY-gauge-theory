@@ -48,3 +48,15 @@ The corresponding \(\widehat\delta\) intervals are
  [6831196235398427206617471523464573,6831196235398427206617471523464575].
 \]
 With the bilateral normalization, the determinants are \(P\simeq+5.57018480720091\times10^{-25}\) and \(-7.97753967771907\times10^{-25}\), both matching determinants positive (\(1.26895259674862\times10^{-24}\) and \(3.13820822708037\times10^{-24}\)). These values are the divided readings; the original common oriented Pfaffian factors can remain attached without affecting any sign. The checker executes 15,552 exact gauge-word geometry checks, 2,744 exact independent complex spin traces, and the directed AP Fourier intervals. This is a fixed-field pair without ambient Haar averaging, even if one replicates each field in both slots of the two-history determinant. It gives a sharp obstruction to using Wilson action, or Wilson action plus the electric centered row, to choose the sign fieldwise. It does not determine an all-origin temporal average or the unrestricted ensemble sign, or change any accepted score.
+
+
+## Same construction with all 36 temporal origins averaged before the determinant
+
+A distinct equal-action pair strengthens the spatially and temporally translation-averaged obstruction. At the same ordered times use
+\[
+ U^{(+)}_{\rm all}=(-1,1,-1,0,0,-1,1,-1),\qquad
+ U^{(-)}_{\rm all}=(-1,1,-1,-1,1,-1,0,0).
+\]
+The action multiplicities are now 28 angle-\(\epsilon\) plaquettes and four angle-\(2\epsilon\) plaquettes on each field. For any source time \(o\), express the sink relative to \(o\) in the AP lifted coordinate, including the original fermion rephasing when a slot wraps. The neutral inverse in that lifted basis is \(G(h)\) on all origins, with precisely the same two-sided AP momentum sum; gauge leaves remain periodic. Consequently replace the four ordered shape products \(e_he_0,e_hb_0,b_he_0,b_hb_0\) by their exact correlations \(N^{-1}\sum_o e_{h+o}e_o,\ N^{-1}\sum_o e_{h+o}b_o,\ldots\) **before** reconstructing each ordered Ward row and taking the determinant. This is not a time average of individual determinants.
+
+The upper/lower bounds at fixed absolute scale \(10^{48}\), still before \(36^{-6}\), are \(P>0\) in \([295766520725960458284893502251,295766520725960458284893502253]\) and \(P<0\) in \([-1594587990126627842711415303903,-1594587990126627842711415303901]\). Both matching determinants are positive, respectively \([1573923788917332610171488474686,1573923788917332610171488474688]\) and \([373049450637874803463214166917,373049450637874803463214166919]\) in the same units. After the common spatial normalization, \(P\simeq+1.35873263869576\times10^{-28}\) and \(-7.32543609783605\times10^{-28}\), both matching determinants again positive (\(7.23050606800465\times10^{-28}\), \(1.71376551742597\times10^{-28}\)). Both center \(c_2\) readings agree in this second pair; no claim of equal \(\tau\) for the averaged pair is made. The extended checker executes 31,104 literal gauge-word checks across the four fields. Sign contrast therefore persists also under original same-field full translation averaging; Haar completion over all links remains unproved.

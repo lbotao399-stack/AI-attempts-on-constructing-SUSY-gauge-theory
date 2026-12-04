@@ -38,7 +38,7 @@ const axes=[0,1,2,3],times=[35,0,1,10,11,12,13,14];
 const s1=lo(40n,401n),c1=lo(399n,401n);
 const sin=x=>Math.abs(x)===2?sc(mul(s1,c1),x):sc(s1,x);
 const cos=x=>Math.abs(x)===2?sub(sc(mul(c1,c1),2),cn(1)):x===0?cn(1):c1;
-function field(vals){
+function field(vals,average=false){
  const u=new Map(times.map((t,i)=>[t,vals[i]]));
  const tick=t=>u.get((t+N)%N)??0;
  const isLink=(x,i)=>i===1&&x[1]===2&&x[2]===0&&x[3]===0;
@@ -68,13 +68,14 @@ function field(vals){
   if(calc[1]<want[0]||calc[0]>want[1])throw Error("literal oriented clover support");
   checks++;
  }
- if(action[0]!==36||action[1]!==3)throw Error("action parity");
+ if(action[0]!==(average?28:36)||action[1]!==(average?4:3))throw Error("action parity");
  const out=x=>x.map(y=>Number(y)/Number(S));
  const P=new Map();
  for(const d of [11,12,13])for(const sig of [1,-1]){
   const [ea,eb,ba,bb,xy]=raw.get(d);
   const hit=[ldiv(sub(ea,sc(eb,sig)),8),sc(ldiv(xy,4),-sig),sc(ldiv(xy,4),sig),ldiv(add(ba,sc(bb,sig)),2)];
-  const factors=[mul(E(d),E(0)),mul(E(d),B(0)),mul(B(d),E(0)),mul(B(d),B(0))];
+  const ov=(o)=>[mul(E(d+o),E(o)),mul(E(d+o),B(o)),mul(B(d+o),E(o)),mul(B(d+o),B(o))];
+  const factors=average?Array.from({length:4},(_,j)=>ldiv(Array.from({length:N},(_,o)=>ov(o)[j]).reduce(add,cn(0)),N)):ov(0);
   const v=hit.map((x,i)=>mul(x,factors[i]));P.set(d+':'+sig,v);
   console.log(d,sig,v.map(out));
  }
@@ -92,7 +93,13 @@ const [Pplus,Dplus]=field([-1,1,1,-1,-1,1,-1,-1]);
 const [Pminus,Dminus]=field([-1,1,1,-1,1,1,-1,-1]);
 if(!(Pplus[0]>0n&&Pminus[1]<0n&&Dplus[0]>0n&&Dminus[0]>0n))throw Error('expected Ward signs');
 
+
+const [APplus,ADplus]=field([-1,1,-1,0,0,-1,1,-1],true);
+const [APminus,ADminus]=field([-1,1,-1,-1,1,-1,0,0],true);
+if(!(APplus[0]>0n&&APminus[1]<0n&&ADplus[0]>0n&&ADminus[0]>0n))throw Error('expected all-origin Ward signs');
+
 const z=[0,0], i0=[0,1];
+
 const u=(a,b=0)=>[a,b], ca=([a,b],[c,d])=>[a+c,b+d], cm=([a,b],[c,d])=>[a*c-b*d,a*d+b*c];
 const mt=(n,m,f)=>Array.from({length:n},(_,i)=>Array.from({length:m},(_,j)=>f(i,j)));
 const mx=(A,B)=>mt(A.length,B[0].length,(i,j)=>A[0].reduce((s,x,k)=>ca(s,cm(A[i][k],B[k][j])),z));
