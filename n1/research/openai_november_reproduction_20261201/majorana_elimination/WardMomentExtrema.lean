@@ -110,4 +110,49 @@ theorem one_clock_support (r : ℕ) {x c e : ℝ} (hx : 0 ≤ x)
 #print axioms one_clock_geometric
 #print axioms one_clock_support
 
+/-- Full and dominant-minus-minority losses in units of the forward dominant loss.
+    The mixed Gram entry is real after taking its real part. -/
+theorem forward_loss_pair {r u mixed reverseFull reverseContrast : ℝ}
+    (hr : 0 ≤ r) (hr1 : r ≤ 1) (hu : u ≤ r^2) (hgram : mixed^2 ≤ u) :
+    (1-r)^2 - reverseFull ≤ 1 + u + 2*mixed - reverseFull ∧
+    1-r^2 - reverseContrast ≤ 1-u-reverseContrast := by
+  have hm : |mixed| ≤ r := by
+    simpa [abs_of_nonneg hr] using (sq_le_sq.mp (hgram.trans hu))
+  have hshift : 1-r ≤ 1+mixed := by linarith [(abs_le.mp hm).1]
+  have hsquare := mul_self_le_mul_self (sub_nonneg.mpr hr1) hshift
+  constructor <;> nlinarith
+
+/-- The reflected one-clock square completion before the two spin products. -/
+theorem reflected_full_decrease {L V K u v s mixed norm : ℝ}
+    (hm : norm^2 = u) (hK : K^2 ≤ 2*L-1+s^2) (hV : u-v ≤ V)
+    (hGram : -(K*norm) ≤ mixed) :
+    (1-s^2)/2-u-v ≤ L+V+2*mixed := by
+  nlinarith [sq_nonneg (K-2*norm)]
+
+/-- A numerator lower bound and a regular absolute determinant upper bound
+    give a Ward mass floor even when the determinant is exponentially small. -/
+theorem regular_ward_quotient {p m k K numerator delta : ℝ}
+    (hp : 0 ≤ p) (hm : 0 ≤ m) (hk : 0 ≤ k) (hK : 0 < K)
+    (hnum : k*p*m ≤ -numerator) (hdet : |delta| ≤ K*(p+m)) (hreg : delta ≠ 0) :
+    k/(2*K)*min p m ≤ |numerator/delta| := by
+  rw [abs_div, le_div_iff₀ (abs_pos.mpr hreg)]
+  have hsum : min p m*(p+m) ≤ 2*p*m := by
+    nlinarith [mul_le_mul_of_nonneg_right (min_le_right p m) hp,
+      mul_le_mul_of_nonneg_right (min_le_left p m) hm]
+  have hpositive : 0 ≤ k/(2*K)*min p m :=
+    mul_nonneg (by positivity) (le_min hp hm)
+  calc
+    k/(2*K)*min p m*|delta| ≤ k/(2*K)*min p m*(K*(p+m)) :=
+      mul_le_mul_of_nonneg_left hdet hpositive
+    _ = (k/(2*K)*(2*K))*(min p m*(p+m))/2 := by ring
+    _ = (k/2)*(min p m*(p+m)) := by rw [div_mul_cancel₀ _ (by positivity : 2*K ≠ 0)]; ring
+    _ ≤ (k/2)*(2*p*m) := mul_le_mul_of_nonneg_left hsum (by positivity)
+    _ = k*p*m := by ring
+    _ ≤ -numerator := hnum
+    _ ≤ |numerator| := neg_le_abs _
+
+#print axioms forward_loss_pair
+#print axioms reflected_full_decrease
+#print axioms regular_ward_quotient
+
 end WilsonMajorana.ThermalMoments

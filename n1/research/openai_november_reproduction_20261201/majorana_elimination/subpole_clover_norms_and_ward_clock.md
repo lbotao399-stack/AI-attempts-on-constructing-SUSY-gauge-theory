@@ -118,3 +118,51 @@ Human operator Li Botao. OpenAI Codex derived the propagated norm, interpolation
 
 [reflection]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/375d6163f41b28920b69e719b300b5aaa38eb3a5/n1/research/cliff40_20261126/15/b08_center_ward_20261128/physical_period/physical_ward_secants.md#opposite-orientations-in-one-physical-transfer-measure
 [products]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/375d6163f41b28920b69e719b300b5aaa38eb3a5/n1/research/cliff40_20261126/15/b08_center_ward_20261128/physical_period/positive_mass_spin_order.md#original-two-spin-algebra
+
+## A longer interval with positive signed Ward denominator
+
+Work on the same strict subpole strip with both products divided by the two signed vacua. At every growing integer separation $R$ satisfying $R^2\beta^{-3/28}\to0$,
+$$
+ \frac{R^9\widehat\delta(R)}{(4g^2)^2}\longrightarrow 32b_0^2
+ =\frac{81}{32\pi^4}.
+ \tag{9}
+$$
+There are constants $c>0$ and $C>1$ depending only on the fixed strip and coupling parameter such that, for all sufficiently large $N$ and $R$ with $R\le c\beta^{3/56}$,
+$$
+ C^{-1}\le \frac{R^9\widehat\delta(R)}{(4g^2)^2}\le C,\qquad
+ \left|\frac{P(R)}{\widehat\delta(R)}-m\right|
+ \le C\left(R^{-3}+R\beta^{-3/28}\right).                              \tag{10}
+$$
+In (9), $b_0=9/(32\pi^2)$ uses the same spin traces as (5). The sign in (10) is for the original signed, gauge-integrated denominator. The physical separation $N/3$ lies beyond this interval.
+
+To prove (9), write $p_\sigma$ for the squared full $E+B$ norm in temporal spin $\sigma$. At every fixed real $z>0$, the square-root estimate (1) and the [free spin traces][trace] give
+$$
+ \frac{R^4p_\sigma(\lfloor zR\rfloor)}{4g^2}\longrightarrow 2b_0 z^{-4}.
+$$
+Indeed the scaled norm error is at most $C R^2\beta^{-3/28}$, and $p_\sigma=(c_2+\sigma c_1)/2$ in the original trace ordering. The transfer representation of $p_\sigma$ is a positive sum or integral of exponentials, so successive first differences increase. At $H=\lfloor aR\rfloor$, $0<a<1$, the centered difference $\partial p_\sigma(R)$ lies between $[p_\sigma(R)-p_\sigma(R-H)]/H$ and $[p_\sigma(R+H)-p_\sigma(R)]/H$ for $H\ge1$ (the centered difference averages the two unit slopes). Multiplication by $R^5/(4g^2)$ followed by $N\to\infty$ and $a\downarrow0$ gives $-8b_0$. At fixed $a=1/2$, for $R\le c\beta^{3/56}$, the scaled square-root errors are bounded by $C c^2$. Choosing $c$ small preserves strictly negative bounds for both chords in these units and positive lower and upper bounds for the scaled $p_\sigma(R)$. The free limits used here hold also at $R\pm\lfloor aR\rfloor$ by the same residue calculation.
+
+The electric-minus-magnetic diagonal reading $G_{\sigma,EE}-G_{\sigma,BB}$ is the real inner product of $E+B$ with $E-B$ in that spin. At each of the two lags $R\pm\lfloor R/3\rfloor$, the [two-plane residue][band] bounds their free norms by $CgR^{-2}$ and $CgR^{-4}$ respectively. Estimate (1) adds $Cg\beta^{-3/28}$ to each. Advancing one step in oriented energy $E$ multiplies the spectral weight by $e^{-E}$. Split the centered multiplier $-\sinh E$ into positive and negative energy ranges. Relative to the appropriate one of the two lags, its absolute value costs at most $1/[e(\lfloor R/3\rfloor-1)]$, by the estimate preceding (3). Cauchy–Schwarz on each range yields
+$$
+ |\partial(G_{\sigma,EE}-G_{\sigma,BB})(R)|
+ \le \frac{C g^2}{R}(R^{-2}+\beta^{-3/28})(R^{-4}+\beta^{-3/28}).
+$$
+
+In the [original spin algebra][products] the leading denominator is $-p_+\partial p_--p_-\partial p_+$. Each of its other two terms is one full norm times the opposite spin's electric-minus-magnetic derivative. Relative to $g^4R^{-9}$ these terms cost at most $C(R^{-2}+R^2\beta^{-3/28})$ in (10). This tends to zero in (9), giving $2(2b_0)(8b_0)=32b_0^2$. In (10) the same error is bounded by $C(R^{-2}+c^2)$ and preserves a positive floor after decreasing $c$. Each numerator term is one full derivative times the other spin's electric-minus-magnetic derivative. Dividing by the floor gives $|P/\widehat\delta|\le C(R^{-3}+R\beta^{-3/28})$. Finally $|m|\le b/\beta\le C R^{-3}$ in this range. This proves (10) uniformly in the bare mass.
+
+OpenAI Codex derived (9)–(10). Internal OpenAI Codex reviewer `transfer_review` independently checked the divided spin normalization, convex secants, two lag estimates, determinant sign and the distinction between the two windows.
+
+There is a further cancellation when $R^4\beta^{-3/28}\to0$. Take the orthonormal ordered basis $(E+B)/\sqrt2,(E-B)/\sqrt2$ and $D_R=\operatorname{diag}(1,R^2)$ as in [the two-plane residue][band]. At each fixed $z>0$, (1) compares the square roots of the quadratic forms of $R^4D_RG_\sigma(\lfloor zR\rfloor)D_R/(4g^2)$ with their free values at a cost $C R^4\beta^{-3/28}$ on unit test vectors. For a lag $zR$, rescaling the radial integral in that residue gives
+$$
+ b_0 A(z)=b_0\begin{pmatrix}z^{-4}& z^{-6}/2\\z^{-6}/2&35z^{-8}/64\end{pmatrix}.
+$$
+The first diagonal is half the full spin norm and fixes the common factor $b_0$. For each fixed real test vector the scaled quadratic form is convex in the clock. The chord argument at $z=1$ gives its centered derivative after multiplying by $R$, with limit the quadratic form of $b_0 A'(1)$. Applying this to the two basis vectors and their sum recovers the real off-diagonal by polarization. The unscaled real off-diagonal is $(G_{\sigma,EE}-G_{\sigma,BB})/2$. Consequently in **both** spins
+$$
+ \frac{R^6(G_{\sigma,EE}-G_{\sigma,BB})(R)}{4g^2}\to b_0,\qquad
+ \frac{R^7\partial(G_{\sigma,EE}-G_{\sigma,BB})(R)}{4g^2}\to -6b_0.
+$$
+In $R^{12}P/(4g^2)^2$ the two products each tend to $(-8b_0)(-6b_0)$. Their difference tends to zero. By (9) and $R^3 |m|\le bR^3/\beta\to0$,
+$$
+ R^3\left(\frac{P(R)}{\widehat\delta(R)}-m\right)\longrightarrow0
+ \qquad (R\to\infty,\ R=o(\beta^{3/112})).                               \tag{11}
+$$
+Internal OpenAI Codex reviewer `transfer_review` supplied (11).

@@ -30,6 +30,21 @@ def check(steps, trial_mass, slope, gauge_shift):
         wronskian += weight
         ordered.append((i, j, weight))
     assert wronskian == accepted > 0
+    # After centering the electric fraction at 1/2, the absolute first moments
+    # lose the energy divisor before summing over all independent orientations.
+    centered = [d-F(1, 2) for d in fraction]
+    absolute_den = absolute_num = 0
+    for i, j, weight in ordered:
+        si, sj = sinhs[i], sinhs[j]
+        absolute_den += weight * abs((si*centered[i]-sj*centered[j])/(si-sj))
+        absolute_num += weight * abs(si*sj*(centered[i]-centered[j])/(si-sj))
+    def sums(power):
+        weights = [a*q**power for a,q in zip(full,bases,strict=True)]
+        return (sum(weights), sum(w*abs(s) for w,s in zip(weights,sinhs,strict=True)),
+                sum(w*abs(s*r) for w,s,r in zip(weights,sinhs,centered,strict=True)))
+    first, last = sums(steps), sums(-steps)
+    assert absolute_den <= 2*(first[2]*last[0]+first[0]*last[2])
+    assert absolute_num <= 2*(first[2]*last[1]+first[1]*last[2])
     for multiplier in ([F(1)] * len(bases), sinhs,
                        [s-trial_mass for s in sinhs]):
         residual = []
@@ -61,6 +76,10 @@ def check(steps, trial_mass, slope, gauge_shift):
 
 
 if __name__ == '__main__':
+    # Moments of a unit-rate gamma law of shape 4 and a Beta(4,4) fraction.
+    correction = F(2*4*5*6, 8*80)
+    absolute = F(9*10*11, 80) * F(280, 5*4**5)
+    assert correction == F(3, 8) and absolute == F(693, 1024)
     tests = 0
     for steps, mass, slope, shift in product((6, 7, 12, 13), (F(-1, 2592), F(0)),
                                               (F(-2, 3), F(1, 2)), (F(0), F(2, 5))):

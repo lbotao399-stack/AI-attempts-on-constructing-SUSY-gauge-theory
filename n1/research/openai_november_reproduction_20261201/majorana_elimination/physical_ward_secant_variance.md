@@ -90,3 +90,73 @@ Indeed the proof of (3) works after keeping the symmetric set of omitted pairs, 
 [positive]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/375d6163f41b28920b69e719b300b5aaa38eb3a5/n1/research/cliff40_20261126/15/b08_center_ward_20261128/reviews/positive_endpoint_frequency.md
 [su5]: https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/SU5/Aria/Legion.lean
 [qcd]: https://github.com/yang-mills-group/QCD/blob/9b2971888b9d525431bdb398ae2cb3ac33bf28e5/docs/mass-current-normalization.md
+
+## Signed and absolute secants at growing separations
+
+Take the original strict subpole strip and the clock range of [the signed denominator estimates (9)–(11)](subpole_clover_norms_and_ward_clock.md#a-longer-interval-with-positive-signed-ward-denominator). Use the same physical midpoint weights as above, now at $t=R$ and $h=N/2-R$. The pair probability and the rejection identity apply for every such $h>0$. For all sufficiently large $N,R$, with $R\le c\beta^{3/56}$ for sufficiently small fixed $c$,
+$$
+ \mathbb E_W\left[
+ \left|\frac{s_i d_i-s_jd_j}{s_i-s_j}-\frac12\right|
+ +R\left|\frac{s_i s_j(d_i-d_j)}{s_i-s_j}\right|\right]
+ \le C\left(R^{-2}+R^2\beta^{-3/28}\right).                               \tag{6}
+$$
+Indeed $A_i|d_i-1/2|\le\|u_i\|\|2e_i-u_i\|/2$. Multiply the first absolute value by the pair weight. The divisor cancels exactly. What remains is at most $2 A_i A_j e^{h(E_i-E_j)}(|s_i(d_i-1/2)|+|s_j(d_j-1/2)|)$. For the second absolute value the corresponding bound has $|s_i s_j|(|d_i-1/2|+|d_j-1/2|)$ in parentheses. Extend both nonnegative bounds to all ordered pairs. They factor into separate positive- and negative-spin single-transition averages. At either orientation the total full weight is at most $Cg^2R^{-4}$. Inserting $|s_i|$ costs a factor $C/R$ by splitting the energy at zero and using the two lags $R\pm\lfloor R/3\rfloor$. With $|s_i(d_i-1/2)|$ the total is at most $Cg^2R^{-5}(R^{-2}+R^2\beta^{-3/28})$ by the same two norms used in (10). The denominator of the pair probability is $W=-2(p_+\partial p_-+p_-\partial p_+)\ge c' g^4 R^{-9}$ by the chord bounds. These estimates prove (6).
+
+On $R\to\infty$, $R^2\beta^{-3/28}\to0$, draw two transitions independently with weights $A_i e^{hE_i}/p_+(R)$ and $A_j e^{-hE_j}/p_-(R)$. For the scaled energies $x=RE_i$ and $y=-RE_j$, each Laplace transform at $z$ near zero is $p_\sigma((1+z)R)/p_\sigma(R)\to(1+z)^{-4}$. Real lags use the positive exponential interpolation of the same transfer spectrum. Between adjacent integers the upper chord and the extrapolated chord from the preceding two integers squeeze the interpolated value to the same scaled limit. The limit law of each draw therefore has density $x^3 e^{-x}/6$ on $x>0$. The transforms on both sides of zero give uniform exponential tails for the scaled energies.
+
+Relative to these independent draws, the pair weight for $E_i>E_j$ is proportional to
+$$
+ (s_i-s_j)(1-e^{-2h(E_i-E_j)}).
+$$
+After multiplication by $R$ its integral tends to the mean of $x+y$, which is 8. To pass to the limit, first restrict both scaled energies to a compact subset of the positive quadrant, where $h/R\to\infty$. The uniform exponential moments bound the contribution of the tails, since $R|\sinh(x/R)|\le |x| e^{|x|/R}$. The limiting laws give the axes zero mass. Thus the limiting ordered pair has the product of the two preceding densities times $(x+y)/8$. Also $R W/[p_+(R)p_-(R)]\to16$ and $L/[p_+(R)p_-(R)]\to2$, giving $R W/L\to8$ for the exact rejection sampler.
+
+A signed cancellation is visible when $R^4\beta^{-3/28}\to0$. Weight each single-transition probability additionally by $R^2(d_i-1/2)$. Its Laplace transform tends to $(1+z)^{-6}/4$, since the transform is $R^2(G_{\sigma,EE}-G_{\sigma,BB})((1+z)R)/(2p_\sigma(R))$. The total variations, including a fixed small exponential tilt of either sign, are uniformly bounded by Cauchy–Schwarz and the scaled $E-B$ diagonal in the proof of (11). Tightness and uniqueness of the Laplace transform therefore identify the limiting signed measure as $x^2/80$ times the full single-transition law. Both temporal spins have this same limit.
+
+Test the numerator secant times $R^3$ against any continuous function supported on a compact subset of $x,y>0$. Multiplication by the pair weight cancels the energy divisor. The preceding signed single-transition limits apply to each of the two resulting products. Relative to the limiting pair probability the resulting signed density is
+$$
+ -\frac{xy}{x+y}\frac{x^2-y^2}{80}=-\frac{xy(x-y)}{80}.
+$$
+Continuous tests bounded by one and supported inside the positive quadrant approximate the sign of this density there. Hence its integral in absolute value is a lower bound on the limiting inferior of the absolute moment. Under the limiting pair probability, $x+y$ and $x/(x+y)$ are independent with gamma shape 9 at unit rate and beta parameters $(4,4)$ respectively, by changing variables in the two displayed densities. Their relevant moments are $9\cdot10\cdot11=990$ and
+$$
+ 280\int_0^{1/2}[v(1-v)]^4(1-2v)\,dv=\frac7{128}.
+$$
+Together with (9) and (11) this gives
+$$
+ R^3\mathbb E_W\frac{s_i s_j(d_i-d_j)}{s_i-s_j}\to0,\qquad
+ \liminf R^3\mathbb E_W\left|\frac{s_i s_j(d_i-d_j)}{s_i-s_j}\right|
+ \ge\frac{990\cdot7}{80\cdot128}=\frac{693}{1024}.                        \tag{7}
+$$
+Thus each of its positive and negative magnitude parts has scaled limiting inferior at least $693/2048$. For the denominator secant, its mean minus $1/2$ is exactly
+$$
+ -\frac{p_+\partial(G_{-,EE}-G_{-,BB})+p_-\partial(G_{+,EE}-G_{+,BB})}{W}.
+$$
+The numerator here times $R^{11}/(4g^2)^2$, with the displayed minus sign, tends to $24 b_0^2$ by (11)'s two-plane limits. The similarly divided $R^9W$ tends to $64b_0^2$. Thus the mean minus $1/2$, multiplied by $R^2$, tends to $3/8$. The sign cancellation in (7) concerns the actual transfer transitions on this growing clock. The negative endpoint numerator at $N/3$ remains open.
+
+OpenAI Codex derived (6). Internal OpenAI Codex reviewer `transfer_review` checked its two orientations and supplied the limiting pair law, the denominator correction and (7).
+
+## Removing high energies at the prescribed separation $N/3$
+
+Keep the same bare-mass strip. Restore $t=N/3$, $h=N/2-t$ in the exact pair probability. For any integer scale $R\to\infty$ with $R=o(\beta^{3/56})$ and any fixed $\kappa>0$, omit pairs satisfying $|E_i|+|E_j|>\kappa/R$. The probability and both **uncentered second moments on the omitted pairs** obey
+$$
+ \limsup_{N\to\infty}\frac{R}{t}\log\mathbb E_W\left[
+ \left(1+\left|\frac{s_id_i-s_jd_j}{s_i-s_j}\right|^2
+          +\left|\frac{s_is_j(d_i-d_j)}{s_i-s_j}\right|^2\right)
+ \mathbf1_{\{|E_i|+|E_j|>\kappa/R\}}\right]\le-\kappa .                 \tag{8}
+$$
+The bound is uniform on the strip. There is also a fixed $c>0$ for which $R=2\lfloor c\beta^{3/56}/2\rfloor$ gives an upper rate $-(\kappa-2)$ for every $\kappa>2$.
+
+For fixed $a>0$, each full spin at lag $R$ assigns at least $c_a g^2R^{-4}$ to forward energies in $[a/(2R),a/R]$. This follows from the positive mass of $[a/2,a]$ in the single-spin density $x^3e^{-x}/6$ above. Propagate both bands to lag $t$ retaining at least the factor $e^{-2a(t-R)/R}$ in their product. In midpoint labeling, one forward band has positive energy and the other negative energy. Relative to their two propagated weights the exact pair multiplier is
+$$
+ 2(s_i-s_j)(1-e^{-2h(E_i-E_j)})\ge c_a/R .
+$$
+Consequently
+$$
+ W(t)\ge c'_a g^4 R^{-9} e^{-2a(t-R)/R}.                                  \tag{9}
+$$
+For the fixed-multiple statement choose $a=1$. If arbitrarily small fixed $c$ failed to retain half the limiting positive band fraction on arbitrarily large periods, choose $c\downarrow0$ and one such period for each $c$ with $R\to\infty$. That sequence satisfies $R^2\beta^{-3/28}\to0$ and contradicts the spin limit. The lower bound for $p_\sigma(R)$ follows from the full-row estimate in the proof of [the clover bound (10)](subpole_clover_norms_and_ward_clock.md#a-longer-interval-with-positive-signed-ward-denominator).
+
+For each secant use (1)–(3) with $\ell=m_*=0$, first with $b(s)=1$, then with $b(s)=s$. Keep the symmetric omission indicator throughout. The positive double sum with tilt $e^{q(E_i-E_j)}$ stays convex in $q$, so its trapezoid is bounded by the two endpoint sums times $t$. At each endpoint, split each energy by its sign. From a fixed disjoint lag $l_0$ or its reflection $N-l_0$, each of the two weights propagates at least $t-l_0$ steps in the direction of its decay. The factors $s^2$ cost at most two steps per leg, using $|\sinh E|^2\le e^{2|E|}$. What remains is bounded by products of disjoint-cut full and electric norms, polynomial in $N$ on the strip. On the omitted set the weight therefore gains $e^{-(t-l_0-2)\kappa/R}$. The probability itself has the same bound before division by $W$, since $s_i-s_j\le e^{|E_i|}+e^{|E_j|}$. Division by (9) costs at most $2a$ in the scaled logarithm. All polynomial factors have zero scaled logarithm since $R\log N/t\to0$. Taking $a\downarrow0$ on the same little-o sequence proves (8). At fixed $c$ take $a=1$.
+
+In particular Cauchy–Schwarz applied to the omitted probability and its second moment gives the same upper exponential rate for the absolute omitted first moment of either secant. Thus both signed normalized means at $N/3$ reduce to the retained low-energy pairs with a controlled error. Their retained values, in particular the sign of the numerator at the required negative endpoint, remain open.
+
+OpenAI Codex derived the physical-clock bound. Internal OpenAI Codex reviewer `transfer_review` checked the two endpoint estimates and contributed the arbitrary-$a$ limit in (8).

@@ -119,3 +119,5 @@ Human operator Li Botao. OpenAI Codex derived the reflected one-clock test, the 
 [fullband]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/375d6163f41b28920b69e719b300b5aaa38eb3a5/n1/research/cliff40_20261126/15/b08_center_ward_20261128/reviews/full_current_fixed_band.md#the-two-temporal-spin-normalizations
 [mid]: subpole_midpoint_current_rates.md
 [cap]: physical_cap_diagonal_comparison.md
+
+The [Lean replay](WardMomentExtrema.lean) includes the forward Gram loss, the reflected square completion, and the final passage from a numerator floor and an absolute denominator ceiling to a lower bound on the regular quotient. The norm argument in the square completion is any real number whose square equals the minority norm squared. We checked all eleven printed declarations with Lean 4.19.0, Mathlib `c44e0c8ee63ca166450922a373c7409c5d26b00b`, and `lean --trust=0 WardMomentExtrema.lean`. Each lists only `propext`, `Classical.choice` and `Quot.sound`.
