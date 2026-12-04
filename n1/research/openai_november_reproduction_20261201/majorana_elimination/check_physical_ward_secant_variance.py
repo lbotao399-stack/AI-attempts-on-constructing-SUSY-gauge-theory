@@ -2,7 +2,7 @@
 
 from fractions import Fraction as F
 from itertools import product
-from math import prod
+from math import comb, prod
 
 
 def check_clock_shift(steps, bases, full, fraction, sinhs, ordered, wronskian):
@@ -92,6 +92,53 @@ def check_generator_moments():
     assert moment(4,1) - moment(1,4) + moment(2,3) - moment(3,2) == 0
 
 
+def check_interpolation(steps, bases, full, fraction, sinhs, ordered, wronskian, electric_squared):
+    early = sum((a + e)*(b**(3*steps-2) + b**(2-3*steps))
+                for a,e,b in zip(full, electric_squared, bases))
+    ratios = [bases[i]/bases[j] for i,j,_ in ordered]
+    weights = [w/wronskian for _,_,w in ordered]
+    def inner(left, right):
+        return sum(w*x*y for w,x,y in zip(weights,left,right))
+    one = [F(1)]*len(ordered)
+    mark = [sinhs[i]*sinhs[j]*(fraction[i]-fraction[j])/(sinhs[i]-sinhs[j])
+            for i,j,_ in ordered]
+    def shift(r):
+        return [(q**(steps-2*r)-q**(-steps+2*r))/(q**steps-q**-steps) for q in ratios]
+    def raw(values, r):
+        return wronskian*inner(values, shift(r))
+    central = raw(mark, 0)
+    distance = steps - 2
+    for k in range(1,distance):
+        denominator = comb(2*k,k)
+        interpolant = sum(F((-1)**(r-1)*comb(2*k,k+r),denominator)
+                          * (raw(mark,-r)+raw(mark,r)) for r in range(1,k+1))
+        multiplier = [(q**2+q**-2-2)**k for q in ratios]
+        assert central - interpolant == F((-1)**k,denominator)*wronskian*inner(mark,multiplier)
+        maximum = F(distance-k,distance+k)**(distance-k) * F(2*k,distance+k)**(2*k)
+        assert abs(central-interpolant) <= 8*early**2*maximum/denominator
+
+    # The finite atomic fixture extends to every real clock, so repeated gaps
+    # and dependent columns can also be tested at full rank.
+    orthogonal = []
+    for r in range(1,len(set(ratios))+2):
+        col = [(q**(2*r)+q**(-2*r))/2 for q in ratios]
+        assert inner(mark,col) == (raw(mark,-r)+raw(mark,r))/(2*wronskian)
+        assert inner(one,col) == (raw(one,-r)+raw(one,r))/(2*wronskian)
+        for p in orthogonal:
+            coefficient = inner(col,p)/inner(p,p)
+            col = [x-coefficient*y for x,y in zip(col,p)]
+        if inner(col,col):
+            orthogonal.append(col)
+    assert len(orthogonal) == len(set(ratios))
+    for rank in range(1,len(orthogonal)+1):
+        span = orthogonal[:rank]
+        estimated = sum(inner(one,p)*inner(mark,p)/inner(p,p) for p in span)
+        loss = 1-sum(inner(one,p)**2/inner(p,p) for p in span)
+        remainder = inner(mark,mark)-sum(inner(mark,p)**2/inner(p,p) for p in span)
+        assert (inner(one,mark)-estimated)**2 <= loss*remainder
+    assert loss == 0 and estimated == inner(one,mark)
+
+
 def check(steps, trial_mass, slope, gauge_shift):
     # Energies are twice log(base), so even and odd temporal half-cuts are rational.
     bases = [F(2, 3), F(1), F(1), F(101, 100), F(3, 2)]
@@ -161,7 +208,8 @@ def check(steps, trial_mass, slope, gauge_shift):
                         for k in range(steps+1))
         assert mean**2 <= second*wronskian
         assert second <= trapezoid <= 2*steps*(endpoint(0)+endpoint(steps))
-    return bases, full, fraction, sinhs, ordered, wronskian
+    electric_squared = [sum(k*k for k in point) for point in electric]
+    return (bases, full, fraction, sinhs, ordered, wronskian), electric_squared
 
 
 if __name__ == '__main__':
@@ -175,10 +223,12 @@ if __name__ == '__main__':
     for steps in clocks:
         for mass, slope, shift in product((F(-1, 2592), F(0)), (F(-2, 3), F(1, 2)),
                                            (F(0), F(2, 5))):
-            pair_data = check(steps, mass, slope, shift)
+            pair_data, electric_squared = check(steps, mass, slope, shift)
             tests += 1
         check_clock_shift(steps, *pair_data)
+        check_interpolation(steps, *pair_data, electric_squared)
     print(f'{3*tests} exact midpoint second moments, mean factorizations and clock bounds')
     print(f'{tests} original Wronskian rejection normalizations')
     print(f'{2*len(clocks)} distinct exact clock reweightings and signed zero inequalities')
     print('Generator moment coefficients: 5, -13/8; fifth-order odd moment: 0')
+    print('Signed clock interpolation and orthogonal projections passed on four thermal periods')
