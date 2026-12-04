@@ -2,6 +2,7 @@
 from collections import Counter
 from itertools import combinations, product
 from math import comb
+from fractions import Fraction
 
 from sympy import Matrix, eye
 
@@ -58,6 +59,41 @@ def rank_one_dimension(rows, cols):
     return rows*cols - tangent.rank()
 
 
+def rectangle_budget():
+    for n in range(36, 300, 3):
+        for length in (1, 2, 3, 4):
+            copies = 2*(n//(2*length))
+            extent = copies*length
+            assert extent <= n < extent+2*length
+            assert (extent*n**3)*n == (length*n**4)*copies
+            for offset in range(length+1):
+                marked = {(block*length + (offset if block%2 == 0 else length-offset)) % extent
+                          for block in range(copies)}
+                assert len(marked) == (copies if 0 < offset < length else copies//2)
+
+
+def site_mass_budget():
+    # Exercise the exterior-power order away from a common eigenbasis.
+    base = Matrix([[3, 1, 0], [1, 3, 1], [0, 1, 3]])
+    shift = Matrix.diag(-1, 0, 1) / 36
+    assert base*shift != shift*base
+    for degree in range(1, 4):
+        slots = list(combinations(range(3), degree))
+        def exterior(matrix):
+            return Matrix([[matrix.extract(rows, cols).det() for cols in slots]
+                           for rows in slots])
+        shifted = exterior(base + shift)
+        assert (shifted - exterior(base-eye(3)/36)).is_positive_semidefinite
+        assert (exterior(base+eye(3)/36) - shifted).is_positive_semidefinite
+    # Each site has six scalar insertions per history. The complex vacuum
+    # bound uses exp(t) <= 1/(1-t), valid for 0 <= t < 1.
+    vacuum_cost = Fraction(6, 32) / (1 - Fraction(1, 2592))
+    assert 1/(1-vacuum_cost) < Fraction(5, 4)
+    for log_cost, order in ((7, 189), (3, 81)):
+        assert Fraction(log_cost, order) == Fraction(1, 27)
+    assert Fraction(4*(-4)+1, 2*27) == -Fraction(15, 54)
+
+
 def union_bound():
     # The half-of-roots bound works for either parity of the class size.
     for n in range(1, 25):
@@ -72,4 +108,6 @@ if __name__ == "__main__":
     assert rank_one_dimension(9, 2) == 8
     assert rank_one_dimension(3, 6) == 10
     union_bound()
-    print("Private edges, disjoint supports, codimensions 8 and 10, and finite union bounds passed.")
+    rectangle_budget()
+    site_mass_budget()
+    print("Private edges, disjoint supports, codimensions, union bounds and reflected block counts passed; site-mass orders and rates passed.")
