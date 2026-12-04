@@ -88,6 +88,25 @@ def positive_clock_separator(planes, period, clocks, weights):
     return max(hi for lo,hi in prices)
 
 
+def signed_product_clock_bound(planes):
+    """Upper endpoints of the three Gershgorin discs for the signed product test."""
+    clocks = (7, 16, 17, 18, 19, 20)
+    weights = (1, 33954, 54792, 70908, 176995, 315989)
+    ordered = ordered_wronskians(planes, clocks, F(0), target=14)
+    entries = {}
+    for i, k in combinations_with_replacement(range(len(planes)), 2):
+        marks = [mean([ordered[i, k, j], ordered[k, i, j]]) for j in clocks]
+        entries[i, k] = entries[k, i] = tuple(
+            sum(w * value for w, value in zip(weights, column, strict=True)) / sum(weights)
+            for column in zip(*marks, strict=True)
+        )
+    return [
+        entries[i, i][1] + sum(max(map(abs, entries[i, k]))
+                               for k in range(len(planes)) if i != k)
+        for i in range(len(planes))
+    ]
+
+
 def parent_link_replay(path, archive):
     records = []
     for sign in ('minus','plus'):
@@ -124,6 +143,10 @@ def replay(period):
             bound = positive_clock_separator(planes, period, (7,17,19), (1,2**16,2**19))
             assert bound*10**18 < (-15450 if sign<0 else -15364)
             print(period, sign, 'largest normalized positive-clock test', decimal_bounds((bound,bound),10**18))
+            bounds = signed_product_clock_bound(planes)
+            assert all(value * 10**18 < -1414 for value in bounds)
+            print(period, sign, 'six-clock signed product upper endpoints',
+                  [decimal_bounds((v, v), 10**18) for v in bounds])
         for distinct in (True,False):
             data = panel(planes,direct,period,distinct)
             if period == 42:

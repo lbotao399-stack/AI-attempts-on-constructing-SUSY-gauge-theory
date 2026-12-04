@@ -21,7 +21,25 @@ Compute each ordered $W(j)$ as $-2[p_+(j)\partial p_-(j)+p_-(j)\partial p_+(j)]$
 
 The enclosures refer to the saved representatives. For parent 0 the two descendant files have identical link bytes to the input. Replacing the eight-byte big-endian stored plaquette at byte offset 20 by the descendant's checksum changes the parent SHA-256 from c9fff08366b2b3ef2ca53ab48eccb28ed5dca5fe90442530955f450763c73d95 to b8afaf31cfb1ba802b6548205f159ceae85f7b8ea873a7e552c40b40761fe829, the digest of both outputs. The link payload digest is da431120dd52ffcd148dd72c05c530d43a6cc467370c2abe37678f9a160f73e2. Thus the parent-0 fundamental-lift defect probability bound $303/10^{28}$ carries over. The other two parents at each mass require their own comparison. All measured spatial Wilson floors exceed $1/100$, giving positive Pfaffian orientation on the representatives at both masses by continuation to positive mass. The sampling error under the original signed vacuum is open.
 
-Li Botao, human operator. OpenAI Codex ran the simulations and derived the three-clock separation. Internal OpenAI Codex AI reviewer scope_review independently replayed the direct and split rows, the six-pair separation, and the parent-0 payload comparison. [Exact interval replay][check]
+## Independent histories with arbitrary signed single-field weights
+
+Give the three fields real weights $w$ with sum one. For clock $j$ let $W(j)$ here denote the symmetric three-by-three matrix obtained by averaging the two orderings of each field pair. The resulting independent-history reading is $w^T W(j)w$. Average these matrices at clocks $(7,16,17,18,19,20)$ with positive integer weights $(1,33954,54792,70908,176995,315989)$, dividing by their sum $652639$. Call the resulting symmetric matrix $M$.
+
+The upper endpoint for each diagonal entry plus the sum of the maximum absolute endpoints of the two off-diagonal entries in that row is enclosed as follows. The rows are in parent order $(0,2,3)$ and the displayed bounds are multiplied by $10^{18}$.
+
+| Mass | Parent 0 | Parent 2 | Parent 3 |
+|---|---:|---:|---:|
+| $-1/2592$ | $[-1415,-1414]$ | $[-1415,-1414]$ | $[-1419,-1418]$ |
+| $1/2592$ | $[-1415,-1414]$ | $[-1415,-1414]$ | $[-11791,-11790]$ |
+
+The rational upper bounds before outward rounding are strictly below $-1414$. Using $2|w_i w_k|\le w_i^2+w_k^2$ on the three off-diagonal pairs and $(w_0+w_2+w_3)^2\le3\|w\|_2^2$ gives
+$$
+ w^T M w < -\frac{1414}{10^{18}}\|w\|_2^2
+          \le -\frac{1414}{3\cdot10^{18}} .
+$$
+At least one of the six Wronskians therefore misses the positive physical reading by more than $1414/(3\cdot10^{18})$ for **every** real normalized reweighting. The two histories use the same single-field weights. The bound is independent of their total variation.
+
+Li Botao, human operator. OpenAI Codex ran the simulations and derived the three-clock and six-clock bounds. Internal OpenAI Codex AI reviewer scope_review independently replayed the direct and split rows, the three-clock separation, and the parent-0 payload comparison. [Exact interval replay][check]
 
 [input]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/bbd6eed0788afefab3b4a2bd42dc1a7285d3b7ec
 [issue]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/107
