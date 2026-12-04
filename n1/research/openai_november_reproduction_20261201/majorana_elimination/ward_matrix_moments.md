@@ -25,6 +25,8 @@ Conversely, quotient the space of two-component polynomials of degree at most $k
 
 Dropping the kernel equalities gives the closure of the moment cone. The same argument allows the eigenvalues $0,1$. Moving any endpoint atoms inward approximates the six data matrices. Conversely the traces of the compactified measures of any convergent sequence are bounded by the previous inequality, so a weakly convergent subsequence gives a measure on $[0,1]$. An atom at $0$ contributes only to $S_0$, and an atom at $1$ only to $S_D$. Representability tests only this projection of the physical transfer measure.
 
+The [large-period limit](ward_large_period_moments.md) gives both directed distances to two independent matrix measures on the unit interval. At fixed central spin matrices the [centered derivative test](ward_centered_matrix_slopes.md) gives an exact four-matrix criterion and the sharp upper bound on the Ward numerator from the two mixing readings.
+
 ## Distance of the measured fields
 
 For the [eight period-36 fields](ward_complete_origins.md), vary their probabilities arbitrarily, using the same weights for all entries and their original Wilson-weighted fundamental lifts. Minimize the largest absolute error on the 24 real ordered entries over these probabilities and over all positive finite-node moment models. The distance here is the infimum, including the possibility that a limiting energy diverges.
