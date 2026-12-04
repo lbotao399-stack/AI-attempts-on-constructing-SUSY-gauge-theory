@@ -43,16 +43,16 @@ def check_reflected_losses(period):
              (F(5,6),{1:(1, F(1,3)), -1:(F(-1,4), 2)})]
     j = period//3-1
 
-    def weight(q,k,spin,source,other):
-        return sum((a*b*q**k) for (node, amplitudes) in atoms if node==q
-                   for a,b in [(amplitudes[spin][source],amplitudes[spin][other])])
-
     def gram(spin,k,i,l):
-        return sum(weight(q,k,spin,i,l)+weight(q,period-k,-spin,i,l) for q,_ in atoms)
+        return sum(q**k * source[spin][i]*source[spin][l]
+                   + q**(period-k) * source[-spin][i]*source[-spin][l]
+                   for q,source in atoms)
 
     def loss_parts(spin,i,l):
-        forward = sum((1-q**2)*weight(q,j,spin,i,l) for q,_ in atoms)
-        reverse = sum((q**-2-1)*weight(q,period-j,-spin,i,l) for q,_ in atoms)
+        forward = sum((1-q**2)*q**j*source[spin][i]*source[spin][l]
+                      for q,source in atoms)
+        reverse = sum((q**-2-1)*q**(period-j)*source[-spin][i]*source[-spin][l]
+                      for q,source in atoms)
         assert forward-reverse==gram(spin,j,i,l)-gram(spin,j+2,i,l)
         return forward,reverse
 
