@@ -75,7 +75,41 @@ The [compact estimate (4)][cap] gives $u_\sigma\le C/(N d)^2$ and bounded $R_\si
 
 The [all-period auxiliary-face certificate](ward_four_reflected_diagonals.md) evaluates (1) at $m=-1/2$. The [propagated clover bounds](subpole_clover_norms_and_ward_clock.md) apply directly to the four physical diagonals on the strict strip.
 
-Human operator Li Botao. OpenAI Codex derived the reflected one-clock test and the mass bound. Internal OpenAI Codex reviewers scope_review and transfer_review checked the finite square estimate and the normalized-mass proof, respectively.
+## Necessary minority current on a regular tuned trajectory
+
+Use the original mass prescription at $t=N/3$ and its four diagonals at $j=t-1$ throughout. The [full-cap fixed-band theorem][fullband] gives $A_+,A_->0$ at sufficiently large cutoffs. On a sequence of regular bare masses ($\widehat\delta\ne0$) with $N|P/\widehat\delta|$ bounded, put $u=\max_\sigma U_\sigma(j)/A_\sigma$. At every such sequence on the full physical bare cap,
+$$
+              \liminf_{N\to\infty}\left[\frac{N u}{6\log N}+\frac{|\log(A_+/A_-)|}{\log N}\right]\ge1.                 \tag{5}
+$$
+On a fixed strict subpole strip one has the stronger condition
+$$
+              \liminf_{N\to\infty}\left[\frac{N u}{4R\log N}+\frac{|\log(A_+/A_-)|}{\log N}\right]\ge1,\qquad
+ R=2\lfloor c\beta^{3/56}/2\rfloor .                                        \tag{6}
+$$
+Here $c>0$ is chosen once, small enough for the four signed scalar bounds at lags $4R,8R$ in [the physical-cut calculation](subpole_clover_norms_and_ward_clock.md#original-slopes-and-products-at-the-physical-cut). In particular the physical residual requirement $N|P/\widehat\delta|\to0$ imposes (5) and, in its domain, (6).
+
+To violate either bound, its bracket must stay below $1-\epsilon$ for some $\epsilon>0$ along a subsequence. Pass to a further subsequence where $|\log(A_+/A_-)|/\log N\to\xi<1$. Then $u\le C\log N/N$ with $C<6(1-\xi)$ for (5), or $u\le C R\log N/N$ with $C<4(1-\xi)$ for (6). Within a spin use the normalized dominant and other vectors $d,m$ at $j$ from (2). Split the two-step decrease into its two nonnegative spectral multipliers $T=(1-e^{-2E})_+$ and $S=(e^{-2E}-1)_+$, where the subscript takes the positive part. Write $L^+=\langle d,Td\rangle$. Thermal interpolation, with opposite-spin norm ratio at most $N^{\xi+o(1)}$, gives
+$$
+ L^+\ge 1-\langle d,e^{-2E}d\rangle
+    \ge 1-[U_{-\sigma}(j)/A_\sigma]^{2/(N-2j)}
+    \ge [6(1-\xi)-o(1)]\log N/N .                                                \tag{7}
+$$
+Indeed $\log R=O(\log\log N)$, and $N/(N-2j)\to3$. A reverse energy of magnitude $z$ carries the opposite-spin weight times $e^{-(N-2j)z}$. Since $(e^{2z}-1)e^{-(N-2j)z}\le2/[e(N-2j-2)]$, the reverse cost of $d$ is at most $O(1/N)U_{-\sigma}(j)/A_\sigma=o(\log N/N)$. For the minority source split at $z=12\log N/N$. Below the split, $S\le C'\log N/N$ and its norm squared at $j$ is at most $u$. Above it the product of $S$ with the reverse factor costs at most $N^{-4+o(1)}$ times $A_{-\sigma}/A_\sigma$. Both bounds are $o(\log N/N)$. The reverse cost of $d+m$ is at most twice the sum of the two individual costs.
+
+On the full cap $0\le T\le1$ gives $\langle m,Tm\rangle\le u$. On the strict strip [the two short-clock readings](subpole_clover_norms_and_ward_clock.md#original-slopes-and-products-at-the-physical-cut) give $U_\sigma(8R)/U_\sigma(4R)\ge e^{-3}$. Log convexity implies $U_\sigma(j+2)/U_\sigma(j)\ge e^{-3/(2R)}$ at every $j\ge8R$. Since $T=1-e^{-2E}+S$, this yields $\langle m,Tm\rangle\le (3/2)u/R+o(\log N/N)$. By (7), the ratio $\langle m,Tm\rangle/L^+$ has limsup at most $C/[6(1-\xi)]$ on the full cap and $C/[4(1-\xi)]$ on the strip.
+
+Choose a fixed $r<1$ strictly above the applicable limiting bound. In the positive form with multiplier $T$ the reverse triangle inequality gives
+$$
+ \langle d+m,T(d+m)\rangle\ge(1-\sqrt r)^2 L^+ .
+$$
+The difference of the two diagonal $T$ readings is at least $(1-r)L^+$. Restoring $S$ costs $o(\log N/N)=o(L^+)$ in each inequality. Thus the two actual decreases $x_\sigma,y_\sigma$ in (1) are bounded below by a fixed positive multiple of $L_\sigma^+$. They are also bounded in absolute value by a fixed multiple of $L_\sigma^+$, by the direct triangle inequality in the same form. Positivity of $x_\sigma$ gives $p_\sigma(j+2)\le p_\sigma(j)$, so log convexity bounds $p_\sigma(t)/A_\sigma\le(1+\sqrt u)^2$. The original two-spin identities now give constants $c_1,C_1>0$ with
+$$
+ -P/(A_+A_-)\ge c_1 L_+^+ L_-^+,\qquad
+ |\widehat\delta|/(A_+A_-)\le C_1(L_+^++L_-^+).
+$$
+Division at any regular mass and (7) yield $N|P/\widehat\delta|\ge c_2\log N$ for a fixed $c_2>0$. This contradicts the assumed bounded physical mass and proves (5)–(6). The numerator estimate also excludes an exact simultaneous zero in this low-minority regime.
+
+Human operator Li Botao. OpenAI Codex derived the reflected one-clock test, the mass bound and the necessary minority-current or spin-imbalance conditions (5)–(6). Internal OpenAI Codex reviewers scope_review and transfer_review checked the finite square estimate and the normalized-mass proof, respectively. The latter reviewer checked both tradeoffs and the reverse-energy split. [Exact two-orientation checks](check_subpole_midpoint_current_rates.py)
 
 [issue]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/107
 [qcd]: https://github.com/yang-mills-group/OpenAI-QCD-20261104/blob/53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7/proof/YM/Massive/Target/Calibration.lean#L158-L171

@@ -37,8 +37,48 @@ def ward_products(rows):
     return numerator, denominator
 
 
+def check_reflected_losses(period):
+    # Data are forward amplitudes in the electric and magnetic directions.
+    atoms = [(F(7,8),{1:(2, F(-1,7)), -1:(F(1,5), 3)}),
+             (F(5,6),{1:(1, F(1,3)), -1:(F(-1,4), 2)})]
+    j = period//3-1
+
+    def weight(q,k,spin,source,other):
+        return sum((a*b*q**k) for (node, amplitudes) in atoms if node==q
+                   for a,b in [(amplitudes[spin][source],amplitudes[spin][other])])
+
+    def gram(spin,k,i,l):
+        return sum(weight(q,k,spin,i,l)+weight(q,period-k,-spin,i,l) for q,_ in atoms)
+
+    def loss_parts(spin,i,l):
+        forward = sum((1-q**2)*weight(q,j,spin,i,l) for q,_ in atoms)
+        reverse = sum((q**-2-1)*weight(q,period-j,-spin,i,l) for q,_ in atoms)
+        assert forward-reverse==gram(spin,j,i,l)-gram(spin,j+2,i,l)
+        return forward,reverse
+
+    full,contrast = {},{}
+    for spin in (-1,1):
+        for i in (0,1):
+            assert gram(spin,period-j,i,i)==gram(-spin,j,i,i)
+        dominant,minor = (0,1) if spin==1 else (1,0)
+        d,rd = loss_parts(spin,dominant,dominant)
+        u,ru = loss_parts(spin,minor,minor)
+        mixed,rmixed = loss_parts(spin,dominant,minor)
+        assert 0<=u<d and mixed**2<=u*d and rmixed**2<=ru*rd
+        full[spin] = d+u+2*mixed-rd-ru-2*rmixed
+        contrast[spin] = d-u-rd+ru
+        assert min(full[spin],contrast[spin])>0
+    def centered(spin, i, l):
+        return (gram(spin,j+2,i,l)-gram(spin,j,i,l))/2
+    slopes = {s:sum(centered(s,i,l) for i in (0,1) for l in (0,1)) for s in (-1,1)}
+    diag = {s:centered(s,0,0)-centered(s,1,1) for s in (-1,1)}
+    numerator = slopes[1]*diag[-1]-slopes[-1]*diag[1]
+    assert -4*numerator==full[1]*contrast[-1]+full[-1]*contrast[1]>0
+
+
 def verify():
     for period in (357,360):
+        check_reflected_losses(period)
         slow, fast = F(19,20), F(9,10)
         first = readings(slow,fast,F(3,4),period)
         second = readings(fast,slow,F(3,4),period)
