@@ -103,6 +103,33 @@ Linearity extends positivity through the entire interpolation. The first and las
 
 The [ordered-current archive](ward_ordered_planes48.json.xz) contains both fields at all 48 origins. In the largest absolute entry norm, the distance from the signed two-field line to the six real symmetry conditions is between $8662/10^{12}$ and $8682/10^{12}$. Throughout the six-reading numerator-root bracket above the required correction is between $21522/10^{12}$ and $21543/10^{12}$. At the root the negative-spin matrix at $t-1$ has the largest absolute $EB-BE$ difference. Thus even the regular six-reading zero with a positive four-energy representation fails an ordered-current identity of the unrestricted law. The [rational replay](check_ward_ordered_orbits.py) includes the Wilson-weighted fundamental lifts. Internal OpenAI Codex reviewer `scope_review` independently reconstructed all 96 ordered readings and both enclosures from the Slurm receipts.
 
+### Adding a third period-48 field
+
+At $m=-1/2592$, $\beta=4\log48$, the third field is chain 3. The [29 receipts](ward_ordered_third48.json.xz) cover one center-weight calculation and 48 source origins. The first 24 allocations returned 17 complete origins. Four recovery allocations supplied the other 31. All three fields now have the same three clocks, two spins, full spatial sums and Wilson-weighted fundamental lifts.
+
+For chain 3 the certified fundamental half-trace price is $35973/65536-1/250$. With $q=1/240000$ one has $80\cdot48^{-8(35973/65536-1/250)}<q$. The closed-face estimate bounds the probability of any lift defect by
+$$
+ \frac{(6\cdot48^4/80)q^6}{1-q-(6\cdot48^4/80)q^6}
+ =\frac{1}{479997999999999999999999999}.
+$$
+
+In the largest absolute ordered-entry norm, the distance from mixtures of chains $0,1,3$ to the six current symmetry equations lies in $[6275,6293]/10^{12}$. The optimum over real weights summing to one is unique, with respective weights in
+$$
+ \frac{[20518888,20741020]}{10^8},\qquad
+ \frac{[41658983,41790848]}{10^8},\qquad
+ \frac{[37599698,37690563]}{10^8}.
+$$
+Thus even the best probability mixture has a strictly positive discrepancy.
+
+To verify the optimum take half the electric–magnetic entry minus half the magnetic–electric entry at each clock and spin. This is the signed correction to an ordered entry. Form the three-by-three matrix $M$ with one row per field. Its columns are the negative half-difference at $(t-1,+)$, the positive half-difference at $(t-1,-)$ and the positive half-difference at $(t+1,+)$. With $\mathbf 1=(1,1,1)^{\mathsf T}$ put
+$$
+ d=\frac{\det M}{\mathbf1^{\mathsf T}\operatorname{adj}(M)\mathbf1},
+ \qquad
+ u^{\mathsf T}=d\,\mathbf1^{\mathsf T}M^{-1},\qquad
+ v=d\,M^{-1}\mathbf1 .
+$$
+Cramer's rule at the $2^9$ interval corners gives $d>0$, $u,v>0$ componentwise and the stated bounds on $d,u$. All numerators and the common denominator are affine in each entry separately. The denominator has the same strict sign at every corner, so each quotient stays between its corner extrema. The other three half-differences at $u$ have absolute value strictly below the lower bound for $d$. For any normalized signed weights $w$, the three active coordinates have $v$-weighted average $w^{\mathsf T}Mv=d$. Since $v$ has positive entries summing to one, attaining $d$ forces all three to equal $d$, hence $w=u$. The [rational replay](check_ward_ordered_third48.py) verifies all 144 field–origin records. Internal OpenAI Codex reviewer `scope_review` independently solved the linear program in all seven nonempty weight-sign regions and checked all 512 corners.
+
 ### An event under the original gauge law
 
 At the same fixed mass there is a gauge-invariant event of positive Haar measure on which the conditional Ward numerator vanishes, the conditional denominator satisfies the $40745/10^{18}$ floor after division by its own squared partition, and the six conditional readings admit the four energies above. Both histories are drawn independently from this one restricted Wilson–Majorana law.

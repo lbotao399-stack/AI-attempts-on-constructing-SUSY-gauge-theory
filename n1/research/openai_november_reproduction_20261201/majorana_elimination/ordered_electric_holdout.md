@@ -32,6 +32,71 @@ The harmonic electric part supplies the two terms with coefficient $12$. Substit
 
 As a finite check the replay evaluates the original periodic gauge and antiperiodic fermion Fourier sums at real momenta and fits the two full traces. At $\zeta=0$ its electric readings in the displayed scaling lie between $-6698$ and $-6697$ at $N=12$, between $1891$ and $1892$ at $N=24$, and between $2246$ and $2247$ at $N=36$ in floating-point arithmetic. Independent internal OpenAI Codex reviewer `scope_review` checked the Clifford contraction, the limiting coefficient and these readings with a different Clifford representation. Human operator Li Botao. Run `python3 -IB check_ordered_electric_holdout.py` with NumPy, SymPy and mpmath installed. The interacting residual at stiffness $4\log N$ remains open.
 
+## A uniform finite-period lower bound after refitting both coefficients
+
+Use the two original temporal-gamma traces with electric and magnetic spectators and the original scalar trace with the full spectator. For a trial mass and mixing coefficient, write their vacuum-normalized errors as $r_E,r_B,r_1$, respectively, in the original units of $s_i+A\tau_i+\mathfrak m c_i$. Keep the same two trial coefficients in all three traces.
+
+For each of the following periods there exists $g_N^*>0$ such that the bounds hold simultaneously at every indicated bare mass and every $0<g<g_N^*$.
+
+| Period | Bare masses |
+|---|---|
+| $N=36$ | $|m|\le 1/2592$ |
+| $N\ge39$, $3\mid N$ | $-840\le N^4m\le-760$ |
+
+At the original full-spectator fit, $r_1=0$, $r_E=-r_B$ and
+$$
+ 2130<\frac{N^8}{g^2}r_E<2450.
+$$
+With both trial coefficients free,
+$$
+ 2125<\frac{N^8}{g^2}\inf_{A,\mathfrak m}
+       \max\{|r_1|,|r_E|,|r_B|\}<2450 .
+$$
+This includes the [simple full-spectator zero](ward_all_period_roots.md) at each indicated $N\ge39$. At $N=36$ it covers the entire original bare cap.
+
+For the ordered calculation use $h=1/N$ and the six divided [pole rows](ward_all_period_roots.md#finite-pole-determinants). In the next formulas $d_1,x_1$ include the factor $h^{-3}$ on the two odd centered rows. Write $p_B$ for the magnetic contribution to $p_0$. Its zero-spatial-momentum term is $(v_f+v_r)/2$. Its nonzero modes have the magnetic diagonal and the electric–magnetic cross term of the full spin sum, hence the arc numerator $B+fgC$ for fermion and photon directions $f,g$. The full and magnetic scalar spin differences give $N^8s_2^B/g^2=12(d_1-x_1)$ in the ordered limit because the magnetic second mixing trace vanishes there. The factor twelve restores the difference of two spin projections and the original spin–color factor six.
+
+The scaled fitted mass and the magnetic residual at that fit are therefore
+$$
+ N^4\mathfrak m=\frac{d_1 x_0-d_0 x_1}{p_1 h^3 x_1-p_0x_0},\qquad
+ \frac{N^8r_B}{g^2}=12\big[d_1-x_1+(N^4\mathfrak m)p_B\big]
+$$
+in the ordered pole units. For interval evaluation solve the first equation for $x_1$ and substitute it into the second. This gives
+$$
+ 12\left[d_1\left(1-\frac{x_0}{d_0+(N^4\mathfrak m)h^3p_1}\right)
+ +(N^4\mathfrak m)\left(p_B-\frac{p_0 x_0}{d_0+(N^4\mathfrak m)h^3p_1}\right)\right].
+$$
+
+For the minimization let $\alpha,\gamma$ be the coefficients expressing the magnetic row $(c_2^B,\tau_2^B)$ as $\alpha$ times the full scalar row plus $\gamma$ times the full temporal-gamma row. The nonzero full minor fixes both coefficients. In the ordered calculation,
+$$
+ \gamma=\frac{p_B}{p_0-p_1h^3x_1/x_0},\qquad
+ \alpha=-\gamma\frac{h^3x_1}{x_0}.
+$$
+The [directed-interval replay](check_ward_all_period_roots.py) proves $42/100<\gamma<44/100$, $|\alpha|<1/500$ and $-2450<N^8r_B/g^2<-2130$ at the full fit. It uses 162 bare-mass intervals on the complete $N=36$ grid and eight mass intervals on each of the 29 inverse-period cells at $N\ge39$. The latter give $|\alpha|<1/10000$. The magnetic norm has the same shell majorant as the full norm since its unsigned arc numerator is bounded by $B+C$. The two odd rows retain their separate fourth-power tail bounds.
+
+At each fixed period, compact convergence of all divided [marked rows][compact] is uniform in the stated mass interval. The fitted coefficients and the row relation converge uniformly by the strict full-minor bound. The interacting magnetic mixing trace enters the actual row relation throughout this transfer. All strict bounds persist after reducing $g_N^*$.
+
+For arbitrary trial coefficients the quantity
+$$
+ -\alpha r_1-\gamma r_E+(1-\gamma)r_B
+$$
+equals the magnetic residual at the full fit. The residual triples fill this affine plane, since the full scalar and full temporal-gamma coefficient rows are independent. The least possible maximum absolute coordinate is consequently the magnitude of the full-fit magnetic residual divided by $1+|\alpha|$. Equality follows by taking the three residuals proportional to the signs of the displayed coefficients, with the overall sign of that magnetic residual. The lower bound follows from $2130/(1+1/500)>2125$.
+
+In the ordered critical-window limit $\alpha\to0$, while the full-fit electric error tends to $3\beta_\chi$ in the displayed scaling. The minimized error has the same limit, including along the compact full-fit roots. On the prescribed running coupling $g_N^2=K/\log N$, $K>0$ fixed, the same scaled infimum instead tends to zero, uniformly for bounded $N^4m$. Use the trial coefficients $(0,0)$ and the [signed complete-channel estimate, (1)–(3)](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/1393f147044ca7e3357b55e805cbdd4beca172c6/n1/research/stage41_ward_20261124/mass/ordered_limit_separation.md). In its notation $u=g_N^2/146279772979200$, $b=m+u$ and $\eta=N^4\exp[-1/(1016064u^2)]$. Eventually $b\ge u/2$, $\eta N^{3/2}\le1$, $N>2\lceil u^{-1/2}\rceil+2$, and the exponential in (3) is at most $e^{-Nu/40}$. Multiplication by the scaled prefactor $N^8/(g_N^2 b)$ still gives zero in the limit.
+
+The weak-coupling interval has a quantitative upper limit. At
+$$
+ g_N^2=120\cdot146279772979200\,\frac{\log N}{N}
+$$
+one has $u=120\log N/N$, $b=u+m$. Uniformly on the critical bracket,
+$$
+ (N/3-1)\log(1+b/4)=10\log N+O((\log N)^2/N),\qquad
+ \frac{N^8}{g_N^2 b}=O\left(\frac{N^{10}}{(\log N)^2}\right).
+$$
+The source hypotheses still hold eventually, and the three-reading infimum in the displayed scaling is at most $C/(\log N)^2$ there. Consequently the squared upper endpoint of any interval starting at zero on which the $2125$ lower bound holds cannot exceed this $g_N^2$ for all sufficiently large periods. Small absolute residuals on the running family follow here from attenuation of the three individual marks. The full-fit quotient at fixed physical normalization still requires relative control of its denominator.
+
+OpenAI Codex, under Li Botao. Input `4c5dc3ca`, Wilson–Majorana B08/E07, [Issue 107][issue]. A separate internal OpenAI Codex reviewer, `transfer_review`, derived the magnetic trace and row relation and checked five finite real-frequency sums in another Clifford frame. A separate 103-bit interval replay covered every later period using four mass intervals per inverse-period cell. Internal reviewer `scoring` independently replayed all 162 first-period cells at 103 bits and checked the complete-channel bounds on the running and intermediate coupling families.
+
 ## Fixed positive physical mass in the ordered compact law
 
 At fixed physical mass $z$ choose the original bare mass $m=e^{z/N}-1$. For each compact interval of real $z$, there is a constant $C$ such that at every sufficiently large admitted period

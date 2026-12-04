@@ -35,8 +35,9 @@ def modes(cutoff, period):
     return out
 
 
-def determinants(lower_h, upper_h, sector, period=None, *, derivative=False, fourth_power=False, ratio_slope=False):
+def determinants(lower_h, upper_h, sector, period=None, *, derivative=False, fourth_power=False, ratio_slope=False, spectator=False):
     """Evaluate the divided pole sums. sector is a mass fraction, or N^4 m in fourth-power mode."""
+    assert not spectator or fourth_power
     h = box(lower_h, upper_h)
     hh = (h*h).nonnegative_part()
     # end = N/(2592+N), the absolute scaled endpoint mass.
@@ -46,6 +47,8 @@ def determinants(lower_h, upper_h, sector, period=None, *, derivative=False, fou
         lam = box(-840,-760)*h*hh
     elif fourth_power:
         assert not derivative
+        if isinstance(sector, tuple):
+            sector = box(*sector)
         lam = sector*h*hh
     else:
         lam = end*(box(*sector) if isinstance(sector,tuple) else sector)
@@ -75,6 +78,8 @@ def determinants(lower_h, upper_h, sector, period=None, *, derivative=False, fou
         sm_scaled = sector*(2+m)/(2*a)
         x1 = sm_scaled*(vf+vr)
         d1 = x1/2
+    if spectator:
+        magnetic_norm = (vf+vr)/2
     limit = 42 if fourth_power else 24
     cut = min(limit,period//2) if period else limit
     values = []
@@ -106,6 +111,8 @@ def determinants(lower_h, upper_h, sector, period=None, *, derivative=False, fou
         pole = count*u*v/(4*link*sg*(1+u**3)*(1-v**3))
         all_arcs, f, g, fg = (1+u)*(1+v), (1-u)*(1+v), (1+u)*(1-v), (1-u)*(1-v)
         du, dv, even = alpha*f+beta*g, alpha*g+beta*f, alpha*all_arcs+beta*fg
+        if spectator:
+            magnetic_norm += pole*(b*all_arcs+cross*fg)
         p0 += pole*((e+b)*all_arcs+2*cross*fg)
         p1 += pole*spin*be*f
         d0 -= pole*((e+b)*du+2*cross*dv)
@@ -146,6 +153,8 @@ def determinants(lower_h, upper_h, sector, period=None, *, derivative=False, fou
         assert ratio < 1
         tail = arb(0,(500000000*l**4*(-l*decay).exp()/(1-ratio)).upper())
         p0,p1,d0,x0 = [v+tail for v in (p0,p1,d0,x0)]
+        if spectator:
+            magnetic_norm += tail
         odd_tail = tail
         if fourth_power:
             ratio = (arb(l+1)/l)**7*(-decay).exp()
@@ -156,6 +165,18 @@ def determinants(lower_h, upper_h, sector, period=None, *, derivative=False, fou
             d0_prime,d1_prime,x0_prime,x1_prime = [v+tail for v in (d0_prime,d1_prime,x0_prime,x1_prime)]
             if ratio_slope:
                 p0_prime,p1_prime = p0_prime+tail,p1_prime+tail
+    if spectator:
+        # d1 and x1 already include the fourth-power rescaling of the odd rows.
+        unscaled_x1 = h*hh*x1
+        denominator = p1*unscaled_x1-p0*x0
+        assert denominator > 0 and x0 < 0
+        fitted_mass = (d1*x0-d0*x1)/denominator
+        assert d0+fitted_mass*p1*h*hh < 0
+        ratio = x0/(d0+fitted_mass*p1*h*hh)
+        residual = 12*(d1*(1-ratio)+fitted_mass*(magnetic_norm-p0*ratio))
+        mixing_ratio = unscaled_x1/x0
+        magnetic_share = magnetic_norm/(p0-p1*mixing_ratio)
+        return residual, magnetic_share, -magnetic_share*mixing_ratio
     if fourth_power:
         return d1*x0-d0*x1
     denominator = p1*x1-p0*x0
@@ -200,6 +221,20 @@ def verify():
         right = determinants(lo,hi,-760,n,fourth_power=True)
         assert left < -300 and right > 380
     print('29 inverse-period cells: N^13 P/4 below -300 or above 380 at N^4 m=-840 or -760')
+    # At the first period the full admissible cap has |N^4 m| <= 648.
+    def check_spectator(lo, hi, n, mass_band, mixing_bound):
+        residual, share, leakage = determinants(lo,hi,mass_band,n,fourth_power=True,spectator=True)
+        assert -2450 < residual and residual < -2130
+        assert rational(Fraction(42,100)) < share and share < rational(Fraction(44,100))
+        assert abs(leakage) < rational(mixing_bound)
+
+    assert Fraction(36**4,2592) == 648
+    for mu in range(-648,648,8):
+        check_spectator(Fraction(1,36),Fraction(1,36),36,(mu,mu+8),Fraction(1,500))
+    for lo,hi,n in periods(critical,42):
+        for mu in range(-840,-760,10):
+            check_spectator(lo,hi,n,(mu,mu+10),Fraction(1,10000))
+    print('162 first-period and 232 later mass cells: magnetic spectator and three-reading minimax bounds')
     slopes = (39,42,45,48,51,54,57,60,63,66,69,72,75,81,87,93,99,108,114,126,
               150,177,201,303,405,813,1629,3261,6525,13053,26109,52221,82941,None)
     for lo,hi,n in periods(slopes,24):
