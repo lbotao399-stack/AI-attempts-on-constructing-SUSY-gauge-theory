@@ -45,6 +45,37 @@ Here $\operatorname{Cl}_2(u)=\sum_{k\ge1\;\mathrm{Fourier\ modes}}\sin(ku)/k^2$.
 
 This rate is less than $-\log 11$. The [interval replay][check] bounds the Fourier tail after 1,000 terms by $1/1000$. Thus in the [two-short-clock bound][previous], $U(j)=W(j)/(N/2-j)$, it suffices that $t^{-1}\log[W(j)/D^2]\to0$ and $\liminf U(j+d)/U(j)\ge 11^{-d}$ at fixed disjoint $j$ and fixed positive integer $d$. Under these hypotheses (1) has a strictly negative upper error rate also in $W(t)$ units. At $m=-1/2592$ the signed law on the prescribed coupling trajectory still requires these inputs and a negative margin for the reconstructed numerator.
 
+## Sharp interval from earlier clocks
+
+The original spectral pair formula also gives $Z_F(N-s)=-Z_F(s)$ throughout the strip, since every clock factor is $\sinh[(N/2-s)(E_i-E_j)]$. Set $w(s)=\tan[\pi(s-N/2)/(2L)]$, mapping the strip to the disk with $w(N-s)=-w(s)$. Divide the raw function by its strip bound $16(1+|m_*|)D^2$. Its disk representative is odd, real on the real diameter and bounded by one. Schwarz's lemma and its Taylor expansion give the exact parametrization $w h(w^2)$ with $|h|\le1$. Conversely every such real disk function $h$ gives an admissible odd analytic function for this norm test.
+
+At an earlier clock $p+n$ let $u=w(p+n)^2$ and let $a$ be the divided reading there divided once more by $w(p+n)$. For $|a|<1$, one Schur step replaces every subsequent datum $(z,b)$ by
+$$
+ \left(z,\ \frac{b-a}{1-ab}\,\frac{1-uz}{z-u}\right).                 \tag{4}
+$$
+The disk automorphism taking $a$ to zero gives a bounded analytic function vanishing at $u$; dividing out $(z-u)/(1-uz)$ preserves the unit bound by Schwarz's lemma. The inverse step sends a remaining target value $v$ at $z=w(t)^2$ to $(a+qv)/(1+aqv)$, $q=(z-u)/(1-uz)$. Start the reverse recursion with $[-1,1]$, swap endpoints whenever $q<0$, and multiply the final interval by $16(1+|m_*|)D^2w(t)$. Every point of the interval is attained in the odd strip class, by a constant for the final disk function followed by the inverse steps. If $|a|=1$, the maximum principle forces the remaining function to be constant. Inconsistent readings fail the disk test. This gives a necessary interval for the actual signed numerator with the original physical normalization.
+
+For zero data at successive nodes $1\le n\le R<n_0$, the half-width in units of the strip bound is exactly
+$$
+ |w(t)|\prod_{\substack{1\le n\le R\\\mathrm{earlier\ clocks}}}
+    \frac{\tan[\theta(n_0-n)]}{\tan[\theta(n_0+n)]}.                   \tag{5}
+$$
+Indeed at zero each inverse step multiplies by $q$. Its modulus is the product of the two disk distances from the clock and its reflection, yielding the tangent ratio. Half the difference of two admissible functions agreeing at the earlier clocks has unit bound and those zeros. Thus (5) also bounds the half-width for arbitrary exact data. Zero data attain that bound.
+
+For $R=o(t)$ Taylor expansion of $\log\tan(\pi x/2)$ about $x=n_0/L$ gives the logarithm of the product in (5) as
+$$
+ -\frac{\pi R(R+1)}{L\sin(\pi n_0/L)}
+       +O_p(R^4/L^3).
+$$
+The derivative is $\pi/\sin(\pi x)$ and the third derivative is bounded on a fixed neighborhood of $1/3$. At $R/\sqrt t\to b<\infty$ the worst half-width tends to $(2-\sqrt3)\exp[-2\pi b^2/(3\sqrt3)]$. For $R/\sqrt t\to\infty$ and $R=o(t)$ it tends to zero.
+
+For $R=n_0-2$ the last centered reading uses one-history data only through $t-1$. The logarithmic rate of (5) per $t$ is
+$$
+ \int_0^1\log\frac{\tan[\pi(1-y)/6]}{\tan[\pi(1+y)/6]}\,dy
+ =-\frac{5}{\pi}\operatorname{Cl}_2(\pi/3)<-\log5.                     \tag{6}
+$$
+Removing the endpoint logarithm uses the same factorial estimate as in (2); omitting the final neighbor costs $O(\log t)$ in the log product. For the integral, the primitive from zero to $u$ of $\log\tan x$ is $-[\operatorname{Cl}_2(2u)+\operatorname{Cl}_2(\pi-2u)]/2$. Its values at $\pi/6$ and $\pi/3$ agree and $\operatorname{Cl}_2(2\pi/3)=2\operatorname{Cl}_2(\pi/3)/3$. The rational Fourier-tail estimate used for (2) certifies the strict inequality. The [two-short-clock lower bound][previous] therefore gives exponentially vanishing width in $W(t)$ units if $t^{-1}\log[W(j)/D^2]\to0$ and $\liminf U(j+d)/U(j)\ge5^{-d}$ for one fixed disjoint $j$ and positive integer $d$. The error from uncertain input readings must be propagated separately through (4).
+
 ## The fixed-negative ordered limit
 
 Take the compact weak-coupling limit at fixed period, then $N\to\infty$ at fixed $j$, and only then $j\to\infty$. Use $b=1+m=2591/2592$ at zero momentum and $M_f=-\log b$ for its gluino energy. In this paragraph the one-history rows are in $g^2$ units and their products in $g^4$ units, after signed vacuum normalization. At fixed $j$ the compact harmonic zero mode is $O(N^{-4})$. For nonzero spatial momentum $k$, $N\omega_b\ge c>0$ bounds the photon image denominator, and $\omega_f\ge M_f$ by the [Wilson dispersion estimate][free]. The electric and magnetic clover strengths in [the compact finite sum (7), (11)–(14)][compact] are $O(|k|^2)$ and their ratios to $|k|^2$ both tend to $2$. The integrands are bounded by $C_b|k|$ near zero. This gives the spatial Brillouin integral after $N\to\infty$.
@@ -64,7 +95,16 @@ The early $D/g^2$ has a finite positive limit by the same fixed-clock integrals 
 
 At $N=60$, $t=20$, $l_0=3$, the interval replay includes all $60^3$ spatial modes, the compact zero mode and both thermal images. In the same ordered units $D/g^2<8451/10^6$, $B_{16}<6724/10^{20}$ and the absolute coefficient sum is below $29/5$. The inferred numerator divided by $Z_N^2g^4$ is in $[-256096,-256095]/10^{21}$. The right side of (1) is less than $77/10^{21}$. Thus the neighboring readings certify the negative sign without the central signed reading. Evaluating it separately gives an interpolation residual smaller than $1588/10^{28}$. Strictness and fixed-period continuity give the sign certificate also on the original compact theory at this period for all sufficiently small positive couplings.
 
-Li Botao, human operator. OpenAI Codex, derivation. Distinct OpenAI Codex AI reviewer transfer_review checked the strip argument, derived the half-circle node selection and short-clock compact limit, and supplied the independent 200-bit compact replay.
+At $N=90$ in the same compact ordered reference, (4) applied to the numerator at clocks $5$ through $28$ puts $P(30)/(Z_N^2g^4)$ in $[-8222,-6850]/10^{21}$. The centered differences use one-history rows only through clock $29$. Direct evaluation at $30$ lies inside this interval. At $N=84$ the corresponding interval from clocks $5$ through $26$ contains zero, although direct evaluation at $28$ is negative. Both tests use all spatial modes, the compact zero mode and both temporal images.
+
+For a sufficient finite-error test on the **actual** period $90$ use the residue coefficients of (1) on the disk function $h$ in (4). In the target-centered disk the nodes are $v_n=(w(p+n)^2-w(t)^2)/(1-w(p+n)^2w(t)^2)$. Write $B$ for their Blaschke product and multiply each residue coefficient $-B(0)/(v_nB'(v_n))$ by $w(t)/w(p+n)$ to return to the raw readings. The absolute coefficient sum is less than $19205$. In $g^4$ units the compact linear estimate is below $-7536/10^{21}$ and its strip remainder is below $685/10^{21}$. Hence the physical numerator is negative at $t=30$ if the physical $D/g^2$ is at most twice its compact value and each of the 24 physical readings $P(j)/(Z_N^2g^4)$ differs from its compact value by at most $2/10^{22}$. The resulting upper endpoint is less than
+$$
+ (-7536+4\cdot685)/10^{21}+19205\cdot2/10^{22}
+ =-955/10^{21}.
+$$
+These two interacting input bounds remain open.
+
+Li Botao, human operator. OpenAI Codex, derivation and 448-bit earlier-clock replay. Distinct OpenAI Codex AI reviewer transfer_review checked the original strip argument, derived the half-circle node selection and short-clock compact limit, and supplied the independent 200-bit compact replay. The same reviewer independently verified (4)–(6) and the period-90 enclosure by a 700-bit Pick-matrix calculation.
 
 [input]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/bbd6eed0788afefab3b4a2bd42dc1a7285d3b7ec
 [issue]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/107

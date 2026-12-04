@@ -45,7 +45,7 @@ $$
 $$
 For $q=7/(2\cdot10^{10})$ one has $(3974/10^9)q+4q^2<1414/10^{18}$. Physical positivity forces $\epsilon>q\|w\|_2\ge q/\sqrt3>2/10^{10}$. This lower bound is in the original one-history reading units. The implication from the row bounds to the quadratic estimate and this last scalar implication were checked in [Lean 4.32.0](WardMomentExtrema.lean) with `--trust=0`; the Python replay supplies the rational interval premises.
 
-Li Botao, human operator. OpenAI Codex ran the simulations and derived the three-clock and six-clock bounds. Internal OpenAI Codex AI reviewer scope_review independently replayed the direct and split rows, the three-clock separation, and the parent-0 payload comparison. [Exact interval replay][check]
+Li Botao, human operator. OpenAI Codex ran the simulations and derived the three-clock and six-clock bounds. Internal OpenAI Codex AI reviewer scope_review independently replayed the direct and split rows, the parent-0 payload comparison, both clock separations, and the single-history lower bound using all 24 ordered entries per spin and clock. [Exact interval replay][check]
 
 [input]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/bbd6eed0788afefab3b4a2bd42dc1a7285d3b7ec
 [issue]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/107

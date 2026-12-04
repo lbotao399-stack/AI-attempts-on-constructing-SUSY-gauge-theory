@@ -1,6 +1,6 @@
 """Independent interval replay for the compact Ward reference and half-strip interpolation.
 
-Uses python-flint with 200-bit Arb. At each fixed N the source convention is
+Uses python-flint with 200-bit and 448-bit Arb. At each fixed N the source convention is
 the g-down-to-zero limit of each signed-vacuum-normalized readout divided by
 g^2. Thus W, delta and P printed below are in g^4 units. For the original
 undivided Ward determinants, delta and P are divided by Z_m^2 g^4.
@@ -123,6 +123,88 @@ def check_between(value, lower, upper):
     assert arb(lower) < value < arb(upper), (value, lower, upper)
 
 
+def odd_coordinate(period, p, clock):
+    return (arb(2*clock-period) / (4*(period-2*p))).tan_pi()
+
+
+def disk_difference(z, u):
+    return (z-u)/(1-z*u)
+
+
+def odd_strip_interval(period, target, p, bound, samples):
+    """Schur interval for consistent, strictly interior real data before the midpoint."""
+    target_w = odd_coordinate(period, p, target)
+    target_z = target_w**2
+    assert target_w < 0 and bound > 0
+    data = []
+    for clock, value in samples:
+        w = odd_coordinate(period, p, clock)
+        assert p < clock and 2*clock < period and clock != target
+        data.append((w**2, value/(bound*w)))
+    steps = []
+    for i, (u, value) in enumerate(data):
+        assert abs(value) < 1
+        steps.append((disk_difference(target_z, u), value))
+        for k in range(i+1, len(data)):
+            z, other = data[k]
+            data[k] = z, disk_difference(other, value) / disk_difference(z, u)
+    low, high = arb(-1), arb(1)
+    for q, value in reversed(steps):
+        assert q < 0 or q > 0
+        low = (value+q*low)/(1+value*q*low)
+        high = (value+q*high)/(1+value*q*high)
+        if q < 0:
+            low, high = high, low
+    return bound*target_w*high, bound*target_w*low
+
+
+def linear_odd_strip_test(period, target, p, bound, samples):
+    """Explicit linear estimate, analytic remainder and absolute error amplification."""
+    target_w = odd_coordinate(period, p, target)
+    nodes = [disk_difference(odd_coordinate(period, p, clock)**2, target_w**2) for clock, _ in samples]
+    at_zero = arb(1)
+    for node in nodes:
+        at_zero *= -node
+    estimate, noise = arb(0), arb(0)
+    for i, (clock, value) in enumerate(samples):
+        node = nodes[i]
+        derivative = 1/(1-node**2)
+        for k, other in enumerate(nodes):
+            if i != k:
+                derivative *= disk_difference(node, other)
+        weight = -at_zero*target_w/(node*derivative*odd_coordinate(period, p, clock))
+        estimate += weight*value
+        noise += abs(weight)
+    return estimate, bound*abs(target_w*at_zero), noise
+
+
+def check_earlier_clocks():
+    ctx.prec = 448
+    p = 4
+    for period in (84, 90):
+        target = period//3
+        rows = reference_rows(period)
+        source_norm = rows[p-1][1] + rows[p-1][6]
+        # Each centered input uses undifferentiated rows only through target-1.
+        samples = [(j, readings(rows, j)[2]) for j in range(p+1, target-1)]
+        low, high = odd_strip_interval(period, target, p, 16*source_norm**2, samples)
+        holdout = readings(rows, target)[2]
+        assert low < holdout < high
+        if period == 84:
+            check_between(low, "-2.916e-17", "-2.914e-17")
+            check_between(high, "1.328e-18", "1.330e-18")
+        else:
+            check_between(low, "-8.222e-18", "-8.220e-18")
+            check_between(high, "-6.852e-18", "-6.850e-18")
+            estimate, remainder, noise = linear_odd_strip_test(
+                period, target, p, 16*source_norm**2, samples)
+            assert abs(holdout-estimate) < remainder
+            assert estimate < -arb(7536)/10**21 and remainder < arb(685)/10**21
+            assert noise < 19205 and estimate + 4*remainder + 19205*arb(2)/10**22 < 0
+        print(period, "numerator from clocks", samples[0][0], "through", samples[-1][0],
+              low.str(16), high.str(16))
+
+
 def main():
     if not __debug__:
         raise RuntimeError("Run without -O to enable all interval checks.")
@@ -131,6 +213,7 @@ def main():
     sine = [(arb(k) / 3).sin_pi() for k in range(6)]
     partial = sum(sine[k % 6] / k**2 for k in range(1, terms + 1))
     assert 15 * (partial - arb(1) / terms) / (2 * arb.pi()) > arb(11).log()
+    assert 5 * (partial - arb(1) / terms) / arb.pi() > arb(5).log()
     period, target, p = 60, 20, 4
     rows = reference_rows(period)
     source_norm = rows[p-1][1] + rows[p-1][6]
@@ -161,3 +244,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+    check_earlier_clocks()
