@@ -170,4 +170,42 @@ theorem signed_clock_zero_bound {lower upper plus minus error : ℝ}
 
 #print axioms signed_clock_zero_bound
 
+/-- Absolute row bounds control all real weights in an independent pair of
+    three-field histories, including weights of opposite signs. -/
+theorem three_field_signed_product {d₁ d₂ d₃ a b c γ x y z : ℝ}
+    (h₁ : d₁ + abs a + abs b ≤ -γ) (h₂ : d₂ + abs a + abs c ≤ -γ)
+    (h₃ : d₃ + abs b + abs c ≤ -γ) :
+    d₁*x^2 + d₂*y^2 + d₃*z^2 + 2*a*x*y + 2*b*x*z + 2*c*y*z ≤
+      -γ*(x^2+y^2+z^2) := by
+  have cross (p u v : ℝ) : 2*p*u*v ≤ abs p*(u^2+v^2) := by
+    have huv : 2*abs u*abs v ≤ u^2+v^2 := by
+      nlinarith [sq_nonneg (abs u-abs v), sq_abs u, sq_abs v]
+    calc
+      2*p*u*v ≤ 2*abs (p*u*v) := by linarith [le_abs_self (p*u*v)]
+      _ = abs p*(2*abs u*abs v) := by rw [abs_mul, abs_mul]; ring
+      _ ≤ abs p*(u^2+v^2) := mul_le_mul_of_nonneg_left huv (abs_nonneg p)
+  linarith [cross a x y, cross b x z, cross c y z,
+    mul_le_mul_of_nonneg_right h₁ (sq_nonneg x),
+    mul_le_mul_of_nonneg_right h₂ (sq_nonneg y),
+    mul_le_mul_of_nonneg_right h₃ (sq_nonneg z)]
+
+/-- Single-history discrepancy implied by the period-42 rational enclosures.
+    Here n is the Euclidean norm of the three normalized signed weights. -/
+theorem period42_single_history_error {n error : ℝ} (hn : 0 ≤ n)
+    (hnorm : 1 ≤ 3*n^2) (he : 0 ≤ error)
+    (price : 1414/10^18*n^2 ≤ 3974/10^9*error*n + 4*error^2) :
+    2/10^10 < error := by
+  have hnorm' : (4:ℝ)/7 < n := by
+    by_contra! h
+    have hs := mul_self_le_mul_self hn h
+    nlinarith
+  by_contra! h
+  have hsmall : error ≤ 7/(2*10^10)*n := by linarith
+  have hs := mul_self_le_mul_self he hsmall
+  have hl := mul_le_mul_of_nonneg_right hsmall hn
+  nlinarith [sq_nonneg n]
+
+#print axioms three_field_signed_product
+#print axioms period42_single_history_error
+
 end WilsonMajorana.ThermalMoments

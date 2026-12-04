@@ -39,6 +39,12 @@ $$
 $$
 At least one of the six Wronskians therefore misses the positive physical reading by more than $1414/(3\cdot10^{18})$ for **every** real normalized reweighting. The two histories use the same single-field weights. The bound is independent of their total variation.
 
+The same test bounds the discrepancy of the original one-history spin readings. Write $\epsilon$ for their largest absolute error, for either spin at each of the six clocks and its two neighbors, relative to the physical signed-vacuum values. A centered difference has error at most $\epsilon$. For each clock and spin take the Euclidean norms of the three measured full readings and, separately, of their three centered differences. Sum these norms over both spins and take twice the six-clock weighted mean. Rational upper bounds for this coefficient are $3974/10^9$ and $3930/10^9$ at the negative and positive masses. Expanding each product in the Wronskian bounds the error of its six-clock mean by
+$$
+ (3974/10^9)\,\epsilon\|w\|_2+4\epsilon^2.
+$$
+For $q=7/(2\cdot10^{10})$ one has $(3974/10^9)q+4q^2<1414/10^{18}$. Physical positivity forces $\epsilon>q\|w\|_2\ge q/\sqrt3>2/10^{10}$. This lower bound is in the original one-history reading units. The implication from the row bounds to the quadratic estimate and this last scalar implication were checked in [Lean 4.32.0](WardMomentExtrema.lean) with `--trust=0`; the Python replay supplies the rational interval premises.
+
 Li Botao, human operator. OpenAI Codex ran the simulations and derived the three-clock and six-clock bounds. Internal OpenAI Codex AI reviewer scope_review independently replayed the direct and split rows, the three-clock separation, and the parent-0 payload comparison. [Exact interval replay][check]
 
 [input]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/bbd6eed0788afefab3b4a2bd42dc1a7285d3b7ec

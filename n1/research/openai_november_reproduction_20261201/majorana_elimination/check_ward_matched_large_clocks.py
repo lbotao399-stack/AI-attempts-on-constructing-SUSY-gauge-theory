@@ -2,6 +2,7 @@
 from fractions import Fraction as F
 from hashlib import sha256
 from itertools import combinations_with_replacement, product
+from math import isqrt
 from pathlib import Path
 import argparse
 import json
@@ -12,9 +13,9 @@ from check_heavy_ward_reflection import readings
 from check_rhmc_ward_continued_fields import certified, read_receipt
 from check_rhmc_ward_first_batches import mean, mean_rows
 from check_rhmc_ward_multiperiod import decimal_bounds
-from check_ward_scalar_clock_orbits import ordered_wronskians
+from check_ward_scalar_clock_orbits import full_spin_rows, ordered_wronskians
 from check_ward_thermal_planes import certified_planes, load
-from check_winding_origins import determinant, difference, times
+from check_winding_origins import determinant, difference, half, times
 
 here = Path(__file__).resolve().parent
 packet_pins = {42: '186e4cc7780cc1e0003948a3e0dd14e8e65f0d9c00389c9f96b88c37c2b9137b'}
@@ -89,7 +90,7 @@ def positive_clock_separator(planes, period, clocks, weights):
 
 
 def signed_product_clock_bound(planes):
-    """Upper endpoints of the three Gershgorin discs for the signed product test."""
+    """Enclose the quadratic form and its response to single-history row errors."""
     clocks = (7, 16, 17, 18, 19, 20)
     weights = (1, 33954, 54792, 70908, 176995, 315989)
     ordered = ordered_wronskians(planes, clocks, F(0), target=14)
@@ -100,11 +101,25 @@ def signed_product_clock_bound(planes):
             sum(w * value for w, value in zip(weights, column, strict=True)) / sum(weights)
             for column in zip(*marks, strict=True)
         )
-    return [
+    upper = [
         entries[i, i][1] + sum(max(map(abs, entries[i, k]))
                                for k in range(len(planes)) if i != k)
         for i in range(len(planes))
     ]
+    full = full_spin_rows(planes, clocks, F(0), 14)
+    linear_cost = F(0)
+    for j, weight in zip(clocks, weights, strict=True):
+        for spin in (-1, 1):
+            values = [full[i, j, spin] for i in range(len(planes))]
+            slopes = [half(difference(full[i, j+1, spin], full[i, j-1, spin]))
+                      for i in range(len(planes))]
+            for row in (values, slopes):
+                squared = sum(max(map(abs, bounds))**2 for bounds in row)
+                scaled = squared * 10**40
+                norm_upper = F(isqrt(scaled.numerator // scaled.denominator) + 1, 10**20)
+                assert norm_upper**2 >= squared
+                linear_cost += 2 * weight * norm_upper / sum(weights)
+    return upper, linear_cost
 
 
 def parent_link_replay(path, archive):
@@ -143,10 +158,13 @@ def replay(period):
             bound = positive_clock_separator(planes, period, (7,17,19), (1,2**16,2**19))
             assert bound*10**18 < (-15450 if sign<0 else -15364)
             print(period, sign, 'largest normalized positive-clock test', decimal_bounds((bound,bound),10**18))
-            bounds = signed_product_clock_bound(planes)
+            bounds, linear_cost = signed_product_clock_bound(planes)
             assert all(value * 10**18 < -1414 for value in bounds)
             print(period, sign, 'six-clock signed product upper endpoints',
                   [decimal_bounds((v, v), 10**18) for v in bounds])
+            assert linear_cost < F(3974 if sign < 0 else 3930, 10**9)
+            q = F(7, 2 * 10**10)
+            assert linear_cost*q + 4*q*q < F(1414, 10**18) and q*q > 3*F(2, 10**10)**2
         for distinct in (True,False):
             data = panel(planes,direct,period,distinct)
             if period == 42:
