@@ -42,3 +42,5 @@ For a configuration with at least \(k\) genuine soft pairs below \(\rho\), the p
 Use this for any event certified by the soft count; for source pins multiply by the pointwise cofactor factors from that event, or take the minimum of this bound and the direct \(R_{\theta_1}\) bound. Measuring regulator pressure at two parameters can now substitute for certifying its derivative; one must still control the original signed normalization, the projected current scale, and the effect of unbounded source weights, if present. There is no claim that the regulator ratio itself is small on the physical heavy trajectory.
 
 The included replay passed 3,072 exact rational eigen-circle and finite-pressure identities.
+
+A second exact replay checked 4,096 global and principal-side Gram identities on noncommuting orthogonal fixtures in a finite field.
