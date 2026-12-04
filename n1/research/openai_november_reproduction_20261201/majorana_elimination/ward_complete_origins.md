@@ -101,6 +101,8 @@ h&1/5&49/50&101/100&50\\\hline
 $$
 Linearity extends positivity through the entire interpolation. The first and last slope columns have nonzero determinant and fit the two mixing readings by the [same-source completion](three_readings_negative_ward_signal.md). The variable at this regular zero is the population weight at fixed bare mass. A zero obtained by varying the bare mass in the unrestricted Wilson law remains open. [Exact replay](check_ward_complete_origins.py)
 
+The [ordered-current archive](ward_ordered_planes48.json.xz) contains both fields at all 48 origins. In the largest absolute entry norm, the distance from the signed two-field line to the six real symmetry conditions is between $8662/10^{12}$ and $8682/10^{12}$. Throughout the six-reading numerator-root bracket above the required correction is between $21522/10^{12}$ and $21543/10^{12}$. At the root the negative-spin matrix at $t-1$ has the largest absolute $EB-BE$ difference. Thus even the regular six-reading zero with a positive four-energy representation fails an ordered-current identity of the unrestricted law. The [rational replay](check_ward_ordered_orbits.py) includes the Wilson-weighted fundamental lifts. Internal OpenAI Codex reviewer `scope_review` independently reconstructed all 96 ordered readings and both enclosures from the Slurm receipts.
+
 ### An event under the original gauge law
 
 At the same fixed mass there is a gauge-invariant event of positive Haar measure on which the conditional Ward numerator vanishes, the conditional denominator satisfies the $40745/10^{18}$ floor after division by its own squared partition, and the six conditional readings admit the four energies above. Both histories are drawn independently from this one restricted Wilson–Majorana law.

@@ -11,23 +11,31 @@ from check_ward_thermal_planes import load, read_planes, read_receipt
 from check_winding_origins import difference
 
 
-def period42_rows():
-    archive = load('ward_ordered_planes42.json.xz')
-    direct = field_orbits(42, [(0, 411505, Fraction(303, 10**28)),
-                               (3, 412273, Fraction(34, 10**32))], 8, 6, 'therm')
+def ordered_rows(period):
+    if period == 42:
+        direct = field_orbits(42, [(0, 411505, Fraction(303, 10**28)),
+                                   (3, 412273, Fraction(34, 10**32))], 8, 6, 'therm')
+        shards, cores, receipts = 7, 8, 18
+    elif period == 48:
+        direct = field_orbits(48, [(0, 213041, Fraction(574, 10**32)),
+                                   (1, 213297, Fraction(13, 10**33))], 6, 10, 'recover')
+        shards, cores, receipts = 24, 16, 48
+    else:
+        raise ValueError(period)
+    archive = load(f'ward_ordered_planes{period}.json.xz')
     jobs = set()
     fields = []
     for chain, (digest, defect, by_time) in direct.items():
         samples = []
-        for shard in range(7):
-            record = archive[f'b08-planes4203-42-{chain}-{shard}']
+        for shard in range(shards):
+            record = archive[f'b08-planes{period}03-{period}-{chain}-{shard}']
             assert record['job'] not in jobs
             jobs.add(record['job'])
             if record['exit'] == '0':
-                assert record['account'].startswith('COMPLETED|8|')
+                assert record['account'].startswith(f'COMPLETED|{cores}|')
                 rows = read_receipt(record)
             else:
-                assert record['exit'] == '124' and record['account'].startswith('FAILED|8|')
+                assert period == 42 and record['exit'] == '124' and record['account'].startswith('FAILED|8|')
                 assert sha256(record['raw'].encode()).hexdigest() == record['sha']
                 rows = [json.loads(line) for line in record['raw'].splitlines()]
                 retry = archive[f'b08-retryplanes03-42-{chain}-{shard}']
@@ -35,13 +43,13 @@ def period42_rows():
                 assert retry['job'] not in jobs
                 jobs.add(retry['job'])
                 rows.extend(read_receipt(retry))
-            assert [r['origin'] for r in rows] == list(range(shard, 42, 7))
+            assert [r['origin'] for r in rows] == list(range(shard, period, shards))
             for r in rows:
                 assert r['field_sha256'] == digest
-                samples.append(read_planes(r['ward'], r['origin'], by_time[r['origin']], period=42))
-        assert len(samples) == len(by_time) == 42
+                samples.append(read_planes(r['ward'], r['origin'], by_time[r['origin']], period=period))
+        assert len(samples) == len(by_time) == period
         fields.append(ordered_skews(samples, defect))
-    assert len(jobs) == len(archive) == 18
+    assert len(jobs) == len(archive) == receipts
     return fields
 
 
@@ -88,6 +96,9 @@ def distance(fields, root_range):
 if __name__ == '__main__':
     if not __debug__:
         raise RuntimeError('Enable certificate assertions')
-    result = distance(period42_rows(), (Fraction(18785, 100000), Fraction(18791, 100000)))
+    result = distance(ordered_rows(42), (Fraction(18785, 100000), Fraction(18791, 100000)))
     assert result == (14143, 14160, 34531, 34560)
     print('Period 42 reciprocity distance x 10^12, all signed weights and root interval:', *result)
+    result = distance(ordered_rows(48), (Fraction(22408, 100000), Fraction(22415, 100000)))
+    assert result == (8662, 8682, 21522, 21543)
+    print('Period 48 reciprocity distance x 10^12, all signed weights and root interval:', *result)
