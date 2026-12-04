@@ -6,6 +6,10 @@ P=s_2\tau_1-s_1\tau_2,\qquad \delta=c_1\tau_2-c_2\tau_1.
 \]
 The shared normalization is positive and can be taken out at the end as a square. Do not use independent uncertainty for the two histories or change the source marks with a scalar gauge tilt. The statement also applies to a coupled fine/coarse one-history law if \(f\) is the true target tape on that law and its physical marginal is verified. A missing source difference cannot be inferred from the likelihood.
 
+### Input convention for the compressed native replay
+
+The two-vectors in the slope formula are oriented coordinates, not the unmodified labels of every coefficient tape. In particular, the \([t_1,t_2,w_1,w_2,k_1,k_2]\) vector in `check_ward_native_neighbor_spectator_mixed_hessian.mjs` contracts as \(P_{\rm raw}=2(t_2w_1-t_1w_2)\) and \(\widehat\delta_{\rm raw}=-2(k_1t_2+k_2t_1)\) after summing the original independent histories. Therefore feed \(\tau=(t_1,t_2),\ s=(-w_1,-w_2),\ c=(-k_1,k_2)\) to the oriented slope formula and multiply both outputs by 2 before assigning that replay's magnitudes. Verify the contraction map again for any other raw tape. The SO(2) rotation below acts only after this convention change. The scalar support functions and sign tests are unchanged.
+
 ## Necessary and sufficient robust test on a convex envelope
 
 Let \(C\) be a nonempty compact convex set containing the feasible six-vectors. A robust strict \(P<0,\delta>0\) on all of \(C\) excludes \(0\) from \(\tau(C)\). Since \(\tau(C)\) is compact convex, strict separation gives a unit direction with first coordinate \(\tau_1\ge a>0\) after one common orientation-preserving rotation of the three two-vectors. (This rotation changes neither determinant.) Fix such a pivot. The feasible slopes \(r=\tau_2/\tau_1\) form a compact interval, by continuity and connectedness. On the slice \(\tau_2-r\tau_1=0\), the two signed determinants are
