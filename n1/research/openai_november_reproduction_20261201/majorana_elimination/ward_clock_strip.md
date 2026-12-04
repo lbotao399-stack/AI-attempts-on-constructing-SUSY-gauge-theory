@@ -198,6 +198,23 @@ $$
 $$
 The same estimates bound $|\partial S_1|$ uniformly. Since $1/500+2\sqrt{(9/8)/500}<1/10$, the lower limit of $-\partial c_2$ is at least $1/500$. In the determinant the upper bound is therefore $-(1/10)(1/500)/2$, proving (8).
 
+For a finite version assume the ratio in (7) is at least $1/5$ at the given cutoff and $t\ge4\,000\,000$. Then
+$$
+ \frac{P(t)}{Z_N^2D^2\sinh^2(M)b^{8064}}\le-\frac1{20480}.
+$$
+Indeed the finite supercurrent shift costs at most $[416/(7\cdot4031^2)+416/(7(t+4095)^2)]/[\sinh(M)b^{4032}]<1/20$. Keep the reflected error $\rho=2/[e(t+4095)\sinh(M)b^{4032}]<1/400$. In the same slope units put $U=-\partial c_2$. Cauchy–Schwarz above and the finite reflected tail give
+$$
+ |\partial c_1|\le U+\rho,\qquad
+ \partial S_2\le U+2\sqrt{9U/8}+13\rho/8,\qquad
+ \partial S_2-|\partial S_1|\ge1/10 .
+$$
+Consequently $U\ge1/512$ since $1/512+3/32+13/3200<1/10$. The upper bound on twice the normalized numerator is
+$$
+ -U/10+\rho\left(U+2\sqrt{9U/8}+13\rho/8-1/10\right)
+ \le -U/20 .
+$$
+Here $2\rho\sqrt{9U/8}\le U/25+225\rho^2/8$ and $0\le\rho\le1/400$. The [Lean replay](WardMomentExtrema.lean) checks this final scalar implication. The transfer and clover estimates supplying its hypotheses are proved above.
+
 Li Botao, human operator. OpenAI Codex, derivation and 448-bit earlier-clock replay. Distinct OpenAI Codex AI reviewer transfer_review checked the original strip argument, derived the half-circle node selection and short-clock compact limit, and supplied the independent 200-bit compact replay. The same reviewer independently verified (4)–(6) and the period-90 enclosure by a 700-bit Pick-matrix calculation. For the nine-clock current test the reviewer checked both signed parities and the physical normalization, and independently bounded each residual polynomial by exact Sturm isolation of its derivative. The reviewer independently verified the fixed-offset compact limits and transport constants, and derived the supercurrent-only reduction and its two diagonal readings.
 
 [input]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/bbd6eed0788afefab3b4a2bd42dc1a7285d3b7ec

@@ -52,6 +52,10 @@ def check_uniform_transport():
     assert 1/(4095*Fraction(163,60)*signal) < Fraction(9,8)
     assert 4*Fraction(9,8)/500 < (Fraction(1,10)-Fraction(1,500))**2
     assert Fraction(1,5)-2*Fraction(1,20) == Fraction(1,10)
+    last = 4_000_000+4095
+    assert 2/(Fraction(163,60)*last*signal) < Fraction(1,400)
+    assert (Fraction(416,7*4031**2) + Fraction(416,7*last**2)) < signal/20
+    assert Fraction(1,512)+Fraction(3,32)+Fraction(13,3200) < Fraction(1,10)
     for electric in (Fraction(1), Fraction(2)):
         assert 2/(3*electric+2) >= Fraction(1,4)
         fraction = electric/(2*electric+1)

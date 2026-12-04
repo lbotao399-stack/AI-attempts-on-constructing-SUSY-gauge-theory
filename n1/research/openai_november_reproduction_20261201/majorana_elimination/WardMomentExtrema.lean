@@ -205,6 +205,33 @@ theorem period42_single_history_error {n error : ℝ} (hn : 0 ≤ n)
   have hl := mul_le_mul_of_nonneg_right hsmall hn
   nlinarith [sq_nonneg n]
 
+/-- Finite negative Ward numerator from the normalized supercurrent slopes,
+    with an explicit allowance for the reflected thermal arc. -/
+theorem diagonal_ward_numerator {U s₁ s₂ c ρ v : ℝ}
+    (hu : 0 ≤ U) (hr : 0 ≤ ρ) (hr' : ρ ≤ 1/400)
+    (hv : v^2 ≤ 9/8*U) (hs : s₂ ≤ U+2*v+13/8*ρ)
+    (hc : |c| ≤ U+ρ) (hcone : 1/10 ≤ s₂-|s₁|) :
+    (-s₂*U-s₁*c)/2 ≤ -1/20480 := by
+  have hmass : 1/512 ≤ U := by
+    by_contra! h
+    have hv' : v ≤ 3/64 := by
+      by_contra! hg
+      nlinarith [mul_self_le_mul_self (by norm_num : (0:ℝ) ≤ 3/64) hg.le]
+    linarith [abs_nonneg s₁]
+  have hprod : -(s₁*c) ≤ (abs s₁) *(U+ρ) := calc
+    -(s₁*c) ≤ |s₁*c| := neg_le_abs _
+    _ = (abs s₁) * (abs c) := abs_mul _ _
+    _ ≤ (abs s₁) *(U+ρ) := mul_le_mul_of_nonneg_left hc (abs_nonneg _)
+  have hnoise : 2*ρ*v ≤ U/25+(225/8)*ρ^2 := by
+    nlinarith [sq_nonneg (8*v-225*ρ)]
+  have habs : |s₁| ≤ U+2*v+13/8*ρ-1/10 := by linarith
+  nlinarith only [hprod, hmass, hu, hr, hnoise,
+    mul_le_mul_of_nonneg_right hcone hu,
+    mul_le_mul_of_nonneg_right habs hr,
+    mul_le_mul_of_nonneg_right hr' hu,
+    mul_le_mul_of_nonneg_right hr' hr]
+
+#print axioms diagonal_ward_numerator
 #print axioms three_field_signed_product
 #print axioms period42_single_history_error
 
