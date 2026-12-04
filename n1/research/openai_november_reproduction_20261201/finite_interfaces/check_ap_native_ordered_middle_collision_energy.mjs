@@ -1,0 +1,32 @@
+import assert from "node:assert/strict";
+const g=(a,b)=>b?g(b,a%b):a<0n?-a:a;
+const q=(a,b=1n)=>{a=BigInt(a);b=BigInt(b);if(b<0n){a=-a;b=-b;}const c=g(a,b);return [a/c,b/c];};
+const A=([a,b],[c,d])=>q(a*d+b*c,b*d), S=([a,b],[c,d])=>q(a*d-b*c,b*d), M=([a,b],[c,d])=>q(a*c,b*d), D=([a,b],[c,d])=>q(a*d,b*c);
+const pow=([a,b],r)=>q(a**BigInt(r),b**BigInt(r));
+const sum=x=>x.reduce(A,q(0)), le=([a,b],[c,d])=>a*d<=b*c, ix=[0,1], two=q(2);
+let count=0;
+const eq=(x,y)=>{assert.deepStrictEqual(x,y);count++;};const ok=x=>{assert(x);count++;};
+const mat=f=>ix.map(i=>ix.map(j=>f(i,j))), scale=(c,m)=>mat((i,j)=>M(c,m[i][j]));
+const add=(x,y)=>mat((i,j)=>A(x[i][j],y[i][j])), sub=(x,y)=>mat((i,j)=>S(x[i][j],y[i][j]));
+const diag=(ex,m)=>mat((i,j)=>M(ex[i],m[i][j]));
+const PSD=x=>le(q(0),x[0][0])&&le(q(0),x[1][1])&&le(M(x[0][1],x[1][0]),M(x[0][0],x[1][1]));
+for(let n=2;n<=13;n++)for(let k=1;k<n;k++)for(let K=2;K<=11;K++){
+ const r=q(k,n), t=S(q(1),r), full=D(M(r,A(q(1),r)),pow(t,3)), a=q(1,K);
+ const nR=BigInt(K+1);
+ const tail=M(pow(r,K+1),A(A(D(q(nR*nR),t),D(M(q(2n*nR),r),pow(t,2))),D(M(r,A(q(1),r)),pow(t,3))));
+ eq(A(sum(Array.from({length:K},(_,j)=>M(q((j+1)**2),pow(r,j+1)))),tail),full);
+ const kappas=Array.from({length:K},(_,j)=>mat((u,v)=>A(M(q((u+1)*(v+1)),pow(r,j+1)),M(q((2*u-1)*(2*v-1)),pow(M(r,r),j+1)))));
+ const weights=Array.from({length:K},(_,j)=>M(a,q(j+1)));
+ const c2=kappas.reduce((m,x,j)=>add(m,scale(M(a,pow(weights[j],2)),x)),mat(()=>q(0)));
+ const T=kappas.reduce((m,x,j)=>add(m,scale(M(M(a,q(j%2===0?1:-1)),pow(weights[j],2)),x)),mat(()=>q(0)));
+ ok(PSD(add(c2,T)));ok(PSD(sub(c2,T)));
+ const H=[q(0),q(3,2)], d=q(2,7), f0=q(1,3),f1=q(-1,5),f2=q(2,9),F=A(A(f0,M(d,f1)),M(pow(d,2),f2));
+ const Kmat=kappas[0], exp=H.map(h=>A(A(q(1),M(d,h)),D(pow(M(d,h),2),two)));
+ const exact=diag(exp,scale(F,Kmat));
+ const chr=add(scale(f0,Kmat),scale(d,add(scale(f1,Kmat),diag(H,scale(f0,Kmat)))));
+ const exp1=exp.map(x=>S(x,q(1))),exp2=exp1.map((x,i)=>S(x,M(d,H[i])));
+ const residual=add(add(scale(S(S(F,f0),M(d,f1)),Kmat),diag(exp1,scale(S(F,f0),Kmat))),diag(exp2,scale(f0,Kmat)));
+ eq(sub(exact,chr),residual);
+ ok(S(M(H[0],Kmat[0][1]),M(Kmat[0][1],H[1]))[0]!==0n);
+}
+console.log(count+" exact ordered-middle energy checks");
