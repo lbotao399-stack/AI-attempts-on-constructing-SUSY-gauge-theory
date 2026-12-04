@@ -45,6 +45,23 @@ $$
 $$
 For $q=7/(2\cdot10^{10})$ one has $(3974/10^9)q+4q^2<1414/10^{18}$. Physical positivity forces $\epsilon>q\|w\|_2\ge q/\sqrt3>2/10^{10}$. This lower bound is in the original one-history reading units. The implication from the row bounds to the quadratic estimate and this last scalar implication were checked in [Lean 4.32.0](WardMomentExtrema.lean) with `--trust=0`; the Python replay supplies the rational interval premises.
 
+## The complete temporal orbit on period-42 parent 0
+
+Keep the same field and masses. Twelve [cluster receipts][origin42] complete the remaining 36 origins at each mass. The same-link identity above allows the six previous origins to be used directly. The fundamental-lift bound is included.
+
+| Mass | Origins | $10^{18}P(14)$ | $10^{18}\widehat\delta(14)$ |
+|---|---:|---:|---:|
+| $-1/2592$ | 6 | $[-90444,-90379]$ | $[269697,269778]$ |
+| $-1/2592$ | 42 | $[4627,4636]$ | $[31447,31462]$ |
+| $1/2592$ | 6 | $[-89198,-89137]$ | $[264134,264209]$ |
+| $1/2592$ | 42 | $[4541,4550]$ | $[30802,30816]$ |
+
+Each determinant uses the product of the two origin-averaged factors. The numerator changes sign at both masses. At negative mass the complete average already has the opposite sign to the required gauge-integrated endpoint.
+
+On a fixed invertible field write the contracted reading as the original [ordered plane trace][planes] from time $h$ to $h+j$, for $1\le j<N$. Hermitian conjugation interchanges source and sink. Each real clover bivector is anti-Hermitian and commutes with $\gamma_5$; the two anti-Hermitian signs cancel. Wilson $\gamma_5$-Hermiticity takes the adjoint propagator back to the propagator with exchanged endpoints, and $\gamma_5$ exchanges the two temporal spin projectors. Writing the reverse propagation as the forward separation $N-j$ inserts the antiperiodic sign. This cancels the change of the coherent external spin prefactor $-\sigma$. Thus the complex ordered reading equals the conjugate of the reading at origin $h+j$ modulo $N$, separation $N-j$, opposite spin and exchanged planes. Translation of the origin permutes the complete average. The resulting full-spin reflection identity holds separately on each field and hence under any averaging of its fundamental lifts. It also holds on a subset of origins invariant under this translation. The [replay][orbitcheck] checks intersection of both real and imaginary intervals for every exchanged pair on all $42$ origins at both masses.
+
+Replace only parent 0 by its complete orbit in the three-field panel; parents 2 and 3 retain their six-origin representative measurements. For this panel the former six-clock diagonal bound loses its negative upper bound. The four clocks $8,17,19,20$ with positive weights $10,132839,209577,283544$ give a new certificate. After dividing by the sum of these weights, each diagonal plus its off-diagonal radius is strictly below $-3690/10^{18}$ at both masses. The single-history linear cost is less than $3870/10^9$. Since $(3870/10^9)(9/10^{10})+4(9/10^{10})^2<3690/10^{18}$, every normalized real reweighting misses a full spin reading by more than $5/10^{10}$. This tests unequal origin coverage across the three fields. The complete gauge average is still open. Internal OpenAI Codex AI reviewer scope_review rehashed both archives, independently decoded the raw hexadecimal endpoints, checked 13,776 complex reversal pairs per mass, and reproduced the determinant and four-clock bounds.
+
 ## Period 48
 
 At each sea and valence mass $m=\pm1/2592$ the seven proposals on each of parents $0,1,3$ were rejected. The [six receipts][data48] contain the ordered planes at every lag from eight equally spaced origins per field. A scan attached to each allocation pins its actual measured file. The smallest of the three redistribution maxima is $35973/65536$. The [fundamental-lift contour bound][lift] with $q=1/240000$ gives defect probability at most $[6\cdot48^4 q^6/(80(1-q))]/[1-6\cdot48^4q^6/(80(1-q))]$. Multiplication by $4\cdot36\cdot105$ costs less than $32/10^{24}$ per ordered plane coordinate. The following enclosures include the lifts and solver errors.
@@ -78,3 +95,7 @@ Li Botao, human operator. OpenAI Codex ran the simulations and derived the three
 
 [data48]: ward_matched_clocks48.json.xz
 [lift]: check_ward_ordered_third48.py
+
+[origin42]: ward_matched_parent_orbit42.json.xz
+[orbitcheck]: check_ward_matched_parent_orbit.py
+[planes]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/375d6163f41b28920b69e719b300b5aaa38eb3a5/n1/research/cliff40_20261126/15/b08_center_ward_20261128/physical_period/projected_planes.hpp
