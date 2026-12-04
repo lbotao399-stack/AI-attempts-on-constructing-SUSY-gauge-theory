@@ -50,3 +50,31 @@ The sign conclusion is from the continuous physical fundamental link path and th
 This is a new geometric signed chart extending the given orientation across large holonomy without reflection, provided the seam avoids the actual resonances on their native exponential scale. It does not compare the chart weight, exterior, or signed current to the true full partition. If one wants a normalized signed result the missing supplier is the original measure's probability and actual Pfaffian/source weight of seams with these joint geometric and resonance properties. No score change.
 
 The defect-shielded argument also works with the physical adjoint exponential path \(U_s=e^{sK}\). Duhamel bounds the transported difference by \(s\epsilon_{\rm seam}\), since both intermediate exponentials are unitary. This permits the exact endpoint angle \(\pi\) when a transported skew logarithm with the stipulated regularity is supplied. The separate Cayley accretivity test still uses its finite Cayley chart. At the free heavy anchor a spatially constant same-axis seam rotation has zero transported difference for every angle, so the shielded guard includes original physical fields beyond the hemisphere.
+
+## Exponentially flat physical Pf weight for a parallel twist
+
+A precise magnitude comparison is available on the defect-free, exactly parallel subchart. Take a sitewise real axis \(J_x\in\mathfrak{so}(3)\) of unit operator norm, covariantly parallel along every original spatial link and independent of time in temporal gauge. Its local eigenvalues are \(0,\pm i\). Begin at identity seam with every native adjoint plaquette chord below the heavy threshold. Vary the genuine physical reference seam by \(\exp(xJ_x)\), \(x\in\mathbb R\). Every plaquette chord is unchanged, including the temporal seam, because the transport of the axis is exactly parallel. Thus the original Wilson matrix is uniformly invertible for every real \(x\) by the heavy no-defect square estimate. Its oriented Pfaffian \(p(x)\) is real nonzero and has the anchor sign.
+
+Complexify \(x\) to \(z\); the seam can be distributed as factors \(\exp(zJ_x/N)\) on every temporal link. This is exact by the sitewise similarity with powers of \(\exp(zJ_x/N)\); it extends analytically off the real axis because the spatial hops commute with the parallel transport of \(J\). It preserves AP signs. Hence the determinant of the distributed matrix equals that of the seam matrix exactly. For \(z=x+iy\), the distributed fixed-degree Wilson operator is an \(O(\exp(|y|/N)-1)\) norm perturbation of its real-\(x\) value, so it retains a uniform inverse in \(|y|\le cN\). Its \(z\) derivative has operator norm \(O(N^{-1})\) there. Consequently the logarithmic derivative of the original seam Pfaffian is
+\[
+ F'(z)=\frac{p'(z)}{p(z)}
+      =\frac12\operatorname{Tr}(D_{\rm distributed}(z)^{-1}D_{\rm distributed}'(z)),
+ \qquad |F'(z)|\le C N^3 .
+\]
+The original seam \(p(z)\) is analytic because the fixed charge-transpose identities continue from real \(z\), and never zero on this strip. It is \(2\pi\)-periodic in the adjoint rotation; a fundamental lift differing by the center leaves the original fermion matrix unchanged. The real continuous logarithm of \(p(x)/p(0)>0\) has no winding, so the mean of the \(2\pi\)-periodic logarithmic derivative is zero. Fourier contour shift to imaginary distance \(cN/2\) bounds every nonzero mode of \(F'\) by \(C N^3 e^{-cN|k|/2}\). Integrating along any principal real period yields
+\[
+ \sup_{x\in\mathbb R}\left|\log\frac{p(x)}{p(0)}\right|
+ \le C N^3 e^{-c'N}.
+\]
+The Wilson bosonic action, in its fundamental form, is also unchanged on this parallel family: the fundamental lifts of the axis obey the same conjugation law, and the seam plaquette is unchanged. Thus this is a bound on the **original signed pointwise vacuum weight**, not just an algebraic crossing. It is conditional on exact parallelism and the defect-free native square gap, and is not a lower bound on the measure of that subchart.
+
+
+In fact the regular vacuum part of the same winding bound does not require the defect set to be empty. An exactly parallel twist keeps every adjoint local chord fixed, so fix the full defect projection \(P\). It is sitewise scalar and commutes with the similarities distributing \(J\); the original regular \(G(z)=\gamma_5D(z)+iP\) obeys the same \(O(N^{-1})\) derivative and \(cN\) analyticity strip, by the regular square gap. Its oriented regular Pfaffian may be complex. Its winding is nonetheless zero: add \(i\varepsilon I\) to \(G(x)\) along real \(x\), for \(\varepsilon>0\); the imaginary part \(P+\varepsilon I\) is strictly positive, so no zero arises. Keeping \(\varepsilon>0\), shrink the Hermitian \(H(x)\) to zero, still with no zero, leaving the constant loop \(i(P+\varepsilon I)\). The charge-skew factors remain compatible throughout; alternatively zero determinant winding implies zero Pfaffian winding by the square identity. Starting this homotopy at \(\varepsilon=0\) is safe by the proven regular gap. Contour-shifting the regular logarithmic derivative therefore gives the same \(O(N^3e^{-c'N})\) bound.
+
+Combine this with the physical reduced Schur comparison when the defect set lies at distance \(r\) from the changed seam, \(\mathcal D_0\) is invertible, and \(\|\mathcal D_0^{-1}\|Ce^{-2cr}\le1/2\). The native signed scalar weight then has the initial sign and its ratio satisfies
+\[
+ \left|\log\left|\frac{p(x)}{p(0)}\right|\right|
+ \le C N^3e^{-c'N}
+       +C\|\mathcal D_0^{-1}\|\sum_{y\in\operatorname{supp}P}e^{-2c d(y,Q)}
+\]
+uniformly in the parallel angle. This follows from the exact identity \(p^2/p_{\rm reg}^2=\det\mathcal D\) with fixed charge normalization and the principal relative log of the small reduced perturbation. No sign of the complex regular Pfaffian has been substituted for the original signed real one.
