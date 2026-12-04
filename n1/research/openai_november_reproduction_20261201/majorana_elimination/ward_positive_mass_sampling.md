@@ -29,6 +29,6 @@ $$
  |2d+d+i\sqrt{2d-d^2}|^2-|d+i\sqrt{2d-d^2}+4i d^{3/2}|^2
  =8d^2-16d^3-8d^2\sqrt{2-d}<0 .
 $$
-The flat-field obstruction concerns domination of squared Dirac operators. The signs of the integrated fixed-negative Ward numerator and fitting denominator still depend on their measured or analytically bounded mixed rows.
+The flat-field obstruction concerns domination of squared Dirac operators. A [paired determinant estimate](ward_positive_mass_coefficients.md) gives the full disk $|z|\le b$ for the original undivided insertions. The signs of the integrated fixed-negative Ward numerator and fitting denominator still depend on their measured or analytically bounded mixed rows.
 
 Li Botao, human operator. OpenAI Codex, calculation. Distinct internal OpenAI Codex reviewer `scope_review` independently checked the complement-minor bound, the complex disk and the antiperiodic flat-field obstruction. [Exact algebraic replay](check_ward_positive_mass_sampling.py)
