@@ -59,4 +59,24 @@ theorem reverse_node (n : ℕ) {r x : ℝ} (hr : 0 ≤ r) (hx : 0 ≤ x)
 #print axioms forward_node
 #print axioms reverse_node
 
+/-- The first 2*k geometric terms pair into the earlier odd clock shifts. -/
+theorem clock_pairs (q : ℝ) (k : ℕ) :
+    (∑ j ∈ Finset.range (2*k), q^j) = (1+q) * ∑ j ∈ Finset.range k, q^(2*j) := by
+  induction k with
+  | zero => simp
+  | succ k ih =>
+    rw [Nat.mul_succ]
+    rw [Finset.sum_range_succ, Finset.sum_range_succ, ih, Finset.sum_range_succ]
+    rw [pow_succ]
+    ring
+
+theorem clock_pairs_le (q : ℝ) (hq : 0 ≤ q) (k n : ℕ) (hk : 2*k ≤ n) :
+    (1+q) * (∑ j ∈ Finset.range k, q^(2*j)) ≤ ∑ j ∈ Finset.range n, q^j := by
+  rw [← clock_pairs]
+  exact Finset.sum_le_sum_of_subset_of_nonneg (Finset.range_mono hk)
+    (fun j _ _ => pow_nonneg hq j)
+
+#print axioms clock_pairs
+#print axioms clock_pairs_le
+
 end WilsonMajorana.ThermalMoments

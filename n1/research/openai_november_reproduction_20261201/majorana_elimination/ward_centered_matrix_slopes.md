@@ -91,7 +91,7 @@ $$
 $$
 Apply this scalar inequality to $T$ in the sharp bound. Congruence by $A^{1/2}$ sends $(T-cI)^2(T+cI)^{-1}$ to $(B-cA)(B+cA)^{-1}(B-cA)$. The constant term uses $b(cp_+-p_-)=-\widehat\delta/Z_m^2$.
 
-In particular, if $\tau_1=0$ and $\tau_2<0$, then $c=1$. At every regular reading $\widehat\delta\ne0$ the matrix term alone gives
+In particular, if $\tau_1=0$ and $\tau_2<0$, then $c=1$. The [earlier electric norms](ward_electric_short_clock_margin.md) give a quantitative estimate even when $(B-A)w=0$. At every regular reading $\widehat\delta\ne0$ the central matrix term alone gives
 $$
  n\,\frac{P}{Z_m^2}
  \le -2b\,w^{\mathsf T}(B-A)(B+A)^{-1}(B-A)w

@@ -1,0 +1,85 @@
+# A negative Ward margin from the earlier electric and full-source norms
+
+Wilson–Majorana B08.3.3, [Issue 107](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/107). Use the [original two-spin transfer measure and centered mixing currents](ward_centered_matrix_slopes.md) on one signed vacuum at the specified mass and coupling. Write $n=N-2t$ at $t=N/3$. Keep only clocks where the separated clover transfer formula applies.
+
+Let $dM$ be the real two-current forward measure at $t$, including its physical normalization. Its electric and full-source vectors are $e=(1,0)^{\mathsf T}$ and $w=(1,1)^{\mathsf T}$. Write $dM_{ew}=e^{\mathsf T}dM w$ and use the same convention for the two diagonal measures. At signed transition energy $E$, set $q=e^{-E}$, $y=q^n$ and $f(y)=(q^{-1}-q)/2$. The reverse measure at $t$ is $y\,dM$. In the notation of the [matrix sign test](ward_centered_matrix_slopes.md#sharp-bound-for-the-original-ward-numerator), put $a=\tau_1-\tau_2$, $b=-(\tau_1+\tau_2)$. The measured derivatives satisfy
+$$
+ \partial p_+=-\int f\,dM_{ww},\quad
+ \partial p_-=\int yf\,dM_{ww},\quad
+ b/2=\int f\,dM_{ew},\quad a/2=\int yf\,dM_{ew},\quad
+ P/Z_m^2=a\partial p_++b\partial p_- .
+$$
+
+Choose an integer $k\ge1$ with $2k\le n$ and separated sampled clocks $t-1,t-3,\ldots,t-2k+1$. For the original three-slice clover insertions $t-2k+1\ge3$ and $N-(t+1)\ge3$ suffice. Let $H_{ww}$ be the larger of the full-source forward readings $p_+$ at the earliest and latest of these clocks. Let $H_{EE}$ be the corresponding maximum of the two forward electric diagonal readings. For $b>0$ these are strictly positive. If the measured quantities satisfy
+$$
+ 2|\tau_1|\sqrt{H_{ww}H_{EE}}\le \eta k b^2,\qquad 0\le\eta<1 ,
+$$
+then the **original signed Ward numerator** obeys
+$$
+ \boxed{\displaystyle \frac{P}{Z_m^2}\le
+ -(1-\eta)\frac{k b^3}{2H_{EE}}<0 .}
+$$
+The coefficient $a$ can have either sign. The estimate applies at each cutoff with its measured norms.
+
+## Transfer calculation
+
+The full-source sum of the two negative centered derivatives is
+$$
+ -\partial p_+-\partial p_-=\int(1-q^n)f(q^n)\,dM_{ww}\ge0 .
+$$
+Pointwise, including $q=1$ by direct evaluation,
+$$
+ (1-q^n)f(q^n)
+ =2q f(q^n)^2\,\frac{1+q+\cdots+q^{n-1}}{1+q}
+ \ \ge\ 2f(q^n)^2\!
+ \sum_{\substack{0\le j<k\\\text{odd clock shifts}}} q^{2j+1}.
+$$
+Pairing the first $2k$ consecutive powers proves this inequality. [Lean replay](WardMomentExtrema.lean)
+
+For each selected odd shift, Cauchy–Schwarz for the positive matrix measure gives
+$$
+ \begin{aligned}
+ (b/2)^2 &\le G_{+,EE}(t-2j-1)\int q^{2j+1} f(q^n)^2\,dM_{ww},\\
+ (\partial p_+)^2 &\le p_+(t-2j-1)\int q^{2j+1} f(q^n)^2\,dM_{ww}.
+ \end{aligned}
+$$
+The first factors are the integrals of $q^{-2j-1}$ against $dM_{ee},dM_{ww}$ respectively. Both readings are log-convex in the clock by Hölder's inequality, hence bounded above by their stated endpoint maxima. It follows that
+$$
+ -\partial p_+-\partial p_-\ge \frac{k b^2}{2H_{EE}},\qquad
+ (\partial p_+)^2\le
+ \frac{H_{ww}}{2k}(-\partial p_+-\partial p_-).
+$$
+In $P/Z_m^2=b(\partial p_++\partial p_-)+2\tau_1\partial p_+$, these inequalities bound the magnitude of the last term by $\eta b(-\partial p_+-\partial p_-)$. This proves the result on the original product of the two normalized histories.
+
+For $k=1$, retaining the real electric–full cross reading $G_{+,ew}(t-1)$ gives the following bound for either sign of $a$ whenever $b>0$.
+$$
+ \frac{P}{Z_m^2}\le
+ \frac{\tau_1^2 p_+(t-1)}{2b}
+ -\frac{\big[b^2+\tau_1 G_{+,ew}(t-1)\big]^2}{2b\,G_{+,EE}(t-1)} .
+$$
+Indeed $P/Z_m^2\le-2b\int q f^2\,dM_{ww}-2\tau_1\int f\,dM_{ww}$. Complete the square by adding $\tau_1/(2bq)$ to $f$. The unshifted term is $\tau_1^2 p_+(t-1)/(2b)$. Cauchy–Schwarz on the electric source bounds the squared integral from below because
+$$
+ \int \left(f+\frac{\tau_1}{2bq}\right)\,dM_{ew}
+ =\frac b2+\frac{\tau_1}{2b}G_{+,ew}(t-1).
+$$
+
+When $\tau_1=0$ and $b>0$, choose $4k\le n$. Pair also the last $2k$ powers, disjoint from the first. Their terms give $2q^{n-2j-1}f(q^n)^2$. In reverse-spin Cauchy–Schwarz the other factor is the electric norm at $t-2j-1$ because $q^{2n}/q^{n-2j-1}=q^{n+2j+1}$. Since $a=b$, summing both contributions gives
+$$
+ -\frac{P}{Z_m^2}\ge \frac{b^3}{2}
+ \sum_{\substack{0\le j<k\\\text{odd clock shifts}}}
+ \left(\frac{1}{G_{+,EE}(t-2j-1)}+
+       \frac{1}{G_{-,EE}(t-2j-1)}\right).
+$$
+This supplies a nonzero magnitude even when the two central spin matrices agree on the full source. Applying it to a candidate mass still requires the original mixing readings and bounds for the separated electric norms.
+
+## A case with opposite derivative coefficients
+
+For any $n\ge4$ use the two forward atoms at $q=2,4$ with real current vectors $(-1,2)^{\mathsf T}$ and $(1,0)^{\mathsf T}$. Give the corresponding outer products weights $1$ and $r=2(2^n+1)/(5(4^n+1))$. The full-source projection is one for both vectors. The original mixing currents then give
+$$
+ b=\frac32-\frac{15r}{4}>0,\qquad
+ a=2^n\frac32-4^n\frac{15r}{4}=-b,\qquad
+ H_{ww}=H_{EE}=\frac12+\frac r4\quad(k=1).
+$$
+Since $2^n\ge16$, $r\le1/32$ (multiply through and use $5x^2-64x-59>0$ at $x\ge16$). Hence $b\ge177/128$ and $2H_{EE}/b\le130/177<3/4$. The sign bound applies with $\eta=3/4$, and $\widehat\delta/Z_m^2=b(p_-+p_+)>0$. The centers have rank two. With those centers and mixing readings alone the [sharp supremum](ward_centered_matrix_slopes.md#sharp-bound-for-the-original-ward-numerator) is infinite. One earlier electric norm and one earlier full-source norm already give $P/Z_m^2\le-b^3/(8H_{EE})$ for every compatible thermal law. This is an exact projected measure example.
+
+Human operator Li Botao. OpenAI Codex calculation and separate internal OpenAI Codex mathematical review of the two-spin normalization, clock ranges and inequalities.
