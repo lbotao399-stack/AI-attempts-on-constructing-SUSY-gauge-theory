@@ -1,0 +1,31 @@
+# Harmonic cutoff and axial fast path for the native Wilson line
+
+Keep the exact native positive pure-Wilson conditional line in WARD_NATIVE_POLYNOMIAL_LINE_TRANSFER. Each temporal edge is \(e^{J_i q_i^TO_iq_{i+1}}\) with \(0\le J_i\le\beta\), normalized rotational Haar on \(S^3\), and site factor \(e^{h_i^Tq_i}\), \(\|h_i\|\le4\beta\). The original oriented Pfaffian and source/cofactor/contact arithmetic are unchanged; this is not a sampler for the Pfaffian-weighted target and gives no bound on full-lattice mixing or the Ward sign.
+
+## Positive Chebyshev proposal at N36 (all actual exteriors)
+
+Use
+\[
+C_{L,J}(x)=I_0(J)+2\sum_{k=1}^L I_k(J)T_k(x).
+\]
+The series for \(e^{Jx}\), \(x=\cos\theta\), follows by multiplying the two absolutely convergent exponential series for \(\exp[(J/2)e^{i\theta}]\) and its conjugate. Here \(I_k(J)=\sum_{r\ge0}(J/2)^{k+2r}/[r!(k+r)!]\). Put \(n=L+1\) and \(u=J/[2(n+1)]<1\). Since \((k+r)!\ge k!(k+1)^r\), the relative error on all of \([-1,1]\) is bounded by
+\[
+\epsilon_{n,J}=\frac{2e^{J+J^2/(4(n+1))}(J/2)^n}{n!(1-u)}.
+\]
+Indeed the tail absolute error is at most \(2\sum_{k\ge n} I_k(J)\), using \(|T_k|\le1\), and \(e^{Jx}\ge e^{-J}\). The same remainder with \(|T'_k|\le k^2\) bounds \(\sup_x |C'_{L,J}(x)-Je^{Jx}|/e^{Jx}\) by the first numerator factor divided by \(n!\), times
+\[
+n^2/(1-u)+2nu/(1-u)^2+u(1+u)/(1-u)^3.
+\]
+All bounds increase in \(J\). At N36, the exact rational replay proves \(\beta=4\log36<72/5\), \(\epsilon_{35,72/5}<1/500\), and the derivative error bound \(<5/2\). Thus \(L=34\), rank \((35)(36)(71)/6=14,910\) instead of 48,230 from the positive Taylor truncation, works on every exterior at this cutoff. More generally choose a certified local \(L_i\) for each \(J_i\) to reuse smaller rectangular transfer dimensions. For any such choices with \(\epsilon_i<1\), the evaluated kernels are strictly positive. Let \(Q_0\) be their product with the same site factors; exact proposal draws followed by rejection with envelope \(P/Q_0\le\prod_i(1-\epsilon_i)^{-1}\) target the original law \(P\). Acceptance is at least \(\prod_i(1-\epsilon_i)/(1+\epsilon_i)\), above \(6/7\) for the N36 bound. This is a whole-line rejection constant, not global refresh acceptance.
+
+The local conditional midpoint proposal from the donor also applies: \(|\partial_x\log C_{34,J}|\le(72/5+5/2)/(1-1/500)<17\), so each endpoint has at most that chord log-Lipschitz constant and a single-site conditional has at most \(4\beta+34\) before the chart Jacobian. Positivity passes the relative bounds through message integrations. Compute transfer and conditional probabilities by enclosing arithmetic, not coefficient clipping. Bounds on real arithmetic work below are not conditioning or bit-complexity bounds.
+
+## Seams and an exact axial fast path
+
+Use \(q_i=G_i z_i\), \(G_1=I\), \(G_{i+1}=O_i^TG_i\). This removes all internal \(O_i\), leaving the actual seam \(O_*=G_N^TO_NG_1\) and the transformed site fields \(G_i^T h_i\); no seam or field twist is dropped. From \(2T_k=U_k-U_{k-2}\) for \(k\ge1\), with \(U_{-1}=0\), the coefficients in the \(U_k\) expansion are \(I_k-I_{k+2}1_{k+2\le L}\). They are positive for \(J>0\) by the Bessel recurrence (also obtained directly from the factorial series); zero-coupling edges are constant. The normalized \(S^3\) degree-k harmonic reproducing kernel is \((k+1)U_k(z\cdot z')\) by the addition theorem (diagonal value equals the dimension \((k+1)^2\)). Thus the internal edges act by scalar diagonal blocks, including when the transformed site fields are arbitrary. The seam in degree k still acts by its finite orthogonal representation. Generic nonaligned site factors still mix degrees and magnetic labels, so dense cyclic multiplication can remain expensive.
+
+If all transformed fields lie along one common axis \(e_4\) (after a common rotation) and \(O_*e_4=e_4\), keep the restriction of \(O_*\) on the orthogonal three-space, even if it is nontrivial. Under this stabilizer the degree-k harmonic splits once into each three-dimensional harmonic degree \(l=0,\ldots,k\): a basis consists of transverse degree-l spherical harmonics times radial factors \((1-t^2)^{l/2}C_{k-l}^{l+1}(t)\), \(t=z_4\). Its size \(\sum_{l=0}^k(2l+1)=(k+1)^2\) is the full degree-k space. Consequently at common cutoff \(L\) each site moment is one \((L-l+1)\times(L-l+1)\) radial block per \(l\), identical for all \(2l+1\) magnetic labels (take one-dimensional integral with weight \(e^{h_{i,4}t}(1-t^2)^{l+1/2}\)). The kernel is diagonal in radial degree; the seam contributes an \(O(3)\) representation on magnetic indices only. In the partition multiply one radial block per \(l\) and weight its trace by the seam character. In the first-site density, its magnetic quadratic factor is the addition kernel proportional to \((2l+1)P_l(n\cdot O_* n)\), not the untwisted rank factor (\(n\) is a transverse unit vector; poles are understood by continuity). This construction evaluates the cyclic partition and first marginal transfer blocks in \(O(N\sum_l(L-l+1)^3)=O(N(L+1)^4)\) real operations rather than dense \(O(N(L+1)^9)\), excluding site moment and certified conditional table arithmetic. The boundary-conditioned forward/backward vector multiplications cost \(O(N\sum_l(2l+1)(L-l+1)^2)=O(N(L+1)^4)\) as well. For rank \(L=34\) the sum of cubic block sizes is \(396900\), versus \(14910^3\) dense. The axial condition is an actual check, not generic on a curved exterior.
+
+A nearby exterior can use the axial fast path without bias by choosing axial reference fields \(\widetilde h_i\) and an axis-preserving seam \(\widetilde O_*\) **only in the proposal**. Put \(D=\sum_i\|G_i^Th_i-\widetilde h_i\|+J_N\|O_*-\widetilde O_*\|\). Pointwise the change of the full log Gibbs weight is at most \(D\) by unit quaternions, so the same exact rejection gains the explicit factor \(e^{-2D}\) in its acceptance lower bound. Use only when the actual \(D\) is affordable; no uniform affordability from weak-coupling or flatness language. All original fermion rows still require physical fields and their independent validation.
+
+The standalone replay passes 2,041 exact rational checks on the N36 relative/derivative/acceptance bounds, Chebyshev-to-harmonic conversion and branching dimensions. No actual ensemble measurement, global gap, or score change.
