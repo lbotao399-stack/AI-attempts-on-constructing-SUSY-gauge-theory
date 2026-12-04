@@ -7,6 +7,8 @@ $$
 $$
 The [signed two-history numerator and denominator][decay] at $m=-12/(25\beta)$ have total absolute magnitude in squared signed-vacuum units with upper logarithmic rate, in units $\beta/N$, at most $-17/75$. At $m=12/(25\beta)$ the corresponding upper rate is $-13/15$.
 
+Keeping positive angular tilt on every bond through successive integrations raises (1) to [53/50](ward_angular_thinning.md).
+
 ## Forced Neumann rectangles
 
 Use each open four-dimensional rectangle of the [high-site and tangent comparison][forest]. Its volume is $v$, and its sides are between $L$ and $2L$ for the prescribed $L$ of order $\sqrt\beta$. The local integer coordinates give each positive bond a direction $i=0,1,2,3$ and base parity $h=0,1$. Each pair $(i,h)$ is a matching. Integrate the first six matchings in the order
