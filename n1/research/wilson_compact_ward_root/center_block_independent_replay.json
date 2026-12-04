@@ -1,0 +1,337 @@
+{
+  "actual_conditional_cases": [
+    {
+      "N": 36,
+      "active_links": [
+        [
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            0,
+            0,
+            1,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            10,
+            0,
+            0,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            10,
+            35,
+            0,
+            0
+          ],
+          1
+        ]
+      ],
+      "beta": "4 log N (weights evaluated as exact rational powers of N)",
+      "contrast_checks": [
+        {
+          "strict_loss": true,
+          "u": 1,
+          "v": 0
+        },
+        {
+          "strict_loss": true,
+          "u": 0,
+          "v": 1
+        },
+        {
+          "strict_loss": true,
+          "u": 1,
+          "v": -2
+        },
+        {
+          "strict_loss": true,
+          "u": 2,
+          "v": 3
+        }
+      ],
+      "diagnostic_tensor_indices": [
+        18,
+        19,
+        20,
+        36,
+        37,
+        38
+      ],
+      "enumerated_center_lifts": 16,
+      "full_curvature_tensor_components": 972,
+      "generated_group_extra_link": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        2
+      ],
+      "generated_group_lifts": 32,
+      "sink_times": [
+        11,
+        12,
+        13
+      ],
+      "six_staple_sums": [
+        "-1/2",
+        "0",
+        "-2",
+        "-1"
+      ],
+      "source_time": 0
+    },
+    {
+      "N": 39,
+      "active_links": [
+        [
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            0,
+            0,
+            1,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            12,
+            0,
+            0,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            12,
+            0,
+            1,
+            0
+          ],
+          1
+        ]
+      ],
+      "beta": "4 log N (weights evaluated as exact rational powers of N)",
+      "contrast_checks": [
+        {
+          "strict_loss": true,
+          "u": 1,
+          "v": 0
+        },
+        {
+          "strict_loss": true,
+          "u": 0,
+          "v": 1
+        },
+        {
+          "strict_loss": true,
+          "u": 1,
+          "v": -2
+        },
+        {
+          "strict_loss": true,
+          "u": 2,
+          "v": 3
+        }
+      ],
+      "diagnostic_tensor_indices": [
+        9,
+        10,
+        11,
+        14,
+        27,
+        28
+      ],
+      "enumerated_center_lifts": 16,
+      "full_curvature_tensor_components": 972,
+      "generated_group_extra_link": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        2
+      ],
+      "generated_group_lifts": 32,
+      "sink_times": [
+        12,
+        13,
+        14
+      ],
+      "six_staple_sums": [
+        "1/2",
+        "0",
+        "-5/2",
+        "-1/2"
+      ],
+      "source_time": 0
+    },
+    {
+      "N": 42,
+      "active_links": [
+        [
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            0,
+            0,
+            1,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            13,
+            0,
+            0,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            13,
+            41,
+            0,
+            0
+          ],
+          1
+        ]
+      ],
+      "beta": "4 log N (weights evaluated as exact rational powers of N)",
+      "contrast_checks": [
+        {
+          "strict_loss": true,
+          "u": 1,
+          "v": 0
+        },
+        {
+          "strict_loss": true,
+          "u": 0,
+          "v": 1
+        },
+        {
+          "strict_loss": true,
+          "u": 1,
+          "v": -2
+        },
+        {
+          "strict_loss": true,
+          "u": 2,
+          "v": 3
+        }
+      ],
+      "diagnostic_tensor_indices": [
+        18,
+        19,
+        20,
+        27,
+        28,
+        29
+      ],
+      "enumerated_center_lifts": 16,
+      "full_curvature_tensor_components": 972,
+      "generated_group_extra_link": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        2
+      ],
+      "generated_group_lifts": 32,
+      "sink_times": [
+        13,
+        14,
+        15
+      ],
+      "six_staple_sums": [
+        "-3/2",
+        "2",
+        "1",
+        "0"
+      ],
+      "source_time": 0
+    }
+  ],
+  "assertions": {
+    "actual_affected_face_partition": 72,
+    "actual_half_integral_trace": 72,
+    "actual_logarithmic_coupling_weights": 48,
+    "actual_separated_source_supports": 3,
+    "actual_wilson_action_factorization": 48,
+    "adjoint_center_invariance": 24,
+    "at_most_one_active_edge_per_clover_leaf": 864,
+    "binary_tetrahedral_unit_norm": 24,
+    "complete_conditional_covariance_entries": 108,
+    "complete_four_leaf_curvature_tensor": 2916,
+    "exact_block_cardinality": 108,
+    "exact_degree_two_center_polynomial": 288,
+    "full_six_staple_range": 12,
+    "full_wilson_entry_support": 2,
+    "full_wilson_spin_basis_coefficients": 23814,
+    "generated_group_complete_curvature_tensor": 2916,
+    "generated_group_cosh_normalization": 6,
+    "generated_group_exact_running_weight": 96,
+    "generated_group_integral_action_exponent": 6,
+    "generated_group_partition_identity": 3,
+    "independent_two_history_contrast_variance": 12,
+    "nonempty_independent_test_block": 3,
+    "periodic_color_and_seam_geometry": 165888,
+    "polynomial_local_gain_quadratic_checks": 54,
+    "running_stiffness_conditional_variance_floor": 12,
+    "six_nonconstant_tensor_diagnostics": 3
+  },
+  "author": "OpenAI ChatGPT GPT-6 Astra Pro /root/ward_research",
+  "full_Wilson_check": {
+    "flipped_links": 108,
+    "full_matrix_dimension": 972,
+    "masses": [
+      "-1/2592",
+      "-1/2"
+    ],
+    "period": 3,
+    "scope": "Exact full I/gamma coefficient equality; no cofactor inversion."
+  },
+  "operator": "Li Botao",
+  "scientific_input": "700f96551bdab198120074e2c5b9bb5bc847adf2",
+  "scope": "Exact finite original-link and conditional-center identities; no unrestricted Haar integral or negative Ward sign.",
+  "script_sha256": "754788622713094d6da281d624361771e1f4569ee01b53309478e804975933fe",
+  "status": "passed",
+  "total_assertions": 197402
+}

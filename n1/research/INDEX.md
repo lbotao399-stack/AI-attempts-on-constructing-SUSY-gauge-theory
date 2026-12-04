@@ -89,7 +89,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/two_cut_massive`](two_cut_massive) | 4 | Two local cuts in a uniformly massive Majorana integral | #40 |
 | [`n1/research/ultraviolet_20261123`](ultraviolet_20261123) | 13 | Further ultraviolet and positivity estimates | #5 |
 | [`n1/research/wilson_bare_coupling_window`](wilson_bare_coupling_window) | 3 | A thermal Wilson low-band estimate at a fixed multiple of the squared bare coupling | #61, #64, #66, #76, #81, #86, #89, #97, #100, #105 |
-| [`n1/research/wilson_compact_ward_root`](wilson_compact_ward_root) | 4 | A simple zero of the compact Wilson supercurrent Ward mass | #81, #86, #89, #97, #100, #105 |
+| [`n1/research/wilson_compact_ward_root`](wilson_compact_ward_root) | 87 | A simple zero of the compact Wilson supercurrent Ward mass | #81, #86, #89, #97, #100, #105 |
 | [`n1/research/wilson_local_gauge_marginal`](wilson_local_gauge_marginal) | 4 | A local positive gauge action for the full Wilson marginal on a bare-mass interval | #66, #76 |
 | [`n1/research/wilson_low_band`](wilson_low_band) | 3 | Small singular energies in the full thermal Wilson measure | #59, #61, #64 |
 | [`n1/research/wilson_one_loop_mass`](wilson_one_loop_mass) | 3 | The one-loop bare Wilson gluino mass |  |

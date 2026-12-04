@@ -215,3 +215,32 @@ $$
 on that sequence within the stated mass domain. Otherwise (11) and the superpolynomial bound on $\eta$ contradict the assumed visibility. In particular a continuum finite-volume trace identification with a nonzero odd Gibbs weight would have $p=0$ here. If $N(m_N+u)/\log N\to+\infty$, every such odd weight instead vanishes. Identifying those traces with an interacting continuum theory remains a separate requirement.
 
 At zero bare mass the full-probe harmonic contribution to the compact leading Ward ratio cancels at separated finite times: the zero-spatial propagator is $\gamma_0/2$, its time difference is zero, and the harmonic electric and magnetic second traces cancel in $c_2$. As a finite normalization check, independent evaluation of (4) at $N=12,18,24$ reproduced all three zero-mass full-probe values of $N\mathfrak m$ in [the pinned two-projection replay](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/41bcb5fb6e2d0d1bd3d41528131bc1309b7949ac/n1/research/team_20261124/b08/b08_verification.json) to absolute differences below $10^{-12}$. The fixed-size numerical comparison checks conventions; the proofs of (1)–(12) use the compact law.
+
+
+## Exact extensive center-block conditioning (5 December 2026)
+
+[The center-block theorem](center_block_conditioning.md) integrates an entire
+set of `N^4/3` link-center signs through independent six-staple factors.
+Every original Ward row, all clover leaves, every origin, the three sink
+clocks and all Majorana cofactors remain. The original Wilson matrix does
+not change on the orbit. The exact conditional six-row covariance and
+every independent-history determinant contrast have a nonnegative variance
+reduction; the actual signed mean is unchanged. Combining the block with
+the existing four/sixteen all-origin masks preserves the exact Haar-null
+control, using four/sixteen linear-volume passes instead of exponentially
+many center assignments. The original cofactor evaluation remains a cost.
+
+Human operator: Li Botao. Author: OpenAI ChatGPT GPT-6 Astra Pro
+`/root/ward_research`; [distinct internal AI review](center_block_independent_review.md)
+by `/root/acceptance_audit`. The author, reviewer and root separately ran
+the exact replay. [Source manifest](center_block_sources.json),
+[author receipt](center_block_conditioning_receipt.json),
+[independent receipt](center_block_independent_replay.json), and
+[root verification](center_block_root_verification.json) preserve their
+actual scope. At periods 36,39,42 the finite center weights use exactly
+`beta=4 log N` as rational powers of N. No unrestricted Haar integral or
+physical negative sign is asserted by these finite checks.
+
+Run `python3 -I -B verify_center_block_conditioning.py` in this directory.
+B08.3.3 still requires the signed equilibrium margin for all required
+cutoffs. The reviewed score remains `1012/25 = 40.48`.

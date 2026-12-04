@@ -1,0 +1,34 @@
+{
+  "operator": "Li Botao",
+  "integrator": "OpenAI ChatGPT GPT-6 Astra Pro /root",
+  "date": "2026-12-05 Asia/Shanghai",
+  "input_commit": "700f96551bdab198120074e2c5b9bb5bc847adf2",
+  "command": [
+    "python3",
+    "-I",
+    "-B",
+    "/workspace/scratch/12455162c24c/susy-lattice/n1/research/wilson_compact_ward_root/verify_center_block_conditioning.py"
+  ],
+  "exit_code": 0,
+  "matches_author_and_reviewer_bytes": true,
+  "file_sha256": {
+    "center_block_conditioning.md": "8ce0842ec4a0d6c6c2d5e203ac26c04b2728ed718b88becc35619d48c72adf95",
+    "verify_center_block_conditioning.py": "754788622713094d6da281d624361771e1f4569ee01b53309478e804975933fe",
+    "center_block_conditioning_receipt.json": "d730a1dd87dca0fb56f5fa95429a261b477b0e14eadbb48b6044bb0ed4785572",
+    "center_block_sources.json": "103357ba8ed02d266a216ae0d4e3bf97f167e616ac91999a0cc6b4a967f990e9",
+    "center_block_independent_review.md": "7d9c5002ca6d8b434f0dd146ab5f161b406c48e04beadcd33b90eccfcdd29370",
+    "center_block_independent_replay.json": "d730a1dd87dca0fb56f5fa95429a261b477b0e14eadbb48b6044bb0ed4785572"
+  },
+  "parent_index_audit": {
+    "status": "parent index stale in the recorded directory only",
+    "unchanged_titles_and_prs": 95,
+    "count_changes": [
+      {
+        "directory": "n1/research/wilson_compact_ward_root",
+        "indexed_parent_count": 4,
+        "pinned_tree_count": 80
+      }
+    ]
+  },
+  "scope": "Exact conditional-center supplier; no full Haar integration, Ward sign or score claim."
+}

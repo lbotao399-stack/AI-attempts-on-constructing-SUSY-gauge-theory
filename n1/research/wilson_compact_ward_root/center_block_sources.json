@@ -1,0 +1,65 @@
+[
+  {
+    "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+    "commit": "700f96551bdab198120074e2c5b9bb5bc847adf2",
+    "path": "n1/research/wilson_compact_ward_root/ward_product_sampling.md",
+    "github_git_blob": "041dafcd1b87c7df39607b247303ba5b94a91c16",
+    "local_cache_file": "source_0_ward_product_sampling.md",
+    "bytes": 13171,
+    "sha256": "0a6d40e09f9773dd9fe32547154b6c64172d31393b8eb07b1585573a72b88400"
+  },
+  {
+    "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+    "commit": "700f96551bdab198120074e2c5b9bb5bc847adf2",
+    "path": "n1/research/wilson_compact_ward_root/fixed_coupling_sign.md",
+    "github_git_blob": "766e9341577db5db5857714caf043e5189ad57bd",
+    "local_cache_file": "source_1_fixed_coupling_sign.md",
+    "bytes": 12905,
+    "sha256": "b1d490ef0c6600e830a86aec9428c5590a7473f51ab3aff7cd3d0b7441df67d1"
+  },
+  {
+    "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+    "commit": "700f96551bdab198120074e2c5b9bb5bc847adf2",
+    "path": "n1/research/wilson_compact_ward_root/local_center.md",
+    "github_git_blob": "07c90ca9b92e9ccb99393d95dff467b85466cb6d",
+    "local_cache_file": "source_2_local_center.md",
+    "bytes": 14247,
+    "sha256": "b7f330599781eda5a9794dc9b021b7c8aa2d388d83db95d2a30c35b5c1367f07"
+  },
+  {
+    "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+    "commit": "700f96551bdab198120074e2c5b9bb5bc847adf2",
+    "path": "n1/research/wilson_compact_ward_root/ward_center_slabs.md",
+    "github_git_blob": "e2115af252b40efd48b3ee0e9855a57bff726f50",
+    "local_cache_file": "source_3_ward_center_slabs.md",
+    "bytes": 8341,
+    "sha256": "4219bd286750819c58fa58ad7d9a50707d6820c1e9211931bd55c4ee70010642"
+  },
+  {
+    "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+    "commit": "700f96551bdab198120074e2c5b9bb5bc847adf2",
+    "path": "n1/research/wilson_compact_ward_root/ward_center_all_origins.md",
+    "github_git_blob": "e4de863b88fb7ac70182c2a6512f593a61e271b2",
+    "local_cache_file": "source_4_ward_center_all_origins.md",
+    "bytes": 7527,
+    "sha256": "456c59b1e7dcf982f783405f7a481cf5c2b7ad5be2ae2330e807f3c72585ef68"
+  },
+  {
+    "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+    "commit": "496b64b7c802cf87e13431a8b22630ea45a352a2",
+    "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+    "github_git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+    "local_cache_file": "source_5_current_and_ward.md",
+    "bytes": 17273,
+    "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+  },
+  {
+    "repository": "yang-mills-group/OpenAI-QCD-20261104",
+    "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+    "path": "proof/YM/Massive/Target/Calibration.lean",
+    "github_git_blob": "8302b0a7d1e41c3c48877bc86c54815501490b69",
+    "local_cache_file": "source_6_Calibration.lean",
+    "bytes": 10039,
+    "sha256": "847cf32f30bbff346e5a2209d9ec85651006b9247ced9f709e3795ffce2364d7"
+  }
+]
