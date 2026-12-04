@@ -81,6 +81,8 @@ On $|Nm|\le K$ the [compact physical-scaling theorem, (1)][compact] gives a posi
 
 Internal OpenAI Codex reviewers `transfer_review` and `scoring` checked both mass signs, the compact zero-mode errors relative to the full norms, and the whole-cap scope of the result.
 
+The [all-period root enclosure](ward_all_period_roots.md) proves the explicit bracket $-840<N^4m_{*,N}(g)<-760$ on the original search interval for every $N=39,42,45,\ldots$ at sufficiently small fixed-period coupling.
+
 [issue]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/107
 [input]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/2884479e96bbbca2c66eced24fe7853116d2fd2a
 [nov]: https://github.com/yang-mills-group/QCD/blob/9b2971888b9d525431bdb398ae2cb3ac33bf28e5/docs/mass-current-normalization.md
