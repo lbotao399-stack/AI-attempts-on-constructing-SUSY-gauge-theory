@@ -2,6 +2,8 @@
 
 Wilson–Majorana B08.3.3, [issue 107][issue], input [bbd6eed0][input]. At $N=42$ use the three archived [parents][parents] numbered 0, 2, 3, each with seven absolute-Pfaffian RHMC proposals at each sea mass $m=\pm1/2592$. Each measurement uses the same valence mass and the six origins $0,7,14,21,28,35$. The paired seeds are the same across masses. Each mass accepted respectively 0, 4 and 4 proposals. The [six complete cluster receipts][data] include $36$ origin measurements, their ordered planes at all $42$ lags and unfiltered direct Ward rows. There were four direct spin solves and four plane solves per origin.
 
+The period-42 and period-48 seven-proposal continuations used $\beta=4\log36$ in the gauge action. The original parent campaigns set $\beta=4\log N$. The measured descendants record the continuation stiffness in their configuration names. The fundamental-lift calculations below apply their specified Wilson weights to each saved field. [Run inputs and complete period-48 orbit](ward_period48_original_spin.md)
+
 For each field average its six source origins. For a pair take the two factors on their respective fields. The following enclosures use either all six ordered distinct pairs with equal weights, or nine equal-weight pairs with replacement. $W$ is the full-source Wronskian, $P$ the numerator and $\widehat\delta$ the denominator in the representative one-history normalization. In the signed vacuum the corresponding normalized determinants are $P/Z_N^2,\widehat\delta/Z_N^2$.
 
 | Mass | Pair sampling | $10^{18}W(14)$ | $10^{18}P(14)$ | $10^{18}\widehat\delta(14)$ |
@@ -118,6 +120,23 @@ $$
  10^{18}P=y^TL^{-T}QL^{-1}y>446\|y\|_1^2\ge\frac{446}{(638/1000)^2}>1090.
 $$
 Hence these three native-stencil tests and the negative endpoint sign are incompatible even for signed normalized reweightings of the projected three-field panel. Internal OpenAI Codex reviewer scope_review derived both certificates from the [period-48 receipts][data48].
+
+### The common 48-origin stencil on all three parents
+
+At $m=-1/2592$ the [first two fields](ward_ordered_planes48.json.xz) and the [third field](ward_ordered_third48.json.xz) each have all 48 temporal origins at $15,16,17$. Take their native real ordered planes with their respective fundamental-lift bounds at $\beta=4\log48$. The independent all-lag replay on parent 3 agrees in both components of all $48\cdot3\cdot2\cdot4=1152$ native complex entries. These are pointwise tests on the saved fields.
+
+With the same $L,Q$ and normalized real $w$ as above, the replay gives the following strict entrywise lower bound and enclosures,
+$$
+ L^{-T}QL^{-1}>
+ \begin{pmatrix}911&2379&2299\\2379&1220&9630\\2299&9630&4936\end{pmatrix},
+ \qquad
+ 1000\,\mathbf1^T L^{-1}\in[7,9]\times[199,201]\times[-746,-741].
+$$
+For $y=Lw\ge0$ the exact maximum-norm price already gives $10^{18}P>1639$. The negative third price yields the stronger bound. For $v=(9,201,0)^T/1000$ one has $1=\mathbf1^TL^{-1}y\le v^Ty$, and every entry of the displayed lower matrix exceeds the corresponding entry of $30000vv^T$. Hence
+$$
+ 10^{18}P=y^TL^{-T}QL^{-1}y>30000(v^Ty)^2\ge30000 .
+$$
+Every signed normalized mixture of these three complete orbits therefore violates at least one native spin test or the required $P<0$. The [exact rational replay](check_ward_projected_stencil48.py) gives $10^{18}P>30459$ using the unrounded positive price components.
 
 Li Botao, human operator. OpenAI Codex ran the simulations and derived the three-clock and six-clock bounds. Internal OpenAI Codex AI reviewer scope_review independently replayed the direct and split rows, the parent-0 payload comparison, both clock separations, and the single-history lower bound using all 24 ordered entries per spin and clock. [Exact interval replay][check]
 

@@ -10,7 +10,7 @@ from hashlib import sha256
 import json
 
 
-def third_field(archive):
+def third_complete_planes(archive):
     start, *quarter = read_receipt(load('rhmc_ward_continued_fields.json.xz')['starts']['b08-abs02-48-3'])
     digest = start['sha256']
     assert [row['origin'] for row in quarter] == [0,12,24,36]
@@ -58,7 +58,11 @@ def third_field(archive):
             assert row['field_sha256'] == digest and origin not in origins
             origins[origin] = read_planes(row['ward'],origin,refs.get(origin),period=48)
     assert set(origins) == set(range(48)) and len(jobs) == len(archive)
-    return ordered_skews(origins.values(),tail/(1-tail))
+    return list(origins.values()), tail/(1-tail)
+
+
+def third_field(archive):
+    return ordered_skews(*third_complete_planes(archive))
 
 
 def determinant(rows):
