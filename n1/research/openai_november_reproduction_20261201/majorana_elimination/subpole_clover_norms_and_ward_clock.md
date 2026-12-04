@@ -73,6 +73,39 @@ $$
 $$
 Here $R^4|m|\to0$ by (4). The sign in (5) is positive at these growing separations. The four-reading comparison giving a negative sign at $N/3$ on the interacting endpoint remains open.
 
+## Original slopes and products at the physical cut
+
+Write $t=N/3$ and take $R=2\lfloor c\beta^{3/56}/2\rfloor$ as in (2), decreasing $c$ if necessary. For each pure clover and for the full source $E+B$ in either spin, write $D$ for its positive diagonal. At times $4R,8R$ the free ratio $D^{\rm free}(8R)/D^{\rm free}(4R)$ tends to $1/16>e^{-3}$, by the same positive leading coefficient. The square-root error (1) retains this strict inequality and the lower bound $D(8R)\ge c' g^2R^{-4}$. Log convexity extends the secant past $8R$ to give
+$$
+ D(t)\ge c' g^2 R^{-4}\exp[-3(t-8R)/(4R)] .                              \tag{6}
+$$
+
+For any fixed $\eta>0$ consider the transfer energies outside
+$$
+  -(3/8+\eta)/R\le E\le(3/4+\eta)/R .
+$$
+The forward tail at $t$ is bounded by its value at a fixed disjoint clock $l_0$ times $\exp[-(3/4+\eta)(t-l_0)/R]$. The reverse tail is bounded by its value at $N-l_0$ times $\exp[-(3/8+\eta)(N-t-l_0)/R]$. Both endpoint norms grow at most polynomially in $N$. The same bounds at $t\pm1$, changing the exponents by at most $(3/4+\eta)/R$, also control the absolute centered multiplier $|\sinh E|$ at $t$. Since $N-t=2t$, dividing by (6) makes both tails exponentially small in $N/R$. On the retained interval the centered multiplier is $-\sinh E$, so
+$$
+ -\frac34\le\liminf\frac{R\,\partial D(t)}{D(t)}
+ \le\limsup\frac{R\,\partial D(t)}{D(t)}\le\frac38 .                        \tag{7}
+$$
+The constants use the indicated fixed choice of $c$. In the opposite direction there is also an exact reflection bound. Write $D_{-\sigma}(t)$ for the *same* source in the other spin at this time. A negative energy of magnitude $x$ contributes its opposite-spin weight times $e^{-(N-2t)x}$, by [thermal adjunction][reflection]. Dropping the negative derivative from positive energies gives
+$$
+ \partial D_\sigma(t)\le
+ \frac{[(N-2t-1)/(N-2t+1)]^{(N-2t)/2}}{\sqrt{(N-2t)^2-1}}\,D_{-\sigma}(t).
+$$
+Indeed $\sinh(x)e^{-(N-2t)x}$ attains its maximum at $\tanh(x)=1/(N-2t)$.
+
+At this same physical cut put $p_\sigma=(1,1)G_\sigma(t)(1,1)^T$, the full norm. It satisfies $p_\sigma\le2\operatorname{tr}G_\sigma(t)$. The [original two-history identity][products] writes $P$ as the difference of the two products of one full derivative and the other spin's electric-minus-magnetic derivative. It writes $\widehat\delta$ as the negative sum of the products of one full norm and the other spin's derivative of its full plus electric-minus-magnetic reading. Using (7) on each unmixed or full derivative in these identities gives
+$$
+ \limsup\frac{R^2 |P(t)|}
+ {\operatorname{tr}G_+(t)\operatorname{tr}G_-(t)}\le\frac94,
+ \qquad
+ \limsup\frac{R |\widehat\delta(t)|}
+ {\operatorname{tr}G_+(t)\operatorname{tr}G_-(t)}\le9 .                    \tag{8}
+$$
+The first coefficient is $4(3/4)^2$. The second is $(3/4)(2\cdot 2^2+2\cdot2)$. All factors in (8) are on the unrestricted interacting measure; a lower bound on their signed ratio requires additional spectral or clover information.
+
 Human operator Li Botao. OpenAI Codex derived the propagated norm, interpolation and differentiated low-row estimates. Internal OpenAI Codex reviewer transfer_review independently checked the original source split, interpolation coefficients, signed energy orientations and band exponents. [Exact arithmetic replay](check_subpole_clover_norms.py)
 
 [issue]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/107
@@ -82,3 +115,6 @@ Human operator Li Botao. OpenAI Codex derived the propagated norm, interpolation
 [band]: full_spatial_physical_clock.md#oppositely-oriented-bands-in-the-physical-wronskian
 [qcd]: https://github.com/yang-mills-group/OpenAI-QCD-20261104/blob/53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7/proof/YM/Massive/Target/Calibration.lean#L158-L171
 [chiral]: https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/SU5/FiniteGaugeData/Marked/Journey/Roll.lean#L70-L77
+
+[reflection]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/375d6163f41b28920b69e719b300b5aaa38eb3a5/n1/research/cliff40_20261126/15/b08_center_ward_20261128/physical_period/physical_ward_secants.md#opposite-orientations-in-one-physical-transfer-measure
+[products]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/375d6163f41b28920b69e719b300b5aaa38eb3a5/n1/research/cliff40_20261126/15/b08_center_ward_20261128/physical_period/positive_mass_spin_order.md#original-two-spin-algebra

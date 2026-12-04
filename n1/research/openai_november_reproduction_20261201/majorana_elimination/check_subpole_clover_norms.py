@@ -41,6 +41,9 @@ def verify():
     assert F(1,60) < clock < F(1,32)
     assert 8*2*F(1,64) == F(1,4)
     assert F(336,32) == F(21,2)
+    slope = F(3,4)
+    assert slope*F(1,3) == (slope/2)*F(2,3)
+    assert 4*slope**2 == F(9,4) and 12*slope == 9
     check_bands()
 
 
