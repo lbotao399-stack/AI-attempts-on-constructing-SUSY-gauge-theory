@@ -1,0 +1,7 @@
+'LocalGaugePoisson.lyapunov_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalGaugePoisson.cap_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalGaugePoisson.middle_gradient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalGaugePoisson.assigned_hessian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalGaugePoisson.thermal_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalGaugePoisson.complete_contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalGaugePoisson.derivative_decomp' depends on axioms: [propext, Classical.choice, Quot.sound]
