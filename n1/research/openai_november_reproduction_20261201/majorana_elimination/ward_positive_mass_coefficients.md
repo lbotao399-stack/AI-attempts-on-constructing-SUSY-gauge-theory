@@ -86,6 +86,42 @@ $$
 $$
 On independent positive-sea gauge fields it estimates the original signed row in $Z_b$ units. Separate fields and conditional draws give the two factors of each Ward determinant. The finite-field recursion below checks both branch updates and the exact product expectation. For the raw unmarked parity at period 48, a [fieldwise determinant bound](ward_mass_flip_overlap.md) gives an exponential lower bound on the sample count for relative precision.
 
-Li Botao, human operator. Internal OpenAI Codex reviewer `scope_review` derived the scalar-disk projection and determinant estimate and the finite-rank source argument. Internal OpenAI Codex reviewer `transfer_review` checked the symmetry-completed rank, the site-pair orientations and the weighted coefficient norm.
+## Four positive comparisons per ordered pair
+
+The weighted absolute coefficient bound above holds with $K=4$ on individual charge planes, hence also after grouping masses at a site. For $2k$ rows of definite chirality it holds with $K=2$. There is a finite estimator with envelope $(4/b)^k\|F_1\wedge\cdots\wedge F_{2k}\|$ for arbitrary rows.
+
+Start with orthonormal columns $u,v$ of definite chirality for each source pair, and use its matrix $B=C^{-1}(uv^T-vu^T)$ from above. Write $E=B^\dagger B$, $H=BB^\dagger$ for its rank-two initial and final projections. For a phase $\zeta$ among $1,i,-1,-i$, the following directions $X$ preserve both charge transpose and $\gamma_5$ adjunction:
+$$
+\begin{aligned}
+ X&=E+H+\zeta B+\bar\zeta B^\dagger
+    =(B+\bar\zeta E)(B+\bar\zeta E)^\dagger
+    &&\text{for equal chiralities},\\
+ X&=\zeta B-\bar\zeta B^\dagger
+    &&\text{for opposite chiralities}.
+\end{aligned}
+$$
+Charge transpose reverses products and exchanges $E,H$. Conjugation by $\gamma_5$ multiplies $B$ by the product of the two chiralities. In the first line $X$ is positive and its rank is at most two because the factor on the right acts only on the range of $E$. In the second line $E$ projects onto the span of $\bar u,\bar v$ and $H$ onto that of $C^{-1}u,C^{-1}v$. They are orthogonal: the self-pairings vanish by skew symmetry and the cross-pairings vanish by opposite chirality in the charge basis. Thus $X$ is skew-Hermitian of norm one and rank at most four.
+
+For any previous updates, let $D$ be the current matrix at reference mass $b$ and add $sX$ with $s>0$. Its real part stays at least $bI$, and the four positive Pfaffian ratios are computed from $D$ by the determinant lemma. For equal chiralities the ratio is affine in $s$ by rank. Its phase average is
+$$
+ 1+\tfrac{s}{2}\operatorname{tr}\big(D^{-1}(E+H)\big)\le 1+2s/b ,
+$$
+since $\operatorname{tr}(E+H)=4$. For opposite chiralities the ratio is quadratic at most, with the linear coefficient of phase average zero. Its modulus at each phase is at most $(1+s/b)^2$ by rank and the inverse norm bound. Letting $s$ tend to infinity bounds the quadratic coefficient by $b^{-2}$, so the four ratios average at most $1+(s/b)^2$.
+
+Choose the phase with probability proportional to its reference ratio, then multiply the reading by its conjugate phase times the mean of the four reference ratios divided by $s$. Do this successively for all pairs and evaluate the final mass profile by the occupation sampler. The conditional probabilities telescope: at fixed phases their product times these factors is $4^{-k}$ times the product of conjugate phases divided by the strengths, times the final reference Pfaffian in the original reference units. This last ratio combines with the final occupation expectation to give the target polynomial in those units.
+
+The four-phase Fourier projection recovers exactly the coefficient for one $CB$ insertion per pair. For equal chiralities the Pfaffian is affine in that pair's strength. For opposite chiralities $CB$ and $CB^\dagger$ are each skew of rank two, so their squares as exterior two-forms vanish, and the quadratic term carries phase one. These facts hold with all other updates present and coefficientwise in every mass. The negative Gaussian supplies $(-1)^k$ for the original ordered word. At $s=b$ the reading costs at most $3/b$ per equal-chirality pair and $2/b$ per opposite-chirality pair. For a weighted absolute coefficient sum, the final occupation law has total mass one. Thus the same envelope bounds that sum; retaining arbitrary $s$ on the equal pairs and letting those strengths grow in the inequality reduces their factor to $2/b$ as well.
+
+The factor $2/b$ for an equal-chirality pair is attained by a finite comparison as well. Process opposite-chirality pairs first with $s=b$. For each subsequent equal-chirality pair replace its finite positive update by the coefficient of $s$ itself. If the current positive Pfaffian is $p(b)$ and $q_\zeta$ is this coefficient as a polynomial in the plane masses, then
+$$
+ q_\zeta(b)/p(b)=\tfrac12\operatorname{tr}(D^{-1}X).
+$$
+After previous coefficient extractions $X$ in this formula is its orthogonal compression to the remaining coordinates. It is still positive of rank at most two and commutes with charge conjugation and chirality. Each nonzero compressed $X$ equals a positive scalar times the projection onto one charge plane: its positive eigenspaces have even dimension by the antiunitary charge symmetry squaring to minus one. In a compatible orthonormal basis its Pfaffian coefficient is that scalar times the Pfaffian on the complementary space. This also shows $q_\zeta(b)>0$ for every nonzero direction. Choose the phase proportionally to $q_\zeta(b)/p(b)$ and pass to this complement. Multiply the reading by $\bar\zeta$ times the four-point mean of the ratios. If this mean is zero the marked reading is zero. The mean is at most $2/b$ because $\operatorname{tr}(E+H)\le4$ after compression. These factors telescope just as before, using the normalizations of the successive coefficient polynomials.
+
+For nonuniform target masses, the remaining original plane projections need not be disjoint after these deletions. Each compressed projection is still positive with rank zero or two and preserves charge and chirality. Selecting its mass coefficient deletes its range and supplies the positive scalar eigenvalue; rejecting it sets that individual mass to zero. Repetition proves that the resulting multiaffine mass polynomial has nonnegative coefficients, including when the final massless compression is singular. With all masses set to $b$ the compressed projections sum to the identity on the remaining space, so their total mass term is still $bI$. The subset estimator of modulus at most one therefore applies in precisely the original mass variables. Equivalently all the required weights can be computed by positive-rank-two Pfaffian differences at fixed field.
+
+For general ordered rows first factor out their exterior norm by Gram–Schmidt, with linearly dependent rows giving zero. Decompose each unit row into its orthogonal chiral parts. The sum of their two norms is at most $\sqrt2$. Sample a nonzero component proportionally to its norm and restore that sum as a weight. Within each resulting chiral word, Gram–Schmidt preserves chirality because opposite chiralities are orthogonal. The remaining exterior Jacobian is at most one for the normalized components. This gives the factor $2^k$ for arbitrary rows, including complex ones. [Exact ordered phase and contact checks](check_ward_chiral_phase_sampling.py)
+
+Li Botao, human operator. Internal OpenAI Codex reviewer `scope_review` derived the scalar-disk projection and determinant estimate and the finite-rank source argument. Reviewer `scope_review` also derived the chiral phase directions and checked the conditional normalization and the improved constants. Internal OpenAI Codex reviewer `transfer_review` checked the symmetry-completed rank, the site-pair orientations and the weighted coefficient norm.
 
 [Exact scalar-plane, source-norm and singular-compression checks](check_ward_positive_mass_coefficients.py)
