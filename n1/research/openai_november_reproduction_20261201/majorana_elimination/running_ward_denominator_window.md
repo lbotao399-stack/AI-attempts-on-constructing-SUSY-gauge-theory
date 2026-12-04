@@ -9,7 +9,7 @@ $$
  \le 3\log\frac{32(D+9\log2)}{33\sqrt a}.
 \tag{1}
 $$
-The coefficient of $\log N$ and the explicit correction apply to the canonically scaled denominator on all admitted periods. The hypothesis is a lower bound on that denominator.
+The coefficient of $\log N$ and the explicit correction apply to the canonically scaled denominator on all admitted periods. The hypothesis is a lower bound on that denominator. On the fixed running law the [angular matching estimate](ward_angular_matching_forest.md) strengthens the necessary leading stiffness coefficient to $41/50$ on every admitted period.
 
 ## From absolute plaquette energy to both physical spin traces
 
