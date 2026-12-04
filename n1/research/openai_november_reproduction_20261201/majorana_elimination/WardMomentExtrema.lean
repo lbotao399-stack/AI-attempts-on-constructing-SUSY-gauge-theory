@@ -155,4 +155,19 @@ theorem regular_ward_quotient {p m k K numerator delta : ℝ}
 #print axioms reflected_full_decrease
 #print axioms regular_ward_quotient
 
+/-- A zero after positive reweighting bounds the original signed margin.
+    The error covers the omitted tails in each comparison. -/
+theorem signed_clock_zero_bound {lower upper plus minus error : ℝ}
+    (forward : lower * plus ≤ upper * minus + error)
+    (reverse : lower * minus ≤ upper * plus + error) :
+    (upper + lower) * |plus - minus| ≤
+      (upper - lower) * (plus + minus) + 2 * error := by
+  rcases le_total minus plus with h | h
+  · rw [abs_of_nonneg (sub_nonneg.mpr h)]
+    nlinarith only [forward]
+  · rw [abs_of_nonpos (sub_nonpos.mpr h)]
+    nlinarith only [reverse]
+
+#print axioms signed_clock_zero_bound
+
 end WilsonMajorana.ThermalMoments

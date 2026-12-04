@@ -2,6 +2,55 @@
 
 from fractions import Fraction as F
 from itertools import product
+from math import prod
+
+
+def check_clock_shift(steps, bases, full, fraction, sinhs, ordered, wronskian):
+    # With E = 2 log(base), a shift of one lattice step changes 2h by two.
+    for displacement in (-1, 1):
+        new_steps = steps - 2 * displacement
+        multipliers = []
+        values = []
+        new_wronskian = 0
+        for i, j, weight in ordered:
+            ratio = bases[i] / bases[j]
+            image = ratio**new_steps - ratio**-new_steps
+            factor = image / (ratio**steps - ratio**-steps)
+            multipliers.append(factor)
+            gap = sinhs[i] - sinhs[j]
+            values.append(sinhs[i] * sinhs[j] * (fraction[i] - fraction[j]) / gap)
+            new_wronskian += 2 * full[i] * full[j] * gap * image
+        weights = [weight for _, _, weight in ordered]
+        assert sum(weights) == wronskian
+        assert new_wronskian == sum(w * k for w, k in zip(weights, multipliers))
+        # Center at the shifted clock to create an exact signed zero.
+        center = sum(w*k*v for w,k,v in zip(weights, multipliers, values)) / new_wronskian
+        centered = [v - center for v in values]
+        assert sum(w*k*v for w,k,v in zip(weights, multipliers, centered)) == 0
+        lower, upper = min(multipliers), max(multipliers)
+        assert upper / lower <= (max(bases) / min(bases))**(2 * abs(displacement))
+        margin = abs(sum(w*v for w,v in zip(weights, centered)))
+        variation = sum(w*abs(v) for w,v in zip(weights, centered))
+        assert (upper + lower)*margin <= (upper - lower)*variation
+
+
+def check_generator_moments():
+    def moment(i, j):
+        # Equal mixture of independent unit-rate gamma shapes (5,4) and (4,5).
+        def rising(shape, degree):
+            return prod(range(shape, shape + degree))
+        return F(rising(5,i)*rising(4,j) + rising(4,i)*rising(5,j), 2)
+
+    mean = moment(2,0) - moment(1,1) + moment(0,2)
+    fourth = moment(4,0) + moment(0,4)
+    mixed = moment(3,1) + moment(1,3)
+    square = moment(2,2)
+    assert (mean, fourth, mixed, square) == (30, 2520, 1440, 600)
+    variance = fourth - 2*mixed + 3*square - mean**2
+    assert mean/6 == 5
+    assert -(variance + mixed - 2*square)/480 == -F(13, 8)
+    # Odd numerator correction integrated against the symmetric pair law.
+    assert moment(4,1) - moment(1,4) + moment(2,3) - moment(3,2) == 0
 
 
 def check(steps, trial_mass, slope, gauge_shift):
@@ -73,17 +122,24 @@ def check(steps, trial_mass, slope, gauge_shift):
                         for k in range(steps+1))
         assert mean**2 <= second*wronskian
         assert second <= trapezoid <= 2*steps*(endpoint(0)+endpoint(steps))
+    return bases, full, fraction, sinhs, ordered, wronskian
 
 
 if __name__ == '__main__':
+    check_generator_moments()
     # Moments of a unit-rate gamma law of shape 4 and a Beta(4,4) fraction.
     correction = F(2*4*5*6, 8*80)
     absolute = F(9*10*11, 80) * F(280, 5*4**5)
     assert correction == F(3, 8) and absolute == F(693, 1024)
     tests = 0
-    for steps, mass, slope, shift in product((6, 7, 12, 13), (F(-1, 2592), F(0)),
-                                              (F(-2, 3), F(1, 2)), (F(0), F(2, 5))):
-        check(steps, mass, slope, shift)
-        tests += 1
+    clocks = (6, 7, 12, 13)
+    for steps in clocks:
+        for mass, slope, shift in product((F(-1, 2592), F(0)), (F(-2, 3), F(1, 2)),
+                                           (F(0), F(2, 5))):
+            pair_data = check(steps, mass, slope, shift)
+            tests += 1
+        check_clock_shift(steps, *pair_data)
     print(f'{3*tests} exact midpoint second moments, mean factorizations and clock bounds')
     print(f'{tests} original Wronskian rejection normalizations')
+    print(f'{2*len(clocks)} distinct exact clock reweightings and signed zero inequalities')
+    print('Generator moment coefficients: 5, -13/8; fifth-order odd moment: 0')

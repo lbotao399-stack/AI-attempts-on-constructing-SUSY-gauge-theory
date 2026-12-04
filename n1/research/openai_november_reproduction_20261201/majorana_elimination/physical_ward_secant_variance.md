@@ -126,7 +126,7 @@ $$
  \liminf R^3\mathbb E_W\left|\frac{s_i s_j(d_i-d_j)}{s_i-s_j}\right|
  \ge\frac{990\cdot7}{80\cdot128}=\frac{693}{1024}.                        \tag{7}
 $$
-Thus each of its positive and negative magnitude parts has scaled limiting inferior at least $693/2048$. For the denominator secant, its mean minus $1/2$ is exactly
+More precisely, the signed numerator secant restricted to $E_i+E_j>0$, multiplied by $R^3$, has mean tending to $-693/2048$. On $E_i+E_j<0$ its mean tends to $+693/2048$. To pass from compact continuous tests to these sectors in the preceding calculation, the exponential bounds dominate the tails of both independent factors after the energy divisor cancels. The total variation of the signed single-transition factor on $x\le0$ vanishes by Cauchy–Schwarz, since the full limiting law gives this set zero mass and the scaled difference-row square has bounded total mass. The same argument removes a shrinking neighborhood of the axes. On a fixed compact set in the positive quadrant, the absolute mass of the strip $|x-y|\le d$ tends uniformly to zero as $d\downarrow0$. In each product integrate first in its unmarked coordinate: its distribution functions converge uniformly to the continuous gamma distribution function, while the marked coordinate has bounded total variation. The tests $x>y$ and $x<y$ are thus admissible separately. Symmetry of the limiting pair probability assigns half the computed absolute integral to each sector with opposite signs. Each positive and negative magnitude part of the original secant consequently has scaled limiting inferior at least $693/2048$. For the denominator secant, its mean minus $1/2$ is exactly
 $$
  -\frac{p_+\partial(G_{-,EE}-G_{-,BB})+p_-\partial(G_{+,EE}-G_{+,BB})}{W}.
 $$
@@ -157,6 +157,102 @@ For the fixed-multiple statement choose $a=1$. If arbitrarily small fixed $c$ fa
 
 For each secant use (1)–(3) with $\ell=m_*=0$, first with $b(s)=1$, then with $b(s)=s$. Keep the symmetric omission indicator throughout. The positive double sum with tilt $e^{q(E_i-E_j)}$ stays convex in $q$, so its trapezoid is bounded by the two endpoint sums times $t$. At each endpoint, split each energy by its sign. From a fixed disjoint lag $l_0$ or its reflection $N-l_0$, each of the two weights propagates at least $t-l_0$ steps in the direction of its decay. The factors $s^2$ cost at most two steps per leg, using $|\sinh E|^2\le e^{2|E|}$. What remains is bounded by products of disjoint-cut full and electric norms, polynomial in $N$ on the strip. On the omitted set the weight therefore gains $e^{-(t-l_0-2)\kappa/R}$. The probability itself has the same bound before division by $W$, since $s_i-s_j\le e^{|E_i|}+e^{|E_j|}$. Division by (9) costs at most $2a$ in the scaled logarithm. All polynomial factors have zero scaled logarithm since $R\log N/t\to0$. Taking $a\downarrow0$ on the same little-o sequence proves (8). At fixed $c$ take $a=1$.
 
-In particular Cauchy–Schwarz applied to the omitted probability and its second moment gives the same upper exponential rate for the absolute omitted first moment of either secant. Thus both signed normalized means at $N/3$ reduce to the retained low-energy pairs with a controlled error. Their retained values, in particular the sign of the numerator at the required negative endpoint, remain open.
+In particular Cauchy–Schwarz applied to the omitted probability and its second moment gives the same upper exponential rate for the absolute omitted first moment of either secant. Thus on $-b/\beta\le m\le0$ both signed normalized means at $N/3$ reduce to the retained low-energy pairs with a controlled error. Their retained values remain open. The fixed endpoint $m=-1/2592$ lies outside this strip once $\beta>2592b$.
 
 OpenAI Codex derived the physical-clock bound. Internal OpenAI Codex reviewer `transfer_review` checked the two endpoint estimates and contributed the arbitrary-$a$ limit in (8).
+
+### The centered difference and the transfer generator at $N/3$
+
+Differentiate the same positive transfer interpolation at $t=N/3$. The derivative then inserts $-E_i$ in place of the centered multiplier $-\sinh E_i$ with the same source and signed vacuum. For $E_i>E_j$ put $\rho=(E_i-E_j)/(s_i-s_j)$. Write $W_{\rm gen}$ for the Wronskian computed with this derivative. The original pair formula gives $W_{\rm gen}/W=\mathbb E_W\rho$. Globally $0<\rho\le1$. On $|E_i|+|E_j|\le u$,
+$$
+ 1\le\frac{s_i-s_j}{E_i-E_j}
+    =\int_0^1\cosh[(1-v)E_j+vE_i]\,dv\le\frac{\sinh u}{u}.
+$$
+The integral is convex in the two energies, so it is bounded by its maximum at the four vertices of the diamond. There it equals $\sinh u/u$. In (8) take $u=\kappa/R$. On each little-o sequence in that theorem, $\limsup R^2(1-W_{\rm gen}/W)\le\kappa^2/6$ for every $\kappa>0$. This gives $1-W_{\rm gen}/W=o(R^{-2})$. At the fixed multiple allowed there, any $\kappa>2$ gives $1-W_{\rm gen}/W=O(\beta^{-3/28})$. The total variation distance of the two pair probabilities is at most $(1-\mathbb E_W\rho)/\mathbb E_W\rho$, by integrating $|\rho-\mathbb E_W\rho|/(2\mathbb E_W\rho)$.
+
+Write $X,Y$ for the denominator and numerator secants in (6), respectively. In the original $W$ units the infinitesimal-derivative pair contributions are exactly
+$$
+ \rho X-\frac{k(s_i)-k(s_j)}{s_i-s_j}Y,\qquad k(s_i)k(s_j)Y,
+ \qquad k(s)=\frac{\operatorname{arsinh}s}{s},\quad k(0)=1 .
+$$
+Indeed $s_i d_i=s_i X-Y$ and $s_j d_j=s_j X-Y$. The sign of every numerator pair survives this substitution. On the retained diamond, $u/\sinh u\le k(s_i)k(s_j)\le1$ since $\log(\sinh z/z)$ on $z\ge0$ is convex, equals zero at zero, and therefore is superadditive. Also
+$$
+ k(s)=\int_0^1(1+v^2s^2)^{-1/2}\,dv,\qquad
+ |k'(s)|\le\min\{ |s|/3,1/(3\sqrt3)\}.
+$$
+Integration along the segment between $s_i$ and $s_j$ bounds the divided difference of $k$ by $(|s_i|+|s_j|)/6\le\sinh(u)/6$ on the diamond, and by $1/(3\sqrt3)$ globally.
+
+For either the positive or the negative magnitude part of the numerator, its decrease in original $W$ units is at most $(1-u/\sinh u)$ times that same original part, plus the omitted absolute first moment from (8). For each magnitude part of the denominator the absolute change is at most
+$$
+ (1-u/\sinh u)\mathbb E_W|X|+\tfrac16\sinh(u)\mathbb E_W|Y|
+ +\mathbb E_W[(|X|+|Y|)\mathbf1_{\rm omitted}].
+$$
+These estimates compare both physical products to derivatives of the same transfer interpolation. A sign determination for the integrated quotient still requires control of the retained signed terms.
+
+At the growing clock $t=R$ of (6), the leading generator correction itself is fixed. The reciprocal divided difference expands as $1-(E_i^2+E_iE_j+E_j^2)/6$ with a remainder bounded by $C(|E_i|+|E_j|)^4$ in a fixed neighborhood of zero. The scaled pair energies have uniformly bounded exponential moments in a neighborhood of zero by the independent-draw representation above and $RW/[p_+(R)p_-(R)]\to16$. Thus the scaled quadratic term determines the limit. Under the limiting pair density, the mean of $x^2+y^2$ is 50 and the mean of $xy$ is 20. Since $E_j=-y/R$ this gives
+$$
+ R^2(1-W_{\rm gen}/W)\to(50-20)/6=5
+ \qquad (t=R\to\infty,\ R^2\beta^{-3/28}\to0).
+$$
+
+OpenAI Codex derived the generator comparison. Internal OpenAI Codex reviewer `transfer_review` supplied the sharp diamond factor and the identity for the generator denominator.
+
+At the growing separation $t=R$, suppose $R^4\beta^{-3/28}\to0$. Write $P_{\rm gen}/\widehat\delta_{\rm gen}$ for the Ward mass with the transfer derivative in each differentiated row. Both masses use the same signed partition. Then they are regular for all sufficiently large periods and
+$$
+ R^5\left(\frac{P_{\rm gen}}{\widehat\delta_{\rm gen}}
+                    -\frac{P}{\widehat\delta}\right)\longrightarrow0.       \tag{10}
+$$
+Indeed $R^2(k(s_i)k(s_j)-1)$ converges to $-(x^2+y^2)/6$ on compact sets in the scaled energies $x=RE_i$, $y=-RE_j$. Globally its modulus is at most $(x^2+y^2)/6$. The one-variable inequality $1-z/\sinh z\le z^2/6$ follows for $z\ge0$ by comparing the power series of $\sinh z-z$ and $z^2\sinh z/6$, and then by evenness. After cancellation of the secant divisor, the two products in the proof of (7) give uniformly bounded exponentially weighted total variation of $R^3Y$ in $(x,y)$: each term contains one full-spin measure and one signed electric defect measure, both bounded there after a small tilt. The same argument at the axes as in (7) therefore allows the quadratic multiplier. Its limit is symmetric in $x,y$. The limiting signed density $-xy(x-y)/80$ is antisymmetric against the symmetric pair law. Consequently $R^5\mathbb E_W[(k(s_i)k(s_j)-1)Y]\to0$. This cancellation is needed at fifth order.
+
+In the original $W$ units the two denominator means differ by $O(R^{-2})$. For their difference use $X=1/2+(X-1/2)$, $1-\mathbb E_W\rho=O(R^{-2})$, the global bound on $k'$ and (6), which gives $\mathbb E_W|X-1/2|=O(R^{-2})$ and $\mathbb E_W|Y|=O(R^{-3})$. Both means tend to $1/2$. Since $\mathbb E_W Y=o(R^{-3})$ by (7), the error from dividing by the two different means is $o(R^{-5})$. This proves (10). Under the stronger [clock condition (4)](subpole_clover_norms_and_ward_clock.md), $R^{61}[\log(2+R)]^3=o(\beta^{3/2})$, the same signed calibration now gives
+$$
+ R^4\left(P_{\rm gen}/\widehat\delta_{\rm gen}-m\right)\longrightarrow 21/2 .
+$$
+
+For the denominator itself the first difference in its own Wronskian units has a nonzero coefficient:
+$$
+ R^4\left(\frac{\widehat\delta_{\rm gen}}{Z_N^2W_{\rm gen}}
+               -\frac{\widehat\delta}{Z_N^2W}\right)
+ \longrightarrow-\frac{13}{8}.
+$$
+Write $L=x^2-xy+y^2$ in this calculation only. The signed measure $R^2(X-1/2)$ against the pair probability has limiting density $(x^3+y^3)/(80(x+y))=L/80$ relative to the limiting pair law: the positive and negative spin defects enter with coefficients $x/(x+y)$ and $y/(x+y)$. Canceling the secant divisor as in (7) gives polynomially weighted convergence here as well. Set $\tau=(k(s_i)-k(s_j))/(s_i-s_j)$. The exact difference of the two normalized readings is
+$$
+ \frac{\operatorname{Cov}_W(\rho,X)-\mathbb E_W(\tau Y)}{\mathbb E_W\rho}.
+$$
+The expansion $R^2(\rho-1)\to-L/6$ and $R\tau\to-(x-y)/6$ holds on compact sets. The first multiplier is bounded in modulus by $C(x^2+y^2)$ globally, using its expansion at zero and $0<\rho\le1$ elsewhere. For the second, the bounds on $k'$ give $R|\tau|\le C(|x|+|y|)$ by splitting at $|E_i|+|E_j|=1$. Thus the weighted convergence just proved applies to both products.
+
+The limiting pair law is the equal mixture of independent gamma laws with shapes $(5,4)$ and $(4,5)$ at unit rate, by expanding its factor $(x+y)/8$. Its expectations satisfy $\mathbb E L=30$, $\mathbb E(x^4+y^4)=2520$, $\mathbb E(x^3y+xy^3)=1440$, and $\mathbb E(x^2y^2)=600$. It follows that $\operatorname{Var}(L)=2520-2(1440)+3(600)-30^2=540$ and $\mathbb E[xy(x-y)^2]=1440-2(600)=240$. The coefficient is $-(540+240)/480=-13/8$.
+
+### Moving the physical measurement time
+
+Return to $t=N/3$, $h=N/2-t$ and the fixed multiple $R=2\lfloor c\beta^{3/56}/2\rfloor$ in (8). For complex $z$, continue the transfer interpolation from $t$ to $t+Rz$. For the positive gap $v=E_i-E_j$, the exact factor multiplying the original pair weight is
+$$
+ K_z(v)=\frac{\sinh[(h-Rz)v]}{\sinh(hv)},\qquad
+ \frac{W(t+Rz)}{W(t)}=\mathbb E_W K_z(v).                               \tag{11}
+$$
+Every fixed compact set of $z$ lies inside the two disjoint cuts for all sufficiently large $N$, in the sense that its real separations do. The exponential bounds at the two cuts dominate the transfer sum on compact subsets of this strip and give holomorphy there. For $R|z|\le h$ one has
+$$
+ \left|K_z(v)e^{Rzv}-1\right|
+ =\frac{|e^{2Rzv}-1|}{e^{2hv}-1}
+ \le\frac{e^{2R|z|v}-1}{e^{2hv}-1}\le\frac{R|z|}{h}.
+$$
+The last inequality is convexity of the exponential on $[0,2hv]$.
+
+In (8) one may multiply the omitted integrand by $e^{AR(|E_i|+|E_j|)}$ for any fixed $A>0$. In its proof the two-leg bound gains $e^{-(t-l_0-2-AR)\kappa/R}$ and (9) is unchanged. Hence the scaled upper rate is still $-(\kappa-2)$ for $\kappa>2$. Every sequence of periods and strip masses has a subsequence on which $Rv$ has a limiting probability $\mu$ supported on $[0,2]$. Along any such subsequence, truncation at $\kappa>2$ followed by (11) gives locally uniformly in complex $z$
+$$
+ \frac{W(t+Rz)}{W(t)}\longrightarrow\int_{[0,2]}e^{-z x}\,d\mu(x).
+                                                                    \tag{12}
+$$
+Uniformity on compact sets follows by the uniform derivative bound for $e^{-zx}$ on $0\le x\le\kappa$ and the tilted tail estimate. The real part of the limit after multiplication by $e^{i\operatorname{Im}z}$ is at least $e^{-2|\operatorname{Re}z|}\cos(|\operatorname{Im}z|)$ for $|\operatorname{Im}z|<\pi/2$. Thus on every compact subset of this strip $W(t+Rz)$ has no zero at sufficiently large cutoff, uniformly in the bare-mass strip. On the smaller scales $R\to\infty$, $R=o(\beta^{3/56})$, the bound works for every $\kappa>0$ with rate $-\kappa$. Then $\mu$ is concentrated at zero and the ratio in (12) converges to one locally uniformly. By differentiating at zero this gives $0\le\liminf[-RW'(t)/W(t)]\le\limsup[-RW'(t)/W(t)]\le2$ at the fixed multiple and limit zero on the smaller scales. Here the prime differentiates the separation.
+
+For real $z$ the two signed secants admit a test for a nearby zero. Take $F=X$, $Y$, or $Y-m_*X$ with bounded real $m_*$. The unnormalized contribution in the original $W(t)$ units is $\mathbb E_W[K_z F]$ at the shifted clock. Suppose it vanishes. For $\kappa>2$ and $|z|\le A$ one has
+$$
+ |\mathbb E_W F|\le \tanh(\kappa |z|/2)\,\mathbb E_W|F|
+                          +\varepsilon_N,\qquad
+ \limsup_{N\to\infty}\frac R t\log\varepsilon_N\le-(\kappa-2).           \tag{13}
+$$
+To see this, on $0\le v\le\kappa/R$ take the largest and smallest values of $K_z(v)$, extending it at zero by $1-Rz/h$. The logarithmic derivative in $v$ is $(h-Rz)\coth[(h-Rz)v]-h\coth(hv)$. The function $w\mapsto w\coth(wv)$ on $w>0$ has derivative strictly between zero and one: at $y=wv>0$ these two inequalities reduce to $\sinh(2y)>2y$ and $1-e^{-2y}<2y$. Consequently the ratio of the maximum to the minimum is at most $e^{\kappa |z|}$. Divide $K_z$ by the arithmetic mean of those extrema. On the retained set the result differs from one by at most $\tanh(\kappa |z|/2)$. The extrema are bounded above and away from zero uniformly on this real window. On the complement use the tilted tail estimate for $1+|X|^2+|Y|^2$ and (11). Taking the expectation against $F$ proves (13).
+
+In particular if $\mathbb E_W|F|>0$, $(R/t)\log\mathbb E_W|F|\to0$, and a sequence of zeros has $z\to z_0$, (13) gives $\limsup|\mathbb E_W F|/\mathbb E_W|F|\le\tanh|z_0|$ by taking $\kappa\downarrow2$. On the smaller scales the same bound with every $\kappa>0$ forces that fraction to tend to zero. The zero-free conclusion of (12) concerns the positive Wronskian. Applying (13) to the physical signed denominator or numerator requires its actual signed margin at the reference clock.
+
+Input for (10)–(13): [62e5d665](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/62e5d6651bca93a5d799ef9e477462b6969a3e16). OpenAI Codex derived these implications. Internal OpenAI Codex reviewer `transfer_review` checked the signed fifth-order cancellation, the complex thermal image and the sharp real-clock inequality. The [finite replay](check_physical_ward_secant_variance.py) uses rational midpoint weights; [the Lean proof](WardMomentExtrema.lean) checks the algebra of the two signed parts in (13).

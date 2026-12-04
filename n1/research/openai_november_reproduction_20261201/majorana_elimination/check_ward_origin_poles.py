@@ -23,7 +23,7 @@ origins = (0, 9, 18, 27)
 
 def measurements():
     archive = (here / 'ward_origin_poles36.json.xz').read_bytes()
-    assert sha256(archive).hexdigest() == '7a4785780e85d32729b980517a91b97e495aab5707dd1d37b58a43352493f3a9'
+    assert sha256(archive).hexdigest() == '79ea1982583279bbf3c5dd928052ecaf80298e77f2a033075fd3a35f58ab26ef'
     data = json.loads(lzma.decompress(archive))
     assert len(data['runs']) == 24 and len(data['sources']) == 6
     for source in data['sources'].values():
@@ -46,7 +46,7 @@ def measurements():
             assert 0 <= field['accepted'] <= 14
             accepted += field['accepted']
             digests.add(field['sha256'])
-            for origin, record in zip(origins, records, strict=True):
+            for origin, record in zip((*origins, 1, 10, 19, 28), records, strict=True):
                 assert record['field_sha256'] == field['sha256'] and record['origin'] == origin
                 assert all(re.fullmatch(r'[0-9a-f]{64}', record[key])
                            for key in ('field_sha256', 'raw_line_sha', 'ward_sha'))
@@ -65,13 +65,13 @@ def measurements():
     return rows
 
 
-def coefficients(rows, sign, column):
+def coefficients(rows, sign, column, clocks=origins):
     # Columns (C,T) give the denominator, (T,S) the numerator.
     def ordered(h, k):
         return mean([determinant(rows[sign, i, h][column], rows[sign, j, k][column+1])
                      for i, j in permutations(range(8), 2)])
     return {(h, k): mean((ordered(h, k), ordered(k, h)))
-            for h, k in combinations_with_replacement(origins, 2)}
+            for h, k in combinations_with_replacement(clocks, 2)}
 
 
 def quadratic(parts, w):
@@ -93,6 +93,47 @@ def root_interval(parts):
     return result
 
 
+def translated_zero(rows, sign):
+    clocks = (1, 10, 28)
+    den, num = ([tuple(10**12*z for z in value) for value in
+                 coefficients(rows, sign, col, clocks).values()] for col in (0, 1))
+    def normalized(row):
+        assert row[0][0] > 0
+        return [(F(1), F(1)), *(interval_ratio(box, row[0]) for box in row[1:])]
+    contrast = [difference(a, b) for a, b in zip(normalized(den), normalized(num), strict=True)]
+    assert contrast[0] == (0, 0)
+    assert contrast[1][0] > 0 and contrast[3][0] > 0
+    assert max(contrast[i][1] for i in (2, 4, 5)) < 0
+    assert num[0][0] > 10 and all(0 < a <= b < F(5, 2) for a,b in num[1:3])
+    assert all(-12 < a <= b < -6 for a,b in num[3:])
+
+    def value(poly, x, y, side):
+        weights = (1, 2*x, 2*y, x*x, 2*x*y, y*y)
+        return sum(v[side]*w for v,w in zip(poly, weights, strict=True))
+    def y_at(x, side):
+        lo, hi = F(0), F(1)
+        assert value(contrast, x, lo, side) > 0 > value(contrast, x, hi, side)
+        for _ in range(42):
+            y = (lo+hi)/2
+            if value(contrast, x, y, side) > 0:
+                lo = y
+            else:
+                hi = y
+        return (lo, hi)[side]
+    boxes = {-1:(990491,990645), 0:(990828,990978), 1:(991162,991309)}
+    xlo, xhi = [F(i, 10**6) for i in boxes[sign]]
+    assert value(num, xlo, y_at(xlo, 1), 0) > 0
+    assert value(num, xhi, y_at(xhi, 0), 1) < 0
+    ylo, yhi = y_at(xlo, 0), y_at(xhi, 1)
+    w10 = xlo/(1+xlo+yhi), xhi/(1+xhi+ylo)
+    w28 = ylo/(1+xhi+ylo), yhi/(1+xlo+yhi)
+    result = outward(w10, 10**6), outward(w28, 10**6)
+    assert result == {-1:((462116,462177),(71281,71332)),
+                      0:((462144,462204),(71385,71434)),
+                      1:((462171,462230),(71488,71536))}[sign]
+    return result
+
+
 def verify():
     rows = measurements()
     shapes = []
@@ -100,6 +141,7 @@ def verify():
     for sign in (-1, 0, 1):
         den = coefficients(rows, sign, 0)
         num = coefficients(rows, sign, 1)
+        print(sign, 'translated common zero, weights at 10 and 28 / 10^6', translated_zero(rows, sign))
         a = den[0, 0]
         assert a[0] > 0 and max(v[1] for k, v in den.items() if k != (0, 0)) < 0
         assert max(v[1] for v in num.values()) < -F(2286505, 10**18)
