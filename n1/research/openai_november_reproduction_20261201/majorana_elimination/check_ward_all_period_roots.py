@@ -16,6 +16,10 @@ def box(lo, hi):
     return rational(lo).union(rational(hi))
 
 
+def square(x):
+    return (x*x).nonnegative_part()
+
+
 def asinhc(x):
     # asinh(x)/x is decreasing on the positive real axis.
     def value(endpoint):
@@ -49,6 +53,8 @@ def determinants(lower_h, upper_h, sector, period=None, *, derivative=False, fou
         assert not derivative
         if isinstance(sector, tuple):
             sector = box(*sector)
+        else:
+            sector = rational(sector)
         lam = sector*h*hh
     else:
         lam = end*(box(*sector) if isinstance(sector,tuple) else sector)
@@ -80,6 +86,14 @@ def determinants(lower_h, upper_h, sector, period=None, *, derivative=False, fou
         d1 = x1/2
     if spectator:
         magnetic_norm = (vf+vr)/2
+        forward_difference = -vf*(sector/3)*(1-m/2+arb(0,err))*arb(1).union((rho/3).exp())
+        full_odd_scaled = forward_difference/2
+        magnetic_odd_scaled = -forward_difference/2
+        zero_difference = sm_scaled*forward_difference
+        b_minus_cross = zero_difference*hh*hh/2
+        even_split = 3*zero_difference*hh/2
+        magnetic_diagonal = sm*(vf-vr)/2
+        mixed_derivative = arb(0)
     limit = 42 if fourth_power else 24
     cut = min(limit,period//2) if period else limit
     values = []
@@ -104,7 +118,8 @@ def determinants(lower_h, upper_h, sector, period=None, *, derivative=False, fou
         c = [1-hh*v/2 for v in y]
         e = (1+hh*w/2)*sum(2*c[i]*(y[j]+y[k]) for i,j,k in ((0,1,2),(1,0,2),(2,0,1)))
         b = sum(2*c[i]*c[j]*(y[i]+y[j]) for i,j in combinations(range(3),2))
-        be = -hh*sum(c[i]*y[j]*(y[j]+w) for i in range(3) for j in range(3) if j!=i)
+        e_minus_b = sum(c[i]*y[j]*(y[j]+w) for i in range(3) for j in range(3) if j != i)
+        be = -hh*e_minus_b
         cross = b*sg/sf
         alpha, beta = sf*(1+hh*w), sg*(1+hh*offset)
         u, v = (-ef/3).exp(), (-eg/3).exp()
@@ -113,6 +128,28 @@ def determinants(lower_h, upper_h, sector, period=None, *, derivative=False, fou
         du, dv, even = alpha*f+beta*g, alpha*g+beta*f, alpha*all_arcs+beta*fg
         if spectator:
             magnetic_norm += pole*(b*all_arcs+cross*fg)
+            full_odd_scaled += pole*odd_spin*be*f
+            magnetic_odd_scaled += pole*odd_spin*b*f
+            magnetic_diagonal -= pole*b*du
+            mixed_derivative -= pole*cross*dv
+            # Remove the two powers of h² lost in the even projected determinant.
+            # Physical pole lower bounds also hold on each admitted discrete grid.
+            shell = key[-1]
+            denom = (2*link*(alpha+beta)).max(rational(Fraction(87*shell, 10)))
+            jdisp = ((hh*hh*square(sector)-w*w-sum(vv*vv for vv in y))
+                     * (2+hh*(offset+w))/denom)
+            clock_split = 2*square(jdisp)*asinhc(abs(h*hh*jdisp))*u.union(v)/3
+            if e+b+2*cross > 0:
+                polysum = sum(y[i]*y[j]*square(y[i]-y[j]) for i,j in combinations(range(3),2))
+                sf_squared = (sf*sf).max(rational(Fraction(16*shell**2, 9)))
+                detgram = b*((1+hh*w/2)*polysum/sf_squared+hh*e*square(odd_spin))
+                gram_split = (square(e_minus_b)+4*detgram)/(e+b+2*cross)
+            else:
+                # Includes Nyquist modes with vanishing electric and magnetic marks.
+                assert lower_h > 0
+                gram_split = (e+b-2*cross)/(hh*hh)
+            b_minus_cross -= pole*((hh*gram_split-e_minus_b)*du/2+hh*cross*clock_split)
+            even_split -= pole*(gram_split*du+2*cross*clock_split)
         p0 += pole*((e+b)*all_arcs+2*cross*fg)
         p1 += pole*spin*be*f
         d0 -= pole*((e+b)*du+2*cross*dv)
@@ -148,19 +185,38 @@ def determinants(lower_h, upper_h, sector, period=None, *, derivative=False, fou
             x1_prime += pole*e*(spin_prime*even+spin*even_prime)
     if period is None or period//2 > cut:
         l = cut+1
-        decay = rational(Fraction(29,18))
+        # At h=0 both mode energies equal 2π times the spatial radius.
+        decay = arb(4) if upper_h == 0 else rational(Fraction(29,18))
         ratio = (arb(l+1)/l)**4*(-decay).exp()
         assert ratio < 1
         tail = arb(0,(500000000*l**4*(-l*decay).exp()/(1-ratio)).upper())
         p0,p1,d0,x0 = [v+tail for v in (p0,p1,d0,x0)]
         if spectator:
             magnetic_norm += tail
+            magnetic_diagonal += tail
+            mixed_derivative += tail
+            # Factored even slope and magnetic-minus-cross slope (cutoff 42).
+            assert l == 43
+            def shell_tail(coefficient, power, decay):
+                ratio = (arb(l+1)/l)**power*(-decay).exp()
+                assert ratio < 1
+                return coefficient*l**power*(-l*decay).exp()/(1-ratio)
+            even_tail = (shell_tail(2*10**12, 8, decay)
+                         + shell_tail(2*10**12, 9, decay+(2 if upper_h == 0 else rational(Fraction(4,9)))))
+            split_tail = even_tail/(8*l*l)+shell_tail(3*10**7, 6, decay)
+            assert even_tail < rational(Fraction(3,100000))
+            assert split_tail < rational(Fraction(2,10**9))
+            b_minus_cross += arb(0,split_tail.upper())
+            even_split += arb(0,even_tail.upper())
         odd_tail = tail
         if fourth_power:
             ratio = (arb(l+1)/l)**7*(-decay).exp()
             assert ratio < 1
             odd_tail = arb(0,(2*10**12*l**7*(-l*decay).exp()/(1-ratio)).upper())
         d1,x1 = d1+odd_tail,x1+odd_tail
+        if spectator:
+            full_odd_scaled += odd_tail
+            magnetic_odd_scaled += odd_tail
         if derivative:
             d0_prime,d1_prime,x0_prime,x1_prime = [v+tail for v in (d0_prime,d1_prime,x0_prime,x1_prime)]
             if ratio_slope:
@@ -176,7 +232,11 @@ def determinants(lower_h, upper_h, sector, period=None, *, derivative=False, fou
         residual = 12*(d1*(1-ratio)+fitted_mass*(magnetic_norm-p0*ratio))
         mixing_ratio = unscaled_x1/x0
         magnetic_share = magnetic_norm/(p0-p1*mixing_ratio)
-        return residual, magnetic_share, -magnetic_share*mixing_ratio
+        magnetic_first = 12*((magnetic_diagonal*even_split-square(b_minus_cross))/x0
+                             +fitted_mass*hh*(magnetic_odd_scaled-full_odd_scaled*mixed_derivative/x0))
+        first_share = ((mixed_derivative-h*hh*magnetic_odd_scaled*unscaled_x1/p0)
+                       / (x0-p1*unscaled_x1/p0))
+        return residual, magnetic_share, -magnetic_share*mixing_ratio, magnetic_first, first_share
     if fourth_power:
         return d1*x0-d0*x1
     denominator = p1*x1-p0*x0
@@ -223,7 +283,10 @@ def verify():
     print('29 inverse-period cells: N^13 P/4 below -300 or above 380 at N^4 m=-840 or -760')
     # At the first period the full admissible cap has |N^4 m| <= 648.
     def check_spectator(lo, hi, n, mass_band, mixing_bound):
-        residual, share, leakage = determinants(lo,hi,mass_band,n,fourth_power=True,spectator=True)
+        residual, share, leakage, magnetic_first, first_share = determinants(
+            lo,hi,mass_band,n,fourth_power=True,spectator=True)
+        assert -18000 < magnetic_first and magnetic_first < -9000
+        assert rational(Fraction(49,100)) < first_share and first_share < rational(Fraction(51,100))
         assert -2450 < residual and residual < -2130
         assert rational(Fraction(42,100)) < share and share < rational(Fraction(44,100))
         assert abs(leakage) < rational(mixing_bound)
@@ -234,7 +297,10 @@ def verify():
     for lo,hi,n in periods(critical,42):
         for mu in range(-840,-760,10):
             check_spectator(lo,hi,n,(mu,mu+10),Fraction(1,10000))
-    print('162 first-period and 232 later mass cells: magnetic spectator and three-reading minimax bounds')
+    assert Fraction(51,100)+Fraction(18000,36*2125) < Fraction(3,4)
+    limit = determinants(0,0,(-840,-760),fourth_power=True,spectator=True)[3]
+    assert rational(Fraction(-10182542098,10**6)) < limit < rational(Fraction(-10182542097,10**6))
+    print('162 first-period and 232 later mass cells: six-reading minimax bounds and ordered scalar limit')
     slopes = (39,42,45,48,51,54,57,60,63,66,69,72,75,81,87,93,99,108,114,126,
               150,177,201,303,405,813,1629,3261,6525,13053,26109,52221,82941,None)
     for lo,hi,n in periods(slopes,24):

@@ -97,6 +97,78 @@ The source hypotheses still hold eventually, and the three-reading infimum in th
 
 OpenAI Codex, under Li Botao. Input `4c5dc3ca`, Wilson–Majorana B08/E07, [Issue 107][issue]. A separate internal OpenAI Codex reviewer, `transfer_review`, derived the magnetic trace and row relation and checked five finite real-frequency sums in another Clifford frame. A separate 103-bit interval replay covered every later period using four mass intervals per inverse-period cell. Internal reviewer `scoring` independently replayed all 162 first-period cells at 103 bits and checked the complete-channel bounds on the running and intermediate coupling families.
 
+## The exact minimum for all six physical traces
+
+Use the same bare-mass intervals and the same two coefficients in the full, electric and magnetic insertions. Subscripts $1,2$ denote the scalar and temporal-gamma traces. At each admitted period and all sufficiently small $g>0$,
+$$
+\inf_{A,\mathfrak m}\max_{\substack{i\in\{1,2\}\\ X\in\{\chi,\chi^E,\chi^B\}}}|r_{Xi}|
+=\inf_{A,\mathfrak m}\max(|r_1|,|r_E|,|r_B|).
+$$
+The bounds $2125,2450$ above therefore apply to the six-trace optimum in the same $N^8/g^2$ units. At a minimizer, both electric and magnetic scalar errors have magnitude less than three quarters of this optimum.
+
+**Proof.** Choose a three-trace minimizer by the sign prescription above. Its electric and magnetic temporal errors are opposite, including when $\alpha=0$. Write $t$ for the three-trace optimum, $R_{B1}^*$ for the magnetic scalar error at the full two-trace fit, and $\eta$ for the coefficient of the full scalar row when the magnetic scalar coefficient row is expanded in the two full rows. At this minimizer the full temporal error vanishes, so
+$$
+ r_{B1}=R_{B1}^*+\eta r_1,\qquad
+ r_{E1}=-R_{B1}^*+(1-\eta)r_1,\qquad |r_1|\le t .
+$$
+The finite bounds proved below are
+$$
+ -18000<N^9 R_{B1}^*/g^2<-9000,\qquad 49/100<\eta<51/100 .
+$$
+Hence $\max(|r_{B1}|,|r_{E1}|)/t<51/100+18000/(36\cdot2125)<3/4$. The converse inequality between the infima follows by restriction to the three rows.
+
+**Scalar projection.** In the divided units above let $e,b,c$ be the even centered electric diagonal, magnetic diagonal and mixed slopes. Their nonzero modes have the multipliers $-E\,du,-B\,du,-C\,dv$, respectively, times the positive pole weight. Here $du=\alpha(1-u)(1+v)+\beta(1+u)(1-v)$ and $dv=\alpha(1+u)(1-v)+\beta(1-u)(1+v)$ are the two positive arc multipliers of the [pole calculation](ward_all_period_roots.md#finite-pole-determinants), with its energy meanings of $\alpha,\beta$. The corresponding zero modes are $s_m(v_f-v_r)$, $s_m(v_f-v_r)/2$, and zero. Thus $d_0=e+2c+b$, $x_0=e+c$. The magnetic scalar divergence and mixing slopes are $b+c,c$. Let $p_{1B}$ be the magnetic part of the full scalar mass row $p_1$. Eliminating the mixing coefficient gives, in the ordered calculation,
+$$
+\begin{aligned}
+\frac{N^9 R_{B1}^*}{12g^2}
+ &=\frac{b[(e+b-2c)/h^4]-[(b-c)/h^2]^2}{x_0}
+  +(N^4\mathfrak m)h^2
+       \left[\frac{p_{1B}}{h^3}-\frac{p_1}{h^3}\frac{c}{x_0}\right],\\
+\eta&=\frac{c-p_{1B}h^3x_1/p_0}{x_0-p_1h^3x_1/p_0}.
+\end{aligned}
+$$
+Indeed $(b+c)x_0-d_0c=eb-c^2=b(e+b-2c)-(b-c)^2$. The two divided odd mass rows have zero modes $(v_r-v_f)/(2h^3)$ and $(v_f-v_r)/(2h^3)$ for magnetic and full insertions. Their nonzero-mode scalar residues are $x/h^3$ times $B(1-u)(1+v)$ and $(B-E)(1-u)(1+v)$, with the same pole weight. The mean-value theorem for the exponential encloses the divided difference of the zero-mode powers.
+
+**Cancellation and truncation.** Here $Y_i=(1-\cos k_i)/h^2$, $W=\sum_{i\;\mathrm{spatial\ axes}}Y_i$, and the mark numerators $E,B,C$ have likewise been divided by $h^2$. Write $s=h^2$, $S_f=N\sinh E_{\rm f}$ and $S_g=N\sinh\omega$. The Wilson identities give
+$$
+\begin{aligned}
+\frac{EB-C^2}{s^2}
+ &= B\left[
+   \frac{1+sW/2}{S_f^2}
+     \sum_{i<j\;\mathrm{spatial\ axes}}Y_iY_j(Y_i-Y_j)^2
+      +sE(x/h^3)^2\right],\\
+\frac{E+B-2C}{s^2}
+ &=\frac{[(E-B)/s]^2+4(EB-C^2)/s^2}{E+B+2C},\\
+\frac{\alpha-\beta}{s}
+ &=\frac{[s^2(N^4m)^2-W^2-\sum_{i\;\mathrm{spatial\ axes}}Y_i^2]
+                  (\cosh E_{\rm f}+\cosh\omega)}
+          {2(1+m+sW)(\alpha+\beta)} .
+\end{aligned}
+$$
+For the first identity insert $C=BS_g/S_f$, $S_f^2(1-x^2)=\sum_{i\;\mathrm{spatial\ axes}}Y_i(2-sY_i)$, and expand. The last identity uses $\alpha^2-\beta^2=S_f^2-S_g^2$. If the interval for the mark denominator includes zero, use the undivided difference at positive $h$. From $du-dv=2(\alpha-\beta)(v-u)$ and $h(\alpha-\beta)=\sinh(E_{\rm f}-\omega)$, the quotient $(du-dv)/s^2$ is enclosed by multiplying the interval with endpoints $u,v$ by
+$$
+ \frac{2}{3}\left(\frac{\alpha-\beta}{s}\right)^2
+ \frac{\operatorname{arsinh}(h|\alpha-\beta|)}{h|\alpha-\beta|},
+$$
+with quotient one at zero.
+
+On a discarded spatial shell $\ell=\max_i|j_i|\ge43$, $8\ell^2\le W\le60\ell^2$. The original pole estimates give $E\le960\ell^2$, $B\le240\ell^2$, $C\le3960\ell^2$, $|du|\le1216\ell$ and $|x/h^3|\le3125\ell^3$. The summed shell pole weight is at most $3\ell e^{-29\ell/18}$. The last dispersion identity gives $|(\alpha-\beta)/s|<11000\ell^3$, since $2(1+m+sW)(\alpha+\beta)\ge87\ell/10$ and $\cosh E_{\rm f}+\cosh\omega\le13$. The clock quotient is therefore at most $2(11000)^2\ell^6 e^{-4\ell/9}/3$.
+
+For $h\ell\ge1/10$, $(E+B+2C)/s^2\le9120\cdot10^4\ell^6$. For $h\ell<1/10$, each $1-sY_i/2>9/10$ and $E\ge18W/5$. In the factored expression use $|(E-B)/s|\le4W^2$, $B/(E+B+2C)\le1$, $S_f^2\ge16\ell^2/9$ and $\sum_{i<j\;\mathrm{spatial\ axes}}Y_iY_j(Y_i-Y_j)^2\le W^4/2$. Together these give $|E+B-2C|/s^2<5\cdot10^8\ell^6$. The absolute shell bound for $(e+b-2c)/h^4$ is consequently
+$$
+ 2\cdot10^{12}\big(\ell^8 e^{-29\ell/18}+\ell^9 e^{-37\ell/18}\big).
+$$
+For $(b-c)/h^2$ use $1/(8\ell^2)$ times this majorant plus $3\cdot10^7\ell^6 e^{-29\ell/18}$, since $s\le1/(4\ell^2)$. Summing by the first consecutive-term ratio bounds the two omitted tails by $3/10^5$ and $2/10^9$, respectively. The odd rows and undivided slopes obey the original shell majorants.
+
+The [Arb replay](check_ward_all_period_roots.py) checks both strict finite bounds on 162 cells at $N=36$ and 232 cells covering all later critical brackets. At each fixed period, the nonzero full minor and compact convergence of the signed marked rows transfer both bounds uniformly in the stated bare mass. At $h=0$ both pole energies after division by $h$ equal the spatial momentum length, at least $2\pi\ell$. The shell exponent $29/18$ can then be increased to $4$ and the additional $4/9$ to $2$. Dominated convergence of the divided sums and the explicit factors of $h$ in the zero modes and mass term give, uniformly on the critical bracket,
+$$
+ -10182.542098
+ <\lim_{N\to\infty}\lim_{g\downarrow0}\frac{N^9R_{B1}^*}{g^2}
+ <-10182.542097 .
+$$
+
+Wilson–Majorana B08/E07, [issue 107][issue], input 9242e777. Human operator Li Botao, calculation by OpenAI Codex. Internal Codex reviewer scope_review independently checked the two cancellations and shell tails. Internal Codex reviewer transfer_review replayed 152 mass/period cells and independently checked the six-trace minimum. The running-law denominator and the gauge-integrated negative endpoint remain open.
+
 ## Fixed positive physical mass in the ordered compact law
 
 At fixed physical mass $z$ choose the original bare mass $m=e^{z/N}-1$. For each compact interval of real $z$, there is a constant $C$ such that at every sufficiently large admitted period

@@ -11,7 +11,7 @@ from check_ward_thermal_planes import load, read_planes, read_receipt
 from check_winding_origins import difference
 
 
-def ordered_rows(period):
+def complete_planes(period):
     if period == 42:
         direct = field_orbits(42, [(0, 411505, Fraction(303, 10**28)),
                                    (3, 412273, Fraction(34, 10**32))], 8, 6, 'therm')
@@ -48,9 +48,13 @@ def ordered_rows(period):
                 assert r['field_sha256'] == digest
                 samples.append(read_planes(r['ward'], r['origin'], by_time[r['origin']], period=period))
         assert len(samples) == len(by_time) == period
-        fields.append(ordered_skews(samples, defect))
+        fields.append((samples, defect))
     assert len(jobs) == len(archive) == receipts
     return fields
+
+
+def ordered_rows(period):
+    return [ordered_skews(samples, defect) for samples, defect in complete_planes(period)]
 
 
 def ordered_skews(samples, defect):

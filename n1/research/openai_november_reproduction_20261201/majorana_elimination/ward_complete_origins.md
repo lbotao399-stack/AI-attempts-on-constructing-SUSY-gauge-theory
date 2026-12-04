@@ -140,4 +140,29 @@ Within either neighborhood cut on the lattice sum of squared fundamental plaquet
 
 At each intermediate fraction the two component means belong to the widened field boxes. Holding these means fixed for the Bernstein evaluation places their mixture between points of the two widened endpoint boxes, even though the actual second component mean varies with the threshold. The bounds above give opposite signs at the endpoints and the positive denominator floor throughout. Continuity of the six integrals yields the claimed event. The restriction enters both the marked integral and its vacuum, as in the [November source normalization](../qcd/MASS_BRIDGE.md). Removing this event restriction remains the physical B08 question.
 
+## Six-trace fits at the two finite-field numerator zeros
+
+Keep $m=-1/2592$, $\beta=4\log N$, the Wilson-weighted fundamental lifts and the full origin averages of the two-field mixtures above. Their mixture weights run over the entire certified brackets of $h_P$. Use the real ordered entries and the same two real coefficients in all rows. The residual of a row with mass, mixing and supercurrent readings $c_i,\tau_i,s_i$ is $s_i+A\tau_i+\mathfrak m c_i$. The three-row test uses the full scalar and the electric and magnetic temporal-gamma rows. The six-row test uses both traces of all three spectators. Each entry below encloses the minimum maximum absolute residual in the original lattice units multiplied by $10^{12}$.
+
+| Period | Three rows | Six rows | Six rows at $\mathfrak m=0$ |
+|---|---:|---:|---:|
+| $42$ | $[35858,37010]$ | $[44461,44803]$ | $[150861,151201]$ |
+| $48$ | $[71717,72211]$ | $[100404,100693]$ | $[102553,103002]$ |
+
+The six-row optimizer is unique throughout both brackets. At $N=42$ its active rows are the two full traces and the magnetic scalar trace. At $N=48$ they are the full scalar, electric scalar and magnetic temporal-gamma traces. Its fitted mass obeys $28546\le10^5\mathfrak m\le28653$ and $-1308\le10^5\mathfrak m\le-1236$, respectively. At the exact numerator zeros the original two full traces alone admit $\mathfrak m=0$. The additional traces change that calibration even when both coefficients are freely refitted. The [fixed-period weak-coupling result](ordered_electric_holdout.md#the-exact-minimum-for-all-six-physical-traces) has a different set of active constraints.
+
+**Calculation.** Restrict the source column of each ordered plane to the indicated spectator before applying the original sum, spin difference and centered time difference. For any three rows whose two coefficient columns have rank two, take the cyclic minors $q_i=c_j\tau_k-c_k\tau_j$. Their exact optimum is
+$$
+ \frac{|q_1s_1+q_2s_2+q_3s_3|}{|q_1|+|q_2|+|q_3|}.
+$$
+The numerator is invariant under adding either coefficient column to the residuals. The three attainable residuals fill the plane with this signed sum, and the bound is attained by residuals with the signs of the three minors, up to a common sign.
+
+For the six-row test start from $(10^6\mathfrak m,10^6 A)=(285998,-4811)$ at $N=42$ and $(-12720,-281428)$ at $N=48$. In each indicated active triple the cofactor signs agree with the trial residual signs up to one common sign. Its optimum is a positive weighted average of the three signed trial readings. Equating the three signed residuals gives two linear equations for the coefficient corrections. Their determinant interval excludes zero. Substitution shows that each of the other three errors has magnitude strictly below the lower endpoint for the optimum. Strict positivity of the three dual weights forces all three equalities at every minimizer, proving uniqueness.
+
+At zero fitted mass, requiring all errors to be at most $t$ gives six closed intervals for $A$. When each $\tau_i\ne0$ their common intersection exists exactly when all pairs intersect. The exact optimum is therefore
+$$
+ \max_{i<j\;\mathrm{trace\ rows}}\frac{|\tau_i s_j-\tau_j s_i|}{|\tau_i|+|\tau_j|}.
+$$
+A single zero slope instead imposes $t\ge|s_i|$, also recovered by pairing it with any nonzero slope. The [rational replay](check_ward_six_trace_fit.py) checks all fifteen denominators, the field digests and all 180 field–origin records through the original readers. The statements concern the specified mixtures. The unrestricted signed measure still requires its own physical readings. Internal OpenAI Codex reviewer scope_review independently reconstructed both spectator columns from the ordered matrices, checked the unique active triples, and bounded the zero-mass problem by pairwise interval intersection.
+
 Li Botao, human operator. OpenAI Codex calculation. Internal OpenAI Codex reviewer scope_review independently verified the period-36 ordered coefficients and all eight upper endpoints, and reconstructed the 84 period-42 field–origin readings, both zeros, the tangent exclusions and the widened determinant bounds. The reviewer also reconstructed both complete period-48 orbits, the regular zero, its perturbation bounds and its four energy weights.
