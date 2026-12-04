@@ -64,4 +64,31 @@ $$
 $$
 for every thermally admissible point of the widened segment. The unrestricted Wilson law would therefore have to leave this entire neighborhood to have nonpositive numerator at this period and mass.
 
-Li Botao, human operator. OpenAI Codex calculation. Internal OpenAI Codex reviewer scope_review independently verified the period-36 ordered coefficients and all eight upper endpoints, and reconstructed the 84 period-42 field–origin readings, both zeros, the tangent exclusions and the widened determinant bounds.
+## Period 48
+
+Let $h$ be the weight of chain 1 and $1-h$ the weight of chain 0, with bare mass fixed at $-1/2592$. For each field average all 48 source times. The [receipts](ward_complete_origins48.json.xz) include seven complete records from timed-out job 6132045. Job 6132877 supplies its missing origin 46. Each record is checked against its field digest, origin, residuals and outward intervals.
+
+In the basis $(1-h)^2,2h(1-h),h^2$, the three coefficients of $10^{18}P/Z_m^2$ lie in $[-2330,-2322],[-57378,-57355],[425060,425097]$. In the odds $h/(1-h)$ the constant and quadratic coefficients have opposite signs, so there is exactly one positive zero. Evaluation gives
+$$
+22408<10^5 h_P<22415,\qquad
+71611\le10^{18}\widehat\delta(h_P)/Z_m^2\le71683.
+$$
+The denominator has two distinct zeros in $(1851,1912)/10^5$ and $(3154,3215)/10^5$. The four-origin pilot zero in $(89323,89333)/10^5$ violates the negative-spin slope bound at the tangent $x=129/125$.
+
+Widen all six coordinates independently by $10^{-8}$. At $h=19/100$ and $h=13/50$ the widened numerator intervals in the same units are $[-6930,-746]$ and $[1259,9515]$. The three polarized denominator intervals on that segment are $[40745,57939],[60652,79676],[89453,110307]$. Every linear interpolation between these endpoint boxes has a numerator zero with $10^{18}\widehat\delta/Z_m^2\ge40745$.
+
+For each such interpolation the projected six readings have a positive midpoint representation at the same four values of $x=e^E$, namely $1/5,49/50,101/100,50$. For transition energy $E$, the column of its full-source weight is
+$$
+ (x^8,x^{-8},-x^8\sinh E,x^{-8}\sinh E)^{\mathsf T}.
+$$
+Solve against the two spin norms and their centered differences. Cramer's rule on the endpoint boxes gives the following lower bounds on the four weights multiplied by $10^{24}$, in the displayed node order.
+$$
+\begin{array}{c|rrrr}
+h&1/5&49/50&101/100&50\\\hline
+19/100&2410015471&131029887401380098&98800305731173260&195\\
+13/50&48172152582&11795181743960208&293386032091293959&265
+\end{array}
+$$
+Linearity extends positivity through the entire interpolation. The first and last slope columns have nonzero determinant and fit the two mixing readings by the [same-source completion](three_readings_negative_ward_signal.md). The variable at this regular zero is the population weight at fixed bare mass. A zero obtained by varying the bare mass in the unrestricted Wilson law remains open. [Exact replay](check_ward_complete_origins.py)
+
+Li Botao, human operator. OpenAI Codex calculation. Internal OpenAI Codex reviewer scope_review independently verified the period-36 ordered coefficients and all eight upper endpoints, and reconstructed the 84 period-42 field–origin readings, both zeros, the tangent exclusions and the widened determinant bounds. The reviewer also reconstructed both complete period-48 orbits, the regular zero, its perturbation bounds and its four energy weights.

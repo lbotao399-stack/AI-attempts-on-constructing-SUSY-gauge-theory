@@ -1,6 +1,7 @@
 """Reconstruct each temporal origin on two matched finite-cutoff Wilson fields."""
 from fractions import Fraction
 from itertools import product
+from hashlib import sha256
 import json
 import lzma
 from pathlib import Path
@@ -13,6 +14,7 @@ from check_rhmc_ward_first_batches import mean_rows
 from check_rhmc_ward_multiperiod import cross, decimal_bounds
 from check_winding_origins import add, difference
 from check_ward_thermal_weight_floor import spin_data
+from check_ward_thermal_calibration import midpoint_weight_bounds
 
 def load(name):
     return json.loads(lzma.decompress((here/name).read_bytes()))
@@ -36,10 +38,24 @@ def complete(period, chains, shards, cpus, source):
         rest = [h for h in range(period) if h not in initial_origins]
         for shard in range(shards):
             receipt = full[f'b08-{source}03-{period}-{chain}-{shard}']
-            assert receipt['job'] not in jobs and receipt['exit']=='0'
+            assert receipt['job'] not in jobs
             jobs.add(receipt['job'])
             assert receipt['account'].split('|')[1]==str(cpus)
-            values = read_receipt(receipt)
+            if (period,source,chain,shard) == (48,'recover',0,0):
+                assert receipt['job']==6132045 and receipt['exit']=='124'
+                assert receipt['account']=='FAILED|10|5882'
+                assert sha256(receipt['raw'].encode()).hexdigest()==receipt['sha']=='9ef00d6a05d10affa13808fc59f9995456f624036dbcde3d824f5983536e04a7'
+                values=[json.loads(line) for line in receipt['raw'].splitlines()]
+                assert [r['origin'] for r in values] == [1,7,14,20,27,33,40]
+                last=full['b08-last4803-48-0-46']
+                assert last['job'] not in jobs and last['exit']=='0' and last['account'].startswith('COMPLETED|12|')
+                jobs.add(last['job'])
+                final, = read_receipt(last)
+                assert final['origin']==46
+                values.append(final)
+            else:
+                assert receipt['exit']=='0'
+                values = read_receipt(receipt)
             assert [r['origin'] for r in values] == rest[shard::shards]
             for row in values:
                 h = row['origin']
@@ -47,7 +63,7 @@ def complete(period, chains, shards, cpus, source):
                 fields[h]=certified(row['ward'],h,period,-1)
         assert sorted(fields)==list(range(period))
         endpoints.append(center_rows(mean_rows(list(fields.values())),defect))
-    assert len(jobs)==len(full)==shards*len(chains)
+    assert len(jobs)==len(full)==shards*len(chains)+int((period,source)==(48,'recover'))
     return endpoints, initial
 
 
@@ -111,6 +127,50 @@ def check_roots(rows,power,expected,inside,outside,tangent):
           decimal_bounds((min(v[0] for v in denominators),max(v[1] for v in denominators)),10**18))
 
 
+
+def check_period48():
+    fields = [(0,213041,Fraction(574,10**32)), (1,213297,Fraction(13,10**33))]
+    rows, pilot = complete(48,fields,6,10,'recover')
+    scale = 10**18
+    def at(bank, h):
+        row = mix(bank, Fraction(h,100000))
+        return cross([row,row])[0]
+    # The numerator in positive odds has signs (-,-,+), hence a unique positive zero.
+    assert [decimal_bounds(v,scale) for v in coefficients(rows,0)] == [
+        (-2330,-2322),(-57378,-57355),(425060,425097)]
+    assert at(rows,22408)[0][1]<0<at(rows,22415)[0][0]
+    for a,b in ((1851,1912),(3154,3215)):
+        before, after = at(rows,a)[1], at(rows,b)[1]
+        assert (before[0]>0 and after[1]<0) or (before[1]<0 and after[0]>0)
+    left,right = [mix(rows,Fraction(h,100000)) for h in (22408,22415)]
+    denominators = [cross([u,v])[0][1] for u,v in ((left,left),(left,right),(right,right))]
+    assert decimal_bounds((min(v[0] for v in denominators),max(v[1] for v in denominators)),scale)==(71611,71683)
+
+    width = Fraction(1,10**8)
+    widened = [[[(lo-width,hi+width) for lo,hi in channel] for channel in field] for field in rows]
+    left,right = [mix(widened,h) for h in (Fraction(19,100),Fraction(13,50))]
+    pairs = [(left,left),(left,right),(right,right)]
+    assert [decimal_bounds(cross([u,v])[0][0],scale) for u,v in pairs] == [
+        (-6930,-746),(-4152,3067),(1259,9515)]
+    assert [decimal_bounds(cross([u,v])[0][1],scale) for u,v in pairs] == [
+        (40745,57939),(60652,79676),(89453,110307)]
+    support = (Fraction(1,5),Fraction(49,50),Fraction(101,100),Fraction(50))
+    floors = [[a for a,b in midpoint_weight_bounds(box,support,8,10**24)] for box in (left,right)]
+    assert floors == [[2410015471,131029887401380098,98800305731173260,195],
+                      [48172152582,11795181743960208,293386032091293959,265]]
+
+    # The negative-spin tangent is affine in the six readings and in the pilot weight.
+    assert at(pilot,89333)[0][1]<0<at(pilot,89323)[0][0]
+    x = Fraction(129,125)
+    derivative = (x+1/x)/32
+    for h in (89323,89333):
+        box = mix(pilot,Fraction(h,100000))
+        for point in product(*(v for row in box for v in row)):
+            plus,minus,_,dminus = spin_data(point)
+            assert -dminus+derivative*x**-16*plus+((x-1/x)/2-derivative)*minus<0
+    print('48 origins on both fields: regular six-reading zero; four fixed positive energy-node weights',floors)
+
+
 def main():
     rows,initial = complete(42,[(0,411505,Fraction(303,10**28)),(3,412273,Fraction(34,10**32))],8,6,'therm')
     inspect(42,rows)
@@ -136,3 +196,4 @@ if __name__=='__main__':
     if not __debug__:
         raise RuntimeError('Enable certificate assertions')
     main()
+    check_period48()
