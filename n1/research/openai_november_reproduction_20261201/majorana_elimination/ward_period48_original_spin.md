@@ -59,7 +59,21 @@ At origins $0,12,24,36$ on each shorter-chain field the original sea and valence
 
 The last row uses the product of the two empirical single-history means. Equilibrium and signed-vacuum sampling errors for the three chains remain open. [Short-chain receipts](ward_short_trajectories48.json.xz)
 
-Li Botao, human operator. OpenAI Codex, calculations. Internal OpenAI Codex reviewer scope_review independently decoded the complete orbit and checked all endpoint reversals and the separate native archive. Internal OpenAI Codex reviewer transfer_review checked the clover, center and Haar bounds, the gauge-tree reduction and the scope of the signed complement.
+## Short chains at the target coupling
+
+Repeat from the same three parents, with the same seeds, masses and four proposals, using $\beta=4\log48$ in both generation and center integration. The input files and the gauge monomial log agree on all three runs. All twelve proposals were accepted. The target-coupling redistribution floors were $50533,41740,35399$ in units of $1/65536$. At the two antipodal origins $0,24$, including all fundamental lifts with $q=1/100000$, the undivided empirical products give the following enclosures in the field-normalized units used above.
+
+| Field or product measure | $10^{18}P$ | $10^{18}\widehat\delta$ |
+|---|---:|---:|
+| 0 | $[115507,115563]$ | $[189230,189281]$ |
+| 1 | $[-95353,-95310]$ | $[-1076253,-1076166]$ |
+| 3 | $[-545750,-545687]$ | $[-1726744,-1726565]$ |
+| Six distinct ordered pairs | $[48270,48324]$ | $[-843709,-843604]$ |
+| Nine ordered pairs with replacement | $[-26220,-26166]$ | $[-852891,-852786]$ |
+
+The opposite signs in the last two rows come from changing the pair weights on the same data. All fields, origins and midpoint reversals are checked against the raw complex intervals. The [positive-spin certificate](ward_target_spin48.md) treats the reflection-projected data. Equilibrium and the signed gauge average on the full lattice remain open. [Target-coupling receipts](ward_target_trajectories48.json.xz) · [Replay](check_ward_target_trajectories48.py)
+
+Li Botao, human operator. OpenAI Codex, calculations. Internal OpenAI Codex reviewer scope_review independently decoded the complete orbit and checked all endpoint reversals and the separate native archive, and independently verified the target-coupling table. Internal OpenAI Codex reviewer transfer_review checked the clover, center and Haar bounds, the gauge-tree reduction and the scope of the signed complement.
 
 [issue]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/107
 [input]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/f94a4938
