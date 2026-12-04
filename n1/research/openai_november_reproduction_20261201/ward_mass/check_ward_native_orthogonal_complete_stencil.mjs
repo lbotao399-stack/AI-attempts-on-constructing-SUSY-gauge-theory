@@ -1,0 +1,163 @@
+// Standalone Node replay: heavy N36 two-pulse native signed Ward rows.
+const N=36,S=10n**72n,iv=(a,b=a)=>[a,b], cn=(a)=>iv(BigInt(a)*S),unit=iv(-1n,1n);
+const fd=(a,b)=>{if(b<0n)return fd(-a,-b);let q=a/b;if(a%b<0n)q--;return q}, cd=(a,b)=>-fd(-a,b);
+const min=a=>a.reduce((x,y)=>x<y?x:y),max=a=>a.reduce((x,y)=>x>y?x:y);
+const lo=(a,b)=>iv(fd(a*S,b),cd(a*S,b)),add=(a,b)=>iv(a[0]+b[0],a[1]+b[1]),neg=a=>iv(-a[1],-a[0]),sub=(a,b)=>add(a,neg(b));
+const mul=(a,b)=>{let c=a.flatMap(x=>b.map(y=>x*y));return iv(fd(min(c),S),cd(max(c),S))};
+const sc=(a,k)=>{k=BigInt(k);return k>=0n?iv(k*a[0],k*a[1]):iv(k*a[1],k*a[0])};
+const ldiv=(a,k)=>iv(fd(a[0],BigInt(k)),cd(a[1],BigInt(k)));
+const div=(a,b)=>{if(b[0]<=0n)throw Error('nonpositive physical Fourier denominator');let q=a.flatMap(x=>b.map(y=>lo(x,y)));return iv(min(q.map(x=>x[0])),max(q.map(x=>x[1])))};
+function atan(q){let a=cn(0);for(let j=0;j<65;j++)a=add(a,lo((-1n)**BigInt(j),(2n*BigInt(j)+1n)*(BigInt(q)**BigInt(2*j+1))));return add(a,unit)}
+const pi=sub(sc(atan(5),16),sc(atan(239),4));
+function trigSeries(x,odd){let sum=odd?x:cn(1),u=sum,square=neg(mul(x,x));for(let k=1;k<=65;k++){let a=2*k+odd;u=ldiv(mul(u,square),a*(a-1));sum=add(sum,u)}return add(sum,unit)}
+const sg=k=>k<0?-1:1;
+function trig(n,odd){n=((n%(2*N))+2*N)%(2*N);let s=1;if(n>N){n=2*N-n;if(odd)s=-s;}if(n>N/2){n=N-n;if(!odd)s=-s;}return sc(trigSeries(ldiv(sc(pi,n),N),odd),s)}
+const cs=Array.from({length:2*N},(_,i)=>trig(i,0)),sn=Array.from({length:2*N},(_,i)=>trig(i,1));
+const Cs=k=>cs[((k%(2*N))+2*N)%(2*N)],Sn=k=>sn[((k%(2*N))+2*N)%(2*N)];
+
+function isqrt(x){if(x<0n)throw Error("sqrt negative");if(x<2n)return x; let g=1n<<BigInt(Math.ceil(x.toString(2).length/2));for(;;){let h=(g+x/g)/2n;if(h>=g)return g;g=h}}
+function sqrt(a){let l=isqrt(a[0]*S),h=isqrt(a[1]*S);return iv(l,h+1n)}
+const pow=(a,n)=>{let z=cn(1);while(n>0){if(n%2)z=mul(z,a);a=mul(a,a);n=Math.floor(n/2)}return z};
+const zero=()=>cn(0);
+const tset=[-12,-11,-10,-1,0,1,10,11,12,13],xset=[-1,0,1];
+let kern=Object.fromEntries(tset.flatMap(t=>xset.map(x=>[[t,x],Array.from({length:4},zero)])));
+let neutral=Object.fromEntries([11,12,13].map(t=>[t,Array.from({length:5},zero)]));
+const nodes=Array.from({length:19},(_,n)=>[Cs(2*n),Sn(2*n),n===0||n===18?1:2]);
+for(const [c1,s1,w1] of nodes)for(const [c2,s2,w2] of nodes)for(const [c3,s3,w3] of nodes){
+ const s12=mul(s1,s1), st=add(mul(s2,s2),mul(s3,s3)), w=sub(lo(7n,2n),add(add(c1,c2),c3)), ww=add(add(add(mul(w,w),cn(1)),s12),st);
+ const z=sqrt(sub(mul(ww,ww),sc(mul(w,w),4)));
+ const r=div(sc(w,2),add(ww,z));
+ const denominator=mul(z,add(cn(1),pow(r,36)));
+ const H=(t)=> {let n=Math.floor(t/36);let k=t-n*36; return sc(div(sub(pow(r,k),pow(r,36-k)),denominator),n%2?-1:1)};
+ const wt=w1*w2*w3;
+ for(const t of tset){
+  const y=H(t),up=H(t+1),dn=H(t-1);
+  const a=sub(mul(w,y),ldiv(add(up,dn),2)),b=ldiv(sub(dn,up),2),f=mul(s12,y);
+  for(const x of xset){let k=kern[[t,x]];const cos=x===0?cn(1):c1;
+   k[0]=add(k[0],sc(mul(add(a,b),cos),wt));
+   k[1]=add(k[1],sc(mul(sub(a,b),cos),wt));
+   k[2]=add(k[2],sc(f,x*wt)); k[3]=add(k[3],sc(mul(mul(st,y),cos),wt));
+  }
+  if(t>=11){const np=sc(add(cn(1),c1),2), mr=mul(np,st);
+   for(const [i,v] of [mul(sub(a,b),np),mul(add(a,b),mr),mul(sub(a,b),mr),mul(add(a,b),np),mul(y,mr)].entries())neutral[t][i]=add(neutral[t][i],sc(v,wt));
+  }
+ }
+}
+
+// N36 Wilson AP: noncommuting color two-pulse chart with full four clover rows.
+// Double pulse with axes a0=0 and a11=1, or same-axis calibration.
+const site=[[0,0],[0,1],[11,0],[11,1]];
+const inv=(a,b)=>{const [t,x]=a,[s,y]=b; const [gp,gm,g1]=kern[[t-s,x-y]].map(e=>ldiv(e,36**3));return [[gp,g1],[g1,gm]]};
+const dim=24;
+const I=i=>[Math.floor(i/6),Math.floor(i/3)%2,i%3];
+const shifted=lo(-3200n,160801n), h=lo(31920n,160801n);
+const rot=(axis,c,d,v)=>{
+ if(c===axis||d===axis)return zero();
+ if(c===d)return shifted;
+ return sc(h,c===(axis+2)%3?v:-v);
+};
+const sum=(n,f)=>Array.from({length:n},(_,i)=>f(i)).reduce(add,zero());
+const transverse=(a,b)=>{const [t,x]=a,[s,y]=b;return ldiv(kern[[t-s,x-y]][3],36**3);};
+const tv=(axes,mag,i,u,c,j,w,d)=>{
+ const b=j^1;
+ const row=mag?Array.from({length:2},(_,z)=>sc(transverse(i,site[b]),z===1-u?2:0)):inv(i,site[b])[u];
+ return mul(neg(ldiv(sum(2,z=>sc(row[z],z===w?1:j%2?-1:1)),2)),rot(axes[j>>1],c,d,j%2?1:-1));
+};
+
+const cases=[
+ [11,-1,10,0,0,1],[11,1,12,0,0,1],[11,0,11,1,1,1],
+ [12,0,12,0,1,-1],[12,-1,11,1,0,1],
+ [13,-1,12,0,0,-1]
+];
+const kinds=["EE","EB","BE","BB"];
+function solve(axes){
+  const mat=Array.from({length:dim},(_,i)=>Array.from({length:dim},(_,j)=>{
+    const [a,u,c]=I(i),[b,w,d]=I(j);
+    return add(cn(i===j?1:0),tv(axes,0,site[a],u,c,b,w,d));
+  }));
+  const rhs=cases.flatMap(([lag,r,s,L,R,sgn])=>[0,1].map(u=>Array.from({length:dim},(_,i)=>{
+    const [a,w,c]=I(i),v=R?u:1-u;
+    return c===axes[0]?sum(2,y=>R?sc(transverse(site[a],[r,y]),w===1-v?-2:0):sc(inv(site[a],[r,y])[w][v],u?-1:1)):zero();
+  })));
+  let det=cn(1);
+  for(let i=0;i<dim;i++){
+    const pivot=mat[i][i];if(pivot[0]<S/2n)throw Error('unsafe pivot');
+    det=mul(det,pivot);
+    for(let j=i+1;j<dim;j++){
+      const f=div(neg(mat[j][i]),pivot);
+      for(let k=i+1;k<dim;k++)mat[j][k]=add(mat[j][k],mul(f,mat[i][k]));
+      for(let r=0;r<rhs.length;r++)rhs[r][j]=add(rhs[r][j],mul(f,rhs[r][i]));
+    }
+  }
+  for(let k=dim-1;k>=0;k--)for(let r=0;r<rhs.length;r++)rhs[r][k]=div(sub(rhs[r][k],sum(dim-k-1,j=>mul(rhs[r][j+k+1],mat[k][j+k+1]))),mat[k][k]);
+  const fac=ldiv(lo(1600n,160801n),8*36*(36**3));
+  const rows=Object.fromEntries([11,12,13].map(t=>[t,[0,1].map(()=>kinds.map(zero))]));
+  cases.forEach(([lag,r,s,L,R,sgn],i)=>[0,1].forEach(u=>{
+   let free=zero(),sig=u===0?1:-1, nu=neutral[lag];
+   if(axes[0]===axes[1]){
+    free=ldiv(L===R?sc(nu[L?(u===0?1:2):(u===0?0:3)],L?4:1):sc(nu[4],2*sig*(L?1:-1)),36**3);
+   }
+   const v=L?u:1-u;
+   const corr=sc(sum(2,x=>sum(dim,j=>{const [b,w,d]=I(j);return mul(tv(axes,L,[s,x],v,axes[1],b,w,d),rhs[2*i+u][j]);})),L?1:sig);
+   rows[lag][u][2*L+R]=add(rows[lag][u][2*L+R],sc(mul(mul(sub(free,corr),fac),det),sgn));
+  }));
+  const fs=(t,u)=>rows[t][u].reduce(add);
+  const ef=(t,u)=>add(...rows[t][u].slice(0,2));
+  const bf=(t,u)=>add(...rows[t][u].slice(2));
+  const tc=[0,1].map(u=>ldiv(sub(ef(13,u),ef(11,u)),2));
+  const sr=[0,1].map(u=>ldiv(sub(sub(bf(13,u),ef(13,u)),sub(bf(11,u),ef(11,u))),2));
+  const signP=sub(mul(add(...tc),sub(...sr)),mul(sub(...tc),add(...sr)));
+  const center=[fs(12,0),fs(12,1)];
+  const dhat=sub(mul(sub(...center),sub(...tc)),mul(add(...center),add(...tc)));
+  return {det,rows,tc,sr,signP,dhat,center};
+}
+
+const mod=(j,n=36)=>((j%n)+n)%n;
+const mark=(o,mag)=>{
+ o=mod(o);
+ if(o===0||o===11)return mag?[o,1]:null;
+ if(mag)return null;
+ if(o===35||o===10)return [mod(o+1),1];
+ if(o===1||o===12)return [mod(o-1),-1];
+ return null;
+};
+for(const lag of [11,12,13]){
+ let exact=[],desired=cases.filter(x=>x[0]===lag).map(([j,r,s,L,R,k])=>[mod(r),mod(s),L,R,k]);
+ for(let o=0;o<N;o++)for(const L of [0,1])for(const R of [0,1]){
+ const x=mark(o,R),y=mark(o+lag,L);
+ if(x&&y){
+ if(x[0]!==0||y[0]!==11)throw Error("a different pulse order was omitted");
+ exact.push([mod(o),mod(o+lag),L,R,x[1]*y[1]]);
+ }
+ }
+ if(JSON.stringify(exact.sort())!==JSON.stringify(desired.sort()))throw Error("incomplete original clover origin list");
+}
+// Independent complex Clifford words: each gamma bit squares to +1.
+function gm([a,i,s],[b,j,t]){
+ let E=i+j, parity=0;
+ for(let k=0;k<4;k++)if(a&(1<<k))for(let l=0;l<k;l++)if(b&(1<<l))parity^=1;
+ return [a^b,E%2,s*t*(parity?-1:1)*(E%4>=2?-1:1)];
+}
+const g=(k)=>[1<<k,0,1], sigma=(k)=>[0,0,k], imag=(k)=>[0,1,k];
+const eq=(a,b)=>{if(JSON.stringify(a)!==JSON.stringify(b))throw Error("native Clifford sign");};
+const E=gm(g(0),g(1)), Ed=gm(sigma(-1),E);
+for(const k of [2,3]){
+ const L=gm(imag(2),gm(g(1),g(k))), G=gm(imag(-1),g(k));
+ eq(gm(L,G),gm(sigma(2),g(1)));
+ eq(gm(G,L),gm(sigma(-2),g(1)));
+ eq(gm(E,gm(G,L)),gm(sigma(-2),g(0)));
+ eq(gm(gm(L,G),Ed),gm(sigma(2),g(0)));
+}
+const same=solve([0,0]),orth=solve([0,1]);
+const exp=[-21027774045630084253518109630454953n,9578553286329270338567533123235950n,-15085367869661716877869361831651738n,7758463702599902157038983949899146n];
+const oxp=[-15217805653552516344221n,2074392386692517924734n,-474888812930735772771n,258841696235483582693n];
+for(const [sol,xp] of [[same,exp],[orth,oxp]]){
+  const old=[sol.rows[11][0][0],sol.rows[11][0][3],sol.rows[11][1][3],sol.rows[11][1][0]];
+  if(old.some(([l,h],i)=>l>(xp[i]+1n)*10n**24n||h<(xp[i]-1n)*10n**24n))throw Error('lag-11 calibration missing');
+}
+
+for(const [v,w] of [[orth.signP,[-3669942330448281288n,-3669942330448281286n]],[orth.dhat,[4222274373376183256n,4222274373376183258n]],[orth.rows[12][0][1],[1738131344616680775882670226060632524356158577n,1738131344616680775882670226060632524356158579n]],[orth.rows[12][1][2],[-97540816544742052833562118226015082257881827n,-97540816544742052833562118226015082257881825n]]]){
+ if(v[0]!==w[0]||v[1]!==w[1])throw Error("native 72-digit benchmark");
+}
+if(!(orth.signP[1]<0n&&orth.dhat[0]>0n&&same.signP[1]<0n&&same.dhat[0]>0n))throw Error("Ward signs");
+console.log(JSON.stringify({same,orth},(_,v)=>typeof v==="bigint"?v.toString():v));
