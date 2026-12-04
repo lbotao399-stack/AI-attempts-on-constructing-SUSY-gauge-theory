@@ -136,7 +136,69 @@ $$
 $$
 Four midpoint subdivisions give 16 intervals. On each, the Bernstein basis is nonnegative and sums to one. The [rational replay][current-slope] bounds the absolute coefficients on all intervals by $13608/10^9$ for the minus sign and $939/10^9$ for the plus sign. For each compact slope, multiply the absolute value at each clock by the absolute coefficient there and sum. One fiftieth of this sum, plus the certified kernel error times its mark constant, bounds the error of the physical normalized slope around the compact linear combination. Interval endpoint products in the original order $\partial T_1\partial S_2-\partial T_2\partial S_1$ give the displayed strict bound.
 
-Li Botao, human operator. OpenAI Codex, derivation and 448-bit earlier-clock replay. Distinct OpenAI Codex AI reviewer transfer_review checked the original strip argument, derived the half-circle node selection and short-clock compact limit, and supplied the independent 200-bit compact replay. The same reviewer independently verified (4)–(6) and the period-90 enclosure by a 700-bit Pick-matrix calculation. For the nine-clock current test the reviewer checked both signed parities and the physical normalization, and independently bounded each residual polynomial by exact Sturm isolation of its derivative.
+## One earlier clock for all sufficiently large periods
+
+Fix $m=-1/2592$, $t=N/3$, $b=2591/2592$ and the compact zero-momentum gluino energy $M=-\log b$. Take $D$ at $l_0=t-4096$. At $j=t-64$ compare the four physical slopes $\partial T_1,\partial T_2,\partial S_1,\partial S_2$ divided by their common $D$ to the corresponding compact slopes divided by the compact $D$. If eventually each discrepancy is at most one tenth the absolute value of the corresponding compact ratio, then
+$$
+ \limsup_{\substack{N\to\infty,\ 3\mid N\\\mathrm{cubic\ tori}}}
+ \frac{P(t)}{Z_N^2D^2\sinh^2(M)b^{8064}}\le-\frac{653}{40000}.
+$$
+The comparison uses one disjoint centered stencil, ending at $t-63$. It remains open for the prescribed interacting trajectory.
+
+To transport that stencil, write $x=|E_i|$ for the absolute signed transition energy. After division by the early weight $2\cosh[(N/2-l_0)E_i]$, the absolute change of the slope kernel from $j$ to $t$ is at most
+$$
+ \sinh x\,(1-e^{-64x})
+ \left(e^{-4032x}+e^{-(N-t-l_0)x}\right).
+$$
+This follows by subtracting the two forward powers and the two reflected powers separately. Their common denominator $1+e^{-(N-2l_0)x}$ is at least one. Use $\sinh x\le xe^x$, $1-e^{-64x}\le64x$ and $\sup_{x\ge0} x^2e^{-a x}=4/(e^2a^2)$ for $a>0$. Multiplying by the two mark constants gives an upper limit for the discrepancy of normalized slopes at the two clocks of $128/(e^2\,4031^2)$ for $T$ and $416/(e^2\,4031^2)$ for $S$, since $N-t-l_0\to\infty$. The exact inequalities
+$$
+ \sinh(M)b^{4032}=\frac{b^{-1}-b}{2}b^{4032}>\frac1{12500},
+ \qquad e^2>7
+$$
+put these discrepancies below $\sinh(M)b^{4032}/64$ and $\sinh(M)b^{4032}/20$, respectively.
+
+For the compact comparison use the [full finite sum][compact], including its spatial zero mode. At either fixed offset from $t$, multiply the undifferentiated electric and magnetic diagonal sums by $N^4e^{M(t-\mathrm{offset})}$ in the compact $g^2$ units. The two limits are positive. Every nonzero fixed spatial Fourier mode has equal leading electric and magnetic strengths, since each divided by $|k|^2$ tends to $2$. The two photon images have the same weights in the two diagonals. In (11) of the source $a\to-1$, $r\to0$ and the reverse gluino is exponentially suppressed. The centered derivative on either photon arc tends to the multiplier $-\sinh M$. The change of the fixed offset affects neither limiting sum. Dominated convergence follows from the [dispersion and summable majorant][free] $C(1+|n|)e^{-c|n|}$ for nonzero spatial Fourier labels $n$; any fixed shift of the clock preserves a summable bound for all sufficiently large $N$. The compact spatial zero mode in (12) contributes electric and magnetic strengths in the ratio $2:1$, with the same gluino multiplier. Hence the ratio of the two positive limiting diagonal sums belongs to $[1,2]$.
+
+In units of $\sinh(M)b^{4032}D$, the compact $\partial T_1$ and $\partial T_2$ at $t-64$ both tend to minus the electric sum divided by twice the electric sum plus the magnetic sum. The compact $\partial S_1$ tends to the electric minus magnetic sum over that same denominator; $\partial S_2$ has the electric plus magnetic sum there. The resulting limiting intervals are $[-2/5,-1/3]$, $[-2/5,-1/3]$, $[0,1/5]$, $[3/5,2/3]$. The one-tenth tolerance and transport to $t$ therefore bound the upper limit of the normalized determinant by
+$$
+ -\left(\frac3{10}-\frac1{64}\right)
+  \left(\frac{27}{50}-\frac1{20}\right)
+ +\left(\frac{11}{25}+\frac1{64}\right)
+  \left(\frac{11}{50}+\frac1{20}\right)
+ =-\frac{653}{40000}.
+$$
+
+### A sufficient inequality using only diagonal clovers
+
+At the same fixed negative mass and $j=t-64$, the following single scalar comparison suffices. Use the signed-vacuum-normalized temporal-spin Gram $G_\sigma$ of the electric and magnetic clovers. Its time derivative below is the original centered difference. Assume
+$$
+ \liminf_{\substack{N\to\infty,\ 3\mid N\\\mathrm{cubic\ tori}}}
+ \frac{2\min\{\partial(G_{+,BB}-G_{+,EE})(j),\,
+                   \partial(G_{-,EE}-G_{-,BB})(j)\}}
+ {\sinh(M)b^{4032}\displaystyle\sum_{\substack{\sigma=\pm1\\\mathrm{temporal\ spins}}}
+       [3G_{\sigma,EE}(l_0)+2G_{\sigma,BB}(l_0)]}\ge\frac15.          \tag{7}
+$$
+Then
+$$
+ \limsup_{\substack{N\to\infty,\ 3\mid N\\\mathrm{cubic\ tori}}}
+ \frac{P(t)}{Z_N^2D^2\sinh^2(M)b^{8064}}\le-\frac1{10000}.             \tag{8}
+$$
+The compact ordered reference satisfies (7) with lower bound $1/4$. In the compact diagonal limits above, its numerator has twice the magnetic sum as coefficient, and the denominator has three times the electric plus twice the magnetic sum. The electric sum divided by the magnetic sum is at most two. The signed interacting bound (7) is open.
+
+For the proof use the [original two-spin Ward identities][spin]. They give $\partial S_1+2\partial T_1=\partial c_2$, $\partial S_2+2\partial T_2=\partial c_1$ and
+$$
+ 2P/Z_N^2=\partial S_2\,\partial c_2-\partial S_1\,\partial c_1.
+$$
+In each temporal spin the real mixed electric–magnetic terms cancel from the real supercurrent mark $\operatorname{Re}\langle u_i-2e_i,u_i\rangle$. This is the magnetic minus electric diagonal. Thus the numerator in (7) is $\partial S_2-|\partial S_1|$. The early diagonal sum in (7) bounds $D$ from above, since the squared full norm is at most twice the sum of its electric and magnetic squared norms. The preceding shift bound costs at most $1/20$ on each supercurrent slope in units $D\sinh(M)b^{4032}$. At $t$ the lower limit of $\partial S_2-|\partial S_1|$ in these units is at least $1/10$.
+
+In the following inequalities measure all slopes in these same units. The full even-spin slope $-\partial c_2$ is nonnegative with transition weights $2\sinh|E_i|\sinh[(N/2-t)|E_i|]A_i$. Replacing the second hyperbolic sine by the cosine in the odd-spin slope costs $o(1)$: after division by the early thermal weight the excess is bounded by $2x\exp[-(N-t-l_0-1)x]$ at $x=|E_i|$. Hence $|\partial c_1|\le-\partial c_2+o(1)$. Replacing $A_i$ by $A_i+\|e_i\|^2$ in the even weights has upper limit at most $1/[4095e\,\sinh(M)b^{4032}]<9/8$, using $x e^{-4095x}\le1/(4095e)$ and $e>163/60$. Cauchy–Schwarz on the electric–full mixed mark gives
+$$
+ |\partial S_2|
+ \le -\partial c_2+2\sqrt{(-\partial c_2)(9/8+o(1))}+o(1).
+$$
+The same estimates bound $|\partial S_1|$ uniformly. Since $1/500+2\sqrt{(9/8)/500}<1/10$, the lower limit of $-\partial c_2$ is at least $1/500$. In the determinant the upper bound is therefore $-(1/10)(1/500)/2$, proving (8).
+
+Li Botao, human operator. OpenAI Codex, derivation and 448-bit earlier-clock replay. Distinct OpenAI Codex AI reviewer transfer_review checked the original strip argument, derived the half-circle node selection and short-clock compact limit, and supplied the independent 200-bit compact replay. The same reviewer independently verified (4)–(6) and the period-90 enclosure by a 700-bit Pick-matrix calculation. For the nine-clock current test the reviewer checked both signed parities and the physical normalization, and independently bounded each residual polynomial by exact Sturm isolation of its derivative. The reviewer independently verified the fixed-offset compact limits and transport constants, and derived the supercurrent-only reduction and its two diagonal readings.
 
 [input]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/bbd6eed0788afefab3b4a2bd42dc1a7285d3b7ec
 [issue]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/107
@@ -149,3 +211,5 @@ Li Botao, human operator. OpenAI Codex, derivation and 448-bit earlier-clock rep
 [check]: check_ward_clock_strip.py
 
 [current-slope]: check_ward_earlier_current_slopes.py
+
+[spin]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/375d6163f41b28920b69e719b300b5aaa38eb3a5/n1/research/cliff40_20261126/15/b08_center_ward_20261128/physical_period/positive_mass_spin_order.md#original-two-spin-algebra

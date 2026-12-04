@@ -43,6 +43,26 @@ def polynomial_bound(parity):
     return max(abs(b) for row in pieces for b in row)
 
 
+def check_uniform_transport():
+    b = Fraction(2591, 2592)
+    signal = (1/b-b)*b**4032/2
+    assert signal > Fraction(1,12500)
+    assert Fraction(128,7*4031**2) < signal/64
+    assert Fraction(416,7*4031**2) < signal/20
+    assert 1/(4095*Fraction(163,60)*signal) < Fraction(9,8)
+    assert 4*Fraction(9,8)/500 < (Fraction(1,10)-Fraction(1,500))**2
+    assert Fraction(1,5)-2*Fraction(1,20) == Fraction(1,10)
+    for electric in (Fraction(1), Fraction(2)):
+        assert 2/(3*electric+2) >= Fraction(1,4)
+        fraction = electric/(2*electric+1)
+        assert Fraction(1,3) <= fraction <= Fraction(2,5)
+        assert 0 <= 3*fraction-1 <= Fraction(1,5)
+        assert Fraction(3,5) <= 1-fraction <= Fraction(2,3)
+    upper = (-(Fraction(3,10)-Fraction(1,64))*(Fraction(27,50)-Fraction(1,20))
+             +(Fraction(11,25)+Fraction(1,64))*(Fraction(11,50)+Fraction(1,20)))
+    assert upper == -Fraction(653,40000)
+
+
 def replay():
     ctx.prec = 256
     reference = reference_rows(period)
@@ -79,4 +99,5 @@ def replay():
 if __name__ == '__main__':
     if not __debug__:
         raise RuntimeError('Run with assertions enabled')
+    check_uniform_transport()
     replay()
