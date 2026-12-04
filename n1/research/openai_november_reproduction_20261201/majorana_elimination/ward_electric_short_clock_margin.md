@@ -72,6 +72,21 @@ $$
 $$
 This supplies a nonzero magnitude even when the two central spin matrices agree on the full source. Applying it to a candidate mass still requires the original mixing readings and bounds for the separated electric norms.
 
+## Two measured earlier clocks
+
+Retain the individual diagonal norms instead of replacing them by endpoint maxima. The two Cauchy bounds under the sum give
+$$
+ -\partial p_+-\partial p_-\ge \frac{b^2}{2}
+ \sum_{\substack{0\le j<k\\\text{sampled shifts}}}\frac1{G_{+,EE}(t-2j-1)},\qquad
+ -\partial p_+-\partial p_-\ge 2(\partial p_+)^2
+ \sum_{\substack{0\le j<k\\\text{sampled shifts}}}\frac1{p_+(t-2j-1)} .
+$$
+The same sign proof uses these reciprocal sums in place of $k/H_{EE}$ and $k/H_{ww}$. At $N=36$, $m=-1/2592$, the [32 four-origin records](ward_earlier_planes36.json.xz) contain $9216$ complex ordered enclosures. At every origin the real and imaginary intervals overlap the prior solve on all three common clocks. Take chains $1,4,6$ with probabilities $8/24,11/24,5/24$ and their Wilson-weighted fundamental lifts. All five forward electric and full diagonals are positive. The endpoint-max criterion fails at every admissible $k=1,2,3,4,5$. At $k=2$, widening each mixing reading and each of the four forward norms at $t-1,t-3$ by $10^{-8}$ gives $\eta\le879/1000$ and $10^{18}P/Z_m^2\le-1356000$ for every compatible thermal law. [Exact replay](check_ward_earlier_planes.py)
+
+These six-coordinate neighborhoods admit finite positive matrix measures. At $t-1$, assign both diagonal weights in the $(w,e)$ basis the value $10^{-7}$ at $q=8,16$. Subtract their contributions from the two diagonal readings at $t-1,t-3$. For each diagonal the ratio of the remaining earlier reading to the remaining later reading lies strictly between $1$ and $9$. Thus positive weights at $q=1,1/3$ fit the two readings, since $q^{-2}=1,9$. Give these two nodes zero mixed weight. At the tail nodes solve the two mixing equations in the [one-clock calculation](ward_one_clock_sharp_sign.md). Each mixed weight has absolute value below the assigned diagonal. This proves simultaneous feasibility of all six inputs.
+
+The complete fixed-field mixture itself gives $-715337\le10^{18}P/Z_m^2\le-714451$ from the ordered reconstruction. Its reverse electric reading at $t-1$ is at most $-196719/10^{12}$ and its reverse full reading is at most $-331490/10^{12}$. The forward full readings at $t-1,t-3,t-5$ also violate log-convexity. The reduced box tests a physical implication even though appending these measured quantities makes it inconsistent. Across the whole mass interval the [sharp four-reading criterion](ward_one_clock_sharp_sign.md) uses only $t-1$.
+
 ## A case with opposite derivative coefficients
 
 For any $n\ge4$ use the two forward atoms at $q=2,4$ with real current vectors $(-1,2)^{\mathsf T}$ and $(1,0)^{\mathsf T}$. Give the corresponding outer products weights $1$ and $r=2(2^n+1)/(5(4^n+1))$. The full-source projection is one for both vectors. The original mixing currents then give

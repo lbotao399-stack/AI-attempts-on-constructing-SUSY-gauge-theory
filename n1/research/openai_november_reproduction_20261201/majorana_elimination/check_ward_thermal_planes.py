@@ -37,7 +37,13 @@ def read_planes(field, origin, ref=None, mass=Fraction(-1,2592), period=36):
     if ref is not None:
         assert all(intersects(first,second) for line,other in zip(direct,ref,strict=True)
                    for first,second in zip(line,other,strict=True))
-    solves, planes = [],{}
+    planes = certified_planes(field, mass, (-1, 0, 1))
+    readings(planes, direct)
+    return {key: value[0] for key, value in planes.items()}
+
+
+def certified_planes(field, mass, shifts):
+    solves, planes = [], {}
     for line in field.splitlines():
         tag,*v = line.split()
         if tag=='plane_solve':
@@ -51,9 +57,8 @@ def read_planes(field, origin, ref=None, mass=Fraction(-1,2592), period=36):
             key = int(lag),int(spin),sink,source
             assert key not in planes
             planes[key]=box(v[5:7]),box(v[7:9])
-    assert solves==list(range(4)) and set(planes)==set(product((-1,0,1),(-1,1),'EB','EB'))
-    readings(planes,direct)
-    return {key:value[0] for key,value in planes.items()}
+    assert solves == list(range(4)) and set(planes) == set(product(shifts, (-1, 1), 'EB', 'EB'))
+    return planes
 
 
 def field_means(complete=False):

@@ -75,6 +75,8 @@ $$
 $$
 The scalar bound from the full source alone is $(3/2) f(7/8)>0$. The two separate current matrices determine the negative sign in this example.
 
+The [sharp one-clock threshold](ward_one_clock_sharp_sign.md) uses the two mixing readings and only the earlier electric and full-source norms. It gives an independent calibration across the whole mass cap.
+
 ## A bound in physical units from the measured matrices
 
 If $b=-(\tau_1+\tau_2)>0$ and $c=(\tau_1-\tau_2)/b>0$, then

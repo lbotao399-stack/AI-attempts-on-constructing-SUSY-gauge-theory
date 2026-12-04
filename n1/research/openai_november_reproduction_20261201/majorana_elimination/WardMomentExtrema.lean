@@ -79,4 +79,35 @@ theorem clock_pairs_le (q : ℝ) (hq : 0 ≤ q) (k n : ℕ) (hk : 2*k ≤ n) :
 #print axioms clock_pairs
 #print axioms clock_pairs_le
 
+/-- A unit-interval bound with the finite geometric sum kept at its endpoint. -/
+theorem one_clock_geometric (r : ℕ) {x : ℝ} (hx : 0 ≤ x) (hx1 : x ≤ 1) :
+    ((r : ℝ) + 1) * (1-x) * x^r ≤ 1 - x^(r+1) := by
+  induction r with
+  | zero => simp
+  | succ r ih =>
+    have h1 := mul_le_mul_of_nonneg_left ih hx
+    have h2 := mul_le_mul_of_nonneg_left (pow_le_one₀ hx hx1 : x^(r+1) ≤ 1) (sub_nonneg.mpr hx1)
+    rw [Nat.cast_succ]
+    simp only [pow_succ] at h1 h2 ⊢
+    nlinarith only [h1, h2]
+
+/-- A certificate on the unit interval extends to every finite-energy node. -/
+theorem one_clock_support (r : ℕ) {x c e : ℝ} (hx : 0 ≤ x)
+    (he : 0 ≤ e) (hce : c + e ≤ 1)
+    (unit : ∀ y : ℝ, 0 ≤ y → y ≤ 1 → (1-y)*(y^r-c) ≤ e*(2-y)) :
+    (x^(r+1)-c)*(1-x) + (c+e)*(1-x)^2 ≤ e := by
+  have bound : (1-x)*(x^r-c) ≤ e*(2-x) := by
+    by_cases h : x ≤ 1
+    · exact unit x hx h
+    · have h1 : 1 ≤ x := le_of_lt (lt_of_not_ge h)
+      have h2 := mul_nonneg (sub_nonneg.mpr h1) (sub_nonneg.mpr (one_le_pow₀ h1 : 1 ≤ x^r))
+      have h3 := mul_nonneg (sub_nonneg.mpr h1) (sub_nonneg.mpr hce)
+      nlinarith only [h2, h3, he]
+  have h := mul_le_mul_of_nonneg_left bound hx
+  rw [pow_succ]
+  nlinarith only [h]
+
+#print axioms one_clock_geometric
+#print axioms one_clock_support
+
 end WilsonMajorana.ThermalMoments
