@@ -1,0 +1,23 @@
+// Original two-hole cut-supported AP signed cap; exact rational comparisons.
+const gcd=(a,b)=>{a=a<0n?-a:a;for(;b;){const r=a%b;a=b;b=r}return a};
+const Q=(a,b=1)=>{a=BigInt(a);b=BigInt(b);let g=gcd(a,b);return [a/g,b/g]};
+const add=(a,b)=>Q(a[0]*b[1]+b[0]*a[1],a[1]*b[1]), sub=(a,b)=>add(a,[-b[0],b[1]]),mul=(a,b)=>Q(a[0]*b[0],a[1]*b[1]),div=(a,b)=>Q(a[0]*b[1],a[1]*b[0]),pow=(a,n)=>Q(a[0]**BigInt(n),a[1]**BigInt(n)), lt=(a,b)=>a[0]*b[1]<b[0]*a[1];
+const ck=(p,m)=>{if(!p)throw Error(m)};
+const one=Q(1), half=Q(1,2), b=Q(40,401), d=Q(179,1000), g=sub(half,mul(Q(2),b)), x=Q(249,250);
+ck(lt(mul(Q(4),sub(one,pow(x,2))),pow(d,2)),"active link");
+ck(lt(div(d,g),Q(3,5)),"paired orientation");
+ck(lt(div(mul(Q(2),b),g),Q(2,3)),"hole orientation");
+const p=k=>Q(1,2n**BigInt(k)), K=k=>div(mul(Q(2),add(p(k),p(38-k))),sub(one,p(38)));
+const B=mul(add(pow(K(14),2),pow(K(13),2)),add(pow(K(12),2),pow(K(13),2)));
+const v=mul(Q(251,100),pow(K(13),2));
+ck(lt(B,pow(v,2)),"two endpoints");
+const error=mul(div(mul(pow(b,2),d),mul(Q(36**3),sub(one,div(d,g)))),v);
+ck(lt(error,Q(15,10n**15n)),"reader perturbation");
+const f=sub(one,x), Wexp=mul(Q(15),add(mul(Q(2),add(mul(Q(5),f),mul(b,Q(179,2000)))),mul(Q(4),f)));
+ck(lt(Wexp,Q(4,3)),"W>1/4 by log 4>4/3");
+const T=Q(2,25), haar=mul(mul(Q(7,11),div(pow(T,3),Q(3))),pow(sub(one,div(pow(T,2),Q(6))),2));
+ck(lt(Q(1,10000),haar),"two cap measure");
+const pref=mul(mul(mul(half,Q(1,4)),pow(haar,2)),mul(mul(Q(93,100),pow(Q(1,3),6)),pow(Q(2,5),12)));
+const margins=[Q(13213,10n**17n),Q(22539,10n**17n)].map(r=>mul(pref,sub(r,error)));
+ck(lt(Q(3,10n**30n),margins[0])&&lt(Q(5,10n**30n),margins[1]),"native signed margins");
+const num=a=>Number(a[0])/Number(a[1]); console.log({error:num(error),Wexp:num(Wexp),haar:num(haar),margins:margins.map(num)});
