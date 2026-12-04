@@ -34,3 +34,12 @@ A deterministic finite-\(\kappa\) enclosure is
 For the first remainder, the Taylor error in \(z(1-y)\) is at most \(\|z''\|_\infty y^2/2\); its covariance with \(x\) is bounded by \(\|z''\|_\infty(\mathbb E y^3+\mathbb E y^2\mathbb E y)/2\). For the second, use \(|(2y-y^2)b(1-y)-2yb(1)|\le (|b(1)|+2\|b'\|_\infty)y^2\). Thus the generic transverse response is order \(\kappa^{-1}\), whereas the staple-aligned term is order \(\kappa^{-2}\) at fixed coefficient bounds. For variation of a **common staple multiplier**, the incident-plaquette transverse coefficients cancel exactly because their weighted sum is by definition the staple axis. Spatially differential plaquette coefficients need not enjoy that cancellation. Treating all plaquettes as radial would remove the leading term. The covariance with \(1-F\) carries the opposite sign. For example, take both \(p\) and \(F\) to be one transverse coordinate: \(z=0\) identically, but the exact covariance is \(\mathbb E(1-x^2)/3\), strictly positive and of order \(\kappa^{-1}\). No estimate of the zonal cofactor can see this term.
 
 Any use in a cutoff-uniform Ward shell proof still needs native coefficient norms and conditional exterior covariance at the signed determinant scale. Where the staple vanishes use the exact Haar projection, not this large-\(\kappa\) bound. The adjacent polynomial replay verifies 8,196 exact angular-projection identities; it does not evaluate the physical coefficient norms.
+
+## Evaluate both leading tangents with the existing circle extractor
+
+At a fixed exterior take any orthonormal tangent triple \(e_i\) at the staple pole \(n\), and set \(p_i(\theta)=p(n\cos\theta+e_i\sin\theta)\). For the degree-26 native row family, each is a trigonometric polynomial of that degree. The existing [one-link circle extractor](WARD_NATIVE_ONE_LINK_CIRCLE_EXTRACTION.md) therefore gives exact \(p_i'(0)=\sum_k ik\widehat p_{i,k}\) and \(p_i''(0)=-\sum_k k^2\widehat p_{i,k}\), including at zeros. Intrinsic differentiation gives
+\[
+ z'(1)=-\tfrac13\sum_i p_i''(0),\qquad
+ b(1)=\tfrac13\sum_i(a_\perp\cdot e_i)p_i'(0).
+\]
+Thus both principal coefficients require at most 157 distinct cofactor evaluations (53 per circle with a shared pole), not a three-dimensional sphere quadrature. Exact interval evaluation is needed at general exterior links. This shortcuts leading coefficients only; rigorous finite-\(\kappa\) remainders require bounds on the other projected jets.
