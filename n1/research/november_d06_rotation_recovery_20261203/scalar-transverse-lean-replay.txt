@@ -1,0 +1,6 @@
+'score_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'plaquette_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'primitive_quarter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'poisson_mode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'covariance_telescoping' depends on axioms: [propext, Classical.choice, Quot.sound]
+'transverse_pairing' depends on axioms: [propext, Classical.choice, Quot.sound]

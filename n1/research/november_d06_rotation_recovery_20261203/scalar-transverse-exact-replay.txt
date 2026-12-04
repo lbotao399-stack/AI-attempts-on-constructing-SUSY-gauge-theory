@@ -1,0 +1,1 @@
+PASS 2401 6561 2401 quaternion Gauss/Casimir, trace primitive, score split checks

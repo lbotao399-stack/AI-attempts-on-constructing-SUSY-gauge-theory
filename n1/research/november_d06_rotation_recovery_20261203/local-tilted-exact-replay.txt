@@ -1,0 +1,1 @@
+PASS transverse=8 syzygy=32 loopCorrection=384 improvedHessian=800 covarianceCancellation=800
