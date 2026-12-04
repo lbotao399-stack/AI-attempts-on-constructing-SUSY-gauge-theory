@@ -83,3 +83,18 @@ Hence for every real $q$ the original $q^2U(j)-2qU(j+1)+U(j+2)$ is nonnegative. 
 | 15 | $7/24$ | 63 |
 
 After collecting clock coefficients, their absolute sum is $199721/576$. Divide by this number. The largest empirical upper endpoint over all 36 pairs occurs on $(5,6)$ and is strictly below $-16715/10^{18}$. A convex combination satisfies the same upper bound. Consequently every such mixture differs from the physical $U$ by more than $16715/10^{18}$ at some clock in this interval. This is a deterministic bound for the saved field panel. The replay includes the covariant-solve and fundamental-lift errors. Internal OpenAI Codex reviewer `scope_review` calculated the pair weights and the separating inequality and checked the full source, normalization and field hashes. [Rational interval replay][check]
+
+### Matched sea and valence endpoints after 14 updates
+
+For each of the eight parents use the [matched runs](ward_origin_poles.md) at bare masses $-1/2592$ and $1/2592$. The update seed is shared across masses for each parent. At either mass, 110 of the 112 proposals were accepted. Use all 36 source origins per descendant, both temporal spins and all four ordered clover pairs. The full-orbit equal-weight representative readings in units of $10^{-18}$ are
+
+| Mass | Histories | $W(11)$ | $W(12)$ | $W(13)$ |
+|---|---|---:|---:|---:|
+| $-1/2592$ | 56 distinct | $[-225896020,-225890697]$ | $[-42685161,-42682546]$ | $[-8372577,-8371198]$ |
+| $-1/2592$ | 64 with replacement | $[-266086759,-266081430]$ | $[-50223502,-50220885]$ | $[-10158115,-10156736]$ |
+| $1/2592$ | 56 distinct | $[-223145918,-223140921]$ | $[-42137663,-42135211]$ | $[-8257929,-8256637]$ |
+| $1/2592$ | 64 with replacement | $[-262852970,-262847966]$ | $[-49583780,-49581325]$ | $[-10020017,-10018724]$ |
+
+Enlarging every real ordered entry independently by $95843/10^{12}$ on each side preserves all twelve negative signs. This gives a sufficient tolerance for a future comparison of these particular fundamental representatives with their Wilson-weighted lifts. The actual lift correction on these descendants and the error of sampling the signed vacuum are open.
+
+The [compressed records](ward_matched_full_clocks36.json.xz) retain the five required lags, both solver checks, direct Ward rows and whole-return hashes. The [replay](check_ward_matched_full_clocks.py) matches all 16 field headers to the preceding packet, checks the overlap with the 128 previously archived solves, and reconstructs all 576 source-origin readings. Its optional `--receipts` argument compares the compact packet with the full Slurm return files and their compressed and uncompressed digests. Internal OpenAI Codex reviewer `scope_review` independently read the full returns and derived the stated perturbation tolerance.

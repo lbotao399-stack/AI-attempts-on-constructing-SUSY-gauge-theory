@@ -55,6 +55,14 @@ The derivative is $\log[\alpha^2/(1-\alpha^2)]$, with its unique zero at $1/\sqr
 
 On the [strict subpole strip][pair], $D$ grows at most polynomially in $N$ and the band lower bound (9) there gives $\liminf t^{-1}\log W(t)\ge0$. Hence (2) also holds with $W(t)$ in the denominator on this strip. At the fixed negative mass $m=-1/2592$, (1) still holds in its stated units. A sign determination needs a certified bound on the signed combination of neighboring readings relative to that error.
 
+There is a full-cap sufficient test for a lower rate of $W(t)/D^2$ using two earlier clocks. Let $U(j)=W(j)/(N/2-j)$ before the midpoint. Each positive gap contributes a positive multiple of $\tfrac12\int_{-v}^v e^{(N/2-j)y}\,dy$. Hölder's inequality makes $\log U(j)$ convex. For separated clocks $j<j+d\le t$ with $d>0$, extrapolating its chord gives
+$$
+ \frac{W(t)}{D^2}\ge
+ \frac{N/2-t}{N/2-j}\frac{W(j)}{D^2}
+ \left(\frac{U(j+d)}{U(j)}\right)^{(t-j)/d}.
+$$
+In particular at fixed $j,d$, if $t^{-1}\log[W(j)/D^2]\to0$ and $\liminf U(j+d)/U(j)>(1+\sqrt2)^{-2d}$, (1) has a strictly negative upper error rate in $W(t)$ units. These two physical short-clock estimates at the fixed negative endpoint have yet to be established.
+
 ## Optimal use of finitely many neighboring readings
 
 For a fixed positive integer $k$ take all required $t\pm2k$ cuts disjoint, including the extra stencil shifts on the row in question. Under the physical probability at $t$ use the real square-integrable functions $\cosh(rv)$ for $1\le r\le k$. Set $b_r$ to their means, $c_r$ to their means after multiplication by $F$, and $G_{rs}$ to their Gram matrix. The thermal image cancels upon symmetrizing:

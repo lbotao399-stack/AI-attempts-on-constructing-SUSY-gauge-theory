@@ -3,8 +3,11 @@ from fractions import Fraction as F
 from hashlib import sha256
 from itertools import product
 from math import ceil, comb, floor
+from pathlib import Path
+import sys
 from sympy import Matrix, Poly, oo, symbols
 
+sys.path.insert(0,str(Path(__file__).resolve().parent))
 from check_ward_earlier_orbits import complete
 from check_ward_earlier_planes import clock_samples
 from check_ward_thermal_planes import load, read_receipt, certified_planes
@@ -109,32 +112,42 @@ def stencil_floor(fields, spin, group, tests):
     return floor(1/norm)
 
 
-def physical_wronskians(fields):
-    """Two independent full-spin factors with or without repeated field indices."""
-    # The lift error in price_enclosures applies to each of the four ordered marks.
-    lift = F(4,10**17)
-    q = F(1,30000)
-    tail = 6*36**4*q**6 / (80*(1-q))
-    assert 4*36*105*max(F(103,10**27), F(41,10**26), tail/(1-tail)) < lift/4
+def ordered_wronskians(fields, clocks, plane_error):
+    """One normalized full-spin factor per history, in the period-36 convention."""
     full = {}
     for i, field in enumerate(fields):
-        for lag, spin in product(range(6,19), (-1,1)):
+        for lag, spin in product(range(min(clocks)-1,max(clocks)+2), (-1,1)):
             marks = [field[lag-12,spin,x,y] for x,y in product('EB',repeat=2)]
-            full[i,lag,spin] = (sum(a for a,b in marks)-lift, sum(b for a,b in marks)+lift)
+            full[i,lag,spin] = (sum(a for a,b in marks)-4*plane_error,
+                                sum(b for a,b in marks)+4*plane_error)
     ordered = {}
-    for i,k,lag in product(range(len(fields)), range(len(fields)), range(7,18)):
+    for i,k,lag in product(range(len(fields)), range(len(fields)), clocks):
         terms = []
         for spin in (-1,1):
             slope = half(difference(full[k,lag+1,-spin], full[k,lag-1,-spin]))
             terms.append(times(full[i,lag,spin], slope))
         lo, hi = add(*terms)
         ordered[i,k,lag] = -2*hi, -2*lo
+    return ordered
+
+
+def three_clock_boxes(ordered, field_count, distinct):
+    boxes = []
+    for lag in (11,12,13):
+        lo, hi = mean([ordered[i,k,lag] for i,k in product(range(field_count), repeat=2)
+                       if not distinct or i != k])
+        boxes.append((floor(lo*10**18), ceil(hi*10**18)))
+    return boxes
+
+
+def physical_wronskians(fields):
+    q = F(1,30000)
+    tail = 6*36**4*q**6 / (80*(1-q))
+    lift = F(1,10**17)
+    assert 4*36*105*max(F(103,10**27), F(41,10**26), tail/(1-tail)) < lift
+    ordered = ordered_wronskians(fields, range(7,18), lift)
     for distinct in (True, False):
-        boxes = []
-        for lag in (11,12,13):
-            lo, hi = mean([ordered[i,k,lag] for i,k in product(range(len(fields)), repeat=2)
-                           if not distinct or i != k])
-            boxes.append((floor(lo*10**18), ceil(hi*10**18)))
+        boxes = three_clock_boxes(ordered, len(fields), distinct)
         expected = ([(-203526850,-203521470),(-41836707,-41834019),(-8969983,-8968550)]
                     if distinct else
                     [(-243484582,-243479195),(-49964451,-49961759),(-11042686,-11041251)])
