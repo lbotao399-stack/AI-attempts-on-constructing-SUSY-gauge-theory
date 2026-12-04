@@ -1,0 +1,15 @@
+# Joint contour jet enclosure with the actual polynomial degree
+
+Take the original common-mass signed reader \(f(w)=F(bw)=\sum_{j=0}^D a_j w^j\) from the same positive reference, with a validated disk modulus cap \(M\). A degree bound \(D\) must be for the complete reader, including any explicit mass-dependent slots and both independent factors. From normalized circle Parseval, \(\sum|a_j|^2\le M^2\). Use \(n\) equally spaced complex masses at radius \(0<\rho<1\), put \(t=\rho^n\), and form the alias \(c_k=\rho^{-k} n^{-1}\sum_{\nu} f(\rho e^{2\pi i\nu/n})e^{-2\pi i\nu k/n}\). Its exact relation is \(c_k=\sum_{\ell=0}^{L_k}t^\ell a_{k+n\ell}\), where \(L_k=\lfloor(D-k)/n\rfloor\). Explicitly known missing powers can be deleted before forming this residue class. Values and derivatives of different masses must still correspond to the physical common sea-and-valence polynomial.
+
+For each residue with free zeroth coefficient, set \(S_k=\sum_{\ell=0}^{L_k}t^{2\ell}\). The exact projection of the data-constrained Hardy norm ball onto the first coefficients is
+\[
+ \sum_{k:S_k>1}\frac{\lvert a_k-c_k/S_k\rvert^2}{1-1/S_k}
+ \le M^2-\sum_k |c_k|^2/S_k,\qquad
+ a_k=c_k\text{ where }S_k=1 .
+\]
+Empty classes are zero. Indeed the least-norm coefficient vector in a class is \((c_k/S_k)(1,t,\ldots,t^{L_k})\). The squared norm consumed is \(|c_k|^2/S_k\); the first-coordinate functional on the orthogonal complement has squared norm \(1-1/S_k\). Orthogonality across residue classes gives necessity and sufficiency, attained in each class by a multiple of the projected first unit basis vector. This is sharp under the Hardy norm condition, a conservative outer bound for the stronger physical disk supremum. The infinite-degree formula follows from \(S_k=(1-t^2)^{-1}\); finite degrees provide exact constraints whenever a class has no aliases. The same proof works with remaining residue powers after parity or exact algebraic selection rules. Do not delete merely small measured powers.
+
+With a certified joint alias error \(\|c-\widehat c\|_2\le E\), bound the norm consumed below by \(\max(0,\|\operatorname{diag}(S_k^{-1/2})\widehat c\|_2-\max_k S_k^{-1/2}E)^2\). The center uncertainty is the image of the same input alias error by \(\operatorname{diag}(S_k^{-1})\), while the analytic residual is the diagonal ellipsoid above with the remaining norm budget. Their Minkowski sum is a safe directed outer bound. Better measured node-wise radii can be propagated through the known discrete linear transform directly. For an impossibility check a certified negative remaining budget refutes the proposed data/cap combination, not the physical sign. Original complex paths can reuse the same positive-reference integrator and conjugation when the physical coefficients are real; no new complex gauge measure is introduced.
+
+This is a method for the light common-mass Schur jet; the complete complex evaluator still has to furnish genuine original row data. No heavy sign, new integrated result or score credit follows.
