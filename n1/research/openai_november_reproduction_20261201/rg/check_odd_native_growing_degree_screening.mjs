@@ -1,0 +1,5 @@
+function pf(A){if(!A.length)return 1n;let p=0n;for(let j=1;j<A.length;j++){let ids=Array.from({length:A.length},(_,i)=>i).filter(i=>i!==0&&i!==j);p+=(j%2?1n:-1n)*A[0][j]*pf(ids.map(i=>ids.map(k=>A[i][k])))}return p}
+function cof(A,i,j){let ids=Array.from({length:A.length},(_,k)=>k).filter(k=>k!==i&&k!==j);return ((i+j)%2?1n:-1n)*pf(ids.map(i=>ids.map(k=>A[i][k])))}
+let seed=481, ncheck=0; const rnd=()=>BigInt((seed=(Math.imul(seed,1664525)+1013904223)>>>0)%13)-6n;
+for(let trial=0;trial<384;trial++){const a=1+2*(trial%3),b=1+2*((trial>>3)%3),n=a+b;let base=Array.from({length:n},()=>Array(n).fill(0n));for(let i=0;i<n;i++)for(let j=i+1;j<n;j++)base[j][i]=-(base[i][j]=rnd());const build=(x,k=-1,l=-1)=>base.map((r,i)=>r.map((v,j)=> (i<a)!==(j<a)?(i===k&&j===l?x*v+1n:i===l&&j===k?x*v-1n:x*v):v));if(pf(build(0n))!==0n)throw Error('parity');ncheck++;for(let i=0;i<a;i++)for(let j=a;j<n;j++){let x=2n,A=build(x);if(pf(build(x,i,j))-pf(A)!==cof(A,i,j))throw Error('derivative');ncheck++}}
+console.log(`${ncheck} exact parity/cofactor checks passed`);
