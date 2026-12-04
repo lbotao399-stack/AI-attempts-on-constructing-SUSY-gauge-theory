@@ -9,11 +9,7 @@ from check_rhmc_ward_first_batches import mean
 from check_ward_matched_large_clocks import certified_planes, decimal_bounds, determinant, packet_pins
 from check_ward_matched_parent_orbit import pinned
 from check_ward_parent_and_chains48 import lift_defect, raw_rows
-from check_ward_target_trajectories48 import target_rows
-
-
-def linear_form(terms):
-    return tuple(sum(c*box[end if c >= 0 else 1-end] for c, box in terms) for end in (0,1))
+from check_ward_target_trajectories48 import linear_form, target_rows
 
 
 def three_forms(field):
