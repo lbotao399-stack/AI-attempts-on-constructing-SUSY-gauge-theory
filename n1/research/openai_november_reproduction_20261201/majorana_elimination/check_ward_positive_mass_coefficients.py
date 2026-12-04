@@ -56,9 +56,69 @@ def check():
         else:
             assert complex_value <= value
 
+    # Enumerate the conditional law using only the current reference matrix.
+    b = sp.Integer(2)
+
+    def distribution(skew, slots, undecided):
+        if not undecided:
+            return {frozenset(): sp.Integer(1)}
+        plane, *tail = undecided
+        first = 2 * slots.index(plane)
+        second = first + 1
+        probability = sp.cancel(b * skew.inv()[second, first])
+        assert 0 <= probability <= 1
+        law = {}
+        if probability:
+            kept = [j for j in range(skew.rows) if j not in (first, second)]
+            remaining = [label for label in slots if label != plane]
+            for subset, weight in distribution(skew.extract(kept, kept), remaining, tail).items():
+                law[subset | {plane}] = probability * weight
+        if probability < 1:
+            absent = skew.copy()
+            absent[first, second] -= b
+            absent[second, first] += b
+            for subset, weight in distribution(absent, slots, tail).items():
+                law[subset] = (1 - probability) * weight
+        return law
+
+    donor = precision + b * charge
+    support = list(range(4))
+    reference = pfaffian(donor)
+    law = distribution(donor, support, support)
+    assert sum(law.values()) == 1
+    assert law == distribution(donor, support, support[::-1])
+    for degree in range(5):
+        for marked_tuple in combinations(support, degree):
+            marked = set(marked_tuple)
+            kept = [j for j in range(8) if j // 2 not in marked]
+            derivative = sum(weight * sp.prod(masses[j] / b for j in selected - marked)
+                             for selected, weight in law.items() if marked <= selected)
+            assert sp.expand(reference * derivative / b**degree
+                             - pfaffian(direct.extract(kept, kept))) == 0
+
+    # A non-independent pair law with a target of zero Pfaffian.
+    test_dirac = sp.zeros(4)
+    test_dirac[:2, 2:] = mixed
+    test_dirac[2:, :2] = -mixed
+    test_dirac[2:, 2:] = 2 * sp.eye(2)
+    test_charge = sp.diag(pair, pair)
+    b = sp.Integer(1)
+    two_planes = [0, 1]
+    two_law = distribution(test_charge * (test_dirac + sp.eye(4)), two_planes, two_planes)
+    quarter = sp.Rational(1, 4)
+    assert two_law == {frozenset(): quarter, frozenset({0}): 2 * quarter,
+                       frozenset(two_planes): quarter}
+    assert sum((-1)**len(subset) * weight for subset, weight in two_law.items()) == 0
+    assert pfaffian(test_charge * (test_dirac - sp.eye(4))) == 0
+
+    weights = (-25,48,-36,16,-3)
+    for degree in range(5):
+        value = sum(w*(sp.Rational(i,4)*b)**degree for i,w in enumerate(weights))/(3*b)
+        assert value == int(degree==1)
+
 
 if __name__ == '__main__':
     if not __debug__:
         raise RuntimeError('Run with assertions enabled')
     check()
-    print('All 16 scalar sectors and the complex ordered insertion reconstructed exactly.')
+    print('All 16 sectors, 16 marked derivatives, both orders, and the zero parity passed.')

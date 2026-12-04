@@ -56,6 +56,36 @@ Each source variable enters its Pfaffian to degree at most four by the rank boun
 
 For the vacuum, the nonnegative coefficients give an exact parity test. Jointly weighting a gauge field and an exponent vector by $e^{-\beta E}c_\alpha(1)d^{|\alpha|}/Z_d$ defines a probability (with Haar measure on the links). Its mean of $(-1)^{|\alpha|}$ is $Z_{-d}/Z_d$. For marked clover rows the coefficient bound controls total variation; each coefficient retains its own sign or complex phase. The physical endpoint still requires the signed mixed Ward rows on independent histories.
 
+## Sampling a target row without a target-mass inverse
+
+At a fixed field use the ordered unit charge planes of the proof. For one of the above real accretive perturbations $X$, give each of the six planes per site its own mass variable. At common mass $b$ the nonnegative coefficients times the corresponding powers of $b$, divided by $p_X(b)$, form a probability on subsets of the planes. Here $p_X$ denotes the oriented Pfaffian with $X$ added. For a target plane mass $z_j$ the random product of $z_j/b$ over the selected planes has expectation $p_X(z)/p_X(b)$ and modulus at most one when $|z_j|\le b$.
+
+This subset can be sampled by successive conditional probabilities. In the current skew matrix $A$ delete all previously selected pairs, set previously rejected masses to zero and keep undecided masses equal to $b$. For a pair in slots $i,j$ ordered so its charge entry is $+1$, its inclusion probability is
+$$
+ b\,\frac{\partial_{b_{ij}}\operatorname{Pf}(A)}{\operatorname{Pf}(A)}
+ = b(A^{-1})_{ji}.
+$$
+The variable $b_{ij}$ here varies only the scalar mass on this pair. This is the logarithmic derivative of its multiaffine conditional polynomial. Thus the number is real in $[0,1]$. Deleting this pair selects its coefficient, and setting its mass to zero selects its constant term. An initial positive reference and a positive-probability choice leave a strictly positive conditional normalization. A zero-probability branch is never needed. Planes with target mass $b$ may be left undecided once all the changed planes have been sampled. If the measured target mass is $-b$ on every plane the product is the parity sign of the selected subset.
+
+For a prescribed set $M$ of $k$ native charge pairs there is a direct marked estimator. If $S$ is the sampled set from the unperturbed reference, multi-affinity gives
+$$
+ \frac{\partial_M p(z)}{p_b}
+ = b^{-k}\,\mathbb E\left[\mathbf1_{M\subseteq S}
+   \prod_{j\in S\setminus M}\frac{z_j}{b}\right].
+$$
+Here $\partial_M$ differentiates once in the mass of each designated pair. The equality follows by differentiating each monomial before inserting the target masses, including at $z_j=0$. The ordered row insertion in the negative Gaussian carries $(-1)^k$ for these positively oriented pairs.
+
+To include $2k$ arbitrary ordered source rows, use the three charge-compatible directions for each source pair as above. For each resulting degree-four source variable, its derivative at zero is the exact weighted sum of evaluations at $0,b/4,b/2,3b/4,b$, with weights
+$$
+ (-25,48,-36,16,-3)/(3b).
+$$
+The first derivative of the negative Gaussian inserts minus the ordered row pair, so the mixed derivative is multiplied by $(-1)^k$ to recover the original row word. Include the polarization coefficients and multiply the conditional product by the positive ratio $p_X(b)/p_b$. This ratio is the positive square root of $\det(I+D_b^{-1}X)$; the determinant lemma reduces the determinant to the rank of $X$, at most $8k$. Average the stencil exactly or draw a term with probability proportional to the absolute weight and restore its phase and total absolute weight. The latter estimator has modulus at most
+$$
+ \left[3^4(2+\sqrt2)\frac{128}{3b}\right]^k
+ \|F_1\wedge\cdots\wedge F_{2k}\| .
+$$
+On independent positive-sea gauge fields it estimates the original signed row in $Z_b$ units. Separate fields and conditional draws give the two factors of each Ward determinant. The finite-field recursion below checks both branch updates and the exact product expectation. For the raw unmarked parity at period 48, a [fieldwise determinant bound](ward_mass_flip_overlap.md) gives an exponential lower bound on the sample count for relative precision.
+
 Li Botao, human operator. Internal OpenAI Codex reviewer `scope_review` derived the scalar-disk projection and determinant estimate and the finite-rank source argument. Internal OpenAI Codex reviewer `transfer_review` checked the symmetry-completed rank, the site-pair orientations and the weighted coefficient norm.
 
 [Exact scalar-plane, source-norm and singular-compression checks](check_ward_positive_mass_coefficients.py)
