@@ -111,6 +111,20 @@ $$
 $$
 To bound the matrix term from below, test Cauchy–Schwarz on the electric-minus-magnetic vector $(1,-1)^{\mathsf T}$. To bound the positive scalar term use $1<c^{-1/12}\le5/4$. Throughout the box $0<p_-<p_+$ and $\widehat\delta>0$, so the earlier scalar Jensen upper bound is positive. Before symmetrization, the absolute difference between the two ordered central cross entries in spin $+$ exceeds $151942/10^{12}$. Whether the unrestricted Wilson means lie in the eight-coordinate box remains open. [Field archives and their other moment constraints](ward_matrix_moments.md) · [Rational replay](check_ward_centered_matrix_slopes.py)
 
+## All masses in the period-36 cap
+
+For each $|m|\le 1/2592$, average the four origins $0,9,18,27$ on chains $1,4,6$ with probabilities $8/24,11/24,5/24$, including their Wilson-weighted fundamental lifts. At that same mass form the six symmetric center entries and the two ordered mixing readings. Allow an additional $1/(2\cdot10^9)$ in either direction independently in each coordinate.
+
+Every common thermal measure in this mass-dependent box satisfies
+$$
+ 884941\le 10^{18}\frac{\widehat\delta}{Z_m^2}\le1009360,\qquad
+ 10^{18}n\frac{P}{Z_m^2}\le-3151722,\qquad
+ n\frac{P}{\widehat\delta}\le-\frac{3129}{1000}.
+$$
+The first two matrices are positive definite throughout, and the test on the electric–magnetic vector $(4,-3)^{\mathsf T}$ gives the stated bound. Thus a regular physical mass zero anywhere in the cap must leave its eight-coordinate box in at least one reading. The bare coupling and physical period are fixed here.
+
+The [31 new seven-core jobs](ward_mass_bank36.json.xz) and the [previous chain-3, origin-27 calculation](ward_mass_planes.md) cover all eight fields and the four origins. Use seven mass nodes $j/10368$ for $j=-4,-3,-2,0,2,3,4$. The positive spatial floor at every origin exceeds $1/100$. The [resolvent interpolation remainder](ward_mass_planes.md#mass-interpolation-of-the-original-resolvent) applies with the least of the four floors on each field. On every width-$1/10368$ cell the rational Bernstein coefficients enclose the mean of each ordered current. Add the original field-specific lift allowance, then project to the eight readings. The computation keeps the measured gauge fields fixed as the valence mass varies. Whether the unrestricted, mass-dependent signed gauge law enters a box is the open calibration estimate. [Exact cap replay](check_ward_mass_bank.py)
+
 Human operator Li Botao. OpenAI Codex derivation. Separate internal OpenAI Codex reviewers checked the exact matrix test and the physical sign bound, and independently replayed the archived fields and interval estimates.
 
 [issue]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/107

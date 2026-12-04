@@ -11,31 +11,33 @@ from check_ward_thermal_planes import load, read_planes
 from check_winding_origins import add, difference, half, times
 
 
-def bernstein_product(offsets):
-    """Coefficients of a product of affine factors (offset + x) on [0,1]."""
+def bernstein_product(offsets, width=1):
+    """Coefficients of the product of (offset + width*x) on the unit interval."""
     coefficients = [F(1)]
     for offset in offsets:
         degree = len(coefficients)
         extended = [F(0)] + coefficients + [F(0)]
-        coefficients = [(extended[i+1]*offset*(degree-i) + extended[i]*(offset+1)*i)/degree
+        coefficients = [(extended[i+1]*offset*(degree-i) + extended[i]*(offset+width)*i)/degree
                         for i in range(degree+1)]
     return coefficients
 
 
-def cap_bounds(samples, gap, weights):
+def cap_bounds(samples, gap, weights, cell_indices=range(-4,4), width=1):
     scale = 10368
     nodes = sorted(samples)
+    assert width > 0 and nodes and gap + F(nodes[0], scale) > 0
     cells = []
-    for left in range(-4,4):
+    for left in cell_indices:
+        assert gap + F(left, scale) > 0
         # On a cell a product of linear factors is evaluated in the positive
         # Bernstein basis. The rational denominator has one additional degree.
-        denominator = bernstein_product(2*scale*gap+left+j for j in nodes)
+        denominator = bernstein_product((2*scale*gap+left+j for j in nodes),width)
         degree = len(nodes)
         numerator = [[F(0),F(0)] for _ in range(degree+1)]
         for j in nodes:
             factors = [left-i for i in nodes if i != j]
             coefficient = prod(2*scale*gap+j+i for i in nodes)/prod(j-i for i in nodes if i != j)
-            basis = [F(0),*bernstein_product(factors),F(0)]
+            basis = [F(0),*bernstein_product(factors,width),F(0)]
             for k in range(degree+1):
                 elevated = (k*basis[k] + (degree-k)*basis[k+1])/degree
                 factor = coefficient*elevated
@@ -46,7 +48,7 @@ def cap_bounds(samples, gap, weights):
         bounds = [(a/d,b/d) for (a,b),d in zip(numerator,denominator,strict=True)]
         radius = 72/(gap+F(left,scale))
         for j in nodes:
-            radius *= max(abs(left-j),abs(left+1-j))/(2*scale*gap+left+j)
+            radius *= max(abs(left-j),abs(left+width-j))/(2*scale*gap+left+j)
         cells.append((min(a for a,b in bounds)-radius, max(b for a,b in bounds)+radius))
     return min(a for a,b in cells),max(b for a,b in cells)
 

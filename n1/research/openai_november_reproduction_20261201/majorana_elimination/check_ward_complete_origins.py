@@ -20,11 +20,11 @@ def load(name):
     return json.loads(lzma.decompress((here/name).read_bytes()))
 
 
-def complete(period, chains, shards, cpus, source):
+def field_orbits(period, chains, shards, cpus, source):
     starts = load('rhmc_ward_continued_fields.json.xz')['starts']
     center = load('ward_temporal_center_fields.json.xz')
     full = load(f'ward_complete_origins{period}.json.xz')
-    endpoints, initial = [], []
+    by_chain = {}
     jobs = set()
     for chain,seed,defect in chains:
         header,*four = read_receipt(starts[f'b08-abs02-{period}-{chain}'])
@@ -34,7 +34,6 @@ def complete(period, chains, shards, cpus, source):
         assert digest == next(v['metadata']['field_sha256'] for v in center if v['metadata']['seed']==seed)
         assert all(row['sha256']==digest for row in four)
         fields = {row['origin']:certified(row['ward'],row['origin'],period,-1) for row in four}
-        initial.append(center_rows(mean_rows(list(fields.values())),defect))
         rest = [h for h in range(period) if h not in initial_origins]
         for shard in range(shards):
             receipt = full[f'b08-{source}03-{period}-{chain}-{shard}']
@@ -62,9 +61,19 @@ def complete(period, chains, shards, cpus, source):
                 assert row['field_sha256']==digest and h not in fields
                 fields[h]=certified(row['ward'],h,period,-1)
         assert sorted(fields)==list(range(period))
-        endpoints.append(center_rows(mean_rows(list(fields.values())),defect))
+        by_chain[chain] = digest,defect,fields
     assert len(jobs)==len(full)==shards*len(chains)+int((period,source)==(48,'recover'))
-    return endpoints, initial
+    return by_chain
+
+
+def complete(period, chains, shards, cpus, source):
+    fields = field_orbits(period,chains,shards,cpus,source)
+    quarter = (0,period//4,period//2,3*period//4)
+    endpoints,initial = [],[]
+    for digest,defect,by_time in fields.values():
+        endpoints.append(center_rows(mean_rows(list(by_time.values())),defect))
+        initial.append(center_rows(mean_rows([by_time[h] for h in quarter]),defect))
+    return endpoints,initial
 
 
 def coefficients(rows, mark):

@@ -49,6 +49,14 @@ $$
 $$
 At the first zero $10^{18}\widehat\delta/Z_m^2\in[61779,61879]$. Both mass spin norms are positive throughout the unit interval. The centered slopes exclude this zero from the physical midpoint moment set.
 
+The [84 ordered-current readings](ward_ordered_planes42.json.xz) give a separate obstruction from transposition alone. Over all real $h$, the infimum of the maximum entry change needed to make all six real matrices symmetric lies in $[14143,14160]/10^{12}$. Throughout the displayed numerator-root interval the required change lies in $[34531,34560]/10^{12}$. These enclosures include the fundamental lifts. Four interrupted jobs supplied $4,4,5,5$ valid origins, and their four completed retries supplied $2,2,1,1$. The [replay](check_ward_ordered_orbits.py) matches every ordered reading to the direct solver intervals and the field digest at its origin.
+
+Indeed, at fixed $h$ the distance is half the maximum absolute skew entry. Write $a_i,b_i$ for the two fields' electric–magnetic minus magnetic–electric entries at clock and spin $i$. All slopes $b_i-a_i$ exclude zero. The intervals $|a_i+h(b_i-a_i)|\le2d$ in $h$ share a point exactly when each pair intersects. Solving the pairwise inequalities gives the minimal $d$ as the maximum over distinct channels $i,j$ of
+$$
+ \frac{|a_i b_j-a_j b_i|}{2(|b_i-a_i|+|b_j-a_j|)} .
+$$
+The signed quotient is linear-fractional in any one endpoint with the others fixed, so its extrema over the certified endpoint box occur at vertices. A separate internal OpenAI Codex review minimized the affine upper and lower envelopes directly and recovered both enclosures.
+
 In detail, $p_\pm=(c_2\pm c_1)/2$ are the spin norms and $\partial p_\pm$ their centered slopes. The [thermal slope inequality](three_readings_negative_ward_signal.md) implies
 $$
  \partial p_-\le p_-\frac{(p_+/p_-)^{1/14}-(p_+/p_-)^{-1/14}}{2}.

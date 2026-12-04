@@ -20,12 +20,12 @@ def load(path):
     return json.loads(lzma.decompress((here/path).read_bytes()))
 
 
-def read_planes(field, origin, ref=None, mass=Fraction(-1,2592)):
+def read_planes(field, origin, ref=None, mass=Fraction(-1,2592), period=36):
     if mass == Fraction(-1,2592):
-        direct = certified(field,origin,36,-1)
+        direct = certified(field,origin,period,-1)
     else:
         lines = [line.split() for line in field.splitlines()]
-        assert [(int(v[1]),int(v[2])) for v in lines if v[0]=='converted'] == [(36, origin)]
+        assert [(int(v[1]),int(v[2])) for v in lines if v[0]=='converted'] == [(period, origin)]
         for tag,expected in [('solve',range(4)),('row',range(3))]:
             group = [v for v in lines if v[0] == tag]
             assert [int(v[2]) for v in group] == list(expected)
@@ -33,7 +33,7 @@ def read_planes(field, origin, ref=None, mass=Fraction(-1,2592)):
         residuals = [v for v in lines if v[0] == 'cert_residual']
         assert [int(v[1]) for v in residuals] == list(range(4))
         assert all(0 <= float.fromhex(v[2]) < 1e-13 for v in residuals)
-        direct = read_rows(dict(ward=field,origin=origin),36,Fraction(1,100))
+        direct = read_rows(dict(ward=field,origin=origin),period,Fraction(1,100))
     if ref is not None:
         assert all(intersects(first,second) for line,other in zip(direct,ref,strict=True)
                    for first,second in zip(line,other,strict=True))

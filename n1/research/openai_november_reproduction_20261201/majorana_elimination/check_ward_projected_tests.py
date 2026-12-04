@@ -21,17 +21,22 @@ def interval(field, coefficients):
                  + (2*end-1)*radius for end in (0,1))
 
 
-def distance_bounds(fields, tests, equalities=0):
+def distance_bounds(fields, tests, equalities=0, *, componentwise=False):
     intervals = [[interval(field, form) for form in tests] for field in fields]
     center = Matrix([[10**12*(lo+hi)/2 for lo,hi in row] for row in intervals])
     radius = Matrix([[10**12*(hi-lo)/2 for lo,hi in row] for row in intervals])
     inverse = center.inv()
     price = -inverse*Matrix.ones(8,1)
     variation = inverse.applyfunc(abs)*radius
-    eta = max(sum(variation.row(i)) for i in range(8))
-    assert eta<1
     first = variation*price.applyfunc(abs)
-    error = first + variation*Matrix.ones(8,1)*max(first)/(1-eta)
+    if componentwise:
+        majorant = (Matrix.eye(8)-variation).inv()
+        assert min(majorant) >= 0
+        error = majorant * first
+    else:
+        eta = max(sum(variation.row(i)) for i in range(8))
+        assert eta<1
+        error = first + variation*Matrix.ones(8,1)*max(first)/(1-eta)
     assert all(abs(p)>e for p,e in zip(price,error,strict=True))
     assert all(price[i]>error[i] for i in range(equalities,8))
     norms = [sum(map(abs,form.values())) for form in tests]
