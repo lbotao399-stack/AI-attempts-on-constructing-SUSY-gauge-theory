@@ -256,3 +256,49 @@ To see this, on $0\le v\le\kappa/R$ take the largest and smallest values of $K_z
 In particular if $\mathbb E_W|F|>0$, $(R/t)\log\mathbb E_W|F|\to0$, and a sequence of zeros has $z\to z_0$, (13) gives $\limsup|\mathbb E_W F|/\mathbb E_W|F|\le\tanh|z_0|$ by taking $\kappa\downarrow2$. On the smaller scales the same bound with every $\kappa>0$ forces that fraction to tend to zero. The zero-free conclusion of (12) concerns the positive Wronskian. Applying (13) to the physical signed denominator or numerator requires its actual signed margin at the reference clock.
 
 Input for (10)–(13): [62e5d665](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/62e5d6651bca93a5d799ef9e477462b6969a3e16). OpenAI Codex derived these implications. Internal OpenAI Codex reviewer `transfer_review` checked the signed fifth-order cancellation, the complex thermal image and the sharp real-clock inequality. The [finite replay](check_physical_ward_secant_variance.py) uses rational midpoint weights; [the Lean proof](WardMomentExtrema.lean) checks the algebra of the two signed parts in (13).
+
+### A three-clock sign test at the fixed negative endpoint
+
+On the whole bare cap let $j$ be a disjoint separation before the midpoint, $h=N/2-j$, and $d$ an integer displacement. Assume $j+d$ and $j+2d$ are separated from the source supports and $0<|d|<h$. The exact likelihood of a pair at $j+d$ relative to its law at $j$ is its unnormalized factor $K=\sinh[(h-d)v]/\sinh(hv)$ divided by $\mathbb E_j K=W(j+d)/W(j)$, with $v=E_i-E_j$ as in (11) (here the subscript on $\mathbb E_j$ denotes the separation). Its squared relative variation, the chi-squared divergence $\chi^2=\mathbb E_j[(K/\mathbb E_j K-1)^2]$, uses only one additional second moment. The thermal reflection gives exactly
+$$
+ K^2=\frac{\sinh[(h-2d)v]}{\sinh(hv)}
+             +\left(\frac{\sinh(dv)}{\sinh(hv)}\right)^2.                 \tag{14}
+$$
+The expectation of the first term is $W(j+2d)/W(j)$, including its sign after reflection if $j+2d>N/2$. The second term lies between zero and $(d/h)^2$ by monotonicity of $\sinh x/x$ on $x\ge0$. For the sharper two-sided enclosure put $M=W(N/2-|d|)/W(j)$, the expectation of $|\sinh(dv)|/\sinh(hv)$. Its square is a lower bound on the mean second term, and $M|d|/h$ is an upper bound. At odd $N$ this optional reading uses the half-integer transfer interpolation.
+
+If $j+2d<N/2$, a relative bound uses only three ordinary clock readings. The last term in (14) divided by $K^2$ is bounded by $d^2/(h-d)^2$. Writing $B=W(j)W(j+2d)/W(j+d)^2$ therefore gives
+$$
+ \max(0,B-1)\ \le\ \chi^2\
+       \le\ \frac{B}{1-d^2/(h-d)^2}-1 .                                  \tag{15}
+$$
+For $F=X$, $Y$, or $Y-m_* X$, its value on a fixed pair is independent of the clock. Cauchy–Schwarz after subtracting $\mathbb E_j F$ gives
+$$
+ \left|\mathbb E_{j+d}F-\mathbb E_jF\right|^2
+ \le \operatorname{Var}_j(F)\,\chi^2.
+$$
+All the prerequisites of (15) hold for $t=N/3$, $N\ge36$, $3\mid N$, using either $j=t-1,d=1$ or $j=t+1,d=-1$. At $m=-1/2592$ a sufficient test for the actual physical $P(t)<0$ is that either neighboring mean $\mathbb E_jY$ is negative and
+$$
+ (\mathbb E_jY)^2>
+ \operatorname{Var}_j(Y)
+ \left(\frac{W(t-1)W(t+1)}{(1-36/N^2)W(t)^2}-1\right).                  \tag{16}
+$$
+The same three Wronskians serve both neighbors. Each uses the physical full source and original signed vacuum. To upper bound the variance one can use (3) at $j$ with $b(s)=s$ and $\ell=m_*=0$, subtracting $(\mathbb E_jY)^2$. The geometric sum there uses $2h=N-2j$ terms and the separated cuts $j,N-j$ with their two neighboring shifts. This gives a finite-cutoff test using integrated Gram readings. Establishing (16) for the signed Wilson–Majorana law on the running trajectory remains open.
+
+The same data enclose the regular target mass. For any value $m_*$ equal to $P(t)/\widehat\delta(t)$ the mean of $Y-m_*X$ at $t$ vanishes. By (15),
+$$
+ (\mathbb E_jY-m_*\mathbb E_jX)^2\le
+ \left(\frac{B}{1-36/N^2}-1\right)
+ \left(\operatorname{Var}_jY-2m_*\operatorname{Cov}_j(X,Y)
+                           +m_*^2\operatorname{Var}_jX\right).
+$$
+If $(\mathbb E_jX)^2>[B/(1-36/N^2)-1]\operatorname{Var}_jX$, the same bound for $X$ guarantees regularity at $t$. The quadratic inequality then has positive leading coefficient after moving its right side to the left. Its two real roots enclose the mass, with coinciding roots allowed. Intersecting the intervals from $j=t-1$ and $j=t+1$ preserves the target. In these bounds each variance can be replaced by the variance of the conditional mean given $v$, since the reweighting depends only on $v$ and preserves the conditional mark law.
+
+On the strict subpole strip the same change of probability also sharpens (13) for collections of signed tests with small total magnitude. At $j=t$, $d/R\to z$ real and bounded, (11) and the tilted tail bound show that along a subsequence with limiting probability $\mu$ in (12),
+$$
+ 1+\chi^2\longrightarrow
+ \frac{\int_{[0,2]}e^{-2zx}\,d\mu(x)}
+      {(\int_{[0,2]}e^{-zx}\,d\mu(x))^2}\le\cosh^2 z.                   \tag{17}
+$$
+Indeed for $a\le e^{-zx}\le b$ on $[0,2]$, the nonnegative product $(e^{-zx}-a)(b-e^{-zx})$ gives $\mathbb E e^{-2zx}\le(a+b)\mathbb E e^{-zx}-ab$. Dividing by the squared mean and completing the square gives $(a+b)^2/(4ab)=\cosh^2 z$ with $a,b$ the two endpoint extrema. On $R=o(\beta^{3/56})$ the limiting probability is at zero and $\chi^2\to0$. Thus a zero at the shifted clock implies $\limsup|\mathbb E_t F|/\sqrt{\operatorname{Var}_t(F)}\le\sinh|z|$ wherever the variance is positive, and limit zero on the smaller scales. This follows for varying tests, even if their magnitude tends to zero exponentially. At zero variance a constant test has identical means at the two clocks.
+
+OpenAI Codex derived (14), the covariance bound, and (17) from the same pair law. Internal OpenAI Codex reviewer `transfer_review` checked the reflected clock sign and contributed the relative form (15). The finite replay checks both reflected terms, the variance bound and its sign conclusion on rational transfer data.

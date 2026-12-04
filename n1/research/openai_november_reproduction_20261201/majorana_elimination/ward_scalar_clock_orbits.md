@@ -47,3 +47,39 @@ Human operator Li Botao. OpenAI Codex ran the cluster measurements and derived t
 [parents]: rhmc_ward_continued_fields.md
 [issue]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/107
 [transfer]: ward_matrix_moments.md
+
+## Full-source Wronskian at the fixed negative mass
+
+For each field and spin, sum the four ordered real electric and magnetic plane entries at separation $j$ to recover $p_\sigma(j)$. Include the lift allowance $4/10^{17}$ on this sum. On all 36 origins of each of the same eight fields form $-2[p_+(j)\partial p_-(j)+p_-(j)\partial p_+(j)]$ with the two factors on different histories and the original centered unit difference $\partial$. Averaging over the 56 ordered distinct pairs, or over the 64 ordered pairs including coincident fields, gives the following enclosures for the empirical $W(j)$ in units of $10^{-18}$.
+
+| Histories | $j=11$ | $j=12$ | $j=13$ |
+|---|---:|---:|---:|
+| Distinct | $[-203526850,-203521470]$ | $[-41836707,-41834019]$ | $[-8969983,-8968550]$ |
+| With replacement | $[-243484582,-243479195]$ | $[-49964451,-49961759]$ | $[-11042686,-11041251]$ |
+
+The original gauge-integrated $W(j)$ is strictly positive at each of these lags. Thus at $j=12$ the distinct-field estimate misses it by more than $41834019/10^{18}$. This precludes substituting the measured Wronskians in the [three-clock sign test (16)](physical_ward_secant_variance.md#a-three-clock-sign-test-at-the-fixed-negative-endpoint).
+
+At just these three clocks a change of pair weights can restore a positive gap representation. On the symmetrized field pair $(0,2)$ the three enclosures admit, for every triple in the certified boxes,
+$$
+ W(j)=\sum_{\substack{q\in\{2,4,32\}\\\mathrm{gap\ nodes}}}c_q
+                        \sinh[(18-j)\log q],\qquad j=11,12,13,
+$$
+where $10^{21}c_2\in[7823028,7849235]$, $10^{23}c_4\in[3067172,3119602]$ and $10^{29}c_{32}\in[11241174,11258939]$. These are the interval products with the exact inverse of the three displayed columns. They establish three-clock compatibility with positive gap weights.
+
+On clocks 7 through 17, all nonnegative mixtures of the 36 symmetrized pairs, including all eight self-pairs, fail a necessary inequality. Write $U(j)=W(j)/(18-j)$. Each gap $v>0$ contributes a positive multiple of
+$$
+ \frac{\sinh[(18-j)v]}{18-j}=\frac12\int_{-v}^v e^{(18-j)y}\,dy.
+$$
+Hence for every real $q$ the original $q^2U(j)-2qU(j+1)+U(j+2)$ is nonnegative. Its integrand has the additional factor $(q-e^{-y})^2$. Add seven such inequalities with the following positive integer weights.
+
+| $j$ | $q$ | Weight |
+|---:|---:|---:|
+| 7 | $1/3$ | 1 |
+| 10 | $7/24$ | 6 |
+| 10 | $1/3$ | 22 |
+| 12 | $1/4$ | 49 |
+| 13 | $7/24$ | 163 |
+| 14 | $7/24$ | 125 |
+| 15 | $7/24$ | 63 |
+
+After collecting clock coefficients, their absolute sum is $199721/576$. Divide by this number. The largest empirical upper endpoint over all 36 pairs occurs on $(5,6)$ and is strictly below $-16715/10^{18}$. A convex combination satisfies the same upper bound. Consequently every such mixture differs from the physical $U$ by more than $16715/10^{18}$ at some clock in this interval. This is a deterministic bound for the saved field panel. The replay includes the covariant-solve and fundamental-lift errors. Internal OpenAI Codex reviewer `scope_review` calculated the pair weights and the separating inequality and checked the full source, normalization and field hashes. [Rational interval replay][check]

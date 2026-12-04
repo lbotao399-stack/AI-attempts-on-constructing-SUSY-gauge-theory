@@ -10,14 +10,25 @@ def check_clock_shift(steps, bases, full, fraction, sinhs, ordered, wronskian):
     for displacement in (-1, 1):
         new_steps = steps - 2 * displacement
         multipliers = []
+        twice_shifted = []
+        midpoint = []
+        denominator = []
         values = []
         new_wronskian = 0
         for i, j, weight in ordered:
             ratio = bases[i] / bases[j]
             image = ratio**new_steps - ratio**-new_steps
             factor = image / (ratio**steps - ratio**-steps)
+            def clock_ratio(clock):
+                return (ratio**clock - ratio**-clock) / (ratio**steps - ratio**-steps)
+            second = clock_ratio(steps - 4*displacement)
+            reflected = clock_ratio(2*abs(displacement))
+            assert factor**2 == second + reflected**2
             multipliers.append(factor)
+            twice_shifted.append(second)
+            midpoint.append(reflected)
             gap = sinhs[i] - sinhs[j]
+            denominator.append((sinhs[i]*fraction[i] - sinhs[j]*fraction[j]) / gap)
             values.append(sinhs[i] * sinhs[j] * (fraction[i] - fraction[j]) / gap)
             new_wronskian += 2 * full[i] * full[j] * gap * image
         weights = [weight for _, _, weight in ordered]
@@ -32,6 +43,34 @@ def check_clock_shift(steps, bases, full, fraction, sinhs, ordered, wronskian):
         margin = abs(sum(w*v for w,v in zip(weights, centered)))
         variation = sum(w*abs(v) for w,v in zip(weights, centered))
         assert (upper + lower)*margin <= (upper - lower)*variation
+
+        def mean(data):
+            return sum(w*y for w,y in zip(weights, data)) / wronskian
+        def shifted(data):
+            return sum(w*k*y for w,k,y in zip(weights, multipliers, data)) / new_wronskian
+        chi = mean([k*k for k in multipliers]) / mean(multipliers)**2 - 1
+        variance_image = mean([r*r for r in midpoint])
+        assert mean(midpoint)**2 <= variance_image <= F(2, steps)*mean(midpoint)
+        b = mean(twice_shifted) / mean(multipliers)**2
+        cap = b / (1-F(2*displacement, new_steps)**2) - 1
+        assert max(0, b-1) <= chi <= cap
+        trial_mass = shifted(values) / shifted(denominator)
+        for f in (values, denominator, [y-trial_mass*x for x,y in zip(denominator, values)]):
+            variance = mean([v*v for v in f]) - mean(f)**2
+            assert (shifted(f) - mean(f))**2 <= variance*chi
+        variance = mean([v*v for v in values]) - mean(values)**2
+        assert min(values) < 0 < max(values)
+        assert mean(values) > 0 and mean(values)**2 > variance*cap and shifted(values) > 0
+
+    # The doubled displacement can pass the midpoint while the target is disjoint.
+    displacement = steps//3
+    for i,j,_ in ordered:
+        ratio = bases[i]/bases[j]
+        def image(clock):
+            return ratio**clock - ratio**-clock
+        assert image(steps - 4*displacement) < 0
+        assert image(steps-2*displacement)**2 == (image(steps) * image(steps-4*displacement)
+                                                   + image(2*displacement)**2)
 
 
 def check_generator_moments():

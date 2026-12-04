@@ -11,6 +11,7 @@ from check_ward_thermal_planes import load, read_receipt, certified_planes
 from check_rhmc_ward_continued_fields import certified
 from check_rhmc_ward_first_batches import mean
 from check_heavy_ward_reflection import readings
+from check_winding_origins import add, difference, half, times
 
 
 def field_orbits():
@@ -108,8 +109,81 @@ def stencil_floor(fields, spin, group, tests):
     return floor(1/norm)
 
 
+def physical_wronskians(fields):
+    """Two independent full-spin factors with or without repeated field indices."""
+    # The lift error in price_enclosures applies to each of the four ordered marks.
+    lift = F(4,10**17)
+    q = F(1,30000)
+    tail = 6*36**4*q**6 / (80*(1-q))
+    assert 4*36*105*max(F(103,10**27), F(41,10**26), tail/(1-tail)) < lift/4
+    full = {}
+    for i, field in enumerate(fields):
+        for lag, spin in product(range(6,19), (-1,1)):
+            marks = [field[lag-12,spin,x,y] for x,y in product('EB',repeat=2)]
+            full[i,lag,spin] = (sum(a for a,b in marks)-lift, sum(b for a,b in marks)+lift)
+    ordered = {}
+    for i,k,lag in product(range(len(fields)), range(len(fields)), range(7,18)):
+        terms = []
+        for spin in (-1,1):
+            slope = half(difference(full[k,lag+1,-spin], full[k,lag-1,-spin]))
+            terms.append(times(full[i,lag,spin], slope))
+        lo, hi = add(*terms)
+        ordered[i,k,lag] = -2*hi, -2*lo
+    for distinct in (True, False):
+        boxes = []
+        for lag in (11,12,13):
+            lo, hi = mean([ordered[i,k,lag] for i,k in product(range(len(fields)), repeat=2)
+                           if not distinct or i != k])
+            boxes.append((floor(lo*10**18), ceil(hi*10**18)))
+        expected = ([(-203526850,-203521470),(-41836707,-41834019),(-8969983,-8968550)]
+                    if distinct else
+                    [(-243484582,-243479195),(-49964451,-49961759),(-11042686,-11041251)])
+        assert boxes == expected
+        print('W at lags 11, 12, 13 / 1e-18, distinct pairs' if distinct else
+              'W at lags 11, 12, 13 / 1e-18, all ordered pairs', boxes)
+    return ordered
+
+
+def pair_clock_shapes(ordered):
+    tests = ((7,F(1,3),1), (10,F(7,24),6), (10,F(1,3),22), (12,F(1,4),49),
+             (13,F(7,24),163), (14,F(7,24),125), (15,F(7,24),63))
+    coefficients = {}
+    for j, q, weight in tests:
+        for lag, value in zip(range(j,j+3), (q*q,-2*q,1)):
+            coefficients[lag] = coefficients.get(lag,0) + weight*value
+    norm = sum(map(abs,coefficients.values()))
+    assert norm == F(199721,576)
+    upper = {}
+    for i in range(8):
+        for k in range(i,8):
+            total = 0
+            for lag, c in coefficients.items():
+                pair = mean([ordered[i,k,lag], ordered[k,i,lag]])
+                total += c*pair[int(c>0)]/(18-lag)
+            upper[i,k] = total/norm
+    assert max(upper, key=upper.get) == (5,6)
+    assert max(upper.values()) < -F(16715,10**18)
+
+    # Three positive coefficients reproduce the three readings of pair (0,2).
+    gaps = (F(2),F(4),F(32))
+    inverse = Matrix([[(q**h-q**-h)/2 for q in gaps] for h in (7,6,5)]).inv()
+    triple = [mean([ordered[0,2,j], ordered[2,0,j]]) for j in (11,12,13)]
+    boxes = []
+    for row, scale in enumerate((10**21,10**23,10**29)):
+        lo = hi = 0
+        for coeff, interval in zip(inverse.row(row), triple):
+            ends = [coeff*v for v in interval]
+            lo += min(ends)
+            hi += max(ends)
+        boxes.append((floor(lo*scale), ceil(hi*scale)))
+    assert boxes == [(7823028,7849235),(3067172,3119602),(11241174,11258939)]
+    print('Positive three-gap coefficients at (0,2):', boxes)
+    print('All 36 symmetrized pairs violate the normalized seven-test sum by >16715/1e18')
+
+
 def verify():
     fields = field_orbits()
+    pair_clock_shapes(physical_wronskians(fields))
     panels = {-1:(10,11,12,13,15,16,18,19), 1:(6,7,8,10,11,12,15,16)}
     for spin,clocks in panels.items():
         distance = clock_distance(fields,spin,clocks)
