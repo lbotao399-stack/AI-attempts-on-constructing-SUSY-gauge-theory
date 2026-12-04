@@ -231,6 +231,48 @@ theorem diagonal_ward_numerator {U s₁ s₂ c ρ v : ℝ}
     mul_le_mul_of_nonneg_right hr' hu,
     mul_le_mul_of_nonneg_right hr' hr]
 
+/-- An affine lower bound on the thermal slope from a single earlier drop. -/
+theorem earlier_drop_support {x : ℝ} (hx : 0 ≤ x) (hone : x ≤ 1) :
+    13 / 36 * (x * (1-x)) - 11 / 162 ≤ 2*x^4*(1-x)/(1+x) := by
+  apply (le_div_iff₀ (by linarith : 0 < 1+x)).2
+  have certificate : 0 ≤ (3*x-1)^2 *
+      (11+(1-x)*(72*x^2+48*x+11)) :=
+    mul_nonneg (sq_nonneg _) (add_nonneg (by norm_num)
+      (mul_nonneg (sub_nonneg.mpr hone) (by positivity)))
+  nlinarith only [certificate]
+
+/-- Two polynomial forms of the finite geometric-series inequalities. -/
+private theorem drop_power (n : ℕ) {q : ℝ} (hq : 0 ≤ q) (hq' : q ≤ 1) :
+    (1+q)*(1-q^n) ≤ (n:ℝ)*(1-q)*(1+q^n) ∧
+    0 ≤ 1-q^n-(n:ℝ)*q^n*(1-q) := by
+  induction n with
+  | zero => norm_num
+  | succ n ih =>
+    rw [Nat.cast_succ, pow_succ]
+    constructor
+    · nlinarith only [ih.1, mul_nonneg (sub_nonneg.mpr hq') ih.2]
+    · nlinarith only [ih.2, mul_nonneg
+        (mul_nonneg (show 0 ≤ (n:ℝ)+1 by positivity) (pow_nonneg hq n))
+        (sq_nonneg (1-q))]
+
+/-- The original centered forward thermal kernel at four integer clock gaps. -/
+theorem earlier_drop_kernel (h : ℕ) {q : ℝ} (hq : 0 < q) (hq' : q ≤ 1) :
+    13/36*(q^h*(1-q^h))-11/162 ≤ (q^h)^4*(h:ℝ)*(1-q^2)/(2*q) := by
+  have hx := pow_nonneg hq.le h
+  have hx' : q^h ≤ 1 := pow_le_one₀ hq.le hq'
+  have step := (drop_power h hq.le hq').1
+  have hp : 4*q*(1-q^h) ≤ (h:ℝ)*(1-q^2)*(1+q^h) := by
+    nlinarith only [mul_le_mul_of_nonneg_left step (by linarith : 0 ≤ 1+q),
+      mul_nonneg (sq_nonneg (1-q)) (sub_nonneg.mpr hx')]
+  calc
+    _ ≤ 2*(q^h)^4*(1-q^h)/(1+q^h) := earlier_drop_support hx hx'
+    _ ≤ _ := by
+      apply (div_le_div_iff₀ (by linarith : 0 < 1+q^h) (by positivity : 0 < 2*q)).2
+      nlinarith only [mul_le_mul_of_nonneg_left hp (pow_nonneg hx 4)]
+
+#print axioms earlier_drop_kernel
+#print axioms earlier_drop_support
+
 #print axioms diagonal_ward_numerator
 #print axioms three_field_signed_product
 #print axioms period42_single_history_error
