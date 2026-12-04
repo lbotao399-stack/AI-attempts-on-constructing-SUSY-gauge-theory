@@ -1,0 +1,77 @@
+# The signed Ward mass from the first half of the thermal circle
+
+Wilson–Majorana B08.3.3, [issue 107][issue], input [bbd6eed0][input]. The November QCD [Calibration.Transported][qcd] carries the physical mark with the density. The November chiral [paid][su5] reads the mark with its nonzero partition. Use the [original independent pair of marked Majorana histories][pair], its signed partition $Z_N$, and the [raw readings and early norm $D$][previous]. At clock $t=N/3$, $Z_Y=P/Z_N^2$ is the signed numerator, $Z_X=\widehat\delta/Z_N^2$ the denominator, and $Z_1=W$ the strictly positive full-source Wronskian.
+
+## A bound from earlier and later first-half readings
+
+Let $p=l_0+1$, where $l_0$ is the fixed disjoint early cut in $D$. For $F=1,X,Y$, or $Y-m_*X$ with bounded trial mass $m_*$, the raw pair sum extends holomorphically to $p<\operatorname{Re}s<N-p$ with
+$$
+ |Z_F(s)|\le16(1+|m_*|)D^2 .
+$$
+Use $m_*=0$ for the first three cases. In the pair expansion the factor $s_i-s_j$ cancels the secant divisor. With gap $v=E_i-E_j>0$, the remaining thermal sine has modulus at most $\exp(|N/2-\operatorname{Re}s|v)$. Each factor $|\sinh E_i|$ is at most $e^{|E_i|}$ and $A_i|d_i|\le(A_i+\|e_i\|^2)/2$. Since $v\le |E_i|+|E_j|$ and $|N/2-\operatorname{Re}s|+1\le N/2-l_0$, the two early and reflected weights in $D^2$ dominate the absolute pair series uniformly. This proves holomorphy by locally uniform convergence and covers the midpoint where all raw readings vanish.
+
+Set $L=N-2p$, $\theta=\pi/(2L)$, $M=\lfloor L/2\rfloor$, and $n_0=t-p$. The sampled clocks are $p+n$, $1\le n\le M$, $n\ne n_0$. The midpoint can be filled by its exact zero when $N$ is even. Put
+$$
+ z_n=\frac{\sin[\theta(n-n_0)]}{\sin[\theta(n+n_0)]},\qquad
+ B_n=\prod_{\substack{1\le m\le M,\ m\ne n\\\mathrm{clock\ nodes}}}
+       \frac{|\sin[\theta(n-m)]|}{\sin[\theta(n+m)]}.
+$$
+The estimate with $n_0$ omitted obeys
+$$
+ \left| Z_F(t)-
+ \sum_{\substack{1\le n\le M,\ n\ne n_0\\\mathrm{clock\ nodes}}}
+ (-1)^{|n-n_0|+1}(1-z_n^2)\frac{B_{n_0}}{B_n} Z_F(p+n)\right|
+ \le16(1+|m_*|)D^2 B_{n_0}.                                      \tag{1}
+$$
+
+Indeed $z(s)=\sin[\theta(s-t)]/\sin[\theta(s+t-2p)]$ maps the strip to the unit disk, taking $t$ to zero. This follows by first mapping to the upper half-plane by $\exp[i\pi(s-p)/L]$ and then sending the image of $t$ to zero. The disk distances $|(z_n-z_m)/(1-z_n z_m)|$ are the factors of $B_n$. For the finite product $B(z)=\prod_{n\ne n_0}(z-z_n)/(1-z_nz)$, apply the residue formula to $Z_F(s(z))/(zB(z))$ on circles tending to the unit circle. There $|B|\to1$ uniformly. The coefficient of each reading is $-B(0)/(z_n B'(z_n))$ and the boundary remainder is bounded by $|B(0)|$ times the strip bound. The real nodes are strictly increasing, giving the alternating signs in (1).
+
+At fixed $p$, the absolute sum of the coefficients in (1) is $O_p(\sqrt t)$. To see this set $Q_n=B_n/\sin(2\theta n)$. Cancellation of consecutive sine products gives
+$$
+ \frac{Q_{n+1}}{Q_n}=
+ \frac{\sin^2[\theta(n+1/2)]-\sin^2(\theta/2)}
+      {\sin^2[\theta(M+1/2)]-\sin^2[\theta(n+1/2)]}.
+$$
+The ratio crosses one at $n=L/3+O(1)=n_0+O_p(1)$, by $\sin^2(\pi/6)=1/4$ and $\sin^2(\pi/4)=1/2$. The derivative of its logarithm, treating $n$ as real, is at least $2\theta\cot[\theta(n+1/2)]\ge2\theta$ for $1\le n\le M-1$. Within bounded distance of the crossing it is also $O(1/L)$. Summing the logarithms gives $Q_{n_0}/Q_n\le C_p\exp[-c(n-n_0)^2/L]$. For $n\ge n_0/2$ the remaining ratio $\sin(2\theta n_0)/\sin(2\theta n)$ is bounded, and for $n<n_0/2$ its $O(L)$ upper bound is absorbed by the Gaussian. This proves the claimed sum and gives the propagated enclosure for noisy neighboring readings.
+
+The product in (1) has the exact exponential rate
+$$
+ \lim_{N\to\infty}\frac{\log B_{n_0}}t
+ =\int_0^{3/2}
+ \log\frac{|\sin[\pi(1-y)/6]|}{\sin[\pi(1+y)/6]}\,dy
+ =-\frac{15}{2\pi}\operatorname{Cl}_2(\pi/3).                       \tag{2}
+$$
+Here $\operatorname{Cl}_2(u)=\sum_{k\ge1\;\mathrm{Fourier\ modes}}\sin(ku)/k^2$. At the omitted node, the Riemann sum of the logarithmic singularity converges by splitting off $\log(|n-n_0|/t)$ and applying the factorial formula to the two sides separately. Integrating $\log(2\sin u)$ gives $-\operatorname{Cl}_2(2u)/2$ from zero to $u$. The identity $\operatorname{Cl}_2(u)-\operatorname{Cl}_2(\pi-u)=\operatorname{Cl}_2(2u)/2$ then gives (2).
+
+This rate is less than $-\log 11$. The [interval replay][check] bounds the Fourier tail after 1,000 terms by $1/1000$. Thus in the [two-short-clock bound][previous], $U(j)=W(j)/(N/2-j)$, it suffices that $t^{-1}\log[W(j)/D^2]\to0$ and $\liminf U(j+d)/U(j)\ge 11^{-d}$ at fixed disjoint $j$ and fixed positive integer $d$. Under these hypotheses (1) has a strictly negative upper error rate also in $W(t)$ units. At $m=-1/2592$ the signed law on the prescribed coupling trajectory still requires these inputs and a negative margin for the reconstructed numerator.
+
+## The fixed-negative ordered limit
+
+Take the compact weak-coupling limit at fixed period, then $N\to\infty$ at fixed $j$, and only then $j\to\infty$. Use $b=1+m=2591/2592$ at zero momentum and $M_f=-\log b$ for its gluino energy. In this paragraph the one-history rows are in $g^2$ units and their products in $g^4$ units, after signed vacuum normalization. At fixed $j$ the compact harmonic zero mode is $O(N^{-4})$. For nonzero spatial momentum $k$, $N\omega_b\ge c>0$ bounds the photon image denominator, and $\omega_f\ge M_f$ by the [Wilson dispersion estimate][free]. The electric and magnetic clover strengths in [the compact finite sum (7), (11)–(14)][compact] are $O(|k|^2)$ and their ratios to $|k|^2$ both tend to $2$. The integrands are bounded by $C_b|k|$ near zero. This gives the spatial Brillouin integral after $N\to\infty$.
+
+Next $(\omega_b+\omega_f-M_f)/|k|\to1$. The Wilson spin factor tends to $-1$ and the mixed factor $\sinh\omega_b/\sinh\omega_f$ tends to zero. The scaling $k=u/j$ is dominated by a polynomial times $e^{-c|u|}$ because $\omega_b\ge c|k|$. Each leading plane contributes
+$$
+ \frac{6}{2\pi^2 b}\int_0^\infty u^3 e^{-u}\,du=\frac{18}{\pi^2 b}.
+$$
+In the compact donor notation the limits of $j^4e^{M_fj}(c_1,c_2,T_1,T_2,S_1,S_2)$ are $(0,2,1,1,0,-2)$ times this coefficient. The centered difference multiplies each limiting entry by $-\sinh M_f$, by applying the same estimate at $j\pm1$. Consequently
+$$
+ \lim_{j\to\infty}j^8e^{2M_fj}
+ (W,\widehat\delta/Z_N^2,P/Z_N^2)_{\rm ordered}
+ =\left(\frac{18}{\pi^2 b}\right)^2
+ (4\sinh M_f,\,2\sinh M_f,\,-2\sinh^2 M_f).                        \tag{3}
+$$
+The early $D/g^2$ has a finite positive limit by the same fixed-clock integrals for full and electric diagonals. Positivity follows from the full squared spin norms on small nonzero momenta. For sufficiently large fixed $j$, $W(j)/D^2$ therefore has positive finite ordered limit. The ordered ratio $U(j+d)/U(j)$ tends to $e^{-2M_fd}=(2591/2592)^{2d}$ as $j\to\infty$. The factor $(N/2-j)/(N/2-j-d)$ tends to one at fixed $j,d$. This verifies both short-clock inputs with the original compact holonomy term in the stated order of limits. The available fixed-period continuity radius has no lower bound at $g^2=1/\log N$.
+
+At $N=60$, $t=20$, $l_0=3$, the interval replay includes all $60^3$ spatial modes, the compact zero mode and both thermal images. In the same ordered units $D/g^2<8451/10^6$, $B_{16}<6724/10^{20}$ and the absolute coefficient sum is below $29/5$. The inferred numerator divided by $Z_N^2g^4$ is in $[-256096,-256095]/10^{21}$. The right side of (1) is less than $77/10^{21}$. Thus the neighboring readings certify the negative sign without the central signed reading. Evaluating it separately gives an interpolation residual smaller than $1588/10^{28}$. Strictness and fixed-period continuity give the sign certificate also on the original compact theory at this period for all sufficiently small positive couplings.
+
+Li Botao, human operator. OpenAI Codex, derivation. Distinct OpenAI Codex AI reviewer transfer_review checked the strip argument, derived the half-circle node selection and short-clock compact limit, and supplied the independent 200-bit compact replay.
+
+[input]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/bbd6eed0788afefab3b4a2bd42dc1a7285d3b7ec
+[issue]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/107
+[qcd]: https://github.com/yang-mills-group/OpenAI-QCD-20261104/blob/53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7/proof/YM/Massive/Target/Calibration.lean#L158-L171
+[su5]: https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/SU5/FiniteGaugeData/Marked/Journey/Roll.lean#L70-L77
+[compact]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/375d6163f41b28920b69e719b300b5aaa38eb3a5/n1/research/cliff40_20261126/15/b08_physical/determinant/all_period_reference_determinant.md
+[free]: finite_thermal_negative_ward.md
+[pair]: physical_ward_secant_variance.md
+[previous]: ward_clock_interpolation.md
+[check]: check_ward_clock_strip.py
