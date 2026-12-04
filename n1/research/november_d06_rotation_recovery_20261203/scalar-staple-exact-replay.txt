@@ -1,0 +1,1 @@
+PASS 16384 4860 staple geometry/covariance and scalar source split checks

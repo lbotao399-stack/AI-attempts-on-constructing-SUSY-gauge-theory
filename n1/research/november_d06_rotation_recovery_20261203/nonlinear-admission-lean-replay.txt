@@ -1,0 +1,8 @@
+'NonlinearImprovementAdmission.face_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NonlinearImprovementAdmission.local_mean_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NonlinearImprovementAdmission.signed_denominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NonlinearImprovementAdmission.normalize_absolute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NonlinearImprovementAdmission.reserve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NonlinearImprovementAdmission.star_increments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NonlinearImprovementAdmission.curvature_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NonlinearImprovementAdmission.running_mass_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
