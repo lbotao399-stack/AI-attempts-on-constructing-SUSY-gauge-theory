@@ -1,0 +1,29 @@
+# Positive cubature for a third strip link without a spectator perturbation estimate
+
+On the specific original \(N=36\) three-link conditional of WARD_NATIVE_FULL_THREE_LINK_CONDITIONAL, keep the same flat complement, variable links, oriented AP Wilson–Majorana Pfaffian, and full native stencil. The three links share no Wilson plaquette and only the first two enter clover source support at lags 11–13. They are parallel. The selected link endpoints have only zero or half-period relative transverse displacement, so the transverse odd free Fourier numerators in the selected hopping compression vanish by momentum reflection. This yields two identical real blocks for the compressed hopping matrix, as in the existing complete conditional. Source legs may use other displacements; they enter as fixed free-kernel vectors multiplying the original active-link color factors. The full cofactor is a sum of borders of the common real block, with the original spin and projector contractions; it does not require general source legs to share that endpoint geometry. In one block an individual link update has rank at most four (two directed rank-one spin projectors times color rank two). Each adjoint update is quadratic in its unit quaternion. Polarize by an independent scalar on each update: every coefficient above degree four in that scalar vanishes on the unit sphere. The corresponding undivided selected determinant (or source border) therefore has a representative polynomial of degree at most eight in each quaternion from that link. Restore each of the two linear active clover sources to obtain quaternion degrees at most \((9,9,8)\) for each actual marked polynomial. The oriented Pfaffian identification follows from its flat-anchor sign and analytic continuation, never from a pointwise absolute determinant. This degree argument is for this isolated geometry, not generic exterior field or extra source contacts.
+
+## Angular rule with a freely moving spectator
+
+Write \(q_i=(s_i,\sqrt{1-s_i^2}\,n_i)\). The marked integrand is invariant under a common color rotation, because the original gauges in the complement are identity and the source color is fully contracted. Fix \(n_0=(0,0,1)\), \(n_1=(\sqrt{1-u^2},0,u)\), and \(n_2=(\sqrt{1-v^2}\cos\phi,\sqrt{1-v^2}\sin\phi,v)\). Under independent Haar angular probability, \(u,v\) are independent uniform on \([-1,1]\), and \(\phi\) independent uniform on a circle. This coordinates the signed relative orientation as well as dot products: it retains the full volume-form term, so it does not assume reflection or silently set a triple product to zero.
+
+1. At fixed \(u,v\), the Fourier degree in \(\phi\) is at most eight, so nine equally spaced angles integrate exactly.
+2. After that average, the total transverse degree in \(n_2\) is even. It becomes a power of \(1-v^2\), leaving polynomial degree at most eight in \(v\). Five-node Gauss–Legendre integrates it.
+3. After integrating the whole \(n_2\) direction, the result is invariant under rotations about \(n_0\); an invariant polynomial in the components of \(n_1\) depends on its transverse coordinates only through their squared length. It therefore is a polynomial in \(u\) of degree at most nine. Five-node Gauss–Legendre integrates this last average.
+
+This is a positive angular rule with 225 relative nodes, *including* freely noncoplanar triples. The argument integrates \(\phi,v\) before normalizing or specializing the remaining sources.
+
+## Radial fold and cost
+
+Performing the full angular average eliminates odd degree in each \(n_i\) separately. The integrand is originally odd under either active center sign and even under the spectator center sign (which changes no source or sea). The active-mark factors also vanish identically at their own scalar endpoints because their imaginary parts are zero. Thus the angular average factors as
+\[
+ s_0s_1(1-s_0^2)(1-s_1^2) H(x_0,x_1,x_2),\quad
+ x_i=s_i^2,\qquad\deg_{x_i}H\le(3,3,4)_i .
+\]
+The three original scalar tilted Haar laws are independent for this geometry. Use the two-node positive active Gaussian rules on the folded measure with moments \(M_j-M_{j+1}\) from the two-link calculation. For the spectator, use a three-node positive Gaussian rule on the even-folded measure
+\[
+ \frac{2e^{-\lambda}}{\pi}\cosh(\lambda\sqrt{x})\,x^{-1/2}(1-x)^{1/2}\,dx,
+ \qquad \lambda=6\beta.
+\]
+It needs moments through degree five to determine the degree-three orthogonal polynomial. All normalization and radial factors are exact. Therefore at most \(2\cdot2\cdot3\cdot5\cdot5\cdot9=2700\) original stencil calls suffice, plus separately computed scalar partition and solver regression calls. The quartic spectator factor is unassumed; no external orientation or Pfaffian sign forced. This count is a direct whole-fiber replay design, not a speedup over the existing rigorous 225-call-plus-Schur comparison or a claimed executed full-matrix replay. A numerical physical replay must outwardly enclose every node, interval pivot and the final raw means before computing independent-history determinants. Coplanar-only sampling is invalid unless the mark's exact extra symmetry is proved.
+
+The companion verifies the angular averaging against exact sphere tensor moments on deterministic contracted monomials, including both even and odd powers of the triple product. There are 845 exact checks, with 55 nonzero triple-product moments so the test is not vacuous. The companion also encloses the actual tilted radial nodes and weights using \(10^{72}\)-scaled outward arithmetic and exact scalar Haar moment series, certifies positive weights, and checks each required Gaussian moment. The three spectator scalar nodes are approximately \(0.9209044474766218, 0.9684930306330741, 0.9925032812986857\). No full original Wilson stencil was run at these new nodes.
