@@ -9,7 +9,7 @@ $$
  \le 3\log\frac{32(D+9\log2)}{33\sqrt a}.
 \tag{1}
 $$
-The coefficient of $\log N$ and the explicit correction apply to the canonically scaled denominator on all admitted periods. The hypothesis is a lower bound on that denominator. On the fixed running law the [successive angular integrations](ward_angular_thinning.md) strengthen the necessary leading stiffness coefficient to $53/50$ on every admitted period.
+The coefficient of $\log N$ and the explicit correction apply to the canonically scaled denominator on all admitted periods. The hypothesis is a lower bound on that denominator. On the fixed running law the [successive angular integrations](ward_angular_thinning.md) strengthen the necessary leading stiffness coefficient to $13/10$ on every admitted period.
 
 ## From absolute plaquette energy to both physical spin traces
 
