@@ -83,6 +83,42 @@ $$
 $$
 Using clocks $31,32,33$ and their reflections $17,16,15$ gives $\epsilon>54/10^9$ already within the physical three-clock stencil and its reflection. These separations apply to the eight sampled time origins at each mass. Internal OpenAI Codex AI reviewer scope_review independently reconstructed the ordered rows, propagated the lift bounds and checked the two-clock and curvature tests, and derived and checked the reflection bounds.
 
+### The Ward sign after imposing reflection on the physical stencil
+
+On each of the three period-48 fields, average each real ordered plane at clock $j$ with the opposite spin and exchanged planes at $48-j$. Use the eight equally spaced origins at both clocks. By endpoint reversal this uses the original origin grid and its translate by $-j$ with equal weights. The exact time-translation-invariant vacuum has the same Ward columns under this average. On the three measured fields the two grids depend on $j$. Calculate $P$ from the projected $T,S$ rows at the native clock $16$, with the same nonnegative field weights $w_0,w_1,w_3$ of sum one in two independent histories.
+
+For the projected full spin, physical convexity requires $p_-(15)-2p_-(16)+p_-(17)\ge0$. Each positive spectral atom contributes its weight at $16$ times $e^E+e^{-E}-2\ge0$. In parent order $(0,1,3)$ the [exact replay](check_ward_projected_stencil48.py) gives the following enclosures in units of $10^{-9}$, including the per-field fundamental lifts and solver errors.
+
+| Mass | Parent 0 | Parent 1 | Parent 3 |
+|---|---:|---:|---:|
+| $-1/2592$ | $[-163,-162]$ | $[359,360]$ | $[323,324]$ |
+| $1/2592$ | $[-163,-162]$ | $[355,356]$ | $[319,320]$ |
+
+Consequently $w_0\le(9/4)w_1+2w_3$. At both masses the symmetric matrix of $10^{18}P$, formed by averaging the two orderings of $\det(T,S)$ for each field pair, strictly exceeds the following matrix entry by entry,
+$$
+ \begin{pmatrix}-2382&-43147&-24246\\-43147&596824&352875\\-24246&352875&214391\end{pmatrix}.
+$$
+Substitute the upper bound on $w_0$ in its three negative monomials. Since $w_1+w_3\ge4/13$,
+$$
+ 10^{18}P>
+ \begin{pmatrix}w_1&w_3\end{pmatrix}
+ \begin{pmatrix}3124829/8&402617/2\\402617/2&107879\end{pmatrix}
+ \begin{pmatrix}w_1\\w_3\end{pmatrix}
+ \ge107879(w_1+w_3)^2\ge\frac{1726064}{169}>10200 .
+$$
+Thus at negative mass every convex mixture on this projected panel violates the three-clock spin inequality or the required sign $P<0$.
+
+Now allow arbitrary real field weights of sum one. For each field take the three entries $p_-(17)$, $p_+(15)-2p_+(16)+p_+(17)$ and $p_-(15)-2p_-(16)+p_-(17)$. Each physical entry is nonnegative by the same spectral expansion. Put these field columns, multiplied by $10^7$, into $L$ and let $Q$ be the symmetric matrix of $10^{18}P$ above with its full interval enclosures. The replay gives, for both masses,
+$$
+ (L^{-T}QL^{-1})_{ik}>446,\qquad
+ \|\mathbf1^T L^{-1}\|_\infty<638/1000 .
+$$
+Indeed for interval midpoint $A$ and radius $B$ of $L$ one has $\||A^{-1}|B\|_\infty<37/10000$ in the maximum row-sum norm. The inverse series bounds $|L^{-1}-A^{-1}|$ entrywise by $(I-|A^{-1}|B)^{-1}|A^{-1}|B|A^{-1}|$. Multiplying the resulting enclosures gives the two displayed inequalities. If $y=Lw$ has all three entries nonnegative, then $1=\mathbf1^TL^{-1}y\le(638/1000)\|y\|_1$, and
+$$
+ 10^{18}P=y^TL^{-T}QL^{-1}y>446\|y\|_1^2\ge\frac{446}{(638/1000)^2}>1090.
+$$
+Hence these three native-stencil tests and the negative endpoint sign are incompatible even for signed normalized reweightings of the projected three-field panel. Internal OpenAI Codex reviewer scope_review derived both certificates from the [period-48 receipts][data48].
+
 Li Botao, human operator. OpenAI Codex ran the simulations and derived the three-clock and six-clock bounds. Internal OpenAI Codex AI reviewer scope_review independently replayed the direct and split rows, the parent-0 payload comparison, both clock separations, and the single-history lower bound using all 24 ordered entries per spin and clock. [Exact interval replay][check]
 
 [input]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/bbd6eed0788afefab3b4a2bd42dc1a7285d3b7ec
