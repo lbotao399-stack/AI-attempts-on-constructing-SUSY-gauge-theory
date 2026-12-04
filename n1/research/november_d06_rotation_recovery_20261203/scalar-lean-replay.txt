@@ -1,0 +1,5 @@
+'ScalarConditionalMean.good_cap_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarConditionalMean.bad_exterior_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarConditionalMean.clamped_denominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarConditionalMean.relative_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarConditionalMean.root_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
