@@ -54,4 +54,24 @@ $$
 $$
 with the positive integer $c$ in the certificate. Absolute values in the following bounds are entrywise. Set $K=|A_J^{-1}|W_J$ and $e=|A_J^{-1}|(|-10^9c\,\mathbf 1-Ap|+W|p|)$. The maximum row sum $\eta$ of $K$ is less than one in each replay. Thus $X_J$ is invertible and $|z|\le e+K\mathbf1\|e\|_\infty/(1-\eta)$. Let $b$ be the ceiling of the sum of these last component bounds. The stored price polynomial exceeds $b(1+q^D)I$ for $q\ge0$ by the same diagonal and determinant root counts as above. The repair changes its operator norm by at most $b(1+q^D)$ and costs at most $b$ in the ordered coefficient norm. Therefore every signed weighting of total weight one has the same contraction $-10^9 c$ with a price positive on the physical measure. The discrepancy is at least $10^9c/(\|p\|_1+b)$ in the indicated units. The upper certificates use explicit signed weights and positive finite-node measures; interval errors enter with absolute weights.
 
+## Which physical constraints exclude the four-origin mixtures?
+
+Keep just real symmetry at the six spin and clock pairs and positivity of the negative-spin electric diagonal at $t-1,t$. The distance from the signed mixtures to arrays satisfying these eight tests lies in $[18442,18475]/10^{12}$. Each test is essential within this subsystem.
+
+To compute the distance, take the six ordered differences $EB-BE$ followed by the two electric diagonals. Write their eight field rows, in units of $10^{-12}$, as the square matrix $X$. The [interval replay](check_ward_projected_tests.py) verifies invertibility for every allowed $X$. Solve $Xp=-\mathbf1$. Every component of $p$ is nonzero, and its last two components are positive. The test values $y$ of signed mixtures with total weight one fill exactly the hyperplane $yp=-1$, since their weights are $yX^{-1}$. Omitting test $j$ permits $y_j=-1/p_j$ with every other entry zero.
+
+An ordered-entry error $d$ permits each difference to change by $2d$ and each diagonal by $d$. These eight tests use disjoint raw coordinates, so taking $y_j=-2d\operatorname{sgn}(p_j)$ on the differences and $y_j=-d$ on the diagonals attains the minimum
+$$
+d=\left(2\sum_{\substack{1\le j\le6\\\text{symmetry tests}}}|p_j|+p_7+p_8\right)^{-1}.
+$$
+The interval calculation encloses $p$ by the inverse perturbation bound used above.
+
+After symmetrizing each matrix, the signed weights $-1/2,1/2,1$ on chains 3, 5, 6, respectively, give six strictly positive matrices. Their least eigenvalues are all at least $28379/10^{12}$, by the interval determinant divided by the upper trace. Yet every signed mixture violates temporal positivity even if each spin is allowed its own moment measure.
+
+For this last assertion take five single-clock squares, with rows $(\text{lag},\text{spin},u_E,u_B)$,
+$$
+(0,+,7,-5),\ (1,+,7,-2),\ (0,-,8,5),\ (1,-,0,1),\ (1,-,1,-8).
+$$
+Add three [two-clock squares](positive_diagonal_ward_sign.md) in the negative spin, with $(u_E,u_B,v_E,v_B)$ equal to $(0,4,1,-5),(0,6,1,-5),(1,-6,-1,3)$. Each integrates a squared real source against a positive matrix measure for that spin. Take these eight forms as the columns of $X$. Now all eight prices solving $Xp=-\mathbf1$ are positive, throughout the measured intervals. The reciprocal of the sum of the prices weighted by the absolute ordered-coefficient norms is at least $10143$ in the same units. It bounds from below the necessary largest ordered-entry change, even after symmetrization. The [exact replay](check_ward_projected_tests.py) includes the lift errors before taking the matrix inverse.
+
 Li Botao, human operator. OpenAI Codex calculation. Internal OpenAI Codex reviewer transfer_review separately checked the compression proof, its endpoint interpretation and the real symmetry condition, and reproduced the signed-weight bounds by rational elimination and Bernstein subdivision.
