@@ -1,0 +1,24 @@
+# N36 lag-11 two-pulse benchmark with the actual oriented sea
+
+On the native 36⁴ lattice at m=−1/2, take the flat field except at one spatial direction-one bond, at times 0 and 11. Both links are q=(399+40 n)/401 for a single unit Cartan axis n, and all other links are identity. The fixed chart from WARD_NATIVE_LAG11_DOUBLE_BATCH contains this field. This is a benchmark for a full native computation, not a sampled positive Gram or a Haar-ensemble sign. The AP seam remains in the actual fermion Green function.
+
+Use the clover and projector dictionary of WARD_N36_SAME_BOND_FIXED_FIELD_P: E=γ0γ1, B=2i γ1 Σ_{k=2,3} sin(p_k)γk with the same 1/4 leaves, dagger on the right, and projectors (I±γ0)/2. Spatial average is N⁻³ times the double spatial sum. Time average is N⁻¹ over the 36 origins, each evaluated using the lifted AP relative clock. Here the native electric shape sum e_t is sin ε times U_{t+1}−U_{t−1} and b_t=sin ε U_t, where U_t=1 on the two active clocks. Exact product sums at lag 11, in units sin² ε=1600/160801, are EE=2, BB=1, EB=BE=0. There are twelve nontrivial plaquettes of angle ε, hence the actual gauge Boltzmann factor relative to flat is exp(−β·24/401), β=4 log 36. We give undivided fermion/cofactor marks relative to the common flat *oriented* Pfaffian; multiply the displayed numbers by this gauge factor if forming the unnormalized joint integrand.
+
+## One exact AP Green function for the neutral reading and charged sea
+
+At spatial momentum p, put w=7/2−Σ cos(p_i), u=w²+1+Σ sin²(p_i), Δ=sqrt(u²−4w²), r=2w/(u+Δ). The inverse scalar denominator's temporal coefficient on 0≤t<36 is H_t=(r^t−r^(36−t))/(Δ(1+r^36)), extended antiperiodically. This follows by periodizing the real-line geometric solution of the constant second-order difference equation with alternating image signs. The real scalar coefficient of the Dirac numerator is A_t=wH_t−(H_{t-1}+H_{t+1})/2, and the temporal gamma coefficient is B_t=(H_{t-1}−H_{t+1})/2. For the four neutral clover readings (EE+, BB+, BB−, EE−), the spatial sums use respectively Q(A_t−B_t), QB_T(A_t+B_t), QB_T(A_t−B_t), Q(A_t+B_t), each divided by N³, multiplied by 1/8 or 1/2 for E or B, then by the corresponding time and spatial average and shape product. Q=2(1+cos p_1), B_T=sin² p_2+sin² p_3. Neutral propagation has no link perturbation. These coefficients are equivalent to the original finite N⁴ momentum sums, not an infinite-time pole approximation.
+
+At the four selected endpoints (0,0),(0,1),(11,0),(11,1), the free inverse has only Cl(γ0,γ1) components because transverse odd momentum sums vanish exactly. Use the real 2×2 irrep γ0=diag(1,−1), γ1=σ_x; the full four-spin representation gives multiplicity two. For displacement x along the bond axis, the diagonal entries are the spatial averages of cos(p_1 x)(A_t±B_t); both off-diagonals average sin(p_1 x)sin(p_1)H_t. The charged positive color has forward hop update −(e^{2iε}−1)(1−γ1)/2 and backward update −(e^{−2iε}−1)(1+γ1)/2. The selected 8×8 K=I+GV gives its relative Dirac determinant in the irrep. It is independently replayed through a 4×4 Sylvester reduction since each hop has rank one in this irrep. Opposite charged color gives conjugate determinants; hence the full Dirac relative determinant is |det K|⁴. Positive relative orientation follows by a real path turning on the chosen angle: the heavy anchor has singular floor 1/2, and the perturbation norm along this path is bounded by 4 sin ε<0.4. Thus the actual relative oriented sea is p(U)/p(flat)=|det K|² (not a modulus applied to an arbitrary signed field or a marked row).
+
+## Directed arithmetic result
+
+The 48-decimal directed interval for p(U)/p(flat) is [995124139934895881961202877006477282879054543767, 995124139934895881961202877006477282879054544096] ×10⁻⁴⁸. The native four undivided row intervals following the common flat Pfaffian normalization, also in units 10⁻⁴⁸, are:
+
+| row | lower | upper |
+| --- | ---: | ---: |
+| A+=EE+ | −21027774045630084253518109630454954 | −21027774045630084253518109630454952 |
+| U+=BB+ | 9578553286329270338567533123235949 | 9578553286329270338567533123235951 |
+| A−=BB− | −15085367869661716877869361831651739 | −15085367869661716877869361831651737 |
+| U−=EE− | 7758463702599902157038983949899145 | 7758463702599902157038983949899147 |
+
+Run the accompanying Node replay; its AP geometric path needs only 19³ spatial nodes, rigorous square-root and trigonometric enclosures, and the 8×8 and 4×4 complex interval eliminations with checked pivot floors. It checks both determinants overlap, verifies all-origin source correlations and Wilson action, and enforces explicit output windows. The division by flat oriented Pfaffian is a common normalization only, not division by the field-dependent sea. Both dominant readings are negative in this fixed fixture; the open unrestricted ensemble can have different signs. This does not supply B08.3.3 or score credit.
