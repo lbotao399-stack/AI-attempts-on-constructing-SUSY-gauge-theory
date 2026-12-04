@@ -215,6 +215,8 @@ $$
 $$
 Here $2\rho\sqrt{9U/8}\le U/25+225\rho^2/8$ and $0\le\rho\le1/400$. The [Lean replay](WardMomentExtrema.lean) checks this final scalar implication. The transfer and clover estimates supplying its hypotheses are proved above.
 
+A [three-clock test on the original diagonal values](ward_earlier_diagonal_drop.md) ends 4096 steps before the Ward insertion and bounds the finite numerator using a sharp positive spectral moment inequality.
+
 Li Botao, human operator. OpenAI Codex, derivation and 448-bit earlier-clock replay. Distinct OpenAI Codex AI reviewer transfer_review checked the original strip argument, derived the half-circle node selection and short-clock compact limit, and supplied the independent 200-bit compact replay. The same reviewer independently verified (4)–(6) and the period-90 enclosure by a 700-bit Pick-matrix calculation. For the nine-clock current test the reviewer checked both signed parities and the physical normalization, and independently bounded each residual polynomial by exact Sturm isolation of its derivative. The reviewer independently verified the fixed-offset compact limits and transport constants, and derived the supercurrent-only reduction and its two diagonal readings.
 
 [input]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/bbd6eed0788afefab3b4a2bd42dc1a7285d3b7ec

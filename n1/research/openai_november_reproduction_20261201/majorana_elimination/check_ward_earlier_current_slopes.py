@@ -56,6 +56,31 @@ def check_uniform_transport():
     assert 2/(Fraction(163,60)*last*signal) < Fraction(1,400)
     assert (Fraction(416,7*4031**2) + Fraction(416,7*last**2)) < signal/20
     assert Fraction(1,512)+Fraction(3,32)+Fraction(13,3200) < Fraction(1,10)
+    h = 2048
+    assert Fraction(4,9) < b**h < Fraction(1,2)
+    assert Fraction(4,9)*(1-Fraction(4,9)) > Fraction(2,9)
+    assert Fraction(1,3)*(1-Fraction(1,3)) == Fraction(2,9)
+    assert h/(32*Fraction(8,3)*(4*h-1)) < Fraction(1,324)
+    assert (Fraction(1,9)-Fraction(1,18))**2 == Fraction(1,324)
+    assert Fraction(1,81)-Fraction(1,324) == Fraction(1,108)
+    reflected = h/(Fraction(8,3)*(2**22+4*h-1))
+    assert Fraction(1,324)-Fraction(33,4)*reflected >= Fraction(1,648)
+    assert Fraction(1,108)-4*reflected >= Fraction(1,128)
+    assert Fraction(2,648*128) == Fraction(1,41472)
+    small = Fraction(1, 2**16)
+    late = 2**28
+    assert Fraction(4*h,late+8*h) < Fraction(1,18) and 4/small == 2**18
+    assert 4*(4*h)/(Fraction(8,3)*(late+4*h)) < Fraction(1,20000)
+    assert Fraction(2,9)+Fraction(1,20000) < Fraction(12,25)**2
+    assert 2*small < Fraction(1,128)**2
+    assert (Fraction(1,9)-Fraction(1,128))**2 > Fraction(1,100)
+    assert (Fraction(12,25)+Fraction(1,128))**2 < Fraction(1,4)
+    assert h/(Fraction(27,10)*(4*h-1)) < Fraction(3,32)
+    assert Fraction(3,32*256)+8*h/(Fraction(8,3)*(late+4*h-1)) < Fraction(1,2500)
+    assert Fraction(1,81)-Fraction(1,2500) > Fraction(1,84)
+    assert Fraction(1,8400)-Fraction(1,10000) == Fraction(1,52500)
+    assert (Fraction(3,32)*(1+small)+Fraction(2,2500))/4 < Fraction(1,42)
+    assert Fraction(21,41472*h) == Fraction(7,13824*h)
     for electric in (Fraction(1), Fraction(2)):
         assert 2/(3*electric+2) >= Fraction(1,4)
         fraction = electric/(2*electric+1)
