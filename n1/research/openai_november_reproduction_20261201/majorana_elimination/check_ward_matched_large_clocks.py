@@ -9,8 +9,10 @@ import json
 import lzma
 import struct
 
+from sympy import Matrix
+
 from check_heavy_ward_reflection import readings
-from check_rhmc_ward_continued_fields import certified, read_receipt
+from check_rhmc_ward_continued_fields import center_rows, certified, read_receipt
 from check_rhmc_ward_first_batches import mean, mean_rows
 from check_rhmc_ward_multiperiod import decimal_bounds
 from check_ward_scalar_clock_orbits import full_spin_rows, ordered_wronskians
@@ -18,7 +20,10 @@ from check_ward_thermal_planes import certified_planes, load
 from check_winding_origins import determinant, difference, half, times
 
 here = Path(__file__).resolve().parent
-packet_pins = {42: '186e4cc7780cc1e0003948a3e0dd14e8e65f0d9c00389c9f96b88c37c2b9137b'}
+packet_pins = {
+    42: '186e4cc7780cc1e0003948a3e0dd14e8e65f0d9c00389c9f96b88c37c2b9137b',
+    48: '3c84a6dcb7c42445b7e6e608c25336ba0de9a762d7b2c98d1f494c81c09d47f0',
+}
 
 
 def matched_fields(period, archive, sign):
@@ -89,24 +94,26 @@ def positive_clock_separator(planes, period, clocks, weights):
     return max(hi for lo,hi in prices)
 
 
-def signed_product_clock_bound(planes):
-    """Enclose the quadratic form and its response to single-history row errors."""
-    clocks = (7, 16, 17, 18, 19, 20)
-    weights = (1, 33954, 54792, 70908, 176995, 315989)
-    ordered = ordered_wronskians(planes, clocks, F(0), target=14)
+def signed_product_clock_bound(planes, clocks=(7, 16, 17, 18, 19, 20),
+                               weights=(1, 33954, 54792, 70908, 176995, 315989),
+                               target=14, scale=(1, 1, 1)):
+    """Enclose a symmetric clock form and its response to single-history row errors."""
+    normalization = sum(map(abs, weights))
+    ordered = ordered_wronskians(planes, clocks, F(0), target=target)
     entries = {}
     for i, k in combinations_with_replacement(range(len(planes)), 2):
         marks = [mean([ordered[i, k, j], ordered[k, i, j]]) for j in clocks]
         entries[i, k] = entries[k, i] = tuple(
-            sum(w * value for w, value in zip(weights, column, strict=True)) / sum(weights)
-            for column in zip(*marks, strict=True)
+            sum(w * mark[end if w >= 0 else 1-end]
+                for w, mark in zip(weights, marks, strict=True)) / normalization
+            for end in (0, 1)
         )
     upper = [
-        entries[i, i][1] + sum(max(map(abs, entries[i, k]))
+        entries[i, i][1] + sum(F(scale[k], scale[i]) * max(map(abs, entries[i, k]))
                                for k in range(len(planes)) if i != k)
         for i in range(len(planes))
     ]
-    full = full_spin_rows(planes, clocks, F(0), 14)
+    full = full_spin_rows(planes, clocks, F(0), target)
     linear_cost = F(0)
     for j, weight in zip(clocks, weights, strict=True):
         for spin in (-1, 1):
@@ -118,8 +125,53 @@ def signed_product_clock_bound(planes):
                 scaled = squared * 10**40
                 norm_upper = F(isqrt(scaled.numerator // scaled.denominator) + 1, 10**20)
                 assert norm_upper**2 >= squared
-                linear_cost += 2 * weight * norm_upper / sum(weights)
+                linear_cost += 2 * abs(weight) * norm_upper / normalization
     return upper, linear_cost
+
+
+def reflection_error(planes, period, clocks):
+    """Lower bound on the largest error in the six original spin readings."""
+    reflected = [period-j for j in clocks]
+    full = full_spin_rows(planes, list(clocks)+reflected, F(0), target=period//3)
+    box = [[difference(full[i,j,1],full[i,period-j,-1]) for j in clocks]
+           for i in range(len(planes))]
+    center = Matrix([[10**6*(lo+hi)/2 for lo,hi in row] for row in box])
+    radius = Matrix([[10**6*(hi-lo)/2 for lo,hi in row] for row in box])
+    inverse = center.inv()
+    price = inverse * Matrix.ones(len(planes), 1)
+    perturbation = inverse.applyfunc(abs)*radius
+    norm = max(sum(perturbation.col(i)) for i in range(len(clocks)))
+    assert norm < 1
+    if period == 48 and clocks == (3,4,45):
+        assert norm < F(1,40000) and sum(map(abs,price)) < F(69,250)
+    return (1-norm)/(2*10**6*sum(map(abs,price)))
+
+
+def include_period48_lifts(archive, sign, planes, direct):
+    """Charge the Wilson-weighted fundamental lifts of each measured adjoint field."""
+    scanner = archive['sources']['price03.py'].encode()
+    q = F(1, 240000)
+    tail = F(6*48**4, 80)*q**6/(1-q)
+    defect = tail/(1-tail)
+    allowance = 4*36*105*defect
+    for i, chain in enumerate((0, 1, 3)):
+        name = f'b08-queue04-48-{chain}-' + ('minus' if sign < 0 else 'plus')
+        job = archive['runs'][name]
+        field = json.loads(job['raw'].splitlines()[1])
+        scan = archive['lift_scans'][name]
+        assert scan['code'] == 0 and scan['allocation'] == job['account'].split('|')[0]
+        assert scan['field'] == field and field['accepted'] == 0
+        assert scan['scanner_sha256'] == sha256(scanner).hexdigest()
+        data = scan['result']
+        assert data['field_sha256'] == field['sha256'] and data['period'] == 48
+        assert data['units'] == 65536 and data['half_trace_error_per_face'] == '1/250'
+        floors = data['redistributed_floors']
+        assert len(floors) == 16 and max(floors) == (48630, 40011, 35973)[i]
+        price = F(max(floors), 65536) - F(1, 250)
+        assert (80/q)**1250 < 48**int(10000*price)
+        planes[i] = {k: (lo-allowance, hi+allowance) for k, (lo, hi) in planes[i].items()}
+        direct[i] = center_rows(direct[i], defect)
+    assert allowance < F(32, 10**24)
 
 
 def parent_link_replay(path, archive):
@@ -154,6 +206,21 @@ def replay(period):
     assert len({r['account'].split('|')[0] for r in archive['runs'].values()})==6
     for sign in (-1,1):
         planes,direct,accepted,fields = matched_fields(period,archive,sign)
+        if period == 48:
+            include_period48_lifts(archive, sign, planes, direct)
+            for clocks, floor in (((3,4,45), F(181,10**8)), ((31,32,33), F(54,10**9))):
+                lower = reflection_error(planes, period, clocks)
+                assert lower > floor
+                print(period, sign, clocks, 'one-history error floor in trillionths', int(lower*10**12))
+            bound = positive_clock_separator(planes, period, (8, 15), (1, 30000))
+            assert bound*10**18 < (-5873 if sign < 0 else -5743)
+            upper, linear = signed_product_clock_bound(
+                planes, (15,16,17,18,21,22,23), (1,-3,3,-1,48,-96,48), 16, (50,25,7))
+            print(period, sign, 'difference test, scaled row bounds',
+                  [decimal_bounds((v, v), 10**18) for v in upper])
+            assert max(upper) < -F(860, 10**18) and linear < F(936, 10**9)
+            q = F(9, 10**10)
+            assert linear*q + 4*q*q < F(860, 10**18) and q*q > 3*F(5, 10**10)**2
         if period == 42:
             bound = positive_clock_separator(planes, period, (7,17,19), (1,2**16,2**19))
             assert bound*10**18 < (-15450 if sign<0 else -15364)
@@ -175,6 +242,9 @@ def replay(period):
                 else:
                     assert data['short'][1]<0 and data['numerator'][1]<0
                     assert data['triple'][2][0]>data['triple'][1][1]
+            if period == 48:
+                assert accepted == [0,0,0] and data['short'][1] < 0
+                assert data['numerator'][0] > 0 and data['denominator'][0] > 0
             print(period, sign, accepted, 'distinct' if distinct else 'with replacement', data)
     return archive
 

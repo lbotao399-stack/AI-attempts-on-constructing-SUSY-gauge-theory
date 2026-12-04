@@ -1,4 +1,4 @@
-# The short-clock test and the signed numerator on matched period-42 fields
+# The short-clock test and the signed numerator on matched period-42 and period-48 fields
 
 Wilson–Majorana B08.3.3, [issue 107][issue], input [bbd6eed0][input]. At $N=42$ use the three archived [parents][parents] numbered 0, 2, 3, each with seven absolute-Pfaffian RHMC proposals at each sea mass $m=\pm1/2592$. Each measurement uses the same valence mass and the six origins $0,7,14,21,28,35$. The paired seeds are the same across masses. Each mass accepted respectively 0, 4 and 4 proposals. The [six complete cluster receipts][data] include $36$ origin measurements, their ordered planes at all $42$ lags and unfiltered direct Ward rows. There were four direct spin solves and four plane solves per origin.
 
@@ -45,6 +45,27 @@ $$
 $$
 For $q=7/(2\cdot10^{10})$ one has $(3974/10^9)q+4q^2<1414/10^{18}$. Physical positivity forces $\epsilon>q\|w\|_2\ge q/\sqrt3>2/10^{10}$. This lower bound is in the original one-history reading units. The implication from the row bounds to the quadratic estimate and this last scalar implication were checked in [Lean 4.32.0](WardMomentExtrema.lean) with `--trust=0`; the Python replay supplies the rational interval premises.
 
+## Period 48
+
+At each sea and valence mass $m=\pm1/2592$ the seven proposals on each of parents $0,1,3$ were rejected. The [six receipts][data48] contain the ordered planes at every lag from eight equally spaced origins per field. A scan attached to each allocation pins its actual measured file. The smallest of the three redistribution maxima is $35973/65536$. The [fundamental-lift contour bound][lift] with $q=1/240000$ gives defect probability at most $[6\cdot48^4 q^6/(80(1-q))]/[1-6\cdot48^4q^6/(80(1-q))]$. Multiplication by $4\cdot36\cdot105$ costs less than $32/10^{24}$ per ordered plane coordinate. The following enclosures include the lifts and solver errors.
+
+| Mass | Pair sampling | $10^{18}P(16)$ | $10^{18}\widehat\delta(16)$ |
+|---|---|---:|---:|
+| $-1/2592$ | Distinct | $[93033,93057]$ | $[77110,77170]$ |
+| $-1/2592$ | With replacement | $[147599,147623]$ | $[207365,207425]$ |
+| $1/2592$ | Distinct | $[91465,91487]$ | $[76249,76304]$ |
+| $1/2592$ | With replacement | $[144960,144982]$ | $[203555,203610]$ |
+
+Every convex mixture of symmetrized pairs violates positivity at clock $8$ or $15$. The maximum of $[W(8)+30000W(15)]/30001$ is below $-5873/10^{18}$ and $-5743/10^{18}$ at the respective masses.
+
+For arbitrary real normalized single-field weights take $\Delta W(j)=W(j)-W(j+1)$. The physical statistic $[48\Delta^2 W(21)+\Delta^3 W(15)]/200$ is nonnegative. Each positive-gap term in $W$ has clock factor $\sinh[(24-j)v]$. Applying $\Delta$ changes $\sinh$ into $\cosh$ and conversely, shifts the argument by $-v/2$ and multiplies by $2\sinh(v/2)$. Both resulting arguments are positive. The absolute sum of the expanded clock coefficients after division by 200 is one. For the measured matrix use $d=(50,25,7)$ in parent order. The upper bounds for $M_{ii}+\sum_{k\ne i\;\mathrm{fields}}(d_k/d_i)|M_{ik}|$ are strictly below $(-864,-911,-988)/10^{18}$ at negative mass and $(-869,-1037,-1207)/10^{18}$ at positive mass. Weighted Young's inequality on each cross term gives $w^TMw<-(860/10^{18})\|w\|_2^2$. The linear error cost in the single-history estimate above is less than $936/10^9$. Since $(936/10^9)(9/10^{10})+4(9/10^{10})^2<860/10^{18}$, at least one full spin reading misses its physical value by more than $5/10^{10}$.
+
+Coherent adjunction also gives $p_+(j)=p_-(48-j)$ on the complete signed vacuum. For each field $i$ and clock $j\in\{3,4,45\}$ form the matrix entries $10^6[p_{+,i}(j)-p_{-,i}(48-j)]$. Write $A$ and $B$ for the interval midpoint and radius matrices. The exact matrix $R$ obeys $|R-A|\le B$ entrywise. With the induced column-sum norm, $\|A^{-1}\mathbf1\|_1<69/250$ and $\|\,|A^{-1}|B\,\|_1<1/40000$. Hence $Rp=\mathbf1$ has $\|p\|_1<(69/250)/(1-1/40000)$ by the Neumann series. Every normalized real $w$ has $w^TRp=1$. If the six spin readings all miss by at most $\epsilon$, reflection gives $1\le 2\cdot10^6\epsilon\|p\|_1$. Thus
+$$
+ \epsilon>\frac{13333}{7360000000}>\frac{181}{10^8}.
+$$
+Using clocks $31,32,33$ and their reflections $17,16,15$ gives $\epsilon>54/10^9$ already within the physical three-clock stencil and its reflection. These separations apply to the eight sampled time origins at each mass. Internal OpenAI Codex AI reviewer scope_review independently reconstructed the ordered rows, propagated the lift bounds and checked the two-clock and curvature tests, and derived and checked the reflection bounds.
+
 Li Botao, human operator. OpenAI Codex ran the simulations and derived the three-clock and six-clock bounds. Internal OpenAI Codex AI reviewer scope_review independently replayed the direct and split rows, the parent-0 payload comparison, both clock separations, and the single-history lower bound using all 24 ordered entries per spin and clock. [Exact interval replay][check]
 
 [input]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/bbd6eed0788afefab3b4a2bd42dc1a7285d3b7ec
@@ -54,3 +75,6 @@ Li Botao, human operator. OpenAI Codex ran the simulations and derived the three
 [parents]: rhmc_ward_continued_fields.md
 [strip]: ward_clock_strip.md
 [pair]: physical_ward_secant_variance.md
+
+[data48]: ward_matched_clocks48.json.xz
+[lift]: check_ward_ordered_third48.py
