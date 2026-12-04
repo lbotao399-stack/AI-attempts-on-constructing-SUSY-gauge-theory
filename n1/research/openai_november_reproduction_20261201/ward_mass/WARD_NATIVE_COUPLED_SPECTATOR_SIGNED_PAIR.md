@@ -1,0 +1,40 @@
+# Coupled native Ward spectator pair at the physical heavy cutoff
+
+At \(N=36,\ m=-1/2,\ \beta=4\log36\), keep the actual direction-one links at clocks \(0,11\) fixed at \((399/401,40/401,0,0)\) in quaternion coordinates, on the same spatial bond as WARD_NATIVE_THREE_PULSE_FULL_RADIAL_ABSOLUTE. Now vary both actual links at clocks \(5,6\) on that bond. Both are true adjacent dynamical Wilson links in the conditional; the other exterior links are fixed as specified. The original absolute and signed observables are not replaced by a determinant of the link law alone. The complete cofactor rows use all four links, both source clover factors, and the original AP clock conventions. The original separated source-origin audit confirms that none of the six rows treats clocks \(5,6\) as a direct marked source.
+
+## Exact coupled conditional, not two independent link laws
+
+Each active link has five identity exterior staples and one shared temporal plaquette. Writing \(x=(x_0,X),y=(y_0,Y)\), the joint Wilson factor, expressed relative to its value at the identity pair, is
+\[
+ \exp\{\beta[5(x_0-1)+5(y_0-1)+x\cdot y-1]\}.
+\]
+The frozen links at clocks \(0,11\) do not enter any of these eleven plaquettes. The sharing coefficient is positive since the temporal plaquette contains \(U_5 U_6^{-1}\); the two-link factor is not a product. As an independent directed measure audit, the full weighted Haar partition in these units lies in \((1.03808496238,1.03808496239)\,10^{-6}\). Each transverse component has mean zero, but \(\mathbb E[x_1y_1]\in(0.00193504766424,0.00193504766426)\) and correlation \((0.16443723567,0.16443723568)\); omitting the shared plaquette makes that correlation identically zero. The actual mean of \(x_0\) is about \(0.98208094\), versus \(0.97914489\) for independent five-staple draws. These are measure checks, not a measured correlation of the marked Pfaffian.
+
+For explicit monomial moments let \(T_{i,k}=\mathbb E_{S^3}[s_0^i(1-s_0^2)^k e^{5\beta(s_0-1)}]\). Expand the single exponential; the surviving terms after axial reflection are nonnegative and each base moment is the elementary beta moment \(s_0^2\sim{\rm Beta}(1/2,3/2)\). For \(x_0^a y_0^bX^\alpha Y^\gamma\), expand \(e^{\beta x_0 y_0}e^{\beta X\cdot Y}\). If \(l\) is the number of transverse contractions, the angular factor is
+\[
+ C_l(\alpha,\gamma)=\sum_{|\eta|=l}{l!\over\eta!}\mathbb E_{S^2}[n^{\alpha+\eta}]\mathbb E_{S^2}[n^{\gamma+\eta}].
+\]
+The moments vanish in odd individual parity and otherwise equal the product of odd double factorials divided by the dimension-three factorial. Compute \(C_l\) as a three-way binomial convolution. The radial weights in term \((i,l)\) are \(T_{i+a,(|\alpha|+l)/2}T_{i+b,(|\gamma|+l)/2}\), and the coefficient is \(e^{-\beta}\beta^{i+l}C_l/(i!l!)\). The omitted terms at total order \(i+l>L\) are bounded by the scalar exponential tail because \(|x_0y_0|+|X\cdot Y|\le1\) pointwise. This tail is available for any monomial moment, not just a scalar partition. Dividing by the actual positive paired partition gives the normalized moments, with directed intervals. The measure audit uses more Taylor orders and also differentiates the transverse shared weight independently before comparing with its variance.
+
+## Degree-four native row reconstruction in each spectator
+
+Each active link changes two directed bond terms in the native compressed free-to-field matrix. For orientation \(\pm\) at either endpoint, the \(2\times2\) incoming spin factor is proportional to \(\begin{psmallmatrix}1&\pm1\\\pm1&1\end{psmallmatrix}\), of rank one, tensor the color factor \(R^{\pm1}-I\). In the preconditioned matrix the free kernel is on the left and does not change this factorization on columns. Each of the two active orientation groups therefore contributes only through zero-order, first or second minors of the same \(3\times3\) color factor: grouped multilinearity in the columns, or Cauchy–Binet, enforces the minors rather than independent products of entries. The first minors are quadratic in the quaternion; \({\rm adj}(R-I)=4XX^T\), so second minors are quadratic as well; the third determinant vanishes. The same identities hold with \(R^{-1}\). Multiplying the two oriented factors gives degree at most four in each spectator, even under its center sign. The cofactor contraction is a bordered determinant. Its field-varying bottom row, obtained from the same native \(TV\) correction, stacks another left reader onto the *same* factorization; the appended column and free scalar do not depend on either spectator. Therefore degree four applies to every original raw row including the signed vacuum. This count does not apply unchanged to variables carrying the marked source clover.
+
+Homogenize to degree four separately on each \(S^3\). In the affine chart \(q=(1,v)/\sqrt{1+|v|^2}\), multiply by \((1+|v|^2)^2\) for each spectator to obtain a degree-four polynomial in three variables. Its \(35\) coefficients are determined by exact Newton differences at the simplex nodes \(v=(i,j,k)/16\), \(i+j+k\le4\), applied separately on each link. Consequently the two-link conditional integrals use \(35^2=1225\) actual native 48-dimensional cofactor solves, rather than tensor quadrature of each unreduced determinant. Evaluate all coupled monomial integrals with directed arithmetic and check three off-grid pairs on all seven independent original outputs.
+
+The source support, orientation, unnormalized free units, and both independent histories are identical to the prior fixtures. This integration eliminates **two** true, mutually coupled exterior degrees of freedom of the previous predictor, but keeps all other links fixed. The positive vacuum interval does not identify the absolute mark over this pair as its signed value. The original signed contraction uses products of integrated rows, never the conditional mean of an already multiplied same-history contraction.
+
+## Native marked outputs and a certified absolute-mark acceptance floor
+
+The physical replay uses 1,228 native solves (including the three validation pairs). The Wilson-only expectation of the raw vacuum lies in \((0.97828336880,0.97828336881)\), and products of the genuine paired conditional means give
+\[
+\begin{aligned}
+-1.274348538\,10^{-28}&<P<-1.274348537\,10^{-28},\\
+1.443576564\,10^{-28}&<\widehat\delta<1.443576565\,10^{-28}.
+\end{aligned}
+\]
+In particular the two coupled spectators do not flip these signs on this exterior. The numerical signs of the six integrated raw rows are \(+,-,-,+,+,-\). Their fixed-field signs over the entire pair were **not** inferred from the averaged signs.
+
+Retain the actual \(A=|p_{\rm vac}|+10^{13}\sum_j|p_j|\). The directed homogeneous coefficients give an upper envelope: the monomial \(x^\nu\) on \(S^3\), \(|\nu|=4\), has maximum absolute value \(\prod_{k:\nu_k>0}(\nu_k/4)^{\nu_k/2}\) by scalar weighted AM–GM (and equality at \(x_k^2=\nu_k/4\)). Apply the product of two such bounds and sum coefficient magnitudes with the original row weights. This supplies \(M<52.722\) on the **entire** pair, not just interpolation nodes. Conversely, \(\mathbb E_W A\ge\sum_j\lambda_j|\mathbb E_W p_j|>1.49969\) under the actual coupled Wilson law. The resulting native absolute-mark acceptance exceeds \(0.0284\) given an exact Wilson pair draw. The aligned five-staple pair also has the independent conservative Wilson proposal bound \(p_W>0.9923\) from WARD_NATIVE_COUPLED_STAR_HEATBATH, hence the total pivot-and-mark acceptance exceeds \(0.0282\) here. This gives a genuine local heat-bath cost on these fixed exterior links; no physical absolute mark is replaced by its signed average. Absolute-reference normalization of the two signed contractions divides each by the square of the same strictly positive expectation and hence preserves the displayed signs.
+
+No bound here selects the sign in the unrestricted Haar/Pf exterior or at arbitrary cutoffs. In particular the two original source links at clocks \(0,11\) are frozen and aligned; their conditional angular integration is not implied by the comparatively large signed values above.
