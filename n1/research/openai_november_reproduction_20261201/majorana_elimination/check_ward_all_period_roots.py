@@ -35,13 +35,16 @@ def modes(cutoff, period):
     return out
 
 
-def determinants(lower_h, upper_h, sector, period=None, *, derivative=False, fourth_power=False):
+def determinants(lower_h, upper_h, sector, period=None, *, derivative=False, fourth_power=False, ratio_slope=False):
     """Evaluate the divided pole sums. sector is a mass fraction, or N^4 m in fourth-power mode."""
     h = box(lower_h, upper_h)
     hh = (h*h).nonnegative_part()
     # end = N/(2592+N), the absolute scaled endpoint mass.
     end = 1/(1+2592*h)
-    if fourth_power:
+    if ratio_slope:
+        assert derivative and not fourth_power
+        lam = box(-840,-760)*h*hh
+    elif fourth_power:
         assert not derivative
         lam = sector*h*hh
     else:
@@ -63,6 +66,7 @@ def determinants(lower_h, upper_h, sector, period=None, *, derivative=False, fou
         vf_prime = vf*(rational(Fraction(1,3))-h-occupation)/a
         vr_prime = vr*(rational(Fraction(2,3))-h-occupation)/a
         sm_prime = (1+1/a**2)/2
+        p0_prime, p1_prime = 3*(vf_prime+vr_prime)/2, (vf_prime-vr_prime)/2
         x0_prime = sm_prime*(vf-vr)+sm*(vf_prime-vr_prime)
         x1_prime = sm_prime*(vf+vr)+sm*(vf_prime+vr_prime)
         d0_prime, d1_prime = 3*x0_prime/2, x1_prime/2
@@ -124,6 +128,10 @@ def determinants(lower_h, upper_h, sector, period=None, *, derivative=False, fou
             dv_prime = alpha_prime*g+alpha*g_prime+beta_prime*f+beta*f_prime
             even_prime = alpha_prime*all_arcs+alpha*all_prime+beta_prime*fg+beta*fg_prime
             # Include the common weight derivative in each product rule.
+            if ratio_slope:
+                p0_prime += pole*((e+b)*(all_prime+log_pole_prime*all_arcs)
+                                  +2*(cross_prime*fg+cross*(fg_prime+log_pole_prime*fg)))
+                p1_prime += pole*be*(spin_prime*f+spin*(f_prime+log_pole_prime*f))
             du_prime += log_pole_prime*du
             dv_prime += log_pole_prime*dv
             even_prime += log_pole_prime*even
@@ -146,10 +154,17 @@ def determinants(lower_h, upper_h, sector, period=None, *, derivative=False, fou
         d1,x1 = d1+odd_tail,x1+odd_tail
         if derivative:
             d0_prime,d1_prime,x0_prime,x1_prime = [v+tail for v in (d0_prime,d1_prime,x0_prime,x1_prime)]
+            if ratio_slope:
+                p0_prime,p1_prime = p0_prime+tail,p1_prime+tail
     if fourth_power:
         return d1*x0-d0*x1
+    denominator = p1*x1-p0*x0
     if derivative:
-        return d1_prime*x0+d1*x0_prime-d0_prime*x1-d0*x1_prime, p1*x1-p0*x0
+        slope = d1_prime*x0+d1*x0_prime-d0_prime*x1-d0*x1_prime
+        if ratio_slope:
+            change = p1_prime*x1+p1*x1_prime-p0_prime*x0-p0*x0_prime
+            return (slope-(d1*x0-d0*x1)*change/denominator)/denominator
+        return slope, denominator
     # With the source's common spin/color factor suppressed, N^10 P/4 and N^9 delta_hat/4.
     return d1*x0-d0*x1, p1*x1-p0*x0
 
@@ -185,6 +200,12 @@ def verify():
         right = determinants(lo,hi,-760,n,fourth_power=True)
         assert left < -300 and right > 380
     print('29 inverse-period cells: N^13 P/4 below -300 or above 380 at N^4 m=-840 or -760')
+    slopes = (39,42,45,48,51,54,57,60,63,66,69,72,75,81,87,93,99,108,114,126,
+              150,177,201,303,405,813,1629,3261,6525,13053,26109,52221,82941,None)
+    for lo,hi,n in periods(slopes,24):
+        result = determinants(lo,hi,None,n,derivative=True,ratio_slope=True)
+        assert rational(Fraction(99,100)) < result and result < rational(Fraction(101,100))
+    print('34 inverse-period cells: the full Ward-ratio mass derivative lies between 0.99 and 1.01')
     assert 840*(39+2592) < 39**4
 
 

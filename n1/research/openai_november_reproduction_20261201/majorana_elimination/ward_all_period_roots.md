@@ -6,6 +6,12 @@ For every $N=39,42,45,\ldots$ there exists $g_N^*>0$ such that for **every** $0<
 $$
                    -840<N^4m_{*,N}(g)<-760 .
 $$
+Throughout the closed interval $-840\le N^4m\le-760$ the physical calibration satisfies
+$$
+ \frac{99}{100}<\partial_m\mathfrak m_N(m,g)<\frac{101}{100},\qquad
+ \frac{99}{100}|m-m_{*,N}(g)|\le|\mathfrak m_N(m,g)|
+ \le\frac{101}{100}|m-m_{*,N}(g)|.
+$$
 At the preceding required cutoff $N=36$ the [compact exclusion](fixed_period_compact_ward_sign.md) gives a strictly positive numerator throughout $|m|\le1/2592$ for sufficiently small $g$. Thus the weak-coupling classifications now cover every required period. The [large-period whole-cap theorem](fixed_period_compact_ward_sign.md#exactly-one-physical-zero-on-the-entire-mass-cap-at-large-fixed-period) also excludes additional zeros outside this search interval for sufficiently large fixed $N$.
 
 ## Finite pole determinants
@@ -57,6 +63,7 @@ On $|m|\le1/(N+2592)$ the scaled mass obeys $|\lambda|\le1/(1+2592h)$. On the tw
 | $\partial_\lambda(d_1x_0-d_0x_1)$ | whole search interval | $>25$ |
 | $d_1x_0-d_0x_1$ | lower, upper search endpoint | $<-1/25$, $>1$ |
 | $N^3(d_1x_0-d_0x_1)$ | $\mu=-840,-760$ | $<-300$, $>380$ |
+| $\partial_m\mathfrak m_N$ | $-840\le N^4m\le-760$ | $(99/100,101/100)$ |
 
 The [Arb replay](check_ward_all_period_roots.py) covers 22 closed inverse-period cells (eight mass intervals per cell for the derivative) and 29 inverse-period cells for the narrower faces. It treats $N=39,42,45,48$ exactly through the Nyquist boundary with spatial cutoff 24; the cutoff-42 replay does so through $N=84$. Every remaining retained nonzero coordinate has both signs. At $h=0$ all kernels are continued through their removable singularities. For $y_i/h^2$ use $2(\pi j_i)^2[\sin(\pi j_i h)/(\pi j_i h)]^2$ at integer spatial index $j_i$; the sinc function decreases on the retained half-zone. For $N E_{\rm pole}$ use the decreasing quotient $\operatorname{arsinh}(z)/z$ with $z=\sqrt{(\cosh E_{\rm pole}-1)/2}$. For the zero mode,
 $$
@@ -77,7 +84,9 @@ Here are constants for direct replay of the tail. The source bounds give $E\le16
 
 On $l\ge25$ the $\lambda$ derivative of the logarithm of each complete positive arc weight has magnitude below $3$. The spin derivative is bounded by $11/l$, and $|\partial_\lambda C|\le5C/l$ by the differentiated dispersion. Thus an amplitude derivative costs at most $54000\xi^2/l$. The derivative of the centered multiplier costs at most $94$ by $\cosh(E_{\rm f}+\omega)/A<94$. Multiplying the product-rule bounds by $(9/50)N/\xi$, then by the four arcs and the shell count, bounds every scaled row and each differentiated centered row by $5\cdot10^8 l^4e^{-29l/18}$ per shell. For the odd rows divided by $h^3$, $l\ge43$ gives $|x|/h^3\le3125 l^3$ by $w/h^2\le60l^2$ and the displayed Wilson scalar. Those two shell contributions are at most $2\cdot10^{12} l^7 e^{-29l/18}$. In either case the first omitted term divided by one minus the first consecutive-shell ratio bounds the omitted series.
 
-At a fixed $N$ the [compact theorem][transfer] is uniform in the whole mass interval with one mass derivative. All four strict estimates survive for sufficiently small $g>0$ in the coupling-divided readings. The positive denominator makes the zero admissible. The numerator has positive derivative throughout and changes sign strictly inside the two $N^{-4}$ faces. This proves the claim with the original signed vacuum and both independent histories. For any finite collection of periods from $39$ onward the minimum of $g_N^{*\,2}\log N$ supplies a common positive interval for the running parameter $K$. Its extension to a fixed nonzero $K$ on infinitely many periods remains open; the weak interval at $N=36$ already has positive numerator on the entire original cap.
+To obtain the mass response throughout the narrower interval, differentiate both product differences in the displayed pole determinant formula before taking their quotient. Since $\lambda=Nm$, the factor $1/N$ in the mass ratio cancels the factor $N$ from differentiation. The 34 further inverse-period cells enclose the full quotient derivative, including the term proportional to the numerator times the denominator derivative away from the root.
+
+At a fixed $N$ the [compact theorem][transfer] is uniform in the whole mass interval with one mass derivative. All five strict estimates survive for sufficiently small $g>0$ in the coupling-divided readings. The positive denominator makes the zero admissible. The numerator has positive derivative throughout and changes sign between the two $N^{-4}$ faces. Integrating the ratio derivative from the zero gives the stated two-sided fit. This proves the claim with the original signed vacuum and both independent histories. For any finite collection of periods from $39$ onward the minimum of $g_N^{*\,2}\log N$ supplies a common positive interval for the running parameter $K$. Its extension to a fixed nonzero $K$ on infinitely many periods remains open; the weak interval at $N=36$ already has positive numerator on the entire original cap.
 
 On the compatible fixed-physical-period tori of the [separated odd-source theorem](../continuum/x3_b08_full_tube_odd_source_vanishing.md), $\beta=4\log(N)/K$ for any fixed $K>0$. Any hypothetical sequence inside this $N^{-4}$ bracket there has $-\beta m\le3360\log(N)/(KN^4)\to0$. The theorem forces its fixed-degree separated odd-source limits to vanish under its stated smearing, support and polynomial-normalization hypotheses. An interacting calibration that retains a nonzero such limit must leave the bracket on that running trajectory.
 
