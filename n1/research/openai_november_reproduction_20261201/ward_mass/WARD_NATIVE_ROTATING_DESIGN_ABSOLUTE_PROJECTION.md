@@ -1,0 +1,29 @@
+# Exact rotating-design projection of the native absolute Ward reference
+
+Fix any exterior (no commutation assumption) and one active unfixed link \(q\in S^3\). The genuine Wilson factor is \(\exp(h\cdot q)\), \(h\in\mathbb R^4\) the actual staple. Choose the axis \(\widehat h\), arbitrary if \(h=0\), write \(q=x\widehat h+\sqrt{1-x^2}\,n\) with \(n\) on the unit transverse \(S^2\). The Wilson factor depends only on \(x\). Let \(F(q)\) be the complete original vector of signed undivided Ward and vacuum rows in their audited orientation, with degree at most \(d\) in that link. Use \(d=10\) only for the archived complete separated two-clover tape; use the actual higher degree or a different algorithm for differentiated contacts. Retain the original absolute importance reference \(A(q)=\sum_j\lambda_j|F_j(q)|\), \(\lambda_j>0\). Coincident AP source contractions stay within their original row. Unrelated fermion histories are still sampled independently.
+
+## Finite exact numerator without approximating the absolute denominator
+
+Let \(n_i,w_i>0,\ \sum_iw_i=1\) be a positive sphere cubature exact for degree \(d\). One explicit option uses \(d+1\) equally spaced azimuths and \(m=\lceil(d+1)/2\rceil\) Gauss–Legendre latitudes, so 66 points for \(d=10\). Every monomial has azimuthal modes \(|k|\le d\), so the azimuth sum kills all nonconstant terms exactly. The constant part contains only even total transverse-plane degree and is a polynomial through degree \(d\) in latitude, integrated by Gauss–Legendre. Exactness holds after *every* rotation. The normalized quadrature weights are positive, independently of the row signs. In particular, for any rotation \(R\) the signed sum
+\[
+ N(x)=\sum_i w_i F(x,\ R n_i)
+\]
+is precisely the Haar angular mean, independent of \(R\), even when the exterior has two or more noncommuting axes. Equivalently \(N\) is polynomial in \(x\) through degree \(d\): odd angular powers vanish, and each even radial power contributes a power of \(1-x^2\). The cubature denominator \(D(R,x)=\sum_i w_i A(x,Rn_i)\) is in general not Haar angular mean; replacing \(D\) by an unvalidated value biases the original importance readout.
+
+To use \(D\) exactly, start from a captured sample of the **existing original positive reference**, retaining its actual exterior and \(x,n\). Independently choose \(i\sim(w_i)\), and conditionally draw \(R\) Haar-uniform on the stabilizer coset \(R n_i=n\). Then at fixed exterior and \(x\) the joint density in \(i,R\) is proportional to \(w_i A(x,Rn_i)\) relative to counting times Haar rotation. This follows by disintegrating unweighted Haar \(R\) along \(Rn_i\); the surface law is uniform and every normalized circle fiber is Haar. Thus forgetting \(i\) gives precisely the rotation density proportional to \(D\), without estimating any new normalizer, fitting an exterior law, or changing the original exterior/axial marginal. Given \(R\), the index posterior is \(w_i A_i/D\), and
+\[
+ E[F/A\mid R,x,\mathrm{ext}]=N(x)/D(R,x).
+\]
+Zero \(A_i\) gives zero posterior weight; use zero on a zero-\(D\) fiber which has zero orbit probability. Triangle inequality gives \(D\ge\sum_j\lambda_j|N_j(x)|\). This is a genuine Rao–Blackwell projection of the original bounded readout; signed transverse fluctuations vanish from the numerator exactly, and the remaining transverse randomness is a single positive denominator. Cluster the angular design *within* a single history prior to multiplying two independent projected histories. Pair reuse may then use the off-diagonal U-statistic; no same-history contractions are substituted.
+
+## Exact residual covariance and a useful special case
+
+At fixed \((x,\mathrm{ext})\), put \(\bar A=\int A(x,n)\,d\sigma(n)=\int D(R)\,dR\). The full angular Rao–Blackwell output is \(N/\bar A\). The finite design output's excess conditional covariance over that ideal is exactly
+\[
+ NN^T\left[\frac{\int_{\{D>0\}}D^{-1}\,dR}{\bar A}-\frac1{\bar A^2}\right]
+\]
+when \(N\ne0\), with zero covariance when \(N=0\). The bracket is nonnegative by Jensen and is bounded if \(D\ge\sum_j\lambda_j|N_j|>0\). More quantitatively, putting \(t=D/\bar A\), the bracket is \(\bar A^{-2}E[(t-1)^2/t]\) if \(N\ne0\), from \(E t=1\). This isolates *only* denominator anisotropy along one known vector per angular fiber, rather than estimating a six-row angular covariance with a small signed mean. If the reference includes a monitored baseline term imposing \(D\ge d_0>0\) on that true fiber, the bracket is at most \(\operatorname{Var}(D)/(\bar A^3d_0)\). This is conditional; after integrating the exterior these rank-one directions need not align.
+
+Under the untouched Wilson-only reference, \(A=1\), so \(D=1\) and the finite algorithm equals exact full angular projection for every rotation. Under the actual absolute reference it is no longer so, but matrix covariance of the original full readout can only decrease by conditional expectation. For any fixed symmetric Ward form \(B\), the independent-pair variance terms \(4\mu^TB\Sigma B\mu/n\) and \(2\mathrm{tr}(B\Sigma B\Sigma)/[n(n-1)]\) both decrease when \(\Sigma\) decreases in PSD order (the second by a tensor-product difference). With a selected group of outputs this applies to every real linear combination, so it is also a joint variance improvement. No ambient mixing, production throughput, or physical paired sign is inferred.
+
+The exact checker audits all monomials through degree 10 in azimuth/latitude, the degree-six quadrature orthogonality/division moment argument, and exact finite weighted-lift/readout and rank-one covariance examples. Degree only controls the signed numerator. The measured noncommuting mirror variance is not a contradiction: a single prescribed reflection only projects one angular involution, not the whole transverse sphere.
