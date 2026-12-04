@@ -33,8 +33,10 @@ For the [eight period-36 fields](ward_complete_origins.md), vary their probabili
 |---|---|---:|---:|---:|
 | $0,9,18,27$ | Original ordered | 107986 | 108010 | 8 |
 | $0,9,18,27$ | Symmetric part at each clock and spin | 40453 | 40475 | 10 |
+| All 36 | Original ordered | 20754 | 20779 | 11 |
+| All 36 | Symmetric part at each clock and spin | 4231 | 4258 | 8 |
 
-The second row allows the two measured real off-diagonal entries to be replaced by their average before comparison. Their discrepancy accounts for part of the first distance. Both lower bounds apply to the actual unrestricted physical readings, which have a common moment measure. The upper bounds use the listed finite moment models.
+The symmetric rows allow the two measured real off-diagonal entries to be replaced by their average before comparison. Their discrepancy accounts for part of the first distance. Both lower bounds apply to the actual unrestricted physical readings, which have a common moment measure. The upper bounds use the listed finite moment models.
 
 For the lower bound, contract the measured entries with the [stored integer coefficients](ward_matrix_moment_prices.json). They define a real symmetric matrix polynomial in $q$ by combining the two coefficients on each off-diagonal with their mean. At $q=0$ the electric diagonal and the determinant are strictly positive. Exact positive-axis root counts give zero for both polynomials, so the physical contraction is nonnegative. On each field the upper interval endpoint of the contraction divided by the sum of absolute ordered coefficients is negative, including an allowance of $10^{-17}$ for the fundamental lifts. Convexity gives the displayed lower endpoint for every weighting. For the upper bound use the stored nonnegative field weights and positive rational nodes with positive semidefinite rank-one matrix weights. Rational interval subtraction of each modeled moment from the weighted measured entries bounds all coordinates at once. [Exact replay](check_ward_matrix_moments.py)
 
@@ -73,5 +75,26 @@ $$
 (0,+,7,-5),\ (1,+,7,-2),\ (0,-,8,5),\ (1,-,0,1),\ (1,-,1,-8).
 $$
 Add three [two-clock squares](positive_diagonal_ward_sign.md) in the negative spin, with $(u_E,u_B,v_E,v_B)$ equal to $(0,4,1,-5),(0,6,1,-5),(1,-6,-1,3)$. Each integrates a squared real source against a positive matrix measure for that spin. Take these eight forms as the columns of $X$. Now all eight prices solving $Xp=-\mathbf1$ are positive, throughout the measured intervals. The reciprocal of the sum of the prices weighted by the absolute ordered-coefficient norms is at least $10143$ in the same units. It bounds from below the necessary largest ordered-entry change, even after symmetrization. The [exact replay](check_ward_projected_tests.py) includes the lift errors before taking the matrix inverse.
+
+## Complete period-36 signed mixtures
+
+The [additional Slurm receipts](ward_thermal_planes_full36.json.xz) supply the remaining 32 source times on each of the eight fields. Three seven-core jobs returned seven complete origins each before timing out. Jobs 6133084, 6133085 and 6133086 supplied the missing origins 33, 34 and 35 on chain 0. The [replay](check_ward_thermal_planes.py) checks all 288 field–origin pairs against the previous direct solves and their field hashes, and reconstructs all six direct readings from the ordered entries.
+
+| All 36 origins, arbitrary signed field weights of sum one | Lower bound in units of $10^{-12}$ | Upper bound in those units | Model nodes |
+|---|---:|---:|---:|
+| Original ordered entries | 4970 | 5168 | 10 |
+| Symmetric part at each clock and spin | 2031 | 2102 | 9 |
+
+The [six-coordinate period-36 calibration](ward_thermal_weight_floor.md) admits a zero with positive denominator. Even at that mixture the 24 ordered readings cannot come from a common physical measure. On the symmetric parts alone, chains 5, 6, 7 with weights $1,1,-1$ give six positive matrices with least eigenvalue at least $1137/10^{12}$. Eight single-spin squares still require an entry change of at least $1370/10^{12}$ for every signed mixture. [Reduced tests](check_ward_projected_tests.py)
+
+For the full lower certificates let $F$ have the eight test forms as columns in ordered-entry coordinates. In the ordered calculation they are the six symmetry differences and the negative-spin electric diagonals at $t,t+1$. For the symmetric data they are eight nonnegative one- or two-clock squares from the reduced tests. Retain $A,W,X,p$ from the four-origin calculation. With the positive target integer $c$ stored for this certificate, set
+$$
+ z=(AF)^{-1}(-c\mathbf1-Ap),\qquad K=|(AF)^{-1}|W|F|.
+$$
+For each true $X$ in the measured intervals the exact corrected price is $p+F(z+v)$ with $X[p+F(z+v)]=-c\mathbf1$. The replay verifies $\|K\|_\infty<1$, so $XF$ is invertible. Taking absolute values in the correction equation gives
+$$
+ |v|\le (I-K)^{-1}|(AF)^{-1}|W|p+Fz|.
+$$
+Write $e$ for this componentwise upper bound. A symmetry difference vanishes on each physical atom. For every nonnegative test, replace its coefficient $z_j+v_j$ by the integer $\lfloor z_j-e_j\rfloor$. The resulting price polynomial is positive on the entire half-line by exact diagonal and determinant root counts. Adding the omitted nonnegative forms preserves positivity. The absolute ordered-coefficient sum is at most $\|p+Fz\|_1+\||F|e\|_1$. Dividing $c$ by this bound proves the lower endpoints; the finite-node upper models use signed interval arithmetic. [Certificates](ward_matrix_moment_prices.json) · [Exact replay](check_ward_matrix_moments.py)
 
 Li Botao, human operator. OpenAI Codex calculation. Internal OpenAI Codex reviewer transfer_review separately checked the compression proof, its endpoint interpretation and the real symmetry condition, and reproduced the signed-weight bounds by rational elimination and Bernstein subdivision.

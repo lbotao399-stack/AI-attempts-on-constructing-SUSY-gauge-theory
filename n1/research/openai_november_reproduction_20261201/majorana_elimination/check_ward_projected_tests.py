@@ -40,11 +40,21 @@ def distance_bounds(fields, tests, equalities=0):
     return floor(1/(norm+uncertainty)),ceil(1/(norm-uncertainty))
 
 
-def diagonal_test(fields, diagonal_entries):
+def symmetry_and_diagonals(diagonal_entries):
     tests = [{(lag,spin,'E','B'):1,(lag,spin,'B','E'):-1}
              for spin in (1,-1) for lag in (-1,0,1)]
     tests.extend({(lag,spin,plane,plane):1} for lag,spin,plane in diagonal_entries)
-    return distance_bounds(fields,tests,equalities=6)
+    return tests
+
+
+def complete_orbit_tests(symmetric):
+    if not symmetric:
+        return symmetry_and_diagonals([(0,-1,'E'),(1,-1,'E')])
+    tests = [clock_square(0,1,3,-1),clock_square(0,1,5,-1),clock_square(0,-1,1,-2)]
+    tests.extend(square_coefficients(spin,vector) for spin,vector in (
+        (-1,(0,5,0,-3)),(-1,(1,5,0,-4)),(1,(1,-4,1,6)),
+        (1,(1,-3,0,5)),(1,(1,-3,1,6))))
+    return tests
 
 
 def separate_clock_floor(fields, weights):
@@ -66,7 +76,7 @@ def separate_clock_floor(fields, weights):
 
 def main():
     fields = field_means()
-    assert diagonal_test(fields,[(-1,-1,'E'),(0,-1,'E')]) == (18442,18475)
+    assert distance_bounds(fields,symmetry_and_diagonals([(-1,-1,'E'),(0,-1,'E')]),6) == (18442,18475)
     weights = [Fraction(v,2) for v in (0,0,0,-1,0,1,2,0)]
     assert separate_clock_floor(fields,weights) == 28379
     forms = [clock_square(lag,spin,u,v) for lag,spin,u,v in (
@@ -75,6 +85,12 @@ def main():
         (-1,(0,4,1,-5)),(-1,(0,6,1,-5)),(-1,(1,-6,-1,3))))
     assert distance_bounds(fields,forms) == (10143,10291)
     print('Four origins: symmetry and two diagonals [18442,18475], independent-clock floor 28379, two-clock lower bound 10143, in units of 1e-12.')
+
+    fields = field_means(complete=True)
+    assert distance_bounds(fields,complete_orbit_tests(False),6) == (374,395)
+    assert distance_bounds(fields,complete_orbit_tests(True)) == (1370,1430)
+    assert separate_clock_floor(fields,[0,0,0,0,0,1,1,-1]) == 1137
+    print('All 36 origins: symmetry and two diagonals [374,395], independent-clock floor 1137, two-clock lower bound 1370, in units of 1e-12.')
 
 
 if __name__=='__main__':

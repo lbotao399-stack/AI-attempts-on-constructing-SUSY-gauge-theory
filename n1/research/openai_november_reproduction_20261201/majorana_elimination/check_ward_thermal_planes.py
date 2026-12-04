@@ -1,5 +1,6 @@
 """Reconstruct ordered thermal current matrices and screen a convex family of fields."""
 from fractions import Fraction
+from hashlib import sha256
 from itertools import product
 import json
 import lzma
@@ -55,9 +56,10 @@ def read_planes(field, origin, ref=None, mass=Fraction(-1,2592)):
     return {key:value[0] for key,value in planes.items()}
 
 
-def field_means():
+def field_means(complete=False):
     old = load('rhmc_ward_continued_fields.json.xz')
     pilot = load('ward_thermal_planes36.json.xz')
+    extension = load('ward_thermal_planes_full36.json.xz') if complete else {}
     all_fields, jobs=[],set()
     for chain in range(8):
         header,*quarter = read_receipt(old['starts'][f'b08-abs02-36-{chain}'])
@@ -74,8 +76,41 @@ def field_means():
             assert r['field_sha256']==digest
             h=r['origin']
             by_time[h]=read_planes(r['ward'],h,refs[h])
+        if complete:
+            remaining = [h for h in range(36) if h not in by_time]
+            group = 'orbitA' if chain in (6,4,1,3) else 'orbitB'
+            for shard in range(4):
+                baseline = old['orbits'][f'b08-orb03-{chain}-{shard}']
+                assert baseline['exit']=='0' and baseline['account'].startswith('COMPLETED|4|')
+                previous = read_receipt(baseline)
+                new = extension[f'b08-{group}03-36-{chain}-{shard}']
+                assert new['job'] not in jobs
+                jobs.add(new['job'])
+                expected = remaining[shard::4]
+                if chain == 0 and shard in (1,2,3):
+                    assert new['exit']=='124' and new['account']=='FAILED|7|5596'
+                    assert new['job']=={1:6132294,2:6132293,3:6132292}[shard]
+                    assert sha256(new['raw'].encode()).hexdigest()==new['sha']
+                    measured = [json.loads(line) for line in new['raw'].splitlines()]
+                    assert [r['origin'] for r in measured]==expected[:-1]
+                    retry = extension[f'b08-lastplanes03-36-0-{expected[-1]}']
+                    assert retry['exit']=='0' and retry['account'].startswith('COMPLETED|16|')
+                    assert retry['job'] not in jobs
+                    jobs.add(retry['job'])
+                    final, = read_receipt(retry)
+                    measured.append(final)
+                else:
+                    assert new['exit']=='0' and new['account'].startswith('COMPLETED|7|')
+                    measured = read_receipt(new)
+                assert [r['origin'] for r in measured] == expected
+                for prior,r in zip(previous,measured,strict=True):
+                    h = r['origin']
+                    assert prior['origin']==h and prior['field_sha256']==r['field_sha256']==digest
+                    assert h not in by_time
+                    by_time[h] = read_planes(r['ward'],h,certified(prior['ward'],h,36,-1))
+            assert set(by_time) == set(range(36))
         all_fields.append({k:mean([r[k] for r in by_time.values()]) for k in by_time[0]})
-    assert len(pilot)==len(jobs)==8
+    assert len(pilot)==8 and len(jobs)==len(pilot)+len(extension)
     return all_fields
 
 

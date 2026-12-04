@@ -8,6 +8,7 @@ from pathlib import Path
 from sympy import Matrix, Poly, oo, symbols
 
 from check_ward_thermal_planes import field_means
+from check_ward_projected_tests import complete_orbit_tests
 
 
 def entries(fields, symmetric):
@@ -118,19 +119,56 @@ def affine_price(certificate, fields):
     assert floor_distance<=upper
     return floor_distance
 
+def complete_affine_price(certificate, fields):
+    keys,rows = entries(fields,certificate['symmetric'])
+    degrees = [1+k if s==1 else 13-k for k,s,i,j in keys]
+    forms = complete_orbit_tests(certificate['symmetric'])
+    basis = Matrix([[form.get(key,0) for form in forms] for key in keys])
+    allowance = 10**12*Fraction(certificate['lift_error'])
+    center = Matrix([[10**12*(lo+hi)/2 for lo,hi in row] for row in rows])
+    radius = Matrix([[10**12*(hi-lo)/2+allowance for lo,hi in row] for row in rows])
+    price = Matrix(certificate['price'])
+    target = certificate['target']
+    assert target>0
+    inverse = (center*basis).inv()
+    offset = inverse*(-target*Matrix.ones(8,1)-center*price)
+    centered_price = price+basis*offset
+    error_map = inverse.applyfunc(abs)*radius
+    contraction = error_map*basis.applyfunc(abs)
+    assert max(sum(contraction.row(i)) for i in range(8)) < 1
+    error = (Matrix.eye(8)-contraction).inv()*error_map*centered_price.applyfunc(abs)
+    assert min(error)>=0
+    # The six reciprocity forms vanish on every real thermal atom.
+    vanished = 0 if certificate['symmetric'] else 6
+    lower_offsets = Matrix([0 if i<vanished else floor(offset[i]-error[i]) for i in range(8)])
+    certify_polynomial(keys,degrees,list(price+basis*lower_offsets))
+    norm = sum(centered_price.applyfunc(abs))+sum(basis.applyfunc(abs)*error)
+    lower = floor(target/norm)
+    upper = model_upper(certificate,keys,degrees,rows)
+    assert 0<lower<=upper
+    print(certificate['name'],'signed symmetric' if certificate['symmetric'] else 'signed raw',
+          'affine distance x 1e12',lower,upper,'finite atoms',len(certificate['atoms']))
+    return int(lower),upper
+
+
 def main():
     file=Path(__file__).with_name('ward_matrix_moment_prices.json')
     q=Fraction(1,30000)
     total=Fraction(6*36**4,80)*q**6/(1-q)
     allowance=2*2*36*105*max(Fraction(103,10**27),Fraction(41,10**26),total/(1-total))
+    banks = {'four origins':field_means(), 'all 36 origins':field_means(complete=True)}
     for certificate in json.loads(file.read_text()):
         assert certificate['period']==36 and Fraction(certificate['lift_error'])>=allowance
-        fields = field_means() if certificate['name']=='four origins' else field_means(complete=True)
-        if 'columns' in certificate:
+        fields = banks[certificate['name']]
+        if 'target' in certificate:
+            assert complete_affine_price(certificate,fields)==(certificate['lower'],certificate['upper'])
+        elif 'columns' in certificate:
             assert affine_price(certificate,fields) == certificate['lower']
         else:
             bounds = check_price(certificate,fields)
             assert 0 < bounds[0] <= bounds[1]
+            if 'upper' in certificate:
+                assert bounds==(certificate['lower'],certificate['upper'])
 
 
 if __name__=='__main__':
