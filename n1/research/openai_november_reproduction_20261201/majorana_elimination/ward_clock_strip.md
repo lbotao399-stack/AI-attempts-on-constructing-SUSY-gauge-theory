@@ -104,7 +104,39 @@ $$
 $$
 These two interacting input bounds remain open.
 
-Li Botao, human operator. OpenAI Codex, derivation and 448-bit earlier-clock replay. Distinct OpenAI Codex AI reviewer transfer_review checked the original strip argument, derived the half-circle node selection and short-clock compact limit, and supplied the independent 200-bit compact replay. The same reviewer independently verified (4)–(6) and the period-90 enclosure by a 700-bit Pick-matrix calculation.
+## A relative test on the original one-history currents
+
+At $N=90$, $m=-1/2592$, take the early norm $D$ at $l_0=11$. Divide each physical, signed-vacuum-normalized derivative $\partial T_1,\partial T_2,\partial S_1,\partial S_2$ by its common $D$. For the compact reference divide each derivative by the compact value of the same $D$ in the same units. At each separation in
+$$
+ 13,\ 14,\ 16,\ 17,\ 19,\ 22,\ 25,\ 27,\ 28
+$$
+suppose each physical normalized derivative differs from its compact counterpart by at most $1/50$ times the absolute value of that counterpart. Then
+$$
+ \frac{P(30)}{Z_N^2D^2}<-\frac{17}{10^{11}} .
+$$
+All required undifferentiated input rows occur at separations at most $29$. The interacting relative-error hypothesis is open.
+
+Indeed the [signed midpoint Gram formula][pair] gives the even spin sum for $T_1,S_1$ and the odd spin difference for $T_2,S_2$. The respective midpoint marks are $\operatorname{Re}\langle u_i,e_i\rangle$ for $T$ and $\|u_i\|^2-2\operatorname{Re}\langle u_i,e_i\rangle$ for $S$. Their absolute values are bounded by $1/2$ and $13/8$, respectively, times $\|u_i\|^2+\|e_i\|^2$. For the second bound use $(13/8-1)(13/8)=65/64>1$ and Cauchy–Schwarz.
+
+For a transition with signed energy $E_i$ put $q=e^{-|E_i|}$. Dividing its centered derivative by its early thermal factor $2\cosh[(45-11)E_i]$ leaves, up to a sign independent of the clock $j$,
+$$
+ \frac{(1-q^2)\left(q^{j-12}\mathbin{\pm}q^{78-j}\right)}
+      {2(1+q^{68})}.
+$$
+The minus sign applies to $T_1,S_1$ and the plus sign to $T_2,S_2$. At $E_i=0$ both derivatives vanish. The positive early weights in $D$ therefore bound the normalized error of any real linear combination by the corresponding mark constant times the supremum of its scalar kernel.
+
+Use the following integer coefficients in the order of the nine listed separations, all divided by $10^7$,
+$$
+ (214,-3587,152561,-511283,1387462,-5625656,26651668,-74683854,62632561).
+$$
+Subtract their kernel combination from the kernel at $30$. Since $1+q^{68}\ge1$, bound the residual polynomial after removing the denominator factor $1+q^{68}$. For its coefficient $a_i$ of $q^i$, its degree-68 Bernstein coefficient at $k$ is
+$$
+ \sum_{\substack{0\le i\le k\\\mathrm{monomial\ degrees}}}
+     a_i\binom{k}{i}\big/\binom{68}{i}.
+$$
+Four midpoint subdivisions give 16 intervals. On each, the Bernstein basis is nonnegative and sums to one. The [rational replay][current-slope] bounds the absolute coefficients on all intervals by $13608/10^9$ for the minus sign and $939/10^9$ for the plus sign. For each compact slope, multiply the absolute value at each clock by the absolute coefficient there and sum. One fiftieth of this sum, plus the certified kernel error times its mark constant, bounds the error of the physical normalized slope around the compact linear combination. Interval endpoint products in the original order $\partial T_1\partial S_2-\partial T_2\partial S_1$ give the displayed strict bound.
+
+Li Botao, human operator. OpenAI Codex, derivation and 448-bit earlier-clock replay. Distinct OpenAI Codex AI reviewer transfer_review checked the original strip argument, derived the half-circle node selection and short-clock compact limit, and supplied the independent 200-bit compact replay. The same reviewer independently verified (4)–(6) and the period-90 enclosure by a 700-bit Pick-matrix calculation. For the nine-clock current test the reviewer checked both signed parities and the physical normalization, and independently bounded each residual polynomial by exact Sturm isolation of its derivative.
 
 [input]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/bbd6eed0788afefab3b4a2bd42dc1a7285d3b7ec
 [issue]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/107
@@ -115,3 +147,5 @@ Li Botao, human operator. OpenAI Codex, derivation and 448-bit earlier-clock rep
 [pair]: physical_ward_secant_variance.md
 [previous]: ward_clock_interpolation.md
 [check]: check_ward_clock_strip.py
+
+[current-slope]: check_ward_earlier_current_slopes.py

@@ -1,0 +1,82 @@
+"""Certify the period-90 signed numerator test on the original one-history currents."""
+from fractions import Fraction
+from math import comb
+
+from flint import arb, ctx
+
+from check_ward_clock_strip import reference_rows
+
+
+# Row-independent coefficients. The exact replay uses only these integers.
+weights = {13: 214, 14: -3587, 16: 152561, 17: -511283, 19: 1387462,
+           22: -5625656, 25: 26651668, 27: -74683854, 28: 62632561}
+period, early, target = 90, 11, 30
+
+
+def polynomial_bound(parity):
+    """Enclose the signed-energy kernel residual for every 0 <= q <= 1."""
+    length = period - 2*early
+    power = [Fraction(0)]*(length+1)
+    terms = {j: -Fraction(c, 10**7) for j, c in weights.items()}
+    terms[target] = Fraction(1)
+    for clock, mark in terms.items():
+        lag = clock - early
+        for exponent, coefficient in ((lag, mark), (length-lag, parity*mark)):
+            power[exponent-1] += coefficient/2
+            power[exponent+1] -= coefficient/2
+
+    bernstein = [
+        sum(a*Fraction(comb(k, i), comb(length, i)) for i, a in enumerate(power[:k+1]) if a)
+        for k in range(length+1)
+    ]
+    pieces = [bernstein]
+    for _ in range(4):
+        halves = []
+        for row in pieces:
+            left, right = [row[0]], [row[-1]]
+            while len(row) > 1:
+                row = [(a+b)/2 for a, b in zip(row, row[1:])]
+                left.append(row[0])
+                right.append(row[-1])
+            halves.extend((left, list(reversed(right))))
+        pieces = halves
+    return max(abs(b) for row in pieces for b in row)
+
+
+def replay():
+    ctx.prec = 256
+    reference = reference_rows(period)
+    early_norm = reference[early][1]+reference[early][6]
+    slope_bounds = []
+    costs = {parity: polynomial_bound(parity) for parity in (-1, 1)}
+    assert costs[-1] < Fraction(13608, 10**9) and costs[1] < Fraction(939, 10**9)
+    for column, parity in ((2, -1), (3, 1), (4, -1), (5, 1)):
+        estimate, price = arb(0), arb(0)
+        for clock, numerator in weights.items():
+            value = (reference[clock+1][column]-reference[clock-1][column])/(2*early_norm)
+            term = numerator*value/10**7
+            estimate += term
+            price += abs(term)
+        residual = costs[parity]
+        allowance = arb(residual.numerator)/residual.denominator
+        allowance *= arb(1)/2 if column < 4 else arb(13)/8
+        compact = (reference[target+1][column]-reference[target-1][column])/(2*early_norm)
+        assert abs(estimate-compact) < allowance
+        radius = allowance+price/50
+        slope_bounds.append(((estimate-radius).lower(), (estimate+radius).upper()))
+    first = [a*b for a in slope_bounds[0] for b in slope_bounds[3]]
+    second = [a*b for a in slope_bounds[1] for b in slope_bounds[2]]
+    upper = max(x.upper() for x in first)-min(x.lower() for x in second)
+    lower = min(x.lower() for x in first)-max(x.upper() for x in second)
+    for parity in (-1, 1):
+        r = costs[parity]
+        print('kernel', parity, (arb(r.numerator)/r.denominator).str(14))
+    print('normalized slope enclosures', [(lo.str(10), hi.str(10)) for lo, hi in slope_bounds])
+    print('normalized numerator', lower.str(14), upper.str(14))
+    assert upper < -arb(17)/10**11
+
+
+if __name__ == '__main__':
+    if not __debug__:
+        raise RuntimeError('Run with assertions enabled')
+    replay()
