@@ -136,7 +136,7 @@ $$
  \frac{P}{2p_+p_-}=-\sinh^2 M+O(d_N\epsilon_N+\epsilon_N^2),\qquad
  \frac{P}{\widehat\delta}=-\sinh M+O(\epsilon_N).
 $$
-The second error has the additional $d_N$ because both factors of each product are derivatives of order at most $C(d_N+\epsilon_N)$. At $d_N=b/\beta$, $b>0$ fixed, $H=\lfloor N/16\rfloor$, $u_N=N^\eta$ with $0\le\eta<1$, the error divided by $d_N$ tends to zero. Hence (2) at the ten readings implies $\beta P/\widehat\delta\to-b$ for this actual signed family. No ordered limit in $K$ was used.
+The second error has the additional $d_N$ because both factors of each product are derivatives of order at most $C(d_N+\epsilon_N)$. At $d_N=b/\beta$, $b>0$ fixed, $H=\lfloor N/16\rfloor$, $u_N=N^\eta$ with $0\le\eta<1$, the error divided by $d_N$ tends to zero. Hence (2) at the eight readings implies $\beta P/\widehat\delta\to-b$ for this actual signed family. No ordered limit in $K$ was used.
 
 There is an unconditional obstruction to using the compact reference in absolute units. At $m=-b/\beta$ fix $0<b<b_{\rm pole}/2$ and a bulk clock $l$. The [all-period signed matching bound](all_period_subpole_conditional_boxes.md#matching-distances-and-the-odd-transfer-spectrum) gives
 $$
@@ -149,7 +149,7 @@ $$
           \log\frac{D(l)}{D^{(0)}(l)}
        \le -(b_{\rm pole}-2b)<0.                                    \tag{5}
 $$
-A zero actual diagonal obeys (5) with log value $-\infty$. In particular, a lower comparison by any inverse power of $N$ in common physical units fails throughout this interval. The scale $a_\sigma$ in (2) would have to absorb the exponential loss. Equations (3) and (5) use respectively within-spin ratios and absolute amplitudes.
+A zero actual diagonal obeys (5) with log value $-\infty$. In particular, a lower comparison by any inverse power of $N$ in common physical units fails throughout this interval. The scale $a_\sigma$ in (2) would have to absorb the exponential loss. Equations (3) and (5) use respectively within-spin ratios and absolute amplitudes. The [midpoint estimate](subpole_midpoint_current_rates.md) supplies an unconditional decay rate at shorter separations and a four-reading criterion in absolute units at the physical separation.
 
 Human operator Li Botao. OpenAI Codex derived the cap comparison, its running-mass estimate and the absolute obstruction. Internal OpenAI Codex collaborator scope_review checked the signs and supplied the two-sided convexity argument. Internal OpenAI Codex collaborator ward_review used opposite-spin adjunction to remove the later minority measurements.
 
