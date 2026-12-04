@@ -1,0 +1,15 @@
+# Noncommuting gamma data reduce the even-period midpoint upper bound
+
+Use the [same native nearest-clock convention](WARD_HEAVY_NEAREST_CLOCK_CONES.md). On the support of \(A=(G_0+G_1)/2\), normalize all moments by congruence with \(A^{-1/2}\). Define \(B=A^{-1/2}(G_1-G_0)A^{-1/2}/2\), \(X=A^{-1/2}(H_++H_-)A^{-1/2}/2\), and \(D=A^{-1/2}D_1 A^{-1/2}/2\). These are normalized matrix moments \(\int x^2,\int x,\int xs\) of the same spin-resolved positive matrix measures on \(0\le x\le1\), \(s=\pm1\). No diagonal projection is made. In particular \(0\preceq B\preceq X\preceq \sqrt B\preceq 1\), \(X\succeq\pm D\).
+
+**Exact equality criterion.** The matrix upper bound \(X=\sqrt B\) is feasible in the closed nearest-clock relaxation if and only if \(B\) and \(D\) commute and \(-\sqrt B\preceq D\preceq\sqrt B\) (with \(0\preceq B\preceq1\)). **Quantified loss.** Every feasible midpoint satisfies
+\[
+ \operatorname{tr}(\sqrt B-X)\ \ge\ \frac{\|[B,D]\|^2}{32}.
+\]
+Norm on the right is operator norm. This is a linear cap on the trace of the unknown \(X\) when the native diagonal/output clock matrices are fixed; it requires no outer clock.
+
+Proof: realize the normalized positive matrix measure by an isometry \(V\) into its weighted \(L^2\) space, with commuting multipliers \(K=x\), \(J=s\), and \(P=VV^\dagger\). Thus \(X=V^\dagger K V\), \(B=V^\dagger K^2 V\), \(D=V^\dagger KJ V\). Write \(R=(1-P)KV\), so \(B-X^2=R^\dagger R\). If \(R=0\), the range of \(V\) reduces \(K\), giving \(D=X(V^\dagger J V)\) with \([X,V^\dagger J V]=0\). Conversely, if \(B,D\) commute, at each eigenvalue \(b>0\) of \(B\) put the two branch weights \((I_b\pm D_b/\sqrt b)/2\) at \(x=\sqrt b\). On \(\ker B\) the dominance forces \(D=0\), and an atom at zero supplies the missing mass. Compact endpoint atoms mean abstract closure only.
+
+For the quantitative bound, \((1-P)K^2V=R X+(1-P)K(1-P)R\) has norm at most \(2\|R\|\). Since \(K^2\) and \(KJ\) commute, their compressions fail to commute only through the two leakage products, each of norm at most \(2\|R\|\), so \(\|[B,D]\|\le4\|R\|\). Set \(S=\sqrt B\). The operator square-root monotonicity gives \(S-X\succeq0\), and \(B-X^2=S(S-X)+(S-X)X\) bounds its norm by \(2\|S-X\|\). Combining the two estimates and using \(\|S-X\|\le\operatorname{tr}(S-X)\) proves the claim.
+
+This is also a diagnostic for optimization: taking the scalar upper endpoint independently in every direction can violate the folded spin constraints even before the first-clock data are imposed. A nonzero off-diagonal commutator computed from **actual** \(G_0,G_1,D_1\) gives a certified deficit using just the nearest physical clocks. If those readings have intervals, any lower bound for the commutator norm and upper bound for \(\operatorname{tr}\sqrt B\) give a conservative cap, provided the support/normalization is handled uniformly. The integer fixture replay checks normalized positive measures with two noncommuting projection bases (20,480 checks; 3,733 noncommuting fixtures). It is not an evaluation of native clock data.
