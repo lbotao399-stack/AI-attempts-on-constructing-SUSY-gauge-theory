@@ -93,7 +93,29 @@ $$
 $$
 Now $N\xi\to\infty$, $d\log(1+b-3/N)=(Nu-3)/3+o(1)$ uniformly, and $N^8\sqrt{N(Nu)}e^{-Nu/3}\to\sqrt{51/2}\,e^{-c/3}$. Substitution into (3) with both trial coefficients zero proves (6). This bounds the interval starting at zero in which the fixed-period lower bound survives. The location of a regular zero of the full Ward mass at fixed $K$ remains open.
 
-Human operator Li Botao. OpenAI Codex, input 81ec01c4. Internal OpenAI Codex reviewer transfer_review checked the proper-time bound, the absolute-minor transfer, the two-trace estimate and both limiting coefficients.
+## Several odd separated source slots on arbitrary periods
+
+The [all-period coordinate-minor estimate, (6) and (9)](../../wilson_temporal_clover_sources/README.md) already gives superpolynomial vanishing for fixed-degree odd separated local slots whenever $N(m+u)/\log N\to+\infty$ on the running law. Take zero designated clovers in that estimate and expand each local insertion into bare coordinates with its bounded link coefficients. This supplies the arbitrary-period implication for the narrow mass range inside the [subpole result on compatible tilings](../continuum/x3_b08_full_tube_odd_source_vanishing.md). For example it applies to every sequence $|N^4m|\le840$ at fixed $K>0$.
+
+There is a quantitative dependence on the number of odd slots. Suppose a coordinate term has $2k$ Majorana factors, distributed among disjoint slots of which $2r>0$ have odd degree. Let $d$ be a positive integer lower bound on the periodic maximum-coordinate distance between sites in distinct slots. For this term with a gauge coefficient of supremum at most $M$, the absolute signed-normalized reading is at most
+$$
+ \frac{M(2k-1)!!}{(1-\eta)(1-2\eta)}
+ b^{-(k-r)}
+ \left[\frac{e^d d!}{d^d(1+b)^{d+1}}+\frac{e^{-bd}}b\right]^r .
+\tag{7}
+$$
+Here $b=m+u>0$ and the finite good-event conditions are those of (3). In every pairing an odd slot has at least one contraction leaving it; one contraction meets at most two odd slots. Select $r$ such crossings. On the good event use (4) on each selected edge, tilting independently in a coordinate attaining its maximum distance. The other $k-r$ covariance entries have norm at most $1/b$. The onsite charge matrix preserves the bound. Multiply by the number $(2k-1)!!$ of pairings. For the bad part apply the degree-four [absolute minor comparison][good] to the undressed coordinate minor, then multiply by $M$. This retains the same crossing factors also for its bad integral. Summing coefficient suprema allows all terms of a smeared fixed-degree source, with their original signs and contacts inside each slot.
+
+For example take $d\ge\rho N-O(1)$ with fixed $\rho>0$. Suppose the total of coefficient suprema is at most $M_0N^p$, the same $k,r$ apply to every term, and the reading has magnitude at least $aN^{-s}$ for constants $M_0,a>0$, $p,s\ge0$. Define the scalar $H=(p+s+k)/(r\rho)$. Equation (7) on the running law gives
+$$
+ \limsup_{N\to\infty}
+ \big[r\rho N[m+u]_+-(p+s+k)\log N+k\log\log N\big]
+ \le\log\frac{M_0(2k-1)!!}{a H^k}.
+\tag{8}
+$$
+Indeed at the comparison mass $r\rho Nb=(p+s+k)\log N-k\log\log N+c$, the enclosure after multiplication by $N^s$ has limsup at most $M_0(2k-1)!! H^{-k}e^{-c}$. The first term of (4) is negligible relative to the second there, and (7) decreases with $b$ on the positive axis. This argument gives a necessary condition for a visible source in the stated units. Existence of a nonzero renormalized odd source on the target trajectory is open.
+
+Human operator Li Botao. OpenAI Codex, input 81ec01c4. Internal OpenAI Codex reviewer transfer_review checked the proper-time bound, the absolute-minor transfer, the two-trace estimate and both limiting coefficients. Internal reviewer scope_review checked the coordinate-minor comparison, the crossing count and the prior all-period implication.
 
 [flux]: ../../wilson_signed_electric_flux/README.md#2-removing-the-marked-plaquettes
 [good]: ../../wilson_compact_ward_root/README.md#4-a-simultaneous-bound-at-the-signed-mass-boundary
