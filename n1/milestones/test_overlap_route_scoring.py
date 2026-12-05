@@ -678,6 +678,15 @@ class OverlapNineGateIncrement(unittest.TestCase):
             result = manager.assess(live)
             self.assertEqual(result['route_scores'], dict(zip(ROUTES, (25, 26, Fraction(1012, 25), 28))))
             self.assertEqual(result['main_only_route_scores'], dict(zip(ROUTES, (20, 21, 0, 20))))
+        elif live_blob == '48a11ae02c0d3a76999318911c4a948fe4507439':
+            update = manager.post_revision_updates(live)[-1]
+            self.assertEqual(update['commit'], 'dfa1742ec9a35b53182ff7d5ee7d0a2a3bdd17c7')
+            self.assertEqual(update['completed_route_atoms'], ['adjoint_overlap:A09', 'adjoint_overlap:E01'])
+            self.assertEqual(update['route_point_deltas_rational'], records(2))
+            self.assertEqual(update['accounting_only_point_deltas_rational'], records())
+            result = manager.assess(live)
+            self.assertEqual(result['route_scores'], dict(zip(ROUTES, (25, 26, Fraction(1012, 25), 30))))
+            self.assertEqual(result['main_only_route_scores'], dict(zip(ROUTES, (20, 21, 0, 22))))
         else:
             incremental.audit_increment(self.baseline, live)
         self.assertEqual(manager.validate(live), [])

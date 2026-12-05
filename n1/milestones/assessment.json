@@ -7,16 +7,16 @@
     "native_original": 25,
     "native_corners": 26,
     "wilson_majorana": 40.48,
-    "adjoint_overlap": 28
+    "adjoint_overlap": 30
   },
   "main_only_route_scores": {
     "native_original": 20,
     "native_corners": 21,
     "wilson_majorana": 0,
-    "adjoint_overlap": 20
+    "adjoint_overlap": 22
   },
   "headline_score": 40.48,
-  "main_only_headline_score": 21,
+  "main_only_headline_score": 22,
   "cross_route_coverage": 40.48,
   "main_only_cross_route_coverage": 26,
   "categories": [
@@ -29,7 +29,7 @@
         "native_original": 10,
         "native_corners": 10,
         "wilson_majorana": 10,
-        "adjoint_overlap": 9
+        "adjoint_overlap": 10
       },
       "atomic_gate_count": 9
     },
@@ -81,7 +81,7 @@
         "native_original": 5,
         "native_corners": 6,
         "wilson_majorana": 6,
-        "adjoint_overlap": 5
+        "adjoint_overlap": 6
       },
       "atomic_gate_count": 16
     },
@@ -120,9 +120,9 @@
     },
     "adjoint_overlap": {
       "blocked": 0,
-      "complete": 27,
-      "open": 44,
-      "partial": 4
+      "complete": 29,
+      "open": 43,
+      "partial": 3
     }
   },
   "scope": "Proof-obligation accounting under this map; no probability, duration, or fraction of known proof length is inferred.",
@@ -149,9 +149,9 @@
     },
     "adjoint_overlap": {
       "blocked": 0,
-      "complete": 27,
-      "open": 55,
-      "partial": 4
+      "complete": 29,
+      "open": 54,
+      "partial": 3
     }
   },
   "route_scores_rational": {
@@ -168,7 +168,7 @@
       "denominator": 25
     },
     "adjoint_overlap": {
-      "numerator": 28,
+      "numerator": 30,
       "denominator": 1
     }
   },
@@ -1322,6 +1322,51 @@
       },
       "completed_route_atoms": [
         "adjoint_overlap:C07"
+      ]
+    },
+    {
+      "commit": "dfa1742ec9a35b53182ff7d5ee7d0a2a3bdd17c7",
+      "previous_assessment": "16b339afb085c1c1a8dfa6ca6f02ec49f55d221f",
+      "change_type": "reviewed_overlap_center_index_and_rectangular_mixing",
+      "route_point_deltas_rational": {
+        "native_original": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "native_corners": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "wilson_majorana": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "adjoint_overlap": {
+          "numerator": 2,
+          "denominator": 1
+        }
+      },
+      "accounting_only_point_deltas_rational": {
+        "native_original": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "native_corners": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "wilson_majorana": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "adjoint_overlap": {
+          "numerator": 0,
+          "denominator": 1
+        }
+      },
+      "completed_route_atoms": [
+        "adjoint_overlap:A09",
+        "adjoint_overlap:E01"
       ]
     }
   ]

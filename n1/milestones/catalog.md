@@ -776,7 +776,7 @@ Closure evidence:
 | Native original | complete | 1/1 | Assessed main |
 | Native four-corner | complete | 1/1 | Assessed main |
 | Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
-| Adjoint overlap | partial | 0/1 | Not closed |
+| Adjoint overlap | complete | 1/1 | Assessed main |
 
 **Full credit requires:**
 
@@ -844,22 +844,20 @@ Closure evidence:
 - [n1/research/stage30_20261124/wilson/fine/axial_mass_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/axial_mass_independent_review.md), sections full note (open pull request #8; scope review) — Independent center/axial and thermal mass-endpoint review.
 - [n1/research/stage30_20261124/wilson/scope_and_packets.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/scope_and_packets.md), sections One common model throughout (open pull request #8; scope review) — Same compact Wilson model and physical normalization for every new Wilson point.
 
-**Adjoint overlap assessment.** The exact axial source law and even-index statement are proved, but the external one-form-center background, its gauge consistency and the mixed center-axial response are not yet constructed for this regulator.
+**Adjoint overlap assessment.** On every admitted center-twisted field the adjoint index modulo four is the Pontryagin square of the binary flux. The exact source transformation retains its mass term, contacts and saturation.
 
 Hypothesis checks:
 
-- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
-- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+- Each full round starts with represented defect at most 1/60. Intermediate directional splits stay at or below 1/48 and preserve the kernel gap.
+- The temporal spin line is separate from the oriented colour bundle. The flux response holds for undivided coefficients even at zero vacuum Pfaffian.
 
-Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+Outside this credit: Critical source bounds, renormalized mass and continuum supersymmetry remain open.
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
-
-Remaining condition: The exact axial source law and even-index statement are proved, but the external one-form-center background, its gauge consistency and the mixed center-axial response are not yet constructed for this regulator.
-
-Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+- [n1/research/overlap_adjoint_20261205/nonabelian_center_index.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dfa1742ec9a35b53182ff7d5ee7d0a2a3bdd17c7/n1/research/overlap_adjoint_20261205/nonabelian_center_index.md), sections Sections 1–5 (assessed main; proof note) — Index-preserving subdivision, center obstruction and full Ward law.
+- [n1/research/overlap_adjoint_20261205/onsite_axial_sources.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dfa1742ec9a35b53182ff7d5ee7d0a2a3bdd17c7/n1/research/overlap_adjoint_20261205/onsite_axial_sources.md), sections Full polynomial identity (assessed main; proof note) — Exact onsite axial character with invertible contact and zero-mode saturation.
+- [n1/research/overlap_adjoint_20261205/nonabelian_index_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dfa1742ec9a35b53182ff7d5ee7d0a2a3bdd17c7/n1/research/overlap_adjoint_20261205/nonabelian_index_review.md), sections Items 1–4 (assessed main; scope review) — Independent full-collar, thermal, source and topological acceptance.
 
 **Supporting or partial evidence:**
 
@@ -874,6 +872,9 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 - [n1/local_pontryagin_charge.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2e481fa5653aebfe6736e47b9dfef44e2fb295e7/n1/local_pontryagin_charge.md), sections full note (assessed main; proof note) — Updated reference to the exponentially local axial comparison current.
 - [n1/local_pontryagin_charge.py](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2e481fa5653aebfe6736e47b9dfef44e2fb295e7/n1/local_pontryagin_charge.py) (assessed main; finite certificate) — Exact comparison-cone and local Majorana axial-source checks; analytic statements remain in the proof note.
 - [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/nonabelian_center_index.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dfa1742ec9a35b53182ff7d5ee7d0a2a3bdd17c7/n1/research/overlap_adjoint_20261205/nonabelian_center_index.md), sections Sections 1–5 (assessed main; proof note) — Index-preserving subdivision, center obstruction and full Ward law.
+- [n1/research/overlap_adjoint_20261205/onsite_axial_sources.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dfa1742ec9a35b53182ff7d5ee7d0a2a3bdd17c7/n1/research/overlap_adjoint_20261205/onsite_axial_sources.md), sections Full polynomial identity (assessed main; proof note) — Exact onsite axial character with invertible contact and zero-mode saturation.
+- [n1/research/overlap_adjoint_20261205/nonabelian_index_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dfa1742ec9a35b53182ff7d5ee7d0a2a3bdd17c7/n1/research/overlap_adjoint_20261205/nonabelian_index_review.md), sections Items 1–4 (assessed main; scope review) — Independent full-collar, thermal, source and topological acceptance.
 
 ## B
 
@@ -6262,7 +6263,7 @@ Remove regulator defects and establish the complete local Ward identities, colli
 | Native original | partial | 0/1 | Not closed |
 | Native four-corner | complete | 1/1 | Assessed main |
 | Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
-| Adjoint overlap | open | 0/1 | Not closed |
+| Adjoint overlap | complete | 1/1 | Assessed main |
 
 **Full credit requires:**
 
@@ -6327,22 +6328,19 @@ Closure evidence:
 - [n1/research/stage30_20261124/wilson/fine/ward_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/ward_independent_review.md), sections full note (open pull request #8; scope review) — Additional independent thermal-channel, current, source-minor and graded-sign review.
 - [n1/research/stage30_20261124/wilson/ward/wilson_ward_certificate.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/ward/wilson_ward_certificate.json) (open pull request #8; finite certificate)
 
-**Adjoint overlap assessment.** No complete dimension-nine-halves current-breaking/mixing basis for the actual overlap regulator symmetries is classified.
+**Adjoint overlap assessment.** The exact thermal symmetry and axial source law classify all finite-jet spinor mixing channels through dimension nine halves, including divergences and variational terms. The residual spaces have dimensions 16, 8 and 2.
 
 Hypothesis checks:
 
-- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
-- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+- Axis reflections preserve the seam and only equal spatial periods can permute. All three cases and the actual source parity enter the count.
+- The A09 contact-conjugated axial law fixes the massless selection. The canonical target equations are used only for the stated formal jet quotient.
 
-Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+Outside this credit: Critical source bounds, renormalized mass and continuum supersymmetry remain open.
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
-
-Remaining condition: No complete dimension-nine-halves current-breaking/mixing basis for the actual overlap regulator symmetries is classified.
-
-Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+- [n1/research/overlap_adjoint_20261205/e01_symmetry_audit.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dfa1742ec9a35b53182ff7d5ee7d0a2a3bdd17c7/n1/research/overlap_adjoint_20261205/e01_symmetry_audit.md), sections Rotation group, operator basis and quotient (assessed main; proof note) — All thermal rectangular spatial period patterns and current-breaking jets through dimension nine halves.
+- [n1/research/overlap_adjoint_20261205/e01_rectangular_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dfa1742ec9a35b53182ff7d5ee7d0a2a3bdd17c7/n1/research/overlap_adjoint_20261205/e01_rectangular_review.md), sections Character and variational checks (assessed main; scope review) — Independent Clifford, symmetry, contact and canonical jet quotient review.
 
 **Supporting or partial evidence:**
 
@@ -6353,6 +6351,8 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 - [n1/research/stage30_20261124/wilson/fine/ward_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/ward_independent_review.md), sections full note (open pull request #8; scope review) — Additional independent thermal-channel, current, source-minor and graded-sign review.
 - [n1/research/stage30_20261124/wilson/ward/wilson_ward_certificate.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/ward/wilson_ward_certificate.json) (open pull request #8; finite certificate)
 - [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/e01_symmetry_audit.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dfa1742ec9a35b53182ff7d5ee7d0a2a3bdd17c7/n1/research/overlap_adjoint_20261205/e01_symmetry_audit.md), sections Rotation group, operator basis and quotient (assessed main; proof note) — All thermal rectangular spatial period patterns and current-breaking jets through dimension nine halves.
+- [n1/research/overlap_adjoint_20261205/e01_rectangular_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dfa1742ec9a35b53182ff7d5ee7d0a2a3bdd17c7/n1/research/overlap_adjoint_20261205/e01_rectangular_review.md), sections Character and variational checks (assessed main; scope review) — Independent Clifford, symmetry, contact and canonical jet quotient review.
 
 ### E02
 
