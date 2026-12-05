@@ -239,7 +239,7 @@ if(process.argv.includes('--antiparallel')){
 }
 within(val[6],978,979,3);
 within(mul(eb,zb),1038,1039,9);
-if(3538n*1500n**2n>=7n*1274n*978n**2n*10n ||4077n*1500n**2n>=7n*1443n*978n**2n*10n)throw Error("normalized ratio");
+if(3538n*1500n**2n>=7n*1274n*978n**2n ||4077n*1500n**2n>=7n*1443n*978n**2n)throw Error("normalized ratio");
 
 console.log({solves:dN*dN+tests.length,maxWitnessWidth:Number(maxwidth)/Number(S),Z:ds(mul(eb,zb)),out:val.map(ds),P:ds(P),D:ds(D)});
 
