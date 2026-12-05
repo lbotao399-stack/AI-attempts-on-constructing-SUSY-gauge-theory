@@ -1,0 +1,29 @@
+# X3 native interpolative and solid-Haar topology flow
+
+Use the original absolute-source law and the earlier [native endpoint index-density bound](X3_OVERLAP_TRANSLATED_BLOCK_INDEX_FLUX_UPPER.md). The positive constant \(c_0\) below is the barrier from the twice-padded local energy in that argument.
+
+## Interpolative thermal proposals and a size-uniform ceiling for solid Haar blocks
+
+The original donor \(H(U)\) has a uniform gap \(h>0\) on admitted fields. Nearest-neighbor Wilson sparsity and the Lipschitz adjoint link representation give
+\[
+ \|H(U')-H(U)\|\le C\max_\ell \operatorname{dist}_{SU(2)}(U_\ell,U'_\ell)
+\]
+with a fixed \(C\) independent of lattice volume and number of changed links (finite hop-degree row/column Schur bound). The AP seam phase is unitary and does not change this estimate. Along simultaneous short link geodesics the same estimate holds with \(U'\) replaced by \(U_s\), relative to \(U\). If the maximum displacement is below \(h/(2C)\), every intermediate donor is gapped by at least \(h/2\). Its integer index is therefore constant even if an intermediate field happens to graze the *literal* gauge collar boundary. This uses the donor gap, not artificial interpolation of the source or positive-mass physical propagator. The criterion also holds if a periodic site gauge puts the two endpoints within that maximum distance: index is invariant under the periodic gauge transform. Hence a uniformly bounded \(O(\beta^{-1/2})\) proposal, even with simultaneous updates of the whole lattice and arbitrarily large pure-gauge frame changes, has **zero** topological flow for all sufficiently large \(N\).
+
+For unbounded thermal proposals, suppose the proposal changes at most \(M\) links, and the conditional displacement tails at the changed links satisfy \(\Pr(d_\ell\ge s\mid U)\le C_1 e^{-c_1\beta s^2}\) uniformly in the current field (the same bound may be conditional on the chosen link set). Correlations between displaced links do not matter. To change index a proposal must have at least one displacement above \(h/(2C)\), so the conditional proposal probability is at most \(C_2 M e^{-c_2\beta}\), capped by one. Acceptance cannot increase it. Thus the **normalized actual absolute-source** stationary topological flow for such a proposal is at most \(C_2 M e^{-c_2\beta}\), even without using any normalized marked local-pressure estimate. In particular there is an exponentially small upper for \(M\) polynomial in \(\beta\). This says nothing about a proposal with a designed non-small topology-changing tail or about sign transitions within an index sector.
+
+For a complementary **solid** product-Haar cubical block replacing all its interior links, one has an upper independent of source reweighting for the probability of proposing any admitted endpoint: at fixed \(x_3,x_4\), take 12-face lower corners every other coordinate in \(x_1,x_2\), and repeat over all interior \((x_3,x_4)\). This selects \(c R^4\) edge-disjoint plaquettes entirely made from refreshed links once \(R\) is bigger than a fixed constant. Their fundamental plaquette products are independent Haar, since they use disjoint independent links; inversion and the order in a Haar product do not change its marginal. The original strict collar requires each product in a set of fixed Haar mass \(p<1\). Thus the proposal reaches admissibility with probability at most \(p^{cR^4}\le e^{-c'R^4}\) for **every** initial field, and Metropolis acceptance is no larger. This bound needs solid refreshed cubes, not an arbitrary sparse patch/chord update.
+
+For uniform translation of such solid cubes, combine the genuinely thermal bound \(C(R+1)^4/\beta\) when \(R\ll N\) with the independent proposal upper \(e^{-c'R^4}\). For \(R^4\) above a sufficiently large multiple of \(\log\beta\), the latter is at most \(1/\beta\); below that scale the former is \(O(\log\beta/\beta)\). The small fixed cubes use the earlier fixed-size estimate. Macroscopic cubes are already covered by the geometric rejection bound. Therefore even a mixture over cube side lengths has
+\[
+ F_{\rm index\ change}^{\rm solid\,Haar}\le C\,\frac{\log\beta}{\beta}.
+\]
+This is a size-uniform normalized upper over that specific family of native block proposals. Its two inputs are actual absolute-source thermal energy and independent Haar geometry of the **proposal**, not an auxiliary measure used in place of the physical histories or mark. Neither it nor the interpolative obstruction supplies the unknown sector populations or a directional phase imbalance.
+
+**Multiplicative combination (sharpens the preceding size-uniform statement).** The independent-Haar admitted-proposal bound is uniform in the starting field and fixed cube label. For an accepted topology crossing, one of its endpoints has padded \(E_B\ge c_0/2\); by detailed balance it suffices to count twice the flow starting from such an endpoint with the label retained. On that starting event the probability of any admitted full-Haar proposal is still at most \(C e^{-cR^4}\). Thus for \(R=o(N)\) the two factors multiply:
+\[
+ F_{\rm index\ change}^{\rm solid\,Haar}\le
+ C e^{-cR^4}\Pr_{\nu,{\rm label}}(E_B\ge c_0/2)
+ \le \frac{C(R+1)^4 e^{-cR^4}}{\beta}.
+\]
+The geometric bound alone covers macroscopic cubes. Uniformly over all side lengths, and for any state-independent mixture of side lengths with uniform translations conditional on side length, the final bound is \(C/\beta\), not \(C\log\beta/\beta\). No shifted endpoint law is introduced: the hot-event expectation is under the original absolute-mark stationary law, whereas the exponential conditional factor is a pure proposal bound.
