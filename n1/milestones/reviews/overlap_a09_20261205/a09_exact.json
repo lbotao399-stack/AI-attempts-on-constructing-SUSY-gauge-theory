@@ -1,0 +1,63 @@
+{
+  "gate": "A09",
+  "base": "6035fea1e48b7fbf4cd5d66beff61fda9101ecba",
+  "base_tree": "c1cff6e48fbc8a2c0a27a69f5afe98b026437881",
+  "base_ledger": "00146e898eef008eeaa0c99a22bff5063f11e864",
+  "previous": 28,
+  "result": 29,
+  "proof_pr": 268,
+  "sources": [
+    {
+      "path": "n1/research/openai_november_reproduction_20261201/overlap/A09_ALL_FIELD_CENTER_INDEX.md",
+      "commit": "f6b8a76de36d923d6203ec0201d8ed9823bcaa76",
+      "git_blob": "3196ca4099e7288ec8fd1d5d707e1d67029f84b3",
+      "sha256": "f939f94f35472ac8dd889bab14f95f6e8347445a0f05b9d1c61741f8649c7497",
+      "kind": "proof_note",
+      "sections": "Full nonabelian finite collar and every background",
+      "scope": "Signed link trisection, index homotopy, real rank-three bundle and source law."
+    },
+    {
+      "path": "n1/research/openai_november_reproduction_20261201/overlap/OVERLAP_A09_ALL_FIELD_SCOPE_REVIEW.md",
+      "commit": "f6b8a76de36d923d6203ec0201d8ed9823bcaa76",
+      "git_blob": "7d9785cc4c2e6b3d1f7102a81a8152c44c9b1b87",
+      "sha256": "42690694c119c1cc7fcc3347ebd7a908e7962db1f6ebf687b27c65b6bb99cb20",
+      "kind": "scope_review",
+      "sections": "All three original A09 clauses",
+      "scope": "Separate internal analytic acceptance on the whole closed collar."
+    },
+    {
+      "path": "n1/research/openai_november_reproduction_20261201/overlap/check_A09_all_field_center_index.py",
+      "commit": "f6b8a76de36d923d6203ec0201d8ed9823bcaa76",
+      "git_blob": "c15b1d591245ad7e076f679ceee5508ec1ae72ad",
+      "sha256": "9b3a76ee3f331c37d5c2e57d30498518d0307393ae875dc1570b0c6d445ec866",
+      "kind": "verification_script",
+      "sections": "Rational constants and noncommuting signed cubes",
+      "scope": "Finite arithmetic and orientation checks."
+    },
+    {
+      "path": "n1/research/openai_november_reproduction_20261201/overlap/check_A09_all_field_review.py",
+      "commit": "f6b8a76de36d923d6203ec0201d8ed9823bcaa76",
+      "git_blob": "2a2ab1a1bf87f81ef4106eec5820284fb1e4c3ac",
+      "sha256": "c41976a53806da8e0ad834aafc33609ffe77d9eec9b8987990410586bd7084e1",
+      "kind": "verification_script",
+      "sections": "Separate cellular pullback and constants",
+      "scope": "Independent rational replay of signs and bounds."
+    }
+  ],
+  "existing": [
+    {
+      "source": "0c2c072c82f4277005d65c7e01bd26b176d83e1e:n1/research/overlap_adjoint_20261205/measure_and_chiral.md",
+      "sections": "Sections 7 and 8",
+      "scope": "Microscopic axial generator, kernel charge and saturated full-source law."
+    }
+  ],
+  "conclusion": "The complete adjoint-overlap index on every admitted nonabelian field has the mixed center-axial sign determined by the Pontryagin square of its external center background. The original mass flip and source selection follow on every component.",
+  "hypotheses": [
+    "Closed cellular center background on the original rectangular torus; periodic links, temporal-antiperiodic gluino and fundamental corrected plaquette chord at most 1/120.",
+    "The literal half-normalized overlap and its complete finite source polynomial, including all kernel coordinates; flat spin twists preserve the represented Wilson gap."
+  ],
+  "exclusions": [
+    "The finite mass-flip sign does not establish locality of the flattened rotation, interacting mass protection, or a continuum Ward identity."
+  ],
+  "next_action": "Identify the physical mass condition and transport the axial selection through interacting blocking, retaining all sources."
+}

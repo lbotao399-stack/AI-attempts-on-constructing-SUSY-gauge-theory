@@ -7,7 +7,7 @@
     "native_original": 25,
     "native_corners": 26,
     "wilson_majorana": 40.48,
-    "adjoint_overlap": 28
+    "adjoint_overlap": 29
   },
   "main_only_route_scores": {
     "native_original": 20,
@@ -29,7 +29,7 @@
         "native_original": 10,
         "native_corners": 10,
         "wilson_majorana": 10,
-        "adjoint_overlap": 9
+        "adjoint_overlap": 10
       },
       "atomic_gate_count": 9
     },
@@ -120,9 +120,9 @@
     },
     "adjoint_overlap": {
       "blocked": 0,
-      "complete": 27,
+      "complete": 28,
       "open": 44,
-      "partial": 4
+      "partial": 3
     }
   },
   "scope": "Proof-obligation accounting under this map; no probability, duration, or fraction of known proof length is inferred.",
@@ -149,9 +149,9 @@
     },
     "adjoint_overlap": {
       "blocked": 0,
-      "complete": 27,
+      "complete": 28,
       "open": 55,
-      "partial": 4
+      "partial": 3
     }
   },
   "route_scores_rational": {
@@ -168,7 +168,7 @@
       "denominator": 25
     },
     "adjoint_overlap": {
-      "numerator": 28,
+      "numerator": 29,
       "denominator": 1
     }
   },
@@ -1322,6 +1322,50 @@
       },
       "completed_route_atoms": [
         "adjoint_overlap:C07"
+      ]
+    },
+    {
+      "commit": "f6b8a76de36d923d6203ec0201d8ed9823bcaa76",
+      "previous_assessment": "6035fea1e48b7fbf4cd5d66beff61fda9101ecba",
+      "change_type": "reviewed_overlap_A09_proof",
+      "route_point_deltas_rational": {
+        "native_original": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "native_corners": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "wilson_majorana": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "adjoint_overlap": {
+          "numerator": 1,
+          "denominator": 1
+        }
+      },
+      "accounting_only_point_deltas_rational": {
+        "native_original": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "native_corners": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "wilson_majorana": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "adjoint_overlap": {
+          "numerator": 0,
+          "denominator": 1
+        }
+      },
+      "completed_route_atoms": [
+        "adjoint_overlap:A09"
       ]
     }
   ]

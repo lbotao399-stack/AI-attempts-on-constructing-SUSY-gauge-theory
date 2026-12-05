@@ -776,7 +776,7 @@ Closure evidence:
 | Native original | complete | 1/1 | Assessed main |
 | Native four-corner | complete | 1/1 | Assessed main |
 | Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
-| Adjoint overlap | partial | 0/1 | Not closed |
+| Adjoint overlap | complete | 1/1 | Includes open pull-request evidence |
 
 **Full credit requires:**
 
@@ -844,22 +844,22 @@ Closure evidence:
 - [n1/research/stage30_20261124/wilson/fine/axial_mass_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/axial_mass_independent_review.md), sections full note (open pull request #8; scope review) — Independent center/axial and thermal mass-endpoint review.
 - [n1/research/stage30_20261124/wilson/scope_and_packets.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/scope_and_packets.md), sections One common model throughout (open pull request #8; scope review) — Same compact Wilson model and physical normalization for every new Wilson point.
 
-**Adjoint overlap assessment.** The exact axial source law and even-index statement are proved, but the external one-form-center background, its gauge consistency and the mixed center-axial response are not yet constructed for this regulator.
+**Adjoint overlap assessment.** The complete adjoint-overlap index on every admitted nonabelian field has the mixed center-axial sign determined by the Pontryagin square of its external center background. The original mass flip and source selection follow on every component.
 
 Hypothesis checks:
 
-- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
-- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+- Closed cellular center background on the original rectangular torus; periodic links, temporal-antiperiodic gluino and fundamental corrected plaquette chord at most 1/120.
+- The literal half-normalized overlap and its complete finite source polynomial, including all kernel coordinates; flat spin twists preserve the represented Wilson gap.
 
-Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+Outside this credit: The finite mass-flip sign does not establish locality of the flattened rotation, interacting mass protection, or a continuum Ward identity.
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
-
-Remaining condition: The exact axial source law and even-index statement are proved, but the external one-form-center background, its gauge consistency and the mixed center-axial response are not yet constructed for this regulator.
-
-Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+- [n1/research/overlap_adjoint_20261205/measure_and_chiral.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0c2c072c82f4277005d65c7e01bd26b176d83e1e/n1/research/overlap_adjoint_20261205/measure_and_chiral.md), sections Sections 7 and 8 (assessed main; proof note) — Microscopic axial generator, kernel charge and saturated full-source law.
+- [n1/research/openai_november_reproduction_20261201/overlap/A09_ALL_FIELD_CENTER_INDEX.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f6b8a76de36d923d6203ec0201d8ed9823bcaa76/n1/research/openai_november_reproduction_20261201/overlap/A09_ALL_FIELD_CENTER_INDEX.md), sections Full nonabelian finite collar and every background (open pull request #268; proof note) — Signed link trisection, index homotopy, real rank-three bundle and source law.
+- [n1/research/openai_november_reproduction_20261201/overlap/OVERLAP_A09_ALL_FIELD_SCOPE_REVIEW.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f6b8a76de36d923d6203ec0201d8ed9823bcaa76/n1/research/openai_november_reproduction_20261201/overlap/OVERLAP_A09_ALL_FIELD_SCOPE_REVIEW.md), sections All three original A09 clauses (open pull request #268; scope review) — Separate internal analytic acceptance on the whole closed collar.
+- [n1/research/openai_november_reproduction_20261201/overlap/check_A09_all_field_center_index.py](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f6b8a76de36d923d6203ec0201d8ed9823bcaa76/n1/research/openai_november_reproduction_20261201/overlap/check_A09_all_field_center_index.py), sections Rational constants and noncommuting signed cubes (open pull request #268; verification script) — Finite arithmetic and orientation checks.
+- [n1/research/openai_november_reproduction_20261201/overlap/check_A09_all_field_review.py](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f6b8a76de36d923d6203ec0201d8ed9823bcaa76/n1/research/openai_november_reproduction_20261201/overlap/check_A09_all_field_review.py), sections Separate cellular pullback and constants (open pull request #268; verification script) — Independent rational replay of signs and bounds.
 
 **Supporting or partial evidence:**
 
@@ -874,6 +874,11 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 - [n1/local_pontryagin_charge.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2e481fa5653aebfe6736e47b9dfef44e2fb295e7/n1/local_pontryagin_charge.md), sections full note (assessed main; proof note) — Updated reference to the exponentially local axial comparison current.
 - [n1/local_pontryagin_charge.py](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2e481fa5653aebfe6736e47b9dfef44e2fb295e7/n1/local_pontryagin_charge.py) (assessed main; finite certificate) — Exact comparison-cone and local Majorana axial-source checks; analytic statements remain in the proof note.
 - [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/measure_and_chiral.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0c2c072c82f4277005d65c7e01bd26b176d83e1e/n1/research/overlap_adjoint_20261205/measure_and_chiral.md), sections Sections 7 and 8 (assessed main; proof note) — Microscopic axial generator, kernel charge and saturated full-source law.
+- [n1/research/openai_november_reproduction_20261201/overlap/A09_ALL_FIELD_CENTER_INDEX.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f6b8a76de36d923d6203ec0201d8ed9823bcaa76/n1/research/openai_november_reproduction_20261201/overlap/A09_ALL_FIELD_CENTER_INDEX.md), sections Full nonabelian finite collar and every background (open pull request #268; proof note) — Signed link trisection, index homotopy, real rank-three bundle and source law.
+- [n1/research/openai_november_reproduction_20261201/overlap/OVERLAP_A09_ALL_FIELD_SCOPE_REVIEW.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f6b8a76de36d923d6203ec0201d8ed9823bcaa76/n1/research/openai_november_reproduction_20261201/overlap/OVERLAP_A09_ALL_FIELD_SCOPE_REVIEW.md), sections All three original A09 clauses (open pull request #268; scope review) — Separate internal analytic acceptance on the whole closed collar.
+- [n1/research/openai_november_reproduction_20261201/overlap/check_A09_all_field_center_index.py](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f6b8a76de36d923d6203ec0201d8ed9823bcaa76/n1/research/openai_november_reproduction_20261201/overlap/check_A09_all_field_center_index.py), sections Rational constants and noncommuting signed cubes (open pull request #268; verification script) — Finite arithmetic and orientation checks.
+- [n1/research/openai_november_reproduction_20261201/overlap/check_A09_all_field_review.py](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f6b8a76de36d923d6203ec0201d8ed9823bcaa76/n1/research/openai_november_reproduction_20261201/overlap/check_A09_all_field_review.py), sections Separate cellular pullback and constants (open pull request #268; verification script) — Independent rational replay of signs and bounds.
 
 ## B
 
