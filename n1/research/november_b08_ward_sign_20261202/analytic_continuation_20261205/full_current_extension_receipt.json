@@ -1,0 +1,113 @@
+{
+  "human_operator": "Li Botao",
+  "ai_system": "ChatGPT GPT-6 Astra Pro",
+  "integration": "/root",
+  "issue": 150,
+  "pull_request": 292,
+  "route": "wilson_majorana",
+  "instruction_main": "35deed1870084fb8284d09dd254b9b13c4f57685",
+  "publication_parent": "459dc091b3fc0f3ff0e1834d1fd01e5cc0d62c7e",
+  "publication_parent_tree": "8f0cedc85df123c38a27e3c88fcb3faaf084dcb6",
+  "scope": "Every positive fractional power of the original full Wilson gauge convolution is a positive Markov integral with exact heat clock 4r. The actual contracted four-output magnetic canonical row has full-product commutator bound 9216 N^3 s/beta. An arbitrary-current logarithmic polar estimate gives a clover floor at the actual potential cut and an explicit full magnetic contact floor independent of spatial volume at fixed beta. Neither theorem establishes the normalized separated two-arc reader gap or negative Ward numerator.",
+  "packets": [
+    {
+      "author": "/root/analytic_bridge",
+      "independent_internal_ai_reviewer": "/root/majorana",
+      "artifacts": [
+        {
+          "path": "n1/research/november_b08_ward_sign_20261202/analytic_continuation_20261205/full_wilson_fractional_positivity.md",
+          "sha256": "a416a4f50c3dde072c1c2ff939c654ad071b836e8a065123303b16997fceae91",
+          "git_blob_sha": "91b5a7e008fc63cd0d0cbdae7dd5449514e36c9f"
+        },
+        {
+          "path": "n1/research/november_b08_ward_sign_20261202/analytic_continuation_20261205/check_full_wilson_fractional_positivity.py",
+          "sha256": "fa30b49579674cfa6af359c907622fa20bb2d0a4d66cd2c2cd5f233668787631",
+          "git_blob_sha": "219f902ff87f45060d05e2a0595607f8868223e0"
+        },
+        {
+          "path": "n1/research/november_b08_ward_sign_20261202/analytic_continuation_20261205/full_wilson_fractional_positivity_review.md",
+          "sha256": "01fd9ef231dd0a6ee4a37e9780b10b0fb15b8da8d10c1a4842e5268927311030",
+          "git_blob_sha": "2be88171ffdab7bd25be0f6ab0be8e2204c2095e"
+        }
+      ],
+      "root_replay": {
+        "command": "python3 -I -B n1/research/november_b08_ward_sign_20261202/analytic_continuation_20261205/check_full_wilson_fractional_positivity.py",
+        "exit_code": 0,
+        "distinct_exact_assertions": 79
+      }
+    },
+    {
+      "author": "/root/majorana",
+      "independent_internal_ai_reviewer": "/root/analytic_bridge",
+      "artifacts": [
+        {
+          "path": "n1/research/november_b08_ward_sign_20261202/analytic_continuation_20261205/full_current_polar_uncertainty.md",
+          "sha256": "cf879ee44ba037bf216cc7a426dd536f9cd92a067f9574a90dc7577e4c1d8140",
+          "git_blob_sha": "91aa0ef46704c7544d7ee0373912c07e0e52af87"
+        },
+        {
+          "path": "n1/research/november_b08_ward_sign_20261202/analytic_continuation_20261205/check_full_current_polar_uncertainty.py",
+          "sha256": "80f4e0d58e557357d0723b4362e206bc1d256700ac2d82c41076715f8ca3f5e9",
+          "git_blob_sha": "9702254a8dfeb55ecbd493e859c6c1f4a71730d7"
+        },
+        {
+          "path": "n1/research/november_b08_ward_sign_20261202/analytic_continuation_20261205/full_current_polar_uncertainty_review.md",
+          "sha256": "77b22a65a5d00b4ae1c6d3a8e5e2b7f05f4db8b4d1ce837efa49df7070ef33c2",
+          "git_blob_sha": "bc27be8277dea0b573403adbcf1fafbdad24e20e"
+        }
+      ],
+      "root_replay": {
+        "command": "python3 -I -B n1/research/november_b08_ward_sign_20261202/analytic_continuation_20261205/check_full_current_polar_uncertainty.py",
+        "exit_code": 0,
+        "distinct_exact_assertions": 201
+      }
+    }
+  ],
+  "distinct_exact_assertions": 280,
+  "unchanged_score": {
+    "numerator": 1012,
+    "denominator": 25
+  },
+  "new_score_credit": {
+    "numerator": 0,
+    "denominator": 1
+  },
+  "primary_sources": [
+    "https://www.numdam.org/article/ASNSP_1976_4_3_2_267_0.pdf",
+    "https://www.numdam.org/item/ASNSP_1976_4_3_4_725_0.pdf"
+  ],
+  "review_limits": "All reviews are internal AI mathematical reviews. The finite checks establish only executed identities. The imported analytic theorems and written full-operator or measure-theoretic proofs are separately identified. No full interacting Ward sign or unrestricted gauge integral was computed.",
+  "source_inputs": [
+    {
+      "commit": "d43738025b4c6b7a4e8691e8e89e557bfacc2a07",
+      "path": "n1/research/november_b08_ward_sign_20261202/reader_slope_20261202/native_reader_frame_correction.md",
+      "git_blob_sha": "d1df40923feb50bac4c029e026af0e2fef08a5f0",
+      "sha256": "b4063b71adf4ec6e29e07797162735e3ba70348044faf7bee86887800631e2b3"
+    },
+    {
+      "commit": "d43738025b4c6b7a4e8691e8e89e557bfacc2a07",
+      "path": "n1/research/november_b08_ward_sign_20261202/negative_mass_source_plane_coercivity.md",
+      "git_blob_sha": "4a1750cdb72fbda52e2b59ad15d4801509aceeae",
+      "sha256": "df9f564cc31678a702d0fdfee4d078b27b7a4d97a59595132f75e474d19937ef"
+    },
+    {
+      "commit": "d43738025b4c6b7a4e8691e8e89e557bfacc2a07",
+      "path": "n1/research/november_b08_ward_sign_20261202/transport_leakage_20261202/original_color_fermion_contraction.md",
+      "git_blob_sha": "c7583abcece761d8ac4a7362f31b2bc2f6291110",
+      "sha256": "226f6ca9a31659eb3891e6687a90533d20a8b1cfb9d949120a152eb841a33846"
+    },
+    {
+      "commit": "b0488542273b062a47e39808cd66a291639b0c0a",
+      "path": "n1/research/november_b08_ward_sign_20261202/analytic_continuation_20261205/thermal_clover_contact_lower_bound.md",
+      "git_blob_sha": "a6af0eefca05e8ae9e8d7341342fc239e846c4e6",
+      "sha256": "3042ef92ba3a86e3970c904a3de143cbd351c0903f2121003d803af33d098bec"
+    },
+    {
+      "commit": "b0488542273b062a47e39808cd66a291639b0c0a",
+      "path": "n1/research/november_b08_ward_sign_20261202/analytic_continuation_20261205/complete_car_density_connection.md",
+      "git_blob_sha": "9e5cc1d84873bb039fba306cca41d0905d825ce9",
+      "sha256": "204993088b7c9da1d200fb09f564cb0014e750f2cfb1fb91a29828fdc0e6cc2a"
+    }
+  ],
+  "index_provenance": "Continuation of the previously validated exact-parent index metadata fixture; original generator and --check rerun after this packet only."
+}

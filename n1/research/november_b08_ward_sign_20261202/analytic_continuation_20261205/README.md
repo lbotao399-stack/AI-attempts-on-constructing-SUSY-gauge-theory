@@ -98,3 +98,33 @@ preserved as a historical handoff. No finite check is a Ward-sign computation.
 The coefficient-leg estimates do not identify the contracted magnetic
 current or cross both full thermal arcs. The actual original negative
 numerator remains unproved; Wilson–Majorana stays **1012/25 = 40.48**.
+
+
+## Reviewed full-product and actual-current continuation
+
+The [positive fractional Wilson theorem](full_wilson_fractional_positivity.md)
+applies Hartman's corrected infinite-divisibility theorem with exact heat
+clock 4r. It proves positivity preservation for every positive fractional
+power of the entire original gauge convolution. Its commutator with the
+actual contracted four-output balanced magnetic source has squared bound
+`9216 N^3 s/beta`, retaining all original source and Fock coordinates.
+[Distinct review](full_wilson_fractional_positivity_review.md): `/root/majorana`;
+author `/root/analytic_bridge`; 79 exact assertions.
+
+The [arbitrary-current polar theorem](full_current_polar_uncertainty.md)
+removes the earlier density-commutation assumption by an exact logarithmic
+square-function estimate. It yields the full-clover floor at the actual
+potential cut of the propagated original current. Summing the complete
+magnetic canonical row cancels the spatial volume from its explicit
+fixed-beta contact lower bound, equation (21).
+[Distinct review](full_current_polar_uncertainty_review.md): `/root/analytic_bridge`;
+author `/root/majorana`; 201 exact assertions. Root contributions to both
+calculations are disclosed in the proofs.
+
+The [new receipt](full_current_extension_receipt.json) pins these 280 new
+assertions and their physical inputs. The two continuations together have
+2477 distinct exact assertions. Human operator Li Botao; AI system ChatGPT
+GPT-6 Astra Pro. These theorems control the genuine contracted current and
+its declared cut, but do not establish the separated normalized two-arc
+reader gap or the complete original negative Ward numerator. No score
+gate closes; Wilson–Majorana remains exactly 1012/25.

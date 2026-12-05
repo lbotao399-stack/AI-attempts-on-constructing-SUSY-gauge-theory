@@ -30,7 +30,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/critical_closure_20261125`](critical_closure_20261125) | 22 | Critical Wilson blocking: stronger reference gaps and exact mass precision | #73 |
 | [`n1/research/flat_compact_gauge_response`](flat_compact_gauge_response) | 7 | Twenty curvature responses of the whole compact Wilson step at the flat field | #44 |
 | [`n1/research/intrinsic_covariance_20261125`](intrinsic_covariance_20261125) | 16 | Intrinsic linear covariance and complete local mass sources |  |
-| [`n1/research/november_b08_ward_sign_20261202`](november_b08_ward_sign_20261202) | 400 | B08: physical-clock Ward localization and the remaining negative-face sign estimate |  |
+| [`n1/research/november_b08_ward_sign_20261202`](november_b08_ward_sign_20261202) | 407 | B08: physical-clock Ward localization and the remaining negative-face sign estimate |  |
 | [`n1/research/november_majorana_transfer_20261201`](november_majorana_transfer_20261201) | 27 | November sources: Majorana pairs and pressure at the physical Ward mass |  |
 | [`n1/research/october_recovery_20261125`](october_recovery_20261125) | 33 | Recovery of the October Yang–Mills construction and its interface to the Wilson–Majorana measure | #124 |
 | [`n1/research/october_rg_inheritance_audit_20261125`](october_rg_inheritance_audit_20261125) | 36 | Independent October RG inheritance audit | #111 |

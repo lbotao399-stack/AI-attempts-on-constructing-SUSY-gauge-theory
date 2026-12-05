@@ -1521,3 +1521,12 @@ remains. Four separate internal AI reviews and 2197 distinct exact
 assertions accompany the proofs. The physical current contraction,
 polar placement and complete two-arc Ward comparison are not replaced
 by a coefficient-leg inequality. No scoring gate closes.
+
+
+The [subsequent full-product/current extension](analytic_continuation_20261205/README.md#reviewed-full-product-and-actual-current-continuation)
+now proves exact positivity of every fractional Wilson gauge convolution,
+a full-product bound for the actual contracted magnetic row, and an
+arbitrary-current polar comparison with an explicit volume-independent
+magnetic contact floor at fixed beta. The two new independently reviewed
+proofs have 280 exact assertions; the whole new continuation has 2477.
+The separated two-arc Ward comparison remains unproved.

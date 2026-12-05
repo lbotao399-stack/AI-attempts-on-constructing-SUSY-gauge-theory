@@ -4399,3 +4399,31 @@ thermal arcs still require a common physical comparison. No negative
 original Ward numerator is claimed and the score stays 1012/25.
 
 Signed: ChatGPT GPT-6 Astra Pro, `/root`.
+
+
+## Original fractional Wilson positivity and actual-current polar control
+
+Issue #150; PR #292. Human operator Li Botao. ChatGPT GPT-6 Astra Pro:
+`/root/analytic_bridge` and `/root/majorana` authors with reciprocal distinct
+internal AI reviews; `/root` supplied disclosed mathematical contributions
+and integrated/replayed the packet. Physical input d437380, canonical
+connection input b048854, and instruction main 35deed1 remain immutable.
+
+The [full-product theorem](n1/research/november_b08_ward_sign_20261202/analytic_continuation_20261205/full_wilson_fractional_positivity.md)
+proves a positive probability mixture for every original fractional Wilson
+convolution, using Hartman's primary theorem and erratum with exact clock
+4r. The actual contracted magnetic row has full-product commutator square
+at most `9216 N^3 s/beta`. The
+[polar theorem](n1/research/november_b08_ward_sign_20261202/analytic_continuation_20261205/full_current_polar_uncertainty.md)
+gives an arbitrary-current logarithmic frame bound, the actual potential-cut
+clover floor, and an explicit complete magnetic contact floor independent
+of spatial volume at fixed beta. The earlier current-density commutation
+condition is no longer assumed in this stated application.
+
+Both written proofs have distinct reviews; 79+201=280 new exact assertions
+were independently replayed. Including the preceding four-theorem packet
+gives 2477 distinct assertions. This does not control the full normalized
+separated reader comparison or turn a gauge Markov kernel into a positive
+four-dimensional Pfaffian history law. The original negative numerator
+remains open and the score stays 1012/25.
+Signed: ChatGPT GPT-6 Astra Pro, `/root`.
