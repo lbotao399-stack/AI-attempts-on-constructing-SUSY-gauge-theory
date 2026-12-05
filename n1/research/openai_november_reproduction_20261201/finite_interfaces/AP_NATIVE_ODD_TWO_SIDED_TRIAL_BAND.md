@@ -39,3 +39,13 @@ Indeed \(Q=XG^{-1/2}\) is an isometry in the trial space and \(\|(1-P)Q\|\le\eps
 Operationally, from any candidate finite native odd dictionary take the generalized low eigenspace of \((K,G)\) below \(\kappa^2\epsilon^2\), restrict the trial rows to that space, and test the mixed overlap \(H\) with the original sources. This is a genuine finite trial optimization, not a replacement of the physical sources by the trials. The test can use outward matrix bounds with explicit certification; for example a bound \(K\preceq K_+\), \(G\succeq G_->0\), with \(K_+\preceq\kappa^2\epsilon^2 G_-\) proves the first inequality. Small or vanishing overlap cannot be bypassed. To obtain nonvanishing in the continuum this must still be combined with an independent lower bound for the original \(C(n)\) at its physical renormalization scale along the same interacting tuned history. No existence of a useful nearly commuting odd dictionary in the interacting theory is asserted.
 
 The exact verifier uses genuine finite graded diagonal transfers and Hermitian off-diagonal odd words, reconstructing the original two thermal weights on four independent opposite-parity pairs. It checks full \(2\times2\) Loewner inequalities by exact rational principal minors. The common factor \(2/Z\) of the unordered pair representation is suppressed from every checked matrix. On the test dictionaries, the full-source midpoint comparison fails even on each diagonal, while a separate noisy but low-commutator trial succeeds. Transfer-null endpoint rejection is checked. The script passed 433 exact comparisons in 48 fixtures. These are algebraic checks, not a measured physical mass-gap or score result.
+
+### Reading the trial matrices at physical transfer separations
+
+For the stated \(Y_j=T^{n/2}\widetilde A_jT^{n/2}\), define the mixed real clock reading \(\mathcal C_{\widetilde A,A}(k)\) as the average of the two thermal orientations for each trial/source pair, in the original \(Z\) units. No coincidence occurs at \(k=n,N/2\). Expanding the two-sided factors gives
+\[
+ G=\tfrac12\big(\mathcal C_{\widetilde A,\widetilde A}(n)+\mathcal C_{\widetilde A,\widetilde A}(N/2)\big),\quad
+ K=\tfrac12\big(\mathcal C_{\widetilde A,\widetilde A}(n)-\mathcal C_{\widetilde A,\widetilde A}(N/2)\big),\quad
+ H=\tfrac12\big(\mathcal C_{\widetilde A,A}(n)+\mathcal C_{\widetilde A,A}(N/2)\big).
+\]
+The factors follow from \((t^a\pm s^a)^2/4=(t^{2a}+s^{2a}\pm2(ts)^a)/4\). Thus when \(6\mid N\) all needed inputs are ordinary original-clock readings, but on a larger actual source dictionary rather than the full-source ratio alone. For \(N\) odd, a true fractional transfer power is still necessary for this particular implementation. No clock shift or seagull is hidden in the mixed block.
