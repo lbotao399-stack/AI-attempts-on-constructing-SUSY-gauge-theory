@@ -1,0 +1,9 @@
+# Phase integration and the remaining source-normalized comparison
+
+- [Canonical finite-contact terminal over flat temporal holonomy](ADJOINT_OVERLAP_FLAT_TORON_EXACT_HAAR_SCHUR_PHASE.md): the raw compression has a dimensional cutoff loss. With the actual Gaussian contact the phase-integrated massless/top ratio instead has an explicit positive one-root limit and a uniform positive bound at each fixed terminal resolution. This is exact for the conditional flat-toron family, not ambient Haar.
+- [Genuine Pfaffian-weighted open-arc shell](OVERLAP_DYNAMIC_COLLAR_PF_WEIGHTED_HAAR_TRANSPORT_SHELL.md) and [full Haar probability of the smooth reference tube](OVERLAP_AMBIENT_ODD_TUBE_ENTROPY_LOCALIZED_PF_HESSIAN.md): conditional thermal transport survives a true annulus, but the smooth global reference tube is negligible under the original absolute odd-source law. The two results must not be multiplied into an ambient source lower bound.
+- [Raw defended Schur replacement](OVERLAP_B085_SOURCE_RANK_PF_COFACTOR_LOCALITY.md): the actual source-rank Pfaffian tilt controls higher bordered coefficients without an exterior inverse assumption; the tilted body ratio under the true weight remains.
+- [Local source comparison for the reflection-positive auxiliary](OVERLAP_HALF_GRAM_LOCAL_SOURCE_COMPARISON.md): the nearby-cut weak source budget is uniform at positive physical mass. The Pfaffian boundary-action covariance is still required.
+- [Actual bad-cell deletion](X3_OVERLAP_DYNAMIC_BAD_CELL_DEGREE_OBSTRUCTION.md): localized zero sectors contribute the normalized detected projector; small detector Gram volume does not control their conditional degree by itself.
+
+The two included exact scripts passed 14,001 and 4,828 checks respectively. Reviewed baseline and all original acceptance criteria are unchanged.
