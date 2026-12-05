@@ -1,0 +1,11 @@
+# Original seam, physical sources, and the ambient donor estimate
+
+Reviewed coverage is unchanged. These findings address the original adjoint-overlap action, temporal AP signs, and the existing terminal contact; they are not a proof of any outstanding scoring gate.
+
+- [Native seam Haar Ward identity](OVERLAP_ACTUAL_SEAM_HAAR_WARD_PHASE_DEFECT.md) retains the cofactor numerator at low-mode zeros and identifies a signed alignment and true pressure-score requirement. The entire identity is exact; the uniform estimate on its right-hand side remains open. The algebraic replay gives 3,000 assertions.
+- [Conditional sheet path and boundary](OVERLAP_B085_CONDITIONAL_SHEET_PATH_HEAT_AND_BOUNDARY.md) compares original rooted path expectations at scale \(r=o(\beta)\) in the tested sheet; an order-one carrier obstructs extension to \(r\asymp\beta\) by this method. The result is conditional on the certified geometry.
+- [Literal clover source](OVERLAP_PERIOD_TWO_UV_CLOVER_FEEDS_DELOCALIZED_LOW_SOURCE.md) exhibits a high-frequency field whose quadratic mean feeds delocalized detected low modes; this is a deterministic obstruction, not an occupation estimate or an absence of signed cancellation. The four oriented leaf and segment replay gives 655 exact assertions.
+- [Isotropic character no-go](ADJOINT_OVERLAP_ISOTROPIC_CHARACTER_FINITE_RANK_NO_GO.md) and its [explicit rate](ADJOINT_OVERLAP_ISOTROPIC_SEAM_QUANTITATIVE_RATE.md) retain the actual lifted terminal and show a vanishing normalized conditional ratio even with positive character multipliers.
+- [Actual augmented donor occupation](X3_OVERLAP_AMBIENT_AUGMENTED_DONOR_OCCUPATION.md) excludes a positive density of maximally singular microscopic donor columns in the ambient measure at spread roots. It is not an \(O(1)\) bound at adaptively selected repairs. [Low-band and compact surgery](X3_OVERLAP_AUGMENTED_LOW_BAND_READ_AND_SURGERY.md) and [entropy and neutral near-zeros](X3_OVERLAP_AUGMENTED_ENTROPY_AND_NEUTRAL_LOW_BAND.md) specify the remaining coverage requirement.
+
+The baseline remains the main map 1.6.0: reviewed adjoint overlap 36.8 and Wilson–Majorana 40.48. This packet does not edit the score, rubric, or assessment.
