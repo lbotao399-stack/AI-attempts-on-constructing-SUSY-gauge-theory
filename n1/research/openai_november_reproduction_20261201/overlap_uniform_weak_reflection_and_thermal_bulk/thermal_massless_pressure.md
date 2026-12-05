@@ -76,3 +76,23 @@ Furthermore the exact original compact law satisfies, for all fixed sufficiently
  \le \exp[-(A/2-C)V].
 \]
 The same total physical partition-normalized **absolute raw** mass of a fixed-degree complete marked polynomial has this bound times its genuine polynomial source envelope, because its Pf complementary minors are bounded under the original overlap norm. This does not assert that the normalized \(|Q|\) law has the bound unless its own total absolute integral is compared. The action tail is fully global, with critical bare AP \(m=0\); it controls average compact plaquette roughness but does not supply the spatial correlation, exact centered Ward response, or signed current needed for the interacting continuum.
+
+
+## Genuine terminal top-source law (probability, not only absolute mass in vacuum units)
+
+The same radial argument applies to the actual positive top-source probability used in [the original C14 terminal criterion](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/terminal_spectral_probability.md) at fixed terminal physical resolution. Let the actual gauge-dependent coisometry after physical block size \(b\) be \(Q_b\), \(P_b=Q_b^\dagger Q_b\), retaining \(r\) terminal coordinates fixed as \(N\) grows. Its positive top coefficient is
+\[
+ T_b(U)=c_b^{r/2}\operatorname{Pf}\!\left(C[D(U)+\tau P_b(U)]\right),\quad
+ c_b=(1-b^{-1})/2,\quad \tau=(bc_b)^{-1}.
+\]
+Use the original block paths (length at most \(C N\), since the nested geometric sizes sum to \(O(b)\)), original scalar normalization, and no additional mass in the underlying physical law. The published physical comparison gives \(0\le T_b(U)\le1\) on the original real collar, including all saturation sectors. This also follows from rank-\(r\) singular-value minimax: outside \(r\) directions \(D+\tau P_b\) contributes at most one, and the largest \(r\) singular values contribute at most \((1+\tau)^{r/2}\) to Pfaffian modulus; \(c_b(1+\tau)=(1+b^{-1})/2\le1\).
+
+For the single complex fine-field dilation of section 2, continue all block path transports by analytic adjoint exponentials, using inverse for reversed edges. On the original real locus the gauge part of \(Q_b\) is in the real adjoint basis; continue the true \(P_b\) analytically by \(Q_b(t)^TQ_b(t)\). The spin-block identity makes this the correct \(C\)-compatible skew insertion. The analytic Euclidean norm is bounded by \(e^{C N}\) on the same uniform donor disk by multiplying the genuine path factors at most \(CN\) times (allowed polynomial dimensions are absorbed). The shift still has **rank at most \(r\)** for every complex \(t\). Hence
+\[
+ |T_b(tX)|\le e^{C V+C r N}\le e^{C' V}
+\]
+using rank-perturbation minimax and the same uniformly bounded analytic donor \(D(tX)\), without asking that long complex transports be uniformly bounded. This rank argument is essential; an operator norm bound on all of \(D+\tau P_b\) used at every dimension would lose the thermal lower pressure.
+
+At \(t=0\), the true free AP \(D\) is invertible and \(\operatorname{Re}D^{-1}\ge0\). The usual determinant compression along a real positive local shift \(\tau P_b\) has modulus at least one (strictly accretive \(I+\tau P_b D^{-1}P_b\) on the range; determinant singular values all at least one). The oriented Pfaffian is continuously positive there; hence \(T_b(0)\ge c_b^{r/2}\operatorname{Pf}(CD(0))\ge e^{-C V}\). The true real-source top coefficient is nonnegative, not divided by the unmarked vacuum. The same Taylor–Legendre and real cube argument applies with \(F_X(t)\) replaced by this \(T_b(tX)\).
+
+Consequently the **actual top-source total** \(Z_{T_b}=\int T_b\prod_p w\,e^{-\beta E_W}\,dU\) has the same lower \(e^{-CV}(c/\sqrt\beta)^{3n}\) and matching pressure. The normalized true top-source law therefore also has the stated exponential action tail and globally subthermal flat-tube rarity, now as a probability in its own normalization. This does **not** establish bounded \(Z_{T_b}/Z_N\): their pressures both have an independent unknown \(O(V)\) term, which can still give an exponentially large ratio. Nor does it prove positive terminal \(s_{\min}\) probability, the actual C14 gate. It rules out proving that gate by treating globally subthermal configurations as typical even under the true separately normalized terminal top-source measure.

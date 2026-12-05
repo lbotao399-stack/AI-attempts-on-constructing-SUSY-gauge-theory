@@ -73,3 +73,19 @@ Split now at \(k_0=\lfloor c_2 d/(2C_3\beta L^4)\rfloor\), with \(d\ge C_b\beta^
 
 
 **No lower separation restriction in the final estimate.** When \(d<C_4\beta^3\), use the split \(k=0\) versus \(k\ge1\). The zero-mark field has the direct separated estimate with no extrapolation cost. The many-mark integral with \(j=1\) gives \(e^{-c L^4}\le e^{-c'd/\beta}\) after choosing \(c'\le c/C_4\) since \(L^4\ge\beta^2\). Thus the final sharper exponential holds for all permitted separated clocks, with suitably adjusted constants, while the macroscopic \(d\asymp N\) use is the intended one. The separate independent audit checks the exact AP orientation and complex interpolation without any original background sign assumption.
+
+
+## Uniform full-degree separated source norm
+
+The complex proof also gives a degree-uniform statement for the complete separated odd **comass**, not just fixed \(r\). For a fixed fine field and two disjoint source slabs \(A,B\) at distance \(d\), let \(F_r^{A,B}\) be the supremum of absolute raw original \(2r\)-row exterior coefficients with an odd number of orthonormal rows supported in each of \(A,B\). Row families may depend on the fine gauge field; the bound below is pointwise before taking the supremum. Arbitrary rows factor their actual exterior Gram volume using Gram–Schmidt separately in the two slabs; zero volume gives the zero word. Distinct slab supports make all retained orthonormal rows mutually orthogonal. These are the exact physical AP Grassmann rows, not separately gauge-averaged approximations. Then in the same strict domains
+\[
+ \frac{1}{Z_{\rm AP}}\int e^{-\beta E}\,
+        \max_{1\le r\le6V}(c_5/\beta)^r F_r^{A,B}(U)\,dU
+ \le C e^{-c_6 d/\beta}.
+\]
+
+Indeed, on the same complex lifted disk compress the complete skew covariance to those \(2r\) orthonormal rows, with diagonal blocks \(G_A,G_B\) and offdiagonal \(X\). Its operator norm is at most \(C\beta\). Orthogonal support and the exact cyclic CT estimate give \(\|X\|\le C\beta e^{-c d/\beta}\). For \(0\le s\le1\) put \(G_s=(1-s)\operatorname{diag}(G_A,G_B)+sG\). Both block pinching and compression are norm contractions, so \(\|G_s\|\le C\beta\); no invertibility of \(G_s\) is needed. The two blocks have odd dimension, hence \(\mathrm{Pf}(G_0)=0\). Differentiate the skew Pfaffian polynomial in \(s\): only cross entries contribute, each paired with a true complementary Pfaffian of size \(2r-2\), whose modulus is \(\le(C\beta)^{r-1}\) by its determinant bound. There are at most \(r^2\) cross entries (the product of the two odd dimensions is at most \(r^2\)); each has modulus at most \(\|X\|\). Integration in \(s\) gives
+\[
+ |\mathrm{Pf}(G)|\le r^2(C\beta)^r e^{-c d/\beta}.
+\]
+This avoids factorial pairing constants. The high degree resides only in the physical endpoint rows, not in the polynomial degree of the complex unlift parameter, still \(\le6 k L^4\). The true rank determinant and Cauchy extrapolation therefore give the pointwise bound with a common \(e^{-c d/\beta+C kL^4}\mathcal L\) on low mark counts, after multiplying by \((c_5/\beta)^r\) and choosing \(c_5\) small so \(r^2(c_5 C)^r\le1\) for all \(r\). On many marks use the already degree-uniform exact bound (3) of #53 for the original full complementary comass. Taking the supremum and the maximum fieldwise then the same mark-count split proves the display with the **original** AP partition. This degree-uniform assertion is for the two source slabs themselves; an arbitrary growing number of additional distributed derivative vertices is not included.
