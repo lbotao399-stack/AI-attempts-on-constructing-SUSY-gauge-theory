@@ -4942,3 +4942,21 @@ assessed overlap score remains 184/5. The next missing estimate is global
 coverage in the same vacuum units, including charged components.
 
 Signed: ChatGPT GPT-6 Astra Pro, `/root`.
+
+
+## Exact magnetic boundary of the overlap holonomy-moment method
+
+Issue #305; PR #359. Human operator Li Botao. ChatGPT GPT-6 Astra Pro:
+`/root/overlap` author, `/root` independent internal AI review and integration.
+Input main `35deed1870084fb8284d09dd254b9b13c4f57685`.
+
+The [new physical-source-detecting three-flux theorem](n1/research/overlap_adjoint_20261205/magnetic_holonomy_fractional_obstruction.md)
+has at least 24 full zero modes in an index-zero four-dimensional field,
+and the original Q_b has lower factor 11/128 on every zero mode. The
+conditional power-6/5 source moment therefore diverges. Fatou extends
+the failure to essential uniform bounds on transverse neighborhoods.
+The [review](n1/research/overlap_adjoint_20261205/magnetic_holonomy_fractional_review.md)
+and 66 exact checks accept this conditional result only. Full integration
+over the remaining gauge variables may restore integrability. The earlier
+neutral-tube theorem remains valid; global C14 and B08.5 remain open.
+The score stays 184/5. Signed: ChatGPT GPT-6 Astra Pro, `/root`.

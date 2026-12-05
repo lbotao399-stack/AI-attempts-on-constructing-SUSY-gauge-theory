@@ -332,3 +332,24 @@ passes **20 exact scalar assertions**; the
 and artifact. The complement of the tubes and charged saturation components
 remain unbounded. This continuation does not close C14 or B08.5; the score
 remains exactly **184/5 = 36.8**.
+
+
+## Reviewed magnetic obstruction to a uniform holonomy extension
+
+[The three-flux construction](magnetic_holonomy_fractional_obstruction.md)
+keeps the original index-zero four-dimensional thermal field and the full
+physical terminal source. It has at least 24 exact zero modes. The actual
+hierarchical source rows detect every zero mode with lower factor 11/128.
+Its conditional source moment of power 6/5 diverges through the radial
+integral with exponent -7/5. Fatou's lemma rules out even an essential
+uniform conditional constant on transverse neighborhoods.
+
+[Independent internal AI review](magnetic_holonomy_fractional_review.md)
+by `/root` accepts this scope; author `/root/overlap`; human operator
+Li Botao; AI system ChatGPT GPT-6 Astra Pro. The
+[checker](check_magnetic_holonomy_fractional.py) passes 66 exact assertions;
+the [receipt](magnetic_holonomy_fractional_receipt.json) pins all artifacts.
+This does not prove divergence of the full gauge integral. It leaves
+averaging of noncommuting transverse coordinates and weaker integrability
+methods available. The neutral eight-mode theorem above remains valid
+on its own tube. C14 and B08.5 remain open; the score is still 184/5.

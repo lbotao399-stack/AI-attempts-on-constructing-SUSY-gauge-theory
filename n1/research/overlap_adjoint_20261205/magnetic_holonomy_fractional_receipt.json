@@ -1,0 +1,92 @@
+{
+  "human_operator": "Li Botao",
+  "ai_system": "ChatGPT GPT-6 Astra Pro",
+  "integration": "/root",
+  "issue": 305,
+  "pull_request": 359,
+  "route": "adjoint_overlap",
+  "instruction_main": "35deed1870084fb8284d09dd254b9b13c4f57685",
+  "publication_parent": "61b79b01970646ee467a6a22a153bd5a141c1d2b",
+  "publication_parent_tree": "af4e1ce097f909db0d99dc6f09395320f8a0394f",
+  "scope": "At sufficiently fine original cutoffs, an index-zero three-flux fiber has at least 24 exact zero modes, all detected by the original physical terminal rows with bound 11/128. Its conditional moment of power 6/5 diverges; Fatou excludes an essential uniform conditional constant on transverse neighborhoods. This does not prove divergence of the complete gauge integral or exclude every moment greater than one.",
+  "packets": [
+    {
+      "author": "/root/overlap",
+      "independent_internal_ai_reviewer": "/root",
+      "artifacts": [
+        {
+          "path": "n1/research/overlap_adjoint_20261205/magnetic_holonomy_fractional_obstruction.md",
+          "sha256": "974c896034583c3e7fafd710dba5efea2736e57353b16a9775d5c2b67a8a3e43",
+          "git_blob_sha": "5f75eb411192e268e090b60859ea9c02e07da24d"
+        },
+        {
+          "path": "n1/research/overlap_adjoint_20261205/check_magnetic_holonomy_fractional.py",
+          "sha256": "dc058e4848cf451f20f0f60c77d83edf78fdfbbbacf2767958105cb9a04d48f9",
+          "git_blob_sha": "c0dabb576444be4c3c283d561f949d85447f0daf"
+        },
+        {
+          "path": "n1/research/overlap_adjoint_20261205/magnetic_holonomy_fractional_review.md",
+          "sha256": "00cc7958877c4ee20201f154d04634bda9f7998438171af8754c79cdd0ede71d",
+          "git_blob_sha": "26edbd83f0a100a14ff3518b7835602945e32afb"
+        }
+      ],
+      "root_replay": {
+        "command": "python3 -I -B n1/research/overlap_adjoint_20261205/check_magnetic_holonomy_fractional.py",
+        "exit_code": 0,
+        "distinct_exact_assertions": 66
+      }
+    }
+  ],
+  "distinct_exact_assertions": 66,
+  "unchanged_score": {
+    "numerator": 184,
+    "denominator": 5
+  },
+  "new_score_credit": {
+    "numerator": 0,
+    "denominator": 1
+  },
+  "primary_sources": [
+    "https://link.springer.com/article/10.1007/s11005-026-02080-w"
+  ],
+  "review_limits": "All reviews are internal AI mathematical reviews. The finite checks establish only executed identities. The imported analytic theorems and written full-operator or measure-theoretic proofs are separately identified. No full interacting Ward sign or unrestricted gauge integral was computed.",
+  "source_inputs": [
+    {
+      "commit": "35deed1870084fb8284d09dd254b9b13c4f57685",
+      "path": "n1/research/overlap_adjoint_20261205/magnetic_flux_multiplicity_review.md",
+      "git_blob_sha": "50757f993975a83b190b1aa34e610f2d00274687",
+      "sha256": "1174ccdbd754371e0db2a7e1e276bd5a4701c2f2e7ec897239105c917e8a9cfd"
+    },
+    {
+      "commit": "35deed1870084fb8284d09dd254b9b13c4f57685",
+      "path": "n1/research/overlap_adjoint_20261205/fixed_resolution_saturation.md",
+      "git_blob_sha": "cc8b2e0e26c2a30a0c4daee11a8abca7ce5aaf52",
+      "sha256": "9298c208cfa1bd24bdf3b1bea9fea203bf459339a89b32286e4091a617c482e0"
+    },
+    {
+      "commit": "35deed1870084fb8284d09dd254b9b13c4f57685",
+      "path": "n1/research/overlap_adjoint_20261205/smooth_index_bridge.md",
+      "git_blob_sha": "c8f58df9632f992f9c1404a3302be2ca14ce7ca6",
+      "sha256": "57af2d8665ad13c0989cc00863daccf9350efebdf69249dc82f0584e9f123948"
+    },
+    {
+      "commit": "35deed1870084fb8284d09dd254b9b13c4f57685",
+      "path": "n1/research/overlap_adjoint_20261205/gauge_weight.md",
+      "git_blob_sha": "b48862a87ad76d1e70707bb647f582671a73238f",
+      "sha256": "a9a6ae89ee618ed675866a1e5916a867cd9c7c1aa22da1280ae411bb007a191b"
+    },
+    {
+      "commit": "35deed1870084fb8284d09dd254b9b13c4f57685",
+      "path": "n1/research/overlap_adjoint_20261205/spectral_mass.md",
+      "git_blob_sha": "a810a09999f758d7e4cd4db668409fff03e6bf27",
+      "sha256": "5e675e5ff11d177a23dff6f4f418949cb137157bdc3899e77d9729dd9e6da2b7"
+    },
+    {
+      "commit": "35deed1870084fb8284d09dd254b9b13c4f57685",
+      "path": "n1/research/overlap_adjoint_20261205/uv20_exact_blocking.md",
+      "git_blob_sha": "f1c9be16f985bef85869c7c86f04981537aa3ca4",
+      "sha256": "8556e72c4134d4cf227b5d9821d42398a1a32224ad6fe4cccfac3b8e47028d3f"
+    }
+  ],
+  "index_provenance": "Continuation of the previously validated exact-parent index metadata fixture; original generator and --check rerun after this packet only."
+}
