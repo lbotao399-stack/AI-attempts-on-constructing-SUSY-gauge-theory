@@ -1,0 +1,35 @@
+# Full contacted χ²s² coefficient on the six-mode period-two chart: exact finite matrix reduction
+
+Original B08.5 retained and fine Grassmann labels, same actual top Pf normalization and moving terminal Q. For the original normalized blocking Gaussian, set \(\tau=b^{-1}/c_b\). In particular the **canonical** one-step \(b=3\) has \(c_b=1/3\) and \(\tau=1\); the previously outward-certified \(\tau=1/3\) value cited below is a separate width-1 pilot, not that original Gaussian width. This reduces all order-six terms to a short list of finite AP matrix coefficients and computes the Wick constants. It does not claim a numerical sign for unspecified original test smears, or an ambient bound.
+
+## Literal labeled contractions and normalization
+
+Fix the two coarse readers in one original color c and arbitrary actual chosen spin/spatial/coarse-time coefficients, and two original p=0 fine spin/time smears with the actual oriented clover curvature attached. Fix common χ1χ2s1s2 order. Write ε=g/√V, X=εx,Y=εy in **fundamental quaternion coordinates**; z=x×y; J_x=2[x×], J_y=2[y×] for the actual adjoint generators. Write a for the coefficient of χ1χ2 in ell_χχ, B for the 2×2 matrix of ell_χs, and c for the coefficient s1s2 in ell_ss (write c0 for its leading spin/time contraction, distinct from index c). Fixed non-angular factors of curvature, spin, smears, and c_b,b belong in the displayed coefficients. With exact N=6 (or any compatible) AP D, set G=D^-1, F=QGQ*, R=(I+τF)^-1. The only three matrices needed at fixed field are
+ L=c_b^-1 R,    M=c_b^-1 b^-1/2 R Q G,    K=G−τGQ*R QG.
+These follow from the exact original Schur (L before simplification was c_b^-1 I−c_b^-2 B_b A^-1 B_b* with B_b=b^-1/2 Q). Extract a from (1/2)χ^T C Lχ; extract each B entry from χ^T C M times the actual fine labels; extract c from −(1/2)s^T C K s. In all cases Majorana C, spin orientations and absolute row normalization are held fixed. Do not compare determinant signs after forgetting the minus from the single χs→χχss interchange.
+
+At one charged direction j let α_j be the charged adjoint phase (eigenvalue i for its generator), and form M0 from the flat mixed operator. Let M1_j be the first charged derivative divided by i, and M2_j minus one half of the second charged derivative, all taken **before** multiplying the moving clover row. Similarly a2_j is minus one-half its second charged L derivative with the unchanged original spin/coarse labels. These definitions factor out J_j and J_j² as color operators in the original fundamental coordinate. Thus, separating literal clover amplitude,
+ a=a0+ε² Σ_j a2_j (J_j²)_{cc}+mixed+O(ε³),
+ B=ε²[z_c M0+ε Σ_j(J_j z)_c M1_j+ε²(Σ_j(J_j² z)_c M2_j−(2/3)(|x|²+|y|²) z_c M0+mixed)]+O(ε⁵),
+ c=ε⁴ |z|² c0+O(ε⁵).
+The leading clover matrix is the actual rooted four leaves; its exact relative quadratic factor is −(2/3)(|x|²+|y|²) ε². The charged/two-color convention matters: α_j=2|X_j|. The a linear term is zero exactly for the common retained color by skewness of J_j. Color invariance of the actual top law in this six-mode chart makes E B=0 on the selected single retained color, all degrees; it does not make E det B zero. Mixed terms j≠k at quadratic degree vanish in the final ε⁶ Wick moment by x→−x or y→−y parity, so one can compute the input matrix coefficients using just two one-direction histories. No analogous deletion of off-diagonal matrices on a general nonsymmetric shell is made.
+
+## All Wick coefficients at order six
+
+The original contacted Wilsonian degree-four coefficient is exactly Cov(a,c)−(E det B−det E B), i.e. the two original χχ/ss and mixed determinant channels, in the fixed χ1χ2s1s2 order. A0 cancels exactly, and C beyond c0 cannot enter order six because A1=0. With 3D independent isotropic x,y of covariance v=1/4,
+ E z_c²=2v²;
+ E[(J_x z)_c²]=40v³;
+ E[z_c(J_x²z)_c]=−40v³;
+ Cov((J_x²)_{cc},|z|²)=−32v³;
+ E[z_c²(|x|²+|y|²)]=20v³,
+ and the x↔y variants hold. For example |x×z|²=|x|²|z|² and e_c^T J_x² e_c=−4(|x|²−x_c²); rotation invariance gives all component factors. With D(A,B)=Tr[adj(A)B], the exact order-g⁶ source/operator coefficient is
+ V^-3 v³ [ −32 c0 Σ_j a2_j −40 Σ_j det M1_j +40 Σ_j D(M0,M2_j) +(80/3) det M0 ].
+The leading order-g⁴ coefficient is −V^-2(2v²)det M0. The genuine density contributes a further
+ −V^-2 det M0 [ −1/24−1/(96V)+(1/2)λ2_top ],
+using the corrected α_adj=2r quaternion conversion of the outward certified top Pf Hessian, at N=6,b=3 in the separate width-1 τ=1/3 pilot, λ2_top≈0.02583296692022494. The common color c measure covariance is one-third of the isotropic q covariance; Wilson/Haar terms and Pf lambda are on precisely this actual selected shell. Normalization of the retained cloud measure is included in this covariance. Add these two displayed order-six expressions; no unspecified sixth-order source coefficient remains beyond the explicitly listed literal moving-Q finite AP transfer inputs. Every formula is for untruncated Gaussian coefficient extraction or with the analogous actual truncated moments; ambient native source tails remain separate.
+
+## How to evaluate all new input coefficients without a soft proxy
+
+At the AP regular center use R′=−τR F′R; R″=2τ² R F′R F′R−τR F″R, with literal F derivatives Q′GQ*+QG′Q*+QGQ′* and the full nine-term second Leibniz sum. Differentiate M= c_b^-1 b^-1/2 R Q G with full Leibniz, including R′Q′ and R″. At b=3 the genuine Q Fourier derivative of order d is b^-4 Σ_r exp(ip·r)(i r_j)^d and changes the coarse temporal index by dπ; the term Q′ is a real movement, not a free momentum diagonal. The previously certified finite AP two-mode donor Hessian algorithm can emit F0,F1,F2 as well as the scalar trace. The three L/Gauß kernel ingredients require just finite Θ(b^4) fine aliases per actual coarse momentum; Q leads only to round-trip aliases, not a dense 12N^4 inverse. The true s rows are external p_spatial=0 by the original spatial sum. On that exact block G′=0 and G″=I−G under unit adjoint phase (proved in the literal bare note), so external G derivatives require no numerical approximation. High alias internal derivatives G′,G″ do not vanish and enter the full F response. Coarse pure phase from r_j decomposes into (r_j−mean r_j) plus actual staggered terminal-frame phase, which must remain when the original χ rows are fixed. Thus the bare soft pole does not generate a linear variation on its own; all M1 terms genuinely come from terminal motion/high alias coupling. This distinguishes exact soft from irrelevant mixing rather than treating the whole contacted kernel as the bare p=0 G.
+
+For an actual chosen quartet of spin/time test functions this is a complete finite algorithm for g⁶. One cannot infer the scalar sign from the Hessian alone: det M1 and the oriented polarization D(M0,M2) enter with opposite signs, and the χχss leakage channel first reappears here. This does not choose new physical smears, change charge convention, or assert that an illustrative chosen pair is a canonical repository scoring gate.

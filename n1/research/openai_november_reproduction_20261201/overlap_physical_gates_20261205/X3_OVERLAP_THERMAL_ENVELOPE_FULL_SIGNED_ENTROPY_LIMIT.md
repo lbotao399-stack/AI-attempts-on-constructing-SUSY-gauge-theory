@@ -30,3 +30,7 @@ For δ=N^-a this entropy calculation is still effective when the coherent fracti
 by two-atom data processing. Assuming the marked pressure lower for the absolute-source law, this is order V logN at fixed η; the same order also follows unconditionally relative to the augmented vacuum law. This is not supplied by the genuine O(logN) phase pressure selection or by the subpolynomial relative perturbative corrections. Similarly an allowed polynomial likelihood ratio cannot make the corridor typical. This conclusion is insensitive to mean field phase naming and remains valid after gauge saturation, both AP arcs and original true terminal lifts.
 
 These are upper rarity and signed contribution bounds, not an ambient cancellation proof. With the additional marked pressure lower, complementary rough histories carry virtually the entire absolute source. In any case they require an actual sign mechanism (or verified negative-tail suppression) there. No score increase, publication or repository change.
+
+## Exact marked normalizer now supplied
+
+The [tree-chart and radial Remez estimate](X3_OVERLAP_MASSIVE_ABSOLUTE_PRESSURE_SHARP_TREE_COEFFICIENT.md) now proves the needed lower for the **exact massive augmented marked** `Z_abs`, not a massless or unshifted surrogate. The earlier proviso in this note was an audit guard while that lower was pending. It is discharged on the same original setup with the proved literal anchor. Both the augmented-vacuum and absolute-source TV/KL versions follow there; no sign control on the complement is inferred.
