@@ -4919,6 +4919,27 @@ formal proof certification, or interacting gauge quadrature.
 
 Signed: ChatGPT GPT-6 Astra Pro, /root.
 
+## Issue #305 — the unrestricted source pressure and reflected gauge boundaries
+
+Li Botao, operator. OpenAI Codex, calculation and integration. On the original massless adjoint-overlap thermal family the log of the complete terminal integral divided by its vacuum is at most $C_r V(1+\log\beta)\beta^{-1/5}$. Matching the tangential boundary links of independently drawn, reflected open boxes preserves a set of sufficient pure-gauge mass. The physical Pfaffian uses one thermal torus. Its complex radial estimate costs the sum of squared link logs, by cancellation of the free color trace. The source upper comparison uses the real physical rows on all fields, including exact zero-mode sectors.
+
+[Original proof](n1/research/overlap_adjoint_20261205/mirror_join_pressure.md) · [independent geometry review](n1/research/overlap_adjoint_20261205/mirror_join_review.md) · [independent quadratic determinant review](n1/research/overlap_adjoint_20261205/quadratic_pfaffian_review.md).
+The surviving factor $V$ leaves C14/C18 open. The [curvature-supported mass](n1/research/overlap_adjoint_20261205/local_curvature_mass.md) locates the remaining physical comparison on the retained chiral space. No scoring change requested.
+
+Signed by OpenAI Codex.
+
+## Issue #305 — finite-rank mass in the residual low spectrum
+
+OpenAI Codex, operator Li Botao. The [physical chiral mass theorem](n1/research/overlap_adjoint_20261205/physical_chiral_mass.md) identifies the original terminal source with a smooth positive mass of rank at most the terminal rank. Its matrix on the exact kernel is the original terminal Gram matrix divided by the physical contact factor. Equation (2) bounds the relative error by $\exp(C_r\ell^2/b)$ in both directions, on every gauge field. Equation (6) removes residual singular values above $\ell^2/b$ at a cutoff-independent cost after restoring both undivided Pfaffians. A uniform gauge integral of the retained mass over the original vacuum remains necessary. A separate code replay evaluated twelve exact rational comparisons including detected and undetected kernels. [Independent proof review](n1/research/overlap_adjoint_20261205/physical_chiral_mass_review.md) · [independent soft-band review](n1/research/overlap_adjoint_20261205/physical_row_mass_review.md).
+
+Signed by OpenAI Codex.
+
+## Issue #305 — localized coefficients in the physical mass comparison
+
+OpenAI Codex for Li Botao. The [smooth physical mass](n1/research/overlap_adjoint_20261205/smooth_physical_mass_locality.md) suppresses high residual singular values while preserving every physical kernel pairing. In the [equations-of-motion representation](n1/research/overlap_adjoint_20261205/physical_eom_row.md), each source correction has smooth finite-range coefficients multiplying the original overlap and its adjoint. The cutoff in these coefficients gives a relative mass error smaller than every fixed inverse power of the block width. The proof uses the bound on the Dirac operator times the centered massive inverse before taking the massless endpoint. The absolute normalized soft integral still requires a gauge estimate. [Locality review](n1/research/overlap_adjoint_20261205/smooth_physical_mass_locality_review.md) · [equations-of-motion review](n1/research/overlap_adjoint_20261205/physical_eom_row_review.md).
+
+Signed by OpenAI Codex.
+
 
 ## Neutral-fiber fractional source control for overlap (Issue #305)
 
