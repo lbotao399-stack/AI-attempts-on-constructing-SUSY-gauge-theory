@@ -204,3 +204,23 @@ for(const pair of [[0,0],[0,3],[2,4],[5,3]]){
  for(let i=0;i<6;i++)ck(f[i],M(ori[1][i]-c[i][1]-c[i][2]),"native exact crossing-factor subtraction");
 }
 console.log(JSON.stringify({fullCrossFactoredChecks:24,totalChecks:checks}));
+const P3=[0,1,2],
+ perm3=a=>!a.length?[[]]:a.flatMap((v,i)=>perm3(a.filter((_,j)=>j!==i)).map(q=>[v,...q]));
+const orbit=perm3(P3).flatMap(q=>{
+ const sg=q.reduce((v,j,i)=>v+q.slice(i+1).filter(k=>j>k).length,0)%2?-1:1;
+ return [1,-1].flatMap(a=>[1,-1].map(b=>P3.map(i=>P3.map(j=>q[i]===j?[a,b,sg*a*b][i]:0))));
+});
+const vx=(R,v)=>R.map(r=>dot(r,v));
+const qA=[v1,0,0],qB=[0,v1,0];
+let acc=Array.from({length:26},()=>Array(7).fill(0)), af=Array(6).fill(0);
+for(const R of orbit){
+ const g=spec.map(([b,u])=>[b,vx(R,u)]);
+ for(let j=0;j<26;j++){const v=evalNative(qA,qB,g,j);for(let i=0;i<7;i++)acc[j][i]=A(acc[j][i],f(v[i],24));}
+ const r=evalFact(qA,qB,g);for(let i=0;i<6;i++)af[i]=A(af[i],f(r[i],24));
+}
+const cc=acc[0].map((_,i)=>coefficients(acc.map(r=>r[i])));
+for(let i=0;i<6;i++){
+ ck(cc[i][1],0,"perpendicular first cross");ck(cc[i][2],0,"perpendicular second cross after genuine orbit");
+ ck(af[i],acc[1][i],"ordinary and subtracted at perpendicular node");
+}
+console.log(JSON.stringify({perpendicularChecks:18,totalChecks:checks,fullPerpendicular:af}));
