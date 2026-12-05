@@ -1508,3 +1508,16 @@ The actual separated-current Ward sign and its required finite prefix
 remain open. Six exact replays and their distinct reviews are frozen in
 the linked receipt. The canonical Wilson--Majorana score stays
 `1012/25 = 40.48`.
+
+
+## Complete-clover uncertainty and improved fractional smoothing
+
+The [reviewed continuation](analytic_continuation_20261205/README.md#reviewed-complete-clover-and-fractional-convolution-continuation)
+adds an unconditional kinetic-cut clover floor, complete-spectrum
+one-link smoothing, a volume-independent domain bound for the entire
+inverse-square-root mass frame, and a stronger fractional-convolution
+lower bound. Every clover leaf, original coordinate and representation
+remains. Four separate internal AI reviews and 2197 distinct exact
+assertions accompany the proofs. The physical current contraction,
+polar placement and complete two-arc Ward comparison are not replaced
+by a coefficient-leg inequality. No scoring gate closes.

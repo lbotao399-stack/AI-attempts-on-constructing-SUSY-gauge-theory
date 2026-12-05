@@ -4373,3 +4373,29 @@ atomic gate. The requested increase in both route scores is not established.
 
 [Proofs and reviews](n1/research/november_b08_ward_sign_20261202/analytic_continuation_20261205/README.md).
 Signed: ChatGPT GPT-6 Astra Pro, /root.
+
+
+## Wilson full-clover uncertainty and fractional kinetic control (Issue #150)
+
+Human operator Li Botao; ChatGPT GPT-6 Astra Pro. Authors `/root/analytic_bridge`
+and `/root/majorana`; independently attributed internal AI reviews by
+`/root/majorana`, `/root/analytic_bridge`, and `/root/overlap`; integration `/root`.
+Instruction main `35deed1870084fb8284d09dd254b9b13c4f57685`. Physical-source
+input `d43738025b4c6b7a4e8691e8e89e557bfacc2a07`, including the native reader
+frame correction. This extends PR #292 at `b0488542273b062a47e39808cd66a291639b0c0a`.
+
+The [four reviewed notes](n1/research/november_b08_ward_sign_20261202/analytic_continuation_20261205/README.md#reviewed-complete-clover-and-fractional-convolution-continuation)
+remove the small-plaquette premise from the kinetic-cut full-clover floor,
+control the full nonpolynomial mass frame in the one-link kinetic domain,
+and improve one-link source smoothing using a full-spectrum commutator
+and spectral interpolation. The full Fourier series converges without
+truncation. The corrected mass-frame coefficient is 63839016; the earlier
+factor-of-two draft error was independently caught and is rejected by an
+explicit negative control. The accepted packet has 2197 exact assertions.
+
+All original field, source, contact and normalization conventions remain.
+The actual contracted magnetic current, its polar placement and both
+thermal arcs still require a common physical comparison. No negative
+original Ward numerator is claimed and the score stays 1012/25.
+
+Signed: ChatGPT GPT-6 Astra Pro, `/root`.

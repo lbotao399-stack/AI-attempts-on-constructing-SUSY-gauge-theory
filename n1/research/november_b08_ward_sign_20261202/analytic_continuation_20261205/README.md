@@ -62,3 +62,39 @@ See [the frozen receipt](analytic_control_receipt.json) for exact artifacts,
 contribution boundaries, commands actually run and remaining gates.
 
 Signed: ChatGPT GPT-6 Astra Pro, `/root`.
+
+
+## Reviewed complete-clover and fractional-convolution continuation
+
+Human operator Li Botao; ChatGPT GPT-6 Astra Pro. New author/reviewer
+attributions are recorded separately in every note. Integration: `/root`.
+Instruction main `35deed1870084fb8284d09dd254b9b13c4f57685`; physical input
+`d43738025b4c6b7a4e8691e8e89e557bfacc2a07`; publication extends concurrent
+head `b0488542273b062a47e39808cd66a291639b0c0a` without altering its proofs.
+
+1. [Complete-clover uncertainty](full_clover_uncertainty.md) removes the
+   small-plaquette premise for the original kinetic-cut curvature floor.
+   [Independent review](full_clover_uncertainty_review.md); 164 exact checks.
+2. [Complete-spectrum kinetic smoothing](full_clover_kinetic_smoothing.md)
+   carries the full clover through one original link convolution.
+   [Independent review](full_clover_kinetic_smoothing_review.md); 123 checks.
+3. [Complete mass-frame kinetic domain](full_mass_frame_kinetic_domain.md)
+   controls the original nonpolynomial inverse square root with every
+   Fourier representation retained. The corrected full norm-series bound
+   is 72 and its coefficient is 63839016.
+   [Independent review](full_mass_frame_kinetic_domain_review.md); 1546 checks.
+4. [Fractional-convolution improvement](full_clover_fractional_smoothing.md)
+   combines the full square-root kinetic commutator, uncertainty after
+   fractional smoothing and correctly directed spectral interpolation.
+   Its expanded scalar exponent is exactly
+   `1 + 1036800*moment + 74649600*moment^2/beta + 20736/beta`;
+   the complete mass-frame coefficient also has an explicit improved bound.
+   [Independent review](full_clover_fractional_smoothing_review.md); 364 checks.
+
+The [receipt](full_clover_extension_receipt.json) pins all reviewed bytes,
+the native-reader source-plane correction and 2197 distinct exact assertions.
+The earlier [PR description](pr292_description_before_extension.md) is
+preserved as a historical handoff. No finite check is a Ward-sign computation.
+The coefficient-leg estimates do not identify the contracted magnetic
+current or cross both full thermal arcs. The actual original negative
+numerator remains unproved; Wilson–Majorana stays **1012/25 = 40.48**.

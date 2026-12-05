@@ -1,0 +1,176 @@
+{
+  "task_issue": 150,
+  "task_id": "cliff40-16",
+  "pull_request": 292,
+  "route": "wilson_majorana",
+  "milestone_supplier": "B08.3.3",
+  "human_operator": "Li Botao",
+  "ai_system": "ChatGPT GPT-6 Astra Pro",
+  "integration_and_replay": "/root",
+  "instruction_main": "35deed1870084fb8284d09dd254b9b13c4f57685",
+  "physical_source_input": "d43738025b4c6b7a4e8691e8e89e557bfacc2a07",
+  "publication_parent": "b0488542273b062a47e39808cd66a291639b0c0a",
+  "publication_parent_tree": "06d2732dac03f43c2cc5677e464a8c201fc28305",
+  "concurrent_work_preserved": "The b048854 parent publishes the earlier analytic-control packet. Every one of its proof/check/review files is preserved byte-for-byte.",
+  "scope": "Complete-clover uncertainty without a small-plaquette premise; full one-link kinetic smoothing; the complete inverse-square-root coefficient frame in the kinetic domain; improved full-spectrum fractional-convolution lower bounds. Actual contracted-current identification, polar placement and both thermal arcs are not inferred from coefficient-leg estimates.",
+  "unchanged_score": {
+    "numerator": 1012,
+    "denominator": 25
+  },
+  "new_score_credit": {
+    "numerator": 0,
+    "denominator": 1
+  },
+  "packets": [
+    {
+      "author": "/root/analytic_bridge",
+      "independent_internal_ai_reviewer": "/root/majorana",
+      "artifacts": [
+        {
+          "path": "n1/research/november_b08_ward_sign_20261202/analytic_continuation_20261205/full_clover_uncertainty.md",
+          "sha256": "0292ee0051a26ce1678337a5514ade858a8c4177d4709bc5f4f1fb8ede25bbf5",
+          "git_blob_sha": "998788632f8a83d7a221a704a8112d8782c1fa2a"
+        },
+        {
+          "path": "n1/research/november_b08_ward_sign_20261202/analytic_continuation_20261205/check_full_clover_uncertainty.py",
+          "sha256": "9d00e55d6f4976ede1cf603c9a79a8d61b3648990bcc4e37571e62b6df5a7bef",
+          "git_blob_sha": "5b7e7ffd514cec3e88eefd09689145341f978f73"
+        },
+        {
+          "path": "n1/research/november_b08_ward_sign_20261202/analytic_continuation_20261205/full_clover_uncertainty_review.md",
+          "sha256": "eba547671ef2582e9ac0bb854a2b4330d4b0f54b97f6dd4fcad25359f6b60369",
+          "git_blob_sha": "cbccb33350ff0011e4e70d2755578b5da356411a"
+        }
+      ],
+      "root_replay": {
+        "command": "python3 -I -B n1/research/november_b08_ward_sign_20261202/analytic_continuation_20261205/check_full_clover_uncertainty.py",
+        "exit_code": 0,
+        "distinct_exact_assertions": 164
+      }
+    },
+    {
+      "author": "/root/majorana",
+      "independent_internal_ai_reviewer": "/root/analytic_bridge",
+      "artifacts": [
+        {
+          "path": "n1/research/november_b08_ward_sign_20261202/analytic_continuation_20261205/full_clover_kinetic_smoothing.md",
+          "sha256": "a4007a33fc9a96f4c4a9182438f0a7e80c15cb60358d6d5e9e20838b8145dcd4",
+          "git_blob_sha": "9af1250298f53683ea39748e6344ec6ad0d1f803"
+        },
+        {
+          "path": "n1/research/november_b08_ward_sign_20261202/analytic_continuation_20261205/check_full_clover_kinetic_smoothing.py",
+          "sha256": "3af796183e4ff605999b4aa6fc8309fd7111db50cd1f1270476459b908b08fc8",
+          "git_blob_sha": "6a9d784f7baeb80e0ad0fd2f66d553a0f9d971bc"
+        },
+        {
+          "path": "n1/research/november_b08_ward_sign_20261202/analytic_continuation_20261205/full_clover_kinetic_smoothing_review.md",
+          "sha256": "cf1116c30207efa0b1ce9125b731f67f7ff5b0a4fa6b8e6bf856d8ddf0abc3a9",
+          "git_blob_sha": "6e8db7f582be3e186ce399bfd2b4ef5fc351c857"
+        }
+      ],
+      "root_replay": {
+        "command": "python3 -I -B n1/research/november_b08_ward_sign_20261202/analytic_continuation_20261205/check_full_clover_kinetic_smoothing.py",
+        "exit_code": 0,
+        "distinct_exact_assertions": 123
+      }
+    },
+    {
+      "author": "/root/majorana",
+      "independent_internal_ai_reviewer": "/root/analytic_bridge",
+      "artifacts": [
+        {
+          "path": "n1/research/november_b08_ward_sign_20261202/analytic_continuation_20261205/full_mass_frame_kinetic_domain.md",
+          "sha256": "9e31d152c2324e043c9fc466d1bd082fe90b8718682b65a6ebe13233e5932634",
+          "git_blob_sha": "372815ae72d79805df1ddd4d9f8dfbdd953f6cee"
+        },
+        {
+          "path": "n1/research/november_b08_ward_sign_20261202/analytic_continuation_20261205/check_full_mass_frame_kinetic_domain.py",
+          "sha256": "465b82d1108c6e2b2bc7f7e3fb18d67e220096df9f7f727b4047199bae37b4e9",
+          "git_blob_sha": "4c0c681c2bf8baf1e8dd5e0edfc6cb4c13e9c282"
+        },
+        {
+          "path": "n1/research/november_b08_ward_sign_20261202/analytic_continuation_20261205/full_mass_frame_kinetic_domain_review.md",
+          "sha256": "ce1873661f3f34b7ffb7ef936c8ea9613375cde4d2894d9a38d63877c45735f1",
+          "git_blob_sha": "e94748d149ecc805ec919973df71bd5484a96d62"
+        }
+      ],
+      "root_replay": {
+        "command": "python3 -I -B n1/research/november_b08_ward_sign_20261202/analytic_continuation_20261205/check_full_mass_frame_kinetic_domain.py",
+        "exit_code": 0,
+        "distinct_exact_assertions": 1546
+      }
+    },
+    {
+      "author": "/root/majorana",
+      "independent_internal_ai_reviewer": "/root/overlap",
+      "artifacts": [
+        {
+          "path": "n1/research/november_b08_ward_sign_20261202/analytic_continuation_20261205/full_clover_fractional_smoothing.md",
+          "sha256": "edcebf61298b9b8a32864eebd359d0b99bab4a053ba5529b1b3b995c6781085f",
+          "git_blob_sha": "5fcbccf31e6705785f1cbf93434e6d403f833f52"
+        },
+        {
+          "path": "n1/research/november_b08_ward_sign_20261202/analytic_continuation_20261205/check_full_clover_fractional_smoothing.py",
+          "sha256": "b68535ebd40d0fc8d55bbd15b22c74b4cd80b84aa84a5ece429340eb20f95e59",
+          "git_blob_sha": "45dc83cca0f6c963ab0375aa3ba54d0ae9bcff65"
+        },
+        {
+          "path": "n1/research/november_b08_ward_sign_20261202/analytic_continuation_20261205/full_clover_fractional_smoothing_review.md",
+          "sha256": "3e0edcde5220004db9d0c52297494b771671b05b0cc7165b7f9d0b545cfb5756",
+          "git_blob_sha": "bcc914393202339e114719311554ea68cb0dd769"
+        }
+      ],
+      "root_replay": {
+        "command": "python3 -I -B n1/research/november_b08_ward_sign_20261202/analytic_continuation_20261205/check_full_clover_fractional_smoothing.py",
+        "exit_code": 0,
+        "distinct_exact_assertions": 364
+      }
+    }
+  ],
+  "distinct_exact_assertions": 2197,
+  "analytic_review_scope": "Internal AI mathematical reviews, not external human refereeing or formal verification. Finite checkers establish only their executed identities; all-representation and volume statements are in the written proofs.",
+  "correction_record": "The draft mass-frame norm series confused ell(ell+3)/2 with ell(ell+3)/4. Independent root review rejected it. Accepted proof uses the sum bound 72 and coefficient 63839016; the checker includes a negative control rejecting the former bound. No erroneous draft is submitted as proof.",
+  "source_inputs": [
+    {
+      "commit": "d43738025b4c6b7a4e8691e8e89e557bfacc2a07",
+      "path": "n1/research/november_b08_ward_sign_20261202/negative_mass_source_plane_coercivity.md",
+      "git_blob_sha": "4a1750cdb72fbda52e2b59ad15d4801509aceeae",
+      "sha256": "df9f564cc31678a702d0fdfee4d078b27b7a4d97a59595132f75e474d19937ef"
+    },
+    {
+      "commit": "d43738025b4c6b7a4e8691e8e89e557bfacc2a07",
+      "path": "n1/research/november_b08_ward_sign_20261202/reader_slope_20261202/native_reader_frame_correction.md",
+      "git_blob_sha": "d1df40923feb50bac4c029e026af0e2fef08a5f0",
+      "sha256": "b4063b71adf4ec6e29e07797162735e3ba70348044faf7bee86887800631e2b3"
+    },
+    {
+      "commit": "d43738025b4c6b7a4e8691e8e89e557bfacc2a07",
+      "path": "n1/research/november_b08_ward_sign_20261202/reader_slope_20261202/spectral_reader_slope.md",
+      "git_blob_sha": "51e24fc8a044728217f9c1e604d6ac12117a8d5c",
+      "sha256": "68d609530d6b39d078bc29d4ef0ffd760112eaacb452d95050c5c78ac81554ed"
+    },
+    {
+      "commit": "d43738025b4c6b7a4e8691e8e89e557bfacc2a07",
+      "path": "n1/research/november_b08_ward_sign_20261202/temporal_source_transport/complete_current_forward_transport.md",
+      "git_blob_sha": "db5fceb202180f44ab7221b14c61b6f24701935d",
+      "sha256": "476e326de9faf156329c4c9271b1c3309ce4eb85507eb04f39068ede4def8a0e"
+    },
+    {
+      "commit": "d43738025b4c6b7a4e8691e8e89e557bfacc2a07",
+      "path": "n1/research/november_b08_ward_sign_20261202/transport_leakage_20261202/original_color_fermion_contraction.md",
+      "git_blob_sha": "c7583abcece761d8ac4a7362f31b2bc2f6291110",
+      "sha256": "226f6ca9a31659eb3891e6687a90533d20a8b1cfb9d949120a152eb841a33846"
+    }
+  ],
+  "index_provenance": {
+    "parent_index_blob": "8b06a5818fcf93093ffbfcfb1eea0f8ece059e3f",
+    "method": "Original parent index reproduced byte-for-byte using exact Git path metadata and hash-verified generator, archive and title-source bytes. Metadata placeholders are used only to count index paths, never as scientific evidence."
+  },
+  "invariants": {
+    "entire_original_spinor_and_color_content": true,
+    "all_four_clover_leaves": true,
+    "all_gauge_representations": true,
+    "original_signed_law_and_vacuum_normalization": true,
+    "no_score_or_criterion_modification": true
+  }
+}
