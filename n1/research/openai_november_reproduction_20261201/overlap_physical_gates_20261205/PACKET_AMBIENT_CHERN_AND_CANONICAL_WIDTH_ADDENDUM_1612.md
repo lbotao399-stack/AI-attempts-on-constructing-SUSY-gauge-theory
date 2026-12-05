@@ -1,0 +1,6 @@
+# Ambient soft strength and canonical-width AP fixture, 16:12 checkpoint addendum
+
+- [Physical-probability Chern theorem](B085_PHYSICAL_PROBABILITY_LOCAL_TWIST_CHERN_SOFT_BAND.md). The local, differentiated twist Chern trace plus the original **unshifted massless** Wilson gauge and overlap-Majorana pressure fixes the free integer on a \(1-\exp[-cN^4\log\beta]\) event irrespective of global gauge component. Original AP \(\sigma_{\min}\lesssim N^{-1}\) there, and the native squared offsite soft diagnostic has expectation at least \(cN^2(1-o(1))\). This removes a component/physical-probability condition in the earlier squared theorem. Independently audited. It does not establish any signed linear kinetic residue, local action conversion, or B08.5 closure.
+- [Canonical-width outward contacted pilot](OVERLAP_PERIODTWO_CONTACTED_CHI2S2_ORDER6_CANONICAL_WIDTH_INTERVAL.md). Both Wick channels with moving terminal at \(b=3,c_b=1/3,\tau=1\) give full explicit \(g^6\) coefficient \(-8.75188096105\times10^{-10}\) at one chosen literal spin/time fixture. Interval program and independent finite-amplitude replay included. This is separate from the earlier width-1 pilot and is not a generic sign theorem or a uniform Ward comparison.
+
+Canonical reviewed scores were rechecked: adjoint overlap 36.8, Wilson–Majorana 40.48. No rubric or acceptance change.
