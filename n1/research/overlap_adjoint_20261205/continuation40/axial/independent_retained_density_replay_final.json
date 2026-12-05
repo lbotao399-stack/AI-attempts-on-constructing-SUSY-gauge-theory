@@ -1,0 +1,90 @@
+{
+  "status": "passed",
+  "date": "2026-12-05",
+  "timezone": "Asia/Shanghai",
+  "author": "ChatGPT GPT-6 Astra Pro /root/axial_index",
+  "human_operator": "Li Botao",
+  "input_commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+  "arithmetic": "Exact rational and rational-function SymPy arithmetic; floats explicitly excluded",
+  "assertions": 3171,
+  "full_terminal_coefficients": 1536,
+  "models": [
+    {
+      "model": "nonreal_quartets",
+      "fine_dimension": 16,
+      "retained_dimension": 8,
+      "index": "0",
+      "lift_invertible": true,
+      "lifted_Pfaffian": "4704561/100000000",
+      "transformed_body": "256/58081",
+      "terminal_norm_square": "1416468496/1601806640625"
+    },
+    {
+      "model": "noncommuting_actual_Schur_control",
+      "fine_dimension": 16,
+      "retained_dimension": 8,
+      "index": "0",
+      "lift_invertible": true,
+      "lifted_Pfaffian": "2695790241/62500000000",
+      "transformed_body": "256/410881",
+      "terminal_norm_square": "50517352293136/59604644775390625"
+    },
+    {
+      "model": "index_four_visible_zero_and_cutoff",
+      "fine_dimension": 16,
+      "retained_dimension": 8,
+      "index": "4",
+      "lift_invertible": true,
+      "lifted_Pfaffian": "25/256",
+      "transformed_body": "0",
+      "terminal_norm_square": "11236/43046721"
+    },
+    {
+      "model": "index_zero_visible_eight_zero_modes",
+      "fine_dimension": 16,
+      "retained_dimension": 8,
+      "index": "0",
+      "lift_invertible": true,
+      "lifted_Pfaffian": "1/256",
+      "transformed_body": "1",
+      "terminal_norm_square": "1/43046721"
+    },
+    {
+      "model": "index_four_invisible_zero_modes",
+      "fine_dimension": 16,
+      "retained_dimension": 8,
+      "index": "4",
+      "lift_invertible": false,
+      "lifted_Pfaffian": "0",
+      "transformed_body": null,
+      "terminal_norm_square": "0"
+    },
+    {
+      "model": "all_cutoff_modes",
+      "fine_dimension": 16,
+      "retained_dimension": 8,
+      "index": "0",
+      "lift_invertible": true,
+      "lifted_Pfaffian": "625/256",
+      "transformed_body": "0",
+      "terminal_norm_square": "126247696/43046721"
+    }
+  ],
+  "gapped_lift_divergent_source_control": {
+    "physical_pfaffian": "t**4/(t**2 + 1)**2",
+    "lifted_pfaffian": "(25*t**2 + 1)**2/(256*(t**2 + 1)**2)",
+    "retained_top_source_ratio": "(25*t**2 + 1)**2/(6561*t**4)",
+    "positive_limit_t4_times_ratio": "1/6561",
+    "uniform_bound_on_inverse_of_L_times_lift": "4/9",
+    "scope": "Algebraic control only; it disproves inference from the displayed algebra and lift gap, not an actual gauge expectation estimate"
+  },
+  "proof_sha256": "a57998b9b77a5190f51ec0e41752f4389cca66ff7cd0a7c4a1ac97452d118303",
+  "script_sha256": "4d5624dde3355d3db30c7808239791d8b209af34294f693ff776ba7ed094ccfb",
+  "excluded_claims": [
+    "Uniform actual-gauge bound on the retained top-source ratio",
+    "C14 completion",
+    "B08 completion",
+    "C13 local action extraction",
+    "Spatial locality or gauge-derivative bounds for the unrestricted Schur operator"
+  ]
+}

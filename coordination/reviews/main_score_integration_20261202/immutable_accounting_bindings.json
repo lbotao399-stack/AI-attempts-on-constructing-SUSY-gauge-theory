@@ -1,0 +1,2579 @@
+{
+  "accepted_score_input": "62730ff0206b84aa915a358827b7b88c0dc86755",
+  "assessment_blob": "e253fdda1645619f74d8a6841bd0f99ff0d7bf1a",
+  "assessment_commit": "6628e24b45b30b59b79c3093d7aa6bb2efc15138",
+  "category_sha256": "ec6164f9663a8ee4ed6499403d6608cfaa31fd5696bf0ceefbaf6cc0f03693c5",
+  "completion_target_sha256": "b954fa0111458f4f8193608774a00597a46e9edeb207e6e5c047d3fb2ba5b62c",
+  "main_evidence_prefix_count": 650,
+  "main_evidence_prefix_sha256": "17e092688666a8ce1b1eca41c4c01cb51d64981c617da642a14a3adf6502c6bf",
+  "main_input": "3e6e980e15db69fdbd3c2ebe2d620229217efa3a",
+  "main_pr_prefix_count": 21,
+  "main_pr_prefix_sha256": "6d3dce72f611934045f3cdace06bad9de44221f82de0e44d7d5e5ed175c14c34",
+  "main_priority_sha256": "59806bffb9be247bb2ec2d59b1c82f0d68117c433c1028718948000cd88fed3a",
+  "main_project_routes_sha256": "050f0dfb27ea9e55da4d62366b99a70d6ba8d8d08e4bb196153493f0ae8dd3da",
+  "main_root_tree": "7868c6e7b8e0b87d7926a20ba187ac8b11007ceb",
+  "main_tasks_blob": "f1e6f76afe069b4ea84b67c7a26477c0a729aefc",
+  "milestone_files": [
+    {
+      "mode": "100644",
+      "path": "n1/milestones/B08_refinement_1_1.md",
+      "sha": "2384df47c50fca978b1f5a03385b9224c5fd1b9a",
+      "size": 26338
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/B08_refinement_1_2.md",
+      "sha": "47442def32a9b0d5ce287534647073acaca0d75a",
+      "size": 16469
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/B08_refinement_1_3.md",
+      "sha": "8a7bf9d5e893eb5ee23648cd69c10d1bc56d7bda",
+      "size": 12482
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/B08_refinement_1_4.md",
+      "sha": "30ade2d8014799b19211249bda3022a7e4898472",
+      "size": 15733
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/B08_refinement_1_5.md",
+      "sha": "dd9ae6c37cccec8f6570b3adf6d41a6132a37e27",
+      "size": 15412
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/README.md",
+      "sha": "82a199f83a10c6f6e8bc35990dff1c9ebcccdee1",
+      "size": 53333
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/apply_current_supplier_refinement.py",
+      "sha": "ce0e4a93b279ad221c2a7ed1476f46aad13c02de",
+      "size": 22868
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/assessment.json",
+      "sha": "e253fdda1645619f74d8a6841bd0f99ff0d7bf1a",
+      "size": 21084
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/catalog.md",
+      "sha": "4f9b1d5eae96674ed677d5a1d0f54e9fd591e922",
+      "size": 1137929
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/connected36_integrity_certificate.json",
+      "sha": "592beb12124fe7d602a2a981e83f3e84f7e79498",
+      "size": 7546
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/connected38_integrity_certificate.json",
+      "sha": "c9fb475f2ddb848f3548f9fa82b4c9a3101bfb54",
+      "size": 9747
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/connected38_ledger_review.md",
+      "sha": "b8c8a7310949d71703efcc9bfa37f495ff301ee9",
+      "size": 5060
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/connected40_integrity_certificate.json",
+      "sha": "4bcf32bda447b4f109f7a145882f1e1c80da9a02",
+      "size": 10487
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/connected40_ledger_review.md",
+      "sha": "bed07a08caedf6b7a9958c030f95225780b7589d",
+      "size": 6976
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/connected40_upstream_integration.json",
+      "sha": "6f223a934e2d8d29dd509bcdf7167f10d1a5503d",
+      "size": 895
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/connected40_upstream_review.md",
+      "sha": "29bd09dad48af1eb741c71e0e389a482501912b0",
+      "size": 6195
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/exploration_rubric/INTEGRATION.md",
+      "sha": "6a9213d140996e0de8046320935aa227a66d710b",
+      "size": 1811
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/exploration_rubric/README.md",
+      "sha": "84886349d7ac7e267ab22fe5a2d410541cdd9bfc",
+      "size": 3844
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/exploration_rubric/check_receipt.py",
+      "sha": "fba9e6619d7f1807e9a9d8370c5f377fb5c66906",
+      "size": 3840
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/exploration_rubric/example.json",
+      "sha": "cd980c8fb50447bc7b41b6fe3c7283d51a7d6dff",
+      "size": 592
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/exploration_rubric/test_check_receipt.py",
+      "sha": "3b922a51d216a5fdc27ce7b1f0aac476a5ef6426",
+      "size": 2438
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_0_0/README.md",
+      "sha": "583117085ef38910345c8d7e402803b261f6cab6",
+      "size": 35183
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_0_0/assessment.json",
+      "sha": "e28fe3f28260cc4fa3f0dbc7969bb96ac854e729",
+      "size": 2408
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_0_0/catalog.md",
+      "sha": "d2a6927ba4f102cfe3b3c1ca5ecd786b27b08886",
+      "size": 683463
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_0_0/ledger.json",
+      "sha": "e4de9bd123cb27b6aa89fdc5f597a5df0b913d74",
+      "size": 1179719
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_0_0/manage.py",
+      "sha": "cc41678f81f75af08e8f921c6f98e110260cda5e",
+      "size": 23094
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_0_0/obstructions.md",
+      "sha": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+      "size": 43674
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_0_0/revisions.md",
+      "sha": "9bc4ce23d62048f1a7bc4653965ecc346aab5555",
+      "size": 14444
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_0_0/scope_audit.md",
+      "sha": "120f23f7ca2931b0760c97fbe806e1658027b04b",
+      "size": 30103
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_0_0/workflow.md",
+      "sha": "3f735d72c96156543597a3ac50c9511bd0bf2d4c",
+      "size": 7930
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_1_0/B08_refinement_1_1.md",
+      "sha": "2384df47c50fca978b1f5a03385b9224c5fd1b9a",
+      "size": 26338
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_1_0/README.md",
+      "sha": "a7992be7851745eb056ee1082bd3886d8eff9cf0",
+      "size": 37706
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_1_0/assessment.json",
+      "sha": "2a6eacb1dc0dfa3342c822e8299da2c5d8d4ebfd",
+      "size": 8750
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_1_0/catalog.md",
+      "sha": "84a08c5e81f1d09e4de873e7c340a5428299a986",
+      "size": 718027
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_1_0/history/map_1_0_0/README.md",
+      "sha": "583117085ef38910345c8d7e402803b261f6cab6",
+      "size": 35183
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_1_0/history/map_1_0_0/assessment.json",
+      "sha": "e28fe3f28260cc4fa3f0dbc7969bb96ac854e729",
+      "size": 2408
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_1_0/history/map_1_0_0/catalog.md",
+      "sha": "d2a6927ba4f102cfe3b3c1ca5ecd786b27b08886",
+      "size": 683463
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_1_0/history/map_1_0_0/ledger.json",
+      "sha": "e4de9bd123cb27b6aa89fdc5f597a5df0b913d74",
+      "size": 1179719
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_1_0/history/map_1_0_0/manage.py",
+      "sha": "cc41678f81f75af08e8f921c6f98e110260cda5e",
+      "size": 23094
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_1_0/history/map_1_0_0/obstructions.md",
+      "sha": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+      "size": 43674
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_1_0/history/map_1_0_0/revisions.md",
+      "sha": "9bc4ce23d62048f1a7bc4653965ecc346aab5555",
+      "size": 14444
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_1_0/history/map_1_0_0/scope_audit.md",
+      "sha": "120f23f7ca2931b0760c97fbe806e1658027b04b",
+      "size": 30103
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_1_0/history/map_1_0_0/workflow.md",
+      "sha": "3f735d72c96156543597a3ac50c9511bd0bf2d4c",
+      "size": 7930
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_1_0/ledger.json",
+      "sha": "96e842a10d61d49bfd4afbf0053baa0eb655fbe2",
+      "size": 1226107
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_1_0/manage.py",
+      "sha": "974d7b80e2d1e32cd54a8b4dc060ea9e1af18532",
+      "size": 40130
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_1_0/obstructions.md",
+      "sha": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+      "size": 43674
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_1_0/revisions.md",
+      "sha": "8a4bb7b6683c6f1f9f1961f8e07f7d03c2a5d306",
+      "size": 17427
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_1_0/scope_audit.md",
+      "sha": "5f2beab4e40a737bf6781a6168f4a3a773819314",
+      "size": 31233
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_1_0/test_refined_scoring.py",
+      "sha": "b29dd592ed17c35170f9bada65196402dbd5afb4",
+      "size": 7151
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_1_0/workflow.md",
+      "sha": "588ffe4d9add2dd17b6031c7775ecf4c41ef80c5",
+      "size": 10297
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_2_0/B08_refinement_1_1.md",
+      "sha": "2384df47c50fca978b1f5a03385b9224c5fd1b9a",
+      "size": 26338
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_2_0/B08_refinement_1_2.md",
+      "sha": "47442def32a9b0d5ce287534647073acaca0d75a",
+      "size": 16469
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_2_0/README.md",
+      "sha": "8e9c2940f6c0052bcbc2a73a20d33ba1338ef091",
+      "size": 40875
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_2_0/assessment.json",
+      "sha": "31342505a427260131edb07610cb201881d35b39",
+      "size": 14264
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_2_0/catalog.md",
+      "sha": "2f340131bea986344da4d2c6df2e3f8f7fab4c04",
+      "size": 821010
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_2_0/history/map_1_0_0/README.md",
+      "sha": "583117085ef38910345c8d7e402803b261f6cab6",
+      "size": 35183
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_2_0/history/map_1_0_0/assessment.json",
+      "sha": "e28fe3f28260cc4fa3f0dbc7969bb96ac854e729",
+      "size": 2408
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_2_0/history/map_1_0_0/catalog.md",
+      "sha": "d2a6927ba4f102cfe3b3c1ca5ecd786b27b08886",
+      "size": 683463
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_2_0/history/map_1_0_0/ledger.json",
+      "sha": "e4de9bd123cb27b6aa89fdc5f597a5df0b913d74",
+      "size": 1179719
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_2_0/history/map_1_0_0/manage.py",
+      "sha": "cc41678f81f75af08e8f921c6f98e110260cda5e",
+      "size": 23094
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_2_0/history/map_1_0_0/obstructions.md",
+      "sha": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+      "size": 43674
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_2_0/history/map_1_0_0/revisions.md",
+      "sha": "9bc4ce23d62048f1a7bc4653965ecc346aab5555",
+      "size": 14444
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_2_0/history/map_1_0_0/scope_audit.md",
+      "sha": "120f23f7ca2931b0760c97fbe806e1658027b04b",
+      "size": 30103
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_2_0/history/map_1_0_0/workflow.md",
+      "sha": "3f735d72c96156543597a3ac50c9511bd0bf2d4c",
+      "size": 7930
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_2_0/history/map_1_1_0/B08_refinement_1_1.md",
+      "sha": "2384df47c50fca978b1f5a03385b9224c5fd1b9a",
+      "size": 26338
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_2_0/history/map_1_1_0/README.md",
+      "sha": "a7992be7851745eb056ee1082bd3886d8eff9cf0",
+      "size": 37706
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_2_0/history/map_1_1_0/assessment.json",
+      "sha": "2a6eacb1dc0dfa3342c822e8299da2c5d8d4ebfd",
+      "size": 8750
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_2_0/history/map_1_1_0/catalog.md",
+      "sha": "84a08c5e81f1d09e4de873e7c340a5428299a986",
+      "size": 718027
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_2_0/history/map_1_1_0/history/map_1_0_0/README.md",
+      "sha": "583117085ef38910345c8d7e402803b261f6cab6",
+      "size": 35183
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_2_0/history/map_1_1_0/history/map_1_0_0/assessment.json",
+      "sha": "e28fe3f28260cc4fa3f0dbc7969bb96ac854e729",
+      "size": 2408
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_2_0/history/map_1_1_0/history/map_1_0_0/catalog.md",
+      "sha": "d2a6927ba4f102cfe3b3c1ca5ecd786b27b08886",
+      "size": 683463
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_2_0/history/map_1_1_0/history/map_1_0_0/ledger.json",
+      "sha": "e4de9bd123cb27b6aa89fdc5f597a5df0b913d74",
+      "size": 1179719
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_2_0/history/map_1_1_0/history/map_1_0_0/manage.py",
+      "sha": "cc41678f81f75af08e8f921c6f98e110260cda5e",
+      "size": 23094
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_2_0/history/map_1_1_0/history/map_1_0_0/obstructions.md",
+      "sha": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+      "size": 43674
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_2_0/history/map_1_1_0/history/map_1_0_0/revisions.md",
+      "sha": "9bc4ce23d62048f1a7bc4653965ecc346aab5555",
+      "size": 14444
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_2_0/history/map_1_1_0/history/map_1_0_0/scope_audit.md",
+      "sha": "120f23f7ca2931b0760c97fbe806e1658027b04b",
+      "size": 30103
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_2_0/history/map_1_1_0/history/map_1_0_0/workflow.md",
+      "sha": "3f735d72c96156543597a3ac50c9511bd0bf2d4c",
+      "size": 7930
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_2_0/history/map_1_1_0/ledger.json",
+      "sha": "96e842a10d61d49bfd4afbf0053baa0eb655fbe2",
+      "size": 1226107
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_2_0/history/map_1_1_0/manage.py",
+      "sha": "974d7b80e2d1e32cd54a8b4dc060ea9e1af18532",
+      "size": 40130
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_2_0/history/map_1_1_0/obstructions.md",
+      "sha": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+      "size": 43674
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_2_0/history/map_1_1_0/revisions.md",
+      "sha": "8a4bb7b6683c6f1f9f1961f8e07f7d03c2a5d306",
+      "size": 17427
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_2_0/history/map_1_1_0/scope_audit.md",
+      "sha": "5f2beab4e40a737bf6781a6168f4a3a773819314",
+      "size": 31233
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_2_0/history/map_1_1_0/test_refined_scoring.py",
+      "sha": "b29dd592ed17c35170f9bada65196402dbd5afb4",
+      "size": 7151
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_2_0/history/map_1_1_0/workflow.md",
+      "sha": "588ffe4d9add2dd17b6031c7775ecf4c41ef80c5",
+      "size": 10297
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_2_0/ledger.json",
+      "sha": "6c82c249e379c9e29f08b926dbdea348078cf593",
+      "size": 1364895
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_2_0/manage.py",
+      "sha": "e07b183d9d53a7da847794e8061e19da24818a91",
+      "size": 45941
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_2_0/obstructions.md",
+      "sha": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+      "size": 43674
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_2_0/revisions.md",
+      "sha": "e0def3a474db4fc2cec28b5304d8cd350f55eba0",
+      "size": 20646
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_2_0/scope_audit.md",
+      "sha": "60abec1e5d9c2cded2b44fb6f3363892da8b632f",
+      "size": 32189
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_2_0/test_refined_scoring.py",
+      "sha": "3de1cc21e0fa403d3e7244b67de8314810ab39bb",
+      "size": 7169
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_2_0/test_running_domain_scoring.py",
+      "sha": "b34ab0782433c7a2b17f1ed0db2c76b11575819c",
+      "size": 9552
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_2_0/workflow.md",
+      "sha": "8a940171943b04c0c84ba1660e29f92fe6a071bb",
+      "size": 11656
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/B08_refinement_1_1.md",
+      "sha": "2384df47c50fca978b1f5a03385b9224c5fd1b9a",
+      "size": 26338
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/B08_refinement_1_2.md",
+      "sha": "47442def32a9b0d5ce287534647073acaca0d75a",
+      "size": 16469
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/B08_refinement_1_3.md",
+      "sha": "8a7bf9d5e893eb5ee23648cd69c10d1bc56d7bda",
+      "size": 12482
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/README.md",
+      "sha": "7958362ab8fd33a85a070bf34513f570e272da9f",
+      "size": 50120
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/assessment.json",
+      "sha": "6129dd40cc2124f3e68b995aec6caff7312fae50",
+      "size": 22007
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/catalog.md",
+      "sha": "c790d8c3b519fa8daef79bff3f6ea0fdc748931f",
+      "size": 1065420
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/connected36_integrity_certificate.json",
+      "sha": "592beb12124fe7d602a2a981e83f3e84f7e79498",
+      "size": 7546
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/connected38_integrity_certificate.json",
+      "sha": "c9fb475f2ddb848f3548f9fa82b4c9a3101bfb54",
+      "size": 9747
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/connected38_ledger_review.md",
+      "sha": "b8c8a7310949d71703efcc9bfa37f495ff301ee9",
+      "size": 5060
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/connected40_integrity_certificate.json",
+      "sha": "4bcf32bda447b4f109f7a145882f1e1c80da9a02",
+      "size": 10487
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/connected40_ledger_review.md",
+      "sha": "bed07a08caedf6b7a9958c030f95225780b7589d",
+      "size": 6976
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/connected40_upstream_integration.json",
+      "sha": "6f223a934e2d8d29dd509bcdf7167f10d1a5503d",
+      "size": 895
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/connected40_upstream_review.md",
+      "sha": "29bd09dad48af1eb741c71e0e389a482501912b0",
+      "size": 6195
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/exploration_rubric/INTEGRATION.md",
+      "sha": "6a9213d140996e0de8046320935aa227a66d710b",
+      "size": 1811
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/exploration_rubric/README.md",
+      "sha": "84886349d7ac7e267ab22fe5a2d410541cdd9bfc",
+      "size": 3844
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/exploration_rubric/check_receipt.py",
+      "sha": "fba9e6619d7f1807e9a9d8370c5f377fb5c66906",
+      "size": 3840
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/exploration_rubric/example.json",
+      "sha": "cd980c8fb50447bc7b41b6fe3c7283d51a7d6dff",
+      "size": 592
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/exploration_rubric/test_check_receipt.py",
+      "sha": "3b922a51d216a5fdc27ce7b1f0aac476a5ef6426",
+      "size": 2438
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/history/map_1_0_0/README.md",
+      "sha": "583117085ef38910345c8d7e402803b261f6cab6",
+      "size": 35183
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/history/map_1_0_0/assessment.json",
+      "sha": "e28fe3f28260cc4fa3f0dbc7969bb96ac854e729",
+      "size": 2408
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/history/map_1_0_0/catalog.md",
+      "sha": "d2a6927ba4f102cfe3b3c1ca5ecd786b27b08886",
+      "size": 683463
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/history/map_1_0_0/ledger.json",
+      "sha": "e4de9bd123cb27b6aa89fdc5f597a5df0b913d74",
+      "size": 1179719
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/history/map_1_0_0/manage.py",
+      "sha": "cc41678f81f75af08e8f921c6f98e110260cda5e",
+      "size": 23094
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/history/map_1_0_0/obstructions.md",
+      "sha": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+      "size": 43674
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/history/map_1_0_0/revisions.md",
+      "sha": "9bc4ce23d62048f1a7bc4653965ecc346aab5555",
+      "size": 14444
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/history/map_1_0_0/scope_audit.md",
+      "sha": "120f23f7ca2931b0760c97fbe806e1658027b04b",
+      "size": 30103
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/history/map_1_0_0/workflow.md",
+      "sha": "3f735d72c96156543597a3ac50c9511bd0bf2d4c",
+      "size": 7930
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/history/map_1_1_0/B08_refinement_1_1.md",
+      "sha": "2384df47c50fca978b1f5a03385b9224c5fd1b9a",
+      "size": 26338
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/history/map_1_1_0/README.md",
+      "sha": "a7992be7851745eb056ee1082bd3886d8eff9cf0",
+      "size": 37706
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/history/map_1_1_0/assessment.json",
+      "sha": "2a6eacb1dc0dfa3342c822e8299da2c5d8d4ebfd",
+      "size": 8750
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/history/map_1_1_0/catalog.md",
+      "sha": "84a08c5e81f1d09e4de873e7c340a5428299a986",
+      "size": 718027
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/history/map_1_1_0/history/map_1_0_0/README.md",
+      "sha": "583117085ef38910345c8d7e402803b261f6cab6",
+      "size": 35183
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/history/map_1_1_0/history/map_1_0_0/assessment.json",
+      "sha": "e28fe3f28260cc4fa3f0dbc7969bb96ac854e729",
+      "size": 2408
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/history/map_1_1_0/history/map_1_0_0/catalog.md",
+      "sha": "d2a6927ba4f102cfe3b3c1ca5ecd786b27b08886",
+      "size": 683463
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/history/map_1_1_0/history/map_1_0_0/ledger.json",
+      "sha": "e4de9bd123cb27b6aa89fdc5f597a5df0b913d74",
+      "size": 1179719
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/history/map_1_1_0/history/map_1_0_0/manage.py",
+      "sha": "cc41678f81f75af08e8f921c6f98e110260cda5e",
+      "size": 23094
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/history/map_1_1_0/history/map_1_0_0/obstructions.md",
+      "sha": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+      "size": 43674
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/history/map_1_1_0/history/map_1_0_0/revisions.md",
+      "sha": "9bc4ce23d62048f1a7bc4653965ecc346aab5555",
+      "size": 14444
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/history/map_1_1_0/history/map_1_0_0/scope_audit.md",
+      "sha": "120f23f7ca2931b0760c97fbe806e1658027b04b",
+      "size": 30103
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/history/map_1_1_0/history/map_1_0_0/workflow.md",
+      "sha": "3f735d72c96156543597a3ac50c9511bd0bf2d4c",
+      "size": 7930
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/history/map_1_1_0/ledger.json",
+      "sha": "96e842a10d61d49bfd4afbf0053baa0eb655fbe2",
+      "size": 1226107
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/history/map_1_1_0/manage.py",
+      "sha": "974d7b80e2d1e32cd54a8b4dc060ea9e1af18532",
+      "size": 40130
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/history/map_1_1_0/obstructions.md",
+      "sha": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+      "size": 43674
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/history/map_1_1_0/revisions.md",
+      "sha": "8a4bb7b6683c6f1f9f1961f8e07f7d03c2a5d306",
+      "size": 17427
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/history/map_1_1_0/scope_audit.md",
+      "sha": "5f2beab4e40a737bf6781a6168f4a3a773819314",
+      "size": 31233
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/history/map_1_1_0/test_refined_scoring.py",
+      "sha": "b29dd592ed17c35170f9bada65196402dbd5afb4",
+      "size": 7151
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/history/map_1_1_0/workflow.md",
+      "sha": "588ffe4d9add2dd17b6031c7775ecf4c41ef80c5",
+      "size": 10297
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/history/map_1_2_0/B08_refinement_1_1.md",
+      "sha": "2384df47c50fca978b1f5a03385b9224c5fd1b9a",
+      "size": 26338
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/history/map_1_2_0/B08_refinement_1_2.md",
+      "sha": "47442def32a9b0d5ce287534647073acaca0d75a",
+      "size": 16469
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/history/map_1_2_0/README.md",
+      "sha": "8e9c2940f6c0052bcbc2a73a20d33ba1338ef091",
+      "size": 40875
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/history/map_1_2_0/assessment.json",
+      "sha": "31342505a427260131edb07610cb201881d35b39",
+      "size": 14264
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/history/map_1_2_0/catalog.md",
+      "sha": "2f340131bea986344da4d2c6df2e3f8f7fab4c04",
+      "size": 821010
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/history/map_1_2_0/history/map_1_0_0/README.md",
+      "sha": "583117085ef38910345c8d7e402803b261f6cab6",
+      "size": 35183
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/history/map_1_2_0/history/map_1_0_0/assessment.json",
+      "sha": "e28fe3f28260cc4fa3f0dbc7969bb96ac854e729",
+      "size": 2408
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/history/map_1_2_0/history/map_1_0_0/catalog.md",
+      "sha": "d2a6927ba4f102cfe3b3c1ca5ecd786b27b08886",
+      "size": 683463
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/history/map_1_2_0/history/map_1_0_0/ledger.json",
+      "sha": "e4de9bd123cb27b6aa89fdc5f597a5df0b913d74",
+      "size": 1179719
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/history/map_1_2_0/history/map_1_0_0/manage.py",
+      "sha": "cc41678f81f75af08e8f921c6f98e110260cda5e",
+      "size": 23094
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/history/map_1_2_0/history/map_1_0_0/obstructions.md",
+      "sha": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+      "size": 43674
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/history/map_1_2_0/history/map_1_0_0/revisions.md",
+      "sha": "9bc4ce23d62048f1a7bc4653965ecc346aab5555",
+      "size": 14444
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/history/map_1_2_0/history/map_1_0_0/scope_audit.md",
+      "sha": "120f23f7ca2931b0760c97fbe806e1658027b04b",
+      "size": 30103
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/history/map_1_2_0/history/map_1_0_0/workflow.md",
+      "sha": "3f735d72c96156543597a3ac50c9511bd0bf2d4c",
+      "size": 7930
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/history/map_1_2_0/history/map_1_1_0/B08_refinement_1_1.md",
+      "sha": "2384df47c50fca978b1f5a03385b9224c5fd1b9a",
+      "size": 26338
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/history/map_1_2_0/history/map_1_1_0/README.md",
+      "sha": "a7992be7851745eb056ee1082bd3886d8eff9cf0",
+      "size": 37706
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/history/map_1_2_0/history/map_1_1_0/assessment.json",
+      "sha": "2a6eacb1dc0dfa3342c822e8299da2c5d8d4ebfd",
+      "size": 8750
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/history/map_1_2_0/history/map_1_1_0/catalog.md",
+      "sha": "84a08c5e81f1d09e4de873e7c340a5428299a986",
+      "size": 718027
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/history/map_1_2_0/history/map_1_1_0/history/map_1_0_0/README.md",
+      "sha": "583117085ef38910345c8d7e402803b261f6cab6",
+      "size": 35183
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/history/map_1_2_0/history/map_1_1_0/history/map_1_0_0/assessment.json",
+      "sha": "e28fe3f28260cc4fa3f0dbc7969bb96ac854e729",
+      "size": 2408
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/history/map_1_2_0/history/map_1_1_0/history/map_1_0_0/catalog.md",
+      "sha": "d2a6927ba4f102cfe3b3c1ca5ecd786b27b08886",
+      "size": 683463
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/history/map_1_2_0/history/map_1_1_0/history/map_1_0_0/ledger.json",
+      "sha": "e4de9bd123cb27b6aa89fdc5f597a5df0b913d74",
+      "size": 1179719
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/history/map_1_2_0/history/map_1_1_0/history/map_1_0_0/manage.py",
+      "sha": "cc41678f81f75af08e8f921c6f98e110260cda5e",
+      "size": 23094
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/history/map_1_2_0/history/map_1_1_0/history/map_1_0_0/obstructions.md",
+      "sha": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+      "size": 43674
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/history/map_1_2_0/history/map_1_1_0/history/map_1_0_0/revisions.md",
+      "sha": "9bc4ce23d62048f1a7bc4653965ecc346aab5555",
+      "size": 14444
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/history/map_1_2_0/history/map_1_1_0/history/map_1_0_0/scope_audit.md",
+      "sha": "120f23f7ca2931b0760c97fbe806e1658027b04b",
+      "size": 30103
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/history/map_1_2_0/history/map_1_1_0/history/map_1_0_0/workflow.md",
+      "sha": "3f735d72c96156543597a3ac50c9511bd0bf2d4c",
+      "size": 7930
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/history/map_1_2_0/history/map_1_1_0/ledger.json",
+      "sha": "96e842a10d61d49bfd4afbf0053baa0eb655fbe2",
+      "size": 1226107
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/history/map_1_2_0/history/map_1_1_0/manage.py",
+      "sha": "974d7b80e2d1e32cd54a8b4dc060ea9e1af18532",
+      "size": 40130
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/history/map_1_2_0/history/map_1_1_0/obstructions.md",
+      "sha": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+      "size": 43674
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/history/map_1_2_0/history/map_1_1_0/revisions.md",
+      "sha": "8a4bb7b6683c6f1f9f1961f8e07f7d03c2a5d306",
+      "size": 17427
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/history/map_1_2_0/history/map_1_1_0/scope_audit.md",
+      "sha": "5f2beab4e40a737bf6781a6168f4a3a773819314",
+      "size": 31233
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/history/map_1_2_0/history/map_1_1_0/test_refined_scoring.py",
+      "sha": "b29dd592ed17c35170f9bada65196402dbd5afb4",
+      "size": 7151
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/history/map_1_2_0/history/map_1_1_0/workflow.md",
+      "sha": "588ffe4d9add2dd17b6031c7775ecf4c41ef80c5",
+      "size": 10297
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/history/map_1_2_0/ledger.json",
+      "sha": "6c82c249e379c9e29f08b926dbdea348078cf593",
+      "size": 1364895
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/history/map_1_2_0/manage.py",
+      "sha": "e07b183d9d53a7da847794e8061e19da24818a91",
+      "size": 45941
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/history/map_1_2_0/obstructions.md",
+      "sha": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+      "size": 43674
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/history/map_1_2_0/revisions.md",
+      "sha": "e0def3a474db4fc2cec28b5304d8cd350f55eba0",
+      "size": 20646
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/history/map_1_2_0/scope_audit.md",
+      "sha": "60abec1e5d9c2cded2b44fb6f3363892da8b632f",
+      "size": 32189
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/history/map_1_2_0/test_refined_scoring.py",
+      "sha": "3de1cc21e0fa403d3e7244b67de8314810ab39bb",
+      "size": 7169
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/history/map_1_2_0/test_running_domain_scoring.py",
+      "sha": "b34ab0782433c7a2b17f1ed0db2c76b11575819c",
+      "size": 9552
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/history/map_1_2_0/workflow.md",
+      "sha": "8a940171943b04c0c84ba1660e29f92fe6a071bb",
+      "size": 11656
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/ledger.json",
+      "sha": "4a0f975695c375749f5ec003b4810b16af37dee8",
+      "size": 1673003
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/manage.py",
+      "sha": "4cf25e2269edcea4141e38dd511c56bb87348b7b",
+      "size": 58035
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/obstructions.md",
+      "sha": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+      "size": 43674
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/revisions.md",
+      "sha": "0d58a01728b07797db1d13a5a9de269a9fbbb3e6",
+      "size": 22030
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/scope_audit.md",
+      "sha": "60abec1e5d9c2cded2b44fb6f3363892da8b632f",
+      "size": 32189
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/stage35_followup_integrity_certificate.json",
+      "sha": "1be691f8885d4e2bf96fc2eff8060d9158f633cf",
+      "size": 12073
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/stage35_integrity_certificate.json",
+      "sha": "04d24360b643558effd6791860d643ce7ec26fe5",
+      "size": 9136
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/stage40_integrity_certificate.json",
+      "sha": "eeed72d255ccb750db55b7b9c7f94e730fc2a956",
+      "size": 7535
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/stage40_joining_integrity_certificate.json",
+      "sha": "91356a171095d1724b0be496c54b87b8b65e5373",
+      "size": 1975
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/stage40_locality_integrity_certificate.json",
+      "sha": "a8f6e0e9fe0bfba98f28c64589bb2599d44d7e65",
+      "size": 1335
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/stage40_locality_ledger_review.md",
+      "sha": "4a87ee80fc959047ccea9a84f6b32c2baf36f9cd",
+      "size": 5304
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/test_absolute_anchor_scoring.py",
+      "sha": "42df4cf6a5a035a0ae4139f9a581e0e2a52c695b",
+      "size": 10147
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/test_refined_scoring.py",
+      "sha": "3de1cc21e0fa403d3e7244b67de8314810ab39bb",
+      "size": 7169
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/test_running_domain_scoring.py",
+      "sha": "b34ab0782433c7a2b17f1ed0db2c76b11575819c",
+      "size": 9552
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_3_0/workflow.md",
+      "sha": "fd6c2e6c981165bc3db5016d7ed1c90620a805bb",
+      "size": 13158
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/B08_refinement_1_1.md",
+      "sha": "2384df47c50fca978b1f5a03385b9224c5fd1b9a",
+      "size": 26338
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/B08_refinement_1_2.md",
+      "sha": "47442def32a9b0d5ce287534647073acaca0d75a",
+      "size": 16469
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/B08_refinement_1_3.md",
+      "sha": "8a7bf9d5e893eb5ee23648cd69c10d1bc56d7bda",
+      "size": 12482
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/B08_refinement_1_4.md",
+      "sha": "30ade2d8014799b19211249bda3022a7e4898472",
+      "size": 15733
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/README.md",
+      "sha": "199f36d23ed9d17bd682eaedf2360203e8816b77",
+      "size": 51291
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/assessment.json",
+      "sha": "0c505e0d4e96fcaebb80da386a5342212f9251c2",
+      "size": 18896
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/catalog.md",
+      "sha": "c029b76761a6257ec5c7cc0745f10baaa0c9220d",
+      "size": 1116702
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/connected36_integrity_certificate.json",
+      "sha": "592beb12124fe7d602a2a981e83f3e84f7e79498",
+      "size": 7546
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/connected38_integrity_certificate.json",
+      "sha": "c9fb475f2ddb848f3548f9fa82b4c9a3101bfb54",
+      "size": 9747
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/connected38_ledger_review.md",
+      "sha": "b8c8a7310949d71703efcc9bfa37f495ff301ee9",
+      "size": 5060
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/connected40_integrity_certificate.json",
+      "sha": "4bcf32bda447b4f109f7a145882f1e1c80da9a02",
+      "size": 10487
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/connected40_ledger_review.md",
+      "sha": "bed07a08caedf6b7a9958c030f95225780b7589d",
+      "size": 6976
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/connected40_upstream_integration.json",
+      "sha": "6f223a934e2d8d29dd509bcdf7167f10d1a5503d",
+      "size": 895
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/connected40_upstream_review.md",
+      "sha": "29bd09dad48af1eb741c71e0e389a482501912b0",
+      "size": 6195
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/exploration_rubric/INTEGRATION.md",
+      "sha": "6a9213d140996e0de8046320935aa227a66d710b",
+      "size": 1811
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/exploration_rubric/README.md",
+      "sha": "84886349d7ac7e267ab22fe5a2d410541cdd9bfc",
+      "size": 3844
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/exploration_rubric/check_receipt.py",
+      "sha": "fba9e6619d7f1807e9a9d8370c5f377fb5c66906",
+      "size": 3840
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/exploration_rubric/example.json",
+      "sha": "cd980c8fb50447bc7b41b6fe3c7283d51a7d6dff",
+      "size": 592
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/exploration_rubric/test_check_receipt.py",
+      "sha": "3b922a51d216a5fdc27ce7b1f0aac476a5ef6426",
+      "size": 2438
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_0_0/README.md",
+      "sha": "583117085ef38910345c8d7e402803b261f6cab6",
+      "size": 35183
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_0_0/assessment.json",
+      "sha": "e28fe3f28260cc4fa3f0dbc7969bb96ac854e729",
+      "size": 2408
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_0_0/catalog.md",
+      "sha": "d2a6927ba4f102cfe3b3c1ca5ecd786b27b08886",
+      "size": 683463
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_0_0/ledger.json",
+      "sha": "e4de9bd123cb27b6aa89fdc5f597a5df0b913d74",
+      "size": 1179719
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_0_0/manage.py",
+      "sha": "cc41678f81f75af08e8f921c6f98e110260cda5e",
+      "size": 23094
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_0_0/obstructions.md",
+      "sha": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+      "size": 43674
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_0_0/revisions.md",
+      "sha": "9bc4ce23d62048f1a7bc4653965ecc346aab5555",
+      "size": 14444
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_0_0/scope_audit.md",
+      "sha": "120f23f7ca2931b0760c97fbe806e1658027b04b",
+      "size": 30103
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_0_0/workflow.md",
+      "sha": "3f735d72c96156543597a3ac50c9511bd0bf2d4c",
+      "size": 7930
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_1_0/B08_refinement_1_1.md",
+      "sha": "2384df47c50fca978b1f5a03385b9224c5fd1b9a",
+      "size": 26338
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_1_0/README.md",
+      "sha": "a7992be7851745eb056ee1082bd3886d8eff9cf0",
+      "size": 37706
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_1_0/assessment.json",
+      "sha": "2a6eacb1dc0dfa3342c822e8299da2c5d8d4ebfd",
+      "size": 8750
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_1_0/catalog.md",
+      "sha": "84a08c5e81f1d09e4de873e7c340a5428299a986",
+      "size": 718027
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_1_0/history/map_1_0_0/README.md",
+      "sha": "583117085ef38910345c8d7e402803b261f6cab6",
+      "size": 35183
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_1_0/history/map_1_0_0/assessment.json",
+      "sha": "e28fe3f28260cc4fa3f0dbc7969bb96ac854e729",
+      "size": 2408
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_1_0/history/map_1_0_0/catalog.md",
+      "sha": "d2a6927ba4f102cfe3b3c1ca5ecd786b27b08886",
+      "size": 683463
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_1_0/history/map_1_0_0/ledger.json",
+      "sha": "e4de9bd123cb27b6aa89fdc5f597a5df0b913d74",
+      "size": 1179719
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_1_0/history/map_1_0_0/manage.py",
+      "sha": "cc41678f81f75af08e8f921c6f98e110260cda5e",
+      "size": 23094
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_1_0/history/map_1_0_0/obstructions.md",
+      "sha": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+      "size": 43674
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_1_0/history/map_1_0_0/revisions.md",
+      "sha": "9bc4ce23d62048f1a7bc4653965ecc346aab5555",
+      "size": 14444
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_1_0/history/map_1_0_0/scope_audit.md",
+      "sha": "120f23f7ca2931b0760c97fbe806e1658027b04b",
+      "size": 30103
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_1_0/history/map_1_0_0/workflow.md",
+      "sha": "3f735d72c96156543597a3ac50c9511bd0bf2d4c",
+      "size": 7930
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_1_0/ledger.json",
+      "sha": "96e842a10d61d49bfd4afbf0053baa0eb655fbe2",
+      "size": 1226107
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_1_0/manage.py",
+      "sha": "974d7b80e2d1e32cd54a8b4dc060ea9e1af18532",
+      "size": 40130
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_1_0/obstructions.md",
+      "sha": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+      "size": 43674
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_1_0/revisions.md",
+      "sha": "8a4bb7b6683c6f1f9f1961f8e07f7d03c2a5d306",
+      "size": 17427
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_1_0/scope_audit.md",
+      "sha": "5f2beab4e40a737bf6781a6168f4a3a773819314",
+      "size": 31233
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_1_0/test_refined_scoring.py",
+      "sha": "b29dd592ed17c35170f9bada65196402dbd5afb4",
+      "size": 7151
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_1_0/workflow.md",
+      "sha": "588ffe4d9add2dd17b6031c7775ecf4c41ef80c5",
+      "size": 10297
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_2_0/B08_refinement_1_1.md",
+      "sha": "2384df47c50fca978b1f5a03385b9224c5fd1b9a",
+      "size": 26338
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_2_0/B08_refinement_1_2.md",
+      "sha": "47442def32a9b0d5ce287534647073acaca0d75a",
+      "size": 16469
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_2_0/README.md",
+      "sha": "8e9c2940f6c0052bcbc2a73a20d33ba1338ef091",
+      "size": 40875
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_2_0/assessment.json",
+      "sha": "31342505a427260131edb07610cb201881d35b39",
+      "size": 14264
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_2_0/catalog.md",
+      "sha": "2f340131bea986344da4d2c6df2e3f8f7fab4c04",
+      "size": 821010
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_2_0/history/map_1_0_0/README.md",
+      "sha": "583117085ef38910345c8d7e402803b261f6cab6",
+      "size": 35183
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_2_0/history/map_1_0_0/assessment.json",
+      "sha": "e28fe3f28260cc4fa3f0dbc7969bb96ac854e729",
+      "size": 2408
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_2_0/history/map_1_0_0/catalog.md",
+      "sha": "d2a6927ba4f102cfe3b3c1ca5ecd786b27b08886",
+      "size": 683463
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_2_0/history/map_1_0_0/ledger.json",
+      "sha": "e4de9bd123cb27b6aa89fdc5f597a5df0b913d74",
+      "size": 1179719
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_2_0/history/map_1_0_0/manage.py",
+      "sha": "cc41678f81f75af08e8f921c6f98e110260cda5e",
+      "size": 23094
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_2_0/history/map_1_0_0/obstructions.md",
+      "sha": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+      "size": 43674
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_2_0/history/map_1_0_0/revisions.md",
+      "sha": "9bc4ce23d62048f1a7bc4653965ecc346aab5555",
+      "size": 14444
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_2_0/history/map_1_0_0/scope_audit.md",
+      "sha": "120f23f7ca2931b0760c97fbe806e1658027b04b",
+      "size": 30103
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_2_0/history/map_1_0_0/workflow.md",
+      "sha": "3f735d72c96156543597a3ac50c9511bd0bf2d4c",
+      "size": 7930
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_2_0/history/map_1_1_0/B08_refinement_1_1.md",
+      "sha": "2384df47c50fca978b1f5a03385b9224c5fd1b9a",
+      "size": 26338
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_2_0/history/map_1_1_0/README.md",
+      "sha": "a7992be7851745eb056ee1082bd3886d8eff9cf0",
+      "size": 37706
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_2_0/history/map_1_1_0/assessment.json",
+      "sha": "2a6eacb1dc0dfa3342c822e8299da2c5d8d4ebfd",
+      "size": 8750
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_2_0/history/map_1_1_0/catalog.md",
+      "sha": "84a08c5e81f1d09e4de873e7c340a5428299a986",
+      "size": 718027
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_2_0/history/map_1_1_0/history/map_1_0_0/README.md",
+      "sha": "583117085ef38910345c8d7e402803b261f6cab6",
+      "size": 35183
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_2_0/history/map_1_1_0/history/map_1_0_0/assessment.json",
+      "sha": "e28fe3f28260cc4fa3f0dbc7969bb96ac854e729",
+      "size": 2408
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_2_0/history/map_1_1_0/history/map_1_0_0/catalog.md",
+      "sha": "d2a6927ba4f102cfe3b3c1ca5ecd786b27b08886",
+      "size": 683463
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_2_0/history/map_1_1_0/history/map_1_0_0/ledger.json",
+      "sha": "e4de9bd123cb27b6aa89fdc5f597a5df0b913d74",
+      "size": 1179719
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_2_0/history/map_1_1_0/history/map_1_0_0/manage.py",
+      "sha": "cc41678f81f75af08e8f921c6f98e110260cda5e",
+      "size": 23094
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_2_0/history/map_1_1_0/history/map_1_0_0/obstructions.md",
+      "sha": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+      "size": 43674
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_2_0/history/map_1_1_0/history/map_1_0_0/revisions.md",
+      "sha": "9bc4ce23d62048f1a7bc4653965ecc346aab5555",
+      "size": 14444
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_2_0/history/map_1_1_0/history/map_1_0_0/scope_audit.md",
+      "sha": "120f23f7ca2931b0760c97fbe806e1658027b04b",
+      "size": 30103
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_2_0/history/map_1_1_0/history/map_1_0_0/workflow.md",
+      "sha": "3f735d72c96156543597a3ac50c9511bd0bf2d4c",
+      "size": 7930
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_2_0/history/map_1_1_0/ledger.json",
+      "sha": "96e842a10d61d49bfd4afbf0053baa0eb655fbe2",
+      "size": 1226107
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_2_0/history/map_1_1_0/manage.py",
+      "sha": "974d7b80e2d1e32cd54a8b4dc060ea9e1af18532",
+      "size": 40130
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_2_0/history/map_1_1_0/obstructions.md",
+      "sha": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+      "size": 43674
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_2_0/history/map_1_1_0/revisions.md",
+      "sha": "8a4bb7b6683c6f1f9f1961f8e07f7d03c2a5d306",
+      "size": 17427
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_2_0/history/map_1_1_0/scope_audit.md",
+      "sha": "5f2beab4e40a737bf6781a6168f4a3a773819314",
+      "size": 31233
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_2_0/history/map_1_1_0/test_refined_scoring.py",
+      "sha": "b29dd592ed17c35170f9bada65196402dbd5afb4",
+      "size": 7151
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_2_0/history/map_1_1_0/workflow.md",
+      "sha": "588ffe4d9add2dd17b6031c7775ecf4c41ef80c5",
+      "size": 10297
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_2_0/ledger.json",
+      "sha": "6c82c249e379c9e29f08b926dbdea348078cf593",
+      "size": 1364895
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_2_0/manage.py",
+      "sha": "e07b183d9d53a7da847794e8061e19da24818a91",
+      "size": 45941
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_2_0/obstructions.md",
+      "sha": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+      "size": 43674
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_2_0/revisions.md",
+      "sha": "e0def3a474db4fc2cec28b5304d8cd350f55eba0",
+      "size": 20646
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_2_0/scope_audit.md",
+      "sha": "60abec1e5d9c2cded2b44fb6f3363892da8b632f",
+      "size": 32189
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_2_0/test_refined_scoring.py",
+      "sha": "3de1cc21e0fa403d3e7244b67de8314810ab39bb",
+      "size": 7169
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_2_0/test_running_domain_scoring.py",
+      "sha": "b34ab0782433c7a2b17f1ed0db2c76b11575819c",
+      "size": 9552
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_2_0/workflow.md",
+      "sha": "8a940171943b04c0c84ba1660e29f92fe6a071bb",
+      "size": 11656
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/B08_refinement_1_1.md",
+      "sha": "2384df47c50fca978b1f5a03385b9224c5fd1b9a",
+      "size": 26338
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/B08_refinement_1_2.md",
+      "sha": "47442def32a9b0d5ce287534647073acaca0d75a",
+      "size": 16469
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/B08_refinement_1_3.md",
+      "sha": "8a7bf9d5e893eb5ee23648cd69c10d1bc56d7bda",
+      "size": 12482
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/README.md",
+      "sha": "7958362ab8fd33a85a070bf34513f570e272da9f",
+      "size": 50120
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/assessment.json",
+      "sha": "6129dd40cc2124f3e68b995aec6caff7312fae50",
+      "size": 22007
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/catalog.md",
+      "sha": "c790d8c3b519fa8daef79bff3f6ea0fdc748931f",
+      "size": 1065420
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/connected36_integrity_certificate.json",
+      "sha": "592beb12124fe7d602a2a981e83f3e84f7e79498",
+      "size": 7546
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/connected38_integrity_certificate.json",
+      "sha": "c9fb475f2ddb848f3548f9fa82b4c9a3101bfb54",
+      "size": 9747
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/connected38_ledger_review.md",
+      "sha": "b8c8a7310949d71703efcc9bfa37f495ff301ee9",
+      "size": 5060
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/connected40_integrity_certificate.json",
+      "sha": "4bcf32bda447b4f109f7a145882f1e1c80da9a02",
+      "size": 10487
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/connected40_ledger_review.md",
+      "sha": "bed07a08caedf6b7a9958c030f95225780b7589d",
+      "size": 6976
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/connected40_upstream_integration.json",
+      "sha": "6f223a934e2d8d29dd509bcdf7167f10d1a5503d",
+      "size": 895
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/connected40_upstream_review.md",
+      "sha": "29bd09dad48af1eb741c71e0e389a482501912b0",
+      "size": 6195
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/exploration_rubric/INTEGRATION.md",
+      "sha": "6a9213d140996e0de8046320935aa227a66d710b",
+      "size": 1811
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/exploration_rubric/README.md",
+      "sha": "84886349d7ac7e267ab22fe5a2d410541cdd9bfc",
+      "size": 3844
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/exploration_rubric/check_receipt.py",
+      "sha": "fba9e6619d7f1807e9a9d8370c5f377fb5c66906",
+      "size": 3840
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/exploration_rubric/example.json",
+      "sha": "cd980c8fb50447bc7b41b6fe3c7283d51a7d6dff",
+      "size": 592
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/exploration_rubric/test_check_receipt.py",
+      "sha": "3b922a51d216a5fdc27ce7b1f0aac476a5ef6426",
+      "size": 2438
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/history/map_1_0_0/README.md",
+      "sha": "583117085ef38910345c8d7e402803b261f6cab6",
+      "size": 35183
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/history/map_1_0_0/assessment.json",
+      "sha": "e28fe3f28260cc4fa3f0dbc7969bb96ac854e729",
+      "size": 2408
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/history/map_1_0_0/catalog.md",
+      "sha": "d2a6927ba4f102cfe3b3c1ca5ecd786b27b08886",
+      "size": 683463
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/history/map_1_0_0/ledger.json",
+      "sha": "e4de9bd123cb27b6aa89fdc5f597a5df0b913d74",
+      "size": 1179719
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/history/map_1_0_0/manage.py",
+      "sha": "cc41678f81f75af08e8f921c6f98e110260cda5e",
+      "size": 23094
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/history/map_1_0_0/obstructions.md",
+      "sha": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+      "size": 43674
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/history/map_1_0_0/revisions.md",
+      "sha": "9bc4ce23d62048f1a7bc4653965ecc346aab5555",
+      "size": 14444
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/history/map_1_0_0/scope_audit.md",
+      "sha": "120f23f7ca2931b0760c97fbe806e1658027b04b",
+      "size": 30103
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/history/map_1_0_0/workflow.md",
+      "sha": "3f735d72c96156543597a3ac50c9511bd0bf2d4c",
+      "size": 7930
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/history/map_1_1_0/B08_refinement_1_1.md",
+      "sha": "2384df47c50fca978b1f5a03385b9224c5fd1b9a",
+      "size": 26338
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/history/map_1_1_0/README.md",
+      "sha": "a7992be7851745eb056ee1082bd3886d8eff9cf0",
+      "size": 37706
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/history/map_1_1_0/assessment.json",
+      "sha": "2a6eacb1dc0dfa3342c822e8299da2c5d8d4ebfd",
+      "size": 8750
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/history/map_1_1_0/catalog.md",
+      "sha": "84a08c5e81f1d09e4de873e7c340a5428299a986",
+      "size": 718027
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/history/map_1_1_0/history/map_1_0_0/README.md",
+      "sha": "583117085ef38910345c8d7e402803b261f6cab6",
+      "size": 35183
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/history/map_1_1_0/history/map_1_0_0/assessment.json",
+      "sha": "e28fe3f28260cc4fa3f0dbc7969bb96ac854e729",
+      "size": 2408
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/history/map_1_1_0/history/map_1_0_0/catalog.md",
+      "sha": "d2a6927ba4f102cfe3b3c1ca5ecd786b27b08886",
+      "size": 683463
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/history/map_1_1_0/history/map_1_0_0/ledger.json",
+      "sha": "e4de9bd123cb27b6aa89fdc5f597a5df0b913d74",
+      "size": 1179719
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/history/map_1_1_0/history/map_1_0_0/manage.py",
+      "sha": "cc41678f81f75af08e8f921c6f98e110260cda5e",
+      "size": 23094
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/history/map_1_1_0/history/map_1_0_0/obstructions.md",
+      "sha": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+      "size": 43674
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/history/map_1_1_0/history/map_1_0_0/revisions.md",
+      "sha": "9bc4ce23d62048f1a7bc4653965ecc346aab5555",
+      "size": 14444
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/history/map_1_1_0/history/map_1_0_0/scope_audit.md",
+      "sha": "120f23f7ca2931b0760c97fbe806e1658027b04b",
+      "size": 30103
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/history/map_1_1_0/history/map_1_0_0/workflow.md",
+      "sha": "3f735d72c96156543597a3ac50c9511bd0bf2d4c",
+      "size": 7930
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/history/map_1_1_0/ledger.json",
+      "sha": "96e842a10d61d49bfd4afbf0053baa0eb655fbe2",
+      "size": 1226107
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/history/map_1_1_0/manage.py",
+      "sha": "974d7b80e2d1e32cd54a8b4dc060ea9e1af18532",
+      "size": 40130
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/history/map_1_1_0/obstructions.md",
+      "sha": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+      "size": 43674
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/history/map_1_1_0/revisions.md",
+      "sha": "8a4bb7b6683c6f1f9f1961f8e07f7d03c2a5d306",
+      "size": 17427
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/history/map_1_1_0/scope_audit.md",
+      "sha": "5f2beab4e40a737bf6781a6168f4a3a773819314",
+      "size": 31233
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/history/map_1_1_0/test_refined_scoring.py",
+      "sha": "b29dd592ed17c35170f9bada65196402dbd5afb4",
+      "size": 7151
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/history/map_1_1_0/workflow.md",
+      "sha": "588ffe4d9add2dd17b6031c7775ecf4c41ef80c5",
+      "size": 10297
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/history/map_1_2_0/B08_refinement_1_1.md",
+      "sha": "2384df47c50fca978b1f5a03385b9224c5fd1b9a",
+      "size": 26338
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/history/map_1_2_0/B08_refinement_1_2.md",
+      "sha": "47442def32a9b0d5ce287534647073acaca0d75a",
+      "size": 16469
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/history/map_1_2_0/README.md",
+      "sha": "8e9c2940f6c0052bcbc2a73a20d33ba1338ef091",
+      "size": 40875
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/history/map_1_2_0/assessment.json",
+      "sha": "31342505a427260131edb07610cb201881d35b39",
+      "size": 14264
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/history/map_1_2_0/catalog.md",
+      "sha": "2f340131bea986344da4d2c6df2e3f8f7fab4c04",
+      "size": 821010
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/history/map_1_2_0/history/map_1_0_0/README.md",
+      "sha": "583117085ef38910345c8d7e402803b261f6cab6",
+      "size": 35183
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/history/map_1_2_0/history/map_1_0_0/assessment.json",
+      "sha": "e28fe3f28260cc4fa3f0dbc7969bb96ac854e729",
+      "size": 2408
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/history/map_1_2_0/history/map_1_0_0/catalog.md",
+      "sha": "d2a6927ba4f102cfe3b3c1ca5ecd786b27b08886",
+      "size": 683463
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/history/map_1_2_0/history/map_1_0_0/ledger.json",
+      "sha": "e4de9bd123cb27b6aa89fdc5f597a5df0b913d74",
+      "size": 1179719
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/history/map_1_2_0/history/map_1_0_0/manage.py",
+      "sha": "cc41678f81f75af08e8f921c6f98e110260cda5e",
+      "size": 23094
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/history/map_1_2_0/history/map_1_0_0/obstructions.md",
+      "sha": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+      "size": 43674
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/history/map_1_2_0/history/map_1_0_0/revisions.md",
+      "sha": "9bc4ce23d62048f1a7bc4653965ecc346aab5555",
+      "size": 14444
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/history/map_1_2_0/history/map_1_0_0/scope_audit.md",
+      "sha": "120f23f7ca2931b0760c97fbe806e1658027b04b",
+      "size": 30103
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/history/map_1_2_0/history/map_1_0_0/workflow.md",
+      "sha": "3f735d72c96156543597a3ac50c9511bd0bf2d4c",
+      "size": 7930
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/history/map_1_2_0/history/map_1_1_0/B08_refinement_1_1.md",
+      "sha": "2384df47c50fca978b1f5a03385b9224c5fd1b9a",
+      "size": 26338
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/history/map_1_2_0/history/map_1_1_0/README.md",
+      "sha": "a7992be7851745eb056ee1082bd3886d8eff9cf0",
+      "size": 37706
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/history/map_1_2_0/history/map_1_1_0/assessment.json",
+      "sha": "2a6eacb1dc0dfa3342c822e8299da2c5d8d4ebfd",
+      "size": 8750
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/history/map_1_2_0/history/map_1_1_0/catalog.md",
+      "sha": "84a08c5e81f1d09e4de873e7c340a5428299a986",
+      "size": 718027
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/history/map_1_2_0/history/map_1_1_0/history/map_1_0_0/README.md",
+      "sha": "583117085ef38910345c8d7e402803b261f6cab6",
+      "size": 35183
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/history/map_1_2_0/history/map_1_1_0/history/map_1_0_0/assessment.json",
+      "sha": "e28fe3f28260cc4fa3f0dbc7969bb96ac854e729",
+      "size": 2408
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/history/map_1_2_0/history/map_1_1_0/history/map_1_0_0/catalog.md",
+      "sha": "d2a6927ba4f102cfe3b3c1ca5ecd786b27b08886",
+      "size": 683463
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/history/map_1_2_0/history/map_1_1_0/history/map_1_0_0/ledger.json",
+      "sha": "e4de9bd123cb27b6aa89fdc5f597a5df0b913d74",
+      "size": 1179719
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/history/map_1_2_0/history/map_1_1_0/history/map_1_0_0/manage.py",
+      "sha": "cc41678f81f75af08e8f921c6f98e110260cda5e",
+      "size": 23094
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/history/map_1_2_0/history/map_1_1_0/history/map_1_0_0/obstructions.md",
+      "sha": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+      "size": 43674
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/history/map_1_2_0/history/map_1_1_0/history/map_1_0_0/revisions.md",
+      "sha": "9bc4ce23d62048f1a7bc4653965ecc346aab5555",
+      "size": 14444
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/history/map_1_2_0/history/map_1_1_0/history/map_1_0_0/scope_audit.md",
+      "sha": "120f23f7ca2931b0760c97fbe806e1658027b04b",
+      "size": 30103
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/history/map_1_2_0/history/map_1_1_0/history/map_1_0_0/workflow.md",
+      "sha": "3f735d72c96156543597a3ac50c9511bd0bf2d4c",
+      "size": 7930
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/history/map_1_2_0/history/map_1_1_0/ledger.json",
+      "sha": "96e842a10d61d49bfd4afbf0053baa0eb655fbe2",
+      "size": 1226107
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/history/map_1_2_0/history/map_1_1_0/manage.py",
+      "sha": "974d7b80e2d1e32cd54a8b4dc060ea9e1af18532",
+      "size": 40130
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/history/map_1_2_0/history/map_1_1_0/obstructions.md",
+      "sha": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+      "size": 43674
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/history/map_1_2_0/history/map_1_1_0/revisions.md",
+      "sha": "8a4bb7b6683c6f1f9f1961f8e07f7d03c2a5d306",
+      "size": 17427
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/history/map_1_2_0/history/map_1_1_0/scope_audit.md",
+      "sha": "5f2beab4e40a737bf6781a6168f4a3a773819314",
+      "size": 31233
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/history/map_1_2_0/history/map_1_1_0/test_refined_scoring.py",
+      "sha": "b29dd592ed17c35170f9bada65196402dbd5afb4",
+      "size": 7151
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/history/map_1_2_0/history/map_1_1_0/workflow.md",
+      "sha": "588ffe4d9add2dd17b6031c7775ecf4c41ef80c5",
+      "size": 10297
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/history/map_1_2_0/ledger.json",
+      "sha": "6c82c249e379c9e29f08b926dbdea348078cf593",
+      "size": 1364895
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/history/map_1_2_0/manage.py",
+      "sha": "e07b183d9d53a7da847794e8061e19da24818a91",
+      "size": 45941
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/history/map_1_2_0/obstructions.md",
+      "sha": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+      "size": 43674
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/history/map_1_2_0/revisions.md",
+      "sha": "e0def3a474db4fc2cec28b5304d8cd350f55eba0",
+      "size": 20646
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/history/map_1_2_0/scope_audit.md",
+      "sha": "60abec1e5d9c2cded2b44fb6f3363892da8b632f",
+      "size": 32189
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/history/map_1_2_0/test_refined_scoring.py",
+      "sha": "3de1cc21e0fa403d3e7244b67de8314810ab39bb",
+      "size": 7169
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/history/map_1_2_0/test_running_domain_scoring.py",
+      "sha": "b34ab0782433c7a2b17f1ed0db2c76b11575819c",
+      "size": 9552
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/history/map_1_2_0/workflow.md",
+      "sha": "8a940171943b04c0c84ba1660e29f92fe6a071bb",
+      "size": 11656
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/ledger.json",
+      "sha": "4a0f975695c375749f5ec003b4810b16af37dee8",
+      "size": 1673003
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/manage.py",
+      "sha": "4cf25e2269edcea4141e38dd511c56bb87348b7b",
+      "size": 58035
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/obstructions.md",
+      "sha": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+      "size": 43674
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/revisions.md",
+      "sha": "0d58a01728b07797db1d13a5a9de269a9fbbb3e6",
+      "size": 22030
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/scope_audit.md",
+      "sha": "60abec1e5d9c2cded2b44fb6f3363892da8b632f",
+      "size": 32189
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/stage35_followup_integrity_certificate.json",
+      "sha": "1be691f8885d4e2bf96fc2eff8060d9158f633cf",
+      "size": 12073
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/stage35_integrity_certificate.json",
+      "sha": "04d24360b643558effd6791860d643ce7ec26fe5",
+      "size": 9136
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/stage40_integrity_certificate.json",
+      "sha": "eeed72d255ccb750db55b7b9c7f94e730fc2a956",
+      "size": 7535
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/stage40_joining_integrity_certificate.json",
+      "sha": "91356a171095d1724b0be496c54b87b8b65e5373",
+      "size": 1975
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/stage40_locality_integrity_certificate.json",
+      "sha": "a8f6e0e9fe0bfba98f28c64589bb2599d44d7e65",
+      "size": 1335
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/stage40_locality_ledger_review.md",
+      "sha": "4a87ee80fc959047ccea9a84f6b32c2baf36f9cd",
+      "size": 5304
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/test_absolute_anchor_scoring.py",
+      "sha": "42df4cf6a5a035a0ae4139f9a581e0e2a52c695b",
+      "size": 10147
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/test_refined_scoring.py",
+      "sha": "3de1cc21e0fa403d3e7244b67de8314810ab39bb",
+      "size": 7169
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/test_running_domain_scoring.py",
+      "sha": "b34ab0782433c7a2b17f1ed0db2c76b11575819c",
+      "size": 9552
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/history/map_1_3_0/workflow.md",
+      "sha": "fd6c2e6c981165bc3db5016d7ed1c90620a805bb",
+      "size": 13158
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/ledger.json",
+      "sha": "789414e8b9e0d30e6597b959e58b0f8c9b6adaf5",
+      "size": 1747462
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/manage.py",
+      "sha": "79199f63d6b34404779c96925d855ffddd0f4f9f",
+      "size": 63614
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/obstructions.md",
+      "sha": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+      "size": 43674
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/revisions.md",
+      "sha": "dea41a0521e38a1685ad6749fad4441d05b072e3",
+      "size": 23998
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/scope_audit.md",
+      "sha": "60abec1e5d9c2cded2b44fb6f3363892da8b632f",
+      "size": 32189
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/stage35_followup_integrity_certificate.json",
+      "sha": "1be691f8885d4e2bf96fc2eff8060d9158f633cf",
+      "size": 12073
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/stage35_integrity_certificate.json",
+      "sha": "04d24360b643558effd6791860d643ce7ec26fe5",
+      "size": 9136
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/stage40_integrity_certificate.json",
+      "sha": "eeed72d255ccb750db55b7b9c7f94e730fc2a956",
+      "size": 7535
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/stage40_joining_integrity_certificate.json",
+      "sha": "91356a171095d1724b0be496c54b87b8b65e5373",
+      "size": 1975
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/stage40_locality_integrity_certificate.json",
+      "sha": "a8f6e0e9fe0bfba98f28c64589bb2599d44d7e65",
+      "size": 1335
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/stage40_locality_ledger_review.md",
+      "sha": "4a87ee80fc959047ccea9a84f6b32c2baf36f9cd",
+      "size": 5304
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/test_absolute_anchor_scoring.py",
+      "sha": "42df4cf6a5a035a0ae4139f9a581e0e2a52c695b",
+      "size": 10147
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/test_refined_scoring.py",
+      "sha": "3de1cc21e0fa403d3e7244b67de8314810ab39bb",
+      "size": 7169
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/test_running_domain_scoring.py",
+      "sha": "b34ab0782433c7a2b17f1ed0db2c76b11575819c",
+      "size": 9552
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/test_tuning_refinement_scoring.py",
+      "sha": "35ef5b6294f3532601f285dc1fe88bb2a4ffb11d",
+      "size": 10886
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0/workflow.md",
+      "sha": "4a534f07d3225027d5cf4a9badc47e7892e7b13c",
+      "size": 14886
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_4_0_manifest.json",
+      "sha": "3da713612966a9cb45db2eaf31eb92a194be062c",
+      "size": 52340
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/history/map_1_5_supplier_baseline/ledger.json",
+      "sha": "907edb7ca9bf348b5ca547bb87503470527a657d",
+      "size": 1780354
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/ledger.json",
+      "sha": "054ebaff99a26dfeb422657887209afeaa043915",
+      "size": 1794937
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/manage.py",
+      "sha": "5b326588756e9e55bf84574b1714de67e43c4e61",
+      "size": 72140
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/obstructions.md",
+      "sha": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+      "size": 43674
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/revisions.md",
+      "sha": "a85a0af20f94df6cb4692d25b43fe1f286f6f425",
+      "size": 25610
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/scope_audit.md",
+      "sha": "60abec1e5d9c2cded2b44fb6f3363892da8b632f",
+      "size": 32189
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/stage35_followup_integrity_certificate.json",
+      "sha": "1be691f8885d4e2bf96fc2eff8060d9158f633cf",
+      "size": 12073
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/stage35_integrity_certificate.json",
+      "sha": "04d24360b643558effd6791860d643ce7ec26fe5",
+      "size": 9136
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/stage40_integrity_certificate.json",
+      "sha": "eeed72d255ccb750db55b7b9c7f94e730fc2a956",
+      "size": 7535
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/stage40_joining_integrity_certificate.json",
+      "sha": "91356a171095d1724b0be496c54b87b8b65e5373",
+      "size": 1975
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/stage40_locality_integrity_certificate.json",
+      "sha": "a8f6e0e9fe0bfba98f28c64589bb2599d44d7e65",
+      "size": 1335
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/stage40_locality_ledger_review.md",
+      "sha": "4a87ee80fc959047ccea9a84f6b32c2baf36f9cd",
+      "size": 5304
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/test_absolute_anchor_scoring.py",
+      "sha": "42df4cf6a5a035a0ae4139f9a581e0e2a52c695b",
+      "size": 10147
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/test_current_supplier_scoring.py",
+      "sha": "c64c039ca53c01a47005d558f9d04acbcb72b4c2",
+      "size": 28100
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/test_refined_scoring.py",
+      "sha": "3de1cc21e0fa403d3e7244b67de8314810ab39bb",
+      "size": 7169
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/test_running_domain_scoring.py",
+      "sha": "b34ab0782433c7a2b17f1ed0db2c76b11575819c",
+      "size": 9552
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/test_tuning_refinement_scoring.py",
+      "sha": "7f1a2101c5fcb18d7efcf1c5c70b523ca7c1ef74",
+      "size": 10904
+    },
+    {
+      "mode": "100644",
+      "path": "n1/milestones/workflow.md",
+      "sha": "7586399206bc99972c833f4201fedf31ccc46831",
+      "size": 16962
+    }
+  ],
+  "milestone_tree": "6cc4d2261c529f61fc26ea8fb279b1975c920817",
+  "original_criteria_sha256": "8d51358e121d0e6b70e47480f2d58b7ddce4c4f8dcb5380bf9c7cf034fdf799b",
+  "original_criterion_fields": [
+    "id",
+    "category",
+    "title",
+    "weight",
+    "acceptance",
+    "dependencies",
+    "scope_note"
+  ]
+}

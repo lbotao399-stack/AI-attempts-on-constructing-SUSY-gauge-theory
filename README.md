@@ -6,15 +6,17 @@ Target: one interacting untwisted four-dimensional $\mathcal N=1$, $SU(2)$ super
 
 ## Status
 
-Milestone map 1.0.0: 75 milestones, 100 points. A route scores a milestone only when the full acceptance text is met and separately reviewed.
+Milestone map 1.5.0: 75 milestones, 86 atomic gates, 100 points. A route scores an atomic gate only when its full acceptance text is met and separately reviewed.
 
 | Route | Regulator | Status | Score |
 |---|---|---|---:|
-| **Wilson–Majorana** | compact Wilson gauge action, one adjoint Wilson–Majorana gluino, thermal boundary conditions | **Active core route** | **40** |
+| **Wilson–Majorana** | compact Wilson gauge action, one adjoint Wilson–Majorana gluino, thermal boundary conditions | **Active core route** | **40.48** |
 | Native four-corner | four-corner gauge action, native fermion geometry ([archived](archive/dormant_routes/native_25_26)) | Archived / frozen | 26 |
 | Native original | original based-plaquette action, native blocked gluino ([archived](archive/dormant_routes/native_25_26)) | Archived / frozen | 25 |
 
-Scores, evidence pins and acceptance texts: [`n1/milestones/ledger.json`](n1/milestones/ledger.json), [`n1/milestones/catalog.md`](n1/milestones/catalog.md), overview [`n1/milestones/README.md`](n1/milestones/README.md). The open Wilson–Majorana milestones are B08, B09, C14–C18 (11 points: critical mass trajectory and the multiscale ultraviolet induction), then D (continuum limit, 20), E (supersymmetry Ward identities, 14), F (supercharges, 15).
+Scores, evidence pins and acceptance texts: [`n1/milestones/ledger.json`](n1/milestones/ledger.json), [`n1/milestones/catalog.md`](n1/milestones/catalog.md), overview [`n1/milestones/README.md`](n1/milestones/README.md). The open Wilson–Majorana milestones are B08, B09, C14–C18 (10.52 uncompleted points: critical mass trajectory and the multiscale ultraviolet induction), then D (continuum limit, 20), E (supersymmetry Ward identities, 14), F (supercharges, 15).
+
+The reviewed score is integrated from [PR #262](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/262), retaining its immutable evidence and assessed-main pin. The historical change is `40 + 0.22 + 0.26 = 40.48`: 0.22 from reviewed reclassification of existing evidence and 0.26 from previously accepted proofs. This integration adds no new proof or duplicate award. The score includes reviewed open-PR evidence; it is not a new main-only scientific assessment. [Integration scope and verification](coordination/reviews/main_score_integration_20261202/README.md).
 
 ## Where things are
 

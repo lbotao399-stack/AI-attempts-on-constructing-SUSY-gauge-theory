@@ -1,0 +1,21 @@
+# Independent review of the two chiral source strengths
+
+Issue #305, C14/C18. OpenAI Codex, source review. Reviewed [terminal_chiral_strength_and_index.md](terminal_chiral_strength_and_index.md), Git blob `fd1a1bf6106bc8a4d4a3db9e99b877132464ee90`, SHA-256 `2b03b074f30ab6dbb5e67309f37de3e8b864b85877a9a94c5e5daee66e39e1cd`.
+
+**Pfaffian at an exact kernel.** Each fine pullback projection $P_\pm$ has rank $r/2$, preserves charge skewness, and can contribute at most $r/4$ powers to the Pfaffian. Thus each contact factor clears its own denominator. If $Q_b$ misses a fine zero vector, the original perturbation still annihilates that vector and the polynomial vanishes. Otherwise $Q_b$ embeds both chiral kernels as the terminal subspaces $H_\pm$ of dimensions $d_\pm$, so the real positive terminal strength matrix $T$ preserves $H=H_+\oplus H_-$ and its orthogonal complement. The pole of the regularized determinant lemma has rank $d=d_++d_-$ and positive residue on $H$. Multiplying those $d$ rows by $\epsilon$ sends the off-diagonal upper block to zero. Its limiting determinant is the residue determinant on $H$ times the finite compressed determinant on $H^\perp$. The compensating fine determinant contributes precisely $\epsilon^d$ times the nonzero-mode determinant in the limit. Strict accretivity after adding $\epsilon 1$ and the [original orientation](fixed_resolution_saturation.md) fix the positive square root.
+
+On $H^\perp$, $Q_b(1-\Pi_0)Q_b^*$ compresses to the identity. After congruence by $(1+T)^{-1/2}$, the left and right strengths multiplying the chirality-reversing $K$ therefore combine as $\sqrt{x_+x_-}$. The projection to $H^\perp$ preserves both the chirality and antiunitary symmetries used in the [single-strength determinant](terminal_quadratic_response.md). Opposite imaginary frequencies pair and each multiplicity is even. In each chiral space the net prefactor is exactly
+$$
+ (1-x_\pm)^{r/4}\,
+ t_\pm^{d_\pm/2}(1+t_\pm)^{r/4-d_\pm/2}
+ =x_\pm^{d_\pm/2}.
+$$
+This verifies (2) including an empty complement or an invertible fine field. Unequal kernel dimensions leave possible zero frequencies on the complement; these contribute a factor one.
+
+**Index support.** At positive equal strength the density can see only fields with $d_\pm\le r/2$. The [untwisted index and chiral degeneracy](nonabelian_center_index.md) give even $d_\pm$, $\nu=d_+-d_-\in4\mathbb Z$, and hence $|q|=|\nu|/4\le r/8$. Substitution of $xe^s,xe^{-s}$ in (2) leaves the mixed frequency factors invariant and multiplies by $e^{s\nu/2}$. This establishes (1) on its positive domain and then by the polynomial identity for complex $s$. At $s=i\theta/2$ the Fourier mode is $e^{iq\theta}$, so the stated grid size extracts its zero coefficient exactly. The second derivative at zero is $4\mathbb E_x q^2$. Positive vacuum weight comes only from invertible fields of index zero. At positive strength the index-zero sector may also contain detected paired kernels. Its constant coefficient is the full $Z_0$.
+
+**Two tests.** If $\mathbb E_x q^2\le1-\delta$, integer support gives $\mathbb P_x(q=0)\ge\delta$. The neutral polynomial has positive-or-zero coefficients in even powers, because $d_+=d_-$ is even there. Doubling both strengths multiplies the positive-degree terms by at least four. Thus the second margin implies $F_{N,0}(x,x)/Z_0\le3/\delta$. Dividing by the neutral probability gives $F_N(x,x)/Z_0\le3/\delta^2$. Returning from $x=\lambda x_b$ to $x_b$ costs at most $\lambda^{-r/2}$. Conversely each monomial on $q\ne0$ has common-strength degree at least $(d_++d_-)/2\ge2|q|$. Under a uniform bound $F_N(x_b,x_b)\le HZ_0$ its contribution to the numerator of $\mathbb E_{\lambda x_b}q^2$ is bounded after integration by $(r/8)^2\lambda^2 H Z_0$. Its denominator is at least $Z_0$. The neutral ratio is at most $1+4\lambda^2(H-1)$ by positivity, so one fixed sufficiently small $\lambda$ realizes both strict margins. At equal physical strengths the original source differs by the positive factor $[(1+b^{-1})/2]^{r/2}$ bounded above and below independently of the cutoff.
+
+I accept equations (1)–(4) and the stated equivalence. The two required strict margins under the actual running gauge law have not been proved.
+
+Signed independently by OpenAI Codex, source review.

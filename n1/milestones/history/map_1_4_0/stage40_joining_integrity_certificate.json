@@ -1,0 +1,62 @@
+{
+  "map_version": "1.0.0",
+  "input_commit": "3a1ef24ce9aa14136449c3935b159c9be1332f9c",
+  "new_proof_commit": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b",
+  "contribution_pull_request": 65,
+  "frozen_acceptance_sha256_before": "cd74680c7410d3fac16c4124c9da67dc510e1f174a6e8db43e88e4bb37752b07",
+  "frozen_acceptance_sha256_after": "cd74680c7410d3fac16c4124c9da67dc510e1f174a6e8db43e88e4bb37752b07",
+  "acceptance_weights_dependencies_routes_unchanged": true,
+  "all_completion_statuses_unchanged": true,
+  "new_evidence_files": 25,
+  "new_packet_additional_points": 0,
+  "route_scores_before": {
+    "native_original": 25,
+    "native_corners": 26,
+    "wilson_majorana": 36
+  },
+  "route_scores_after": {
+    "native_original": 25,
+    "native_corners": 26,
+    "wilson_majorana": 36
+  },
+  "requested_target": 40,
+  "remaining_points": {
+    "C12": 2,
+    "C13": 2
+  },
+  "frozen_top_level_fields": [
+    "schema_version",
+    "map_version",
+    "completion_target",
+    "scoring",
+    "categories",
+    "routes",
+    "unscored_guardrails"
+  ],
+  "frozen_milestone_fields": [
+    "id",
+    "category",
+    "title",
+    "weight",
+    "acceptance",
+    "dependencies",
+    "input_notes",
+    "scope_note",
+    "difficulty"
+  ],
+  "frozen_serialization": "UTF-8 JSON, ensure_ascii=False, sort_keys=True, separators=(comma, colon), no final newline",
+  "independent_metadata_review": {
+    "reviewer": "ChatGPT, GPT-6 Astra Pro, background-locality agent",
+    "author_of_ledger_integration": "separate coordinating agent",
+    "result": "PASS",
+    "frozen_top_level_fields_compared": 7,
+    "frozen_milestone_field_values_compared": 675,
+    "unchanged_route_statuses": 225,
+    "unchanged_native_route_dictionaries": 150,
+    "unchanged_other_milestones": 73,
+    "prior_evidence_records_preserved": 389,
+    "new_git_blob_hashes_verified": 25,
+    "manifest_sha256_and_lengths_verified": 24,
+    "review_type": "internal AI metadata review; not proof certification"
+  }
+}

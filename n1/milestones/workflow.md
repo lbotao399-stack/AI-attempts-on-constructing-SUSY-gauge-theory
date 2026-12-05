@@ -30,6 +30,18 @@ the construction. The six category weights are 10, 10, 25, 20, 20, and 15.
 Each atomic milestone has an explicit full-credit statement. Its
 route-specific status is one of:
 
+In map 1.2.0, an atomic gate is an unchanged unsplit milestone or an
+unrefined leaf inside B08. All five original B08 parts retain their
+acceptance and one-fifth budgets. B08.2 is divided into two atomic
+tenths: finite physical domains on one allowed simultaneous coupling
+family, and the remaining physical conditioning on actual tuning domains.
+Each complete leaf earns its whole weight; every incomplete leaf earns
+zero. Refined groups sum descendant leaf credit without an additional
+parent award. The full original B08 and retained B08.2 scope remain
+uncompleted until their entire conjunctions are proved. The prior maps
+remain reproducible in [map 1.0.0](history/map_1_0_0/assessment.json) and
+[map 1.1.0](history/map_1_1_0/assessment.json).
+
 | Status | Meaning | Credit |
 |---|---|---:|
 | complete | A proof in the recorded evidence supplies every acceptance condition at the stated scope, and the scope audit has passed | Full weight |
@@ -48,7 +60,7 @@ alone cannot close a milestone whose acceptance statement is analytic.
 An unmerged proof can receive research credit if it passes the same
 scope audit; its availability remains labeled as an open pull request.
 
-## 3. Three separately scored routes
+## 3. Four separately scored routes
 
 The current routes are:
 
@@ -60,15 +72,20 @@ The current routes are:
 - `wilson_majorana`: ordinary Wilson gauge action and one Wilson
   adjoint Majorana field, with its stated time boundary conditions and
   a mass trajectory still to be constructed.
+- `adjoint_overlap`: the independently assessed full adjoint overlap
+  Majorana measure, with its specified smooth positive-type gauge weight,
+  literal donor normalization, thermal seam and complete source polynomial.
+  Its physical mass domain is real nonnegative mass; it inherits no points
+  or normalized-measure theorem from the other routes.
 
-The last route is not the older Wilson-gauge/overlap-fermion example.
+The Wilson–Majorana route is not the older Wilson-gauge/overlap-fermion example.
 The local joint Batalin–Vilkovisky construction is an auxiliary method
 until it is matched to a complete physical measure; it is not a source
 of automatically transferable physical credit.
 
-For each route, add the weights of its complete milestones. The
-headline construction score is the largest of those three sums. The
-research-coverage score counts a milestone once if any route completes
+For each route, add the weights of its complete atomic gates. The
+headline construction score is the largest of those four sums. The
+research-coverage score counts an atomic gate once if any route completes
 it. Coverage is displayed separately and must never be reported as the
 completion percentage of one constructed theory.
 
@@ -152,3 +169,173 @@ The earlier 25/100 assessment was a cross-route research-program score
 under a coarser rubric. It remains a historical assessment; this
 version introduces an atomic ledger and separately coherent route
 totals. It must not be forced to reproduce that number.
+
+## 7. Exact recursive accounting in schema 2
+
+Each refined record retains its declared point budget. Each child has
+a positive integer `credit_units`, and its absolute point weight is
+`credit_units / credit_divisor` using its immediate parent's positive
+integer divisor. Child weights sum exactly to that parent's weight;
+they are not multiplied by the parent weight a second time. Only leaf
+weights enter score sums. The same rule applies recursively.
+
+Map 1.1.0 uses five units of one with divisor five inside B08 and has
+79 atomic gates. Map 1.2.0 retains those five records and budgets, adding
+only two children inside B08.2 with divisor ten and one unit each.
+There are now 80 atomic gates. All 75 original identifiers, their
+acceptance text and dependencies, all 225 original aggregate route
+records, and all 15 previous part-route records remain. The unchanged
+B08.2 parent is displayed as a group and receives no separate credit.
+
+All arithmetic uses exact rational values. The JSON writer emits exact
+finite decimal number tokens and also records the rational route totals;
+the Wilson baseline is `201/5`, whose exact decimal is `40.2`. No binary
+floating-point arithmetic is used to add scores. Nonterminating decimal
+divisors are not supported by this schema implementation.
+
+The initial change from 40 to 40.2 under map 1.1.0 recognizes existing
+complete finite-regulator physical condition/response evidence. It is
+an accounting baseline change, with zero new mathematical score increment.
+It does not convert the separate 37/100 operational coverage inventory
+into accepted construction credit. Native route reassessments remain
+separate. Every later mathematical change is assessed against the same
+versioned atomic acceptance statements.
+
+An isolated proposal carries `scoring_revision.review_status = pending`.
+It becomes a reviewed assessment only after a distinct scope and
+implementation review is recorded with actual immutable evidence. A
+successful validator checks accounting and references; it does not
+supply that scientific review or authorize a fabricated evidence pin.
+
+
+## 8. A new proof is required for the proposed 40.3
+
+The map-1.2.0 old-evidence comparison remains exactly 25/26/40.2.
+Splitting the uncredited fifth adds zero points. Only a new theorem
+satisfying every B08.2.1 condition, with a distinct scope review at
+actual immutable pins, can earn its entire one tenth and produce
+403/10 = 40.3 under that same map. B08.2.2 and original B08 remain
+uncompleted. Previously proved mass polynomiality and fixed-period
+weak-coupling nonvanishing are inputs, not newly credited results.
+
+The original RC and its physical N times Ward-mass limit remain. No
+critical root, absolute determinant anchor, uniform trajectory or
+physical-source/locality theorem is inferred from a nonempty regular
+interval. Native routes require their own complete statements and
+are not assigned Wilson evidence. See [the refinement](B08_refinement_1_2.md).
+
+
+## 9. Map 1.3.0: an absolute calibration is distinct from actual-domain sufficiency
+
+The pending map-1.3.0 proposal preserves all previous scientific statements.
+B08.2.2 retains its entire one-tenth actual-domain conditioning obligation,
+with a quantitative absolute-calibration leaf of weight 1/50 and a remaining
+actual-domain sufficiency leaf of weight 4/50. The exact conjunction, route
+options and novelty boundary are in [the proposal](B08_refinement_1_3.md).
+There are 81 atomic gates inside the same 75 milestones and 100-point total.
+The complete prior map is frozen in [map 1.2.0](history/map_1_2_0/assessment.json).
+
+Old evidence alone gives exactly Wilson 403/10=40.3 under this refinement.
+Splitting the uncredited tenth gives zero points. Only a newly accepted
+quantitative absolute physical calibration can complete B08.2.2.1 and add
+1/50. A relative estimate with an unknown physical magnitude does not qualify.
+An explicit anchor on a candidate interval still does not prove its adequacy
+on an actual critical domain, which remains mandatory in B08.2.2.2.
+Every original equivalent-prescription option is retained. No proof method,
+all-coupling theorem, global strip, power-law rate or physical gap is added.
+The historical Wilson assessment is at theta zero; the general-theta family
+requires a separate assessment. The candidate is pending until its distinct
+scientific and implementation reviews and actual immutable evidence are
+recorded. No prospective theorem receives credit.
+
+
+## 10. Pending map 1.4.0: actual tuning suppliers at hundredth-point granularity
+
+The user authorized finer B08.3 accounting in hundredth-point units. The
+proposal retains its complete original one-fifth acceptance and uses five
+substantive leaves with credit units `1,1,5,5,8` and divisor `100`.
+Arbitrary cutoff partitions and repeated fragments of the same proof are
+not introduced to create twenty labels.
+
+The exact conjunction and alternative-proof discharge are in
+[the proposal](B08_refinement_1_4.md). A complete original B08.3 proof,
+including an allowed controlled-residual construction, discharges every
+child. Endpoint signs, strict source-span arguments, uniqueness and exact
+roots are not added as mandatory methods. The final leaf retains every
+actual existence/admissibility clause and limiting quantifier. B08.4 and
+B08.5 remain separate.
+
+At the same input evidence, the proposed recognition of two previously
+reviewed bundled actual-source theorems would give
+`202/5 + 1/100 + 1/100 = 2021/50 = 40.42` after distinct acceptance review.
+This is an old-evidence accounting baseline change, with zero new
+mathematical increment in the revision. The map-1.3.0 assessment remains
+`202/5 = 40.40` and must be frozen reproducibly. The remaining
+`5/100+5/100+8/100=9/50` is unproved actual tuning, so refinement alone
+cannot give `203/5 = 40.60`.
+
+Only complete leaf weights are summed, with no parent bonus. The proposal
+has 85 atomic gates in the same 75 milestones and 100-point total. All
+previous credit and native totals25/26 remain. The revision stays pending
+until distinct scientific and implementation reviews, actual immutable
+publication and the standard preservation/regeneration checks are complete.
+
+## 11. Map 1.5.0: one complete-current supplier with unchanged physical tuning
+
+The full original B08.3 one-fifth criterion, common construction witness,
+all actual-sign and admissibility quantifiers, and all alternative complete
+physical tuning proofs remain. The absolute hundredth-point leaf units are
+`1,1,4,4,8,2`. One hundredth from each unfinished sign budget funds the
+single B08.3.6 supplier. Both previously completed hundredths keep their
+credit; the complete admissibility or controlled-residual remainder stays
+`8/100`. The six leaves sum exactly to `1/5`, with no parent bonus.
+
+The supplier combines the actual complete-current normalization theorem,
+its full physical short-source lower anchor and fractional smoothing,
+spatial-volume cancellation, and both specified vanishing local moments.
+Its complete criterion and current evidence are generated in
+[B08_refinement_1_5.md](B08_refinement_1_5.md). These linked components
+receive one award together. They do not prove the full mixed Ward source,
+actual numerator signs, common-zero exclusion or tuned masses.
+
+The entire previous map1.4 milestone tree, including its accepted revision
+and assessment history, is frozen in `history/map_1_4_0/`. Its exact score
+and the map1.5 old-evidence baseline are both `2021/50=40.42`; accounting
+increment is zero. Only a separately reviewed new complete supplier proof
+adds `1/50`, giving `1011/25=40.44`. The requested40.50 is not established
+by this refinement. Native totals25/26 remain; the broader theta family
+receives no transferred assessment.
+
+An accepted map1.5 requires one genuine new-proof anchor, its exact newly
+completed atomic identifier, and a complete credited baseline. Both the
+anchor and every later update have zero accounting-only increment. The
+validators reject replay of either the new supplier or any baseline atom.
+Application requires actual published proof, analytic/scope, criterion and
+distinct implementation review evidence. Coordination is refreshed only
+after a later actual commit contains the exact generated assessment bytes.
+
+## 12. Map 1.6.0: independent overlap baseline and unchanged proof obligations
+
+The owner authorized an independently scored overlap route on 5 December
+2026. The fourth route uses every existing acceptance clause and weight:
+75 stable milestones, 86 atomic gates and category budgets 10/10/25/20/20/15.
+Map1.5 and its complete history remain reproducible under `history/map_1_5_0/`.
+The version change adds a route; it does not relax or subdivide a criterion.
+
+The distinct full-scope review of already-published overlap evidence accepts
+A01–A08 and B01, exactly ten points. This is its first assessed baseline;
+there was no earlier overlap score of zero. Native25/26 and Wilson40.48 are
+preserved. The route-registration event has zero new mathematical increment.
+A separately published and reviewed C08 auxiliary-mass theorem then earns
+one new point under the unchanged map, producing overlap11. Its same-cutoff
+mass endpoint does not establish B08 tuning, C14 integrability or continuum
+convergence. See [the exact route specification](overlap_route_1_6.md).
+
+Every later award must still name an actual new proof commit, complete
+previously uncredited atoms on its own route, preserve zero accounting-only
+increment and pass distinct review. A route's historical baseline atoms and
+proof updates cannot be replayed. The prior three-route score dictionaries
+retain their original domain; the newly assessed route is recorded separately.
+The new validator also checks the frozen map's acceptance/weight/dependency
+tree and requires both proof and distinct scope-review evidence for overlap
+credit. Research and scoring PRs remain separate.

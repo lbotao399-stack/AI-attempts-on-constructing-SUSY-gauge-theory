@@ -1,0 +1,190 @@
+{
+  "baseline_commit": "d933ca66b78e6840c08e2a54b2b129a1c92a1389",
+  "proof_commit": "c541e289bbaa8c7c63d74beb61802ea6d5ce7494",
+  "proof_tree": "31af97ea0683fab933982eeeb290d32518976189",
+  "pull_request": 35,
+  "assessed_main_unchanged": "a3eea9cfaed4185718b40d410fa59f5ce72e2090",
+  "map_version": "1.0.0",
+  "milestones": 75,
+  "total_points": 100,
+  "frozen_core_fields": [
+    "map_version",
+    "completion_target",
+    "categories",
+    "routes",
+    "scoring",
+    "milestone id/category/title/weight/acceptance/dependencies"
+  ],
+  "baseline_core_sha256": "dce8f575980a2e71705f48da07c57d5c8118fee2acdfe9692e9e14cef850bf4d",
+  "new_core_sha256": "dce8f575980a2e71705f48da07c57d5c8118fee2acdfe9692e9e14cef850bf4d",
+  "core_unchanged": true,
+  "route_scores": {
+    "native_original": 24,
+    "native_corners": 26,
+    "wilson_majorana": 36
+  },
+  "status_changes": [
+    {
+      "milestone": "C07",
+      "route": "wilson_majorana",
+      "before": "partial",
+      "after": "complete",
+      "point_delta": 1
+    }
+  ],
+  "new_proof_files": [
+    {
+      "path": "n1/research/stage40_connected_20261124/compact/complete_overlap_and_first_step.md",
+      "blob_sha": "7ec6cd7eeee13319215471b385d1bccebfccd79a"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/compact/curved_compact_bridge.md",
+      "blob_sha": "ec0520f8b74eefaac01d9a7f155a23b20c49fddb"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/compact/curved_independent_review.md",
+      "blob_sha": "8c3520650a1bd73bdbf257f00a5fb44cd1f026dd"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/compact/exact_gaussian_rough_identity.md",
+      "blob_sha": "fe5f1ed9abdc9b967145fcb7f344bf6015f85b69"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/compact/first_step_independent_review.md",
+      "blob_sha": "5afb55b90c48afde8b34b0b41406364477963d88"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/compact/gaussian_stability_independent_review.md",
+      "blob_sha": "4a43ce94788b9f99192fd8d997ef890954eacfd3"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/compact/rough_support_summation.md",
+      "blob_sha": "1629404f7d43636124a2f1a5d850893b97b609c4"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/compact/two_rough_region_bridge.md",
+      "blob_sha": "41239922306a0b0fdc6ff0d1a7be23e5c3872bbf"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/compact/work_packet.md",
+      "blob_sha": "d687a44c0861229fc1e813e8695123b5c458915e"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/curved/curved_comparator_certificate.json",
+      "blob_sha": "f49d17fa583b6da75975fd19e765de1238d2097d"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/curved/positive_cut_gaussian_stability.md",
+      "blob_sha": "743100e9e19e87b3e3c2712c0e30b3ae7f06e407"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/curved/shifted_compact_coercivity.md",
+      "blob_sha": "d9566b012b18a61c98bc10ae5a04d12cc5734e39"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/curved/verify_curved_comparator.py",
+      "blob_sha": "52210c9a8c6286ab91908dbbda39af2ca89d2c9e"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/curved/weighted_radial_moment.md",
+      "blob_sha": "9d7b1e4283de0f4d77dc4ceef4dac1679420020f"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/extraction/anchored_boundary_density.md",
+      "blob_sha": "2dec52910f2ab15618bdfa9dfda0c30525b7e50f"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/extraction/curved_compact_review.md",
+      "blob_sha": "30108320769181906056525fd32de84086a95cc2"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/extraction/global_compact_majorana_atoms.md",
+      "blob_sha": "eddbdae4d4d3e2aa7b56d1964631ac7dd843f928"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/extraction/global_majorana_atoms_review.md",
+      "blob_sha": "b8845e2a55eefa592690e2ef269264843ead7805"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/extraction/good_marginal_ratio_mixing.md",
+      "blob_sha": "82a4110c07ec209f83d249518429bf109e7a5db1"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/extraction/multicut_independent_review.md",
+      "blob_sha": "2fa4e768ff2691cb5aabee63b22ad5364ab85296"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/extraction/multicut_marked_chains.md",
+      "blob_sha": "d392497ed93f2cdbe66f5e09acf8f0b3bd591a64"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/extraction/two_rough_region_review.md",
+      "blob_sha": "6759a696c344b65d87f0bac569fa896ee82cafc2"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/extraction/work_packet.md",
+      "blob_sha": "b28e9adba1bd0986e735e1653f26c62f0be4207a"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/quartic/actual_matching_independent_review.md",
+      "blob_sha": "7974a520a1d96e388f054974eeb7fc499c8eec36"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/quartic/anchored_boundary_independent_review.md",
+      "blob_sha": "cdeba257aa6d0e3b5dbd362722b83a2038f0c2d3"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/quartic/c07_criterion_review.md",
+      "blob_sha": "9161a84431cf995046db6efd03e316e58094915c"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/quartic/curved_good_covariance.md",
+      "blob_sha": "b2722f7581f6c71b880ba34510aa344f886642b2"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/quartic/full_compact_quartic.md",
+      "blob_sha": "f45963f5272d52079ac03d30c9fbf13626d05e41"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/quartic/gaussian_activity_convergence.md",
+      "blob_sha": "885e8d58ca76f87e05082d2e4ff116892246eb4a"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/quartic/gaussian_convergence_independent_review.md",
+      "blob_sha": "1c3a082b5ca8c1e24ad1ee8b47602a64d1cb4068"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/quartic/global_majorana_independent_review.md",
+      "blob_sha": "b1c54595a9e32a4b3f18f06efed7cc6d1a449951"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/quartic/good_marginal_ratio_independent_review.md",
+      "blob_sha": "94c16fec88f4a327625289578bce3c9417840560"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/quartic/stable_gaussian_tensor_forests.md",
+      "blob_sha": "831dd7297bca3dac24f9ac35e00e179cd74e5a8d"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/quartic/stable_gaussian_tensor_review.md",
+      "blob_sha": "58851d7eb2e6a1e503219ceb4962b42a15721fc2"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/quartic/weighted_good_covariance.md",
+      "blob_sha": "ce9e73aa15e18d4780490967bf06beb6aca9f64b"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/quartic/weighted_good_covariance_review.md",
+      "blob_sha": "11d1fb76f740d6a1a6b2fc59d245a7a63b3e3cba"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/quartic/work_packet.md",
+      "blob_sha": "c604d971dfd7f139942e65d16750091348df4a63"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/work_packet.md",
+      "blob_sha": "9b99f5a9ca0f1899fe545c0297ed9d599bf4a55e"
+    }
+  ],
+  "scope": "Exact accounting and pinned blob inventory; not mathematical proof certification."
+}

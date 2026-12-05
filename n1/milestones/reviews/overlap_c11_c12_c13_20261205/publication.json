@@ -1,0 +1,264 @@
+{
+  "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "research_merge_commit": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095",
+  "research_merge_tree": "747dfbcf6bc8d33f7da81bfd0a53bc0ce3fdaf4f",
+  "research_head": "466dcf34ed6f70ddcd06ca9b8e1d2bb8f1de71b1",
+  "research_pull_request": 321,
+  "research_merged": true,
+  "baseline_assessment_commit": "6efdd39587b3e389dc55120e251261527efd5f2a",
+  "baseline_ledger_blob": "3bae03f50b7c396e677c6d32aaa4887ad47d7a6f",
+  "criterion_ledger_commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+  "criterion_ledger_blob": "0e11a9da2ace218beba985fdaf6dca46a75d5057",
+  "sources": [
+    {
+      "path": "n1/research/openai_november_reproduction_20261201/overlap/C04_FULL_SOURCE_SCHUR_AND_ROOTED_NORM.md",
+      "commit": "1d383577891aae0fb515c86c5817da9657528b94",
+      "blob_sha": "8497573c13a93bec3cfa5aca769949ec03b0c01f",
+      "sha256": "25329ef10190e7e843676c15554c18c89a37cd0ffad96dd6ed00a975a770eab7",
+      "availability": "open_pull_request",
+      "pull_request": 268,
+      "kind": "proof_note",
+      "review_role": "pinned_analytic_supplier"
+    },
+    {
+      "path": "n1/research/openai_november_reproduction_20261201/overlap/C07_EXACT_QUARTIC_HARD_FIBER_CHART.md",
+      "commit": "1d383577891aae0fb515c86c5817da9657528b94",
+      "blob_sha": "a76dcaede34cd6937a0e54a1248c0a24b291a87d",
+      "sha256": "71fe0ef6e52bf8a13116aac730d2a15b122c33d05401883f0b60da1c19e7ec63",
+      "availability": "open_pull_request",
+      "pull_request": 268,
+      "kind": "proof_note",
+      "review_role": "pinned_analytic_supplier"
+    },
+    {
+      "path": "n1/research/openai_november_reproduction_20261201/overlap/EXACT_FIRST_COMPACT_REAL_COEFFICIENT_GAS.md",
+      "commit": "1d383577891aae0fb515c86c5817da9657528b94",
+      "blob_sha": "2ab2e6d9431211000d31f548f6ea59e127593e75",
+      "sha256": "ee6594d9d720a731a843800d75f32e55b9551633216e7b08118035507c2ddc59",
+      "availability": "open_pull_request",
+      "pull_request": 268,
+      "kind": "proof_note",
+      "review_role": "pinned_analytic_supplier"
+    },
+    {
+      "path": "n1/research/openai_november_reproduction_20261201/overlap/GUARDED_CHUNK_NETWORK_EXPANSION.md",
+      "commit": "1d383577891aae0fb515c86c5817da9657528b94",
+      "blob_sha": "076f60f1139c421823687f582f4d9afa046122e6",
+      "sha256": "790cf30e7ac937501b26a30bdad41a609002637edd93448f614aef6c8ba05dfc",
+      "availability": "open_pull_request",
+      "pull_request": 268,
+      "kind": "proof_note",
+      "review_role": "pinned_analytic_supplier"
+    },
+    {
+      "path": "n1/research/openai_november_reproduction_20261201/overlap/REAL_COARSE_JETS_OF_COMPACT_COEFFICIENT_GAS.md",
+      "commit": "1d383577891aae0fb515c86c5817da9657528b94",
+      "blob_sha": "bc584e9c0b2b13110dc5350ff4b01bfa2c514103",
+      "sha256": "09e8df66d3208872b84f201a17f10f1d8ac5fe8e13281a96f5de754803ddf72c",
+      "availability": "open_pull_request",
+      "pull_request": 268,
+      "kind": "proof_note",
+      "review_role": "pinned_analytic_supplier"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/continuation40/uv/check_closure_suppliers.py",
+      "commit": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095",
+      "blob_sha": "5b8c72856e6fd3c9f4e526fb3f6f2720e9044f5f",
+      "sha256": "cc0f28b9293eaf8bdd07feb1b2a182a8a114bb56ee120f7fd87f28629c73037a",
+      "availability": "assessed_main",
+      "pull_request": 321,
+      "kind": "finite_certificate",
+      "review_role": "finite_checker"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/continuation40/uv/full_real_output_extraction.md",
+      "commit": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095",
+      "blob_sha": "bc72f6c2bee444a82cdc8f815768874120553b2f",
+      "sha256": "6915d43265ba9d91c2fbad0966a16bcec1c96ed575a77499412c4215cc7a22c1",
+      "availability": "assessed_main",
+      "pull_request": 321,
+      "kind": "proof_note",
+      "review_role": "new_proof"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/continuation40/uv/independent_C11_C13_scope_receipt.json",
+      "commit": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095",
+      "blob_sha": "d4cc22f04923ec64f3fecb81af96831b68c81bce",
+      "sha256": "b145a800b6b55428b43ebe2d8f00f82cc6771a24d353e45d451a00d14bb02cdc",
+      "availability": "assessed_main",
+      "pull_request": 321,
+      "kind": "finite_certificate",
+      "review_role": "complete_supplier_hash_chain"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/continuation40/uv/independent_C11_C13_scope_review.md",
+      "commit": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095",
+      "blob_sha": "2dc83544d9e1d77ea362cc83a09c7d230c596e4b",
+      "sha256": "0d081a4706697970e8de00b16d60794dc5db2a47979ad87f7bd11a06befa928b",
+      "availability": "assessed_main",
+      "pull_request": 321,
+      "kind": "scope_review",
+      "review_role": "distinct_input_review"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/continuation40/uv/independent_C12_scope_receipt.json",
+      "commit": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095",
+      "blob_sha": "546352679838f042d444beaaa962aec63f65589b",
+      "sha256": "74b019d382554e2826cc15866fa9d93809dee008898718b64d796550619a6197",
+      "availability": "assessed_main",
+      "pull_request": 321,
+      "kind": "scope_review",
+      "review_role": "scope_review_receipt"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/continuation40/uv/independent_C12_scope_review.md",
+      "commit": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095",
+      "blob_sha": "d7a725748709c6716f04f67032c0ee7fee73c8ea",
+      "sha256": "c02a4c1ccc3cceeb8663fb9f624d8daff7cb64297c0f4a6be1d55c99c3c2a529",
+      "availability": "assessed_main",
+      "pull_request": 321,
+      "kind": "scope_review",
+      "review_role": "distinct_C12_review"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/continuation40/uv/independent_exact_controls_replay.json",
+      "commit": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095",
+      "blob_sha": "10f631c2eeafa44a1cdeeac235b3e93e025c69af",
+      "sha256": "64b7feb9c3db490d52d70cea054191b6d9ed967b50ff79c363be3cbe32f1919d",
+      "availability": "assessed_main",
+      "pull_request": 321,
+      "kind": "finite_certificate",
+      "review_role": "executed_independent_replay"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/continuation40/uv/independent_intrinsic_geometry_review.md",
+      "commit": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095",
+      "blob_sha": "07caf0ce8d72ab5cb19570454aed0bcbd12d44ef",
+      "sha256": "f54c770e3c84aefe95e58a75a8d41e6bae4819be440ee2f2bd6666ecf2d0600b",
+      "availability": "assessed_main",
+      "pull_request": 321,
+      "kind": "scope_review",
+      "review_role": "distinct_geometry_review"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/continuation40/uv/intrinsic_hard_fiber_geometry.md",
+      "commit": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095",
+      "blob_sha": "a67850ec843abc8e7ffcdafa965e80ceb9f71194",
+      "sha256": "a2bd103bfbff34bd7bc5d98c8c2890f8e516f97be33d6eac873abc1640dc7348",
+      "availability": "assessed_main",
+      "pull_request": 321,
+      "kind": "proof_note",
+      "review_role": "new_geometry"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/continuation40/uv/rare_tags_with_fixed_whitening.md",
+      "commit": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095",
+      "blob_sha": "d1af72aece0417379fe188d941534f2701f4c666",
+      "sha256": "abb2b973a7671f589a98bde119188682bba84b3bb071b2f87c8f785bc9eb358e",
+      "availability": "assessed_main",
+      "pull_request": 321,
+      "kind": "proof_note",
+      "review_role": "new_C12_proof"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/continuation40/uv/real_compact_input_stability.md",
+      "commit": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095",
+      "blob_sha": "4f776fdb0ac84fb26cc9fa1ad52fb621f1919874",
+      "sha256": "104d23a15db9ed1b2e9dd64d7e1945e6865cf20ebe7a30bb2f2edf2d32ae47e8",
+      "availability": "assessed_main",
+      "pull_request": 321,
+      "kind": "proof_note",
+      "review_role": "accepted_input_domain"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/uv20_exact_blocking.md",
+      "commit": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095",
+      "blob_sha": "f1c9be16f985bef85869c7c86f04981537aa3ca4",
+      "sha256": "8556e72c4134d4cf227b5d9821d42398a1a32224ad6fe4cccfac3b8e47028d3f",
+      "availability": "assessed_main",
+      "pull_request": 321,
+      "kind": "proof_note",
+      "review_role": "exact_C06_source"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/uv20_joint_density_norm.md",
+      "commit": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095",
+      "blob_sha": "b9f03cca635ca0720361e9cf3c80dad138fcb118",
+      "sha256": "538c3fff467285a7975bab36f24417fc08715f330290cfbef399ea3e8ff3e34d",
+      "availability": "assessed_main",
+      "pull_request": 321,
+      "kind": "proof_note",
+      "review_role": "global_C10_source"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/verify_overlap.py",
+      "commit": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095",
+      "blob_sha": "a44feca2f350f0c68c8db0ff474cb7cbf8d9804b",
+      "sha256": "1103aa31ae886164280ab30b179e12f8f30d126196d98dcd5ca526adff94966a",
+      "availability": "assessed_main",
+      "pull_request": 321,
+      "kind": "finite_certificate",
+      "review_role": "literal_donor"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/extraction/c12_criterion_review.md",
+      "commit": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095",
+      "blob_sha": "83ea69001d9182be90bd69ea759b6ae159521cc6",
+      "sha256": "66e1e30b3dafe3d53b2618d7dd86a93731ea8dead0e6acc376536c9391f6408b",
+      "availability": "assessed_main",
+      "pull_request": 321,
+      "kind": "scope_review",
+      "review_role": "frozen_C12_scope"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/extraction/c13_criterion_review.md",
+      "commit": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095",
+      "blob_sha": "4e7c03f860ddf612eb9c8f2b387fd921939a82fb",
+      "sha256": "34497546d07870f66665617a1db25740f039655a9e14a15493c2756ca2382ae8",
+      "availability": "assessed_main",
+      "pull_request": 321,
+      "kind": "scope_review",
+      "review_role": "frozen_scope"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/extraction/cover_templates_and_bulk_jets.md",
+      "commit": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095",
+      "blob_sha": "3ff20beb76acd33692f4183f245df5f404adf714",
+      "sha256": "81c4565f2ea9dbc3c71250737c0d224b72f984f2acbfd95be3434da1940e040d",
+      "availability": "assessed_main",
+      "pull_request": 321,
+      "kind": "proof_note",
+      "review_role": "algebraic_transfer"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/extraction/finite_cutoff_gauge_probes_certificate.json",
+      "commit": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095",
+      "blob_sha": "4d7d4cac645fbbbff8a41714a8ae44df8e96c615",
+      "sha256": "5f14faec4982db5b56e6f00270164140345aee9268325047c4247b9d14be37e3",
+      "availability": "assessed_main",
+      "pull_request": 321,
+      "kind": "finite_certificate",
+      "review_role": "exact_probe_certificate"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/extraction/full_output_finite_cutoff_extraction.md",
+      "commit": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095",
+      "blob_sha": "3b701c067fb09af299a58fd8208c081eb902c5f2",
+      "sha256": "3ef84c463be370d739b21aef26412a9b0c14f8bbe191482236544132ecc2b219",
+      "availability": "assessed_main",
+      "pull_request": 321,
+      "kind": "proof_note",
+      "review_role": "algebraic_transfer"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/extraction/summed_scalar_ward_and_chern_simons.md",
+      "commit": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095",
+      "blob_sha": "cb52063324be09f56871f9149d9218d4f744de34",
+      "sha256": "781066cbbbb9a51eaf0c488611579625f89e6993caf451e309c63c7846d5553f",
+      "availability": "assessed_main",
+      "pull_request": 321,
+      "kind": "proof_note",
+      "review_role": "algebraic_transfer"
+    }
+  ]
+}

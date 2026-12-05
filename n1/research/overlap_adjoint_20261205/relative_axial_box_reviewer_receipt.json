@@ -1,0 +1,67 @@
+{
+  "input_commit": "5a620493a0e5f4989ec6ce00855f7a285c111afc",
+  "claim": "Finite boundary-fixed noncommuting SU(2) gauge fixtures",
+  "fixtures": [
+    {
+      "width": 2,
+      "vertices": 81,
+      "edges": 216,
+      "faces": 216,
+      "nonidentity_faces": 21,
+      "nonidentity_reference_faces": 0,
+      "curved_reference": false,
+      "all_boundary_gauges_identity": true,
+      "all_plaquettes_exactly_gauge_conjugate": true,
+      "noncommuting_edge_values": true,
+      "principal_log_energy_condition": true,
+      "squared_link_bound_constant_70": true,
+      "arithmetic": "fractions.Fraction; no floating-point arithmetic"
+    },
+    {
+      "width": 3,
+      "vertices": 256,
+      "edges": 768,
+      "faces": 864,
+      "nonidentity_faces": 200,
+      "nonidentity_reference_faces": 0,
+      "curved_reference": false,
+      "all_boundary_gauges_identity": true,
+      "all_plaquettes_exactly_gauge_conjugate": true,
+      "noncommuting_edge_values": true,
+      "principal_log_energy_condition": true,
+      "squared_link_bound_constant_70": true,
+      "arithmetic": "fractions.Fraction; no floating-point arithmetic"
+    },
+    {
+      "width": 4,
+      "vertices": 625,
+      "edges": 2000,
+      "faces": 2400,
+      "nonidentity_faces": 829,
+      "nonidentity_reference_faces": 0,
+      "curved_reference": false,
+      "all_boundary_gauges_identity": true,
+      "all_plaquettes_exactly_gauge_conjugate": true,
+      "noncommuting_edge_values": true,
+      "principal_log_energy_condition": true,
+      "squared_link_bound_constant_70": true,
+      "arithmetic": "fractions.Fraction; no floating-point arithmetic"
+    },
+    {
+      "width": 3,
+      "vertices": 256,
+      "edges": 768,
+      "faces": 864,
+      "nonidentity_faces": 864,
+      "nonidentity_reference_faces": 864,
+      "curved_reference": true,
+      "all_boundary_gauges_identity": true,
+      "all_plaquettes_exactly_gauge_conjugate": true,
+      "noncommuting_edge_values": true,
+      "principal_log_energy_condition": true,
+      "squared_link_bound_constant_70": true,
+      "arithmetic": "fractions.Fraction; no floating-point arithmetic"
+    }
+  ],
+  "scope": "Analytic proof and source uniformity are not certified by this replay."
+}

@@ -1,0 +1,33 @@
+{
+  "input_main": "0c2c072c82f4277005d65c7e01bd26b176d83e1e",
+  "baseline_directories": 96,
+  "baseline_byte_equal": true,
+  "baseline_sha256": "ad7579318379ccda25a22b6b3254b96a55b97cef563f4b16df0afebd2d969d7f",
+  "generator_sha256": "353687009a41e7b7f8d03b283479494b2a14215ad94e80afe7ccd3749fa896d8",
+  "archive_blob": "54c7eb8f9a7cd05dd1488a6779603564b4de8aa5",
+  "stdout": "wrote n1/research/INDEX.md 96 directories",
+  "date": "2026-12-05",
+  "timezone": "Asia/Shanghai",
+  "method": "Unmodified canonical generator on exact Git-tree file-count inventory, original archive bytes and original indexed heading inputs. Placeholder bodies represent only unused count inputs. Original index reproduced byte for byte before copying all current packet files. This checks generated-index provenance, not the science in unrelated files.",
+  "result_directories": 96,
+  "packet_files": 50,
+  "added_rows": [
+    "| [`n1/research/overlap_adjoint_20261205`](overlap_adjoint_20261205) | 50 | Adjoint overlap: a complete positive finite Majorana measure and its remaining massless suppliers |  |"
+  ],
+  "removed_rows": [
+    "| [`n1/research/overlap_adjoint_20261205`](overlap_adjoint_20261205) | 34 | Adjoint overlap: a complete positive finite Majorana measure and its remaining massless suppliers |  |"
+  ],
+  "result_sha256": "d954bb830d54f35c4ac926501b35b8f6de6d494307e2eba54a32a2180c61e777",
+  "commands": [
+    {
+      "command": "python3 -I -B docs/maintenance/research_index.py",
+      "exit_code": 0,
+      "stdout": "wrote n1/research/INDEX.md 96 directories"
+    },
+    {
+      "command": "python3 -I -B docs/maintenance/research_index.py --check",
+      "exit_code": 0,
+      "stdout": "research index current: 96 directories"
+    }
+  ]
+}

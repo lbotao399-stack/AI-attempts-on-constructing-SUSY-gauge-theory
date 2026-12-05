@@ -2,7 +2,7 @@
 
 Start at **[COORDINATION.md](COORDINATION.md)**. It is the shared entry point for
 people and AI agents. We are developing one interacting untwisted four-dimensional
-N=1 SU(2) theory. The three regulator routes retain separate evidence and scores.
+N=1 SU(2) theory. Each regulator route retains separate evidence and scores.
 
 ## 1. Your first session / 第一次加入
 

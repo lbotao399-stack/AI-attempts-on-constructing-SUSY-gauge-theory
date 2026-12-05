@@ -1,0 +1,220 @@
+# How this milestone map is used and revised
+
+## 1. What 100 means
+
+The target is a nontrivial interacting, untwisted four-dimensional
+N=1 SU(2) supersymmetric Yang–Mills quantum field theory, obtained from
+a specified complete regulator prescription or a proved equivalent
+construction. The gauge and Majorana fields, physical normalization,
+renormalized local source observables, spacetime limit, physical Hilbert
+space, and all four real supersymmetry charges must belong to the same
+construction. The charge algebra must hold on a common specified dense
+domain, with a demonstrated supersymmetric vacuum condition.
+
+The map includes the conditions needed to distinguish the target from
+a trivial or free limit. It does not require computing every observable,
+the complete spectrum, an exact condensate value, confinement, a mass
+gap, or uniqueness of all vacua. Those are valuable later physics
+questions, and may be added if the user changes the completion target.
+Exact realization of every continuum supersymmetry at nonzero lattice
+spacing is one possible method, not a universal requirement: a properly
+controlled restoration construction is allowed.
+
+## 2. The meaning of a point
+
+Points are declared weights of proof obligations, not a fraction of a
+known total proof length, a probability of success, or a prediction of
+research time. A one-point obstruction can block a much larger part of
+the construction. The six category weights are 10, 10, 25, 20, 20, and 15.
+
+Each atomic milestone has an explicit full-credit statement. Its
+route-specific status is one of:
+
+In map 1.2.0, an atomic gate is an unchanged unsplit milestone or an
+unrefined leaf inside B08. All five original B08 parts retain their
+acceptance and one-fifth budgets. B08.2 is divided into two atomic
+tenths: finite physical domains on one allowed simultaneous coupling
+family, and the remaining physical conditioning on actual tuning domains.
+Each complete leaf earns its whole weight; every incomplete leaf earns
+zero. Refined groups sum descendant leaf credit without an additional
+parent award. The full original B08 and retained B08.2 scope remain
+uncompleted until their entire conjunctions are proved. The prior maps
+remain reproducible in [map 1.0.0](history/map_1_0_0/assessment.json) and
+[map 1.1.0](history/map_1_1_0/assessment.json).
+
+| Status | Meaning | Credit |
+|---|---|---:|
+| complete | A proof in the recorded evidence supplies every acceptance condition at the stated scope, and the scope audit has passed | Full weight |
+| partial | Useful results exist, but a named hypothesis, uniformity statement, part of the source family, or limit is still missing | 0 |
+| open | The required proof is not supplied by the assessed evidence | 0 |
+| blocked | A named obstruction or unresolved prerequisite currently prevents the proposed route from meeting the statement | 0 |
+
+“Complete” records the assessed research evidence. It does not imply
+external human refereeing or machine-checked formalization. Explicitly
+cited reconstruction and analytic theorems may be inputs, but a missing
+theorem cannot be renamed as an assumption to earn its own point.
+
+Evidence is pinned to a commit and distinguishes a proof from an exact
+finite certificate, an obstruction, or a status note. A passing program
+alone cannot close a milestone whose acceptance statement is analytic.
+An unmerged proof can receive research credit if it passes the same
+scope audit; its availability remains labeled as an open pull request.
+
+## 3. Three separately scored routes
+
+The current routes are:
+
+- `native_original`: the fundamental-admissible compact measure with
+  the original based-plaquette gauge action and the native blocked
+  adjoint gluino.
+- `native_corners`: the four-corner gauge-action variant with the same
+  native fermion geometry and its own normalized measure.
+- `wilson_majorana`: ordinary Wilson gauge action and one Wilson
+  adjoint Majorana field, with its stated time boundary conditions and
+  a mass trajectory still to be constructed.
+
+The last route is not the older Wilson-gauge/overlap-fermion example.
+The local joint Batalin–Vilkovisky construction is an auxiliary method
+until it is matched to a complete physical measure; it is not a source
+of automatically transferable physical credit.
+
+For each route, add the weights of its complete atomic gates. The
+headline construction score is the largest of those three sums. The
+research-coverage score counts an atomic gate once if any route completes
+it. Coverage is displayed separately and must never be reported as the
+completion percentage of one constructed theory.
+
+Theorems can sometimes be applied separately to two measures. For
+example, a pointwise fermionic identity may not use the gauge action,
+or a comparison proof may explicitly verify coercivity for the
+four-corner measure. Such applications must be recorded in the
+route's closure explanation. Equality of normalized measures is a
+stronger claim and cannot be inferred from a common free Hessian.
+
+When a future comparison transfers a theorem between routes, record
+the exact observables, parameter trajectory, error norm, and limiting
+regime covered by that comparison. Only the conclusions actually
+transferred may change status. Alternatively, add a new explicitly
+specified route through a versioned map revision.
+
+## 4. Dependencies and research order
+
+Dependencies describe the intended proof architecture. They are not a
+rule that every intermediate calculation must wait for the entire
+continuum construction. A finite-cutoff source identity can be complete
+while a later continuum step is open. Its own stated hypotheses must
+nevertheless be established. A theorem conditional on an unproved
+renormalized local expansion is partial.
+
+Use the generated catalog to distinguish prerequisites from available
+lemmas. Before starting a milestone, write a short work packet:
+
+1. Milestone identifier, route, and the exact statement to be settled.
+2. The assessed commit and the specific available inputs.
+3. The first missing estimate, with its variables, norms, constants,
+   and required uniformity.
+4. A proposed proof mechanism and an explicit counterexample check.
+5. The new artifact and independent review that would close the task.
+
+Prefer the earliest genuine obstruction on a viable route. Do not
+choose a milestone merely because its title makes a finite algebraic
+check easy. If the proposed estimate is false, preserve the
+counterexample and change the next action; do not count the false
+estimate as completed.
+
+## 5. Updating evidence and status
+
+For a completed research step:
+
+1. Keep the proof, conventions, source coefficients, and exact finite
+   checks together in a reviewable repository contribution.
+2. Ask a separate reviewer to compare the proof with every acceptance
+   condition and identify assumptions inherited from earlier work.
+3. Update only the route entries actually justified by that review.
+4. Pin the evidence commit and record whether it is main or an open
+   pull request. Preserve the old evidence if a result is corrected.
+5. Run `python -I -B n1/milestones/manage.py render` and then
+   `python -I -B n1/milestones/manage.py check`.
+
+The generated catalog and scores must agree with the machine-readable
+ledger. A source update that invalidates a claimed proof can reduce
+the score. That is an accurate correction, not a reason to preserve
+an unsupported percentage.
+
+## 6. Revising the milestones
+
+The user explicitly permits the map to evolve as understanding improves.
+Use a new map version when an acceptance criterion, weight, route, or
+proof dependency materially changes. Record the reason and the old/new
+identifier mapping in `revisions.md`.
+
+- Splitting or merging milestones preserves their combined weight
+  unless a justified category reallocation is explicitly recorded.
+- Keep the grand total at 100. By default retain the six category
+  weights; change them only when the mathematical completion target or
+  proof architecture warrants it.
+- Do not delete a failed approach from history. Move its failure into
+  the obstruction record and replace the invalid obligation.
+- Recompute every route under the new criteria. Show changes caused
+  by revised accounting separately from changes caused by new proofs.
+- Keep the previous assessment reproducible. An old and a new
+  percentage are directly comparable only under the same map version.
+
+The earlier 25/100 assessment was a cross-route research-program score
+under a coarser rubric. It remains a historical assessment; this
+version introduces an atomic ledger and separately coherent route
+totals. It must not be forced to reproduce that number.
+
+## 7. Exact recursive accounting in schema 2
+
+Each refined record retains its declared point budget. Each child has
+a positive integer `credit_units`, and its absolute point weight is
+`credit_units / credit_divisor` using its immediate parent's positive
+integer divisor. Child weights sum exactly to that parent's weight;
+they are not multiplied by the parent weight a second time. Only leaf
+weights enter score sums. The same rule applies recursively.
+
+Map 1.1.0 uses five units of one with divisor five inside B08 and has
+79 atomic gates. Map 1.2.0 retains those five records and budgets, adding
+only two children inside B08.2 with divisor ten and one unit each.
+There are now 80 atomic gates. All 75 original identifiers, their
+acceptance text and dependencies, all 225 original aggregate route
+records, and all 15 previous part-route records remain. The unchanged
+B08.2 parent is displayed as a group and receives no separate credit.
+
+All arithmetic uses exact rational values. The JSON writer emits exact
+finite decimal number tokens and also records the rational route totals;
+the Wilson baseline is `201/5`, whose exact decimal is `40.2`. No binary
+floating-point arithmetic is used to add scores. Nonterminating decimal
+divisors are not supported by this schema implementation.
+
+The initial change from 40 to 40.2 under map 1.1.0 recognizes existing
+complete finite-regulator physical condition/response evidence. It is
+an accounting baseline change, with zero new mathematical score increment.
+It does not convert the separate 37/100 operational coverage inventory
+into accepted construction credit. Native route reassessments remain
+separate. Every later mathematical change is assessed against the same
+versioned atomic acceptance statements.
+
+An isolated proposal carries `scoring_revision.review_status = pending`.
+It becomes a reviewed assessment only after a distinct scope and
+implementation review is recorded with actual immutable evidence. A
+successful validator checks accounting and references; it does not
+supply that scientific review or authorize a fabricated evidence pin.
+
+
+## 8. A new proof is required for the proposed 40.3
+
+The map-1.2.0 old-evidence comparison remains exactly 25/26/40.2.
+Splitting the uncredited fifth adds zero points. Only a new theorem
+satisfying every B08.2.1 condition, with a distinct scope review at
+actual immutable pins, can earn its entire one tenth and produce
+403/10 = 40.3 under that same map. B08.2.2 and original B08 remain
+uncompleted. Previously proved mass polynomiality and fixed-period
+weak-coupling nonvanishing are inputs, not newly credited results.
+
+The original RC and its physical N times Ward-mass limit remain. No
+critical root, absolute determinant anchor, uniform trajectory or
+physical-source/locality theorem is inferred from a nonempty regular
+interval. Native routes require their own complete statements and
+are not assigned Wilson evidence. See [the refinement](B08_refinement_1_2.md).

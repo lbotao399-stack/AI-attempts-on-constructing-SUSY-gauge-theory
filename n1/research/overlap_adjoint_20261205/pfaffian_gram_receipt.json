@@ -1,0 +1,67 @@
+{
+  "status": "passed",
+  "author": "GPT-6 Astra Pro /root/overlap_verifier",
+  "human_operator": "Li Botao",
+  "arithmetic": "Exact SymPy rational/complex-rational arithmetic; no floating calculation",
+  "scope": "Finite controls of the stated complex-row Pfaffian inequality and original source-minor identity; no continuum or massless estimate",
+  "source_sha256": "eb52cdb76e73a2be1a5d6d7ce4a3df1d2e5d0c6f2a3a60156c6d62950fa78703",
+  "sympy_version": "1.14.0",
+  "check_count": 28,
+  "checks": [
+    "contraction_skew",
+    "contraction_norm_one_exact",
+    "action_skew",
+    "original_Pfaffian_nonzero",
+    "2_rows_independent",
+    "2_rows_bilinear_covariance_skew",
+    "2_rows_Gram_bound",
+    "2_rows_Hadamard_bound",
+    "2_rows_complete_source_identity",
+    "4_rows_independent",
+    "4_rows_bilinear_covariance_skew",
+    "4_rows_Gram_bound",
+    "4_rows_Hadamard_bound",
+    "4_rows_complete_source_identity",
+    "6_rows_independent",
+    "6_rows_bilinear_covariance_skew",
+    "6_rows_Gram_bound",
+    "6_rows_Hadamard_bound",
+    "6_rows_complete_source_identity",
+    "repeated_source_Pfaffian_zero",
+    "repeated_source_Gram_zero",
+    "complex_bilinear_self_product_zero",
+    "complex_Hermitian_norm_nonzero",
+    "complex_source_Pfaffian_nonzero",
+    "complex_Gram_sharp",
+    "sharp_constant_one_2",
+    "sharp_constant_one_4",
+    "sharp_constant_one_6"
+  ],
+  "examples": [
+    {
+      "source_rows": 2,
+      "physical_coordinates": 6,
+      "Pfaffian": "17/3 - 77*I/6",
+      "squared_absolute_Pfaffian": "7085/36",
+      "Hermitian_Gram_determinant": "746",
+      "squared_row_norm_product": "924"
+    },
+    {
+      "source_rows": 4,
+      "physical_coordinates": 6,
+      "Pfaffian": "59 + 121*I/6",
+      "squared_absolute_Pfaffian": "139957/36",
+      "Hermitian_Gram_determinant": "395088",
+      "squared_row_norm_product": "1629936"
+    },
+    {
+      "source_rows": 6,
+      "physical_coordinates": 6,
+      "Pfaffian": "-239/3 - 161*I/3",
+      "squared_absolute_Pfaffian": "83042/9",
+      "Hermitian_Gram_determinant": "332168",
+      "squared_row_norm_product": "228191040"
+    }
+  ],
+  "negative_control": "The first row (1,i) has bilinear self-product zero but squared Hermitian norm two; its two-source Pfaffian is one. The norm bound must use FF^dagger while the covariance uses FSF^T."
+}

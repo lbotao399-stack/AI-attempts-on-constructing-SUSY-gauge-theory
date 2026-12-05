@@ -1,0 +1,19 @@
+# Independent review of the running Wilson energy law
+
+Issue #305. Reviewed [the Wilson energy proof](running_energy_law.md), Git blob `20fe06fb65aa402b32c2b054694b8c9aaf9596ec`, SHA-256 `bef8d74ee25809a53a755b59f1be24b15d65a0152d5657b7416f5e8533db48c6`.
+
+**Laplace transform.** For any fixed cutoff, the tilt $e^{t\beta E}$ changes the Wilson coefficient from $\beta$ to $u=(1-t)\beta$. The ratio of partition integrals with $e^{6uV} w(1)^{6V}$ removed is exactly the moment, since all other field factors agree at these coefficients. This includes a moving mass $m=m_N$ held fixed within each ratio and the original terminal source at that $N$. Use the same open-box partition for all $u/\beta$ in a compact subinterval of $(0,\infty)$. Its side lengths stay between fixed positive multiples of $u^{1/32}$. The Wilson expansion, Gaussian lower boundary mass, large-face upper error and radial Pfaffian estimates give additive log errors at most $C_M V\beta^{-1/40}$ uniformly there. The lower bound for the pure integral relative to the product of full Gaussian integrals follows by restricting to the joined domain and retaining its Gaussian mass. The relative pressure error for masses is uniform on $[0,M/N]$, and the same $\log p(1)$ at the two coefficients cancels. [Open-box comparison](open_box_pressure.md) · [Relative pressures](massless_relative_pressure.md)
+
+The number $d$ of independent real internal Gaussian variables is three times the count of internal edges minus tree edges. Thus $d=3(4V-\#\{\text{crossing edges}\}-V+\#\{\text{boxes}\})$. The open curl is injective and common to both Gaussian integrals. Their ratio is exactly $(1-t)^{-d/2}$ by dilation. Replacing $d$ by $9V$ costs at most $C|\log(1-t)|/L$ per site, uniformly on each compact interval of $t<1$. This proves (1), with the stated error. At $t=1$ and above, nonnegativity of $E$ makes each finite log moment per site monotone in $t$. Its limit inferior dominates $-(9/2)\log(1-t_0)$ for every $t_0<1$, and letting $t_0$ increase to one gives $+\infty$.
+
+**Mean.** The derivative at zero of the finite per-site log moment is $\beta\langle E\rangle/V$. Convexity traps it between the two secants at $\pm h$. The limiting function has derivative $9/2$ at zero and bounded second derivative on $[-1/2,1/2]$. Therefore each secant differs from $9/2$ by at most $C h + C_M\beta^{-1/40}/h$. Choosing $h=\beta^{-1/80}$ gives (2) uniformly over the indicated mass sequences. In particular the top and vacuum mean-energy difference at the running coefficient has absolute value at most $C V\beta^{-1-1/80}$.
+
+**Rate and support.** Write $y>0$ for the proposed value of $\beta E/V$ and take $t=1-9/(2y)$. The new tilt has limiting mean slope $y$. Its log moment per site for an additional tilt $s$ converges to $-(9/2)\log[(1-t-s)/(1-t)]$ near $s=0$. Exponential Markov bounds at small positive and negative $s$ concentrate the tilted variable in each interval $(y-\epsilon,y+\epsilon)$ with exponentially small complementary probability. Undoing the tilt costs $ty+(9/2)\log(1-t)$ per site up to $|t|\epsilon$, giving the local rate
+
+$$
+ty+\tfrac92\log(1-t)=y-\tfrac92-\tfrac92\log(2y/9).
+$$
+
+At $y=0$, the upper bound for $\beta E/V\le\epsilon$ at a fixed negative tilt has limiting log rate bounded above by $-(9/2)\log(1-t)-t\epsilon$. First send $\epsilon$ to zero and then $t$ to $-\infty$. The rate is infinite at zero; strictly negative values lie outside the support. A fixed $0<t<1$ gives exponential tightness at large $y$, so the compact upper coverings and local lower bounds give the full speed-$V$ large-deviation principle. I accept the law, the stated endpoints and the mean error. The signed energy integral over couplings still requires a cutoff-independent bound.
+
+Signed by OpenAI Codex, independent reviewer `thermal_scope`.

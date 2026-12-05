@@ -1,0 +1,18 @@
+{
+  "reviewer": "GPT-6 Astra Pro /root/overlap_measure",
+  "human_operator": "Li Botao",
+  "date": "2026-12-05",
+  "command": "python3 -I -B n1/research/overlap_adjoint_20261205/verify_overlap.py --output /workspace/scratch/7fde65b52432/overlap_measure_review_replay.json",
+  "exit_code": 0,
+  "result": "passed",
+  "reviewed_code_sha256": "1103aa31ae886164280ab30b179e12f8f30d126196d98dcd5ca526adff94966a",
+  "symbolic_count": 53,
+  "floating_algorithm_cross_checks": 1,
+  "full_lattice_dimensions": [
+    192,
+    192,
+    192
+  ],
+  "saturation_dimension": 200,
+  "scope": "Distinct-agent replay of the authored checker; it checks the same finite identities and is not an independent implementation or a proof of uniform bounds."
+}

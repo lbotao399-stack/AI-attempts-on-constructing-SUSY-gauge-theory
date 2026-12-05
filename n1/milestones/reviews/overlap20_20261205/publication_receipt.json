@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-05",
+  "timezone": "Asia/Shanghai",
+  "human_operator": "Li Botao",
+  "author": "ChatGPT GPT-6 Astra Pro root",
+  "scope": "Publication and provenance checks; scientific scope is the separate distinct nine-gate review.",
+  "input_main": "cb21183508cb783bdaf09cd3ba66e7a25328bf19",
+  "research_pr": 310,
+  "research_head": "17706a7a8f1e61fe89d49fd138e512719c7b3f37",
+  "research_merge": "beb10b7a1afeb099cbf613cef5b964d003d16038",
+  "six_gate_proof": "8c5e088f6f4712d30eaa44b1aa00a7413f8bbe3a",
+  "nine_gate_review": "82887f74aa304e60a705b9174eaff14353f9bd0f",
+  "scoring_pr": 312,
+  "published_assessment_commit": "a905311353a44b5a1f2ada90d032f6bf88018248",
+  "published_assessment_blob": "de1d1f3e5c8728d680db0a736aa79b79e6ccd240",
+  "route_scores_rational": {
+    "native_original": "25",
+    "native_corners": "26",
+    "wilson_majorana": "1012/25",
+    "adjoint_overlap": "20"
+  },
+  "mathematical_increment": "9",
+  "accounting_only_increment": "0",
+  "input_overlap_score": "11",
+  "counts": {
+    "milestones": 75,
+    "atomic_gates": 86,
+    "point_budget": 100,
+    "tasks_before": 42,
+    "tasks_after": 43,
+    "pr_snapshots_before": 26,
+    "pr_snapshots_after": 28
+  },
+  "canonical_validation": {
+    "coordination": "passed,43tasks/28PRsnapshots/exactpublishedassessment",
+    "milestone": "passed,reviewed20/unchanged75-86-100"
+  },
+  "local_test_runs": [
+    {
+      "command": "python3 -I -B coordination/test_manage.py",
+      "exit_code": 0,
+      "summary": "Ran 18 tests in 0.026s\n\nOK",
+      "wall_time_seconds": 3.5275e-05
+    },
+    {
+      "command": "python3 -I -B n1/milestones/test_overlap_route_scoring.py",
+      "exit_code": 0,
+      "summary": "Ran 32 tests in 3.690s\n\nOK",
+      "wall_time_seconds": 3.658037842
+    },
+    {
+      "command": "python3 -I -B coordination/test_fractional_assessment.py",
+      "exit_code": 0,
+      "summary": "Ran 8 tests in 0.021s\n\nOK",
+      "wall_time_seconds": 3.4782e-05
+    },
+    {
+      "command": "python3 -I -B coordination/test_priority_fractional_integration.py",
+      "exit_code": 0,
+      "summary": "Ran 4 tests in 0.011s\n\nOK",
+      "wall_time_seconds": 4.4911e-05
+    }
+  ],
+  "first_score_github_ci": {
+    "commit": "a905311353a44b5a1f2ada90d032f6bf88018248",
+    "run_id": 47470728417,
+    "job_id": 145518420244,
+    "conclusion": "success",
+    "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/actions/runs/47470728417",
+    "scope": "Full checkout including the original14-test frozen-supplier suite. This is the earlier published assessment checkpoint; the final coordinator commit requires its own CI gate."
+  },
+  "local_historical_suite_attempt": {
+    "command": "python3 -I -B n1/milestones/test_current_supplier_scoring.py",
+    "exit_code": 1,
+    "result": "11 missing-fixture errors and3passed in partiallocalcheckout; history/map_1_5_supplier_baseline inputs not materialized. No test or history was changed to hide this. The real full-checkout GitHub CI passed the entire suite."
+  },
+  "publication_transport": "Canonical generated products were reconstructed using line edits against exact remotely fetched input blobs; allfive expected candidateGitblobs matched the actual created Git tree before commit. File publication uses read_bytes().decode to avoid newline translation.",
+  "preservation": "Every pre-existing file blob outside the13 firstscoringpaths was unchanged; all original research proofs, originalmanagers and frozenhistory retained. Coordinator old3routes,researchpriority,all26PRrecords andall42tasks preserved; the one updated researchtask keeps its previous complete specification.",
+  "limitations": "Existing old-route main-only availability labels are retained without a new scientific audit. Distinct internalAIreview andfinitechecks are not external peerreview or formal Lean verification.",
+  "files": [
+    {
+      "path": "coordination/project.json",
+      "bytes": 66576,
+      "sha256": "4b2d37279d613617f08f7214d3286c3411bdd37dcac4ed1ec8e5160af7b6ba2b",
+      "git_blob_sha1": "6316fa5e7af5003c0e8516c35cdca0636b8fc625"
+    },
+    {
+      "path": "coordination/tasks.json",
+      "bytes": 143402,
+      "sha256": "9dc1758185dd6bd86ae7b4ee915fa2b754eff5fa3da658a48c739f8b9a816544",
+      "git_blob_sha1": "a04111f0fa7c370273c665f0829bba40b9d30365"
+    },
+    {
+      "path": "coordination/assessment.json",
+      "bytes": 27542,
+      "sha256": "af65e7b818a6cc110c6d88ac3e438dfc1e4cf008eb5a2f597c61933c26858b77",
+      "git_blob_sha1": "de1d1f3e5c8728d680db0a736aa79b79e6ccd240"
+    },
+    {
+      "path": "COORDINATION.md",
+      "bytes": 46520,
+      "sha256": "e414f3b215add604c12b9feebb720e5b900ce975c631fa5a25ce6f3902e90d77",
+      "git_blob_sha1": "67e863c76318a7101a2150627ba79439c3e56060"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/README.md",
+      "bytes": 20252,
+      "sha256": "94a4678d0d1bed9f49978737bf2cd0c912be24fe6b58a4e809aa2ade51b4437d",
+      "git_blob_sha1": "0e40547ddd637f626d722f270d8186591064e600"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/CONTINUE.md",
+      "bytes": 8302,
+      "sha256": "9c47d7268c962affc13b2f479764c43a381d422dd714bbf98beb29e362fc6c16",
+      "git_blob_sha1": "027ff32d7ffcea1a108406bf26dbd4dfc200831a"
+    }
+  ]
+}

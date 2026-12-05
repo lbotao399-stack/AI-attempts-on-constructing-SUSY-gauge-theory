@@ -1,0 +1,202 @@
+{
+  "baseline_commit": "d64c0cdffbe046fd4fdcd7042a754d156ff189d6",
+  "proof_commit": "b1ebb2fb92d7108ac4f4ffd577ae05acd4cd7e9a",
+  "pull_request": 30,
+  "integration_base": "76cceaa005b497bf3355ed6ad472d33e68477444",
+  "assessed_main_unchanged": "a3eea9cfaed4185718b40d410fa59f5ce72e2090",
+  "map_version": "1.0.0",
+  "milestones": 75,
+  "total_points": 100,
+  "frozen_core_fields": [
+    "map_version",
+    "completion_target",
+    "categories",
+    "routes",
+    "scoring",
+    "milestone id/category/title/weight/acceptance/dependencies"
+  ],
+  "baseline_core_sha256": "dce8f575980a2e71705f48da07c57d5c8118fee2acdfe9692e9e14cef850bf4d",
+  "new_core_sha256": "dce8f575980a2e71705f48da07c57d5c8118fee2acdfe9692e9e14cef850bf4d",
+  "core_unchanged": true,
+  "route_scores": {
+    "native_original": 24,
+    "native_corners": 26,
+    "wilson_majorana": 35
+  },
+  "status_changes": [
+    {
+      "milestone": "C13",
+      "route": "wilson_majorana",
+      "before": "open",
+      "after": "partial",
+      "point_delta": 0
+    }
+  ],
+  "new_proof_files": [
+    {
+      "path": "n1/research/stage40_20261124/README.md",
+      "blob_sha": "7a50230426d3465083ce41d3880c68aace371541"
+    },
+    {
+      "path": "n1/research/stage40_20261124/compact/averaged_compact_coercivity.md",
+      "blob_sha": "1beefc7b0e9bdb2de891f5365aa99fa1f3f5839d"
+    },
+    {
+      "path": "n1/research/stage40_20261124/compact/averaged_compact_fillings_certificate.json",
+      "blob_sha": "02a8f9be4dc9169567c061ff1ab0ffcc5a3ac657"
+    },
+    {
+      "path": "n1/research/stage40_20261124/compact/averaged_full_pfaffian_tail.md",
+      "blob_sha": "d28187952683d55798b8ebb9a8776120b1b6324c"
+    },
+    {
+      "path": "n1/research/stage40_20261124/compact/averaged_rough_exterior_certificate.json",
+      "blob_sha": "1260a348787ef87bebecfaf9c2407751d18023c3"
+    },
+    {
+      "path": "n1/research/stage40_20261124/compact/averaged_rough_exterior_obstruction.md",
+      "blob_sha": "5b1f451dab9999440205d2c981e76e71393a09e4"
+    },
+    {
+      "path": "n1/research/stage40_20261124/compact/independent_review.md",
+      "blob_sha": "798ebddd8d12d6f629098ad2b767a4cb35106dbc"
+    },
+    {
+      "path": "n1/research/stage40_20261124/compact/nonlinear_cut_partition.md",
+      "blob_sha": "6647d4791a78f2fd8932c9a2c41b238492b1f093"
+    },
+    {
+      "path": "n1/research/stage40_20261124/compact/positive_cut_decomposition.md",
+      "blob_sha": "563217f443c932db7963b85b8a1ea36c2457eb4f"
+    },
+    {
+      "path": "n1/research/stage40_20261124/compact/verify_averaged_compact_fillings.py",
+      "blob_sha": "889cdf30e39f13a3780a50187875ac5ac023c665"
+    },
+    {
+      "path": "n1/research/stage40_20261124/compact/verify_averaged_rough_exterior.py",
+      "blob_sha": "edc33f296fd94e42aaa3d6a4a73256ea55f747e7"
+    },
+    {
+      "path": "n1/research/stage40_20261124/compact/work_packet.md",
+      "blob_sha": "5988607283c7c4fba13a253bf7d9765ca6629128"
+    },
+    {
+      "path": "n1/research/stage40_20261124/extraction/complete_coefficient_extraction.md",
+      "blob_sha": "ed7bd3ae79148655f23e07a2fc496fabe2c0358a"
+    },
+    {
+      "path": "n1/research/stage40_20261124/extraction/connected_boundary_insertion.md",
+      "blob_sha": "8318c6a3a4cddafac889630986412558897c5750"
+    },
+    {
+      "path": "n1/research/stage40_20261124/extraction/forest_channels_certificate.json",
+      "blob_sha": "9cee825ef5ea8ef93c13526801ded83576572a69"
+    },
+    {
+      "path": "n1/research/stage40_20261124/extraction/forest_symmetry_and_channels.md",
+      "blob_sha": "81a06e59237b124aa93e0633a1f7adc43344d933"
+    },
+    {
+      "path": "n1/research/stage40_20261124/extraction/full_compact_cumulants.md",
+      "blob_sha": "7658152cfc24565b176d6f22ce2f397f38496dc3"
+    },
+    {
+      "path": "n1/research/stage40_20261124/extraction/independent_review.md",
+      "blob_sha": "7c9e0fb4ba4fed3d2b504e5158d98fe12f1c189c"
+    },
+    {
+      "path": "n1/research/stage40_20261124/extraction/verify_forest_channels.py",
+      "blob_sha": "558cb8b79be7ade5d15f2007867de210296ff9f2"
+    },
+    {
+      "path": "n1/research/stage40_20261124/extraction/work_packet.md",
+      "blob_sha": "97141d0bf02795f0f3539258b818b3d382934388"
+    },
+    {
+      "path": "n1/research/stage40_20261124/quartic/README.md",
+      "blob_sha": "cc465f23a5dd35bfc0b08f37394286e9d87e6258"
+    },
+    {
+      "path": "n1/research/stage40_20261124/quartic/actual_compact_quartic.md",
+      "blob_sha": "d60ab106ad4123e228018a41d63d22f0bb557824"
+    },
+    {
+      "path": "n1/research/stage40_20261124/quartic/actual_gaussian_quartic_certificate.json",
+      "blob_sha": "ddda97c26e93477f43ebb6e31772934d65e482c3"
+    },
+    {
+      "path": "n1/research/stage40_20261124/quartic/cut_support_certificate.json",
+      "blob_sha": "ff3175a86c8f0724950cbca932d5481358b0e744"
+    },
+    {
+      "path": "n1/research/stage40_20261124/quartic/independent_quartic_certificate.json",
+      "blob_sha": "50a0f08d9558d012e6bf4c28e93a87bba24a03b0"
+    },
+    {
+      "path": "n1/research/stage40_20261124/quartic/independent_review.md",
+      "blob_sha": "1e0e880886261d240143de50333cb71c53dcd431"
+    },
+    {
+      "path": "n1/research/stage40_20261124/quartic/rational_quartic_certificate.json",
+      "blob_sha": "91d3ea5c4a3d037dd10eeb03e6bfb9ce22210062"
+    },
+    {
+      "path": "n1/research/stage40_20261124/quartic/verify_actual_gaussian_quartic.py",
+      "blob_sha": "5231977a606898d413849e37fa4fd4bfacbfce36"
+    },
+    {
+      "path": "n1/research/stage40_20261124/quartic/verify_cut_supports.py",
+      "blob_sha": "0d4368a83db73d947bfef6bfd5508bf28890727e"
+    },
+    {
+      "path": "n1/research/stage40_20261124/quartic/verify_independent_quartic.py",
+      "blob_sha": "fa2e4fdd011f1a477f473e8ba319af6b818c0f69"
+    },
+    {
+      "path": "n1/research/stage40_20261124/quartic/verify_rational_quartic.py",
+      "blob_sha": "a9970ebbed0e0a15e6e480a27378df6d960e6d06"
+    },
+    {
+      "path": "n1/research/stage40_20261124/quartic/work_packet.md",
+      "blob_sha": "5546bd22292e8b6599edb14d477fce72dab1ee37"
+    },
+    {
+      "path": "n1/research/stage40_20261124/reference/independent_review.md",
+      "blob_sha": "81b36fd11d0d0dadabce725839913538e75ada51"
+    },
+    {
+      "path": "n1/research/stage40_20261124/reference/positive_compact_reference.md",
+      "blob_sha": "0c69839344b2ac795640dd5b6c3cb0be975925e5"
+    },
+    {
+      "path": "n1/research/stage40_20261124/reference/positive_reference_certificate.json",
+      "blob_sha": "17831947b4feeb5d4a40f23c9e372c8dd69ee23e"
+    },
+    {
+      "path": "n1/research/stage40_20261124/reference/small_chart_global_boundary.md",
+      "blob_sha": "6a4333c20de552fe3fb3bac8e4d9df8277f86b8a"
+    },
+    {
+      "path": "n1/research/stage40_20261124/reference/verify_positive_reference.py",
+      "blob_sha": "4a7df03083d3c0ffdceb87395081b3407702bf8e"
+    },
+    {
+      "path": "n1/research/stage40_20261124/reference/work_packet.md",
+      "blob_sha": "32b8d0ccbe52d5142aad66f3c6090a696f308164"
+    },
+    {
+      "path": "n1/research/stage40_20261124/score_audit.md",
+      "blob_sha": "642ea316d331d9c79606eb0fa724a06d3e4b426f"
+    },
+    {
+      "path": "n1/research/stage40_20261124/verification_manifest.json",
+      "blob_sha": "12872b9fa14b9d49ee4ee8f5dbed9e900165bfca"
+    },
+    {
+      "path": "n1/research/stage40_20261124/work_packet.md",
+      "blob_sha": "4a5e1ebd717064c03833e447beb17bce9a5eeb3d"
+    }
+  ],
+  "scope": "Exact accounting and pinned blob inventory; not mathematical proof certification."
+}

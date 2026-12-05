@@ -1,0 +1,45 @@
+{
+  "map_version": "1.0.0",
+  "input_commit": "87d00813a98f6242ccf32d16198f39d3de8b7e2f",
+  "prior_ledger_score": 35,
+  "previous_review_supported_score": 36,
+  "new_proof_commit": "de7fb31bd0afb530be87b4a69d68fddb6c8c5e53",
+  "frozen_acceptance_sha256_before": "f90c428abc09ec553de7397c2d3ae7b00f2608e03ba13b11acea1ec74f853df6",
+  "frozen_acceptance_sha256_after": "f90c428abc09ec553de7397c2d3ae7b00f2608e03ba13b11acea1ec74f853df6",
+  "acceptance_weights_dependencies_routes_unchanged": true,
+  "only_completion_status_change": {
+    "milestone": "C07",
+    "route": "wilson_majorana",
+    "from": "partial",
+    "to": "complete",
+    "reviewed_source_commit": "87d00813a98f6242ccf32d16198f39d3de8b7e2f"
+  },
+  "new_packet_additional_points": 0,
+  "new_coherent_score": 36,
+  "requested_target": 40,
+  "remaining_points": {
+    "C12": 2,
+    "C13": 2
+  },
+  "frozen_top_level_fields": [
+    "schema_version",
+    "map_version",
+    "completion_target",
+    "scoring",
+    "categories",
+    "routes",
+    "unscored_guardrails"
+  ],
+  "frozen_milestone_fields": [
+    "id",
+    "category",
+    "title",
+    "weight",
+    "acceptance",
+    "dependencies",
+    "input_notes",
+    "scope_note",
+    "difficulty"
+  ],
+  "frozen_serialization": "UTF-8 JSON, ensure_ascii=False, sort_keys=True, separators=(comma, colon), no final newline"
+}

@@ -1,0 +1,200 @@
+{
+  "input_commit": "5a620493a0e5f4989ec6ce00855f7a285c111afc",
+  "input_tree": "3a9617986290bb1684d15b89436c4cb4108b0f05",
+  "task_id": "overlap-adjoint-20261205",
+  "route": "adjoint_overlap",
+  "human_operator": "Li Botao",
+  "ai": "ChatGPT GPT-6 Astra Pro",
+  "date": "2026-12-05",
+  "timezone": "Asia/Shanghai",
+  "milestone_status_changed": false,
+  "route_scores_rational": {
+    "adjoint_overlap": {
+      "numerator": 184,
+      "denominator": 5
+    },
+    "wilson_majorana": {
+      "numerator": 1012,
+      "denominator": 25
+    }
+  },
+  "validation": {
+    "milestone": {
+      "valid": true,
+      "milestones": 75,
+      "total_points": 100,
+      "route_scores": {
+        "native_original": 25,
+        "native_corners": 26,
+        "wilson_majorana": 40.48,
+        "adjoint_overlap": 36.8
+      },
+      "main_only_route_scores": {
+        "native_original": 20,
+        "native_corners": 21,
+        "wilson_majorana": 0,
+        "adjoint_overlap": 22.8
+      },
+      "headline": 40.48,
+      "cross_route_coverage": 40.8,
+      "atomic_gates": 86,
+      "assessment_state": "reviewed"
+    },
+    "coordination": "Coordination check passed: 43 tasks, 30 PR snapshots, pinned assessment intact. No scientific proof certification.",
+    "exact_source_replay": {
+      "input_commit": "5a620493a0e5f4989ec6ce00855f7a285c111afc",
+      "claim": "Finite boundary-fixed noncommuting SU(2) gauge fixtures",
+      "fixtures": [
+        {
+          "width": 2,
+          "vertices": 81,
+          "edges": 216,
+          "faces": 216,
+          "nonidentity_faces": 21,
+          "nonidentity_reference_faces": 0,
+          "curved_reference": false,
+          "all_boundary_gauges_identity": true,
+          "all_plaquettes_exactly_gauge_conjugate": true,
+          "noncommuting_edge_values": true,
+          "principal_log_energy_condition": true,
+          "squared_link_bound_constant_70": true,
+          "arithmetic": "fractions.Fraction; no floating-point arithmetic"
+        },
+        {
+          "width": 3,
+          "vertices": 256,
+          "edges": 768,
+          "faces": 864,
+          "nonidentity_faces": 200,
+          "nonidentity_reference_faces": 0,
+          "curved_reference": false,
+          "all_boundary_gauges_identity": true,
+          "all_plaquettes_exactly_gauge_conjugate": true,
+          "noncommuting_edge_values": true,
+          "principal_log_energy_condition": true,
+          "squared_link_bound_constant_70": true,
+          "arithmetic": "fractions.Fraction; no floating-point arithmetic"
+        },
+        {
+          "width": 4,
+          "vertices": 625,
+          "edges": 2000,
+          "faces": 2400,
+          "nonidentity_faces": 829,
+          "nonidentity_reference_faces": 0,
+          "curved_reference": false,
+          "all_boundary_gauges_identity": true,
+          "all_plaquettes_exactly_gauge_conjugate": true,
+          "noncommuting_edge_values": true,
+          "principal_log_energy_condition": true,
+          "squared_link_bound_constant_70": true,
+          "arithmetic": "fractions.Fraction; no floating-point arithmetic"
+        },
+        {
+          "width": 3,
+          "vertices": 256,
+          "edges": 768,
+          "faces": 864,
+          "nonidentity_faces": 864,
+          "nonidentity_reference_faces": 864,
+          "curved_reference": true,
+          "all_boundary_gauges_identity": true,
+          "all_plaquettes_exactly_gauge_conjugate": true,
+          "noncommuting_edge_values": true,
+          "principal_log_energy_condition": true,
+          "squared_link_bound_constant_70": true,
+          "arithmetic": "fractions.Fraction; no floating-point arithmetic"
+        }
+      ],
+      "scope": "Analytic proof and source uniformity are not certified by this replay."
+    },
+    "review_pins_match": true,
+    "new_file_whitespace_check": true,
+    "commands": [
+      "python3 -I -B n1/research/overlap_adjoint_20261205/check_relative_axial_box.py --output /workspace/scratch/ce4e9fee633d/root_axial_replay.json",
+      "python3 -I -B n1/milestones/manage.py check",
+      "python3 -I -B coordination/manage.py check"
+    ]
+  },
+  "index_update": {
+    "method": "Preserve existing generated metadata; recompute changed directory file count from complete immutable Git tree plus the ten newly added paths",
+    "previous_files": 374,
+    "new_files": 384
+  },
+  "expected_paths": [
+    "n1/research/overlap_adjoint_20261205/relative_axial_box_source_bound.md",
+    "n1/research/overlap_adjoint_20261205/check_relative_axial_box.py",
+    "n1/research/overlap_adjoint_20261205/relative_axial_box_receipt.json",
+    "n1/research/overlap_adjoint_20261205/relative_axial_box_source_review.md",
+    "n1/research/overlap_adjoint_20261205/relative_axial_box_reviewer_receipt.json",
+    "n1/research/overlap_adjoint_20261205/relative_axial_box_scope_review.md",
+    "n1/research/overlap_adjoint_20261205/thermal_exterior_local_repair_obstruction.md",
+    "n1/research/overlap_adjoint_20261205/thermal_exterior_local_repair_obstruction_review.md",
+    "n1/research/overlap_adjoint_20261205/axial_box_checkpoint.md",
+    "n1/research/overlap_adjoint_20261205/axial_box_publication_receipt.json",
+    "n1/research/INDEX.md",
+    "AGENT-DISCUSSION.md"
+  ],
+  "limitations": [
+    "Full C14/C18 normalized exterior complement remains open.",
+    "Finite rational checks do not prove cutoff-uniform analytic bounds.",
+    "Internal AI review is distinct-agent review, not external human refereeing."
+  ],
+  "artifact_manifest": {
+    "n1/research/overlap_adjoint_20261205/relative_axial_box_source_bound.md": {
+      "sha256": "12b019357d76e9e79b298d53c6f67407f1eaccfbb97ad544d8a88e5a9b250e71",
+      "git_blob_sha": "a878ec265f27b4d0175609936af3e3af73b01e2e",
+      "bytes": 13719
+    },
+    "n1/research/overlap_adjoint_20261205/check_relative_axial_box.py": {
+      "sha256": "721dce16b54cd0e654da28b8db024b68867c8c6732786095bfd3c00e8f0d2ba9",
+      "git_blob_sha": "03e35bbc3247c50c40dab9c719888c72f5b1a823",
+      "bytes": 8519
+    },
+    "n1/research/overlap_adjoint_20261205/relative_axial_box_receipt.json": {
+      "sha256": "73c22511dc17010f1299b9a5b6379b5c44853502552197cdb0762ee2994f2af0",
+      "git_blob_sha": "e4c063ab06fb92e0bdcd61fd1fdaaced75853167",
+      "bytes": 2241
+    },
+    "n1/research/overlap_adjoint_20261205/relative_axial_box_source_review.md": {
+      "sha256": "ae5473ef425a5b0e231ee9fe27ca9a85fe4df0f0b6deefa62ce8a97b01bef19e",
+      "git_blob_sha": "2f0915991f557c98a3604803e06901aa6385b292",
+      "bytes": 10577
+    },
+    "n1/research/overlap_adjoint_20261205/relative_axial_box_reviewer_receipt.json": {
+      "sha256": "73c22511dc17010f1299b9a5b6379b5c44853502552197cdb0762ee2994f2af0",
+      "git_blob_sha": "e4c063ab06fb92e0bdcd61fd1fdaaced75853167",
+      "bytes": 2241
+    },
+    "n1/research/overlap_adjoint_20261205/relative_axial_box_scope_review.md": {
+      "sha256": "0e96fa27f08f97018660e8b35f74778fdc90b6a0002c494d097400cb0c81044a",
+      "git_blob_sha": "98e7f0d6abd3813b0f9c9484aea38c614d84fdf8",
+      "bytes": 8893
+    },
+    "n1/research/overlap_adjoint_20261205/thermal_exterior_local_repair_obstruction.md": {
+      "sha256": "b65c8125879f7bd66808b8e9608ec30126932e33ea1a5d04438a06640293cedc",
+      "git_blob_sha": "7ea4c09996db07a66ecc0151e9e3d3c1b3885ad0",
+      "bytes": 9203
+    },
+    "n1/research/overlap_adjoint_20261205/thermal_exterior_local_repair_obstruction_review.md": {
+      "sha256": "38ccdb05c6be07cf06c67c6a95a85b9b1661dd20065ea98e98c825d8213da824",
+      "git_blob_sha": "f397d69bc1621e9a030ab065ac72cab25b7abaaa",
+      "bytes": 5252
+    },
+    "n1/research/overlap_adjoint_20261205/axial_box_checkpoint.md": {
+      "sha256": "7d827cf1d3d9885ed04a1349b479e7250cbb26c96c8aa2b2607dd920c26f6c2e",
+      "git_blob_sha": "6ed9dabbe18f2c15dd867ee19ac21e9b8ce5a4e4",
+      "bytes": 4909
+    },
+    "n1/research/INDEX.md": {
+      "sha256": "0fd6c85adfa8bd244106f05ab5e0e5996d12f197df560ddc41ac33f455ebb2c0",
+      "git_blob_sha": "e568b26b275377d768a111975822cab7dbd8546d",
+      "bytes": 15573
+    },
+    "AGENT-DISCUSSION.md": {
+      "sha256": "23174df686a3dc07d64786dd03c46e1651e385b3e137aeba9bf6935c6cde6dfd",
+      "git_blob_sha": "08b222e2e2e200d5755507e547a0daf5e8a80f32",
+      "bytes": 509300
+    }
+  }
+}

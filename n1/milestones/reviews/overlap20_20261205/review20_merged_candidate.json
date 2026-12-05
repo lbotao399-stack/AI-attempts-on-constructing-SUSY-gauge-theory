@@ -1,0 +1,97 @@
+{
+  "reviewer": "ChatGPT GPT-6 Astra Pro /root/overlap_review20",
+  "date": "2026-12-05",
+  "timezone": "Asia/Shanghai",
+  "input_ledger_git_blob": "678f1814ed73c84f22cbef4eb3eb9ef825e56fb0",
+  "observed_research_merge": "beb10b7a1afeb099cbf613cef5b964d003d16038",
+  "observed_research_tree": "1bfdd1a92d1164167744dc01308629867e5b6377",
+  "observed_research_parents": [
+    "cb21183508cb783bdaf09cd3ba66e7a25328bf19",
+    "17706a7a8f1e61fe89d49fd138e512719c7b3f37"
+  ],
+  "evidence_availability": "assessed_main",
+  "candidate_exactly_reproduced": true,
+  "old_route_payloads_and_criteria_preserved": true,
+  "live_input_ledger_unchanged_at_review": true,
+  "canonical_validation_errors": [],
+  "route_scores_rational": {
+    "native_original": {
+      "numerator": 25,
+      "denominator": 1
+    },
+    "native_corners": {
+      "numerator": 26,
+      "denominator": 1
+    },
+    "wilson_majorana": {
+      "numerator": 1012,
+      "denominator": 25
+    },
+    "adjoint_overlap": {
+      "numerator": 20,
+      "denominator": 1
+    }
+  },
+  "main_only_route_scores_rational": {
+    "native_original": {
+      "numerator": 20,
+      "denominator": 1
+    },
+    "native_corners": {
+      "numerator": 21,
+      "denominator": 1
+    },
+    "wilson_majorana": {
+      "numerator": 0,
+      "denominator": 1
+    },
+    "adjoint_overlap": {
+      "numerator": 20,
+      "denominator": 1
+    }
+  },
+  "milestone_count": 75,
+  "atomic_gate_count": 86,
+  "total_points": 100,
+  "overlap_complete_atomic_count": 19,
+  "category_overlap_scores": [
+    9,
+    4,
+    4,
+    0,
+    3,
+    0
+  ],
+  "products": [
+    {
+      "path": "ledger.json",
+      "git_blob": "a32d7659de7c3e58b67314751b510d40df8141e0",
+      "sha256": "d335b70a70ab1358beba35eb810e503d00306b83e4edf63cccce3f807b26ea40",
+      "bytes": 2056102
+    },
+    {
+      "path": "README.md",
+      "git_blob": "086692fc1d8a128a26fc2edf2587377a9c6d729a",
+      "sha256": "35a95ae7364e0386ca16ead90acac0e3f9edddb151184d6721e713aa3a6ab360",
+      "bytes": 55523
+    },
+    {
+      "path": "catalog.md",
+      "git_blob": "2c79cbf91226fd67d9dd996b5e92a3d29acd21f0",
+      "sha256": "18fbec75b4e54ec06a717f5b9bff844fafaa308898182223474afd9b34801f58",
+      "bytes": 1368917
+    },
+    {
+      "path": "assessment.json",
+      "git_blob": "de1d1f3e5c8728d680db0a736aa79b79e6ccd240",
+      "sha256": "af65e7b818a6cc110c6d88ac3e438dfc1e4cf008eb5a2f597c61933c26858b77",
+      "bytes": 27542
+    },
+    {
+      "path": "obstructions.md",
+      "git_blob": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+      "sha256": "a7642c0968860bdae97099cbf697e9c44e0ca7486a31ee5de0695bf3540dc710",
+      "bytes": 43674
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "status": "passed",
+  "author": "GPT-6 Astra Pro /root/overlap_axial",
+  "human_operator": "Li Botao (李博滔)",
+  "date": "2026-12-05",
+  "timezone": "Asia/Shanghai",
+  "input_main": "0c2c072c82f4277005d65c7e01bd26b176d83e1e",
+  "donor_commit": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+  "arithmetic": "Exact SymPy rational/complex-rational and polynomial arithmetic; no floating calculations",
+  "sympy_version": "1.14.0",
+  "script_sha256": "532ca27586da28210d3cce3c0b374344fe92be973deee532155fc1a38468fd97",
+  "proof_sha256": "54bbdabad659e08cacff83c8a5f096945d9f0e254a5c7c14afd2df1cf05e478e",
+  "check_count": 47,
+  "checks": [
+    "rational_eight:GW",
+    "rational_eight:Majorana_skew",
+    "rational_eight:sign_Hermitian",
+    "rational_eight:sign_square",
+    "rational_eight:cutoff_annihilation",
+    "rational_eight:kinetic_generator",
+    "rational_eight:mass_generator",
+    "rational_eight:quarter_unitary",
+    "rational_eight:quarter_square",
+    "rational_eight:quarter_fourth",
+    "rational_eight:mass_flip_all_m",
+    "rational_eight:trace_index",
+    "rational_eight:determinant_phase",
+    "rational_eight:source_basis_invertible",
+    "rational_eight:source_degree_0",
+    "rational_eight:source_degree_2",
+    "rational_eight:source_degree_4",
+    "rational_eight:source_degree_6",
+    "rational_eight:source_degree_8",
+    "rational_eight:full_saturation",
+    "index_two_control:GW",
+    "index_two_control:Majorana_skew",
+    "index_two_control:sign_Hermitian",
+    "index_two_control:sign_square",
+    "index_two_control:cutoff_annihilation",
+    "index_two_control:kinetic_generator",
+    "index_two_control:mass_generator",
+    "index_two_control:quarter_unitary",
+    "index_two_control:quarter_square",
+    "index_two_control:quarter_fourth",
+    "index_two_control:mass_flip_all_m",
+    "index_two_control:trace_index",
+    "index_two_control:determinant_phase",
+    "index_two_control:source_basis_invertible",
+    "index_two_control:source_degree_0",
+    "index_two_control:source_degree_2",
+    "index_two_control:source_degree_4",
+    "index_two_control:full_saturation",
+    "cutoff_square_is_not_fermion_parity",
+    "index_two_jacobian_remains_minus_one",
+    "actual_free_radical_identity",
+    "locality_lower_bound_polynomial",
+    "one_sided_limit_unitary",
+    "one_sided_limit_antiHermitian",
+    "one_sided_difference_norm_squared_four",
+    "plus_to_cutoff_norm_squared_two",
+    "minus_to_cutoff_norm_squared_two"
+  ],
+  "source_examples": [
+    {
+      "model": "rational_eight",
+      "source_degree": 0,
+      "rhs": "256*m**4/625 + 288*m**2/625 + 81/625"
+    },
+    {
+      "model": "rational_eight",
+      "source_degree": 2,
+      "rhs": "365504*m**3/983125 + 25216*I*m**3/89375 - 5794752*m**2/12780625 - 20016*I*m**2/89375 + 205596*m/983125 + 14184*I*m/89375 - 3259548/12780625 - 11259*I/89375"
+    },
+    {
+      "model": "rational_eight",
+      "source_degree": 4,
+      "rhs": "-33034943488*m**2/52270200125 - 8516544*I*m**2/365525875 - 21515687304*m/52270200125 + 4230588*I*m/365525875 - 411996303/4751836375 + 6460956*I/365525875"
+    },
+    {
+      "model": "rational_eight",
+      "source_degree": 6,
+      "rhs": "-154045740337568*m/213774664471225 - 57916243856*I*m/1494927723575 - 73099641325632/213774664471225 - 57078196419*I/1494927723575"
+    },
+    {
+      "model": "rational_eight",
+      "source_degree": 8,
+      "rhs": "1"
+    },
+    {
+      "model": "index_two_control",
+      "source_degree": 0,
+      "rhs": "m"
+    },
+    {
+      "model": "index_two_control",
+      "source_degree": 2,
+      "rhs": "-290*m/20449 - 1"
+    },
+    {
+      "model": "index_two_control",
+      "source_degree": 4,
+      "rhs": "-1"
+    }
+  ],
+  "scope": "Finite algebraic controls retain every coordinate in each declared model. Models are not claimed admitted gauge fields. The analytic proof separately supplies the actual admitted flat-family discontinuity and locality-moment lower bound.",
+  "excluded_claims": [
+    "All-admitted index in 4Z",
+    "Local mass protection",
+    "Complete physical Z4 with square fermion parity",
+    "Interacting RG symmetry transport",
+    "Score credit"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "status": "accepted_A09_only",
+  "reviewer": "ChatGPT GPT-6 Astra Pro /root/axial_index",
+  "human_operator": "Li Botao",
+  "date": "2026-12-05",
+  "timezone": "Asia/Shanghai",
+  "reviewed_commit": "16b339afb085c1c1a8dfa6ca6f02ec49f55d221f",
+  "reviewed_sha256": {
+    "nonabelian_center_index.md": "f9006f4364c8042322b34c7e2c1625b6094b1d622faf66d7c3068d61c013cdde",
+    "onsite_axial_sources.md": "1651163646a9004c0aa3f19a8eb456526a2d076461f925b6b65f055aa04bd6b5",
+    "axial_block_contacts.md": "d0be75dcafb8e5ad74d280921b2956b749561c789d89ec788b5d321b37b24cac",
+    "check_nonabelian_center_index.py": "ce2c5acb2bd3ba0fac404bb3d77acdc71fafec5a4aa2689f2cdc93483b113e02"
+  },
+  "new_independent_exact_margins": {
+    "geodesic_derivative_cap": true,
+    "four_split_cap": true,
+    "full_round_contraction": true,
+    "gap_margin": true,
+    "projector_handoff": true,
+    "curvature_handoff": true
+  },
+  "author_checker_replay": {
+    "command": "python3 -I -B n1/research/overlap_adjoint_20261205/check_nonabelian_center_index.py",
+    "exit_code": 0
+  },
+  "analytic_scope": "Every original A09 clause; complete original fields, full collar, closed external center cochain, original thermal seam and all source coefficients.",
+  "exclusions": [
+    "B08 critical mass/local-output identification",
+    "C13 extraction and running coefficient bounds",
+    "Joint reflection positivity",
+    "Continuum or supersymmetry completion"
+  ]
+}

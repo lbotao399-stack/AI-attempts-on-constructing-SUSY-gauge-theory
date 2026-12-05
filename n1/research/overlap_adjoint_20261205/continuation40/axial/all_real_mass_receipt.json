@@ -1,0 +1,52 @@
+{
+  "status": "passed",
+  "date": "2026-12-05",
+  "timezone": "Asia/Shanghai",
+  "author": "ChatGPT GPT-6 Astra Pro /root/axial_index",
+  "human_operator": "Li Botao",
+  "input_commit": "16b339afb085c1c1a8dfa6ca6f02ec49f55d221f",
+  "arithmetic": "Exact rational, complex-rational and polynomial SymPy arithmetic; no floating calculations",
+  "primary_exact_groups": [
+    "four_full_GW_mass_polynomials_with_kernel_and_cutoff_modes",
+    "all_even_source_grades_complex_row_Gram_bounds_on_both_mass_halves",
+    "positive_mixture_including_saturated_sector_complex_disk_controls"
+  ],
+  "matrix_assertions": 40,
+  "source_Gram_controls": 30,
+  "complex_disk_controls": 673,
+  "models": [
+    {
+      "model": "nonreal_quartets",
+      "dimension": 8,
+      "index": 0,
+      "pfaffian": "256*m**4/625 + 288*m**2/625 + 81/625"
+    },
+    {
+      "model": "index_four_zero_and_cutoff",
+      "dimension": 8,
+      "index": 4,
+      "pfaffian": "m**2"
+    },
+    {
+      "model": "index_two_center_phase_control",
+      "dimension": 8,
+      "index": 2,
+      "pfaffian": "m"
+    },
+    {
+      "model": "accidental_eight_zero_modes",
+      "dimension": 8,
+      "index": 0,
+      "pfaffian": "m**4"
+    }
+  ],
+  "script_sha256": "78fbafed7a9cac94ef1d9254df0955b7568adb478a71d887021d11861b14cd38",
+  "proof_sha256": "bab1571dbb818ec40c9dd750bb589a587e4da09b8210f0cab733f6e45163f3ec",
+  "scope": "Finite full-coordinate algebraic controls; the analytic theorem separately uses the physical all-field index theorem. No gauge field is sampled and no physical integral is numerically replaced.",
+  "excluded_claims": [
+    "B08 physical mass/local-output identification",
+    "C14 massless physical-source bounds",
+    "Joint reflection positivity",
+    "Uniform continuum/volume construction"
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "date": "2026-12-05",
+  "timezone": "Asia/Shanghai",
+  "human_operator": "Li Botao",
+  "ai_system": "ChatGPT GPT-6 Astra Pro",
+  "score_before": {
+    "adjoint_overlap": "184/5",
+    "wilson_majorana": "1012/25"
+  },
+  "score_after": {
+    "adjoint_overlap": "184/5",
+    "wilson_majorana": "1012/25"
+  },
+  "new_credit": 0,
+  "canonical_ledger": {
+    "sha256": "25df95461ca12b990defdffb729ed20bb2b0d3f5439be3cf27ca6b18581eea21",
+    "git_blob": "218e7780453dd525c106a1fb6db2398674290517",
+    "bytes": 2211670
+  },
+  "canonical_assessment": {
+    "sha256": "5e4ace7d7febe7fca1d1fe3439818f1dab4fb79587d45c0748e802f26dc2d246",
+    "git_blob": "90090f827e1b54131a5fa57b241e81034489b6ad",
+    "bytes": 38435
+  },
+  "limits": [
+    "Internal AI reviews, not external human refereeing or formal proof certification.",
+    "Finite programs check their complete stated algebras, not the interacting gauge integral.",
+    "The requested increase in both route scores has not been proved."
+  ],
+  "task": "overlap-adjoint-20261205",
+  "issue": 305,
+  "scientific_input_main": "e845c9e2142ea5f679c229685ccc703efa0a819e",
+  "integration_main": "5e0e6f2e3e51f0a328380e0d702810aa45a249cb",
+  "integration_tree": "b11486fa57dcbc835d18f47bb2cf1092e81a40e6",
+  "concurrent_merged_prs_preserved": [
+    356,
+    357
+  ],
+  "artifacts": {
+    "charge_fiber_poincare_and_source_control.md": {
+      "sha256": "a8d495413df4cb4a073eba2faccdab74e1be48b060935cd3ef822864da6fe11e",
+      "git_blob": "1c65d6fd4b9f1debe02a44a50c5f0c46d3f15d84",
+      "bytes": 20093
+    },
+    "check_charge_fiber_poincare.py": {
+      "sha256": "97ac10242a1cbd9745fbca234d76df1201b107628d9f277884c7a501a1f349a9",
+      "git_blob": "6511b7188df630ce42d52384cb6627548822991a",
+      "bytes": 10264
+    },
+    "charge_fiber_poincare_and_source_review.md": {
+      "sha256": "78b778c2b5703db89173899fc9c2beb4de9c9c8f01ab802c9eb60bf4d99aace0",
+      "git_blob": "c902da908768cdf50b045dc76822805cb19ce583",
+      "bytes": 5739
+    },
+    "charge_fiber_normalized_remainders.md": {
+      "sha256": "8d211fae17e666b38080a1d7575f19c622e54a4647857daf8e8c3b04678b4589",
+      "git_blob": "33e7d12aa84ec4e5aa2bf264ba8ea5a48251487e",
+      "bytes": 10185
+    },
+    "check_charge_fiber_normalized_remainders.py": {
+      "sha256": "ef0f0f235cb83ab887771bfc07f975050a76ddf3f71c70900f59fcd47ad269ab",
+      "git_blob": "903c4aeba7c547501d4773874f21f3fe5d6dff05",
+      "bytes": 8560
+    },
+    "charge_fiber_normalized_remainders_review.md": {
+      "sha256": "1a730c69dbab4eebe7ab3b355ea60dadd08482649b19684d56e9372749dc012d",
+      "git_blob": "b6684548f3d93ef2ce5237940fb311b60c778576",
+      "bytes": 7418
+    },
+    "analytic_control_checkpoint.md": {
+      "sha256": "0d329bb35c8c44844bc7c0c62c521076400dd87cfa1c5caa7fbbd58670f9f084",
+      "git_blob": "ab9031dbc04581a1e33b7764b32ae116120ae821",
+      "bytes": 7569
+    },
+    "analytic_control_scope_review.md": {
+      "sha256": "7b0895ff636b93f180bc29ace461c78a933ab29f23358cde92ed7b034617194a",
+      "git_blob": "f10f81bfdddaef4f2d8f2a8b931377814c1a802f",
+      "bytes": 7140
+    }
+  },
+  "source_blob_verification": "Seven imported overlap source files match exact integration-main blobs.",
+  "author_and_review": {
+    "charge_fiber": {
+      "author": "/root/source_integrability",
+      "reviewer": "/root/vacuum_margin"
+    },
+    "normalized_remainders": {
+      "author": "/root",
+      "reviewer": "/root/source_integrability",
+      "independence_boundary": "Imported source-coefficient theorem separately reviewed by vacuum_margin."
+    },
+    "scope": {
+      "author": "/root",
+      "reviewer": "/root/vacuum_margin",
+      "independence_boundary": "Wilson CAR authorship disclosed; its mathematical acceptance cites overlap_audit review."
+    }
+  },
+  "root_replays": {
+    "check_charge_fiber_poincare.py": {
+      "status": "passed",
+      "arithmetic": "exact rational",
+      "conditional_influence_entries": 6,
+      "conditional_odds_checks": 24,
+      "dirichlet_identities": 4,
+      "full_contact_binomial_identities": 65,
+      "positive_poincare_ldl_pivots": 7,
+      "sector_edge_count_identities": 3,
+      "shell_and_margin_identities": 38,
+      "post_replay_changes": "Only reviewed Markdown rendering corrections; checker unchanged."
+    },
+    "check_charge_fiber_normalized_remainders.py": {
+      "status": "passed",
+      "arithmetic": "exact rational",
+      "binary_states_per_fixture": 16,
+      "fixtures": 3,
+      "all_source_subsets_per_fixture": 256,
+      "complete_source_comparisons": 768,
+      "conditional_log_odds_checks": 192,
+      "odd_source_subsets_retained": 128,
+      "kernel_and_saturated_coefficients": "retained"
+    }
+  },
+  "gate_decisions": {
+    "C14": "Open: the original residual coarse Pfaffian mean and continuous exterior comparison remain.",
+    "C18": "Open: no same-induction original vacuum-ratio bound.",
+    "B08.5": "Open: the complete renormalized local-output/source domain is not supplied."
+  },
+  "validators_executed": [
+    "python3 -I -B n1/milestones/manage.py check: passed; scores unchanged",
+    "python3 -I -B coordination/manage.py check: passed; pinned assessment intact",
+    "Research INDEX baseline reproduced byte-for-byte from exact remote paths and titles before adding this packet"
+  ]
+}

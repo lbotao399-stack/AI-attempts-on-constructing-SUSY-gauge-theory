@@ -1,0 +1,48 @@
+# Frame integration for eight extended modes at the limiting mean plaquette energy
+
+Issue #305, adjoint overlap C14. Input main `af483e688aa8d02af447e4aa864f995092bcb720`. Li Botao, operator. OpenAI Codex, derivation. Use $N=32b$, $k=3^{\lfloor j/48\rfloor}$, $b=3^j$, $\ell=b/k$, $\rho=1/k$ and the flat holonomy of the [resonant conditional integral](physical_grid_extended_resonance.md). Here use $w=3\lfloor\sqrt b/3\rfloor$ changed fine links per intermediate edge. Its divisibility by three will cancel the first variation of the gauge action.
+
+Modify the reference by multiplying each fundamental link in direction $\mu=1,2,3,4$ by the diagonal matrix with angles $\pm h(\mu-1)u(s)$, with $h=\sqrt{9/(40\beta)}$ and $s$ the sum of the site coordinates modulo three, $u(0)=1$, $u(1)=0$, $u(2)=-1$. The original thermal spin seam stays in place. Every straight product of three links has zero extra angle, so **all intermediate and terminal links** are the same as at the flat reference. Use this modulated reference when choosing the transverse neighborhood in the [original Haar disintegration](physical_grid_haar_transport.md).
+
+The uncentered conditional bound (2) and the all-mass weight estimate (4) of the [fixed-grid proof](physical_grid_extended_resonance.md) both hold on the resulting positive transverse neighborhood, uniformly as the cutoff changes. Its all-identity-frame representative has $c_r k^4\le T_b/p_0\le C_r k^4$. On the entire neighborhood, including **all** variable frames,
+$$
+ \frac{\beta E}{N^4}\longrightarrow\frac92,\qquad
+ c\beta^{-1/2}\le\|1-\operatorname{Ad}U_p\|\le C\beta^{-1/2}
+ \quad\text{on every fine plaquette}.
+ \tag{1}
+$$
+Here $E=S_W/4$ is the sum of the fundamental plaquette deficits. There are still eight spatially extended singular vectors at singular values between $c/(Nk)$ and $C/(Nk)$, with next gap at least $c/N$. The statement about (1) concerns the values of these observables; the total probability of the transverse neighborhood may depend on $N$.
+
+### The periodic reference
+
+The modulated face angle in plane $\mu\nu$ is $h(\nu-\mu)[u(s+1)-u(s)]$ up to orientation. Its absolute value lies between $h$ and $6h$. The three differences have mean square two, and $\sum_{\mu<\nu\ {\rm axis\ pairs}}(\nu-\mu)^2=20$. Taylor's formula gives $|E/V-20h^2|\le C h^4$. Changing the final $w$ links on each intermediate edge changes each affected face by at most $C/w$, and the reference neighborhood changes any face by at most $C N^{-8}$. Both errors divided by $h$ tend to zero. The same Taylor bound with the uniform face perturbation yields (1).
+
+On each charged color, Fourier-transform the side-three cells keeping the $3^4$ internal sites and four spin components. Write $p$ for the cell momentum with its flat holonomy and seam shifts included. The neutral color has the original thermal shift. In the [period-three Wilson calculation](thermal_resonance_rough_energy.md) the Bloch matrices have a common Wilson gap and bounded derivatives on the full cell momentum torus. At $p=0$ inversion and chirality force all four modes of the lowest cluster to be exact zeros for either charged color. The comparison of its four-dimensional block with the free block has norm at most $Ch|p|$ near zero after a unitary of distance at most $Ch$ from identity. All other bands have a fixed gap there, and away from zero all bands have gap bounded below independently of $N$. These cell statements precede the helical perturbation in that proof; here its amplitude is zero. They imply for every cell spinor $v(p)$,
+$$
+ |p|\|v(p)\|\le C\|D(p)v(p)\|
+$$
+on the centered cell momentum cube, with constants absorbing the fixed cell side. The nearest charged cell momenta have distance $3\rho/N$ from zero. The eight low vectors differ in subspace angle by at most $Ch$ from the two flat charged Fourier slots. Independently of proximity to a constant profile, a normalized vector in the sum of these two cell waves has fine site supremum norm at most $C/\sqrt V$ because the internal dimension is fixed. Its site first norm is therefore at least $c\sqrt V$.
+
+The terminal row operator at the modulated reference differs from the flat one in norm by at most $Ch$: the modulation cancels on all straight triples, and an innermost cell path contains at most eight fine links. The flat rows detect all eight soft vectors with a singular-value margin bounded below. This margin persists on the modulated eight-dimensional space by the angle and row bounds. The centered inverse restricted to that space has singular values between $c N/\rho$ and $C N/\rho$. Both the row restriction and its adjoint have least nonzero singular value bounded below there, so its scaled two-ended compression has rank eight and all eight positive singular values between $c/\rho$ and $C/\rho$. The rest costs at most $C$ after division by $b$. The contact-restored matrix has positive Hermitian part equal to $(1+b^{-1})1/2$. Multiplying its singular values to the one-half power therefore gives the stated $k^4$ bounds at the reference. Link perturbations of size at most $N^{-8}$ preserve these estimates by the inverse and row difference bounds.
+
+### Comparison uniform in the intermediate frames
+
+The only new issue in transporting the [conditional proof](physical_grid_extended_resonance.md) to this seed is the effect of the nonconstant microscopic links. For its sign-resolvent estimates use the four-dimensional lattice Sobolev bound on the side-three **cell** sequence with its fixed internal coordinates. In a charged color use the flat cell difference with shifted momenta, whose multiplier is bounded by $C|p|$; taking site norms removes the phases in the scalar Sobolev inequality. Taking the finite sum over internal coordinates costs a constant. For the Wilson resolvent $R(s)=(H-is)^{-1}$ the cell block commutes with scalar multiplication by $|p|$ and has norm at most $C/(1+|s|)$. Thus
+$$
+ \|R(s)v\|_4\le \frac{C}{1+|s|}
+                \big(\|Dv\|_2+N^{-1}\|v\|_2\big).
+$$
+This suffices for both the relative-operator and the trace-norm bounds of the flat proof. The multiplicative spectral estimate, eight-mode extension, actual inverse comparison, and the higher orders of the trace-log on the same complex disk follow with the same constants. For the extension assertion one uses the $c/N$ complementary gap and the modulated reference's $c\sqrt V$ site first norm.
+
+For a single fundamental link, the first derivative at the modulated reference of either the log plaquette density or the massive log Pfaffian is a Cartan covector because global Cartan conjugation fixes the field. Translations that preserve the sum of coordinates modulo three preserve each direction's force; translation of the seam is undone by a scalar spin change of frame. On a line suffix with prefixes $P_i$ at this Abelian reference, the left generator on link $i$ is $P_{i-1}^{-1}X P_{i-1}/w$, with the same $X$ for that line. Its Cartan component is constant along the line. Since $3\mid w$, its first variation tests exactly the mean of the three force classes. That mean is the derivative under a uniform Cartan displacement on **all** links of that direction, divided by $V$. For the plaquette density this derivative vanishes because all reference links commute. Every second derivative along the sparse interpolation on any affected face has modulus at most $C(1+\beta)/w^2$ in the log density, by fixed smoothness inside the collar. This gives the gauge bound in (4) of the flat proof.
+
+For the log Pfaffian, a uniform Cartan displacement is a shift of momentum in each of the two charged Bloch matrices. The force-class mean is a fixed combination of normalized grid means of
+$$
+ \operatorname{Re}\operatorname{Tr}
+ \big[D_m(p)^{-1}\partial_{p_\mu}D_m(p)\big].
+$$
+The neutral shift derivative is zero. The mass identity and cell gap give $\|D_m(p)^{-1}\|\le C/|p|$ uniformly in $m\in[0,1]$ and in each charged cell. The first two derivatives of $D_m$ are bounded. Hence the cell integrand and its first derivatives are bounded by $C/|p|$ and $C/|p|^2$. The integral of this derivative of a periodic log determinant modulus is zero; at $m=0$ a deleted ball of radius $a$ costs at most $Ca^3(1+|\log a|)$ in the boundary term. As in the flat proof, comparison with the shifted grid gives absolute force-class mean at most $C(N^{-1}+1/(\rho N^3))$. With total generator first norm at most $Ck^4$, this closes the linear term at every homogeneous mass. At nonzero transverse displacement from the modulated seed, freeze each line's generator $X$ but use the exact seed prefixes in the comparator. Actual base prefixes differ from these by at most $CwN^{-8}$; after division of the generator by $w$ the resulting individual links differ by at most $C N^{-8}$. The endpoint log Pfaffian and local gauge-weight errors from this change are bounded as in the flat proof (for the gauge weight even the direct $C(1+\beta)VN^{-8}$ bound suffices).
+
+Finally (5) of the [Haar frame moment calculation](physical_grid_extended_resonance.md) applies to any unit vector in the reference fine space. In the ball of cell momenta $|p|\le k/N$ the sum of the singular values of $b^{-1}(D^{-1}-1)$ is at most $C(k^3+\rho^{-1})$ by the cell count, with the fixed internal dimension included. Outside that ball the scaled norm is at most $C/k$. Inserting these bounds in the frame calculation and normalizing by the original conditional vacuum proves (2) of that paper on the rough neighborhood. This controls its contribution in true vacuum units for any bounded spectator via the absolute top-word majorant. The full measure outside the neighborhood is still required for C14.
+
+Signed by OpenAI Codex.

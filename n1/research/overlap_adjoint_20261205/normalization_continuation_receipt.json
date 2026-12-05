@@ -1,0 +1,149 @@
+{
+  "schema_version": 1,
+  "task_id": "overlap-adjoint-20261205",
+  "issue": 305,
+  "route": "adjoint_overlap",
+  "operator": "Li Botao",
+  "date": "2026-12-05",
+  "timezone": "Asia/Shanghai",
+  "scientific_input_main": "5d3cf602455d5b6c8211b55625a2f04f5bea3fd4",
+  "magnetic_input_main": "76eb934178340dd5dea4af99c30529472f3a2ed8",
+  "integration_base_main": "0dc1e61d49774492b7f992d01f386402136871b4",
+  "environment": {
+    "python": "3.12.16",
+    "sympy": "1.14.0"
+  },
+  "review_type": "Separately tasked internal AI analytic and scope reviews; no external human review or formal verification",
+  "root_replays": [
+    {
+      "command": "python3 -I -B n1/research/overlap_adjoint_20261205/check_mass_even_gauge_calibration.py",
+      "exit_code": 0,
+      "results": {
+        "full_matrix_algebra_controls": 12,
+        "mass_polynomial_coefficients": 21,
+        "complete_even_source_derivative_slots": 6144,
+        "complex_mass_inequalities": 12,
+        "kernel_source_derivatives_retained": 2,
+        "implicit_calibration_equalities": 7
+      }
+    },
+    {
+      "command": "python3 -I -B n1/research/overlap_adjoint_20261205/check_fixed_floor_compensation.py",
+      "exit_code": 0,
+      "results": {
+        "exact_harmonic_binomial_identities": 8,
+        "exact_all_argument_adjacent_order_polynomial_checks": 4,
+        "exact_fixed_floor_scalar_grid_checks": 168,
+        "full_twelve_coordinate_even_source_word_checks": 12288,
+        "full_twelve_coordinate_source_compensation_order_checks": 30
+      }
+    },
+    {
+      "command": "python3 -I -B n1/research/overlap_adjoint_20261205/check_adaptive_full_circle.py",
+      "exit_code": 0,
+      "results": {
+        "full_matrix_circle_charge_and_source_identities": 53,
+        "noncommuting_metric_fixture_checks": 4,
+        "singular_full_kernel_checks": 7,
+        "explicit_auxiliary_and_terminal_orientation_checks": 12,
+        "complete_physical_source_coefficients": 16384,
+        "nested_partition_scalar_checks": 16,
+        "noncommuting_transport_blocks": 564,
+        "explicit_constant_checks": 4
+      }
+    }
+  ],
+  "finite_check_scope": "Complete finite algebra fixtures, including all spin-color coordinates, source coefficients and stated orientation checks. No physical gauge integral was numerically evaluated.",
+  "scientific_reviews": [
+    {
+      "proof": "mass_even_gauge_calibration.md",
+      "review": "mass_even_gauge_calibration_review.md",
+      "author": "/root/overlap_audit",
+      "reviewer": "/root"
+    },
+    {
+      "proof": "fixed_floor_compensation_hierarchy.md",
+      "review": "fixed_floor_compensation_review.md",
+      "author": "/root/vacuum_margin",
+      "contributor": "/root: ultraviolet-window estimate",
+      "reviewer": "/root/source_integrability"
+    },
+    {
+      "proof": "adaptive_full_circle_normalization.md",
+      "review": "adaptive_full_circle_normalization_review.md",
+      "author": "/root/source_integrability",
+      "reviewer": "/root/overlap_audit",
+      "disclosed_collaboration": "Reviewer proposed inverse-source and partition cross-checks and explicit odd-cell orientation correction."
+    },
+    {
+      "proof": "fixed_floor_magnetic_obstruction.md",
+      "review": "fixed_floor_magnetic_review.md",
+      "author": "/root/vacuum_margin",
+      "reviewer": "/root/source_integrability"
+    }
+  ],
+  "canonical_validation": {
+    "milestones": 75,
+    "atomic_gates": 86,
+    "total_points": 100,
+    "route_scores": {
+      "native_original": "25",
+      "native_corners": "26",
+      "wilson_majorana": "1012/25",
+      "adjoint_overlap": "184/5"
+    },
+    "main_only_overlap": "114/5",
+    "target_minimum": "204/5",
+    "scientific_increment": "0",
+    "accounting_increment": "0",
+    "ledger_changed": false,
+    "criteria_changed": false
+  },
+  "open_obligations": [
+    "Uniform original-gauge-integrated complete physical source normalization (C14).",
+    "Every actual generated output lies in the next-step input class (C15).",
+    "Complete physical local-output mass/domain identification (B08.5).",
+    "B10's positivity endpoint remains missing; workflow ordering exception does not prove that endpoint."
+  ],
+  "validation_commands": [
+    "python3 -I -B n1/milestones/manage.py check",
+    "python3 -I -B coordination/manage.py check"
+  ],
+  "scope_file_sha256": {
+    "mass_even_gauge_calibration.md": "4e4a973e58a0ea3a7cad92ba2f0cd0ff328cbe213e610a1370537122c07fa533",
+    "check_mass_even_gauge_calibration.py": "376944fce6522d3d478b320811e32643d62dce15538927381516bc067c5c6daf",
+    "mass_even_gauge_calibration_review.md": "2b2539e5e1e47ea1ec00449e1778c9f3bcb6c3cd6b172259d63ee1b846e1d6ca",
+    "fixed_floor_compensation_hierarchy.md": "db0d11ef6884a400aa8e898d501f7d6c92ba1d8aa26c09bafd63b5bfd918fe03",
+    "check_fixed_floor_compensation.py": "46852d3e55f4204c0db484a7e9cfcb5573a02d9bba4075f1d3352c69c458cf16",
+    "fixed_floor_compensation_review.md": "5a06365c3ec0c09adf3b8659ae31faa63eec59f4acefa9ba76c759ffcc1745ed",
+    "adaptive_full_circle_normalization.md": "9fb84998bfa656a340dc848a3f40bac06cf683741a4be2926c05e20e5714ac69",
+    "check_adaptive_full_circle.py": "f74fec3ee41c59c9a096793b9189810723a89d46c8cf847c5c5f27d4cc42b7e4",
+    "adaptive_full_circle_normalization_review.md": "d3de0ad08ac95791f1fcb4430d1d6ebbe4840f76f90ffb86ca810e33a9965a8c",
+    "fixed_floor_magnetic_obstruction.md": "29b04c464c7ee77e6ed4fae7a8347b1ec43000178223af97d931df313fbf042f",
+    "fixed_floor_magnetic_review.md": "93206ac0c450cc621df5ea338202b6b5d498a16ecd242e046124616cf4fa9cb4",
+    "normalization_continuation.md": "60a3b53fa53122fab210369298bc33a4394a7a8ceacdcf291061939665c2475a",
+    "normalization_gate_audit.md": "72eb49b450277bdf131e3015c9db005ee1dfff36632c00e51f261c5a25a436e2"
+  },
+  "integration_base_tree": "944afee5ffbef4176426e0f5e92ea9b0726dfffd",
+  "gate_audit": {
+    "file": "normalization_gate_audit.md",
+    "author": "/root/vacuum_margin",
+    "independent_concurrence": "/root/overlap_audit",
+    "root_review": "/root",
+    "verdict": "No newly complete atomic gate"
+  },
+  "preserved_scoring_file_sha256": {
+    "n1/milestones/ledger.json": "25df95461ca12b990defdffb729ed20bb2b0d3f5439be3cf27ca6b18581eea21",
+    "n1/milestones/assessment.json": "5e4ace7d7febe7fca1d1fe3439818f1dab4fb79587d45c0748e802f26dc2d246",
+    "n1/milestones/catalog.md": "d04e3f034e2e1840a7d5d5a1778215a83b267b7b8853b2a7d73e87c9f79978c2",
+    "n1/milestones/workflow.md": "673b7c313d3c391025bb0fe1f06d52cde0573350ae189a2ad34295d3aa064065"
+  },
+  "index_provenance": {
+    "generator": "docs/maintenance/research_index.py",
+    "method": "Exact upstream tree paths with title metadata reconstructed from the generated index; baseline reproduction was byte-identical before adding only the new scope paths.",
+    "baseline_commit": "0dc1e61d49774492b7f992d01f386402136871b4",
+    "directories": 96,
+    "overlap_files_before": 503,
+    "overlap_files_after": 517
+  }
+}

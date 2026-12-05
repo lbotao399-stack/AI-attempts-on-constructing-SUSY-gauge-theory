@@ -1,0 +1,307 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-05",
+  "timezone": "Asia/Shanghai",
+  "human_operator": "Li Botao (李博滔)",
+  "reviewer": "ChatGPT GPT-6 Astra Pro /root/overlap_score_review",
+  "implementation_author": "ChatGPT GPT-6 Astra Pro root",
+  "review_type": "Distinct internal AI implementation and exact-output review; not scientific proof verification or external human refereeing.",
+  "decision": "accept_reviewed_implementation_and_candidate",
+  "scope_issue": 307,
+  "research_issue": 305,
+  "research_pull_request": 308,
+  "scientific_input_commit": "0c2c072c82f4277005d65c7e01bd26b176d83e1e",
+  "reviewed_files": [
+    {
+      "path": "n1/milestones/manage.py",
+      "bytes": 80134,
+      "sha256": "18a25d909b498e35c92b0268ba9006259c91636ff8733ab4851feb94327fd6b7",
+      "git_blob_sha": "13ccb40140da37646f298ef9b8ead4c9653a43ab"
+    },
+    {
+      "path": "n1/milestones/apply_overlap_route_revision.py",
+      "bytes": 15984,
+      "sha256": "abebdf18c4c010c4800150832ad368b49b557c1181731fee04b4b625b5dfe952",
+      "git_blob_sha": "6285636981f4c61cac89c077771190d87edf8ec4"
+    },
+    {
+      "path": "coordination/manage.py",
+      "bytes": 46935,
+      "sha256": "5950c5ef9eeeadd50abd2743659b69b738be41b50a5a8a2898a0add96ae9756e",
+      "git_blob_sha": "c3c1c716904ddf7f5b61778e86f66a41fc2bcf08"
+    },
+    {
+      "path": "n1/milestones/test_overlap_route_scoring.py",
+      "bytes": 21690,
+      "sha256": "c71783c3bd014191ceb7c189a48c7076b0d149770c68b8e0f2643ab15b1f2563",
+      "git_blob_sha": "cbcfd94cc0edc900b95976fd47c552566b68cb87"
+    },
+    {
+      "path": "n1/milestones/ledger.json",
+      "bytes": 2025054,
+      "sha256": "8d29f3c7f1f7c9c3f561c47cb7df4acc98f95901adca3c47a57c6e34fe311269",
+      "git_blob_sha": "719b3add1489124c088bd8f7e2004ac6d90e195c"
+    },
+    {
+      "path": "n1/milestones/assessment.json",
+      "bytes": 24677,
+      "sha256": "4cc8d5af274251e637744a11e34a831d88fb07877191da941250d62d60b8b716",
+      "git_blob_sha": "ab6d908bc27981066cf222c1040933884dfc0e0e"
+    },
+    {
+      "path": "n1/milestones/overlap_route_1_6.md",
+      "bytes": 7421,
+      "sha256": "2a9b80ae2604792e945a18b19a25588776f211a84901f13ed5ef027bba83d17b",
+      "git_blob_sha": "888b3af533fa35bf75b010d9665ef2ad27daad0a"
+    },
+    {
+      "path": "n1/milestones/workflow.md",
+      "bytes": 18969,
+      "sha256": "673b7c313d3c391025bb0fe1f06d52cde0573350ae189a2ad34295d3aa064065",
+      "git_blob_sha": "fbb6b553a866bbdfa7a29804db0f3b32461416b7"
+    },
+    {
+      "path": "n1/milestones/revisions.md",
+      "bytes": 27296,
+      "sha256": "abb932ccc9f027fcb0eecd84a77855093bab9a01c08178aca834301972069234",
+      "git_blob_sha": "be1322eea5f66c8547f1754329128048edd03557"
+    }
+  ],
+  "review_document": {
+    "path": "n1/research/overlap_adjoint_20261205/overlap_scoring_implementation_review.md",
+    "bytes": 9288,
+    "sha256": "46606402ce0d5775a786fc9dfb738a11af00649ce5805adc31a97545f7a52a53",
+    "git_blob_sha": "55e751ae559c355d09fd2b42fb5b055b6801c855"
+  },
+  "published_evidence_retrieved_and_matched": [
+    {
+      "commit": "d712caa70bd46cc6ddf427afa395af3f0edb82f0",
+      "path": "n1/research/overlap_adjoint_20261205/overlap_baseline_review.md",
+      "remote_git_blob_sha": "c5f665f32e4f47686fbbd2cf44f560d81ef6f66a",
+      "local_git_blob_matches": true
+    },
+    {
+      "commit": "292c6fc89a707bb38a19bf7f69b0deb72c1dbdf9",
+      "path": "n1/research/overlap_adjoint_20261205/density_continuation_mass_endpoint.md",
+      "remote_git_blob_sha": "8a421d4c3b8f375453c4ff45342c33c6b5f071fd",
+      "local_git_blob_matches": true
+    },
+    {
+      "commit": "292c6fc89a707bb38a19bf7f69b0deb72c1dbdf9",
+      "path": "n1/research/overlap_adjoint_20261205/density_continuation_mass_endpoint_review.md",
+      "remote_git_blob_sha": "a537f32fc0bd3145983cbfcb47e525216ef83c24",
+      "local_git_blob_matches": true
+    }
+  ],
+  "frozen_input": {
+    "ledger": {
+      "path": "n1/milestones/history/map_1_5_0/ledger.json",
+      "bytes": 1794937,
+      "sha256": "3f0e718b6c4952872e644d3fedf5c32d33482ec7ce6a31dec45548d2ddaecad4",
+      "git_blob_sha": "054ebaff99a26dfeb422657887209afeaa043915"
+    },
+    "assessment": {
+      "path": "n1/milestones/history/map_1_5_0/assessment.json",
+      "bytes": 21084,
+      "sha256": "8a8a3f2672dc727bda70412fe01a98e38be4e305dd755c43780cecd7716cf642",
+      "git_blob_sha": "e253fdda1645619f74d8a6841bd0f99ff0d7bf1a"
+    },
+    "full_subtree_to_reuse": "6cc4d2261c529f61fc26ea8fb279b1975c920817",
+    "local_scope": "Necessary core files only; all five generated products replayed with both frozen and current managers. Complete remote subtree reuse remains an integration identity check.",
+    "generated_files_byte_identical_under_both_managers": [
+      {
+        "path": "n1/milestones/history/map_1_5_0/README.md",
+        "bytes": 53333,
+        "sha256": "b2cc0de1125c9a727280e25a192b3f10d74084592b4b86d33583e8ef21e6aa6a",
+        "git_blob_sha": "82a199f83a10c6f6e8bc35990dff1c9ebcccdee1"
+      },
+      {
+        "path": "n1/milestones/history/map_1_5_0/catalog.md",
+        "bytes": 1137929,
+        "sha256": "8079ea19d22424f97172cfa6bf548c0f0e5f2e669154b5992285713d78718a69",
+        "git_blob_sha": "4f9b1d5eae96674ed677d5a1d0f54e9fd591e922"
+      },
+      {
+        "path": "n1/milestones/history/map_1_5_0/assessment.json",
+        "bytes": 21084,
+        "sha256": "8a8a3f2672dc727bda70412fe01a98e38be4e305dd755c43780cecd7716cf642",
+        "git_blob_sha": "e253fdda1645619f74d8a6841bd0f99ff0d7bf1a"
+      },
+      {
+        "path": "n1/milestones/history/map_1_5_0/obstructions.md",
+        "bytes": 43674,
+        "sha256": "a7642c0968860bdae97099cbf697e9c44e0ca7486a31ee5de0695bf3540dc710",
+        "git_blob_sha": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab"
+      },
+      {
+        "path": "n1/milestones/history/map_1_5_0/B08_refinement_1_5.md",
+        "bytes": 15412,
+        "sha256": "74a91168c9f302499c39997f39535c01d6f73a927b9d70b417b5dff03d6b07c4",
+        "git_blob_sha": "dd9ae6c37cccec8f6570b3adf6d41a6132a37e27"
+      }
+    ]
+  },
+  "exact_accounting": {
+    "milestones": 75,
+    "atomic_gates": 86,
+    "total_points": 100,
+    "category_budgets": {
+      "A": 10,
+      "B": 10,
+      "C": 25,
+      "D": 20,
+      "E": 20,
+      "F": 15
+    },
+    "previously_unassessed_routes": [
+      "adjoint_overlap"
+    ],
+    "old_historical_route_domain": [
+      "native_original",
+      "native_corners",
+      "wilson_majorana"
+    ],
+    "overlap_baseline_atoms": [
+      "A01",
+      "A02",
+      "A03",
+      "A04",
+      "A05",
+      "A06",
+      "A07",
+      "A08",
+      "B01"
+    ],
+    "overlap_baseline_rational": {
+      "numerator": 10,
+      "denominator": 1
+    },
+    "registration_new_mathematical_increment_rational": {
+      "numerator": 0,
+      "denominator": 1
+    },
+    "new_proof_atoms": [
+      "adjoint_overlap:C08"
+    ],
+    "new_proof_increment_rational": {
+      "numerator": 1,
+      "denominator": 1
+    },
+    "route_scores_rational": {
+      "native_original": {
+        "numerator": 25,
+        "denominator": 1
+      },
+      "native_corners": {
+        "numerator": 26,
+        "denominator": 1
+      },
+      "wilson_majorana": {
+        "numerator": 1012,
+        "denominator": 25
+      },
+      "adjoint_overlap": {
+        "numerator": 11,
+        "denominator": 1
+      }
+    },
+    "headline_score_rational": {
+      "numerator": 1012,
+      "denominator": 25
+    },
+    "target_51_established": false,
+    "reviewed_candidate_review_status": "pending",
+    "reviewed_candidate_assessment_state": "proposed"
+  },
+  "preservation_results": {
+    "every_old_node_payload_restored_exactly_after_removing_only_new_route_and_appended_evidence": true,
+    "unchanged_old_route_states_acceptances_closures_and_evidence": true,
+    "unchanged_criteria_weights_dependencies_refinement_tree_and_conjunctions": true,
+    "unchanged_category_budgets_completion_target_and_obstruction_register": true,
+    "unchanged_old_evidence_availability_and_history_prefix": true,
+    "unchanged_old_revision_history_with_previous_current_revision_appended": true,
+    "frozen_baseline_source_pins_read_from_frozen_review_not_live_files": true,
+    "current_builder_reproduction_and_baseline_without_C08": true,
+    "assessment_rendering_do_not_mutate_input_history": true,
+    "four_route_readme_and_catalog_rendering": true,
+    "coordinator_four_route_rendering_with_three_route_historical_domain": true
+  },
+  "validation": [
+    {
+      "command": "python3 -I -B n1/milestones/test_overlap_route_scoring.py",
+      "exit_code": 0,
+      "tests_run": 20,
+      "tests_passed": 20,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "test_names": [
+        "test_01_exact_published_input_bytes",
+        "test_02_both_managers_validate_and_reproduce_all_legacy_products",
+        "test_03_exact_counts_budgets_and_four_route_scores",
+        "test_04_complete_old_node_payloads_and_acceptance_tree_are_preserved",
+        "test_05_old_evidence_and_all_history_are_preserved",
+        "test_06_baseline_ten_and_only_new_C08_one_have_separate_accounting",
+        "test_07_prior_overlap_is_unassessed_without_fabricated_zero",
+        "test_08_frozen_baseline_source_blobs_are_not_replaced_by_live_bytes",
+        "test_09_builder_reproduces_current_and_baseline_without_writing",
+        "test_10_assessment_and_rendering_leave_history_unchanged",
+        "test_11_four_route_tables_and_separate_maximum_headline",
+        "test_12_coordination_accepts_complete_four_route_fixture",
+        "test_13_changed_criteria_weights_and_refinement_are_rejected",
+        "test_14_history_mutation_and_fabricated_previous_score_are_rejected",
+        "test_15_missing_distinct_review_or_hypotheses_rejects_overlap_credit",
+        "test_16_duplicate_commit_duplicate_atom_and_old_credit_replay_rejected",
+        "test_17_unlogged_completion_wrong_delta_or_accounting_award_rejected",
+        "test_18_coordination_rejects_previous_zero_replays_and_union_headline",
+        "test_19_binary_floats_and_nonterminating_credits_are_not_score_tokens",
+        "test_20_coordination_renders_four_routes_with_three_route_history"
+      ]
+    },
+    {
+      "command": "python3 -I -B n1/milestones/manage.py check",
+      "exit_code": 0,
+      "valid": true,
+      "assessment_state": "proposed",
+      "route_scores_rational": {
+        "native_original": {
+          "numerator": 25,
+          "denominator": 1
+        },
+        "native_corners": {
+          "numerator": 26,
+          "denominator": 1
+        },
+        "wilson_majorana": {
+          "numerator": 1012,
+          "denominator": 25
+        },
+        "adjoint_overlap": {
+          "numerator": 11,
+          "denominator": 1
+        }
+      }
+    }
+  ],
+  "coordinator_validation_scope": "Actual generated assessment plus adapted in-memory registry copy; both validate() and render() executed. The published registry and copied assessment pins are not claimed refreshed by this review.",
+  "corrected_during_review": [
+    "Coordinator previous-score key domain and its iteration now retain the original three routes.",
+    "Frozen acceptance preservation includes credit_refinement_conjunction.",
+    "Headline metadata no longer fixes the route count at three.",
+    "Baseline source registration uses exact Git blobs from the frozen review JSON; later live README changes cannot overwrite historical proof pins.",
+    "Final publication review reproduced coordinator render() KeyError for adjoint_overlap after successful validation. Historical score rendering now filters each record's own keys, accounting uses the declared accounting-only increment, and a twentieth regression exercises actual rendering and previously-unassessed labeling."
+  ],
+  "publication_transition_accepted": [
+    "Publish this review at an actual immutable commit, bind that real source and mark registration accepted.",
+    "Regenerate reviewed assessment with unchanged scientific statuses, criteria, weights, route scores and old history.",
+    "Rerun the same bounded independent tests and manager check on final bound bytes.",
+    "Reuse the exact complete old milestone Git tree at history/map_1_5_0.",
+    "After a real scoring commit exists, pin coordination to its actual assessment blob and run coordination render/check."
+  ],
+  "excluded_claims": [
+    "No new mathematical points from implementation or tests.",
+    "No target51, interacting critical tuning, joint positivity, continuum, renormalized SUSY or supercharge completion.",
+    "No replay of all historical scientific test suites or a formal proof build."
+  ],
+  "review_continuation": "The initial19-test implementation review is superseded for final coordinator rendering by this20-test review; candidate scientific ledger and assessment hashes remain identical."
+}

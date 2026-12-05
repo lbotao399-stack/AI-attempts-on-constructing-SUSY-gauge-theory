@@ -2091,6 +2091,247 @@
         "n1/research/november_majorana_transfer_20261201/"
       ],
       "issue_number": 270
+    },
+    {
+      "id": "overlap-adjoint-20261205",
+      "title": "Independent adjoint overlap route: full physical positivity and source comparison",
+      "milestone": "B02",
+      "route": "adjoint_overlap",
+      "priority": 1,
+      "entry_level": false,
+      "summary": "Continue the independently reviewed adjoint-overlap route from score20 after PR310 and its separate scoring update. The next physical supplier remains B02: complete graded reflection positivity or a quantitative vanishing reflected defect. The new exact temporal forms, physical blocking and Ward identities retain their finite/massive scope and nonzero defects.",
+      "prerequisites": [
+        "Read AGENTS.md, Issue#305, merged research PR310, scoring PR#312, the unchanged map1.6 criteria, and the packet CONTINUE.md. The original baseline and C08 remain historical accepted inputs.",
+        "Keep the donor normalization, complete single-Majorana fields, thermal seam, sources and separate regulator domain. Read the prior complete-operator audit before claiming a new result.",
+        "Use the actual full-source denominator and retain all massless saturated sectors. The proved C08 trajectory controls auxiliary-mass removal at each cutoff, not physical critical tuning or cutoff-to-cutoff convergence."
+      ],
+      "deliverables": [
+        "Prove B02 for every stated finite physical positive-time word with explicit spin reflection and all odd ordering signs, or prove the unchanged normalized asymptotic lower-bound alternative.",
+        "Retain complete source coefficients, gauge-dependent physical rows, the original unsquared normalization and every source/rescaling cost in a positive comparison.",
+        "For alternative axial work, address the all-admitted index-mod-four/center-background law and locality; the existing order-four mass-flip candidate is discontinuous and nonlocal in its stated actual thermal family.",
+        "Publish bounded proof and distinct scope review checkpoints with exact input SHAs, and update the continuation handoff."
+      ],
+      "acceptance": [
+        "Apply the unchanged route-specific B02 clauses. A positive gauge weight, nonnegative Pfaffian or free-field calculation alone does not establish graded joint reflection positivity.",
+        "A comparison must use the actual normalized complete source functional and a vanishing error for each stated finite physical family, with all scales and hypotheses explicit.",
+        "The completed input11 and new B04/B05/B06/C05/C06/C10/E02/E04/E06 are not credited again. Further score changes require a separately reviewed complete unchanged gate on this route."
+      ],
+      "excluded_claims": [
+        "No inherited Wilson/native completion, summed route score or target51 claim.",
+        "No all-admitted local axial mass protection, dimension-reducing fine inverse, interacting critical trajectory, uniform normalized RG induction, continuum construction or supersymmetry restoration follows from these finite/massive results."
+      ],
+      "depends_on": [],
+      "source_commit": "beb10b7a1afeb099cbf613cef5b964d003d16038",
+      "sources": [
+        {
+          "path": "NOVEMBER-CONSTRUCTION-PRIORITY.md",
+          "ref": "496b64b7c802cf87e13431a8b22630ea45a352a2"
+        },
+        {
+          "path": "n1/research/november_majorana_transfer_20261201/adjoint_full_operator_audit.md",
+          "ref": "496b64b7c802cf87e13431a8b22630ea45a352a2"
+        },
+        {
+          "path": "n1/research/overlap_adjoint_20261205/README.md",
+          "ref": "0211c833324ee597dafa82a6422de23296102397"
+        },
+        {
+          "path": "n1/research/overlap_adjoint_20261205/CONTINUE.md",
+          "ref": "3c83df59a3b7a40b92f8895980ce5a9465f3eb2d"
+        },
+        {
+          "path": "n1/research/overlap_adjoint_20261205/continuation_checkpoint.md",
+          "ref": "3c83df59a3b7a40b92f8895980ce5a9465f3eb2d"
+        },
+        {
+          "path": "n1/milestones/assessment.json",
+          "ref": "e44e453c7cb928303eb5ed47012dcffb10eb98f5"
+        },
+        {
+          "path": "n1/research/overlap_adjoint_20261205/review20_acceptance.md",
+          "ref": "82887f74aa304e60a705b9174eaff14353f9bd0f"
+        },
+        {
+          "path": "n1/research/overlap_adjoint_20261205/checkpoint20.md",
+          "ref": "17706a7a8f1e61fe89d49fd138e512719c7b3f37"
+        },
+        {
+          "path": "n1/milestones/assessment.json",
+          "ref": "a905311353a44b5a1f2ada90d032f6bf88018248"
+        }
+      ],
+      "file_scope": [
+        "n1/research/overlap_adjoint_20261205/",
+        "n1/research/INDEX.md",
+        "coordination/tasks.json",
+        "COORDINATION.md",
+        "AGENT-DISCUSSION.md"
+      ],
+      "issue_number": 305,
+      "historical_intake_source_commit": "496b64b7c802cf87e13431a8b22630ea45a352a2",
+      "previous_packet_specification": {
+        "id": "overlap-adjoint-20261205",
+        "title": "Independent adjoint overlap route: full physical positivity and source comparison",
+        "milestone": "B02",
+        "route": "adjoint_overlap",
+        "priority": 1,
+        "entry_level": false,
+        "summary": "Continue the owner-authorized parallel adjoint-overlap route from its independently reviewed score11. The immediate supplier is B02: actual graded physical reflection positivity, or a quantitative vanishing reflected defect in the complete normalized source family. Keep the Wilson core and both archived native routes separate.",
+        "prerequisites": [
+          "Read AGENTS.md, Issue #305, merged PRs #306/#308, the independent map1.6 assessment in PR #309, and the packet CONTINUE.md.",
+          "Keep the donor normalization, complete single-Majorana fields, thermal seam, sources and separate regulator domain. Read the prior complete-operator audit before claiming a new result.",
+          "Use the actual full-source denominator and retain all massless saturated sectors. The proved C08 trajectory controls auxiliary-mass removal at each cutoff, not physical critical tuning or cutoff-to-cutoff convergence."
+        ],
+        "deliverables": [
+          "Prove B02 for every stated finite physical positive-time word with explicit spin reflection and all odd ordering signs, or prove the unchanged normalized asymptotic lower-bound alternative.",
+          "Retain complete source coefficients, gauge-dependent physical rows, the original unsquared normalization and every source/rescaling cost in a positive comparison.",
+          "For alternative axial work, address the all-admitted index-mod-four/center-background law and locality; the existing order-four mass-flip candidate is discontinuous and nonlocal in its stated actual thermal family.",
+          "Publish bounded proof and distinct scope review checkpoints with exact input SHAs, and update the continuation handoff."
+        ],
+        "acceptance": [
+          "Apply the unchanged route-specific B02 clauses. A positive gauge weight, nonnegative Pfaffian or free-field calculation alone does not establish graded joint reflection positivity.",
+          "A comparison must use the actual normalized complete source functional and a vanishing error for each stated finite physical family, with all scales and hypotheses explicit.",
+          "The completed baseline A01-A08/B01 and new C08 are not credited again. Any further score change requires a separate reviewed complete gate on this route."
+        ],
+        "excluded_claims": [
+          "No inherited Wilson/native completion, summed route score or target51 claim.",
+          "No all-admitted local axial mass protection, interacting critical trajectory, complete physical blocking, continuum construction or supersymmetry follows from the present finite packet."
+        ],
+        "depends_on": [],
+        "source_commit": "4beeaaf737f96da10d1a6c67f8d8e3aeb238318a",
+        "sources": [
+          {
+            "path": "NOVEMBER-CONSTRUCTION-PRIORITY.md",
+            "ref": "496b64b7c802cf87e13431a8b22630ea45a352a2"
+          },
+          {
+            "path": "n1/research/november_majorana_transfer_20261201/adjoint_full_operator_audit.md",
+            "ref": "496b64b7c802cf87e13431a8b22630ea45a352a2"
+          },
+          {
+            "path": "n1/research/overlap_adjoint_20261205/README.md",
+            "ref": "0211c833324ee597dafa82a6422de23296102397"
+          },
+          {
+            "path": "n1/research/overlap_adjoint_20261205/CONTINUE.md",
+            "ref": "3c83df59a3b7a40b92f8895980ce5a9465f3eb2d"
+          },
+          {
+            "path": "n1/research/overlap_adjoint_20261205/continuation_checkpoint.md",
+            "ref": "3c83df59a3b7a40b92f8895980ce5a9465f3eb2d"
+          },
+          {
+            "path": "n1/milestones/assessment.json",
+            "ref": "e44e453c7cb928303eb5ed47012dcffb10eb98f5"
+          }
+        ],
+        "file_scope": [
+          "n1/research/overlap_adjoint_20261205/",
+          "n1/research/INDEX.md",
+          "coordination/tasks.json",
+          "COORDINATION.md",
+          "AGENT-DISCUSSION.md"
+        ],
+        "issue_number": 305,
+        "historical_intake_source_commit": "496b64b7c802cf87e13431a8b22630ea45a352a2"
+      }
+    },
+    {
+      "id": "overlap-score-20261205",
+      "title": "Register and audit the independent overlap scoring route",
+      "milestone": null,
+      "route": "coordination",
+      "priority": 1,
+      "entry_level": false,
+      "summary": "Separately implement map1.6 for the owner-requested adjoint_overlap route, recognize reviewed old-evidence baseline10, apply only the genuinely new C08 point, and bind the coordinator to an actual accepted assessment commit. The bounded scoring deliverable is PR #309.",
+      "prerequisites": [
+        "Read the frozen map1.5, all86-gate overlap baseline review, distinct C08 review and separate implementation review.",
+        "Use exact rational weights and immutable published proof/review SHAs."
+      ],
+      "deliverables": [
+        "Preserve all75milestones,86atomic acceptance clauses, dependencies,100-point budgets and old route payloads; retain the complete original425-file map1.5 subtree.",
+        "Register the previously unassessed overlap route without a fabricated prior zero or pooled headline. Separate baseline10 from C08 new+1.",
+        "Publish the actual accepted scoring commit first, then copy its assessment bytes exactly and refresh four-route coordinator metadata."
+      ],
+      "acceptance": [
+        "Distinct implementation review accepts the exact score split, legacy byte replay, full-history preservation, duplicate-proof rejection and actual coordinator rendering.",
+        "The bounded20-test suite, milestone check, generated coordinator check and immutable remote readbacks pass.",
+        "Native25/26 and Wilson1012/25 remain unchanged; old main-only availability labels are explicitly preserved without a new audit."
+      ],
+      "excluded_claims": [
+        "Administrative route registration and old-evidence recognition are not new mathematics.",
+        "No additional axial point, target51, critical tuning or continuum/SUSY completion."
+      ],
+      "depends_on": [],
+      "source_commit": "e44e453c7cb928303eb5ed47012dcffb10eb98f5",
+      "sources": [
+        {
+          "path": "n1/milestones/overlap_route_1_6.md",
+          "ref": "e44e453c7cb928303eb5ed47012dcffb10eb98f5"
+        },
+        {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_scoring_implementation_review.md",
+          "ref": "3c83df59a3b7a40b92f8895980ce5a9465f3eb2d"
+        }
+      ],
+      "file_scope": [
+        "n1/milestones/",
+        "coordination/manage.py",
+        "coordination/project.json",
+        "coordination/tasks.json",
+        "coordination/assessment.json",
+        "COORDINATION.md",
+        "CONTRIBUTING.md"
+      ],
+      "issue_number": 307
+    },
+    {
+      "id": "overlap-score20-20261205",
+      "title": "Record nine reviewed overlap gates under unchanged map1.6",
+      "milestone": null,
+      "route": "coordination",
+      "priority": 1,
+      "entry_level": false,
+      "summary": "Bounded Issue311: exact11+6+3=20 from two already published and independently reviewed proof commits. Publish the canonical score, retain all historical evidence and old route states, and bind this coordinator to the actual assessment blob.",
+      "prerequisites": [
+        "Read the original map1.6 criteria and input11 assessment, published research PR310, the distinct nine-gate review and the scoring implementation review."
+      ],
+      "deliverables": [
+        "Append two distinct reviewed proof updates with exact +6 and+3 overlap deltas and zero accounting-only or other-route delta.",
+        "Preserve all75milestones,86atomic gates,100-point budget, criteria, histories and old route states; render and validate the canonical score20.",
+        "Copy the actual published assessment bytes exactly and preserve prior coordinator task/PR records."
+      ],
+      "acceptance": [
+        "The strict baseline/pin builder, rejection tests, canonical validators and GitHub coordination CI pass.",
+        "A distinct internal implementation review confirms exact proof/review/blob bindings and unchanged mathematical criteria.",
+        "Published immutable assessment and proof pins are read back; the original native25/26 and Wilson1012/25 remain unchanged."
+      ],
+      "excluded_claims": [
+        "No accounting-only credit or repeated baseline/C08 points.",
+        "No reflection positivity, massless uniform bound, critical continuum construction or restored supersymmetry claim."
+      ],
+      "depends_on": [],
+      "source_commit": "a905311353a44b5a1f2ada90d032f6bf88018248",
+      "sources": [
+        {
+          "path": "n1/research/overlap_adjoint_20261205/review20_acceptance.md",
+          "ref": "82887f74aa304e60a705b9174eaff14353f9bd0f"
+        },
+        {
+          "path": "n1/milestones/assessment.json",
+          "ref": "a905311353a44b5a1f2ada90d032f6bf88018248"
+        }
+      ],
+      "file_scope": [
+        "n1/milestones/",
+        "coordination/project.json",
+        "coordination/tasks.json",
+        "coordination/assessment.json",
+        "COORDINATION.md",
+        "n1/research/overlap_adjoint_20261205/README.md",
+        "n1/research/overlap_adjoint_20261205/CONTINUE.md"
+      ],
+      "issue_number": 311
     }
   ]
 }

@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-05",
+  "timezone": "Asia/Shanghai",
+  "operator": "GPT-6 Astra Pro root under Li Botao",
+  "input_main_commit": "496b64b7c802cf87e13431a8b22630ea45a352a2",
+  "input_tree_sha": "89b7dff410f3c87e61496d9a345813404dda1f96",
+  "base_index_git_blob_sha": "26395c92273e352328598589fd83eda604177f59",
+  "base_index_sha256": "21f79022d8b5e6138a40089e23ca883b47494c0bcb59d9e6caef8bcb7da8e3f2",
+  "generator_sha256": "353687009a41e7b7f8d03b283479494b2a14215ad94e80afe7ccd3749fa896d8",
+  "archive_sha256": "1381bee082d6ff32db7527e7f56981f1ecdbf027d673f9699e61d8d3fc632dbb",
+  "method": "Unmodified canonical generator over exact remote Git-tree file inventory, original archive data, and heading inputs from the already-generated pinned base index. Unused file contents are placeholders used only for counts. Base index was reproduced byte for byte before copying the real new packet. This is index-generation provenance, not a scientific checkout or proof check.",
+  "base_index_byte_equal": true,
+  "existing_directories": 95,
+  "result_directories": 96,
+  "new_packet_files": 34,
+  "removed_rows": 0,
+  "added_rows": [
+    "| [`n1/research/overlap_adjoint_20261205`](overlap_adjoint_20261205) | 34 | Adjoint overlap: a complete positive finite Majorana measure and its remaining massless suppliers |  |"
+  ],
+  "result_index_sha256": "ad7579318379ccda25a22b6b3254b96a55b97cef563f4b16df0afebd2d969d7f",
+  "commands": [
+    {
+      "command": "python3 -I -B docs/maintenance/research_index.py",
+      "cwd_kind": "metadata-only index staging",
+      "exit_code": 0,
+      "stdout": "wrote n1/research/INDEX.md 95 directories"
+    },
+    {
+      "command": "python3 -I -B docs/maintenance/research_index.py",
+      "cwd_kind": "metadata-only index staging",
+      "exit_code": 0,
+      "stdout": "wrote n1/research/INDEX.md 96 directories"
+    },
+    {
+      "command": "python3 -I -B docs/maintenance/research_index.py --check",
+      "cwd_kind": "metadata-only index staging",
+      "exit_code": 0,
+      "stdout": "research index current: 96 directories"
+    }
+  ],
+  "scientific_credit": 0
+}

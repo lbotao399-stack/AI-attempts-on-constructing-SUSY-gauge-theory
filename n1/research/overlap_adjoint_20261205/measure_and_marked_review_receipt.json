@@ -1,0 +1,41 @@
+{
+  "reviewer": "GPT-6 Astra Pro /root/overlap_verifier",
+  "human_operator": "Li Botao",
+  "date": "2026-12-05",
+  "timezone": "Asia/Shanghai",
+  "review_type": "Distinct internal AI analytic review; not external human refereeing or formal verification",
+  "scope_decision": "Accept named analytic files at their stated finite-regulator and complete-operator scope; no score award",
+  "input_main_commit": "496b64b7c802cf87e13431a8b22630ea45a352a2",
+  "reviewed_files": {
+    "measure_and_chiral.md": "9055d2f9277aab8a17c63934c7b89ebc5bead1fa73cfb06267add305f9326ca0",
+    "marked_locality.md": "e1f1de028bf3d6fcca5bed50c6770c415c8480fa0991ea67d3be9e79e71e05bc"
+  },
+  "review_text_sha256": "2dd0140df1aaa5959ef4098481a0c07a4f7f92c0c31decc32fc259b4c8100ed9",
+  "supporting_checker_sha256": "1103aa31ae886164280ab30b179e12f8f30d126196d98dcd5ca526adff94966a",
+  "supporting_receipt_sha256": "71d8248ac54174d7d691b961fe176adc65d87c2645e0ba84afdd5b08c859505b",
+  "checker_command": "python3 -I -B n1/research/overlap_adjoint_20261205/verify_overlap.py --output n1/research/overlap_adjoint_20261205/verification_receipt.json",
+  "checker_result": {
+    "symbolic_identities": 59,
+    "floating_Pfaffian_algorithm_cross_checks": 1,
+    "actual_192_mode_backgrounds": 3,
+    "full_bordered_dimension": 200,
+    "status": "passed"
+  },
+  "authorship_exclusion": "Reviewer authored verify_overlap.py and flat_holonomy.md; this does not serve as a distinct review of those files.",
+  "corrections_confirmed": [
+    "Explicit complete finite gauge congruence",
+    "Ordered massive axial breaking matrix",
+    "Arbitrary invariant derivatives handled by ordered exponentials and true direction norms",
+    "Link perturbation bound distinguished from full link norm"
+  ],
+  "not_certified": [
+    "Joint reflection positivity",
+    "Uniform normalized massless sources",
+    "All-sector index in 4Z",
+    "Interacting RG trajectory",
+    "Continuum existence",
+    "Supersymmetry restoration",
+    "Milestone scoring",
+    "Lean build"
+  ]
+}

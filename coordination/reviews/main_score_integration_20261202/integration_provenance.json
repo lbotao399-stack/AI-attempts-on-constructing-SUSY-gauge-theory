@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "purpose": "Bounded integration provenance, not a new scientific proof or point award.",
+  "human_operator": "Li Botao",
+  "author": "OpenAI ChatGPT, GPT-6 Astra Pro, /root/integration_builder",
+  "client_date": "2026-12-02",
+  "timezone": "America/Los_Angeles",
+  "main_input_commit": "3e6e980e15db69fdbd3c2ebe2d620229217efa3a",
+  "reviewed_input_commit": "62730ff0206b84aa915a358827b7b88c0dc86755",
+  "reviewed_assessment_commit": "6628e24b45b30b59b79c3093d7aa6bb2efc15138",
+  "reviewed_milestone_tree": "6cc4d2261c529f61fc26ea8fb279b1975c920817",
+  "milestone_files_copied_exactly": 425,
+  "canonical_assessment": {
+    "bytes": 21084,
+    "sha256": "8a8a3f2672dc727bda70412fe01a98e38be4e305dd755c43780cecd7716cf642",
+    "git_blob_sha": "e253fdda1645619f74d8a6841bd0f99ff0d7bf1a"
+  },
+  "canonical_ledger": {
+    "bytes": 1794937,
+    "sha256": "3f0e718b6c4952872e644d3fedf5c32d33482ec7ce6a31dec45548d2ddaecad4",
+    "git_blob_sha": "054ebaff99a26dfeb422657887209afeaa043915"
+  },
+  "coordination_assessment": {
+    "bytes": 21084,
+    "sha256": "8a8a3f2672dc727bda70412fe01a98e38be4e305dd755c43780cecd7716cf642",
+    "git_blob_sha": "e253fdda1645619f74d8a6841bd0f99ff0d7bf1a"
+  },
+  "protected_main_files": {
+    "AGENTS.md": {
+      "bytes": 5704,
+      "sha256": "53f610b0a7bb72a425e32f600f630fd167dceeede9222bc4c14bf40f6a9ecc68",
+      "git_blob_sha": "c213b7184d68cad5eeba65358e50b3eeffebd4c9"
+    },
+    "CONTRIBUTING.md": {
+      "bytes": 8597,
+      "sha256": "b3cd92929bb2d24d283c59eb71f2361af80d69e65a714b1aa255ff2ee6fa1f17",
+      "git_blob_sha": "102277df991646e9e8250bd7e91bef2d744495a8"
+    },
+    "NOVEMBER-CONSTRUCTION-PRIORITY.md": {
+      "bytes": 6805,
+      "sha256": "af9953cf47967e7fd8dec0ca548a4ee231a54fd870cda89c6a512937acb2d4bc",
+      "git_blob_sha": "2291965f892ce36cbf42b84f2bae7d3afae8bd76"
+    },
+    "AGENT_BRIEFING.md": {
+      "bytes": 54562,
+      "sha256": "542a70688f4a25ef61f52969832c10f5f28ee1337fcc3d5c576821024ab494cb",
+      "git_blob_sha": "b0d62613960e8f1c07233471a807c6fc26029612"
+    },
+    "n1/AGENTS.md": {
+      "bytes": 2605,
+      "sha256": "70861fffc481c9ec5d34b57e9c88fc104ea01758cc621043b66a16cb5b3151ba",
+      "git_blob_sha": "5efce59c0aca3b59c59d8708c23d299310c2145a"
+    },
+    "coordination/tasks.json": {
+      "bytes": 129004,
+      "sha256": "02606f159eb6948432588d7fa9925381b0d77701810e21431380ea60ac2ce425",
+      "git_blob_sha": "f1e6f76afe069b4ea84b67c7a26477c0a729aefc"
+    },
+    "n1/research/INDEX.md": {
+      "bytes": 15393,
+      "sha256": "21f79022d8b5e6138a40089e23ca883b47494c0bcb59d9e6caef8bcb7da8e3f2",
+      "git_blob_sha": "26395c92273e352328598589fd83eda604177f59"
+    }
+  },
+  "score": {
+    "numerator": 1012,
+    "denominator": 25
+  },
+  "historical_display_change": {
+    "accounting": {
+      "numerator": 11,
+      "denominator": 50
+    },
+    "previously_accepted_mathematics": {
+      "numerator": 13,
+      "denominator": 50
+    }
+  },
+  "new_scientific_points_this_integration": 0,
+  "new_scoring_awards_this_integration": 0,
+  "review_status": "Candidate awaiting distinct integration review.",
+  "intentional_additional_integration_changes": [
+    "README.md: reviewed map/score, remaining budget and explicit historical decomposition only.",
+    ".github/workflows/coordination.yml: milestone path triggers and four focused validation commands.",
+    "coordination/test_fractional_assessment.py: two stale caption expectations only.",
+    "coordination/test_priority_fractional_integration.py: four combined priority/fractional validation tests."
+  ],
+  "validation_receipt": "validation_receipt.json",
+  "tests_passed": 44
+}

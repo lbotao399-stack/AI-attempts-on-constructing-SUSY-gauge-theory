@@ -1,0 +1,225 @@
+{
+  "date": "2026-12-05",
+  "timezone": "Asia/Shanghai",
+  "human_operator": "Li Botao (李博滔)",
+  "integrator": "ChatGPT GPT-6 Astra Pro root",
+  "task_id": "overlap-adjoint-20261205",
+  "issue": 305,
+  "pull_request": 306,
+  "route": "adjoint overlap, unassessed; no Wilson score inheritance",
+  "input_main_commit": "496b64b7c802cf87e13431a8b22630ea45a352a2",
+  "first_published_checkpoint": "0211c833324ee597dafa82a6422de23296102397",
+  "donor_commit": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+  "checkpoint_scope": "Second proof checkpoint plus generated research index, administrative task intake, generated coordination hub and appended signed scientific history. No ledger/catalog/assessment changes.",
+  "review_type": "Distinct internal AI analytic scope reviews; no external human refereeing or formal proof certification.",
+  "final_consistency_review": {
+    "reviewer": "GPT-6 Astra Pro /root/overlap_verifier",
+    "decision": "accepted, no blocking issue",
+    "reviewed_snapshot_files": 31,
+    "verified_sha256_references": 25,
+    "missing_relative_markdown_targets": 0,
+    "scope": "Reviewed final spectral mass, mass-uniform complete density, corrected absolute-index-eight smooth bridge, source signs and score exclusions. Final integration documentation was added afterwards; proof files were not edited."
+  },
+  "executed_scientific_checks": {
+    "primary_checker": "verify_overlap.py",
+    "primary_exact_symbolic_count": 59,
+    "primary_floating_algorithm_cross_checks": 1,
+    "primary_complete_backgrounds": 3,
+    "complete_operator_dimension": 192,
+    "bordered_source_dimension": 200,
+    "primary_status": "passed",
+    "root_execution_receipt": "root_replay.json",
+    "gram_checker": "verify_pfaffian_gram.py",
+    "gram_exact_count": 28,
+    "gram_status": "passed",
+    "distinct_gram_replay_receipt": "normalization_gram_reviewer_receipt.json",
+    "scope": "The exact checks certify their finite identities; floating diagnostics certify no analytic uniform theorem. Root replay executes the same primary implementation. Historical earlier-checker receipts retain their actual earlier counts."
+  },
+  "administrative_validation": {
+    "coordination_render_exit_code": 0,
+    "coordination_check_exit_code": 0,
+    "coordination_check_stdout": "Coordination check passed: 41 tasks, 24 PR snapshots, pinned assessment intact. No scientific proof certification.",
+    "index_receipt": "index_regeneration_receipt.json",
+    "packet_relative_markdown_links_missing": 0
+  },
+  "score": {
+    "wilson_reviewed_score": 40.48,
+    "overlap_assessment": null,
+    "new_construction_credit_requested": 0,
+    "target_51_reached": false
+  },
+  "remaining_scientific_gates": [
+    "All-admitted-domain axial/mass protection and transport through actual interacting blocking",
+    "Joint physical reflection positivity or actual normalized full-source positive comparison",
+    "Physical source normalization and radii uniform in the required refinement/volume limits",
+    "Actual coupled multiscale output membership, running trajectory and arbitrary-depth closure"
+  ],
+  "manifest_scope": "All packet files except this receipt itself. SHA256 values pin local authored/reviewed bytes; post-publication GitHub readback is recorded in the PR/Issue handoff.",
+  "files": [
+    {
+      "path": "CONTINUE.md",
+      "bytes": 4523,
+      "sha256": "f12c9c56df0f14573bd271cee6baba984c26275df24b720162fd55446a4d6627"
+    },
+    {
+      "path": "README.md",
+      "bytes": 13874,
+      "sha256": "3b272cb110e853f8f2a07cceb84ae9f60c29207960cd9cea412269d108f564b2"
+    },
+    {
+      "path": "flat_holonomy.md",
+      "bytes": 10172,
+      "sha256": "2226df4cdafe76c90f391e94802e6888ca3c5e301aeca0a93c411367218520ef"
+    },
+    {
+      "path": "free_anchor.md",
+      "bytes": 6316,
+      "sha256": "4917863916674420d9073e1cc5bf5e2c51c145a0661926a06cec1678e3c4f7f5"
+    },
+    {
+      "path": "free_anchor_review.md",
+      "bytes": 2966,
+      "sha256": "b87a5dfad7f5319de895e175c695b7d37ec6c604c270f2118c7d6963bee6b8b9"
+    },
+    {
+      "path": "free_anchor_review_receipt.json",
+      "bytes": 903,
+      "sha256": "35d4fb6288208ea2100420abc1b2399a3e42846f0993c428ab6b2ecb8d586679"
+    },
+    {
+      "path": "gauge_weight.md",
+      "bytes": 10494,
+      "sha256": "a9a6ae89ee618ed675866a1e5916a867cd9c7c1aa22da1280ae411bb007a191b"
+    },
+    {
+      "path": "index_regeneration_receipt.json",
+      "bytes": 2105,
+      "sha256": "2df4a1f4aeef43c2878c4acfcc2ee09fe3a212cfdcde82ac7ad01d3ff2e3cf92"
+    },
+    {
+      "path": "marked_locality.md",
+      "bytes": 8541,
+      "sha256": "e1f1de028bf3d6fcca5bed50c6770c415c8480fa0991ea67d3be9e79e71e05bc"
+    },
+    {
+      "path": "measure_and_chiral.md",
+      "bytes": 21321,
+      "sha256": "9055d2f9277aab8a17c63934c7b89ebc5bead1fa73cfb06267add305f9326ca0"
+    },
+    {
+      "path": "measure_and_marked_review.md",
+      "bytes": 8561,
+      "sha256": "2dd0140df1aaa5959ef4098481a0c07a4f7f92c0c31decc32fc259b4c8100ed9"
+    },
+    {
+      "path": "measure_and_marked_review_receipt.json",
+      "bytes": 2031,
+      "sha256": "524cb3a9ef35643b27182a31d1197fb3416b355587beb4c1793c903ff2480670"
+    },
+    {
+      "path": "measure_reviewer_replay.json",
+      "bytes": 735,
+      "sha256": "3a80ffc8e3403672e56d6364d7e5654bfd44b0c9ecaffc9e615d77f0f373d79f"
+    },
+    {
+      "path": "normalization_gram_reviewer_receipt.json",
+      "bytes": 735,
+      "sha256": "3904ef0884273777b53861cf8e146d9acaa21b616f965ce3338aa8ea71c5fe0e"
+    },
+    {
+      "path": "pfaffian_gram_bound.md",
+      "bytes": 7396,
+      "sha256": "2b0ff6f95d144b69e7cf1ee37b32a53c0cee73c895bff1f66a46cc1e22209805"
+    },
+    {
+      "path": "pfaffian_gram_receipt.json",
+      "bytes": 2337,
+      "sha256": "85dd1609c6f20dbce01032ee987bf3e69ec7e2b712f58676f7c91e2b7587f71e"
+    },
+    {
+      "path": "quantitative_normalization.md",
+      "bytes": 9769,
+      "sha256": "cda0a113fefa2af668108ba4b8bef181db24f0164b7d3d79c4b8e750eb23d45e"
+    },
+    {
+      "path": "raw_full_density.md",
+      "bytes": 12996,
+      "sha256": "8c59c24df1d8252fb0d2b86dd552131f5c1343aba7267ed3c0c0caff441d19fa"
+    },
+    {
+      "path": "raw_full_density_review.md",
+      "bytes": 6668,
+      "sha256": "cf2f1b956c1ecee1704694267bf954c2b301354324c5860f95e5194276f5f6ce"
+    },
+    {
+      "path": "review_gauge_and_locality.md",
+      "bytes": 9039,
+      "sha256": "e0dd4a6b76646b5b77eabd78470f096e7271757e81da6665243a76633edcfebc"
+    },
+    {
+      "path": "review_marked_and_holonomy.md",
+      "bytes": 8050,
+      "sha256": "e84bfcc03a81c5473ba8aa8cb2a8329add16e0c62b33a1f632e689c78ab9b190"
+    },
+    {
+      "path": "review_normalization_and_gram.md",
+      "bytes": 6750,
+      "sha256": "2270065474546ba49c5a94923076cbb260688043851e9e49e12315f8f95cacd7"
+    },
+    {
+      "path": "root_replay.json",
+      "bytes": 12175,
+      "sha256": "71d8248ac54174d7d691b961fe176adc65d87c2645e0ba84afdd5b08c859505b"
+    },
+    {
+      "path": "smooth_index_bridge.md",
+      "bytes": 8788,
+      "sha256": "57af2d8665ad13c0989cc00863daccf9350efebdf69249dc82f0584e9f123948"
+    },
+    {
+      "path": "smooth_index_bridge_review.md",
+      "bytes": 6717,
+      "sha256": "f9005b29abfe1b494f014cc0f223a8ea95bdc3e7eae93f9b054336ffd73126ad"
+    },
+    {
+      "path": "smooth_index_bridge_review_receipt.json",
+      "bytes": 1616,
+      "sha256": "e85d455c09bf47636acf8de8885b070f615287ab02cc6ae2077840f3549edaae"
+    },
+    {
+      "path": "source_transfer.md",
+      "bytes": 13535,
+      "sha256": "5c207dfd4d8136d5f3b5850e4eeb7175c003ddb788d74cd7e9a77942e25ac398"
+    },
+    {
+      "path": "source_transfer_manifest.json",
+      "bytes": 4755,
+      "sha256": "6d9581f5d4c2f2fdaeeeb448c2f928d0909e6f27960ce24db47b401ee43b8d86"
+    },
+    {
+      "path": "spectral_mass.md",
+      "bytes": 8206,
+      "sha256": "5e675e5ff11d177a23dff6f4f418949cb137157bdc3899e77d9729dd9e6da2b7"
+    },
+    {
+      "path": "spectral_mass_review.md",
+      "bytes": 4503,
+      "sha256": "2e9c20bfabcec0508a3f0b6dc805ed67e36d5e4ebb016e7c40a553cabc350a7d"
+    },
+    {
+      "path": "verification_receipt.json",
+      "bytes": 12175,
+      "sha256": "71d8248ac54174d7d691b961fe176adc65d87c2645e0ba84afdd5b08c859505b"
+    },
+    {
+      "path": "verify_overlap.py",
+      "bytes": 19261,
+      "sha256": "1103aa31ae886164280ab30b179e12f8f30d126196d98dcd5ca526adff94966a"
+    },
+    {
+      "path": "verify_pfaffian_gram.py",
+      "bytes": 4571,
+      "sha256": "eb52cdb76e73a2be1a5d6d7ce4a3df1d2e5d0c6f2a3a60156c6d62950fa78703"
+    }
+  ]
+}

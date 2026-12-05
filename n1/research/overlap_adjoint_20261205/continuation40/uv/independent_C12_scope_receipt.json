@@ -1,0 +1,145 @@
+{
+  "reviewer": "ChatGPT GPT-6 Astra Pro /root/current_basis",
+  "author_reviewed": "ChatGPT GPT-6 Astra Pro /root/overlap_audit",
+  "human_operator": "Li Botao",
+  "date": "2026-12-05",
+  "timezone": "Asia/Shanghai",
+  "task": "Issue #305",
+  "route": "adjoint_overlap",
+  "map_version": "1.6.0",
+  "assessment_input": "6035fea1e48b7fbf4cd5d66beff61fda9101ecba",
+  "criterion_assessed_main": "16b339afb085c1c1a8dfa6ca6f02ec49f55d221f",
+  "supplier_input": "1d383577891aae0fb515c86c5817da9657528b94",
+  "verdict": {
+    "gate": "C12",
+    "decision": "accept",
+    "weight": 2,
+    "full_existing_gate": true,
+    "scope": "Uniform full-source compact complement and local component scale sum on the explicit actual admitted-input domain, together with a separate exact full-compact tagged-density history in C10; actual successive-input admission remains C15."
+  },
+  "literal_acceptance": [
+    "Prove a quantitative estimate for gauge configurations outside the chosen good-field region, weighted by every needed fermionic source coefficient.",
+    "Make its spatial combinatorics and scale accumulation compatible with the joint norm.",
+    "Include topological and rough configurations; do not infer source suppression from a source-free mean-action estimate alone."
+  ],
+  "clause_decisions": [
+    {
+      "clause": 1,
+      "decision": "met",
+      "evidence": "Fixed-whitening Gaussian precision split and ordinary analytic event tags give the entire scalar/retained/source logarithm difference between the actual full and all-GOOD conditional fibers."
+    },
+    {
+      "clause": 2,
+      "decision": "met",
+      "evidence": "Finite witness incidence and connected support pay spatial entropy; the fixed joint norms give an explicit local geometric scale sum. Complete global C10 history uses measurable GOOD/BAD/EXTERIOR labels, direct all-degree canonical/projective contractions and the retained extensive recursion."
+    },
+    {
+      "clause": 3,
+      "decision": "met",
+      "evidence": "Original full compact fibers, holonomies/topological sectors, source-orbit Haar integrals, source contacts and saturation coefficients are retained. Exterior coarse histories are explicitly labeled and retained without an unproved rare price."
+    }
+  ],
+  "review_corrections": [
+    {
+      "issue": "Nilpotent event logarithm could not be evaluated at minus one",
+      "resolution": "Ordinary analytic commuting tags retain every repeated logarithm power; the complete full-to-GOOD coefficient bound is now proved."
+    },
+    {
+      "issue": "Charts and stationary whitening initially undefined on exterior histories",
+      "resolution": "Measurable full-domain GOOD/BAD/EXTERIOR partition; exterior retained, zero rare suppression asserted there."
+    },
+    {
+      "issue": "Optional tag factors produce a global coefficient envelope even at unit radius",
+      "resolution": "Positive partition tags have pointwise norm one; general radii cost 240 log(rho_tag), optional event tags 240 log(1+rho_tag) per coarse cell, explicitly charged."
+    },
+    {
+      "issue": "C10 projective-row norm was not identified with the canonical coefficient norm",
+      "resolution": "Direct canonical contraction uses mean row sum 1/9 and covariance norm 1/2, independently of degree and volume."
+    },
+    {
+      "issue": "Local weak-coarse logarithm bound does not imply global next-input perturbation bound",
+      "resolution": "Unsupported repeated (81 C)^j propagation and products across correlated scales removed. Local component sums and exact global density history are separate, matching frozen C12 scope."
+    }
+  ],
+  "earlier_unaccepted_draft_sha256": "42e85455e867ea00a90224853850d1011ccc9f9dd94700b68acd608ba0e33ce2",
+  "finite_replay": {
+    "scope": "Previously executed in the same independent C11/C13 review; no analytic conclusion follows from assertion count. The checker remained unchanged during C12 repairs.",
+    "command": "python3 -I -B n1/research/overlap_adjoint_20261205/continuation40/uv/check_closure_suppliers.py --output n1/research/overlap_adjoint_20261205/continuation40/uv/independent_exact_controls_replay.json",
+    "exit_code": 0,
+    "exact_assertions": 858
+  },
+  "excluded_claims": [
+    "Actual physical outputs meet every next-input domain (C15)",
+    "A local chart norm is a global density bound",
+    "Products of rare probabilities through correlated physical histories",
+    "Suppression or admission of the coarse exterior",
+    "Physical running-coupling trajectory (C16)",
+    "Critical massless all-source normalization (C14)",
+    "Uniform normalized physical vacuum ratios (C18)",
+    "Continuum construction or reflection positivity",
+    "External human refereeing or formal verification"
+  ],
+  "files": [
+    {
+      "role": "new_C12_proof",
+      "path": "n1/research/overlap_adjoint_20261205/continuation40/uv/rare_tags_with_fixed_whitening.md",
+      "sha256": "abb2b973a7671f589a98bde119188682bba84b3bb071b2f87c8f785bc9eb358e",
+      "bytes": 21507
+    },
+    {
+      "role": "accepted_input_domain",
+      "path": "n1/research/overlap_adjoint_20261205/continuation40/uv/real_compact_input_stability.md",
+      "sha256": "104d23a15db9ed1b2e9dd64d7e1945e6865cf20ebe7a30bb2f2edf2d32ae47e8",
+      "bytes": 11898
+    },
+    {
+      "role": "distinct_input_review",
+      "path": "n1/research/overlap_adjoint_20261205/continuation40/uv/independent_C11_C13_scope_review.md",
+      "sha256": "0d081a4706697970e8de00b16d60794dc5db2a47979ad87f7bd11a06befa928b",
+      "bytes": 14684
+    },
+    {
+      "role": "complete_supplier_hash_chain",
+      "path": "n1/research/overlap_adjoint_20261205/continuation40/uv/independent_C11_C13_scope_receipt.json",
+      "sha256": "b145a800b6b55428b43ebe2d8f00f82cc6771a24d353e45d451a00d14bb02cdc",
+      "bytes": 11470
+    },
+    {
+      "role": "global_C10_source",
+      "path": "n1/research/overlap_adjoint_20261205/uv20_joint_density_norm.md",
+      "sha256": "538c3fff467285a7975bab36f24417fc08715f330290cfbef399ea3e8ff3e34d",
+      "bytes": 9397
+    },
+    {
+      "role": "exact_C06_source",
+      "path": "n1/research/overlap_adjoint_20261205/uv20_exact_blocking.md",
+      "sha256": "8556e72c4134d4cf227b5d9821d42398a1a32224ad6fe4cccfac3b8e47028d3f",
+      "bytes": 15763
+    },
+    {
+      "role": "frozen_C12_scope",
+      "path": "n1/research/stage40_connected_20261124/extraction/c12_criterion_review.md",
+      "sha256": "66e1e30b3dafe3d53b2618d7dd86a93731ea8dead0e6acc376536c9391f6408b",
+      "bytes": 13178
+    },
+    {
+      "role": "finite_checker",
+      "path": "n1/research/overlap_adjoint_20261205/continuation40/uv/check_closure_suppliers.py",
+      "sha256": "cc0f28b9293eaf8bdd07feb1b2a182a8a114bb56ee120f7fd87f28629c73037a",
+      "bytes": 11730
+    },
+    {
+      "role": "executed_independent_replay",
+      "path": "n1/research/overlap_adjoint_20261205/continuation40/uv/independent_exact_controls_replay.json",
+      "sha256": "64b7feb9c3db490d52d70cea054191b6d9ed967b50ff79c363be3cbe32f1919d",
+      "bytes": 32112
+    },
+    {
+      "role": "distinct_C12_review",
+      "path": "n1/research/overlap_adjoint_20261205/continuation40/uv/independent_C12_scope_review.md",
+      "sha256": "c02a4c1ccc3cceeb8663fb9f624d8daff7cb64297c0f4a6be1d55c99c3c2a529",
+      "bytes": 11741
+    }
+  ],
+  "criterion_ledger_commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243"
+}

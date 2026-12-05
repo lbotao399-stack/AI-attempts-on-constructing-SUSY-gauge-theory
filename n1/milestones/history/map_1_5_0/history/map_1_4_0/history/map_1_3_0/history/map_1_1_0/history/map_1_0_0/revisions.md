@@ -1,0 +1,252 @@
+# Map revisions and assessment history
+
+## Version 1.0.0 — 24 November 2026
+
+This is the first atomic, route-specific milestone map. It has **75
+milestones totaling 100 points**. It was requested as a revisable guide
+for subsequent construction work, rather than as a new proof contribution.
+
+The six category budgets are:
+
+| Category | Milestones | Points |
+|---|---:|---:|
+| A — Complete finite-regulator definition | 9 | 10 |
+| B — Regulator and physical source interface | 10 | 10 |
+| C — Uniform ultraviolet construction | 18 | 25 |
+| D — Interacting continuum quantum theory | 12 | 20 |
+| E — Renormalized supersymmetry currents and contacts | 16 | 20 |
+| F — Supercharges, algebra, and vacuum | 10 | 15 |
+| Total | 75 | 100 |
+
+The weights allocate attention to proof obligations. They are not a
+measured distribution of future work time. In particular, a one-point
+positivity obstruction can decide whether many later obligations are
+reachable on a chosen route.
+
+### Assessed evidence
+
+Main was initially assessed at
+[`e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2),
+then updated through
+[`a0807675f124c27be485c4fbb7f84976ba4956c5`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/a0807675f124c27be485c4fbb7f84976ba4956c5)
+before publication. The two intervening commits strengthen partial
+weak-coupling and physical endpoint inputs; no full milestone closes.
+Original-native C11 and C18 change from open to partial, with zero score
+change. The existing credited proof notes are unchanged and retain their
+earlier immutable pins.
+The open transfer/source work was assessed at the exact commits recorded
+in [ledger.json](ledger.json). An earlier pinned free-covariance audit
+is included as an obstruction with its original limitations.
+
+| Scope | Native original | Native four-corner | Wilson–Majorana | Coherent headline |
+|---|---:|---:|---:|---:|
+| Assessed main only | 20 | 21 | 0 | 21 |
+| Main and reviewed open proof contributions | 22 | 23 | 15 | 23 |
+
+Cross-route research coverage is 29 points. It is a separate inventory,
+not a completion percentage for one theory. The first machine-computed
+assessment is preserved at
+[the original publication commit](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f28f8c2330bbc645c7caf64e675ca1ac15dad94a/n1/milestones/assessment.json).
+
+### Relation to the earlier 25-point assessment
+
+The earlier assessment is preserved in
+[the stage-25 research note](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/story_and_roadmap.md).
+It used a coarser research-program rubric, combining contributions made
+on separate regulator routes. This version introduces explicit atomic
+acceptance criteria and requires a coherent route for the headline score.
+There is no valid numerical subtraction that interprets 25 becoming 23
+as two points of lost physics. Conversely, newer main results cannot be
+added to the old score without reassessing its obligations and scope.
+
+This map contribution adds **zero new scientific completion points**.
+Its output is the detailed allocation, evidence audit, work order,
+validation mechanism, and revision policy.
+
+### Decisions made during this assessment
+
+- The original native action and the four-corner action are separate
+  measures. The latter's stronger finite coordinate symmetry earns E01;
+  no normalized continuum equivalence is asserted.
+- C03 and C04 require the open native determinant/source proofs. They
+  account for the two-point difference between each native main-only
+  and branch-inclusive total.
+- The Wilson score concerns ordinary Wilson gauge weight and Wilson
+  Majorana fermions, with the parameter and source domains stated in
+  the catalog. The older Wilson-gauge/overlap obstruction is a different
+  problem.
+- Native B03–B07 allow controlled prelimit Euclidean source forms. A
+  positive finite-spacing native Hamiltonian is not compulsory; the
+  quantified reflection defect still needs proof.
+- D10 supplies a hierarchy on all Euclidean space before D06–D08 claim
+  full rotations, continuum reflection positivity, and spacetime
+  reconstruction. A controlled joint or volume-first limit is allowed.
+- D05 requires an interaction-sensitive witness. A nonzero connected
+  correlator of Gaussian composite fields alone does not qualify.
+- Existing infrared, contact, and spectral results are recorded as
+  partial inputs. No D or F milestone is complete.
+- Impossible generic inverse-moment estimates, Gaussian blocking
+  closure, and other known failures are kept in an unscored register.
+
+## Second assessment under version 1.0.0 — 24 November 2026
+
+The proof contribution at
+[`f8a949eb8410ecba2ff8633ac152ba785ae45e4f`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/f8a949eb8410ecba2ff8633ac152ba785ae45e4f)
+closes **C10** and **E06**, one point each, separately on both native
+routes. All 75 milestone identifiers, titles, weights, acceptance
+conditions, dependencies, category budgets, and regulator routes are
+unchanged. This is an evidence update, not a map revision.
+
+| Route | First assessment | C10 | E06 | Second assessment |
+|---|---:|---:|---:|---:|
+| Native original | 22 | +1 | +1 | **24** |
+| Native four-corner | 23 | +1 | +1 | **25** |
+| Wilson–Majorana | 15 | 0 | 0 | **15** |
+
+The coherent headline is **25/100**. Cross-route inventory becomes
+**31/100**, still not one theory's score. Main-only totals remain
+20, 21, and zero. The prior ledger and 23-point assessment remain
+available at the first publication commit
+[`f28f8c2330bbc645c7caf64e675ca1ac15dad94a`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/f28f8c2330bbc645c7caf64e675ca1ac15dad94a).
+
+### Exact scope of the gain
+
+- **C10:** an independently specified all-degree density norm,
+  actual massless native input bound, complete Haar/Berezin block
+  estimate, local source costs, and compatible physical rescaling.
+  The extensive envelope grows by 81 per step. The local-polymer
+  companion remains conditional, and the native massless Gaussian is
+  not assumed to satisfy its smallness condition. C11 and C12 stay
+  incomplete.
+- **E06:** the full exact supersymmetry Ward defect for arbitrary
+  finite smooth physical source polynomials, with every required
+  action, measure, source, bundle, averaging, mass, and domain term.
+  Independent review corrected the odd-parameter relative sign before
+  acceptance. The complete defect is retained; E07, E08, continuum
+  currents, and supercharges stay incomplete.
+- **C07:** the full leading lifted-law quartic kernel is locally
+  controlled at the coarse identity, but its finite-coupling remainder
+  and general backgrounds are not. It remains partial and earns zero.
+
+Main advanced to
+[`0680103e15cc6f5703fedf3ab9899c3a4b94a151`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/0680103e15cc6f5703fedf3ab9899c3a4b94a151)
+during this work. Its new separated-correlation and actual curvature-row
+results strengthen partial original-native inputs without closing a
+milestone. Existing evidence pins are preserved, and the two new
+closing proofs are pinned before this ledger update.
+
+The work queue now begins with a critical local domain and actual
+conditional gauge integration on the four-corner route, the full
+finite-coupling quartic bound, and physical low-energy source/defect
+control. The separate original anisotropic-classification and Wilson
+critical-mass tasks remain visible. Three additional unscored
+guardrails preserve the parity-sign, critical-background, and
+conditional-law lessons of this contribution.
+
+## Third assessment under version 1.0.0 — 24 November 2026
+
+The proof contribution at
+[`8dacbdc8b7edef99362347318f66de3fa810fbcd`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/8dacbdc8b7edef99362347318f66de3fa810fbcd)
+closes native four-corner C09 and fifteen milestones on the separate
+Wilson--Majorana route. This is an evidence update under the same
+75-milestone, 100-point map. No title, acceptance statement, weight,
+dependency, category or route is revised.
+
+| Route | Second assessment | New completed weight | Third assessment |
+|---|---:|---:|---:|
+| Native original | 24 | 0 | **24** |
+| Native four-corner | 25 | C09: 1 | **26** |
+| Wilson--Majorana | 15 | A08--A09: 2; C01--C06: 6; C08--C10: 3; E01, E02, E04, E06: 4 | **30** |
+
+The coherent headline is **30/100 on Wilson--Majorana**. Its category
+sum is `10+7+9+0+4+0=30`. Native points are not added to that total.
+Cross-route coverage becomes 32, while main-only route totals remain
+20, 21 and zero. The previous 25-point ledger remains retrievable at
+[`cff26453f45907d23767506992f8e8e0bca3899c`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/cff26453f45907d23767506992f8e8e0bca3899c/n1/milestones/ledger.json).
+
+The complete new proof inventory and independent scope decision are in
+[the research packet](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/README.md)
+and [final accounting review](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/final_accounting_review.md).
+The proof tree was published before its immutable evidence pins were
+inserted into the ledger. The subsequent machine comparison is recorded
+in [scope_audit.md](scope_audit.md).
+
+### Scope of the new results
+
+The Wilson all-field fine gap, determinant/source bounds and complete
+block use one normalization and an interval containing negative, zero
+and positive bare masses. The physical coarse variables and all source
+coefficients remain present. Positive thermal normalization supports
+an explicit same-cutoff auxiliary-mass trajectory; it does not tune
+the interacting soft mass. The actual thermal symmetry requires
+electric/magnetic distinctions and one cubic-gluino channel. The
+complete Ward identity retains its Wilson, source and temporal-seam
+defects. The one-loop match keeps its finite constants and its
+fixed-volume remainder qualification.
+
+The native exploration proves a full-domain variance estimate and
+simultaneous bad-link tails, but not the entire connected source
+integration theorem. Its exact positive finite-rank-mass source
+envelope still needs a normalized physical partition-ratio bound.
+Native C11 and C12 are recorded as partial where supported; partial
+status has zero weight. The log-coordinate nonconvexity and repeated
+thin-edge covariance obstruction remain explicit.
+
+Main advanced through
+[`8996ab7a3c8f15fce8c03bd686449d415038c09c`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/8996ab7a3c8f15fce8c03bd686449d415038c09c)
+and then
+[`58662c2ce8138f5fac997b37a116c6de782aa406`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/58662c2ce8138f5fac997b37a116c6de782aa406).
+Both updates are incorporated and assessed without assigning extra
+completion credit. The second computes the probability of a specified
+neutral paired-mode set; it leaves the unrestricted paired-mode
+probability and the complete physical source bound undetermined.
+
+Seven further unscored guardrails record the actual-domain, thin-edge,
+positive-source-envelope, thermal symmetry, mass-tuning, finite-matching
+and neutral-pair lessons. The work queue now prioritizes the coherent
+Wilson interacting trajectory and gauge/source integration, while
+preserving the unresolved native route targets. No D or F milestone
+has become complete.
+
+### Publication synchronization, with no score change
+
+During final publication main advanced to
+[`2e481fa5653aebfe6736e47b9dfef44e2fb295e7`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/2e481fa5653aebfe6736e47b9dfef44e2fb295e7).
+Its six changed files are incorporated with exact blob checks and
+the roadmap paragraphs preserved. The new local axial comparison
+current and polynomial Majorana axial Ward identity strengthen
+the already complete native A09 and partial E07--E08 inputs.
+They do not close the physical supersymmetry defect or multi-current
+contact problem. All 75 milestone records, including all 225
+route-state records, are unchanged except for supporting evidence
+lists. The assessed-main pin and three source pins are updated;
+scores remain **24/26/30**. The scope review and verification are
+recorded in [scope_audit.md, section 10](scope_audit.md#10-final-upstream-synchronization-without-score-changes).
+
+### Final concurrent spatial-index synchronization
+
+Main `5323d8e3349d61993fe19d54e489b2c99a237d4f` adds original-native propagation lower
+bounds and a conditional spectral alternative. Its six changed files
+are incorporated, with the roadmap text preserved. The scope review
+retains the distinction between a mass average, a shrinking
+physical-distance range, and convergence at fixed physical separation.
+Only supporting evidence and the assessed-main pin change. All
+completion states and the scores **24/26/30** remain unchanged.
+
+## Procedure for the next revision
+
+When an obligation is split, merged, replaced, or reweighted, append a
+section containing the old and new map versions, the affected identifiers,
+the mathematical reason, the old-to-new mapping, and the weight balance.
+Recompute every route. Separate changes due to new proofs from changes
+due to accounting or corrected evidence. Keep the total at 100.
+
+A failed attempted estimate belongs in the obstruction register. A better
+proof architecture can replace an obsolete estimate without pretending
+that the obsolete one was proved. A later route comparison can transfer
+only the observables and limiting regimes actually covered by its theorem.
+
+Keep the earlier ledger and generated assessment retrievable in Git
+history. Evidence updates that leave all acceptance criteria and weights
+unchanged may use a new assessment entry under the same map version;
+material changes to the obligations require a new version.

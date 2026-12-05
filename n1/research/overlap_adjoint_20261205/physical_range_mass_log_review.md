@@ -1,0 +1,18 @@
+# Independent review of the physical-range Pfaffian logarithm
+
+Issue #305, C14. Reviewed [the physical-mass proof](physical_range_mass_log.md), Git blob `dfe9e57e5785db9d0d4dab47fd3ab761967a89aa`, SHA-256 `dba6c156ee201fee5ff0938e8f3de3ec71bf31f8897f82283988adde33d1c9ba`.
+
+For a massless eigenvalue $(1-e^{i\theta})/2$, the massive eigenvalue is $(1+m)(1-qe^{i\theta})/2$ with $q=(1-m)/(1+m)$. The real logarithm of the positive Pfaffian takes one half the sum of logarithmic moduli over the full complex spectrum. At $\theta=0$ this gives precisely $\tfrac12\log m$ per kernel dimension. In the smooth cutoff of the proof, $T=\lfloor\kappa N\rfloor$ and $-T\log q$ is bounded above and below by positive constants for all large $N$. With $F$ the displayed zero extension, repeated integration over unit increments gives
+$$
+ \Delta^h a_j=T^{-h-1}\int_{[0,1]^h}
+ F^{(h)}((j+u_1+\cdots+u_h)/T)\,d^hu .
+$$
+Its absolute sum is bounded by $C_hT^{-h}$. Multiplication of the tail Fourier series by $(e^{-i\theta}-1)^h$ gives the series of these differences. Combining this estimate with the unweighted absolute sum bounds the error at each eigenvalue by $C_h(1+N|\sin(\theta/2)|)^{-h}$. A shell at singular values between $2^l/N$ and $2^{l+1}/N$ costs at most $C2^{(4-h)l}$ under the stated count. This includes the final shell by using $K_1$ when necessary. The first band, including exact zeros, costs at most $C K_{1/N}$. At any finitely many coarser cutoffs where $T=0$ or $m\ge1$, a zero local approximant and an increased constant suffice since every massive singular value lies between $\min(m,1)$ and $\max(m,1)$.
+
+Each Wilson-sign piece is kept as a matrix polynomial in deriving the weighted bound. Its norm is at most $(97/98)^n$ using the support gap $H^2\ge1/2$ and $\|H\|\le7$. For each ordered $j$-tuple, the declared length is the sum of the $2n+1$ upper bounds, so omitting lengths exceeding $\lfloor\rho N\rfloor$ costs at most $e^{-s\lfloor\rho N\rfloor}B^j$ in operator norm. The trace costs at most $12N^4$ times that norm. Every retained diagonal site polynomial uses actual closed Wilson paths. Its absolute value is bounded using the norm one of the untruncated unitary power plus its truncation error. The extensive trace error is bounded uniformly in $N$ after combining both truncations.
+
+For time reflection, every sign piece is odd in $H$. Equation (14) of [the thermal reflection proof](sources20_temporal_forms.md) therefore gives the reflected adjoint relation for each piece of $1-2D$ separately. Reversing a product permutes its ordered list of degrees and preserves the total assigned length and the scalar coefficient. Hence the real diagonal trace at the reflected site agrees after reflecting the path and transporting the spin basis. The thermal permutation includes the original seam signs. Equivalently, compare the charged pair after already reflecting its second member. An oriented ball away from either cut belongs to one half. If it crosses a cut and both copies coincide there throughout the ball, its paired site traces agree under a half exchange. For fluctuating collars, equality of site-trace expectations requires comparison of their local distributions. The deterministic approximation bounds each site's magnitude and the total remainder for that separate argument.
+
+I reran `sources20_temporal_check.py` with its required output in a temporary file. All 31 exact checks passed, including reflection of the complete interacting 192-coordinate thermal Wilson matrix. I accept the analytic approximation under its mode-count hypothesis.
+
+Signed by OpenAI Codex, independent reviewer `phase_review`.

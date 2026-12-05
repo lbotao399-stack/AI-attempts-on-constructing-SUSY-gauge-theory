@@ -1,0 +1,289 @@
+{
+  "reviewer": "ChatGPT GPT-6 Astra Pro /root/current_basis",
+  "implementation_author": "ChatGPT GPT-6 Astra Pro /root",
+  "human_operator": "Li Botao",
+  "date": "2026-12-05",
+  "timezone": "Asia/Shanghai",
+  "route": "adjoint_overlap",
+  "map_version": "1.6.0",
+  "decision": "accept exact implementation and generated candidate",
+  "review_scope": "Exact accounting/provenance only; mathematical acceptance separately published. No external human refereeing or formal verification.",
+  "baseline_assessment_commit": "6efdd39587b3e389dc55120e251261527efd5f2a",
+  "baseline_ledger_blob": "3bae03f50b7c396e677c6d32aaa4887ad47d7a6f",
+  "criterion_ledger_commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+  "criterion_ledger_blob": "0e11a9da2ace218beba985fdaf6dca46a75d5057",
+  "research_merge_commit": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095",
+  "research_merge_tree": "747dfbcf6bc8d33f7da81bfd0a53bc0ce3fdaf4f",
+  "research_pull_request": 321,
+  "independently_observed_research_merge_baseline": {
+    "commit": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095",
+    "path": "n1/milestones/ledger.json",
+    "blob_sha": "3bae03f50b7c396e677c6d32aaa4887ad47d7a6f",
+    "bytes": 2105746,
+    "method": "Independent exact GitHub Git-tree traversal after the research merge; adopted baseline is still the actual merged research ledger."
+  },
+  "unchanged_dimensions": {
+    "milestones": 75,
+    "atomic_gates": 86,
+    "total_points": 100
+  },
+  "baseline_route_scores_rational": {
+    "native_original": {
+      "numerator": 25,
+      "denominator": 1
+    },
+    "native_corners": {
+      "numerator": 26,
+      "denominator": 1
+    },
+    "wilson_majorana": {
+      "numerator": 1012,
+      "denominator": 25
+    },
+    "adjoint_overlap": {
+      "numerator": 151,
+      "denominator": 5
+    }
+  },
+  "candidate_route_scores_rational": {
+    "native_original": {
+      "numerator": 25,
+      "denominator": 1
+    },
+    "native_corners": {
+      "numerator": 26,
+      "denominator": 1
+    },
+    "wilson_majorana": {
+      "numerator": 1012,
+      "denominator": 25
+    },
+    "adjoint_overlap": {
+      "numerator": 181,
+      "denominator": 5
+    }
+  },
+  "main_only_route_scores_rational": {
+    "native_original": {
+      "numerator": 20,
+      "denominator": 1
+    },
+    "native_corners": {
+      "numerator": 21,
+      "denominator": 1
+    },
+    "wilson_majorana": {
+      "numerator": 0,
+      "denominator": 1
+    },
+    "adjoint_overlap": {
+      "numerator": 111,
+      "denominator": 5
+    }
+  },
+  "new_mathematical_increment_rational": {
+    "numerator": 6,
+    "denominator": 1
+  },
+  "accounting_only_increment_rational": {
+    "numerator": 0,
+    "denominator": 1
+  },
+  "new_atomic_awards": [
+    "adjoint_overlap:C11",
+    "adjoint_overlap:C12",
+    "adjoint_overlap:C13"
+  ],
+  "benchmark_gap_rational": {
+    "numerator": 107,
+    "denominator": 25
+  },
+  "requested_benchmark_reached": false,
+  "preservation_checks": [
+    "All literal criteria, route criteria, dependencies, exact weights, refinement conjunctions and category budgets",
+    "Entire old node payload except exactly three overlap route-record completions and append-only references",
+    "Entire concurrent B08 subtree including original B08.1 1/5 award and incomplete parent",
+    "All other route records, earlier evidence and availability labels, complete prior histories and metadata",
+    "Only one new six-point proof update, with all accounting-only and other-route increments zero",
+    "Both immutable criterion and new baseline separately bound",
+    "Every scientific receipt file hash and byte count, including C12-to-C11 receipt chain",
+    "All five individual unmerged donor records stay open PR268 and all three new gates retain essential open suppliers"
+  ],
+  "actual_commands": [
+    {
+      "command": "python3 -I -B n1/milestones/reviews/overlap_c11_c12_c13_20261205/check_increment.py --baseline /workspace/scratch/ececaaf898e8/inputs/assessment30_2/ledger.json --criterion-ledger /workspace/scratch/ececaaf898e8/inputs/assessment30/ledger.json --candidate-dir /workspace/scratch/ececaaf898e8/scoring-candidate-36_2 --publication n1/milestones/reviews/overlap_c11_c12_c13_20261205/publication.json --proof-root /workspace/scratch/ececaaf898e8/susy-lattice --donor-root /workspace/scratch/ececaaf898e8/inputs/november --output n1/milestones/reviews/overlap_c11_c12_c13_20261205/independent_exact_replay.json",
+      "exit_code": 0,
+      "assertions": 257,
+      "rejected_mutations": 9
+    },
+    {
+      "command": "python3 -I -B n1/milestones/test_overlap_route_scoring.py",
+      "exit_code": 0,
+      "tests_run": 32,
+      "tests_passed": 32,
+      "skipped": 0
+    },
+    {
+      "command": "python3 -I -B n1/milestones/manage.py check",
+      "exit_code": 0,
+      "valid": true,
+      "assessment_state": "reviewed",
+      "milestones": 75,
+      "atomic_gates": 86,
+      "total_points": 100
+    }
+  ],
+  "independent_publication_observations": {
+    "method": "Read-only GitHub connector: PR321/PR268 status, Git commits and exact nonrecursive tree traversal",
+    "all_scientific_source_blobs_verified": 25,
+    "both_ledger_blobs_verified": true,
+    "research_merged": true,
+    "donor_open": true
+  },
+  "rejected_mutations": [
+    {
+      "case": "duplicate full proof award",
+      "reason": "Wrong or already-updated baseline bytes."
+    },
+    {
+      "case": "changed frozen scientific criterion bytes",
+      "reason": "Wrong frozen scientific criterion ledger bytes."
+    },
+    {
+      "case": "unmerged research",
+      "reason": "Research must be published and merged before scoring."
+    },
+    {
+      "case": "nonhex research commit",
+      "reason": "Missing immutable merged research pins."
+    },
+    {
+      "case": "missing essential analytic supplier",
+      "reason": "Missing exact supplier publication binding: n1/research/openai_november_reproduction_20261201/overlap/GUARDED_CHUNK_NETWORK_EXPANSION.md"
+    },
+    {
+      "case": "republished changed proof with stale accepted receipt",
+      "reason": "Scientific acceptance does not bind these exact reviewed bytes: n1/research/overlap_adjoint_20261205/continuation40/uv/real_compact_input_stability.md"
+    },
+    {
+      "case": "wrong scientific review route",
+      "reason": "Wrong scientific reviewer or route."
+    },
+    {
+      "case": "self-review",
+      "reason": "Review is not distinct from the integration/complement author."
+    },
+    {
+      "case": "one unmerged supplier silently relabeled main",
+      "reason": "Every individual unmerged donor must retain its open-PR availability."
+    }
+  ],
+  "publication_boundary": "Publish these exact reviewed bytes in the separate scoring PR; then copy the actually published assessment with real commit/blob into coordination and run its render/check. That refresh adds no scientific credit.",
+  "files": [
+    {
+      "role": "immutable_current_baseline",
+      "path": "/workspace/scratch/ececaaf898e8/inputs/assessment30_2/ledger.json",
+      "bytes": 2105746,
+      "sha256": "db0776b8a0349fcae390870dd92e822995d300006ff72c28a9910a338f14b056",
+      "git_blob": "3bae03f50b7c396e677c6d32aaa4887ad47d7a6f"
+    },
+    {
+      "role": "immutable_scientific_criterion",
+      "path": "/workspace/scratch/ececaaf898e8/inputs/assessment30/ledger.json",
+      "bytes": 2099060,
+      "sha256": "a338b1c0840b8082117698864635c7bbc35d8c3efa13d117163bff670379bc40",
+      "git_blob": "0e11a9da2ace218beba985fdaf6dca46a75d5057"
+    },
+    {
+      "role": "implementation",
+      "path": "n1/milestones/apply_overlap_c11_c12_c13_update.py",
+      "bytes": 19127,
+      "sha256": "be640d1388b2ec7200c589437605471b4d0b53e24737a00f37dcf23eeec71326",
+      "git_blob": "a9e1a3d06ef3fa332e74c152d12f734bcd280db7"
+    },
+    {
+      "role": "unchanged_manager",
+      "path": "n1/milestones/manage.py",
+      "bytes": 80134,
+      "sha256": "18a25d909b498e35c92b0268ba9006259c91636ff8733ab4851feb94327fd6b7",
+      "git_blob": "13ccb40140da37646f298ef9b8ead4c9653a43ab"
+    },
+    {
+      "role": "existing_regression_suite",
+      "path": "n1/milestones/test_overlap_route_scoring.py",
+      "bytes": 48074,
+      "sha256": "063d87d718cee734d949ddf28a798df82a3594a1a48b8d8934d8c71eae694ca7",
+      "git_blob": "77346c18e7c1869f66d2b77e1d2951b056be42b5"
+    },
+    {
+      "role": "independent_checker",
+      "path": "n1/milestones/reviews/overlap_c11_c12_c13_20261205/check_increment.py",
+      "bytes": 15632,
+      "sha256": "21370f94ad52c33665f13ce13a5b8eaee67194f71f6c8308985799e931980e9f",
+      "git_blob": "72d6c18f88eba5aa3708d7348489fbdc60a9181b"
+    },
+    {
+      "role": "published_inputs_manifest",
+      "path": "n1/milestones/reviews/overlap_c11_c12_c13_20261205/publication.json",
+      "bytes": 12218,
+      "sha256": "21142baf9b9c29263eea0324861c47f2f04ae599b8fa813ef26828bd007ade27",
+      "git_blob": "1d94717c1e6eab1ef4e4649f7ee6f634049181b4"
+    },
+    {
+      "role": "independent_exact_replay",
+      "path": "n1/milestones/reviews/overlap_c11_c12_c13_20261205/independent_exact_replay.json",
+      "bytes": 23852,
+      "sha256": "98f30ae630bb132b8ae0f4611c3c0d1afaa6b898856e5a257fb47ca1ce8f03de",
+      "git_blob": "645e31d85f5f0c5ecaa51857e0d331c46963bf78"
+    },
+    {
+      "role": "independent_remote_provenance",
+      "path": "n1/milestones/reviews/overlap_c11_c12_c13_20261205/independent_publication_replay.json",
+      "bytes": 9860,
+      "sha256": "d82c2fd1354b4971fee7162be332c929cea1fbcaf84594f9f05f6c10749cda0d",
+      "git_blob": "a913ff64074ff112437349016ed61a77ee22abd3"
+    },
+    {
+      "role": "distinct_implementation_review",
+      "path": "n1/milestones/reviews/overlap_c11_c12_c13_20261205/implementation_review.md",
+      "bytes": 8922,
+      "sha256": "9ed86f2f91355b7268f77834739f2544a61b0fd7124fd7397b33c16a252b443c",
+      "git_blob": "92d0e83ef085d557510b3391dcee4623c15e7d10"
+    },
+    {
+      "role": "candidate_product",
+      "path": "/workspace/scratch/ececaaf898e8/scoring-candidate-36_2/ledger.json",
+      "bytes": 2156228,
+      "sha256": "ea8eb42b9b7890817e08a015673371df38f957135ec0d39fb16306115b212804",
+      "git_blob": "cd7cac793999bb15999859f902ad17de84ef4c99"
+    },
+    {
+      "role": "candidate_product",
+      "path": "/workspace/scratch/ececaaf898e8/scoring-candidate-36_2/assessment.json",
+      "bytes": 36860,
+      "sha256": "1d18d6e76a35bc7253825e2d0e86b25c26d7189fed0a2450d49acb978bd6d0fb",
+      "git_blob": "5fb6db742fd101669b22a50ac33bee98805a5d0a"
+    },
+    {
+      "role": "candidate_product",
+      "path": "/workspace/scratch/ececaaf898e8/scoring-candidate-36_2/README.md",
+      "bytes": 58234,
+      "sha256": "a28ac224c211fc2fcc7d03b453f67d866b255729cd5e9fae4e9b39a9ba7d0bfe",
+      "git_blob": "022c27f9b0d797ff9ade5e7fb8498b7aa72a0cda"
+    },
+    {
+      "role": "candidate_product",
+      "path": "/workspace/scratch/ececaaf898e8/scoring-candidate-36_2/catalog.md",
+      "bytes": 1432572,
+      "sha256": "9afdae3db97f7ab4e7af5f297462259974aa1afb1b0ceec3fde2b7defb42f2e6",
+      "git_blob": "6e661ef5b9360508fbab3ffe4343d0eb4a777419"
+    },
+    {
+      "role": "candidate_product",
+      "path": "/workspace/scratch/ececaaf898e8/scoring-candidate-36_2/obstructions.md",
+      "bytes": 43674,
+      "sha256": "a7642c0968860bdae97099cbf697e9c44e0ca7486a31ee5de0695bf3540dc710",
+      "git_blob": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab"
+    }
+  ]
+}

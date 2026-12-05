@@ -1,0 +1,245 @@
+{
+  "reviewer": "ChatGPT GPT-6 Astra Pro /root/current_basis",
+  "date": "2026-12-05",
+  "timezone": "Asia/Shanghai",
+  "scope": "Independent live GitHub merge observation and exact commit/tree/file bindings for both ledgers and all 25 published proof/supplier records; local bytes matched separately by independent checker.",
+  "ledger_sources": [
+    {
+      "commit": "6efdd39587b3e389dc55120e251261527efd5f2a",
+      "commit_tree": "60a7ee2d4f4ea249501e0c57d7c192587e895563",
+      "path": "n1/milestones/ledger.json",
+      "blob_sha": "3bae03f50b7c396e677c6d32aaa4887ad47d7a6f",
+      "bytes": 2105746,
+      "tree_chain": [
+        {
+          "path": "",
+          "sha": "60a7ee2d4f4ea249501e0c57d7c192587e895563"
+        },
+        {
+          "path": "n1",
+          "sha": "cefa6d783f5fd5f6cad1f3e611e068a4f7b1e35a"
+        },
+        {
+          "path": "n1/milestones",
+          "sha": "12cba1e34d280787c95e829b0b70b42ff4d7d783"
+        }
+      ],
+      "method": "Independent GitHub Git commit and exact nonrecursive tree traversal"
+    },
+    {
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "commit_tree": "9c9091c35534ece4e4633e93adaf4adf484f16eb",
+      "path": "n1/milestones/ledger.json",
+      "blob_sha": "0e11a9da2ace218beba985fdaf6dca46a75d5057",
+      "bytes": 2099060,
+      "tree_chain": [
+        {
+          "path": "",
+          "sha": "9c9091c35534ece4e4633e93adaf4adf484f16eb"
+        },
+        {
+          "path": "n1",
+          "sha": "c7e12036526736f85e604752fcb727768843bccc"
+        },
+        {
+          "path": "n1/milestones",
+          "sha": "276c44ba76ba02b3b526c61c34ac5500053c7e33"
+        }
+      ],
+      "method": "Independent GitHub Git commit and exact nonrecursive tree traversal"
+    }
+  ],
+  "research_publication": {
+    "pull_request": 321,
+    "merged": true,
+    "state": "closed",
+    "merge_commit": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095",
+    "merge_tree": "747dfbcf6bc8d33f7da81bfd0a53bc0ce3fdaf4f",
+    "head": "466dcf34ed6f70ddcd06ca9b8e1d2bb8f1de71b1"
+  },
+  "donor_publication": {
+    "pull_request": 268,
+    "state": "open",
+    "merged": false,
+    "current_head": "ae12917c99f31b989874130e83c09e3820355470",
+    "immutable_supplier_commit": "1d383577891aae0fb515c86c5817da9657528b94",
+    "supplier_tree": "e7e47d5e8bc1282888460e6ee5d4e9f5d7b930b2"
+  },
+  "scientific_sources": [
+    {
+      "commit": "1d383577891aae0fb515c86c5817da9657528b94",
+      "path": "n1/research/openai_november_reproduction_20261201/overlap/C04_FULL_SOURCE_SCHUR_AND_ROOTED_NORM.md",
+      "blob_sha": "8497573c13a93bec3cfa5aca769949ec03b0c01f",
+      "bytes": 14252,
+      "availability": "open_pull_request"
+    },
+    {
+      "commit": "1d383577891aae0fb515c86c5817da9657528b94",
+      "path": "n1/research/openai_november_reproduction_20261201/overlap/C07_EXACT_QUARTIC_HARD_FIBER_CHART.md",
+      "blob_sha": "a76dcaede34cd6937a0e54a1248c0a24b291a87d",
+      "bytes": 14371,
+      "availability": "open_pull_request"
+    },
+    {
+      "commit": "1d383577891aae0fb515c86c5817da9657528b94",
+      "path": "n1/research/openai_november_reproduction_20261201/overlap/EXACT_FIRST_COMPACT_REAL_COEFFICIENT_GAS.md",
+      "blob_sha": "2ab2e6d9431211000d31f548f6ea59e127593e75",
+      "bytes": 16079,
+      "availability": "open_pull_request"
+    },
+    {
+      "commit": "1d383577891aae0fb515c86c5817da9657528b94",
+      "path": "n1/research/openai_november_reproduction_20261201/overlap/GUARDED_CHUNK_NETWORK_EXPANSION.md",
+      "blob_sha": "076f60f1139c421823687f582f4d9afa046122e6",
+      "bytes": 8699,
+      "availability": "open_pull_request"
+    },
+    {
+      "commit": "1d383577891aae0fb515c86c5817da9657528b94",
+      "path": "n1/research/openai_november_reproduction_20261201/overlap/REAL_COARSE_JETS_OF_COMPACT_COEFFICIENT_GAS.md",
+      "blob_sha": "bc584e9c0b2b13110dc5350ff4b01bfa2c514103",
+      "bytes": 12341,
+      "availability": "open_pull_request"
+    },
+    {
+      "commit": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095",
+      "path": "n1/research/overlap_adjoint_20261205/continuation40/uv/check_closure_suppliers.py",
+      "blob_sha": "5b8c72856e6fd3c9f4e526fb3f6f2720e9044f5f",
+      "bytes": 11730,
+      "availability": "assessed_main"
+    },
+    {
+      "commit": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095",
+      "path": "n1/research/overlap_adjoint_20261205/continuation40/uv/full_real_output_extraction.md",
+      "blob_sha": "bc72f6c2bee444a82cdc8f815768874120553b2f",
+      "bytes": 23375,
+      "availability": "assessed_main"
+    },
+    {
+      "commit": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095",
+      "path": "n1/research/overlap_adjoint_20261205/continuation40/uv/independent_C11_C13_scope_receipt.json",
+      "blob_sha": "d4cc22f04923ec64f3fecb81af96831b68c81bce",
+      "bytes": 11470,
+      "availability": "assessed_main"
+    },
+    {
+      "commit": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095",
+      "path": "n1/research/overlap_adjoint_20261205/continuation40/uv/independent_C11_C13_scope_review.md",
+      "blob_sha": "2dc83544d9e1d77ea362cc83a09c7d230c596e4b",
+      "bytes": 14684,
+      "availability": "assessed_main"
+    },
+    {
+      "commit": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095",
+      "path": "n1/research/overlap_adjoint_20261205/continuation40/uv/independent_C12_scope_receipt.json",
+      "blob_sha": "546352679838f042d444beaaa962aec63f65589b",
+      "bytes": 7395,
+      "availability": "assessed_main"
+    },
+    {
+      "commit": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095",
+      "path": "n1/research/overlap_adjoint_20261205/continuation40/uv/independent_C12_scope_review.md",
+      "blob_sha": "d7a725748709c6716f04f67032c0ee7fee73c8ea",
+      "bytes": 11741,
+      "availability": "assessed_main"
+    },
+    {
+      "commit": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095",
+      "path": "n1/research/overlap_adjoint_20261205/continuation40/uv/independent_exact_controls_replay.json",
+      "blob_sha": "10f631c2eeafa44a1cdeeac235b3e93e025c69af",
+      "bytes": 32112,
+      "availability": "assessed_main"
+    },
+    {
+      "commit": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095",
+      "path": "n1/research/overlap_adjoint_20261205/continuation40/uv/independent_intrinsic_geometry_review.md",
+      "blob_sha": "07caf0ce8d72ab5cb19570454aed0bcbd12d44ef",
+      "bytes": 8788,
+      "availability": "assessed_main"
+    },
+    {
+      "commit": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095",
+      "path": "n1/research/overlap_adjoint_20261205/continuation40/uv/intrinsic_hard_fiber_geometry.md",
+      "blob_sha": "a67850ec843abc8e7ffcdafa965e80ceb9f71194",
+      "bytes": 11739,
+      "availability": "assessed_main"
+    },
+    {
+      "commit": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095",
+      "path": "n1/research/overlap_adjoint_20261205/continuation40/uv/rare_tags_with_fixed_whitening.md",
+      "blob_sha": "d1af72aece0417379fe188d941534f2701f4c666",
+      "bytes": 21507,
+      "availability": "assessed_main"
+    },
+    {
+      "commit": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095",
+      "path": "n1/research/overlap_adjoint_20261205/continuation40/uv/real_compact_input_stability.md",
+      "blob_sha": "4f776fdb0ac84fb26cc9fa1ad52fb621f1919874",
+      "bytes": 11898,
+      "availability": "assessed_main"
+    },
+    {
+      "commit": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095",
+      "path": "n1/research/overlap_adjoint_20261205/uv20_exact_blocking.md",
+      "blob_sha": "f1c9be16f985bef85869c7c86f04981537aa3ca4",
+      "bytes": 15763,
+      "availability": "assessed_main"
+    },
+    {
+      "commit": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095",
+      "path": "n1/research/overlap_adjoint_20261205/uv20_joint_density_norm.md",
+      "blob_sha": "b9f03cca635ca0720361e9cf3c80dad138fcb118",
+      "bytes": 9397,
+      "availability": "assessed_main"
+    },
+    {
+      "commit": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095",
+      "path": "n1/research/overlap_adjoint_20261205/verify_overlap.py",
+      "blob_sha": "a44feca2f350f0c68c8db0ff474cb7cbf8d9804b",
+      "bytes": 19261,
+      "availability": "assessed_main"
+    },
+    {
+      "commit": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095",
+      "path": "n1/research/stage40_connected_20261124/extraction/c12_criterion_review.md",
+      "blob_sha": "83ea69001d9182be90bd69ea759b6ae159521cc6",
+      "bytes": 13178,
+      "availability": "assessed_main"
+    },
+    {
+      "commit": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095",
+      "path": "n1/research/stage40_connected_20261124/extraction/c13_criterion_review.md",
+      "blob_sha": "4e7c03f860ddf612eb9c8f2b387fd921939a82fb",
+      "bytes": 8622,
+      "availability": "assessed_main"
+    },
+    {
+      "commit": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095",
+      "path": "n1/research/stage40_connected_20261124/extraction/cover_templates_and_bulk_jets.md",
+      "blob_sha": "3ff20beb76acd33692f4183f245df5f404adf714",
+      "bytes": 10377,
+      "availability": "assessed_main"
+    },
+    {
+      "commit": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095",
+      "path": "n1/research/stage40_connected_20261124/extraction/finite_cutoff_gauge_probes_certificate.json",
+      "blob_sha": "4d7d4cac645fbbbff8a41714a8ae44df8e96c615",
+      "bytes": 268293,
+      "availability": "assessed_main"
+    },
+    {
+      "commit": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095",
+      "path": "n1/research/stage40_connected_20261124/extraction/full_output_finite_cutoff_extraction.md",
+      "blob_sha": "3b701c067fb09af299a58fd8208c081eb902c5f2",
+      "bytes": 19066,
+      "availability": "assessed_main"
+    },
+    {
+      "commit": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095",
+      "path": "n1/research/stage40_connected_20261124/extraction/summed_scalar_ward_and_chern_simons.md",
+      "blob_sha": "cb52063324be09f56871f9149d9218d4f744de34",
+      "bytes": 12866,
+      "availability": "assessed_main"
+    }
+  ]
+}

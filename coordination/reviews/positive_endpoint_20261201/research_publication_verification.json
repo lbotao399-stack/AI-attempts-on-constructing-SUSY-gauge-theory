@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "review_type": "Publication and hosted execution verification",
+  "verifier": "ChatGPT, GPT-6 Astra Pro; /root",
+  "human_operator": "Li Botao",
+  "date": "2026-12-01",
+  "timezone": "Asia/Shanghai",
+  "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "research_pull_request": 239,
+  "proof_commit": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+  "proof_tree": "5781a42cae9591be109955d27a4f18e8b06a3f0b",
+  "expected_git_tree_independently_reconstructed": true,
+  "changed_blobs_remotely_matched": 27,
+  "output_leaf_count": 4760,
+  "prior_discussion_prefix_preserved": true,
+  "canonical_input_assessment_preserved": true,
+  "hosted_gate": {
+    "workflow_run": 46640946247,
+    "job_id": 142619627756,
+    "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/actions/runs/46640946247/job/142619627756",
+    "conclusion": "success",
+    "output_checkout": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+    "assessment_input_checkout": "38a2fa6955acf2749efdc01bd12a8e0d4ea0123f",
+    "external_input_checkout": "375d6163f41b28920b69e719b300b5aaa38eb3a5",
+    "frozen_files": 23,
+    "original_input_blobs": 14,
+    "primary_exact_groups": 8,
+    "reviewed_score": "1012/25",
+    "reported_worktree_unchanged": true
+  },
+  "research_workflows": [
+    {
+      "id": 46640946508,
+      "name": "B08 full-current margins and conditional source comparison",
+      "conclusion": "success"
+    },
+    {
+      "id": 46640946490,
+      "name": "B08 anchored mass and complete conditional Haar enclosure",
+      "conclusion": "success"
+    },
+    {
+      "id": 46640946548,
+      "name": "B08 complete signed variational trial",
+      "conclusion": "success"
+    },
+    {
+      "id": 46640946541,
+      "name": "B08 complete-current relative thermal control",
+      "conclusion": "success"
+    },
+    {
+      "id": 46640946139,
+      "name": "B08 complete translation characters and paired insertion",
+      "conclusion": "success"
+    },
+    {
+      "id": 46640946462,
+      "name": "B08 complete history exchange and thermal Gram",
+      "conclusion": "success"
+    },
+    {
+      "id": 46640946515,
+      "name": "B08 complete two-gap transition bounds",
+      "conclusion": "success"
+    },
+    {
+      "id": 46640946504,
+      "name": "Coordination consistency",
+      "conclusion": "success"
+    },
+    {
+      "id": 46640946503,
+      "name": "B08 conditional covariance and two-mass source comparison",
+      "conclusion": "success"
+    },
+    {
+      "id": 46640946590,
+      "name": "B08 complete inside-clover signed overlap",
+      "conclusion": "success"
+    },
+    {
+      "id": 46640946383,
+      "name": "B08 physical magnetic bound and complete Ward remainder",
+      "conclusion": "success"
+    },
+    {
+      "id": 46640946536,
+      "name": "B08 complete signed longitudinal covariance",
+      "conclusion": "success"
+    },
+    {
+      "id": 46640946247,
+      "name": "B08 explicit original positive endpoint",
+      "conclusion": "success"
+    }
+  ],
+  "additional_completion_credit_from_replays": 0,
+  "scientific_acceptance": "Separately attributed mathematical and criterion review at the immutable proof commit.",
+  "scoring_application": "Separate scoring pull request; no merged-status claim."
+}

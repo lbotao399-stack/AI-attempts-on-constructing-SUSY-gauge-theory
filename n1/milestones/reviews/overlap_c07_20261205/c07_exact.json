@@ -1,0 +1,59 @@
+{
+  "map_version": "1.6.0",
+  "proof_pr": 268,
+  "main": "0cf98dbeae3f3b2f29768e2fa932c0d4fb722cf8",
+  "tree": "f38caca3d079f6a7d7c90e9405426480c27dacbe",
+  "gate": "C07",
+  "scope_review": "64178ed36569f648975bedcbabf28ec0d0949a8c:n1/research/openai_november_reproduction_20261201/overlap/C07_OPEN_CURVED_INDEPENDENT_ACCEPTANCE.md",
+  "sources": [
+    {
+      "commit": "79e9a5928e8d38413b1769e44d37c2ac7a2a311d",
+      "path": "n1/research/openai_november_reproduction_20261201/overlap/C07_ACTUAL_LOCAL_PEIERLS_EXPONENTIAL_MOMENTS.md",
+      "filename": "C07_ACTUAL_LOCAL_PEIERLS_EXPONENTIAL_MOMENTS.md",
+      "kind": "proof_note",
+      "sections": "Actual normalized Peierls construction and joint local energy moments",
+      "scope": "Original hard fiber, actual compact collar and full positive lifted Pfaffian; local weight cost without volume suppression.",
+      "git_blob": "03d104499faf6feb79c237da6a8d83766a3d9db0",
+      "sha256": "068fbbe91d4c2db238f676c25f033308afb587fa2d8f3295427ed39d39597ebe"
+    },
+    {
+      "commit": "64178ed36569f648975bedcbabf28ec0d0949a8c",
+      "path": "n1/research/openai_november_reproduction_20261201/overlap/OVERLAP_C07_FULL_COMPACT_FLAT_HARD_REPLICA.md",
+      "filename": "OVERLAP_C07_FULL_COMPACT_FLAT_HARD_REPLICA.md",
+      "kind": "proof_note",
+      "sections": "Endpoint atom locality, exact whitening, replica bounds, and all signed quartic pairings",
+      "scope": "Complete raw interleaved Grassmann density, connected rooted spin/color/position bound under the whole compact conditional measure.",
+      "git_blob": "2208de1d7281ded26c3e0dd12a57b965c58e720b",
+      "sha256": "21934c6dd8c29f6ef1a83d405cde5241019491882b2a01a5e1b7e4a3e50a02d3"
+    },
+    {
+      "commit": "64178ed36569f648975bedcbabf28ec0d0949a8c",
+      "path": "n1/research/openai_november_reproduction_20261201/overlap/OVERLAP_C07_OPEN_CURVED_HARD_FIBER_EXTENSION.md",
+      "filename": "OVERLAP_C07_OPEN_CURVED_HARD_FIBER_EXTENSION.md",
+      "kind": "proof_note",
+      "sections": "Genuine open real curved stationary recentering and gauge saturation",
+      "scope": "Uniform nonzero coarse-link neighborhood of flat torons, with radius independent of coupling and volume, not just a flat locus.",
+      "git_blob": "75055b9aac040be7c3a27d10dd019e86e01d85aa",
+      "sha256": "898f7ded23126d3e6889aa10956298f9bb2e15bbe5d092f1820f565c63bf5038"
+    },
+    {
+      "commit": "64178ed36569f648975bedcbabf28ec0d0949a8c",
+      "path": "n1/research/openai_november_reproduction_20261201/overlap/C07_OPEN_CURVED_INDEPENDENT_ACCEPTANCE.md",
+      "filename": "C07_OPEN_CURVED_INDEPENDENT_ACCEPTANCE.md",
+      "kind": "scope_review",
+      "sections": "All three unchanged original C07 clauses and independent curved proof replay",
+      "scope": "Distinct analytic review; accepted C07 on adjoint overlap only.",
+      "git_blob": "ed3a6aa4690bfc6e878e447665cfaab49c9fa020",
+      "sha256": "f5dd893dc9210f6ad6f7efc4078916cf5faca5bc01f769efa787383a856b67d9"
+    }
+  ],
+  "conclusion": "The full compact physical first hard fiber on a genuine fixed-real small curved coarse neighborhood gives the complete fourth Grassmann-degree coefficient with all three signed pairings. Factoring the exact averaged quadratic leaves a connected four-gluino interaction whose full spin/color/position kernel is bounded in an exponentially weighted rooted norm by C g^2, uniform in lattice volume, on the original conditional lift.",
+  "hypotheses": [
+    "Actual exact factor-three hard products and based forest, original Wilson factor, compact smooth gauge collar, AP time, complete positive source-free lifted Pfaffian Pf(C_f L_U), and closed C04/C05. The retained Grassmann and mixed-source factors stay exact.",
+    "A fixed uniform nonzero real coarse link neighborhood of each flat toron after its true stationary fine recenter, with gauge saturation, bounded admitted nonnegative m and sufficiently weak g. Disconnected raw pair products are recorded separately; the original physical unlifted Pfaffian is retained under exact coarse Grassmann integration."
+  ],
+  "exclusions": [
+    "No transfer to native routes or Wilson, no claim on arbitrary plaquette-small coarse fields, all-degree coarse analytic closure, physical signed marginal covariance, later-step trajectory, or continuum Ward conservation."
+  ],
+  "next": "Carry the complete compact local quartic and genuine gauge/source normalization into a compatible next-step input and control the remaining relevant channels."
+}

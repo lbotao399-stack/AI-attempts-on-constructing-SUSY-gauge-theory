@@ -1,0 +1,15 @@
+{
+  "kind": "exact finite noncommuting word controls; not an analytic proof",
+  "result": "pass",
+  "word_equalities": 1296,
+  "fine_reference_plaquette_equalities": 10206,
+  "hard_coarse_product_equalities": 84,
+  "maximum_internal_fill": 6,
+  "maximum_crossing_fill": 18,
+  "arithmetic": "integer lattice coordinates and ordered free-group cancellation",
+  "retained": "all 324 residual-coordinate/direction types; universal cover and periodic repetitions",
+  "sha256": {
+    "check_intrinsic_forest_words.py": "46fc04127b195d6be2595ba7e5f0e842f5c386909e824c559d4813fa3789c107",
+    "intrinsic_hard_fiber_geometry.md": "a2bd103bfbff34bd7bc5d98c8c2890f8e516f97be33d6eac873abc1640dc7348"
+  }
+}

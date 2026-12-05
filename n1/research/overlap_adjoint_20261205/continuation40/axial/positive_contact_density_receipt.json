@@ -1,0 +1,218 @@
+{
+  "status": "passed",
+  "date": "2026-12-05",
+  "timezone": "Asia/Shanghai",
+  "author": "ChatGPT GPT-6 Astra Pro /root/axial_index",
+  "human_operator": "Li Botao",
+  "arithmetic": "Exact rational and polynomial SymPy; floats explicitly excluded",
+  "checks": 2064,
+  "complete_contact_density_coefficients": 1024,
+  "models": [
+    {
+      "model": "nonreal_index_zero",
+      "dimension": 8,
+      "body": "256/625",
+      "nonzero_coefficients": [
+        {
+          "indices": [],
+          "coefficient": "256/625"
+        },
+        {
+          "indices": [
+            0,
+            7
+          ],
+          "coefficient": "-192/625"
+        },
+        {
+          "indices": [
+            1,
+            6
+          ],
+          "coefficient": "192/625"
+        },
+        {
+          "indices": [
+            2,
+            5
+          ],
+          "coefficient": "192/625"
+        },
+        {
+          "indices": [
+            3,
+            4
+          ],
+          "coefficient": "-192/625"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            6,
+            7
+          ],
+          "coefficient": "-144/625"
+        },
+        {
+          "indices": [
+            0,
+            2,
+            5,
+            7
+          ],
+          "coefficient": "-144/625"
+        },
+        {
+          "indices": [
+            0,
+            3,
+            4,
+            7
+          ],
+          "coefficient": "144/625"
+        },
+        {
+          "indices": [
+            1,
+            2,
+            5,
+            6
+          ],
+          "coefficient": "144/625"
+        },
+        {
+          "indices": [
+            1,
+            3,
+            4,
+            6
+          ],
+          "coefficient": "-144/625"
+        },
+        {
+          "indices": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "coefficient": "-144/625"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            5,
+            6,
+            7
+          ],
+          "coefficient": "-108/625"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            3,
+            4,
+            6,
+            7
+          ],
+          "coefficient": "108/625"
+        },
+        {
+          "indices": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            7
+          ],
+          "coefficient": "108/625"
+        },
+        {
+          "indices": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "coefficient": "-108/625"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "coefficient": "81/625"
+        }
+      ]
+    },
+    {
+      "model": "all_physical_zero_modes",
+      "dimension": 8,
+      "body": "1",
+      "nonzero_coefficients": [
+        {
+          "indices": [],
+          "coefficient": "1"
+        }
+      ]
+    },
+    {
+      "model": "all_cutoff_modes",
+      "dimension": 8,
+      "body": "0",
+      "nonzero_coefficients": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "coefficient": "1"
+        }
+      ]
+    },
+    {
+      "model": "index_four",
+      "dimension": 8,
+      "body": "0",
+      "nonzero_coefficients": [
+        {
+          "indices": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "coefficient": "-1"
+        }
+      ]
+    }
+  ],
+  "scope": "Finite full-coordinate algebraic controls; positivity of the original full gauge integral uses the analytic free-AP open-patch proof",
+  "excluded_claims": [
+    "C13 local joint action",
+    "Uniform conditional inverse body",
+    "B08 full mass identification"
+  ],
+  "proof_sha256": "d74b5f4bf7ae68e7e8ea331f1e2041653a6b61620a5c657c26fc7b95690decab",
+  "script_sha256": "d4233d9204010ae261ccbdce21e056894fea99874f1d1d9f27d8b71aea80c2b3",
+  "helper_sha256": "4d5624dde3355d3db30c7808239791d8b209af34294f693ff776ba7ed094ccfb"
+}

@@ -1,0 +1,13 @@
+{
+  "reviewer": "GPT-6 Astra Pro /root/overlap_measure",
+  "human_operator": "Li Botao",
+  "date": "2026-12-05",
+  "review_scope": "Distinct internal analytic review of quantitative_normalization.md and pfaffian_gram_bound.md; replay of the authored finite checker, not independent implementation.",
+  "command": "python3 -I -B n1/research/overlap_adjoint_20261205/verify_pfaffian_gram.py --output /workspace/scratch/7fde65b52432/gram_measure_reviewer.json",
+  "exit_code": 0,
+  "status": "passed",
+  "source_sha256": "eb52cdb76e73a2be1a5d6d7ce4a3df1d2e5d0c6f2a3a60156c6d62950fa78703",
+  "exact_check_count": 28,
+  "arithmetic": "Exact SymPy rational/complex-rational arithmetic; no floating calculation",
+  "construction_credit": 0
+}

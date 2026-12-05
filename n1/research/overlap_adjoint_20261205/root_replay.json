@@ -1,0 +1,318 @@
+{
+  "status": "passed",
+  "author": "GPT-6 Astra Pro /root/overlap_verifier",
+  "human_operator": "Li Botao",
+  "input_main_commit": "496b64b7c802cf87e13431a8b22630ea45a352a2",
+  "donor_commit": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+  "spin_source": "YM/CF/Lattice/Cliff.lean",
+  "source_sha256": "1103aa31ae886164280ab30b179e12f8f30d126196d98dcd5ca526adff94966a",
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "sympy": "1.14.0"
+  },
+  "arithmetic_scope": "Symbolic rational checks and floating-point complete finite-lattice diagnostics are reported separately. No numerical diagnostic is an analytic uniform theorem.",
+  "float_entry_tolerance": 2e-10,
+  "boundary_conditions": "Spatial periodic; temporal antiperiodic at direction 4 seam only.",
+  "order": "Lexicographic site, then donor spin, then adjoint color.",
+  "source_orientation": "C=spinJ^{-1} grading=-spinJ grading; divide every raw Pfaffian/source coefficient by Pf(C), a fixed sign.",
+  "exact_algebra": {
+    "symbolic_count": 59,
+    "floating_algorithm_cross_checks": 1,
+    "checks": [
+      "gamma_1_Hermitian",
+      "gamma_1_spinJ",
+      "gamma_1_charge",
+      "Clifford_1_1",
+      "Clifford_1_2",
+      "Clifford_1_3",
+      "Clifford_1_4",
+      "gamma_2_Hermitian",
+      "gamma_2_spinJ",
+      "gamma_2_charge",
+      "Clifford_2_2",
+      "Clifford_2_3",
+      "Clifford_2_4",
+      "gamma_3_Hermitian",
+      "gamma_3_spinJ",
+      "gamma_3_charge",
+      "Clifford_3_3",
+      "Clifford_3_4",
+      "gamma_4_Hermitian",
+      "gamma_4_spinJ",
+      "gamma_4_charge",
+      "Clifford_4_4",
+      "grading_product",
+      "spinJ_square",
+      "C_skew",
+      "C_unitary",
+      "C_site_color_Pfaffian",
+      "rational_SU2_axis_0_unitary",
+      "rational_SU2_axis_0_det",
+      "rational_Ad_axis_0_real",
+      "rational_Ad_axis_0_orthogonal",
+      "rational_Ad_axis_0_det",
+      "rational_SU2_axis_1_unitary",
+      "rational_SU2_axis_1_det",
+      "rational_Ad_axis_1_real",
+      "rational_Ad_axis_1_orthogonal",
+      "rational_Ad_axis_1_det",
+      "rational_SU2_axis_2_unitary",
+      "rational_SU2_axis_2_det",
+      "rational_Ad_axis_2_real",
+      "rational_Ad_axis_2_orthogonal",
+      "rational_Ad_axis_2_det",
+      "rational_full_field_plaquette_bound",
+      "four_mode_GW",
+      "four_mode_reality",
+      "four_mode_index_two",
+      "four_mode_Z4_Jacobian_minus_one",
+      "four_mode_vacuum_m",
+      "four_mode_saturated_source_nonzero",
+      "actual_holonomy_charged_temporal_square",
+      "actual_holonomy_charged_zero_basis",
+      "actual_holonomy_eight_kernel_orientation",
+      "actual_holonomy_full_mode_count",
+      "eight_mode_rational_GW",
+      "eight_mode_rational_reality",
+      "eight_mode_rational_massless_axial",
+      "eight_mode_rational_massive_axial_order",
+      "eight_mode_generator_square",
+      "eight_mode_Pfaffian_polynomial",
+      "Pfaffian_elimination_against_exact"
+    ],
+    "scope": "Exact SymPy identities except the explicitly named elimination cross-check.",
+    "four_mode_saturated_source": "vacuum=m; normalized coefficient of lambda_1 lambda_2 is -1 at every m; index=2"
+  },
+  "complete_lattice_diagnostics": [
+    {
+      "background": "free",
+      "dimension": 192,
+      "sites": 16,
+      "spin_components": 4,
+      "adjoint_colors": 3,
+      "plaquette_caps": {
+        "fundamental": 0.0,
+        "adjoint": 0.0
+      },
+      "H_squared_minimum": 0.9999999999999898,
+      "H_norm": 6.082762530298228,
+      "identity_errors": {
+        "GW": 1.5959455978986625e-15,
+        "gamma5_Hermiticity": 0.0,
+        "real_structure": 9.71445146547012e-16,
+        "charge_transpose": 9.71445146547012e-16,
+        "Majorana_skew": 9.71445146547012e-16,
+        "axial_action_invariance": 7.667477763817487e-16,
+        "normality": 3.3576218709822856e-16
+      },
+      "overlap_nullity_at_threshold_1e-11": 0,
+      "index_trace": {
+        "real": 4.773959005888173e-15,
+        "imag": 0.0
+      },
+      "mass_continuations": [
+        {
+          "m": 0.0,
+          "oriented_direct_Pfaffian_real": 0.004310349906172358,
+          "oriented_direct_Pfaffian_imag": 0.0,
+          "smallest_singular_value": 0.7071067811865466,
+          "Hermitian_part_minimum": 0.4999999999999978,
+          "massive_axial_defect_error": 7.667477763817487e-16,
+          "Pfaffian_square_vs_determinant_log_error": 1.0658141036401503e-14,
+          "exact_spectral_formula_float_error": 8.673617379884035e-18
+        },
+        {
+          "m": 0.0625,
+          "oriented_direct_Pfaffian_real": 0.004435121331879187,
+          "oriented_direct_Pfaffian_imag": 0.0,
+          "smallest_singular_value": 0.7084865030471634,
+          "Hermitian_part_minimum": 0.5312499999999981,
+          "massive_axial_defect_error": 7.667477763817487e-16,
+          "Pfaffian_square_vs_determinant_log_error": 3.552713678800501e-15,
+          "exact_spectral_formula_float_error": 6.938893903907228e-18
+        },
+        {
+          "m": 0.25,
+          "oriented_direct_Pfaffian_real": 0.006732599688623446,
+          "oriented_direct_Pfaffian_imag": 0.0,
+          "smallest_singular_value": 0.7288689868556615,
+          "Hermitian_part_minimum": 0.6249999999999976,
+          "massive_axial_defect_error": 7.840950111415168e-16,
+          "Pfaffian_square_vs_determinant_log_error": 1.5987211554602254e-14,
+          "exact_spectral_formula_float_error": 8.673617379884035e-19
+        },
+        {
+          "m": 1.0,
+          "oriented_direct_Pfaffian_real": 1.0,
+          "oriented_direct_Pfaffian_imag": 0.0,
+          "smallest_singular_value": 1.0,
+          "Hermitian_part_minimum": 1.0,
+          "massive_axial_defect_error": 8.326672684688674e-16,
+          "Pfaffian_square_vs_determinant_log_error": 0.0,
+          "exact_spectral_formula_float_error": 0.0
+        }
+      ]
+    },
+    {
+      "background": "curved_rational",
+      "dimension": 192,
+      "sites": 16,
+      "spin_components": 4,
+      "adjoint_colors": 3,
+      "plaquette_caps": {
+        "fundamental": 0.001581138473822037,
+        "adjoint": 0.003162275959432819
+      },
+      "H_squared_minimum": 0.9991243747082326,
+      "H_norm": 6.083128434848785,
+      "identity_errors": {
+        "GW": 2.4424906541753444e-15,
+        "gamma5_Hermiticity": 0.0,
+        "real_structure": 7.771561172376096e-16,
+        "charge_transpose": 7.771561172376096e-16,
+        "Majorana_skew": 7.771561172376096e-16,
+        "axial_action_invariance": 6.21771137003535e-16,
+        "normality": 4.504740046005174e-16
+      },
+      "overlap_nullity_at_threshold_1e-11": 0,
+      "index_trace": {
+        "real": 9.658940314238862e-15,
+        "imag": 0.0
+      },
+      "mass_continuations": [
+        {
+          "m": 0.0,
+          "oriented_direct_Pfaffian_real": 0.004310365861970884,
+          "oriented_direct_Pfaffian_imag": 9.767997510796347e-19,
+          "smallest_singular_value": 0.7069788628011662,
+          "Hermitian_part_minimum": 0.49981911244762994,
+          "massive_axial_defect_error": 6.281065137442941e-16,
+          "Pfaffian_square_vs_determinant_log_error": 8.881784197001252e-15
+        },
+        {
+          "m": 0.0625,
+          "oriented_direct_Pfaffian_real": 0.0044351376259467844,
+          "oriented_direct_Pfaffian_imag": 8.947457936329686e-19,
+          "smallest_singular_value": 0.7083593325704344,
+          "Hermitian_part_minimum": 0.5310804179196527,
+          "massive_axial_defect_error": 8.635786135685517e-16,
+          "Pfaffian_square_vs_determinant_log_error": 1.7763568394002505e-15
+        },
+        {
+          "m": 0.25,
+          "oriented_direct_Pfaffian_real": 0.006732621758618612,
+          "oriented_direct_Pfaffian_imag": 8.764066388595843e-19,
+          "smallest_singular_value": 0.7287526452230916,
+          "Hermitian_part_minimum": 0.6248643343357225,
+          "massive_axial_defect_error": 6.803919375824221e-16,
+          "Pfaffian_square_vs_determinant_log_error": 0.0
+        },
+        {
+          "m": 1.0,
+          "oriented_direct_Pfaffian_real": 1.0,
+          "oriented_direct_Pfaffian_imag": 0.0,
+          "smallest_singular_value": 1.0,
+          "Hermitian_part_minimum": 1.0,
+          "massive_axial_defect_error": 8.819586529781976e-16,
+          "Pfaffian_square_vs_determinant_log_error": 0.0
+        }
+      ],
+      "gauge_covariance_errors": {
+        "H_covariance": 2.220446049250313e-15,
+        "overlap_covariance": 1.2212453270876722e-15,
+        "Pfaffian_invariance": 8.660346427473905e-15
+      }
+    },
+    {
+      "background": "flat_holonomy_with_zero_modes",
+      "dimension": 192,
+      "sites": 16,
+      "spin_components": 4,
+      "adjoint_colors": 3,
+      "plaquette_caps": {
+        "fundamental": 2.231687133607212e-16,
+        "adjoint": 4.463374267214424e-16
+      },
+      "H_squared_minimum": 0.9999999999999909,
+      "H_norm": 7.000000000000001,
+      "identity_errors": {
+        "GW": 1.7763568394002505e-15,
+        "gamma5_Hermiticity": 0.0,
+        "real_structure": 1.2212453270876722e-15,
+        "charge_transpose": 1.2212453270876722e-15,
+        "Majorana_skew": 1.2212453270876722e-15,
+        "axial_action_invariance": 9.367506770274758e-16,
+        "normality": 2.7507335487670433e-16
+      },
+      "overlap_nullity_at_threshold_1e-11": 8,
+      "index_trace": {
+        "real": -2.4424906541753444e-15,
+        "imag": 0.0
+      },
+      "mass_continuations": [
+        {
+          "m": 0.0,
+          "oriented_direct_Pfaffian_real": -1.4541347334681714e-64,
+          "oriented_direct_Pfaffian_imag": 0.0,
+          "smallest_singular_value": 6.6147712081486936e-18,
+          "Hermitian_part_minimum": -6.978623294468391e-16,
+          "massive_axial_defect_error": 9.367506770274758e-16,
+          "Pfaffian_square_vs_determinant_log_error": null,
+          "exact_spectral_formula_float_error": 1.4541347334681714e-64
+        },
+        {
+          "m": 0.0625,
+          "oriented_direct_Pfaffian_real": 2.507005217657683e-06,
+          "oriented_direct_Pfaffian_imag": 0.0,
+          "smallest_singular_value": 0.062499999999999584,
+          "Hermitian_part_minimum": 0.062499999999999424,
+          "massive_axial_defect_error": 9.280770596475918e-16,
+          "Pfaffian_square_vs_determinant_log_error": 1.4210854715202004e-14,
+          "exact_spectral_formula_float_error": 1.6093625997831706e-20
+        },
+        {
+          "m": 0.25,
+          "oriented_direct_Pfaffian_real": 0.0007376000977104864,
+          "oriented_direct_Pfaffian_imag": 0.0,
+          "smallest_singular_value": 0.2499999999999997,
+          "Hermitian_part_minimum": 0.2499999999999989,
+          "massive_axial_defect_error": 9.367506770274758e-16,
+          "Pfaffian_square_vs_determinant_log_error": 1.2434497875801753e-14,
+          "exact_spectral_formula_float_error": 7.48099499014998e-18
+        },
+        {
+          "m": 1.0,
+          "oriented_direct_Pfaffian_real": 1.0,
+          "oriented_direct_Pfaffian_imag": 0.0,
+          "smallest_singular_value": 1.0,
+          "Hermitian_part_minimum": 1.0,
+          "massive_axial_defect_error": 9.992007221626409e-16,
+          "Pfaffian_square_vs_determinant_log_error": 0.0,
+          "exact_spectral_formula_float_error": 0.0
+        }
+      ],
+      "full_bordered_source_saturation": {
+        "bordered_dimension": 200,
+        "ordered_source_count": 8,
+        "coefficient_real": 0.16274369628539292,
+        "coefficient_imag": 0.0,
+        "exact_coefficient": "(2*sqrt(17)/17 + 1/2)**6*(3*sqrt(37)/37 + 1/2)**2*(sqrt(5)/5 + 1/2)**6/4",
+        "exact_formula_float_error": 3.3306690738754696e-16,
+        "errors": {
+          "kernel": 4.163336342344337e-16,
+          "orthonormality": 7.472401093543873e-35
+        },
+        "orientation_note": "Eight ordered source forms: the bordered-Pfaffian insertion sign is (-1)^(8*7/2)=1."
+      }
+    }
+  ],
+  "excluded_claims": [
+    "interacting reflection positivity",
+    "continuum or thermodynamic construction",
+    "uniform normalized source bounds",
+    "index divisible by four for every admitted field",
+    "supersymmetry restoration",
+    "scientific score increase"
+  ]
+}

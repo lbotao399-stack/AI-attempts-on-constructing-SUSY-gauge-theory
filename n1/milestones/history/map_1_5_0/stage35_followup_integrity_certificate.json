@@ -1,0 +1,303 @@
+{
+  "baseline_commit": "a25ea6491ecb34f4d2ba52b31e75d47cc308b63a",
+  "proof_commit": "724a2c5c7779f23ca1ae4438220ff155008e53eb",
+  "assessed_main": "a3eea9cfaed4185718b40d410fa59f5ce72e2090",
+  "map_version": "1.0.0",
+  "milestones": 75,
+  "total_points": 100,
+  "frozen_core_fields": [
+    "map_version",
+    "completion_target",
+    "categories",
+    "routes",
+    "scoring",
+    "milestone id/category/title/weight/acceptance/dependencies"
+  ],
+  "baseline_core_sha256": "dce8f575980a2e71705f48da07c57d5c8118fee2acdfe9692e9e14cef850bf4d",
+  "new_core_sha256": "dce8f575980a2e71705f48da07c57d5c8118fee2acdfe9692e9e14cef850bf4d",
+  "core_unchanged": true,
+  "route_scores": {
+    "native_original": 24,
+    "native_corners": 26,
+    "wilson_majorana": 35
+  },
+  "status_changes": [
+    {
+      "milestone": "B10",
+      "route": "wilson_majorana",
+      "before": "open",
+      "after": "complete",
+      "point_delta": 1
+    },
+    {
+      "milestone": "C11",
+      "route": "wilson_majorana",
+      "before": "partial",
+      "after": "complete",
+      "point_delta": 2
+    }
+  ],
+  "new_proof_files": [
+    {
+      "path": "n1/research/stage35_followup_20261124/README.md",
+      "blob_sha": "453d2b0d595e8d661134abe6501763c86c74df07"
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/compact/README.md",
+      "blob_sha": "8f0f2dd9ae57c3d1b6665d508bd07eb16ad75b7f"
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/compact/all_compact_pfaffian_hessian.md",
+      "blob_sha": "c529766a770ad8a44bceff70879640b7f66ede86"
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/compact/connected_inverse_gram_independent_review.md",
+      "blob_sha": "d877b5f922ac151b17ba86681452e6c4a9fd1d8b"
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/compact/curved_gauge_hessian_independent_review.md",
+      "blob_sha": "6fd2e19afd5f84b25e49430ddcd067e5aedd37a5"
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/compact/curved_operator_independent_review.md",
+      "blob_sha": "ca2a1445fc34df13813b70622de6780eabbf2ac7"
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/compact/fixed_chart_operator_independent_review.md",
+      "blob_sha": "2bd9233d9f2f4c9e7e3bc4427a9a476f13597dd1"
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/compact/hierarchical_source_independent_review.md",
+      "blob_sha": "eab59cee1935a5d1f00b8d01541bbffd0179b412"
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/compact/local_normalized_surgery.md",
+      "blob_sha": "3c47caf78321598fdb7abb1977502a16a48f26c8"
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/compact/loop_reference_realization.md",
+      "blob_sha": "9ef0c298bd5026a677f4b973ccf9e642a58053fb"
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/compact/product_measure_cluster_independent_review.md",
+      "blob_sha": "69b42a50432622c318ff8a688a6f6c5043f51a5b"
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/compact/reference_and_free_family_independent_review.md",
+      "blob_sha": "149f5f08832d296e65173ef1ed18aa684dac4131"
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/compact/relative_collar_certificate.json",
+      "blob_sha": "523cbc8a0d08c6eea5b19447f00eb747484f06bf"
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/compact/remaining_gate_audit.md",
+      "blob_sha": "7d57fb176c87f31784d89bbe3d44814d8376ed17"
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/compact/rough_exterior_certificate.json",
+      "blob_sha": "62438360373af1cd2599bc5c2c63f6b16f111674"
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/compact/rough_exterior_obstruction.md",
+      "blob_sha": "9444039617ccb658cb4916aee04f293d85905642"
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/compact/ruelle_probability_application.md",
+      "blob_sha": "63f384f38b11bf73fdbbf0ceb65844e8a2120c7a"
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/compact/staircase_reconstruction.md",
+      "blob_sha": "b8cdec65ec46c515f8ab295caeaf78f8a58bb457"
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/compact/staircase_reconstruction_certificate.json",
+      "blob_sha": "e1f14a71f701253cc67b05ee5fd80eb9f54542c0"
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/compact/ultraviolet_tail_sum.md",
+      "blob_sha": "6abf937a14e90eb6db3367a0341dca87437894fb"
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/compact/verify_relative_collar.py",
+      "blob_sha": "7777af46a09c3e96e9e5e01b287c2618b936e1bc"
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/compact/verify_rough_exterior.py",
+      "blob_sha": "6b082d755d5bbbfb9e12d9f40b0a20fad791321e"
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/compact/verify_staircase_reconstruction.py",
+      "blob_sha": "4faffb991a208c42430702c68b8bb685c8cd1742"
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/compact/wilson_compatibility_independent_review.md",
+      "blob_sha": "0361d4483945d402b6c5c5cacc5788cb9899453a"
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/compact/work_packet.md",
+      "blob_sha": "6d76cd801acfc288654292d7cc47389118ddf2dd"
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/gauge/analytic_majorana_gram.md",
+      "blob_sha": "c3164539b470265661eadf373a58d913be1f58ac"
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/gauge/averaged_block_certificate.json",
+      "blob_sha": "e1e831d74ba86e6d1735bae091deaf68598d93c8"
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/gauge/averaged_compact_block.md",
+      "blob_sha": "6344e448e447f0f84770451e227539759b0bad19"
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/gauge/averaged_free_locality.md",
+      "blob_sha": "c227c9ca43adc8f652d7fd823401228d7b61e3f7"
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/gauge/composed_reference_atoms.md",
+      "blob_sha": "a724bbae5329bbc66501b1d6f76fac047841ad4f"
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/gauge/cover_quotient_gap.md",
+      "blob_sha": "38420d1e7756ca57b8ce4465931f4950d56363f4"
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/gauge/curved_fermion_reference.md",
+      "blob_sha": "f48ec5f0d8fe66dd541bceff5869ac7cfb942d92"
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/gauge/curved_gauge_hessian.md",
+      "blob_sha": "d5a0acb397a77c7ff8bb943f58013f08f280b699"
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/gauge/curved_operator_extension.md",
+      "blob_sha": "1e9a2b7d9826ec8757304489d361d0bf1aab961c"
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/gauge/kernel_normalization_review.md",
+      "blob_sha": "2fb291a85cd69000fab11733466de4349af5db03"
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/gauge/lohmann_domain_audit.md",
+      "blob_sha": "d4d25b31fe9f270ac5e63df0a74e59bad8d276ff"
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/gauge/non_gaussian_majorana_interface.md",
+      "blob_sha": "a778a2cb4d719929153268c1210fe65272ed0f76"
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/gauge/uniform_small_field_operator.md",
+      "blob_sha": "c911eae34dffd8f9a456675abf44cfe9cfcd2646"
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/gauge/verify_averaged_block.py",
+      "blob_sha": "8d82ec059c714ee472137bc383fdec50a1ec3fff"
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/gauge/work_packet.md",
+      "blob_sha": "434bbd78f51ad22efe32e9ac831970eabb9afe51"
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/kernel_normalization/curved_stationary_mean.md",
+      "blob_sha": "ca0630be564dfc587bec61e7a8f518a1cd9f53ad"
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/kernel_normalization/exact_normalization.md",
+      "blob_sha": "f60db8b4414337a3043aaf3f4ee9b10dd9dce3ec"
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/kernel_normalization/exact_reference_transport.md",
+      "blob_sha": "bcfc147dc42f4520710912083532f73efab2f0f8"
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/kernel_normalization/product_measure_cluster.md",
+      "blob_sha": "e92b419f14adad04f8533743bf84c22660a8f7c5"
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/kernel_normalization/signed_mass_independent_review.md",
+      "blob_sha": "773a334bed175c7fe2da05eec58937a6f835bd3c"
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/kernel_normalization/work_packet.md",
+      "blob_sha": "a06b5d660e644ee035808e5181fb04e86102dd2e"
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/score_audit.md",
+      "blob_sha": "77f37d2fcbe834f362dd4f5275ac5bd156df7e5c"
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/sources/averaged_kernel_source_corollary.md",
+      "blob_sha": "3ed99f6681158f24411bae9354d635020e572bab"
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/sources/compact_scope_review.md",
+      "blob_sha": "df0de6ccc339c0c2eea5b5ef5e1c413b1db9829d"
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/sources/conditional_density_and_full_sources.md",
+      "blob_sha": "2195f5cb7f72078265f789f89a6d5d365b467ab4"
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/sources/curved_fermion_reference_review.md",
+      "blob_sha": "26954dc83b7f347efa785c63ad944c4c8c40a093"
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/sources/curved_operator_source_review.md",
+      "blob_sha": "26ae95692bcacb3202aa09ec06b72fe2f1cbb264"
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/sources/curved_reconstruction_review.md",
+      "blob_sha": "2d8298e7e5c64aac6c9b229e259a9c2bd77e6574"
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/sources/curved_stationary_mean_review.md",
+      "blob_sha": "22462546f338639b9e75e4c9d82a51b0db645a6f"
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/sources/finite_support_inverse_logarithm.md",
+      "blob_sha": "fc26a238f6af3f1bff51bcd6ddf192445b4c1211"
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/sources/local_source_bounds_certificate.json",
+      "blob_sha": "f3e650bc6dc7ee9d3d5f0f9ba256391ad2864373"
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/sources/negative_mass_density_boundary.md",
+      "blob_sha": "85cc7f3d106b5d0128b463918045bdcca83f4cc6"
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/sources/regulator_compatibility_gate_review.md",
+      "blob_sha": "417dee933338d68ee9f292717f9735617c63be1d"
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/sources/signed_mass_transfer_boundary.md",
+      "blob_sha": "5505e61ed4326ebadd3e537e5408bbbfdee324da"
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/sources/static_charge_partition_bound.md",
+      "blob_sha": "77ffe1d1ffd721d7fe5e1aba7c023623b9de831f"
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/sources/verify_local_source_bounds.py",
+      "blob_sha": "6cb39b07d2d5ce48ad83692cede92e6dafe86eb5"
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/sources/wilson_source_compatibility.md",
+      "blob_sha": "50b42ec89ef245ab6de16727ec9f6831679ddab8"
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/sources/work_packet.md",
+      "blob_sha": "702c5710570d569db1ddfa0050dcac9759c5eb38"
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/upstream_scope.md",
+      "blob_sha": "fb3e15c0dc1a98ed268b7014ab97d00e39c91531"
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/verification_manifest.json",
+      "blob_sha": "9dc6a121789f2f652792f9c585e7c0887ce6525d"
+    }
+  ],
+  "scope": "Accounting and exact pinned blob inventory; not a mathematical proof certificate."
+}

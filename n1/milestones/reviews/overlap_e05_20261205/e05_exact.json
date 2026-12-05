@@ -1,0 +1,59 @@
+{
+  "map_version": "1.6.0",
+  "proof_pr": 268,
+  "main": "1b9218c3617f3ee430d083337779a104d99bf9a1",
+  "tree": "15f906f5546903ee6b24b951fb98ab1c16b4721c",
+  "gate": "E05",
+  "scope_review": "9aff3d193b84ed43b391d880cbf8002a843569e1:n1/research/openai_november_reproduction_20261201/overlap/E05_AMENDED_INDEPENDENT_BYTE_ACCEPTANCE.md",
+  "sources": [
+    {
+      "commit": "9aff3d193b84ed43b391d880cbf8002a843569e1",
+      "path": "n1/research/openai_november_reproduction_20261201/overlap/E05_FIRST_LIFT_CURRENT_LOCAL_SUBTRACTION.md",
+      "filename": "E05_FIRST_LIFT_CURRENT_LOCAL_SUBTRACTION.md",
+      "kind": "proof_note",
+      "sections": "Complete original first-lift conditional contraction, AP Taylor subtraction and spectral/finite-path locality",
+      "scope": "Exact physical high-covariance contraction and full source retention through zero modes.",
+      "git_blob": "a394fa5d0ee7113ad2e95b3e26e2b2327f7fab25",
+      "sha256": "cc3e96a7d5bb3666a7d15e1c8b2d1a1004268500cd9676a2ca8eca7cb9709e60"
+    },
+    {
+      "commit": "36869335b88483138338c0d01c9f582b265069a5",
+      "path": "n1/research/openai_november_reproduction_20261201/overlap/E05_PHYSICAL_AP_FULL_LEFT_TAG_ADDENDUM.md",
+      "filename": "E05_PHYSICAL_AP_FULL_LEFT_TAG_ADDENDUM.md",
+      "kind": "proof_note",
+      "sections": "AP endpoint sheets and all ordered left tags",
+      "scope": "Exact scalar source factor and sign, including raw partition zeros.",
+      "git_blob": "3cfaf58c6add7dac6761e289a768adfe629da4c4",
+      "sha256": "a4fb7422602f4f35c91a15e5a7a98b6e82540ece980fae5686c37bdc9ff5bad4"
+    },
+    {
+      "commit": "36869335b88483138338c0d01c9f582b265069a5",
+      "path": "n1/research/openai_november_reproduction_20261201/overlap/INDEPENDENT_REVIEW_E05_LITERAL.md",
+      "filename": "INDEPENDENT_REVIEW_E05_LITERAL.md",
+      "kind": "scope_review",
+      "sections": "Literal E05 criteria and exact independent replay",
+      "scope": "Distinct analytic scope review including 4,781 assertions.",
+      "git_blob": "3173d486fef6cd65f72241104c424f7f77890e0c",
+      "sha256": "aecc64eecdde37c4c9cfcaf992cb124529c924b3c50041f22a7b1a51478493d4"
+    },
+    {
+      "commit": "9aff3d193b84ed43b391d880cbf8002a843569e1",
+      "path": "n1/research/openai_november_reproduction_20261201/overlap/E05_AMENDED_INDEPENDENT_BYTE_ACCEPTANCE.md",
+      "filename": "E05_AMENDED_INDEPENDENT_BYTE_ACCEPTANCE.md",
+      "kind": "scope_review",
+      "sections": "Amended author source byte acceptance",
+      "scope": "Independent amended AP/source verdict tied to exact author blob a394fa5d0ee7113ad2e95b3e26e2b2327f7fab25.",
+      "git_blob": "d512ecb0e4554248871a1c618cb1d251a651d4b2",
+      "sha256": "07148bc2eca69d9807b43df894d547347f662f600cf616f812d6dac0b1484486"
+    }
+  ],
+  "conclusion": "The actual overlap first physical lift gives a gauge-covariant local high-current subtraction before gauge integration, while preserving the full retained AP source and every physical zero-mode stratum. The normalized fixed-volume remainder is O(a^2 log N) with optional physical g^-2, and the locality radius is O(a(log N)^2).",
+  "hypotheses": [
+    "Use original regulated E02 currents, original positive gauge/Pfaffian normalization, full C04 source-level blocking and C01/C02 actual uniform gap/locality. Geometry admits the first factor-three block, real m≥0 on the stated bounded same physical domain, and physical AP tests on a fixed four-torus.",
+    "Local fixed-coefficient gauge-covariant endpoint rows; arbitrary bounded gauge spectator as an external factor under the same original measure. All signed source and scalar terms proven before integration, no physical-inverse division."
+  ],
+  "exclusions": [
+    "No assertion of a physical spectral projector, uniform all-scale RG, new critical mass, arbitrary operator-valued contacts, continuum current conservation or Wilson transfer."
+  ],
+  "next": "Relate the exact locally subtracted high term and retained source to the full renormalized Ward hierarchy on an actual interacting trajectory."
+}

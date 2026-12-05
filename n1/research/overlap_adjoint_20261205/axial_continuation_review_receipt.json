@@ -1,0 +1,43 @@
+{
+  "reviewer": "ChatGPT GPT-6 Astra Pro /root/overlap_density",
+  "author_reviewed": "ChatGPT GPT-6 Astra Pro /root/overlap_axial",
+  "human_operator": "Li Botao (李博滔)",
+  "date": "2026-12-05",
+  "timezone": "Asia/Shanghai",
+  "review_type": "Distinct internal AI analytic scope review and independent execution of the authored exact checker; not an independent checker implementation",
+  "decision": "accepted at stated scope, no mathematical correction requested",
+  "reviewed_proof": "axial_continuation.md",
+  "reviewed_proof_sha256": "54bbdabad659e08cacff83c8a5f096945d9f0e254a5c7c14afd2df1cf05e478e",
+  "review_text_sha256": "dc8089b76f483b246ee4656064a9f01aef2f484d9a1682d6a42c1d0505dcb40b",
+  "code_sha256": "532ca27586da28210d3cce3c0b374344fe92be973deee532155fc1a38468fd97",
+  "author_editorial_change_verified": "The phrase scalar matrix was corrected to positive semidefinite matrix with only a line-wrap change; inverse reconstruction reproduces the initially reviewed proof hash.",
+  "command": "python3 -I -B n1/research/overlap_adjoint_20261205/axial_continuation_check.py --output /workspace/scratch/7fde65b52432/axial_density_review_replay.json",
+  "exit_code": 0,
+  "replay_status": "passed",
+  "exact_checks_passed": 47,
+  "arithmetic": "Exact SymPy rational/complex-rational and polynomial arithmetic; no floating calculations",
+  "sympy_version": "1.14.0",
+  "finite_replay_scope": "Both complete declared algebraic models; selected ordered source-row products at each even degree; scalar polynomial and endpoint matrix identities. Models are not claimed admitted gauge fields.",
+  "analytic_accepted": [
+    "Full-field order-dividing-four transformation with identity action on retained cutoff eigenspace",
+    "Exact all-mass congruence and complete Grassmann-source identity with the original index Jacobian",
+    "Actual admitted 2^4 flat-family discontinuity",
+    "Actual free thermal first-locality-moment lower bound N_0 sqrt(2+sqrt(3))/(2 pi)"
+  ],
+  "primary_source_independently_read": {
+    "doi": "10.1103/PhysRevD.109.014502",
+    "url": "https://scoap3-prod-backend.s3.cern.ch/media/files/82521/10.1103/PhysRevD.109.014502.pdf",
+    "sections": [
+      "III D 2, Eqs.73-75",
+      "Printed pages10-11 branch-cut and pseudo-Luescher discussion"
+    ]
+  },
+  "excluded_claims": [
+    "All-admitted index in4Z",
+    "Full physical Z4 whose square is fermion parity on cutoff modes",
+    "Local additive-mass protection",
+    "Actual interacting RG symmetry transport",
+    "Joint reflection positivity",
+    "Continuum construction or milestone score award"
+  ]
+}

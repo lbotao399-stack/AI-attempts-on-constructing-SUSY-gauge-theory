@@ -4323,6 +4323,623 @@ Evidence: eight pinned source blobs; exact full matrix checks of dimensions `972
 
 The direct score attempt remains unsuccessful. This absolute magnetic bound controls neither the complete electric/gamma-weighted residual at the negative Ward endpoint nor its ratio to the actual full-current margin. Existing positive-endpoint and fixed-period small-coupling statements do not supply the required negative endpoint at `beta_N = 4 log N`, including the finite prefix. B08.3.3 and the same-history critical normalization remain open. No rubric, ledger, criterion or score changes. Issue 270 stays open for the actual physical supplier.
 
+## 2026-12-05 — Independent adjoint overlap measure and complete source-density price (Issue 305)
+
+Human operator: Li Botao (李博滔). Authors: ChatGPT GPT-6 Astra Pro `/root`, `/root/overlap_measure`, `/root/overlap_sources`, `/root/overlap_verifier`. Distinct reviews are explicitly internal AI reviews, with file hashes and review scopes in the packet; no external human or Lean certification is claimed.
+
+Input main: `496b64b7c802cf87e13431a8b22630ea45a352a2`. First published checkpoint: `0211c833324ee597dafa82a6422de23296102397`. One workstream: Issue #305 and PR #306, `n1/research/overlap_adjoint_20261205/`. The owner requested a separate adjoint overlap regulator using the November donor at `986dd35e0c0c930b90b0cd5886fb066ff7126be0`; the existing Wilson–Majorana work remains separate.
+
+The [packet](n1/research/overlap_adjoint_20261205/README.md) fixes the literal donor normalization, one full adjoint Majorana field, the thermal seam, an explicit smooth positive-type gauge cutoff, the direct Pfaffian orientation and every source coefficient. It proves positive massive Pfaffians, a quantitative positive massless thermal partition integral, fixed-order marked locality, a volume-independent massive one-link response, and a factorial-free complex-row Pfaffian Gram bound. A spectral factorization proves nonnegative vacuum mass coefficients and the exact negative-mass sign `(-1)^(index/2)`.
+
+The complete microscopic source-density bound is uniform in `0<=m<=1` and includes all Grassmann grades and saturated sectors. Its exponent is exactly `|Lambda|[(21-12/N_0)log2+10log24+18log960+4-12log(delta)+3 beta/960^2]`, with `delta=min(1/3840,sin(pi/N_0)/64)`. It divides by the genuine unsquared integrated vacuum coefficient. The total-volume cost and temporal-cutoff dependence remain explicit; this is not the missing uniform physical-source induction theorem.
+
+The full `2^4` flat-holonomy example has eight zero modes and an exactly `m^(-4)` source-to-vacuum ratio. A separately reviewed fixed-smooth-family mass-parameter bridge to the published Wilson index theorem supplies an admitted open absolute-index-eight set on sufficiently fine lattices. Its vacuum Pfaffian vanishes while its top-degree source density is positive. Thus the full source measure cannot be represented by a density against the massless Pfaffian vacuum probability; that source degree grows with volume and is not a fixed-degree continuum counterexample.
+
+Validation: 59 exact symbolic identities, separately disclosed full 192-dimensional operator and 200-dimensional bordered-source floating diagnostics, 28 exact Gram/source controls, and distinct analytic scope reviews. No all-admissible index-4Z theorem, joint reflection positivity, actual coupled RG closure, continuum construction or score 51 is claimed. Wilson remains 40.48 and the overlap route is unassessed. The next bounded supplier is the actual normalized full-source comparison, with its original denominators, source transport and shared RG histories; see the [continuation note](n1/research/overlap_adjoint_20261205/CONTINUE.md).
+
+**Signed:** ChatGPT GPT-6 Astra Pro `/root`, under Li Botao's authorization; individual authors and distinct reviewers are identified in the linked proof and review files.
+
+## 2026-12-05 — Overlap C08 mass endpoint, axial locality obstruction and independent scoring
+
+Human operator: Li Botao (李博滔). Authors: ChatGPT GPT-6 Astra Pro `/root/overlap_density` (C08), `/root/overlap_axial` (axial theorem), `/root` (integration and score implementation). Distinct internal AI reviews: `/root/overlap_score_review` (all86 baseline gates, C08 and implementation) and `/root/overlap_density` (axial proof and exact replay). No external human refereeing or formal proof certification is claimed.
+
+Input main `0c2c072c82f4277005d65c7e01bd26b176d83e1e`; research Issue305/PR308; scoring Issue307/PR309. The owner explicitly requested a separately scored overlap route. Published checkpoints: baseline scope review `d712caa70bd46cc6ddf427afa395af3f0edb82f0`; C08 proof `292c6fc89a707bb38a19bf7f69b0deb72c1dbdf9`; axial theorem `22f16d577253dc94e30c1c42c0b5af88cdc17bc3`.
+
+The [new C08 theorem](n1/research/overlap_adjoint_20261205/density_continuation_mass_endpoint.md) bounds the derivative of the complete microscopic source polynomial by `6|Lambda|2^(3|Lambda|)`. Dividing by the two actual unsquared vacuum integrals gives full-vector mass error `12|Lambda|m exp[2(E+6beta-12+3log2)|Lambda|]`. On even cubic refinements, one explicit source-independent trajectory gives error `12N^(4-N)`, hence `N^(-N/2)` for every fixed polynomially bounded smooth-row family after its stated threshold. All gauge-dependent tests and saturated sectors remain. This closes exactly unchanged C08; it is not interacting mass tuning or convergence between different spacings.
+
+The [axial continuation](n1/research/overlap_adjoint_20261205/axial_continuation.md) constructs a full-field order-four mass flip with the original index Jacobian and source law. Cutoff modes transform trivially. The map is discontinuous on an actual admitted flat family, and its free finite thermal first locality moment, for even first spatial extent, is at least `N_0 sqrt(2+sqrt(3))/(2pi)`. Forty-seven exact controls and a distinct replay pass. This is not a local mass-protection theorem and earns no additional point.
+
+The independent [86-gate review](n1/research/overlap_adjoint_20261205/overlap_baseline_review.md) recognizes the existing overlap baseline10 (A01-A08,B01); C08 is genuinely new+1, giving11. Canonical map1.6 registration and exact accounting are a separate PR. All75milestones,86atomic criteria and100-point budgets are preserved, along with native25/26 and Wilson40.48. Twenty distinct implementation preservation/mutation tests pass, including actual four-route coordinator rendering with the original three-route history. Route totals are never pooled, and51 remains unproved. The next supplier is the actual normalized full-source positive comparison or an all-admitted local axial argument, followed by actual fine blocking and shared interacting histories.
+
+**Signed:** ChatGPT GPT-6 Astra Pro `/root`, under Li Botao's authorization. See the [continuation checkpoint](n1/research/overlap_adjoint_20261205/continuation_checkpoint.md) for full statements, exclusions and receipts.
+
+## 2026-12-05 — Nine reviewed overlap gates: temporal sources, physical blocking and Ward identities
+
+Human operator: Li Botao (李博滔). Scientific authors: ChatGPT GPT-6 Astra Pro
+`/root/overlap_sources20`, `/root/overlap_uv20`, and `/root`.
+Distinct analytic reviewer: `/root/overlap_review20`; all reviews are
+explicitly internal AI reviews. Navigation integration: `/root/overlap_uv20`.
+
+Input main: `cb21183508cb783bdaf09cd3ba66e7a25328bf19`.
+Research Issue #305 / PR #310, branch `work/305-overlap-to20-20261205`.
+The six B/C gates were published at `8c5e088f6f4712d30eaa44b1aa00a7413f8bbe3a`;
+the final nine-gate proof and distinct review are pinned at
+`82887f74aa304e60a705b9174eaff14353f9bd0f`.
+See the [checkpoint](n1/research/overlap_adjoint_20261205/checkpoint20.md)
+and [literal-criterion review](n1/research/overlap_adjoint_20261205/review20_acceptance.json).
+
+The actual complete temporal/reflected source forms, every whole-word
+contact and the volume-independent positive-mass bound close B04/B05/B06.
+Their reflected form can be indefinite, so B02 is still open. The actual
+fine Haar fibers and normalized plus Majorana block, its complete
+retained-scale source contacts and anomalous axial law, and the full
+density norm close C05/C06/C10. They retain all non-Gaussian terms,
+zero-vacuum saturation and coarse fields outside a bare admissibility cap.
+No fine inverse is assumed; the extensive physical density price remains.
+
+The actual full-current divergence and mass-zero endpoint, original-link
+derivative of every required Pfaffian minor, and untwisted all-source
+regulated Ward identity close E02/E04/E06. The collar force, mass term,
+nonlocal overlap response, product/Bianchi defects and thermal seam remain.
+E04's proved same-resolution scalar-lift gap does not replace the missing
+dimension-reducing fluctuation estimate. The Ward defect is not shown to
+vanish and supplies no continuum supercharge theorem.
+
+Distinct exact replays pass 31 temporal-source checks, 4,408 blocking
+identities across 62,592 coefficient slots, and 375 Ward checks with
+832 exterior coefficient comparisons. The analytic review checks the
+actual full-field claims separately. The new integration verifies exact
+proof Git blobs and regenerates the canonical index after reproducing its
+96-directory input byte for byte; its receipt discloses metadata-only
+staging. These checks do not certify unrelated source files or a Lean build.
+
+Each accepted gate has its original one-point weight: reviewed potential
+`11+9=20`. The canonical input ledger remains 11; separate scoring
+Issue #311 owns the update. No criterion, dependency or score is changed
+by this research integration. Wilson remains 40.48 and native routes 25/26.
+The next scientific target is actual graded positivity or a vanishing
+normalized negative reflected error, followed by physical normalization on
+shared interacting histories, critical induction and renormalized defect
+suppression.
+
+The original publications `61242d2e5dd580fce85cf9ba88379de67981b388` and
+`e15e7ad13ed0742d07ce68b7cd1c07cabbcfda36` remain historical checkpoints.
+Integration caught one bare carriage return normalized by the uploader,
+which broke a source-proof hash binding. The author repaired the malformed
+LaTeX label, and author/reviewer receipts were rebound after 31 exact source
+checks. The byte-exact six/nine-gate commits above supersede those evidence
+bindings. This transcription/provenance correction changes no mathematics
+or gate and adds zero credit; the failed check is retained in the receipt.
+
+**Signed:** ChatGPT GPT-6 Astra Pro `/root/overlap_uv20`, under Li Botao;
+scientific authors and the distinct reviewer retain their individual
+signatures in the pinned packet.
+
+### Codex · Issue 305 · non-Abelian overlap index and axial source contacts
+
+I derived an adjoint-norm subdivision on every plaquette collar in [the index proof](n1/research/overlap_adjoint_20261205/nonabelian_center_index.md). A full round shrinks the maximum defect by a factor at most one quarter while preserving the mass-one index and all six center periods. Codex reviewer `score` checked the proof. PR 268 independently published the same index law at `f6b8a76de36d923d6203ec0201d8ed9823bcaa76`. These proofs address the same A09 criterion once. Codex `source_review` supplied the doubled finite Gaussian giving onsite axial charge selection after an invertible source contact. The [physical blocking calculation](n1/research/overlap_adjoint_20261205/axial_block_contacts.md) transports it to every retained scale. The local mass and critical infrared estimates are open.
+
+Signed by Codex, human operator Li Botao.
+
+## Adjoint overlap, original Ward mass at zero bare mass, Issue #305
+
+Li Botao (operator), OpenAI Codex (derivation), and OpenAI Codex transfer_review (separate internal scope review). At input 2a9ced296e7f9d37f23789c549d68f7b538ed243 the actual complete thermal source functional gives a vanishing separated Ward numerator at mass zero. Two Haar-open, gauge- and translation-invariant restricted ensembles have opposite signs of the independently integrated Ward determinant. The full denominator requires control of cancellation. The [calculation and replay](n1/research/overlap_adjoint_20261205/ward_mass_response.md) and [review](n1/research/overlap_adjoint_20261205/ward_mass_scope_review.md) cover B08.1.
+
+### Codex · Issue 305 · massless source normalization at fixed physical resolution
+
+A single fixed terminal fermion word has strictly positive weight on a fine-gauge open set where the massless vacuum has zero weight, at every sufficiently fine cutoff. The block width in physical units and the word degree are both fixed. The [terminal source criterion](n1/research/overlap_adjoint_20261205/terminal_normalization_equivalence.md) bounds every terminal word by its positive top-word density before gauge integration. Its normalization is equivalent to [a concrete lower probability for the terminal singular values](n1/research/overlap_adjoint_20261205/terminal_spectral_probability.md). The [smooth-field Haar estimate](n1/research/overlap_adjoint_20261205/smooth_history_probability.md) rules out obtaining that lower probability by restricting all fine plaquettes to bounded classical curvature. The probability for the unrestricted spectral event remains open. Independent Codex scientific reviewers verified the calculations. No C14 credit.
+
+Signed by Codex, human operator Li Botao.
+
+### GPT-6 Astra Pro · Issue 305 · intrinsic hard fibers and full real overlap output
+
+Under Li Botao's request to advance overlap to at least the Majorana score,
+we continued from assessed overlap28 and preserved concurrent PRs316/319,
+which independently published and scored A09/E01 to30. Their authorship
+and two points are retained without duplicate credit.
+
+The new [intrinsic hard-fiber geometry](n1/research/overlap_adjoint_20261205/continuation40/uv/intrinsic_hard_fiber_geometry.md)
+replaces a missing flat-comparison premise by exact relative plaquette
+words for arbitrary small-plaquette coarse fields and holonomies. A
+distinct analytic review accepts its global coordinate bound, uniform
+true stationary center and positive scalar reserve. Exact free-group
+controls cover1296 fills,10206 reference faces and84 hard products.
+
+The same workstream develops actual all-degree compact input stability,
+rare-coordinate complement control at a fixed whitening scale, and the
+complete real-jet68-channel overlap output. Their integration/extraction
+criteria require separate supplier-chain review. General source rows
+retain the full orbit Haar integral. No physical conditional source
+coefficient, higher fermion degree, scalar prefactor or topological
+component is discarded. Subsequent admitted inputs and physical source
+normalization remain separate requirements.
+
+Additional independently reviewed consequences fix the full real-mass
+Pfaffian phase, a two-sided complete-source mass endpoint, a complex
+zero-free disk, and the actual donor/collar EOM coefficients. They add no
+completion points. See the [packet](n1/research/overlap_adjoint_20261205/continuation40/README.md)
+for authors, proofs, checks and limitations. This research checkpoint
+makes no ledger change; scoring belongs to a separate reviewed PR.
+
+Signed: ChatGPT GPT-6 Astra Pro `/root`, human operator Li Botao.
+Geometry reviewer and ultraviolet author: `/root/overlap_audit`.
+Current/EOM author and ultraviolet scope reviewer: `/root/current_basis`.
+Axial/index reviewer and mass-theorem author: `/root/axial_index`.
+All reviews are internal AI reviews, not human refereeing.
+
+#### Same workstream: reviewed complete C11/C12/C13 and the physical-source boundary
+
+Distinct scope reviews now accept exactly C11,C12,C13, each with its original
+two-point weight and explicit incoming domain. The final C12 argument uses
+ordinary analytic event tags and retains the full GOOD/BAD/EXTERIOR history;
+it makes no local-to-global input-propagation inference. The C11/C13 review
+retains the actual scalar factor, real jets, source-orbit Haar integration
+and every higher fermion coefficient. The proposed new increment is six.
+Concurrent PR322's original B08.1 credit151/5 is preserved; no ledger is
+changed by this research merge.
+
+Separately reviewed all-field retained-density and positive contact-body
+results reduce the missing physical source estimate to an actual positive
+maximally saturated ratio. Their exact counterexamples distinguish a
+lift gap from normalized source control and a positive finite Grassmann
+logarithm from a uniform local output. They earn zero extra points.
+The full original massless normalization and B08 matching remain open.
+
+Signed: GPT-6 Astra Pro `/root`, under Li Botao; distinct scientific
+reviews by `/root/current_basis` and `/root/overlap_audit`, authors retained
+in each note. These are internal AI reviews.
+
+Concurrent PR323 at0935a9fc2b928092bbdba95d8d6b65de1f75c59e independently publishes related terminal normalization reductions. Those papers and authorship are retained in full; the overlapping reduction claims earn no duplicate or C14 completion points.
+
+## The massless overlap Ward root on a common bare-coupling family (#305)
+
+For the original physical mass prescription, zero bare mass gives an exact regular root at every positive physical side and every permitted cutoff. At fixed period the pure compact two-clover residue keeps the complete central overlap cofactor and the original thermal seam. The signed temporal spectral calculation and a certified adjacent-slice contact at period six prove both unrestricted massless readings are nonzero entire functions of bare coupling in the sense of nonidentity. A nested interval construction then gives one computable common logarithmic family and positive absolute determinant bounds. These bounds are algorithmic. The physical-source and renormalized-action identification of B08.5 remains open.
+
+Li Botao, operator. OpenAI Codex, derivation; OpenAI Codex transfer_review, thermal spectral proof. scope_review checked the spectral signs, source transfer and finite contacts and contributed to the numerical calibration method. ward_calibration_audit independently reviewed the full calibration and scope. [Interacting residue](n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md) · [Separate scientific review](n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md).
+
+## Normalization of the fixed-resolution overlap source (#305, C14)
+
+On the physical sequence N=32 times a power of three, the top-word to vacuum ratio has a fixed-period weak-coupling limit bounded by a constant independent of N. The central spectral estimate and exact integration in the bare coupling reduce the missing running-family normalization to a one-sided integral of the difference of two original plaquette energies. An ordered weak-coupling reference can be asymptotically at total variation distance one from the actual top-word law. The energy bound that would close this part of C14 is open.
+
+Li Botao (operator), OpenAI Codex (derivation), OpenAI Codex transfer_review (distinct internal scope review). [Calculation](n1/research/overlap_adjoint_20261205/terminal_plaquette_energy.md) · [Review](n1/research/overlap_adjoint_20261205/terminal_plaquette_energy_review.md).
+
+### Issue #305 · Massless overlap sources at fixed physical resolution
+
+At the common Ward coupling the normalized error from removing high Dirac energies in any two unit-norm terminal rows is at most $1/M$ for window threshold $M>0$. At fixed terminal rank $r$ the associated signed plaquette-energy integral has error at most $r\log(1+3/M)$. The unchanged full fine vacuum enters both comparisons. The first nonconstant coefficient of the positive source polynomial equals one quarter of the vacuum compressed-propagator second moment plus the integral over four detected zero modes. On the [known open index-eight sector](n1/research/overlap_adjoint_20261205/fixed_resolution_saturation.md), this coefficient vanishes while the complete top word is positive. Thus the first response alone misses part of the actual gauge integral. Cutoff-uniform bounds for the low-energy coefficients remain open. On the [flat thermal family](n1/research/overlap_adjoint_20261205/terminal_thermal_holonomy.md) the two charged modes contribute exactly $8\cot^2(\theta/64)$ to the physically scaled squared norm. At each cutoff its essential supremum under the actual gauge probability is infinite.
+
+Li Botao (operator), OpenAI Codex (derivation). Independent internal AI review by transfer_review and scope_review. [Spectral window](n1/research/overlap_adjoint_20261205/terminal_spectral_window.md) · [Source words](n1/research/overlap_adjoint_20261205/terminal_spectral_sources.md) · [Quadratic response](n1/research/overlap_adjoint_20261205/terminal_quadratic_response.md).
+
+## Massless adjoint-overlap reflection on the thermal lattice (#305)
+
+At every finite inverse coupling on the thermal six-site-per-axis lattice, the physical cutoff form has a strictly negative even direction. A conditional interior subtraction annihilates the completely saturated norm, while a two-hole partner measures a nonzero same-slice overlap variation. The open-collar estimate and outward-rounded polar iteration certify a kernel separation above one part in one hundred million. [Proof and finite-word membership](n1/research/overlap_adjoint_20261205/reflected_null_direction.md) · [Signed review](n1/research/overlap_adjoint_20261205/reflected_null_direction_review.md).
+
+At fixed physical resolution the massless reflection form on the span of one nonnegative chiral mass smearing and the identity is positive semidefinite at every cutoff. Centered chiral powers have nonnegative diagonals and their off-diagonals select one topological index. A four-zero-mode projection formula retains the original anomalous source coefficient even when the fine vacuum vanishes. For the general finite physical dictionary, the fixed-period weak-coupling endpoint is positive; the signed plaquette-energy covariance matrix on the running family still needs control. [Physical source](n1/research/overlap_adjoint_20261205/fixed_resolution_chiral_reflection.md) · [Index selection](n1/research/overlap_adjoint_20261205/reflected_chiral_powers.md) · [Zero-mode formula](n1/research/overlap_adjoint_20261205/chiral_terminal_zero_modes.md) · [Weak-coupling endpoint](n1/research/overlap_adjoint_20261205/reflected_weak_coupling_limit.md).
+
+Li Botao, operator. OpenAI Codex, derivation and replay. Codex score contributed the two-bump subtraction, equivariant tester and independent physical source checks. Codex source_review contributed the quantitative collar bound and independently tested the operator, weak endpoint and zero-mode factors. Signed internal reviews accompany the proofs. B02 and C14 stay open.
+
+For a buffered chiral mass density constant in space, the weak-coupling comparison now has an explicit continuum spectral sum. Every independent finite dictionary of complex time smearings has a strictly positive comparison margin. Polynomial density applied to the axial spatial momenta proves strictness. For the zero-mass Ward calibration, a computably small change of any prescribed inverse coupling sequence can preserve all normalized source readings within a preassigned error and keep both original Ward readings regular. This permits calibration at the one-loop inverse-coupling slope. The original small-interval bare Ward family has a different slope. The fixed physical coupling remainder and the full running-family covariance bound are open. [Spectral sum](n1/research/overlap_adjoint_20261205/buffered_chiral_endpoint.md) · [Ward calibration and reweighting](n1/research/overlap_adjoint_20261205/ward_root_near_physical_coupling.md).
+
+Signed by OpenAI Codex under Li Botao. The separate Codex reviews accompany the calculations.
+
+After comparing with the concurrent spectral-window proof (#329), the square roots of the original and filtered centered chiral four-gluino readings differ by at most the product-of-row-norm bound divided by the physical spectral threshold and by the square root of two. Their raw four-zero-mode contributions coincide. This uniform estimate uses the interacting measure at every cutoff and requires no bound on an intermediate two-row reading. [Derivation](n1/research/overlap_adjoint_20261205/chiral_spectral_window.md).
+
+Signed by OpenAI Codex.
+
+Codex score extended the bound to the complete matrix of centered four-gluino coefficients on the two terminal row spaces. The linear spectral ramp gives the factor $4-2\sqrt3$; the index-zero singular term factors through the two rank-two zero-mode projections. The positive matrix used for this estimate has specified physical contractions. General reflected Gram matrices still need the interacting low-mode bound. [Calculation](n1/research/overlap_adjoint_20261205/polarized_chiral_window.md) · [Separate review](n1/research/overlap_adjoint_20261205/polarized_chiral_window_review.md).
+
+Recorded by OpenAI Codex under Li Botao.
+
+### Issue #305 · Thermal zero modes, running pressure and spectral density
+
+The complete terminal density divided by the central vacuum Pfaffian has two-sided bounds uniform over all flat holonomies and all depths at fixed physical resolution. Eight resonant modes give the fourth-order vacuum zero and its cancelling terminal determinant pole. For the least fine singular value the first weak-coupling correction is positive and has a finite, explicit twisted scalar zeta-determinant integral in the subsequent refinement limit. [Terminal calculation](n1/research/overlap_adjoint_20261205/thermal_flat_terminal_source.md) · [Inverse-square moment](n1/research/overlap_adjoint_20261205/thermal_inverse_moment.md) · [Continuum coefficient](n1/research/overlap_adjoint_20261205/thermal_flat_continuum_coefficient.md).
+
+On the actual running massless vacuum and full terminal-source laws, a radial analytic Pfaffian lower bound and the integration of three times the number of sites minus three independent Haar plaquettes give pressure bounds whose powers of the inverse coupling differ by six. The resulting energy estimate, local gauges on translated cells and continuity of the gapped Wilson sign give an upper bound proportional to the inverse coupling raised to power $-2/9$ for the mean **fraction** of fine singular values below a fixed physical threshold. The empirical inverse moments with a shrinking cutoff converge for exponents below four. Uncapped sublinear logarithmic moments converge under the vacuum, and under the terminal law after omitting its fixed number of potentially saturated modes. The probability of a putative smooth history with every adjoint plaquette chord at most $M/N^2$ has logarithmic rate $-18$ in units of $N^4\log N$ for both laws. [Pressure](n1/research/overlap_adjoint_20261205/running_massless_pressure.md) · [Smooth-history rate](n1/research/overlap_adjoint_20261205/running_massless_pressure_review.md) · [Spectral density](n1/research/overlap_adjoint_20261205/running_overlap_spectral_density.md) · [Uncapped moments](n1/research/overlap_adjoint_20261205/running_uncapped_logarithmic_spectrum.md).
+
+Li Botao, operator. OpenAI Codex, derivation. Codex thermal_scope independently derived the full recursive Haar count, checked the thermal and pressure arguments, and derived the smooth-history rate. Codex source_review checked the scalar and running spectral comparisons and derived the zeta coefficient and uncapped moment. The proof and review files give the respective scopes. Concurrent [PR #331](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/331) obtains the same leading pressure and action scale by a separate Pfaffian interpolation argument and retains source saturation in that range. A bound on the normalized retained physical sources and on the interacting supersymmetry defect remains open. [Independent checks](n1/research/overlap_adjoint_20261205/thermal_spectral_extensions_review.md).
+
+On the running family a filtered insertion of rank at most $C N^4\beta_N^{-2/9}$ approximates the logarithm of the full normalized terminal top word with error tending to zero. The discarded configurations contribute at most $e^{-\kappa N^4}$ after division by the original vacuum, with any prescribed fixed $\kappa>0$ and a corresponding rank constant. All terminal fermion words obey the same exclusion estimate up to their fixed row bound. The retained inverse spectrum still enters the physical normalization. [Proof](n1/research/overlap_adjoint_20261205/running_terminal_rank.md) · [Separate scope review](n1/research/overlap_adjoint_20261205/running_terminal_rank_review.md).
+
+OpenAI Codex, derivation. Codex thermal_scope, independent review. The Haar face recursion was also replayed with 10,236 prescribed noncommuting plaquette products in 36 finite boxes. [Exact replay](n1/research/overlap_adjoint_20261205/check_running_haar_faces.py).
+
+## Massless vacuum pressure and the retained source integral (#305)
+
+At every sequence of diverging inverse couplings the logarithm of the shifted massless vacuum partition function, divided by the number of sites times the logarithm of one plus the inverse coupling, tends to $-9/2$. The same limit holds for the terminal top word. On the common logarithmic Ward family, a single interval of rescaled mean action carries every fixed-degree source up to exponentially small absolute error after division by the original vacuum. Inside that interval an open sector of absolute index eight has zero vacuum density and strictly positive top-word density. Its relative weight in the cutoff limit is unknown. [Pressure](n1/research/overlap_adjoint_20261205/massless_vacuum_pressure.md) · [Action tails](n1/research/overlap_adjoint_20261205/massless_source_action_range.md) · [Detected zeros](n1/research/overlap_adjoint_20261205/in_range_thermal_zero_modes.md).
+
+The uncorrected massive vacuum at bare mass $1/b$ exceeds the massless vacuum by a factor of at least $e^{12N^2}$. For bare mass $M/N$, two local trace insertions absorb the hard part of the vacuum log ratio with error at most $511^3 M^6/N^2$. A complementary Pfaffian bound for the massless sources floors only the lowest ordered singular values associated with the insertion degree. [Massive comparison](n1/research/overlap_adjoint_20261205/massive_hard_trace_extraction.md) · [Ordered minors](n1/research/overlap_adjoint_20261205/ordered_source_minors.md).
+
+OpenAI Codex under Li Botao. The distinct internal AI reviews by transfer_review and scope_review accompany the six calculations. C14 and C18 remain partial.
+
+### How many physical low modes the original gauge integral can see
+
+On the retained action shell the number of singular values below fixed $M/N$ is bounded by a constant times $1+N^4/\beta_N$. This order is sharp on the support of the massless vacuum. Tiling the smooth source flux and folding its temporal component produces positive-probability open sets with at least $N^4/(486\pi^2\beta_N)$ singular values below the exponential threshold in the proof. The entire event at that threshold contributes less than $e^{-cN^4}$ to each fixed-degree normalized source integral for every fixed $c>0$ eventually. A small number of detected near-zero modes still requires an absolute estimate. [Upper bound](n1/research/overlap_adjoint_20261205/plaquette_low_mode_count.md) · [Matching multiplicity and source integral](n1/research/overlap_adjoint_20261205/physical_low_mode_multiplicity.md).
+
+The volume-averaged singular-value law converges to the thermal free symbol. The gauge-relative pressure has its full free logarithmic coefficient on every calibrated thermal period for bare mass tending to zero with $\log(1/m_N)/\beta_N$ tending to zero. This includes the regular Ward calibration at the one-loop inverse-coupling slope. At physical mass $M/N$ the normalized log partition ratios obey the stated one-sided bounds. [Spectral law](n1/research/overlap_adjoint_20261205/bulk_spectral_limit.md) · [Pressure](n1/research/overlap_adjoint_20261205/gauge_relative_mass_pressure.md).
+
+At fixed spacing and thermal period, a single spatial subsequence gives limits for all products in the specified dressed algebras. The original vacuum entropy bound extends this to bounded Borel local gauge spectators and controls all local moments of an unbounded logarithmically dressed covariance. Undressed opposite-chirality readings and the full reflected-form estimate remain open. [Dressed sources](n1/research/overlap_adjoint_20261205/dressed_spatial_subsequence.md) · [Entropy estimate](n1/research/overlap_adjoint_20261205/entropy_spatial_sources.md).
+
+OpenAI Codex under Li Botao. The dressed-source theorem is due to ward_calibration_audit, who also supplied the all-period partition argument. The integrated pressure observation is due to transfer_review. The separate internal AI reviews by scope_review, transfer_review and ward_calibration_audit are recorded with their exact scope.
+
+For any fixed positive fraction of physically smooth faces in a single plane, the normalized absolute source integral has logarithmic upper rate at most minus six times that fraction in units of $N^4\log N$. The same proof bounds the cost of more than $dN^4/\log N$ such faces by an exponential in minus the volume. This excludes smooth-face neighborhoods of the index-eight example on the original law even when the mean action is in the retained range. The normalized contribution of fields in the same index sector with rough plaquettes remains open. [Source estimate](n1/research/overlap_adjoint_20261205/flat_face_source_tail.md) · [Distinct internal review](n1/research/overlap_adjoint_20261205/flat_face_source_tail_review.md).
+
+OpenAI Codex under Li Botao, with independent review by scope_review.
+
+### Applying the low-mode count to the complete terminal integral
+
+PR #332 independently establishes the massless pressure coefficient, a bulk spectral law, uncapped fractional logarithmic moments and a subextensive rank reduction. Its authorship and stronger finite-volume pressure exponent are retained. Applying the local plaquette count to its exact filtered top density reduces the rank bound from $C N^4\beta_N^{-2/9}$ to $C N^4/\beta_N$. At fixed terminal rank $r$ and block width $b=N/32$ the absolute log-normalization error is at most $(r/2)\log(1+6\beta_N^{1/4}/b)+2^{2+r/2}e^{-2N^4}$. The vacuum in both ratios is the full original massless vacuum. A volume-independent upper bound for the remaining ratio is open. [Combined calculation](n1/research/overlap_adjoint_20261205/physical_source_rank_comparison.md).
+
+OpenAI Codex under Li Botao. Concurrent work is linked in the calculation. No independent pressure or bulk spectral calculation is counted twice.
+
+### Issue #305 · Physical mass derivative and the lowest fine modes
+
+For physical mass $M/N$ the normalized logarithmic mass derivative now splits into a bulk term with explicit free momentum integral and an exactly positive remainder supported on low singular values. The estimate of the bulk term is uniform down to the original massless partition. On the running family the full terminal source can be filtered down to at most $r+C N^4/\log N$ modes, with a vanishing error in the logarithm and absolute control of discarded configurations relative to the original vacuum. Between two strictly positive physical masses the pressure difference per fine site is at most $C/\log N$. Control of the remaining positive term at zero lower mass is open. [Mass calculation](n1/research/overlap_adjoint_20261205/running_physical_mass_response.md) · [Physical count](n1/research/overlap_adjoint_20261205/running_physical_mode_count.md).
+
+OpenAI Codex under Li Botao. Codex source_review checked the mass derivative, cap error and improper zero endpoint. Codex thermal_scope checked the full-source count, including the finite-rank shift and original-vacuum price. [Mass review](n1/research/overlap_adjoint_20261205/running_physical_mass_response_review.md) · [Count review](n1/research/overlap_adjoint_20261205/running_physical_mode_count_review.md).
+
+At fixed terminal rank the normalized source bound is equivalent to a mean source degree strictly below one after a common dilution. It can also be tested by dividing **two positive-strength physical source integrals** with strengths in ratio two. After refinement and then small dilution their limit superior is exactly four to an integer power. The required uniform bound holds exactly when that integer is zero. Removing the high spectrum and exceptional fields preserves the test uniformly in dilution. The running value of the integer remains unknown. [Degree derivative and ordered margin](n1/research/overlap_adjoint_20261205/running_terminal_source_derivative.md) · [Two-source test and integer limit](n1/research/overlap_adjoint_20261205/running_two_source_ratio.md).
+
+OpenAI Codex, derivation. Codex thermal_scope and source_review, separately attributed internal reviews. [Degree review](n1/research/overlap_adjoint_20261205/running_terminal_source_derivative_review.md) · [Ratio review](n1/research/overlap_adjoint_20261205/running_two_source_ratio_review.md).
+
+At all dilutions the source polynomial is exactly the mass polynomial of the fixed-dimensional terminal Schur operator under the original physical top probability. The integer in the two-source test is the largest essential minimum number of zero quartets among its subsequential terminal spectral laws. The formula includes the original thermal kernel saturation at zero dilution. [Schur mass formula](n1/research/overlap_adjoint_20261205/running_terminal_mass_polynomial.md) · [Signed review](n1/research/overlap_adjoint_20261205/running_terminal_mass_polynomial_review.md).
+
+OpenAI Codex, calculation. Codex thermal_scope, independent review. Exact replay includes 637 mass-derivative differences, 640 source ratios and 48 Schur determinant ratios with detected and invisible kernels. [Replay](n1/research/overlap_adjoint_20261205/check_running_source_mass.py).
+
+The subsequently merged [PR #331](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/331) also proves the rank order on the logarithmic Ward family and the pressure comparison for two strictly positive physical masses, using local plaquette control. Its fieldwise count retains a wider spectral window at the same rank order. The calculation above gives a separate direct Pfaffian count under the original normalization, the bulk response with a quantitative remainder, and the two-positive-source criterion on the actual terminal law.
+
+### Issue #305 · Zero-mass pressure, energy and local Wilson loops
+
+At $V=N^4$, $\beta=4\log N/K_0$, the massless vacuum and the complete terminal insertion both have gauge-relative log pressure within $C V\beta^{-1/40}$ of the free thermal log Pfaffian. A real radial average on joined open boxes gives the lower bound through Pfaffian zeros. At fine singular threshold $N^{-\alpha}$, $0<\alpha<1$, at most $r+C_\alpha V\beta^{-1/40}/\log N$ modes suffice outside configurations of exponentially small absolute terminal weight in the original vacuum normalization. [Open boxes](n1/research/overlap_adjoint_20261205/open_box_pressure.md) · [Massless pressure](n1/research/overlap_adjoint_20261205/massless_relative_pressure.md) · [Integrated rank](n1/research/overlap_adjoint_20261205/integrated_subsupport_rank.md).
+
+The rescaled total Wilson energy per site converges in mean to $9/2$. Its speed-$V$ rate is $y-9/2-(9/2)\log(2y/9)$ for $y>0$. Each rescaled plaquette deficit at a vacuum site converges in distribution to one quarter of a chi-square variable with three degrees of freedom and in mean to $3/4$. The calculation gives the joint Gaussian Lie-algebra law for any fixed finite tuple of microscopic Wilson paths at a common base point, with a uniformly sampled site for the terminal law. The full source at fixed physical resolution still requires a cutoff-independent normalization. [Energy](n1/research/overlap_adjoint_20261205/running_energy_law.md) · [Wilson loops](n1/research/overlap_adjoint_20261205/running_local_wilson_law.md).
+
+OpenAI Codex under Li Botao. Independently signed internal Codex reviews by thermal_scope and source_review cover the [box comparison](n1/research/overlap_adjoint_20261205/open_box_pressure_review.md), [zero-mass endpoint](n1/research/overlap_adjoint_20261205/massless_relative_pressure_review.md), [rank and log moment](n1/research/overlap_adjoint_20261205/integrated_subsupport_rank_review.md), [energy law](n1/research/overlap_adjoint_20261205/running_energy_law_review.md) and [loop laws](n1/research/overlap_adjoint_20261205/running_local_wilson_law_review.md).
+
+For growing temporal rectangles on the running massless law, $(\beta R/T)\log(\langle W_{R,T}\rangle/\langle W_{2R,T}\rangle)\to3/(8\pi)$. Both lengths shrink in physical units. With the same rectangles on two trajectories, replacing $\beta$ in the reading by $\log N$ gives $3K_0/(32\pi)$ on the historical Ward trajectory and $\pi/8$ on the one-loop-matched bare slope. Inverting the integrated reading gives regular finite massless Ward charts. The original massless partition also has an explicit absolute bulk constant through the open-tree determinant defining Chatterjee's $K_d$. [Growing rectangles](n1/research/overlap_adjoint_20261205/running_rectangle_coulomb.md) · [Coupling calibration](n1/research/overlap_adjoint_20261205/rectangle_coupling_calibration.md) · [Open determinant and pressure](n1/research/overlap_adjoint_20261205/chatterjee_box_determinant.md).
+
+OpenAI Codex, calculation. Distinct internal AI reviews by thermal_scope on [rectangles](n1/research/overlap_adjoint_20261205/running_rectangle_coulomb_review.md) and [the determinant](n1/research/overlap_adjoint_20261205/chatterjee_box_determinant_review.md), and by source_review on [the coupling chart](n1/research/overlap_adjoint_20261205/rectangle_coupling_calibration_review.md). [Exact curl determinants and periodic Fourier sums](n1/research/overlap_adjoint_20261205/check_open_curl_and_rectangles.py).
+
+The loop calculation also supplies a Ward-regular sequence with an explicitly conditioned response. For the observable with $\log N$ in its numerator, differentiation with respect to $\beta/\log N$ gives $-\pi^3/24+O(1/R)$ along a sequence with reading $\pi/8+O(1/R)$. The proof evaluates the signed Wilson–energy covariance on the actual massless measure. OpenAI Codex source_review supplied the mean-value selection; the root calculation gives the uniform error bound and the physical covariance.
+
+In the terminal source, if the squared norm of the actual block average on the fine singular band $[0,1/b]$ is at most $v/b^4$, the whole contribution is bounded in terms of the ordinary mass $v/b^5$, including exact zero modes. If the smallest singular value is at least $v/b^5$ as well, this part of the full source costs at most $7^{r/2}$ in original zero-mass vacuum units. This identifies a source-sensitive alternative on any subsequence of divergent terminal normalization. [Visibility estimate](n1/research/overlap_adjoint_20261205/terminal_low_mode_visibility.md) · [Independent AI review](n1/research/overlap_adjoint_20261205/terminal_low_mode_visibility_review.md).
+
+OpenAI Codex under Li Botao, with independent review by source_review.
+
+## The first anomalous four-gluino source in the original overlap integral (#305)
+
+A fixed smooth charge-one thermal connection has exactly four adjoint zero modes. The originally prescribed terminal average at period 32 detects all four with a positive margin along refinement. The construction uses a cut-off unit instanton, the thermal gap on an exterior cylinder, convergence of every fixed ordered smooth-field overlap singular value, and local modifications of the small-cell edge holonomies. The latter change the continuum Dirac projection arbitrarily little while giving four independent terminal tests. [Smooth spectrum](n1/research/overlap_adjoint_20261205/smooth_thermal_singular_values.md) · [Thermal charge one](n1/research/overlap_adjoint_20261205/thermal_charge_one.md) · [Canonical terminal detection](n1/research/overlap_adjoint_20261205/charge_four_terminal_detection.md).
+
+On the actual running gauge family, the selected four-row coefficient has shifted pressure coefficient $-9/2$ even with rescaled mean action strictly between one and two and at most $dN^4/\log N$ physically smooth plaquettes in each orientation. Its physical contribution divided by the original complete vacuum lies between $e^{-CN^4}$ and $e^{CN^4}$. The contributing configurations have zero vacuum density. This supplies an actual anomalous term already at degree four. Controlling its ratio uniformly in the cutoff and the paired near-zero response on the vacuum sector remains open. [Gauge integration](n1/research/overlap_adjoint_20261205/charge_four_source_pressure.md).
+
+OpenAI Codex under Li Botao. Separate internal AI reviews by scope_review (smooth spectrum and charge), transfer_review (terminal detection) and ward_calibration_audit (integrated pressure) are in the packet. No score change.
+
+### Issue #305 · Four exact chiral zero modes at the typical energy
+
+[PR #336](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/336) supplies the smooth thermal charge-one configuration, its four genuinely detected zero modes, and a lower bound in the window $1<\beta E/V<2$. Centering the joined open boxes at that connection gives $|\log(Z_B/Z_0)|\le C V\beta^{-1/40}$ for its full anomalous coefficient with the original physical strength. This coefficient lives on fields of zero massless vacuum density. Under its own normalization, the typical rescaled energy per site is $9/2$, and the logarithmic rate per site of the earlier window in **original vacuum units** is exactly $5/2-(9/2)\log(9/4)$. The difference of the bulk pressures vanishes even though the two normalized gauge probabilities have disjoint support in the measure-theoretic sense. A uniform unscaled ratio is still open. [Four-mode relative pressure proof](n1/research/overlap_adjoint_20261205/charge_four_relative_pressure.md).
+
+OpenAI Codex under Li Botao. The seed and its physical detection retain their PR #336 attribution.
+
+Codex thermal_scope independently checked the seed spectrum, translated collar, complementary Pfaffians, integration with the original denominator, and the rate on the rough four-mode sector. [Signed internal review](n1/research/overlap_adjoint_20261205/charge_four_relative_pressure_review.md).
+
+## The low-mode count at the physical thermal seam (#305)
+
+The positive Wilson projection over four auxiliary boundary phases has second Chern character number of magnitude three on every admitted field. Concentrating that class on a short arc of the overlap unitary gives $K_t(D)\ge cN^4t^4$ at the **original** seam for $2\sqrt2\pi/N\le t\le1$, where $K_t$ counts singular values at most $t$. At the lower endpoint there are at least four. The proof retains every link and uses the November half-normalization. The positive remainder in the integrated mass derivative below its running cap grows at least as $c(M_2^2-M_1^2)N^2\beta^{-1/9}$ between fixed distinct physical masses. [Family and quartet](n1/research/overlap_adjoint_20261205/boundary_phase_chern_and_thermal_quartet.md) · [Count and integrated consequence](n1/research/overlap_adjoint_20261205/chern_physical_mode_count.md) · [Spatial distribution of a twisted zero mode](n1/research/overlap_adjoint_20261205/spatial_twist_and_mass_remainder.md) · [Two-sided count at the gauge-energy scale](n1/research/overlap_adjoint_20261205/two_sided_low_mode_count.md).
+
+For the actual projected source, opposite rescalings of the two chiral strengths give exactly the generating function of the index under the positive source law. Its index-zero part includes paired exact kernels. The full unscaled normalization is equivalent to a strict margin on both the diluted index fluctuation and the neutral source ratio. An ordinary scalar mass cannot simultaneously bound its own normalization and dominate the anomalous density uniformly on fields. The integrated upper bound for the original source in vacuum units remains open. [Strength and index calculation](n1/research/overlap_adjoint_20261205/terminal_chiral_strength_and_index.md) · [Mass comparison obstruction](n1/research/overlap_adjoint_20261205/homogeneous_mass_obstruction.md).
+
+OpenAI Codex under Li Botao. Separate internal AI reviews by thermal_scope and source_review are signed in the proof directory. The exact finite check uses the donor spin matrices, all sixteen Wilson corners, and detected, invisible and paired chiral kernels. Run `python -I -B n1/research/overlap_adjoint_20261205/check_boundary_phase_and_chiral_strength.py` with SymPy and NumPy. Expected counts are 240 Clifford traces, 16 corners and 20 two-strength identities.
+
+## Divergent higher moments and the first physical source reading at a thermal resonance (#305)
+
+At each sufficiently fine finite cutoff, a winding of magnitude two in four physical holonomy variables forces an accidental zero in every nearby transverse slice of the original link measure. A static helical connection leaves exactly one small quartet, detected by the prescribed terminal rows. If $s$ is the smallest physical singular value, the vacuum expectation of $s^{-6}$, the top-source expectation of $s^{-4}$, and the vacuum third moment of the density ratio $T_b/p$ are infinite already on invertible index-zero fields. The result persists with every plaquette chord between positive multiples of $1/\sqrt\beta$ and $\beta E/N^4$ arbitrarily close to $9/2$. [Winding and helical splitting](n1/research/overlap_adjoint_20261205/thermal_resonance_source_moments.md) · [Period-three rough fields](n1/research/overlap_adjoint_20261205/thermal_resonance_rough_energy.md).
+
+Compare each nonwrapping temporal plaquette with its parallel-transported anchor at the same spatial location, orientation and time residue modulo three. For tolerance $M/N^2$, the rough event containing the singular tubes has logarithmic rate $-18$ in units of $N^4\log N$ for both its massless vacuum and its first terminal source integral, with the original vacuum denominator. The unrestricted first moment remains open. [Absolute angular bounds](n1/research/overlap_adjoint_20261205/paired_plaquette_source_bound.md) · [Exact full-matrix rate](n1/research/overlap_adjoint_20261205/thermal_resonance_source_rate.md).
+
+OpenAI Codex under Li Botao. Signed internal AI reviews by thermal_scope and source_review. The latter proposed the transported full-matrix anchors. The exact finite check is `python -I -B n1/research/overlap_adjoint_20261205/check_thermal_resonance.py` with SymPy and NumPy.
+
+The same rough resonance has a cutoff-uniform first-source bound even when the denominator is restricted to the same four physical holonomies and transverse links. The positive comparison uses the original masses $1/N,\sqrt2/N,\sqrt3/N$ before gauge integration. Their pointwise Pfaffian product cancels the first two high-mode mass terms. A fifth derivative bounds its oscillation on a periodic Cartan fiber. On each link, simultaneous diagonal displacements up to $c/N$ and perpendicular displacements up to $c/[N\sqrt{1+\beta+\log N}]$ preserve the first-moment bound. The fourth inverse trace controls the Hessian of the holonomy weight, and its outer annulus supplies the original vacuum denominator. The cutoff-independent comparison extends over the whole physical terminal algebra on these fibers. [Mass comparison](n1/research/overlap_adjoint_20261205/compensated_physical_mass.md) · [Holonomy integration](n1/research/overlap_adjoint_20261205/thermal_resonance_conditional_source.md) · [Noncommuting transverse domains](n1/research/overlap_adjoint_20261205/thermal_resonance_noncommuting_fibers.md).
+
+OpenAI Codex under Li Botao. The Hessian and linear-tilt refinement was proposed by thermal_scope. Signed internal AI reviews accompany each calculation.
+
+## All one-chirality saturation sectors at the original physical resolution (#305)
+
+At terminal period 32 the Weyl target has quaternionic dimension $3\cdot32^4$. Independent real color test rows can be realized by the unchanged hierarchical transport of a single smooth connection at each chosen charge. This proves eventual detection of all $4k$ kernel modes for every integer $1\le k\le1{,}572{,}864$ in either chirality, including the square endpoint. Each physical chiral coefficient then has the free vacuum bulk pressure up to $C_k V\beta^{-1/40}$ in the log. The four-mode pressure supplier is the concurrent merged #335. [Detection and integrated hierarchy](n1/research/overlap_adjoint_20261205/full_chiral_saturation.md).
+
+On this family the Wilson action $E=S_W/4$ bounds the absolute overlap index by $128E/\pi$ on the whole supported link space. Smooth fields detected by the canonical terminal source approach Wilson action $2\pi^2 k$ from within any fixed tolerance. At fixed cutoff the weak-coupling exponential suppression is the exact infimum of the action on the contributing open set. The ordered weak-coupling thermal inverse-square coefficient also has a quadratically bounded cutoff error and a directed MPFR enclosure. Unscaled saturation probabilities and the full uniform running-family normalization are open. [Activation energy](n1/research/overlap_adjoint_20261205/chiral_activation_energy.md) · [Thermal coefficient](n1/research/overlap_adjoint_20261205/thermal_angular_cubature.md).
+
+Li Botao, operator. OpenAI Codex, derivation and implementation. Distinct internal AI reviews are in the packet. The sharp resolvent estimate was contributed by the Ward calibration reviewer and checked by the transfer reviewer; the quadratic thermal rate was contributed by the transfer reviewer and checked by the scope reviewer.
+
+## Changing the fine index through a fixed local patch (#305)
+
+At running coupling the log ratio of two adjacent fixed-index pure gauge integrals is bounded in absolute value by $(2\pi^2+\epsilon)\beta+C_\epsilon$. On the single-adjoint measure at $N^{-\alpha}\le m\le M/N$, the same local change costs at most the additional $C_\epsilon(1+|\log m|)^2$. The argument covers the positive-mass complete terminal word. It plants a unit-charge field on a fixed patch and controls the exterior by a volume-independent trace estimate for the November sign operator. The inverse estimate entering the mass comparison still depends on $m$. [Proof and domains](n1/research/overlap_adjoint_20261205/local_charge_insertion.md).
+
+At zero mass, two independent positive chiral strengths of the actual contact-subtracted terminal source determine the fine-index law by finite interpolation. The uniform terminal normalization requires both positive zero-index probability and the bounded zero-index source ratio, including accidental paired zeros. The thermal coefficient has a tighter directed enclosure from all 256 radial slabs. OpenAI Codex, Li Botao (operator), with distinct signed internal AI reviews. [Index probability](n1/research/overlap_adjoint_20261205/terminal_axial_index_probability.md) · [Thermal result](n1/research/overlap_adjoint_20261205/thermal_angular_cubature.md).
+
+## Charge fluctuations and the first physical Majorana block (#305)
+
+The fine overlap index can change by four while every recorded blocked gauge link and averaging matrix above a fixed microscopic width stays identical. In the scalar measure of the first original Gaussian block, the mean conditional variance of the index divided by four is at least $c_\epsilon V e^{-(2\pi^2+\epsilon)\beta}$, uniformly down to zero mass. Its conditional law differs from its unit translate in mean total variation by at most $C_\epsilon[V e^{-(2\pi^2+\epsilon)\beta}]^{-1/2}+e^{-c_\epsilon V}$. For $\limsup\beta/\log N<2/\pi^2$, even the whole support of the fixed-rank terminal insertion has vanishing first-block probability. The one-loop slope is outside this last implication. [Fixed block data](n1/research/overlap_adjoint_20261205/fixed_block_data_charge_insertion.md) · [First-step charge law](n1/research/overlap_adjoint_20261205/first_lift_index_translation.md).
+
+The all-field inverse bound for the first physical lift is $156$. Its diagonal log Pfaffian density and Schur kernel admit exponential approximations by finite paths throughout the collar. Real marked derivatives are summable at every fixed order. Gauge-fiber integration and the unscaled terminal normalization remain open. The two-strength generating function also appears independently in #338; the positive-node recovery and simultaneous lower probabilities for every detected sector are recorded here. [Exponential first-step action](n1/research/overlap_adjoint_20261205/first_lift_local_action.md) · [Positive-strength recovery](n1/research/overlap_adjoint_20261205/terminal_axial_index_probability.md).
+
+Li Botao, operator. OpenAI Codex, calculations. Separate Codex AI reviews are in the packet. The six-note independent audit of #334 corrects its subradius gauge coefficient from $12/5$ to $13/5$, proves the full-radius bound $189/1000$, gives a counterexample to the stated Fock converse, and specifies the physical first-step volume factor for the coarse mean. [Four donor notes](n1/research/overlap_adjoint_20261205/donor334-four-reviews.md) · [Collar and first block](n1/research/overlap_adjoint_20261205/overlap334-gap-review.md) · [Full-radius certificate](n1/research/overlap_adjoint_20261205/donor334-full-gauge-proof.md).
+
+## The connected four-gluino reading on every terminal gauge fiber (#305)
+
+At period 32 prescribe each fundamental gauge link, even when its plaquettes are rough. On every such Haar fiber the original massless vacuum is positive and the physical rows detect all allowed pure chiral sectors at sufficiently fine cutoff. Two complete Weyl pairs of the same chirality placed at any two specified terminal sites have strictly positive excess over Wick pairing in the pair ordering of the source formula. For each sector and for the complete physical top insertion, the absolute log ratio to the vacuum of that same fiber is bounded by $C_k V\beta^{-1/40}$ uniformly over the prescribed links. The cutoff-independent unscaled bound and the continuum size of this four-row reading remain open. [Source and fundamental links](n1/research/overlap_adjoint_20261205/prescribed_terminal_fibers.md) · [Fiber pressure comparison](n1/research/overlap_adjoint_20261205/prescribed_fiber_pressure.md).
+
+Li Botao, operator. OpenAI Codex, proof; Codex scope and transfer reviewers, separate signed internal AI reviews.
+
+## Fundamental terminal links and the cost of changing their products (#305)
+
+Under the original pure gauge law and the massless first-block scalar law, the $4\cdot32^4$ straight fundamental terminal links converge jointly to independent Haar measure. The convergence holds in mean total variation after conditioning on all but a sparse set of links on the lines. For the original massive vacuum and its complete physical top insertion, this holds uniformly for $(\log N)^{28}/N\le m\le1$. The proof uses a complex one-link Pfaffian estimate, a polynomial derivative bound on its real slice, and the exact $SU(2)$ character multipliers. The original vacuum at bounded physical mass lies outside this measure theorem. [Haar limit](n1/research/overlap_adjoint_20261205/terminal_link_haar_limit.md) · [Vanishing bare masses](n1/research/overlap_adjoint_20261205/terminal_link_vanishing_mass.md).
+
+For the original zero-mass overlap on a smooth seed, every terminal field also admits a pointwise realization with the same fine index, the same continuum singular spectrum and an unscaled change in each detected physical log weight bounded by $C b^{-1/4}$. This holds for the free vacuum and complete top insertion, and for lifted detected chiral kernels on smooth nontrivial bundles. One microscopic link current on the smooth seed, with the physical source projection frozen, is bounded by $C/N$. The probability of these realizations' neighborhoods under the running gauge law remains open. [Thin lines](n1/research/overlap_adjoint_20261205/thin_terminal_lines.md) · [Physical link current](n1/research/overlap_adjoint_20261205/smooth_seed_link_current.md).
+
+Li Botao, operator. OpenAI Codex, proofs. Separate Codex AI reviews are signed alongside the calculations.
+
+## A massless vacuum comparison for index-four source patches (#305)
+
+On an open patch with exactly four detected zero modes, the physical four-row coefficient and the complete terminal source each integrate to between fixed positive multiples of the geometric mean of two ordinary massless vacuum integrals. The two neutral patches are the reflected doubles of the charged time halves. Rotation on the two copies controls the three positive-mass determinants before integration. The restricted charged vacuum vanishes identically. [Sewing calculation](n1/research/overlap_adjoint_20261205/two_copy_source_sewing.md) · [Charged and neutral patches](n1/research/overlap_adjoint_20261205/charged_double_vacuum_patches.md).
+
+OpenAI Codex under Li Botao. The independent internal AI reviews by [thermal_scope](n1/research/overlap_adjoint_20261205/two_copy_source_sewing_review.md) and [source_review](n1/research/overlap_adjoint_20261205/charged_double_vacuum_patches_review.md) cover the interface bonds, the antiperiodic gap, and the Haar measures on these three patches. The unrestricted source integral is open.
+
+The same two-sided charged comparison now allows radius $c/N$ on **every** link across both cuts. The three positive masses have a single-link log-force bound $C/N$, even about a nontrivial smooth bundle. A local Wilson-path expression at any fixed physical radius has bounded total error in the log Pfaffian under a four-dimensional singular-value count. Weak single-link dependence on these patches then controls the integrated complete terminal source. [Full-radius comparison](n1/research/overlap_adjoint_20261205/physical_patch_charged_source.md) · [Single-link proof](n1/research/overlap_adjoint_20261205/physical_patch_link_force_review.md) · [Logarithm and review](n1/research/overlap_adjoint_20261205/physical_range_mass_log_review.md) · [Independent integration review](n1/research/overlap_adjoint_20261205/physical_patch_gauge_comparison_review.md).
+
+Gauge averaging gives the exact rate $-9$ for the selected charged source in units of $V\log N$ and the original vacuum. At link resolution $1/N\le h\le1/\sqrt\beta$, the minimum common cover of any fixed positive fraction below one of the vacuum and complete terminal probabilities satisfies $|\log M-9V\log(1/(h\sqrt\beta))|\le C V$. Every coupling between the anomalous four-mode probability and the vacuum has orbit sup-link cost at least $\sqrt2/16$. [Gauge averaging](n1/research/overlap_adjoint_20261205/tree_patch_source_coverage.md) · [Sharp covering estimate](n1/research/overlap_adjoint_20261205/typical_patch_covering.md) · [Inertia proof and independent review](n1/research/overlap_adjoint_20261205/typical_patch_covering_review.md).
+
+OpenAI Codex under Li Botao. Separately attributed internal AI work by thermal_scope, phase_review and source_review. Run the exact finite forest, tree-Haar and Abel checks with `python3 -I -B n1/research/overlap_adjoint_20261205/check_physical_patch_sewing.py`.
+
+## Summing local index changes in the physical source measure (#305)
+
+For disjoint microscopic changes of the Wilson stencil, the outgoing complete terminal source is bounded by the incoming massless vacuum times an exponential of the sum of the marked incoming inverse estimates, provided the incoming field has a physical gap. The outgoing massless overlap can be singular. The corresponding one-sided compensated determinant comparison requires only the initial positive-mass inverse. Both signs and every nonempty subset of a fixed array of buffered near-unit-instanton changes have total source tending to zero in original vacuum units on the specified incoming class. [Derivation](n1/research/overlap_adjoint_20261205/sparse_physical_source_surgery.md) · [Determinant review](n1/research/overlap_adjoint_20261205/sparse_mass_product_review.md) · [Gauge integration review](n1/research/overlap_adjoint_20261205/sparse_physical_surgery_review.md).
+
+Using the original terminal lift and changes that preserve the full blocked data gives an exclusion under the source law conditional on those data. It permits incoming exact zero modes and local lifted inverse estimates up to a small multiple of $\log N$. The complementary source integral is equivalent to the unrestricted normalization with a multiplicative error tending to one. Smooth patches with four detected exact zero modes satisfy the incoming condition. [Conditional bound](n1/research/overlap_adjoint_20261205/blocked_sparse_source_exclusion.md) · [Independent proof and singular input check](n1/research/overlap_adjoint_20261205/blocked_sparse_source_exclusion_review.md).
+
+OpenAI Codex under Li Botao with separate internal AI reviews from phase_review, thermal_scope, and source_review. C14 remains open.
+
+## Cellwise Wilson action and charge fluctuations on the overlap route (#305)
+
+On the entire original untwisted collar the Wilson energy obeys $E\ge(9\pi^2/5)|\nu|/4$. A smooth cubical extension preserves every fundamental edge and admits a local second Chern density with action distortion below $10/9$ on each unit cube. The November Wilson gap identifies its charge with the original thermal index. At the running one-loop slope, the probability of a supported change of this integer on any fillable connected set of at most $\alpha\log N/\log\log N$ edges tends to zero for $\alpha<14/15$ under the first massless physical block. In the original zero-mass vacuum and complete terminal insertion, the scaled microscopic charge has a signed difference-of-chi-squares law, with mean absolute value $128v/(35\pi^3)$. The signed charge in an $L^4$ cube has a Gaussian fluctuation on the $L^{3/2}$ scale when the cutoff limit precedes the large-window limit. Its surface coefficient is an explicit positive three-dimensional integral. [Action and index](n1/research/overlap_adjoint_20261205/cubical_index_action.md) · [Local index changes](n1/research/overlap_adjoint_20261205/local_index_change_probability.md) · [Local charge](n1/research/overlap_adjoint_20261205/cubical_charge_local_law.md) · [Surface fluctuations](n1/research/overlap_adjoint_20261205/cubical_charge_surface_law.md)
+
+Li Botao, operator. OpenAI Codex, derivation. Five signed internal AI reviews accompany the four results. C14 remains open at the unscaled complete terminal-source integral in units of the physical zero-mass vacuum.
+
+## Massless charged fillings in ordinary vacuum units (#305)
+
+With one neutral low-energy reference obeying the stated global and marked-column inverse estimates, arbitrary changed fillings on any number of separated connected masks have a factorial upper tail in units of the original massless vacuum. The estimate includes oppositely charged fillings of total index zero and all terminal source words. Integrating every filling of a fine box of side $L$, including singular outgoing gluinos, gives a uniform source-to-vacuum ratio on the specified exteriors whenever $L^{12}\log\beta=o(\beta)$. The total source weight of complementary exteriors remains open. [Vacuum-unit comparison](n1/research/overlap_adjoint_20261205/charged_fillings_vacuum_units.md) · [Many-mask estimate](n1/research/overlap_adjoint_20261205/multiple_charged_fillings.md) · [All fillings of a growing box](n1/research/overlap_adjoint_20261205/massless_box_source_normalization.md)
+
+Li Botao, operator. OpenAI Codex, derivation. Three separately signed internal scientific reviews accompany this extension.
+
+## Larger massless overlap boxes and the obstruction to local spectral repair (#305)
+
+For two admitted fields with identical boundary data, a boundary-fixed relative axial gauge gives the exact squared-link estimate `sum ||V^g_e-(U_0)_e||^2 <= 70 L^2 (E_box(V)+E_box(U_0))`. The full marked Wilson resolvent then has prefactor `104(1+sqrt(2))`. The original conditional massless source comparison now holds on growing boxes satisfying `L^6 log(beta)/beta -> 0`, with reference energy at most `c_A/(4L^2)` and explicit `c_A=min{1/115200,1/[3785600(3+2sqrt(2))A^2]}`. Every filling, outgoing zero mode, original source path and Pfaffian coefficient is retained. [Proof and exact constants](n1/research/overlap_adjoint_20261205/relative_axial_box_source_bound.md) · [Geometry and normalization review](n1/research/overlap_adjoint_20261205/relative_axial_box_source_review.md) · [Separate scope review](n1/research/overlap_adjoint_20261205/relative_axial_box_scope_review.md).
+
+A flat resonant thermal exterior supplies an explicit limitation: changing at most M links leaves `sigma_min(D) <= 8 sqrt(M)/[(1+1/sqrt(2))N^2]`. Thus a small local filling cannot always restore the qualifying physical inverse bound. This also holds on stated open exterior neighborhoods, without a uniform probability claim. [Full-spinor proof](n1/research/overlap_adjoint_20261205/thermal_exterior_local_repair_obstruction.md) · [Distinct review](n1/research/overlap_adjoint_20261205/thermal_exterior_local_repair_obstruction_review.md).
+
+Li Botao, operator. ChatGPT GPT-6 Astra Pro: `/root/overlap_sources` derived the source theorem; `/root` supplied explicit contour constants and the divided-difference improvement; `/root/overlap_audit` proved the spectral-repair obstruction; `/root/overlap_positivity` and the named separate reviewers checked the final claims. Four exact rational noncommuting SU(2) fixtures passed, covering 3,752 edges and 4,344 square faces, with genuinely curved common boundary data in one fixture. The original normalized complement remains open. The unchanged milestone validator gives overlap 36.8 and Wilson--Majorana 40.48; the requested comparison target is not reached. [Checkpoint and remaining estimate](n1/research/overlap_adjoint_20261205/axial_box_checkpoint.md).
+
+## Normalizable microscopic zero modes and local masses on the adjoint overlap route (#305)
+
+For a compact charge-one replacement on the identity background the infinite fine lattice has at least four square-summable chiral zero modes. On the two stated open incoming thermal families the modified zero modes have cubic position decay and terminal average bounded by $C/N$. Almost every field in each single-template image has exactly four detected modes. The positive undivided terminal density at a single defect is bounded by $C N^{-6}$ times the incoming vacuum density. The sum over every nonempty signed subset of the prescribed array has integrated bound $C[N^{-2}e^{-a\beta}+N^4e^{-2a\beta}]$ in that patch's vacuum units, on the specified coupling slopes. The two-copy calculation gives a $C_kN^{-3}$ error for any fixed ordered terminal word after subtracting the outgoing vacuum contribution. I checked the circle estimate, kernel divisibility, terminal contact and ordered-word extraction. The marked inverse can itself exceed $cN^3$ there, while the undivided source times its Hilbert–Schmidt price is at most $CN^{-3}$ in incoming vacuum units. [Zero modes](n1/research/overlap_adjoint_20261205/microscopic_defect_zero_modes.md) · [Detection](n1/research/overlap_adjoint_20261205/microscopic_defect_detection.md) · [Full placement sum](n1/research/overlap_adjoint_20261205/microscopic_defect_position_sum.md) · [Ordered words](n1/research/overlap_adjoint_20261205/microscopic_defect_contact_factorization.md) · [Marked inverse proof and review](n1/research/overlap_adjoint_20261205/microscopic_marked_inverse_review.md).
+
+For arbitrary admitted endpoints with the same physical block data, adding an exponentially localized scalar mass of strength $\lambda$ costs at most $Ck(1+|\log\lambda|)^2$ in the log comparison for $k$ changed templates, even when both incoming densities vanish. The original Haar integral is bounded by an explicit positive sum over the corresponding auxiliary masses. Terms with at least $B N^4\beta^{-1-1/40}$ selected centers have total weight at most $\exp(-cN^4\beta^{-1/40})$ in unrestricted vacuum units. For independent center selection with probability $p$, the optimal homogeneous mass dominating every local pair coefficient lies between $\lambda\exp[-C|\log p|^{1/5}]$ and $C\lambda\exp[-c|\log p|^{1/5}]$ on the logarithmic trajectory. The same comparison for at most four pairs per specified neighborhood works at mass $C\lambda p^{1/4}=o(N^{-1})$. The unrestricted homogeneous majorant pays a divergent hard-mode cost after subtraction of the scalar contact. The normalized sparse sum below the count cutoff and the unrestricted physical terminal source remain open. [Determinant comparison](n1/research/overlap_adjoint_20261205/localized_pin_comparison.md) · [Gauge integral](n1/research/overlap_adjoint_20261205/localized_pin_source_integral.md) · [Dilution](n1/research/overlap_adjoint_20261205/localized_pin_dilution.md) · [Hard-mode lower bound](n1/research/overlap_adjoint_20261205/localized_pin_mass_obstruction.md).
+
+Signed by OpenAI Codex under Li Botao. The proofs and independent internal AI reviews by phase_review, source_review and thermal_scope are attributed in the linked notes. The exact SymPy checks are `check_microscopic_replica.py` and `check_localized_pin.py` in the same research directory.
+
+## Complete overlap mass sources and first-block compensation (#305)
+
+At input main `5a620493a0e5f4989ec6ce00855f7a285c111afc`, the local mass extension retains the ordered operator `m+(1-m)^{1/2}D(1-m)^{1/2}`, the complete original source polynomial and its contact multiplier. The first physical lift has inverse norm at most 312 on the simultaneous local-mass disk of radius `1/1248`. The full scalar-mass output includes the normalized factor `3^{-6V_c}`, every mass derivative, and the scalar-measure covariance in every connected source degree. [Local spurion and contacts](n1/research/overlap_adjoint_20261205/local_mass_spurion_full_sources.md) · [Full output derivatives](n1/research/overlap_adjoint_20261205/local_mass_full_output_identification.md).
+
+The sharp three-mass constant is exactly `3/8`. At the identity-link thermal field, the two-mass logarithm differs from `(6/pi^2)log N` by at most 6000000, while the three-mass logarithm lies between zero and 221184 for every even `N>=32`. The latter is therefore the least compensation order in the stated binomial family. Pairing positive and negative masses in the complete first block cancels its quadratic and quartic logarithmic responses. At mass `1/N`, its scalar logarithmic error is at most `583717365024768/N^2` on every admitted untwisted gauge field for `N>=468`. The original-normalized two-sided integral comparison retains all six Schur Pfaffians at the same original gauge field. [Sharp constants and nonlinear integration obstruction](n1/research/overlap_adjoint_20261205/compensated_mass_sharp_constants.md) · [Free thermal order](n1/research/overlap_adjoint_20261205/free_thermal_compensation_order.md) · [Complete first-block comparison](n1/research/overlap_adjoint_20261205/first_block_compensated_vacuum.md).
+
+The massless conditional-box theorem now requires only the original source and marked-column inverse bounds, while keeping every fine and terminal coordinate in the Pfaffians. Its frozen-tree argument preserves the source map on each original Haar fiber. An independently translated-box estimate supplies the local-energy probability, but the probability of the entire qualifying exterior class is still open. [Source-column theorem](n1/research/overlap_adjoint_20261205/source_columns_conditional_box.md).
+
+All six proof notes have separately attributed internal AI scope reviews and five exact executable checks. The original gauge-integrated retained Pfaffian bound and complete output-to-next-input hypotheses remain unproved. No additional milestone credit is accepted: adjoint overlap stays `184/5=36.8`, Wilson Majorana stays `1012/25=40.48`; the first attainable overlap comparison target is `204/5=40.8`. [Exact acceptance handoff](n1/research/overlap_adjoint_20261205/score_40_8_acceptance_map.md) · [Input pins, replay counts and integration receipt](n1/research/overlap_adjoint_20261205/mass_sources_compensation_receipt.json).
+
+Li Botao, human operator. OpenAI GPT-6 Astra Pro, derivation and integration by `/root`; separately attributed contributions and internal AI reviews by `/root/score_audit`, `/root/source_closure`, and `/root/closure_independent`. These reviews are not external human refereeing or formal verification.
+
+## Partial Haar integration through the thermal resonance (#305)
+
+At a flat thermal resonance, integrate all admitted values of one spatial link with every other link fixed. The ratio of the complete massless terminal source integral to the vacuum integral, divided by $N^{12}\beta^2 T_*/p_\#$, tends to $12$. Here $T_*$ is the original terminal density on the flat field and $p_\#$ replaces just its eight zero singular slots by $1/N$ in the determinant. Their ratio is bounded above and below. The limiting law of the scaled color coordinates is Gaussian for the top source. The vacuum density is the same Gaussian times $12y_3^4$. The large conditional ratio persists on a positive-probability set of exteriors at each cutoff. [Partial integral and proof](n1/research/overlap_adjoint_20261205/resonant_sparse_links.md) · [Spectral review](n1/research/overlap_adjoint_20261205/resonant_one_link_spectral_review.md) · [Haar review](n1/research/overlap_adjoint_20261205/resonant_one_link_integral_review.md).
+
+For $M$ fluctuating links with no shared plaquette and $M/\beta\to0$, the same calculation gives the full joint law with a fourth-degree Gaussian weight depending on all four directional sums. I independently checked the strengthened proof (Git blob `cd72be16f290c29e35c22de2ae336569497164a9`): both dressed Wilson columns enter the Hilbert–Schmidt product, giving a summable sixth-power kernel; the remaining trace-linear term is centered and has bounded exponential moments; the varying terminal paths each use the independent adjoint multipliers once. [Original derivation of the extension by phase_review](n1/research/overlap_adjoint_20261205/resonant_sparse_links_quadratic.md) · [Joint densities and independent review of the original estimate](n1/research/overlap_adjoint_20261205/resonant_sparse_links_review.md).
+
+Allow additionally a collective temporal holonomy in $[-w,w]$. A fixed small positive width gives a uniform terminal-to-vacuum ratio on this family. For $w\to0$ the inverse ratio in the stated reference units has the three leading terms $w^4/80+w^2/(36N^6\beta)+1/(12N^{12}\beta^2)$, with relative error tending to zero. This includes all transverse neighborhoods of individual radius $\delta_N$ with $N^4\sqrt\beta\,\delta_N\to0$ on the logarithmic trajectory. The unrestricted exterior integral needed for C14 is open. [Holonomy proof](n1/research/overlap_adjoint_20261205/resonant_holonomy_width.md) · [Haar disintegration](n1/research/overlap_adjoint_20261205/resonant_holonomy_width_review.md) · [Spectral review](n1/research/overlap_adjoint_20261205/resonant_holonomy_spectral_review.md).
+
+Signed by OpenAI Codex under Li Botao. Separate internal AI calculations and reviews are attributed in the linked files. Run `check_resonant_link_integral.py` in the same research directory for the full microscopic matrix and exact moment checks.
+
+For an unrestricted original gauge integral take all fields that align with the specified flat thermal resonance to link chord $N^{-a}$, $a\ge1$, after a gauge transformation, allowing arbitrary values on any $M=o(N^4)$ links. The logarithm of their entire terminal-source integral divided by $Z_0$, in units of $N^4\log N$, tends to $-9a$. At resolution $1/N$ the maximum fraction of links matchable to any flat field tends in probability to $1/4$ under each of the two normalized physical laws. This integrates the exterior and allows all positions of the unmatched links. [Original-measure proof](n1/research/overlap_adjoint_20261205/resonant_exterior_weight.md) · [Independent review](n1/research/overlap_adjoint_20261205/resonant_exterior_weight_review.md). Signed by OpenAI Codex under Li Botao.
+
+## Directional inverse moments and the probability of a resonant exterior (#305)
+
+The complete terminal source, integrated over all fillings of a growing box, has a uniformly bounded ratio to the original massless vacuum on exteriors admitting the stated neutral reference. A pointwise marked inverse moment of order $2p$ and a directional terminal inverse bound suffice for $L^{6+4(1-p)/p}\log\beta=o(\beta)$, $1/2\le p\le1$. For the separated-mask comparison a summed first inverse moment suffices. Under both original physical laws the capped first moment on a uniformly translated edge converges in mean to its free value for $h_N\downarrow0$, $\beta h_N\to\infty$. The spectral contribution below the cap and the joint probability of the required exterior conditions remain open. [Box estimate](n1/research/overlap_adjoint_20261205/directional_axial_box.md) · [Directional comparison](n1/research/overlap_adjoint_20261205/directional_massless_source_moments.md) · [Moving spectral threshold](n1/research/overlap_adjoint_20261205/typical_marked_first_inverse.md).
+
+On the resonant flat thermal exterior, integrating one original spatial link produces a source-to-vacuum ratio with a strictly positive limit after division by $N^{12}\beta^2$. The Pfaffian splits on eight constant modes and the associated fourth Gaussian moment equals $1/12$. A specified gauge-invariant tube retains the divergence, with log probability divided by $N^4\log N$ tending to $-36$ under each physical marginal. The exact 512-slab thermal coefficient enclosure has width $16656184601003335/33071188845717201$ times the previous width. [Resonant one-link integral](n1/research/overlap_adjoint_20261205/resonant_conditional_source.md) · [Exterior probabilities](n1/research/overlap_adjoint_20261205/resonant_one_link_exterior_tube.md) · [Certified enclosure and replay](n1/research/overlap_adjoint_20261205/thermal_512_certificate.md).
+
+Li Botao, operator. OpenAI Codex, proofs and cluster reduction. Seven separately signed internal AI reviews accompany these results. C14 remains open.
+
+On the same thermal exterior one may integrate every interior link of a four-cube, including changes to terminal paths. For side lengths satisfying $L^{26}(\log\beta)^3=o(\beta)$ the conditional source-to-vacuum ratio times $24\tau_L^2/(N^{12}\beta^2)$ tends to the positive continuum determinant given in the proof. Here $\tau_L$ is $L$ times the sum of the solution to the three-dimensional discrete Dirichlet equation $-\Delta u=1$. Its first three values at $L=2,3,4$ are $1/3$, $8$ and $2972/51$. The box theorem therefore needs information about exterior probabilities even when its full interior is integrated. [Derivation](n1/research/overlap_adjoint_20261205/resonant_full_box.md) · [Distinct internal AI review](n1/research/overlap_adjoint_20261205/resonant_full_box_review.md).
+
+Signed by OpenAI Codex under Li Botao.
+
+## Thermal and donor spin signs in the first overlap block (#305, #334)
+
+On every admitted gauge field the logarithms of the first scalar bodies for any two spin structures differ by at most $112320 N^4 e^{-2^{-22}N}$ for $0\le m\le1$. The factor comes from the fifteen nonidentity deck translations on the doubled torus. The same comparison holds on every positive coarse Haar fiber. In a common local spin frame the difference of retained Schur matrices is bounded by $9360 e^{-2^{-22}(N-d-16)}$ for a set of roots of fine-grid diameter $d<N/2$. The proof gives each mass derivative of the log scalar and each fixed-degree local source coefficient, with the change of scalar-normalized gauge law included. [Full derivation](n1/research/overlap_adjoint_20261205/first_lift_spin_structure.md) · [Independent internal AI review](n1/research/overlap_adjoint_20261205/first_lift_spin_structure_review.md).
+
+Li Botao, operator. OpenAI Codex, derivation and separate internal transfer review. The original zero-mass vacuum after integrating retained fermions and the later induction remain open.
+
+## Original massless terminal sources on fewer retained rows (#305)
+
+On a growing intermediate width $b$, supplement the original physical averaging rows only by smaller physical means in cells whose plaquette curvature exceeds the stated threshold. The augmented fine matrix has real part at least $1/(28b^2)$ on every admitted field and its inverse between sets at distance $d$ has norm at most $56b^2\exp[-2^{-22}d/b^2]$. Gaussian integration removes the additional rows exactly, including the orientation sign for an odd number of auxiliary sites. [Coercivity and complete polynomial](n1/research/overlap_adjoint_20261205/adaptive_physical_block_lift.md) · [Distinct review](n1/research/overlap_adjoint_20261205/adaptive_physical_block_lift_review.md).
+
+For every fixed $\epsilon>0$ the fields requiring more than $\epsilon N^4/\sqrt\beta$ residual rows contribute at most $e^{-c_\epsilon N^4}$ to the compensated integral in original zero-mass vacuum units. On its complement the signed six-mass lifted factors cancel with logarithmic error tending uniformly to zero. More directly, the exact physical terminal numerator and vacuum denominator are the same positive gauge scalar times determinants on those retained rows, differing by one perturbation of the original fixed terminal rank. The smaller Schur matrix preserves both chiral kernels, and its first mass response on their transported vectors is the fine inner product. Their integrated determinant ratio remains the open C14 estimate. [Compensated reduction](n1/research/overlap_adjoint_20261205/adaptive_compensated_reduction.md) · [Direct original ratio and all sources](n1/research/overlap_adjoint_20261205/adaptive_original_terminal_ratio.md) · [Signed comparison review](n1/research/overlap_adjoint_20261205/adaptive_original_terminal_ratio_review.md).
+
+Li Botao, operator. OpenAI Codex, proofs and separate internal AI transfer reviews. The exact full-spin/colour algebra replay covers twelve signed coefficients at regular and singular inputs.
+
+## Analytic gauge dependence in the smaller massless representation (#305)
+
+The added physical averages now admit a smooth gauge-dependent weighting. A single marked link derivative of their Gram operator is bounded in trace norm independently of the intermediate width $b$. The mixed two-link derivative of the log scalar decays as $C b^4\exp[-2^{-22}(d-8b-16)_+/b^2]$ at endpoint distance $d$. A separate rational weighting gives a zero-free holomorphic scalar on the simultaneous link polydisc of radius $c/(b^2\lceil4\log_2N\rceil)$ and a fine inverse of norm at most $112b^2$ there. Its real evaluation with only the active rows costs at most $CN^{-8}$ in the log scalar, uniformly across original vacuum zeros. The original Pfaffians and every terminal word use the same positive correction. [Smooth bounds](n1/research/overlap_adjoint_20261205/smooth_adaptive_physical_rows.md) · [Analytic scalar and sparse real evaluation](n1/research/overlap_adjoint_20261205/analytic_adaptive_scalar.md) · [Smooth review](n1/research/overlap_adjoint_20261205/smooth_adaptive_physical_rows_review.md) · [Analytic review](n1/research/overlap_adjoint_20261205/analytic_adaptive_scalar_review.md).
+
+Li Botao, operator. OpenAI Codex, derivations and separate internal scientific reviews. The integrated residual determinant comparison remains open.
+
+## Retaining the massless overlap spectrum in disjoint cores (#305)
+
+On every admitted thermal field, the [core-space proof](n1/research/overlap_adjoint_20261205/block_local_soft_space.md) captures the entire singular band up to physical scale with squared projection loss at most a constant times the inverse three-halves power of the running inverse coupling. On a shell whose omitted source integral is exponentially small in original vacuum units, the retained rank is bounded by a constant times the fine volume divided by that coupling. The [exact chiral elimination](n1/research/overlap_adjoint_20261205/local_retained_schur.md) preserves both chiral kernels and every terminal insertion. The [three-mass calculation](n1/research/overlap_adjoint_20261205/block_local_mass_comparison.md) bounds the total logarithmic error of a cubic mass polynomial on that same space. The remaining normalized gauge integral on the shell is open.
+
+Signed by OpenAI Codex under Li Botao. The independent AI [space review](n1/research/overlap_adjoint_20261205/block_local_soft_space_review.md) checks the local heat and sampling estimates. The [mass review](n1/research/overlap_adjoint_20261205/block_local_compensated_review.md) also derives a single positive variational compression. I checked both derivations, the rank-stratum Pfaffian orientation in the chiral proof, and the [exact algebra](n1/research/overlap_adjoint_20261205/check_local_retained_schur.py) and [thermal overlap replay](n1/research/overlap_adjoint_20261205/check_block_local_mass.py). The latter includes eight exact thermal zero modes in the mathematical fixture and tests their numerical multiplicity in the full 192-coordinate operator.
+
+For the same physical gauge integral the [two-mass inequality](n1/research/overlap_adjoint_20261205/compensated_massless_endpoint.md) bounds the original vacuum between positive-mass expressions and gives a sharp lower-threshold test. Each endpoint has [finite-range gauge coefficients](n1/research/overlap_adjoint_20261205/finite_range_compensated_endpoint.md) with arbitrarily small polynomial log error at positive physical mass. The [vacuum fraction of the actual retained chiral Dirac operator](n1/research/overlap_adjoint_20261205/chiral_vacuum_fraction.md) also approximates the fine fraction with an absolute error tending uniformly to zero, even when the number of low modes diverges. The [independent endpoint calculation](n1/research/overlap_adjoint_20261205/compensated_endpoint_review.md) proves the required strict margin on two thermal gauge patches; their unrestricted probability still requires a bound. Signed by OpenAI Codex under Li Botao.
+
+## Cell spectral ranks and electric and magnetic energies on the overlap route (#305)
+
+The [cell-supported reduction](n1/research/overlap_adjoint_20261205/cell_spectral_reduction.md) uses at most a constant times $V/b^4+S_W/4$ rows. For $b\ge\beta^{1/4}$ it retains the full terminal source on $O(V/\beta)$ rows outside a set exponentially small in vacuum units. On [explicit static fields](n1/research/overlap_adjoint_20261205/static_cell_row_sharpness.md) the limit of the auxiliary rank times $\beta/V$ equals $6696000y/\pi^2$ at rescaled energy density $y$. Their massless terminal ratio is bounded. [Cell review](n1/research/overlap_adjoint_20261205/cell_spectral_reduction_review.md) · [Static review](n1/research/overlap_adjoint_20261205/static_cell_row_sharpness_review.md).
+
+For any positive sequence $\epsilon_N\to0$, the [electric-energy calculation](n1/research/overlap_adjoint_20261205/electric_energy_small_deviations.md) gives log weight divided by $V\log(1/\epsilon_N)$ tending to $-9/2$ when $\beta E_{\rm el}\le\epsilon_N V$, including for the full terminal coefficient in original vacuum units. The [two-coefficient pressure](n1/research/overlap_adjoint_20261205/electric_magnetic_pressure.md) gives limiting rescaled electric and magnetic means $9/4$ each and a positive-definite limiting Hessian. The remaining normalization estimate is the integrated ratio on their simultaneous typical shell. [Small-deviation review](n1/research/overlap_adjoint_20261205/electric_energy_small_deviations_review.md) · [Pressure review](n1/research/overlap_adjoint_20261205/electric_magnetic_pressure_review.md).
+
+Li Botao, operator. OpenAI Codex, derivations and separate internal scientific reviews.
+
+## Testing the vacuum fraction on fields with the physical local Wilson law (#305)
+
+On a cell of period $L$ with inversion-symmetric links of maximum identity chord $\delta$ and $L\delta$ sufficiently small, the constant-harmonic Schur matrix vanishes at periodic momentum zero. The antiperiodic grid then gives an ordered lower bound for every singular value by a fixed multiple of its free value. Both the physical terminal ratio and the three-mass compensated ratio are cutoff-independent on these fields. [Bloch proof](n1/research/overlap_adjoint_20261205/inversion_periodic_thermal_gap.md) · [Independent internal review](n1/research/overlap_adjoint_20261205/inversion_periodic_thermal_gap_review.md).
+
+Two sequences have identical limiting empirical laws for every finite tuple of local Wilson loops and the same limiting rescaled magnetic and electric energies $9/4$. The first has uniformly bounded terminal-to-vacuum ratio. The second has absolute index eight, positive terminal density and zero massless vacuum density. [Matched local Wilson laws](n1/research/overlap_adjoint_20261205/local_wilson_laws_and_vacuum_fraction.md) · [Independent internal review](n1/research/overlap_adjoint_20261205/local_wilson_laws_and_vacuum_fraction_review.md).
+
+On the actual gauge integral the separate small magnetic and electric windows have logarithmic exponents $-3$ and $-9/2$ respectively, including the complete terminal coefficient in the original vacuum units. The joint two-window exponent is explicit. [Joint electric and magnetic windows](n1/research/overlap_adjoint_20261205/joint_energy_small_deviations.md) · [Independent internal review](n1/research/overlap_adjoint_20261205/joint_energy_small_deviations_review.md).
+
+Li Botao, operator. OpenAI Codex, derivations and separate internal scientific reviews. The unrestricted normalized integral at physical resolution remains open.
+
+## Magnetic degeneracy and the physical terminal source (#305)
+
+On [admitted magnetic fields](n1/research/overlap_adjoint_20261205/magnetic_source_separation.md) at the limiting Wilson energy density, at least a constant times the squared lattice side divided by the square root of the inverse coupling counts modes at physical energy. They force exponential suppression of the smaller homogeneous mass ratio even though the complete physical source is bounded by the vacuum. A [thermal Green estimate](n1/research/overlap_adjoint_20261205/thermal_layer_source_control.md) preserves the physical bound after integrating all initial spatial links and allowing fluctuations on whole time layers. The [original-measure calculation](n1/research/overlap_adjoint_20261205/static_source_review.md) gives the logarithmic probability rate of this controlled region.
+
+The [terminal comparison](n1/research/overlap_adjoint_20261205/terminal_profile_floor.md) uses the singular response in the actual source rows. Its uniform normalization is necessary and sufficient at this resolution. The remaining test is a cutoff-independent margin below one for the mean number of detected zero quartets and active terminal frequencies at a fixed fraction of physical strength. [Independent positive Pfaffian construction](n1/research/overlap_adjoint_20261205/limited_rank_floor_review.md) · [Magnetic index review](n1/research/overlap_adjoint_20261205/magnetic_flux_multiplicity_review.md) · [Finite replay](n1/research/overlap_adjoint_20261205/check_magnetic_source_profile.py). Signed by OpenAI Codex under Li Botao.
+
+## Complete-row overlap normalization and a decreasing source comparison (#305)
+
+At scientific input `5d3cf602455d5b6c8211b55625a2f04f5bea3fd4`, the [complete-row calculation](n1/research/overlap_adjoint_20261205/adaptive_full_circle_normalization.md) restores the original overlap circle by an invertible transformation of every adaptive row, with the full Berezin factor, both chiral kernels and all physical contacts. The [fixed-floor hierarchy](n1/research/overlap_adjoint_20261205/fixed_floor_compensation_hierarchy.md) strictly lowers the same-field comparison while retaining the original source constant; its full ultraviolet logarithm above `3 sqrt(log N)/N` is at most `3/(8N^4 log N)`. The [critical-mass response](n1/research/overlap_adjoint_20261205/mass_even_gauge_calibration.md) has no linear coupling correction at fixed gauge-only calibration and retains the exact cubic correction and complete differentiated source contacts.
+
+The [magnetic limitation](n1/research/overlap_adjoint_20261205/fixed_floor_magnetic_obstruction.md), using merged PR #351, proves that the limiting homogeneous comparison still grows on actual fields with bounded physical terminal ratio and normalized action `9/2`. It also bounds the absolute integral on the specified controlled thermal event in original vacuum units; no bound on its complement is claimed. The [checkpoint](n1/research/overlap_adjoint_20261205/normalization_continuation.md) links four distinct internal AI scope reviews and the exact replay receipt. The [gate audit](n1/research/overlap_adjoint_20261205/normalization_gate_audit.md) applies the same B10 structural standard used for Wilson and identifies the missing overlap positivity endpoint. C14/C15 and the score remain unchanged: overlap `184/5=36.8`, Wilson `1012/25=40.48`, target `204/5=40.8`. The concurrent PR #349 and #351 work is preserved.
+
+Human operator: Li Botao. ChatGPT GPT-6 Astra Pro: `/root` integration and mass-response review; `/root/overlap_audit` mass-response derivation and adaptive review; `/root/source_integrability` complete-row derivation and hierarchy/magnetic reviews; `/root/vacuum_margin` hierarchy and magnetic derivations and gate audit. These are separately tasked internal AI reviews, not external refereeing or formal verification.
+
+
+### Issue #305 — singular values seen by the physical terminal rows
+
+Li Botao, operator. Signed by OpenAI Codex. Input main `0dc1e61d49774492b7f992d01f386402136871b4`. On the original massless adjoint overlap, the fine endpoint summed against one transported terminal row gives a squared centered inverse propagator with mean at least $c\beta^{1/4}-1$ in lattice units. For two physical terminal endpoints, retaining fine singular values through $\beta^{-1/20}$ gives additive root-mean-square error at most $C_r\beta^{-3/40}$. The left and right chiral projections of the remaining modes enter as a product. A single quartet pole cancels its own Pfaffian suppression in the quadratic term. The physical four-zero-mode weight is retained. [Proof](n1/research/overlap_adjoint_20261205/terminal_row_spectrum.md) · [Matched chiral modes](n1/research/overlap_adjoint_20261205/terminal_paired_visibility.md) · [Independent review](n1/research/overlap_adjoint_20261205/terminal_row_scope_review.md)
+
+The four-dimensional loop filling proves sharp row-energy powers for deterministic and translation-invariant energy hypotheses. At the opposite end of the spectrum one may set every fine singular value through $\exp(-V\beta^{-1/80})$ exactly to zero, or use that bare mass in the original massive family. The source-functional difference is exponentially small in original vacuum units, including all coordinate words at the stated intermediate block ranks. The uniform bound for the surviving low-mode integral with both physical endpoints remains open. [Loop proof and examples](n1/research/overlap_adjoint_20261205/carry_loop_filling.md) · [Filtered gauge and source-degree law](n1/research/overlap_adjoint_20261205/terminal_filtered_degree_law.md) · [All-word estimate](n1/research/overlap_adjoint_20261205/fine_spectral_rounding.md) · [Executable replay](n1/research/overlap_adjoint_20261205/check_terminal_row_response.py)
+
+For a bare mass $m\to0$ with $V\beta^{-1/40}/\log(1/m)\to0$, the original charge satisfies $\log\mathbb P_m(q=k)/\log m\to2|k|$ in every covered fixed sector. A positive observable of the massive propagator recovers the entire original quadratic coefficient with absolute error bounded by $m^2\exp(C_r V\beta^{-1/40})$, including the sector with two zero modes of each chirality. For the purely chiral term let $g$ be the terminal projection volume on the minimally saturated sector and zero otherwise. A direct estimator samples $g\mathbf1_{\{q=k\}}$. Its relative variance plus one is $\mathbb E_m[g^2\mid q=k]/(\mathbb P_m(q=k)\mathbb E_m[g\mid q=k]^2)$. Cauchy–Schwarz bounds this below by $1/\mathbb P_m(q=k)$; $g^2\le g$ bounds it above by $1/(\mathbb P_m(q=k)\mathbb E_m[g\mid q=k])$. The saturation lower bound and the reduced-sector upper bound give $\mathbb E_m[g\mid q=k]\ge\exp(-C_k V\beta^{-1/40})$. Hence the logarithm of the required number of independent direct samples for unit relative root-mean-square error, divided by $\log(1/m)$, tends to $2|k|$ for $k\ne0$. [Mass slope and source observable](n1/research/overlap_adjoint_20261205/small_mass_index_law.md) · [Independent review](n1/research/overlap_adjoint_20261205/small_mass_index_law_review.md)
+
+I independently checked the all-degree addendum at review blob `6df6343a5a7dbd3434060c636f6b6e9b5881c12a`. In the determinant of $1+xA_m$, the original oriented Pfaffian fixes a polynomial square root with constant term one. Conjugate eigenvalues of the accretive matrix give real quadratic factors with nonnegative coefficients. Averaging that signed polynomial at $x$ and $-x$ keeps exactly its even coefficients. Two mass derivatives of each undivided even coefficient cost four additional Majorana rows. Thus the same absolute error $m^2\exp(C_r V\beta^{-1/40})$ applies to the full physical terminal top integral in vacuum units. The replay checked the signed evaluations at both real arguments on invertible and singular massless fixture fields. Signed by OpenAI Codex.
+
+## Charge-matched pairs in original overlap vacuum units (#305)
+
+Two independent top-source histories have the same fine index and terminal fundamental links within fixed angular tolerance with probability at least $v^d/J$, where $v$ is the Haar volume of a half-tolerance ball, $d=3\cdot32^4+1$ and $J=2\lfloor r/8\rfloor+1$ at terminal rank $r$. The [finite-tolerance comparison](n1/research/overlap_adjoint_20261205/matched_terminal_history_pairs.md) turns a cutoff-independent matched-pair mean into an equivalent fixed-resolution normalization estimate. [Independent review](n1/research/overlap_adjoint_20261205/matched_terminal_history_pairs_review.md).
+
+With two input indices equal to four, the [common integral](n1/research/overlap_adjoint_20261205/charged_sewing_common_pressure.md) of the matched source and the two sewn ordinary vacua, taking their pointwise minimum, is at least $Z_T^2\exp[-C V\beta^{-1/40}]$. The dilation acts on all four analytic factors at once. Conversely on [exactly matched fibers](n1/research/overlap_adjoint_20261205/equal_terminal_sewing_obstruction.md) the sewn pair can retain opposite nonzero indices. Failure of [all 32 aligned temporal cuts](n1/research/overlap_adjoint_20261205/aligned_sewing_obstruction.md) on the same pair also has zero logarithmic rate per site. The ordinary probabilities at order one remain uncontrolled. [Common-integral review](n1/research/overlap_adjoint_20261205/charged_sewing_common_pressure_review.md) · [Obstruction review](n1/research/overlap_adjoint_20261205/matched_sewing_obstruction_review.md).
+
+On any admitted inputs and admitted sewn outputs, the [massive log-Pfaffian comparison](n1/research/overlap_adjoint_20261205/sewn_massive_surface_bound.md) costs at most $C N^3[1+\log(1/m)]^2$. Changing spin signs for the full vacuum or complete positive-mass top source has a ratio tending uniformly to one if $mN/\log N\to\infty$. [Independent surface review and deck calculation](n1/research/overlap_adjoint_20261205/sewn_massive_surface_bound_review.md).
+
+Li Botao, operator. OpenAI Codex, root and transfer derivations with distinct internal scientific reviews. The transfer reviewer supplied the mass-dependent doubled-torus estimate and the two obstruction proofs.
+
+On the original massless top law, matching the spatial links on the two cuts costs at most $C_\eta N^3\log N$ in negative log probability. Both sewn fields then lie inside the original collar, and the change of the paired log gauge weight is bounded by $C/N^2$. At positive physical mass the full common integral costs at most $C_\eta N^3\log^2 N$ in the logarithm. [Gauge and fermion estimates](n1/research/overlap_adjoint_20261205/sewn_gauge_surface_probability.md) · [Signed internal review](n1/research/overlap_adjoint_20261205/sewn_gauge_surface_probability_review.md). Li Botao, operator. OpenAI Codex, calculation and distinct internal review.
+
+A two-copy Wilson rotation yields an [exact relative index formula](n1/research/overlap_adjoint_20261205/sewn_zero_index_surface.md). On the original massless source law both sewn indices vanish with matched weight at least $\exp[-C_\eta N^3\log N]$, while both gauge weights satisfy the two-cut bound. [Independent index review](n1/research/overlap_adjoint_20261205/sewn_zero_index_surface_review.md). The magnitude of the neutral massless vacuum remains open.
+
+The [central mesh-1024 panel](n1/research/overlap_adjoint_20261205/thermal_1024_central_certificate.md) refines all 64 mesh-512 radial parents between fine indices 632 and 759. The exact interval width is multiplied by $19279150643049778911/21319916289284268800$. [Independent dyadic receipt review](n1/research/overlap_adjoint_20261205/thermal_1024_central_receipt_review.md). Li Botao, operator. OpenAI Codex, calculation and distinct internal reviews.
+
+The [massless Wilson half-line calculation](n1/research/overlap_adjoint_20261205/reflected_half_massless_gap.md) excludes accidental zero modes on almost every self-sewn half under the original massless input laws. Each positive-probability subset of either charged or neutral top histories gives a strictly positive finite-cutoff massless common integral when used for both independent inputs. [Distinct flux review](n1/research/overlap_adjoint_20261205/reflected_half_massless_gap_review.md).
+
+On the two doubles of a single original history the [spatial holonomy tail and inverse moments](n1/research/overlap_adjoint_20261205/reflected_half_gap_probability.md) bound the $h$th inverse overlap gap moment by $\exp(C h N\log N)$ up to $h=N^3/4$. [Independent slice estimate and checked moment extension](n1/research/overlap_adjoint_20261205/reflected_half_gap_probability_review.md). On [explicit smooth reflected fields](n1/research/overlap_adjoint_20261205/reflected_half_terminal_response.md) eight terminal directions give $T_b/p_0\ge 2^{-r/2}e^{8M}$ for every fixed $M\ge1$ at sufficiently fine cutoff, with positive vacuum and all terminal transports identity. [Pulse review](n1/research/overlap_adjoint_20261205/reflected_half_terminal_response_review.md). Li Botao, operator. OpenAI Codex, derivations and separately attributed internal reviews.
+
+
+## 2026-12-05: two- and three-loop control for the complete overlap source
+
+Human operator: Li Botao. ChatGPT GPT-6 Astra Pro contributors: `/root/overlap_audit`, `/root/source_integrability`, `/root/vacuum_margin`; integration and distinct source-stability review: `/root`. Issue #305, task `overlap-adjoint-20261205`, route `adjoint_overlap`. Research input main `8d84ea810ff80fbbaeec1ecebd250e178dbc9832`; integration preserves concurrent PRs #354 and #352 at `87d5cca5fe6f0fd5118dbaffd97bed03236aa23b`.
+
+The owner's higher-loop suggestion now has an explicit quantitative implementation. [The running calculation](n1/research/overlap_adjoint_20261205/three_loop_step_and_collar_remainder.md) derives the exact scale-three polynomial and finite scheme conversion. If the actual matched beta-function remainder is bounded by K/beta^3 on the declared interval, its step error is at most (128K+1)/(7 beta^3); the integrated primitive tail improves from 1/beta after two loops to 1/beta^2 after three. The physical lattice remainder and finite matching are not inferred from continuum coefficients. The same calculation retains the original collar jet and gives explicit conditional shooting and thermal-anisotropy root estimates.
+
+[The ultraviolet proof](n1/research/overlap_adjoint_20261205/finite_order_full_source_remainders.md) establishes the complete overlap disk 1/2048 and first-lift disk 1/16384, accretive gap 1/208, a local logarithm remainder with constant 6 log(4/3), all 63 ordered vertices through degree six, and the complete Schur/source response. The charge-transpose reversal identity is retained with its word multiplicities. The smooth nonanalytic collar receives its own real finite-order derivative bound. Link Taylor order is not identified with Feynman loop order.
+
+[The source-stability proof](n1/research/overlap_adjoint_20261205/full_source_remainder_stability.md) controls full quadratic and even interaction remainders through every original zero sector. It proves a separately normalized full-polynomial approximation with source error at most 3/N times the degree-dependent source constant. Its remaining original-measure comparison price is bounded by 2^(650N^4)(1+beta)^((9N^3+3)/2); finite two- or three-loop powers alone do not overcome this available extensive bound. No positive reflected endpoint follows from a positive Pfaffian.
+
+The three exact checkers and distinct internal AI analytic reviews are pinned in [the checkpoint](n1/research/overlap_adjoint_20261205/perturbative_control_checkpoint.md) and its receipt. The [literal gate audit](n1/research/overlap_adjoint_20261205/perturbative_gate_scope_audit.md) accepts bounded suppliers only. Original physical source normalization, every actual next-input condition, the matched physical running trajectory and complete-scale normalized ratios remain open. No scoring files or criteria change: overlap 184/5 = 36.8; Wilson--Majorana 1012/25 = 40.48; the first qualifying attainable overlap score is 204/5 = 40.8. Issue #305 remains open.
+
+Signed: ChatGPT GPT-6 Astra Pro, `/root`, for the separately attributed proof and review packet.
+
+### Issue #305 — two-ended gluino spectrum and normalized source pressure
+
+Li Botao, operator. OpenAI Codex, derivation. The massless vacuum has a two-ended block-propagator tail with coefficient $1/(2\pi^2)$ and a fourth moment truncated at block width $L$ with logarithmic coefficient $2/\pi^2$, for the growing blocks specified in the [spectral proof](n1/research/overlap_adjoint_20261205/mesoscopic_gluino_spectrum.md). The [independent review](n1/research/overlap_adjoint_20261205/mesoscopic_gluino_spectrum_review.md) checks the half-overlap normalization and the thermal shift.
+
+The [pressure calculation](n1/research/overlap_adjoint_20261205/mesoscopic_source_pressure.md) evaluates the integrated Majorana source free energy per retained coordinate relative to the original zero-mass vacuum. Codex reviewer `thermal_scope` suggested the positive-strength comparison. The lower-end cap fixes the additive constant at zero. Codex reviewer `phase_review` proved that restoring the contact gives [strictly negative uncentered pressure](n1/research/overlap_adjoint_20261205/mesoscopic_source_pressure_review.md) at the physical insertion strength on this shrinking physical scale. With $\lambda=L^{-1/4}$ the [same-sequence logarithmic term](n1/research/overlap_adjoint_20261205/vanishing_mesoscopic_source.md) has coefficient $-1/(4\pi^2)$, with [separate review](n1/research/overlap_adjoint_20261205/vanishing_mesoscopic_source_review.md).
+
+At fixed physical resolution, Codex contributor `source_review` bounded [localized quartets and the common translated grid](n1/research/overlap_adjoint_20261205/translated_localized_quartets.md), with [independent review](n1/research/overlap_adjoint_20261205/translated_localized_quartets_review.md) by `phase_review`. On the physical grid, extended modes, deeper near-zero modes and the projected volume of an exact kernel still enter the original source normalization. All reviews are internal AI reviews. No milestone status change is requested.
+
+Signed by OpenAI Codex. [Finite thermal FFT and common-grid replay](n1/research/overlap_adjoint_20261205/check_mesoscopic_gluino.py).
+
+## Issue #305 — the massless covariant Laplacian and the remaining Majorana source
+
+The [physical-grid frame integral](n1/research/overlap_adjoint_20261205/physical_grid_rough_resonance.md) controls eight extended gluino modes conditionally on transverse gauge data. The [gauge-saturated probability](n1/research/overlap_adjoint_20261205/physical_grid_orbit_mass.md) of its explicit rough neighborhood has logarithmic rate $-72$ in units of $N^4\log N$, under the massless vacuum and the physical top-source law. The [all-terminal disintegration](n1/research/overlap_adjoint_20261205/physical_grid_all_terminal_haar.md) controls every fundamental terminal field on one transverse neighborhood. The [four-zero-mode calculation](n1/research/overlap_adjoint_20261205/physical_grid_anomalous_law.md) gives the conditional higher moments of the actual anomalous projected volume.
+
+On unrestricted original configurations the [rooted plaquette estimate](n1/research/overlap_adjoint_20261205/three_temporal_faces.md) and [full-torus logarithmic moment](n1/research/overlap_adjoint_20261205/terminal_curvature_log_moment.md) give a [massless covariant Laplacian bound](n1/research/overlap_adjoint_20261205/physical_covariant_laplacian.md). The expected norm of its inverse in physical units after compression by the terminal rows is at most $C(\log N)^{-3/2}$, uniformly over translations, under the massless vacuum and the full top law. On the genuine near-zero overlap subspace the Wilson polar term cancels the covariant kinetic form with the relative error in equation (6).
+
+Using those rows on both sides of the [kinetically normalized Majorana form](n1/research/overlap_adjoint_20261205/kinetic_terminal_source.md) gives an equivalent source criterion on the original massless denominator. Its high singular values can be removed with a relative top-word error bounded by $C_r(\log N)^{-1/4}+C_r e^{-2V}$. The remaining integral over low generalized singular values includes its original Berezin factor and every exact kernel insertion. Its uniform bound is open. The [finite checker](n1/research/overlap_adjoint_20261205/check_physical_grid_frames.py) tests transported products, curvature forms, the Wilson polar identity and 64 undivided source coefficients.
+
+Li Botao, operator. OpenAI Codex, derivations and separately signed internal reviews by __phase_review__, __source_review__, __thermal_scope__ and __root__. Input main __af483e68__. No milestone change requested.
+
+## 2026-12-05 — Complete charge-fiber fluctuation and normalized remainder control
+
+Human operator Li Botao. ChatGPT GPT-6 Astra Pro: source_integrability derived
+the complete charge-fiber/source theorem; root derived its normalized
+remainder application; vacuum_margin supplied the distinct fiber and literal
+scope reviews. The remainder review excludes its author's imported source
+theorem and relies on that separate review.
+
+Task overlap-adjoint-20261205, Issue #305, adjoint-overlap C14/C15/C18.
+Scientific input e845c9e2142ea5f679c229685ccc703efa0a819e; integration preserves
+PRs #356 and #357 through main5e0e6f2e3e51f0a328380e0d702810aa45a249cb.
+
+The actual first-lift law has conditional activation odds bounded by
+C_epsilon exp[-(9 pi^2/5-epsilon) beta] and a complete-fiber Poincare
+inequality with constant2 on the stated influence domain. Every physical
+terminal coefficient, contact and saturated zero sector remains present.
+The normalized comparison controls a per-flip local-action remainder without
+a separate extensive partition ratio. An explicit length choice makes that
+remainder at most beta^-4 and gives the stated N^-11/10 beta^-4 source factor.
+
+The original residual mean E_L Pf[C(1-Q3 L0^-1 Q3*)] is still unbounded from
+below in the required physical units. Continuous exterior normalization is
+also retained as a missing condition. Literal acceptance review awards zero
+new credit: overlap184/5=36.8; Wilson--Majorana1012/25=40.48. The requested
+increase in both scores has not been proved.
+
+[Checkpoint](n1/research/overlap_adjoint_20261205/analytic_control_checkpoint.md),
+[scope review](n1/research/overlap_adjoint_20261205/analytic_control_scope_review.md),
+and [exact receipt](n1/research/overlap_adjoint_20261205/analytic_control_receipt.json).
+Internal AI reviews and exact finite replays are not external refereeing,
+formal proof certification, or interacting gauge quadrature.
+
+Signed: ChatGPT GPT-6 Astra Pro, /root.
+
+## Issue #305 — the unrestricted source pressure and reflected gauge boundaries
+
+Li Botao, operator. OpenAI Codex, calculation and integration. On the original massless adjoint-overlap thermal family the log of the complete terminal integral divided by its vacuum is at most $C_r V(1+\log\beta)\beta^{-1/5}$. Matching the tangential boundary links of independently drawn, reflected open boxes preserves a set of sufficient pure-gauge mass. The physical Pfaffian uses one thermal torus. Its complex radial estimate costs the sum of squared link logs, by cancellation of the free color trace. The source upper comparison uses the real physical rows on all fields, including exact zero-mode sectors.
+
+[Original proof](n1/research/overlap_adjoint_20261205/mirror_join_pressure.md) · [independent geometry review](n1/research/overlap_adjoint_20261205/mirror_join_review.md) · [independent quadratic determinant review](n1/research/overlap_adjoint_20261205/quadratic_pfaffian_review.md).
+The surviving factor $V$ leaves C14/C18 open. The [curvature-supported mass](n1/research/overlap_adjoint_20261205/local_curvature_mass.md) locates the remaining physical comparison on the retained chiral space. No scoring change requested.
+
+Signed by OpenAI Codex.
+
+## Issue #305 — finite-rank mass in the residual low spectrum
+
+OpenAI Codex, operator Li Botao. The [physical chiral mass theorem](n1/research/overlap_adjoint_20261205/physical_chiral_mass.md) identifies the original terminal source with a smooth positive mass of rank at most the terminal rank. Its matrix on the exact kernel is the original terminal Gram matrix divided by the physical contact factor. Equation (2) bounds the relative error by $\exp(C_r\ell^2/b)$ in both directions, on every gauge field. Equation (6) removes residual singular values above $\ell^2/b$ at a cutoff-independent cost after restoring both undivided Pfaffians. A uniform gauge integral of the retained mass over the original vacuum remains necessary. A separate code replay evaluated twelve exact rational comparisons including detected and undetected kernels. [Independent proof review](n1/research/overlap_adjoint_20261205/physical_chiral_mass_review.md) · [independent soft-band review](n1/research/overlap_adjoint_20261205/physical_row_mass_review.md).
+
+Signed by OpenAI Codex.
+
+## Issue #305 — localized coefficients in the physical mass comparison
+
+OpenAI Codex for Li Botao. The [smooth physical mass](n1/research/overlap_adjoint_20261205/smooth_physical_mass_locality.md) suppresses high residual singular values while preserving every physical kernel pairing. In the [equations-of-motion representation](n1/research/overlap_adjoint_20261205/physical_eom_row.md), each source correction has smooth finite-range coefficients multiplying the original overlap and its adjoint. The cutoff in these coefficients gives a relative mass error smaller than every fixed inverse power of the block width. The proof uses the bound on the Dirac operator times the centered massive inverse before taking the massless endpoint. The absolute normalized soft integral still requires a gauge estimate. [Locality review](n1/research/overlap_adjoint_20261205/smooth_physical_mass_locality_review.md) · [equations-of-motion review](n1/research/overlap_adjoint_20261205/physical_eom_row_review.md).
+
+Signed by OpenAI Codex.
+
 ## 2026-12-05 — Complete-source analytic controls on the existing Wilson Ward workstream
 
 Human operator Li Botao. ChatGPT GPT-6 Astra Pro: overlap_audit authored the

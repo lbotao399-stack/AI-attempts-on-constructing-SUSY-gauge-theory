@@ -1,0 +1,303 @@
+{
+  "reviewer": "ChatGPT GPT-6 Astra Pro /root/current_basis",
+  "authors_reviewed": [
+    "ChatGPT GPT-6 Astra Pro /root/overlap_audit",
+    "ChatGPT GPT-6 Astra Pro /root",
+    "Attributed pinned November overlap supplier authors"
+  ],
+  "human_operator": "Li Botao",
+  "date": "2026-12-05",
+  "timezone": "Asia/Shanghai",
+  "task": "Issue #305",
+  "route": "adjoint_overlap",
+  "map_version": "1.6.0",
+  "assessment_input": "6035fea1e48b7fbf4cd5d66beff61fda9101ecba",
+  "criterion_assessed_main": "16b339afb085c1c1a8dfa6ca6f02ec49f55d221f",
+  "supplier_input": "1d383577891aae0fb515c86c5817da9657528b94",
+  "verdicts": {
+    "C11": {
+      "decision": "accept",
+      "full_existing_gate": true,
+      "scope": "Uniform complete one-step compact integration on the explicit actual pre-integration domain, including the original first input; all determinant, scalar, retained and original-source coefficients."
+    },
+    "C13": {
+      "decision": "accept",
+      "full_existing_gate": true,
+      "scope": "Fixed complete 68-channel extraction, real finite jets, full scalar budget and all-degree joint remainder of the actual first compact output."
+    },
+    "C12": {
+      "decision": "provisional_not_accepted_in_this_checkpoint",
+      "full_existing_gate": false,
+      "remaining_review": "Ordinary analytic event logarithm, full-to-GOOD difference, exact C10 history and norm-interface repairs require their separate review."
+    }
+  },
+  "literal_criteria": {
+    "C11": {
+      "weight": 2,
+      "acceptance": [
+        "Specify local good-field regions and gauge-coordinate charts for the actual physical blocking map.",
+        "Integrate the gauge fluctuations while preserving the joint norm, full determinant, and retained sources, with constants uniform in lattice volume and step number.",
+        "Control the nonlinear gauge reconstruction and averaging corrections rather than only the quadratic gauge Hessian."
+      ]
+    },
+    "C12": {
+      "weight": 2,
+      "acceptance": [
+        "Prove a quantitative estimate for gauge configurations outside the chosen good-field region, weighted by every needed fermionic source coefficient.",
+        "Make its spatial combinatorics and scale accumulation compatible with the joint norm.",
+        "Include topological and rough configurations; do not infer source suppression from a source-free mean-action estimate alone."
+      ]
+    },
+    "C13": {
+      "weight": 2,
+      "acceptance": [
+        "List the operators allowed by the actual finite-cutoff symmetries of the chosen route, with the extraction prescription fixed.",
+        "Bound the running coefficients of the relevant/marginal terms and the remaining interaction in the joint norm after gauge integration.",
+        "Control all generated higher fermion terms; the effective action cannot be replaced by its conditional mean Dirac operator."
+      ]
+    }
+  },
+  "commands_actually_run": [
+    {
+      "command": "python3 -I -B n1/research/overlap_adjoint_20261205/continuation40/uv/check_closure_suppliers.py --output n1/research/overlap_adjoint_20261205/continuation40/uv/independent_exact_controls_replay.json",
+      "exit_code": 0,
+      "exact_assertions": 858
+    }
+  ],
+  "finite_results": {
+    "donor": {
+      "mass_labels_zero_based": [
+        [],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "derivative_labels_zero_based": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "all_spin_color_trace_normalization": 12
+    },
+    "clover": {
+      "source_sha256": "5f14faec4982db5b56e6f00270164140345aee9268325047c4247b9d14be37e3",
+      "integer_determinant": "-10742059174401492185948648034777600",
+      "theta_fourth_response": "-13/128",
+      "quadratic_inverse_sum": "3226386384468975005831980553682744/6993528108334304808560317730975",
+      "fourth_inverse_sum": "384/13"
+    },
+    "tagged_exterior": {
+      "complete_coefficient_slots": 256,
+      "comparisons": 512,
+      "saturated_physical_and_both_event_coefficient": "-2504/46585",
+      "scope": "Finite algebra fixture, not a physical overlap measure or Gaussian-tail computation."
+    },
+    "scalar_factors": {
+      "free_links_per_cell": 240,
+      "real_coordinates_per_cell": 720,
+      "plaquettes_per_cell": 486,
+      "good_ball_factors_per_cell": 240,
+      "ordinary_event_log_checked_orders": 10
+    }
+  },
+  "analytic_review_scope": [
+    "All three full pinned real network/gas/jet proofs, C04 source Schur polynomial and C07 chart supplier",
+    "Independent exact relative-fill/Hessian/stationary proof audit, with its separate author-distinct review",
+    "Actual source-orbit Haar integration correction and complete scalar prefactor",
+    "Uniform explicit interacting input domain and primitive budget without C15 membership inference",
+    "Complete 68-channel extraction including small tori, orientation-odd curvature, actual AP lifts, real-jet cover and large-gauge exclusion"
+  ],
+  "excluded_claims": [
+    "C12 completion in this checkpoint",
+    "C14 massless physical-source normalization",
+    "C15 actual subsequent-input membership",
+    "C16 physical coupling/mass trajectory",
+    "All-depth admission or continuum theory",
+    "Reflection positivity or external human/formal certification"
+  ],
+  "files": [
+    {
+      "role": "new_proof",
+      "path": "n1/research/overlap_adjoint_20261205/continuation40/uv/real_compact_input_stability.md",
+      "sha256": "104d23a15db9ed1b2e9dd64d7e1945e6865cf20ebe7a30bb2f2edf2d32ae47e8",
+      "bytes": 11898
+    },
+    {
+      "role": "new_proof",
+      "path": "n1/research/overlap_adjoint_20261205/continuation40/uv/full_real_output_extraction.md",
+      "sha256": "6915d43265ba9d91c2fbad0966a16bcec1c96ed575a77499412c4215cc7a22c1",
+      "bytes": 23375
+    },
+    {
+      "role": "new_geometry",
+      "path": "n1/research/overlap_adjoint_20261205/continuation40/uv/intrinsic_hard_fiber_geometry.md",
+      "sha256": "a2bd103bfbff34bd7bc5d98c8c2890f8e516f97be33d6eac873abc1640dc7348",
+      "bytes": 11739
+    },
+    {
+      "role": "distinct_geometry_review",
+      "path": "n1/research/overlap_adjoint_20261205/continuation40/uv/independent_intrinsic_geometry_review.md",
+      "sha256": "f54c770e3c84aefe95e58a75a8d41e6bae4819be440ee2f2bd6666ecf2d0600b",
+      "bytes": 8788
+    },
+    {
+      "role": "finite_checker",
+      "path": "n1/research/overlap_adjoint_20261205/continuation40/uv/check_closure_suppliers.py",
+      "sha256": "cc0f28b9293eaf8bdd07feb1b2a182a8a114bb56ee120f7fd87f28629c73037a",
+      "bytes": 11730
+    },
+    {
+      "role": "independent_replay",
+      "path": "n1/research/overlap_adjoint_20261205/continuation40/uv/independent_exact_controls_replay.json",
+      "sha256": "64b7feb9c3db490d52d70cea054191b6d9ed967b50ff79c363be3cbe32f1919d",
+      "bytes": 32112
+    },
+    {
+      "role": "literal_donor",
+      "path": "n1/research/overlap_adjoint_20261205/verify_overlap.py",
+      "sha256": "1103aa31ae886164280ab30b179e12f8f30d126196d98dcd5ca526adff94966a",
+      "bytes": 19261
+    },
+    {
+      "role": "algebraic_transfer",
+      "path": "n1/research/stage40_connected_20261124/extraction/full_output_finite_cutoff_extraction.md",
+      "sha256": "3ef84c463be370d739b21aef26412a9b0c14f8bbe191482236544132ecc2b219",
+      "bytes": 19066
+    },
+    {
+      "role": "algebraic_transfer",
+      "path": "n1/research/stage40_connected_20261124/extraction/summed_scalar_ward_and_chern_simons.md",
+      "sha256": "781066cbbbb9a51eaf0c488611579625f89e6993caf451e309c63c7846d5553f",
+      "bytes": 12866
+    },
+    {
+      "role": "algebraic_transfer",
+      "path": "n1/research/stage40_connected_20261124/extraction/cover_templates_and_bulk_jets.md",
+      "sha256": "81c4565f2ea9dbc3c71250737c0d224b72f984f2acbfd95be3434da1940e040d",
+      "bytes": 10377
+    },
+    {
+      "role": "exact_probe_certificate",
+      "path": "n1/research/stage40_connected_20261124/extraction/finite_cutoff_gauge_probes_certificate.json",
+      "sha256": "5f14faec4982db5b56e6f00270164140345aee9268325047c4247b9d14be37e3",
+      "bytes": 268293
+    },
+    {
+      "role": "frozen_scope",
+      "path": "n1/research/stage40_connected_20261124/extraction/c13_criterion_review.md",
+      "sha256": "34497546d07870f66665617a1db25740f039655a9e14a15493c2756ca2382ae8",
+      "bytes": 8622
+    },
+    {
+      "role": "frozen_scope",
+      "path": "n1/research/stage40_connected_20261124/extraction/c12_criterion_review.md",
+      "sha256": "66e1e30b3dafe3d53b2618d7dd86a93731ea8dead0e6acc376536c9391f6408b",
+      "bytes": 13178
+    },
+    {
+      "role": "criterion_ledger",
+      "path": "n1/milestones/ledger.json",
+      "sha256": "a338b1c0840b8082117698864635c7bbc35d8c3efa13d117163bff670379bc40",
+      "bytes": 2099060,
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243"
+    },
+    {
+      "role": "distinct_review",
+      "path": "n1/research/overlap_adjoint_20261205/continuation40/uv/independent_C11_C13_scope_review.md",
+      "sha256": "0d081a4706697970e8de00b16d60794dc5db2a47979ad87f7bd11a06befa928b",
+      "bytes": 14684
+    },
+    {
+      "role": "pinned_analytic_supplier",
+      "commit": "1d383577891aae0fb515c86c5817da9657528b94",
+      "path": "n1/research/openai_november_reproduction_20261201/overlap/GUARDED_CHUNK_NETWORK_EXPANSION.md",
+      "sha256": "790cf30e7ac937501b26a30bdad41a609002637edd93448f614aef6c8ba05dfc",
+      "bytes": 8699
+    },
+    {
+      "role": "pinned_analytic_supplier",
+      "commit": "1d383577891aae0fb515c86c5817da9657528b94",
+      "path": "n1/research/openai_november_reproduction_20261201/overlap/EXACT_FIRST_COMPACT_REAL_COEFFICIENT_GAS.md",
+      "sha256": "ee6594d9d720a731a843800d75f32e55b9551633216e7b08118035507c2ddc59",
+      "bytes": 16079
+    },
+    {
+      "role": "pinned_analytic_supplier",
+      "commit": "1d383577891aae0fb515c86c5817da9657528b94",
+      "path": "n1/research/openai_november_reproduction_20261201/overlap/REAL_COARSE_JETS_OF_COMPACT_COEFFICIENT_GAS.md",
+      "sha256": "09e8df66d3208872b84f201a17f10f1d8ac5fe8e13281a96f5de754803ddf72c",
+      "bytes": 12341
+    },
+    {
+      "role": "pinned_analytic_supplier",
+      "commit": "1d383577891aae0fb515c86c5817da9657528b94",
+      "path": "n1/research/openai_november_reproduction_20261201/overlap/C04_FULL_SOURCE_SCHUR_AND_ROOTED_NORM.md",
+      "sha256": "25329ef10190e7e843676c15554c18c89a37cd0ffad96dd6ed00a975a770eab7",
+      "bytes": 14252
+    },
+    {
+      "role": "pinned_analytic_supplier",
+      "commit": "1d383577891aae0fb515c86c5817da9657528b94",
+      "path": "n1/research/openai_november_reproduction_20261201/overlap/C07_EXACT_QUARTIC_HARD_FIBER_CHART.md",
+      "sha256": "71fe0ef6e52bf8a13116aac730d2a15b122c33d05401883f0b60da1c19e7ec63",
+      "bytes": 14371
+    }
+  ],
+  "criterion_ledger_commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243"
+}

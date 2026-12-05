@@ -1,0 +1,130 @@
+{
+  "accepted_scoring_source": "62730ff0206b84aa915a358827b7b88c0dc86755",
+  "active_manager_priority_merge": "exact current-main validation and renderer inserted into accepted fractional manager",
+  "assessment_blob": "e253fdda1645619f74d8a6841bd0f99ff0d7bf1a",
+  "atomic_gates": 86,
+  "candidate_manifest_sha256": "7fbace801695f2994762213deb22c0dfffb1a647958abf657dc26e82694d9760",
+  "complete_B08_leaf_weights": {
+    "B08.1": {
+      "denominator": 5,
+      "numerator": 1
+    },
+    "B08.2.1": {
+      "denominator": 10,
+      "numerator": 1
+    },
+    "B08.2.2.1": {
+      "denominator": 50,
+      "numerator": 1
+    },
+    "B08.2.2.2": {
+      "denominator": 25,
+      "numerator": 2
+    },
+    "B08.3.1": {
+      "denominator": 100,
+      "numerator": 1
+    },
+    "B08.3.2": {
+      "denominator": 100,
+      "numerator": 1
+    },
+    "B08.3.4": {
+      "denominator": 25,
+      "numerator": 1
+    },
+    "B08.3.6": {
+      "denominator": 50,
+      "numerator": 1
+    }
+  },
+  "exact_milestone_blob_matches": 425,
+  "historical_accounting_reclassifications": {
+    "denominator": 50,
+    "numerator": 11
+  },
+  "historical_main_to_imported_score_difference": {
+    "denominator": 25,
+    "numerator": 12
+  },
+  "historical_previously_reviewed_new_proofs": {
+    "denominator": 50,
+    "numerator": 13
+  },
+  "human_operator": "Li Botao",
+  "main_input": "3e6e980e15db69fdbd3c2ebe2d620229217efa3a",
+  "main_priority_preserved": true,
+  "main_route_archival_scopes_preserved": true,
+  "main_task_registry_preserved": true,
+  "new_mathematical_increment_from_this_integration": {
+    "denominator": 1,
+    "numerator": 0
+  },
+  "new_scientific_awards_from_this_integration": [],
+  "preserved_main_evidence_records": 650,
+  "preserved_original_milestone_criteria": 75,
+  "remote_publication_requirement": "Published candidate must preserve every main tree path outside the declared changed paths, and the complete milestone subtree must retain the accepted immutable tree SHA.",
+  "replayed_commands": [
+    {
+      "command": "python3 -I -B n1/milestones/manage.py check",
+      "exit_code": 0,
+      "test_cases": null
+    },
+    {
+      "command": "python3 -I -B coordination/manage.py check",
+      "exit_code": 0,
+      "test_cases": null
+    },
+    {
+      "command": "python3 -I -B n1/milestones/test_current_supplier_scoring.py",
+      "exit_code": 0,
+      "test_cases": 14
+    },
+    {
+      "command": "python3 -I -B n1/milestones/test_tuning_refinement_scoring.py",
+      "exit_code": 0,
+      "test_cases": 7
+    },
+    {
+      "command": "python3 -I -B coordination/test_manage.py",
+      "exit_code": 0,
+      "test_cases": 18
+    },
+    {
+      "command": "python3 -I -B coordination/test_fractional_assessment.py",
+      "exit_code": 0,
+      "test_cases": 8
+    },
+    {
+      "command": "python3 -I -B coordination/test_priority_fractional_integration.py",
+      "exit_code": 0,
+      "test_cases": 4
+    }
+  ],
+  "replayed_test_cases": 51,
+  "retained_incomplete_atoms": {
+    "B08.3.3": "open",
+    "B08.3.5": "open",
+    "B08.4": "open",
+    "B08.5": "partial"
+  },
+  "review_type": "distinct internal AI accounting and integration review",
+  "reviewer": "/root/score_audit",
+  "route_scores_rational": {
+    "native_corners": {
+      "denominator": 1,
+      "numerator": 26
+    },
+    "native_original": {
+      "denominator": 1,
+      "numerator": 25
+    },
+    "wilson_majorana": {
+      "denominator": 25,
+      "numerator": 1012
+    }
+  },
+  "status": "passed",
+  "system": "ChatGPT, GPT-6 Astra Pro",
+  "total_points": 100
+}

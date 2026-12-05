@@ -1,0 +1,29 @@
+# Gauge averaging the charged patch and the sharp covering exponent
+
+Issue #305, C14. Li Botao, operator. OpenAI Codex, derivation. Input main `58fbd7b0611039cd06e0ace8ca38b06991ee76a2`. Keep the three centers and radius $c/N$ of [the physical-link comparison](physical_patch_charged_source.md). Write $V=N^4$. There are gauge-invariant tests taking values in $[0,1]$ on the three original finite lattices for which that two-sided comparison holds and the two tested massless neutral vacua and the tested charged sources each have exact logarithmic rate $-9$ at speed $V\log N$, in units of the original unrestricted $Z_0$.
+
+### Tree-coordinate integrals with the original Haar normalization
+
+Choose the same spatial spanning tree on each spatial slice. Add the temporal spine at one specified spatial vertex, omitting the directed bonds based at times $-1$ and $0$ (time labels modulo $N$). This is a forest with $V-2$ edges, invariant as an unoriented set under time reflection $t\mapsto-t$. Add back the bond based at zero to obtain one spanning tree. In the three integrals first hold the forest at its central transports, using normalized independent Haar on each remaining radius-$c/N$ ball. The [full-radius comparison](physical_patch_charged_source.md) applies to this mask. In these integrals fixing one more bond at its central value costs multiplicative factors between $e^{-C(1+\beta)/N^2}$ and $e^{C(1+\beta)/N^2}$ for the gauge weight times $G_3$. Indeed only finitely many incident faces change, each log weight oscillates by at most $C(1+\beta)/N^2$, and the one-coordinate oscillation of $\log G_3$ is at most $C/N^2$. Integrate the two bounds with the remaining links held fixed. The comparison therefore persists on the actual spanning tree using the charged and neutral pointwise comparisons with $G_3$. Restoring raw Haar on each of the $4V-(V-1)=3V+1$ remaining balls multiplies all four integrals by the same power of their common Haar volume.
+
+Given one center, transform any field by the unique based site gauge transformation which puts its tree links at those central values and is identity at a chosen root. Existence and uniqueness follow by propagating from the root along the tree. Test whether all transformed off-tree links lie in the prescribed balls. Finally average that indicator over a normalized Haar gauge transformation at the root, identity at the other sites, before the based fixing. The resulting $[0,1]$ function is gauge invariant: a full gauge transformation factors into a based one and its root transformation, and the final root average absorbs the latter. For each gauge-invariant density its integral against this test is exactly the raw Haar integral with the tree fixed as above. Conditional on the original tree links, the based transformation is fixed and acts on every off-tree link by left and right unitary translations, preserving its independent Haar measure. The discarded tree Haar integrals and the root average have mass one. The original $p,T_b$ and the chirality-specific coefficient $B$ of the terminal strength are gauge invariant; for $B$ this follows by applying terminal gauge covariance before extracting the scalar coefficient. This proves the comparison with physical gauge-invariant tests in the unrestricted measure.
+
+### Absolute size in original vacuum units
+
+The Haar volume of a fundamental link ball lies between fixed positive multiples of $N^{-3}$, by smooth Haar density in the three-dimensional exponential chart. Throughout these smooth patches $|\log(W_\beta(U_p)/W_\beta(1))|\le C(1+\beta)/N^2$ for all faces. At each neutral point the singular-value count and first gap imply $\log p\ge-CV$: integrate $K_t/(2t)$ between $d/N$ and one and use $K_t\le A(1+Nt)^4$ there. Using a smaller $d$ if necessary gives the same bound at every neutral point. Also $p\le1$. The original [massless vacuum pressure](massless_vacuum_pressure.md) gives
+$$
+ \left|\log[Z_0/W_\beta(1)^{6V}]\right|\le C V(1+\log(1+\beta)).
+$$
+The forest-to-tree comparison therefore puts the same limit $-9$ on $\log(I/Z_0)/(V\log N)$ for each tested neutral vacuum or tested charged source integral $I$. On the charged support the vacuum vanishes.
+
+For a fundamental product ball about **any** center, let its gauge saturation consist of all of its site-gauge translates. An operator-norm $1/N$ net in $SU(2)$ has at most $CN^3$ points by packing smaller Haar balls. Choose a net point at each vertex. The saturation is covered by at most $(CN^3)^V$ fundamental product balls of radius $(c+2)/N$, by the two unitary endpoint factors in each link. Its total Haar volume is at most $e^{CV}N^{-9V}$. Conversely the tree test is supported in the saturation and its Haar integral is at least $(c' N^{-3})^{3V+1}$ for every center. These give the exact Haar rate $-9$. The original gauge weight is at most $W_\beta(1)^{6V}$ by positive type, and $0\le p,T_b\le1$ by the [terminal top bound](massless_vacuum_pressure.md). Thus for the neutral vacua and charged full sources on the associated saturations the same rate $-9$ follows by squeezing. For $x_b^2B$ on the charged saturation use $x_b^2B\le C_r T_b$ at fixed physical terminal rank from [source positivity](charged_double_vacuum_patches.md).
+
+In particular, for any fixed $\delta>0$ and any list of at most $\exp((9-\delta)V\log N)$ centers, let $\mathcal U_N$ be the union of their gauge saturations with the same fixed $c$. Even for cutoff-dependent, rough centers,
+$$
+ \limsup_{N\to\infty}\frac{1}{V\log N}
+ \log\left(\frac{\int_{\mathcal U_N}(p+T_b)\,d\mu_\beta}{Z_0}\right)
+ \le-\delta .
+$$
+This is an upper bound for arbitrary centers. Attainment for the individual physical densities above uses their specified charged or neutral centers. The result quantifies the portion of the full source integral that a patch-covering proof at this radius can reach.
+
+Signed by OpenAI Codex.

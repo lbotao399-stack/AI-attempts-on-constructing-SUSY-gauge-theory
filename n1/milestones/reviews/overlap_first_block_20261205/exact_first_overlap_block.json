@@ -1,0 +1,206 @@
+{
+  "pull_request": 268,
+  "map_version": "1.6.0",
+  "original_grade": 20,
+  "sources": [
+    {
+      "commit": "cf725256ec10b54dd856de1b31521df7cfd25844",
+      "path": "n1/research/openai_november_reproduction_20261201/overlap/C01_FIRST_PHYSICAL_GAP.md",
+      "filename": "C01_FIRST_PHYSICAL_GAP.md",
+      "kind": "proof_note",
+      "blob_sha": "03a0cb00fa8349378a617fd3e93fd216f16e19df",
+      "sha256": "0e64e49f7f6fb88802eed7417dcf539444d8e5466a2759609d92e4eb87c8eb74"
+    },
+    {
+      "commit": "cf725256ec10b54dd856de1b31521df7cfd25844",
+      "path": "n1/research/openai_november_reproduction_20261201/overlap/C02_FIRST_LIFT_MARKED_LOCALITY.md",
+      "filename": "C02_FIRST_LIFT_MARKED_LOCALITY.md",
+      "kind": "proof_note",
+      "blob_sha": "dba08065bd177ecac19e48e6d3af5da645356630",
+      "sha256": "0c9db2dcb7eaaa057b2165cb8c78397bd365176790666937b926cc03da698cad"
+    },
+    {
+      "commit": "cf725256ec10b54dd856de1b31521df7cfd25844",
+      "path": "n1/research/openai_november_reproduction_20261201/overlap/E03_EXACT_VACUUM_CONTACT.md",
+      "filename": "E03_EXACT_VACUUM_CONTACT.md",
+      "kind": "proof_note",
+      "blob_sha": "05b0121c4328eb3c8bd3bbeb15cdf5760ddfa663",
+      "sha256": "5aa15da254ba6a2d8381692be783a395e3e2a24c8ec0f570522b70ce9c8941f8"
+    },
+    {
+      "commit": "cdd662f8b3790a1e5a2241f22244d74822337f92",
+      "path": "n1/research/openai_november_reproduction_20261201/overlap/C03_ROOTED_FINE_LOG_PFAFFIAN.md",
+      "filename": "C03_ROOTED_FINE_LOG_PFAFFIAN.md",
+      "kind": "proof_note",
+      "blob_sha": "a6f3cd26b58ad9db273e946ceefa721384a3bbbf",
+      "sha256": "810eaaadaec43374ac85727515d5e2ee91e4aabc2028f8b8654bdf4925f95715"
+    },
+    {
+      "commit": "cdd662f8b3790a1e5a2241f22244d74822337f92",
+      "path": "n1/research/openai_november_reproduction_20261201/overlap/C04_FULL_SOURCE_SCHUR_AND_ROOTED_NORM.md",
+      "filename": "C04_FULL_SOURCE_SCHUR_AND_ROOTED_NORM.md",
+      "kind": "proof_note",
+      "blob_sha": "8497573c13a93bec3cfa5aca769949ec03b0c01f",
+      "sha256": "25329ef10190e7e843676c15554c18c89a37cd0ffad96dd6ed00a975a770eab7"
+    },
+    {
+      "commit": "cf725256ec10b54dd856de1b31521df7cfd25844",
+      "path": "n1/research/openai_november_reproduction_20261201/overlap/C09_ACTUAL_COMPACT_ONE_LOOP.md",
+      "filename": "C09_ACTUAL_COMPACT_ONE_LOOP.md",
+      "kind": "proof_note",
+      "blob_sha": "64c4294f76469f4ec2710801b95e9181233fa5b4",
+      "sha256": "0d7f678303bc97738acf21730ecea2e8bcba26992e2ccb71709d6bac5b291534"
+    },
+    {
+      "commit": "9b6e980b75ff8cc95e2fecec01ebc6441101f8c0",
+      "path": "n1/research/openai_november_reproduction_20261201/overlap/C09_ACTUAL_RETAINED_SCHUR_LOG_SUBTRACTION.md",
+      "filename": "C09_ACTUAL_RETAINED_SCHUR_LOG_SUBTRACTION.md",
+      "kind": "proof_note",
+      "blob_sha": "06e2546f83376afd11d2b1a67a557d3c9788fba7",
+      "sha256": "a57f601591b79ce2c411c378f77799ffabd702bc9b73b0097b9b1084ad86af37"
+    },
+    {
+      "commit": "45b715ec19f56cbb829a3d6868da497a4934ed94",
+      "path": "n1/research/openai_november_reproduction_20261201/overlap/INDEPENDENT_REVIEW_C01_C02_E03.md",
+      "filename": "INDEPENDENT_REVIEW_C01_C02_E03.md",
+      "kind": "scope_review",
+      "blob_sha": "20a506e6eca05c7359a6da16b6d9840696e3f3b7",
+      "sha256": "035cc482019ccd91b9293b56046b9e4cf41897fa8af95a6d648ea165577bbc24"
+    },
+    {
+      "commit": "5c39f0229b5991c5a1dc557943bfe65fb2512405",
+      "path": "n1/research/openai_november_reproduction_20261201/overlap/INDEPENDENT_REVIEW_C03_C04.md",
+      "filename": "INDEPENDENT_REVIEW_C03_C04.md",
+      "kind": "scope_review",
+      "blob_sha": "c187dc6c163a91076a9cc85fb42ca6dc159422d9",
+      "sha256": "f5b3e75ec89689b7f487f74d248c2b3b0593130fb5cef2a81717a3d3283ccb71"
+    },
+    {
+      "commit": "1bbdea20c1e3cdcf7dfabfefac51c2787f2018a2",
+      "path": "n1/research/openai_november_reproduction_20261201/overlap/INDEPENDENT_REVIEW_C09.md",
+      "filename": "INDEPENDENT_REVIEW_C09.md",
+      "kind": "scope_review",
+      "blob_sha": "fe8f77a1172f6bf2a7dd2202b843ef4682620c50",
+      "sha256": "6d9fa5792c356bec2a42e6155d22194ad11aba23a0bfd8c0484006693c613e2c"
+    }
+  ],
+  "gates": {
+    "C01": {
+      "proofs": [
+        "cf725256ec10b54dd856de1b31521df7cfd25844:n1/research/openai_november_reproduction_20261201/overlap/C01_FIRST_PHYSICAL_GAP.md"
+      ],
+      "sections": "Complete actual first-block accretivity and adjoint",
+      "result": "Uniform first dimension-reducing overlap lift inverse and adjoint norm at most 29241, using the actual 81-site transport average and the normalized factor-three precision.",
+      "hypotheses": [
+        "Full original donor and smooth compact Wilson collar; H²>=1/2, actual adjoint plaquette cap 1/60, with the thermal seam and every component retained.",
+        "Periods admit the first physical factor-three block and the prescribed even AP retained time; real m>=0."
+      ],
+      "next": "Use the proved inverse for marked locality and actual source-inclusive blocking.",
+      "exclusions": [
+        "No cross-route proof transfer, critical mass, full reflection positivity, interacting continuum or continuum SUSY claim."
+      ]
+    },
+    "C02": {
+      "proofs": [
+        "cf725256ec10b54dd856de1b31521df7cfd25844:n1/research/openai_november_reproduction_20261201/overlap/C02_FIRST_LIFT_MARKED_LOCALITY.md"
+      ],
+      "sections": "Weighted inverse and original-link derivatives of the full physical lift",
+      "result": "Complete lifted propagator and adjoint are exponentially local; separated Schatten estimates and every ordered marked derivative of the original transport average and overlap kernel are controlled independently of volume.",
+      "hypotheses": [
+        "The actual C01 inverse and original marked overlap holomorphic chart; real mass is bounded on each fixed parameter range.",
+        "The fine/coarse weight uses the actual periodic graph distance and AP signs; no physical inverse is used."
+      ],
+      "next": "Use the shared chart for full rooted determinant and source norms.",
+      "exclusions": [
+        "No cross-route proof transfer, critical mass, full reflection positivity, interacting continuum or continuum SUSY claim."
+      ]
+    },
+    "C03": {
+      "proofs": [
+        "cdd662f8b3790a1e5a2241f22244d74822337f92:n1/research/openai_november_reproduction_20261201/overlap/C03_ROOTED_FINE_LOG_PFAFFIAN.md"
+      ],
+      "sections": "Cyclic vertices, absolute anchored norm, contour local density and remainder",
+      "result": "First four complete local vertices and the convergent tail of the actual first fine lifted log Pfaffian are governed by a volume-uniform rooted norm. The flat vacuum is the specified scalar subtraction and is retained in the exact block normalization.",
+      "hypotheses": [
+        "Actual C01-C02 overlap lift and same analytic rooted chart, not the on-site E04 lift.",
+        "Exact plus Berezin orientation; includes all nonlinear original-link and averaging marks and no compact gauge integration."
+      ],
+      "next": "Use the same radius for marked coarse and mixed source kernels.",
+      "exclusions": [
+        "No cross-route proof transfer, critical mass, full reflection positivity, interacting continuum or continuum SUSY claim."
+      ]
+    },
+    "C04": {
+      "proofs": [
+        "cdd662f8b3790a1e5a2241f22244d74822337f92:n1/research/openai_november_reproduction_20261201/overlap/C04_FULL_SOURCE_SCHUR_AND_ROOTED_NORM.md"
+      ],
+      "sections": "Exact Grassmann completion, all-block kernels, source norm and zero modes",
+      "result": "The actual first physical block gives the complete coarse quadratic and mixed-source Schur kernels, factorial-free coefficient bounds, rooted response on the determinant chart and exact retention of every physical zero-mode coefficient.",
+      "hypotheses": [
+        "C01-C03 actual domain/radius and A04 original Grassmann algebra; induced covariant paths for local determined source rows.",
+        "The scalar Pfaffian and complete coarse algebra are kept; no coarse physical propagator inverse or vacuum division."
+      ],
+      "next": "Control new quartic channels and normalized source transport under later interacting gauge integration.",
+      "exclusions": [
+        "No cross-route proof transfer, critical mass, full reflection positivity, interacting continuum or continuum SUSY claim."
+      ]
+    },
+    "C09": {
+      "proofs": [
+        "cf725256ec10b54dd856de1b31521df7cfd25844:n1/research/openai_november_reproduction_20261201/overlap/C09_ACTUAL_COMPACT_ONE_LOOP.md",
+        "9b6e980b75ff8cc95e2fecec01ebc6441101f8c0:n1/research/openai_november_reproduction_20261201/overlap/C09_ACTUAL_RETAINED_SCHUR_LOG_SUBTRACTION.md"
+      ],
+      "sections": "Complete Wilson and overlap transverse logarithms; actual compact fiber and exact retained Schur factors",
+      "result": "The original compact overlap regulator has the pure SU(2) one-loop numerator six. The retained Schur comparison and normalized fixed-volume compact fiber preserve the same physical logarithm and complete source factors.",
+      "hypotheses": [
+        "Actual one-adjoint-Majorana overlap symbol and its 1/2 normalization, original Wilson/collar/O(1) shift, complete Haar/fermion Schur factors.",
+        "Finite-volume normalized one-loop matching with a common physical reference; only one perturbative logarithmic coefficient."
+      ],
+      "next": "Extract a uniform multiscale running remainder instead of extrapolating the one-loop identity.",
+      "exclusions": [
+        "No cross-route proof transfer, critical mass, full reflection positivity, interacting continuum or continuum SUSY claim."
+      ]
+    },
+    "E03": {
+      "proofs": [
+        "cf725256ec10b54dd856de1b31521df7cfd25844:n1/research/openai_november_reproduction_20261201/overlap/E03_EXACT_VACUUM_CONTACT.md"
+      ],
+      "sections": "Exact oriented vacuum current–spectator contact and arbitrary fixed smooth test diagonal subtraction",
+      "result": "The specified vacuum contact is +2 times the actual expected curvature energy times the spin identity, with exact Majorana/color/Clifford factors and a quantified O(N^-2) smooth-test remainder.",
+      "hypotheses": [
+        "Original E02 ordering and literal overlap coefficient, complete gauge normalization on the positive Pfaffian collar, reflection and AP conventions.",
+        "The actual plaquette cap supplies the uniform energy bound; disjoint-support contacts and other operators are not substituted."
+      ],
+      "next": "Control operator-valued contacts with independent spectators (E12).",
+      "exclusions": [
+        "No cross-route proof transfer, critical mass, full reflection positivity, interacting continuum or continuum SUSY claim."
+      ]
+    }
+  },
+  "updates": [
+    {
+      "commit": "45b715ec19f56cbb829a3d6868da497a4934ed94",
+      "review": "45b715ec19f56cbb829a3d6868da497a4934ed94:n1/research/openai_november_reproduction_20261201/overlap/INDEPENDENT_REVIEW_C01_C02_E03.md",
+      "gates": [
+        "C01",
+        "C02",
+        "E03"
+      ]
+    },
+    {
+      "commit": "5c39f0229b5991c5a1dc557943bfe65fb2512405",
+      "review": "5c39f0229b5991c5a1dc557943bfe65fb2512405:n1/research/openai_november_reproduction_20261201/overlap/INDEPENDENT_REVIEW_C03_C04.md",
+      "gates": [
+        "C03",
+        "C04"
+      ]
+    },
+    {
+      "commit": "1bbdea20c1e3cdcf7dfabfefac51c2787f2018a2",
+      "review": "1bbdea20c1e3cdcf7dfabfefac51c2787f2018a2:n1/research/openai_november_reproduction_20261201/overlap/INDEPENDENT_REVIEW_C09.md",
+      "gates": [
+        "C09"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "status": "accepted_for_coordination_publication",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro, /root/signed_estimate",
+  "human_operator": "Li Botao",
+  "review_scope": "Publication provenance, exact copying, metadata preservation and generated output; zero new scientific credit.",
+  "independent_observation_time": "2026-12-01 12:03:42 UTC",
+  "proposed_publication_parent_and_assessment_commit": "6628e24b45b30b59b79c3093d7aa6bb2efc15138",
+  "published_assessment_tree": "0b10239dc041bf0c3000f9b438b7c9279823cdda",
+  "separate_research_proof_and_assessment_parent": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+  "published_assessment_blob": "e253fdda1645619f74d8a6841bd0f99ff0d7bf1a",
+  "observed_main": "8ff0eda7a3f0731cfe19a5db05084de4afc1fef6",
+  "observed_pull_requests": [
+    {
+      "number": 262,
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "html_url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/262",
+      "head": {
+        "ref": "work/149-positive-endpoint-score-20261201",
+        "sha": "6628e24b45b30b59b79c3093d7aa6bb2efc15138",
+        "repo": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory"
+      },
+      "base": {
+        "ref": "work/149-bv-two-gap-20261129",
+        "sha": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+        "repo": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory"
+      }
+    },
+    {
+      "number": 239,
+      "state": "open",
+      "draft": false,
+      "merged": false,
+      "html_url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/239",
+      "head": {
+        "ref": "work/149-bv-two-gap-20261129",
+        "sha": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+        "repo": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory"
+      },
+      "base": {
+        "ref": "work/149-bv-electric-row-20261129",
+        "sha": "d2523fc3f19e31023578dde473d782831036443c",
+        "repo": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory"
+      }
+    }
+  ],
+  "changed_file_bindings": {
+    "COORDINATION.md": {
+      "bytes": 28425,
+      "sha256": "37b950901c774e80fa1e0a72f368994a01f36fae41daf001be4af1ea47e1bcfb",
+      "git_blob_sha": "8b84df82fa97c71f31827a8b66b0e9c65d555d00"
+    },
+    "coordination/assessment.json": {
+      "bytes": 21084,
+      "sha256": "8a8a3f2672dc727bda70412fe01a98e38be4e305dd755c43780cecd7716cf642",
+      "git_blob_sha": "e253fdda1645619f74d8a6841bd0f99ff0d7bf1a"
+    },
+    "coordination/project.json": {
+      "bytes": 51032,
+      "sha256": "28a3436c1917e7cbea07d5a401229aebac4608d265f84bd6cadd7214502dd5be",
+      "git_blob_sha": "c9c9d2d54a82d0df05c8b473926d8baddc32dc53"
+    }
+  },
+  "review_binding": {
+    "bytes": 2726,
+    "sha256": "611e945b7bde1797e5eba76d0469813cccd967f851d6af38188843e3eed7dcd0",
+    "git_blob_sha": "d982f446665fceb3e0b721b33acbec29f367bcfd"
+  },
+  "previous_published_project_binding": {
+    "bytes": 46684,
+    "sha256": "c935a795af25a1519b52b88a01fbb5073958fac14fae703b35baccbf895d217e",
+    "git_blob_sha": "476e86d5da5436aa1894ac65a42982fbcca0357d"
+  },
+  "unchanged_task_registry_binding": {
+    "bytes": 51971,
+    "sha256": "f7805b736bf04a8df333e6bcf93c41a05f50cca7ee59794e6135a94cc267d390",
+    "git_blob_sha": "0e6ee676d6251e8d88ed59bc87d25c401012cfb4"
+  },
+  "unchanged_generator_binding": {
+    "bytes": 42669,
+    "sha256": "2145fd36d7429f8e4e560128c5091403896cc79f363f4c39a844b00db3205c15",
+    "git_blob_sha": "9f891493a578ea5dbb6b46ba588260bdff88b49b"
+  },
+  "refresh_constructor_binding": {
+    "bytes": 5268,
+    "sha256": "116e538c531a5ec186deab06a3d58083e02878429cd2438a2a0781ba5e243ab8",
+    "git_blob_sha": "127f0f993d43a6940692975b72121ba1365a7dc1"
+  },
+  "verification": {
+    "published_tree_objects_reconstructed": 787,
+    "remote_canonical_and_coordination_assessment_bytes_identical": true,
+    "only_three_declared_existing_files_changed": true,
+    "all_canonical_scoring_files_tests_workflow_and_prior_reviews_unchanged": true,
+    "tasks_preserved": 19,
+    "historical_pr_records_preserved": 22,
+    "appended_prs": [
+      239,
+      262
+    ],
+    "entire_previous_source_and_refresh_preserved": true,
+    "previous_refresh_chain_records": 13,
+    "historical_assessed_main_preserved": "7c62ba71c9e4894236129c370281db5d34cac63b",
+    "generated_hub_matches_complete_bytes": true,
+    "read_only_replay_inputs_unchanged": 409
+  },
+  "independent_checks": [
+    {
+      "command": [
+        "python",
+        "-I",
+        "-B",
+        "coordination/manage.py",
+        "check"
+      ],
+      "returncode": 0,
+      "test_count": null,
+      "stdout_sha256": "b347d573300ecac1e66f88995d92b343e30125d3153d60154678c4b5c085e0fa",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "python",
+        "-I",
+        "-B",
+        "coordination/test_manage.py"
+      ],
+      "returncode": 0,
+      "test_count": 18,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "bed6dbb4d5f1a0ca8fb80c073500318ca5383df870249d6592f052bf2ae072bc"
+    },
+    {
+      "command": [
+        "python",
+        "-I",
+        "-B",
+        "n1/milestones/manage.py",
+        "check"
+      ],
+      "returncode": 0,
+      "test_count": null,
+      "stdout_sha256": "013c0b6f119e1c242ee90c32355bb6117e42ca8284494beeba1835543f3193d4",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "copied_route_scores": {
+    "native_original": "25",
+    "native_corners": "26",
+    "wilson_majorana": "1012/25"
+  },
+  "copied_main_only_scores": {
+    "native_original": 20,
+    "native_corners": 21,
+    "wilson_majorana": 0
+  },
+  "additional_scientific_credit": "0",
+  "merged_pr_claim": false,
+  "original_remaining_tuning_requirements_preserved": true
+}

@@ -1,0 +1,1243 @@
+{
+  "reviewer": "ChatGPT GPT-6 Astra Pro /root/overlap_score_review",
+  "human_operator": "Li Botao (李博滔)",
+  "date": "2026-12-05",
+  "timezone": "Asia/Shanghai",
+  "review_type": "Distinct internal AI scientific scope review; no external human refereeing or formal proof certification.",
+  "decision": "Accept an independent adjoint_overlap baseline of exactly10/100 on the unchanged atomic acceptance statements. No new mathematical increment is awarded by route registration.",
+  "assessed_research_commit": "0c2c072c82f4277005d65c7e01bd26b176d83e1e",
+  "input_map_version": "1.5.0",
+  "input_ledger_git_blob_sha": "054ebaff99a26dfeb422657887209afeaa043915",
+  "input_ledger_sha256": "3f0e718b6c4952872e644d3fedf5c32d33482ec7ce6a31dec45548d2ddaecad4",
+  "proposed_route_revision": "1.6.0, route addition with unchanged75milestones,86atomic gates and100point total",
+  "route": "adjoint_overlap",
+  "physical_parameter_scope": "Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.",
+  "regulator_scope": "The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.",
+  "old_evidence_baseline_rational": "10",
+  "new_mathematical_increment_rational": "0",
+  "category_credit_rational": {
+    "A": "9",
+    "B": "1",
+    "C": "0",
+    "D": "0",
+    "E": "0",
+    "F": "0"
+  },
+  "completed_atomic_ids": [
+    "A01",
+    "A02",
+    "A03",
+    "A04",
+    "A05",
+    "A06",
+    "A07",
+    "A08",
+    "B01"
+  ],
+  "unchanged_other_route_totals": {
+    "native_original": "25",
+    "native_corners": "26",
+    "wilson_majorana": "1012/25"
+  },
+  "target51_reached": false,
+  "aggregate_statuses": {
+    "A01": "complete",
+    "A02": "complete",
+    "A03": "complete",
+    "A04": "complete",
+    "A05": "complete",
+    "A06": "complete",
+    "A07": "complete",
+    "A08": "complete",
+    "A09": "partial",
+    "B01": "complete",
+    "B02": "partial",
+    "B03": "open",
+    "B04": "partial",
+    "B05": "partial",
+    "B06": "partial",
+    "B07": "open",
+    "B08": "open",
+    "B09": "open",
+    "B10": "open",
+    "C01": "partial",
+    "C02": "partial",
+    "C03": "open",
+    "C04": "partial",
+    "C05": "open",
+    "C06": "partial",
+    "C07": "open",
+    "C08": "partial",
+    "C09": "open",
+    "C10": "partial",
+    "C11": "open",
+    "C12": "open",
+    "C13": "open",
+    "C14": "partial",
+    "C15": "open",
+    "C16": "open",
+    "C17": "open",
+    "C18": "partial",
+    "D01": "open",
+    "D02": "open",
+    "D03": "open",
+    "D04": "open",
+    "D05": "open",
+    "D06": "open",
+    "D07": "open",
+    "D08": "open",
+    "D09": "open",
+    "D10": "open",
+    "D11": "open",
+    "D12": "open",
+    "E01": "open",
+    "E02": "open",
+    "E03": "open",
+    "E04": "partial",
+    "E05": "open",
+    "E06": "open",
+    "E07": "open",
+    "E08": "open",
+    "E09": "open",
+    "E10": "open",
+    "E11": "open",
+    "E12": "open",
+    "E13": "open",
+    "E14": "open",
+    "E15": "open",
+    "E16": "open",
+    "F01": "open",
+    "F02": "open",
+    "F03": "open",
+    "F04": "open",
+    "F05": "open",
+    "F06": "open",
+    "F07": "open",
+    "F08": "open",
+    "F09": "open",
+    "F10": "open"
+  },
+  "atomic_review": [
+    {
+      "id": "A01",
+      "category": "A",
+      "title": "Specify a complete regulated model and its physical boundary prescription",
+      "weight_rational": "1",
+      "status": "complete",
+      "credit_rational": "1",
+      "acceptance_sha256": "07f8e1478bc1006d72665c6ab75321ca13570771ab751b0f6c35c53c40b598df",
+      "decision_reason": "The packet fixes SU(2), one complete adjoint Majorana field, the explicit compact supported gauge weight, donor overlap normalization, real nonnegative mass range, site-spin-color orientation, thermal seam and intended fixed-volume ultraviolet then spatial-volume/zero-temperature limit prescription.",
+      "closure_evidence": [
+        {
+          "source": "0c2c072c82f4277005d65c7e01bd26b176d83e1e:n1/research/overlap_adjoint_20261205/README.md",
+          "sections": "Complete regulator and boundary prescription",
+          "scope": "Definition and intended limit order only; no thermal Hamiltonian or limit existence."
+        },
+        {
+          "source": "0c2c072c82f4277005d65c7e01bd26b176d83e1e:n1/research/overlap_adjoint_20261205/measure_and_chiral.md",
+          "sections": "1-3",
+          "scope": "Full field, mass deformation, orientation and fixed finite matrix."
+        }
+      ]
+    },
+    {
+      "id": "A02",
+      "category": "A",
+      "title": "Define the compact gauge integral and its exact gauge covariance",
+      "weight_rational": "1",
+      "status": "complete",
+      "credit_rational": "1",
+      "acceptance_sha256": "8d29a5219cede2cd470eb36abc7e15cc30245ba36837a907f0ebf1699357a086",
+      "decision_reason": "The complete compact-link Haar domain and weight are explicit. Central plaquette weights are gauge invariant; the full overlap matrix transforms by the actual adjoint orthogonal congruence, whose determinant is one. The same transformation transports every source row and the Berezin orientation.",
+      "closure_evidence": [
+        {
+          "source": "0c2c072c82f4277005d65c7e01bd26b176d83e1e:n1/research/overlap_adjoint_20261205/gauge_weight.md",
+          "sections": "1,4",
+          "scope": "Full compact domain, complete density and smooth extension."
+        },
+        {
+          "source": "0c2c072c82f4277005d65c7e01bd26b176d83e1e:n1/research/overlap_adjoint_20261205/measure_and_chiral.md",
+          "sections": "2,4",
+          "scope": "Full gauge congruence and all-source covariance."
+        }
+      ]
+    },
+    {
+      "id": "A03",
+      "category": "A",
+      "title": "Fix the single-Majorana measure and all Pfaffian signs globally",
+      "weight_rational": "1",
+      "status": "complete",
+      "credit_rational": "1",
+      "acceptance_sha256": "914017f0f21f112a78ea94faa46efbd048407ba220283974e392bd3e54529623",
+      "decision_reason": "The complete CD_m is skew; its Pfaffian is the finite polynomial with one fixed Berezin orientation. The real positive-mass path to m=1 fixes the same orientation on every admitted component, including zero crossings and topological components.",
+      "closure_evidence": [
+        {
+          "source": "0c2c072c82f4277005d65c7e01bd26b176d83e1e:n1/research/overlap_adjoint_20261205/measure_and_chiral.md",
+          "sections": "1-3",
+          "scope": "Single-Majorana polynomial, gauge consistency and real mass continuation."
+        }
+      ]
+    },
+    {
+      "id": "A04",
+      "category": "A",
+      "title": "Construct every finite-cutoff source coefficient through zero modes",
+      "weight_rational": "2",
+      "status": "complete",
+      "credit_rational": "2",
+      "acceptance_sha256": "ca82d403a5346d2155977d24367e971010a6f157ada9849673786e1f706c4faa",
+      "decision_reason": "Every ordered insertion is a complementary Pfaffian minor or its full-row multilinear expansion. This fixes odd parity, permutations, repeated/coincident coordinates and all zero-mode saturations; the same source rows transform covariantly under finite gauge transformations.",
+      "closure_evidence": [
+        {
+          "source": "0c2c072c82f4277005d65c7e01bd26b176d83e1e:n1/research/overlap_adjoint_20261205/measure_and_chiral.md",
+          "sections": "2,4",
+          "scope": "Complete arbitrary-row source polynomial, no pointwise vacuum division; exact bare-source coincidence rule."
+        }
+      ]
+    },
+    {
+      "id": "A05",
+      "category": "A",
+      "title": "Specify all ultraviolet normalization terms in the finite-cutoff functional",
+      "weight_rational": "1",
+      "status": "complete",
+      "credit_rational": "1",
+      "acceptance_sha256": "63955df2fb04fe901abebcd1f1ad5f05eb3401056c312e1c014ca37a212cf092",
+      "decision_reason": "The finite-matrix alternative applies to this exact finite overlap functional: the complete declared plaquette product and direct finite Majorana polynomial are retained with their fixed normalization. The smooth gauge cutoff is explicitly part of every numerator and denominator; no infinite determinant, fine factor or field-dependent normalization is removed.",
+      "closure_evidence": [
+        {
+          "source": "0c2c072c82f4277005d65c7e01bd26b176d83e1e:n1/research/overlap_adjoint_20261205/gauge_weight.md",
+          "sections": "1",
+          "scope": "Every declared plaquette factor retained without factorwise normalization."
+        },
+        {
+          "source": "0c2c072c82f4277005d65c7e01bd26b176d83e1e:n1/research/overlap_adjoint_20261205/measure_and_chiral.md",
+          "sections": "1-5",
+          "scope": "Literal full finite matrix and original complete gauge integral."
+        }
+      ]
+    },
+    {
+      "id": "A06",
+      "category": "A",
+      "title": "Eliminate every auxiliary regulator at fixed physical gauge spacing",
+      "weight_rational": "1",
+      "status": "complete",
+      "credit_rational": "1",
+      "acceptance_sha256": "f13c179c4f52507101dd4abf06b052505cc20ac6d8abaad16fabfefe30f5f765",
+      "decision_reason": "At fixed physical gauge spacing the operator is an exact finite matrix function of uniformly gapped H. The uniformly convergent binomial formula represents that same spectral function; no unresolved auxiliary cutoff or formal infinite determinant is part of the physical definition. Every finite source coefficient therefore has an exact finite definition.",
+      "closure_evidence": [
+        {
+          "source": "0c2c072c82f4277005d65c7e01bd26b176d83e1e:n1/research/november_majorana_transfer_20261201/adjoint_full_operator_audit.md",
+          "sections": "2-4",
+          "scope": "Exact finite spectral function and convergent full-operator series."
+        },
+        {
+          "source": "0c2c072c82f4277005d65c7e01bd26b176d83e1e:n1/research/overlap_adjoint_20261205/measure_and_chiral.md",
+          "sections": "1-5",
+          "scope": "Finite polynomial and finite compact gauge integral."
+        },
+        {
+          "source": "0c2c072c82f4277005d65c7e01bd26b176d83e1e:n1/research/overlap_adjoint_20261205/marked_locality.md",
+          "sections": "1-2",
+          "scope": "Uniform operator-series convergence on the declared support."
+        }
+      ]
+    },
+    {
+      "id": "A07",
+      "category": "A",
+      "title": "Prove a nonzero legitimate physical normalization at each cutoff",
+      "weight_rational": "1",
+      "status": "complete",
+      "credit_rational": "1",
+      "acceptance_sha256": "3a2ae53cd803059427f8e918cc5e48478d06d8002e7a8a32022950ee2b045663",
+      "decision_reason": "For every declared finite lattice, beta>=0 and real m>=0, the full vacuum integral is finite and strictly positive. Positive m uses one globally oriented positive Pfaffian; at m=0 the free thermal operator is invertible and an open positive-weight neighborhood has positive Haar measure. The rest of the admitted domain and saturated sources remain.",
+      "closure_evidence": [
+        {
+          "source": "0c2c072c82f4277005d65c7e01bd26b176d83e1e:n1/research/overlap_adjoint_20261205/measure_and_chiral.md",
+          "sections": "3-5",
+          "scope": "Actual finite nonnegative gauge-Majorana integral with one unsquared denominator."
+        },
+        {
+          "source": "0c2c072c82f4277005d65c7e01bd26b176d83e1e:n1/research/overlap_adjoint_20261205/gauge_weight.md",
+          "sections": "1",
+          "scope": "Nonempty positive neighborhood and same gauge weight."
+        }
+      ]
+    },
+    {
+      "id": "A08",
+      "category": "A",
+      "title": "Establish the exact finite-cutoff gauge differentiation identity",
+      "weight_rational": "1",
+      "status": "complete",
+      "credit_rational": "1",
+      "acceptance_sha256": "c125e0ff5f39565268261a2a8dd733e79d837c78309c0777e864b9991ec2f0e9",
+      "decision_reason": "The full smooth gauge weight times every smooth-row source minor extends smoothly by zero inside a larger kernel-gap collar. Differentiating its complete Haar integral gives all test, gauge-weight and fermion-source derivatives, including the new cutoff-factor derivative, without a dropped boundary term or division by its zeroes.",
+      "closure_evidence": [
+        {
+          "source": "0c2c072c82f4277005d65c7e01bd26b176d83e1e:n1/research/overlap_adjoint_20261205/gauge_weight.md",
+          "sections": "4",
+          "scope": "Complete source-inclusive Haar identity before normalization."
+        }
+      ]
+    },
+    {
+      "id": "A09",
+      "category": "A",
+      "title": "Record the exact regulator axial and center-background laws",
+      "weight_rational": "1",
+      "status": "partial",
+      "credit_rational": "0",
+      "acceptance_sha256": "1c97e9d7581d86b308dcb6238ec5f9b545cea56073ca09c78615a11cafc1316b",
+      "decision_reason": "The exact axial source law and even-index statement are proved, but the external one-form-center background, its gauge consistency and the mixed center-axial response are not yet constructed for this regulator.",
+      "closure_evidence": []
+    },
+    {
+      "id": "B01",
+      "category": "B",
+      "title": "Microscopic locality and faithful physical field content",
+      "weight_rational": "1",
+      "status": "complete",
+      "credit_rational": "1",
+      "acceptance_sha256": "bb0b7b74c3171a6edd326d04b3a5decad930f4f81cadc5ef3e5e797808c5dd43",
+      "decision_reason": "The exact full overlap kernel has an explicit finite-hop polynomial approximation and exponential operator/local-dependence tail with constants independent of volume. The complete plaquette product has finite local dependence; all spin, color, topological components and zero-mode source minors remain in the same declared regulator.",
+      "closure_evidence": [
+        {
+          "source": "0c2c072c82f4277005d65c7e01bd26b176d83e1e:n1/research/november_majorana_transfer_20261201/adjoint_full_operator_audit.md",
+          "sections": "2-4",
+          "scope": "Literal donor normalization, actual adjoint support and complete kernel locality."
+        },
+        {
+          "source": "0c2c072c82f4277005d65c7e01bd26b176d83e1e:n1/research/overlap_adjoint_20261205/marked_locality.md",
+          "sections": "1-2",
+          "scope": "All fixed marked-order full-operator locality."
+        },
+        {
+          "source": "0c2c072c82f4277005d65c7e01bd26b176d83e1e:n1/research/overlap_adjoint_20261205/measure_and_chiral.md",
+          "sections": "1-5",
+          "scope": "Full fields and complete physical coordinate-source polynomial."
+        },
+        {
+          "source": "0c2c072c82f4277005d65c7e01bd26b176d83e1e:n1/research/overlap_adjoint_20261205/gauge_weight.md",
+          "sections": "1",
+          "scope": "Local plaquette product and exact support."
+        }
+      ]
+    },
+    {
+      "id": "B02",
+      "category": "B",
+      "title": "Physical reflection-positivity estimate at the regulator interface",
+      "weight_rational": "1",
+      "status": "partial",
+      "credit_rational": "0",
+      "acceptance_sha256": "4995b603ec778371000abbf9bc8a71ead9e7cdbada7022a39e5e1439e871b671",
+      "decision_reason": "Positive pure-gauge transfer is proved. Joint gauge-Majorana reflected positivity for all physical words, or a vanishing normalized asymptotic defect, is missing.",
+      "closure_evidence": []
+    },
+    {
+      "id": "B03",
+      "category": "B",
+      "title": "Prelimit temporal regularity and physical time representation",
+      "weight_rational": "1",
+      "status": "open",
+      "credit_rational": "0",
+      "acceptance_sha256": "2a8a85ab2fab7564b256c611e57013dd34710602fce4918bf745ba2c95b50151",
+      "decision_reason": "No joint prelimit temporal source representation with its reflected adjoint, test norm, time-shift bounds and controlled B02 defect is constructed.",
+      "closure_evidence": []
+    },
+    {
+      "id": "B04",
+      "category": "B",
+      "title": "Exact fermion insertion map with coincident contact terms",
+      "weight_rational": "1",
+      "status": "partial",
+      "credit_rational": "0",
+      "acceptance_sha256": "9b5ea771e076f70c22788cd40984b6e3021b42cc1a2effc087d081aebf16b563",
+      "decision_reason": "The complete coordinate-source polynomial fixes bare coincidence signs, but the B03 temporal/reflected representation, its adjoint, time-word composition and contact map are not constructed.",
+      "closure_evidence": []
+    },
+    {
+      "id": "B05",
+      "category": "B",
+      "title": "Volume-independent local physical source bounds",
+      "weight_rational": "1",
+      "status": "partial",
+      "credit_rational": "0",
+      "acceptance_sha256": "0321496f2320818c25524bbbe02341e6c58931bb00d8f6b6f439832c0c63919a",
+      "decision_reason": "The complete massive Gram bound is volume independent, but the physical B04 temporal/reflected source norm and all time-word/contact structure required by this acceptance are missing. The massless microscopic density bound has an extensive volume loss.",
+      "closure_evidence": []
+    },
+    {
+      "id": "B06",
+      "category": "B",
+      "title": "Consistent quasilocal physical source embeddings between boxes",
+      "weight_rational": "1",
+      "status": "partial",
+      "credit_rational": "0",
+      "acceptance_sha256": "8d94057726932af02c151ed677948d42e7735d12d71451ee945794ffb428de61",
+      "decision_reason": "The microscopic overlap kernel has uniform local gauge dependence. The actual normalized physical source embeddings, temporal composition, contacts and reflected-norm approximation between boxes are missing.",
+      "closure_evidence": []
+    },
+    {
+      "id": "B07",
+      "category": "B",
+      "title": "Fixed-spacing joint spacetime functional on the stated physical algebra",
+      "weight_rational": "1",
+      "status": "open",
+      "credit_rational": "0",
+      "acceptance_sha256": "606c27d05cd4edff043112f6aea2826e32d85c1b65c1fe28ae4b1f92037fa7a9",
+      "decision_reason": "No common spatial subsequence of the full physical time-word algebra with the required uniform source/reflection bounds is established.",
+      "closure_evidence": []
+    },
+    {
+      "id": "B08.1",
+      "category": "B",
+      "title": "Physical mass prescription and complete finite-regulator response",
+      "weight_rational": "1/5",
+      "status": "open",
+      "credit_rational": "0",
+      "acceptance_sha256": "c95d69f5f460c87ee8a6581919686b730d486a949ce335b51cd8443fa1ddb575",
+      "decision_reason": "No gauge-invariant physical soft-mass renormalization prescription with complete finite-regulator responses is fixed for this overlap route; the bare scalar parameter and finite axial Jacobian do not supply it.",
+      "closure_evidence": []
+    },
+    {
+      "id": "B08.2.1",
+      "category": "B",
+      "title": "Finite physical domains on one allowed simultaneous coupling family",
+      "weight_rational": "1/10",
+      "status": "open",
+      "credit_rational": "0",
+      "acceptance_sha256": "7e6c208bd30cb411e0c11aed773f018b40fd166b18aa6baad06f8cf9dab33fbb",
+      "decision_reason": "No actual finite regular domains of such a physical mass prescription on one simultaneous coupling family are proved; vacuum nonvanishing alone is insufficient.",
+      "closure_evidence": []
+    },
+    {
+      "id": "B08.2.2.1",
+      "category": "B",
+      "title": "Quantitative absolute calibration of the physical mass prescription",
+      "weight_rational": "1/50",
+      "status": "open",
+      "credit_rational": "0",
+      "acceptance_sha256": "ad8b5602ab3fda2f3f38d69894e115de8d60acd5a3c312491699611160a70ded",
+      "decision_reason": "No absolute nondegeneracy calibration for an actual physical mass prescription is proved; the source-free partition lower bound is explicitly not that calibration.",
+      "closure_evidence": []
+    },
+    {
+      "id": "B08.2.2.2",
+      "category": "B",
+      "title": "Sufficient physical conditioning on the actual tuning and trajectory domains",
+      "weight_rational": "2/25",
+      "status": "open",
+      "credit_rational": "0",
+      "acceptance_sha256": "20a39330c859b11e6ef993deaa6ab11e9584c74be71660c4fb18537f3f65c826",
+      "decision_reason": "No conditioning theorem on actual critical tuning/trajectory domains of an overlap physical mass prescription is proved.",
+      "closure_evidence": []
+    },
+    {
+      "id": "B08.3.1",
+      "category": "B",
+      "title": "Complete actual critical singularity and residual geometry",
+      "weight_rational": "1/100",
+      "status": "open",
+      "credit_rational": "0",
+      "acceptance_sha256": "bc9b27c0c25cbec7d7b9fea601a57af55aa05a462bf16b78ae2d66ad23c6db28",
+      "decision_reason": "No complete actual physical critical singularity/residual geometry or alternative full physical tuning theorem is supplied.",
+      "closure_evidence": []
+    },
+    {
+      "id": "B08.3.2",
+      "category": "B",
+      "title": "Strict actual electric and magnetic current responses",
+      "weight_rational": "1/100",
+      "status": "open",
+      "credit_rational": "0",
+      "acceptance_sha256": "6227413b56d083df4836be342182e2b8417db465ffecd3be7a79e83032c174d4",
+      "decision_reason": "No actual complete electric/magnetic current-response theorem or alternative full physical tuning theorem is supplied.",
+      "closure_evidence": []
+    },
+    {
+      "id": "B08.3.3",
+      "category": "B",
+      "title": "Actual negative-side physical tuning signal on the common family",
+      "weight_rational": "1/25",
+      "status": "open",
+      "credit_rational": "0",
+      "acceptance_sha256": "6fdc95b2cc8148f0b3fdd8954b24f39cad4a62cc3973dc8d1afa0e45b1906053",
+      "decision_reason": "No actual negative-side physical tuning signal on a common required construction family, or alternative complete physical tuning proof, is supplied.",
+      "closure_evidence": []
+    },
+    {
+      "id": "B08.3.4",
+      "category": "B",
+      "title": "Actual positive-side physical tuning signal on the common family",
+      "weight_rational": "1/25",
+      "status": "open",
+      "credit_rational": "0",
+      "acceptance_sha256": "87484ba6e6afe73d3f56e5f6de66d365e2ede54a227d41872497f53623e95fc1",
+      "decision_reason": "No actual positive-side physical tuning signal on the same family, or alternative complete physical tuning proof, is supplied.",
+      "closure_evidence": []
+    },
+    {
+      "id": "B08.3.5",
+      "category": "B",
+      "title": "Admissible actual tuning and every remaining physical existence quantifier",
+      "weight_rational": "2/25",
+      "status": "open",
+      "credit_rational": "0",
+      "acceptance_sha256": "98892eaf4d54398bfc39ccfb6883aa760d383637e40bd897abac63b83626ef44",
+      "decision_reason": "No admissible exact physical masses or quantitatively controlled residual witnesses satisfying the complete existence quantifiers are constructed.",
+      "closure_evidence": []
+    },
+    {
+      "id": "B08.3.6",
+      "category": "B",
+      "title": "Uniform actual complete-current normalization and local transport",
+      "weight_rational": "1/50",
+      "status": "open",
+      "credit_rational": "0",
+      "acceptance_sha256": "9e31d58f78f7ffe347ac814c76cdc0d8c2cf2ece87d1d05ec850be11ade101b1",
+      "decision_reason": "No actual complete-current normalization/local transport supplier in its stated physical source form, or alternative complete physical tuning proof, is supplied.",
+      "closure_evidence": []
+    },
+    {
+      "id": "B08.4",
+      "category": "B",
+      "title": "Compatible interacting bare trajectory and additive tuning",
+      "weight_rational": "1/5",
+      "status": "open",
+      "credit_rational": "0",
+      "acceptance_sha256": "7c4b864eb7a1c5019f098a5a54ce9496c5941dfc618e1ec95516e5027e91deab",
+      "decision_reason": "No compatible interacting mass/coupling trajectory has been constructed with the required physical soft-mass limit.",
+      "closure_evidence": []
+    },
+    {
+      "id": "B08.5",
+      "category": "B",
+      "title": "Critical locality/source domain and physical soft-mass identification",
+      "weight_rational": "1/5",
+      "status": "open",
+      "credit_rational": "0",
+      "acceptance_sha256": "bfd28f402986009d163fd5f3f26d29c1b300e8803501ed2ef72864e8ac8ca0cc",
+      "decision_reason": "No critical full-source domain and no identification of the declared physical zero-soft-mass condition with the complete renormalized output coefficient, including induced higher-fermion terms, are proved.",
+      "closure_evidence": []
+    },
+    {
+      "id": "B09",
+      "category": "B",
+      "title": "A common admissible trajectory for chirality, positivity and source control",
+      "weight_rational": "1",
+      "status": "open",
+      "credit_rational": "0",
+      "acceptance_sha256": "62429457c08d49b770422f59be3da52fb07a4ad5d9a5575a857b89083bb5661b",
+      "decision_reason": "No actual common massless/coupling trajectory simultaneously satisfies physical-source, chiral and positivity hypotheses or the whole-space boundary prescription.",
+      "closure_evidence": []
+    },
+    {
+      "id": "B10",
+      "category": "B",
+      "title": "Source-complete compatibility of the regulator used by the final proof",
+      "weight_rational": "1",
+      "status": "open",
+      "credit_rational": "0",
+      "acceptance_sha256": "d2ae88ba8b30521ad131ec0fd7579b8da096b59b4347a3088c15f66d43e8259d",
+      "decision_reason": "No complete quantitative scale construction and joint positivity/chirality construction have been matched on this same source-complete regulator.",
+      "closure_evidence": []
+    },
+    {
+      "id": "C01",
+      "category": "C",
+      "title": "Prove a uniform gap for the complete fine fluctuation operator",
+      "weight_rational": "1",
+      "status": "partial",
+      "credit_rational": "0",
+      "acceptance_sha256": "015e65aaadfbdacba49f08728d6e795f3c530f4142defcb3813f3f777305480f",
+      "decision_reason": "The negative-mass Wilson kernel H is uniformly gapped, and the massive physical matrix has a positive-mass inverse bound. Neither is the actual fine fluctuation operator of a specified first physical blocking map with its averaging normalization.",
+      "closure_evidence": []
+    },
+    {
+      "id": "C02",
+      "category": "C",
+      "title": "Prove uniform locality and trace-ideal bounds for fine propagators",
+      "weight_rational": "1",
+      "status": "partial",
+      "credit_rational": "0",
+      "acceptance_sha256": "474cadbcf34d0bb15f34ec1686fd6c49c37b89da4c4d7a7c7bcc1c3188bfd768",
+      "decision_reason": "Full overlap locality and a one-link trace-norm response are proved. The complete fine inverse and actual averaging maps, separated trace ideals and all their derivatives are not yet specified.",
+      "closure_evidence": []
+    },
+    {
+      "id": "C03",
+      "category": "C",
+      "title": "Control the entire renormalized fine determinant in a local norm",
+      "weight_rational": "1",
+      "status": "open",
+      "credit_rational": "0",
+      "acceptance_sha256": "c086fd1f3e3ff144372e6278781d9f907802b1bb04ef30ff1539f0abebd71698",
+      "decision_reason": "No full renormalized fine determinant for an actual blocking map, its subtraction prescription, all first-four-link vertices and rooted remainder bound is supplied.",
+      "closure_evidence": []
+    },
+    {
+      "id": "C04",
+      "category": "C",
+      "title": "Control the source-inclusive fine-integration output",
+      "weight_rational": "1",
+      "status": "partial",
+      "credit_rational": "0",
+      "acceptance_sha256": "3d6a33b0d09c921ac24e6618bfe89e2660c68c32e0cda72e7a9b0dfd1c66a43c",
+      "decision_reason": "A factorial-free microscopic Pfaffian Gram estimate is proved, but no actual complete coarse quadratic/mixed-source fine-integration output with rooted derivatives and a common determinant/source radius is supplied.",
+      "closure_evidence": []
+    },
+    {
+      "id": "C05",
+      "category": "C",
+      "title": "Construct one exact physical gauge-and-gluino blocking map",
+      "weight_rational": "1",
+      "status": "open",
+      "credit_rational": "0",
+      "acceptance_sha256": "e358f7d7b35654800a65ee0139fe6c4934ab2c37746e3155af36f92d862fcf51",
+      "decision_reason": "No exact physical gauge-and-gluino blocking map with Haar disintegration, physical Majorana dilation, full contact normalization and complete coarse image is constructed.",
+      "closure_evidence": []
+    },
+    {
+      "id": "C06",
+      "category": "C",
+      "title": "Prove exact multiscale composition of physical sources and axial charge",
+      "weight_rational": "1",
+      "status": "partial",
+      "credit_rational": "0",
+      "acceptance_sha256": "26f56038d49770a81dfd3a559b477679dd964f631196c3b59c2b6f94fd93d46b",
+      "decision_reason": "The finite microscopic axial/source law is exact. Its coefficientwise transport through normalized repeated non-Gaussian physical blocking, accumulated contacts and scale factors is missing.",
+      "closure_evidence": []
+    },
+    {
+      "id": "C07",
+      "category": "C",
+      "title": "Bound the generated four-gluino interaction as a local vertex",
+      "weight_rational": "1",
+      "status": "open",
+      "credit_rational": "0",
+      "acceptance_sha256": "174a499f86c3e97832258cf992ac9baedbc3b034419778d5e9711f1fc641a4e4",
+      "decision_reason": "No actual gauge-integrated complete coarse fourth-degree coefficient or rooted full spin/color/position interaction bound is derived.",
+      "closure_evidence": []
+    },
+    {
+      "id": "C08",
+      "category": "C",
+      "title": "Remove a temporary gluino mass for every fixed physical source family",
+      "weight_rational": "1",
+      "status": "partial",
+      "credit_rational": "0",
+      "acceptance_sha256": "edd1b9d86166f085937aeeb46248a3ebb2de7287c76e4e99db99e01d2facf7a0",
+      "decision_reason": "Each finite-cutoff normalized hierarchy is continuous at m=0. The frozen packet does not yet provide one explicit mass trajectory controlling every fixed polynomially bounded smooth-row family with declared volume dependence.",
+      "closure_evidence": []
+    },
+    {
+      "id": "C09",
+      "category": "C",
+      "title": "Match the leading coupling flow to the actual compact regulator",
+      "weight_rational": "1",
+      "status": "open",
+      "credit_rational": "0",
+      "acceptance_sha256": "06c030ed58e030e5975929d36b00b5c7e375b04b0ecea00b34f9e053e35474c8",
+      "decision_reason": "The actual compact overlap regulator has no computed complete one-loop logarithmic coefficient including its full blocking factors and declared normalization. The continuum adjoint coefficient alone is insufficient.",
+      "closure_evidence": []
+    },
+    {
+      "id": "C10",
+      "category": "C",
+      "title": "Choose and prove an appropriate joint interaction norm",
+      "weight_rational": "1",
+      "status": "partial",
+      "credit_rational": "0",
+      "acceptance_sha256": "00039d512de6bdfe8253ed2fe8954c7b29280db3e65dd321947bb9c25886ce21",
+      "decision_reason": "The complete microscopic coefficient-vector norm is explicit and handles zero vacuum coefficients. The joint product, contraction, conditional integration and physical rescaling estimates for an actual coarse map are absent.",
+      "closure_evidence": []
+    },
+    {
+      "id": "C11",
+      "category": "C",
+      "title": "Bound the actual small-field gauge integration with all fermion coefficients",
+      "weight_rational": "2",
+      "status": "open",
+      "credit_rational": "0",
+      "acceptance_sha256": "baa06bdbd4cac2c21b25bdb3fe5db2ac3c91d9c5f877c7fc42c12f882475c5ee",
+      "decision_reason": "No actual physical blocking good-field charts and volume/step-uniform full-source gauge-integration theorem are supplied.",
+      "closure_evidence": []
+    },
+    {
+      "id": "C12",
+      "category": "C",
+      "title": "Control the complement of the small-field region in the joint norm",
+      "weight_rational": "2",
+      "status": "open",
+      "credit_rational": "0",
+      "acceptance_sha256": "009942dc5b585133159e4947a16fc9661e132f04405e578506fded262062bb75",
+      "decision_reason": "No complement/rough-sector estimate in the complete joint blocking norm with source weights and summable scale/spatial combinatorics is supplied.",
+      "closure_evidence": []
+    },
+    {
+      "id": "C13",
+      "category": "C",
+      "title": "Extract and control all relevant, marginal, and higher fermion terms",
+      "weight_rational": "2",
+      "status": "open",
+      "credit_rational": "0",
+      "acceptance_sha256": "15986d69fff0b8407f294515fa7671d60848d7fd14aeb28d95404106cdf057c5",
+      "decision_reason": "No actual post-integration relevant/marginal extraction and bound on every generated higher-fermion interaction are supplied.",
+      "closure_evidence": []
+    },
+    {
+      "id": "C14",
+      "category": "C",
+      "title": "Control the retained massless source sectors under the full gauge law",
+      "weight_rational": "2",
+      "status": "partial",
+      "credit_rational": "0",
+      "acceptance_sha256": "461355238ce81cc0a10076604337d3cb19dfff8ce7ab262806fcb086280aa62a",
+      "decision_reason": "All source sectors and a mass-uniform one-scale coefficient-vector price are retained. Its extensive volume and temporal-cutoff dependence do not establish the required physical-resolution infrared/source integrability.",
+      "closure_evidence": []
+    },
+    {
+      "id": "C15",
+      "category": "C",
+      "title": "Close one complete quantitative physical blocking step",
+      "weight_rational": "2",
+      "status": "open",
+      "credit_rational": "0",
+      "acceptance_sha256": "b3ccbb30adeb176f8929b75ac8053c507071310cb100652131c5068d1763b7f6",
+      "decision_reason": "No complete quantitative physical block proves actual output membership in every next-step input hypothesis.",
+      "closure_evidence": []
+    },
+    {
+      "id": "C16",
+      "category": "C",
+      "title": "Construct the ultraviolet running-parameter trajectory",
+      "weight_rational": "2",
+      "status": "open",
+      "credit_rational": "0",
+      "acceptance_sha256": "94c3bef4afe10454b69eb0572c58406ea16c1b7834a4a4e07d5c163c5698048b",
+      "decision_reason": "No actual nonperturbative ultraviolet recursion is solved at fixed physical renormalization data.",
+      "closure_evidence": []
+    },
+    {
+      "id": "C17",
+      "category": "C",
+      "title": "Prove uniform analytic induction through arbitrarily many ultraviolet steps",
+      "weight_rational": "2",
+      "status": "open",
+      "credit_rational": "0",
+      "acceptance_sha256": "32eab0468b042dfca0a069f1311c107d9a0a84dca9158024cc36158b4c1e380e",
+      "decision_reason": "No actual common one-step theorem is iterated with cutoff/depth-independent constants and summable physical-unit remainders.",
+      "closure_evidence": []
+    },
+    {
+      "id": "C18",
+      "category": "C",
+      "title": "Control vacuum normalization and normalized source ratios along the induction",
+      "weight_rational": "1",
+      "status": "partial",
+      "credit_rational": "0",
+      "acceptance_sha256": "0430d067c04c5f4df5652ccd9b14f88fb5b648b54cf92ec0f989b8bf3da6c5fa",
+      "decision_reason": "The actual single-scale vacuum lower bound and complete density upper bound are explicit. Vacuum extraction, common-history normalization and uniform physical source ratios through the actual induction remain missing.",
+      "closure_evidence": []
+    },
+    {
+      "id": "D01",
+      "category": "D",
+      "title": "Physical two-point convergence after the actual gauge integral",
+      "weight_rational": "2",
+      "status": "open",
+      "credit_rational": "0",
+      "acceptance_sha256": "c1f089809de22da81acfd2b7d19a08b87e333144fb5ed3e92323510d76c9fe09",
+      "decision_reason": "No common interacting-trajectory physical two-point cutoff convergence after the full gauge integral is proved.",
+      "closure_evidence": []
+    },
+    {
+      "id": "D02",
+      "category": "D",
+      "title": "Higher joint source coefficients at physical resolution",
+      "weight_rational": "2",
+      "status": "open",
+      "credit_rational": "0",
+      "acceptance_sha256": "e65fbda8547d92539dfafe4b74f9b3d4b08cfc706dff58eae7b6d9ae63013851",
+      "decision_reason": "No higher-source physical test-space bounds and cutoff convergence/tightness uniform in the required limits are proved.",
+      "closure_evidence": []
+    },
+    {
+      "id": "D03",
+      "category": "D",
+      "title": "Distributional regularity and coincident extension of the generating hierarchy",
+      "weight_rational": "2",
+      "status": "open",
+      "credit_rational": "0",
+      "acceptance_sha256": "8104823dd26442cebe156ef7ee986dde79b07b7d1809dba1e85098c307178e30",
+      "decision_reason": "No continuum distributional seminorm bounds and compatible coincident extensions of the generating hierarchy are constructed.",
+      "closure_evidence": []
+    },
+    {
+      "id": "D04",
+      "category": "D",
+      "title": "One common continuum hierarchy with consistent source identities",
+      "weight_rational": "1",
+      "status": "open",
+      "credit_rational": "0",
+      "acceptance_sha256": "5eda3c99b81f35ff4f49b6f2fb8b72d33e705100f0e5ab05582921ae0ea05a94",
+      "decision_reason": "No single common continuum sequence for the entire graded physical hierarchy and its consistent source identities is constructed.",
+      "closure_evidence": []
+    },
+    {
+      "id": "D05",
+      "category": "D",
+      "title": "A nonzero interacting continuum witness",
+      "weight_rational": "2",
+      "status": "open",
+      "credit_rational": "0",
+      "acceptance_sha256": "5debc2e2448fc254f84c60b28b776b9463da6aa8dd28ec252d5bfda646107aa4",
+      "decision_reason": "No noncoincident renormalized interacting continuum witness is established against the complete relevant Gaussian/Wick prediction.",
+      "closure_evidence": []
+    },
+    {
+      "id": "D06",
+      "category": "D",
+      "title": "Full Euclidean covariance of the continuum source hierarchy",
+      "weight_rational": "1",
+      "status": "open",
+      "credit_rational": "0",
+      "acceptance_sha256": "51ba0c5c2c08dd42b005e3c6ab19adfb90f060f5f1bdb6e7b7280972ec7179ae",
+      "decision_reason": "No full Euclidean four-space hierarchy with continuous translation and Spin(4) covariance is constructed.",
+      "closure_evidence": []
+    },
+    {
+      "id": "D07",
+      "category": "D",
+      "title": "Reflection positivity of the complete continuum hierarchy",
+      "weight_rational": "1",
+      "status": "open",
+      "credit_rational": "0",
+      "acceptance_sha256": "35d968750fe459f8e294c9d8b751f261dbb973855cd4d687e0529b911195ca0c",
+      "decision_reason": "No same-hierarchy full graded continuum reflection positivity is established through the declared limits.",
+      "closure_evidence": []
+    },
+    {
+      "id": "D08",
+      "category": "D",
+      "title": "Positive continuum Hilbert-space and spacetime reconstruction",
+      "weight_rational": "2",
+      "status": "open",
+      "credit_rational": "0",
+      "acceptance_sha256": "13d989733b20bc936e3df64e9ae6c3edea15a1f7818d2217b7f6b453c12810e8",
+      "decision_reason": "No complete full-space hierarchy satisfying the required reconstruction conditions and no corresponding physical Hilbert-space/Poincare reconstruction are supplied.",
+      "closure_evidence": []
+    },
+    {
+      "id": "D09",
+      "category": "D",
+      "title": "Physical local operators, locality and energy-controlled domains",
+      "weight_rational": "2",
+      "status": "open",
+      "credit_rational": "0",
+      "acceptance_sha256": "fc12f13f430a3eb2e0fc404028cbdf1d089d829760da7a678833662099e76662",
+      "decision_reason": "No renormalized local fields are realized as closable operator-valued distributions on physical domains with energy bounds and graded locality.",
+      "closure_evidence": []
+    },
+    {
+      "id": "D10",
+      "category": "D",
+      "title": "Full Euclidean four-space hierarchy from controlled physical-volume limits",
+      "weight_rational": "2",
+      "status": "open",
+      "credit_rational": "0",
+      "acceptance_sha256": "c4f63df53866f0336e195715a5ba829514869e0d820f9a67795d046bb4b8db7f",
+      "decision_reason": "No common controlled physical-volume/joint limit with volume-uniform distributional source bounds is established.",
+      "closure_evidence": []
+    },
+    {
+      "id": "D11",
+      "category": "D",
+      "title": "Preservation of target-theory data through the chosen limits",
+      "weight_rational": "2",
+      "status": "open",
+      "credit_rational": "0",
+      "acceptance_sha256": "93a9cabee694d802d0100a9fec1421a8c12e27d5b9fd86caddf83aabe5540f6f",
+      "decision_reason": "No constructed full-space limit is proved to preserve the interaction witness, normalization, renormalization conditions and complete target-theory data.",
+      "closure_evidence": []
+    },
+    {
+      "id": "D12",
+      "category": "D",
+      "title": "A specified extremal vacuum sector for the charge problem",
+      "weight_rational": "1",
+      "status": "open",
+      "credit_rational": "0",
+      "acceptance_sha256": "d6e84aea28b581dd8b053950724daa4b319882256aea99fe2e00a3cf4ac8b4d5",
+      "decision_reason": "No specified extremal/clustered positive-energy continuum vacuum representation is constructed.",
+      "closure_evidence": []
+    },
+    {
+      "id": "E01",
+      "category": "E",
+      "title": "Classify the complete current-breaking operator basis for the actual regulator symmetry",
+      "weight_rational": "1",
+      "status": "open",
+      "credit_rational": "0",
+      "acceptance_sha256": "4befd7f53f06185dbe673b3e61c1427316dd28ddfb1b653e6d97c6c23ed9ea7f",
+      "decision_reason": "No complete dimension-nine-halves current-breaking/mixing basis for the actual overlap regulator symmetries is classified.",
+      "closure_evidence": []
+    },
+    {
+      "id": "E02",
+      "category": "E",
+      "title": "Derive the exact separated bare-current defect on the joint fluctuating measure",
+      "weight_rational": "1",
+      "status": "open",
+      "credit_rational": "0",
+      "acceptance_sha256": "1943ba85b8ab76b7a3610eb07172a8e61eb1a025b4cdc4665fa4044aafd21b9d",
+      "decision_reason": "No complete separated bare supercurrent divergence identity with the actual fluctuating gauge-force coefficient and zero-mode source limits is derived.",
+      "closure_evidence": []
+    },
+    {
+      "id": "E03",
+      "category": "E",
+      "title": "Fix the current-spectator contact coefficient and its vacuum diagonal subtraction",
+      "weight_rational": "1",
+      "status": "open",
+      "credit_rational": "0",
+      "acceptance_sha256": "fd0fbe22d6f9e6c8aa37f12ca52f561f2260cf041c4cd3ef03ea71842b0a800d",
+      "decision_reason": "No actual supercurrent-spectator coincident contact coefficient, vacuum diagonal subtraction and quantified smooth-test remainder are derived.",
+      "closure_evidence": []
+    },
+    {
+      "id": "E04",
+      "category": "E",
+      "title": "Differentiate the physical two-source functional through its zero modes and Haar collar",
+      "weight_rational": "1",
+      "status": "partial",
+      "credit_rational": "0",
+      "acceptance_sha256": "2951c13b0c71b834ff9914f2c0638c6bf9b787628ac4c7c6bd6edeb85fce8a4c",
+      "decision_reason": "A generic smooth-source Haar identity is available, but the specified physical current/source rows and covariant average have not been constructed and differentiated with every required zero-, two- and four-position minor.",
+      "closure_evidence": []
+    },
+    {
+      "id": "E05",
+      "category": "E",
+      "title": "Construct a local high-energy subtraction for the actual current pairing",
+      "weight_rational": "1",
+      "status": "open",
+      "credit_rational": "0",
+      "acceptance_sha256": "07085922d403c75c3f96e194c04adb4088688ce56261e41d7e7ea63ac3e46b7d",
+      "decision_reason": "No actual local gauge-covariant high-energy current-pair subtraction with a vanishing normalized physical-trajectory remainder is constructed.",
+      "closure_evidence": []
+    },
+    {
+      "id": "E06",
+      "category": "E",
+      "title": "Write the full regulated supersymmetry Ward functional for arbitrary physical sources",
+      "weight_rational": "1",
+      "status": "open",
+      "credit_rational": "0",
+      "acceptance_sha256": "4e3c4ccfece7b4367e7b334f4a18ce5b4eadd541608f962cec42905ba2333d64",
+      "decision_reason": "No complete regulated full untwisted supersymmetry Ward functional is derived with all action, measure, source, averaging and domain terms.",
+      "closure_evidence": []
+    },
+    {
+      "id": "E07",
+      "category": "E",
+      "title": "Control every source-weighted regulator defect in the physical current limit",
+      "weight_rational": "2",
+      "status": "open",
+      "credit_rational": "0",
+      "acceptance_sha256": "7632191c9d25d100cddc4e32d05ad677636fd8424e37e0fd5be3531a6a328987",
+      "decision_reason": "No physically normalized estimates make every actual overlap-regulator supersymmetry defect vanish along one common physical limit.",
+      "closure_evidence": []
+    },
+    {
+      "id": "E08",
+      "category": "E",
+      "title": "Establish local nonperturbative renormalizability of the full supersymmetry-breaking insertion",
+      "weight_rational": "2",
+      "status": "open",
+      "credit_rational": "0",
+      "acceptance_sha256": "fc22eb782794c2c1df710f4c59215c82afeccdcbe2141a84ba934de0f100b30d",
+      "decision_reason": "No complete nonperturbative local expansion/control of the actual supersymmetry-breaking insertion is established.",
+      "closure_evidence": []
+    },
+    {
+      "id": "E09",
+      "category": "E",
+      "title": "Construct and normalize the renormalized supercurrent distribution",
+      "weight_rational": "1",
+      "status": "open",
+      "credit_rational": "0",
+      "acceptance_sha256": "e025a8d19366f7717d621a762bf70937e6901f15d4a1d9e2e55e92db3dd10978",
+      "decision_reason": "No renormalized supercurrent distribution with one physical transformation normalization and spectator-independent mixing is constructed.",
+      "closure_evidence": []
+    },
+    {
+      "id": "E10",
+      "category": "E",
+      "title": "Prove renormalized gauge and gluino equations of motion with their source contacts",
+      "weight_rational": "1",
+      "status": "open",
+      "credit_rational": "0",
+      "acceptance_sha256": "d1902195ef1805dd5e0d8d1c7a6f55c6fd5ac24dc1583cb75c7d2301e6f96b05",
+      "decision_reason": "No same-continuum-functional renormalized gauge/gluino Schwinger-Dyson identities with arbitrary composite contacts are established.",
+      "closure_evidence": []
+    },
+    {
+      "id": "E11",
+      "category": "E",
+      "title": "Prove separated supersymmetry Ward identities for every physical insertion",
+      "weight_rational": "1",
+      "status": "open",
+      "credit_rational": "0",
+      "acceptance_sha256": "b6d0a9029a6ec296bf4902dc8c852410ef334b4c11b9e01047e880d7624cd7e4",
+      "decision_reason": "No full separated continuum supersymmetry Ward identities for arbitrary physical insertions and both chiralities are established.",
+      "closure_evidence": []
+    },
+    {
+      "id": "E12",
+      "category": "E",
+      "title": "Fix all single-supercurrent transformation contacts",
+      "weight_rational": "2",
+      "status": "open",
+      "credit_rational": "0",
+      "acceptance_sha256": "af6d387a637671075174c8da08769b9078ac660fae5354bf324713307f11a693",
+      "decision_reason": "No complete renormalized single-supercurrent transformation-contact distribution is determined for the physical generating algebra.",
+      "closure_evidence": []
+    },
+    {
+      "id": "E13",
+      "category": "E",
+      "title": "Construct overlapping multi-current products and their local algebra contacts",
+      "weight_rational": "2",
+      "status": "open",
+      "credit_rational": "0",
+      "acceptance_sha256": "1462cbfe306fecac76d07baf67fcc9aaa8edbb10df4c1e11e7d0d986638fb556",
+      "decision_reason": "No compatible renormalized overlapping multi-supercurrent products and local algebra/stress contacts are constructed.",
+      "closure_evidence": []
+    },
+    {
+      "id": "E14",
+      "category": "E",
+      "title": "Identify the renormalized stress tensor and its translation Ward identities",
+      "weight_rational": "1",
+      "status": "open",
+      "credit_rational": "0",
+      "acceptance_sha256": "775ab4443f1b62c33324da54e51126e7a08f33344ec7642926f630d80cb8e8b1",
+      "decision_reason": "No same-theory renormalized stress tensor with translation Ward contacts and physical momentum normalization is constructed.",
+      "closure_evidence": []
+    },
+    {
+      "id": "E15",
+      "category": "E",
+      "title": "Resolve supersymmetry consistency and possible quantum anomalies on the physical measure",
+      "weight_rational": "1",
+      "status": "open",
+      "credit_rational": "0",
+      "acceptance_sha256": "11788a291fc8c5aab4fe69d8a745fca8fbd10c47ccc75e5ea7e64a595ba182af",
+      "decision_reason": "No complete physical renormalized gauge/SUSY/translation consistency theorem removes or proves vanishing of every residual quantum breaking.",
+      "closure_evidence": []
+    },
+    {
+      "id": "E16",
+      "category": "E",
+      "title": "Close one compatible renormalized supersymmetry source functional",
+      "weight_rational": "1",
+      "status": "open",
+      "credit_rational": "0",
+      "acceptance_sha256": "ded4ac59192a6951081bc849cbb4a08b416372e014d6e24d8afc34ff7abbc060",
+      "decision_reason": "No one compatible full renormalized untwisted supersymmetry source hierarchy with all currents, stress and contacts is closed.",
+      "closure_evidence": []
+    },
+    {
+      "id": "F01",
+      "category": "F",
+      "title": "Well-defined localized supercharge approximants",
+      "weight_rational": "1",
+      "status": "open",
+      "credit_rational": "0",
+      "acceptance_sha256": "b93228349c8dfb1e7fae883f9048564cf4805cd341e6f5114e3614d8349a0ad5",
+      "decision_reason": "No physical renormalized supercurrent or localized supercharge approximants on quantitative physical domains are constructed.",
+      "closure_evidence": []
+    },
+    {
+      "id": "F02",
+      "category": "F",
+      "title": "Infrared limit of the supercharge operators",
+      "weight_rational": "2",
+      "status": "open",
+      "credit_rational": "0",
+      "acceptance_sha256": "d29a92a4c3e710f1febfd320c661440a6aa54f6ea64b4251d9a9cb390d30c6e2",
+      "decision_reason": "No infrared convergence of charge approximants on a specified dense physical domain is proved.",
+      "closure_evidence": []
+    },
+    {
+      "id": "F03",
+      "category": "F",
+      "title": "Time independence and absence of charge leakage",
+      "weight_rational": "1",
+      "status": "open",
+      "credit_rational": "0",
+      "acceptance_sha256": "05c3af5a78e772b50be616ca9cebe1f58553b37a5fe50c12f2c30e8935ec487a",
+      "decision_reason": "No limiting physical charge has proved time independence and controlled boundary flux.",
+      "closure_evidence": []
+    },
+    {
+      "id": "F04",
+      "category": "F",
+      "title": "Closability and Majorana adjoint relations",
+      "weight_rational": "1",
+      "status": "open",
+      "credit_rational": "0",
+      "acceptance_sha256": "4e671316fb8589757a7baca1477e1766f47548af641cc15ce6ab3877ff3bd904",
+      "decision_reason": "No physical supercharges have proved closability, closed domains and Majorana adjoint relations.",
+      "closure_evidence": []
+    },
+    {
+      "id": "F05",
+      "category": "F",
+      "title": "One dense invariant domain for charge products",
+      "weight_rational": "2",
+      "status": "open",
+      "credit_rational": "0",
+      "acceptance_sha256": "f3de4a7efdd2ad81159653370f1f43a4d60b729f852a00540bf96c73c3a91c94",
+      "decision_reason": "No common dense domain invariant under physical charge products, translations and observables is constructed.",
+      "closure_evidence": []
+    },
+    {
+      "id": "F06",
+      "category": "F",
+      "title": "Correct supersymmetry action on the physical observable algebra",
+      "weight_rational": "1",
+      "status": "open",
+      "credit_rational": "0",
+      "acceptance_sha256": "2f01ba60e1dac6f1e5f5c19200d662b889d14f60917205078e7586f898bccdad",
+      "decision_reason": "No physical charge commutator is identified with the full renormalized supersymmetry action on the observable algebra.",
+      "closure_evidence": []
+    },
+    {
+      "id": "F07",
+      "category": "F",
+      "title": "Spinor covariance and translation compatibility of the charges",
+      "weight_rational": "1",
+      "status": "open",
+      "credit_rational": "0",
+      "acceptance_sha256": "0dd809281660b2c2b8901cac2412eb8091a74f00626348bb8dcc6f95b9221397",
+      "decision_reason": "No limiting charge operator has proved Lorentz spinor covariance and translation compatibility on its domains.",
+      "closure_evidence": []
+    },
+    {
+      "id": "F08",
+      "category": "F",
+      "title": "The mixed charge anticommutator equals physical four-momentum",
+      "weight_rational": "2",
+      "status": "open",
+      "credit_rational": "0",
+      "acceptance_sha256": "bd86cdb2ba8f0cae43758e465103a5c78160fbb52c9c9b1644beaede8f9ec300",
+      "decision_reason": "No physical mixed charge anticommutator is proved equal to the same reconstructed four-momentum with the required coefficient.",
+      "closure_evidence": []
+    },
+    {
+      "id": "F09",
+      "category": "F",
+      "title": "Same-chirality algebra and the allowed surface/topological terms",
+      "weight_rational": "2",
+      "status": "open",
+      "credit_rational": "0",
+      "acceptance_sha256": "940e3e965c5487ba876ffe462e5344a71f29334a25216850d6c7ef0744b17b81",
+      "decision_reason": "No same-chirality physical charge algebra and allowed surface-sector terms are proved on a common domain.",
+      "closure_evidence": []
+    },
+    {
+      "id": "F10",
+      "category": "F",
+      "title": "A supersymmetric vacuum in the constructed theory",
+      "weight_rational": "2",
+      "status": "open",
+      "credit_rational": "0",
+      "acceptance_sha256": "e8d2de8304c6224ece9ffb717ccb287e3f68c42f9f19de18452605294f8d9e9f",
+      "decision_reason": "No constructed physical vacuum is proved in every charge/adjoint domain and annihilated by all of them.",
+      "closure_evidence": []
+    }
+  ],
+  "evidence_pins": [
+    {
+      "path": "n1/research/overlap_adjoint_20261205/README.md",
+      "commit": "0c2c072c82f4277005d65c7e01bd26b176d83e1e",
+      "git_blob_sha": "951540d9bd96d41cd44c824652becfe5846325c0",
+      "sha256": "3b272cb110e853f8f2a07cceb84ae9f60c29207960cd9cea412269d108f564b2",
+      "reviewed_scope": "Complete regulator and boundary prescription"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/gauge_weight.md",
+      "commit": "0c2c072c82f4277005d65c7e01bd26b176d83e1e",
+      "git_blob_sha": "b48862a87ad76d1e70707bb647f582671a73238f",
+      "sha256": "a9a6ae89ee618ed675866a1e5916a867cd9c7c1aa22da1280ae411bb007a191b",
+      "reviewed_scope": "1-4"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/measure_and_chiral.md",
+      "commit": "0c2c072c82f4277005d65c7e01bd26b176d83e1e",
+      "git_blob_sha": "1fd51842e3580d4434ec28a75565c891257b1d13",
+      "sha256": "9055d2f9277aab8a17c63934c7b89ebc5bead1fa73cfb06267add305f9326ca0",
+      "reviewed_scope": "1-8"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/marked_locality.md",
+      "commit": "0c2c072c82f4277005d65c7e01bd26b176d83e1e",
+      "git_blob_sha": "0b5c0f5b8866befacdf4454b1467a008cdf697c7",
+      "sha256": "e1f1de028bf3d6fcca5bed50c6770c415c8480fa0991ea67d3be9e79e71e05bc",
+      "reviewed_scope": "1-4"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/measure_and_marked_review.md",
+      "commit": "0c2c072c82f4277005d65c7e01bd26b176d83e1e",
+      "git_blob_sha": "c443e47a161454a566a7daebf718b80650282c18",
+      "sha256": "2dd0140df1aaa5959ef4098481a0c07a4f7f92c0c31decc32fc259b4c8100ed9",
+      "reviewed_scope": "Decision; 1-5"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/review_gauge_and_locality.md",
+      "commit": "0c2c072c82f4277005d65c7e01bd26b176d83e1e",
+      "git_blob_sha": "938b5a6e1e6c1980690495a8deb3eb1b1979bd7b",
+      "sha256": "e0dd4a6b76646b5b77eabd78470f096e7271757e81da6665243a76633edcfebc",
+      "reviewed_scope": "1-4"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/review_marked_and_holonomy.md",
+      "commit": "0c2c072c82f4277005d65c7e01bd26b176d83e1e",
+      "git_blob_sha": "af55e356ce63b8d8d9c4560dcf9e192a5d5978b2",
+      "sha256": "e84bfcc03a81c5473ba8aa8cb2a8329add16e0c62b33a1f632e689c78ab9b190",
+      "reviewed_scope": "1-4"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/source_transfer.md",
+      "commit": "0c2c072c82f4277005d65c7e01bd26b176d83e1e",
+      "git_blob_sha": "5de693fbbb271667ea7f78201aab83a687ccf5e4",
+      "sha256": "5c207dfd4d8136d5f3b5850e4eeb7175c003ddb788d74cd7e9a77942e25ac398",
+      "reviewed_scope": "1-6"
+    },
+    {
+      "path": "n1/research/november_majorana_transfer_20261201/adjoint_full_operator_audit.md",
+      "commit": "0c2c072c82f4277005d65c7e01bd26b176d83e1e",
+      "git_blob_sha": "e0df2c4aea51bad1a8258f4d1d01f2cfa63d50e8",
+      "sha256": "f3f3083e3c1dae7fdd2c97caa3fbded1a2df86d9d7e702b6ff6883f947bafa03",
+      "reviewed_scope": "2-4: same-representation gap, temporal-only seam, complete operator locality"
+    }
+  ],
+  "scope_notes": [
+    "A05 finite-matrix alternative is applied to the exact finite overlap functional by the same no-discarded-factor obligation; no heat-determinant condition is falsely asserted absent from a model that contains one.",
+    "A06 uses the exact finite spectral function and a convergent full-operator representation; no kernel-gap or formal determinant claim replaces an unresolved physical auxiliary limit.",
+    "A01 specifies the intended zero-temperature/whole-space prescription; it does not prove its existence or a joint positive thermal Hamiltonian.",
+    "A04 fixes the full bare coordinate-source coincidence rule. Physical temporal contacts in B04 and renormalized composite/SUSY contacts in E are separate uncompleted statements.",
+    "H is the gapped negative-mass Wilson kernel defining overlap, not an actual fine fluctuation operator of an unspecified blocking. Its bound cannot close C01.",
+    "C08 remains partial at the immutable assessed input. A later explicit full-source mass-removal trajectory is a genuinely separate candidate proof and must receive its own review.",
+    "No first finite-regulator proof, generic source estimate, positive gauge kernel or smooth-family index example is used to infer actual RG closure, joint positivity or mass protection."
+  ],
+  "validation_scope": "Read exact pinned acceptance texts, analytic proof arguments and distinct earlier review scopes; checked local source Git blob identities. No numerical scientific replay or implementation-review approval is claimed by this baseline report.",
+  "implementation_review": "Not performed by this scientific scope report. Candidate schema preservation and exact validator outputs require separate inspection after implementation."
+}

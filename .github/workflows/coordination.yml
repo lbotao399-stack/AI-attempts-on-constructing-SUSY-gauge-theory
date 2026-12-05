@@ -4,6 +4,7 @@ on:
   pull_request:
     paths:
       - 'coordination/**'
+      - 'n1/milestones/**'
       - 'COORDINATION.md'
       - 'AGENTS.md'
       - 'CONTRIBUTING.md'
@@ -12,6 +13,7 @@ on:
     branches: [main]
     paths:
       - 'coordination/**'
+      - 'n1/milestones/**'
       - 'COORDINATION.md'
       - 'AGENTS.md'
       - 'CONTRIBUTING.md'
@@ -37,3 +39,13 @@ jobs:
         run: python3 -I -B coordination/manage.py check
       - name: Exercise rejected inconsistent inputs
         run: python3 -I -B coordination/test_manage.py
+      - name: Check reviewed milestone accounting and generated products
+        run: python3 -I -B n1/milestones/manage.py check
+      - name: Exercise frozen supplier and later proof accounting
+        run: python3 -I -B n1/milestones/test_current_supplier_scoring.py
+      - name: Exercise independent overlap registration and live four-route accounting
+        run: python3 -I -B n1/milestones/test_overlap_route_scoring.py
+      - name: Exercise exact fractional assessment compatibility
+        run: python3 -I -B coordination/test_fractional_assessment.py
+      - name: Exercise November priority with the reviewed fractional score
+        run: python3 -I -B coordination/test_priority_fractional_integration.py

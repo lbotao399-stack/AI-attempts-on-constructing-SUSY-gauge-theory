@@ -1,0 +1,700 @@
+{
+  "map_version": "1.5.0",
+  "assessment_date": "2026-12-01",
+  "milestone_count": 75,
+  "total_points": 100,
+  "route_scores": {
+    "native_original": 25,
+    "native_corners": 26,
+    "wilson_majorana": 40.48
+  },
+  "main_only_route_scores": {
+    "native_original": 20,
+    "native_corners": 21,
+    "wilson_majorana": 0
+  },
+  "headline_score": 40.48,
+  "main_only_headline_score": 21,
+  "cross_route_coverage": 40.48,
+  "main_only_cross_route_coverage": 21,
+  "categories": [
+    {
+      "id": "A",
+      "title": "Complete finite-regulator definition",
+      "count": 9,
+      "budget": 10,
+      "scores": {
+        "native_original": 10,
+        "native_corners": 10,
+        "wilson_majorana": 10
+      },
+      "atomic_gate_count": 9
+    },
+    {
+      "id": "B",
+      "title": "Regulator and physical source interface",
+      "count": 10,
+      "budget": 10,
+      "scores": {
+        "native_original": 1,
+        "native_corners": 1,
+        "wilson_majorana": 8.48
+      },
+      "atomic_gate_count": 21
+    },
+    {
+      "id": "C",
+      "title": "Uniform ultraviolet construction",
+      "count": 18,
+      "budget": 25,
+      "scores": {
+        "native_original": 9,
+        "native_corners": 9,
+        "wilson_majorana": 16
+      },
+      "atomic_gate_count": 18
+    },
+    {
+      "id": "D",
+      "title": "Interacting continuum quantum theory",
+      "count": 12,
+      "budget": 20,
+      "scores": {
+        "native_original": 0,
+        "native_corners": 0,
+        "wilson_majorana": 0
+      },
+      "atomic_gate_count": 12
+    },
+    {
+      "id": "E",
+      "title": "Renormalized supersymmetry currents and contacts",
+      "count": 16,
+      "budget": 20,
+      "scores": {
+        "native_original": 5,
+        "native_corners": 6,
+        "wilson_majorana": 6
+      },
+      "atomic_gate_count": 16
+    },
+    {
+      "id": "F",
+      "title": "Supercharges, algebra, and vacuum",
+      "count": 10,
+      "budget": 15,
+      "scores": {
+        "native_original": 0,
+        "native_corners": 0,
+        "wilson_majorana": 0
+      },
+      "atomic_gate_count": 10
+    }
+  ],
+  "status_counts": {
+    "native_original": {
+      "blocked": 0,
+      "complete": 24,
+      "open": 30,
+      "partial": 21
+    },
+    "native_corners": {
+      "blocked": 0,
+      "complete": 25,
+      "open": 33,
+      "partial": 17
+    },
+    "wilson_majorana": {
+      "blocked": 0,
+      "complete": 36,
+      "open": 31,
+      "partial": 8
+    }
+  },
+  "scope": "Proof-obligation accounting under this map; no probability, duration, or fraction of known proof length is inferred.",
+  "schema_version": 2,
+  "atomic_gate_count": 86,
+  "atomic_status_counts": {
+    "native_original": {
+      "blocked": 0,
+      "complete": 24,
+      "open": 37,
+      "partial": 25
+    },
+    "native_corners": {
+      "blocked": 0,
+      "complete": 25,
+      "open": 40,
+      "partial": 21
+    },
+    "wilson_majorana": {
+      "blocked": 0,
+      "complete": 44,
+      "open": 33,
+      "partial": 9
+    }
+  },
+  "route_scores_rational": {
+    "native_original": {
+      "numerator": 25,
+      "denominator": 1
+    },
+    "native_corners": {
+      "numerator": 26,
+      "denominator": 1
+    },
+    "wilson_majorana": {
+      "numerator": 1012,
+      "denominator": 25
+    }
+  },
+  "headline_score_rational": {
+    "numerator": 1012,
+    "denominator": 25
+  },
+  "assessment_state": "reviewed",
+  "scoring_revision": {
+    "from_map_version": "1.4.0",
+    "to_map_version": "1.5.0",
+    "kind": "total_preserving_shared_current_supplier_with_new_mathematical_proof",
+    "date_utc": "2026-11-28",
+    "human_operator": "Li Botao",
+    "proposal_author": "ChatGPT, GPT-6 Astra Pro, /root/scope_audit_4050",
+    "implementation_author": "ChatGPT, GPT-6 Astra Pro, /root/actual_admissibility_4050",
+    "user_request": "continue to contribute until reach 40.50",
+    "parent_commit": "a539cdbd386742764ec36ba1e963eb8bededdca7",
+    "previous_assessment_commit": "a539cdbd386742764ec36ba1e963eb8bededdca7",
+    "previous_ledger_blob": "789414e8b9e0d30e6597b959e58b0f8c9b6adaf5",
+    "previous_assessment_blob": "0c505e0d4e96fcaebb80da386a5342212f9251c2",
+    "previous_assessment_path": "history/map_1_4_0/assessment.json",
+    "original_map_version": "1.0.0",
+    "original_assessment_path": "history/map_1_0_0/assessment.json",
+    "original_route_scores": {
+      "native_original": 25,
+      "native_corners": 26,
+      "wilson_majorana": 40
+    },
+    "old_to_new": {
+      "B08.3": [
+        "B08.3.1",
+        "B08.3.2",
+        "B08.3.3",
+        "B08.3.4",
+        "B08.3.5",
+        "B08.3.6"
+      ]
+    },
+    "preserved_original_milestones": 75,
+    "preserved_original_route_records": 225,
+    "preserved_prior_evidence_objects": 815,
+    "preserved_prior_assessment_updates": 39,
+    "atomic_gate_count": 86,
+    "category_budgets_unchanged": true,
+    "previous_route_scores_rational": {
+      "native_original": {
+        "numerator": 25,
+        "denominator": 1
+      },
+      "native_corners": {
+        "numerator": 26,
+        "denominator": 1
+      },
+      "wilson_majorana": {
+        "numerator": 2021,
+        "denominator": 50
+      }
+    },
+    "revised_accounting_baseline_rational": {
+      "native_original": {
+        "numerator": 25,
+        "denominator": 1
+      },
+      "native_corners": {
+        "numerator": 26,
+        "denominator": 1
+      },
+      "wilson_majorana": {
+        "numerator": 2021,
+        "denominator": 50
+      }
+    },
+    "no_new_proof_route_scores_rational": {
+      "native_original": {
+        "numerator": 25,
+        "denominator": 1
+      },
+      "native_corners": {
+        "numerator": 26,
+        "denominator": 1
+      },
+      "wilson_majorana": {
+        "numerator": 2021,
+        "denominator": 50
+      }
+    },
+    "new_mathematical_score_increment_rational": {
+      "native_original": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "native_corners": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "wilson_majorana": {
+        "numerator": 1,
+        "denominator": 50
+      }
+    },
+    "accounting_only_score_increment_rational": {
+      "native_original": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "native_corners": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "wilson_majorana": {
+        "numerator": 0,
+        "denominator": 1
+      }
+    },
+    "baseline_completed_route_atoms": [
+      "native_corners:A01",
+      "native_corners:A02",
+      "native_corners:A03",
+      "native_corners:A04",
+      "native_corners:A05",
+      "native_corners:A06",
+      "native_corners:A07",
+      "native_corners:A08",
+      "native_corners:A09",
+      "native_corners:B01",
+      "native_corners:C01",
+      "native_corners:C02",
+      "native_corners:C03",
+      "native_corners:C04",
+      "native_corners:C05",
+      "native_corners:C06",
+      "native_corners:C08",
+      "native_corners:C09",
+      "native_corners:C10",
+      "native_corners:E01",
+      "native_corners:E02",
+      "native_corners:E03",
+      "native_corners:E04",
+      "native_corners:E05",
+      "native_corners:E06",
+      "native_original:A01",
+      "native_original:A02",
+      "native_original:A03",
+      "native_original:A04",
+      "native_original:A05",
+      "native_original:A06",
+      "native_original:A07",
+      "native_original:A08",
+      "native_original:A09",
+      "native_original:B01",
+      "native_original:C01",
+      "native_original:C02",
+      "native_original:C03",
+      "native_original:C04",
+      "native_original:C05",
+      "native_original:C06",
+      "native_original:C08",
+      "native_original:C09",
+      "native_original:C10",
+      "native_original:E02",
+      "native_original:E03",
+      "native_original:E04",
+      "native_original:E05",
+      "native_original:E06",
+      "wilson_majorana:A01",
+      "wilson_majorana:A02",
+      "wilson_majorana:A03",
+      "wilson_majorana:A04",
+      "wilson_majorana:A05",
+      "wilson_majorana:A06",
+      "wilson_majorana:A07",
+      "wilson_majorana:A08",
+      "wilson_majorana:A09",
+      "wilson_majorana:B01",
+      "wilson_majorana:B02",
+      "wilson_majorana:B03",
+      "wilson_majorana:B04",
+      "wilson_majorana:B05",
+      "wilson_majorana:B06",
+      "wilson_majorana:B07",
+      "wilson_majorana:B08.1",
+      "wilson_majorana:B08.2.1",
+      "wilson_majorana:B08.2.2.1",
+      "wilson_majorana:B08.2.2.2",
+      "wilson_majorana:B08.3.1",
+      "wilson_majorana:B08.3.2",
+      "wilson_majorana:B10",
+      "wilson_majorana:C01",
+      "wilson_majorana:C02",
+      "wilson_majorana:C03",
+      "wilson_majorana:C04",
+      "wilson_majorana:C05",
+      "wilson_majorana:C06",
+      "wilson_majorana:C07",
+      "wilson_majorana:C08",
+      "wilson_majorana:C09",
+      "wilson_majorana:C10",
+      "wilson_majorana:C11",
+      "wilson_majorana:C12",
+      "wilson_majorana:C13",
+      "wilson_majorana:E01",
+      "wilson_majorana:E02",
+      "wilson_majorana:E03",
+      "wilson_majorana:E04",
+      "wilson_majorana:E05",
+      "wilson_majorana:E06"
+    ],
+    "review_status": "accepted",
+    "review_evidence": [
+      {
+        "source": "7e9f165bab5eae628409d158ba6c9ec9f38cc2ce:n1/research/cliff40_20261126/15/b08_complete_current_20261128/refinement/actual_current_supplier_scope_audit.md",
+        "sections": "Complete displayed theorem, acceptance and scope",
+        "scope": "Separate application of the final complete-current theorem to the proposed single supplier, retaining the full original tuning and admissibility requirements."
+      },
+      {
+        "source": "7e9f165bab5eae628409d158ba6c9ec9f38cc2ce:n1/research/cliff40_20261126/15/b08_complete_current_20261128/reviews/criterion/distinct_current_supplier_criterion_review.md",
+        "sections": "Complete displayed theorem, acceptance and scope",
+        "scope": "Distinct review of the exact supplier criterion, single-award boundary, unchanged parent clauses and total-preserving budget."
+      },
+      {
+        "source": "7e9f165bab5eae628409d158ba6c9ec9f38cc2ce:n1/research/cliff40_20261126/15/b08_current_refinement_20261128/reviews/distinct_refinement_implementation_design_review.md",
+        "sections": "Complete frozen design and preservation review",
+        "scope": "Distinct static implementation/preservation review of the final frozen candidate and32 required tests; actual bound output is reviewed separately."
+      },
+      {
+        "source": "7e9f165bab5eae628409d158ba6c9ec9f38cc2ce:n1/research/cliff40_20261126/15/b08_complete_current_20261128/concurrent_integration/criterion_review/distinct_concurrent_supplier_scope_addendum.md",
+        "sections": "Complete distinct concurrent supplier scope addendum",
+        "scope": "Distinct concurrent supplier scope addendum: both independently reviewed proof packets establish the same single B08.3.6 supplier, with exact one-award recognition and unchanged actual signs and admissibility; no duplicate credit."
+      }
+    ],
+    "accounting_change_reason": "Map1.5.0 preserves the full original B08.3 acceptance and one-fifth budget. The already complete 1/100+1/100 leaves keep their prior credit; the unfinished sign budgets become4/100 each and the whole admissibility or controlled-residual remainder remains8/100. One separately reviewed new complete-current normalization and local-transport theorem earns the shared2/100 supplier. Old evidence alone remains2021/50=40.42; accounting increment0; new mathematical increment1/50; candidate Wilson1011/25=40.44. Native25/26 and all earlier histories remain. Actual signs, tuning and the requested40.50 remain unproved; general theta is unassessed.",
+    "publication_condition": "Publish only after separate scientific, criterion and actual-output implementation review; the coordination copy must bind a real later commit containing the exact generated assessment.",
+    "criterion_proposal_sha256": "5451b242455aaabb6ce2278a15c2073754656f4fc0e49ee70558b3b4820c37c8",
+    "accepted_proof_commit": "7e9f165bab5eae628409d158ba6c9ec9f38cc2ce",
+    "accepted_proof_route_atoms": [
+      "wilson_majorana:B08.3.6"
+    ]
+  },
+  "refined_milestones": {
+    "B08": {
+      "unchanged_parent_weight": 1,
+      "credit_divisor": 5,
+      "parent_route_statuses": {
+        "native_original": "partial",
+        "native_corners": "partial",
+        "wilson_majorana": "open"
+      },
+      "route_credit": {
+        "native_original": 0,
+        "native_corners": 0,
+        "wilson_majorana": 0.48
+      },
+      "route_credit_rational": {
+        "native_original": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "native_corners": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "wilson_majorana": {
+          "numerator": 12,
+          "denominator": 25
+        }
+      },
+      "part_route_statuses": {
+        "B08.1": {
+          "native_original": "partial",
+          "native_corners": "partial",
+          "wilson_majorana": "complete"
+        },
+        "B08.2": {
+          "native_original": "partial",
+          "native_corners": "partial",
+          "wilson_majorana": "complete"
+        },
+        "B08.3": {
+          "native_original": "open",
+          "native_corners": "open",
+          "wilson_majorana": "partial"
+        },
+        "B08.4": {
+          "native_original": "open",
+          "native_corners": "open",
+          "wilson_majorana": "open"
+        },
+        "B08.5": {
+          "native_original": "partial",
+          "native_corners": "partial",
+          "wilson_majorana": "partial"
+        }
+      },
+      "atomic_part_route_statuses": {
+        "B08.1": {
+          "native_original": "partial",
+          "native_corners": "partial",
+          "wilson_majorana": "complete"
+        },
+        "B08.2.1": {
+          "native_original": "partial",
+          "native_corners": "partial",
+          "wilson_majorana": "complete"
+        },
+        "B08.2.2.1": {
+          "native_original": "partial",
+          "native_corners": "partial",
+          "wilson_majorana": "complete"
+        },
+        "B08.2.2.2": {
+          "native_original": "partial",
+          "native_corners": "partial",
+          "wilson_majorana": "complete"
+        },
+        "B08.3.1": {
+          "native_original": "open",
+          "native_corners": "open",
+          "wilson_majorana": "complete"
+        },
+        "B08.3.2": {
+          "native_original": "open",
+          "native_corners": "open",
+          "wilson_majorana": "complete"
+        },
+        "B08.3.3": {
+          "native_original": "open",
+          "native_corners": "open",
+          "wilson_majorana": "open"
+        },
+        "B08.3.4": {
+          "native_original": "open",
+          "native_corners": "open",
+          "wilson_majorana": "complete"
+        },
+        "B08.3.5": {
+          "native_original": "open",
+          "native_corners": "open",
+          "wilson_majorana": "open"
+        },
+        "B08.3.6": {
+          "native_original": "open",
+          "native_corners": "open",
+          "wilson_majorana": "complete"
+        },
+        "B08.4": {
+          "native_original": "open",
+          "native_corners": "open",
+          "wilson_majorana": "open"
+        },
+        "B08.5": {
+          "native_original": "partial",
+          "native_corners": "partial",
+          "wilson_majorana": "partial"
+        }
+      },
+      "nested_refinements": {
+        "B08.2": {
+          "unchanged_parent_weight_rational": {
+            "numerator": 1,
+            "denominator": 5
+          },
+          "credit_divisor": 10,
+          "parent_route_statuses": {
+            "native_original": "partial",
+            "native_corners": "partial",
+            "wilson_majorana": "complete"
+          },
+          "route_credit": {
+            "native_original": 0,
+            "native_corners": 0,
+            "wilson_majorana": 0.2
+          },
+          "route_credit_rational": {
+            "native_original": {
+              "numerator": 0,
+              "denominator": 1
+            },
+            "native_corners": {
+              "numerator": 0,
+              "denominator": 1
+            },
+            "wilson_majorana": {
+              "numerator": 1,
+              "denominator": 5
+            }
+          },
+          "part_route_statuses": {
+            "B08.2.1": {
+              "native_original": "partial",
+              "native_corners": "partial",
+              "wilson_majorana": "complete"
+            },
+            "B08.2.2": {
+              "native_original": "partial",
+              "native_corners": "partial",
+              "wilson_majorana": "complete"
+            }
+          }
+        },
+        "B08.2.2": {
+          "unchanged_parent_weight_rational": {
+            "numerator": 1,
+            "denominator": 10
+          },
+          "credit_divisor": 50,
+          "parent_route_statuses": {
+            "native_original": "partial",
+            "native_corners": "partial",
+            "wilson_majorana": "complete"
+          },
+          "route_credit": {
+            "native_original": 0,
+            "native_corners": 0,
+            "wilson_majorana": 0.1
+          },
+          "route_credit_rational": {
+            "native_original": {
+              "numerator": 0,
+              "denominator": 1
+            },
+            "native_corners": {
+              "numerator": 0,
+              "denominator": 1
+            },
+            "wilson_majorana": {
+              "numerator": 1,
+              "denominator": 10
+            }
+          },
+          "part_route_statuses": {
+            "B08.2.2.1": {
+              "native_original": "partial",
+              "native_corners": "partial",
+              "wilson_majorana": "complete"
+            },
+            "B08.2.2.2": {
+              "native_original": "partial",
+              "native_corners": "partial",
+              "wilson_majorana": "complete"
+            }
+          }
+        },
+        "B08.3": {
+          "unchanged_parent_weight_rational": {
+            "numerator": 1,
+            "denominator": 5
+          },
+          "credit_divisor": 100,
+          "parent_route_statuses": {
+            "native_original": "open",
+            "native_corners": "open",
+            "wilson_majorana": "partial"
+          },
+          "route_credit": {
+            "native_original": 0,
+            "native_corners": 0,
+            "wilson_majorana": 0.08
+          },
+          "route_credit_rational": {
+            "native_original": {
+              "numerator": 0,
+              "denominator": 1
+            },
+            "native_corners": {
+              "numerator": 0,
+              "denominator": 1
+            },
+            "wilson_majorana": {
+              "numerator": 2,
+              "denominator": 25
+            }
+          },
+          "part_route_statuses": {
+            "B08.3.1": {
+              "native_original": "open",
+              "native_corners": "open",
+              "wilson_majorana": "complete"
+            },
+            "B08.3.2": {
+              "native_original": "open",
+              "native_corners": "open",
+              "wilson_majorana": "complete"
+            },
+            "B08.3.3": {
+              "native_original": "open",
+              "native_corners": "open",
+              "wilson_majorana": "open"
+            },
+            "B08.3.4": {
+              "native_original": "open",
+              "native_corners": "open",
+              "wilson_majorana": "complete"
+            },
+            "B08.3.5": {
+              "native_original": "open",
+              "native_corners": "open",
+              "wilson_majorana": "open"
+            },
+            "B08.3.6": {
+              "native_original": "open",
+              "native_corners": "open",
+              "wilson_majorana": "complete"
+            }
+          }
+        }
+      }
+    }
+  },
+  "assessment_updates": [
+    {
+      "commit": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+      "previous_assessment": "80ba80251af119744882c3d0d9b95518dbade0b6",
+      "change_type": "reviewed_existing_positive_endpoint_supplier_new_proof",
+      "route_point_deltas_rational": {
+        "native_original": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "native_corners": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "wilson_majorana": {
+          "numerator": 1,
+          "denominator": 25
+        }
+      },
+      "accounting_only_point_deltas_rational": {
+        "native_original": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "native_corners": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "wilson_majorana": {
+          "numerator": 0,
+          "denominator": 1
+        }
+      },
+      "completed_route_atoms": [
+        "wilson_majorana:B08.3.4"
+      ],
+      "previous_current_pr_evidence": {
+        "pull_request": 239,
+        "commit": "38a2fa6955acf2749efdc01bd12a8e0d4ea0123f",
+        "state_at_assessment": "open"
+      }
+    }
+  ]
+}

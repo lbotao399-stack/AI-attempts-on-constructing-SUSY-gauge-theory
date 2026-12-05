@@ -1,0 +1,276 @@
+{
+  "task": "overlap-adjoint-20261205",
+  "issue": 305,
+  "route": "adjoint_overlap",
+  "input_main": "5a620493a0e5f4989ec6ce00855f7a285c111afc",
+  "input_tree": "3a9617986290bb1684d15b89436c4cb4108b0f05",
+  "human_operator": "Li Botao",
+  "system": "OpenAI GPT-6 Astra Pro",
+  "date_Asia_Shanghai": "2026-12-05",
+  "environment": {
+    "python": "3.12.16",
+    "sympy": "1.14.0",
+    "numpy": "2.3.5"
+  },
+  "contribution": "Six bounded proof notes, five exact checkers, five distinct internal AI scope reviews, and an unchanged-criterion acceptance map. Reviews are separate agents of the same model, not external human refereeing or formal verification.",
+  "scope": "The original gauge-integrated normalization and complete output-to-next-input estimates remain open. No milestone or route-score change.",
+  "scores": {
+    "adjoint_overlap": "184/5",
+    "wilson_majorana": "1012/25",
+    "first_attainable_comparison_target": "204/5",
+    "new_credit": "0"
+  },
+  "reviews": {
+    "local_mass_spurion_scope_review.md": [
+      "local_mass_spurion_full_sources.md",
+      "check_local_mass_spurion.py"
+    ],
+    "mass_full_output_scope_review.md": [
+      "local_mass_full_output_identification.md",
+      "check_local_mass_full_output.py"
+    ],
+    "compensated_mass_sharp_scope_review.md": [
+      "compensated_mass_sharp_constants.md",
+      "free_thermal_compensation_order.md",
+      "check_compensated_mass_sharp.py"
+    ],
+    "source_columns_scope_review.md": [
+      "source_columns_conditional_box.md",
+      "check_source_columns_box.py"
+    ],
+    "first_block_compensated_scope_review.md": [
+      "first_block_compensated_vacuum.md",
+      "check_first_block_compensation.py",
+      "check_local_mass_spurion.py"
+    ]
+  },
+  "checks": [
+    {
+      "script": "check_local_mass_spurion.py",
+      "author": "/root",
+      "independent_replay": "/root/source_closure",
+      "exit_code": 0,
+      "counts": {
+        "full_spin_colour_controls": 48,
+        "complete_source_slots": 512,
+        "derivative_domain_pfaffian_controls": 9
+      }
+    },
+    {
+      "script": "check_local_mass_full_output.py",
+      "author": "/root/score_audit",
+      "independent_replay": "/root/closure_independent",
+      "exit_code": 0,
+      "counts": {
+        "matrix_mass_jets": 8,
+        "log_pfaffian_mass_jets": 8,
+        "complete_kernel_slots": 768,
+        "connected_response_slots": 512,
+        "normalization_identities": 12
+      }
+    },
+    {
+      "script": "check_compensated_mass_sharp.py",
+      "author": "/root/closure_independent",
+      "independent_replay": "/root/score_audit",
+      "exit_code": 0,
+      "counts": {
+        "scalar_grid_comparisons": 108,
+        "rational_derivative_controls": 9,
+        "complete_word_comparisons": 24576,
+        "integration_order_controls": 24,
+        "free_symbol_controls": 6
+      }
+    },
+    {
+      "script": "check_source_columns_box.py",
+      "author": "/root/source_closure",
+      "independent_replay": "/root",
+      "exit_code": 0,
+      "counts": {
+        "column_cases": 8,
+        "complete_pfaffian_determinant_cases": 12,
+        "hidden_inverse_controls": 3,
+        "monotone_paths": 6642,
+        "frozen_boundary_paths": 187297,
+        "face_multiplicity_cases": 3
+      }
+    },
+    {
+      "script": "check_first_block_compensation.py",
+      "author": "/root",
+      "independent_replay": "/root/closure_independent",
+      "exit_code": 0,
+      "counts": {
+        "factorizations": 16,
+        "noncommuting_order_controls": 4,
+        "paired_log_coefficients": 12,
+        "compensated_coefficients": 12,
+        "source_normalizations": 4,
+        "singular_input_controls": 4,
+        "domain_constants": 9
+      },
+      "frozen_replay_note": "Root strengthened the noncommutation comparison after its successful execution; the distinct reviewer replayed the exact frozen version."
+    }
+  ],
+  "integration_checks": {
+    "reviewed_sha256_pins": 12,
+    "relative_file_links_resolved_against_full_pinned_tree_and_new_files": 126,
+    "milestone_manage_check": "passed:75 milestones,86 atoms,100 points; route scores unchanged",
+    "coordination_manage_check": "passed:43 tasks,30 snapshots; pinned assessment intact"
+  },
+  "research_index": {
+    "method": "Run the unmodified pinned generator on an isolated complete-path metadata tree, using exact first Markdown headings fetched from pinned blobs and the archive fields the generator consumes. This is a metadata reconstruction, not a complete source checkout. The baseline generated index matched pinned INDEX.md byte for byte before the new packet overlay.",
+    "indexed_input_files": 2874,
+    "indexed_directories": 96,
+    "title_candidate_inputs": 363,
+    "baseline_exact_match": true
+  },
+  "verification_corrections_preserved": [
+    "An initial odd one-site coarse fixture failed Pf(C)=1; the accepted fixture keeps four fine and two coarse complete spin-colour sites, with the inherited even-volume orientation.",
+    "Structural skew equality failed for equal rational expressions; the accepted checker checks the exactly simplified skew sum before unsquared elimination.",
+    "The noncommutation check now simplifies the matrix difference.",
+    "Local-only link checking missed a valid pinned file outside the partial checkout; the accepted file-link check uses the full Git tree and excludes a mathematical ](x) expression.",
+    "Publication hash verification caught one literal carriage return in the free theorem LaTeX roman even label. Replaced that byte by literal backslash-r; its distinct reviewer verified the exact one-byte escape repair and refreshed only the proof pins and formatting note. No scientific statement changed."
+  ],
+  "new_file_manifest_excluding_this_receipt": {
+    "n1/research/overlap_adjoint_20261205/check_compensated_mass_sharp.py": {
+      "sha256": "bb5d166738d3dd2be429c053b95a1c15acb6f349f673b437112c067619693e21",
+      "git_blob": "c19a9a47af7df6e2591d151aae3c06806e2f731d",
+      "bytes": 8620
+    },
+    "n1/research/overlap_adjoint_20261205/check_first_block_compensation.py": {
+      "sha256": "49c930941cebe962b64bc3f7210aa7f0b572a3bf6376e0d82d18851e00cc9eb2",
+      "git_blob": "e7dd6739dfef2599ea0b058da7dfd6ca8ec883a5",
+      "bytes": 6889
+    },
+    "n1/research/overlap_adjoint_20261205/check_local_mass_full_output.py": {
+      "sha256": "8cfb2d0d2d2ef2b6d929defaf9a103a90ca16ad183b075340572c28ba83aab09",
+      "git_blob": "b70bf9eaef9305ef28fc2a685a12c7fe86e515e5",
+      "bytes": 11570
+    },
+    "n1/research/overlap_adjoint_20261205/check_local_mass_spurion.py": {
+      "sha256": "02541babe8f1aa5184fe1d384d0dbe8db58567c26a9f90b036174bd044be2d20",
+      "git_blob": "ef5e98546cf7eed94f39994e3e766c9ccc0a8878",
+      "bytes": 8286
+    },
+    "n1/research/overlap_adjoint_20261205/check_source_columns_box.py": {
+      "sha256": "95c3ab3886e1f7c694c7b39e13c61c264a25f6201c8c420bebda0eb4401b8640",
+      "git_blob": "d70ac85b1707501dcbd2cc89a52cc5d37094e6e6",
+      "bytes": 13185
+    },
+    "n1/research/overlap_adjoint_20261205/compensated_mass_sharp_constants.md": {
+      "sha256": "1afe5d40692c2abf5151f047c204a8f516867c9bc7908e83676fc7cad59bdeef",
+      "git_blob": "405dc298829f71401c4d0caa827c6a91deb9459b",
+      "bytes": 10521
+    },
+    "n1/research/overlap_adjoint_20261205/compensated_mass_sharp_scope_review.md": {
+      "sha256": "8d04a06873a5afb7ed43f128c7e29b098c2ade133a90b01d92b61bb21acdead4",
+      "git_blob": "0c1e1f6399c297d63e526b940e03b3f410ff683a",
+      "bytes": 8227
+    },
+    "n1/research/overlap_adjoint_20261205/first_block_compensated_scope_review.md": {
+      "sha256": "02de5cd1580f48893b0350400197c6210bc3c735e7ea6d61bb8eb3e7b4a8d6ac",
+      "git_blob": "b82a7f46a9eebe0082e089d376c1be585ce4c675",
+      "bytes": 7127
+    },
+    "n1/research/overlap_adjoint_20261205/first_block_compensated_vacuum.md": {
+      "sha256": "93ddbb25e5b948381848ce3ebd79955117879744b24def67572e91ac076dd222",
+      "git_blob": "f759052968d34cde70d5ca86afafc467204a8a87",
+      "bytes": 8624
+    },
+    "n1/research/overlap_adjoint_20261205/free_thermal_compensation_order.md": {
+      "sha256": "26c6277c72da254cf1ac153e18eff4e9bcc4beb81f120547cf252ccecf34a895",
+      "git_blob": "acca6866194d8afcf419ffb6b4e6c0e3a6d7dca9",
+      "bytes": 7715
+    },
+    "n1/research/overlap_adjoint_20261205/local_mass_full_output_identification.md": {
+      "sha256": "085c3711727fad4e7544ad3d402fcbaf38c36d41587a4424ae78e406f0e57eea",
+      "git_blob": "6cbffce754935004ea3fce40f493be3dfdd11c57",
+      "bytes": 16528
+    },
+    "n1/research/overlap_adjoint_20261205/local_mass_spurion_full_sources.md": {
+      "sha256": "37afa5c959a3bfae9bd86406d6304887afddd9a0db3510e57c269229e95f7425",
+      "git_blob": "f147a4b3a61fe622be2d04e432dcf75577bb3149",
+      "bytes": 10234
+    },
+    "n1/research/overlap_adjoint_20261205/local_mass_spurion_scope_review.md": {
+      "sha256": "ae80c201e10dbc8316772675aa1b239096ae0e1107d71c9cc632f41d0cefcd85",
+      "git_blob": "59e435389cec5ea4304872866c70b9f10b7ff62a",
+      "bytes": 7546
+    },
+    "n1/research/overlap_adjoint_20261205/mass_full_output_scope_review.md": {
+      "sha256": "757236a2787a98eac66adcef9be634db9e196a7af6775e205f96e39165be0e98",
+      "git_blob": "061c5dcd422c578a8abbda855d0d231f2702efe9",
+      "bytes": 8105
+    },
+    "n1/research/overlap_adjoint_20261205/score_40_8_acceptance_map.md": {
+      "sha256": "5aaf24acbeb4416a588e8151b49e109428320e358cdc07de0e1009876731e002",
+      "git_blob": "2f333297fae8470834bf33bc2f90cf75ca647143",
+      "bytes": 12057
+    },
+    "n1/research/overlap_adjoint_20261205/source_columns_conditional_box.md": {
+      "sha256": "c1853fa57885670f8161a79698bfb6643d35850070611e22c1926159c9304c5a",
+      "git_blob": "72bd7e62dcd7a48dce3adb55398f0411828e7567",
+      "bytes": 13168
+    },
+    "n1/research/overlap_adjoint_20261205/source_columns_scope_review.md": {
+      "sha256": "2e3c1f96252176fef3290981aa68ae3208c2f0a3cc3f5366f1e5e1716b0384e3",
+      "git_blob": "75bfcb89c374d62fb799f374c17f8226fc29a107",
+      "bytes": 4855
+    }
+  },
+  "next_estimate": "Uniform original-Z0 bound on the same-field retained six-Pfaffian integral in first_block_compensated_vacuum.md(14), or the full qualifying-exterior probability; then complete generated output membership at every step.",
+  "integration_base": "534f6b074066114fe7a64ef79538aef9158ee19e",
+  "integration_base_tree": "746ba81e01211773c3d752538025e9c1bb290bd2",
+  "concurrent_change_preservation": {
+    "merged_pr": 344,
+    "added_files": [
+      "n1/research/overlap_adjoint_20261205/axial_box_checkpoint.md",
+      "n1/research/overlap_adjoint_20261205/axial_box_publication_receipt.json",
+      "n1/research/overlap_adjoint_20261205/check_relative_axial_box.py",
+      "n1/research/overlap_adjoint_20261205/relative_axial_box_receipt.json",
+      "n1/research/overlap_adjoint_20261205/relative_axial_box_reviewer_receipt.json",
+      "n1/research/overlap_adjoint_20261205/relative_axial_box_scope_review.md",
+      "n1/research/overlap_adjoint_20261205/relative_axial_box_source_bound.md",
+      "n1/research/overlap_adjoint_20261205/relative_axial_box_source_review.md",
+      "n1/research/overlap_adjoint_20261205/thermal_exterior_local_repair_obstruction.md",
+      "n1/research/overlap_adjoint_20261205/thermal_exterior_local_repair_obstruction_review.md"
+    ],
+    "discussion_prefix_blob_preserved": "08b222e2e2e200d5755507e547a0daf5e8a80f32",
+    "scientific_inputs_unchanged": true,
+    "current_instructions_and_coordination_hashes_unchanged": true,
+    "readback": "Read the new relative axial box proof, finite-mask thermal repair obstruction, and checkpoint. They leave the original normalized exterior probability/integral open. No new theorem is imported into the frozen proofs."
+  },
+  "additional_concurrent_change_preservation": {
+    "merged_pr": 345,
+    "added_files": [
+      "n1/research/overlap_adjoint_20261205/check_localized_pin.py",
+      "n1/research/overlap_adjoint_20261205/check_microscopic_replica.py",
+      "n1/research/overlap_adjoint_20261205/localized_pin_comparison.md",
+      "n1/research/overlap_adjoint_20261205/localized_pin_comparison_review.md",
+      "n1/research/overlap_adjoint_20261205/localized_pin_dilution.md",
+      "n1/research/overlap_adjoint_20261205/localized_pin_dilution_review.md",
+      "n1/research/overlap_adjoint_20261205/localized_pin_mass_obstruction.md",
+      "n1/research/overlap_adjoint_20261205/localized_pin_mass_obstruction_review.md",
+      "n1/research/overlap_adjoint_20261205/localized_pin_source_integral.md",
+      "n1/research/overlap_adjoint_20261205/localized_pin_source_integral_review.md",
+      "n1/research/overlap_adjoint_20261205/microscopic_defect_contact_factorization.md",
+      "n1/research/overlap_adjoint_20261205/microscopic_defect_detection.md",
+      "n1/research/overlap_adjoint_20261205/microscopic_defect_detection_review.md",
+      "n1/research/overlap_adjoint_20261205/microscopic_defect_localization_review.md",
+      "n1/research/overlap_adjoint_20261205/microscopic_defect_position_sum.md",
+      "n1/research/overlap_adjoint_20261205/microscopic_defect_position_sum_review.md",
+      "n1/research/overlap_adjoint_20261205/microscopic_defect_source.md",
+      "n1/research/overlap_adjoint_20261205/microscopic_defect_source_review.md",
+      "n1/research/overlap_adjoint_20261205/microscopic_defect_zero_modes.md",
+      "n1/research/overlap_adjoint_20261205/microscopic_marked_inverse.md",
+      "n1/research/overlap_adjoint_20261205/microscopic_marked_inverse_review.md",
+      "n1/research/overlap_adjoint_20261205/microscopic_thermal_green_review.md"
+    ],
+    "discussion_prefix_blob_preserved": "2b2a4d643ee5df8557bcb691d12c1ea81d18fe6e",
+    "scientific_inputs_unchanged": true,
+    "milestone_ledger_unchanged": true,
+    "new_results_used_as_proof_inputs": false
+  }
+}

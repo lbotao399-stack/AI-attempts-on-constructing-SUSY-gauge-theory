@@ -1,0 +1,140 @@
+{
+  "date": "2026-12-05",
+  "timezone": "Asia/Shanghai",
+  "reviewer": "ChatGPT GPT-6 Astra Pro /root/overlap_review20",
+  "input_main": "cb21183508cb783bdaf09cd3ba66e7a25328bf19",
+  "method": "Independently fetched every complete immutable GitHub commit/path through github_fetch_file and compared returned Git blob identities to the final corrected implementation manifest.",
+  "manifest_sha256": "1202e53d48143aa113e06ecf94e59743d6103cc4e36e428673eb7f2d0e8b6533",
+  "verified_pins": [
+    {
+      "commit": "8c5e088f6f4712d30eaa44b1aa00a7413f8bbe3a",
+      "path": "n1/research/overlap_adjoint_20261205/sources20_temporal_forms.md",
+      "expected_git_blob": "b556461134bc79ebd40b319440b0d72159e09b34",
+      "observed_git_blob": "b556461134bc79ebd40b319440b0d72159e09b34",
+      "verified": true
+    },
+    {
+      "commit": "8c5e088f6f4712d30eaa44b1aa00a7413f8bbe3a",
+      "path": "n1/research/overlap_adjoint_20261205/uv20_exact_blocking.md",
+      "expected_git_blob": "f1c9be16f985bef85869c7c86f04981537aa3ca4",
+      "observed_git_blob": "f1c9be16f985bef85869c7c86f04981537aa3ca4",
+      "verified": true
+    },
+    {
+      "commit": "8c5e088f6f4712d30eaa44b1aa00a7413f8bbe3a",
+      "path": "n1/research/overlap_adjoint_20261205/uv20_joint_density_norm.md",
+      "expected_git_blob": "b9f03cca635ca0720361e9cf3c80dad138fcb118",
+      "observed_git_blob": "b9f03cca635ca0720361e9cf3c80dad138fcb118",
+      "verified": true
+    },
+    {
+      "commit": "8c5e088f6f4712d30eaa44b1aa00a7413f8bbe3a",
+      "path": "n1/research/overlap_adjoint_20261205/review20_acceptance.md",
+      "expected_git_blob": "66671e9a3a4ce414eebb1fcb6f04597ac01c109b",
+      "observed_git_blob": "66671e9a3a4ce414eebb1fcb6f04597ac01c109b",
+      "verified": true
+    },
+    {
+      "commit": "8c5e088f6f4712d30eaa44b1aa00a7413f8bbe3a",
+      "path": "n1/research/overlap_adjoint_20261205/review20_acceptance.json",
+      "expected_git_blob": "573465b514b43ae26f92095c50041e8d3fe170e9",
+      "observed_git_blob": "573465b514b43ae26f92095c50041e8d3fe170e9",
+      "verified": true
+    },
+    {
+      "commit": "82887f74aa304e60a705b9174eaff14353f9bd0f",
+      "path": "n1/research/overlap_adjoint_20261205/ward20_current_and_defect.md",
+      "expected_git_blob": "b329e53892664337843c780a5750c964309e57af",
+      "observed_git_blob": "b329e53892664337843c780a5750c964309e57af",
+      "verified": true
+    },
+    {
+      "commit": "82887f74aa304e60a705b9174eaff14353f9bd0f",
+      "path": "n1/research/overlap_adjoint_20261205/ward20_source_derivative.md",
+      "expected_git_blob": "679b85d82b69381807e91050193f18bd5e9d04bb",
+      "observed_git_blob": "679b85d82b69381807e91050193f18bd5e9d04bb",
+      "verified": true
+    },
+    {
+      "commit": "82887f74aa304e60a705b9174eaff14353f9bd0f",
+      "path": "n1/research/overlap_adjoint_20261205/review20_acceptance.md",
+      "expected_git_blob": "504caad0e33c95ae4aa2b6cf44d56e88c97be008",
+      "observed_git_blob": "504caad0e33c95ae4aa2b6cf44d56e88c97be008",
+      "verified": true
+    },
+    {
+      "commit": "82887f74aa304e60a705b9174eaff14353f9bd0f",
+      "path": "n1/research/overlap_adjoint_20261205/review20_acceptance.json",
+      "expected_git_blob": "88c2a3ea42b1dfb7cf83ba670a660768837e58f3",
+      "observed_git_blob": "88c2a3ea42b1dfb7cf83ba670a660768837e58f3",
+      "verified": true
+    }
+  ],
+  "superseded_publication_pin_checks": [
+    {
+      "commit": "61242d2e5dd580fce85cf9ba88379de67981b388",
+      "path": "n1/research/overlap_adjoint_20261205/sources20_temporal_forms.md",
+      "expected_git_blob": "0f3f8326704129557acbbdf4dfdfca92f3e4a5c3",
+      "observed_git_blob": "0f3f8326704129557acbbdf4dfdfca92f3e4a5c3",
+      "verified": true
+    },
+    {
+      "commit": "61242d2e5dd580fce85cf9ba88379de67981b388",
+      "path": "n1/research/overlap_adjoint_20261205/uv20_exact_blocking.md",
+      "expected_git_blob": "f1c9be16f985bef85869c7c86f04981537aa3ca4",
+      "observed_git_blob": "f1c9be16f985bef85869c7c86f04981537aa3ca4",
+      "verified": true
+    },
+    {
+      "commit": "61242d2e5dd580fce85cf9ba88379de67981b388",
+      "path": "n1/research/overlap_adjoint_20261205/uv20_joint_density_norm.md",
+      "expected_git_blob": "b9f03cca635ca0720361e9cf3c80dad138fcb118",
+      "observed_git_blob": "b9f03cca635ca0720361e9cf3c80dad138fcb118",
+      "verified": true
+    },
+    {
+      "commit": "61242d2e5dd580fce85cf9ba88379de67981b388",
+      "path": "n1/research/overlap_adjoint_20261205/review20_acceptance.md",
+      "expected_git_blob": "b9218078ddc3efce10c0c722b3e7c9ffb5fa0947",
+      "observed_git_blob": "b9218078ddc3efce10c0c722b3e7c9ffb5fa0947",
+      "verified": true
+    },
+    {
+      "commit": "61242d2e5dd580fce85cf9ba88379de67981b388",
+      "path": "n1/research/overlap_adjoint_20261205/review20_acceptance.json",
+      "expected_git_blob": "bb3d8d84882029b0ac78fa702a2e7fc9413d4ddb",
+      "observed_git_blob": "bb3d8d84882029b0ac78fa702a2e7fc9413d4ddb",
+      "verified": true
+    },
+    {
+      "commit": "e15e7ad13ed0742d07ce68b7cd1c07cabbcfda36",
+      "path": "n1/research/overlap_adjoint_20261205/ward20_current_and_defect.md",
+      "expected_git_blob": "b329e53892664337843c780a5750c964309e57af",
+      "observed_git_blob": "b329e53892664337843c780a5750c964309e57af",
+      "verified": true
+    },
+    {
+      "commit": "e15e7ad13ed0742d07ce68b7cd1c07cabbcfda36",
+      "path": "n1/research/overlap_adjoint_20261205/ward20_source_derivative.md",
+      "expected_git_blob": "679b85d82b69381807e91050193f18bd5e9d04bb",
+      "observed_git_blob": "679b85d82b69381807e91050193f18bd5e9d04bb",
+      "verified": true
+    },
+    {
+      "commit": "e15e7ad13ed0742d07ce68b7cd1c07cabbcfda36",
+      "path": "n1/research/overlap_adjoint_20261205/review20_acceptance.md",
+      "expected_git_blob": "6549f49901f622d9a3dca0d72a7d536c81677be2",
+      "observed_git_blob": "6549f49901f622d9a3dca0d72a7d536c81677be2",
+      "verified": true
+    },
+    {
+      "commit": "e15e7ad13ed0742d07ce68b7cd1c07cabbcfda36",
+      "path": "n1/research/overlap_adjoint_20261205/review20_acceptance.json",
+      "expected_git_blob": "c3252b679f7b0c77cd892409fa0194b84012474a",
+      "observed_git_blob": "c3252b679f7b0c77cd892409fa0194b84012474a",
+      "verified": true
+    }
+  ],
+  "correction": "The original source file's local review-bound raw bytes contained a literal CR while its published source had LF. Those original commit/path/blob observations remain historically accurate, but they did not validate the separate local SHA256 binding. The correction uses a proper LaTeX label, refreshed source checksums and distinct six-then-nine scientific reviews; no extra mathematical points are awarded for the repair.",
+  "no_claim": "No prospective merge SHA, remote CI outcome or automatic scientific proof is asserted."
+}

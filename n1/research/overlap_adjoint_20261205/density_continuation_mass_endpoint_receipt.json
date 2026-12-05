@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-05",
+  "timezone": "Asia/Shanghai",
+  "author": "ChatGPT GPT-6 Astra Pro /root/overlap_density",
+  "human_operator": "Li Botao (李博滔)",
+  "input_main": "0c2c072c82f4277005d65c7e01bd26b176d83e1e",
+  "milestone": "C08",
+  "route": "adjoint_overlap",
+  "proof": "density_continuation_mass_endpoint.md",
+  "claim": "One explicit temporary-mass trajectory removes the auxiliary mass from every fixed finite polynomially bounded source family at the same cutoff, including gauge-dependent rows and saturated sectors.",
+  "type": "Analytic all-volume finite-regulator proof submitted for distinct internal AI review",
+  "checks_run": "Read and matched unchanged C08 acceptance and the pinned complete-density, mass-polynomial and normalization inputs. No new numerical experiment, Lean build or whole-project replay was performed. Existing polynomial/sign checks are inherited at their recorded scope.",
+  "normalization": "Original unsquared full single-Majorana vacuum denominator at each mass; no pointwise division by a vacuum Pfaffian.",
+  "finite_bound": "12|Lambda| m exp[2(E+6 beta-12+3 log 2)|Lambda|]",
+  "trajectory_error": "12 N^(4-N) on even cubic N and any prescribed finite beta_N>=0; family error <=N^(-N/2) beyond the explicitly stated polynomial-bound threshold",
+  "excluded_claims": [
+    "Convergence between different lattice spacings",
+    "Renormalized critical mass or exact nonanomalous axial protection",
+    "Cutoff-uniform extensive expense",
+    "Joint reflection positivity or donor heat/RG instantiation",
+    "C14/C18/D01 closure"
+  ],
+  "inputs": [
+    {
+      "path": "density_continuation_mass_endpoint.md",
+      "sha256": "f42407923cb7be36b3451d937fad478763ceb62cec4e9152330fb6c186ab5711"
+    },
+    {
+      "path": "raw_full_density.md",
+      "sha256": "8c59c24df1d8252fb0d2b86dd552131f5c1343aba7267ed3c0c0caff441d19fa"
+    },
+    {
+      "path": "quantitative_normalization.md",
+      "sha256": "cda0a113fefa2af668108ba4b8bef181db24f0164b7d3d79c4b8e750eb23d45e"
+    },
+    {
+      "path": "spectral_mass.md",
+      "sha256": "5e675e5ff11d177a23dff6f4f418949cb137157bdc3899e77d9729dd9e6da2b7"
+    },
+    {
+      "path": "measure_and_chiral.md",
+      "sha256": "9055d2f9277aab8a17c63934c7b89ebc5bead1fa73cfb06267add305f9326ca0"
+    },
+    {
+      "path": "source_transfer.md",
+      "sha256": "5c207dfd4d8136d5f3b5850e4eeb7175c003ddb788d74cd7e9a77942e25ac398"
+    }
+  ]
+}

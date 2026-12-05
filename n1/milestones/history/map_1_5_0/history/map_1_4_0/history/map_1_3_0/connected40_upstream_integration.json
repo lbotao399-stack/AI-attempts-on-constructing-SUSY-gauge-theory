@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-24",
+  "published_forty_checkpoint": "98db04bcac7f8b74ad77a1027b2194c6fada4282",
+  "canonical_upstream": "8b2f2e4e158e95b70745e02cf91e2926d3805a96",
+  "incoming_proof": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b",
+  "incoming_ledger": "99301b014bc0720e013e3c684dcb20f8cc19b687",
+  "incoming_pull_request": 65,
+  "frozen_core_sha256": "dce8f575980a2e71705f48da07c57d5c8118fee2acdfe9692e9e14cef850bf4d",
+  "all_225_statuses_unchanged_from_forty_checkpoint": true,
+  "route_scores": {
+    "native_original": 25,
+    "native_corners": 26,
+    "wilson_majorana": 40
+  },
+  "prior_evidence_preserved": 500,
+  "incoming_new_evidence_preserved": 25,
+  "total_evidence": 525,
+  "both_native_route_dictionaries_unchanged": true,
+  "both_discussion_additions_preserved": true,
+  "scope": "Concurrent-work provenance and no-double-credit integration; no additional scientific points."
+}

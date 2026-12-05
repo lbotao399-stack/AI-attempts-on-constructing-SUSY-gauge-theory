@@ -1,0 +1,137 @@
+{
+  "date": "2026-12-05",
+  "timezone": "Asia/Shanghai",
+  "input_main": "cb21183508cb783bdaf09cd3ba66e7a25328bf19",
+  "method": "Read complete pinned files through the GitHub connector; independently compute SHA-1 of the Git blob header plus UTF-8 contents and SHA-256 of the UTF-8 contents.",
+  "no_claim": "No Lean elaboration, whole-donor theorem verification or representation-change theorem is claimed.",
+  "sources": [
+    {
+      "repository": "yang-mills-group/OpenAI-chiral-20261115",
+      "commit": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+      "declarations": [
+        {
+          "name": "put_row",
+          "lines": [
+            12,
+            17
+          ]
+        },
+        {
+          "name": "take_row",
+          "lines": [
+            18,
+            21
+          ]
+        },
+        {
+          "name": "Degree",
+          "lines": [
+            22,
+            35
+          ]
+        }
+      ],
+      "use": "Full exterior coordinate actions and every-degree support. No degree cutoff or representation substitution is assumed.",
+      "path": "YM/CF/Fock/Rows.lean",
+      "git_blob_sha1": "0849c6a46901448a022f0147a20dfbf04c505a3e",
+      "sha256": "7690fcb376679ee89801b4bd4dd0022287374b6a34ea800db7233e772754b540",
+      "bytes": 2353,
+      "git_blob_verified": true,
+      "url": "https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/CF/Fock/Rows.lean"
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-chiral-20261115",
+      "commit": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+      "declarations": [
+        {
+          "name": "dg_skew",
+          "lines": [
+            30,
+            34
+          ]
+        }
+      ],
+      "use": "Trace-minus-transposed-generator sign convention; the Majorana Berezin Ward transport is derived independently in the proof.",
+      "path": "YM/CF/Fock/Semig.lean",
+      "git_blob_sha1": "9c048a13ab277da6947a511d12b0120a6e067dcd",
+      "sha256": "a46278067ba11c46544f67a8ffcf008e5cf4215d27736335ca9feca51d7fa2f8",
+      "bytes": 4112,
+      "git_blob_verified": true,
+      "url": "https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/CF/Fock/Semig.lean"
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-chiral-20261115",
+      "commit": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+      "declarations": [
+        {
+          "name": "vintage",
+          "lines": [
+            13,
+            18
+          ]
+        },
+        {
+          "name": "Effect.state",
+          "lines": [
+            25,
+            25
+          ]
+        },
+        {
+          "name": "Effect.atFiber",
+          "lines": [
+            26,
+            26
+          ]
+        },
+        {
+          "name": "Effect.assemblyV",
+          "lines": [
+            27,
+            27
+          ]
+        }
+      ],
+      "use": "Actual non-Gaussian fiber assembly is an explicit source-side obligation. The adjoint packet supplies its own finite full-field assembly, without asserting SU(5)-to-adjoint instantiation or donor analytic hypotheses.",
+      "path": "YM/CF/Ave/Home.lean",
+      "git_blob_sha1": "51c12a0a705aabb3b9e73190df8287bb62d2ea11",
+      "sha256": "1765d9df5b6f2f8d252f6fe4978830292d44a2f4044043b5d2b81546769c2db7",
+      "bytes": 6494,
+      "git_blob_verified": true,
+      "url": "https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/CF/Ave/Home.lean"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "8dacbdc8b7edef99362347318f66de3fa810fbcd",
+      "use": "Existing factor-three geometric block, Q normalization and physical dilation; the overlap plus kernel and actual axial law are rederived.",
+      "path": "n1/research/stage30_20261124/wilson/exact_blocking.md",
+      "git_blob_sha1": "e002bf79664cbee709479407f7ae9a9728935fc1",
+      "sha256": "c59fe23cdfb0d054e952ed1a1dc447b1242fb057580f432ad06dd1033822d3b2",
+      "bytes": 10334,
+      "git_blob_verified": true,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/exact_blocking.md"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "8dacbdc8b7edef99362347318f66de3fa810fbcd",
+      "use": "Existing all-degree exterior decomposition norm; the overlap plus reference, full actual density bound and stationary conditional Gaussian are rederived.",
+      "path": "n1/research/stage30_20261124/wilson/joint_density_norm.md",
+      "git_blob_sha1": "e76e609360bb4f870dbfb05d60d320cd97fd4436",
+      "sha256": "519cba02d55478eddc33fc834816ceb3ccf560a2da960c753a080d8459b2f6c9",
+      "bytes": 8900,
+      "git_blob_verified": true,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/joint_density_norm.md"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "8dacbdc8b7edef99362347318f66de3fa810fbcd",
+      "use": "Prior independent Wilson scope review read as a negative-control checklist. No Wilson gate credit is transferred.",
+      "path": "n1/research/stage30_20261124/infrared/wilson_block_norm_independent_review.md",
+      "git_blob_sha1": "2eadecfd9fa933f358d64eaca57cedfea819ddc5",
+      "sha256": "95714b66ccd9b55127b59ea960938ffb0181a29f9cad567770ffa5b88fec860c",
+      "bytes": 10942,
+      "git_blob_verified": true,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/infrared/wilson_block_norm_independent_review.md"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+# Integrating eight extended subphysical gluino modes at fixed terminal gauge links
+
+Issue [#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), adjoint overlap C14. Input main `af483e688aa8d02af447e4aa864f995092bcb720`. Li Botao, operator. OpenAI Codex, derivation. The [Haar coordinates](physical_grid_haar_transport.md) and the [charged-sector calculation](physical_grid_quartet_volume.md) are separately attributed.
+
+Use the physical thermal half-overlap $D$, the mass deformation $D_m=m+(1-m)D$, the original massless vacuum Pfaffian $p_0$, and the complete physical top density $T_b$ on $N=32b$, $b=3^j$. The terminal rank is $r=12\cdot32^4$ and $V=N^4$. Let $k=3^{\lfloor j/48\rfloor}$, $\ell=b/k$, $w=\lfloor\sqrt b\rfloor$, and $\rho=1/k$. Take the flat field $U_\alpha$ in a constant diagonal gauge whose **adjoint** time holonomy has angles $0,\pm(\pi-\rho)$, and spatial holonomies identity. The antiperiodic spin seam is retained. The eight charged spin coordinates closest to zero have singular values between $c\rho/N$ and $C\rho/N$; the remaining ones have gap at least $c/N$. At the representative,
+$$
+ c_r k^4\le T_b(U_\alpha)/p_0(U_\alpha)\le C_r k^4 .
+ \tag{1}
+$$
+This uses the eight visible Fourier modes and the uniform bound on the complementary compression in the [flat physical top calculation](thermal_flat_terminal_source.md).
+
+There is a positive-Haar-measure event in the full fine gauge space, also of positive conditional reference measure on the exact terminal fundamental-link fiber of $U_\alpha$, with the following properties. Each field in it still has precisely eight singular values between $c\rho/N$ and $C\rho/N$ and the remaining ones above $c/N$. Every unit vector in this eight-dimensional subspace has sum of its site spin-color norms at least $c\sqrt V$. The largest and smallest original vacuum weights over the frame coordinates at fixed remaining data differ by a factor at most $\exp(C k^{-7})$, also after including the plaquette density. Yet the **original conditional vacuum expectation**, with these data fixed, satisfies
+$$
+ 1\le
+ \frac{\mathbb E_{\rm vac}[T_b/p_0\mid\text{remaining data}]}
+ {[(1+b^{-1})/2]^{r/2}}
+ \le 1+C_r k^{-2}.
+ \tag{2}
+$$
+In (2) all terminal fundamental links are among the data fixed by the conditioning. The constants may depend on the fixed running range of $\beta/\log N$. In particular the integral of $T_b$ on this event divided by the **full** $Z_0$ is bounded by $[(1+b^{-1})/2]^{r/2}(1+C_r k^{-2})$ times its original vacuum probability. Extended resonances survive throughout the event. Its contribution is controlled through their physical row projections.
+
+### Conditioning and the eight-dimensional spectral space
+
+Use the side-$\ell$ intermediate grid with $32k$ sites per axis. In the coordinates of the [Haar transport proof](physical_grid_haar_transport.md), the frame $g_Y$ at each intermediate site $Y$ outside the terminal roots is an independent Haar $SU(2)$ variable before weighting. At the terminal roots set $g=1$. Freeze the other coordinates, including the terminal links. At all-identity frames denote the field by $\bar U$ and its intermediate edge products by $\bar W_e$. At arbitrary frames they are $g_Y\bar W_e g_Z^{-1}$ on an edge from $Y$ to $Z$. Only the last $w$ fine links on each of the $4(32k)^4$ intermediate straight lines change. Relative to $\bar U$, each such change is a left multiplication by the exponential of an anti-Hermitian generator of norm at most $\pi/w$. The change integrates over real links and leaves the original Haar reference in the frame variables. Choose the rooted forest reference links at $U_\alpha$. The event in (2) restricts only the remaining coordinates by requiring each link of $\bar U$ to be within $N^{-8}$ in chord of $U_\alpha$. It contains a relative open neighborhood of the flat transverse data: the reconstruction at $g=1$ has zero interpolation logarithm, and all remaining product and inverse maps are continuous. Its full reference measure is positive; fixing exactly the terminal links of the seed gives the same statement on that fiber. The probabilities of these neighborhoods need no uniform lower bound for (2).
+
+First work at the flat seed and allow **arbitrary** fixed generators on these lines under the same norm bound. The total first and fourth sequence norms of the generators are bounded by $C k^4$ and $Ck w^{-3/4}$ respectively. Multiply each by the complex parameter $z$, using the analytic inverse for each reverse hop. The uniform Wilson gap persists in the resolvent construction on $|z|\le\sqrt w$, since its stencil changes in operator norm by at most $C|z|/w$. In the flat seed the covariant Sobolev estimate
+$\|v\|_4\le C(\|Dv\|_2+N^{-1}\|v\|_2)$ has constant independent of $\rho$: the site norm loses the phases by the triangle inequality, and the squared covariant gradient is bounded by $C D^*D$ by the flat symbol. Its application after the Wilson resolvent $(H-is)^{-1}$ costs the additional factor $C/(1+|s|)$, since covariant shifts commute with the flat Wilson matrix and its gap is uniform. The sign-resolvent difference proof of [the thin-line estimate, equations (2)–(5)](thin_terminal_lines.md), with the generator norms just counted, now gives
+$$
+ \|(D(z)-D)v\|_2\le C|z|k w^{-3/4}(\|Dv\|_2+N^{-1}\|v\|_2).
+ \tag{3}
+$$
+Explicitly the changed stencil maps a vector of site fourth norm to second norm with factor at most $C|z|k w^{-3/4}$. Insert it between the two Wilson resolvents and integrate $(1+|s|)^{-2}$. [November Wilson stencil](https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/CF/Operator/Gap.lean#L39-L52) · [Physical half-overlap](https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/CF/Lattice/Overlap.lean#L52-L63)
+
+At $z=1$ the difference relative to $D$ in (3) costs operator norm at most $C k^2 w^{-3/4}$. All ordered singular values are therefore preserved to this multiplicative error by min–max. Replacing initial links of the flat model by $\bar U$ with the same left multipliers changes $D(1)$ by at most $C N^{-8}$ by the Wilson resolvent difference; here $D(1)$ means the perturbed endpoint at $z=1$. The Wilson gap and collar bounds used here hold uniformly since changed plaquette chords are at most $C(w^{-1}+N^{-8})$. The additional relative spectral error is at most $C N^{-7}/\rho$. For a unit vector in the lowest eight-dimensional singular subspace of the actual field, (3) consequently gives $\|D(U_\alpha)v\|_2\le C\rho/N$. Its projection off the original eight plane waves has norm at most $C\rho$, by the next flat gap. The two momentum spaces of the eight waves have orthogonal charged colors, and every vector in their direct sum has constant site norm equal to its total norm divided by $\sqrt V$. The triangle inequality and Cauchy–Schwarz on sites prove the claimed lower bound on the sum of site norms.
+
+### The actual conditional weight
+
+Uniformly for $0\le m\le1$ the flat massive matrices have $\|D_m^{-1}\|\le C N/\rho$ and $\|D D_m^{-1}\|\le1$ by the [overlap mass identity](spectral_mass.md). In (3) compose on the right with $D_m^{-1}$. The operator norm of $(1-m)(D(z)-D)D_m^{-1}$ is at most $C |z|k^2 w^{-3/4}$, less than $1/2$ on the disk $|z|\le\sqrt w$ eventually. Its trace norm is at most $C|z|k^4/\rho$. Indeed the same Sobolev-resolvent bound gives norm at most $C/[\rho(1+|s|)]$ from second norm to every single site row after the right resolvent and $D_m^{-1}$. A changed stencil edge uses only a fixed number of these rows; summing its trace norm costs the total first norm of the generators. The other resolvent supplies the second integrable decay factor. Thus the analytic half trace-log of the massive determinant ratio is at most $C|z|k^4/\rho$ in modulus on that disk.
+
+Its linear term per unit fine generator is at most $C[N^{-1}+(V\rho/N)^{-1}]$ at the flat field. To see this, translations make the one-edge derivative equal to the uniform link derivative divided by $V$, and residual diagonal color conjugation kills transverse generator directions. In the remaining Cartan direction the expression is a fixed combination of normalized shifted-grid sums of $\partial_{q_\mu}\log[m^2+(1-m^2)A(q)]$, with $A(q)$ the squared free singular value. The neutral color has zero shift derivative. On the principal torus the integral of this derivative vanishes, also at $m=0$ by periodicity and integrability of the isolated logarithm. The function and its gradient are bounded respectively by $C/|q|$ and $C/|q|^2$ uniformly in $m$ by the quadratic zero of $A$ and smoothness elsewhere. On grid cells away from a ball of radius $C/N$ the quadrature error costs $C/N$ by summing the gradient bound. The finitely many remaining cells cost $C/(N^3\rho)$ since the nearest charged momentum has distance $\rho/N$. Restoring all edge lengths bounds the linear term. Cauchy's coefficient bound on the circle $|z|=\sqrt w$ bounds the sum from degree two at $z=1$ by $C k^4/(\rho\sqrt w)$. At real endpoints the half log modulus equals the log positive Pfaffian ratio.
+
+The perturbation $N^{-8}$ of each starting link, with the same generators, changes the endpoint log Pfaffian by at most $C V N^{-7}/\rho$: the operator difference is at most $C N^{-8}$ and the massive endpoint inverse norm at most $CN/\rho$. The same bound holds at the starting reference. On both fields the log of the full plaquette weight changes from the reference by at most $C(1+\beta)k^4(w^{-1}+N^{-8})$, by the near-identity quadratic Wilson and collar costs on the $Ck^4 w$ affected faces. Since $k^{48}\le b<(3k)^{48}$, these estimates give uniformly in frames and remaining data on the event
+$$
+ \sup_{0\le m\le1}
+ \left|\log\frac{p_m(U(g))}{p_m(\bar U)}\right|
+ +\left|\log\frac{\prod_p W_\beta(U(g)_p)}
+                         {\prod_p W_\beta(\bar U_p)}\right|
+ \le C k^{-7}.                                                        \tag{4}
+$$
+In particular the normalized conditional density of the frame variables under the original massless vacuum differs from one by at most $C'k^{-7}$ relative to their product Haar probability. Uniform comparison of homogeneous massive Pfaffians in (4) includes their unscaled normalization.
+
+### The two true terminal endpoints
+
+For fixed transverse data replace only the innermost width-$\ell$ row averages of $U(g)$ by those of $\bar U$, leaving all subsequent transports at $U(g)$. Call the resulting coisometry $Q^{\rm id}$. In a width-$\ell$ cell, a monotone path which uses a modified edge must reach the last $w+1$ layers along one of the four axes. At most $4(w+1)/\ell$ of the site columns in each cell can change. Since each nonzero column block is $\ell^{-2}$ times an isometry, the operator error at this first replacement, and after composing the remaining coisometries, is at most $C\sqrt{w/\ell}$. The coarse transports along an intermediate path telescope to the reference transport times the inverse frame at its starting intermediate site (the terminal root frame is identity, with the orientation fixed for transport to that root).
+
+For any fixed unit fine vector $v$ and every finite integer $h\ge1$, averaging the ideal rows over the independent frames gives
+$$
+ \left(\mathbb E_g\|Q^{\rm id}v\|^{2h}\right)^{1/h}\le C_{r,h} k^{-4}.
+ \tag{5}
+$$
+Indeed the output is $k^{-2}$ times independent rotated intermediate cell vectors with zero mean except for one fixed frame at each terminal root. Their squared input norms sum to at most one by coisometry. Projecting onto any real or imaginary terminal component gives centered independent variables with squared ranges summing to at most $4k^{-4}$, so Hoeffding's bound integrated against the power gives its $2h$ moment at most $C_h k^{-4h}$. The deterministic root part has norm at most $k^{-2}$ by disjoint terminal supports. Summing the finitely many components proves (5).
+
+Consider the scaled centered flat inverse $b^{-1}[D(U_\alpha)^{-1}-1]$. The part with combined momenta $|q|> k/N$ has operator norm at most $C/k$. On the complementary band the sum of its singular values is at most $C(k^3+\rho^{-1})$. Indeed the eight exceptional ones cost $C/\rho$ each, and the remaining grid momenta on a shell $a\le N|q|<2a$ cost at most $Ca^3$ in total, starting at a fixed positive radius. The bound follows by geometric summation and the free symbol. For each normal spectral eigenvector the trace norm of its projected rank-one operator is its squared projected norm. Minkowski and (5) therefore bound the $h$-moment norm of the full compressed scaled centered flat inverse by $C_{r,h}/k$.
+
+Passing to the actual rows costs at most $C\sqrt{w/\ell}/\rho$ in operator norm. Passing to the actual inverse at the endpoint costs at most $C(k^3w^{-3/4}+N^{-7}/\rho^2)$ after division by $b$, by the relative estimate (3), the same comparison with $N^{-8}$ link changes, and the inverse identity. Both errors are at most $C/k$. Write $X$ for the norm of the actual scaled centered two-ended matrix. Equation (4) transfers the preceding moment bounds to the **original conditional vacuum**: for all fixed integer $h\ge1$ its conditional $h$-moment is at most $C_{r,h}k^{-h}$.
+
+Finally the centered top divided by $p_0$ is the product of $1+x_b^2\omega^2$ over at most $r/4$ terminal quartets, with $x_b=2/(b+1)$ and $\omega$ an unscaled centered frequency. Therefore it is between one and $(1+4X^2)^{r/4}$. The fixed finite binomial expansion and the just proved moments give (2). The same argument bounds the conditional mean absolute centered two-row response by $C_r/k$ and allows any bounded gauge spectator in its error. The complementary transverse data, including the general charged-sector weights, still require vacuum-normalized estimates.
+
+Signed by OpenAI Codex.

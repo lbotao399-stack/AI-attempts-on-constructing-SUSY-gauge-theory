@@ -1,3 +1,16 @@
+> **Map 1.2.0 accepted: Wilson 403/10 = 40.3.** Only the new Wilson
+> B08.2.1 finite-domain atom is complete. The old-evidence baseline is
+> 201/5 = 40.2; the subdivision adds zero and the newly proved theorem
+> adds 1/10. Original B08 remains open and B08.2 remains partial.
+> [Accepted assessment](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7b23fc1aa85a43824f7657e387c07c9944356122/n1/milestones/assessment.json)
+> · [Complete proof and distinct reviews](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f93e673a00254e362fda297b2ba8ff8b993837d1/n1/research/cliff40_20261126/15/b08_running_domain/README.md)
+> · [Refinement and evidence application](B08_refinement_1_2.md).
+> The earlier map-1.1 review and original scope audit below are preserved
+> historical evidence; their dated numerical snapshots are not the
+> current assessment or reviews of this new subdivision.
+
+> Historical map-1.0.0 scope audit. The original text below is retained. For the reviewed map-1.1.0 B08 refinement and its 25/26/40.2 accounting baseline, see [B08_refinement_1_1.md](B08_refinement_1_1.md), [the generated assessment](assessment.json), the [distinct scientific scope review](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b488e320a1a0b61d99ebbba9f1a5845a1796a245/n1/research/cliff40_20261126/15/b08_finite_response/signal/reviews/scoring_scope_review.md) and the [independent implementation review](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b488e320a1a0b61d99ebbba9f1a5845a1796a245/n1/research/cliff40_20261126/15/b08_finite_response/reviews/scoring_implementation_review.md). Both new reviews are pinned at `b488e320a1a0b61d99ebbba9f1a5845a1796a245`. The original frozen 25/26/40 assessment remains in [history/map_1_0_0/assessment.json](history/map_1_0_0/assessment.json); old numerical snapshots below remain historical. The retrospective accounting update does not complete original B08 or claim a new mathematical increment.
+
 # Scope and dependency audit of map 1.0.0
 
 **Assessment date: 24 November 2026.** The assessed main commit and the

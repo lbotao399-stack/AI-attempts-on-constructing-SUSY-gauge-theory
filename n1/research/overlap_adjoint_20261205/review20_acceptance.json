@@ -1,0 +1,387 @@
+{
+  "reviewer": "ChatGPT GPT-6 Astra Pro /root/overlap_review20",
+  "authors": [
+    "ChatGPT GPT-6 Astra Pro /root/overlap_sources20",
+    "ChatGPT GPT-6 Astra Pro /root/overlap_uv20",
+    "ChatGPT GPT-6 Astra Pro root"
+  ],
+  "human_operator": "Li Botao (李博滔)",
+  "date": "2026-12-05",
+  "timezone": "Asia/Shanghai",
+  "review_type": "Distinct-agent internal analytic acceptance with independent checker replay; no external referee or Lean certification.",
+  "input_main": "cb21183508cb783bdaf09cd3ba66e7a25328bf19",
+  "route": "adjoint_overlap",
+  "decision": "Accept nine unchanged complete one-point gates B04,B05,B06,C05,C06,C10,E02,E04,E06, with their exact finite/massive scope and explicitly retained defects.",
+  "baseline_score_rational": "11",
+  "new_mathematical_increment_rational": "9",
+  "reviewed_checkpoint_score_rational": "20",
+  "completed_atomic_ids": [
+    "B04",
+    "B05",
+    "B06",
+    "C05",
+    "C06",
+    "C10",
+    "E02",
+    "E04",
+    "E06"
+  ],
+  "pending_candidates_without_credit": [],
+  "unchanged_other_route_totals": {
+    "native_original": "25",
+    "native_corners": "26",
+    "wilson_majorana": "1012/25"
+  },
+  "atomic_review": [
+    {
+      "id": "B04",
+      "title": "Exact fermion insertion map with coincident contact terms",
+      "weight_rational": "1",
+      "status": "complete",
+      "credit_rational": "1",
+      "acceptance": [
+        "Construct a source-faithful insertion map into the B03 temporal representation or its controlled Euclidean source-form analogue, at every fixed fermion degree and parity.",
+        "Prove reflected adjoints, graded ordering, and the complete coincident-time contact rule. Mapping individual fields and multiplying the images is insufficient.",
+        "For a Euclidean implementation, specify the source-form norm, time-word composition and reflected test pairing, with any approximation error controlled in that norm. A Schur identity without this temporal/reflected structure is only preparatory evidence.",
+        "Keep every physical spinor/color and zero-mode-saturated coefficient; no background Pfaffian division is permitted."
+      ],
+      "acceptance_sha256": "9b5ea771e076f70c22788cd40984b6e3021b42cc1a2effc087d081aebf16b563",
+      "dependencies_unchanged": [
+        "B03",
+        "A04",
+        "A06"
+      ],
+      "decision_reason": "Exact normalized Euclidean temporal source representation, full interacting reflection and graded adjoints, invertible whole-word contact chart, explicit norm/product/pairing and every raw saturated coefficient. No positivity or current-contact credit."
+    },
+    {
+      "id": "B05",
+      "title": "Volume-independent local physical source bounds",
+      "weight_rational": "1",
+      "status": "complete",
+      "credit_rational": "1",
+      "acceptance": [
+        "Bound every fixed-degree, bounded-coefficient physical source insertion uniformly in spatial volume on a stated parameter interval, either by the operator norm or by the explicit controlled Euclidean source-form norm of B04.",
+        "Estimate the full normalized source functional, including reflected/time-word products and contacts. A gapped fine covariance bound or an exponential-in-volume normalization loss does not meet the criterion.",
+        "State physical-spacing rescalings separately; this fixed-spacing estimate must not be promoted to an ultraviolet continuum estimate."
+      ],
+      "acceptance_sha256": "0321496f2320818c25524bbbe02341e6c58931bb00d8f6b6f439832c0c63919a",
+      "dependencies_unchanged": [
+        "B04"
+      ],
+      "decision_reason": "Volume-independent complete normalized source/reflected/time-word/contact bound for m>=mu>0, with exact separate physical-spacing factors and no extensive normalization loss."
+    },
+    {
+      "id": "B06",
+      "title": "Consistent quasilocal physical source embeddings between boxes",
+      "weight_rational": "1",
+      "status": "complete",
+      "credit_rational": "1",
+      "acceptance": [
+        "Prove that a fixed local physical insertion has a representation with volume-uniform spatial tails and uniform finite-range approximation in the relevant operator or Euclidean source-form norm.",
+        "Its approximants must depend only on nearby actual gauge links and agree inside sufficiently large boxes, including adjoints, temporal composition and contacts.",
+        "For a controlled Euclidean implementation, state the reflected norm defect separately and prove the approximation remains valid in the normalized source form. A one-background kernel estimate or a scalar determinant estimate is insufficient."
+      ],
+      "acceptance_sha256": "8d94057726932af02c151ed677948d42e7735d12d71451ee945794ffb428de61",
+      "dependencies_unchanged": [
+        "B04",
+        "B05"
+      ],
+      "decision_reason": "Common actual local embeddings and explicit overlap-dressed finite-range approximants, uniform source/contact/reflected errors, fixed thermal seam and separately retained potentially nonvanishing reflected defect."
+    },
+    {
+      "id": "C05",
+      "title": "Construct one exact physical gauge-and-gluino blocking map",
+      "weight_rational": "1",
+      "status": "complete",
+      "credit_rational": "1",
+      "acceptance": [
+        "Disintegrate the actual fine Haar measure along ordered edge products and retain the normalized coarse Majorana Gaussian kernel with its exact physical dilation factors.",
+        "Prove equality of all transported fine source coefficients, including saturated sectors and coarse links outside naive coarse admissibility.",
+        "Keep the original gauge action, heat prescription, and source normalization inside the fine fiber integral."
+      ],
+      "acceptance_sha256": "e358f7d7b35654800a65ee0139fe6c4934ab2c37746e3155af36f92d862fcf51",
+      "dependencies_unchanged": [
+        "A04",
+        "A06",
+        "C01"
+      ],
+      "decision_reason": "Actual ordered-link Haar disintegration with320 free links per factor-three coarse cell, fully normalized PLUS Majorana kernel, exact physical dilation and all-source coefficient equality on the entire coarse image."
+    },
+    {
+      "id": "C06",
+      "title": "Prove exact multiscale composition of physical sources and axial charge",
+      "weight_rational": "1",
+      "status": "complete",
+      "credit_rational": "1",
+      "acceptance": [
+        "Give the fully normalized repeated blocking kernel, including the accumulated source contact covariance and physical scale factors.",
+        "Prove coefficientwise composition for every retained scale and arbitrary original spectator sources, including sectors whose source-free final density vanishes.",
+        "Transport the exact regulated symmetry law through every non-Gaussian coarse integral without discarding higher fermion terms: the native sector axial law, or the explicit axial-breaking law on a Wilson route."
+      ],
+      "acceptance_sha256": "26f56038d49770a81dfd3a559b477679dd964f631196c3b59c2b6f94fd93d46b",
+      "dependencies_unchanged": [
+        "C05",
+        "A09"
+      ],
+      "decision_reason": "Normalized repeated hierarchical kernels, all retained-scale contact covariances and arbitrary spectators, plus exact index/mass/source axial transport through full non-Gaussian densities, including zero vacuum sectors."
+    },
+    {
+      "id": "C10",
+      "title": "Choose and prove an appropriate joint interaction norm",
+      "weight_rational": "1",
+      "status": "complete",
+      "credit_rational": "1",
+      "acceptance": [
+        "Define an explicit norm for gauge-dependent Grassmann densities or interactions, their local source insertions, and all generated even fermion degrees.",
+        "Prove the product, contraction, conditional integration, and physical rescaling estimates the next step uses.",
+        "Make the norm compatible with zero vacuum coefficients, singular physical propagators, and the full coarse gauge image."
+      ],
+      "acceptance_sha256": "00039d512de6bdfe8253ed2fe8954c7b29280db3e65dd321947bb9c25886ce21",
+      "dependencies_unchanged": [
+        "C04",
+        "C05"
+      ],
+      "decision_reason": "Explicit complete gauge-dependent exterior/source norm, product/Gram contraction/conditional Haar-and-fermion integration/physical-rescaling bounds for the actual map, with explicit extensive density cost and no physical inverse."
+    },
+    {
+      "id": "E02",
+      "title": "Derive the exact separated bare-current defect on the joint fluctuating measure",
+      "weight_rational": "1",
+      "status": "complete",
+      "credit_rational": "1",
+      "acceptance": [
+        "Derive the complete smeared two-fermion current divergence identity with its exact gauge-force coefficient on the fluctuating gauge integral.",
+        "Justify the zero-mass limit with source minors, including all kernel strata, and identify which topological sectors contribute.",
+        "Retain the nonzero dynamical defect instead of labeling the bare current conserved."
+      ],
+      "acceptance_sha256": "1943ba85b8ab76b7a3610eb07172a8e61eb1a025b4cdc4665fa4044aafd21b9d",
+      "dependencies_unchanged": [
+        "A04",
+        "A07"
+      ],
+      "decision_reason": "Full smeared actual clover-current divergence with exact fluctuating Wilson-plus-collar force, literal-overlap factor2, correct positive-exponent source contacts inside the gauge average, all dynamic defects and the raw-minor normalized mass-zero limit on all kernel strata."
+    },
+    {
+      "id": "E04",
+      "title": "Differentiate the physical two-source functional through its zero modes and Haar collar",
+      "weight_rational": "1",
+      "status": "complete",
+      "credit_rational": "1",
+      "acceptance": [
+        "Write the first original-link derivative of the unnormalized current-source coefficient as a finite sum of Pfaffian minors, differentiating both test rows and the covariant average.",
+        "Retain the derivative of the gapped scalar weight and all zero-, two-, and four-position minors, including a nonzero derivative of a vanishing two-source coefficient.",
+        "Prove the finite-cutoff source-inclusive Haar integration-by-parts identity with the actual admissibility collar and actual gauge action."
+      ],
+      "acceptance_sha256": "2951c13b0c71b834ff9914f2c0638c6bf9b787628ac4c7c6bd6edeb85fce8a4c",
+      "dependencies_unchanged": [
+        "E02",
+        "A04",
+        "A08"
+      ],
+      "decision_reason": "Exact same-resolution covariant source lift with proved gap m+1/4, retained scalar Pfaffian and physical zero-mode bijection, complete original-link differentiated tests/average/resolvent and all0/2/4 minors, actual192-mode vanishing-coefficient derivative and full supported Haar/collar identity."
+    },
+    {
+      "id": "E06",
+      "title": "Write the full regulated supersymmetry Ward functional for arbitrary physical sources",
+      "weight_rational": "1",
+      "status": "complete",
+      "credit_rational": "1",
+      "acceptance": [
+        "Choose an actual change of the regulated gauge and Majorana variables, or an equivalent exact source identity, representing the full untwisted supersymmetry parameter.",
+        "Derive all action, measure, source, bundle-identification, averaging, and domain terms for an arbitrary finite list of physical insertions.",
+        "State one exact regulator-level defect functional; do not infer it from the algebraic square of a continuum variation evaluated on bosonic probes."
+      ],
+      "acceptance_sha256": "4e3c4ccfece7b4367e7b334f4a18ce5b4eadd541608f962cec42905ba2333d64",
+      "dependencies_unchanged": [
+        "E02",
+        "E04",
+        "A04"
+      ],
+      "decision_reason": "Actual full four-component untwisted gauge/Majorana variation with zero explicit product divergence, exact complete action/source/frame/average/domain variation and all retained mass/kinetic/product/Bianchi/cubic/collar defects; arbitrary finite parity and thermal seam retained."
+    }
+  ],
+  "replay": [
+    {
+      "command": "python n1/research/overlap_adjoint_20261205/sources20_temporal_check.py --output n1/research/overlap_adjoint_20261205/review20_sources_replay.json",
+      "exit_code": 0,
+      "exact_checks": 31,
+      "fixture_scope": "Actual192-coordinate interacting thermal Wilson/action reflection plus all-grade eight-variable contact controls; spectral overlap reflection is analytically proved."
+    },
+    {
+      "command": "python n1/research/overlap_adjoint_20261205/uv20_exact_blocking_check.py --output n1/research/overlap_adjoint_20261205/review20_uv_replay.json",
+      "exit_code": 0,
+      "exact_identities": 4408,
+      "coefficient_slots": 62592,
+      "fixture_scope": "Rectangular complete algebraic controls and noncommuting SU(2)-subgroup fibers; all-volume physical geometry/Haar/norm supplied analytically."
+    },
+    {
+      "command": "python n1/research/overlap_adjoint_20261205/ward20_check.py --output n1/research/overlap_adjoint_20261205/review20_ward_replay.json",
+      "exit_code": 0,
+      "exact_checks": 375,
+      "full_exterior_coefficient_comparisons": 832,
+      "fixture_scope": "Complete donor Clifford/current and odd-derivative signs, all singular/nonsingular finite plus-Schur/minor controls, and actual192-mode thermal coefficient response. All-field Haar/collar/Ward results also reviewed analytically."
+    }
+  ],
+  "source_files_independently_read": [
+    {
+      "repository": "yang-mills-group/OpenAI-chiral-20261115",
+      "commit": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+      "path": "YM/CF/Fock/Rows.lean",
+      "reported_git_blob_sha1": "0849c6a46901448a022f0147a20dfbf04c505a3e",
+      "complete_file_read": true
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-chiral-20261115",
+      "commit": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+      "path": "YM/CF/Fock/Semig.lean",
+      "reported_git_blob_sha1": "9c048a13ab277da6947a511d12b0120a6e067dcd",
+      "complete_file_read": true
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-chiral-20261115",
+      "commit": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+      "path": "YM/CF/Ave/Home.lean",
+      "reported_git_blob_sha1": "51c12a0a705aabb3b9e73190df8287bb62d2ea11",
+      "complete_file_read": true
+    }
+  ],
+  "excluded_claims": [
+    "B02 joint interacting reflection positivity or vanishing reflected defect",
+    "B03 positivity-qualified representation",
+    "B07 common positive thermodynamic hierarchy",
+    "A09 complete external-center/mixed-anomaly theorem or local flattened quarter-turn",
+    "C01 dimension-reducing fine gap",
+    "C11-C18 complete critical normalized induction",
+    "E03 physical renormalized current contact",
+    "continuum untwisted supersymmetry restoration or final construction"
+  ],
+  "files": [
+    {
+      "path": "sources20_temporal_forms.md",
+      "sha256": "eab45726590f377f8005744889ee1043f70eb77ba8ec4e2758c644697d234c5d",
+      "bytes": 26057
+    },
+    {
+      "path": "sources20_temporal_check.py",
+      "sha256": "a7a7b21ad23ce47ece5f81e301c6e9c4e6ba650f9c51adc4213e4fb7c23e8862",
+      "bytes": 17943
+    },
+    {
+      "path": "sources20_temporal_receipt.json",
+      "sha256": "26ca4b030c51fdec863f66c99513709f86d9a7610e0b9fc6a71ae8c4f98e8910",
+      "bytes": 5494
+    },
+    {
+      "path": "review20_sources_replay.json",
+      "sha256": "26ca4b030c51fdec863f66c99513709f86d9a7610e0b9fc6a71ae8c4f98e8910",
+      "bytes": 5494
+    },
+    {
+      "path": "uv20_exact_blocking.md",
+      "sha256": "8556e72c4134d4cf227b5d9821d42398a1a32224ad6fe4cccfac3b8e47028d3f",
+      "bytes": 15763
+    },
+    {
+      "path": "uv20_joint_density_norm.md",
+      "sha256": "538c3fff467285a7975bab36f24417fc08715f330290cfbef399ea3e8ff3e34d",
+      "bytes": 9397
+    },
+    {
+      "path": "uv20_source_pins.json",
+      "sha256": "f7d30aa185a53c8d7d974a1b45b334b418af89fe4cf2ed8bb89dec25b9954e94",
+      "bytes": 5931
+    },
+    {
+      "path": "uv20_exact_blocking_check.py",
+      "sha256": "391d9c9363592fcf7fed335a13acb2459c786c11714d53a3c4d9bf59241be83e",
+      "bytes": 14299
+    },
+    {
+      "path": "uv20_exact_blocking_receipt.json",
+      "sha256": "5a6d051bd5f8f085ba45ab668261c66d5243af2cc2779a60869cc3d4e7694c05",
+      "bytes": 9046
+    },
+    {
+      "path": "review20_uv_replay.json",
+      "sha256": "5a6d051bd5f8f085ba45ab668261c66d5243af2cc2779a60869cc3d4e7694c05",
+      "bytes": 9046
+    },
+    {
+      "path": "review20_primary_source_scope.md",
+      "sha256": "1aca47f6f0a6dd23dcb6a6a751e687b4af993971d946bd6ef0c2001be41c02d5",
+      "bytes": 7598
+    },
+    {
+      "path": "review20_acceptance.md",
+      "sha256": "47f36f1cc768947109ec94a1f61bbd0808a3560e510aa2259b71c4fd1d7433a1",
+      "bytes": 27520
+    },
+    {
+      "path": "ward20_current_and_defect.md",
+      "sha256": "b08aafefc20a6f8c1ea1ee6c772dcb62904510f07191787fb53e680aa799b45e",
+      "bytes": 17934
+    },
+    {
+      "path": "ward20_source_derivative.md",
+      "sha256": "b02f63285117a581b6028fd7d3957ca5a93ae01e0f06a3f10e12b083267a4e2e",
+      "bytes": 14794
+    },
+    {
+      "path": "ward20_check.py",
+      "sha256": "220459982359c786963ddac1b1701385d9f4775181185f592c94a3e82f02778d",
+      "bytes": 13330
+    },
+    {
+      "path": "ward20_receipt.json",
+      "sha256": "6378a871a782be246d1d7ef72896b4d335442e167c9e8ee64bd5d606add7f176",
+      "bytes": 16576
+    },
+    {
+      "path": "review20_ward_replay.json",
+      "sha256": "6378a871a782be246d1d7ef72896b4d335442e167c9e8ee64bd5d606add7f176",
+      "bytes": 16576
+    }
+  ],
+  "signed": "ChatGPT GPT-6 Astra Pro /root/overlap_review20, under Li Botao",
+  "target20_reached": true,
+  "six_gate_checkpoint": {
+    "commit": "8c5e088f6f4712d30eaa44b1aa00a7413f8bbe3a",
+    "reviewed_score_rational": "17",
+    "completed_atomic_ids": [
+      "B04",
+      "B05",
+      "B06",
+      "C05",
+      "C06",
+      "C10"
+    ],
+    "review_md_sha256": "45515487a7f3a6c5d592882a2089ad7d5811af17251f0e891dd30952db7ea856",
+    "review_json_sha256": "cb2e4f08cce94abc75907823297a7a0f939146a9722e99e8f31ddb20c5f82113",
+    "scope": "Frozen corrected six-gate scientific review; the historical source-byte mismatch is disclosed, with zero repair credit. The final combined review adds only the unchanged three Ward conclusions."
+  },
+  "review_resolutions": [
+    "B05 physical-spacing conversion and sampled-source norms expanded explicitly before acceptance.",
+    "Source checker SymPy Boolean-index compatibility issue corrected before independent successful replay; no analytic theorem change.",
+    "Ward overlapping-support contact corrected to retain fluctuating gamma(F(U)) inside the normalized gauge expectation before acceptance.",
+    "Complete derivative/current/collar signs checked in the fixed PLUS Gaussian convention; no Wilson sign substitution.",
+    "Publication audit detected literal CR-to-LF upload mismatch in source Eq19 display label. Corrected the label, independently replayed the unchanged31-check source suite, refreshed all byte bindings, and retained the earlier invalid binding history with zero repair credit."
+  ],
+  "publication_binding_correction": {
+    "superseded_six_gate_commit": "61242d2e5dd580fce85cf9ba88379de67981b388",
+    "superseded_combined_review_commit": "e15e7ad13ed0742d07ce68b7cd1c07cabbcfda36",
+    "original_review_bound_source_sha256": "5ceb247d19e663d2fe98fb81182256a31372d750b9279df207f681a2ca9dc00b",
+    "original_published_source_sha256": "d061e7ac47334551b12dd663995bb458fee3870207fd2f9ef05c701a3d3b4594",
+    "original_published_source_git_blob": "0f3f8326704129557acbbdf4dfdfca92f3e4a5c3",
+    "corrected_source_sha256": "eab45726590f377f8005744889ee1043f70eb77ba8ec4e2758c644697d234c5d",
+    "corrected_source_git_blob": "b556461134bc79ebd40b319440b0d72159e09b34",
+    "cause": "A literal CR in a LaTeX display label became LF during text upload; prior review-bound local bytes differed from actual publication.",
+    "repair": "Replace malformed label by literal LaTeX mathrm{supported at}; rerun unchanged source checker and refresh author/reviewer receipts and file hashes.",
+    "mathematical_statement_changed": false,
+    "extra_score_rational": "0",
+    "independent_source_checks": 31,
+    "independent_replay_exit_code": 0,
+    "superseded_six_review_md_sha256": "765a426b0498cf0a2ab6b06f63020888867390134bc2a66ff04aa5ba0ae078da",
+    "superseded_six_review_json_sha256": "1935737c7ce6024285ae539dfdf092edf1df5520bc6b6cf23044df76c310bb65",
+    "corrected_six_gate_commit": "8c5e088f6f4712d30eaa44b1aa00a7413f8bbe3a"
+  }
+}

@@ -1,0 +1,1182 @@
+{
+  "actual_EOM_addendum_sha256": "323bc3ababdb8e02b406b68399be27686ba7595a440a2953544fa7c2ccd5d9f2",
+  "all_passed": true,
+  "check_names": [
+    "literal_charge_skew",
+    "literal_chir_product",
+    "Clifford_1_1",
+    "Clifford_1_2",
+    "Clifford_1_3",
+    "Clifford_1_4",
+    "Clifford_2_1",
+    "Clifford_2_2",
+    "Clifford_2_3",
+    "Clifford_2_4",
+    "Clifford_3_1",
+    "Clifford_3_2",
+    "Clifford_3_3",
+    "Clifford_3_4",
+    "Clifford_4_1",
+    "Clifford_4_2",
+    "Clifford_4_3",
+    "Clifford_4_4",
+    "charge_1",
+    "axis_reflection_C_1",
+    "axis_reflection_det_1",
+    "axis_reflection_chir_1",
+    "axis_reflection_gamma_1_1",
+    "axis_reflection_gamma_1_2",
+    "axis_reflection_gamma_1_3",
+    "axis_reflection_gamma_1_4",
+    "charge_2",
+    "axis_reflection_C_2",
+    "axis_reflection_det_2",
+    "axis_reflection_chir_2",
+    "axis_reflection_gamma_2_1",
+    "axis_reflection_gamma_2_2",
+    "axis_reflection_gamma_2_3",
+    "axis_reflection_gamma_2_4",
+    "charge_3",
+    "axis_reflection_C_3",
+    "axis_reflection_det_3",
+    "axis_reflection_chir_3",
+    "axis_reflection_gamma_3_1",
+    "axis_reflection_gamma_3_2",
+    "axis_reflection_gamma_3_3",
+    "axis_reflection_gamma_3_4",
+    "charge_4",
+    "axis_reflection_C_4",
+    "axis_reflection_det_4",
+    "axis_reflection_chir_4",
+    "axis_reflection_gamma_4_1",
+    "axis_reflection_gamma_4_2",
+    "axis_reflection_gamma_4_3",
+    "axis_reflection_gamma_4_4",
+    "spatial_transposition_C_1_2",
+    "spatial_transposition_det_1_2",
+    "spatial_transposition_gamma_1_2_1",
+    "spatial_transposition_gamma_1_2_2",
+    "spatial_transposition_gamma_1_2_3",
+    "spatial_transposition_gamma_1_2_4",
+    "spatial_transposition_C_1_3",
+    "spatial_transposition_det_1_3",
+    "spatial_transposition_gamma_1_3_1",
+    "spatial_transposition_gamma_1_3_2",
+    "spatial_transposition_gamma_1_3_3",
+    "spatial_transposition_gamma_1_3_4",
+    "spatial_transposition_C_2_3",
+    "spatial_transposition_det_2_3",
+    "spatial_transposition_gamma_2_3_1",
+    "spatial_transposition_gamma_2_3_2",
+    "spatial_transposition_gamma_2_3_3",
+    "spatial_transposition_gamma_2_3_4",
+    "transpose_()",
+    "transpose_(0,)",
+    "transpose_(1,)",
+    "transpose_(2,)",
+    "transpose_(3,)",
+    "transpose_(0, 1)",
+    "transpose_(0, 2)",
+    "transpose_(0, 3)",
+    "transpose_(1, 2)",
+    "transpose_(1, 3)",
+    "transpose_(2, 3)",
+    "transpose_(0, 1, 2)",
+    "transpose_(0, 1, 3)",
+    "transpose_(0, 2, 3)",
+    "transpose_(1, 2, 3)",
+    "transpose_(0, 1, 2, 3)",
+    "onsite_mass_spurion_sign",
+    "onsite_half_turn_source_parity",
+    "vector_bilinear_axial_1",
+    "outside_vector_axial_1",
+    "vector_bilinear_axial_2",
+    "outside_vector_axial_2",
+    "vector_bilinear_axial_3",
+    "outside_vector_axial_3",
+    "vector_bilinear_axial_4",
+    "outside_vector_axial_4",
+    "two_form_bilinear_axial_1_2",
+    "relevant_plane_axial_1_2",
+    "two_form_bilinear_axial_1_3",
+    "relevant_plane_axial_1_3",
+    "two_form_bilinear_axial_1_4",
+    "relevant_plane_axial_1_4",
+    "two_form_bilinear_axial_2_3",
+    "relevant_plane_axial_2_3",
+    "two_form_bilinear_axial_2_4",
+    "relevant_plane_axial_2_4",
+    "two_form_bilinear_axial_3_4",
+    "relevant_plane_axial_3_4",
+    "singular_four_spin_GW",
+    "singular_four_spin_doubled_congruence",
+    "singular_four_spin_onsite_sum",
+    "singular_four_spin_trace_anomaly",
+    "singular_four_spin_mass_Schur",
+    "rational_eight_spin_GW",
+    "rational_eight_spin_doubled_congruence",
+    "rational_eight_spin_onsite_sum",
+    "rational_eight_spin_trace_anomaly",
+    "rational_eight_spin_mass_Schur",
+    "full_cubic_shape",
+    "vector_Fierz",
+    "two_form_Fierz_1",
+    "two_form_Fierz_2",
+    "two_form_Fierz_3",
+    "two_form_Fierz_4",
+    "full_cubic_rank",
+    "full_cubic_explicit_minor",
+    "complete_cubic_axial_tensor_0",
+    "complete_cubic_axial_tensor_1",
+    "complete_cubic_axial_tensor_2",
+    "complete_cubic_axial_tensor_3",
+    "complete_cubic_axial_tensor_4",
+    "complete_cubic_axial_tensor_5",
+    "complete_cubic_axial_tensor_6",
+    "complete_cubic_axial_tensor_7",
+    "complete_cubic_axial_tensor_8",
+    "complete_cubic_axial_tensor_9",
+    "gluino_Clifford_1_2",
+    "gluino_Clifford_1_3",
+    "gluino_Clifford_1_4",
+    "gluino_Clifford_2_3",
+    "gluino_Clifford_2_4",
+    "gluino_Clifford_3_4",
+    "group_(1, 1, 1)_order",
+    "group_(1, 1, 1)_two_form_character",
+    "group_(1, 1, 1)_derivative_character",
+    "group_(1, 1, 1)_cubic_rank",
+    "group_(1, 1, 1)_relation_orbit_0",
+    "group_(1, 1, 1)_relation_orbit_1",
+    "group_(1, 1, 1)_relation_orbit_2",
+    "group_(1, 1, 1)_relation_orbit_3",
+    "group_(1, 1, 1)_relation_orbit_4",
+    "group_(1, 1, 1)_relation_orbit_5",
+    "group_(1, 1, 1)_relation_orbit_6",
+    "group_(1, 1, 1)_relation_orbit_7",
+    "group_(1, 1, 1)_relation_orbit_8",
+    "group_(1, 1, 1)_relation_orbit_9",
+    "group_(1, 1, 1)_relation_orbit_10",
+    "group_(1, 1, 1)_relation_orbit_11",
+    "group_(1, 1, 1)_relation_orbit_12",
+    "group_(1, 1, 1)_relation_orbit_13",
+    "group_(1, 1, 1)_relation_orbit_14",
+    "group_(1, 1, 1)_relation_orbit_15",
+    "group_(1, 1, 1)_relation_orbit_16",
+    "group_(1, 1, 1)_relation_orbit_17",
+    "group_(1, 1, 1)_relation_orbit_18",
+    "group_(1, 1, 1)_relation_orbit_19",
+    "group_(1, 1, 1)_relation_orbit_20",
+    "group_(1, 1, 1)_relation_orbit_21",
+    "group_(1, 1, 1)_relation_orbit_22",
+    "group_(1, 1, 1)_relation_orbit_23",
+    "group_(1, 1, 1)_relation_orbit_24",
+    "group_(1, 1, 1)_relation_orbit_25",
+    "group_(1, 1, 1)_relation_orbit_26",
+    "group_(1, 1, 1)_relation_orbit_27",
+    "group_(1, 1, 1)_relation_orbit_28",
+    "group_(1, 1, 1)_relation_orbit_29",
+    "group_(1, 1, 1)_relation_orbit_30",
+    "group_(1, 1, 1)_relation_orbit_31",
+    "group_(1, 1, 1)_relation_orbit_32",
+    "group_(1, 1, 1)_relation_orbit_33",
+    "group_(1, 1, 1)_relation_orbit_34",
+    "group_(1, 1, 1)_relation_orbit_35",
+    "group_(1, 1, 1)_relation_orbit_36",
+    "group_(1, 1, 1)_relation_orbit_37",
+    "group_(1, 1, 1)_relation_orbit_38",
+    "group_(1, 1, 1)_relation_orbit_39",
+    "group_(1, 1, 1)_relation_orbit_40",
+    "group_(1, 1, 1)_relation_orbit_41",
+    "group_(1, 1, 1)_relation_orbit_42",
+    "group_(1, 1, 1)_quotient",
+    "group_(1, 1, 2)_order",
+    "group_(1, 1, 2)_two_form_character",
+    "group_(1, 1, 2)_derivative_character",
+    "group_(1, 1, 2)_cubic_rank",
+    "group_(1, 1, 2)_relation_orbit_0",
+    "group_(1, 1, 2)_relation_orbit_1",
+    "group_(1, 1, 2)_relation_orbit_2",
+    "group_(1, 1, 2)_relation_orbit_3",
+    "group_(1, 1, 2)_relation_orbit_4",
+    "group_(1, 1, 2)_relation_orbit_5",
+    "group_(1, 1, 2)_relation_orbit_6",
+    "group_(1, 1, 2)_relation_orbit_7",
+    "group_(1, 1, 2)_relation_orbit_8",
+    "group_(1, 1, 2)_relation_orbit_9",
+    "group_(1, 1, 2)_relation_orbit_10",
+    "group_(1, 1, 2)_relation_orbit_11",
+    "group_(1, 1, 2)_relation_orbit_12",
+    "group_(1, 1, 2)_relation_orbit_13",
+    "group_(1, 1, 2)_relation_orbit_14",
+    "group_(1, 1, 2)_relation_orbit_15",
+    "group_(1, 1, 2)_relation_orbit_16",
+    "group_(1, 1, 2)_relation_orbit_17",
+    "group_(1, 1, 2)_relation_orbit_18",
+    "group_(1, 1, 2)_relation_orbit_19",
+    "group_(1, 1, 2)_relation_orbit_20",
+    "group_(1, 1, 2)_relation_orbit_21",
+    "group_(1, 1, 2)_relation_orbit_22",
+    "group_(1, 1, 2)_relation_orbit_23",
+    "group_(1, 1, 2)_relation_orbit_24",
+    "group_(1, 1, 2)_relation_orbit_25",
+    "group_(1, 1, 2)_relation_orbit_26",
+    "group_(1, 1, 2)_relation_orbit_27",
+    "group_(1, 1, 2)_relation_orbit_28",
+    "group_(1, 1, 2)_relation_orbit_29",
+    "group_(1, 1, 2)_relation_orbit_30",
+    "group_(1, 1, 2)_relation_orbit_31",
+    "group_(1, 1, 2)_relation_orbit_32",
+    "group_(1, 1, 2)_relation_orbit_33",
+    "group_(1, 1, 2)_relation_orbit_34",
+    "group_(1, 1, 2)_relation_orbit_35",
+    "group_(1, 1, 2)_relation_orbit_36",
+    "group_(1, 1, 2)_relation_orbit_37",
+    "group_(1, 1, 2)_relation_orbit_38",
+    "group_(1, 1, 2)_relation_orbit_39",
+    "group_(1, 1, 2)_relation_orbit_40",
+    "group_(1, 1, 2)_relation_orbit_41",
+    "group_(1, 1, 2)_relation_orbit_42",
+    "group_(1, 1, 2)_quotient",
+    "group_(1, 2, 3)_order",
+    "group_(1, 2, 3)_two_form_character",
+    "group_(1, 2, 3)_derivative_character",
+    "group_(1, 2, 3)_cubic_rank",
+    "group_(1, 2, 3)_relation_orbit_0",
+    "group_(1, 2, 3)_relation_orbit_1",
+    "group_(1, 2, 3)_relation_orbit_2",
+    "group_(1, 2, 3)_relation_orbit_3",
+    "group_(1, 2, 3)_relation_orbit_4",
+    "group_(1, 2, 3)_relation_orbit_5",
+    "group_(1, 2, 3)_relation_orbit_6",
+    "group_(1, 2, 3)_relation_orbit_7",
+    "group_(1, 2, 3)_relation_orbit_8",
+    "group_(1, 2, 3)_relation_orbit_9",
+    "group_(1, 2, 3)_relation_orbit_10",
+    "group_(1, 2, 3)_relation_orbit_11",
+    "group_(1, 2, 3)_relation_orbit_12",
+    "group_(1, 2, 3)_relation_orbit_13",
+    "group_(1, 2, 3)_relation_orbit_14",
+    "group_(1, 2, 3)_relation_orbit_15",
+    "group_(1, 2, 3)_relation_orbit_16",
+    "group_(1, 2, 3)_relation_orbit_17",
+    "group_(1, 2, 3)_relation_orbit_18",
+    "group_(1, 2, 3)_relation_orbit_19",
+    "group_(1, 2, 3)_relation_orbit_20",
+    "group_(1, 2, 3)_relation_orbit_21",
+    "group_(1, 2, 3)_relation_orbit_22",
+    "group_(1, 2, 3)_relation_orbit_23",
+    "group_(1, 2, 3)_relation_orbit_24",
+    "group_(1, 2, 3)_relation_orbit_25",
+    "group_(1, 2, 3)_relation_orbit_26",
+    "group_(1, 2, 3)_relation_orbit_27",
+    "group_(1, 2, 3)_relation_orbit_28",
+    "group_(1, 2, 3)_relation_orbit_29",
+    "group_(1, 2, 3)_relation_orbit_30",
+    "group_(1, 2, 3)_relation_orbit_31",
+    "group_(1, 2, 3)_relation_orbit_32",
+    "group_(1, 2, 3)_relation_orbit_33",
+    "group_(1, 2, 3)_relation_orbit_34",
+    "group_(1, 2, 3)_relation_orbit_35",
+    "group_(1, 2, 3)_relation_orbit_36",
+    "group_(1, 2, 3)_relation_orbit_37",
+    "group_(1, 2, 3)_relation_orbit_38",
+    "group_(1, 2, 3)_relation_orbit_39",
+    "group_(1, 2, 3)_relation_orbit_40",
+    "group_(1, 2, 3)_relation_orbit_41",
+    "group_(1, 2, 3)_relation_orbit_42",
+    "group_(1, 2, 3)_quotient"
+  ],
+  "checks": 284,
+  "explicit_rank_five_minor": [
+    [
+      "0",
+      "0",
+      "0",
+      "-2",
+      "1"
+    ],
+    [
+      "1",
+      "1",
+      "-1",
+      "1",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "3"
+    ],
+    [
+      "0",
+      "0",
+      "-2",
+      "0",
+      "-1"
+    ],
+    [
+      "-2",
+      "2",
+      "0",
+      "0",
+      "-1"
+    ]
+  ],
+  "explicit_rank_five_minor_determinant": "48",
+  "full_cubic_tensor_rank": 5,
+  "full_cubic_tensor_shape": [
+    80,
+    10
+  ],
+  "groups": [
+    {
+      "F_lambda_multiplicity": 2,
+      "coordinate_group_order": 96,
+      "cubic_orbits_one_based": [
+        [
+          [
+            "t",
+            1,
+            2
+          ],
+          [
+            "t",
+            1,
+            3
+          ],
+          [
+            "t",
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            "t",
+            1,
+            4
+          ],
+          [
+            "t",
+            2,
+            4
+          ],
+          [
+            "t",
+            3,
+            4
+          ]
+        ],
+        [
+          [
+            "v",
+            1
+          ],
+          [
+            "v",
+            2
+          ],
+          [
+            "v",
+            3
+          ]
+        ],
+        [
+          [
+            "v",
+            4
+          ]
+        ]
+      ],
+      "cubic_rank_after_Fierz": 1,
+      "derivative_channels_both_positions": 12,
+      "derivative_channels_per_position": 6,
+      "derivative_orbits_one_based": [
+        [
+          [
+            "d",
+            1,
+            2,
+            3
+          ],
+          [
+            "d",
+            2,
+            1,
+            3
+          ],
+          [
+            "d",
+            3,
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            "d",
+            1,
+            2,
+            4
+          ],
+          [
+            "d",
+            1,
+            3,
+            4
+          ],
+          [
+            "d",
+            2,
+            1,
+            4
+          ],
+          [
+            "d",
+            2,
+            3,
+            4
+          ],
+          [
+            "d",
+            3,
+            1,
+            4
+          ],
+          [
+            "d",
+            3,
+            2,
+            4
+          ]
+        ],
+        [
+          [
+            "d",
+            4,
+            1,
+            2
+          ],
+          [
+            "d",
+            4,
+            1,
+            3
+          ],
+          [
+            "d",
+            4,
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            "r",
+            1,
+            2
+          ],
+          [
+            "r",
+            1,
+            3
+          ],
+          [
+            "r",
+            2,
+            1
+          ],
+          [
+            "r",
+            2,
+            3
+          ],
+          [
+            "r",
+            3,
+            1
+          ],
+          [
+            "r",
+            3,
+            2
+          ]
+        ],
+        [
+          [
+            "r",
+            1,
+            4
+          ],
+          [
+            "r",
+            2,
+            4
+          ],
+          [
+            "r",
+            3,
+            4
+          ]
+        ],
+        [
+          [
+            "r",
+            4,
+            1
+          ],
+          [
+            "r",
+            4,
+            2
+          ],
+          [
+            "r",
+            4,
+            3
+          ]
+        ]
+      ],
+      "mass_descendant_count": 2,
+      "massless_continuum_jet_quotient_dimension": 2,
+      "pair_orbits_one_based": [
+        [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            4
+          ]
+        ]
+      ],
+      "raw_cubic_orbit_count": 4,
+      "raw_quotient_columns_including_Fierz": 16,
+      "relation_rank_including_Fierz": 14,
+      "spatial_length_equality_pattern": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "F_lambda_multiplicity": 4,
+      "coordinate_group_order": 32,
+      "cubic_orbits_one_based": [
+        [
+          [
+            "t",
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            "t",
+            1,
+            3
+          ],
+          [
+            "t",
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            "t",
+            1,
+            4
+          ],
+          [
+            "t",
+            2,
+            4
+          ]
+        ],
+        [
+          [
+            "t",
+            3,
+            4
+          ]
+        ],
+        [
+          [
+            "v",
+            1
+          ],
+          [
+            "v",
+            2
+          ]
+        ],
+        [
+          [
+            "v",
+            3
+          ]
+        ],
+        [
+          [
+            "v",
+            4
+          ]
+        ]
+      ],
+      "cubic_rank_after_Fierz": 3,
+      "derivative_channels_both_positions": 28,
+      "derivative_channels_per_position": 14,
+      "derivative_orbits_one_based": [
+        [
+          [
+            "d",
+            1,
+            2,
+            3
+          ],
+          [
+            "d",
+            2,
+            1,
+            3
+          ]
+        ],
+        [
+          [
+            "d",
+            1,
+            2,
+            4
+          ],
+          [
+            "d",
+            2,
+            1,
+            4
+          ]
+        ],
+        [
+          [
+            "d",
+            1,
+            3,
+            4
+          ],
+          [
+            "d",
+            2,
+            3,
+            4
+          ]
+        ],
+        [
+          [
+            "d",
+            3,
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            "d",
+            3,
+            1,
+            4
+          ],
+          [
+            "d",
+            3,
+            2,
+            4
+          ]
+        ],
+        [
+          [
+            "d",
+            4,
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            "d",
+            4,
+            1,
+            3
+          ],
+          [
+            "d",
+            4,
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            "r",
+            1,
+            2
+          ],
+          [
+            "r",
+            2,
+            1
+          ]
+        ],
+        [
+          [
+            "r",
+            1,
+            3
+          ],
+          [
+            "r",
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            "r",
+            1,
+            4
+          ],
+          [
+            "r",
+            2,
+            4
+          ]
+        ],
+        [
+          [
+            "r",
+            3,
+            1
+          ],
+          [
+            "r",
+            3,
+            2
+          ]
+        ],
+        [
+          [
+            "r",
+            3,
+            4
+          ]
+        ],
+        [
+          [
+            "r",
+            4,
+            1
+          ],
+          [
+            "r",
+            4,
+            2
+          ]
+        ],
+        [
+          [
+            "r",
+            4,
+            3
+          ]
+        ]
+      ],
+      "mass_descendant_count": 4,
+      "massless_continuum_jet_quotient_dimension": 8,
+      "pair_orbits_one_based": [
+        [
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        [
+          [
+            3,
+            4
+          ]
+        ]
+      ],
+      "raw_cubic_orbit_count": 7,
+      "raw_quotient_columns_including_Fierz": 35,
+      "relation_rank_including_Fierz": 27,
+      "spatial_length_equality_pattern": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "F_lambda_multiplicity": 6,
+      "coordinate_group_order": 16,
+      "cubic_orbits_one_based": [
+        [
+          [
+            "t",
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            "t",
+            1,
+            3
+          ]
+        ],
+        [
+          [
+            "t",
+            1,
+            4
+          ]
+        ],
+        [
+          [
+            "t",
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            "t",
+            2,
+            4
+          ]
+        ],
+        [
+          [
+            "t",
+            3,
+            4
+          ]
+        ],
+        [
+          [
+            "v",
+            1
+          ]
+        ],
+        [
+          [
+            "v",
+            2
+          ]
+        ],
+        [
+          [
+            "v",
+            3
+          ]
+        ],
+        [
+          [
+            "v",
+            4
+          ]
+        ]
+      ],
+      "cubic_rank_after_Fierz": 5,
+      "derivative_channels_both_positions": 48,
+      "derivative_channels_per_position": 24,
+      "derivative_orbits_one_based": [
+        [
+          [
+            "d",
+            1,
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            "d",
+            1,
+            2,
+            4
+          ]
+        ],
+        [
+          [
+            "d",
+            1,
+            3,
+            4
+          ]
+        ],
+        [
+          [
+            "d",
+            2,
+            1,
+            3
+          ]
+        ],
+        [
+          [
+            "d",
+            2,
+            1,
+            4
+          ]
+        ],
+        [
+          [
+            "d",
+            2,
+            3,
+            4
+          ]
+        ],
+        [
+          [
+            "d",
+            3,
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            "d",
+            3,
+            1,
+            4
+          ]
+        ],
+        [
+          [
+            "d",
+            3,
+            2,
+            4
+          ]
+        ],
+        [
+          [
+            "d",
+            4,
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            "d",
+            4,
+            1,
+            3
+          ]
+        ],
+        [
+          [
+            "d",
+            4,
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            "r",
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            "r",
+            1,
+            3
+          ]
+        ],
+        [
+          [
+            "r",
+            1,
+            4
+          ]
+        ],
+        [
+          [
+            "r",
+            2,
+            1
+          ]
+        ],
+        [
+          [
+            "r",
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            "r",
+            2,
+            4
+          ]
+        ],
+        [
+          [
+            "r",
+            3,
+            1
+          ]
+        ],
+        [
+          [
+            "r",
+            3,
+            2
+          ]
+        ],
+        [
+          [
+            "r",
+            3,
+            4
+          ]
+        ],
+        [
+          [
+            "r",
+            4,
+            1
+          ]
+        ],
+        [
+          [
+            "r",
+            4,
+            2
+          ]
+        ],
+        [
+          [
+            "r",
+            4,
+            3
+          ]
+        ]
+      ],
+      "mass_descendant_count": 6,
+      "massless_continuum_jet_quotient_dimension": 16,
+      "pair_orbits_one_based": [
+        [
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            4
+          ]
+        ],
+        [
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            4
+          ]
+        ],
+        [
+          [
+            3,
+            4
+          ]
+        ]
+      ],
+      "raw_cubic_orbit_count": 10,
+      "raw_quotient_columns_including_Fierz": 58,
+      "relation_rank_including_Fierz": 42,
+      "spatial_length_equality_pattern": [
+        1,
+        2,
+        3
+      ]
+    }
+  ],
+  "human_operator": "Li Botao",
+  "literal_gamma_donor": "yang-mills-group/OpenAI-chiral-20261115@986dd35e0c0c930b90b0cd5886fb066ff7126be0:YM/CF/Lattice/Cliff.lean",
+  "reviewed_main": "16b339afb085c1c1a8dfa6ca6f02ec49f55d221f",
+  "reviewer": "ChatGPT GPT-6 Astra Pro /root/current_basis",
+  "scope": "Exact finite Clifford, coordinate-character, orbit, Fierz and formal continuum-jet quotient certificate; no source estimate or anomaly cancellation.",
+  "script_sha256": "5fb79b55d418bb35b843abbd4b92961c87c50aea098579cb4c23ecb6cee7fb0e",
+  "source_hashes": {
+    "e01_rectangular_check.py": "3d59669c4ad8cc26a2965c47f65f651e9e20fa42c06b03ada084fa7e1b4d6942",
+    "e01_rectangular_review.md": "2343881aad5aede8f42241ac4e6efd60570531071de93509623eac72b4e50db6",
+    "e01_symmetry_audit.md": "b93276188d784e7068d47520a4b9ed5302e9b79a34fbb0a72ad105c3fb08bc75",
+    "gauge_weight.md": "a9a6ae89ee618ed675866a1e5916a867cd9c7c1aa22da1280ae411bb007a191b",
+    "onsite_axial_sources.md": "1651163646a9004c0aa3f19a8eb456526a2d076461f925b6b65f055aa04bd6b5",
+    "verify_overlap.py": "1103aa31ae886164280ab30b179e12f8f30d126196d98dcd5ca526adff94966a",
+    "ward20_current_and_defect.md": "b08aafefc20a6f8c1ea1ee6c772dcb62904510f07191787fb53e680aa799b45e"
+  },
+  "starting_main": "6035fea1e48b7fbf4cd5d66beff61fda9101ecba",
+  "task": "Issue305 / adjoint_overlap / E01"
+}

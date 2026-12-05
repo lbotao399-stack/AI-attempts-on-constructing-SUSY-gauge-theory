@@ -1,0 +1,29 @@
+# The conditional anomalous four-volume on the detected terminal fiber
+
+Issue [#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), adjoint overlap C14. Input main `af483e688aa8d02af447e4aa864f995092bcb720`. Li Botao, operator. OpenAI Codex, derivation. Use the [detected seed and physical rows](physical_grid_quartet_volume.md) with intermediate period $32k$, and the [conditional Haar coordinates](physical_grid_haar_transport.md) with prescribed terminal links. Write $g(U)$ for the product of the four singular values of the actual terminal map on the four-dimensional fine kernel. The density $a(U)=\mathcal W_\beta(U)p_{\rm red}(U)$ on the chosen single-chirality four-zero-mode sector is extended by zero elsewhere. For any fixed positive integer $h$, at the seed transverse coordinates $z_*$,
+$$
+ c_h k^{-8h}\le \frac{\int a(U)g(U)^h\prod_Y dg_Y}{\int a(U)\prod_Y dg_Y}\le C_h k^{-8h}.                                  \tag{1}
+$$
+Here $g_Y$ are the free intermediate site frames, with normalized Haar factors. Constants may depend on the fixed smooth seed, $h$ and terminal period. In particular the actual anomalous density $a g$ has positive conditional integral and its conditional expectation of $g$ lies between $c k^{-8}$ and $C k^{-8}$. The same statements hold, with slack, on a nonempty open transverse set at each sufficiently large cutoff (for any fixed finite list of moments).
+
+### Lower bound from a change of probability on frames
+
+Let $Q_b$ and $\Pi_0$ be the seed row map and kernel projection, with least singular value of $Q_b$ on the kernel at least $c_0>0$. Use $\widetilde Q_b$ for the changed upper transports composed with the seed lower paths. Its sum over the intermediate cells carries coefficient $k^{-2}$. Write $a_Y$ for the Hilbert–Schmidt norm of the lower average on the seed kernel in cell $Y$. The lower coisometry gives $\sum_{Y\,{\rm cells}} a_Y^2\le4$. Each upper seed path is a deterministic isometry into its terminal cell. The sum of the unscaled contributions of the fixed-root cells has Hilbert–Schmidt norm at most $2$, by orthogonality between terminal cells.
+
+For a fixed positive real $\lambda$, at every free frame temporarily use the Haar density
+$$
+ 1+3\lambda k^{-2}\operatorname{tr}\operatorname{Ad}(g_Y).
+$$
+The character of the three-dimensional real adjoint representation has Haar mean zero, second moment one and range $[-1,3]$, by irreducibility, character orthogonality and the rotation eigenvalues. The new single-site law is positive for $k^2>3\lambda$. Its mean rotation, also for the inverse frame, is $\lambda k^{-2}I$: centrality makes the mean scalar by irreducibility and the trace gives $3\lambda k^{-2}$. Under the resulting product law the mean of $k^2\widetilde Q_b\Pi_0$ equals $\lambda Q_b\Pi_0$ plus $(1-\lambda k^{-2})$ times the unscaled fixed-root contribution. Thus its restriction to the seed kernel has least singular value at least $\lambda c_0-2$. The centered sum has mean squared Hilbert–Schmidt norm at most $\sum_{Y\,{\rm cells}} a_Y^2\le4$ by independence. Fix $\lambda=(8+2)/c_0$. With probability at least $3/4$ the deviation has Hilbert–Schmidt norm at most $4$. Consequently the fourth singular value of $k^2\widetilde Q_b\Pi_0$ is at least $4$ on that event.
+
+The second Haar moment of the product likelihood on the $(32k)^4-32^4$ free frames is
+$$
+ (1+9\lambda^2k^{-4})^{(32k)^4-32^4}\le \exp(9\cdot32^4\lambda^2).
+$$
+Cauchy–Schwarz gives the event original Haar probability at least $(3/4)^2\exp(-9\cdot32^4\lambda^2)>0$, uniformly in $k$. By equation (3) of the [seed calculation](physical_grid_quartet_volume.md), the Hilbert–Schmidt difference between $k^2\widetilde Q_b\Pi_0$ and $k^2Q_b(U')\Pi'_0$ is bounded by $Ck^2(k^{-5/2}+k^{-5})$, eventually less than one. Here $U'$ is the link field at the chosen frame and $\Pi'_0$ its kernel projection. The fourth singular value of the latter map on this event is at least $3$. Hence $g(U')\ge3^4 k^{-8}$ on a set of frame Haar probability bounded below independently of $k$.
+
+### Upper moments and original normalization
+
+Under ordinary frame Haar, the centered free-root contributions to $k^2\widetilde Q_b\Pi_0$ are independent matrices of Hilbert–Schmidt norms $a_Y$. Expand the $4h$th power of the norm of their sum as a product of $2h$ real Hilbert–Schmidt inner products, taking the real part in the complex Hilbert space. A term with a singleton frame label has zero expectation. For each pattern of repeated labels with multiplicities $m\ge2$, the sum of the absolute expectation bounds is at most the product over these multiplicities of $\sum_{Y\,{\rm cells}}a_Y^m$. This product is at most $(\sum_{Y\,{\rm cells}}a_Y^2)^{2h}\le 4^{2h}$, and the number of patterns depends only on $h$. Including the fixed-root part and the uniform projection error therefore gives $\mathbb E\|k^2 Q_b(U')\Pi'_0\|_{\rm HS}^{4h}\le C_h$. The product of four singular values is bounded by the square of one quarter of their squared sum. This yields the claimed upper Haar moment. The event above yields the lower Haar moment.
+
+At $z_*$ the uniform two-sided bound on $a(U')/a(U)$ from [the transport proof](physical_grid_haar_transport.md) transfers both bounds to (1). Taking the ratio of (1) for $h=2$ and $h=1$ gives the anomalous expectation. For each fixed cutoff both frame integrands are bounded, are continuous at the seed transverse coordinates for almost every frame, and have positive integrals there. The same dominated convergence argument as in the transport proof gives an open transverse neighborhood, with terminal links fixed, on which (1) holds with factors $1/2$ and $2$ in its constants. Its transverse Haar mass and its contribution in units of the unrestricted vacuum partition function have no cutoff-uniform lower bound supplied by this calculation.

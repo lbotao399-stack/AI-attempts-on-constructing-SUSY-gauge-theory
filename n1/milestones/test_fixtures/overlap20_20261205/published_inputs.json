@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "task_issue": 311,
+  "input_main": "cb21183508cb783bdaf09cd3ba66e7a25328bf19",
+  "baseline": {
+    "ledger_blob": "678f1814ed73c84f22cbef4eb3eb9ef825e56fb0",
+    "builder_args": {
+      "baseline_review_commit": "d712caa70bd46cc6ddf427afa395af3f0edb82f0",
+      "mass_proof_commit": "292c6fc89a707bb38a19bf7f69b0deb72c1dbdf9",
+      "implementation_review_commit": "3c83df59a3b7a40b92f8895980ce5a9465f3eb2d",
+      "assessed_main": "4beeaaf737f96da10d1a6c67f8d8e3aeb238318a",
+      "assessed_main_tree": "4d12b18d596b70f69347e5be2b76088189456dfb",
+      "research_pr": 308,
+      "availability": "assessed_main"
+    },
+    "product_blobs": {
+      "README.md": "3773a66751466ee03246770a0aff816d6f2ba173",
+      "catalog.md": "e7e7231577481ad295e51be894325d1498f3a4b7",
+      "assessment.json": "57570300fbbafef34468e09615d5281322e27b22",
+      "obstructions.md": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab"
+    }
+  },
+  "updates": [
+    {
+      "commit": "8c5e088f6f4712d30eaa44b1aa00a7413f8bbe3a",
+      "atomic_ids": [
+        "B04",
+        "B05",
+        "B06",
+        "C05",
+        "C06",
+        "C10"
+      ],
+      "increment": 6
+    },
+    {
+      "commit": "82887f74aa304e60a705b9174eaff14353f9bd0f",
+      "atomic_ids": [
+        "E02",
+        "E04",
+        "E06"
+      ],
+      "increment": 3
+    }
+  ],
+  "source_pins": [
+    {
+      "commit": "8c5e088f6f4712d30eaa44b1aa00a7413f8bbe3a",
+      "path": "n1/research/overlap_adjoint_20261205/sources20_temporal_forms.md",
+      "blob_sha": "b556461134bc79ebd40b319440b0d72159e09b34",
+      "local_path": "n1/research/overlap_adjoint_20261205/sources20_temporal_forms.md",
+      "kind": "proof_note"
+    },
+    {
+      "commit": "8c5e088f6f4712d30eaa44b1aa00a7413f8bbe3a",
+      "path": "n1/research/overlap_adjoint_20261205/uv20_exact_blocking.md",
+      "blob_sha": "f1c9be16f985bef85869c7c86f04981537aa3ca4",
+      "local_path": "n1/research/overlap_adjoint_20261205/uv20_exact_blocking.md",
+      "kind": "proof_note"
+    },
+    {
+      "commit": "8c5e088f6f4712d30eaa44b1aa00a7413f8bbe3a",
+      "path": "n1/research/overlap_adjoint_20261205/uv20_joint_density_norm.md",
+      "blob_sha": "b9f03cca635ca0720361e9cf3c80dad138fcb118",
+      "local_path": "n1/research/overlap_adjoint_20261205/uv20_joint_density_norm.md",
+      "kind": "proof_note"
+    },
+    {
+      "commit": "8c5e088f6f4712d30eaa44b1aa00a7413f8bbe3a",
+      "path": "n1/research/overlap_adjoint_20261205/review20_acceptance.md",
+      "blob_sha": "66671e9a3a4ce414eebb1fcb6f04597ac01c109b",
+      "local_path": "n1/milestones/test_fixtures/overlap20_20261205/checkpoint_review20_acceptance.md",
+      "kind": "scope_review"
+    },
+    {
+      "commit": "8c5e088f6f4712d30eaa44b1aa00a7413f8bbe3a",
+      "path": "n1/research/overlap_adjoint_20261205/review20_acceptance.json",
+      "blob_sha": "573465b514b43ae26f92095c50041e8d3fe170e9",
+      "local_path": "n1/milestones/test_fixtures/overlap20_20261205/checkpoint_review20_acceptance.json",
+      "kind": "scope_review"
+    },
+    {
+      "commit": "82887f74aa304e60a705b9174eaff14353f9bd0f",
+      "path": "n1/research/overlap_adjoint_20261205/ward20_current_and_defect.md",
+      "blob_sha": "b329e53892664337843c780a5750c964309e57af",
+      "local_path": "n1/research/overlap_adjoint_20261205/ward20_current_and_defect.md",
+      "kind": "proof_note"
+    },
+    {
+      "commit": "82887f74aa304e60a705b9174eaff14353f9bd0f",
+      "path": "n1/research/overlap_adjoint_20261205/ward20_source_derivative.md",
+      "blob_sha": "679b85d82b69381807e91050193f18bd5e9d04bb",
+      "local_path": "n1/research/overlap_adjoint_20261205/ward20_source_derivative.md",
+      "kind": "proof_note"
+    },
+    {
+      "commit": "82887f74aa304e60a705b9174eaff14353f9bd0f",
+      "path": "n1/research/overlap_adjoint_20261205/review20_acceptance.md",
+      "blob_sha": "504caad0e33c95ae4aa2b6cf44d56e88c97be008",
+      "local_path": "n1/research/overlap_adjoint_20261205/review20_acceptance.md",
+      "kind": "scope_review"
+    },
+    {
+      "commit": "82887f74aa304e60a705b9174eaff14353f9bd0f",
+      "path": "n1/research/overlap_adjoint_20261205/review20_acceptance.json",
+      "blob_sha": "88c2a3ea42b1dfb7cf83ba670a660768837e58f3",
+      "local_path": "n1/research/overlap_adjoint_20261205/review20_acceptance.json",
+      "kind": "scope_review"
+    }
+  ],
+  "verification": "All source commit/path/blob pairs were fetched through the GitHub connector from the already published immutable commits. This fixture does not assert a future merge SHA or main availability. The candidate caller must provide its observed assessed-main commit/tree and explicit evidence availability."
+}

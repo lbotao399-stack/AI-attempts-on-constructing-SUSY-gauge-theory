@@ -1,0 +1,167 @@
+{
+  "reviewer": "ChatGPT GPT-6 Astra Pro /root/overlap_review20",
+  "implementation_author": "ChatGPT GPT-6 Astra Pro /root/overlap_sources20",
+  "integration_author": "ChatGPT GPT-6 Astra Pro root",
+  "human_operator": "Li Botao (李博滔)",
+  "date": "2026-12-05",
+  "timezone": "Asia/Shanghai",
+  "task_issue": 311,
+  "scientific_issue": 305,
+  "research_pull_request": 310,
+  "review_type": "Distinct internal implementation review, exact independent regression replay and independently reproduced merged-research candidate; no new mathematical credit from this review.",
+  "decision": "Accept the bounded exact overlap11+6+3=20 updater and the specified canonical candidate after the observed research merge.",
+  "input_main": "cb21183508cb783bdaf09cd3ba66e7a25328bf19",
+  "input_ledger_git_blob": "678f1814ed73c84f22cbef4eb3eb9ef825e56fb0",
+  "new_mathematical_updates": [
+    {
+      "commit": "8c5e088f6f4712d30eaa44b1aa00a7413f8bbe3a",
+      "atoms": [
+        "B04",
+        "B05",
+        "B06",
+        "C05",
+        "C06",
+        "C10"
+      ],
+      "increment_rational": "6"
+    },
+    {
+      "commit": "82887f74aa304e60a705b9174eaff14353f9bd0f",
+      "atoms": [
+        "E02",
+        "E04",
+        "E06"
+      ],
+      "increment_rational": "3"
+    }
+  ],
+  "new_accounting_only_increment_rational": "0",
+  "preserved": {
+    "milestone_count": 75,
+    "atomic_gate_count": 86,
+    "point_budget": 100,
+    "literal_acceptance_dependencies_weights_and_refinements": true,
+    "all_old_native_wilson_route_records": true,
+    "old_evidence_and_assessment_history": true,
+    "original_revision_and_C08_credit": true,
+    "old_main_only_availability_labels": true,
+    "canonical_manager_and_original_builder_bytes": true
+  },
+  "independent_test_replay": {
+    "command": "python n1/milestones/test_overlap_route_scoring.py",
+    "exit_code": 0,
+    "passed_tests": 32,
+    "elapsed_seconds": "3.631",
+    "original_baseline_tests": 22,
+    "additional_increment_tests": 10,
+    "fixture_disclosure": "In-memory availability fixtures do not assert a publication on historical main. Synthetic mutations earn no scientific points."
+  },
+  "observed_research_merge": {
+    "commit": "beb10b7a1afeb099cbf613cef5b964d003d16038",
+    "tree": "1bfdd1a92d1164167744dc01308629867e5b6377",
+    "parents": [
+      "cb21183508cb783bdaf09cd3ba66e7a25328bf19",
+      "17706a7a8f1e61fe89d49fd138e512719c7b3f37"
+    ],
+    "independently_read_from_GitHub": true
+  },
+  "accepted_candidate": {
+    "ledger_git_blob": "a32d7659de7c3e58b67314751b510d40df8141e0",
+    "assessment_git_blob": "de1d1f3e5c8728d680db0a736aa79b79e6ccd240",
+    "exactly_matches_independent_build": true,
+    "all_canonical_products_byte_exact": true,
+    "canonical_validation_errors": [],
+    "live_input_ledger_unchanged_during_review": true,
+    "availability": "assessed_main",
+    "overlap_score_rational": "20",
+    "overlap_main_only_score_rational": "20",
+    "overlap_category_scores": [
+      9,
+      4,
+      4,
+      0,
+      3,
+      0
+    ],
+    "overlap_complete_atoms": 19,
+    "other_route_scores_rational": {
+      "native_original": "25",
+      "native_corners": "26",
+      "wilson_majorana": "1012/25"
+    }
+  },
+  "publication_binding_repair": {
+    "original_attempts": [
+      "61242d2e5dd580fce85cf9ba88379de67981b388",
+      "e15e7ad13ed0742d07ce68b7cd1c07cabbcfda36"
+    ],
+    "reason": "Literal CR in a source display label became LF during text upload; strict local/review/published byte matching rejected the initial inputs.",
+    "resolution": "Proper literal LaTeX label; unchanged31-check source suite independently replayed; author/reviewer hashes refreshed; corrected six-then-nine reviews published and independently read back.",
+    "extra_credit_rational": "0",
+    "old_attempts_are_score_updates": false
+  },
+  "coordinator_scope": "Code-level helper preservation and exact-assessment-copy logic reviewed; future score publication and coordinator execution/readback are separate operations, not invented here.",
+  "files": [
+    {
+      "path": "n1/milestones/apply_overlap_proof_update.py",
+      "sha256": "4e9d3ca835bdd15e6c56ed87f9c9c488d128a40ba3ad0b821bff26de50cdd1a6",
+      "git_blob": "ba3da2060a66820076c9e384619ffb533b1f23c2",
+      "bytes": 19534
+    },
+    {
+      "path": "n1/milestones/test_overlap_route_scoring.py",
+      "sha256": "61d105249b1cbddd4264626d43559e65e786b626e34566d12b70ab984495d0f4",
+      "git_blob": "74bddf45aa1766b0982696be75a80c94f73c60c8",
+      "bytes": 38678
+    },
+    {
+      "path": "n1/milestones/test_fixtures/overlap20_20261205/published_inputs.json",
+      "sha256": "1202e53d48143aa113e06ecf94e59743d6103cc4e36e428673eb7f2d0e8b6533",
+      "git_blob": "9b74c1b9f104ba1c1b146e6db5aef7aae2fc7a66",
+      "bytes": 4769
+    },
+    {
+      "path": "n1/milestones/test_fixtures/overlap20_20261205/checkpoint_review20_acceptance.md",
+      "sha256": "45515487a7f3a6c5d592882a2089ad7d5811af17251f0e891dd30952db7ea856",
+      "git_blob": "66671e9a3a4ce414eebb1fcb6f04597ac01c109b",
+      "bytes": 18238
+    },
+    {
+      "path": "n1/milestones/test_fixtures/overlap20_20261205/checkpoint_review20_acceptance.json",
+      "sha256": "cb2e4f08cce94abc75907823297a7a0f939146a9722e99e8f31ddb20c5f82113",
+      "git_blob": "573465b514b43ae26f92095c50041e8d3fe170e9",
+      "bytes": 14069
+    },
+    {
+      "path": "n1/milestones/manage.py",
+      "sha256": "18a25d909b498e35c92b0268ba9006259c91636ff8733ab4851feb94327fd6b7",
+      "git_blob": "13ccb40140da37646f298ef9b8ead4c9653a43ab",
+      "bytes": 80134
+    },
+    {
+      "path": "n1/milestones/apply_overlap_route_revision.py",
+      "sha256": "abebdf18c4c010c4800150832ad368b49b557c1181731fee04b4b625b5dfe952",
+      "git_blob": "6285636981f4c61cac89c077771190d87edf8ec4",
+      "bytes": 15984
+    },
+    {
+      "path": "n1/milestones/reviews/overlap20_20261205/review20_scoring_implementation.md",
+      "sha256": "5afcbea3cd562ed2e2015a9a2ebb3639e04e0d1765bba55f92d28b2dd5bd9996",
+      "git_blob": "4c118d1075539aec3fb261dd746ef483945f9e73",
+      "bytes": 10865
+    },
+    {
+      "path": "n1/milestones/reviews/overlap20_20261205/review20_publication_pins.json",
+      "sha256": "24bdff5172b0624af5468b778bd03ff61ef4e8ac8a65d0c4cb088e82d8008df6",
+      "git_blob": "ed916644a4ef4c5437356941c9c31f47d6686f24",
+      "bytes": 6802
+    },
+    {
+      "path": "n1/milestones/reviews/overlap20_20261205/review20_merged_candidate.json",
+      "sha256": "51a1bca3297a6344cefab60770a5b5e07e1717b123b97e12ae762700c567ac22",
+      "git_blob": "7ef01525d8d246f13fe1c2b5c751e8c9460cb3af",
+      "bytes": 2659
+    }
+  ],
+  "signed": "ChatGPT GPT-6 Astra Pro /root/overlap_review20, under Li Botao"
+}

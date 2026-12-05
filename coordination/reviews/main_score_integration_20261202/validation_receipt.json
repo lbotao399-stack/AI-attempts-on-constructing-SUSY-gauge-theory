@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "author": "OpenAI ChatGPT, GPT-6 Astra Pro, /root/integration_builder",
+  "human_operator": "Li Botao",
+  "client_date": "2026-12-02",
+  "timezone": "America/Los_Angeles",
+  "working_directory": "repository root",
+  "commands": [
+    {
+      "command": "python3 -I -B n1/milestones/manage.py check",
+      "exit_code": 0,
+      "stdout": "{\"valid\": true, \"milestones\": 75, \"total_points\": 100, \"route_scores\": {\"native_original\": 25, \"native_corners\": 26, \"wilson_majorana\": 40.48}, \"main_only_route_scores\": {\"native_original\": 20, \"native_corners\": 21, \"wilson_majorana\": 0}, \"headline\": 40.48, \"cross_route_coverage\": 40.48, \"atomic_gates\": 86, \"assessment_state\": \"reviewed\"}\n",
+      "stderr": ""
+    },
+    {
+      "command": "python3 -I -B coordination/manage.py check",
+      "exit_code": 0,
+      "stdout": "Coordination check passed: 40 tasks, 24 PR snapshots, pinned assessment intact. No scientific proof certification.\n",
+      "stderr": ""
+    },
+    {
+      "command": "python3 -I -B n1/milestones/test_current_supplier_scoring.py",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "test_all64_leaf_subsets_sum_absolute_weights_without_parent_bonus (__main__.HistoricalSupplierAccounting.test_all64_leaf_subsets_sum_absolute_weights_without_parent_bonus) ... ok\ntest_both_managers_reject_repeat_supplier_and_prior_credit (__main__.HistoricalSupplierAccounting.test_both_managers_reject_repeat_supplier_and_prior_credit) ... ok\ntest_complete_map14_snapshot_and_prior_history_bytes_are_preserved (__main__.HistoricalSupplierAccounting.test_complete_map14_snapshot_and_prior_history_bytes_are_preserved) ... ok\ntest_exact_pending_or_bound_accounting_and_native_routes (__main__.HistoricalSupplierAccounting.test_exact_pending_or_bound_accounting_and_native_routes) ... ok\ntest_map15_supplier_baseline_is_the_exact_published_input (__main__.HistoricalSupplierAccounting.test_map15_supplier_baseline_is_the_exact_published_input) ... ok\ntest_newproof_anchor_and_baseline_credit_are_exact (__main__.HistoricalSupplierAccounting.test_newproof_anchor_and_baseline_credit_are_exact) ... ok\ntest_only_approved_open_weights_native_counts_and_conjunction_change (__main__.HistoricalSupplierAccounting.test_only_approved_open_weights_native_counts_and_conjunction_change) ... ok\ntest_reject_unpublished_application_and_unsupported_score_inputs (__main__.HistoricalSupplierAccounting.test_reject_unpublished_application_and_unsupported_score_inputs) ... ok\ntest_current_and_prior_atoms_cannot_be_awarded_twice_by_either_manager (__main__.LaterProofAccounting.test_current_and_prior_atoms_cannot_be_awarded_twice_by_either_manager) ... ok\ntest_current_later_closure_has_actual_pinned_proof_and_review (__main__.LaterProofAccounting.test_current_later_closure_has_actual_pinned_proof_and_review) ... ok\ntest_current_map_criteria_weights_and_native_routes_are_preserved (__main__.LaterProofAccounting.test_current_map_criteria_weights_and_native_routes_are_preserved) ... ok\ntest_current_score_is_frozen_baseline_plus_all_later_proof_increments (__main__.LaterProofAccounting.test_current_score_is_frozen_baseline_plus_all_later_proof_increments) ... ok\ntest_current_status_changes_are_exactly_the_declared_later_proofs (__main__.LaterProofAccounting.test_current_status_changes_are_exactly_the_declared_later_proofs) ... ok\ntest_later_proof_commit_replay_and_wrong_awards_are_rejected (__main__.LaterProofAccounting.test_later_proof_commit_replay_and_wrong_awards_are_rejected) ... ok\n\n----------------------------------------------------------------------\nRan 14 tests in 1.111s\n\nOK\n"
+    },
+    {
+      "command": "python3 -I -B coordination/test_manage.py",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "..................\n----------------------------------------------------------------------\nRan 18 tests in 0.026s\n\nOK\n"
+    },
+    {
+      "command": "python3 -I -B coordination/test_fractional_assessment.py",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "test_copied_blob_and_decoded_object_mismatch_rejected (__main__.CopiedFractionalAssessment.test_copied_blob_and_decoded_object_mismatch_rejected) ... ok\ntest_exact_decimal_scores_and_retrospective_note (__main__.CopiedFractionalAssessment.test_exact_decimal_scores_and_retrospective_note) ... ok\ntest_float_boolean_and_nonterminating_scores_rejected (__main__.CopiedFractionalAssessment.test_float_boolean_and_nonterminating_scores_rejected) ... ok\ntest_mismatched_rational_and_atomic_metadata_rejected (__main__.CopiedFractionalAssessment.test_mismatched_rational_and_atomic_metadata_rejected) ... ok\ntest_original_pinned_render_is_byte_identical (__main__.CopiedFractionalAssessment.test_original_pinned_render_is_byte_identical) ... ok\ntest_read_inputs_keeps_decimal_as_fraction (__main__.CopiedFractionalAssessment.test_read_inputs_keeps_decimal_as_fraction) ... ok\ntest_successive_map_distinguishes_original_previous_and_new_credit (__main__.CopiedFractionalAssessment.test_successive_map_distinguishes_original_previous_and_new_credit) ... ok\ntest_successive_metadata_missing_or_inconsistent_is_rejected (__main__.CopiedFractionalAssessment.test_successive_metadata_missing_or_inconsistent_is_rejected) ... ok\n\n----------------------------------------------------------------------\nRan 8 tests in 0.018s\n\nOK\n"
+    },
+    {
+      "command": "python3 -I -B coordination/test_priority_fractional_integration.py",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "....\n----------------------------------------------------------------------\nRan 4 tests in 0.015s\n\nOK\n"
+    }
+  ],
+  "tests": {
+    "current_supplier": 14,
+    "coordination": 18,
+    "fractional": 8,
+    "priority_fractional": 4,
+    "total": 44
+  },
+  "initial_inherited_failure": {
+    "command": "python3 -I -B coordination/test_fractional_assessment.py",
+    "cwd": "score-snapshot at 62730ff0206b84aa915a358827b7b88c0dc86755",
+    "exit_code": 1,
+    "stderr_sha256": "75c4ef3363f7836dba16e26b314332ffa66ead79e2a85cc175ddbd1e49aab1ef",
+    "failure": "test_successive_map_distinguishes_original_previous_and_new_credit expects obsolete renderer captions",
+    "last_lines": [
+      "",
+      "----------------------------------------------------------------------",
+      "Ran 8 tests in 0.022s",
+      "",
+      "FAILED (failures=1)"
+    ]
+  },
+  "repair": "Exactly two stale expected caption strings in test_fractional_assessment.py are synchronized to the reviewed manager captions. Every exact number and all test logic remain. Baseline PR262 reproduces the same failure before the integration.",
+  "limits": "Finite metadata consistency and historical arithmetic tests do not certify analytic physical proofs."
+}

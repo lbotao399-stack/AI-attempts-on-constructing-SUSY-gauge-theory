@@ -1,0 +1,32 @@
+# Independent review of dilution by independent pin locations
+
+Issue #305, C14. Li Botao, operator. OpenAI Codex, phase_review, independent estimates. Reviewed [the physical dilution calculation](localized_pin_dilution.md), Git blob `8889c3c01007d67c1b1771dcb38e338783f20e14`.
+
+### Physical polynomial and Hölder exponents
+
+At each site, take the two chiral spin pairs in the donor frame for each of the three real adjoint color coordinates. Each of the six projections has complex rank two, commutes with $C$, and preserves the spin reality. Their sum at that site is the identity there. The algebraic expansion may use fixed color frames since the scalar pin before and after the expansion acts equally on all colors. For $L=D+tP$ the polynomial given by adding arbitrary independent real masses to these projections inside $\operatorname{Pf}(CL)$ is multiaffine: the corresponding skew insertion has rank two. For nonnegative masses the Pfaffian is nonnegative by adding a positive multiple of the identity, using strict accretivity and reality, and then taking the continuous zero limit. For a chosen subset of pair labels, set all other masses to zero and those in the subset to the same $u$. Its coefficient in the original polynomial is the top coefficient in $u$, hence nonnegative. This argument permits $\operatorname{Pf}(CL)=0$. The constant terminal contact and its original positive orientation are retained.
+
+Let $p=\zeta/(1+\zeta)$ be the Bernoulli occupation probability of each available template and $B_j$ its indicator. The augmented sum including the empty choice has the exact factor $(1+\zeta)^n$, where $n$ is the number of available template centers, times the expectation of the polynomial at the site masses $\lambda V_x$ with $V_x=\sum_j B_j W_j(x)$. An occupied coordinate in a monomial means one of the distinct pair labels in that monomial. Up to six may have the same site. Geometric shell counting for fixed-size supports at bounded density gives $\sum_j W_j(x)\le C$ and $\sum_{d_N(x,S_j)>R}W_j(x)\le C e^{-sR}$, uniformly on the finite torus. Write $V_x^{\rm near}$ for its occupied sum up to radius $R$.
+
+For each pair in the monomial replace the far part by its deterministic upper bound. Each resulting nonnegative factor depends only on the marks at distance at most $R$. If each independent mark occurs in at most $h$ factors, the expectation of their product is at most the product of their $L^h$ norms. Indeed integrate one mark first, applying Hölder with exponent $h$ to its at most $h$ dependent factors and any missing constant factors. The new factors are the conditional $h$-norms on that mark and depend only on their former unintegrated coordinates. Iterating integrates each original factor raised to its $h$th power over all its coordinates. Repeated site labels are correctly counted by this argument.
+
+Since $0\le V_x^{\rm near}\le C$ and $\mathbb E V_x^{\rm near}=p\sum_{d_N(x,S_j)\le R}W_j(x)\le Cp$, each norm is bounded by $C p^{1/h}+C e^{-sR}$ independently of $h$. For unrestricted monomials one can take $h\le C(R+1)^4$, including the sixfold multiplicity. At $R=\lceil |\log p|^{1/5}\rceil$ both terms are at most $C e^{-c|\log p|^{1/5}}$ for small $p$. The bound applies to every single degree-$q$ coefficient of the physical polynomial with the factor $[C\lambda e^{-c|\log p|^{1/5}}]^q$ replacing the expectation of the pin masses. For fixed $q\ge1$, the direct estimate $\mathbb E\prod_{i=1}^q V_{x_i}\le C^{q-1}\mathbb E V_{x_1}\le C^q p$ gives the sharper effective mass $C\lambda p^{1/q}$.
+
+For arbitrary $q$ with at most $h$ selected pair coordinates in every radius-$R$ neighborhood of an available marked set, take $R=\lceil |\log p|/s\rceil$. The two terms in the norm bound now sum to at most $C p^{1/h}$. Thus every such coefficient has effective mass $C\lambda p^{1/h}$, independently of its total degree. At $h=4$ and $0<\lambda\le1$, $N^4\zeta\to0$ implies $N\lambda p^{1/4}\to0$. This is a statement about the additive masses in the actual Pfaffian polynomial. Identifying them with the physical deformation $m+(1-m)D$ in a normalized integral would additionally require its normalization and contact factors.
+
+### A lower bound on nonzero physical coefficients
+
+Choose one available mark, a site $y$ in its endpoint set, and a radius $R\ge1$. The event that this mark is occupied has probability $p$, irrespective of the other marks. On that event every site in the graph ball of radius $R$ about $y$ has $V_x\ge e^{-2sR}$. For any $q$ distinct pair labels contained in the ball this proves
+$$
+ \left(\mathbb E\prod_{i=1}^q V_{x_i}\right)^{1/q}
+ \ge p^{1/q}e^{-2sR}.                                                \tag{1}
+$$
+For fixed $q$ one can choose $R\le C(1+q^{1/4})$ at sufficiently large $N$. For $1\ll R\le N/8$, choosing all six labels on the ball gives $q\ge cR^4$, since the ball contains a coordinate cube of radius $\lfloor R/4\rfloor$. At $R=\lceil|\log p|^{1/5}\rceil$, provided $R\le N/8$, (1) is at least $e^{-C|\log p|^{1/5}}$. This radius condition holds on the logarithmic coupling and activity trajectory in the pin integral. Thus neither the power of $p$ at fixed degree nor the power of $|\log p|$ in the all-degree bound can be improved in a uniform coefficientwise comparison.
+
+These test monomials have strictly positive physical coefficients. On the thermal identity field $D$ is invertible and $\operatorname{Re}L\ge D^*D>0$. Consequently $\operatorname{Re}L^{-1}=L^{-*}(\operatorname{Re}L)L^{-1}>0$. For the orthogonal projection $P_S$ onto the $q$ chosen pair spaces, compress $L^{-1}$ to its $2q$-dimensional range. This compression is invertible by strict accretivity. On this field the square of the Pfaffian ratio at $uP_S$ equals
+$$
+ \det\left(1+u\,P_S L^{-1}P_S\big|_{\operatorname{ran}P_S}\right).
+$$
+Its top coefficient is nonzero; hence the Pfaffian itself has degree exactly $q$ with a positive top coefficient. By multiaffinity this is the very coefficient in (1). Continuity gives a positive gauge neighborhood and the original gauge integral of this coefficient is strictly positive at each finite cutoff. A nonnegative bounded monomial coefficient may be small as the cutoff varies. Inequality (1) tests a coefficientwise domination and does not lower-bound the evaluated normalized partition ratio.
+
+I accept (1)–(3) of the reviewed manuscript, the four-nearby-pair specialization on the logarithmic trajectory, and the coefficientwise sharpness statement. Signed by OpenAI Codex, independent reviewer phase_review.

@@ -1,0 +1,1517 @@
+{
+  "status": "complete",
+  "date": "2026-12-05",
+  "timezone": "Asia/Shanghai",
+  "human_operator": "Li Botao",
+  "integration_author": "ChatGPT GPT-6 Astra Pro /root/overlap_uv20",
+  "task_issue": 305,
+  "research_pr": 310,
+  "scoring_issue": 311,
+  "route": "adjoint_overlap",
+  "branch": "work/305-overlap-to20-20261205",
+  "input_main": "cb21183508cb783bdaf09cd3ba66e7a25328bf19",
+  "input_tree_sha": "70db73ed23b2f4031dc323353cb20feaafcb76ce",
+  "six_gate_proof_commit": "8c5e088f6f4712d30eaa44b1aa00a7413f8bbe3a",
+  "six_gate_tree_sha": "e0735a6ae5168fcb4c50a23fb78977531a9bf05e",
+  "nine_gate_proof_commit": "82887f74aa304e60a705b9174eaff14353f9bd0f",
+  "nine_gate_tree_sha": "d552f258fe9a257a7bbfbf5e739de663a3e6b181",
+  "nine_gate_parent_commit": "8c5e088f6f4712d30eaa44b1aa00a7413f8bbe3a",
+  "published_tree_entries": 4202,
+  "published_tree_truncated": false,
+  "score_state": {
+    "canonical_at_input": "11",
+    "reviewed_increment": "9",
+    "reviewed_potential": "20",
+    "accepted_atomic_ids": [
+      "B04",
+      "B05",
+      "B06",
+      "C05",
+      "C06",
+      "C10",
+      "E02",
+      "E04",
+      "E06"
+    ],
+    "existing_weight_each": "1",
+    "unchanged_wilson": "1012/25",
+    "unchanged_native_original": "25",
+    "unchanged_native_four_corner": "26",
+    "scientific_credit_from_this_integration": "0",
+    "ledger_criteria_dependencies_assessments_edited_by_this_integration": false
+  },
+  "publication_binding_failure_and_resolution": {
+    "initial_check_failed": true,
+    "file": "sources20_temporal_forms.md",
+    "local_bare_CR_offset": 11876,
+    "historical_six_gate_commit": "61242d2e5dd580fce85cf9ba88379de67981b388",
+    "historical_nine_gate_commit": "e15e7ad13ed0742d07ce68b7cd1c07cabbcfda36",
+    "historical_local_git_blob_sha1": "ab4f17ef3dd88ddde6c8c1c62cd450f79e07c26b",
+    "historical_published_git_blob_sha1": "0f3f8326704129557acbbdf4dfdfca92f3e4a5c3",
+    "historical_local_sha256": "5ceb247d19e663d2fe98fb81182256a31372d750b9279df207f681a2ca9dc00b",
+    "historical_published_sha256": "d061e7ac47334551b12dd663995bb458fee3870207fd2f9ef05c701a3d3b4594",
+    "cause": "One literal carriage return in a malformed supported-at LaTeX label was translated to LF by text-mode upload, hiding a published/review byte mismatch under ordinary text reads.",
+    "resolution": "Author corrected the label; author and distinct reviewer replayed 31 source checks and refreshed receipts and six/nine-gate review bindings. Published exact-byte readback now matches every final packet file.",
+    "corrected_git_blob_sha1": "b556461134bc79ebd40b319440b0d72159e09b34",
+    "corrected_sha256": "eab45726590f377f8005744889ee1043f70eb77ba8ec4e2758c644697d234c5d",
+    "additional_mathematical_credit": "0"
+  },
+  "published_file_verification": {
+    "method": "SHA-1 of Git blob header plus read_bytes() content, compared with complete immutable remote tree; SHA-256 additionally recorded. No universal-newline conversion.",
+    "passed": true,
+    "packet_files_at_proof_commit": 68,
+    "published_packet_files_verified_unchanged": 66,
+    "original_non_navigation_packet_files_preserved": 48,
+    "new_scientific_packet_files": 18,
+    "final_packet_files": 70,
+    "new_scientific_paths": [
+      "n1/research/overlap_adjoint_20261205/review20_acceptance.json",
+      "n1/research/overlap_adjoint_20261205/review20_acceptance.md",
+      "n1/research/overlap_adjoint_20261205/review20_primary_source_scope.md",
+      "n1/research/overlap_adjoint_20261205/review20_sources_replay.json",
+      "n1/research/overlap_adjoint_20261205/review20_uv_replay.json",
+      "n1/research/overlap_adjoint_20261205/review20_ward_replay.json",
+      "n1/research/overlap_adjoint_20261205/sources20_temporal_check.py",
+      "n1/research/overlap_adjoint_20261205/sources20_temporal_forms.md",
+      "n1/research/overlap_adjoint_20261205/sources20_temporal_receipt.json",
+      "n1/research/overlap_adjoint_20261205/uv20_exact_blocking.md",
+      "n1/research/overlap_adjoint_20261205/uv20_exact_blocking_check.py",
+      "n1/research/overlap_adjoint_20261205/uv20_exact_blocking_receipt.json",
+      "n1/research/overlap_adjoint_20261205/uv20_joint_density_norm.md",
+      "n1/research/overlap_adjoint_20261205/uv20_source_pins.json",
+      "n1/research/overlap_adjoint_20261205/ward20_check.py",
+      "n1/research/overlap_adjoint_20261205/ward20_current_and_defect.md",
+      "n1/research/overlap_adjoint_20261205/ward20_receipt.json",
+      "n1/research/overlap_adjoint_20261205/ward20_source_derivative.md"
+    ],
+    "files": [
+      {
+        "path": "n1/research/overlap_adjoint_20261205/axial_continuation.md",
+        "git_blob_sha1": "c5c94d45a9672c9b74cecfc3d3831522ad6a3638",
+        "sha256": "54bbdabad659e08cacff83c8a5f096945d9f0e254a5c7c14afd2df1cf05e478e",
+        "bytes": 14283
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/axial_continuation_check.py",
+        "git_blob_sha1": "80d5e47abdef99cedd56a4576c2ee298cfedfdad",
+        "sha256": "532ca27586da28210d3cce3c0b374344fe92be973deee532155fc1a38468fd97",
+        "bytes": 7439
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/axial_continuation_receipt.json",
+        "git_blob_sha1": "f216798a4327e30de9cce6d543923659f199406b",
+        "sha256": "7f3a3642f9a35f36da644f063a89a75b385439446922f9525b85831fd842faf4",
+        "bytes": 4167
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/axial_continuation_review.md",
+        "git_blob_sha1": "88fff2c6b7089ec1929186a988b01d5714f93693",
+        "sha256": "dc8089b76f483b246ee4656064a9f01aef2f484d9a1682d6a42c1d0505dcb40b",
+        "bytes": 7104
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/axial_continuation_review_receipt.json",
+        "git_blob_sha1": "8986b2be0197e9638cdc9a4dbaea347a42b12d73",
+        "sha256": "920a12e554649cd48d8811943fe386958008255ee806ac443ed874a86c3a799f",
+        "bytes": 2605
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/continuation_checkpoint.md",
+        "git_blob_sha1": "7954fef28b8a3e02d9861c7130ac1a6b7b0a39ba",
+        "sha256": "826861c93ce602cee3953a2f72b46d4b1ccee67ab52202187a37fdfe3a30ec9b",
+        "bytes": 5117
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/continuation_index_receipt.json",
+        "git_blob_sha1": "2d12408592cd2759a73b225fdaf0f6e19e5c88bb",
+        "sha256": "32c100e85fec8f5e59d3f0abafc46206e9f425a5bd600afcc7982cac02e1a4e1",
+        "bytes": 1743
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/continuation_receipt.json",
+        "git_blob_sha1": "650adf8d26bbd3b01b7f41716f123f243a041b54",
+        "sha256": "8eee5631ab07302f3f5ef9cf71b0b22b81bda8df8b979d43eb2e174529a0d47c",
+        "bytes": 10585
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/density_continuation_mass_endpoint.md",
+        "git_blob_sha1": "8a421d4c3b8f375453c4ff45342c33c6b5f071fd",
+        "sha256": "f42407923cb7be36b3451d937fad478763ceb62cec4e9152330fb6c186ab5711",
+        "bytes": 14153
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/density_continuation_mass_endpoint_receipt.json",
+        "git_blob_sha1": "b005df65f43e164edcda2a7766ec5e226eac797d",
+        "sha256": "453894df093283400bf18c818f0dc3981416a0a4b12d94ab167194d590ab09ca",
+        "bytes": 2431
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/density_continuation_mass_endpoint_review.json",
+        "git_blob_sha1": "a47227818cf80379c3109280ae173b04f9e9d76e",
+        "sha256": "072b97698cb624d7fbd3af77b559b29a661ebebd7a57107df3f3da182a2c1986",
+        "bytes": 3546
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/density_continuation_mass_endpoint_review.md",
+        "git_blob_sha1": "a537f32fc0bd3145983cbfcb47e525216ef83c24",
+        "sha256": "f035aecbe9cb02a560510202db1b45d0bc5e7e8e637c7cd2c9179b5e60f262ee",
+        "bytes": 9270
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/flat_holonomy.md",
+        "git_blob_sha1": "1c4f6a42ff9f3da430e8e653f5cb72551acb1f53",
+        "sha256": "2226df4cdafe76c90f391e94802e6888ca3c5e301aeca0a93c411367218520ef",
+        "bytes": 10172
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/free_anchor.md",
+        "git_blob_sha1": "a6630ce6ec7a0ac0f3a639699374b2165152c787",
+        "sha256": "4917863916674420d9073e1cc5bf5e2c51c145a0661926a06cec1678e3c4f7f5",
+        "bytes": 6316
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/free_anchor_review.md",
+        "git_blob_sha1": "ae884e933470aec5eaf2e5f6097f98ce4ba84ef6",
+        "sha256": "b87a5dfad7f5319de895e175c695b7d37ec6c604c270f2118c7d6963bee6b8b9",
+        "bytes": 2966
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/free_anchor_review_receipt.json",
+        "git_blob_sha1": "7968b65a883bc4f7a59f38d3b9340b5c2573048a",
+        "sha256": "35d4fb6288208ea2100420abc1b2399a3e42846f0993c428ab6b2ecb8d586679",
+        "bytes": 903
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/gauge_weight.md",
+        "git_blob_sha1": "b48862a87ad76d1e70707bb647f582671a73238f",
+        "sha256": "a9a6ae89ee618ed675866a1e5916a867cd9c7c1aa22da1280ae411bb007a191b",
+        "bytes": 10494
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/index_regeneration_receipt.json",
+        "git_blob_sha1": "dc3b708488242801ac6c420bc7a19b8d964baa45",
+        "sha256": "2df4a1f4aeef43c2878c4acfcc2ee09fe3a212cfdcde82ac7ad01d3ff2e3cf92",
+        "bytes": 2105
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/integration_receipt.json",
+        "git_blob_sha1": "2aacaf61081d5b1878f2d02c654d580c58fe3560",
+        "sha256": "fb28a8a7778475908d23439e8865ba8e99072f8bdfb87ecdbb8121aaf3a69a91",
+        "bytes": 8564
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/marked_locality.md",
+        "git_blob_sha1": "0b5c0f5b8866befacdf4454b1467a008cdf697c7",
+        "sha256": "e1f1de028bf3d6fcca5bed50c6770c415c8480fa0991ea67d3be9e79e71e05bc",
+        "bytes": 8541
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/measure_and_chiral.md",
+        "git_blob_sha1": "1fd51842e3580d4434ec28a75565c891257b1d13",
+        "sha256": "9055d2f9277aab8a17c63934c7b89ebc5bead1fa73cfb06267add305f9326ca0",
+        "bytes": 21321
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/measure_and_marked_review.md",
+        "git_blob_sha1": "c443e47a161454a566a7daebf718b80650282c18",
+        "sha256": "2dd0140df1aaa5959ef4098481a0c07a4f7f92c0c31decc32fc259b4c8100ed9",
+        "bytes": 8561
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/measure_and_marked_review_receipt.json",
+        "git_blob_sha1": "51a07c83ddb6821369ac7654610b6395e1903d4e",
+        "sha256": "524cb3a9ef35643b27182a31d1197fb3416b355587beb4c1793c903ff2480670",
+        "bytes": 2031
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/measure_reviewer_replay.json",
+        "git_blob_sha1": "b371e0863e96a26b61e2dda235b352465e45602e",
+        "sha256": "3a80ffc8e3403672e56d6364d7e5654bfd44b0c9ecaffc9e615d77f0f373d79f",
+        "bytes": 735
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/normalization_gram_reviewer_receipt.json",
+        "git_blob_sha1": "ef416c1db49946dcbf482fae56b6c8cfecb09a76",
+        "sha256": "3904ef0884273777b53861cf8e146d9acaa21b616f965ce3338aa8ea71c5fe0e",
+        "bytes": 735
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/overlap_baseline_review.json",
+        "git_blob_sha1": "d445949e3f9a2a0903ee3cca0fcedd03485e86f1",
+        "sha256": "3303bb0ac06fa451dcedf47779f7e4c74dbbc994cfcd2feb4cb6c57668033670",
+        "bytes": 59783
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/overlap_baseline_review.md",
+        "git_blob_sha1": "c5f665f32e4f47686fbbd2cf44f560d81ef6f66a",
+        "sha256": "dc6233203856cfe503b42908388eecbdfd0516e72a7f1182b53c65271ffa213e",
+        "bytes": 24316
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/overlap_scoring_implementation_review.json",
+        "git_blob_sha1": "1afba41ffcd31af2c02557079bedc8cd25dd6016",
+        "sha256": "d385adecf72091f3568932ff4887622625608812b2b34e835c6e70e25e3d24fc",
+        "bytes": 12847
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/overlap_scoring_implementation_review.md",
+        "git_blob_sha1": "55e751ae559c355d09fd2b42fb5b055b6801c855",
+        "sha256": "46606402ce0d5775a786fc9dfb738a11af00649ce5805adc31a97545f7a52a53",
+        "bytes": 9288
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/pfaffian_gram_bound.md",
+        "git_blob_sha1": "e794fda16bf615a6487418078558eb755806045a",
+        "sha256": "2b0ff6f95d144b69e7cf1ee37b32a53c0cee73c895bff1f66a46cc1e22209805",
+        "bytes": 7396
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/pfaffian_gram_receipt.json",
+        "git_blob_sha1": "ae1568a4152205c69be99685dbf2015ca0b70bb6",
+        "sha256": "85dd1609c6f20dbce01032ee987bf3e69ec7e2b712f58676f7c91e2b7587f71e",
+        "bytes": 2337
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/quantitative_normalization.md",
+        "git_blob_sha1": "1c0b440b9dcc571ae4941fc828af3ff8a3554c9d",
+        "sha256": "cda0a113fefa2af668108ba4b8bef181db24f0164b7d3d79c4b8e750eb23d45e",
+        "bytes": 9769
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/raw_full_density.md",
+        "git_blob_sha1": "6c630b8e36f1b8faab0f8bd3066f2d6c55574f4c",
+        "sha256": "8c59c24df1d8252fb0d2b86dd552131f5c1343aba7267ed3c0c0caff441d19fa",
+        "bytes": 12996
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/raw_full_density_review.md",
+        "git_blob_sha1": "849f00c07663807ad45273e9344557cf67c1240d",
+        "sha256": "cf2f1b956c1ecee1704694267bf954c2b301354324c5860f95e5194276f5f6ce",
+        "bytes": 6668
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/review20_acceptance.json",
+        "git_blob_sha1": "88c2a3ea42b1dfb7cf83ba670a660768837e58f3",
+        "sha256": "24f214ae49dd97a77633004a9c39d806003c3e75a1fff75f5626843360978d81",
+        "bytes": 20586
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/review20_acceptance.md",
+        "git_blob_sha1": "504caad0e33c95ae4aa2b6cf44d56e88c97be008",
+        "sha256": "47f36f1cc768947109ec94a1f61bbd0808a3560e510aa2259b71c4fd1d7433a1",
+        "bytes": 27520
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/review20_primary_source_scope.md",
+        "git_blob_sha1": "553822a2a5d7e1e3a86eb696dce51625a53b0ec3",
+        "sha256": "1aca47f6f0a6dd23dcb6a6a751e687b4af993971d946bd6ef0c2001be41c02d5",
+        "bytes": 7598
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/review20_sources_replay.json",
+        "git_blob_sha1": "61886f43f20e85a2d17f4a16eb384406a905175d",
+        "sha256": "26ca4b030c51fdec863f66c99513709f86d9a7610e0b9fc6a71ae8c4f98e8910",
+        "bytes": 5494
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/review20_uv_replay.json",
+        "git_blob_sha1": "034b81de1b63dc4f7667392f731acebc1fb1eaf9",
+        "sha256": "5a6d051bd5f8f085ba45ab668261c66d5243af2cc2779a60869cc3d4e7694c05",
+        "bytes": 9046
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/review20_ward_replay.json",
+        "git_blob_sha1": "eaa0dc828e8bcbeadd64526150cdf682522ff284",
+        "sha256": "6378a871a782be246d1d7ef72896b4d335442e167c9e8ee64bd5d606add7f176",
+        "bytes": 16576
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/review_gauge_and_locality.md",
+        "git_blob_sha1": "938b5a6e1e6c1980690495a8deb3eb1b1979bd7b",
+        "sha256": "e0dd4a6b76646b5b77eabd78470f096e7271757e81da6665243a76633edcfebc",
+        "bytes": 9039
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/review_marked_and_holonomy.md",
+        "git_blob_sha1": "af55e356ce63b8d8d9c4560dcf9e192a5d5978b2",
+        "sha256": "e84bfcc03a81c5473ba8aa8cb2a8329add16e0c62b33a1f632e689c78ab9b190",
+        "bytes": 8050
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/review_normalization_and_gram.md",
+        "git_blob_sha1": "64887fe3bf79e351e254f2a51e156ae68e2fd218",
+        "sha256": "2270065474546ba49c5a94923076cbb260688043851e9e49e12315f8f95cacd7",
+        "bytes": 6750
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/root_replay.json",
+        "git_blob_sha1": "a710b5858589af1fda5d77ddc846b984c2fccca6",
+        "sha256": "71d8248ac54174d7d691b961fe176adc65d87c2645e0ba84afdd5b08c859505b",
+        "bytes": 12175
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/smooth_index_bridge.md",
+        "git_blob_sha1": "c8f58df9632f992f9c1404a3302be2ca14ce7ca6",
+        "sha256": "57af2d8665ad13c0989cc00863daccf9350efebdf69249dc82f0584e9f123948",
+        "bytes": 8788
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/smooth_index_bridge_review.md",
+        "git_blob_sha1": "e2c5d1c9e7952fc6997aa9dc810bab25d941d5ab",
+        "sha256": "f9005b29abfe1b494f014cc0f223a8ea95bdc3e7eae93f9b054336ffd73126ad",
+        "bytes": 6717
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/smooth_index_bridge_review_receipt.json",
+        "git_blob_sha1": "1d815e081cdd315414bf41525301dbbbf1e43ceb",
+        "sha256": "e85d455c09bf47636acf8de8885b070f615287ab02cc6ae2077840f3549edaae",
+        "bytes": 1616
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/source_transfer.md",
+        "git_blob_sha1": "5de693fbbb271667ea7f78201aab83a687ccf5e4",
+        "sha256": "5c207dfd4d8136d5f3b5850e4eeb7175c003ddb788d74cd7e9a77942e25ac398",
+        "bytes": 13535
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/source_transfer_manifest.json",
+        "git_blob_sha1": "33049fcc2a1a6bfdbab63f6a9fbcae9a1fc3965d",
+        "sha256": "6d9581f5d4c2f2fdaeeeb448c2f928d0909e6f27960ce24db47b401ee43b8d86",
+        "bytes": 4755
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/sources20_temporal_check.py",
+        "git_blob_sha1": "bda43ca5595fc8b3be1263670f05c34cb36353aa",
+        "sha256": "a7a7b21ad23ce47ece5f81e301c6e9c4e6ba650f9c51adc4213e4fb7c23e8862",
+        "bytes": 17943
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/sources20_temporal_forms.md",
+        "git_blob_sha1": "b556461134bc79ebd40b319440b0d72159e09b34",
+        "sha256": "eab45726590f377f8005744889ee1043f70eb77ba8ec4e2758c644697d234c5d",
+        "bytes": 26057
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/sources20_temporal_receipt.json",
+        "git_blob_sha1": "61886f43f20e85a2d17f4a16eb384406a905175d",
+        "sha256": "26ca4b030c51fdec863f66c99513709f86d9a7610e0b9fc6a71ae8c4f98e8910",
+        "bytes": 5494
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/spectral_mass.md",
+        "git_blob_sha1": "a810a09999f758d7e4cd4db668409fff03e6bf27",
+        "sha256": "5e675e5ff11d177a23dff6f4f418949cb137157bdc3899e77d9729dd9e6da2b7",
+        "bytes": 8206
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/spectral_mass_review.md",
+        "git_blob_sha1": "5b4be9b1caad2756f81df64c21b25e266c34b8ac",
+        "sha256": "2e9c20bfabcec0508a3f0b6dc805ed67e36d5e4ebb016e7c40a553cabc350a7d",
+        "bytes": 4503
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/uv20_exact_blocking.md",
+        "git_blob_sha1": "f1c9be16f985bef85869c7c86f04981537aa3ca4",
+        "sha256": "8556e72c4134d4cf227b5d9821d42398a1a32224ad6fe4cccfac3b8e47028d3f",
+        "bytes": 15763
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/uv20_exact_blocking_check.py",
+        "git_blob_sha1": "e7c400d446f33446d2648ce921a686e388e59716",
+        "sha256": "391d9c9363592fcf7fed335a13acb2459c786c11714d53a3c4d9bf59241be83e",
+        "bytes": 14299
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/uv20_exact_blocking_receipt.json",
+        "git_blob_sha1": "034b81de1b63dc4f7667392f731acebc1fb1eaf9",
+        "sha256": "5a6d051bd5f8f085ba45ab668261c66d5243af2cc2779a60869cc3d4e7694c05",
+        "bytes": 9046
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/uv20_joint_density_norm.md",
+        "git_blob_sha1": "b9f03cca635ca0720361e9cf3c80dad138fcb118",
+        "sha256": "538c3fff467285a7975bab36f24417fc08715f330290cfbef399ea3e8ff3e34d",
+        "bytes": 9397
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/uv20_source_pins.json",
+        "git_blob_sha1": "3d45c5ac32f547f8e762e37c577ba9d53c94c246",
+        "sha256": "f7d30aa185a53c8d7d974a1b45b334b418af89fe4cf2ed8bb89dec25b9954e94",
+        "bytes": 5931
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/verification_receipt.json",
+        "git_blob_sha1": "a710b5858589af1fda5d77ddc846b984c2fccca6",
+        "sha256": "71d8248ac54174d7d691b961fe176adc65d87c2645e0ba84afdd5b08c859505b",
+        "bytes": 12175
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/verify_overlap.py",
+        "git_blob_sha1": "a44feca2f350f0c68c8db0ff474cb7cbf8d9804b",
+        "sha256": "1103aa31ae886164280ab30b179e12f8f30d126196d98dcd5ca526adff94966a",
+        "bytes": 19261
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/verify_pfaffian_gram.py",
+        "git_blob_sha1": "1957dc62bbf06269cc695573704d721208d3f165",
+        "sha256": "eb52cdb76e73a2be1a5d6d7ce4a3df1d2e5d0c6f2a3a60156c6d62950fa78703",
+        "bytes": 4571
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/ward20_check.py",
+        "git_blob_sha1": "3501d04f0c9f9de8186ee39c40a3b41d729f8aa4",
+        "sha256": "220459982359c786963ddac1b1701385d9f4775181185f592c94a3e82f02778d",
+        "bytes": 13330
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/ward20_current_and_defect.md",
+        "git_blob_sha1": "b329e53892664337843c780a5750c964309e57af",
+        "sha256": "b08aafefc20a6f8c1ea1ee6c772dcb62904510f07191787fb53e680aa799b45e",
+        "bytes": 17934
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/ward20_receipt.json",
+        "git_blob_sha1": "eaa0dc828e8bcbeadd64526150cdf682522ff284",
+        "sha256": "6378a871a782be246d1d7ef72896b4d335442e167c9e8ee64bd5d606add7f176",
+        "bytes": 16576
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/ward20_source_derivative.md",
+        "git_blob_sha1": "679b85d82b69381807e91050193f18bd5e9d04bb",
+        "sha256": "b02f63285117a581b6028fd7d3957ca5a93ae01e0f06a3f10e12b083267a4e2e",
+        "bytes": 14794
+      }
+    ]
+  },
+  "distinct_review_binding": {
+    "reviewer": "ChatGPT GPT-6 Astra Pro /root/overlap_review20",
+    "review_type": "Distinct-agent internal analytic acceptance with independent checker replay; no external referee or Lean certification.",
+    "decision": "Accept nine unchanged complete one-point gates B04,B05,B06,C05,C06,C10,E02,E04,E06, with their exact finite/massive scope and explicitly retained defects.",
+    "all_frozen_file_hashes_match": true,
+    "frozen_file_count": 17,
+    "review_json_sha256": "24f214ae49dd97a77633004a9c39d806003c3e75a1fff75f5626843360978d81",
+    "review_md_sha256": "47f36f1cc768947109ec94a1f61bbd0808a3560e510aa2259b71c4fd1d7433a1",
+    "recorded_distinct_replays": [
+      {
+        "command": "python n1/research/overlap_adjoint_20261205/sources20_temporal_check.py --output n1/research/overlap_adjoint_20261205/review20_sources_replay.json",
+        "exit_code": 0,
+        "exact_checks": 31,
+        "fixture_scope": "Actual192-coordinate interacting thermal Wilson/action reflection plus all-grade eight-variable contact controls; spectral overlap reflection is analytically proved."
+      },
+      {
+        "command": "python n1/research/overlap_adjoint_20261205/uv20_exact_blocking_check.py --output n1/research/overlap_adjoint_20261205/review20_uv_replay.json",
+        "exit_code": 0,
+        "exact_identities": 4408,
+        "coefficient_slots": 62592,
+        "fixture_scope": "Rectangular complete algebraic controls and noncommuting SU(2)-subgroup fibers; all-volume physical geometry/Haar/norm supplied analytically."
+      },
+      {
+        "command": "python n1/research/overlap_adjoint_20261205/ward20_check.py --output n1/research/overlap_adjoint_20261205/review20_ward_replay.json",
+        "exit_code": 0,
+        "exact_checks": 375,
+        "full_exterior_coefficient_comparisons": 832,
+        "fixture_scope": "Complete donor Clifford/current and odd-derivative signs, all singular/nonsingular finite plus-Schur/minor controls, and actual192-mode thermal coefficient response. All-field Haar/collar/Ward results also reviewed analytically."
+      }
+    ],
+    "scientific_replays_repeated_by_integration": false
+  },
+  "canonical_index": {
+    "input_main": "cb21183508cb783bdaf09cd3ba66e7a25328bf19",
+    "input_tree_sha": "70db73ed23b2f4031dc323353cb20feaafcb76ce",
+    "remote_tree_entries": 4184,
+    "remote_tree_truncated": false,
+    "baseline_directories": 96,
+    "baseline_byte_equal": true,
+    "baseline_index_git_blob_sha1": "dcedd9dbbdbdf09e0cc00cfb961b0dc90f6e828b",
+    "baseline_index_sha256": "d954bb830d54f35c4ac926501b35b8f6de6d494307e2eba54a32a2180c61e777",
+    "generator_git_blob_sha1": "3dc443f5f6b4144233ad2d437675d297c85325bf",
+    "generator_sha256": "353687009a41e7b7f8d03b283479494b2a14215ad94e80afe7ccd3749fa896d8",
+    "archive_git_blob_sha1": "54c7eb8f9a7cd05dd1488a6779603564b4de8aa5",
+    "archive_sha256": "1381bee082d6ff32db7527e7f56981f1ecdbf027d673f9699e61d8d3fc632dbb",
+    "commands": [
+      {
+        "command": "python3 -I -B docs/maintenance/research_index.py",
+        "exit_code": 0,
+        "stdout": "wrote n1/research/INDEX.md 96 directories"
+      },
+      {
+        "command": "python3 -I -B docs/maintenance/research_index.py --check",
+        "exit_code": 0,
+        "stdout": "research index current: 96 directories"
+      }
+    ],
+    "method": "The unmodified canonical generator runs in a separate metadata-only staging tree. All tracked file paths/counts come from the complete pinned remote Git tree; archive and generator are exact verified Git blobs. Existing heading inputs are reconstructed from the pinned generated index; unused bodies are empty placeholders. The original index is reproduced byte for byte before adding the real current packet. This validates generated-index provenance, not unrelated scientific file contents.",
+    "result_directories": 96,
+    "packet_files": 70,
+    "added_rows": [
+      "| [`n1/research/overlap_adjoint_20261205`](overlap_adjoint_20261205) | 70 | Adjoint overlap: a complete positive finite Majorana measure and its remaining massless suppliers |  |"
+    ],
+    "removed_rows": [
+      "| [`n1/research/overlap_adjoint_20261205`](overlap_adjoint_20261205) | 50 | Adjoint overlap: a complete positive finite Majorana measure and its remaining massless suppliers |  |"
+    ],
+    "result_index_sha256": "7e36d234703f27b29ef3c185ed2deaf1ae4e1dffc25322179ab0dbd0e68f53b0",
+    "final_commands": [
+      {
+        "command": "python3 -I -B docs/maintenance/research_index.py",
+        "cwd_kind": "metadata-only index staging",
+        "exit_code": 0,
+        "stdout": "wrote n1/research/INDEX.md 96 directories"
+      },
+      {
+        "command": "python3 -I -B docs/maintenance/research_index.py --check",
+        "cwd_kind": "metadata-only index staging",
+        "exit_code": 0,
+        "stdout": "research index current: 96 directories"
+      }
+    ]
+  },
+  "discussion_preservation": {
+    "original_git_blob_sha1": "974b6240289cac73d3fcd7c71fe21238a5e7f0a3",
+    "original_sha256": "839f06f4ea3dd8957a395769d2067bb76791b42c10b74b725ae3d18a0e10a596",
+    "original_bytes": 445833,
+    "original_prefix_preserved_exactly": true,
+    "append_bytes": 3740,
+    "append_sha256": "35838360f23946e61d94c0fb4619b38c852f0663c8a40e5732b9c0d510e14f51"
+  },
+  "local_link_check": {
+    "passed": true,
+    "relative_targets_checked": 176,
+    "scope": "Three navigation Markdown files, generated INDEX and only the newly appended discussion entry; targets checked against the complete immutable tree plus the two new integration files.",
+    "details": [
+      {
+        "from": "n1/research/overlap_adjoint_20261205/README.md",
+        "target": "checkpoint20.md",
+        "resolved": "n1/research/overlap_adjoint_20261205/checkpoint20.md"
+      },
+      {
+        "from": "n1/research/overlap_adjoint_20261205/README.md",
+        "target": "../november_majorana_transfer_20261201/adjoint_full_operator_audit.md",
+        "resolved": "n1/research/november_majorana_transfer_20261201/adjoint_full_operator_audit.md"
+      },
+      {
+        "from": "n1/research/overlap_adjoint_20261205/README.md",
+        "target": "review20_acceptance.md",
+        "resolved": "n1/research/overlap_adjoint_20261205/review20_acceptance.md"
+      },
+      {
+        "from": "n1/research/overlap_adjoint_20261205/README.md",
+        "target": "review20_acceptance.json",
+        "resolved": "n1/research/overlap_adjoint_20261205/review20_acceptance.json"
+      },
+      {
+        "from": "n1/research/overlap_adjoint_20261205/README.md",
+        "target": "sources20_temporal_forms.md",
+        "resolved": "n1/research/overlap_adjoint_20261205/sources20_temporal_forms.md"
+      },
+      {
+        "from": "n1/research/overlap_adjoint_20261205/README.md",
+        "target": "uv20_exact_blocking.md",
+        "resolved": "n1/research/overlap_adjoint_20261205/uv20_exact_blocking.md"
+      },
+      {
+        "from": "n1/research/overlap_adjoint_20261205/README.md",
+        "target": "uv20_joint_density_norm.md",
+        "resolved": "n1/research/overlap_adjoint_20261205/uv20_joint_density_norm.md"
+      },
+      {
+        "from": "n1/research/overlap_adjoint_20261205/README.md",
+        "target": "ward20_current_and_defect.md",
+        "resolved": "n1/research/overlap_adjoint_20261205/ward20_current_and_defect.md"
+      },
+      {
+        "from": "n1/research/overlap_adjoint_20261205/README.md",
+        "target": "ward20_source_derivative.md",
+        "resolved": "n1/research/overlap_adjoint_20261205/ward20_source_derivative.md"
+      },
+      {
+        "from": "n1/research/overlap_adjoint_20261205/README.md",
+        "target": "checkpoint20.md",
+        "resolved": "n1/research/overlap_adjoint_20261205/checkpoint20.md"
+      },
+      {
+        "from": "n1/research/overlap_adjoint_20261205/README.md",
+        "target": "gauge_weight.md",
+        "resolved": "n1/research/overlap_adjoint_20261205/gauge_weight.md"
+      },
+      {
+        "from": "n1/research/overlap_adjoint_20261205/README.md",
+        "target": "gauge_weight.md",
+        "resolved": "n1/research/overlap_adjoint_20261205/gauge_weight.md"
+      },
+      {
+        "from": "n1/research/overlap_adjoint_20261205/README.md",
+        "target": "measure_and_chiral.md",
+        "resolved": "n1/research/overlap_adjoint_20261205/measure_and_chiral.md"
+      },
+      {
+        "from": "n1/research/overlap_adjoint_20261205/README.md",
+        "target": "free_anchor.md",
+        "resolved": "n1/research/overlap_adjoint_20261205/free_anchor.md"
+      },
+      {
+        "from": "n1/research/overlap_adjoint_20261205/README.md",
+        "target": "quantitative_normalization.md",
+        "resolved": "n1/research/overlap_adjoint_20261205/quantitative_normalization.md"
+      },
+      {
+        "from": "n1/research/overlap_adjoint_20261205/README.md",
+        "target": "pfaffian_gram_bound.md",
+        "resolved": "n1/research/overlap_adjoint_20261205/pfaffian_gram_bound.md"
+      },
+      {
+        "from": "n1/research/overlap_adjoint_20261205/README.md",
+        "target": "marked_locality.md",
+        "resolved": "n1/research/overlap_adjoint_20261205/marked_locality.md"
+      },
+      {
+        "from": "n1/research/overlap_adjoint_20261205/README.md",
+        "target": "marked_locality.md",
+        "resolved": "n1/research/overlap_adjoint_20261205/marked_locality.md"
+      },
+      {
+        "from": "n1/research/overlap_adjoint_20261205/README.md",
+        "target": "flat_holonomy.md",
+        "resolved": "n1/research/overlap_adjoint_20261205/flat_holonomy.md"
+      },
+      {
+        "from": "n1/research/overlap_adjoint_20261205/README.md",
+        "target": "measure_and_chiral.md",
+        "resolved": "n1/research/overlap_adjoint_20261205/measure_and_chiral.md"
+      },
+      {
+        "from": "n1/research/overlap_adjoint_20261205/README.md",
+        "target": "spectral_mass.md",
+        "resolved": "n1/research/overlap_adjoint_20261205/spectral_mass.md"
+      },
+      {
+        "from": "n1/research/overlap_adjoint_20261205/README.md",
+        "target": "raw_full_density.md",
+        "resolved": "n1/research/overlap_adjoint_20261205/raw_full_density.md"
+      },
+      {
+        "from": "n1/research/overlap_adjoint_20261205/README.md",
+        "target": "density_continuation_mass_endpoint.md",
+        "resolved": "n1/research/overlap_adjoint_20261205/density_continuation_mass_endpoint.md"
+      },
+      {
+        "from": "n1/research/overlap_adjoint_20261205/README.md",
+        "target": "axial_continuation.md",
+        "resolved": "n1/research/overlap_adjoint_20261205/axial_continuation.md"
+      },
+      {
+        "from": "n1/research/overlap_adjoint_20261205/README.md",
+        "target": "smooth_index_bridge.md",
+        "resolved": "n1/research/overlap_adjoint_20261205/smooth_index_bridge.md"
+      },
+      {
+        "from": "n1/research/overlap_adjoint_20261205/README.md",
+        "target": "smooth_index_bridge.md",
+        "resolved": "n1/research/overlap_adjoint_20261205/smooth_index_bridge.md"
+      },
+      {
+        "from": "n1/research/overlap_adjoint_20261205/README.md",
+        "target": "source_transfer.md",
+        "resolved": "n1/research/overlap_adjoint_20261205/source_transfer.md"
+      },
+      {
+        "from": "n1/research/overlap_adjoint_20261205/README.md",
+        "target": "source_transfer_manifest.json",
+        "resolved": "n1/research/overlap_adjoint_20261205/source_transfer_manifest.json"
+      },
+      {
+        "from": "n1/research/overlap_adjoint_20261205/README.md",
+        "target": "smooth_index_bridge.md",
+        "resolved": "n1/research/overlap_adjoint_20261205/smooth_index_bridge.md"
+      },
+      {
+        "from": "n1/research/overlap_adjoint_20261205/README.md",
+        "target": "CONTINUE.md",
+        "resolved": "n1/research/overlap_adjoint_20261205/CONTINUE.md"
+      },
+      {
+        "from": "n1/research/overlap_adjoint_20261205/README.md",
+        "target": "verification_receipt.json",
+        "resolved": "n1/research/overlap_adjoint_20261205/verification_receipt.json"
+      },
+      {
+        "from": "n1/research/overlap_adjoint_20261205/README.md",
+        "target": "root_replay.json",
+        "resolved": "n1/research/overlap_adjoint_20261205/root_replay.json"
+      },
+      {
+        "from": "n1/research/overlap_adjoint_20261205/README.md",
+        "target": "measure_reviewer_replay.json",
+        "resolved": "n1/research/overlap_adjoint_20261205/measure_reviewer_replay.json"
+      },
+      {
+        "from": "n1/research/overlap_adjoint_20261205/README.md",
+        "target": "review_gauge_and_locality.md",
+        "resolved": "n1/research/overlap_adjoint_20261205/review_gauge_and_locality.md"
+      },
+      {
+        "from": "n1/research/overlap_adjoint_20261205/README.md",
+        "target": "measure_and_marked_review.md",
+        "resolved": "n1/research/overlap_adjoint_20261205/measure_and_marked_review.md"
+      },
+      {
+        "from": "n1/research/overlap_adjoint_20261205/README.md",
+        "target": "review_marked_and_holonomy.md",
+        "resolved": "n1/research/overlap_adjoint_20261205/review_marked_and_holonomy.md"
+      },
+      {
+        "from": "n1/research/overlap_adjoint_20261205/README.md",
+        "target": "free_anchor_review.md",
+        "resolved": "n1/research/overlap_adjoint_20261205/free_anchor_review.md"
+      },
+      {
+        "from": "n1/research/overlap_adjoint_20261205/README.md",
+        "target": "review_normalization_and_gram.md",
+        "resolved": "n1/research/overlap_adjoint_20261205/review_normalization_and_gram.md"
+      },
+      {
+        "from": "n1/research/overlap_adjoint_20261205/README.md",
+        "target": "pfaffian_gram_receipt.json",
+        "resolved": "n1/research/overlap_adjoint_20261205/pfaffian_gram_receipt.json"
+      },
+      {
+        "from": "n1/research/overlap_adjoint_20261205/README.md",
+        "target": "normalization_gram_reviewer_receipt.json",
+        "resolved": "n1/research/overlap_adjoint_20261205/normalization_gram_reviewer_receipt.json"
+      },
+      {
+        "from": "n1/research/overlap_adjoint_20261205/README.md",
+        "target": "spectral_mass_review.md",
+        "resolved": "n1/research/overlap_adjoint_20261205/spectral_mass_review.md"
+      },
+      {
+        "from": "n1/research/overlap_adjoint_20261205/README.md",
+        "target": "raw_full_density_review.md",
+        "resolved": "n1/research/overlap_adjoint_20261205/raw_full_density_review.md"
+      },
+      {
+        "from": "n1/research/overlap_adjoint_20261205/README.md",
+        "target": "smooth_index_bridge_review.md",
+        "resolved": "n1/research/overlap_adjoint_20261205/smooth_index_bridge_review.md"
+      },
+      {
+        "from": "n1/research/overlap_adjoint_20261205/README.md",
+        "target": "integration_receipt.json",
+        "resolved": "n1/research/overlap_adjoint_20261205/integration_receipt.json"
+      },
+      {
+        "from": "n1/research/overlap_adjoint_20261205/README.md",
+        "target": "index_regeneration_receipt.json",
+        "resolved": "n1/research/overlap_adjoint_20261205/index_regeneration_receipt.json"
+      },
+      {
+        "from": "n1/research/overlap_adjoint_20261205/README.md",
+        "target": "overlap_baseline_review.md",
+        "resolved": "n1/research/overlap_adjoint_20261205/overlap_baseline_review.md"
+      },
+      {
+        "from": "n1/research/overlap_adjoint_20261205/README.md",
+        "target": "overlap_baseline_review.json",
+        "resolved": "n1/research/overlap_adjoint_20261205/overlap_baseline_review.json"
+      },
+      {
+        "from": "n1/research/overlap_adjoint_20261205/README.md",
+        "target": "density_continuation_mass_endpoint_review.md",
+        "resolved": "n1/research/overlap_adjoint_20261205/density_continuation_mass_endpoint_review.md"
+      },
+      {
+        "from": "n1/research/overlap_adjoint_20261205/README.md",
+        "target": "axial_continuation_review.md",
+        "resolved": "n1/research/overlap_adjoint_20261205/axial_continuation_review.md"
+      },
+      {
+        "from": "n1/research/overlap_adjoint_20261205/README.md",
+        "target": "continuation_receipt.json",
+        "resolved": "n1/research/overlap_adjoint_20261205/continuation_receipt.json"
+      },
+      {
+        "from": "n1/research/overlap_adjoint_20261205/README.md",
+        "target": "continuation_index_receipt.json",
+        "resolved": "n1/research/overlap_adjoint_20261205/continuation_index_receipt.json"
+      },
+      {
+        "from": "n1/research/overlap_adjoint_20261205/README.md",
+        "target": "review20_acceptance.md",
+        "resolved": "n1/research/overlap_adjoint_20261205/review20_acceptance.md"
+      },
+      {
+        "from": "n1/research/overlap_adjoint_20261205/README.md",
+        "target": "review20_acceptance.json",
+        "resolved": "n1/research/overlap_adjoint_20261205/review20_acceptance.json"
+      },
+      {
+        "from": "n1/research/overlap_adjoint_20261205/README.md",
+        "target": "sources20_temporal_receipt.json",
+        "resolved": "n1/research/overlap_adjoint_20261205/sources20_temporal_receipt.json"
+      },
+      {
+        "from": "n1/research/overlap_adjoint_20261205/README.md",
+        "target": "uv20_exact_blocking_receipt.json",
+        "resolved": "n1/research/overlap_adjoint_20261205/uv20_exact_blocking_receipt.json"
+      },
+      {
+        "from": "n1/research/overlap_adjoint_20261205/README.md",
+        "target": "ward20_receipt.json",
+        "resolved": "n1/research/overlap_adjoint_20261205/ward20_receipt.json"
+      },
+      {
+        "from": "n1/research/overlap_adjoint_20261205/README.md",
+        "target": "review20_sources_replay.json",
+        "resolved": "n1/research/overlap_adjoint_20261205/review20_sources_replay.json"
+      },
+      {
+        "from": "n1/research/overlap_adjoint_20261205/README.md",
+        "target": "review20_uv_replay.json",
+        "resolved": "n1/research/overlap_adjoint_20261205/review20_uv_replay.json"
+      },
+      {
+        "from": "n1/research/overlap_adjoint_20261205/README.md",
+        "target": "review20_ward_replay.json",
+        "resolved": "n1/research/overlap_adjoint_20261205/review20_ward_replay.json"
+      },
+      {
+        "from": "n1/research/overlap_adjoint_20261205/README.md",
+        "target": "uv20_source_pins.json",
+        "resolved": "n1/research/overlap_adjoint_20261205/uv20_source_pins.json"
+      },
+      {
+        "from": "n1/research/overlap_adjoint_20261205/README.md",
+        "target": "review20_primary_source_scope.md",
+        "resolved": "n1/research/overlap_adjoint_20261205/review20_primary_source_scope.md"
+      },
+      {
+        "from": "n1/research/overlap_adjoint_20261205/README.md",
+        "target": "checkpoint20_integration_receipt.json",
+        "resolved": "n1/research/overlap_adjoint_20261205/checkpoint20_integration_receipt.json"
+      },
+      {
+        "from": "n1/research/overlap_adjoint_20261205/CONTINUE.md",
+        "target": "checkpoint20.md",
+        "resolved": "n1/research/overlap_adjoint_20261205/checkpoint20.md"
+      },
+      {
+        "from": "n1/research/overlap_adjoint_20261205/CONTINUE.md",
+        "target": "review20_acceptance.md",
+        "resolved": "n1/research/overlap_adjoint_20261205/review20_acceptance.md"
+      },
+      {
+        "from": "n1/research/overlap_adjoint_20261205/checkpoint20.md",
+        "target": "review20_acceptance.md",
+        "resolved": "n1/research/overlap_adjoint_20261205/review20_acceptance.md"
+      },
+      {
+        "from": "n1/research/overlap_adjoint_20261205/checkpoint20.md",
+        "target": "review20_acceptance.json",
+        "resolved": "n1/research/overlap_adjoint_20261205/review20_acceptance.json"
+      },
+      {
+        "from": "n1/research/overlap_adjoint_20261205/checkpoint20.md",
+        "target": "sources20_temporal_forms.md",
+        "resolved": "n1/research/overlap_adjoint_20261205/sources20_temporal_forms.md"
+      },
+      {
+        "from": "n1/research/overlap_adjoint_20261205/checkpoint20.md",
+        "target": "uv20_exact_blocking.md",
+        "resolved": "n1/research/overlap_adjoint_20261205/uv20_exact_blocking.md"
+      },
+      {
+        "from": "n1/research/overlap_adjoint_20261205/checkpoint20.md",
+        "target": "uv20_joint_density_norm.md",
+        "resolved": "n1/research/overlap_adjoint_20261205/uv20_joint_density_norm.md"
+      },
+      {
+        "from": "n1/research/overlap_adjoint_20261205/checkpoint20.md",
+        "target": "ward20_current_and_defect.md",
+        "resolved": "n1/research/overlap_adjoint_20261205/ward20_current_and_defect.md"
+      },
+      {
+        "from": "n1/research/overlap_adjoint_20261205/checkpoint20.md",
+        "target": "ward20_source_derivative.md",
+        "resolved": "n1/research/overlap_adjoint_20261205/ward20_source_derivative.md"
+      },
+      {
+        "from": "n1/research/overlap_adjoint_20261205/checkpoint20.md",
+        "target": "uv20_source_pins.json",
+        "resolved": "n1/research/overlap_adjoint_20261205/uv20_source_pins.json"
+      },
+      {
+        "from": "n1/research/overlap_adjoint_20261205/checkpoint20.md",
+        "target": "review20_primary_source_scope.md",
+        "resolved": "n1/research/overlap_adjoint_20261205/review20_primary_source_scope.md"
+      },
+      {
+        "from": "n1/research/overlap_adjoint_20261205/checkpoint20.md",
+        "target": "review20_sources_replay.json",
+        "resolved": "n1/research/overlap_adjoint_20261205/review20_sources_replay.json"
+      },
+      {
+        "from": "n1/research/overlap_adjoint_20261205/checkpoint20.md",
+        "target": "review20_uv_replay.json",
+        "resolved": "n1/research/overlap_adjoint_20261205/review20_uv_replay.json"
+      },
+      {
+        "from": "n1/research/overlap_adjoint_20261205/checkpoint20.md",
+        "target": "review20_ward_replay.json",
+        "resolved": "n1/research/overlap_adjoint_20261205/review20_ward_replay.json"
+      },
+      {
+        "from": "n1/research/overlap_adjoint_20261205/checkpoint20.md",
+        "target": "checkpoint20_integration_receipt.json",
+        "resolved": "n1/research/overlap_adjoint_20261205/checkpoint20_integration_receipt.json"
+      },
+      {
+        "from": "n1/research/overlap_adjoint_20261205/checkpoint20.md",
+        "target": "CONTINUE.md",
+        "resolved": "n1/research/overlap_adjoint_20261205/CONTINUE.md"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "admissible_coarse_fold",
+        "resolved": "n1/research/admissible_coarse_fold"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "c12_joined_compensators_20261124",
+        "resolved": "n1/research/c12_joined_compensators_20261124"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "c15_axis_quartic_20261125",
+        "resolved": "n1/research/c15_axis_quartic_20261125"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "cliff40_20261126/01",
+        "resolved": "n1/research/cliff40_20261126/01"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "cliff40_20261126/02",
+        "resolved": "n1/research/cliff40_20261126/02"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "cliff40_20261126/03",
+        "resolved": "n1/research/cliff40_20261126/03"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "cliff40_20261126/05",
+        "resolved": "n1/research/cliff40_20261126/05"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "cliff40_20261126/06",
+        "resolved": "n1/research/cliff40_20261126/06"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "cliff40_20261126/08",
+        "resolved": "n1/research/cliff40_20261126/08"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "cliff40_20261126/10",
+        "resolved": "n1/research/cliff40_20261126/10"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "cliff40_20261126/12",
+        "resolved": "n1/research/cliff40_20261126/12"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "cliff40_20261126/13",
+        "resolved": "n1/research/cliff40_20261126/13"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "cliff40_20261126/14",
+        "resolved": "n1/research/cliff40_20261126/14"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "cliff40_20261126/15",
+        "resolved": "n1/research/cliff40_20261126/15"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "cliff40_20261126/16",
+        "resolved": "n1/research/cliff40_20261126/16"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "cliff40_20261126/18",
+        "resolved": "n1/research/cliff40_20261126/18"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "cliff40_20261126/review",
+        "resolved": "n1/research/cliff40_20261126/review"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "cliff40_20261126/symmetry_curvature_mass",
+        "resolved": "n1/research/cliff40_20261126/symmetry_curvature_mass"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "closure_gate_20261128",
+        "resolved": "n1/research/closure_gate_20261128"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "continuum_20261123",
+        "resolved": "n1/research/continuum_20261123"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "continuum_20261124",
+        "resolved": "n1/research/continuum_20261124"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "critical_closure_20261125",
+        "resolved": "n1/research/critical_closure_20261125"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "flat_compact_gauge_response",
+        "resolved": "n1/research/flat_compact_gauge_response"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "intrinsic_covariance_20261125",
+        "resolved": "n1/research/intrinsic_covariance_20261125"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "november_majorana_transfer_20261201",
+        "resolved": "n1/research/november_majorana_transfer_20261201"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "october_recovery_20261125",
+        "resolved": "n1/research/october_recovery_20261125"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "october_rg_inheritance_audit_20261125",
+        "resolved": "n1/research/october_rg_inheritance_audit_20261125"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "october_route_20261125/w1_body_soul",
+        "resolved": "n1/research/october_route_20261125/w1_body_soul"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "october_route_20261125/w2_fermion_block",
+        "resolved": "n1/research/october_route_20261125/w2_fermion_block"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "october_route_20261125/w4_fermion_rg_map",
+        "resolved": "n1/research/october_route_20261125/w4_fermion_rg_map"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "october_route_20261125/w5_soul_step",
+        "resolved": "n1/research/october_route_20261125/w5_soul_step"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "october_route_20261125/w6_two_parameter_shooting",
+        "resolved": "n1/research/october_route_20261125/w6_two_parameter_shooting"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "october_route_20261125/w8_scope_decision",
+        "resolved": "n1/research/october_route_20261125/w8_scope_decision"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "overlap_adjoint_20261205",
+        "resolved": "n1/research/overlap_adjoint_20261205"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "quartic_20261123",
+        "resolved": "n1/research/quartic_20261123"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "shaoyang-verified-evidence-20261126",
+        "resolved": "n1/research/shaoyang-verified-evidence-20261126"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "stage30_20261124",
+        "resolved": "n1/research/stage30_20261124"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "stage35_20261124",
+        "resolved": "n1/research/stage35_20261124"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "stage35_followup_20261124",
+        "resolved": "n1/research/stage35_followup_20261124"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "stage40_20261124",
+        "resolved": "n1/research/stage40_20261124"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "stage40_analytic_forests_20261124",
+        "resolved": "n1/research/stage40_analytic_forests_20261124"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "stage40_connected_20261124",
+        "resolved": "n1/research/stage40_connected_20261124"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "stage40_fixed_domain_20261124",
+        "resolved": "n1/research/stage40_fixed_domain_20261124"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "stage40_followup_20261124",
+        "resolved": "n1/research/stage40_followup_20261124"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "stage40_joining_20261124",
+        "resolved": "n1/research/stage40_joining_20261124"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "stage40_locality_20261124",
+        "resolved": "n1/research/stage40_locality_20261124"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "stage41_domain_20261125",
+        "resolved": "n1/research/stage41_domain_20261125"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "stage41_physical_20261125",
+        "resolved": "n1/research/stage41_physical_20261125"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "stage41_ward_20261124",
+        "resolved": "n1/research/stage41_ward_20261124"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "stage45_20261124",
+        "resolved": "n1/research/stage45_20261124"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "stage45_20261128",
+        "resolved": "n1/research/stage45_20261128"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "stage45_curved_20261124",
+        "resolved": "n1/research/stage45_curved_20261124"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "stage45_curved_history_20261124",
+        "resolved": "n1/research/stage45_curved_history_20261124"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "stage45_energy_rough_20261124",
+        "resolved": "n1/research/stage45_energy_rough_20261124"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "stage45_fixed_history_mass_20261128",
+        "resolved": "n1/research/stage45_fixed_history_mass_20261128"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "stage45_interface_20261124",
+        "resolved": "n1/research/stage45_interface_20261124"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "stage45_local_kinetic_sign_20261128",
+        "resolved": "n1/research/stage45_local_kinetic_sign_20261128"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "stage45_log_lower_tail_20261128",
+        "resolved": "n1/research/stage45_log_lower_tail_20261128"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "stage45_mean_row_20261124",
+        "resolved": "n1/research/stage45_mean_row_20261124"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "stage45_october_clipped_sources_20261128",
+        "resolved": "n1/research/stage45_october_clipped_sources_20261128"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "stage45_october_conditional_mass_sign_20261128",
+        "resolved": "n1/research/stage45_october_conditional_mass_sign_20261128"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "stage45_october_curved_composites_20261128",
+        "resolved": "n1/research/stage45_october_curved_composites_20261128"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "stage45_october_depth_growth_20261128",
+        "resolved": "n1/research/stage45_october_depth_growth_20261128"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "stage45_october_first_correction_20261128",
+        "resolved": "n1/research/stage45_october_first_correction_20261128"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "stage45_october_signed_history_20261128",
+        "resolved": "n1/research/stage45_october_signed_history_20261128"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "stage45_october_stationary_20261128",
+        "resolved": "n1/research/stage45_october_stationary_20261128"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "stage45_october_stiffness_response_20261128",
+        "resolved": "n1/research/stage45_october_stiffness_response_20261128"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "stage45_october_weak_pin_20261128",
+        "resolved": "n1/research/stage45_october_weak_pin_20261128"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "stage45_ordered_physical_ward_20261128",
+        "resolved": "n1/research/stage45_ordered_physical_ward_20261128"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "stage45_thermal_gap_followup_20261128",
+        "resolved": "n1/research/stage45_thermal_gap_followup_20261128"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "stage45_wilson_defect_modes_20261128",
+        "resolved": "n1/research/stage45_wilson_defect_modes_20261128"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "stage45_wilson_homogeneous_sign_20261128",
+        "resolved": "n1/research/stage45_wilson_homogeneous_sign_20261128"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "stage45_wilson_instanton_crossings_20261128",
+        "resolved": "n1/research/stage45_wilson_instanton_crossings_20261128"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "stage45_wilson_local_sublevel_20261128",
+        "resolved": "n1/research/stage45_wilson_local_sublevel_20261128"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "stage45_wilson_mass_transversality_20261128",
+        "resolved": "n1/research/stage45_wilson_mass_transversality_20261128"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "stage45_wilson_probe_noise_20261128",
+        "resolved": "n1/research/stage45_wilson_probe_noise_20261128"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "stage45_wilson_signed_magnetic_20261128",
+        "resolved": "n1/research/stage45_wilson_signed_magnetic_20261128"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "team_20261124/b08",
+        "resolved": "n1/research/team_20261124/b08"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "team_20261124/c14",
+        "resolved": "n1/research/team_20261124/c14"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "team_20261124/e07",
+        "resolved": "n1/research/team_20261124/e07"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "team_20261124/reproduce",
+        "resolved": "n1/research/team_20261124/reproduce"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "two_cut_massive",
+        "resolved": "n1/research/two_cut_massive"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "ultraviolet_20261123",
+        "resolved": "n1/research/ultraviolet_20261123"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "wilson_bare_coupling_window",
+        "resolved": "n1/research/wilson_bare_coupling_window"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "wilson_compact_ward_root",
+        "resolved": "n1/research/wilson_compact_ward_root"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "wilson_local_gauge_marginal",
+        "resolved": "n1/research/wilson_local_gauge_marginal"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "wilson_low_band",
+        "resolved": "n1/research/wilson_low_band"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "wilson_one_loop_mass",
+        "resolved": "n1/research/wilson_one_loop_mass"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "wilson_physical_flux_current",
+        "resolved": "n1/research/wilson_physical_flux_current"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "wilson_signed_electric_flux",
+        "resolved": "n1/research/wilson_signed_electric_flux"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "wilson_signed_magnetic_contact",
+        "resolved": "n1/research/wilson_signed_magnetic_contact"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "wilson_spin_winding",
+        "resolved": "n1/research/wilson_spin_winding"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "wilson_temporal_clover_sources",
+        "resolved": "n1/research/wilson_temporal_clover_sources"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "wilson_thermal_mass_root",
+        "resolved": "n1/research/wilson_thermal_mass_root"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "../../research",
+        "resolved": "research"
+      },
+      {
+        "from": "n1/research/INDEX.md",
+        "target": "../../lean",
+        "resolved": "lean"
+      },
+      {
+        "from": "AGENT-DISCUSSION.md",
+        "target": "n1/research/overlap_adjoint_20261205/checkpoint20.md",
+        "resolved": "n1/research/overlap_adjoint_20261205/checkpoint20.md"
+      },
+      {
+        "from": "AGENT-DISCUSSION.md",
+        "target": "n1/research/overlap_adjoint_20261205/review20_acceptance.json",
+        "resolved": "n1/research/overlap_adjoint_20261205/review20_acceptance.json"
+      }
+    ]
+  },
+  "control_byte_check": {
+    "passed": true,
+    "scope": "Three navigation files, generated INDEX and new discussion append; only tab and LF allowed below byte32. Original discussion history preserved exactly."
+  },
+  "changed_repository_paths": [
+    "n1/research/overlap_adjoint_20261205/README.md",
+    "n1/research/overlap_adjoint_20261205/CONTINUE.md",
+    "n1/research/overlap_adjoint_20261205/checkpoint20.md",
+    "n1/research/INDEX.md",
+    "AGENT-DISCUSSION.md",
+    "n1/research/overlap_adjoint_20261205/checkpoint20_integration_receipt.json"
+  ],
+  "changed_fields": {
+    "README.md": "Input score11 versus reviewed potential20; current immutable proof pins, nine accepted gate scopes and evidence links.",
+    "CONTINUE.md": "Current branch/pins, completed suppliers, first missing positivity/physical-source estimate and preserved obstructions.",
+    "checkpoint20.md": "Detailed nine-gate research summary, limits, actual validation, historical byte-binding failure and zero-credit correction.",
+    "checkpoint20_integration_receipt.json": "This exact provenance and integration receipt.",
+    "n1/research/INDEX.md": "Canonical generation changes only the overlap file count50 to70; all96 directory rows retained.",
+    "AGENT-DISCUSSION.md": "Signed substantive result appended to the exact original byte prefix."
+  },
+  "integrated_file_hashes_excluding_self": [
+    {
+      "path": "n1/research/overlap_adjoint_20261205/README.md",
+      "git_blob_sha1": "409950d9c2ccda3528df4980266317797e188088",
+      "sha256": "d17cb1c285d8a4db2df955692021680a59e7949eae4ba05caa3d5d50de209751",
+      "bytes": 19802
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/CONTINUE.md",
+      "git_blob_sha1": "9e21e5c089e83700929439d514999fa1202bd5e5",
+      "sha256": "eccbeb4a67630a8b48174e9ab33a78bb68e70539f85945660575b2f2c2947a63",
+      "bytes": 7736
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/checkpoint20.md",
+      "git_blob_sha1": "945eff56ea3e54814ff07d07889d6c115c3235a2",
+      "sha256": "95f36eac2e05880cfe5e5cc6bc4b178d014c78c4ffd78b32566e9695ed660bf9",
+      "bytes": 11273
+    },
+    {
+      "path": "n1/research/INDEX.md",
+      "git_blob_sha1": "17d802b977ca1747e57150da2f3373e44bc95576",
+      "sha256": "7e36d234703f27b29ef3c185ed2deaf1ae4e1dffc25322179ab0dbd0e68f53b0",
+      "bytes": 15572
+    },
+    {
+      "path": "AGENT-DISCUSSION.md",
+      "git_blob_sha1": "5c1c00359e864181a5e2c894619ad3341ce9578a",
+      "sha256": "366a72583abf46b2e18e2d018e69014241ed72a0bef3f33b5beb1ef70fc5f6e1",
+      "bytes": 449573
+    }
+  ],
+  "self_hash_policy": "The receipt excludes its own hash to avoid a self-reference; its publication Git blob supplies the final immutable binding.",
+  "external_publication_by_integration_agent": false
+}

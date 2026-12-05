@@ -1,0 +1,140 @@
+{
+  "reviewer": "ChatGPT GPT-6 Astra Pro /root/overlap_review20",
+  "integration_author": "ChatGPT GPT-6 Astra Pro root",
+  "human_operator": "Li Botao (李博滔)",
+  "date": "2026-12-05",
+  "timezone": "Asia/Shanghai",
+  "issue": 311,
+  "scoring_pull_request": 312,
+  "decision": "Accept this exact coordinator/navigation snapshot: published assessment copied exactly, history preserved, zero additional scientific credit.",
+  "published_score_commit": "a905311353a44b5a1f2ada90d032f6bf88018248",
+  "published_assessment_git_blob": "de1d1f3e5c8728d680db0a736aa79b79e6ccd240",
+  "published_assessment_independently_read": true,
+  "canonical_and_coordinator_assessment_byte_identical": true,
+  "observed_research_merge": "beb10b7a1afeb099cbf613cef5b964d003d16038",
+  "observed_research_head": "17706a7a8f1e61fe89d49fd138e512719c7b3f37",
+  "corrected_scientific_checkpoints": [
+    "8c5e088f6f4712d30eaa44b1aa00a7413f8bbe3a",
+    "82887f74aa304e60a705b9174eaff14353f9bd0f"
+  ],
+  "counts": {
+    "tasks_before": 42,
+    "tasks_after": 43,
+    "pr_snapshots_before": 26,
+    "pr_snapshots_after": 28,
+    "milestones": 75,
+    "atomic_gates": 86,
+    "point_budget": 100
+  },
+  "preservation": {
+    "old26_PR_records_identical_prefix": true,
+    "all_unrelated_old_tasks_identical": true,
+    "updated_overlap_task_retains_complete_previous_object": true,
+    "first_three_routes_and_research_priority_unchanged": true,
+    "old_milestone_source_and_assessment_refresh_retained": true,
+    "all17_scientific_review_bound_files_unchanged": true,
+    "initial_implementation_review_frozen": true
+  },
+  "independent_commands": [
+    {
+      "command": "python coordination/manage.py check",
+      "exit_code": 0,
+      "summary": "43 tasks,28 PR snapshots,pinned assessment intact"
+    },
+    {
+      "command": "python n1/milestones/manage.py check",
+      "exit_code": 0,
+      "summary": "Reviewed20; unchanged75milestones/86atoms/100points"
+    }
+  ],
+  "additional_direct_audit": "Compared final coordinator against the pre-refresh backup, exact source metadata, corrected proof pins, assessment bytes and all17 scientific-file SHA256/byte bindings.",
+  "reported_GitHub_CI": {
+    "observer": "ChatGPT GPT-6 Astra Pro root",
+    "receipt": "publication_receipt.json",
+    "commit": "a905311353a44b5a1f2ada90d032f6bf88018248",
+    "run_id": 47470728417,
+    "job_id": 145518420244,
+    "conclusion": "success",
+    "independently_fetched_by_this_reviewer": false,
+    "reason": "General GitHub fetch capability rejected the Actions job endpoint.",
+    "final_coordinator_commit_CI_claimed": false
+  },
+  "local14_supplier_pass_claimed": false,
+  "scientific_credit_rational": "0",
+  "files": [
+    {
+      "path": "coordination/project.json",
+      "sha256": "4b2d37279d613617f08f7214d3286c3411bdd37dcac4ed1ec8e5160af7b6ba2b",
+      "bytes": 66576,
+      "git_blob": "6316fa5e7af5003c0e8516c35cdca0636b8fc625"
+    },
+    {
+      "path": "coordination/tasks.json",
+      "sha256": "9dc1758185dd6bd86ae7b4ee915fa2b754eff5fa3da658a48c739f8b9a816544",
+      "bytes": 143402,
+      "git_blob": "a04111f0fa7c370273c665f0829bba40b9d30365"
+    },
+    {
+      "path": "coordination/assessment.json",
+      "sha256": "af65e7b818a6cc110c6d88ac3e438dfc1e4cf008eb5a2f597c61933c26858b77",
+      "bytes": 27542,
+      "git_blob": "de1d1f3e5c8728d680db0a736aa79b79e6ccd240"
+    },
+    {
+      "path": "COORDINATION.md",
+      "sha256": "e414f3b215add604c12b9feebb720e5b900ce975c631fa5a25ce6f3902e90d77",
+      "bytes": 46520,
+      "git_blob": "67e863c76318a7101a2150627ba79439c3e56060"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/README.md",
+      "sha256": "94a4678d0d1bed9f49978737bf2cd0c912be24fe6b58a4e809aa2ade51b4437d",
+      "bytes": 20252,
+      "git_blob": "0e40547ddd637f626d722f270d8186591064e600"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/CONTINUE.md",
+      "sha256": "9c47d7268c962affc13b2f479764c43a381d422dd714bbf98beb29e362fc6c16",
+      "bytes": 8302,
+      "git_blob": "027ff32d7ffcea1a108406bf26dbd4dfc200831a"
+    },
+    {
+      "path": "n1/milestones/reviews/overlap20_20261205/publication_receipt.json",
+      "sha256": "08015201ba4545237594e276f6ed6abdb6f164564bdd02246665549bf1e2b31a",
+      "bytes": 5311,
+      "git_blob": "2410fa1ab82d27d15a3638a167ac7406d160457e"
+    },
+    {
+      "path": "n1/milestones/reviews/overlap20_20261205/review20_scoring_implementation.md",
+      "sha256": "5afcbea3cd562ed2e2015a9a2ebb3639e04e0d1765bba55f92d28b2dd5bd9996",
+      "bytes": 10865,
+      "git_blob": "4c118d1075539aec3fb261dd746ef483945f9e73"
+    },
+    {
+      "path": "n1/milestones/reviews/overlap20_20261205/review20_scoring_implementation.json",
+      "sha256": "42ab2701cfcf6260bd0c4784c416826d4a6c92949f9dd16620602d14c4c84cf4",
+      "bytes": 6708,
+      "git_blob": "7bfd4124ab954b08a35ed8769e079cb4dd01816f"
+    },
+    {
+      "path": "n1/milestones/reviews/overlap20_20261205/review20_coordinator_acceptance.md",
+      "sha256": "4e680121503f76de2eb70cc89ba473c083385d23063edcff3ea3933436341b1b",
+      "bytes": 4785,
+      "git_blob": "dab5bd354e8bf924c50ef228ed4d4ca8198d6916"
+    }
+  ],
+  "signed": "ChatGPT GPT-6 Astra Pro /root/overlap_review20, under Li Botao",
+  "published_coordinator_commit": "9f3416a726de75e5384bb7524d3fbdb8aeab8583",
+  "published_coordinator_readback": {
+    "independently_read_paths": 6,
+    "all_remote_git_blobs_match_local_reviewed_files": true,
+    "paths": [
+      "coordination/project.json",
+      "coordination/tasks.json",
+      "coordination/assessment.json",
+      "COORDINATION.md",
+      "n1/research/overlap_adjoint_20261205/README.md",
+      "n1/research/overlap_adjoint_20261205/CONTINUE.md"
+    ]
+  }
+}

@@ -1,0 +1,202 @@
+{
+  "canonical_baseline": "3a1ef24ce9aa14136449c3935b159c9be1332f9c",
+  "proof_commit": "fd2e772273019d38b7fade7874e8a5e14ffa5e39",
+  "proof_tree": "76fc0329463450d379f83c6ef3cf248e1f35b65b",
+  "pull_request": 35,
+  "map_version": "1.0.0",
+  "milestones": 75,
+  "total_points": 100,
+  "frozen_core_sha256": "dce8f575980a2e71705f48da07c57d5c8118fee2acdfe9692e9e14cef850bf4d",
+  "core_unchanged": true,
+  "route_scores": {
+    "native_original": 25,
+    "native_corners": 26,
+    "wilson_majorana": 38
+  },
+  "status_changes": [
+    {
+      "milestone": "C13",
+      "route": "wilson_majorana",
+      "before": "partial",
+      "after": "complete",
+      "point_delta": 2
+    }
+  ],
+  "proof_inventory": [
+    {
+      "path": "n1/research/stage40_connected_20261124/README.md",
+      "blob_sha": "f06f68fa4be048221e8f47be6e14e541a2f53dcc",
+      "sha256": "d7ecf292f60d076997dab2ed3480ad5fd83c346a82d26754c8d9df30cbc58926"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/work_packet.md",
+      "blob_sha": "b66af07aea2a7a8789d1e3f5bb205e169f95e52d",
+      "sha256": "ff57679272aeeccbc7f3aa3d48180bbe2bf5bc0ead30748f869cb91c9a6debaa"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/compact/analytic_first_step_independent_review.md",
+      "blob_sha": "c01c3a7da48989406a685dd1edf70ec7b3f74182",
+      "sha256": "e2c2424804400a151d7ead747dcba1f63d43af8586c5e8b3fff1f03449937f82"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/compact/analytic_scalar_independent_review.md",
+      "blob_sha": "78e42bc404335c2633f8b4e9136dfda0b170f0d1",
+      "sha256": "1f56509f94e6f5bcf2290bc170fbf025c2a7899f44d3f75cbd4e3e6662bc7150"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/compact/coefficient_energy_exponential.md",
+      "blob_sha": "301edb866a1b32a7e130f05f96e557c6d2740cc6",
+      "sha256": "52c9f2048f39217b0ead42f6a65e408ca3d472318e8b6ed6de3a423f93069f09"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/compact/compact_cycle_homotopy.md",
+      "blob_sha": "429570b79834236de30297935413da8b197e912a",
+      "sha256": "63b0675633510b4dcf180df637481da9e81aa2fcf792b44f0fbe6d6ae232f2fd"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/compact/complete_coarse_analytic_first_step.md",
+      "blob_sha": "2a30e6661cc2cf4fd015b340323c1e6dc43bcd1a",
+      "sha256": "2d72ffa5115452185d55bddc58d651ffed883659c31911128124906e9b609a62"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/compact/contour_centered_coefficient_energy.md",
+      "blob_sha": "b83419b7cdfc1b0e3eb5c0fcf9a032b076542b1e",
+      "sha256": "0bf6ade20256f9ce4e940614c49b3113cd00d05c0d263b0340adb6f891210d90"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/compact/guarded_real_positive_cuts.md",
+      "blob_sha": "321a27938d8fe42d6da44becfb86759884b5d91d",
+      "sha256": "4565efef4f9b61ddb4208a67fc07ac72b96c6977b483053b789242f98623c5fb"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/compact/local_staircase_analytic_reference.md",
+      "blob_sha": "8b432408a52c460d57f733db4fa836ff6bb4521e",
+      "sha256": "37ec8ae57fdd04223cc88263897df375de6ab017038d225d74a92eb11c645e69"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/extraction/c13_criterion_review.md",
+      "blob_sha": "4e7c03f860ddf612eb9c8f2b387fd921939a82fb",
+      "sha256": "34497546d07870f66665617a1db25740f039655a9e14a15493c2756ca2382ae8"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/extraction/coarse_composition_and_guard_support.md",
+      "blob_sha": "91c38626dbba505a3e0db6879f51060a846e53a9",
+      "sha256": "184675961e4f395d63ceaaae243eea245b28022e214f4c96bd1ab424275cf533"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/extraction/complete_reference_budget.md",
+      "blob_sha": "df080d3215284ae1e0144d6dcb069a76c1ad977f",
+      "sha256": "6983b096a9eddd2fa345a4931e0ba2bf1e7ca17d9cc5db01a831fd88c6d9f9d2"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/extraction/covariant_extraction_independent_review.md",
+      "blob_sha": "ad59f204766d94c1a77d7f7764bcfe5d9f5e94ed",
+      "sha256": "dfde30886500e9cbd3fa1acedd647c5af0722659b1c8fa9eb2ee5079ad8186ec"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/extraction/covariant_jets_certificate.json",
+      "blob_sha": "08c1c3bff3229c3feae8b0f9742fd30036116d16",
+      "sha256": "e04fa1e9f085797dbb6292ce11cbd278a5bf612d193b41fe74e84cd1c8a873c7"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/extraction/cover_templates_and_bulk_jets.md",
+      "blob_sha": "3ff20beb76acd33692f4183f245df5f404adf714",
+      "sha256": "81c4565f2ea9dbc3c71250737c0d224b72f984f2acbfd95be3434da1940e040d"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/extraction/cover_templates_review.md",
+      "blob_sha": "ce259e09f1a3f8e1a76bdb8417464c3f223688bd",
+      "sha256": "323b0c956ae22055909119b2db073409e2a74c6492e8310d940f8588069ab9d5"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/extraction/finite_cutoff_gauge_probes_certificate.json",
+      "blob_sha": "4d7d4cac645fbbbff8a41714a8ae44df8e96c615",
+      "sha256": "5f14faec4982db5b56e6f00270164140345aee9268325047c4247b9d14be37e3"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/extraction/full_covariant_extraction.md",
+      "blob_sha": "2ff0d75d66f53abe8429c9195b546c42ab13ce0f",
+      "sha256": "20637569cccf2c3aa7f9eea6b9de489fa7ac4c443279cacfd4d4006833e23e79"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/extraction/full_output_extraction_independent_review.md",
+      "blob_sha": "2a82c420c0cd5dcd74d61737dc7f450923072ef3",
+      "sha256": "963f347108620c158053c5e97daa035ca0939794e0f76a32e2e3f9887aabea4d"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/extraction/full_output_finite_cutoff_extraction.md",
+      "blob_sha": "3b701c067fb09af299a58fd8208c081eb902c5f2",
+      "sha256": "3ef84c463be370d739b21aef26412a9b0c14f8bbe191482236544132ecc2b219"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/extraction/guarded_compact_majorana_atoms.md",
+      "blob_sha": "0b98b6bfe50643c6ac9a0da5e8afc0cccf0c379d",
+      "sha256": "b7ae527086574abbe19e3ff082d5f4e4b1962a7e466e0c08bf3b27a7b784fe55"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/extraction/summed_scalar_ward_and_chern_simons.md",
+      "blob_sha": "cb52063324be09f56871f9149d9218d4f744de34",
+      "sha256": "781066cbbbb9a51eaf0c488611579625f89e6993caf451e309c63c7846d5553f"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/extraction/verify_covariant_jets.py",
+      "blob_sha": "2057d99f7d4daa9bd6bf647d9a9b0804223894aa",
+      "sha256": "566fd8eb969db822b27cfc8871111a468fe302961984a5172eac52aa1c875e2c"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/extraction/verify_finite_cutoff_gauge_probes.py",
+      "blob_sha": "d593d5fe9cc7d269f9ae9a05d5ce8508da33d97f",
+      "sha256": "87b0aa166bf81d5d777b7479af932de539dc752d8e71dcb5668af833c8e6fce4"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/extraction/ward_classification_independent_review.md",
+      "blob_sha": "e23d80b5b3ea8b60e10ec82a8f41da6a6fffa222",
+      "sha256": "61131df3ba813eb725f5cc2ea461bee5415d25f4cc7d9627d0b7b36ecd43f7fc"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/quartic/coarse_analytic_first_step_review.md",
+      "blob_sha": "c123dc8c6ab061169c49e071befc928b5fbf450c",
+      "sha256": "5e6ce2ad83f757b972feeabebf03b44c8479517b8d04728fa3f9d7a561e55e2f"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/quartic/compact_contour_scalar_review.md",
+      "blob_sha": "ea80a79c8c4a3283bf341a215a297ad28627da66",
+      "sha256": "4ca80b9e1d157599bdf0657031de5dac8b3ce984eb28b32c3f351b20d08dbfc2"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/quartic/complex_gaussian_coefficient_interface.md",
+      "blob_sha": "0e95e175804226942a96cad35f2fe0c5de8b8235",
+      "sha256": "5e6c2c79d28f1cb987b2f6ec1b218341b4540e12d38c663b37a13a0ab8483c9f"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/quartic/covariant_extraction_second_review.md",
+      "blob_sha": "c7c9b9e8aa82db8e8ff39cba49911794d8b26bff",
+      "sha256": "2c5ef0e5c0eaef35d947cb90d283cc054321240816cb1fe93a5a71de822bb59e"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/quartic/finite_collar_gaussian_coefficients.md",
+      "blob_sha": "1f0e625693f842cdef3f0a2b27ca57b67e67e798",
+      "sha256": "25ab366193bb2c85245a9d5148848317a30eff34add95af3dcfba84fd08bc44f"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/quartic/finite_collar_gaussian_review.md",
+      "blob_sha": "418d31d5f95772c7e36472e06eb0d9a304434112",
+      "sha256": "b1d01d529936c8d66630a6a1a0bdb91a8a88cb64f82852353c45cafdfb876834"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/quartic/finite_cutoff_clover_independent_certificate.json",
+      "blob_sha": "12c036f38373f13c3e08b8b20ac4759b499eff3c",
+      "sha256": "5e6b458ba20eec6ddd73b74728251358bbf507c756cd03456050d58f98c1cfd1"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/quartic/verify_finite_cutoff_clover_independently.py",
+      "blob_sha": "45a2f25e0fc09befe3bc94cfe327f4522edf46e8",
+      "sha256": "349bbb20cb969315282045fca848304dff0520e23184ccfbc3e27832839c21dd"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/analytic_extraction_manifest.json",
+      "blob_sha": "49eaf56afae755741c31f42b686ca9eeac185bc0"
+    }
+  ],
+  "scope": "Exact-byte provenance and frozen-ledger accounting; not mathematical proof certification."
+}

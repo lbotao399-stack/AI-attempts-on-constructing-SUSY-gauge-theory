@@ -1,0 +1,259 @@
+{
+  "baseline_commit": "5ce61df976bb7d80a6744d244f2cd1f00f0fe7d5",
+  "proof_commit": "255e23b6e4dfc9ea0522f70b12f82e95eaeb534a",
+  "assessed_main": "56d3c3d41039713b0c9928c83086028f0065b81b",
+  "map_version": "1.0.0",
+  "milestones": 75,
+  "total_points": 100,
+  "frozen_core_fields": [
+    "map_version",
+    "completion_target",
+    "categories",
+    "routes",
+    "scoring",
+    "milestone id/category/title/weight/acceptance/dependencies"
+  ],
+  "baseline_core_sha256": "dce8f575980a2e71705f48da07c57d5c8118fee2acdfe9692e9e14cef850bf4d",
+  "new_core_sha256": "dce8f575980a2e71705f48da07c57d5c8118fee2acdfe9692e9e14cef850bf4d",
+  "core_unchanged": true,
+  "route_scores": {
+    "native_original": 24,
+    "native_corners": 26,
+    "wilson_majorana": 32
+  },
+  "status_changes": [
+    {
+      "milestone": "C07",
+      "route": "wilson_majorana",
+      "before": "open",
+      "after": "partial",
+      "point_delta": 0
+    },
+    {
+      "milestone": "C11",
+      "route": "wilson_majorana",
+      "before": "open",
+      "after": "partial",
+      "point_delta": 0
+    },
+    {
+      "milestone": "C12",
+      "route": "wilson_majorana",
+      "before": "open",
+      "after": "partial",
+      "point_delta": 0
+    },
+    {
+      "milestone": "C14",
+      "route": "wilson_majorana",
+      "before": "open",
+      "after": "partial",
+      "point_delta": 0
+    },
+    {
+      "milestone": "E03",
+      "route": "wilson_majorana",
+      "before": "open",
+      "after": "complete",
+      "point_delta": 1
+    },
+    {
+      "milestone": "E05",
+      "route": "wilson_majorana",
+      "before": "open",
+      "after": "complete",
+      "point_delta": 1
+    }
+  ],
+  "new_proof_files": [
+    {
+      "path": "n1/research/stage35_20261124/README.md",
+      "blob_sha": "38f8af1e9521a50db32bf72d915d7e6dcf484743"
+    },
+    {
+      "path": "n1/research/stage35_20261124/currents/current_subtraction_verification.json",
+      "blob_sha": "c3ac457db1099dab641816e763b7c211c7ff159a"
+    },
+    {
+      "path": "n1/research/stage35_20261124/currents/local_high_energy_subtraction.md",
+      "blob_sha": "7032492d1fb2953d9f0cfa8f50549fb7228238e2"
+    },
+    {
+      "path": "n1/research/stage35_20261124/currents/positive_mass_contact.md",
+      "blob_sha": "80ff6b6517f5e697022eba4751a2b6769a8e8566"
+    },
+    {
+      "path": "n1/research/stage35_20261124/currents/verify_current_subtraction.py",
+      "blob_sha": "ab691e205a0770aa4e3a5c3059a2fec54e30ec9e"
+    },
+    {
+      "path": "n1/research/stage35_20261124/currents/work_packet.md",
+      "blob_sha": "643112747bebbc7c1d97b9267ad9132388709597"
+    },
+    {
+      "path": "n1/research/stage35_20261124/gauge/connected_integration/cluster_application.md",
+      "blob_sha": "2eaea290cdcd662c56b363e8c11e5c0a914c4f35"
+    },
+    {
+      "path": "n1/research/stage35_20261124/gauge/connected_integration/good_fiber_reduction.md",
+      "blob_sha": "8474f7a8a6a5264efbd82ecfc2100281e841df3e"
+    },
+    {
+      "path": "n1/research/stage35_20261124/gauge/connected_integration/thin_path_scale_review.md",
+      "blob_sha": "4a57ddb857bab1261281438af616736153bcf541"
+    },
+    {
+      "path": "n1/research/stage35_20261124/gauge/connected_integration/witten_hypothesis_audit.md",
+      "blob_sha": "146383df24757eef600390c7a0f0068031121b54"
+    },
+    {
+      "path": "n1/research/stage35_20261124/gauge/connected_integration/work_packet.md",
+      "blob_sha": "8a3cd476f4e876b0af757702c217e15ab1829880"
+    },
+    {
+      "path": "n1/research/stage35_20261124/gauge/connected_localization.md",
+      "blob_sha": "ae0da3741fa5ce0320e10859e15f232e0416aa24"
+    },
+    {
+      "path": "n1/research/stage35_20261124/gauge/connected_localization_review.md",
+      "blob_sha": "bc8eecafa7201982af9b7ec27b0519117aed59eb"
+    },
+    {
+      "path": "n1/research/stage35_20261124/gauge/flat_background_gap.md",
+      "blob_sha": "458a8a947dd4148ccc1bf33a58ac6088efa1c3f6"
+    },
+    {
+      "path": "n1/research/stage35_20261124/gauge/thin_path_scale_certificate.json",
+      "blob_sha": "28ff2e88951253d637e6b4db7f9de41f90fffb17"
+    },
+    {
+      "path": "n1/research/stage35_20261124/gauge/thin_path_scale_obstruction.md",
+      "blob_sha": "4b26154e53da41566367778b2115474b6d07e507"
+    },
+    {
+      "path": "n1/research/stage35_20261124/gauge/verify_thin_path_scale_obstruction.py",
+      "blob_sha": "53d372cf232806a452c7bd011315ac9f9ef18a73"
+    },
+    {
+      "path": "n1/research/stage35_20261124/gauge/work_packet.md",
+      "blob_sha": "f93b45ca3abd0edc8b7645b7bb3e886ba31f2a9f"
+    },
+    {
+      "path": "n1/research/stage35_20261124/quartic/central_coarse_hessian_obstruction.md",
+      "blob_sha": "c88365c748d10688a9dba422e669163f352fce3a"
+    },
+    {
+      "path": "n1/research/stage35_20261124/quartic/coarse_source_bound.md",
+      "blob_sha": "d0799a1cd820c00a59ce910915c325a0804d6cb8"
+    },
+    {
+      "path": "n1/research/stage35_20261124/quartic/compact_coercivity.md",
+      "blob_sha": "d1b7e8af1bb352b01e7f5e5adcd8ec84b612556e"
+    },
+    {
+      "path": "n1/research/stage35_20261124/quartic/compact_mixing_theorem_audit.md",
+      "blob_sha": "a15f294507f17411f1538533c925d7b06e779d1d"
+    },
+    {
+      "path": "n1/research/stage35_20261124/quartic/current_scope_review.md",
+      "blob_sha": "0e87572dd3d121d6c7b22d343c70340096703211"
+    },
+    {
+      "path": "n1/research/stage35_20261124/quartic/final_scope_review.md",
+      "blob_sha": "8c46f5f4241c00502535bd4dafa5aef6e9a62a7c"
+    },
+    {
+      "path": "n1/research/stage35_20261124/quartic/first_step_scope_review.md",
+      "blob_sha": "9e3de3b29397f5ee913d7b06326834d6b934e282"
+    },
+    {
+      "path": "n1/research/stage35_20261124/quartic/free_fermion_scope_review.md",
+      "blob_sha": "0a91e9b5f9ecc583bed8cdc460149a8f360617f7"
+    },
+    {
+      "path": "n1/research/stage35_20261124/quartic/gauge_input_review.md",
+      "blob_sha": "e611f638a3ce9168ef3541b545ab1cf6c941bbe0"
+    },
+    {
+      "path": "n1/research/stage35_20261124/quartic/local_fermion_comparison.md",
+      "blob_sha": "aa584a58f8820cfc97c47bf79a5d9841e0e1bbc4"
+    },
+    {
+      "path": "n1/research/stage35_20261124/quartic/local_positive_energy.md",
+      "blob_sha": "11ccaa3ae230d81e55d5c041de0041bed414b1dd"
+    },
+    {
+      "path": "n1/research/stage35_20261124/quartic/nonabelian_fillings_certificate.json",
+      "blob_sha": "c11d1467df18d6939e908d5069de1ccb725167f7"
+    },
+    {
+      "path": "n1/research/stage35_20261124/quartic/quartic_reduction.md",
+      "blob_sha": "19e065a0add5dd6d6e6701476e6d9a06b335a7a7"
+    },
+    {
+      "path": "n1/research/stage35_20261124/quartic/source_scope_review.md",
+      "blob_sha": "09b64360bd66f489f2faf4cfd93f3c4b56831569"
+    },
+    {
+      "path": "n1/research/stage35_20261124/quartic/verify_nonabelian_fillings.py",
+      "blob_sha": "809ef77beab8531ea396eae51e7ebfb31fd96a59"
+    },
+    {
+      "path": "n1/research/stage35_20261124/quartic/work_packet.md",
+      "blob_sha": "29a112bb0d6f848de4d88d07aa6e5366a789d48b"
+    },
+    {
+      "path": "n1/research/stage35_20261124/score_audit.md",
+      "blob_sha": "9d9771adc1b4bb82f0e32650cb5655ebe3de31f5"
+    },
+    {
+      "path": "n1/research/stage35_20261124/sources/README.md",
+      "blob_sha": "ab117a71d06b29f817f3f13f4c2af29c0a3c29d8"
+    },
+    {
+      "path": "n1/research/stage35_20261124/sources/forest_path_interface.md",
+      "blob_sha": "fd7734d9b21e1b7f9bd10cbde22182cc962255c1"
+    },
+    {
+      "path": "n1/research/stage35_20261124/sources/free_blocked_fermion_family.md",
+      "blob_sha": "9e596906aea8cd1d31d27ef8b5eb45adb2042c75"
+    },
+    {
+      "path": "n1/research/stage35_20261124/sources/full_block_source_probe.md",
+      "blob_sha": "ff60d94a8f9a5c9ef51224e83d31c4b307867a80"
+    },
+    {
+      "path": "n1/research/stage35_20261124/sources/hierarchical_majorant_certificate.json",
+      "blob_sha": "5cd0a3608258f710726bbde9fd4871df6ed9dff1"
+    },
+    {
+      "path": "n1/research/stage35_20261124/sources/hierarchical_majorant_obstruction.md",
+      "blob_sha": "176c0787c02d0ac666129d51816c5837896601bb"
+    },
+    {
+      "path": "n1/research/stage35_20261124/sources/physical_resolution_transfer_bound.md",
+      "blob_sha": "f80e63cbe3f457d5cfd8ad9bb3bb58cbdbe28d77"
+    },
+    {
+      "path": "n1/research/stage35_20261124/sources/source_probe_certificate.json",
+      "blob_sha": "65060d8795382dd1320011bb2388a3105cc87544"
+    },
+    {
+      "path": "n1/research/stage35_20261124/sources/verify_hierarchical_majorant_obstruction.py",
+      "blob_sha": "843cb5d4765a759f094f626ec56962c4f5c2a7ff"
+    },
+    {
+      "path": "n1/research/stage35_20261124/sources/verify_source_probe.py",
+      "blob_sha": "872e49c41b23b35d4d105de6d0f3bbf977793680"
+    },
+    {
+      "path": "n1/research/stage35_20261124/sources/work_packet.md",
+      "blob_sha": "9b94cfa339736418d2e983093de101a42b78bc06"
+    },
+    {
+      "path": "n1/research/stage35_20261124/upstream_scope.md",
+      "blob_sha": "ba4f7ff2f5234ab6705bdb00fbda8d29bba3bb0d"
+    }
+  ],
+  "scope": "Accounting, immutable local blob inventory and unchanged-criteria check; not a mathematical proof certificate."
+}

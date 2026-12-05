@@ -1,0 +1,725 @@
+{
+  "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "date": "2026-12-05",
+  "task": "Issue305",
+  "observed_main": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+  "original_input_main": "6035fea1e48b7fbf4cd5d66beff61fda9101ecba",
+  "scope": "Byte-exact input inventory, not a claim that every source independently earns a gate. Scientific use and independent analytic acceptance are stated per proof.",
+  "sources": [
+    {
+      "path": "n1/research/openai_november_reproduction_20261201/overlap/ALL_DEPTH_FIXED_HISTORY_SCALE_MATCHED_LIFT.md",
+      "commit": "1d383577891aae0fb515c86c5817da9657528b94",
+      "git_blob_sha1": "9584348513d3103cff4896e98477680ae579ef0e",
+      "sha256": "feea0a61f46bd1e2ef739434796c076f28b4587878abb4bf0db23381cecfc000",
+      "availability": "open_pull_request_268"
+    },
+    {
+      "path": "n1/research/openai_november_reproduction_20261201/overlap/C01_FIRST_PHYSICAL_GAP.md",
+      "commit": "1d383577891aae0fb515c86c5817da9657528b94",
+      "git_blob_sha1": "03a0cb00fa8349378a617fd3e93fd216f16e19df",
+      "sha256": "0e64e49f7f6fb88802eed7417dcf539444d8e5466a2759609d92e4eb87c8eb74",
+      "availability": "open_pull_request_268"
+    },
+    {
+      "path": "n1/research/openai_november_reproduction_20261201/overlap/C02_FIRST_LIFT_MARKED_LOCALITY.md",
+      "commit": "1d383577891aae0fb515c86c5817da9657528b94",
+      "git_blob_sha1": "dba08065bd177ecac19e48e6d3af5da645356630",
+      "sha256": "0c9db2dcb7eaaa057b2165cb8c78397bd365176790666937b926cc03da698cad",
+      "availability": "open_pull_request_268"
+    },
+    {
+      "path": "n1/research/openai_november_reproduction_20261201/overlap/C03_ROOTED_FINE_LOG_PFAFFIAN.md",
+      "commit": "1d383577891aae0fb515c86c5817da9657528b94",
+      "git_blob_sha1": "a6f3cd26b58ad9db273e946ceefa721384a3bbbf",
+      "sha256": "810eaaadaec43374ac85727515d5e2ee91e4aabc2028f8b8654bdf4925f95715",
+      "availability": "open_pull_request_268"
+    },
+    {
+      "path": "n1/research/openai_november_reproduction_20261201/overlap/C04_FULL_SOURCE_SCHUR_AND_ROOTED_NORM.md",
+      "commit": "1d383577891aae0fb515c86c5817da9657528b94",
+      "git_blob_sha1": "8497573c13a93bec3cfa5aca769949ec03b0c01f",
+      "sha256": "25329ef10190e7e843676c15554c18c89a37cd0ffad96dd6ed00a975a770eab7",
+      "availability": "open_pull_request_268"
+    },
+    {
+      "path": "n1/research/openai_november_reproduction_20261201/overlap/C07_EXACT_QUARTIC_HARD_FIBER_CHART.md",
+      "commit": "1d383577891aae0fb515c86c5817da9657528b94",
+      "git_blob_sha1": "a76dcaede34cd6937a0e54a1248c0a24b291a87d",
+      "sha256": "71fe0ef6e52bf8a13116aac730d2a15b122c33d05401883f0b60da1c19e7ec63",
+      "availability": "open_pull_request_268"
+    },
+    {
+      "path": "n1/research/openai_november_reproduction_20261201/overlap/C12_SHELL_AND_FLOW_OBSTRUCTION.md",
+      "commit": "1d383577891aae0fb515c86c5817da9657528b94",
+      "git_blob_sha1": "a31bcc3b0485edfe73da705f726afc93c16210ae",
+      "sha256": "9f2bd63a2cdc6da3e6574c7ed4187aaa59435291c2d19203773947ad5d9e3821",
+      "availability": "open_pull_request_268"
+    },
+    {
+      "path": "n1/research/openai_november_reproduction_20261201/overlap/EXACT_FIRST_COMPACT_REAL_COEFFICIENT_GAS.md",
+      "commit": "1d383577891aae0fb515c86c5817da9657528b94",
+      "git_blob_sha1": "2ab2e6d9431211000d31f548f6ea59e127593e75",
+      "sha256": "ee6594d9d720a731a843800d75f32e55b9551633216e7b08118035507c2ddc59",
+      "availability": "open_pull_request_268"
+    },
+    {
+      "path": "n1/research/openai_november_reproduction_20261201/overlap/GUARDED_CHUNK_NETWORK_EXPANSION.md",
+      "commit": "1d383577891aae0fb515c86c5817da9657528b94",
+      "git_blob_sha1": "076f60f1139c421823687f582f4d9afa046122e6",
+      "sha256": "790cf30e7ac937501b26a30bdad41a609002637edd93448f614aef6c8ba05dfc",
+      "availability": "open_pull_request_268"
+    },
+    {
+      "path": "n1/research/openai_november_reproduction_20261201/overlap/OVERLAP_C07_FULL_COMPACT_FLAT_HARD_REPLICA.md",
+      "commit": "1d383577891aae0fb515c86c5817da9657528b94",
+      "git_blob_sha1": "2208de1d7281ded26c3e0dd12a57b965c58e720b",
+      "sha256": "21934c6dd8c29f6ef1a83d405cde5241019491882b2a01a5e1b7e4a3e50a02d3",
+      "availability": "open_pull_request_268"
+    },
+    {
+      "path": "n1/research/openai_november_reproduction_20261201/overlap/OVERLAP_C07_OPEN_CURVED_HARD_FIBER_EXTENSION.md",
+      "commit": "1d383577891aae0fb515c86c5817da9657528b94",
+      "git_blob_sha1": "75055b9aac040be7c3a27d10dd019e86e01d85aa",
+      "sha256": "898f7ded23126d3e6889aa10956298f9bb2e15bbe5d092f1820f565c63bf5038",
+      "availability": "open_pull_request_268"
+    },
+    {
+      "path": "n1/research/openai_november_reproduction_20261201/overlap/REAL_COARSE_JETS_OF_COMPACT_COEFFICIENT_GAS.md",
+      "commit": "1d383577891aae0fb515c86c5817da9657528b94",
+      "git_blob_sha1": "bc584e9c0b2b13110dc5350ff4b01bfa2c514103",
+      "sha256": "09e8df66d3208872b84f201a17f10f1d8ac5fe8e13281a96f5de754803ddf72c",
+      "availability": "open_pull_request_268"
+    },
+    {
+      "path": "n1/research/openai_november_reproduction_20261201/overlap/check_OVERLAP_EXACT_FIRST_COMPACT_REAL_COEFFICIENT_GAS.mjs",
+      "commit": "1d383577891aae0fb515c86c5817da9657528b94",
+      "git_blob_sha1": "208c12aa93c798aec7fc7423c2adb9adba1273f5",
+      "sha256": "82820e86ada88ee6a545f6418553be6f7a7daec6877e43de0c77b0816e91387c",
+      "availability": "open_pull_request_268"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/CONTINUE.md",
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "git_blob_sha1": "027ff32d7ffcea1a108406bf26dbd4dfc200831a",
+      "sha256": "9c47d7268c962affc13b2f479764c43a381d422dd714bbf98beb29e362fc6c16",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/README.md",
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "git_blob_sha1": "0e40547ddd637f626d722f270d8186591064e600",
+      "sha256": "94a4678d0d1bed9f49978737bf2cd0c912be24fe6b58a4e809aa2ade51b4437d",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/axial_block_contacts.md",
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "git_blob_sha1": "d97abd3a43fae742822a99c16b7a22fc9635b568",
+      "sha256": "d0be75dcafb8e5ad74d280921b2956b749561c789d89ec788b5d321b37b24cac",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/axial_block_review.md",
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "git_blob_sha1": "5948713edf501f1f71f892ea00925276bdc76315",
+      "sha256": "f93c07afbe8e54ff0277c9db1812e655ac4b385cda0b806964eed4cf0ef33798",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/axial_continuation.md",
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "git_blob_sha1": "c5c94d45a9672c9b74cecfc3d3831522ad6a3638",
+      "sha256": "54bbdabad659e08cacff83c8a5f096945d9f0e254a5c7c14afd2df1cf05e478e",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/axial_continuation_check.py",
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "git_blob_sha1": "80d5e47abdef99cedd56a4576c2ee298cfedfdad",
+      "sha256": "532ca27586da28210d3cce3c0b374344fe92be973deee532155fc1a38468fd97",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/axial_continuation_receipt.json",
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "git_blob_sha1": "f216798a4327e30de9cce6d543923659f199406b",
+      "sha256": "7f3a3642f9a35f36da644f063a89a75b385439446922f9525b85831fd842faf4",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/axial_continuation_review.md",
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "git_blob_sha1": "88fff2c6b7089ec1929186a988b01d5714f93693",
+      "sha256": "dc8089b76f483b246ee4656064a9f01aef2f484d9a1682d6a42c1d0505dcb40b",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/axial_continuation_review_receipt.json",
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "git_blob_sha1": "8986b2be0197e9638cdc9a4dbaea347a42b12d73",
+      "sha256": "920a12e554649cd48d8811943fe386958008255ee806ac443ed874a86c3a799f",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/check_nonabelian_center_index.py",
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "git_blob_sha1": "f85821c92d8475e4d3e5d684a3b752b05afcedad",
+      "sha256": "ce2c5acb2bd3ba0fac404bb3d77acdc71fafec5a4aa2689f2cdc93483b113e02",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/checkpoint20.md",
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "git_blob_sha1": "945eff56ea3e54814ff07d07889d6c115c3235a2",
+      "sha256": "95f36eac2e05880cfe5e5cc6bc4b178d014c78c4ffd78b32566e9695ed660bf9",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/checkpoint20_integration_receipt.json",
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "git_blob_sha1": "09de5bbb8c6c4fd6c5357149d9e61319b74a75c1",
+      "sha256": "f19858498ce40e99cd7e1ddd3009b85108a085cd313ede8cfaa85541871e2b14",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/continuation_checkpoint.md",
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "git_blob_sha1": "7954fef28b8a3e02d9861c7130ac1a6b7b0a39ba",
+      "sha256": "826861c93ce602cee3953a2f72b46d4b1ccee67ab52202187a37fdfe3a30ec9b",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/continuation_index_receipt.json",
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "git_blob_sha1": "2d12408592cd2759a73b225fdaf0f6e19e5c88bb",
+      "sha256": "32c100e85fec8f5e59d3f0abafc46206e9f425a5bd600afcc7982cac02e1a4e1",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/continuation_receipt.json",
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "git_blob_sha1": "650adf8d26bbd3b01b7f41716f123f243a041b54",
+      "sha256": "8eee5631ab07302f3f5ef9cf71b0b22b81bda8df8b979d43eb2e174529a0d47c",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/density_continuation_mass_endpoint.md",
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "git_blob_sha1": "8a421d4c3b8f375453c4ff45342c33c6b5f071fd",
+      "sha256": "f42407923cb7be36b3451d937fad478763ceb62cec4e9152330fb6c186ab5711",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/density_continuation_mass_endpoint_receipt.json",
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "git_blob_sha1": "b005df65f43e164edcda2a7766ec5e226eac797d",
+      "sha256": "453894df093283400bf18c818f0dc3981416a0a4b12d94ab167194d590ab09ca",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/density_continuation_mass_endpoint_review.json",
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "git_blob_sha1": "a47227818cf80379c3109280ae173b04f9e9d76e",
+      "sha256": "072b97698cb624d7fbd3af77b559b29a661ebebd7a57107df3f3da182a2c1986",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/density_continuation_mass_endpoint_review.md",
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "git_blob_sha1": "a537f32fc0bd3145983cbfcb47e525216ef83c24",
+      "sha256": "f035aecbe9cb02a560510202db1b45d0bc5e7e8e637c7cd2c9179b5e60f262ee",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/e01_rectangular_check.py",
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "git_blob_sha1": "94aba1b034234e9429dd610f3c744e1ab9d75289",
+      "sha256": "3d59669c4ad8cc26a2965c47f65f651e9e20fa42c06b03ada084fa7e1b4d6942",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/e01_rectangular_review.md",
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "git_blob_sha1": "f70fc988f88c505bf54d0a10c7bdeeddb5798dbf",
+      "sha256": "2343881aad5aede8f42241ac4e6efd60570531071de93509623eac72b4e50db6",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/e01_symmetry_audit.md",
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "git_blob_sha1": "a0ca962a332b4d341d1352ea2f06fbb30d8a1c9a",
+      "sha256": "b93276188d784e7068d47520a4b9ed5302e9b79a34fbb0a72ad105c3fb08bc75",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/flat_holonomy.md",
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "git_blob_sha1": "1c4f6a42ff9f3da430e8e653f5cb72551acb1f53",
+      "sha256": "2226df4cdafe76c90f391e94802e6888ca3c5e301aeca0a93c411367218520ef",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/free_anchor.md",
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "git_blob_sha1": "a6630ce6ec7a0ac0f3a639699374b2165152c787",
+      "sha256": "4917863916674420d9073e1cc5bf5e2c51c145a0661926a06cec1678e3c4f7f5",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/free_anchor_review.md",
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "git_blob_sha1": "ae884e933470aec5eaf2e5f6097f98ce4ba84ef6",
+      "sha256": "b87a5dfad7f5319de895e175c695b7d37ec6c604c270f2118c7d6963bee6b8b9",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/free_anchor_review_receipt.json",
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "git_blob_sha1": "7968b65a883bc4f7a59f38d3b9340b5c2573048a",
+      "sha256": "35d4fb6288208ea2100420abc1b2399a3e42846f0993c428ab6b2ecb8d586679",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/gauge_weight.md",
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "git_blob_sha1": "b48862a87ad76d1e70707bb647f582671a73238f",
+      "sha256": "a9a6ae89ee618ed675866a1e5916a867cd9c7c1aa22da1280ae411bb007a191b",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/index_regeneration_receipt.json",
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "git_blob_sha1": "dc3b708488242801ac6c420bc7a19b8d964baa45",
+      "sha256": "2df4a1f4aeef43c2878c4acfcc2ee09fe3a212cfdcde82ac7ad01d3ff2e3cf92",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/integration_receipt.json",
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "git_blob_sha1": "2aacaf61081d5b1878f2d02c654d580c58fe3560",
+      "sha256": "fb28a8a7778475908d23439e8865ba8e99072f8bdfb87ecdbb8121aaf3a69a91",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/marked_locality.md",
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "git_blob_sha1": "0b5c0f5b8866befacdf4454b1467a008cdf697c7",
+      "sha256": "e1f1de028bf3d6fcca5bed50c6770c415c8480fa0991ea67d3be9e79e71e05bc",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/measure_and_chiral.md",
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "git_blob_sha1": "1fd51842e3580d4434ec28a75565c891257b1d13",
+      "sha256": "9055d2f9277aab8a17c63934c7b89ebc5bead1fa73cfb06267add305f9326ca0",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/measure_and_marked_review.md",
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "git_blob_sha1": "c443e47a161454a566a7daebf718b80650282c18",
+      "sha256": "2dd0140df1aaa5959ef4098481a0c07a4f7f92c0c31decc32fc259b4c8100ed9",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/measure_and_marked_review_receipt.json",
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "git_blob_sha1": "51a07c83ddb6821369ac7654610b6395e1903d4e",
+      "sha256": "524cb3a9ef35643b27182a31d1197fb3416b355587beb4c1793c903ff2480670",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/measure_reviewer_replay.json",
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "git_blob_sha1": "b371e0863e96a26b61e2dda235b352465e45602e",
+      "sha256": "3a80ffc8e3403672e56d6364d7e5654bfd44b0c9ecaffc9e615d77f0f373d79f",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/nonabelian_center_index.md",
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "git_blob_sha1": "2d17682fdcb527df320e3797973cdd1b4a13802c",
+      "sha256": "f9006f4364c8042322b34c7e2c1625b6094b1d622faf66d7c3068d61c013cdde",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/nonabelian_index_review.md",
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "git_blob_sha1": "fe47ae84324e2ab8951d1770299a60c91b3072ef",
+      "sha256": "1f8cf9fbfd24623b1433a76b0ae6ff23e18d584a1b436b49c01f9775ca4693e8",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/normalization_gram_reviewer_receipt.json",
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "git_blob_sha1": "ef416c1db49946dcbf482fae56b6c8cfecb09a76",
+      "sha256": "3904ef0884273777b53861cf8e146d9acaa21b616f965ce3338aa8ea71c5fe0e",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/onsite_axial_sources.md",
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "git_blob_sha1": "39d638ac8608e7137b3beb9999f097246f63d3ce",
+      "sha256": "1651163646a9004c0aa3f19a8eb456526a2d076461f925b6b65f055aa04bd6b5",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_baseline_review.json",
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "git_blob_sha1": "d445949e3f9a2a0903ee3cca0fcedd03485e86f1",
+      "sha256": "3303bb0ac06fa451dcedf47779f7e4c74dbbc994cfcd2feb4cb6c57668033670",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_baseline_review.md",
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "git_blob_sha1": "c5f665f32e4f47686fbbd2cf44f560d81ef6f66a",
+      "sha256": "dc6233203856cfe503b42908388eecbdfd0516e72a7f1182b53c65271ffa213e",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_scoring_implementation_review.json",
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "git_blob_sha1": "1afba41ffcd31af2c02557079bedc8cd25dd6016",
+      "sha256": "d385adecf72091f3568932ff4887622625608812b2b34e835c6e70e25e3d24fc",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_scoring_implementation_review.md",
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "git_blob_sha1": "55e751ae559c355d09fd2b42fb5b055b6801c855",
+      "sha256": "46606402ce0d5775a786fc9dfb738a11af00649ce5805adc31a97545f7a52a53",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/pfaffian_gram_bound.md",
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "git_blob_sha1": "e794fda16bf615a6487418078558eb755806045a",
+      "sha256": "2b0ff6f95d144b69e7cf1ee37b32a53c0cee73c895bff1f66a46cc1e22209805",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/pfaffian_gram_receipt.json",
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "git_blob_sha1": "ae1568a4152205c69be99685dbf2015ca0b70bb6",
+      "sha256": "85dd1609c6f20dbce01032ee987bf3e69ec7e2b712f58676f7c91e2b7587f71e",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/quantitative_normalization.md",
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "git_blob_sha1": "1c0b440b9dcc571ae4941fc828af3ff8a3554c9d",
+      "sha256": "cda0a113fefa2af668108ba4b8bef181db24f0164b7d3d79c4b8e750eb23d45e",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/raw_full_density.md",
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "git_blob_sha1": "6c630b8e36f1b8faab0f8bd3066f2d6c55574f4c",
+      "sha256": "8c59c24df1d8252fb0d2b86dd552131f5c1343aba7267ed3c0c0caff441d19fa",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/raw_full_density_review.md",
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "git_blob_sha1": "849f00c07663807ad45273e9344557cf67c1240d",
+      "sha256": "cf2f1b956c1ecee1704694267bf954c2b301354324c5860f95e5194276f5f6ce",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/review20_acceptance.json",
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "git_blob_sha1": "88c2a3ea42b1dfb7cf83ba670a660768837e58f3",
+      "sha256": "24f214ae49dd97a77633004a9c39d806003c3e75a1fff75f5626843360978d81",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/review20_acceptance.md",
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "git_blob_sha1": "504caad0e33c95ae4aa2b6cf44d56e88c97be008",
+      "sha256": "47f36f1cc768947109ec94a1f61bbd0808a3560e510aa2259b71c4fd1d7433a1",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/review20_primary_source_scope.md",
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "git_blob_sha1": "553822a2a5d7e1e3a86eb696dce51625a53b0ec3",
+      "sha256": "1aca47f6f0a6dd23dcb6a6a751e687b4af993971d946bd6ef0c2001be41c02d5",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/review20_sources_replay.json",
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "git_blob_sha1": "61886f43f20e85a2d17f4a16eb384406a905175d",
+      "sha256": "26ca4b030c51fdec863f66c99513709f86d9a7610e0b9fc6a71ae8c4f98e8910",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/review20_uv_replay.json",
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "git_blob_sha1": "034b81de1b63dc4f7667392f731acebc1fb1eaf9",
+      "sha256": "5a6d051bd5f8f085ba45ab668261c66d5243af2cc2779a60869cc3d4e7694c05",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/review20_ward_replay.json",
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "git_blob_sha1": "eaa0dc828e8bcbeadd64526150cdf682522ff284",
+      "sha256": "6378a871a782be246d1d7ef72896b4d335442e167c9e8ee64bd5d606add7f176",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/review_gauge_and_locality.md",
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "git_blob_sha1": "938b5a6e1e6c1980690495a8deb3eb1b1979bd7b",
+      "sha256": "e0dd4a6b76646b5b77eabd78470f096e7271757e81da6665243a76633edcfebc",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/review_marked_and_holonomy.md",
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "git_blob_sha1": "af55e356ce63b8d8d9c4560dcf9e192a5d5978b2",
+      "sha256": "e84bfcc03a81c5473ba8aa8cb2a8329add16e0c62b33a1f632e689c78ab9b190",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/review_normalization_and_gram.md",
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "git_blob_sha1": "64887fe3bf79e351e254f2a51e156ae68e2fd218",
+      "sha256": "2270065474546ba49c5a94923076cbb260688043851e9e49e12315f8f95cacd7",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/root_replay.json",
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "git_blob_sha1": "a710b5858589af1fda5d77ddc846b984c2fccca6",
+      "sha256": "71d8248ac54174d7d691b961fe176adc65d87c2645e0ba84afdd5b08c859505b",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/smooth_index_bridge.md",
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "git_blob_sha1": "c8f58df9632f992f9c1404a3302be2ca14ce7ca6",
+      "sha256": "57af2d8665ad13c0989cc00863daccf9350efebdf69249dc82f0584e9f123948",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/smooth_index_bridge_review.md",
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "git_blob_sha1": "e2c5d1c9e7952fc6997aa9dc810bab25d941d5ab",
+      "sha256": "f9005b29abfe1b494f014cc0f223a8ea95bdc3e7eae93f9b054336ffd73126ad",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/smooth_index_bridge_review_receipt.json",
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "git_blob_sha1": "1d815e081cdd315414bf41525301dbbbf1e43ceb",
+      "sha256": "e85d455c09bf47636acf8de8885b070f615287ab02cc6ae2077840f3549edaae",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/source_transfer.md",
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "git_blob_sha1": "5de693fbbb271667ea7f78201aab83a687ccf5e4",
+      "sha256": "5c207dfd4d8136d5f3b5850e4eeb7175c003ddb788d74cd7e9a77942e25ac398",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/source_transfer_manifest.json",
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "git_blob_sha1": "33049fcc2a1a6bfdbab63f6a9fbcae9a1fc3965d",
+      "sha256": "6d9581f5d4c2f2fdaeeeb448c2f928d0909e6f27960ce24db47b401ee43b8d86",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/sources20_temporal_check.py",
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "git_blob_sha1": "bda43ca5595fc8b3be1263670f05c34cb36353aa",
+      "sha256": "a7a7b21ad23ce47ece5f81e301c6e9c4e6ba650f9c51adc4213e4fb7c23e8862",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/sources20_temporal_forms.md",
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "git_blob_sha1": "b556461134bc79ebd40b319440b0d72159e09b34",
+      "sha256": "eab45726590f377f8005744889ee1043f70eb77ba8ec4e2758c644697d234c5d",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/sources20_temporal_receipt.json",
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "git_blob_sha1": "61886f43f20e85a2d17f4a16eb384406a905175d",
+      "sha256": "26ca4b030c51fdec863f66c99513709f86d9a7610e0b9fc6a71ae8c4f98e8910",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/spectral_mass.md",
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "git_blob_sha1": "a810a09999f758d7e4cd4db668409fff03e6bf27",
+      "sha256": "5e675e5ff11d177a23dff6f4f418949cb137157bdc3899e77d9729dd9e6da2b7",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/spectral_mass_review.md",
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "git_blob_sha1": "5b4be9b1caad2756f81df64c21b25e266c34b8ac",
+      "sha256": "2e9c20bfabcec0508a3f0b6dc805ed67e36d5e4ebb016e7c40a553cabc350a7d",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/uv20_exact_blocking.md",
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "git_blob_sha1": "f1c9be16f985bef85869c7c86f04981537aa3ca4",
+      "sha256": "8556e72c4134d4cf227b5d9821d42398a1a32224ad6fe4cccfac3b8e47028d3f",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/uv20_exact_blocking_check.py",
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "git_blob_sha1": "e7c400d446f33446d2648ce921a686e388e59716",
+      "sha256": "391d9c9363592fcf7fed335a13acb2459c786c11714d53a3c4d9bf59241be83e",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/uv20_exact_blocking_receipt.json",
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "git_blob_sha1": "034b81de1b63dc4f7667392f731acebc1fb1eaf9",
+      "sha256": "5a6d051bd5f8f085ba45ab668261c66d5243af2cc2779a60869cc3d4e7694c05",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/uv20_joint_density_norm.md",
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "git_blob_sha1": "b9f03cca635ca0720361e9cf3c80dad138fcb118",
+      "sha256": "538c3fff467285a7975bab36f24417fc08715f330290cfbef399ea3e8ff3e34d",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/uv20_source_pins.json",
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "git_blob_sha1": "3d45c5ac32f547f8e762e37c577ba9d53c94c246",
+      "sha256": "f7d30aa185a53c8d7d974a1b45b334b418af89fe4cf2ed8bb89dec25b9954e94",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/verification_receipt.json",
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "git_blob_sha1": "a710b5858589af1fda5d77ddc846b984c2fccca6",
+      "sha256": "71d8248ac54174d7d691b961fe176adc65d87c2645e0ba84afdd5b08c859505b",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/verify_overlap.py",
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "git_blob_sha1": "a44feca2f350f0c68c8db0ff474cb7cbf8d9804b",
+      "sha256": "1103aa31ae886164280ab30b179e12f8f30d126196d98dcd5ca526adff94966a",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/verify_pfaffian_gram.py",
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "git_blob_sha1": "1957dc62bbf06269cc695573704d721208d3f165",
+      "sha256": "eb52cdb76e73a2be1a5d6d7ce4a3df1d2e5d0c6f2a3a60156c6d62950fa78703",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/ward20_check.py",
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "git_blob_sha1": "3501d04f0c9f9de8186ee39c40a3b41d729f8aa4",
+      "sha256": "220459982359c786963ddac1b1701385d9f4775181185f592c94a3e82f02778d",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/ward20_current_and_defect.md",
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "git_blob_sha1": "b329e53892664337843c780a5750c964309e57af",
+      "sha256": "b08aafefc20a6f8c1ea1ee6c772dcb62904510f07191787fb53e680aa799b45e",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/ward20_receipt.json",
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "git_blob_sha1": "eaa0dc828e8bcbeadd64526150cdf682522ff284",
+      "sha256": "6378a871a782be246d1d7ef72896b4d335442e167c9e8ee64bd5d606add7f176",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/ward20_source_derivative.md",
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "git_blob_sha1": "679b85d82b69381807e91050193f18bd5e9d04bb",
+      "sha256": "b02f63285117a581b6028fd7d3957ca5a93ae01e0f06a3f10e12b083267a4e2e",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/extraction/finite_cutoff_gauge_probes_certificate.json",
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "git_blob_sha1": "4d7d4cac645fbbbff8a41714a8ae44df8e96c615",
+      "sha256": "5f14faec4982db5b56e6f00270164140345aee9268325047c4247b9d14be37e3",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/extraction/full_output_finite_cutoff_extraction.md",
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "git_blob_sha1": "3b701c067fb09af299a58fd8208c081eb902c5f2",
+      "sha256": "3ef84c463be370d739b21aef26412a9b0c14f8bbe191482236544132ecc2b219",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/extraction/summed_scalar_ward_and_chern_simons.md",
+      "commit": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "git_blob_sha1": "cb52063324be09f56871f9149d9218d4f744de34",
+      "sha256": "781066cbbbb9a51eaf0c488611579625f89e6993caf451e309c63c7846d5553f",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/check_ward_mass_response.py",
+      "commit": "6efdd39587b3e389dc55120e251261527efd5f2a",
+      "git_blob_sha1": "76e412e4ec6a94d73991c38c30bc5e3df4dd72c0",
+      "sha256": "227a085f50f348bb1702f5e811eaa6d368b7ccdc2372221aa5ea48489f5d9b47",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/ward_mass_denominator_patches.md",
+      "commit": "6efdd39587b3e389dc55120e251261527efd5f2a",
+      "git_blob_sha1": "0cc1b38a7d200f061d327672fd5fe32d018522dd",
+      "sha256": "110285da06b0800afbd615f02e24fe2c6672d1acec230553858acd80a2e1ac25",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/ward_mass_response.md",
+      "commit": "6efdd39587b3e389dc55120e251261527efd5f2a",
+      "git_blob_sha1": "bfeb3590a2e32586bb552a71563ea9ea547b0acd",
+      "sha256": "7437b5e86fe19784ecea6171135ed5014cfebee539b6643b9e9f1a4b240b56f8",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/ward_mass_scope_review.md",
+      "commit": "6efdd39587b3e389dc55120e251261527efd5f2a",
+      "git_blob_sha1": "fc1c39faf64bc4b5cce671e96d3e1a71420d1e04",
+      "sha256": "87b32e1cf63e0f12a8b4657abd61a34dd846b101ca36657c876477df150194dd",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/extraction/c12_criterion_review.md",
+      "commit": "6efdd39587b3e389dc55120e251261527efd5f2a",
+      "git_blob_sha1": "83ea69001d9182be90bd69ea759b6ae159521cc6",
+      "sha256": "66e1e30b3dafe3d53b2618d7dd86a93731ea8dead0e6acc376536c9391f6408b",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/extraction/c13_criterion_review.md",
+      "commit": "6efdd39587b3e389dc55120e251261527efd5f2a",
+      "git_blob_sha1": "4e7c03f860ddf612eb9c8f2b387fd921939a82fb",
+      "sha256": "34497546d07870f66665617a1db25740f039655a9e14a15493c2756ca2382ae8",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/extraction/cover_templates_and_bulk_jets.md",
+      "commit": "6efdd39587b3e389dc55120e251261527efd5f2a",
+      "git_blob_sha1": "3ff20beb76acd33692f4183f245df5f404adf714",
+      "sha256": "81c4565f2ea9dbc3c71250737c0d224b72f984f2acbfd95be3434da1940e040d",
+      "availability": "observed_main"
+    }
+  ],
+  "latest_observed_main": "0935a9fc2b928092bbdba95d8d6b65de1f75c59e"
+}

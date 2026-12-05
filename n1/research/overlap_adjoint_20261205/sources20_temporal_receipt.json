@@ -1,0 +1,211 @@
+{
+  "date": "2026-12-05",
+  "timezone": "Asia/Shanghai",
+  "human_operator": "Li Botao",
+  "author": "ChatGPT GPT-6 Astra Pro /root/overlap_sources20",
+  "input_main": "cb21183508cb783bdaf09cd3ba66e7a25328bf19",
+  "arithmetic": "Exact SymPy rational and complex-rational arithmetic; no floating-point pass conditions.",
+  "check_count": 31,
+  "passed": true,
+  "checks": [
+    {
+      "name": "donor_C_and_gamma4_real",
+      "passed": true
+    },
+    {
+      "name": "Majorana_reflection_matrix_symmetric",
+      "passed": true
+    },
+    {
+      "name": "Majorana_reflection_matrix_real",
+      "passed": true
+    },
+    {
+      "name": "Majorana_reflection_matrix_square_one",
+      "passed": true
+    },
+    {
+      "name": "Majorana_reflection_matrix_determinant_one",
+      "passed": true
+    },
+    {
+      "name": "positive_exponent_mass_one_reflection_congruence",
+      "passed": true
+    },
+    {
+      "name": "reference_contact_reflection_sign",
+      "passed": true
+    },
+    {
+      "name": "reference_contact_operator_norm_one",
+      "passed": true
+    },
+    {
+      "name": "left_derivative_order_degree_two",
+      "passed": true
+    },
+    {
+      "name": "recursive_chart_equals_independent_nilpotent_exponential_all_grades",
+      "passed": true,
+      "monomials": 256
+    },
+    {
+      "name": "inverse_chart_both_orders_all_grades",
+      "passed": true,
+      "monomials": 256
+    },
+    {
+      "name": "thermal_reflection_square_all_grades",
+      "passed": true,
+      "monomials": 256
+    },
+    {
+      "name": "thermal_full_period_is_fermion_parity",
+      "passed": true,
+      "monomials": 256
+    },
+    {
+      "name": "reflection_reverses_finite_time_shift",
+      "passed": true,
+      "monomials": 256
+    },
+    {
+      "name": "reflection_commutes_with_whole_word_chart",
+      "passed": true,
+      "monomials": 256
+    },
+    {
+      "name": "shift_commutes_with_whole_word_chart_including_seam_contacts",
+      "passed": true,
+      "monomials": 256
+    },
+    {
+      "name": "complete_two_field_contact_table",
+      "passed": true,
+      "ordered_pairs": 64
+    },
+    {
+      "name": "complete_complex_four_row_contact_expansion",
+      "passed": true
+    },
+    {
+      "name": "off_time_reference_contacts_are_zero",
+      "passed": true
+    },
+    {
+      "name": "whole_word_associativity_with_shared_contacts",
+      "passed": true
+    },
+    {
+      "name": "whole_word_reflected_adjoint",
+      "passed": true
+    },
+    {
+      "name": "singular_fixture_zero_vacuum_nonzero_saturated_minor",
+      "passed": true
+    },
+    {
+      "name": "all_raw_minors_match_direct_Berezin_expansion",
+      "passed": true,
+      "monomials": 256
+    },
+    {
+      "name": "all_saturated_coefficients_survive_chart_and_inverse",
+      "passed": true,
+      "monomials": 256
+    },
+    {
+      "name": "fixed_degree_chart_norm_bound_on_complete_coordinate_basis",
+      "passed": true,
+      "monomials": 256
+    },
+    {
+      "name": "full_word_tail_telescoping_identity",
+      "passed": true,
+      "degrees": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "name": "actual_rational_adjoint_links_are_SO3",
+      "passed": true,
+      "links": 64
+    },
+    {
+      "name": "actual_fundamental_plaquette_cap_from_link_telescope",
+      "passed": true,
+      "bound": "four times max ||1-U|| <=112/100000 <1/120"
+    },
+    {
+      "name": "complete_thermal_192_coordinate_Wilson_reflection",
+      "passed": true,
+      "dimension": 192,
+      "entries": 36864
+    },
+    {
+      "name": "complete_thermal_192_coordinate_positive_action_reflection_sign",
+      "passed": true,
+      "dimension": 192,
+      "entries": 36864
+    },
+    {
+      "name": "complete_thermal_Wilson_Majorana_skewness",
+      "passed": true,
+      "dimension": 192
+    }
+  ],
+  "actual_lattice": {
+    "extents": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "Majorana_coordinates": 192,
+    "gauge": "64 nonconstant rational SU(2) Cayley links in their complete adjoint representation",
+    "boundary": "periodic gauge/spatial, antiperiodic temporal",
+    "verified_scope": "Exact Wilson-kernel and positive-action reflection; overlap follows analytically by odd spectral functional calculus, not a numerical sign computation."
+  },
+  "exterior_fixture": {
+    "coordinates": 8,
+    "monomials": 256,
+    "scope": "Independent complete exterior-algebra sign/contact/normal-order tests; not a substitute gauge lattice or a positivity proof."
+  },
+  "excluded_claims": [
+    "joint reflection positivity",
+    "B02 vanishing reflected defect",
+    "massless volume-uniform source bound",
+    "continuum or thermodynamic limit",
+    "current/Ward contact renormalization",
+    "score assignment"
+  ],
+  "files": [
+    {
+      "path": "sources20_temporal_forms.md",
+      "sha256": "eab45726590f377f8005744889ee1043f70eb77ba8ec4e2758c644697d234c5d"
+    },
+    {
+      "path": "sources20_temporal_check.py",
+      "sha256": "a7a7b21ad23ce47ece5f81e301c6e9c4e6ba650f9c51adc4213e4fb7c23e8862"
+    },
+    {
+      "path": "verify_overlap.py",
+      "sha256": "1103aa31ae886164280ab30b179e12f8f30d126196d98dcd5ca526adff94966a"
+    },
+    {
+      "path": "pfaffian_gram_bound.md",
+      "sha256": "2b0ff6f95d144b69e7cf1ee37b32a53c0cee73c895bff1f66a46cc1e22209805"
+    },
+    {
+      "path": "marked_locality.md",
+      "sha256": "e1f1de028bf3d6fcca5bed50c6770c415c8480fa0991ea67d3be9e79e71e05bc"
+    }
+  ]
+}

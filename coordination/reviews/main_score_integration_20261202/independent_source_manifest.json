@@ -1,0 +1,97 @@
+{
+  "source_ref": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+  "verified_remote_blobs": 15,
+  "files": [
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/mass/complete_heavy_mass_polynomial_margin.md",
+      "git_blob": "0178745115361ae7ba320b086b4eeb1d8d71af35",
+      "bytes": 12506,
+      "sha256": "35fe0d6ed80a5c67c127a7fd123172029a08df5ce29b03d3144cbde90551b3e2"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/reviews/positive_endpoint_acceptance_review.md",
+      "git_blob": "93b37d75f2dab1e137404f4ec57ec219584e2327",
+      "bytes": 14698,
+      "sha256": "fb96da85c2ca90f23bcd1fc61c71dcb21b047be7b2621a87447cdde08bf7aa08"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/README.md",
+      "git_blob": "d38d4120bc802fa1c189eba8b3db75de34b0925d",
+      "bytes": 7184,
+      "sha256": "ff8583a27b08baf800ff32d5abcffb5d3eff89bee359752d9c75ab6b24d0499c"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/mass/verify_explicit_positive_endpoint.py",
+      "git_blob": "7e5223558fd205a12b48d6ff5edfa1db7566bda5",
+      "bytes": 19542,
+      "sha256": "ccb9446a57f7b04ade65e3955154b01ab4f00c9a558a50ebe2fcaeef5aa22a57"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/input_provenance.json",
+      "git_blob": "5cf205eee64e61332fae68d7ad36f2837ee830b5",
+      "bytes": 4224,
+      "sha256": "6435f16e6a66a18fcf933b77691fdec9236144f8c7abac6169963f5954751b81"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_actual_tuning_20261128/tuning/sources/full_ward_numerator_calibration.md",
+      "git_blob": "7045cdbdfecc4a2fb134032bbe202d44d89764ef",
+      "bytes": 15486,
+      "sha256": "5a1ae0486b6a85c8a820f0b79307e6d11bfc9a8360bd40194cf8246e6b393aa7"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/inputs/absolute_original_determinant_anchor.md",
+      "git_blob": "78763b28c179c38dea01e473f99fcab8df8c4a31",
+      "bytes": 27274,
+      "sha256": "a1085223da7cb504a152643c4ad9adec068eaeaba69ea4be6e68ec2afeda328a"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_tuning_existence_20261128/normalization/explicit_signed_partition_floor.md",
+      "git_blob": "d69be5f68cfd7e2d4b1cea9757565efb5be63d92",
+      "bytes": 8472,
+      "sha256": "054157621c1d2f78a0440e8940bc70257f42878bad147e160387b894f2515afb"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/construction_manifest.json",
+      "git_blob": "a220d46f9b2b9331fda57c727d194036b121e7f4",
+      "bytes": 2611,
+      "sha256": "87b64ac8f1352f02a901363639c394ccfba41f2e86998e54a0a4894c6d1a41ab"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/mass/explicit_positive_endpoint_receipt.json",
+      "git_blob": "4ed3f1900a891644761242cb9e0266b1dc0d4f39",
+      "bytes": 8025,
+      "sha256": "e85ef9c3408d1004110f17394c07bc1c2ccc294a19162481b2078ae1e7b76c00"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_bv_physical_margin_20261201/signed/verify_complete_tilted_coercivity.py",
+      "git_blob": "69f5d8a3c6820c52a445aa631ac0b0cf6a00a258",
+      "bytes": 15057,
+      "sha256": "fc5f3c5e34d63348fab187cbc5f7a12fc57db3a3d9fd9561a5f7f4621a9b93a2"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/signed/inputs/original_condition.md",
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "bytes": 15030,
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_bv_exact_center_20261129/haar/inputs/current_and_ward.md",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "bytes": 17273,
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_tuning_existence_20261128/inputs/wilson_mass_normalization.md",
+      "git_blob": "4ee9b8002ebc3b729d54cf3f2a25879079a0f901",
+      "bytes": 9511,
+      "sha256": "89bee8ace296063319cd807623e1bc6b8660e6a94cd988baa5f1a67ae5eb0e9c"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/reviews/acceptance_scope_and_mass_domain_audit.md",
+      "git_blob": "0219964d4bd2e6d3b3cd7f08fc4e4d1e06a0876b",
+      "bytes": 10873,
+      "sha256": "a99708360904ea831785436d65432aef1c5a39c818f5b59c663cb61a8f6f8146"
+    }
+  ],
+  "mismatches": []
+}

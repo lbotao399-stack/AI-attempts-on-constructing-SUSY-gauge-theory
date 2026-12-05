@@ -1,0 +1,33 @@
+{
+  "reviewer": "ChatGPT GPT-6 Astra Pro /root/overlap_audit",
+  "human_operator": "Li Botao",
+  "date": "2026-12-05",
+  "timezone": "Asia/Shanghai",
+  "status": "accepted_bounded_suppliers_zero_new_completion_credit",
+  "files": {
+    "all_field_retained_density_reduction.md": "a57998b9b77a5190f51ec0e41752f4389cca66ff7cd0a7c4a1ac97452d118303",
+    "positive_contact_body_and_locality_boundary.md": "d74b5f4bf7ae68e7e8ea331f1e2041653a6b61620a5c657c26fc7b95690decab",
+    "check_retained_density_reduction.py": "4d5624dde3355d3db30c7808239791d8b209af34294f693ff776ba7ed094ccfb",
+    "check_positive_contact_density.py": "d4233d9204010ae261ccbdce21e056894fea99874f1d1d9f27d8b71aea80c2b3",
+    "independent_retained_density_replay_final.json": "6c5db7689b241b71d2157e56cc80b9d87e6af32157f0df54c7ceeb39a0071c40",
+    "independent_positive_contact_replay.json": "43cdc7628bdabdd441800162979fe3f009eaabdbe0ee5ff005c7f39c46ab2c49",
+    "independent_retained_and_contact_review.md": "76a138d0f180d150aaeb7d853f5d1792070bff43465a4c3197cd50f7f9030706"
+  },
+  "retained_replay": {
+    "assertions": 3171,
+    "full_terminal_coefficients": 1536
+  },
+  "contact_replay": {
+    "checks": 2064,
+    "complete_contact_density_coefficients": 1024
+  },
+  "excluded_claims": [
+    "C14 completion",
+    "B08 completion",
+    "C13 local action identification",
+    "C15 actual next-input membership",
+    "uniform joint gauge supremum from integrated ratio",
+    "physical reflected positivity",
+    "continuum construction"
+  ]
+}

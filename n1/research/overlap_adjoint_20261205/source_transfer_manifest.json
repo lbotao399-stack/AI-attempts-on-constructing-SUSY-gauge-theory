@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-05",
+  "author": "ChatGPT GPT-6 Astra Pro /root/overlap_sources",
+  "human_operator": "Li Botao",
+  "scope": "Read-only audit of exact November source suppliers; no Lean build or physical transfer claimed.",
+  "repository": "yang-mills-group/OpenAI-chiral-20261115",
+  "commit": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+  "files": [
+    {
+      "path": "YM/SU5/FiniteGaugeData/LocalLimit/Transfer/Divide.lean",
+      "git_blob_sha": "5c2ef7b88527c13bd847d42abd6972982e35b180",
+      "url": "https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/SU5/FiniteGaugeData/LocalLimit/Transfer/Divide.lean",
+      "lines": 92
+    },
+    {
+      "path": "YM/SU5/FiniteGaugeData/LocalLimit/Transfer/Bridge.lean",
+      "git_blob_sha": "a22f241a83a625063a44b09d645be7a8b43ab6cd",
+      "url": "https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/SU5/FiniteGaugeData/LocalLimit/Transfer/Bridge.lean",
+      "lines": 156
+    },
+    {
+      "path": "YM/SU5/FiniteGaugeData/LocalLimit/Transfer/Horizontal.lean",
+      "git_blob_sha": "a98220229e61ebd9698a579af67f1d37ed5adca1",
+      "url": "https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/SU5/FiniteGaugeData/LocalLimit/Transfer/Horizontal.lean",
+      "lines": 185
+    },
+    {
+      "path": "YM/SU5/FiniteGaugeData/LocalLimit/Transfer/Cone.lean",
+      "git_blob_sha": "9f46ac1f7fe923284644c7998940c3dadc8bd75b",
+      "url": "https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/SU5/FiniteGaugeData/LocalLimit/Transfer/Cone.lean",
+      "lines": 101
+    },
+    {
+      "path": "YM/SU5/FiniteGaugeData/LocalLimit/Voyage.lean",
+      "git_blob_sha": "91662237ae8d36b58069ddb8352599189b710c11",
+      "url": "https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/SU5/FiniteGaugeData/LocalLimit/Voyage.lean",
+      "lines": 158
+    },
+    {
+      "path": "YM/SU5/FiniteGaugeData/LocalLimit/Heat/Donor.lean",
+      "git_blob_sha": "0e0399affc33f381732c826d5b6edd5eef4df29c",
+      "url": "https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/SU5/FiniteGaugeData/LocalLimit/Heat/Donor.lean",
+      "lines": 126
+    },
+    {
+      "path": "YM/SU5/FiniteGaugeData/Marked/Journey/Smokestack.lean",
+      "git_blob_sha": "466da2a6ee3658581eb78247be2232defc31cde0",
+      "url": "https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/SU5/FiniteGaugeData/Marked/Journey/Smokestack.lean",
+      "lines": 174
+    },
+    {
+      "path": "YM/SU5/FiniteGaugeData/Marked/Journey/Roll.lean",
+      "git_blob_sha": "3bcde97e8e8b547f63bd181e5b976043f372de2b",
+      "url": "https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/SU5/FiniteGaugeData/Marked/Journey/Roll.lean",
+      "lines": 133
+    },
+    {
+      "path": "YM/SU5/FiniteGaugeData/Marked/Journey/Outpost.lean",
+      "git_blob_sha": "6984175f76edc1512feb9e2aa5b041a21c3ac764",
+      "url": "https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/SU5/FiniteGaugeData/Marked/Journey/Outpost.lean",
+      "lines": 68
+    },
+    {
+      "path": "YM/CF/Phase/Global.lean",
+      "git_blob_sha": "1d5a74d6aaf472b5f0934bb54ed97d07cad74c68",
+      "url": "https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/CF/Phase/Global.lean",
+      "lines": 96
+    }
+  ],
+  "primary_literature": [
+    {
+      "url": "https://arxiv.org/pdf/hep-lat/0001014",
+      "scope": "Distinguishes fermionic and geometric lattice topological charge; classical continuum limit, not a uniform all-admissible-component theorem."
+    },
+    {
+      "url": "https://arxiv.org/abs/hep-lat/9806011",
+      "scope": "Reports finite-lattice adjoint index not four times fundamental index; not a counterexample under the packet's specific cap."
+    },
+    {
+      "url": "https://arxiv.org/pdf/hep-lat/0409017",
+      "scope": "Admissibility-versus-transfer-positivity result assumes plaquette weight analytic near identity."
+    },
+    {
+      "url": "https://link.springer.com/article/10.1007/s11005-026-02080-w",
+      "arxiv": "2407.17708",
+      "scope": "Theorems 3.6-3.8 equate continuum index and lattice Wilson eta invariant at sufficiently small spacing for fixed smooth generalized link data. They do not state a uniform theorem over all links satisfying this packet's cap; donor mass scaling still needs matching."
+    }
+  ]
+}

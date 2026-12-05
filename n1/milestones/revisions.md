@@ -1,5 +1,47 @@
 # Map revisions and assessment history
 
+## Version 1.1.0 — 26 November 2026, America/Los_Angeles (reviewed)
+
+The user requested a 40.2 target. This revision introduces five complete-or-zero
+parts within B08, each of weight one fifth, while retaining the original B08
+acceptance, its one-point weight, all 75 stable milestone identifiers and their
+dependencies, and all 225 original aggregate route records.
+
+| Old identifier | New nested atomic gates | Combined weight |
+|---|---|---:|
+| B08 | B08.1, B08.2, B08.3, B08.4, B08.5 | 1/5 + 1/5 + 1/5 + 1/5 + 1/5 = 1 |
+
+There are 79 atomic gates and the total remains exactly 100. The six category
+budgets remain 10, 10, 25, 20, 20, 15. The original Wilson B08 aggregate remains
+open. Only B08.1, the complete finite-regulator physical condition/response,
+is recognized from existing separately reviewed proof evidence. The original
+PR75 condition and mass response retain attribution to Claude Code, Anthropic,
+claude-fable-5-2, under Li Botao.
+
+| Route | Previous map 1.0.0 | Map 1.1.0 accounting baseline | New mathematical increment claimed |
+|---|---:|---:|---:|
+| Native original | 25 | 25 | 0 |
+| Native four-corner | 26 | 26 | 0 |
+| Wilson–Majorana | 40 | 201/5 = 40.2 | 0 |
+
+The change of one fifth is revised accounting for already proved work. It is
+not a new theorem worth 0.2, not full B08 completion, and not a conversion of
+the separate 37/100 operational coverage map. Exact roots are a sufficient method; quantified residuals with N times the original
+Wilson Ward mass tending to zero remain admissible. The full conjunction and route
+assessment are recorded in [B08_refinement_1_1.md](B08_refinement_1_1.md).
+
+The exact previous assessment, ledger and renderer are retained under
+[history/map_1_0_0](history/map_1_0_0/assessment.json). Schema 2 uses integer
+subunits and exact Fraction arithmetic, emits exact finite decimal JSON tokens,
+and stores rational totals explicitly. The amendment preserves the old-schema
+products byte for byte. The [distinct scientific scope review](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b488e320a1a0b61d99ebbba9f1a5845a1796a245/n1/research/cliff40_20261126/15/b08_finite_response/signal/reviews/scoring_scope_review.md) and
+[independent implementation review](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b488e320a1a0b61d99ebbba9f1a5845a1796a245/n1/research/cliff40_20261126/15/b08_finite_response/reviews/scoring_implementation_review.md) accept this refinement and are pinned at actual immutable
+commit `b488e320a1a0b61d99ebbba9f1a5845a1796a245`; the ledger records `review_status=accepted`.
+The prior candidate ledger SHA-256 is `036814ce6a37ba8bde4ca031f7cccca139560a7e3fca2e9352b82a4bc57252a7`.
+Adding the two real review records and updating publication labels is metadata-only
+finalization. All scientific criteria, weights, statuses and the previous 653
+evidence records remain unchanged; original B08 is still open for Wilson.
+
 ## Version 1.0.0 — 24 November 2026
 
 This is the first atomic, route-specific milestone map. It has **75
@@ -250,3 +292,175 @@ Keep the earlier ledger and generated assessment retrievable in Git
 history. Evidence updates that leave all acceptance criteria and weights
 unchanged may use a new assessment entry under the same map version;
 material changes to the obligations require a new version.
+
+
+## Proposed map 1.2.0: B08.2 finite domains and actual-domain conditioning
+
+Status: pending distinct scientific and implementation review; no new
+atom is complete. Input PR166 ed2bcc35a92203f9da1ea5862642689017b81e69;
+previous accepted assessment c06169ed17ecb7d848de81da17679a9935239094.
+Machine date: 27 November 2026 UTC. Human: Li Botao. Proposal author:
+ChatGPT, GPT-6 Astra Pro, /root/b08_transport_closure.
+
+B08.2 is retained with its full original acceptance, one-fifth budget
+and route records. It receives two child atoms, B08.2.1 and B08.2.2,
+with one tenth each. All other original milestones and B08 parts keep
+their criteria, weights and states. Recursive leaf accounting gives
+80 atomic gates within the same 75 milestone IDs and total 100.
+
+The old-evidence revised baseline is exactly 25/26/40.2, so the
+accounting-only change is zero. A future one-tenth increase requires
+the newly proved and separately reviewed original running-domain
+theorem, with immutable proof/review pins. Old finite polynomiality,
+normalization and fixed-period nonvanishing are not counted again.
+Original B08 and its actual critical-domain conditioning stay open.
+
+The previous map is preserved in history/map_1_1_0, including its own
+map-1.0.0 snapshot. Both old renderers' products are reproduced byte for
+byte by the new manager. Seven legacy tests and eight recursive tests
+passed, including every one of the 64 leaf-completion subsets.
+See [full criterion mapping and scope](B08_refinement_1_2.md).
+
+## Version 1.2.0 accepted — 27 November 2026, America/Los_Angeles
+
+The preceding proposal record is retained. Actual science commit
+`f93e673a00254e362fda297b2ba8ff8b993837d1`
+publishes the complete original running-domain theorem, its distinct
+analytic and scientific-scope reviews, the recursive-accounting
+implementation review, the integration review and the exact pending
+canonical candidate. These actual pins are now recorded in the
+accepted ledger and [publication table](B08_refinement_1_2.md#6-accepted-publication-and-exact-new-credit).
+
+Only Wilson B08.2.1 changes from partial to complete. Its new
+simultaneous-family finite-domain theorem earns exactly 1/10.
+The prior assessment and the revised-map old-evidence baseline
+both remain 201/5, so the subdivision itself adds zero. The accepted
+Wilson total is exactly 201/5 + 1/10 = 403/10 = 40.3. Native totals
+remain 25 and 26. The original map-1.0 score 40 and the retrospective
+map-1.1 fifth remain explicitly distinguished from this new proof.
+
+All 655 old evidence objects, 75 original milestones, 225 aggregate
+route records, five old B08 parts, 15 old part routes, historical
+snapshots, category budgets and the other new-leaf routes remain
+unchanged. Original Wilson B08 is open; B08.2 is partial; B08.4
+is open. No physical absolute determinant anchor, critical mass,
+residual limit, gap or interacting trajectory is inferred.
+
+Human operator: Li Botao. Domain proof: ChatGPT, GPT-6 Astra Pro,
+`/root`; analytic and scientific-scope review: `/root/b08_force_signal`;
+map implementation: `/root/b08_transport_closure`; distinct
+implementation review: `/root`; evidence finalization:
+`/root/b08_connected_mass`. All are internal AI contributions.
+
+
+## Version 1.3.0 proposal — 27 November 2026, America/Los_Angeles
+
+Status: pending distinct review, zero new credit. The user requested 40.32.
+The refinement subdivides only the incomplete B08.2.2 tenth into an absolute
+physical-calibration obligation of weight 1/50 and the remaining actual-domain
+conditioning obligation of weight 4/50. Every parent clause and existing route
+record stays unchanged. The conjunction and the quantitative candidate theorem
+are recorded in [B08_refinement_1_3.md](B08_refinement_1_3.md).
+
+| Old identifier | New leaves | Preserved weight | Old-evidence score |
+|---|---|---:|---:|
+| B08.2.2 | B08.2.2.1, B08.2.2.2 | 1/50 + 4/50 = 1/10 | Wilson 403/10 = 40.3 |
+
+The 75 original milestones now contain 81 gates. The category budgets, total
+100, 225 aggregate route records, 21 prior B08 part-route records and 700
+existing evidence objects are preserved. Both native scores remain 25 and 26.
+The complete prior map at input9b4dac37de58729ce0734963ab47e287e1cfee33 is
+[frozen byte for byte](history/map_1_2_0/assessment.json). Accounting alone
+adds zero points. Only a separately accepted new absolute physical calibration
+could add 1/50, producing 1008/25=40.32. No new leaf is complete in this proposal.
+The actual critical domain, sufficient conditioning there, tuning residual,
+compatible trajectory and general-theta assessment remain unproved.
+
+
+## Pending 1.4.0 — B08.3 actual tuning suppliers in hundredth-point units
+
+- **Authorization and reason:** the user explicitly authorized finer
+  accounting of the remaining40.40-to40.60 tuning step in units of0.01.
+  The original mathematical target and all prior credit are retained.
+- **Input:** PR166 at `1f014a7797c1b7c8b9208652b4343c710bf8ae8f`;
+  original ledger blob `4a0f975695c375749f5ec003b4810b16af37dee8`.
+- **Mapping:** unchanged `B08.3` becomes a group containing
+  `B08.3.1` through `B08.3.5`, with units `1,1,5,5,8` and divisor100.
+  The sum is exactly1/5. The original full acceptance, route clauses,
+  scope, dependencies and incomplete status are preserved.
+- **Scientific split:** complete actual singularity/residual geometry;
+  complete actual real electric/magnetic response strictness;
+  actual negative-side signal; actual positive-side signal;
+  actual admissibility and every remaining existence/residual quantifier.
+  A complete alternative original proof discharges every child.
+- **No manufactured atoms:** arbitrary cutoff classes and repeated
+  algebra/check/documentation fragments were rejected. Hundredth-point
+  granularity does not require exactly twenty child names.
+- **Candidate same-evidence baseline after distinct review:** native25,
+  native26, Wilson2021/50=40.42. The two-hundredth difference recognizes
+  previously supplied reviewed results. New mathematics in this revision
+  is zero. The map1.3.0 Wilson202/5=40.40 assessment stays reproducible.
+- **Remaining weight:**9/50 remains for actual tuning; full original
+  B08.3 is still required to reach203/5=40.60. B08.4-B08.5 remain open.
+- **Totals and preservation:**85 atomic gates,75 stable milestones,
+  grand total100, unchanged category budgets and prior route records.
+- **Review status:**pending scientific criterion/evidence review and
+  separate implementation/accounting review. This entry is a draft and
+  does not authorize a canonical status change.
+
+## 2026-11-28 — map 1.5.0 complete-current supplier
+
+The separately reviewed proposal subdivides only the previously unfinished
+B08.3 supplier budget: units `1,1,5,5,8` become `1,1,4,4,8,2`, all with
+absolute divisor100. The new B08.3.6 combines actual complete-current
+normalization and both specified local-transport bounds as one theorem.
+Its full criterion, current application and review status are generated in
+[B08_refinement_1_5.md](B08_refinement_1_5.md).
+
+Every original parent acceptance, scope, route-specific physical clause,
+common-family condition and complete alternative-proof discharge remains.
+The full8/100 admissibility remainder and earlier1/100+1/100 credit are
+unchanged. Native explanatory sentences only change the count from five
+to six budget shares; they add no native intermediate award. No source
+normalization or physical law changes.
+
+All75 stable milestones and the100-point budget remain. The86 atomic gates
+are scored solely through complete leaf weights. Old evidence alone still
+gives25/26/40.42: subdivision contributes0. A newly proved, separately
+accepted complete B08.3.6 adds1/50 only on the Wilson route, giving40.44.
+The requested40.50, actual signs and physical mass tuning remain open.
+
+The complete former milestone tree and all prior histories are retained
+in [map1.4](history/map_1_4_0/README.md), with a full hash manifest. Current
+manager output preserves historical map rendering. The prior map1.4 tests
+retain their expectations and now read that explicit frozen fixture; new
+map1.5 controls cover preservation, rational sums and anchor/replay rejection.
+# 2026-12-05: map 1.6.0 adds the independently assessed adjoint overlap route
+
+Owner: Li Botao. Scoring Issue #307; research Issue #305, PR #308 after merged
+PR #306. Implementation: GPT-6 Astra Pro root; distinct internal AI scope and
+implementation reviews are pinned in the ledger. The complete preceding
+milestone tree is preserved at `history/map_1_5_0/` with Git tree
+`6cc4d2261c529f61fc26ea8fb279b1975c920817`.
+
+All 75 original identifiers map to themselves. All 86 atomic criteria,
+weights, dependencies, old route records and 100-point budgets remain.
+The fourth route is `adjoint_overlap`, the complete measure defined in its
+research packet. It receives no inherited Wilson/native points.
+
+The independently reviewed old-evidence baseline is A01–A08 plus B01,
+exactly10. Route registration recognizes this baseline with zero new
+mathematical increment. The new, separately reviewed full-source C08 mass
+endpoint earns exactly1 under unchanged criteria, yielding overlap11.
+Native25/26 and Wilson1012/25=40.48 are preserved; headline40.48 is their
+maximum, not a union. Overlap was previously unassessed, not scored zero.
+The 51-point target remains unproved.
+
+The canonical manager and coordinator support the fourth route and its
+distinct registration anchor, preserve exact rational arithmetic and reject
+baseline or proof replay. Generated tables derive their columns from the
+route registry. Previous evidence-availability labels are carried forward
+without a new main-only audit of the older routes. The coordinator's actual
+assessment commit/blob pins are refreshed only after publication of the
+generated assessment bytes. See [map1.6 scope](overlap_route_1_6.md).
+
