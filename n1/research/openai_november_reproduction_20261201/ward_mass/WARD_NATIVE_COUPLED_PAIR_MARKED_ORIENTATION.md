@@ -1,0 +1,19 @@
+# Real external color orientation on the coupled native Ward pair
+
+At the same physical heavy cutoff \(N=36,m=-1/2,\beta=4\log36\), keep the coupled true links at clocks \(5,6\), the same marked clocks \(0,11\), the same spatial bond, the complete original signed source rows, and the AP boundary. With \(b=399/401\) and \(a=40/401\), fix the clock-11 marked quaternion to \((b,a\mathbf e_1)\); compare clock 0 equal to \((b,a\mathbf e_1),(b,-a\mathbf e_1),(b,a\mathbf e_2)\). These are three genuinely different frozen exteriors, not simultaneous gauge conjugations of both marks. Every exterior Wilson plaquette containing a frozen mark contains that mark alone and identity links; its trace depends only on \(b\). Neither frozen mark enters either active star. Thus both their fixed exterior Wilson action and the exact coupled two-link Wilson density coincide, including the shared plaquette. The vacuum and the complete source numerator still include the full resolved Pfaffian response to both orientations.
+
+## Directed native signal
+
+In original signed units let \(I_j=E_W F_j\) under the true paired Wilson law, \(P=2(I_1I_2-I_0I_3)\), and \(\widehat\delta=-2(I_4I_1+I_5I_0)\). These use the means of the two **independent** conditional histories, not the mean of a same-history product.
+
+| Fixed marked comparison | \(P\) | \(\widehat\delta\) | \(I_{\rm vac}\) |
+|---|---:|---:|---:|
+| Parallel, previous replay | \(-1.2743485376861\cdot10^{-28}\) | \(1.4435765647921\cdot10^{-28}\) | \(0.97828336880\) |
+| Antiparallel | \(-1.2743485376778\cdot10^{-28}\) | \(1.4435765647826\cdot10^{-28}\) | \(0.97828336880\) |
+| Perpendicular | \(-3.5370653050373\cdot10^{-54}\) | \(4.0766356554406\cdot10^{-54}\) | \(0.97828336880\) |
+
+For the perpendicular exterior, the enforced raw bins are \((-3.538,-3.537)10^{-54}\) and \((4.076,4.077)10^{-54}\), and \(I_{\rm vac}>.978\). The actual absolute law has \(a_\perp=E_W A\ge I_{\rm vac}>.978\), while the independently certified parallel benchmark has \(a_\parallel<1.5\). Consequently in the actual normalized absolute law the ratio of the perpendicular signal magnitude to the parallel one is **less than \(7\cdot10^{-26}\)** for both original signed forms. This follows using the preceding bins, the parallel lower bounds \(1.274\cdot10^{-28},1.443\cdot10^{-28}\), and the ratio \(a_\parallel^2/a_\perp^2\). No replacement of the physical absolute measure by a scalar Wilson measure is used in this comparison of normalized readings.
+
+The perpendicular contributions are nonzero, not a free or exact all-field color-orthogonality cancellation. Its component vector is noncollinear with the parallel one: most strikingly, \(I_1/I_0\) moves from about \(-0.360\) (and the same ratio in the antiparallel control) to \(-0.0163\). Almost unchanged vacuum weight or Wilson action does not imply an aligned signed direction or even a usable conditional signal scale. The needed exterior statistic is the signed row direction at the actual marked law, as in the exterior covariance split of WARD_NATIVE_COUPLED_PAIR_QUADRATIC.
+
+Each new orientation was computed at \(35^2\) reconstruction pairs and three off-grid pairs, checking seven original outputs at each test pair. The perpendicular case was replayed separately using both the full 48-dimensional native bordered calculation and its exact spin-projected 24-dimensional calculation; the displayed seven certified means, partition and both forms agree. The companion verifier uses the reduced frame; run it without arguments for the perpendicular fixture and with `--antiparallel` for the other. It uses directed integer interval arithmetic, verifies the degree-four reconstruction at off-grid points, and checks the explicit bins above. This result neither integrates the marked-link exteriors under their continuous Haar/Pf measure nor determines the unrestricted sign.
