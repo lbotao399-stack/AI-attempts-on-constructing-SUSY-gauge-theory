@@ -1,0 +1,32 @@
+# Subdivision stability of the actual donor index for sufficiently small covariant commutators
+
+This result is a concrete partial route to the missing all-background index parity. It establishes an index-preserving **concentrated** single subdivision below a positive, not yet calibrated commutator threshold. It does not replace the original overlap collar or yet compare arbitrary admitted fields with a smooth interpolation. AP shifts are part of the same unitary tuple.
+
+## Uniform almost-commuting Fourier quantization
+
+Let \(T=(T_1,\ldots,T_4)\) be unitary and \(\kappa=\max_{\mu,\nu}\|[T_\mu,T_\nu]\|\). For a matrix-valued periodic Fourier series let \(Q(f)=\sum_n f_n\otimes T_1^{n_1}\cdots T_4^{n_4}\). The Wiener bounds are \(\|Q(f)\|\le\|f\|_W=\sum_n\|f_n\|\), and with \(M(f)=\sum_n |n|_1\|f_n\|\),
+\[
+ \|Q(f)Q(g)-Q(fg)\|\le\kappa M(f)M(g),\qquad
+ \|Q(f)^\ast-Q(f^\ast)\|\le \kappa\sum_n |n|_1^2\|f_n\|.
+\]
+For every sign of each exponent the unitary commutator bound is unchanged by inverse transposition; telescoping the number of requisite crossings proves both inequalities. Internal matrix coefficients are not commuted through one another, only through the physical translated factors. Symmetrize \(Q_s(f)=(Q(f)+Q(f)^\ast)/2\) for Hermitian \(f\).
+
+Let \(h_t(z)\) be any smooth gapped Hermitian Bloch homotopy of finite internal size, with uniform gap \(g>0\). Smooth replacement and the uniform torus Wiener norm bounds permit \(b_t=(h_t^2-g^2/4)^{1/2}\) with bounded weighted Fourier moments. This square root is smooth by ordinary finite-dimensional functional calculus on a compact uniformly positive family. Since \(h_t^2=b_t^2+g^2/4\), the estimates yield
+\[
+ Q_s(h_t)^2=Q_s(b_t)^2+(g^2/4)I+O(\kappa)
+\]
+in operator norm, uniformly in the size of the physical torus and in \(t\). Thus every sufficiently small \(\kappa\) gives a genuine gapped Hermitian homotopy and exactly constant signature. In the special case of formal finite polynomials one can also bound all Wiener costs by finitely many explicit coefficients, once a concrete free homotopy is supplied. This proof does not approximate the physical shifts by commuting shifts, a replacement which could erase the index.
+
+## Bloch folding for exact concentrated subdivision
+
+Fix subdivision factor \(m\ge2\). On the refined torus take the \(m^4\) subsite labels of each old cell, place identity links inside the cell and insert the original link at every crossing face according to the source cell. Place the original AP seam sign on the crossing temporal path (once per winding). In the global subsite decomposition each refined shift is the exact cyclic shift on its subsite coordinate, with the entry wrapping that coordinate equal to \(T_\mu\). Consequently the refined actual Wilson donor is **exactly** the finite polynomial \(Q(h_{\rm fold})\) in the original \(T_\mu\) with matrix coefficients on spin and subsite, not a slowly varying gauge approximation. The other endpoint is the original \(Q(h_{\rm orig})\) plus constant trivial \(\pm I\) bands with vanishing total signature. Fine plaquettes on both wrapping faces reproduce the old coarse plaquette, and the others are identity; the closed adjoint commutator threshold remains the same.
+
+For **commuting** Bloch variables the folded symbol is diagonalized fiberwise by the \(m^4\) preimages of \(z\mapsto z^m\). Its occupied bundle is the direct image of the ordinary donor occupied bundle under this finite covering; rank becomes \(2m^4\) per single color. The uniform free physical gap at mass label 1 is preserved. The ordinary free donor gamma-matrix symbol maps \(T^4\) to the unit \(S^4\) vector and hence its occupied bundle has \(c_1=0\). On a local trivialization of the finite covering, the induced Berry connection is a direct sum over the preimages; thus the direct image has \(c_1=0\) and the same integrated \(\mathrm{ch}_2\) as the unfolded bundle. The full folded ambient Bloch bundle is trivial in the subsite-coordinate basis; no global ordering of the eigenbranches is assumed. The torus \(K^0(T^4)\) is torsion free (ordinary exterior algebra description of the K-theory of a torus), so rank and these Chern data identify the stable class of that bundle with the original plus trivial occupied bands. Stabilized free projection homotopy gives a gapped Hermitian homotopy of the two symbols after adding trivial filled/empty bands. Choose common additional bands on both sides as needed; the bookkeeping reserves the original equality of rank/ambient dimensions, and equal extra signatures cancel from the comparison. Smooth the homotopy and keep its given free endpoints, which are finite and already Hermitian on every actual shift tuple since the finite shifts are unitary.
+
+The preceding quantization lemma now proves \(\operatorname{ind}D_{\rm ref}=\operatorname{ind}D_{\rm old}\) for the actual concentrated refinement whenever the original covariant commutator bound is below some \(\kappa_m>0\). Verification of the Bloch free K class and finite-endpoint statement is essential: simply dilating the continuum differential equation or assuming all sectors connected would not prove this certificate.
+
+## Remaining gap to the existing A09 route
+
+To obtain the phase for **all** permitted configurations one additionally needs: (1) a numerical lower bound on \(\kappa_m\) that covers the original literal collar's adjoint plaquette norm (present upper bound \(1/60\)); (2) an index-preserving *comparison between concentrated and smoothed refinement* for each admissible field, with the same original \(SO(3)\) obstruction and periodic/AP transition data; (3) a uniform iteration and smooth sampled index match on the refined side. The partial result supplies none of these by merely shrinking the collar. It proves the algebraic index-stability mechanism for the exact tester and a positive threshold, not equality with a continuum charge for all fixed-spacing input, and earns no A09 credit as stated. The earlier center-coupling and reducible mixed-anomaly proof remains separate.
+
+Independent review confirmed matrix ordered quantization, exact refined AP wrapping and the folded free K class. This does not certify the given collar threshold.
