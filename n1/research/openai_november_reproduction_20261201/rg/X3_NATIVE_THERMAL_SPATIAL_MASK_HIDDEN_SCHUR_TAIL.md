@@ -1,0 +1,36 @@
+# Good-cell thermal-width Wilson hidden Schur tails, with all bad cells retained
+
+Use the actual Wilson–Majorana \(D=m+W+K_{\rm Dirac}\), real mass \(m=-b/\beta+\mu/N\), all original time/space covariant hops, and the native AP seam. This is a pointwise gauge-covariant conditional fine integration, independent of any tiny full-field cap or typicality hypothesis. It yields a controlled **Grassmann hidden Schur tail** at the physical logarithmic mass; the same estimate cannot be identified with the positive native Fock return Grams without a separate physical comparison.
+
+## Local stiffness on a variable but undropped spatial mask
+
+Partition each spatial time slice into \(3^3\) cells. Declare a cell good if its internal spatial plaquette adjoint chords are at most \(\rho_\beta=c/\sqrt\beta\) (or any fixed sufficiently small bound). Keep all fine variables on every bad cell; on a good cell retain the normalized covariant mean with coefficient \(1/\sqrt{27}\) per spatial site, transported along the actual increasing-coordinate root paths. Let \(P\) be this exact orthogonal projection (identity on every bad cell), \(Q=1-P\) its hidden complement. It acts trivially on spin, is real and gauge covariant, and respects the charge matrix. No field, bad cell, or gauge component is discarded: the retained Grassmann space can have field-dependent dimension. Work patchwise where its discrete mask is fixed and assemble the exact raw identity over all masks; no new inverse on a bad cell or unverified derivative across a mask wall.
+
+In root frames \(h_x=U_{X\leftarrow x}^{\rm Ad}\xi_x\), the normalized covariant mean zero on each good cell is exactly the ordinary sum-zero condition on \(h\). The internal transformed link differs from identity by at most \(\rho_\beta(4,2,0)\) in directions \(1,2,3\): append one step and commute it left through the higher-coordinate segments, at most two per segment, bounding the actual adjoint plaquette conjugations. For each direction each receiving site occurs at most once; summing quadratic errors across the three directions bounds the difference between ordinary and covariant internal gradient by \(\sqrt{20}\rho_\beta\|h\|\). The 3-site Neumann path Laplacian has eigenvalues 0,1,3, hence the 3D product has first positive eigenvalue 1. Since the hidden field is zero on every bad cell, sum the internal hidden-gradient lower estimates over all good cells:
+\[
+ \|\nabla_{\rm sp}\xi\|\ge(1-\sqrt{20}\rho_\beta)\|\xi\| .
+\]
+All discarded boundary terms in this *lower bound* are nonnegative Wilson Laplacian terms; the complete operator still has each spatial intercell/temporal edge. Thus on the whole hidden space,
+\[
+ \Re (QDQ)\succeq \left[m+\tfrac12(1-\sqrt{20}\rho_\beta)^2\right]I\succeq\tfrac14 I
+\tag{1}
+\]
+eventually, e.g. whenever \(\sqrt{20}\rho_\beta\le1/8\) and \(m\ge-1/8\). This holds at the actual negative log-mass probe for all sufficiently large \(N\), independent of where on the opposite physical pole the retained modes lie. The orthogonal projection may vary at every \(t\); no time-covariance or translation invariance of its mask is required.
+
+## Exponentially local hidden inverse and exact retained output
+
+Use the graph whose vertices are the physical spatial cells and time-slice labels, with adjacency induced by the original fine hops. Multiplication by \(e^{a f}\) for a real 1-Lipschitz graph function is constant on each cell/time, so commutes with both \(P\) and \(Q\). The original Wilson nearest-neighbor coefficients times seam signs have bounded operator norms, and row/column or hopping sums give \(\|e^{af}D e^{-af}-D\|\le C(e^a-1)\). From (1) choose fixed sufficiently small \(a>0\), then \(\|e^{af}(QDQ)^{-1}e^{-af}\|\le8\). Each hidden propagator block between separated cell sets \(X,Y\) is consequently \(\le8e^{-a d(X,Y)}\) with the actual periodic temporal metric (both AP arcs kept algebraically). The recovered bound also applies to its spin/color charge-twisted covariance, and a path expansion of products with the original finite-range coupling bounds the physical Schur tail. A bad cell contributes no hidden modes, but retains its complete physical variables and all interactions.
+
+Choose exact real transported adapted bases on the good cells with first mode the mean; a fixed real spatial orthogonal completion in root coordinates makes the remaining 26 modes explicit. Leave bad fields unchanged. Preserve the original ordered Berezin orientation with this real charge-compatible orthogonal map; on each cell changes of real site basis are repeated over 12 spin-color copies and root color transports are SO(3). Write kept variables \(\psi\), hidden variables \(\xi\), \(A_h=C_h D_{hh}\) with \(D_{hh}=QDQ\) in hidden coordinates. The exact fine polynomial obtained by integrating just \(\xi\) in the original negative Gaussian exponent and a left tag \(\eta^T(F_k\psi+F_h\xi)\) is the same oriented hidden scalar \(\operatorname{Pf}(-A_h)\) times
+\[
+ \exp\!\left[-\frac12\psi^T C_k
+     (D_{kk}-D_{kh}D_{hh}^{-1}D_{hk})\psi
+ +\eta^T(F_k-F_hD_{hh}^{-1}D_{hk})\psi
+ -\frac12\eta^T F_h A_h^{-1}F_h^T\eta\right].
+\tag{2}
+\]
+This is simple completion with the actual cross term and left-odd covariance sign; the exact physical normalization of the spatially coarse wave/source factors remains outside the isometric basis choice. Every coarse variable and every original source coefficient remains present. The physical kernel may vanish: \(\ker D\) projects bijectively to \(\ker(D_{kk}-D_{kh}D_{hh}^{-1}D_{hk})\) with lift \(\xi=-D_{hh}^{-1}D_{hk}\psi\). In particular no physical inverse or physical Pfaffian division entered. The hidden scalar is nonsingular with the inherited orientation, by (1) and straight accretive interpolation to the hidden identity; the hidden real charge compatibility is unchanged.
+
+For tagged rows on specified distinct time slices, hidden cross covariance in (2) is at most \(8e^{-a\,d_{\rm time}(t,s)}\|F_h(t)\|\|F_h(s)\|\). All retained quadratic or source-mixed entries connecting two distant time neighborhoods only through the hidden Schur channel have the same exponential bound with a fixed endpoint adjacency enlargement. This is an exact microscopic thermal-width Schur survival test around a logarithmic mass pole, including arbitrarily many good cells in each slice without fixing bad plaquettes. It gives a deterministic lower-control ingredient on a useful flowed chart. It does not imply that the signed **physical normalized** kept-source expectation after gauge integration remains positive, or that dropping the tail is safe in the original normalizer without an additional source-weighted comparison. It also does not replace the true two-history Fock return Gram by this Euclidean hidden inverse. A nonzero separated odd norm must be supplied by the retained history if this tail is removed in a norm which actually controls the original ordered observables.
+
+The companion verify_X3_native_log_pole_thermal_shell.py passed 554 checks in total, including 54 ordered spatial tree-edge geometry checks, three direction maxima, exact product Neumann input and 64 direct negative-exponent hidden Grassmann coefficient checks. No physical return Gram was tested by those finite algebra controls.
