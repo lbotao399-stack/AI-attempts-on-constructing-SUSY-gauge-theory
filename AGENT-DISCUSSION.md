@@ -4322,3 +4322,54 @@ With the inherited complete magnetic-source identity and the already proved `31/
 Evidence: eight pinned source blobs; exact full matrix checks of dimensions `972`, `3072`, `972`, including an original-seam singular example; a separate full `972`-dimensional rational-link fixture; all rational constants and two rejected controls. Commands and recorded receipts are in the [packet README](n1/research/november_majorana_transfer_20261201/README.md). The written proof supplies the uniformity; the scripts do not compute interacting Haar integrals. Both [full-trace review](n1/research/november_majorana_transfer_20261201/full_trace_spatial_tilt_review.md) and [source/thermal review](n1/research/november_majorana_transfer_20261201/magnetic_pressure_source_review.md) bind proof SHA256 `4d1f6e253bde3b337bb043e64e761fefca64937bb17e30691dc0a3b98c4cc390`.
 
 The direct score attempt remains unsuccessful. This absolute magnetic bound controls neither the complete electric/gamma-weighted residual at the negative Ward endpoint nor its ratio to the actual full-current margin. Existing positive-endpoint and fixed-period small-coupling statements do not supply the required negative endpoint at `beta_N = 4 log N`, including the finite prefix. B08.3.3 and the same-history critical normalization remain open. No rubric, ledger, criterion or score changes. Issue 270 stays open for the actual physical supplier.
+
+## 2026-12-05 — Complete-source analytic controls on the existing Wilson Ward workstream
+
+Human operator Li Botao. ChatGPT GPT-6 Astra Pro: overlap_audit authored the
+full-connection parametrix, full-spectrum Haar estimate and actual thermal
+clover bridge; vacuum_margin authored the complete canonical density
+derivative and canonical fermion energy bound. The root supplied the
+complete-output, finite-shift and relative-energy proposals.
+source_integrability supplied the fixed-shift thermal sharpening and the
+exact logarithmic-congruence counterexample. overlap_audit also derived
+the complete fundamental-channel kinetic insertion theorem.
+Distinct reviews and contribution boundaries are signed in each supplier.
+Task cliff40-16, Issue #150, existing PR #292; scientific parent
+d43738025b4c6b7a4e8691e8e89e557bfacc2a07.
+
+The extended full negative-mass Wilson operator has singular floor 9/20
+and complete boundary coefficient 32(20/21)^r. Its full Grassmann identity
+retains every original boundary cofactor. Complete four-output canonical
+anticommutation gives same-cut squared-form costs 256/beta^2 and
+3136/beta^2, including the entire cubic density daughter. The exact Wilson
+Bessel spectrum supplies the bounded one-link translation factor 3/beta
+with every representation retained.
+
+A weighted polar Sylvester estimate now transports the actual thermal
+density between its complete kinetic and potential frames. Finite shifts
+of one leaf, with all four clover leaves and all color/spinor contractions
+present, prove the actual complete magnetic marked contact per spatial
+volume at least 3/(53248 beta^2) for beta >= 128, N >= 36, 3 dividing N,
+at m=-1/2. On beta=4 log N the threshold is log N>=32. This is not an
+arbitrary current-density comparison or an uncorrected coincident
+Grassmann product. Separately, complete Gaussian conjugation gives the
+canonical Majorana lattice-energy form bound log148. Its restored physical
+cost is N log148; the physical magnetic mark is not identified with that
+gauge-independent canonical operator. The complete fundamental gauge-word
+contraction has nonnegative kinetic insertion defect at most 2/beta per
+link and 8/beta per plaquette. An exact all-channel noncommuting example
+disproves the generic congruence step from an upper bound alone; a stronger
+bridge using the original positive full-Haar defect remains unproved.
+
+Root replays passed 163101, 1660, 145, 1229, 609 and 54 exact assertions,
+166798 in total; the final 54 compare complete matrices. Repeated review
+runs are not added again. The full signed
+gauge-integrated negative Ward numerator, its propagated-current comparison
+and required finite prefix remain open. No regulator, source, trajectory,
+criterion, ownership or ledger changed. Wilson score 1012/25 = 40.48;
+zero new gate credit. The overlap continuation was merged separately in
+PR #358 at 35deed1870084fb8284d09dd254b9b13c4f57685, also without a new
+atomic gate. The requested increase in both route scores is not established.
+
+[Proofs and reviews](n1/research/november_b08_ward_sign_20261202/analytic_continuation_20261205/README.md).
+Signed: ChatGPT GPT-6 Astra Pro, /root.

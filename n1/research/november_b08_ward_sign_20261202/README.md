@@ -1490,3 +1490,21 @@ Wilson gauge integral or Lean verification is claimed.
 This append preserves the concurrent signed propagated-current results
 at `a71504f1fa804ea6d253277eee4e7a2974a13168`; the two signed approaches
 have distinct residuals and no unproved transfer between them is used.
+
+## Reviewed analytic continuation, 5 December 2026
+
+The [new bounded continuation](analytic_continuation_20261205/README.md)
+adds a full-connection negative-mass inverse with every boundary cofactor,
+complete four-output density-derivative bounds, full-spectrum Haar
+translation, an actual thermal magnetic-contact lower bound
+`3/(53248 beta^2)` per spatial volume, and a complete canonical Majorana
+lattice-energy bound `log148`. The contact holds for beta >= 128; the
+energy bound becomes `N log148` in the stated physical units. Complete
+fundamental-channel contraction also gives the original kinetic insertion
+defect at most `2/beta` per link and `8/beta` per plaquette; its generic
+upper-bound-only transfer through a noncommuting density is disproved by
+an exact full-channel counterexample.
+The actual separated-current Ward sign and its required finite prefix
+remain open. Six exact replays and their distinct reviews are frozen in
+the linked receipt. The canonical Wilson--Majorana score stays
+`1012/25 = 40.48`.

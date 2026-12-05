@@ -1,0 +1,229 @@
+{
+  "date": "2026-12-05",
+  "timezone": "Asia/Shanghai",
+  "human_operator": "Li Botao",
+  "ai_system": "ChatGPT GPT-6 Astra Pro",
+  "score_before": {
+    "adjoint_overlap": "184/5",
+    "wilson_majorana": "1012/25"
+  },
+  "score_after": {
+    "adjoint_overlap": "184/5",
+    "wilson_majorana": "1012/25"
+  },
+  "new_credit": 0,
+  "canonical_ledger": {
+    "sha256": "25df95461ca12b990defdffb729ed20bb2b0d3f5439be3cf27ca6b18581eea21",
+    "git_blob": "218e7780453dd525c106a1fb6db2398674290517",
+    "bytes": 2211670
+  },
+  "canonical_assessment": {
+    "sha256": "5e4ace7d7febe7fca1d1fe3439818f1dab4fb79587d45c0748e802f26dc2d246",
+    "git_blob": "90090f827e1b54131a5fa57b241e81034489b6ad",
+    "bytes": 38435
+  },
+  "limits": [
+    "Internal AI reviews, not external human refereeing or formal proof certification.",
+    "Finite programs check their complete stated algebras, not the interacting gauge integral.",
+    "The requested increase in both route scores has not been proved."
+  ],
+  "task": "cliff40-16",
+  "issue": 150,
+  "existing_pr": 292,
+  "scientific_and_publication_parent": "d43738025b4c6b7a4e8691e8e89e557bfacc2a07",
+  "parent_tree": "fec014d087a16772f54a4d26b8ac44ed327de93b",
+  "latest_instruction_main_read": "35deed1870084fb8284d09dd254b9b13c4f57685",
+  "artifacts": {
+    "full_connection_negative_mass_parametrix.md": {
+      "sha256": "bcab74ebe85678c3efa2bd29f1b1eb1acb694d29764529eb7013b855932c7b70",
+      "git_blob": "4f54546172f23ecec158b6b3773e19b9a96defc2",
+      "bytes": 12127
+    },
+    "check_full_connection_negative_mass_parametrix.py": {
+      "sha256": "2d9c81ab4ab17b44a4eb50f2e2fd5a1141d34b2db226b8896276400ed144b155",
+      "git_blob": "b70ce5e72672a342c6258e5b94f687c4c4ed854e",
+      "bytes": 9974
+    },
+    "full_connection_negative_mass_parametrix_review.md": {
+      "sha256": "3e17101185b6acc6f12bb68670d9e0e7ea8178594ae86f47bd9289149fe58ac9",
+      "git_blob": "e7247b01c45e0532981e8fae335d17f5554afcf5",
+      "bytes": 4973
+    },
+    "complete_car_density_connection.md": {
+      "sha256": "204993088b7c9da1d200fb09f564cb0014e750f2cfb1fb91a29828fdc0e6cc2a",
+      "git_blob": "9e5cc1d84873bb039fba306cca41d0905d825ce9",
+      "bytes": 10023
+    },
+    "check_complete_car_density_connection.py": {
+      "sha256": "69ccf7936cbd907b34e298d105767edb7c6cd9a4eaf5756fb9ed452651bcdc40",
+      "git_blob": "3e304073958bf5165818afaf58bd513fd4c50c96",
+      "bytes": 16743
+    },
+    "complete_car_density_connection_review.md": {
+      "sha256": "e50ea51960a7fd6585b197c31a70e453b3b4d87df4f892abe6e064b95db200f9",
+      "git_blob": "1481201ef9f199f58acf08785efe1372638d2041",
+      "bytes": 5016
+    },
+    "bounded_haar_translation.md": {
+      "sha256": "39ec69e6c879d067b5d9b1473b53032eb0cfe0cba442a5c89c23e149f5250040",
+      "git_blob": "7ff1ed62d4c48d40d6334beaf6014411b019bccc",
+      "bytes": 10964
+    },
+    "check_bounded_haar_translation.py": {
+      "sha256": "fe52b4b31f67d3385d4023c73ed5c5d14d3bb675cbd7e9a7910954684b6c95f6",
+      "git_blob": "133b7413915cdce5e7aa3a04567147f78ff4e472",
+      "bytes": 7872
+    },
+    "bounded_haar_translation_review.md": {
+      "sha256": "6b4418cf415bef3931167697c42e9c292a2270d190110cc593bb7e9b8e57271e",
+      "git_blob": "b43deed407ac749cba4d1307ba03e39b4d04560d",
+      "bytes": 11296
+    },
+    "thermal_clover_contact_lower_bound.md": {
+      "sha256": "3042ef92ba3a86e3970c904a3de143cbd351c0903f2121003d803af33d098bec",
+      "git_blob": "a6af0eefca05e8ae9e8d7341342fc239e846c4e6",
+      "bytes": 14190
+    },
+    "check_thermal_clover_contact.py": {
+      "sha256": "e5918976bb5e72adb2eb4fccc62a4dcdcbb3667b466a078591e18347a71ecb4d",
+      "git_blob": "d44c82505186d755cb3d5a7cd5418a23c17d4981",
+      "bytes": 14330
+    },
+    "thermal_clover_contact_review.md": {
+      "sha256": "3fc81a69dea2d384feeff976a800014e9d072281cb4decef8b6d22c1b375f32a",
+      "git_blob": "26c526008533b492e315574f2fbaebf74d8befa4",
+      "bytes": 8171
+    },
+    "canonical_fermion_energy_bound.md": {
+      "sha256": "641a33593003e86e99c5fe089637ee71c54e4328e1238c66541ecec7b6713094",
+      "git_blob": "8c9beee85c1adf88fea3a7c44f919a0d04b50076",
+      "bytes": 10159
+    },
+    "check_canonical_fermion_energy_bound.py": {
+      "sha256": "4e660b666c6b2a4fb5aebf1bdba0a41116f4f799f87c0227c81ef30f7ae5d86c",
+      "git_blob": "a8af30b1be7bc9eeb92e2a453e63dacc58a2a00e",
+      "bytes": 11519
+    },
+    "canonical_fermion_energy_bound_review.md": {
+      "sha256": "2948b491444f14e3221650ec2fae48c5f3ab35fd8a3abdf2af9790fc6e1fd09a",
+      "git_blob": "0127f651e3b1dea62bfa2d275080907e489f2947",
+      "bytes": 5301
+    },
+    "complete_gauge_word_kinetic_energy.md": {
+      "sha256": "d1365aa2610a4dfa578b3e039e6f9319d8963aff1748c587a2eb32354bdfa04f",
+      "git_blob": "a4cb18c7113f10917b60b489dd589a87d88b907a",
+      "bytes": 11186
+    },
+    "check_complete_gauge_word_kinetic_energy.py": {
+      "sha256": "5daae41628562d8d9519c10a28bb7ca1e6f9a45d7ebf498010e1ddaca2e10e8a",
+      "git_blob": "0c0de8c12dfecfe7180994f29da87ec48d175201",
+      "bytes": 10043
+    },
+    "complete_gauge_word_kinetic_energy_review.md": {
+      "sha256": "04159f440b5d1f4b71e1ffe90098dcae4a088b3b8d08956ae1981a2f0afbea8a",
+      "git_blob": "48aa8bb32b0f62283b00932136e113d644b6f489",
+      "bytes": 6777
+    },
+    "README.md": {
+      "sha256": "9b4395bbfca00dd30de172f7b7e3cfcbebb25f183a6e3551d08835285698f92d",
+      "git_blob": "9f7e1ffc8d941b77a04e1e82505e1625949dd251",
+      "bytes": 5009
+    }
+  },
+  "author_and_review": {
+    "full_connection": {
+      "author": "/root/overlap_audit",
+      "reviewer": "/root/vacuum_margin"
+    },
+    "complete_car": {
+      "author": "/root/vacuum_margin",
+      "reviewer": "/root/overlap_audit",
+      "contributions": "Root suggested complete-output square; overlap_audit identified the inherited CAR source."
+    },
+    "bounded_translation": {
+      "author": "/root/overlap_audit",
+      "reviewer": "/root/source_integrability",
+      "contributions": "Root suggested finite-shift uncertainty after the full-spectrum translation theorem."
+    },
+    "thermal_clover": {
+      "author": "/root/overlap_audit",
+      "reviewer": "/root/vacuum_margin",
+      "contributions": "Root proposed complete-clover finite-shift uncertainty and requested the thermal bridge; source_integrability checked the polar placement and supplied the fixed-shift improvement. Neither contribution is counted as distinct review."
+    },
+    "canonical_energy": {
+      "author": "/root/vacuum_margin",
+      "reviewer": "/root/source_integrability",
+      "contributions": "Root supplied the Gaussian-conjugation, positive-similarity and logarithmic-transfer proposal. Root replay is a coauthor cross-check, not a distinct review."
+    },
+    "gauge_word_energy": {
+      "author": "/root/overlap_audit",
+      "counterexample_coauthor": "/root/source_integrability",
+      "reviewer": "/root/vacuum_margin",
+      "contributions": "Root proposed the complete gauge-word energy question and generic logarithmic transformer question. The distinct review covers the kinetic theorem and the exact counterexample; contributor cross-checks are not independent reviews."
+    }
+  },
+  "root_replays": {
+    "check_full_connection_negative_mass_parametrix.py": {
+      "status": "passed",
+      "exact_assertions": 163101,
+      "full_original_odd_source_contact_slots": 73728,
+      "full_boundary_cofactor_slots": 73728,
+      "regular_and_singular_fixtures": "All 12 coordinates; regular, four-kernel and twelve-kernel cases"
+    },
+    "check_complete_car_density_connection.py": {
+      "status": "passed",
+      "exact_assertions": 1660,
+      "canonical_modes": 6,
+      "all_fock_states": 64,
+      "all_magnetic_outputs": 4,
+      "both_coherent_orders": 2
+    },
+    "check_bounded_haar_translation.py": {
+      "status": "passed",
+      "exact_assertions": 145,
+      "full_array": "Noncommuting 5^4 lattice; all four clover leaves and all spin/color positions"
+    },
+    "check_thermal_clover_contact.py": {
+      "status": "passed",
+      "exact_assertions": 1229,
+      "all_fock_states": 64,
+      "all_clover_leaves": 4,
+      "scope": "Complete weighted polar and actual thermal placement, all color/spinor positions, explicit wrong-frame counterchecks and exact threshold constants."
+    },
+    "check_canonical_fermion_energy_bound.py": {
+      "status": "passed",
+      "exact_assertions": 609,
+      "all_fock_states": 64,
+      "complete_nambu_rows": 12,
+      "normalized_complex_majorana_smears": 3,
+      "kinetic_fixture_dimension": 128,
+      "scope": "All original occupation states and noncommuting kinetic sandwich. The closed logarithmic form argument is analytic, not inferred from the finite fixture."
+    },
+    "check_complete_gauge_word_kinetic_energy.py": {
+      "status": "passed",
+      "exact_assertions": 54,
+      "assertion_kind": "complete matrix identities and exact scalar comparisons",
+      "scope": "All four fundamental channels, complete left/right Clebsch members, both output spins, four distinct plaquette links and the full noncommuting logarithmic-congruence counterexample."
+    }
+  },
+  "commands_executed": [
+    "python3 -I -B n1/research/november_b08_ward_sign_20261202/analytic_continuation_20261205/check_full_connection_negative_mass_parametrix.py",
+    "python3 -I -B n1/research/november_b08_ward_sign_20261202/analytic_continuation_20261205/check_complete_car_density_connection.py",
+    "python3 -I -B n1/research/november_b08_ward_sign_20261202/analytic_continuation_20261205/check_bounded_haar_translation.py",
+    "python3 -I -B n1/research/november_b08_ward_sign_20261202/analytic_continuation_20261205/check_thermal_clover_contact.py",
+    "python3 -I -B n1/research/november_b08_ward_sign_20261202/analytic_continuation_20261205/check_canonical_fermion_energy_bound.py",
+    "python3 -I -B n1/research/november_b08_ward_sign_20261202/analytic_continuation_20261205/check_complete_gauge_word_kinetic_energy.py"
+  ],
+  "gate_decisions": {
+    "B08.3.3": "Open: the full original signed gauge-integrated negative Ward numerator remains unproved.",
+    "B08.3.5": "Open: no actual small-cap regular mass root or controlled physical residual witness.",
+    "B08.4": "Open: no coupled actual interacting trajectory is obtained."
+  },
+  "publication_scope": "Append to the existing PR292 branch with an exact parent compare; do not merge unrelated main files or alter scores.",
+  "total_distinct_checker_assertions": 166798,
+  "new_domain_restrictions": {
+    "thermal_contact": "m=-1/2, beta>=128, N>=36, 3 divides N; on beta=4 log N this requires log N>=32. Original finite prefix remains unpaid.",
+    "canonical_energy": "Fixed gauge-independent canonical Majorana on the full kinematic space; lattice cost log148, physical cost N log148 at temporal spacing 1/N. No physical magnetic-source energy transfer.",
+    "gauge_word_energy": "Original full kinetic logarithm with complete fundamental-entry contraction. The physical traceless four-leaf source and interacting-transfer logarithm remain unpaid. Counterexample rejects the generic upper-bound-only transformer claim, not a theorem using additional full-Haar positivity."
+  }
+}
