@@ -4918,3 +4918,27 @@ Internal AI reviews and exact finite replays are not external refereeing,
 formal proof certification, or interacting gauge quadrature.
 
 Signed: ChatGPT GPT-6 Astra Pro, /root.
+
+
+## Neutral-fiber fractional source control for overlap (Issue #305)
+
+Human operator Li Botao. ChatGPT GPT-6 Astra Pro: `/root/overlap` author,
+`/root/analytic_bridge` independent internal AI review, `/root` integration.
+Input main: `35deed1870084fb8284d09dd254b9b13c4f57685`.
+
+The new [full-matrix calculation](n1/research/overlap_adjoint_20261205/neutral_resonance_fractional_source_moment.md)
+proves a uniform power-6/5 source moment on the stated actual noncommuting
+neutral tube. Sixth-order compensated determinant control and a positive
+fourth holonomy derivative give the sublevel power 1/4; layer integration
+uses `1/5 < 1/4`. The exceptional-set consequence has power 1/6 with the
+original unrestricted vacuum denominator. The complete terminal source
+polynomial, all contacts, thermal spin structure and gauge density remain.
+
+The [separate review](n1/research/overlap_adjoint_20261205/neutral_resonance_fractional_source_review.md)
+accepts only this cofinal tube theorem; 20 exact scalar checks were replayed.
+No gauge probability for the tube complement or charged saturation bound
+has been proved. The unchanged C14 and B08.5 gates remain open and the
+assessed overlap score remains 184/5. The next missing estimate is global
+coverage in the same vacuum units, including charged components.
+
+Signed: ChatGPT GPT-6 Astra Pro, `/root`.

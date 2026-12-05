@@ -1,0 +1,97 @@
+{
+  "task_issue": 305,
+  "task_id": "overlap-adjoint-20261205",
+  "route": "adjoint_overlap",
+  "milestone_supplier": "C14",
+  "human_operator": "Li Botao",
+  "ai_system": "ChatGPT GPT-6 Astra Pro",
+  "author": "/root/overlap",
+  "independent_internal_ai_reviewer": "/root/analytic_bridge",
+  "integration_and_replay": "/root",
+  "instruction_and_scientific_input_commit": "35deed1870084fb8284d09dd254b9b13c4f57685",
+  "input_tree": "b984666d033ccc134d239c58059469faa5adb13e",
+  "scope": "Uniform power-6/5 complete-source moment on the original cofinal full-dimensional noncommuting neutral tube, and exponent-1/6 exceptional-set bound with the original unrestricted vacuum denominator. The tube complement and charged-sector saturation are not controlled.",
+  "unchanged_score": {
+    "numerator": 184,
+    "denominator": 5
+  },
+  "new_score_credit": {
+    "numerator": 0,
+    "denominator": 1
+  },
+  "artifacts": [
+    {
+      "path": "n1/research/overlap_adjoint_20261205/neutral_resonance_fractional_source_moment.md",
+      "sha256": "b56f27fd08434217f813f1b5c718b6bc07471aa71d978cc179a7c7b48dc4ff80",
+      "git_blob_sha": "fa9108553b555ca5e35fb903a89b4a25b88a1cf3"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/check_neutral_resonance_fractional_moment.py",
+      "sha256": "0f92ef19ef0fd67e353027a04a54a61fb8ccb1ebf29a6ad47b2d2a874954f047",
+      "git_blob_sha": "957738202a640607bd5a03a3959f799640298bdb"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/neutral_resonance_fractional_source_review.md",
+      "sha256": "c91324e9178799bfb0bba60ac707d94f0ec6cf389e687b1d08d5aad11d825b85",
+      "git_blob_sha": "c34ef522b2ee141b5a1b3dc9382c7abe9fb7ab8d"
+    }
+  ],
+  "source_inputs": [
+    {
+      "commit": "35deed1870084fb8284d09dd254b9b13c4f57685",
+      "path": "n1/research/overlap_adjoint_20261205/thermal_resonance_rough_energy.md",
+      "git_blob_sha": "a63d3823ba6eec21b496dbcd1cad8553280aa7ad",
+      "sha256": "a793100523501e1948a450e3b63e7406db2bc9851eb6e5e424dda3b995dcbd82"
+    },
+    {
+      "commit": "35deed1870084fb8284d09dd254b9b13c4f57685",
+      "path": "n1/research/overlap_adjoint_20261205/thermal_resonance_noncommuting_fibers.md",
+      "git_blob_sha": "b837cd9eee80fd21d4ecef4dc16f571f5d74a9d7",
+      "sha256": "6f3396b12fa18e76ad1d2a4fe4254a4869b5eb5d4e07726591d03a0613a76c6c"
+    },
+    {
+      "commit": "35deed1870084fb8284d09dd254b9b13c4f57685",
+      "path": "n1/research/overlap_adjoint_20261205/thermal_resonance_conditional_source.md",
+      "git_blob_sha": "cfd2e88b49742daeb6417bc02188e26e4f9c798b",
+      "sha256": "5ad22993ea757b40fcf3e87e390322a5aac7046ac4c35d41f018a543ba165f1b"
+    },
+    {
+      "commit": "35deed1870084fb8284d09dd254b9b13c4f57685",
+      "path": "n1/research/overlap_adjoint_20261205/thermal_resonance_source_moments.md",
+      "git_blob_sha": "9538127ecd399815b814449ef60e3a627f359d7e",
+      "sha256": "0273cbd607af923b2350b23f4c4af0b501271415e4f92e67252532b73e379edc"
+    },
+    {
+      "commit": "35deed1870084fb8284d09dd254b9b13c4f57685",
+      "path": "n1/research/overlap_adjoint_20261205/compensated_physical_mass.md",
+      "git_blob_sha": "c8286a28a32efaaf27dea29e584696cce21b4e19",
+      "sha256": "25e8074d2ae9c7bd8068d82aec6d6dac2326adf62a0a3a28d6c0267b1b3252d7"
+    },
+    {
+      "commit": "35deed1870084fb8284d09dd254b9b13c4f57685",
+      "path": "n1/research/overlap_adjoint_20261205/terminal_normalization_equivalence.md",
+      "git_blob_sha": "ef6705e3d242dbf45e254e813260a56b1f1575b1",
+      "sha256": "2c5f16f6f0785e966a2e7cea92aa8c064eb5b0356a16655db034529e13bff10d"
+    },
+    {
+      "commit": "35deed1870084fb8284d09dd254b9b13c4f57685",
+      "path": "n1/research/overlap_adjoint_20261205/spectral_mass.md",
+      "git_blob_sha": "a810a09999f758d7e4cd4db668409fff03e6bf27",
+      "sha256": "5e675e5ff11d177a23dff6f4f418949cb137157bdc3899e77d9729dd9e6da2b7"
+    }
+  ],
+  "validation": {
+    "command": "python3 -I -B n1/research/overlap_adjoint_20261205/check_neutral_resonance_fractional_moment.py",
+    "root_replay_exit_code": 0,
+    "root_replay_output": "20 exact scalar checks passed; analytic and global scope not certified.",
+    "distinct_exact_assertions": 20,
+    "uniform_analytic_scope": "Written proof and independently attributed mathematical review; the finite checker does not establish the gauge integral or cutoff uniformity.",
+    "no_field_projection_or_representation_truncation": true,
+    "all_original_terminal_words_and_contacts_retained": true,
+    "original_global_vacuum_normalization_retained": true
+  },
+  "index_provenance": {
+    "method": "Exact parent path metadata with hash-verified generator, archive and title-source bytes. Parent index reproduced byte-for-byte before adding this packet. Empty metadata placeholders were used only for index file counting, never as scientific source evidence.",
+    "parent_index_blob": "ca0416d740c002cb413968e530a464e7b2451069"
+  }
+}

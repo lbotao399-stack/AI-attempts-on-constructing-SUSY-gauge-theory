@@ -308,3 +308,27 @@ actual local-action remainder. The certified length choice gives the
 factor `N^(-11/10) beta^(-4)` in the displayed first-lift source units.
 The original residual vacuum mean remains open. See the distinct reviews
 and [receipt](analytic_control_receipt.json). Both route scores are unchanged.
+
+
+## Reviewed fractional source moment on the original neutral fibers
+
+Human operator Li Botao; ChatGPT GPT-6 Astra Pro. Author `/root/overlap`,
+independent internal AI reviewer `/root/analytic_bridge`, integration `/root`.
+Scientific input: `35deed1870084fb8284d09dd254b9b13c4f57685`; Issue #305.
+
+[The complete-matrix proof](neutral_resonance_fractional_source_moment.md)
+uses the exact compensated-mass cancellation and the actual fourth holonomy
+derivative to prove a uniform moment of power **6/5** on the declared
+cofinal full-dimensional noncommuting neutral-resonance tube. It yields an
+exceptional-set source bound of power **1/6** in the original unrestricted
+vacuum normalization. The original source words and all contacts remain.
+The arbitrary affine gauge tilt is controlled on the required anisotropic
+transverse widths. No new field projection is introduced.
+
+[Independent mathematical and scope review](neutral_resonance_fractional_source_review.md)
+accepts this bounded theorem. The [checker](check_neutral_resonance_fractional_moment.py)
+passes **20 exact scalar assertions**; the
+[receipt](neutral_resonance_fractional_source_receipt.json) pins every source
+and artifact. The complement of the tubes and charged saturation components
+remain unbounded. This continuation does not close C14 or B08.5; the score
+remains exactly **184/5 = 36.8**.
