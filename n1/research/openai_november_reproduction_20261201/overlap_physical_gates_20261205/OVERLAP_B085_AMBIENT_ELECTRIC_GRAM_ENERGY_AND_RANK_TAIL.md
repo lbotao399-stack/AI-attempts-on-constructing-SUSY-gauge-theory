@@ -1,0 +1,26 @@
+# Actual ambient soft-electric energy, rank, and complementary enstrophy bounds
+
+Use physical AP massless #325 at β=4logN, the actual literal clover and exact ++ Gram G(p) of the original signed-electric test. D_m below is only an auxiliary comparison via the *same-history* physical GW mass polynomial. No mass substitution in the target row and no altered physical partition. Denote V=N⁴ and ℰ=Σ_p(1−Tr U_p/2). Divide every Z by the common product of maximal gauge weights; this field-independent convention cancels from all ratios.
+
+## Match pure-gauge and original massless powers in pressure
+
+The existing accepted radial Remez pressure lower is Z_0(β)≥e^(−CV) β^(−3(3V+1)/2). A short pure-gauge upper with the matching coefficient needs no inference about fermion conditional laws. In exact axial gauge set U_1(x)=I for x_1=0,…,N−2, separately on every 1-direction periodic line, leaving the true closing holonomy. Haar tree elimination is an exact unit-Jacobian disintegration and does not modify the AP spin seam (we use only pure-gauge upper). For j=2,3,4 retain only 1j plaquettes at x_1=0,…,N−2; all omitted normalized weights ≤1. The retained plaquette is U_j(x_1+1, x_perp)U_j(x_1,x_perp)^* up to orientation, and the sets of U_j variables at fixed j and x_perp are disjoint. Successive Haar quotient substitutions make all 3(N−1)N³ retained plaquettes independent for this upper integral, including arbitrary original closing holonomies and interval endpoints. A single radial Wilson-plus-w integral is ≤C β^−3/2 by the fundamental Haar cap and w≤w(I). Thus Z_g(β)≤(C β^−3/2)^{3(N−1)N³}. The lost O(N³ log β) is O(V) at β=4logN, and also when the pure-gauge upper uses β/2. Hence
+ Z_g(β)/Z_0(β) ≤ e^(CV),   Z_g(β/2)/Z_0(β) ≤ e^(CV).
+This is only a pressure ratio; no gauge/Pf factorization is claimed.
+
+For physical 0≤m≤1, the GW singular circle gives p_D≤p(D_m)≤1 pointwise, with canonical positive orientations. Consequently under the true auxiliary mass-m physical law E_m exp(βℰ/2)≤e^(CV), by simply using p(D_m)≤1 in the numerator and Z_m≥Z_0 in the denominator. In particular E_m ℰ≤CV/β uniformly, and E_m(ℰ/V)^j≤C_j β^−j. The original β and all fundamental collar factors remain; β/2 is only the pressure comparison in the upper.
+
+## Original electrical Gram and enstrophy, in original normalized units
+
+Let R_m=Z_m(β)/Z_0(β). At any invertible field each physical singular pair contributes factor σ to p_D and sqrt(σ²+m²(1−σ²)) to p(D_m). Also |K|=sqrt(1−σ²)/σ. On a single singular pair the latter is canceled with
+ p_D |K| ≤ m^−1 p(D_m)
+as an operator bound (independently for every eigenvalue), all other mass Pf factors nondecreasing. In the original untwisted A09 sector, the overlap index is divisible by four and each chiral nullity is even. Thus any nontrivial kernel has at least four slots and these raw two-source cofactors vanish on those fields. This argument does not apply to an arbitrary singular overlap matrix with only two zero slots. The literal Fourier map J_E(p) satisfies ||J_E(p)||_HS²≤C ℰ/V at every p by one exact sum of squares over distinct fine sites, since each coefficient is a bounded sum of actual fundamental plaquette chords. Spectral and spin restrictions can only lower this norm. Thus for every exact mode individually in the original measure,
+ G(p)≤ C R_m/(mβ).
+The exact AP excess E_ex=Σ_p (q(p)−q_0)G(p) in the stationary harmonic note obeys E_ex≤C N R_m/(mβ), as does the total Σ_p G(p). Unlike a pure-gauge estimate these bounds retain the true original partition in R_m. They do not assert a useful uniform R_m at any m for the signed-clock scale, and even a bounded R_m does not enforce the requisite directed first-pair excess or mesoscopic coherence. They are explicit positive ambient enstrophy bounds, not signed comparisons.
+
+There is additionally a detector-free exponentially strong large-rank complement. Let d_μ(U)=rank 1_{|D|<μ}, for 0<μ<1/2. The positive p_D contains d_μ/2 singular pair factors ≤μ; a single soft inverse factor removes at most one of them. All others are ≤1. Hence p_D ||K 1_{|D|<μ}||≤μ^(d_μ/2−1) on the nonempty low band. For E={d_μ≥D_*}, carrying out the same literal Gram map and actual gauge pressure yields
+ G(p;E) ≤ C β^−1 exp(CV) μ^(D_*/2−1),
+ E_ex(E) ≤ C N β^−1 exp(CV) μ^(D_*/2−1).
+The pure-gauge expectation of deficit used here has the same uniform bound by the preceding mass-m estimate at m=1. The soft filter can only improve magnitudes. Thus for μ=log²N/N a fixed sufficiently large multiple D_* of V/log N permits discarding this complementary sector with error e^(−cV) in original physical units, uniformly for all native signed-clock contributions by triangle. This is ambient and does not presume that the high-rank histories resemble magnetic profiles. It controls a rank-defined sector only.
+
+Finally E_phys Σ_pairs log(1/σ)≤log(Z_g/Z_0)≤CV: the left side subtracts from log(Z_g/Z0) in the exact nonnegative relative entropy of physical W p_D / Z0 versus pure gauge W/Z_g. Integrability follows from x log(1/x) bounded for finite volume and p_D∈[0,1]. In particular E_phys d_μ≤CV/log(1/μ), compatible with the rank cutoff rather than an assumption of microscopic rank. A quantitative sign contrast on low and intermediate ranks, or a uniform true mass-pressure and actual AP enstrophy improvement, remains unresolved. No GitHub writes.

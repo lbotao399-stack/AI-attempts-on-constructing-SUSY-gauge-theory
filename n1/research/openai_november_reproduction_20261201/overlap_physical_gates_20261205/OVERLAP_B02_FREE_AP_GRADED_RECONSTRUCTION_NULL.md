@@ -1,0 +1,35 @@
+# Free AP reconstruction has exact null source rows despite physical and terminal gaps
+
+This is a B02 **scope obstruction** and a directional conditional estimate, not a negative B02 result. It uses the genuine free adjoint Majorana overlap \(r_W=M=1\), physical AP temporal topology, original Majorana Pfaffian orientation and exact graded reflection order. It does not replace the original gauge ensemble or infer an ambient sign. In particular C14 one-particle terminal nonresonance is not coercivity of the B02 reconstruction Gram.
+
+## Exact AP signed arc and reflected null
+
+At spatial momentum zero and \(r_W=M=1\), the true free Wilson sign symbol has modulus one, and on the eigenvalue-\(\sigma=\pm1\) subspace of the temporal gamma the massless half-normalized overlap is
+\[
+ D_\sigma=(I-S_\sigma)/2,\qquad (S_\sigma f)(t)=f(t-\sigma),\qquad S_\sigma^N=-I .
+\]
+The last identity is the exact physical AP sign. Therefore
+\[
+ D_\sigma^{-1}=\sum_{j=0}^{N-1}S_\sigma^j .
+\]
+This is an oriented periodic difference inverse with the original negative wrap, not an inverse with one arc omitted. For the strict link reflection \(t\mapsto1-t\), take positive labels \(t=1,\ldots,N/2\), and their negative representatives \(1-s=0,-1,\ldots,1-N/2\); the cross time displacement \(t+s-1\) lies between 1 and N-1. Both oriented sums are constants through that cross rectangle, with the backward path's original negative AP sign. Thus the cross inverse \(D^{-1}\) is independent of the two positive time labels after reflection at this spatial momentum. The true Majorana covariance \(A^{-1}=D^{-1}C^{-1}\), and the fixed graded reflection matrices/order, only act on spin/color and cannot restore its missing time rank. In the actual free normalized pairing the reflection time-Gram is therefore rank at most one per spin/color at this spatial component; every zero-sum positive-time coefficient has **exact** zero across all reflected zero-momentum rows. There is no claim that a massless propagator is zero on either arc separately. Its fine spectral gap is in fact \(\asymp N^{-1}\); the fixed-resolution terminal remains nonresonant because \(D_b^{-1}=a_b I+b^{-1}Q_b(D^{-1}-I)Q_b^\dagger\) is bounded. Neither fact lifts this physical source null.
+
+This statement can be tested by a genuinely gauge-invariant odd source, not just a color gauge coordinate. Within the positive half, transport each field of a constant spatial packet along actual gauge paths to a common positive-half root, constructing \(\psi_t^a\) for fixed spin row (with the original finite physical row scale, if desired). On free identity links it is the exact spatial zero-momentum fermion in adjoint color a. For distinct positive labels \(t,s,u,v\) use the nonzero ordered polynomial
+\[
+ P=\epsilon_{abc}(\psi_t^a-\psi_s^a)\psi_u^b\psi_v^c .
+\]
+The actual color invariant tensor makes P gauge invariant with the chosen genuine transport. At the free field every same-half Wick contraction vanishes in each nonzero epsilon term by the color delta between distinct color indices. In every remaining cross matching the time-difference row has zero pairing with its reflected zero-momentum row, so the complete physical Majorana Berezin form \(\langle\Theta P\,P\rangle_0\) is exactly zero. No modified positive action and no Pfaffian sign shortcut is needed: the original free Pf is nonzero with its known positive mass-continuation orientation, so this is a statement about the true normalized free form; the sign of each Wick matching is immaterial because its exact factor is zero. This refutes deriving a uniform positive reflected/reconstructed Gram margin for the entire permitted source space merely from fine or terminal nonresonance. A B02 absolute source comparison, or a relative comparison on a correctly quotiented/invariant subspace, is not refuted.
+
+Independent automated replay \`check_overlap_free_AP_graded_null_reconstruction.mjs\` uses exact integer shift matrices for ten cutoffs N=8 through 96 and checks 113,936 AP inverse, opposite-arc, time-null and color/Wick factor identities. No floating eigenvalue, source positivity surrogate, or actual gauge sampling enters the replay.
+
+## Directional conditional stability of the null line under separated actual perturbations
+
+There is also a useful exact algebraic support property. Let v be a spatial zero-momentum source vector with zero temporal sum separately for each spin/color and support in a positive time interval I of length L (in the free spectator geometry). Its free response \(G_0v=D_0^{-1}v\) is supported in the same temporal interval: outside I, each of the two oriented arc coefficients is constant on I and annihilates the sum. Its norm is at most \(C L\|v\|\) by the actual geometric kernel restricted to I. This subspace-specific bound does not use a global reconstruction lower.
+
+Consider an actual change of Wilson links at temporal lattice distance R from I, with both true endpoint donor sign gaps fixed, and original changed overlap inverse \(\|G\|=\|D^{-1}\|\le C N\) on the specified conditional family (for example the independently proved suitably separated full-collar pivots on a free-compatible spectator). No relation between their fluctuating link values is assumed. The exact Wilson sign resolvent difference gives \(\|(D-D_0)P_I\|\le C e^{-cR}\): insert the actual finite-range Wilson difference supported away from I between two true endpoint resolvents; the contour columns propagate distance R before reaching that support. This is a volume-independent operator locality estimate with any number of changed links of bounded degree and common gap. Then \(G-G_0=-G(D-D_0)G_0\) gives, for any reflected row w of physical norm \(O(N^{-1/2})\), and source v of the same norm,
+\[
+ |\langle w,(G-G_0)v\rangle|\le C L e^{-cR}.
+\]
+The \(C^{-1}\) Majorana and Pin factors have norm one and stay in the same positions. The original Pf is the actual normalization at each fixed stable field; under any further **true positive** conditional Pf law meeting these hypotheses the same absolute bound holds after integration, without replacing or factoring its determinant. This is a contraction-level estimate for that source-null class with unchanged source paths. For the cubic above an interacting perturbation could generate same-half color correlations, so this single-line estimate does not by itself assert a cubic product bound; one must separately track Wick terms or their normal-order subtractions. It neither estimates arbitrary non-null original rows nor compares the full ambient half-Gram auxiliary normalization.
+
+No spectral claim survives arbitrary thermal exteriors here, and nothing proves the full B02 cutoff-uniform normalized comparison. The exact null is a useful test of any attempted relative error proof: a uniform reconstruction denominator cannot be inferred from the free AP or retained nonresonance alone. No score change.
