@@ -1,0 +1,8 @@
+# Correlated quadratic source certification and native sign constraints
+
+December 5, 2026, 13:42 UTC overlap research checkpoint. Canonical reviewed map 1.6.0 remains 36.8 overlap and 40.48 Wilson–Majorana. No criterion, score, regulator, or main-branch change.
+
+- **B08.5 numerical proof tool:** one positive-width projected solve now has a quadratic correction and a full Hermitian Loewner residual interval. Certified range splits retain correlation into the small ordered Pfaffian, even with singular target and singular envelope. Independent analytic audit and 2,816 rational checks. This does not itself bound the original gauge-average.
+- **B08.5 sign mechanism:** the actual retained c2 and tau1 anchors take both signs on positive-Haar neighborhoods already inside good native capture, using the actual heat window, native width and both AP branches. Independently accepted as a pointwise sign obstruction; the ambient sign can still be nonzero. A separate exact algebra model explains why Pfaffian suppression alone need not bound terminal mass susceptibility.
+- **C14/X3:** the generic spatial slice stabilizer is central. A quantitative covariant unit-axis obstruction transfers from disjoint SU(2) plaquette products to the original positive augmented and absolute-odd laws using the stated pressure floors. It only excludes having nearly synchronized axes on a positive fraction of slices at polynomial accuracy; the electric cross term can still change sign.
+- **Source transport:** the ambient symmetric seam-kick transfers exactly onto the original Wilson/collar weight. Its remainder is backward leakage measured by the literal absolute mark, not by the vacuum probability. Full graded B02, actual Ward sign, and physical odd-source nonzero remain open.
