@@ -47,4 +47,78 @@ for(let seed=0;seed<24;seed++){
  const hi=sub(scale(M.map((x,k)=>a(x,eye(err)[k])),div(one,lv)),scale(s,div(one,mul(uv,uv))));
  test(psd(centered));test(psd(sub(centered,lo)));test(psd(sub(hi,centered)));test(minus(err,tr(sub(exact,M)))[0]>=0n);
 }
-console.log({checks, visitedReplicaPaths:visited, zeroFibers});
+
+// Accelerated inverse residual: independent recurrence versus expanded polynomial.
+let chebyChecks=0;
+const pmul=(a,b)=>Array.from({length:a.length+b.length-1},(_,j)=>sum(a.map((x,k)=>j>=k&&j-k<b.length?mul(x,b[j-k]):zero)));
+const pval=(v,x)=>v.reduceRight((a,b)=>sum([mul(a,x),b]),zero);
+let U0=[one],U1=[q(2),q(-2)];
+for(let n=1;n<=12;n++){
+ const den=q((n+1)**2),rr=pmul(U1,U1).map(x=>div(x,den)),gg=rr.slice(1).map(x=>minus(zero,x));
+ if(!eq(rr[0],one))throw Error('polynomial inverse extension');
+ for(let j=0;j<=128;j++){
+  const x=q(j,128), y=minus(one,x), u=pval(U1,x), res=pval(rr,x), g=pval(gg,x);
+  let a0=one,a1=mul(q(2),y);
+  for(let k=1;k<n;k++)[a0,a1]=[a1,minus(mul(mul(q(2),y),a1),a0)];
+  if(!eq(u,a1)||!eq(res,div(mul(u,u),den))||!eq(a(res,mul(x,g)),one))throw Error('Chebyshev polynomial replay');
+  if(res[0]<0n||minus(one,res)[0]<0n||g[0]<0n||minus(div(one,den),mul(x,res))[0]<0n)throw Error('Chebyshev bound');
+  chebyChecks+=7;
+ }
+ const next=pmul([q(2),q(-2)],U1).map((x,i)=>minus(x,U0[i]??zero));
+ [U0,U1]=[U1,next];
+}
+
+
+let sharpChecks=0;
+let T0=[one],T1=[one,q(-2)];
+for(let n=1;n<=14;n++){
+ if(n>=2){
+  const fs=T1.map((x,i)=>div(minus(i===0?one:zero,x),q(2*n*n)));
+  if(!eq(fs[0],zero)||!eq(fs[1],one))throw Error('weighted inverse extension');
+  const g=fs.slice(2).map(x=>minus(zero,x));
+  for(let j=0;j<=128;j++){
+   const u=q(j,128), y=minus(one,mul(q(2),u));
+   let z0=one,z1=y;
+   for(let k=1;k<n;k++)[z0,z1]=[z1,minus(mul(q(2),mul(y,z1)),z0)];
+   const res=pval(fs,u),g0=pval(g,u);
+   if(!eq(res,div(minus(one,z1),q(2*n*n)))||!eq(res,mul(u,minus(one,mul(u,g0)))))throw Error('sharp inverse replay');
+   if(res[0]<0n||g0[0]<0n||minus(u,res)[0]<0n||minus(q(1,n*n),res)[0]<0n)throw Error('minimax inequalities');
+   sharpChecks+=6;
+  }
+ }
+ const next=pmul([q(2),q(-4)],T1).map((x,i)=>minus(x,T0[i]??zero));
+ [T0,T1]=[T1,next];
+}
+
+
+let absEnvelopeChecks=0;
+let W0=[one],W1=[zero,q(2)], kpoly=[one,q(-1)];
+for(let m=2;m<=16;m++){
+ const w2=pmul(W1,W1), w4=pmul(w2,w2);
+ if(w4.some((x,i)=>i%2&&x[0]))throw Error('kernel parity');
+ const pp=w4.filter((_,i)=>i%2===0).map(x=>div(x,q(m**4)));
+ const P=pp.reduceRight((A,b)=>{const t=pmul(A,kpoly);t[0]=a(t[0],b);return t},[zero]); // Entries in t^2
+ const int=P.map((x,i)=>div(x,q(2*i+1))), Z=sum(int);
+ if(minus(Z,q(3,8*m))[0]<0n)throw Error('kernel normalization lower bound');
+ for(let j=0;j<=72;j++){
+  const x=q(j,72),t=mul(x,x), ll=div(mul(t,pval(int,t)),Z), eps=m<=5?one:q(16,3*m);
+  const uu=a(ll,mul(eps,minus(one,ll)));
+  if(ll[0]<0n||minus(x,ll)[0]<0n||minus(uu,x)[0]<0n||minus(one,uu)[0]<0n)throw Error('absolute envelope range');
+  absEnvelopeChecks+=4;
+ }
+ const next=pmul([zero,q(2)],W1).map((x,i)=>minus(x,W0[i]??zero)); [W0,W1]=[W1,next];
+}
+
+
+let sosChecks=0;
+for(let d=2;d<=16;d++)for(let j=0;j<=64;j++){
+ const y=q(j,64), x=minus(one,mul(y,y)), tt=minus(one,mul(q(2),x));
+ let U=[one,mul(q(2),y)],T=[one,tt];
+ for(let k=1;k<d;k++){U.push(minus(mul(mul(q(2),y),U[k]),U[k-1]));T.push(minus(mul(mul(q(2),tt),T[k]),T[k-1]))}
+ const sos=mul(q(4,d*d),sum(Array.from({length:d-1},(_,k)=>mul(q(d-k-1),mul(U[k],U[k])))));
+ const other=x[0]?div(minus(one,div(minus(one,T[d]),mul(q(2*d*d),x))),x):q(d*d-1,3);
+ if(!eq(sos,other))throw Error('cancellation-free positive inverse');
+ sosChecks++;
+}
+
+console.log({checks,sosChecks,absEnvelopeChecks,sharpChecks,chebyChecks, visitedReplicaPaths:visited, zeroFibers});
