@@ -1,0 +1,41 @@
+# Positive-label reconstruction of the original signed fermionic mark in true terminal units
+
+This is a new normalization/diagnostic tool for the actual overlap sheet/controlled chart, not a new physical regulator, signed lower, or score. Use original AP with both arcs, original compact Wilson/collar/Haar gauge weight W, original ordered degree-two separated clover–gluino numerator n and original positive Gaussian terminal T_* at τ≈1/N. Keep one fixed physical terminal resolution, so its actual contact P=Q†Q has cutoff-independent finite rank. Assume the actual shifted inverse O(N) uniformly on the admitted region where the reconstruction is used, as in the prior full-collar sheet theorem; no unshifted physical inverse is assumed and no ambient prevalence claim.
+
+## Physical contact interpolation without a massless division
+
+In the real Majorana basis set M(t)=C(D+tP) with the original skew C, literal source insertions converted to a real skew mark B such that ∂_ε Pf(M(t)+εB)|_0 is the original real ordered degree-two row response n_t. A real literal pair gives rank(B)≤2. A single complex pair whose desired component is its real part gives rank≤4 in the same real linear decomposition; the Pf in ε has degree at most two, so its exact odd difference still isolates the same linear insertion. No spin orientation or relative leg phase is discarded. Use the common original (c_b^{r/2}) scalar on all Pf expressions when the denominator T_* includes it; equivalently insert/remove this single common factor explicitly in n to match the target numerator, not a varying power of t. All quantities below have the **same terminal units**.
+
+Since rank(CP) is fixed, n_t is a real polynomial in (t) of degree at most (d=rac12operatorname{rank}(CP)). This follows by expanding the exterior-algebra Pf polynomial; the linear B insertion does not increase the number of independent CP wedges. Pick d+1 distinct t_j=τ x_j, x_j in a fixed sufficiently small one-sided neighborhood of 1 (e.g. 1≤x_j≤1+δ). Put c_j=∏_{i≠j} (−x_i)/(x_j−x_i), so
+  n_0=Σ_j c_j n_{t_j},  Σ_j c_j=1.
+This is exact physical zero-contact extrapolation of the **unnormalized raw**; interpolating quotients (n_{t_j}/T(t_j)) would be wrong. The actual normalized base denominator remains original T_* throughout.
+
+All shifted Pfaffians (T_{j,pm}=Pf(M(t_j)±ε B)) in the common terminal units are real strictly positive with (T_{j,pm}/T_* ∈[c,C]) on this true controlled region for fixed small ε and δ. Indeed actual shifted (|M(τ)^{-1}|≤C N), (|t_j CP−τ CP|≤Cδ/N), and literal original rows (|ell||r|≤C/N) give (|arepsilon B|≤C ε/N). Uniform small operator product of the actual invertible M(τ) with these physical finite-rank perturbations (each rank fixed) makes determinant ratios bounded above and below. Real Pf sign is unchanged by continuity along the actual finite-matrix line; no unshifted massless inverse appears. The extra test mark is a **diagnostic perturbation in endpoint matrix space**, not a change to the background gauge history or a claim of a dynamically supersymmetric marked theory. Exact rank-two/four odd polynomial identity gives
+  T_{j,+}−T_{j,−}=2 ε n_{t_j}.
+If the chosen real observable decomposes into more than one such pair, apply separately to each, or isolate the coefficient with a finite ε stencil of bounded degree instead of falsely discarding cubic contact terms.
+
+## One positive mixture and its exact label
+
+For physical U put
+  F_+(U)=Σ_{c_j>0} c_j T_{j,+}+Σ_{c_j<0}|c_j| T_{j,−},
+  F_−(U)=Σ_{c_j>0} c_j T_{j,−}+Σ_{c_j<0}|c_j| T_{j,+}.
+Then F_±>0 genuine finite positive mixtures, F_+−F_−=2ε n, and (K=(F_++F_-)/2) satisfies K/T_* bounded above and below by cutoff-independent constants times (sum |c_j|). The exact original zero-contact signed mark is not thrown away: put label σ∈{±1} with joint positive measure W F_σ/(2Z_K), (Z_K=∫WK). Then
+  E[σ|U]=η(U)=ε n(U)/K(U),
+  E σ=(ε/Z_K) ∫W n,
+  E|η|=(ε/Z_K) ∫W |n|.
+Consequently the original normalized absolute n/T scale equals the total variation of two **unnormalized positive label branches** after recording their true (Z_K/Z_*) (not TV of individually normalized branch measures, which would discard signed mean). The same exact original source normalization and all contacts survive. The label construction permits physically correct reweighting even when the unshifted Pf vanishes; no ratio at such a zero was needed.
+
+A genuine absolute-mark lower can be certified without first assuming its sign: draw two conditionally independent labels σ₁,σ₂ at the same actual gauge history from this positive conditional law. Their equilibrium correlation (E σ₁σ₂=E η²) is nonnegative and, since |η|≤1,
+  ∫W|n|/Z_* ≥ (Z_K/(ε Z_*)) E[σ₁σ₂].
+Alternately any bounded physical discriminator f of unit sup-norm gives lower ((Z_K/(ε Z_*))|E[σ f(U)]|). Two labels at **independent gauge fields** instead yield the square of the unknown signed mean and do not certify absolute weight. This exposes a positive concrete target whose lower, if established e.g. by a same-history phase overlap or selective perturbative response, solves the magnitude obstacle of the finite-order signed residual theorem. None is asserted here. The sign itself is exactly Eσ, not label variance; positive replicated-label correlation cannot give it.
+
+Reversible smoothing can be done on this actual positive labelled law with physical detailed balance: sample U under its genuine marginal W K and redraw σ from the above conditional when appropriate, or use the original cutoff-balanced proposal with a Metropolis correction by the exact W/K factors. This leaves the two-label diagnostic unchanged at equilibrium by construction. It cannot decide sign by a gauge-only kernel: reversing the original orientation of the ordered source exchanges F_+↔F_−, preserves the entire gauge marginal, all its autocorrelations, and the above two-label absolute witness, while the actual sign flips. Thus any resulting sign claim requires a label-sensitive alignment. (sum|c_j|) may be large at fixed terminal rank/short extrapolation interval; it is a real conditioning constant and not a new volume-uniform precision miracle. The manuscript proves an exact normalization/diagnostic and orientation obstruction, not a direct signed lower, actual two/three-loop coefficient, or ledger closure. No push.
+
+## Reversible labelled variation as a genuine lower of absolute mark scale
+Let P be any cutoff-preserving stationary Markov step for the **actual** positive marginal W K (not automatically the original WT_* step unless rebalanced by K/T_*). Adjoin independent conditional labels on both endpoints. Then the actual quadratic Dirichlet form of the posterior sign has the exact label implementation
+  E(η)=½ E[(η(V)−η(U))²] = E[σ_U σ_U^{copy}]−E[σ_U σ_V],
+where σ_U^{copy} is an independent redraw at the same gauge U and σ_V is separately redrawn from its genuine endpoint conditional. Since by stationarity E(η)≤2E η²≤2E|η|, any rigorously certified positive normalized label variation supplies
+  ∫W|n|/Z_* ≥ (Z_K/(2ε Z_*)) E(η).
+This works even if the signed base expectation or a site-independent offset in η is unknown; a physical phase-sensitive response that oscillates under a true reversible seam move can suffice for the **relative error denominator**. In contrast, a computed Dirichlet upper from Taylor alone does not certify this lower, and the original native Wilson-force calibration is not a label-sensitive source proof. Odd-lane phase-corridor suppliers give only separate conditional evidence and explicitly lack ambient source-mass prevalence, so no ambient sign is inferred from combining them. The same polynomial recipe works at a specified physical microscopic mass if the held fixed actual D_m and source satisfy the shifted inverse certificate, but no identity equates that numerator to the massless one.
+
+The single common positive Gaussian scalar is never interpolated: if source n is conventionally in raw units without (c_b^{r/2}), incorporate its inverse as one cutoff-uniform overall multiplier of the diagnostic B; r is fixed. All conditional T_* factors then retain their native normalization. The companion checker replays 5,733 exact finite-rank Pf/real-mark odd-difference and extrapolation identities.
