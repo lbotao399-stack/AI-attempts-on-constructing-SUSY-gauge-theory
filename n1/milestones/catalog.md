@@ -1390,7 +1390,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 | Native original | partial | 0/1 | Not closed |
 | Native four-corner | partial | 0/1 | Not closed |
 | Wilson–Majorana | open | 0.48/1 | Includes open pull-request evidence |
-| Adjoint overlap | partial | 0.2/1 | Assessed main |
+| Adjoint overlap | partial | 0.8/1 | Assessed main |
 
 **Full credit requires:**
 
@@ -1424,7 +1424,7 @@ Next route action: Fix one nonperturbative soft-mass renormalization condition a
 
 Remaining condition: Complete B08.3-B08.5 on the same original Wilson law and physical mass condition.
 
-**Adjoint overlap assessment.** The two-spin overlap Ward mass has a complete normalized finite-regulator response and a vanishing numerator at zero bare mass. Its full determinant still requires conditioning.
+**Adjoint overlap assessment.** Complete original bare-RC mass conditioning, direct per-regulator tuning and common trajectory for the adjoint overlap route.
 
 Hypothesis checks:
 
@@ -1440,10 +1440,16 @@ Closure evidence:
 - [n1/research/overlap_adjoint_20261205/ward_mass_denominator_patches.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/80ba820edd50aa6db812c763453a0e2443e43c0b/n1/research/overlap_adjoint_20261205/ward_mass_denominator_patches.md), sections Entire file (assessed main; proof note) — Contrasting determinant signs on two invariant restricted ensembles.
 - [n1/research/overlap_adjoint_20261205/check_ward_mass_response.py](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/80ba820edd50aa6db812c763453a0e2443e43c0b/n1/research/overlap_adjoint_20261205/check_ward_mass_response.py), sections Entire file (assessed main; verification script) — Seven thermal kernels, mass-reflection signs and exact Cartan rows.
 - [n1/research/overlap_adjoint_20261205/ward_mass_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/80ba820edd50aa6db812c763453a0e2443e43c0b/n1/research/overlap_adjoint_20261205/ward_mass_scope_review.md), sections Entire file (assessed main; scope review) — Separate internal review of all three B08.1 clauses and restricted signs.
+- [n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md), sections Full calculation and stated domain (assessed main; proof note) — proof_note
+- [n1/research/overlap_adjoint_20261205/ward_mass_thermal_signs.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_thermal_signs.md), sections Full calculation and stated domain (assessed main; proof note) — proof_note
+- [n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md), sections Full calculation and stated domain (assessed main; proof note) — proof_note
+- [n1/research/overlap_adjoint_20261205/check_ward_mass_compact_residue.py](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/check_ward_mass_compact_residue.py), sections Full calculation and stated domain (assessed main; verification script) — verification_script
+- [n1/research/overlap_adjoint_20261205/ward_mass_domain_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_domain_review.md), sections Full calculation and stated domain (assessed main; scope review) — scope_review
+- [n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md), sections Full calculation and stated domain (assessed main; scope review) — scope_review
 
-Remaining condition: The complete original physical tuning conjunction is unproved for this independent regulator; every unchanged child condition and every alternative complete-proof option remains.
+Remaining condition: Prove uniform critical source estimates and identify the mass term in the complete renormalized local action (B08.5).
 
-Next route action: Bound the two unrestricted massless readings on a common coupling family.
+Next route action: Prove uniform critical source estimates and identify the mass term in the complete renormalized local action (B08.5).
 
 **Supporting or partial evidence:**
 
@@ -1748,7 +1754,7 @@ Supporting evidence:
 | Native original | partial | 0/0.2 |
 | Native four-corner | partial | 0/0.2 |
 | Wilson–Majorana | complete | 0.2/0.2 |
-| Adjoint overlap | open | 0/0.2 |
+| Adjoint overlap | complete | 0.2/0.2 |
 
 **Retained non-atomic group:** its budget is distributed over the nested atoms below; the group adds no separate credit. Its original acceptance and route records remain in force.
 
@@ -1828,22 +1834,24 @@ Closure evidence:
 - For the original Wilson Ward quotient, control its original normalized determinant at the original physical separation and scale. Any reference comparison must establish the actual complete physical coefficient comparison on the same domain.
 - A proved equivalent physical prescription may use its own necessary well-posedness statement; this part does not require a physical spectral gap, an arbitrarily larger parameter strip or a particular proof method.
 
-**Assessment:** The complete original physical tuning conjunction is unproved for this independent regulator; every unchanged child condition and every alternative complete-proof option remains.
+**Assessment:** The original normalized physical determinant has a computable positive absolute lower bound on a complex neighborhood of each actual critical mass, on one common bare coupling family.
 
 Hypothesis checks:
 
-- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
-- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+- The original untwisted AP prescription, t=N/3, all 6-divisible N>=6 and one computably selected K0 in [1,2], including the physical m=0 point.
 
-Outside this part: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+Outside this part: The result does not select a preassigned terminal coupling or identify a renormalized local soft-mass coefficient.
 
-Remaining condition: The complete original physical tuning conjunction is unproved for this independent regulator; every unchanged child condition and every alternative complete-proof option remains.
-
-Next action: Supply a separately reviewed proof resolving the named remaining condition.
+Next action: Prove uniform critical source estimates and identify the mass term in the complete renormalized local action (B08.5).
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md), sections Full calculation and stated domain (assessed main; proof note) — proof_note
+- [n1/research/overlap_adjoint_20261205/ward_mass_thermal_signs.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_thermal_signs.md), sections Full calculation and stated domain (assessed main; proof note) — proof_note
+- [n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md), sections Full calculation and stated domain (assessed main; proof note) — proof_note
+- [n1/research/overlap_adjoint_20261205/check_ward_mass_compact_residue.py](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/check_ward_mass_compact_residue.py), sections Full calculation and stated domain (assessed main; verification script) — verification_script
+- [n1/research/overlap_adjoint_20261205/ward_mass_domain_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_domain_review.md), sections Full calculation and stated domain (assessed main; scope review) — scope_review
+- [n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md), sections Full calculation and stated domain (assessed main; scope review) — scope_review
 
 Supporting evidence:
 
@@ -1908,6 +1916,12 @@ Supporting evidence:
 - [n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/scope/equivalent_prescription_and_domain_audit.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/adc1a824abc067c719c812d7ccc8070c79e58d0a/n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/scope/equivalent_prescription_and_domain_audit.md), sections Complete stated proof, review, hypotheses and verification boundary (open pull request #166; scope review) — Initial frozen acceptance and exact original-domain/equivalence audit; no independent completion claim or new primary checks.
 - [n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/verification_manifest.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/adc1a824abc067c719c812d7ccc8070c79e58d0a/n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/verification_manifest.json), sections Complete stated proof, review, hypotheses and verification boundary (open pull request #166; exact certificate) — Consolidated52 primary exact groups, separate reviews, complete provenance and the strict finite-versus-analytic verification boundary.
 - [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md), sections Full calculation and stated domain (assessed main; proof note) — proof_note
+- [n1/research/overlap_adjoint_20261205/ward_mass_thermal_signs.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_thermal_signs.md), sections Full calculation and stated domain (assessed main; proof note) — proof_note
+- [n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md), sections Full calculation and stated domain (assessed main; proof note) — proof_note
+- [n1/research/overlap_adjoint_20261205/check_ward_mass_compact_residue.py](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/check_ward_mass_compact_residue.py), sections Full calculation and stated domain (assessed main; verification script) — verification_script
+- [n1/research/overlap_adjoint_20261205/ward_mass_domain_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_domain_review.md), sections Full calculation and stated domain (assessed main; scope review) — scope_review
+- [n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md), sections Full calculation and stated domain (assessed main; scope review) — scope_review
 ##### B08.2.1
 
 **Finite physical domains on one allowed simultaneous coupling family — 1/10 point (0.1).**
@@ -1917,7 +1931,7 @@ Supporting evidence:
 | Native original | partial | 0/0.1 |
 | Native four-corner | partial | 0/0.1 |
 | Wilson–Majorana | complete | 0.1/0.1 |
-| Adjoint overlap | open | 0/0.1 |
+| Adjoint overlap | complete | 0.1/0.1 |
 
 **Full part acceptance:**
 
@@ -1985,22 +1999,21 @@ Closure evidence:
 - Give the finite parameter-neighborhood and relative-response control needed to evaluate the complete normalized prescription, with explicit cutoff dependence. For the original Wilson quotient this includes a positive-width mass interval, relative mass conditioning, and a nonempty complex mass neighborhood for the complete finite physical source hierarchy. Equivalent methods may supply the same necessary finite-domain conclusion; no particular polynomial factorization, universal strip, or cutoff-independent radius is mandatory. A proved equivalent physical prescription may instead supply its own necessary domain and regularity theorem; a complex disk is not mandatory for that alternative.
 - Retain the original physical source, every contact and source degree, and all independent integrations in products of amplitudes. Distinguish a regular domain from an actual critical domain; no absolute physical determinant scale, mass zero, physical residual limit, trajectory or continuum identification is inferred from nonvacuity alone.
 
-**Assessment:** No actual finite regular domains of such a physical mass prescription on one simultaneous coupling family are proved; vacuum nonvanishing alone is insufficient.
+**Assessment:** The original normalized physical determinant has a computable positive absolute lower bound on a complex neighborhood of each actual critical mass, on one common bare coupling family.
 
 Hypothesis checks:
 
-- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
-- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+- The original untwisted AP prescription, t=N/3, all 6-divisible N>=6 and one computably selected K0 in [1,2], including the physical m=0 point.
 
-Outside this part: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+Outside this part: The result does not select a preassigned terminal coupling or identify a renormalized local soft-mass coefficient.
 
-Remaining condition: No actual finite regular domains of such a physical mass prescription on one simultaneous coupling family are proved; vacuum nonvanishing alone is insufficient.
-
-Next action: Supply a separately reviewed proof resolving the named remaining condition.
+Next action: Prove uniform critical source estimates and identify the mass term in the complete renormalized local action (B08.5).
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md), sections Full calculation and stated domain (assessed main; proof note) — proof_note
+- [n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md), sections Full calculation and stated domain (assessed main; proof note) — proof_note
+- [n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md), sections Full calculation and stated domain (assessed main; scope review) — scope_review
 
 Supporting evidence:
 
@@ -2011,6 +2024,9 @@ Supporting evidence:
 - [n1/research/cliff40_20261126/15/b08_running_domain/reviews/scoring_implementation_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f93e673a00254e362fda297b2ba8ff8b993837d1/n1/research/cliff40_20261126/15/b08_running_domain/reviews/scoring_implementation_review.md), sections Frozen candidate; code and preservation findings; finalization boundary (open pull request #166; scope review) — Distinct review of exact recursive accounting, historical rendering, immutable evidence controls and preservation of every original record.
 - [n1/research/cliff40_20261126/15/b08_running_domain/signal/reviews/integration_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f93e673a00254e362fda297b2ba8ff8b993837d1/n1/research/cliff40_20261126/15/b08_running_domain/signal/reviews/integration_review.md), sections Complete integration review and final publication scope (open pull request #166; scope review) — Distinct integration review of the accepted scientific packet, original sources, final score boundary and unchanged open B08 obligations.
 - [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md), sections Full calculation and stated domain (assessed main; proof note) — proof_note
+- [n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md), sections Full calculation and stated domain (assessed main; proof note) — proof_note
+- [n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md), sections Full calculation and stated domain (assessed main; scope review) — scope_review
 ##### B08.2.2
 
 **Required physical conditioning on the actual tuning domains — 1/10 point (0.1).**
@@ -2020,7 +2036,7 @@ Supporting evidence:
 | Native original | partial | 0/0.1 |
 | Native four-corner | partial | 0/0.1 |
 | Wilson–Majorana | complete | 0.1/0.1 |
-| Adjoint overlap | open | 0/0.1 |
+| Adjoint overlap | complete | 0.1/0.1 |
 
 **Retained non-atomic group:** its budget is distributed over the nested atoms below; the group adds no separate credit. Its original acceptance and route records remain in force.
 
@@ -2100,22 +2116,21 @@ Closure evidence:
 - For the original Wilson quotient, establish the original normalized determinant scale and conditioning needed by the chosen tuning argument at the original physical separation. A relative logarithmic response bound without its necessary physical absolute anchor does not suffice. Every reference comparison must control the actual complete physical coefficients on that same domain after all required independent integrals.
 - Retain all unchanged original B08.2 acceptance and route restrictions in the parent record. No physical spectral gap, arbitrarily enlarged strip, compulsory endpoint bracket, exact root at every cutoff, fixed-terminal-coupling coordinate, or extra C14/C15 theorem is imposed. A proved equivalent physical mass prescription may use its own sufficient well-posedness theorem.
 
-**Assessment:** The complete original physical tuning conjunction is unproved for this independent regulator; every unchanged child condition and every alternative complete-proof option remains.
+**Assessment:** The original normalized physical determinant has a computable positive absolute lower bound on a complex neighborhood of each actual critical mass, on one common bare coupling family.
 
 Hypothesis checks:
 
-- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
-- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+- The original untwisted AP prescription, t=N/3, all 6-divisible N>=6 and one computably selected K0 in [1,2], including the physical m=0 point.
 
-Outside this part: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+Outside this part: The result does not select a preassigned terminal coupling or identify a renormalized local soft-mass coefficient.
 
-Remaining condition: The complete original physical tuning conjunction is unproved for this independent regulator; every unchanged child condition and every alternative complete-proof option remains.
-
-Next action: Supply a separately reviewed proof resolving the named remaining condition.
+Next action: Prove uniform critical source estimates and identify the mass term in the complete renormalized local action (B08.5).
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md), sections Full calculation and stated domain (assessed main; proof note) — proof_note
+- [n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md), sections Full calculation and stated domain (assessed main; proof note) — proof_note
+- [n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md), sections Full calculation and stated domain (assessed main; scope review) — scope_review
 
 Supporting evidence:
 
@@ -2180,6 +2195,9 @@ Supporting evidence:
 - [n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/scope/equivalent_prescription_and_domain_audit.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/adc1a824abc067c719c812d7ccc8070c79e58d0a/n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/scope/equivalent_prescription_and_domain_audit.md), sections Complete stated proof, review, hypotheses and verification boundary (open pull request #166; scope review) — Initial frozen acceptance and exact original-domain/equivalence audit; no independent completion claim or new primary checks.
 - [n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/verification_manifest.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/adc1a824abc067c719c812d7ccc8070c79e58d0a/n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/verification_manifest.json), sections Complete stated proof, review, hypotheses and verification boundary (open pull request #166; exact certificate) — Consolidated52 primary exact groups, separate reviews, complete provenance and the strict finite-versus-analytic verification boundary.
 - [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md), sections Full calculation and stated domain (assessed main; proof note) — proof_note
+- [n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md), sections Full calculation and stated domain (assessed main; proof note) — proof_note
+- [n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md), sections Full calculation and stated domain (assessed main; scope review) — scope_review
 ###### B08.2.2.1
 
 **Quantitative absolute calibration of the physical mass prescription — 1/50 point (0.02).**
@@ -2189,7 +2207,7 @@ Supporting evidence:
 | Native original | partial | 0/0.02 |
 | Native four-corner | partial | 0/0.02 |
 | Wilson–Majorana | complete | 0.02/0.02 |
-| Adjoint overlap | open | 0/0.02 |
+| Adjoint overlap | complete | 0.02/0.02 |
 
 **Full part acceptance:**
 
@@ -2253,22 +2271,21 @@ Closure evidence:
 - For the original Wilson prescription, supply a proved positive lower bound for the modulus of the original normalized Ward determinant at its original separation on the stated domain, after all required independent integrations. A bound only relative to an unknown determinant value, generic nonvanishing, a source-free partition bound or positivity of an auxiliary kernel does not supply this absolute calibration.
 - A proved equivalent physical mass prescription may supply the corresponding absolute well-posedness scale it actually needs. No particular closed-form expression, coefficient-extraction argument, all-coupling theorem, every-interval theorem, or prescribed decay rate is required. Relating the calibrated domain to actual critical tuning and proving that its losses suffice there remain in B08.2.2.2.
 
-**Assessment:** No absolute nondegeneracy calibration for an actual physical mass prescription is proved; the source-free partition lower bound is explicitly not that calibration.
+**Assessment:** The original normalized physical determinant has a computable positive absolute lower bound on a complex neighborhood of each actual critical mass, on one common bare coupling family.
 
 Hypothesis checks:
 
-- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
-- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+- The original untwisted AP prescription, t=N/3, all 6-divisible N>=6 and one computably selected K0 in [1,2], including the physical m=0 point.
 
-Outside this part: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+Outside this part: The result does not select a preassigned terminal coupling or identify a renormalized local soft-mass coefficient.
 
-Remaining condition: No absolute nondegeneracy calibration for an actual physical mass prescription is proved; the source-free partition lower bound is explicitly not that calibration.
-
-Next action: Supply a separately reviewed proof resolving the named remaining condition.
+Next action: Prove uniform critical source estimates and identify the mass term in the complete renormalized local action (B08.5).
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md), sections Full calculation and stated domain (assessed main; proof note) — proof_note
+- [n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md), sections Full calculation and stated domain (assessed main; proof note) — proof_note
+- [n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md), sections Full calculation and stated domain (assessed main; scope review) — scope_review
 
 Supporting evidence:
 
@@ -2282,6 +2299,9 @@ Supporting evidence:
 - [n1/research/cliff40_20261126/15/b08_numerator_conditioning/conditioning/constructive_original_mass_calibration.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a66b7bac4860f046683220c4a23f2fb3bf5db2/n1/research/cliff40_20261126/15/b08_numerator_conditioning/conditioning/constructive_original_mass_calibration.md), sections Complete proof, explicit hypotheses and limits (open pull request #166; proof note) — Original normalized fixed-grid and prescribed-measure determinant calibration, factorial margin improvement and simultaneous relative bound; strengthens an already completed leaf without actual tuned-domain inclusion.
 - [n1/research/cliff40_20261126/15/b08_numerator_conditioning/reviews/conditioning_analytic_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a66b7bac4860f046683220c4a23f2fb3bf5db2/n1/research/cliff40_20261126/15/b08_numerator_conditioning/reviews/conditioning_analytic_review.md), sections Complete proof, explicit hypotheses and limits (open pull request #166; scope review) — Distinct internal AI analytic review of the corrected closed-set, quantile, original normalization and component-counting arguments; no additional calibration credit.
 - [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md), sections Full calculation and stated domain (assessed main; proof note) — proof_note
+- [n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md), sections Full calculation and stated domain (assessed main; proof note) — proof_note
+- [n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md), sections Full calculation and stated domain (assessed main; scope review) — scope_review
 ###### B08.2.2.2
 
 **Sufficient physical conditioning on the actual tuning and trajectory domains — 2/25 point (0.08).**
@@ -2291,7 +2311,7 @@ Supporting evidence:
 | Native original | partial | 0/0.08 |
 | Native four-corner | partial | 0/0.08 |
 | Wilson–Majorana | complete | 0.08/0.08 |
-| Adjoint overlap | open | 0/0.08 |
+| Adjoint overlap | complete | 0.08/0.08 |
 
 **Full part acceptance:**
 
@@ -2363,22 +2383,21 @@ Closure evidence:
 - Relate these actual domains to the same physical prescription and simultaneous coupling data from B08.2.1. For the Wilson quotient, control the original normalized determinant and every necessary complete coefficient comparison on those domains after all independent integrations. A denominator-selected candidate interval, even with an absolute lower bound, does not establish this relation or sufficiency.
 - Retain all original parent route restrictions and equivalent-prescription options. No physical spectral gap, arbitrary global strip, compulsory bracket, exact root at every cutoff, fixed-terminal coordinate or extra C14/C15 theorem is added. The critical-root or physical-residual and trajectory conclusions remain assigned to B08.3-B08.5.
 
-**Assessment:** No conditioning theorem on actual critical tuning/trajectory domains of an overlap physical mass prescription is proved.
+**Assessment:** The original normalized physical determinant has a computable positive absolute lower bound on a complex neighborhood of each actual critical mass, on one common bare coupling family.
 
 Hypothesis checks:
 
-- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
-- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+- The original untwisted AP prescription, t=N/3, all 6-divisible N>=6 and one computably selected K0 in [1,2], including the physical m=0 point.
 
-Outside this part: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+Outside this part: The result does not select a preassigned terminal coupling or identify a renormalized local soft-mass coefficient.
 
-Remaining condition: No conditioning theorem on actual critical tuning/trajectory domains of an overlap physical mass prescription is proved.
-
-Next action: Supply a separately reviewed proof resolving the named remaining condition.
+Next action: Prove uniform critical source estimates and identify the mass term in the complete renormalized local action (B08.5).
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md), sections Full calculation and stated domain (assessed main; proof note) — proof_note
+- [n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md), sections Full calculation and stated domain (assessed main; proof note) — proof_note
+- [n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md), sections Full calculation and stated domain (assessed main; scope review) — scope_review
 
 Supporting evidence:
 
@@ -2415,6 +2434,9 @@ Supporting evidence:
 - [n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/scope/equivalent_prescription_and_domain_audit.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/adc1a824abc067c719c812d7ccc8070c79e58d0a/n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/scope/equivalent_prescription_and_domain_audit.md), sections Complete stated proof, review, hypotheses and verification boundary (open pull request #166; scope review) — Initial frozen acceptance and exact original-domain/equivalence audit; no independent completion claim or new primary checks.
 - [n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/verification_manifest.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/adc1a824abc067c719c812d7ccc8070c79e58d0a/n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/verification_manifest.json), sections Complete stated proof, review, hypotheses and verification boundary (open pull request #166; exact certificate) — Consolidated52 primary exact groups, separate reviews, complete provenance and the strict finite-versus-analytic verification boundary.
 - [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md), sections Full calculation and stated domain (assessed main; proof note) — proof_note
+- [n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md), sections Full calculation and stated domain (assessed main; proof note) — proof_note
+- [n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md), sections Full calculation and stated domain (assessed main; scope review) — scope_review
 #### B08.3
 
 **Actual physical mass tuning at each required regulator — 1/5 point (0.2).**
@@ -2424,7 +2446,7 @@ Supporting evidence:
 | Native original | open | 0/0.2 |
 | Native four-corner | open | 0/0.2 |
 | Wilson–Majorana | partial | 0.08/0.2 |
-| Adjoint overlap | open | 0/0.2 |
+| Adjoint overlap | complete | 0.2/0.2 |
 
 **Retained non-atomic group:** its budget is distributed over the nested atoms below; the group adds no separate credit. Its original acceptance and route records remain in force.
 
@@ -2477,22 +2499,24 @@ Next action: Prove the stated actual physical supplier on one admitted domain; r
 - Supply the existence estimates used by the chosen construction on the actual physical law. Opposite endpoint signs and a controlled response are a sufficient method, not additional mandatory assumptions when another complete existence proof is supplied.
 - If an output coupling is prescribed, solve the mass condition at that same physical coupling rather than at a different held-fixed parameter. A zero of a named auxiliary scalar coordinate is insufficient without its exact physical relation.
 
-**Assessment:** The complete original physical tuning conjunction is unproved for this independent regulator; every unchanged child condition and every alternative complete-proof option remains.
+**Assessment:** The full original B08.3 direct alternative holds: at every permitted cutoff the actual normalized two-spin Ward mass has an admissible exact root at bare mass zero on the specified common coupling family.
 
 Hypothesis checks:
 
-- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
-- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+- The original untwisted AP prescription, t=N/3, all 6-divisible N>=6 and one computably selected K0 in [1,2], including the physical m=0 point.
 
-Outside this part: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+Outside this part: The result does not select a preassigned terminal coupling or identify a renormalized local soft-mass coefficient.
 
-Remaining condition: The complete original physical tuning conjunction is unproved for this independent regulator; every unchanged child condition and every alternative complete-proof option remains.
-
-Next action: Supply a separately reviewed proof resolving the named remaining condition.
+Next action: Prove uniform critical source estimates and identify the mass term in the complete renormalized local action (B08.5).
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md), sections Full calculation and stated domain (assessed main; proof note) — proof_note
+- [n1/research/overlap_adjoint_20261205/ward_mass_thermal_signs.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_thermal_signs.md), sections Full calculation and stated domain (assessed main; proof note) — proof_note
+- [n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md), sections Full calculation and stated domain (assessed main; proof note) — proof_note
+- [n1/research/overlap_adjoint_20261205/check_ward_mass_compact_residue.py](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/check_ward_mass_compact_residue.py), sections Full calculation and stated domain (assessed main; verification script) — verification_script
+- [n1/research/overlap_adjoint_20261205/ward_mass_domain_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_domain_review.md), sections Full calculation and stated domain (assessed main; scope review) — scope_review
+- [n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md), sections Full calculation and stated domain (assessed main; scope review) — scope_review
 
 Supporting evidence:
 
@@ -2508,6 +2532,12 @@ Supporting evidence:
 - [n1/research/cliff40_20261126/15/b08_numerator_conditioning/reviews/mass_analytic_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a66b7bac4860f046683220c4a23f2fb3bf5db2/n1/research/cliff40_20261126/15/b08_numerator_conditioning/reviews/mass_analytic_review.md), sections Complete proof, explicit hypotheses and limits (open pull request #166; scope review) — Distinct internal AI analytic review of the complete original numerator and response calculation; exact remaining tuning limits retained.
 - [n1/research/cliff40_20261126/15/b08_numerator_conditioning/reviews/continuation_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a66b7bac4860f046683220c4a23f2fb3bf5db2/n1/research/cliff40_20261126/15/b08_numerator_conditioning/reviews/continuation_scope_review.md), sections Complete proof, explicit hypotheses and limits (open pull request #166; scope review) — Unchanged original-gate assessment: no new complete atomic gate; exact score40.32, native25/26, general theta unassessed. Explicit extensive comparison cost and physical linear-Ward limitation.
 - [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md), sections Full calculation and stated domain (assessed main; proof note) — proof_note
+- [n1/research/overlap_adjoint_20261205/ward_mass_thermal_signs.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_thermal_signs.md), sections Full calculation and stated domain (assessed main; proof note) — proof_note
+- [n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md), sections Full calculation and stated domain (assessed main; proof note) — proof_note
+- [n1/research/overlap_adjoint_20261205/check_ward_mass_compact_residue.py](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/check_ward_mass_compact_residue.py), sections Full calculation and stated domain (assessed main; verification script) — verification_script
+- [n1/research/overlap_adjoint_20261205/ward_mass_domain_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_domain_review.md), sections Full calculation and stated domain (assessed main; scope review) — scope_review
+- [n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md), sections Full calculation and stated domain (assessed main; scope review) — scope_review
 ##### B08.3.1
 
 **Complete actual critical singularity and residual geometry — 1/100 point (0.01).**
@@ -2517,7 +2547,7 @@ Supporting evidence:
 | Native original | open | 0/0.01 |
 | Native four-corner | open | 0/0.01 |
 | Wilson–Majorana | complete | 0.01/0.01 |
-| Adjoint overlap | open | 0/0.01 |
+| Adjoint overlap | complete | 0.01/0.01 |
 
 **Full part acceptance:**
 
@@ -2594,22 +2624,21 @@ Closure evidence:
 - The underlying strict full-current Wronskian, source identities and physical conditioning are imported B08.1/B08.2 inputs and receive no credit again here.
 - A separately reviewed proof of every unchanged original B08.3 acceptance, scope and route-specific clause discharges this child directly. This includes a complete controlled-residual construction without endpoint signs, exact roots, uniqueness, an electric/magnetic comparison or the particular source arguments described here. No new restriction is placed on a proved equivalent physical mass prescription.
 
-**Assessment:** No complete actual physical critical singularity/residual geometry or alternative full physical tuning theorem is supplied.
+**Assessment:** The full original B08.3 direct alternative holds: at every permitted cutoff the actual normalized two-spin Ward mass has an admissible exact root at bare mass zero on the specified common coupling family.
 
 Hypothesis checks:
 
-- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
-- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+- The original untwisted AP prescription, t=N/3, all 6-divisible N>=6 and one computably selected K0 in [1,2], including the physical m=0 point.
 
-Outside this part: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+Outside this part: The result does not select a preassigned terminal coupling or identify a renormalized local soft-mass coefficient.
 
-Remaining condition: No complete actual physical critical singularity/residual geometry or alternative full physical tuning theorem is supplied.
-
-Next action: Supply a separately reviewed proof resolving the named remaining condition.
+Next action: Prove uniform critical source estimates and identify the mass term in the complete renormalized local action (B08.5).
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md), sections Full calculation and stated domain (assessed main; proof note) — proof_note
+- [n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md), sections Full calculation and stated domain (assessed main; proof note) — proof_note
+- [n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md), sections Full calculation and stated domain (assessed main; scope review) — scope_review
 
 Supporting evidence:
 
@@ -2618,6 +2647,9 @@ Supporting evidence:
 - [n1/research/cliff40_20261126/15/b08_actual_tuning_20261128/scope/tuning_scope_novelty_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/1f014a7797c1b7c8b9208652b4343c710bf8ae8f/n1/research/cliff40_20261126/15/b08_actual_tuning_20261128/scope/tuning_scope_novelty_review.md), sections Complete stated scope, proof and review boundary (open pull request #166; scope review) — The complete local ideal, multiplicity, nonremovable mixing-pole and residual-branch classification were not the accepted full-current conditioning criterion. They are assessed together as one theorem, not as separate algebra fragments.
 - [n1/research/cliff40_20261126/15/b08_tuning_refinement_20261128/refinement/scientific_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/33ccfa53546e17686c81176be135f445759b14af/n1/research/cliff40_20261126/15/b08_tuning_refinement_20261128/refinement/scientific_scope_review.md), sections Complete stated scope, proof and review boundary (open pull request #166; scope review) — Distinct review of the unchanged-parent conjunction, common-family requirement, exact old-evidence application and no duplicate B08.1/B08.2 credit. Accepts only two earlier actual-model theorems.
 - [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md), sections Full calculation and stated domain (assessed main; proof note) — proof_note
+- [n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md), sections Full calculation and stated domain (assessed main; proof note) — proof_note
+- [n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md), sections Full calculation and stated domain (assessed main; scope review) — scope_review
 ##### B08.3.2
 
 **Strict actual electric and magnetic current responses — 1/100 point (0.01).**
@@ -2627,7 +2659,7 @@ Supporting evidence:
 | Native original | open | 0/0.01 |
 | Native four-corner | open | 0/0.01 |
 | Wilson–Majorana | complete | 0.01/0.01 |
-| Adjoint overlap | open | 0/0.01 |
+| Adjoint overlap | complete | 0.01/0.01 |
 
 **Full part acceptance:**
 
@@ -2703,22 +2735,21 @@ Closure evidence:
 - The previously accepted strictness and faithfulness of the full chi alone, undifferentiated Gram positivity, and the inherited transfer construction are supporting inputs without new credit. All electric, magnetic and real-pencil conclusions in this statement count together as one child.
 - A separately reviewed proof of every unchanged original B08.3 acceptance, scope and route-specific clause discharges this child directly. This includes a complete controlled-residual construction without endpoint signs, exact roots, uniqueness, an electric/magnetic comparison or the particular source arguments described here. No new restriction is placed on a proved equivalent physical mass prescription.
 
-**Assessment:** No actual complete electric/magnetic current-response theorem or alternative full physical tuning theorem is supplied.
+**Assessment:** The full original B08.3 direct alternative holds: at every permitted cutoff the actual normalized two-spin Ward mass has an admissible exact root at bare mass zero on the specified common coupling family.
 
 Hypothesis checks:
 
-- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
-- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+- The original untwisted AP prescription, t=N/3, all 6-divisible N>=6 and one computably selected K0 in [1,2], including the physical m=0 point.
 
-Outside this part: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+Outside this part: The result does not select a preassigned terminal coupling or identify a renormalized local soft-mass coefficient.
 
-Remaining condition: No actual complete electric/magnetic current-response theorem or alternative full physical tuning theorem is supplied.
-
-Next action: Supply a separately reviewed proof resolving the named remaining condition.
+Next action: Prove uniform critical source estimates and identify the mass term in the complete renormalized local action (B08.5).
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md), sections Full calculation and stated domain (assessed main; proof note) — proof_note
+- [n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md), sections Full calculation and stated domain (assessed main; proof note) — proof_note
+- [n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md), sections Full calculation and stated domain (assessed main; scope review) — scope_review
 
 Supporting evidence:
 
@@ -2726,6 +2757,9 @@ Supporting evidence:
 - [n1/research/cliff40_20261126/15/b08_electric_response_20261128/reviews/electric_magnetic_gram_analytic_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/1f014a7797c1b7c8b9208652b4343c710bf8ae8f/n1/research/cliff40_20261126/15/b08_electric_response_20261128/reviews/electric_magnetic_gram_analytic_review.md), sections Complete stated scope, proof and review boundary (open pull request #166; scope review) — The electric extension and separate nonflat magnetic witness establish strictness of the complete real two-current span, beyond the already credited full-current theorem. The resulting support and Gram conclusions are one bundled result.
 - [n1/research/cliff40_20261126/15/b08_tuning_refinement_20261128/refinement/scientific_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/33ccfa53546e17686c81176be135f445759b14af/n1/research/cliff40_20261126/15/b08_tuning_refinement_20261128/refinement/scientific_scope_review.md), sections Complete stated scope, proof and review boundary (open pull request #166; scope review) — Distinct review of the unchanged-parent conjunction, common-family requirement, exact old-evidence application and no duplicate B08.1/B08.2 credit. Accepts only two earlier actual-model theorems.
 - [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md), sections Full calculation and stated domain (assessed main; proof note) — proof_note
+- [n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md), sections Full calculation and stated domain (assessed main; proof note) — proof_note
+- [n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md), sections Full calculation and stated domain (assessed main; scope review) — scope_review
 ##### B08.3.3
 
 **Actual negative-side physical tuning signal on the common family — 1/25 point (0.04).**
@@ -2735,7 +2769,7 @@ Supporting evidence:
 | Native original | open | 0/0.04 |
 | Native four-corner | open | 0/0.04 |
 | Wilson–Majorana | open | 0/0.04 |
-| Adjoint overlap | open | 0/0.04 |
+| Adjoint overlap | complete | 0.04/0.04 |
 
 **Full part acceptance:**
 
@@ -2802,27 +2836,29 @@ Next action: Prove this full actual physical supplier on the common declared fam
 - If a fixed physical output coupling is prescribed, establish this negative signal on an actual mass search that already satisfies that same coupling constraint; a different held-fixed bare parameter does not qualify.
 - A separately reviewed proof of every unchanged original B08.3 acceptance, scope and route-specific clause discharges this child directly. This includes a complete controlled-residual construction without endpoint signs, exact roots, uniqueness, an electric/magnetic comparison or the particular source arguments described here. No new restriction is placed on a proved equivalent physical mass prescription.
 
-**Assessment:** No actual negative-side physical tuning signal on a common required construction family, or alternative complete physical tuning proof, is supplied.
+**Assessment:** The full original B08.3 direct alternative holds: at every permitted cutoff the actual normalized two-spin Ward mass has an admissible exact root at bare mass zero on the specified common coupling family.
 
 Hypothesis checks:
 
-- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
-- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+- The original untwisted AP prescription, t=N/3, all 6-divisible N>=6 and one computably selected K0 in [1,2], including the physical m=0 point.
 
-Outside this part: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+Outside this part: The result does not select a preassigned terminal coupling or identify a renormalized local soft-mass coefficient.
 
-Remaining condition: No actual negative-side physical tuning signal on a common required construction family, or alternative complete physical tuning proof, is supplied.
-
-Next action: Supply a separately reviewed proof resolving the named remaining condition.
+Next action: Prove uniform critical source estimates and identify the mass term in the complete renormalized local action (B08.5).
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md), sections Full calculation and stated domain (assessed main; proof note) — proof_note
+- [n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md), sections Full calculation and stated domain (assessed main; proof note) — proof_note
+- [n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md), sections Full calculation and stated domain (assessed main; scope review) — scope_review
 
 Supporting evidence:
 
 - [n1/research/cliff40_20261126/15/b08_tuning_refinement_20261128/refinement/scientific_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/33ccfa53546e17686c81176be135f445759b14af/n1/research/cliff40_20261126/15/b08_tuning_refinement_20261128/refinement/scientific_scope_review.md), sections Complete stated scope, proof and review boundary (open pull request #166; scope review) — Distinct review of the unchanged-parent conjunction, common-family requirement, exact old-evidence application and no duplicate B08.1/B08.2 credit. Accepts only two earlier actual-model theorems.
 - [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md), sections Full calculation and stated domain (assessed main; proof note) — proof_note
+- [n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md), sections Full calculation and stated domain (assessed main; proof note) — proof_note
+- [n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md), sections Full calculation and stated domain (assessed main; scope review) — scope_review
 ##### B08.3.4
 
 **Actual positive-side physical tuning signal on the common family — 1/25 point (0.04).**
@@ -2832,7 +2868,7 @@ Supporting evidence:
 | Native original | open | 0/0.04 |
 | Native four-corner | open | 0/0.04 |
 | Wilson–Majorana | complete | 0.04/0.04 |
-| Adjoint overlap | open | 0/0.04 |
+| Adjoint overlap | complete | 0.04/0.04 |
 
 **Full part acceptance:**
 
@@ -2915,27 +2951,29 @@ Closure evidence:
 - Retain every field, source, clover term, thermal image and independent integration. An ordered reference endpoint, finite-period weak-coupling nonvanishing, a conditional comparison lemma or positivity of the source-free partition alone does not complete this actual sign statement.
 - A separately reviewed proof of every unchanged original B08.3 acceptance, scope and route-specific clause discharges this child directly. This includes a complete controlled-residual construction without endpoint signs, exact roots, uniqueness, an electric/magnetic comparison or the particular source arguments described here. No new restriction is placed on a proved equivalent physical mass prescription.
 
-**Assessment:** No actual positive-side physical tuning signal on the same family, or alternative complete physical tuning proof, is supplied.
+**Assessment:** The full original B08.3 direct alternative holds: at every permitted cutoff the actual normalized two-spin Ward mass has an admissible exact root at bare mass zero on the specified common coupling family.
 
 Hypothesis checks:
 
-- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
-- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+- The original untwisted AP prescription, t=N/3, all 6-divisible N>=6 and one computably selected K0 in [1,2], including the physical m=0 point.
 
-Outside this part: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+Outside this part: The result does not select a preassigned terminal coupling or identify a renormalized local soft-mass coefficient.
 
-Remaining condition: No actual positive-side physical tuning signal on the same family, or alternative complete physical tuning proof, is supplied.
-
-Next action: Supply a separately reviewed proof resolving the named remaining condition.
+Next action: Prove uniform critical source estimates and identify the mass term in the complete renormalized local action (B08.5).
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md), sections Full calculation and stated domain (assessed main; proof note) — proof_note
+- [n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md), sections Full calculation and stated domain (assessed main; proof note) — proof_note
+- [n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md), sections Full calculation and stated domain (assessed main; scope review) — scope_review
 
 Supporting evidence:
 
 - [n1/research/cliff40_20261126/15/b08_tuning_refinement_20261128/refinement/scientific_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/33ccfa53546e17686c81176be135f445759b14af/n1/research/cliff40_20261126/15/b08_tuning_refinement_20261128/refinement/scientific_scope_review.md), sections Complete stated scope, proof and review boundary (open pull request #166; scope review) — Distinct review of the unchanged-parent conjunction, common-family requirement, exact old-evidence application and no duplicate B08.1/B08.2 credit. Accepts only two earlier actual-model theorems.
 - [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md), sections Full calculation and stated domain (assessed main; proof note) — proof_note
+- [n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md), sections Full calculation and stated domain (assessed main; proof note) — proof_note
+- [n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md), sections Full calculation and stated domain (assessed main; scope review) — scope_review
 ##### B08.3.5
 
 **Admissible actual tuning and every remaining physical existence quantifier — 2/25 point (0.08).**
@@ -2945,7 +2983,7 @@ Supporting evidence:
 | Native original | open | 0/0.08 |
 | Native four-corner | open | 0/0.08 |
 | Wilson–Majorana | open | 0/0.08 |
-| Adjoint overlap | open | 0/0.08 |
+| Adjoint overlap | complete | 0.08/0.08 |
 
 **Full part acceptance:**
 
@@ -3014,27 +3052,29 @@ Next action: Prove this full actual physical supplier on the common declared fam
 - Uniform compatibility of the chosen masses as an interacting trajectory, and their full critical locality/source identification, remain B08.4 and B08.5. They are neither silently required here nor discharged by this child.
 - A separately reviewed proof of every unchanged original B08.3 acceptance, scope and route-specific clause discharges this child directly. This includes a complete controlled-residual construction without endpoint signs, exact roots, uniqueness, an electric/magnetic comparison or the particular source arguments described here. No new restriction is placed on a proved equivalent physical mass prescription.
 
-**Assessment:** No admissible exact physical masses or quantitatively controlled residual witnesses satisfying the complete existence quantifiers are constructed.
+**Assessment:** The full original B08.3 direct alternative holds: at every permitted cutoff the actual normalized two-spin Ward mass has an admissible exact root at bare mass zero on the specified common coupling family.
 
 Hypothesis checks:
 
-- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
-- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+- The original untwisted AP prescription, t=N/3, all 6-divisible N>=6 and one computably selected K0 in [1,2], including the physical m=0 point.
 
-Outside this part: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+Outside this part: The result does not select a preassigned terminal coupling or identify a renormalized local soft-mass coefficient.
 
-Remaining condition: No admissible exact physical masses or quantitatively controlled residual witnesses satisfying the complete existence quantifiers are constructed.
-
-Next action: Supply a separately reviewed proof resolving the named remaining condition.
+Next action: Prove uniform critical source estimates and identify the mass term in the complete renormalized local action (B08.5).
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md), sections Full calculation and stated domain (assessed main; proof note) — proof_note
+- [n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md), sections Full calculation and stated domain (assessed main; proof note) — proof_note
+- [n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md), sections Full calculation and stated domain (assessed main; scope review) — scope_review
 
 Supporting evidence:
 
 - [n1/research/cliff40_20261126/15/b08_tuning_refinement_20261128/refinement/scientific_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/33ccfa53546e17686c81176be135f445759b14af/n1/research/cliff40_20261126/15/b08_tuning_refinement_20261128/refinement/scientific_scope_review.md), sections Complete stated scope, proof and review boundary (open pull request #166; scope review) — Distinct review of the unchanged-parent conjunction, common-family requirement, exact old-evidence application and no duplicate B08.1/B08.2 credit. Accepts only two earlier actual-model theorems.
 - [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md), sections Full calculation and stated domain (assessed main; proof note) — proof_note
+- [n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md), sections Full calculation and stated domain (assessed main; proof note) — proof_note
+- [n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md), sections Full calculation and stated domain (assessed main; scope review) — scope_review
 ##### B08.3.6
 
 **Uniform actual complete-current normalization and local transport — 1/50 point (0.02).**
@@ -3044,7 +3084,7 @@ Supporting evidence:
 | Native original | open | 0/0.02 |
 | Native four-corner | open | 0/0.02 |
 | Wilson–Majorana | complete | 0.02/0.02 |
-| Adjoint overlap | open | 0/0.02 |
+| Adjoint overlap | complete | 0.02/0.02 |
 
 **Full part acceptance:**
 
@@ -3130,26 +3170,28 @@ Closure evidence:
 - The local moments concern exactly the stated positive current norms. A complete mixed Ward-error source, an arbitrary ordered inserted event, a numerator sign or an admissible mass may not be inferred without its separate complete proof. All B08.3.3-B08.3.5 actual-sign, common-family, admissibility, output-coupling and physical-residual clauses remain in force.
 - A separately reviewed proof of every unchanged original B08.3 acceptance, scope and route-specific clause discharges this child directly. This includes a complete controlled-residual construction without endpoint signs, exact roots, uniqueness, an electric/magnetic comparison or the particular source arguments described here. No new restriction is placed on a proved equivalent physical mass prescription.
 
-**Assessment:** No actual complete-current normalization/local transport supplier in its stated physical source form, or alternative complete physical tuning proof, is supplied.
+**Assessment:** The full original B08.3 direct alternative holds: at every permitted cutoff the actual normalized two-spin Ward mass has an admissible exact root at bare mass zero on the specified common coupling family.
 
 Hypothesis checks:
 
-- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
-- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+- The original untwisted AP prescription, t=N/3, all 6-divisible N>=6 and one computably selected K0 in [1,2], including the physical m=0 point.
 
-Outside this part: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+Outside this part: The result does not select a preassigned terminal coupling or identify a renormalized local soft-mass coefficient.
 
-Remaining condition: No actual complete-current normalization/local transport supplier in its stated physical source form, or alternative complete physical tuning proof, is supplied.
-
-Next action: Supply a separately reviewed proof resolving the named remaining condition.
+Next action: Prove uniform critical source estimates and identify the mass term in the complete renormalized local action (B08.5).
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md), sections Full calculation and stated domain (assessed main; proof note) — proof_note
+- [n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md), sections Full calculation and stated domain (assessed main; proof note) — proof_note
+- [n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md), sections Full calculation and stated domain (assessed main; scope review) — scope_review
 
 Supporting evidence:
 
 - [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md), sections Full calculation and stated domain (assessed main; proof note) — proof_note
+- [n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md), sections Full calculation and stated domain (assessed main; proof note) — proof_note
+- [n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md), sections Full calculation and stated domain (assessed main; scope review) — scope_review
 #### B08.4
 
 **Compatible interacting bare trajectory and additive tuning — 1/5 point (0.2).**
@@ -3159,7 +3201,7 @@ Supporting evidence:
 | Native original | open | 0/0.2 |
 | Native four-corner | open | 0/0.2 |
 | Wilson–Majorana | open | 0/0.2 |
-| Adjoint overlap | open | 0/0.2 |
+| Adjoint overlap | complete | 0.2/0.2 |
 
 **Full part acceptance:**
 
@@ -3208,26 +3250,34 @@ Next action: Prove the stated actual physical supplier on one admitted domain; r
 - Keep the selected parameters inside the admissible parameter domains used in the mass argument. Establish compatibility and the original physical soft-mass limit for this same family; unrelated solutions at separate regulators do not suffice.
 - A direct trajectory construction is allowed. This part does not add full C14/C15 ultraviolet closure, a mandatory renormalization-map implementation, an infinite-volume theorem or a mass-gap theorem.
 
-**Assessment:** No compatible interacting mass/coupling trajectory has been constructed with the required physical soft-mass limit.
+**Assessment:** Zero additive shift and the same constructive bare family give an identically vanishing physical Ward mass for every permitted cutoff and fixed physical side length.
 
 Hypothesis checks:
 
-- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
-- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+- The original untwisted AP prescription, t=N/3, all 6-divisible N>=6 and one computably selected K0 in [1,2], including the physical m=0 point.
 
-Outside this part: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+Outside this part: The result does not select a preassigned terminal coupling or identify a renormalized local soft-mass coefficient.
 
-Remaining condition: No compatible interacting mass/coupling trajectory has been constructed with the required physical soft-mass limit.
-
-Next action: Supply a separately reviewed proof resolving the named remaining condition.
+Next action: Prove uniform critical source estimates and identify the mass term in the complete renormalized local action (B08.5).
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md), sections Full calculation and stated domain (assessed main; proof note) — proof_note
+- [n1/research/overlap_adjoint_20261205/ward_mass_thermal_signs.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_thermal_signs.md), sections Full calculation and stated domain (assessed main; proof note) — proof_note
+- [n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md), sections Full calculation and stated domain (assessed main; proof note) — proof_note
+- [n1/research/overlap_adjoint_20261205/check_ward_mass_compact_residue.py](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/check_ward_mass_compact_residue.py), sections Full calculation and stated domain (assessed main; verification script) — verification_script
+- [n1/research/overlap_adjoint_20261205/ward_mass_domain_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_domain_review.md), sections Full calculation and stated domain (assessed main; scope review) — scope_review
+- [n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md), sections Full calculation and stated domain (assessed main; scope review) — scope_review
 
 Supporting evidence:
 
 - [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md), sections Full calculation and stated domain (assessed main; proof note) — proof_note
+- [n1/research/overlap_adjoint_20261205/ward_mass_thermal_signs.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_thermal_signs.md), sections Full calculation and stated domain (assessed main; proof note) — proof_note
+- [n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md), sections Full calculation and stated domain (assessed main; proof note) — proof_note
+- [n1/research/overlap_adjoint_20261205/check_ward_mass_compact_residue.py](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/check_ward_mass_compact_residue.py), sections Full calculation and stated domain (assessed main; verification script) — verification_script
+- [n1/research/overlap_adjoint_20261205/ward_mass_domain_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_domain_review.md), sections Full calculation and stated domain (assessed main; scope review) — scope_review
+- [n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md), sections Full calculation and stated domain (assessed main; scope review) — scope_review
 #### B08.5
 
 **Critical locality/source domain and physical soft-mass identification — 1/5 point (0.2).**

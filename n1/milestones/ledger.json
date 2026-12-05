@@ -4,8 +4,8 @@
   "assessment_date": "2026-12-05",
   "assessment_timezone": "Asia/Shanghai",
   "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
-  "assessed_main": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095",
-  "assessed_main_tree": "747dfbcf6bc8d33f7da81bfd0a53bc0ce3fdaf4f",
+  "assessed_main": "f5a70c8095f2c7d8b055e1ace2926872500021e4",
+  "assessed_main_tree": "56f4b4bf237c42d8e02ce5c851bd45ba9b390c39",
   "main_evidence_commits": [
     "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2",
     "a0807675f124c27be485c4fbb7f84976ba4956c5",
@@ -27,7 +27,8 @@
     "82887f74aa304e60a705b9174eaff14353f9bd0f",
     "16b339afb085c1c1a8dfa6ca6f02ec49f55d221f",
     "80ba820edd50aa6db812c763453a0e2443e43c0b",
-    "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095"
+    "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095",
+    "f5a70c8095f2c7d8b055e1ace2926872500021e4"
   ],
   "assessment_updates": [
     {
@@ -1454,6 +1455,60 @@
         "adjoint_overlap:C11",
         "adjoint_overlap:C12",
         "adjoint_overlap:C13"
+      ]
+    },
+    {
+      "commit": "f5a70c8095f2c7d8b055e1ace2926872500021e4",
+      "previous_assessment": "ce50b6b33b165eabd3f683f7c0987aaa98b5963c",
+      "change_type": "reviewed_overlap_B08_regular_massless_family",
+      "summary": "Complete original bare-RC mass conditioning, direct per-regulator tuning and common trajectory for the adjoint overlap route.",
+      "route_point_deltas_rational": {
+        "native_original": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "native_corners": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "wilson_majorana": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "adjoint_overlap": {
+          "numerator": 3,
+          "denominator": 5
+        }
+      },
+      "accounting_only_point_deltas_rational": {
+        "native_original": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "native_corners": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "wilson_majorana": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "adjoint_overlap": {
+          "numerator": 0,
+          "denominator": 1
+        }
+      },
+      "completed_route_atoms": [
+        "adjoint_overlap:B08.2.1",
+        "adjoint_overlap:B08.2.2.1",
+        "adjoint_overlap:B08.2.2.2",
+        "adjoint_overlap:B08.3.1",
+        "adjoint_overlap:B08.3.2",
+        "adjoint_overlap:B08.3.3",
+        "adjoint_overlap:B08.3.4",
+        "adjoint_overlap:B08.3.5",
+        "adjoint_overlap:B08.3.6",
+        "adjoint_overlap:B08.4"
       ]
     }
   ],
@@ -10785,6 +10840,66 @@
       "kind": "proof_note",
       "id": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095:n1/research/stage40_connected_20261124/extraction/summed_scalar_ward_and_chern_simons.md",
       "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/6893ea6b1ddaade4a07e1bf34d35a4c49ae75095/n1/research/stage40_connected_20261124/extraction/summed_scalar_ward_and_chern_simons.md"
+    },
+    {
+      "id": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md",
+      "path": "n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md",
+      "commit": "f5a70c8095f2c7d8b055e1ace2926872500021e4",
+      "blob_sha": "07ae48c4ee037b91b210932b6d5b2c05734268b9",
+      "availability": "assessed_main",
+      "pull_request": 325,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md"
+    },
+    {
+      "id": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_thermal_signs.md",
+      "path": "n1/research/overlap_adjoint_20261205/ward_mass_thermal_signs.md",
+      "commit": "f5a70c8095f2c7d8b055e1ace2926872500021e4",
+      "blob_sha": "9f793a490aa6be6d54071f1882c6fe4d77d57d98",
+      "availability": "assessed_main",
+      "pull_request": 325,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_thermal_signs.md"
+    },
+    {
+      "id": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md",
+      "path": "n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md",
+      "commit": "f5a70c8095f2c7d8b055e1ace2926872500021e4",
+      "blob_sha": "847d363ac6a1bc8c273dcc58bf1f90abe32a4275",
+      "availability": "assessed_main",
+      "pull_request": 325,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md"
+    },
+    {
+      "id": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/check_ward_mass_compact_residue.py",
+      "path": "n1/research/overlap_adjoint_20261205/check_ward_mass_compact_residue.py",
+      "commit": "f5a70c8095f2c7d8b055e1ace2926872500021e4",
+      "blob_sha": "3530ca9f24ba01bc737d5dae8b7e6358a44143a8",
+      "availability": "assessed_main",
+      "pull_request": 325,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/check_ward_mass_compact_residue.py"
+    },
+    {
+      "id": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_domain_review.md",
+      "path": "n1/research/overlap_adjoint_20261205/ward_mass_domain_review.md",
+      "commit": "f5a70c8095f2c7d8b055e1ace2926872500021e4",
+      "blob_sha": "ce993e586e8e3fd164be31aedf70f20e5abb9fa4",
+      "availability": "assessed_main",
+      "pull_request": 325,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_domain_review.md"
+    },
+    {
+      "id": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md",
+      "path": "n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md",
+      "commit": "f5a70c8095f2c7d8b055e1ace2926872500021e4",
+      "blob_sha": "8d34f44ede16e09f7d9f182c74fc37f1fd919861",
+      "availability": "assessed_main",
+      "pull_request": 325,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f5a70c8095f2c7d8b055e1ace2926872500021e4/n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md"
     }
   ],
   "milestones": [
@@ -13362,7 +13477,7 @@
         },
         "adjoint_overlap": {
           "status": "partial",
-          "closure_note": "The two-spin overlap Ward mass has a complete normalized finite-regulator response and a vanishing numerator at zero bare mass. Its full determinant still requires conditioning.",
+          "closure_note": "Complete original bare-RC mass conditioning, direct per-regulator tuning and common trajectory for the adjoint overlap route.",
           "closure_evidence": [
             {
               "source": "d712caa70bd46cc6ddf427afa395af3f0edb82f0:n1/research/overlap_adjoint_20261205/overlap_baseline_review.md",
@@ -13388,6 +13503,36 @@
               "source": "80ba820edd50aa6db812c763453a0e2443e43c0b:n1/research/overlap_adjoint_20261205/ward_mass_scope_review.md",
               "sections": "Entire file",
               "scope": "Separate internal review of all three B08.1 clauses and restricted signs."
+            },
+            {
+              "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md",
+              "sections": "Full calculation and stated domain",
+              "scope": "proof_note"
+            },
+            {
+              "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_thermal_signs.md",
+              "sections": "Full calculation and stated domain",
+              "scope": "proof_note"
+            },
+            {
+              "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md",
+              "sections": "Full calculation and stated domain",
+              "scope": "proof_note"
+            },
+            {
+              "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/check_ward_mass_compact_residue.py",
+              "sections": "Full calculation and stated domain",
+              "scope": "verification_script"
+            },
+            {
+              "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_domain_review.md",
+              "sections": "Full calculation and stated domain",
+              "scope": "scope_review"
+            },
+            {
+              "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md",
+              "sections": "Full calculation and stated domain",
+              "scope": "scope_review"
             }
           ],
           "hypothesis_checks": [
@@ -13397,8 +13542,8 @@
           "excluded_claims": [
             "No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion."
           ],
-          "next_action": "Bound the two unrestricted massless readings on a common coupling family.",
-          "remaining_condition": "The complete original physical tuning conjunction is unproved for this independent regulator; every unchanged child condition and every alternative complete-proof option remains."
+          "next_action": "Prove uniform critical source estimates and identify the mass term in the complete renormalized local action (B08.5).",
+          "remaining_condition": "Prove uniform critical source estimates and identify the mass term in the complete renormalized local action (B08.5)."
         }
       },
       "evidence": [
@@ -14637,24 +14782,47 @@
               "next_action": "Establish actual original physical tuning, compatible trajectory and critical-source identification in the unchanged B08.3-B08.5 obligations."
             },
             "adjoint_overlap": {
-              "status": "open",
-              "closure_note": "The complete original physical tuning conjunction is unproved for this independent regulator; every unchanged child condition and every alternative complete-proof option remains.",
+              "status": "complete",
+              "closure_note": "The original normalized physical determinant has a computable positive absolute lower bound on a complex neighborhood of each actual critical mass, on one common bare coupling family.",
               "closure_evidence": [
                 {
-                  "source": "d712caa70bd46cc6ddf427afa395af3f0edb82f0:n1/research/overlap_adjoint_20261205/overlap_baseline_review.md",
-                  "sections": "Full independent 86-atom review",
-                  "scope": "Only the frozen old-evidence baseline A01-A08 and B01 is complete."
+                  "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md",
+                  "sections": "Full calculation and stated domain",
+                  "scope": "proof_note"
+                },
+                {
+                  "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_thermal_signs.md",
+                  "sections": "Full calculation and stated domain",
+                  "scope": "proof_note"
+                },
+                {
+                  "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md",
+                  "sections": "Full calculation and stated domain",
+                  "scope": "proof_note"
+                },
+                {
+                  "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/check_ward_mass_compact_residue.py",
+                  "sections": "Full calculation and stated domain",
+                  "scope": "verification_script"
+                },
+                {
+                  "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_domain_review.md",
+                  "sections": "Full calculation and stated domain",
+                  "scope": "scope_review"
+                },
+                {
+                  "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md",
+                  "sections": "Full calculation and stated domain",
+                  "scope": "scope_review"
                 }
               ],
               "hypothesis_checks": [
-                "Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.",
-                "The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component."
+                "The original untwisted AP prescription, t=N/3, all 6-divisible N>=6 and one computably selected K0 in [1,2], including the physical m=0 point."
               ],
               "excluded_claims": [
-                "No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion."
+                "The result does not select a preassigned terminal coupling or identify a renormalized local soft-mass coefficient."
               ],
-              "next_action": "Supply a separately reviewed proof resolving the named remaining condition.",
-              "remaining_condition": "The complete original physical tuning conjunction is unproved for this independent regulator; every unchanged child condition and every alternative complete-proof option remains."
+              "next_action": "Prove uniform critical source estimates and identify the mass term in the complete renormalized local action (B08.5)."
             }
           },
           "evidence": [
@@ -14962,6 +15130,36 @@
               "source": "d712caa70bd46cc6ddf427afa395af3f0edb82f0:n1/research/overlap_adjoint_20261205/overlap_baseline_review.md",
               "sections": "Full independent 86-atom review",
               "scope": "Only the frozen old-evidence baseline A01-A08 and B01 is complete."
+            },
+            {
+              "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md",
+              "sections": "Full calculation and stated domain",
+              "scope": "proof_note"
+            },
+            {
+              "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_thermal_signs.md",
+              "sections": "Full calculation and stated domain",
+              "scope": "proof_note"
+            },
+            {
+              "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md",
+              "sections": "Full calculation and stated domain",
+              "scope": "proof_note"
+            },
+            {
+              "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/check_ward_mass_compact_residue.py",
+              "sections": "Full calculation and stated domain",
+              "scope": "verification_script"
+            },
+            {
+              "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_domain_review.md",
+              "sections": "Full calculation and stated domain",
+              "scope": "scope_review"
+            },
+            {
+              "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md",
+              "sections": "Full calculation and stated domain",
+              "scope": "scope_review"
             }
           ],
           "credit_divisor": 10,
@@ -15034,6 +15232,21 @@
                   "source": "d712caa70bd46cc6ddf427afa395af3f0edb82f0:n1/research/overlap_adjoint_20261205/overlap_baseline_review.md",
                   "sections": "Full independent 86-atom review",
                   "scope": "Only the frozen old-evidence baseline A01-A08 and B01 is complete."
+                },
+                {
+                  "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md",
+                  "sections": "Full calculation and stated domain",
+                  "scope": "proof_note"
+                },
+                {
+                  "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md",
+                  "sections": "Full calculation and stated domain",
+                  "scope": "proof_note"
+                },
+                {
+                  "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md",
+                  "sections": "Full calculation and stated domain",
+                  "scope": "scope_review"
                 }
               ],
               "routes": {
@@ -15095,24 +15308,32 @@
                   "next_action": "Use the proved finite domains as input to B08.2.2, supplying the physical absolute conditioning on the actual tuning domain, and then satisfy the unchanged B08.3-B08.5 obligations on that same law."
                 },
                 "adjoint_overlap": {
-                  "status": "open",
-                  "closure_note": "No actual finite regular domains of such a physical mass prescription on one simultaneous coupling family are proved; vacuum nonvanishing alone is insufficient.",
+                  "status": "complete",
+                  "closure_note": "The original normalized physical determinant has a computable positive absolute lower bound on a complex neighborhood of each actual critical mass, on one common bare coupling family.",
                   "closure_evidence": [
                     {
-                      "source": "d712caa70bd46cc6ddf427afa395af3f0edb82f0:n1/research/overlap_adjoint_20261205/overlap_baseline_review.md",
-                      "sections": "Full independent 86-atom review",
-                      "scope": "Only the frozen old-evidence baseline A01-A08 and B01 is complete."
+                      "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md",
+                      "sections": "Full calculation and stated domain",
+                      "scope": "proof_note"
+                    },
+                    {
+                      "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md",
+                      "sections": "Full calculation and stated domain",
+                      "scope": "proof_note"
+                    },
+                    {
+                      "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md",
+                      "sections": "Full calculation and stated domain",
+                      "scope": "scope_review"
                     }
                   ],
                   "hypothesis_checks": [
-                    "Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.",
-                    "The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component."
+                    "The original untwisted AP prescription, t=N/3, all 6-divisible N>=6 and one computably selected K0 in [1,2], including the physical m=0 point."
                   ],
                   "excluded_claims": [
-                    "No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion."
+                    "The result does not select a preassigned terminal coupling or identify a renormalized local soft-mass coefficient."
                   ],
-                  "next_action": "Supply a separately reviewed proof resolving the named remaining condition.",
-                  "remaining_condition": "No actual finite regular domains of such a physical mass prescription on one simultaneous coupling family are proved; vacuum nonvanishing alone is insufficient."
+                  "next_action": "Prove uniform critical source estimates and identify the mass term in the complete renormalized local action (B08.5)."
                 }
               }
             },
@@ -15455,6 +15676,21 @@
                   "source": "d712caa70bd46cc6ddf427afa395af3f0edb82f0:n1/research/overlap_adjoint_20261205/overlap_baseline_review.md",
                   "sections": "Full independent 86-atom review",
                   "scope": "Only the frozen old-evidence baseline A01-A08 and B01 is complete."
+                },
+                {
+                  "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md",
+                  "sections": "Full calculation and stated domain",
+                  "scope": "proof_note"
+                },
+                {
+                  "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md",
+                  "sections": "Full calculation and stated domain",
+                  "scope": "proof_note"
+                },
+                {
+                  "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md",
+                  "sections": "Full calculation and stated domain",
+                  "scope": "scope_review"
                 }
               ],
               "routes": {
@@ -15551,24 +15787,32 @@
                   "next_action": "Establish actual original physical tuning, compatible trajectory and critical-source identification in the unchanged B08.3-B08.5 obligations."
                 },
                 "adjoint_overlap": {
-                  "status": "open",
-                  "closure_note": "The complete original physical tuning conjunction is unproved for this independent regulator; every unchanged child condition and every alternative complete-proof option remains.",
+                  "status": "complete",
+                  "closure_note": "The original normalized physical determinant has a computable positive absolute lower bound on a complex neighborhood of each actual critical mass, on one common bare coupling family.",
                   "closure_evidence": [
                     {
-                      "source": "d712caa70bd46cc6ddf427afa395af3f0edb82f0:n1/research/overlap_adjoint_20261205/overlap_baseline_review.md",
-                      "sections": "Full independent 86-atom review",
-                      "scope": "Only the frozen old-evidence baseline A01-A08 and B01 is complete."
+                      "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md",
+                      "sections": "Full calculation and stated domain",
+                      "scope": "proof_note"
+                    },
+                    {
+                      "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md",
+                      "sections": "Full calculation and stated domain",
+                      "scope": "proof_note"
+                    },
+                    {
+                      "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md",
+                      "sections": "Full calculation and stated domain",
+                      "scope": "scope_review"
                     }
                   ],
                   "hypothesis_checks": [
-                    "Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.",
-                    "The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component."
+                    "The original untwisted AP prescription, t=N/3, all 6-divisible N>=6 and one computably selected K0 in [1,2], including the physical m=0 point."
                   ],
                   "excluded_claims": [
-                    "No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion."
+                    "The result does not select a preassigned terminal coupling or identify a renormalized local soft-mass coefficient."
                   ],
-                  "next_action": "Supply a separately reviewed proof resolving the named remaining condition.",
-                  "remaining_condition": "The complete original physical tuning conjunction is unproved for this independent regulator; every unchanged child condition and every alternative complete-proof option remains."
+                  "next_action": "Prove uniform critical source estimates and identify the mass term in the complete renormalized local action (B08.5)."
                 }
               },
               "credit_divisor": 50,
@@ -15655,6 +15899,21 @@
                       "source": "d712caa70bd46cc6ddf427afa395af3f0edb82f0:n1/research/overlap_adjoint_20261205/overlap_baseline_review.md",
                       "sections": "Full independent 86-atom review",
                       "scope": "Only the frozen old-evidence baseline A01-A08 and B01 is complete."
+                    },
+                    {
+                      "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md",
+                      "sections": "Full calculation and stated domain",
+                      "scope": "proof_note"
+                    },
+                    {
+                      "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md",
+                      "sections": "Full calculation and stated domain",
+                      "scope": "proof_note"
+                    },
+                    {
+                      "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md",
+                      "sections": "Full calculation and stated domain",
+                      "scope": "scope_review"
                     }
                   ],
                   "routes": {
@@ -15717,24 +15976,32 @@
                       "next_action": "Use the absolute calibration to address the actual-domain applicability and sufficient losses retained in B08.2.2.2; construct the original tuning and trajectory under B08.3-B08.5."
                     },
                     "adjoint_overlap": {
-                      "status": "open",
-                      "closure_note": "No absolute nondegeneracy calibration for an actual physical mass prescription is proved; the source-free partition lower bound is explicitly not that calibration.",
+                      "status": "complete",
+                      "closure_note": "The original normalized physical determinant has a computable positive absolute lower bound on a complex neighborhood of each actual critical mass, on one common bare coupling family.",
                       "closure_evidence": [
                         {
-                          "source": "d712caa70bd46cc6ddf427afa395af3f0edb82f0:n1/research/overlap_adjoint_20261205/overlap_baseline_review.md",
-                          "sections": "Full independent 86-atom review",
-                          "scope": "Only the frozen old-evidence baseline A01-A08 and B01 is complete."
+                          "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md",
+                          "sections": "Full calculation and stated domain",
+                          "scope": "proof_note"
+                        },
+                        {
+                          "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md",
+                          "sections": "Full calculation and stated domain",
+                          "scope": "proof_note"
+                        },
+                        {
+                          "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md",
+                          "sections": "Full calculation and stated domain",
+                          "scope": "scope_review"
                         }
                       ],
                       "hypothesis_checks": [
-                        "Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.",
-                        "The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component."
+                        "The original untwisted AP prescription, t=N/3, all 6-divisible N>=6 and one computably selected K0 in [1,2], including the physical m=0 point."
                       ],
                       "excluded_claims": [
-                        "No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion."
+                        "The result does not select a preassigned terminal coupling or identify a renormalized local soft-mass coefficient."
                       ],
-                      "next_action": "Supply a separately reviewed proof resolving the named remaining condition.",
-                      "remaining_condition": "No absolute nondegeneracy calibration for an actual physical mass prescription is proved; the source-free partition lower bound is explicitly not that calibration."
+                      "next_action": "Prove uniform critical source estimates and identify the mass term in the complete renormalized local action (B08.5)."
                     }
                   }
                 },
@@ -15938,6 +16205,21 @@
                       "source": "d712caa70bd46cc6ddf427afa395af3f0edb82f0:n1/research/overlap_adjoint_20261205/overlap_baseline_review.md",
                       "sections": "Full independent 86-atom review",
                       "scope": "Only the frozen old-evidence baseline A01-A08 and B01 is complete."
+                    },
+                    {
+                      "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md",
+                      "sections": "Full calculation and stated domain",
+                      "scope": "proof_note"
+                    },
+                    {
+                      "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md",
+                      "sections": "Full calculation and stated domain",
+                      "scope": "proof_note"
+                    },
+                    {
+                      "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md",
+                      "sections": "Full calculation and stated domain",
+                      "scope": "scope_review"
                     }
                   ],
                   "routes": {
@@ -16014,24 +16296,32 @@
                       "next_action": "Use the certified original physical graph and its stated precision to prove actual small-mass solutions under B08.3, then the compatible trajectory and critical-source identification under B08.4-B08.5."
                     },
                     "adjoint_overlap": {
-                      "status": "open",
-                      "closure_note": "No conditioning theorem on actual critical tuning/trajectory domains of an overlap physical mass prescription is proved.",
+                      "status": "complete",
+                      "closure_note": "The original normalized physical determinant has a computable positive absolute lower bound on a complex neighborhood of each actual critical mass, on one common bare coupling family.",
                       "closure_evidence": [
                         {
-                          "source": "d712caa70bd46cc6ddf427afa395af3f0edb82f0:n1/research/overlap_adjoint_20261205/overlap_baseline_review.md",
-                          "sections": "Full independent 86-atom review",
-                          "scope": "Only the frozen old-evidence baseline A01-A08 and B01 is complete."
+                          "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md",
+                          "sections": "Full calculation and stated domain",
+                          "scope": "proof_note"
+                        },
+                        {
+                          "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md",
+                          "sections": "Full calculation and stated domain",
+                          "scope": "proof_note"
+                        },
+                        {
+                          "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md",
+                          "sections": "Full calculation and stated domain",
+                          "scope": "scope_review"
                         }
                       ],
                       "hypothesis_checks": [
-                        "Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.",
-                        "The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component."
+                        "The original untwisted AP prescription, t=N/3, all 6-divisible N>=6 and one computably selected K0 in [1,2], including the physical m=0 point."
                       ],
                       "excluded_claims": [
-                        "No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion."
+                        "The result does not select a preassigned terminal coupling or identify a renormalized local soft-mass coefficient."
                       ],
-                      "next_action": "Supply a separately reviewed proof resolving the named remaining condition.",
-                      "remaining_condition": "No conditioning theorem on actual critical tuning/trajectory domains of an overlap physical mass prescription is proved."
+                      "next_action": "Prove uniform critical source estimates and identify the mass term in the complete renormalized local action (B08.5)."
                     }
                   }
                 }
@@ -16100,24 +16390,47 @@
               "next_action": "Prove the stated actual physical supplier on one admitted domain; retain all source terms and original normalization."
             },
             "adjoint_overlap": {
-              "status": "open",
-              "closure_note": "The complete original physical tuning conjunction is unproved for this independent regulator; every unchanged child condition and every alternative complete-proof option remains.",
+              "status": "complete",
+              "closure_note": "The full original B08.3 direct alternative holds: at every permitted cutoff the actual normalized two-spin Ward mass has an admissible exact root at bare mass zero on the specified common coupling family.",
               "closure_evidence": [
                 {
-                  "source": "d712caa70bd46cc6ddf427afa395af3f0edb82f0:n1/research/overlap_adjoint_20261205/overlap_baseline_review.md",
-                  "sections": "Full independent 86-atom review",
-                  "scope": "Only the frozen old-evidence baseline A01-A08 and B01 is complete."
+                  "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md",
+                  "sections": "Full calculation and stated domain",
+                  "scope": "proof_note"
+                },
+                {
+                  "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_thermal_signs.md",
+                  "sections": "Full calculation and stated domain",
+                  "scope": "proof_note"
+                },
+                {
+                  "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md",
+                  "sections": "Full calculation and stated domain",
+                  "scope": "proof_note"
+                },
+                {
+                  "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/check_ward_mass_compact_residue.py",
+                  "sections": "Full calculation and stated domain",
+                  "scope": "verification_script"
+                },
+                {
+                  "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_domain_review.md",
+                  "sections": "Full calculation and stated domain",
+                  "scope": "scope_review"
+                },
+                {
+                  "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md",
+                  "sections": "Full calculation and stated domain",
+                  "scope": "scope_review"
                 }
               ],
               "hypothesis_checks": [
-                "Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.",
-                "The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component."
+                "The original untwisted AP prescription, t=N/3, all 6-divisible N>=6 and one computably selected K0 in [1,2], including the physical m=0 point."
               ],
               "excluded_claims": [
-                "No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion."
+                "The result does not select a preassigned terminal coupling or identify a renormalized local soft-mass coefficient."
               ],
-              "next_action": "Supply a separately reviewed proof resolving the named remaining condition.",
-              "remaining_condition": "The complete original physical tuning conjunction is unproved for this independent regulator; every unchanged child condition and every alternative complete-proof option remains."
+              "next_action": "Prove uniform critical source estimates and identify the mass term in the complete renormalized local action (B08.5)."
             }
           },
           "evidence": [
@@ -16180,6 +16493,36 @@
               "source": "d712caa70bd46cc6ddf427afa395af3f0edb82f0:n1/research/overlap_adjoint_20261205/overlap_baseline_review.md",
               "sections": "Full independent 86-atom review",
               "scope": "Only the frozen old-evidence baseline A01-A08 and B01 is complete."
+            },
+            {
+              "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md",
+              "sections": "Full calculation and stated domain",
+              "scope": "proof_note"
+            },
+            {
+              "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_thermal_signs.md",
+              "sections": "Full calculation and stated domain",
+              "scope": "proof_note"
+            },
+            {
+              "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md",
+              "sections": "Full calculation and stated domain",
+              "scope": "proof_note"
+            },
+            {
+              "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/check_ward_mass_compact_residue.py",
+              "sections": "Full calculation and stated domain",
+              "scope": "verification_script"
+            },
+            {
+              "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_domain_review.md",
+              "sections": "Full calculation and stated domain",
+              "scope": "scope_review"
+            },
+            {
+              "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md",
+              "sections": "Full calculation and stated domain",
+              "scope": "scope_review"
             }
           ],
           "credit_divisor": 100,
@@ -16250,6 +16593,21 @@
                   "source": "d712caa70bd46cc6ddf427afa395af3f0edb82f0:n1/research/overlap_adjoint_20261205/overlap_baseline_review.md",
                   "sections": "Full independent 86-atom review",
                   "scope": "Only the frozen old-evidence baseline A01-A08 and B01 is complete."
+                },
+                {
+                  "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md",
+                  "sections": "Full calculation and stated domain",
+                  "scope": "proof_note"
+                },
+                {
+                  "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md",
+                  "sections": "Full calculation and stated domain",
+                  "scope": "proof_note"
+                },
+                {
+                  "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md",
+                  "sections": "Full calculation and stated domain",
+                  "scope": "scope_review"
                 }
               ],
               "routes": {
@@ -16313,24 +16671,32 @@
                   "next_action": "Use the theorem in the still-unproved actual tuning argument."
                 },
                 "adjoint_overlap": {
-                  "status": "open",
-                  "closure_note": "No complete actual physical critical singularity/residual geometry or alternative full physical tuning theorem is supplied.",
+                  "status": "complete",
+                  "closure_note": "The full original B08.3 direct alternative holds: at every permitted cutoff the actual normalized two-spin Ward mass has an admissible exact root at bare mass zero on the specified common coupling family.",
                   "closure_evidence": [
                     {
-                      "source": "d712caa70bd46cc6ddf427afa395af3f0edb82f0:n1/research/overlap_adjoint_20261205/overlap_baseline_review.md",
-                      "sections": "Full independent 86-atom review",
-                      "scope": "Only the frozen old-evidence baseline A01-A08 and B01 is complete."
+                      "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md",
+                      "sections": "Full calculation and stated domain",
+                      "scope": "proof_note"
+                    },
+                    {
+                      "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md",
+                      "sections": "Full calculation and stated domain",
+                      "scope": "proof_note"
+                    },
+                    {
+                      "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md",
+                      "sections": "Full calculation and stated domain",
+                      "scope": "scope_review"
                     }
                   ],
                   "hypothesis_checks": [
-                    "Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.",
-                    "The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component."
+                    "The original untwisted AP prescription, t=N/3, all 6-divisible N>=6 and one computably selected K0 in [1,2], including the physical m=0 point."
                   ],
                   "excluded_claims": [
-                    "No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion."
+                    "The result does not select a preassigned terminal coupling or identify a renormalized local soft-mass coefficient."
                   ],
-                  "next_action": "Supply a separately reviewed proof resolving the named remaining condition.",
-                  "remaining_condition": "No complete actual physical critical singularity/residual geometry or alternative full physical tuning theorem is supplied."
+                  "next_action": "Prove uniform critical source estimates and identify the mass term in the complete renormalized local action (B08.5)."
                 }
               }
             },
@@ -16395,6 +16761,21 @@
                   "source": "d712caa70bd46cc6ddf427afa395af3f0edb82f0:n1/research/overlap_adjoint_20261205/overlap_baseline_review.md",
                   "sections": "Full independent 86-atom review",
                   "scope": "Only the frozen old-evidence baseline A01-A08 and B01 is complete."
+                },
+                {
+                  "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md",
+                  "sections": "Full calculation and stated domain",
+                  "scope": "proof_note"
+                },
+                {
+                  "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md",
+                  "sections": "Full calculation and stated domain",
+                  "scope": "proof_note"
+                },
+                {
+                  "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md",
+                  "sections": "Full calculation and stated domain",
+                  "scope": "scope_review"
                 }
               ],
               "routes": {
@@ -16453,24 +16834,32 @@
                   "next_action": "Use the theorem in the still-unproved actual tuning argument."
                 },
                 "adjoint_overlap": {
-                  "status": "open",
-                  "closure_note": "No actual complete electric/magnetic current-response theorem or alternative full physical tuning theorem is supplied.",
+                  "status": "complete",
+                  "closure_note": "The full original B08.3 direct alternative holds: at every permitted cutoff the actual normalized two-spin Ward mass has an admissible exact root at bare mass zero on the specified common coupling family.",
                   "closure_evidence": [
                     {
-                      "source": "d712caa70bd46cc6ddf427afa395af3f0edb82f0:n1/research/overlap_adjoint_20261205/overlap_baseline_review.md",
-                      "sections": "Full independent 86-atom review",
-                      "scope": "Only the frozen old-evidence baseline A01-A08 and B01 is complete."
+                      "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md",
+                      "sections": "Full calculation and stated domain",
+                      "scope": "proof_note"
+                    },
+                    {
+                      "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md",
+                      "sections": "Full calculation and stated domain",
+                      "scope": "proof_note"
+                    },
+                    {
+                      "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md",
+                      "sections": "Full calculation and stated domain",
+                      "scope": "scope_review"
                     }
                   ],
                   "hypothesis_checks": [
-                    "Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.",
-                    "The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component."
+                    "The original untwisted AP prescription, t=N/3, all 6-divisible N>=6 and one computably selected K0 in [1,2], including the physical m=0 point."
                   ],
                   "excluded_claims": [
-                    "No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion."
+                    "The result does not select a preassigned terminal coupling or identify a renormalized local soft-mass coefficient."
                   ],
-                  "next_action": "Supply a separately reviewed proof resolving the named remaining condition.",
-                  "remaining_condition": "No actual complete electric/magnetic current-response theorem or alternative full physical tuning theorem is supplied."
+                  "next_action": "Prove uniform critical source estimates and identify the mass term in the complete renormalized local action (B08.5)."
                 }
               }
             },
@@ -16527,6 +16916,21 @@
                   "source": "d712caa70bd46cc6ddf427afa395af3f0edb82f0:n1/research/overlap_adjoint_20261205/overlap_baseline_review.md",
                   "sections": "Full independent 86-atom review",
                   "scope": "Only the frozen old-evidence baseline A01-A08 and B01 is complete."
+                },
+                {
+                  "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md",
+                  "sections": "Full calculation and stated domain",
+                  "scope": "proof_note"
+                },
+                {
+                  "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md",
+                  "sections": "Full calculation and stated domain",
+                  "scope": "proof_note"
+                },
+                {
+                  "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md",
+                  "sections": "Full calculation and stated domain",
+                  "scope": "scope_review"
                 }
               ],
               "routes": {
@@ -16564,24 +16968,32 @@
                   "next_action": "Prove this full actual physical supplier on the common declared family or supply a complete alternative original B08.3 proof."
                 },
                 "adjoint_overlap": {
-                  "status": "open",
-                  "closure_note": "No actual negative-side physical tuning signal on a common required construction family, or alternative complete physical tuning proof, is supplied.",
+                  "status": "complete",
+                  "closure_note": "The full original B08.3 direct alternative holds: at every permitted cutoff the actual normalized two-spin Ward mass has an admissible exact root at bare mass zero on the specified common coupling family.",
                   "closure_evidence": [
                     {
-                      "source": "d712caa70bd46cc6ddf427afa395af3f0edb82f0:n1/research/overlap_adjoint_20261205/overlap_baseline_review.md",
-                      "sections": "Full independent 86-atom review",
-                      "scope": "Only the frozen old-evidence baseline A01-A08 and B01 is complete."
+                      "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md",
+                      "sections": "Full calculation and stated domain",
+                      "scope": "proof_note"
+                    },
+                    {
+                      "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md",
+                      "sections": "Full calculation and stated domain",
+                      "scope": "proof_note"
+                    },
+                    {
+                      "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md",
+                      "sections": "Full calculation and stated domain",
+                      "scope": "scope_review"
                     }
                   ],
                   "hypothesis_checks": [
-                    "Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.",
-                    "The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component."
+                    "The original untwisted AP prescription, t=N/3, all 6-divisible N>=6 and one computably selected K0 in [1,2], including the physical m=0 point."
                   ],
                   "excluded_claims": [
-                    "No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion."
+                    "The result does not select a preassigned terminal coupling or identify a renormalized local soft-mass coefficient."
                   ],
-                  "next_action": "Supply a separately reviewed proof resolving the named remaining condition.",
-                  "remaining_condition": "No actual negative-side physical tuning signal on a common required construction family, or alternative complete physical tuning proof, is supplied."
+                  "next_action": "Prove uniform critical source estimates and identify the mass term in the complete renormalized local action (B08.5)."
                 }
               }
             },
@@ -16636,6 +17048,21 @@
                   "source": "d712caa70bd46cc6ddf427afa395af3f0edb82f0:n1/research/overlap_adjoint_20261205/overlap_baseline_review.md",
                   "sections": "Full independent 86-atom review",
                   "scope": "Only the frozen old-evidence baseline A01-A08 and B01 is complete."
+                },
+                {
+                  "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md",
+                  "sections": "Full calculation and stated domain",
+                  "scope": "proof_note"
+                },
+                {
+                  "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md",
+                  "sections": "Full calculation and stated domain",
+                  "scope": "proof_note"
+                },
+                {
+                  "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md",
+                  "sections": "Full calculation and stated domain",
+                  "scope": "scope_review"
                 }
               ],
               "routes": {
@@ -16722,24 +17149,32 @@
                   "next_action": "Establish the complete lower sign on the same declared family and an admissible critical/residual witness in the original cap, or prove the unchanged full original tuning alternative."
                 },
                 "adjoint_overlap": {
-                  "status": "open",
-                  "closure_note": "No actual positive-side physical tuning signal on the same family, or alternative complete physical tuning proof, is supplied.",
+                  "status": "complete",
+                  "closure_note": "The full original B08.3 direct alternative holds: at every permitted cutoff the actual normalized two-spin Ward mass has an admissible exact root at bare mass zero on the specified common coupling family.",
                   "closure_evidence": [
                     {
-                      "source": "d712caa70bd46cc6ddf427afa395af3f0edb82f0:n1/research/overlap_adjoint_20261205/overlap_baseline_review.md",
-                      "sections": "Full independent 86-atom review",
-                      "scope": "Only the frozen old-evidence baseline A01-A08 and B01 is complete."
+                      "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md",
+                      "sections": "Full calculation and stated domain",
+                      "scope": "proof_note"
+                    },
+                    {
+                      "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md",
+                      "sections": "Full calculation and stated domain",
+                      "scope": "proof_note"
+                    },
+                    {
+                      "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md",
+                      "sections": "Full calculation and stated domain",
+                      "scope": "scope_review"
                     }
                   ],
                   "hypothesis_checks": [
-                    "Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.",
-                    "The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component."
+                    "The original untwisted AP prescription, t=N/3, all 6-divisible N>=6 and one computably selected K0 in [1,2], including the physical m=0 point."
                   ],
                   "excluded_claims": [
-                    "No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion."
+                    "The result does not select a preassigned terminal coupling or identify a renormalized local soft-mass coefficient."
                   ],
-                  "next_action": "Supply a separately reviewed proof resolving the named remaining condition.",
-                  "remaining_condition": "No actual positive-side physical tuning signal on the same family, or alternative complete physical tuning proof, is supplied."
+                  "next_action": "Prove uniform critical source estimates and identify the mass term in the complete renormalized local action (B08.5)."
                 }
               }
             },
@@ -16798,6 +17233,21 @@
                   "source": "d712caa70bd46cc6ddf427afa395af3f0edb82f0:n1/research/overlap_adjoint_20261205/overlap_baseline_review.md",
                   "sections": "Full independent 86-atom review",
                   "scope": "Only the frozen old-evidence baseline A01-A08 and B01 is complete."
+                },
+                {
+                  "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md",
+                  "sections": "Full calculation and stated domain",
+                  "scope": "proof_note"
+                },
+                {
+                  "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md",
+                  "sections": "Full calculation and stated domain",
+                  "scope": "proof_note"
+                },
+                {
+                  "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md",
+                  "sections": "Full calculation and stated domain",
+                  "scope": "scope_review"
                 }
               ],
               "routes": {
@@ -16835,24 +17285,32 @@
                   "next_action": "Prove this full actual physical supplier on the common declared family or supply a complete alternative original B08.3 proof."
                 },
                 "adjoint_overlap": {
-                  "status": "open",
-                  "closure_note": "No admissible exact physical masses or quantitatively controlled residual witnesses satisfying the complete existence quantifiers are constructed.",
+                  "status": "complete",
+                  "closure_note": "The full original B08.3 direct alternative holds: at every permitted cutoff the actual normalized two-spin Ward mass has an admissible exact root at bare mass zero on the specified common coupling family.",
                   "closure_evidence": [
                     {
-                      "source": "d712caa70bd46cc6ddf427afa395af3f0edb82f0:n1/research/overlap_adjoint_20261205/overlap_baseline_review.md",
-                      "sections": "Full independent 86-atom review",
-                      "scope": "Only the frozen old-evidence baseline A01-A08 and B01 is complete."
+                      "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md",
+                      "sections": "Full calculation and stated domain",
+                      "scope": "proof_note"
+                    },
+                    {
+                      "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md",
+                      "sections": "Full calculation and stated domain",
+                      "scope": "proof_note"
+                    },
+                    {
+                      "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md",
+                      "sections": "Full calculation and stated domain",
+                      "scope": "scope_review"
                     }
                   ],
                   "hypothesis_checks": [
-                    "Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.",
-                    "The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component."
+                    "The original untwisted AP prescription, t=N/3, all 6-divisible N>=6 and one computably selected K0 in [1,2], including the physical m=0 point."
                   ],
                   "excluded_claims": [
-                    "No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion."
+                    "The result does not select a preassigned terminal coupling or identify a renormalized local soft-mass coefficient."
                   ],
-                  "next_action": "Supply a separately reviewed proof resolving the named remaining condition.",
-                  "remaining_condition": "No admissible exact physical masses or quantitatively controlled residual witnesses satisfying the complete existence quantifiers are constructed."
+                  "next_action": "Prove uniform critical source estimates and identify the mass term in the complete renormalized local action (B08.5)."
                 }
               }
             },
@@ -16983,24 +17441,32 @@
                   "next_action": "Prove the complete actual Ward comparison and remaining common-family signs or admissible controlled-residual tuning."
                 },
                 "adjoint_overlap": {
-                  "status": "open",
-                  "closure_note": "No actual complete-current normalization/local transport supplier in its stated physical source form, or alternative complete physical tuning proof, is supplied.",
+                  "status": "complete",
+                  "closure_note": "The full original B08.3 direct alternative holds: at every permitted cutoff the actual normalized two-spin Ward mass has an admissible exact root at bare mass zero on the specified common coupling family.",
                   "closure_evidence": [
                     {
-                      "source": "d712caa70bd46cc6ddf427afa395af3f0edb82f0:n1/research/overlap_adjoint_20261205/overlap_baseline_review.md",
-                      "sections": "Full independent 86-atom review",
-                      "scope": "Only the frozen old-evidence baseline A01-A08 and B01 is complete."
+                      "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md",
+                      "sections": "Full calculation and stated domain",
+                      "scope": "proof_note"
+                    },
+                    {
+                      "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md",
+                      "sections": "Full calculation and stated domain",
+                      "scope": "proof_note"
+                    },
+                    {
+                      "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md",
+                      "sections": "Full calculation and stated domain",
+                      "scope": "scope_review"
                     }
                   ],
                   "hypothesis_checks": [
-                    "Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.",
-                    "The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component."
+                    "The original untwisted AP prescription, t=N/3, all 6-divisible N>=6 and one computably selected K0 in [1,2], including the physical m=0 point."
                   ],
                   "excluded_claims": [
-                    "No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion."
+                    "The result does not select a preassigned terminal coupling or identify a renormalized local soft-mass coefficient."
                   ],
-                  "next_action": "Supply a separately reviewed proof resolving the named remaining condition.",
-                  "remaining_condition": "No actual complete-current normalization/local transport supplier in its stated physical source form, or alternative complete physical tuning proof, is supplied."
+                  "next_action": "Prove uniform critical source estimates and identify the mass term in the complete renormalized local action (B08.5)."
                 }
               },
               "evidence": [
@@ -17008,6 +17474,21 @@
                   "source": "d712caa70bd46cc6ddf427afa395af3f0edb82f0:n1/research/overlap_adjoint_20261205/overlap_baseline_review.md",
                   "sections": "Full independent 86-atom review",
                   "scope": "Only the frozen old-evidence baseline A01-A08 and B01 is complete."
+                },
+                {
+                  "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md",
+                  "sections": "Full calculation and stated domain",
+                  "scope": "proof_note"
+                },
+                {
+                  "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md",
+                  "sections": "Full calculation and stated domain",
+                  "scope": "proof_note"
+                },
+                {
+                  "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md",
+                  "sections": "Full calculation and stated domain",
+                  "scope": "scope_review"
                 }
               ]
             }
@@ -17076,24 +17557,47 @@
               "next_action": "Prove the stated actual physical supplier on one admitted domain; retain all source terms and original normalization."
             },
             "adjoint_overlap": {
-              "status": "open",
-              "closure_note": "No compatible interacting mass/coupling trajectory has been constructed with the required physical soft-mass limit.",
+              "status": "complete",
+              "closure_note": "Zero additive shift and the same constructive bare family give an identically vanishing physical Ward mass for every permitted cutoff and fixed physical side length.",
               "closure_evidence": [
                 {
-                  "source": "d712caa70bd46cc6ddf427afa395af3f0edb82f0:n1/research/overlap_adjoint_20261205/overlap_baseline_review.md",
-                  "sections": "Full independent 86-atom review",
-                  "scope": "Only the frozen old-evidence baseline A01-A08 and B01 is complete."
+                  "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md",
+                  "sections": "Full calculation and stated domain",
+                  "scope": "proof_note"
+                },
+                {
+                  "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_thermal_signs.md",
+                  "sections": "Full calculation and stated domain",
+                  "scope": "proof_note"
+                },
+                {
+                  "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md",
+                  "sections": "Full calculation and stated domain",
+                  "scope": "proof_note"
+                },
+                {
+                  "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/check_ward_mass_compact_residue.py",
+                  "sections": "Full calculation and stated domain",
+                  "scope": "verification_script"
+                },
+                {
+                  "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_domain_review.md",
+                  "sections": "Full calculation and stated domain",
+                  "scope": "scope_review"
+                },
+                {
+                  "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md",
+                  "sections": "Full calculation and stated domain",
+                  "scope": "scope_review"
                 }
               ],
               "hypothesis_checks": [
-                "Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.",
-                "The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component."
+                "The original untwisted AP prescription, t=N/3, all 6-divisible N>=6 and one computably selected K0 in [1,2], including the physical m=0 point."
               ],
               "excluded_claims": [
-                "No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion."
+                "The result does not select a preassigned terminal coupling or identify a renormalized local soft-mass coefficient."
               ],
-              "next_action": "Supply a separately reviewed proof resolving the named remaining condition.",
-              "remaining_condition": "No compatible interacting mass/coupling trajectory has been constructed with the required physical soft-mass limit."
+              "next_action": "Prove uniform critical source estimates and identify the mass term in the complete renormalized local action (B08.5)."
             }
           },
           "evidence": [
@@ -17101,6 +17605,36 @@
               "source": "d712caa70bd46cc6ddf427afa395af3f0edb82f0:n1/research/overlap_adjoint_20261205/overlap_baseline_review.md",
               "sections": "Full independent 86-atom review",
               "scope": "Only the frozen old-evidence baseline A01-A08 and B01 is complete."
+            },
+            {
+              "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md",
+              "sections": "Full calculation and stated domain",
+              "scope": "proof_note"
+            },
+            {
+              "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_thermal_signs.md",
+              "sections": "Full calculation and stated domain",
+              "scope": "proof_note"
+            },
+            {
+              "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md",
+              "sections": "Full calculation and stated domain",
+              "scope": "proof_note"
+            },
+            {
+              "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/check_ward_mass_compact_residue.py",
+              "sections": "Full calculation and stated domain",
+              "scope": "verification_script"
+            },
+            {
+              "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_domain_review.md",
+              "sections": "Full calculation and stated domain",
+              "scope": "scope_review"
+            },
+            {
+              "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md",
+              "sections": "Full calculation and stated domain",
+              "scope": "scope_review"
             }
           ]
         },
@@ -28709,7 +29243,7 @@
       ]
     }
   ],
-  "review_scope": "Scope review of pinned repository arguments and their hypotheses, with separate independent reviews of every new closing packet. The stage-30 review corrected common complex-chart source constants, canonical/oriented Berezin normalization, thermal coordinate-group assumptions, and the distinction between generic skew kernels and the actual bare-zero Wilson kernel. Exact finite checks verify only their executed identities. External analytic inputs are explicit and were not all re-proved. No external human refereeing or formal proof certification is claimed. The stage-35 review accepts only the nonnegative-bare-mass Wilson E03 and E05 packets. It separately checks the first-step cluster scope, actual free fermion locality, full source saturation and the two probe obstructions. The recorded thin-edge obstruction is strengthened to all closed Wilson currents; it prevents an unsupported all-step C11 inference. Exact finite programs are replayed only for their declared algebraic claims. The follow-up separately accepts Wilson B10 structural compatibility and the complete curved-background C11 component. Reviews check full normalization, all winding paths and finite volumes, connected support after nonlinear mean substitution, the complete Gaussian determinant, coefficientwise Majorana Gram bounds, source radii and the exact product-measure cluster application. At that stage, C07/C12/C14 remained partial and C15-C18 remained open at their existing scope. Intermediate flat-chart and 33-point audits are preserved as historical inputs and superseded only by the explicitly reviewed curved theorem. The stage40 continuation has separately attributed AI reviews of compact coercivity, positive cuts, complete quartic/source identities, an independently different rational calculation of all 495 coefficients, forest transformation, complete GOOD extraction and positive-reference/global-chart scope. A finite-torus path-symmetry issue and the full coarse-coefficient support in the chart counterexample were corrected during review. The stage40 bounded results remained partial under the unchanged acceptance criteria. The PR 36 complete quartic and final scope reviews support the existing C07 point, now published mechanically. The locality continuation has separate AI reviews of the full compact curvature reference and inverse atoms, complete source compensation, real local support, analytic soft-weight tails, mark-independent weighted product contraction and conditional 68-channel extraction. Full analytic compact joining and later-depth compensated physical membership remain open; C12/C13 receive zero additional credit. The independently reviewed PR35 connected compact C07 proof is retained alongside the canonical PR36 and locality packets. Its integration preserves the native-original C09 assessment and the finite-torus reflection obstruction from canonical commit3a1ef24ce9aa14136449c3935b159c9be1332f9c. No duplicate C07 point is assigned. The C13 continuation has two independent actual coarse-analytic assembly reviews, a full-output extraction review, a separate cover-template review, a direct Ward/large-gauge review and a frozen-clause audit. The old atomwise-invariant extraction is explicitly conditional and is not the physical closure. Two different exact programs check the finite gauge test matrix, including its fourth-order orientation-odd response; those calculations do not certify the analytic theorem. Only C13 gains two Wilson points, at its explicit complete first-step scope. C12 scale work and C15/C16 remain separate and uncredited. The final C12 continuation has two complete-component assembly reviews, two independent exact-history reviews, separately reviewed scalar/Majorana/forest inputs and a frozen-clause scope audit. The same actual input class is nonempty at every depth and includes the exact stabilizing correction. Its local complement and explicit scale sums use the existing C11 norm, while the true global tagged history uses C10 without substituting a local chart bound. The concurrent fixed-relative-coordinate kernel pole is preserved and checked against the guarded construction. Only C12 gains two Wilson points, reaching40 with all criteria unchanged. C14 critical physical-source normalization, C15 actual next-input closure and C16 physical tuning remain separate. Concurrent PR65, merged into canonical8b2f2e4e158e95b70745e02cf91e2926d3805a96, contributes its complete25-file compact-map/source-joining packet and immutable evidence unchanged. Its prior partial C12/C13 assessment remains in the historical update records; the independently reviewed PR35 closure is the current status. Its original review record follows: The compact-joining continuation has separately attributed AI reviews of the normalized changing compact reference, actual cross-cell obstruction, complete strong-source forest and rooted sum, corrected positive-reference moments and scalar budget, exact radial/shear and finite-depth compact changes, full Haar Jacobians, and the Cayley pole. The integration review corrected a summary prefactor omission while retaining the complete reference multiplier. The core forest overlap with PR52 is explicitly attributed. All source degrees and finite check scopes remain explicit. The physical mixed joining and later-family hypotheses remain open; all completion statuses and scores are unchanged. The complete-interface packet at 41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a was independently reviewed by the GPT-6 Astra Pro scope-review and coordinating agents, each outside their authored results. Its conditional and algebraic C14/C15 progress preserves all criteria and statuses; no new completion credit is assigned. The Issue83 packet at ca4c1a29a649893923487212a70d5de458fe7ffa has a separate GPT-6 Astra Pro mathematical scope review, independent exact replays, and an explicitly bounded counterexample statement. The preliminary 9^4 basis-dependent diagnostic was rejected and replaced by the original-basis 12^4 rational certificate before acceptance. Its complete-source and thermal examples retain their actual domains; the abstract transfer example is not identified with Wilson dynamics. No milestone criterion or route record changes. The B08 running-domain packet at f93e673a00254e362fda297b2ba8ff8b993837d1 has distinct internal AI analytic, scientific-conjunction, recursive-accounting and integration reviews. Only the original Wilson simultaneous finite-domain leaf B08.2.1 is accepted for one new tenth. All absolute critical-domain conditioning, actual tuning, compatible trajectory and source/locality obligations retain their prior status. Complete current faithfulness and polynomial absolute responses are separately reviewed supporting results without additional credit. No external human refereeing or formal proof verification is claimed. The absolute-anchor packet at 5e00d7b396f2292603f10d290053175e56e2f2a2 has distinct internal AI analytic, criterion and implementation reviews. Only the newly quantified absolute calibration is credited as B08.2.2.1. Candidate intervals do not locate actual critical masses. The complete theta-interface source estimates are supporting unscored results. No external human refereeing or formal proof verification is claimed. The map 1.4.0 refinement has a distinct scientific-conjunction and nonoverlap review and a separate implementation review. It recognizes two earlier proved obligations for 1/50 accounting-only credit. No original acceptance, prior route record or previous proof credit is replaced. Actual tuning remains open and new supporting calculations receive no additional completion credit. The 1 December2026 distinct internal AI review accepts the complete explicit original positive endpoint under the existing B08.3.4 criterion. It audits every coefficient, the full source-circle constants, every required cutoff, the common auxiliary interval and the unchanged small-cap critical requirement. Only this previously uncredited atom gains1/25; inherited coefficient results and auxiliary current-form notes gain0. The mathematical acceptance and exact implementation reviews remain separately attributed; no external human refereeing or formal certification is claimed. The map1.6 overlap addition has a separately attributed full86-atom scientific scope review. Earlier route records and availability labels are preserved; this is not a re-audit of their main-only availability. Registration recognizes the old-evidence ten-point baseline. C08 is credited only when its separate published new proof and distinct scope review are bound. The independently reviewed December5 overlap temporal-source/blocking and Ward packets supply exactly B04/B05/B06/C05/C06/C10/E02/E04/E06 under unchanged map1.6. Their two actual scientific publication checkpoints add6+3 to overlap11, reaching20. Joint positivity, massless uniform bounds, renormalized current contacts and continuum supersymmetry remain unproved. The first-block overlap packet adds only separately reviewed original unit atoms C01, C02, C03, C04, C09, E03 from draft PR #268. All new evidence is labeled open pull request. No claim of critical tuning, interacting continuum or joint reflection positivity follows. The separately reviewed overlap E05 first-lift AP current subtraction contributes one original proof point from draft #268, not any change of criterion or weighting. The separately reviewed overlap C07 full-fiber connected rooted quartic contributes one original proof point from draft #268, not any change of criterion or weighting. The independently reviewed PR #316 proofs close A09 and E01 on the actual adjoint overlap route, with unchanged acceptance and weights. PR #320 separately reviews the overlap B08.1 physical Ward prescription. Distinct internal AI reviews accept only the complete original overlap C11, C12 and C13 component gates on their explicit actual incoming domain; the unchanged C14-C18 physical induction obligations remain. Open PR268 analytic suppliers retain their availability.",
+  "review_scope": "Scope review of pinned repository arguments and their hypotheses, with separate independent reviews of every new closing packet. The stage-30 review corrected common complex-chart source constants, canonical/oriented Berezin normalization, thermal coordinate-group assumptions, and the distinction between generic skew kernels and the actual bare-zero Wilson kernel. Exact finite checks verify only their executed identities. External analytic inputs are explicit and were not all re-proved. No external human refereeing or formal proof certification is claimed. The stage-35 review accepts only the nonnegative-bare-mass Wilson E03 and E05 packets. It separately checks the first-step cluster scope, actual free fermion locality, full source saturation and the two probe obstructions. The recorded thin-edge obstruction is strengthened to all closed Wilson currents; it prevents an unsupported all-step C11 inference. Exact finite programs are replayed only for their declared algebraic claims. The follow-up separately accepts Wilson B10 structural compatibility and the complete curved-background C11 component. Reviews check full normalization, all winding paths and finite volumes, connected support after nonlinear mean substitution, the complete Gaussian determinant, coefficientwise Majorana Gram bounds, source radii and the exact product-measure cluster application. At that stage, C07/C12/C14 remained partial and C15-C18 remained open at their existing scope. Intermediate flat-chart and 33-point audits are preserved as historical inputs and superseded only by the explicitly reviewed curved theorem. The stage40 continuation has separately attributed AI reviews of compact coercivity, positive cuts, complete quartic/source identities, an independently different rational calculation of all 495 coefficients, forest transformation, complete GOOD extraction and positive-reference/global-chart scope. A finite-torus path-symmetry issue and the full coarse-coefficient support in the chart counterexample were corrected during review. The stage40 bounded results remained partial under the unchanged acceptance criteria. The PR 36 complete quartic and final scope reviews support the existing C07 point, now published mechanically. The locality continuation has separate AI reviews of the full compact curvature reference and inverse atoms, complete source compensation, real local support, analytic soft-weight tails, mark-independent weighted product contraction and conditional 68-channel extraction. Full analytic compact joining and later-depth compensated physical membership remain open; C12/C13 receive zero additional credit. The independently reviewed PR35 connected compact C07 proof is retained alongside the canonical PR36 and locality packets. Its integration preserves the native-original C09 assessment and the finite-torus reflection obstruction from canonical commit3a1ef24ce9aa14136449c3935b159c9be1332f9c. No duplicate C07 point is assigned. The C13 continuation has two independent actual coarse-analytic assembly reviews, a full-output extraction review, a separate cover-template review, a direct Ward/large-gauge review and a frozen-clause audit. The old atomwise-invariant extraction is explicitly conditional and is not the physical closure. Two different exact programs check the finite gauge test matrix, including its fourth-order orientation-odd response; those calculations do not certify the analytic theorem. Only C13 gains two Wilson points, at its explicit complete first-step scope. C12 scale work and C15/C16 remain separate and uncredited. The final C12 continuation has two complete-component assembly reviews, two independent exact-history reviews, separately reviewed scalar/Majorana/forest inputs and a frozen-clause scope audit. The same actual input class is nonempty at every depth and includes the exact stabilizing correction. Its local complement and explicit scale sums use the existing C11 norm, while the true global tagged history uses C10 without substituting a local chart bound. The concurrent fixed-relative-coordinate kernel pole is preserved and checked against the guarded construction. Only C12 gains two Wilson points, reaching40 with all criteria unchanged. C14 critical physical-source normalization, C15 actual next-input closure and C16 physical tuning remain separate. Concurrent PR65, merged into canonical8b2f2e4e158e95b70745e02cf91e2926d3805a96, contributes its complete25-file compact-map/source-joining packet and immutable evidence unchanged. Its prior partial C12/C13 assessment remains in the historical update records; the independently reviewed PR35 closure is the current status. Its original review record follows: The compact-joining continuation has separately attributed AI reviews of the normalized changing compact reference, actual cross-cell obstruction, complete strong-source forest and rooted sum, corrected positive-reference moments and scalar budget, exact radial/shear and finite-depth compact changes, full Haar Jacobians, and the Cayley pole. The integration review corrected a summary prefactor omission while retaining the complete reference multiplier. The core forest overlap with PR52 is explicitly attributed. All source degrees and finite check scopes remain explicit. The physical mixed joining and later-family hypotheses remain open; all completion statuses and scores are unchanged. The complete-interface packet at 41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a was independently reviewed by the GPT-6 Astra Pro scope-review and coordinating agents, each outside their authored results. Its conditional and algebraic C14/C15 progress preserves all criteria and statuses; no new completion credit is assigned. The Issue83 packet at ca4c1a29a649893923487212a70d5de458fe7ffa has a separate GPT-6 Astra Pro mathematical scope review, independent exact replays, and an explicitly bounded counterexample statement. The preliminary 9^4 basis-dependent diagnostic was rejected and replaced by the original-basis 12^4 rational certificate before acceptance. Its complete-source and thermal examples retain their actual domains; the abstract transfer example is not identified with Wilson dynamics. No milestone criterion or route record changes. The B08 running-domain packet at f93e673a00254e362fda297b2ba8ff8b993837d1 has distinct internal AI analytic, scientific-conjunction, recursive-accounting and integration reviews. Only the original Wilson simultaneous finite-domain leaf B08.2.1 is accepted for one new tenth. All absolute critical-domain conditioning, actual tuning, compatible trajectory and source/locality obligations retain their prior status. Complete current faithfulness and polynomial absolute responses are separately reviewed supporting results without additional credit. No external human refereeing or formal proof verification is claimed. The absolute-anchor packet at 5e00d7b396f2292603f10d290053175e56e2f2a2 has distinct internal AI analytic, criterion and implementation reviews. Only the newly quantified absolute calibration is credited as B08.2.2.1. Candidate intervals do not locate actual critical masses. The complete theta-interface source estimates are supporting unscored results. No external human refereeing or formal proof verification is claimed. The map 1.4.0 refinement has a distinct scientific-conjunction and nonoverlap review and a separate implementation review. It recognizes two earlier proved obligations for 1/50 accounting-only credit. No original acceptance, prior route record or previous proof credit is replaced. Actual tuning remains open and new supporting calculations receive no additional completion credit. The 1 December2026 distinct internal AI review accepts the complete explicit original positive endpoint under the existing B08.3.4 criterion. It audits every coefficient, the full source-circle constants, every required cutoff, the common auxiliary interval and the unchanged small-cap critical requirement. Only this previously uncredited atom gains1/25; inherited coefficient results and auxiliary current-form notes gain0. The mathematical acceptance and exact implementation reviews remain separately attributed; no external human refereeing or formal certification is claimed. The map1.6 overlap addition has a separately attributed full86-atom scientific scope review. Earlier route records and availability labels are preserved; this is not a re-audit of their main-only availability. Registration recognizes the old-evidence ten-point baseline. C08 is credited only when its separate published new proof and distinct scope review are bound. The independently reviewed December5 overlap temporal-source/blocking and Ward packets supply exactly B04/B05/B06/C05/C06/C10/E02/E04/E06 under unchanged map1.6. Their two actual scientific publication checkpoints add6+3 to overlap11, reaching20. Joint positivity, massless uniform bounds, renormalized current contacts and continuum supersymmetry remain unproved. The first-block overlap packet adds only separately reviewed original unit atoms C01, C02, C03, C04, C09, E03 from draft PR #268. All new evidence is labeled open pull request. No claim of critical tuning, interacting continuum or joint reflection positivity follows. The separately reviewed overlap E05 first-lift AP current subtraction contributes one original proof point from draft #268, not any change of criterion or weighting. The separately reviewed overlap C07 full-fiber connected rooted quartic contributes one original proof point from draft #268, not any change of criterion or weighting. The independently reviewed PR #316 proofs close A09 and E01 on the actual adjoint overlap route, with unchanged acceptance and weights. PR #320 separately reviews the overlap B08.1 physical Ward prescription. Distinct internal AI reviews accept only the complete original overlap C11, C12 and C13 component gates on their explicit actual incoming domain; the unchanged C14-C18 physical induction obligations remain. Open PR268 analytic suppliers retain their availability. PR #325 reviews overlap B08.2, direct B08.3 and B08.4 on the original physical RC.",
   "scoring_revision": {
     "from_map_version": "1.5.0",
     "to_map_version": "1.6.0",
@@ -30022,10 +30556,10 @@
       "assessed_main": "7c62ba71c9e4894236129c370281db5d34cac63b"
     },
     "adjoint_overlap": {
-      "assessed_main": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095",
+      "assessed_main": "f5a70c8095f2c7d8b055e1ace2926872500021e4",
       "baseline_proof_commit": "0c2c072c82f4277005d65c7e01bd26b176d83e1e",
       "baseline_scope_review_commit": "d712caa70bd46cc6ddf427afa395af3f0edb82f0",
-      "latest_scope_review_commit": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095",
+      "latest_scope_review_commit": "f5a70c8095f2c7d8b055e1ace2926872500021e4",
       "six_gate_checkpoint_commit": "8c5e088f6f4712d30eaa44b1aa00a7413f8bbe3a"
     }
   }

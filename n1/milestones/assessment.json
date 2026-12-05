@@ -7,18 +7,18 @@
     "native_original": 25,
     "native_corners": 26,
     "wilson_majorana": 40.48,
-    "adjoint_overlap": 36.2
+    "adjoint_overlap": 36.8
   },
   "main_only_route_scores": {
     "native_original": 20,
     "native_corners": 21,
     "wilson_majorana": 0,
-    "adjoint_overlap": 22.2
+    "adjoint_overlap": 22.8
   },
   "headline_score": 40.48,
-  "main_only_headline_score": 22.2,
-  "cross_route_coverage": 40.48,
-  "main_only_cross_route_coverage": 26.2,
+  "main_only_headline_score": 22.8,
+  "cross_route_coverage": 40.8,
+  "main_only_cross_route_coverage": 26.8,
   "categories": [
     {
       "id": "A",
@@ -42,7 +42,7 @@
         "native_original": 1,
         "native_corners": 1,
         "wilson_majorana": 8.48,
-        "adjoint_overlap": 4.2
+        "adjoint_overlap": 4.8
       },
       "atomic_gate_count": 21
     },
@@ -149,8 +149,8 @@
     },
     "adjoint_overlap": {
       "blocked": 0,
-      "complete": 33,
-      "open": 50,
+      "complete": 43,
+      "open": 40,
       "partial": 3
     }
   },
@@ -168,7 +168,7 @@
       "denominator": 25
     },
     "adjoint_overlap": {
-      "numerator": 181,
+      "numerator": 184,
       "denominator": 5
     }
   },
@@ -654,7 +654,7 @@
         "native_original": 0,
         "native_corners": 0,
         "wilson_majorana": 0.48,
-        "adjoint_overlap": 0.2
+        "adjoint_overlap": 0.8
       },
       "route_credit_rational": {
         "native_original": {
@@ -670,7 +670,7 @@
           "denominator": 25
         },
         "adjoint_overlap": {
-          "numerator": 1,
+          "numerator": 4,
           "denominator": 5
         }
       },
@@ -685,19 +685,19 @@
           "native_original": "partial",
           "native_corners": "partial",
           "wilson_majorana": "complete",
-          "adjoint_overlap": "open"
+          "adjoint_overlap": "complete"
         },
         "B08.3": {
           "native_original": "open",
           "native_corners": "open",
           "wilson_majorana": "partial",
-          "adjoint_overlap": "open"
+          "adjoint_overlap": "complete"
         },
         "B08.4": {
           "native_original": "open",
           "native_corners": "open",
           "wilson_majorana": "open",
-          "adjoint_overlap": "open"
+          "adjoint_overlap": "complete"
         },
         "B08.5": {
           "native_original": "partial",
@@ -717,61 +717,61 @@
           "native_original": "partial",
           "native_corners": "partial",
           "wilson_majorana": "complete",
-          "adjoint_overlap": "open"
+          "adjoint_overlap": "complete"
         },
         "B08.2.2.1": {
           "native_original": "partial",
           "native_corners": "partial",
           "wilson_majorana": "complete",
-          "adjoint_overlap": "open"
+          "adjoint_overlap": "complete"
         },
         "B08.2.2.2": {
           "native_original": "partial",
           "native_corners": "partial",
           "wilson_majorana": "complete",
-          "adjoint_overlap": "open"
+          "adjoint_overlap": "complete"
         },
         "B08.3.1": {
           "native_original": "open",
           "native_corners": "open",
           "wilson_majorana": "complete",
-          "adjoint_overlap": "open"
+          "adjoint_overlap": "complete"
         },
         "B08.3.2": {
           "native_original": "open",
           "native_corners": "open",
           "wilson_majorana": "complete",
-          "adjoint_overlap": "open"
+          "adjoint_overlap": "complete"
         },
         "B08.3.3": {
           "native_original": "open",
           "native_corners": "open",
           "wilson_majorana": "open",
-          "adjoint_overlap": "open"
+          "adjoint_overlap": "complete"
         },
         "B08.3.4": {
           "native_original": "open",
           "native_corners": "open",
           "wilson_majorana": "complete",
-          "adjoint_overlap": "open"
+          "adjoint_overlap": "complete"
         },
         "B08.3.5": {
           "native_original": "open",
           "native_corners": "open",
           "wilson_majorana": "open",
-          "adjoint_overlap": "open"
+          "adjoint_overlap": "complete"
         },
         "B08.3.6": {
           "native_original": "open",
           "native_corners": "open",
           "wilson_majorana": "complete",
-          "adjoint_overlap": "open"
+          "adjoint_overlap": "complete"
         },
         "B08.4": {
           "native_original": "open",
           "native_corners": "open",
           "wilson_majorana": "open",
-          "adjoint_overlap": "open"
+          "adjoint_overlap": "complete"
         },
         "B08.5": {
           "native_original": "partial",
@@ -791,13 +791,13 @@
             "native_original": "partial",
             "native_corners": "partial",
             "wilson_majorana": "complete",
-            "adjoint_overlap": "open"
+            "adjoint_overlap": "complete"
           },
           "route_credit": {
             "native_original": 0,
             "native_corners": 0,
             "wilson_majorana": 0.2,
-            "adjoint_overlap": 0
+            "adjoint_overlap": 0.2
           },
           "route_credit_rational": {
             "native_original": {
@@ -813,8 +813,8 @@
               "denominator": 5
             },
             "adjoint_overlap": {
-              "numerator": 0,
-              "denominator": 1
+              "numerator": 1,
+              "denominator": 5
             }
           },
           "part_route_statuses": {
@@ -822,13 +822,13 @@
               "native_original": "partial",
               "native_corners": "partial",
               "wilson_majorana": "complete",
-              "adjoint_overlap": "open"
+              "adjoint_overlap": "complete"
             },
             "B08.2.2": {
               "native_original": "partial",
               "native_corners": "partial",
               "wilson_majorana": "complete",
-              "adjoint_overlap": "open"
+              "adjoint_overlap": "complete"
             }
           }
         },
@@ -842,13 +842,13 @@
             "native_original": "partial",
             "native_corners": "partial",
             "wilson_majorana": "complete",
-            "adjoint_overlap": "open"
+            "adjoint_overlap": "complete"
           },
           "route_credit": {
             "native_original": 0,
             "native_corners": 0,
             "wilson_majorana": 0.1,
-            "adjoint_overlap": 0
+            "adjoint_overlap": 0.1
           },
           "route_credit_rational": {
             "native_original": {
@@ -864,8 +864,8 @@
               "denominator": 10
             },
             "adjoint_overlap": {
-              "numerator": 0,
-              "denominator": 1
+              "numerator": 1,
+              "denominator": 10
             }
           },
           "part_route_statuses": {
@@ -873,13 +873,13 @@
               "native_original": "partial",
               "native_corners": "partial",
               "wilson_majorana": "complete",
-              "adjoint_overlap": "open"
+              "adjoint_overlap": "complete"
             },
             "B08.2.2.2": {
               "native_original": "partial",
               "native_corners": "partial",
               "wilson_majorana": "complete",
-              "adjoint_overlap": "open"
+              "adjoint_overlap": "complete"
             }
           }
         },
@@ -893,13 +893,13 @@
             "native_original": "open",
             "native_corners": "open",
             "wilson_majorana": "partial",
-            "adjoint_overlap": "open"
+            "adjoint_overlap": "complete"
           },
           "route_credit": {
             "native_original": 0,
             "native_corners": 0,
             "wilson_majorana": 0.08,
-            "adjoint_overlap": 0
+            "adjoint_overlap": 0.2
           },
           "route_credit_rational": {
             "native_original": {
@@ -915,8 +915,8 @@
               "denominator": 25
             },
             "adjoint_overlap": {
-              "numerator": 0,
-              "denominator": 1
+              "numerator": 1,
+              "denominator": 5
             }
           },
           "part_route_statuses": {
@@ -924,37 +924,37 @@
               "native_original": "open",
               "native_corners": "open",
               "wilson_majorana": "complete",
-              "adjoint_overlap": "open"
+              "adjoint_overlap": "complete"
             },
             "B08.3.2": {
               "native_original": "open",
               "native_corners": "open",
               "wilson_majorana": "complete",
-              "adjoint_overlap": "open"
+              "adjoint_overlap": "complete"
             },
             "B08.3.3": {
               "native_original": "open",
               "native_corners": "open",
               "wilson_majorana": "open",
-              "adjoint_overlap": "open"
+              "adjoint_overlap": "complete"
             },
             "B08.3.4": {
               "native_original": "open",
               "native_corners": "open",
               "wilson_majorana": "complete",
-              "adjoint_overlap": "open"
+              "adjoint_overlap": "complete"
             },
             "B08.3.5": {
               "native_original": "open",
               "native_corners": "open",
               "wilson_majorana": "open",
-              "adjoint_overlap": "open"
+              "adjoint_overlap": "complete"
             },
             "B08.3.6": {
               "native_original": "open",
               "native_corners": "open",
               "wilson_majorana": "complete",
-              "adjoint_overlap": "open"
+              "adjoint_overlap": "complete"
             }
           }
         }
@@ -1457,6 +1457,59 @@
         "adjoint_overlap:C11",
         "adjoint_overlap:C12",
         "adjoint_overlap:C13"
+      ]
+    },
+    {
+      "commit": "f5a70c8095f2c7d8b055e1ace2926872500021e4",
+      "previous_assessment": "ce50b6b33b165eabd3f683f7c0987aaa98b5963c",
+      "change_type": "reviewed_overlap_B08_regular_massless_family",
+      "route_point_deltas_rational": {
+        "native_original": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "native_corners": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "wilson_majorana": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "adjoint_overlap": {
+          "numerator": 3,
+          "denominator": 5
+        }
+      },
+      "accounting_only_point_deltas_rational": {
+        "native_original": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "native_corners": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "wilson_majorana": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "adjoint_overlap": {
+          "numerator": 0,
+          "denominator": 1
+        }
+      },
+      "completed_route_atoms": [
+        "adjoint_overlap:B08.2.1",
+        "adjoint_overlap:B08.2.2.1",
+        "adjoint_overlap:B08.2.2.2",
+        "adjoint_overlap:B08.3.1",
+        "adjoint_overlap:B08.3.2",
+        "adjoint_overlap:B08.3.3",
+        "adjoint_overlap:B08.3.4",
+        "adjoint_overlap:B08.3.5",
+        "adjoint_overlap:B08.3.6",
+        "adjoint_overlap:B08.4"
       ]
     }
   ]

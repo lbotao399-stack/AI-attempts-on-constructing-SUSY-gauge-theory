@@ -750,6 +750,21 @@ class OverlapNineGateIncrement(unittest.TestCase):
             self.assertEqual(result['route_scores'], dict(zip(ROUTES, (25, 26, Fraction(1012, 25), Fraction(181, 5)))))
             self.assertEqual(result['main_only_route_scores'], dict(zip(ROUTES, (20, 21, 0, Fraction(111, 5)))))
             self.assertEqual((result['milestone_count'], result['atomic_gate_count'], result['total_points']), (75, 86, 100))
+        elif live_blob == '27d64b3cd1ebdd573511a0c7ddb40ae8db6a4f2d':
+            regular = module('overlap_regular_mass', HERE / 'apply_overlap_regular_mass_update.py')
+            update = manager.post_revision_updates(live)[-1]
+            self.assertEqual(update['commit'], regular.MERGE)
+            self.assertEqual(update['completed_route_atoms'], ['adjoint_overlap:' + gate for gate in regular.GATES])
+            self.assertEqual(update['route_point_deltas_rational'], records(Fraction(3, 5)))
+            self.assertEqual(update['accounting_only_point_deltas_rational'], records())
+            group = next(row for row in live['milestones'] if row['id'] == 'B08')
+            self.assertEqual(group['routes']['adjoint_overlap']['status'], 'partial')
+            missing = [atom['id'] for atom, _ in manager.atomic_entries(group)
+                       if atom['routes']['adjoint_overlap']['status'] != 'complete']
+            self.assertEqual(missing, ['B08.5'])
+            result = manager.assess(live)
+            self.assertEqual(result['route_scores'], dict(zip(ROUTES, (25, 26, Fraction(1012, 25), Fraction(184, 5)))))
+            self.assertEqual(result['main_only_route_scores'], dict(zip(ROUTES, (20, 21, 0, Fraction(114, 5)))))
         else:
             incremental.audit_increment(self.baseline, live)
         self.assertEqual(manager.validate(live), [])
