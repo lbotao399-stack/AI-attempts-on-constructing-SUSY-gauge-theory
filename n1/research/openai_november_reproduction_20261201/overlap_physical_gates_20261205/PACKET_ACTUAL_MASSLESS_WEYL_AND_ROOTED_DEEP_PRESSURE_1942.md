@@ -1,0 +1,18 @@
+# December 5, 19:42 UTC: actual moderate massless Weyl bound and rooted deep-source reduction
+
+Private research draft, not a rubric or score edit. The canonical map remains 1.6.0: reviewed adjoint overlap **36.8**, main-only overlap 22.8, separate Wilson–Majorana 40.48. No whole B02/B08.5/X3 gate has been awarded.
+
+## B02: actual moderately soft singular spectrum and a smaller deep target
+
+* [Actual massless Weyl bound](OVERLAP_B02_ACTUAL_MASSLESS_MODERATE_WEYL_INVERSE_SOFT_WINDOW.md): positive Fejér endpoint polynomial of degree \(O(\eta^{-1})\), ordered noncommuting comparison, and the physical Pfaffian plaquette pressure give \(\nu\)-mean four-dimensional counting for all \(\eta\ge\beta^{-1/24}\). In the same original massless law, the inverse-soft portion above that threshold is \(O(\epsilon^2)\) for the chosen scales. No extrapolation below the threshold. 4,712 exact fixtures and independent analytic audit.
+* [Literal rooted quartet pressure](B02_LITERAL_ROOTED_QUARTET_AND_SIGNED_DEEP_PRESSURE.md): actual deep reflected primitive right row maps to a chiral-quaternionic rank-four cofactor whose affine mean coefficient is precisely its positive inverse-window energy. Two affine pressures reproduce the original signed real contrast exactly. Projection of the actual left row gains \(\sqrt{|S_u|\eta^4}\) without independence, and fixed finite contractible Wilson-word marks also have an unrescaled true \(L^2\) left bound. The deep pressure estimate and general full/reflected physical source norms remain open. 27,972 exact fixtures and independent audit.
+
+## B08.5 and actual marked transport
+
+* [Physical terminal flat-AP comparator](B085_PHYSICAL_TERMINAL_SOURCE_EXIT_FLAT_SHARPNESS.md): every actual commuting flat toron allows both source arms to be localized by a site fraction, including approach to the covariant AP pole. The global compatible \(O(1/b)\) near-flat cap has original body probability at most \(e^{-cV\log N}\) at physical \(b\asymp N\); the undifferentiated unretained arm is already order \(b\) in the true positive axial response on a flat background. Scope is comparator and obstruction, not a physical ambient reentry estimate.
+* [Growing native \(b\), smooth roots and one-pole connector](OVERLAP_GROWING_B_SMOOTH_ROOTED_REENTRY_AND_DRESSED_SOFT_PRESSURE.md): actual deterministic smooth-root distribution gives \(O(b^6/\beta)\) mirror geometry under the true top and literal absolute laws. The source-dressed mixed detector loses one inverse power on a genuinely captured soft cluster with bounded high remainder, including noncommuting blocks. Actual cluster capture and stable detector pressure remain open. 5,120 exact fixtures.
+* [Fixed-law positive micro-mass transport](OVERLAP_TRUE_POSITIVE_MARKED_MICROMASS_TRANSPORT.md): the original positive contact is an affine compression of a contraction. The same-field positive marked norm and crossed-row remainder are controlled from an actual anchor on a comparable positive micro-mass interval. This does not compare moving gauge laws or cross \(m=0\), and does not anchor the original signed phase. 594,659 exact fixtures and independent scoped audit.
+
+## X3: exact same-law phase witness
+
+* [Nodal capacity and finite-jump flux](X3_OVERLAP_ABSOLUTE_MARK_NODAL_CAPACITY_AND_JUMP_FLUX.md): local gradient diffusion in the literal absolute-source law has zero sign-sector capacity. The actual signed phase is exactly the difference over the sum of two original phase-conditioned finite-jump rates whenever their common flux is positive. Neither rate nor a signed lower on typical rough histories has been proved. Independently audited.

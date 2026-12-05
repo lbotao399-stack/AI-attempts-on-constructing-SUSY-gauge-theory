@@ -1,0 +1,41 @@
+// Exact finite-field replay of the quaternionic chiral detector.
+const p=1009, mod=x=>((x%p)+p)%p, inv=x=>{if(!mod(x))throw Error("zero denominator");let y=1,b=mod(x);for(let k=p-2;k;k>>=1,b=mod(b*b))if(k&1)y=mod(y*b);return y;};
+const tr=A=>A[0].map((_,j)=>A.map(r=>r[j]));
+const mul=(A,B)=>A.map(row=>tr(B).map(col=>mod(row.reduce((s,x,i)=>s+x*col[i],0))));
+const add=(A,B,t=1)=>A.map((r,i)=>r.map((x,j)=>mod(x+t*B[i][j])));
+const diag=a=>a.map((x,i)=>a.map((_,j)=>i===j?x:0));
+const det=A=>{const a=A.map(r=>r.slice());let z=1;for(let i=0;i<a.length;i++){let h=a.findIndex((r,j)=>j>=i&&r[i]);if(h<0)return 0;if(h!==i){[a[h],a[i]]=[a[i],a[h]];z=mod(-z);}const d=a[i][i],u=inv(d);z=mod(z*d);for(let j=i+1;j<a.length;j++){const t=mod(a[j][i]*u);for(let k=i;k<a.length;k++)a[j][k]=mod(a[j][k]-t*a[i][k]);}}return z;};
+const mv=(A,r)=>mul(A,r.map(x=>[x])).map(x=>x[0]);
+const dot=(u,v)=>mod(u.reduce((s,x,j)=>s+x*v[j],0));
+const outer=u=>u.map(x=>u.map(y=>mod(x*y)));
+const repeat=a=>a.flatMap(x=>[x,x]);
+const P0=r=>[mod(2*r*inv(mod(1+r*r))),mod((1-r*r)*inv(mod(1+r*r)))];
+let checks=0;
+const equal=(x,y)=>{if(mod(x-y))throw Error(JSON.stringify([x,y,checks]));++checks;};
+for(let q=2;q<=10;q++)for(let r=11;r<=17;r++)for(let e=2;e<=7;e++){
+  const [sq,cq]=P0(q),[sr,cr]=P0(r);
+  const sd=repeat([sq,sr]),cd=repeat([cq,cr]),a=sd.map(x=>mod(x*x)),k=sd.map((x,j)=>mod(x*cd[j]));
+  const A=diag([...a,...a]);
+  const K=A.map((row,i)=>row.map((_,j)=>i<4&&j===i+4?k[i]:i>=4&&j===i-4?mod(-k[j]):0));
+  const D=add(A,K), Ddag=tr(D);
+  equal(det(mul(Ddag,D)),det(A)); for(let i=0;i<8;i++)for(let j=0;j<8;j++)equal(mul(Ddag,D)[i][j],A[i][j]);
+  const I=diag(Array(8).fill(1)),AI=diag([...a,...a].map(inv));
+  const DI=add(I,mul(AI,K),-1); equal(det(mul(D,DI)),1);
+  const x=mod(e*e); if(a.some(y=>mod(y+x)===0))continue;
+  const vv=[q+r,q*r+e,3*q-r,r+e].map(mod),v=[...vv,0,0,0,0];
+  const w=vv.map((y,j)=>mod(y*x*cd[j]*inv(mod(a[j]+x)))),jw=[-w[1],w[0],-w[3],w[2]].map(mod);
+  const R=add(outer(w),outer(jw));
+  const B=A.map((row,i)=>row.map((_,j)=>Math.floor(i/4)===Math.floor(j/4)?R[i%4][j%4]:0));
+  const g=dot(w,w.map((y,j)=>mod(y*inv(a[j]))));
+  const L=mul(diag([...a,...a].map(y=>mod(x*inv(y)*inv(mod(y+x))))),K);
+  const Lv=mv(L,v);equal(dot(Lv,Lv),g);
+  equal(dot(w,jw.map((y,j)=>mod(y*inv(a[j])))),0);
+  for(const t of [0,1,2,7,31])equal(det(add(A,B,t)),mod(det(A)*(mod(1+t*g)**4%p)));
+  const singular=diag([a[0],a[0],0,0,a[0],a[0],0,0]);
+  const ws=[w[0],w[1],0,0],jws=[-ws[1],ws[0],0,0];
+  const RS=add(outer(ws),outer(jws));
+  const BS=singular.map((row,i)=>row.map((_,j)=>Math.floor(i/4)===Math.floor(j/4)?RS[i%4][j%4]:0));
+  equal(det(add(singular,BS,7)),0);
+}
+if(checks<27000)throw Error("missing fixtures");
+console.log(checks+" exact finite-field checks");
