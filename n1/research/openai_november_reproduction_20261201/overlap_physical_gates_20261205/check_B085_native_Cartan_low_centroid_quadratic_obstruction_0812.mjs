@@ -59,4 +59,26 @@ for(let t=0;t<160;t++){
  const pf=md(b[0]*b[5]-b[1]*b[4]+b[2]*b[3]);
  eq([sc(mul(G,mul(M,M)),[4,0])[0]],[[md(-8*pf),0]]);
 }
+
+// Explicit Euclidean spin-antiunitary and single-chirality Hermitian tests.
+const mat=(n,f)=>Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>f(i,j)));
+const mm=(a,b)=>mat(a.length,(i,j)=>a[i].reduce((s,v,k)=>zz(s,pm(v,b[k][j])),Z));
+const mneg=a=>a.map(r=>r.map(neg)),mcj=a=>a.map(r=>r.map(cj));
+const meq=(a,b)=>eq(a.flat(),b.flat());
+const J2=[[Z,one],[neg(one),Z]], J4=mat(4,(i,j)=>(i>>1)===(j>>1)?J2[i&1][j&1]:Z);
+const I4=mat(4,(i,j)=>i===j?one:Z);
+const Is=[[one,Z],[Z,one]],pauli=[[[Z,one],[one,Z]],[[Z,neg(ii)],[ii,Z]],[[one,Z],[Z,neg(one)]]];
+const gam=[mat(4,(i,j)=>(i>>1)!==(j>>1)?Is[i&1][j&1]:Z),
+ ...pauli.map(A=>mat(4,(i,j)=>(i>>1)!==(j>>1)?pm((i>>1)?neg(ii):ii,A[i&1][j&1]):Z))];
+meq(mm(J4,mcj(J4)),mneg(I4));
+for(const g of gam)meq(mm(mm(J4,mcj(g)),mneg(J4)),g);
+const ga5=gam.reduce(mm);meq(mm(mm(J4,mcj(ga5)),mneg(J4)),ga5);
+for(let t=0;t<120;t++){
+ const A=[[[md(t*t+2),0],[md(t*10),md(t*t+1)]],[[md(t*10),md(-t*t-1)],[md(t*t*t+2),0]]];
+ const JA=mm(mm(J2,mcj(A)),mneg(J2));
+ const ev=mat(2,(i,j)=>pm(zz(A[i][j],JA[i][j]),[inv(2),0]));
+ const od=mat(2,(i,j)=>pm(zz(A[i][j],neg(JA[i][j])),[inv(2),0]));
+ const avg=pm(zz(A[0][0],A[1][1]),[inv(2),0]);meq(ev,mat(2,(i,j)=>i===j?avg:Z));
+ eq([zz(od[0][0],od[1][1])],[Z]);
+}
 console.log(`${checks} exact low-centroid and cell alias checks; ${returns} full Clifford returns.`);

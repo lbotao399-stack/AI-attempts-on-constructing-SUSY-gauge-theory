@@ -12,7 +12,7 @@ Let \(T_\pm(\eta)\) denote the sum of the four eigenvalues of genuine \(H(\eta)\
 \[
              T_+(\eta)+T_-(\eta)=O_{n,b}(|\eta|^3).
 \]
-Every eigenvalue in the two clusters also has vanishing first derivative. Mixed second derivatives for any two real Cartan profiles vanish in the displayed **sum**, by polarization. Positive shifts \(m,\tau\) remain the actual fixed parameters throughout.
+In fact the individual signed clusters each have a scalar quadratic coefficient and the two scalars are opposite, so **all eight singular corrections coincide through second order**. Every eigenvalue also has vanishing first derivative. Positive shifts \(m,\tau\) remain the actual fixed parameters throughout.
 
 ## Proof with all terminal derivatives retained
 
@@ -35,38 +35,39 @@ Pick a real unit vector \(v\) perpendicular to the displayed span and put \(S_v=
 
 For the direct term \(\operatorname{Tr}(RH_2R)\), the terminal coefficient alone vanishes because \(RP_2R\) is spin scalar multiplied by \(\Gamma\). In the bare donor, differentiate the actual Stieltjes formula for \(X(X^\dagger X)^{-1/2}\). A return with two first insertions has one intermediate \(p\) and the scalar base kernels; its spin word lies in the same three-vector subalgebra above. Conjugating with \(S_v\) kills its \(\Gamma\)-trace term by term (this includes \(p=0\), where \(\sin p=0\)). A direct second Wilson derivative has Clifford degree at most one because the exact Wilson shifts remain linear in the four gamma matrices; multiplied against the scalar base kernels and \(X_0(0)=-I\), the direct second-insertion contribution has zero \(\Gamma\)-trace as well. This covers the derivative of \(X^\dagger X\) involving \(Y^\dagger Y\) in the two-first-insertion part instead of discarding it. Thus \(\operatorname{Tr}(RH_2R)=0\).
 
-The cancellation is only of the sum of the two signed centroids. It neither proves quadratic pairing of individual eigenvalues, rules out splitting into centered Kramers pairs, nor carries to off-Cartan perturbations or another Bloch sector. In particular the earlier full trace \(\operatorname{Tr}H^3\) could already break signed pairing through hard sectors. To obtain physical low isolation on this platform, one can compute the nontraced \(2\times2\) chiral coefficient per charge, or use three native Fourier insertions whose Clifford vectors can span four directions. No normalized soft weight or score follows.
+This argument alone proves only the summed-centroid relation. The next exact antiunitary strengthens it to individual scalar second-order shifts. Neither argument applies to off-Cartan perturbations, and the earlier full trace can still break signed pairing through hard sectors.
 
-## Direct next certificate: centered low moment, not the summed trace
+## Exact one-charge antiunitary makes each quadratic coefficient scalar
 
-Restrict to one charged line and write \(R_\sigma\) there (complex spin rank two). On that line form the actual Hermitian quadratic effective matrices
+On a **single** complex charged line in position representation, the flat seam combines with AP to give ordinary real periodic shifts. Every perturbing Cartan link is a scalar phase \(\exp(i\eta u_\ell)\) with \(u_\ell\in\mathbb R\), and actual terminal parallel transports are the corresponding products. Let \(\mathcal T=T_{\mathrm{spin}}K\) on this one-charge spin/position space, where \(K\) is ordinary complex conjugation and \(T_{\mathrm{spin}}\) is the Euclidean Clifford quaternionic structure. In the gamma representation \(\gamma_0=\left(\begin{smallmatrix}0&I\\I&0\end{smallmatrix}\right)\), \(\gamma_j=\left(\begin{smallmatrix}0&i\sigma_j\\-i\sigma_j&0\end{smallmatrix}\right)\), take \(T_{\mathrm{spin}}=\operatorname{diag}(i\sigma_2,i\sigma_2)\), and use \( (i\sigma_2)\sigma_j^*(i\sigma_2)^{-1}=-\sigma_j\). This shows \(\mathcal T^2=-I\), \(\mathcal T\gamma_\mu\mathcal T^{-1}=\gamma_\mu\), and \(\mathcal T\Gamma\mathcal T^{-1}=\Gamma\). This antiunitary is inside the complex one-charge coordinate model; the microscopic real-adjoint reality on the full problem instead exchanges the two charges.
+
+The exact Wilson shifts and the literal path projection satisfy
+\[
+ \mathcal T H(\eta)\mathcal T^{-1}=H(-\eta).
+\]
+Indeed conjugation simply reverses every small abelian link phase while leaving all flat shifts and gamma matrices fixed. The Wilson polar functional calculus and the actual ordered paths intertwine this identity. The real coarse sector \(q=0\) and \(R_\sigma\) are preserved. Therefore \(H_j\) has antiunitary parity \((-1)^j\), and the true quadratic matrices
 \[
  B_\sigma=R_\sigma H_2R_\sigma+\frac{R_\sigma H_1R_{-\sigma}H_1R_\sigma}{2\sigma a}
- +\sum_{p\ne0}R_\sigma H_1E_p(\sigma a-H_0(p))^{-1}E_pH_1R_\sigma.
+ +\sum_{p\ne0}R_\sigma H_1E_p(\sigma a-H_0(p))^{-1}E_pH_1R_\sigma
 \]
-The other charge has the same eigenvalues by the native antiunitary reality, which exchanges the two complex Cartan charges and preserves \(\Gamma,H\). The proof above on each charge gives \(\operatorname{Tr} B_+=-\operatorname{Tr}B_-\) exactly. Hence the physical squared-correlation diagnostic
+commute with \(\mathcal T\). The explicit sum respects the symmetry because the complementary \(p\)'s are permuted by complex conjugation, including any self-paired mode. Each is a Hermitian matrix on the **complex rank-two** \(R_\sigma\) of a single charge. Since \(\mathcal T^2=-I\), a Hermitian endomorphism on this two-plane commuting with \(\mathcal T\) is scalar. The sum-centroid theorem above, applied separately on either charged line, gives \(B_+=cI_2\), \(B_-=-cI_2\). Thus every genuine low singular value in this sector is
 \[
-                 \Delta_2=\operatorname{Tr}(B_+^2)-\operatorname{Tr}(B_-^2)
+                         a+c\eta^2+O_{n,b}(|\eta|^3).
 \]
-checks the next available low signed-pairing distinction. If \(\Delta_2\ne0\) at the actual parameters, the size-two multisets of quadratic singular corrections \(\operatorname{spec}(B_+)\) and \(\operatorname{spec}(-B_-)\) are unequal and have no common value (equal sums would otherwise force the other eigenvalue equal). At least one of those two matrices must be nonscalar, so this supplies genuine isolated Kramers doublets **inside this coarse sector** for sufficiently small nonzero angle, as long as no other nearby sector interferes. It still would not provide an original conditional probability estimate. Every quantity in \(B_\sigma\) depends on the original terminal, including its moving first and second coefficients. A single common spin reflection makes \(\Delta_2=0\); momentum-dependent reflections suffice only for the first trace. Thus separate Fourier directions offer a way to test a nonzero \(\Delta_2\) even when the centroid is exactly unobstructed. No value of \(\Delta_2\) is asserted here.
+The other charge has the same spectrum by the microscopic gauge reality. In particular adding more Fourier modes **within this same real Cartan chart** cannot produce a quadratic physical-doublet witness. This contradicts an inference based only on allowing distinct intermediate spin reflections: the common antiunitarity acts even though the spin reflections themselves differ.
 
-## Equivalent local spin-Pfaffian diagnostic
+## What to compute instead
 
-The next test requires only six real coefficients, rather than matching many eigenvalues. Work on one charged line and its rank-four spin space \(R\). Write \(\mathrm{ev}_\Gamma(C)=(C+\Gamma C\Gamma)/2\), \(L_p=RH_1E_p\), \(L_0=RH_1R\). Form the true even Hermitian spin matrix
+Let \(G_\sigma=(1-R_\sigma)(\sigma a-H_0)^{-1}(1-R_\sigma)\) be the reduced inverse on the exact one-charge coarse sector. The true cubic finite matrix is
 \[
- \mathcal M=
- \mathrm{ev}_\Gamma\!\left(
- \Gamma RH_2R+\frac{L_0^2}{2a}
- +\sum_{p\ne0}
-   \frac{aL_pL_p^\dagger+\Gamma L_p H_0(p)L_p^\dagger}{a^2-d_m(p)^2}
- \right).
+ C_\sigma=R_\sigma[
+ H_3+H_2G_\sigma H_1+H_1G_\sigma H_2+
+ H_1G_\sigma H_1G_\sigma H_1]R_\sigma .
 \]
-Indeed \(H_0(p)^2=d_m(p)^2 I\); inside \(R_\sigma\) use \(\sigma= \Gamma\) and multiply the effective coefficient by \(\sigma\). Since \(L_0\) is off-chiral, \(R_\sigma L_0R_{-\sigma}L_0R_\sigma=R_\sigma L_0^2R_\sigma\). Thus the two chiral blocks of this single matrix are exactly \(B_+\) and \(-B_-\). Hermiticity of \(\mathcal M\) follows from its even projection. The vanishing signed centroid already proved says \(\operatorname{Tr}(\Gamma\mathcal M)=0\), so its grade-four coefficient is zero and
+This follows by expanding the genuine Schur complement of \(H-\lambda\) using \(R_\sigma H_1R_\sigma=0\); inserting the scalar quadratic energy in the reduced inverse first affects order four. All moving \(P_1,P_2,P_3\) remain in \(H_j\). The cubic is odd under \(\mathcal T\), hence traceless, and its eigenvalues on the two-plane are \(\pm r_\sigma\). Evaluating
 \[
- \mathcal M=cI+\sum_{\mu<\nu} b_{\mu\nu}i\gamma_\mu\gamma_\nu,\qquad
- \Delta_2=\operatorname{Tr}(\Gamma\mathcal M^2)=
- -8\left(b_{01}b_{23}-b_{02}b_{13}+b_{03}b_{12}\right).
+                 \operatorname{Tr}(C_+^2)-\operatorname{Tr}(C_-^2)\ne0
 \]
-Here \(\Gamma=\gamma_0\gamma_1\gamma_2\gamma_3\) and the \(b_{\mu\nu}\) are real. Therefore a nonzero wedge square of the **summed native quadratic bivector** is precisely the centered low asymmetry test. Each individual Fourier return is supported in a space of dimension at most three and cannot produce a wedge square by itself, but distinct returns need not share their three-plane. The formula gives a compact way to look for an actual multiwave overlap example without invoking the unrelated full-spectrum cubic trace. No original two-wave coefficient is asserted nonzero by this criterion alone.
+at actual parameters would give unequal absolute cubic shift pairs and thereby a candidate isolated Kramers doublet in this coarse sector, subject to no interference from other sectors. If both nonzero the distinct cubic corrections are \(\pm r_+\), \(\pm r_-\). An exact simplification for such a computation is to take the true within-cell path gauge: choose each site's gauge by its actual path transport to the block root, keeping the root fixed. Every prescribed transport then becomes identity by covariance, and \(P\) in that gauge is exactly \(P_0\), with no approximation. The transformed Wilson links and all marked source rows must be the actual transformed ones, not the original untransported test fields. The gauge is \(b\)-periodic in this Cartan construction. No cubic coefficient, physical isolation, original normalized soft weight or score is established here.
 
-Replay: 27,412 exact modular Clifford, local spin-Pfaffian and actual cell-alias checks, including 238 full return matrices. The replay supports the algebra only, not an evaluated absorption or isolation interval for the physical measure.
+Replay: 28,108 exact modular checks of the Clifford and cell aliases, 238 full return matrices, and the explicit one-charge quaternionic antiunitary tests. This does not evaluate a native cubic coefficient.
