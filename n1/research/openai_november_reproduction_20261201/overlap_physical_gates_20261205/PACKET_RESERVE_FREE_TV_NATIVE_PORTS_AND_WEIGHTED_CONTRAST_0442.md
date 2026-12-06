@@ -1,0 +1,10 @@
+# 04:42 UTC overlap research packet: all-band TV, native ports, and literal sign contrast
+
+Six independent lanes; no gate credit claimed. Main 1.7.0 graded overlap 38.8 and separate Wilson–Majorana 47.08; historical 1.6.0 scores 36.8 and 40.48. No same-rubric change. All scientific quantities below use their stated original weights and sources.
+
+1. [Reserve-free Polyakov TV](B085_AP_RESERVE_FREE_ALL_BAND_TV.md): damp low spin and pay the ANOVA support count only at high spin where unused good factors are small; no projected reserve-link loss. 380,354 exact ordered finite checks. Actual likelihood tails remain to be bounded.
+2. RG: [relative PV response](B085_DEEP_INVERSE_SQUARE_RELATIVE_PV_RESPONSE.md), 45,018 exact checks: exact positive normal-square finite response for the actual averaged deep inverse-square pressure with original normalizer; sparse response still needs a dynamical bound.
+3. Ward: [midpoint and staple Stein](B085_NATIVE_MIDPOINT_CURVATURE_AND_STAPLE_STEIN.md), 41,100 exact checks: actual midpoint factorization of each signed path commutator removes a separate even remainder before covariant force/Hodge; true coclosed flux needs a separate bound.
+4. B02: [native geometric ports and AP obstruction](B02_COFINAL_NATIVE_PORT_GEOMETRY_AND_AP_OBSTRUCTION.md), 257,928 exact checks: certified typical geometric control-port abundance under actual reference and marked laws with exterior-measurable link selection; no spectral quartet rank or ambient full reflection positivity.
+5. X3: [signed dyadic BV](X3_NATIVE_SIGNED_DYADIC_BV_INTERPOLATION.md), 130,580 exact checks: same-mark directional BV via high-order signed source derivatives and positive saturation, with qualified smooth collar/analytic regions; physical derivative pressure not yet bounded.
+6. C07: [native Wilson reflection](C07_NATIVE_WILSON_REFLECTED_SIGNED_DENSITY_DEFICIT.md), 272,060 exact checks: native Haar involution capacity deficit via paired signed raw densities and true top overlap; useful if one can exhibit an actual source-compatible involution with quantified average. Cofinal flux and signed orientation remain open.
