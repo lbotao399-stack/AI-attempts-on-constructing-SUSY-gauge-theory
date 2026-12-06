@@ -85,3 +85,44 @@ only order \(m^{-h/2}\), \(h=h_++h_-\), can contribute after multiplication by \
  2|S_\pm|\ge h_\pm,\qquad |S_+|-|S_-|=(h_+-h_-)/2.
 \]
 A deficient projected chirality rank forces zero. In particular on regular fields only balanced subsets occur; the usual determinant is invariant under \(A\mapsto tA,\ B\mapsto t^{-1}B\). Integrated polynomial coefficients are still positive sector contributions, but estimating the sector masses/native spatial cumulants is a separate task.
+
+## Exact total intrinsic covariance, including saturated singular fields
+
+Let \(\sigma_i=+1\) or \(-1\) be the chirality of pair \(i\) in the whole frame, and use one symbol \(a_i\) for its activity. At \(m>0\), set \(K_m=B_m-I\) and \(F=K_m(I+A_{\rm all}K_m)^{-1}\). The resolvent identity and \(\Gamma A_{\rm all}\Gamma=A_{\rm all}\) show \(\Gamma F\Gamma=F^\dagger\), even when \(F\) is not Hermitian. Hence, directly differentiating the common oriented half-log determinant, for all \(i,j\),
+\[
+ \partial_{a_i}\partial_{a_j}\log F_m(a)
+ =-\tfrac12\operatorname{tr}(P_i F P_j F)
+ =-\tfrac12\sigma_i\sigma_j\|P_i F P_j\|_{\rm HS}^2
+\]
+at positive activities. The \(\log p_m\) term has no activity derivative. Coefficientwise convergence gives these signs for the massless fixed-field scalar wherever it is positive, including genuinely saturated singular fields. Fields with an identically zero scalar do not participate in its integrated tilt. For \(i\ne j\), the mixed \(\log a\) derivative is this derivative times \(a_i a_j\), so it has the announced sign also as an occupancy covariance.
+
+Crucially, at **any** fixed field with nonzero weight, \(\sum_j\sigma_j I_j=(h_+-h_-)/2\) almost surely in the weighted coefficient distribution, by exact index grading. Therefore \(\sum_j\sigma_i\sigma_j\operatorname{Cov}_U(I_i,I_j)=0\). Every distinct-pair term on this sum is nonpositive, with absolute value equal to the magnitude of the corresponding unweighted covariance. The diagonal is \(\operatorname{Var}_U(I_i)\), and we obtain the stronger identity
+\[
+ \sum_j|\operatorname{Cov}_U(I_i,I_j)|
+ =2\operatorname{Var}_U(I_i)\le\tfrac12 .
+\]
+Thus the intrinsic fermionic scalar covariance is uniformly row-summable in the full retained rank, including exact zero-mode strata. Its gauge-integrated analogue is the law of total covariance, with scalar-tilted **original** gauge histories:
+\[
+ \operatorname{Cov}(I_i,I_j)
+ =\mathbb E_{\rm tilt}\operatorname{Cov}_U(I_i,I_j)
+   +\operatorname{Cov}_{\rm tilt}(\Pr_U(i\in S),\Pr_U(j\in S)).
+\]
+The first term has absolute row sum at most \(1/2\) by Jensen. The second term is the precise native connected gauge supplier still needed. In particular this does not assert a row-summable full gauge-integrated scalar log, decay in distance, or a new score.
+
+Another 800 exact BigInt comparisons verify the intrinsic row identity and the probability-scaled variance bound on positive rational activity-weighted fixtures.
+
+```js
+// Positive real coefficient fixture for the absolute covariance row sum.
+let checks=0;
+for(let s=1n;s<=100n;s++){
+ const m=[[1n+s,2n+s*s],[3n+5n*s,7n+s*s]],a=[2n+s,3n+s%7n,4n+s%13n,6n+s%11n];
+ const terms=[[0,1n],[5,a[0]*a[2]*m[0][0]**2n],[9,a[0]*a[3]*m[0][1]**2n],[6,a[1]*a[2]*m[1][0]**2n],[10,a[1]*a[3]*m[1][1]**2n],[15,a.reduce((v,w)=>v*w,1n)*(m[0][0]*m[1][1]-m[0][1]*m[1][0])**2n]];
+ const z=terms.reduce((v,[_,w])=>v+w,0n), sub=(i,j=i)=>terms.reduce((v,[S,w])=>v+((S&(1<<i))&&(S&(1<<j))?w:0n),0n), abs=x=>x<0n?-x:x;
+ for(let i=0;i<4;i++){
+  const row=Array.from({length:4},(_,j)=>sub(i,j)*z-sub(i)*sub(j));
+  if(row.reduce((v,x)=>v+abs(x),0n)!==2n*row[i]||8n*row[i]>2n*z*z)throw Error('covariance');
+  checks+=2;
+ }
+}
+console.log(checks);
+```
