@@ -1,0 +1,5 @@
+let n=0;function ck(t){if(!t)throw Error(n);n++}
+for(let J=1n;J<=37n;J++) for(let den=J+1n;den<=J+59n;den++){const num=3n;ck(num*J<3n*den);const buckets=Number(J);for(let N=4;N<=30;N++){const color=Array.from({length:buckets},(_,j)=>Array.from({length:N},(_,i)=>i).filter(i=>i%buckets===j).length);ck(color.reduce((x,y)=>x+y,0)===N);const d=Number(3n*den-num*J);ck(d>0);}}
+for(let V=5n;V<=200n;V++)for(let r=1n;r<=V/5n;r++){const s=V-2n*r,low=r;const highRemaining=V-low-s;ck(highRemaining>=r);for(const tau of [1n,4n,9n,25n]){const possible=highRemaining*tau*tau;ck(possible>=r*tau*tau)}}
+for(let b=2n;b<=25n;b++)for(let r=1n;r<=20n;r++)for(let i=1n;i<=r;i++){const x=r,y=r+i;ck(b*b*x*y<=b*b*y*y);const num=1n,den=b*b*y*y; const defnum=1n,defden=b*b*x*y;ck(num*defden<=defnum*den);}
+console.log(n+" exact arithmetic checks");
