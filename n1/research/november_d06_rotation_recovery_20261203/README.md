@@ -169,3 +169,8 @@ Audited [Qiu Nov26 donor](https://arxiv.org/html/2611.35889v1). [Conditional d4 
 ### Conditional borderline spectral angular rigidity (native Astra)
 
 [Proof](qiu_subtracted_borderline.md): closes the prior Qiu conditional twice-subtracted p² log^r p angular gap: per-plane cos4 premise forces shell polynomial c0+c2 e2+c3 e3+c4 e4; axial positive cut measures and UV eliminate c3,c4, one transverse diagonal family removes c2. The actual Wilson scalar continuum spectral/diagonal/UV conditions remain unproved. [Independent review](qiu_subtracted_borderline_review.md), eight strict Lean4.36 algebra helpers and 2335 exact controls. No actual far covariance estimate or score.
+
+
+### Actual gauge-marginal diagonal reflection counterexample (native Astra)
+
+[Proof](gauge_diagonal_rp_heavy.md): finite even N>=6, beta=0 and heavy positive m, two mirror adjoint plaquettes sharing only a fixed-plane root. Full normalized original Majorana gauge marginal has centered reflected Gram -1/[24(m+4)^8]+O_N((m+4)^-10), with explicit conservative analytic sign bound. This is not a fixed-background fermion witness; it disqualifies automatic diagonal RP transfer to the integrated gauge sea at arbitrary parameters. No strict-subpole/guarded physical qpoly or continuum failure. [Independent review](gauge_diagonal_rp_heavy_review.md), six strict Lean4.36 declarations and 160 exact checks. No score.
