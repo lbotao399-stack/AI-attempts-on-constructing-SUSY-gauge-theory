@@ -1,56 +1,84 @@
-# Four-dimensional angular rigidity at the twice-subtracted quadratic UV borderline
+# Conditional four-dimensional borderline angular rigidity
 
-D06 Issue #300 / PR #303 input f68250a16e3adcbc2f9ba18bfa95418d8f7a7f66. Human Renko6626; native Astra fresh_scope_audit plus root; distinct proof_audit independent math reviewer. No Codex. Completes the remaining **conditional analytic** m=4 obstruction of [qiu_d4_angular_audit.md](qiu_d4_angular_audit.md), inspired by Qiu arXiv:2611.35889v1 §4. This is not an actual SYM kernel theorem.
+Issue #300 D06 / PR #303 input f47c0110bb300c107dd35aa519d5fcbd4223c428; human Renko6626, native Astra fresh_scope_audit and parent, independent proof_audit. No Codex. This resolves the **conditional** analytic borderline left open in qiu_d4_angular_audit.md, not the actual Wilson-Majorana reflection/continuum supplier. It is a continuum momentum-function statement, not a finite-torus identity or a result about contact distributions supported at momentum zero.
 
-## Theorem
+## 1. Hypotheses and theorem
 
-Let C:R⁴\{0}→R continuous, invariant under signed permutations. For each η>0 assume |C(p)|≤C_η(1+|p|²)(1+log(2+|p|))^r for |p|≥η with fixed finite r≥0. For every axial normal and every diagonal normal (e_i−e_j)/√2, each real transverse k, assume S(Z)=C(√Z n+k), Z>0, has positive twice-subtracted spectral representation
+Let C(p) be continuous real and signed-permutation invariant on R^4 minus the origin, with uniform exterior growth C(p)=O(|p|²(1+log(2+|p|))^r), r>=0 (absolute value). Suppose its restriction to each axial normal line, with every fixed transverse vector, has a positive twice-subtracted Stieltjes representation in Z>0:
 ```
-S(Z)=a+b(Z−1)+(Z−1)^2∫_0^∞ ξ(ds)/[(Z+s)(1+s)^2],
-ξ≥0, ∫ξ(ds)/(1+s)^3<∞,
+S(Z)=a+b(Z-1)+(Z-1)^2 int nu(ds)/[(Z+s)(1+s)^2],
+nu>=0, s>=0, int (1+s)^-3 nu(ds)<infinity.
 ```
-with real a,b (not assumed nonnegative). Then C is radial off p=0. No pointwise positivity of C, no assumed coefficient spectral disintegration.
+The line means C(sqrt(Z)n+k), k perpendicular n. Assume also that each coordinate-plane rotation of a fixed p has only constant and cos(4theta) angular dependence, with theta measured from a coordinate axis. This latter premise, B1, follows conditionally from the full axial AND diagonal line hypotheses by the analytic log-radius argument of qiu_d4_angular_audit.md (growth exponent 2). Here we isolate the remaining borderline elimination, requiring only the following **additional** diagonal spectral lines once B1 holds: n=(e1-e2)/sqrt(2), k=v(e1+e2)/sqrt(2), all other components zero, v real. The same twice-subtracted positive representation is required on each of these lines.
 
-By the prior independently audited two-chart complex-angle argument, every coordinate pair plane restriction with fixed others equals A+B cos4θ (real reflection eliminates sine); nonzero spectator can tend to zero at nonzero p, yielding this for all pair planes. We supply the remaining elimination at UV borderline γ=2.
+Then C(p) is radial for p!=0. In particular, with all the line and exterior hypotheses of the cited prior conditional angular argument, the borderline C=O(p² log^r p) also has no nonzero angular harmonic. No claim is made that the physical W-M scalar C satisfies those hypotheses.
 
-## 1. Exact radial-shell polynomial classification
+## 2. Exact classification on one squared-radius simplex
 
-Fix total P=p²>0; squared coordinates x_i=p_i², x_i>0 and Σx_i=P. Along a pair transfer x_i+x_j=t fixed, cos4θ=1−8x_ix_j/t², so shell function affine in pair product v=x_ix_j. In independent coordinates x1,x2,x3 (x4=P−sum), each separate dependence is at most quadratic via pair with x4. On each interior open rectangular box tensor Lagrange interpolation in three coordinates with three nodes each gives a polynomial, no derivative premise. Connected open simplex covered by overlapping boxes; their polynomials agree on open overlap, hence one polynomial. Extend as polynomial in four variables (ignore x4 initially) and symmetrize over S4; restriction unchanged. Fundamental symmetric polynomial theorem gives polynomial Φ_P(e2,e3,e4), with elementary symmetrics e_j and e1=P.
-
-For one pair with spectator squared coordinates y,z, e2,e3,e4 change linearly with v in direction (1,y+z,yz), as e2=v+t(y+z)+yz, e3=v(y+z)+t yz, e4=v yz. Since along this line Φ affine, H=Hess Φ at any distinct positive tuple gives polynomial Q(s,t')=(1,s,t')^T H (1,s,t') of degree≤2 vanishing at six points (x_i+x_j,x_ix_j) for all unordered spectator pairs. For each fixed i, three distinct points on t'=x_i s−x_i² are zeros, so Q restricted to that line identically zero. Q divisible by all four distinct linear factors; degree2 forces Q zero. Thus H=0 at every distinct tuple. Nonzero Vandermonde for elementary symmetric map with e1 fixed yields open e2,e3,e4 image of distinct tuples; polynomial Hess entries vanish identically. Therefore on full shell by continuity,
+Write x_i=p_i², P=sum_i x_i>0, and e_j for the elementary symmetric polynomials in x_1,...,x_4. Let C_P(x) be C on the simplex. For a pair x_i,x_j of fixed sum, cos(4theta)=1-8 x_i x_j/(x_i+x_j)^2. Thus B1 means affine dependence on their pair product, hence quadratic or lower in the transferred coordinate. With x4=P-x1-x2-x3, on any sufficiently small rectangular box interior to the simplex, C_P is separately degree <=2 in each of x1,x2,x3. Tensor interpolation at three distinct nodes per coordinate implies it equals a polynomial of total degree <=6 there. On overlapping open boxes the polynomials coincide by polynomial uniqueness; the connected open simplex is covered by chains of such boxes, yielding a single polynomial. Continuity extends to the boundary (P>0). Lift the polynomial to four variables ignoring x4 and average over permutations. On the simplex this preserves C_P and degree <=6. The symmetric-polynomial theorem, with weighted degree deg e_j=j and e1=P, gives the list
 ```
-C(p)=c0(P)+c2(P)e2(p²)+c3(P)e3(p²)+c4(P)e4(p²).    (B1)
+1, e2, e3, e4, e2², e2e3, e2³, e3², e2e4.
 ```
-Coefficients defined at each P with no prior differentiability or analyticity.
-
-## 2. Recover holomorphic coefficients and their signed spectral boundary measures
-
-For axial e1 with transverse squared values y=(y2,y3,y4), T=Σy, set F_y(P)=C(√(P−T)e1+k_y) on P>T. Then
-F_y(P)=c0(P)+Σ_{j=2}^4 c_j(P)[e_j(y)+(P−T)e_{j−1}(y)].
-Each F_y positive twice-subtracted line holomorphic on C\(-∞,T]. Recover c0=F_0. For t>0 and y=(t,0,0), divide F_y−c0 by t(P−t) to recover c2. For y=(t,t,0) subtract c0 and c2 e2, divide by t²(P−2t) to recover c3. For y=(t,t,t) similarly divide by t³(P−3t) after lower terms. These are holomorphic on C\(-∞,3t] (all lower denominators excluded), coincide with (B1) for P>3t, and glue for t↓0 by identity on connected overlaps. Thus all c_j holomorphic C\(-∞,0], real on positive P by conjugation.
-
-Every F_y(P), axial or diagonal with real transverse k (T=|k|²), is a shifted twice-subtracted transform with positive measure ν_y in u=T−s≤T. Rebase at P0>T:
+Fix spectators x3,x4, set t=x3+x4, u=x3 x4, w=x1 x2. Then
 ```
-F_y(P)=a_y+b_y(P−P0)+(P−P0)^2∫ ν_y(du)/[(P−u)(P0−u)^2].
+e2 = w+(P-t)t+u,  e3 = t w+(P-t)u,  e4 = u w.
 ```
-Locally finite ν_y, ∫(1+|u|)^−3ν_y(du)<∞; rebase follows algebra, same spectral measure. Boundary distribution −π^-1 Im F_y(P+i0)=ν_y: on compact interval separate compact-near finite measure Cauchy transform from holomorphic real far tail (integrable by subtractions). The ratio (P−P0)^2/(P0−u)^2 equals one at P=u. Real boundary exists as PV distribution (and real analytic terms), imaginary is measure including atoms. Multiplication by real rational/polynomial factors analytic near segment gives imaginary boundary R(P)ν_y: imaginary factor O(Im P) times distributionally bounded real boundary vanishes, no derivative atoms. Fixed t>0 triangular formulas have denominators nonzero near any compact real segment P≤0, including P=0, so each c_j has imaginary boundary signed Radon measure μ_j there by recursion. Uniqueness on overlapping segments; tests crossing 0 include atoms. On positive P holomorphic reality gives zero boundary, including threshold T for coefficient expressions. For any axial or diagonal line, (B1) extended analytically gives its boundary ν=μ0+Σ e_j(P,k) μ_j; weights real polynomials in P (diagonal squared normal and real transverse, symmetric pair product polynomial). No assumption of spectral densities, atomlessness or common measure made.
+The w³ coefficient is the e2³ coefficient and must vanish. The w² coefficient then has form A+B t+D t²+E u and vanishes on the open spectator set 0<t<P, 0<u<t²/4, forcing all four coefficients zero. Hence
+```
+C_P(x)=c0(P)+c2(P)e2+c3(P)e3+c4(P)e4.                  (1)
+```
+Taking k=1,2,3,4 nonzero equal coordinates x_i=P/k and the rest zero gives a triangular linear system with diagonal (P/k)^k for k>=2. The exterior bound therefore implies c0=O(P log^r P), c_j=O(P^(1-j)log^r P), j=2,3,4, as P->infinity. Continuity on P>0 follows by the same system.
 
-## 3. Eliminate all anisotropic spectral measures
+## 3. Positive-axis holomorphy and cut measures
 
-Choose arbitrary compactly supported nonnegative smooth test φ on P-line in neighborhood of finite P≤0 (positive side contributes zero). Each line boundary ν≥0 so test-weight integral nonnegative. Use transverse large scale L→∞. Highest coefficient:
-- axial y=(L,L,L): e4=(P−3L)L³ ~ −3L⁴ uniformly P compact;
-- diagonal n=(e1−e2)/√2, transverse component v(e1+e2)/√2 with v²=L and remaining squared coords L,L: x1+x2=P−2L, x1x2=(P−4L)²/4, e4=(P−4L)²L²/4~+4L⁴.
-Divide by L⁴, lower e_j=O(L^j), locally finite measures, dominated compact coefficient limits; opposite inequalities imply μ4(φ)=0, hence μ4=0.
+The axial line with squared spectator roster y=(y1,y2,y3), T=sum y, uses P=Z+T, and e_j(x) along the line is
+```
+E_j^y(P)=e_j(y)+(P-T)e_(j-1)(y).
+```
+Take j-1 positive equal spectators t, remaining zero. Higher e_k vanish identically, and E_j=t^(j-1)(P-(j-1)t). Starting with c0 as the zero-spectator axis, solve (1) recursively for c_j at this roster, dividing by E_j. For each t this gives holomorphy on the slit plane with cut P<=T (T=(j-1)t), using lower c_i already extended. Different t yield the same function for P>max T by (1); identity theorem patches as t decreases to zero. Hence all c_j holomorphic off (-infinity,0] and real for positive P. This ordering is essential: a shifted axial line initially has cut P<=T, not P<=0. Now for each fixed roster its full line equals the right side of (1) by analytic continuation, hence extends across all positive P. Stieltjes inversion shows its shifted positive spectral measure is supported on P<=0 (including possible atom at zero), since it has no discontinuity or pole at positive P. Rebasing the two subtractions at any positive point such as T>0 is permitted with the same nonnegative measure, because the kernel differs from the original by an affine function and the weight^-3 integrability remains.
 
-With μ4=0, axial y=(L,L,0) e3=(P−2L)L²~−2L³; diagonal v²=L,y3=L,y4=0 gives e3=L(P−3L)²/4~+9L³/4. Same division yields μ3=0.
+For clarity use s=-P_cut>=0, and denote the cut measure of c_j by mu_j(ds), from -Im/π of the upper half-plane boundary. Locally on the cut these are signed Radon measures: the local Cauchy kernel has this boundary distribution, the remote tail is analytic, and multiplication by real rational analytic factors on a compact cut segment multiplies the measure by their real boundary values. This follows by the distribution boundary limit of the Cauchy transform (or direct test-function Stieltjes inversion). Division by P-T is nonsingular on the cut. Polynomial affine contacts carry no measure. Thus for each axial roster the positive shifted line measure equals
+```
+nu_y = mu0 + sum_j E_j^y(-s) mu_j                      (2)
+```
+on compact cut segments. In particular for roster with j-1 equal L and other entries zero, E_k=0 for k>j, E_j(-s)=L^(j-1)(-s-(j-1)L). Terms k<j have O(L^k) uniformly for compact s. For any nonnegative compactly supported continuous test in s>=0 (using the distribution interpretation at zero), divide the positivity inequality (2) by L^j and let L->infinity; it gives -(j-1) mu_j(test)>=0. Hence mu_j<=0 separately for j=2,3,4.
 
-Finally axial y=(L,0,0) e2=(P−L)L~−L²; diagonal v²=L and no remaining spectator gives e2=(P−2L)²/4~+L². Thus μ2=0. All statements on signed Radon measures, including atom0, no pointwise residue inference.
+## 4. The decay eliminates j=3,4 with only axial data
 
-## 4. Remove remaining entire/contact pieces
+A precise dispersion argument is needed to rule out analytic contact remainders, not just cut measures. Induct over j=2,3,4. In the chosen t-roster subtract c0 and the already treated lower E_i c_i from F_y(P) to obtain G(P). This has a twice-subtracted signed representation with signed cut measure rho of weight^-3: c0 has it by hypothesis, and a lower c_i with unsubtracted measure of weight^-1 multiplied by an affine E_i also has it with measure E_i(-s) mu_i (the two subtraction constants account for the affine terms). Equivalently compare differences at two positive points; the affine-multiplied Cauchy kernel differences are integrable against this measure. By (1) and the positive-axis holomorphy G(T)=0 at T=(j-1)t>0. Rebase at T:
+```
+G(P)=b(P-T)+(P-T)^2 int rho(ds)/[(P+s)(T+s)^2].
+```
+Divide by t^(j-1)(P-T), using the removable root. The exact identity
+```
+(P-T)/[(P+s)(T+s)^2]
+ = -[1/(P+s)-1/(T+s)]/(T+s)
+```
+gives
+```
+c_j(P)=b/t^(j-1)+int [1/(P+s)-1/(T+s)] mu_j(ds),
+mu_j=-rho/[t^(j-1)(T+s)].
+```
+This is once-subtracted, with weight^-2 integrability, and its measure is the boundary measure in (2). Since mu_j<=0, the integral is nonnegative and monotone for P>=T. The UV bound c_j(P)->0 then implies by monotone convergence int |mu_j|/(T+s)<infinity and cancellation of the constant:
+```
+c_j(P)=int mu_j(ds)/(P+s).
+```
+This completes the induction, including the representation used to subtract lower levels. For j=3,4 the UV rate is o(1/P). But P|c_j(P)|=int P/(P+s)|mu_j|(ds) increases to the total measure by monotone convergence, so mu3=mu4=0 and c3=c4=0.
 
-For each fixed axial y, on P≤0 its boundary spectral measure equals μ0. On positive P≤T, (B1) coefficients are holomorphic real from smaller t, so F_y continues across and has no spectral mass there, including threshold. Thus full shifted spectral measures of F_y and c0 coincide. Rebase both at common P0>T; difference exactly affine in P. For y=(t,0,0), t(P−t)c2(P) is affine, vanishes at P=t since c2 analytic there, hence c2 constant. For y=(t,t,0), subtract c2 e2 (affine in P at fixed y), then t²(P−2t)c3 affine and vanishes at P=2t, so c3 constant. Repeat c4 constant. UV on a fixed positive radial direction x_i/P>0 gives e_j~const P^j with positive coefficients, while both C and c0=axis C are O(P log^r P). Highest nonzero constant c_j for j≥2 would dominate; descending all constants zero. Therefore C(p)=c0(p²), radial, as claimed.
+## 5. One remaining diagonal family
 
-## Scope and novelty
+The only remaining anisotropy is c2(P)e2. Use n=(e1-e2)/sqrt(2) and k=v(e1+e2)/sqrt(2) (no extra spectators), L=v². Along the line P=Z+L, e2=(Z-L)^2/4=(P-2L)^2/4. Its positive cut measure, in s>=0, is
+```
+nu_diag = mu0 + ((s+2L)^2/4) mu2.
+```
+Divide positivity on a compact s test by L² and let L->infinity; mu2>=0. Combined with axial mu2<=0, it vanishes; the unsubtracted representation makes c2=0. This proves radiality.
 
-This resolves the prior conditional γ=2 log borderline within positive twice-subtracted axial+diagonal line hypothesis, NOT actual D06. Actual Wilson periodic signed scalar diagonal RP at finite spacing is not automatic (see diagonal_open_scalar_obstruction.md), continuum approximate diagonal positivity and physical signed/common hierarchy spectral representation remain to prove; no susceptibility-normalized inference, no frequency-zero distribution ambiguity or contact terms beyond explicit regular C, no higher source arities or spinors. Do not generalize to larger UV degrees/more subtractions; proof relies on first possible quarter-turn harmonic and quadratic growth. Independent proof_audit verified shell polynomial, measure extraction including atom, positivity sign and affine conclusion. Finite algebra helpers and exact controls supplement written analysis; not complete analytic theorem formalized.
+With full transverse diagonal lines there is also a simpler descending cut argument: at each j=4,3,2 take j-2 equal extra spectators L and the same diagonal-plane spectator v²=L. Then the highest e_j=L^(j-2)(P-jL)^2/4, leading +(j²/4)L^j on compact cut, whereas axial leading is -(j-1)L^j. Higher terms vanish or have already been removed; the two signs kill mu_j. Comparing rebased twice-subtracted lines leaves affine differences; recursive division by the positive removable root leaves constant c_j, killed by UV evaluation. The induction in §4 is preferred because it needs only one diagonal family after B1.
 
+## 6. Sharpness of the last diagonal sign input
+
+For M,d,lambda>0 and B>=3lambda/8, the auxiliary continuum function C=d/(P+M)+B P-lambda e2/(P+M) is nonnegative since e2<=3P²/8. It has B1 and O(P) growth, and is not radial. Along every axial line the only pole, at P=-M, has positive residue d-lambda[e2(y)-(M+T)T]>=d; polynomial division leaves an affine subtraction. Indeed e2(y)<=T²/2. Thus it satisfies all axial twice-subtracted spectral hypotheses. On the diagonal family in §5 the residue is d-lambda(-M-2L)^2/4, negative for large L, so that final positive-measure input genuinely excludes this residual family. This is an auxiliary continuum contact/subtraction example, not a proof of literal finite-lattice RP or a Wilson-Majorana counterexample.
+
+## Scope
+
+This closes the conditional analytic gap specific to twice-subtracted p² log^r p growth, including globally possible e3,e4 modes missed by a single quartic polynomial ansatz. The actual Wilson D06 long scalar angular problem remains open: (i) complete physical scalar transfer after contacts on an infinite-volume same hierarchy; (ii) actual axial and, critically, diagonal line positivity with the necessary measures; (iii) exterior physical momentum growth and continuum distribution represented by such a continuous C away from zero; (iv) zero-momentum distribution and full source hierarchy separately. The previous actual strict-subpole microscopic diagonal RP obstruction does not show the limiting conditions fail, but they cannot be assumed. No new actual far-shell a gain, no scientific milestone credit.

@@ -164,3 +164,8 @@ Audited [Qiu Nov26 donor](https://arxiv.org/html/2611.35889v1). [Conditional d4 
 ### Mesoscopic radial window and anisotropic exterior criterion (native Astra)
 
 [Proof](near_angular_window.md): actual selected strict-subpole mass covariance Fourier sup and hypercubic jet cancellation pay every smooth scalar relative angular test inside radial fine-distance T~a^-1/2 beta^(-15/64-eta), error O(beta^-4eta). Far target only continuous nonradial weighted shell pairings; midpoint and volume remainder retained. Exact integer Fourier shell equality alone can fail in an exhaustion (24-direction auxiliary covariance, not Wilson). [Independent review](near_angular_window_review.md), six strict Lean4.36 finite helpers and 93 exact checks. No tuned mass or D06 score.
+
+
+### Conditional borderline spectral angular rigidity (native Astra)
+
+[Proof](qiu_subtracted_borderline.md): closes the prior Qiu conditional twice-subtracted p² log^r p angular gap: per-plane cos4 premise forces shell polynomial c0+c2 e2+c3 e3+c4 e4; axial positive cut measures and UV eliminate c3,c4, one transverse diagonal family removes c2. The actual Wilson scalar continuum spectral/diagonal/UV conditions remain unproved. [Independent review](qiu_subtracted_borderline_review.md), eight strict Lean4.36 algebra helpers and 2335 exact controls. No actual far covariance estimate or score.
