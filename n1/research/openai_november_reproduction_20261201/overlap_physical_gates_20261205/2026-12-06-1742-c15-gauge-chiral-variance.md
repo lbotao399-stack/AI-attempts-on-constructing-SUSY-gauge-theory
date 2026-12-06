@@ -1,0 +1,27 @@
+# C15: actual mixed-dictionary gauge fluctuations at fixed and small mesoscopic support
+
+Use exactly the full mixed-Weyl ternary covariant block dictionary, on the canonical periodic/AP lattice tiled by disjoint ternary cells, with the true positive terminal scalar law proportional to \(|\operatorname{Pf}C(D+\tau P)| e^{-\beta S}\) times the unchanged collar and Haar measure. In the notation of the 17:12 flux argument, \(A=D+\tau P\), \(B=\gamma_5 A\), \(a=\tau(1+\tau)\), \(P_i\) is the cell-\(i\) full retained pair projection, and \(K=aPA^{-1}P-\tau I_P\). Positive terminal scalar support makes \(A\) invertible; histories of zero terminal weight may be ignored. The conditional mean of the signed chiral occupancy in a cell is
+\[
+m_i=\operatorname{Tr}_Q(P_i\Gamma_P K P_i)
+  =a\operatorname{Tr}_Q(P_iB^{-1}P_i).
+\]
+Indeed the signed mean is the trace of original signed marginals, equivalently the trace of transformed particle-plus-hole marginals minus the number of minus pairs. Equal plus and minus ranks per cell cancel the constant \(-\tau\Gamma_P\), and chirality commutes with \(P_i\). Here the quaternion trace is half the complex trace on these operators.
+
+**Repair error.** Let \(B_*=\gamma_5(A+\tau Q_{\rm bad})\), where the earlier strict local curvature capture gives a gap \(g>0\). The exact compressed difference \(R=P(B^{-1}-B_*^{-1})P\) has rank at most \(\operatorname{rank}Q_{\rm bad}\), norm at most \(2/\tau\) by accretivity, and hence \(\|R\|_{\rm HS}^2\le C\operatorname{rank}Q_{\rm bad}\) pointwise. The true measure and dictionary are period-three translation invariant (AP seam accompanied by the fixed rephasing), with \(\mathbb E\,\operatorname{rank}Q_{\rm bad}/V\le C e_\beta\), \(e_\beta=\log(2+\beta)/\beta\). Thus in every cell the squared HS norm of its row block has mean at most \(C e_\beta\). In particular the squared trace error for \(P_i R P_i\) is bounded by \(C e_\beta\) since the number of retained pairs per cell is fixed. No separate probability law for the repair is used.
+
+**Free comparison of the repaired local diagonal.** Center a nonwrapping coordinate tree chart of radius \(cN\) on cell \(i\), keeping the AP seam away by exact rephasing. The one-plaquette action expectation in the true terminal law is at most \(C e_\beta\) for each orientation and period-three orbit, by the 16:42 entropy bound and finite translation classes. Nearby tree-gauge link deviations then have RMS at most \(C(1+d(x,i))\sqrt{e_\beta}\): the difference of neighboring coordinate paths is a product over \(O(1+d(x,i))\) plaquettes, and Minkowski only uses their individual second moments. Local ternary transports preserve this estimate within a cell, and RMS deviations of its finite-rank retained row frame from the free frame are \(O(\sqrt{e_\beta})\) at the anchor itself. The event that a given cell is bad has probability \(O(e_\beta)\) by the fixed plaquette threshold.
+
+For deterministic \(z\), choose \(W_i=e^{c_0 d(x,i)}\) with sufficiently small, fixed \(c_0>0\). The finite-range Wilson-kernel difference \(G-G^0\), and separately \(P-P^0\) and \(Q_{\rm bad}\), obey
+\[
+\| T z\|_{L^2(U;\ell^2)}\le C(\sqrt{e_\beta}+e^{-cN})\|W_i z\|.
+\]
+For \(G-G^0\) and \(P-P^0\) this is the rowwise finite-range estimate and boundedness of \((1+d)W_i^{-1}\), with the chart exterior suppressed by \(W_i^{-1}\). For \(Q_{\rm bad}\) it follows by summing its per-cell probabilities with \(|z|^2\), with no independence assumption. The same estimate holds for \(D-D^0\): use the exact difference of sign resolvents with actual unweighted \((G-it)^{-1}\) on the left, deterministic weighted \((G^0-it)^{-1}z\) on the right, and a bounded weighted resolvent norm \(C/\sqrt{g_0^2+t^2}\) from the uniform free Wilson gap. Both original and free gaps are fixed so the \(t\)-integral converges. Therefore the same estimate applies to \(B_*-B^0\), \(B^0=\gamma_5(D^0+\tau P^0)\). Applying the inverse resolvent identity with \(B_*^{-1}\) on the left and \((B^0)^{-1}\) on the right, the latter maps each deterministic unit anchored basis column to an exponentially localized vector with bounded \(W_i\)-norm, by the free full-mixed capture gap. Consequently the anchored repaired diagonal differs from its deterministic free counterpart in RMS \(O(\sqrt{e_\beta}+e^{-cN})\), including the replacement of the finitely many local transported test vectors, bounded using the uniform repaired inverse norm.
+
+In the exact flat free comparison, spatial reflection through the center of the anchored cell preserves the free gauge links, AP time, whole ternary grid, and complete mixed/color projection, while the spin lift implements the coordinate reflection and flips \(\gamma_5\). Thus it takes \(B^0\) to \(-B^0\) and preserves \(P_i^0\); the compressed free inverse trace is exactly zero. Combining this with the repair gives \(\mathbb E|m_i|^2\le C(e_\beta+e^{-cN})\) uniformly in the cell.
+
+For any real deterministic coarse-cell test \(f\), the gauge part of the law of total variance therefore satisfies
+\[
+\operatorname{Var}_U\bigl(\mathbb E[X_f\mid U]\bigr)
+ \le C(e_\beta+e^{-cN})\left(\sum_i |f_i|\right)^2,
+\]
+by triangle in \(L^2\), with no gauge clustering assumption. Combined with the intrinsic Dirichlet-plus-defect estimate, this bounds the full variance on bounded support or gives subvolume variance for bounded profiles on cubes of side \(R\to\infty\) with \(R^4 e_\beta\to0\). It is not an area law for the gauge part, a statement on arbitrary sparse dictionaries, a signed Ward bound, or a C15 completion.

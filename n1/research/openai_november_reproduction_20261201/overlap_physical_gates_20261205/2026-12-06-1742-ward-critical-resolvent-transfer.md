@@ -1,0 +1,27 @@
+# Ward: genuinely nonflat deterministic local soft transfer at critical \(\eta\)
+
+Take the canonical \(N^4\) AP fitted overlap \(D\), a flat commuting toron comparator \(D_0\), \(B=\gamma_5 D\), \(B_0=\gamma_5D_0\). Compare both actual Wilson-kernel link fields in the same gauge, with uniform fundamental (or adjoint) link discrepancy \(\epsilon\). Assume all are admitted and the Wilson kernel has its fixed cutoff-independent gap. Let \(\eta=c/N\) with \(c>0\) fixed (bounds uniform on compact \(c\)-ranges bounded away from zero). Put \(R=(B-i\eta)^{-1}\), \(T=\eta\operatorname{Im}R=\eta^2/(B^2+\eta^2)\), and \(E=T^2\), with subscript zero for the flat versions. These are in the physical AP spin space, and \(B^2=D^\dagger D\). Each site projection \(P_x\) has fixed rank.
+
+**Local column estimate, basic version.** Denote \(\Delta=B-B_0\). Resolvent identity and \(\eta\|R\|\le1\) give \(\|(T-T_0)P_x\|_{\rm HS}\le C\|\Delta\|\,\|R_0P_x\|_{\rm HS}\); for the imaginary part handle both resolvents at \(i\eta,-i\eta\), with identical bounds. Also \(\|(T-T_0)T_0P_x\|_{\rm HS}\le C\|\Delta\|\|R_0T_0P_x\|_{\rm HS}\). At flat fixed toron both right column norms are uniformly bounded: by Fourier the squared norm is bounded by \(C N^{-4}\sum_j[\eta^2+h(p_j)]^{-1}\), and in dimension four each dyadic shell contributes \(O(s^2)\) at momentum radius \(s\ge1/N\), with finitely many possible exact zero momenta contributing \(O(N^{-2})\). Since \(E-E_0=T(T-T_0)+(T-T_0)T_0\), this improves the naive global \(C\|\Delta\|/\eta\) bound to \(C\|\Delta\|\) on each local Hilbert–Schmidt column.
+
+**Local column estimate, sharper version.** Under the given sup-link discrepancy,
+\[
+\|\Delta\|_{\ell^p\to\ell^p}\le C\epsilon\quad(1\le p\le\infty).
+\]
+Indeed the two true finite-range Wilson kernels differ by \(O(\epsilon)\) in all these norms. Their gapped weighted resolvents have matrix entries bounded by \(C e^{-a d(x,y)}(g^2+t^2)^{-1/2}\) uniformly in \(t\), via bounded conjugation by \(e^{a d}\) and the real Wilson gap \(g\). Norms in every \(\ell^p\) follow by summing their geometric rows/columns; integrate the exact sign-resolvent difference. No interpolation of links or gap along such a path is required.
+
+In the uniform constant toron gauge, the flat symbol \(h\) is comparable to \(|p|^2\) near its sole zero and strictly positive away, and principal holonomy phases shift individual color momenta only \(O(1/N)\) (including the equivalent scalar AP phase). Consequently \(\|\nabla v\|_2+N^{-1}\|v\|_2\le C\|(B_0-i\eta)v\|_2\) for ordinary torus differences. The dimension-four lattice Sobolev inequality \(\|v\|_4\le C(\|\nabla v\|_2+N^{-1}\|v\|_2)\), e.g. by multilinear interpolation into the continuous torus, is uniform in \(N\). By duality \(R_0:\ell^{4/3}\to\ell^2\) is uniformly bounded (both signs of \(i\eta\)). The twist chart is used solely to establish these facts, not to reinterpret the AP measure.
+
+Both column kernels of \(R_0\) and \(R_0T_0\) obey \(\|K(y,x)\|\le C(1+d(x,y))^{-3}\). To see this, decompose their actual flat symbols \((B_0(p)+i\eta)/(h(p)+\eta^2)\) and \(\eta^2(B_0(p)+i\eta)/(h(p)+\eta^2)^2\) into smooth dyadic radii \(s\ge N^{-1}\) and the radius-\(O(N^{-1})\) low piece. On each scale, symbol derivatives of order \(\ell\) are \(O_\ell(s^{-1-\ell})\), also after the low-piece cutoff since \(\eta\asymp N^{-1}\). The shifted momentum grid contributes at most \(CN^4s^4\) sample points, and Fourier summation by parts of order 5 costs \(O((sd)^{-5})\), using geodesic representatives. Each piece is bounded by \(Cs^3(1+sd)^{-5}\). Summing dyadic pieces proves the stated kernel bound. Thus each site column has \(\ell^{4/3}\)-norm at most \(C(1+\log N)^{3/4}\).
+
+Expand the exact identity
+\[
+R-R_0=-R_0\Delta R_0+R\Delta R_0\Delta R_0.
+\]
+The \(\ell^p\) and Sobolev bounds now give \(\|R_0\Delta R_0 P_x\|_{\rm HS},\ \|R_0\Delta R_0 T_0P_x\|_{\rm HS}\le C\epsilon(1+\log N)^{3/4}\). The remainder costs at most \(C\epsilon/\eta\) times this, from the unweighted full resolvent. Combining \(i\eta\) and \(-i\eta\), and factoring \(T^2-T_0^2\), yields
+\[
+\|(E-E_0)P_x\|_{\rm HS}\le C\epsilon(\eta+\epsilon)(1+\log N)^{3/4}.
+\]
+This also bounds each chirality-projected difference; \(E,E_0\) commute with \(\gamma_5\), and their local exponentially weighted leverage square roots are \((\sum_x w_x\|E\Pi_\sigma P_x\|_{\rm HS}^2)^{1/2}\), with \(\sum_x w_x=O(1)\).
+
+In particular at \(\epsilon\lesssim N^{-1}(1+\log N)^{-3/4}\) the perturbation preserves the \(O(N^{-4})\) local leverage *upper* bound at physical smoothing scale \(\eta=c/N\), rather than requiring the old \(O(N^{-3})\) global operator difference. On the fixed flat-resonance angle chart, Weyl perturbation then keeps the four soft skew pairs of \(D_m\), \(|m|\le\eta\), at \(O(1/N)\); the remaining singular values are separated on the \(1/N\) scale by shrinking the angle/perturbation constants if necessary. The absolute cofactor budget relative to the same-history actual hard product \(P_4(D_m)\) is pointwise \(O(\eta^{7-r})\) for \(r\le3\): the cofactor ratio is \(O(\eta^{3-r})\) and the double-soft leverage is \(O(N^{-4})\). For higher-degree marks use the original higher-order budget rather than divide by artificially removed hard factors. This is a deterministic near-flat transfer, no assertion that the actual gauge law admits such a uniform chart with meaningful probability, no replacement of the actual signed current normalization, and no score change.
