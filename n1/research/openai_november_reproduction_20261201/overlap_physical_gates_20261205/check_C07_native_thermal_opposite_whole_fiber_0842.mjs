@@ -49,4 +49,29 @@ for(let i=0;i<3;i++){
  const Pi=arr(3,3,(u,v)=>+(u===v&&u!==i)), A=arr(3,1,(u,v)=>+(u===i));
  eq(mul(Pi,A),arr(3,1,()=>0));
 }
+
+for(let f=1;f<=64;f++){
+ const D=arr(6,6,(i,j)=>Math.floor(i/2)===Math.floor(j/2)? +(i===j)*(f+5)+i+2*j+1:0);
+ const E=arr(6,6,(i,j)=>Math.floor(i/2)!==Math.floor(j/2)?(i+1)*(j+3)+f:0);
+ const L=elim(D,true);
+ if(L){
+    const U=mul(L,E);
+    ok(U.reduce((z,r,i)=>mod(z+r[i]),0)===0);
+    let deriv=0;
+    for(let j=0;j<6;j++)deriv=mod(deriv+elim(arr(6,6,(i,k)=>k===j?E[i][k]:D[i][k]),false));
+    ok(deriv===0);
+ }
+ const A=arr(3,3,(i,j)=>f*(i+2)+2*j+7*i*j);
+ let avg=arr(3,3,()=>0),G=0;
+ for(const a of [0,1,2])for(const b of [0,1,2].filter(x=>x!==a)){
+  const c=3-a-b;
+  const parity=((a>b)+(a>c)+(b>c))%2?-1:1;
+  for(const x of [1,-1])for(const y of [1,-1]){
+    const g=arr(3,3,(i,j)=>i===[a,b,c][j]?[x,y,parity*x*y][j]:0);
+    ok(elim(g,false)===1);avg=add(avg,mul(mul(g,A),T(g)));G++;
+  }
+ }
+ const tr=A.reduce((z,r,i)=>mod(z+r[i]),0);
+ eq(scale(inv(G),avg),scale(mod(inv(3)*tr),id(3)));
+}
 console.log(n+' exact skew Pfaffian, pinned two-source and three-resolvent checks passed.');

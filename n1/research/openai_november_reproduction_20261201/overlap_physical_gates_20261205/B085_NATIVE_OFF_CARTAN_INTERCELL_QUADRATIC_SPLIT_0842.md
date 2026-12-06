@@ -15,7 +15,7 @@ For the exact \(p_1=0,\ p_2=q,\ p_0=\omega\) tile, the genuine Wilson first deri
  D_1(p,0)=\frac{Y_{p0}-V_pY_{0p}^\dagger V_0}{2(\Sigma_p+1)}
           =\frac{(I-V_p)Y_{p0}}{2(\Sigma_p+1)}.
 \]
-The second equality uses \(V_0=-I\), \(Y_{0p}^\dagger=\Gamma Y_{p0}\Gamma=-Y_{p0}\); all color signs are included in this gamma-Hermitian identity. Since \(|\sin q|\ge\sqrt3/2\), \(I-V_p\) has singular values bounded below uniformly (free Wilson symbols are uniformly bounded). After factoring the common Fourier phase and factor \(1/b\) of the intercell indicator, this tile depends uniformly smoothly on \(p_1\) near zero (the literal free polar formula has a uniform donor gap). Thus the same lower bound \(c/b\) holds on every alias in a fixed sufficiently small \(|p_1|\) interval; there are at least \(c' b\) such aliases. They are orthogonal, so \(D_1\) sends each normalized \(e_2\) constant spinor into \(\mathscr L\) with squared norm at least \(c/b\). In particular \(RD_1R=0\). Every alias reached here stays far from the physical zero: with \(p_0\) near \(\pi\), Wilson scalar \(W_p=\sum_\mu(1-\cos p_\mu)-1>0\) for \(n\ge6\), so \(\sigma(D_0(p))\ge1/\sqrt2\). The same physical positive-mass inequality holds for \(D_{m,0}(p)\).
+The second equality uses \(V_0=-I\), \(Y_{0p}^\dagger=\Gamma Y_{p0}\Gamma=-Y_{p0}\); all color signs are included in this gamma-Hermitian identity. Since \(|\sin q|\ge\sqrt3/2\), \(I-V_p\) has singular values bounded below uniformly (free Wilson symbols are uniformly bounded). After factoring the common Fourier phase and factor \(1/b\) of the intercell indicator, this tile depends uniformly smoothly on \(p_1\) near zero (the literal free polar formula has a uniform donor gap). Thus the same lower bound \(c/b\) holds on every alias in a fixed sufficiently small \(|p_1|\) interval; there are at least \(c' b\) such aliases. They are orthogonal, so \(D_1\) sends each normalized \(e_2\) constant spinor into \(\mathscr L\) with squared norm at least \(c/b\). The obverse upper \(C/b\) follows since there are at most \(4b\) tiles (actual cosine/AP frequencies), each bounded by \(C/b\) using the uniform donor polar derivative. In particular \(RD_1R=0\). Every alias reached here stays far from the physical zero: with \(p_0\) near \(\pi\), Wilson scalar \(W_p=\sum_\mu(1-\cos p_\mu)-1>0\) for \(n\ge6\), so \(\sigma(D_0(p))\ge1/\sqrt2\). The same physical positive-mass inequality holds for \(D_{m,0}(p)\).
 
 ## Strict quadratic coefficient with full genuine contact
 
@@ -35,9 +35,9 @@ Now \(H_{0,\mathscr L}\) does not change with \(s\). For \(m+\tau<1/\sqrt2\), di
   =-\|(m+s-\sigma H_{0,\mathscr L})^{-1}H_1u\|^2
   \le -c(1-m)^2 b^{-1}.
 \]
-The quantitative lower magnitude uses the actual first-return tile together with the uniform upper norm of the resolvent denominator, not a false upper or lower bound on the full soft inverse. Thus at the prescribed positive microscopic \(m=O(n^{-2})\) and true \(\tau\asymp b^{-1}\), eventually
+The quantitative lower magnitude uses the actual first-return tile together with the uniform upper norm of the resolvent denominator. The upper magnitude follows in the physical regime \(m+\tau\le1/(2\sqrt2)\) from its uniform hard inverse and the genuine first-return tile upper. Neither is a bound on the full soft inverse. Thus at the prescribed positive microscopic \(m=O(n^{-2})\) and true \(\tau\asymp b^{-1}\), eventually
 \[
-                  B_\sigma(\tau)[u]\le -c\tau b^{-1}<0.
+                  -C\tau b^{-1}\,\le\,B_\sigma(\tau)[u]\,\le\,-c\tau b^{-1}<0.
 \]
 Even in the accidental-degeneracy case this negative Rayleigh value in the actual first-order kernel forces a negative quadratic singular correction there by variational min-max. The unaffected \(e_1\) exact singulars remain at \(a\), so the original \(e_1/e_2\) low family is not a single common quadratic correction. All statements pertain to the original \(\tau\) at the endpoint; the scalar interpolation is only a monotonicity identity for its coefficient.
 
