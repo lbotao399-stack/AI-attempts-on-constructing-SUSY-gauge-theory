@@ -174,3 +174,8 @@ Audited [Qiu Nov26 donor](https://arxiv.org/html/2611.35889v1). [Conditional d4 
 ### Actual gauge-marginal diagonal reflection counterexample (native Astra)
 
 [Proof](gauge_diagonal_rp_heavy.md): finite even N>=6, beta=0 and heavy positive m, two mirror adjoint plaquettes sharing only a fixed-plane root. Full normalized original Majorana gauge marginal has centered reflected Gram -1/[24(m+4)^8]+O_N((m+4)^-10), with explicit conservative analytic sign bound. This is not a fixed-background fermion witness; it disqualifies automatic diagonal RP transfer to the integrated gauge sea at arbitrary parameters. No strict-subpole/guarded physical qpoly or continuum failure. [Independent review](gauge_diagonal_rp_heavy_review.md), six strict Lean4.36 declarations and 160 exact checks. No score.
+
+
+### Actual all-high alias removal for a rational dense-generator rotation (native Astra)
+
+[Proof](rational_alias_rotation.md): on original selected strict-subpole scalar history, axial positive spectral derivatives and tensor interpolation eliminate every nonzero reciprocal alias of the index-14 coincidence sublattice, even for the mesoscopic shrinking contact cutoff. A fixed SO(4)-dense generator with hypercube reduces the physical defect to actual matched signed covariance differences on guarded common sites; those differences, D10 limit and complete sources are unproved. [Independent review](rational_alias_rotation_review.md), eight strict Lean4.36 helpers, 46,272 exact controls. No score.
