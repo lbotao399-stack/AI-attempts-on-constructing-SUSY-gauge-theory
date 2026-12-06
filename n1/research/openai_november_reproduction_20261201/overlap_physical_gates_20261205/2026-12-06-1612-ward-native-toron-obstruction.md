@@ -1,0 +1,15 @@
+# Native Ward double-soft angular obstruction on the flat AP toron
+
+Fix a periodic spatial torus, even AP temporal length \(T\), volume \(V\), mass \(m=0\), and actual cap-admitted Wilson history with spatial identity and uniform SU(2) temporal links whose adjoint charged angle is \(a=(\pi+\epsilon)/T\). All plaquettes are identity; no gauge action or collar modification. In spatial momentum zero, charged adjoint color \(+\), and AP plane wave \(-\pi/T\), the effective temporal momentum is \(p=\epsilon/T\). For mass-one negative Wilson kernel its exact overlap symbol in this mode is \(D(p)=\frac12(1-\cos p+i\gamma_4\sin p)\), with singular value \(s=|\sin(p/2)|\). The conjugate charged mode has momentum \(-p\). Their combined eight complex spin-color vectors give four equal soft skew pairs; all remaining singular values are bounded from zero near \(\epsilon=0\) on this fixed geometry.
+
+For two normalized plane waves \(v_-\), \(v_+=\gamma_4v_-\) in that same charged mode with opposite Weyl spin, derivative of \(D\) with respect to a common adjoint link angle has off-Weyl matrix element \(i\cos p/2\). Let \(\partial_e\) instead vary one literal temporal link by this angle in the same Cartan direction, leaving all others fixed. The local derivatives are conjugate by lattice translations with the AP seam rephase. Since both plane waves acquire the same scalar translation phase, their matrix elements agree at all \(V\) temporal links. Differentiating the common angle is the sum of these derivatives, therefore
+\[
+\langle v_+,\partial_e D\,v_-\rangle=\frac{i\cos p}{2V}.
+\]
+In particular the actual single-link double-soft block does not vanish at exact AP resonance. A sharp soft projection retaining these vectors has nuclear norm at least \(|\cos p|/(2V)\). The smooth filters of 15:42 multiply this matrix element by \(E(s^2)^2\); taking \(\eta=s\) yields \(E(s^2)=1/2\).
+
+For \(0\le r\le3\), the products \(P_r=\prod_{j>r}s_j\) of ordered skew singular values satisfy \(P_{r+1}/P_r=1/s\) for sufficiently small \(\epsilon\ne0\). Thus a fieldwise bound \(P_{r+1}\|E_+(\partial_e D)E_-\|_1\le C P_r\) cannot hold uniformly over the true admitted set, even at a fixed regulator, for a cutoff retaining those modes. For any more general congruence split \(X=D Y+Y^\sharp D+B\) of this off-Weyl derivative, normality and the common soft singular value give
+\[
+\frac{|\cos p|}{2V}\le 2s\|Y\|+\|P_{\rm soft}B P_{\rm soft}\|.
+\]
+Thus no split can have uniformly bounded transport and residual of order \(s\) on that family. This proves an obstruction only to a pointwise transport shortcut at zero mass; it leaves actual cofactor-weighted integration, literal Ward source cancellation, and moving positive mass open. For example the displayed cofactor-weighted numerator density is locally integrable: in the flat one-dimensional toron slice it scales as \(V^{-1}s^{3-r}\), rather than a pole. The flat slice itself has zero full Haar measure and does not provide any native signed conclusion. No score.
