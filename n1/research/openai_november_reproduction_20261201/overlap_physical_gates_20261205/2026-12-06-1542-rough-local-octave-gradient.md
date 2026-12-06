@@ -1,0 +1,10 @@
+# Native octave gradient controlled by the original softened spectral count
+
+At \(\mu>0\), \(0<\rho<1\), let \(G=\log(P_{\mu,k}/P_{\rho\mu,k})\) for the same actual \(D_m\), and set \(f_\mu(s)=(4k)^{-1}\log[(s^{2k}+\mu^{2k})/(s^{2k}+(\rho\mu)^{2k})]\) per complex singular value. Writing this as an integral from \((\rho\mu)^{2k}\) to \(\mu^{2k}\) gives \(|f_\mu'|\le 2k f_\mu/(\rho\mu)\). The derivative at zero is zero. For a link derivative at edge \(e\), a weighted resolvent at the admitted Wilson kernel gap gives \(|\langle v,D_m'v\rangle|\le C|1-m|\|H_e'\|\langle v,W_e v\rangle\), \(W_e(x)=e^{-c d(x,e)}I\). This is proved by conjugating the finite-range Wilson kernel with \(e^{\pm a d(x,e)}\) for small \(a\), bounding resolvents by \(2/\sqrt{g^2+t^2}\), and using that \(H_e'\) has support on the endpoint sites in the differentiated sign integral. Diagonalize the normal \(D_m\) at the current history and differentiate the trace function of \(D_m^\dagger D_m\). The bound is
+\[
+|\partial_e G|\le C\mu^{-1}\operatorname{Tr}(W_e f_\mu(|D_m|)),\qquad
+\sum_e|\partial_e G|\le C G/\mu .
+\]
+With a translation invariant tilted law the per-edge mean is bounded by \(C\mathbb E G/(\mu V)\) in volume \(V\); AP translations include the seam rephasing. A fixed-site mark should not be assumed invariant. On the exact positive annealing bridge \(d\nu_t\propto P_{\rho\mu}e^{tG}d\nu\) with any one common nonnegative mark and finite positive normalizers, integrate the summed estimate to obtain at most \(C\mu^{-1}\log(Z_\mu/Z_{\rho\mu})\). No change of histories or signed tilt.
+
+The softened count \(Q_\mu=\partial_{\log\mu}\log P_{\mu,k}=\frac12\sum_i\mu^{2k}/(s_i^{2k}+\mu^{2k})\) over complex singular values obeys the same local gradient bound. Since each count increases in \(\mu\), \(\mathbb E_\mu e^{(\log\lambda)Q_\mu}\le Z_{\lambda\mu}/Z_\mu\) for \(\lambda>1\); the history weight and marks must be held fixed. This gives local quantitative propagation *if* the actual octave ratio is controlled. It does not prove it, transfer to signed laws, or close B08.5.
