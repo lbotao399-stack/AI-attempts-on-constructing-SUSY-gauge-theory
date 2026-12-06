@@ -1,0 +1,6 @@
+# Independent native AI review
+Author astra_measure, distinct reviewer counterexample. PASS at separated local scalar scope.
+
+u=−∫(P_t q−Haarmean)dt gives Δu=q−c; product Haar TV telescoping M Ce^-3t plus trivial2 gives ∥u∥≤CS log(M+1), derivative commute biinvariant heat t≤1 and single-link derivative L1 Ce^-3t t≥1 gives ∥V_e∥≤CnS, second≤Cn²S, finite PW and gauge invariant. Gauge tangent φ_start−Ad_U φ_end gives d_U^*V=0; auxiliary β∇E−B^n likewise, primitive ¼Tr Q_n(DD†), trace derivative ½ReTr G^n∂D. Raw signed IBP with F independent active link gives undivided equation, skew rank≤24 derivative C F1, native exceptional F1≤Cβ ε Z, good dlogp approximated B^n by rank trace, bad B^n polyβ. R complete radius O(n), price Oβ²n⁷, q−c=R+S. Remote full-read disjoint kills derivatives of other spectator, both slots and centered means superpoly same original law; actual marks restored only by native qpoly comparison. Long t>T≫n all transverse pairs remote. Explicit plaquette unit generator Casimir −3q and |∇q|²=1−q², score split signs correct for link once. No density substitution, E10 claim, transverse covariance estimate or D06 closure.
+
+Root replay Python 11363 counted exact controls; strict Lean4.36 -t0 -DwarningAsError=true six finite scalar helpers standard axioms only. Not project-pinned Lean or full proof formalization.

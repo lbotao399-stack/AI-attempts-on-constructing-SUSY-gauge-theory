@@ -1,0 +1,1 @@
+{ residual: 531441, singular: 151632, colour: 12649, total: 544090 }

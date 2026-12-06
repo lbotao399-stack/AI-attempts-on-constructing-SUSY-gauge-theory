@@ -1,0 +1,5 @@
+'staple_energy_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'weak_staple_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'centered_force_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'shrinking_staple_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'centered_force_split' depends on axioms: [propext, Classical.choice, Quot.sound]

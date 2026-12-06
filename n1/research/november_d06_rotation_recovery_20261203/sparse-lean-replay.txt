@@ -1,0 +1,5 @@
+'ScalarSparseElimination.matching_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarSparseElimination.relative_normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarSparseElimination.normalized_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarSparseElimination.covariance_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarSparseElimination.product_replace' depends on axioms: [propext, Classical.choice, Quot.sound]

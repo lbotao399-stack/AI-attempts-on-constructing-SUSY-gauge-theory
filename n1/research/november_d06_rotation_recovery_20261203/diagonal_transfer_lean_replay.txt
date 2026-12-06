@@ -1,0 +1,6 @@
+'diagonal_denominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'complex_pole_real_imag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'diagonal_phase_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'pole_trace' depends on axioms: [propext, Quot.sound]
+'centered_covariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'gauge_averaging_error' depends on axioms: [propext, Classical.choice, Quot.sound]

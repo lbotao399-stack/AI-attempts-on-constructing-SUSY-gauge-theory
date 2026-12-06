@@ -1,0 +1,6 @@
+'static_pair_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sixth_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sixth_difference_endpoint' depends on axioms: [propext]
+'clock_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'midpoint_subtraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'early_window_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,1 @@
+PASS labels=192 starWords=10800 returnCompositions=4844 strictRates=3

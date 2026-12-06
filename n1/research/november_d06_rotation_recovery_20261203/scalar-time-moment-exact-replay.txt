@@ -1,0 +1,1 @@
+PASS 80 2760 1420 2400 midpoint/clock/short window/divided-difference checks

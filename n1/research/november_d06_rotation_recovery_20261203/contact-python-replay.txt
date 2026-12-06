@@ -1,0 +1,2 @@
+flat marked Pf derivatives 648 one-AP anisotropy controls 3
+ordinary/parity closure 54 Taylor degree controls 15 moved-seam inverse identities 9

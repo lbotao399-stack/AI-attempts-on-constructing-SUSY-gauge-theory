@@ -1,0 +1,2 @@
+PASS B4=384 Smith=4 lattice=6655 tensor=3 quotient=3240 paths=351 coarse=91 swap=2701 moments=16 aliases=81
+PASS pins=110 signedSchur=64

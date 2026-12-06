@@ -1,0 +1,8 @@
+'ImprovedConnectedActionSource.shift_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ImprovedConnectedActionSource.centered_tower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ImprovedConnectedActionSource.gaussian_quadratic_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ImprovedConnectedActionSource.covariance_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ImprovedConnectedActionSource.active_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ImprovedConnectedActionSource.normalized_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ImprovedConnectedActionSource.moment_restore_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ImprovedConnectedActionSource.moment_variance_difference' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'CleanHessian.commutator_axis_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CleanHessian.loop_poincare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CleanHessian.wilson_opposite_amplitude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CleanHessian.covariant_gap_combine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CleanHessian.negative_rayleigh' depends on axioms: [propext, Classical.choice, Quot.sound]

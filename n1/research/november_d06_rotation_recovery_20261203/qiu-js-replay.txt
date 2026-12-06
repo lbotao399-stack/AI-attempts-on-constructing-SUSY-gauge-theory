@@ -1,0 +1,1 @@
+PASS periodicGreen=990 diagonalMinors=805 GreenIdentity=200 residues=153 secondDifference=189

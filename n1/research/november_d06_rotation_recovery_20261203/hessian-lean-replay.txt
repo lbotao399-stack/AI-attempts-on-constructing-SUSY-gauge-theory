@@ -1,0 +1,7 @@
+'CollarHessian.wilson_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollarHessian.marked_mass_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollarHessian.marked_mass_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollarHessian.symmetric_pair_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollarHessian.gauge_quotient_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollarHessian.adjoint_charge_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollarHessian.haar_scaled_second' depends on axioms: [propext, Classical.choice, Quot.sound]

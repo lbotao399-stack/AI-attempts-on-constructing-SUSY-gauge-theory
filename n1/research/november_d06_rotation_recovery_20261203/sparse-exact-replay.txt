@@ -1,0 +1,6 @@
+{
+  factor_marked_checks: 32768,
+  cancellations: 20482,
+  cross_pair_row_checks: 131072,
+  total: 163840
+}

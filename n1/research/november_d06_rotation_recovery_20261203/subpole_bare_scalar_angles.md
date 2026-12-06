@@ -1,0 +1,54 @@
+# Arbitrary angular tests of bounded bare scalar sources below the pole
+
+D06, Issue #300 / PR #303. Input f444955a09a074469102413dd786262c0eb5e346. Human operator Renko6626. Native ChatGPT Astra research (astra_measure), independent native AI review (counterexample), root integration. No Codex for this continuation.
+
+Use the original Wilson–Majorana regulator at fixed physical side P=Na, beta=4 log N/K with fixed K>0, and the compatible native cube tilings of the [strict-subpole theorem](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/548321c0d44bf166c895ad11d69bf25978425a54/n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_subpole_signed_chessboard.md), (1)–(5): -b/beta<=m<=0, fixed b below the pole coefficient. Use its original orientation and signed normalization; all 16 seams have the common good set, exceptional comass estimate and local positive lift. This is a different restricted domain from a generic Ward-tuned trajectory.
+
+For each fixed k let O_i=c_i M_x+b_i I with scalar site mass derivative convention M_x (the action insertion has opposite sign), homogeneous coefficients and every same-site contact from independently labelled derivatives. Set B0=prod_i (|c_i|+|b_i|). For every smooth compact joint test F in an embedded chart and every Q in SO(4), denoting the dimensionless bare, position-smeared joint moments by W_s(F)=a^{4k} sum F times the complete normalized k-mark kernel, we prove
+
+    W_T(F)=C_{N,delta}(c,b) integral F + O_{k,F}(B0 beta^{-1/16}),
+    |W_T(F^Q)-W_T(F)| <= C_{k,F} B0 beta^{-1/16}.                 (B1)
+
+Here delta=beta^{-1/16}; C_{N,delta}=prod_i(c_i s_{N,delta}+b_i), with s_{N,delta} the deterministic site trace of the regularized massless identity-link periodic Wilson operator (factor 1/2 in the Pfaffian derivative). Uniformity in a fixed rotation follows from compact support and derivatives controlled uniformly over Q. This is actual logarithmic running, not a free simultaneous high-stiffness limit, but the source normalization is **bare**, and the limit in this class is a constant joint kernel. In particular this does not control physical scalar marks c_i proportional to a^{-3}, does not demonstrate an interacting continuum theory, and earns no D06 milestone credit.
+
+## All-field lifted covariance estimates
+
+Use A_alarm=c1 P_mark/beta, R=I+lambda D, H=(I+lambda A_alarm)^-1 A_alarm, A=D+H, and the native positive lifted weight including det(I+lambda A_alarm)^(1/2). This is the whole marked-site diagonal scalar lift, not a nonlocal spectral projector. Thus A remains nearest-neighbor with uniformly bounded stencil, ||H||<=C/beta. The original lifted inverse has gap d>=c/beta by the [gapped seam comparison](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/548321c0d44bf166c895ad11d69bf25978425a54/n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_gapped_comparison_seams.md), (2),(3). To avoid confusing the symbols let
+
+    L=R^*(D R^-1+A_alarm)R=R^*D+R^*A_alarm R,
+    G=A^-1=L^-1 R^*(I+lambda A_alarm).
+
+Its range is two, and ReL>=W-b/beta and >=g/beta for some g>0 by the cited local lift proof (R^-1 uniformly bounded). A fixed convex combination, with fraction g/[2(g+b)] on the first inequality, gives ReL>=c(W+beta^-1). With K0=W+beta^-1, conjugate by exp(theta dist(.,z)/beta). The range-two row/column bound gives perturbation O(theta/beta), and for fixed sufficiently small theta retains Re>=c K0/2. The energy-sandwich inverse K0^(1/2) L_weighted^-1 K0^(1/2) has norm <=2/c (finite-dimensional accretive inverse). Each unit site vector u obeys ||K0^-1/2 u||²<=C(1+beta/N^4): the covariant W heat walk is dominated in site diagonal by the scalar periodic heat kernel C(1+t)^-2+C/N^4, including unitary spin signs. Integrate the heat kernel with exp(-t/beta). The finite local right factor R^*(I+lambda A_alarm), also after weighting, costs a constant by its bounded finite stencil. Consequently every actual lifted covariance block, on every gauge field, satisfies
+
+    ||G_yz|| <= C exp[-theta dist(y,z)/beta].                      (B2)
+
+The bound is uniform on the native logarithmic sequence; the all-field fieldwise lift is only an intermediate comparison, not a new physical measure.
+
+## Regularized inverse and deterministic local trace
+
+Let G_delta=(A^*A+delta²)^-1 A^*. For a right singular subspace with singular values <=s, Re A=W+m+H gives <W> <=s+b/beta. Min-max and the same heat bound imply N_A(s)<=C(1+V(s+b/beta)^2), V=N^4. Since s>=d>=c/beta this is <=C(1+V s²). The singular differences between G and G_delta are delta²/[s(s²+delta²)]. Dyadic bins below delta are bounded by C(2^j/(V delta)+2^-j delta) for s~delta/2^j and terminate at d; bins above delta by C(2^-3j/(V delta)+2^-j delta). Hence
+
+    V^-1 ||G-G_delta||_1 <= C(delta+beta/V).                       (B3)
+
+The sum of diagonal block trace norms is no larger than the full trace norm by block pinching. Thus (B3) bounds the average site scalar trace difference, without requiring a pointwise estimate for singular eigenfunctions.
+
+We use the all-periodic lift for comparison. Under original absolute AP probability the [full curvature law](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/548321c0d44bf166c895ad11d69bf25978425a54/n1/research/october_ym_majorana_20261124/wilson/signed_window/full_absolute_curvature_law.md) gives expected total plaquette energy <=C V/beta, and translation invariance bounds every plaquette by C/beta. The original absolute and normalized positive lift agree on the good set up to normalization O(exp(-c beta²)), and the latter's bad mass has that same bound. The pointwise lifted seam ratio compares the all-periodic lift to AP with superpolynomial error; the determinant prefactor is the same. Consequently each plaquette expectation for the fixed-tiling lifted P4 probability is O(1/beta), despite its possible lack of translation invariance.
+
+Around a site y take a cube of radius r << N, and gauge align its links by coordinate-ordered tree paths from a corner. For an internal edge, append one step and commute it past later-coordinate steps to obtain the adjacent tree path. Each swap uses a distinct elementary square inside the cube. The root-conjugated edge chord is bounded by the sum of all cube plaquette chords; the adjoint norm costs at most a constant. Therefore the expected sup departure of links in the cube from identity is <= C r^4/sqrt(beta). On P4 the spin seam is absent; a local seam in another real sector is removable by site signs on an embedded cube. Extend the gauge transformation arbitrarily outside; the site scalar trace is invariant. The aligned A differs locally from massless free D0 by at most the link departure + C/beta, since H is diagonal bounded.
+
+The Hermitian dilation J(A)=[[0,A],[A^*,0]] is range one. The lower-left block of (J(A)-i delta)^-1 equals G_delta. Weighted conjugation and the resolvent identity at imaginary i delta give operator resolvent norm <=delta^-1 and off-patch exponential decay exp(-c delta r) with prefactor 2/delta. Split the difference J(A)-J(D0) into the interior stencil and its outside complement, reading the latter only through the two bounded weighted resolvents. It follows at y that
+
+    E ||(G_delta(A)-G_delta(D0))_yy||
+        <= C delta^-2(r^4/sqrt(beta)+beta^-1+exp(-c delta r)).     (B4)
+
+Take delta=beta^-1/16, r=ceil(beta^(5/64)). Then delta^-2 r^4 beta^-1/2=O(beta^-1/16), delta r>=beta^1/64. Equations (B3),(B4) imply average over y of E|mu_y-s_{N,delta}|<=C beta^-1/16 for mu_y=1/2 tr G_yy. Both mu_y and s are uniformly bounded: (B2) covers mu, and the free Wilson spin trace has integrand W/(W²+sum sin²+delta²)<=1/2, since W=sum_i(1-cos p_i) and W²+sum sin²>=2W. Finite N zero momentum contributes zero. The deterministic s is independent of the site. No rate for quantum gauge marginal mixing was assumed.
+
+## Complete marked moments and physical test estimate
+
+For any fixed roster of distinct independent tags (including repeated sites), compare the normalized original all-periodic k-mark coefficient to the positive lift Gaussian coefficient. They agree pointwise at good fields except an overall vacuum ratio 1+O(exp(-c beta²)). On bad fields, the ORIGINAL undivided degree-2j mark for each affine expansion term is bounded by a constant times B0 beta^j M, using the native comass M from (1) and rank-twelve site projections. The integrated exceptional error is O_k(B0 beta^k exp(-c beta²)); on the lift the uniform block bound (B2) bounds each finite Wick expansion, including tied sites. Hence every kernel value is <= C_k B0 on the native sequence.
+
+If every pair of marks is at distance >=beta² in fine lattice units, all Wick terms joining distinct sites cost O_k(B0 exp(-c beta)) from (B2). The remaining product is prod_i(c_i mu_{y_i}+b_i). The original all-periodic kernel is translation invariant. Translate the common center through the torus and average before estimating the lift: this eliminates the fixed-tiling issue since each shifted slot runs through every lattice site. Telescope the bounded product using the average L1 estimate from (B3),(B4). Thus uniformly in every well-separated relative roster the original normalized kernel equals C_{N,delta}(c,b)+O_k(B0 beta^-1/16).
+
+For compact joint tests the near-pair fine separation <beta² has physical counting volume O((a(beta²+1))^4). For each pair fix all but one of its positions; the remaining position has O((beta²+1)^4) choices including finitely many lifted wrap representatives. Sum over the finite pairs and multiply the count by a^{4k}. The uniformly bounded original kernel controls every contact without dropping it from the polynomial. The constant kernel integrates F by smooth quadrature with error O_F(a^p) for any fixed p. The one-switch marked scalar trace estimate of [harmonic_seam_transfer.md](harmonic_seam_transfer.md), extended to any k in [multipoint_harmonic.md](multipoint_harmonic.md), applies in this strict-subpole domain because the all-seam partition comparison of (1)–(5) is superpolynomial. Its bound costs C_k B0, since x=1+m is bounded away from zero. Consequently original AP and P4 signed joint readings differ only superpolynomially; this proves (B1) by summing over the compact test.
+
+For the multipoint quartic residuals M_ijkl(h) of the preceding note, the same argument gives O_{k,h}(B0 beta^-1/16): the constant kernel has zero continuous integral against h T, since h is simultaneously SO(4)-invariant and the SO(4) projection of T is zero. No condition on general physical renormalized angular tests follows beyond the explicit coefficient price. All analytic estimates above were independently reviewed, not formally proved by the finite checks.

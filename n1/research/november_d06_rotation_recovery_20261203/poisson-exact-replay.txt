@@ -1,0 +1,8 @@
+{
+  labels: 192,
+  assigned: 192,
+  netPos: 96,
+  netNeg: 96,
+  margin: 289,
+  contact: 2401
+}

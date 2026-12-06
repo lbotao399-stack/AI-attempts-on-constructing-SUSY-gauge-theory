@@ -1,0 +1,1 @@
+PASS pairs=12 labels=2376 translatedEntries=8016 shared=192 Gaussian=81 compensation=3969

@@ -1,0 +1,8 @@
+'LiftedGaugeCovariance.reset_inverse' depends on axioms: [propext]
+'LiftedGaugeCovariance.schur_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LiftedGaugeCovariance.normalized_ratio_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LiftedGaugeCovariance.normalized_ratio_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LiftedGaugeCovariance.covariance_error_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LiftedGaugeCovariance.three_term_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LiftedGaugeCovariance.symmetric_near_taylor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LiftedGaugeCovariance.physical_near_scale' depends on axioms: [propext, Classical.choice, Quot.sound]

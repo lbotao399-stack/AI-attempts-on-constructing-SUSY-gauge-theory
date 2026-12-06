@@ -1,0 +1,6 @@
+# Independent native AI review
+Author astra_measure, distinct reviewer counterexample. PASS.
+
+Bochner gradient contraction SU2 round S³ Ric≥0 yields 2t|∇P_tg|²≤P_tg²−(P_tg)² by variance derivative; other product factors contract. Invariant X commute, split t/2 gives second ≤CS/t; n^-2 Bernstein bound n²S yields CS(1+log n), first CS. K_e exterior, s=|K|, v=K/s transforms as link; χ vanishes near zero; Vbar=χ V(reset) independent Ue left frame, divergence zero, not globally transverse but force transverse/test gauge invariant. R−Rsharp=Vbar·F+(1−χ)V·F, first remote SD null same signed law, latter s<τ. Arc≤C√(1−x), |∇E|=s√(1−x²), β product≤CS logn βs(1−x)≤CS logn βI; B good≤C and bad poly rare. Simultaneous half-coupling temporal source @5884e998 Eq3–4 arbitrary selected faces, six incident same axis; rotate actual allAP law, absolute/lift transfer pays exp(6β)ε superpoly. Weak tail ≤C exp(−β(6−τ)/2), τ=1/β yields Ce^-3β. Complete separated two-slot read includes staples and inverse polynomial. Reader count a² N⁸ gives polyβ a^(12/K−6); K<2 vanishes, K1 a⁶ polyβ, border not. No strong carrier covariance/tuned or D06 closure.
+
+Root replay Python 21244 counted exact controls, Lean4.36 strict -t0 -DwarningAsError=true five helper declarations standard axioms only. Not formalized analytic proof or human referee.

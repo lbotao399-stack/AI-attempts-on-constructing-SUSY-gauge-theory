@@ -1,0 +1,1 @@
+PASS recurrence=720 modeVariance=4500 fourLabel=5 kurtosis=25 retune=25

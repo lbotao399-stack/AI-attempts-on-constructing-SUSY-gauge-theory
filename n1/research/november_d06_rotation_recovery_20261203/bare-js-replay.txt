@@ -1,0 +1,9 @@
+{
+  regularizer: 432,
+  dilation: 810,
+  wilson: 625,
+  scale: 162,
+  tree: 3092,
+  wick: 300,
+  tail: 135
+} 5556

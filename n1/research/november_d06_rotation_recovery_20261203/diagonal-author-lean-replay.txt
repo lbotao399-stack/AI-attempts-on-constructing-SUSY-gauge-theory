@@ -1,0 +1,5 @@
+'DiagonalRP.open_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiagonalRP.product_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiagonalRP.open_exact_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiagonalRP.periodic_interval_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiagonalRP.zero_sum_periodic' depends on axioms: [propext]
