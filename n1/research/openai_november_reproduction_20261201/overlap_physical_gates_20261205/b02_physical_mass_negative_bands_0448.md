@@ -1,0 +1,27 @@
+# Positive-mass persistence of the native 2³ × 8 B02 counterexample
+
+This is an extension of [the massless finite-spacing example](b02_physical_negative_ambient_rp_0342.md), not a result along the isotropic running trajectory. Keep the original AP time, adjoint representation, donor mass parameter M=1, smooth positive-type collar, and full seam Haar. Use the physical overlap mass D_m=mI+(1−m)D.
+
+**Result.** There are β₀<∞ and, for each β≥β₀, a bounded continuous degree-zero gauge-invariant test supported in the positive half with strictly negative native normalized reflection square throughout m∈[0,.01]∪[.65,1). The test can be fixed for the two bands at each such β. At m=1 this test has zero reflection square; pure gauge reflection positivity is not contradicted. A positive curvature on [.05,.50] concerns this one microscopic two-pulse witness, not the sign of the full reflected form.
+
+## Exact sign test
+
+Write V=X(X†X)^−1/2, r=(1−m)/(1+m), so D_m=(1+m)(I+rV)/2. At the reference pulse a=b=0 each reduced AP Fourier block has diagonal V₀ and W=(I+rV₀)^−1. The original mixed log-Pfaffian derivative divided by r is
+  H(m)=2 Σ_blocks Tr(W V_ab − r W V_a W V_b).
+The independent 16-dimensional blocks, AP radical phases, Sylvester derivative formulas and full spin/color/Pfaffian multiplicity are exactly those of the massless note and are carried in the replay. The factor (1+m)/2 is independent of both pulse parameters. The formula includes the continuous divided limit at m=1; the actual derivative there is zero.
+
+Two independent outward-interval replays enclose strict signs on the three closed bands. The [included replay](check_b02_physical_mass_bands_0448.py) uses 45-digit mpmath intervals with exact rational subdivision in m and the identity
+  (1+r v)^−1=(1+r v̄)/[(1−r)²+2r(1+Re v)]   (|v|=1)
+for each diagonal polar entry. It checks signs using interval endpoints, not printed midpoint floats. The isolated signs at m=.020,.025,.55,.58 are respectively −,+,+,− for H. Thus this one curvature has at least two sign changes, with neither root locations nor uniqueness claimed. The endpoint H(1)≈−.03670605684114 is not a pure-gauge negative derivative.
+
+## Full seam Haar, uniformly through the massive endpoint
+
+At the unperturbed common boundary, a global SU(2) Weyl rotation simultaneously reverses both Cartan pulses. First derivatives of the orientation-normalized Pfaffian P_r at (0,0) vanish separately. Hence its divided raw mixed derivative there is P_r(0,0)H(m), uniformly strictly negative over both closed bands when the high band includes the divided limit. On the high band, (P_r−1)/r extends continuously through r=0: P_0=1, the fixed sign-gap and r≤.213 ensure a uniform smooth polar/Pfaffian expression on the compact support of the true seam integration. At the low band r stays away from zero, and near the central seams the massless P is strictly positive by the original AP gap at the witness.
+
+Use compactness to choose the same small pulse h>0 and smaller common irreducible boundary perturbation as in the massless proof, keeping the divided square difference
+  [P_r(h,h)+P_r(0,0)−P_r(h,0)−P_r(0,h)]/r
+strictly negative uniformly across both bands. At fixed shared boundary B the original two-seam Wilson/collar law is the same for all four pairings. Its large-β limit concentrates on the same central seam arrays, where these adjoint Pfaffians have identical values. The cold-limit convergence of the divided square difference is uniform: near central seams use joint uniform continuity in m and the seam variables, and off those neighborhoods the divided integrands are uniformly bounded. This proves a common finite β threshold for the exact seam kernel.
+
+For completeness, the compact support bumps can use common widths even as r→0. In half link coordinates choose the **same** normalized boundary density φ(B') for the two bumps; choose instead different normalized interior densities χ₀ and χ_h about their two pulse histories. All densities use product half Haar. On these small supports divide the half test coefficients by the positive half-local Wilson/collar factor, and then gauge-average the two tests over the independent half gauge transformations. Gauge averaging leaves the full kernel pairings unchanged: transformations of either half can be extended to the full links, with the integrated seam variables changed by a product-Haar preserving map. At r=0, after absorbing the half densities the seam kernel depends only on the boundary variables, not on interiors; the normalized interior integrals therefore make all four entries equal exactly. The smeared square difference divided by r can consequently be evaluated by replacing each P_r with (P_r−1)/r in the high band. By joint uniform continuity and integration over compact seam support, choosing sufficiently small common widths at this fixed β approximates the strictly negative divided fixed-boundary form uniformly over m. The admissible-weight product remains continuous at collar boundaries (it vanishes there), as in the massless proof. The difference of the two resulting half tests has strictly negative reflection square for r>0, namely for the displayed bands excluding pure gauge. Division by the positive native full partition does not change the sign; no seam selector or conditioning was used in the final form.
+
+The β threshold and the observable concern the fixed 2³ × 8 regulator; this does not establish a finite threshold uniform in spatial volume and does not alter the continuum reflection-defect assessment.
