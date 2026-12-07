@@ -1,5 +1,7 @@
 # Native N=12 endpoint: deterministic binary64 backward-error certificate
 
+> **Regulator-scope correction (Dec 7, 02:12 UTC):** the compact N=12 profile and all its unchanged copies pass only the looser Wilson-action cutoff checked in the diagnostic. They **do not** belong to the main physical gauge weight's support, which requires the fundamental operator norm `||1−U_p|| < 1/120`. All field-specific numerics and Green comparisons below are diagnostic for that loose profile, with no physical admissibility, score, or gate inference. General algebraic lemmas remain valid with their stated hypotheses. See [the scope correction](2026-12-07-0212-regulator-scope-correction.md).
+
 Use the same admitted AP seed and exact cubic orbit reductions. At Wilson mass M=1, the previous 00:42 full deterministic Float64 numerical inertia on three blocks was (10514,10510), (10224,10224), (20736,20736), with representation dimensions 2,2,4; these give numerical overlap index −4. All three counts agreed separately at Hamiltonian shifts \(-.7,0,+.7\), a numerical gap consistency test, not a validated gap.
 
 ## Backward-error argument

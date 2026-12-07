@@ -1,4 +1,6 @@
-# N=12 admitted rational seam: native AP stencil and running spectral-flow diagnostic
+# N=12 rational seam (loose cap): native AP stencil and running spectral-flow diagnostic
+
+> **Regulator-scope correction (Dec 7, 02:12 UTC):** the compact N=12 profile and all its unchanged copies pass only the looser Wilson-action cutoff checked in the diagnostic. They **do not** belong to the main physical gauge weight's support, which requires the fundamental operator norm `||1−U_p|| < 1/120`. All field-specific numerics and Green comparisons below are diagnostic for that loose profile, with no physical admissibility, score, or gate inference. General algebraic lemmas remain valid with their stated hypotheses. See [the scope correction](2026-12-07-0212-regulator-scope-correction.md).
 
 The candidate is exactly the non-Abelian smoothed rational seam previously checked to be in the Wilson plaquette collar. The input construction is rational; the computation below evaluates its orthogonal adjoint links in Float64. The sparse native stencil was assembled with dimension 248832, 6009024 nonzeros and `maxabs(H_W-H_W^*)=0`. AP signs occur only in time-seam hoppings. Memory and time were bounded using sparse ARPACK around the low-real Wilson branch.
 

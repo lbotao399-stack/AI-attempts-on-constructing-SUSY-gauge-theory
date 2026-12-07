@@ -1,4 +1,6 @@
-# Direct numerical sign trace at canonical M=1, exact admitted N=12 chart
+# Direct numerical sign trace at canonical M=1, N=12 chart (loose cap)
+
+> **Regulator-scope correction (Dec 7, 02:12 UTC):** the compact N=12 profile and all its unchanged copies pass only the looser Wilson-action cutoff checked in the diagnostic. They **do not** belong to the main physical gauge weight's support, which requires the fundamental operator norm `||1−U_p|| < 1/120`. All field-specific numerics and Green comparisons below are diagnostic for that loose profile, with no physical admissibility, score, or gate inference. General algebraic lemmas remain valid with their stated hypotheses. See [the scope correction](2026-12-07-0212-regulator-scope-correction.md).
 
 Use the same 22:42 native AP sparse Wilson stencil and exact rational gauge-link profile, evaluated in Float64. The candidate canonical signed index is (-operatorname{Tr}operatorname{sign}(H)/2). We attempt an independent direct endpoint trace estimate; no extrapolation of the 23:12 observed spectral brackets.
 

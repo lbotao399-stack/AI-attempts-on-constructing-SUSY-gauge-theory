@@ -1,4 +1,6 @@
-# Native admitted N=12 seam: second QR-signed bracket
+# Native N=12 seam (loose cap): second QR-signed bracket
+
+> **Regulator-scope correction (Dec 7, 02:12 UTC):** the compact N=12 profile and all its unchanged copies pass only the looser Wilson-action cutoff checked in the diagnostic. They **do not** belong to the main physical gauge weight's support, which requires the fundamental operator norm `||1−U_p|| < 1/120`. All field-specific numerics and Green comparisons below are diagnostic for that loose profile, with no physical admissibility, score, or gate inference. General algebraic lemmas remain valid with their stated hypotheses. See [the scope correction](2026-12-07-0212-regulator-scope-correction.md).
 
 This finalizes the in-progress second endpoint in the paired numerical crossing note. The underlying gauge profile, collar, AP Wilson operator and QR method are unchanged.
 

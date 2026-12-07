@@ -1,5 +1,7 @@
 # Exact binary-octahedral reduction for the canonical native Wilson sign index
 
+> **Regulator-scope correction (Dec 7, 02:12 UTC):** the compact N=12 profile and all its unchanged copies pass only the looser Wilson-action cutoff checked in the diagnostic. They **do not** belong to the main physical gauge weight's support, which requires the fundamental operator norm `||1−U_p|| < 1/120`. All field-specific numerics and Green comparisons below are diagnostic for that loose profile, with no physical admissibility, score, or gate inference. General algebraic lemmas remain valid with their stated hypotheses. See [the scope correction](2026-12-07-0212-regulator-scope-correction.md).
+
 This reduction is for the **same** admitted smoothed N=12 rational seam and canonical AP H_W(1) as the 22:42, 23:12, and 23:42 numerical rounds. It is not a new profile, a stochastic trace, or a certified index. It gives three substantially smaller exact sparse Hermitian inertia targets and certifies exact bases for the compression.
 
 ## Symmetry and dimensions

@@ -1,4 +1,6 @@
-# RG: rational smoothed clutching seed passes the finite physical plaquette collar
+# RG: rational smoothed clutching seed passes a loose action-cap diagnostic
+
+> **Regulator-scope correction (Dec 7, 02:12 UTC):** the compact N=12 profile and all its unchanged copies pass only the looser Wilson-action cutoff checked in the diagnostic. They **do not** belong to the main physical gauge weight's support, which requires the fundamental operator norm `||1−U_p|| < 1/120`. All field-specific numerics and Green comparisons below are diagnostic for that loose profile, with no physical admissibility, score, or gate inference. General algebraic lemmas remain valid with their stated hypotheses. See [the scope correction](2026-12-07-0212-regulator-scope-correction.md).
 
 This is an **exact admission certificate, not an index or nullity certificate**. Unlike the preceding one-time-slice profile, smooth the links on the spatial slices while retaining the same temporal seam, so the seam plaquettes are exactly flat. Work on the isotropic periodic gauge torus \(N=12\) with the candidate fermion boundary condition antiperiodic in time. This is a small pilot, not the canonical mass-tuning regime \(N\ge36\). Coordinates \(x_i\in\{-6,\ldots,5\}\); \(R=5\) and \(k=1\). If \(s=|x|^2<R^2\), set \(u=R^2-s,\ c=R^2s\) and
 \[

@@ -1,5 +1,7 @@
 # Larger geometry: support-weighted free Green comparison and rectangular padded inertia certificate
 
+> **Regulator-scope correction (Dec 7, 02:12 UTC):** the compact N=12 profile and all its unchanged copies pass only the looser Wilson-action cutoff checked in the diagnostic. They **do not** belong to the main physical gauge weight's support, which requires the fundamental operator norm `||1−U_p|| < 1/120`. All field-specific numerics and Green comparisons below are diagnostic for that loose profile, with no physical admissibility, score, or gate inference. General algebraic lemmas remain valid with their stated hypotheses. See [the scope correction](2026-12-07-0212-regulator-scope-correction.md).
+
 Use the identical compact rational gauge perturbation certified on the admitted N12 seed. After AP seam relocation, its ordinary changed temporal link is 11→12 and the free AP sign is placed at the untouched temporal wrap; spatial perturbations are on time 1…11. The support includes time end points 1 and 12: an N12 time image can thus be at distance 1.
 
 ## Support-weighted resolvent computation

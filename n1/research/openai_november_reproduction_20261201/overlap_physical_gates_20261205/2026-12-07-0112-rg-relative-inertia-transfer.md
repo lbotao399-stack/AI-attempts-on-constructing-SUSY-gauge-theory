@@ -1,5 +1,7 @@
 # Exact relative-inertia transfer test for an unchanged compact Wilson defect
 
+> **Regulator-scope correction (Dec 7, 02:12 UTC):** the compact N=12 profile and all its unchanged copies pass only the looser Wilson-action cutoff checked in the diagnostic. They **do not** belong to the main physical gauge weight's support, which requires the fundamental operator norm `||1−U_p|| < 1/120`. All field-specific numerics and Green comparisons below are diagnostic for that loose profile, with no physical admissibility, score, or gate inference. General algebraic lemmas remain valid with their stated hypotheses. See [the scope correction](2026-12-07-0212-regulator-scope-correction.md).
+
 Fix the canonical free Wilson mass \(M=1\) and original AP spin structure. Suppose a common finite collection of changed bonds, with gauge values and AP signs in the reference frame held identical, gives \(H_i=H_{0,i}+W_i B W_i^\dagger\) at two lattice sizes. Use an isometry on the nonzero range of the exact common defect matrix to take \(B=B^\dagger\) invertible, after discarding its zero range. A support embedding must be checked before applying this test; an AP sign or periodic identification at the defect cannot be changed silently. If \(G_i=W_i^\dagger H_{0,i}^{-1}W_i\) and \(H_1\) is invertible with gap \(g\), then
 \[
  (B^{-1}+G_1)^{-1}= B-B W_1^\dagger H_1^{-1}W_1 B,\qquad

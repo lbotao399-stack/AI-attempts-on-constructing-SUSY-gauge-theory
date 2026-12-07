@@ -1,4 +1,6 @@
-# Native admitted N=12 seam: paired numerical Wilson-flow brackets
+# Native N=12 seam (loose cap): paired numerical Wilson-flow brackets
+
+> **Regulator-scope correction (Dec 7, 02:12 UTC):** the compact N=12 profile and all its unchanged copies pass only the looser Wilson-action cutoff checked in the diagnostic. They **do not** belong to the main physical gauge weight's support, which requires the fundamental operator norm `||1−U_p|| < 1/120`. All field-specific numerics and Green comparisons below are diagnostic for that loose profile, with no physical admissibility, score, or gate inference. General algebraic lemmas remain valid with their stated hypotheses. See [the scope correction](2026-12-07-0212-regulator-scope-correction.md).
 
 Use the identical rational-profile adjoint AP Wilson operator constructed at 22:42 (248832 × 248832, 6009024 nonzero entries in Float64). No new gauge profile or collar. Compute low squared eigenvectors of H_W(M)^2, QR them to correct complex-ARPACK orthogonality in degenerate subspaces, then diagonalize projected H_W(M) to restore the sign. Track Kramers pairs across adjacent endpoints by overlaps. H'(M)=-γ5, so negative chirality gives upward spectral flow. The total overlap index is −Tr sign(H_W(1))/2 and the starting index at negative M is zero; two upward Kramers crossings would contribute −4 locally. Proving total index needs exhaustive coverage and verified complement gap; no claim of exact overlap zero-mode count.
 
