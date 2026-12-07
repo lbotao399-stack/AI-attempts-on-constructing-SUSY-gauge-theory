@@ -2,6 +2,8 @@
 
 Use the same positive, gapped, fixed-width terminal Pf law, actual AP overlap, Wilson factor, and literal smooth f*f collar as the pair comparison. This controls all inverse-margin powers on a genuine large-probability clean-shell event without a bulk partition lower. Outside that event the annealed first inverse-margin bound below is volume-free, not all powers. Scope of 12:12 conditional geometry is unchanged. No score.
 
+Here ρ=4 arcsin(1/480) is the true angular support of f*f, with generating radius r_f=ρ/2 and c*=4/(115200 sin r_f) for its exact small-slack asymptotic. The looser hard Wilson chord cap 1/120 is not used to define the collar margin.
+
 ## A local partition lower, uniform in the frozen far exterior
 
 Take a fixed finite cubical four-dimensional box B large enough that the two chosen adjacent links and every touched plaquette lie strictly inside it. Freeze all links except the ones with a strictly interior endpoint and both endpoints in B. Any plaquette using a free link stays in B, and its other fixed links are tangent links on the boundary cubical complex. The boundary complex is a connected simply connected cubical S³. In its finite spanning tree frame the transporter on any boundary edge is the holonomy of its tree loop. Fill each finitely many such loops by a fixed disk (a word of tangential plaquettes with conjugations), so if all tangential boundary plaquette chords are at most d0, every boundary edge transporter differs from I by at most C_B d0 in that frame, using unitary telescoping. Extend site frames arbitrarily to the interior. This is an exact gauge-coordinate change preserving Haar. No assertion of a flat external gauge.
