@@ -1,0 +1,43 @@
+# Four distinct exact clocks in the chiral source on the original rough patch law
+
+Work on \(N=32\cdot3^j\) at the native \(\beta=3\log N/\pi^2\), with the actual thermal AP fermions, Wilson factor, smooth positive-type collar and oriented massless Pfaffian. This continues the exact clock comparison on the [main Gaussian-loop charge-four patch union](../../overlap_adjoint_20261205/gaussian_local_charge_four_vacuum.md). It separates **all four fermion endpoints in time**, rather than putting two fermions at each of two times. The sources used here are specifically described gauge-invariant bilocal Weyl bilinears with transported color; they are not the existing odd X3 source, local point fields, or an ambient sign theorem.
+
+## Literal four-clock source
+
+Choose a fixed positive small ternary fraction \(\epsilon=1/(32\cdot3^k)<1/12\). The four distinct clocks are
+\[
+ t_0=0,\quad s_0=\epsilon N,\qquad
+ t_1=N/3,\quad s_1=N/3+\epsilon N .
+\]
+Each is an actual integer fine time and a multiple of the growing microscopic ternary period \(L\) at sufficiently large cutoff. Choose fixed smooth nonnegative spatial masks \(f,g\), each positive on an open set. Route the real adjoint parallel transporter from \((x,s_i)\) to \((x,t_i)\) by (i) a horizontal path within its \(L\)-cell from \(x\) to the spatial \(L\)-grid root at time \(s_i\), (ii) the straight temporal path along the \(L\)-grid skeleton between the clocks, and (iii) the reversed horizontal routing from the root to \(x\) at time \(t_i\). The horizontal segments together have at most \(6L\) fine steps. Use the oriented time line on the actual AP bundle; these short directed paths can be kept between the stated clocks. Let \(R_i\) be this unitary transport from the complete \(s_i\) slice to the complete \(t_i\) slice, zero on the other fine rows. It preserves chirality and commutes with the paired antiunitary structure there. Define fine Hermitian chiral matrices on the selected Weyl rows, extended by zero on the other chirality, by
+\[
+ F=\tfrac N2\left(f R_0+R_0^* f\right),\qquad
+ G=\tfrac N2\left(g R_1+R_1^* g\right).
+\]
+The scalar weights commute with the transported coordinate since the endpoints share \(x\). In a paired basis, each matrix is self-adjoint over the quaternions; equivalently its product by the Majorana charge form is skew in the original complex rows. This uses real adjoint transport, and the symmetric sum of a block and its adjoint. The resulting bilinear has exactly one fermion at each of its two indicated time slices, also when reversing the written ordering. No term places both at one clock. Their products have no shared endpoints. The normalization \(N\) is the same surface scale as for a local slice bilinear; the half averages the two adjoint blocks.
+
+For the true fine half-overlap \(D\) and charge matrix \(C\), read \(I_{F,G}=[ab]\operatorname{Pf}(C(D+aF+bG))/p_C\), where \(p_C\) is the fixed unit orientation normalization (equivalently use the repository's oriented Pfaffian convention throughout). On an invertible field, \(P_\chi D^{-1}P_\chi=P_\chi\), so the ordinary contact terms in the mixed derivative are proportional to \((\operatorname{Tr}F)(\operatorname{Tr}G)\) and \(\operatorname{Tr}(FG)\). Both vanish identically: the individual matrices are off-diagonal in time and the two clock pairs have disjoint time supports. Invertible fields thus give exactly zero without an engineered exterior subtraction. On any singular field the four inserted generators must occupy the whole null space at degree two in the bilinear strengths. Untwisted index divisibility by four and quaternionic chirality imply that there is no nullity-two stratum. Nullity larger than four gives zero, and an opposite-chirality null direction anywhere also gives zero. On the remaining actual pure four-mode stratum, if \(E\) is its paired isometry, \(H_F=E^*FE\), \(H_G=E^*GE\), \(\tau=\operatorname{Tr}_{\mathbb C}/2\), exterior saturation yields exactly
+\[
+ I_{F,G}=p_{\rm red}\big[(\tau H_F)(\tau H_G)-\tau(H_FH_G)\big].
+ \tag{1}
+\]
+This is the same reduced oriented Pfaffian as the coefficient of the physical uniform mass squared. To check the expression for indefinite \(F,G\), restrict to the four-mode kernel: the exterior polynomial is the polarization of the quaternionic \(2\times2\) determinant, which is a polynomial on all Hermitian matrices. Its formula proven first for positive matrices therefore extends; no positive branch square root for an indefinite matrix is assumed.
+
+## Uniform positive compression in the actual rough union
+
+On the fixed smooth continuum charge-one seed, temporal parallel transport over \(\epsilon\) and evaluation at the nearby time converge to the identity and evaluation at the first clock, respectively, as \(\epsilon\to0\). The whole four-dimensional continuum kernel of the chosen chirality has smooth bounded spatial profiles. On its compact unit sphere the two local trace forms at times \(0\) and \(1/3\) are strictly positive by open-slice injectivity of a smooth Dirac zero mode: zero trace on an open part permits extension by zero across the hypersurface, and elliptic regularity and weak unique continuation imply the entire zero mode vanishes. Thus a single sufficiently small fixed ternary \(\epsilon\) gives strictly positive lower bounds for **both** symmetrized continuum bilocal trace forms. Comparing smooth routed lattice transports with straight vertical continuum transports costs \(O(L/N)\) (uniform in spatial site, in a finite smooth bundle atlas): the two horizontal segments have physical length \(O(L/N)\) and the displaced vertical line is at distance \(O(L/N)\). The smooth spectral/trace compactness on the four-mode lattice kernel transfers the strict bounds to the exact lattice sample times, using the two-clock rough-patch argument. No derivative of the rapidly oscillating site corrector is needed.
+
+For the original rough center fields the fast microscopic link factors are literally identity on the temporal \(L\)-grid skeleton, including the reflected cuts, by the construction of the main Gaussian-loop patch. The horizontal routing costs at most \(C LhA=o(1)\) in the adjoint transporter, by unitary telescoping, with \(h=\beta^{-1/2}\) and \(A\) the main cell amplitude bound. The independent thickening changes any link by at most \(c_*/N\); over the full route its cumulative error is \(C c_*(\epsilon+L/N)\). Thus on the whole rough union every actual routed row transporter is uniformly close to the corresponding smooth straight transporter, in a common smooth site frame. The uniform multiplicative comparison does not presume that a direct vertical fine path at arbitrary \(x\) would have the same property.
+
+Finally, for any unit rough lattice zero mode \(u\), write \(v=B_N^{-1}u\) using the center's pointwise near-identity corrector. As in the exact-clock patch proof, \(w=(1-P_{\mathrm{sm}})v\) obeys \(\|w\|+N\|\nabla_4 w\|\le C(o(1)+c_*)\). On each exact time slice its surface-weighted norm is no greater than this right side, by scalar norm telescoping with unitary AP temporal transport. Passing back from \(v\) to \(u\) uses only the pointwise corrector error. Cauchy–Schwarz on the two normalized slice rows, the uniform upper trace bounds and the uniform path comparison therefore perturb each compressed bilocal quadratic form by at most \(C(o(1)+c_*)\) on unit vectors. Choosing the same small thickening parameter on the whole union and both neutral sewing partners proves \(c I\le H_F,H_G\le C I\) at every admitted patched history for large \(N\).
+
+By (1) the original coefficient then satisfies \(I_{F,G}\asymp p_{\rm red}\) throughout this rough union. From the main native sewing result with \(x_b=2/(b+1)\), and the terminal detection bounded above and below on the same set,
+\[
+ c\sqrt{Z_1Z_2}\ \le\
+ x_b^2\int_{\mathcal C_N} I_{F,G}\,d\mu_\beta
+ \ \le\ C\sqrt{Z_1Z_2}.
+\]
+These are fixed physical, individually separated times, with all four sources inserted as original fermion rows and no positive test mass. This is a comparison on the specified rich but weighted-small patch union. On other histories the bilocal compressed matrices need not be positive, so the complement can cancel its signed contribution. The previous prescribed-collar entropy estimate still applies. A proof of a nonzero full vacuum-normalized four-clock value and canonical odd X3 or Ward closure remains open.
+
+
+The independent charge audit verified the paired skew source and exact mixed contact cancellation, including the distinction between full positive quartet compression and merely positive scalar trace.
