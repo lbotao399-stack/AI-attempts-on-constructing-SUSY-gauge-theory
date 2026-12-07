@@ -1,0 +1,18 @@
+# Exact native zero in a sign-changing longitudinal coherent channel
+
+The sign-changing longitudinal blocks set aside by the coherent signed-resolvent criterion need not be invertible. There is an exact admitted alternating-layer configuration with an actual overlap high-block zero at a raw nonzero spatial momentum. This is a massless Pfaffian-null witness, not a negative physical reflection square.
+
+Use even \(T\). Take spatially constant Cartan fundamental links in direction 1 with charged adjoint phase \(t\) on alternating temporal layers, and phase zero on the other layers; all other spatial links are identity. Choose fixed sufficiently small nonzero \(t\), so all affected temporal plaquettes lie in the actual strict fundamental smooth collar. Spatial plaquettes are identity. Keep the physical AP spin sign, with the trace-zero common Cartan temporal fundamental holonomy making the charged adjoint holonomy \(-1\). In the charged, transport-gauged block the effective temporal Fourier momenta are therefore periodic, without changing the regulator boundary condition.
+
+Take \(k_1=-t/2,\ k_2=k_3=0\) in this charged line. Choose \(t\) commensurate so this is an allowed raw momentum, for instance \(t=4\pi/(32\cdot3^J)\) at \(N=32\cdot3^j,\ j\ge J\), with sufficiently large fixed \(J\). The scalar spatial Wilson term is \(r=1-\cos(t/2)\) on both kinds of time layer; the spatial kinetic sine alternates \(\pm s\) with \(s=\sin(t/2)\). Fold the periodic momenta \(0,\pi\) in a two-component orbital block and let \(\tau_1,\tau_3\) be the orbital Pauli matrices with \(\tau_3=+1\) on the constant mode. In the actual normalized Wilson convention,
+\[
+ H=A+B,\qquad A=-\gamma_5\tau_3,\qquad
+ B=r\gamma_5+sJ\tau_1,\qquad J=i\gamma_5\gamma_1.
+\]
+One can flip the sign of \(s\) by exchanging which layers are active. One has \(A^2=I\), \([A,B]=0\) (the two anticommutations in the \(J\tau_1\) term cancel), and \(\|B\|=(r^2+s^2)^{1/2}=2|\sin(t/4)|<1\). Thus \(\operatorname{sgn}H=A\) exactly and
+\[
+ D=\tfrac12(I+\gamma_5\operatorname{sgn} H)=\tfrac12(I-\tau_3).
+\]
+The constant temporal member is an actual zero with all four spin components. The opposite charged line has the corresponding conjugate raw momentum. As \(N\to\infty\) through the stated cutoffs the raw spatial index grows linearly in \(N\). A raw low-momentum deletion that keeps this entire temporal/spin block in the complement cannot invert its high compression.
+
+At small detuning there is a controlled small singular scale in the same invariant orbital block. Keep the same raw spatial momentum and alternating layers; the folded temporal pair is \(p,p+\pi\), \(p=\eta/T\), for the actual charged AP detuning \(\eta\). Its Hermitian kernel differs by \(O(|p|)\) from the exact zero witness, with both endpoints uniformly Wilson-gapped. The polar sign resolvent bounds \(\|D(p)-D(0)\|\le C|p|\), in particular four actual singular values are \(\le C|p|\). In this finite spin-orbital block the sign is uniformly analytic near \(p=0,t=0\). At \(t=0\) the soft Schur derivative in \(p\) is \(i\gamma_4/2\) up to the shift convention, since the free orbital \(p+\pi\) block is invertible and there is no orbital mixing. At \(p=0\) it remains \(i\gamma_4/2+O(|t|)\), by bounded mixed derivatives and the hard inverse. Taylor and the two-sided block factorization then also give a lower bound \(c|p|\) for sufficiently small \(|p|\) and sufficiently small fixed \(|t|\). No claim is made that all blocks in the full spectrum have this gap, that the corresponding Pfaffian-weighted neighborhoods have appreciable probability, or that the physical RP gate is false. 
