@@ -35,3 +35,26 @@ Here Θ incorporates complex conjugation, and the LHS is real by reflection inva
 
 ## Companion: finite-volume normalized seam rate
 For identical irreducible boundary B in the two-history physical counterexample, write V_x=s_x I+i v_x·σ. The exact Wilson seam deficit E_B=½ Σ_edges[(s_x−s_y)²+|v_x−Ad(B_xy)v_y|²], so E_B≥(λ_B/2)Σ|v_x|² where λ_B>0 is the adjoint covariant graph Laplacian's first eigenvalue. At fixed volume the ±I minima are nondegenerate, center changes do not affect the Pf, and Laplace comparison gives E_βΣ|v_x|²≤C_B/β with exp-small complement. With central trace collar, common v→−v on each cut leaves the exact seam law invariant and cancels linear Pf terms in local chart coordinates, so each normalized seam Pf entry differs from its identity-seam value by O_B(1/β), rather than just o(1). The constants include the inverse covariant Hessian and four entrywise Pf Hessians. This can quantify the finite-volume negative minor but does not bound its original normalized magnitude along β_N.
+
+
+## 4. Sharp O(1/β) local deficit at the prescribed running coupling
+
+An exact maximal-tree gauge fixing makes the entropy exponent in section 2 nearly cancel. A rooted spanning tree uses all nonwrapping direction-1 links, and joins their bases at x₁=0 by any spanning tree of that 3D sublattice. Gauge-transform its V−1 links to identity; by sequential leaf or root gauge changes and Haar invariance the remaining M=L−(V−1)=3V+1 non-tree links have independent Haar measures in the integral of any gauge-invariant weight. Original smooth collar and full Pf are gauge invariant, so the section 1 radial lower argument now runs only over these M link variables, all tree links already identity. Perturbation and free inverse square-root constants remain unchanged, yielding
+Z_β≥exp(−CV) β^(−3M/2).
+
+For upper bound on Z_β/2, retain only the K=3(N₁−1)V/N₁ plaquettes in the 1j planes, j=2,3,4, with x₁=0,...,N₁−2. They have literal holonomy U_j(x+e₁)U_j(x)⁻¹ after tree gauge (up to conjugation or inverse, irrelevant to Wilson deficit). U_j(x) at x₁=0 serve as chain bases; some already fixed by remaining tree, the others independent. For x₁≥1 all transverse links are non-tree. Sequential change from U_j(x+e₁) to the relative plaquette variable preserves Haar separately at every step; these K variables are thus independent Haar, even for wrapping transverse links. Drop the other nonnegative Wilson deficits only for this upper bound, and bound the native Pf by 1 and w by its sup. The SU(2) one-plaquette Wilson integral is ≤C β^−3/2 (class angle θ∈[0,π], Haar weight proportional to sin²θ and 1−cosθ≥2θ²/π²). Therefore
+Z_β/2≤exp(CV) β^(−3K/2).
+
+For the unchanged actual normalized measure, exponential Markov now gives
+Pr_β[Q_U/V≥s]≤min(1,exp[V(C+(9/(2N₁)+3/(2V)) log β−βs/2)]).
+Thus E_β Q_p ≤ E_β(Q_U/V) ≤ [C+O(log β/N₁)]/β; for isotropic N, β_N=4 log N, the bound is O(1/log N). Substituting this into section 3 improves the negative part bound to C (Σ_l L_l A_l)^2/log N. Contractible Lipschitz probe growth o(√log N) is admitted in this norm. No change to the restrictions in section 3. The loss at scale N₁ comes solely from axial base variables excluded in the upper comparison, not from the Pf.
+
+## 5. Quadratic flatness and a stronger bound for averaged smooth probes
+
+Let F be C² and gauge invariant on a fixed finite contractible patch with a fixed filling of each non-tree link by plaquettes in the patch. After tree gauge fixing, first derivatives at the identity are linear functionals of each Lie algebra link direction. Each vanishes by invariance under simultaneous conjugation: the adjoint of SU(2) contains no invariant linear functional. Use shortest logarithms for the transformed non-tree links and the path scaling all these logarithms from 0 to 1. Its second derivative is bounded by a patch constant times the sum of squared logarithm norms. Each squared norm in turn is bounded by a constant times the sum of Q_p over the corresponding filling, using the group triangle inequality and Cauchy–Schwarz. Thus |F(U)−F(1)| ≤ C_F Σ_patch Q_p pointwise, with multiplicities absorbed in C_F.
+
+Average F over any set of at least cV distinct translations of this patch lying entirely within positive time, with equal weights. Each plaquette occurs in a bounded number of translated patches. The resulting F̄ differs from F(1) by at most C_F Q_U/V pointwise. Integrating the axial-tree Gibbs tail in §4 with the second-moment weight gives E (Q_U/V)² ≤ C/β² at the original β_N. Consequently the original normalized reflection form has the lower bound
+
+E[(ΘF̄) F̄] ≥ |E F̄|² − C_F/β².
+
+This is an absolute bound for averages of fixed-lattice-scale gauge probes. It does not control the test after multiplying by a growing field-renormalization or inverse-standard-deviation factor, nor does it cover positive-time fermion insertions.
