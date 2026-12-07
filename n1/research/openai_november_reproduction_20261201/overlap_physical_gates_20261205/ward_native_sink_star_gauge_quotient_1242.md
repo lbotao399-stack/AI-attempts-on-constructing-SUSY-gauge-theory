@@ -1,0 +1,15 @@
+# Exact sink-star gauge quotient in the physical overlap Ward mean
+
+Consider one complete spatial sink slice \(S\), with the truly star-free exterior \(z\) obtained by freezing no link incident to \(S\). Orient each temporal link towards increasing time and write \(a_x\) for the incoming link to \(x\in S\). For each \(x\in S\) apply the site gauge transformation \(g_x=a_x\) in the convention \(U_{xy}\mapsto g_xU_{xy}g_y^{-1}\); take \(g=I\) outside \(S\). This sets the incoming links to \(I\), transports the outgoing links to \(a_x U_{x,x+\hat0}\), and makes the slice links \(a_xU_{xy}a_y^{-1}\). The exterior is unchanged. The transformation uses action on the links and need not move the AP seam.
+
+Let \(v\) denote all transformed non-incoming star links. For every fixed \(a\) their transformation preserves product Haar by left/right invariance. Thus \((a,v)\) are exact product Haar coordinates, with no Faddeev-Popov density, almost-everywhere exception, or terminal mass approximation. The same statement applies simultaneously to two nonadjacent sink slices provided the exterior fixes no link touching either slice: use the two disjoint sets of incoming gauge legs and the product site transform.
+
+The free site-gauge action conjugates the actual adjoint Wilson kernel and its spectral sign, and hence the full \(D_m\), where \(mI+(1-m)D\) is kept throughout. The AP sign on seam hopping remains a commuting scalar in the adjoint link operator. On the Majorana matrix the transformation is a congruence with determinant-one site rotations, so it does not change the oriented Pfaffian. Wilson action and the plaquette collar are invariant. Each gauge-invariant scalar obtained **after the complete original gauge-covariant source/contact contraction** is invariant as well. This applies to each signed reader numerator; removing source terms or uncontracted gauge components before taking the quotient would not be justified. Consequently the original raw integrals are exactly the integrals on \(v\) with \(a=I\). This removes \(N^3\) SU(2) integrations for each fully star-free slice, with no change to the conditional normalizer or to the sign convention.
+
+More generally, if a bounded insertion \(k(a,v,z)\) is included, then every such invariant scalar sees only
+\[
+  \bar k(v,z)=\int k(a,v,z)\,da .
+\]
+In particular a cutoff on \(a\) only, possibly chosen using \(z\), is equivalent in all complete scalar Ward integrals to multiplying by its exterior-only Haar probability. Where the original smooth cutoff Ward identity is valid, its extra integrated cutoff flux therefore vanishes, by subtracting the Ward identity with the exterior-only multiplier. This is an integrated statement; the pointwise variation of the cutoff may be nonzero. A restriction on gauge-invariant plaquette or physical source data generally depends on \(v\) and is not removed.
+
+The quotient reduces the dimension of a true signed star integration. It does not establish a sign for either reader, replace the physical spin-color contraction, or close B08.5.
