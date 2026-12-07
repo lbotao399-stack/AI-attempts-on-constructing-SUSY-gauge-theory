@@ -44,6 +44,18 @@ Take the same fixed smooth seed, clipped Pfaffian and relative vacuum pressure c
 - At the same seed, replace volume-mask injectivity by the literal-slice trace proof above, preserving a lower factor independent of N relative to \(p_{\rm red}\).
 - The holomorphic exterior expansion is still bounded by at most \(C N^8\) total absolute mask weight on the original zero/two/four deleted Pfaffian minors. Indeed there are \(N^3\) sites per slice and each product of mask strengths is at most \(N^2\|f\|_\infty\|g\|_\infty\), with fixed spin/color and contact factor count. Thus, after dividing by the seed lower value, the same original minor compression bound and \(C\log V+CVd\) log-modulus estimate hold. Nonnegativity on the real ray is still exactly the mixed-trace identity. The same radial Blaschke–Harnack estimate, true collar/log boxes and gauge Jacobian from the main proof apply without changing their domains or costs.
 
-This is the same subextensive *bulk log-pressure* estimate, not a uniform finite prefactor or continuum normalization. Do not apply this particular pressure result to the separate \(\beta=4\log N\) trajectory without verifying the referenced relative pressure inputs there; finite-N positivity above does not need those inputs.
+This is the same subextensive *bulk log-pressure* estimate, not a uniform finite prefactor or continuum normalization. The next paragraph independently checks the pressure inputs for the other logarithmic coefficients on this same sequence; finite-N positivity itself does not require these inputs.
 
 An independent audit verified the exact-time trace interpolation with the AP frame, hypersurface extension/unique continuation, the (a^{-1}) slice normalization, and the retained (O(N^8)) holomorphic absolute envelope on precisely the already calibrated pressure sequence.
+
+## Verified logarithmic-coupling extension and whole-slice shape
+
+On the same \(N=32\cdot3^j\), the pressure statement also holds at \(\beta=4\log N\), and uniformly for \(\beta/\log N\) in a compact positive interval. The already established [charge-four relative pressure](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/main/n1/research/overlap_adjoint_20261205/charge_four_relative_pressure.md) supplies the seed and translated radial comparison uniformly there. For the upper, the independently checked [massless and massive relative pressure](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/main/n1/research/overlap_adjoint_20261205/massless_relative_pressure.md) proof uses only the largest ternary cell \(L\le\beta^{1/3}\) dividing N eventually, the shell \(\beta E\le A_0V\), clipping \(\eta=\beta^{-1/30}\), the additive massive log cost \(3Vm^2/\eta^2\) at \(m=1/N\), and the arbitrarily strong fixed exponential pure gauge tail. The radial gauge boxes likewise use \(\beta\) and \(L\ll N\). No calibrated Ward mass, Ward determinant, or running selection enters this change of the positive logarithmic coefficient. There is no claim here for arbitrary size sequences that do not satisfy the cited cell comparison.
+
+For the whole spatial slices \(f=g=1\), normalize instead by the exact nonzero homogeneous two-bilinear coefficient \(Z(1,1)\) of the main nonnegative two-site law. Calling its two time coordinates \(T_1,T_2\), the auxiliary ratio is exactly
+\[
+ \frac{Z_{\rm slice}}{Z(1,1)}
+ =N^2\Pr(T_1=0,T_2=N/3)
+ =N\Pr(T_2-T_1=N/3)\le N .
+\]
+The equality uses joint time-translation invariance of the original gauge average (for the even bilinears the AP sign cancels); the uniform marginal also gives the upper bound directly. For bounded masks replace the upper bound by \(N\|f\|_\infty\|g\|_\infty\). This shape normalization is not the original vacuum normalization and no positive limit is inferred for either ratio.
