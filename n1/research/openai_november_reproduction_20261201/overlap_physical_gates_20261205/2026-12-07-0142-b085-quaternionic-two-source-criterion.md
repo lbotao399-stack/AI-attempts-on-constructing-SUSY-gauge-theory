@@ -1,5 +1,7 @@
 # B08.5: exact nullity-two criterion for an actual massless chiral-even two-source term
 
+> **Untwisted physical support:** the current main [all-collar index theorem](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/main/n1/research/overlap_adjoint_20261205/nonabelian_center_index.md) gives \(I\in4\mathbb Z\) at \(B=0\). Thus the nullity-two stratum in the criterion below is empty there, and the normalized contact-subtracted chiral-even two-source term vanishes exactly at massless finite cutoff. The criterion remains meaningful if flux or regulator is changed; it is not a claim about a tuned \(m_N\) Ward mass.
+
 Fix the original finite AP regulator, canonical half-overlap \(D\), physical mass \(D_m=D+m(1-D)\), and oriented fine adjoint Majorana Pfaffian. Work on the actual strictly admitted Wilson-kernel-gapped support with positive bare density, not a new distribution. This extends the Pfaffian cofactor identity from 01:12. It does not identify a full canonical Ward mass.
 
 ### Quaternionic chirality rules

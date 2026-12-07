@@ -1,5 +1,7 @@
 # Massless chiral-even two-source residue is supported only on nullity two
 
+> **Untwisted physical support:** the current main [all-collar index theorem](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/main/n1/research/overlap_adjoint_20261205/nonabelian_center_index.md) gives \(I\in4\mathbb Z\) at \(B=0\). Thus the nullity-two stratum in the criterion below is empty there, and the normalized contact-subtracted chiral-even two-source term vanishes exactly at massless finite cutoff. The criterion remains meaningful if flux or regulator is changed; it is not a claim about a tuned \(m_N\) Ward mass.
+
 This statement concerns the original width-one adjoint overlap source at fixed finite \(N\) on the gapped Wilson-kernel collar, including overlap topological zero modes. It does not assume the one-link chart. Take the actual \(D_m=D+m(1-D)\) and \(W_m(U)=\operatorname{Pf}(C D_m)\) with the original orientation. Write \(d\mu\) for the remaining original Wilson–Haar/collar factors and assume \(Z_0=\int W_0\,d\mu\ne0\). On finite compact supports with a uniform Wilson-kernel gap, overlap entries are bounded and continuous. For \(m>0\), use the same source with the canonical contact separated:
 \[
 D_m^{-1}=1+(1-m)A_m,\qquad A_m=(1-D)D_m^{-1}.
