@@ -1,0 +1,22 @@
+# Exact center-fiber elimination for a native overlap Ward sink star
+
+Use the original smooth fundamental collar, Wilson action, physical AP adjoint overlap and native gauge-invariant source/contact contractions. Fix one truly star-free sink slice \(t\); after eliminating its incoming temporal links by the exact Haar gauge quotient, the free links are its \(3M\) spatial links and \(M\) outgoing temporal links, \(M=N^3\). The incoming links have been set to \(I\), and the exterior is fixed. All statements concern lattice extents large enough that these links and the neighboring slices are distinct.
+
+For each remaining link integrate its adjoint image with projected Haar and sum uniformly over the two fundamental lifts. Fix representatives at a particular collection of adjoint images. Denote by \(b_{xy}\) the spatial center choices and \(c_x\) the outgoing choices. On the original collar support every fundamental face has strictly positive half trace; for any fixed adjoint face, at most one of its two lifts can be admitted. Faces with zero trace are outside both caps, as are faces whose positive lift is not sufficiently close to \(I\).
+
+For each spatial edge \(xy\), its past temporal rectangle contains exactly one remaining free center variable, \(b_{xy}\), since the incoming star links are \(I\) and the links in its past slice are fixed. Thus the past-face constraints either exclude the fiber or determine every \(b_{xy}\) uniquely. Check the spatial faces on slice \(t\) with those choices. The future temporal rectangle over \(xy\) has free center product \(b_{xy}c_xc_y\), so once \(b\) is fixed it prescribes \(c_xc_y=d_{xy}\). A spanning tree determines all \(c_x\) relative to a root sign; test the equations on the other edges. The spatial lattice is connected. Hence either the fiber is empty, or it has exactly two solutions, differing by simultaneous \(c_x\mapsto-c_x\). These two solutions are a spatially constant flat center sheet across the outgoing temporal slice. Each elementary fundamental plaquette and its local clover derivative has the same center character in both solutions, and the adjoint link operator, AP seam and oriented Pfaffian are identical. Thus the actual source/contact contractions composed of the native adjoint transport and local marked clover leaves take the same values on the two solutions. This does not apply unchanged to an extra fundamental temporal-winding insertion.
+
+The exact uniform center sum on an admitted fiber is therefore
+\[
+  2^{\,1-4M}\ {\cal R}(U_{\rm lift})\, W_\beta(U_{\rm lift})\,
+  w_{\rm collar}(U_{\rm lift})\,\operatorname{Pf}(C D_m(U_{\rm lift})),
+\]
+for any one accepted lift, with the literal signed reader \({\cal R}\) and all relevant weights. The same fiber factor applies to the conditional denominator. If the fiber is inadmissible the result is zero. There is no positive character expansion or sign change to the reader. This factors for multiple slices whenever their free-link sets and the past/future plaquettes used by their tests are disjoint; no such independence is claimed for neighboring cuts.
+
+## A projectively flat fiber which is excluded
+
+The non-tree tests cannot be discarded. Fix outside spatial links at \(t-1\) to \(I\). At \(t+1\) take links in direction 1 constantly \(V_1=\exp(2\pi T_3/N)\), \(T_3=i\sigma_3/2\), and all other spatial links to \(I\); hence \(V_1^N=-I\). Take outside temporal links \(I\) and interpolate the exterior direction-one angle from \(2\pi/N\) to zero along the long exterior time arc. Exterior spatial faces are identity and temporal face angles \(O(N^{-2})\), so all exterior faces are admitted at large \(N\).
+
+In the quotient star choose spatial representatives \(I\) and outgoing temporal representatives \(q_x=V_1^{x_1}\). The past fixes the spatial center signs to positive. Every future direction-one face has representative \(q_xV_1q_{x+\hat1}^{-1}\), which is \(I\) except for the wrap edge, where it is \(-I\). All affected adjoint faces are exactly identity. Yet the required future \(\mathbb Z_2\) edge data has product \(-1\) around a spatial cycle in direction 1, whereas \(\prod c_xc_{x+\hat1}=+1\) around every closed cycle. Thus the original fundamental collar excludes the entire fixed adjoint fiber. The obstruction is a relative winding test, not local projective roughness.
+
+The result eliminates the finite center sum in the signed integral. It does not fix the sign or magnitude of the remaining continuous physical mean, and does not by itself earn score.
