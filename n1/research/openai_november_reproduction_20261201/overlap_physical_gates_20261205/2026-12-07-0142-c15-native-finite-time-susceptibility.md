@@ -1,0 +1,36 @@
+# C15: finite-time spatial susceptibility on the exact full-collar native law
+
+Use the native stationary one-link heat bath, one independent rate-one clock per link, with the positive full-mixed terminal Pfaffian/Wilson–Haar law restricted to the entire hard-admitted collar. This uses the same AP signs and fixed terminal width as the local transgression and thermal-update results. Time t below is the fictitious heat-bath time, not lattice Euclidean time. For either fine index density, embedded terminal gauge density, or their difference, write \(q_x\) for the corresponding real centered density. Let \(P_t\) be the heat-bath semigroup and \(K_t(x,y)=\langle q_x,(I-P_t)q_y\rangle_\mu\). The exact native law satisfies
+\[
+ |K_t(x,y)|\le Ct\min\{(1+\beta)^{-2},
+    (1+\beta)^{-1}\exp(vt-cd(x,y))\}
+\]
+along the canonical \(\beta=4\log N\), with fixed-width constants uniform in volume. In particular the equilibrium covariance of the finite-time innovations \(q_x-P_t q_x\) has absolute spatial sum at most
+\[
+ C t(1+\beta)^{-2}[1+t+\log(1+\beta)]^4 .
+\]
+This controls a genuine finite-time physical-law susceptibility without a claim of static clustering for unmodified q. Global index sectors or toron modes are not assumed to mix.
+
+## Exact conditional-kernel influence on the admissible (nonproduct) state space
+
+At link \(\ell\) consider two admitted exteriors. If the other links sharing touched plaquettes with \(\ell\) differ, total variation is at most one, which is covered by a fixed local influence constant. Otherwise the two admissible link-fibers are identical and all literal Wilson action factors depending on this link are identical. The actual indicator of the hard collar thus introduces no distant volume defect. Any additional fixed-range local bare factors, if retained, are treated by including their neighborhood in the same local comparison. Let \(\mathcal S\) be the set of differing remote exterior links. For u in the common fiber, compare the two true positive terminal Pfaffian densities. Their log ratio has oscillation at most \(C\sum_{j\in\mathcal S}e^{-a d(\ell,j)}\) as u varies.
+
+To see this, join two choices of u by the same shortest SU(2) geodesic in both exteriors. The common hard-cap fiber is geodesically convex. Along each actual admitted path the conditional Pf derivative is \(\frac12\operatorname{Tr}(A_U^{-1}\partial_\ell A_U)\), with the actual local transported terminal projector in A. At the two paths compare the derivative before integrating. The native Wilson and terminal endpoint resolvents are uniformly gapped. Their differences expand exactly into products with a distinguished insertion at one changed exterior link, by the endpoint resolvent identity and fixed-path transport telescoping. Compare the link derivatives too: a derivative of a Wilson sign factor consists of two Wilson resolvents around one local finite-rank \(\ell\) insertion, whose difference expands by the same endpoint identities; derivatives of the bounded local transported paths work by ordinary finite products. In each difference of traces one factor visits \(\ell\) and at least one visits a specific \(j\in\mathcal S\). Exponential resolvent decay and trace-norm anchoring give \(C e^{-a d(\ell,j)}\) per distinguished link uniformly along the geodesic; the integral through Wilson sign parameters remains absolutely bounded. This argument telescopes *matrix factors between the given endpoints only*. There is no need to form partly substituted external gauges, which could be inadmissible, and no need for a path between distinct index sectors. The link path length is bounded, proving the oscillation bound. Weighted summation over all possible \(\mathcal S\) is bounded by a uniform constant. Normalizing the two link laws gives a TV estimate by \(C\sum_{j\in\mathcal S}e^{-a d(\ell,j)}\) (bound the likelihood ratio by the exponentiated oscillation and use the bounded range). Together with the local case this yields a uniform matrix of nonnegative influences \(C_{\ell j}\le C e^{-a d(\ell,j)}\), with no claim that its row sum is less than one.
+
+Use shared clocks and adapted maximal conditional coupling at each link for any two initial admitted histories. The mismatch probabilities u satisfy the finite comparison \(u_\ell'\le-u_\ell+\sum_j C_{\ell j}u_j\): when \(\ell\)'s clock rings it receives the two exact kernels, so the new mismatch probability conditional on the pair is at most the TV bound. Other rings leave that link unchanged. Weighted column sums \(\sum_\ell e^{a' d(\ell,j)}C_{\ell j}\) are bounded by v for sufficiently small \(a'>0\). It follows by Grönwall that if two histories initially differ only at \(\ell_0\), then \(\sum_\ell e^{a'd(\ell,\ell_0)}u_\ell(t)\le e^{vt}\). For the physical density \(q_y\), exact endpoint difference of the localized projection gives \(|q_y(U)-q_y(V)|\le C\sum_{j\in\mathcal S}e^{-a d(y,j)}\) even when both whole configurations differ in many links (single distinguished insertion in the matrix identity; no interpolation). Thus the true semigroup obeys for all admissible one-link pairs
+\[
+ |P_tq_y(U)-P_tq_y(U')|\le Ce^{vt-a'd(y,\ell_0)}.
+\]
+This is a finite-time locality statement, not a strict Dobrushin contraction.
+
+## True thermal increment, reversible pairing and susceptibility
+
+Let \(\Delta_\ell\) compare two independent draws at the native \(\ell\)-conditional with the same exterior, under the stationary law. The exact thermal-update projection commutator argument gives
+\[
+ \|\Delta_\ell q_x\|_{L^2(\mu)}\le C(1+\beta)^{-1}e^{-c d(x,\ell)}
+\]
+for each of the three density choices. This uses the constrained-minimizer conditional second/fourth distance moments, the true full-collar \(O(\beta^{-1})\) plaquette mean, and flat color-trace cancellation on the differentiated projection. Pair it with the previous pointwise semigroup bound and sum the exponential anchors to obtain
+\[
+ |\mathcal E(q_x,P_s q_y)|\le C(1+\beta)^{-1}e^{vs-c'd(x,y)}.
+\]
+On the other hand \(\mathcal E(P_s q_y)\le\mathcal E(q_y)\) by reversible spectral calculus; the sum of the squared native one-link increment bound is \(O((1+\beta)^{-2})\), so form Cauchy–Schwarz also bounds \(|\mathcal E(q_x,P_s q_y)|\) by \(C(1+\beta)^{-2}\). The reversible identity \(K_t(x,y)=\int_0^t\mathcal E(q_x,P_s q_y)\,ds\) proves the pointwise minimum bound. Sum it inside the ball of radius proportional to \(1+t+\log(1+\beta)\), and use exponential tails outside: the total spatial sum is at most \(Ct(1+\beta)^{-2}[1+t+\log(1+\beta)]^4\), uniformly in x on the four-dimensional torus. The covariance of the centered innovations (which are already mean zero) is exactly \(2K_t-K_{2t}\) by self-adjointness and the semigroup law and obeys the same bound with adjusted constants. The two density endpoints carry exactly index-conserved total sum under each actual within-fiber update; the zero mode is therefore absent from the innovations for every history. This explicitly removes the conserved topological contribution for this observable without assuming it has small static variance. Neither arbitrary toron relaxation nor convergence to any sector-conditioned law as \(t\to\infty\) is assumed. The bound is not uniform at large fictitious t and does not close the full stationary gauge-mixture or ambient C15 proof or increase the score.
