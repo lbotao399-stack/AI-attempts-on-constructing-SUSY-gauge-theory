@@ -1,0 +1,26 @@
+# Native multi-cavity index tails, including the first-width terminal law
+
+Use the compact buffered defect and exact exterior-independent index shift established in [the compact insertion proof](rg_native_compact_index_prevalence_1342.md). This note strengthens the topological support calculation, not the physical time-separated mark. In addition to the fixed-\(q\) positive compensated law, we treat the ordinary **first \(b=3\) terminal** positive body. The latter uses the literal rooted first-block \(Q\) and its invertible terminal matrix \(A=D+Q^\dagger Q\) from [C01](../overlap/C01_FIRST_PHYSICAL_GAP.md); it is not the microscopic massless vacuum with bare Pfaffian \(\operatorname{Pf}(CD)\).
+
+## Endpoint cost in the terminal body
+
+Take any two admitted histories differing on \(K\) links. The actual Hermitian Wilson kernels satisfy the same uniform gap, and \(\|\Delta H_W\|_1\le CK\) by their literal finite-range link terms. The signed resolvent identity on the imaginary axis gives \(\|\Delta\operatorname{sign}(H_W)\|_1\le CK\), since the two resolvent norms have product at most \((g^2+t^2)^{-1}\), integrable in \(t\). Hence \(\|\Delta D\|_1\le CK\). The two \(Q\)'s differ only in fixed-size blocks affected by edited transport paths; this gives \(\|\Delta(Q^\dagger Q)\|_1\le CK\). Uniform operator norms then give \(\|\Delta(A^\dagger A)\|_1\le CK\).
+
+Both endpoint \(A^\dagger A\) matrices obey the same strictly positive C01 bound. Interpolation of these two positive matrices as matrices retains that bound, so differentiating \(\operatorname{Tr}\log(A^\dagger A)\) on the straight interpolation proves a log difference bound \(CK\). Since the native terminal \(\log|\operatorname{Pf}(CA)|\) is one quarter of that trace up to the fixed normalization, its log-likelihood cost is \(CK\), not the rank-sewing \(CK\log^2 N\) of the compensated law. This comparison does not interpolate two gauge histories or require connectedness of their index sectors. Together with the gauge/collar/Haar bounds, each of the terminal product balls on \(k\) fixed-size compatible cavities costs at most \(\exp[-Ck(1+\beta)]\) in conditional probability. In the compensated law the [corresponding endpoint proof](rg_native_compact_index_prevalence_1342.md) costs \(\exp[-C_q k(\log N)^2]\); the rank and affected-plaquette counts are linear in \(k\) with the same stencil, gap and error cutoffs.
+
+## Random grids and both signed tails
+
+Choose a fixed-density family of \(M\ge cV\) mutually disjoint enlarged boxes (cavities plus the fixed locality buffers and their warm-compatibility boxes), away from the display AP seam. Draw \(k\le M/2\) boxes uniformly without replacement and independently of the history. If the total Wilson deficit is \(\le C_0V/\beta\), bounded incidence implies at most \(CV/\beta\) of the testing boxes fail the small-plaquette test. Given this action event and the actual history, all selected boxes pass with probability at least \((1-C'/\beta)^k\): at every draw at least \(M/2\) sites in the grid remain available, and the total number of bad choices has not increased. The probability \(\gamma_N\) of the action event is \(1-e^{-cV}\) under the audited positive compensated law. For the terminal law, the native \(O(V/\beta)\) first moment suffices for \(\gamma_N\ge1/2\) with \(C_0\) chosen large enough; no terminal exponential tail is needed here. The marginal over selected subsets and true exteriors admitting a compatible completion therefore has mass at least \(\gamma_N(1-C'/\beta)^k\).
+
+For each such marginal point compare the all-positive and all-negative defect configurations in the same neutral filled cavities. The buffers remain fixed upon any individual insertion. Exterior independence of the integer sign-trace difference gives \(\pm4\) at each replacement, before summing the \(k\) changes; there is no additive \(k\)-dependent error in the quantized step. Thus the two index values differ by \(8k\), irrespective of the unknown neutral exterior index. One of their genuine Haar balls must have \(|I|\ge4k\). Using the actual conditional costs just proved and spatial reflection of the full measures gives
+\[
+\begin{split}
+ \mu_{q,N}(I\ge4k)=\mu_{q,N}(I\le-4k)
+ &\ge \tfrac12\gamma_N(1-C'/\beta)^k e^{-C_q k(\log N)^2},\\
+ \mu_{\rm terminal}(I\ge4k)=\mu_{\rm terminal}(I\le-4k)
+ &\ge \tfrac12\gamma_N(1-C'/\beta)^k e^{-Ck(1+\beta)} .
+\end{split}
+\]
+Here \(\gamma_N,C',C\) can depend on the law and the fixed cavity but not on the choice of subset or on \(k\). In particular the terminal nonzero-index probability has a polynomial lower bound at the prescribed coupling without any globally cold event. The terminal index cannot be moved by one-link heatbath within a connected admitted fiber: any two links in that fiber can be joined within the geodesically convex intersection of the actual incident cap balls, and the uniform Wilson gap persists. Thus the index gives a nonconstant exact invariant for the raw first-width terminal generator. The index-subtracted C15 mark is not controlled by that invariant statement.
+
+These are support and lower-tail bounds. They do not establish measurable typical growth of the index, minimal nullity, the reduced microscopic massless Pfaffian weight, or an ambient physical odd current. No gate or score is changed.
