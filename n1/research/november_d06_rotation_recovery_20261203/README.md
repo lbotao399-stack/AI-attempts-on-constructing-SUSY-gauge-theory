@@ -179,3 +179,8 @@ Audited [Qiu Nov26 donor](https://arxiv.org/html/2611.35889v1). [Conditional d4 
 ### Actual all-high alias removal for a rational dense-generator rotation (native Astra)
 
 [Proof](rational_alias_rotation.md): on original selected strict-subpole scalar history, axial positive spectral derivatives and tensor interpolation eliminate every nonzero reciprocal alias of the index-14 coincidence sublattice, even for the mesoscopic shrinking contact cutoff. A fixed SO(4)-dense generator with hypercube reduces the physical defect to actual matched signed covariance differences on guarded common sites; those differences, D10 limit and complete sources are unproved. [Independent review](rational_alias_rotation_review.md), eight strict Lean4.36 helpers, 46,272 exact controls. No score.
+
+
+### Ternary cylindrical alias removal along a joint growing-box geometry (native Astra)
+
+[Proof](ternary_cylindrical_alias.md): index-3 rational rotation fixing one coordinate, transverse cubic-jet cancellation pays a thin cylinder rather than an origin ball; three high-axis interpolation plus vanishing transverse Fourier moments removes its partial-high reciprocal aliases. Uniform compact-test argument applies to actual independently selected strict-subpole masses on a=(36·3^n)^−1, P=3^n, N=36·3^(2n), not the owner's m=0 hierarchy. Remaining matched covariance difference open. [Independent review](ternary_cylindrical_alias_review.md), ten strict Lean4.36 helpers, 74,658 exact controls. No score.
