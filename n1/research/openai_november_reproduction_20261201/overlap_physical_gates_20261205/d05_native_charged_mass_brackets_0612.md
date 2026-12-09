@@ -32,3 +32,15 @@ The same formulas hold after dividing by any positive independently fixed scale 
 Alternating coefficients do not make the normalized arithmetic ill-conditioned at high order: \(\sum_j |b_{k,j}|=\prod_{i=1}^k(1+s^i)/(1-s^i)\), bounded uniformly in \(k\) for every fixed \(s<1\). Thus a known normalized additive error \(\delta\) on each \(T_j/J_N\) produces at most \(C_s\delta\) error on \(L_k/J_N\). Relative errors are likewise controlled if \(T_0/J_N\) is bounded since \(T_j\le T_0\). This does not turn bulk logarithmic bounds into the needed precision: the charge-sector positive-mass pressure and the mixed-source calibrator must be controlled in the same original law and physical units. In particular an index-zero estimate cannot be plugged in for \(F_N\).
 
 Algebra check: 686 exact dyadic node/order cases checked the anchor, annihilation, error sign and bound. These are polynomial checks, not new charged-sector estimates. No rubric change or score increase.
+
+
+## Direct axial numerator and separate stable calibrator
+
+The independent 06:12 source audit gives a shorter numerator probe and makes the same interpolation useful for the denominator. In the exact chart of [contact-subtracted site sources](../../overlap_adjoint_20261205/reflected_chiral_powers.md), a constant positive-Weyl source \(t\) in index \(+4\) gives the original charged polynomial \(A_N(t)=t^2 W_{4,N}\) exactly. This follows from axial selection of precisely two positive pairs and the coefficient-one constant profile on each kernel line; accidental larger kernels vanish by saturation. No positive-vacuum-mass extrapolation is needed if this chiral source is used instead.
+
+Independently, take the two previously fixed separated nonnegative physical profiles for the opposite-Weyl calibrator \(C_N\), with common strength \(t\). Keep the entire \(\nu=0\) sector of the original contact polynomial. Axial selection pairs equal degrees in the two chiralities, and coefficientwise positivity follows from the positive-mass centered-line determinant and its undivided massless limit. After subtracting its constant \(Z_0\), this gives \(G_N(t^2)=t^2 \sum_{j\ge0} c_{j,N}t^{2j}\), \(c_{j,N}\ge0\), \(c_{0,N}=Z_0 C_N\). The formula for \(P_k\) thus brackets the calibration denominator using \(G_N(s^j u)/(s^j u)\), with the same stable error. In particular \(G_N(u)/u\ge Z_0 C_N\), so already
+\[
+\frac{2W_{4,N}}{Z_0 C_N}\ \ge\ \frac{2A_N(\sqrt u)}{G_N(u)}
+\qquad(G_N(u)>0).
+\]
+Using a positive odd bracket for \(Z_0 C_N\) yields the companion upper bound. This pair of probes compares an actual charged and actual neutral observable at the same chosen scale, without fitting the target coefficient or assuming common bulk pressure implies their relative normalization. The quantitative physical-scale ratio remains open.
