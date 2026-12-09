@@ -40,3 +40,19 @@ Where \(p_0>0\), with \(n_U(v)=\#\{i:0<s_i<v\}\),
 On a field with nullity \(q>0\) the same formula instead multiplies \(m^{q/2}p_{\rm red}(U)\), with \(n_U\) counting only nonzero singular values. Consequently a sufficient proof of the pressure condition must bound the actual vacuum exponential moment on \(p_0>0\) **plus** the separate positive reduced-Pfaffian contributions from every admitted null sector. A first moment of the density of states alone cannot bound the exponential moment or capture the omitted sectors. If one had an appropriate native pressure estimate this would transfer the original signed mismatch without paying a UV-extensive normalization; it is not obtained from the existing massive energy estimate.
 
 Check: the finite floor inequality is just a product of two monotone sets of actual singular values. Threshold equality tested separately at repeated and zero singular values. This result changes no gate or rubric.
+
+
+## Stronger envelope: cap only two Takagi pairs
+
+The independent B02 lane sharpened the cone exactly. A complex skew form has paired Takagi singular values \(s_{2i-1}=s_{2i}=a_i\). For \(r=2\) one can take just
+\[
+B_{r,m}=\prod_{i\le r}\max(a_i,m)\prod_{i>r}a_i
+\]
+throughout the previous proof. In fact \(m^j\prod_{i>j}a_i\le B_{r,m}\) for every \(0\le j\le r\), so this majorizes the full \(0,2,4\)-row source and is no larger than \(B_m\). If more than \(r\) pairs vanish, the source and the new majorant both vanish by saturation. Thus only sectors that the actual source can saturate are relevant to this transfer. The true plaquette expectation proof still applies because \(p_0\le B_{r,m}\le1\) and the cap is translation invariant.
+
+For an explicit pressure criterion set
+\[
+\Gamma_j=Z_0^{-1}\int\prod_{i>j}a_i\,d\mu_\beta,\qquad
+1\le\frac{Z_{r,m}}{Z_0}\le 1+\sum_{j=1}^r m^j \Gamma_j .
+\]
+For each field \(B_{r,m}\) is exactly one of the terms in the sum including \(j=0\), according to how many of the first \(r\) pairs lie below \(m\); this proves the upper bound. A native \(\Gamma_j=O(N^j)\) would suffice at \(m\asymp1/N\) without any uniform inverse bound or globally massive partition ratio. Another exact diagnostic is \(d\log Z_{r,m}/d\log m=\mathbb E_{r,m}\#\{i\le r:a_i<m\}\) for almost every \(m>0\), by differentiation under the fixed-volume integral. Neither sufficient estimate is yet proved in the original law.
