@@ -1,0 +1,31 @@
+# R104 addendum: exact positive adjoint law with local decoded action and declared lift sector
+
+Original Wilson–Majorana Issue #300 / PR #303, base 921f48a9baf19fdf102794e6c7f56e07a4db581c; native Dot root, Renko6626. Use the independently checked six-face local decoder and its full-stiffness moment (local_center_decoder_six_addendum.md). This is a new measure-level statement with a **hard compatibility event**, not a claim that the unrestricted decoded Gibbs expression approximates the original. Same actual μ_r, strict negative mass and all-AP calendar.
+
+## 1. Conditioning the actual law on all local six-face tests
+
+Let G be the event that all six-face sums in every target guard obey the strict actual good threshold 6−3/β from the six-face decoder. It is gauge invariant, hypercubic and translation invariant, and depends only on actual fundamental plaquette traces (not signs of individual links or windings). Since there are O(V) guards of fixed size,
+
+    μ_r(G^c) ≤ C V poly(β) e^(-6β)+sp.                  (1)
+
+For K<6 the probability tends to zero, and the conditioned actual model is close in TV, with error at most the right hand side of (1). The event contains all-link flat neighborhoods at finite N large, so its probability is strictly positive even without asymptotic bounds.
+
+Let π map all stored links to their adjoints, and Y=π(U). Let A=π(G), the adjoint assignments admitting SOME globally compatible good lift. At fixed Y choose any fundamental representative U0 (a Borel choice suffices). All lifts are zU0 for z∈Z2^E. The sign cochain on plaquettes of the ratio between TWO good lifts at this Y is zero: the six-face local uniqueness certificate holds at each target. Conversely if one lift is good, multiplying by any z with dz=0 keeps every plaquette trace, hence preserves G. Therefore the set of good lifts at a Y∈A is exactly one coset of ker d_1 (the linear mod-2 coboundary on 1-cochains of the periodic fine cell complex). Its cardinality D does not depend on Y. On every such lift, the full compressed matter term F_r, indeed all its compatible mass-source marks, is center blind, and the Wilson gauge exponent equals βΣ_p c_dec,p(Y). Thus its exponent is **exactly the local L_dec(Y)**, not just close in expectation.
+
+Normalized SU(2) Haar disintegrates over normalized SO(3) Haar with uniform independent center weights 2^-|E| on all lifts. This holds for all product links including periodic wraps; it is a standard finite quotient identity, not a decomposition of the signed Pfaffian. Consequently the pushforward of μ_r conditioned on G is EXACTLY the positive law
+
+    ν_G(dY) = Z_A^-1 1_A(Y) exp(L_dec(Y)) dHaar_SO3^E(Y).    (2)
+
+The fixed factor D 2^-|E| cancels in the normalizer. In fact the same statement holds for any admissible real mass profile in the compressed action because the event G and the decoder depend on β and the gauge links alone, not on m. For bounded fixed-order center-blind q/source derivatives, (2) and (1) compare their actual positive normalized expectations to ν_G; for original signed undivided jets first use the R78 original-to-compressed comparison with a bounded spectator, then the positive conditioning. No need compare exponential moments of extensive complex profiles by TV. On compact physical H3 relative tests bounded by original polynomial source sup, covariance difference from conditioning costs a^-6 polyβ V e^-6β+sp (center each under its own law). Thus **whole scalar H3 can be read in (2)** at fixed P for K<12/5 and joint N^-1=36a² for K<24/7, including K=1. This conservative price is for the global law change; the preceding local force replacement has wider margins. Do not assume RP for ν_G (only physical signed theory has it).
+
+## 2. Describe exactly the hard constraint instead of assuming a smooth local Gibbs law
+
+Fix arbitrary fundamental lifts of the individual adjoint links. A local admissible sign assignment in a target guard is one satisfying every six-face sum in that guard <6−3/β. If there is at least one, all such assignments have the SAME relative curvature sign at the target by the six-face uniqueness certificate, even if the target fundamental half trace is zero. Call that sign b_p; it is a mod-2 value relative to the chosen arbitrary lift of the target boundary. Then A is equivalent to the following explicit checks:
+
+* Every target guard has a local admissible sign assignment, so each b_p is defined.
+* Use the decoded fundamental half trace at every face (the fixed representative trace multiplied by (−1)^b_p). All the original local six-face tests at every guard obey <6−3/β.
+* The global 2-cochain b is an exact coboundary. Equivalently it is closed on all elementary cubes and its six periods on coordinate two-tori in T^4 vanish mod 2 (one plane per axis pair suffices when closed). This uses the ordinary periodic cubical H²(T⁴;F₂) of dimension six.
+
+Necessity follows from a good global lift's relative signs. Conversely if all checks pass choose a 1-cochain z with d z=b. The lift zU0 realizes all decoded face signs and passes every original local test, so Y∈A. Changing the original representatives changes b by an exact coboundary, so the constraints and their acceptance do not depend on that choice. All first and second checks are on fixed-radius adjoint guards or their fixed union; the cube closure checks use only the same fixed local labels. The six cohomology constraints are genuinely global and must not be suppressed. There is no assertion that the local constraints are automatically typical under the unrestricted SO(3) law, or that the remaining local adjoint gauge and matter degree is weakly dependent.
+
+As an alternative proof of measurability of A, the finite sign fiber cardinality gives A as a finite union of Borel lifts of the open G; local charts for the covering make the assertion independent of representatives. Equation (2) is exact on every finite cutoff with μ_r(G)>0. It is a controlled positive adjoint law with explicit finite-range smooth action, local hard constraints, and a declared trivial relative lift sector. Its constrained fine neutral covariance/physical band remains entirely unestimated. No new G, score, broad route change, or full tuned/graded D06 conclusion.
