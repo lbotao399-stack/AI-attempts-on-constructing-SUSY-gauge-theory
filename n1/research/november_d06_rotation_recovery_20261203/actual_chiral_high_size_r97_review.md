@@ -1,0 +1,35 @@
+# Independent review: Gaussian high quadratic and actual-field fourth-Ward comparison
+
+**Verdict: PASS, bounded uncentered Q on actual positive law, subject to the stated chart schedule.** Reviewer: separate native Dot Astra (not external review). Source `chiral_gaussian_addendum.md` Git blob `3dae2abc17922f3b5234067e547c96bcd0c9c8cd`, SHA256 `3457038c87954cbf9dd9079cefd4a80ef97609bebfd2412a35cce5f3a931b693`. Required deterministic companion `chiral_coefficient_candidate.md` blob `7141bf2bc9a7e1cfe07630c6cf3482fe2e72515b`; independently reviewed with PASS at blob `93f08eb2ea7f490bf400236826f1d842c3118b9e`, SHA256 `cb358c8e19e18cf6ffe6922e7b0ff955b5bc81f9159fe6aa75ed9eb90b07fea7`. R96 exact same high polynomial (4) at blob `860a756cfc5949fc66b38547be38f8ff6f031549`; R95 Maxwell (actual `actual_quantitative_maxwell.md` blob verified `501831e0ab5fa1987532bb0e93731e3199a712a7`), rooted fan `d2d8f7ce29ac3bdb404f8f8afe682192ce0c7d5e`. Same Issue #300 D06, PR #303, fixed original Wilson–Majorana scope and schedule. No GitHub writes/Codex.
+
+## A. Independent proof of uncentered Gaussian L² estimate
+
+On the common infinite lifted lattice introduce the centered Gaussian family with covariance 4P, where the color-diagonal Maxwell curl projection is an orthogonal projection. It is legitimate on every finite set of observed faces (finite covariance submatrix is PSD); no assertion that the physical gauge law is Gaussian. For a rooted fan S_e supported on the union of at most three width-one coordinate strips, lengths add to O(1+d_e). Within each straight strip the faces are used once, so each face has multiplicity at most three in their union; signs can only decrease absolute multiplicity. Then ∑_f|S_e(f)|²≤C∑_f|S_e(f)|≤C(1+d_e) (or directly count using lengths). On each color copy,
+```
+ Var F^G(S_e)=4⟨S_e,PS_e⟩≤4∥S_e∥²₂≤C(1+d_e).
+```
+The fourth moment of any single real centered Gaussian is 3 times variance squared (including degenerate covariance), hence ∥F^G(S_e)∥₄≤C(1+d_e)^1/2. Hölder gives ∥F^G(S_e)_a F^G(S_{e'})_b∥₂≤C[(1+d_e)(1+d_{e'})]^1/2 without independence of color or spatial observations. This is a bound for a product of the *whole signed fans*, not the larger sum of absolute face moments.
+
+The first/contact term, with spin coefficient |c_e|≤C k6(z), now costs at most CΣ_z k5(z)≤C in ℓ² of the Gaussian probability by Minkowski and finite directions/colors. For the second term the exact chiral regrouping from the companion is a polynomial identity **before** the estimate for these correlated random variables, and is unchanged under substitution of arbitrary real Gaussian coordinates. In the Wilson case reverse orientation uses exactly −F^G(S_e) and the same retained edge, so the regrouping does not invalidate the square-root fan bound or involve extra dependent factors. With k_j=(1+|z|)^−j, D=CR, base positive weight after multiplying the two L4 fan costs is k_(5/2)(z) k3(z−w) k_(5/2)(w). One of the three factors gains a power of decay or loses one power at price |m|. Fixed spin/color sums and unit coordinate shifts cost constants.
+
+Check all four cases independently:
+1. Improved exterior is k_(7/2) against (k3*k_(5/2))≤C k_(3/2). Last sum k5 over Z⁴ converges. Weak exterior is k_(3/2) with |m| against the same k_(3/2); sum k3 over D gives O(|m|D).
+2. Improved middle k4 against endpoint k_(5/2) has convolution upper C k_(5/2)(z)log(2+|z|). For d=|z| large: the region |y|<d/2 costs d^−5/2 Σ_{|y|<d/2}k4(y)=O(d^−5/2 log d); the region |z−y|<d/2 costs O(d^−4 Σ k_(5/2))=O(d^−5/2); remaining |y|≤2d with both distances ≥ d/2 costs O(d⁴ d^−13/2); exterior shells sum geometrically with exponent −5/2. For bounded d, (4+5/2)>4 gives finite convolution sum directly. Multiply by the other k_(5/2), sum k5 log over Z⁴, finite.
+3. Weak middle k2 carries |m| and k2*k_(5/2)≤C k_(1/2), since 2+5/2−4=1/2>0. Then final sum k3 over D costs O(|m|D).
+
+In particular the borderline convolution in case 2 is evaluated, not incorrectly treated as a globally integrable k4 kernel on Z⁴. All other unrestricted convolutions use two exponents strictly between zero and four with sum >4. Bound these positive restricted sums by unrestricted sums only where appropriate. Minkowski gives ∥Q(F^G)∥₂≤C(1+|m|R), with mean retained. This stronger bound does not require absolute coefficient signs to align with Gaussian covariance, nor a lower bound on var(Q).
+
+## B. Actual Q(F) comparison and exact radius restriction
+
+The R95 Maxwell eq. (8) allows arbitrary fixed local degree, with repetition, in a common rooted chart, and a held spectator disjoint from the Green support. It yields the Gaussian recurrence for products of up to four scalar coordinates with error Cβ^−1/8 uniformly over the allowed positions; use J=1. In particular the uniform R95 four-coordinate joint comparison can be obtained for *any four* faces in B(x,CR), not merely two pairs at fixed distance: choose one common root, their Green boxes lie in the enlarged O(L) chart; apply (8) to the first coordinate with the other three, then its two-point consequences to the paired remainder, with |P_ij|≤1 and fixed finite degree. Same proof of the four-point statement as used for fixed two-face energy products. No held conditional assumption or independence is added.
+
+The real deterministic Q(F)=Σ B_uv F_u F_v uses that same common root and staggered face/color indexing, with the candidate's absolute coefficient norm ≤C[log²(2+R)+|m|R²]. Since Q²=Σ B_uv B_ab F_u F_v F_a F_b, sum the uniform fourth-moment error over its deterministic coefficients: the bound is
+```
+ |E_μ Q² − E_G Q²| ≤ C β^−1/8 (Σ|B_uv|)²
+                 ≤ C β^−1/8 [log²(2+R)+|m|R²]² .
+```
+There is no need for growing-degree Ward recurrence or distributional approximation of the entire chart. Check strict fixed γ∈(0,1/4): R=ceil(β^γ log²(2+β)), L=floor β^1/4 gives R=o(L) by a strict margin and all S_e in the common chart. Also |m|R²≤C β^(2γ−1)log⁴(2+β)→0; |m|R→0; β^−1/8 log⁴(2+R)→0. Thus actual Q(F) squared second moment under the positive R78 representative is bounded, not just its variance. Exponents independently checked exactly for 300 rational values γ in this strict interval; elementary strict-margin argument proves all fixed γ in that interval. The fourth comparison stays on positive μ; signed restoration for bounded polynomial-price readings is a distinct original R78 operation, not an L² norm under a signed law.
+
+## C. Scope
+
+The proof demonstrates an O(1) uncentered Gaussian proxy norm plus a controlled actual-Q fourth-Ward comparison on the strict γ<1/4 chart. To infer ∥β(q_τ−s_τ)∥₂=O(1), one still needs separately reviewed actual microscopic Taylor and localization error at the chosen γ. This note alone creates no new filter schedule, and neither the Gaussian nor actual Q bound controls far-distance covariance or H3 physical a-powers. No spectrum capture fraction, no D06 completion, no new G or change in research route. The analytic lattice convolution and actual-law recurrence here are independently reviewed, not represented as fully Lean-formalized.
