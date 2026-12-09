@@ -1,0 +1,13 @@
+# R108 corollary: no support-cardinality cap for sufficiently small total chord
+
+Native Dot Astra independent review suggestion and root algebra review, original Wilson–Majorana Issue #300 / PR #303, same inputs and scope as frozen local_patch_candidate.md blob `7e3238281920dcadbf427e2ea5d3bacc825eba77`. The cited strict physical calendar and prescribed spin seams are unchanged.
+
+Define D(v,w)=Σ_e |v_e−w_e| for the canonical unit-quaternion Euclidean chord of first retained links, counting each positive-axis link once. There exists a *single central typical set* of v with barH-exception Ce^{-cβ²δ²}, such that for every w satisfying
+```
+   D(v,w)≤min(Jδ/24, c_eβ/8),
+```
+all red (threshold δ) components of w have <J faces, the actual complete signed vacuum ratio to its own comass marginal at w is in [1−2ε_g,1], and the source-normalized fine-cut logarithms in the frozen note agree to (9/2) ε_g, ε_g=Ce^{-c_eβ²/4}. This covers perturbations distributed across arbitrarily many links, not just O(β) links.
+
+**Proof.** Declare old red at v using the *smaller* δ/2 threshold and construct the frozen central witness exclusion at this threshold: rule out every connected size-J set with at least ceil(J/2) old red faces. R107 applied at δ/2 still has β(δ/2)²/logβ→∞; entropy F Δ^{2(J−1)}2^J still gives the stated exception with changed constants. Also exclude the centers with H_v(Γᶜ)>exp(−c_eβ²/2) as before. For each plaquette P, the absolute difference in plaquette chords is at most the sum of the four link edit chords on its boundary: insert one quaternion factor at a time, use isometric left and right multiplication and isometric inversion, and apply the reverse triangle inequality for distance to identity. If P is red at w but not old red at v it therefore spends >δ/2 of incident edge chord. Each link appears in at most six plaquette boundaries, so the number of such new red faces is ≤12D/δ≤J/2. A connected J-witness at w would contain at least ceil(J/2) old red labels, already excluded. The original posterior ratio is still ≤exp(2βD), and 2βD≤c_eβ²/4; the rest of the signed-source proof is unchanged. This is a deterministic entrywise bound; D is evaluated in the same fixed gauge representative, not after arbitrarily changing the two endpoint gauges separately (joint transformation preserves D). It need not be small for wholesale folding. No remote influence estimate, G entry, score or claim about final D06.
+
+Strict finite check LocalPatchChord108.lean prints the axiom lists for the face-charge and posterior budgets. The original frozen checks include the actual four-torus six-face incidence; the elementary SU(2) product telescope is in the written proof, not formalized here.
