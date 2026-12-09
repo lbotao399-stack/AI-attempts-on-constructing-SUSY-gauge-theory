@@ -1,0 +1,47 @@
+# R103: remove the entire fermion crossing from the physical many-body band test; compare to the true finite electric/Fock band without a circumference tilt
+
+D06 / Issue #300 / PR #303, input d41630d. Original all-AP compatible strict-negative-subpole Wilson–Majorana, fixed or growing physical torus as specified. Native Dot, no Codex. Candidate for independent review. No physical band upper/lower of size a² is assumed proved. This is not a one-body eigenvalue estimate. Not a full qpoly angular/H3 certificate.
+
+## 1. Actual source and fixed-order purification
+
+Use R90 actual mass polar note (blob 820096e05e7f4f20cba46107a693140e44e1b0e2), R99 full_mass_candidate §§1–2, R101 physical_soft_cone_candidate §1 and R102 actual_spectral_candidate §4. Transverse complex projection is the sum of the real cosine/sine responses in their usual total per-volume normalization. At distinct times and any relative spatial displacement x the complete connected mass Hessian H is the original path derivative (no one-body spectral surrogate). R99/R101 give, uniformly in x,t and m in the strip,
+    
+    H(t,x) − C(t,x) = −(1/2) E_mu[ 1_good Re tr(G_0z G_z0)] + sp,   t≠0,
+    |1_good tr(G_0z G_z0)| ≤ C β² exp(−c(d_N(t,0)+d_s(x,0))/β).
+
+Here C is the covariance of the native positive Gibbs representatives q_{r,0},q_{r,z}, centered at each mass first; z=(t,x), G the original inverse on good, d_s spatial graph distance. Finite-rank blocks and R101's Combes–Thomas weight give the second estimate. Bad histories use undivided comasses, not an inverse. Log mass in first-additive units has the same distinct-site response; no t=0 formula needed.
+
+Use genuine native grid frequencies ju*, z_j=4sin²(ju*/2), ζ_j=z_j/z_*, with |u*| comparable to a and fixed j=1,…,L. Let 1≤r<L and k=L−r. Denote R102's coefficients c_j=(-ζ_j)^(r−1)/Π_{l≠j}(ζ_l−ζ_j) and b(v)=v^r/Π(v+ζ_j). On the two-arc DC measure σ_p of the full additive polar Fock source (strictly positive gaps, two real profiles), R102 gives exactly ∫b(s/z_*)dσ_p=Σ c_j Hhat(ju*,p), s=4sinh²(h/2) with h the genuine transfer log gap. Since Σ c_j v/(v+ζ_j)=O(v^-k) as v→∞, expanding around 1/v=0 gives Σ c_j ζ_j^d=0 for 0≤d<k. This is stronger than just discarding the contact. If n=d_N(t,0), the even-in-t real part of the finite Fourier sum has coefficient K(t)=Σ c_j T_n(1−z_j/2). (Time reversal holds for the sum of cosine/sine profiles; equivalently symmetrize ±j.) K(0)=0; Taylor about z=0 through k−1 and Markov's polynomial inequality iterated on [-1,1], ||T_n^(k)||∞≤n^{2k}, give
+    
+    |K(t)| ≤ C_L min(1,(a n)^{2k}).
+
+For each p the absolute spatial Fourier phase is ≤1. Summing the good bound times |K| costs C_L a^{2k} β^{6+2k}: the exponential torus graph weight summed against n^{2k} costs O(β^{4+2k}). The sp remainder pays all O(N⁴) points at fixed L. Thus, uniformly in transverse p,
+    
+    ∫ b(s/z_*) dσ_p = Σ c_j Chat(ju*,p) + O_L(a^{2k} β^{6+2k})+sp.        (A)
+
+Each Chat is the complete positive Gibbs gauge-source structure factor, not the disconnected Pfaffian loop on a single background. Their linear combination is signed, but bounded from below by minus this error. Every equal-slice Hessian, polarization contact, Fock near crossing at nonzero time and the backward arc have been accounted for. With k≥2 this is o(a²), at both credible calendars β=O(log(1/a)); arbitrary fixed engineering orders are possible by choosing k larger before the limit. Consequently an upper o(a²) for the signed gauge combination suffices to suppress the original fixed physical band of σ_p, by positivity and the uniform lower bound of b on it. It is not necessary to prove o(a²) for any of the individual gauge structure factors. A nonzero positive gauge combination alone does not give a lower bound on a sharp interval because of the other gaps. No positive q_r transfer is presumed. Markov is elementary here: the needed bound also follows directly by differentiating the finite Chebyshev polynomial; no complex continuation used.
+
+## 2. Genuine electric matrix on a growing physical circumference, tested without the R98 thermal tilt
+
+The following separate result uses the **original** Hessians, not the gauge replacement (A) at growing L. R98 weighted_compression_candidate §§2–4: near each temporal plaquette the sharp Peter–Weyl kernel k_J at J=ceil(β log(2+β)) satisfies sup|k_J/k−1| ≤ exp(2β) times the factorial/exponential-series tail O((2eβ/(J+1))^(J+1)) up to polynomial N prices. Hence on all temporal plaquettes the product RN factor differs from 1 in sup norm by at most
+    
+    δ ≤ N^{O(1)} exp[−c β logβ loglogβ]
+
+eventually; δ is independent of every mass source parameter. The axis-only finite model has Y=PXP, on the physical Gauss sector, the full Fock space and the finite set of electric spins; its actual first mass tangent is A_Y=V* A V as in R98, not PAP. Products of k_J are used for evaluating its own Z and Hessians, not for asserting an X eigenvalue gap.
+
+**Uniform native-bin comparison.** In original gauge variables, using Wilson Boltzmann factor and normalized by original Z, the absolute integrals of bare undivided one- and two-site differentiated Pfaffians at distinct source times are N^{O(1)}: on the common good set use |G|≤Cβ on both marks and bounded rank (uniformly bounded total variation of the original signed law); on bad use the R78 undivided degree ≤2 comass bound. No division by a bad Pfaffian. The absolute unmarked integral is likewise bounded. Multiplication by the mass-independent product RN factor costs δ times these bounds for the unmarked/marked integrals; signed centering, normalization and finite spatial and time sums cost at most N^{O(1)}. Thus uniformly on every grid bin and axis, the difference of distinct-time-only DFT susceptibilities of X and Y is ≤N^{O(1)}δ. The t=0 native contacts need neither a probability bound nor a definition in this comparison: they cancel exactly from every sum of bins with coefficients summing to zero, in each model separately. The same gap expansion holds for the finite model at distinct t (true A_Y, Gauss, all AP); there may be other equal-slice excess, constant in u, likewise canceled. Finite model need not be hypercubically invariant. Hence for any distinct native nonzero u_l, any ζ_l=z(u_l)/s_c and any m≥1, the positive rational bump
+    
+    b_c(s) = 4^m (s/s_c)^m / Π_{l=1}^{2m}(s/s_c+ζ_l)
+
+can be compared between the actual DC measures by error N^{O(1)}δ Σ|c_l|, where c_l=4^m(-ζ_l)^{m−1}/Π_{k≠l}(ζ_k−ζ_l). No analytic continuation or diagonal eigenvector matching. Compare each pair of measures over the same real cos/sin source at a fixed p. Both measures have mass ≤2N||A||² up to the harmless two-profile factor by (1−r^N)/(1−r)≤N; ||A_Y||≤||A||=O(N^{3/2}), so even total N^{O(1)} suffices.
+
+**Concentrated bump family.** We consider the growing-P calendar N^{-1}=36a². Fix a compact interval I=[c_0,C_0] (0<c_0<C_0<∞) in the variable s/a²; fix a multiplicative enlargement I_η=[c_0e^{-η},C_0 e^η] with η>0. For every requested D>0 choose m=ceil(K_D log N). Centers s_c/a² lie on a grid in log I of spacing comparable to 1/sqrt(m), including endpoints; there are O_I(sqrt(m)) centers. For each center use 2m distinct nonzero native axial frequencies, such that ζ_l∈[1,1+O(1/m)] and neighboring ζ_l differ by ≥c/m². To construct them, round target ratios 1+l/m² to the nearest accessible z(u)/s_c on the increasing small-u branch. Its local mesh is O(1/(Na))=O(1/P) = o(m^-2) on this calendar, uniformly on the compact range. Distinct within each bump suffices; duplication between separate centers does not matter. Consequently Σ_l|c_l|≤exp(Cm log m) and
+    
+    e^{-C} sech^{2m}( (1/2) log(s/s_c)) ≤ b_c(s) ≤ sech^{2m}((1/2)log(s/s_c)) .
+
+Indeed Π_l(1+(ζ_l−1)/(1+s/s_c)) lies between 1 and exp(C). The usual squared hyperbolic-secant peak has height 1 and width 1/sqrt(m) in log(s). The sum W(s)=Σ_c b_c(s) is ≥c>0 on I by a nearest center and is ≤C uniformly over all s: on a fixed neighborhood of the centers use the uniform Gaussian envelope sech^{2m}(v/2)≤exp(−c_I m v²) for bounded v and sum over the separated grid; outside that neighborhood bound by O(sqrt(m)) exp(−cm). Off I_η we have W≤O(sqrt(m))sech^{2m}(η/2). Choose K_D large enough for this times the polynomial mass bound to be O(N^-D). The exponential price from *all* residues and centers is exp[O_D(log N loglog N)], smaller than inverse δ, because β is proportional to log N with fixed positive coefficient, and loglogβ→∞. Thus, at J=ceil(β log(2+β)) on the growing-P calendar, for fixed I,η,D and all sufficiently large N,
+
+    σ_X(s/a²∈I) ≤ C_I σ_Y(s/a²∈I_η) + O_{I,η,D}(N^-D),
+    σ_Y(s/a²∈I) ≤ C_I σ_X(s/a²∈I_η) + O_{I,η,D}(N^-D).             (B)
+
+Constants multiplying retained mass can be independent of D. Fixed compact true physical log-gap windows h/a are equivalent after reducing an enlargement by a fixed factor, since 4sinh²(h/2)=h²(1+O(h²)) uniformly there. No equality of unsmoothed window masses lacking edge protection. No expensive increase of J to pay exp(Na) from the tilted characteristic function as in R98; unlike R98, this requires the dense *physical* nonzero frequency grid (fixed P is already covered by R98). Numerical implementation of residues directly is ill-conditioned, despite the analytic comparison. Finite dimension remains enormous; (B) is not a successful computation of the retained finite response nor an H3 bound. (A) and (B) are not interchangeable at growing m; (A)'s constants were fixed-order only.
