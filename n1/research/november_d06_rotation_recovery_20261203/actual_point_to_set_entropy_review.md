@@ -1,0 +1,13 @@
+# Independent mathematical and source-scope review — actual point-to-set entropy
+
+- Human operator Renko6626; native Dot root, native Astra point_to_set (area/point-to-set derivation and boundary audit), far_sources (far squared-tail check and independent future angular lane). Distinct native Astra r88_referee (not an author), r88_exact finite controls; root independently replayed. No Codex or human referee.
+- Input PR #303 `170968f581652c487be95fafcd88aba15c97b0f2`, Issue #300 D06 original Wilson–Majorana; frozen acceptance @496b64b7c802cf87e13431a8b22630ea45a352a2. R78/R85/R87 exact pins in proof.
+- Independent mathematical/scope PASS on final proof SHA256 `d7b895c530dbd1bd05dcca88c404802e2884ffd55586214f0b7b30a88425c23c`: "checked draft hash, rank cut/thin conditional information, finite alphabet posterior rather than TV of MGF, core translation to point-to-set, common-exterior conditional independence, masswise centered direct integral of averaged-kernel squared tail, and randomly shifted separator PSD decomposition. No blocking issue." The spectrum estimate is a frequency-average approximation, not uniform at low momentum; squared tail is of the averaged kernel and not average of squares. No claim of physical a^-3 source hierarchy or D06 completion.
+- Finite replay files `PointToSetAlgebra.lean` SHA256 b34354cb127640275e69b43bca6a602dc413562fe78af42cfff5b96d126ff085; `verify_point_to_set.py` SHA256 74ec4e006fca51f4b1d8bd9ef60aa8cd4c463fc00ad96b95b18fa2a9884b0728. Implementer and root commands:
+  ```
+  python3 -I -B verify_point_to_set.py
+  cd lean-tools/audit
+  PATH=.../lean-tools/lean-4.36.0-linux/bin:$PATH lake env lean -t0 -DwarningAsError=true /absolute/path/PointToSetAlgebra.lean
+  ```
+  Final root replay exit 0. Eleven Lean4.36 helpers, ten standard [propext, Classical.choice, Quot.sound], one [propext, Quot.sound], no sorryAx. Seven exact finite suites PASS: cut-rank and Gram-rank, spectral counting layer, entropy factors and projection, mixed-mass Bessel, periodic cube counts/reader separation, finite-bin resampled posterior KL and conditional-Jensen error, translated-grid spectral PSD minorant in Q(sqrt(2)) on rational Ising example. These are finite algebra checks, not formalization of interlacing, full probability proof or physical continuum uniformity; no repo-wide CI claim.
+- Only actual selected/averaged strict-subpole scalar source: microscopic boundary entropy O(|boundary| logbeta), source point-to-set variance O(beta² logbeta/b), prior covariance O(beta² logbeta/d) and far squared-tail O(beta^(47/16) logbeta/b). Positive conditioned-interior spectral approximation, not a full covariance bound at physical scale. D06 remains open, no score/G/other-owner edits.
