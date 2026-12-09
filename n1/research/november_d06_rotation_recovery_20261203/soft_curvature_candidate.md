@@ -1,0 +1,55 @@
+# R110 candidate: genuine first native block preserves a soft gauge singlet, but not a nonzero overlap with a fixed first-Born insertion
+
+D06 Issue #300, draft PR #303, original Wilson–Majorana only. Input R109 frozen at 14cff7c154226b0d755d6399a4a3b4127a019de0. Uses R108 maxwell_candidate_review.md blob 0cee3611e3f4d93961cd79ee28bb7afa006e6558 and independent b72b51d9b0e128de38f3452e3b5c7c88c36cb796, R94 far_candidate.md 690f98573a880ecdf6849b63c49adbe3049f7804 and R95 actual_q_candidate.md d2d8f7ce29ac3bdb404f8f8afe682192ce0c7d5e. Intersect their hypotheses: compatible ternary partitions, all-AP, K_calendar=1, N divisible by 3, β=4 log N, strict subpole strip −b₂/β≤m≤−b₁/β with 0<b₁<b₂; one actual normalized 81-path gauge kernel with stiffness β and retained Majorana auxiliary integrated out. Primary probability is the native positive compressed representative μ_r K. Positive normalized absolute vacuum and signed cylinder readings distinguished below.
+
+## 1. Exact Fourier tensor of the fixed-array limiting law
+
+Work after the R108 fixed-stencil limit in 4D. Per color S_X is F of the oriented 81-offset averaged translated 3×3 fine filling; Y=S+2dG, independent coarse iid edge normals G, fine F covariance 4Π (closure of exact two-forms, no harmonic atom). Fields here are vectors on the six positive oriented anchored faces, with three independent copies for color. For k in the principal coarse Brillouin zone, p_j=(k+2πj)/3, j∈{0,1,2}⁴, periodic representatives; ω_i(p)=exp(ip_i)−1, d(p)a=ω(p)∧a. In the positive-wave convention set s_i=1+exp(ip_i)+exp(2ip_i), g=∏s_i/81 and A(p) diagonal with entries g s_i s_j on faces ij. Summing over the fills gives these multipliers; pushing Fourier measure through p↦3p gives the 1/81 Jacobian:
+   
+    Σ(k)=4/81 Σ_j A(p_j)Π(p_j)A(p_j)*,    Σ_noise(k)=4|ω(k)|²Π(k).
+
+The noise identity follows from ω∧ and its adjoint: dd* has eigenvalue |ω|² on im d and vanishes on its orthogonal complement. For k≠0, every alias maps im d(p) to im d(k), even when some s_i=0: A(general exact ω(p)∧b)=g ω(k)∧diag(s_i)b. Thus ΠΣΠ=Σ. Principal branch |p_i|≤π/3 has |s_i|=1+2cos p_i≥2; g≠0 and that map is onto im d(k) because diag(s_i) is invertible. Restricted smallest singular value of A on im d(p) is at least min_ij |g s_i s_j|≥64/81. On im d(k), AΠ(p)A* consequently dominates (64/81)² I; this uses singular values of the onto restriction, not an assumption that A and Π commute.
+
+A sharp uniform upper bound follows by first using Π(p)≤I inside every alias. The resulting diagonal, divided by 4, equals (1−4z_i/27)(1−4z_j/27) on each face ij, z_l=2−2cos k_l. Indeed the unnormalized triple alias sums of |s_l|² and |s_l|⁴ are respectively 9 and 3(19+8cos k_l); multiply two of each kind and divide by 81³. Each diagonal ≤1, and the signal is supported on im d(k). Near zero each |s_i|/3≥1−k_i²/27 (principal branch only), so min_ij |g s_i s_j|/9≥1−2|k|²/27 by product of six factors. Taking only principal-alias contribution yields, for k≠0,
+
+    4(64/729)² Π(k) ≤ Σ(k) ≤ 4Π(k)                      (entire zone),
+    4(1−2|k|²/27)² Π(k) ≤ Σ(k) ≤ 4Π(k)                 (near zero with positive bracket).
+
+This controls all complex polarizations and improves an uncentered O(|k|) phase comparison: the noise share on the closed sector is |ω(k)|²(1+O(|k|²)), uniformly in direction. On k=(t,0,0,0), nonzero t, type 12, only the three axial aliases survive; Π₁₂,₁₂=1 and A₁₂=s₁², giving Σ₁₂,₁₂=4(1−4z₁/27), noise 4z₁. Statements at k≠0 use this continuous representative; no torus-zero or single-axis atom is introduced. The one-plaquette 95.5% fresh variance of R108 integrates over *all* k and is consistent.
+
+## 2. Finite-cutoff gauge singlets: not an unobservable fine-chart oracle
+
+Take a fixed real nonzero ψ∈C_c^∞(ℝ⁴) and h_L(X)=L⁻²ψ(X/L) on positive type12 coarse faces only. Hold L fixed first. Denote by S_X also its deterministic filling. At fine cutoff build a finite connected fine tree in a box containing the supports and paths, with common coarse-lattice root; define X_N=Σ_X h_L(X)√β Σ_f S_X(f)u(U_f transported to root along the fine tree). Build Y_N=Σ_X h_L(X)√β u(V_X,12 transported to this root along a deterministic tree of **retained V links only**). Fills require transport of each fine plaquette separately. Squared norms are gauge-invariant, respectively U-only and V-only. In the common fine-tree chart the transformed coarse links are 1+O_{L,p}(β⁻¹/²) in every finite moment by the R108 mode+innovation argument. Hence the product along each fixed retained tree path differs from 1 in L^p by O_{L,p}(β⁻¹/²) (unitary telescoping); conjugating a √β-scaled coarse plaquette changes its vector by o_{L^p}(1) using its bounded higher moment and Hölder. The common root rotation does not change norms. Changing the rooted fine tree on any fixed patch likewise conjugates its marked plaquettes by a fixed rooted-loop word 1+O_{L,p}(β⁻¹/²), up to one common rotation. No uniform path estimate in L is needed or claimed.
+
+The joint finite-array theorem supplies X_N,Y_N→X,X+W in all fixed moments, with independent centered isotropic three-color normals of per-color variances s_L=〈h_L,Σ h_L〉 and w_L=4||d* h_L||². Since h_L varies on L, w_L=O_ψ(L⁻²) by finite differences. Fourier scaling gives
+
+    s_L → s_*=4∫ |ψ̂(u)|² (u₁²+u₂²)/|u|² d⁴u/(2π)^4 >0.
+
+Indeed ĥ_L(k)=L²Σ_n ψ̂(L(k+2πn)); tails n≠0 vanish in L² on the Brillouin cube by Schwartz decay. Rescale and bound Σ≤4I. Π₁₂,₁₂(u/L)→(u₁²+u₂²)/|u|² a.e.; positivity since ψ̂ nonzero in L² and the transverse exceptional plane has measure zero. This smeared statement does not use a single plane-wave/harmonic zero mode.
+
+Put A_N=|X_N|²−E|X_N|² and C_N=|Y_N|²−E|Y_N|². Wick gives limiting Var(A)=6s_L², Cov(A,C)=6s_L², Var(C)=6(s_L+w_L)². For large L use t_L=s_L²/(s_L+w_L)² as the scalar slope; the actual V-measurable predictor t_L C_N yields
+
+    limsup_N E|A_N−E[A_N|V]|² / Var(A_N)
+          ≤ 1−s_L²/(s_L+w_L)² = O_ψ(L⁻²).
+
+N→∞ at *fixed L* first; then L→∞ gives zero. Conditional expectation under the finite laws need not itself converge: this is merely projection against an explicit V-only observable. The best scalar Gaussian predictor is also the full one given that one limiting three-vector Y, by Gaussian regression, but this is not needed and is not equality for all V. A cutoff-uniform strict contraction on **all** gauge-invariant fine scalar probes therefore cannot hold for this first positive native channel. The same positive statement holds for the true **normalized absolute** vacuum jointly with K: R78/R108 superpolynomial variation comparison, fixed L polynomial supremum of the explicit products, means and variances; reapply the unconditional projection inequality under that positive law. The conditional projection of a signed law is NOT interpreted probabilistically. True signed expectations of the explicit centered squared difference have the same fixed-L limit. This is a growing size in the *limiting lattice field*, not a theorem at L≍N or any prescribed joint scaling.
+
+## 3. Two distinct source tests: local bare energy and first Born
+
+At a single native positive coarse rim P let p=〈S_P,ΠS_P〉∈[0.18781494,0.18959524] by R108 and c_f=〈δ_f,Π S_P〉. Since ||S_P||₁=9 and p=Σ S_P(f)c_f, some **fixed fine face f from the filling** has |c_f|≥p/9. The local energies U=β I(U_f), V'=β I(V_P), I(W)=1−Re W are gauge singlets. Exact identity βI=|√βu|²/8+βI²/2; bounded chord moments imply the last term goes to zero in L². Wick now gives Cov(U,V')→(3/2)c_f², Var(V')→(3/2)(p+4)². Consequently for any σ-field observing all four retained edges,
+
+    liminf_N Var(E[U|observed]) ≥ (3/2)(p/9)^4/(p+4)^2 >1.6×10⁻⁸.
+
+Genuine positive microscopic local neutral information; NOT an assertion that a pre-revealed fine collar lacks this information. No inference for f distant from P.
+
+By contrast the particular macroscopic-soft singlet C_N from §2 has vanishing sequential overlap with the actual β-scaled first traced Born insertion B_x of R95 at fixed x, even though the singlet itself is recoverable. Define the centered unit-variance comparator Z_{N,L}=C_N/√Var(C_N) for large L,N. Then on the strict calendar,
+
+    lim_{L→∞} limsup_{N→∞} |Cov(β B_x, Z_{N,L})| = 0.
+
+Proof: the R95 sum βB_x=Σ_e c_e(N,m)|√βu(U'_e)|² in the source's own rooted chart has uniform L² tail O(R⁻¹/²) after d_e>R. This costs at most that same constant in covariance with Z, independently of N and L. Fixed R leaves finitely many edges, coefficients bounded uniformly (no limiting coefficient or sign needed). For such an edge, R95 fixed-chart strip Stokes identifies its squared vector with |F(S_e)|² in joint finite moments with the R108 arrays. When source and §2 trees differ, squared vectors are invariant under the single relative root rotation, and finite conjugating paths change the fine **plaquette** vectors by o(1); S_e is still the R95 chart's own fixed strip. Under the limiting Maxwell field the per-color cross covariance with Y(h_L) is 4〈Π S_e, S(h_L)〉, as G is independent. Here S maps coarse tests to fine filling chains, ||S||≤1 on ℓ² by the diagonal unprojected alias computation of §1 (without the 4); direct finite-stencil overlap also supplies boundedness. h_L⇀0 weakly in coarse ℓ²: uniformly bounded norm, each entry→0, density of finite support. Therefore 〈S*Π S_e,h_L〉→0 for every fixed e. Wick makes the covariance of the squared vectors six times the squared per-color cross covariance; division by √Var(C_N) is safe in the sequential limit since s_*>0. Sum the fixed R terms, then take R→∞. All estimates concern unconditioned products; transfer to the normalized absolute or signed fixed-cutoff cylinder readings of the bounded first-Born mark follows by polynomial sup/TV restoration (the physical conditional claim uses positive laws only). In particular this controls relative to a unit soft probe, not relative to the unknown variance of the complete mass source.
+
+Analogously a **fixed local retained energy** can test the first Born, with limiting finite-fan covariance 12Σ_e c_e^0〈S_e,Π S_P〉² when the R95 flat coefficients converge: no symmetry here forces nonzero. The soft-probe vanishing above requires neither that convergence nor cancellation among coefficients. The R96 interacting remainder estimate ||q−s₀−B||₂≲β⁻¹¹/²⁰ on the controlled reading does not pay the β normalization: residual size bound after scaling β is O(β⁹/²⁰). No result for full physical q, its contact subtraction, a source smeared jointly with L, or its conditional mean or covariance at physical separation. This does not close or refute H3, does not alter score or G.
+
+## Checks and boundaries
+
+verify_soft_curvature110.py: independent exact rational/Laurent arithmetic of all six tensor alias diagonals, uniform principal floor, Wick moments and local positive floor. SoftCurvature110.lean: exact decimation/cochain intertwining, scalar alias arithmetic and bounds, regression completion and Wick coefficient algebra; not an end-to-end Lean formalization of the Wilson theorem. No new simulation, no phenomenological fit.
