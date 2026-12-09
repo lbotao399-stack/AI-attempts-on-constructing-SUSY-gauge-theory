@@ -1,0 +1,20 @@
+# Original physical source-excited high-electric-spin tail at a vacant midpoint cut
+
+D06 Issue #300 / PR #303; Renko6626, Wilson–Majorana. Native Astra candidate for independent mathematical audit. Frozen prerequisites and notation: low_residual_candidate.md, Git blob bd497343ac980e7adf52aca1b08a907980861da6, SHA256 50b3a882bfaffbe7ec46f84941da45a12b0479bf47180b15e1e11b6c1a62afed, §I; original PR #303 58561f4124ec25b2ad27c12d444fca82788bb009, R78 and R89 references therein. No Codex, external actions, or D06 closure.
+
+## Claim and proof: high electric spin in an *original*, source-excited physical cut is superpolynomially rare
+
+No change of the original transfer or normalized thermal state in this conclusion. Fix a single temporal interface (on any one axis). Use only the replacement of I on its temporal plaquettes; all other time steps and *all* spatial plaquettes are original. Choose the same irrelevant scalar normalization in K and its one-step truncation K_J. In the full midpoint Hilbert space K=K_beta and K_J commute and are diagonal in link electric irreps. The one-link convolution coefficients of K−K_J are nonnegative, because each of the omitted Taylor terms (1+t)^n has nonnegative character coefficients and the series converges uniformly; the same order holds on their link products by multiplication of nonnegative eigenvalues. K has strictly positive coefficients at every j. Define D_J as the diagonal multiplier by the product eigenvalue ratio K_J/K, not an unbounded inverse applied to arbitrary vectors. It commutes with Gauss, obeys
+    K^(1/2) D_J K^(1/2)=K_J,   0<=D_J<=P_J<=I,
+where P_J is the simultaneous electric-spin projection j_e<=J/2 on every spatial link at the interface, tensored with the identity on all matter. The original configuration-space ratio R_cut is the product of E_J(t)/exp(beta t) over O(N³) temporal plaquettes at this single step; 0<=1-R_cut<=O(N³) (2e beta/(J+1))^(J+1)=sp on every field. These are *two different* order statements (operator positivity in Fourier space and relative approximation in configuration space); neither alone suffices.
+
+Inserting D_J in the original midpoint trace exactly changes the single electric factor by the first displayed identity; the other midpoint halves and the AP/Gauss projection are unchanged. In particular, with the original positive physical midpoint step X and actual signed normalization Z in transfer units,
+    0 <= Tr[(I-P_J)X^N]/Z <= Tr[(I-D_J)X^N]/Z
+       = omega(1-R_cut) <= ||omega||_TV sup|1-R_cut|=sp.
+The inequality is trace order against a positive operator, not a claim [P_J,X]=0.
+
+More importantly, let H be a bounded gauge history strictly inside an original half-cylinder of N/2 time steps, B_H its unnormalized open midpoint operator. At the second half use the native reflected conjugate history Theta H, making the original source-pair numerator the positive Tr(B_H B_H^*) in the orientation considered. Either vacant closing cut may be selected, reversing the product if necessary. Then identically
+    0 <= Tr[(I-P_J)B_H B_H^*]/Z <= Tr[(I-D_J)B_H B_H^*]/Z
+       = omega[(1-R_cut) H Theta H]
+       <= ||omega||_TV ||H||_infty^2 sup|1-R_cut| .
+Thus the original *absolute normalized source-excited weight* outside the simultaneous slice cutoff is sp even for polynomially bounded complete q_r histories and normalized spatial Fourier sums of them, at any displacement inside the half from the vacant cut. No division by a possibly tiny source norm, no inference for a cut passing through a source, and no requirement that an arbitrary unreflected pair is positive. For an arbitrary pair of bounded half-histories, control of inserting I-P_J at a vacant cut follows by Hilbert–Schmidt Cauchy–Schwarz with the two separately reflected bounds, if desired. This directly controls high electric-spin weight of the original physical scalar correlation, not only the alternative X_J's finite dimensionality. It does not control its projection to the intermediate *transfer-energy* window within the low-spin sector. In the absence of a further source-specific gap or matrix-element estimate that remains the hard wall.
