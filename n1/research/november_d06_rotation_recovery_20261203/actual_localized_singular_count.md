@@ -1,0 +1,38 @@
+# D06 R93: Additional power gain by localizing the ORIGINAL singular projector (candidate for independent review)
+
+Input and scope: PR #303 761f6f87a74ded415d480d4c0870606ce7372f6e, D06 Issue #300, human operator Renko6626, native Dot Astra r93_green. This note takes the verified rooted strip and Born identities from [actual_rectangle_scalar_comparison.md](actual_rectangle_scalar_comparison.md), especially (1)–(5), for the actual R78 positive ensemble, all-AP Wilson–Majorana, strict subpole m. Gated quantities are set to zero outside A. Pinned inputs: [R92 rooted Green](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/761f6f87a74ded415d480d4c0870606ce7372f6e/n1/research/november_d06_rotation_recovery_20261203/actual_rooted_green_comparison.md) (55194eedbca562472f73a3b4018121023c26d23e), [R92 kinetic-density bound](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/761f6f87a74ded415d480d4c0870606ce7372f6e/n1/research/november_d06_rotation_recovery_20261203/actual_mass_energy_split.md) (31304e5e7e779bdabe0a9babdd3c18642a537c34). The following analytic cutoff choices depend only on beta, **not on selection of different masses or histories**. We show local L¹ fluctuation <=C beta^-28/53, and L^(3/2) <=C beta^-21/40. This is not physical H3.
+
+Let t be a small scale with 1/N << 1/beta << t, L=ceil(C0/t), C0 a sufficiently large fixed constant, and S/t -> 0. Let P be the spectral projector of |H| into [0,s] on A, with r(s)=E tr(P)/V; use s up to 2S and zero below the gap c/beta. The fieldwise magnetic kinetic-density bound from R92, **before** taking its crude rank upper bound, is
+    sum_z rho_P(z)^(3/2) <= C tr[(W+N^-2)P] <= C s tr P .
+Indeed Re<Dv,v>=m||v||²+<Wv,v> and ||Dv||<=s||v|| on P, with s>=c/beta and |m|~1/beta. Off the gate P=0. Averaging and translation imply ||rho_P(z)||_(3/2) <= C(s r(s))^(2/3). R92 also gives r(s)<=Cs².
+
+Use the normalized translated windows chi_j(z)=w((z-j)/L)/(sum_k w((z-k)/L)^2)^(1/2), one per lattice center j, with smooth compact bump w supported in a unit cube, nonzero in a half cube. Include centered torus representatives and periodic extension. The denominator is independent of z by translation and comparable to L² in 4D; sum_j chi_j(z)²=1, sum_j |chi_j(z+e)-chi_j(z)|²<=C/L², and sum_j chi_j(z)² over any set of centers is <=1. For root j let U_j implement the R92 tree gauge; put H_j=U_j H U_j^*, the same all-AP stencil in that rooted color gauge (any local seam signs are the same on H_j and H0), P_j=U_jPU_j^*. Define Z_j=chi_j U_jP, maps full state space into the rooted coordinates. Sum_j ||Z_j||_HS²=tr P. Let F=1_{|H0|<=t}. Since U_j P U_j^*<=I, ||F Z_j||_HS²<=tr(F chi_j²); sum over j <=tr F<=CVt⁴ via free mesh. For the complement,
+    ||(I-F)Z_j||_HS² <= t^-2 ||H0 Z_j||_HS²
+    H0 Z_j = chi_j U_j H P + [H_j,chi_j] U_jP - (H_j-H0) chi_j U_jP .
+The sum of squares of the first component is <=s² tr P. For the commutators Cauchy over the finite hopping stencil at each row, unitarity of link/spin-bounded coefficients, and sum_j |chi_j(z+e)-chi_j(z)|²<=C/L² bound the sum by C L^-2 tr P. Root rotation does not affect the site HS densities.
+
+For the third component each row involves finitely many edge errors times chi_j(z') and (U_jP)(z',:), whose squared row-HS norm is rho_P(z') (P projector, P=0 outside A). At each such z', a nonzero cutoff restricts its distance from j to <=C L. Interpolation in (1) at t_moment=6 using k=30 gives theta=2/7 in the L² estimate and 1-theta=5/7 in the L³⁰ one. Thus ||U'_{j,e}-I||_6 <= C beta^-1/2 L^(6/7). Holder for the **same history** gives E[||U'_{j,e}-I||² rho_P(z')] <= C beta^-1 L^(12/7) s². More sharply, using the above fieldwise Rumin form, the RHS is C beta^-1 L^(12/7) (s r(s))^(2/3). Squaring the finite row sum and summing j,z' with weights chi_j(z')² multiplies this last bound by at most C V. Consequently, with A_t=beta^-1 t^(-26/7),
+    r(s) <= C t⁴ + C[(s/t)^2+(Lt)^-2] r(s) + C_(C0) A_t (s r(s))^(2/3) .
+The commutator constant does not depend on C0. Choose C0 large once, then beta large so 2S/t is small. Absorb the middle term. Young with conjugate exponents 3/2 and 3 absorbs half the remaining r(s) and yields
+    r(s) <= C min(s², t⁴ + A_t³ s²).                               (8)
+No deterministic rank improvement per history, no probability union bound, and no independence are asserted.
+
+## Dyadic Born remainder with (8)
+
+Let P_s now be a single dyadic true band [s,2s), in root x gauge and zero on the bad gate. At every site z the diagonal density is gauge invariant, so E||P_s E_z||²_HS<=r(2s) regardless of x. Its L³(HS) norm is <= C(s r(2s))^(1/3)<=Cs by the same Rumin bound and old r(2s)<=Cs². To bound P_s H0^-1 E_x (extended free column) in L³, split at R=ceil(s^-1/2). Minkowski and sum_(d<=R)(1+d)^-3<=CR bound the near norm by C R s; the far piece is at most the unprojected HS norm <=C/R. Thus || ||P_s H0^-1 E_x||_HS ||_3<=C sqrt(s), also in L². This step does not apply translation rank directly to a nonlocal free column in a moving rooted basis.
+
+In P_sY=H'P_s H0^-1E_x-P_s E_x on the gate, the first contribution to s^-1||P_sY||² in both L¹ and L^(3/2) is now <=C s². For the second contribution use respectively r(2s)/s and C s^(-1/3) r(2s)^(2/3). Summing s up to S dyadically with (8), summing below t² using Cs² and above t² using the improved RHS, gives
+    L¹ low remainder       <= C [ S² + t² + A_t³ S ],
+    L^(3/2) low remainder  <= C [ S² + t² + A_t² S ] .
+Indeed sum s^-1 t⁴ above t² is <=C t²; sum s^(-1/3) t^(8/3) there is also <=Ct². Sum A_t³s or A_t²s up to S geometrically. The high remainder costs C beta^-1/S by the fixed second or third moment of Y; the traced Born linear term costs C beta^-1. The protected R78 polynomial scalar q_r approximates the actual inverse mark on the common good event and is polynomially bounded on its sp complement; do not restore the ungated inverse.
+
+* In L¹ choose t=beta^-14/53, A_t=beta^-1/53, S=beta^-25/53. Then t²=A_t³ S=beta^-1/S=beta^-28/53 and S² is smaller.
+* In L^(3/2) choose t=beta^-21/80, A_t=beta^-1/40, S=beta^-19/40. Then t²=A_t² S=beta^-1/S=beta^-21/40 and S² is smaller.
+
+In both cases t²<<S<<t, with all cutoffs well above the native gap and well inside the AP mesh. Independent choices of auxiliary t,S in two estimates of the SAME actual observable change neither mass nor regulator. We obtain on the whole strict strip
+    ||q_r-s0||_1<=C beta^-28/53,     ||q_r-s0||_(3/2)<=C beta^-21/40 .
+Combining the second estimate with the first-resolvent L^p estimate C_p beta^-1/2 sqrt(1+log beta) for any fixed 2<p<3 proves, by interpolating at p=2 towards the limiting weight of 1/2, for every fixed eps>0,
+    Var(q_r)<= C_eps beta^(-41/40+eps).
+The eps cannot be dropped by this interpolation. For a single explicit exponent instead, interpolating against p=5/2 uses L^(3/2) weight 3/8 in L² and gives beta^(-1-3/160)(1+log beta)^(5/8) for the variance.
+
+Use R92's undivided signed source/pressure endpoint comparison as before. Uniform L¹ error is beta^-28/53, hence M_m<=C beta^25/53 mass-averaged and at a common R87-refined positive-fraction selection. Neither a Ward root nor a bound at ALL masses follows. Consequently the full squared covariance sum is <= C_eps beta^(-1173/2120+eps) at the common selection and averaged after *separate* mass centering; the R61 guarded physically normalized near-window may use T=floor(a^-1/2 beta^(-25/212-eta)) with error O_F(beta^-4eta). H3 at positive physical separation, tuned trajectory, route score and physical scaling gain remain open. No claim of optimal exponents.
