@@ -1,0 +1,53 @@
+# R99 unreviewed candidate: local polar mass-trace component and its original forward transfer spectrum
+
+D06 Issue #300 / PR #303, original Wilson–Majorana, Renko6626. Native GPT-6.2 Astra derivation only, not yet independently reviewed or formalized. Follow R90 actual_mass_slice_residual.md §1–2 (full Fock complement, actual physical midpoint X, native polar unitary U), frozen original all-AP strict subpole, R84 all fixed plaquette moments cf52da0f11cb1dcbb2e4d67114d0d55b6ec9bca9, R94 actual Gaussian law 690f98573a880ecdf6849b63c49adbe3049f7804 (covariance 4P and no harmonic residue), R95 quantitative Maxwell 501831e0ab5fa1987532bb0e93731e3199a712a7, R78 bounded original signed comparison 69cec95f49d52927e6a12e564e7cd27e2de68d43, and the independently reviewed R98 local electric-gap construction. This is now about a component of the actual mass source, not a generic auxiliary gauge observable. No full A_f estimate, physical-gap estimate on a varying a-scale, H3 or route/score claim.
+
+## 1. Actual source trace and its true transfer spectral weights
+
+Use R90 additive mass coordinate x=1+m, B=xI+W_s, 6 spin-color modes/site. The physical local normalized mass insertion from its full hole Fock tangent has gauge scalar component
+
+    g_y=(1/2)tr_6 B^{-1}(y,y),     g^hat_y=U^*g_y U.
+
+It is the literal scalar part of A_{delta_y}, not the Fock trace in the thermal density, and no change of occupation has been made. Let Q_y=beta(g_flat-g_y) on the spatial slice of interest, with g_flat the actual identity-link value on the same spin torus. Let A^g=U^*(Q_y-E_omega Q_y)U; it is minus beta times the centered scalar component of the actual A_{delta_y}. R90 polar identity X^{1/2} U^*g U X^{1/2}=K^{1/2} Cg K^{1/2} for scalar gauge multiplication g makes distinct integer-time autocorrelations exactly the original signed readings of two spatial marks Q. Coincident time is exactly the original one-slice square by U's unitarity. These identities include the same thermal centering, no completed-source denominator and no [g^hat,X]=0. Thus with p_i=lambda_i^N/Z the actual positive centered spectral pair formula c_N(t)=sum_ij p_i (lambda_j/lambda_i)^t |(A^g)_{ji}|^2 holds for 0<=t<=N. At each finite cutoff A^g is bounded (its sup can grow in beta); no domain issue. This applies to the trace component at a local site, not yet R90's V_s^{-1/2} transverse Fourier sum.
+
+## 2. Local Maxwell limit with the entire spatial walk series
+
+For a based closed spatial nearest-neighbor walk gamma of length n from y, set c_gamma(x)=(x+3)^-1 [2(x+3)]^-n. R90 walk identity reads g_y=sum c_gamma(x) sigma_gamma Tr_Ad U_gamma on the actual AP spatial shifts. For n<N no winding and sigma=+1. The sum of absolute length-n coefficients <=C rho_0^n, rho_0<1, for all admitted m, since there are at most 6^n based walks. Ignore n>=N at cost C beta rho_0^N in deterministic sup; all winding or long contractible paths are included in that error.
+
+For each fixed closed walk in the infinite spatial cubic lattice choose one oriented integer plaquette filling h_gamma (a finitely supported real spatial face vector). Such filling can be constructed by coordinate swaps/cancellations, with total multiplicity O(n²), support within Cn. The lattice holonomy is a product of conjugated elementary faces, each repeated according to that filling word. At every fixed n, R94 rooted fundamental transports converge to I on each fixed read chart in all fixed Lp. Taylor telescoping of this fixed unitary word in a common root gives sqrt(beta) u(U'_gamma) = sum h_gamma(p) F_p + o_{Lp}(1), where U=tI−i sigma.u/2, F=√beta u, and inverses carry the corresponding orientation sign. This follows from the finite product remainder O(sum_{i<j}||U_i-I||||U_j-I||), with conjugating prefixes approaching I; no uniform expansion on all walks is postulated.
+
+Exactly 3−Tr_Ad U_gamma=4(1−t_gamma²)=|u(U_gamma)|². Hence beta times the loop deficit converges in every fixed moment to |F^0(h_gamma)|² for the three-color Gaussian curvature F^0 from R94. Independently, for ALL short walks the unitary telescoping chord and R84 plaquette moments give ||beta(3−Tr_Ad U_gamma)||_p<=C_p n^4 (use the O(n²) number of factors and their L^{2p} fundamental chord norms O(beta^-1/2), conjugation invariant). Therefore geometric summability controls the full tails uniformly in N,beta. The same bound in the limit follows from ||h_gamma||_2<=||h_gamma||_1<=C n² and the covariance operator norm<=4. Fix a length cutoff, take the fixed-offset joint moment limit of the finite family, then send the length cutoff to infinity; this proves convergence for the entire walk sum, with no growing-dimensional Gaussian claim. Since m→0, c_gamma(x)→c_gamma(1)=4^-1 8^-n. Jointly at any fixed spatial or time offsets, Q_y tends (with all fixed joint moments) to
+
+    Q^0_y = sum_gamma c_gamma(1) |F^0(h_gamma at y)|².
+
+The representation does not depend on the chosen filling in the limit: two fillings differ by a closed finite 2-chain, pairing to zero with the closed Gaussian 2-form by a finite cubical 3-chain boundary. For the comparison with the signed law, Q_y has deterministic sup O(beta) from bounded inverse B^{-1}, so R78 restoration controls every fixed product and centering before passing to limits. In particular c_N(t)→k(t)=Cov(Q^0_(0,y),Q^0_(t,y)) for every fixed integer t>=0. k(0)>0: quadratic Gaussian Wick norm is nonnegative, and the single elementary-square contribution has strictly positive variance since P_pp=1/2. This is already a nonzero microscopic thermal variance limit of an actual source component, strengthening a mere logarithmic lower bound.
+
+## 3. Explicit nonnegative two-frequency spectral measure for the true trace component
+
+For a fixed spatial momentum p in [-pi,pi]^3, write omega_l=exp(i p_l)-1, D_s=sum_l |omega_l|², E(p)=arcosh(1+D_s/2). On the three oriented *spatial* face types define the Hermitian positive matrix
+
+    M(p)=(omega_s wedge contraction(conj omega_s))/(2 sinh E(p)).
+
+Set M(0)=0; ||M||=O(|p|) near 0, bounded across the real torus. The spatial-spatial block of R94 P's four-dimensional Fourier symbol has numerator omega_s wedge contraction(conj omega_s), independent of k_0, and denominator D_s+2−2cos k_0. Consequently its exact temporal Fourier coefficient is M(p)e^{-|t|E(p)}, **including t=0 with no missing contact term**. Let h_gamma(p) be the three-color-independent spatial face Fourier coefficient vector of the filling, in its stored-by-base convention. Use the Fourier sign so the bilinear coefficient K_gamma,delta(t)=<h_gamma,P(t)h_delta> is
+
+    K_gamma,delta(t)=∫ h_gamma(p)^* M(p) h_delta(p) e^{-|t| E(p)} dp/(2pi)^3.
+
+This is real by p→−p symmetry; if the Fourier convention reverses the time displacement the result is unchanged. The Gaussian field covariance is 4 per color times K, and Wick for two norms squared gives
+
+    k(t)=96 sum_gamma,delta c_gamma c_delta |K_gamma,delta(t)|².
+
+The factor 96=2*3*4². Write W_gamma,delta(p)=h_gamma(p)^* M(p) h_delta(p). At any finite simultaneous walk cutoff, W(p) is positive semidefinite; so is W(q). The double Fourier integrand
+
+    S(p,q)=96 sum_gamma,delta c_gamma c_delta W_gamma,delta(p) conjugate(W_gamma,delta(q))
+
+is a nonnegative real number after summation: it is 96 Tr[V(p)V(q)] for V(p)=diag(sqrt(c)) W(p) diag(sqrt(c)). For arbitrary lengths the sum converges absolutely and uniformly by ||W_gamma,delta||<=||M||||h_gamma||_1||h_delta||_1 and sum c_gamma n^4<infty. Hence S>=0, with S=O(|p||q|) near (0,0). The candidate forward spectral measure on r in [0,1] is the pushforward of S(p,q)dpdq/(2pi)^6 under r=e^{-(E(p)+E(q))}; it has all integer moments k(t), including mass k(0)>0. This is a two-frequency statistical law, NOT a two-eigenparticle identification.
+
+We can recover this measure from the actual many-body spectrum without requiring a uniform inverse-beta temporal estimate. First use k(t)→0 as t→∞ in the limiting Gaussian law by dominated convergence (zero momenta measure zero). For fixed L and any N>=2L the positive pair representation is symmetric t↔N−t and, grouping forward/backward pairs, c_N(t) is nonincreasing for integer 0<=t<=floor(N/2): r^t+r^{N−t} is nonincreasing there for r<1, and equal blocks are constant. Then limsup_N c_N(floor(N/2))<=k(L); sending L→∞ proves it tends to 0. For every fixed t the whole strict backward contribution, and separately all equal-energy blocks, are bounded by c_N(floor(N/2)), by swapping ordered i,j as in R98 local electric spectral law. Define positive forward measure including ties on r in [0,1] exactly as there. All its moments converge to k(t); the total masses converge and compact Hausdorff moments identify the unique weak limit above, with no missing atom at r=0 or 1. This uses the actual original X and A^g, not merely a surrogate finite kernel. Limit dimensionless positive gap E_total=−log r lies in [0,2arcosh 7].
+
+If desired the limiting small-gap coefficient is explicit in lattice units. For p=g r n with n on S², E(p)=gr+O((gr)^3), M(p)=gr(n wedge contraction(n))/2+O((gr)^2), h_gamma(p)→a_gamma:=h_gamma(0) (integer signed coordinate-plane area). The mean of n wedge contraction(n) on spatial 2-forms is (2/3)I (rank 2 among 3, rotational invariance). Angular integral with dOmega/(2pi)^3 gives M(p)/|p| average I/(6pi²). Dominated convergence after rescaling p,q by g follows from geometric path summability and the O(|p||q|) bound; the radial domain tends to r+s<=1. Thus the limiting measure of [0,g] is asymptotic to
+
+    g^8 / (420 pi^4) * sum_gamma,delta c_gamma c_delta |a_gamma dot a_delta|²,
+
+using 96*(6pi²)^-2 times radial integral 3!3!/8!=1/1120. The coefficient is positive by a single elementary square and finite by the walk tail. This coefficient has not yet been independently checked; do not claim a finite-N g~a asymptotic from this limiting formula.
+
+**Next attack and limitations.** Try the R95 fixed-coordinate Wick recurrence with full walk truncation n~C log(beta), then control all rooted conjugation/remainder terms quantitatively, in particular against the other true mass-source insertion. This candidate proves only fixed-offset convergence and a microscopic forward gap spectral limit. It does not presently prove a quantitative uniform physical middle-band estimate, a V_s^{-1/2} Fourier bound, or any result about the full A_f: its polar-transported traceless Fock component can cancel the gauge scalar component, even exactly within a given transition window. No lower bound for that full source or for any total tangent residual follows. No H3, tuned Ward root, D10, or D06 closure. Need independent math review, exact checks and appropriate Lean algebra before any publication.
