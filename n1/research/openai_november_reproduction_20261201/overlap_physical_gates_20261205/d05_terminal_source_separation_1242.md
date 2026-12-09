@@ -1,0 +1,36 @@
+# D05: terminal detected charged mass forces a genuinely separated Wick excess
+
+Use original AP adjoint overlap, exact compact gauge weight/collar, N=32·3^j, β=3 log N/π². Let G=G_P(a x) at the fixed dilated physical floor used for the separated calibration bound c₁≤C N²∫G dμ, with x=3/(8N²); denote its full partition by Z_G. This argument uses neither a neutral-to-charged rotor nor the probability of any restricted smooth collar. It replaces the strong pointwise lower visibility of each fixed separated profile by an exact condition on the original terminal-detected charged source fraction. No positive constant for that fraction is assumed or established.
+
+**Quaternionic concentration test.** On a true minimal ν=+4 field E is the isometry onto the four zero modes, two quaternionic lines. Put H_A=E†1_A E for site sets A and ρ(A)=τ H_A/2, τ=Tr_ℂ/2. The exact positive charged pair law p_U on original sites is the polarized mixed trace divided by two, as in `chiral_bilinear_separation_law.md`; its marginals are ρ. For a single A,
+ p_U(A×A)=det_ℍ H_A≤ρ(A)².
+Indeed p_U(A×A)=[(τH_A)²−τ(H_A²)]/2 is the product of the two nonnegative quaternionic eigenvalues; compare product to mean squared. No commutation between profile matrices is required.
+
+Pick a small but fixed physical length r; partition the periodic physical torus into an exact product of cubes of side ℓ comparable to r with each contained in a periodic ball of radius r, using reciprocal integer ℓ. Translate the partition uniformly in the physical torus; bin the original lattice sites without changing measures. If two sites have periodic ℓ∞ distance ≤δ≪r, the probability over translations they land in the same cell is at least 1−Cδ/r, by the four-coordinate boundary union bound. For any translation, sum p_U(C×C) over cells: ≤Σ_C ρ(C)²≤max_Cρ(C)≤Con_r(U):=sup_zρ(B_r(z)). Writing S_δ(U)=p_U[d∞(x,y)>δ], this gives
+ 1−Con_r(U) ≤ S_δ(U)+Cδ/r.
+This argument uses the actual rank-two quaternion pair law, not independence of the marginal draws or any IPR hypothesis.
+
+**Fixed transported terminal detection excludes concentration.** Let Q_b be the original terminal coisometry with physical block side 1/32, all gauge transport rows retained. Put d_Q(U)=√det_ℂ(E†Q_b†Q_bE), the exact original terminal chiral detection volume (product of its two quaternionic eigenvalues). This is the multiplier of p_red in the original degree-two charged terminal coefficient, with physical factor x_b²≈N⁻². For any physical ball U_r centered at z, the exact disjoint transported block rows imply
+ ||Q_b 1_{U_r}||≤C(r+N⁻¹)²
+ with constant depending only on the fixed block geometry: Q_b χ Q_b† has each diagonal block equal to the fraction of its b⁴ sites in U_r, times identity, since its transports are unitary. For η=1−ρ(U_r), ||1_{U_r^c}E||≤||1_{U_r^c}E||_HS=2√η, as ρ is the normalized complex trace of the kernel projection. Using ||Q_b||≤1 gives ||Q_bE||≤C(r+N⁻¹)²+2√η. Each of the two quaternionic eigenvalues of E†Q_b†Q_bE is at most that squared norm; hence
+ √d_Q(U) ≤ ||Q_bE||² ≤ C[(r+N⁻¹)^4+η].
+Take a ball approaching the supremum in Con_r and use the preceding exact partition inequality:
+ S_δ(U) ≥ c √d_Q(U) − C[(r+N⁻¹)^4+δ/r].
+This is fieldwise on *every* original minimal charged quartet, irrespective of localization, hard spectator gaps, Markov controllability or detector rank loss. In particular a quantitative lower bound on d_Q automatically certifies noncontact separation of the actual saturated pair, although the terminal detector itself is nonlocal.
+
+**Actual source comparison, fixed physical tests.** Let w(U)=x p_red(U)/G(U) on the minimal +4 sector and zero elsewhere. The original floor at ax and positivity on every other mode give 0≤w≤1 (or absorb fixed constants if an alternative a>0 is used). The original charge-detected terminal raw source is B_T(U)=x p_red(U)d_Q(U), differing by a fixed bounded factor from the actual x_b² normalization. Let
+ a_N = [∫ B_T dμ_β]/Z_G = E_{G/Z_G}[w d_Q]
+ denote its actual compensated charge fraction. Integrate the fieldwise noncontact estimate, multiply by w and use √d_Q≥d_Q:
+ E_{G/Z_G}[w S_δ] ≥ c a_N − C[(r+N⁻¹)^4+δ/r].
+Thus if liminf a_N≥a>0, choose fixed r,δ (depending only on the target a and geometry, not field or cutoff) so the right side ≥c′a at all sufficiently large N.
+
+To express this in the actual allowed fixed separated observables, cover the compact set {d∞(x,y)≥δ} in physical pair space by finitely many open product regions whose two factors have disjoint closures. Pick fixed nonnegative smooth bump pairs (f_j,g_j), disjoint in each pair, with sum of products at least one on that compact set. The raw same-chiral witness A_sep=Σ_j∫ J_{++}(U;f_j,g_j)dμ_β therefore satisfies x A_sep/Z_G≥2 E_G[w S_δ] (change ≥ to limit at an equality threshold if desired; all functions and supports remain fixed). Each complete matched Gaussian comparison is exactly zero from the original same-chiral contact prescription, hence their sum is zero. Since the independently chosen separated opposite-chirality calibration satisfies c₁≤C N² Z_G, the proposed X-space renormalized witness satisfies
+ c_* A_sep/c₁ ≥ c″ a
+ under the single hypothesis liminf a_N≥a>0. This route neither assumes ∫G/Z₀ bounded nor requires any all-field liftable kernel condition. Alternately, any positive actual compensated probability that B_T/G≥a itself provides such an a_N bound.
+
+**What is and is not actual mass control.** Existing original-law charged terminal pressure compares ∫B_T to p(free)Z_g and Z₀ within e^{o(V)} at β=3 log N/π²; by the massive upper pressure, Z_G is also at most p(free)Z_g e^{o(V)}. Thus a_N has a subexponential lower anchor in this actual ensemble, not a positive constant. First-lift compact charge-orbit results see a different positive lifted determinant and do not bound this terminal charge fraction without the residual physical normalization. The displayed constant-margin statement is a sufficient test for D05's *noncontact calibrated lower bound*, not a proof of that margin or of common convergence on an independently fixed interacting scale. It narrows the target from pointwise eligible rotor geometry to the actual single original charged terminal-source fraction. No gate or score change.
+
+Optimizing r≈δ^(1/5) at fixed small physical δ gives the fieldwise inequality S_δ≥c√d_Q−C δ^(4/5)−O(N^−4). Thus if along some subsequence *every* fixed separated Wick excess disappears in the independent calibration, then a_N must tend to zero along that subsequence. This is a necessary detected-source condition for a contact-only limit, not merely a proposed profile choice. The elementary partition estimate uses the normalized kernel pair, so this statement still allows ultra-localized protected modes in the underlying homogeneous charge law.
+
+
+**Choice of observables.** The compact separated test here is a finite, cutoff-independent linear combination of products of smooth profiles. It can be chosen in advance once a target lower bound for a_N is fixed. This does not assert a lower bound for an arbitrary previously specified single bump pair. At least one of the finitely many pairs has a positive lower bound along a subsequence if the sum has a uniform bound. The calibrated sum itself has the stated uniform lower bound.
