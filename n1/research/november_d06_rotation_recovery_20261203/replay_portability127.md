@@ -1,0 +1,11 @@
+# R127 exact replay portability check
+
+Original D06 Issue #300 / PR #303, native Dot root review and replay, Renko6626. The prior independent reviewers signed their frozen mathematical proofs and exact scripts as authored in the research workspace. Four exact scripts originally used workspace round-directory paths for the source-pin input. Before publishing into the project's existing flat task directory, I changed **only those pin path lookups**: prefer the pin basename in the script's own directory, otherwise locate the same pinned source in its round workspace path. In verify_transverse127.py I also made all four pin checks mandatory rather than silently skipping absent files. All expected SHA strings and mathematical/finite fixture assertions are unchanged; no change to a separately reviewed mathematical proof or a Lean file.
+
+Frozen author/reviewer version → final portable blob:
+* verify_transverse127.py: 6b7975316dc7fe6acb7e5c61b4f9daa7d00bde8d → 8408501349ee9fddcf0d50a77161ab0799771e29
+* verify_ward127.py: 11bcfabb0d20cd9bc0463926e6ad55d636896b24 → 7344c06c6cc4e883f366e3430ca7afcd92a68112
+* verify_ward_review127.py: 75dca26a7c33c073e32048ef10c581f10fa55a12 → 5d15cc8f67b86224372408470da9d42548d17519
+* verify_soft_overlap_crossreview127.py: ba463debe47ac2e4a6f10709a35d6d18882f6842 → 9b9503c298fa0bd9525e8503611b36a4d767f87b
+
+The root replay first ran all ten Lean 4.36/mathlib files with `lake env lean -t0 -DwarningAsError=true`; 73 declarations hence printed only standard axioms or fewer, no sorryAx. It ran all fourteen exact Python scripts isolated (`python -I -B`). I then assembled an independent flat staging directory with the current-round files and all 25 directly pinned note files, verifying every older pin against the actual immutable original PR #303 tree at input 381729804aa84c558ad1c9e83e4a4eabf4c2e958 before copying. Every pin basename resolves to a unique existing task-scope file with its correct blob SHA. All fourteen exact scripts passed again as the final portable versions in that flat directory. This is focused verification of finite ingredients and reproducibility in the intended directory layout, not repo-wide CI, not formal proof of analytic uniformity, and not D06 closure.
