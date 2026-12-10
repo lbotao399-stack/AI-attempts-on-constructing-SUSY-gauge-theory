@@ -11,7 +11,7 @@ chart (the raw Pfaffian is preferable at a zero), or an original marked
 observable with all its covariant coordinates transformed as well.
 Write L and H for gradient and Hessian in **left link exponential**
 coordinates. A link two-jet with first velocity a and acceleration c has
-log-derivatives L(a) and H(a,a)+L(c); here acceleration is the second
+ordinary derivatives L(a) and H(a,a)+L(c); here acceleration is the second
 derivative of the exponential coordinate, not the raw matrix derivative.
 
 In the following display, for a directed link e=(x,y), set
