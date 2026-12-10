@@ -1,0 +1,41 @@
+# Independent check of the R120 second divided-difference lead
+
+D06 Issue #300 / PR #303, original Wilson–Majorana only. Native Dot Astra lane r120_soft reviewing the new idea from r120_soft_review (not independent review of my own first-difference proof). This is a separately attributed audit of the refinement in soft_review120.md §4, included as a companion to the R120 production packet without changing the first-difference author files. Equal even all-AP compatible strict-inner-negative-subpole calendar, actual additive mass source and centering separately at each mass; R96 common mass selection or positive normalized average of the per-mass quantities. **Verdict:** all three stated conclusions hold, with the explicit normalization and frequency bounds below. No statement of the required small soft spectral weight.
+
+Use the genuine site source and cyclic two-arc measure of R99 `full_mass_candidate.md`, blob 39cc3d2109dcb5b1c43fcf38fe2fdc55c2843d4d, R101 `far_transfer_candidate.md`, 8eecfb431ea3751ecf95ead4514eab20d84990ac, and R101 `physical_soft_cone_candidate.md`, 1ad837ab2a42a257453459555c4b61eae60ca810, §§1–2. The actual distinct-time Hessian H(t,p) equals the real cosine/sine transfer square sum G(t,p) (or use the independent sign-average of the genuine additive Hessian as in R120, with fixed comparison factors for directed p). The normalized spatial Fourier convention gives the unnormalized translation-invariant spatial partial transform; no extra volume factor. G(0,p) is the transfer square, **not** asserted to be the actual additive contact H(0,p). The genuine logarithmic mass contact/pressure argument gives Σ_t G(t,p)≤B_m, including both arcs and every tie. The following difference may use any actual transverse p, not necessarily in a cone.
+
+Take genuine positive scalar-clock grid W=2πn/N, n≥1 with 4W≤π/2. Let x_j=2−2cos(2^j W), j=0,1,2, Δ_j=x_{j+1}−x_j>0, r=Δ_0/Δ_1. For a Fourier-in-clock symbol F define
+
+    L₂(F)=[F(W,p)−F(2W,p)]−r[F(2W,p)−F(4W,p)].
+
+In the finite native clock sum the multiplier is the exact periodic kernel
+
+    k(t)=cos(Wt)−(1+r)cos(2Wt)+r cos(4Wt).
+
+In particular k(0)=0 and k(±1)=0. The additive/contact discrepancy on the entire equal-time spatial hyperplane cancels exactly, irrespective of its sign or spatial dependence; the equal-gap scalar term has zero Fourier coefficient at each of the three nonzero frequencies and contributes nothing (all ordered ties included once). No use of RP or a Stieltjes representation for the positive gauge-only q covariance.
+
+For each genuine strict positive h (q=e^(−h) in (0,1)), write s=(1−q)^2/q=4sinh²(h/2) and c_N(h)=2sinh h(1−e^(−Nh)). The cyclic finite geometric sum at every nonzero grid W,2W,4W gives c_N/(s+x_j), of the genuine strictly-forward positive weight dw_p with both opposite branches in the two-real-profile covariance. Algebra **exactly** yields
+
+    L₂ H = ∫ c_N(h) Δ_0 (x_2−x_0) / [(s+x_0)(s+x_1)(s+x_2)] dw_p(h) ≥0.  (A)
+
+Indeed the first drop is c_N Δ_0/[(s+x_0)(s+x_1)], the scaled second is c_N Δ_0/[(s+x_1)(s+x_2)]. The quantity is nonnegative at finite cutoff for every p; arbitrary subsets of these strict positive gaps contribute nonnegatively. Since x_j~W² (j fixed) and Δ_0(x_2−x_0)~W⁴, on cW≤h≤CW, for fixed 0<c<C, s~W², c_N≥2cW(1−e^(−2πc)), so each positive mass unit contributes ≥c'/W. Thus (A) bounds the true **normalized spatial single-mode** forward mass V_i(p;[cW,CW])/W, even if we restrict to a particular subset of eigenpairs, with the fixed sign-average factor if used. For the local source at one site divide V_i by N³. This argument works on a finite box as well as joint volume as soon as the three grid bins exist; it is not intended to control h=0.
+
+For h≥h₀>0 compare the integrand in (A) directly with the *strict* DC integrand c_N/s. The ratio is
+
+    s Δ_0 (x_2−x_0)/[(s+x_0)(s+x_1)(s+x_2)]
+        ≤ C W⁴/s² ≤ C (W/h₀)^4.
+
+The genuine strict DC integral is ≤Σ_t G(t,p)≤B_m, so the *entire* high-gap share of L₂(H), uniformly including arbitrary submasks, is ≤C B_m(W/h₀)^4; not merely a fixed-frequency high-gap Taylor remainder. This holds for h₀ of any size, with the trivial total bound B_m available when W/h₀>1. Positivity of the original transfer eigenvalues or the continuous q↓0 endpoint is harmless. No inverse Pfaffian or division by h=0 is performed. Averaging per mass preserves every bound by linearity.
+
+**Gauge-only comparison at quartic kernel order.** Let C_q(t,p) be the spatial partial Fourier of the original R78 bounded compressed additive q-mark connected covariance, centered at the same m (not the total derivative source including crossed inverse loop). R101 physical_soft_cone_candidate (3) proves uniformly H(t,p)=C_q(t,p)+sp for min(t,N−t)≥b_*:=ceil(C_* β² log(2+β)); it uses PR53 good-event massive CT bound and the original undivided complementary comass. Its per-pair sp survives spatial/temporal polynomial volume. At shorter distinct times |H(t,p)|=G(t,p)≤B_m, by genuine nonnegative transfer and total DC cap, irrespective of the equal-time bare additive contact. For C_q the actual four-dimensional positive covariance satisfies 0≤Ĉ_q(u,p)≤M_m, hence its partial inverse Fourier is bounded by M_m at **every** t. Here M_m=O(β^{1/3}) at the R96 common selection or E_I M_m=O(β^{1/3}) (this is the positive q law, not a positivity claim for the original additive Hessian at coincident time). Again no bound on H(0,p) is needed, since k(0)=0.
+
+For a shortest clock representative |t|≤N/2, cos(2^j Wt) agrees exactly at the actual finite site with its periodic expression (whole-number grid n). Taylor with a globally bounded fourth-order remainder gives |cos v−1+v²/2|≤v⁴/24. In addition Δ_0=3W²+O(W⁴), Δ_1=12W²+O(W⁴), so r=1/4+O(W²) uniformly for 0<W≤π/8. Consequently the quadratic Taylor coefficient of k is (3−12r)W² t²/2=O(W⁴t²), constant part zero, and |k(t)|≤C W⁴(t⁴+t²) at any such t (no small Wt hypothesis necessary as this is an upper bound, though only the core matters). The identity k(1)=0 was exact by construction from the cosine symbols, not an assumption of cancellation of an arbitrary higher contact. The two endpoints of the thermal circle use the same shortest-distance estimates; at t=N/2 the single grid site is counted once. Therefore
+
+    | L₂(H)−L₂(C_q) |
+          ≤ C (B_m+M_m) W⁴ (1+b_*)^5 + sp.                         (B)
+
+The price on the far support remains sp since |k(t)|≤2(1+r) and N is only polynomial in a^(-1). At selected or correctly centered mass-averaged logarithmic calendar the displayed error is O(polyβ W⁴)+sp, with polynomial volume already paid in the R101 comparison. Neither contact nor a putative positivity of C_q's own transfer is hidden in (B).
+
+**Meaning.** This positively converts the actual scalar soft-band bound into one signed three-node curvature functional of the true bounded q covariance with all short-clock error improved from quadratic to quartic, and pays actual high-energy contributions at fourth order even before the gauge-only reduction. It is not a bound on L₂(C_q) itself: 0≤Ĉ_q≤M_m implies at most a constant times M_m, not physical W powers. Although the first differences of H are axis-monotone, the specific L₂ generally has **no corner ordering across transverse momenta** from that fact alone; do not telescope it across p or infer that four previous corner values determine this new physical bound. One can always dominate L₂(H) by its first positive axial drop, recovering the R120 multiscale budget with no rate at prescribed W=a. The missing physical target, e.g. O(W²) for L₂(H) to buy O(W³) directed mass, remains unproved (nor sufficient for arbitrary signed H3 without the remaining sectors). No stress Ward, tuning, hierarchy, score or new G.
+
+Root companion finite replay: native Lean 4.36/mathlib lake env lean -t0 -DwarningAsError=true SoftSecond120.lean exit 0, six finite declarations with only propext/Classical.choice/Quot.sound, no sorryAx. python3 -I -B verify_soft_second120.py exit 0: 576 exact rational positive second differences/contact/UV/first-drop checks, 12 exact cyclotomic cyclic spectral and first-clock identities on compatible integer grids. These certify finite algebra and clock conventions, not the full analytic transfer. Independent analytical AI review is the separately authored audit above.
