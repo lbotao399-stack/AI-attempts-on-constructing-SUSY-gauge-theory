@@ -1,0 +1,26 @@
+# Rough-collar tails for the native regularized overlap law on even tori
+
+This is a research estimate for the auxiliary polynomial-floor law, not an original massless or reflection-positivity gate. In particular no reflection-positivity property of the adjoint Pfaffian is used. All lattice extents in the proof below are even; unit cells avoid any further divisibility requirement. Let \(V=N^4\).
+
+Write the bare measure as \(Z_b(\beta)^{-1}e^{-\beta S}\prod_p w(U_p)\,dU\), with \(0\le w\le1\), positive near the identity. The scalar normalization of the fixed collar cancels. The individual Wilson terms \(s_p\ge0\) obey \(s_p\ge e_0>0\) outside a smaller fixed identity neighborhood on which \(w\) is bounded below. Call these plaquettes rough, and put \(K=\#\{p:\mathrm{rough}\}\) and \(L=\sum_{\mathrm{rough}\ p}-\log w(U_p)\), almost surely finite at positive auxiliary mass. Both criteria are invariant under plaquette inversion and conjugation.
+
+**Bare estimate.** Reflection through any pair of opposite site planes leaves their in-plane links fixed. Conditional on these links, the two off-plane link sets are disjoint, and their weights are reflected copies. A plaquette with all its links fixed contributes a nonnegative boundary factor; other plaquettes lie in one of the two closed halves. The bare expectation of a half-lattice function times its reflected conjugate is therefore an integral of a squared modulus with nonnegative boundary weight. This is true for the original collar, regardless of whether its fractional powers are of positive type.
+
+Use closed unit four-cubes, with the plaquettes on their boundary included. A fixed plaquette belongs to exactly four cubes, hence \(\sum_C K_C=4K\) and \(\sum_C L_C=4L\). Each cube is supported on the correct side of every block-interface cut, and the same fixed boundary link can be in both half algebras. The chessboard Cauchy–Schwarz proof (Biskup, [Theorem 5.8](https://arxiv.org/pdf/math-ph/0610025), equations (5.37)–(5.42)) uses only that half-algebra inclusion and reflection positivity, not disjoint block supports. The factor lattice has even side \(N\). Here the two functions \(1,F_C\) are themselves orientation-invariant inside the cube. One may apply the inequality to bounded truncations of \(F_C+\epsilon\) first, then send \(\epsilon\) to zero and increase the truncation. Thus zero-dissemination and unbounded factors are allowed.
+
+For the count let \(F_C=e^{a\beta K_C}-1\) with \(4a<e_0/2\). A nonzero fully disseminated product requires one rough incidence per cube, and hence \(K\ge V/4\). The product is bounded by \(e^{4a\beta K}\) and the Wilson weight absorbs it, leaving at most \(e^{-c\beta V}\). For the depth take \(F_C=e^{tL_C}-1\), \(4t<1\). On full dissemination the same cost \(S\ge e_0V/4\) remains; the product is bounded by \(e^{4tL}\), replacing the collar on rough plaquettes by \(w^{1-4t}\le1\) in the *upper estimate on the integrand*, not invoking reflection positivity for a different measure. On a zero-collar set the expansion is understood via truncation. The simple all-links \(O(1/\sqrt\beta)\) ball gives \(Z_b(\beta)\ge e^{-CV(1+\log\beta)}\); the Haar volume, Wilson action and collar each obey that lower bound on the ball. Therefore the disseminated cell factor to the \(1/V\) power is at most \(Ce^{-c\beta}\), in both cases. Expand \(\prod_C(1+F_C)\), apply the chessboard bound to each specified collection of cells, and sum:
+\[
+\mathop{\mathbb E}_{b,\beta}e^{4a\beta K},\quad
+\mathop{\mathbb E}_{b,\beta}e^{4tL}
+\ \le\ (1+Ce^{-c\beta})^{V}.
+\]
+
+**Transfer.** Use the previously derived massive pressure comparison (the native regularized two-sided bound at fixed polynomial floor) and its pointwise upper estimate. The latter is absorbed by moving the **bare** coupling down by \(O((1+\log\beta)^2)\). The neighboring bare partition ratio costs \(\exp[O(V(1+\log\beta)^2/\beta)]\) by the bare secant; Markov at the shifted bare coupling gives, with fixed positive \(c_1,c_2\),
+\[
+q_*(K\ge k)\le e^{O(V(1+\log\beta)^2/\beta)-c_1\beta k},
+\qquad
+q_*(L\ge\ell)\le e^{O(V(1+\log\beta)^2/\beta)-c_2\ell}.
+\]
+The hypotheses of the fixed polynomial floor comparison are unchanged. For a seed event whose native regularized probability is at least \(\exp(-CV\beta^{-\epsilon}\log\beta)\), intersect with \(K\le V\beta^{-1-\epsilon'}\) and \(L\le V\beta^{-\epsilon'}\) for \(0<\epsilon'<\min(1,\epsilon)\). The excluded probability is \(o(1)\) relative to that seed bound. The unsafe link coordinates have dimension \(O(K)\). Alternatively, for any subextensive edited support, round the minimum adjacent collar weight downward to an exponential level at each edited link. Their total integer depth is \(O(\#\mathrm{support}+L)\), since every plaquette touches just four links. Shrinking a link's edit radius by that level preserves the touched collar by smoothness. Sites with multiple edits cause only a fixed Lipschitz multiplicity. The depth classes have subexponential combinatorial entropy when the total budget and the support are \(o(V)\).
+
+This gives usable native thermal seeds with a small collar-depth budget on even tori. It does not show a sparse witness inside the resulting boxes, control the untruncated infrared logarithm, or cover the odd-size sequence. No assessment changes.
