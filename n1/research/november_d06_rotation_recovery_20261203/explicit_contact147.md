@@ -1,0 +1,45 @@
+# D06 R147: the vertical exchange is a local bare first-current contact, not a vanishing contact
+
+Issue #300 / evidence PR #303, human Renko6626, original Wilson–Majorana, input fe80f0b9293bd0a7751f4f358de7568ab0ee11e2. Frozen acceptance 496b64b7c802cf87e13431a8b22630ea45a352a2. Positive compact representative μ_c, genuine signed comparison, strict homogeneous real subpole masses, all AP, both original R142 heat clocks, β=4 log N; fixed physical P or P≍√N, a=P/N. No Codex. The private R146 proposal (69e3c16571471143e6ab883d289b3b1f24592c52) is a lead, not an input theorem. This note proves its replacement from pinned reviewed sources, strengthens the projector to the full horizontal one, cancels the **actual artificial penalty contribution to the contact**, and removes spectral masks using local polynomials. No cancellation of the bare shear is inferred.
+
+Use R143 gauss_ward143.md (02b5344a0931e1bb2a03ae7ac0b8eaa5b5dffde4) §§1–4, R144 vertical_traps144.md (014188c5e228daeebf1a093f66a024f5c2c180b7) §§2–4 and trap_inverse_filter144.md (76cda2b4b8ca17a345885f74b41152d0899f986c) §2, R145 gauge_neutral_jets145.md (6dd861d5d6ed5cc500a8f1f56d991f064df88a90) §1, R146 hessian_curl146.md (412644792fbfac8be6261f400ff0116c4184d62a) §§2–4, R142 hodge_static142.md (8c3c379bef44cd5e3f5e801d45583a260f5b7e80) and hodge_retardation142.md (daf888b3ba1020593972701fba2d806780c8cb51). All analytic input concerns the actual Wilson-representative law. We work one physical direction/clock at a time. Write ≃ for replacement at o(1) after its weighted contour at the physical a² angular price. Polarize only the complete representation, keeping both historical times and signed comparison.
+
+## 1. The one-sided middle and its actual discarded price
+
+H=Hα(0), α=0 or A, G=(H+ζ)⁻¹; B=V₀, L_s=BB*, Dσ=L_s^† 1_[σ²,∞)(L_s), Qσ=B*DσB, P=1−1_(0,∞)(B*B). The spectral multiplier denoted by Dσ is bounded even if the uncut generalized inverse is not. Use σ=c'/√β below the genuine good-field floor; ‖B*Dσ‖≤1/σ, ‖Dσ‖≤σ⁻². J_j and V_j denote Taylor coefficients (1/j!, adjoint coefficients those of the reflected analytic family). w_i genuine source jets; U=J₂w₀, Z=J₁w₁, Y=U+Z, x=w₁, s_i=V₁w_i. Subscripts l,r mean row evaluated at conjugate ζ then adjointed, column at ζ, respectively; products are not norm squares. R143 gives B w₀=0, Bx=−s₀+sp, and Bw₂=−s₁−V₂w₀+sp, including penalized jets by their true-grid identification and the same interpolation proof. Since w₂=Gv₂−GY,
+
+    Qσ GY=B*Dσ(BGv₂+s₁+V₂w₀+sp).
+
+For Gv₂, R146's **untruncated** Cartan equation gives BGv₂=(Sα+ζ)⁻¹(Bv₂−C dGv₂), Sα=H₀(componentwise)+αL_s. Thus ‖BGv₂‖≤C R²√D(1+h⁻¹ᐟ²)/(Γα+h), h=|ζ|, by the h₁≤hα form inequality/resolvent and bounded same-slot curvature map C, without assuming its curl vanishes. Γ₀=c_ad on equivariant sites only, Γ_A≳β³(1+log β)^(8/3) globally. Equivariance of this right side follows by R145. No use of Sα⁻¹ commuting with Dσ or of P commuting with G.
+
+Take ℒ=1+logβ, R=Cβ²ℒ, D=Cℒ⁴, A=β+R²ℒ², b=R√D+√A√M, M=M_m, J★≤C(β+Rℒ²+α). The true bounds are ‖w₀‖≤C√M h⁻¹ᐟ², ‖x‖≤Cb/h, ‖U‖≤CA√M h⁻¹ᐟ², ‖Z‖≤CJ★b/h. The Hankel contour with weight |e^(Tζ)dζ|/h costs O(T^p) for h^−p; on either clock T≤t and a²t^(3/2)≤Cβ^(−9−15/32−3η)ℒ⁻³. As in R146 §4 the worst BGv₂ pair has price C a² t^(3/2) σ⁻¹ Γα⁻¹ J★ b R²√D. At our larger cutoff this costs β^(−1/2−3η) polylogβ (bare) or β^(−3/2−3η) polylogβ (penalized). All terms at most t¹ have a positive power of a, times polyβ(1+M). Dropping Y_l* B*Dσ V₂w₀,r plus U_l* B*Dσ s₁,r costs C a²t^(3/2)σ⁻¹(A+J★) b√M + C a² t σ⁻¹ A M. The leading exponent is ≤−65/32−3η: −9−15/32+1/2+4+2+15/16=−65/32. Only M≤Cβ^15/16 or its first-moment bound after **separately** centering each mass is used, by Jensen for √M. All sp terms absorb any finite polynomial N factor. This leaves exactly the ordered high contact Z_l* B*Dσ s₁,r.
+
+The R144 bad event E is gauge and translation invariant and on its complement the full site operator has spectrum ≥σ². The source-specific estimates ‖1_E w_j‖=sp, j=0,1,2, hold also for penalized jets: the two families agree on all true angular nodes and are polynomially bounded analytic on the stated disc; reuse R144's bounded-indicator Lagrange recovery. Fixed translations and bounded actual Hessian coefficients (also all differentiated penalty vertices) commute with 1_E. Thus ‖1_E Y_l‖+‖1_E s₁,r‖=sp. Testing from the **left**, |Y_l*(1−P−Qσ)GY_r|≤‖1_E Y_l‖‖GY_r‖=sp. No exceptional-set estimate of GY is needed. Consequently
+
+    Y_l* GY_r − x_l*J₂x_r ≃ Y_l*P GY_r + x_l* (J₁ B*Dσ V₁ − J₂)x_r .        (1)
+
+The left factor J₁ is selfadjoint for the real direction. Formula (1) is one-sided; averaging with its fully reflected version is valid; summing both replacements without halves is not.
+
+## 2. Genuine removal of the artificial penalty contact
+
+Write K_j for the unpenalized Wilson vertices, so J₁=K₁+α(B*V₁+V₁*B) and J₂=K₂+α(B*V₂+V₂*B+V₁*V₁). In the difference in parentheses in (1) the exact coefficient of α is
+
+    B*V₁ B*Dσ V₁ − B*V₂ − V₂*B − V₁* (I−L_s Dσ) V₁ .                 (2)
+
+This only uses L_sDσ=1_[σ²,∞)(L_s). The last term in the pairing is sp even after α, since (I−L_sDσ)s₁,r is supported on E and small there. In each of the other three terms the **outer** Bx has price C√M h⁻¹ᐟ²+sp by the order-one source Ward identity. The largest cost is Cα(1+σ⁻¹)a²t^(3/2)b√M + sp, ≤β^(−65/32−3η) polylogβ. This proves that in (1) the signed contact is exactly replaceable by
+
+    x_l* [ K₁ B*Dσ V₁ − K₂ ] x_r.                                        (3)
+
+It does not say the representation-dependent G or Y on the right of P in (1) are bare, and x itself is a genuine forced first-order dynamical jet. In particular the cancellation is not a vanishing of K₂. Nor are higher angular strain tensors assumed rotation invariant. If desired the left outer Y can be replaced by Y⁰=K₂w₀+K₁x in its pairing against P: the difference after projection is α P[V₁*(Bw₁+V₁w₀)+V₂*Bw₀]=sp by the first Ward identity. This says nothing about the right source.
+
+## 3. A local static vertex with no stochastic inverse inside it
+
+Use R144's squared Chebyshev p_n(t) (trap_inverse_filter144 §2), degree 2n, 0≤p_n≤1 on [0,C₀], p_n(0)=1, sup_[σ²,C₀]p_n≤4 exp(−c n/√β); C₀ is any fixed number >‖B‖². Choose n=ceil(√β log N log(2+β)); the latter error is sp and n=o(R). Define the polynomial q_n(t)=(1−p_n(t))/t by division, including q_n(0)=−p'_n(0). By the real polynomial Markov inequality on [0,C₀], sup|p'_n|≤ 2(2n)²/C₀; the mean value theorem then bounds ‖q_n‖∞ by the same number. One can avoid Markov: differentiate the displayed Chebyshev quotient on [0,g], T_n'(cosh u)=n sinh(nu)/sinh u≤n² cosh(nu) and its normalization dominates throughout, giving O(n²) there, while on [g,C₀] simply use 1/g. On good fields ‖Dσ−q_n(L_s)‖≤σ⁻²×sp. On bad fields both multipliers have polynomial norm and ‖1_E s₁,r‖=sp. Likewise replace P by F_n=p_n(B*B): on the good set its difference from P has sp norm; on E test against 1_E Y_l. There is no differentiation of any large polynomial or exceptional indicator with respect to the gauge field. We obtain the entirely bounded-vertex version
+
+    Y_l* F_n GY_r + x_l* [ K₁ B* q_n(L_s) V₁ − K₂ ] x_r .                 (4)
+
+The implicit physical error in (4) is o(1) as above. F_n and q_n(L_s) have O(n) spatial stencil by fixed-range incidence; the K vertices still have their **original** O(R) stencil. This is locality of the inserted operator only, not locality of the complete wave. No new source gap, shear cancellation or Spin(4) conclusion; the surviving neutral (horizontal output, with the genuine middle resolvent) and the bare signed first-current contact are open. The submitted finite algebra does not prove the analytic Wilson estimates in Lean.
+
+**Exact nonvanishing guard (not a Wilson counterexample).** In two Euclidean link dimensions take B(k)=(1,k), H_b(k)=I+k[[0,2],[2,0]]+k² diag(0,3), ζ=1, w(k)=k e₂−k² e₁. For sufficiently small real k the bare H_b(k) is positive definite, B(k)w(k)=0 identically, so the same polynomial source v(k)=(H_b(k)+1)w(k) forces w under every H_b(k)+αB(k)*B(k). At k=0 one reads w₀=0, x=e₂, v₂=0, Y=(2+α)e₁ and GY=e₁. The original signed expression is (2+α)−(3+α)=−1 and the effective pure bare contact equals −1; no failure of the Wilson estimates is alleged. This guards specifically against using transversality and the actual cancellation to delete the full contact.
+
+**Receipt.** Python standard library `python3 -I -B verify_explicit_contact147.py`: 7 immutable source blobs, 60 exact nonsquare ordered products with full/partial/zero rank cutoff, 5 analytic-pencil penalty choices and nonzero contact, 640 exact Chebyshev and residual checks, 3 clock exponents. Strict native Lean 4.36/project mathlib `lake env lean -t0 -DwarningAsError=true ExplicitContact147.lean`: nine declarations, no warning, no sorryAx, only standard axioms. Independent native referee separately confirmed §§1–3 including true-grid/complex-frequency and rare-source scope, with noncommuting multi-dimensional examples. No claim of a complete formalization of the analytical source estimates.

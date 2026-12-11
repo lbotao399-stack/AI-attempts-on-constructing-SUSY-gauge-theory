@@ -1,0 +1,22 @@
+# Independent source review: symmetric site energy and sharper inverse price
+
+Original Wilson–Majorana D06 Issue #300 / evidence PR #303, native referee distinct from root, no Codex. The local_site_energy147.md revision fa7b0888d8f43b9d85400aa8ffd42c4b2752e610 passes its stated claims. This independent extension improves its typical Cβ³ upper bound to Cβ^(5/2). No physical vanishing or improvement to the route score follows.
+
+**Signed and analytic audit.** On full fixed-frame site arrays q=q_n(BB*) acts as a field-dependent matrix on site/color slots, not an arbitrary translated anchored stochastic operator. Componentwise H₀=δd and the product rule give the reflected symmetric read as ⟨ds_L,q ds_R⟩+½⟨s_L,(H₀q)s_R⟩. Polarization avoids confusing contour rows with real norm squares; the plus sign corresponds to H₀=−Δ−drift. The potential can dominate negatively even for an honest compact scalar Dirichlet form: Haar circle, H₀=−∂θ², q=1−½ cos θ>0, u=1+¼ cos θ. Then ⟨H₀u,q u⟩=−1/32, kinetic =1/32, potential =−1/16. This is no Wilson counterexample.
+
+Each X_i is one orthonormal color/direction of one stored SU(2) link. The bi-invariant product frame realizes the scalar Laplacian as the sum of squares; weighted drift coefficients b_i=X_i logρ are bounded by Cβ on the true positive representative (the scalar Wilson staple plus the actual, not surrogate, R134 clip_entropy134.md §1 bounded single-link fermionic derivative). Σ X_i²L has volume-independent norm, by fixed-valence bounded row and column sums. Check the inverse sign pointwise on the open full-rank set: X_iD=−D(X_iL)D, thus H₀D=−D(H₀L)D−2DΣ (X_iL)D(X_iL)D. The matrix q_n is a smooth polynomial globally, never the hard truncated inverse under differentiation. On the good interval Markov applied to the polynomial p_n before division supplies sp first and second derivatives of q_n−1/t; finite matrix divided differences cost at most dimensions polynomial in N, so H₀(q_n−D)=sp pointwise on good. Globally H₀q_n is polynomially bounded; no all-field bound on D.
+  
+For the rare derivative, d_U=σ_min(B_U*) is Lipschitz in the product metric uniformly by singular-value perturbation plus the fixed-valence transporter Lipschitz bound. Pick the cutoff with transition completed strictly below the good R144 floor, and plateau below the lower testing threshold. Thus its weak derivative (norm C√β) is supported in the R144 exceptional set. Testing the full smooth bare H₁ jet equation against χ²w_j and using weighted Weitzenböck puts all exceptional derivatives onto the **small true source jets** or the cutoff; |⟨χ²w_j,H₁w_j⟩|≤‖1_bad w_j‖‖H₁w_j‖ is sufficient. Lipschitz compact tests are valid in the closed form domain. Differentiated V₁ in the actual incoming phase is just fixed translated slots, modulo fixed frame identifications. This proves the rare d s for this actual source, not for general conditional data.
+
+**Improvement from the Gram factor.** Define u=‖D‖, D=(BB*)^-1 at good U. Exact singular calculus gives ‖D^{1/2}B‖=1 and ‖B*D‖=√u. A derivative X_iB is a literal bounded block from its chosen link to an incident site, and X_iB* maps the same site to that link; in both orientations, fixed incidence gives
+    Σ_i ‖(X_iB)ℓ‖² ≤ C‖ℓ‖²,    Σ_i ‖(X_iB*)z‖² ≤ C‖z‖².
+These are sums on each fixed input, not sums of operator norms. Splitting X_iL=(X_iB)B*+B(X_iB*) and summing Cauchy–Schwarz yields for any z
+    Σ_i ‖D^{1/2}(X_iL)Dz‖²
+     ≤ C[ u ‖B*Dz‖² + ‖Dz‖² ] ≤ C u² ‖z‖².
+This is *precisely* the quadratic form of the Hermitian, nonnegative D Σ_i (X_i L) D (X_i L) D. No commutator or inverse spectral gap in an unforced sector needed.
+
+Write W=Σ b_i X_i. Each row and column of WB has bounded degree and bounded block entries O(β), hence ‖WB‖≤Cβ and the same for WB*. By the Leibniz rule the sandwich of the drift is bounded by
+    ‖D(W L)D‖ ≤ ‖D‖ ‖WB‖ ‖B*D‖ + ‖DB‖ ‖WB*‖ ‖D‖ ≤ Cβ u^(3/2).
+The remaining diffusion sandwich D(Σ_i X_i²L)D costs Cu². Combining signs via triangle only after this factorization:
+    ‖H₀D‖ ≤ C(u²+βu^(3/2)) ≤ Cβ^(5/2).
+The last inequality uses only d_U≥κ/√β. Since the same physical q_n obeys ‖H₀(q_n−D)‖=sp there, this improves the potential term in (1) to Cβ^(5/2)‖s_L‖‖s_R‖ plus its previously paid rare tail; the kinetic price stays Cβ‖ds_L‖‖ds_R‖. The result remains an upper bound, with no claim of optimality or smallness at the long physical clock. In particular the limiting angular cancellation, stochastic propagation and signed Wilson comparison remain unpaid.
