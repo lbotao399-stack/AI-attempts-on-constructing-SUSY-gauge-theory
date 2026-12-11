@@ -21,3 +21,12 @@ gives a convergent inverse kernel Neumann expansion. It shows that \(D_n^{-1}\) 
  C m^2 e^{-\beta(\Delta{\cal E}_{\rm ref}-C_S\epsilon)}.
 \]
 This compares two subsets of the same genuine conditional measure, not either cap with the full fiber. It does not establish prevalence of the Kato-small exterior class under the native rough measure, and an isolated microscopic topological patch still has a separate separated-profile visibility problem.
+
+**Full-fiber extension and its limitation.** For any other admissible completion on the same fixed edit support, even outside the two caps, its relative anchored \(B\) to the neutral reference is uniformly bounded by the endpoint gap. The weighted neutral massive Green has trace norm \(O(1)\). Sylvester's determinant gives an upper bound \(C|\operatorname{Pf}(CD_{n,m})|\) throughout the actually supported fiber without changing the gauge law. Subtract a fixed common exterior Wilson energy and write \({\cal E}_{S}\ge0\) for the affected Wilson plaquette sum; affected collar factors have a uniform upper bound. The entire conditional normalizer is therefore at most \(C|\operatorname{Pf}(CD_{n,m})|\) times the common outside factor. The lower cap weight gives the **full conditional probability**
+\[
+ \Pr(\text{charged cap}\mid\text{exterior})
+ \ \ge c m^2 e^{-\beta({\cal E}_{S,\rm ch,ref}+C_S\epsilon)} .
+\]
+On the other side, the neutral cap contributes a lower bound at neutral affected energy \(O_S(\epsilon^2)\) because all its affected links are aligned close to free; its massive Pfaffian is uniformly comparable to the neutral reference by a small local determinant perturbation. Thus the analogous upper conditional bound has exponent \({\cal E}_{S,\rm ch,ref}-C_S(\epsilon+\epsilon^2)\). This relies on a fixed number of affected plaquettes, two fixed-margin cap centers, and the same Kato-small exterior. Formal numerical exponents should be evaluated only after checking the precise Wilson convention and patch action.
+
+For a normalized charged null mode, the exact relation \(\psi=-D_n^{-1}\chi B_E\chi\psi\) and the Kato Green bound give \(|\psi(x)|\le C_S(1+d(x,S))^{-3}\). At macroscopic separation the squared norm is \(O_S(N^{-2})\). Of two fixed separated literal profiles one must remain macroscopically far from the fixed patch; its zero-mode compression, and consequently the mixed rank-two determinant, is at most \(O_S(N^{-2})\). The conditional charged probability estimate is real but does not by itself give the required separated Ward signal, even on this open exterior class.
