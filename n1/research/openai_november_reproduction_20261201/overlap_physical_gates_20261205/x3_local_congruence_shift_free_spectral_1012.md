@@ -4,11 +4,10 @@
 
 Let \(W=\frac12\sum\nabla_\mu^\dagger\nabla_\mu\), \(C=\not\nabla=-C^\dagger\), \(X=W-I+C\), \(A=X^\dagger X\), \(P=A^{1/2}\), \(D=(I+XP^{-1})/2\). Fix the actual strict curvature domain on which the localized Wilson comparison gives
 \[
- A\ge I-E,\qquad E=\operatorname{diag}(e_x),\quad
- 0\le E\le1-\delta,\quad
+ A\ge \delta I,\qquad A\ge I-E,\qquad E=\operatorname{diag}(e_x)\ge0,\quad
  \sum_x e_x^2\le C_\delta\sum_p\|I-U_p\|^2 .
 \]
-Here \(e_x\) is the positive finite-stencil sum of local plaquette norm defects obtained from the same-history commutator expansion. For example the conservative uniform constant 42 gives such a domain when \(42\sup_p\|I-U_p\|\le 1-\delta\), in the representation used in \(X\). Do not identify this sufficient radius with a broader original collar without checking both conventions. We write \(\omega_x\) for a comparable finite-stencil defect dominating the blocks of \([W,C]\), with the same squared-sum control.
+Here \(e_x\) is the positive finite-stencil sum of local plaquette norm defects obtained from the same-history commutator expansion. For example the conservative uniform constant 42 gives such a domain when \(42\sup_p\|I-U_p\|\le 1-\delta\), in the representation used in \(X\). An independently validated uniform gap on a broader admissible collar also suffices here; we do not need an upper bound below one on the defect weight. We write \(\omega_x\) for a comparable finite-stencil defect dominating the blocks of \([W,C]\), with the same squared-sum control.
 
 ### Local congruence
 
@@ -18,7 +17,12 @@ An exact algebraic identity is
  =\tfrac12(W+P-I)+\tfrac14(B+B^\dagger),\qquad
  B=[P^{1/2},X]P^{-1/2}.
 \]
-Indeed \(D^\dagger D=\operatorname{Re}D\), and \(X+X^\dagger=2(W-I)\). Operator monotonicity gives \(P\ge(I-E)^{1/2}\ge I-E\). The commutator has no uniform-curvature shift: \([A,X]=[X^\dagger,X]X=2[W,C]X\), a fixed-stencil matrix of actual local defects. Use the exact fractional-power commutator
+Indeed \(D^\dagger D=\operatorname{Re}D\), and \(X+X^\dagger=2(W-I)\). To bound the first term without assuming \(E<I\), note \(A+E\ge I\) and use
+\[
+ I-P\le (A+E)^{1/2}-A^{1/2}
+ \le \pi^{-1}\int_0^\infty t^{1/2}(A+t)^{-1}E(A+t)^{-1}\,dt .
+\]
+The latter inequality follows by writing the resolvent difference as a congruence of \(B_0(I+B_0)^{-1}\le B_0\), \(B_0=(A+t)^{-1/2}E(A+t)^{-1/2}\). The same local exponential resolvent estimate below bounds it by a diagonal exponentially smoothed defect. The commutator has no uniform-curvature shift: \([A,X]=[X^\dagger,X]X=2[W,C]X\), a fixed-stencil matrix of actual local defects. Use the exact fractional-power commutator
 \[
  [A^{1/4},X]=\frac{\sin(\pi/4)}{\pi}
             \int_0^\infty t^{1/4}(A+t)^{-1}[A,X](A+t)^{-1}dt .
