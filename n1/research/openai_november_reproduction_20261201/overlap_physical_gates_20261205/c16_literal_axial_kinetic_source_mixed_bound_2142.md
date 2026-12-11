@@ -24,3 +24,13 @@ Thus every mixed contraction between an omitted literal row and a kinetic row is
 Here \(A^{-1}=H^{-1/2}K_AH^{-1/2}\) with \(K_A\) a contraction. Two kinetic rows have contraction at most \(\|B\|\|B'\|/(1-m)\). Two literal omitted rows use the original bound and the exact \(C\)-intertwining of real tree transports. The original axial factors \(B=b^{-1/2}Q_b\gamma_5\) are bounded with their stated normalization; for \(Q_b\gamma_5(1-D)\), decompose into a literal row with its spin polarization and the kinetic row, when the literal part belongs to the selected family. These inequalities persist for any finite stacked collection with the corresponding fixed normalization.
 
 Normalized Wick coefficients formed only from these rows are Pfaffians of finite contraction matrices, so each fixed coefficient is cutoff-uniform on the same positive-native-probability event. This does not make an arbitrary fine source a kinetic row, bound derivatives of \(D\) or the row transports with respect to gauge variables, or control the full lifted top coefficient and its signed coarse integration. In particular it cannot certify a restriction of other finite sources that are absent from this row family.
+
+**Connected fixed-history mass and breaking derivatives.** The explicit breaking matrix \(B_{\rm ax}=2m(1-D)\gamma_5(1-D)\) in the original affine convention has
+\(\|H^{-1/2}B_{\rm ax}H^{-1/2}\|\le2\), since \(H\succeq mI\) and the normalized overlap has \(\|I-D\|\le1\). The same estimate with constant \(1\) holds for \(B_m=m\,\partial_m A=m(I-D)\) at fixed gauge history and fixed row energies. Inserting either bounded form between two covariances gives mixed estimates with exactly the same row factors: for example
+\(\|Q_A A^{-1}B_{\rm ax}A^{-1}Q_A^\dagger\|\le2\|G_A\|\), \(G_A=Q_AH^{-1}Q_A^\dagger\). This controls the connected derivative of a normalized finite Wick coefficient with the listed frozen source rows. Any derivative of an explicitly mass-dependent row or contact must be included separately. The unconnected extensive vacuum trace is not bounded by this argument; its subtraction is the derivative of the Gaussian normalization.
+
+For the literal isolated row determinant *ratio*, the vacuum difference reduces exactly to the finite row trace: with penalty-absorbed \(Q\) and \(S=QA^{-1}Q^\dagger\), its derivative along \(B\) is
+\[
+ -\operatorname{tr}\big[(I+S)^{-1}QA^{-1}B A^{-1}Q^\dagger\big]
+\]
+when \(Q\) is held fixed. Since \(S\) is accretive, \(\|(I+S)^{-1}\|\le1\); the connected bound controls this trace by a fixed multiple of the permitted row log event norm. This does not include differentiating the gauge measure, derivative of row transport, or the full Ward chronology.
