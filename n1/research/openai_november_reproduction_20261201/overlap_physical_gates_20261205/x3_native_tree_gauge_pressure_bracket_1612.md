@@ -1,0 +1,18 @@
+# Native overlap pressure bracket in temporal-tree gauge
+
+A Wilson curvature estimate and an extensive adjacent-mass upper bound, not a massless limit or a score claim. Work on the original \(N^4\) lattice with \(V=N^4\), temporal AP fermions, the nonnegative physical massive Pfaffian, and the same plaquette collar. Require a volume-independent positive lower bound on each collar factor in a fixed neighborhood of the identity and an upper bound on each factor. Let \(\mathcal E\) be Wilson action without \(\beta\), comparable to \(\sum_p\|I-U_p\|^2\). Take \(m=N^{-2}\) and \(\beta\asymp\log N\). For \(\beta/2\le s\le\beta\),
+\[
+  \log Z_s(m)=-\tfrac92 V\log s+O(V).
+\]
+
+**Shared gauge fixing.** On each temporal column use its \(N-1\) off-seam links as a tree. Successive site gauge transformations put these links to \(1\) and leave \(3V\) spatial links \(B_{t,i}\) and \(N^3\) seam links as independent normalized Haar coordinates. The plaquette law and Pfaffian are gauge invariant and the AP sign is unchanged.
+
+**Upper.** Keep just the \(3(N-1)N^3\) nonseam temporal plaquette factors. In each fixed spatial edge column their products \(B_{t+1,i}B_{t,i}^{-1}\) plus \(B_{0,i}\) are independent Haar by triangular disintegration. A single SU(2) Wilson integral is at most \(Cs^{-3/2}\) by radial integration on \(S^3\) about the identity. The normalized physical Pfaffian is at most one and the collar costs at most \(e^{CV}\). Since \(N^3\log s=O(V)\), this gives the upper pressure.
+
+**Lower.** Place all \(3V+N^3\) remaining coordinates in identity balls of radius \(c/\sqrt{s}\). Their Haar cost is \(s^{-3(3V+N^3)/2}e^{-O(V)}\); the actual Wilson and collar weights there are at least \(e^{-CV}\). On this box the Wilson gap persists around the free AP operator and the polar formula gives \(\|D(U)-D_{\rm free}\|\le C/\sqrt{s}\). Free AP lattice Fourier shells give \(n_{\rm free}(u)\le CVu^4\) from \(u\gtrsim N^{-1}\) and \(\sum|\log\sigma_{\rm free}|\le CV\). For clarity, the free height-one symbol has its only zero at zero momentum: near there \(\sigma_{\rm free}(p)\asymp|p|\); on the remaining compact momentum set it is bounded away from zero. AP makes all discrete momenta avoid that zero. Consequently all but \(O(V/s^2)\) complex singular values stay at least half their free values by Weyl's inequality. The remaining modes cost at most \(C(V/s^2)\log(1/m)\) in minus log Pfaffian by the exact mass floor; at the prescribed scaling this is \(O(V)\). The hard modes cost \(O(V)\) as well. This proves the lower with the same leading coefficient.
+
+**Consequences.** Convexity of \(\log Z_s(m)\) in \(s\), using \(s/2\) and \(s\) at comparable logarithmic coupling, gives \(\mathbb E_{s,m}\mathcal E\le CV/\beta\) for \(s\in[\beta-O(1),\beta]\); the same box estimates apply at \(s/2\). Markov's inequality with exact Laplace transform \(Z_{\beta/2}(m)/Z_\beta(m)\) gives
+\[
+ \mu_{\beta,m}(\mathcal E\ge tV/\beta)\le e^{(C-t/2)V}.
+\]
+The existing shift-free spectator estimate, when applied in its admitted domain, gives the pointwise adjacent-mass multiplier \(\mathrm{Pf}_{\lambda m}/\mathrm{Pf}_m\le e^{C_\lambda(1+\mathcal E)}\) for any fixed \(\lambda>1\): each of \(O(1+\mathcal E)\) excluded complex modes costs at most a fixed factor, and the hard inverse-square trace costs \(O(m^2V)=O(1)\). If supplied on the full supported law, integrating and using the curvature derivative at \(\beta-O(1)\) gives \(\log[Z_\beta(\lambda m)/Z_\beta(m)]\le C_\lambda(1+V/\beta)\). This is still extensive and cannot pay the required bounded microscopic packet or massless pressure. What has been proved directly for the full thermal-box admissible law is the matching leading pressure and the native curvature tail.
