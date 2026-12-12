@@ -1654,3 +1654,29 @@ interacting tuned sequence. [Independent review](gauge_fejer_independent175.md),
    [word replay](check_face_words181.py), [moment replay](check_first_moment181.py),
    [receipt](replay_receipt181.md), [handoff](next181.md).
    D06 grade unchanged.
+
+## R182: actual signed temporal difference remainder and a sharp scope obstruction
+
+1. [Weighted time variation](signed_temporal_variation182.md):
+   use #528's genuine reflected squares **before** a growing time sum.
+   For each transfer pair the weighted fixed-order stencil has a
+   negative-binomial sum bounded by its nearest one of two shifted
+   endpoint masses. Apply this to the exact contact-subtracted
+   \(\beta^4\) H³ statistic with two co-moving fixed time strips, true
+   signed centering, exact Berezin insertion, and finite-torus
+   Gaussian coefficient. All fixed \(j\ge1\) have vanishing
+   \(\sum_\tau (1+d_\tau)^{j-1}|\Delta^j E_N|\); no j=0 or spatial
+   result. The finite cubic R181 parity also has this differentiated
+   time control at its existing scaling.
+2. [Positive transfer slow modes](temporal_slow_modes182.md):
+   no zero gap and even exactly zero-time-mean mixed covariance
+   do not rescue \(\ell^1\) of the original, undifferentiated observable.
+   The finite example also obstructs a nonzero intermediate Fourier
+   detector without its inverse-difference price. Not a Wilson
+   counterexample; no G escalation or regulator change.
+3. [Independent reviews](independent_review182.md),
+   [strict Lean](SignedTemporalVariation182.lean),
+   [exact rational replay](check_temporal_variation182.py),
+   [receipt](replay_receipt182.md) and [handoff](next182.md).
+   Main PR #531 imported only the exact bounded R180 bracket and
+   R181 signed parity, not the H³/summability packets. D06 grade unchanged.
