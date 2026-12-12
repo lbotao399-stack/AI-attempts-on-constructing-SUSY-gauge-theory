@@ -1472,3 +1472,18 @@ clarify distinct scopes. Tuned
 normalization and the held H4 term remain open. [Independent
 reviews](oriented_soft_independent172.md), [9 strict Lean declarations
 and exact replay](replay_receipt172.md), [next target](next172.md).
+
+### R173 — fixed-mass link coarea and bounded local-source averages
+
+The [link-flow estimate](fixed_mass_link_flow173.md) gains v/u² in
+each actual arbitrary-exterior Wilson link fiber, keeping the original
+thermal mass and soft orientation. A [finite-rank mass mark](local_mass_coarea173.md)
+has an actual signed-normalized local source-window estimate; the
+[full homogeneous fixed-field average](adaptive_mass_average173.md)
+has no logarithmic rank loss but is not a moving-law comparison.
+On the previous weak-field witness, [the actual transverse
+emission](actual_emission_scope173.md) cancels on the displayed
+resonant pair, unlike a homogeneous axial hopping variant. These
+results neither establish the tuned clipping margin nor pay
+the angular covariance of retained exterior means. Independent
+scope and replay are recorded alongside the proofs.
