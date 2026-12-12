@@ -1539,3 +1539,25 @@ interacting tuned sequence. [Independent review](gauge_fejer_independent175.md),
    [exact replay](verify_soft_clover176.py),
    [receipt](replay_receipt176.md), and [handoff](next176.md).
    External scoring PR #513 is separate; D06 remains partial 0.5/1.
+
+## R177: true sharp conditional locality, averaged source rows and literal plane forces
+
+1. [Actual sharp conditional read](actual_sharp_locality177.md):
+   rank-eight per link and L1 Jackson approximation of the derivative
+   give log-ratio error O(b/(uR)), not V times a trace error. All far
+   variables can be integrated at a fixed collar with the same
+   actual-marginal product bound. The same-exterior AP/P↔all-AP
+   conditional costs O(b/(uN_min)); retained means and signed law are
+   not compared. A cutoff-averaged local first sharp tag has a
+   finite-read derivative error after keeping the true moving
+   conditional and the source-weighted spectral shell explicitly.
+2. [Original E14 midpoint and plane forces](midpoint_and_plane_force177.md):
+   exact torus emitter pairs z,h−z with no half-site ambiguity.
+   Actual fourth-leaf endpoint difference is a differentiated
+   Wilson plane force. Total force may enter the Haar divergence but
+   the literal direction contrast remains; an actual weak target
+   link separates the two, not a signed H4 counterexample.
+3. [Independent review](independent_review177.md),
+   [strict Lean](SharpLocality177.lean), [exact sharp replay](verify_sharp_locality177.py),
+   [exact plane replay](check_midpoint_forces177.py), [receipt](replay_receipt177.md)
+   and [next target](next177.md). No D06 grade or G change.
