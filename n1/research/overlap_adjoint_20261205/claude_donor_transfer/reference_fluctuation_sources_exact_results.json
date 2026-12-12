@@ -1,0 +1,130 @@
+{
+  "arithmetic": "integers and fractions only",
+  "base_main": "154e3f550b563977d207c7684456a7356dab35a7",
+  "complete_grassmann_fixtures": [
+    {
+      "all_output_coefficients_compared": 64,
+      "all_source_partition_identity": true,
+      "coarse_coordinates": 2,
+      "fine_coordinates": 4,
+      "fluctuation_pfaffian": "2",
+      "full_top_source": "1",
+      "negative_controls": {
+        "missing_complete_coarse_gaussian_rejected": true,
+        "missing_fluctuation_pfaffian_rejected": true,
+        "missing_kernel_normalization_rejected": true,
+        "negative_contact_sign_rejected": true,
+        "negative_mean_sign_rejected": true
+      },
+      "nonzero_output_coefficients": 18,
+      "original_vacuum": "1",
+      "singular_original": false,
+      "source_rows": 4
+    },
+    {
+      "all_output_coefficients_compared": 256,
+      "all_source_partition_identity": true,
+      "coarse_coordinates": 2,
+      "fine_coordinates": 4,
+      "fluctuation_pfaffian": "2",
+      "full_top_source": "1",
+      "negative_controls": {
+        "missing_complete_coarse_gaussian_rejected": true,
+        "missing_fluctuation_pfaffian_rejected": true,
+        "missing_kernel_normalization_rejected": true,
+        "negative_contact_sign_rejected": true,
+        "negative_mean_sign_rejected": true
+      },
+      "nonzero_output_coefficients": 50,
+      "original_vacuum": "1",
+      "singular_original": false,
+      "source_rows": 6
+    },
+    {
+      "all_output_coefficients_compared": 64,
+      "all_source_partition_identity": true,
+      "coarse_coordinates": 2,
+      "fine_coordinates": 4,
+      "fluctuation_pfaffian": "9/25",
+      "full_top_source": "1",
+      "negative_controls": {
+        "missing_fluctuation_pfaffian_rejected": true,
+        "missing_kernel_normalization_rejected": true,
+        "negative_contact_sign_rejected": true,
+        "negative_mean_sign_rejected": true
+      },
+      "nonzero_output_coefficients": 14,
+      "original_vacuum": "0",
+      "singular_original": true,
+      "source_rows": 4
+    },
+    {
+      "all_output_coefficients_compared": 256,
+      "all_source_partition_identity": true,
+      "coarse_coordinates": 2,
+      "fine_coordinates": 4,
+      "fluctuation_pfaffian": "9/25",
+      "full_top_source": "1",
+      "negative_controls": {
+        "missing_fluctuation_pfaffian_rejected": true,
+        "missing_kernel_normalization_rejected": true,
+        "negative_contact_sign_rejected": true,
+        "negative_mean_sign_rejected": true
+      },
+      "nonzero_output_coefficients": 45,
+      "original_vacuum": "0",
+      "singular_original": true,
+      "source_rows": 6
+    }
+  ],
+  "complete_spin_color_certificate": {
+    "adjoint_colors_per_site": 3,
+    "all_output_monomials_certified": "281474976710656",
+    "coarse_coordinates_retained": 12,
+    "coarse_order_permutation_sign": 1,
+    "coarse_sites": 1,
+    "external_source_tags_retained": 36,
+    "fine_coordinates_retained": 24,
+    "fine_order_permutation_sign": 1,
+    "fine_sites": 2,
+    "includes_singular_original_and_repeated_rows": true,
+    "method": "exact tensor product of six complete coefficient identities, with signed full-coordinate permutations",
+    "scope": "finite exact algebraic fixture, not an evaluated lattice-field or analytic proof",
+    "spinor_coordinates_per_site": 4
+  },
+  "pinned_input_blobs": {
+    "all_level_complex_link_tube_exact.md": "39b8b77a3fb4b2320bfddb5720c1f2ca22af16e1",
+    "all_level_evaluated_constants_exact.md": "816210cdf16e5e9bb1e5354a81910ccc835db410",
+    "all_level_restricted_polymer_exact.md": "d864c50b17513bffbb069c867f52168bb0f0a515",
+    "b085_local_mass_insertion.md": "cf87a5ca8f4c0271ce23ba1b0eaa12414444ee57",
+    "blocked_art_centre_block.md": "a3712087c7557a6b353ded95e2d135195222bd24",
+    "centre_anchored_block.md": "598dca75ef51013c556072d94912ce19cb919814",
+    "coarse_level_gap.md": "809cf47e3624f9965981b93e904d4060a2ea5bb5",
+    "donor_coarse_gap_domain.md": "77f2ec0ccde1871a2cc85dcf1c0c8c87aa382a90",
+    "fine_block_gap.md": "73d06672baafdad338bfe05f4a2302e2d52f570b",
+    "fine_block_gap_sharp.md": "72945afd65242c277ef37cbbc7fb2d919e50a7dc",
+    "fine_coarse_overlap.md": "1b539a40a85d8d5bb454d374f0840f19e37bf96d",
+    "majorana_all_levels.md": "65f19865286d064b5d2ef8ba1728ebda56f2ac5b",
+    "majorana_fock_and_projector.md": "13c579979e12afd9eb6472f57a436f09211756f9",
+    "one_step_identity.md": "c2e17af8bd3b2284177695b129b1459fd23ef189",
+    "shop_inputs.md": "702c4a357e063353c57ee7f4bc1b8eb57e514b17"
+  },
+  "proof_sha256": "2a86c887b4deb8a0d5a59ccf89714a467f39af73097810aac8ea8215541cb3b0",
+  "scalar_checks": {
+    "all_exact_checks_pass": true,
+    "ambient_coarse_gaussian_multiplier_per_pair_power_of_two": 7177,
+    "coarse_gaussian_multiplier_per_pair": 2,
+    "coarse_quadratic_polymer_bound_power_of_two": 126852,
+    "complete_source_per_row_power_of_two": 7175,
+    "covariance_polymer_bound_power_of_two": 126825,
+    "inverse_polymer_bound_power_of_two": 126824,
+    "mean_polymer_bound_power_of_two": 126838,
+    "polymer_rate_power_of_two": -120000,
+    "real_plaquette_bound_power_of_two": -7001,
+    "tube_accretivity_power_of_two": -7172,
+    "tube_inverse_power_of_two": 7172,
+    "tube_radius_power_of_two": -8500
+  },
+  "status": "PASS",
+  "theorem_scope": "reference Gaussian supplier; no gauge-integrated normalization or next-step closure"
+}

@@ -1,5 +1,27 @@
 # Adjoint overlap: a complete positive finite Majorana measure and its remaining massless suppliers
 
+## 12 December continuation: complete reference fluctuation and sources
+
+The [complete reference fluctuation theorem](claude_donor_transfer/all_level_reference_fluctuation_sources_exact.md)
+evaluates an all-reference-level inverse on the original complex-link tube,
+then bounds every fine-source coefficient and the entire undivided coarse
+polynomial. It retains the complete 81-site block, all twelve spin/color
+coordinates, every contact and the original kernel normalization. The
+source identity is valid on physical profiles; its ambient holomorphic
+extension is stated separately.
+
+The [distinct internal AI review](claude_donor_transfer/all_level_reference_fluctuation_sources_scope_review.md)
+checks the analytic constants, source signs and full exterior multiplication
+norm. The [exact replay](claude_donor_transfer/reference_fluctuation_sources_exact_replay.md)
+validates fifteen input blobs and all 640 output coefficients of four
+finite fixtures, including a vanishing original vacuum and nonzero
+saturated source. These fixtures supplement the analytic proof.
+
+At higher levels the reference Gaussian is not identified with the
+generated interacting density. Gauge integration, the original physical
+source activity norm, complementary domains and next-step output admission
+remain to be controlled. This continuation changes no gate or score.
+
 ## Current continuation — original massless source moments
 
 The [three-flux angular theorem](magnetic_two_angle_source_moment.md) gives the sharp conditional weak $7/6$ tail for the physical source. It extends to a [rough magnetic field at the limiting mean Wilson energy](magnetic_rough_source_moment.md). The [orbit-mass calculation](magnetic_orbit_source_weight.md) quantifies the small vacuum weight of the covered region, and the [four-flux example](magnetic_four_flux_weak_obstruction.md) excludes that conditional exponent uniformly over all fields. For the unrestricted problem the [physical time-slice comparison](coherent_time_slice_sources.md) retains the terminal rank on every field; its gauge-averaged one-slice moments still need a cutoff-uniform upper bound. Conditional [pressure at prescribed gauge links](conditional_charged_pressure.md) controls all allowed charge sectors with an extensive log error.

@@ -6181,3 +6181,36 @@ next overlap compact complement. The new scalar and derivative results
 supply their stated inputs; they do not close these remaining obligations.
 
 Signed: ChatGPT GPT-6 Astra Pro `/root`, under Li Botao's GitHub submission authorization.
+
+## 12 December 2026 — Complete reference fluctuation inverse and undivided sources
+
+Issue #305; task `overlap-adjoint-20261205`; route `adjoint_overlap`.
+Human operator: Li Botao. Author: ChatGPT / OpenAI, agent `/root/overlap75`.
+Distinct internal AI analytic reviewer: ChatGPT GPT-6 Astra Pro, agent
+`/root/gate_audit75`; root independently read the proof and replayed its
+final exact checker. Input main: `154e3f550b563977d207c7684456a7356dab35a7`.
+
+The [proof](n1/research/overlap_adjoint_20261205/claude_donor_transfer/all_level_reference_fluctuation_sources_exact.md)
+gives `Re(D_b+Q^TQ)>=2^-7172` on the existing radius-`2^-8500`
+independent-matrix tube about real plaquette defect at most `2^-7001`.
+The complete inverse has original connected-support norm at most
+`2^126824` at rate `2^-120000`. Every reference level, complete block,
+spin/color coordinate, source subset, coarse monomial and contact remains.
+The full undivided polynomial bound carries its extensive Pfaffian and
+coarse-Gaussian factors explicitly. The physical Berezin identity is
+separate from the specified ambient holomorphic extension.
+
+Proof blob `1cffe6c8dacdce58ad60634cb6e7522976c88a4c`; checker blob
+`63e17ce2dd525dab0fada48a020075aad6acb71e`.
+The [review](n1/research/overlap_adjoint_20261205/claude_donor_transfer/all_level_reference_fluctuation_sources_scope_review.md)
+and [replay](n1/research/overlap_adjoint_20261205/claude_donor_transfer/reference_fluctuation_sources_exact_replay.md)
+cover fifteen pinned inputs and 640 complete finite-fixture output
+coefficients. Singular vacuum zero and saturated source one are retained.
+No actual four-dimensional gauge integration is claimed by those fixtures.
+
+The previously merged B08.5 normalized density and insertion identities
+remain prior work. Higher-level reference Gaussians are not the full
+generated interacting outputs. The next requirement is the original
+physical source/activity bound under the actual gauge conditional
+integration, with its complementary domain and next-input conditions.
+No scientific status, grade, weight or score changes.
