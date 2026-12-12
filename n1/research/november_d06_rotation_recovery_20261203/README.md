@@ -1515,3 +1515,27 @@ adjoint class; it is not an estimate of sector masses on the
 interacting tuned sequence. [Independent review](gauge_fejer_independent175.md),
 [6 strict Lean declarations and replay](replay_receipt175.md),
 [next supplier](next175.md). No angular closure or score change.
+
+## R176: literal E14 soft-source cancellation and removal of artificial UV clipping cost
+
+1. [Actual clover soft tangent](e14_soft_clover176.md). On the original
+   thermal AP/P regulator the exact reversed-plaquette identity gives
+   two directional differences in the core two-leaf term, plus a
+   curvature-squared one-difference term. The actual full endpoint
+   average supplies a separate transported curvature difference.
+   The literal broad-profile H-mode compression controls the original
+   signed orientation differential without summing absolute link
+   tests; both real source contacts and the original signed Z remain.
+2. [Sharp comparator and rational subtraction](sharp_clipping_uv176.md).
+   The original on-site Frobenius lower bound makes unsubtracted orders
+   1–3 cost exp(c V u^(2ell)) versus sharp on every field. An exact
+   positive rational log subtraction reduces the error to an
+   exponential moment of a two-sided soft shell. The resulting actual
+   signed orientation slope keeps high decay 2ell(K+1) while retaining
+   the original lower-order pole locations. Neither statement pays the
+   physical sharp-to-signed partition ratio or R160's held response.
+3. [Independent review](independent_review176.md),
+   [strict Lean](SoftClover176.lean),
+   [exact replay](verify_soft_clover176.py),
+   [receipt](replay_receipt176.md), and [handoff](next176.md).
+   External scoring PR #513 is separate; D06 remains partial 0.5/1.
