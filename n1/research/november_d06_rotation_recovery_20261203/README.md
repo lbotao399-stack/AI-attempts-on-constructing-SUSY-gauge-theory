@@ -1604,3 +1604,29 @@ interacting tuned sequence. [Independent review](gauge_fejer_independent175.md),
    [cofactor replay](check_rooted_cofactor179.py), [Lie replay](check_lie_bracket179.py),
    [receipt](replay_receipt179.md) and [next](next179.md).
    Main #523 accepted selected R178 proof scope; no grade change.
+
+## R180: signed connected cofactor, two-ended geometry, and actual tested bracket
+
+1. [Original signed connected identity](signed_connected_hodge180.md):
+   preserve both real source contacts and Z(t); two Haar
+   integrations move the differentiated reciprocal off the
+   genuine Hodge cofactor, leaving a single smooth source
+   insertion, the actual ordered row contact, and tested
+   geometry. Both rooted Hodge derivatives retain one scalar
+   bridge. Neither exact Hodge nor shrinking-v uniform
+   reciprocal approximation has fixed temporal read.
+2. [Two-root reciprocal bound](rooted_reciprocal180.md):
+   weighted conjugation preserves the rooted prefactor in
+   the actual Wilson resolvent. The derivative across two
+   finite local rows has two bridges with no extra residue
+   powers; fieldwise only.
+3. [Actual finite-profile noncancellation](tested_lie_bracket180.md):
+   the permitted periodic delta profile and actual weak
+   three-link field give a nonzero tested Lie bracket for
+   every original rational filter order. Not the fixed
+   physical sine or a signed H4 counterexample.
+4. [Independent review](independent_review180.md),
+   [Lean](ConnectedHodge180.lean), [connected replay](verify_connected_hodge180.py),
+   [bracket replay](check_tested_bracket180.py), [receipt](replay_receipt180.md)
+   and [handoff](next180.md). Only the R179 Lie-residual
+   piece was imported by main PR #527. D06 grade unchanged.
