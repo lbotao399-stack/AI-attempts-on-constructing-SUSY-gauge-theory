@@ -1561,3 +1561,26 @@ interacting tuned sequence. [Independent review](gauge_fejer_independent175.md),
    [strict Lean](SharpLocality177.lean), [exact sharp replay](verify_sharp_locality177.py),
    [exact plane replay](check_midpoint_forces177.py), [receipt](replay_receipt177.md)
    and [next target](next177.md). No D06 grade or G change.
+
+## R178: actual E14 endpoint Hodge reduction and pure-gauge one-link Stein identity
+
+1. [True covariant Hodge reduction](e14_covariant_hodge178.md).
+   The actual plaquette two-form gives the full Wilson force
+   exactly and an ordered-cube Bianchi defect quadratic in
+   neighboring chords. The literal differentiated plane-force
+   roster has a regularized total-gradient part and explicit
+   quadratic/mass remainder. The original signed normalized
+   first part integrates to the full Haar derivative of the
+   transformed cofactor. Rooted geometry bound and optional
+   finite-read Chebyshev replacement supplied, not $H4$.
+2. [Exact one-link plane force](one_link_plane_stein178.md).
+   With other links held, Killing and radial Stein identities
+   isolate the genuine retained partial-plane alignment and
+   carry all differentiated Pfaffian/source coefficients.
+   Strong-fiber $L^2$ derivative price uses the pure Wilson
+   conditional only, not positivity of the signed Pfaffian.
+3. [Independent review](independent_review178.md),
+   [strict Lean](CovariantHodge178.lean), [cube replay](check_cube_hodge178.py),
+   [geometry replay](verify_force_geometry178.py), [receipt](replay_receipt178.md)
+   and [handoff](next178.md). Selected R177 evidence was
+   independently integrated by PR #517; D06 grade unchanged.
