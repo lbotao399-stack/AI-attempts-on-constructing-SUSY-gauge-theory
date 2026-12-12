@@ -1432,3 +1432,21 @@ soft-count identity for the even sector. No tuned average sign,
 physical H4 estimate, route or score claim. [Independent analytic
 review](soft_window_independent170.md), [7 strict Lean declarations
 and exact checks](replay_receipt170.md), and [next target](next170.md).
+
+### R171 — sharp positive conditionals and the true thermal seam
+
+A literal adjoint Wilson link changes at most four singular pairs
+across any threshold. [Sharp clipped conditionals](sharp_positive_link171.md)
+preserve strong single-link control at the sliding analytic floor,
+without a physical gap assumption. In a separate [rational cutoff
+path](rational_seam_band171.md), the normalized law and score are
+seam-insensitive above a scale of order log²(N)/N; the exact flat
+sharp score shows why the deepest modes cannot be transferred by
+the same argument. The [deep-band estimate](deep_band_comparison171.md)
+would pay the remaining positive band for bounded tests in the
+growing geometry from the physical-scale clipping margin of PR #449,
+not proved at tuned mass. [Centered endpoint price](centered_shell_endpoint171.md)
+records the correct source-weighted shell. Pfaffian signs, the
+actual angular covariance and D06 remain open. [Independent
+reviews](centered_seam_independent171.md), [7 strict Lean declarations
+and exact replay](replay_receipt171.md), [next estimate](next171.md).
