@@ -1487,3 +1487,16 @@ resonant pair, unlike a homogeneous axial hopping variant. These
 results neither establish the tuned clipping margin nor pay
 the angular covariance of retained exterior means. Independent
 scope and replay are recorded alongside the proofs.
+
+### R174 — actual polynomial orbit weights and signed-sector scope
+
+For the [weighted fixed-mass link estimate](polynomial_orbit_weights174.md),
+a half-angle polynomial multiplier now costs its original clipped
+weighted L¹, up to a polynomial degree factor, rather than a short-orbit
+supremum. The actual endpoint clover gauge velocity and fixed polynomial
+mass readers are admissible; the full moving heat source is not thereby
+paid. [Conditional sign capacity](pfaffian_sign_capacity174.md) shows why
+a finite absolute-Pfaffian law with two sign sectors cannot provide a
+uniform smoothing-to-zero global gradient gap. No actual tuned sector
+mass/covariance or D06 closure is inferred. See [checks](replay_receipt174.md)
+and [next target](next174.md).
