@@ -1450,3 +1450,25 @@ records the correct source-weighted shell. Pfaffian signs, the
 actual angular covariance and D06 remain open. [Independent
 reviews](centered_seam_independent171.md), [7 strict Lean declarations
 and exact replay](replay_receipt171.md), [next estimate](next171.md).
+
+### R172 — keep the Pfaffian orientation in the soft derivative
+
+The [oriented differential](oriented_soft_differential172.md) preserves
+zero-mode cofactors and bounds the full weighted link/mass gradient
+without a volume rank cost or an artificial hard spectral gap. For
+one marked link or site the true Wilson kinetic form sharpens the
+budget, and homogeneous translation yields an annealed square.
+[Relative tangents and cutoff flow](relative_tangent_and_flow172.md)
+give a precise way to avoid the inverse-scale cost on a relative
+Wilson tangent, and now pay the absolute deep positive cutoff
+flow under the same conditional physical-radius ratio. The [Haar
+interface](centered_oriented_ibp172.md) records the actual weighted
+primitive or residual needed for an even signed angular estimate.
+It does not assert that one exists at the required scale. An [actual
+weak-curvature Wilson field](weak_curvature_mass_tangent172.md) rules
+out uniform relative control for the bare mass tangent at fixed
+negative m; [flat holonomy and an auxiliary held model](flat_holonomy_and_held172.md)
+clarify distinct scopes. Tuned
+normalization and the held H4 term remain open. [Independent
+reviews](oriented_soft_independent172.md), [9 strict Lean declarations
+and exact replay](replay_receipt172.md), [next target](next172.md).
