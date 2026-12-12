@@ -1,0 +1,41 @@
+{
+  "input_main": "64c71169bc8e64d511c79e6a0814c296cbf57b78",
+  "arithmetic": "exact Gaussian rational arithmetic in SymPy",
+  "fixture": "four temporal sites, complete four-spinor and adjoint three-color field",
+  "site_masses": [
+    "1/2",
+    "2/3",
+    "3/4",
+    "4/5"
+  ],
+  "noncommuting_color_links_retained": true,
+  "records": [
+    {
+      "first_phase": "1",
+      "matrix_dimension": 48,
+      "full_inverse_verified": true,
+      "charge_transposition_verified": true,
+      "seam_similarity_verified": true,
+      "first_log_determinant_derivative": "0",
+      "two_second_derivatives_equal": true,
+      "second_log_determinant_derivative": "-47697661776518317931410826631044010302018955702874318000938537532809224951832096/1795279759449108300760553786038556599050244554731302882251366429745421364972631441"
+    },
+    {
+      "first_phase": "I",
+      "matrix_dimension": 48,
+      "full_inverse_verified": true,
+      "charge_transposition_verified": true,
+      "seam_similarity_verified": true,
+      "first_log_determinant_derivative": "-48149130019695821886968945539452683985138373266612141494064343926005470129388576/1747349395479232979392721859795870451098813937696946229302693825771156707169953905",
+      "two_second_derivatives_equal": true,
+      "second_log_determinant_derivative": "-3034310466392241613542744015933309131236359577841334541757624058865068759726872021050966020140641794276873561707063102531387226671524794717130070338461172466176/3053229909881640938441504266772803087182800354022497555488441917553165662064920612153336501949825595485194278519165777143440614717187702169479286472065999824749025"
+    }
+  ],
+  "scope": "finite determinant, seam, charge and Wilson-form identities only",
+  "not_checked": [
+    "rare-tile probability",
+    "chessboard estimates",
+    "ultraviolet uniformity",
+    "physical critical mass"
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "human_operator": "Li Botao",
+  "author": "ChatGPT GPT-6 Astra Pro /root/majorana_progress",
+  "task_id": "november-majorana-source-pressure-20261201",
+  "issues": [
+    270,
+    16
+  ],
+  "route": "wilson_majorana",
+  "input_main": "64c71169bc8e64d511c79e6a0814c296cbf57b78",
+  "sources": [
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "64c71169bc8e64d511c79e6a0814c296cbf57b78",
+      "path": "n1/research/joint65_20261211/seventy_1212/wilson/README.md",
+      "blob": "5543ea40d2d18b003196af2e14a6cbd082c1d408"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "64c71169bc8e64d511c79e6a0814c296cbf57b78",
+      "path": "n1/research/joint65_20261211/seventy_1212/wilson/rates.md",
+      "blob": "139c01e38f93dca62d59ad2ba81ee5352c512994"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "64c71169bc8e64d511c79e6a0814c296cbf57b78",
+      "path": "n1/research/joint65_20261211/seventy_1212/wilson/ward.md",
+      "blob": "e453ddc9e68793fc7f59314b1dff53ea5dc3b52a"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "64c71169bc8e64d511c79e6a0814c296cbf57b78",
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_signed_source_moments_dec12.md",
+      "blob": "8d9548fa23f6de8ca8d357df3369b245bf0e764b"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "64c71169bc8e64d511c79e6a0814c296cbf57b78",
+      "path": "n1/research/wilson_temporal_clover_sources/chessboard_review.md",
+      "blob": "ef236c2a48934eee5ab0c626a53b3e62c9bc5ff0"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "64c71169bc8e64d511c79e6a0814c296cbf57b78",
+      "path": "n1/research/wilson_signed_magnetic_contact/README.md",
+      "blob": "0abbd3a91a4703fc628123cb4ee857b5f7d7bd21"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "64c71169bc8e64d511c79e6a0814c296cbf57b78",
+      "path": "n1/research/continuum_20261124/all_slab_majorana_transfer.md",
+      "blob": "e43f6139774cd87ca54f764fa8f9705667c8726c"
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-chiral-20261115",
+      "commit": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+      "path": "YM/CF/Operator/Gap.lean",
+      "blob": "db71bd3e8cf38dc64154e75552717e434acbc64d",
+      "used_declarations": [
+        "WilsonFrame",
+        "WilsonFrame.lap_factor",
+        "WilsonFrame.lap_nonneg",
+        "WilsonFrame.diff_skew"
+      ]
+    }
+  ],
+  "new_claims": [
+    "Same tile-mass profile: explicit full determinant spin-seam comparison using two separated phase cuts.",
+    "Original reference exponential clover moments on b log N <= beta <= B log N.",
+    "Every fixed original curvature degree in the simultaneous ultraviolet source comparison and elementary-spectator Ward identity."
+  ],
+  "excluded_claims": [
+    "Interacting critical mass calibration",
+    "Physical-scale source convergence",
+    "Overlapping multi-current renormalization",
+    "A grade or score increase"
+  ],
+  "review_status": "pending separately attributed internal AI review"
+}
