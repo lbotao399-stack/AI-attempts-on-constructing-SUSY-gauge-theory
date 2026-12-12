@@ -1,0 +1,112 @@
+# R165: backward martingale improvement of the exact finite-horizon source comparison
+
+D06 Issue #300, PR #303, operator Renko6626, original Wilson–Majorana.
+Native Dot endpoint165, no Codex. Exact input
+a7fdc36992c1fecc66373aba8f17b01ee90f36a5, frozen
+496b64b7c802cf87e13431a8b22630ea45a352a2. Use R164
+finite_horizon_source_join164.md 0e5b0b258a446da536e4f8d00aaa0d425cb8e404,
+shape_frame164.md c1ab6798924a1495b14b5224a65e9863b5dba4bc, and R162
+shared_tree_masks162.md f94a4b86077f7fdfcfa5b3c94702811c4bdc9fa0.
+Same strict inner mass, all-AP even torus, normalized centered neutral source,
+three true trimmed masks in each common chart, \(\beta=4\log N\) and
+\(a\asymp N^{-1/2}\). No full-source alignment, route or grade claim.
+
+## 1. Exact covariance of two backward martingales
+
+Fix one R162 chart and any jointly co-adapted path of length \(M\).
+The marginal chains start stationary, with their exact reversible
+one-step transitions \(P_W,P_G\) conditional on the full joint past
+\({\cal H}_j\), as in R164. No hypothesis about the joint initial law
+or subsequent time-homogeneity or stationarity. Put \(A=I-P_W\),
+\(B=I-P_G\), each in \([0,1]\). For \(u\) on the actual chain and \(v\)
+on the comparator, define
+\[
+ F_j=(P_W^{M-j}u)(X_j),\qquad G_j=(P_G^{M-j}v)(Y_j).
+\]
+They are square-integrable martingales with respect to the **same**
+filtration, by the literal full-joint-past transition restriction.
+Using conditional mean zero of increments, including when paired with
+either other martingale at previous times, gives
+\[
+ {\mathbb E}[\overline{v(Y_M)}u(X_M)]
+ ={\mathbb E}[\overline{G_0}F_0]
+  +\sum_{j=1}^{M}{\mathbb E}[\overline{\Delta G_j}\Delta F_j].
+\]
+With \(r=M-j\), each true marginal stationarity gives exactly
+\(\|\Delta F_j\|_2^2=\|P_W^ru\|^2-\|P_W^{r+1}u\|^2
+ \le2\mathcal E_W(u)\).
+This uses the spectrum in \([0,1]\): the multiplier difference is
+\((1-\lambda)^{2r}(2\lambda-\lambda^2)\le2\lambda\).
+The exact corresponding Gaussian variance is
+\[
+ \|\Delta G_j\|_2^2=\int (1-\lambda)^{2r}(2\lambda-\lambda^2)d\nu_v(\lambda).
+\]
+Use the comparator mass source \(v=q_{G,\gamma}\) with R162
+\(\nu_v([0,s])\le L(\sqrt{s}+N^{-1})\), \(L=\operatorname{poly}\beta\),
+and total mass \(\le C L\). After changing a universal constant, for
+each nonnegative integer \(r\) and \(0\le\lambda\le1\)
+\[
+ (1-\lambda)^{2r}(2\lambda-\lambda^2)
+ \le \frac{C}{r+1}e^{-(r+1)\lambda}.
+\]
+For \(r\ge2\) this follows from
+\(\lambda e^{-(r-1)\lambda}\le C/(r+1)\); \(r=0,1\) use boundedness.
+Apply the R164 comparator CDF Laplace integral at parameter \(r+1\).
+It follows that
+\(\|\Delta G_j\|_2^2\le C L[(r+1)^{-3/2}+N^{-1}(r+1)^{-1}]\).
+An atom at zero contributes nothing to this exact variance; the stated
+\(N^{-1}\) allowance nevertheless covers possible low spectral mass.
+The initial term pairs \(P_G^M v\) with \(P_W^M u\) in the initial law
+and is bounded by \(C\sqrt L(M^{-1/4}+N^{-1/2})\|u\|\).
+Summing individual products of increment norms using
+\(\sum_{n\le M}n^{-3/4}\le C M^{1/4}\) and
+\(\sum_{n\le M}n^{-1/2}\le C M^{1/2}\) yields the stronger terminal bound
+\[
+ |\langle v,T_Mu\rangle|\le C\sqrt L\left[
+ (M^{-1/4}+N^{-1/2})\|u\|
+ +(M^{1/4}+N^{-1/2}M^{1/2})\sqrt{\mathcal E_W(u)}\right]. \tag{1}
+\]
+The improvement comes from charging the comparator *innovation at
+its own remaining horizon*, not the total norm of its terminal source
+against the true chain's total movement. No claim about diffuse-time
+coupling of complete link configurations is used.
+
+## 2. Same physical margin as a stationary joining, using only one endpoint
+
+Average over exact R162 trimmed charts, using Jensen and domination
+\(\mathbb E_\gamma{\cal E}_{\gamma,W}(u)\le{\cal E}_{\rm dense}(u)\).
+Let \(\delta=a^{4/3}\), and restrict \(u\) to the true dense
+\([0,\delta]\) spectral window. If \(M=\lceil\delta^{-1}\rceil\),
+all terms in (1) are bounded by
+\(C\sqrt L(\delta^{1/4}+N^{-1/2})\|u\|\). Therefore the squared first-band
+price \(a^{-2}K^8\) contributes \(O(a^{4/15}\operatorname{poly}\beta)\),
+the stationary comparison margin, rather than R164's \(a^{2/45}\).
+For any prescribed longer complete horizon use only its last
+\(\lceil\delta^{-1}\rceil\) updates; the two entering marginals are
+still stationary regardless of their current joint law, so there
+is **no upper constraint on the time of the source test**.
+
+More generally any horizon \(M\gtrsim a^{-4/5-\varkappa}\) for fixed
+\(\varkappa>0\) is already sufficient at a **single** endpoint; there is
+no need for Cesàro alignment. Indeed, keep only
+\(m=\min(M,\lceil\delta^{-1}\rceil)\) final steps. For that \(m\),
+\(\sqrt{\delta}m^{1/4}\le C m^{-1/4}\) and
+\(\sqrt{\delta}m^{1/2}\le C\), so the paid comparator amplitude is
+\(O(\operatorname{poly}\beta(m^{-1/4}+N^{-1/2}))\).
+Thus the minimum required strict power margin is the same as the old
+Cesàro alternative; at or below \(a^{-4/5}\) no such conclusion follows.
+All statements concern the chosen terminal joint law generated by
+genuine full-past updates. Replacing a hard projector, modifying the
+original marked Ward formula or changing the physical filter time is
+not needed or claimed. One may use the genuine same-law \(\mu_*\)
+unmarked heat regime of R163, with its own tests.
+
+**Open:** construct a co-adapted endpoint joining for which the true
+centered normalized neutral source, after optional R164 actual shape
+subtraction, satisfies the energy-dual mismatch bound R164 (3) with
+total residual \(o(a^{1/5})\), or a genuine signed improvement. This
+lemma proves no such residual bound. Product chains or arbitrary
+single-time endpoint coupling without correct full joint past do not
+supply it. Other bands, tuning, complete source hierarchy, D10 and
+Spin(4) remain open. Exact finite tests in a companion note do not
+formalize conditional probability, spectral calculus or this limit.
