@@ -1680,3 +1680,30 @@ interacting tuned sequence. [Independent review](gauge_fejer_independent175.md),
    [receipt](replay_receipt182.md) and [handoff](next182.md).
    Main PR #531 imported only the exact bounded R180 bracket and
    R181 signed parity, not the H³/summability packets. D06 grade unchanged.
+
+## R183: projected undifferentiated time summability and the true temporal-row obstruction
+
+1. [Actual projected spectral band](projected_signed_high_band183.md):
+   #528's uniform arbitrary-gap signed reflected comparison gives
+   both anchored mixed log-gap masses \(C(r^8+\epsilon)\), including
+   the diagonal above the thermal resolution floor. The power is
+   two cross-curl bridges even for the reflected gluino bilinear
+   coefficient. Removing a shrinking gap band separately in the
+   exact contact-subtracted two-group covariances yields
+   undifferentiated weighted time \(\ell^1_p\) convergence to the
+   full Gaussian coefficient, \(0\le p<7\). No summability of the
+   discarded original signed band is claimed.
+2. [Actual temporal row](temporal_row_held_hop183.md):
+   covariant \(Q_0\) on the marker does not differentiate the held
+   hop and profile automatically. The true output E14 link is
+   \(\mu\), distinct from the Hodge input direction \(\nu\).
+   Exact periodic transported product-to-dual formula plus a
+   three-link, arbitrarily weak nonzero \(\mu=0\) \(H^3\) sum
+   rules out a pointwise rigid time coboundary for the tested row.
+   Not an obstruction to all signed Ward/contact cancellation.
+3. [Independent review](independent_review183.md),
+   [strict Lean](ProjectedTemporalBand183.lean),
+   [even transfer replay](check_high_band183.py),
+   [actual row replay](check_temporal_row183.py),
+   [receipt](replay_receipt183.md), [handoff](next183.md).
+   Main #533 does not transfer onto the Wilson route. D06 unchanged.
