@@ -1584,3 +1584,23 @@ interacting tuned sequence. [Independent review](gauge_fejer_independent175.md),
    [geometry replay](verify_force_geometry178.py), [receipt](replay_receipt178.md)
    and [handoff](next178.md). Selected R177 evidence was
    independently integrated by PR #517; D06 grade unchanged.
+
+## R179: differentiated oriented cofactor and the actual quadratic Hodge residual
+
+1. [Rooted cofactor on the actual held link](rooted_oriented_cofactor179.md):
+   exact cancellation of the repeated Kramers-pair pole through
+   original Pfaffian zeros. The remaining soft filter slope uses
+   true Wilson orbit coarea and an L¹ polynomial weight estimate,
+   removing its inverse-v loss. Genuine two-root factor
+   (v+m_*+N_min^-2)/u² in clipped units, not a claim on B_u or the
+   extensive physical source sum. Both qpoly contacts stay.
+2. [True Hodge Lie residual](hodge_lie_residual179.md):
+   the exact R178 W₂ splits into transported Lie-bracket quadratic
+   terms and a local cubic chord remainder. Two actual arbitrarily
+   weak noncommuting links give the nonzero Taylor term −[a,b].
+   This rules out an untested pointwise cubic shortcut, not a
+   covariance or D06 counterexample.
+3. [Independent review](independent_review179.md), [strict Lean](RootedCofactor179.lean),
+   [cofactor replay](check_rooted_cofactor179.py), [Lie replay](check_lie_bracket179.py),
+   [receipt](replay_receipt179.md) and [next](next179.md).
+   Main #523 accepted selected R178 proof scope; no grade change.
