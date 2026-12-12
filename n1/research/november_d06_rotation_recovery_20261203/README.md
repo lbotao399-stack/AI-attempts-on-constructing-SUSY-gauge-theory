@@ -1417,3 +1417,18 @@ In the same original signed thermal sequence, a good-event whole-matrix singular
 The separately *positive* finite-read cutoff law and the analytic first/second certified fiber estimates remain valid down to \(u=\beta^{-1-\gamma}\), \(0<\gamma<1/2\), with rooted force \(O(\beta^\gamma)\) and whole Hessian \(O(\beta^{2\gamma}\log\beta)\). Do not identify that analytic cutoff with a whole original physical gap. A source-compatible hard/soft channel remains needed. [Sliding budget](sliding_cutoff169.md); [independent audit](sliding_cutoff_independent169.md).
 
 On a genuine coherent R168 retained group, a nonflat explicitly varied link can already carry a strictly positive arbitrarily soft pointwise Hessian mode whose true marked mass is \(1-o(1)\) and modulus gradient is order one. This rules out a deterministic flat-gradient transfer from coherence and sparse defect count alone. Separately, a simple auxiliary Gaussian held model shows that local gaps, bounded relative Hessians, exact normalized IBP and lattice symmetries alone cannot imply the H4 price. Neither example is an original physical Wilson source failure. [Pointwise mode](covariant_soft_mode169.md); [held example](twice_held_ibp_barrier169.md); [four independent reviews and exact replays](replay_receipt169.md); [next](next169.md). No route, G or grade change.
+
+### R170 — keep the original graded soft source, compare even data by centered pressure
+
+The [finite-range Chebyshev split](physical_soft_window170.md) works
+on every original thermal Wilson field, preserving the Berezin
+orientation, zero-mode saturation and signed denominator. At fixed
+separation the discarded two-cluster odd term costs only the inverse vacuum
+mean sign times an explicit hard leakage; the retained part sits
+on actual low singular pairs. [Paired rank and centered pressure](soft_pressure_and_rank170.md)
+also gives a multi-cluster threshold, the exact canonical clipping
+invoice without a good-event assumption, and the connected sign /
+soft-count identity for the even sector. No tuned average sign,
+physical H4 estimate, route or score claim. [Independent analytic
+review](soft_window_independent170.md), [7 strict Lean declarations
+and exact checks](replay_receipt170.md), and [next target](next170.md).
