@@ -1630,3 +1630,27 @@ interacting tuned sequence. [Independent review](gauge_fejer_independent175.md),
    [bracket replay](check_tested_bracket180.py), [receipt](replay_receipt180.md)
    and [handoff](next180.md). Only the R179 Lie-residual
    piece was imported by main PR #527. D06 grade unchanged.
+
+## R181: actual signed fixed-read bracket cancellation and the first H³ coefficient
+
+1. [Signed finite-read parity](signed_finite_read_bracket181.md):
+   exact contractible ordered face products give three curvature
+   factors in the real tested bracket, and two in each centered
+   fixed scalar reader. The genuine #528 signed Gaussian limit
+   kills the cubic times the two even slots: o(β^-7/2) with fixed
+   degrees and allowed one/two time intervals. No rational-band or
+   growing-time-interval transfer.
+2. [Actual H³ moment and both contacts](first_moment_signed_ibp181.md):
+   Ward total-force Haar with the real Pfaffian bilinear and its
+   flat color trace yields a genuine O(β^-4) contact-subtracted
+   two-source estimate (or direct when both readers avoid e).
+   The β⁴ coefficient is the finite Gaussian trace in the stated
+   source roster. Both unremoved contacts and the full H4 remain.
+3. [Summable leading Gaussian root coefficient](summable_gaussian_roots181.md):
+   true periodic projection and three covariance edges give moments
+   s<4 uniformly, s=4 at most O(log²N). The interacting remainder
+   is not shown to have this dominance.
+4. [Independent review](independent_review181.md), [Lean](SignedFirstMoment181.lean),
+   [word replay](check_face_words181.py), [moment replay](check_first_moment181.py),
+   [receipt](replay_receipt181.md), [handoff](next181.md).
+   D06 grade unchanged.
