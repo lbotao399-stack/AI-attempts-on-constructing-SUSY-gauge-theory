@@ -1707,3 +1707,28 @@ interacting tuned sequence. [Independent review](gauge_fejer_independent175.md),
    [actual row replay](check_temporal_row183.py),
    [receipt](replay_receipt183.md), [handoff](next183.md).
    Main #533 does not transfer onto the Wilson route. D06 unchanged.
+
+## R184: actual nonzero elastic mass of centered Wilson scalar readers
+
+1. [Original elastic scalar reader](actual_elastic_scalar_reader184.md):
+   comparing true thermal periods at fixed spatial transfer detects
+   the energy-scalar part of the true zero-log-gap reflected mass.
+   Directly on the original Wilson–Majorana AP trace, a temporal
+   adjoint plaquette changes only the electric crossing convolution.
+   Unbounded electric representation ratios with finite-rank
+   sublevels force nonconstant thermal means and hence an
+   elastic component for every fixed allowed real mass.
+2. The literal fixed cubic local polynomial mass mark reduces in
+   its averaged mean to the same temporal insertion plus a bounded
+   spatial scalar, with exact factor \(24(m+4)\). This gives
+   the direct all-mass result in that class. For other fixed higher
+   polynomial degrees a distinct large-mass argument is only
+   generic at chosen fixed finite periods. Neither result implies
+   nonzero mixed \(D_\beta/J_\beta\) angular elastic weight or a
+   quantitative lower bound in the physical cutoff limit.
+3. [Independent reviews](independent_review184.md),
+   [strict Lean](ElasticThermalReader184.lean),
+   [exact replay](check_elastic_reader184.py),
+   [receipt](replay_receipt184.md), [next](next184.md).
+   Main PR #535 imported just the R183 temporal output-row proof
+   and its checker with original attribution. D06 grade unchanged.
