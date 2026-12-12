@@ -1500,3 +1500,18 @@ a finite absolute-Pfaffian law with two sign sectors cannot provide a
 uniform smoothing-to-zero global gradient gap. No actual tuned sector
 mass/covariance or D06 closure is inferred. See [checks](replay_receipt174.md)
 and [next target](next174.md).
+
+### R175 — exact gauge removal, and a surviving literal horizontal velocity
+
+A [finite-read Fejér gauge quotient](e14_gauge_fejer175.md) removes
+a covariant gauge gradient from the actual E14 clover velocity
+without changing its sign flux, gauge-motion contacts or divergence.
+The residual divergence is O(1/M), but the original weak
+[horizontal clover example](actual_horizontal_clover175.md) has no
+pointwise ℓ¹ or ℓ² improvement under any gauge subtraction.
+The [static thermal sign check](static_thermal_sign175.md) excludes
+negative oriented Pfaffians on the covariantly static compatible
+adjoint class; it is not an estimate of sector masses on the
+interacting tuned sequence. [Independent review](gauge_fejer_independent175.md),
+[6 strict Lean declarations and replay](replay_receipt175.md),
+[next supplier](next175.md). No angular closure or score change.
