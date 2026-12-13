@@ -1827,3 +1827,18 @@ interacting tuned sequence. [Independent review](gauge_fejer_independent175.md),
   [receipt](replay_receipt188.md), [independent reviews](independent_review188.md)
   and [next target](next188.md). The common slow scalar angular response
   and full D06 acceptance remain open.
+
+### Round 189: the actual first angular band goes to a narrower slow-loss window
+
+- [Long unmarked scalar heat](long_scalar_angular189.md): each
+  exact wave degree pays its signed angular contrast separately;
+  the fourth Skellam moment permits the genuine dense generator
+  loss cutoff of order a^(11/5) beta^7(log beta)^2.
+  This does not extend the marked time window or bound the retained signal.
+- [Actual retained projection](retained_actual189.md): the raw straight
+  skeleton predicts the static scalar by a superpolynomially small amount
+  even in the actual heat law on the original ternary subcalendar.
+  The reverse slow-mode conditional estimate remains open.
+- [Lean](AngularSkellam189.lean), [exact checks](verify_angular_skellam189.py),
+  [receipt](replay_receipt189.md), [reviews](independent_review189.md)
+  and [next target](next189.md). D06 grade unchanged.
