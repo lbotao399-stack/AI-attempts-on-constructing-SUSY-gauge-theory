@@ -1732,3 +1732,29 @@ interacting tuned sequence. [Independent review](gauge_fejer_independent175.md),
    [receipt](replay_receipt184.md), [next](next184.md).
    Main PR #535 imported just the R183 temporal output-row proof
    and its checker with original attribution. D06 grade unchanged.
+
+## R185: two scoped exact mixed selections and the real anchored permutation defect
+
+1. [Actual time-reflection selection](actual_mixed_reflection185.md):
+   the full E14 temporal-displacement, time-even profile and
+   reflection-matched scalar reads have real mixed energy blocks
+   by varying the two original AP gaps independently, then
+   antisymmetric blocks by the true interval adjoint. Every
+   same-energy mixed trace is zero. Both contacts stay; a
+   symmetric gap cut preserves signed oddness. No such claim
+   for the R183 spatial-displacement temporal output.
+2. [Anchored orientation defect](anchored_cube_orientation185.md):
+   the two adjacent swaps have exact local cubic defects, and
+   the actual raw \(W_{\rm br}\) fail of unsigned reindexing is
+   nonzero on a three-link SU(2) fixture. Antisymmetrization
+   compensates the split without changing total \(W_2\).
+   A true spatial swap-odd contrast and even actual readers
+   have no mixed spectral pairs, but the raw row and matched
+   angular shell are not paid. Cubic compensation is not
+   automatically negligible at \(\beta^4 H^3\) scaling.
+3. [Independent review](independent_review185.md),
+   [strict Lean](MixedElasticReflection185.lean),
+   [quaternion replay](check_anchored_cube185.py),
+   [spin/block replay](check_mixed_reflection185.py),
+   [receipt](replay_receipt185.md), [next](next185.md).
+   D06 grade unchanged.
