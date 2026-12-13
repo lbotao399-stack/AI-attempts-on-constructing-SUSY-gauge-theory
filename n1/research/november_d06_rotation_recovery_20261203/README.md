@@ -1842,3 +1842,20 @@ interacting tuned sequence. [Independent review](gauge_fejer_independent175.md),
 - [Lean](AngularSkellam189.lean), [exact checks](verify_angular_skellam189.py),
   [receipt](replay_receipt189.md), [reviews](independent_review189.md)
   and [next target](next189.md). D06 grade unchanged.
+
+### Round 190: paired interacting interiors and a true trimmed energy dual
+
+- [Adjacent-pair fibers](adjacent_pair_heat190.md): sharp leading
+  one-link sphere gap, exact shared-face operator cost and grouped
+  Bochner yield a genuine simultaneous pair comparison to the
+  original dense masks. The fixed-roster rare part pays the scalar band.
+- [Local two-slot source](paired_source_dual190.md) and
+  [held-adaptive trim](trimmed_pair_dual190.md): both short-read
+  conditional source replacements are physical-price small in the
+  long unmarked band. Retaining pairs declared weak entirely by the
+  exterior gives an all-L² energy-dual inequality with no exceptional
+  term, including a bound on the removed source in the sharp slow band.
+  The retained angular response remains open.
+- [Lean](PairedMask190.lean), [exact checks](verify_paired_mask190.py),
+  [receipt](replay_receipt190.md), [reviews](independent_review190.md)
+  and [next target](next190.md).
