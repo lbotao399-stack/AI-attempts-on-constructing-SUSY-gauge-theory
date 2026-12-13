@@ -1758,3 +1758,27 @@ interacting tuned sequence. [Independent review](gauge_fejer_independent175.md),
    [spin/block replay](check_mixed_reflection185.py),
    [receipt](replay_receipt185.md), [next](next185.md).
    D06 grade unchanged.
+
+## R186: genuine nonzero signed first moment of the orientation correction
+
+1. [Actual correction coefficient](nonzero_signed_compensation186.md):
+   the six-order cube compensation collapses exactly to the
+   nested \(-2[Z,E]/3\), and the genuine leading Haar
+   divergence in \(X\) face units is \(-Z\cdot L_e/6\) per
+   transported cube. The physical Wilson endpoint retains both
+   hops and the signed Haar/Berezin normalization.
+2. A fixed potential on one spatial link gives a compact
+   exact curl \(u\) with norm squared 6 and divergence symbol
+   \(-2/3\). The two literal real six-face adjoint readers
+   avoid the emitted temporal link, so both gauge-motion
+   contacts vanish identically. The true \(P_Nu=u\) Wick
+   computation yields \(-12288\) for the \(\beta^4\)
+   signed first \(H^3\) cumulant. This is an averaged
+   same-order correction, not just pointwise, but it is not
+   a lower bound for the full physical angular response.
+3. [Independent review](independent_review186.md),
+   [strict Lean](CompensatedDivergence186.lean),
+   [exact quaternion replay](check_compensation_wick186.py),
+   [receipt](replay_receipt186.md) and [handoff](next186.md).
+   Main #539 imported only R185's raw-order geometry.
+   D06 grade unchanged.
