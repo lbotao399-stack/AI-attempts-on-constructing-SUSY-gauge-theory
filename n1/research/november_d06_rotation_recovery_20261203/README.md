@@ -1782,3 +1782,34 @@ interacting tuned sequence. [Independent review](gauge_fejer_independent175.md),
    [receipt](replay_receipt186.md) and [handoff](next186.md).
    Main #539 imported only R185's raw-order geometry.
    D06 grade unchanged.
+
+## R187: actual closed-loop predictor for compensation, including both contacts
+
+1. [Local matching](actual_loop_match187.md):
+   an exact two-face adjoint trace difference matches each
+   true rooted dot through quadratic order. It gives a real
+   loop predictor for the compensation Haar divergence and
+   separate quartic loop products for both actual original
+   motion derivatives, including inverse/repeated traversals.
+   Recentring remains signed. The normalized fixed-read \(H^3\)
+   mismatch is \(o(\beta^{-1/2})\) by true free odd parity,
+   without a claim of a further signed rate.
+2. [Matched time residual](matched_residual_time187.md):
+   same error scale in actual weighted fixed \(j\ge1\)
+   time-difference sums; true odd/even reflected windows give
+   six-power mixed mass and projected undifferentiated
+   moments \(p<5\). The real discarded low band is still unpaid.
+   This is a predictor/identity, not a physical source change.
+3. [Independent reviews](independent_review187.md),
+   [Lean](RootedLoopMatching187.lean),
+   [exact replay](check_loop_match187.py),
+   [receipt](replay_receipt187.md) and [next](next187.md).
+   D06 grade unchanged.
+4. [Strict-subpole #541 corollary](strict_subpole_gauge_seams187.md):
+   the actual sharp envelope has \(B_u=1+O(e^{-c\beta^2})\)
+   for \(u\le c/\beta\) in that narrow all-spin band. The
+   original signed gauge marginals are TV-close, permitting
+   the unprojected gauge-only fixed-roster R187 time
+   differences on all-AP, not a comparison of spectral
+   projections or the R160 gauge heat. [Finite check](check_strict_subpole_seams187.py),
+   [Lean](SharpGaugeSeam187.lean).
