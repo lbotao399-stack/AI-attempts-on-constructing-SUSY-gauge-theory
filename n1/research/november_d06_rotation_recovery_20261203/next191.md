@@ -1,0 +1,11 @@
+# R192 handoff: price the source left by many actual path refreshes
+
+D06 Issue #300 / PR #303, original Wilson–Majorana. R191 pays path-interior conditional fluctuations on the true positive R134 law and transfers the unmarked actual R189 slow-band scalar to Q^m q_p for m≈a^−ρ, fixed ρ<7/5, through true reversible held-adaptive path updates. Some layouts can preserve a fixed R75 raw skeleton, whose initial tiny scalar conditional mean then remains tiny; this says nothing about the omitted fine histories. Do not merely extend stencil sizes or use finite-cutoff strict contraction as a rate.
+
+**Concrete next target.** For B=I−Q and m on that calendar, a bound
+```
+    〈q_p,(B+m^-1)^-1 q_p〉 ≤ polyβ a^-γ,   γ < ρ−2/5
+```
+for the selected or separately centered mass and physical first-band p suffices to pay the unmarked positive scalar with *both* slots: on 0≤z≤1, z^(2m)≤C/[m(1−z+m^-1)], so ||Q^m q_p||²≤C m^-1 times this positive resolvent. The original EδH_(t/2) only decreases that norm. For ρ just below 7/5 the sufficient inverse growth is just below a^-1. This is a criterion, not an estimate or a claim for B without the m^-1 guard. Alternatively estimate the signed quartic combination directly, rather than these sufficient unsigned mode bounds.
+
+Think beyond constant-fiber convexity: compare the actual local Poisson/conditional **prediction of the rooted mass mark** under exterior deformations, or exploit the weighted locality from path_conditional_locality191.md to build a physically priced actual coupling of retained fine coordinates. A smooth randomized held-only taper could preserve the no-rare energy comparison and permit retained gradients, provided the randomized decision is independent of active values, its score/adjoint correction is fully retained, and any change to the residual source is paid. The proof of R191 iterative localization did not need derivatives of a hard trim, so do not claim that it supplies those derivatives. The physical marked short time remains separate. Revisit R161 actual energy-dual interface or R189 reverse raw predictor only with genuine new input; no generic Gaussian sufficiency as transfer, no other-route credit, no Codex, no D05/D10 reactivation. #549 signed Wilson on-site gap and short Ward clock supplies a different physical operator and leaves prescribed N/3/tuning open.

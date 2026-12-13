@@ -1,0 +1,19 @@
+# R191: weighted Poisson screening survives the true interacting path mask
+
+Same actual Wilson–Majorana law, input and spectral hypotheses as [trimmed_paths191.md](trimmed_paths191.md). Issue #300 / PR #303. Use R154 [weighted scalar conditional proof](mask_gap154.md) 199289fca28db4431575d9f1cfdf02c29449ab5c §3, not a claimed one-form gap, and R134 complete short-read mass-link Hessian. This is an additional local conditional property, not used to derive the all-Borel iteration in [path_refresh_iteration191.md](path_refresh_iteration191.md).
+
+On one fixed trimmed fiber, let g be a smooth source with active gradient supported near a specified fine set B. Choose w_i=e^(η dist(path(i),B)), constant on each complete active path and 1 on the support of ∇g. Take η=c log(β/(k² H))/R, H=C(1+log β)², with fixed small c. This log is comparable to log β in k≤β^(1/4−ε). In the exact R154 weighted mixed Bochner estimate, the gauge cross-Hessian lies inside each path, so conjugating by w does not amplify it at all. Its path Dirichlet margin and all one-link estimates are precisely R191 §2. The true fermion offdiagonal part still has norm at most 2H and radius O(R). The conjugated operator costs C H e^(CηR) by packing R-cells and comparing the maximal weight on one to the minimal neighboring weight; path anchors can differ from their members by at most k≪R. This uses the operator norm, not a sum over individual path slots. Choose c with this cost below one half of the β/k² margin.
+
+Solve the scalar centered elliptic equation Lu=g−E g. The exact weighted identity sums w_i²⟨L_i u,Lu⟩ and keeps all mixed gradient squares nonnegative. Therefore
+```
+   ||w ∇u||_2 ≤ C k²/β · ||∇g||_2.
+```
+For f supported at active path distance d from B, pair with its gradient:
+```
+   |Cov(f,g)| ≤ C (k²/β) exp(−η d) ||∇f||_2 ||∇g||_2 .
+```
+This controls actual conditional connected covariance at fixed retained field, not the retained covariance after averaging. In particular no hard threshold needs to be differentiated.
+
+One useful precise screening consequence: let g be a smooth scalar supported on a bounded-read fine set with polynomial sup gradient bound. In the original trimmed fiber hold additionally the entire active paths farther than fine distance L from its read. Keep all nearer complete paths active; any of the nearer weak paths were already held by the original Y-measurable trim. On this smaller fiber the same gap and weighted proof hold. Vary one of the now-frozen far good links e along a unit tangent. The conditional derivative of the resulting smaller-fiber mean is Cov(g, ∂_e log(dμ_c/dHaar)) (direct derivative zero outside read). The gradient in the remaining active links of this score is supported within O(R) of e with uniform norm ≤Cβ, by the complete mass/link Hessian and finite range. The exterior Y and all trim flags are fixed as the far good variables vary. Thus the derivative costs C k² ||∇g||∞ exp(−η[L−C R]). Move all far good links along product-sphere paths of total length ≤C N⁴; then use the tower to compare the smaller conditional means to their average over the far active links. This proves a uniform difference bounded by poly(N,β) exp(−η[L−C R]) between the exact global trimmed mean and the smaller one. One can take L=C_D R log N/log β for any desired fixed inverse power and specified polynomial norm. The smaller conditional mean reads only the actual near retained/frozen links with the interaction collar and original five-face decisions for its near paths; the far trim pattern does not have to be recorded in that read.
+
+This is additional screening of a **fine conditional observation**, not a compression to the R75 raw skeleton. It is stated for smooth local tests only; use the separate grouped Markov argument for iterations involving previously hard-trimmed Borel tests. Neither version controls the surviving first-band signed angular moment, tuning, or marked response.

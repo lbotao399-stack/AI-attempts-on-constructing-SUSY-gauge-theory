@@ -1859,3 +1859,19 @@ interacting tuned sequence. [Independent review](gauge_fejer_independent175.md),
 - [Lean](PairedMask190.lean), [exact checks](verify_paired_mask190.py),
   [receipt](replay_receipt190.md), [reviews](independent_review190.md)
   and [next target](next190.md).
+
+### Round 191: longer interacting paths and controlled true redraw iteration
+
+- [Whole-path trim](trimmed_paths191.md): the sharpened single-link
+  sphere gap pays simultaneous original shared-face paths of length
+  up to beta^(1/4−epsilon), with no exceptional term in the dense form.
+- [Many refreshes](path_refresh_iteration191.md): both unmarked slow
+  scalar slots can be replaced by actual repeated path redraws
+  m≈a^−rho, rho<7/5, at the first-band physical price. The source
+  can be realized locally in L²; no hard flags are differentiated.
+- [Conditional screening](path_conditional_locality191.md): weighted
+  scalar Poisson screening makes a smooth local prediction insensitive
+  to freezing far good paths, not to removal of the near fine exterior.
+- [Lean](TrimmedPaths191.lean), [exact replay](verify_trimmed_paths191.py),
+  [receipt](replay_receipt191.md), [reviews](independent_review191.md)
+  and [next target](next191.md). The retained angular estimate remains open.
