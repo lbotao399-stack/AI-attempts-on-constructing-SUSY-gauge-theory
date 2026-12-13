@@ -1813,3 +1813,17 @@ interacting tuned sequence. [Independent review](gauge_fejer_independent175.md),
    differences on all-AP, not a comparison of spectral
    projections or the R160 gauge heat. [Finite check](check_strict_subpole_seams187.py),
    [Lean](SharpGaugeSeam187.lean).
+
+### Round 188: marked dense heat across seams and smooth thresholds
+
+- [Proof](marked_heat_seams188.md): the literal affine E14 trace
+  and both mass/improvement readers are exactly seam-independent
+  at finite polynomial degree. The same fixed mask schedule then
+  gives the same normalized marked heat. The stationary path-score
+  estimate compares it even with the genuine smooth low-threshold
+  positive law at superpolynomial accuracy on the strict subpole
+  calendar. Neither a signed conditional nor a sharp derivative is used.
+- [Lean](MarkedHeat188.lean), [exact replay](verify_marked_heat188.py),
+  [receipt](replay_receipt188.md), [independent reviews](independent_review188.md)
+  and [next target](next188.md). The common slow scalar angular response
+  and full D06 acceptance remain open.
