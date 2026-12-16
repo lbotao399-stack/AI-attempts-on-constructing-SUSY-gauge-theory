@@ -1,4 +1,4 @@
-# A smooth toron test and the exact cyclic-growth threshold
+# A Lipschitz toron test and the exact cyclic-growth threshold
 
 [Issue #305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
 adjoint overlap, C14 and C18 at B08.5.  Li Botao, human operator.
