@@ -10,9 +10,10 @@ The exact operator event in
 still leaves the probability estimate open. Concurrent PR
 [#600](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/600)
 shows that flat-comparator estimates can also inherit growing tree-transport
-phases. This note removes the comparator altogether. It reduces the
-normalization gate to a mean mark count for the actual fine overlap operator
-under the unrestricted top law.
+phases in its items 17--18 (Claude Opus 5.5); the present note does not claim
+those concurrent computations. This note instead removes the comparator
+altogether and gives a sufficient reduction to a mean mark count for the
+actual fine overlap operator under the unrestricted top law.
 
 ## 1. The fine-gap mark
 
@@ -139,8 +140,9 @@ uniformly in all three spatial holonomies. At the thermal resonance
 `theta=pi/2`, one charged temporal momentum is zero, so temporal protection
 is lost. With vanishing spatial holonomies the flat operator has a kernel,
 which the first term of (1) marks; generic spatial torons can instead lift
-that kernel and are handled by the actual spectral count. Thus the proposed
-mark preserves spatial torons and does not reject the safe flat family.
+that kernel and are marked only if an actual singular value remains below
+`a/N`. Thus the proposed mark preserves spatial torons and does not reject
+the safe flat family.
 
 For `h=pi/3`,
 
@@ -155,7 +157,7 @@ matrices.
 
 ## 4. Perturbative and chiral interface
 
-The remaining estimate is now exactly
+One sufficient comparator-free estimate is
 
 $$
  \boxed{\exists a,\epsilon>0\quad
