@@ -1,5 +1,11 @@
 # Fixed interacting margin versus rate-matched cyclic growth
 
+> **Superseded comparator.**  The finite-winding and rate-threshold algebra
+> below remains valid, but condition (5)'s temporal-only Hilbert--Schmidt
+> target fails on safe flat spatial torons.  The corrected four-holonomy
+> comparator and primary operator-event target are in
+> [`overlap_normalization_comparator_repair_dec16.md`](overlap_normalization_comparator_repair_dec16.md).
+
 [Issue #305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
 adjoint overlap, C14 and C18 at B08.5.  Li Botao, human operator.
 OpenAI Codex, 16 December 2026.  Input main
