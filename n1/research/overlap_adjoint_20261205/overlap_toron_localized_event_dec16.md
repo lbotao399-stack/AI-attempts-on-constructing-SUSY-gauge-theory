@@ -155,18 +155,21 @@ $$
 At `h=pi/2`, (2), (4) recover `g_h=1/193` and the coefficient
 `4/g_h^2=148996`, but now `delta_h` is restricted to the safe set.
 
-For any fixed `0<h<pi`, the two estimates
+For any fixed `0<h<pi` and any reference family with
+`inf_N nu(E_h)=p_h>0`, the two estimates
 
 $$
  \epsilon_h\le C_h\beta^{-3/50},\qquad
  \delta_h\le C'_h\beta^{-3/50}                                 \tag{8}
 $$
 
-under the actual terminal top law imply (5) eventually.  The exponent
-in (8) is exactly the translated gain already available for physical
-rows.  A one- or two-loop construction with bounded remainders need
-only prove (8) on `E_h`; it need not be uniform through the thermal
-resonance.
+under the actual terminal top law imply (5) eventually.  The Haar law
+in (7) is only an explicit benchmark; on a matched thermal trajectory
+the natural reference is the complete one-loop flat-holonomy law, whose
+safe mass must be checked separately.  The exponent in (8) is exactly
+the translated gain already available for physical rows.  A one- or
+two-loop construction with bounded remainders need only prove (8) on
+`E_h`; it need not be uniform through the thermal resonance.
 
 The extensive clipped-pressure estimate does not imply either scalar
 bound in (8).  The first is a constrained flat-holonomy free-energy
