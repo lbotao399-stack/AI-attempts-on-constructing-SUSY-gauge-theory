@@ -60,6 +60,29 @@ def check_optimization():
 
 
 def check_circle_mixtures():
+    # A deterministic top-law mixture with an exact kernel in its support.
+    kernel_weights = [0.25, 0.75]
+    kernel_values = [0.0j, 1.0 + 0.0j]
+    kernel_mean = sum(
+        weight * value for weight, value in zip(kernel_weights, kernel_values)
+    )
+    kernel_variance = sum(
+        weight * abs(value - kernel_mean) ** 2
+        for weight, value in zip(kernel_weights, kernel_values)
+    )
+    kernel_ratio = (kernel_variance / abs(kernel_mean) ** 2) ** (1.0 / 3.0)
+    kernel_threshold = abs(kernel_mean) * (1.0 - kernel_ratio)
+    kernel_probability = sum(
+        weight
+        for weight, value in zip(kernel_weights, kernel_values)
+        if abs(value) >= kernel_threshold
+    )
+    assert kernel_probability >= 1.0 - kernel_ratio
+    assert sum(
+        weight * abs(value) ** 2
+        for weight, value in zip(kernel_weights, kernel_values)
+    ) >= optimized_bound(abs(kernel_mean), kernel_variance)
+
     generator = random.Random(20261216)
     for _ in range(400):
         count = generator.randrange(2, 10)
