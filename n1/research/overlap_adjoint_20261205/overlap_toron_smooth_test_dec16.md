@@ -1,4 +1,4 @@
-# A Lipschitz toron test and the exact cyclic-growth threshold
+# A Lipschitz toron test and a deterministic cyclic-growth threshold
 
 [Issue #305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
 adjoint overlap, C14 and C18 at B08.5.  Li Botao, human operator.
@@ -16,8 +16,21 @@ translated gain requires cyclic control through order
 
 ## 1. A cutoff supported away from resonance
 
-Keep the unrestricted terminal top law `mu`, the actual quadratic
-`A(U)`, its flat comparator `A_flat(H(U))`, and
+Keep the unrestricted terminal top law `mu` and the actual quadratic
+`A(U)`.  Fix the spatial base point of the terminal source.  Let `P(U)`
+be the **physical temporal Polyakov loop of the original field** at that
+base point.  Choose its conjugacy angle `theta` in `[0,pi]`, diagonalize
+it by a fixed measurable gauge convention, and let `H(U)` be the flat
+connection with spatial links equal to one and constant temporal link
+whose `N`th power is that diagonal representative.  Degenerate
+diagonalizations use a fixed tie breaker.  Let `A_flat(H(U))` be the
+terminal quadratic in the same retained frame.  All spatial torons,
+nonflatness and base-point variation are retained in the error (3).
+Thus, unlike a nearest-flat projection, the temporal conjugacy class of
+`H(U)` is exactly that of a specified physical Polyakov loop.
+This makes the still-unproved bound on `delta_{h,H}` stronger than the
+nearest-flat version; no estimate for that strengthened error is assumed.
+Write
 
 $$
  \Delta(\theta)=
@@ -136,8 +149,9 @@ $$
  ={(-1)^n\over2}\,[\operatorname{Tr}_{\rm adj}P^n-1].          \tag{9}
 $$
 
-Thus `eta_{h,H}` is controlled by finitely many ordinary adjoint
-Polyakov moments plus twice the tail (8).  Explicitly, for any `K>=1`,
+Thus `eta_{h,H}` is controlled by finitely many physical adjoint
+Polyakov moments at the specified base point plus twice the tail (8).
+Explicitly, for any `K>=1`,
 
 $$
  \boxed{\displaystyle
@@ -152,18 +166,22 @@ This is a source-preserving perturbative interface: only a bounded
 class function of the physical temporal holonomy is inserted before
 blocking.
 
-## 4. The power `beta^(3/50)` is forced
+## 4. Moment truncation requires the power `beta^(3/50)`
 
-To make the deterministic tail in (10) no larger than the available
-translated gain `beta^(-3/50)`, one must take
+Within the deterministic Fourier-tail estimate (8)--(10), to make the
+tail no larger than the available translated gain `beta^(-3/50)`, one
+must take
 
 $$
  \boxed{\displaystyle
  K\ge {8\over\pi(H-h)}\,\beta^{3/50}.}                         \tag{11}
 $$
 
-A fixed collection of winding moments leaves a fixed Fourier tail and
-cannot close (5) at that scale.  Conversely, if a one- or two-loop
+A fixed collection of winding moments leaves a fixed worst-case tail in
+this route and cannot close (5) at that scale without additional
+analytic information.  This is not a universal lower bound on every
+possible method for evaluating the full Lipschitz expectation.
+Conversely, if a one- or two-loop
 background-field expansion with bounded remainders proves
 
 $$
