@@ -33,6 +33,9 @@ $$
  \qquad \rho=\|\mu_H-\nu\|_{\rm TV}.                         \tag{1}
 $$
 
+Here total variation is `sup_B |mu_H(B)-nu(B)|`, equivalently one half
+of the `L^1` distance when the two laws have a common dominating measure.
+
 For every fixed `tau>0`, if
 
 $$
