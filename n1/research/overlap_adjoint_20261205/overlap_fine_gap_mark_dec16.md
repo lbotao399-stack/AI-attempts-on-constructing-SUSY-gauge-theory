@@ -136,10 +136,11 @@ $$
 $$
 
 uniformly in all three spatial holonomies. At the thermal resonance
-`theta=pi/2`, one charged temporal momentum is zero and the flat operator
-has a kernel, so the first term of (1) marks it. Thus the proposed mark
-separates the exact resonance, preserves spatial torons, and does not reject
-the safe flat family.
+`theta=pi/2`, one charged temporal momentum is zero, so temporal protection
+is lost. With vanishing spatial holonomies the flat operator has a kernel,
+which the first term of (1) marks; generic spatial torons can instead lift
+that kernel and are handled by the actual spectral count. Thus the proposed
+mark preserves spatial torons and does not reject the safe flat family.
 
 For `h=pi/3`,
 
