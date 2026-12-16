@@ -15,6 +15,15 @@ hypothesis can fail already on an exactly flat, safely gapped field.  The
 correct comparator retains all four flat holonomies.  More directly, the
 normalization gate is exactly an operator-norm probability statement.
 
+The spatial-toron counterexample and the normal-form route were discovered
+concurrently in open PR
+[#600](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/600),
+claude_c14_20261216/clause3_normalization.md (Claude Opus 5.5).
+The present work independently replays the counterexample, extracts the
+source-preserving operator-event theorem, and repairs the already-merged
+#606/#607 statements on main; it does not claim the concurrent reference-law
+work as a new result.
+
 ## 1. Exact normal form of the terminal quadratic
 
 Let `Q=Q_c`, `QQ*=1`, and let
@@ -34,14 +43,14 @@ $$
 Thus, with the actual physical source retained,
 
 $$
- QD^{-1}Q^*=1+iY,qquad
+ QD^{-1}Q^*=1+iY,\qquad
  Y=Q\operatorname{Im}(D^{-1})Q^*=Y^*.
 $$
 
 Woodbury now gives the exact identity
 
 $$
- \boxed{A=(1+ixY)^{-1},qquad
+ \boxed{A=(1+ixY)^{-1},\qquad
  \sigma_{\min}(A)^{-2}=1+x^2\|Y\|_{\rm op}^2.}                 \tag{1}
 $$
 
@@ -68,7 +77,8 @@ $$
 Equations (1)--(3) include accidental kernels, topological saturation and
 the complete projected terminal mass.  They do not replace the missing
 probability estimate by a pressure or logarithmic moment: any positive
-topological mass makes `E log sigma_min(A)=-infinity`.
+mu_c-probability of a kernel or topological sector makes
+`E log sigma_min(A)=-infinity`.
 
 ## 2. Why the temporal-only flat comparator is not viable
 
