@@ -33,7 +33,7 @@ conditioning is discarded.  By the chiral quartic sum rule it includes
 both the connected four-gluino contraction and the index covariance;
 using only the conditional variances is insufficient.
 
-If `0<v<m^2`, set `r=(v/m^2)^{1/3}`.  Then
+If `0<=v<m^2`, set `r=(v/m^2)^{1/3}`.  Then
 
 $$
  \boxed{\displaystyle
@@ -41,7 +41,8 @@ $$
  E_b\sigma_{\min}(A)^2\ge m^2(1-r)^3.}                 \tag{1}
 $$
 
-Indeed Weyl's inequality gives
+When `v=0`, `A=M` almost surely and the assertions are immediate.
+For `v>0`, Weyl's inequality gives
 `sigma_min(A)>=m-||A-M||_op`.  For any `0<t<m`, Markov's inequality
 therefore gives
 
