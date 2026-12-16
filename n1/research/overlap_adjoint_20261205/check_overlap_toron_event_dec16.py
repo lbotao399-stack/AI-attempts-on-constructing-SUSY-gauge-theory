@@ -39,37 +39,42 @@ def check_flat_gap():
     assert 386 * 386 == 148996
 
 
-def event_transfer(actual, reference, tau):
-    """Finite coupling: tuples are (probability, actual sigma, reference sigma)."""
-    reference_event = sum(weight for weight, _, ref in actual if ref >= 2.0 * tau)
-    delta = sum(weight * (value - ref) ** 2 for weight, value, ref in actual)
-    actual_event = sum(weight for weight, value, _ in actual if value >= tau)
-    return actual_event, reference_event - delta / (tau * tau)
+def event_transfer(states, tau):
+    """Finite model: (mu weight, nu weight, actual sigma, reference sigma)."""
+    reference_event = sum(nu for _, nu, _, ref in states if ref >= 2.0 * tau)
+    total_variation = 0.5 * sum(abs(mu - nu) for mu, nu, _, _ in states)
+    delta = sum(mu * (value - ref) ** 2 for mu, _, value, ref in states)
+    actual_event = sum(mu for mu, _, value, _ in states if value >= tau)
+    lower = reference_event - total_variation - delta / (tau * tau)
+    return actual_event, lower
 
 
 def check_event_transfer():
     # Includes an atom at the exact resonant kernel.
     samples = [
-        (0.20, 0.0, 0.0),
-        (0.35, 0.018, 0.020),
-        (0.45, 0.030, 0.031),
+        (0.25, 0.10, 0.0, 0.0),
+        (0.30, 0.40, 0.018, 0.021),
+        (0.45, 0.50, 0.030, 0.031),
     ]
-    actual_event, lower = event_transfer(samples, samples, 0.01)
+    actual_event, lower = event_transfer(samples, 0.01)
     assert actual_event >= lower
 
     generator = random.Random(20261216)
     for _ in range(1000):
         count = generator.randrange(2, 12)
-        weights = [generator.random() for _ in range(count)]
-        normalization = sum(weights)
-        weights = [weight / normalization for weight in weights]
+        actual_weights = [generator.random() for _ in range(count)]
+        reference_weights = [generator.random() for _ in range(count)]
+        actual_normalization = sum(actual_weights)
+        reference_normalization = sum(reference_weights)
+        actual_weights = [weight / actual_normalization for weight in actual_weights]
+        reference_weights = [weight / reference_normalization for weight in reference_weights]
         tau = generator.uniform(0.02, 0.2)
-        triples = []
-        for weight in weights:
+        states = []
+        for actual_weight, reference_weight in zip(actual_weights, reference_weights):
             reference = generator.uniform(0.0, 1.0)
             actual_value = max(0.0, reference + generator.uniform(-0.1, 0.1))
-            triples.append((weight, actual_value, reference))
-        actual_event, lower = event_transfer(triples, triples, tau)
+            states.append((actual_weight, reference_weight, actual_value, reference))
+        actual_event, lower = event_transfer(states, tau)
         assert actual_event + 2.0e-14 >= lower
 
 
