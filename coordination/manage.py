@@ -236,22 +236,18 @@ def pending_pins(source):
     return set(pending)
 
 
-def published_completions(record, seen):
-    """Count only missing availability on already-complete migration leaves.
+def grade_family(label):
+    """Known version labels alone cannot establish separate families (#516)."""
+    label = " ".join(label.casefold().split())
+    if re.search(r"(?<![a-z])(?:chat)?gpt(?![a-z])", label):
+        return "gpt"
+    if re.search(r"(?<![a-z])claude(?![a-z])", label):
+        return "claude"
+    return label
 
-    Obtain weights, statuses, and original PR dependence independently from
-    the frozen ledger. Do not accept supplied numerical deltas.
-    """
-    fields(record, ("commit", "reviews", "completed_atoms"), "main_publication")
-    require(set(record) == {"commit", "reviews", "completed_atoms"}, "unexpected publication fields")
-    commit = record["commit"]
-    sha(commit, "main_publication.commit")
-    require(commit == "4eef54d95c2534afee3efbff966a9bdc761a4da1",
-            "unreviewed main publication revision")
-    folder = "docs/maintenance/reviews/main_evidence_20261213/"
-    reviews = [commit + ":" + folder + name + ".md"
-               for name in ("wdep_review", "ovdep_review", "bytes_review")]
-    require(record["reviews"] == reviews, "publication review provenance")
+
+def migration_atoms():
+    """Weights, statuses and closure availability before any graded changes."""
     raw = (ROOT / "n1/milestones/history/map_1_6_0/ledger.json").read_bytes()
     require(git_blob_sha(raw) == "218e7780453dd525c106a1fb6db2398674290517",
             "publication baseline ledger changed")
@@ -265,18 +261,37 @@ def published_completions(record, seen):
             for child in parent["credit_parts"]:
                 yield from atoms(child, Fraction(child["credit_units"], parent["credit_divisor"]))
 
-    eligible = {route: [] for route in ("wilson_majorana", "adjoint_overlap")}
-    totals = dict.fromkeys(eligible, Fraction(0))
+    result = {}
     for row in original["milestones"]:
         for atom, weight in atoms(row, Fraction(row["weight"])):
-            for route in eligible:
-                state = atom["routes"][route]
-                if state["status"] == "complete" and any(
-                        sources[ref["source"]]["availability"] == "open_pull_request"
-                        for ref in state["closure_evidence"]):
-                    require((route, atom["id"]) not in seen, "publication overlaps a status change")
-                    eligible[route].append(atom["id"])
-                    totals[route] += weight
+            for route, state in atom["routes"].items():
+                on_main = all(sources[ref["source"]]["availability"] == "assessed_main"
+                              for ref in state["closure_evidence"])
+                result[route, atom["id"]] = (weight, state["status"], on_main)
+    return result
+
+
+def published_completions(record, seen, baseline=None):
+    """Count only missing availability on already-complete migration leaves."""
+    if baseline is None:
+        baseline = migration_atoms()
+    fields(record, ("commit", "reviews", "completed_atoms"), "main_publication")
+    require(set(record) == {"commit", "reviews", "completed_atoms"}, "unexpected publication fields")
+    commit = record["commit"]
+    sha(commit, "main_publication.commit")
+    require(commit == "4eef54d95c2534afee3efbff966a9bdc761a4da1",
+            "unreviewed main publication revision")
+    folder = "docs/maintenance/reviews/main_evidence_20261213/"
+    reviews = [commit + ":" + folder + name + ".md"
+               for name in ("wdep_review", "ovdep_review", "bytes_review")]
+    require(record["reviews"] == reviews, "publication review provenance")
+    eligible = {route: [] for route in ("wilson_majorana", "adjoint_overlap")}
+    totals = dict.fromkeys(eligible, Fraction(0))
+    for (route, atom), (weight, status, on_main) in baseline.items():
+        if route in eligible and status == "complete" and not on_main:
+            require((route, atom) not in seen, "publication overlaps a status change")
+            eligible[route].append(atom)
+            totals[route] += weight
     require(record["completed_atoms"] == eligible, "incorrect set of republished completions")
     return totals
 
@@ -306,16 +321,22 @@ def validate_graded_assessment(assessment, route_ids):
         sha(row["commit"], "graded completion record.commit")
         strings(row["completed_route_atoms"], "graded completion record.completed_route_atoms")
         finished.update((key, row["commit"]) for key in row["completed_route_atoms"])
+    baseline = migration_atoms()
+    default = {"complete": 1, "partial": Fraction(1, 2), "open": 0, "blocked": 0}
+    grade_counts = {route: {"1/4": 0, "3/4": 0} for route in route_ids}
     for item in assessment.get("graded_status_reassessments", []):
         fields(item, ("route", "atom", "weight", "previous_status", "status", "previous_grade", "grade",
                       "previous_main_only", "main_only", "scope_review"), "graded_status_reassessments")
         route, atom = item["route"], item["atom"]
-        require(route in route_ids and isinstance(atom, str) and re.fullmatch(r"[A-F][0-9]{2}(?:\.[1-9][0-9]*)*", atom)
+        require(isinstance(route, str) and route in route_ids and isinstance(atom, str) and (route, atom) in baseline
                 and (route, atom) not in seen, "duplicate or invalid reassessed route atom")
         seen.add((route, atom))
+        weight, initial, prior_main = baseline[route, atom]
+        require(item["weight"] == weight and item["previous_status"] == initial
+                and item["previous_grade"] == default[initial] and item["previous_main_only"] is prior_main,
+                "reassessment differs from its frozen migration input")
         incomplete = {"open", "partial", "blocked"}
-        require(item["previous_status"] in incomplete and item["previous_status"] != item["status"]
-                and item["status"] in incomplete | {"complete"},
+        require(initial in incomplete and isinstance(item["status"], str) and item["status"] in default,
                 "invalid change from a graded migration status")
         require(isinstance(item["scope_review"], str) and re.fullmatch(r"[0-9a-f]{40}:.+", item["scope_review"]),
                 "a reassessment needs an immutable scope review")
@@ -335,8 +356,26 @@ def validate_graded_assessment(assessment, route_ids):
             changes[""][route] += sign * weight * grade
             if item[prefix + "main_only"]:
                 changes["main_only_"][route] += sign * weight * grade
+        adjusted = item["grade"] != default[item["status"]]
+        require(initial != item["status"] or adjusted, "empty reassessment")
+        require(adjusted == ("grade_review" in item), "unexpected or missing non-default grade review")
+        if adjusted:
+            review = item["grade_review"]
+            required = ("reviewer", "reviewer_family", "author_family", "grade_basis", "scope_review")
+            fields(review, required, "grade_review")
+            for field in required:
+                string(review[field], "grade_review." + field)
+            require(grade_family(review["reviewer_family"]) != grade_family(review["author_family"]),
+                    "grade reviewer must belong to a different model family")
+            require(re.fullmatch(r"[0-9a-f]{40}:.+", review["scope_review"])
+                    and (initial != item["status"] or review["scope_review"] == item["scope_review"]),
+                    "invalid grade scope review pin")
+            grade_counts[route][str(Fraction(item["grade"]))] += 1
+    explicit = assessment.get("explicit_grade_count")
+    require(type(explicit) is int and sum(sum(row.values()) for row in grade_counts.values())
+            <= explicit <= len(baseline), "assessment: inconsistent explicit grade count")
     if "main_publication" in assessment:
-        for route, weight in published_completions(assessment["main_publication"], seen).items():
+        for route, weight in published_completions(assessment["main_publication"], seen, baseline).items():
             changes["main_only_"][route] += weight
     for kind, key in (("", "route_scores"), ("main_only_", "main_only_route_scores")):
         values = {}
@@ -366,6 +405,8 @@ def validate_graded_assessment(assessment, route_ids):
                 and all(type(n) is int and n >= 0 for n in counts.values())
                 and sum(counts.values()) == assessment["atomic_gate_count"],
                 "assessment: grade counts disagree with the atomic gate count")
+        require(all(counts[label] == n for label, n in grade_counts[route].items()),
+                "assessment: non-default grade counts disagree with the inspected reviews")
 
 
 def validate(project, assessment, task_document, assessment_bytes, published=False):
@@ -760,10 +801,18 @@ def render(project, assessment, task_document):
                           "| Route | Gate | Status | Grade | Review |", "|---|---|---|---|---|"]
                 for item in assessment["graded_status_reassessments"]:
                     commit, review_path = item["scope_review"].split(":", 1)
-                    lines.append("| {} | {} | {} → {} | {} → {} | {} |".format(
-                        item["route"], item["atom"], item["previous_status"], item["status"],
-                        score_text(item["previous_grade"]), score_text(item["grade"]),
-                        file_link(project, review_path, commit, "Scope review")))
+                    status = item["status"]
+                    link = file_link(project, review_path, commit, "Scope review")
+                    if item["previous_status"] != status:
+                        status = item["previous_status"] + " → " + status
+                    if "grade_review" in item:
+                        pin = item["grade_review"]["scope_review"]
+                        if pin != item["scope_review"]:
+                            review_commit, review_path = pin.split(":", 1)
+                            link += " and " + file_link(project, review_path, review_commit, "grade review")
+                    lines.append("| {} | {} | {} | {} → {} | {} |".format(
+                        item["route"], item["atom"], status,
+                        score_text(item["previous_grade"]), score_text(item["grade"]), link))
                 lines.append("")
             lines += ["**Completion record kept from map 1.6.0 (complete gates):**", ""]
         lines += [

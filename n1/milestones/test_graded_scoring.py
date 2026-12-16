@@ -1170,6 +1170,125 @@ class GradedScoring(unittest.TestCase):
             with self.assertRaises(coordination.Invalid):
                 coordination.validate(bad, assessment, tasks, raw)
 
+    def synthetic_grade_copy(self, adjustments):
+        # No file or pin is edited. Reuse a source ID only as a schema fixture.
+        root = HERE.parents[1]
+        spec = importlib.util.spec_from_file_location('copy_grades', root / 'coordination/manage.py')
+        coordinator = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(coordinator)
+        data = current()
+        leaves = {p['id']: p for m in data['milestones'] for p, _ in manager.atomic_entries(m)}
+        pin = data['main_publication']['reviews'][0]
+        for route, atom, grade in adjustments:
+            state = leaves[atom]['routes'][route]
+            raise_grade(data, state, grade)
+            state['grade_review']['evidence'][0]['source'] = pin
+        self.assertEqual(manager.validate(data), [])
+        assessment = manager.assess(data)
+        raw = (manager.exact_json(assessment) + '\n').encode()
+        project, _, tasks, _ = coordinator.read_inputs(root)
+        project['milestone_source']['assessment_blob'] = coordinator.git_blob_sha(raw)
+        coordinator.validate(project, json.loads(raw, parse_float=Fraction), tasks, raw)
+        return coordinator, assessment, pin
+
+    def test_grade_only_and_status_plus_grade_are_counted_once(self):
+        w, o = 'wilson_majorana', 'adjoint_overlap'
+        base = manager.assess(current())
+        _, result, pin = self.synthetic_grade_copy([
+            (w, 'C14', Fraction(3, 4)), (w, 'B08.3.5', Fraction(1, 4)),
+            (w, 'C18', Fraction(3, 4)), (o, 'C14', Fraction(1, 4))])
+        deltas = {w: Fraction(1, 2) + Fraction(1, 50) + Fraction(1, 4), o: -Fraction(1, 2)}
+        for route in ROUTES:
+            for key in ('route_scores', 'main_only_route_scores'):
+                self.assertEqual(result[key][route] - base[key][route], deltas.get(route, 0))
+        self.assertEqual(result['atomic_status_counts'], base['atomic_status_counts'])
+        self.assertEqual(result['assessment_updates'], base['assessment_updates'])
+        rows = result['graded_status_reassessments']
+        self.assertEqual(len(rows), len(base['graded_status_reassessments']) + 3)
+        adjusted = {(row['route'], row['atom']): row for row in rows if 'grade_review' in row}
+        self.assertEqual(len(adjusted), 4)
+        for key, row in adjusted.items():
+            self.assertEqual(row['grade_review']['scope_review'], pin)
+            if key == (w, 'C18'):
+                self.assertEqual((row['previous_status'], row['status']), ('open', 'partial'))
+                self.assertNotEqual(row['scope_review'], pin)
+            else:
+                self.assertEqual(row['previous_status'], row['status'])
+                self.assertEqual(row['scope_review'], pin)
+
+    def test_grade_only_copy_rejects_invalid_rows(self):
+        coordinator, result, _ = self.synthetic_grade_copy([('adjoint_overlap', 'C14', Fraction(3, 4))])
+        for label, mutate in {
+            'duplicate': lambda rows, r: rows.append(copy.deepcopy(r)),
+            'route': lambda rows, r: r.update(route='nonexistent'),
+            'atom': lambda rows, r: r.update(atom='C99'),
+            'parent': lambda rows, r: r.update(atom='B08.2'),
+            'prior': lambda rows, r: r.update(previous_status='open'),
+            'weight': lambda rows, r: r.update(weight=1),
+            'missing review': lambda rows, r: r.pop('grade_review'),
+            'wrong pin': lambda rows, r: r['grade_review'].update(scope_review='f'*40 + ':x.md'),
+            'basis': lambda rows, r: r['grade_review'].update(grade_basis=' '),
+            'family': lambda rows, r: r['grade_review'].update(reviewer_family=' CLAUDE '),
+        }.items():
+            with self.subTest(case=label):
+                changed = copy.deepcopy(result)
+                rows = changed['graded_status_reassessments']
+                mutate(rows, next(r for r in rows if 'grade_review' in r))
+                with self.assertRaises(coordinator.Invalid):
+                    coordinator.validate_graded_assessment(changed, set(ROUTES))
+
+    def test_versions_within_a_model_family_are_not_distinct_reviews(self):
+        coordinator, result, _ = self.synthetic_grade_copy([('adjoint_overlap', 'C14', Fraction(3, 4))])
+        copied = next(r['grade_review'] for r in result['graded_status_reassessments'] if 'grade_review' in r)
+        data = current()
+        state = next(m for m in data['milestones'] if m['id'] == 'C14')['routes']['adjoint_overlap']
+        for author, reviewer in (('GPT-5.5', 'GPT-6'), ('ChatGPT', 'OpenAI Codex GPT-6.2'),
+                                 ('Claude', 'Claude Opus 5.5')):
+            with self.subTest(author=author, reviewer=reviewer):
+                raise_grade(data, state, Fraction(3, 4), author_family=author, reviewer_family=reviewer)
+                self.assertTrue(any('different model family' in msg for msg in manager.validate(data)))
+                copied.update(author_family=author, reviewer_family=reviewer)
+                with self.assertRaisesRegex(coordinator.Invalid, 'different model family'):
+                    coordinator.validate_graded_assessment(result, set(ROUTES))
+
+    def test_explicit_default_adds_no_reassessment(self):
+        _, result, _ = self.synthetic_grade_copy([('adjoint_overlap', 'C14', Fraction(1, 2))])
+        original = manager.assess(current())
+        self.assertEqual(result['graded_status_reassessments'], original['graded_status_reassessments'])
+        self.assertEqual(result['route_scores'], original['route_scores'])
+        self.assertEqual(result['explicit_grade_count'], original['explicit_grade_count'] + 1)
+
+    def test_each_incomplete_active_atom_in_isolation(self):
+        # Test arithmetic across both the frozen and changed statuses. Never
+        # claim that this synthetic reviewer or one of these raises is real.
+        coordinator, base, pin = self.synthetic_grade_copy([])
+        data = current()
+        for milestone in data['milestones']:
+            for atom, weight in manager.atomic_entries(milestone):
+                for route in ('wilson_majorana', 'adjoint_overlap'):
+                    state = atom['routes'][route]
+                    if state['status'] == 'complete' or 'grade' in state:
+                        continue
+                    with self.subTest(route=route, gate=atom['id']):
+                        written = copy.deepcopy(state)
+                        raise_grade(data, written, DEFAULT[state['status']] + Fraction(1, 4))
+                        written['grade_review']['evidence'][0]['source'] = pin
+                        atom['routes'][route] = written
+                        try:
+                            self.assertEqual(manager.validate(data), [])
+                            result = manager.assess(data)
+                            coordinator.validate_graded_assessment(result, set(ROUTES))
+                            for other in ROUTES:
+                                self.assertEqual(result['route_scores'][other] - base['route_scores'][other],
+                                                 weight / 4 if other == route else 0)
+                                self.assertEqual(result['main_only_route_scores'][other] -
+                                                 base['main_only_route_scores'][other],
+                                                 weight / 4 if other == route and on_main(state, data) else 0)
+                            self.assertEqual(result['atomic_status_counts'], base['atomic_status_counts'])
+                            self.assertEqual(result['assessment_updates'], base['assessment_updates'])
+                        finally:
+                            atom['routes'][route] = state
+
 
 if __name__ == '__main__':
     unittest.main(verbosity=2)

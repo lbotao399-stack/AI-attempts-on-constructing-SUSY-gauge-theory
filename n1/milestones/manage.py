@@ -118,6 +118,16 @@ def is_graded(ledger):
     return isinstance(scoring, dict) and scoring.get('rule') == GRADED_RULE
 
 
+def grade_family(label):
+    """Known version labels alone cannot establish separate families (#516)."""
+    label = ' '.join(label.casefold().split())
+    if re.search(r'(?<![a-z])(?:chat)?gpt(?![a-z])', label):
+        return 'gpt'
+    if re.search(r'(?<![a-z])claude(?![a-z])', label):
+        return 'claude'
+    return label
+
+
 def grade_of(state):
     """Explicit grade, or the default grade of the record's status."""
     if 'grade' in state:
@@ -847,7 +857,7 @@ def validate_graded(ledger):
             require(isinstance(review.get(field), str) and review[field].strip(),
                     owner + ': grade_review needs ' + field + '.')
         if all(isinstance(review.get(field), str) for field in ('reviewer_family', 'author_family')):
-            require(review['reviewer_family'].strip().casefold() != review['author_family'].strip().casefold(),
+            require(grade_family(review['reviewer_family']) != grade_family(review['author_family']),
                     owner + ': the grade reviewer must be from a different model family than the author.')
         refs = review.get('evidence')
         valid_refs = isinstance(refs, list) and bool(refs) and all(
@@ -1065,9 +1075,12 @@ def assess_graded(ledger):
     }
     if 'assessment_updates' in legacy:
         result['assessment_updates'] = legacy['assessment_updates']
+    # One change per route and leaf, relative to the frozen migration. A
+    # grade adjustment and a post-migration status change may coexist.
     reviewed = [(part, weight, route, state) for milestone in ledger['milestones']
                 for part, weight in atomic_entries(milestone) for route, state in part['routes'].items()
-                if 'partial_status_review' in state or 'completion_status_review' in state]
+                if 'partial_status_review' in state or 'completion_status_review' in state
+                or grade_of(state) != DEFAULT_GRADE[state['status']]]
     if reviewed:
         migration = json.loads((HERE / 'history/map_1_6_0/ledger.json').read_bytes(), parse_float=Fraction)
         original = {part['id']: part for milestone in migration['milestones'] for part, _ in atomic_entries(milestone)}
@@ -1075,12 +1088,21 @@ def assess_graded(ledger):
         changes = []
         for part, weight, route, state in reviewed:
             before = original[part['id']]['routes'][route]
-            changes.append({'route': route, 'atom': part['id'], 'weight': weight,
-                            'previous_status': before['status'], 'status': state['status'],
-                            'previous_grade': grade_of(before), 'grade': grade_of(state),
-                            'previous_main_only': on_main(before, original_sources),
-                            'main_only': on_main(state, sources),
-                            'scope_review': state.get('completion_status_review') or state['partial_status_review']})
+            status_review = state.get('completion_status_review') or state.get('partial_status_review')
+            row = {'route': route, 'atom': part['id'], 'weight': weight,
+                   'previous_status': before['status'], 'status': state['status'],
+                   'previous_grade': grade_of(before), 'grade': grade_of(state),
+                   'previous_main_only': on_main(before, original_sources),
+                   'main_only': on_main(state, sources), 'scope_review': status_review}
+            if grade_of(state) != DEFAULT_GRADE[state['status']]:
+                review = state['grade_review']
+                pin = next(ref['source'] for ref in review['evidence']
+                           if sources[ref['source']]['kind'] == 'scope_review')
+                row['grade_review'] = {key: review[key] for key in ('reviewer', 'reviewer_family', 'author_family')}
+                row['grade_review'].update(scope_review=pin, grade_basis=state['grade_basis'])
+                if before['status'] == state['status']:
+                    row['scope_review'] = pin
+            changes.append(row)
         result['graded_status_reassessments'] = changes
     if 'main_publication' in ledger:
         audit = ledger['main_publication']
