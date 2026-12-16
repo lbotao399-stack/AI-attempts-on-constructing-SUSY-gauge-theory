@@ -30,7 +30,7 @@ Let `Q=Q_c`, `QQ*=1`, and let
 
 $$
  L=D+\alpha Q^*Q,\qquad
- A=(1+\alpha)(1-\alpha QL^{-1}Q^*),qquad
+ A=(1+\alpha)(1-\alpha QL^{-1}Q^*),\qquad
  x={\alpha\over1+\alpha}={2\over c+1}.
 $$
 
@@ -140,7 +140,7 @@ $$
 Put
 
 $$
- \eta_f=|E_{\mu_c}f-E_\nu f|,qquad
+ \eta_f=|E_{\mu_c}f-E_\nu f|,\qquad
  b_f=E_{\mu_c}\left[f\,
  1_{\{\|A-A_{\rm flat}(H^\sharp)\|_{\rm op}>g_h/2\}}\right].
 $$
