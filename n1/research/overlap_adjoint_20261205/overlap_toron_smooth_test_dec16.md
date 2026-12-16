@@ -1,5 +1,11 @@
 # A Lipschitz toron test and a deterministic cyclic-growth threshold
 
+> **Superseded comparator.**  The temporal-only comparator below sets the
+> spatial links to one.  Its implication remains correct, but its weighted
+> Hilbert--Schmidt hypothesis fails already on safe flat fields with spatial
+> torons.  Use the four-holonomy comparator and operator-event estimate in
+> [`overlap_normalization_comparator_repair_dec16.md`](overlap_normalization_comparator_repair_dec16.md).
+
 [Issue #305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
 adjoint overlap, C14 and C18 at B08.5.  Li Botao, human operator.
 OpenAI Codex, 16 December 2026.  Input main
