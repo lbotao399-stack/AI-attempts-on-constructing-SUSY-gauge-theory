@@ -103,13 +103,15 @@ mode left by #615.
 
 The global Cartan stabilizer kills the charged root directions, and gauge
 invariance kills infinitesimal gauge-orbit directions. Only the four neutral
-constant flat-link directions can remain. Let `H_sharp(H)=H` and assume, in
-the smooth nonresonant holonomy chart, that its differential extracts exactly
-those four flat-toron directions. Since the flat origin-averaged mark equals
-the ordinary flat mark, the discrepancy
+constant flat-link directions can remain. Use the averaged-holonomy
+comparator `H_av` constructed in
+`overlap_averaged_holonomy_comparator_dec17.md`. In its smooth nonresonant
+chart its differential extracts exactly those four flat-toron directions.
+Since the flat origin-averaged mark equals the ordinary flat mark, the
+discrepancy
 
 ```
-z_bar(U)=m_bar(U)-m_bar(H_sharp(U))                              (9)
+z_bar(U)=m_bar(U)-m_bar(H_av(U))                                 (9)
 ```
 
 obeys the complete cancellation
@@ -127,21 +129,22 @@ of (8), and it is the exact origin sum that restores one-site translation.
 
 ## 4. Bounded variance gate in the enlarged law
 
-Let `f` be the same translation-invariant safe-holonomy cutoff as in #614,
-and let `G` contain `H_sharp` and `f`. With expectation in the enlarged law,
+Let `f_av` be the translation-invariant safe-holonomy cutoff constructed
+with `H_av` in `overlap_averaged_holonomy_comparator_dec17.md`, and let `G`
+contain `H_av` and `f_av`. With expectation in the enlarged law,
 put
 
 ```
 z_mean=E_bar[z_bar|G],
-v_bar=E_bar[f(z_bar-z_mean)^2],
-q_bar=E_bar[f z_mean^2],
-b_bar=E_bar[(1-f)m_bar].                                       (11)
+v_bar=E_bar[f_av(z_bar-z_mean)^2],
+q_bar=E_bar[f_av z_mean^2],
+b_bar=E_bar[(1-f_av)m_bar].                                    (11)
 ```
 
 The conditional orthogonality proof of #614 is unchanged:
 
 ```
-E_bar[f z_bar^2]=v_bar+q_bar,
+E_bar[f_av z_bar^2]=v_bar+q_bar,
 d_0<=1/16+b_bar+sqrt(v_bar+q_bar).                              (12)
 ```
 
