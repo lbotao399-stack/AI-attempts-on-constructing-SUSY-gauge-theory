@@ -98,16 +98,15 @@ by neutral, gauge-transverse block-alias modes.
 
 ## 3. Flat comparator and conditional prediction
 
-Let `H_sharp` be the measurable commuting flat comparator of #613--#614.
-Work in a smooth holonomy chart, away from Weyl identifications and the
-thermal transition region. Assume `H_sharp(H)=H`, and assume its differential
-is the flat-toron extraction: it is the identity on the four neutral constant
-flat-link directions and vanishes on the chosen non-toron Fourier, charged,
-and gauge-orbit directions. The weaker condition
-`DF_a(H) DH_sharp(H)=0` on those non-toron directions is sufficient. For
+Use the averaged-holonomy comparator `H_av` constructed in
+`overlap_averaged_holonomy_comparator_dec17.md`. In its regular smooth chart,
+away from Weyl identifications and the thermal transition region,
+`H_av(H)=H` and its differential is the flat-toron extraction: it is the
+identity on the four neutral constant flat-link directions and vanishes on
+the non-toron Fourier, charged, and gauge-orbit directions. For
 
 ```
-z(U) = F_a(U)-F_a(H_sharp(U)),                                  (8)
+z(U) = F_a(U)-F_a(H_av(U)),                                     (8)
 ```
 
 the `p=0`, neutral flat-toron derivative cancels exactly. Combining
@@ -119,7 +118,7 @@ Dz(H)[B] = Dz(H)[B_alias],                                      (9)
 
 where `B_alias` contains only nonzero neutral transverse momenta satisfying
 (5). Equation (9) is a support statement, not a norm estimate and not a
-global differentiability statement for `H_sharp`.
+global differentiability statement for `H_av`.
 
 If a perturbative conditioning `G` is translation invariant and its chosen
 link logarithm is centered mode by mode, then the conditional mean of the
