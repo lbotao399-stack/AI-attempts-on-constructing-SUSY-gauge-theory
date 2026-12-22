@@ -146,7 +146,9 @@ $$
     \le r\mu^{-2j}+\|M\|_{2j}^{2j}
     \le C_j\|M\|_{2j}^{2j}.
 $$
-The last inequality uses $\|M\|\ge(1+t)^{-1}$.
+For the last inequality the dyadic choice $\mu\ge\mu_*$
+gives $\mu^{-1}\le16(1+\|M\|)$, and
+$\|M\|\ge(1+t)^{-1}$ absorbs the constant term.
 Insert these bounds in (3), using measured tree (2)
 for the first line of (1). Absorb the fixed constants
 by $\eta<\epsilon$.
