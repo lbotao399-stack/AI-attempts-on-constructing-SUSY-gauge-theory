@@ -11,7 +11,7 @@ at **5ea58ca2e54445de0e05dd7fbf87551404759f98** and
 at **c82ead509f259b1336ef3e462b95357598d1cb58**.
 Here $M$ always denotes the inverse of the shifted physical
 matrix. Call the Taylor order $m_*$ in this proof. Keep the
-opposite thermal seam, the complete $Q$, contacts, single
+antiperiodic time seam, the complete $Q$, contacts, single
 Majorana exponent, positive smooth gauge product and fixed
 terminal grid of the physical density.
 
@@ -21,7 +21,8 @@ For each selected run $w_i$ of length $L$ choose one cube
 $C_i$ of $L^4$ fine sites in its terminal cell whose paths
 use the complete run. Take the cubes disjoint, with the
 path restrictions of physical density §2. Let $E_C$ be
-the diagonal indicator of their union. Use $J$ and the
+the diagonal indicator of their union. Take a nonempty
+group and put $\Theta_C=\|E_C J\|_{\rm HS}^2$. Use $J$ and the
 shifted inverse test (1) of physical density and the
 run test (5) just on this group. For every $\epsilon>0$
 and $B>0$, uniformly for every such group at large $N$,
@@ -29,7 +30,7 @@ $$
  \boxed{\displaystyle
  \mathbb P_{\rm top}\!\left\{
    \text{both tests},\
-   \|Q E_C J\|_{\rm HS}^2>N^\epsilon (L/b)^4
+   \|Q E_C J\|_{\rm HS}^2>N^\epsilon (L/b)^4\Theta_C
                          \right\}\le C_{\epsilon,B} N^{-B}.}         \tag{1}
 $$
 This is a **joint event**. There is no assumed lower bound
@@ -191,9 +192,21 @@ precisely these coefficients at a field are its two Fourier
 projections, hence transform by the indicated characters.
 The product $R_i J$ need not be a character. Put
 $$
-             X=\left\|\sum_{i\ {\rm remaining\ runs}}R_i J
+             X=\Theta_C^{-1}\left\|\sum_{i\ {\rm remaining\ runs}}R_i J
                                       \right\|^2 .
 $$
+Here $\Theta_C$ still includes the discarded cubes. Its
+reciprocal is at most $2\mu^{-2}$ since $\|D\|\le1$.
+Moreover $|\partial_i^j\Theta_C|\le C_j\Lambda^j\Theta_C$.
+Indeed write it as $\|E_C(G-\mathrm i)^{-1}\|_{\rm HS}^2$.
+Each derivative of the inverse in this norm keeps the initial
+$E_C(G-\mathrm i)^{-1}$, followed by factors of the form
+$(\partial_i^h G)(G-\mathrm i)^{-1}$ of norm at most
+$C_h\Lambda^h$ by (9) of physical density on the adjoint
+side and angular contraction. Use the same estimate for the
+conjugate norm factor. Thus derivatives of $\Theta_C^{-l}$ of
+order $j$ cost $C_{j,l}\Lambda^j\Theta_C^{-l}$.
+
 For each positive integer $l$ and every fixed $B'>0$ choose
 $J_0$ sufficiently large in (3). We claim
 $$
@@ -211,7 +224,7 @@ the operator estimates (10) of physical density for $J^2$.
 Each term in the product rule has all the row factors
 unchanged and the $J^2$ factors differentiated as matrices.
 With the original row norms it costs at most
-$C_{l,J_0}N^{C_3-uJ_0}$ in the divided integral, since
+$C_{l,J_0}N^{C_3+(4+2\gamma)l-uJ_0}$ in the divided integral, since
 $\Lambda\le N^{-u}$. The number of assignments is at most
 $(2n)^{2l}$. Choosing $J_0$ proves the error in (4).
 
@@ -221,7 +234,7 @@ projection on its cube and put
 $$
  a_i=(L/b)^2\|E_iJ\|_{\rm HS},\qquad
             \sum_{i\ {\rm remaining\ runs}} a_i^2
-                        \le (L/b)^4\operatorname{Tr}J^2 .
+                        \le (L/b)^4\Theta_C .
 $$
 For either phase $\|R_i^\pm J\|\le a_i$. Bound each
 pair by the product of these costs. For each partition of
@@ -229,13 +242,14 @@ the positions into equal run labels, a group of size $h\ge2$
 sums at cost at most $(\sum_i a_i^2)^{h/2}$ with the sum
 over the remaining runs. Dropping distinctness between
 different groups only increases the positive upper bound.
-The power of the latter sum is $l$ altogether. On $E$
-the trace is bounded, and (3) gives the leading term of (4).
+The power of the latter sum is $l$ altogether. This cancels the
+denominator $\Theta_C^l$, and (3) gives the leading term of (4).
 
 To finish, on the original tests multiply the estimates in
 (4) by the polynomial upper price for $c_b^{r/2}F^{1/4}$.
 The omitted cubes in this row have total norm after
-multiplication by $J$ at most $m_1(L/b)^2$ by contraction.
+multiplication by $J$ at most $m_1(L/b)^2\sqrt{\Theta_C}$ by restriction to their
+support.
 Use the triangle inequality and Markov on $X^l$. The fixed
 factor from the number of terminal rows can be absorbed at
 any positive $\epsilon$. The list count, number of windows
