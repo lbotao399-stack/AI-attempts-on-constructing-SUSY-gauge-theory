@@ -87,6 +87,40 @@ the variables of the deleted edges. In particular a carrier to a
 distant endpoint now uses only the rotation at the top of **its**
 component and the suffix to its endpoint.
 
+Here is the identity under the original weight. Let $U$ stand for
+all physical links, $d\nu(U)$ for their Wilson weight times Haar
+divided by $Z_1$, $J$ for the deleted edges and $V_e$ for the
+fresh variables on $J$. Keep the $T$ variables fixed and all their
+Fourier entries in $A(U)$, along with any factors independent of
+these $V_e$. In $F$ include all remaining insertions, with the
+original fermion integral performed linearly at $U$. Denote the
+two outside pieces of edge $e$ by $L_e(U),R_e(U)$ in product
+order. With $P_e$ the transport already reached at its parent,
+the identity is
+$$
+ \begin{aligned}
+ &\int d\nu(U)\, A(U)
+     \int\prod_{e\in J\ {\rm deleted}}dV_e\,
+          F\big(U,(P_e L_e(U)V_e R_e(U))_e\big)\\
+ &\qquad=\int d\nu(U)\, A(U)
+     \int\prod_{e\in J\ {\rm deleted}}dS_e\,
+                                F\big(U,(S_e)_e\big).
+ \end{aligned}                                                       \tag{5}
+$$
+The argument at edge $e$ is the accumulated transport at its child.
+Between deleted edges one multiplies on the right by the actual
+retained suffixes (with fixed fresh matrices on $T$). Hence $P_e$
+depends only on $U$, fixed data and earlier fresh variables.
+Conditional left and right Haar invariance gives (5) by integration
+from the last variable back to the first. Its Jacobian on the
+product is one. The coefficient expansion on each deleted edge was
+permitted because only its entire middle segment entered the
+transport. Thus there is no unlisted occurrence of $V_e$ in $A$ or
+as a separate part in $F$. All physical link dependence of the
+action, fermion minors, local leaves and spectators is retained
+on both sides. Independence holds only in these inner integrals.
+No corresponding claim about the physical Wilson links is needed.
+
 Each terminal observation in a selected large cell uses the rotation
 at the component of its $z_*$, the suffix there and its final
 straight piece. Carriers to the assigned equations stop inside

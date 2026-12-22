@@ -55,7 +55,17 @@ lengths. For a given first vertex the number of connected subsets
 of size $n$ containing it is at most $C^n$. For example choose a
 spanning tree and follow its doubled edges from that vertex.
 The walk of length $2n-2$ determines the visited set.
-The estimate holds for both rectangles and cubes.
+The estimate holds for both rectangles and cubes. Explicitly,
+the maximum number of neighbors is at most $17^4-1$. For total
+degree $p$ in an ordinary set of $n$ marked cells the joint
+bound before the sums in (2) is
+$$
+        V_B(17^4)^{2n-2}\binom{p-1}{n-1}\eta^p,\qquad 1\le n\le p .
+$$
+For $p\ge3$ this uses just the other-path estimate of segments (1)
+on every occurrence of the set. They can coincide within cells
+or share arbitrary retained bonds. Only sets of total degree two
+use the attenuation on a relative path.
 
 For total occurrence degree at least three the sum of ordinary
 connected-set prices is at most
