@@ -123,7 +123,19 @@ $$
 $$
 Indeed let $T'=s_X(1+s_X)^{-1}$ and
 $F=T_X-T'=B_X(\widehat R_*^\dagger-\widehat Z_*^\dagger)+L_X$.
-Then $F$ is finite rank and $\|F\|_{\rm HS}^2\le C H$.
+In particular $B_X$ is generally **not** finite rank. The two
+finite-rank cancellations used here are
+$$
+  F=2B_X\Delta_*^\dagger+L_X,\qquad
+  U_X=\Delta_X-\Delta_*-2s_X\Delta_*
+        -(1-T_X)^{-1}F(1+s_X)\widehat R_* .
+$$
+Indeed $\widehat R_*=\widehat Z_*+2\Delta_*$ and
+$s_X\widehat Z_*=B_X$. Each $\Delta$ factors through the
+finite lattice and $L_X$ has output through $P_J$. Thus $F$
+and $U_X$ are finite rank by the inverse difference below,
+even on the infinite boundary space.
+We have $\|F\|_{\rm HS}^2\le C H$.
 For the first summand compress $\Delta_*^\dagger$ through $J$
 up to the trace error of coordinate (2), and use
 $\|B_X P_J\|_{\rm HS}^2\le C J A/\beta$ as there.
