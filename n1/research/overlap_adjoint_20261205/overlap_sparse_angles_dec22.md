@@ -225,4 +225,3 @@ the argument never integrates the physical density against
 a product of signed measures.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
-

@@ -261,4 +261,3 @@ $(b/L)^{4l}$, then $J_0$ and $m_*$. Add the exception of
 original complete top probability.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
-

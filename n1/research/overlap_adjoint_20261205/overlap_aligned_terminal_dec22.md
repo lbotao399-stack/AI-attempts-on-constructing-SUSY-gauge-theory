@@ -194,4 +194,3 @@ for (1). The unrestricted C14 and C18 estimates, the
 coupled trajectory and interacting limits remain open.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
-

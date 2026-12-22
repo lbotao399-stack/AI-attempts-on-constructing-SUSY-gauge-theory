@@ -307,4 +307,3 @@ All tests are on the open gauge support, with $w$ extended
 smoothly by zero.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
-
