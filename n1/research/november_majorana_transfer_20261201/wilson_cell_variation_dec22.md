@@ -37,7 +37,7 @@ powers of three, $L\ge9$, and $j$ is large enough that $Lh$
 divides $b$. We prove
 $$
  \boxed{\begin{aligned}
- \liminf_{h\to\infty}\ \liminf_{j\to\infty}\ 
+ \liminf_{h\to\infty}\ \liminf_{j\to\infty}
        \inf_{|m|\le1/2592} V_{j,h,L}(p,p')
  &\ \ge (1-3/L)^4\int\chi(x)\,d^4x
    \begin{cases}
