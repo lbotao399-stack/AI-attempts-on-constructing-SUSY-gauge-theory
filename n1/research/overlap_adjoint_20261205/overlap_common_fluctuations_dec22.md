@@ -213,7 +213,7 @@ $$
        \le C A\beta^{-0.49}.                                       \tag{7}
 $$
 
-Put $\delta=\beta^{-0.16}$. For $|\lambda|\le\delta$ change
+Put $\delta=\beta^{-0.26}$. For $|\lambda|\le\delta$ change
 each link of the variable array by
 $$
        U_j(e)\longmapsto
@@ -225,7 +225,7 @@ of (2) and a fixed mask this change is Haar preserving and
 injective. We use its restriction to that mask. Every changed
 spatial or temporal face originally has chord at most
 $C\beta^{-0.2}$ by its incident unmarked bond test. Its
-motion is bounded by $C\beta^{-0.444}$ by (5), and so it
+motion is bounded by $C\beta^{-0.544}$ by (5), and so it
 remains in a fixed positive neighborhood for the convolution
 $w$. For a changed first factor the denominator
 $1-240^2|U_0(e)-G_e|^2$ of $-\log f$ is at least $\beta^{-0.05}$
