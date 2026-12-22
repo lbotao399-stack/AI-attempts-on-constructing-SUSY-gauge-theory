@@ -70,15 +70,19 @@ At $\alpha=1$ these are ordinary Lipschitz tests. For every
 $\alpha>0$ the right side tends to zero since
 $\epsilon\le C a^{1/2}\beta^D$ and $aB\le C a^{5/6}$.
 The estimate includes arbitrary jointly smooth profiles with
-the corresponding supremum and first-derivative costs. For
-tests zero whenever **any two curvature arguments coincide**,
-(2) holds for the unmodified reading exactly as stated, since
-every term containing a $\mathcal Q_z^0$ then vanishes identically.
+the corresponding supremum and first-derivative costs.
+For the unmodified reading use $\mathcal I_{\rm raw}
+=\mathcal I[O\,\mathcal E\exp(\sum_{z\ {\rm cells}}Y_z)]$
+from [raw comparison (1)](wilson_cell_contact_dec22.md).
+For these tests vanishing whenever **any two curvature arguments
+coincide**, (2) holds with $H^0$ replaced by $\mathcal I_{\rm raw}$,
+since every term containing a $\mathcal Q_z^0$ then vanishes identically.
 
 There is also a larger class of tests for the unmodified reading.
-For odd $r$ no continuity assumption is needed at fixed degree.
-For positive even $r$, require zero only on the union of the
-complete pairing diagonals of the $r$ curvature arguments.
+At fixed odd $r$ the unit supremum bound alone suffices.
+For positive even $r$, keep the unit supremum and Hölder bounds
+and require vanishing only on the union of the complete pairing
+diagonals of the $r$ curvature arguments.
 Indeed in [raw comparison (1)](wilson_cell_contact_dec22.md)
 each comparison pair is inside a small cell. Moving every pair
 to its cell corner changes the test by at most $(4aB)^\alpha$
