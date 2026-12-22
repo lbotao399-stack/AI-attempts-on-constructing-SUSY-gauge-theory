@@ -63,9 +63,18 @@ $$
      =\sqrt{e^{-2t}+(1-e^{-2t})\sigma_j(D)^2}
 $$
 and restore the missing $r$ massive slots. This proves (2) even
-when $p_0=0$ but $p'>0$. All suprema here are measurable, for
-example by stratifying by rank and count on the compact sets of maps
-and using the continuous ordered singular lists.
+when $p_0=0$ but $p'>0$. For measurability in (1), the set where the count exceeds
+a fixed threshold is closed relative to the admitted field space
+times the compact set of maps. Indeed the ordered singular values
+are continuous and the count uses a weak upper bound. The product
+of its indicator with the nonnegative continuous weight is upper
+semicontinuous, as is its maximum over the compact map set.
+For surplus exceptions with strict thresholds and positive weight
+one can instead take a countable dense set of maps, since on that
+open set the updated slots and the retained original slots are
+positive. This also applies to strict deviations of continuous
+capped readings and trimmed readings with all retained slots
+positive.
 
 With $t=(\delta/2)\log N$ the maximum in (2) is at least
 $t\max(n_\delta(D'),n_\delta(D)-r)$. Integrate (2) on the indicated
