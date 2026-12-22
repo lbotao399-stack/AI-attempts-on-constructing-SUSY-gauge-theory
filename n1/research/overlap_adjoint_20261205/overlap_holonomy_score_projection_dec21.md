@@ -16,21 +16,27 @@ probe or replacement probability is introduced.
 ## 1. Radial physical opening field
 
 Let `M` be the product gauge-field configuration space and let
-`theta:M -> [0,pi]` be the conjugacy angle of the terminal Polyakov holonomy.
-On the regular set `0<theta<pi`, write the holonomy as
+`theta:M -> [0,pi]` be the shifted thermal angle used in PRs #696 and #716.
+The fundamental conjugacy angle is `phi=(pi-theta)/2`. On the regular set
+`0<theta<pi`, write the holonomy as
 
 \[
- P=\cos\theta\,1+2\sin\theta\,n^iT_i,
+ P=\cos\!\left({\pi-\theta\over2}\right)1
+   +2\sin\!\left({\pi-\theta\over2}\right)n^iT_i,
  \qquad T_i=-\frac {\mathrm i}2\sigma_i .                    \tag{1}
 \]
 
 After transporting the colour axis `n` to one chosen temporal link, left
-multiplication in the direction `2n^iT_i` defines a smooth radial field `X`
+multiplication in the direction `-n^iT_i` defines a smooth radial field `X`
 with
 
 \[
                          X\theta=1.                            \tag{2}
 \]
+
+This corrects the explanatory angle and generator factor in the original
+merged version of this note. The projection proof below uses only (2), so
+its identities and terminal constants are unchanged.
 
 This is a physical link variation, not a vertical gauge transformation.
 Changing the chosen link changes the lift inside a holonomy fibre but not the
@@ -260,4 +266,5 @@ python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_holonomy_score_
 
 for exact conditional-projection, shifted-curvature, nested-variance and
 terminal-budget checks.
+
 
