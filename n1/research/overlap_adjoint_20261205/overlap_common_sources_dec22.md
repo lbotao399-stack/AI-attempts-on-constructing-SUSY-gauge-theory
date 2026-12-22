@@ -12,7 +12,7 @@ at **3a45a79ddc935e9130af0f47d33a8788a4e03ba6** with
 [the finite-rank identities §2](overlap_common_inverse_dec22.md)
 at **2e057f8e709e89239f82185152422663beffb168**, and
 [the two couplings (1)](overlap_common_fluctuations_dec22.md)
-at **c250a0094f256480b5187d4a835f097ee4b663c1**.
+at **6c87b6480adc7bd4fd08cbde5be4a767fbc5a04b**.
 All inputs in the estimates are at large $N=32\cdot3^i$,
 $A=N^3$, $V=N^4$, $\beta/\log N$ in a compact positive
 interval. Write

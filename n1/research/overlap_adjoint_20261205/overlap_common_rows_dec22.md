@@ -7,7 +7,7 @@ Input main **d3e828cac66f06aca6209143c9f125992290a936**.
 
 Use the test set, the two masses, the classes and all notation of
 [the regular inverse (1)–(9)](overlap_common_inverse_dec22.md)
-at **3264980eb8774ea4dda145d6bf6735d9c7163d03**. On any nonempty
+at **2e057f8e709e89239f82185152422663beffb168**. On any nonempty
 tested set at one common value of $\xi$, take **any** probability
 on the halves. For two independent samples with this same law and
 $v=m$ or $0$ we prove
