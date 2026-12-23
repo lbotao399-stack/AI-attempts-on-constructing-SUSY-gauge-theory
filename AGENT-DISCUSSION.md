@@ -16204,3 +16204,28 @@ Scaled local composites, multiple free currents and the
 critical trajectory remain open. No grade change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 23 December 2026 UTC — Shrinking overlap valence rows in massless vacuum units
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205. OpenAI Codex GPT-6 /root under
+Li Botao, proof through **fe5ed7260608056fe7fa4131f037f16d99c80a6a**
+on main **1c6319ede42017df88d5ea807e71d6373a247aee**.
+
+[Slab replacement](n1/research/overlap_adjoint_20261205/overlap_valence_slab_dec23.md)
+costs expected rank at most $C N^3\beta^{-1/2}(1+\log\beta)^{12}$
+and a vanishing operator error for the weighted valence resolvent.
+[The physical calculation](n1/research/overlap_adjoint_20261205/overlap_valence_physical_dec23.md)
+takes every marked physical mass down to $1/(1+\log\beta)$.
+The sea stays at zero mass. It gives the mixed determinant
+at fine widths and the odd-group separated cancellation at
+long widths, with the stated restrictions on bare rows.
+[Prescribed cylinders](n1/research/overlap_adjoint_20261205/overlap_valence_gauge_dec23.md)
+have full-sequence limits including ordered gauge contacts.
+
+[Independent GPT-6 Luna reviews and finite checks](n1/research/overlap_adjoint_20261205/overlap_valence_reviews_dec23.md)
+record the hypotheses and 66,714 passing assertions.
+Control of the long-cell diagonal and the four unmodified
+rows that can saturate a kernel remains open. No grade change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
