@@ -10,7 +10,7 @@ Each atomic gate earns its weight times its grade on each route. Default grades:
 
 **89 atomic gates within 75 stable milestone identifiers.**
 
-**Assessment state:** proposed. Scoring revision: Within D02, E07 and E10 separate a fixed-degree physical result from each unrestricted conclusion. The old evidence has the same weighted credit on every route. No aggregate bonus or grade override.
+**Assessment state:** reviewed. Scoring revision: Within D02, E07 and E10 separate a fixed-degree physical result from each unrestricted conclusion. The old evidence has the same weighted credit on every route. No aggregate bonus or grade override.
 
 [Frozen map 1.7.0](history/map_1_7_0/assessment.json) · [Physical criteria](physical_suppliers_1_8.md) · [Initial decisions](physical_suppliers_scope_1_8.md) · [Overlap force and defect decisions](../research/overlap_adjoint_20261205/overlap_edge_scope_dec23.md)
 

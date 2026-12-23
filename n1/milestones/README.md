@@ -2,7 +2,7 @@
 
 **75 concrete milestones · 100 points · version 1.8.0 · assessed 2026-12-23.**
 
-**Map 1.8.0: graded credit; assessment state: proposed.**
+**Map 1.8.0: graded credit; assessment state: reviewed.**
 
 Within D02, E07 and E10 separate a fixed-degree physical result from each unrestricted conclusion. The old evidence has the same weighted credit on every route. No aggregate bonus or grade override.
 

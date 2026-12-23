@@ -999,7 +999,13 @@ PHYSICAL_PINS = {
 PHYSICAL_PLAN = '963b72c64a4449272cc05c9fcee65cdffa507bcb'
 # Published only after a separate review of the candidate implementation.
 EDGE_PLAN = '890e5dcaa5a185133084779751722431a42ee1d1'
-PHYSICAL_CODE_REVIEW = None
+PHYSICAL_CODE_REVIEW = {
+    'reviewer': '/root/edge_implementation_dec23',
+    'candidate': '4c188226562e8f3760610476ac31f981ca53a93e',
+    'commit': 'c8974aa4ab1004a74ef3badd6f752c6a403bb8b2',
+    'path': 'n1/milestones/overlap_edge_implementation_review_1_8.md',
+    'blob_sha': 'e8084a96b38e8fb91200e8727e6691ac23fbdcb3',
+}
 INITIAL_CODE_REVIEW = {
     'reviewer': '/root/map18_implementation',
     'candidate': '4d6713a5f2e837a9cff1c742a29b59d269b4e09b',
