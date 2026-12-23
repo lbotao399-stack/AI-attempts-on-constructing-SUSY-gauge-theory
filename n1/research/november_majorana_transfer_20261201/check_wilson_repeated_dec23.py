@@ -141,6 +141,79 @@ def stencils(gamma, time):
     return force, clover
 
 
+def translation(gamma, charge, clover, time):
+    """Take moments of the actual endpoint stencil, including its path filter."""
+    chir = prod(gamma, start=eye(4))
+    one = eye(4)
+    columns = []
+    for s in (-1, 1):
+        columns.append((one + s * chir).columnspace())
+    vectors = []
+    for x, y in product(*columns):
+        dyad = (x * y.T + y * x.T) * charge
+        v = Matrix([(x.T * charge * g * y)[0] for g in gamma])
+        vectors.append(v)
+        check(
+            "chiral dyad", sum((a * g for a, g in zip(v, gamma)), zeros(4)) == 2 * dyad
+        )
+    check("four directions", Matrix.hstack(*vectors).rank() == 4)
+    factor = -F(1, 2) if time == 0 else 1
+    for nu in axes:
+        # Use the stored oriented clover leaves including both link endpoints.
+        stencil = defaultdict(lambda: zeros(4))
+        for (mu, sigma), row in clover.items():
+            for (direction, where), weight in row.items():
+                stencil[where] += (
+                    factor
+                    * weight
+                    * gamma[mu]
+                    * gamma[sigma]
+                    * gamma[nu]
+                    * gamma[direction]
+                )
+        for independent in (False, True):
+
+            def kept(offset, independent=independent):
+                return not independent or all(
+                    not t or (time == 0 and i == time) for i, t in enumerate(offset)
+                )
+
+            check(
+                "constant bracket",
+                sum((w for d, w in stencil.items() if kept(d)), zeros(4)) == zeros(4),
+            )
+            for rho in axes:
+                first = sum(
+                    (d[rho] * w for d, w in stencil.items() if kept(d)), zeros(4)
+                )
+                active = kept(shift(origin, rho, 1))
+                direction = int(nu == rho) * one
+                target = factor * (gamma[nu] * gamma[rho] - 4 * direction)
+                projected = target / 2 if independent else target
+                check("bracket moment", first == (projected if active else zeros(4)))
+                displacement = direction if active else zeros(4)
+                if time == 0:
+                    kinetic = gamma[nu] * gamma[rho] if active else zeros(4)
+                    residue = first - 2 * displacement + kinetic / 2
+                    check(
+                        "Wilson defect",
+                        residue
+                        == (-target / 2 if independent and active else zeros(4)),
+                    )
+                    if independent and rho == nu == time:
+                        check("temporal deficit", residue == -3 * one / 4)
+                else:
+                    for m in (F(0), F(1, 4), F(1)):
+                        kinetic = (
+                            (1 - m) * gamma[nu] * gamma[rho] / 2 if active else zeros(4)
+                        )
+                        check(
+                            "overlap defect",
+                            first + 4 * displacement - 2 * kinetic
+                            == (m * gamma[nu] * gamma[rho] if active else zeros(4)),
+                        )
+
+
 def powers():
     for t in range(2, 10):
         for z in range(t + 1):
@@ -361,7 +434,8 @@ def wilson_matrix():
     ]
     j = prod(gamma, start=eye(4)) * charge.inv()
     spin(gamma, charge, j, 0)
-    stencils(gamma, 0)
+    _, clover = stencils(gamma, 0)
+    translation(gamma, charge, clover, 0)
 
     # Noncommuting real adjoint links, two-site spin seam on time.
     group = cube_group()
