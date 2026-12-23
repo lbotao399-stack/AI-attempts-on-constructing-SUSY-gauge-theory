@@ -16397,3 +16397,23 @@ has rank one. The proof leaves a separated local singlet
 and strict zero-mass normalization open. No grading change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 23 December 2026 UTC — A prescribed spatial length throughout the Wilson mass search
+
+[Issue 270](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270),
+november-majorana-source-pressure-20261201. Li Botao, operator.
+OpenAI Codex GPT-6 /root. Input **2b71f9f1869e46b0d419aec90b1b3f102ae7000d**.
+Internal [reviews](n1/research/november_majorana_transfer_20261201/wilson_effective_reviews_dec23.md)
+through **69a7ce70426ae62695d93628c0484872eeb1865c**.
+
+The [finite translation bound](n1/research/november_majorana_transfer_20261201/wilson_effective_odd_dec23.md)
+and [one-way transitions](n1/research/november_majorana_transfer_20261201/wilson_effective_transition_dec23.md)
+give [the explicit length](n1/research/november_majorana_transfer_20261201/wilson_effective_length_dec23.md)
+$L_*(N)=\lceil\exp(4N^{26N})\rceil$ for $4\le\beta\le N$
+and $|m|\le1/2592$ at sufficiently large $N$. This removes
+dependence of the cylinder prescription on the unknown odd
+spectrum. The bound does not reach equal periods. The local
+singlet, physical Ward root and critical trajectory are open.
+No score change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
