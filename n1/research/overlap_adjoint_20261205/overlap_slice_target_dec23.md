@@ -77,4 +77,12 @@ complex conjugates and constant unitary spin maps before
 testing the projection. No common color direction may be
 fitted to an individual low mode.
 
+In addition to the three unit components allow the first scaled
+face vector itself as a fourth covector, with independent
+profile and unchanged site factors. Thus the calculation also
+needs uniform integrability and the first two radial moments
+of the first face. This is a magnetic multiplier of an
+ordinary or equation row. The full physical current carries
+two additional inverse powers of spacing.
+
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
