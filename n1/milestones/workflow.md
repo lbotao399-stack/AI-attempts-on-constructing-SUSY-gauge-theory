@@ -440,3 +440,38 @@ export the canonical assessment proof under
 identical assessment bytes, update the project pins, and run the
 coordination render and check. A pending proposal cannot serve as
 the published snapshot.
+
+## 16. Map 1.10.0 and ordered Ward responses
+
+Use [the criteria](ordered_ward_1_10.md), [the signed scope
+decisions](ordered_ward_scope_1_10.md) and [the evidence
+manifest](ordered_ward_1_10.json). The previous procedure
+continues with the [frozen 1.9 assessment](history/map_1_9_0/assessment.json).
+Only an existing atomic leaf may be split. Take its absolute
+weight from the immediate parent divisor. D03.2 has eight
+fifths and passes two and six fifths to its children. Preserve
+D03.1, the D03.2 record, its dependencies and each of its
+previous acceptance clauses. Change the next action only on
+the immediate remaining sibling of a newly accepted leaf.
+
+Verify the old assessment and its publication proof, then
+replay the subdivision without any new proofs. Compare every
+inherited record, budget, category total, completed weight,
+route score, main-only score and coverage. Apply only the
+ten signed default-grade decisions. The coordination verifier
+obtains previous leaf weights, statuses and source availability
+from the pinned ledgers and independently reconstructs the
+nested totals. The graded test suite includes the 1.8 and 1.9
+publication replays and the 1.10 substitutions and recounts.
+
+As in §§14–15, publish the distinct implementation review as
+the sole change directly on its reviewed candidate. Export
+the receipt under
+`n1/milestones/ordered_ward_implementation_pin_1_10.json`
+using the Git exporter in §14. Commit the canonical reviewed
+assessment before exporting
+`coordination/ordered_ward_assessment_pin_1_10.json`.
+The published project must identify that actual assessment
+commit and copy its exact bytes. Run the milestone and
+coordination render and check commands and the graded suite.
+An implementation review cannot replace a scientific decision.

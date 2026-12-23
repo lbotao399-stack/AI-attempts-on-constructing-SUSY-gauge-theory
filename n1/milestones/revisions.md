@@ -568,3 +568,48 @@ default grade rises from one half to one. Each active route gains
 main-only increment is 3/5. Both native main-only scores remain
 34.8 and 32.8 respectively. All three parents remain incomplete.
 The generated assessment records the implementation review state.
+
+## Version 1.10.0 — 23 December 2026 UTC
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, implementation.
+Input main **22bb0d93ba9bd40b6cdfe8c829958df75e64a6a3**,
+milestones tree **890159abc2f9c66b623428c6c7512536a8435adb**.
+The [frozen map 1.9](history/map_1_9_0/) retains the
+[ledger](history/map_1_9_0/ledger.json) and
+[assessment](history/map_1_9_0/assessment.json) at
+**fa09dbcbf3bb8b77067d9447c0fcdf8374d5b1de** and
+**9fb9dd4c256f9434be04ac941f4e019d0c9f8340**, including the
+project snapshot and the earlier publication proof by reference.
+
+The [reviewed criteria](ordered_ward_1_10.md) distinguish
+a joint color moment from a product without shifts, a repeated
+breaking from a single breaking, the even displacement from its
+odd-bracket comparison, and their separate identities from a
+joint estimate. The [scope decisions](ordered_ward_scope_1_10.md)
+exclude duplicate credit for the input results. D03.1 remains
+at 2/5. All original identifiers, acceptances, dependencies
+and category budgets remain in force. The subdivision gives
+97 atomic leaves of total weight 100.
+
+| Previous | First result | Remaining obligation |
+|---|---|---|
+| D03.2 | D03.2.1 derivative products, 2/5 | D03.2.2 generating physical fields, 6/5 |
+| E08 | E08.1 repeated complete breakings, 2/5 | E08.2 full quantum breaking, 8/5 |
+| E14 | E14.1 local stress combination, 1/5 | E14.2 physical stress and generators, 4/5 |
+| E15 | E15.1 mixed profile consistency, 1/5 | E15.2 full consistency and anomalies, 4/5 |
+| E16 | E16.1 joint ordered Ward estimate, 1/5 | E16.2 complete normalized functional, 4/5 |
+
+| Route | Map 1.9.0 | Same evidence on 1.10.0 | Proof increment | Result |
+|---|---:|---:|---:|---:|
+| Native original | 39.8 | 39.8 | 0 | 39.8 |
+| Native four-corner | 37.8 | 37.8 | 0 | 37.8 |
+| Wilson–Majorana | 71.1 | 71.1 | 0.7 | 71.8 |
+| Adjoint overlap | 71.4 | 71.4 | 0.7 | 72.1 |
+
+Each active route adds 7/5 completed weight and loses 7/10
+in graded incomplete credit. The net increase of 7/10 also
+applies to its main-only score. Both native main-only scores
+remain 34.8 and 32.8. No nondefault grade is used. The
+underlying parents, critical construction and physical charge
+algebra remain incomplete. The generated assessment records
+the implementation review state.

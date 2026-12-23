@@ -20,6 +20,8 @@ EDGE_REVIEW_PATH = 'n1/milestones/overlap_edge_implementation_review_1_8.md'
 EDGE_REVIEW_PIN = 'n1/milestones/overlap_edge_implementation_pin_1_8.json'
 PRODUCT_REVIEW_PATH = 'n1/milestones/local_products_implementation_review_1_9.md'
 PRODUCT_REVIEW_PIN = 'n1/milestones/local_products_implementation_pin_1_9.json'
+WARD_REVIEW_PATH = 'n1/milestones/ordered_ward_implementation_review_1_10.md'
+WARD_REVIEW_PIN = 'n1/milestones/ordered_ward_implementation_pin_1_10.json'
 
 
 def object_id(kind, raw):
@@ -65,12 +67,14 @@ def verify(pin, commit, path, blob, content):
     return header
 
 
-def verify_review(record, *, edge=False, products=False):
-    if edge and products:
+def verify_review(record, *, edge=False, products=False, ward=False):
+    if sum((edge, products, ward)) > 1:
         raise ValueError('select one implementation receipt')
     path, pin = (EDGE_REVIEW_PATH, EDGE_REVIEW_PIN) if edge else (REVIEW_PATH, REVIEW_PIN)
     if products:
         path, pin = PRODUCT_REVIEW_PATH, PRODUCT_REVIEW_PIN
+    if ward:
+        path, pin = WARD_REVIEW_PATH, WARD_REVIEW_PIN
     if (record['path'] != path or not re.fullmatch(r'/root/[a-z0-9_]+', record['reviewer'])
             or not re.fullmatch(r'[0-9a-f]{40}', record['candidate'])):
         raise ValueError('invalid implementation receipt')

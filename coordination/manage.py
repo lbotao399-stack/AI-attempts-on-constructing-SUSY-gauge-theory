@@ -428,32 +428,54 @@ def validate_physical_assessment(assessment, route_ids):
     return validate_physical_changes(assessment, route_ids, old, updates)
 
 
+FROZEN_LEDGERS = {
+    "1.7.0": "f0cdf8ab520c34c9612c20eecc07db6262ac2d47",
+    "1.8.0": "edf4fd270222e0da120ab733e1a38cecb2776d84",
+    "1.9.0": "fa09dbcbf3bb8b77067d9447c0fcdf8374d5b1de",
+}
+
+
 def validate_local_products_assessment(assessment, route_ids):
-    """Verify the 1.9 decisions against the reviewed final 1.8, without importing the scorer."""
+    return validate_refined_assessment(
+        assessment, route_ids, "1.8.0", "1.9.0", "local_products", "products", "/root/map19_implementation",
+        "041d9a5377d119e7603995259094393e45c4dec1", "7b9b94e5e071c1d98488bdcff50b33c2c11051e6")
+
+
+def validate_ordered_ward_assessment(assessment, route_ids):
+    return validate_refined_assessment(
+        assessment, route_ids, "1.9.0", "1.10.0", "ordered_ward", "ward", "/root/map110_implementation",
+        "9fb9dd4c256f9434be04ac941f4e019d0c9f8340", "680f262861aad380d5eed4ce65ece0981bd57d8a")
+
+
+def validate_refined_assessment(assessment, route_ids, prior, version, name, receipt, reviewer, assessment_blob, plan_blob):
+    """Verify reviewed decisions and provenance without importing the scorer."""
     folder = ROOT / "n1/milestones"
-    previous = "history/map_1_8_0/assessment.json"
+    previous = "history/map_" + prior.replace(".", "_") + "/assessment.json"
+    suffix = version.rsplit(".", 1)[0].replace(".", "_")
     raw = (folder / previous).read_bytes()
-    plan_raw = (folder / "local_products_1_9.json").read_bytes()
-    require(git_blob_sha(raw) == "041d9a5377d119e7603995259094393e45c4dec1"
-            and git_blob_sha(plan_raw) == "7b9b94e5e071c1d98488bdcff50b33c2c11051e6",
-            "local product decisions or predecessor changed")
+    plan_raw = (folder / f"{name}_{suffix}.json").read_bytes()
+    require(git_blob_sha(raw) == assessment_blob
+            and git_blob_sha(plan_raw) == plan_blob,
+            "refinement decisions or predecessor changed")
     old = json.loads(raw, parse_float=Fraction)
     plan = json.loads(plan_raw, parse_float=Fraction)
-    require(route_ids == set(old["route_scores"]), "local product routes disagree")
+    require(assessment["map_version"] == version and old["map_version"] == prior
+            and plan["inherited_version"] == prior, "incorrect refinement chain")
+    require(route_ids == set(old["route_scores"]), "refinement routes disagree")
     rev = assessment["scoring_revision"]
     ref = plan["main"] + ":n1/milestones/"
-    scope = ref + "local_products_scope_1_9.md"
+    scope = ref + f"{name}_scope_{suffix}.md"
     reviewed = assessment["assessment_state"] == "reviewed"
-    require(reviewed or assessment["assessment_state"] == "proposed", "invalid local product review state")
+    require(reviewed or assessment["assessment_state"] == "proposed", "invalid refinement review state")
     status = "accepted" if reviewed else "pending"
     expected = dict(
-        from_map_version="1.8.0", to_map_version="1.9.0", kind="graded_local_products",
+        from_map_version=prior, to_map_version=version, kind="graded_" + name,
         date=plan["date"], timezone="UTC", human_operator="Li Botao",
         implementation_author="OpenAI Codex GPT-6 /root", parent_commit=plan["main"],
         previous_assessed_main=old["scoring_revision"]["parent_commit"],
-        previous_ledger_blob="edf4fd270222e0da120ab733e1a38cecb2776d84",
+        previous_ledger_blob=FROZEN_LEDGERS[prior],
         previous_assessment_path=previous, previous_assessment_blob=git_blob_sha(raw),
-        criteria_and_decisions_blob=git_blob_sha(plan_raw), criteria=ref + "local_products_1_9.md",
+        criteria_and_decisions_blob=git_blob_sha(plan_raw), criteria=ref + f"{name}_{suffix}.md",
         previous_route_scores_rational=old["route_scores_rational"],
         previous_main_only_route_scores_rational=old["main_only_route_scores_rational"],
         accounting_change_reason=plan["reason"], prior_graded_revision=old["scoring_revision"],
@@ -463,15 +485,15 @@ def validate_local_products_assessment(assessment, route_ids):
     if reviewed:
         record = rev.get("implementation_review")
         require(isinstance(record, dict) and set(record) == {"reviewer", "candidate", "path", "commit", "blob_sha"}
-                and record["reviewer"] == "/root/map19_implementation",
-                "missing or incorrect local product implementation reviewer")
+                and record["reviewer"] == reviewer,
+                "missing or incorrect refinement implementation reviewer")
         try:
-            runpy.run_path(str(folder / "published_pin.py"))["verify_review"](record, products=True)
+            runpy.run_path(str(folder / "published_pin.py"))["verify_review"](record, **{receipt: True})
         except (ValueError, OSError, TypeError, KeyError, AttributeError) as exc:
-            raise Invalid("local product implementation review pin failed: " + str(exc)) from exc
+            raise Invalid("refinement implementation review pin failed: " + str(exc)) from exc
         expected["implementation_review"] = record
     require(rev == expected and isinstance(rev.get("proof_decisions"), list),
-            "incorrect local product revision, review or predecessor")
+            "incorrect refinement revision, review or predecessor")
     return validate_physical_changes(assessment, route_ids, old, [(plan, scope)])
 
 
@@ -479,6 +501,26 @@ def validate_physical_changes(assessment, route_ids, old, updates):
     """Recompute each default-grade increment, all leaf counts and each route's exact budget."""
     rev = assessment["scoring_revision"]
     plan = updates[0][0]
+    # Read the pinned predecessor to recover actual weights, native vacancies
+    # and evidence. Aggregate 1.9 statuses cannot stand in for nested leaves.
+    previous = old["map_version"]
+    base = ROOT / "n1/milestones/history" / ("map_" + previous.replace(".", "_"))
+    raw = (base / "ledger.json").read_bytes()
+    require(git_blob_sha(raw) == FROZEN_LEDGERS[previous], "physical predecessor ledger changed")
+    ledger = json.loads(raw, parse_float=Fraction)
+    sources = {item["id"]: item for item in ledger["evidence"]}
+    frontier = {}
+
+    def collect(node, budget):
+        if "credit_parts" not in node:
+            frontier[node["id"]] = node, budget
+            return
+        for part in node["credit_parts"]:
+            collect(part, Fraction(part["credit_units"], node["credit_divisor"]))
+
+    for parent in ledger["milestones"]:
+        collect(parent, Fraction(parent["weight"]))
+    allowed = {mid + ".1": Fraction(rule["first_units"], 5) for mid, rule in plan["criteria"].items()}
     approved = {}
     for batch, review in updates:
         for row in batch["decisions"]:
@@ -498,7 +540,7 @@ def validate_physical_changes(assessment, route_ids, old, updates):
         require(pair not in seen and approved.get(pair) == (
                     item["proof_commit"], item["reviewer"], item["scope_review"])
                 and item["prior_grade"] == Fraction(1, 2)
-                and item["grade"] == 1 and item["weight"] == Fraction(plan["criteria"][item["atom"][:3]]["first_units"], 5),
+                and item["grade"] == 1 and item["weight"] == allowed.get(item["atom"]),
                 "duplicate or unreviewed physical proof or incorrect grade")
         seen.add(pair)
     require(seen == set(approved), "missing physical acceptance")
@@ -517,11 +559,18 @@ def validate_physical_changes(assessment, route_ids, old, updates):
         grades = {first: {}, second: {}}
         parent_statuses, credits = {}, {}
         weight = Fraction(spec["first_units"], 5)
-        budget = 1 if mid == "E10" else 2
+        require(mid in frontier, "only old atomic leaves may be subdivided")
+        node, budget = frontier[mid]
+        require(0 < weight < budget, "invalid first-leaf budget")
+        gains = {}
         for route in route_ids:
-            vacancy = ((mid == "D02" and route == "native_corners")
-                       or (mid in {"D03", "E13"} and route in {"native_original", "native_corners"}))
-            prior = "open" if vacancy else "partial"
+            state = node["routes"][route]
+            prior = state["status"]
+            require(prior in ("open", "partial") and "grade" not in state
+                    and all(sources[ref["source"]]["availability"] == "assessed_main"
+                            for ref in state["closure_evidence"]),
+                    "expected default-grade main-available prior records")
+            vacancy = prior == "open"
             present = (route, first) in approved
             require(not (present and vacancy), "unexpected open-to-complete transition")
             parent_statuses[route] = statuses[second][route] = prior
@@ -531,18 +580,40 @@ def validate_physical_changes(assessment, route_ids, old, updates):
             expected["grade_counts"][route][grades[first][route]] += 1
             expected["atomic_status_counts"][route][statuses[first][route]] += 1
             increase = weight / 2 if present else Fraction(0)
-            credits[route] = (0 if vacancy else Fraction(budget, 2)) + increase
+            gains[route] = increase
+            credits[route] = (0 if vacancy else budget / 2) + increase
             increments[route] += increase
             group["scores"][route] += increase
             if present:
                 expected["route_credit_breakdown"][route]["completed_weight"] += weight
                 expected["route_credit_breakdown"][route]["graded_incomplete_credit"] -= increase
-        expected["refined_milestones"][mid] = {
-            "unchanged_parent_weight": budget, "credit_divisor": 5, "parent_route_statuses": parent_statuses,
+        split = {
+            "credit_divisor": 5, "parent_route_statuses": parent_statuses,
             "route_credit": credits, "route_credit_rational": {r: rational(v) for r, v in credits.items()},
-            "part_route_statuses": statuses, "atomic_part_route_statuses": statuses,
-            "nested_refinements": {}, "atomic_part_route_grades": grades}
-        # Each of these parents had a main-available best grade of one half.
+            "part_route_statuses": statuses}
+        if "." not in mid:
+            expected["refined_milestones"][mid] = dict(
+                split, unchanged_parent_weight=budget, atomic_part_route_statuses=copy.deepcopy(statuses),
+                nested_refinements={}, atomic_part_route_grades=grades)
+        else:
+            # Keep the original parent records, replacing only the old leaf
+            # in the atomic views. Add the increase to each ancestor once.
+            ancestors = mid.split(".")[:-1]
+            top = expected["refined_milestones"][ancestors[0]]
+            require(top["atomic_part_route_statuses"].pop(mid) == parent_statuses
+                    and top["atomic_part_route_grades"].pop(mid) == grades[second],
+                    "inherited part does not agree with its former assessment")
+            top["atomic_part_route_statuses"].update(statuses)
+            top["atomic_part_route_grades"].update(grades)
+            for depth in range(1, len(ancestors) + 1):
+                key = ".".join(ancestors[:depth])
+                record = top if depth == 1 else top["nested_refinements"][key]
+                for route, gain in gains.items():
+                    record["route_credit"][route] += gain
+                    record["route_credit_rational"][route] = rational(record["route_credit"][route])
+            top["nested_refinements"][mid] = dict(split, unchanged_parent_weight_rational=rational(budget))
+        require("partial" in parent_statuses.values(), "unexpected best prior grade")
+        # The previous best grade was one half and present on main.
         if any((route, first) in approved for route in route_ids):
             for key in ("cross_route_coverage", "main_only_cross_route_coverage"):
                 expected[key] += weight / 2
@@ -674,8 +745,10 @@ def validate(project, assessment, task_document, assessment_bytes, published=Fal
                 "assessment: atomic gate count disagrees with category metadata")
         require(category_budget == assessment["total_points"] and category_scores == assessment["route_scores"],
                 "assessment: copied category totals disagree with assessment totals")
-        if assessment["map_version"] in {"1.8.0", "1.9.0"}:
-            products = assessment["map_version"] == "1.9.0"
+        canonical_pins = {"1.8.0": "physical_assessment_pin_1_8.json",
+                          "1.9.0": "local_products_assessment_pin_1_9.json",
+                          "1.10.0": "ordered_ward_assessment_pin_1_10.json"}
+        if assessment["map_version"] in canonical_pins:
             require(source["assessment_path"] == "n1/milestones/assessment.json"
                     and assessment_bytes == (ROOT / "n1/milestones/assessment.json").read_bytes(),
                     "snapshot differs from canonical physical assessment")
@@ -687,15 +760,16 @@ def validate(project, assessment, task_document, assessment_bytes, published=Fal
                         and assessment.get("assessment_state") == "reviewed",
                         "published physical assessment needs final pins and accepted review")
                 try:
-                    file = ("local_products_assessment_pin_1_9.json" if products
-                            else "physical_assessment_pin_1_8.json")
+                    file = canonical_pins[assessment["map_version"]]
                     proof = json.loads((ROOT / "coordination" / file).read_bytes())
                     runpy.run_path(str(ROOT / "n1/milestones/published_pin.py"))["verify"](
                         proof, source["commit"], source["assessment_path"], source["assessment_blob"], assessment_bytes)
                 except (ValueError, OSError, TypeError, KeyError, AttributeError) as exc:
                     raise Invalid("canonical assessment pin failed: " + str(exc)) from exc
             # Run the old history checks on the exact assessed predecessor.
-            if products:
+            if assessment["map_version"] == "1.10.0":
+                assessment = validate_ordered_ward_assessment(assessment, route_ids)
+            if assessment["map_version"] == "1.9.0":
                 assessment = validate_local_products_assessment(assessment, route_ids)
             assessment = validate_physical_assessment(assessment, route_ids)
         revision = assessment["scoring_revision"]
@@ -944,10 +1018,9 @@ def render(project, assessment, task_document):
         reason_label = "Scoring revision: " if graded else "Historical map-refinement record: "
         reason = revision["accounting_change_reason"]
         products = assessment["map_version"] == "1.9.0"
-        physical = products or assessment["map_version"] == "1.8.0"
-        if products:
-            revision = revision["prior_graded_revision"]
-        if physical:
+        ward = assessment["map_version"] == "1.10.0"
+        physical = ward or products or assessment["map_version"] == "1.8.0"
+        while physical and "prior_graded_revision" in revision:
             revision = revision["prior_graded_revision"]
         if graded:
             graded_revision = revision
@@ -959,7 +1032,10 @@ def render(project, assessment, task_document):
         if physical:
             audit = assessment["physical_supplier_audit"]
             decisions = assessment["scoring_revision"]["proof_decisions"]
-            if products:
+            if ward:
+                title = "**Covariant differences, repeated breakings and ordered Ward identities**"
+                criteria, scope = "ordered_ward_1_10.md", "ordered_ward_scope_1_10.md"
+            elif products:
                 title = "**Local gluino products, transformation contacts and multiple currents**"
                 criteria, scope = "local_products_1_9.md", "local_products_scope_1_9.md"
             else:
@@ -971,7 +1047,8 @@ def render(project, assessment, task_document):
                       + (" · " + file_link(project, "n1/research/overlap_adjoint_20261205/overlap_edge_scope_dec23.md",
                                            pin, "Overlap force and defect decisions")
                          if "overlap_edge_update" in assessment["scoring_revision"] else "")
-                      + ". The three original parent criteria remain incomplete.", "",
+                      + (". D03, E08 and E14–E16 remain incomplete." if ward
+                         else ". The three original parent criteria remain incomplete."), "",
                       "| Route | Prior evidence | Allocation change | Proof change | New completions |",
                       "|---|---:|---:|---:|---|"]
             for route in project["routes"]:
@@ -981,7 +1058,10 @@ def render(project, assessment, task_document):
                            "new_mathematical_score_increment_rational")]
                 atoms = [x["atom"] for x in decisions if x["route"] == name]
                 lines.append("| " + " | ".join([route["title"], *values, ", ".join(atoms) or "None"]) + " |")
-            if products:
+            if ward:
+                lines += ["", file_link(project, "n1/milestones/history/map_1_9_0/assessment.json", pin,
+                                        "The exact prior assessment includes the map 1.9.0 proof decisions.")]
+            elif products:
                 lines += ["", file_link(project, "n1/milestones/history/map_1_8_0/assessment.json", pin,
                                         "The exact prior assessment includes the map 1.8.0 proof decisions.")]
             lines += ["", "The following graded migration and prior completion history are frozen at map 1.7.0.", ""]

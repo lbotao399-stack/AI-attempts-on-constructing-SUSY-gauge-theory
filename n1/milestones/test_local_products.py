@@ -7,11 +7,13 @@ import importlib.util
 import json
 from pathlib import Path
 import unittest
+import tempfile
 from unittest.mock import patch
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 PRIOR = HERE / "history/map_1_8_0"
+FINAL_1_9_0 = HERE / "history/map_1_9_0"
 ACTIVE = ("wilson_majorana", "adjoint_overlap")
 NATIVE = ("native_original", "native_corners")
 PARENTS = {"D03", "E12", "E13"}
@@ -56,14 +58,14 @@ class LocalProducts(unittest.TestCase):
         cls.old = read(PRIOR / "ledger.json")
         cls.before = read(PRIOR / "assessment.json")
         cls.neutral = manager.local_products_ledger(False)
-        cls.ledger = read(HERE / "ledger.json")
-        cls.raw = (HERE / "assessment.json").read_bytes()
+        cls.ledger = read(FINAL_1_9_0 / "ledger.json")
+        cls.raw = (FINAL_1_9_0 / "assessment.json").read_bytes()
         cls.after = json.loads(cls.raw, parse_float=Fraction)
         cls.plan = read(HERE / "local_products_1_9.json")
         cls.routes = set(ACTIVE + NATIVE)
 
     def test_exact_history_and_rendered_products(self):
-        for folder, ledger in ((PRIOR, self.old), (HERE, self.ledger)):
+        for folder, ledger in ((PRIOR, self.old), (FINAL_1_9_0, self.ledger)):
             self.assertEqual(manager.validate(ledger), [])
             for name, text in manager.products(ledger).items():
                 self.assertEqual(text.encode(), (folder / name).read_bytes(), name)
@@ -344,7 +346,7 @@ class LocalProducts(unittest.TestCase):
     def test_canonical_membership_in_git(self):
         if manager.PRODUCT_CODE_REVIEW:
             pin = read(ROOT / "coordination/local_products_assessment_pin_1_9.json")
-            source = read(ROOT / "coordination/project.json")["milestone_source"]
+            source = read(FINAL_1_9_0 / "project.json")["milestone_source"]
             content = self.raw
         else:
             pin = read(ROOT / "coordination/physical_assessment_pin_1_8.json")
@@ -365,7 +367,22 @@ class LocalProducts(unittest.TestCase):
                 pins.verify(broken, commit, path, blob, content)
 
     def test_coordination_integration(self):
-        project, snapshot, tasks, raw = coord.read_inputs(ROOT)
+        # Exercise publication at the frozen 1.9 step. All other inputs and
+        # membership proofs are still the actual repository files.
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        root = Path(tmp.name)
+        (root / "coordination").symlink_to(ROOT / "coordination", target_is_directory=True)
+        folder = root / "n1/milestones"
+        folder.mkdir(parents=True)
+        for item in HERE.iterdir():
+            original = (FINAL_1_9_0 / item.name) if item.name == "assessment.json" else item
+            (folder / item.name).symlink_to(original, target_is_directory=original.is_dir())
+        historical = patch.object(coord, "ROOT", root)
+        historical.start()
+        self.addCleanup(historical.stop)
+        project, tasks = read(FINAL_1_9_0 / "project.json"), read(ROOT / "coordination/tasks.json")
+        snapshot, raw = self.after, self.raw
         source = project["milestone_source"]
         if manager.PRODUCT_CODE_REVIEW is None:
             self.assertEqual(snapshot, self.before)
