@@ -4,13 +4,14 @@
 Wilson–Majorana C14 and C18 at B08.5, D02, D04 and D10.
 Li Botao, operator. OpenAI Codex GPT-6 /root, 23 December 2026 UTC.
 Use [the source series and shrinking cubes](wilson_slice_rows_dec23.md)
-through **37c291a017506a9df0a144a6f86d12b9f0a98bc2**.
+through **7687fce877efcb0eaa24ac7fddc5221d73b74c72**.
 There are two different conclusions, for the original time sums and
 for rows kept away from the observed slices.
 
 ## 1. Unrestricted time sums
 
-Let $n$ divide $N$, let $n\ge d$, and assume
+Let $n\ge\max(2,d)$ divide $N$ with $N/n$ a ternary power as in
+[grid §2](wilson_thermal_grid_dec20.md), and assume
 $$
                  n^4\log(2+\beta)=o(\log N).                       \tag{1}
 $$
@@ -86,9 +87,16 @@ $$
              (4\delta_{N/n}^{J_*/N})^{s'},
                   \qquad \delta_{N/n}\le N^{-1/2}.
 $$
-For the other bound use history (3) at each such time having
+For the other bound use the proof of history (3) at each such time having
 an edge with doubled spin $k_e\ge\beta$, with no translation
-average. At other times use the trivial coherent bound.
+average. In that step the bound holds for all $3n^3$ edges:
+every selected bond belongs to just one of them, and the charge
+for a face is assigned to one maximizing bond. The number of
+incident faces per bond stays fixed. The logarithmic costs in
+history §2, including both dimension factors, thus add with the
+same constants for a varying number of edges. The subsequent
+summation over labels here replaces the fixed-list summation
+in history (1). At other times use the trivial coherent bound.
 Hölder over all slices gives the extra factor
 $$
           \exp\left[-c(N/n)
