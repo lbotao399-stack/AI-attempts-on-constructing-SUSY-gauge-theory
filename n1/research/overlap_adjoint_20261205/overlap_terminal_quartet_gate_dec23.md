@@ -3,7 +3,8 @@
 [Issue #305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
 overlap-adjoint-20261205, adjoint overlap C14 and C18. Human operator
 Li Botao. OpenAI Codex GPT-6 `/root`, 23 December 2026 UTC. Input main
-**a0cce68cd0a721f3fb97da7d453c7a950682ce74**.
+**5c4114e2a451fb9574f7d5c19d67f328cf0a30c0**.  The overlap input used
+below is merged #754 at **a0cce68cd0a721f3fb97da7d453c7a950682ce74**.
 
 ## 1. Fieldwise quartet gate
 
