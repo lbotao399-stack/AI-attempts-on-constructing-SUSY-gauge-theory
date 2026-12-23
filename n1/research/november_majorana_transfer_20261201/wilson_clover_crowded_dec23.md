@@ -131,19 +131,40 @@ multiplication, with $\sqrt{H_i}\le C\sqrt\beta$.
 Extra scalar endpoint matrices and their hits cost
 $C^{p+q}$ after the scales above have been extracted.
 
-On each angular list use [weighted rows (4)](wilson_spread_rows_dec19.md),
-blob **bb7eb2ec7c4a600778b28f5df782417705d75361**,
-with the following crude bound before restoring the
-$L_e$. After dividing the incident derivative by $L_e$,
-its norm divided by $\sqrt\beta$ is at most $C_A\sqrt\beta$.
-The anticommutator estimate there gives the same bound
-for an entire independent row because its profile has
-unit counting norm or less. A bracket operator $D/\beta$
-divided by $L_e$ costs $C_A$. Restoring the factors by
-the polynomial maximum principle costs at most $L^{36}$
-per half. The degree twelve for the one-type canonical
-list and at most twenty-four exposed brackets per bond
-come from the **current** labels alone. The $q$ scalar
+Here is a direct angular bound using only $\|f\|_2\le1$.
+We use the polynomial argument of [weighted rows §2](wilson_spread_rows_dec19.md),
+blob **bb7eb2ec7c4a600778b28f5df782417705d75361**.
+Neither its hypothesis $\|f\|_\infty\le1/N$ nor any moment
+of its $Q_i$ is used. Work on a joint electric tuple.
+In a whole half-list multiply every angular factor on
+bond $e$ by $z_e/L_e$ for complex $|z_e|\le1$.
+Each scaled generator now has norm at most
+$j_e/(2\sqrt\beta L_e)\le A\sqrt\beta/2$. Write $X_x$
+for the resulting fixed finite sum of such generators
+times matching canonical annihilators or creators at $x$.
+At distinct centers $\{X_x,X_y^\dagger\}=0$ since the
+canonical rows anticommute and even the two end actions
+of a shared bond commute. Thus for $X=\sum_{x\ {\rm sites}}
+f(x)X_x$,
+$$
+ \|X\|^2\le \|\{X,X^\dagger\}\|
+       \le 2\sum_{x\ {\rm sites}}|f(x)|^2\|X_x\|^2\le C_A\beta .
+$$
+An exposed bracket $D/\beta$ with this division costs
+$C_A$ including its output components. Take the product
+of these bounds. For each $e$ the operator polynomial
+has degree at most $12+24=36$ in $z_e$. Indeed the
+canonical list has just one type, with six modes at
+each end, and the exposed brackets each use a fixed
+original label at one end, at most twelve there. These
+counts involve the **current** labels alone. Pair with
+two unit vectors and use the disk maximum principle
+on the reversed polynomial in each variable successively.
+Substitution $z_e=L_e$ therefore costs at most $L^{36}$
+per half. The operator divided by this positive weight
+and the product of the displayed constants is a contraction
+on the direct sum, since the angular list preserves every
+electric tuple. The $q$ scalar
 marks supplied no derivatives. Use (1) with $s=36$ on
 the full resulting sector. All exposed adjoints and
 temporal pairs, including the additional scalar factors,
