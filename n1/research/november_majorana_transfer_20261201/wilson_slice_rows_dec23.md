@@ -30,8 +30,10 @@ cube and at every time.
   chosen order, as in the spatial part of a descending tree.
 * After the very first nonempty run any continuation in the cube
   avoiding the bonds of that run is allowed. The continuation may
-  be chosen using the other spatial links on that slice. The run
-  itself and the partition into groups below are deterministic.
+  be chosen using the other spatial links on that slice. Use a
+  measurable gauge-invariant choice of the remaining path for
+  gauge-invariant fields. The run itself and the partition into
+  groups below are deterministic.
 
 Use the same $R_v$ for equations and ordinary fields and for all tags
 at that site. The root frame must be independent of the bonds of
@@ -116,7 +118,8 @@ its sites by the first nonempty run, using its first axis and
 length, with the following modification for the three-run path.
 For three runs, discard the strip where the first offset is
 below $L=\lceil\beta^3\rceil$, and use the initial $L$ bonds
-as the common run for the rest. For a descending path retain
+as the common run in **one group** for that cube, irrespective of
+the full first length. For a descending path retain
 every group whose first nonzero place is at least $L$. There
 are at most six groups per place. Use its initial $L$ bonds
 as well. The entire omitted set per cube has at most
