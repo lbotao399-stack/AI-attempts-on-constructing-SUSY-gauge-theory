@@ -44,7 +44,10 @@ All preceding identifiers, acceptance statements, dependencies,
 proofs, category totals and route assignments remain. The
 remainder retains the full parent and agreement with the
 intermediate proof on their common domain or its compatible
-replacement. A direct proof of the complete parent suffices
+replacement. In the ledger each remaining leaf must include
+the exact full prior acceptance before its additional boundary
+below. Retain the dependencies at the original identifier.
+A direct proof of the complete parent suffices
 for both children. No group earns a separate grade. Inherit
 each old status, grade and evidence availability on both
 children before applying any new proof. Require an unchanged
@@ -162,6 +165,9 @@ in the same continuum theory.
    profile term and test whether two lifts of the same vector
    can differ. Give a nonzero witness if they do. The even
    identity alone earns no credit for this comparison.
+   E14.1 supplies the displacement coefficient, divergence
+   term and change of prescription as inputs only. E15.1
+   awards no credit for any of those three results.
 
 E15.2 retains full quantum consistency of the renormalized
 sources, including the allowed local counterterms or direct
@@ -187,6 +193,10 @@ source sector on the physical trajectory.
    give a nonzero joint test with at least two odd responses.
    Separate proofs of the odd and even identities without
    this mixed estimate cannot discharge this clause.
+   D03.2.1, E08.1, E14.1 and E15.1 are inputs only.
+   Credit here is confined to the additional joint ordered
+   estimate and its compatibility conditions. No separate
+   award is made for any of the input calculations.
 
 E16.2 retains the complete renormalized source functional or
 equivalent hierarchy with all four real supersymmetries,
