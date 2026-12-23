@@ -1,6 +1,6 @@
 """Exact finite tests for repeated adjoint-overlap Ward insertions.
 
-The shared test functions at Wilson commit 42c7f05b0a915d8d245981fad17d44a716606833
+The shared test functions at Wilson commit bcab9f846facaf12ea3e7710ca2e48fc4c0719f9
 are finite algebra and stencil calculations only. No probability or uniform
 mass, volume or cutoff estimate follows from these checks.
 """
