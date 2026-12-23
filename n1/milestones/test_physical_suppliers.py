@@ -97,7 +97,8 @@ class PhysicalSuppliers(unittest.TestCase):
 
     def test_independent_weighted_count_and_scoped_changes(self):
         accepted = {(WILSON, "D02.1"): Fraction(2, 5), (OVERLAP, "D02.1"): Fraction(2, 5),
-                    (WILSON, "E07.1"): Fraction(1, 5), (WILSON, "E10.1"): Fraction(1, 5)}
+                    (WILSON, "E07.1"): Fraction(1, 5), (WILSON, "E10.1"): Fraction(1, 5),
+                    (OVERLAP, "E07.1"): Fraction(1, 5), (OVERLAP, "E10.1"): Fraction(1, 5)}
         recorded = {}
         for route in self.routes:
             credit = completed = available = Fraction(0)
@@ -122,8 +123,8 @@ class PhysicalSuppliers(unittest.TestCase):
                              sum(w / 2 for (r, _), w in accepted.items() if r == route))
         self.assertEqual(recorded, accepted)
         self.assertEqual(self.after["route_scores"][WILSON], Fraction(141, 2))
-        self.assertEqual(self.after["route_scores"][OVERLAP], Fraction(353, 5))
-        self.assertEqual(self.after["headline_score"], Fraction(353, 5))
+        self.assertEqual(self.after["route_scores"][OVERLAP], Fraction(354, 5))
+        self.assertEqual(self.after["headline_score"], Fraction(354, 5))
         self.assertEqual(self.after["cross_route_coverage"], Fraction(354, 5))
 
     def test_scope_and_review_pins(self):
@@ -133,7 +134,7 @@ class PhysicalSuppliers(unittest.TestCase):
             for clause in spec["acceptance"] + spec["remaining_clauses"] + [spec["remaining_scope"]]:
                 self.assertIn(clause, text)
         sources = by_id(self.ledger["evidence"])
-        for packet in plan["packets"].values():
+        for packet in [*plan["packets"].values(), *manager.edge_plan()["packets"].values()]:
             for item in packet["sources"].values():
                 path = item["path"]
                 source = sources[packet["commit"] + ":" + path]
@@ -142,7 +143,68 @@ class PhysicalSuppliers(unittest.TestCase):
                 self.assertEqual(source["blob_sha"], item["blob_sha"])
         review = self.ledger["scoring_revision"]["scope_review"]
         self.assertEqual(sources[review]["kind"], "scope_review")
-        self.assertEqual(sources[review]["commit"], self.ledger["assessed_main"])
+        self.assertEqual(sources[review]["commit"], plan["main"])
+        extra = self.ledger["scoring_revision"]["overlap_edge_update"]
+        self.assertEqual(sources[extra["scope_review"]]["commit"], self.ledger["assessed_main"])
+        self.assertEqual(sources[extra["scope_review"]]["kind"], "scope_review")
+
+    def test_exact_predecessor_and_two_new_decisions(self):
+        prior = manager.initial_physical_ledger()
+        previous = manager.assess(prior)
+        for record, pin in ((prior, "fd12a3c91c1574673a86d51a9e9b96839f2896dc"),
+                            (previous, "c99de3cc6cbbd89275cbd505785a2b375636b4dd")):
+            self.assertEqual(manager.git_blob((manager.exact_json(record) + "\n").encode()), pin)
+        self.assertEqual(previous["route_scores"][OVERLAP], Fraction(353, 5))
+        self.assertEqual(previous["headline_score"], Fraction(353, 5))
+        self.assertEqual(coord.validate_physical_assessment(previous, self.routes), self.before)
+        old_decisions = prior["scoring_revision"]["proof_decisions"]
+        new_decisions = self.ledger["scoring_revision"]["proof_decisions"]
+        self.assertEqual(new_decisions[:-2], old_decisions)
+        self.assertEqual([(d["route"], d["atom"]) for d in new_decisions[-2:]],
+                         [(OVERLAP, "E07.1"), (OVERLAP, "E10.1")])
+        for first, second in zip(prior["milestones"], self.ledger["milestones"]):
+            if first["id"] not in {"E07", "E10"}:
+                self.assertEqual(first, second)
+                continue
+            for i in range(2):
+                left, right = first["credit_parts"][i], second["credit_parts"][i]
+                for route in self.routes - {OVERLAP}:
+                    self.assertEqual(left["routes"][route], right["routes"][route])
+                if i:
+                    self.assertEqual(left["routes"][OVERLAP]["status"], "partial")
+                    self.assertEqual(right["routes"][OVERLAP],
+                                     dict(left["routes"][OVERLAP], next_action=right["routes"][OVERLAP]["next_action"]))
+        for key in ("route_scores", "main_only_route_scores"):
+            self.assertEqual(self.after[key], dict(previous[key], adjoint_overlap=previous[key][OVERLAP]+Fraction(1, 5)))
+        for key in ("cross_route_coverage", "main_only_cross_route_coverage"):
+            self.assertEqual(previous[key], self.after[key])
+
+    def test_reject_mixed_review_vintages(self):
+        for name in ("proof", "review", "previous", "implementation", "initial", "date", "reorder", "repeat"):
+            data = copy.deepcopy(self.after)
+            rev = data["scoring_revision"]
+            update = rev["overlap_edge_update"]
+            last = rev["proof_decisions"][-1]
+            if name == "proof":
+                last["proof_commit"] = update["previous_main"]
+            elif name == "review":
+                last["scope_review"] = rev["scope_review"]
+            elif name == "previous":
+                update["previous_assessment_blob"] = rev["previous_assessment_blob"]
+            elif name == "implementation":
+                rev.update(review_status="accepted", distinct_code_review="accepted",
+                           implementation_review=update["previous_implementation_review"])
+                data["assessment_state"] = "reviewed"
+            elif name == "initial":
+                update["previous_implementation_review"]["commit"] = "f" * 40
+            elif name == "date":
+                rev["date"] = "2026-11-30"
+            elif name == "reorder":
+                rev["proof_decisions"].reverse()
+            else:
+                rev["proof_decisions"][-1] = rev["proof_decisions"][-2]
+            with self.subTest(name=name), self.assertRaises(coord.Invalid):
+                coord.validate_physical_assessment(data, self.routes)
 
     def test_reject_unreviewed_ledger_changes(self):
         for mutation in ("endpoint", "dependency", "grade", "invalid_domain", "weight", "promotion", "duplicate",
@@ -197,7 +259,7 @@ class PhysicalSuppliers(unittest.TestCase):
                 elif mutation == "main":
                     data["main_only_route_scores"][WILSON] -= Fraction(1, 10)
                 elif mutation == "coverage":
-                    data["cross_route_coverage"] = data["headline_score"]
+                    data["cross_route_coverage"] -= Fraction(1, 10)
                 elif mutation == "historical":
                     data["graded_status_reassessments"].pop()
                 else:
@@ -209,10 +271,10 @@ class PhysicalSuppliers(unittest.TestCase):
         pins = module("physical_pins", HERE / "published_pin.py")
         if manager.PHYSICAL_CODE_REVIEW:
             record = manager.PHYSICAL_CODE_REVIEW
-            pin = read(ROOT / pins.REVIEW_PIN)
+            pin = read(ROOT / pins.EDGE_REVIEW_PIN)
             content = (ROOT / record["path"]).read_bytes()
             commit, path, blob = record["commit"], record["path"], record["blob_sha"]
-            pins.verify_review(record)
+            pins.verify_review(record, edge=True)
         else:
             # Use a real, already-published decision while code review is pending.
             import subprocess
@@ -253,7 +315,10 @@ class PhysicalSuppliers(unittest.TestCase):
 
     def test_coordination_integration(self):
         project, assessment, tasks, raw = coord.read_inputs(ROOT)
-        if assessment["map_version"] == "1.8.0":
+        if manager.PHYSICAL_CODE_REVIEW is None:
+            self.assertEqual(manager.git_blob(raw), manager.edge_plan()["previous_assessment_blob"])
+        else:
+            self.assertIn("overlap_edge_update", assessment["scoring_revision"])
             self.assertEqual(raw, self.raw)
             coord.validate(project, assessment, tasks, raw, published=True)
             self.assertIn("New completions", coord.render(project, assessment, tasks))
@@ -261,7 +326,7 @@ class PhysicalSuppliers(unittest.TestCase):
         source = project["milestone_source"]
         source.update(pending_pins=["commit", "pull_request"], commit=coord.PLACEHOLDER_COMMIT,
                       pull_request=0, assessment_blob=manager.git_blob(self.raw),
-                      assessed_main=self.ledger["assessed_main"])
+                      assessed_main=self.ledger["assessed_main"], proof_commit=self.ledger["assessed_main"])
         coord.validate(project, self.after, tasks, self.raw)
         with self.assertRaises(coord.Invalid):
             coord.validate(project, self.after, tasks, self.raw, published=True)

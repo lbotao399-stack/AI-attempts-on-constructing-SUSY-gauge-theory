@@ -1,0 +1,171 @@
+{
+  "main": "13fcf7ce8a27c521064886982a4348990b64616f",
+  "tree": "b4cf406e4dbdc38e2f1b4aec08bb5be0ea84ac6f",
+  "date": "2026-12-23",
+  "previous_ledger_blob": "fd12a3c91c1574673a86d51a9e9b96839f2896dc",
+  "previous_assessment_blob": "c99de3cc6cbbd89275cbd505785a2b375636b4dd",
+  "packets": {
+    "overlap_edge": {
+      "commit": "13fcf7ce8a27c521064886982a4348990b64616f",
+      "pull_request": 764,
+      "sources": {
+        "check_overlap_edge_dec23": {
+          "path": "n1/research/overlap_adjoint_20261205/check_overlap_edge_dec23.py",
+          "blob_sha": "affd10ce1012429f598e6de01f30f8a7c2fe3227",
+          "kind": "verification_script"
+        },
+        "check_overlap_energy_replacement_dec23": {
+          "path": "n1/research/overlap_adjoint_20261205/check_overlap_energy_replacement_dec23.py",
+          "blob_sha": "a17fc49b5a962bd11fbe71086bc6bd66d9d73615",
+          "kind": "verification_script"
+        },
+        "overlap_box_gauges_dec23": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_box_gauges_dec23.md",
+          "blob_sha": "f7ca5a1cf55e0e879f3da7c3434e1cd21fd2909b",
+          "kind": "proof_note"
+        },
+        "overlap_collar_energy_target_dec23": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_collar_energy_target_dec23.md",
+          "blob_sha": "7a41a686861906c1055a6ae096e624d3b934c339",
+          "kind": "proof_note"
+        },
+        "overlap_cover_gauges_dec23": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_cover_gauges_dec23.md",
+          "blob_sha": "535c28453ab7e269cd8e85594fe018bfc5ef8521",
+          "kind": "proof_note"
+        },
+        "overlap_edge_clovers_dec23": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_edge_clovers_dec23.md",
+          "blob_sha": "4ad99cdf9a9acfa936ddf223a5d45a1918927f6f",
+          "kind": "proof_note"
+        },
+        "overlap_edge_defect_dec23": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_edge_defect_dec23.md",
+          "blob_sha": "11d494f5555ceccea03efe336038ec75f617bdc3",
+          "kind": "proof_note"
+        },
+        "overlap_edge_forces_dec23": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_edge_forces_dec23.md",
+          "blob_sha": "02da9e29a24ba74ff669be61e41ef1a8509eed53",
+          "kind": "proof_note"
+        },
+        "overlap_edge_hessian_dec23": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_edge_hessian_dec23.md",
+          "blob_sha": "027db29da4f502c6a7f5db194bca4d856f0c6fb1",
+          "kind": "proof_note"
+        },
+        "overlap_edge_placements_dec23": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_edge_placements_dec23.md",
+          "blob_sha": "7decb43df3c25b316e6c2928ff9bf20ee8a4452e",
+          "kind": "proof_note"
+        },
+        "overlap_edge_pole_dec23": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_edge_pole_dec23.md",
+          "blob_sha": "283cc38ccdbc807e1ca196eb154ef46a805ff2e2",
+          "kind": "proof_note"
+        },
+        "overlap_edge_reviews_dec23": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_edge_reviews_dec23.md",
+          "blob_sha": "7dc7d3ab052264caa66d766c0449f1508a4f29f9",
+          "kind": "scope_review"
+        },
+        "overlap_edge_scope_dec23": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_edge_scope_dec23.md",
+          "blob_sha": "1d00cc4b1502de1603ee74510553fad6ebd93772",
+          "kind": "scope_review"
+        },
+        "overlap_edge_segments_dec23": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_edge_segments_dec23.md",
+          "blob_sha": "97a5ab0a428f984804c0842189a3842f7e1ee469",
+          "kind": "proof_note"
+        },
+        "overlap_edge_target_dec23": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_edge_target_dec23.md",
+          "blob_sha": "73cfa5305660856a9575bb1f6826729fc9cf01fb",
+          "kind": "proof_note"
+        },
+        "overlap_edge_ward_dec23": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_edge_ward_dec23.md",
+          "blob_sha": "f431311086288d15ddbfd921a821abe64ba16dd9",
+          "kind": "proof_note"
+        },
+        "overlap_energy_replacement_dec23": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_energy_replacement_dec23.md",
+          "blob_sha": "98ad9a0f08de3e0c256da9f6afe217a38c514740",
+          "kind": "proof_note"
+        },
+        "overlap_exponential_collar_dec23": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_exponential_collar_dec23.md",
+          "blob_sha": "b2992d3ce5f874933a5f6688bbd3dae6b4e2951b",
+          "kind": "proof_note"
+        },
+        "overlap_shell_filling_dec23": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_shell_filling_dec23.md",
+          "blob_sha": "0eb652f38b2ad5486b687d820987e2488de2e4d3",
+          "kind": "proof_note"
+        }
+      }
+    }
+  },
+  "decisions": [
+    {
+      "route": "adjoint_overlap",
+      "atom": "E07.1",
+      "packet": "overlap_edge",
+      "references": [
+        "overlap_box_gauges_dec23",
+        "overlap_collar_energy_target_dec23",
+        "overlap_cover_gauges_dec23",
+        "overlap_energy_replacement_dec23",
+        "overlap_exponential_collar_dec23",
+        "overlap_shell_filling_dec23",
+        "overlap_edge_target_dec23",
+        "overlap_edge_segments_dec23",
+        "overlap_edge_clovers_dec23",
+        "overlap_edge_placements_dec23",
+        "overlap_edge_defect_dec23",
+        "overlap_edge_pole_dec23",
+        "overlap_edge_ward_dec23",
+        "overlap_edge_reviews_dec23"
+      ],
+      "scope_section": "1",
+      "reviewer": "/root/overlap_first_scope_dec23",
+      "finding": "Each fixed elementary degree has a vanishing first breaking with its full cubic and one-surplus minors. The six-plane same-site pole has scalar greater than (1-m)/18 + m/14. The local subtraction remains explicit in the first Ward identity and leaves separated readings unchanged.",
+      "hypotheses": [
+        "Original single-Majorana thermal overlap integral with Z_m, logarithmic coupling, beta^(-1/4) <= m <= 1 and m/a diverging. Fixed physical supports, the declared six-run probes, straight terminal edges and the stated joint test ball.",
+        "Use the positive fermion exponent, full gauge and overlap forces, original equation subtraction, central difference, local contact prescription, kernel, paths and terminal variations. The finite test derivative remains after the pole is removed."
+      ],
+      "excluded": "No massless-vacuum limit, critical matching, unrestricted defect or current normalization.",
+      "next": "Prove the unrestricted renormalized defect bound on the critical trajectory, including mixing and the full low-energy contribution."
+    },
+    {
+      "route": "adjoint_overlap",
+      "atom": "E10.1",
+      "packet": "overlap_edge",
+      "references": [
+        "overlap_box_gauges_dec23",
+        "overlap_collar_energy_target_dec23",
+        "overlap_cover_gauges_dec23",
+        "overlap_energy_replacement_dec23",
+        "overlap_exponential_collar_dec23",
+        "overlap_shell_filling_dec23",
+        "overlap_edge_target_dec23",
+        "overlap_edge_segments_dec23",
+        "overlap_edge_clovers_dec23",
+        "overlap_edge_placements_dec23",
+        "overlap_edge_forces_dec23",
+        "overlap_edge_hessian_dec23",
+        "overlap_edge_reviews_dec23"
+      ],
+      "scope_section": "2",
+      "reviewer": "/root/overlap_first_scope_dec23",
+      "finding": "At each fixed degree the original bare action derivatives have the proved repeated-edge pair coefficient 6/(b g^2) times the Lie metric and the stated odd bounds. The ordered Hessian has the same leading contact. The difference from the product is bounded by a fixed power of beta times b^(-2).",
+      "hypotheses": [
+        "Original single-Majorana thermal overlap integral with Z_m, logarithmic coupling, beta^(-1/4) <= m <= 1 and m/a diverging. Fixed physical supports, the declared six-run probes, straight terminal edges and the stated joint test ball.",
+        "Keep the gauge and differentiated Majorana terms separately, the full ordered lift and all changes of the spectator paths, clovers and equation correction. Use the separate inverse margin bound on the given mass interval."
+      ],
+      "excluded": "No massless-vacuum or alternate-path transfer, arbitrary composite contact or renormalized equation substitution.",
+      "next": "Prove both renormalized equations and all composite contacts with the justified current substitution in one common functional."
+    }
+  ]
+}
