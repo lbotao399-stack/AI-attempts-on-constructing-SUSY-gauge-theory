@@ -16378,3 +16378,22 @@ tested. The cap on long cylinders and the extra condition
 on cubes are unchanged. No physical gap or score claim.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 23 December 2026 UTC — Positive-time overlap products at a common mass
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205. Li Botao, operator. OpenAI Codex
+GPT-6 /root. Input **50ce022bd174de637888b89e33601ed3b4c982b5**.
+Internal [reviews](n1/research/overlap_adjoint_20261205/overlap_radial_reviews_dec23.md)
+through **11aca6cf332f8decd18fa1220c565615a033ae1a**.
+
+[The full band sum](n1/research/overlap_adjoint_20261205/overlap_radial_spectrum_dec23.md)
+controls both time orders. [The limiting contacts](n1/research/overlap_adjoint_20261205/overlap_radial_limits_dec23.md)
+survive only at equal positions and anchors.
+[Positive-time representatives](n1/research/overlap_adjoint_20261205/overlap_radial_reflection_dec23.md)
+have exponentially small error at fixed reflection margin
+including $m=a\beta^{-1/10}$. The limiting reflected form
+has rank one. The proof leaves a separated local singlet
+and strict zero-mass normalization open. No grading change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
