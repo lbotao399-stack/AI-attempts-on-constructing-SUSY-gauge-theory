@@ -539,9 +539,19 @@ $$
                                                      +C N^{-1/24}.
  \end{aligned}                                                       \tag{17}
 $$
-Use $h=\log 2$ in (12). For the lower bound start with the
-smaller vacuum event by (3). For the upper bound intersect
-the shifted event with the larger vacuum event before (14).
+Use $h=\log 2$ in (12). The lower bound uses just the
+pointwise inequality $T_b\ge q p_0$ in (3) and (12).
+$$
+ \begin{aligned}
+ \mathbb P_{\rm top}(\mathcal E_s(y))
+ &\ge\mathbb P_{\rm top}(\mathcal E_D(y/2))
+    -\mathbb P_{\rm top}(\mathcal E_D(y/2)\setminus\mathcal E_s(y))\\
+ &\ge (q Z_0/Z_T)\mathbb P_0(\mathcal E_D(y/2))-C N^{-1/8}.
+ \end{aligned}
+$$
+Only the upper bound pays the error in (14). Intersect
+the shifted event with the larger vacuum event before
+applying that estimate.
 
 If $\liminf_N\mathbb P_{\rm top}(\mathcal E)\ge p>0$,
 (14) implies $\limsup_N Z_T/Z_0\le 2^{-r/2}/p$.
