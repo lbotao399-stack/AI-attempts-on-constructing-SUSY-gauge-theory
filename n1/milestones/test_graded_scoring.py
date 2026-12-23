@@ -158,7 +158,7 @@ class GradedScoring(unittest.TestCase):
         for path in sorted((HERE / 'history').glob('map_1_*_0/ledger.json')):
             with self.subTest(path=path.parent.name):
                 data = read(path)
-                self.assertEqual(manager.is_graded(data), path.parent == FINAL_1_7_0)
+                self.assertEqual(manager.is_graded(data), path.parent in {FINAL_1_7_0, manager.PRODUCT_BASE})
                 self.assertEqual(manager.validate(data), [])
         for name in ('map_1_5_0', 'map_1_6_0'):
             data = read(HERE / 'history' / name / 'ledger.json')
@@ -1181,6 +1181,10 @@ def load_tests(loader, tests, pattern):
     module = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(module)
     tests.addTests(loader.loadTestsFromTestCase(module.PhysicalSuppliers))
+    spec = importlib.util.spec_from_file_location("local_product_tests", HERE / "test_local_products.py")
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    tests.addTests(loader.loadTestsFromTestCase(module.LocalProducts))
     return tests
 
 

@@ -1,6 +1,6 @@
 # Complete milestone catalog
 
-**Map 1.8.0 · 75 milestones · 100 points · assessed 2026-12-23.**
+**Map 1.9.0 · 75 milestones · 100 points · assessed 2026-12-23.**
 
 Generated from [ledger.json](ledger.json). Read [the scoring and revision rules](workflow.md) and [the scope audit](scope_audit.md) before interpreting completion.
 
@@ -8,11 +8,11 @@ Each atomic gate earns its weight times its grade on each route. Default grades:
 
 [A: Complete finite-regulator definition](#a) | [B: Regulator and physical source interface](#b) | [C: Uniform ultraviolet construction](#c) | [D: Interacting continuum quantum theory](#d) | [E: Renormalized supersymmetry currents and contacts](#e) | [F: Supercharges, algebra, and vacuum](#f)
 
-**89 atomic gates within 75 stable milestone identifiers.**
+**92 atomic gates within 75 stable milestone identifiers.**
 
-**Assessment state:** reviewed. Scoring revision: Within D02, E07 and E10 separate a fixed-degree physical result from each unrestricted conclusion. The old evidence has the same weighted credit on every route. No aggregate bonus or grade override.
+**Assessment state:** proposed. Scoring revision: Within D03, E12 and E13 separate physical local products, the first transformation with composite spectators and multiple-current extensions. The inherited credit is unchanged. The remaining leaves keep all original endpoints.
 
-[Frozen map 1.7.0](history/map_1_7_0/assessment.json) · [Physical criteria](physical_suppliers_1_8.md) · [Initial decisions](physical_suppliers_scope_1_8.md) · [Overlap force and defect decisions](../research/overlap_adjoint_20261205/overlap_edge_scope_dec23.md)
+[Frozen map 1.8.0](history/map_1_8_0/assessment.json) · [Local product criteria](local_products_1_9.md) · [Independent decisions](local_products_scope_1_9.md)
 
 ## A
 
@@ -6560,10 +6560,10 @@ Closure evidence:
 
 | Route | Status | Grade | Earned | Closure evidence availability |
 |---|---|---:|---:|---|
-| Native original | open | 0 | 0/2 | Not closed |
-| Native four-corner | open | 0 | 0/2 | Not closed |
-| Wilson–Majorana | partial | 1/2 | 1/2 | Assessed main |
-| Adjoint overlap | partial | 1/2 | 1/2 | Assessed main |
+| Native original | open | sum of parts | 0/2 | Not closed |
+| Native four-corner | open | sum of parts | 0/2 | Not closed |
+| Wilson–Majorana | partial | sum of parts | 1.2/2 | Assessed main |
+| Adjoint overlap | partial | sum of parts | 1.2/2 | Assessed main |
 
 **Full credit requires:**
 
@@ -6636,6 +6636,205 @@ Next route action: Establish uniform spacetime seminorm bounds and contact subtr
 - [n1/research/november_majorana_transfer_20261201/wilson_equation_distributions_dec07_checks.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0ae1ee7f77a6c5c5fa0fa2c26223755685f58e26/n1/research/november_majorana_transfer_20261201/wilson_equation_distributions_dec07_checks.json), sections Entire file at its stated scope (assessed main; verification record) — Actual exact-check receipt with fixture counts and retained singular-source cases; not a continuum computation.
 - [n1/research/november_majorana_transfer_20261201/wilson_equation_distributions_dec07_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0ae1ee7f77a6c5c5fa0fa2c26223755685f58e26/n1/research/november_majorana_transfer_20261201/wilson_equation_distributions_dec07_review.md), sections Entire file at its stated scope (assessed main; scope review) — Separately attributed internal AI review; the full unchanged criterion remains incomplete and only the default partial grade is supported.
 - [n1/research/november_majorana_transfer_20261201/wilson_equation_distributions_dec07_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0ae1ee7f77a6c5c5fa0fa2c26223755685f58e26/n1/research/november_majorana_transfer_20261201/wilson_equation_distributions_dec07_scope_review.md), sections Entire file at its stated scope (assessed main; scope review) — Separately attributed internal AI review; the full unchanged criterion remains incomplete and only the default partial grade is supported.
+
+**Versioned atomic credit within this unchanged parent:**
+
+Both stages must agree on the common domain and establish the full original acceptance. A direct proof of the entire parent also discharges both. Only leaf grades earn points. The aggregate assessment and its gaps above are historical. See the route decisions below.
+
+The parent acceptance and original aggregate route records above are retained. Each leaf part earns its weight times its grade; the parent is not counted again.
+
+#### D03.1
+
+**Local gluino composites as spacetime distributions — 2/5 point (0.4).**
+
+| Route | Part status | Grade | Earned |
+|---|---|---:|---:|
+| Native original | open | 0 | 0/0.4 |
+| Native four-corner | open | 0 | 0/0.4 |
+| Wilson–Majorana | complete | 1 | 0.4/0.4 |
+| Adjoint overlap | complete | 1 | 0.4/0.4 |
+
+**Full part acceptance:**
+
+1. For each first leaf require one specified simultaneous vanishing-spacing, expanding-volume thermal sequence with logarithmic bare coupling and a stated mass domain reaching arbitrarily small bare masses. Use the original normalized gauge and single adjoint Majorana integral, with its sign and original denominator, both chiralities and the complete undivided coefficients where a matrix is singular. Use physical row and operator weights without an additional cutoff-dependent suppression. Include the specified physical grid and paths, bounded tests of any fixed finite list of terminal gauge edges, all six curvature planes, and arbitrary fixed numbers of equations and ordinary gluinos. Give estimates on smooth compactly supported **joint** spacetime tests with explicit derivative orders, uniform at fixed support, degree and the declared mass domain. Include the original equation self-contact prescription. A finite identity, a smooth-background estimate, a condition on the number of saturated sources, or the limit of an individually fitted vacuum subtraction cannot discharge a leaf. Identify any physical mass limitation. The three first leaves have the following **additional** requirements. Shared elementary inputs or a closure under D02.1 or E07.1 do not themselves discharge any of these requirements. For all three leaves the prior route-specific results are inputs only. They receive no second award. An estimate on one route requires its own proof or an explicit verified comparison on another.
+2. Construct in one local prescription the distributional limits of arbitrary fixed lists of gauge-singlet products of the undifferentiated gluino at one position, through the full available Grassmann degree, with the elementary spectators of §2. Retain the physical dimensions of the bilinear and higher products. Specify all mixed contractions including the signs and retain the contributions of unmatched slots until bounded. Pure local polynomials with no curvature must already meet this test independently of any current product.
+3. Verify compatibility of the extensions when two or more contractions use different slots at the same vertex, when collision sets overlap, and on tests separated between groups. Determine whether defining the individual bilinears alone controls their two-position product, using a physical bound in the original integral. Give a nonzero mixed contact. No Ward variation or supercurrent amplitude can replace this composite estimate.
+
+**Scope boundary:** D03.2 requires the complete generating local-field family, with its derivatives and gauge composites, physical normalization, coincident extensions, uniform seminorms and consistency with separated limits on the actual common trajectory. D03 gives no transformation or current-algebra credit.
+
+**Part dependencies:** None.
+
+**Native original part acceptance:**
+
+- Fundamental-admissible compact SU(2) links, original based-plaquette matched gauge action, and the native blocked adjoint Majorana fermion.
+- Apply every clause to this regulator and its own sources.
+
+**Assessment:** Inherited input from map 1.8.0. Selected bare current subtraction formulas are preparatory evidence, not the complete renormalized physical hierarchy.
+
+Remaining condition: Supply every first-stage clause in the specified normalized law.
+
+Next action: Specify a dense generating local-observable family and prove uniform continuity estimates on a chosen test-function topology.
+
+**Native four-corner part acceptance:**
+
+- The four-corner gauge action with the same native fermion geometry and its own normalized compact gauge measure; no continuum equivalence is assumed.
+- Apply every clause to this regulator and its own sources.
+
+**Assessment:** Inherited input from map 1.8.0. Selected bare current subtraction formulas are preparatory evidence, not the complete renormalized physical hierarchy.
+
+Remaining condition: Supply every first-stage clause in the specified normalized law.
+
+Next action: Specify a dense generating local-observable family and prove uniform continuity estimates on a chosen test-function topology.
+
+**Wilson–Majorana part acceptance:**
+
+- Ordinary Wilson gauge action and one Wilson adjoint Majorana field. Existing positivity/source results use positive gauge coupling parameter and hopping parameter strictly between zero and one sixth, with the stated physical source algebra and boundary prescription.
+- Apply every clause to this regulator and its own sources.
+
+**Assessment:** The joint distribution estimate includes every invariant undifferentiated gluino word through degree twelve, the unhit slots, mixed signs and compatible overlapping subtractions. After individual Wick ordering the rescaled pseudoscalar pair has lower coefficient 3/32 at bare zero.
+
+Hypothesis checks:
+
+- Signed thermal Wilson cubes with original negative exponent, Z1, time-last paths and the shrinking interval ending at bare zero. Retain undivided coefficients on the exceptional fields.
+- The signed polynomial replacement is applied after exact equation contacts. The path count and observed Fourier norm are uniform at fixed orders.
+- Pure singlet products suffice. Use their own physical weights, exact equation subtraction, all six explicit clovers and arbitrary fixed terminal lists. The shared-vertex prescriptions use finite inclusion and exclusion.
+
+Outside this part: No identification of the full generating fields, derivative and multi-curvature composites, or critical trajectory.
+
+Next action: Establish coincident extensions for the missing gauge and derivative composites on the same calibrated trajectory.
+
+Closure evidence:
+
+- [n1/research/november_majorana_transfer_20261201/wilson_current_products_target_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/346eedd0689bf41c5c7cc1c4cfdad8554307ae9b/n1/research/november_majorana_transfer_20261201/wilson_current_products_target_dec23.md), sections Full note (assessed main; status note) — D03.1 only, within the specified physical family.
+- [n1/research/november_majorana_transfer_20261201/wilson_local_reviews_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/346eedd0689bf41c5c7cc1c4cfdad8554307ae9b/n1/research/november_majorana_transfer_20261201/wilson_local_reviews_dec23.md), sections Full note (assessed main; scope review) — D03.1 only, within the specified physical family.
+- [n1/research/november_majorana_transfer_20261201/wilson_current_products_polynomial_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/346eedd0689bf41c5c7cc1c4cfdad8554307ae9b/n1/research/november_majorana_transfer_20261201/wilson_current_products_polynomial_dec23.md), sections Full note (assessed main; proof note) — D03.1 only, within the specified physical family.
+- [n1/research/november_majorana_transfer_20261201/wilson_local_products_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/346eedd0689bf41c5c7cc1c4cfdad8554307ae9b/n1/research/november_majorana_transfer_20261201/wilson_local_products_dec23.md), sections Full note (assessed main; proof note) — D03.1 only, within the specified physical family.
+- [n1/research/november_majorana_transfer_20261201/wilson_local_pole_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/346eedd0689bf41c5c7cc1c4cfdad8554307ae9b/n1/research/november_majorana_transfer_20261201/wilson_local_pole_dec23.md), sections Full note (assessed main; proof note) — D03.1 only, within the specified physical family.
+- [n1/milestones/local_products_scope_1_9.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/4923f53fe34ed461f2a901c3c9ad8e4038bf50d3/n1/milestones/local_products_scope_1_9.md), sections 2 and 4 (assessed main; scope review) — Separate assessment of wilson_majorana D03.1 against the complete criterion.
+
+**Adjoint overlap part acceptance:**
+
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component. Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- Apply every clause to this regulator and its own sources.
+
+**Assessment:** The joint distribution estimate includes every invariant undifferentiated gluino word through degree twelve, the unhit slots, mixed signs and compatible overlapping subtractions. After individual Wick ordering the rescaled pseudoscalar pair has lower coefficient six on the positive interval.
+
+Hypothesis checks:
+
+- Thermal half overlap with positive exponent, original convolution and same-mass Z_m. Six-run physical probes at beta^(-1/4) <= m <= 1. The physical ratio m/a diverges.
+- Use the actual localized overlap polynomial, marked-kernel estimates, segment replacement and clover placements. The common slot algebra imports no Wilson integral estimate.
+- Pure singlet products suffice. Use their own physical weights, exact equation subtraction, all six explicit clovers and arbitrary fixed terminal lists. The shared-vertex prescriptions use finite inclusion and exclusion.
+
+Outside this part: No identification of the full generating fields, derivative and multi-curvature composites, or critical trajectory.
+
+Next action: Establish coincident extensions for the missing gauge and derivative composites on the same calibrated trajectory.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_current_products_target_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/fa56b8099c8fc6852dd4b13836d3e12f67d5d08c/n1/research/overlap_adjoint_20261205/overlap_current_products_target_dec23.md), sections Full note (assessed main; status note) — D03.1 only, within the specified physical family.
+- [n1/research/overlap_adjoint_20261205/overlap_local_reviews_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/fa56b8099c8fc6852dd4b13836d3e12f67d5d08c/n1/research/overlap_adjoint_20261205/overlap_local_reviews_dec23.md), sections Full note (assessed main; scope review) — D03.1 only, within the specified physical family.
+- [n1/research/overlap_adjoint_20261205/overlap_local_products_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/fa56b8099c8fc6852dd4b13836d3e12f67d5d08c/n1/research/overlap_adjoint_20261205/overlap_local_products_dec23.md), sections Full note (assessed main; proof note) — D03.1 only, within the specified physical family.
+- [n1/research/overlap_adjoint_20261205/overlap_current_products_extension_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/fa56b8099c8fc6852dd4b13836d3e12f67d5d08c/n1/research/overlap_adjoint_20261205/overlap_current_products_extension_dec23.md), sections Full note (assessed main; proof note) — D03.1 only, within the specified physical family.
+- [n1/research/november_majorana_transfer_20261201/wilson_local_products_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/346eedd0689bf41c5c7cc1c4cfdad8554307ae9b/n1/research/november_majorana_transfer_20261201/wilson_local_products_dec23.md), sections Sections 2 and 5, finite slot algebra only (assessed main; proof note) — D03.1 only, within the specified physical family.
+- [n1/milestones/local_products_scope_1_9.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/4923f53fe34ed461f2a901c3c9ad8e4038bf50d3/n1/milestones/local_products_scope_1_9.md), sections 3 and 4 (assessed main; scope review) — Separate assessment of adjoint_overlap D03.1 against the complete criterion.
+#### D03.2
+
+**Generating local fields and all spacetime extensions on the target trajectory — 8/5 point (1.6).**
+
+| Route | Part status | Grade | Earned |
+|---|---|---:|---:|
+| Native original | open | 0 | 0/1.6 |
+| Native four-corner | open | 0 | 0/1.6 |
+| Wilson–Majorana | partial | 1/2 | 0.8/1.6 |
+| Adjoint overlap | partial | 1/2 | 0.8/1.6 |
+
+**Full part acceptance:**
+
+1. Give uniform bounds by explicitly specified smooth-test seminorms so the limiting coefficients define distributions in all spacetime arguments.
+2. Construct the required coincident extensions in one fixed renormalization scheme for the generating physical local-field family; demonstrate compatibility with the separated limits.
+3. This does not earn the separate supersymmetry-current contact identities in E; it provides the analytic distributional setting for them.
+4. D03.2 requires the complete generating local-field family, with its derivatives and gauge composites, physical normalization, coincident extensions, uniform seminorms and consistency with separated limits on the actual common trajectory. D03 gives no transformation or current-algebra credit.
+
+**Scope boundary:** D03.2 requires the complete generating local-field family, with its derivatives and gauge composites, physical normalization, coincident extensions, uniform seminorms and consistency with separated limits on the actual common trajectory. D03 gives no transformation or current-algebra credit.
+
+**Part dependencies:** D03.1
+
+**Native original part acceptance:**
+
+- Fundamental-admissible compact SU(2) links, original based-plaquette matched gauge action, and the native blocked adjoint Majorana fermion.
+- Apply every clause to this regulator and its own sources.
+
+**Assessment:** Inherited input from map 1.8.0. Selected bare current subtraction formulas are preparatory evidence, not the complete renormalized physical hierarchy.
+
+Remaining condition: D03.2 requires the complete generating local-field family, with its derivatives and gauge composites, physical normalization, coincident extensions, uniform seminorms and consistency with separated limits on the actual common trajectory. D03 gives no transformation or current-algebra credit.
+
+Next action: Extend the required estimates to the full parent scope on this route.
+
+**Native four-corner part acceptance:**
+
+- The four-corner gauge action with the same native fermion geometry and its own normalized compact gauge measure; no continuum equivalence is assumed.
+- Apply every clause to this regulator and its own sources.
+
+**Assessment:** Inherited input from map 1.8.0. Selected bare current subtraction formulas are preparatory evidence, not the complete renormalized physical hierarchy.
+
+Remaining condition: D03.2 requires the complete generating local-field family, with its derivatives and gauge composites, physical normalization, coincident extensions, uniform seminorms and consistency with separated limits on the actual common trajectory. D03 gives no transformation or current-algebra credit.
+
+Next action: Extend the required estimates to the full parent scope on this route.
+
+**Wilson–Majorana part acceptance:**
+
+- Ordinary Wilson gauge action and one Wilson adjoint Majorana field. Existing positivity/source results use positive gauge coupling parameter and hopping parameter strictly between zero and one sixth, with the stated physical source algebra and boundary prescription.
+- Apply every clause to this regulator and its own sources.
+
+**Assessment:** Inherited input from map 1.8.0. The original balanced equation/ordinary-gluino family has explicit cutoff- and volume-independent smooth-test seminorm bounds in all physical spacetime arguments. One fixed local subtraction retains the physical mixed contact +C^{-1}; collision extensions are compatible with separated limits and bounded Wilson-cylinder insertions.
+
+Hypothesis checks:
+
+- Original negative-exponent Wilson adjoint Majorana Gaussian, fixed oriented unsquared Pfaffian, full spin-color field and temporal antiperiodic seam; theta is zero.
+- The integrated original vacuum is strictly positive for every nonnegative bare mass. Singular-field contributions are handled by the undivided source polynomial, with no Pfaffian division there.
+- The explicit sequence is a_n=1/(36*3^n), L_n=3^n, N_n=36*3^(2n), m_n=0 and beta_N=4 log N; it is not asserted to be the Ward-critical Wilson trajectory.
+- Only the declared contact-subtracted balanced equation/ordinary-gluino words and bounded physical Wilson-cylinder dictionaries have the new uniform physical bounds. Ordinary surplus and every other coefficient remain in the complete original polynomial.
+- Each physical mixed pairing has the exact factor a^(3/2) a^(5/2)=a^4. Coincident gauge products are fixed as cylinder labels before the common limit.
+
+Outside this part: No complete D03 claim, unrestricted source bound, renormalized-current contact theorem, interacting reconstruction or critical Wilson tuning follows.
+
+Remaining condition: D03.2 requires the complete generating local-field family, with its derivatives and gauge composites, physical normalization, coincident extensions, uniform seminorms and consistency with separated limits on the actual common trajectory. D03 gives no transformation or current-algebra credit.
+
+Next action: Establish coincident extensions for the missing gauge and derivative composites on the same calibrated trajectory.
+
+Closure evidence:
+
+- [n1/research/november_majorana_transfer_20261201/wilson_equation_distributions_dec07.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0ae1ee7f77a6c5c5fa0fa2c26223755685f58e26/n1/research/november_majorana_transfer_20261201/wilson_equation_distributions_dec07.md), sections Entire file at its stated scope (assessed main; proof note) — Complete written analytic statement, original source conventions and explicit remaining limitations.
+- [n1/research/november_majorana_transfer_20261201/check_wilson_equation_distributions_dec07.py](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0ae1ee7f77a6c5c5fa0fa2c26223755685f58e26/n1/research/november_majorana_transfer_20261201/check_wilson_equation_distributions_dec07.py), sections Entire file at its stated scope (assessed main; verification script) — Exact finite algebra only; this program does not establish cutoff, volume or continuum uniformity.
+- [n1/research/november_majorana_transfer_20261201/wilson_equation_distributions_dec07_checks.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0ae1ee7f77a6c5c5fa0fa2c26223755685f58e26/n1/research/november_majorana_transfer_20261201/wilson_equation_distributions_dec07_checks.json), sections Entire file at its stated scope (assessed main; verification record) — Actual exact-check receipt with fixture counts and retained singular-source cases; not a continuum computation.
+- [n1/research/november_majorana_transfer_20261201/wilson_equation_distributions_dec07_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0ae1ee7f77a6c5c5fa0fa2c26223755685f58e26/n1/research/november_majorana_transfer_20261201/wilson_equation_distributions_dec07_review.md), sections Entire file at its stated scope (assessed main; scope review) — Separately attributed internal AI review; the full unchanged criterion remains incomplete and only the default partial grade is supported.
+- [n1/research/november_majorana_transfer_20261201/wilson_equation_distributions_dec07_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0ae1ee7f77a6c5c5fa0fa2c26223755685f58e26/n1/research/november_majorana_transfer_20261201/wilson_equation_distributions_dec07_scope_review.md), sections Entire file at its stated scope (assessed main; scope review) — Separately attributed internal AI review; the full unchanged criterion remains incomplete and only the default partial grade is supported.
+
+**Adjoint overlap part acceptance:**
+
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component. Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- Apply every clause to this regulator and its own sources.
+
+**Assessment:** Inherited input from map 1.8.0. On arbitrary compactly supported smooth joint position tests, balanced equation and ordinary gluino rows admit order-zero distributions with explicit mixed charge contacts on the pairing diagonals. Two excess ordinary rows of one Weyl chirality vanish in the limit.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+- The equation-equation contact is subtracted in the stated scheme. The mixed contact is retained. Each paired site has cell volume a^4, and each pairing is bounded by its diagonal test L1 norm times the charge-matrix norm to the pairing degree and the gauge-cylinder suprema.
+
+Outside this part: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Remaining condition: D03.2 requires the complete generating local-field family, with its derivatives and gauge composites, physical normalization, coincident extensions, uniform seminorms and consistency with separated limits on the actual common trajectory. D03 gives no transformation or current-algebra credit.
+
+Next action: Establish coincident extensions for the missing gauge and derivative composites on the same calibrated trajectory.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/four_space_balanced_equations.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9e2c304a0486e29dbb836d120b43c9756568f90c/n1/research/overlap_adjoint_20261205/four_space_balanced_equations.md), sections Physical spacetime contacts (assessed main; proof note) — On arbitrary compactly supported smooth joint position tests, balanced equation and ordinary gluino rows admit order-zero distributions with explicit mixed charge contacts on the pairing diagonals. Two excess ordinary rows of one Weyl chirality vanish in the limit.
+- [n1/research/overlap_adjoint_20261205/four_space_balanced_equations_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9e2c304a0486e29dbb836d120b43c9756568f90c/n1/research/overlap_adjoint_20261205/four_space_balanced_equations_review.md), sections Independent analytic review (assessed main; scope review) — The equation-equation contact is subtracted in the stated scheme. The mixed contact is retained. Each paired site has cell volume a^4, and each pairing is bounded by its diagonal test L1 norm times the charge-matrix norm to the pairing degree and the gauge-cylinder suprema.
+- [n1/research/overlap_adjoint_20261205/four_space_balanced_equations_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9e2c304a0486e29dbb836d120b43c9756568f90c/n1/research/overlap_adjoint_20261205/four_space_balanced_equations_scope_review.md), sections D03 (assessed main; scope review) — On arbitrary compactly supported smooth joint position tests, balanced equation and ordinary gluino rows admit order-zero distributions with explicit mixed charge contacts on the pairing diagonals. Two excess ordinary rows of one Weyl chirality vanish in the limit. Remaining condition: The opposite-Weyl, higher ordinary-surplus and general composite insertions require uniform spacetime bounds and compatible coincident extensions.
 
 ### D04
 
@@ -8876,10 +9075,10 @@ Next route action: Bound the full breaking and unfiltered saturation terms unifo
 
 | Route | Status | Grade | Earned | Closure evidence availability |
 |---|---|---:|---:|---|
-| Native original | partial | 1/2 | 1/2 | Not closed |
-| Native four-corner | partial | 1/2 | 1/2 | Not closed |
-| Wilson–Majorana | partial | 1/2 | 1/2 | No direct closure references |
-| Adjoint overlap | partial | 1/2 | 1/2 | Assessed main |
+| Native original | partial | sum of parts | 1/2 | Not closed |
+| Native four-corner | partial | sum of parts | 1/2 | Not closed |
+| Wilson–Majorana | partial | sum of parts | 1.2/2 | Assessed main |
+| Adjoint overlap | partial | sum of parts | 1.2/2 | Assessed main |
 
 **Full credit requires:**
 
@@ -8930,16 +9129,209 @@ Next route action: Bound the complete higher contact vertices and their mixed ga
 - [n1/research/stage25_20261124/source_transfer_theorem.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/source_transfer_theorem.md) (open pull request #7; proof note) — Exact coincident coherent-source ordering supplies regulator algebra, not the renormalized supercurrent contact theorem.
 - [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
+**Versioned atomic credit within this unchanged parent:**
+
+Both stages must agree on the common domain and establish the full original acceptance. A direct proof of the entire parent also discharges both. Only leaf grades earn points. The aggregate assessment and its gaps above are historical. See the route decisions below.
+
+The parent acceptance and original aggregate route records above are retained. Each leaf part earns its weight times its grade; the parent is not counted again.
+
+#### E12.1
+
+**First transformation on physically weighted gluino products — 2/5 point (0.4).**
+
+| Route | Part status | Grade | Earned |
+|---|---|---:|---:|
+| Native original | partial | 1/2 | 0.2/0.4 |
+| Native four-corner | partial | 1/2 | 0.2/0.4 |
+| Wilson–Majorana | complete | 1 | 0.4/0.4 |
+| Adjoint overlap | complete | 1 | 0.4/0.4 |
+
+**Full part acceptance:**
+
+1. For each first leaf require one specified simultaneous vanishing-spacing, expanding-volume thermal sequence with logarithmic bare coupling and a stated mass domain reaching arbitrarily small bare masses. Use the original normalized gauge and single adjoint Majorana integral, with its sign and original denominator, both chiralities and the complete undivided coefficients where a matrix is singular. Use physical row and operator weights without an additional cutoff-dependent suppression. Include the specified physical grid and paths, bounded tests of any fixed finite list of terminal gauge edges, all six curvature planes, and arbitrary fixed numbers of equations and ordinary gluinos. Give estimates on smooth compactly supported **joint** spacetime tests with explicit derivative orders, uniform at fixed support, degree and the declared mass domain. Include the original equation self-contact prescription. A finite identity, a smooth-background estimate, a condition on the number of saturated sources, or the limit of an individually fitted vacuum subtraction cannot discharge a leaf. Identify any physical mass limitation. The three first leaves have the following **additional** requirements. Shared elementary inputs or a closure under D02.1 or E07.1 do not themselves discharge any of these requirements. For all three leaves the prior route-specific results are inputs only. They receive no second award. An estimate on one route requires its own proof or an explicit verified comparison on another.
+2. Determine the actual gluino part of the odd variation on each labeled ordinary gluino and each undifferentiated local gluino singlet of §3, including the curvature it produces. Give the limiting contact formula in the original measure with all the exterior signs and coefficients, independently of the choice of spectators. Exhibit a nonzero bilinear transformation with an equation and a curvature. An algebraic chain rule without the spacetime estimates is insufficient.
+3. Prove the corresponding first **full** Ward balance with arbitrary fixed products of these singlets and the spectators of §2. Include the complete breaking, a uniform vanishing estimate for its prescribed remainder, a single appended physical current, all link, field, equation, terminal and local-subtraction variations and the finite added contacts in that identity. Show locality relative to the specified exterior transports. An elementary breaking estimate with no such composite spectators cannot settle this clause. The elementary-word defect and Ward clauses already assessed under E07.1 earn no credit here. No second current is required.
+
+**Scope boundary:** E12.2 requires the full renormalized supercurrent transformation on every physical generator and all allowed products, the complete gauge and fermionic action with mixing and exact coefficients, the physical normalization and its preservation under improvement and changes of contact scheme. A bound for a combination of variations leaves the individual transformation problem open.
+
+**Part dependencies:** None.
+
+**Native original part acceptance:**
+
+- Fundamental-admissible compact SU(2) links, original based-plaquette matched gauge action, and the native blocked adjoint Majorana fermion.
+- Apply every clause to this regulator and its own sources.
+
+**Assessment:** Inherited input from map 1.8.0. The numerical contact coefficient for one vacuum pairing is not the normalization of every supersymmetry transformation.
+
+Remaining condition: Supply every first-stage clause in the specified normalized law.
+
+Next action: Start with the gluino-curvature and gauge-invariant bilinear generators, then close their composite-product contact rules under the common local renormalization prescription.
+
+**Native four-corner part acceptance:**
+
+- The four-corner gauge action with the same native fermion geometry and its own normalized compact gauge measure; no continuum equivalence is assumed.
+- Apply every clause to this regulator and its own sources.
+
+**Assessment:** Inherited input from map 1.8.0. The numerical contact coefficient for one vacuum pairing is not the normalization of every supersymmetry transformation.
+
+Remaining condition: Supply every first-stage clause in the specified normalized law.
+
+Next action: Start with the gluino-curvature and gauge-invariant bilinear generators, then close their composite-product contact rules under the common local renormalization prescription.
+
+**Wilson–Majorana part acceptance:**
+
+- Ordinary Wilson gauge action and one Wilson adjoint Majorana field. Existing positivity/source results use positive gauge coupling parameter and hopping parameter strictly between zero and one sixth, with the stated physical source algebra and boundary prescription.
+- Apply every clause to this regulator and its own sources.
+
+**Assessment:** The marked gluino shift has the nonzero bilinear response -K1(p,p) with the indicated spin matrix. The full first Ward balance with composite spectators retains the breaking, current and both finite contact corrections.
+
+Hypothesis checks:
+
+- Signed thermal Wilson cubes with original negative exponent, Z1, time-last paths and the shrinking interval ending at bare zero. Retain undivided coefficients on the exceptional fields.
+- The signed polynomial replacement is applied after exact equation contacts. The path count and observed Fourier norm are uniform at fixed orders.
+- Include every kernel, link, equation and subtraction variation. The three-hit term costs g and all other remainders gain a power of the spacing at fixed degree. The elementary E07.1 result is an input only.
+
+Outside this part: No separately normalized transformation of the unrestricted algebra, physical mixing or improvement invariance.
+
+Next action: Separate the renormalized gauge and composite transformations and fix their common physical normalization and allowed improvements.
+
+Closure evidence:
+
+- [n1/research/november_majorana_transfer_20261201/wilson_current_products_target_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/346eedd0689bf41c5c7cc1c4cfdad8554307ae9b/n1/research/november_majorana_transfer_20261201/wilson_current_products_target_dec23.md), sections Full note (assessed main; status note) — E12.1 only, within the specified physical family.
+- [n1/research/november_majorana_transfer_20261201/wilson_local_reviews_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/346eedd0689bf41c5c7cc1c4cfdad8554307ae9b/n1/research/november_majorana_transfer_20261201/wilson_local_reviews_dec23.md), sections Full note (assessed main; scope review) — E12.1 only, within the specified physical family.
+- [n1/research/november_majorana_transfer_20261201/wilson_current_products_polynomial_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/346eedd0689bf41c5c7cc1c4cfdad8554307ae9b/n1/research/november_majorana_transfer_20261201/wilson_current_products_polynomial_dec23.md), sections Full note (assessed main; proof note) — E12.1 only, within the specified physical family.
+- [n1/research/november_majorana_transfer_20261201/wilson_local_products_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/346eedd0689bf41c5c7cc1c4cfdad8554307ae9b/n1/research/november_majorana_transfer_20261201/wilson_local_products_dec23.md), sections Full note (assessed main; proof note) — E12.1 only, within the specified physical family.
+- [n1/research/november_majorana_transfer_20261201/wilson_local_variation_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/346eedd0689bf41c5c7cc1c4cfdad8554307ae9b/n1/research/november_majorana_transfer_20261201/wilson_local_variation_dec23.md), sections Full note (assessed main; proof note) — E12.1 only, within the specified physical family.
+- [n1/research/november_majorana_transfer_20261201/wilson_local_breaking_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/346eedd0689bf41c5c7cc1c4cfdad8554307ae9b/n1/research/november_majorana_transfer_20261201/wilson_local_breaking_dec23.md), sections Full note (assessed main; proof note) — E12.1 only, within the specified physical family.
+- [n1/research/november_majorana_transfer_20261201/wilson_local_ward_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/346eedd0689bf41c5c7cc1c4cfdad8554307ae9b/n1/research/november_majorana_transfer_20261201/wilson_local_ward_dec23.md), sections Full note (assessed main; proof note) — E12.1 only, within the specified physical family.
+- [n1/research/november_majorana_transfer_20261201/wilson_current_products_extension_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/346eedd0689bf41c5c7cc1c4cfdad8554307ae9b/n1/research/november_majorana_transfer_20261201/wilson_current_products_extension_dec23.md), sections Full note (assessed main; proof note) — E12.1 only, within the specified physical family.
+- [n1/milestones/local_products_scope_1_9.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/4923f53fe34ed461f2a901c3c9ad8e4038bf50d3/n1/milestones/local_products_scope_1_9.md), sections 2 and 4 (assessed main; scope review) — Separate assessment of wilson_majorana E12.1 against the complete criterion.
+
+**Adjoint overlap part acceptance:**
+
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component. Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- Apply every clause to this regulator and its own sources.
+
+**Assessment:** The marked gluino shift has the nonzero bilinear response -2K(p,p;0) with the indicated spin matrix. The full first Ward balance with composite spectators retains the breaking, current and both finite contact corrections.
+
+Hypothesis checks:
+
+- Thermal half overlap with positive exponent, original convolution and same-mass Z_m. Six-run physical probes at beta^(-1/4) <= m <= 1. The physical ratio m/a diverges.
+- Use the actual localized overlap polynomial, marked-kernel estimates, segment replacement and clover placements. The common slot algebra imports no Wilson integral estimate.
+- Include every kernel, link, equation and subtraction variation. The three-hit term costs g and all other remainders gain a power of the spacing at fixed degree. The elementary E07.1 result is an input only.
+
+Outside this part: No separately normalized transformation of the unrestricted algebra, physical mixing or improvement invariance.
+
+Next action: Separate the renormalized gauge and composite transformations and fix their common physical normalization and allowed improvements.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_current_products_target_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/fa56b8099c8fc6852dd4b13836d3e12f67d5d08c/n1/research/overlap_adjoint_20261205/overlap_current_products_target_dec23.md), sections Full note (assessed main; status note) — E12.1 only, within the specified physical family.
+- [n1/research/overlap_adjoint_20261205/overlap_local_reviews_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/fa56b8099c8fc6852dd4b13836d3e12f67d5d08c/n1/research/overlap_adjoint_20261205/overlap_local_reviews_dec23.md), sections Full note (assessed main; scope review) — E12.1 only, within the specified physical family.
+- [n1/research/overlap_adjoint_20261205/overlap_local_products_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/fa56b8099c8fc6852dd4b13836d3e12f67d5d08c/n1/research/overlap_adjoint_20261205/overlap_local_products_dec23.md), sections Full note (assessed main; proof note) — E12.1 only, within the specified physical family.
+- [n1/research/overlap_adjoint_20261205/overlap_local_variation_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/fa56b8099c8fc6852dd4b13836d3e12f67d5d08c/n1/research/overlap_adjoint_20261205/overlap_local_variation_dec23.md), sections Full note (assessed main; proof note) — E12.1 only, within the specified physical family.
+- [n1/research/overlap_adjoint_20261205/overlap_local_breaking_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/fa56b8099c8fc6852dd4b13836d3e12f67d5d08c/n1/research/overlap_adjoint_20261205/overlap_local_breaking_dec23.md), sections Full note (assessed main; proof note) — E12.1 only, within the specified physical family.
+- [n1/research/overlap_adjoint_20261205/overlap_local_ward_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/fa56b8099c8fc6852dd4b13836d3e12f67d5d08c/n1/research/overlap_adjoint_20261205/overlap_local_ward_dec23.md), sections Full note (assessed main; proof note) — E12.1 only, within the specified physical family.
+- [n1/research/overlap_adjoint_20261205/overlap_current_products_extension_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/fa56b8099c8fc6852dd4b13836d3e12f67d5d08c/n1/research/overlap_adjoint_20261205/overlap_current_products_extension_dec23.md), sections Full note (assessed main; proof note) — E12.1 only, within the specified physical family.
+- [n1/research/november_majorana_transfer_20261201/wilson_local_products_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/346eedd0689bf41c5c7cc1c4cfdad8554307ae9b/n1/research/november_majorana_transfer_20261201/wilson_local_products_dec23.md), sections Sections 2 and 5, finite slot algebra only (assessed main; proof note) — E12.1 only, within the specified physical family.
+- [n1/milestones/local_products_scope_1_9.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/4923f53fe34ed461f2a901c3c9ad8e4038bf50d3/n1/milestones/local_products_scope_1_9.md), sections 3 and 4 (assessed main; scope review) — Separate assessment of adjoint_overlap E12.1 against the complete criterion.
+#### E12.2
+
+**The full normalized transformation and its operator mixing — 8/5 point (1.6).**
+
+| Route | Part status | Grade | Earned |
+|---|---|---:|---:|
+| Native original | partial | 1/2 | 0.8/1.6 |
+| Native four-corner | partial | 1/2 | 0.8/1.6 |
+| Wilson–Majorana | partial | 1/2 | 0.8/1.6 |
+| Adjoint overlap | partial | 1/2 | 0.8/1.6 |
+
+**Full part acceptance:**
+
+1. Determine the local contact distribution when a renormalized supercurrent collides with each generator of the physical observable algebra and its allowed composite products.
+2. Show that the resulting operation is the intended full supersymmetry transformation, with exact coefficients, fermionic signs, and operator mixing.
+3. Retain improvement/contact-scheme freedom explicitly and prove that it preserves the already fixed physical transformation normalization.
+4. E12.2 requires the full renormalized supercurrent transformation on every physical generator and all allowed products, the complete gauge and fermionic action with mixing and exact coefficients, the physical normalization and its preservation under improvement and changes of contact scheme. A bound for a combination of variations leaves the individual transformation problem open.
+
+**Scope boundary:** E12.2 requires the full renormalized supercurrent transformation on every physical generator and all allowed products, the complete gauge and fermionic action with mixing and exact coefficients, the physical normalization and its preservation under improvement and changes of contact scheme. A bound for a combination of variations leaves the individual transformation problem open.
+
+**Part dependencies:** E12.1
+
+**Native original part acceptance:**
+
+- Fundamental-admissible compact SU(2) links, original based-plaquette matched gauge action, and the native blocked adjoint Majorana fermion.
+- Apply every clause to this regulator and its own sources.
+
+**Assessment:** Inherited input from map 1.8.0. The numerical contact coefficient for one vacuum pairing is not the normalization of every supersymmetry transformation.
+
+Remaining condition: E12.2 requires the full renormalized supercurrent transformation on every physical generator and all allowed products, the complete gauge and fermionic action with mixing and exact coefficients, the physical normalization and its preservation under improvement and changes of contact scheme. A bound for a combination of variations leaves the individual transformation problem open.
+
+Next action: Extend the required estimates to the full parent scope on this route.
+
+**Native four-corner part acceptance:**
+
+- The four-corner gauge action with the same native fermion geometry and its own normalized compact gauge measure; no continuum equivalence is assumed.
+- Apply every clause to this regulator and its own sources.
+
+**Assessment:** Inherited input from map 1.8.0. The numerical contact coefficient for one vacuum pairing is not the normalization of every supersymmetry transformation.
+
+Remaining condition: E12.2 requires the full renormalized supercurrent transformation on every physical generator and all allowed products, the complete gauge and fermionic action with mixing and exact coefficients, the physical normalization and its preservation under improvement and changes of contact scheme. A bound for a combination of variations leaves the individual transformation problem open.
+
+Next action: Extend the required estimates to the full parent scope on this route.
+
+**Wilson–Majorana part acceptance:**
+
+- Ordinary Wilson gauge action and one Wilson adjoint Majorana field. Existing positivity/source results use positive gauge coupling parameter and hopping parameter strictly between zero and one sixth, with the stated physical source algebra and boundary prescription.
+- Apply every clause to this regulator and its own sources.
+
+**Assessment:** Inherited input from map 1.8.0. The numerical contact coefficient for one vacuum pairing is not the normalization of every supersymmetry transformation.
+
+Remaining condition: E12.2 requires the full renormalized supercurrent transformation on every physical generator and all allowed products, the complete gauge and fermionic action with mixing and exact coefficients, the physical normalization and its preservation under improvement and changes of contact scheme. A bound for a combination of variations leaves the individual transformation problem open.
+
+Next action: Separate the renormalized gauge and composite transformations and fix their common physical normalization and allowed improvements.
+
+**Adjoint overlap part acceptance:**
+
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component. Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- Apply every clause to this regulator and its own sources.
+
+**Assessment:** Inherited input from map 1.8.0. No complete renormalized single-supercurrent transformation-contact distribution is determined for the physical generating algebra. New independently reviewed partial supplier: The original full untwisted overlap variation gives explicitly evaluated local transformation contacts for every gauge/gluino generator and ordered composite. Their exact image through every original physical block and the complete nonlinear connected-source Legendre map retains the scalar body, all induced interactions, saturated sectors and the fixed-classical-field gauge response. The original one-leg amputation factor is bounded by 2*b/(b+1).
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+- Use the original zero-center theta-zero massless half-overlap regulator, positive fermion exponent, original charge form and left odd sources, beta>0, all spinor/color fields, smooth bounded real gauge-source insertions and smooth gauge coefficients of every marked observable.
+- The complete undivided source polynomials are integrated before the nilpotent logarithm or inverse is taken. The actual source body is positive and the full integrated two-source matrix has the already reviewed inverse bound 2*b/(b+1); no fixed-field logarithm or inverse on a zero-Pfaffian stratum is used.
+- Every original block averaging-path derivative and noise contact remains. The exact Ward insertion is div S+B with its full differentiated overlap and collar defect; the proof does not replace it by a conserved renormalized current.
+- Marked Legendre differentiation cancels the inverse-map derivative only at fixed classical field. Gauge-source differentiation retains its explicit inverse-Jacobian correction. Smooth gauge-invariant antisymmetric current improvements use the original commuting central differences and thermal continuation.
+
+Outside this part: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.; No E12 completion, new E06 award, conserved continuum supercurrent, vanishing full Ward defect, local higher-vertex bound or charge-operator algebra is inferred.; The exact exterior-polynomial fixtures verify their finite signs and nonlinear responses; they are not a fluctuating continuum proof.
+
+Remaining condition: E12.2 requires the full renormalized supercurrent transformation on every physical generator and all allowed products, the complete gauge and fermionic action with mixing and exact coefficients, the physical normalization and its preservation under improvement and changes of contact scheme. A bound for a combination of variations leaves the individual transformation problem open.
+
+Next action: Separate the renormalized gauge and composite transformations and fix their common physical normalization and allowed improvements.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/full_amputated_susy_contacts_dec07.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9372242928191a9cb2a8d0b2c59df24850197ad7/n1/research/overlap_adjoint_20261205/full_amputated_susy_contacts_dec07.md), sections Complete proof and stated acceptance boundary (assessed main; proof note) — The original full untwisted overlap variation gives explicitly evaluated local transformation contacts for every gauge/gluino generator and ordered composite. Their exact image through every original physical block and the complete nonlinear connected-source Legendre map retains the scalar body, all induced interactions, saturated sectors and the fixed-classical-field gauge response. The original one-leg amputation factor is bounded by 2*b/(b+1). Remaining condition: A renormalized single-supercurrent distribution, common continuum limits for all physical generator/composite contacts, controlled local subtraction and mixing for higher amputated vertices, and their physical transformation normalization remain unproved. The input contact-row norm and higher responses have no new cutoff-uniform bound. The exact finite defect remains, so E12 is not complete.
+- [n1/research/overlap_adjoint_20261205/check_full_amputated_susy_contacts_dec07.py](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9372242928191a9cb2a8d0b2c59df24850197ad7/n1/research/overlap_adjoint_20261205/check_full_amputated_susy_contacts_dec07.py), sections Executed exact finite checks only (assessed main; finite certificate) — The original full untwisted overlap variation gives explicitly evaluated local transformation contacts for every gauge/gluino generator and ordered composite. Their exact image through every original physical block and the complete nonlinear connected-source Legendre map retains the scalar body, all induced interactions, saturated sectors and the fixed-classical-field gauge response. The original one-leg amputation factor is bounded by 2*b/(b+1). Remaining condition: A renormalized single-supercurrent distribution, common continuum limits for all physical generator/composite contacts, controlled local subtraction and mixing for higher amputated vertices, and their physical transformation normalization remain unproved. The input contact-row norm and higher responses have no new cutoff-uniform bound. The exact finite defect remains, so E12 is not complete.
+- [n1/research/overlap_adjoint_20261205/full_amputated_susy_contacts_dec07_checks.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9372242928191a9cb2a8d0b2c59df24850197ad7/n1/research/overlap_adjoint_20261205/full_amputated_susy_contacts_dec07_checks.json), sections Actual executed replay receipt (assessed main; finite certificate) — The original full untwisted overlap variation gives explicitly evaluated local transformation contacts for every gauge/gluino generator and ordered composite. Their exact image through every original physical block and the complete nonlinear connected-source Legendre map retains the scalar body, all induced interactions, saturated sectors and the fixed-classical-field gauge response. The original one-leg amputation factor is bounded by 2*b/(b+1). Remaining condition: A renormalized single-supercurrent distribution, common continuum limits for all physical generator/composite contacts, controlled local subtraction and mixing for higher amputated vertices, and their physical transformation normalization remain unproved. The input contact-row norm and higher responses have no new cutoff-uniform bound. The exact finite defect remains, so E12 is not complete.
+- [n1/research/overlap_adjoint_20261205/full_amputated_susy_contacts_dec07_sources.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9372242928191a9cb2a8d0b2c59df24850197ad7/n1/research/overlap_adjoint_20261205/full_amputated_susy_contacts_dec07_sources.json), sections Immutable source identity manifest (assessed main; finite certificate) — The original full untwisted overlap variation gives explicitly evaluated local transformation contacts for every gauge/gluino generator and ordered composite. Their exact image through every original physical block and the complete nonlinear connected-source Legendre map retains the scalar body, all induced interactions, saturated sectors and the fixed-classical-field gauge response. The original one-leg amputation factor is bounded by 2*b/(b+1). Remaining condition: A renormalized single-supercurrent distribution, common continuum limits for all physical generator/composite contacts, controlled local subtraction and mixing for higher amputated vertices, and their physical transformation normalization remain unproved. The input contact-row norm and higher responses have no new cutoff-uniform bound. The exact finite defect remains, so E12 is not complete.
+- [n1/research/overlap_adjoint_20261205/full_amputated_susy_contacts_dec07_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9372242928191a9cb2a8d0b2c59df24850197ad7/n1/research/overlap_adjoint_20261205/full_amputated_susy_contacts_dec07_review.md), sections Distinct internal AI analytic review (assessed main; scope review) — The original full untwisted overlap variation gives explicitly evaluated local transformation contacts for every gauge/gluino generator and ordered composite. Their exact image through every original physical block and the complete nonlinear connected-source Legendre map retains the scalar body, all induced interactions, saturated sectors and the fixed-classical-field gauge response. The original one-leg amputation factor is bounded by 2*b/(b+1). Remaining condition: A renormalized single-supercurrent distribution, common continuum limits for all physical generator/composite contacts, controlled local subtraction and mixing for higher amputated vertices, and their physical transformation normalization remain unproved. The input contact-row norm and higher responses have no new cutoff-uniform bound. The exact finite defect remains, so E12 is not complete.
+- [n1/research/overlap_adjoint_20261205/full_amputated_susy_contacts_dec07_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9372242928191a9cb2a8d0b2c59df24850197ad7/n1/research/overlap_adjoint_20261205/full_amputated_susy_contacts_dec07_scope_review.md), sections Full unchanged criterion and default partial recommendation (assessed main; scope review) — The original full untwisted overlap variation gives explicitly evaluated local transformation contacts for every gauge/gluino generator and ordered composite. Their exact image through every original physical block and the complete nonlinear connected-source Legendre map retains the scalar body, all induced interactions, saturated sectors and the fixed-classical-field gauge response. The original one-leg amputation factor is bounded by 2*b/(b+1). Remaining condition: A renormalized single-supercurrent distribution, common continuum limits for all physical generator/composite contacts, controlled local subtraction and mixing for higher amputated vertices, and their physical transformation normalization remain unproved. The input contact-row norm and higher responses have no new cutoff-uniform bound. The exact finite defect remains, so E12 is not complete.
+
 ### E13
 
 **Construct overlapping multi-current products and their local algebra contacts — 2 points.**
 
 | Route | Status | Grade | Earned | Closure evidence availability |
 |---|---|---:|---:|---|
-| Native original | open | 0 | 0/2 | Not closed |
-| Native four-corner | open | 0 | 0/2 | Not closed |
-| Wilson–Majorana | partial | 1/2 | 1/2 | Assessed main |
-| Adjoint overlap | partial | 1/2 | 1/2 | Assessed main |
+| Native original | open | sum of parts | 0/2 | Not closed |
+| Native four-corner | open | sum of parts | 0/2 | Not closed |
+| Wilson–Majorana | partial | sum of parts | 1.2/2 | Assessed main |
+| Adjoint overlap | partial | sum of parts | 1.2/2 | Assessed main |
 
 **Full credit requires:**
 
@@ -9012,6 +9404,212 @@ Next route action: Bound the original current/three-gluino coefficients and thei
 
 - [n1/supercurrent_contact_subtraction.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/supercurrent_contact_subtraction.md), sections full note (assessed main; proof note) — Only one current pairing is controlled; no complete overlapping multi-current hierarchy is proved.
 - [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
+**Versioned atomic credit within this unchanged parent:**
+
+Both stages must agree on the common domain and establish the full original acceptance. A direct proof of the entire parent also discharges both. Only leaf grades earn points. The aggregate assessment and its gaps above are historical. See the route decisions below.
+
+The parent acceptance and original aggregate route records above are retained. Each leaf part earns its weight times its grade; the parent is not counted again.
+
+#### E13.1
+
+**Multiple currents and consistent diagonal extensions — 2/5 point (0.4).**
+
+| Route | Part status | Grade | Earned |
+|---|---|---:|---:|
+| Native original | open | 0 | 0/0.4 |
+| Native four-corner | open | 0 | 0/0.4 |
+| Wilson–Majorana | complete | 1 | 0.4/0.4 |
+| Adjoint overlap | complete | 1 | 0.4/0.4 |
+
+**Full part acceptance:**
+
+1. For each first leaf require one specified simultaneous vanishing-spacing, expanding-volume thermal sequence with logarithmic bare coupling and a stated mass domain reaching arbitrarily small bare masses. Use the original normalized gauge and single adjoint Majorana integral, with its sign and original denominator, both chiralities and the complete undivided coefficients where a matrix is singular. Use physical row and operator weights without an additional cutoff-dependent suppression. Include the specified physical grid and paths, bounded tests of any fixed finite list of terminal gauge edges, all six curvature planes, and arbitrary fixed numbers of equations and ordinary gluinos. Give estimates on smooth compactly supported **joint** spacetime tests with explicit derivative orders, uniform at fixed support, degree and the declared mass domain. Include the original equation self-contact prescription. A finite identity, a smooth-background estimate, a condition on the number of saturated sources, or the limit of an individually fitted vacuum subtraction cannot discharge a leaf. Identify any physical mass limitation. The three first leaves have the following **additional** requirements. Shared elementary inputs or a closure under D02.1 or E07.1 do not themselves discharge any of these requirements. For all three leaves the prior route-specific results are inputs only. They receive no second award. An estimate on one route requires its own proof or an explicit verified comparison on another.
+2. In the original normalization determine a nonzero singular contribution or lower bound for a tested unmodified pair of physical currents, including the charge transpose, spin projection and physical power of the spacing. A bound on a positive majorant alone does not meet this requirement.
+3. Extend arbitrary fixed products of those currents, starting with two, with all the elementary spectators of §2 in the same measure. Use one local prescription independent of the choice of spectators. Keep current pairs with no equation partner, all unsaturated minors and the signed mixed contacts. Give their distributional limits and a nonzero mixed two-current test. Prove compatibility under nested and intersecting subtractions and agreement away from the added collision sets. One current with polynomial spectators or the saturated equation determinant alone does not suffice.
+
+**Scope boundary:** E13.2 requires the entire renormalized multi-current hierarchy on the target physical trajectory, including all overlapping limits and identification of the current-current contact with the stress tensor, gauge, derivative, improvement and possible surface terms. The complete original current-current contact and every extension must agree in the same prescription on their common physical domain, including after any change of method. The local distributional result alone gives no Hilbert-space charge algebra.
+
+**Part dependencies:** None.
+
+**Native original part acceptance:**
+
+- Fundamental-admissible compact SU(2) links, original based-plaquette matched gauge action, and the native blocked adjoint Majorana fermion.
+- Apply every clause to this regulator and its own sources.
+
+**Assessment:** Inherited input from map 1.8.0. A four-fermion source bound or an ordinary classical closure calculation is not a renormalized current-current operator identity.
+
+Remaining condition: Supply every first-stage clause in the specified normalized law.
+
+Next action: Construct the two-supercurrent source functional in the common scheme and classify/test its collision distributions before taking spatial charge limits.
+
+**Native four-corner part acceptance:**
+
+- The four-corner gauge action with the same native fermion geometry and its own normalized compact gauge measure; no continuum equivalence is assumed.
+- Apply every clause to this regulator and its own sources.
+
+**Assessment:** Inherited input from map 1.8.0. A four-fermion source bound or an ordinary classical closure calculation is not a renormalized current-current operator identity.
+
+Remaining condition: Supply every first-stage clause in the specified normalized law.
+
+Next action: Construct the two-supercurrent source functional in the common scheme and classify/test its collision distributions before taking spatial charge limits.
+
+**Wilson–Majorana part acceptance:**
+
+- Ordinary Wilson gauge action and one Wilson adjoint Majorana field. Existing positivity/source results use positive gauge coupling parameter and hopping parameter strictly between zero and one sixth, with the stated physical source algebra and boundary prescription.
+- Apply every clause to this regulator and its own sources.
+
+**Assessment:** The original raw product at zero bare mass has a positive inverse-cube lower bound on the gamma-traceless subspace. All fixed current degrees have compatible local extensions with unsaturated minors and a nonzero mixed two-current test.
+
+Hypothesis checks:
+
+- Signed thermal Wilson cubes with original negative exponent, Z1, time-last paths and the shrinking interval ending at bare zero. Retain undivided coefficients on the exceptional fields.
+- The signed polynomial replacement is applied after exact equation contacts. The path count and observed Fourier norm are uniform at fixed orders.
+- Retain the original current weights and charge transpose. Bounds hold on joint test balls with the specified physical gauge observations. No claim of an exact raw residue.
+
+Outside this part: No stress-tensor or surface-term identification, physical normalization or unrestricted critical current algebra.
+
+Next action: Identify the complete current-current stress and improvement contact in a single prescription on the interacting trajectory.
+
+Closure evidence:
+
+- [n1/research/november_majorana_transfer_20261201/wilson_current_products_target_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/346eedd0689bf41c5c7cc1c4cfdad8554307ae9b/n1/research/november_majorana_transfer_20261201/wilson_current_products_target_dec23.md), sections Full note (assessed main; status note) — E13.1 only, within the specified physical family.
+- [n1/research/november_majorana_transfer_20261201/wilson_local_reviews_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/346eedd0689bf41c5c7cc1c4cfdad8554307ae9b/n1/research/november_majorana_transfer_20261201/wilson_local_reviews_dec23.md), sections Full note (assessed main; scope review) — E13.1 only, within the specified physical family.
+- [n1/research/november_majorana_transfer_20261201/wilson_current_products_polynomial_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/346eedd0689bf41c5c7cc1c4cfdad8554307ae9b/n1/research/november_majorana_transfer_20261201/wilson_current_products_polynomial_dec23.md), sections Full note (assessed main; proof note) — E13.1 only, within the specified physical family.
+- [n1/research/november_majorana_transfer_20261201/wilson_current_products_pole_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/346eedd0689bf41c5c7cc1c4cfdad8554307ae9b/n1/research/november_majorana_transfer_20261201/wilson_current_products_pole_dec23.md), sections Full note (assessed main; proof note) — E13.1 only, within the specified physical family.
+- [n1/research/november_majorana_transfer_20261201/wilson_current_products_extension_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/346eedd0689bf41c5c7cc1c4cfdad8554307ae9b/n1/research/november_majorana_transfer_20261201/wilson_current_products_extension_dec23.md), sections Full note (assessed main; proof note) — E13.1 only, within the specified physical family.
+- [n1/research/november_majorana_transfer_20261201/wilson_current_products_mixed_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/346eedd0689bf41c5c7cc1c4cfdad8554307ae9b/n1/research/november_majorana_transfer_20261201/wilson_current_products_mixed_dec23.md), sections Full note (assessed main; proof note) — E13.1 only, within the specified physical family.
+- [n1/milestones/local_products_scope_1_9.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/4923f53fe34ed461f2a901c3c9ad8e4038bf50d3/n1/milestones/local_products_scope_1_9.md), sections 2 and 4 (assessed main; scope review) — Separate assessment of wilson_majorana E13.1 against the complete criterion.
+
+**Adjoint overlap part acceptance:**
+
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component. Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- Apply every clause to this regulator and its own sources.
+
+**Assessment:** The original positive-mass current product has inverse-cube residue 24 I_m times the gamma-traceless projection, with I_m > 1/14. All fixed current degrees have compatible local extensions with unsaturated minors and a nonzero mixed two-current test.
+
+Hypothesis checks:
+
+- Thermal half overlap with positive exponent, original convolution and same-mass Z_m. Six-run physical probes at beta^(-1/4) <= m <= 1. The physical ratio m/a diverges.
+- Use the actual localized overlap polynomial, marked-kernel estimates, segment replacement and clover placements. The common slot algebra imports no Wilson integral estimate.
+- Retain the original current weights and charge transpose. Bounds hold on joint test balls with the specified physical gauge observations. Only the Hermitian part is established at zero mass.
+
+Outside this part: No stress-tensor or surface-term identification, physical normalization or unrestricted critical current algebra.
+
+Next action: Identify the complete current-current stress and improvement contact in a single prescription on the interacting trajectory.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_current_products_target_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/fa56b8099c8fc6852dd4b13836d3e12f67d5d08c/n1/research/overlap_adjoint_20261205/overlap_current_products_target_dec23.md), sections Full note (assessed main; status note) — E13.1 only, within the specified physical family.
+- [n1/research/overlap_adjoint_20261205/overlap_local_reviews_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/fa56b8099c8fc6852dd4b13836d3e12f67d5d08c/n1/research/overlap_adjoint_20261205/overlap_local_reviews_dec23.md), sections Full note (assessed main; scope review) — E13.1 only, within the specified physical family.
+- [n1/research/overlap_adjoint_20261205/overlap_current_products_low_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/fa56b8099c8fc6852dd4b13836d3e12f67d5d08c/n1/research/overlap_adjoint_20261205/overlap_current_products_low_dec23.md), sections Full note (assessed main; proof note) — E13.1 only, within the specified physical family.
+- [n1/research/overlap_adjoint_20261205/overlap_current_products_residue_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/fa56b8099c8fc6852dd4b13836d3e12f67d5d08c/n1/research/overlap_adjoint_20261205/overlap_current_products_residue_dec23.md), sections Full note (assessed main; proof note) — E13.1 only, within the specified physical family.
+- [n1/research/overlap_adjoint_20261205/overlap_current_products_extension_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/fa56b8099c8fc6852dd4b13836d3e12f67d5d08c/n1/research/overlap_adjoint_20261205/overlap_current_products_extension_dec23.md), sections Full note (assessed main; proof note) — E13.1 only, within the specified physical family.
+- [n1/milestones/local_products_scope_1_9.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/4923f53fe34ed461f2a901c3c9ad8e4038bf50d3/n1/milestones/local_products_scope_1_9.md), sections 3 and 4 (assessed main; scope review) — Separate assessment of adjoint_overlap E13.1 against the complete criterion.
+#### E13.2
+
+**Stress tensor, surface terms and complete renormalized current products — 8/5 point (1.6).**
+
+| Route | Part status | Grade | Earned |
+|---|---|---:|---:|
+| Native original | open | 0 | 0/1.6 |
+| Native four-corner | open | 0 | 0/1.6 |
+| Wilson–Majorana | partial | 1/2 | 0.8/1.6 |
+| Adjoint overlap | partial | 1/2 | 0.8/1.6 |
+
+**Full part acceptance:**
+
+1. Renormalize products with two and then arbitrary finitely many supercurrent insertions on coincident and nested collision diagonals.
+2. Determine the local current-current contact that supplies the stress tensor and all gauge, derivative, improvement, or possible surface terms.
+3. Prove compatibility of different collision orders and overlapping subtractions. This is local distributional data; charge-operator anticommutators on a common Hilbert domain are counted separately in gate F.
+4. E13.2 requires the entire renormalized multi-current hierarchy on the target physical trajectory, including all overlapping limits and identification of the current-current contact with the stress tensor, gauge, derivative, improvement and possible surface terms. The complete original current-current contact and every extension must agree in the same prescription on their common physical domain, including after any change of method. The local distributional result alone gives no Hilbert-space charge algebra.
+
+**Scope boundary:** E13.2 requires the entire renormalized multi-current hierarchy on the target physical trajectory, including all overlapping limits and identification of the current-current contact with the stress tensor, gauge, derivative, improvement and possible surface terms. The complete original current-current contact and every extension must agree in the same prescription on their common physical domain, including after any change of method. The local distributional result alone gives no Hilbert-space charge algebra.
+
+**Part dependencies:** E13.1
+
+**Native original part acceptance:**
+
+- Fundamental-admissible compact SU(2) links, original based-plaquette matched gauge action, and the native blocked adjoint Majorana fermion.
+- Apply every clause to this regulator and its own sources.
+
+**Assessment:** Inherited input from map 1.8.0. A four-fermion source bound or an ordinary classical closure calculation is not a renormalized current-current operator identity.
+
+Remaining condition: E13.2 requires the entire renormalized multi-current hierarchy on the target physical trajectory, including all overlapping limits and identification of the current-current contact with the stress tensor, gauge, derivative, improvement and possible surface terms. The complete original current-current contact and every extension must agree in the same prescription on their common physical domain, including after any change of method. The local distributional result alone gives no Hilbert-space charge algebra.
+
+Next action: Extend the required estimates to the full parent scope on this route.
+
+**Native four-corner part acceptance:**
+
+- The four-corner gauge action with the same native fermion geometry and its own normalized compact gauge measure; no continuum equivalence is assumed.
+- Apply every clause to this regulator and its own sources.
+
+**Assessment:** Inherited input from map 1.8.0. A four-fermion source bound or an ordinary classical closure calculation is not a renormalized current-current operator identity.
+
+Remaining condition: E13.2 requires the entire renormalized multi-current hierarchy on the target physical trajectory, including all overlapping limits and identification of the current-current contact with the stress tensor, gauge, derivative, improvement and possible surface terms. The complete original current-current contact and every extension must agree in the same prescription on their common physical domain, including after any change of method. The local distributional result alone gives no Hilbert-space charge algebra.
+
+Next action: Extend the required estimates to the full parent scope on this route.
+
+**Wilson–Majorana part acceptance:**
+
+- Ordinary Wilson gauge action and one Wilson adjoint Majorana field. Existing positivity/source results use positive gauge coupling parameter and hopping parameter strictly between zero and one sixth, with the stated physical source algebra and boundary prescription.
+- Apply every clause to this regulator and its own sources.
+
+**Assessment:** Inherited input from map 1.8.0. A four-fermion source bound or an ordinary classical closure calculation is not a renormalized current-current operator identity. New independently reviewed partial supplier: The original negative-exponent Wilson source now has complete double-current nonlinear Legendre contacts, including its scalar body, all ordered marks, gauge responses and inverse-Hessian exchange. The stress-shaped bosonic contact coefficient is -2 in the original coupling-times-current-variation convention. The first possible exchange has degree four with its full negative sign. Every proper b>=3 coarse gauge fiber has positive original massless vacuum body, and the source inverse obeys ||G_b^(-1)||<=2b(m+8)/[(m+8)(b-1)+2], giving explicit quartic amplification.
+
+Hypothesis checks:
+
+- Keep the original Wilson Q lambda=-gamma(F)xi/g, full negative exponent, scalar body, complete spinors, full compact gauge field and every source-saturated stratum.
+- The conditional-fiber positivity proof uses an actual local noncommuting plaquette configuration inside each b>=3 coarse cell, leaving every prescribed coarse link intact.
+- All nilpotent source inverses terminate. The quartic exchange bound is 6*[2b(m+8)/((m+8)(b-1)+2)]^5 and does not bound its input current amplitudes.
+
+Outside this part: No E13 completion, extra E12/E06 credit, nonzero physical quartic witness, physical stress-tensor identification or charge algebra.; The explicit positive Gaussian-mixture counterexample prevents inferring an unintegrated kinetic next-input estimate from the source covariance.
+
+Remaining condition: E13.2 requires the entire renormalized multi-current hierarchy on the target physical trajectory, including all overlapping limits and identification of the current-current contact with the stress tensor, gauge, derivative, improvement and possible surface terms. The complete original current-current contact and every extension must agree in the same prescription on their common physical domain, including after any change of method. The local distributional result alone gives no Hilbert-space charge algebra.
+
+Next action: Identify the complete current-current stress and improvement contact in a single prescription on the interacting trajectory.
+
+Closure evidence:
+
+- [n1/research/november_majorana_transfer_20261201/wilson_double_current_contacts_dec09.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/20c81a7a584bd7bbb7f075150311114b44cb6b7f/n1/research/november_majorana_transfer_20261201/wilson_double_current_contacts_dec09.md), sections Complete original Wilson two-current nonlinear Legendre contacts and inverse-Hessian exchange (assessed main; proof note) — The original negative-exponent Wilson source now has complete double-current nonlinear Legendre contacts, including its scalar body, all ordered marks, gauge responses and inverse-Hessian exchange. The stress-shaped bosonic contact coefficient is -2 in the original coupling-times-current-variation convention. The first possible exchange has degree four with its full negative sign. Every proper b>=3 coarse gauge fiber has positive original massless vacuum body, and the source inverse obeys ||G_b^(-1)||<=2b(m+8)/[(m+8)(b-1)+2], giving explicit quartic amplification. Remaining condition: Renormalized multi-current distributions, uniform physical current/three-gluino amplitudes, compatible local collision subtractions, critical tuning and the continuum current algebra remain unproved. Source covariance closure is not Wilsonian kinetic closure.
+- [n1/research/november_majorana_transfer_20261201/wilson_conditional_quadratic_domain_dec09.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/20c81a7a584bd7bbb7f075150311114b44cb6b7f/n1/research/november_majorana_transfer_20261201/wilson_conditional_quadratic_domain_dec09.md), sections Actual conditional gauge-fiber positivity and full original covariance inverse bounds (assessed main; proof note) — The original negative-exponent Wilson source now has complete double-current nonlinear Legendre contacts, including its scalar body, all ordered marks, gauge responses and inverse-Hessian exchange. The stress-shaped bosonic contact coefficient is -2 in the original coupling-times-current-variation convention. The first possible exchange has degree four with its full negative sign. Every proper b>=3 coarse gauge fiber has positive original massless vacuum body, and the source inverse obeys ||G_b^(-1)||<=2b(m+8)/[(m+8)(b-1)+2], giving explicit quartic amplification. Remaining condition: Renormalized multi-current distributions, uniform physical current/three-gluino amplitudes, compatible local collision subtractions, critical tuning and the continuum current algebra remain unproved. Source covariance closure is not Wilsonian kinetic closure.
+- [n1/research/november_majorana_transfer_20261201/check_wilson_contacts_dec09.py](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/20c81a7a584bd7bbb7f075150311114b44cb6b7f/n1/research/november_majorana_transfer_20261201/check_wilson_contacts_dec09.py), sections Complete negative-exponent exterior, contact and geometry fixtures (assessed main; finite certificate) — The original negative-exponent Wilson source now has complete double-current nonlinear Legendre contacts, including its scalar body, all ordered marks, gauge responses and inverse-Hessian exchange. The stress-shaped bosonic contact coefficient is -2 in the original coupling-times-current-variation convention. The first possible exchange has degree four with its full negative sign. Every proper b>=3 coarse gauge fiber has positive original massless vacuum body, and the source inverse obeys ||G_b^(-1)||<=2b(m+8)/[(m+8)(b-1)+2], giving explicit quartic amplification. Remaining condition: Renormalized multi-current distributions, uniform physical current/three-gluino amplitudes, compatible local collision subtractions, critical tuning and the continuum current algebra remain unproved. Source covariance closure is not Wilsonian kinetic closure.
+- [n1/research/november_majorana_transfer_20261201/wilson_contacts_check_dec09.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/20c81a7a584bd7bbb7f075150311114b44cb6b7f/n1/research/november_majorana_transfer_20261201/wilson_contacts_check_dec09.json), sections 992 exact assertions including five immutable source audits (assessed main; finite certificate) — The original negative-exponent Wilson source now has complete double-current nonlinear Legendre contacts, including its scalar body, all ordered marks, gauge responses and inverse-Hessian exchange. The stress-shaped bosonic contact coefficient is -2 in the original coupling-times-current-variation convention. The first possible exchange has degree four with its full negative sign. Every proper b>=3 coarse gauge fiber has positive original massless vacuum body, and the source inverse obeys ||G_b^(-1)||<=2b(m+8)/[(m+8)(b-1)+2], giving explicit quartic amplification. Remaining condition: Renormalized multi-current distributions, uniform physical current/three-gluino amplitudes, compatible local collision subtractions, critical tuning and the continuum current algebra remain unproved. Source covariance closure is not Wilsonian kinetic closure.
+- [n1/research/november_majorana_transfer_20261201/wilson_contacts_sources_dec09.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/20c81a7a584bd7bbb7f075150311114b44cb6b7f/n1/research/november_majorana_transfer_20261201/wilson_contacts_sources_dec09.json), sections Immutable original source and inspected November marked-reading inputs (assessed main; finite certificate) — The original negative-exponent Wilson source now has complete double-current nonlinear Legendre contacts, including its scalar body, all ordered marks, gauge responses and inverse-Hessian exchange. The stress-shaped bosonic contact coefficient is -2 in the original coupling-times-current-variation convention. The first possible exchange has degree four with its full negative sign. Every proper b>=3 coarse gauge fiber has positive original massless vacuum body, and the source inverse obeys ||G_b^(-1)||<=2b(m+8)/[(m+8)(b-1)+2], giving explicit quartic amplification. Remaining condition: Renormalized multi-current distributions, uniform physical current/three-gluino amplitudes, compatible local collision subtractions, critical tuning and the continuum current algebra remain unproved. Source covariance closure is not Wilsonian kinetic closure.
+- [n1/research/november_majorana_transfer_20261201/wilson_double_current_contacts_dec09_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/20c81a7a584bd7bbb7f075150311114b44cb6b7f/n1/research/november_majorana_transfer_20261201/wilson_double_current_contacts_dec09_review.md), sections Distinct internal AI analytic review (assessed main; scope review) — The original negative-exponent Wilson source now has complete double-current nonlinear Legendre contacts, including its scalar body, all ordered marks, gauge responses and inverse-Hessian exchange. The stress-shaped bosonic contact coefficient is -2 in the original coupling-times-current-variation convention. The first possible exchange has degree four with its full negative sign. Every proper b>=3 coarse gauge fiber has positive original massless vacuum body, and the source inverse obeys ||G_b^(-1)||<=2b(m+8)/[(m+8)(b-1)+2], giving explicit quartic amplification. Remaining condition: Renormalized multi-current distributions, uniform physical current/three-gluino amplitudes, compatible local collision subtractions, critical tuning and the continuum current algebra remain unproved. Source covariance closure is not Wilsonian kinetic closure.
+- [n1/research/november_majorana_transfer_20261201/wilson_double_current_contacts_dec09_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/20c81a7a584bd7bbb7f075150311114b44cb6b7f/n1/research/november_majorana_transfer_20261201/wilson_double_current_contacts_dec09_scope_review.md), sections Full unchanged E13 acceptance and partial-only recommendation (assessed main; scope review) — The original negative-exponent Wilson source now has complete double-current nonlinear Legendre contacts, including its scalar body, all ordered marks, gauge responses and inverse-Hessian exchange. The stress-shaped bosonic contact coefficient is -2 in the original coupling-times-current-variation convention. The first possible exchange has degree four with its full negative sign. Every proper b>=3 coarse gauge fiber has positive original massless vacuum body, and the source inverse obeys ||G_b^(-1)||<=2b(m+8)/[(m+8)(b-1)+2], giving explicit quartic amplification. Remaining condition: Renormalized multi-current distributions, uniform physical current/three-gluino amplitudes, compatible local collision subtractions, critical tuning and the continuum current algebra remain unproved. Source covariance closure is not Wilsonian kinetic closure.
+
+**Adjoint overlap part acceptance:**
+
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component. Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- Apply every clause to this regulator and its own sources.
+
+**Assessment:** Inherited input from map 1.8.0. No compatible renormalized overlapping multi-supercurrent products and local algebra/stress contacts are constructed. New independently reviewed partial supplier: The actual full marked source functional now has a complete two-current nonlinear Legendre collision identity, retaining the inverse source Hessian exchange, absolute scalar body, fixed-classical-field gauge response and compatible ordered further marks. In the original adjoint retained coordinates with gauge-invariant current and gauge sources, the exchange has no degree-zero or degree-two terms. Its explicit fourth-degree coefficient uses the original current/three-gluino amplitudes and five inverse quadratic factors, with fourth-derivative amplification at most 6*(2*b/(b+1))^5 <= 192.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+- Use the original massless zero-center theta-zero half-normalized overlap Majorana theory, positive fermion exponent, thermal seam, smooth supported gauge weight, all spinor/color coordinates and all source-saturated components at every original ternary blocking depth.
+- Integrate the undivided complete Pfaffian-minor polynomial before taking the source logarithm or inverse. The marked body has positive unmarked scalar and the original integrated source Jacobian has inverse bound 2*b/(b+1); all nilpotent inverses terminate.
+- The degree-zero and degree-two exchange vanish only for original uncontracted adjoint retained coordinates or complete common-anchor adjoint coordinates with gauge-invariant current and real gauge sources. Gauge-dependent dressing into a singlet need not preserve that filtration.
+- The exact Ward insertion remains div S+B, including the differentiated overlap, cubic and weighted collar terms. Every moving physical block row, scalar normalization response and inverse-Hessian derivative remains in the contact identity.
+
+Outside this part: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.; No E13 completion, additional E12/E06 award, renormalized stress tensor, nonzero physical quartic witness, vanishing full regulator defect, continuum multi-current theorem or charge algebra is inferred.; The 804 exact exterior/Clifford assertions check finite algebra, including singular-source fixtures; they are not a physical Haar simulation or uniform continuum input bound.
+
+Remaining condition: E13.2 requires the entire renormalized multi-current hierarchy on the target physical trajectory, including all overlapping limits and identification of the current-current contact with the stress tensor, gauge, derivative, improvement and possible surface terms. The complete original current-current contact and every extension must agree in the same prescription on their common physical domain, including after any change of method. The local distributional result alone gives no Hilbert-space charge algebra.
+
+Next action: Identify the complete current-current stress and improvement contact in a single prescription on the interacting trajectory.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/double_current_legendre_contacts_dec08.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/70371bd99a821602873a860955de379cfad1a691/n1/research/overlap_adjoint_20261205/double_current_legendre_contacts_dec08.md), sections Complete written theorem and its explicit acceptance boundary (assessed main; proof note) — The actual full marked source functional now has a complete two-current nonlinear Legendre collision identity, retaining the inverse source Hessian exchange, absolute scalar body, fixed-classical-field gauge response and compatible ordered further marks. In the original adjoint retained coordinates with gauge-invariant current and gauge sources, the exchange has no degree-zero or degree-two terms. Its explicit fourth-degree coefficient uses the original current/three-gluino amplitudes and five inverse quadratic factors, with fourth-derivative amplification at most 6*(2*b/(b+1))^5 <= 192. Remaining condition: Renormalized multi-current distributions, a common continuum current normalization, uniform physical bounds on the current/three-gluino amplitudes, controlled local collision subtractions and nested-diagonal limits remain unproved. The exact original Ward defect remains. The finite stress-shaped contact does not identify a renormalized stress tensor or establish a physical charge algebra; the fourth-degree physical coefficient is not proved nonzero.
+- [n1/research/overlap_adjoint_20261205/check_double_current_legendre_contacts_dec08.py](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/70371bd99a821602873a860955de379cfad1a691/n1/research/overlap_adjoint_20261205/check_double_current_legendre_contacts_dec08.py), sections Executed finite exact checks only (assessed main; finite certificate) — The actual full marked source functional now has a complete two-current nonlinear Legendre collision identity, retaining the inverse source Hessian exchange, absolute scalar body, fixed-classical-field gauge response and compatible ordered further marks. In the original adjoint retained coordinates with gauge-invariant current and gauge sources, the exchange has no degree-zero or degree-two terms. Its explicit fourth-degree coefficient uses the original current/three-gluino amplitudes and five inverse quadratic factors, with fourth-derivative amplification at most 6*(2*b/(b+1))^5 <= 192. Remaining condition: Renormalized multi-current distributions, a common continuum current normalization, uniform physical bounds on the current/three-gluino amplitudes, controlled local collision subtractions and nested-diagonal limits remain unproved. The exact original Ward defect remains. The finite stress-shaped contact does not identify a renormalized stress tensor or establish a physical charge algebra; the fourth-degree physical coefficient is not proved nonzero.
+- [n1/research/overlap_adjoint_20261205/double_current_legendre_contacts_dec08_checks.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/70371bd99a821602873a860955de379cfad1a691/n1/research/overlap_adjoint_20261205/double_current_legendre_contacts_dec08_checks.json), sections Actual reproducible finite replay receipt (assessed main; finite certificate) — The actual full marked source functional now has a complete two-current nonlinear Legendre collision identity, retaining the inverse source Hessian exchange, absolute scalar body, fixed-classical-field gauge response and compatible ordered further marks. In the original adjoint retained coordinates with gauge-invariant current and gauge sources, the exchange has no degree-zero or degree-two terms. Its explicit fourth-degree coefficient uses the original current/three-gluino amplitudes and five inverse quadratic factors, with fourth-derivative amplification at most 6*(2*b/(b+1))^5 <= 192. Remaining condition: Renormalized multi-current distributions, a common continuum current normalization, uniform physical bounds on the current/three-gluino amplitudes, controlled local collision subtractions and nested-diagonal limits remain unproved. The exact original Ward defect remains. The finite stress-shaped contact does not identify a renormalized stress tensor or establish a physical charge algebra; the fourth-degree physical coefficient is not proved nonzero.
+- [n1/research/overlap_adjoint_20261205/double_current_legendre_contacts_dec08_sources.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/70371bd99a821602873a860955de379cfad1a691/n1/research/overlap_adjoint_20261205/double_current_legendre_contacts_dec08_sources.json), sections Immutable source and output identities (assessed main; finite certificate) — The actual full marked source functional now has a complete two-current nonlinear Legendre collision identity, retaining the inverse source Hessian exchange, absolute scalar body, fixed-classical-field gauge response and compatible ordered further marks. In the original adjoint retained coordinates with gauge-invariant current and gauge sources, the exchange has no degree-zero or degree-two terms. Its explicit fourth-degree coefficient uses the original current/three-gluino amplitudes and five inverse quadratic factors, with fourth-derivative amplification at most 6*(2*b/(b+1))^5 <= 192. Remaining condition: Renormalized multi-current distributions, a common continuum current normalization, uniform physical bounds on the current/three-gluino amplitudes, controlled local collision subtractions and nested-diagonal limits remain unproved. The exact original Ward defect remains. The finite stress-shaped contact does not identify a renormalized stress tensor or establish a physical charge algebra; the fourth-degree physical coefficient is not proved nonzero.
+- [n1/research/overlap_adjoint_20261205/double_current_legendre_contacts_dec08_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/70371bd99a821602873a860955de379cfad1a691/n1/research/overlap_adjoint_20261205/double_current_legendre_contacts_dec08_review.md), sections Distinct internal AI analytic review (assessed main; scope review) — The actual full marked source functional now has a complete two-current nonlinear Legendre collision identity, retaining the inverse source Hessian exchange, absolute scalar body, fixed-classical-field gauge response and compatible ordered further marks. In the original adjoint retained coordinates with gauge-invariant current and gauge sources, the exchange has no degree-zero or degree-two terms. Its explicit fourth-degree coefficient uses the original current/three-gluino amplitudes and five inverse quadratic factors, with fourth-derivative amplification at most 6*(2*b/(b+1))^5 <= 192. Remaining condition: Renormalized multi-current distributions, a common continuum current normalization, uniform physical bounds on the current/three-gluino amplitudes, controlled local collision subtractions and nested-diagonal limits remain unproved. The exact original Ward defect remains. The finite stress-shaped contact does not identify a renormalized stress tensor or establish a physical charge algebra; the fourth-degree physical coefficient is not proved nonzero.
+- [n1/research/overlap_adjoint_20261205/double_current_legendre_contacts_dec08_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/70371bd99a821602873a860955de379cfad1a691/n1/research/overlap_adjoint_20261205/double_current_legendre_contacts_dec08_scope_review.md), sections Every unchanged acceptance clause and default partial recommendation (assessed main; scope review) — The actual full marked source functional now has a complete two-current nonlinear Legendre collision identity, retaining the inverse source Hessian exchange, absolute scalar body, fixed-classical-field gauge response and compatible ordered further marks. In the original adjoint retained coordinates with gauge-invariant current and gauge sources, the exchange has no degree-zero or degree-two terms. Its explicit fourth-degree coefficient uses the original current/three-gluino amplitudes and five inverse quadratic factors, with fourth-derivative amplification at most 6*(2*b/(b+1))^5 <= 192. Remaining condition: Renormalized multi-current distributions, a common continuum current normalization, uniform physical bounds on the current/three-gluino amplitudes, controlled local collision subtractions and nested-diagonal limits remain unproved. The exact original Ward defect remains. The finite stress-shaped contact does not identify a renormalized stress tensor or establish a physical charge algebra; the fourth-degree physical coefficient is not proved nonzero.
 
 ### E14
 

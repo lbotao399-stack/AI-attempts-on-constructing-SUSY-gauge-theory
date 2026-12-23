@@ -526,3 +526,45 @@ made for the critical trajectory, interacting continuum, renormalized
 operator equations or vacuum. The generated assessment records the
 implementation review state and the independent code review pin upon
 acceptance.
+
+## Version 1.9.0 — 23 December 2026 UTC
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, implementation.
+Input main **4923f53fe34ed461f2a901c3c9ad8e4038bf50d3**,
+milestone tree **c9350113f57dbfec21769d0bb5371799a1b21f07**.
+[The frozen 1.8.0 files](history/map_1_8_0/) include the final
+[ledger](history/map_1_8_0/ledger.json) and
+[assessment](history/map_1_8_0/assessment.json), blobs
+**edf4fd270222e0da120ab733e1a38cecb2776d84** and
+**041d9a5377d119e7603995259094393e45c4dec1**. They include both
+overlap edge decisions. The older history remains shared.
+
+A product of individually defined bilinears requires an additional
+extension. Determining the odd transformation on local products
+requires the variation of those subtractions. Two currents with
+no equation partner also require a separate estimate. The
+[criteria](local_products_1_9.md) distinguish these three problems.
+The 75 parent identifiers, their acceptance clauses, dependencies,
+weights and six category budgets are unchanged. There are 92 atomic
+gates. A direct solution of a parent remains sufficient.
+
+| Parent | First result, 2/5 | Remaining obligation, 8/5 |
+|---|---|---|
+| D03 | D03.1 local gluino products | D03.2 complete generating fields on the physical trajectory |
+| E12 | E12.1 transformation on gluino products and first Ward balance | E12.2 normalized physical action, mixing and improvement |
+| E13 | E13.1 multiple currents with compatible distributional extensions | E13.2 full current products, stress tensor and other local terms |
+
+| Route | Map 1.8.0 | Same evidence on 1.9.0 | Proof increment | Result |
+|---|---:|---:|---:|---:|
+| Native original | 39.8 | 39.8 | 0 | 39.8 |
+| Native four-corner | 37.8 | 37.8 | 0 | 37.8 |
+| Wilson–Majorana | 70.5 | 70.5 | 0.6 | 71.1 |
+| Adjoint overlap | 70.8 | 70.8 | 0.6 | 71.4 |
+
+[The independent decisions](local_products_scope_1_9.md) accept
+only D03.1, E12.1 and E13.1 on each active route. In each case the
+default grade rises from one half to one. Each active route gains
+6/5 in completed weight and loses 3/5 in incomplete credit. Its
+main-only increment is 3/5. Both native main-only scores remain
+34.8 and 32.8 respectively. All three parents remain incomplete.
+The generated assessment records the implementation review state.

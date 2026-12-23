@@ -153,7 +153,7 @@ def legacy_view(ledger):
     view['map_version'] = '1.6.0'
     view['scoring'] = view['scoring']['legacy_map_1_6_0']
     revision = view['scoring_revision']
-    if ledger.get('map_version') == '1.8.0':
+    while 'prior_graded_revision' in revision:
         revision = revision['prior_graded_revision']
     view['scoring_revision'] = revision['completion_audit']
     def strip(record):
@@ -429,6 +429,8 @@ def validate_overlap_route_revision(ledger):
 
 
 def validate(ledger):
+    if ledger.get('map_version') == '1.9.0':
+        return validate_local_products(ledger)
     if ledger.get('map_version') == '1.8.0':
         return validate_physical(ledger)
     if is_graded(ledger):
@@ -1056,7 +1058,8 @@ def split_physical(ledger, plan):
             for state in states.values():
                 # Historical transitions belonged to the original identifier.
                 state.pop('partial_status_review', None)
-                state['closure_note'] = 'Inherited input from map 1.7.0. ' + state['closure_note']
+                inherited = plan.get('inherited_version', '1.7.0')
+                state['closure_note'] = f'Inherited input from map {inherited}. ' + state['closure_note']
                 if suffix == '.2':
                     state['remaining_condition'] = rule['remaining_scope']
                     state['next_action'] = 'Extend the required estimates to the full parent scope on this route.'
@@ -1144,7 +1147,8 @@ def apply_physical_decisions(ledger, plan, ids, review):
             raise ValueError('expected one previously partial main-available leaf: ' + route + ':' + atom)
         proof = plan['packets'][packet]['commit']
         keys = entry.get('references') or [packet + '_' + section + '_dec23' for section in entry['sections']]
-        refs = [{'source': ids[key], 'sections': 'Full note',
+        sections = entry.get('reference_sections', {})
+        refs = [{'source': ids[key], 'sections': sections.get(key, 'Full note'),
                  'scope': atom + ' only, within the specified physical family.'} for key in keys]
         refs.append({'source': review, 'sections': entry['scope_section'],
                      'scope': 'Separate assessment of ' + route + ' ' + atom + ' against the complete criterion.'})
@@ -1258,6 +1262,134 @@ def validate_physical(ledger):
         return ['Map 1.8.0 graded physical suppliers: ' + str(exc)]
 
 
+# The three local-product refinements leave all map 1.8 records intact.
+PRODUCT_BASE = HERE / 'history/map_1_8_0'
+PRODUCT_PINS = {
+    'ledger.json': 'edf4fd270222e0da120ab733e1a38cecb2776d84',
+    'assessment.json': '041d9a5377d119e7603995259094393e45c4dec1',
+    'project.json': '74f917fbf9552791e5eb693fd80c05f0b63326ae',
+}
+PRODUCT_PLAN = '7b9b94e5e071c1d98488bdcff50b33c2c11051e6'
+PRODUCT_CODE_REVIEW = None
+
+
+def product_baseline(name):
+    return pinned_document(PRODUCT_BASE / name, PRODUCT_PINS[name])
+
+
+def product_plan():
+    return pinned_document(HERE / 'local_products_1_9.json', PRODUCT_PLAN)
+
+
+def local_products_ledger(with_proofs=True):
+    """Replay the old assessment under the split before applying the new determinations."""
+    ledger = product_baseline('ledger.json')
+    old = product_baseline('assessment.json')
+    plan = product_plan()
+    split_physical(ledger, plan)
+    prior = ledger['scoring_revision']
+    ledger['scoring_revision_history'].append(prior)
+    ledger.update(map_version='1.9.0', assessment_date=plan['date'], assessment_timezone='UTC')
+    ledger['review_scope'] += (' Map 1.9.0 distinguishes local singlet distributions, the first '
+                              'transformation on those products and multiple current collisions.')
+    revision = ledger['scoring_revision'] = {
+        'from_map_version': '1.8.0', 'to_map_version': '1.9.0',
+        'kind': 'graded_local_products', 'date': plan['date'], 'timezone': 'UTC',
+        'human_operator': 'Li Botao', 'implementation_author': 'OpenAI Codex GPT-6 /root',
+        'review_status': 'pending', 'distinct_code_review': 'pending',
+        'parent_commit': plan['main'], 'previous_assessed_main': ledger['assessed_main'],
+        'previous_ledger_blob': PRODUCT_PINS['ledger.json'],
+        'previous_assessment_path': 'history/map_1_8_0/assessment.json',
+        'previous_assessment_blob': PRODUCT_PINS['assessment.json'],
+        'criteria_and_decisions_blob': PRODUCT_PLAN,
+        'previous_route_scores_rational': old['route_scores_rational'],
+        'previous_main_only_route_scores_rational': old['main_only_route_scores_rational'],
+        'accounting_change_reason': plan['reason'],
+        'prior_graded_revision': prior, 'proof_decisions': [],
+    }
+    if not with_proofs:
+        return ledger
+    ledger.update(assessed_main=plan['main'], assessed_main_tree=plan['tree'])
+    ids = physical_evidence(ledger, plan)
+    review = ids['local_products_scope_1_9']
+    revision.update(criteria=ids['local_products_1_9'], scope_review=review,
+                    criterion_reviewer=plan['criterion_reviewer'])
+    apply_physical_decisions(ledger, plan, ids, review)
+    if PRODUCT_CODE_REVIEW is not None:
+        revision.update(review_status='accepted', distinct_code_review='accepted',
+                        implementation_review=dict(PRODUCT_CODE_REVIEW))
+    return ledger
+
+
+def validate_local_products(ledger):
+    """Require the published 1.8 history, a neutral split, and exactly the reviewed new leaves."""
+    try:
+        old = product_baseline('ledger.json')
+        before = product_baseline('assessment.json')
+        project = product_baseline('project.json')
+        errors = validate_physical(old)
+        if errors:
+            return errors
+        if (exact_json(assess_graded(old)) + '\n').encode() != (PRODUCT_BASE / 'assessment.json').read_bytes():
+            raise ValueError('map 1.8 does not replay byte for byte')
+        if exact_json(ledger) != exact_json(local_products_ledger()):
+            raise ValueError('unexpected change to inputs, criteria, grades, decisions or receipt')
+        pins = runpy.run_path(str(HERE / 'published_pin.py'))
+        source = project['milestone_source']
+        root = HERE.parents[1]
+        pins['verify'](json.loads((root / 'coordination/physical_assessment_pin_1_8.json').read_bytes()),
+                       source['commit'], source['assessment_path'], source['assessment_blob'],
+                       (PRODUCT_BASE / 'assessment.json').read_bytes())
+        if PRODUCT_CODE_REVIEW is not None:
+            pins['verify_review'](PRODUCT_CODE_REVIEW, products=True)
+        plan = product_plan()
+        for packet in plan['packets'].values():
+            for item in packet['sources'].values():
+                if git_blob((root / item['path']).read_bytes()) != item['blob_sha']:
+                    raise ValueError('local product evidence changed: ' + item['path'])
+        neutral = assess_graded(local_products_ledger(False))
+        after = assess_graded(ledger)
+        for key in ('route_scores', 'main_only_route_scores', 'route_credit_breakdown', 'status_counts',
+                    'cross_route_coverage', 'main_only_cross_route_coverage', 'headline_score',
+                    'main_only_headline_score', 'explicit_grade_count'):
+            if neutral[key] != before[key]:
+                raise ValueError('subdivision changed ' + key)
+        if [c['scores'] for c in neutral['categories']] != [c['scores'] for c in before['categories']]:
+            raise ValueError('subdivision changed a category score')
+        if (neutral['atomic_gate_count'], after['atomic_gate_count']) != (92, 92):
+            raise ValueError('wrong local product gate count')
+        sources = {src['id']: src for src in ledger['evidence']}
+        leaves = {p['id']: p for m in ledger['milestones'] for p, _ in atomic_entries(m)}
+        if len(sources) != len(ledger['evidence']) or len(leaves) != 92:
+            raise ValueError('duplicate evidence or gate identifier')
+        for m in ledger['milestones']:
+            if sum(w for _, w in atomic_entries(m)) != m['weight']:
+                raise ValueError('incorrect budget for ' + m['id'])
+        decisions = ledger['scoring_revision']['proof_decisions']
+        if len({(it['route'], it['atom']) for it in decisions}) != len(decisions):
+            raise ValueError('duplicate scientific decision')
+        for item in decisions:
+            state = leaves[item['atom']]['routes'][item['route']]
+            refs = [sources[r['source']] for r in state['closure_evidence']]
+            if (state['status'] != 'complete' or not on_main(state, sources) or not state['hypothesis_checks']
+                    or not any(r['kind'] == 'proof_note' and r['commit'] == item['proof_commit'] for r in refs)
+                    or not any(r['kind'] == 'scope_review' and r['id'] == item['scope_review'] for r in refs)
+                    or not state['excluded_claims']):
+                raise ValueError('missing analytic proof, scope review or hypothesis checks')
+        for route in before['route_scores']:
+            accepted = [it for it in decisions if it['route'] == route]
+            delta = sum(it['weight'] * (it['grade'] - it['prior_grade']) for it in accepted)
+            for key in ('route_scores', 'main_only_route_scores'):
+                if after[key][route] != before[key][route] + delta:
+                    raise ValueError('unexplained change in ' + key)
+            if (after['route_credit_breakdown'][route]['completed_weight']
+                    != before['route_credit_breakdown'][route]['completed_weight'] + sum(it['weight'] for it in accepted)):
+                raise ValueError('incorrect completed weight for ' + route)
+        return []
+    except (KeyError, OSError, AttributeError, ValueError, TypeError, IndexError, ZeroDivisionError) as exc:
+        return ['Map 1.9.0 local products: ' + str(exc)]
+
+
 def assess_graded(ledger):
     """Route score = sum of weight x grade over atomic route records (graded_v1)."""
     view = legacy_view(ledger)
@@ -1340,10 +1472,10 @@ def assess_graded(ledger):
     }
     if 'assessment_updates' in legacy:
         result['assessment_updates'] = legacy['assessment_updates']
-    if ledger['map_version'] == '1.8.0':
-        # A reassessment in the 1.7 history names the old parent, not its new children.
-        # Keep those records verbatim. Physical proof decisions are a separate list.
-        old = physical_baseline('assessment.json')
+    if ledger['map_version'] in {'1.8.0', '1.9.0'}:
+        # Keep historical parent reassessments intact. Audit only the current increment here.
+        previous = product_baseline if ledger['map_version'] == '1.9.0' else physical_baseline
+        old = previous('assessment.json')
         for key in ('graded_status_reassessments', 'main_publication'):
             result[key] = old[key]
         changes = ledger['scoring_revision']['proof_decisions']
@@ -1589,6 +1721,10 @@ def render_catalog(ledger, result):
         elif ledger['map_version'] == '1.6.0':
             out[-2] = ('[Frozen map 1.5.0 assessment](history/map_1_5_0/assessment.json) · '
                        '[Independent overlap route and baseline](overlap_route_1_6.md)')
+        elif ledger['map_version'] == '1.9.0':
+            out[-2] = ('[Frozen map 1.8.0](history/map_1_8_0/assessment.json) · '
+                       '[Local product criteria](local_products_1_9.md) · '
+                       '[Independent decisions](local_products_scope_1_9.md)')
         elif ledger['map_version'] == '1.8.0':
             out[-2] = ('[Frozen map 1.7.0](history/map_1_7_0/assessment.json) · '
                        '[Physical criteria](physical_suppliers_1_8.md) · '
@@ -1859,7 +1995,7 @@ def render_readme(ledger, result):
                 '[Frozen map 1.5.0](history/map_1_5_0/README.md) · '
                 '[Overlap route specification](overlap_route_1_6.md)', '',
             ]
-        if ledger['map_version'] in {'1.7.0', '1.8.0'}:
+        if ledger['map_version'] in {'1.7.0', '1.8.0', '1.9.0'}:
             breakdown = result['route_credit_breakdown']
             banner = [
                 '**Map ' + ledger['map_version'] + ': graded credit; assessment state: ' + result['assessment_state'] + '.**', '',
@@ -1908,12 +2044,19 @@ def render_readme(ledger, result):
             def display(field, route):
                 item = audit[field][route]
                 return exact_decimal(Fraction(item['numerator'], item['denominator']))
-            banner += ['**Physical source, first defect and bare gauge force assessments**', '',
-                       '[Frozen 1.7.0](history/map_1_7_0/assessment.json) · '
-                       '[Criteria and residual clauses](physical_suppliers_1_8.md) · '
-                       '[Initial review](physical_suppliers_scope_1_8.md) · '
-                       '[Overlap force and defect review](../research/overlap_adjoint_20261205/overlap_edge_scope_dec23.md)', '',
-                       f'{result["atomic_gate_count"]} atomic gates. The previous 75 aggregate '
+            local_products = ledger['map_version'] == '1.9.0'
+            if local_products:
+                banner += ['**Local gluino products, transformation contacts and multiple currents**', '',
+                           '[Frozen 1.8.0](history/map_1_8_0/assessment.json) · '
+                           '[Criteria and residual clauses](local_products_1_9.md) · '
+                           '[Independent reviews](local_products_scope_1_9.md)', '']
+            else:
+                banner += ['**Physical source, first defect and bare gauge force assessments**', '',
+                           '[Frozen 1.7.0](history/map_1_7_0/assessment.json) · '
+                           '[Criteria and residual clauses](physical_suppliers_1_8.md) · '
+                           '[Initial review](physical_suppliers_scope_1_8.md) · '
+                           '[Overlap force and defect review](../research/overlap_adjoint_20261205/overlap_edge_scope_dec23.md)', '']
+            banner += [f'{result["atomic_gate_count"]} atomic gates. The previous 75 aggregate '
                        'statements remain in force. Each refinement allocates the previous weight exactly.', '',
                        '| Route | Old evidence | Allocation change | Proof change | First leaves completed |',
                        '|---|---:|---:|---:|---|']
@@ -1924,7 +2067,8 @@ def render_readme(ledger, result):
                     display('accounting_only_score_increment_rational', route),
                     display('new_mathematical_score_increment_rational', route),
                     ', '.join(completed) or 'None']) + ' |')
-            banner += ['', 'D02, E07 and E10 remain incomplete. The active routes keep their distinct '
+            parents = 'D03, E12 and E13' if local_products else 'D02, E07 and E10'
+            banner += ['', parents + ' remain incomplete. The active routes keep their distinct '
                        'source and transport restrictions. Historical updates below retain their original scopes.', '']
         elif 'assessment_updates' in result and graded:
             audit = result['scoring_revision']['completion_audit']

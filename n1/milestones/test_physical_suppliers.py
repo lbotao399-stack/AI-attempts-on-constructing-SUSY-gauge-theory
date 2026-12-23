@@ -6,10 +6,13 @@ from fractions import Fraction
 import importlib.util
 import json
 from pathlib import Path
+import tempfile
 import unittest
+from unittest.mock import patch
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
+FINAL_1_8_0 = HERE / "history/map_1_8_0"
 WILSON = "wilson_majorana"
 OVERLAP = "adjoint_overlap"
 
@@ -36,16 +39,16 @@ def by_id(records):
 class PhysicalSuppliers(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.ledger = read(HERE / "ledger.json")
+        cls.ledger = read(FINAL_1_8_0 / "ledger.json")
         cls.baseline = manager.physical_ledger(False)
         cls.before = manager.physical_baseline("assessment.json")
         cls.old = manager.physical_baseline("ledger.json")
-        cls.raw = (HERE / "assessment.json").read_bytes()
+        cls.raw = (FINAL_1_8_0 / "assessment.json").read_bytes()
         cls.after = json.loads(cls.raw, parse_float=Fraction)
         cls.routes = set(cls.before["route_scores"])
 
     def test_frozen_and_current_products(self):
-        for ledger, folder in [(self.old, manager.PHYSICAL_BASE), (self.ledger, HERE)]:
+        for ledger, folder in [(self.old, manager.PHYSICAL_BASE), (self.ledger, FINAL_1_8_0)]:
             self.assertEqual(manager.validate(ledger), [])
             for name, value in manager.products(ledger).items():
                 self.assertEqual((folder / name).read_bytes(), value.encode(), name)
@@ -300,7 +303,6 @@ class PhysicalSuppliers(unittest.TestCase):
                 pins.verify(broken, commit, path, blob, content)
 
     def test_pin_substitution_fails_in_both_validators(self):
-        from unittest.mock import patch
         record = manager.PHYSICAL_CODE_REVIEW or {
             "reviewer": "/root/independent", "path": "n1/milestones/workflow.md",
             "blob_sha": manager.git_blob((HERE / "workflow.md").read_bytes()),
@@ -314,14 +316,26 @@ class PhysicalSuppliers(unittest.TestCase):
                     coord.validate_physical_assessment(manager.assess(bad), self.routes)
 
     def test_coordination_integration(self):
-        project, assessment, tasks, raw = coord.read_inputs(ROOT)
-        if manager.PHYSICAL_CODE_REVIEW is None:
-            self.assertEqual(manager.git_blob(raw), manager.edge_plan()["previous_assessment_blob"])
-        else:
-            self.assertIn("overlap_edge_update", assessment["scoring_revision"])
-            self.assertEqual(raw, self.raw)
-            coord.validate(project, assessment, tasks, raw, published=True)
-            self.assertIn("New completions", coord.render(project, assessment, tasks))
+        # Run the same published validation on the immutable 1.8 source and copy.
+        # The verifier follows the real repository for every pin and input except
+        # the canonical assessment, which at this historical step is the 1.8 file.
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        root = Path(tmp.name)
+        (root / "coordination").symlink_to(ROOT / "coordination", target_is_directory=True)
+        folder = root / "n1/milestones"
+        folder.mkdir(parents=True)
+        for item in HERE.iterdir():
+            original = (FINAL_1_8_0 / item.name) if item.name == "assessment.json" else item
+            (folder / item.name).symlink_to(original, target_is_directory=original.is_dir())
+        historical = patch.object(coord, "ROOT", root)
+        historical.start()
+        self.addCleanup(historical.stop)
+        project = read(FINAL_1_8_0 / "project.json")
+        tasks = read(ROOT / "coordination/tasks.json")
+        self.assertIn("overlap_edge_update", self.after["scoring_revision"])
+        coord.validate(project, self.after, tasks, self.raw, published=True)
+        self.assertIn("New completions", coord.render(project, self.after, tasks))
         # Exercise the new assessment even before its canonical commit and PR pins exist.
         source = project["milestone_source"]
         source.update(pending_pins=["commit", "pull_request"], commit=coord.PLACEHOLDER_COMMIT,

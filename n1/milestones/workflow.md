@@ -411,3 +411,32 @@ Verification reconstructs the immutable file membership chain offline,
 including on a shallow checkout. Fetch the two commits separately when
 auditing host publication. Membership alone cannot establish a reviewer's
 judgment.
+
+## 15. Map 1.9.0 and local products
+
+Read [the acceptance clauses](local_products_1_9.md),
+[the three independent reviews](local_products_scope_1_9.md)
+and [the decision records](local_products_1_9.json) together.
+Each new pair keeps the original parent weight and all original
+clauses. Apply the default grade to the two leaves. First replay
+the frozen 1.8.0 evidence, including the two later overlap decisions.
+Only then apply the six decisions on the two active routes.
+D02.1 and E07.1 are inherited inputs. No new award derives from
+their prior closure. Both native routes keep their old evidence
+and grades. The limitations on masses, physical probes and
+prescriptions in each new proof remain part of its scope.
+
+The ledger and generated documents must pass the milestone checks
+in §14. The coordination validator independently reconstructs the
+changes and then checks the frozen 1.8.0 assessment and earlier
+audit. Preserve the actual 1.8.0 project and canonical proof in
+this replay. A new implementation review must identify the exact
+proposed commit. Commit its record alone on the candidate, then
+export its Git membership proof under
+`n1/milestones/local_products_implementation_pin_1_9.json`.
+The reviewed assessment requires that receipt. Once committed,
+export the canonical assessment proof under
+`coordination/local_products_assessment_pin_1_9.json`, copy the
+identical assessment bytes, update the project pins, and run the
+coordination render and check. A pending proposal cannot serve as
+the published snapshot.
