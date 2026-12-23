@@ -20,10 +20,27 @@ assessment **91c3949c33e68249382b01a0407102ee55e66b70**.
 | D07 | D07.1 | 1/5 | D07.2 | 4/5 |
 | D10 | D10.1 | 2/5 | D10.2 | 8/5 |
 
-Use one fifth of each old budget for one restricted
-result as in [the physical distributions](physical_suppliers_1_8.md).
-Four fifths retain the unrestricted scope including the actual
-physical trajectory. The fractions apply to the old *weights*.
+Allocate one of five equal shares to the restricted result.
+The following four independent requirements remain in each
+case. A share describes a proof obligation, without a claim
+that the analytic work or the likelihood of success is equal.
+
+| Old leaf | Unrestricted tests retained together in the other four shares |
+|---|---|
+| C14 | remaining physical profiles and blocking noise, uniform low modes and all saturation sectors, normalization on the required periods, critical parameters |
+| D01 | other source rows, renormalized mixing and contacts, full propagating low and high spectrum, actual trajectory and volumes |
+| D04 | other generators, bounds on the dense distribution space, joint extension and identities there, common renormalized sequence |
+| D06 | remaining operators and spin actions, symmetry-breaking couplings, source mixing, covariance of the full common law |
+| D07 | other positive-time generators, all cross terms with them, unrestricted saturated sectors and contacts, full mass and volume limits |
+| D10 | common physical scale, remaining generators and sectors, physical boundary control, uniform distribution estimates and limit order there |
+
+This follows the allocation for a restricted input in
+[the physical distributions](physical_suppliers_1_8.md).
+The four requirements are inseparable for the residual award.
+An old partial status there requires direct, independently
+reviewed progress on a residual requirement outside the new
+first result. Do not copy a partial award on the strength
+of that first result. The fractions apply to the old *weights*.
 Apply the existing grades only at the leaves. Keep every old
 identifier, acceptance clause, dependency, prior decision and
 category total. Include the original acceptance verbatim at
@@ -72,11 +89,20 @@ identify a critical interacting trajectory.
 
 ## 3. C14.1 — Physical means with independent paths and resolutions
 
-1. At any finite set of nested fixed positive physical cell
-   widths, control the corrected equation and ordinary series
+1. Use the fine means before independent blocking noise,
+   the original signed thermal integral divided by its own
+   vacuum, and a fixed compact physical box. In the counting
+   convention the corrected equation and ordinary site
+   powers are $a^{3/2}$ and $a^{5/2}$ respectively, where
+   $a$ is the spacing. For any finite radius require absolute
+   summation with product radii of exterior tags. Allow bounded
+   physical profiles with total weighted supremum at most
+   that radius in each list, or the stronger sitewise bound.
+   Require any finite set of nested fixed positive physical cell
+   widths. Control the corrected equation and ordinary series
    of the actual descending blocked means together, including
    all ordinary multiplicities on those paths. Include at least
-   two other independent corner path prescriptions, with each
+   two further specified corner path prescriptions, with each
    tag choosing its own width and path. Give a bound summable
    over *all* degrees for arbitrary fixed source radii, uniform
    on bounded physical profiles, including all coincidences,
@@ -90,18 +116,18 @@ identify a critical interacting trajectory.
    repeated connectors and subdivision. Give deterministic
    periods and mass ranges with every normalization cost
    controlled, covering the full prescribed additive search
-   where an additive mass is required, or reaching a common
+   $|m|\le1/2592$ for the present Wilson regulator with
+   bare mass $m$, or reaching a common
    vanishing physical bare mass for a multiplicative regulator.
    Long cylinders must have a proved sufficient length on
    that range. One fixed tree, one extra ordinary tree row,
    a purely balanced result and an assumed spin comparison
-   are insufficient. The estimate may concern the fine means
-   before independent blocking noise with that distinction
-   explicit.
+   are insufficient. A sequence of arbitrarily changing
+   routes outside the prescribed choices need not converge.
 
 C14.2 retains the complete original physical-resolution estimate
 at the chosen critical trajectory and every required source and
-blocking norm. In particular keep unrestricted low-mode and
+blocking norm, including the actual joint blocking noise. In particular keep unrestricted low-mode and
 saturated histories, any required conditional or normalized
 comparison and the required periods. An elongated geometry
 does not establish the same result at equal sides.
@@ -216,17 +242,27 @@ There is no reconstruction, clustering or gap credit here.
    uniqueness or discontinuous spectral filters are required.
 
 D10.2 retains all fields and sectors of the target theory,
-physical scale, boundary control, volume estimates and
+fixed renormalization scale, prescribed physical boundaries,
+all topological and source sectors, volume estimates and
 justified order of limits at the full original scope.
 
 ## 9. Evidence and audit
 
-Replay the previous grades and evidence availability on both
-children before applying any decisions. Require the same
-scores, category totals, completed weights and coverage.
-Default grades only. Audit the old partial records separately
-under [the evidence schedule](spectral_sources_evidence_1_11.md).
-New references for partial claims have zero grade effect.
+Replay the frozen old grades, main-only rule and evidence
+availability on both children before applying any decisions.
+Require equality of scores, category totals, completed weights,
+main-only totals and coverage. In a separate audit report
+the amount credited on empty direct lists under the old rule.
+Do not treat an empty list as evidence in either active route
+in the live map. Label the dormant native results as historical.
+Audit every inherited split partial on both active routes under
+[the evidence schedule](spectral_sources_evidence_1_11.md).
+Require direct proof for every credited active record and
+proof plus scope review for each changed credit record. Repair
+the scheduled references and verify zero grade effect first.
+Only then may a reviewed first result change a default grade.
+If a partial lacks support, withhold the proposed migration
+pending a separately reviewed correction.
 Retain the original history and every uncredited remainder.
 Require separate criterion, route scope and implementation
 reviews at actual commits. This proposal changes no score.
