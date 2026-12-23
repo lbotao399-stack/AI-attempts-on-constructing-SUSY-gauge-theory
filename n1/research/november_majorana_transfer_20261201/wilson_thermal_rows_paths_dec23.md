@@ -71,9 +71,13 @@ with $x$ the perpendicular axis. In addition to all selected
 straight $y,z$ pieces, displace the marked planar pieces.
 Here are the details extending that argument to a bent piece.
 
-* On each such word write $P_e$ for the product of its original
-  links strictly before bond $e$. Use the same generator $X$
-  on that word and the substitution
+* After cutting at both ends as above, treat the chosen planar
+  piece as a separate word between two fixed indices. Start
+  its prefix at the identity **at the beginning of the piece**.
+  Thus $P_e$ is the product strictly before bond $e$ within
+  this piece alone. The path from the cell corner to the cut
+  stays outside the substitution and the coherent resolution.
+  Use the same generator $X$ on the cut word and the substitution
   $V_e(z)=P_e^{-1} e^{z u_e X} P_e V_e$.
   Each selected bond occurs once, and distinct words have
   disjoint bonds. The substitution is triangular in their
