@@ -141,7 +141,12 @@ The two endpoints of the divergence in (4) cancel. Indeed
 the equation selects the gluino site, hence the clover of
 that current is precisely at $y$ for either endpoint. The
 only difference was the test at the two neighboring anchors.
-For the force term use simultaneous inversion of all four
+For the force term the equation has set $x=y$ and
+consumed the only gluino. Up to the fixed spin matrix,
+sign and the two normalizations, the gauge reading is the
+dot of $E_\nu(y)$ with the vertically transported
+$F_p(y+t\hat 0)$ divided by three. The spin matrix
+is a spectator. Use simultaneous inversion of all four
 coordinates about $y$ after the test replacement. The
 vacuum is invariant under inversion. The link in each
 reflected positive direction becomes the inverse link,
