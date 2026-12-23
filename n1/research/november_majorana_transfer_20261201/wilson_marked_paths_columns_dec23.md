@@ -76,7 +76,7 @@ Indeed the first integrand is $N(x-y)K$ in the product $\mu\otimes\mu$.
 The others are $2Nx K$ and $2N^2xy K$ in $\omega\otimes\mu$.
 These are exactly Gram (2), including both products and every
 centered difference. Equal energies contribute zero to all
-three. The diagonal convention for $h$ matters in the norms of
+three Gram integrands. The diagonal convention for $h$ matters in the norms of
 the last two columns, which are auxiliary and are used below.
 No distinct-energy gap is assumed.
 
