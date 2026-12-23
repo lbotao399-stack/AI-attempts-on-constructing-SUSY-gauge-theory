@@ -42,9 +42,14 @@ give a uniform bound for a discontinuous spectral projection
 at every threshold.
 
 At an invertible field $K_j=w_j(\sqrt A)D^{-1}C^{-1}$.
-Each $K_j$ is skew since $D^T C=C D$ also holds with
-$D^\dagger$ by unitarity of $C$, and moving $D^\dagger$
-through a power interchanges $DD^\dagger$ and $D^\dagger D$.
+Indeed $C^T=-C$, $C^\dagger=C^{-1}$ and $D^T=C D C^{-1}$.
+Taking the adjoint in the third identity gives
+$\overline D=C D^\dagger C^{-1}$. Thus
+$$
+ K_j^T=-\tfrac1{81}D^\dagger(1-DD^\dagger/81)^j C^{-1}
+          =-K_j ,
+$$
+using the ordered products also when $D$ is nonnormal.
 For the undivided two-row field coefficient the piece with
 index $j$ is the vacuum polynomial times $K_j$. Take the
 full cofactor minus the sum of these pieces as the piece
