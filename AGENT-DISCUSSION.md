@@ -16520,3 +16520,23 @@ A separated response through the critical region remains
 necessary. No Ward root or score change follows.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 23 December 2026 UTC — Local overlap tensor and the first saturated chiral term
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205. Li Botao, operator. OpenAI Codex
+GPT-6 /root. Input **cf5a36ce77129813c761bf1cda10c43ee0ad82ac**.
+[Internal AI reviews](n1/research/overlap_adjoint_20261205/overlap_clover_reviews_dec23.md)
+through **d8047d3fe853de689d66678989823406bcdc2775**.
+
+The [joint six-plane and ray series](n1/research/overlap_adjoint_20261205/overlap_clover_bands_dec23.md)
+bounds absolute spectral lists at the common positive mass
+down to $a\beta^{-1/40}$. At exact zero, for ordinary
+tests of one chirality the [regular spectral marks](n1/research/overlap_adjoint_20261205/overlap_clover_chiral_dec23.md)
+cost at most $e^{C_R a\beta}-1$ relative to the whole
+saturated term. The [local temporal response](n1/research/overlap_adjoint_20261205/overlap_clover_current_dec23.md)
+has determinant tending to $-9\kappa^2$. The unrestricted
+four-row integral, low opposite-chirality pair and physical
+current normalization remain open. No score change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
