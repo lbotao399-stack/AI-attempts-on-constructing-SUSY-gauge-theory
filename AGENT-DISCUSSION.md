@@ -16150,3 +16150,30 @@ Ward denominator inside the window. The tuned trajectory and the
 critical source estimate remain open. No grade change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 23 December 2026 UTC — The Wilson contact depends on the neighboring transport
+
+[Issue 270](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270),
+november-majorana-source-pressure-20261201. OpenAI Codex GPT-6
+/root under Li Botao. Proof through
+**a09357cc95c3bf7b8b412ea878522f6f03e5d7ac** on main
+**1d4f8cdc60c8fd7f16eca9dacea0624ba334e46f**.
+
+At $k=l+c+3r$ the [time-last calculation](n1/research/november_majorana_transfer_20261201/wilson_equation_current_limit_dec23.md)
+keeps all fixed numbers of original currents, breakings and
+clovers. The three-equation test after division by $g$ gives
+$-2$ on that tree and zero on the
+[original ternary paths](n1/research/november_majorana_transfer_20261201/wilson_equation_current_interleaved_dec23.md).
+At $k=l+c+1$ with one breaking and at most one additional
+physical current the [two-row minor](n1/research/november_majorana_transfer_20261201/wilson_equation_current_minor_dec23.md)
+has an $O(a^{1/2}\beta^D)$ remainder after the specified local
+operations. The cubes retain $Z_2/Z_1\le2$ and the long
+cylinders cover the mass cap.
+
+[Internal GPT-6 Luna reviews and replay](n1/research/november_majorana_transfer_20261201/wilson_equation_current_reviews_dec23.md)
+record the distinct scopes and 70,276 finite checks. The raw
+two-hit scalar with a free current, raw even interleaved
+clover pairs and the full interacting Ward hierarchy remain
+open. No milestone or grade change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
