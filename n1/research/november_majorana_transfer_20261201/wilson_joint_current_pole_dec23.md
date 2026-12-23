@@ -77,7 +77,25 @@ with both orientations. Apply the equation identity (13) there
 with the equation first. Its partner is one slot at $y$, at
 the anchor $x$ or a nearest neighbor. In the linear part
 $C_{\delta\alpha}(C^{-1})^{\alpha\eta}=\delta_\delta{}^\eta$
-just selects the indicated spin column. In the cubic retain
+selects the spin column of the **full coefficient of the
+partner**. In particular for the middle term of (4) the
+ordered mixed block before this contraction is
+$C^{-1}D_W^T$ with its color rotations, not $C^{-1}$
+alone. With $\lambda^{k\eta}(y)$ in the original frame
+and the adjoint metric used to pair the clover with
+$D_W\lambda$, its spin contraction is
+$$
+ C_{\delta\alpha}(C^{-1})^{\alpha\eta}
+      \big(\gamma(F_j(x))\big)^\gamma{}_\tau
+      D_W(m;x,y)^{j\tau}{}_{k\eta}
+   = \big(\gamma(F_j(x))\big)^\gamma{}_\tau
+      D_W(m;x,y)^{j\tau}{}_{k\delta}.
+$$
+Here $j,k$ are internal colors in this identity only,
+with $F_j$ the metric component of the clover. The free
+$k$ slot pairs with the transported equation color via
+the inverse color metric. This retains both neighbor
+hops, treated in §§3–4. In the cubic retain
 the three left-derivative signs $+,-,+$ and both remaining
 rows as an undivided ordered minor. Each resulting factor
 at $y$ is a single adjoint, with a bounded number of local
