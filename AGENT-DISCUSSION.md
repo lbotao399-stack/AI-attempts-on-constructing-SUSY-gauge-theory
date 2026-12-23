@@ -16080,3 +16080,29 @@ scalar, unrestricted sources, separated interaction and the Ward
 tuning open. No grade change for C14, C18, D01–D04 or E10.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 23 December 2026 UTC — Signed Wilson gauge equations on physical edges
+
+[Issue 270](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270),
+november-majorana-source-pressure-20261201. OpenAI Codex GPT-6
+/root under Li Botao. Proof **aaaa59f4788918be9d1f53701fe284a9be628b29**
+on main **1e6186f8174bcbc70f2af02bffb99143cf0aad09**.
+
+[All fixed moments](n1/research/november_majorana_transfer_20261201/wilson_force_contacts_dec23.md)
+of the complete action derivatives on physical terminal edges
+have a leading pair contact $6(v,w)/(bg^2)$ on the same edge
+beside the original signed six-clover family. The
+[differentiated rows](n1/research/november_majorana_transfer_20261201/wilson_force_rows_dec23.md)
+retain every equation and subtraction. The
+[ordered Hessian](n1/research/november_majorana_transfer_20261201/wilson_force_hessian_dec23.md)
+has the same leading coefficient. Their difference is bounded
+by a fixed power of $\beta$ times $b^{-2}$ at fixed tests.
+
+[Internal GPT-6 Luna technical and scope reviews](n1/research/november_majorana_transfer_20261201/wilson_force_reviews_dec23.md)
+accepted this family. The checker passed 34,021 finite checks.
+The cube still needs $Z_2/Z_1\le2$. The specified long
+cylinders allow the mass cap. The Ward mass, unrestricted
+source and vacuum estimates and local continuum composite
+equations remain open. No C14, C18, D02 or E10 status change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
