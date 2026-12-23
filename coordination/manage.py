@@ -382,8 +382,33 @@ def validate_physical_assessment(assessment, route_ids):
     plan = json.loads(plan_raw, parse_float=Fraction)
     require(route_ids == set(old["route_scores"]), "physical routes disagree")
     rev = assessment["scoring_revision"]
+    supplement = rev.get("overlap_edge_update")
+    updates = [(plan, plan["main"] + ":n1/milestones/physical_suppliers_scope_1_8.md")]
+    if supplement is not None:
+        raw = (folder / "overlap_edge_1_8.json").read_bytes()
+        require(git_blob_sha(raw) == "890e5dcaa5a185133084779751722431a42ee1d1", "unexpected overlap edge decisions")
+        edge = json.loads(raw, parse_float=Fraction)
+        review = edge["main"] + ":n1/research/overlap_adjoint_20261205/overlap_edge_scope_dec23.md"
+        require(supplement == dict(plan_blob=git_blob_sha(raw), previous_main=plan["main"],
+                    previous_ledger_blob=edge["previous_ledger_blob"],
+                    previous_assessment_blob=edge["previous_assessment_blob"],
+                    previous_implementation_review={
+                        "reviewer": "/root/map18_implementation",
+                        "candidate": "4d6713a5f2e837a9cff1c742a29b59d269b4e09b",
+                        "commit": "719c47b8d8d5531edf84302d9c512f2b88462ce3",
+                        "path": "n1/milestones/physical_implementation_review_1_8.md",
+                        "blob_sha": "f5b1562507b9ec037efb59b5f5e928a357eb0a24",
+                    },
+                    scope_review=review) and rev["date"] == edge["date"],
+                "incorrect previous 1.8 record or overlap scope pin")
+        try:
+            runpy.run_path(str(folder / "published_pin.py"))["verify_review"](
+                supplement["previous_implementation_review"])
+        except (ValueError, OSError, TypeError, KeyError, AttributeError) as exc:
+            raise Invalid("initial 1.8 review pin failed: " + str(exc)) from exc
+        updates.append((edge, review))
     require(rev["from_map_version"] == "1.7.0" and rev["to_map_version"] == "1.8.0"
-            and rev["parent_commit"] == plan["main"]
+            and rev["parent_commit"] == updates[-1][0]["main"]
             and rev["criteria_and_decisions_blob"] == git_blob_sha(plan_raw)
             and rev["previous_assessment_blob"] == git_blob_sha(old_raw)
             and rev["prior_graded_revision"] == old["scoring_revision"],
@@ -393,21 +418,27 @@ def validate_physical_assessment(assessment, route_ids):
             "implementation review and assessment state disagree")
     if assessment["assessment_state"] == "reviewed":
         try:
-            runpy.run_path(str(folder / "published_pin.py"))["verify_review"](rev["implementation_review"])
+            runpy.run_path(str(folder / "published_pin.py"))["verify_review"](
+                rev["implementation_review"], edge=supplement is not None)
         except (ValueError, OSError, TypeError, KeyError, AttributeError) as exc:
             raise Invalid("implementation review pin failed: " + str(exc)) from exc
-    review = plan["main"] + ":n1/milestones/physical_suppliers_scope_1_8.md"
-    require(rev["scope_review"] == review, "incorrect physical scope review")
+    else:
+        require("implementation_review" not in rev, "pending assessment contains a review claim")
+    require(rev["scope_review"] == updates[0][1], "incorrect physical scope review")
     approved = {}
-    for row in plan["decisions"]:
-        pair = row["route"], row["atom"]
-        require(pair not in approved, "duplicate physical acceptance")
-        approved[pair] = (plan["packets"][row["packet"]]["commit"], row["reviewer"])
+    for batch, review in updates:
+        for row in batch["decisions"]:
+            pair = row["route"], row["atom"]
+            require(pair not in approved, "duplicate physical acceptance")
+            approved[pair] = (batch["packets"][row["packet"]]["commit"], row["reviewer"], review)
+    require([(item["route"], item["atom"]) for item in rev["proof_decisions"]] == list(approved),
+            "physical decision history was reordered")
     seen = set()
     for item in rev["proof_decisions"]:
         pair = item["route"], item["atom"]
-        require(pair not in seen and approved.get(pair) == (item["proof_commit"], item["reviewer"])
-                and item["scope_review"] == review and item["prior_grade"] == Fraction(1, 2)
+        require(pair not in seen and approved.get(pair) == (
+                    item["proof_commit"], item["reviewer"], item["scope_review"])
+                and item["prior_grade"] == Fraction(1, 2)
                 and item["grade"] == 1 and item["weight"] == Fraction(plan["criteria"][item["atom"][:3]]["first_units"], 5),
                 "duplicate or unreviewed physical proof or incorrect grade")
         seen.add(pair)
@@ -587,7 +618,8 @@ def validate(project, assessment, task_document, assessment_bytes, published=Fal
             require(source["assessment_path"] == "n1/milestones/assessment.json"
                     and assessment_bytes == (ROOT / "n1/milestones/assessment.json").read_bytes(),
                     "snapshot differs from canonical physical assessment")
-            require(source["assessed_main"] == assessment["scoring_revision"]["parent_commit"],
+            require(source["assessed_main"] == assessment["scoring_revision"]["parent_commit"]
+                    and source["proof_commit"] == source["assessed_main"],
                     "physical assessment main mismatch")
             if published:
                 require(not pending and source["commit"] != PLACEHOLDER_COMMIT
@@ -862,6 +894,9 @@ def render(project, assessment, task_document):
             lines += ["**Physical sources, first defect and bare forces**", "",
                       file_link(project, "n1/milestones/physical_suppliers_1_8.md", pin, "Criteria") + " · "
                       + file_link(project, "n1/milestones/physical_suppliers_scope_1_8.md", pin, "Scope decisions")
+                      + (" · " + file_link(project, "n1/research/overlap_adjoint_20261205/overlap_edge_scope_dec23.md",
+                                           pin, "Overlap force and defect decisions")
+                         if "overlap_edge_update" in assessment["scoring_revision"] else "")
                       + ". The three original parent criteria remain incomplete.", "",
                       "| Route | Prior evidence | Allocation change | Proof change | New completions |",
                       "|---|---:|---:|---:|---|"]

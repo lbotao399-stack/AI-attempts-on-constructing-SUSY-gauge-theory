@@ -16,6 +16,8 @@ import subprocess
 ROOT = Path(__file__).resolve().parents[2]
 REVIEW_PATH = 'n1/milestones/physical_implementation_review_1_8.md'
 REVIEW_PIN = 'n1/milestones/physical_implementation_pin_1_8.json'
+EDGE_REVIEW_PATH = 'n1/milestones/overlap_edge_implementation_review_1_8.md'
+EDGE_REVIEW_PIN = 'n1/milestones/overlap_edge_implementation_pin_1_8.json'
 
 
 def object_id(kind, raw):
@@ -61,12 +63,13 @@ def verify(pin, commit, path, blob, content):
     return header
 
 
-def verify_review(record):
-    if (record['path'] != REVIEW_PATH or not re.fullmatch(r'/root/[a-z0-9_]+', record['reviewer'])
+def verify_review(record, *, edge=False):
+    path, pin = (EDGE_REVIEW_PATH, EDGE_REVIEW_PIN) if edge else (REVIEW_PATH, REVIEW_PIN)
+    if (record['path'] != path or not re.fullmatch(r'/root/[a-z0-9_]+', record['reviewer'])
             or not re.fullmatch(r'[0-9a-f]{40}', record['candidate'])):
         raise ValueError('invalid implementation receipt')
-    raw = (ROOT / REVIEW_PATH).read_bytes()
-    header = verify(json.loads((ROOT / REVIEW_PIN).read_bytes()), record['commit'], REVIEW_PATH,
+    raw = (ROOT / path).read_bytes()
+    header = verify(json.loads((ROOT / pin).read_bytes()), record['commit'], path,
                     record['blob_sha'], raw)
     if ([line for line in header if line.startswith(b'parent ')] != [b'parent ' + record['candidate'].encode()]
             or record['candidate'].encode() not in raw or record['reviewer'].encode() not in raw):

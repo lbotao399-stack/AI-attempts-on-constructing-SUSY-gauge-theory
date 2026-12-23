@@ -998,7 +998,15 @@ PHYSICAL_PINS = {
 }
 PHYSICAL_PLAN = '963b72c64a4449272cc05c9fcee65cdffa507bcb'
 # Published only after a separate review of the candidate implementation.
+EDGE_PLAN = '890e5dcaa5a185133084779751722431a42ee1d1'
 PHYSICAL_CODE_REVIEW = {
+    'reviewer': '/root/edge_implementation_dec23',
+    'candidate': '4c188226562e8f3760610476ac31f981ca53a93e',
+    'commit': 'c8974aa4ab1004a74ef3badd6f752c6a403bb8b2',
+    'path': 'n1/milestones/overlap_edge_implementation_review_1_8.md',
+    'blob_sha': 'e8084a96b38e8fb91200e8727e6691ac23fbdcb3',
+}
+INITIAL_CODE_REVIEW = {
     'reviewer': '/root/map18_implementation',
     'candidate': '4d6713a5f2e837a9cff1c742a29b59d269b4e09b',
     'commit': '719c47b8d8d5531edf84302d9c512f2b88462ce3',
@@ -1020,6 +1028,10 @@ def physical_baseline(name):
 
 def physical_plan():
     return pinned_document(HERE / 'physical_suppliers_1_8.json', PHYSICAL_PLAN)
+
+
+def edge_plan():
+    return pinned_document(HERE / 'overlap_edge_1_8.json', EDGE_PLAN)
 
 
 def split_physical(ledger, plan):
@@ -1077,7 +1089,7 @@ def physical_evidence(ledger, plan):
     return ids
 
 
-def physical_ledger(with_proofs=True):
+def initial_physical_ledger(with_proofs=True):
     """Reconstruct map 1.8 without mutating the prior ledger or trusting any supplied score."""
     ledger = physical_baseline('ledger.json')
     old = physical_baseline('assessment.json')
@@ -1114,6 +1126,14 @@ def physical_ledger(with_proofs=True):
     review = ids['physical_suppliers_scope_1_8']
     revision.update(criteria=ids['physical_suppliers_1_8'], scope_review=review,
                     criterion_reviewer='/root/map18_criterion')
+    apply_physical_decisions(ledger, plan, ids, review)
+    revision.update(review_status='accepted', distinct_code_review='accepted',
+                    implementation_review=dict(INITIAL_CODE_REVIEW))
+    return ledger
+
+
+def apply_physical_decisions(ledger, plan, ids, review):
+    revision = ledger['scoring_revision']
     sources = {src['id']: src for src in ledger['evidence']}
     nodes = {p['id']: (p, w) for m in ledger['milestones'] for p, w in atomic_entries(m)}
     for entry in plan['decisions']:
@@ -1123,9 +1143,9 @@ def physical_ledger(with_proofs=True):
         if state['status'] != 'partial' or grade_of(state) != Fraction(1, 2) or not on_main(state, sources):
             raise ValueError('expected one previously partial main-available leaf: ' + route + ':' + atom)
         proof = plan['packets'][packet]['commit']
-        refs = [{'source': ids[packet + '_' + section + '_dec23'], 'sections': 'Full note',
-                 'scope': atom + ' only, within the specified physical family.'}
-                for section in entry['sections']]
+        keys = entry.get('references') or [packet + '_' + section + '_dec23' for section in entry['sections']]
+        refs = [{'source': ids[key], 'sections': 'Full note',
+                 'scope': atom + ' only, within the specified physical family.'} for key in keys]
         refs.append({'source': review, 'sections': entry['scope_section'],
                      'scope': 'Separate assessment of ' + route + ' ' + atom + ' against the complete criterion.'})
         part['routes'][route] = {
@@ -1143,10 +1163,35 @@ def physical_ledger(with_proofs=True):
     for route in {item['route'] for item in plan['decisions']}:
         previous = ledger['route_assessment_scopes'][route]
         ledger['route_assessment_scopes'][route] = {
-            'prior_scope_before_physical_suppliers': previous,
+            plan.get('prior_key', 'prior_scope_before_physical_suppliers'): previous,
             'availability_basis': 'Previous pins retained. New scientific closures and scope decisions on main.',
             'assessed_main': plan['main'], 'latest_scope_review_commit': plan['main'],
         }
+
+
+def physical_ledger(with_proofs=True):
+    # First reconstruct the precise pre-update 1.8 ledger and its assessment.
+    ledger = initial_physical_ledger(with_proofs)
+    if not with_proofs:
+        return ledger
+    update = edge_plan()
+    for key, record in (('previous_ledger_blob', ledger), ('previous_assessment_blob', assess_graded(ledger))):
+        if git_blob((exact_json(record) + '\n').encode()) != update[key]:
+            raise ValueError('incorrect initial 1.8 replay: ' + key)
+    ids = physical_evidence(ledger, update)
+    review = ids['overlap_edge_scope_dec23']
+    revision = ledger['scoring_revision']
+    revision['overlap_edge_update'] = {
+        'plan_blob': EDGE_PLAN, 'previous_main': ledger['assessed_main'],
+        'previous_ledger_blob': update['previous_ledger_blob'],
+        'previous_assessment_blob': update['previous_assessment_blob'],
+        'previous_implementation_review': revision.pop('implementation_review'),
+        'scope_review': review,
+    }
+    ledger.update(assessed_main=update['main'], assessed_main_tree=update['tree'], assessment_date=update['date'])
+    revision.update(parent_commit=update['main'], date=update['date'],
+                    review_status='pending', distinct_code_review='pending')
+    apply_physical_decisions(ledger, dict(update, prior_key='prior_scope_before_edge_proof'), ids, review)
     if PHYSICAL_CODE_REVIEW is not None:
         revision.update(review_status='accepted', distinct_code_review='accepted',
                         implementation_review=dict(PHYSICAL_CODE_REVIEW))
@@ -1167,8 +1212,14 @@ def validate_physical(ledger):
         # Exact serialization distinguishes Boolean values from numeric credits.
         if exact_json(ledger) != exact_json(physical_ledger()):
             raise ValueError('ledger differs from the frozen map, allocation, accepted proof decisions or reviews')
+        pins = runpy.run_path(str(HERE / 'published_pin.py'))
+        pins['verify_review'](INITIAL_CODE_REVIEW)
         if PHYSICAL_CODE_REVIEW is not None:
-            runpy.run_path(str(HERE / 'published_pin.py'))['verify_review'](PHYSICAL_CODE_REVIEW)
+            pins['verify_review'](PHYSICAL_CODE_REVIEW, edge=True)
+        for packet in edge_plan()['packets'].values():
+            for item in packet['sources'].values():
+                if git_blob((HERE.parents[1] / item['path']).read_bytes()) != item['blob_sha']:
+                    raise ValueError('overlap edge evidence differs from the reviewed proof: ' + item['path'])
         for m in ledger['milestones']:
             if sum(w for _, w in atomic_entries(m)) != m['weight']:
                 raise ValueError('leaf budgets do not sum to ' + m['id'])
@@ -1541,7 +1592,8 @@ def render_catalog(ledger, result):
         elif ledger['map_version'] == '1.8.0':
             out[-2] = ('[Frozen map 1.7.0](history/map_1_7_0/assessment.json) · '
                        '[Physical criteria](physical_suppliers_1_8.md) · '
-                       '[Independent scope decisions](physical_suppliers_scope_1_8.md)')
+                       '[Initial decisions](physical_suppliers_scope_1_8.md) · '
+                       '[Overlap force and defect decisions](../research/overlap_adjoint_20261205/overlap_edge_scope_dec23.md)')
         elif ledger['map_version'] == '1.7.0':
             out[-2] = ('[Frozen map 1.6.0 assessment](history/map_1_6_0/assessment.json) · '
                        '[Overlap route specification](overlap_route_1_6.md) · [Revision history](revisions.md)')
@@ -1859,7 +1911,8 @@ def render_readme(ledger, result):
             banner += ['**Physical source, first defect and bare gauge force assessments**', '',
                        '[Frozen 1.7.0](history/map_1_7_0/assessment.json) · '
                        '[Criteria and residual clauses](physical_suppliers_1_8.md) · '
-                       '[Independent review](physical_suppliers_scope_1_8.md)', '',
+                       '[Initial review](physical_suppliers_scope_1_8.md) · '
+                       '[Overlap force and defect review](../research/overlap_adjoint_20261205/overlap_edge_scope_dec23.md)', '',
                        f'{result["atomic_gate_count"]} atomic gates. The previous 75 aggregate '
                        'statements remain in force. Each refinement allocates the previous weight exactly.', '',
                        '| Route | Old evidence | Allocation change | Proof change | First leaves completed |',

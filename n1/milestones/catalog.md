@@ -12,7 +12,7 @@ Each atomic gate earns its weight times its grade on each route. Default grades:
 
 **Assessment state:** reviewed. Scoring revision: Within D02, E07 and E10 separate a fixed-degree physical result from each unrestricted conclusion. The old evidence has the same weighted credit on every route. No aggregate bonus or grade override.
 
-[Frozen map 1.7.0](history/map_1_7_0/assessment.json) · [Physical criteria](physical_suppliers_1_8.md) · [Independent scope decisions](physical_suppliers_scope_1_8.md)
+[Frozen map 1.7.0](history/map_1_7_0/assessment.json) · [Physical criteria](physical_suppliers_1_8.md) · [Initial decisions](physical_suppliers_scope_1_8.md) · [Overlap force and defect decisions](../research/overlap_adjoint_20261205/overlap_edge_scope_dec23.md)
 
 ## A
 
@@ -7953,7 +7953,7 @@ Closure evidence:
 | Native original | partial | sum of parts | 1/2 | Not closed |
 | Native four-corner | partial | sum of parts | 1/2 | Not closed |
 | Wilson–Majorana | partial | sum of parts | 1.1/2 | Assessed main |
-| Adjoint overlap | partial | sum of parts | 1/2 | Assessed main |
+| Adjoint overlap | partial | sum of parts | 1.1/2 | Assessed main |
 
 **Full credit requires:**
 
@@ -8085,7 +8085,7 @@ The parent acceptance and original aggregate route records above are retained. E
 | Native original | partial | 1/2 | 0.1/0.2 |
 | Native four-corner | partial | 1/2 | 0.1/0.2 |
 | Wilson–Majorana | complete | 1 | 0.2/0.2 |
-| Adjoint overlap | partial | 1/2 | 0.1/0.2 |
+| Adjoint overlap | complete | 1 | 0.2/0.2 |
 
 **Full part acceptance:**
 
@@ -8149,26 +8149,34 @@ Closure evidence:
 - The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component. Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
 - Apply every clause to this regulator and its own sources.
 
-**Assessment:** Inherited input from map 1.7.0. For 4h+1 ordinary same-Weyl rows and a separated opposite-Weyl supersymmetry ghost, each admissibility-collar force vanishes before Haar integration and the full signed breaking vanishes after integration in every fine index sector. For 4h+3 rows the matching-Weyl ghost component has zero integrated breaking even without separation.
+**Assessment:** Each fixed elementary degree has a vanishing first breaking with its full cubic and one-surplus minors. The six-plane same-site pole has scalar greater than (1-m)/18 + m/14. The local subtraction remains explicit in the first Ward identity and leaves separated readings unchanged.
 
 Hypothesis checks:
 
-- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
-- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
-- Use zero bare mass and external center background, a smooth gauge spectator and the original Wick contacts. In the separated case the ghost support misses the links in the rows and spectator, and its derivative stencil misses the fermion supports. The coupling factors, full link sum, thermal seam and original vacuum normalization are retained.
+- Original single-Majorana thermal overlap integral with Z_m, logarithmic coupling, beta^(-1/4) <= m <= 1 and m/a diverging. Fixed physical supports, the declared six-run probes, straight terminal edges and the stated joint test ball.
+- Use the positive fermion exponent, full gauge and overlap forces, original equation subtraction, central difference, local contact prescription, kernel, paths and terminal variations. The finite test derivative remains after the pole is removed.
 
-Outside this part: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+Outside this part: No massless-vacuum limit, critical matching, unrestricted defect or current normalization.
 
-Remaining condition: Supply every first-stage clause in the specified normalized law.
-
-Next action: Control unrestricted charge-allowed contractions, the reconstruction variation and differentiated fermion minors for the full physical source class on one trajectory.
+Next action: Prove the unrestricted renormalized defect bound on the critical trajectory, including mixing and the full low-energy contribution.
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
-- [n1/research/overlap_adjoint_20261205/one_susy_ghost_chiral_index_selection.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/4213b81e9e8bc7bd2fbf98516ab76115e48694c3/n1/research/overlap_adjoint_20261205/one_susy_ghost_chiral_index_selection.md), sections Original thermal measure and physical source estimates (assessed main; proof note) — For 4h+1 ordinary same-Weyl rows and a separated opposite-Weyl supersymmetry ghost, each admissibility-collar force vanishes before Haar integration and the full signed breaking vanishes after integration in every fine index sector. For 4h+3 rows the matching-Weyl ghost component has zero integrated breaking even without separation.
-- [n1/research/overlap_adjoint_20261205/one_susy_ghost_chiral_index_selection_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/4213b81e9e8bc7bd2fbf98516ab76115e48694c3/n1/research/overlap_adjoint_20261205/one_susy_ghost_chiral_index_selection_review.md), sections Full analytic scope review (assessed main; scope review) — Use zero bare mass and external center background, a smooth gauge spectator and the original Wick contacts. In the separated case the ghost support misses the links in the rows and spectator, and its derivative stencil misses the fermion supports. The coupling factors, full link sum, thermal seam and original vacuum normalization are retained.
-- [n1/research/overlap_adjoint_20261205/chiral_two_point_and_breaking_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5f17e3dc2178d484df3300248314b1abc383ce5e/n1/research/overlap_adjoint_20261205/chiral_two_point_and_breaking_scope_review.md), sections E07 (assessed main; scope review) — For 4h+1 ordinary same-Weyl rows and a separated opposite-Weyl supersymmetry ghost, each admissibility-collar force vanishes before Haar integration and the full signed breaking vanishes after integration in every fine index sector. For 4h+3 rows the matching-Weyl ghost component has zero integrated breaking even without separation. Remaining condition: Control unrestricted charge-allowed contractions, the reconstruction variation and differentiated fermion minors for the full physical source class on one trajectory.
+- [n1/research/overlap_adjoint_20261205/overlap_box_gauges_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/13fcf7ce8a27c521064886982a4348990b64616f/n1/research/overlap_adjoint_20261205/overlap_box_gauges_dec23.md), sections Full note (assessed main; proof note) — E07.1 only, within the specified physical family.
+- [n1/research/overlap_adjoint_20261205/overlap_collar_energy_target_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/13fcf7ce8a27c521064886982a4348990b64616f/n1/research/overlap_adjoint_20261205/overlap_collar_energy_target_dec23.md), sections Full note (assessed main; proof note) — E07.1 only, within the specified physical family.
+- [n1/research/overlap_adjoint_20261205/overlap_cover_gauges_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/13fcf7ce8a27c521064886982a4348990b64616f/n1/research/overlap_adjoint_20261205/overlap_cover_gauges_dec23.md), sections Full note (assessed main; proof note) — E07.1 only, within the specified physical family.
+- [n1/research/overlap_adjoint_20261205/overlap_energy_replacement_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/13fcf7ce8a27c521064886982a4348990b64616f/n1/research/overlap_adjoint_20261205/overlap_energy_replacement_dec23.md), sections Full note (assessed main; proof note) — E07.1 only, within the specified physical family.
+- [n1/research/overlap_adjoint_20261205/overlap_exponential_collar_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/13fcf7ce8a27c521064886982a4348990b64616f/n1/research/overlap_adjoint_20261205/overlap_exponential_collar_dec23.md), sections Full note (assessed main; proof note) — E07.1 only, within the specified physical family.
+- [n1/research/overlap_adjoint_20261205/overlap_shell_filling_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/13fcf7ce8a27c521064886982a4348990b64616f/n1/research/overlap_adjoint_20261205/overlap_shell_filling_dec23.md), sections Full note (assessed main; proof note) — E07.1 only, within the specified physical family.
+- [n1/research/overlap_adjoint_20261205/overlap_edge_target_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/13fcf7ce8a27c521064886982a4348990b64616f/n1/research/overlap_adjoint_20261205/overlap_edge_target_dec23.md), sections Full note (assessed main; proof note) — E07.1 only, within the specified physical family.
+- [n1/research/overlap_adjoint_20261205/overlap_edge_segments_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/13fcf7ce8a27c521064886982a4348990b64616f/n1/research/overlap_adjoint_20261205/overlap_edge_segments_dec23.md), sections Full note (assessed main; proof note) — E07.1 only, within the specified physical family.
+- [n1/research/overlap_adjoint_20261205/overlap_edge_clovers_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/13fcf7ce8a27c521064886982a4348990b64616f/n1/research/overlap_adjoint_20261205/overlap_edge_clovers_dec23.md), sections Full note (assessed main; proof note) — E07.1 only, within the specified physical family.
+- [n1/research/overlap_adjoint_20261205/overlap_edge_placements_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/13fcf7ce8a27c521064886982a4348990b64616f/n1/research/overlap_adjoint_20261205/overlap_edge_placements_dec23.md), sections Full note (assessed main; proof note) — E07.1 only, within the specified physical family.
+- [n1/research/overlap_adjoint_20261205/overlap_edge_defect_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/13fcf7ce8a27c521064886982a4348990b64616f/n1/research/overlap_adjoint_20261205/overlap_edge_defect_dec23.md), sections Full note (assessed main; proof note) — E07.1 only, within the specified physical family.
+- [n1/research/overlap_adjoint_20261205/overlap_edge_pole_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/13fcf7ce8a27c521064886982a4348990b64616f/n1/research/overlap_adjoint_20261205/overlap_edge_pole_dec23.md), sections Full note (assessed main; proof note) — E07.1 only, within the specified physical family.
+- [n1/research/overlap_adjoint_20261205/overlap_edge_ward_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/13fcf7ce8a27c521064886982a4348990b64616f/n1/research/overlap_adjoint_20261205/overlap_edge_ward_dec23.md), sections Full note (assessed main; proof note) — E07.1 only, within the specified physical family.
+- [n1/research/overlap_adjoint_20261205/overlap_edge_reviews_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/13fcf7ce8a27c521064886982a4348990b64616f/n1/research/overlap_adjoint_20261205/overlap_edge_reviews_dec23.md), sections Full note (assessed main; scope review) — E07.1 only, within the specified physical family.
+- [n1/research/overlap_adjoint_20261205/overlap_edge_scope_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/13fcf7ce8a27c521064886982a4348990b64616f/n1/research/overlap_adjoint_20261205/overlap_edge_scope_dec23.md), sections 1 (assessed main; scope review) — Separate assessment of adjoint_overlap E07.1 against the complete criterion.
 #### E07.2
 
 **Unrestricted normalized defect on the physical trajectory — 9/5 point (1.8).**
@@ -8266,7 +8274,7 @@ Outside this part: No automatic Wilson/native transfer, interacting critical tun
 
 Remaining condition: E07.2 retains the full physical normalized defect for unrestricted sources, critical calibration, operator mixing and every original regulator-specific clause including the collar, reconstruction, gauge force and low-energy fermion backreaction where applicable. The first leaf requires control of the extra breaking insertion. Ordinary source estimates and current normalization by themselves cannot discharge it.
 
-Next action: Extend the required estimates to the full parent scope on this route.
+Next action: Prove the unrestricted renormalized defect bound on the critical trajectory, including mixing and the full low-energy contribution.
 
 Closure evidence:
 
@@ -8516,7 +8524,7 @@ Next route action: Prove a common renormalized current at fixed interacting dist
 | Native original | partial | sum of parts | 0.5/1 | Not closed |
 | Native four-corner | partial | sum of parts | 0.5/1 | Not closed |
 | Wilson–Majorana | partial | sum of parts | 0.6/1 | Assessed main |
-| Adjoint overlap | partial | sum of parts | 0.5/1 | Assessed main |
+| Adjoint overlap | partial | sum of parts | 0.6/1 | Assessed main |
 
 **Full credit requires:**
 
@@ -8581,7 +8589,7 @@ The parent acceptance and original aggregate route records above are retained. E
 | Native original | partial | 1/2 | 0.1/0.2 |
 | Native four-corner | partial | 1/2 | 0.1/0.2 |
 | Wilson–Majorana | complete | 1 | 0.2/0.2 |
-| Adjoint overlap | partial | 1/2 | 0.1/0.2 |
+| Adjoint overlap | complete | 1 | 0.2/0.2 |
 
 **Full part acceptance:**
 
@@ -8646,26 +8654,33 @@ Closure evidence:
 - The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component. Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
 - Apply every clause to this regulator and its own sources.
 
-**Assessment:** Inherited input from map 1.7.0. The complete finite gluino equation insertion on transported rows has a prescribed mixed charge-matrix contact and an explicit equation self-contact subtraction through all kernel strata.
+**Assessment:** At each fixed degree the original bare action derivatives have the proved repeated-edge pair coefficient 6/(b g^2) times the Lie metric and the stated odd bounds. The ordered Hessian has the same leading contact. The difference from the product is bounded by a fixed power of beta times b^(-2).
 
 Hypothesis checks:
 
-- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
-- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
-- Use the original undivided Majorana minors at physical block width b. Surplus ordinary rows retain their original unbounded coefficient.
+- Original single-Majorana thermal overlap integral with Z_m, logarithmic coupling, beta^(-1/4) <= m <= 1 and m/a diverging. Fixed physical supports, the declared six-run probes, straight terminal edges and the stated joint test ball.
+- Keep the gauge and differentiated Majorana terms separately, the full ordered lift and all changes of the spectator paths, clovers and equation correction. Use the separate inverse margin bound on the given mass interval.
 
-Outside this part: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+Outside this part: No massless-vacuum or alternate-path transfer, arbitrary composite contact or renormalized equation substitution.
 
-Remaining condition: Supply every first-stage clause in the specified normalized law.
-
-Next action: Establish both renormalized field equations in one continuum functional, all composite contacts and the current-channel equation-of-motion replacement.
+Next action: Prove both renormalized equations and all composite contacts with the justified current substitution in one common functional.
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
-- [n1/research/overlap_adjoint_20261205/physical_gluino_equation_contacts.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5c2e42f271f37b54ff561ee345f6cf74fc72be6c/n1/research/overlap_adjoint_20261205/physical_gluino_equation_contacts.md), sections Entire file at the reviewed cutoff and source scope (assessed main; proof note) — The complete finite gluino equation insertion on transported rows has a prescribed mixed charge-matrix contact and an explicit equation self-contact subtraction through all kernel strata.
-- [n1/research/overlap_adjoint_20261205/physical_gluino_equation_contacts_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5c2e42f271f37b54ff561ee345f6cf74fc72be6c/n1/research/overlap_adjoint_20261205/physical_gluino_equation_contacts_review.md), sections Entire file at the reviewed cutoff and source scope (assessed main; scope review) — Independent review of physical_gluino_equation_contacts.md
-- [n1/research/overlap_adjoint_20261205/partial_status_scope_review_dec06.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/245d5cc73d3298447a1b54c5d444532614e69335/n1/research/overlap_adjoint_20261205/partial_status_scope_review_dec06.md), sections E10 (assessed main; scope review) — The complete finite gluino equation insertion on transported rows has a prescribed mixed charge-matrix contact and an explicit equation self-contact subtraction through all kernel strata. Remaining condition: Establish both renormalized field equations in one continuum functional, all composite contacts and the current-channel equation-of-motion replacement.
+- [n1/research/overlap_adjoint_20261205/overlap_box_gauges_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/13fcf7ce8a27c521064886982a4348990b64616f/n1/research/overlap_adjoint_20261205/overlap_box_gauges_dec23.md), sections Full note (assessed main; proof note) — E10.1 only, within the specified physical family.
+- [n1/research/overlap_adjoint_20261205/overlap_collar_energy_target_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/13fcf7ce8a27c521064886982a4348990b64616f/n1/research/overlap_adjoint_20261205/overlap_collar_energy_target_dec23.md), sections Full note (assessed main; proof note) — E10.1 only, within the specified physical family.
+- [n1/research/overlap_adjoint_20261205/overlap_cover_gauges_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/13fcf7ce8a27c521064886982a4348990b64616f/n1/research/overlap_adjoint_20261205/overlap_cover_gauges_dec23.md), sections Full note (assessed main; proof note) — E10.1 only, within the specified physical family.
+- [n1/research/overlap_adjoint_20261205/overlap_energy_replacement_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/13fcf7ce8a27c521064886982a4348990b64616f/n1/research/overlap_adjoint_20261205/overlap_energy_replacement_dec23.md), sections Full note (assessed main; proof note) — E10.1 only, within the specified physical family.
+- [n1/research/overlap_adjoint_20261205/overlap_exponential_collar_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/13fcf7ce8a27c521064886982a4348990b64616f/n1/research/overlap_adjoint_20261205/overlap_exponential_collar_dec23.md), sections Full note (assessed main; proof note) — E10.1 only, within the specified physical family.
+- [n1/research/overlap_adjoint_20261205/overlap_shell_filling_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/13fcf7ce8a27c521064886982a4348990b64616f/n1/research/overlap_adjoint_20261205/overlap_shell_filling_dec23.md), sections Full note (assessed main; proof note) — E10.1 only, within the specified physical family.
+- [n1/research/overlap_adjoint_20261205/overlap_edge_target_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/13fcf7ce8a27c521064886982a4348990b64616f/n1/research/overlap_adjoint_20261205/overlap_edge_target_dec23.md), sections Full note (assessed main; proof note) — E10.1 only, within the specified physical family.
+- [n1/research/overlap_adjoint_20261205/overlap_edge_segments_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/13fcf7ce8a27c521064886982a4348990b64616f/n1/research/overlap_adjoint_20261205/overlap_edge_segments_dec23.md), sections Full note (assessed main; proof note) — E10.1 only, within the specified physical family.
+- [n1/research/overlap_adjoint_20261205/overlap_edge_clovers_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/13fcf7ce8a27c521064886982a4348990b64616f/n1/research/overlap_adjoint_20261205/overlap_edge_clovers_dec23.md), sections Full note (assessed main; proof note) — E10.1 only, within the specified physical family.
+- [n1/research/overlap_adjoint_20261205/overlap_edge_placements_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/13fcf7ce8a27c521064886982a4348990b64616f/n1/research/overlap_adjoint_20261205/overlap_edge_placements_dec23.md), sections Full note (assessed main; proof note) — E10.1 only, within the specified physical family.
+- [n1/research/overlap_adjoint_20261205/overlap_edge_forces_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/13fcf7ce8a27c521064886982a4348990b64616f/n1/research/overlap_adjoint_20261205/overlap_edge_forces_dec23.md), sections Full note (assessed main; proof note) — E10.1 only, within the specified physical family.
+- [n1/research/overlap_adjoint_20261205/overlap_edge_hessian_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/13fcf7ce8a27c521064886982a4348990b64616f/n1/research/overlap_adjoint_20261205/overlap_edge_hessian_dec23.md), sections Full note (assessed main; proof note) — E10.1 only, within the specified physical family.
+- [n1/research/overlap_adjoint_20261205/overlap_edge_reviews_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/13fcf7ce8a27c521064886982a4348990b64616f/n1/research/overlap_adjoint_20261205/overlap_edge_reviews_dec23.md), sections Full note (assessed main; scope review) — E10.1 only, within the specified physical family.
+- [n1/research/overlap_adjoint_20261205/overlap_edge_scope_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/13fcf7ce8a27c521064886982a4348990b64616f/n1/research/overlap_adjoint_20261205/overlap_edge_scope_dec23.md), sections 2 (assessed main; scope review) — Separate assessment of adjoint_overlap E10.1 against the complete criterion.
 #### E10.2
 
 **Both renormalized field equations and all composite contacts — 4/5 point (0.8).**
@@ -8737,7 +8752,7 @@ Outside this part: No automatic Wilson/native transfer, interacting critical tun
 
 Remaining condition: E10.2 retains both renormalized field equations in one continuum source functional, all arbitrary composite contacts and their justified use in the current-channel substitution. An identification obtained by differentiating the entire tagged density does not establish every separate contact.
 
-Next action: Extend the required estimates to the full parent scope on this route.
+Next action: Prove both renormalized equations and all composite contacts with the justified current substitution in one common functional.
 
 Closure evidence:
 

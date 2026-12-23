@@ -13,7 +13,7 @@ Each atomic route record earns its exact weight times a grade. Allowed grades: c
 | Native original | 25 | 14.8 | 39.8 | 34.8 |
 | Native four-corner | 26 | 11.8 | 37.8 | 32.8 |
 | Wilson–Majorana | 41.28 | 29.22 | 70.5 | 70.5 |
-| Adjoint overlap | 41.2 | 29.4 | 70.6 | 70.6 |
+| Adjoint overlap | 41.6 | 29.2 | 70.8 | 70.8 |
 
 The main-only total for each active route equals its own score. [Publication audit](../../docs/maintenance/reviews/main_evidence_20261213/README.md) covers availability only. All earlier source IDs and scientific grades are retained.
 
@@ -24,13 +24,13 @@ Wilson–Majorana retains 6.3 points on records without direct closure reference
 | Native original | 24 | 0 | 28 | 0 | 37 |
 | Native four-corner | 25 | 0 | 23 | 0 | 41 |
 | Wilson–Majorana | 47 | 0 | 40 | 0 | 2 |
-| Adjoint overlap | 48 | 0 | 41 | 0 | 0 |
+| Adjoint overlap | 50 | 0 | 39 | 0 | 0 |
 
 [Frozen map 1.6.0](history/map_1_6_0/README.md) · [Overlap route specification](overlap_route_1_6.md) · [Revision history](revisions.md)
 
 **Physical source, first defect and bare gauge force assessments**
 
-[Frozen 1.7.0](history/map_1_7_0/assessment.json) · [Criteria and residual clauses](physical_suppliers_1_8.md) · [Independent review](physical_suppliers_scope_1_8.md)
+[Frozen 1.7.0](history/map_1_7_0/assessment.json) · [Criteria and residual clauses](physical_suppliers_1_8.md) · [Initial review](physical_suppliers_scope_1_8.md) · [Overlap force and defect review](../research/overlap_adjoint_20261205/overlap_edge_scope_dec23.md)
 
 89 atomic gates. The previous 75 aggregate statements remain in force. Each refinement allocates the previous weight exactly.
 
@@ -39,7 +39,7 @@ Wilson–Majorana retains 6.3 points on records without direct closure reference
 | Native original | 39.8 | 0 | 0 | None |
 | Native four-corner | 37.8 | 0 | 0 | None |
 | Wilson–Majorana | 70.1 | 0 | 0.4 | D02.1, E07.1, E10.1 |
-| Adjoint overlap | 70.4 | 0 | 0.2 | D02.1 |
+| Adjoint overlap | 70.4 | 0 | 0.4 | D02.1, E07.1, E10.1 |
 
 D02, E07 and E10 remain incomplete. The active routes keep their distinct source and transport restrictions. Historical updates below retain their original scopes.
 
@@ -55,7 +55,7 @@ A mass-gap theorem, confinement, an exact condensate value, and a classification
 
 ## Current score
 
-**Strongest coherent route 70.6/100. Main-only strongest route 70.6/100.**
+**Strongest coherent route 70.8/100. Main-only strongest route 70.8/100.**
 
 | Area | Milestones | Budget | Native original | Native four-corner | Wilson–Majorana | Adjoint overlap |
 |---|---:|---:|---:|---:|---:|---:|
@@ -63,14 +63,14 @@ A mass-gap theorem, confinement, an exact condensate value, and a classification
 | [B: Regulator and physical source interface](catalog.md#b) | 10 | 10 | 2.8 | 2.8 | 9.1 | 9.4 |
 | [C: Uniform ultraviolet construction](catalog.md#c) | 18 | 25 | 13 | 12.5 | 20.5 | 20.5 |
 | [D: Interacting continuum quantum theory](catalog.md#d) | 12 | 20 | 3.5 | 1.5 | 10.2 | 10.2 |
-| [E: Renormalized supersymmetry currents and contacts](catalog.md#e) | 16 | 20 | 10.5 | 11 | 13.2 | 13 |
+| [E: Renormalized supersymmetry currents and contacts](catalog.md#e) | 16 | 20 | 10.5 | 11 | 13.2 | 13.2 |
 | [F: Supercharges, algebra, and vacuum](catalog.md#f) | 10 | 15 | 0 | 0 | 7.5 | 7.5 |
-| **Total** | **75** | **100** | **39.8** | **37.8** | **70.5** | **70.6** |
+| **Total** | **75** | **100** | **39.8** | **37.8** | **70.5** | **70.8** |
 
 | Evidence included | Native original | Native four-corner | Wilson–Majorana | Adjoint overlap |
 |---|---:|---:|---:|---:|
-| Assessed main only | 34.8 | 32.8 | 70.5 | 70.6 |
-| Assessed main plus reviewed open pull requests | 39.8 | 37.8 | 70.5 | 70.6 |
+| Assessed main only | 34.8 | 32.8 | 70.5 | 70.8 |
+| Assessed main plus reviewed open pull requests | 39.8 | 37.8 | 70.5 | 70.8 |
 
 The cross-route inventory covers **70.8/100**. It counts the highest grade per gate across distinct constructions. The archived native routes retain their historical PR labels for C03, C04, C09, C10, E06.
 
@@ -105,7 +105,7 @@ Complete atomic gates have a scoped proof and route-specific closure evidence. E
 
 ## Evidence baseline and maintenance
 
-- Main: [`923c9b4b8ed792d530da2f3397b43e5538e65b05`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/923c9b4b8ed792d530da2f3397b43e5538e65b05).
+- Main: [`13fcf7ce8a27c521064886982a4348990b64616f`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/13fcf7ce8a27c521064886982a4348990b64616f).
 - Historical PR pin [#4](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/4): [`7dd2f9a1126e1532cb0ecde08b77e271f8076fa1`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/7dd2f9a1126e1532cb0ecde08b77e271f8076fa1).
 - Historical PR pin [#6](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/6): [`11cdc3207decc85fb4fb053057bf122dde6e9be2`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/11cdc3207decc85fb4fb053057bf122dde6e9be2).
 - Historical PR pin [#7](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/7): [`dca73e7869c364b5a1a712f1da1ce65a6974ef6a`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/dca73e7869c364b5a1a712f1da1ce65a6974ef6a).
