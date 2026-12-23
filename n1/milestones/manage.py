@@ -998,7 +998,13 @@ PHYSICAL_PINS = {
 }
 PHYSICAL_PLAN = '963b72c64a4449272cc05c9fcee65cdffa507bcb'
 # Published only after a separate review of the candidate implementation.
-PHYSICAL_CODE_REVIEW = None
+PHYSICAL_CODE_REVIEW = {
+    'reviewer': '/root/map18_implementation',
+    'candidate': '4d6713a5f2e837a9cff1c742a29b59d269b4e09b',
+    'commit': '719c47b8d8d5531edf84302d9c512f2b88462ce3',
+    'path': 'n1/milestones/physical_implementation_review_1_8.md',
+    'blob_sha': 'f5b1562507b9ec037efb59b5f5e928a357eb0a24',
+}
 
 
 def pinned_document(path, blob):
