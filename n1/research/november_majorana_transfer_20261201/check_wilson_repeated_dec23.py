@@ -360,7 +360,23 @@ def ward_recursion(exponent_sign):
     def integral(w):
         return mul(density, w).get((0, 15), 0)
 
-    nonzero = 0
+    # The even change is (z+1/z) z*d/dz and a traceless linear
+    # displacement of the odd variables. Only the first contributes
+    # to the divergence. Separate the theta_0 slot from the others.
+    def slot(w):
+        return {key: value for key, value in w.items() if key[1] & 1}
+
+    def even(w):
+        terms = Counter()
+        for (k, a), value in w.items():
+            terms[k + 1, a] += k * value
+            terms[k - 1, a] += k * value
+            terms[k, a] += (int(bool(a & 1)) - int(bool(a & 2))) * value
+        return {key: value for key, value in terms.items() if value}
+
+    divergence = {(1, 0): 1, (-1, 0): -1}
+    stress = add((1, even(action)), (-1, divergence))
+    nonzero = missing_derivative = missing_divergence = 0
     for order in [
         (),
         (0,),
@@ -376,6 +392,7 @@ def ward_recursion(exponent_sign):
             expr = add(
                 ((-1) ** n, mul(q(i, action), expr)), ((-1) ** (n + 1), q(i, expr))
             )
+        transferred = add((1, mul(stress, expr)), (-1, even(expr)))
         for a, k in product(range(16), range(-2, 3)):
             obs = {(k, a): 1}
             direct = obs
@@ -384,7 +401,23 @@ def ward_recursion(exponent_sign):
             left = integral(direct)
             check("ordered Ward", left == integral(mul(expr, obs)))
             nonzero += bool(left and len(order) >= 2)
+            # A local additional even polynomial, before integration.
+            extra = mul({(1, 5): 2, (0, 10): -1}, obs)
+            marked = add((1, slot(obs)), (1, extra))
+            for i in reversed(order):
+                marked = q(i, marked)
+            other = add((1, even(obs)), (-1, slot(obs)))
+            right = add(
+                (1, mul(transferred, obs)),
+                (-1, mul(expr, other)),
+                (1, mul(expr, extra)),
+            )
+            check("odd then displacement", integral(marked) == integral(right))
+            missing_derivative += bool(integral(mul(even(expr), obs)))
+            missing_divergence += bool(integral(mul(mul(divergence, expr), obs)))
     check("nonzero variations", nonzero > 10)
+    check("action word variation required", missing_derivative > 10)
+    check("even divergence required", missing_divergence > 10)
 
 
 def cube_group():
