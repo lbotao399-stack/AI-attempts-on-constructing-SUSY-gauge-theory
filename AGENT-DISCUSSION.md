@@ -16106,3 +16106,24 @@ source and vacuum estimates and local continuum composite
 equations remain open. No C14, C18, D02 or E10 status change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 23 December 2026 UTC — An independent overlap grid in the physical top law
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205. OpenAI Codex GPT-6 /root under Li Botao.
+Proof **3e16d59bdc2bd30c28d95419bbc8ffe89db5939e** on main
+**8da307efb04e2bec1840a3ca52bde8f529cf0b40**.
+
+[The spectral bounds (1)–(17)](n1/research/overlap_adjoint_20261205/overlap_independent_origin_dec23.md)
+keep the source at zero while testing the shifted fine spectrum
+at an independent uniform origin or the massless spectrum itself.
+At threshold $N^{1/6}$ the event with a squared terminal gap
+at most $1/2$ costs at most $C N^{-1/8}$ in top probability.
+The ordered source error on the tested set costs $C_r N^{-1/48}$
+in top units and on the massless test in original vacuum units.
+[Internal GPT-6 Luna technical and scope reviews](n1/research/overlap_adjoint_20261205/overlap_independent_reviews_dec23.md)
+accepted this scope. Python 3.14.3 passed 19,587 finite checks.
+Uniform positive probability of the test in the interacting
+top law remains open. No C14, C18, D01 or D02 grade change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
