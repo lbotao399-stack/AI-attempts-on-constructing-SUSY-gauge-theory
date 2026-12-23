@@ -93,9 +93,39 @@ in the test by $ay$, at cost $C a\beta^D\|\Phi\|_{C^M}$ by
 localization. The factors after projection are in a common
 local frame. We can undo the truncations.
 
-In the divergence the equation selects the site of the current
-gluino. The opposite central steps now have identical test and
-coefficient, so their sum vanishes. In the gauge force $x=y$
+For clarity, perform the divergence calculation **before** replacing
+the test. In $-\partial^{c\mu}S_\mu(x)$ both the current clover
+and the current gluino are at $x\pm\hat\mu$. The equation at $y$
+sets $y=x\pm\hat\mu$ in the respective terms. For fixed $\mu$,
+reindexing at $y$ leaves the following multiplier of this current
+in $a H_p$, with the equation still ordered first:
+$$
+ \frac{\Phi(ay,a(y+\hat\mu),az)-\Phi(ay,a(y-\hat\mu),az)}{2}
+    =a\,\partial_{X_x^\mu}\Phi(ay,ay,az)
+       +\text{error},\qquad
+ |\text{error}|\le\frac{a^3}{6}\|\Phi\|_{C^3}.
+$$
+The denominator is two because the difference in the breaking
+is in fine steps. At $z=y$ the two clovers are at zero relative
+offset. The two terms therefore cancel at order one in $a H_p$.
+The discarded finite term in $H_p$ need not vanish. Indeed, for
+$H_p$ itself the divergence contribution is exactly the current
+reading with the above multiplier divided by $a$. By
+[the current limit (3)](overlap_edge_defect_dec23.md), after
+contracting with $C_{\delta\alpha}$ its limit is
+$$
+ -\delta^{ij}K(p,p;0)
+  (\gamma^{\rho\sigma}\gamma_\mu)^\gamma{}_\delta
+     \left(\int h\,dg\right)
+     \int_{\mathbb R^4}
+        (\partial_{X_x}^{\mu}\Phi)(X,X,X)\,d^4X .
+$$
+Here the derivative in the second argument precedes diagonal
+restriction and the Euclidean metric raises its index. This
+identifies just the divergence term at finite order. Formula (2)
+concerns only the residue of the complete insertion.
+
+In the gauge force $x=y$
 and the gauge contribution has the dot of $E_\mu(y)$ and
 $F_p(y)$. It vanishes by inversion about $y$: the outgoing
 and transported incoming derivatives interchange with a minus
