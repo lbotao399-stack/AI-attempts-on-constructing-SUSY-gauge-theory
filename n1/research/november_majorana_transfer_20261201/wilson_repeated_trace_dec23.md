@@ -20,8 +20,28 @@ ordering of the eigenvalues $\lambda_i(W)$,
 $$
                s_i(D)\ge\lambda_i(W)\ge0 .                         \tag{1}
 $$
-Indeed $W$ is the sum of the four positive increments in
-[the November calculation](wilson_repeated_target_dec23.md).
+In [the November factorization](wilson_repeated_target_dec23.md)
+the unitary in direction $\mu$ is the shift of
+[Wilson (2)](../stage30_20261124/wilson/ward/current_and_ward.md).
+Writing $\epsilon_\mu(x)=-1$ on the forward temporal seam and
+$+1$ elsewhere, substitute
+$$
+ (T_\mu z)(x)=\epsilon_\mu(x)\operatorname{Ad}(U_{x,\mu})
+                           z(x+\hat\mu).
+$$
+It is a permutation with orthogonal blocks acting identically
+on the spin entries. Its inverse is its adjoint, using the
+same sign at the initial site of the reversed bond. In the
+increment of $D$ the spin part $\gamma_\mu(T_\mu-T_\mu^\dagger)/2$
+is skew Hermitian since the gamma commutes with the shift.
+Consequently
+$$
+ W=\sum_{\mu\ {\rm axes}}
+      \left(1-\frac{T_\mu+T_\mu^\dagger}{2}\right)
+   =\frac12\sum_{\mu\ {\rm axes}}
+            (1-T_\mu)^\dagger(1-T_\mu).
+$$
+In particular no spin projector is included in a unitary shift.
 For unit $z$, $\|Dz\|\ge\operatorname{Re}(z,Dz)=(z,Wz)$.
 Maximize on each $i$-dimensional unit sphere and then minimize
 over the subspaces. This uses the variational characterization
@@ -70,10 +90,25 @@ of $D^{-1}C^{-1}$ is that trace. The estimate for $P_L$ follows
 on this set using the exponentially small operator error in
 polynomial (2), with dimension $12V$.
 
-On its complement use the **all-field** estimate
-$\|P_L\|\le9L/100$ and the empty-coefficient estimate after
-polynomial (3). The contribution to the expected trace divided
-by $V$ is smaller than every fixed power of $1/N$. Thus the
+On its complement take zero source rows in the failed-box
+bound in [polynomial §2](wilson_current_products_polynomial_dec23.md),
+from [transport §3 (7)](../transport_bounds_20261216/wilson/README.md)
+and [signed §5 (8)](wilson_orbit_signed_dec22.md). This is the
+vacuum multiplier $p_\eta$ itself, so at bare zero
+$$
+ \mathbb E_0\mathbf1_{G^c}
+ = Z_1^{-1}\int_{G^c}|p_\eta|\,d\mu_{\rm g}
+ \le C\beta^{D_1}\frac{\delta_N}{1-\delta_N},\qquad
+ \delta_N=N^4\exp[-c(\beta/4)^{46/29}].
+$$
+At every field the trace of $P_L^\dagger P_L$ is at most
+$12V(9L/100)^2$ by its dimension and the all-field operator
+bound. Equivalently the sum of squares over the twelve rows
+at a given site is at most $12(9L/100)^2$, since a row norm is
+bounded by the operator norm. The full trace contribution
+divided by $V$ on $G^c$ is therefore bounded by
+$12(9L/100)^2 C\beta^{D_1}\delta_N/(1-\delta_N)$, smaller than
+every fixed power of $1/N$ since $\beta=4\log N$. Thus the
 full expected squared norm divided by $V$ is at most
 $C(1+\log\beta)$. Translation of the original measure preserves
 the oriented vacuum weight, since the shift of the thermal

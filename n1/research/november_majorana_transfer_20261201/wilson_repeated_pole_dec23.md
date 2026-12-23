@@ -136,21 +136,45 @@ placements and both possible orders.
   the hop is temporal inside the cell, then
   $R_x\operatorname{Ad}(U_{x\leftarrow y})R_y^T=1$ and the same
   argument applies. This uses both hop orientations.
-* Positions within $C\lceil\beta^5\rceil$ of a cell face
+* Put $A_0=\lceil\beta^5\rceil$. Positions within $5A_0$ of a cell face
   cost $C a^{-3}\beta^D$ choices for $x$ on the support, for
   some fixed $D$. With the $a^4$ above and all-field polynomial
   bounds, these terms cost at most $C a\beta^{D'}$.
-* For a spatial neighbor away from faces, the two time-last
-  paths have different final spatial columns. A final temporal
-  segment of length at least $c\beta^5$ is used only once,
-  in the adjoint, outside the bounded number of local
-  neighborhoods of radius $2L+O(1)$. The second breaking has
-  no transport. The signed strip estimate of
-  [polynomial §4](wilson_current_products_polynomial_dec23.md)
-  bounds this fixed placement by $C\exp(C'L-c'\beta^4)$ apart
-  from polynomial factors. The strip estimate is applied in
-  the full measure. The expansion cost $e^{C'L}$ is dominated
-  since $L=\lceil\beta^{7/2}\rceil$.
+* For a spatial neighbor outside this layer call the twice-hit
+  anchor $x$ in either order of the two factors. The two
+  assigned sites are $x$ and $y=x\pm\hat\mu$ on different
+  spatial columns, at the same time $x_0$ within the same cell.
+  Their only long transports are $R_x$ and $R_y$, or their
+  transposes. Select the straight time bonds of the $x$ column
+  from $x_0-3A_0$ to $x_0-2A_0$. The whole interval lies on
+  $R_x$ above the base slice, none on $R_y$. The other anchor
+  $z$ obeys $|z-x|_1\le2L+2$ by the compulsory crossing pair.
+  The two cubic derivative blocks use only the single hop
+  at their respective anchors. The linear clover, central
+  difference, Dirac and plaquette-force terms use only bonds
+  within four steps of $z$. Each expanded $P_L$, including
+  a possible internal pair at $z$, starts within one step of
+  $x$ or $z$ in either ordering and has length at most $2L$.
+  Thus **all** those bonds lie in the ball of radius $4L+7$
+  around $x$, disjoint from the selected interval for large
+  $\beta$. This bound on the union needs no separation between
+  the two local neighborhoods. The unhit breaking carries no
+  path, and the terminal multiplier here is one.
+
+  Split $R_x$ at the two cuts. Its outer portions and $R_y$
+  are coordinate-monotone up to reversal. Treat each other
+  expanded bond as a one-step carrier. The selected segment
+  has doubled spin two and no other carrier uses any of its
+  bonds. [Strips (1)](wilson_cell_strips_dec22.md) thus applies
+  directly without requiring several paths to share a cut.
+  Its physical periods are $36(3^{3j})^2=N$ here and its cube
+  hypothesis $Z_2/Z_1\le2$ holds by the signed-law input.
+  Neither estimate depends on the external dilation.
+  The expansion and carrier dimensions cost $e^{C'L}$ by
+  [polynomial §§1,4](wilson_current_products_polynomial_dec23.md).
+  Hence the fixed-placement bound is $C\exp(C'L-c'\beta^4)$
+  apart from polynomial factors. It applies in the full measure.
+  Since $L=\lceil\beta^{7/2}\rceil$ this pays all position sums.
 
 Thus the final two terms are negligible after gauge integration.
 No positivity was used to discard an individual signed summand.
