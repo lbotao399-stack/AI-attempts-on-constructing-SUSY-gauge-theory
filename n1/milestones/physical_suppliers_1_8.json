@@ -1,0 +1,294 @@
+{
+  "main": "923c9b4b8ed792d530da2f3397b43e5538e65b05",
+  "tree": "9adf33dc71750f74556053c40afb24ddfe62885e",
+  "criteria": {
+    "D02": {
+      "first_units": 2,
+      "title": "Joint estimates beyond the balanced physical equation sector",
+      "acceptance": [
+        "Use one simultaneous vanishing-spacing and expanding-volume thermal sequence, logarithmic bare coupling, the original normalized gauge and single-Majorana integral, the physical row dilations, and **undivided** coefficients on singular fields. No absolute high inverse moment or replacement vacuum is allowed.",
+        "At arbitrary fixed numbers of equation and gluino rows and in the presence of bounded physical gauge observations, including bounded functions of any fixed finite list of terminal lattice paths, give bounds by explicit physical test seminorms and common distributional limits on smooth joint tests, including the mixed contacts and the entire equation self-contact prescription. Retain both chiralities, a nonzero mixed determinant and an estimate in the ordinary surplus sector beyond one pair. Identify the allowed gauge observations and prove their limits on the same sequence. Use a declared physical grid, its paths and their common subdivision. Arbitrary varying bounded functions of all the fine links are outside this leaf.",
+        "In the surplus sector one may use the unmodified elementary rows throughout. A second admissible **intermediate** result uses the original massless vacuum with valence markers on the inserted rows. In this case prove the estimates down to a specified shrinking physical valence scale simultaneously at all fixed degrees, allow up to three bare rows of one chirality in addition to the marked family, retain all original contacts, and also establish suppression of separated odd groups on transported blocks at fixed physical width. With unmodified rows show the corresponding separated cancellation or determine the separated limit on physically transported tests. Neither a single balanced determinant nor fixed positive valence masses meet the statement."
+      ],
+      "remaining_title": "Full joint coefficients including saturation and the physical limit",
+      "remaining_scope": "D02.2 retains every unrestricted higher joint gauge and gluino coefficient, including four bare saturating rows, all the physical gauge sources, the actual critical trajectory and all the convergence or tightness needed by D04. No inference from the small norm of a valence row correction to its contraction with an unbounded massless propagator is permitted. The calculation of a defect or of separate action derivatives earns no credit here. No D03 or D04 award follows.",
+      "remaining_clauses": [
+        "All higher joint coefficients, including zero-mode saturation, on the target trajectory with the convergence or tightness required by D04",
+        "Keep the full polynomial on every other required source, including the four bare saturating rows",
+        "Give them on the whole required family without hidden cutoff or volume factors"
+      ]
+    },
+    "E07": {
+      "first_units": 1,
+      "title": "The complete first physical defect on elementary words",
+      "acceptance": [
+        "Use the regulator's actual variation with all gauge, linear and differentiated fermion terms in its original normalization. If the regulator uses reconstruction, include its variation with the actual source-weighted low-energy modes on this elementary domain. At all fixed equation and ordinary degrees on one expanding physical sequence give a uniform vanishing bound after a specified local contact prescription. Include the first surplus of one equation over the ordinary rows with the remaining fermion minors, in addition to the saturated channel. For equation and ordinary rows alone require the original equation subtraction without an added Taylor operation.",
+        "Include transported curvature probes in all six planes and the corresponding first Ward identity with every path, multiplier, hopping and subtraction variation. Determine the unsubtracted one-equation, one-breaking, one-curvature diagonal at its possible inverse-spacing order. Retain any subtraction explicitly in the variation and prove it leaves the separated reading unchanged. Prove bounds uniform over the stated joint test ball including the terminal gauge observations. A symmetry zero of a chiral projection or a purely classical contact calculation is insufficient."
+      ],
+      "remaining_title": "Unrestricted normalized defect on the physical trajectory",
+      "remaining_scope": "E07.2 retains the full physical normalized defect for unrestricted sources, critical calibration, operator mixing and every original regulator-specific clause including the collar, reconstruction, gauge force and low-energy fermion backreaction where applicable. The first leaf requires control of the extra breaking insertion. Ordinary source estimates and current normalization by themselves cannot discharge it.",
+      "remaining_clauses": [
+        "All required physical sources, couplings and growing support sums",
+        "Complete source-weighted reconstruction comparison including rough boxes",
+        "Its complete comparison to continuum curvature in the same normalized functional",
+        "Every remaining contribution on the physical source family, including regulator replacements, critical matching and mixing as required for the physical limit"
+      ]
+    },
+    "E10": {
+      "first_units": 1,
+      "title": "Bare action force products and their ordered contact",
+      "acceptance": [
+        "In the actual normalized law use physical edges and the original ordered lifts. Retain the gauge and Majorana pieces before integration by parts. For every fixed force degree, with elementary equation, gluino and curvature spectators, calculate the leading even moments and bound the odd moments at the same physical scale. Keep the dependence on edge coincidence and the Lie algebra directions.",
+        "Calculate the ordered second action derivative on repeated and distinct edges at that scale and bound the remainder in its cancellation with the product of the two first action derivatives. Include the derivatives of all row transports and equation corrections, with a test norm uniform in cutoff and volume. Derivatives of a total density alone cannot settle the separated force and Hessian terms."
+      ],
+      "remaining_title": "Both renormalized field equations and all composite contacts",
+      "remaining_scope": "E10.2 retains both renormalized field equations in one continuum source functional, all arbitrary composite contacts and their justified use in the current-channel substitution. An identification obtained by differentiating the entire tagged density does not establish every separate contact.",
+      "remaining_clauses": [
+        "Both renormalized equations in one continuum source functional",
+        "Every contact beside arbitrary physical composites",
+        "Justify current-channel equation replacement with only the prescribed contacts"
+      ]
+    }
+  },
+  "packets": {
+    "adjudication": {
+      "pull_request": 761,
+      "commit": "923c9b4b8ed792d530da2f3397b43e5538e65b05",
+      "sources": {
+        "physical_suppliers_1_8": {
+          "path": "n1/milestones/physical_suppliers_1_8.md",
+          "blob_sha": "b547c2375a2f1364782be1c84ccccd4a0331aaa3",
+          "kind": "status_note"
+        },
+        "physical_suppliers_scope_1_8": {
+          "path": "n1/milestones/physical_suppliers_scope_1_8.md",
+          "blob_sha": "ad34e3632121d7658de98291124b1842d1e9c83e",
+          "kind": "scope_review"
+        }
+      }
+    },
+    "wilson_joint_current": {
+      "pull_request": 759,
+      "commit": "1c6319ede42017df88d5ea807e71d6373a247aee",
+      "sources": {
+        "wilson_joint_current_count_dec23": {
+          "path": "n1/research/november_majorana_transfer_20261201/wilson_joint_current_count_dec23.md",
+          "blob_sha": "1852746afe189ce350b3112a386027c63ba05144",
+          "kind": "proof_note"
+        },
+        "wilson_joint_current_hierarchy_dec23": {
+          "path": "n1/research/november_majorana_transfer_20261201/wilson_joint_current_hierarchy_dec23.md",
+          "blob_sha": "fb31dedc2437cc9fde8c84b9cb66ad409bd804d1",
+          "kind": "proof_note"
+        },
+        "wilson_joint_current_pole_dec23": {
+          "path": "n1/research/november_majorana_transfer_20261201/wilson_joint_current_pole_dec23.md",
+          "blob_sha": "f32c0d40e02b1751ccba5ba71c6b1ae5148cf220",
+          "kind": "proof_note"
+        },
+        "wilson_joint_current_reviews_dec23": {
+          "path": "n1/research/november_majorana_transfer_20261201/wilson_joint_current_reviews_dec23.md",
+          "blob_sha": "afe6b521c555cefde71c3c283df9d1ed77e02daa",
+          "kind": "scope_review"
+        },
+        "wilson_joint_current_target_dec23": {
+          "path": "n1/research/november_majorana_transfer_20261201/wilson_joint_current_target_dec23.md",
+          "blob_sha": "31673a4d765914bc2ebeb742502f5342c815e398",
+          "kind": "proof_note"
+        },
+        "wilson_joint_current_ward_dec23": {
+          "path": "n1/research/november_majorana_transfer_20261201/wilson_joint_current_ward_dec23.md",
+          "blob_sha": "26cafad6a1045f015d13e212d42f95ae5207571e",
+          "kind": "proof_note"
+        },
+        "check_wilson_joint_current_dec23": {
+          "path": "n1/research/november_majorana_transfer_20261201/check_wilson_joint_current_dec23.py",
+          "blob_sha": "86b101841983fbcc9992838037a2605fb650066f",
+          "kind": "verification_script"
+        }
+      }
+    },
+    "wilson_force": {
+      "pull_request": 752,
+      "commit": "8da307efb04e2bec1840a3ca52bde8f529cf0b40",
+      "sources": {
+        "wilson_force_contacts_dec23": {
+          "path": "n1/research/november_majorana_transfer_20261201/wilson_force_contacts_dec23.md",
+          "blob_sha": "1cf1f208f78dab99705a21a53185e93ffd21a327",
+          "kind": "proof_note"
+        },
+        "wilson_force_hessian_dec23": {
+          "path": "n1/research/november_majorana_transfer_20261201/wilson_force_hessian_dec23.md",
+          "blob_sha": "c2d22eb102d5175e952225cb92af2c76b8b4422d",
+          "kind": "proof_note"
+        },
+        "wilson_force_lines_dec23": {
+          "path": "n1/research/november_majorana_transfer_20261201/wilson_force_lines_dec23.md",
+          "blob_sha": "f20fd22891c9ed0f12afa4afe97acd2aec430cbb",
+          "kind": "proof_note"
+        },
+        "wilson_force_marks_dec23": {
+          "path": "n1/research/november_majorana_transfer_20261201/wilson_force_marks_dec23.md",
+          "blob_sha": "6aa9df3c2839d3584d56e85fd3e78a56b212281e",
+          "kind": "proof_note"
+        },
+        "wilson_force_reviews_dec23": {
+          "path": "n1/research/november_majorana_transfer_20261201/wilson_force_reviews_dec23.md",
+          "blob_sha": "dfef2e6c5236df42ac7b28080d10e3aac81f1688",
+          "kind": "scope_review"
+        },
+        "wilson_force_rows_dec23": {
+          "path": "n1/research/november_majorana_transfer_20261201/wilson_force_rows_dec23.md",
+          "blob_sha": "32a444d483e975f50430249a1ecbd2968e78ae34",
+          "kind": "proof_note"
+        },
+        "wilson_force_target_dec23": {
+          "path": "n1/research/november_majorana_transfer_20261201/wilson_force_target_dec23.md",
+          "blob_sha": "8c356af3e869e0d860595eadab3307737401617d",
+          "kind": "proof_note"
+        },
+        "check_wilson_force_dec23": {
+          "path": "n1/research/november_majorana_transfer_20261201/check_wilson_force_dec23.py",
+          "blob_sha": "578af5190e654148adfaae76dbcec728700a2fe5",
+          "kind": "verification_script"
+        }
+      }
+    },
+    "overlap_valence": {
+      "pull_request": 760,
+      "commit": "9cee45df05b9e8fc589c94390ab84ba24b89bd02",
+      "sources": {
+        "overlap_valence_cells_dec23": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_valence_cells_dec23.md",
+          "blob_sha": "275ddedd6bb097098079949852defd7aa3e3a09d",
+          "kind": "proof_note"
+        },
+        "overlap_valence_gauge_dec23": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_valence_gauge_dec23.md",
+          "blob_sha": "84ae5fd155af1bc545e6de58028f10885e704b38",
+          "kind": "proof_note"
+        },
+        "overlap_valence_lines_dec23": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_valence_lines_dec23.md",
+          "blob_sha": "d3fbe3b9c33ee08fb7eb6878b13f98deca5f0a39",
+          "kind": "proof_note"
+        },
+        "overlap_valence_physical_dec23": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_valence_physical_dec23.md",
+          "blob_sha": "ae189d795aa12bcf30f67fb174bf27d745bf8b89",
+          "kind": "proof_note"
+        },
+        "overlap_valence_reviews_dec23": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_valence_reviews_dec23.md",
+          "blob_sha": "63f7881160c20e65718d81194dac0b1f01da0581",
+          "kind": "scope_review"
+        },
+        "overlap_valence_slab_dec23": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_valence_slab_dec23.md",
+          "blob_sha": "b5688b974dd4c4c0856330f0fb1dc71e130ccddd",
+          "kind": "proof_note"
+        },
+        "overlap_valence_target_dec23": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_valence_target_dec23.md",
+          "blob_sha": "380970f7dd5ec75e3183f0686447c23b9ea1a28f",
+          "kind": "proof_note"
+        },
+        "check_overlap_valence_dec23": {
+          "path": "n1/research/overlap_adjoint_20261205/check_overlap_valence_dec23.py",
+          "blob_sha": "1e159bd9faac855dcb9cb9c4afe84267bf4dcce3",
+          "kind": "verification_script"
+        }
+      }
+    }
+  },
+  "decisions": [
+    {
+      "route": "wilson_majorana",
+      "atom": "D02.1",
+      "packet": "wilson_joint_current",
+      "sections": [
+        "target",
+        "hierarchy",
+        "count",
+        "reviews"
+      ],
+      "scope_section": "2",
+      "reviewer": "/root/map18_wilson_scope",
+      "finding": "The no-front coefficient gives fixed-degree physical distributions of unmodified rows with both chiralities, mixed determinant, equation correction and separated cancellation. The terminal Fourier bound includes fixed finite path cylinders.",
+      "hypotheses": [
+        "Original signed thermal Wilson gauge and Majorana integral. Use the specified long cylinders, logarithmic coupling and |m| at most 1/2592. On cubes the ratio hypothesis is required.",
+        "Keep the time-last transports, physical row powers, joint test norm and undivided minors. The six-plane tensor and even patch insertions require no extra breaking insertion."
+      ],
+      "excluded": "No interacting trajectory, unrestricted physical hierarchy or separated interaction witness.",
+      "next": "Prove uniform estimates for the required gauge sources and unmodified coefficients on the tuned trajectory."
+    },
+    {
+      "route": "adjoint_overlap",
+      "atom": "D02.1",
+      "packet": "overlap_valence",
+      "sections": [
+        "target",
+        "slab",
+        "lines",
+        "cells",
+        "physical",
+        "gauge",
+        "reviews"
+      ],
+      "scope_section": "3",
+      "reviewer": "/root/map18_overlap_scope",
+      "finding": "At fine widths the shrinking marked family has uniform bounds, common limits and the prescribed mixed and equation contacts. Separated odd groups are suppressed at fixed physical width. Bounded finite path cylinders have the stated Haar limits.",
+      "hypotheses": [
+        "Original thermal massless overlap Majorana law with the actual gauge weight. A positive valence mass marks inserted rows only. Retain the full undivided polynomial on singular fields.",
+        "Use the physical note §§1–5 with its bare-row count restriction, shrinking interval through the reciprocal logarithmic scale, and its two width ranges. Use gauge §§1–2 with a common subdivision of the paths."
+      ],
+      "excluded": "No arbitrary varying gauge functionals, four bare saturating rows, intermediate-width or general long-cell even estimates.",
+      "next": "Control the four unmodified saturating rows and the even groups at fixed physical width."
+    },
+    {
+      "route": "wilson_majorana",
+      "atom": "E07.1",
+      "packet": "wilson_joint_current",
+      "sections": [
+        "target",
+        "pole",
+        "hierarchy",
+        "count",
+        "ward",
+        "reviews"
+      ],
+      "scope_section": "2",
+      "reviewer": "/root/map18_wilson_scope",
+      "finding": "The complete Wilson breaking obeys the uniform remainder and one-surplus estimates. Its unmodified same-plane inverse-spacing coefficient exceeds 971/3888. The triple contact is retained in the full first Ward variation and leaves separated readings unchanged.",
+      "hypotheses": [
+        "Original signed thermal Wilson gauge and Majorana integral. Use the specified long cylinders, logarithmic coupling and |m| at most 1/2592. On cubes the ratio hypothesis is required.",
+        "Use the time-last paths and the complete breaking with its differentiated cubic term, hopping, equation correction, multiplier and terminal variations. This action has no extra collar or reconstruction term."
+      ],
+      "excluded": "No critical matching, unrestricted composite defect, current mixing or charge algebra.",
+      "next": "Establish the full source-weighted defect and operator matching on one critical trajectory."
+    },
+    {
+      "route": "wilson_majorana",
+      "atom": "E10.1",
+      "packet": "wilson_force",
+      "sections": [
+        "target",
+        "marks",
+        "lines",
+        "contacts",
+        "rows",
+        "hessian",
+        "reviews"
+      ],
+      "scope_section": "2",
+      "reviewer": "/root/map18_wilson_scope",
+      "finding": "The separate gauge and Majorana terms give all fixed force moments with the edge and Lie-direction pairing. The repeated-edge Hessian has the same leading contact. The product minus ordered Hessian has the proved two-inverse-length remainder with logarithmic losses.",
+      "hypotheses": [
+        "Original signed thermal Wilson gauge and Majorana integral. Use the specified long cylinders, logarithmic coupling and |m| at most 1/2592. On cubes the ratio hypothesis is required.",
+        "Use interleaved paths on both odd tags and time-last paths on the six clovers. Retain inner prefix, row and equation-subtraction variations."
+      ],
+      "excluded": "No assertion on a changed transport, unrestricted composite contact or renormalized equation.",
+      "next": "Match the two equations and all composite contacts in a common renormalized source functional."
+    }
+  ]
+}

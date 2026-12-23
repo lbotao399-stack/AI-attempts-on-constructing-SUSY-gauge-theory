@@ -15,6 +15,7 @@ from pathlib import Path
 import unittest
 
 HERE = Path(__file__).resolve().parent
+FINAL_1_7_0 = HERE / 'history/map_1_7_0'
 FINAL_1_6_0 = HERE / 'history/map_1_6_0'
 SPEC = importlib.util.spec_from_file_location('graded_manager', HERE / 'manage.py')
 manager = importlib.util.module_from_spec(SPEC)
@@ -28,7 +29,7 @@ def read(path):
 
 
 def current():
-    return read(HERE / 'ledger.json')
+    return read(FINAL_1_7_0 / 'ledger.json')
 
 
 def frozen():
@@ -157,7 +158,7 @@ class GradedScoring(unittest.TestCase):
         for path in sorted((HERE / 'history').glob('map_1_*_0/ledger.json')):
             with self.subTest(path=path.parent.name):
                 data = read(path)
-                self.assertFalse(manager.is_graded(data))
+                self.assertEqual(manager.is_graded(data), path.parent == FINAL_1_7_0)
                 self.assertEqual(manager.validate(data), [])
         for name in ('map_1_5_0', 'map_1_6_0'):
             data = read(HERE / 'history' / name / 'ledger.json')
@@ -285,7 +286,7 @@ class GradedScoring(unittest.TestCase):
     def test_11_generated_products_are_current_and_use_graded_wording(self):
         data = current()
         for name, content in manager.products(data).items():
-            self.assertEqual((HERE / name).read_text(), content, name)
+            self.assertEqual((FINAL_1_7_0 / name).read_text(), content, name)
         texts = [value for key, value in data['scoring'].items() if isinstance(value, str)]
         texts += [manager.products(data)['README.md'], manager.products(data)['catalog.md'].split('## A')[0],
                   manager.assess(data)['scope']]
@@ -1138,8 +1139,11 @@ class GradedScoring(unittest.TestCase):
         spec = importlib.util.spec_from_file_location('graded_coordination', root / 'coordination/manage.py')
         coordination = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(coordination)
-        project, assessment, tasks, raw = coordination.read_inputs(root)
-        self.assertEqual(raw, (HERE / 'assessment.json').read_bytes())
+        project = read(FINAL_1_7_0 / 'project.json')
+        tasks = read(root / 'coordination/tasks.json')
+        raw = (FINAL_1_7_0 / 'assessment.json').read_bytes()
+        self.assertEqual(manager.git_blob(raw), 'a06c2be09df004f1d1d0dbab72773c59c39ba393')
+        assessment = json.loads(raw, parse_float=Fraction)
         coordination.validate(project, assessment, tasks, raw)
         bad = copy.deepcopy(assessment)
         bad['scoring_revision']['graded_increment_rational']['wilson_majorana'] = {'numerator': 1, 'denominator': 1}
@@ -1169,6 +1173,15 @@ class GradedScoring(unittest.TestCase):
             bad['milestone_source']['commit'] = 'f' * 40
             with self.assertRaises(coordination.Invalid):
                 coordination.validate(bad, assessment, tasks, raw)
+
+
+def load_tests(loader, tests, pattern):
+    # Keep the historical suite and include the live graded refinement in CI.
+    spec = importlib.util.spec_from_file_location("physical_tests", HERE / "test_physical_suppliers.py")
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    tests.addTests(loader.loadTestsFromTestCase(module.PhysicalSuppliers))
+    return tests
 
 
 if __name__ == '__main__':

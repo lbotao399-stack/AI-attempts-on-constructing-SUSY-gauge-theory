@@ -368,3 +368,35 @@ in the ledger as `scoring.legacy_map_1_6_0` and
 `scoring_revision.completion_audit`; the validator runs every map 1.6.0
 check on that legacy view, so status changes and proof anchors keep
 their audit.
+
+## 14. Map 1.8.0 and the graded physical results
+
+[The acceptance and residual clauses](physical_suppliers_1_8.md)
+split D02, E07 and E10. The same graded rule applies at each leaf.
+A parent is complete only at its original endpoint. The two children
+have absolute weights in fifths. The inherited route statuses and
+source availability must reproduce every old total before the accepted
+new proof decisions are applied. A default partial to complete change
+earns half the leaf's weight in additional graded credit. Its change in
+completed weight is the full leaf weight. These are two views of the
+same proof.
+
+[The independent reviews](physical_suppliers_scope_1_8.md) and
+[the pinned input](physical_suppliers_1_8.json) specify the scientific
+changes. The main ledger and generated assessment are the canonical
+records. The ledger's prior graded revision and complete proof audit
+are preserved in `scoring_revision.prior_graded_revision`. Historical
+transitions identifying an unsplit parent still refer to that original
+record. The later proof decisions are in `scoring_revision.proof_decisions`.
+For a further update, publish and review the specific new proof first,
+then add a separate decision for its route and atom and extend the
+pinned replay and coordination checks. Preserve the prior acceptance,
+uncredited remainder and evidence. A change of criterion needs a new
+version under §6.
+
+The physical replay uses the frozen 1.7 ledger and assessment, preserves
+the original 1.7 and earlier validation passes and requires an independent
+implementation review before the new assessment can be published as
+reviewed. Run `python3 -I -B n1/milestones/test_graded_scoring.py`
+for the historical and live replay. Only refresh coordination after
+a real commit contains the canonical assessment bytes.

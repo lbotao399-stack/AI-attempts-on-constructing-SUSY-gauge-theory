@@ -487,3 +487,42 @@ Main-only: 20 → 34.8, 21 → 32.8, 0 → 6.6, 22.8 → 24.8. Coverage
 `ed1fb424621bca3c11c58f22f951221839c33472`; its scoring block and accepted
 revision stay in the ledger as `scoring.legacy_map_1_6_0` and
 `scoring_revision.completion_audit`, and all map 1.6.0 checks still run.
+
+## Version 1.8.0 — 23 December 2026 UTC
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, implementation.
+Base computation on main **923c9b4b8ed792d530da2f3397b43e5538e65b05**
+([criterion and independent scope decisions in PR 761](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/761)).
+The previous [ledger](history/map_1_7_0/ledger.json) and
+[assessment](history/map_1_7_0/assessment.json) have Git blobs
+**f0cdf8ab520c34c9612c20eecc07db6262ac2d47** and
+**a06c2be09df004f1d1d0dbab72773c59c39ba393**. They and the generated
+documents are byte copies. The complete prior milestone tree is
+**4709a92e8acdfbc7f33062d0b521fc761f685b2a** at
+[main before the criterion record](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/9cee45df05b9e8fc589c94390ab84ba24b89bd02/n1/milestones).
+The old tests replay the 1.7.0 products using the shared earlier history.
+
+The elementary joint source limit, one actual breaking variation and
+the moments of separate forces with the ordered Hessian require distinct
+estimates. [Each original acceptance clause](physical_suppliers_1_8.md)
+keeps its full physical endpoint. There are 89 atomic gates, 75 original
+milestones, six unchanged budgets and four independent routes.
+
+| Parent | Intermediate result | Remaining obligation | Combined weight |
+|---|---|---|---|
+| D02 | D02.1, 2/5 | D02.2, 8/5 | 2 |
+| E07 | E07.1, 1/5 | E07.2, 9/5 | 2 |
+| E10 | E10.1, 1/5 | E10.2, 4/5 | 1 |
+
+The allocation alone changes neither route credit nor main-only credit.
+[Scope reviewers](physical_suppliers_scope_1_8.md) separately accepted
+Wilson D02.1 and E07.1 on the original long cylinders, Wilson E10.1 on
+its own transports, and adjoint-overlap D02.1 with shrinking valence
+markers in the massless vacuum. Each change takes the default partial
+grade to complete. The proof increments are 2/5 for Wilson and 1/5
+for overlap. Both archived native routes keep their prior totals.
+All remaining components keep their previous grades. No new claim is
+made for the critical trajectory, interacting continuum, renormalized
+operator equations or vacuum. The generated assessment records the
+implementation review state and the independent code review pin upon
+acceptance.
