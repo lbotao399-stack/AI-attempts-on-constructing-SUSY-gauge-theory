@@ -10,7 +10,7 @@ Each atomic gate earns its weight times its grade on each route. Default grades:
 
 **92 atomic gates within 75 stable milestone identifiers.**
 
-**Assessment state:** proposed. Scoring revision: Within D03, E12 and E13 separate physical local products, the first transformation with composite spectators and multiple-current extensions. The inherited credit is unchanged. The remaining leaves keep all original endpoints.
+**Assessment state:** reviewed. Scoring revision: Within D03, E12 and E13 separate physical local products, the first transformation with composite spectators and multiple-current extensions. The inherited credit is unchanged. The remaining leaves keep all original endpoints.
 
 [Frozen map 1.8.0](history/map_1_8_0/assessment.json) · [Local product criteria](local_products_1_9.md) · [Independent decisions](local_products_scope_1_9.md)
 

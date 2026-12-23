@@ -1270,7 +1270,13 @@ PRODUCT_PINS = {
     'project.json': '74f917fbf9552791e5eb693fd80c05f0b63326ae',
 }
 PRODUCT_PLAN = '7b9b94e5e071c1d98488bdcff50b33c2c11051e6'
-PRODUCT_CODE_REVIEW = None
+PRODUCT_CODE_REVIEW = {
+    'reviewer': '/root/map19_implementation',
+    'candidate': 'e90dd7f720ac2d82f95b6296f9d4bc735dbc9aca',
+    'commit': '341dc3991d33a20716879682d754a15a5aa4109e',
+    'path': 'n1/milestones/local_products_implementation_review_1_9.md',
+    'blob_sha': 'fbac4ccf40e7cc8cc2d76e3e0312296dd75c30bd',
+}
 
 
 def product_baseline(name):

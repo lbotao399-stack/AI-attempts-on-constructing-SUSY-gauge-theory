@@ -2,7 +2,7 @@
 
 **75 concrete milestones · 100 points · version 1.9.0 · assessed 2026-12-23.**
 
-**Map 1.9.0: graded credit; assessment state: proposed.**
+**Map 1.9.0: graded credit; assessment state: reviewed.**
 
 Within D03, E12 and E13 separate physical local products, the first transformation with composite spectators and multiple-current extensions. The inherited credit is unchanged. The remaining leaves keep all original endpoints.
 

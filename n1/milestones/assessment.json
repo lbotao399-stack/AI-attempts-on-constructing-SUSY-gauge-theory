@@ -244,7 +244,7 @@
     }
   },
   "explicit_grade_count": 0,
-  "assessment_state": "proposed",
+  "assessment_state": "reviewed",
   "scoring_revision": {
     "from_map_version": "1.8.0",
     "to_map_version": "1.9.0",
@@ -253,8 +253,8 @@
     "timezone": "UTC",
     "human_operator": "Li Botao",
     "implementation_author": "OpenAI Codex GPT-6 /root",
-    "review_status": "pending",
-    "distinct_code_review": "pending",
+    "review_status": "accepted",
+    "distinct_code_review": "accepted",
     "parent_commit": "4923f53fe34ed461f2a901c3c9ad8e4038bf50d3",
     "previous_assessed_main": "13fcf7ce8a27c521064886982a4348990b64616f",
     "previous_ledger_blob": "edf4fd270222e0da120ab733e1a38cecb2776d84",
@@ -1094,7 +1094,14 @@
     ],
     "criteria": "4923f53fe34ed461f2a901c3c9ad8e4038bf50d3:n1/milestones/local_products_1_9.md",
     "scope_review": "4923f53fe34ed461f2a901c3c9ad8e4038bf50d3:n1/milestones/local_products_scope_1_9.md",
-    "criterion_reviewer": "/root/map19_criterion"
+    "criterion_reviewer": "/root/map19_criterion",
+    "implementation_review": {
+      "reviewer": "/root/map19_implementation",
+      "candidate": "e90dd7f720ac2d82f95b6296f9d4bc735dbc9aca",
+      "commit": "341dc3991d33a20716879682d754a15a5aa4109e",
+      "path": "n1/milestones/local_products_implementation_review_1_9.md",
+      "blob_sha": "fbac4ccf40e7cc8cc2d76e3e0312296dd75c30bd"
+    }
   },
   "refined_milestones": {
     "B08": {
