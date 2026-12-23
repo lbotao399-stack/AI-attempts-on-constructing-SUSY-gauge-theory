@@ -98,17 +98,22 @@ One has
 $$
   \sum_{\substack{|I|=k\\\text{pair subsets}}}
                        |\det(V\overline Q_I)|
-                  \le \frac{(2k)!}{k!} B_v^{2k}.                    \tag{3}
+      \le \frac{k^k}{k!} B_v^{2k}\le e^k B_v^{2k},\qquad k>0 .     \tag{3}
 $$
-To prove this write the sum as $1/k!$ times the sum over
-ordered distinct pairs. Expand every determinant by
-permutations and take absolute values before dropping
-the distinctness. For each fixed permutation the sums
-now factor. Each factor is the sum over a pair label of
-the absolute product of an entry in the first column of
-that pair from one row and the second from another row.
-By unitarity and Cauchy–Schwarz it costs at most $B_v^2$.
-No dimension enters (3).
+In fact replace $V\overline Q$ by any matrix of $2k$
+rows with norms at most $B_v$, grouped into column pairs.
+Let $b_j$ be half the sum of the squared norms of the
+two columns in pair $j$. By Hadamard on the **columns**
+and the arithmetic-geometric mean inequality, each
+determinant is bounded by $\prod_{j\in I,\ {\rm pairs}}b_j$.
+Summing gives at most
+$(\sum_{j\ {\rm pairs}}b_j)^k/k!$ by nonnegativity.
+The sum in parentheses is half the squared Frobenius
+norm, hence at most $kB_v^2$. Use $k!\ge(k/e)^k$.
+For the original matrix unitarity preserves the row norms.
+The empty determinant is one. In particular the bound
+still works with arbitrary nonnegative weights absorbed
+into the columns if one uses the resulting row norms.
 
 Use total variation of the coefficient measures, multiplied
 by the product of the occurring nonnegative tag radii of
@@ -126,7 +131,8 @@ $$
 Indeed the sum of products of $2k$ ordinary radii is
 at most $R^{2k}/(2k)!$. Equations (1)–(3) give the
 pointwise majorant in (2) times
-$\exp(C_2 R^2 a B_v^2/d)-1$ for all nonempty lists.
+$\cosh(R B_v\sqrt{e C_2 a/d})-1$ for all nonempty lists.
+This is at most $C_R (a/d) B_v^2 \exp(C_R B_v\sqrt{a/d})$.
 The mixed exponential costs at most $\exp(C R B_v)$:
 its order $l$ determinant of inner products is bounded
 by $B_v^{2l}$ by the two exterior norms, and the two
