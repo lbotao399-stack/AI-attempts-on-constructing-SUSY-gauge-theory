@@ -16478,3 +16478,24 @@ inverse powers of spacing. No interacting state, admissible
 Ward mass or score change follows.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 23 December 2026 UTC — Local overlap frame and massless singular bands
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205. Li Botao, operator. OpenAI Codex GPT-6
+/root. Input **825c5fbbd6a0b18abe2360c1a7fb308fbb7aeab9**.
+[Internal AI reviews](n1/research/overlap_adjoint_20261205/overlap_slice_reviews_dec23.md)
+through **a9f0e794070a83ccc38cfe2f2fc3d5a2d1a9709b**.
+
+The [local frame estimate](n1/research/overlap_adjoint_20261205/overlap_slice_projection_dec23.md)
+includes the full singular kernel. The [whole source series](n1/research/overlap_adjoint_20261205/overlap_slice_series_dec23.md)
+has error at most $C_R\beta^{-1/120}$ down to a common
+$m=a\beta^{-1/40}$ on arbitrarily large tori. The
+[positive-time representatives](n1/research/overlap_adjoint_20261205/overlap_slice_limits_dec23.md)
+give a rank-one reflected limit. At zero itself the high
+part can be removed with a relative estimate on the
+declared volume range. Bound the low opposite-chirality
+and four-row saturated integrals in original vacuum units
+next. No grade change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
