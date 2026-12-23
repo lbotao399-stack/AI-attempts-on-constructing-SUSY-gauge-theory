@@ -33,7 +33,13 @@ and the ceiling. Then $\log d_r\le(80+24N)\log N<N^2$
 through $2N$ by induction. In particular
 $d_{2N}\le N^{25N}$ eventually. The factors in its last
 estimate cost at most $\exp[N^{26N}]$, including all
-coefficients and the overlap count. Its length condition
+coefficients and the overlap count. More explicitly, the
+enlargements are bounded by the sum of $2N+1$ radii each
+at most $N^{80+24N}$. Any fixed multiplicative constant
+times this sum is below $N^{25N}$ for sufficiently large
+$N$. The logarithm of the resulting coloring factor is
+bounded by $C N\log N$, and $C N d_0 + N^{25N} + C N\log N
+\le N^{26N}$ eventually. Its length condition
 is fulfilled at $L_1=L_*(N)$.
 
 If $q=\lambda_{\rm o}/\lambda\ge1/2$, take the two polynomials
