@@ -191,8 +191,8 @@ $\gamma_\nu^T C=-C\gamma_\nu$. Every distinct plane generator
 $\gamma_\mu\gamma_\nu$ has transpose times $C$ equal to minus
 $C$ times itself. Exponentiate and compose. The pair
 diagonals and their Euclidean volume forms are invariant.
-Equations (3)–(4) thus give continuous Euclidean group
-covariance in the limiting position distributions with
+Equations (3)–(4) thus give covariance under translations
+and proper rotations in the limiting position distributions with
 their original spinors and transported external labels.
 No angular tuning or direction-dependent factors enter (4).
 
