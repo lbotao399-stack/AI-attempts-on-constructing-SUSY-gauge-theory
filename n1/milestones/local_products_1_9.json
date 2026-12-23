@@ -1,0 +1,363 @@
+{
+  "main": "4923f53fe34ed461f2a901c3c9ad8e4038bf50d3",
+  "tree": "23468d630111d5e58d738efa9381f01a8430cfdf",
+  "date": "2026-12-23",
+  "inherited_version": "1.8.0",
+  "prior_key": "prior_scope_before_local_products",
+  "criterion_reviewer": "/root/map19_criterion",
+  "reason": "Within D03, E12 and E13 separate physical local products, the first transformation with composite spectators and multiple-current extensions. The inherited credit is unchanged. The remaining leaves keep all original endpoints.",
+  "criteria": {
+    "D03": {
+      "first_units": 2,
+      "title": "Local gluino composites as spacetime distributions",
+      "acceptance": [
+        "For each first leaf require one specified simultaneous vanishing-spacing, expanding-volume thermal sequence with logarithmic bare coupling and a stated mass domain reaching arbitrarily small bare masses. Use the original normalized gauge and single adjoint Majorana integral, with its sign and original denominator, both chiralities and the complete undivided coefficients where a matrix is singular. Use physical row and operator weights without an additional cutoff-dependent suppression. Include the specified physical grid and paths, bounded tests of any fixed finite list of terminal gauge edges, all six curvature planes, and arbitrary fixed numbers of equations and ordinary gluinos. Give estimates on smooth compactly supported **joint** spacetime tests with explicit derivative orders, uniform at fixed support, degree and the declared mass domain. Include the original equation self-contact prescription. A finite identity, a smooth-background estimate, a condition on the number of saturated sources, or the limit of an individually fitted vacuum subtraction cannot discharge a leaf. Identify any physical mass limitation. The three first leaves have the following **additional** requirements. Shared elementary inputs or a closure under D02.1 or E07.1 do not themselves discharge any of these requirements. For all three leaves the prior route-specific results are inputs only. They receive no second award. An estimate on one route requires its own proof or an explicit verified comparison on another.",
+        "Construct in one local prescription the distributional limits of arbitrary fixed lists of gauge-singlet products of the undifferentiated gluino at one position, through the full available Grassmann degree, with the elementary spectators of §2. Retain the physical dimensions of the bilinear and higher products. Specify all mixed contractions including the signs and retain the contributions of unmatched slots until bounded. Pure local polynomials with no curvature must already meet this test independently of any current product.",
+        "Verify compatibility of the extensions when two or more contractions use different slots at the same vertex, when collision sets overlap, and on tests separated between groups. Determine whether defining the individual bilinears alone controls their two-position product, using a physical bound in the original integral. Give a nonzero mixed contact. No Ward variation or supercurrent amplitude can replace this composite estimate."
+      ],
+      "remaining_title": "Generating local fields and all spacetime extensions on the target trajectory",
+      "remaining_scope": "D03.2 requires the complete generating local-field family, with its derivatives and gauge composites, physical normalization, coincident extensions, uniform seminorms and consistency with separated limits on the actual common trajectory. D03 gives no transformation or current-algebra credit.",
+      "remaining_clauses": [
+        "Give uniform bounds by explicitly specified smooth-test seminorms so the limiting coefficients define distributions in all spacetime arguments.",
+        "Construct the required coincident extensions in one fixed renormalization scheme for the generating physical local-field family; demonstrate compatibility with the separated limits.",
+        "This does not earn the separate supersymmetry-current contact identities in E; it provides the analytic distributional setting for them.",
+        "D03.2 requires the complete generating local-field family, with its derivatives and gauge composites, physical normalization, coincident extensions, uniform seminorms and consistency with separated limits on the actual common trajectory. D03 gives no transformation or current-algebra credit."
+      ]
+    },
+    "E12": {
+      "first_units": 2,
+      "title": "First transformation on physically weighted gluino products",
+      "acceptance": [
+        "For each first leaf require one specified simultaneous vanishing-spacing, expanding-volume thermal sequence with logarithmic bare coupling and a stated mass domain reaching arbitrarily small bare masses. Use the original normalized gauge and single adjoint Majorana integral, with its sign and original denominator, both chiralities and the complete undivided coefficients where a matrix is singular. Use physical row and operator weights without an additional cutoff-dependent suppression. Include the specified physical grid and paths, bounded tests of any fixed finite list of terminal gauge edges, all six curvature planes, and arbitrary fixed numbers of equations and ordinary gluinos. Give estimates on smooth compactly supported **joint** spacetime tests with explicit derivative orders, uniform at fixed support, degree and the declared mass domain. Include the original equation self-contact prescription. A finite identity, a smooth-background estimate, a condition on the number of saturated sources, or the limit of an individually fitted vacuum subtraction cannot discharge a leaf. Identify any physical mass limitation. The three first leaves have the following **additional** requirements. Shared elementary inputs or a closure under D02.1 or E07.1 do not themselves discharge any of these requirements. For all three leaves the prior route-specific results are inputs only. They receive no second award. An estimate on one route requires its own proof or an explicit verified comparison on another.",
+        "Determine the actual gluino part of the odd variation on each labeled ordinary gluino and each undifferentiated local gluino singlet of §3, including the curvature it produces. Give the limiting contact formula in the original measure with all the exterior signs and coefficients, independently of the choice of spectators. Exhibit a nonzero bilinear transformation with an equation and a curvature. An algebraic chain rule without the spacetime estimates is insufficient.",
+        "Prove the corresponding first **full** Ward balance with arbitrary fixed products of these singlets and the spectators of §2. Include the complete breaking, a uniform vanishing estimate for its prescribed remainder, a single appended physical current, all link, field, equation, terminal and local-subtraction variations and the finite added contacts in that identity. Show locality relative to the specified exterior transports. An elementary breaking estimate with no such composite spectators cannot settle this clause. The elementary-word defect and Ward clauses already assessed under E07.1 earn no credit here. No second current is required."
+      ],
+      "remaining_title": "The full normalized transformation and its operator mixing",
+      "remaining_scope": "E12.2 requires the full renormalized supercurrent transformation on every physical generator and all allowed products, the complete gauge and fermionic action with mixing and exact coefficients, the physical normalization and its preservation under improvement and changes of contact scheme. A bound for a combination of variations leaves the individual transformation problem open.",
+      "remaining_clauses": [
+        "Determine the local contact distribution when a renormalized supercurrent collides with each generator of the physical observable algebra and its allowed composite products.",
+        "Show that the resulting operation is the intended full supersymmetry transformation, with exact coefficients, fermionic signs, and operator mixing.",
+        "Retain improvement/contact-scheme freedom explicitly and prove that it preserves the already fixed physical transformation normalization.",
+        "E12.2 requires the full renormalized supercurrent transformation on every physical generator and all allowed products, the complete gauge and fermionic action with mixing and exact coefficients, the physical normalization and its preservation under improvement and changes of contact scheme. A bound for a combination of variations leaves the individual transformation problem open."
+      ]
+    },
+    "E13": {
+      "first_units": 2,
+      "title": "Multiple currents and consistent diagonal extensions",
+      "acceptance": [
+        "For each first leaf require one specified simultaneous vanishing-spacing, expanding-volume thermal sequence with logarithmic bare coupling and a stated mass domain reaching arbitrarily small bare masses. Use the original normalized gauge and single adjoint Majorana integral, with its sign and original denominator, both chiralities and the complete undivided coefficients where a matrix is singular. Use physical row and operator weights without an additional cutoff-dependent suppression. Include the specified physical grid and paths, bounded tests of any fixed finite list of terminal gauge edges, all six curvature planes, and arbitrary fixed numbers of equations and ordinary gluinos. Give estimates on smooth compactly supported **joint** spacetime tests with explicit derivative orders, uniform at fixed support, degree and the declared mass domain. Include the original equation self-contact prescription. A finite identity, a smooth-background estimate, a condition on the number of saturated sources, or the limit of an individually fitted vacuum subtraction cannot discharge a leaf. Identify any physical mass limitation. The three first leaves have the following **additional** requirements. Shared elementary inputs or a closure under D02.1 or E07.1 do not themselves discharge any of these requirements. For all three leaves the prior route-specific results are inputs only. They receive no second award. An estimate on one route requires its own proof or an explicit verified comparison on another.",
+        "In the original normalization determine a nonzero singular contribution or lower bound for a tested unmodified pair of physical currents, including the charge transpose, spin projection and physical power of the spacing. A bound on a positive majorant alone does not meet this requirement.",
+        "Extend arbitrary fixed products of those currents, starting with two, with all the elementary spectators of §2 in the same measure. Use one local prescription independent of the choice of spectators. Keep current pairs with no equation partner, all unsaturated minors and the signed mixed contacts. Give their distributional limits and a nonzero mixed two-current test. Prove compatibility under nested and intersecting subtractions and agreement away from the added collision sets. One current with polynomial spectators or the saturated equation determinant alone does not suffice."
+      ],
+      "remaining_title": "Stress tensor, surface terms and complete renormalized current products",
+      "remaining_scope": "E13.2 requires the entire renormalized multi-current hierarchy on the target physical trajectory, including all overlapping limits and identification of the current-current contact with the stress tensor, gauge, derivative, improvement and possible surface terms. The complete original current-current contact and every extension must agree in the same prescription on their common physical domain, including after any change of method. The local distributional result alone gives no Hilbert-space charge algebra.",
+      "remaining_clauses": [
+        "Renormalize products with two and then arbitrary finitely many supercurrent insertions on coincident and nested collision diagonals.",
+        "Determine the local current-current contact that supplies the stress tensor and all gauge, derivative, improvement, or possible surface terms.",
+        "Prove compatibility of different collision orders and overlapping subtractions. This is local distributional data; charge-operator anticommutators on a common Hilbert domain are counted separately in gate F.",
+        "E13.2 requires the entire renormalized multi-current hierarchy on the target physical trajectory, including all overlapping limits and identification of the current-current contact with the stress tensor, gauge, derivative, improvement and possible surface terms. The complete original current-current contact and every extension must agree in the same prescription on their common physical domain, including after any change of method. The local distributional result alone gives no Hilbert-space charge algebra."
+      ]
+    }
+  },
+  "packets": {
+    "adjudication": {
+      "pull_request": 769,
+      "commit": "4923f53fe34ed461f2a901c3c9ad8e4038bf50d3",
+      "sources": {
+        "local_products_1_9": {
+          "path": "n1/milestones/local_products_1_9.md",
+          "blob_sha": "1861742624dfbfad47a70d03efc0d8ba74034dc4",
+          "kind": "status_note"
+        },
+        "local_products_scope_1_9": {
+          "path": "n1/milestones/local_products_scope_1_9.md",
+          "blob_sha": "569fb965d2a947bc2af9b5b302140e9ccfe3797e",
+          "kind": "scope_review"
+        }
+      }
+    },
+    "wilson": {
+      "pull_request": 767,
+      "commit": "346eedd0689bf41c5c7cc1c4cfdad8554307ae9b",
+      "sources": {
+        "check_wilson_current_products_dec23": {
+          "path": "n1/research/november_majorana_transfer_20261201/check_wilson_current_products_dec23.py",
+          "blob_sha": "e1e6c476286e69a617baacc4f4e226bd2cd6f3ff",
+          "kind": "verification_script"
+        },
+        "check_wilson_local_products_dec23": {
+          "path": "n1/research/november_majorana_transfer_20261201/check_wilson_local_products_dec23.py",
+          "blob_sha": "91be494b501c56f7550f5facbf525ed914bcfa3a",
+          "kind": "verification_script"
+        },
+        "wilson_current_products_extension_dec23": {
+          "path": "n1/research/november_majorana_transfer_20261201/wilson_current_products_extension_dec23.md",
+          "blob_sha": "b726ee1de4f0c2bc33c0e139f4558fa577178dbe",
+          "kind": "proof_note"
+        },
+        "wilson_current_products_mixed_dec23": {
+          "path": "n1/research/november_majorana_transfer_20261201/wilson_current_products_mixed_dec23.md",
+          "blob_sha": "71f13d3f23b0acd5fad0e08281056c3cf3ddee3f",
+          "kind": "proof_note"
+        },
+        "wilson_current_products_pole_dec23": {
+          "path": "n1/research/november_majorana_transfer_20261201/wilson_current_products_pole_dec23.md",
+          "blob_sha": "b398d14753bf4d01a5a5d6a70296950b23b8b51e",
+          "kind": "proof_note"
+        },
+        "wilson_current_products_polynomial_dec23": {
+          "path": "n1/research/november_majorana_transfer_20261201/wilson_current_products_polynomial_dec23.md",
+          "blob_sha": "dd3207c1df3c46414d33cbb97531842133ff708b",
+          "kind": "proof_note"
+        },
+        "wilson_current_products_target_dec23": {
+          "path": "n1/research/november_majorana_transfer_20261201/wilson_current_products_target_dec23.md",
+          "blob_sha": "fff804a7bdfc2c18b804ea8bfade4ddb8fba6ecf",
+          "kind": "status_note"
+        },
+        "wilson_local_breaking_dec23": {
+          "path": "n1/research/november_majorana_transfer_20261201/wilson_local_breaking_dec23.md",
+          "blob_sha": "0a973ad2c2f5f9cb8b3b1af0c507c2df6dcf3bb0",
+          "kind": "proof_note"
+        },
+        "wilson_local_pole_dec23": {
+          "path": "n1/research/november_majorana_transfer_20261201/wilson_local_pole_dec23.md",
+          "blob_sha": "c991aff3b1bba856e7044548376f8f36296396b7",
+          "kind": "proof_note"
+        },
+        "wilson_local_products_dec23": {
+          "path": "n1/research/november_majorana_transfer_20261201/wilson_local_products_dec23.md",
+          "blob_sha": "0137764e9522797a9e63f1f2748f64180c3934a3",
+          "kind": "proof_note"
+        },
+        "wilson_local_reviews_dec23": {
+          "path": "n1/research/november_majorana_transfer_20261201/wilson_local_reviews_dec23.md",
+          "blob_sha": "64060a5b6601e0572bf7f15862324825883f05fe",
+          "kind": "scope_review"
+        },
+        "wilson_local_variation_dec23": {
+          "path": "n1/research/november_majorana_transfer_20261201/wilson_local_variation_dec23.md",
+          "blob_sha": "b0c5b73b0f66fee71f80be0963a82a8a07995a88",
+          "kind": "proof_note"
+        },
+        "wilson_local_ward_dec23": {
+          "path": "n1/research/november_majorana_transfer_20261201/wilson_local_ward_dec23.md",
+          "blob_sha": "e7294290eba0f3519949edd85d2401ee600ee508",
+          "kind": "proof_note"
+        }
+      }
+    },
+    "overlap": {
+      "pull_request": 768,
+      "commit": "fa56b8099c8fc6852dd4b13836d3e12f67d5d08c",
+      "sources": {
+        "check_overlap_current_products_dec23": {
+          "path": "n1/research/overlap_adjoint_20261205/check_overlap_current_products_dec23.py",
+          "blob_sha": "0c8c66f3b69a5f52056e9f29e2739ac0ef82bfb2",
+          "kind": "verification_script"
+        },
+        "check_overlap_local_products_dec23": {
+          "path": "n1/research/overlap_adjoint_20261205/check_overlap_local_products_dec23.py",
+          "blob_sha": "ce3af466b76a0c499d1597e8c5a8bc788403784f",
+          "kind": "verification_script"
+        },
+        "overlap_current_products_extension_dec23": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_current_products_extension_dec23.md",
+          "blob_sha": "a8919210803b15a82d52b4840106d0247b8cda8e",
+          "kind": "proof_note"
+        },
+        "overlap_current_products_low_dec23": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_current_products_low_dec23.md",
+          "blob_sha": "d4702df76a75783c152df0a8772668a81472d0b6",
+          "kind": "proof_note"
+        },
+        "overlap_current_products_residue_dec23": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_current_products_residue_dec23.md",
+          "blob_sha": "7e8934568140f25551dc572d0e46b298d2ece6e0",
+          "kind": "proof_note"
+        },
+        "overlap_current_products_target_dec23": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_current_products_target_dec23.md",
+          "blob_sha": "933d31e91c1441186d91127111c9b6385a9d6179",
+          "kind": "status_note"
+        },
+        "overlap_local_breaking_dec23": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_local_breaking_dec23.md",
+          "blob_sha": "b74d26ae56a76480a76241d79d02f5531d94202a",
+          "kind": "proof_note"
+        },
+        "overlap_local_products_dec23": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_local_products_dec23.md",
+          "blob_sha": "a851157a7855ca808fa9071b454ed4f9c1048783",
+          "kind": "proof_note"
+        },
+        "overlap_local_reviews_dec23": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_local_reviews_dec23.md",
+          "blob_sha": "65388fd4120168c9a35732c6adab18157966c66b",
+          "kind": "scope_review"
+        },
+        "overlap_local_variation_dec23": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_local_variation_dec23.md",
+          "blob_sha": "33c3dfcb01c0b79af6442339509e3b9dcb50d083",
+          "kind": "proof_note"
+        },
+        "overlap_local_ward_dec23": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_local_ward_dec23.md",
+          "blob_sha": "1fe3855026fbbecc7b3b66b6ecf304dff10e37cf",
+          "kind": "proof_note"
+        }
+      }
+    }
+  },
+  "decisions": [
+    {
+      "route": "wilson_majorana",
+      "atom": "D03.1",
+      "packet": "wilson",
+      "references": [
+        "wilson_current_products_target_dec23",
+        "wilson_local_reviews_dec23",
+        "wilson_current_products_polynomial_dec23",
+        "wilson_local_products_dec23",
+        "wilson_local_pole_dec23"
+      ],
+      "reference_sections": {},
+      "scope_section": "2 and 4",
+      "reviewer": "/root/map19_wilson_scope",
+      "finding": "The joint distribution estimate includes every invariant undifferentiated gluino word through degree twelve, the unhit slots, mixed signs and compatible overlapping subtractions. After individual Wick ordering the rescaled pseudoscalar pair has lower coefficient 3/32 at bare zero.",
+      "hypotheses": [
+        "Signed thermal Wilson cubes with original negative exponent, Z1, time-last paths and the shrinking interval ending at bare zero. Retain undivided coefficients on the exceptional fields.",
+        "The signed polynomial replacement is applied after exact equation contacts. The path count and observed Fourier norm are uniform at fixed orders.",
+        "Pure singlet products suffice. Use their own physical weights, exact equation subtraction, all six explicit clovers and arbitrary fixed terminal lists. The shared-vertex prescriptions use finite inclusion and exclusion."
+      ],
+      "excluded": "No identification of the full generating fields, derivative and multi-curvature composites, or critical trajectory.",
+      "next": "Establish coincident extensions for the missing gauge and derivative composites on the same calibrated trajectory."
+    },
+    {
+      "route": "wilson_majorana",
+      "atom": "E12.1",
+      "packet": "wilson",
+      "references": [
+        "wilson_current_products_target_dec23",
+        "wilson_local_reviews_dec23",
+        "wilson_current_products_polynomial_dec23",
+        "wilson_local_products_dec23",
+        "wilson_local_variation_dec23",
+        "wilson_local_breaking_dec23",
+        "wilson_local_ward_dec23",
+        "wilson_current_products_extension_dec23"
+      ],
+      "reference_sections": {},
+      "scope_section": "2 and 4",
+      "reviewer": "/root/map19_wilson_scope",
+      "finding": "The marked gluino shift has the nonzero bilinear response -K1(p,p) with the indicated spin matrix. The full first Ward balance with composite spectators retains the breaking, current and both finite contact corrections.",
+      "hypotheses": [
+        "Signed thermal Wilson cubes with original negative exponent, Z1, time-last paths and the shrinking interval ending at bare zero. Retain undivided coefficients on the exceptional fields.",
+        "The signed polynomial replacement is applied after exact equation contacts. The path count and observed Fourier norm are uniform at fixed orders.",
+        "Include every kernel, link, equation and subtraction variation. The three-hit term costs g and all other remainders gain a power of the spacing at fixed degree. The elementary E07.1 result is an input only."
+      ],
+      "excluded": "No separately normalized transformation of the unrestricted algebra, physical mixing or improvement invariance.",
+      "next": "Separate the renormalized gauge and composite transformations and fix their common physical normalization and allowed improvements."
+    },
+    {
+      "route": "wilson_majorana",
+      "atom": "E13.1",
+      "packet": "wilson",
+      "references": [
+        "wilson_current_products_target_dec23",
+        "wilson_local_reviews_dec23",
+        "wilson_current_products_polynomial_dec23",
+        "wilson_current_products_pole_dec23",
+        "wilson_current_products_extension_dec23",
+        "wilson_current_products_mixed_dec23"
+      ],
+      "reference_sections": {},
+      "scope_section": "2 and 4",
+      "reviewer": "/root/map19_wilson_scope",
+      "finding": "The original raw product at zero bare mass has a positive inverse-cube lower bound on the gamma-traceless subspace. All fixed current degrees have compatible local extensions with unsaturated minors and a nonzero mixed two-current test.",
+      "hypotheses": [
+        "Signed thermal Wilson cubes with original negative exponent, Z1, time-last paths and the shrinking interval ending at bare zero. Retain undivided coefficients on the exceptional fields.",
+        "The signed polynomial replacement is applied after exact equation contacts. The path count and observed Fourier norm are uniform at fixed orders.",
+        "Retain the original current weights and charge transpose. Bounds hold on joint test balls with the specified physical gauge observations. No claim of an exact raw residue."
+      ],
+      "excluded": "No stress-tensor or surface-term identification, physical normalization or unrestricted critical current algebra.",
+      "next": "Identify the complete current-current stress and improvement contact in a single prescription on the interacting trajectory."
+    },
+    {
+      "route": "adjoint_overlap",
+      "atom": "D03.1",
+      "packet": "overlap",
+      "references": [
+        "overlap_current_products_target_dec23",
+        "overlap_local_reviews_dec23",
+        "overlap_local_products_dec23",
+        "overlap_current_products_extension_dec23",
+        "wilson_local_products_dec23"
+      ],
+      "reference_sections": {
+        "wilson_local_products_dec23": "Sections 2 and 5, finite slot algebra only"
+      },
+      "scope_section": "3 and 4",
+      "reviewer": "/root/map19_overlap_scope",
+      "finding": "The joint distribution estimate includes every invariant undifferentiated gluino word through degree twelve, the unhit slots, mixed signs and compatible overlapping subtractions. After individual Wick ordering the rescaled pseudoscalar pair has lower coefficient six on the positive interval.",
+      "hypotheses": [
+        "Thermal half overlap with positive exponent, original convolution and same-mass Z_m. Six-run physical probes at beta^(-1/4) <= m <= 1. The physical ratio m/a diverges.",
+        "Use the actual localized overlap polynomial, marked-kernel estimates, segment replacement and clover placements. The common slot algebra imports no Wilson integral estimate.",
+        "Pure singlet products suffice. Use their own physical weights, exact equation subtraction, all six explicit clovers and arbitrary fixed terminal lists. The shared-vertex prescriptions use finite inclusion and exclusion."
+      ],
+      "excluded": "No identification of the full generating fields, derivative and multi-curvature composites, or critical trajectory.",
+      "next": "Establish coincident extensions for the missing gauge and derivative composites on the same calibrated trajectory."
+    },
+    {
+      "route": "adjoint_overlap",
+      "atom": "E12.1",
+      "packet": "overlap",
+      "references": [
+        "overlap_current_products_target_dec23",
+        "overlap_local_reviews_dec23",
+        "overlap_local_products_dec23",
+        "overlap_local_variation_dec23",
+        "overlap_local_breaking_dec23",
+        "overlap_local_ward_dec23",
+        "overlap_current_products_extension_dec23",
+        "wilson_local_products_dec23"
+      ],
+      "reference_sections": {
+        "wilson_local_products_dec23": "Sections 2 and 5, finite slot algebra only"
+      },
+      "scope_section": "3 and 4",
+      "reviewer": "/root/map19_overlap_scope",
+      "finding": "The marked gluino shift has the nonzero bilinear response -2K(p,p;0) with the indicated spin matrix. The full first Ward balance with composite spectators retains the breaking, current and both finite contact corrections.",
+      "hypotheses": [
+        "Thermal half overlap with positive exponent, original convolution and same-mass Z_m. Six-run physical probes at beta^(-1/4) <= m <= 1. The physical ratio m/a diverges.",
+        "Use the actual localized overlap polynomial, marked-kernel estimates, segment replacement and clover placements. The common slot algebra imports no Wilson integral estimate.",
+        "Include every kernel, link, equation and subtraction variation. The three-hit term costs g and all other remainders gain a power of the spacing at fixed degree. The elementary E07.1 result is an input only."
+      ],
+      "excluded": "No separately normalized transformation of the unrestricted algebra, physical mixing or improvement invariance.",
+      "next": "Separate the renormalized gauge and composite transformations and fix their common physical normalization and allowed improvements."
+    },
+    {
+      "route": "adjoint_overlap",
+      "atom": "E13.1",
+      "packet": "overlap",
+      "references": [
+        "overlap_current_products_target_dec23",
+        "overlap_local_reviews_dec23",
+        "overlap_current_products_low_dec23",
+        "overlap_current_products_residue_dec23",
+        "overlap_current_products_extension_dec23"
+      ],
+      "reference_sections": {},
+      "scope_section": "3 and 4",
+      "reviewer": "/root/map19_overlap_scope",
+      "finding": "The original positive-mass current product has inverse-cube residue 24 I_m times the gamma-traceless projection, with I_m > 1/14. All fixed current degrees have compatible local extensions with unsaturated minors and a nonzero mixed two-current test.",
+      "hypotheses": [
+        "Thermal half overlap with positive exponent, original convolution and same-mass Z_m. Six-run physical probes at beta^(-1/4) <= m <= 1. The physical ratio m/a diverges.",
+        "Use the actual localized overlap polynomial, marked-kernel estimates, segment replacement and clover placements. The common slot algebra imports no Wilson integral estimate.",
+        "Retain the original current weights and charge transpose. Bounds hold on joint test balls with the specified physical gauge observations. Only the Hermitian part is established at zero mass."
+      ],
+      "excluded": "No stress-tensor or surface-term identification, physical normalization or unrestricted critical current algebra.",
+      "next": "Identify the complete current-current stress and improvement contact in a single prescription on the interacting trajectory."
+    }
+  ]
+}
