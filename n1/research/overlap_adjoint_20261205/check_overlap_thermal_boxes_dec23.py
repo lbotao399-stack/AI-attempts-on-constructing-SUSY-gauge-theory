@@ -103,10 +103,10 @@ for i, a in enumerate(fields):
 
 
 # Truncation degree and distance in the distant slab estimate.
-for d in range(100, 30000):
-    h = isqrt(d) // 4
+for d in range(400, 30300):
+    h = isqrt(d) // 20
     check("local monomials", 4 * h * h < d)
-    check("growth", 100 * h * h >= d)
+    check("growth", 1600 * h * h >= d)
 for m in (F(1, 4), F(1, 16), F(1, 32)):
     for j in range(1, 13):
         v = (1 - m * m) ** j
