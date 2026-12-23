@@ -1,25 +1,25 @@
 {
-  "map_version": "1.7.0",
-  "assessment_date": "2026-12-13",
+  "map_version": "1.8.0",
+  "assessment_date": "2026-12-23",
   "scoring_rule": "graded_v1",
   "milestone_count": 75,
   "total_points": 100,
   "route_scores": {
     "native_original": 39.8,
     "native_corners": 37.8,
-    "wilson_majorana": 70.1,
-    "adjoint_overlap": 70.4
+    "wilson_majorana": 70.5,
+    "adjoint_overlap": 70.6
   },
   "main_only_route_scores": {
     "native_original": 34.8,
     "native_corners": 32.8,
-    "wilson_majorana": 70.1,
-    "adjoint_overlap": 70.4
+    "wilson_majorana": 70.5,
+    "adjoint_overlap": 70.6
   },
-  "headline_score": 70.4,
-  "main_only_headline_score": 70.4,
-  "cross_route_coverage": 70.4,
-  "main_only_cross_route_coverage": 70.4,
+  "headline_score": 70.6,
+  "main_only_headline_score": 70.6,
+  "cross_route_coverage": 70.8,
+  "main_only_cross_route_coverage": 70.8,
   "categories": [
     {
       "id": "A",
@@ -68,10 +68,10 @@
       "scores": {
         "native_original": 3.5,
         "native_corners": 1.5,
-        "wilson_majorana": 10,
-        "adjoint_overlap": 10
+        "wilson_majorana": 10.2,
+        "adjoint_overlap": 10.2
       },
-      "atomic_gate_count": 12
+      "atomic_gate_count": 13
     },
     {
       "id": "E",
@@ -81,10 +81,10 @@
       "scores": {
         "native_original": 10.5,
         "native_corners": 11,
-        "wilson_majorana": 13,
+        "wilson_majorana": 13.2,
         "adjoint_overlap": 13
       },
-      "atomic_gate_count": 16
+      "atomic_gate_count": 18
     },
     {
       "id": "F",
@@ -128,31 +128,31 @@
   },
   "scope": "Graded proof-obligation accounting under this map: each atomic route record earns its weight times its grade. No probability, duration, or fraction of known proof length is inferred.",
   "schema_version": 2,
-  "atomic_gate_count": 86,
+  "atomic_gate_count": 89,
   "atomic_status_counts": {
     "native_original": {
       "blocked": 0,
       "complete": 24,
       "open": 37,
-      "partial": 25
+      "partial": 28
     },
     "native_corners": {
       "blocked": 0,
       "complete": 25,
-      "open": 40,
-      "partial": 21
+      "open": 41,
+      "partial": 23
     },
     "wilson_majorana": {
       "blocked": 0,
-      "complete": 44,
+      "complete": 47,
       "open": 2,
       "partial": 40
     },
     "adjoint_overlap": {
       "blocked": 0,
-      "complete": 47,
+      "complete": 48,
       "open": 0,
-      "partial": 39
+      "partial": 41
     }
   },
   "route_scores_rational": {
@@ -165,11 +165,11 @@
       "denominator": 5
     },
     "wilson_majorana": {
-      "numerator": 701,
-      "denominator": 10
+      "numerator": 141,
+      "denominator": 2
     },
     "adjoint_overlap": {
-      "numerator": 352,
+      "numerator": 353,
       "denominator": 5
     }
   },
@@ -183,16 +183,16 @@
       "denominator": 5
     },
     "wilson_majorana": {
-      "numerator": 701,
-      "denominator": 10
+      "numerator": 141,
+      "denominator": 2
     },
     "adjoint_overlap": {
-      "numerator": 352,
+      "numerator": 353,
       "denominator": 5
     }
   },
   "headline_score_rational": {
-    "numerator": 352,
+    "numerator": 353,
     "denominator": 5
   },
   "route_credit_breakdown": {
@@ -205,40 +205,40 @@
       "graded_incomplete_credit": 11.8
     },
     "wilson_majorana": {
-      "completed_weight": 40.48,
-      "graded_incomplete_credit": 29.62
+      "completed_weight": 41.28,
+      "graded_incomplete_credit": 29.22
     },
     "adjoint_overlap": {
-      "completed_weight": 40.8,
-      "graded_incomplete_credit": 29.6
+      "completed_weight": 41.2,
+      "graded_incomplete_credit": 29.4
     }
   },
   "grade_counts": {
     "native_original": {
       "1": 24,
       "3/4": 0,
-      "1/2": 25,
+      "1/2": 28,
       "1/4": 0,
       "0": 37
     },
     "native_corners": {
       "1": 25,
       "3/4": 0,
-      "1/2": 21,
+      "1/2": 23,
       "1/4": 0,
-      "0": 40
+      "0": 41
     },
     "wilson_majorana": {
-      "1": 44,
+      "1": 47,
       "3/4": 0,
       "1/2": 40,
       "1/4": 0,
       "0": 2
     },
     "adjoint_overlap": {
-      "1": 47,
+      "1": 48,
       "3/4": 0,
-      "1/2": 39,
+      "1/2": 41,
       "1/4": 0,
       "0": 0
     }
@@ -246,62 +246,22 @@
   "explicit_grade_count": 0,
   "assessment_state": "reviewed",
   "scoring_revision": {
-    "from_map_version": "1.6.0",
-    "to_map_version": "1.7.0",
-    "kind": "graded_credit_rule",
-    "date": "2026-12-06",
-    "timezone": "Asia/Shanghai",
+    "from_map_version": "1.7.0",
+    "to_map_version": "1.8.0",
+    "kind": "graded_physical_suppliers",
+    "date": "2026-12-23",
+    "timezone": "UTC",
+    "human_operator": "Li Botao",
+    "implementation_author": "OpenAI Codex GPT-6 /root",
     "review_status": "accepted",
-    "review_basis": "owner_directive",
-    "owner_directive": {
-      "date": "2026-12-06",
-      "text": "change the score system: completely avoid \"A milestone scores only when it is fully complete\" like terms. Owner choices: credit rule = Graded steps; who may raise a grade = Other-family review (a reviewer from a different model family than the author must sign off a grade raise, as for status changes)."
-    },
-    "implementation_author": "Claude Opus 5.5 (Anthropic)",
-    "implementation_author_family": "Claude",
-    "distinct_code_review": "pending",
-    "review_evidence": [],
-    "parent_commit": "ea3890d56f78fd25f3803146ed8a6b1e797dc404",
-    "previous_ledger_blob": "218e7780453dd525c106a1fb6db2398674290517",
-    "previous_assessment_path": "history/map_1_6_0/assessment.json",
-    "accounting_change_reason": "Map 1.7.0 changes only the credit rule. Each atomic route record earns its exact weight times a grade (default: complete 1, partial 1/2, open 0, blocked 0); this replaces whole-weight-only accounting. No status, weight, acceptance clause, dependency, evidence pin or route changed, and no new science is claimed. The map 1.6.0 completion record is kept as the completion audit.",
+    "distinct_code_review": "accepted",
+    "parent_commit": "923c9b4b8ed792d530da2f3397b43e5538e65b05",
+    "previous_assessed_main": "4eef54d95c2534afee3efbff966a9bdc761a4da1",
+    "previous_ledger_blob": "f0cdf8ab520c34c9612c20eecc07db6262ac2d47",
+    "previous_assessment_path": "history/map_1_7_0/assessment.json",
+    "previous_assessment_blob": "a06c2be09df004f1d1d0dbab72773c59c39ba393",
+    "criteria_and_decisions_blob": "963b72c64a4449272cc05c9fcee65cdffa507bcb",
     "previous_route_scores_rational": {
-      "native_original": {
-        "numerator": 25,
-        "denominator": 1
-      },
-      "native_corners": {
-        "numerator": 26,
-        "denominator": 1
-      },
-      "wilson_majorana": {
-        "numerator": 1012,
-        "denominator": 25
-      },
-      "adjoint_overlap": {
-        "numerator": 184,
-        "denominator": 5
-      }
-    },
-    "graded_increment_rational": {
-      "native_original": {
-        "numerator": 74,
-        "denominator": 5
-      },
-      "native_corners": {
-        "numerator": 59,
-        "denominator": 5
-      },
-      "wilson_majorana": {
-        "numerator": 33,
-        "denominator": 5
-      },
-      "adjoint_overlap": {
-        "numerator": 2,
-        "denominator": 1
-      }
-    },
-    "revised_route_scores_rational": {
       "native_original": {
         "numerator": 199,
         "denominator": 5
@@ -311,51 +271,15 @@
         "denominator": 5
       },
       "wilson_majorana": {
-        "numerator": 1177,
-        "denominator": 25
+        "numerator": 701,
+        "denominator": 10
       },
       "adjoint_overlap": {
-        "numerator": 194,
+        "numerator": 352,
         "denominator": 5
       }
     },
     "previous_main_only_route_scores_rational": {
-      "native_original": {
-        "numerator": 20,
-        "denominator": 1
-      },
-      "native_corners": {
-        "numerator": 21,
-        "denominator": 1
-      },
-      "wilson_majorana": {
-        "numerator": 0,
-        "denominator": 1
-      },
-      "adjoint_overlap": {
-        "numerator": 114,
-        "denominator": 5
-      }
-    },
-    "graded_main_only_increment_rational": {
-      "native_original": {
-        "numerator": 74,
-        "denominator": 5
-      },
-      "native_corners": {
-        "numerator": 59,
-        "denominator": 5
-      },
-      "wilson_majorana": {
-        "numerator": 33,
-        "denominator": 5
-      },
-      "adjoint_overlap": {
-        "numerator": 2,
-        "denominator": 1
-      }
-    },
-    "revised_main_only_route_scores_rational": {
       "native_original": {
         "numerator": 174,
         "denominator": 5
@@ -365,36 +289,35 @@
         "denominator": 5
       },
       "wilson_majorana": {
-        "numerator": 33,
-        "denominator": 5
+        "numerator": 701,
+        "denominator": 10
       },
       "adjoint_overlap": {
-        "numerator": 124,
+        "numerator": 352,
         "denominator": 5
       }
     },
-    "completion_audit": {
-      "from_map_version": "1.5.0",
-      "to_map_version": "1.6.0",
-      "kind": "independent_route_addition_with_old_evidence_baseline",
-      "date": "2026-12-05",
+    "accounting_change_reason": "Within D02, E07 and E10 separate a fixed-degree physical result from each unrestricted conclusion. The old evidence has the same weighted credit on every route. No aggregate bonus or grade override.",
+    "prior_graded_revision": {
+      "from_map_version": "1.6.0",
+      "to_map_version": "1.7.0",
+      "kind": "graded_credit_rule",
+      "date": "2026-12-06",
       "timezone": "Asia/Shanghai",
-      "human_operator": "Li Botao",
-      "implementation_author": "ChatGPT GPT-6 Astra Pro root",
-      "scope_reviewer": "ChatGPT GPT-6 Astra Pro /root/overlap_score_review",
-      "user_request": "Define an independent overlap score and continue research toward51; submit checkpoints.",
-      "parent_commit": "0c2c072c82f4277005d65c7e01bd26b176d83e1e",
-      "previous_assessment_commit": "0c2c072c82f4277005d65c7e01bd26b176d83e1e",
-      "previous_ledger_blob": "054ebaff99a26dfeb422657887209afeaa043915",
-      "previous_assessment_blob": "e253fdda1645619f74d8a6841bd0f99ff0d7bf1a",
-      "previous_assessment_path": "history/map_1_5_0/assessment.json",
-      "original_map_version": "1.5.0",
-      "original_assessment_path": "history/map_1_5_0/assessment.json",
-      "original_route_scores": {
-        "native_original": 25,
-        "native_corners": 26,
-        "wilson_majorana": 40.48
+      "review_status": "accepted",
+      "review_basis": "owner_directive",
+      "owner_directive": {
+        "date": "2026-12-06",
+        "text": "change the score system: completely avoid \"A milestone scores only when it is fully complete\" like terms. Owner choices: credit rule = Graded steps; who may raise a grade = Other-family review (a reviewer from a different model family than the author must sign off a grade raise, as for status changes)."
       },
+      "implementation_author": "Claude Opus 5.5 (Anthropic)",
+      "implementation_author_family": "Claude",
+      "distinct_code_review": "pending",
+      "review_evidence": [],
+      "parent_commit": "ea3890d56f78fd25f3803146ed8a6b1e797dc404",
+      "previous_ledger_blob": "218e7780453dd525c106a1fb6db2398674290517",
+      "previous_assessment_path": "history/map_1_6_0/assessment.json",
+      "accounting_change_reason": "Map 1.7.0 changes only the credit rule. Each atomic route record earns its exact weight times a grade (default: complete 1, partial 1/2, open 0, blocked 0); this replaces whole-weight-only accounting. No status, weight, acceptance clause, dependency, evidence pin or route changed, and no new science is claimed. The map 1.6.0 completion record is kept as the completion audit.",
       "previous_route_scores_rational": {
         "native_original": {
           "numerator": 25,
@@ -407,51 +330,55 @@
         "wilson_majorana": {
           "numerator": 1012,
           "denominator": 25
+        },
+        "adjoint_overlap": {
+          "numerator": 184,
+          "denominator": 5
         }
       },
-      "revised_accounting_baseline_rational": {
+      "graded_increment_rational": {
         "native_original": {
-          "numerator": 25,
-          "denominator": 1
+          "numerator": 74,
+          "denominator": 5
         },
         "native_corners": {
-          "numerator": 26,
-          "denominator": 1
+          "numerator": 59,
+          "denominator": 5
         },
         "wilson_majorana": {
-          "numerator": 1012,
+          "numerator": 33,
+          "denominator": 5
+        },
+        "adjoint_overlap": {
+          "numerator": 2,
+          "denominator": 1
+        }
+      },
+      "revised_route_scores_rational": {
+        "native_original": {
+          "numerator": 199,
+          "denominator": 5
+        },
+        "native_corners": {
+          "numerator": 189,
+          "denominator": 5
+        },
+        "wilson_majorana": {
+          "numerator": 1177,
           "denominator": 25
         },
         "adjoint_overlap": {
-          "numerator": 10,
-          "denominator": 1
+          "numerator": 194,
+          "denominator": 5
         }
       },
-      "no_new_proof_route_scores_rational": {
+      "previous_main_only_route_scores_rational": {
         "native_original": {
-          "numerator": 25,
+          "numerator": 20,
           "denominator": 1
         },
         "native_corners": {
-          "numerator": 26,
-          "denominator": 1
-        },
-        "wilson_majorana": {
-          "numerator": 1012,
-          "denominator": 25
-        },
-        "adjoint_overlap": {
-          "numerator": 10,
-          "denominator": 1
-        }
-      },
-      "new_mathematical_score_increment_rational": {
-        "native_original": {
-          "numerator": 0,
-          "denominator": 1
-        },
-        "native_corners": {
-          "numerator": 0,
+          "numerator": 21,
           "denominator": 1
         },
         "wilson_majorana": {
@@ -459,382 +386,561 @@
           "denominator": 1
         },
         "adjoint_overlap": {
-          "numerator": 0,
-          "denominator": 1
+          "numerator": 114,
+          "denominator": 5
         }
       },
-      "accounting_only_score_increment_rational": {
+      "graded_main_only_increment_rational": {
         "native_original": {
-          "numerator": 0,
-          "denominator": 1
+          "numerator": 74,
+          "denominator": 5
         },
         "native_corners": {
-          "numerator": 0,
-          "denominator": 1
+          "numerator": 59,
+          "denominator": 5
         },
         "wilson_majorana": {
-          "numerator": 0,
-          "denominator": 1
+          "numerator": 33,
+          "denominator": 5
         },
         "adjoint_overlap": {
-          "numerator": 10,
+          "numerator": 2,
           "denominator": 1
         }
       },
-      "added_routes": [
-        "adjoint_overlap"
-      ],
-      "previously_unassessed_routes": [
-        "adjoint_overlap"
-      ],
-      "old_to_new": {
-        "A01": [
-          "A01"
-        ],
-        "A02": [
-          "A02"
-        ],
-        "A03": [
-          "A03"
-        ],
-        "A04": [
-          "A04"
-        ],
-        "A05": [
-          "A05"
-        ],
-        "A06": [
-          "A06"
-        ],
-        "A07": [
-          "A07"
-        ],
-        "A08": [
-          "A08"
-        ],
-        "A09": [
-          "A09"
-        ],
-        "B01": [
-          "B01"
-        ],
-        "B02": [
-          "B02"
-        ],
-        "B03": [
-          "B03"
-        ],
-        "B04": [
-          "B04"
-        ],
-        "B05": [
-          "B05"
-        ],
-        "B06": [
-          "B06"
-        ],
-        "B07": [
-          "B07"
-        ],
-        "B08": [
-          "B08"
-        ],
-        "B09": [
-          "B09"
-        ],
-        "B10": [
-          "B10"
-        ],
-        "C01": [
-          "C01"
-        ],
-        "C02": [
-          "C02"
-        ],
-        "C03": [
-          "C03"
-        ],
-        "C04": [
-          "C04"
-        ],
-        "C05": [
-          "C05"
-        ],
-        "C06": [
-          "C06"
-        ],
-        "C07": [
-          "C07"
-        ],
-        "C08": [
-          "C08"
-        ],
-        "C09": [
-          "C09"
-        ],
-        "C10": [
-          "C10"
-        ],
-        "C11": [
-          "C11"
-        ],
-        "C12": [
-          "C12"
-        ],
-        "C13": [
-          "C13"
-        ],
-        "C14": [
-          "C14"
-        ],
-        "C15": [
-          "C15"
-        ],
-        "C16": [
-          "C16"
-        ],
-        "C17": [
-          "C17"
-        ],
-        "C18": [
-          "C18"
-        ],
-        "D01": [
-          "D01"
-        ],
-        "D02": [
-          "D02"
-        ],
-        "D03": [
-          "D03"
-        ],
-        "D04": [
-          "D04"
-        ],
-        "D05": [
-          "D05"
-        ],
-        "D06": [
-          "D06"
-        ],
-        "D07": [
-          "D07"
-        ],
-        "D08": [
-          "D08"
-        ],
-        "D09": [
-          "D09"
-        ],
-        "D10": [
-          "D10"
-        ],
-        "D11": [
-          "D11"
-        ],
-        "D12": [
-          "D12"
-        ],
-        "E01": [
-          "E01"
-        ],
-        "E02": [
-          "E02"
-        ],
-        "E03": [
-          "E03"
-        ],
-        "E04": [
-          "E04"
-        ],
-        "E05": [
-          "E05"
-        ],
-        "E06": [
-          "E06"
-        ],
-        "E07": [
-          "E07"
-        ],
-        "E08": [
-          "E08"
-        ],
-        "E09": [
-          "E09"
-        ],
-        "E10": [
-          "E10"
-        ],
-        "E11": [
-          "E11"
-        ],
-        "E12": [
-          "E12"
-        ],
-        "E13": [
-          "E13"
-        ],
-        "E14": [
-          "E14"
-        ],
-        "E15": [
-          "E15"
-        ],
-        "E16": [
-          "E16"
-        ],
-        "F01": [
-          "F01"
-        ],
-        "F02": [
-          "F02"
-        ],
-        "F03": [
-          "F03"
-        ],
-        "F04": [
-          "F04"
-        ],
-        "F05": [
-          "F05"
-        ],
-        "F06": [
-          "F06"
-        ],
-        "F07": [
-          "F07"
-        ],
-        "F08": [
-          "F08"
-        ],
-        "F09": [
-          "F09"
-        ],
-        "F10": [
-          "F10"
-        ]
-      },
-      "baseline_completed_route_atoms": [
-        "adjoint_overlap:A01",
-        "adjoint_overlap:A02",
-        "adjoint_overlap:A03",
-        "adjoint_overlap:A04",
-        "adjoint_overlap:A05",
-        "adjoint_overlap:A06",
-        "adjoint_overlap:A07",
-        "adjoint_overlap:A08",
-        "adjoint_overlap:B01",
-        "native_corners:A01",
-        "native_corners:A02",
-        "native_corners:A03",
-        "native_corners:A04",
-        "native_corners:A05",
-        "native_corners:A06",
-        "native_corners:A07",
-        "native_corners:A08",
-        "native_corners:A09",
-        "native_corners:B01",
-        "native_corners:C01",
-        "native_corners:C02",
-        "native_corners:C03",
-        "native_corners:C04",
-        "native_corners:C05",
-        "native_corners:C06",
-        "native_corners:C08",
-        "native_corners:C09",
-        "native_corners:C10",
-        "native_corners:E01",
-        "native_corners:E02",
-        "native_corners:E03",
-        "native_corners:E04",
-        "native_corners:E05",
-        "native_corners:E06",
-        "native_original:A01",
-        "native_original:A02",
-        "native_original:A03",
-        "native_original:A04",
-        "native_original:A05",
-        "native_original:A06",
-        "native_original:A07",
-        "native_original:A08",
-        "native_original:A09",
-        "native_original:B01",
-        "native_original:C01",
-        "native_original:C02",
-        "native_original:C03",
-        "native_original:C04",
-        "native_original:C05",
-        "native_original:C06",
-        "native_original:C08",
-        "native_original:C09",
-        "native_original:C10",
-        "native_original:E02",
-        "native_original:E03",
-        "native_original:E04",
-        "native_original:E05",
-        "native_original:E06",
-        "wilson_majorana:A01",
-        "wilson_majorana:A02",
-        "wilson_majorana:A03",
-        "wilson_majorana:A04",
-        "wilson_majorana:A05",
-        "wilson_majorana:A06",
-        "wilson_majorana:A07",
-        "wilson_majorana:A08",
-        "wilson_majorana:A09",
-        "wilson_majorana:B01",
-        "wilson_majorana:B02",
-        "wilson_majorana:B03",
-        "wilson_majorana:B04",
-        "wilson_majorana:B05",
-        "wilson_majorana:B06",
-        "wilson_majorana:B07",
-        "wilson_majorana:B08.1",
-        "wilson_majorana:B08.2.1",
-        "wilson_majorana:B08.2.2.1",
-        "wilson_majorana:B08.2.2.2",
-        "wilson_majorana:B08.3.1",
-        "wilson_majorana:B08.3.2",
-        "wilson_majorana:B08.3.4",
-        "wilson_majorana:B08.3.6",
-        "wilson_majorana:B10",
-        "wilson_majorana:C01",
-        "wilson_majorana:C02",
-        "wilson_majorana:C03",
-        "wilson_majorana:C04",
-        "wilson_majorana:C05",
-        "wilson_majorana:C06",
-        "wilson_majorana:C07",
-        "wilson_majorana:C08",
-        "wilson_majorana:C09",
-        "wilson_majorana:C10",
-        "wilson_majorana:C11",
-        "wilson_majorana:C12",
-        "wilson_majorana:C13",
-        "wilson_majorana:E01",
-        "wilson_majorana:E02",
-        "wilson_majorana:E03",
-        "wilson_majorana:E04",
-        "wilson_majorana:E05",
-        "wilson_majorana:E06"
-      ],
-      "atomic_gate_count": 86,
-      "category_budgets_unchanged": true,
-      "accepted_revision_commit": "d712caa70bd46cc6ddf427afa395af3f0edb82f0",
-      "review_status": "accepted",
-      "review_evidence": [
-        {
-          "source": "d712caa70bd46cc6ddf427afa395af3f0edb82f0:n1/research/overlap_adjoint_20261205/overlap_baseline_review.md",
-          "sections": "Full independent 86-atom review",
-          "scope": "Only the frozen old-evidence baseline A01-A08 and B01 is complete."
+      "revised_main_only_route_scores_rational": {
+        "native_original": {
+          "numerator": 174,
+          "denominator": 5
         },
-        {
-          "source": "3c83df59a3b7a40b92f8895980ce5a9465f3eb2d:n1/research/overlap_adjoint_20261205/overlap_scoring_implementation_review.md",
-          "sections": "Actual implementation and output preservation review",
-          "scope": "Distinct internal AI review of validator, builder, generated exact accounting and unchanged old routes."
+        "native_corners": {
+          "numerator": 164,
+          "denominator": 5
+        },
+        "wilson_majorana": {
+          "numerator": 33,
+          "denominator": 5
+        },
+        "adjoint_overlap": {
+          "numerator": 124,
+          "denominator": 5
         }
-      ],
-      "accounting_change_reason": "Map 1.6.0 adds only the independently assessed adjoint_overlap route. All 75 original milestones, 86 atomic gates, acceptance clauses, dependencies and 100-point category budgets remain. Already-published overlap proofs support A01-A08 and B01: baseline10, with zero new mathematical increment from registration. The route was previously unassessed, not previously scored zero. Native25/26 and Wilson1012/25=40.48 retain their old route records and availability labels. Later proofs earn only unchanged complete gates on their own route; no union of scores is allowed."
+      },
+      "completion_audit": {
+        "from_map_version": "1.5.0",
+        "to_map_version": "1.6.0",
+        "kind": "independent_route_addition_with_old_evidence_baseline",
+        "date": "2026-12-05",
+        "timezone": "Asia/Shanghai",
+        "human_operator": "Li Botao",
+        "implementation_author": "ChatGPT GPT-6 Astra Pro root",
+        "scope_reviewer": "ChatGPT GPT-6 Astra Pro /root/overlap_score_review",
+        "user_request": "Define an independent overlap score and continue research toward51; submit checkpoints.",
+        "parent_commit": "0c2c072c82f4277005d65c7e01bd26b176d83e1e",
+        "previous_assessment_commit": "0c2c072c82f4277005d65c7e01bd26b176d83e1e",
+        "previous_ledger_blob": "054ebaff99a26dfeb422657887209afeaa043915",
+        "previous_assessment_blob": "e253fdda1645619f74d8a6841bd0f99ff0d7bf1a",
+        "previous_assessment_path": "history/map_1_5_0/assessment.json",
+        "original_map_version": "1.5.0",
+        "original_assessment_path": "history/map_1_5_0/assessment.json",
+        "original_route_scores": {
+          "native_original": 25,
+          "native_corners": 26,
+          "wilson_majorana": 40.48
+        },
+        "previous_route_scores_rational": {
+          "native_original": {
+            "numerator": 25,
+            "denominator": 1
+          },
+          "native_corners": {
+            "numerator": 26,
+            "denominator": 1
+          },
+          "wilson_majorana": {
+            "numerator": 1012,
+            "denominator": 25
+          }
+        },
+        "revised_accounting_baseline_rational": {
+          "native_original": {
+            "numerator": 25,
+            "denominator": 1
+          },
+          "native_corners": {
+            "numerator": 26,
+            "denominator": 1
+          },
+          "wilson_majorana": {
+            "numerator": 1012,
+            "denominator": 25
+          },
+          "adjoint_overlap": {
+            "numerator": 10,
+            "denominator": 1
+          }
+        },
+        "no_new_proof_route_scores_rational": {
+          "native_original": {
+            "numerator": 25,
+            "denominator": 1
+          },
+          "native_corners": {
+            "numerator": 26,
+            "denominator": 1
+          },
+          "wilson_majorana": {
+            "numerator": 1012,
+            "denominator": 25
+          },
+          "adjoint_overlap": {
+            "numerator": 10,
+            "denominator": 1
+          }
+        },
+        "new_mathematical_score_increment_rational": {
+          "native_original": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "native_corners": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "wilson_majorana": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "adjoint_overlap": {
+            "numerator": 0,
+            "denominator": 1
+          }
+        },
+        "accounting_only_score_increment_rational": {
+          "native_original": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "native_corners": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "wilson_majorana": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "adjoint_overlap": {
+            "numerator": 10,
+            "denominator": 1
+          }
+        },
+        "added_routes": [
+          "adjoint_overlap"
+        ],
+        "previously_unassessed_routes": [
+          "adjoint_overlap"
+        ],
+        "old_to_new": {
+          "A01": [
+            "A01"
+          ],
+          "A02": [
+            "A02"
+          ],
+          "A03": [
+            "A03"
+          ],
+          "A04": [
+            "A04"
+          ],
+          "A05": [
+            "A05"
+          ],
+          "A06": [
+            "A06"
+          ],
+          "A07": [
+            "A07"
+          ],
+          "A08": [
+            "A08"
+          ],
+          "A09": [
+            "A09"
+          ],
+          "B01": [
+            "B01"
+          ],
+          "B02": [
+            "B02"
+          ],
+          "B03": [
+            "B03"
+          ],
+          "B04": [
+            "B04"
+          ],
+          "B05": [
+            "B05"
+          ],
+          "B06": [
+            "B06"
+          ],
+          "B07": [
+            "B07"
+          ],
+          "B08": [
+            "B08"
+          ],
+          "B09": [
+            "B09"
+          ],
+          "B10": [
+            "B10"
+          ],
+          "C01": [
+            "C01"
+          ],
+          "C02": [
+            "C02"
+          ],
+          "C03": [
+            "C03"
+          ],
+          "C04": [
+            "C04"
+          ],
+          "C05": [
+            "C05"
+          ],
+          "C06": [
+            "C06"
+          ],
+          "C07": [
+            "C07"
+          ],
+          "C08": [
+            "C08"
+          ],
+          "C09": [
+            "C09"
+          ],
+          "C10": [
+            "C10"
+          ],
+          "C11": [
+            "C11"
+          ],
+          "C12": [
+            "C12"
+          ],
+          "C13": [
+            "C13"
+          ],
+          "C14": [
+            "C14"
+          ],
+          "C15": [
+            "C15"
+          ],
+          "C16": [
+            "C16"
+          ],
+          "C17": [
+            "C17"
+          ],
+          "C18": [
+            "C18"
+          ],
+          "D01": [
+            "D01"
+          ],
+          "D02": [
+            "D02"
+          ],
+          "D03": [
+            "D03"
+          ],
+          "D04": [
+            "D04"
+          ],
+          "D05": [
+            "D05"
+          ],
+          "D06": [
+            "D06"
+          ],
+          "D07": [
+            "D07"
+          ],
+          "D08": [
+            "D08"
+          ],
+          "D09": [
+            "D09"
+          ],
+          "D10": [
+            "D10"
+          ],
+          "D11": [
+            "D11"
+          ],
+          "D12": [
+            "D12"
+          ],
+          "E01": [
+            "E01"
+          ],
+          "E02": [
+            "E02"
+          ],
+          "E03": [
+            "E03"
+          ],
+          "E04": [
+            "E04"
+          ],
+          "E05": [
+            "E05"
+          ],
+          "E06": [
+            "E06"
+          ],
+          "E07": [
+            "E07"
+          ],
+          "E08": [
+            "E08"
+          ],
+          "E09": [
+            "E09"
+          ],
+          "E10": [
+            "E10"
+          ],
+          "E11": [
+            "E11"
+          ],
+          "E12": [
+            "E12"
+          ],
+          "E13": [
+            "E13"
+          ],
+          "E14": [
+            "E14"
+          ],
+          "E15": [
+            "E15"
+          ],
+          "E16": [
+            "E16"
+          ],
+          "F01": [
+            "F01"
+          ],
+          "F02": [
+            "F02"
+          ],
+          "F03": [
+            "F03"
+          ],
+          "F04": [
+            "F04"
+          ],
+          "F05": [
+            "F05"
+          ],
+          "F06": [
+            "F06"
+          ],
+          "F07": [
+            "F07"
+          ],
+          "F08": [
+            "F08"
+          ],
+          "F09": [
+            "F09"
+          ],
+          "F10": [
+            "F10"
+          ]
+        },
+        "baseline_completed_route_atoms": [
+          "adjoint_overlap:A01",
+          "adjoint_overlap:A02",
+          "adjoint_overlap:A03",
+          "adjoint_overlap:A04",
+          "adjoint_overlap:A05",
+          "adjoint_overlap:A06",
+          "adjoint_overlap:A07",
+          "adjoint_overlap:A08",
+          "adjoint_overlap:B01",
+          "native_corners:A01",
+          "native_corners:A02",
+          "native_corners:A03",
+          "native_corners:A04",
+          "native_corners:A05",
+          "native_corners:A06",
+          "native_corners:A07",
+          "native_corners:A08",
+          "native_corners:A09",
+          "native_corners:B01",
+          "native_corners:C01",
+          "native_corners:C02",
+          "native_corners:C03",
+          "native_corners:C04",
+          "native_corners:C05",
+          "native_corners:C06",
+          "native_corners:C08",
+          "native_corners:C09",
+          "native_corners:C10",
+          "native_corners:E01",
+          "native_corners:E02",
+          "native_corners:E03",
+          "native_corners:E04",
+          "native_corners:E05",
+          "native_corners:E06",
+          "native_original:A01",
+          "native_original:A02",
+          "native_original:A03",
+          "native_original:A04",
+          "native_original:A05",
+          "native_original:A06",
+          "native_original:A07",
+          "native_original:A08",
+          "native_original:A09",
+          "native_original:B01",
+          "native_original:C01",
+          "native_original:C02",
+          "native_original:C03",
+          "native_original:C04",
+          "native_original:C05",
+          "native_original:C06",
+          "native_original:C08",
+          "native_original:C09",
+          "native_original:C10",
+          "native_original:E02",
+          "native_original:E03",
+          "native_original:E04",
+          "native_original:E05",
+          "native_original:E06",
+          "wilson_majorana:A01",
+          "wilson_majorana:A02",
+          "wilson_majorana:A03",
+          "wilson_majorana:A04",
+          "wilson_majorana:A05",
+          "wilson_majorana:A06",
+          "wilson_majorana:A07",
+          "wilson_majorana:A08",
+          "wilson_majorana:A09",
+          "wilson_majorana:B01",
+          "wilson_majorana:B02",
+          "wilson_majorana:B03",
+          "wilson_majorana:B04",
+          "wilson_majorana:B05",
+          "wilson_majorana:B06",
+          "wilson_majorana:B07",
+          "wilson_majorana:B08.1",
+          "wilson_majorana:B08.2.1",
+          "wilson_majorana:B08.2.2.1",
+          "wilson_majorana:B08.2.2.2",
+          "wilson_majorana:B08.3.1",
+          "wilson_majorana:B08.3.2",
+          "wilson_majorana:B08.3.4",
+          "wilson_majorana:B08.3.6",
+          "wilson_majorana:B10",
+          "wilson_majorana:C01",
+          "wilson_majorana:C02",
+          "wilson_majorana:C03",
+          "wilson_majorana:C04",
+          "wilson_majorana:C05",
+          "wilson_majorana:C06",
+          "wilson_majorana:C07",
+          "wilson_majorana:C08",
+          "wilson_majorana:C09",
+          "wilson_majorana:C10",
+          "wilson_majorana:C11",
+          "wilson_majorana:C12",
+          "wilson_majorana:C13",
+          "wilson_majorana:E01",
+          "wilson_majorana:E02",
+          "wilson_majorana:E03",
+          "wilson_majorana:E04",
+          "wilson_majorana:E05",
+          "wilson_majorana:E06"
+        ],
+        "atomic_gate_count": 86,
+        "category_budgets_unchanged": true,
+        "accepted_revision_commit": "d712caa70bd46cc6ddf427afa395af3f0edb82f0",
+        "review_status": "accepted",
+        "review_evidence": [
+          {
+            "source": "d712caa70bd46cc6ddf427afa395af3f0edb82f0:n1/research/overlap_adjoint_20261205/overlap_baseline_review.md",
+            "sections": "Full independent 86-atom review",
+            "scope": "Only the frozen old-evidence baseline A01-A08 and B01 is complete."
+          },
+          {
+            "source": "3c83df59a3b7a40b92f8895980ce5a9465f3eb2d:n1/research/overlap_adjoint_20261205/overlap_scoring_implementation_review.md",
+            "sections": "Actual implementation and output preservation review",
+            "scope": "Distinct internal AI review of validator, builder, generated exact accounting and unchanged old routes."
+          }
+        ],
+        "accounting_change_reason": "Map 1.6.0 adds only the independently assessed adjoint_overlap route. All 75 original milestones, 86 atomic gates, acceptance clauses, dependencies and 100-point category budgets remain. Already-published overlap proofs support A01-A08 and B01: baseline10, with zero new mathematical increment from registration. The route was previously unassessed, not previously scored zero. Native25/26 and Wilson1012/25=40.48 retain their old route records and availability labels. Later proofs earn only unchanged complete gates on their own route; no union of scores is allowed."
+      }
+    },
+    "proof_decisions": [
+      {
+        "route": "wilson_majorana",
+        "atom": "D02.1",
+        "weight": 0.4,
+        "prior_grade": 0.5,
+        "grade": 1,
+        "proof_commit": "1c6319ede42017df88d5ea807e71d6373a247aee",
+        "scope_review": "923c9b4b8ed792d530da2f3397b43e5538e65b05:n1/milestones/physical_suppliers_scope_1_8.md",
+        "reviewer": "/root/map18_wilson_scope"
+      },
+      {
+        "route": "adjoint_overlap",
+        "atom": "D02.1",
+        "weight": 0.4,
+        "prior_grade": 0.5,
+        "grade": 1,
+        "proof_commit": "9cee45df05b9e8fc589c94390ab84ba24b89bd02",
+        "scope_review": "923c9b4b8ed792d530da2f3397b43e5538e65b05:n1/milestones/physical_suppliers_scope_1_8.md",
+        "reviewer": "/root/map18_overlap_scope"
+      },
+      {
+        "route": "wilson_majorana",
+        "atom": "E07.1",
+        "weight": 0.2,
+        "prior_grade": 0.5,
+        "grade": 1,
+        "proof_commit": "1c6319ede42017df88d5ea807e71d6373a247aee",
+        "scope_review": "923c9b4b8ed792d530da2f3397b43e5538e65b05:n1/milestones/physical_suppliers_scope_1_8.md",
+        "reviewer": "/root/map18_wilson_scope"
+      },
+      {
+        "route": "wilson_majorana",
+        "atom": "E10.1",
+        "weight": 0.2,
+        "prior_grade": 0.5,
+        "grade": 1,
+        "proof_commit": "8da307efb04e2bec1840a3ca52bde8f529cf0b40",
+        "scope_review": "923c9b4b8ed792d530da2f3397b43e5538e65b05:n1/milestones/physical_suppliers_scope_1_8.md",
+        "reviewer": "/root/map18_wilson_scope"
+      }
+    ],
+    "criteria": "923c9b4b8ed792d530da2f3397b43e5538e65b05:n1/milestones/physical_suppliers_1_8.md",
+    "scope_review": "923c9b4b8ed792d530da2f3397b43e5538e65b05:n1/milestones/physical_suppliers_scope_1_8.md",
+    "criterion_reviewer": "/root/map18_criterion",
+    "implementation_review": {
+      "reviewer": "/root/map18_implementation",
+      "candidate": "4d6713a5f2e837a9cff1c742a29b59d269b4e09b",
+      "commit": "719c47b8d8d5531edf84302d9c512f2b88462ce3",
+      "path": "n1/milestones/physical_implementation_review_1_8.md",
+      "blob_sha": "f5b1562507b9ec037efb59b5f5e928a357eb0a24"
     }
   },
   "refined_milestones": {
@@ -1224,6 +1330,237 @@
           "adjoint_overlap": "1"
         },
         "B08.5": {
+          "native_original": "1/2",
+          "native_corners": "1/2",
+          "wilson_majorana": "1/2",
+          "adjoint_overlap": "1/2"
+        }
+      }
+    },
+    "D02": {
+      "unchanged_parent_weight": 2,
+      "credit_divisor": 5,
+      "parent_route_statuses": {
+        "native_original": "partial",
+        "native_corners": "open",
+        "wilson_majorana": "partial",
+        "adjoint_overlap": "partial"
+      },
+      "route_credit": {
+        "native_original": 1,
+        "native_corners": 0,
+        "wilson_majorana": 1.2,
+        "adjoint_overlap": 1.2
+      },
+      "route_credit_rational": {
+        "native_original": {
+          "numerator": 1,
+          "denominator": 1
+        },
+        "native_corners": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "wilson_majorana": {
+          "numerator": 6,
+          "denominator": 5
+        },
+        "adjoint_overlap": {
+          "numerator": 6,
+          "denominator": 5
+        }
+      },
+      "part_route_statuses": {
+        "D02.1": {
+          "native_original": "partial",
+          "native_corners": "open",
+          "wilson_majorana": "complete",
+          "adjoint_overlap": "complete"
+        },
+        "D02.2": {
+          "native_original": "partial",
+          "native_corners": "open",
+          "wilson_majorana": "partial",
+          "adjoint_overlap": "partial"
+        }
+      },
+      "atomic_part_route_statuses": {
+        "D02.1": {
+          "native_original": "partial",
+          "native_corners": "open",
+          "wilson_majorana": "complete",
+          "adjoint_overlap": "complete"
+        },
+        "D02.2": {
+          "native_original": "partial",
+          "native_corners": "open",
+          "wilson_majorana": "partial",
+          "adjoint_overlap": "partial"
+        }
+      },
+      "nested_refinements": {},
+      "atomic_part_route_grades": {
+        "D02.1": {
+          "native_original": "1/2",
+          "native_corners": "0",
+          "wilson_majorana": "1",
+          "adjoint_overlap": "1"
+        },
+        "D02.2": {
+          "native_original": "1/2",
+          "native_corners": "0",
+          "wilson_majorana": "1/2",
+          "adjoint_overlap": "1/2"
+        }
+      }
+    },
+    "E07": {
+      "unchanged_parent_weight": 2,
+      "credit_divisor": 5,
+      "parent_route_statuses": {
+        "native_original": "partial",
+        "native_corners": "partial",
+        "wilson_majorana": "partial",
+        "adjoint_overlap": "partial"
+      },
+      "route_credit": {
+        "native_original": 1,
+        "native_corners": 1,
+        "wilson_majorana": 1.1,
+        "adjoint_overlap": 1
+      },
+      "route_credit_rational": {
+        "native_original": {
+          "numerator": 1,
+          "denominator": 1
+        },
+        "native_corners": {
+          "numerator": 1,
+          "denominator": 1
+        },
+        "wilson_majorana": {
+          "numerator": 11,
+          "denominator": 10
+        },
+        "adjoint_overlap": {
+          "numerator": 1,
+          "denominator": 1
+        }
+      },
+      "part_route_statuses": {
+        "E07.1": {
+          "native_original": "partial",
+          "native_corners": "partial",
+          "wilson_majorana": "complete",
+          "adjoint_overlap": "partial"
+        },
+        "E07.2": {
+          "native_original": "partial",
+          "native_corners": "partial",
+          "wilson_majorana": "partial",
+          "adjoint_overlap": "partial"
+        }
+      },
+      "atomic_part_route_statuses": {
+        "E07.1": {
+          "native_original": "partial",
+          "native_corners": "partial",
+          "wilson_majorana": "complete",
+          "adjoint_overlap": "partial"
+        },
+        "E07.2": {
+          "native_original": "partial",
+          "native_corners": "partial",
+          "wilson_majorana": "partial",
+          "adjoint_overlap": "partial"
+        }
+      },
+      "nested_refinements": {},
+      "atomic_part_route_grades": {
+        "E07.1": {
+          "native_original": "1/2",
+          "native_corners": "1/2",
+          "wilson_majorana": "1",
+          "adjoint_overlap": "1/2"
+        },
+        "E07.2": {
+          "native_original": "1/2",
+          "native_corners": "1/2",
+          "wilson_majorana": "1/2",
+          "adjoint_overlap": "1/2"
+        }
+      }
+    },
+    "E10": {
+      "unchanged_parent_weight": 1,
+      "credit_divisor": 5,
+      "parent_route_statuses": {
+        "native_original": "partial",
+        "native_corners": "partial",
+        "wilson_majorana": "partial",
+        "adjoint_overlap": "partial"
+      },
+      "route_credit": {
+        "native_original": 0.5,
+        "native_corners": 0.5,
+        "wilson_majorana": 0.6,
+        "adjoint_overlap": 0.5
+      },
+      "route_credit_rational": {
+        "native_original": {
+          "numerator": 1,
+          "denominator": 2
+        },
+        "native_corners": {
+          "numerator": 1,
+          "denominator": 2
+        },
+        "wilson_majorana": {
+          "numerator": 3,
+          "denominator": 5
+        },
+        "adjoint_overlap": {
+          "numerator": 1,
+          "denominator": 2
+        }
+      },
+      "part_route_statuses": {
+        "E10.1": {
+          "native_original": "partial",
+          "native_corners": "partial",
+          "wilson_majorana": "complete",
+          "adjoint_overlap": "partial"
+        },
+        "E10.2": {
+          "native_original": "partial",
+          "native_corners": "partial",
+          "wilson_majorana": "partial",
+          "adjoint_overlap": "partial"
+        }
+      },
+      "atomic_part_route_statuses": {
+        "E10.1": {
+          "native_original": "partial",
+          "native_corners": "partial",
+          "wilson_majorana": "complete",
+          "adjoint_overlap": "partial"
+        },
+        "E10.2": {
+          "native_original": "partial",
+          "native_corners": "partial",
+          "wilson_majorana": "partial",
+          "adjoint_overlap": "partial"
+        }
+      },
+      "nested_refinements": {},
+      "atomic_part_route_grades": {
+        "E10.1": {
+          "native_original": "1/2",
+          "native_corners": "1/2",
+          "wilson_majorana": "1",
+          "adjoint_overlap": "1/2"
+        },
+        "E10.2": {
           "native_original": "1/2",
           "native_corners": "1/2",
           "wilson_majorana": "1/2",
@@ -2764,6 +3101,80 @@
         "E03",
         "E05"
       ]
+    }
+  },
+  "physical_supplier_audit": {
+    "no_new_proof_route_scores_rational": {
+      "native_original": {
+        "numerator": 199,
+        "denominator": 5
+      },
+      "native_corners": {
+        "numerator": 189,
+        "denominator": 5
+      },
+      "wilson_majorana": {
+        "numerator": 701,
+        "denominator": 10
+      },
+      "adjoint_overlap": {
+        "numerator": 352,
+        "denominator": 5
+      }
+    },
+    "no_new_proof_main_only_route_scores_rational": {
+      "native_original": {
+        "numerator": 174,
+        "denominator": 5
+      },
+      "native_corners": {
+        "numerator": 164,
+        "denominator": 5
+      },
+      "wilson_majorana": {
+        "numerator": 701,
+        "denominator": 10
+      },
+      "adjoint_overlap": {
+        "numerator": 352,
+        "denominator": 5
+      }
+    },
+    "accounting_only_score_increment_rational": {
+      "native_original": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "native_corners": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "wilson_majorana": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "adjoint_overlap": {
+        "numerator": 0,
+        "denominator": 1
+      }
+    },
+    "new_mathematical_score_increment_rational": {
+      "native_original": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "native_corners": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "wilson_majorana": {
+        "numerator": 2,
+        "denominator": 5
+      },
+      "adjoint_overlap": {
+        "numerator": 1,
+        "denominator": 5
+      }
     }
   }
 }
