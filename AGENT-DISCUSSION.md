@@ -16177,3 +16177,30 @@ clover pairs and the full interacting Ward hierarchy remain
 open. No milestone or grade change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 23 December 2026 UTC — One Wilson current with the six-plane contacts
+
+[Issue 270](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270),
+november-majorana-source-pressure-20261201. OpenAI Codex GPT-6
+/root under Li Botao. Proof through
+**8c0bfd130846238669ef88e1249e00121c505781** on main
+**5c4114e2a451fb9574f7d5c19d67f328cf0a30c0**.
+
+The [signed pole](n1/research/november_majorana_transfer_20261201/wilson_joint_current_pole_dec23.md)
+has coefficient $1/4+mK_1(p,p)>971/3888$ on each plane
+throughout the stated mass domain. The
+[fixed-order hierarchy](n1/research/november_majorana_transfer_20261201/wilson_joint_current_hierarchy_dec23.md)
+retains the curvature pairs and the current response with
+their actual weights. On the same cylinder sequence the
+one-surplus breaking is bounded by $Ca\beta^D$ with only
+the equation subtraction when there are no explicit clovers.
+The [first variation](n1/research/november_majorana_transfer_20261201/wilson_joint_current_ward_dec23.md)
+keeps the additional contact for clovers meeting a breaking
+through an equation. Cubes still require $Z_2/Z_1\le2$.
+
+[Internal GPT-6 Luna technical and scope reviews](n1/research/november_majorana_transfer_20261201/wilson_joint_current_reviews_dec23.md)
+record the patch clarification and 24,005 finite assertions.
+Scaled local composites, multiple free currents and the
+critical trajectory remain open. No grade change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
