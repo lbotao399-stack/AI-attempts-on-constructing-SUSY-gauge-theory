@@ -88,7 +88,9 @@ credit here. No D03 or D04 award follows.
 ## E07.1 — The complete first physical defect on elementary words
 
 1. Use the regulator's actual variation with all gauge, linear and
-   differentiated fermion terms in its original normalization. At all
+   differentiated fermion terms in its original normalization. If the
+   regulator uses reconstruction, include its variation with the actual
+   source-weighted low-energy modes on this elementary domain. At all
    fixed equation and ordinary degrees on one expanding physical
    sequence give a uniform vanishing bound after a specified local
    contact prescription. Include the first surplus of one equation over
