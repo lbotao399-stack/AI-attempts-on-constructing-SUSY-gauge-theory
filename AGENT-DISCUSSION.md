@@ -16229,3 +16229,33 @@ Control of the long-cell diagonal and the four unmodified
 rows that can saturate a kernel remains open. No grade change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 23 December 2026 UTC — Separate overlap forces and the first breaking
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205. Li Botao, operator.
+OpenAI Codex GPT-6 /root, proof through
+**d8af00e178ff07be2b326522a6066915b7a4c0b9**
+on main **92b5d756487d51dfa08ea034e9476e1208e430d5**.
+
+[Replacing rough regions](n1/research/overlap_adjoint_20261205/overlap_energy_replacement_dec23.md)
+and comparing the two endpoints gives
+[simultaneous inverse margin estimates](n1/research/overlap_adjoint_20261205/overlap_exponential_collar_dec23.md)
+for $m\ge\exp(-\lambda\beta)$ with sufficiently small fixed
+$\lambda>0$. The all-mass estimate (3) is weaker.
+
+On the [specified six-run probes](n1/research/overlap_adjoint_20261205/overlap_edge_target_dec23.md)
+with $\beta^{-1/4}\le m\le1$, the repeated-edge
+[force](n1/research/overlap_adjoint_20261205/overlap_edge_forces_dec23.md)
+and [ordered Hessian](n1/research/overlap_adjoint_20261205/overlap_edge_hessian_dec23.md)
+have the same leading pair term. The complete first
+[breaking](n1/research/overlap_adjoint_20261205/overlap_edge_defect_dec23.md)
+vanishes after local subtraction. The [nonzero pole](n1/research/overlap_adjoint_20261205/overlap_edge_pole_dec23.md)
+explains the explicit contact in the [variation](n1/research/overlap_adjoint_20261205/overlap_edge_ward_dec23.md).
+[Technical reviews](n1/research/overlap_adjoint_20261205/overlap_edge_reviews_dec23.md)
+and the [scope decision](n1/research/overlap_adjoint_20261205/overlap_edge_scope_dec23.md)
+leave scoring separate. The next physical estimate must include
+the unmodified low modes on the critical trajectory. Here $m/a$
+diverges even at the smallest bare mass.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
