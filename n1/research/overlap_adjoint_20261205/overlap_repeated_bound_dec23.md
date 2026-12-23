@@ -129,8 +129,12 @@ count are retained inside the **same** gauge integral.
 An unattached group is a whole component of $M_\Pi$ since
 it cannot join a fixed mark. It has at least two members.
 If $s'=0$ then $w\ge4$ with equality just for a clover
-pair. If $s'>0$ and $w\ge5$, one power already remains.
-Otherwise (3) of the prescription gives a Taylor remainder
+pair. That pair costs zero powers and uses no Taylor
+subtraction. It can be retained beside any of the other
+groups, with at most a polynomial cost. A larger pure
+clover group gains at least two powers. For $s'>0$ and
+$w\ge5$, one power already remains. In the last case
+$s'>0$ and $w\le4$, (3) of the prescription gives a Taylor remainder
 of order $5-w$ on positions of diameter at most $C a P$.
 Consequently
 $$
