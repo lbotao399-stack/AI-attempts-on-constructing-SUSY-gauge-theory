@@ -47,6 +47,31 @@ The notation $K_0$ is the value of the **free integral** at zero.
 In particular the inverse-spacing coefficient does not disappear
 along the positive sequence with bare $m\to0$.
 
+An explicit bound, uniform in the plane, is
+$$
+                K_m(p)>\frac{1-m}{18}+\frac{m}{14}.                \tag{4}
+$$
+Indeed $u/2$ is the sum of the four $d_\mu$. When $u/2\le1$,
+the square root in $D_{\rm sc}$ is at least one, so
+$D_{\rm sc}\ge u/4$. When $u/2\ge1$ it is at most $1+u/2$,
+so $D_{\rm sc}\ge (u/2)/(1+u/2)$. In both regions
+$$
+       \frac{D_{\rm sc}}{u/2}\ge\frac{32-2u}{81}
+          \quad(u>0),\qquad
+       \frac1{1+u/2}-\frac{32-2u}{81}
+          =\frac{(u-7)^2}{81(1+u/2)} .
+$$
+In the normalized momentum integral the one-axis averages of
+$\cos^2(k_\mu/2)$ times $1,d_\mu,d_\mu^2$ are respectively
+$1/2,1/4,1/4$. Hence the weight
+$(d_\rho+d_\sigma)\cos^2(k_\rho/2)\cos^2(k_\sigma/2)$ has
+integral $1/4$ and first moment in $u/2$ equal to
+$2(1/4)(1/2)+2(1/4)^2+2(1/4)=7/8$. Its integral against the
+affine lower bound is $(32/4-4\cdot7/8)/81=1/18$, strictly
+below $K_0(p)$. Against $1/(u/2)$ strict Cauchy–Schwarz gives
+$K(p,p;0)>(1/4)^2/(7/8)=1/14$. The affine mass dependence
+then proves (4). This uses no finite momentum quadrature.
+
 ## 1. Reduction to one local tensor at each site
 
 Use the field-order equation rule of breaking §1. Multiplication
