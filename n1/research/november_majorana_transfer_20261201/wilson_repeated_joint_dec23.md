@@ -247,4 +247,76 @@ compatibility at fixed orders. The isolated stress,
 renormalized critical functional and physical charge
 algebra are still unresolved.
 
+## 4. Restriction and independent breaking sources
+
+The repeated breakings in §§1–3 can occur already in the
+spectator, independently of any singleton in the transferred
+action. Insert a fixed list of $r$ such breakings into $O$
+and the same list into the marked word. Use their original
+site weights and the same repeated prescription throughout.
+Keep $Q$ exclusive of their gluinos as in that prescription.
+Include their positions in $d'$ and allow the joint derivative
+order $128(d'+Q+H+n+3r+1)$. This pays for the additional
+$3r$ slots, the $3r$ extra field degree and the $32r$
+term of the repeated estimate. At fixed cutoff all derivatives
+in (2) act also on these factors and their local corrections.
+The undivided Wilson polynomial identity applies unchanged.
+After transfer, each prescribed monomial with $s$ singleton
+breakings now has $r+s$ breaking vertices. The mixed and
+field subset sums of §1 depend only on this enlarged list.
+Its higher-block and residual terms have the same gain as
+in §2. Without those terms or a one-hit factor, every
+breaking must be fully hit. The last estimate of §2 costs
+$C g^{r+s}$, uniformly at fixed orders, including the new
+marked product. Hence for $r>0$ the corrected limit of (2)
+is zero. Equation (3) is the $r=0$ case.
+
+Here is the precise restriction statement for this family.
+Choose a finite list of independent source labels. For each
+sublist in its induced order take its own coefficient by the
+rules of §1. Form the finite sum of these coefficients with
+the ordered monomials of their source labels. Use exterior
+variables for odd spectator slots, commuting variables for
+even insertions and keep the ordered response labels as
+words, before imposing any bracket relations. One may use
+distinct labels for repeated instances of the same test.
+An even marked displacement is optional. Without this mark
+use the unvaried identity of the Ward note with the field
+order (1). With the mark and no odd labels take $W_0=1$,
+so that (2) is the profile identity.
+
+Setting a source to zero removes the summands containing it.
+For a surviving summand neither the possible pairs nor the
+block partitions contain that label. Its component degree
+(1), pair ranges, relative jets and profile subtraction use
+only labels actually present. In particular the test norm
+order is an estimate and never enters a counterterm. The
+ordered recursion starts again at $W_0$ on this sublist,
+with parity given by the number of earlier retained labels.
+Thus each surviving coefficient is exactly the one constructed
+on the smaller list, even before taking the limit. When the
+chosen vertex is omitted its variation is absent as well.
+This is restriction of sources, not deletion of a factor from
+an already contracted coefficient.
+
+Exchanging spectator slots transports each partial matching
+with its exterior permutation sign. A reversal within a field
+pair uses the skew covariance. The mixed orientation stays
+equation first. Adjacent odd response labels instead satisfy
+the ordered exchange of the Ward note. Indeed after expanding
+the two orders by its recursion, the all-singleton terms
+cancel after the exchange, since their extended contact
+operations are relabelled together. Every remaining term has
+a higher block and hence the §2 gain, also with the mark.
+The removed local terms retain their full ordered sum. For
+complex conjugation take the conjugate test and conjugate
+tensors, including the charge matrices and spin maps, in
+the component frame. Conjugation commutes with the real
+masks, differences, signs and scalar weights, and with the
+coefficient integral in the real normalized gauge law.
+The conjugate of a product in reversed adjoint order also
+carries the corresponding exterior reordering. These are
+coefficient statements. They give neither a Hilbert-space
+adjoint nor convergence in the number of source labels.
+
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
