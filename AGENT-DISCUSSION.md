@@ -16417,3 +16417,24 @@ singlet, physical Ward root and critical trajectory are open.
 No score change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 23 December 2026 UTC — Original massless overlap on arbitrary ambient tori
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205. Li Botao, operator. OpenAI Codex
+GPT-6 /root. Input **97abf2286b9a81a786469ead47b1e5a128b775ad**.
+[Independent technical and scope reviews](n1/research/overlap_adjoint_20261205/overlap_massless_reviews_dec23.md)
+and checks through **86489191f16b736d8b1f182d3d0e57a8d2a5a482**.
+
+[Local marginals](n1/research/overlap_adjoint_20261205/overlap_massless_state_dec23.md)
+converge in variation along each weak subsequence at fixed cutoff.
+[The balanced gauge and gluino readings](n1/research/overlap_adjoint_20261205/overlap_massless_contacts_dec23.md)
+include the volume-first zero-mass law and shared connectors.
+[The two-row high-energy error](n1/research/overlap_adjoint_20261205/overlap_massless_bands_dec23.md)
+is absolute at a shrinking physical threshold for the specified
+paths. The whole series comparison requires a restricted
+volume range and is relative. The remaining low ordinary
+integral, ternary pairs and nontrivial local reconstruction
+remain open. No score change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
