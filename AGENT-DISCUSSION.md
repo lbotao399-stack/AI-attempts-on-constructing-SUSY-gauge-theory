@@ -16285,3 +16285,27 @@ calculation must distinguish the physical translation contact from
 a pair of equation contacts. No score change here.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 23 December 2026 UTC — Adjoint overlap currents and local products
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205. Li Botao, operator. OpenAI Codex GPT-6
+/root through **2082980dc19b4851a5c211536d465e2f6005e4c5**,
+refreshed against main **346eedd0689bf41c5c7cc1c4cfdad8554307ae9b**.
+
+The [curvature estimate](n1/research/overlap_adjoint_20261205/overlap_current_products_low_dec23.md)
+yields the [raw current residue](n1/research/overlap_adjoint_20261205/overlap_current_products_residue_dec23.md)
+in a shrinking positive bare interval. At mass zero only
+the Hermitian part has that conclusion. On the specified
+positive-mass probes the
+[current products](n1/research/overlap_adjoint_20261205/overlap_current_products_extension_dec23.md),
+[local singlets](n1/research/overlap_adjoint_20261205/overlap_local_products_dec23.md)
+and [first Ward balance](n1/research/overlap_adjoint_20261205/overlap_local_ward_dec23.md)
+have joint fixed-degree limits after local subtractions.
+The [review record](n1/research/overlap_adjoint_20261205/overlap_local_reviews_dec23.md)
+separates these estimates from the unproved massless hierarchy.
+Next retain the lowest modes and four-row saturation in the
+original denominator. No transfer of a Wilson physical estimate
+and no scoring change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
