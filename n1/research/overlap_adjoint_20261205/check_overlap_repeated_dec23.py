@@ -1,6 +1,6 @@
 """Exact finite tests for repeated adjoint-overlap Ward insertions.
 
-The shared test functions at Wilson commit 3c4b014dba92214d5556f05780b438323a9825fd
+The shared test functions at Wilson commit 42c7f05b0a915d8d245981fad17d44a716606833
 are finite algebra and stencil calculations only. No probability or uniform
 mass, volume or cutoff estimate follows from these checks.
 """
@@ -35,6 +35,7 @@ def donor():
     charge = j.inv() * chir
     shared["spin"](gamma, charge, j, 3)
     force, clover = shared["stencils"](gamma, 3)
+    shared["translation"](gamma, charge, clover, 3)
     return gamma, force, clover
 
 
