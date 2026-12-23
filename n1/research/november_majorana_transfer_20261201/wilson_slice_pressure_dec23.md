@@ -95,8 +95,14 @@ or five. Its translates by $0,\ldots,4$ cover all sites,
 including across the seam. Assign every face to just one
 of the at most $3\cdot5^3$ orientation and translate lists.
 If $1-P$ occurs, one list exceeds $A_k M^3/(3\cdot5^3)$.
-Partition the failure event by the first such list. On each
-piece apply (3) and subtract $\theta A_k M^3/(3\cdot5^3)$.
+Partition the failure event by the first such list. For the indicator $Q_S$ of
+each such piece the ideal property gives
+$$
+ \|Q_S G\|_{2N}
+ \le \|Q_S e^{-H_S}\|_{\rm op}\|e^{H_S}G\|_{2N}
+ \le e^{-\theta A_k M^3/(3\cdot5^3)}\|e^{H_S}G\|_{2N}.
+$$
+Use (3) on the remaining norm.
 Choose $A_k$ large relative to the constants in (3) and use
 the size condition of (1). The finite sum over pieces is
 absorbed by decreasing $c_k$. This proves (1).
