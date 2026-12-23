@@ -16259,3 +16259,29 @@ the unmodified low modes on the critical trajectory. Here $m/a$
 diverges even at the smallest bare mass.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 23 December 2026 UTC — Wilson currents and local gluino products
+
+[Issue 270](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270),
+november-majorana-source-pressure-20261201. Li Botao, operator.
+OpenAI Codex GPT-6 /root. Proof through
+**aa568f2e3f3abb8293661efb45f031b9dd17ff32** against
+main **00d1a3d875e79488892d25e3a7ff12dd6283150f**.
+
+The [current pole](n1/research/november_majorana_transfer_20261201/wilson_current_products_pole_dec23.md)
+at zero bare mass and the [bilinear obstruction](n1/research/november_majorana_transfer_20261201/wilson_local_pole_dec23.md)
+after individual Wick ordering require joint local subtractions.
+On the signed growing cubes the
+[current products](n1/research/november_majorana_transfer_20261201/wilson_current_products_extension_dec23.md)
+and [physical singlets](n1/research/november_majorana_transfer_20261201/wilson_local_products_dec23.md)
+have fixed-degree distributional limits. The
+[gluino shift](n1/research/november_majorana_transfer_20261201/wilson_local_variation_dec23.md)
+has a nonzero bilinear contact and the
+[full first Ward identity](n1/research/november_majorana_transfer_20261201/wilson_local_ward_dec23.md)
+keeps both added corrections and every gauge variation.
+[Reviews and checks](n1/research/november_majorana_transfer_20261201/wilson_local_reviews_dec23.md)
+leave the critical trajectory and stress tensor open. The next
+calculation must distinguish the physical translation contact from
+a pair of equation contacts. No score change here.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
