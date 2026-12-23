@@ -49,6 +49,12 @@ $$
  \frac{K(x,y)\Phi(\ldots,Y,\ldots)
              -K^0(x,y)\Phi(\ldots,X,\ldots)}{a},\qquad Y=ay.         \tag{2}
 $$
+The denominator in (2) is the **single** factor $a^{-1}$
+already included in the order-one site weight. Explicitly,
+multiply the numerator by $a^{4-3q/2-1}$, or equivalently
+multiply (2) by $a^{4-3q/2}$. In either case the unassigned
+row has precisely the original scaling in (1). The same
+accounting applies to its subtracted coefficient.
 For the common contact retain the short return in **both**
 terms. For independent paths retain the original transport in
 both. The subtracted term is local in the assigned arguments.
