@@ -10,7 +10,10 @@ law, original negative exponent, charge divisor and source ordering.
 
 ## 1. Spin changes and physical resolution
 
-On the closed interval (1) of the signed estimates, for signs
+Keep $\beta=4/g^2$ with $\beta/\log N$ in a fixed compact
+positive interval. The bounds in this section hold uniformly
+for every sufficiently large integer $N$. On the closed
+interval (1) of the signed estimates, for signs
 $\eta,\xi$ differing on one axis,
 $$
   \boxed{\frac1{Z_\xi}\int |p_\eta-p_\xi|\,d\mu_{\rm g}
