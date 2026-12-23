@@ -33,9 +33,18 @@ polar factor $(YY^T)^{-1/2}Y$, taken as zero off full rank.
 This local test rotates on the right with the plane index
 and on the left with gauge color. Also use rays with arbitrary
 fixed anchors and the polygonal graph of [the tilted law](overlap_radial_target_dec23.md).
-For each tag choose its own local column or color component
-transported back from an anchor. Use $v(x)=a^2 h_x f(ax)$
-for this column $h_x$ and the original unit spin profile
+Each tag has exactly one of the following two forms.
+
+* For a local tag, $h_x$ is a column of $Y(x)$ or of its
+  row polar factor at that same site. Contract it directly
+  with the color at $x$. There is no anchor or path on
+  this tag other than the clover leaves themselves.
+* For a ray tag, $h_x$ is a fixed unit color basis vector
+  at its chosen anchor transported back to $x$ on its
+  ray. This tag contains no additional clover column.
+
+The tags can be mixed in any order. Use $v(x)=a^2 h_x f(ax)$
+for the chosen column $h_x$ and the original unit spin profile
 with first derivatives bounded by one. Keep both chiralities,
 the equation $a^{-1/2} v^T D_m\lambda$, ordinary
 $a^{1/2} v^T\lambda$ and the original equation subtraction.
