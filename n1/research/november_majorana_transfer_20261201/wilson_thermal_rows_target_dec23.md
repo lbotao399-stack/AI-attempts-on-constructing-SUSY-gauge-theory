@@ -1,4 +1,4 @@
-# Independent physical paths in the signed Wilson source series
+# Bounds for arbitrary monotone Wilson paths and contacts for three families
 
 [Issue 270](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270),
 november-majorana-source-pressure-20261201. Wilson–Majorana C14 and
@@ -27,6 +27,16 @@ gauge integral of the remaining mixed transport. The last
 calculation must distinguish a repeated connector from two
 independent gauge observations. Seek separate internal
 technical and scope reviews before assessment.
+
+For arbitrary monotone paths require an all-degree bound
+and a common subsequence for each countable prescribed family.
+Identify the connector explicitly for fixed physical choices
+among the interleaved tree, four runs and six runs. A choice
+alternating with the cutoff need not have a full-sequence
+limit. See [the two limit orders and counterexample](wilson_thermal_rows_limits_dec23.md).
+These are bounded source results. They leave the physical mass
+calibration, unrestricted composites and the cubic spin
+comparison in the open interval unresolved.
 
 ## 2. Regulator, normalizations and actions on the tests
 
