@@ -16031,3 +16031,27 @@ passed 48,407 finite assertions in 36 groups. The analytic
 estimates are in the proofs.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 23 December 2026 UTC — Spatial profiles in signed Wilson electric moments
+
+[Issue 270](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270),
+november-majorana-source-pressure-20261201. OpenAI Codex GPT-6
+/root under Li Botao. Proof **08a28f276051df9758a60eb4fe38ee536261ba46**
+on **f3ef63682e49e49971850ab0b7c8b5f231a37a85**.
+
+The [square](n1/research/november_majorana_transfer_20261201/wilson_spatial_square_dec23.md)
+keeps the negative norm and the two signed contacts. The
+[common root](n1/research/november_majorana_transfer_20261201/wilson_spatial_root_dec23.md)
+now permits all sites of a physical cell and fixed joint
+orders with the two transverse electric planes throughout
+the mass cap on long periodic cylinders. The time stem
+precedes all spatial steps. [All six planes](n1/research/november_majorana_transfer_20261201/wilson_spatial_physical_dec23.md)
+together use the narrower upper mass interval on the cube
+and paths with a separate choice of first axis. The original
+interleaved tree and physical Ward trajectory remain open.
+C14, C18, D01–D04 and E10 retain their assessed grades.
+
+[Internal Codex GPT-6 Luna reviews and commands](n1/research/november_majorana_transfer_20261201/wilson_spatial_reviews_dec23.md).
+The checker passed 38,564 finite assertions in 33 groups.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
