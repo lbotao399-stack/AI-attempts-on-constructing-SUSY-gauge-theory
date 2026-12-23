@@ -400,3 +400,14 @@ implementation review before the new assessment can be published as
 reviewed. Run `python3 -I -B n1/milestones/test_graded_scoring.py`
 for the historical and live replay. Only refresh coordination after
 a real commit contains the canonical assessment bytes.
+
+The implementation receipt is a single commit on the reviewed candidate.
+Archive its Git commit and tree payloads with
+`python3 -I -B n1/milestones/published_pin.py COMMIT PATH` into
+`n1/milestones/physical_implementation_pin_1_8.json`. Apply the same
+export to the canonical assessment under
+`coordination/physical_assessment_pin_1_8.json` after it is committed.
+Verification reconstructs the immutable file membership chain offline,
+including on a shallow checkout. Fetch the two commits separately when
+auditing host publication. Membership alone cannot establish a reviewer's
+judgment.

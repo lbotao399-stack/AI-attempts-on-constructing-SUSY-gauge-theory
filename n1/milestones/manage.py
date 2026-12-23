@@ -11,6 +11,7 @@ import copy
 import hashlib
 import json
 import re
+import runpy
 import sys
 from collections import Counter
 from fractions import Fraction
@@ -1161,11 +1162,7 @@ def validate_physical(ledger):
         if exact_json(ledger) != exact_json(physical_ledger()):
             raise ValueError('ledger differs from the frozen map, allocation, accepted proof decisions or reviews')
         if PHYSICAL_CODE_REVIEW is not None:
-            check = PHYSICAL_CODE_REVIEW
-            if (not re.fullmatch('[0-9a-f]{40}', check['commit']) or not check['reviewer']
-                    or check['reviewer'] in {'/root', ledger['scoring_revision']['implementation_author']}
-                    or git_blob((HERE.parents[1] / check['path']).read_bytes()) != check['blob_sha']):
-                raise ValueError('invalid independent implementation review pin')
+            runpy.run_path(str(HERE / 'published_pin.py'))['verify_review'](PHYSICAL_CODE_REVIEW)
         for m in ledger['milestones']:
             if sum(w for _, w in atomic_entries(m)) != m['weight']:
                 raise ValueError('leaf budgets do not sum to ' + m['id'])

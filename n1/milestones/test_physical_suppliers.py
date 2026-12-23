@@ -205,6 +205,52 @@ class PhysicalSuppliers(unittest.TestCase):
                 with self.assertRaises(coord.Invalid):
                     coord.validate_physical_assessment(data, self.routes)
 
+    def test_published_commit_tree_path_and_blob(self):
+        pins = module("physical_pins", HERE / "published_pin.py")
+        if manager.PHYSICAL_CODE_REVIEW:
+            record = manager.PHYSICAL_CODE_REVIEW
+            pin = read(ROOT / pins.REVIEW_PIN)
+            content = (ROOT / record["path"]).read_bytes()
+            commit, path, blob = record["commit"], record["path"], record["blob_sha"]
+            pins.verify_review(record)
+        else:
+            # Use a real, already-published decision while code review is pending.
+            import subprocess
+            commit = subprocess.check_output(["git", "-C", str(ROOT), "rev-parse", "HEAD"], text=True).strip()
+            path = "n1/milestones/physical_suppliers_scope_1_8.md"
+            content = (ROOT / path).read_bytes()
+            blob = manager.git_blob(content)
+            pin = pins.export(commit, path)
+        pins.verify(pin, commit, path, blob, content)
+        for other in ("f" * 40, self.old["assessed_main"]):
+            with self.assertRaisesRegex(ValueError, "published commit"):
+                pins.verify(pin, other, path, blob, content)
+        other_path = "n1/milestones/workflow.md"
+        other_body = (ROOT / other_path).read_bytes()
+        with self.assertRaises(ValueError):
+            pins.verify(pin, commit, path, manager.git_blob(other_body), other_body)
+        with self.assertRaises(ValueError):
+            pins.verify(pin, commit, other_path, blob, content)
+        for index in range(len(pin["trees"])):
+            broken = copy.deepcopy(pin)
+            broken["trees"][index] = broken["trees"][index][4:]
+            with self.assertRaisesRegex(ValueError, "tree mismatch"):
+                pins.verify(broken, commit, path, blob, content)
+
+    def test_pin_substitution_fails_in_both_validators(self):
+        from unittest.mock import patch
+        record = manager.PHYSICAL_CODE_REVIEW or {
+            "reviewer": "/root/independent", "path": "n1/milestones/workflow.md",
+            "blob_sha": manager.git_blob((HERE / "workflow.md").read_bytes()),
+            "candidate": self.ledger["assessed_main"],
+        }
+        for other in ("f" * 40, self.old["assessed_main"]):
+            with patch.object(manager, "PHYSICAL_CODE_REVIEW", dict(record, commit=other)):
+                bad = manager.physical_ledger()
+                self.assertTrue(manager.validate(bad))
+                with self.assertRaises(coord.Invalid):
+                    coord.validate_physical_assessment(manager.assess(bad), self.routes)
+
     def test_coordination_integration(self):
         project, assessment, tasks, raw = coord.read_inputs(ROOT)
         if assessment["map_version"] == "1.8.0":

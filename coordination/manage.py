@@ -12,6 +12,7 @@ import datetime
 import hashlib
 import json
 import re
+import runpy
 import sys
 from fractions import Fraction
 from pathlib import Path, PurePosixPath
@@ -391,12 +392,10 @@ def validate_physical_assessment(assessment, route_ids):
             in {("pending", "pending", "proposed"), ("accepted", "accepted", "reviewed")},
             "implementation review and assessment state disagree")
     if assessment["assessment_state"] == "reviewed":
-        record = rev["implementation_review"]
-        sha(record["commit"], "implementation review commit")
-        path(record["path"], "implementation review path")
-        require(record["reviewer"] and record["reviewer"] != "/root"
-                and git_blob_sha((ROOT / record["path"]).read_bytes()) == record["blob_sha"],
-                "implementation review does not resolve")
+        try:
+            runpy.run_path(str(folder / "published_pin.py"))["verify_review"](rev["implementation_review"])
+        except (ValueError, OSError, TypeError, KeyError, AttributeError) as exc:
+            raise Invalid("implementation review pin failed: " + str(exc)) from exc
     review = plan["main"] + ":n1/milestones/physical_suppliers_scope_1_8.md"
     require(rev["scope_review"] == review, "incorrect physical scope review")
     approved = {}
@@ -594,6 +593,12 @@ def validate(project, assessment, task_document, assessment_bytes, published=Fal
                 require(not pending and source["commit"] != PLACEHOLDER_COMMIT
                         and assessment.get("assessment_state") == "reviewed",
                         "published physical assessment needs final pins and accepted review")
+                try:
+                    proof = json.loads((ROOT / "coordination/physical_assessment_pin_1_8.json").read_bytes())
+                    runpy.run_path(str(ROOT / "n1/milestones/published_pin.py"))["verify"](
+                        proof, source["commit"], source["assessment_path"], source["assessment_blob"], assessment_bytes)
+                except (ValueError, OSError, TypeError, KeyError, AttributeError) as exc:
+                    raise Invalid("canonical assessment pin failed: " + str(exc)) from exc
             # Run the old history checks on the exact assessed predecessor.
             assessment = validate_physical_assessment(assessment, route_ids)
         revision = assessment["scoring_revision"]
