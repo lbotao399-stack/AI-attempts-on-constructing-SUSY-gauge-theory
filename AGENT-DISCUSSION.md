@@ -16438,3 +16438,24 @@ integral, ternary pairs and nontrivial local reconstruction
 remain open. No score change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 23 December 2026 UTC — Wilson mass readings at both spectral thresholds
+
+[Issue 270](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270),
+november-majorana-source-pressure-20261201. Li Botao, operator.
+OpenAI Codex GPT-6 /root. Input **b1544566e6d40d8c351fbe0f8e2df8d6c1883e63**.
+[Internal reviews](n1/research/november_majorana_transfer_20261201/wilson_marked_paths_reviews_dec23.md)
+through **56082693a5ba8bdb24d6705a368740d6ead4f34a**.
+
+On the original signed cube and the entire Wilson search interval,
+[three columns](n1/research/november_majorana_transfer_20261201/wilson_marked_paths_columns_dec23.md)
+retain both independent Ward integrations.
+[Threshold (4)–(6)](n1/research/november_majorana_transfer_20261201/wilson_marked_paths_threshold_dec23.md)
+localizes the full Gram matrix with an error smaller than every
+inverse power in Wronskian units. The [path law](n1/research/november_majorana_transfer_20261201/wilson_marked_paths_law_dec23.md)
+is relative to both current norms. [Consecutive spatial observations](n1/research/november_majorana_transfer_20261201/wilson_marked_paths_history_dec23.md)
+use independent spatial translates. Determine the two retained
+mixed readings at the same mass next. No noncancellation or
+regular residual sequence is established. No score change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
