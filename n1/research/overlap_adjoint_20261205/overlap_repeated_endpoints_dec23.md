@@ -85,18 +85,45 @@ depths and local neighborhoods on all these continuing
 paths. The same finite count of forbidden cuts works on
 the depth axis, since on each run the depth increases by
 one per step. The straight segments there are identical
-or bond-disjoint. Take each distinct one once as an outgoing
-cut. Every path using an outgoing cut uses the incoming
+or bond-disjoint. Treat the distinct ones as candidate
+outgoing cuts. Every path using an outgoing cut uses the incoming
 cut by uniqueness of the predecessor. Every other path
 using the incoming cut uses exactly one outgoing cut.
 This includes the observed grid arguments. If there are
 no continuing paths no outgoing cuts are needed.
+
+For explicit separation, if there are $l>0$ distinct candidate
+segments, divide their common depth interval into $2l+1$ equal
+parts up to one step. Number the candidates in any deterministic
+order. On candidate $j$ retain only part $2j$, for $1\le j\le l$.
+Every retained length and every gap between the retained depth
+intervals is at least $c_l P$. The depth is the sum of the
+coordinates in a common cell, hence a difference of depths
+bounds the graph distance from below. The same bound holds
+between the two depth bands. These cells have width $b<N/2$
+in every direction, including the terminal leaves, so the
+periodic metric does not shorten the distances within one
+cell. The shortened cuts have the same incidence on every
+carrier. In particular two long parallel outgoing runs just
+one row apart use separate **depth** intervals. Their selected
+bonds cannot share a plaquette and are farther than $\beta^6$
+from one another for large cutoff. No distance from a cell
+face is required.
 
 ## 3. The Haar contraction
 
 Replace all cuts in the insertion by independent Haar
 products by segments §3. Their lengths exceed $\beta^{10}$
 eventually and the full original weight stays in the integral.
+More precisely telescope the readings in any fixed order,
+with the first $j$ cuts already replaced in the insertion.
+For the next comparison hold their fresh arguments fixed.
+All other unreplaced products use only the exterior of
+the selected bonds of this next cut. One application of
+segments §§2–3 bounds the difference uniformly in the fresh
+arguments. Integrate them and sum the fixed number of errors.
+This uses conditional comparisons one cut at a time. No
+independence of the actual link products is assumed.
 Condition on everything except the fresh variables. For a
 given outgoing cut the paths using it have one common prefix
 through that cut. This uses uniqueness in the initial tree,
