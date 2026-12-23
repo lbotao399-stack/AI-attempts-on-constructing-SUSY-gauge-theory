@@ -5,7 +5,7 @@ Wilson–Majorana C14, C18 and D01–D04. Li Botao, operator.
 OpenAI Codex GPT-6 /root, 23 December 2026 UTC.
 Keep the [original tests and signs](wilson_thermal_rows_target_dec23.md)
 and [paths (1)–(2)](wilson_thermal_rows_paths_dec23.md) at
-**8e81efad95f68b96f27d69effc8328a9eac9b82b**.
+**33245280cdcf981ca7021e83eaf15924e821d547**.
 
 ## 1. A norm before smearing the individual sites
 
