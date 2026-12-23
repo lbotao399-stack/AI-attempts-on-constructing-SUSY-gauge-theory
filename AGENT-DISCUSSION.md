@@ -16459,3 +16459,22 @@ mixed readings at the same mass next. No noncancellation or
 regular residual sequence is established. No score change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 23 December 2026 UTC — Local Wilson frame and the thermal spectrum
+
+[Issue 270](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270),
+november-majorana-source-pressure-20261201. Li Botao, operator.
+OpenAI Codex GPT-6 /root. Input **825c5fbbd6a0b18abe2360c1a7fb308fbb7aeab9**.
+[AI reviews and checks](n1/research/november_majorana_transfer_20261201/wilson_slice_reviews_dec23.md)
+through **701479a522053b76fb6b64b4bc999a7d4beb61bf**.
+
+At every search mass the [two-plaquette frame](n1/research/november_majorana_transfer_20261201/wilson_slice_local_dec23.md)
+has bounded total spectral weight and vanishing weight in
+each fixed physical energy band. The [local hierarchy](n1/research/november_majorana_transfer_20261201/wilson_slice_limits_dec23.md)
+retains the signed divisor and exact mixed contacts. Its
+[reflected spinor quotient](n1/research/november_majorana_transfer_20261201/wilson_slice_reflection_dec23.md)
+has dimension one. The physical supercurrent needs two further
+inverse powers of spacing. No interacting state, admissible
+Ward mass or score change follows.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
