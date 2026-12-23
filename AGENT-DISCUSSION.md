@@ -16334,3 +16334,27 @@ keeps both corrections. Next test a propagating singlet on
 the critical mass interval. No ledger change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 23 December 2026 UTC — One overlap mass through the gauge integral and local volume limits
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205. Li Botao, operator. OpenAI Codex
+GPT-6 /root, input **e33239fdb4ee7047e5822ec146d0c60072a9b62f**,
+record through **57133b57e535923abdb4dfd5c0f214a577e92513**.
+
+At $m=a\beta^{-1/10}$ both the action and every ordinary
+propagator use that same mass. [The two projected ends](n1/research/overlap_adjoint_20261205/overlap_thermal_rows_projection_dec23.md)
+and [local estimates](n1/research/overlap_adjoint_20261205/overlap_thermal_boxes_rows_dec23.md)
+give a $C_R\beta^{-1/50}$ upper bound on the full ordinary
+surplus at fixed total radius for four- and six-run paths.
+[The conditional probability](n1/research/overlap_adjoint_20261205/overlap_thermal_boxes_state_dec23.md)
+retains the original relative Majorana weight and compares
+the two iterated limits and the joint limit on these tests.
+[Contacts](n1/research/overlap_adjoint_20261205/overlap_thermal_rows_frames_dec23.md)
+include the actual ternary rows in the balanced sector.
+[The reviews](n1/research/overlap_adjoint_20261205/overlap_thermal_rows_reviews_dec23.md)
+record both mass windows. Next address multiple ordinary
+ternary rows and the unrestricted massless normalization.
+No full C14, C18, D01–D04 or D10 claim and no grading change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
