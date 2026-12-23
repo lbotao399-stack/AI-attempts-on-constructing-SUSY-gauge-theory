@@ -62,8 +62,10 @@ splits for the four terminal edges.
    $$
    Retain every other slot and the complete signs. This is
    one subtraction per unordered pair, also if a third
-   equation hits the same cubic. There is no change on
-   any linear term.
+   equation hits the same cubic. At three hits (1) is a
+   sum of pairwise subtractions of norm at most four.
+   The pair projections need not be mutually orthogonal
+   and (1) need not be a projection. No linear term changes.
 
 For clarity, the removed scalar is a specified local
 equation contact. In the cubic the three positions are
