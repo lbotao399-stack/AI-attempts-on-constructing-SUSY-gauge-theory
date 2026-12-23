@@ -68,9 +68,16 @@ Consequently $D_{m,k} C^{-1}$ is skew.
 
 In the equation rows of $F_i$ and their internal corrections
 only, substitute $D_{m,k}$ for $D_m$. Call the resulting
-polynomial $F_{i,k}$. All its paths lie in positive time for
-small $a$, by (1) and the vanishing physical discretization
-error. It is gauge covariant with the very same ends.
+polynomial $F_{i,k}$. In particular with $V$ stacking the
+equation covectors $v^T$ and $\xi$ their odd tags, the factor
+inserted on this side before any integration is exactly
+$$
+ \exp\left(a^{-1/2}\xi^T V D_{m,k}\lambda
+      -\tfrac1{2a}\xi^T V D_{m,k} C^{-1} V^T\xi\right).
+$$
+There is no inverse in this polynomial. All its paths lie
+in positive time for small $a$, by (1) and the vanishing
+physical discretization error. It is gauge covariant with the very same ends.
 Both the action and the denominator still contain $D_m$.
 Use the same substitution in a reflected word by the
 termwise identity. The cross block of $D_{m,k} C^{-1}$ on
@@ -78,8 +85,9 @@ the two supports vanishes by range, and the corresponding
 untruncated entry with the two profiles is bounded by
 $C a^{-1}(127/128)^k$.
 
-For clarity the actual source-order matrix with two truncated
-equations and their internal subtraction has kernel
+Only **after integrating the fermions** at fixed links does
+the source-order matrix with two truncated equations and
+their internal subtraction acquire the kernel
 $$
  a^{-1}\big[D_{m,k}D_m^{-1}D_{m,k}-D_{m,k}\big]C^{-1}
        =a^{-1}D_{m,k}D_m^{-1}(D_{m,k}-D_m)C^{-1}.
