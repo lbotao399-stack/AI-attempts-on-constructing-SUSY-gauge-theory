@@ -31,8 +31,31 @@ from its assigned site. Keep the local tensors covariant.
 In a patch use the local gauge projection on the given
 polynomial before replacing each assigned slot. Expanding
 the local factors uses only boundedly many links and rows
-at every fixed order. The presence of these factors removes
-at most boundedly many bonds when selecting a long segment.
+at every fixed order. More explicitly distinguish the
+following two counts.
+
+* A carrier has a free adjoint index at the **large cell
+  corner**. A patch with no assigned slots has no such
+  index. With $h_i$ assigned slots its left derivatives
+  have $h_i$ local color indices. The $h_i$ equation
+  transports give precisely $h_i$ carriers, even when
+  different slots of that patch are at the same site.
+* Every unassigned gluino slot of the patch is still a
+  site row inside the Berezin integral. For a monomial
+  with $d_i$ such slots before assignment, $d_i-h_i$
+  rows enter the row count of [strips (1)](wilson_cell_strips_dec22.md),
+  blob **8b1b08810f3ba71ff450245649eeb9fdb91e2af6**.
+  To use that estimate expand the local coefficient at
+  fixed positions into its finitely many matrix entries
+  and deterministic unit site rows. The cost of these
+  rows is at most $C^{d_i-h_i}$, also at a tie. They
+  impose no transport to the large cell corner. All
+  their local link entries are other paths in that
+  estimate. It only uses the periods and spin comparison
+  here and does not use a physical spacing.
+
+The presence of these factors removes at most boundedly
+many bonds when selecting a long segment.
 All terminal Fourier tails and all nontrivial arms longer
 than $A=\lceil\beta^5\rceil$ are negligible after every
 position sum by that proof. Polynomial weights from the
@@ -260,6 +283,28 @@ remaining steps of [cells §§2–4](wilson_magnetic_cells_dec23.md).
    after both time sums in each pair and all spatial
    sums in its average. For each retained mode (2)
    evaluates all the pair and patch averages jointly.
+   To see the exact word at this point, fix a determinant
+   permutation and one Fourier mode. All remaining
+   nonpatch gluino slots have been used. The integrated
+   weight, apart from scalar signs, spin and color entries
+   and the ordinary and triple quadratures, is
+   $$
+    (36^{-4})^{v+w}
+       \left\langle
+         \prod_{i=1}^{v} Q(\varphi_i;p_i,q_i)
+         \prod_{j=1}^{w}Y_j
+       \right\rangle .
+   $$
+   Here $v$ is the number of clover pairs after the
+   possible current contraction and $w$ the number of
+   patches. Use $Q$ of [spectators §1](wilson_magnetic_spectators_dec23.md)
+   and $Y_j$ of local words §2 with the identified
+   mode weights at physical arguments. No equation,
+   cubic or Taylor factor is left inside these brackets.
+   They contain **one** joint Berezin integral, with
+   all unassigned patch rows including contractions
+   between different patches. Local words (2) is the
+   step that gives the product of scalar limits.
    Each patch contributes the free Wick scalar there
    with $a^4=36^{-4}b^{-4}$, and each clover pair gives
    its $K_1$ entry with a single four-volume. This is
