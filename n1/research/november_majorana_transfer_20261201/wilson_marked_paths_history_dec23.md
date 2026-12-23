@@ -117,49 +117,86 @@ even on consecutive active slices.
 
 ## 2. Summing the labels
 
-For the high labels we use a separate estimate. Fix every
-translate first. By [thermal grid (5) and its proof](wilson_thermal_grid_dec20.md),
-blob **8c45fdeec5f3b5dd1b1257ddb971fe15993f78a5**,
-keeping only $k_e\ge\beta$, the coefficient is bounded by
+For high labels fix a single time and a single translate.
+Let $M$ now denote its multiplication, before averaging. For
+the set of edges with $k_e\ge\beta$ we prove the single-slice
+bound
 $$
-             C_J^p
-             \exp\!\left(-c
+ \boxed{\displaystyle
+ \| Z_1^{-1/N}G^\dagger M G\|_N
+    \le C_J^{p_t}\exp\!\left(-c
                    \sum_{\substack{e\ {\rm edges}\\ k_e\ge\beta}}
-                       L_e k_e\right).                             \tag{3}
+                       L_e k_e\right).}                             \tag{3}
 $$
-Indeed its threshold $h_N\le\beta$ eventually. Apply its
-change of variables only to the indicated high edges.
-The coherent resolution, the continued magnetic and auxiliary
-weights and the kinetic electric estimate charge one term
-per **selected fine bond**. The unselected entries have norm
-one or less and the remaining data on this slice are unchanged.
-Each half uses its neutral $2N$-norm. The proof uses no
-unoccupied gap and uses the common length only to count
-the shifted bonds on each edge. In the present lists that
-count is $L_e$, and $k_e\log(1+k_e/\beta)\ge k_e\log 2$.
-Summing the fixed-translate estimates with absolute weights
-costs at most one. This proves (3).
+We give the reduction of [thermal grid (5)](wilson_thermal_grid_dec20.md),
+blob **8c45fdeec5f3b5dd1b1257ddb971fe15993f78a5**,
+to one time. In the kinetic representation $G=W K^{1/2}P_{\rm G}$
+the only integration variable to be changed is the middle
+spatial configuration $U$ of this product. Each of the two
+exterior kinetic variables is held fixed. Thus no operator
+at another time needs to be continued.
 
-In (1) one can use the low bound alone when all labels are
-below $\beta$. For lists with high labels it is useful to
-keep a full small factor per **other** active slice. To see
-this directly, write the trace in kinetic centering with
-one factor
+Orient each high edge positively by taking the corresponding
+unitary dual entries if necessary. Expand its product in
+single-bond entries and resolve each left vector by the coherent
+identity of [static forest §3](wilson_static_forest_dec20.md),
+blob **ef3caebca8ce644d4a52e2feec0eb4059a22662e**.
+On a selected fine bond $j$ in edge $e$ this and the intermediate
+state sum cost at most $(1+k_e)^2$. With the resulting
+constant anti-Hermitian generator $X_j$ perform the left
+change $U_j\mapsto\exp(z v_j X_j) U_j$ with
+$v_j=\kappa\log(1+k_e/\beta)$. Use the dual generator for a
+conjugate entry. No selected bond is used on another edge of
+the list. At $z=\mathrm i$ the selected coherent entry
+therefore gains $e^{-k_e v_j}$ relative to its unit bound.
+Neither the other entries nor the scalar and row coefficients
+change. They may be merely measurable in the remaining links.
+
+For clarity let $\mathcal C_z$ be this pullback on the middle
+variables and put
 $$
-     Z_1^{-1/N}G^\dagger M G
+          A_z=W\mathcal C_z K^{1/2}P_{\rm G}
 $$
-per time. By polar decomposition its $N$-norm equals the
-left side of (2). At each slice containing a high label apply
-the two-half estimate of (3) on that slice only, as a bound
-on this $N$-norm. The two continued halves have $2N$-norms
-as above and the middle bounded matrix is unchanged on the
-selected fine bonds. At all other active slices use (2).
-This gives the product of the high bounds on the high
-slices and the factors $C\epsilon_B$ on the other active
-slices. Equivalently the time-by-time estimate follows by
-inserting both real half factors at every unshifted slice
-before the continuations. Thus no square root of $\epsilon_B$
-is lost.
+with $W$ at **real** links. In a matrix element of the
+continued integral the kinetic factors are
+$A_{\bar z}^\dagger$ on the left and $A_z$ on the right.
+The middle multiplication contains the changed entries
+and the ratio of the continued scalar weight $v(U)w(U,Y)$
+to its real value. The matrix of the joint rows is at
+$Y$ throughout. This identity follows by Haar invariance
+for real $z$, then by the analytic half-kernel convergence
+of [electric (7)–(8)](wilson_static_electric_dec20.md),
+blob **e080d072a2c3aa079791cfacca64f0b786e923e4**.
+For fixed cutoff the scalar weights and representation
+entries are holomorphic and bounded on compact parameter
+sets, and the unselected Borel data are fixed under the
+change. In the ratio use $v(U)$ for the magnetic weight,
+distinct from the scalar shifts $v_j$.
+
+By $W^\dagger W=B$ the two $2N$-norms of $A_{\pm\mathrm i}$
+are exactly those of $B^{1/2}\mathcal C_{\pm\mathrm i}
+K^{1/2}P_{\rm G}$. Apply electric (7) in the neutral sector.
+The scalar ratio costs $\exp(C\beta\sum_j v_j^2 e^{4v_j})$
+with the sum over selected bonds by the second derivative
+argument in thermal grid §2, assigning each face to a bond
+of largest shift on it. The real auxiliary density bounds
+the middle rows by $C_J^{p_t}$. Hölder for the two halves
+and that multiplication cancels $Z_1^{1/N}$. The log price
+per selected bond, beyond the row bound, is at most
+$$
+    -k_e v_j +2\log(1+k_e)+C(1+\beta\epsilon_N^2)
+                         +C\beta v_j^2 e^{C v_j},
+$$
+where $\epsilon_N\to0$ is from electric (7).
+For $\kappa$ small the last term is at most $k_e v_j/4$,
+since $\log(1+x)\sqrt{1+x}/x$ is bounded for $x\ge1$.
+For $k_e\ge\beta$ and large $N$ the other positive terms
+cost at most $k_e v_j/4$. Summation proves (3).
+Averaging in the translate preserves it by the triangle
+inequality. By polar decomposition the left norm equals
+the sandwiched norm in (2). Use (3) on slices with a high
+label, (2) on the other active slices, and Hölder over
+the $N$ times as in §1.
 
 Each edge contributes the multiplicity $(1+k_e)^{3+u}$.
 Summing below $\beta$ costs at most $C_u\beta^{4+u}$ per
