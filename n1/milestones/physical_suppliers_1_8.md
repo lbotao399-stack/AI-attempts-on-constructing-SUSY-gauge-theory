@@ -54,13 +54,16 @@ of the number of estimates, documents, programs and passing assertions.
    coefficients on singular fields. No absolute high inverse moment
    or replacement vacuum is allowed.
 2. At arbitrary fixed numbers of equation and gluino rows and in the
-   presence of bounded physical gauge observations, give bounds by
+   presence of bounded physical gauge observations, including bounded
+   functions of any fixed finite list of terminal lattice paths, give bounds by
    explicit physical test seminorms and common distributional limits on
    smooth joint tests, including the mixed contacts and the entire
    equation self-contact prescription. Retain both chiralities, a
    nonzero mixed determinant and an estimate in the ordinary surplus
    sector beyond one pair. Identify the allowed gauge observations and
-   prove their limits on the same sequence.
+   prove their limits on the same sequence. Use a declared physical
+   grid, its paths and their common subdivision. Arbitrary varying
+   bounded functions of all the fine links are outside this leaf.
 3. In the surplus sector one may use the unmodified elementary rows
    throughout. A second admissible **intermediate** result uses the
    original massless vacuum with valence markers on the inserted rows.
@@ -128,6 +131,32 @@ E10.2 retains both renormalized field equations in one continuum source
 functional, all arbitrary composite contacts and their justified use in the
 current-channel substitution. An identification obtained by differentiating
 the entire tagged density does not establish every separate contact.
+
+## Assignment of the original acceptance clauses
+
+Numbers refer to the acceptance list in the unchanged parent record.
+Every restriction in the middle column must be removed in the last
+column insofar as the original statement requires it. The last column
+includes agreement with the first on their common domain. The original
+dependencies continue to apply to the parent.
+
+| Clause | First leaf | Remaining leaf |
+|---|---|---|
+| D02, 1 | Physical bounds and limits at each fixed elementary degree, with the stated gauge probes and allowed bare or marked rows | All higher joint coefficients, including zero-mode saturation, on the target trajectory with the convergence or tightness required by D04 |
+| D02, 2 | Use the full undivided polynomial on this domain | Keep the full polynomial on every other required source, including the four bare saturating rows |
+| D02, 3 | Give the degree, test and separation controls on this domain | Give them on the whole required family without hidden cutoff or volume factors |
+| E07, 1 | Bound the actual collar contribution or prove its required signed cancellation if present in the elementary variation | All required physical sources, couplings and growing support sums |
+| E07, 2 | Include the reconstruction variation if present, with its actual low-energy weighting on this domain | Complete source-weighted reconstruction comparison including rough boxes |
+| E07, 3 | Retain the full extra gauge force if present in the elementary defect | Its complete comparison to continuum curvature in the same normalized functional |
+| E07, 4 | Differentiated Majorana terms and backreaction, including the first surplus, and all actual regulator replacements for clauses 1–4 on this domain | Every remaining contribution on the physical source family, including regulator replacements, critical matching and mixing as required for the physical limit |
+| E10, 1 | Separate action derivatives in the bare gauge equation, including the Majorana terms | Both renormalized equations in one continuum source functional |
+| E10, 2 | Ordered bare gauge contacts on the specified elementary family | Every contact beside arbitrary physical composites |
+| E10, 3 | No substitution is credited | Justify current-channel equation replacement with only the prescribed contacts |
+
+For each route, count a shared calculation only as an input. D02.1
+requires its own limit without an extra insertion, E07.1 the additional
+defect estimate and Ward variation, and E10.1 the separate moments and
+Hessian. A common bound, file or route label earns no independent credit.
 
 ## Four separate assessments to check
 
