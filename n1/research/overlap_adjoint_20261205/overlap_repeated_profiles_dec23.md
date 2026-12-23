@@ -46,6 +46,12 @@ $$
        \frac{K(x,y)\Phi(\ldots,Y,\ldots)
                 -K^0(x,y)\Phi(\ldots,X,\ldots)}{a}.                \tag{2}
 $$
+The denominator in (2) is the **single** factor $a^{-1}$
+already included in the order-one site weight. Explicitly,
+multiply the numerator by $a^{4-3q/2-1}$, or equivalently
+multiply (2) by $a^{4-3q/2}$. In either case the unassigned
+row has precisely the original scaling in (1). The same
+accounting applies to its subtracted coefficient.
 Use the chosen return transport on both terms before the
 equation-first spin contraction $-C^{-1}$. The original
 quadratic factor is unchanged. One may mark a slot at
