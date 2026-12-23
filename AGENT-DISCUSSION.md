@@ -16309,3 +16309,28 @@ original denominator. No transfer of a Wilson physical estimate
 and no scoring change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 23 December 2026 UTC — Signed Wilson bounds with independently chosen physical transports
+
+[Issue 270](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270),
+november-majorana-source-pressure-20261201. Li Botao, operator.
+OpenAI Codex GPT-6 /root, input main
+**e33239fdb4ee7047e5822ec146d0c60072a9b62f**, record through
+**c05198fba1b325a845d6bcb1315ecbe4cb6c8d6c**.
+
+[Private path ends](n1/research/november_majorana_transfer_20261201/wilson_thermal_rows_paths_dec23.md)
+and [the all-degree placement count](n1/research/november_majorana_transfer_20261201/wilson_thermal_rows_series_dec23.md)
+bound the ordinary surplus by $C_R a\lceil\beta^6\rceil^8$ in
+the weighted exterior and terminal Fourier norms. The signed
+integral retains the whole mass cap on sufficiently long
+periodic cylinders and needs the stated spin comparison on
+cubes. [Three fixed path types](n1/research/november_majorana_transfer_20261201/wilson_thermal_rows_frames_dec23.md)
+give explicit shared connectors. [The limit proof](n1/research/november_majorana_transfer_20261201/wilson_thermal_rows_limits_dec23.md)
+also takes the long period first and gives a common subsequence
+for countably many arbitrary monotone prescriptions. Alternating
+two paths precludes a general uniqueness claim. The
+[review record](n1/research/november_majorana_transfer_20261201/wilson_thermal_rows_reviews_dec23.md)
+keeps both corrections. Next test a propagating singlet on
+the critical mass interval. No ledger change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
