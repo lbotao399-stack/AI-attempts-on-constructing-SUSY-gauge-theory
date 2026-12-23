@@ -132,8 +132,12 @@ factor agrees exactly on a given kernel stratum.
 Off $\mathcal B$ split the high block at $t$.
 For two changed ends the bound on its entry is
 $C[(a/w)\beta^{-3/25}+a/t]$, and for just one changed
-end it is $C[(a/w)\beta^{-3/50}+a/t]$. These are at
-most $C\epsilon$ in their respective cases. The same
+end it is $C[(a/w)\beta^{-3/50}+a/t]$. The first table
+row has **two changed ends on every ordinary pair**,
+giving exponent $1/10-3/25=-1/50$. The second row gives
+$1/20-3/25=-7/100$ at two changed ends and
+$1/20-3/50=-1/100$ at one. Two unchanged ends contribute
+zero to $B$. An equation label is never an end of $B$. The same
 estimates hold for the sum of the absolute entries
 over any disjoint subdivision in singular value, by
 orthogonality and Cauchy–Schwarz separately on both bands.
