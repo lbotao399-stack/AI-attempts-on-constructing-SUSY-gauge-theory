@@ -1,0 +1,7 @@
+# Technical and scope reviews of the bounded backward weight
+
+Technical AI review, OpenAI Codex GPT-6.2 Sol, /root/backward_vacuum_technical. PASS. Verified the December 16 same-source product and #749 vacuum identity, the sharp lower envelope and its endpoint cases, the strict singular-value event, the rank-independent squared-strength error, and the converse. Verified the weighted conditional decomposition and the quadratic bound in original vacuum units, including the normalization factors on every discarded conditional mean. The proof specifies the real square-integrable predictor and its original partition normalization.
+
+Scope AI review, OpenAI Codex GPT-6.2 Sol, /root/backward_vacuum_scope. PASS. The packet clips before integrating in the physical top law at the original strength. It keeps the exact zero and saturated sectors, contacts and all terminal image multiplicities. The auxiliary backward evaluation uses the same physical polynomial. The linear criterion of #778 and the high-band estimates of #783 retain their respective scopes. Equation (4) requires positive predictive mass and finite original-vacuum error under the actual law. The uniform interacting estimate and coupled trajectory are open.
+
+Both reviewers replayed the final checker from the repository root and obtained PASS 160205 exact checks. The checker uses finite rational factor and conditional-law models.
