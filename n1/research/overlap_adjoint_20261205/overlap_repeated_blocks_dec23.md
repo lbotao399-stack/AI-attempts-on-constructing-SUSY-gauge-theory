@@ -194,17 +194,67 @@ higher block is supplied only by a residual equation, and
 is ignored in taking subsets for (4) of the prescription.
 Thus every full assignment still has its original sign.
 
+Fix all monomials and the injections of the ordered
+equation labels into the ordered gluino slots. Every
+injection is allowed that respects the contact deltas,
+including assignments to gluinos created by differentiating
+a link, assignments to either endpoint of a differentiated
+kinetic kernel and to the remaining slot of a shifted
+bilinear. The $q$ equations assigned to a higher block
+identify their sites with their selected slots. They have
+no additional independent sums after those slots have
+been located. At a block with $v$ displayed slots each
+assignment and remaining pairing falls into exactly one
+of the cases
+$$
+             v=q+l+2i,\qquad q,l,i\ge0,\qquad v\le p+2 ,
+$$
+where $i$ counts within-block contractions. Each of
+these last $i$ pairs is left intact and bounded with
+the residual contraction estimates. The parity of $v$
+is the parity of $p$. The number of choices for the
+injection and pairing is bounded in terms of $k,Q,n$
+alone. A curvature produced in a gluino shift, even one
+of several in the same monomial, is part of the block's
+local link coefficient. It has neither an independent
+site sum nor a free corner transport. Its $1/g$ factor
+costs a power of $\beta$. At an uncontracted force use
+the same coefficient bounds as in §1. None of these
+internal curvatures is a moving clover of the placement
+count.
+
 For a vertex of length $p\ge2$, with $q$ assigned equations
 and $l$ slots matched to other vertices, its exponent is
 $-p/2+3q/2$. Relative to $4-3l/2$ the possible loss is
 $$
                   4+p/2-3(q+l)/2\ \le\ 4+\lceil p/2\rceil.
 $$
-This includes every remaining internal pair. Hence
-[the component estimate (2)](overlap_repeated_bound_dec23.md)
-gives two powers of $a$ on each nontrivial component
-using the enlarged degree count. Positions at these
-components are fixed first. On an isolated higher block
+This includes every remaining internal pair.
+
+For a connected field component choose one first position
+at cost $C a^{-4}$. Each of its higher blocks has all
+profile sites and all additional kernel and gluino sites
+within polynomially many fine steps of its first position.
+Follow the other vertices on a spanning tree of actual
+field pairs. Every such pair has polynomial range, so
+the count beyond this first choice is polynomial in
+$\beta$. The sum of the external slot counts $l$ is
+twice the number of intervertex edges. Thus for higher
+blocks of lengths $p_i$ in this component, and actual
+decorations $z'$ of the ordinary singlets, the exponent
+before any Taylor operation is bounded below by
+$$
+     4(t-1)-3e-2z'-3h'
+         -\sum_{i\ {\rm higher\ blocks}}(4+\lceil p_i/2\rceil).
+$$
+The integer on the right is the negative of the modified
+$j$ plus $2(z-z')$. At $j\ge-1$ the field remainder
+gains $j+2$, and at $j<-1$ the displayed exponent alone
+is sufficient. This proves the two-power gain also for
+a component connecting two different higher blocks
+through several slots at one spectator.
+
+Fix these positions first. On an isolated higher block
 the free anchor costs $Ca^{-4}$, the other positions
 only powers of $\beta$, and (2) supplies
 $5+\lfloor p/2\rfloor$ powers of $a$. The net exponent
@@ -217,8 +267,15 @@ the isolated block necessarily has $q\ge1$ by parity.
 All equation paths there are fixed sinks. The other
 one-hit, three-hit and clover positions obey exactly the
 integrated count in §§2–3 of the repeated estimate, with
-these fixed paths added. Their exponents are nonnegative
-apart from polynomial costs. There is no need to invoke
+these fixed paths added. Indeed all paths assigned to higher
+blocks now have fixed endpoints, even if several endpoints
+coincide. Any moving group near a fixed endpoint is attached
+and costs at least one power. Every unattached group must have
+two or more members. An unattached pure clover pair has
+zero exponent, larger pure clover groups gain powers, and
+any group with a one-hit mark gains at least one power by
+the proximity jet or its raw count. No such jet can depend
+on a higher-block profile argument. There is no need to invoke
 an asymptotic value in a surviving clover pair or triple
 here. Every term has gained a power from a higher block.
 
