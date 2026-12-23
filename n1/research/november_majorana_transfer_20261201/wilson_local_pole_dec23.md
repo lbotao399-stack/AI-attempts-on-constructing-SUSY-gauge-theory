@@ -53,8 +53,11 @@ $\gamma_5 D\gamma_5=D^\dagger$, immediate from the signed shifts
 and Clifford relations, and cyclic cancellation of the two charges.
 There is no doubling of the Majorana field.
 
-All terms after the overall minus are nonnegative for the chosen
-test. The good-event density has mass $1-o(1)$ and is nonnegative
+After the good-event replacements, the retained cross terms (2)
+are nonnegative after the overall minus for this test. Residual
+disconnected factors from the polynomial Wick terms have already
+been included in the error, without assigning them a sign.
+The good-event density has mass $1-o(1)$ and is nonnegative
 by [the signed comparison](wilson_orbit_signed_dec22.md).
 On that event [the inverse inequality (2)](wilson_current_products_pole_dec23.md)
 gives $\operatorname{Re}D^{-1}(x,x)\ge1/8$ as a twelve-dimensional
