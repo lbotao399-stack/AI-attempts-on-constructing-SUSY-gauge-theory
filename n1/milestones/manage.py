@@ -1307,7 +1307,13 @@ WARD_PINS = {
     'project.json': '89ae5734ff198cd00871a9195fda4678766bf99e',
 }
 WARD_PLAN = '680f262861aad380d5eed4ce65ece0981bd57d8a'
-WARD_CODE_REVIEW = None
+WARD_CODE_REVIEW = {
+    'reviewer': '/root/map110_implementation',
+    'candidate': '82ab7fab202f0030ca7fbc897f329a1fbf8c7238',
+    'commit': '24f96ec8fe6ef3730edddba4e0c4fcc75cf5de86',
+    'path': 'n1/milestones/ordered_ward_implementation_review_1_10.md',
+    'blob_sha': '05d7e000afc2c553e0e212f1d410cdb95782a415',
+}
 
 
 def ward_baseline(name):

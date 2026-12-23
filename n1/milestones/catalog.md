@@ -10,7 +10,7 @@ Each atomic gate earns its weight times its grade on each route. Default grades:
 
 **97 atomic gates within 75 stable milestone identifiers.**
 
-**Assessment state:** proposed. Scoring revision: Separate fixed-order covariant difference products, repeated complete breakings, the local displacement, the odd bracket comparison and their joint ordered Ward estimate. Preserve every prior endpoint and require identical credit on the inherited evidence.
+**Assessment state:** reviewed. Scoring revision: Separate fixed-order covariant difference products, repeated complete breakings, the local displacement, the odd bracket comparison and their joint ordered Ward estimate. Preserve every prior endpoint and require identical credit on the inherited evidence.
 
 [Frozen map 1.9.0](history/map_1_9_0/assessment.json) · [Ordered Ward criteria](ordered_ward_1_10.md) · [Independent decisions](ordered_ward_scope_1_10.md)
 

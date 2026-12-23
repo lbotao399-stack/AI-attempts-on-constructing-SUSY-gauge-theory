@@ -2,7 +2,7 @@
 
 **75 concrete milestones · 100 points · version 1.10.0 · assessed 2026-12-23.**
 
-**Map 1.10.0: graded credit; assessment state: proposed.**
+**Map 1.10.0: graded credit; assessment state: reviewed.**
 
 Separate fixed-order covariant difference products, repeated complete breakings, the local displacement, the odd bracket comparison and their joint ordered Ward estimate. Preserve every prior endpoint and require identical credit on the inherited evidence.
 
