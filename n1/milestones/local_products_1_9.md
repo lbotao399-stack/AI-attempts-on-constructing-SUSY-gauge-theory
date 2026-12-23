@@ -70,7 +70,10 @@ discharge a leaf. Identify any physical mass limitation.
 
 The three first leaves have the following **additional** requirements.
 Shared elementary inputs or a closure under D02.1 or E07.1 do not
-themselves discharge any of these requirements.
+themselves discharge any of these requirements. For all three
+leaves the prior route-specific results are inputs only. They
+receive no second award. An estimate on one route requires its
+own proof or an explicit verified comparison on another.
 
 ## 3. D03.1 — Local gluino composites as spacetime distributions
 
@@ -117,7 +120,8 @@ transformation or current-algebra credit.
    in that identity. Show locality relative to the specified
    exterior transports. An elementary breaking estimate with
    no such composite spectators cannot settle this clause.
-   No second current is required.
+   The elementary-word defect and Ward clauses already assessed
+   under E07.1 earn no credit here. No second current is required.
 
 E12.2 requires the full renormalized supercurrent transformation
 on every physical generator and all allowed products, the complete
@@ -148,7 +152,10 @@ E13.2 requires the entire renormalized multi-current hierarchy
 on the target physical trajectory, including all overlapping
 limits and identification of the current-current contact with
 the stress tensor, gauge, derivative, improvement and possible
-surface terms. The local distributional result alone gives no
+surface terms. The complete original current-current contact
+and every extension must agree in the same prescription on
+their common physical domain, including after any change of
+method. The local distributional result alone gives no
 Hilbert-space charge algebra.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao. This proposal
