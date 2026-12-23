@@ -205,6 +205,27 @@ Every term so treated is at most $C a^{1/2}\beta^D$
 times the stated seminorm. In particular no estimate
 for a clover–clover pair was replaced by zero.
 
+### One surplus equation
+
+For $k=l+1$ substitute $p=h+q-1$ into (2) for the breaking.
+The four exponents in order $q=0,1,2,3$ are
+$$
+       2h-5/2+2e,\qquad 2h-1+2e,\qquad
+       2h-1+2e,\qquad 2h+1+2e .
+$$
+The first requires $h\ge1$. At $h=1$ the lone patch
+occurrence forces $e\ge1$ as above. Thus the first
+power is at least $3/2$. In the middle two the only
+power below one is $-1$ at $h=e=0$, where the just
+proved mixed-pair or triple gain is two powers.
+The fourth is already at least one. This proves
+hierarchy (5), including all residual minors.
+In particular at $n=0$ neither of the two exceptional
+pairings is possible. With $q=1$ the assigned site
+would be a singleton. With $q=2$ the one mobile
+ordinary gluino would have to lie in a component
+with a fixed occurrence, contrary to $e=0$.
+
 ## 4. The actual zero-power terms
 
 We may return to the full sums at the three choices in

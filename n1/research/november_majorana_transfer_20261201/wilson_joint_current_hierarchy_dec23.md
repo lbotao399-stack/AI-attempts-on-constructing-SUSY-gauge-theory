@@ -149,8 +149,20 @@ also holds with **no** Taylor operations. For $H_S$ at
 $k=l+1$ and $H_B$ at $k=l+3$, without patches the
 corresponding raw limits already hold by current limit §1.
 
+In particular $H_B=o(g)$ when $k\ne l+3$ in this
+prescription. In the one-surplus case the sharper bound is
+$$
+  k=l+1:\qquad \boxed{\displaystyle
+     \mathcal A_s(H_B)+\mathcal A_s(H_B/H_\emptyset)
+                  \le C a\beta^D\|\Phi\|_{C^M}.}                    \tag{5}
+$$
+This holds with all the patches and any $n$. When $n=0$
+there are no Taylor operations of either type, so (5)
+uses only the original equation–equation subtraction.
+There is no raw bound (5) for unrestricted $n$ by the pole (2).
+
 [The counting argument](wilson_joint_current_count_dec23.md)
-proves (4). [The Ward identity and restrictions](wilson_joint_current_ward_dec23.md)
+proves (4)–(5). [The Ward identity and restrictions](wilson_joint_current_ward_dec23.md)
 give its action on general joint tests. In particular a single
 current survives on an equation contact without requiring a
 change to the six-plane covariance. This is an assertion about

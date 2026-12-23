@@ -139,6 +139,13 @@ def powers():
             if front == "S" and not q:
                 offset = -4
             check("placement exponent", full == p + 3 * h + 4 * excess + offset)
+            if front == "B" and p == h + q - 1:
+                by_hit = (4 * h - 5, 4 * h - 2, 4 * h - 2, 4 * h + 2)
+                check("one surplus equation", by_hit[q] + 4 * excess == full)
+                gain = 4 if q in (1, 2) and h == excess == 0 else 0
+                check("one surplus gain", full + gain >= 2)
+                if gain:
+                    check("one surplus needs explicit clover", n > 0)
             if full > 0:
                 continue
             check("all mobile pairs", excess == 0)
