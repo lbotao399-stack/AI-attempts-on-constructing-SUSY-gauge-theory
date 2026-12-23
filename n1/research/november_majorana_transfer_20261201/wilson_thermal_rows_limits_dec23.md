@@ -31,7 +31,7 @@ $$
       \mathcal I\!\left[
          \prod_{i=1}^k
               (R_{i,v_i} C^{-1}R_{k+\pi(i),v_i}^T)
-                      \right](W).                                   \tag{1}
+                      \right]\!(W).                                   \tag{1}
 $$
 Here $j$ is the cutoff of the target, the product is of
 the requested component entries, $C^{-1}$ uses the given
