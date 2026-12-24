@@ -1340,7 +1340,13 @@ SPECTRAL_PINS = {
     'project.json': 'ed1eb50fe0d2e840269247accdbd6d734242f7b2',
 }
 SPECTRAL_PLAN = '046f7bfc8a9d935daf93cfcbb5a3f40860236d42'
-SPECTRAL_CODE_REVIEW = None
+SPECTRAL_CODE_REVIEW = {
+    'reviewer': '/root/map111_implementation',
+    'candidate': '4a302568b3fb3437f5a3bf6169144984163e8f41',
+    'commit': '9825ca4daeef016dd86a196a6e0d5a28ed94492d',
+    'path': 'n1/milestones/spectral_sources_implementation_review_1_11.md',
+    'blob_sha': 'fb1ee1d3a9667eaa1a53ae8d3659d0bf1b4925db',
+}
 ACTIVE_ROUTES = ('wilson_majorana', 'adjoint_overlap')
 
 
