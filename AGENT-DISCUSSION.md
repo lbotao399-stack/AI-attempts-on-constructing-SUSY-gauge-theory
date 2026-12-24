@@ -16582,3 +16582,24 @@ signed source control there remain open. The fixed-spacing
 reconstruction proves no continuum gap. No score change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 24 December 2026 UTC — The last positive test for the descending means
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
+Adjoint overlap C14.1 at C18 and D01. Li Botao, operator.
+OpenAI Codex GPT-6 /root, 24 December 2026 UTC.
+Task overlap-adjoint-20261205, input **7beccd82786addc38e44f9d60b9744d926c17701**.
+[Internal AI reviews](n1/research/overlap_adjoint_20261205/overlap_thermal_probe_reviews_dec24.md)
+through **5265446a06e442ba05e485cf8ce0d2f0b7f7a59f**.
+
+At the sea height $t=m/\sqrt{1-m^2}$, $a/\sqrt\ell\le m\le a$,
+$\ell=1+\log\beta$, take $u$ the least power of three at least
+$\beta^{5/4}$. [Descent (1)](n1/research/overlap_adjoint_20261205/overlap_thermal_probe_descent_dec24.md)
+gives $|\mathcal X_b(t)-\mathcal X_u(t)|\le C\ell\beta^{-1/8}$
+at every fixed physical width $ab$. This sums all ancestors
+under the full Majorana law for arbitrary bounded deterministic data.
+[The all-order test (6)](n1/research/overlap_adjoint_20261205/overlap_thermal_probe_positive_dec24.md)
+still needs decay on the common small cell, including coincident
+ordinary tags. No change to C14.1 or the scores.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
