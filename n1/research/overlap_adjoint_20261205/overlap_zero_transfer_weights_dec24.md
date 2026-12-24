@@ -63,16 +63,16 @@ binomial formula. This proves (3) also at exact zeros.
 Where $g_k>0$ distribute $d_k(w)$ among the laws by
 the factors $p_{2l}/g_k$ for $0\le l\le k$. Take zero
 otherwise. For each $l$ denote the fraction of $P_{2l}$
-retained by $\alpha_l$. For $\alpha_l\ge e^{-N^3/\beta^2}$
-the normalized piece is gauge and translation invariant
-and satisfies laws (2) at count $l$. Apply descent (1).
-All smaller pieces together have $W_k$ mass at most
+retained by $\alpha_l$. On $\{p_{2l}>0\}$ the multiplier
+$d_k(w)/g_k$ is at least $(1+3V/w^2)^{-k}$ by (3).
+Hence
 $$
-   e^{-N^3/\beta^2}(1+3V/w^2)^k\le e^{-N^3/(2\beta^2)}
+ \alpha_l\ge(1+3V/w^2)^{-k}\ge e^{-N^3/(2\beta^2)}
 $$
 since $\log(1+3V/w^2)\le C\log N$ and $k\le N^2$.
-Their conditional squared counting norm averaged over
-site rotations is at most $5/4$ by descent §3.
+Every normalized piece is gauge and translation invariant
+and satisfies laws (2) at count $l$. Apply descent (1)
+to each piece and take their convex combination.
 Thus (2) has no combinatorial factor for possible choices
 of the marked quartets.
 
