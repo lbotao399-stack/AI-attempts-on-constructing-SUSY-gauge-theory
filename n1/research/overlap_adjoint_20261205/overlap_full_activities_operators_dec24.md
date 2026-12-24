@@ -62,8 +62,8 @@ gauge response would leave the entire order-one gauge tensor.
 Subtract the 68 lattice representatives with these **exact**
 readings of $\log\rho_b$ on the left of (1). The remainder
 has all 68 tests zero by the left inverse, with the whole
-source family, every higher degree and the finite-volume
-terms unchanged. The local jet bound on the subtraction is
+source family and every higher degree unchanged. All finite-volume
+dependence stays in the readings and the remainder together. The local jet bound on the subtraction is
 at most $C(1+\beta)$ including the vacuum per site, since
 each representative has fixed finite support per site.
 For the input of the next integration use the exact
