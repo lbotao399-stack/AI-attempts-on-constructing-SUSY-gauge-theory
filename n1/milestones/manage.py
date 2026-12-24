@@ -1348,7 +1348,13 @@ SPECTRAL_CODE_REVIEW = {
     'blob_sha': 'fb1ee1d3a9667eaa1a53ae8d3659d0bf1b4925db',
 }
 MEANS_PLAN = '7b7845ef2c1ed8b5a2253788625b7b180ac472db'
-MEANS_CODE_REVIEW = None
+MEANS_CODE_REVIEW = {
+    'reviewer': '/root/folded_review',
+    'candidate': '79eebb00f0860708c5f53855d6cd0c67ba3d32b8',
+    'commit': '0f4738a29926941e3733f99d33ff1cdac5d9ae3d',
+    'path': 'n1/milestones/overlap_means_implementation_review_1_11.md',
+    'blob_sha': '3b2658f2045486db5bc36b7eb2be7452867f2495',
+}
 ACTIVE_ROUTES = ('wilson_majorana', 'adjoint_overlap')
 
 
