@@ -253,9 +253,26 @@ def chain():
                                       carry(h//3, tuple(t for t in s if t[0] < h)))
             return act(n, [i for g, i in s if g == h], w, (h+1)*inv(2*h))
 
+        @lru_cache(None)
+        def physical(h, s):
+            # Independent ordinary source ket after a right word.
+            # Moving the right k through the left n costs (-1)^(nk).
+            n = 8 if h == 1 else 4
+            w = v if h == 1 else push(8 if h == 3 else 4,
+                                      physical(h//3, tuple(t for t in s if t[0] < h)))
+            ids = [i for g, i in s if g == h]
+            k = len(ids)
+            z = act(n, ids, w, (h+1)*inv(2*h))
+            return {bits: c*sign(k*(k-1)//2+k*bits.bit_count()) % P
+                    for bits, c in z.items()}
+
         for positions in loops(len(tags)):
             selected = tuple(tags[i] for i in positions)
-            equal("joint words", read(4, carry(9, selected)), expand(selected))
+            coeff = read(4, carry(9, selected))
+            equal("joint words", coeff, expand(selected))
+            k = len(selected)
+            equal("ordinary-source parity", read(4, physical(9, selected)),
+                  pow(I, k-k % 2, P)*coeff)
 
 
 if __name__ == "__main__":

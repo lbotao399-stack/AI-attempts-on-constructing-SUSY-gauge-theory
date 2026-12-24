@@ -87,29 +87,42 @@ the sign of bringing that slot to the right end.
 For an insertion on the **right** of any later fields use
 the operator column $\mathrm i(X-d_h C^{-1}X^\dagger)$ at
 width $h$. To evaluate a word ordered from coarsest to finest,
-start with the finest ket. At each level act with that level's
+start with the even physical ket. At each level act with that level's
 word, in its displayed order, then apply (2) to reach the next
 level. Pair the last vector with its own $\Omega_+$. An arbitrary
 original order uses the sign of the stable sort of the odd
 letters. These are rules for the undivided integral.
 
-To verify them at one level, (1) evaluated on a word of length
-$n$ in field order is $\mathrm i^n$ times the matrix element
-of the corresponding product of $X-d_h C^{-1}X^\dagger$
-against the ket. This follows by moving adjoints through that
-word as in occupied words §2. With earlier insertions of total
-degree $k$, evaluate the remaining word in **field** order
-throughout, so the already absorbed letters supply
-$\mathrm i^k$. The polynomial for further source substitutions
-is then the one with the factor $\mathrm i^n$ stripped off.
-The kernel rule is unchanged on such polynomials. In fact
-a Gaussian pairing of two new field letters contributes the
-negative of the source covariance, canceled by
-$\mathrm i^{-2}=-1$ on stripping the factor. This proves
-the recursion also for a ket of odd parity between two marks.
-Equivalently a ket with $k$ earlier fields can be tested by all
-future words using $\mathrm i^n$ times their contact expansion,
-without introducing any new odd variables.
+For an **ordinary source** ket in (1), the field value for
+$n$ letters is $(-1)^{n(n-1)/2}$ times the contact-expanded
+coefficient, by moving sources past fields. Moving adjoints
+left as in occupied words §2 gives that coefficient as the
+matrix element of the product of $X-d_h C^{-1}X^\dagger$.
+The sign is $\mathrm i^n$ for even $n$, and
+$\mathrm i^{n-1}$ for odd $n$. Thus for an arbitrary starting
+ket in (1), a calculation with $\mathrm i$ per letter on
+a total of $n$ letters needs the final factor
+$\mathrm i^{-(n\bmod 2)}$. For the physical starting ket
+all odd totals vanish. For a direct update of an ordinary
+source ket by $k$ rightmost fields, multiply the unphased
+operator word on output parity $n\bmod 2$ by
+$(-1)^{nk+k(k-1)/2}$. This is the ratio of the field-order
+signs at $n+k$ and $n$. Here occupied number and source
+degree have the same parity since the bra has even rank.
+
+Equivalently, start even and **carry** the ket after $k$
+earlier letters including their $\mathrm i^k$ factor. For any
+remaining $n$ letters the field value is $\mathrm i^n$
+times the contact expansion of this carried ket. This holds
+initially by evenness. Appending a rightmost letter to the
+future word gives the operator rule above, and a Gaussian
+pairing in field order supplies the negative of the source
+covariance, canceled by $\mathrm i^{-2}=-1$ on stripping
+the two factors. Hence (2) applies at every step. To convert
+this carried ket back to the ordinary source ket of (1), multiply
+by $\mathrm i^{k\bmod 2}$, since only $n$ of the same parity as $k$
+contributes. In particular a single odd intermediate mark
+has a phase even though the final physical word is even.
 
 Explicitly a pair of widths $h\le h'$ has, besides the fine
 centered word, a source contraction from the earlier contact
