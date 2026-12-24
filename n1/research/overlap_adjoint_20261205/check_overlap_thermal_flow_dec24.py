@@ -67,7 +67,18 @@ def chains():
                 check("double inverse", length**2 * a <= b * d ** (n + 4))
     for j, n in product((1, 2), range(2, 65)):
         check("placements", comb(n + 2 * j - 1, n) <= (n + 3) ** 3)
-        check("four moduli", 2 * j - (2 * j + n - 4) == 2 - (n - 2))
+        # Ordered Schatten bound on a noncommuting contraction and a
+        # diagonal positive modulus. Keep the four trace factors exactly.
+        y = Rational(1, 2 + n % 5)
+        g = Matrix.diag(1 / y, 1 / (1 + y))
+        rotation = Matrix([[3, -4], [4, 3]]) / 5
+        word = eye(2)
+        for position in range(2 * j):
+            count = (n + position) // (2 * j)
+            word = word * g * (rotation * g) ** count
+        lhs = y ** (2 * j) * abs(word.trace())
+        rhs = (g**4).trace() * y**2 / y ** (n - 2)
+        check("four moduli", lhs <= rhs)
 
 
 def band():
