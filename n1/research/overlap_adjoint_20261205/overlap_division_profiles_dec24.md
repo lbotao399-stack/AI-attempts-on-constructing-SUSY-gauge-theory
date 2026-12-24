@@ -41,6 +41,9 @@ There is no claim of an infinite-volume estimate
 at one fixed microscopic cutoff.
 
 Take every ternary width $h=3^k$ through $n/32$.
+At each width use the fixed disjoint cells of
+the corresponding blocking partition. The
+weights $w_{h,X}$ below are deterministic.
 On a cell of width $h$ at root $X$ take a
 deterministic complex spin-color profile $f_{h,X}(v)$
 of site norm at most one, and the signed adjoint
