@@ -264,10 +264,19 @@ to any requested functions of the graph cannot increase
 variation. This proves the first bound. Apply it also at
 doubled radii and use the comparison norm bound there to
 obtain the second. Finite exhaustion gives both assertions
-on countable summable lists. For cellwise Lipschitz data
-the corresponding physical integrals in $M^*$ cost an
-additional $C_R a$ by quadrature. For arbitrary bounded
-arrays the statement uses the discrete mixed sums themselves.
+on countable summable lists. For replacement of $M^*$ by
+physical integrals assume additionally
+$\sum_{i\ {\rm tags}}r_i\operatorname{Lip}_{\rm cell}(f_i)\le R$
+in each original list, with the maximum of the within-cell
+Lipschitz constants. The oscillation on each fine grid cube
+costs at most $2a$ times the Lipschitz constant. Apply the
+product bound to the two profiles and sum with the pair
+radii, giving an additional $C_R a$ by quadrature.
+A supremum bound alone permits the profiles
+$1-\cos(2\pi X_1/a)$ vanishing on the grid and with positive
+integral on a fixed cell, where $X_1$ is the first physical
+coordinate. For arbitrary bounded arrays the statement uses
+the discrete mixed sums themselves.
 
 These estimates concern C14.1. They do not include independent
 blocking noise, establish critical mass calibration, pass
