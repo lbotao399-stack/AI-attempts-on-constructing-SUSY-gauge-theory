@@ -644,7 +644,10 @@ def validate_refined_assessment(assessment, route_ids, prior, version, name, rec
         overlap_update(folder, expected, updates, name="overlap_step", archive="means", receipt="means",
                        digest="1cc07d4980987f23bfe565a0ab44bd907d7ba262",
                        scope_path="overlap_full_activities_scope_dec24.md")
-        receipt, reviewer = "step", "/root/heat_audit"
+        overlap_update(folder, expected, updates, name="overlap_trajectory", archive="step", receipt="step",
+                       digest="56e594d01abec508322bdb96830022247dbe246d",
+                       scope_path="overlap_occupied_scope_dec24.md")
+        receipt, reviewer = "trajectory", "/root/heat_audit"
     if reviewed:
         record = rev.get("implementation_review")
         require(isinstance(record, dict) and set(record) == {"reviewer", "candidate", "path", "commit", "blob_sha"}
@@ -941,7 +944,7 @@ def validate(project, assessment, task_document, assessment_bytes, published=Fal
         canonical_pins = {"1.8.0": "physical_assessment_pin_1_8.json",
                           "1.9.0": "local_products_assessment_pin_1_9.json",
                           "1.10.0": "ordered_ward_assessment_pin_1_10.json",
-                          "1.11.0": "overlap_step_assessment_pin_1_11.json"}
+                          "1.11.0": "overlap_trajectory_assessment_pin_1_11.json"}
         if assessment["map_version"] in canonical_pins:
             require(source["assessment_path"] == "n1/milestones/assessment.json"
                     and assessment_bytes == (ROOT / "n1/milestones/assessment.json").read_bytes(),
@@ -1253,6 +1256,9 @@ def render(project, assessment, task_document):
                       + (" · " + file_link(project, "n1/research/overlap_adjoint_20261205/overlap_full_activities_scope_dec24.md",
                                            pin, "Overlap step decision")
                          if "overlap_step_update" in assessment["scoring_revision"] else "")
+                      + (" · " + file_link(project, "n1/research/overlap_adjoint_20261205/overlap_occupied_scope_dec24.md",
+                                           pin, "Overlap trajectory decision")
+                         if "overlap_trajectory_update" in assessment["scoring_revision"] else "")
                       + (". C14, D01, D04, D06, D07 and D10 remain incomplete." if spectral
                          else ". D03, E08 and E14–E16 remain incomplete." if ward
                          else ". The three original parent criteria remain incomplete."), "",

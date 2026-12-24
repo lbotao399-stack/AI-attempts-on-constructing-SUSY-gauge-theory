@@ -1364,6 +1364,8 @@ STEP_CODE_REVIEW = {
     'path': 'n1/milestones/overlap_step_implementation_review_1_11.md',
     'blob_sha': '30ec97188fa4dbc30ee2e402995e2024813099c6',
 }
+TRAJECTORY_PLAN = '56e594d01abec508322bdb96830022247dbe246d'
+TRAJECTORY_CODE_REVIEW = None
 ACTIVE_ROUTES = ('wilson_majorana', 'adjoint_overlap')
 
 
@@ -1390,6 +1392,10 @@ def means_plan():
 
 def step_plan():
     return pinned_document(HERE / 'overlap_step_1_11.json', STEP_PLAN)
+
+
+def trajectory_plan():
+    return pinned_document(HERE / 'overlap_trajectory_1_11.json', TRAJECTORY_PLAN)
 
 
 def add_overlap_decision(ledger, update, name, plan_blob, scope, receipt):
@@ -1423,11 +1429,16 @@ def means_ledger():
                                 'overlap_folded_scope_dec24', MEANS_CODE_REVIEW)
 
 
+def step_ledger():
+    return add_overlap_decision(means_ledger(), step_plan(), 'overlap_step', STEP_PLAN,
+                                'overlap_full_activities_scope_dec24', STEP_CODE_REVIEW)
+
+
 def spectral_sources_ledger(with_proofs=True, *, references_only=False):
     if not with_proofs or references_only:
         return initial_spectral_sources_ledger(with_proofs, references_only=references_only)
-    return add_overlap_decision(means_ledger(), step_plan(), 'overlap_step', STEP_PLAN,
-                                'overlap_full_activities_scope_dec24', STEP_CODE_REVIEW)
+    return add_overlap_decision(step_ledger(), trajectory_plan(), 'overlap_trajectory', TRAJECTORY_PLAN,
+                                'overlap_occupied_scope_dec24', TRAJECTORY_CODE_REVIEW)
 
 
 def direct_evidence_audit(ledger):
@@ -1620,6 +1631,9 @@ def validate_refinement(ledger, folder, baseline, validate_prior, read_plan, rep
             pins['verify_step_inputs'](step_plan())
             if STEP_CODE_REVIEW is not None:
                 pins['verify_review'](STEP_CODE_REVIEW, step=True)
+            pins['verify_trajectory_inputs'](trajectory_plan())
+            if TRAJECTORY_CODE_REVIEW is not None:
+                pins['verify_review'](TRAJECTORY_CODE_REVIEW, trajectory=True)
             prepared = replay(references_only=True)
             check = assess_graded(prepared)
             for key in ('route_scores', 'main_only_route_scores', 'route_credit_breakdown', 'categories',
@@ -2023,7 +2037,8 @@ def render_catalog(ledger, result):
                        '[Physical means and tensor criteria](spectral_sources_1_11.md) · '
                        '[Independent decisions](spectral_sources_scope_1_11.md) · '
                        '[Overlap means](../research/overlap_adjoint_20261205/overlap_folded_scope_dec24.md) · '
-                       '[Overlap step](../research/overlap_adjoint_20261205/overlap_full_activities_scope_dec24.md). '
+                       '[Overlap step](../research/overlap_adjoint_20261205/overlap_full_activities_scope_dec24.md) · '
+                       '[Overlap trajectory](../research/overlap_adjoint_20261205/overlap_occupied_scope_dec24.md). '
                        'Native records retain historical availability.')
         elif ledger['map_version'] == '1.10.0':
             out[-2] = ('[Frozen map 1.9.0](history/map_1_9_0/assessment.json) · '
@@ -2365,7 +2380,9 @@ def render_readme(ledger, result):
                            '[Initial assessment](history/map_1_11_0_initial/assessment.json) · '
                            '[Overlap means](../research/overlap_adjoint_20261205/overlap_folded_scope_dec24.md) · '
                            '[Means assessment](history/map_1_11_0_means/assessment.json) · '
-                           '[Overlap step](../research/overlap_adjoint_20261205/overlap_full_activities_scope_dec24.md)', '',
+                           '[Overlap step](../research/overlap_adjoint_20261205/overlap_full_activities_scope_dec24.md) · '
+                           '[Step assessment](history/map_1_11_0_step/assessment.json) · '
+                           '[Overlap trajectory](../research/overlap_adjoint_20261205/overlap_occupied_scope_dec24.md)', '',
                            'All credited active records now cite a proof. The two dormant native routes '
                            'keep their historical grades and availability. The frozen direct-evidence '
                            'audit below includes empty lists in the last column. Repairs add zero points.', '',

@@ -549,3 +549,24 @@ proof files, sole implementation receipt and canonical assessment
 under `n1/milestones/overlap_step_sources_pin_1_11.json`,
 `n1/milestones/overlap_step_implementation_pin_1_11.json` and
 `coordination/overlap_step_assessment_pin_1_11.json` respectively.
+
+## 20. Adjoint overlap C16 on map 1.11.0
+
+Replay §§17–19 including the [step assessment](history/map_1_11_0_step/assessment.json),
+[project](history/map_1_11_0_step/project.json), prior ledger blob
+and each distinct implementation receipt. Apply the
+[trajectory decision](overlap_trajectory_1_11.json) from
+[PR 820](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/820)
+against [C16](catalog.md#c16) under the
+[signed scope](../research/overlap_adjoint_20261205/overlap_occupied_scope_dec24.md).
+Use the same unsplit weight and the prior default grade. Verify
+the exact restoration of every earlier milestone after undoing
+this one route decision. The fixed physical conditions allow a
+volume-dependent bare coupling. No marked or limiting source
+estimate follows from the unmarked parameter induction.
+
+Follow the publication order in §§14–19. Verify the proof files,
+sole implementation receipt and canonical assessment with
+`n1/milestones/overlap_trajectory_sources_pin_1_11.json`,
+`n1/milestones/overlap_trajectory_implementation_pin_1_11.json` and
+`coordination/overlap_trajectory_assessment_pin_1_11.json`.

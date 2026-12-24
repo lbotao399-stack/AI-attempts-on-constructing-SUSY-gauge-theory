@@ -12,6 +12,7 @@ ROOT = HERE.parents[1]
 BEFORE = HERE / "history/map_1_10_0"
 INITIAL = HERE / "history/map_1_11_0_initial"
 MEANS = HERE / "history/map_1_11_0_means"
+STEP = HERE / "history/map_1_11_0_step"
 helpers = runpy.run_path(str(HERE / "test_ordered_ward.py"))
 read, nodes, atoms, index = (helpers[k] for k in ("read", "nodes", "atoms", "index"))
 manager, coord, pins = (helpers[k] for k in ("manager", "coord", "pins"))
@@ -34,6 +35,9 @@ class SpectralSources(unittest.TestCase):
         cls.means = manager.means_ledger()
         cls.second = read(MEANS / "assessment.json")
         cls.step = read(HERE / "overlap_step_1_11.json")
+        cls.stepped = manager.step_ledger()
+        cls.third = read(STEP / "assessment.json")
+        cls.trajectory = read(HERE / "overlap_trajectory_1_11.json")
         cls.ledger = read(HERE / "ledger.json")
         cls.raw = (HERE / "assessment.json").read_bytes()
         cls.after = json.loads(cls.raw, parse_float=Fraction)
@@ -323,7 +327,8 @@ class SpectralSources(unittest.TestCase):
     def test_coordination_reads_the_actual_proof_lists(self):
         original = Path.read_bytes
         for mode in ("missing", "scope", "wrong", "budget", "source", "overlap", "exclusions", "means_scope",
-                     "step_scope", "step_exclusions", "step_hypotheses", "step_omission", "step_weight"):
+                     "step_scope", "step_exclusions", "step_hypotheses", "step_omission", "step_weight",
+                     "fit_scope", "fit_exclusions", "fit_hypotheses", "fit_omission", "fit_weight"):
             bad = copy.deepcopy(self.ledger)
             refs = nodes(bad)["D07.2"]["routes"][ACTIVE[1]]["closure_evidence"]
             if mode == "missing":
@@ -334,16 +339,17 @@ class SpectralSources(unittest.TestCase):
                 refs[-2]["source"] = refs[0]["source"]
             elif mode == "budget":
                 nodes(bad)["D07.2"]["credit_units"] += 1
-            elif mode.startswith("step_"):
-                node = nodes(bad)["C15"]
+            elif mode.startswith(("step_", "fit_")):
+                gate, change = mode.split("_")
+                node = nodes(bad)["C15" if gate == "step" else "C16"]
                 state = node["routes"][ACTIVE[1]]
-                if mode == "step_scope":
+                if change == "scope":
                     state["completion_status_review"] = self.after["scoring_revision"]["scope_review"]
-                elif mode == "step_exclusions":
+                elif change == "exclusions":
                     state["excluded_claims"].clear()
-                elif mode == "step_hypotheses":
+                elif change == "hypotheses":
                     state["hypothesis_checks"].pop()
-                elif mode == "step_omission":
+                elif change == "omission":
                     state["closure_evidence"].pop(1)
                 else:
                     node["weight"] += 1
@@ -460,56 +466,94 @@ class SpectralSources(unittest.TestCase):
             with self.subTest(key=key), self.assertRaises(ValueError):
                 pins.verify_step_inputs(dict(self.step, **{key: "a"*40}))
 
+    def test_step_publication_and_trajectory_sources(self):
+        self.assertEqual(manager.assess(self.stepped), self.third)
+        for doc, key in [(self.stepped, "previous_ledger_blob"), (self.third, "previous_assessment_blob")]:
+            self.assertEqual(manager.git_blob((manager.exact_json(doc) + "\n").encode()), self.trajectory[key])
+        source = read(STEP / "project.json")["milestone_source"]
+        self.assertEqual(source["commit"], "f9950ee6749688feb01ea2bbe0ffffd3cbb7163b")
+        args = source["commit"], source["assessment_path"], source["assessment_blob"], (STEP / "assessment.json").read_bytes()
+        proof = read(ROOT / "coordination/overlap_step_assessment_pin_1_11.json")
+        pins.verify(proof, *args)
+        for i in range(len(proof["trees"])):
+            altered = copy.deepcopy(proof)
+            altered["trees"][i] = altered["trees"][i][4:]
+            with self.assertRaises(ValueError):
+                pins.verify(altered, *args)
+        pins.verify_trajectory_inputs(self.trajectory)
+        packet = self.trajectory["packets"]["overlap_trajectory"]
+        self.assertEqual(len(packet["sources"]), 30)
+        for key in packet["sources"]:
+            altered = copy.deepcopy(self.trajectory)
+            altered["packets"]["overlap_trajectory"]["sources"][key]["blob_sha"] = "a"*40
+            with self.subTest(key=key), self.assertRaises(ValueError):
+                pins.verify_trajectory_inputs(altered)
+        for key in ("previous_project_blob", "previous_assessment_blob", "main", "tree"):
+            with self.subTest(key=key), self.assertRaises(ValueError):
+                pins.verify_trajectory_inputs(dict(self.trajectory, **{key: "a"*40}))
+
     def test_direct_step_and_no_other_change(self):
-        before, after = atoms(self.means), atoms(self.ledger)
+        self.check_direct_change(self.means, self.stepped, self.second, self.third, self.step, "overlap_step",
+                                 "C15", 816, "029581715c6846f4ef5af83365bbf69eb648b214", 74,
+                                 "overlap_full_activities_scope_dec24", {"check_overlap_full_activities_dec24"})
+
+    def test_direct_trajectory_and_no_other_change(self):
+        self.check_direct_change(self.stepped, self.ledger, self.third, self.after, self.trajectory, "overlap_trajectory",
+                                 "C16", 820, "89c18ddf0263a58947c15cb660b36d81944c4e8b", 75,
+                                 "overlap_occupied_scope_dec24",
+                                 {"check_overlap_occupied_" + k + "_dec24" for k in ("words", "regions", "stationary", "fit")})
+
+    def check_direct_change(self, prior, current, earlier, later, plan, name, gate, pr, commit, total, scope_name, programs):
+        before, after = atoms(prior), atoms(current)
         self.assertEqual(set(before), set(after))
-        rev, old = self.after["scoring_revision"], self.second["scoring_revision"]
+        rev, old = later["scoring_revision"], earlier["scoring_revision"]
         self.assertEqual(rev["proof_decisions"][:-1], old["proof_decisions"])
-        self.assertEqual(rev["overlap_means_update"], old["overlap_means_update"])
-        self.assertEqual(rev["overlap_step_update"]["previous_implementation_review"], old["implementation_review"])
+        for key in old:
+            if key.endswith("_update"):
+                self.assertEqual(rev[key], old[key])
+        self.assertEqual(rev[name + "_update"]["previous_implementation_review"], old["implementation_review"])
         route = ACTIVE[1]
-        packet = self.step["packets"]["overlap_step"]
-        self.assertEqual(packet["pull_request"], 816)
-        self.assertEqual(packet["commit"], "029581715c6846f4ef5af83365bbf69eb648b214")
-        row, = self.step["decisions"]
+        packet = plan["packets"][name]
+        self.assertEqual(packet["pull_request"], pr)
+        self.assertEqual(packet["commit"], commit)
+        row, = plan["decisions"]
         ids = {k: packet["commit"] + ":" + record["path"] for k, record in packet["sources"].items()}
-        scope = ids["overlap_full_activities_scope_dec24"]
-        self.assertEqual(rev["proof_decisions"][-1], dict(route=route, atom="C15", proof_commit=packet["commit"],
+        scope = ids[scope_name]
+        self.assertEqual(rev["proof_decisions"][-1], dict(route=route, atom=gate, proof_commit=packet["commit"],
                          scope_review=scope, reviewer="/root/folded_review", prior_grade=Fraction(1, 2), weight=2, grade=1))
-        self.assertEqual(self.means["evidence"], self.ledger["evidence"][:len(self.means["evidence"])])
-        self.assertEqual(set(index(self.ledger["evidence"])) - set(index(self.means["evidence"])), set(ids.values()))
-        self.assertEqual(set(row["references"]), set(ids) - {"check_overlap_full_activities_dec24",
-                                                            "overlap_full_activities_scope_dec24"})
-        state = after["C15"][0]["routes"][route]
-        self.assertEqual((before["C15"][0]["routes"][route]["status"], state["status"]), ("partial", "complete"))
+        self.assertEqual(prior["evidence"], current["evidence"][:len(prior["evidence"])])
+        self.assertEqual(set(index(current["evidence"])) - set(index(prior["evidence"])), set(ids.values()))
+        self.assertEqual(set(row["references"]), set(ids) - programs - {scope_name})
+        state = after[gate][0]["routes"][route]
+        self.assertEqual((before[gate][0]["routes"][route]["status"], state["status"]), ("partial", "complete"))
         self.assertEqual(state["completion_status_review"], scope)
         self.assertEqual([r["source"] for r in state["closure_evidence"]], [ids[k] for k in row["references"]] + [scope])
         self.assertEqual(state["hypothesis_checks"], row["hypotheses"])
         self.assertEqual(state["excluded_claims"], [row["excluded"]])
-        reverted = copy.deepcopy(self.ledger)
-        nodes(reverted)["C15"]["routes"][route] = before["C15"][0]["routes"][route]
-        self.assertEqual(reverted["milestones"], self.means["milestones"])
+        reverted = copy.deepcopy(current)
+        nodes(reverted)[gate]["routes"][route] = before[gate][0]["routes"][route]
+        self.assertEqual(reverted["milestones"], prior["milestones"])
         for key in ("direct_evidence_audit", "refined_milestones", "atomic_gate_count", "milestone_count"):
-            self.assertEqual(self.after[key], self.second[key])
+            self.assertEqual(later[key], earlier[key])
         for name in self.routes:
             gain = 1 if name == route else 0
             score = sum(weight * GRADES[node["routes"][name]["status"]] for node, weight in after.values())
-            self.assertEqual(self.after["route_scores"][name], score)
+            self.assertEqual(later["route_scores"][name], score)
             for prefix in ("", "main_only_"):
-                self.assertEqual(self.after[prefix + "route_scores"][name], self.second[prefix + "route_scores"][name] + gain)
-                self.assertEqual(self.after[prefix + "cross_route_coverage"], self.second[prefix + "cross_route_coverage"] + 1)
-                self.assertEqual(self.after[prefix + "headline_score"], 74)
-            self.assertEqual(self.after["route_credit_breakdown"][name]["completed_weight"],
-                             self.second["route_credit_breakdown"][name]["completed_weight"] + 2*gain)
+                self.assertEqual(later[prefix + "route_scores"][name], earlier[prefix + "route_scores"][name] + gain)
+                self.assertEqual(later[prefix + "cross_route_coverage"], earlier[prefix + "cross_route_coverage"] + 1)
+                self.assertEqual(later[prefix + "headline_score"], total)
+            self.assertEqual(later["route_credit_breakdown"][name]["completed_weight"],
+                             earlier["route_credit_breakdown"][name]["completed_weight"] + 2*gain)
             for key in ("status_counts", "atomic_status_counts", "grade_counts"):
-                counts = self.second[key][name].copy()
+                counts = earlier[key][name].copy()
                 counts["1/2" if key == "grade_counts" else "partial"] -= gain
                 counts["1" if key == "grade_counts" else "complete"] += gain
-                self.assertEqual(self.after[key][name], counts)
+                self.assertEqual(later[key][name], counts)
         for key in ("weight", "proof_commit", "scope_review", "reviewer", "atom", "route"):
             bad = copy.deepcopy(self.after)
             decisions = bad["scoring_revision"]["proof_decisions"]
-            decisions[-1][key] = decisions[0][key]
+            decisions[len(rev["proof_decisions"]) - 1][key] = decisions[0][key]
             with self.subTest(key=key), self.assertRaises(coord.Invalid):
                 coord.validate_spectral_sources_assessment(bad, self.routes)
 
@@ -540,11 +584,26 @@ class SpectralSources(unittest.TestCase):
             pins.verify_review(manager.SPECTRAL_CODE_REVIEW, means=True)
         with self.assertRaises(ValueError):
             pins.verify_review(manager.SPECTRAL_CODE_REVIEW, spectral=True, means=True)
-        record = manager.STEP_CODE_REVIEW
+        prior = manager.STEP_CODE_REVIEW
+        pins.verify_review(prior, step=True)
+        for key, value in dict(path=pins.WARD_REVIEW_PATH, reviewer="/root/wrong_reviewer", candidate="c"*40,
+                               commit=self.plan["main"], blob_sha="a"*40).items():
+            with self.subTest(key=key), patch.object(manager, "STEP_CODE_REVIEW", dict(prior, **{key: value})):
+                with self.assertRaises(ValueError):
+                    manager.spectral_sources_ledger()
+                forged = copy.deepcopy(self.after)
+                forged["scoring_revision"]["overlap_trajectory_update"]["previous_implementation_review"][key] = value
+                with self.assertRaises(coord.Invalid):
+                    coord.validate_spectral_sources_assessment(forged, self.routes)
+        with self.assertRaises(ValueError):
+            pins.verify_review(manager.MEANS_CODE_REVIEW, step=True)
+        with self.assertRaises(ValueError):
+            pins.verify_review(prior, trajectory=True, step=True)
+        record = manager.TRAJECTORY_CODE_REVIEW
         if record:
-            pins.verify_review(record, step=True)
+            pins.verify_review(record, trajectory=True)
             source = read(ROOT / "coordination/project.json")["milestone_source"]
-            proof = read(ROOT / "coordination/overlap_step_assessment_pin_1_11.json")
+            proof = read(ROOT / "coordination/overlap_trajectory_assessment_pin_1_11.json")
             args = (source["commit"], source["assessment_path"], source["assessment_blob"], self.raw)
             pins.verify(proof, *args)
             for i in range(len(proof["trees"])):
@@ -553,17 +612,17 @@ class SpectralSources(unittest.TestCase):
                 with self.assertRaises(ValueError):
                     pins.verify(altered, *args)
         else:
-            record = dict(prior, candidate=self.step["main"], path=pins.STEP_REVIEW_PATH,
+            record = dict(prior, candidate=self.trajectory["main"], path=pins.TRAJECTORY_REVIEW_PATH,
                           reviewer="/root/heat_audit")
         with self.assertRaises(ValueError):
-            pins.verify_review(prior, step=True)
+            pins.verify_review(prior, trajectory=True)
         with self.assertRaises(ValueError):
-            pins.verify_review(prior, spectral=True, step=True)
+            pins.verify_review(prior, spectral=True, trajectory=True)
         with self.assertRaises(ValueError):
             pins.verify_review(prior, spectral=True, ward=True)
         for key, value in dict(path=prior["path"], reviewer="/root/wrong_reviewer", candidate="c"*40,
                                commit=self.plan["main"], blob_sha="a"*40).items():
-            with self.subTest(key=key), patch.object(manager, "STEP_CODE_REVIEW", dict(record, **{key: value})):
+            with self.subTest(key=key), patch.object(manager, "TRAJECTORY_CODE_REVIEW", dict(record, **{key: value})):
                 forged = manager.spectral_sources_ledger()
                 self.assertTrue(manager.validate(forged))
                 with self.assertRaises(coord.Invalid):
@@ -572,28 +631,28 @@ class SpectralSources(unittest.TestCase):
     def test_publication(self):
         project, snapshot, tasks, raw = coord.read_inputs(ROOT)
         source = project["milestone_source"]
-        if manager.STEP_CODE_REVIEW is None:
+        if manager.TRAJECTORY_CODE_REVIEW is None:
             self.assertEqual(self.after["assessment_state"], "proposed")
-            self.assertEqual(snapshot, self.second)
+            self.assertEqual(snapshot, self.third)
             with self.assertRaises(coord.Invalid):
                 coord.validate(project, snapshot, tasks, raw, published=True)
         else:
             self.assertEqual(self.after["assessment_state"], "reviewed")
             self.assertEqual(raw, self.raw)
             coord.validate(project, snapshot, tasks, raw, published=True)
-            for key, value in [("commit", self.step["main"]), ("proof_commit", source["commit"])]:
+            for key, value in [("commit", self.trajectory["main"]), ("proof_commit", source["commit"])]:
                 changed = copy.deepcopy(project)
                 changed["milestone_source"][key] = value
                 with self.assertRaises(coord.Invalid):
                     coord.validate(changed, snapshot, tasks, raw, published=True)
         source.update(pending_pins=["commit", "pull_request"], commit=coord.PLACEHOLDER_COMMIT,
                       pull_request=0, assessment_blob=manager.git_blob(self.raw),
-                      proof_commit=self.step["main"], assessed_main=self.step["main"])
+                      proof_commit=self.trajectory["main"], assessed_main=self.trajectory["main"])
         coord.validate(project, self.after, tasks, self.raw)
         report = coord.render(project, self.after, tasks)
         for snippet in ("spectral_sources_1_11.md", "spectral_sources_scope_1_11.md", "103 atomic gates",
-                        "C14.1, D01.1, D04.1, D06.1, D07.1, D10.1", "72.7/100", "74/100", "overlap_folded_scope_dec24.md",
-                        "overlap_full_activities_scope_dec24.md", "D10.1, C14.1, C15",
+                        "C14.1, D01.1, D04.1, D06.1, D07.1, D10.1", "72.7/100", "75/100", "overlap_folded_scope_dec24.md",
+                        "overlap_full_activities_scope_dec24.md", "overlap_occupied_scope_dec24.md", "D10.1, C14.1, C15, C16",
                         "Prior credit with empty references"):
             self.assertIn(snippet, report)
         with self.assertRaises(coord.Invalid):

@@ -4,8 +4,8 @@
   "assessment_date": "2026-12-24",
   "assessment_timezone": "UTC",
   "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
-  "assessed_main": "029581715c6846f4ef5af83365bbf69eb648b214",
-  "assessed_main_tree": "763b62e39c775dbf7cc93cb2cf55e7bfd7bc6eec",
+  "assessed_main": "89c18ddf0263a58947c15cb660b36d81944c4e8b",
+  "assessed_main_tree": "ed8f4219b02eacef7db6f0cd811044521a5edb4b",
   "main_evidence_commits": [
     "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2",
     "a0807675f124c27be485c4fbb7f84976ba4956c5",
@@ -93,7 +93,8 @@
     "c7e0ea7f77d1e1a2080900a573ef9137708312ae",
     "28388eed1e3e7220d1abbae897dbc5e3afb4a705",
     "011fbd4f212aa108484f4cebfe979667a53fb7ae",
-    "029581715c6846f4ef5af83365bbf69eb648b214"
+    "029581715c6846f4ef5af83365bbf69eb648b214",
+    "89c18ddf0263a58947c15cb660b36d81944c4e8b"
   ],
   "assessment_updates": [
     {
@@ -18712,6 +18713,306 @@
       "availability": "assessed_main",
       "pull_request": 816,
       "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/029581715c6846f4ef5af83365bbf69eb648b214/n1/research/overlap_adjoint_20261205/overlap_full_activities_weights_dec24.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/check_overlap_occupied_fit_dec24.py",
+      "blob_sha": "0f88d4ad2d45101a25ee68631e2da4a36f7c0651",
+      "kind": "verification_script",
+      "id": "89c18ddf0263a58947c15cb660b36d81944c4e8b:n1/research/overlap_adjoint_20261205/check_overlap_occupied_fit_dec24.py",
+      "commit": "89c18ddf0263a58947c15cb660b36d81944c4e8b",
+      "availability": "assessed_main",
+      "pull_request": 820,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/89c18ddf0263a58947c15cb660b36d81944c4e8b/n1/research/overlap_adjoint_20261205/check_overlap_occupied_fit_dec24.py"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/check_overlap_occupied_regions_dec24.py",
+      "blob_sha": "a86abf0a51c282192ba67620d559256447dfa35d",
+      "kind": "verification_script",
+      "id": "89c18ddf0263a58947c15cb660b36d81944c4e8b:n1/research/overlap_adjoint_20261205/check_overlap_occupied_regions_dec24.py",
+      "commit": "89c18ddf0263a58947c15cb660b36d81944c4e8b",
+      "availability": "assessed_main",
+      "pull_request": 820,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/89c18ddf0263a58947c15cb660b36d81944c4e8b/n1/research/overlap_adjoint_20261205/check_overlap_occupied_regions_dec24.py"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/check_overlap_occupied_stationary_dec24.py",
+      "blob_sha": "f49d61f92425a1e9d6a3834f953693956b42b3f9",
+      "kind": "verification_script",
+      "id": "89c18ddf0263a58947c15cb660b36d81944c4e8b:n1/research/overlap_adjoint_20261205/check_overlap_occupied_stationary_dec24.py",
+      "commit": "89c18ddf0263a58947c15cb660b36d81944c4e8b",
+      "availability": "assessed_main",
+      "pull_request": 820,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/89c18ddf0263a58947c15cb660b36d81944c4e8b/n1/research/overlap_adjoint_20261205/check_overlap_occupied_stationary_dec24.py"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/check_overlap_occupied_words_dec24.py",
+      "blob_sha": "8ba8f1d3e7b93960e147d2a84dfd42fb059f96a6",
+      "kind": "verification_script",
+      "id": "89c18ddf0263a58947c15cb660b36d81944c4e8b:n1/research/overlap_adjoint_20261205/check_overlap_occupied_words_dec24.py",
+      "commit": "89c18ddf0263a58947c15cb660b36d81944c4e8b",
+      "availability": "assessed_main",
+      "pull_request": 820,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/89c18ddf0263a58947c15cb660b36d81944c4e8b/n1/research/overlap_adjoint_20261205/check_overlap_occupied_words_dec24.py"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_occupied_bands_dec24.md",
+      "blob_sha": "f7332454fb005e30cec2a97a8cb97eaced2631b5",
+      "kind": "proof_note",
+      "id": "89c18ddf0263a58947c15cb660b36d81944c4e8b:n1/research/overlap_adjoint_20261205/overlap_occupied_bands_dec24.md",
+      "commit": "89c18ddf0263a58947c15cb660b36d81944c4e8b",
+      "availability": "assessed_main",
+      "pull_request": 820,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/89c18ddf0263a58947c15cb660b36d81944c4e8b/n1/research/overlap_adjoint_20261205/overlap_occupied_bands_dec24.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_occupied_cancellation_dec24.md",
+      "blob_sha": "cd213eb2739fe44ee330d8cffb65d7b236714e6c",
+      "kind": "proof_note",
+      "id": "89c18ddf0263a58947c15cb660b36d81944c4e8b:n1/research/overlap_adjoint_20261205/overlap_occupied_cancellation_dec24.md",
+      "commit": "89c18ddf0263a58947c15cb660b36d81944c4e8b",
+      "availability": "assessed_main",
+      "pull_request": 820,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/89c18ddf0263a58947c15cb660b36d81944c4e8b/n1/research/overlap_adjoint_20261205/overlap_occupied_cancellation_dec24.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_occupied_chain_dec24.md",
+      "blob_sha": "c9c0d637e7553f0a75746d932f12cff6a0d4211e",
+      "kind": "proof_note",
+      "id": "89c18ddf0263a58947c15cb660b36d81944c4e8b:n1/research/overlap_adjoint_20261205/overlap_occupied_chain_dec24.md",
+      "commit": "89c18ddf0263a58947c15cb660b36d81944c4e8b",
+      "availability": "assessed_main",
+      "pull_request": 820,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/89c18ddf0263a58947c15cb660b36d81944c4e8b/n1/research/overlap_adjoint_20261205/overlap_occupied_chain_dec24.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_occupied_components_dec24.md",
+      "blob_sha": "78e89b5f5123d3c7a9104642d7f2c4751a5217e4",
+      "kind": "proof_note",
+      "id": "89c18ddf0263a58947c15cb660b36d81944c4e8b:n1/research/overlap_adjoint_20261205/overlap_occupied_components_dec24.md",
+      "commit": "89c18ddf0263a58947c15cb660b36d81944c4e8b",
+      "availability": "assessed_main",
+      "pull_request": 820,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/89c18ddf0263a58947c15cb660b36d81944c4e8b/n1/research/overlap_adjoint_20261205/overlap_occupied_components_dec24.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_occupied_curvature_dec24.md",
+      "blob_sha": "c538a7143c6f641ae5ad171ee5424b01d4a746b8",
+      "kind": "proof_note",
+      "id": "89c18ddf0263a58947c15cb660b36d81944c4e8b:n1/research/overlap_adjoint_20261205/overlap_occupied_curvature_dec24.md",
+      "commit": "89c18ddf0263a58947c15cb660b36d81944c4e8b",
+      "availability": "assessed_main",
+      "pull_request": 820,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/89c18ddf0263a58947c15cb660b36d81944c4e8b/n1/research/overlap_adjoint_20261205/overlap_occupied_curvature_dec24.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_occupied_determinant_dec24.md",
+      "blob_sha": "99ccc444c8cc938df7160bc6f07061d8c77ef898",
+      "kind": "proof_note",
+      "id": "89c18ddf0263a58947c15cb660b36d81944c4e8b:n1/research/overlap_adjoint_20261205/overlap_occupied_determinant_dec24.md",
+      "commit": "89c18ddf0263a58947c15cb660b36d81944c4e8b",
+      "availability": "assessed_main",
+      "pull_request": 820,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/89c18ddf0263a58947c15cb660b36d81944c4e8b/n1/research/overlap_adjoint_20261205/overlap_occupied_determinant_dec24.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_occupied_ends_dec24.md",
+      "blob_sha": "3c27ff60b3809220492baf75556549295d15ff1b",
+      "kind": "proof_note",
+      "id": "89c18ddf0263a58947c15cb660b36d81944c4e8b:n1/research/overlap_adjoint_20261205/overlap_occupied_ends_dec24.md",
+      "commit": "89c18ddf0263a58947c15cb660b36d81944c4e8b",
+      "availability": "assessed_main",
+      "pull_request": 820,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/89c18ddf0263a58947c15cb660b36d81944c4e8b/n1/research/overlap_adjoint_20261205/overlap_occupied_ends_dec24.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_occupied_generated_dec24.md",
+      "blob_sha": "a13af93f6505d5b66921d18e16d2f1fcfe3a5bcb",
+      "kind": "proof_note",
+      "id": "89c18ddf0263a58947c15cb660b36d81944c4e8b:n1/research/overlap_adjoint_20261205/overlap_occupied_generated_dec24.md",
+      "commit": "89c18ddf0263a58947c15cb660b36d81944c4e8b",
+      "availability": "assessed_main",
+      "pull_request": 820,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/89c18ddf0263a58947c15cb660b36d81944c4e8b/n1/research/overlap_adjoint_20261205/overlap_occupied_generated_dec24.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_occupied_inherited_dec24.md",
+      "blob_sha": "69098102f891afa35f8f070a4ebdbe44ab4218f6",
+      "kind": "proof_note",
+      "id": "89c18ddf0263a58947c15cb660b36d81944c4e8b:n1/research/overlap_adjoint_20261205/overlap_occupied_inherited_dec24.md",
+      "commit": "89c18ddf0263a58947c15cb660b36d81944c4e8b",
+      "availability": "assessed_main",
+      "pull_request": 820,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/89c18ddf0263a58947c15cb660b36d81944c4e8b/n1/research/overlap_adjoint_20261205/overlap_occupied_inherited_dec24.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_occupied_integrand_dec24.md",
+      "blob_sha": "2d7533f6e81eb64d8a9b608248764072445d4367",
+      "kind": "proof_note",
+      "id": "89c18ddf0263a58947c15cb660b36d81944c4e8b:n1/research/overlap_adjoint_20261205/overlap_occupied_integrand_dec24.md",
+      "commit": "89c18ddf0263a58947c15cb660b36d81944c4e8b",
+      "availability": "assessed_main",
+      "pull_request": 820,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/89c18ddf0263a58947c15cb660b36d81944c4e8b/n1/research/overlap_adjoint_20261205/overlap_occupied_integrand_dec24.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_occupied_lifts_dec24.md",
+      "blob_sha": "fe1f110e8e3131c4253062172201c54d73afc2d4",
+      "kind": "proof_note",
+      "id": "89c18ddf0263a58947c15cb660b36d81944c4e8b:n1/research/overlap_adjoint_20261205/overlap_occupied_lifts_dec24.md",
+      "commit": "89c18ddf0263a58947c15cb660b36d81944c4e8b",
+      "availability": "assessed_main",
+      "pull_request": 820,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/89c18ddf0263a58947c15cb660b36d81944c4e8b/n1/research/overlap_adjoint_20261205/overlap_occupied_lifts_dec24.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_occupied_mixed_dec24.md",
+      "blob_sha": "0acf56e684731b3bb5b6cabfb00e02c4c1bd8326",
+      "kind": "proof_note",
+      "id": "89c18ddf0263a58947c15cb660b36d81944c4e8b:n1/research/overlap_adjoint_20261205/overlap_occupied_mixed_dec24.md",
+      "commit": "89c18ddf0263a58947c15cb660b36d81944c4e8b",
+      "availability": "assessed_main",
+      "pull_request": 820,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/89c18ddf0263a58947c15cb660b36d81944c4e8b/n1/research/overlap_adjoint_20261205/overlap_occupied_mixed_dec24.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_occupied_readings_dec24.md",
+      "blob_sha": "a92a78a081cec9d934485e182e62f6b4763a7286",
+      "kind": "proof_note",
+      "id": "89c18ddf0263a58947c15cb660b36d81944c4e8b:n1/research/overlap_adjoint_20261205/overlap_occupied_readings_dec24.md",
+      "commit": "89c18ddf0263a58947c15cb660b36d81944c4e8b",
+      "availability": "assessed_main",
+      "pull_request": 820,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/89c18ddf0263a58947c15cb660b36d81944c4e8b/n1/research/overlap_adjoint_20261205/overlap_occupied_readings_dec24.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_occupied_regions_dec24.md",
+      "blob_sha": "12b8fbc35cb90ba60fa0fa61975948fdc33c61af",
+      "kind": "proof_note",
+      "id": "89c18ddf0263a58947c15cb660b36d81944c4e8b:n1/research/overlap_adjoint_20261205/overlap_occupied_regions_dec24.md",
+      "commit": "89c18ddf0263a58947c15cb660b36d81944c4e8b",
+      "availability": "assessed_main",
+      "pull_request": 820,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/89c18ddf0263a58947c15cb660b36d81944c4e8b/n1/research/overlap_adjoint_20261205/overlap_occupied_regions_dec24.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_occupied_repair_dec24.md",
+      "blob_sha": "675aca93ccc4f06c717cfcd21657901feff34368",
+      "kind": "proof_note",
+      "id": "89c18ddf0263a58947c15cb660b36d81944c4e8b:n1/research/overlap_adjoint_20261205/overlap_occupied_repair_dec24.md",
+      "commit": "89c18ddf0263a58947c15cb660b36d81944c4e8b",
+      "availability": "assessed_main",
+      "pull_request": 820,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/89c18ddf0263a58947c15cb660b36d81944c4e8b/n1/research/overlap_adjoint_20261205/overlap_occupied_repair_dec24.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_occupied_reset_dec24.md",
+      "blob_sha": "24c9d1a2838b102f244d857bf10b0a29ab61f043",
+      "kind": "proof_note",
+      "id": "89c18ddf0263a58947c15cb660b36d81944c4e8b:n1/research/overlap_adjoint_20261205/overlap_occupied_reset_dec24.md",
+      "commit": "89c18ddf0263a58947c15cb660b36d81944c4e8b",
+      "availability": "assessed_main",
+      "pull_request": 820,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/89c18ddf0263a58947c15cb660b36d81944c4e8b/n1/research/overlap_adjoint_20261205/overlap_occupied_reset_dec24.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_occupied_reviews_dec24.md",
+      "blob_sha": "4ee956c84f61978414f9814e936e10b8021eca8e",
+      "kind": "scope_review",
+      "id": "89c18ddf0263a58947c15cb660b36d81944c4e8b:n1/research/overlap_adjoint_20261205/overlap_occupied_reviews_dec24.md",
+      "commit": "89c18ddf0263a58947c15cb660b36d81944c4e8b",
+      "availability": "assessed_main",
+      "pull_request": 820,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/89c18ddf0263a58947c15cb660b36d81944c4e8b/n1/research/overlap_adjoint_20261205/overlap_occupied_reviews_dec24.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_occupied_rotation_dec24.md",
+      "blob_sha": "9b74dea22bc3b6cf0aa8807c834afbf127780494",
+      "kind": "proof_note",
+      "id": "89c18ddf0263a58947c15cb660b36d81944c4e8b:n1/research/overlap_adjoint_20261205/overlap_occupied_rotation_dec24.md",
+      "commit": "89c18ddf0263a58947c15cb660b36d81944c4e8b",
+      "availability": "assessed_main",
+      "pull_request": 820,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/89c18ddf0263a58947c15cb660b36d81944c4e8b/n1/research/overlap_adjoint_20261205/overlap_occupied_rotation_dec24.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_occupied_running_dec24.md",
+      "blob_sha": "52565373e8e22a80c3396679b6485691534042a8",
+      "kind": "proof_note",
+      "id": "89c18ddf0263a58947c15cb660b36d81944c4e8b:n1/research/overlap_adjoint_20261205/overlap_occupied_running_dec24.md",
+      "commit": "89c18ddf0263a58947c15cb660b36d81944c4e8b",
+      "availability": "assessed_main",
+      "pull_request": 820,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/89c18ddf0263a58947c15cb660b36d81944c4e8b/n1/research/overlap_adjoint_20261205/overlap_occupied_running_dec24.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_occupied_scope_dec24.md",
+      "blob_sha": "81ec11539eee62183ebe86bd4b92b356864d2092",
+      "kind": "scope_review",
+      "id": "89c18ddf0263a58947c15cb660b36d81944c4e8b:n1/research/overlap_adjoint_20261205/overlap_occupied_scope_dec24.md",
+      "commit": "89c18ddf0263a58947c15cb660b36d81944c4e8b",
+      "availability": "assessed_main",
+      "pull_request": 820,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/89c18ddf0263a58947c15cb660b36d81944c4e8b/n1/research/overlap_adjoint_20261205/overlap_occupied_scope_dec24.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_occupied_screening_dec24.md",
+      "blob_sha": "31a8c82d9ff8e6e20d903d7e37b856edc8a633ee",
+      "kind": "proof_note",
+      "id": "89c18ddf0263a58947c15cb660b36d81944c4e8b:n1/research/overlap_adjoint_20261205/overlap_occupied_screening_dec24.md",
+      "commit": "89c18ddf0263a58947c15cb660b36d81944c4e8b",
+      "availability": "assessed_main",
+      "pull_request": 820,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/89c18ddf0263a58947c15cb660b36d81944c4e8b/n1/research/overlap_adjoint_20261205/overlap_occupied_screening_dec24.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_occupied_startup_dec24.md",
+      "blob_sha": "71c4234fcddd2237c65bbe7ace0651e1700e4e4d",
+      "kind": "proof_note",
+      "id": "89c18ddf0263a58947c15cb660b36d81944c4e8b:n1/research/overlap_adjoint_20261205/overlap_occupied_startup_dec24.md",
+      "commit": "89c18ddf0263a58947c15cb660b36d81944c4e8b",
+      "availability": "assessed_main",
+      "pull_request": 820,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/89c18ddf0263a58947c15cb660b36d81944c4e8b/n1/research/overlap_adjoint_20261205/overlap_occupied_startup_dec24.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_occupied_stationary_dec24.md",
+      "blob_sha": "be6db9289afcec35ad04616a858153b785a437dd",
+      "kind": "proof_note",
+      "id": "89c18ddf0263a58947c15cb660b36d81944c4e8b:n1/research/overlap_adjoint_20261205/overlap_occupied_stationary_dec24.md",
+      "commit": "89c18ddf0263a58947c15cb660b36d81944c4e8b",
+      "availability": "assessed_main",
+      "pull_request": 820,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/89c18ddf0263a58947c15cb660b36d81944c4e8b/n1/research/overlap_adjoint_20261205/overlap_occupied_stationary_dec24.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_occupied_trajectory_dec24.md",
+      "blob_sha": "861e6c03a5bd8857304e336f339076d1115f7b58",
+      "kind": "proof_note",
+      "id": "89c18ddf0263a58947c15cb660b36d81944c4e8b:n1/research/overlap_adjoint_20261205/overlap_occupied_trajectory_dec24.md",
+      "commit": "89c18ddf0263a58947c15cb660b36d81944c4e8b",
+      "availability": "assessed_main",
+      "pull_request": 820,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/89c18ddf0263a58947c15cb660b36d81944c4e8b/n1/research/overlap_adjoint_20261205/overlap_occupied_trajectory_dec24.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_occupied_wave_dec24.md",
+      "blob_sha": "98e52052436fd601bd05b5449c38bdfced0c89c0",
+      "kind": "proof_note",
+      "id": "89c18ddf0263a58947c15cb660b36d81944c4e8b:n1/research/overlap_adjoint_20261205/overlap_occupied_wave_dec24.md",
+      "commit": "89c18ddf0263a58947c15cb660b36d81944c4e8b",
+      "availability": "assessed_main",
+      "pull_request": 820,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/89c18ddf0263a58947c15cb660b36d81944c4e8b/n1/research/overlap_adjoint_20261205/overlap_occupied_wave_dec24.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_occupied_words_dec24.md",
+      "blob_sha": "72170af7001bbbb355ebe1409d7f09eb4df5b1f1",
+      "kind": "proof_note",
+      "id": "89c18ddf0263a58947c15cb660b36d81944c4e8b:n1/research/overlap_adjoint_20261205/overlap_occupied_words_dec24.md",
+      "commit": "89c18ddf0263a58947c15cb660b36d81944c4e8b",
+      "availability": "assessed_main",
+      "pull_request": 820,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/89c18ddf0263a58947c15cb660b36d81944c4e8b/n1/research/overlap_adjoint_20261205/overlap_occupied_words_dec24.md"
     }
   ],
   "milestones": [
@@ -33919,132 +34220,150 @@
           "partial_status_review": "8ecdee4a745432d4ffd613b54054cffe6682b720:n1/research/joint60_20261211/reviews/joint_c16_acceptance_review.md"
         },
         "adjoint_overlap": {
-          "status": "partial",
-          "closure_note": "Distinctly reviewed default partial C16 supplier: The complete actual first factor-three adjoint-overlap block has a unique conditional background-response inverse at a fixed terminal physical spacing, controlled nonperturbative remainder and derivatives, and a common conditional volume inverse. The original scalar body, full retained and original-source polynomial, Haar/collar/Hessian/lifted-Pfaffian endpoint and thermal conventions remain. Physical retained coarse integration, simultaneous remaining parameter tuning, actual output reentry and arbitrary ultraviolet induction remain open.",
+          "status": "complete",
+          "closure_note": "The simultaneous ultraviolet recursion fixes integrated Wilsonian gauge and wave readings at physical momenta 2π and π and the original separated Ward zero at distance 1/3. The clipped actions, occupied graphs, full interactions and exceptional terms reenter at every step. The trial map contracts by at most 1/400. The inverse bare coupling is β_N − 2κ and the bare mass is zero at every finite depth. The interval remainder gives coefficient six uniformly in the starting level and allowed period.",
           "closure_evidence": [
             {
-              "source": "d712caa70bd46cc6ddf427afa395af3f0edb82f0:n1/research/overlap_adjoint_20261205/overlap_baseline_review.md",
-              "sections": "Full independent 86-atom review",
-              "scope": "Only the frozen old-evidence baseline A01-A08 and B01 is complete."
+              "source": "89c18ddf0263a58947c15cb660b36d81944c4e8b:n1/research/overlap_adjoint_20261205/overlap_occupied_trajectory_dec24.md",
+              "sections": "Full note",
+              "scope": "C16 only, within the specified physical family."
             },
             {
-              "source": "8ecdee4a745432d4ffd613b54054cffe6682b720:n1/research/overlap_adjoint_20261205/terminal_calibration_20261211/acceptance_and_algebra_review.md",
-              "sections": "Entire published proof or distinct analytic/scope review, at its stated first-block scope",
-              "scope": "The complete actual first factor-three adjoint-overlap block has a unique conditional background-response inverse at a fixed terminal physical spacing, controlled nonperturbative remainder and derivatives, and a common conditional volume inverse. The original scalar body, full retained and original-source polynomial, Haar/collar/Hessian/lifted-Pfaffian endpoint and thermal conventions remain. Physical retained coarse integration, simultaneous remaining parameter tuning, actual output reentry and arbitrary ultraviolet induction remain open."
+              "source": "89c18ddf0263a58947c15cb660b36d81944c4e8b:n1/research/overlap_adjoint_20261205/overlap_occupied_running_dec24.md",
+              "sections": "Full note",
+              "scope": "C16 only, within the specified physical family."
             },
             {
-              "source": "8ecdee4a745432d4ffd613b54054cffe6682b720:n1/research/overlap_adjoint_20261205/terminal_calibration_20261211/check_sources.py",
-              "sections": "Entire exact finite checker or its published receipt",
-              "scope": "Finite arithmetic, source-normalization or digest checks only; these do not evaluate the interacting Haar integral or replace the separately reviewed analytic proof."
+              "source": "89c18ddf0263a58947c15cb660b36d81944c4e8b:n1/research/overlap_adjoint_20261205/overlap_occupied_readings_dec24.md",
+              "sections": "Full note",
+              "scope": "C16 only, within the specified physical family."
             },
             {
-              "source": "8ecdee4a745432d4ffd613b54054cffe6682b720:n1/research/overlap_adjoint_20261205/terminal_calibration_20261211/check_terminal_calibration.py",
-              "sections": "Entire exact finite checker or its published receipt",
-              "scope": "Finite arithmetic, source-normalization or digest checks only; these do not evaluate the interacting Haar integral or replace the separately reviewed analytic proof."
+              "source": "89c18ddf0263a58947c15cb660b36d81944c4e8b:n1/research/overlap_adjoint_20261205/overlap_occupied_words_dec24.md",
+              "sections": "Full note",
+              "scope": "C16 only, within the specified physical family."
             },
             {
-              "source": "8ecdee4a745432d4ffd613b54054cffe6682b720:n1/research/overlap_adjoint_20261205/terminal_calibration_20261211/check_volume_inverse.py",
-              "sections": "Entire exact finite checker or its published receipt",
-              "scope": "Finite arithmetic, source-normalization or digest checks only; these do not evaluate the interacting Haar integral or replace the separately reviewed analytic proof."
+              "source": "89c18ddf0263a58947c15cb660b36d81944c4e8b:n1/research/overlap_adjoint_20261205/overlap_occupied_chain_dec24.md",
+              "sections": "Full note",
+              "scope": "C16 only, within the specified physical family."
             },
             {
-              "source": "8ecdee4a745432d4ffd613b54054cffe6682b720:n1/research/overlap_adjoint_20261205/terminal_calibration_20261211/conditional_terminal_inverse.md",
-              "sections": "Entire published proof or distinct analytic/scope review, at its stated first-block scope",
-              "scope": "The complete actual first factor-three adjoint-overlap block has a unique conditional background-response inverse at a fixed terminal physical spacing, controlled nonperturbative remainder and derivatives, and a common conditional volume inverse. The original scalar body, full retained and original-source polynomial, Haar/collar/Hessian/lifted-Pfaffian endpoint and thermal conventions remain. Physical retained coarse integration, simultaneous remaining parameter tuning, actual output reentry and arbitrary ultraviolet induction remain open."
+              "source": "89c18ddf0263a58947c15cb660b36d81944c4e8b:n1/research/overlap_adjoint_20261205/overlap_occupied_determinant_dec24.md",
+              "sections": "Full note",
+              "scope": "C16 only, within the specified physical family."
             },
             {
-              "source": "8ecdee4a745432d4ffd613b54054cffe6682b720:n1/research/overlap_adjoint_20261205/terminal_calibration_20261211/independent_classical_review.md",
-              "sections": "Entire published proof or distinct analytic/scope review, at its stated first-block scope",
-              "scope": "The complete actual first factor-three adjoint-overlap block has a unique conditional background-response inverse at a fixed terminal physical spacing, controlled nonperturbative remainder and derivatives, and a common conditional volume inverse. The original scalar body, full retained and original-source polynomial, Haar/collar/Hessian/lifted-Pfaffian endpoint and thermal conventions remain. Physical retained coarse integration, simultaneous remaining parameter tuning, actual output reentry and arbitrary ultraviolet induction remain open."
+              "source": "89c18ddf0263a58947c15cb660b36d81944c4e8b:n1/research/overlap_adjoint_20261205/overlap_occupied_bands_dec24.md",
+              "sections": "Full note",
+              "scope": "C16 only, within the specified physical family."
             },
             {
-              "source": "8ecdee4a745432d4ffd613b54054cffe6682b720:n1/research/overlap_adjoint_20261205/terminal_calibration_20261211/source_checks.json",
-              "sections": "Entire exact finite checker or its published receipt",
-              "scope": "Finite arithmetic, source-normalization or digest checks only; these do not evaluate the interacting Haar integral or replace the separately reviewed analytic proof."
+              "source": "89c18ddf0263a58947c15cb660b36d81944c4e8b:n1/research/overlap_adjoint_20261205/overlap_occupied_ends_dec24.md",
+              "sections": "Full note",
+              "scope": "C16 only, within the specified physical family."
             },
             {
-              "source": "8ecdee4a745432d4ffd613b54054cffe6682b720:n1/research/overlap_adjoint_20261205/terminal_calibration_20261211/sources.json",
-              "sections": "All direct source records and exact immutable commit/blob/byte/digest pins",
-              "scope": "Complete direct analytic input chain; its historical availability labels are retained."
+              "source": "89c18ddf0263a58947c15cb660b36d81944c4e8b:n1/research/overlap_adjoint_20261205/overlap_occupied_cancellation_dec24.md",
+              "sections": "Full note",
+              "scope": "C16 only, within the specified physical family."
             },
             {
-              "source": "8ecdee4a745432d4ffd613b54054cffe6682b720:n1/research/overlap_adjoint_20261205/terminal_calibration_20261211/terminal_calibration_checks.json",
-              "sections": "Entire exact finite checker or its published receipt",
-              "scope": "Finite arithmetic, source-normalization or digest checks only; these do not evaluate the interacting Haar integral or replace the separately reviewed analytic proof."
+              "source": "89c18ddf0263a58947c15cb660b36d81944c4e8b:n1/research/overlap_adjoint_20261205/overlap_occupied_curvature_dec24.md",
+              "sections": "Full note",
+              "scope": "C16 only, within the specified physical family."
             },
             {
-              "source": "8ecdee4a745432d4ffd613b54054cffe6682b720:n1/research/overlap_adjoint_20261205/terminal_calibration_20261211/volume_calibrated_inverse.md",
-              "sections": "Entire published proof or distinct analytic/scope review, at its stated first-block scope",
-              "scope": "The complete actual first factor-three adjoint-overlap block has a unique conditional background-response inverse at a fixed terminal physical spacing, controlled nonperturbative remainder and derivatives, and a common conditional volume inverse. The original scalar body, full retained and original-source polynomial, Haar/collar/Hessian/lifted-Pfaffian endpoint and thermal conventions remain. Physical retained coarse integration, simultaneous remaining parameter tuning, actual output reentry and arbitrary ultraviolet induction remain open."
+              "source": "89c18ddf0263a58947c15cb660b36d81944c4e8b:n1/research/overlap_adjoint_20261205/overlap_occupied_rotation_dec24.md",
+              "sections": "Full note",
+              "scope": "C16 only, within the specified physical family."
             },
             {
-              "source": "8ecdee4a745432d4ffd613b54054cffe6682b720:n1/research/overlap_adjoint_20261205/terminal_calibration_20261211/volume_inverse_checks.json",
-              "sections": "Entire exact finite checker or its published receipt",
-              "scope": "Finite arithmetic, source-normalization or digest checks only; these do not evaluate the interacting Haar integral or replace the separately reviewed analytic proof."
+              "source": "89c18ddf0263a58947c15cb660b36d81944c4e8b:n1/research/overlap_adjoint_20261205/overlap_occupied_regions_dec24.md",
+              "sections": "Full note",
+              "scope": "C16 only, within the specified physical family."
             },
             {
-              "source": "8ecdee4a745432d4ffd613b54054cffe6682b720:n1/research/overlap_adjoint_20261205/terminal_calibration_20261211/volume_inverse_review.md",
-              "sections": "Entire published proof or distinct analytic/scope review, at its stated first-block scope",
-              "scope": "The complete actual first factor-three adjoint-overlap block has a unique conditional background-response inverse at a fixed terminal physical spacing, controlled nonperturbative remainder and derivatives, and a common conditional volume inverse. The original scalar body, full retained and original-source polynomial, Haar/collar/Hessian/lifted-Pfaffian endpoint and thermal conventions remain. Physical retained coarse integration, simultaneous remaining parameter tuning, actual output reentry and arbitrary ultraviolet induction remain open."
+              "source": "89c18ddf0263a58947c15cb660b36d81944c4e8b:n1/research/overlap_adjoint_20261205/overlap_occupied_stationary_dec24.md",
+              "sections": "Full note",
+              "scope": "C16 only, within the specified physical family."
             },
             {
-              "source": "64911eb18b25fcc04419b0b864dbc9ea8f7acb10:n1/research/overlap_even_remainder_20261210/uniform_even_coupling_remainder.md",
-              "sections": "Direct immutable analytic supplier at the exact published source-manifest pin",
-              "scope": "Required direct analytic input for this bounded first-block result. The complete actual first factor-three adjoint-overlap block has a unique conditional background-response inverse at a fixed terminal physical spacing, controlled nonperturbative remainder and derivatives, and a common conditional volume inverse. The original scalar body, full retained and original-source polynomial, Haar/collar/Hessian/lifted-Pfaffian endpoint and thermal conventions remain. Physical retained coarse integration, simultaneous remaining parameter tuning, actual output reentry and arbitrary ultraviolet induction remain open."
+              "source": "89c18ddf0263a58947c15cb660b36d81944c4e8b:n1/research/overlap_adjoint_20261205/overlap_occupied_screening_dec24.md",
+              "sections": "Full note",
+              "scope": "C16 only, within the specified physical family."
             },
             {
-              "source": "bd345f8212dc5bd2f684d497edde3888f98a10cb:n1/research/overlap_adjoint_20261205/continuation40/uv/intrinsic_hard_fiber_geometry.md",
-              "sections": "Direct immutable analytic supplier at the exact published source-manifest pin",
-              "scope": "Required direct analytic input for this bounded first-block result. The complete actual first factor-three adjoint-overlap block has a unique conditional background-response inverse at a fixed terminal physical spacing, controlled nonperturbative remainder and derivatives, and a common conditional volume inverse. The original scalar body, full retained and original-source polynomial, Haar/collar/Hessian/lifted-Pfaffian endpoint and thermal conventions remain. Physical retained coarse integration, simultaneous remaining parameter tuning, actual output reentry and arbitrary ultraviolet induction remain open."
+              "source": "89c18ddf0263a58947c15cb660b36d81944c4e8b:n1/research/overlap_adjoint_20261205/overlap_occupied_repair_dec24.md",
+              "sections": "Full note",
+              "scope": "C16 only, within the specified physical family."
             },
             {
-              "source": "bd345f8212dc5bd2f684d497edde3888f98a10cb:n1/research/overlap_adjoint_20261205/continuation40/uv/real_compact_input_stability.md",
-              "sections": "Direct immutable analytic supplier at the exact published source-manifest pin",
-              "scope": "Required direct analytic input for this bounded first-block result. The complete actual first factor-three adjoint-overlap block has a unique conditional background-response inverse at a fixed terminal physical spacing, controlled nonperturbative remainder and derivatives, and a common conditional volume inverse. The original scalar body, full retained and original-source polynomial, Haar/collar/Hessian/lifted-Pfaffian endpoint and thermal conventions remain. Physical retained coarse integration, simultaneous remaining parameter tuning, actual output reentry and arbitrary ultraviolet induction remain open."
+              "source": "89c18ddf0263a58947c15cb660b36d81944c4e8b:n1/research/overlap_adjoint_20261205/overlap_occupied_startup_dec24.md",
+              "sections": "Full note",
+              "scope": "C16 only, within the specified physical family."
             },
             {
-              "source": "bd345f8212dc5bd2f684d497edde3888f98a10cb:n1/research/overlap_adjoint_20261205/continuation40/uv/full_real_output_extraction.md",
-              "sections": "Direct immutable analytic supplier at the exact published source-manifest pin",
-              "scope": "Required direct analytic input for this bounded first-block result. The complete actual first factor-three adjoint-overlap block has a unique conditional background-response inverse at a fixed terminal physical spacing, controlled nonperturbative remainder and derivatives, and a common conditional volume inverse. The original scalar body, full retained and original-source polynomial, Haar/collar/Hessian/lifted-Pfaffian endpoint and thermal conventions remain. Physical retained coarse integration, simultaneous remaining parameter tuning, actual output reentry and arbitrary ultraviolet induction remain open."
+              "source": "89c18ddf0263a58947c15cb660b36d81944c4e8b:n1/research/overlap_adjoint_20261205/overlap_occupied_integrand_dec24.md",
+              "sections": "Full note",
+              "scope": "C16 only, within the specified physical family."
             },
             {
-              "source": "4eef54d95c2534afee3efbff966a9bdc761a4da1:n1/research/openai_november_reproduction_20261201/overlap/REAL_COARSE_JETS_OF_COMPACT_COEFFICIENT_GAS.md",
-              "sections": "Direct immutable analytic supplier at the exact published source-manifest pin",
-              "scope": "Required direct analytic input for this bounded first-block result. The complete actual first factor-three adjoint-overlap block has a unique conditional background-response inverse at a fixed terminal physical spacing, controlled nonperturbative remainder and derivatives, and a common conditional volume inverse. The original scalar body, full retained and original-source polynomial, Haar/collar/Hessian/lifted-Pfaffian endpoint and thermal conventions remain. Physical retained coarse integration, simultaneous remaining parameter tuning, actual output reentry and arbitrary ultraviolet induction remain open.",
-              "previous_source": "1d383577891aae0fb515c86c5817da9657528b94:n1/research/openai_november_reproduction_20261201/overlap/REAL_COARSE_JETS_OF_COMPACT_COEFFICIENT_GAS.md"
+              "source": "89c18ddf0263a58947c15cb660b36d81944c4e8b:n1/research/overlap_adjoint_20261205/overlap_occupied_mixed_dec24.md",
+              "sections": "Full note",
+              "scope": "C16 only, within the specified physical family."
             },
             {
-              "source": "4eef54d95c2534afee3efbff966a9bdc761a4da1:n1/research/openai_november_reproduction_20261201/overlap/C04_FULL_SOURCE_SCHUR_AND_ROOTED_NORM.md",
-              "sections": "Direct immutable analytic supplier at the exact published source-manifest pin",
-              "scope": "Required direct analytic input for this bounded first-block result. The complete actual first factor-three adjoint-overlap block has a unique conditional background-response inverse at a fixed terminal physical spacing, controlled nonperturbative remainder and derivatives, and a common conditional volume inverse. The original scalar body, full retained and original-source polynomial, Haar/collar/Hessian/lifted-Pfaffian endpoint and thermal conventions remain. Physical retained coarse integration, simultaneous remaining parameter tuning, actual output reentry and arbitrary ultraviolet induction remain open.",
-              "previous_source": "1d383577891aae0fb515c86c5817da9657528b94:n1/research/openai_november_reproduction_20261201/overlap/C04_FULL_SOURCE_SCHUR_AND_ROOTED_NORM.md"
+              "source": "89c18ddf0263a58947c15cb660b36d81944c4e8b:n1/research/overlap_adjoint_20261205/overlap_occupied_components_dec24.md",
+              "sections": "Full note",
+              "scope": "C16 only, within the specified physical family."
             },
             {
-              "source": "8ecdee4a745432d4ffd613b54054cffe6682b720:n1/research/joint60_20261211/reviews/joint_c16_acceptance_review.md",
-              "sections": "Entire published proof or distinct analytic/scope review, at its stated first-block scope",
-              "scope": "The complete actual first factor-three adjoint-overlap block has a unique conditional background-response inverse at a fixed terminal physical spacing, controlled nonperturbative remainder and derivatives, and a common conditional volume inverse. The original scalar body, full retained and original-source polynomial, Haar/collar/Hessian/lifted-Pfaffian endpoint and thermal conventions remain. Physical retained coarse integration, simultaneous remaining parameter tuning, actual output reentry and arbitrary ultraviolet induction remain open."
+              "source": "89c18ddf0263a58947c15cb660b36d81944c4e8b:n1/research/overlap_adjoint_20261205/overlap_occupied_generated_dec24.md",
+              "sections": "Full note",
+              "scope": "C16 only, within the specified physical family."
             },
             {
-              "source": "8ecdee4a745432d4ffd613b54054cffe6682b720:n1/research/joint60_20261211/reviews/joint_c16_acceptance_review.json",
-              "sections": "Entire signed review record and its exact subject hashes",
-              "scope": "Machine-readable companion to the distinct internal analytic/scope review. The complete actual first factor-three adjoint-overlap block has a unique conditional background-response inverse at a fixed terminal physical spacing, controlled nonperturbative remainder and derivatives, and a common conditional volume inverse. The original scalar body, full retained and original-source polynomial, Haar/collar/Hessian/lifted-Pfaffian endpoint and thermal conventions remain. Physical retained coarse integration, simultaneous remaining parameter tuning, actual output reentry and arbitrary ultraviolet induction remain open."
+              "source": "89c18ddf0263a58947c15cb660b36d81944c4e8b:n1/research/overlap_adjoint_20261205/overlap_occupied_inherited_dec24.md",
+              "sections": "Full note",
+              "scope": "C16 only, within the specified physical family."
+            },
+            {
+              "source": "89c18ddf0263a58947c15cb660b36d81944c4e8b:n1/research/overlap_adjoint_20261205/overlap_occupied_lifts_dec24.md",
+              "sections": "Full note",
+              "scope": "C16 only, within the specified physical family."
+            },
+            {
+              "source": "89c18ddf0263a58947c15cb660b36d81944c4e8b:n1/research/overlap_adjoint_20261205/overlap_occupied_wave_dec24.md",
+              "sections": "Full note",
+              "scope": "C16 only, within the specified physical family."
+            },
+            {
+              "source": "89c18ddf0263a58947c15cb660b36d81944c4e8b:n1/research/overlap_adjoint_20261205/overlap_occupied_reset_dec24.md",
+              "sections": "Full note",
+              "scope": "C16 only, within the specified physical family."
+            },
+            {
+              "source": "89c18ddf0263a58947c15cb660b36d81944c4e8b:n1/research/overlap_adjoint_20261205/overlap_occupied_reviews_dec24.md",
+              "sections": "Full note",
+              "scope": "C16 only, within the specified physical family."
+            },
+            {
+              "source": "89c18ddf0263a58947c15cb660b36d81944c4e8b:n1/research/overlap_adjoint_20261205/overlap_occupied_scope_dec24.md",
+              "sections": "1–5",
+              "scope": "Separate assessment of adjoint_overlap C16 against the complete criterion."
             }
           ],
           "hypothesis_checks": [
-            "Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.",
-            "The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.",
-            "Use the actual original mass-zero overlap compact law and its complete first factor-three block, with the original thermal parity and coarse periods at least nine. Fix the terminal physical spacing and prescribed conditional response before selecting the bare coupling.",
-            "Use the exact source coordinate T=-i sigma_3/2 and the complete real-jet coupling theorem through order at least four. The classical response lies between 2/3 and 2; reduce the admitted g_0 so g_0^4 <= rho^2 r_g^2/(6a).",
-            "Retain every scalar, retained-fermion and original-source coefficient, the complete source-orbit integral, exact Haar/collar/Hessian/lifted-Pfaffian endpoint and compact complement. The cover limit concerns the same local conditional response, with the full source graph tail."
+            "Use one massless adjoint Majorana, half overlap, smooth collar, probability Haar and positive Berezin exponent. Space is periodic and spin time antiperiodic. Take L a sufficiently large power of three, n_0 = 32 times 3^j_0 sufficiently large as in trajectory section 1 and a_s = 1/(n_0 L^s). The physical sides are 3^i for i >= 0. The real target is fixed outside the countable exceptional Ward set. The bare coefficient can depend on volume.",
+            "Use the actual stationary subtractions and full fitted scalar and two-excitation readings at terminal spacing 1/n_0. Apply the smooth auxiliary integration after forming any measured word. The marked ternary images remain distinct. Use the fixed tests, complex coupling bands, short lifted zeros and adjacent array bounds of reset and the joint covariance on the held-real chart."
           ],
           "excluded_claims": [
-            "No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.",
-            "Default partial C16 only; no explicit nondefault grade and no completed gate.",
-            "No physical integration of the retained coarse fields, simultaneous remaining renormalization conditions, arbitrary ultraviolet depth, critical trajectory, continuum coupling, or supersymmetry completion."
+            "No volume-independent bare coefficient, uniform Ward determinant bound, critical soft-mass identification, unrestricted normalized marked estimate, arbitrary-depth induction for measured source images, continuum, mass gap or supersymmetry conclusion. No change to other milestones or routes."
           ],
-          "next_action": "Use the complete calibrated conditional density as the exact first-step input to the remaining physical normalization and next-input analysis; prove the coupled recursion with common fixed physical data and uniform remainder/admission bounds.",
-          "remaining_condition": "Prove the simultaneous remaining relevant and marginal parameter conditions, physical retained coarse integration and fixed-data normalization, actual output admission at later scales, and one compatible arbitrarily deep ultraviolet trajectory. The proved infinite-volume inverse is conditional at one fixed terminal spacing.",
-          "partial_status_review": "8ecdee4a745432d4ffd613b54054cffe6682b720:n1/research/joint60_20261211/reviews/joint_c16_acceptance_review.md"
+          "remaining_condition": "",
+          "next_action": "Prove the complete marked induction and control terminal normalization for the original massless low and saturated products at these same tuned parameters and physical periods.",
+          "completion_status_review": "89c18ddf0263a58947c15cb660b36d81944c4e8b:n1/research/overlap_adjoint_20261205/overlap_occupied_scope_dec24.md"
         }
       },
       "evidence": [
@@ -49756,9 +50075,9 @@
     "timezone": "UTC",
     "human_operator": "Li Botao",
     "implementation_author": "OpenAI Codex GPT-6 /root",
-    "review_status": "accepted",
-    "distinct_code_review": "accepted",
-    "parent_commit": "029581715c6846f4ef5af83365bbf69eb648b214",
+    "review_status": "pending",
+    "distinct_code_review": "pending",
+    "parent_commit": "89c18ddf0263a58947c15cb660b36d81944c4e8b",
     "previous_assessed_main": "22bb0d93ba9bd40b6cdfe8c829958df75e64a6a3",
     "previous_ledger_blob": "50548c95a75b0d77e6e10754851c40175723cd47",
     "previous_assessment_path": "history/map_1_10_0/assessment.json",
@@ -50955,6 +51274,16 @@
         "proof_commit": "029581715c6846f4ef5af83365bbf69eb648b214",
         "scope_review": "029581715c6846f4ef5af83365bbf69eb648b214:n1/research/overlap_adjoint_20261205/overlap_full_activities_scope_dec24.md",
         "reviewer": "/root/folded_review"
+      },
+      {
+        "route": "adjoint_overlap",
+        "atom": "C16",
+        "weight": 2,
+        "prior_grade": 0.5,
+        "grade": 1,
+        "proof_commit": "89c18ddf0263a58947c15cb660b36d81944c4e8b",
+        "scope_review": "89c18ddf0263a58947c15cb660b36d81944c4e8b:n1/research/overlap_adjoint_20261205/overlap_occupied_scope_dec24.md",
+        "reviewer": "/root/folded_review"
       }
     ],
     "criteria": "306350220591d57f2f87ac6827f907ae271fb218:n1/milestones/spectral_sources_1_11.md",
@@ -50988,12 +51317,19 @@
       },
       "scope_review": "029581715c6846f4ef5af83365bbf69eb648b214:n1/research/overlap_adjoint_20261205/overlap_full_activities_scope_dec24.md"
     },
-    "implementation_review": {
-      "reviewer": "/root/heat_audit",
-      "candidate": "5b3aaf80b0adfb63dcc0aab168760ce77946feae",
-      "commit": "1e9abfa2091a087ee9bf64dba6ec76bdcbfab51a",
-      "path": "n1/milestones/overlap_step_implementation_review_1_11.md",
-      "blob_sha": "30ec97188fa4dbc30ee2e402995e2024813099c6"
+    "overlap_trajectory_update": {
+      "plan_blob": "56e594d01abec508322bdb96830022247dbe246d",
+      "previous_main": "029581715c6846f4ef5af83365bbf69eb648b214",
+      "previous_ledger_blob": "38bcf94e32d5e55b755904512dbe0111e81d1bcd",
+      "previous_assessment_blob": "2770bc084ea02df6726fe578edc1b61631b9a404",
+      "previous_implementation_review": {
+        "reviewer": "/root/heat_audit",
+        "candidate": "5b3aaf80b0adfb63dcc0aab168760ce77946feae",
+        "commit": "1e9abfa2091a087ee9bf64dba6ec76bdcbfab51a",
+        "path": "n1/milestones/overlap_step_implementation_review_1_11.md",
+        "blob_sha": "30ec97188fa4dbc30ee2e402995e2024813099c6"
+      },
+      "scope_review": "89c18ddf0263a58947c15cb660b36d81944c4e8b:n1/research/overlap_adjoint_20261205/overlap_occupied_scope_dec24.md"
     }
   },
   "scoring_revision_history": [
@@ -55139,34 +55475,20 @@
       "latest_scope_review_commit": "306350220591d57f2f87ac6827f907ae271fb218"
     },
     "adjoint_overlap": {
-      "prior_scope_before_overlap_step": {
-        "prior_scope_before_overlap_means": {
-          "prior_scope_before_spectral_sources": {
-            "prior_scope_before_ordered_ward": {
-              "prior_scope_before_local_products": {
-                "prior_scope_before_edge_proof": {
-                  "prior_scope_before_physical_suppliers": {
-                    "assessed_main": "4eef54d95c2534afee3efbff966a9bdc761a4da1",
-                    "baseline_proof_commit": "0c2c072c82f4277005d65c7e01bd26b176d83e1e",
-                    "baseline_scope_review_commit": "d712caa70bd46cc6ddf427afa395af3f0edb82f0",
-                    "latest_scope_review_commit": "5b45584dced465f89efc72c79c40ca7d910d86f2",
-                    "six_gate_checkpoint_commit": "8c5e088f6f4712d30eaa44b1aa00a7413f8bbe3a",
-                    "availability_basis": "Rechecked all atomic closure evidence against assessed main and its ancestry. Every historical replacement retains the original Git blob, kind and source ID. Only availability changes. The graded scientific assessment is unchanged.",
-                    "prior_scope_before_joint60": {
-                      "assessed_main": "c055ba327f8e361718258da2a2eb31556144ff98",
-                      "baseline_proof_commit": "0c2c072c82f4277005d65c7e01bd26b176d83e1e",
-                      "baseline_scope_review_commit": "d712caa70bd46cc6ddf427afa395af3f0edb82f0",
-                      "latest_scope_review_commit": "c055ba327f8e361718258da2a2eb31556144ff98",
-                      "six_gate_checkpoint_commit": "8c5e088f6f4712d30eaa44b1aa00a7413f8bbe3a",
-                      "availability_basis": "All historical evidence and availability labels are preserved, not newly re-audited. Only the distinctly reviewed default partial E08 supplier is added from merged research PR #418. Four directly used C04/C11 suppliers retain their existing open-pull-request #268 availability and are explicit closure dependencies. Thus this result increases the reviewed score, but not the main-only score. The extensive partition lower bound is a new unscored strengthening of already-partial C18."
-                    },
-                    "prior_scope_before_main_publication": {
-                      "assessed_main": "5b45584dced465f89efc72c79c40ca7d910d86f2",
+      "prior_scope_before_overlap_trajectory": {
+        "prior_scope_before_overlap_step": {
+          "prior_scope_before_overlap_means": {
+            "prior_scope_before_spectral_sources": {
+              "prior_scope_before_ordered_ward": {
+                "prior_scope_before_local_products": {
+                  "prior_scope_before_edge_proof": {
+                    "prior_scope_before_physical_suppliers": {
+                      "assessed_main": "4eef54d95c2534afee3efbff966a9bdc761a4da1",
                       "baseline_proof_commit": "0c2c072c82f4277005d65c7e01bd26b176d83e1e",
                       "baseline_scope_review_commit": "d712caa70bd46cc6ddf427afa395af3f0edb82f0",
                       "latest_scope_review_commit": "5b45584dced465f89efc72c79c40ca7d910d86f2",
                       "six_gate_checkpoint_commit": "8c5e088f6f4712d30eaa44b1aa00a7413f8bbe3a",
-                      "availability_basis": "All historical evidence and availability labels are preserved. Only the distinctly reviewed default partial overlap D05 complete Gaussian comparator is added from merged research PR #420. Its complete closure inputs are assessed-main evidence; the three newly registered old analytic inputs are pinned to input main 1617836c3360bdd26a4ec40f516f9c2bcb6b3332. The prior E08 record and its four historical open-pull-request inputs remain unchanged.",
+                      "availability_basis": "Rechecked all atomic closure evidence against assessed main and its ancestry. Every historical replacement retains the original Git blob, kind and source ID. Only availability changes. The graded scientific assessment is unchanged.",
                       "prior_scope_before_joint60": {
                         "assessed_main": "c055ba327f8e361718258da2a2eb31556144ff98",
                         "baseline_proof_commit": "0c2c072c82f4277005d65c7e01bd26b176d83e1e",
@@ -55174,36 +55496,55 @@
                         "latest_scope_review_commit": "c055ba327f8e361718258da2a2eb31556144ff98",
                         "six_gate_checkpoint_commit": "8c5e088f6f4712d30eaa44b1aa00a7413f8bbe3a",
                         "availability_basis": "All historical evidence and availability labels are preserved, not newly re-audited. Only the distinctly reviewed default partial E08 supplier is added from merged research PR #418. Four directly used C04/C11 suppliers retain their existing open-pull-request #268 availability and are explicit closure dependencies. Thus this result increases the reviewed score, but not the main-only score. The extensive partition lower bound is a new unscored strengthening of already-partial C18."
+                      },
+                      "prior_scope_before_main_publication": {
+                        "assessed_main": "5b45584dced465f89efc72c79c40ca7d910d86f2",
+                        "baseline_proof_commit": "0c2c072c82f4277005d65c7e01bd26b176d83e1e",
+                        "baseline_scope_review_commit": "d712caa70bd46cc6ddf427afa395af3f0edb82f0",
+                        "latest_scope_review_commit": "5b45584dced465f89efc72c79c40ca7d910d86f2",
+                        "six_gate_checkpoint_commit": "8c5e088f6f4712d30eaa44b1aa00a7413f8bbe3a",
+                        "availability_basis": "All historical evidence and availability labels are preserved. Only the distinctly reviewed default partial overlap D05 complete Gaussian comparator is added from merged research PR #420. Its complete closure inputs are assessed-main evidence; the three newly registered old analytic inputs are pinned to input main 1617836c3360bdd26a4ec40f516f9c2bcb6b3332. The prior E08 record and its four historical open-pull-request inputs remain unchanged.",
+                        "prior_scope_before_joint60": {
+                          "assessed_main": "c055ba327f8e361718258da2a2eb31556144ff98",
+                          "baseline_proof_commit": "0c2c072c82f4277005d65c7e01bd26b176d83e1e",
+                          "baseline_scope_review_commit": "d712caa70bd46cc6ddf427afa395af3f0edb82f0",
+                          "latest_scope_review_commit": "c055ba327f8e361718258da2a2eb31556144ff98",
+                          "six_gate_checkpoint_commit": "8c5e088f6f4712d30eaa44b1aa00a7413f8bbe3a",
+                          "availability_basis": "All historical evidence and availability labels are preserved, not newly re-audited. Only the distinctly reviewed default partial E08 supplier is added from merged research PR #418. Four directly used C04/C11 suppliers retain their existing open-pull-request #268 availability and are explicit closure dependencies. Thus this result increases the reviewed score, but not the main-only score. The extensive partition lower bound is a new unscored strengthening of already-partial C18."
+                        }
                       }
-                    }
+                    },
+                    "availability_basis": "Previous pins retained. New scientific closures and scope decisions on main.",
+                    "assessed_main": "923c9b4b8ed792d530da2f3397b43e5538e65b05",
+                    "latest_scope_review_commit": "923c9b4b8ed792d530da2f3397b43e5538e65b05"
                   },
                   "availability_basis": "Previous pins retained. New scientific closures and scope decisions on main.",
-                  "assessed_main": "923c9b4b8ed792d530da2f3397b43e5538e65b05",
-                  "latest_scope_review_commit": "923c9b4b8ed792d530da2f3397b43e5538e65b05"
+                  "assessed_main": "13fcf7ce8a27c521064886982a4348990b64616f",
+                  "latest_scope_review_commit": "13fcf7ce8a27c521064886982a4348990b64616f"
                 },
                 "availability_basis": "Previous pins retained. New scientific closures and scope decisions on main.",
-                "assessed_main": "13fcf7ce8a27c521064886982a4348990b64616f",
-                "latest_scope_review_commit": "13fcf7ce8a27c521064886982a4348990b64616f"
+                "assessed_main": "4923f53fe34ed461f2a901c3c9ad8e4038bf50d3",
+                "latest_scope_review_commit": "4923f53fe34ed461f2a901c3c9ad8e4038bf50d3"
               },
               "availability_basis": "Previous pins retained. New scientific closures and scope decisions on main.",
-              "assessed_main": "4923f53fe34ed461f2a901c3c9ad8e4038bf50d3",
-              "latest_scope_review_commit": "4923f53fe34ed461f2a901c3c9ad8e4038bf50d3"
+              "assessed_main": "22bb0d93ba9bd40b6cdfe8c829958df75e64a6a3",
+              "latest_scope_review_commit": "22bb0d93ba9bd40b6cdfe8c829958df75e64a6a3"
             },
             "availability_basis": "Previous pins retained. New scientific closures and scope decisions on main.",
-            "assessed_main": "22bb0d93ba9bd40b6cdfe8c829958df75e64a6a3",
-            "latest_scope_review_commit": "22bb0d93ba9bd40b6cdfe8c829958df75e64a6a3"
+            "assessed_main": "306350220591d57f2f87ac6827f907ae271fb218",
+            "latest_scope_review_commit": "306350220591d57f2f87ac6827f907ae271fb218"
           },
           "availability_basis": "Previous pins retained. New scientific closures and scope decisions on main.",
-          "assessed_main": "306350220591d57f2f87ac6827f907ae271fb218",
-          "latest_scope_review_commit": "306350220591d57f2f87ac6827f907ae271fb218"
+          "assessed_main": "011fbd4f212aa108484f4cebfe979667a53fb7ae",
+          "latest_scope_review_commit": "011fbd4f212aa108484f4cebfe979667a53fb7ae"
         },
         "availability_basis": "Previous pins retained. New scientific closures and scope decisions on main.",
-        "assessed_main": "011fbd4f212aa108484f4cebfe979667a53fb7ae",
-        "latest_scope_review_commit": "011fbd4f212aa108484f4cebfe979667a53fb7ae"
+        "assessed_main": "029581715c6846f4ef5af83365bbf69eb648b214",
+        "latest_scope_review_commit": "029581715c6846f4ef5af83365bbf69eb648b214"
       },
       "availability_basis": "Previous pins retained. New scientific closures and scope decisions on main.",
-      "assessed_main": "029581715c6846f4ef5af83365bbf69eb648b214",
-      "latest_scope_review_commit": "029581715c6846f4ef5af83365bbf69eb648b214"
+      "assessed_main": "89c18ddf0263a58947c15cb660b36d81944c4e8b",
+      "latest_scope_review_commit": "89c18ddf0263a58947c15cb660b36d81944c4e8b"
     }
   },
   "main_publication": {

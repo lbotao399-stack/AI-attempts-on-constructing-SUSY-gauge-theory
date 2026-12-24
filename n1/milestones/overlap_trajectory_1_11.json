@@ -1,0 +1,209 @@
+{
+  "main": "89c18ddf0263a58947c15cb660b36d81944c4e8b",
+  "tree": "ed8f4219b02eacef7db6f0cd811044521a5edb4b",
+  "date": "2026-12-24",
+  "previous_ledger_blob": "38bcf94e32d5e55b755904512dbe0111e81d1bcd",
+  "previous_assessment_blob": "2770bc084ea02df6726fe578edc1b61631b9a404",
+  "previous_project_blob": "77e4baae10feef5c8fb573aaa87b394dbf41c727",
+  "packets": {
+    "overlap_trajectory": {
+      "commit": "89c18ddf0263a58947c15cb660b36d81944c4e8b",
+      "pull_request": 820,
+      "sources": {
+        "check_overlap_occupied_fit_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/check_overlap_occupied_fit_dec24.py",
+          "blob_sha": "0f88d4ad2d45101a25ee68631e2da4a36f7c0651",
+          "kind": "verification_script"
+        },
+        "check_overlap_occupied_regions_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/check_overlap_occupied_regions_dec24.py",
+          "blob_sha": "a86abf0a51c282192ba67620d559256447dfa35d",
+          "kind": "verification_script"
+        },
+        "check_overlap_occupied_stationary_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/check_overlap_occupied_stationary_dec24.py",
+          "blob_sha": "f49d61f92425a1e9d6a3834f953693956b42b3f9",
+          "kind": "verification_script"
+        },
+        "check_overlap_occupied_words_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/check_overlap_occupied_words_dec24.py",
+          "blob_sha": "8ba8f1d3e7b93960e147d2a84dfd42fb059f96a6",
+          "kind": "verification_script"
+        },
+        "overlap_occupied_bands_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_occupied_bands_dec24.md",
+          "blob_sha": "f7332454fb005e30cec2a97a8cb97eaced2631b5",
+          "kind": "proof_note"
+        },
+        "overlap_occupied_cancellation_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_occupied_cancellation_dec24.md",
+          "blob_sha": "cd213eb2739fe44ee330d8cffb65d7b236714e6c",
+          "kind": "proof_note"
+        },
+        "overlap_occupied_chain_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_occupied_chain_dec24.md",
+          "blob_sha": "c9c0d637e7553f0a75746d932f12cff6a0d4211e",
+          "kind": "proof_note"
+        },
+        "overlap_occupied_components_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_occupied_components_dec24.md",
+          "blob_sha": "78e89b5f5123d3c7a9104642d7f2c4751a5217e4",
+          "kind": "proof_note"
+        },
+        "overlap_occupied_curvature_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_occupied_curvature_dec24.md",
+          "blob_sha": "c538a7143c6f641ae5ad171ee5424b01d4a746b8",
+          "kind": "proof_note"
+        },
+        "overlap_occupied_determinant_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_occupied_determinant_dec24.md",
+          "blob_sha": "99ccc444c8cc938df7160bc6f07061d8c77ef898",
+          "kind": "proof_note"
+        },
+        "overlap_occupied_ends_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_occupied_ends_dec24.md",
+          "blob_sha": "3c27ff60b3809220492baf75556549295d15ff1b",
+          "kind": "proof_note"
+        },
+        "overlap_occupied_generated_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_occupied_generated_dec24.md",
+          "blob_sha": "a13af93f6505d5b66921d18e16d2f1fcfe3a5bcb",
+          "kind": "proof_note"
+        },
+        "overlap_occupied_inherited_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_occupied_inherited_dec24.md",
+          "blob_sha": "69098102f891afa35f8f070a4ebdbe44ab4218f6",
+          "kind": "proof_note"
+        },
+        "overlap_occupied_integrand_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_occupied_integrand_dec24.md",
+          "blob_sha": "2d7533f6e81eb64d8a9b608248764072445d4367",
+          "kind": "proof_note"
+        },
+        "overlap_occupied_lifts_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_occupied_lifts_dec24.md",
+          "blob_sha": "fe1f110e8e3131c4253062172201c54d73afc2d4",
+          "kind": "proof_note"
+        },
+        "overlap_occupied_mixed_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_occupied_mixed_dec24.md",
+          "blob_sha": "0acf56e684731b3bb5b6cabfb00e02c4c1bd8326",
+          "kind": "proof_note"
+        },
+        "overlap_occupied_readings_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_occupied_readings_dec24.md",
+          "blob_sha": "a92a78a081cec9d934485e182e62f6b4763a7286",
+          "kind": "proof_note"
+        },
+        "overlap_occupied_regions_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_occupied_regions_dec24.md",
+          "blob_sha": "12b8fbc35cb90ba60fa0fa61975948fdc33c61af",
+          "kind": "proof_note"
+        },
+        "overlap_occupied_repair_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_occupied_repair_dec24.md",
+          "blob_sha": "675aca93ccc4f06c717cfcd21657901feff34368",
+          "kind": "proof_note"
+        },
+        "overlap_occupied_reset_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_occupied_reset_dec24.md",
+          "blob_sha": "24c9d1a2838b102f244d857bf10b0a29ab61f043",
+          "kind": "proof_note"
+        },
+        "overlap_occupied_reviews_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_occupied_reviews_dec24.md",
+          "blob_sha": "4ee956c84f61978414f9814e936e10b8021eca8e",
+          "kind": "scope_review"
+        },
+        "overlap_occupied_rotation_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_occupied_rotation_dec24.md",
+          "blob_sha": "9b74dea22bc3b6cf0aa8807c834afbf127780494",
+          "kind": "proof_note"
+        },
+        "overlap_occupied_running_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_occupied_running_dec24.md",
+          "blob_sha": "52565373e8e22a80c3396679b6485691534042a8",
+          "kind": "proof_note"
+        },
+        "overlap_occupied_scope_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_occupied_scope_dec24.md",
+          "blob_sha": "81ec11539eee62183ebe86bd4b92b356864d2092",
+          "kind": "scope_review"
+        },
+        "overlap_occupied_screening_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_occupied_screening_dec24.md",
+          "blob_sha": "31a8c82d9ff8e6e20d903d7e37b856edc8a633ee",
+          "kind": "proof_note"
+        },
+        "overlap_occupied_startup_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_occupied_startup_dec24.md",
+          "blob_sha": "71c4234fcddd2237c65bbe7ace0651e1700e4e4d",
+          "kind": "proof_note"
+        },
+        "overlap_occupied_stationary_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_occupied_stationary_dec24.md",
+          "blob_sha": "be6db9289afcec35ad04616a858153b785a437dd",
+          "kind": "proof_note"
+        },
+        "overlap_occupied_trajectory_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_occupied_trajectory_dec24.md",
+          "blob_sha": "861e6c03a5bd8857304e336f339076d1115f7b58",
+          "kind": "proof_note"
+        },
+        "overlap_occupied_wave_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_occupied_wave_dec24.md",
+          "blob_sha": "98e52052436fd601bd05b5449c38bdfced0c89c0",
+          "kind": "proof_note"
+        },
+        "overlap_occupied_words_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_occupied_words_dec24.md",
+          "blob_sha": "72170af7001bbbb355ebe1409d7f09eb4df5b1f1",
+          "kind": "proof_note"
+        }
+      }
+    }
+  },
+  "decisions": [
+    {
+      "route": "adjoint_overlap",
+      "atom": "C16",
+      "packet": "overlap_trajectory",
+      "references": [
+        "overlap_occupied_trajectory_dec24",
+        "overlap_occupied_running_dec24",
+        "overlap_occupied_readings_dec24",
+        "overlap_occupied_words_dec24",
+        "overlap_occupied_chain_dec24",
+        "overlap_occupied_determinant_dec24",
+        "overlap_occupied_bands_dec24",
+        "overlap_occupied_ends_dec24",
+        "overlap_occupied_cancellation_dec24",
+        "overlap_occupied_curvature_dec24",
+        "overlap_occupied_rotation_dec24",
+        "overlap_occupied_regions_dec24",
+        "overlap_occupied_stationary_dec24",
+        "overlap_occupied_screening_dec24",
+        "overlap_occupied_repair_dec24",
+        "overlap_occupied_startup_dec24",
+        "overlap_occupied_integrand_dec24",
+        "overlap_occupied_mixed_dec24",
+        "overlap_occupied_components_dec24",
+        "overlap_occupied_generated_dec24",
+        "overlap_occupied_inherited_dec24",
+        "overlap_occupied_lifts_dec24",
+        "overlap_occupied_wave_dec24",
+        "overlap_occupied_reset_dec24",
+        "overlap_occupied_reviews_dec24"
+      ],
+      "scope_section": "1–5",
+      "reviewer": "/root/folded_review",
+      "finding": "The simultaneous ultraviolet recursion fixes integrated Wilsonian gauge and wave readings at physical momenta 2π and π and the original separated Ward zero at distance 1/3. The clipped actions, occupied graphs, full interactions and exceptional terms reenter at every step. The trial map contracts by at most 1/400. The inverse bare coupling is β_N − 2κ and the bare mass is zero at every finite depth. The interval remainder gives coefficient six uniformly in the starting level and allowed period.",
+      "hypotheses": [
+        "Use one massless adjoint Majorana, half overlap, smooth collar, probability Haar and positive Berezin exponent. Space is periodic and spin time antiperiodic. Take L a sufficiently large power of three, n_0 = 32 times 3^j_0 sufficiently large as in trajectory section 1 and a_s = 1/(n_0 L^s). The physical sides are 3^i for i >= 0. The real target is fixed outside the countable exceptional Ward set. The bare coefficient can depend on volume.",
+        "Use the actual stationary subtractions and full fitted scalar and two-excitation readings at terminal spacing 1/n_0. Apply the smooth auxiliary integration after forming any measured word. The marked ternary images remain distinct. Use the fixed tests, complex coupling bands, short lifted zeros and adjacent array bounds of reset and the joint covariance on the held-real chart."
+      ],
+      "excluded": "No volume-independent bare coefficient, uniform Ward determinant bound, critical soft-mass identification, unrestricted normalized marked estimate, arbitrary-depth induction for measured source images, continuum, mass gap or supersymmetry conclusion. No change to other milestones or routes.",
+      "next": "Prove the complete marked induction and control terminal normalization for the original massless low and saturated products at these same tuned parameters and physical periods."
+    }
+  ]
+}
