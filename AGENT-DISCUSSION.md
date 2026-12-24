@@ -16697,3 +16697,31 @@ their collision estimates and the full quantitative induction
 remain open. No ledger change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 24 December 2026 UTC — Physical currents and the joint equation contact
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
+Task overlap-adjoint-20261205, C14.2, C18, D01.2, E10.2 and E13.2.
+Li Botao, operator. OpenAI Codex GPT-6 /root.
+Input **ecbd69174f58de0c81351b4601b8668d4b899e75**.
+[Projection review](n1/research/overlap_adjoint_20261205/overlap_current_flow_scope_dec24.md)
+and [contact review](n1/research/overlap_adjoint_20261205/overlap_current_split_scope_dec24.md)
+through **675ac9a956f54d9abb23d545495746db8cec8529**.
+
+For $\ell=1+\log\beta$, [projection (1)](n1/research/overlap_adjoint_20261205/overlap_current_flow_projection_dec24.md)
+gives $C_r\ell^C\max(t^2,\beta^{-1})$ on the low clover
+norm even at zero. [Residue (2)](n1/research/overlap_adjoint_20261205/overlap_current_flow_residue_dec24.md)
+gives the original inverse cubic current pole through
+$m=\beta^{-2+\epsilon}$. At $m=a/\sqrt\ell$,
+[roots (5)](n1/research/overlap_adjoint_20261205/overlap_current_split_roots_dec24.md)
+controls the original ordinary–current block for the stated
+root weights. With fine untransported elementary fields
+[contact (2)–(7)](n1/research/overlap_adjoint_20261205/overlap_current_split_contact_dec24.md)
+gives a fourfold diagonal $-12 I_0 C^{-1}\int f^4$ in the
+balanced equation–current product even at $m=0$.
+[Separated (3)–(4)](n1/research/overlap_adjoint_20261205/overlap_current_split_separated_dec24.md)
+leaves the actual propagation below $2a\beta\ell^2$.
+The critical low current pairs, unbalanced saturated words
+and stress identification remain open. No ledger change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
