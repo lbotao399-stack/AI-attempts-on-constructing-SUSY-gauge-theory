@@ -16825,3 +16825,32 @@ matching remain open. [Two separate internal AI reviews and replay](n1/research/
 No score change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 24 December 2026 UTC — Two separated neutral pairs and the induced length dependence
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
+Task overlap-adjoint-20261205, adjoint overlap C15 and C17
+at B08.5, C14.2, C16 and C18.
+Li Botao, operator. OpenAI Codex GPT-6 /root.
+Input **09325fbdb2328c242417d05e81753b0f00ecb68e**.
+[Technical decisions](n1/research/overlap_adjoint_20261205/overlap_neutral_decay_reviews_dec24.md)
+and [scope](n1/research/overlap_adjoint_20261205/overlap_neutral_decay_scope_dec24.md)
+through **6d917ed6a5fdd792c156cf4d565302a2f42735cf**.
+
+In the original conditional body, [the local inverse tests](n1/research/overlap_adjoint_20261205/overlap_neutral_decay_columns_dec24.md)
+permit whole-component swaps including at zero mass.
+[Mixing](n1/research/overlap_adjoint_20261205/overlap_neutral_decay_mixing_dec24.md)
+gives diameter decay between neutral pairs.
+[Response (1)–(3)](n1/research/overlap_adjoint_20261205/overlap_neutral_decay_response_dec24.md)
+controls the gauge Hessian and the free sums through growing
+degree with two derivatives for $3\le b\le\beta^{\kappa/1000}$.
+At zero mass the [local four-gluino sum](n1/research/overlap_adjoint_20261205/overlap_neutral_decay_signal_dec24.md)
+lies between $cb/\beta$ and $Cb/\beta$.
+[Stiffness (2)–(3)](n1/research/overlap_adjoint_20261205/overlap_neutral_decay_stiffness_dec24.md)
+gives a linear length term and a direction-dependent logarithm
+in the inverse transverse comparison. Both calculations
+use shrinking physical widths. The complete iteration,
+fixed physical data and vacuum-normalized critical hierarchy
+remain open. No ledger change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
