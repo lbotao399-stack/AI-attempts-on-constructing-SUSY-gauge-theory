@@ -15,8 +15,8 @@ At any ternary lattice width $n\le N/32$ take the
 [original cells and paths](uv20_exact_blocking.md).
 For a root $X$ use $v_{n,X}$ supported on its cell,
 given by $n^{-2}R_x^Tf_{n,X}(x)$ with deterministic
-complex data bounded by one in the twelve slots at
-each site $x$. Use the same lift convention for all
+complex data of Euclidean norm at most one in the
+twelve slots at each site $x$. Use the same lift convention for all
 widths, including the original signed translations.
 For coefficients $w_{n,X}$ put
 $$
