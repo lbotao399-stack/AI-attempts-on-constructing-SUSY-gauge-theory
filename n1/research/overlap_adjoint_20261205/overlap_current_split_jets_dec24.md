@@ -12,13 +12,24 @@ and $a^{1/2}v_j^T\lambda$ on the fine part of an
 ordinary tag. Take compact physical current tests in a
 common lift with fixed margins as before. Ordinary tags
 can be any in [the joint series §1](overlap_joint_series_dec24.md)
-on their original unit balls. In the argument below
-only $\|v_j\|_2\le C\sqrt\beta$ is needed on an ordinary
-tag. For a sum over retained widths this follows by
-Cauchy–Schwarz on the at most $C\beta$ widths through
-$1/a$ and on the tail with weights $ah$ since the sum
-of $1/(ah)$ there is bounded. The fine spectators have
-the same deterministic estimate by their definitions.
+on their original unit balls. On every fixed bounded
+physical enlargement of the current support one has
+$\|v_j\|_2\le C\sqrt\beta$. Indeed a sum over retained
+widths has this bound globally by Cauchy–Schwarz on
+the at most $C\beta$ widths through $1/a$ and on the
+tail with weights $ah$ since the sum of $1/(ah)$ there
+is bounded. The same global bound holds for the local
+clover, polar and ray tags. For the additional fine tags
+of [roots §1](overlap_joint_roots_dec24.md) without noise,
+use the square sum through $1/a$. The remaining widths
+give a pointwise bound $\sum_{n>1/a\ {\rm ternary}}n^{-2}
+\le C a^2$ since one cell at each width meets a site.
+This part has bounded norm on a fixed physical box.
+One cannot use the same deterministic two-norm globally
+for these tags. At identity take all cells, $l$ widths,
+unit data aligned in a common lift and
+$w_{n,X}=n^2/(N^2\sqrt l)$. The weight square sum is one
+but the column norm is $\sqrt l$.
 
 ## 1. Local prescription on a pair
 
@@ -136,10 +147,34 @@ tensor and a deterministic spin profile.
 
 ## 3. Contracting the remainder
 
-Work first with the polynomial $P$ in both the
-unsubtracted and Taylor terms. Its difference from
-$K$ in the unsubtracted term is negligible to every
-power by filter (3) and the deterministic column bounds.
+First, for either multiplier in filter (2), the error
+in filter (3) is at most $C_B a^B$ for every fixed $B$
+also in absolute row and column sums. Inside the path
+range use the operator error times the ball count $C a^{-4}$.
+Outside, $P$ vanishes. Multiply $k$ by a fixed smooth
+cutoff equal to one on $[-1,1]$ supported in $[-2,2]$.
+Its derivatives through order twelve are bounded by
+$C a^{-D}$ for some fixed $D$ by the formulas of filter
+§§1–2, using the entire integral near zero for the second
+multiplier. Hence the absolute Fourier integral weighted by
+$(1+|u|)^{10}$ costs at most $C a^{-D}$. In the argument
+of (3) take the single function $\operatorname{dist}(x,\cdot)$
+at a given output $x$, with unit differences instead of
+$C a$. Its size never enters the commutator estimates.
+Ten commutators give
+$|K(x,y)|\le C a^{-D}\operatorname{dist}(x,y)^{-10}$.
+Taking the geometric mean with the operator error from
+filter (3) gives arbitrary powers of $a$ times the summable
+fifth inverse power of the distance. This proves the assertion.
+
+Work first with the polynomial $P$ in both the unsubtracted
+and Taylor terms. Its difference from $K$ in the unsubtracted
+term is negligible to every power. Use filter (3) on the
+globally bounded columns and the row sum just proved on the
+additional long-width tail. The latter costs $C a^2$ per site
+before the operator, and the current is supported on at most
+$C a^{-4}$ sites. The Taylor comparison itself needs only
+the bounded physical enlargement.
 For a current profile expanded from $Y$, use the integral
 Taylor remainder of order $j=4$ or $2$. Each term has
 $j$ factors of $X-Y$ and one derivative of order $j$
