@@ -1,0 +1,152 @@
+{
+  "main": "029581715c6846f4ef5af83365bbf69eb648b214",
+  "tree": "763b62e39c775dbf7cc93cb2cf55e7bfd7bc6eec",
+  "date": "2026-12-24",
+  "previous_ledger_blob": "07af087eb41a8178346ff6de3d4ce44caab6a7a1",
+  "previous_assessment_blob": "834493ba045fb3cce9bbf225aa5f0ca0dd3bdc36",
+  "previous_project_blob": "65326ef7c515a96cf80b81a4492d702fc679a381",
+  "packets": {
+    "overlap_step": {
+      "commit": "029581715c6846f4ef5af83365bbf69eb648b214",
+      "pull_request": 816,
+      "sources": {
+        "check_overlap_full_activities_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/check_overlap_full_activities_dec24.py",
+          "blob_sha": "355d13570c34997be3a718588cc1c84967414aeb",
+          "kind": "verification_script"
+        },
+        "overlap_full_activities_center_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_full_activities_center_dec24.md",
+          "blob_sha": "33298441d81a68d07e8801d49efd63cab6563b95",
+          "kind": "proof_note"
+        },
+        "overlap_full_activities_domain_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_full_activities_domain_dec24.md",
+          "blob_sha": "21a13eb8a54178b92b10a0a6ca902c0bc89c347f",
+          "kind": "proof_note"
+        },
+        "overlap_full_activities_integral_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_full_activities_integral_dec24.md",
+          "blob_sha": "6c565f9f337afe071617cc00d30ecdab49998687",
+          "kind": "proof_note"
+        },
+        "overlap_full_activities_jets_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_full_activities_jets_dec24.md",
+          "blob_sha": "5f6f1aeedfff33324eef06e2a2d8bd3ae86263d6",
+          "kind": "proof_note"
+        },
+        "overlap_full_activities_join_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_full_activities_join_dec24.md",
+          "blob_sha": "7e93c89a303d12e214a5ba35f2282ec08af14c24",
+          "kind": "proof_note"
+        },
+        "overlap_full_activities_lift_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_full_activities_lift_dec24.md",
+          "blob_sha": "3401be8639c3ca8abfe15cdd4ab03937f2c495c8",
+          "kind": "proof_note"
+        },
+        "overlap_full_activities_mass_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_full_activities_mass_dec24.md",
+          "blob_sha": "0aa6b687dda987bc925a66dca1d0703ac8201db0",
+          "kind": "proof_note"
+        },
+        "overlap_full_activities_operators_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_full_activities_operators_dec24.md",
+          "blob_sha": "f55c7a306a64aeded24ce906d293f0bfac303682",
+          "kind": "proof_note"
+        },
+        "overlap_full_activities_profiles_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_full_activities_profiles_dec24.md",
+          "blob_sha": "e4d331c941105133a0b4ec38aaf43f4dfe81f73e",
+          "kind": "proof_note"
+        },
+        "overlap_full_activities_regular_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_full_activities_regular_dec24.md",
+          "blob_sha": "58eb4179afea66725efc9ccfbcee3eb9a8717a66",
+          "kind": "proof_note"
+        },
+        "overlap_full_activities_reserve_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_full_activities_reserve_dec24.md",
+          "blob_sha": "8c856bbc114f40708ae6b6109a4a8189014c9370",
+          "kind": "proof_note"
+        },
+        "overlap_full_activities_reviews_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_full_activities_reviews_dec24.md",
+          "blob_sha": "759256af3ba15dc452f2626d7dc2e15589cad3fe",
+          "kind": "scope_review"
+        },
+        "overlap_full_activities_rough_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_full_activities_rough_dec24.md",
+          "blob_sha": "d32798776cef9f1b4467f9cdc93c297edf40621a",
+          "kind": "proof_note"
+        },
+        "overlap_full_activities_scales_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_full_activities_scales_dec24.md",
+          "blob_sha": "595c3f7fcfdbe161bed01dc19a61bddb60bb373d",
+          "kind": "proof_note"
+        },
+        "overlap_full_activities_scope_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_full_activities_scope_dec24.md",
+          "blob_sha": "5a705f95c38c9952d70095bfd936141cfee525b2",
+          "kind": "scope_review"
+        },
+        "overlap_full_activities_sources_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_full_activities_sources_dec24.md",
+          "blob_sha": "db95ac58d35e4c50c957757995eb8306fd4a05f1",
+          "kind": "proof_note"
+        },
+        "overlap_full_activities_step_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_full_activities_step_dec24.md",
+          "blob_sha": "639e1d1a9757057c8523b29757d8e6e3c79553ae",
+          "kind": "proof_note"
+        },
+        "overlap_full_activities_target_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_full_activities_target_dec24.md",
+          "blob_sha": "6c59c9e5995b33d2a6558edabb2d125bb306bba9",
+          "kind": "proof_note"
+        },
+        "overlap_full_activities_weights_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_full_activities_weights_dec24.md",
+          "blob_sha": "f9fa12aa75940ebc0f495b338ada579d660205b0",
+          "kind": "proof_note"
+        }
+      }
+    }
+  },
+  "decisions": [
+    {
+      "route": "adjoint_overlap",
+      "atom": "C15",
+      "packet": "overlap_step",
+      "references": [
+        "overlap_full_activities_step_dec24",
+        "overlap_full_activities_target_dec24",
+        "overlap_full_activities_domain_dec24",
+        "overlap_full_activities_reserve_dec24",
+        "overlap_full_activities_center_dec24",
+        "overlap_full_activities_lift_dec24",
+        "overlap_full_activities_weights_dec24",
+        "overlap_full_activities_rough_dec24",
+        "overlap_full_activities_join_dec24",
+        "overlap_full_activities_integral_dec24",
+        "overlap_full_activities_scales_dec24",
+        "overlap_full_activities_regular_dec24",
+        "overlap_full_activities_jets_dec24",
+        "overlap_full_activities_operators_dec24",
+        "overlap_full_activities_mass_dec24",
+        "overlap_full_activities_sources_dec24",
+        "overlap_full_activities_profiles_dec24",
+        "overlap_full_activities_reviews_dec24"
+      ],
+      "scope_section": "1–5",
+      "reviewer": "/root/folded_review",
+      "finding": "The actual step from a to 3a controls small fields and their complement on the whole compact gauge image. It retains every interaction, all twelve Grassmann slots, independent source tags, saturation and 68 operator readings with their remainder. The 3a to 9a integration verifies the next input with explicit constants. The physical normalization, gauge action on the fields and axial law include the coincident contacts.",
+      "hypotheses": [
+        "Use the thermal single adjoint Majorana, probability Haar, smooth collar, positive Berezin exponent, half overlap and physical powers of the step theorem. Take a = 1/(32 times 3^j), N = 32 times 3^i, i >= j on the specified coupling tail, fixed real derivative order k >= 4 and 0 <= m <= 1.",
+        "Use the undivided local source family at both steps and the marked radii in sources section 1. Set additional marks to zero for the beta^(-1/2) expansion, with auxiliary order at least 64. Profile variation before the final integration uses the scalar of the retained marginal. In final vacuum units the all-degree comparison uses a/sqrt(1 + log beta) <= m <= a. At m = 0 the balanced and equation-excess tests remain valid."
+      ],
+      "excluded": "No unrestricted ordinary surplus estimate in Z_0 units, iteration to arbitrary depth, identification of the renormalized soft mass, physical mass gap, continuum or supersymmetry conclusion. No other milestone or route change.",
+      "next": "Bound the ordinary surplus and charged saturation in the original critical vacuum at physical resolution. Control changing constants and induced interactions through all scales on the tuned trajectory."
+    }
+  ]
+}

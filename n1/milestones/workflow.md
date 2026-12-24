@@ -530,3 +530,22 @@ Use the commands and publication order in §§14–17. The added proofs
 are `n1/milestones/overlap_means_sources_pin_1_11.json`,
 `n1/milestones/overlap_means_implementation_pin_1_11.json` and
 `coordination/overlap_means_assessment_pin_1_11.json`.
+
+## 19. Adjoint overlap C15 on map 1.11.0
+
+Replay §§17–18 and verify the exact [means assessment](history/map_1_11_0_means/assessment.json),
+[project](history/map_1_11_0_means/project.json), ledger blob and both
+prior implementation receipts. Apply [one decision](overlap_step_1_11.json)
+from [PR 816](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/816)
+against [C15](catalog.md#c15) under the [signed scope](../research/overlap_adjoint_20261205/overlap_full_activities_scope_dec24.md).
+Use the existing unsplit weight. Count the transition once in both
+the milestone and atomic status tables and derive the new credit
+from the prior grade. Leave all other milestone records unchanged.
+The undivided source estimate at zero mass is local to the physical
+step. The ordinary surplus in final vacuum units remains open.
+
+Use the commands and publication order in §§14–18. Archive the
+proof files, sole implementation receipt and canonical assessment
+under `n1/milestones/overlap_step_sources_pin_1_11.json`,
+`n1/milestones/overlap_step_implementation_pin_1_11.json` and
+`coordination/overlap_step_assessment_pin_1_11.json` respectively.

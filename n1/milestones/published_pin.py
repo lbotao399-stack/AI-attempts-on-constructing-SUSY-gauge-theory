@@ -75,31 +75,43 @@ MEANS_REVIEW_PATH = 'n1/milestones/overlap_means_implementation_review_1_11.md'
 MEANS_REVIEW_PIN = 'n1/milestones/overlap_means_implementation_pin_1_11.json'
 
 
+STEP_REVIEW_PATH = 'n1/milestones/overlap_step_implementation_review_1_11.md'
+STEP_REVIEW_PIN = 'n1/milestones/overlap_step_implementation_pin_1_11.json'
+
+
 def verify_means_inputs(plan):
+    verify_supplement(plan, 'initial', 'spectral_sources', 'overlap_means')
+
+
+def verify_step_inputs(plan):
+    verify_supplement(plan, 'means', 'overlap_means', 'overlap_step')
+
+
+def verify_supplement(plan, archive, previous, name):
     """Verify the prior publication and each sibling file of the new proof in one archived tree."""
     folder = ROOT / 'n1/milestones'
-    initial = folder / 'history/map_1_11_0_initial'
+    initial = folder / ('history/map_1_11_0_' + archive)
     project = (initial / 'project.json').read_bytes()
     if object_id(b'blob', project) != plan['previous_project_blob']:
-        raise ValueError('incorrect initial 1.11 project')
+        raise ValueError('incorrect prior project for ' + name)
     source = json.loads(project)['milestone_source']
     if source['assessment_blob'] != plan['previous_assessment_blob']:
-        raise ValueError('incorrect initial 1.11 assessment pin')
-    verify(json.loads((ROOT / 'coordination/spectral_sources_assessment_pin_1_11.json').read_bytes()),
+        raise ValueError('incorrect prior assessment pin for ' + name)
+    verify(json.loads((ROOT / f'coordination/{previous}_assessment_pin_1_11.json').read_bytes()),
            source['commit'], source['assessment_path'], source['assessment_blob'],
            (initial / 'assessment.json').read_bytes())
-    pin = json.loads((folder / 'overlap_means_sources_pin_1_11.json').read_bytes())
-    packet = plan['packets']['overlap_means']
+    pin = json.loads((folder / f'{name}_sources_pin_1_11.json').read_bytes())
+    packet = plan['packets'][name]
     if packet['commit'] != plan['main']:
-        raise ValueError('incorrect overlap means proof commit')
+        raise ValueError('incorrect proof commit for ' + name)
     for item in packet['sources'].values():
         header = verify(pin, plan['main'], item['path'], item['blob_sha'], (ROOT / item['path']).read_bytes())
         if header[0] != b'tree ' + plan['tree'].encode():
-            raise ValueError('unexpected overlap means proof tree')
+            raise ValueError('unexpected proof tree for ' + name)
 
 
-def verify_review(record, *, edge=False, products=False, ward=False, spectral=False, means=False):
-    if sum((edge, products, ward, spectral, means)) > 1:
+def verify_review(record, *, edge=False, products=False, ward=False, spectral=False, means=False, step=False):
+    if sum((edge, products, ward, spectral, means, step)) > 1:
         raise ValueError('select one implementation receipt')
     path, pin = (EDGE_REVIEW_PATH, EDGE_REVIEW_PIN) if edge else (REVIEW_PATH, REVIEW_PIN)
     if products:
@@ -114,6 +126,10 @@ def verify_review(record, *, edge=False, products=False, ward=False, spectral=Fa
         path, pin = MEANS_REVIEW_PATH, MEANS_REVIEW_PIN
         if record['reviewer'] != '/root/folded_review':
             raise ValueError('unexpected overlap means implementation reviewer')
+    if step:
+        path, pin = STEP_REVIEW_PATH, STEP_REVIEW_PIN
+        if record['reviewer'] != '/root/heat_audit':
+            raise ValueError('unexpected overlap step implementation reviewer')
     if (record['path'] != path or not re.fullmatch(r'/root/[a-z0-9_]+', record['reviewer'])
             or not re.fullmatch(r'[0-9a-f]{40}', record['candidate'])):
         raise ValueError('invalid implementation receipt')
