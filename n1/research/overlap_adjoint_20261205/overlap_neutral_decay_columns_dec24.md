@@ -95,7 +95,7 @@ full inverse.
 
 There are absolute $K,c>0$ such that for any finite list
 of cells $X_i$ and radii $R_i\ge K(1+\log b)$ with
-$d_b(X_i,X_j)>12(R_i+R_j)$ at distinct positions,
+$d_b(X_i,X_j)>12(R_i+R_j)$ for every $i\ne j$,
 $$
  \boxed{\displaystyle
  \Pr(\text{failure at every }(X_i,R_i))

@@ -38,8 +38,12 @@ For each hard edge compare its descending path followed by
 this edge with the descending path to the next site, using
 the outgoing coarse ray first in the crossing case.
 They are words of length at most $4b$ with the same counts.
-Reorder by at most $16b^2$ adjacent interchanges. In each
-plaque of this comparison at most one direction can cross
+Reorder by at most $16b^2$ adjacent interchanges. For an
+outgoing edge in direction $\mu$, deleting all $\mu$ letters
+leaves the same transverse digit word in both paths. Move
+just the $\mu$ letters stably to the front, so every
+interchange on this path uses $\mu$. In each
+plaquette of this comparison at most one direction can cross
 the coarse cell, since only one count can reach $b$.
 All its reference plaquettes are identity even on a curved
 coarse array. The other three straight coordinate bounds
