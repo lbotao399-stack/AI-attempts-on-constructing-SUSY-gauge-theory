@@ -103,7 +103,7 @@ $N_{\rm occ}$, so (2) holds between the dressed states too.
 Use all links in the [original closed support](gauge_weight.md).
 The [Wilson gap proof](../november_majorana_transfer_20261201/adjoint_full_operator_audit.md),
 blob **e0df2c4aea51bad1a8258f4d1d01f2cfa63d50e8**,
-gives $1/2\le H^2\le64$ there. Use the same stencil on
+gives $1/2\le H^2\le169$ there. Use the same stencil on
 all links and let $T=1-H^2/256$. On the support
 $\|T\|_{\rm op}\le q=511/512$.
 In the sign series
