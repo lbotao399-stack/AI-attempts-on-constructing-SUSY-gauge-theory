@@ -165,7 +165,13 @@ those of regions (1). On separated terms use the same
 kernels and ordered integral expansions with the
 bounded extensions just proved. A hybrid reads one
 of the two specified fields at each inspected link,
-with changes only in the designated regions. Even if
+with changes only in the designated regions. Start at
+$V_f$, change the assigned links to their selected $V_*$
+values, and leave unassigned links at $V_f$ in every
+hybrid. The incoming $P_1$ kernel itself may use raw
+$V$ away from the assigned windows. These prescriptions
+must agree at the final field on the intact sector.
+Even if
 an omitted test would have failed, successive hybrids
 still differ **only** on the assigned set. Equal
 local terms cancel in their difference. Thus the
@@ -196,6 +202,14 @@ use the fixed possible stencil, retaining the actual
 test value within the coefficient.
 
 ## 3. Joining the integrations
+
+Keep the axial-order slice tree of Part I §7.1 independent
+of the auxiliary forest in repair §2. When passing to that
+slice, a root-fixing fine gauge $h$ also changes the fine
+Haar site frames by $g\mapsto gh^{-1}$. Their conditional
+product law is unchanged given the links. Thus the integrated
+fine expression has the slice invariance. There is no such
+claim with the frame values held unchanged.
 
 For a finite truncation first select the incoming
 exceptional list as in (11.1). Its original supports
