@@ -16756,3 +16756,29 @@ contact limit supplies no propagating gluino or mass
 identification. No ledger change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 24 December 2026 UTC — Conditional hard correlations at the first physical block
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
+Task overlap-adjoint-20261205, C15, C17 and B08.5.
+Li Botao, operator. OpenAI Codex GPT-6 /root.
+Input **47b9693c5055198d399c2acad3f958932a399cb2**.
+[Technical checks](n1/research/overlap_adjoint_20261205/overlap_hard_correlations_reviews_dec24.md)
+and [scope decision](n1/research/overlap_adjoint_20261205/overlap_hard_correlations_scope_dec24.md)
+through **8f4692f0d12c7557ea870ca94929bc470adbe8ff**.
+
+Under the first lifted body at every $0\le m\le1$,
+[covariance](n1/research/overlap_adjoint_20261205/overlap_hard_correlations_covariance_dec24.md)
+sums both conditional histories including rough components.
+[Trees](n1/research/overlap_adjoint_20261205/overlap_hard_correlations_trees_dec24.md)
+give spatial decay and $\beta^{1-r}$ for fixed connected
+orders in transported frames. The
+[action](n1/research/overlap_adjoint_20261205/overlap_hard_correlations_action_dec24.md)
+retains frame contacts and the [axial identity](n1/research/overlap_adjoint_20261205/overlap_hard_correlations_axial_dec24.md)
+keeps the scalar anomaly. At zero mass the
+[quartic lower bound](n1/research/overlap_adjoint_20261205/overlap_hard_correlations_signal_dec24.md)
+is at fixed lattice range. The final vacuum comparison,
+iteration and physical interaction remain open.
+No ledger change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
