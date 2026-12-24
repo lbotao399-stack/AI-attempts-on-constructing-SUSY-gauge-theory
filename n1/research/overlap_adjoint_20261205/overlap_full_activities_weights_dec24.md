@@ -45,7 +45,9 @@ column sums through any one fixed derivative order are
 bounded by a polynomial times $\sigma^J$, hence eventually
 less than $1/4$. For the first term put $B_0=1-K^0/M_0$.
 Use $\log M_0$ times the identity and the negative logarithm
-series in $B_0$. For a chunk of length $n$ the entry bound
+series in $B_0$. For this determinant expansion group the $240$
+hard three-vectors of each cell in one Euclidean block. Use its
+operator norm, with trace price $720$ per diagonal block. For a chunk of length $n$ the entry bound
 is $\sigma^n$, the number of endpoints per row at most
 $(2(n+1)l_0+3)^4$. Choose $n$ with their product below
 $1/32$. Use support exponent at most the reciprocal of
@@ -168,7 +170,9 @@ in one product, at most $k$ of them have a positive order.
 
 Classify (3) at a length cutoff $T$ in the original support
 size, always treating the local correction as finite.
-On an all-small support, $|\phi_e|\le R$, the finite
+On an all-small support, with $|\phi_e|\le R$, no flag
+on the correction support and $3R/\sqrt\beta<\theta/2$ in
+lift §4, the finite
 differences in (3) together have unscaled coefficient
 sum, with the **gauge derivatives scaled** as in (4),
 bounded at each root by
