@@ -16623,3 +16623,24 @@ Hilbert–Schmidt norm per transverse site. The coincident descending
 mean at that mass remains open. No ledger change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 24 December 2026 UTC — The mass ratio under a regularized spectral weight
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
+Task overlap-adjoint-20261205. C14.1 at C18 and D01.
+Li Botao, operator. OpenAI Codex GPT-6 /root.
+Input **69ede0f86d4eaa9cc1ea3e737c133e47cab07399**.
+[Internal AI reviews](n1/research/overlap_adjoint_20261205/overlap_thermal_flow_reviews_dec24.md)
+through **65baac6bbd738bc20849a6b04aa61329a95f39ca**.
+
+With $V=N^4$ and $\ell=1+\log\beta$,
+[comparison (1)](n1/research/overlap_adjoint_20261205/overlap_thermal_flow_comparison_dec24.md)
+bounds the physical log partition ratio per site by
+$V^{-1}\log(1/\nu_s(\mathcal G))+C\ell\beta^{-76/25}$.
+Here $\nu_s$ uses two subtractions at the inverse of the largest
+dyadic length through $\beta^{19/25}$ and $\mathcal G$ is the
+original segment event. On this event the Wilson flow leaves
+an error per site at most $C\ell^{22}\beta^{-31/10}$ in (3).
+The event probability under $\nu_s$ remains open. No score change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
