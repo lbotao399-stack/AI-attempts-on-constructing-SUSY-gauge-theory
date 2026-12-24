@@ -16644,3 +16644,29 @@ an error per site at most $C\ell^{22}\beta^{-31/10}$ in (3).
 The event probability under $\nu_s$ remains open. No score change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 24 December 2026 UTC — Physical adjoint overlap means at coincident cells
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
+Task overlap-adjoint-20261205, C14.1 at C18. Li Botao, operator.
+OpenAI Codex GPT-6 /root. Main through
+**d703f1ed914352781f21ef6657534533da415794**.
+Proof **4351caeae9a66ed6001991811f0010a789bba847**.
+[Technical AI reviews and checks](n1/research/overlap_adjoint_20261205/overlap_folded_reviews_dec24.md)
+and [separate scope review](n1/research/overlap_adjoint_20261205/overlap_folded_scope_dec24.md).
+
+For $V=N^4$, $\ell=1+\log\beta$ and fixed $b_0>0$,
+[the original vacuum comparison (1)](n1/research/overlap_adjoint_20261205/overlap_folded_vacuum_dec24.md)
+bounds $V^{-1}\log(Z_{\exp(-b_0\beta/2)}/Z_m)$ by
+$C\ell^C\beta^{-3-3/10^8}$ for $0\le m\le e^{-b_0\beta}$.
+The proof includes the two discarded-band costs, smooth cutoffs
+and all density derivatives. On the physical window
+$a/\sqrt\ell\le m\le a$,
+[the source estimates (5)–(7)](n1/research/overlap_adjoint_20261205/overlap_folded_means_dec24.md)
+bound the full ordinary surplus in weighted variation and
+give the common mixed graph for the descending, four-run and
+six-run rows. The undivided zero-mass surplus and the C14.2
+critical and joint blocking requirements remain open.
+The status decision belongs to a separate assessment.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
