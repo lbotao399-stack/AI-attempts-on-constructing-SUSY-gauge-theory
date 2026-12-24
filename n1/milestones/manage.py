@@ -1357,7 +1357,13 @@ MEANS_CODE_REVIEW = {
     'blob_sha': '3b2658f2045486db5bc36b7eb2be7452867f2495',
 }
 STEP_PLAN = '1cc07d4980987f23bfe565a0ab44bd907d7ba262'
-STEP_CODE_REVIEW = None
+STEP_CODE_REVIEW = {
+    'reviewer': '/root/heat_audit',
+    'candidate': '5b3aaf80b0adfb63dcc0aab168760ce77946feae',
+    'commit': '1e9abfa2091a087ee9bf64dba6ec76bdcbfab51a',
+    'path': 'n1/milestones/overlap_step_implementation_review_1_11.md',
+    'blob_sha': '30ec97188fa4dbc30ee2e402995e2024813099c6',
+}
 ACTIVE_ROUTES = ('wilson_majorana', 'adjoint_overlap')
 
 

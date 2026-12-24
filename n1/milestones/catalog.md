@@ -10,7 +10,7 @@ Each atomic gate earns its weight times its grade on each route. Default grades:
 
 **103 atomic gates within 75 stable milestone identifiers.**
 
-**Assessment state:** proposed. Scoring revision: Separate jointly routed fine means, absolute two-point variation, an entire common series, continuous tensor covariance, reflected words and volume orders. Keep the old acceptance, budgets and all previous evidence. Verify a neutral replay and require direct proof on every credited active leaf.
+**Assessment state:** reviewed. Scoring revision: Separate jointly routed fine means, absolute two-point variation, an entire common series, continuous tensor covariance, reflected words and volume orders. Keep the old acceptance, budgets and all previous evidence. Verify a neutral replay and require direct proof on every credited active leaf.
 
 [Frozen map 1.10.0](history/map_1_10_0/assessment.json) · [Physical means and tensor criteria](spectral_sources_1_11.md) · [Independent decisions](spectral_sources_scope_1_11.md) · [Overlap means](../research/overlap_adjoint_20261205/overlap_folded_scope_dec24.md) · [Overlap step](../research/overlap_adjoint_20261205/overlap_full_activities_scope_dec24.md). Native records retain historical availability.
 
