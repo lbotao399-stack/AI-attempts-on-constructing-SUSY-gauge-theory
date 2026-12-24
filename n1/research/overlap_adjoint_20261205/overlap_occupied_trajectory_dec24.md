@@ -21,9 +21,12 @@ large also for the comparisons below. The terminal
 spacing is $a_0=1/n_0$ in the original length unit.
 For physical side $3^i$, $i\ge0$, take
 $$
- a_s=\frac1{n_0 L^s},\qquad n_s=\frac{3^i}{a_s},
+ a_s=\frac1{n_0 L^s},\qquad n_s(i)=\frac{3^i}{a_s},
         \qquad 0\le s\le N,\quad N\ge1 .
 $$
+Here $n_0$ alone always denotes the fixed reference
+side, whereas $n_0(i)=3^i n_0$ is the actual terminal
+side. The side in the step estimates is $n_s(i)$.
 Thus the microscopic spacing is
 $(32\cdot3^{j_0+kN})^{-1}$. Gauge links are
 periodic, spin periodic in space and antiperiodic
@@ -45,7 +48,7 @@ Here is a reading of the gauge coordinate in
 (1) from the blocked density itself. Use the
 auxiliary integral of stationary §1 after
 the physical fields, with the actual $\beta$
-at each step. Start $u_N=6n_N^4(\beta_{\rm bare}
+at each step. Start $u_N=6n_N(i)^4(\beta_{\rm bare}
 +\log w(1))$ for the original density, restoring
 the constant of startup (1) once. At the terminal weak links write
 $\mathcal H_0(U)$ for its resulting ket density
@@ -123,7 +126,7 @@ By screening §5, $3x_s/4\le c_s\le3x_s/2$,
 uniformly in $N,i$. The ratios of the unrounded radii in one step
 are bounded by $(1+\ell/(x_s\log x_s))^2$,
 and the ceilings give $b(x_{s+1})\le2b(x_s)$
-after delay. Since $n_{s+1}=L n_s$ one choice
+after delay. Since $n_{s+1}(i)=L n_s(i)$ one choice
 of $n_0$ suffices for every geometric condition.
 
 For a trial vector $\boldsymbol\beta$ take
@@ -267,7 +270,7 @@ For the independent physical condition in
 differences of [the Ward prescription](ward_mass_response.md)
 **bfeb3590a2e32586bb552a71563ea9ea547b0acd**
 with $t=(3a_N)^{-1}$, now the sink time.
-Every integer $3\le t<n_N/2$ is permissible
+Every integer $3\le t<n_N(i)/2$ is permissible
 in the following argument. The [fixed-distance
 residues](fixed_distance_ward_volume.md)
 **de226220e090f1900c02f9c4ab9d61177ef32bfa**
@@ -374,10 +377,10 @@ depth. This estimate alone does not make
 the wave logarithms summable.
 
 At real data the total scalar consists of
-the microscopic $6n_N^4\log(e^{\beta_{\rm bare}}w(1))$
+the microscopic $6n_N(i)^4\log(e^{\beta_{\rm bare}}w(1))$
 and the sum of (7) of reset. At an intermediate
 level $s$ the removed terms, divided by
-$n_N^4$, satisfy the absolute bound
+$n_N(i)^4$, satisfy the absolute bound
 $$
   6|\beta_{\rm bare}+\log w(1)|
    +C_{L,h}\sum_{\substack{s\le j<N\\\mathrm{levels}}}
