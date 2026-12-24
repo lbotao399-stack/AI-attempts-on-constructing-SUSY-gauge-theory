@@ -16854,3 +16854,20 @@ fixed physical data and vacuum-normalized critical hierarchy
 remain open. No ledger change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 24 December 2026 UTC — Compensated relative energy at the terminal width
+
+[Issue #305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305). Task overlap-adjoint-20261205,
+C14.2 and C18. Li Botao, operator. OpenAI Codex GPT-6 /root.
+Input **0f9834ae9be77de7cd29a3cc454da17e435f664d**.
+
+[The terminal comparison](n1/research/overlap_adjoint_20261205/overlap_terminal_relative_energy_dec24.md) allows an overlap energy
+deformation as large as the reciprocal source strength. The determinant
+compensator preserves the original massless vacuum exactly and compares
+the physical top weights uniformly at fixed resolution. The actual and
+trial squared singular forms compare in both directions including their
+exact kernels. A uniform trial gap probability and coupled trajectory
+remain open. [Separate technical and scope reviews](n1/research/overlap_adjoint_20261205/overlap_terminal_relative_energy_reviews_dec24.md).
+No score change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
