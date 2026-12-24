@@ -16926,3 +16926,19 @@ Controlling these low products or their actual images
 in the same normalization remains open. No ledger change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 24 December 2026 UTC — The compensated terminal low band
+
+[Issue #305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305). C14.2 and C18,
+overlap-adjoint-20261205. Li Botao, operator. OpenAI Codex GPT-6 /root.
+Input **16b2975e30af2807219161300996293a8822fbd7**.
+
+[The analysis](n1/research/overlap_adjoint_20261205/overlap_compensated_low_band_dec24.md) computes the compensated endpoint with
+exact kernel saturation and bounds distant-mode removal at reciprocal
+physical strength. A conditional fractional dyadic test transfers an
+invertible-stratum visibility estimate to a physical gap in original
+vacuum units. The two physical probability estimates and coupled
+trajectory remain open. [Separate technical and scope reviews](n1/research/overlap_adjoint_20261205/overlap_compensated_low_band_reviews_dec24.md).
+No score change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
