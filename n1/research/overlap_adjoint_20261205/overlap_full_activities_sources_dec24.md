@@ -172,7 +172,10 @@ and tag dependence. Use left derivatives and the sum of
 their canonical pairings with the vector coefficients
 on the left. Let $\rho_b[O]$ be the complete integral
 through width $b$ with the final field **not** integrated,
-including any dependence of $O$ on it. Then
+including any dependence of $O$ on it. The density inside
+these brackets is the source-free microscopic density times
+the normalized kernels. Include **every** tagging factor,
+including $\exp(\eta^T\lambda)$, in $O$. Then
 $$
  \boxed{\displaystyle
    \partial_{(\chi_b)^i}\rho_b[Y_b^i O]
@@ -232,7 +235,8 @@ They add to (5). These are finite path kernels at the
 two steps. With independent source radii $P^{-240}$ their
 quadratics cost at most $C P^{-480}$ in (1) after pullback.
 For an ordinary physical tag multiply on its end by
-$(ah)^{5/2} f_h^T$. Under source rotation by
+$(ah)^{5/2} f_h^T$. Rotate the independent coordinate sources before smearing
+or extracting any insertion. Under source rotation by
 $(e^{\mathrm i\alpha\Gamma})^T$ the subtracted polynomial
 at each field acquires $e^{\mathrm i\alpha\operatorname{index}D}$.
 At $\alpha=\pi/2$ this is one on the untwisted regulator
