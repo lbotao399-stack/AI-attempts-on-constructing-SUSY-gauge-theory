@@ -85,7 +85,28 @@ the ordered contractions use both $M$ and $1-M$
 of rectangular (7). Likewise the charged projection
 of a whole change in rotation (2) commutes with
 the transformations since its selection is invariant
-under charge reversal. These statements apply
+under charge reversal.
+
+In the dressed **canonical comparisons** of rotation
+§§1, 3 take each number-preserving generator in the
+centered form
+$$
+                d\Gamma(C)-\tfrac12\operatorname{Tr}C .
+$$
+Keep the diagonal scalar with its original path reads.
+On admitted arguments the summed trace vanishes by
+$C=(1-P)G P$. On individual terms or extended fields
+a reversal maps $d\Gamma(C)$ to
+$\overline{\operatorname{Tr}C}-d\Gamma(R C^\dagger R^\dagger)$,
+so the centered generator transforms exactly into the
+centered generator with matrix $-R C^\dagger R^\dagger$.
+Use the kernel averages on these generators before
+taking differences, also on the extended arguments.
+The additional scalar is bounded in the same diagonal
+hit sums, cancels off the changed reads, and commutes
+in every conjugation. In the formal *output* algebra
+particle and hole generators anticommute without a
+scalar term. These statements apply
 also to the real wave: the centered degree is
 preserved by the exchanges. Indeed a plus hole
 goes to a minus particle and conversely.
@@ -113,8 +134,9 @@ The covariant antisymmetric reduction of rotation
 canonical letters.
 
 For charge conjugation use the antiunitary
-$J_{\rm spin}$ followed by conjugation in the
-real adjoint basis. The quaternionic matrices,
+$u\mapsto J_{\rm spin}\bar u$ in the real adjoint
+basis. Group conjugate contour pieces on the
+same path supports. The quaternionic matrices,
 paired wedges, comparison rotations, real column,
 and ordered canonical operations have the stated
 reality, and the gauge weights and probabilities
