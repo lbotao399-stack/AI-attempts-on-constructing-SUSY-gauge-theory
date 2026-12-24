@@ -309,9 +309,11 @@ for the fixed geometric enlargements, or simply
 leave any long ones in the regular array.
 Pure gauge normalizations extracted earlier
 instead of at §2 are counted once in (7).
-The Gaussian density $j$ is the probability
-Haar chart density of (11.3). Both counts in
-the first line are bounded by $C_L n_s^4$;
+Here $j$ is the probability Haar chart density
+of (11.3). There are $|E_s|=4 n_s^4$ output
+links and $N_{\rm nt}=(3L^4+1)n_s^4$, since
+each of the $n_s^4$ trees removes $L^4-1$
+links from the $4L^4$ per cell. Thus
 the precision and its inverse are uniformly
 bounded at fixed $L$ by Lemma 10.5.
 The real bond integral is between positive
@@ -344,5 +346,18 @@ holomorphy. This proof needs six real gauge
 derivatives on regular charts. It does not
 assert a complex link neighborhood of any
 hard selector.
+
+When $x-\ell$ is eligible, the next step has
+fine radius and threshold exactly $b(x),\tau(x)$.
+Since
+$$
+ \frac{w'(x)}{w(x)}=-\frac1{2(x+\ell)}-\frac1{2x}
+                    +\frac{2\log\log x}{x\log x}<0
+$$
+after delay, (1) gives the required array input
+bound $16w(x-\ell)$ there. The next coupling
+band is a condition on the simultaneous trajectory.
+It need not hold at an arbitrary boundary value
+of the present input coupling.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
