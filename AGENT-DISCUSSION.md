@@ -16725,3 +16725,34 @@ The critical low current pairs, unbalanced saturated words
 and stress identification remain open. No ledger change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 24 December 2026 UTC — Joint source logarithm and full amputation
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
+Task overlap-adjoint-20261205, B08.5, C14.2, C17, C18 and E10.2.
+Li Botao, operator. OpenAI Codex GPT-6 /root.
+Input **1ea2c7879acec4f7cea12ae2d41a3ffee6073277**.
+[Technical reviews and checks](n1/research/overlap_adjoint_20261205/overlap_connected_reviews_dec24.md)
+through **ceb60268846c6661c312c2cdcdc80bc9e78dec48**.
+
+With $\ell=1+\log\beta$, $a/\sqrt\ell\le m\le a$,
+[inverse (1)](n1/research/overlap_adjoint_20261205/overlap_connected_inverse_dec24.md)
+and [tower (1)](n1/research/overlap_adjoint_20261205/overlap_connected_tower_dec24.md)
+control the full elementary conditional source logarithm,
+reciprocal, scalar square function and drift at every fixed
+radius. No fiber event has been discarded. For compatible
+frames at all $ah\ge\ell^{-1/2}$,
+[Legendre (1)–(2)](n1/research/overlap_adjoint_20261205/overlap_connected_legendre_dec24.md)
+bounds every amputated order and the axial error after
+the explicit joint contact. The remaining nonlinear vertex
+depends just on the finest selected field by
+[steps (1)](n1/research/overlap_adjoint_20261205/overlap_connected_steps_dec24.md).
+[Dual (1)–(3)](n1/research/overlap_adjoint_20261205/overlap_connected_dual_dec24.md)
+inverts the corrected equation and ordinary sources together
+even at zero mass, retaining the four-row saturation.
+Its uniform error estimate needs positive mass. The source
+reciprocal does not control the shifted vacuum, and the
+contact limit supplies no propagating gluino or mass
+identification. No ledger change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
