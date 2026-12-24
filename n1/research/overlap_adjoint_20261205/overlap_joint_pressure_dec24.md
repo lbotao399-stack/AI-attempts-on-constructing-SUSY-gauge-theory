@@ -108,11 +108,11 @@ by at most $C_B\beta^3/n$, using its common open integral.
 The extensive constants cancel in both ratios of (1).
 This proves (1) without a lower bound on $\beta/\log N$.
 
-For $0\le m<e^{-B\beta}$ replace $m$ in the first line of
-(1) by $e^{-B\beta}$. By [massless boxes (2)](overlap_massless_boxes_dec23.md)
-at $t=n^{1/3}$, passing from $m$ to $\max(m,e^{-t})$
-costs $C[N^{-1}+(1+\log n)n^{-1/3}]$ in pressure. To
-compare $e^{-t}$ with $e^{-B\beta}$ more directly, use
+For $0\le m<e^{-B\beta}$ transfer the denominator at
+the actual mass. Set $t=n^{1/3}$. By
+[massless boxes (2)](overlap_massless_boxes_dec23.md),
+passing from $m$ to $\max(m,e^{-t})$ costs
+$C[N^{-1}+(1+\log n)n^{-1/3}]$ in pressure. Apply
 [massless boxes (3)](overlap_massless_boxes_dec23.md) at
 the common floor $e^{-t}$, on $N$ and $2n$, with $q=1$
 and $\theta=0$. Together with (2) there this transfers
