@@ -21,7 +21,13 @@ above a fixed lower bound. The finest level is $s=N$;
 $M=L^{N-s}$ is the accumulated width at level $s$.
 The spacing ratio, period, index and faithful group representation
 satisfy Definition 3.1 and Theorem 8.1 with $SU(2)$ in the
-two-dimensional representation. In particular
+two-dimensional representation. For the Wilson germ fix
+the derivative orders and an auxiliary band of §7.2,
+then increase $n_0$ for its geometric requirements.
+The unmasked linear and classical data in §§7.3, 8 and 9
+are independent of the inverse coupling. We do not assume
+that one $n_0$ pays the full localization radius for
+arbitrary terminal coupling. In particular
 $$
  \langle X,Y\rangle=-\tfrac12\operatorname{Tr}(XY),\qquad
  s(U)=1-\tfrac12\operatorname{Tr}U .
@@ -191,7 +197,11 @@ $$
 Here the norm means the underlying curvature coefficient
 sum. Reversing the endpoints can equivalently sum over
 translations of the same terms with the second endpoint
-fixed, carrying their original anchor. The periodic gauge
+fixed, carrying their original anchor. If rebased at $v$,
+the length is at most $(k+1)m$. The inherited estimate
+then uses $(k+1)m/L$ in the output exponent against $m$
+in the input. For a generated row reduce the available
+rate once before fixing it. The periodic gauge
 average does not change the estimate. A winding input
 has $m\ge L n_s$. In a coarse axial gauge the linear
 response of a winding slot costs at most
