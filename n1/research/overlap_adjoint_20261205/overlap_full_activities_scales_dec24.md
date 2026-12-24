@@ -58,12 +58,14 @@ Take in each step
 $$
                T=\lceil(2J+2)/s_0\rceil
 $$
-for the long terms. The range and support counts for the
-finite terms in [join §3](overlap_full_activities_join_dec24.md)
+for the long terms. The ranges, numbers of sites in the finite dependency
+neighborhoods and finite gauge incidences for the terms in [join §3](overlap_full_activities_join_dec24.md)
 are still polynomial. For instance their neighborhood sizes
 are bounded by the fourth power of one plus twice the sum
 of their successive ranges, with the finite incidence
-multiplicities. The construction of $B,L_1$ in rough §1
+multiplicities. The number of distinct short network
+supports need not grow polynomially. Only their summed
+norms enter, by integral §1. The construction of $B,L_1$ in rough §1
 uses the local gauge forms, independently of the new
 gauge threshold. Hence all choices for $P_*$ in integral
 §1 are bounded by polynomials in $1+J$, **before** fixing
