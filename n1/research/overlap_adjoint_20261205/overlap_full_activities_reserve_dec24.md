@@ -183,9 +183,15 @@ by $(1+l)^n$ times the $n$th power of one plus the maximum
 derivative norm, times $\sigma^{(l-n)_+}$. Summing derivative
 positions over the ball adds at most
 $[12C(1+(l+1)l_0)^4]^n$. The same count for both endpoints
-gives the rooted estimate. The same argument applied to
+gives the **unweighted** rooted estimate. The same argument applied to
 the absolutely convergent binomial tails gives a polynomial
-times $\sigma^J$ for (7) through the fixed derivative order.
+times $\sigma^J$ for (7) through the fixed derivative order, still unweighted. For the finite
+polynomial $K_J$ take one ball per entry and choose
+$s C(1+(2J+2)l_0)^4\le1$ in domain (1), including the support of
+the coefficient dependencies. This costs at most $e$ after
+the polynomial has been combined and estimated. No such bound
+using one ball per power at fixed positive $s$ is asserted
+for an infinite series.
 For fixed incoming bounds all row and column sums in (6)
 are bounded independently of $J$.
 Thus after the first integration the undifferentiated
