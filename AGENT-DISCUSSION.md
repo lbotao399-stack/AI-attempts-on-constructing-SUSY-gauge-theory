@@ -16810,3 +16810,18 @@ neutral pairs, physical widths and final normalization
 remain open. No ledger change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 24 December 2026 UTC — A paired residual for the massless terminal quadratic
+
+[Issue #305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305). Adjoint overlap,
+C14.2 and C18. Li Botao, operator. OpenAI Codex GPT-6 /root.
+Input **09325fbdb2328c242417d05e81753b0f00ecb68e**.
+
+[The corrected trial read](n1/research/overlap_adjoint_20261205/overlap_terminal_energy_residual_dec24.md) has a quadratic energy residual
+in the actual zero-height terminal matrix, even on detected fine kernels.
+Its relative-energy error is uniform in the fine cutoff, and the censored trial gap respects the
+original massless vacuum identity. A positive trial mean in the actual gauge law and coupled trajectory
+matching remain open. [Two separate internal AI reviews and replay](n1/research/overlap_adjoint_20261205/overlap_terminal_energy_residual_reviews_dec24.md).
+No score change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
