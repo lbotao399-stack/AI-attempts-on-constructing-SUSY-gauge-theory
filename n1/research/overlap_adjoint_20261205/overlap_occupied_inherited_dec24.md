@@ -217,7 +217,13 @@ For use of (13.6) transport the two
 input color slots along fixed paths to $o$,
 forming a tensor at $o$, and include the
 inverse transports on the adjacent kernels.
-The paths lie in the chosen rectangle.
+Choose these paths when making the principal
+and companion split in components §3, with all
+their fine input guards, indicator and tree halos
+and Gaussian arguments even off $X$. They lie
+in the chosen rectangle. They and their inverse
+cancel in the exact integrand, so this enlargement
+requires only the same remote and tail estimates.
 On the transported coefficient the only
 remaining fine action is at $o$. Thus one
 can evaluate it at the fine gauge of (13.6)
@@ -380,7 +386,12 @@ the first output site at zero leaves one
 input anchor $x-u$ per fine site $x$ of the
 first slot. Sum $x$ in cells, using the
 reverse end sum, and the second endpoint
-using the forward sum. Keep a spare exponential
+using the forward sum. If the individual
+anchor bounds vary, at a fixed first slot
+there are at most $C_L(1+b)^4$ original
+anchors on these short lifts. Use this loss
+only in the exponentially small tail. Keep
+a spare exponential
 in $D$ for the tail and the original slot
 moment for $u$ and the other slot. These
 are the same estimates as (3) with an
@@ -405,15 +416,20 @@ $$
              E_p(x,0)^\dagger J(z) E_h(x+z,Y),                      \tag{5}
 $$
 where $J$ is the kernel of $(1-P_M)kP_M$
-as in cancellation §1. Indeed the incoming
+as in cancellation §1, using $M$ in (5)
+for the **incoming** accumulated width.
+Indeed the incoming
 projections in the two open kernels have
 exactly these factors by rectangular (6)–(8).
-The fine translation count just given also
-shows that the weighted row of $k$ costs no
-extra anchor multiplicity: translating its
-first slot to the origin gives one copy
-per ordered slot pair of an anchored shape.
-In particular for
+To bound the weighted row of $k$, average
+that row norm over every first fine site.
+Signed translation invariance makes the
+average equal to the original norm. Take
+the triangle inequality inside the average.
+Every anchored ordered slot pair occurs once,
+and the volume divisor cancels the anchor
+count even when individual translated shape
+bounds differ. In particular for
 $\rho=1/[8(2b(y)+1)]$ after delay,
 $$
  h^2\sum_{\substack{z\in\mathbb Z^4\\\mathrm{displacements}}}
