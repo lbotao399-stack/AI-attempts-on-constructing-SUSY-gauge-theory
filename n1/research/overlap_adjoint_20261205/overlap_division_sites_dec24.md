@@ -52,7 +52,7 @@ restrict to at most six per site.
 
 In this proof choose
 $$
- e=10^{-9},\qquad \lambda=3-e,\qquad \theta=3-2e .
+ \varepsilon=10^{-9},\qquad \lambda=3-\varepsilon,\qquad \theta=3-2\varepsilon .
 $$
 These are exponents in the bounds only. Let $K$
 be a sufficiently large fixed constant after $L$.
@@ -77,7 +77,7 @@ $$
  \boxed{\displaystyle
   0\le\mathcal I\le
         \exp\{C_0 V_0-c S_{y_N}^{\,2} q\}
-              (C y_N^{e})^m
+              (C y_N^{\varepsilon})^m
        \prod_{\substack{1\le j\le m\\\mathrm{labels}}}
                     \omega_j^{-1} L^{-\theta l_j}.}                 \tag{3}
 $$
@@ -99,7 +99,7 @@ each actual flag. The coefficient of all labels in
 the final scalar integral, divided by $\mathcal Z$,
 is exactly $\mathcal I$. Start with the radii
 $$
-       R_j^{(0)}=y_N^{-e}\omega_j
+       R_j^{(0)}=y_N^{-\varepsilon}\omega_j
            \begin{cases}
               1&\mathrm{bilinear},\\
               \exp(c S_{y_N}^{\,2})&\mathrm{flag}.
@@ -110,7 +110,7 @@ from the flag variables is at most
 $2^{a'}e^{c S_{y_N}^2a'}$. Thus startup §4, with
 its gain per **flag** before the grouping, bounds
 the norm at each distinguished flag by
-$C y_N^{-e}\omega_j e^{-c' S_{y_N}^2}$ for sufficiently
+$C y_N^{-\varepsilon}\omega_j e^{-c' S_{y_N}^2}$ for sufficiently
 small $c>0$. A distinguished flag entry already
 hits its own site. The effect of all other flag
 variables on the hit estimate of startup (2)
@@ -160,7 +160,7 @@ tree estimate.
 
 Consequently the first push has (2) of the
 marked step with input allowances
-$C_h y_N^{-e}\omega_j$ at each label, where
+$C_h y_N^{-\varepsilon}\omega_j$ at each label, where
 $C_h$ includes $3h^2$ and the fixed one-site
 cover cost. The weighted hit is small by
 bounded site multiplicity and (4). This
@@ -171,7 +171,7 @@ at the original occupied state.
 After $r$ steps take
 $$
  R_j^{(r)}=R_j^{(0)} L^{\theta\min(r,l_j)},\qquad
-        u_j^{(r)}=C_h y_N^{-e}\omega_j
+        u_j^{(r)}=C_h y_N^{-\varepsilon}\omega_j
                          L^{\theta\min(r,l_j)-\lambda r}.           \tag{5}
 $$
 We show that the two-array sum $U_j$ of local (1)
@@ -236,10 +236,10 @@ Use half the exponent to sum this exponential
 over label sites, bounding the remaining sum
 at each by (2) and (5). The hit is at most
 $$
-                 C C_* C_h (1+b')^4 y_N^{-e}.
+                 C C_* C_h (1+b')^4 y_N^{-\varepsilon}.
 $$
 Since the current comparison coupling is
-at most $y_N$, this is admitted with $u=e/2$
+at most $y_N$, this is admitted with $u=\varepsilon/2$
 after a common delay. This bound counts each
 nonempty entry at least once and works also
 for the exceptional array. With
@@ -255,9 +255,9 @@ final radii is at most
 $$
  \sum_{\substack{1\le j\le m\\\mathrm{labels}}}
        \sum_{\substack{1\le r\le N\\\mathrm{steps}}}u_j^{(r)}
-              \le C_h m y_N^{-e}
+              \le C_h m y_N^{-\varepsilon}
                   \sum_{\substack{r\ge1\\\mathrm{steps}}}
-                                 L^{-er}\le C' m .
+                                 L^{-\varepsilon r}\le C' m .
 $$
 At level zero the sum over all remaining
 nonempty coefficients at final radii is
@@ -327,13 +327,15 @@ contribution at that parent is at most
 $$
           C a^{\lambda/100-1/1000} y_N^\theta .
 $$
-This stays bounded since
-$y_N=x+N\ell$ and $a^{-1}=n_0L^N$.
+This is at most one for sufficiently large $N$
+at fixed $x$, since $y_N=x+N\ell$ and $a^{-1}=n_0L^N$.
+Increase the onset in target (2) to include this
+threshold independently of the side and the marks.
 Thus (2) holds with the original $m$ in
 the first family's weights, independently
 of the size of the second family. In
 (3) use the total count for the exponent
-of $C y_N^e$.
+of $C y_N^\varepsilon$.
 
 ## 5. Arbitrary site letters
 
@@ -361,7 +363,7 @@ $$
  \frac1{\mathcal Z}\int \mathbf1_{\{\mathrm{all\ flags}\}}
        |\langle\Omega_+,X_{i_1}\cdots X_{i_{m'}}\Psi\rangle|\,d\mu
  \le e^{C_0V_0-cS_{y_N}^2 q}
-    (C y_N^e)^{q+m'/2}
+    (C y_N^\varepsilon)^{q+m'/2}
        \prod_{\substack{j\\\mathrm{letters}}}
            \omega_j^{-1/2} L^{-\theta l_j/2}
        \prod_{\substack{j\\\mathrm{flags}}}\omega_j^{-1}.}          \tag{8}
