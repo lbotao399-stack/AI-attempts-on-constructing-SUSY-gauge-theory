@@ -178,6 +178,9 @@ $$
 $$
 The first holds by itself for $0\le m\le1$. Both
 hold for any $p\ge1$ fixed and every finite $R$.
+Here $T$ is unmarked. The same proof allows a single
+common spectral multiplier as in §1, without claiming
+total variation over independent spectral markings.
 The constants are uniform in the number of tags,
 widths and ambient period.
 
