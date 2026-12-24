@@ -45,7 +45,9 @@ Here is a reading of the gauge coordinate in
 (1) from the blocked density itself. Use the
 auxiliary integral of stationary §1 after
 the physical fields, with the actual $\beta$
-at each step. At the terminal weak links write
+at each step. Start $u_N=6n_N^4(\beta_{\rm bare}
++\log w(1))$ for the original density, restoring
+the constant of startup (1) once. At the terminal weak links write
 $\mathcal H_0(U)$ for its resulting ket density
 relative to probability Haar, including its
 normalization. Near identity all indicators
@@ -151,7 +153,13 @@ The stationary history, clipping tests and
 priorities stay fixed. In this way
 $\Delta_j(\boldsymbol\beta)$ depends only
 on $\beta_{j+1},\ldots,\beta_N$. It is
-holomorphic there and
+holomorphic there by composition of the
+updates: every finite list uses fixed tests,
+parameter-independent domains and dominated
+holomorphic integrals, and the estimates of
+reset §4 give locally uniform convergence of
+the full lists and fits on the finite polydisk.
+In particular
 $$
         |\Delta_j|\le d_j=C_{L,h}/S_{x_j}.
 $$
@@ -335,7 +343,17 @@ $$
            \le C_{L,h} m/S_{x_s}.                                   \tag{9}
 $$
 The corresponding sensitivities have the
-summable tail (5). The changes of wave
+summable tail (5). Indeed (6) bounds the
+derivative of the vector by $400/399$ in
+maximum norm. The line estimate giving (5)
+then yields
+$$
+  |\partial_\delta(\beta_{s+m}-\beta_s)|
+    \le \frac{400}{399}
+        \sum_{\substack{s\le j<s+m\\\mathrm{levels}}}d_j/r_{j+1}
+    \le \frac1{399 Z(x_s)}.
+$$
+The changes of wave
 normalization obey
 $$
   \sum_{\substack{s\le j<s+m\\\mathrm{levels}}}|z_j|
