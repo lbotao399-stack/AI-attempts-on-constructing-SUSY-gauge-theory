@@ -44,7 +44,7 @@ fixed unitary spin action. The choices are before integration.
 
 Take $\beta^{10000}\le n\le\min(N/32,e^{2B\beta})$ and
 a list of $m'$ distinct origins $\tau$ with such columns
-$v_\tau$ at width $n$. For any **common** random projection
+$v_\tau$ at width $n$. For any **common** random orthogonal projection
 $\mathcal P$ with $\mathbb E_P\operatorname{rank}\mathcal P/m'
 \le C_0\beta^4/n$,
 $$
@@ -184,8 +184,12 @@ $N/2$ have length $d<l'$. Probe (1) with one interval
 gives range and domain projections of expected rank
 divided by $N^3 l'$ at most $C\eta'/l'\le C'\beta^4/n$.
 Apply (2) to both lists, using the norm bound two on
-the retained block. Signed translation back gives the
-sibling price $C(\beta^{-2}+H_n+e^{-C_3\beta})$.
+the retained block. For each parent-to-child transport first expand in
+the nine color matrix units, with scalar coefficients of
+modulus at most one. Take absolute values on the resulting
+own-corner entries before applying the projection bound
+with deterministic profiles. Signed translation back gives
+the sibling price $C(\beta^{-2}+H_n+e^{-C_3\beta})$.
 These levels cost at most
 $$
  C[\beta^{-1}+\ell^{30}(\delta\ell+\beta\eta+\beta^{-7})].
