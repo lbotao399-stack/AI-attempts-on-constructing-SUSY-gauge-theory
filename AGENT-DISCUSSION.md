@@ -16540,3 +16540,23 @@ four-row integral, low opposite-chirality pair and physical
 current normalization remain open. No score change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 24 December 2026 UTC — A shrinking spectral window for the original descending overlap row
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
+Task overlap-adjoint-20261205. Li Botao, operator. OpenAI Codex
+GPT-6 /root. Input **dc8b8b5053bb54962f9aa5148cd8334f6c6baaba**.
+[Two internal AI reviews](n1/research/overlap_adjoint_20261205/overlap_tree_window_reviews_dec24.md)
+through **ac973f391af07a217629254dd3436050b9fcfa0c**.
+
+For any permitted ternary cell of width at least $\beta^2$
+the [original descending-row trace (1)](n1/research/overlap_adjoint_20261205/overlap_tree_window_velocity_dec24.md)
+puts at least $\sqrt2-1-C\beta^{-1/512}$ of its unit weight on
+$\beta^{-11/10}<|D|\le\beta^{-3/5}$, uniformly at $0\le m\le1$.
+A distributed rotation bounds the off-diagonal average with
+the change of the Dirac operator included. The commutator on
+a smaller cell bounds the diagonal. The weight below this
+window must still be controlled for the ordinary surplus at
+vanishing physical mass. No gap or score change follows.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
