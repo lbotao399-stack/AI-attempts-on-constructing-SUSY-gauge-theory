@@ -8,7 +8,14 @@ through **fa2b833611a37247a51379f6e3cc72d2ca247005**,
 [mixed (1)–(5)](overlap_occupied_mixed_dec24.md) and
 [November §§14–15, pp. 167–189](https://github.com/yang-mills-group/OpenAI-informal-20261115/tree/6ca21d98b4022263fd7f2a3de5b5913b8495ee02).
 We use the rooted scalar convention in mixed §2 throughout
-construction of the stationary history.
+construction of the stationary history. Average the
+transformed Gram expressions for the periodic coefficient
+construction. For the physical calculation transform
+the seam along with the field and pull back, inserting
+the time sign on each resulting path as in stationary
+§5. This gives the same full trace by the intertwiner
+of stationary §2 between the two seam choices. It uses
+no exchange of axes on one fixed thermal mesh.
 
 ## 1. Estimate
 
@@ -234,9 +241,11 @@ unprofiled conditional moments.
   in (14.10); the residual square has no ideal
   cubic. A Gaussian marginal has the same
   entries as the full window covariance at the
-  inspected positions. The zero completion on
-  tree coordinates in that section permits
-  contraction in one index set for all tags.
+  inspected positions. Embed argument tensors by zero on
+  tree indices. Use the identity completion of
+  inactive blocks for inverses and covariances
+  as in that section. Those blocks drop out on
+  contraction against the embedded arguments.
 * In a conditional covariance subtract the
   product of means **at the fixed tags**.
   Every surviving Wick contraction joins the
