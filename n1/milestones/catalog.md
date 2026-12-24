@@ -1,6 +1,6 @@
 # Complete milestone catalog
 
-**Map 1.10.0 · 75 milestones · 100 points · assessed 2026-12-23.**
+**Map 1.11.0 · 75 milestones · 100 points · assessed 2026-12-24.**
 
 Generated from [ledger.json](ledger.json). Read [the scoring and revision rules](workflow.md) and [the scope audit](scope_audit.md) before interpreting completion.
 
@@ -8,11 +8,11 @@ Each atomic gate earns its weight times its grade on each route. Default grades:
 
 [A: Complete finite-regulator definition](#a) | [B: Regulator and physical source interface](#b) | [C: Uniform ultraviolet construction](#c) | [D: Interacting continuum quantum theory](#d) | [E: Renormalized supersymmetry currents and contacts](#e) | [F: Supercharges, algebra, and vacuum](#f)
 
-**97 atomic gates within 75 stable milestone identifiers.**
+**103 atomic gates within 75 stable milestone identifiers.**
 
-**Assessment state:** reviewed. Scoring revision: Separate fixed-order covariant difference products, repeated complete breakings, the local displacement, the odd bracket comparison and their joint ordered Ward estimate. Preserve every prior endpoint and require identical credit on the inherited evidence.
+**Assessment state:** proposed. Scoring revision: Separate jointly routed fine means, absolute two-point variation, an entire common series, continuous tensor covariance, reflected words and volume orders. Keep the old acceptance, budgets and all previous evidence. Verify a neutral replay and require direct proof on every credited active leaf.
 
-[Frozen map 1.9.0](history/map_1_9_0/assessment.json) · [Ordered Ward criteria](ordered_ward_1_10.md) · [Independent decisions](ordered_ward_scope_1_10.md)
+[Frozen map 1.10.0](history/map_1_10_0/assessment.json) · [Physical means and tensor criteria](spectral_sources_1_11.md) · [Independent decisions](spectral_sources_scope_1_11.md). Native records retain historical availability.
 
 ## A
 
@@ -3513,11 +3513,26 @@ Next action: Supply and separately review this exact native physical statement o
 - Keep the actual tuned Wilson trajectory within the locality and full physical-source domain used by the construction, including negative bare masses when required.
 - Prove the original physical Ward prescription identifies zero renormalized soft mass in the full local output with every induced higher-fermion term and the physical N normalization retained.
 
-**Assessment:** Actual full source/locality control on the shifted trajectory and physical identification of the complete renormalized soft-mass coefficient are not supplied by the finite source or normalized-kernel estimates.
+**Assessment:** Selected ordered insertions relative to the actual trace norms and a local physical series through the additive search supply a source domain.
 
-Remaining condition: Actual full source/locality control on the shifted trajectory and physical identification of the complete renormalized soft-mass coefficient are not supplied by the finite source or normalized-kernel estimates.
+Hypothesis checks:
 
-Next action: Prove the stated actual physical supplier on one admitted domain; retain all source terms and original normalization.
+- Use only the cited family on its own regulator, mass and periods. See scope section 2 and the evidence schedule.
+
+Outside this part: This partial result leaves the following work. Construct the critical parameters, local control and the renormalized soft coefficient on that domain.
+
+Remaining condition: Construct the critical parameters, local control and the renormalized soft coefficient on that domain.
+
+Next action: Construct the critical parameters, local control and the renormalized soft coefficient on that domain.
+
+Closure evidence:
+
+- [n1/research/november_majorana_transfer_20261201/wilson_marked_paths_law_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/825c5fbbd6a0b18abe2360c1a7fb308fbb7aeab9/n1/research/november_majorana_transfer_20261201/wilson_marked_paths_law_dec23.md), sections Full note (assessed main; proof note) — B08.5 within its stated mass and volume domain only.
+- [n1/research/november_majorana_transfer_20261201/wilson_marked_paths_threshold_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/825c5fbbd6a0b18abe2360c1a7fb308fbb7aeab9/n1/research/november_majorana_transfer_20261201/wilson_marked_paths_threshold_dec23.md), sections Full note (assessed main; proof note) — B08.5 within its stated mass and volume domain only.
+- [n1/research/november_majorana_transfer_20261201/wilson_marked_paths_reviews_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/825c5fbbd6a0b18abe2360c1a7fb308fbb7aeab9/n1/research/november_majorana_transfer_20261201/wilson_marked_paths_reviews_dec23.md), sections Full note (assessed main; scope review) — B08.5 within its stated mass and volume domain only.
+- [n1/research/november_majorana_transfer_20261201/wilson_clover_entire_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c7e0ea7f77d1e1a2080900a573ef9137708312ae/n1/research/november_majorana_transfer_20261201/wilson_clover_entire_dec23.md), sections Full note (assessed main; proof note) — B08.5 within its stated mass and volume domain only.
+- [n1/research/november_majorana_transfer_20261201/wilson_clover_reviews_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c7e0ea7f77d1e1a2080900a573ef9137708312ae/n1/research/november_majorana_transfer_20261201/wilson_clover_reviews_dec23.md), sections Full note (assessed main; scope review) — B08.5 within its stated mass and volume domain only.
+- [n1/milestones/spectral_sources_scope_1_11.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/306350220591d57f2f87ac6827f907ae271fb218/n1/milestones/spectral_sources_scope_1_11.md), sections 2 (assessed main; scope review) — Independent decision on wilson_majorana B08.5.
 
 **Adjoint overlap part acceptance:**
 
@@ -5502,10 +5517,10 @@ Closure evidence:
 
 | Route | Status | Grade | Earned | Closure evidence availability |
 |---|---|---:|---:|---|
-| Native original | partial | 1/2 | 1/2 | Not closed |
-| Native four-corner | partial | 1/2 | 1/2 | Not closed |
-| Wilson–Majorana | partial | 1/2 | 1/2 | No direct closure references |
-| Adjoint overlap | partial | 1/2 | 1/2 | Assessed main |
+| Native original | partial | sum of parts | 1/2 | Not closed |
+| Native four-corner | partial | sum of parts | 1/2 | Not closed |
+| Wilson–Majorana | partial | sum of parts | 1.2/2 | Assessed main |
+| Adjoint overlap | partial | sum of parts | 1/2 | Assessed main |
 
 **Full credit requires:**
 
@@ -5683,6 +5698,210 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 - [n1/research/cliff40_20261126/15/b08_local_current_control_20261128/scope/gate_and_positivity_audit.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/837487a109e779799e03f60e992942a257049473/n1/research/cliff40_20261126/15/b08_local_current_control_20261128/scope/gate_and_positivity_audit.md), sections Complete proof, stated hypotheses and scope boundaries (open pull request #166; scope review) — Exact unchanged B08.2.2.2 acceptance, distinction from later roots/residual/trajectory gates, physical positivity obstruction and sufficient noncircular search-domain target. No new credit.
 - [n1/research/cliff40_20261126/15/b08_local_current_control_20261128/verification_manifest.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/837487a109e779799e03f60e992942a257049473/n1/research/cliff40_20261126/15/b08_local_current_control_20261128/verification_manifest.json), sections Complete proof, stated hypotheses and scope boundaries (open pull request #166; exact certificate) — Exact 81-primary-check accounting, frozen artifacts, source pins, distinct internal AI attribution and unresolved physical-domain boundaries.
 - [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
+**Versioned atomic credit within this unchanged parent:**
+
+Both stages must agree on the common domain and establish the full original acceptance. A direct proof of the entire parent also discharges both. Only leaf grades earn points. The aggregate assessment and its gaps above are historical. See the route decisions below.
+
+The parent acceptance and original aggregate route records above are retained. Each leaf part earns its weight times its grade; the parent is not counted again.
+
+#### C14.1
+
+**Physical means with independent paths and resolutions — 2/5 point (0.4).**
+
+| Route | Part status | Grade | Earned |
+|---|---|---:|---:|
+| Native original | partial | 1/2 | 0.2/0.4 |
+| Native four-corner | partial | 1/2 | 0.2/0.4 |
+| Wilson–Majorana | complete | 1 | 0.4/0.4 |
+| Adjoint overlap | partial | 1/2 | 0.2/0.4 |
+
+**Full part acceptance:**
+
+1. Use the original normalized thermal gauge and single Majorana integral with its actual signs, contacts, spin boundary, both chiralities and undivided coefficients including singular fields. A comparison must return to the original denominator. State a logarithmic coupling, geometries and a mass domain including a sequence with vanishing bare mass in lattice units. No valence replacement. Give estimates uniform on the stated compact test supports as spacing decreases and the physical periods expand. Identify any smaller mass or volume domain explicitly. State what happens at zero separately if needed. For D01.1, D04.1, D06.1 and D07.1 require one common cubic sequence and prescription covering the six increasing clover planes divided by the original coupling, their local row polar factor including a rank-loss convention, and gluinos transported to fixed anchors along physical rays in arbitrary directions. Use ordinary and corrected equation rows with the physical site powers and fixed finite polygonal gauge observations retaining repeated, reversed and subdivided segments. Require a nondegenerate mixed local test on the two types in each plane. D10.1 uses the common linear local restriction and requires additional volume uniformity. C14.1 instead tests the original physical means and their transport, independently of the local tensor family. These intermediate domains do not identify a critical interacting trajectory.
+2. Use the fine means before independent blocking noise, the original signed thermal integral divided by its own vacuum, and a fixed compact physical box. In the counting convention the corrected equation and ordinary site powers are $a^{3/2}$ and $a^{5/2}$ respectively, where $a$ is the spacing. For any finite radius require absolute summation with product radii of exterior tags. Allow bounded physical profiles with total weighted supremum at most that radius in each list, or the stronger sitewise bound. Require any finite set of nested fixed positive physical cell widths. Control the corrected equation and ordinary series of the actual descending blocked means together, including all ordinary multiplicities on those paths. Include at least two further specified corner path prescriptions, with each tag choosing its own width and path. Give a bound summable over *all* degrees for arbitrary fixed source radii, uniform on bounded physical profiles, including all coincidences, the four-row saturation and every larger surplus. Control the joint variation on every fixed finite set of terminal gauge observations and bound the ordinary surplus beyond the mixed exponential by a quantity tending to zero, or determine and bound its surviving limit.
+3. Identify the mixed connections between distinct resolutions and paths in that same estimate, retaining correlations of repeated connectors and subdivision. Give deterministic periods and mass ranges with every normalization cost controlled, covering the full prescribed additive search $|m|\le1/2592$ for the present Wilson regulator with bare mass $m$, or reaching a common vanishing physical bare mass for a multiplicative regulator. Long cylinders must have a proved sufficient length on that range. One fixed tree, one extra ordinary tree row, a purely balanced result and an assumed spin comparison are insufficient. A sequence of arbitrarily changing routes outside the prescribed choices need not converge.
+
+**Scope boundary:** C14.2 retains the complete original physical-resolution estimate at the chosen critical trajectory and every required source and blocking norm, including the actual joint blocking noise. In particular keep unrestricted low-mode and saturated histories, any required conditional or normalized comparison and the required periods. An elongated geometry does not establish the same result at equal sides.
+
+**Part dependencies:** None.
+
+**Native original part acceptance:**
+
+- Fundamental-admissible compact SU(2) links, original based-plaquette matched gauge action, and the native blocked adjoint Majorana fermion.
+- Apply every clause to this regulator and its own sources.
+
+**Assessment:** Inherited input from map 1.10.0. The complete native exterior source norm equals a positive finite-rank-mass weight, including every exact kernel and saturated coefficient. Integration reduces the desired bound to a ratio of that probe partition function and this route's own massless partition. The strictly positive probe-mass comparison degenerates at the zero endpoint; no cutoff-uniform ratio bound is proved.
+
+Remaining condition: Supply every first-stage clause in the specified normalized law.
+
+Next action: Bound the complete finite-rank probe partition ratio uniformly at physical resolution, or supply another full-source endpoint estimate under this route's own normalized law.
+
+**Native four-corner part acceptance:**
+
+- The four-corner gauge action with the same native fermion geometry and its own normalized compact gauge measure; no continuum equivalence is assumed.
+- Apply every clause to this regulator and its own sources.
+
+**Assessment:** Inherited input from map 1.10.0. The complete native exterior source norm equals a positive finite-rank-mass weight, including every exact kernel and saturated coefficient. Integration reduces the desired bound to a ratio of that probe partition function and this route's own massless partition. The strictly positive probe-mass comparison degenerates at the zero endpoint; no cutoff-uniform ratio bound is proved.
+
+Remaining condition: Supply every first-stage clause in the specified normalized law.
+
+Next action: Bound the complete finite-rank probe partition ratio uniformly at physical resolution, or supply another full-source endpoint estimate under this route's own normalized law.
+
+**Wilson–Majorana part acceptance:**
+
+- Ordinary Wilson gauge action and one Wilson adjoint Majorana field. Existing positivity/source results use positive gauge coupling parameter and hopping parameter strictly between zero and one sixth, with the stated physical source algebra and boundary prescription.
+- Apply every clause to this regulator and its own sources.
+
+**Assessment:** The actual descending ternary mean and two independent path prescriptions at arbitrary fixed nested resolutions obey the signed all-degree site bound. The joint terminal density keeps shared connector products, all ordinary excesses and every prescribed gauge marginal. The error is bounded by C_R(a B^8 + a P + 1/P).
+
+Hypothesis checks:
+
+- Original signed thermal Wilson integral Z_1 with negative Majorana exponent and the specified charge divisor.
+- Periodic gauge and spatial spin, antiperiodic time, original physical site powers and ordered equation correction, compact supports, both chiralities and undivided coefficients.
+- For N=36·3^(6j), a=(36·3^(5j))^(-1), beta=4 log N and |m| <= 1/2592 take L_1=N ceil(L_*(N)/N), L_*(N)=ceil(exp(4 N^(26N))).
+- Bound both sums of tag radii at each site, use distinct labels at every degree and retain repetitions, coincidences, subdivisions, saturated and surplus coefficients.
+
+Outside this part: No unrestricted routing limit, independent blocking noise, equal-sided sign comparison inside the full search, critical tuning or physical source-integrability closure.
+
+Next action: Control the remaining low modes, normalization, actual blocking noise and all required physical norms at critical tuning.
+
+Closure evidence:
+
+- [n1/research/november_majorana_transfer_20261201/wilson_thermal_rows_target_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/647a0e8a5a43a1c7c710e2f75c6cfc5e407c3721/n1/research/november_majorana_transfer_20261201/wilson_thermal_rows_target_dec23.md), sections Full note (assessed main; status note) — C14.1 only, within the specified physical family.
+- [n1/research/november_majorana_transfer_20261201/wilson_thermal_rows_paths_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/647a0e8a5a43a1c7c710e2f75c6cfc5e407c3721/n1/research/november_majorana_transfer_20261201/wilson_thermal_rows_paths_dec23.md), sections Full note (assessed main; proof note) — C14.1 only, within the specified physical family.
+- [n1/research/november_majorana_transfer_20261201/wilson_thermal_rows_series_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/647a0e8a5a43a1c7c710e2f75c6cfc5e407c3721/n1/research/november_majorana_transfer_20261201/wilson_thermal_rows_series_dec23.md), sections Full note (assessed main; proof note) — C14.1 only, within the specified physical family.
+- [n1/research/november_majorana_transfer_20261201/wilson_thermal_rows_frames_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/647a0e8a5a43a1c7c710e2f75c6cfc5e407c3721/n1/research/november_majorana_transfer_20261201/wilson_thermal_rows_frames_dec23.md), sections Full note (assessed main; proof note) — C14.1 only, within the specified physical family.
+- [n1/research/november_majorana_transfer_20261201/wilson_thermal_rows_reviews_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/647a0e8a5a43a1c7c710e2f75c6cfc5e407c3721/n1/research/november_majorana_transfer_20261201/wilson_thermal_rows_reviews_dec23.md), sections Full note (assessed main; scope review) — C14.1 only, within the specified physical family.
+- [n1/research/november_majorana_transfer_20261201/wilson_effective_length_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/97abf2286b9a81a786469ead47b1e5a128b775ad/n1/research/november_majorana_transfer_20261201/wilson_effective_length_dec23.md), sections Full note (assessed main; proof note) — C14.1 only, within the specified physical family.
+- [n1/research/november_majorana_transfer_20261201/wilson_effective_reviews_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/97abf2286b9a81a786469ead47b1e5a128b775ad/n1/research/november_majorana_transfer_20261201/wilson_effective_reviews_dec23.md), sections Full note (assessed main; scope review) — C14.1 only, within the specified physical family.
+- [n1/milestones/spectral_sources_scope_1_11.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/306350220591d57f2f87ac6827f907ae271fb218/n1/milestones/spectral_sources_scope_1_11.md), sections 2 and 4 (assessed main; scope review) — Separate assessment of wilson_majorana C14.1 against the complete criterion.
+
+**Adjoint overlap part acceptance:**
+
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component. Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- Apply every clause to this regulator and its own sources.
+
+**Assessment:** The four-run and six-run rows with all equation paths allow at most one ordinary ternary row when m >= a beta^(-1/20).
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+- Use only the cited family on its own regulator, mass and periods. See scope section 3 and the evidence schedule.
+
+Outside this part: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.; This partial result leaves the following work. Bound pairs of two ordinary ternary rows, every ordinary multiplicity and the entire tail at one vanishing physical mass.
+
+Remaining condition: Bound pairs of two ordinary ternary rows, every ordinary multiplicity and the entire tail at one vanishing physical mass.
+
+Next action: Bound pairs of two ordinary ternary rows, every ordinary multiplicity and the entire tail at one vanishing physical mass.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_thermal_boxes_rows_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/50ce022bd174de637888b89e33601ed3b4c982b5/n1/research/overlap_adjoint_20261205/overlap_thermal_boxes_rows_dec23.md), sections Full note (assessed main; proof note) — C14.1 within its stated mass and volume domain only.
+- [n1/research/overlap_adjoint_20261205/overlap_thermal_rows_frames_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/50ce022bd174de637888b89e33601ed3b4c982b5/n1/research/overlap_adjoint_20261205/overlap_thermal_rows_frames_dec23.md), sections Full note (assessed main; proof note) — C14.1 within its stated mass and volume domain only.
+- [n1/research/overlap_adjoint_20261205/overlap_thermal_rows_reviews_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/50ce022bd174de637888b89e33601ed3b4c982b5/n1/research/overlap_adjoint_20261205/overlap_thermal_rows_reviews_dec23.md), sections Full note (assessed main; scope review) — C14.1 within its stated mass and volume domain only.
+- [n1/milestones/spectral_sources_scope_1_11.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/306350220591d57f2f87ac6827f907ae271fb218/n1/milestones/spectral_sources_scope_1_11.md), sections 3 (assessed main; scope review) — Independent decision on adjoint_overlap C14.1.
+#### C14.2
+
+**Physical source integrability at the actual parameters in every required norm — 8/5 point (1.6).**
+
+| Route | Part status | Grade | Earned |
+|---|---|---:|---:|
+| Native original | partial | 1/2 | 0.8/1.6 |
+| Native four-corner | partial | 1/2 | 0.8/1.6 |
+| Wilson–Majorana | partial | 1/2 | 0.8/1.6 |
+| Adjoint overlap | partial | 1/2 | 0.8/1.6 |
+
+**Full part acceptance:**
+
+1. Prove the physical-resolution infrared/source integrability estimate actually needed for the chosen observables and blocking norm.
+2. Retain near-zero quartets and topological saturation; use weighted source coefficients or a valid low-moment/resolvent criterion.
+3. For the chiral-pair route, control the near-zero expectation ratio and separated profile factor, or replace that route by another proved normalization mechanism.
+4. C14.2 retains the complete original physical-resolution estimate at the chosen critical trajectory and every required source and blocking norm, including the actual joint blocking noise. In particular keep unrestricted low-mode and saturated histories, any required conditional or normalized comparison and the required periods. An elongated geometry does not establish the same result at equal sides.
+
+**Scope boundary:** C14.2 retains the complete original physical-resolution estimate at the chosen critical trajectory and every required source and blocking norm, including the actual joint blocking noise. In particular keep unrestricted low-mode and saturated histories, any required conditional or normalized comparison and the required periods. An elongated geometry does not establish the same result at equal sides.
+
+**Part dependencies:** C14.1
+
+**Native original part acceptance:**
+
+- Fundamental-admissible compact SU(2) links, original based-plaquette matched gauge action, and the native blocked adjoint Majorana fermion.
+- Apply every clause to this regulator and its own sources.
+
+**Assessment:** Inherited input from map 1.10.0. The complete native exterior source norm equals a positive finite-rank-mass weight, including every exact kernel and saturated coefficient. Integration reduces the desired bound to a ratio of that probe partition function and this route's own massless partition. The strictly positive probe-mass comparison degenerates at the zero endpoint; no cutoff-uniform ratio bound is proved.
+
+Remaining condition: C14.2 retains the complete original physical-resolution estimate at the chosen critical trajectory and every required source and blocking norm, including the actual joint blocking noise. In particular keep unrestricted low-mode and saturated histories, any required conditional or normalized comparison and the required periods. An elongated geometry does not establish the same result at equal sides.
+
+Next action: Extend the required estimates to the full parent scope on this route.
+
+**Native four-corner part acceptance:**
+
+- The four-corner gauge action with the same native fermion geometry and its own normalized compact gauge measure; no continuum equivalence is assumed.
+- Apply every clause to this regulator and its own sources.
+
+**Assessment:** Inherited input from map 1.10.0. The complete native exterior source norm equals a positive finite-rank-mass weight, including every exact kernel and saturated coefficient. Integration reduces the desired bound to a ratio of that probe partition function and this route's own massless partition. The strictly positive probe-mass comparison degenerates at the zero endpoint; no cutoff-uniform ratio bound is proved.
+
+Remaining condition: C14.2 retains the complete original physical-resolution estimate at the chosen critical trajectory and every required source and blocking norm, including the actual joint blocking noise. In particular keep unrestricted low-mode and saturated histories, any required conditional or normalized comparison and the required periods. An elongated geometry does not establish the same result at equal sides.
+
+Next action: Extend the required estimates to the full parent scope on this route.
+
+**Wilson–Majorana part acceptance:**
+
+- Ordinary Wilson gauge action and one Wilson adjoint Majorana field. Existing positivity/source results use positive gauge coupling parameter and hopping parameter strictly between zero and one sixth, with the stated physical source algebra and boundary prescription.
+- Apply every clause to this regulator and its own sources.
+
+**Assessment:** On cubes in the upper signed window the absolute cofactor bound takes the supremum over link-dependent rows before integration, including null sectors. For 2h ordinary rows of squared norm at most Ca the cost is A_N(Ca/d)^h. Local spectral and clover tests cover more masses. These go beyond the signed means on cylinders.
+
+Hypothesis checks:
+
+- Use only the cited family on its own regulator, mass and periods. See scope section 2 and the evidence schedule.
+
+Outside this part: Completion from an identity-background marginal tail, a positive auxiliary law, or a bounded-row mean-source theorem alone.; An interacting critical trajectory or complete continuum hierarchy.; This partial result leaves the following work. Control the remaining low modes, normalization, actual blocking noise and all required physical norms at critical tuning.
+
+Remaining condition: Control the remaining low modes, normalization, actual blocking noise and all required physical norms at critical tuning.
+
+Next action: Control the remaining low modes, normalization, actual blocking noise and all required physical norms at critical tuning.
+
+Closure evidence:
+
+- [n1/research/november_majorana_transfer_20261201/wilson_subdivision_signed_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/1d4f8cdc60c8fd7f16eca9dacea0624ba334e46f/n1/research/november_majorana_transfer_20261201/wilson_subdivision_signed_dec23.md), sections Full note (assessed main; proof note) — C14.2 within its stated mass and volume domain only.
+- [n1/research/november_majorana_transfer_20261201/wilson_subdivision_reviews_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/1d4f8cdc60c8fd7f16eca9dacea0624ba334e46f/n1/research/november_majorana_transfer_20261201/wilson_subdivision_reviews_dec23.md), sections Full note (assessed main; scope review) — C14.2 within its stated mass and volume domain only.
+- [n1/research/november_majorana_transfer_20261201/wilson_slice_local_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/93846977922d4b87984a59e1c0c16c817ba5bbb0/n1/research/november_majorana_transfer_20261201/wilson_slice_local_dec23.md), sections Full note (assessed main; proof note) — C14.2 within its stated mass and volume domain only.
+- [n1/research/november_majorana_transfer_20261201/wilson_slice_reflection_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/93846977922d4b87984a59e1c0c16c817ba5bbb0/n1/research/november_majorana_transfer_20261201/wilson_slice_reflection_dec23.md), sections Full note (assessed main; proof note) — C14.2 within its stated mass and volume domain only.
+- [n1/research/november_majorana_transfer_20261201/wilson_slice_reviews_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/93846977922d4b87984a59e1c0c16c817ba5bbb0/n1/research/november_majorana_transfer_20261201/wilson_slice_reviews_dec23.md), sections Full note (assessed main; scope review) — C14.2 within its stated mass and volume domain only.
+- [n1/research/november_majorana_transfer_20261201/wilson_clover_entire_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c7e0ea7f77d1e1a2080900a573ef9137708312ae/n1/research/november_majorana_transfer_20261201/wilson_clover_entire_dec23.md), sections Full note (assessed main; proof note) — C14.2 within its stated mass and volume domain only.
+- [n1/research/november_majorana_transfer_20261201/wilson_clover_reviews_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c7e0ea7f77d1e1a2080900a573ef9137708312ae/n1/research/november_majorana_transfer_20261201/wilson_clover_reviews_dec23.md), sections Full note (assessed main; scope review) — C14.2 within its stated mass and volume domain only.
+- [n1/milestones/spectral_sources_scope_1_11.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/306350220591d57f2f87ac6827f907ae271fb218/n1/milestones/spectral_sources_scope_1_11.md), sections 2 (assessed main; scope review) — Independent decision on wilson_majorana C14.2.
+
+**Adjoint overlap part acceptance:**
+
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component. Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- Apply every clause to this regulator and its own sources.
+
+**Assessment:** At zero mass the high block with a changed end is absolutely controlled for two surplus rows. The full reduction is relative on restricted volumes. Chiral variation holds at every degree on index zero or the stated kernel-rank restriction.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+- Use only the cited family on its own regulator, mass and periods. See scope section 3 and the evidence schedule.
+
+Outside this part: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.; This partial result leaves the following work. Control opposite-chirality low contributions, charged saturation, joint noise and the complete normalized critical estimate.
+
+Remaining condition: Control opposite-chirality low contributions, charged saturation, joint noise and the complete normalized critical estimate.
+
+Next action: Control opposite-chirality low contributions, charged saturation, joint noise and the complete normalized critical estimate.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_massless_bands_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/cce8f222dbae4a1c8b253d7bdafefe181b4515c6/n1/research/overlap_adjoint_20261205/overlap_massless_bands_dec23.md), sections Full note (assessed main; proof note) — C14.2 within its stated mass and volume domain only.
+- [n1/research/overlap_adjoint_20261205/overlap_massless_reviews_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/cce8f222dbae4a1c8b253d7bdafefe181b4515c6/n1/research/overlap_adjoint_20261205/overlap_massless_reviews_dec23.md), sections Full note (assessed main; scope review) — C14.2 within its stated mass and volume domain only.
+- [n1/research/overlap_adjoint_20261205/overlap_clover_chiral_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/28388eed1e3e7220d1abbae897dbc5e3afb4a705/n1/research/overlap_adjoint_20261205/overlap_clover_chiral_dec23.md), sections Full note (assessed main; proof note) — C14.2 within its stated mass and volume domain only.
+- [n1/research/overlap_adjoint_20261205/overlap_clover_reviews_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/28388eed1e3e7220d1abbae897dbc5e3afb4a705/n1/research/overlap_adjoint_20261205/overlap_clover_reviews_dec23.md), sections Full note (assessed main; scope review) — C14.2 within its stated mass and volume domain only.
+- [n1/milestones/spectral_sources_scope_1_11.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/306350220591d57f2f87ac6827f907ae271fb218/n1/milestones/spectral_sources_scope_1_11.md), sections 3 (assessed main; scope review) — Independent decision on adjoint_overlap C14.2.
 
 ### C15
 
@@ -6184,22 +6403,27 @@ Remaining condition: Cancellation with the prescribed accumulated renormalizatio
 
 Next route action: Identify and control the prescribed accumulated scalar against this actual vacuum density on the complete critically calibrated induction, including unrestricted physical source ratios.
 
-**Adjoint overlap assessment.** The actual single-scale vacuum lower bound and complete density upper bound are explicit. Vacuum extraction, common-history normalization and uniform physical source ratios through the actual induction remain missing.
+**Adjoint overlap assessment.** The original pressure, entropy and fixed-cutoff marginals control the extensive vacuum contribution and local gauge readings, including the massless sea.
 
 Hypothesis checks:
 
 - Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
 - The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+- Use only the cited family on its own regulator, mass and periods. See scope section 3 and the evidence schedule.
 
-Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.; This partial result leaves the following work. Prove uniform normalized physical-source bounds through the actual induction without an exponential volume loss.
 
 Closure evidence:
 
 - [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_massless_boxes_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/cce8f222dbae4a1c8b253d7bdafefe181b4515c6/n1/research/overlap_adjoint_20261205/overlap_massless_boxes_dec23.md), sections Full note (assessed main; proof note) — C18 within its stated mass and volume domain only.
+- [n1/research/overlap_adjoint_20261205/overlap_massless_state_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/cce8f222dbae4a1c8b253d7bdafefe181b4515c6/n1/research/overlap_adjoint_20261205/overlap_massless_state_dec23.md), sections Full note (assessed main; proof note) — C18 within its stated mass and volume domain only.
+- [n1/research/overlap_adjoint_20261205/overlap_massless_reviews_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/cce8f222dbae4a1c8b253d7bdafefe181b4515c6/n1/research/overlap_adjoint_20261205/overlap_massless_reviews_dec23.md), sections Full note (assessed main; scope review) — C18 within its stated mass and volume domain only.
+- [n1/milestones/spectral_sources_scope_1_11.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/306350220591d57f2f87ac6827f907ae271fb218/n1/milestones/spectral_sources_scope_1_11.md), sections 3 (assessed main; scope review) — Independent decision on adjoint_overlap C18.
 
-Remaining condition: The actual single-scale vacuum lower bound and complete density upper bound are explicit. Vacuum extraction, common-history normalization and uniform physical source ratios through the actual induction remain missing.
+Remaining condition: Prove uniform normalized physical-source bounds through the actual induction without an exponential volume loss.
 
-Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+Next route action: Prove uniform normalized physical-source bounds through the actual induction without an exponential volume loss.
 
 **Supporting or partial evidence:**
 
@@ -6235,10 +6459,10 @@ Construct a common nontrivial source hierarchy on all Euclidean space and its ph
 
 | Route | Status | Grade | Earned | Closure evidence availability |
 |---|---|---:|---:|---|
-| Native original | partial | 1/2 | 1/2 | Not closed |
-| Native four-corner | open | 0 | 0/2 | Not closed |
-| Wilson–Majorana | partial | 1/2 | 1/2 | No direct closure references |
-| Adjoint overlap | partial | 1/2 | 1/2 | Assessed main |
+| Native original | partial | sum of parts | 1/2 | Not closed |
+| Native four-corner | open | sum of parts | 0/2 | Not closed |
+| Wilson–Majorana | partial | sum of parts | 1.2/2 | Assessed main |
+| Adjoint overlap | partial | sum of parts | 1.2/2 | Assessed main |
 
 **Full credit requires:**
 
@@ -6316,6 +6540,206 @@ Next route action: Control the opposite-Weyl propagating block and the other ren
 - [n1/research/overlap_adjoint_20261205/chiral_two_point_spectral_variation.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5f17e3dc2178d484df3300248314b1abc383ce5e/n1/research/overlap_adjoint_20261205/chiral_two_point_spectral_variation.md), sections Original thermal measure and physical source estimates (assessed main; proof note) — For two ordinary same-Weyl rows the sum of absolute fine spectral-band contributions is bounded by the physical quadrature norms times the spectator supremum divided by N. Including the blocking contact, the normalized channel converges to zero under joint spacetime refinement.
 - [n1/research/overlap_adjoint_20261205/chiral_two_point_spectral_variation_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5f17e3dc2178d484df3300248314b1abc383ce5e/n1/research/overlap_adjoint_20261205/chiral_two_point_spectral_variation_review.md), sections Full analytic scope review (assessed main; scope review) — Use the original massless, zero-center thermal law on the unit physical torus. The spectral variation estimate applies to factorized test rows and measurable spectral bands, including moving infrared windows. For general smooth two-site tests the diagonal contact bound applies.
 - [n1/research/overlap_adjoint_20261205/chiral_two_point_and_breaking_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5f17e3dc2178d484df3300248314b1abc383ce5e/n1/research/overlap_adjoint_20261205/chiral_two_point_and_breaking_scope_review.md), sections D01 (assessed main; scope review) — For two ordinary same-Weyl rows the sum of absolute fine spectral-band contributions is bounded by the physical quadrature norms times the spectator supremum divided by N. Including the blocking contact, the normalized channel converges to zero under joint spacetime refinement. Remaining condition: Control the opposite-Weyl propagating block and the other renormalized gauge-invariant two-point functions.
+
+**Versioned atomic credit within this unchanged parent:**
+
+Both stages must agree on the common domain and establish the full original acceptance. A direct proof of the entire parent also discharges both. Only leaf grades earn points. The aggregate assessment and its gaps above are historical. See the route decisions below.
+
+The parent acceptance and original aggregate route records above are retained. Each leaf part earns its weight times its grade; the parent is not counted again.
+
+#### D01.1
+
+**Absolute two-point spectral variation on the tensor and ray tests — 2/5 point (0.4).**
+
+| Route | Part status | Grade | Earned |
+|---|---|---:|---:|
+| Native original | partial | 1/2 | 0.2/0.4 |
+| Native four-corner | open | 0 | 0/0.4 |
+| Wilson–Majorana | complete | 1 | 0.4/0.4 |
+| Adjoint overlap | complete | 1 | 0.4/0.4 |
+
+**Full part acceptance:**
+
+1. Use the original normalized thermal gauge and single Majorana integral with its actual signs, contacts, spin boundary, both chiralities and undivided coefficients including singular fields. A comparison must return to the original denominator. State a logarithmic coupling, geometries and a mass domain including a sequence with vanishing bare mass in lattice units. No valence replacement. Give estimates uniform on the stated compact test supports as spacing decreases and the physical periods expand. Identify any smaller mass or volume domain explicitly. State what happens at zero separately if needed. For D01.1, D04.1, D06.1 and D07.1 require one common cubic sequence and prescription covering the six increasing clover planes divided by the original coupling, their local row polar factor including a rank-loss convention, and gluinos transported to fixed anchors along physical rays in arbitrary directions. Use ordinary and corrected equation rows with the physical site powers and fixed finite polygonal gauge observations retaining repeated, reversed and subdivided segments. Require a nondegenerate mixed local test on the two types in each plane. D10.1 uses the common linear local restriction and requires additional volume uniformity. C14.1 instead tests the original physical means and their transport, independently of the local tensor family. These intermediate domains do not identify a critical interacting trajectory.
+2. For the ordinary pair construct the finite cofactor measure on actual singular values, with basis independence on degenerate spaces and all zero modes accounted for. Prove a vanishing error in total variation over arbitrary sharp partitions after taking the absolute values **before** the gauge integral, in the original vacuum units. Include both the low and high portions, all type and path combinations and arbitrary bounded observations of the fixed graph.
+3. Establish the actual two-point limit for the corrected equations, mixed and ordinary pairs, including separated tests, signs, coincident terms and the nonlinear local and ray cross terms. Control errors on smooth joint tests. A trace estimate independent of the inserted rows, a spectral statement on a single chirality or cancellation after summing the entire ordinary measure is insufficient.
+
+**Scope boundary:** D01.2 retains convergence for the full renormalized physical two-point family with the original low and high energy requirements, separations, volume, contacts and test rows on the actual common trajectory.
+
+**Part dependencies:** None.
+
+**Native original part acceptance:**
+
+- Fundamental-admissible compact SU(2) links, original based-plaquette matched gauge action, and the native blocked adjoint Majorana fermion.
+- Apply every clause to this regulator and its own sources.
+
+**Assessment:** Inherited input from map 1.10.0. A specified original-native separated bare mass correlation has a positive cutoff-independent lower bound, and the physical curvature rows have a controlled reduction. These do not prove convergence of the complete physical two-point family or determine the retained low-energy expectation. Wilson fixed-spacing operator bounds still do not remove the spacing cutoff.
+
+Remaining condition: Supply every first-stage clause in the specified normalized law.
+
+Next action: Close the complement of the current gap-opening/resampling event in the full positive inverse/source criterion, then establish a two-cutoff Cauchy estimate.
+
+**Native four-corner part acceptance:**
+
+- The four-corner gauge action with the same native fermion geometry and its own normalized compact gauge measure; no continuum equivalence is assumed.
+- Apply every clause to this regulator and its own sources.
+
+**Assessment:** Inherited input from map 1.10.0. The native finite-resolution tail and resolvent reduction leave the all-field low-energy expectation unresolved; Wilson fixed-spacing operator bounds do not remove the spacing cutoff.
+
+Remaining condition: Supply every first-stage clause in the specified normalized law.
+
+Next action: Close the complement of the current gap-opening/resampling event in the full positive inverse/source criterion, then establish a two-cutoff Cauchy estimate.
+
+**Wilson–Majorana part acceptance:**
+
+- Ordinary Wilson gauge action and one Wilson adjoint Majorana field. Existing positivity/source results use positive gauge coupling parameter and hopping parameter strictly between zero and one sixth, with the stated physical source algebra and boundary prescription.
+- Apply every clause to this regulator and its own sources.
+
+**Assessment:** The ordinary two-row cofactor measure on the actual singular values has vanishing absolute variation in vacuum units. The mixed pair has the signed tensor and anchor contact. Corrected equation pairs and local-to-ray terms have their stated limits, including coincidences.
+
+Hypothesis checks:
+
+- Original signed thermal Wilson integral Z_1 with negative Majorana exponent and the specified charge divisor.
+- Periodic gauge and spatial spin, antiperiodic time, original physical site powers and ordered equation correction, compact supports, both chiralities and undivided coefficients.
+- On signed cubes a=(36·3^j)^(-1), N=36·3^i, j <= i <= C_0 j with C_0 fixed, beta=4 log(1/a) and -h_0+d <= m <= 0 from the target.
+- Resolve sharp bands before gauge integration and retain multiplicities, the kernel, all six linear and polar columns, arbitrary fixed ray directions, joint tests and bounded graph observations.
+
+Outside this part: No general renormalized low-energy estimate, nonzero separated excitation or full physical trajectory.
+
+Next action: Prove convergence of the remaining renormalized two-point family and control its separated low-energy part on the physical trajectory.
+
+Closure evidence:
+
+- [n1/research/november_majorana_transfer_20261201/wilson_clover_target_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c7e0ea7f77d1e1a2080900a573ef9137708312ae/n1/research/november_majorana_transfer_20261201/wilson_clover_target_dec23.md), sections Full note (assessed main; status note) — D01.1 only, within the specified physical family.
+- [n1/research/november_majorana_transfer_20261201/wilson_clover_reviews_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c7e0ea7f77d1e1a2080900a573ef9137708312ae/n1/research/november_majorana_transfer_20261201/wilson_clover_reviews_dec23.md), sections Full note (assessed main; scope review) — D01.1 only, within the specified physical family.
+- [n1/research/november_majorana_transfer_20261201/wilson_clover_limits_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c7e0ea7f77d1e1a2080900a573ef9137708312ae/n1/research/november_majorana_transfer_20261201/wilson_clover_limits_dec23.md), sections Full note (assessed main; proof note) — D01.1 only, within the specified physical family.
+- [n1/research/november_majorana_transfer_20261201/wilson_clover_planes_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c7e0ea7f77d1e1a2080900a573ef9137708312ae/n1/research/november_majorana_transfer_20261201/wilson_clover_planes_dec23.md), sections Full note (assessed main; proof note) — D01.1 only, within the specified physical family.
+- [n1/research/november_majorana_transfer_20261201/wilson_clover_mixed_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c7e0ea7f77d1e1a2080900a573ef9137708312ae/n1/research/november_majorana_transfer_20261201/wilson_clover_mixed_dec23.md), sections Full note (assessed main; proof note) — D01.1 only, within the specified physical family.
+- [n1/research/november_majorana_transfer_20261201/wilson_clover_bands_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c7e0ea7f77d1e1a2080900a573ef9137708312ae/n1/research/november_majorana_transfer_20261201/wilson_clover_bands_dec23.md), sections Full note (assessed main; proof note) — D01.1 only, within the specified physical family.
+- [n1/milestones/spectral_sources_scope_1_11.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/306350220591d57f2f87ac6827f907ae271fb218/n1/milestones/spectral_sources_scope_1_11.md), sections 2 and 4 (assessed main; scope review) — Separate assessment of wilson_majorana D01.1 against the complete criterion.
+
+**Adjoint overlap part acceptance:**
+
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component. Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- Apply every clause to this regulator and its own sources.
+
+**Assessment:** The ordinary two-row cofactor measure on the actual singular values has vanishing absolute variation in vacuum units. The mixed pair has the signed tensor and anchor contact. Corrected equation pairs and local-to-ray terms have their stated limits, including coincidences.
+
+Hypothesis checks:
+
+- Original positive-exponent adjoint half overlap with the gauge convolution, Z_m, spacing a=(32·3^j)^(-1), N=32·3^i and logarithmic coupling. Use a beta^(-1/40) <= m <= 1, for instance m=a beta^(-1/40).
+- Periodic gauge and spatial spin, antiperiodic time, original physical site powers and ordered equation correction, compact supports, both chiralities and undivided coefficients.
+- Use each i >= j+c_0 surrounding the compact lift. Keep the positive mass in action, insertions and denominator.
+- Resolve sharp bands before gauge integration and retain multiplicities, the kernel, all six linear and polar columns, arbitrary fixed ray directions, joint tests and bounded graph observations.
+
+Outside this part: No general renormalized low-energy estimate, nonzero separated excitation or full physical trajectory.
+
+Next action: Establish the remaining renormalized family, in particular opposite-Weyl propagation on the common physical trajectory.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_clover_target_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/28388eed1e3e7220d1abbae897dbc5e3afb4a705/n1/research/overlap_adjoint_20261205/overlap_clover_target_dec23.md), sections Full note (assessed main; status note) — D01.1 only, within the specified physical family.
+- [n1/research/overlap_adjoint_20261205/overlap_clover_reviews_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/28388eed1e3e7220d1abbae897dbc5e3afb4a705/n1/research/overlap_adjoint_20261205/overlap_clover_reviews_dec23.md), sections Full note (assessed main; scope review) — D01.1 only, within the specified physical family.
+- [n1/research/overlap_adjoint_20261205/overlap_clover_limits_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/28388eed1e3e7220d1abbae897dbc5e3afb4a705/n1/research/overlap_adjoint_20261205/overlap_clover_limits_dec23.md), sections Full note (assessed main; proof note) — D01.1 only, within the specified physical family.
+- [n1/research/overlap_adjoint_20261205/overlap_clover_projection_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/28388eed1e3e7220d1abbae897dbc5e3afb4a705/n1/research/overlap_adjoint_20261205/overlap_clover_projection_dec23.md), sections Full note (assessed main; proof note) — D01.1 only, within the specified physical family.
+- [n1/research/overlap_adjoint_20261205/overlap_clover_bands_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/28388eed1e3e7220d1abbae897dbc5e3afb4a705/n1/research/overlap_adjoint_20261205/overlap_clover_bands_dec23.md), sections Full note (assessed main; proof note) — D01.1 only, within the specified physical family.
+- [n1/research/overlap_adjoint_20261205/overlap_clover_chiral_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/28388eed1e3e7220d1abbae897dbc5e3afb4a705/n1/research/overlap_adjoint_20261205/overlap_clover_chiral_dec23.md), sections Full note (assessed main; proof note) — D01.1 only, within the specified physical family.
+- [n1/milestones/spectral_sources_scope_1_11.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/306350220591d57f2f87ac6827f907ae271fb218/n1/milestones/spectral_sources_scope_1_11.md), sections 3 and 4 (assessed main; scope review) — Separate assessment of adjoint_overlap D01.1 against the complete criterion.
+#### D01.2
+
+**Complete physical two-point family, including the low spectrum — 8/5 point (1.6).**
+
+| Route | Part status | Grade | Earned |
+|---|---|---:|---:|
+| Native original | partial | 1/2 | 0.8/1.6 |
+| Native four-corner | open | 0 | 0/1.6 |
+| Wilson–Majorana | partial | 1/2 | 0.8/1.6 |
+| Adjoint overlap | partial | 1/2 | 0.8/1.6 |
+
+**Full part acceptance:**
+
+1. For the specified renormalized gauge-invariant two-point family at fixed physical separation and volume, prove convergence as the physical spacing tends to zero under the actual common mass/coupling trajectory.
+2. Control the full low-energy contribution as the physical window shrinks; combine it with the existing high-energy tail only after both limits are justified.
+3. Keep the exact contact prescription and all retained physical test rows. Convergence of free cell spectral traces or smooth sampled backgrounds is insufficient.
+4. D01.2 retains convergence for the full renormalized physical two-point family with the original low and high energy requirements, separations, volume, contacts and test rows on the actual common trajectory.
+
+**Scope boundary:** D01.2 retains convergence for the full renormalized physical two-point family with the original low and high energy requirements, separations, volume, contacts and test rows on the actual common trajectory.
+
+**Part dependencies:** D01.1
+
+**Native original part acceptance:**
+
+- Fundamental-admissible compact SU(2) links, original based-plaquette matched gauge action, and the native blocked adjoint Majorana fermion.
+- Apply every clause to this regulator and its own sources.
+
+**Assessment:** Inherited input from map 1.10.0. A specified original-native separated bare mass correlation has a positive cutoff-independent lower bound, and the physical curvature rows have a controlled reduction. These do not prove convergence of the complete physical two-point family or determine the retained low-energy expectation. Wilson fixed-spacing operator bounds still do not remove the spacing cutoff.
+
+Remaining condition: D01.2 retains convergence for the full renormalized physical two-point family with the original low and high energy requirements, separations, volume, contacts and test rows on the actual common trajectory.
+
+Next action: Extend the required estimates to the full parent scope on this route.
+
+**Native four-corner part acceptance:**
+
+- The four-corner gauge action with the same native fermion geometry and its own normalized compact gauge measure; no continuum equivalence is assumed.
+- Apply every clause to this regulator and its own sources.
+
+**Assessment:** Inherited input from map 1.10.0. The native finite-resolution tail and resolvent reduction leave the all-field low-energy expectation unresolved; Wilson fixed-spacing operator bounds do not remove the spacing cutoff.
+
+Remaining condition: D01.2 retains convergence for the full renormalized physical two-point family with the original low and high energy requirements, separations, volume, contacts and test rows on the actual common trajectory.
+
+Next action: Extend the required estimates to the full parent scope on this route.
+
+**Wilson–Majorana part acceptance:**
+
+- Ordinary Wilson gauge action and one Wilson adjoint Majorana field. Existing positivity/source results use positive gauge coupling parameter and hopping parameter strictly between zero and one sixth, with the stated physical source algebra and boundary prescription.
+- Apply every clause to this regulator and its own sources.
+
+**Assessment:** The two thermal weights control bounded transfer-energy bands on shrinking spatial cells across the mass search. The local frame has a positive contact determinant and a separated bound.
+
+Hypothesis checks:
+
+- Use only the cited family on its own regulator, mass and periods. See scope section 2 and the evidence schedule.
+
+Outside this part: This partial result leaves the following work. Prove convergence of the remaining renormalized two-point family and control its separated low-energy part on the physical trajectory.
+
+Remaining condition: Prove convergence of the remaining renormalized two-point family and control its separated low-energy part on the physical trajectory.
+
+Next action: Prove convergence of the remaining renormalized two-point family and control its separated low-energy part on the physical trajectory.
+
+Closure evidence:
+
+- [n1/research/november_majorana_transfer_20261201/wilson_slice_spectrum_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/93846977922d4b87984a59e1c0c16c817ba5bbb0/n1/research/november_majorana_transfer_20261201/wilson_slice_spectrum_dec23.md), sections Full note (assessed main; proof note) — D01.2 within its stated mass and volume domain only.
+- [n1/research/november_majorana_transfer_20261201/wilson_slice_reflection_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/93846977922d4b87984a59e1c0c16c817ba5bbb0/n1/research/november_majorana_transfer_20261201/wilson_slice_reflection_dec23.md), sections Full note (assessed main; proof note) — D01.2 within its stated mass and volume domain only.
+- [n1/research/november_majorana_transfer_20261201/wilson_slice_reviews_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/93846977922d4b87984a59e1c0c16c817ba5bbb0/n1/research/november_majorana_transfer_20261201/wilson_slice_reviews_dec23.md), sections Full note (assessed main; scope review) — D01.2 within its stated mass and volume domain only.
+- [n1/milestones/spectral_sources_scope_1_11.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/306350220591d57f2f87ac6827f907ae271fb218/n1/milestones/spectral_sources_scope_1_11.md), sections 2 (assessed main; scope review) — Independent decision on wilson_majorana D01.2.
+
+**Adjoint overlap part acceptance:**
+
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component. Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- Apply every clause to this regulator and its own sources.
+
+**Assessment:** The retained same-Weyl pair proof covers physical rows with the actual blocking contact and arbitrary spectral bands at zero mass outside the tensor and ray tests.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+- Use the original massless, zero-center thermal law on the unit physical torus. The spectral variation estimate applies to factorized test rows and measurable spectral bands, including moving infrared windows. For general smooth two-site tests the diagonal contact bound applies.
+- Use only the cited family on its own regulator, mass and periods. See scope section 3 and the evidence schedule.
+
+Outside this part: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.; This partial result leaves the following work. Establish the remaining renormalized family, in particular opposite-Weyl propagation on the common physical trajectory.
+
+Remaining condition: Establish the remaining renormalized family, in particular opposite-Weyl propagation on the common physical trajectory.
+
+Next action: Establish the remaining renormalized family, in particular opposite-Weyl propagation on the common physical trajectory.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/chiral_two_point_spectral_variation.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5f17e3dc2178d484df3300248314b1abc383ce5e/n1/research/overlap_adjoint_20261205/chiral_two_point_spectral_variation.md), sections Original thermal measure and physical source estimates (assessed main; proof note) — For two ordinary same-Weyl rows the sum of absolute fine spectral-band contributions is bounded by the physical quadrature norms times the spectator supremum divided by N. Including the blocking contact, the normalized channel converges to zero under joint spacetime refinement.
+- [n1/research/overlap_adjoint_20261205/chiral_two_point_spectral_variation_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5f17e3dc2178d484df3300248314b1abc383ce5e/n1/research/overlap_adjoint_20261205/chiral_two_point_spectral_variation_review.md), sections Full analytic scope review (assessed main; scope review) — Use the original massless, zero-center thermal law on the unit physical torus. The spectral variation estimate applies to factorized test rows and measurable spectral bands, including moving infrared windows. For general smooth two-site tests the diagonal contact bound applies.
+- [n1/research/overlap_adjoint_20261205/chiral_two_point_and_breaking_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5f17e3dc2178d484df3300248314b1abc383ce5e/n1/research/overlap_adjoint_20261205/chiral_two_point_and_breaking_scope_review.md), sections D01 (assessed main; scope review) — For two ordinary same-Weyl rows the sum of absolute fine spectral-band contributions is bounded by the physical quadrature norms times the spectator supremum divided by N. Including the blocking contact, the normalized channel converges to zero under joint spacetime refinement. Remaining condition: Control the opposite-Weyl propagating block and the other renormalized gauge-invariant two-point functions.
+- [n1/milestones/spectral_sources_scope_1_11.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/306350220591d57f2f87ac6827f907ae271fb218/n1/milestones/spectral_sources_scope_1_11.md), sections 3 (assessed main; scope review) — Independent decision on adjoint_overlap D01.2.
 
 ### D02
 
@@ -6522,11 +6946,28 @@ Next action: Extend the required estimates to the full parent scope on this rout
 - Ordinary Wilson gauge action and one Wilson adjoint Majorana field. Existing positivity/source results use positive gauge coupling parameter and hopping parameter strictly between zero and one sixth, with the stated physical source algebra and boundary prescription.
 - Apply every clause to this regulator and its own sources.
 
-**Assessment:** Inherited input from map 1.7.0. Mass endpoints and exact all-degree transport are not uniform physical-spacing convergence of the full source hierarchy.
+**Assessment:** Independent monotone routes have all-degree bounds on the prescribed cylinder and common subsequences. Local scalar products with displacements and spinor coefficients also have fixed-order limits on the cap.
 
-Remaining condition: D02.2 retains every unrestricted higher joint gauge and gluino coefficient, including four bare saturating rows, all the physical gauge sources, the actual critical trajectory and all the convergence or tightness needed by D04. No inference from the small norm of a valence row correction to its contraction with an unbounded massless propagator is permitted. The calculation of a defect or of separate action derivatives earns no credit here. No D03 or D04 award follows.
+Hypothesis checks:
 
-Next action: Prove uniform estimates for the required gauge sources and unmodified coefficients on the tuned trajectory.
+- Use only the cited family on its own regulator, mass and periods. See scope section 2 and the evidence schedule.
+
+Outside this part: This partial result leaves the following work. Retain the switching counterexample for changing routings. Prove all remaining higher physical coefficients and saturation at the actual parameters.
+
+Remaining condition: Retain the switching counterexample for changing routings. Prove all remaining higher physical coefficients and saturation at the actual parameters.
+
+Next action: Retain the switching counterexample for changing routings. Prove all remaining higher physical coefficients and saturation at the actual parameters.
+
+Closure evidence:
+
+- [n1/research/november_majorana_transfer_20261201/wilson_thermal_rows_series_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/647a0e8a5a43a1c7c710e2f75c6cfc5e407c3721/n1/research/november_majorana_transfer_20261201/wilson_thermal_rows_series_dec23.md), sections Full note (assessed main; proof note) — D02.2 within its stated mass and volume domain only.
+- [n1/research/november_majorana_transfer_20261201/wilson_thermal_rows_limits_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/647a0e8a5a43a1c7c710e2f75c6cfc5e407c3721/n1/research/november_majorana_transfer_20261201/wilson_thermal_rows_limits_dec23.md), sections Full note (assessed main; proof note) — D02.2 within its stated mass and volume domain only.
+- [n1/research/november_majorana_transfer_20261201/wilson_thermal_rows_reviews_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/647a0e8a5a43a1c7c710e2f75c6cfc5e407c3721/n1/research/november_majorana_transfer_20261201/wilson_thermal_rows_reviews_dec23.md), sections Full note (assessed main; scope review) — D02.2 within its stated mass and volume domain only.
+- [n1/research/november_majorana_transfer_20261201/wilson_effective_length_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/97abf2286b9a81a786469ead47b1e5a128b775ad/n1/research/november_majorana_transfer_20261201/wilson_effective_length_dec23.md), sections Full note (assessed main; proof note) — D02.2 within its stated mass and volume domain only.
+- [n1/research/november_majorana_transfer_20261201/wilson_effective_reviews_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/97abf2286b9a81a786469ead47b1e5a128b775ad/n1/research/november_majorana_transfer_20261201/wilson_effective_reviews_dec23.md), sections Full note (assessed main; scope review) — D02.2 within its stated mass and volume domain only.
+- [n1/research/november_majorana_transfer_20261201/wilson_clover_entire_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c7e0ea7f77d1e1a2080900a573ef9137708312ae/n1/research/november_majorana_transfer_20261201/wilson_clover_entire_dec23.md), sections Full note (assessed main; proof note) — D02.2 within its stated mass and volume domain only.
+- [n1/research/november_majorana_transfer_20261201/wilson_clover_reviews_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c7e0ea7f77d1e1a2080900a573ef9137708312ae/n1/research/november_majorana_transfer_20261201/wilson_clover_reviews_dec23.md), sections Full note (assessed main; scope review) — D02.2 within its stated mass and volume domain only.
+- [n1/milestones/spectral_sources_scope_1_11.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/306350220591d57f2f87ac6827f907ae271fb218/n1/milestones/spectral_sources_scope_1_11.md), sections 2 (assessed main; scope review) — Independent decision on wilson_majorana D02.2.
 
 **Adjoint overlap part acceptance:**
 
@@ -6982,7 +7423,7 @@ Next action: Extend the required estimates to the full parent scope on this rout
 - Ordinary Wilson gauge action and one Wilson adjoint Majorana field. Existing positivity/source results use positive gauge coupling parameter and hopping parameter strictly between zero and one sixth, with the stated physical source algebra and boundary prescription.
 - Apply every clause to this regulator and its own sources.
 
-**Assessment:** Inherited input from map 1.9.0. Inherited input from map 1.8.0. The original balanced equation/ordinary-gluino family has explicit cutoff- and volume-independent smooth-test seminorm bounds in all physical spacetime arguments. One fixed local subtraction retains the physical mixed contact +C^{-1}; collision extensions are compatible with separated limits and bounded Wilson-cylinder insertions.
+**Assessment:** Spatial gauge composites and commuting shifted clover products have compact-test estimates and limits beyond differentiated and undifferentiated gluino singlets.
 
 Hypothesis checks:
 
@@ -6991,12 +7432,13 @@ Hypothesis checks:
 - The explicit sequence is a_n=1/(36*3^n), L_n=3^n, N_n=36*3^(2n), m_n=0 and beta_N=4 log N; it is not asserted to be the Ward-critical Wilson trajectory.
 - Only the declared contact-subtracted balanced equation/ordinary-gluino words and bounded physical Wilson-cylinder dictionaries have the new uniform physical bounds. Ordinary surplus and every other coefficient remain in the complete original polynomial.
 - Each physical mixed pairing has the exact factor a^(3/2) a^(5/2)=a^4. Coincident gauge products are fixed as cylinder labels before the common limit.
+- Use only the cited family on its own regulator, mass and periods. See scope section 2 and the evidence schedule.
 
-Outside this part: No complete D03 claim, unrestricted source bound, renormalized-current contact theorem, interacting reconstruction or critical Wilson tuning follows.
+Outside this part: No complete D03 claim, unrestricted source bound, renormalized-current contact theorem, interacting reconstruction or critical Wilson tuning follows.; This partial result leaves the following work. Supply the remaining renormalized gauge composites and derivatives.
 
-Remaining condition: D03.2.2 retains the complete D03.2 scope, including all derivative and gauge composites of the generating fields, their uniform seminorms, common physical identification and compatibility with separated limits on the actual trajectory.
+Remaining condition: Supply the remaining renormalized gauge composites and derivatives.
 
-Next action: Establish the common extensions of derivative and gauge composites on the full physical trajectory.
+Next action: Supply the remaining renormalized gauge composites and derivatives.
 
 Closure evidence:
 
@@ -7005,6 +7447,11 @@ Closure evidence:
 - [n1/research/november_majorana_transfer_20261201/wilson_equation_distributions_dec07_checks.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0ae1ee7f77a6c5c5fa0fa2c26223755685f58e26/n1/research/november_majorana_transfer_20261201/wilson_equation_distributions_dec07_checks.json), sections Entire file at its stated scope (assessed main; verification record) — Actual exact-check receipt with fixture counts and retained singular-source cases; not a continuum computation.
 - [n1/research/november_majorana_transfer_20261201/wilson_equation_distributions_dec07_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0ae1ee7f77a6c5c5fa0fa2c26223755685f58e26/n1/research/november_majorana_transfer_20261201/wilson_equation_distributions_dec07_review.md), sections Entire file at its stated scope (assessed main; scope review) — Separately attributed internal AI review; the full unchanged criterion remains incomplete and only the default partial grade is supported.
 - [n1/research/november_majorana_transfer_20261201/wilson_equation_distributions_dec07_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0ae1ee7f77a6c5c5fa0fa2c26223755685f58e26/n1/research/november_majorana_transfer_20261201/wilson_equation_distributions_dec07_scope_review.md), sections Entire file at its stated scope (assessed main; scope review) — Separately attributed internal AI review; the full unchanged criterion remains incomplete and only the default partial grade is supported.
+- [n1/research/november_majorana_transfer_20261201/wilson_slice_limits_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/93846977922d4b87984a59e1c0c16c817ba5bbb0/n1/research/november_majorana_transfer_20261201/wilson_slice_limits_dec23.md), sections Full note (assessed main; proof note) — D03.2.2 within its stated mass and volume domain only.
+- [n1/research/november_majorana_transfer_20261201/wilson_slice_reviews_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/93846977922d4b87984a59e1c0c16c817ba5bbb0/n1/research/november_majorana_transfer_20261201/wilson_slice_reviews_dec23.md), sections Full note (assessed main; scope review) — D03.2.2 within its stated mass and volume domain only.
+- [n1/research/november_majorana_transfer_20261201/wilson_clover_entire_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c7e0ea7f77d1e1a2080900a573ef9137708312ae/n1/research/november_majorana_transfer_20261201/wilson_clover_entire_dec23.md), sections Full note (assessed main; proof note) — D03.2.2 within its stated mass and volume domain only.
+- [n1/research/november_majorana_transfer_20261201/wilson_clover_reviews_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c7e0ea7f77d1e1a2080900a573ef9137708312ae/n1/research/november_majorana_transfer_20261201/wilson_clover_reviews_dec23.md), sections Full note (assessed main; scope review) — D03.2.2 within its stated mass and volume domain only.
+- [n1/milestones/spectral_sources_scope_1_11.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/306350220591d57f2f87ac6827f907ae271fb218/n1/milestones/spectral_sources_scope_1_11.md), sections 2 (assessed main; scope review) — Independent decision on wilson_majorana D03.2.2.
 
 **Adjoint overlap part acceptance:**
 
@@ -7038,10 +7485,10 @@ Closure evidence:
 
 | Route | Status | Grade | Earned | Closure evidence availability |
 |---|---|---:|---:|---|
-| Native original | open | 0 | 0/1 | Not closed |
-| Native four-corner | open | 0 | 0/1 | Not closed |
-| Wilson–Majorana | partial | 1/2 | 0.5/1 | Assessed main |
-| Adjoint overlap | partial | 1/2 | 0.5/1 | Assessed main |
+| Native original | open | sum of parts | 0/1 | Not closed |
+| Native four-corner | open | sum of parts | 0/1 | Not closed |
+| Wilson–Majorana | partial | sum of parts | 0.6/1 | Assessed main |
+| Adjoint overlap | partial | sum of parts | 0.6/1 | Assessed main |
 
 **Full credit requires:**
 
@@ -7113,6 +7560,214 @@ Next route action: Bound surplus ordinary gluino rows and extend the common limi
 - [n1/research/november_majorana_transfer_20261201/wilson_equation_distributions_dec07_checks.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0ae1ee7f77a6c5c5fa0fa2c26223755685f58e26/n1/research/november_majorana_transfer_20261201/wilson_equation_distributions_dec07_checks.json), sections Entire file at its stated scope (assessed main; verification record) — Actual exact-check receipt with fixture counts and retained singular-source cases; not a continuum computation.
 - [n1/research/november_majorana_transfer_20261201/wilson_equation_distributions_dec07_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0ae1ee7f77a6c5c5fa0fa2c26223755685f58e26/n1/research/november_majorana_transfer_20261201/wilson_equation_distributions_dec07_review.md), sections Entire file at its stated scope (assessed main; scope review) — Separately attributed internal AI review; the full unchanged criterion remains incomplete and only the default partial grade is supported.
 - [n1/research/november_majorana_transfer_20261201/wilson_equation_distributions_dec07_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0ae1ee7f77a6c5c5fa0fa2c26223755685f58e26/n1/research/november_majorana_transfer_20261201/wilson_equation_distributions_dec07_scope_review.md), sections Entire file at its stated scope (assessed main; scope review) — Separately attributed internal AI review; the full unchanged criterion remains incomplete and only the default partial grade is supported.
+
+**Versioned atomic credit within this unchanged parent:**
+
+Both stages must agree on the common domain and establish the full original acceptance. A direct proof of the entire parent also discharges both. Only leaf grades earn points. The aggregate assessment and its gaps above are historical. See the route decisions below.
+
+The parent acceptance and original aggregate route records above are retained. Each leaf part earns its weight times its grade; the parent is not counted again.
+
+#### D04.1
+
+**An entire common hierarchy on local tensors and rays — 1/5 point (0.2).**
+
+| Route | Part status | Grade | Earned |
+|---|---|---:|---:|
+| Native original | open | 0 | 0/0.2 |
+| Native four-corner | open | 0 | 0/0.2 |
+| Wilson–Majorana | complete | 1 | 0.2/0.2 |
+| Adjoint overlap | complete | 1 | 0.2/0.2 |
+
+**Full part acceptance:**
+
+1. Use the original normalized thermal gauge and single Majorana integral with its actual signs, contacts, spin boundary, both chiralities and undivided coefficients including singular fields. A comparison must return to the original denominator. State a logarithmic coupling, geometries and a mass domain including a sequence with vanishing bare mass in lattice units. No valence replacement. Give estimates uniform on the stated compact test supports as spacing decreases and the physical periods expand. Identify any smaller mass or volume domain explicitly. State what happens at zero separately if needed. For D01.1, D04.1, D06.1 and D07.1 require one common cubic sequence and prescription covering the six increasing clover planes divided by the original coupling, their local row polar factor including a rank-loss convention, and gluinos transported to fixed anchors along physical rays in arbitrary directions. Use ordinary and corrected equation rows with the physical site powers and fixed finite polygonal gauge observations retaining repeated, reversed and subdivided segments. Require a nondegenerate mixed local test on the two types in each plane. D10.1 uses the common linear local restriction and requires additional volume uniformity. C14.1 instead tests the original physical means and their transport, independently of the local tensor family. These intermediate domains do not identify a critical interacting trajectory.
+2. Beyond every fixed degree, prove convergence in the sum of absolute exterior coefficient variations at arbitrary fixed total test radius. Include unordered lists with multiplicity of **all** selected ordinary singular pairs and the joint graph law. Prove a summable degree tail uniform in cutoff, including singular saturation and the exceptional histories of the unbounded linear clover rows. Uniformity may be asymptotic for each radius. A bound on one spectral pair or a separate limit at each finite degree is insufficient.
+3. On the same sequence obtain a common normalized functional on countable lists with summable radii and a controlled extension to smooth joint tests at each fixed degree. Verify graded permutations, linearity, conjugation of readings and adjoint order, restriction of overlapping lists and subdivision compatibility. Credit only the summability and simultaneous consistency beyond D01.1.
+
+**Scope boundary:** D04.2 retains the common full renormalized hierarchy, all adjoint and source identities and its distributional extensions on the actual target theory. A common functional on these labels leaves its other generators open.
+
+**Part dependencies:** None.
+
+**Native original part acceptance:**
+
+- Fundamental-admissible compact SU(2) links, original based-plaquette matched gauge action, and the native blocked adjoint Majorana fermion.
+- Apply every clause to this regulator and its own sources.
+
+**Assessment:** Inherited input from map 1.10.0. No common physical-spacing continuum hierarchy has been established.
+
+Remaining condition: Supply every first-stage clause in the specified normalized law.
+
+Next action: Build the countable hierarchy and demonstrate that all algebraic source identities pass to the same limiting sequence.
+
+**Native four-corner part acceptance:**
+
+- The four-corner gauge action with the same native fermion geometry and its own normalized compact gauge measure; no continuum equivalence is assumed.
+- Apply every clause to this regulator and its own sources.
+
+**Assessment:** Inherited input from map 1.10.0. No common physical-spacing continuum hierarchy has been established.
+
+Remaining condition: Supply every first-stage clause in the specified normalized law.
+
+Next action: Build the countable hierarchy and demonstrate that all algebraic source identities pass to the same limiting sequence.
+
+**Wilson–Majorana part acceptance:**
+
+- Ordinary Wilson gauge action and one Wilson adjoint Majorana field. Existing positivity/source results use positive gauge coupling parameter and hopping parameter strictly between zero and one sixth, with the stated physical source algebra and boundary prescription.
+- Apply every clause to this regulator and its own sources.
+
+**Assessment:** The whole exterior sum converges in absolute spectral-list variation at arbitrary fixed total radius. Doubling the radius bounds tails geometrically. Countable summable lists and fixed-degree smooth joint extensions give one consistent normalized functional.
+
+Hypothesis checks:
+
+- Original signed thermal Wilson integral Z_1 with negative Majorana exponent and the specified charge divisor.
+- Periodic gauge and spatial spin, antiperiodic time, original physical site powers and ordered equation correction, compact supports, both chiralities and undivided coefficients.
+- On signed cubes a=(36·3^j)^(-1), N=36·3^i, j <= i <= C_0 j with C_0 fixed, beta=4 log(1/a) and -h_0+d <= m <= 0 from the target.
+- Preserve repeated singular labels, large local columns and saturation. Check graded permutations, conjugation, adjoint order, overlapping lists and graph subdivision.
+
+Outside this part: No extension to the remaining generators or proof of a common unrestricted renormalized hierarchy.
+
+Next action: Extend the common limit to the unrestricted ordinary surplus, other generators and renormalized distributions.
+
+Closure evidence:
+
+- [n1/research/november_majorana_transfer_20261201/wilson_clover_target_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c7e0ea7f77d1e1a2080900a573ef9137708312ae/n1/research/november_majorana_transfer_20261201/wilson_clover_target_dec23.md), sections Full note (assessed main; status note) — D04.1 only, within the specified physical family.
+- [n1/research/november_majorana_transfer_20261201/wilson_clover_reviews_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c7e0ea7f77d1e1a2080900a573ef9137708312ae/n1/research/november_majorana_transfer_20261201/wilson_clover_reviews_dec23.md), sections Full note (assessed main; scope review) — D04.1 only, within the specified physical family.
+- [n1/research/november_majorana_transfer_20261201/wilson_clover_limits_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c7e0ea7f77d1e1a2080900a573ef9137708312ae/n1/research/november_majorana_transfer_20261201/wilson_clover_limits_dec23.md), sections Full note (assessed main; proof note) — D04.1 only, within the specified physical family.
+- [n1/research/november_majorana_transfer_20261201/wilson_clover_planes_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c7e0ea7f77d1e1a2080900a573ef9137708312ae/n1/research/november_majorana_transfer_20261201/wilson_clover_planes_dec23.md), sections Full note (assessed main; proof note) — D04.1 only, within the specified physical family.
+- [n1/research/november_majorana_transfer_20261201/wilson_clover_mixed_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c7e0ea7f77d1e1a2080900a573ef9137708312ae/n1/research/november_majorana_transfer_20261201/wilson_clover_mixed_dec23.md), sections Full note (assessed main; proof note) — D04.1 only, within the specified physical family.
+- [n1/research/november_majorana_transfer_20261201/wilson_clover_bands_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c7e0ea7f77d1e1a2080900a573ef9137708312ae/n1/research/november_majorana_transfer_20261201/wilson_clover_bands_dec23.md), sections Full note (assessed main; proof note) — D04.1 only, within the specified physical family.
+- [n1/research/november_majorana_transfer_20261201/wilson_clover_entire_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c7e0ea7f77d1e1a2080900a573ef9137708312ae/n1/research/november_majorana_transfer_20261201/wilson_clover_entire_dec23.md), sections Full note (assessed main; proof note) — D04.1 only, within the specified physical family.
+- [n1/milestones/spectral_sources_scope_1_11.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/306350220591d57f2f87ac6827f907ae271fb218/n1/milestones/spectral_sources_scope_1_11.md), sections 2 and 4 (assessed main; scope review) — Separate assessment of wilson_majorana D04.1 against the complete criterion.
+
+**Adjoint overlap part acceptance:**
+
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component. Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- Apply every clause to this regulator and its own sources.
+
+**Assessment:** The whole exterior sum converges in absolute spectral-list variation at arbitrary fixed total radius. Doubling the radius bounds tails geometrically. Countable summable lists and fixed-degree smooth joint extensions give one consistent normalized functional.
+
+Hypothesis checks:
+
+- Original positive-exponent adjoint half overlap with the gauge convolution, Z_m, spacing a=(32·3^j)^(-1), N=32·3^i and logarithmic coupling. Use a beta^(-1/40) <= m <= 1, for instance m=a beta^(-1/40).
+- Periodic gauge and spatial spin, antiperiodic time, original physical site powers and ordered equation correction, compact supports, both chiralities and undivided coefficients.
+- Use each i >= j+c_0 surrounding the compact lift. Keep the positive mass in action, insertions and denominator.
+- Preserve repeated singular labels, large local columns and saturation. Check graded permutations, conjugation, adjoint order, overlapping lists and graph subdivision.
+
+Outside this part: No extension to the remaining generators or proof of a common unrestricted renormalized hierarchy.
+
+Next action: Include unbalanced terms and all remaining renormalized generators with the required extension and adjoint identities.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_clover_target_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/28388eed1e3e7220d1abbae897dbc5e3afb4a705/n1/research/overlap_adjoint_20261205/overlap_clover_target_dec23.md), sections Full note (assessed main; status note) — D04.1 only, within the specified physical family.
+- [n1/research/overlap_adjoint_20261205/overlap_clover_reviews_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/28388eed1e3e7220d1abbae897dbc5e3afb4a705/n1/research/overlap_adjoint_20261205/overlap_clover_reviews_dec23.md), sections Full note (assessed main; scope review) — D04.1 only, within the specified physical family.
+- [n1/research/overlap_adjoint_20261205/overlap_clover_limits_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/28388eed1e3e7220d1abbae897dbc5e3afb4a705/n1/research/overlap_adjoint_20261205/overlap_clover_limits_dec23.md), sections Full note (assessed main; proof note) — D04.1 only, within the specified physical family.
+- [n1/research/overlap_adjoint_20261205/overlap_clover_projection_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/28388eed1e3e7220d1abbae897dbc5e3afb4a705/n1/research/overlap_adjoint_20261205/overlap_clover_projection_dec23.md), sections Full note (assessed main; proof note) — D04.1 only, within the specified physical family.
+- [n1/research/overlap_adjoint_20261205/overlap_clover_bands_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/28388eed1e3e7220d1abbae897dbc5e3afb4a705/n1/research/overlap_adjoint_20261205/overlap_clover_bands_dec23.md), sections Full note (assessed main; proof note) — D04.1 only, within the specified physical family.
+- [n1/research/overlap_adjoint_20261205/overlap_clover_chiral_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/28388eed1e3e7220d1abbae897dbc5e3afb4a705/n1/research/overlap_adjoint_20261205/overlap_clover_chiral_dec23.md), sections Full note (assessed main; proof note) — D04.1 only, within the specified physical family.
+- [n1/milestones/spectral_sources_scope_1_11.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/306350220591d57f2f87ac6827f907ae271fb218/n1/milestones/spectral_sources_scope_1_11.md), sections 3 and 4 (assessed main; scope review) — Separate assessment of adjoint_overlap D04.1 against the complete criterion.
+#### D04.2
+
+**One common renormalized hierarchy and extension of all source identities — 4/5 point (0.8).**
+
+| Route | Part status | Grade | Earned |
+|---|---|---:|---:|
+| Native original | open | 0 | 0/0.8 |
+| Native four-corner | open | 0 | 0/0.8 |
+| Wilson–Majorana | partial | 1/2 | 0.4/0.8 |
+| Adjoint overlap | partial | 1/2 | 0.4/0.8 |
+
+**Full part acceptance:**
+
+1. Choose a single regulator sequence/subsequence on which every coefficient in a countable dense test family and every fixed source degree converges.
+2. Extend by the D03 bounds and prove normalization, multilinearity, graded permutation relations, adjoints, and compatibility of overlapping source lists.
+3. If only subsequential existence is proved, say so explicitly; uniqueness of every possible regulator sequence is not silently assumed.
+4. D04.2 retains the common full renormalized hierarchy, all adjoint and source identities and its distributional extensions on the actual target theory. A common functional on these labels leaves its other generators open.
+
+**Scope boundary:** D04.2 retains the common full renormalized hierarchy, all adjoint and source identities and its distributional extensions on the actual target theory. A common functional on these labels leaves its other generators open.
+
+**Part dependencies:** D04.1
+
+**Native original part acceptance:**
+
+- Fundamental-admissible compact SU(2) links, original based-plaquette matched gauge action, and the native blocked adjoint Majorana fermion.
+- Apply every clause to this regulator and its own sources.
+
+**Assessment:** Inherited input from map 1.10.0. No common physical-spacing continuum hierarchy has been established.
+
+Remaining condition: D04.2 retains the common full renormalized hierarchy, all adjoint and source identities and its distributional extensions on the actual target theory. A common functional on these labels leaves its other generators open.
+
+Next action: Extend the required estimates to the full parent scope on this route.
+
+**Native four-corner part acceptance:**
+
+- The four-corner gauge action with the same native fermion geometry and its own normalized compact gauge measure; no continuum equivalence is assumed.
+- Apply every clause to this regulator and its own sources.
+
+**Assessment:** Inherited input from map 1.10.0. No common physical-spacing continuum hierarchy has been established.
+
+Remaining condition: D04.2 retains the common full renormalized hierarchy, all adjoint and source identities and its distributional extensions on the actual target theory. A common functional on these labels leaves its other generators open.
+
+Next action: Extend the required estimates to the full parent scope on this route.
+
+**Wilson–Majorana part acceptance:**
+
+- Ordinary Wilson gauge action and one Wilson adjoint Majorana field. Existing positivity/source results use positive gauge coupling parameter and hopping parameter strictly between zero and one sixth, with the stated physical source algebra and boundary prescription.
+- Apply every clause to this regulator and its own sources.
+
+**Assessment:** The retained Wilson equation distributions give one subsequence for balanced elementary fields and bounded Wilson-loop cylinders. This distinct generator family alone supports the partial finding.
+
+Hypothesis checks:
+
+- Original negative-exponent Wilson adjoint Majorana Gaussian, fixed oriented unsquared Pfaffian, full spin-color field and temporal antiperiodic seam; theta is zero.
+- The integrated original vacuum is strictly positive for every nonnegative bare mass. Singular-field contributions are handled by the undivided source polynomial, with no Pfaffian division there.
+- The explicit sequence is a_n=1/(36*3^n), L_n=3^n, N_n=36*3^(2n), m_n=0 and beta_N=4 log N; it is not asserted to be the Ward-critical Wilson trajectory.
+- Only the declared contact-subtracted balanced equation/ordinary-gluino words and bounded physical Wilson-cylinder dictionaries have the new uniform physical bounds. Ordinary surplus and every other coefficient remain in the complete original polynomial.
+- Compactness is taken for one full countable dictionary; all fixed-degree contraction formulas use the same selected subsequence and the fixed collision prescription.
+- Use only the cited family on its own regulator, mass and periods. See scope section 2 and the evidence schedule.
+
+Outside this part: No uniqueness of all regulator sequences, full interacting continuum hierarchy, critical-mass identification or Hilbert-space reconstruction is claimed.; This partial result leaves the following work. Extend the common limit to the unrestricted ordinary surplus, other generators and renormalized distributions.
+
+Remaining condition: Extend the common limit to the unrestricted ordinary surplus, other generators and renormalized distributions.
+
+Next action: Extend the common limit to the unrestricted ordinary surplus, other generators and renormalized distributions.
+
+Closure evidence:
+
+- [n1/research/november_majorana_transfer_20261201/wilson_equation_distributions_dec07.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0ae1ee7f77a6c5c5fa0fa2c26223755685f58e26/n1/research/november_majorana_transfer_20261201/wilson_equation_distributions_dec07.md), sections Entire file at its stated scope (assessed main; proof note) — Complete written analytic statement, original source conventions and explicit remaining limitations.
+- [n1/research/november_majorana_transfer_20261201/check_wilson_equation_distributions_dec07.py](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0ae1ee7f77a6c5c5fa0fa2c26223755685f58e26/n1/research/november_majorana_transfer_20261201/check_wilson_equation_distributions_dec07.py), sections Entire file at its stated scope (assessed main; verification script) — Exact finite algebra only; this program does not establish cutoff, volume or continuum uniformity.
+- [n1/research/november_majorana_transfer_20261201/wilson_equation_distributions_dec07_checks.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0ae1ee7f77a6c5c5fa0fa2c26223755685f58e26/n1/research/november_majorana_transfer_20261201/wilson_equation_distributions_dec07_checks.json), sections Entire file at its stated scope (assessed main; verification record) — Actual exact-check receipt with fixture counts and retained singular-source cases; not a continuum computation.
+- [n1/research/november_majorana_transfer_20261201/wilson_equation_distributions_dec07_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0ae1ee7f77a6c5c5fa0fa2c26223755685f58e26/n1/research/november_majorana_transfer_20261201/wilson_equation_distributions_dec07_review.md), sections Entire file at its stated scope (assessed main; scope review) — Separately attributed internal AI review; the full unchanged criterion remains incomplete and only the default partial grade is supported.
+- [n1/research/november_majorana_transfer_20261201/wilson_equation_distributions_dec07_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0ae1ee7f77a6c5c5fa0fa2c26223755685f58e26/n1/research/november_majorana_transfer_20261201/wilson_equation_distributions_dec07_scope_review.md), sections Entire file at its stated scope (assessed main; scope review) — Separately attributed internal AI review; the full unchanged criterion remains incomplete and only the default partial grade is supported.
+- [n1/milestones/spectral_sources_scope_1_11.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/306350220591d57f2f87ac6827f907ae271fb218/n1/milestones/spectral_sources_scope_1_11.md), sections 2 (assessed main; scope review) — Independent decision on wilson_majorana D04.2.
+
+**Adjoint overlap part acceptance:**
+
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component. Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- Apply every clause to this regulator and its own sources.
+
+**Assessment:** The retained massless nested-grid gauge cylinders and balanced equation coefficients alone supply the distinct projectively consistent common subsequence.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+- Use N=32·3ⁿ, β=3 log(N)/π², strictly zero bare mass, the original mixed contractions and the cross-resolution equation self-contact subtraction.
+- Use only the cited family on its own regulator, mass and periods. See scope section 3 and the evidence schedule.
+
+Outside this part: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.; This partial result leaves the following work. Include unbalanced terms and all remaining renormalized generators with the required extension and adjoint identities.
+
+Remaining condition: Include unbalanced terms and all remaining renormalized generators with the required extension and adjoint identities.
+
+Next action: Include unbalanced terms and all remaining renormalized generators with the required extension and adjoint identities.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/balanced_gluino_gauge_equation_limit.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5c2e42f271f37b54ff561ee345f6cf74fc72be6c/n1/research/overlap_adjoint_20261205/balanced_gluino_gauge_equation_limit.md), sections Entire file at the reviewed cutoff and source scope (assessed main; proof note) — A single refinement subsequence gives projectively consistent gauge-cylinder probabilities and balanced equation/ordinary gluino coefficients on every fixed nested terminal grid.
+- [n1/research/overlap_adjoint_20261205/balanced_gluino_gauge_equation_limit_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5c2e42f271f37b54ff561ee345f6cf74fc72be6c/n1/research/overlap_adjoint_20261205/balanced_gluino_gauge_equation_limit_review.md), sections Entire file at the reviewed cutoff and source scope (assessed main; scope review) — Independent review of balanced_gluino_gauge_equation_limit.md
+- [n1/research/overlap_adjoint_20261205/partial_status_scope_review_dec06.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/245d5cc73d3298447a1b54c5d444532614e69335/n1/research/overlap_adjoint_20261205/partial_status_scope_review_dec06.md), sections D04 (assessed main; scope review) — A single refinement subsequence gives projectively consistent gauge-cylinder probabilities and balanced equation/ordinary gluino coefficients on every fixed nested terminal grid. Remaining condition: Bound surplus ordinary gluino rows and extend the common limit in distributional spacetime test seminorms.
+- [n1/milestones/spectral_sources_scope_1_11.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/306350220591d57f2f87ac6827f907ae271fb218/n1/milestones/spectral_sources_scope_1_11.md), sections 3 (assessed main; scope review) — Independent decision on adjoint_overlap D04.2.
 
 ### D05
 
@@ -7233,10 +7888,10 @@ Next route action: Establish a positive cutoff-independent lower margin for the 
 
 | Route | Status | Grade | Earned | Closure evidence availability |
 |---|---|---:|---:|---|
-| Native original | partial | 1/2 | 0.5/1 | Not closed |
-| Native four-corner | partial | 1/2 | 0.5/1 | Not closed |
-| Wilson–Majorana | partial | 1/2 | 0.5/1 | No direct closure references |
-| Adjoint overlap | partial | 1/2 | 0.5/1 | Assessed main |
+| Native original | partial | sum of parts | 0.5/1 | Not closed |
+| Native four-corner | partial | sum of parts | 0.5/1 | Not closed |
+| Wilson–Majorana | partial | sum of parts | 0.6/1 | Assessed main |
+| Adjoint overlap | partial | sum of parts | 0.6/1 | Assessed main |
 
 **Full credit requires:**
 
@@ -7283,16 +7938,217 @@ Next route action: Control rotated physical readings and anisotropy and source m
 - [n1/research/overlap_adjoint_20261205/four_space_balanced_equations_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9e2c304a0486e29dbb836d120b43c9756568f90c/n1/research/overlap_adjoint_20261205/four_space_balanced_equations_review.md), sections Independent analytic review (assessed main; scope review) — Approximate each real translation by fine-lattice translations preserving the finite law. The smeared error is bounded by the cylinder supremum times the L1 difference of translated tests. The same shift preserves each mixed pairing diagonal and its constant charge coefficient.
 - [n1/research/overlap_adjoint_20261205/four_space_balanced_equations_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9e2c304a0486e29dbb836d120b43c9756568f90c/n1/research/overlap_adjoint_20261205/four_space_balanced_equations_scope_review.md), sections D06 (assessed main; scope review) — The joint four-space law of the translated gauge cylinders and balanced equation contacts is invariant under every common continuous spacetime translation. Remaining condition: General rotations of the fixed-axis polygons, Spin(4) covariance of the full fluctuating source hierarchy, and anisotropy counterterms and source mixing remain uncontrolled.
 
+**Versioned atomic credit within this unchanged parent:**
+
+Both stages must agree on the common domain and establish the full original acceptance. A direct proof of the entire parent also discharges both. Only leaf grades earn points. The aggregate assessment and its gaps above are historical. See the route decisions below.
+
+The parent acceptance and original aggregate route records above are retained. Each leaf part earns its weight times its grade; the parent is not counted again.
+
+#### D06.1
+
+**Continuous covariance of the six-plane spinors and paths — 1/5 point (0.2).**
+
+| Route | Part status | Grade | Earned |
+|---|---|---:|---:|
+| Native original | partial | 1/2 | 0.1/0.2 |
+| Native four-corner | partial | 1/2 | 0.1/0.2 |
+| Wilson–Majorana | complete | 1 | 0.2/0.2 |
+| Adjoint overlap | complete | 1 | 0.2/0.2 |
+
+**Full part acceptance:**
+
+1. Use the original normalized thermal gauge and single Majorana integral with its actual signs, contacts, spin boundary, both chiralities and undivided coefficients including singular fields. A comparison must return to the original denominator. State a logarithmic coupling, geometries and a mass domain including a sequence with vanishing bare mass in lattice units. No valence replacement. Give estimates uniform on the stated compact test supports as spacing decreases and the physical periods expand. Identify any smaller mass or volume domain explicitly. State what happens at zero separately if needed. For D01.1, D04.1, D06.1 and D07.1 require one common cubic sequence and prescription covering the six increasing clover planes divided by the original coupling, their local row polar factor including a rank-loss convention, and gluinos transported to fixed anchors along physical rays in arbitrary directions. Use ordinary and corrected equation rows with the physical site powers and fixed finite polygonal gauge observations retaining repeated, reversed and subdivided segments. Require a nondegenerate mixed local test on the two types in each plane. D10.1 uses the common linear local restriction and requires additional volume uniformity. C14.1 instead tests the original physical means and their transport, independently of the local tensor family. These intermediate domains do not identify a critical interacting trajectory.
+2. Determine the full color-contracted response on both local types. Check the off-diagonal type coefficient, complementary planes including any Hodge term and the relative normalization between time and space planes in the fluctuating law. Resolve the rank and possible anisotropic mixing in these entries.
+3. After the four-space limit prove translation and continuous Spin(4) covariance of all fixed words with the actual spinor and two-form actions, including rotations mixing time and space. Rotate the rays, anchors, graph and test arguments together and prove consistency of the joint transformation. Treating all tensor components as scalar labels or a finite lattice symmetry alone is insufficient. No extra credit for convergence or exterior summation here.
+
+**Scope boundary:** D06.2 retains the full physical covariance, native symmetry conditions, possible anisotropy counterterms and all source mixing on the same unrestricted four-space hierarchy.
+
+**Part dependencies:** None.
+
+**Native original part acceptance:**
+
+- Fundamental-admissible compact SU(2) links, original based-plaquette matched gauge action, and the native blocked adjoint Majorana fermion.
+- Apply every clause to this regulator and its own sources.
+
+**Assessment:** Inherited input from map 1.10.0. Lattice covariance and smooth-background errors do not establish rotational covariance of the fluctuating continuum hierarchy.
+
+Remaining condition: Supply every first-stage clause in the specified normalized law.
+
+Next action: Bound the difference of the renormalized source functional and its rotated copy under arbitrary fixed physical rotations.
+
+**Native four-corner part acceptance:**
+
+- The four-corner gauge action with the same native fermion geometry and its own normalized compact gauge measure; no continuum equivalence is assumed.
+- Apply every clause to this regulator and its own sources.
+
+**Assessment:** Inherited input from map 1.10.0. Lattice covariance and smooth-background errors do not establish rotational covariance of the fluctuating continuum hierarchy.
+
+Remaining condition: Supply every first-stage clause in the specified normalized law.
+
+Next action: Bound the difference of the renormalized source functional and its rotated copy under arbitrary fixed physical rotations.
+
+**Wilson–Majorana part acceptance:**
+
+- Ordinary Wilson gauge action and one Wilson adjoint Majorana field. Existing positivity/source results use positive gauge coupling parameter and hopping parameter strictly between zero and one sixth, with the stated physical source algebra and boundary prescription.
+- Apply every clause to this regulator and its own sources.
+
+**Assessment:** The mixed response is a positive-definite two-type matrix times the Euclidean plane metric. The limiting words have continuous translations and Spin(4) covariance with the spinor and two-form actions, also on electric-magnetic rotations.
+
+Hypothesis checks:
+
+- Original signed thermal Wilson integral Z_1 with negative Majorana exponent and the specified charge divisor.
+- Periodic gauge and spatial spin, antiperiodic time, original physical site powers and ordered equation correction, compact supports, both chiralities and undivided coefficients.
+- On signed cubes a=(36·3^j)^(-1), N=36·3^i, j <= i <= C_0 j with C_0 fixed, beta=4 log(1/a) and -h_0+d <= m <= 0 from the target.
+- Keep the off-diagonal type coefficient, zero complementary-plane response, rank-loss convention and the joint motion of anchors, graph, profiles and rays.
+
+Outside this part: No removal of every symmetry-breaking channel, physical source mixing or covariance on all generators.
+
+Next action: Prove continuous covariance for all fields, including symmetry-breaking channels and source mixing.
+
+Closure evidence:
+
+- [n1/research/november_majorana_transfer_20261201/wilson_clover_target_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c7e0ea7f77d1e1a2080900a573ef9137708312ae/n1/research/november_majorana_transfer_20261201/wilson_clover_target_dec23.md), sections Full note (assessed main; status note) — D06.1 only, within the specified physical family.
+- [n1/research/november_majorana_transfer_20261201/wilson_clover_reviews_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c7e0ea7f77d1e1a2080900a573ef9137708312ae/n1/research/november_majorana_transfer_20261201/wilson_clover_reviews_dec23.md), sections Full note (assessed main; scope review) — D06.1 only, within the specified physical family.
+- [n1/research/november_majorana_transfer_20261201/wilson_clover_limits_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c7e0ea7f77d1e1a2080900a573ef9137708312ae/n1/research/november_majorana_transfer_20261201/wilson_clover_limits_dec23.md), sections Full note (assessed main; proof note) — D06.1 only, within the specified physical family.
+- [n1/research/november_majorana_transfer_20261201/wilson_clover_planes_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c7e0ea7f77d1e1a2080900a573ef9137708312ae/n1/research/november_majorana_transfer_20261201/wilson_clover_planes_dec23.md), sections Full note (assessed main; proof note) — D06.1 only, within the specified physical family.
+- [n1/research/november_majorana_transfer_20261201/wilson_clover_mixed_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c7e0ea7f77d1e1a2080900a573ef9137708312ae/n1/research/november_majorana_transfer_20261201/wilson_clover_mixed_dec23.md), sections Full note (assessed main; proof note) — D06.1 only, within the specified physical family.
+- [n1/research/november_majorana_transfer_20261201/wilson_clover_bands_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c7e0ea7f77d1e1a2080900a573ef9137708312ae/n1/research/november_majorana_transfer_20261201/wilson_clover_bands_dec23.md), sections Full note (assessed main; proof note) — D06.1 only, within the specified physical family.
+- [n1/milestones/spectral_sources_scope_1_11.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/306350220591d57f2f87ac6827f907ae271fb218/n1/milestones/spectral_sources_scope_1_11.md), sections 2 and 4 (assessed main; scope review) — Separate assessment of wilson_majorana D06.1 against the complete criterion.
+
+**Adjoint overlap part acceptance:**
+
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component. Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- Apply every clause to this regulator and its own sources.
+
+**Assessment:** The mixed response is a positive-definite two-type matrix times the Euclidean plane metric. The limiting words have continuous translations and Spin(4) covariance with the spinor and two-form actions, also on electric-magnetic rotations.
+
+Hypothesis checks:
+
+- Original positive-exponent adjoint half overlap with the gauge convolution, Z_m, spacing a=(32·3^j)^(-1), N=32·3^i and logarithmic coupling. Use a beta^(-1/40) <= m <= 1, for instance m=a beta^(-1/40).
+- Periodic gauge and spatial spin, antiperiodic time, original physical site powers and ordered equation correction, compact supports, both chiralities and undivided coefficients.
+- Use each i >= j+c_0 surrounding the compact lift. Keep the positive mass in action, insertions and denominator.
+- Keep the off-diagonal type coefficient, zero complementary-plane response, rank-loss convention and the joint motion of anchors, graph, profiles and rays.
+
+Outside this part: No removal of every symmetry-breaking channel, physical source mixing or covariance on all generators.
+
+Next action: Prove covariance of the full common hierarchy, including anisotropy and source mixing.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_clover_target_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/28388eed1e3e7220d1abbae897dbc5e3afb4a705/n1/research/overlap_adjoint_20261205/overlap_clover_target_dec23.md), sections Full note (assessed main; status note) — D06.1 only, within the specified physical family.
+- [n1/research/overlap_adjoint_20261205/overlap_clover_reviews_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/28388eed1e3e7220d1abbae897dbc5e3afb4a705/n1/research/overlap_adjoint_20261205/overlap_clover_reviews_dec23.md), sections Full note (assessed main; scope review) — D06.1 only, within the specified physical family.
+- [n1/research/overlap_adjoint_20261205/overlap_clover_limits_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/28388eed1e3e7220d1abbae897dbc5e3afb4a705/n1/research/overlap_adjoint_20261205/overlap_clover_limits_dec23.md), sections Full note (assessed main; proof note) — D06.1 only, within the specified physical family.
+- [n1/research/overlap_adjoint_20261205/overlap_clover_projection_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/28388eed1e3e7220d1abbae897dbc5e3afb4a705/n1/research/overlap_adjoint_20261205/overlap_clover_projection_dec23.md), sections Full note (assessed main; proof note) — D06.1 only, within the specified physical family.
+- [n1/research/overlap_adjoint_20261205/overlap_clover_bands_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/28388eed1e3e7220d1abbae897dbc5e3afb4a705/n1/research/overlap_adjoint_20261205/overlap_clover_bands_dec23.md), sections Full note (assessed main; proof note) — D06.1 only, within the specified physical family.
+- [n1/research/overlap_adjoint_20261205/overlap_clover_chiral_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/28388eed1e3e7220d1abbae897dbc5e3afb4a705/n1/research/overlap_adjoint_20261205/overlap_clover_chiral_dec23.md), sections Full note (assessed main; proof note) — D06.1 only, within the specified physical family.
+- [n1/milestones/spectral_sources_scope_1_11.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/306350220591d57f2f87ac6827f907ae271fb218/n1/milestones/spectral_sources_scope_1_11.md), sections 3 and 4 (assessed main; scope review) — Separate assessment of adjoint_overlap D06.1 against the complete criterion.
+#### D06.2
+
+**Full physical covariance including symmetry-breaking channels and source mixing — 4/5 point (0.8).**
+
+| Route | Part status | Grade | Earned |
+|---|---|---:|---:|
+| Native original | partial | 1/2 | 0.4/0.8 |
+| Native four-corner | partial | 1/2 | 0.4/0.8 |
+| Wilson–Majorana | partial | 1/2 | 0.4/0.8 |
+| Adjoint overlap | partial | 1/2 | 0.4/0.8 |
+
+**Full part acceptance:**
+
+1. On the full Euclidean four-space hierarchy obtained in D10, prove continuous translations and Spin(4) covariance with the correct gluino spinor law in the limiting source distributions. A fixed finite torus does not have full Euclidean rotation symmetry.
+2. For native_original eliminate the symmetry-breaking channels allowed by its actual permutation subgroup; for native_corners do not confuse a finite proper-hypercubic group with full continuous rotations.
+3. Track any anisotropy counterterms and source mixing in the actual normalized measure.
+4. D06.2 retains the full physical covariance, native symmetry conditions, possible anisotropy counterterms and all source mixing on the same unrestricted four-space hierarchy.
+
+**Scope boundary:** D06.2 retains the full physical covariance, native symmetry conditions, possible anisotropy counterterms and all source mixing on the same unrestricted four-space hierarchy.
+
+**Part dependencies:** D06.1
+
+**Native original part acceptance:**
+
+- Fundamental-admissible compact SU(2) links, original based-plaquette matched gauge action, and the native blocked adjoint Majorana fermion.
+- Apply every clause to this regulator and its own sources.
+
+**Assessment:** Inherited input from map 1.10.0. Lattice covariance and smooth-background errors do not establish rotational covariance of the fluctuating continuum hierarchy.
+
+Remaining condition: D06.2 retains the full physical covariance, native symmetry conditions, possible anisotropy counterterms and all source mixing on the same unrestricted four-space hierarchy.
+
+Next action: Extend the required estimates to the full parent scope on this route.
+
+**Native four-corner part acceptance:**
+
+- The four-corner gauge action with the same native fermion geometry and its own normalized compact gauge measure; no continuum equivalence is assumed.
+- Apply every clause to this regulator and its own sources.
+
+**Assessment:** Inherited input from map 1.10.0. Lattice covariance and smooth-background errors do not establish rotational covariance of the fluctuating continuum hierarchy.
+
+Remaining condition: D06.2 retains the full physical covariance, native symmetry conditions, possible anisotropy counterterms and all source mixing on the same unrestricted four-space hierarchy.
+
+Next action: Extend the required estimates to the full parent scope on this route.
+
+**Wilson–Majorana part acceptance:**
+
+- Ordinary Wilson gauge action and one Wilson adjoint Majorana field. Existing positivity/source results use positive gauge coupling parameter and hopping parameter strictly between zero and one sixth, with the stated physical source algebra and boundary prescription.
+- Apply every clause to this regulator and its own sources.
+
+**Assessment:** Commuting scalar probes coupled to spinors on the whole mass cap have the full plane action at zero offset. Nonzero integer offsets retain only the stated discrete transformations.
+
+Hypothesis checks:
+
+- Use only the cited family on its own regulator, mass and periods. See scope section 2 and the evidence schedule.
+
+Outside this part: This partial result leaves the following work. Prove continuous covariance for all fields, including symmetry-breaking channels and source mixing.
+
+Remaining condition: Prove continuous covariance for all fields, including symmetry-breaking channels and source mixing.
+
+Next action: Prove continuous covariance for all fields, including symmetry-breaking channels and source mixing.
+
+Closure evidence:
+
+- [n1/research/november_majorana_transfer_20261201/wilson_clover_entire_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c7e0ea7f77d1e1a2080900a573ef9137708312ae/n1/research/november_majorana_transfer_20261201/wilson_clover_entire_dec23.md), sections Full note (assessed main; proof note) — D06.2 within its stated mass and volume domain only.
+- [n1/research/november_majorana_transfer_20261201/wilson_clover_reviews_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c7e0ea7f77d1e1a2080900a573ef9137708312ae/n1/research/november_majorana_transfer_20261201/wilson_clover_reviews_dec23.md), sections Full note (assessed main; scope review) — D06.2 within its stated mass and volume domain only.
+- [n1/milestones/spectral_sources_scope_1_11.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/306350220591d57f2f87ac6827f907ae271fb218/n1/milestones/spectral_sources_scope_1_11.md), sections 2 (assessed main; scope review) — Independent decision on wilson_majorana D06.2.
+
+**Adjoint overlap part acceptance:**
+
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component. Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- Apply every clause to this regulator and its own sources.
+
+**Assessment:** Continuous translations on the massless translated gauge cylinders and balanced equations, and the separate four-species frame spin law, cover further generators. The spatial species are internal labels there.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+- Approximate each real translation by fine-lattice translations preserving the finite law. The smeared error is bounded by the cylinder supremum times the L1 difference of translated tests. The same shift preserves each mixed pairing diagonal and its constant charge coefficient.
+- Use only the cited family on its own regulator, mass and periods. See scope section 3 and the evidence schedule.
+
+Outside this part: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.; This partial result leaves the following work. Prove covariance of the full common hierarchy, including anisotropy and source mixing.
+
+Remaining condition: Prove covariance of the full common hierarchy, including anisotropy and source mixing.
+
+Next action: Prove covariance of the full common hierarchy, including anisotropy and source mixing.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/four_space_balanced_equations.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9e2c304a0486e29dbb836d120b43c9756568f90c/n1/research/overlap_adjoint_20261205/four_space_balanced_equations.md), sections Translated physical gauge tests and physical spacetime contacts (assessed main; proof note) — The joint four-space law of the translated gauge cylinders and balanced equation contacts is invariant under every common continuous spacetime translation.
+- [n1/research/overlap_adjoint_20261205/four_space_balanced_equations_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9e2c304a0486e29dbb836d120b43c9756568f90c/n1/research/overlap_adjoint_20261205/four_space_balanced_equations_review.md), sections Independent analytic review (assessed main; scope review) — Approximate each real translation by fine-lattice translations preserving the finite law. The smeared error is bounded by the cylinder supremum times the L1 difference of translated tests. The same shift preserves each mixed pairing diagonal and its constant charge coefficient.
+- [n1/research/overlap_adjoint_20261205/four_space_balanced_equations_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9e2c304a0486e29dbb836d120b43c9756568f90c/n1/research/overlap_adjoint_20261205/four_space_balanced_equations_scope_review.md), sections D06 (assessed main; scope review) — The joint four-space law of the translated gauge cylinders and balanced equation contacts is invariant under every common continuous spacetime translation. Remaining condition: General rotations of the fixed-axis polygons, Spin(4) covariance of the full fluctuating source hierarchy, and anisotropy counterterms and source mixing remain uncontrolled.
+- [n1/research/overlap_adjoint_20261205/overlap_slice_limits_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/cf5a36ce77129813c761bf1cda10c43ee0ad82ac/n1/research/overlap_adjoint_20261205/overlap_slice_limits_dec23.md), sections Full note (assessed main; proof note) — D06.2 within its stated mass and volume domain only.
+- [n1/research/overlap_adjoint_20261205/overlap_slice_reviews_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/cf5a36ce77129813c761bf1cda10c43ee0ad82ac/n1/research/overlap_adjoint_20261205/overlap_slice_reviews_dec23.md), sections Full note (assessed main; scope review) — D06.2 within its stated mass and volume domain only.
+- [n1/milestones/spectral_sources_scope_1_11.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/306350220591d57f2f87ac6827f907ae271fb218/n1/milestones/spectral_sources_scope_1_11.md), sections 3 (assessed main; scope review) — Independent decision on adjoint_overlap D06.2.
+
 ### D07
 
 **Reflection positivity of the complete continuum hierarchy — 1 point.**
 
 | Route | Status | Grade | Earned | Closure evidence availability |
 |---|---|---:|---:|---|
-| Native original | open | 0 | 0/1 | Not closed |
-| Native four-corner | open | 0 | 0/1 | Not closed |
-| Wilson–Majorana | partial | 1/2 | 0.5/1 | No direct closure references |
-| Adjoint overlap | partial | 1/2 | 0.5/1 | Assessed main |
+| Native original | open | sum of parts | 0/1 | Not closed |
+| Native four-corner | open | sum of parts | 0/1 | Not closed |
+| Wilson–Majorana | partial | sum of parts | 0.6/1 | Assessed main |
+| Adjoint overlap | partial | sum of parts | 0.6/1 | Assessed main |
 
 **Full credit requires:**
 
@@ -7335,6 +8191,208 @@ Next route action: Establish reflected lower bounds for arbitrary physical histo
 - [n1/research/overlap_adjoint_20261205/four_space_reflected_spatial_words.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9e2c304a0486e29dbb836d120b43c9756568f90c/n1/research/overlap_adjoint_20261205/four_space_reflected_spatial_words.md), sections Exact transfer of the reflected average and strictly positive-time smooth probes (assessed main; proof note) — On the joint four-space hierarchy, the reflected Gram matrix is positive semidefinite for each finite dictionary of spatial Wilson words with a common positive-time smearing. Each such dictionary admits a smooth compact positive-time profile with this property.
 - [n1/research/overlap_adjoint_20261205/four_space_reflected_spatial_words_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9e2c304a0486e29dbb836d120b43c9756568f90c/n1/research/overlap_adjoint_20261205/four_space_reflected_spatial_words_review.md), sections Independent analytic review (assessed main; scope review) — Use the original massless thermal gauge marginal, bounded spatial words and exact time translation and reflection. In the specified profile the two finite reflected spectral errors vanish as the spacing decreases and the physical time period diverges. Smooth approximation preserves the null space and positivity on its finite-dimensional complement.
 - [n1/research/overlap_adjoint_20261205/four_space_reflected_spatial_words_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9e2c304a0486e29dbb836d120b43c9756568f90c/n1/research/overlap_adjoint_20261205/four_space_reflected_spatial_words_scope_review.md), sections D07 (assessed main; scope review) — On the joint four-space hierarchy, the reflected Gram matrix is positive semidefinite for each finite dictionary of spatial Wilson words with a common positive-time smearing. Each such dictionary admits a smooth compact positive-time profile with this property. Remaining condition: Arbitrary positive-time histories, independent time profiles, odd gluino reflection and the full zero-mode-saturated and contact contributions remain open.
+
+**Versioned atomic credit within this unchanged parent:**
+
+Both stages must agree on the common domain and establish the full original acceptance. A direct proof of the entire parent also discharges both. Only leaf grades earn points. The aggregate assessment and its gaps above are historical. See the route decisions below.
+
+The parent acceptance and original aggregate route records above are retained. Each leaf part earns its weight times its grade; the parent is not counted again.
+
+#### D07.1
+
+**Positive-time representatives and the full reflected test on these words — 1/5 point (0.2).**
+
+| Route | Part status | Grade | Earned |
+|---|---|---:|---:|
+| Native original | open | 0 | 0/0.2 |
+| Native four-corner | open | 0 | 0/0.2 |
+| Wilson–Majorana | complete | 1 | 0.2/0.2 |
+| Adjoint overlap | complete | 1 | 0.2/0.2 |
+
+**Full part acceptance:**
+
+1. Use the original normalized thermal gauge and single Majorana integral with its actual signs, contacts, spin boundary, both chiralities and undivided coefficients including singular fields. A comparison must return to the original denominator. State a logarithmic coupling, geometries and a mass domain including a sequence with vanishing bare mass in lattice units. No valence replacement. Give estimates uniform on the stated compact test supports as spacing decreases and the physical periods expand. Identify any smaller mass or volume domain explicitly. State what happens at zero separately if needed. For D01.1, D04.1, D06.1 and D07.1 require one common cubic sequence and prescription covering the six increasing clover planes divided by the original coupling, their local row polar factor including a rank-loss convention, and gluinos transported to fixed anchors along physical rays in arbitrary directions. Use ordinary and corrected equation rows with the physical site powers and fixed finite polygonal gauge observations retaining repeated, reversed and subdivided segments. Require a nondegenerate mixed local test on the two types in each plane. D10.1 uses the common linear local restriction and requires additional volume uniformity. C14.1 instead tests the original physical means and their transport, independently of the local tensor family. These intermediate domains do not identify a critical interacting trajectory.
+2. Realize the words on strict positive lattice time at fixed physical margin, or construct representatives there with vanishing errors in the actual averaged pairings. Include the action-dependent equation insertion, its subtraction, the difference between separate and joint corrections and any long tails. Keep the original action and denominator.
+3. Prove positivity of the limiting reflected matrices on every finite linear combination, including odd words, electric planes, internal contacts and graph factors. Retain all reflection signs. Characterize the resulting null space and explicitly distinguish the vacuum from any surviving excitations. A positive gauge law or a formal factorization without lattice support and error control is insufficient.
+
+**Scope boundary:** D07.2 retains full continuum reflection positivity with all required physical operators, mass and volume limits and zero-mode-saturated coefficients in the common theory. There is no reconstruction, clustering or gap credit here.
+
+**Part dependencies:** None.
+
+**Native original part acceptance:**
+
+- Fundamental-admissible compact SU(2) links, original based-plaquette matched gauge action, and the native blocked adjoint Majorana fermion.
+- Apply every clause to this regulator and its own sources.
+
+**Assessment:** Inherited input from map 1.10.0. Wilson supplies a finite-spacing input, but no continuum hierarchy is yet available; neither native measure has the needed positivity input.
+
+Remaining condition: Supply every first-stage clause in the specified normalized law.
+
+Next action: Prove convergence of each reflected quadratic form and uniform control of any error before taking the limit.
+
+**Native four-corner part acceptance:**
+
+- The four-corner gauge action with the same native fermion geometry and its own normalized compact gauge measure; no continuum equivalence is assumed.
+- Apply every clause to this regulator and its own sources.
+
+**Assessment:** Inherited input from map 1.10.0. Wilson supplies a finite-spacing input, but no continuum hierarchy is yet available; neither native measure has the needed positivity input.
+
+Remaining condition: Supply every first-stage clause in the specified normalized law.
+
+Next action: Prove convergence of each reflected quadratic form and uniform control of any error before taking the limit.
+
+**Wilson–Majorana part acceptance:**
+
+- Ordinary Wilson gauge action and one Wilson adjoint Majorana field. Existing positivity/source results use positive gauge coupling parameter and hopping parameter strictly between zero and one sixth, with the stated physical source algebra and boundary prescription.
+- Apply every clause to this regulator and its own sources.
+
+**Assessment:** Strict positive-time representatives have the stated limiting reflected matrices for all finite linear combinations. Reversal and spin charge signs cancel, electric signs pair and the matrix factors through the vacuum with all odd words null.
+
+Hypothesis checks:
+
+- Original signed thermal Wilson integral Z_1 with negative Majorana exponent and the specified charge divisor.
+- Periodic gauge and spatial spin, antiperiodic time, original physical site powers and ordered equation correction, compact supports, both chiralities and undivided coefficients.
+- On signed cubes a=(36·3^j)^(-1), N=36·3^i, j <= i <= C_0 j with C_0 fixed, beta=4 log(1/a) and -h_0+d <= m <= 0 from the target.
+- Separate supports from the reflection plane and the opposite seam. Use the actual local stencil and corrections.
+
+Outside this part: The quotient is one-dimensional. No excitation, full massless positivity, physical reconstruction or gap.
+
+Next action: Control all positive-time generators and cross terms, including the saturated sectors and limits of the target.
+
+Closure evidence:
+
+- [n1/research/november_majorana_transfer_20261201/wilson_clover_target_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c7e0ea7f77d1e1a2080900a573ef9137708312ae/n1/research/november_majorana_transfer_20261201/wilson_clover_target_dec23.md), sections Full note (assessed main; status note) — D07.1 only, within the specified physical family.
+- [n1/research/november_majorana_transfer_20261201/wilson_clover_reviews_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c7e0ea7f77d1e1a2080900a573ef9137708312ae/n1/research/november_majorana_transfer_20261201/wilson_clover_reviews_dec23.md), sections Full note (assessed main; scope review) — D07.1 only, within the specified physical family.
+- [n1/research/november_majorana_transfer_20261201/wilson_clover_limits_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c7e0ea7f77d1e1a2080900a573ef9137708312ae/n1/research/november_majorana_transfer_20261201/wilson_clover_limits_dec23.md), sections Full note (assessed main; proof note) — D07.1 only, within the specified physical family.
+- [n1/research/november_majorana_transfer_20261201/wilson_clover_planes_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c7e0ea7f77d1e1a2080900a573ef9137708312ae/n1/research/november_majorana_transfer_20261201/wilson_clover_planes_dec23.md), sections Full note (assessed main; proof note) — D07.1 only, within the specified physical family.
+- [n1/research/november_majorana_transfer_20261201/wilson_clover_mixed_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c7e0ea7f77d1e1a2080900a573ef9137708312ae/n1/research/november_majorana_transfer_20261201/wilson_clover_mixed_dec23.md), sections Full note (assessed main; proof note) — D07.1 only, within the specified physical family.
+- [n1/research/november_majorana_transfer_20261201/wilson_clover_bands_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c7e0ea7f77d1e1a2080900a573ef9137708312ae/n1/research/november_majorana_transfer_20261201/wilson_clover_bands_dec23.md), sections Full note (assessed main; proof note) — D07.1 only, within the specified physical family.
+- [n1/milestones/spectral_sources_scope_1_11.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/306350220591d57f2f87ac6827f907ae271fb218/n1/milestones/spectral_sources_scope_1_11.md), sections 2 and 4 (assessed main; scope review) — Separate assessment of wilson_majorana D07.1 against the complete criterion.
+
+**Adjoint overlap part acceptance:**
+
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component. Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- Apply every clause to this regulator and its own sources.
+
+**Assessment:** Strict positive-time representatives have the stated limiting reflected matrices for all finite linear combinations. Reversal and spin charge signs cancel, electric signs pair and the matrix factors through the vacuum with all odd words null.
+
+Hypothesis checks:
+
+- Original positive-exponent adjoint half overlap with the gauge convolution, Z_m, spacing a=(32·3^j)^(-1), N=32·3^i and logarithmic coupling. Use a beta^(-1/40) <= m <= 1, for instance m=a beta^(-1/40).
+- Periodic gauge and spatial spin, antiperiodic time, original physical site powers and ordered equation correction, compact supports, both chiralities and undivided coefficients.
+- Use each i >= j+c_0 surrounding the compact lift. Keep the positive mass in action, insertions and denominator.
+- Separate supports from the reflection plane and the opposite seam. Truncate the sign only in the insertions and corrections and bound the discarded tails at the positive mass.
+
+Outside this part: The quotient is one-dimensional. No excitation, full massless positivity, physical reconstruction or gap.
+
+Next action: Supply the mixed spatial-frame and six-plane tests and unrestricted massless saturated reflection on one hierarchy.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_clover_target_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/28388eed1e3e7220d1abbae897dbc5e3afb4a705/n1/research/overlap_adjoint_20261205/overlap_clover_target_dec23.md), sections Full note (assessed main; status note) — D07.1 only, within the specified physical family.
+- [n1/research/overlap_adjoint_20261205/overlap_clover_reviews_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/28388eed1e3e7220d1abbae897dbc5e3afb4a705/n1/research/overlap_adjoint_20261205/overlap_clover_reviews_dec23.md), sections Full note (assessed main; scope review) — D07.1 only, within the specified physical family.
+- [n1/research/overlap_adjoint_20261205/overlap_clover_limits_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/28388eed1e3e7220d1abbae897dbc5e3afb4a705/n1/research/overlap_adjoint_20261205/overlap_clover_limits_dec23.md), sections Full note (assessed main; proof note) — D07.1 only, within the specified physical family.
+- [n1/research/overlap_adjoint_20261205/overlap_clover_projection_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/28388eed1e3e7220d1abbae897dbc5e3afb4a705/n1/research/overlap_adjoint_20261205/overlap_clover_projection_dec23.md), sections Full note (assessed main; proof note) — D07.1 only, within the specified physical family.
+- [n1/research/overlap_adjoint_20261205/overlap_clover_bands_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/28388eed1e3e7220d1abbae897dbc5e3afb4a705/n1/research/overlap_adjoint_20261205/overlap_clover_bands_dec23.md), sections Full note (assessed main; proof note) — D07.1 only, within the specified physical family.
+- [n1/research/overlap_adjoint_20261205/overlap_clover_chiral_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/28388eed1e3e7220d1abbae897dbc5e3afb4a705/n1/research/overlap_adjoint_20261205/overlap_clover_chiral_dec23.md), sections Full note (assessed main; proof note) — D07.1 only, within the specified physical family.
+- [n1/milestones/spectral_sources_scope_1_11.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/306350220591d57f2f87ac6827f907ae271fb218/n1/milestones/spectral_sources_scope_1_11.md), sections 3 and 4 (assessed main; scope review) — Separate assessment of adjoint_overlap D07.1 against the complete criterion.
+#### D07.2
+
+**Reflection positivity on all required positive-time words in one hierarchy — 4/5 point (0.8).**
+
+| Route | Part status | Grade | Earned |
+|---|---|---:|---:|
+| Native original | open | 0 | 0/0.8 |
+| Native four-corner | open | 0 | 0/0.8 |
+| Wilson–Majorana | partial | 1/2 | 0.4/0.8 |
+| Adjoint overlap | partial | 1/2 | 0.4/0.8 |
+
+**Full part acceptance:**
+
+1. On the full Euclidean four-space hierarchy obtained in D10, pass the proved exact or asymptotic reflection-positivity estimate through the declared cutoff/mass/physical-volume limits for every finite linear combination of positive-time physical source words. Use one common limiting hierarchy throughout.
+2. Retain odd-spinor reflection signs, contacts, and zero-mode-saturated coefficients; positivity of a scalar gauge density is insufficient.
+3. D07.2 retains full continuum reflection positivity with all required physical operators, mass and volume limits and zero-mode-saturated coefficients in the common theory. There is no reconstruction, clustering or gap credit here.
+
+**Scope boundary:** D07.2 retains full continuum reflection positivity with all required physical operators, mass and volume limits and zero-mode-saturated coefficients in the common theory. There is no reconstruction, clustering or gap credit here.
+
+**Part dependencies:** D07.1
+
+**Native original part acceptance:**
+
+- Fundamental-admissible compact SU(2) links, original based-plaquette matched gauge action, and the native blocked adjoint Majorana fermion.
+- Apply every clause to this regulator and its own sources.
+
+**Assessment:** Inherited input from map 1.10.0. Wilson supplies a finite-spacing input, but no continuum hierarchy is yet available; neither native measure has the needed positivity input.
+
+Remaining condition: D07.2 retains full continuum reflection positivity with all required physical operators, mass and volume limits and zero-mode-saturated coefficients in the common theory. There is no reconstruction, clustering or gap credit here.
+
+Next action: Extend the required estimates to the full parent scope on this route.
+
+**Native four-corner part acceptance:**
+
+- The four-corner gauge action with the same native fermion geometry and its own normalized compact gauge measure; no continuum equivalence is assumed.
+- Apply every clause to this regulator and its own sources.
+
+**Assessment:** Inherited input from map 1.10.0. Wilson supplies a finite-spacing input, but no continuum hierarchy is yet available; neither native measure has the needed positivity input.
+
+Remaining condition: D07.2 retains full continuum reflection positivity with all required physical operators, mass and volume limits and zero-mode-saturated coefficients in the common theory. There is no reconstruction, clustering or gap credit here.
+
+Next action: Extend the required estimates to the full parent scope on this route.
+
+**Wilson–Majorana part acceptance:**
+
+- Ordinary Wilson gauge action and one Wilson adjoint Majorana field. Existing positivity/source results use positive gauge coupling parameter and hopping parameter strictly between zero and one sixth, with the stated physical source algebra and boundary prescription.
+- Apply every clause to this regulator and its own sources.
+
+**Assessment:** Separate spatial patch functions and scalar products have positive reflected forms on the stated domains. Their quotient contains only the vacuum.
+
+Hypothesis checks:
+
+- Use only the cited family on its own regulator, mass and periods. See scope section 2 and the evidence schedule.
+
+Outside this part: This partial result leaves the following work. Control all positive-time generators and cross terms, including the saturated sectors and limits of the target.
+
+Remaining condition: Control all positive-time generators and cross terms, including the saturated sectors and limits of the target.
+
+Next action: Control all positive-time generators and cross terms, including the saturated sectors and limits of the target.
+
+Closure evidence:
+
+- [n1/research/november_majorana_transfer_20261201/wilson_slice_reflection_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/93846977922d4b87984a59e1c0c16c817ba5bbb0/n1/research/november_majorana_transfer_20261201/wilson_slice_reflection_dec23.md), sections Full note (assessed main; proof note) — D07.2 within its stated mass and volume domain only.
+- [n1/research/november_majorana_transfer_20261201/wilson_slice_reviews_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/93846977922d4b87984a59e1c0c16c817ba5bbb0/n1/research/november_majorana_transfer_20261201/wilson_slice_reviews_dec23.md), sections Full note (assessed main; scope review) — D07.2 within its stated mass and volume domain only.
+- [n1/research/november_majorana_transfer_20261201/wilson_clover_entire_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c7e0ea7f77d1e1a2080900a573ef9137708312ae/n1/research/november_majorana_transfer_20261201/wilson_clover_entire_dec23.md), sections Full note (assessed main; proof note) — D07.2 within its stated mass and volume domain only.
+- [n1/research/november_majorana_transfer_20261201/wilson_clover_reviews_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c7e0ea7f77d1e1a2080900a573ef9137708312ae/n1/research/november_majorana_transfer_20261201/wilson_clover_reviews_dec23.md), sections Full note (assessed main; scope review) — D07.2 within its stated mass and volume domain only.
+- [n1/milestones/spectral_sources_scope_1_11.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/306350220591d57f2f87ac6827f907ae271fb218/n1/milestones/spectral_sources_scope_1_11.md), sections 2 (assessed main; scope review) — Independent decision on wilson_majorana D07.2.
+
+**Adjoint overlap part acceptance:**
+
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component. Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- Apply every clause to this regulator and its own sources.
+
+**Assessment:** The distinct spatial Gram–Schmidt frame and first face have strictly positive-time odd and even representatives on the positive mass window and a rank-one reflected form. The retained massless spatial dictionary has a common smearing.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+- Use the original massless thermal gauge marginal, bounded spatial words and exact time translation and reflection. In the specified profile the two finite reflected spectral errors vanish as the spacing decreases and the physical time period diverges. Smooth approximation preserves the null space and positivity on its finite-dimensional complement.
+- Use only the cited family on its own regulator, mass and periods. See scope section 3 and the evidence schedule.
+
+Outside this part: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.; This partial result leaves the following work. Supply the mixed spatial-frame and six-plane tests and unrestricted massless saturated reflection on one hierarchy.
+
+Remaining condition: Supply the mixed spatial-frame and six-plane tests and unrestricted massless saturated reflection on one hierarchy.
+
+Next action: Supply the mixed spatial-frame and six-plane tests and unrestricted massless saturated reflection on one hierarchy.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/four_space_reflected_spatial_words.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9e2c304a0486e29dbb836d120b43c9756568f90c/n1/research/overlap_adjoint_20261205/four_space_reflected_spatial_words.md), sections Exact transfer of the reflected average and strictly positive-time smooth probes (assessed main; proof note) — On the joint four-space hierarchy, the reflected Gram matrix is positive semidefinite for each finite dictionary of spatial Wilson words with a common positive-time smearing. Each such dictionary admits a smooth compact positive-time profile with this property.
+- [n1/research/overlap_adjoint_20261205/four_space_reflected_spatial_words_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9e2c304a0486e29dbb836d120b43c9756568f90c/n1/research/overlap_adjoint_20261205/four_space_reflected_spatial_words_review.md), sections Independent analytic review (assessed main; scope review) — Use the original massless thermal gauge marginal, bounded spatial words and exact time translation and reflection. In the specified profile the two finite reflected spectral errors vanish as the spacing decreases and the physical time period diverges. Smooth approximation preserves the null space and positivity on its finite-dimensional complement.
+- [n1/research/overlap_adjoint_20261205/four_space_reflected_spatial_words_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9e2c304a0486e29dbb836d120b43c9756568f90c/n1/research/overlap_adjoint_20261205/four_space_reflected_spatial_words_scope_review.md), sections D07 (assessed main; scope review) — On the joint four-space hierarchy, the reflected Gram matrix is positive semidefinite for each finite dictionary of spatial Wilson words with a common positive-time smearing. Each such dictionary admits a smooth compact positive-time profile with this property. Remaining condition: Arbitrary positive-time histories, independent time profiles, odd gluino reflection and the full zero-mode-saturated and contact contributions remain open.
+- [n1/research/overlap_adjoint_20261205/overlap_slice_limits_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/cf5a36ce77129813c761bf1cda10c43ee0ad82ac/n1/research/overlap_adjoint_20261205/overlap_slice_limits_dec23.md), sections Full note (assessed main; proof note) — D07.2 within its stated mass and volume domain only.
+- [n1/research/overlap_adjoint_20261205/overlap_slice_reviews_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/cf5a36ce77129813c761bf1cda10c43ee0ad82ac/n1/research/overlap_adjoint_20261205/overlap_slice_reviews_dec23.md), sections Full note (assessed main; scope review) — D07.2 within its stated mass and volume domain only.
+- [n1/milestones/spectral_sources_scope_1_11.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/306350220591d57f2f87ac6827f907ae271fb218/n1/milestones/spectral_sources_scope_1_11.md), sections 3 (assessed main; scope review) — Independent decision on adjoint_overlap D07.2.
 
 ### D08
 
@@ -7497,10 +8555,10 @@ Next route action: Establish the positive bulk Hamiltonian and transfer the grap
 
 | Route | Status | Grade | Earned | Closure evidence availability |
 |---|---|---:|---:|---|
-| Native original | open | 0 | 0/2 | Not closed |
-| Native four-corner | open | 0 | 0/2 | Not closed |
-| Wilson–Majorana | partial | 1/2 | 1/2 | No direct closure references |
-| Adjoint overlap | partial | 1/2 | 1/2 | Assessed main |
+| Native original | open | sum of parts | 0/2 | Not closed |
+| Native four-corner | open | sum of parts | 0/2 | Not closed |
+| Wilson–Majorana | partial | sum of parts | 1.2/2 | Assessed main |
+| Adjoint overlap | partial | sum of parts | 1.2/2 | Assessed main |
 
 **Full credit requires:**
 
@@ -7544,6 +8602,209 @@ Next route action: Control the remaining ordinary-source sectors on this traject
 - [n1/research/overlap_adjoint_20261205/four_space_balanced_equations.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9e2c304a0486e29dbb836d120b43c9756568f90c/n1/research/overlap_adjoint_20261205/four_space_balanced_equations.md), sections Translated physical gauge tests and physical spacetime contacts (assessed main; proof note) — One joint vanishing-spacing and expanding-volume subsequence yields all translated axis-aligned gauge-cylinder moments and balanced equation contacts on compact four-space tests.
 - [n1/research/overlap_adjoint_20261205/four_space_balanced_equations_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9e2c304a0486e29dbb836d120b43c9756568f90c/n1/research/overlap_adjoint_20261205/four_space_balanced_equations_review.md), sections Independent analytic review (assessed main; scope review) — Use the original massless, zero-center thermal SU(2) law with periodic gauge links and an antiperiodic gluino, spacing 1/(32*3^n), physical side 3^n and beta=3 log(1/a)/pi^2. Fixed supports eventually avoid the seam. Undivided contractions include every fine kernel stratum for the stated insertions. Prescribed coincident gauge products have their own cylinder readings.
 - [n1/research/overlap_adjoint_20261205/four_space_balanced_equations_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9e2c304a0486e29dbb836d120b43c9756568f90c/n1/research/overlap_adjoint_20261205/four_space_balanced_equations_scope_review.md), sections D10 (assessed main; scope review) — One joint vanishing-spacing and expanding-volume subsequence yields all translated axis-aligned gauge-cylinder moments and balanced equation contacts on compact four-space tests. Remaining condition: The full generating hierarchy, including four charged ordinary rows and higher surplus insertions, and a fixed interacting physical-scale condition remain open. Uniqueness and nondegeneracy of the gauge law have not been proved.
+
+**Versioned atomic credit within this unchanged parent:**
+
+Both stages must agree on the common domain and establish the full original acceptance. A direct proof of the entire parent also discharges both. Only leaf grades earn points. The aggregate assessment and its gaps above are historical. See the route decisions below.
+
+The parent acceptance and original aggregate route records above are retained. Each leaf part earns its weight times its grade; the parent is not counted again.
+
+#### D10.1
+
+**Three limit orders for the linear local spinors — 2/5 point (0.4).**
+
+| Route | Part status | Grade | Earned |
+|---|---|---:|---:|
+| Native original | open | 0 | 0/0.4 |
+| Native four-corner | open | 0 | 0/0.4 |
+| Wilson–Majorana | complete | 1 | 0.4/0.4 |
+| Adjoint overlap | complete | 1 | 0.4/0.4 |
+
+**Full part acceptance:**
+
+1. Use the original normalized thermal gauge and single Majorana integral with its actual signs, contacts, spin boundary, both chiralities and undivided coefficients including singular fields. A comparison must return to the original denominator. State a logarithmic coupling, geometries and a mass domain including a sequence with vanishing bare mass in lattice units. No valence replacement. Give estimates uniform on the stated compact test supports as spacing decreases and the physical periods expand. Identify any smaller mass or volume domain explicitly. State what happens at zero separately if needed. For D01.1, D04.1, D06.1 and D07.1 require one common cubic sequence and prescription covering the six increasing clover planes divided by the original coupling, their local row polar factor including a rank-loss convention, and gluinos transported to fixed anchors along physical rays in arbitrary directions. Use ordinary and corrected equation rows with the physical site powers and fixed finite polygonal gauge observations retaining repeated, reversed and subdivided segments. Require a nondegenerate mixed local test on the two types in each plane. D10.1 uses the common linear local restriction and requires additional volume uniformity. C14.1 instead tests the original physical means and their transport, independently of the local tensor family. These intermediate domains do not identify a critical interacting trajectory.
+2. On the strictly local linear clover restriction at zero displacement, include every electric and magnetic plane, both kinds of spinors and all fixed degrees on compact joint tests. At the same bare parameters for each spacing give bounds uniform in **arbitrarily large** enclosing cubes, independently of any restriction on the logarithm of volume relative to the logarithm of inverse spacing. Supply uniform distributional seminorms. A joint estimate with an upper bound on the enclosing volume is insufficient.
+3. Prove agreement of the joint limit, the spacing limit on each sufficiently large fixed physical side then volume, and the volume limit at fixed spacing then the spacing limit. For the last order admit subsequences only if they exist on a common dense family and every such choice gives the same eventual result. Use the unmarked coefficients, including the original contacts and seam. No fixed-spacing uniqueness or discontinuous spectral filters are required.
+
+**Scope boundary:** D10.2 retains all fields and sectors of the target theory, fixed renormalization scale, prescribed physical boundaries, all topological and source sectors, volume estimates and justified order of limits at the full original scope.
+
+**Part dependencies:** None.
+
+**Native original part acceptance:**
+
+- Fundamental-admissible compact SU(2) links, original based-plaquette matched gauge action, and the native blocked adjoint Majorana fermion.
+- Apply every clause to this regulator and its own sources.
+
+**Assessment:** Inherited input from map 1.10.0. No full Euclidean four-space hierarchy has been constructed on any route. Native exact blocking and source criteria still need physical cutoff/infrared and volume control; the Wilson compactness result keeps physical lattice spacings positive.
+
+Remaining condition: Supply every first-stage clause in the specified normalized law.
+
+Next action: Establish volume-uniform renormalized bounds for compactly supported physical source families, choose the cutoff/mass/volume order or joint sequence, and construct their full Euclidean four-space hierarchy before applying a spacetime reconstruction theorem.
+
+**Native four-corner part acceptance:**
+
+- The four-corner gauge action with the same native fermion geometry and its own normalized compact gauge measure; no continuum equivalence is assumed.
+- Apply every clause to this regulator and its own sources.
+
+**Assessment:** Inherited input from map 1.10.0. No full Euclidean four-space hierarchy has been constructed on any route. Native exact blocking and source criteria still need physical cutoff/infrared and volume control; the Wilson compactness result keeps physical lattice spacings positive.
+
+Remaining condition: Supply every first-stage clause in the specified normalized law.
+
+Next action: Establish volume-uniform renormalized bounds for compactly supported physical source families, choose the cutoff/mass/volume order or joint sequence, and construct their full Euclidean four-space hierarchy before applying a spacetime reconstruction theorem.
+
+**Wilson–Majorana part acceptance:**
+
+- Ordinary Wilson gauge action and one Wilson adjoint Majorana field. Existing positivity/source results use positive gauge coupling parameter and hopping parameter strictly between zero and one sixth, with the stated physical source algebra and boundary prescription.
+- Apply every clause to this regulator and its own sources.
+
+**Assessment:** Unmarked linear local spinors in every plane have uniform distribution bounds on arbitrarily large surrounding cubes. Joint, spacing-first and volume-first limits agree for all allowed common volume subsequences.
+
+Hypothesis checks:
+
+- Original signed thermal Wilson integral Z_1 with negative Majorana exponent and the specified charge divisor.
+- Periodic gauge and spatial spin, antiperiodic time, original physical site powers and ordered equation correction, compact supports, both chiralities and undivided coefficients.
+- Use a=(36·3^j)^(-1), N=36·3^i for all i >= j, beta=4 log(1/a) and |m| <= 1/2592.
+- Take zero displacement, every fixed degree, the original contacts and one set of bare parameters at each spacing. Use a common dense test list for the subsequence.
+
+Outside this part: No fixed-spacing uniqueness, arbitrary sharp filters in the volume-first assertion or full hierarchy at fixed physical scale.
+
+Next action: Supply the common physical scale, generators, sectors, boundaries and uniform volume limits for the full theory.
+
+Closure evidence:
+
+- [n1/research/november_majorana_transfer_20261201/wilson_clover_reviews_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c7e0ea7f77d1e1a2080900a573ef9137708312ae/n1/research/november_majorana_transfer_20261201/wilson_clover_reviews_dec23.md), sections Full note (assessed main; scope review) — D10.1 only, within the specified physical family.
+- [n1/research/november_majorana_transfer_20261201/wilson_clover_crowded_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c7e0ea7f77d1e1a2080900a573ef9137708312ae/n1/research/november_majorana_transfer_20261201/wilson_clover_crowded_dec23.md), sections Full note (assessed main; proof note) — D10.1 only, within the specified physical family.
+- [n1/research/november_majorana_transfer_20261201/wilson_clover_volume_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c7e0ea7f77d1e1a2080900a573ef9137708312ae/n1/research/november_majorana_transfer_20261201/wilson_clover_volume_dec23.md), sections Full note (assessed main; proof note) — D10.1 only, within the specified physical family.
+- [n1/research/november_majorana_transfer_20261201/wilson_clover_entire_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c7e0ea7f77d1e1a2080900a573ef9137708312ae/n1/research/november_majorana_transfer_20261201/wilson_clover_entire_dec23.md), sections Full note (assessed main; proof note) — D10.1 only, within the specified physical family.
+- [n1/milestones/spectral_sources_scope_1_11.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/306350220591d57f2f87ac6827f907ae271fb218/n1/milestones/spectral_sources_scope_1_11.md), sections 2 and 4 (assessed main; scope review) — Separate assessment of wilson_majorana D10.1 against the complete criterion.
+
+**Adjoint overlap part acceptance:**
+
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component. Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- Apply every clause to this regulator and its own sources.
+
+**Assessment:** Unmarked linear local spinors in every plane have uniform distribution bounds on arbitrarily large surrounding cubes. Joint, spacing-first and volume-first limits agree for all allowed common volume subsequences.
+
+Hypothesis checks:
+
+- Original positive-exponent adjoint half overlap with the gauge convolution, Z_m, spacing a=(32·3^j)^(-1), N=32·3^i and logarithmic coupling. Use a beta^(-1/40) <= m <= 1, for instance m=a beta^(-1/40).
+- Periodic gauge and spatial spin, antiperiodic time, original physical site powers and ordered equation correction, compact supports, both chiralities and undivided coefficients.
+- Use each i >= j+c_0 surrounding the compact lift. Keep the positive mass in action, insertions and denominator.
+- Take zero displacement, every fixed degree, the original contacts and one set of bare parameters at each spacing. Use a common dense test list for the subsequence.
+
+Outside this part: No fixed-spacing uniqueness, arbitrary sharp filters in the volume-first assertion or full hierarchy at fixed physical scale.
+
+Next action: Prove joint cross terms, scale matching, prescribed physical boundaries and the full four-space hierarchy with uniform estimates.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_clover_reviews_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/28388eed1e3e7220d1abbae897dbc5e3afb4a705/n1/research/overlap_adjoint_20261205/overlap_clover_reviews_dec23.md), sections Full note (assessed main; scope review) — D10.1 only, within the specified physical family.
+- [n1/research/overlap_adjoint_20261205/overlap_clover_target_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/28388eed1e3e7220d1abbae897dbc5e3afb4a705/n1/research/overlap_adjoint_20261205/overlap_clover_target_dec23.md), sections Full note (assessed main; status note) — D10.1 only, within the specified physical family.
+- [n1/research/overlap_adjoint_20261205/overlap_clover_bands_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/28388eed1e3e7220d1abbae897dbc5e3afb4a705/n1/research/overlap_adjoint_20261205/overlap_clover_bands_dec23.md), sections Full note (assessed main; proof note) — D10.1 only, within the specified physical family.
+- [n1/research/overlap_adjoint_20261205/overlap_clover_projection_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/28388eed1e3e7220d1abbae897dbc5e3afb4a705/n1/research/overlap_adjoint_20261205/overlap_clover_projection_dec23.md), sections Full note (assessed main; proof note) — D10.1 only, within the specified physical family.
+- [n1/research/overlap_adjoint_20261205/overlap_clover_limits_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/28388eed1e3e7220d1abbae897dbc5e3afb4a705/n1/research/overlap_adjoint_20261205/overlap_clover_limits_dec23.md), sections Full note (assessed main; proof note) — D10.1 only, within the specified physical family.
+- [n1/milestones/spectral_sources_scope_1_11.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/306350220591d57f2f87ac6827f907ae271fb218/n1/milestones/spectral_sources_scope_1_11.md), sections 3 and 4 (assessed main; scope review) — Separate assessment of adjoint_overlap D10.1 against the complete criterion.
+#### D10.2
+
+**Four-space sources at fixed physical scale in every required sector — 8/5 point (1.6).**
+
+| Route | Part status | Grade | Earned |
+|---|---|---:|---:|
+| Native original | open | 0 | 0/1.6 |
+| Native four-corner | open | 0 | 0/1.6 |
+| Wilson–Majorana | partial | 1/2 | 0.8/1.6 |
+| Adjoint overlap | partial | 1/2 | 0.8/1.6 |
+
+**Full part acceptance:**
+
+1. At fixed renormalization scale, obtain the full Euclidean four-space source hierarchy by taking the physical-volume limit of the finite-volume continuum hierarchy, or by an explicitly controlled volume-first/joint limit with a declared common sequence for all compactly supported physical tests and fixed source degrees.
+2. Control the prescribed boundary conditions and all relevant topological/source sectors. State the lattice, mass and volume limit order exactly, and prove every interchange actually used. A finite physical torus is not Minkowski space, and this gate does not invoke a Minkowski reconstruction.
+3. Prove volume-uniform distributional estimates sufficient to extend the common limit from the dense test family. A spatial limit at fixed lattice spacing alone cannot complete this gate.
+4. D10.2 retains all fields and sectors of the target theory, fixed renormalization scale, prescribed physical boundaries, all topological and source sectors, volume estimates and justified order of limits at the full original scope.
+
+**Scope boundary:** D10.2 retains all fields and sectors of the target theory, fixed renormalization scale, prescribed physical boundaries, all topological and source sectors, volume estimates and justified order of limits at the full original scope.
+
+**Part dependencies:** D10.1
+
+**Native original part acceptance:**
+
+- Fundamental-admissible compact SU(2) links, original based-plaquette matched gauge action, and the native blocked adjoint Majorana fermion.
+- Apply every clause to this regulator and its own sources.
+
+**Assessment:** Inherited input from map 1.10.0. No full Euclidean four-space hierarchy has been constructed on any route. Native exact blocking and source criteria still need physical cutoff/infrared and volume control; the Wilson compactness result keeps physical lattice spacings positive.
+
+Remaining condition: D10.2 retains all fields and sectors of the target theory, fixed renormalization scale, prescribed physical boundaries, all topological and source sectors, volume estimates and justified order of limits at the full original scope.
+
+Next action: Extend the required estimates to the full parent scope on this route.
+
+**Native four-corner part acceptance:**
+
+- The four-corner gauge action with the same native fermion geometry and its own normalized compact gauge measure; no continuum equivalence is assumed.
+- Apply every clause to this regulator and its own sources.
+
+**Assessment:** Inherited input from map 1.10.0. No full Euclidean four-space hierarchy has been constructed on any route. Native exact blocking and source criteria still need physical cutoff/infrared and volume control; the Wilson compactness result keeps physical lattice spacings positive.
+
+Remaining condition: D10.2 retains all fields and sectors of the target theory, fixed renormalization scale, prescribed physical boundaries, all topological and source sectors, volume estimates and justified order of limits at the full original scope.
+
+Next action: Extend the required estimates to the full parent scope on this route.
+
+**Wilson–Majorana part acceptance:**
+
+- Ordinary Wilson gauge action and one Wilson adjoint Majorana field. Existing positivity/source results use positive gauge coupling parameter and hopping parameter strictly between zero and one sixth, with the stated physical source algebra and boundary prescription.
+- Apply every clause to this regulator and its own sources.
+
+**Assessment:** Bounded nonlinear spatial patch fields have all three volume orders. The distinct polar and ray family has the stated restricted joint negative-mass volume range.
+
+Hypothesis checks:
+
+- Use only the cited family on its own regulator, mass and periods. See scope section 2 and the evidence schedule.
+
+Outside this part: This partial result leaves the following work. Supply the common physical scale, generators, sectors, boundaries and uniform volume limits for the full theory.
+
+Remaining condition: Supply the common physical scale, generators, sectors, boundaries and uniform volume limits for the full theory.
+
+Next action: Supply the common physical scale, generators, sectors, boundaries and uniform volume limits for the full theory.
+
+Closure evidence:
+
+- [n1/research/november_majorana_transfer_20261201/wilson_slice_reflection_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/93846977922d4b87984a59e1c0c16c817ba5bbb0/n1/research/november_majorana_transfer_20261201/wilson_slice_reflection_dec23.md), sections Full note (assessed main; proof note) — D10.2 within its stated mass and volume domain only.
+- [n1/research/november_majorana_transfer_20261201/wilson_slice_reviews_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/93846977922d4b87984a59e1c0c16c817ba5bbb0/n1/research/november_majorana_transfer_20261201/wilson_slice_reviews_dec23.md), sections Full note (assessed main; scope review) — D10.2 within its stated mass and volume domain only.
+- [n1/research/november_majorana_transfer_20261201/wilson_clover_limits_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c7e0ea7f77d1e1a2080900a573ef9137708312ae/n1/research/november_majorana_transfer_20261201/wilson_clover_limits_dec23.md), sections Full note (assessed main; proof note) — D10.2 within its stated mass and volume domain only.
+- [n1/research/november_majorana_transfer_20261201/wilson_clover_reviews_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c7e0ea7f77d1e1a2080900a573ef9137708312ae/n1/research/november_majorana_transfer_20261201/wilson_clover_reviews_dec23.md), sections Full note (assessed main; scope review) — D10.2 within its stated mass and volume domain only.
+- [n1/milestones/spectral_sources_scope_1_11.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/306350220591d57f2f87ac6827f907ae271fb218/n1/milestones/spectral_sources_scope_1_11.md), sections 2 (assessed main; scope review) — Independent decision on wilson_majorana D10.2.
+
+**Adjoint overlap part acceptance:**
+
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component. Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- Apply every clause to this regulator and its own sources.
+
+**Assessment:** The spatial frame and the separately controlled four-run, six-run and restricted ternary families have volume limits with compatible parameters m = a beta^(-1/40). There is no joint theorem with the new clovers. Retain also the massless translated cylinder subsequence.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+- Use the original massless, zero-center thermal SU(2) law with periodic gauge links and an antiperiodic gluino, spacing 1/(32*3^n), physical side 3^n and beta=3 log(1/a)/pi^2. Fixed supports eventually avoid the seam. Undivided contractions include every fine kernel stratum for the stated insertions. Prescribed coincident gauge products have their own cylinder readings.
+- Use only the cited family on its own regulator, mass and periods. See scope section 3 and the evidence schedule.
+
+Outside this part: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.; This partial result leaves the following work. Prove joint cross terms, scale matching, prescribed physical boundaries and the full four-space hierarchy with uniform estimates.
+
+Remaining condition: Prove joint cross terms, scale matching, prescribed physical boundaries and the full four-space hierarchy with uniform estimates.
+
+Next action: Prove joint cross terms, scale matching, prescribed physical boundaries and the full four-space hierarchy with uniform estimates.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/four_space_balanced_equations.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9e2c304a0486e29dbb836d120b43c9756568f90c/n1/research/overlap_adjoint_20261205/four_space_balanced_equations.md), sections Translated physical gauge tests and physical spacetime contacts (assessed main; proof note) — One joint vanishing-spacing and expanding-volume subsequence yields all translated axis-aligned gauge-cylinder moments and balanced equation contacts on compact four-space tests.
+- [n1/research/overlap_adjoint_20261205/four_space_balanced_equations_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9e2c304a0486e29dbb836d120b43c9756568f90c/n1/research/overlap_adjoint_20261205/four_space_balanced_equations_review.md), sections Independent analytic review (assessed main; scope review) — Use the original massless, zero-center thermal SU(2) law with periodic gauge links and an antiperiodic gluino, spacing 1/(32*3^n), physical side 3^n and beta=3 log(1/a)/pi^2. Fixed supports eventually avoid the seam. Undivided contractions include every fine kernel stratum for the stated insertions. Prescribed coincident gauge products have their own cylinder readings.
+- [n1/research/overlap_adjoint_20261205/four_space_balanced_equations_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9e2c304a0486e29dbb836d120b43c9756568f90c/n1/research/overlap_adjoint_20261205/four_space_balanced_equations_scope_review.md), sections D10 (assessed main; scope review) — One joint vanishing-spacing and expanding-volume subsequence yields all translated axis-aligned gauge-cylinder moments and balanced equation contacts on compact four-space tests. Remaining condition: The full generating hierarchy, including four charged ordinary rows and higher surplus insertions, and a fixed interacting physical-scale condition remain open. Uniqueness and nondegeneracy of the gauge law have not been proved.
+- [n1/research/overlap_adjoint_20261205/overlap_slice_limits_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/cf5a36ce77129813c761bf1cda10c43ee0ad82ac/n1/research/overlap_adjoint_20261205/overlap_slice_limits_dec23.md), sections Full note (assessed main; proof note) — D10.2 within its stated mass and volume domain only.
+- [n1/research/overlap_adjoint_20261205/overlap_slice_reviews_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/cf5a36ce77129813c761bf1cda10c43ee0ad82ac/n1/research/overlap_adjoint_20261205/overlap_slice_reviews_dec23.md), sections Full note (assessed main; scope review) — D10.2 within its stated mass and volume domain only.
+- [n1/research/overlap_adjoint_20261205/overlap_thermal_boxes_state_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/50ce022bd174de637888b89e33601ed3b4c982b5/n1/research/overlap_adjoint_20261205/overlap_thermal_boxes_state_dec23.md), sections Full note (assessed main; proof note) — D10.2 within its stated mass and volume domain only.
+- [n1/research/overlap_adjoint_20261205/overlap_thermal_boxes_rows_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/50ce022bd174de637888b89e33601ed3b4c982b5/n1/research/overlap_adjoint_20261205/overlap_thermal_boxes_rows_dec23.md), sections Full note (assessed main; proof note) — D10.2 within its stated mass and volume domain only.
+- [n1/research/overlap_adjoint_20261205/overlap_thermal_rows_reviews_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/50ce022bd174de637888b89e33601ed3b4c982b5/n1/research/overlap_adjoint_20261205/overlap_thermal_rows_reviews_dec23.md), sections Full note (assessed main; scope review) — D10.2 within its stated mass and volume domain only.
+- [n1/milestones/spectral_sources_scope_1_11.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/306350220591d57f2f87ac6827f907ae271fb218/n1/milestones/spectral_sources_scope_1_11.md), sections 3 (assessed main; scope review) — Independent decision on adjoint_overlap D10.2.
 
 ### D11
 
@@ -9359,11 +10620,27 @@ Next action: Extend the required estimates to the full parent scope on this rout
 - Ordinary Wilson gauge action and one Wilson adjoint Majorana field. Existing positivity/source results use positive gauge coupling parameter and hopping parameter strictly between zero and one sixth, with the stated physical source algebra and boundary prescription.
 - Apply every clause to this regulator and its own sources.
 
-**Assessment:** Inherited input from map 1.7.0. Classical equations of motion cannot be substituted inside a renormalized quantum product without this contact theorem.
+**Assessment:** Selected ordered gluino-equation insertions on a breaking next to the physical current include link-path dependence and the remaining pair. The six-plane test retains a contact pole beyond the gauge Hessian.
 
-Remaining condition: E10.2 retains both renormalized field equations in one continuum source functional, all arbitrary composite contacts and their justified use in the current-channel substitution. An identification obtained by differentiating the entire tagged density does not establish every separate contact.
+Hypothesis checks:
 
-Next action: Match the two equations and all composite contacts in a common renormalized source functional.
+- Use only the cited family on its own regulator, mass and periods. See scope section 2 and the evidence schedule.
+
+Outside this part: This partial result leaves the following work. Control both renormalized equations and arbitrary composite contacts.
+
+Remaining condition: Control both renormalized equations and arbitrary composite contacts.
+
+Next action: Control both renormalized equations and arbitrary composite contacts.
+
+Closure evidence:
+
+- [n1/research/november_majorana_transfer_20261201/wilson_equation_current_tensor_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5c4114e2a451fb9574f7d5c19d67f328cf0a30c0/n1/research/november_majorana_transfer_20261201/wilson_equation_current_tensor_dec23.md), sections Full note (assessed main; proof note) — E10.2 within its stated mass and volume domain only.
+- [n1/research/november_majorana_transfer_20261201/wilson_equation_current_interleaved_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5c4114e2a451fb9574f7d5c19d67f328cf0a30c0/n1/research/november_majorana_transfer_20261201/wilson_equation_current_interleaved_dec23.md), sections Full note (assessed main; proof note) — E10.2 within its stated mass and volume domain only.
+- [n1/research/november_majorana_transfer_20261201/wilson_equation_current_minor_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5c4114e2a451fb9574f7d5c19d67f328cf0a30c0/n1/research/november_majorana_transfer_20261201/wilson_equation_current_minor_dec23.md), sections Full note (assessed main; proof note) — E10.2 within its stated mass and volume domain only.
+- [n1/research/november_majorana_transfer_20261201/wilson_equation_current_reviews_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5c4114e2a451fb9574f7d5c19d67f328cf0a30c0/n1/research/november_majorana_transfer_20261201/wilson_equation_current_reviews_dec23.md), sections Full note (assessed main; scope review) — E10.2 within its stated mass and volume domain only.
+- [n1/research/november_majorana_transfer_20261201/wilson_clover_current_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c7e0ea7f77d1e1a2080900a573ef9137708312ae/n1/research/november_majorana_transfer_20261201/wilson_clover_current_dec23.md), sections Full note (assessed main; proof note) — E10.2 within its stated mass and volume domain only.
+- [n1/research/november_majorana_transfer_20261201/wilson_clover_reviews_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c7e0ea7f77d1e1a2080900a573ef9137708312ae/n1/research/november_majorana_transfer_20261201/wilson_clover_reviews_dec23.md), sections Full note (assessed main; scope review) — E10.2 within its stated mass and volume domain only.
+- [n1/milestones/spectral_sources_scope_1_11.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/306350220591d57f2f87ac6827f907ae271fb218/n1/milestones/spectral_sources_scope_1_11.md), sections 2 (assessed main; scope review) — Independent decision on wilson_majorana E10.2.
 
 **Adjoint overlap part acceptance:**
 
@@ -9715,11 +10992,25 @@ Next action: Extend the required estimates to the full parent scope on this rout
 - Ordinary Wilson gauge action and one Wilson adjoint Majorana field. Existing positivity/source results use positive gauge coupling parameter and hopping parameter strictly between zero and one sixth, with the stated physical source algebra and boundary prescription.
 - Apply every clause to this regulator and its own sources.
 
-**Assessment:** Inherited input from map 1.8.0. The numerical contact coefficient for one vacuum pairing is not the normalization of every supersymmetry transformation.
+**Assessment:** The link tangent acts on contractions, paths and spectators in the first Ward combination. The transported bracket retains profile derivatives and gauge-link variation.
 
-Remaining condition: E12.2 requires the full renormalized supercurrent transformation on every physical generator and all allowed products, the complete gauge and fermionic action with mixing and exact coefficients, the physical normalization and its preservation under improvement and changes of contact scheme. A bound for a combination of variations leaves the individual transformation problem open.
+Hypothesis checks:
 
-Next action: Separate the renormalized gauge and composite transformations and fix their common physical normalization and allowed improvements.
+- Use only the cited family on its own regulator, mass and periods. See scope section 2 and the evidence schedule.
+
+Outside this part: This partial result leaves the following work. Separate the individual variations and prove physical mixing, improvements and a spectator-independent transformation.
+
+Remaining condition: Separate the individual variations and prove physical mixing, improvements and a spectator-independent transformation.
+
+Next action: Separate the individual variations and prove physical mixing, improvements and a spectator-independent transformation.
+
+Closure evidence:
+
+- [n1/research/november_majorana_transfer_20261201/wilson_local_ward_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/346eedd0689bf41c5c7cc1c4cfdad8554307ae9b/n1/research/november_majorana_transfer_20261201/wilson_local_ward_dec23.md), sections Full note (assessed main; proof note) — E12.2 within its stated mass and volume domain only.
+- [n1/research/november_majorana_transfer_20261201/wilson_local_reviews_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/346eedd0689bf41c5c7cc1c4cfdad8554307ae9b/n1/research/november_majorana_transfer_20261201/wilson_local_reviews_dec23.md), sections Full note (assessed main; scope review) — E12.2 within its stated mass and volume domain only.
+- [n1/research/november_majorana_transfer_20261201/wilson_repeated_translation_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/4803b3fe0dc3084250fa93c463795c1f52253fda/n1/research/november_majorana_transfer_20261201/wilson_repeated_translation_dec23.md), sections Full note (assessed main; proof note) — E12.2 within its stated mass and volume domain only.
+- [n1/research/november_majorana_transfer_20261201/wilson_repeated_reviews_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/4803b3fe0dc3084250fa93c463795c1f52253fda/n1/research/november_majorana_transfer_20261201/wilson_repeated_reviews_dec23.md), sections Full note (assessed main; scope review) — E12.2 within its stated mass and volume domain only.
+- [n1/milestones/spectral_sources_scope_1_11.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/306350220591d57f2f87ac6827f907ae271fb218/n1/milestones/spectral_sources_scope_1_11.md), sections 2 (assessed main; scope review) — Independent decision on wilson_majorana E12.2.
 
 **Adjoint overlap part acceptance:**
 

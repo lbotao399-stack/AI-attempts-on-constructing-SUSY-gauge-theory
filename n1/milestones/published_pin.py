@@ -24,6 +24,10 @@ WARD_REVIEW_PATH = 'n1/milestones/ordered_ward_implementation_review_1_10.md'
 WARD_REVIEW_PIN = 'n1/milestones/ordered_ward_implementation_pin_1_10.json'
 
 
+SPECTRAL_REVIEW_PATH = 'n1/milestones/spectral_sources_implementation_review_1_11.md'
+SPECTRAL_REVIEW_PIN = 'n1/milestones/spectral_sources_implementation_pin_1_11.json'
+
+
 def object_id(kind, raw):
     return hashlib.sha1(kind + b' ' + str(len(raw)).encode() + b'\0' + raw).hexdigest()
 
@@ -67,14 +71,18 @@ def verify(pin, commit, path, blob, content):
     return header
 
 
-def verify_review(record, *, edge=False, products=False, ward=False):
-    if sum((edge, products, ward)) > 1:
+def verify_review(record, *, edge=False, products=False, ward=False, spectral=False):
+    if sum((edge, products, ward, spectral)) > 1:
         raise ValueError('select one implementation receipt')
     path, pin = (EDGE_REVIEW_PATH, EDGE_REVIEW_PIN) if edge else (REVIEW_PATH, REVIEW_PIN)
     if products:
         path, pin = PRODUCT_REVIEW_PATH, PRODUCT_REVIEW_PIN
     if ward:
         path, pin = WARD_REVIEW_PATH, WARD_REVIEW_PIN
+    if spectral:
+        path, pin = SPECTRAL_REVIEW_PATH, SPECTRAL_REVIEW_PIN
+        if record['reviewer'] != '/root/map111_implementation':
+            raise ValueError('unexpected spectral review identity')
     if (record['path'] != path or not re.fullmatch(r'/root/[a-z0-9_]+', record['reviewer'])
             or not re.fullmatch(r'[0-9a-f]{40}', record['candidate'])):
         raise ValueError('invalid implementation receipt')

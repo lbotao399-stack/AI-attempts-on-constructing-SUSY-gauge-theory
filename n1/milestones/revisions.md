@@ -613,3 +613,48 @@ remain 34.8 and 32.8. No nondefault grade is used. The
 underlying parents, critical construction and physical charge
 algebra remain incomplete. The generated assessment records
 the implementation review state.
+
+## Version 1.11.0 — 24 December 2026 UTC
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, implementation.
+Assessed main **306350220591d57f2f87ac6827f907ae271fb218**,
+milestones tree **64e61a23a05760009df8338a9a7af30a13c2e991**.
+The [frozen 1.10.0 publication](history/map_1_10_0/)
+has ledger **50548c95a75b0d77e6e10754851c40175723cd47**
+and assessment **91c3949c33e68249382b01a0407102ee55e66b70**.
+The [criteria](spectral_sources_1_11.md) and
+[scope decisions](spectral_sources_scope_1_11.md) retain
+every original clause. The six subdivisions change the number
+of leaves from 97 to 103 at fixed total weight 100.
+
+| Original weight | Restricted result | Remaining weight |
+|---|---|---:|
+| C14, 2 | C14.1 independent nested means, 2/5 | 8/5 |
+| D01, 2 | D01.1 two-point spectral variation, 2/5 | 8/5 |
+| D04, 1 | D04.1 simultaneous series, 1/5 | 4/5 |
+| D06, 1 | D06.1 spin and tensor covariance, 1/5 | 4/5 |
+| D07, 1 | D07.1 reflected words, 1/5 | 4/5 |
+| D10, 2 | D10.1 three orders of limits, 2/5 | 8/5 |
+
+The [evidence schedule](spectral_sources_evidence_1_11.md)
+covers nineteen retained partial records. Empty direct lists
+accounted for 61/10 of Wilson credit. Two overlap lists with
+scope alone accounted for 3/2. Every credited active leaf now
+cites a proof. Both the subdivision and the reference repairs
+give zero increase. The only increases use the default change
+from 1/2 to 1. Wilson adds 9/5 completed weight, overlap 7/5.
+
+| Route | Prior | After reference repairs | Proof increment | Result | Main only |
+|---|---:|---:|---:|---:|---:|
+| Historical native original | 39.8 | 39.8 | 0 | 39.8 | 34.8 |
+| Historical native four-corner | 37.8 | 37.8 | 0 | 37.8 | 32.8 |
+| Wilson–Majorana | 71.8 | 71.8 | 0.9 | 72.7 | 72.7 |
+| Adjoint overlap | 72.1 | 72.1 | 0.7 | 72.8 | 72.8 |
+
+The highest route score is 364/5. Taking the maximum on
+each leaf gives coverage 73, which no single route achieves.
+Overlap C14.1 still lacks arbitrary ordinary descending rows
+at the required physical mass. The six parents, common critical
+construction, interacting continuum and physical charge algebra
+remain open. The generated assessment gives the implementation
+review state.

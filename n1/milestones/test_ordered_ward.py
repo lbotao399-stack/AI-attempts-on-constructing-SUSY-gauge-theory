@@ -4,12 +4,14 @@ from fractions import Fraction
 import json
 from pathlib import Path
 import runpy
+import tempfile
 import unittest
 from unittest.mock import patch
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 BEFORE = HERE / "history/map_1_9_0"
+FINAL = HERE / "history/map_1_10_0"
 # Share only file loading and the independent recursive budget counter.
 helpers = runpy.run_path(str(HERE / "test_local_products.py"))
 read, index, leaves = (helpers[key] for key in ("read", "index", "leaves"))
@@ -42,8 +44,8 @@ class OrderedWard(unittest.TestCase):
         cls.old = read(BEFORE / "ledger.json")
         cls.before = read(BEFORE / "assessment.json")
         cls.neutral = manager.ordered_ward_ledger(False)
-        cls.ledger = read(HERE / "ledger.json")
-        cls.raw = (HERE / "assessment.json").read_bytes()
+        cls.ledger = read(FINAL / "ledger.json")
+        cls.raw = (FINAL / "assessment.json").read_bytes()
         cls.after = json.loads(cls.raw, parse_float=Fraction)
         cls.plan = read(HERE / "ordered_ward_1_10.json")
         cls.routes = set(NATIVE + ACTIVE)
@@ -54,7 +56,7 @@ class OrderedWard(unittest.TestCase):
         self.assertEqual(self.ledger["scoring_revision"]["prior_graded_revision"], self.old["scoring_revision"])
         self.assertEqual(self.ledger["scoring_revision_history"],
                          self.old["scoring_revision_history"] + [self.old["scoring_revision"]])
-        for folder, document in ((BEFORE, self.old), (HERE, self.ledger)):
+        for folder, document in ((BEFORE, self.old), (FINAL, self.ledger)):
             self.assertEqual(manager.validate(document), [])
             for path, content in manager.products(document).items():
                 self.assertEqual(content.encode(), (folder / path).read_bytes(), path)
@@ -300,7 +302,7 @@ class OrderedWard(unittest.TestCase):
         record = manager.WARD_CODE_REVIEW
         if record:
             pins.verify_review(record, ward=True)
-            source = read(ROOT / "coordination/project.json")["milestone_source"]
+            source = read(FINAL / "project.json")["milestone_source"]
             proof = read(ROOT / "coordination/ordered_ward_assessment_pin_1_10.json")
             args = (source["commit"], source["assessment_path"], source["assessment_blob"], self.raw)
             pins.verify(proof, *args)
@@ -325,7 +327,21 @@ class OrderedWard(unittest.TestCase):
                     coord.validate_ordered_ward_assessment(manager.assess(forged), self.routes)
 
     def test_publication(self):
-        project, snapshot, tasks, raw = coord.read_inputs(ROOT)
+        # Preserve the historical publication test against its own canonical bytes.
+        temporary = tempfile.TemporaryDirectory()
+        self.addCleanup(temporary.cleanup)
+        root = Path(temporary.name)
+        (root / "coordination").symlink_to(ROOT / "coordination", target_is_directory=True)
+        folder = root / "n1/milestones"
+        folder.mkdir(parents=True)
+        for item in HERE.iterdir():
+            original = (FINAL / item.name) if item.name == "assessment.json" else item
+            (folder / item.name).symlink_to(original, target_is_directory=original.is_dir())
+        historical = patch.object(coord, "ROOT", root)
+        historical.start()
+        self.addCleanup(historical.stop)
+        project, tasks = read(FINAL / "project.json"), read(ROOT / "coordination/tasks.json")
+        snapshot, raw = self.after, self.raw
         source = project["milestone_source"]
         if manager.WARD_CODE_REVIEW is None:
             self.assertEqual(self.after["assessment_state"], "proposed")

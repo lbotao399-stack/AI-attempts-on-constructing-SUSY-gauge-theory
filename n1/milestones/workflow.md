@@ -475,3 +475,39 @@ The published project must identify that actual assessment
 commit and copy its exact bytes. Run the milestone and
 coordination render and check commands and the graded suite.
 An implementation review cannot replace a scientific decision.
+
+## 17. Map 1.11.0 and the physical source estimates
+
+Read [the criteria](spectral_sources_1_11.md),
+[the inherited evidence](spectral_sources_evidence_1_11.md),
+[the decisions](spectral_sources_scope_1_11.md) and
+[the manifest](spectral_sources_1_11.json) together. Retain
+each original acceptance and weight. Use three separate checks.
+
+1. Reproduce [the frozen 1.10.0 assessment](history/map_1_10_0/assessment.json)
+   and the publication proof. Apply the subdivision with only
+   inherited grades, references and availability, including the
+   historical treatment of empty lists. Verify unchanged totals,
+   completed weights, categories, coverage and main-only scores.
+2. Report the exact credited weight on empty lists and on lists
+   lacking a proof note. The latter includes empty lists. Apply the
+   reference schedule with every grade fixed. Check the active
+   partial records against the independent residual decisions.
+   Require a direct proof for every credited active leaf. Verify
+   again that all totals are unchanged. Both dormant native routes
+   retain their historical availability convention.
+3. Apply only the eleven first-leaf completions in the manifest.
+   Each needs its own route's proof and the signed scope decision.
+   Keep overlap C14.1 partial. Use the absolute budget at each leaf
+   and count no parent again. The coordination check reconstructs
+   the proof lists, evidence audit, reviewed changes and totals
+   independently from the pinned predecessor and manifest.
+
+Run the commands in §§14–16. Archive the distinct implementation
+review as the sole change on the exact candidate. Export its
+Git proof under `n1/milestones/spectral_sources_implementation_pin_1_11.json`.
+Commit the reviewed canonical assessment before exporting its proof
+under `coordination/spectral_sources_assessment_pin_1_11.json`.
+Copy the exact published bytes and pin their source in the project.
+The previous publication stays in place during proposal review.
+A pending assessment cannot pass the published snapshot check.

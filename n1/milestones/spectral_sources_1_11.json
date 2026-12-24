@@ -1,0 +1,977 @@
+{
+  "main": "306350220591d57f2f87ac6827f907ae271fb218",
+  "tree": "1cf974467cb13b1dbbbedefec4e39de8901eb38b",
+  "date": "2026-12-24",
+  "inherited_version": "1.10.0",
+  "prior_key": "prior_scope_before_spectral_sources",
+  "criterion_reviewer": "/root/map111_criterion",
+  "reason": "Separate jointly routed fine means, absolute two-point variation, an entire common series, continuous tensor covariance, reflected words and volume orders. Keep the old acceptance, budgets and all previous evidence. Verify a neutral replay and require direct proof on every credited active leaf.",
+  "criteria": {
+    "C14": {
+      "first_units": 2,
+      "title": "Physical means with independent paths and resolutions",
+      "acceptance": [
+        "Use the original normalized thermal gauge and single Majorana integral with its actual signs, contacts, spin boundary, both chiralities and undivided coefficients including singular fields. A comparison must return to the original denominator. State a logarithmic coupling, geometries and a mass domain including a sequence with vanishing bare mass in lattice units. No valence replacement. Give estimates uniform on the stated compact test supports as spacing decreases and the physical periods expand. Identify any smaller mass or volume domain explicitly. State what happens at zero separately if needed. For D01.1, D04.1, D06.1 and D07.1 require one common cubic sequence and prescription covering the six increasing clover planes divided by the original coupling, their local row polar factor including a rank-loss convention, and gluinos transported to fixed anchors along physical rays in arbitrary directions. Use ordinary and corrected equation rows with the physical site powers and fixed finite polygonal gauge observations retaining repeated, reversed and subdivided segments. Require a nondegenerate mixed local test on the two types in each plane. D10.1 uses the common linear local restriction and requires additional volume uniformity. C14.1 instead tests the original physical means and their transport, independently of the local tensor family. These intermediate domains do not identify a critical interacting trajectory.",
+        "Use the fine means before independent blocking noise, the original signed thermal integral divided by its own vacuum, and a fixed compact physical box. In the counting convention the corrected equation and ordinary site powers are $a^{3/2}$ and $a^{5/2}$ respectively, where $a$ is the spacing. For any finite radius require absolute summation with product radii of exterior tags. Allow bounded physical profiles with total weighted supremum at most that radius in each list, or the stronger sitewise bound. Require any finite set of nested fixed positive physical cell widths. Control the corrected equation and ordinary series of the actual descending blocked means together, including all ordinary multiplicities on those paths. Include at least two further specified corner path prescriptions, with each tag choosing its own width and path. Give a bound summable over *all* degrees for arbitrary fixed source radii, uniform on bounded physical profiles, including all coincidences, the four-row saturation and every larger surplus. Control the joint variation on every fixed finite set of terminal gauge observations and bound the ordinary surplus beyond the mixed exponential by a quantity tending to zero, or determine and bound its surviving limit.",
+        "Identify the mixed connections between distinct resolutions and paths in that same estimate, retaining correlations of repeated connectors and subdivision. Give deterministic periods and mass ranges with every normalization cost controlled, covering the full prescribed additive search $|m|\\le1/2592$ for the present Wilson regulator with bare mass $m$, or reaching a common vanishing physical bare mass for a multiplicative regulator. Long cylinders must have a proved sufficient length on that range. One fixed tree, one extra ordinary tree row, a purely balanced result and an assumed spin comparison are insufficient. A sequence of arbitrarily changing routes outside the prescribed choices need not converge."
+      ],
+      "remaining_title": "Physical source integrability at the actual parameters in every required norm",
+      "remaining_scope": "C14.2 retains the complete original physical-resolution estimate at the chosen critical trajectory and every required source and blocking norm, including the actual joint blocking noise. In particular keep unrestricted low-mode and saturated histories, any required conditional or normalized comparison and the required periods. An elongated geometry does not establish the same result at equal sides.",
+      "remaining_clauses": [
+        "Prove the physical-resolution infrared/source integrability estimate actually needed for the chosen observables and blocking norm.",
+        "Retain near-zero quartets and topological saturation; use weighted source coefficients or a valid low-moment/resolvent criterion.",
+        "For the chiral-pair route, control the near-zero expectation ratio and separated profile factor, or replace that route by another proved normalization mechanism.",
+        "C14.2 retains the complete original physical-resolution estimate at the chosen critical trajectory and every required source and blocking norm, including the actual joint blocking noise. In particular keep unrestricted low-mode and saturated histories, any required conditional or normalized comparison and the required periods. An elongated geometry does not establish the same result at equal sides."
+      ]
+    },
+    "D01": {
+      "first_units": 2,
+      "title": "Absolute two-point spectral variation on the tensor and ray tests",
+      "acceptance": [
+        "Use the original normalized thermal gauge and single Majorana integral with its actual signs, contacts, spin boundary, both chiralities and undivided coefficients including singular fields. A comparison must return to the original denominator. State a logarithmic coupling, geometries and a mass domain including a sequence with vanishing bare mass in lattice units. No valence replacement. Give estimates uniform on the stated compact test supports as spacing decreases and the physical periods expand. Identify any smaller mass or volume domain explicitly. State what happens at zero separately if needed. For D01.1, D04.1, D06.1 and D07.1 require one common cubic sequence and prescription covering the six increasing clover planes divided by the original coupling, their local row polar factor including a rank-loss convention, and gluinos transported to fixed anchors along physical rays in arbitrary directions. Use ordinary and corrected equation rows with the physical site powers and fixed finite polygonal gauge observations retaining repeated, reversed and subdivided segments. Require a nondegenerate mixed local test on the two types in each plane. D10.1 uses the common linear local restriction and requires additional volume uniformity. C14.1 instead tests the original physical means and their transport, independently of the local tensor family. These intermediate domains do not identify a critical interacting trajectory.",
+        "For the ordinary pair construct the finite cofactor measure on actual singular values, with basis independence on degenerate spaces and all zero modes accounted for. Prove a vanishing error in total variation over arbitrary sharp partitions after taking the absolute values **before** the gauge integral, in the original vacuum units. Include both the low and high portions, all type and path combinations and arbitrary bounded observations of the fixed graph.",
+        "Establish the actual two-point limit for the corrected equations, mixed and ordinary pairs, including separated tests, signs, coincident terms and the nonlinear local and ray cross terms. Control errors on smooth joint tests. A trace estimate independent of the inserted rows, a spectral statement on a single chirality or cancellation after summing the entire ordinary measure is insufficient."
+      ],
+      "remaining_title": "Complete physical two-point family, including the low spectrum",
+      "remaining_scope": "D01.2 retains convergence for the full renormalized physical two-point family with the original low and high energy requirements, separations, volume, contacts and test rows on the actual common trajectory.",
+      "remaining_clauses": [
+        "For the specified renormalized gauge-invariant two-point family at fixed physical separation and volume, prove convergence as the physical spacing tends to zero under the actual common mass/coupling trajectory.",
+        "Control the full low-energy contribution as the physical window shrinks; combine it with the existing high-energy tail only after both limits are justified.",
+        "Keep the exact contact prescription and all retained physical test rows. Convergence of free cell spectral traces or smooth sampled backgrounds is insufficient.",
+        "D01.2 retains convergence for the full renormalized physical two-point family with the original low and high energy requirements, separations, volume, contacts and test rows on the actual common trajectory."
+      ]
+    },
+    "D04": {
+      "first_units": 1,
+      "title": "An entire common hierarchy on local tensors and rays",
+      "acceptance": [
+        "Use the original normalized thermal gauge and single Majorana integral with its actual signs, contacts, spin boundary, both chiralities and undivided coefficients including singular fields. A comparison must return to the original denominator. State a logarithmic coupling, geometries and a mass domain including a sequence with vanishing bare mass in lattice units. No valence replacement. Give estimates uniform on the stated compact test supports as spacing decreases and the physical periods expand. Identify any smaller mass or volume domain explicitly. State what happens at zero separately if needed. For D01.1, D04.1, D06.1 and D07.1 require one common cubic sequence and prescription covering the six increasing clover planes divided by the original coupling, their local row polar factor including a rank-loss convention, and gluinos transported to fixed anchors along physical rays in arbitrary directions. Use ordinary and corrected equation rows with the physical site powers and fixed finite polygonal gauge observations retaining repeated, reversed and subdivided segments. Require a nondegenerate mixed local test on the two types in each plane. D10.1 uses the common linear local restriction and requires additional volume uniformity. C14.1 instead tests the original physical means and their transport, independently of the local tensor family. These intermediate domains do not identify a critical interacting trajectory.",
+        "Beyond every fixed degree, prove convergence in the sum of absolute exterior coefficient variations at arbitrary fixed total test radius. Include unordered lists with multiplicity of **all** selected ordinary singular pairs and the joint graph law. Prove a summable degree tail uniform in cutoff, including singular saturation and the exceptional histories of the unbounded linear clover rows. Uniformity may be asymptotic for each radius. A bound on one spectral pair or a separate limit at each finite degree is insufficient.",
+        "On the same sequence obtain a common normalized functional on countable lists with summable radii and a controlled extension to smooth joint tests at each fixed degree. Verify graded permutations, linearity, conjugation of readings and adjoint order, restriction of overlapping lists and subdivision compatibility. Credit only the summability and simultaneous consistency beyond D01.1."
+      ],
+      "remaining_title": "One common renormalized hierarchy and extension of all source identities",
+      "remaining_scope": "D04.2 retains the common full renormalized hierarchy, all adjoint and source identities and its distributional extensions on the actual target theory. A common functional on these labels leaves its other generators open.",
+      "remaining_clauses": [
+        "Choose a single regulator sequence/subsequence on which every coefficient in a countable dense test family and every fixed source degree converges.",
+        "Extend by the D03 bounds and prove normalization, multilinearity, graded permutation relations, adjoints, and compatibility of overlapping source lists.",
+        "If only subsequential existence is proved, say so explicitly; uniqueness of every possible regulator sequence is not silently assumed.",
+        "D04.2 retains the common full renormalized hierarchy, all adjoint and source identities and its distributional extensions on the actual target theory. A common functional on these labels leaves its other generators open."
+      ]
+    },
+    "D06": {
+      "first_units": 1,
+      "title": "Continuous covariance of the six-plane spinors and paths",
+      "acceptance": [
+        "Use the original normalized thermal gauge and single Majorana integral with its actual signs, contacts, spin boundary, both chiralities and undivided coefficients including singular fields. A comparison must return to the original denominator. State a logarithmic coupling, geometries and a mass domain including a sequence with vanishing bare mass in lattice units. No valence replacement. Give estimates uniform on the stated compact test supports as spacing decreases and the physical periods expand. Identify any smaller mass or volume domain explicitly. State what happens at zero separately if needed. For D01.1, D04.1, D06.1 and D07.1 require one common cubic sequence and prescription covering the six increasing clover planes divided by the original coupling, their local row polar factor including a rank-loss convention, and gluinos transported to fixed anchors along physical rays in arbitrary directions. Use ordinary and corrected equation rows with the physical site powers and fixed finite polygonal gauge observations retaining repeated, reversed and subdivided segments. Require a nondegenerate mixed local test on the two types in each plane. D10.1 uses the common linear local restriction and requires additional volume uniformity. C14.1 instead tests the original physical means and their transport, independently of the local tensor family. These intermediate domains do not identify a critical interacting trajectory.",
+        "Determine the full color-contracted response on both local types. Check the off-diagonal type coefficient, complementary planes including any Hodge term and the relative normalization between time and space planes in the fluctuating law. Resolve the rank and possible anisotropic mixing in these entries.",
+        "After the four-space limit prove translation and continuous Spin(4) covariance of all fixed words with the actual spinor and two-form actions, including rotations mixing time and space. Rotate the rays, anchors, graph and test arguments together and prove consistency of the joint transformation. Treating all tensor components as scalar labels or a finite lattice symmetry alone is insufficient. No extra credit for convergence or exterior summation here."
+      ],
+      "remaining_title": "Full physical covariance including symmetry-breaking channels and source mixing",
+      "remaining_scope": "D06.2 retains the full physical covariance, native symmetry conditions, possible anisotropy counterterms and all source mixing on the same unrestricted four-space hierarchy.",
+      "remaining_clauses": [
+        "On the full Euclidean four-space hierarchy obtained in D10, prove continuous translations and Spin(4) covariance with the correct gluino spinor law in the limiting source distributions. A fixed finite torus does not have full Euclidean rotation symmetry.",
+        "For native_original eliminate the symmetry-breaking channels allowed by its actual permutation subgroup; for native_corners do not confuse a finite proper-hypercubic group with full continuous rotations.",
+        "Track any anisotropy counterterms and source mixing in the actual normalized measure.",
+        "D06.2 retains the full physical covariance, native symmetry conditions, possible anisotropy counterterms and all source mixing on the same unrestricted four-space hierarchy."
+      ]
+    },
+    "D07": {
+      "first_units": 1,
+      "title": "Positive-time representatives and the full reflected test on these words",
+      "acceptance": [
+        "Use the original normalized thermal gauge and single Majorana integral with its actual signs, contacts, spin boundary, both chiralities and undivided coefficients including singular fields. A comparison must return to the original denominator. State a logarithmic coupling, geometries and a mass domain including a sequence with vanishing bare mass in lattice units. No valence replacement. Give estimates uniform on the stated compact test supports as spacing decreases and the physical periods expand. Identify any smaller mass or volume domain explicitly. State what happens at zero separately if needed. For D01.1, D04.1, D06.1 and D07.1 require one common cubic sequence and prescription covering the six increasing clover planes divided by the original coupling, their local row polar factor including a rank-loss convention, and gluinos transported to fixed anchors along physical rays in arbitrary directions. Use ordinary and corrected equation rows with the physical site powers and fixed finite polygonal gauge observations retaining repeated, reversed and subdivided segments. Require a nondegenerate mixed local test on the two types in each plane. D10.1 uses the common linear local restriction and requires additional volume uniformity. C14.1 instead tests the original physical means and their transport, independently of the local tensor family. These intermediate domains do not identify a critical interacting trajectory.",
+        "Realize the words on strict positive lattice time at fixed physical margin, or construct representatives there with vanishing errors in the actual averaged pairings. Include the action-dependent equation insertion, its subtraction, the difference between separate and joint corrections and any long tails. Keep the original action and denominator.",
+        "Prove positivity of the limiting reflected matrices on every finite linear combination, including odd words, electric planes, internal contacts and graph factors. Retain all reflection signs. Characterize the resulting null space and explicitly distinguish the vacuum from any surviving excitations. A positive gauge law or a formal factorization without lattice support and error control is insufficient."
+      ],
+      "remaining_title": "Reflection positivity on all required positive-time words in one hierarchy",
+      "remaining_scope": "D07.2 retains full continuum reflection positivity with all required physical operators, mass and volume limits and zero-mode-saturated coefficients in the common theory. There is no reconstruction, clustering or gap credit here.",
+      "remaining_clauses": [
+        "On the full Euclidean four-space hierarchy obtained in D10, pass the proved exact or asymptotic reflection-positivity estimate through the declared cutoff/mass/physical-volume limits for every finite linear combination of positive-time physical source words. Use one common limiting hierarchy throughout.",
+        "Retain odd-spinor reflection signs, contacts, and zero-mode-saturated coefficients; positivity of a scalar gauge density is insufficient.",
+        "D07.2 retains full continuum reflection positivity with all required physical operators, mass and volume limits and zero-mode-saturated coefficients in the common theory. There is no reconstruction, clustering or gap credit here."
+      ]
+    },
+    "D10": {
+      "first_units": 2,
+      "title": "Three limit orders for the linear local spinors",
+      "acceptance": [
+        "Use the original normalized thermal gauge and single Majorana integral with its actual signs, contacts, spin boundary, both chiralities and undivided coefficients including singular fields. A comparison must return to the original denominator. State a logarithmic coupling, geometries and a mass domain including a sequence with vanishing bare mass in lattice units. No valence replacement. Give estimates uniform on the stated compact test supports as spacing decreases and the physical periods expand. Identify any smaller mass or volume domain explicitly. State what happens at zero separately if needed. For D01.1, D04.1, D06.1 and D07.1 require one common cubic sequence and prescription covering the six increasing clover planes divided by the original coupling, their local row polar factor including a rank-loss convention, and gluinos transported to fixed anchors along physical rays in arbitrary directions. Use ordinary and corrected equation rows with the physical site powers and fixed finite polygonal gauge observations retaining repeated, reversed and subdivided segments. Require a nondegenerate mixed local test on the two types in each plane. D10.1 uses the common linear local restriction and requires additional volume uniformity. C14.1 instead tests the original physical means and their transport, independently of the local tensor family. These intermediate domains do not identify a critical interacting trajectory.",
+        "On the strictly local linear clover restriction at zero displacement, include every electric and magnetic plane, both kinds of spinors and all fixed degrees on compact joint tests. At the same bare parameters for each spacing give bounds uniform in **arbitrarily large** enclosing cubes, independently of any restriction on the logarithm of volume relative to the logarithm of inverse spacing. Supply uniform distributional seminorms. A joint estimate with an upper bound on the enclosing volume is insufficient.",
+        "Prove agreement of the joint limit, the spacing limit on each sufficiently large fixed physical side then volume, and the volume limit at fixed spacing then the spacing limit. For the last order admit subsequences only if they exist on a common dense family and every such choice gives the same eventual result. Use the unmarked coefficients, including the original contacts and seam. No fixed-spacing uniqueness or discontinuous spectral filters are required."
+      ],
+      "remaining_title": "Four-space sources at fixed physical scale in every required sector",
+      "remaining_scope": "D10.2 retains all fields and sectors of the target theory, fixed renormalization scale, prescribed physical boundaries, all topological and source sectors, volume estimates and justified order of limits at the full original scope.",
+      "remaining_clauses": [
+        "At fixed renormalization scale, obtain the full Euclidean four-space source hierarchy by taking the physical-volume limit of the finite-volume continuum hierarchy, or by an explicitly controlled volume-first/joint limit with a declared common sequence for all compactly supported physical tests and fixed source degrees.",
+        "Control the prescribed boundary conditions and all relevant topological/source sectors. State the lattice, mass and volume limit order exactly, and prove every interchange actually used. A finite physical torus is not Minkowski space, and this gate does not invoke a Minkowski reconstruction.",
+        "Prove volume-uniform distributional estimates sufficient to extend the common limit from the dense test family. A spatial limit at fixed lattice spacing alone cannot complete this gate.",
+        "D10.2 retains all fields and sectors of the target theory, fixed renormalization scale, prescribed physical boundaries, all topological and source sectors, volume estimates and justified order of limits at the full original scope."
+      ]
+    }
+  },
+  "packets": {
+    "791": {
+      "pull_request": 791,
+      "commit": "306350220591d57f2f87ac6827f907ae271fb218",
+      "sources": {
+        "spectral_sources_1_11": {
+          "path": "n1/milestones/spectral_sources_1_11.md",
+          "blob_sha": "e7aeffcd442c46a1c6d2d60c6b2eff36f89cb5f0",
+          "kind": "status_note"
+        },
+        "spectral_sources_scope_1_11": {
+          "path": "n1/milestones/spectral_sources_scope_1_11.md",
+          "blob_sha": "847fba996b8c6298572e08428aab29c367501f1e",
+          "kind": "scope_review"
+        },
+        "spectral_sources_evidence_1_11": {
+          "path": "n1/milestones/spectral_sources_evidence_1_11.md",
+          "blob_sha": "2021cdedbca8ef9631c5fac677e07652a100963f",
+          "kind": "status_note"
+        }
+      }
+    },
+    "755": {
+      "pull_request": 755,
+      "commit": "1d4f8cdc60c8fd7f16eca9dacea0624ba334e46f",
+      "sources": {
+        "wilson_subdivision_signed_dec23": {
+          "path": "n1/research/november_majorana_transfer_20261201/wilson_subdivision_signed_dec23.md",
+          "blob_sha": "04b89ffcff9b7399a0067cdd8845ef04055856a7",
+          "kind": "proof_note"
+        },
+        "wilson_subdivision_reviews_dec23": {
+          "path": "n1/research/november_majorana_transfer_20261201/wilson_subdivision_reviews_dec23.md",
+          "blob_sha": "b0a722acdc6ea22b1150c9b3ce0d359abe466a92",
+          "kind": "scope_review"
+        }
+      }
+    },
+    "756": {
+      "pull_request": 756,
+      "commit": "5c4114e2a451fb9574f7d5c19d67f328cf0a30c0",
+      "sources": {
+        "wilson_equation_current_tensor_dec23": {
+          "path": "n1/research/november_majorana_transfer_20261201/wilson_equation_current_tensor_dec23.md",
+          "blob_sha": "a5295534f89b6f00a0438f5f6fefb7391242b0ec",
+          "kind": "proof_note"
+        },
+        "wilson_equation_current_interleaved_dec23": {
+          "path": "n1/research/november_majorana_transfer_20261201/wilson_equation_current_interleaved_dec23.md",
+          "blob_sha": "0a150bd5d7e9141dc5476abf0df116c3d527eaa3",
+          "kind": "proof_note"
+        },
+        "wilson_equation_current_minor_dec23": {
+          "path": "n1/research/november_majorana_transfer_20261201/wilson_equation_current_minor_dec23.md",
+          "blob_sha": "eb8f5f8146ef7320715a8a1f920e651f813d88da",
+          "kind": "proof_note"
+        },
+        "wilson_equation_current_reviews_dec23": {
+          "path": "n1/research/november_majorana_transfer_20261201/wilson_equation_current_reviews_dec23.md",
+          "blob_sha": "8f47798cb0d5102678a899741ab1ba60f9d23adc",
+          "kind": "scope_review"
+        }
+      }
+    },
+    "777": {
+      "pull_request": 777,
+      "commit": "647a0e8a5a43a1c7c710e2f75c6cfc5e407c3721",
+      "sources": {
+        "wilson_thermal_rows_target_dec23": {
+          "path": "n1/research/november_majorana_transfer_20261201/wilson_thermal_rows_target_dec23.md",
+          "blob_sha": "d823506c412e40dac36b11ee77fb5d5f90ad4098",
+          "kind": "status_note"
+        },
+        "wilson_thermal_rows_paths_dec23": {
+          "path": "n1/research/november_majorana_transfer_20261201/wilson_thermal_rows_paths_dec23.md",
+          "blob_sha": "82e9a2f3cfd7444cc2e1dcd41d68686df658fa56",
+          "kind": "proof_note"
+        },
+        "wilson_thermal_rows_series_dec23": {
+          "path": "n1/research/november_majorana_transfer_20261201/wilson_thermal_rows_series_dec23.md",
+          "blob_sha": "d4fe2ead98e2f08865ea925a43ded540934328d9",
+          "kind": "proof_note"
+        },
+        "wilson_thermal_rows_frames_dec23": {
+          "path": "n1/research/november_majorana_transfer_20261201/wilson_thermal_rows_frames_dec23.md",
+          "blob_sha": "a1dfe0dd47ae00fa9ebedd457a29730611308fab",
+          "kind": "proof_note"
+        },
+        "wilson_thermal_rows_limits_dec23": {
+          "path": "n1/research/november_majorana_transfer_20261201/wilson_thermal_rows_limits_dec23.md",
+          "blob_sha": "8377f18618a9781ac65b492894d9b263a0c034fe",
+          "kind": "proof_note"
+        },
+        "wilson_thermal_rows_reviews_dec23": {
+          "path": "n1/research/november_majorana_transfer_20261201/wilson_thermal_rows_reviews_dec23.md",
+          "blob_sha": "e9aeae30cf97908039cfe5c165ba09388b7af06d",
+          "kind": "scope_review"
+        }
+      }
+    },
+    "779": {
+      "pull_request": 779,
+      "commit": "50ce022bd174de637888b89e33601ed3b4c982b5",
+      "sources": {
+        "overlap_thermal_boxes_rows_dec23": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_thermal_boxes_rows_dec23.md",
+          "blob_sha": "1a571264b7e3b2d6ccd7e7d34156c7b0039cd612",
+          "kind": "proof_note"
+        },
+        "overlap_thermal_boxes_state_dec23": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_thermal_boxes_state_dec23.md",
+          "blob_sha": "4d3a39923d06b5863070928c624cde65b970f997",
+          "kind": "proof_note"
+        },
+        "overlap_thermal_rows_frames_dec23": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_thermal_rows_frames_dec23.md",
+          "blob_sha": "80bd540f3ca0778c4443105c2982e1c28be27f10",
+          "kind": "proof_note"
+        },
+        "overlap_thermal_rows_reviews_dec23": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_thermal_rows_reviews_dec23.md",
+          "blob_sha": "23f7631736ee93deecb8db516b57cb3c337178b7",
+          "kind": "scope_review"
+        }
+      }
+    },
+    "782": {
+      "pull_request": 782,
+      "commit": "97abf2286b9a81a786469ead47b1e5a128b775ad",
+      "sources": {
+        "wilson_effective_length_dec23": {
+          "path": "n1/research/november_majorana_transfer_20261201/wilson_effective_length_dec23.md",
+          "blob_sha": "dd3ded387a0d83bd1dcb0fd93735df579c37362c",
+          "kind": "proof_note"
+        },
+        "wilson_effective_reviews_dec23": {
+          "path": "n1/research/november_majorana_transfer_20261201/wilson_effective_reviews_dec23.md",
+          "blob_sha": "739597a38e68879057e5d008d0c3abc5f15d77f1",
+          "kind": "scope_review"
+        }
+      }
+    },
+    "783": {
+      "pull_request": 783,
+      "commit": "cce8f222dbae4a1c8b253d7bdafefe181b4515c6",
+      "sources": {
+        "overlap_massless_boxes_dec23": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_massless_boxes_dec23.md",
+          "blob_sha": "d59b0d2e1ca7ac0da377eebe1455922f92e6d2cc",
+          "kind": "proof_note"
+        },
+        "overlap_massless_bands_dec23": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_massless_bands_dec23.md",
+          "blob_sha": "d34c39fc06bb4bc054ff3b1452b2b24b7c8a3a63",
+          "kind": "proof_note"
+        },
+        "overlap_massless_state_dec23": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_massless_state_dec23.md",
+          "blob_sha": "5fa7d9d5477b566f66a4ab4b3aa65c9b1fc5fcfa",
+          "kind": "proof_note"
+        },
+        "overlap_massless_reviews_dec23": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_massless_reviews_dec23.md",
+          "blob_sha": "869c36f3b3bdbba31fa03a070b9c2441a6706655",
+          "kind": "scope_review"
+        }
+      }
+    },
+    "785": {
+      "pull_request": 785,
+      "commit": "825c5fbbd6a0b18abe2360c1a7fb308fbb7aeab9",
+      "sources": {
+        "wilson_marked_paths_law_dec23": {
+          "path": "n1/research/november_majorana_transfer_20261201/wilson_marked_paths_law_dec23.md",
+          "blob_sha": "2b51d773d567d7139c31f0b547b2f256ed1d9eda",
+          "kind": "proof_note"
+        },
+        "wilson_marked_paths_threshold_dec23": {
+          "path": "n1/research/november_majorana_transfer_20261201/wilson_marked_paths_threshold_dec23.md",
+          "blob_sha": "b2bafcd2dc361a260662bf91bdae1744aaa58b4d",
+          "kind": "proof_note"
+        },
+        "wilson_marked_paths_reviews_dec23": {
+          "path": "n1/research/november_majorana_transfer_20261201/wilson_marked_paths_reviews_dec23.md",
+          "blob_sha": "43b9d353b2d3d30837cf7eb2acb9d0ebd3bde363",
+          "kind": "scope_review"
+        }
+      }
+    },
+    "786": {
+      "pull_request": 786,
+      "commit": "93846977922d4b87984a59e1c0c16c817ba5bbb0",
+      "sources": {
+        "wilson_slice_spectrum_dec23": {
+          "path": "n1/research/november_majorana_transfer_20261201/wilson_slice_spectrum_dec23.md",
+          "blob_sha": "5cf5fe51c2abc9f91ae15e754816d7ecd10b3ad7",
+          "kind": "proof_note"
+        },
+        "wilson_slice_limits_dec23": {
+          "path": "n1/research/november_majorana_transfer_20261201/wilson_slice_limits_dec23.md",
+          "blob_sha": "55791a79210a70baab50a8119882662e82e1a2d0",
+          "kind": "proof_note"
+        },
+        "wilson_slice_local_dec23": {
+          "path": "n1/research/november_majorana_transfer_20261201/wilson_slice_local_dec23.md",
+          "blob_sha": "3c592fc6e0ea3eeafdee90525352aab668b56c07",
+          "kind": "proof_note"
+        },
+        "wilson_slice_reflection_dec23": {
+          "path": "n1/research/november_majorana_transfer_20261201/wilson_slice_reflection_dec23.md",
+          "blob_sha": "b4af4a6ad0d4528d2141f00415565d01eba58cd8",
+          "kind": "proof_note"
+        },
+        "wilson_slice_reviews_dec23": {
+          "path": "n1/research/november_majorana_transfer_20261201/wilson_slice_reviews_dec23.md",
+          "blob_sha": "6bcd3974aefa77f88c2a9c0ff1c3d11505be6db1",
+          "kind": "scope_review"
+        }
+      }
+    },
+    "788": {
+      "pull_request": 788,
+      "commit": "cf5a36ce77129813c761bf1cda10c43ee0ad82ac",
+      "sources": {
+        "overlap_slice_limits_dec23": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_slice_limits_dec23.md",
+          "blob_sha": "e938808b5d70171fad5248117706f18b2176841a",
+          "kind": "proof_note"
+        },
+        "overlap_slice_reviews_dec23": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_slice_reviews_dec23.md",
+          "blob_sha": "8336343f4ea1ad4135dc13d530ad48e46040d81a",
+          "kind": "scope_review"
+        }
+      }
+    },
+    "789": {
+      "pull_request": 789,
+      "commit": "c7e0ea7f77d1e1a2080900a573ef9137708312ae",
+      "sources": {
+        "wilson_clover_target_dec23": {
+          "path": "n1/research/november_majorana_transfer_20261201/wilson_clover_target_dec23.md",
+          "blob_sha": "b21239ae44a2950d8856b638c39e1534567d94a1",
+          "kind": "status_note"
+        },
+        "wilson_clover_mixed_dec23": {
+          "path": "n1/research/november_majorana_transfer_20261201/wilson_clover_mixed_dec23.md",
+          "blob_sha": "18452a17ff0ff05a5578bc91d9a829165fec69f8",
+          "kind": "proof_note"
+        },
+        "wilson_clover_bands_dec23": {
+          "path": "n1/research/november_majorana_transfer_20261201/wilson_clover_bands_dec23.md",
+          "blob_sha": "d11cd1025b18b61fc83243847462bb6d11fa8656",
+          "kind": "proof_note"
+        },
+        "wilson_clover_limits_dec23": {
+          "path": "n1/research/november_majorana_transfer_20261201/wilson_clover_limits_dec23.md",
+          "blob_sha": "b4111f81f8e88dc4396986478d59275fde86f28b",
+          "kind": "proof_note"
+        },
+        "wilson_clover_planes_dec23": {
+          "path": "n1/research/november_majorana_transfer_20261201/wilson_clover_planes_dec23.md",
+          "blob_sha": "4680a29d74770166edeb177ccaf229aaaa8f5302",
+          "kind": "proof_note"
+        },
+        "wilson_clover_entire_dec23": {
+          "path": "n1/research/november_majorana_transfer_20261201/wilson_clover_entire_dec23.md",
+          "blob_sha": "fec04dc9dc55e4f5bfffada5315fd75dbfbac5c0",
+          "kind": "proof_note"
+        },
+        "wilson_clover_volume_dec23": {
+          "path": "n1/research/november_majorana_transfer_20261201/wilson_clover_volume_dec23.md",
+          "blob_sha": "ddd7ce5f3b2777cde23055d116f09f37fd155125",
+          "kind": "proof_note"
+        },
+        "wilson_clover_crowded_dec23": {
+          "path": "n1/research/november_majorana_transfer_20261201/wilson_clover_crowded_dec23.md",
+          "blob_sha": "0da414983dcb37dd458b69f00756dbea38f551ef",
+          "kind": "proof_note"
+        },
+        "wilson_clover_current_dec23": {
+          "path": "n1/research/november_majorana_transfer_20261201/wilson_clover_current_dec23.md",
+          "blob_sha": "c3db76d8a65b2d9c1a6f1032d6eb3031e94305b8",
+          "kind": "proof_note"
+        },
+        "wilson_clover_reviews_dec23": {
+          "path": "n1/research/november_majorana_transfer_20261201/wilson_clover_reviews_dec23.md",
+          "blob_sha": "e0c8e7567538cc284b194a3b73952e891b74f010",
+          "kind": "scope_review"
+        }
+      }
+    },
+    "790": {
+      "pull_request": 790,
+      "commit": "28388eed1e3e7220d1abbae897dbc5e3afb4a705",
+      "sources": {
+        "overlap_clover_target_dec23": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_clover_target_dec23.md",
+          "blob_sha": "fe76f85c087579e8a32ea9deabfe34052bbbe72e",
+          "kind": "status_note"
+        },
+        "overlap_clover_projection_dec23": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_clover_projection_dec23.md",
+          "blob_sha": "bd63fd3dc1138e20718add8a0e7def448cfa7844",
+          "kind": "proof_note"
+        },
+        "overlap_clover_bands_dec23": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_clover_bands_dec23.md",
+          "blob_sha": "da49f1f817f34fd9c00be9e79abc1711144bc21a",
+          "kind": "proof_note"
+        },
+        "overlap_clover_chiral_dec23": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_clover_chiral_dec23.md",
+          "blob_sha": "87f33224fabb097aea870377130c82279c6a1c26",
+          "kind": "proof_note"
+        },
+        "overlap_clover_limits_dec23": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_clover_limits_dec23.md",
+          "blob_sha": "c2834d2c752bd5dc88558d8447b396e6eb5d6f54",
+          "kind": "proof_note"
+        },
+        "overlap_clover_reviews_dec23": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_clover_reviews_dec23.md",
+          "blob_sha": "d7f8dfe68cc99c3d3a231b752422ecf83c2efb62",
+          "kind": "scope_review"
+        }
+      }
+    }
+  },
+  "retained_references": {
+    "wilson_local_ward_dec23": "346eedd0689bf41c5c7cc1c4cfdad8554307ae9b:n1/research/november_majorana_transfer_20261201/wilson_local_ward_dec23.md",
+    "wilson_local_reviews_dec23": "346eedd0689bf41c5c7cc1c4cfdad8554307ae9b:n1/research/november_majorana_transfer_20261201/wilson_local_reviews_dec23.md",
+    "wilson_repeated_translation_dec23": "4803b3fe0dc3084250fa93c463795c1f52253fda:n1/research/november_majorana_transfer_20261201/wilson_repeated_translation_dec23.md",
+    "wilson_repeated_reviews_dec23": "4803b3fe0dc3084250fa93c463795c1f52253fda:n1/research/november_majorana_transfer_20261201/wilson_repeated_reviews_dec23.md"
+  },
+  "partial_evidence": [
+    {
+      "route": "wilson_majorana",
+      "atom": "B08.5",
+      "references": [
+        "wilson_marked_paths_law_dec23",
+        "wilson_marked_paths_threshold_dec23",
+        "wilson_marked_paths_reviews_dec23",
+        "wilson_clover_entire_dec23",
+        "wilson_clover_reviews_dec23"
+      ],
+      "reviewer": "/root/map111_wilson_scope",
+      "scope_section": "2",
+      "claim": "Selected ordered insertions relative to the actual trace norms and a local physical series through the additive search supply a source domain.",
+      "remainder": "Construct the critical parameters, local control and the renormalized soft coefficient on that domain."
+    },
+    {
+      "route": "wilson_majorana",
+      "atom": "C14.2",
+      "references": [
+        "wilson_subdivision_signed_dec23",
+        "wilson_subdivision_reviews_dec23",
+        "wilson_slice_local_dec23",
+        "wilson_slice_reflection_dec23",
+        "wilson_slice_reviews_dec23",
+        "wilson_clover_entire_dec23",
+        "wilson_clover_reviews_dec23"
+      ],
+      "reviewer": "/root/map111_wilson_scope",
+      "scope_section": "2",
+      "claim": "On cubes in the upper signed window the absolute cofactor bound takes the supremum over link-dependent rows before integration, including null sectors. For 2h ordinary rows of squared norm at most Ca the cost is A_N(Ca/d)^h. Local spectral and clover tests cover more masses. These go beyond the signed means on cylinders.",
+      "remainder": "Control the remaining low modes, normalization, actual blocking noise and all required physical norms at critical tuning."
+    },
+    {
+      "route": "wilson_majorana",
+      "atom": "D01.2",
+      "references": [
+        "wilson_slice_spectrum_dec23",
+        "wilson_slice_reflection_dec23",
+        "wilson_slice_reviews_dec23"
+      ],
+      "reviewer": "/root/map111_wilson_scope",
+      "scope_section": "2",
+      "claim": "The two thermal weights control bounded transfer-energy bands on shrinking spatial cells across the mass search. The local frame has a positive contact determinant and a separated bound.",
+      "remainder": "Prove convergence of the remaining renormalized two-point family and control its separated low-energy part on the physical trajectory."
+    },
+    {
+      "route": "wilson_majorana",
+      "atom": "D02.2",
+      "references": [
+        "wilson_thermal_rows_series_dec23",
+        "wilson_thermal_rows_limits_dec23",
+        "wilson_thermal_rows_reviews_dec23",
+        "wilson_effective_length_dec23",
+        "wilson_effective_reviews_dec23",
+        "wilson_clover_entire_dec23",
+        "wilson_clover_reviews_dec23"
+      ],
+      "reviewer": "/root/map111_wilson_scope",
+      "scope_section": "2",
+      "claim": "Independent monotone routes have all-degree bounds on the prescribed cylinder and common subsequences. Local scalar products with displacements and spinor coefficients also have fixed-order limits on the cap.",
+      "remainder": "Retain the switching counterexample for changing routings. Prove all remaining higher physical coefficients and saturation at the actual parameters."
+    },
+    {
+      "route": "wilson_majorana",
+      "atom": "D03.2.2",
+      "references": [
+        "wilson_slice_limits_dec23",
+        "wilson_slice_reviews_dec23",
+        "wilson_clover_entire_dec23",
+        "wilson_clover_reviews_dec23"
+      ],
+      "reviewer": "/root/map111_wilson_scope",
+      "scope_section": "2",
+      "claim": "Spatial gauge composites and commuting shifted clover products have compact-test estimates and limits beyond differentiated and undifferentiated gluino singlets.",
+      "remainder": "Supply the remaining renormalized gauge composites and derivatives."
+    },
+    {
+      "route": "wilson_majorana",
+      "atom": "D04.2",
+      "references": [],
+      "reviewer": "/root/map111_wilson_scope",
+      "scope_section": "2",
+      "claim": "The retained Wilson equation distributions give one subsequence for balanced elementary fields and bounded Wilson-loop cylinders. This distinct generator family alone supports the partial finding.",
+      "remainder": "Extend the common limit to the unrestricted ordinary surplus, other generators and renormalized distributions."
+    },
+    {
+      "route": "wilson_majorana",
+      "atom": "D06.2",
+      "references": [
+        "wilson_clover_entire_dec23",
+        "wilson_clover_reviews_dec23"
+      ],
+      "reviewer": "/root/map111_wilson_scope",
+      "scope_section": "2",
+      "claim": "Commuting scalar probes coupled to spinors on the whole mass cap have the full plane action at zero offset. Nonzero integer offsets retain only the stated discrete transformations.",
+      "remainder": "Prove continuous covariance for all fields, including symmetry-breaking channels and source mixing."
+    },
+    {
+      "route": "wilson_majorana",
+      "atom": "D07.2",
+      "references": [
+        "wilson_slice_reflection_dec23",
+        "wilson_slice_reviews_dec23",
+        "wilson_clover_entire_dec23",
+        "wilson_clover_reviews_dec23"
+      ],
+      "reviewer": "/root/map111_wilson_scope",
+      "scope_section": "2",
+      "claim": "Separate spatial patch functions and scalar products have positive reflected forms on the stated domains. Their quotient contains only the vacuum.",
+      "remainder": "Control all positive-time generators and cross terms, including the saturated sectors and limits of the target."
+    },
+    {
+      "route": "wilson_majorana",
+      "atom": "D10.2",
+      "references": [
+        "wilson_slice_reflection_dec23",
+        "wilson_slice_reviews_dec23",
+        "wilson_clover_limits_dec23",
+        "wilson_clover_reviews_dec23"
+      ],
+      "reviewer": "/root/map111_wilson_scope",
+      "scope_section": "2",
+      "claim": "Bounded nonlinear spatial patch fields have all three volume orders. The distinct polar and ray family has the stated restricted joint negative-mass volume range.",
+      "remainder": "Supply the common physical scale, generators, sectors, boundaries and uniform volume limits for the full theory."
+    },
+    {
+      "route": "wilson_majorana",
+      "atom": "E10.2",
+      "references": [
+        "wilson_equation_current_tensor_dec23",
+        "wilson_equation_current_interleaved_dec23",
+        "wilson_equation_current_minor_dec23",
+        "wilson_equation_current_reviews_dec23",
+        "wilson_clover_current_dec23",
+        "wilson_clover_reviews_dec23"
+      ],
+      "reviewer": "/root/map111_wilson_scope",
+      "scope_section": "2",
+      "claim": "Selected ordered gluino-equation insertions on a breaking next to the physical current include link-path dependence and the remaining pair. The six-plane test retains a contact pole beyond the gauge Hessian.",
+      "remainder": "Control both renormalized equations and arbitrary composite contacts."
+    },
+    {
+      "route": "wilson_majorana",
+      "atom": "E12.2",
+      "references": [
+        "wilson_local_ward_dec23",
+        "wilson_local_reviews_dec23",
+        "wilson_repeated_translation_dec23",
+        "wilson_repeated_reviews_dec23"
+      ],
+      "reviewer": "/root/map111_wilson_scope",
+      "scope_section": "2",
+      "claim": "The link tangent acts on contractions, paths and spectators in the first Ward combination. The transported bracket retains profile derivatives and gauge-link variation.",
+      "remainder": "Separate the individual variations and prove physical mixing, improvements and a spectator-independent transformation."
+    },
+    {
+      "route": "adjoint_overlap",
+      "atom": "C14.1",
+      "references": [
+        "overlap_thermal_boxes_rows_dec23",
+        "overlap_thermal_rows_frames_dec23",
+        "overlap_thermal_rows_reviews_dec23"
+      ],
+      "reviewer": "/root/map111_overlap_scope",
+      "scope_section": "3",
+      "claim": "The four-run and six-run rows with all equation paths allow at most one ordinary ternary row when m >= a beta^(-1/20).",
+      "remainder": "Bound pairs of two ordinary ternary rows, every ordinary multiplicity and the entire tail at one vanishing physical mass."
+    },
+    {
+      "route": "adjoint_overlap",
+      "atom": "C14.2",
+      "references": [
+        "overlap_massless_bands_dec23",
+        "overlap_massless_reviews_dec23",
+        "overlap_clover_chiral_dec23",
+        "overlap_clover_reviews_dec23"
+      ],
+      "reviewer": "/root/map111_overlap_scope",
+      "scope_section": "3",
+      "claim": "At zero mass the high block with a changed end is absolutely controlled for two surplus rows. The full reduction is relative on restricted volumes. Chiral variation holds at every degree on index zero or the stated kernel-rank restriction.",
+      "remainder": "Control opposite-chirality low contributions, charged saturation, joint noise and the complete normalized critical estimate."
+    },
+    {
+      "route": "adjoint_overlap",
+      "atom": "C18",
+      "references": [
+        "overlap_massless_boxes_dec23",
+        "overlap_massless_state_dec23",
+        "overlap_massless_reviews_dec23"
+      ],
+      "reviewer": "/root/map111_overlap_scope",
+      "scope_section": "3",
+      "claim": "The original pressure, entropy and fixed-cutoff marginals control the extensive vacuum contribution and local gauge readings, including the massless sea.",
+      "remainder": "Prove uniform normalized physical-source bounds through the actual induction without an exponential volume loss."
+    },
+    {
+      "route": "adjoint_overlap",
+      "atom": "D01.2",
+      "references": [],
+      "reviewer": "/root/map111_overlap_scope",
+      "scope_section": "3",
+      "claim": "The retained same-Weyl pair proof covers physical rows with the actual blocking contact and arbitrary spectral bands at zero mass outside the tensor and ray tests.",
+      "remainder": "Establish the remaining renormalized family, in particular opposite-Weyl propagation on the common physical trajectory."
+    },
+    {
+      "route": "adjoint_overlap",
+      "atom": "D04.2",
+      "references": [],
+      "reviewer": "/root/map111_overlap_scope",
+      "scope_section": "3",
+      "claim": "The retained massless nested-grid gauge cylinders and balanced equation coefficients alone supply the distinct projectively consistent common subsequence.",
+      "remainder": "Include unbalanced terms and all remaining renormalized generators with the required extension and adjoint identities."
+    },
+    {
+      "route": "adjoint_overlap",
+      "atom": "D06.2",
+      "references": [
+        "overlap_slice_limits_dec23",
+        "overlap_slice_reviews_dec23"
+      ],
+      "reviewer": "/root/map111_overlap_scope",
+      "scope_section": "3",
+      "claim": "Continuous translations on the massless translated gauge cylinders and balanced equations, and the separate four-species frame spin law, cover further generators. The spatial species are internal labels there.",
+      "remainder": "Prove covariance of the full common hierarchy, including anisotropy and source mixing."
+    },
+    {
+      "route": "adjoint_overlap",
+      "atom": "D07.2",
+      "references": [
+        "overlap_slice_limits_dec23",
+        "overlap_slice_reviews_dec23"
+      ],
+      "reviewer": "/root/map111_overlap_scope",
+      "scope_section": "3",
+      "claim": "The distinct spatial Gram–Schmidt frame and first face have strictly positive-time odd and even representatives on the positive mass window and a rank-one reflected form. The retained massless spatial dictionary has a common smearing.",
+      "remainder": "Supply the mixed spatial-frame and six-plane tests and unrestricted massless saturated reflection on one hierarchy."
+    },
+    {
+      "route": "adjoint_overlap",
+      "atom": "D10.2",
+      "references": [
+        "overlap_slice_limits_dec23",
+        "overlap_slice_reviews_dec23",
+        "overlap_thermal_boxes_state_dec23",
+        "overlap_thermal_boxes_rows_dec23",
+        "overlap_thermal_rows_reviews_dec23"
+      ],
+      "reviewer": "/root/map111_overlap_scope",
+      "scope_section": "3",
+      "claim": "The spatial frame and the separately controlled four-run, six-run and restricted ternary families have volume limits with compatible parameters m = a beta^(-1/40). There is no joint theorem with the new clovers. Retain also the massless translated cylinder subsequence.",
+      "remainder": "Prove joint cross terms, scale matching, prescribed physical boundaries and the full four-space hierarchy with uniform estimates."
+    }
+  ],
+  "decisions": [
+    {
+      "route": "wilson_majorana",
+      "atom": "C14.1",
+      "packet": "777",
+      "references": [
+        "wilson_thermal_rows_target_dec23",
+        "wilson_thermal_rows_paths_dec23",
+        "wilson_thermal_rows_series_dec23",
+        "wilson_thermal_rows_frames_dec23",
+        "wilson_thermal_rows_reviews_dec23",
+        "wilson_effective_length_dec23",
+        "wilson_effective_reviews_dec23"
+      ],
+      "reference_sections": {},
+      "scope_section": "2 and 4",
+      "reviewer": "/root/map111_wilson_scope",
+      "finding": "The actual descending ternary mean and two independent path prescriptions at arbitrary fixed nested resolutions obey the signed all-degree site bound. The joint terminal density keeps shared connector products, all ordinary excesses and every prescribed gauge marginal. The error is bounded by C_R(a B^8 + a P + 1/P).",
+      "hypotheses": [
+        "Original signed thermal Wilson integral Z_1 with negative Majorana exponent and the specified charge divisor.",
+        "Periodic gauge and spatial spin, antiperiodic time, original physical site powers and ordered equation correction, compact supports, both chiralities and undivided coefficients.",
+        "For N=36·3^(6j), a=(36·3^(5j))^(-1), beta=4 log N and |m| <= 1/2592 take L_1=N ceil(L_*(N)/N), L_*(N)=ceil(exp(4 N^(26N))).",
+        "Bound both sums of tag radii at each site, use distinct labels at every degree and retain repetitions, coincidences, subdivisions, saturated and surplus coefficients."
+      ],
+      "excluded": "No unrestricted routing limit, independent blocking noise, equal-sided sign comparison inside the full search, critical tuning or physical source-integrability closure.",
+      "next": "Control the remaining low modes, normalization, actual blocking noise and all required physical norms at critical tuning."
+    },
+    {
+      "route": "wilson_majorana",
+      "atom": "D01.1",
+      "packet": "789",
+      "references": [
+        "wilson_clover_target_dec23",
+        "wilson_clover_reviews_dec23",
+        "wilson_clover_limits_dec23",
+        "wilson_clover_planes_dec23",
+        "wilson_clover_mixed_dec23",
+        "wilson_clover_bands_dec23"
+      ],
+      "reference_sections": {},
+      "scope_section": "2 and 4",
+      "reviewer": "/root/map111_wilson_scope",
+      "finding": "The ordinary two-row cofactor measure on the actual singular values has vanishing absolute variation in vacuum units. The mixed pair has the signed tensor and anchor contact. Corrected equation pairs and local-to-ray terms have their stated limits, including coincidences.",
+      "hypotheses": [
+        "Original signed thermal Wilson integral Z_1 with negative Majorana exponent and the specified charge divisor.",
+        "Periodic gauge and spatial spin, antiperiodic time, original physical site powers and ordered equation correction, compact supports, both chiralities and undivided coefficients.",
+        "On signed cubes a=(36·3^j)^(-1), N=36·3^i, j <= i <= C_0 j with C_0 fixed, beta=4 log(1/a) and -h_0+d <= m <= 0 from the target.",
+        "Resolve sharp bands before gauge integration and retain multiplicities, the kernel, all six linear and polar columns, arbitrary fixed ray directions, joint tests and bounded graph observations."
+      ],
+      "excluded": "No general renormalized low-energy estimate, nonzero separated excitation or full physical trajectory.",
+      "next": "Prove convergence of the remaining renormalized two-point family and control its separated low-energy part on the physical trajectory."
+    },
+    {
+      "route": "wilson_majorana",
+      "atom": "D04.1",
+      "packet": "789",
+      "references": [
+        "wilson_clover_target_dec23",
+        "wilson_clover_reviews_dec23",
+        "wilson_clover_limits_dec23",
+        "wilson_clover_planes_dec23",
+        "wilson_clover_mixed_dec23",
+        "wilson_clover_bands_dec23",
+        "wilson_clover_entire_dec23"
+      ],
+      "reference_sections": {},
+      "scope_section": "2 and 4",
+      "reviewer": "/root/map111_wilson_scope",
+      "finding": "The whole exterior sum converges in absolute spectral-list variation at arbitrary fixed total radius. Doubling the radius bounds tails geometrically. Countable summable lists and fixed-degree smooth joint extensions give one consistent normalized functional.",
+      "hypotheses": [
+        "Original signed thermal Wilson integral Z_1 with negative Majorana exponent and the specified charge divisor.",
+        "Periodic gauge and spatial spin, antiperiodic time, original physical site powers and ordered equation correction, compact supports, both chiralities and undivided coefficients.",
+        "On signed cubes a=(36·3^j)^(-1), N=36·3^i, j <= i <= C_0 j with C_0 fixed, beta=4 log(1/a) and -h_0+d <= m <= 0 from the target.",
+        "Preserve repeated singular labels, large local columns and saturation. Check graded permutations, conjugation, adjoint order, overlapping lists and graph subdivision."
+      ],
+      "excluded": "No extension to the remaining generators or proof of a common unrestricted renormalized hierarchy.",
+      "next": "Extend the common limit to the unrestricted ordinary surplus, other generators and renormalized distributions."
+    },
+    {
+      "route": "wilson_majorana",
+      "atom": "D06.1",
+      "packet": "789",
+      "references": [
+        "wilson_clover_target_dec23",
+        "wilson_clover_reviews_dec23",
+        "wilson_clover_limits_dec23",
+        "wilson_clover_planes_dec23",
+        "wilson_clover_mixed_dec23",
+        "wilson_clover_bands_dec23"
+      ],
+      "reference_sections": {},
+      "scope_section": "2 and 4",
+      "reviewer": "/root/map111_wilson_scope",
+      "finding": "The mixed response is a positive-definite two-type matrix times the Euclidean plane metric. The limiting words have continuous translations and Spin(4) covariance with the spinor and two-form actions, also on electric-magnetic rotations.",
+      "hypotheses": [
+        "Original signed thermal Wilson integral Z_1 with negative Majorana exponent and the specified charge divisor.",
+        "Periodic gauge and spatial spin, antiperiodic time, original physical site powers and ordered equation correction, compact supports, both chiralities and undivided coefficients.",
+        "On signed cubes a=(36·3^j)^(-1), N=36·3^i, j <= i <= C_0 j with C_0 fixed, beta=4 log(1/a) and -h_0+d <= m <= 0 from the target.",
+        "Keep the off-diagonal type coefficient, zero complementary-plane response, rank-loss convention and the joint motion of anchors, graph, profiles and rays."
+      ],
+      "excluded": "No removal of every symmetry-breaking channel, physical source mixing or covariance on all generators.",
+      "next": "Prove continuous covariance for all fields, including symmetry-breaking channels and source mixing."
+    },
+    {
+      "route": "wilson_majorana",
+      "atom": "D07.1",
+      "packet": "789",
+      "references": [
+        "wilson_clover_target_dec23",
+        "wilson_clover_reviews_dec23",
+        "wilson_clover_limits_dec23",
+        "wilson_clover_planes_dec23",
+        "wilson_clover_mixed_dec23",
+        "wilson_clover_bands_dec23"
+      ],
+      "reference_sections": {},
+      "scope_section": "2 and 4",
+      "reviewer": "/root/map111_wilson_scope",
+      "finding": "Strict positive-time representatives have the stated limiting reflected matrices for all finite linear combinations. Reversal and spin charge signs cancel, electric signs pair and the matrix factors through the vacuum with all odd words null.",
+      "hypotheses": [
+        "Original signed thermal Wilson integral Z_1 with negative Majorana exponent and the specified charge divisor.",
+        "Periodic gauge and spatial spin, antiperiodic time, original physical site powers and ordered equation correction, compact supports, both chiralities and undivided coefficients.",
+        "On signed cubes a=(36·3^j)^(-1), N=36·3^i, j <= i <= C_0 j with C_0 fixed, beta=4 log(1/a) and -h_0+d <= m <= 0 from the target.",
+        "Separate supports from the reflection plane and the opposite seam. Use the actual local stencil and corrections."
+      ],
+      "excluded": "The quotient is one-dimensional. No excitation, full massless positivity, physical reconstruction or gap.",
+      "next": "Control all positive-time generators and cross terms, including the saturated sectors and limits of the target."
+    },
+    {
+      "route": "wilson_majorana",
+      "atom": "D10.1",
+      "packet": "789",
+      "references": [
+        "wilson_clover_reviews_dec23",
+        "wilson_clover_crowded_dec23",
+        "wilson_clover_volume_dec23",
+        "wilson_clover_entire_dec23"
+      ],
+      "reference_sections": {},
+      "scope_section": "2 and 4",
+      "reviewer": "/root/map111_wilson_scope",
+      "finding": "Unmarked linear local spinors in every plane have uniform distribution bounds on arbitrarily large surrounding cubes. Joint, spacing-first and volume-first limits agree for all allowed common volume subsequences.",
+      "hypotheses": [
+        "Original signed thermal Wilson integral Z_1 with negative Majorana exponent and the specified charge divisor.",
+        "Periodic gauge and spatial spin, antiperiodic time, original physical site powers and ordered equation correction, compact supports, both chiralities and undivided coefficients.",
+        "Use a=(36·3^j)^(-1), N=36·3^i for all i >= j, beta=4 log(1/a) and |m| <= 1/2592.",
+        "Take zero displacement, every fixed degree, the original contacts and one set of bare parameters at each spacing. Use a common dense test list for the subsequence."
+      ],
+      "excluded": "No fixed-spacing uniqueness, arbitrary sharp filters in the volume-first assertion or full hierarchy at fixed physical scale.",
+      "next": "Supply the common physical scale, generators, sectors, boundaries and uniform volume limits for the full theory."
+    },
+    {
+      "route": "adjoint_overlap",
+      "atom": "D01.1",
+      "packet": "790",
+      "references": [
+        "overlap_clover_target_dec23",
+        "overlap_clover_reviews_dec23",
+        "overlap_clover_limits_dec23",
+        "overlap_clover_projection_dec23",
+        "overlap_clover_bands_dec23",
+        "overlap_clover_chiral_dec23"
+      ],
+      "reference_sections": {},
+      "scope_section": "3 and 4",
+      "reviewer": "/root/map111_overlap_scope",
+      "finding": "The ordinary two-row cofactor measure on the actual singular values has vanishing absolute variation in vacuum units. The mixed pair has the signed tensor and anchor contact. Corrected equation pairs and local-to-ray terms have their stated limits, including coincidences.",
+      "hypotheses": [
+        "Original positive-exponent adjoint half overlap with the gauge convolution, Z_m, spacing a=(32·3^j)^(-1), N=32·3^i and logarithmic coupling. Use a beta^(-1/40) <= m <= 1, for instance m=a beta^(-1/40).",
+        "Periodic gauge and spatial spin, antiperiodic time, original physical site powers and ordered equation correction, compact supports, both chiralities and undivided coefficients.",
+        "Use each i >= j+c_0 surrounding the compact lift. Keep the positive mass in action, insertions and denominator.",
+        "Resolve sharp bands before gauge integration and retain multiplicities, the kernel, all six linear and polar columns, arbitrary fixed ray directions, joint tests and bounded graph observations."
+      ],
+      "excluded": "No general renormalized low-energy estimate, nonzero separated excitation or full physical trajectory.",
+      "next": "Establish the remaining renormalized family, in particular opposite-Weyl propagation on the common physical trajectory."
+    },
+    {
+      "route": "adjoint_overlap",
+      "atom": "D04.1",
+      "packet": "790",
+      "references": [
+        "overlap_clover_target_dec23",
+        "overlap_clover_reviews_dec23",
+        "overlap_clover_limits_dec23",
+        "overlap_clover_projection_dec23",
+        "overlap_clover_bands_dec23",
+        "overlap_clover_chiral_dec23"
+      ],
+      "reference_sections": {},
+      "scope_section": "3 and 4",
+      "reviewer": "/root/map111_overlap_scope",
+      "finding": "The whole exterior sum converges in absolute spectral-list variation at arbitrary fixed total radius. Doubling the radius bounds tails geometrically. Countable summable lists and fixed-degree smooth joint extensions give one consistent normalized functional.",
+      "hypotheses": [
+        "Original positive-exponent adjoint half overlap with the gauge convolution, Z_m, spacing a=(32·3^j)^(-1), N=32·3^i and logarithmic coupling. Use a beta^(-1/40) <= m <= 1, for instance m=a beta^(-1/40).",
+        "Periodic gauge and spatial spin, antiperiodic time, original physical site powers and ordered equation correction, compact supports, both chiralities and undivided coefficients.",
+        "Use each i >= j+c_0 surrounding the compact lift. Keep the positive mass in action, insertions and denominator.",
+        "Preserve repeated singular labels, large local columns and saturation. Check graded permutations, conjugation, adjoint order, overlapping lists and graph subdivision."
+      ],
+      "excluded": "No extension to the remaining generators or proof of a common unrestricted renormalized hierarchy.",
+      "next": "Include unbalanced terms and all remaining renormalized generators with the required extension and adjoint identities."
+    },
+    {
+      "route": "adjoint_overlap",
+      "atom": "D06.1",
+      "packet": "790",
+      "references": [
+        "overlap_clover_target_dec23",
+        "overlap_clover_reviews_dec23",
+        "overlap_clover_limits_dec23",
+        "overlap_clover_projection_dec23",
+        "overlap_clover_bands_dec23",
+        "overlap_clover_chiral_dec23"
+      ],
+      "reference_sections": {},
+      "scope_section": "3 and 4",
+      "reviewer": "/root/map111_overlap_scope",
+      "finding": "The mixed response is a positive-definite two-type matrix times the Euclidean plane metric. The limiting words have continuous translations and Spin(4) covariance with the spinor and two-form actions, also on electric-magnetic rotations.",
+      "hypotheses": [
+        "Original positive-exponent adjoint half overlap with the gauge convolution, Z_m, spacing a=(32·3^j)^(-1), N=32·3^i and logarithmic coupling. Use a beta^(-1/40) <= m <= 1, for instance m=a beta^(-1/40).",
+        "Periodic gauge and spatial spin, antiperiodic time, original physical site powers and ordered equation correction, compact supports, both chiralities and undivided coefficients.",
+        "Use each i >= j+c_0 surrounding the compact lift. Keep the positive mass in action, insertions and denominator.",
+        "Keep the off-diagonal type coefficient, zero complementary-plane response, rank-loss convention and the joint motion of anchors, graph, profiles and rays."
+      ],
+      "excluded": "No removal of every symmetry-breaking channel, physical source mixing or covariance on all generators.",
+      "next": "Prove covariance of the full common hierarchy, including anisotropy and source mixing."
+    },
+    {
+      "route": "adjoint_overlap",
+      "atom": "D07.1",
+      "packet": "790",
+      "references": [
+        "overlap_clover_target_dec23",
+        "overlap_clover_reviews_dec23",
+        "overlap_clover_limits_dec23",
+        "overlap_clover_projection_dec23",
+        "overlap_clover_bands_dec23",
+        "overlap_clover_chiral_dec23"
+      ],
+      "reference_sections": {},
+      "scope_section": "3 and 4",
+      "reviewer": "/root/map111_overlap_scope",
+      "finding": "Strict positive-time representatives have the stated limiting reflected matrices for all finite linear combinations. Reversal and spin charge signs cancel, electric signs pair and the matrix factors through the vacuum with all odd words null.",
+      "hypotheses": [
+        "Original positive-exponent adjoint half overlap with the gauge convolution, Z_m, spacing a=(32·3^j)^(-1), N=32·3^i and logarithmic coupling. Use a beta^(-1/40) <= m <= 1, for instance m=a beta^(-1/40).",
+        "Periodic gauge and spatial spin, antiperiodic time, original physical site powers and ordered equation correction, compact supports, both chiralities and undivided coefficients.",
+        "Use each i >= j+c_0 surrounding the compact lift. Keep the positive mass in action, insertions and denominator.",
+        "Separate supports from the reflection plane and the opposite seam. Truncate the sign only in the insertions and corrections and bound the discarded tails at the positive mass."
+      ],
+      "excluded": "The quotient is one-dimensional. No excitation, full massless positivity, physical reconstruction or gap.",
+      "next": "Supply the mixed spatial-frame and six-plane tests and unrestricted massless saturated reflection on one hierarchy."
+    },
+    {
+      "route": "adjoint_overlap",
+      "atom": "D10.1",
+      "packet": "790",
+      "references": [
+        "overlap_clover_reviews_dec23",
+        "overlap_clover_target_dec23",
+        "overlap_clover_bands_dec23",
+        "overlap_clover_projection_dec23",
+        "overlap_clover_limits_dec23"
+      ],
+      "reference_sections": {},
+      "scope_section": "3 and 4",
+      "reviewer": "/root/map111_overlap_scope",
+      "finding": "Unmarked linear local spinors in every plane have uniform distribution bounds on arbitrarily large surrounding cubes. Joint, spacing-first and volume-first limits agree for all allowed common volume subsequences.",
+      "hypotheses": [
+        "Original positive-exponent adjoint half overlap with the gauge convolution, Z_m, spacing a=(32·3^j)^(-1), N=32·3^i and logarithmic coupling. Use a beta^(-1/40) <= m <= 1, for instance m=a beta^(-1/40).",
+        "Periodic gauge and spatial spin, antiperiodic time, original physical site powers and ordered equation correction, compact supports, both chiralities and undivided coefficients.",
+        "Use each i >= j+c_0 surrounding the compact lift. Keep the positive mass in action, insertions and denominator.",
+        "Take zero displacement, every fixed degree, the original contacts and one set of bare parameters at each spacing. Use a common dense test list for the subsequence."
+      ],
+      "excluded": "No fixed-spacing uniqueness, arbitrary sharp filters in the volume-first assertion or full hierarchy at fixed physical scale.",
+      "next": "Prove joint cross terms, scale matching, prescribed physical boundaries and the full four-space hierarchy with uniform estimates."
+    }
+  ]
+}

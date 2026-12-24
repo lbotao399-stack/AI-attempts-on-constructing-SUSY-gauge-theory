@@ -131,18 +131,24 @@ def grade_label(value):
     return str(value.numerator) if value.denominator == 1 else f'{value.numerator}/{value.denominator}'
 
 
-def on_main(state, sources):
+def historical_on_main(state, sources):
+    # Maps through 1.10 counted a credited record with no references.
     return all(sources[ref['source']]['availability'] == 'assessed_main'
                for ref in state['closure_evidence'])
 
 
-def route_credit(milestone, route, sources, main_only=False, graded=False):
+def on_main(state, sources):
+    return bool(state['closure_evidence']) and historical_on_main(state, sources)
+
+
+def route_credit(milestone, route, sources, main_only=False, graded=False, *, frozen_availability=False):
     """Whole weight of complete atoms, or weight times grade under graded_v1."""
     total = Fraction(0)
     for part, weight in atomic_entries(milestone):
         state = part['routes'][route]
         factor = grade_of(state) if graded else Fraction(int(state['status'] == 'complete'))
-        if factor and (not main_only or on_main(state, sources)):
+        available = historical_on_main if frozen_availability else on_main
+        if factor and (not main_only or available(state, sources)):
             total += weight * factor
     return total
 
@@ -429,6 +435,8 @@ def validate_overlap_route_revision(ledger):
 
 
 def validate(ledger):
+    if ledger.get('map_version') == '1.11.0':
+        return validate_spectral_sources(ledger)
     if ledger.get('map_version') == '1.10.0':
         return validate_ordered_ward(ledger)
     if ledger.get('map_version') == '1.9.0':
@@ -1156,7 +1164,8 @@ def apply_physical_decisions(ledger, plan, ids, review):
         route, atom, packet = entry['route'], entry['atom'], entry['packet']
         part, weight = nodes[atom]
         state = part['routes'][route]
-        if state['status'] != 'partial' or grade_of(state) != Fraction(1, 2) or not on_main(state, sources):
+        available = on_main if 'partial_evidence' in plan else historical_on_main
+        if state['status'] != 'partial' or grade_of(state) != Fraction(1, 2) or not available(state, sources):
             raise ValueError('expected one previously partial main-available leaf: ' + route + ':' + atom)
         proof = plan['packets'][packet]['commit']
         keys = entry.get('references') or [packet + '_' + section + '_dec23' for section in entry['sections']]
@@ -1324,6 +1333,110 @@ def ward_plan():
     return pinned_document(HERE / 'ordered_ward_1_10.json', WARD_PLAN)
 
 
+SPECTRAL_BASE = HERE / 'history/map_1_10_0'
+SPECTRAL_PINS = {
+    'ledger.json': '50548c95a75b0d77e6e10754851c40175723cd47',
+    'assessment.json': '91c3949c33e68249382b01a0407102ee55e66b70',
+    'project.json': 'ed1eb50fe0d2e840269247accdbd6d734242f7b2',
+}
+SPECTRAL_PLAN = '046f7bfc8a9d935daf93cfcbb5a3f40860236d42'
+SPECTRAL_CODE_REVIEW = None
+ACTIVE_ROUTES = ('wilson_majorana', 'adjoint_overlap')
+
+
+def spectral_baseline(name):
+    return pinned_document(SPECTRAL_BASE / name, SPECTRAL_PINS[name])
+
+
+def spectral_plan():
+    return pinned_document(HERE / 'spectral_sources_1_11.json', SPECTRAL_PLAN)
+
+
+def spectral_sources_ledger(with_proofs=True, *, references_only=False):
+    return refined_ledger(
+        with_proofs, spectral_baseline, SPECTRAL_PINS, spectral_plan(), SPECTRAL_PLAN,
+        SPECTRAL_CODE_REVIEW, '1.11.0', 'spectral_sources',
+        ' Map 1.11.0 separates nested means, spectral measures, simultaneous series, tensor '
+        'covariance, positive-time words and volume orders. Native records remain historical.',
+        references_only=references_only)
+
+
+def direct_evidence_audit(ledger):
+    """Count each positive-grade leaf once, including fractional nested budgets."""
+    sources = {s['id']: s for s in ledger['evidence']}
+    results = {}
+    for route in (r['id'] for r in ledger['routes']):
+        gaps = {'empty': {}, 'no_proof_note': {}}
+        for item in ledger['milestones']:
+            for leaf, weight in atomic_entries(item):
+                state = leaf['routes'][route]
+                credit = grade_of(state) * weight
+                if not credit:
+                    continue
+                kinds = {sources[r['source']]['kind'] for r in state['closure_evidence']}
+                if not kinds:
+                    gaps['empty'][leaf['id']] = credit
+                if 'proof_note' not in kinds:
+                    gaps['no_proof_note'][leaf['id']] = credit
+        results[route] = {k: {'atoms': sorted(v), 'credit': rational_record(sum(v.values(), Fraction()))}
+                          for k, v in gaps.items()}
+    return results
+
+
+def require_direct_proofs(ledger):
+    audit = direct_evidence_audit(ledger)
+    for route in ACTIVE_ROUTES:
+        if audit[route]['no_proof_note']['atoms']:
+            raise ValueError('positive grade without direct analytic evidence on ' + route)
+    return audit
+
+
+def prepare_spectral_evidence(ledger, plan, ids, review):
+    """Append the separately reviewed partial basis. Preserve all old evidence and grades."""
+    sources = {s['id']: s for s in ledger['evidence']}
+    for key, source in plan['retained_references'].items():
+        item = sources[source]
+        if (item['availability'] != 'assessed_main' or key in ids
+                or git_blob((HERE.parents[1] / item['path']).read_bytes()) != item['blob_sha']):
+            raise ValueError('invalid retained source ' + key)
+        ids[key] = source
+    nodes = {p['id']: p for m in ledger['milestones'] for p, _ in atomic_entries(m)}
+    seen = set()
+    for entry in plan['partial_evidence'] + plan['decisions']:
+        atom, route = entry['atom'], entry['route']
+        if (route, atom) in seen or route not in ACTIVE_ROUTES:
+            raise ValueError('duplicate or inactive evidence decision')
+        seen.add((route, atom))
+        state = nodes[atom]['routes'][route]
+        if state['status'] != 'partial' or 'grade' in state:
+            raise ValueError('expected a default partial before adding references')
+        refs = state['closure_evidence']
+        held = {r['source'] for r in refs}
+        for key in entry['references']:
+            if not key.startswith('overlap_' if route == 'adjoint_overlap' else 'wilson_'):
+                raise ValueError('other route used for source ' + key)
+            if ids[key] not in held:
+                refs.append({'source': ids[key], 'sections': 'Full note',
+                             'scope': atom + ' within its stated mass and volume domain only.'})
+                held.add(ids[key])
+        refs.append({'source': review, 'sections': entry['scope_section'],
+                     'scope': 'Independent decision on ' + route + ' ' + atom + '.'})
+        if 'claim' in entry:
+            state['closure_note'] = entry['claim']
+            state['remaining_condition'] = entry['remainder']
+            state['next_action'] = entry['remainder']
+            state['excluded_claims'].append('This partial result leaves the following work. ' + entry['remainder'])
+            state['hypothesis_checks'].append(
+                'Use only the cited family on its own regulator, mass and periods. See scope section '
+                + entry['scope_section'] + ' and the evidence schedule.')
+        if not on_main(state, sources) or not any(sources[r['source']]['kind'] == 'proof_note' for r in refs):
+            raise ValueError('missing direct main proof on ' + atom)
+    if not {(r, mid + suffix) for r in ACTIVE_ROUTES for mid in plan['criteria']
+            for suffix in ('.1', '.2')} <= seen:
+        raise ValueError('missing review of an inherited split state')
+    require_direct_proofs(ledger)
+
+
 def local_products_ledger(with_proofs=True):
     return refined_ledger(
         with_proofs, product_baseline, PRODUCT_PINS, product_plan(), PRODUCT_PLAN, PRODUCT_CODE_REVIEW,
@@ -1338,7 +1451,8 @@ def ordered_ward_ledger(with_proofs=True):
         'breakings, local displacement, the bracket comparison and joint ordered responses.')
 
 
-def refined_ledger(with_proofs, baseline, pins, plan, plan_blob, receipt, version, name, scope):
+def refined_ledger(with_proofs, baseline, pins, plan, plan_blob, receipt, version, name, scope,
+                   *, references_only=False):
     """Replay a reviewed predecessor before applying any new proof decisions."""
     ledger = baseline('ledger.json')
     old = baseline('assessment.json')
@@ -1373,6 +1487,10 @@ def refined_ledger(with_proofs, baseline, pins, plan, plan_blob, receipt, versio
     review = ids[name + '_scope_' + suffix]
     revision.update(criteria=ids[name + '_' + suffix], scope_review=review,
                     criterion_reviewer=plan['criterion_reviewer'])
+    if version == '1.11.0':
+        prepare_spectral_evidence(ledger, plan, ids, review)
+        if references_only:
+            return ledger
     apply_physical_decisions(ledger, plan, ids, review)
     if receipt is not None:
         revision.update(review_status='accepted', distinct_code_review='accepted',
@@ -1390,6 +1508,12 @@ def validate_ordered_ward(ledger):
     return validate_refinement(
         ledger, WARD_BASE, ward_baseline, validate_local_products, ward_plan,
         ordered_ward_ledger, WARD_CODE_REVIEW, 'ward', 'local_products_assessment_pin_1_9.json')
+
+
+def validate_spectral_sources(ledger):
+    return validate_refinement(
+        ledger, SPECTRAL_BASE, spectral_baseline, validate_ordered_ward, spectral_plan,
+        spectral_sources_ledger, SPECTRAL_CODE_REVIEW, 'spectral', 'ordered_ward_assessment_pin_1_10.json')
 
 
 def validate_refinement(ledger, folder, baseline, validate_prior, read_plan, replay, receipt, kind, proof):
@@ -1418,8 +1542,22 @@ def validate_refinement(ledger, folder, baseline, validate_prior, read_plan, rep
             for item in packet['sources'].values():
                 if git_blob((root / item['path']).read_bytes()) != item['blob_sha']:
                     raise ValueError('reviewed evidence changed: ' + item['path'])
-        neutral = assess_graded(replay(False))
+        neutral = assess_graded(replay(False), frozen_availability=True)
         after = assess_graded(ledger)
+        if kind == 'spectral':
+            prepared = replay(references_only=True)
+            check = assess_graded(prepared)
+            for key in ('route_scores', 'main_only_route_scores', 'route_credit_breakdown', 'categories',
+                        'cross_route_coverage', 'main_only_cross_route_coverage', 'atomic_status_counts',
+                        'grade_counts', 'refined_milestones', 'status_counts'):
+                if neutral[key] != check[key]:
+                    raise ValueError('evidence-only step affected ' + key)
+            if receipt is not None and receipt['reviewer'] != '/root/map111_implementation':
+                raise ValueError('unexpected spectral implementation reviewer')
+            audit = after['direct_evidence_audit']
+            for route in ACTIVE_ROUTES:
+                if audit['live'][route]['no_proof_note']['atoms']:
+                    raise ValueError('direct proof missing on ' + route)
         for key in ('route_scores', 'main_only_route_scores', 'route_credit_breakdown', 'status_counts',
                     'cross_route_coverage', 'main_only_cross_route_coverage', 'headline_score',
                     'main_only_headline_score', 'explicit_grade_count'):
@@ -1462,8 +1600,11 @@ def validate_refinement(ledger, folder, baseline, validate_prior, read_plan, rep
         return [kind + ' refinement: ' + str(exc)]
 
 
-def assess_graded(ledger):
+def assess_graded(ledger, *, frozen_availability=False):
     """Route score = sum of weight x grade over atomic route records (graded_v1)."""
+    spectral = ledger['map_version'] == '1.11.0'
+    if spectral and not frozen_availability:
+        direct = require_direct_proofs(ledger)
     view = legacy_view(ledger)
     legacy = assess(view)
     sources = {s['id']: s for s in ledger['evidence']}
@@ -1494,7 +1635,8 @@ def assess_graded(ledger):
                     if state['status'] == 'complete':
                         completed[route] += weight
                     best = max(best, grade)
-                    if on_main(state, sources):
+                    live = spectral and not frozen_availability and route in ACTIVE_ROUTES
+                    if (on_main if live else historical_on_main)(state, sources):
                         merged[route] += credit
                         best_main = max(best_main, grade)
                 coverage += weight * best
@@ -1545,6 +1687,13 @@ def assess_graded(ledger):
     if 'assessment_updates' in legacy:
         result['assessment_updates'] = legacy['assessment_updates']
     predecessors = {'1.8.0': physical_baseline, '1.9.0': product_baseline, '1.10.0': ward_baseline}
+    predecessors['1.11.0'] = spectral_baseline
+    if spectral and not frozen_availability:
+        result['direct_evidence_audit'] = {
+            'active_routes': list(ACTIVE_ROUTES),
+            'historical_routes': [r for r in routes if r not in ACTIVE_ROUTES],
+            'frozen': direct_evidence_audit(spectral_baseline('ledger.json')), 'live': direct,
+        }
     if ledger['map_version'] in predecessors:
         # Keep historical parent reassessments intact. Audit only the current increment here.
         previous = predecessors[ledger['map_version']]
@@ -1574,8 +1723,8 @@ def assess_graded(ledger):
             changes.append({'route': route, 'atom': part['id'], 'weight': weight,
                             'previous_status': before['status'], 'status': state['status'],
                             'previous_grade': grade_of(before), 'grade': grade_of(state),
-                            'previous_main_only': on_main(before, original_sources),
-                            'main_only': on_main(state, sources),
+                            'previous_main_only': historical_on_main(before, original_sources),
+                            'main_only': historical_on_main(state, sources),
                             'scope_review': state.get('completion_status_review') or state['partial_status_review']})
         result['graded_status_reassessments'] = changes
     if 'main_publication' in ledger:
@@ -1794,6 +1943,11 @@ def render_catalog(ledger, result):
         elif ledger['map_version'] == '1.6.0':
             out[-2] = ('[Frozen map 1.5.0 assessment](history/map_1_5_0/assessment.json) · '
                        '[Independent overlap route and baseline](overlap_route_1_6.md)')
+        elif ledger['map_version'] == '1.11.0':
+            out[-2] = ('[Frozen map 1.10.0](history/map_1_10_0/assessment.json) · '
+                       '[Physical means and tensor criteria](spectral_sources_1_11.md) · '
+                       '[Independent decisions](spectral_sources_scope_1_11.md). '
+                       'Native records retain historical availability.')
         elif ledger['map_version'] == '1.10.0':
             out[-2] = ('[Frozen map 1.9.0](history/map_1_9_0/assessment.json) · '
                        '[Ordered Ward criteria](ordered_ward_1_10.md) · '
@@ -1824,7 +1978,8 @@ def render_catalog(ledger, result):
                     availability = 'Not closed'
                 elif include_grades and 'credit_parts' not in m and not state['closure_evidence']:
                     availability = 'No direct closure references'
-                elif route_credit(m, route, sources, main_only=True, graded=include_grades) == earned:
+                elif route_credit(m, route, sources, main_only=True, graded=include_grades,
+                                  frozen_availability=ledger['map_version'] != '1.11.0' or route not in ACTIVE_ROUTES) == earned:
                     availability = 'Assessed main'
                 else:
                     availability = 'Includes open pull-request evidence'
@@ -2072,7 +2227,7 @@ def render_readme(ledger, result):
                 '[Frozen map 1.5.0](history/map_1_5_0/README.md) · '
                 '[Overlap route specification](overlap_route_1_6.md)', '',
             ]
-        if ledger['map_version'] in {'1.7.0', '1.8.0', '1.9.0', '1.10.0'}:
+        if ledger['map_version'] in {'1.7.0', '1.8.0', '1.9.0', '1.10.0', '1.11.0'}:
             breakdown = result['route_credit_breakdown']
             banner = [
                 '**Map ' + ledger['map_version'] + ': graded credit; assessment state: ' + result['assessment_state'] + '.**', '',
@@ -2123,7 +2278,25 @@ def render_readme(ledger, result):
                 return exact_decimal(Fraction(item['numerator'], item['denominator']))
             local_products = ledger['map_version'] == '1.9.0'
             ordered_ward = ledger['map_version'] == '1.10.0'
-            if ordered_ward:
+            spectral = ledger['map_version'] == '1.11.0'
+            if spectral:
+                banner += ['**Physical means, spectral variation and four-space tensor tests**', '',
+                           '[Frozen 1.10.0](history/map_1_10_0/assessment.json) · '
+                           '[Criteria](spectral_sources_1_11.md) · '
+                           '[Evidence schedule](spectral_sources_evidence_1_11.md) · '
+                           '[Independent reviews](spectral_sources_scope_1_11.md)', '',
+                           'All credited active records now cite a proof. The two dormant native routes '
+                           'keep their historical grades and availability. The frozen direct-evidence '
+                           'audit below includes empty lists in the last column. Repairs add zero points.', '',
+                           '| Route | Old credit with empty references | Old credit without a proof note |',
+                           '|---|---:|---:|']
+                for route in routes:
+                    row = result['direct_evidence_audit']['frozen'][route]
+                    values = [x['credit'] for x in (row['empty'], row['no_proof_note'])]
+                    banner.append('| ' + names[route] + ' | ' + ' | '.join(
+                        exact_decimal(Fraction(v['numerator'], v['denominator'])) for v in values) + ' |')
+                banner.append('')
+            elif ordered_ward:
                 banner += ['**Covariant differences, repeated breakings and ordered Ward identities**', '',
                            '[Frozen 1.9.0](history/map_1_9_0/assessment.json) · '
                            '[Criteria and residual clauses](ordered_ward_1_10.md) · '
@@ -2151,7 +2324,9 @@ def render_readme(ledger, result):
                     display('new_mathematical_score_increment_rational', route),
                     ', '.join(completed) or 'None']) + ' |')
             parents = 'D03, E12 and E13' if local_products else 'D02, E07 and E10'
-            if ordered_ward:
+            if spectral:
+                parents = 'C14, D01, D04, D06, D07 and D10'
+            elif ordered_ward:
                 parents = 'D03, E08 and E14–E16'
             banner += ['', parents + ' remain incomplete. The active routes keep their distinct '
                        'source and transport restrictions. Historical updates below retain their original scopes.', '']

@@ -1,0 +1,402 @@
+"""Independent budget, proof, publication and substitution checks for the spectral decisions."""
+import copy
+from fractions import Fraction
+import json
+from pathlib import Path
+import runpy
+import unittest
+from unittest.mock import patch
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parents[1]
+BEFORE = HERE / "history/map_1_10_0"
+helpers = runpy.run_path(str(HERE / "test_ordered_ward.py"))
+read, nodes, atoms, index = (helpers[k] for k in ("read", "nodes", "atoms", "index"))
+manager, coord, pins = (helpers[k] for k in ("manager", "coord", "pins"))
+ACTIVE, NATIVE, GRADES = (helpers[k] for k in ("ACTIVE", "NATIVE", "GRADES"))
+UNITS = {"C14": 2, "D01": 2, "D04": 1, "D06": 1, "D07": 1, "D10": 2}
+WINNERS = {(route, mid + ".1"): Fraction(units, 5)
+           for route in ACTIVE for mid, units in UNITS.items() if mid != "C14" or route == ACTIVE[0]}
+
+
+class SpectralSources(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.old = read(BEFORE / "ledger.json")
+        cls.before = read(BEFORE / "assessment.json")
+        cls.neutral = manager.spectral_sources_ledger(False)
+        cls.prepared = manager.spectral_sources_ledger(references_only=True)
+        cls.ledger = read(HERE / "ledger.json")
+        cls.raw = (HERE / "assessment.json").read_bytes()
+        cls.after = json.loads(cls.raw, parse_float=Fraction)
+        cls.plan = read(HERE / "spectral_sources_1_11.json")
+        cls.routes = set(NATIVE + ACTIVE)
+
+    def test_publication_chain_and_generated_bytes(self):
+        self.assertEqual(self.old, manager.ordered_ward_ledger())
+        self.assertEqual(self.ledger, manager.spectral_sources_ledger())
+        self.assertEqual(self.ledger["scoring_revision"]["prior_graded_revision"], self.old["scoring_revision"])
+        self.assertEqual(self.ledger["scoring_revision_history"],
+                         self.old["scoring_revision_history"] + [self.old["scoring_revision"]])
+        for folder, document in ((BEFORE, self.old), (HERE, self.ledger)):
+            self.assertEqual(manager.validate(document), [])
+            self.assertEqual((manager.exact_json(document) + "\n").encode(), (folder / "ledger.json").read_bytes())
+            for path, content in manager.products(document).items():
+                self.assertEqual(content.encode(), (folder / path).read_bytes(), path)
+        for name, blob in manager.SPECTRAL_PINS.items():
+            self.assertEqual(manager.git_blob((BEFORE / name).read_bytes()), blob)
+        source = read(BEFORE / "project.json")["milestone_source"]
+        self.assertEqual(source["commit"], "62b70bba2676868d6d9f465b1bbaa3ed36ca23b8")
+        pins.verify(read(ROOT / "coordination/ordered_ward_assessment_pin_1_10.json"),
+                    source["commit"], source["assessment_path"], source["assessment_blob"],
+                    (BEFORE / "assessment.json").read_bytes())
+
+    def test_original_acceptances_and_absolute_budgets(self):
+        for ledger in self.neutral, self.prepared, self.ledger:
+            original = copy.deepcopy(ledger)
+            by_id = nodes(original)
+            for mid, units in UNITS.items():
+                parent = by_id[mid]
+                self.assertEqual(parent.pop("credit_divisor"), 5)
+                self.assertTrue(parent.pop("credit_conjunction"))
+                first, rest = parent.pop("credit_parts")
+                self.assertEqual((first["id"], rest["id"]), (mid + ".1", mid + ".2"))
+                self.assertEqual((first["credit_units"], rest["credit_units"]), (units, 4 * units))
+                self.assertEqual(rest["acceptance"], parent["acceptance"] + [rest["scope_boundary"]])
+                self.assertEqual(rest["depends_on_parts"], [first["id"]])
+                self.assertEqual(parent, nodes(self.old)[mid])
+            for key in ("routes", "categories", "scoring", "assessment_updates", "unscored_guardrails"):
+                self.assertEqual(original[key], self.old[key])
+            self.assertEqual(original["evidence"][:len(self.old["evidence"])], self.old["evidence"])
+            all_parts = atoms(ledger)
+            self.assertEqual(len(all_parts), 103)
+            self.assertTrue(all(w > 0 for _, w in all_parts.values()))
+            self.assertEqual([sum(w for key, (_, w) in all_parts.items() if key.startswith(letter))
+                              for letter in "ABCDEF"], [10, 10, 25, 20, 20, 15])
+        for mid, parent in nodes(self.old).items():
+            live = nodes(self.ledger)[mid]
+            for field in ("acceptance", "dependencies", "depends_on_parts", "route_acceptance"):
+                self.assertEqual(live.get(field), parent.get(field))
+
+    def test_zero_change_on_replay_and_on_reference_repairs(self):
+        self.assertEqual(self.neutral["evidence"], self.old["evidence"])
+        neutral = atoms(self.neutral)
+        for mid, (node, weight) in atoms(self.old).items():
+            if mid not in UNITS:
+                self.assertEqual(neutral[mid], (node, weight))
+                continue
+            for suffix in (".1", ".2"):
+                for route, state in node["routes"].items():
+                    child = neutral[mid + suffix][0]["routes"][route]
+                    self.assertNotIn("grade", child)
+                    for field in ("status", "closure_evidence"):
+                        self.assertEqual(child[field], state[field])
+        with self.assertRaisesRegex(ValueError, "direct analytic evidence"):
+            manager.assess(self.neutral)
+        split = manager.assess_graded(self.neutral, frozen_availability=True)
+        repaired = manager.assess(self.prepared)
+        for current in split, repaired:
+            self.assertEqual(current["scoring_revision"]["proof_decisions"], [])
+            for key in ("route_scores", "main_only_route_scores", "route_scores_rational",
+                        "main_only_route_scores_rational", "route_credit_breakdown", "status_counts",
+                        "cross_route_coverage", "main_only_cross_route_coverage", "main_only_headline_score",
+                        "headline_score", "graded_status_reassessments", "main_publication", "assessment_updates"):
+                self.assertEqual(current[key], self.before[key], key)
+            for row, old in zip(current["categories"], self.before["categories"], strict=True):
+                self.assertEqual(row["scores"], old["scores"])
+        for key in ("categories", "grade_counts", "atomic_status_counts", "refined_milestones"):
+            self.assertEqual(repaired[key], split[key])
+        self.assertEqual(self.before["atomic_gate_count"], 97)
+        self.assertEqual(split["atomic_gate_count"], 103)
+
+    def test_evidence_deficit_and_active_proof_rule(self):
+        audit = self.after["direct_evidence_audit"]
+        self.assertEqual(audit["active_routes"], list(ACTIVE))
+        self.assertEqual(audit["historical_routes"], list(NATIVE))
+        amounts = {ACTIVE[0]: (Fraction(61, 10), Fraction(61, 10)), ACTIVE[1]: (0, Fraction(3, 2)),
+                   NATIVE[0]: (Fraction(143, 10),) * 2, NATIVE[1]: (Fraction(59, 5),) * 2}
+        for route, expected in amounts.items():
+            for key, old in zip(("empty", "no_proof_note"), expected, strict=True):
+                self.assertEqual(audit["frozen"][route][key]["credit"], manager.rational_record(old))
+                self.assertEqual(audit["live"][route][key]["credit"],
+                                 manager.rational_record(0 if route in ACTIVE else old))
+        self.assertEqual(audit["frozen"][ACTIVE[1]]["no_proof_note"]["atoms"], ["C14", "C18"])
+        self.assertEqual(audit["frozen"][ACTIVE[0]]["empty"]["atoms"],
+                         ["B08.5", "C14", "D01", "D02.2", "D06", "D07", "D10", "E10.2", "E12.2"])
+        catalog = index(self.ledger["evidence"])
+        for route in ACTIVE:
+            for part, _ in atoms(self.ledger).values():
+                state = part["routes"][route]
+                if GRADES[state["status"]]:
+                    self.assertIn("proof_note", {catalog[r["source"]]["kind"] for r in state["closure_evidence"]})
+            for refs in ([], [{"source": self.after["scoring_revision"]["scope_review"]}]):
+                bad = copy.deepcopy(self.ledger)
+                state = nodes(bad)["D10.2"]["routes"][route]
+                state["closure_evidence"] = refs
+                if not refs:
+                    self.assertFalse(manager.on_main(state, catalog))
+                    self.assertTrue(manager.historical_on_main(state, catalog))
+                with self.assertRaisesRegex(ValueError, "direct analytic evidence"):
+                    manager.assess(bad)
+                self.assertTrue(manager.validate(bad))
+
+    def test_recount_all_leaves_and_default_changes(self):
+        old, prepared, live = (atoms(d) for d in (self.neutral, self.prepared, self.ledger))
+        catalog = index(self.ledger["evidence"])
+        changed = {}
+        repairs = set()
+        for route in self.routes:
+            score = main = complete = Fraction(0)
+            subtotal = dict.fromkeys("ABCDEF", Fraction(0))
+            for atom, (node, w) in live.items():
+                state = node["routes"][route]
+                self.assertNotIn("grade", state)
+                inherited = old[atom][0]["routes"][route]
+                ready = prepared[atom][0]["routes"][route]
+                self.assertEqual(inherited["status"], ready["status"])
+                grade = GRADES[state["status"]]
+                score += grade * w
+                subtotal[atom[0]] += grade * w
+                if grade == 1:
+                    complete += w
+                refs = state["closure_evidence"]
+                if ((route in NATIVE or refs) and
+                        all(catalog[r["source"]]["availability"] == "assessed_main" for r in refs)):
+                    main += grade * w
+                if inherited["status"] != state["status"]:
+                    self.assertEqual((inherited["status"], state["status"]), ("partial", "complete"))
+                    changed[route, atom] = w
+                elif inherited != state:
+                    self.assertEqual(state["status"], "partial")
+                    self.assertEqual(ready, dict(state, next_action=ready["next_action"]))
+                    self.assertEqual(refs[:len(inherited["closure_evidence"])], inherited["closure_evidence"])
+                    repairs.add((route, atom))
+                else:
+                    self.assertEqual(ready, inherited)
+            self.assertEqual(self.after["route_scores"][route], score)
+            self.assertEqual(self.after["main_only_route_scores"][route], main)
+            self.assertEqual(self.after["route_credit_breakdown"][route],
+                             dict(completed_weight=complete, graded_incomplete_credit=score - complete))
+            self.assertEqual(subtotal, {g["id"]: g["scores"][route] for g in self.after["categories"]})
+            gain = sum(w for (r, _), w in WINNERS.items() if r == route) * Fraction(1, 2)
+            self.assertEqual(score - self.before["route_scores"][route], gain)
+            self.assertEqual(complete - self.before["route_credit_breakdown"][route]["completed_weight"], 2 * gain)
+        self.assertEqual(changed, WINNERS)
+        self.assertEqual(len(repairs), 19)
+        self.assertEqual(repairs, {(x["route"], x["atom"]) for x in self.plan["partial_evidence"]})
+        self.assertEqual([self.after["route_scores"][r] for r in ACTIVE], [Fraction(727, 10), Fraction(364, 5)])
+        self.assertEqual(self.after["explicit_grade_count"], 0)
+        for prefix in ("", "main_only_"):
+            self.assertEqual(self.after[prefix + "headline_score"], Fraction(364, 5))
+            self.assertEqual(self.after[prefix + "cross_route_coverage"], 73)
+
+    def test_exact_scopes_and_source_membership(self):
+        rev = self.after["scoring_revision"]
+        refs = index(self.ledger["evidence"])
+        text = " ".join((HERE / "spectral_sources_1_11.md").read_text().split())
+        decision = (HERE / "spectral_sources_scope_1_11.md").read_text()
+        self.assertEqual(set(self.plan["criteria"]), set(UNITS))
+        self.assertEqual(rev["criterion_reviewer"], "/root/map111_criterion")
+        self.assertIn(rev["criterion_reviewer"], decision)
+        for spec in self.plan["criteria"].values():
+            for clause in spec["acceptance"] + [spec["remaining_scope"]]:
+                self.assertIn(clause, text)
+        ids = dict(self.plan["retained_references"])
+        self.assertEqual({int(k) for k in self.plan["packets"]},
+                         {755, 756, 777, 779, 782, 783, 785, 786, 788, 789, 790, 791})
+        for number, packet in self.plan["packets"].items():
+            for key, item in packet["sources"].items():
+                self.assertNotIn(key, ids)
+                ids[key] = packet["commit"] + ":" + item["path"]
+                self.assertEqual(refs[ids[key]]["pull_request"], int(number))
+                self.assertEqual(refs[ids[key]]["commit"], packet["commit"])
+        for identity in ids.values():
+            source = refs[identity]
+            self.assertEqual(source["blob_sha"], manager.git_blob((ROOT / source["path"]).read_bytes()))
+            self.assertEqual(source["availability"], "assessed_main")
+        self.assertEqual(rev["scope_review"], ids["spectral_sources_scope_1_11"])
+        self.assertEqual(rev["criteria"], ids["spectral_sources_1_11"])
+        self.assertEqual(len(rev["proof_decisions"]), 11)
+        for row, result in zip(self.plan["decisions"], rev["proof_decisions"], strict=True):
+            proof = self.plan["packets"][row["packet"]]["commit"]
+            self.assertIn(proof, decision)
+            self.assertEqual(result, dict(route=row["route"], atom=row["atom"], proof_commit=proof,
+                             scope_review=rev["scope_review"], reviewer=row["reviewer"], prior_grade=Fraction(1, 2),
+                             weight=WINNERS[row["route"], row["atom"]], grade=1))
+        current = atoms(self.ledger)
+        for row in self.plan["partial_evidence"] + self.plan["decisions"]:
+            route, atom = row["route"], row["atom"]
+            state = current[atom][0]["routes"][route]
+            self.assertIn(row["reviewer"], decision)
+            prefix = "wilson" if route == ACTIVE[0] else "overlap"
+            self.assertEqual(row["reviewer"], "/root/map111_" + prefix + "_scope")
+            self.assertTrue(all(key.startswith(prefix + "_") for key in row["references"]))
+            sources = [ref["source"] for ref in state["closure_evidence"]]
+            self.assertEqual(sources[-1], rev["scope_review"])
+            self.assertEqual(state["closure_evidence"][-1]["sections"], row["scope_section"])
+            expected = [ids[key] for key in row["references"]]
+            if "packet" in row:
+                self.assertEqual(sources[:-1], expected)
+                self.assertEqual(state["hypothesis_checks"], row["hypotheses"])
+                self.assertEqual(state["excluded_claims"], [row["excluded"]])
+            else:
+                self.assertTrue(set(expected) <= set(sources))
+                self.assertEqual(state["closure_note"], row["claim"])
+                self.assertEqual(state["remaining_condition"], row["remainder"])
+            if route == ACTIVE[1] and atom in ("D06.2", "D07.2", "D10.2"):
+                self.assertIn(ids["overlap_slice_limits_dec23"], sources)
+        self.assertEqual(current["C14.1"][0]["routes"][ACTIVE[1]]["status"], "partial")
+
+    def test_reject_ledger_substitutions(self):
+        for mode in ("remainder", "weight", "receipt", "grade", "partial", "history", "duplicate", "overlap"):
+            bad = copy.deepcopy(self.ledger)
+            row = nodes(bad)
+            rev = bad["scoring_revision"]
+            if mode == "remainder":
+                row["C14.2"]["acceptance"].pop(0)
+            elif mode == "weight":
+                row["D01.1"]["credit_units"] = 3
+                row["D01.2"]["credit_units"] = 7
+            elif mode == "receipt":
+                rev["implementation_review"] = rev["prior_graded_revision"]["implementation_review"]
+            elif mode == "grade":
+                row["D10.2"]["routes"][ACTIVE[0]]["grade"] = Fraction(3, 4)
+            elif mode == "partial":
+                row["D07.2"]["routes"][ACTIVE[1]]["closure_evidence"].pop()
+            elif mode == "history":
+                row["E16.1"]["routes"][ACTIVE[1]]["closure_evidence"].pop()
+            elif mode == "duplicate":
+                rev["proof_decisions"].append(rev["proof_decisions"][0])
+            else:
+                row["C14.1"]["routes"][ACTIVE[1]]["status"] = "complete"
+            with self.subTest(mode=mode):
+                self.assertTrue(manager.validate(bad))
+
+    def test_coordination_rejects_inconsistent_snapshots(self):
+        self.assertEqual(coord.validate_spectral_sources_assessment(self.after, self.routes), self.before)
+        for mode in ("double", "grade", "overlap", "native", "count", "audit", "prior", "order", "scope",
+                     "reviewer", "proof", "availability", "main", "coverage", "lost"):
+            bad = copy.deepcopy(self.after)
+            rev = bad["scoring_revision"]
+            first = rev["proof_decisions"][0]
+            if mode == "double":
+                bad["refined_milestones"]["D10"]["route_credit"][ACTIVE[0]] += Fraction(1, 5)
+            elif mode == "grade":
+                first["grade"] = True
+            elif mode == "overlap":
+                first["route"] = ACTIVE[1]
+            elif mode == "native":
+                first["route"] = NATIVE[0]
+            elif mode == "count":
+                bad["atomic_gate_count"] -= 1
+            elif mode == "audit":
+                bad["direct_evidence_audit"]["frozen"][ACTIVE[0]]["empty"]["atoms"].pop()
+            elif mode == "prior":
+                rev["prior_graded_revision"]["proof_decisions"].pop()
+            elif mode == "order":
+                rev["proof_decisions"].reverse()
+            elif mode == "scope":
+                first["scope_review"] = rev["criteria"]
+            elif mode == "reviewer":
+                first["reviewer"] = "/root"
+            elif mode == "proof":
+                first["proof_commit"] = rev["parent_commit"]
+            elif mode == "availability":
+                bad["direct_evidence_audit"]["live"][ACTIVE[1]]["no_proof_note"]["credit"]["numerator"] = 1
+            elif mode == "main":
+                bad["main_only_route_scores"][ACTIVE[0]] -= Fraction(1, 10)
+            elif mode == "coverage":
+                bad["main_only_cross_route_coverage"] = bad["headline_score"]
+            else:
+                rev["proof_decisions"].pop()
+            with self.subTest(mode=mode), self.assertRaises(coord.Invalid):
+                coord.validate_spectral_sources_assessment(bad, self.routes)
+
+    def test_coordination_reads_the_actual_proof_lists(self):
+        original = Path.read_bytes
+        for mode in ("missing", "scope", "wrong", "budget", "source"):
+            bad = copy.deepcopy(self.ledger)
+            refs = nodes(bad)["D07.2"]["routes"][ACTIVE[1]]["closure_evidence"]
+            if mode == "missing":
+                refs.clear()
+            elif mode == "scope":
+                refs[-1]["sections"] = "2"
+            elif mode == "wrong":
+                refs[-2]["source"] = refs[0]["source"]
+            elif mode == "budget":
+                nodes(bad)["D07.2"]["credit_units"] += 1
+            else:
+                bad["evidence"][-1]["kind"] = "proof_note"
+            data = manager.exact_json(bad).encode()
+
+            def substitute(path):
+                return data if path == HERE / "ledger.json" else original(path)
+
+            with self.subTest(mode=mode), patch.object(Path, "read_bytes", substitute), self.assertRaises(coord.Invalid):
+                coord.validate_spectral_sources_assessment(self.after, self.routes)
+
+    def test_receipt_and_published_membership(self):
+        prior = self.old["scoring_revision"]["implementation_review"]
+        record = manager.SPECTRAL_CODE_REVIEW
+        if record:
+            pins.verify_review(record, spectral=True)
+            source = read(ROOT / "coordination/project.json")["milestone_source"]
+            proof = read(ROOT / "coordination/spectral_sources_assessment_pin_1_11.json")
+            args = (source["commit"], source["assessment_path"], source["assessment_blob"], self.raw)
+            pins.verify(proof, *args)
+            for i in range(len(proof["trees"])):
+                altered = copy.deepcopy(proof)
+                altered["trees"][i] = altered["trees"][i][4:]
+                with self.assertRaises(ValueError):
+                    pins.verify(altered, *args)
+        else:
+            record = dict(prior, candidate=self.plan["main"], path=pins.SPECTRAL_REVIEW_PATH,
+                          reviewer="/root/map111_implementation")
+        with self.assertRaises(ValueError):
+            pins.verify_review(prior, spectral=True)
+        with self.assertRaises(ValueError):
+            pins.verify_review(prior, spectral=True, ward=True)
+        for key, value in dict(path=prior["path"], reviewer="/root/map111_criterion", candidate="c"*40,
+                               commit=self.plan["main"], blob_sha="a"*40).items():
+            with self.subTest(key=key), patch.object(manager, "SPECTRAL_CODE_REVIEW", dict(record, **{key: value})):
+                forged = manager.spectral_sources_ledger()
+                self.assertTrue(manager.validate(forged))
+                with self.assertRaises(coord.Invalid):
+                    coord.validate_spectral_sources_assessment(manager.assess(forged), self.routes)
+
+    def test_publication(self):
+        project, snapshot, tasks, raw = coord.read_inputs(ROOT)
+        source = project["milestone_source"]
+        if manager.SPECTRAL_CODE_REVIEW is None:
+            self.assertEqual(self.after["assessment_state"], "proposed")
+            self.assertEqual(snapshot, self.before)
+            with self.assertRaises(coord.Invalid):
+                coord.validate(project, snapshot, tasks, raw, published=True)
+        else:
+            self.assertEqual(self.after["assessment_state"], "reviewed")
+            self.assertEqual(raw, self.raw)
+            coord.validate(project, snapshot, tasks, raw, published=True)
+            for key, value in [("commit", self.plan["main"]), ("proof_commit", source["commit"])]:
+                changed = copy.deepcopy(project)
+                changed["milestone_source"][key] = value
+                with self.assertRaises(coord.Invalid):
+                    coord.validate(changed, snapshot, tasks, raw, published=True)
+        source.update(pending_pins=["commit", "pull_request"], commit=coord.PLACEHOLDER_COMMIT,
+                      pull_request=0, assessment_blob=manager.git_blob(self.raw),
+                      proof_commit=self.plan["main"], assessed_main=self.plan["main"])
+        coord.validate(project, self.after, tasks, self.raw)
+        report = coord.render(project, self.after, tasks)
+        for snippet in ("spectral_sources_1_11.md", "spectral_sources_scope_1_11.md", "103 atomic gates",
+                        "C14.1, D01.1, D04.1, D06.1, D07.1, D10.1", "72.7/100", "72.8/100",
+                        "Prior credit with empty references"):
+            self.assertIn(snippet, report)
+        with self.assertRaises(coord.Invalid):
+            coord.validate(project, self.after, tasks, self.raw, published=True)
+        altered = self.raw + b" "
+        source["assessment_blob"] = manager.git_blob(altered)
+        with self.assertRaises(coord.Invalid):
+            coord.validate(project, self.after, tasks, altered)
+
+
+if __name__ == "__main__":
+    unittest.main(verbosity=2)

@@ -432,6 +432,7 @@ FROZEN_LEDGERS = {
     "1.7.0": "f0cdf8ab520c34c9612c20eecc07db6262ac2d47",
     "1.8.0": "edf4fd270222e0da120ab733e1a38cecb2776d84",
     "1.9.0": "fa09dbcbf3bb8b77067d9447c0fcdf8374d5b1de",
+    "1.10.0": "50548c95a75b0d77e6e10754851c40175723cd47",
 }
 
 
@@ -445,6 +446,119 @@ def validate_ordered_ward_assessment(assessment, route_ids):
     return validate_refined_assessment(
         assessment, route_ids, "1.9.0", "1.10.0", "ordered_ward", "ward", "/root/map110_implementation",
         "9fb9dd4c256f9434be04ac941f4e019d0c9f8340", "680f262861aad380d5eed4ce65ece0981bd57d8a")
+
+
+def validate_spectral_sources_assessment(assessment, route_ids):
+    return validate_refined_assessment(
+        assessment, route_ids, "1.10.0", "1.11.0", "spectral_sources", "spectral", "/root/map111_implementation",
+        "91c3949c33e68249382b01a0407102ee55e66b70", "046f7bfc8a9d935daf93cfcbb5a3f40860236d42")
+
+
+def spectral_evidence_audit(old, frontier, plan, revision):
+    """Rebuild the proof lists from the old leaves and the signed evidence schedule."""
+    active = ["wilson_majorana", "adjoint_overlap"]
+    historical = ["native_original", "native_corners"]
+    sources = {s["id"]: s for s in old["evidence"]}
+    ids = dict(plan["retained_references"])
+    for packet in plan["packets"].values():
+        commit = packet["commit"]
+        for key, ref in packet["sources"].items():
+            identity = commit + ":" + ref["path"]
+            require(key not in ids and identity not in sources, "duplicate spectral reference")
+            ids[key] = identity
+            sources[identity] = dict(ref, id=identity, availability="assessed_main", commit=commit,
+                                     pull_request=packet["pull_request"],
+                                     url=f'https://github.com/{old["repository"]}/blob/{commit}/{ref["path"]}')
+    for identity in ids.values():
+        record = sources[identity]
+        require(record["availability"] == "assessed_main" and
+                git_blob_sha((ROOT / record["path"]).read_bytes()) == record["blob_sha"],
+                "incorrect spectral source or availability")
+    live = json.loads((ROOT / "n1/milestones/ledger.json").read_bytes(), parse_float=Fraction)
+    require(live["map_version"] == "1.11.0" and live["scoring_revision"] == revision
+            and live["assessed_main"] == plan["main"] and live["assessed_main_tree"] == plan["tree"]
+            and live["evidence"] == list(sources.values()), "spectral ledger and reviewed sources disagree")
+    projected = {}
+    for mid, (node, weight) in frontier.items():
+        if mid in plan["criteria"]:
+            first = Fraction(plan["criteria"][mid]["first_units"], 5)
+            projected[mid + ".1"] = copy.deepcopy(node), first
+            projected[mid + ".2"] = copy.deepcopy(node), weight - first
+        else:
+            projected[mid] = copy.deepcopy(node), weight
+    scope = revision["scope_review"]
+    changed = set()
+    for row in plan["partial_evidence"] + plan["decisions"]:
+        atom, route = row["atom"], row["route"]
+        require((route, atom) not in changed and route in active, "invalid spectral review list")
+        changed.add((route, atom))
+        state = projected[atom][0]["routes"][route]
+        require(state["status"] == "partial" and "grade" not in state, "incorrect partial predecessor")
+        refs = [r["source"] for r in state["closure_evidence"]]
+        new = [ids[key] for key in row["references"]]
+        if "packet" in row:
+            state["status"] = "complete"
+            refs = new
+            require(any(sources[k]["kind"] == "proof_note" and
+                        sources[k]["commit"] == plan["packets"][row["packet"]]["commit"] for k in refs),
+                    "missing primary spectral evidence")
+        else:
+            refs.extend(k for k in new if k not in refs)
+        state["closure_evidence"] = [{"source": k} for k in refs + [scope]]
+
+    actual = {}
+    def collect(node, weight):
+        if "credit_parts" not in node:
+            require(node["id"] not in actual, "duplicate spectral leaf")
+            actual[node["id"]] = node, weight
+            return
+        for child in node["credit_parts"]:
+            collect(child, Fraction(child["credit_units"], node["credit_divisor"]))
+
+    for parent in live["milestones"]:
+        collect(parent, Fraction(parent["weight"]))
+    require(set(actual) == set(projected), "wrong spectral frontier")
+    for atom, (node, weight) in projected.items():
+        current, budget = actual[atom]
+        require(budget == weight and set(current["routes"]) == set(node["routes"]), "spectral budget changed")
+        for route, state in node["routes"].items():
+            supplied = current["routes"][route]
+            require(state["status"] == supplied["status"] and "grade" not in supplied
+                    and [r["source"] for r in state["closure_evidence"]] ==
+                        [r["source"] for r in supplied["closure_evidence"]],
+                    "incorrect spectral status or direct evidence on " + route + " " + atom)
+    for row in plan["partial_evidence"] + plan["decisions"]:
+        refs = actual[row["atom"]][0]["routes"][row["route"]]["closure_evidence"]
+        require(refs[-1]["sections"] == row["scope_section"] and sources[refs[-1]["source"]]["kind"] == "scope_review"
+                and all(sources[r["source"]]["availability"] == "assessed_main" for r in refs),
+                "missing spectral scope or main evidence")
+
+    def audit(records):
+        results = {}
+        for route in active + historical:
+            missing = {"empty": {}, "no_proof_note": {}}
+            for atom, (item, weight) in records.items():
+                state = item["routes"][route]
+                require("grade" not in state, "unexpected nondefault grade")
+                credit = weight * {"complete": 1, "partial": Fraction(1, 2),
+                                   "open": 0, "blocked": 0}[state["status"]]
+                if not credit:
+                    continue
+                kinds = {sources[x["source"]]["kind"] for x in state["closure_evidence"]}
+                if not kinds:
+                    missing["empty"][atom] = credit
+                if "proof_note" not in kinds:
+                    missing["no_proof_note"][atom] = credit
+            results[route] = {}
+            for kind, by_atom in missing.items():
+                total = sum(by_atom.values(), Fraction())
+                results[route][kind] = dict(atoms=sorted(by_atom),
+                    credit=dict(numerator=total.numerator, denominator=total.denominator))
+        return results
+
+    current = audit(actual)
+    require(all(not current[r]["no_proof_note"]["atoms"] for r in active), "unproved spectral credit")
+    return dict(active_routes=active, historical_routes=historical, frozen=audit(frontier), live=current)
 
 
 def validate_refined_assessment(assessment, route_ids, prior, version, name, receipt, reviewer, assessment_blob, plan_blob):
@@ -630,6 +744,8 @@ def validate_physical_changes(assessment, route_ids, old, updates):
         "no_new_proof_main_only_route_scores_rational": old["main_only_route_scores_rational"],
         "accounting_only_score_increment_rational": {r: rational(0) for r in route_ids},
         "new_mathematical_score_increment_rational": {r: rational(x) for r, x in increments.items()}}
+    if rev["to_map_version"] == "1.11.0":
+        expected["direct_evidence_audit"] = spectral_evidence_audit(ledger, frontier, plan, rev)
     require(assessment == expected, "inconsistent physical split, review history or route arithmetic")
     return old
 
@@ -747,7 +863,8 @@ def validate(project, assessment, task_document, assessment_bytes, published=Fal
                 "assessment: copied category totals disagree with assessment totals")
         canonical_pins = {"1.8.0": "physical_assessment_pin_1_8.json",
                           "1.9.0": "local_products_assessment_pin_1_9.json",
-                          "1.10.0": "ordered_ward_assessment_pin_1_10.json"}
+                          "1.10.0": "ordered_ward_assessment_pin_1_10.json",
+                          "1.11.0": "spectral_sources_assessment_pin_1_11.json"}
         if assessment["map_version"] in canonical_pins:
             require(source["assessment_path"] == "n1/milestones/assessment.json"
                     and assessment_bytes == (ROOT / "n1/milestones/assessment.json").read_bytes(),
@@ -767,6 +884,8 @@ def validate(project, assessment, task_document, assessment_bytes, published=Fal
                 except (ValueError, OSError, TypeError, KeyError, AttributeError) as exc:
                     raise Invalid("canonical assessment pin failed: " + str(exc)) from exc
             # Run the old history checks on the exact assessed predecessor.
+            if assessment["map_version"] == "1.11.0":
+                assessment = validate_spectral_sources_assessment(assessment, route_ids)
             if assessment["map_version"] == "1.10.0":
                 assessment = validate_ordered_ward_assessment(assessment, route_ids)
             if assessment["map_version"] == "1.9.0":
@@ -1019,7 +1138,8 @@ def render(project, assessment, task_document):
         reason = revision["accounting_change_reason"]
         products = assessment["map_version"] == "1.9.0"
         ward = assessment["map_version"] == "1.10.0"
-        physical = ward or products or assessment["map_version"] == "1.8.0"
+        spectral = assessment["map_version"] == "1.11.0"
+        physical = spectral or ward or products or assessment["map_version"] == "1.8.0"
         while physical and "prior_graded_revision" in revision:
             revision = revision["prior_graded_revision"]
         if graded:
@@ -1032,7 +1152,10 @@ def render(project, assessment, task_document):
         if physical:
             audit = assessment["physical_supplier_audit"]
             decisions = assessment["scoring_revision"]["proof_decisions"]
-            if ward:
+            if spectral:
+                title = "**Nested means, spectral variation and four-space tensor tests**"
+                criteria, scope = "spectral_sources_1_11.md", "spectral_sources_scope_1_11.md"
+            elif ward:
                 title = "**Covariant differences, repeated breakings and ordered Ward identities**"
                 criteria, scope = "ordered_ward_1_10.md", "ordered_ward_scope_1_10.md"
             elif products:
@@ -1047,7 +1170,8 @@ def render(project, assessment, task_document):
                       + (" · " + file_link(project, "n1/research/overlap_adjoint_20261205/overlap_edge_scope_dec23.md",
                                            pin, "Overlap force and defect decisions")
                          if "overlap_edge_update" in assessment["scoring_revision"] else "")
-                      + (". D03, E08 and E14–E16 remain incomplete." if ward
+                      + (". C14, D01, D04, D06, D07 and D10 remain incomplete." if spectral
+                         else ". D03, E08 and E14–E16 remain incomplete." if ward
                          else ". The three original parent criteria remain incomplete."), "",
                       "| Route | Prior evidence | Allocation change | Proof change | New completions |",
                       "|---|---:|---:|---:|---|"]
@@ -1058,7 +1182,22 @@ def render(project, assessment, task_document):
                            "new_mathematical_score_increment_rational")]
                 atoms = [x["atom"] for x in decisions if x["route"] == name]
                 lines.append("| " + " | ".join([route["title"], *values, ", ".join(atoms) or "None"]) + " |")
-            if ward:
+            if spectral:
+                direct = assessment["direct_evidence_audit"]
+                lines += ["", file_link(project, "n1/milestones/history/map_1_10_0/assessment.json", pin,
+                                        "Frozen 1.10.0 assessment") + " · " +
+                          file_link(project, "n1/milestones/spectral_sources_evidence_1_11.md", pin,
+                                    "Direct evidence for the inherited partial records"), "",
+                          "Every credited active leaf now cites a proof. Reference corrections add zero points. "
+                          "The native routes retain their historical availability rule.", "",
+                          "| Route | Prior credit with empty references | Prior credit without a proof note | "
+                          "Current credit without a proof note |", "|---|---:|---:|---:|"]
+                for route in project["routes"]:
+                    amounts = [score_text(rational_score(direct[stage][route["id"]][kind]["credit"], kind, 100))
+                               for stage, kind in (("frozen", "empty"), ("frozen", "no_proof_note"),
+                                                   ("live", "no_proof_note"))]
+                    lines.append("| " + " | ".join([route["title"], *amounts]) + " |")
+            elif ward:
                 lines += ["", file_link(project, "n1/milestones/history/map_1_9_0/assessment.json", pin,
                                         "The exact prior assessment includes the map 1.9.0 proof decisions.")]
             elif products:
