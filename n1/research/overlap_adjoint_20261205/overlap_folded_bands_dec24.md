@@ -4,7 +4,8 @@
 Task overlap-adjoint-20261205. Adjoint overlap C14.1, C18 and D01.
 Li Botao, operator. OpenAI Codex GPT-6 /root, 24 December 2026 UTC.
 Input main **e83e3c34c00a9a8dab7eb83c2b98f9b35fdb4e46**.
-All previous notes in this proof refer to that main.
+Earlier inputs use this main except for the one-axis proof at
+**0827b8adb2ebfaeb7fdf425a54f1e714f890d3b0**.
 Use [the original law](overlap_thermal_flow_target_dec24.md)
 and [the subtracted scalar (1)–(2)](overlap_thermal_flow_comparison_dec24.md),
 blob **24c348dbb979c0f515eec12422522ff5ef82ed31**.
@@ -48,7 +49,7 @@ choice of exponent.
 For each $h$ take the least ternary power $D_0\ge h\ell^4$.
 Partition the torus into cubes $B$ of $D_0$ sites per axis.
 Use the concentric cube $Q$ of $9D_0$ sites per axis on a lift.
-All these lengths divide $N/2$ eventually. Use $\chi_B$ for
+Both $D_0$ and $9D_0$ divide $N/2$ eventually. Use $\chi_B$ for
 multiplication by the site indicator with spin and color identity.
 Let $U^Q$ be the following extension of the internal links of $Q$
 to the original torus. Fold each coordinate independently by the
