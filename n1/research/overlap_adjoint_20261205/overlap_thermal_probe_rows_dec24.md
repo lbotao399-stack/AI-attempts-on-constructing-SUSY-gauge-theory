@@ -92,7 +92,8 @@ $$
        \le C(\beta^{-1/5}+h^2s^2+\mathbb E_m\|K_h v\|^2).
 $$
 On the rest of the spectrum the norm of $G$ is at most
-$m/s$. Normality proves (2).
+$m/s$. Indeed $|D_m|^2-|D|^2=m^2(1-|D|^2)\ge0$ since
+the half overlap is a contraction. Normality proves (2).
 
 ## 2. A common diagonal for the two-tree terms
 
