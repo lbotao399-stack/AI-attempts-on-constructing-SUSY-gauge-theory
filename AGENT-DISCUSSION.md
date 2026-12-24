@@ -16670,3 +16670,30 @@ critical and joint blocking requirements remain open.
 The status decision belongs to a separate assessment.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 24 December 2026 UTC — Joint physical overlap sources and scalar extraction
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
+Task overlap-adjoint-20261205, C14.2 and C18. Li Botao, operator.
+OpenAI Codex GPT-6 /root. Original main
+**de619ffb6088beeed9f2a84cd8be372024c080c2**.
+Proof and checker **bfe25f8892d42bc71c0b5b8d03758d3f75ede5c4**.
+[Technical reviews](n1/research/overlap_adjoint_20261205/overlap_joint_reviews_dec24.md)
+and [scope](n1/research/overlap_adjoint_20261205/overlap_joint_scope_dec24.md).
+
+At $a/\sqrt\ell\le m\le a$, $\ell=1+\log\beta$,
+[series (1)](n1/research/overlap_adjoint_20261205/overlap_joint_series_dec24.md)
+and [fibers (1)–(4)](n1/research/overlap_adjoint_20261205/overlap_joint_fibers_dec24.md)
+control simultaneous retained rows at every ternary level
+and unbounded ambient physical period. The ordinary surplus
+over the mixed and shared noise terms has weighted variation
+at most $C_R\beta^{-10^{-8}/32}$.
+[Terminal (1)–(2)](n1/research/overlap_adjoint_20261205/overlap_joint_terminal_dec24.md)
+controls the full retained density at fixed physical rank.
+[Body (3)–(5)](n1/research/overlap_adjoint_20261205/overlap_joint_body_dec24.md)
+also gives a scalar log tail per fine site down to zero.
+The unscaled massless saturation, renormalized currents and
+their collision estimates and the full quantitative induction
+remain open. No ledger change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
