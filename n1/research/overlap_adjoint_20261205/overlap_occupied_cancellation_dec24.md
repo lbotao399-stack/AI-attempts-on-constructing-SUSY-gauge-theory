@@ -134,7 +134,7 @@ $o$. In maximum norm the displacement on the lift has
 length at most $2d_o$, hence $|v-u|_1\le8d_o$.
 A connected cover by $n$ balls of maximum radius $b$
 gives $|v-u|_1\le4n(2b+1)$ using nearest touching
-balls. In particular a choice $\rho=1/[8(2b+1)]$
+balls. In particular a choice $\rho=\min(\rho_0,1/[8(2b+1)])$
 pays the input of (2) from the two-leg part of
 (119.5), up to a constant. To check the anchor count,
 sum the row with its first slot fixed over all translated
@@ -157,7 +157,15 @@ In the convolution the winding character of a concatenation
 is the product of those of its factors. Thus the finite
 answer is the periodization of (1), and the torus norm
 using shortest distances is bounded by the cover norm.
-The same argument works in a common lifted flat gauge.
+For a common lifted flat color gauge the kernel must
+also intertwine the color action under simultaneous deck
+translations. For a translation kernel this means $J(z)$
+commutes with each holonomy. It holds for the color-invariant
+identity-background input, because the free ends and
+projections act as the color identity. With this condition
+each holonomy can be moved past the intermediate kernel,
+giving the same periodization proof. An arbitrary constant
+color tensor need not have this property.
 In particular (2) needs no antiperiodicity of the spatial
 directions. At a fixed finite period it uses the projected
 **lifted** moment conditions; a zero value on one mesh
