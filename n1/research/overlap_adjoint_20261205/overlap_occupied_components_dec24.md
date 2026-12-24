@@ -96,8 +96,9 @@ bounds hold before the jet and kinetic normalizations.
 3. At $z=0,E=0$ the regular sum through grade two
    is the two masked local cumulants of §5. The rest
    has hit at most $pg^3$. All these assertions use
-   **integrated** coefficients through order six in
-   the output norm, uniformly in the period and the
+   **integrated** coefficients, through order six
+   for regular output and in value for flagged output,
+   uniformly in the period and the
    starting cutoff. The assertions extend holomorphically
    along input lines with fixed tests in the interior
    of (1), also for the trial wave inside its disk.
@@ -338,7 +339,12 @@ with its actual factorial. At each occurrence keep
 the coefficient on its own domain, then the open,
 send and acceptance decorations of regions §2.
 Their complete paths and tests count in the
-eligibility decision. At remote occurrences use
+eligibility decision. Make the decisions on whole
+site tensors, with all spin and color components and
+the same path record. Sending, acceptance and any
+ordering of individual slot coordinates are only
+used in the absolute estimate after the tensor
+expression has been fixed. At remote occurrences use
 the principal term with $\chi_{\rm int}$ in (11.6)
 on the complete list of fine arguments. Apply
 this split **linearly** to each occurrence, with
@@ -454,7 +460,10 @@ gives this bound. Use (12.5) on that single law,
 putting the ratio product in fourth moment,
 the event in the fourth root, the density
 score and Gaussian polynomials in second moment.
-All weights in (3) and all undifferentiated
+Each ordered ratio label in (10.27) is selected
+at most once. Its endpoints can coincide or be
+shared with other labels. All weights in (3)
+and all undifferentiated
 bounded factors use supremum. The complex
 marginal costs only the cover loss in §2.
 
@@ -546,7 +555,9 @@ every fixed power of $1+b$ tends to zero
 with the required cover reserves. Preserve
 the actual assigned sets and negative tests
 under merging. A change to a nonnested
-indicator can pass through the union.
+indicator can pass through the union when the
+two required formulas are bounded on their own
+good domains and coincide on the common domain.
 
 For a term with one inherited occurrence
 and a second small factor use (13.3),
