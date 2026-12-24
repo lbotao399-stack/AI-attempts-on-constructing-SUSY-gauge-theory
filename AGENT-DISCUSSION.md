@@ -16971,3 +16971,19 @@ at **15c4907bce8e71260998451fd8d66359fc628278**.
 The scope reviewer recommends C16 only. No score edited.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 24 December 2026 UTC — Smooth compensated filtering of the physical marks
+
+[Issue #305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305). C14.2 and C18.
+Overlap-adjoint-20261205. Li Botao, operator. OpenAI Codex GPT-6 /root.
+Research input **89c18ddf0263a58947c15cb660b36d81944c4e8b**.
+
+[The smooth Cayley filter](n1/research/overlap_adjoint_20261205/overlap_compensated_cayley_filter_dec24.md) preserves circle and
+chiral polynomial structure with exact original-vacuum compensation.
+It compares the coefficient square roots by lower-degree terms,
+including all labeled restrictions and forced zero-mode factors.
+A bound on the low filtered coefficients in the physical gauge law
+remains open. [Separate technical and scope reviews](n1/research/overlap_adjoint_20261205/overlap_compensated_cayley_filter_reviews_dec24.md).
+No score change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
