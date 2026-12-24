@@ -38,7 +38,12 @@ the following assertions hold simultaneously.
    outside the identity patch, has the next-input bounds
    below. The kinetic estimate [mass (1)](overlap_full_activities_mass_dec24.md)
    and every-degree estimate [jets (3)–(4)](overlap_full_activities_jets_dec24.md)
-   hold at these same parameters.
+   hold at these same parameters. Set the additional marks
+   of item 2 to zero for the expansion in $t=\beta^{-1/2}$.
+   Keep all original fine tags in jets (3). Extract the
+   68 source-free readings at zero tags. Extra marks require
+   only the ordered gauge derivatives of sources (1), with
+   no assumption of differentiability in $t$.
 4. For the unintegrated physical marginal the absolute profile
    comparison is [profiles (1)–(3)](overlap_full_activities_profiles_dec24.md),
    including exact zero mass. Its denominator is the integral
@@ -53,8 +58,14 @@ Fix $J,P,\beta$ by [scales (1)–(5)](overlap_full_activities_scales_dec24.md),
 first fixing $J$ by its terminating polynomial versus geometric
 test with $P=P_*(J)$. Use the actual lower bounds on $\beta$
 and periods, including for the fixed widths in profiles (1).
-These conditions hold for the entire tail since the periods
-are at least $1/a$. Use $P^{128}$ on the incoming field
+For the $t$ estimate alone apply the same construction at
+$j_0=12$ in regular §1, with auxiliary order $\max(k,64)$.
+Use the larger lower thresholds in both constructions and
+decrease the radii and support weight of the jet estimate
+to their common positive minima. The densities agree by
+the exact integration identities. This requires no extra
+derivatives of the additional marks. All the thresholds
+hold on the entire tail since the periods are at least $1/a$. Use $P^{128}$ on the incoming field
 and $P^{-240}$ per original tag at every stage.
 For spacing $ab$ let $d_b$ be the permanent coefficient,
 $R$ the face threshold in units of $\beta^{-1/2}$,
