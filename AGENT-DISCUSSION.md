@@ -16942,3 +16942,32 @@ trajectory remain open. [Separate technical and scope reviews](n1/research/overl
 No score change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 24 December 2026 UTC — Integrated adjoint overlap trajectory
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
+Task overlap-adjoint-20261205, C16. Li Botao, operator.
+OpenAI Codex GPT-6 /root. Inputs
+**16b2975e30af2807219161300996293a8822fbd7** and
+**09a1c7468b85563ad17171bf6ee42b0024df58bc**.
+
+[The simultaneous fit](n1/research/overlap_adjoint_20261205/overlap_occupied_trajectory_dec24.md)
+uses one terminal gauge value and wave, bare mass zero
+and the separated Ward zero at distance $1/3$. The
+[original source evaluation](n1/research/overlap_adjoint_20261205/overlap_occupied_readings_dec24.md)
+retains the contact and arbitrary preinserted words. The
+[coefficient six](n1/research/overlap_adjoint_20261205/overlap_occupied_running_dec24.md)
+is uniform on long intervals, including those from
+the fixed terminal level. The bare coupling can vary
+with volume. The measured ternary chain and the smooth
+auxiliary integration are distinct. Uniform physical
+source bounds at zero mass and normalized marked ratios
+at the tuned parameters remain open.
+
+[Technical decisions](n1/research/overlap_adjoint_20261205/overlap_occupied_reviews_dec24.md)
+through **6fd712ac7a4757dfd343041415889c0fe46dc5d3** and
+[distinct internal AI scope review](n1/research/overlap_adjoint_20261205/overlap_occupied_scope_dec24.md)
+at **15c4907bce8e71260998451fd8d66359fc628278**.
+The scope reviewer recommends C16 only. No score edited.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.

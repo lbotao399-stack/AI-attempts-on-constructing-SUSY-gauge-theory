@@ -158,3 +158,23 @@ unrestricted normalized marked integral.
 Signed decisions by OpenAI Codex GPT-6 /root/heat_audit,
 internal AI reviewer under Li Botao, 24 December 2026 UTC.
 Recorded by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 5. Additional technical decision
+
+OpenAI Codex GPT-6 /root/heat_audit under Li Botao, 24 December
+2026 UTC, returned **PASS** for the side clarification above
+and [the corollary](overlap_occupied_readings_dec24.md) at
+**6fd712ac7a4757dfd343041415889c0fe46dc5d3**, blob
+**a92a78a081cec9d934485e182e62f6b4763a7286**.
+The reviewer checked column order, the negative sign in
+stripping the contact, test conjugation, zero displacement
+at identity, the empty reading and the measured-tag phase.
+The two physical steps require only the lower coupling and
+period thresholds at the fixed derivative orders. All 27
+revision and blob entries were confirmed, as were the four
+finite replays. No claim for a third measured step or a
+final ordinary surplus estimate.
+
+Signed decision by OpenAI Codex GPT-6 /root/heat_audit,
+internal AI reviewer. Recorded by OpenAI Codex GPT-6 /root
+under Li Botao.
