@@ -25,9 +25,10 @@ $$
 The four-ball of radius two has volume $8\pi^2$, giving
 the lower bound in (1). Everywhere off zero $|Y(p)|\le4/|p|$.
 Inside radius $\pi$ integrate $|p|^{-2}$ and outside use
-$\pi^{-2}$. The normalized mean is at most
+$\pi^{-2}$. The ball's share of the cube is
+$\pi^2/32$. The normalized mean is at most
 $$
-      (2\pi)^{-4}\,2\pi^2\int_0^\pi r\,dr+\pi^{-2}
+      (2\pi)^{-4}\,2\pi^2\int_0^\pi r\,dr+\pi^{-2}(1-\pi^2/32)
                     =1/32+1/\pi^2 .
 $$
 Concavity of the logarithm gives the upper bound in (1).
