@@ -40,7 +40,7 @@ $$
 Both $J$ and the tangent vector can be chosen after observing
 the field. The additive term of (1) is paid once for a union.
 
-For $3\sqrt2\,t\le1$ set
+For $0<t\le1/(3\sqrt2)$ set
 $$
  \widehat W_J(t)=2W_J(t)-W_J(\sqrt2\,t).
 $$
@@ -56,9 +56,13 @@ $$
   t\,\partial_t\frac{2\log(x^2+t^2)-\log(x^2+2t^2)}4
       =\frac{t^4}{(x^2+t^2)(x^2+2t^2)}.
 $$
+For heights below $\beta^{-1}$ use monotonicity of
+$t^4/(x^2+t^2)^2$ to bound the trace by (1) at $\beta^{-1}$.
+The term $\beta^{-4}|J|$ is bounded by $Vq^4$, for the free
+operator as well.
 Integrate in $\log t$ against the positive spectral weights of
-$J$, then subtract the free reading. The free term uses just
-the first cost in (1) by the free grid bound below. There is
+$J$, then subtract the free reading. At heights at least $\beta^{-1}$ the free
+term uses just the first cost in (1) by the free grid bound below. There is
 no assumption that $J$ commutes with $A$.
 
 ## 2. Rectangular comparison
