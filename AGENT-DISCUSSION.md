@@ -16782,3 +16782,31 @@ iteration and physical interaction remain open.
 No ledger change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 24 December 2026 UTC — Removing rough-cell rows at growing widths
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
+Task overlap-adjoint-20261205, C14.2, C15, C17 and C18.
+Li Botao, operator. OpenAI Codex GPT-6 /root.
+Input **90c015a59f946cfc2851a9dc0c81e369915e52ae**.
+[Technical reviews](n1/research/overlap_adjoint_20261205/overlap_growing_pins_reviews_dec24.md)
+through **b595e3e3b3fc26f0979bfe2b25f9968bd67a1387**.
+
+For $0\le m\le1$, $3\le b\le\beta^{\kappa/4}$ as in
+[lift (1)](n1/research/overlap_adjoint_20261205/overlap_growing_pins_lift_dec24.md),
+[integral (1)](n1/research/overlap_adjoint_20261205/overlap_growing_pins_integral_dec24.md)
+bounds arbitrary site mass insertions and simultaneous
+rough faces in the unaugmented retained body. Summing
+the unvisited pairs before taking absolute values gives
+[block-distance decay](n1/research/overlap_adjoint_20261205/overlap_growing_pins_locality_dec24.md)
+even for fine saturations. After subtracting the transported
+free quadratic, [output (2)](n1/research/overlap_adjoint_20261205/overlap_growing_pins_output_dec24.md)
+gains $\beta^{-\kappa/12}$ per joint slot in descending frames.
+[Pressure (5)](n1/research/overlap_adjoint_20261205/overlap_growing_pins_pressure_dec24.md)
+compares the integrated bodies at consecutive widths.
+The [contact changes the sign](n1/research/overlap_adjoint_20261205/overlap_growing_pins_sign_dec24.md)
+of the limiting log increment. Connected decay between
+neutral pairs, physical widths and final normalization
+remain open. No ledger change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
