@@ -163,15 +163,17 @@ $$
 $$
 For the term linear in the outer drift one may use a
 maximum-norm argument. A ball of additional logs of radius
-$c/(r\ell^{P+2})$ respects the inner domain even at
-smoothing $l\le r^{1/4}$, since $l^{5/2}\le r$ and
-each axial sum has at most $Cr$ terms. Thus the first
-derivative in maximum norm costs $C\ell^C/l$.
+$c/(r^{9/8}\ell^{P+2})$ respects the inner domain at
+smoothing $l\le r^{1/4}$. Indeed the strongest difference
+test has allowance $q_*l^{-5/2}\ge c_*r^{-9/8}\ell^{-P}$,
+and the segment test allows $q_*/\sqrt r$ per bond.
+Thus the first derivative in maximum norm costs
+$C\ell^C r^{1/8}/l$.
 Force (5) at the outer time bounds its drift including
 the true collar error by $C\ell^C(q l^{-5/2}+q^2)$.
 The integrated contribution of this term and (3) is bounded by
 $$
- C\ell^C\beta^{-1}(q\sqrt r+q+q^2 r^{1/4})
+ C\ell^C\beta^{-1}(q\sqrt r+r^{1/8}(q+q^2 r^{1/4}))
             \le C'\ell^{C'}q^2 r^{-1/4}.
 $$
 Use $r^{3/4}\le C\sqrt\beta$. This proves (2) without
