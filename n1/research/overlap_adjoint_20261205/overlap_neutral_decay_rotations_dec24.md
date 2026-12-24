@@ -110,13 +110,19 @@ $p_1=9/4,\ p_2=9/8$. Uniformly in all locations and axes,
 $$
  \boxed{\displaystyle
        \|\partial_I\log f\|_{p_k}+
-       \|\partial_I B_{uv}\|_{p_k}\le C(1+\beta b^{12})^8 .}          \tag{3}
+       \|\partial_I B_{uv}\|_{p_k}\le C(1+\beta b^{12})^k .}          \tag{3}
 $$
 First use (1) on the flow of a single unit left rotation,
 or simultaneous unit rotations at two distinct links,
 applied to $f$ and $6 f\pm\operatorname{Re}g$,
 $6 f\pm\operatorname{Im}g$. All these functions are
-nonnegative, at most $12 f$. At zeros of a smooth
+nonnegative, at most $12 f$. Use the following scaling suggested by OpenAI Codex
+GPT-6 /root/heat_audit. Put $K=1+\beta b^{12}$ and evaluate
+each function along the flow at time $t/K$, multiplying
+by a fixed smooth nonnegative cutoff supported in
+$(-\pi,\pi)$, at most one and equal to one on $[-1,1]$.
+Apply (1) after this multiplication, retaining only
+$[-1,1]$ on the left. At zeros of a smooth
 nonnegative function its first and second derivatives
 along the flow vanish almost everywhere on the zero set.
 Indeed the first vanishes there and the zeros of nonzero
@@ -125,10 +131,14 @@ Thus replacing the denominator by the corresponding
 power of $f$ costs at most a constant. Bound $M$ for
 each circle by a constant times the integrals of the
 absolute derivatives of orders two to four on it, by
-the fundamental theorem of calculus. Haar invariance,
-Fubini and (2) give the bound $C(1+\beta b^{12})^4$
-for the norms of the first and second flow derivatives
-of $f,g$ divided by $f$, in $L^{p_1}, L^{p_2}$ respectively.
+the fundamental theorem of calculus. After integration in Haar and division
+by $Z$ this costs at most $C\sum_{\substack{0\le j\le4\\\mathrm{derivative\ orders}}}
+K^{-j}K^j$ with $j$ counting derivatives of the rotated
+function, by (2), Fubini and invariance at every flow time.
+On the left the power of the order-$k$ derivative brings
+$K^{-kp_k}$ on $[-1,1]$. Hence the norms of the order-$k$
+flow derivatives of $f,g$ divided by $f$ in $L^{p_k}$
+are bounded by $C K^k$.
 
 Use polarization for two derivatives. On the same link
 normalize the sum of the two axes before applying the
