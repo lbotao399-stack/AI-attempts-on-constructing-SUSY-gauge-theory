@@ -16871,3 +16871,32 @@ remain open. [Separate technical and scope reviews](n1/research/overlap_adjoint_
 No score change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 24 December 2026 UTC — One compact overlap step with all interactions
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
+Task overlap-adjoint-20261205. Adjoint overlap C15 at B08.5,
+C14.2 and C16–C18. Li Botao, operator. OpenAI Codex GPT-6 /root.
+Input **0f9834ae9be77de7cd29a3cc454da17e435f664d**.
+[Physical step](n1/research/overlap_adjoint_20261205/overlap_full_activities_step_dec24.md)
+through **3ac60ad2c87a3dd7d95cd723c4f3f5592beb60da**.
+[Technical decisions](n1/research/overlap_adjoint_20261205/overlap_full_activities_reviews_dec24.md)
+and [separate scope](n1/research/overlap_adjoint_20261205/overlap_full_activities_scope_dec24.md)
+through **6bbd95480db78c25554ff048b02e4904b432cd9e**.
+
+The actual image at $3a$ admits the next quantitative integration
+to $9a$ on all compact arrays for $0\le m\le1$. Each omission
+of a positive quadratic term carries its own cost. The estimates
+sum every degree with positive radii per original slot, include
+rough configurations, real link derivatives, the 68 parameter
+readings, the exact scalar, physical powers and axial contacts.
+At zero bare mass the [retained quadratic](n1/research/overlap_adjoint_20261205/overlap_full_activities_mass_dec24.md)
+has a positive scalar coefficient bounded above and below by
+positive constants times $1/\beta$. This does not determine
+the renormalized soft mass. The separate scope reviewer
+recommends C15 alone. No ledger change here. The unrestricted
+ordinary excess in original vacuum units at zero mass, full
+critical hierarchy, coupled tuning and unbounded iteration
+remain open.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
