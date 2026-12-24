@@ -144,9 +144,9 @@ $$
 $$
 For the whole interval $0\le k\le k_*$ the connected
 remainder is $L_k=\log H^{(k)}-\log H_0=\log(1+Y^{(k)})$
-in the finite exterior algebra. In particular every
-degree of its formal logarithm is the original connected
-coefficient. On $M\le1/2$ one has
+in the finite exterior algebra. Adding back $\log H_0$ restores
+the original connected coefficients, with a correction
+only at degree two. On $M\le1/2$ one has
 $$
  \boxed{\displaystyle
  \max_{k\le k_*}\|L_k\|_r^2+
