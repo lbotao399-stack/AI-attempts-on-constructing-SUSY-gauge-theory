@@ -40,7 +40,10 @@ For an exceptional array $K$ let $\mathcal P$ be the sum
 over disjoint supports $X$ with nonempty assigned flag sets
 $J\subseteq X$, carrying the product of the $K$ entries
 and the open tests on $X\setminus J$, with union of the
-$J$'s exactly $D$. This is the packing in (118.9). Evaluation
+$J$'s exactly $D$. Each $K$ is zero unless $J$ consists of
+actual flags, tested on the included incident-plaquette
+halo. The open tests on $X\setminus J$ are outside the
+coefficient. This is the packing in (118.9). Evaluation
 $E_{P_*}$ sends a particle and hole to the projected canonical
 operators of [rotation §4](overlap_occupied_rotation_dec24.md).
 
@@ -120,7 +123,12 @@ true lengths by (16.3). For a failed plaquette $r_p>t$
 the price left after extracting the clipped base is
 $r_p^2/2-b_f t r_p\ge 3r_p^2/8$. A good direct row
 with failed relaxed selector has nonnegative remaining
-price $(1-c_d)r_p^2/2$. On a selected row (16.4) the
+price $(1-c_d)r_p^2/2$. With the positive exponent $R$
+of (1), take the **negative** of the residual Wilson
+actions in the exponent of (7.4), after the prescribed
+classical subtractions. This applies to the regular
+coefficients and the logarithms $F$ of their attachments.
+The collar remainder below has positive sign. On a selected row (16.4) the
 difference starts in degree three in link logarithms.
 The correction paths and their derivatives retain at
 least three factors of $t$, with the additional growth
