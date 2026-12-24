@@ -44,7 +44,9 @@ families, on strictly smaller domains when necessary.
   Here the input family may already have been integrated.
   Use length $\max(d,h)$ for this output if the input length is $d$.
 * Subtract field-independent constants, take fixed linear combinations
-  and multiply by bounded coefficients. Constants used below have
+  and multiply by bounded real field-independent coefficients.
+  Here and below the linear combinations have real coefficients.
+  Constants used below have
   polynomial bounds.
 
 These are auxiliary expressions. Their use near a boundary of a
@@ -274,10 +276,6 @@ $r^{-4}$ times the sum of $C r^j\|\partial^j f\|_1$ on the
 box for $0\le j\le4$. Enlarge each local maximum box by $2r$,
 so every required smaller box lies inside it. A bond belongs
 to at most $C(r\ell^4)^4$ such enlarged boxes as $x$ varies.
-This proves (7) including cutoffs. For random slots the proof
-also works in probability second norm, using the sum of the
-component second norms in (7), and the second norm of (6)
-on a paired slot by Cauchy–Schwarz. No global maximum of
-a random field on the physical torus enters this estimate.
+This proves (7) including cutoffs.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
