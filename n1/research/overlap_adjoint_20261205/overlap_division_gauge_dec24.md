@@ -21,8 +21,9 @@ $$
     Y_j=a_N^4\sum_{\substack{o\\\mathrm{microscopic\ sites}}}
                      f_j(a_No)\,Y_{j,o}(U).                         \tag{1}
 $$
-The profiles have modulus at most one on a
-common fixed compact box $B$. Lipschitz bounds
+The profiles are supported in a common fixed
+compact box $B$ and have modulus at most one.
+Lipschitz bounds
 on these extra profiles are unnecessary.
 The coefficient is gauge invariant, has uniformly
 fixed stencil radius about $o$ and is bounded
