@@ -182,7 +182,11 @@ No derivative of a moving sharp sector is asserted.
 The preceding bound can be used **before** summing shapes
 of interacting terms. Use a base support $X$ for each
 incoming monomial or region, containing the attached slots,
-selection data and changes. A comparison term and its
+selection data and changes. Require any additional
+selection reads either to be paid in this base support
+or to have their own summable attached connected lengths
+within the stated kernel bounds. This requirement includes
+priority and absence tests. A comparison term and its
 decorations are assigned to its own region, even after
 coordinate reduction. Each additional path attaches to
 the base or to a path already attached to it. A send
@@ -283,8 +287,13 @@ With $y$ the incoming comparison coupling, use the November
 bump $S_y=\exp((\log\log y)^2)$, $b\le C(1+\log y)^2$.
 Suppose the gauge estimate on a specified component of
 $s$ seeds supplies $e^{-c_L S_y^2 s}$ and the base and
-selection halos occupy at most $C_L(1+b)^k s$ sites,
-for fixed $k$. Allow also $e^{C_L(1+\log b)s}$ placements
+selection halos have both total size and total connected
+cover number at most $C_L(1+b)^k s$, with multiplicity,
+for fixed $k$. For example, when successive seeds along
+a spanning tree are at distances at most $C_L b$ and
+their halos have radius $C_L b$, the tree paths and
+halos cost at most $C'_L s$ balls and $C'_L(1+b)^4 s$
+sites. Allow also $e^{C_L(1+\log b)s}$ placements
 at fixed site as on pp. 967–968. Then (3)–(4), even with
 a fixed power of $y$ per seed and any fixed support
 exponent, give a total exponent bounded above by
