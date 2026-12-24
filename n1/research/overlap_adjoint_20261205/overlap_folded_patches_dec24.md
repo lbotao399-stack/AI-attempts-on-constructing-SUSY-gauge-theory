@@ -131,6 +131,14 @@ $$
                    =(z-H)^{-1}(HP-PH')(z-H')^{-1}.
 $$
 Both Wilson gaps hold by the fold and the original collar.
+For clarity the endpoint seven of the contours in local bands
+follows from [the donor stencil, lines 37–48](https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/CF/Operator/Gap.lean#L37-L48).
+The ungraded Wilson matrix is three times identity minus the
+sum over the four axes of
+$(1-\gamma_\mu)T_\mu/2+(1+\gamma_\mu)T_\mu^*/2$.
+Each term is unitary since the two orthogonal spin projections
+commute with the signed unitary translation $T_\mu$.
+Chirality preserves the resulting norm bound $3+4=7$.
 The fixed contour bound in local bands §1 makes the
 corresponding $AP-PA'$ exponentially small on the left
 within distance $2D_k$ of $B$, where $A=\Gamma D$ and
