@@ -16603,3 +16603,23 @@ still needs decay on the common small cell, including coincident
 ordinary tags. No change to C14.1 or the scores.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 24 December 2026 UTC — A third-order estimate for the original overlap law
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
+Task overlap-adjoint-20261205. C14.1 at C18 and D01.
+Li Botao, operator. OpenAI Codex GPT-6 /root.
+Input **34cafef8b2bebf4468def1b1f4745e7511e48161**.
+[Eight internal AI reviews](n1/research/overlap_adjoint_20261205/overlap_thermal_density_reviews_dec24.md)
+through **b2b1930a05cb1a62f3b83ffb2685a1deae55b472**.
+
+For $\ell=1+\log\beta$ the [first pressure correction](n1/research/overlap_adjoint_20261205/overlap_thermal_density_pressure_dec24.md)
+has error per site at most $C\ell^K\beta^{-9/5}$.
+The [count](n1/research/overlap_adjoint_20261205/overlap_thermal_density_spectrum_dec24.md)
+recovers the free coefficient $6/\pi^2$ at $t=\beta^{-17/25}$.
+The [slab change](n1/research/overlap_adjoint_20261205/overlap_thermal_density_response_dec24.md)
+at physical mass costs at most $C\ell^C\beta^{-57/40}$ in squared
+Hilbert–Schmidt norm per transverse site. The coincident descending
+mean at that mass remains open. No ledger change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
