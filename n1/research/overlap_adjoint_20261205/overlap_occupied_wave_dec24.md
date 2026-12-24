@@ -7,7 +7,13 @@ Use [lifts](overlap_occupied_lifts_dec24.md) through
 **21fb5b7b2f64e96e3f540c2bf15c1433dd884f17** and
 [November (120.1)–(120.7)](https://github.com/yang-mills-group/OpenAI-informal-20261115/tree/6ca21d98b4022263fd7f2a3de5b5913b8495ee02).
 We keep components (1), including its complex range.
-Use $M$ for the accumulated width on output.
+Require the two short cancellations of inherited §1
+on the incoming regular terms, and the path and
+tensor transformation laws of lifts §§1–2 on the
+whole input, including its exceptional terms. For
+complex parameters impose their complex linear
+extensions from real data. Use $M$ for the
+accumulated width on output.
 
 ## 1. Finite tests
 
@@ -94,7 +100,17 @@ Write $\mathcal D$ for the two-leg array obtained
 from the cover Fourier coefficients of (3), with
 the actual spin sign, the average adjoint path
 on coordinate orders and the good predicate on
-that path, based at the first slot. Include the
+that path. Average the two choices of endpoint
+anchor. Carry the entire path indicator and its
+anchor under an exchange of particle and hole,
+also for the nearest-neighbor copies in §3.
+Throughout use lifts §2's average of a whole
+additive comparison and all its corrections if
+its original placement used the first slot,
+including the aligned sum of inherited §4.
+An exchanged placement uses the transformed
+old anchor and chart; it has the same estimate
+by interchanging the two end bounds. Include the
 whole path even at winding lengths. The free
 strip gives
 $$
