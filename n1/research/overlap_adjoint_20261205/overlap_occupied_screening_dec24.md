@@ -259,8 +259,12 @@ The output loop radius in (9.4) is at most
 $C_J L^4+C_J L^{-2}\Upsilon$. Choose $C_J L^{-2}\le1/2$
 and $\Upsilon\ge\max(1,2 C_J L^4)$ once. The kinetic error
 $d_g$ of that theorem is independent of this radius and
-can be fixed before $L$. In the fundamental metric used
-here it gives
+can be fixed before $L$. Here $u_{g,s}$ is the period-limit
+coefficient in that theorem. The finite-period quadratic
+test on two unit waves retains a separate per-site
+error bounded by $C_L\Upsilon e^{-c_L n_s}$. The centers
+use the period-limit prescription. In the fundamental
+metric used here it gives
 $$
        \left|u_{g,s}+\ell\right|\le d_g,\qquad
           \ell=\frac{11}{3\pi^2}\log L .
