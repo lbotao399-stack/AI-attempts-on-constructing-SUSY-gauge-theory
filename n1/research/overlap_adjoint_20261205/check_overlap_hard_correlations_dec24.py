@@ -430,18 +430,21 @@ def axial():
 
 
 def signal():
-    # The reduced spin matrices gamma_1 and chirality exchange the two
-    # grading subspaces. A unit fundamental generator gives an adjoint
-    # axis of norm two. Only opposite signs enter the contour derivative.
+    # Cliff.lean gammaOp 0 and 3. Both exchange the two grading spaces.
+    # Keep real and imaginary coefficients separately to use exact rationals.
     chir = (1, 1, -1, -1)
     R = ((0, -2, 0), (2, 0, 0), (0, 0, 0))
     for i, j, u, v in product(range(4), range(4), range(3), range(3)):
-        gam = int(j == (i ^ 2))
+        gamma1 = (0, -chir[i]*int(j == (i ^ 3)))
+        gamma4 = (int(j == (i ^ 2)), 0)
         forward, backward = Q(R[u][v], 81), Q(R[v][u], 81)
-        dot_h = chir[i]*(gam*(forward-backward)/2-int(i == j)*(forward+backward)/2)
-        divided_difference = int(chir[i] != chir[j])
-        dot_d = chir[i]*dot_h*divided_difference/2
-        test("homogeneous hop", 2*dot_d == gam*forward)
+        for gamma in (gamma1, gamma4):
+            for component, gam in enumerate(gamma):
+                lap = int(i == j and component == 0)*(forward+backward)/2
+                dot_h = chir[i]*(gam*(forward-backward)/2-lap)
+                divided_difference = int(chir[i] != chir[j])
+                dot_d = chir[i]*dot_h*divided_difference/2
+                test("homogeneous hop", 2*dot_d == gam*forward)
     # Direct finite-cell projection with a single selected edge.
     for u, v in product(range(3), repeat=2):
         projection = sum(Q(1, 9)*R[u][v]*Q(1, 9)
