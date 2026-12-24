@@ -454,13 +454,41 @@ def validate_spectral_sources_assessment(assessment, route_ids):
         "91c3949c33e68249382b01a0407102ee55e66b70", "046f7bfc8a9d935daf93cfcbb5a3f40860236d42")
 
 
-def spectral_evidence_audit(old, frontier, plan, revision):
+def overlap_means_update(folder, expected, plan):
+    """Bind the supplement to the first eleven decisions, their receipt and their publication."""
+    raw = (folder / "overlap_means_1_11.json").read_bytes()
+    require(git_blob_sha(raw) == "7b7845ef2c1ed8b5a2253788625b7b180ac472db", "unexpected overlap means decision")
+    update = json.loads(raw, parse_float=Fraction)
+    pins = runpy.run_path(str(folder / "published_pin.py"))
+    try:
+        pins["verify_means_inputs"](update)
+        prior = json.loads((folder / "history/map_1_11_0_initial/assessment.json").read_bytes(), parse_float=Fraction)
+        original = prior["scoring_revision"]
+        pins["verify_review"](original["implementation_review"], spectral=True)
+    except (ValueError, OSError, TypeError, KeyError, AttributeError) as exc:
+        raise Invalid("overlap means input pin failed: " + str(exc)) from exc
+    require(isinstance(expected["proof_decisions"], list)
+            and original == dict(expected, review_status="accepted", distinct_code_review="accepted",
+                                 implementation_review=original["implementation_review"],
+                                 proof_decisions=expected["proof_decisions"][:-1])
+            and prior["assessment_state"] == "reviewed", "initial spectral decisions changed")
+    scope = update["main"] + ":n1/research/overlap_adjoint_20261205/overlap_folded_scope_dec24.md"
+    expected.update(date=update["date"], parent_commit=update["main"], overlap_means_update=dict(
+        plan_blob=git_blob_sha(raw), previous_main=plan["main"], previous_ledger_blob=update["previous_ledger_blob"],
+        previous_assessment_blob=update["previous_assessment_blob"],
+        previous_implementation_review=original["implementation_review"], scope_review=scope))
+    return update, scope
+
+
+def spectral_evidence_audit(old, frontier, updates, revision):
     """Rebuild the proof lists from the old leaves and the signed evidence schedule."""
     active = ["wilson_majorana", "adjoint_overlap"]
     historical = ["native_original", "native_corners"]
     sources = {s["id"]: s for s in old["evidence"]}
+    plan = updates[0][0]
+    latest = updates[-1][0]
     ids = dict(plan["retained_references"])
-    for packet in plan["packets"].values():
+    for packet in (p for batch, _ in updates for p in batch["packets"].values()):
         commit = packet["commit"]
         for key, ref in packet["sources"].items():
             identity = commit + ":" + ref["path"]
@@ -476,7 +504,7 @@ def spectral_evidence_audit(old, frontier, plan, revision):
                 "incorrect spectral source or availability")
     live = json.loads((ROOT / "n1/milestones/ledger.json").read_bytes(), parse_float=Fraction)
     require(live["map_version"] == "1.11.0" and live["scoring_revision"] == revision
-            and live["assessed_main"] == plan["main"] and live["assessed_main_tree"] == plan["tree"]
+            and live["assessed_main"] == latest["main"] and live["assessed_main_tree"] == latest["tree"]
             and live["evidence"] == list(sources.values()), "spectral ledger and reviewed sources disagree")
     projected = {}
     for mid, (node, weight) in frontier.items():
@@ -486,25 +514,27 @@ def spectral_evidence_audit(old, frontier, plan, revision):
             projected[mid + ".2"] = copy.deepcopy(node), weight - first
         else:
             projected[mid] = copy.deepcopy(node), weight
-    scope = revision["scope_review"]
-    changed = set()
-    for row in plan["partial_evidence"] + plan["decisions"]:
-        atom, route = row["atom"], row["route"]
-        require((route, atom) not in changed and route in active, "invalid spectral review list")
-        changed.add((route, atom))
-        state = projected[atom][0]["routes"][route]
-        require(state["status"] == "partial" and "grade" not in state, "incorrect partial predecessor")
-        refs = [r["source"] for r in state["closure_evidence"]]
-        new = [ids[key] for key in row["references"]]
-        if "packet" in row:
-            state["status"] = "complete"
-            refs = new
-            require(any(sources[k]["kind"] == "proof_note" and
-                        sources[k]["commit"] == plan["packets"][row["packet"]]["commit"] for k in refs),
-                    "missing primary spectral evidence")
-        else:
-            refs.extend(k for k in new if k not in refs)
-        state["closure_evidence"] = [{"source": k} for k in refs + [scope]]
+    last_rows = {}
+    for batch, scope in updates:
+        changed = set()
+        for row in batch.get("partial_evidence", []) + batch["decisions"]:
+            atom, route = row["atom"], row["route"]
+            require((route, atom) not in changed and route in active, "invalid spectral review list")
+            changed.add((route, atom))
+            state = projected[atom][0]["routes"][route]
+            require(state["status"] == "partial" and "grade" not in state, "incorrect partial predecessor")
+            refs = [r["source"] for r in state["closure_evidence"]]
+            new = [ids[key] for key in row["references"]]
+            if "packet" in row:
+                state["status"] = "complete"
+                refs = new
+                require(any(sources[k]["kind"] == "proof_note" and
+                            sources[k]["commit"] == batch["packets"][row["packet"]]["commit"] for k in refs),
+                        "missing primary spectral evidence")
+            else:
+                refs.extend(k for k in new if k not in refs)
+            state["closure_evidence"] = [{"source": k} for k in refs + [scope]]
+            last_rows[route, atom] = row
 
     actual = {}
     def collect(node, weight):
@@ -527,11 +557,18 @@ def spectral_evidence_audit(old, frontier, plan, revision):
                     and [r["source"] for r in state["closure_evidence"]] ==
                         [r["source"] for r in supplied["closure_evidence"]],
                     "incorrect spectral status or direct evidence on " + route + " " + atom)
-    for row in plan["partial_evidence"] + plan["decisions"]:
+    for row in last_rows.values():
         refs = actual[row["atom"]][0]["routes"][row["route"]]["closure_evidence"]
         require(refs[-1]["sections"] == row["scope_section"] and sources[refs[-1]["source"]]["kind"] == "scope_review"
                 and all(sources[r["source"]]["availability"] == "assessed_main" for r in refs),
                 "missing spectral scope or main evidence")
+
+    row = updates[-1][0]["decisions"][0]
+    state = actual["C14.1"][0]["routes"]["adjoint_overlap"]
+    require(state["completion_status_review"] == updates[-1][1] and state["closure_note"] == row["finding"]
+            and state["hypothesis_checks"] == row["hypotheses"] and state["excluded_claims"] == [row["excluded"]]
+            and state["remaining_condition"] == "" and state["next_action"] == row["next"],
+            "overlap means scope or exclusions changed")
 
     def audit(records):
         results = {}
@@ -596,6 +633,10 @@ def validate_refined_assessment(assessment, route_ids, prior, version, name, rec
         scope_review=scope, criterion_reviewer=plan["criterion_reviewer"],
         review_status=status, distinct_code_review=status, proof_decisions=rev.get("proof_decisions"),
     )
+    updates = [(plan, scope)]
+    if version == "1.11.0":
+        updates.append(overlap_means_update(folder, expected, plan))
+        receipt, reviewer = "means", "/root/folded_review"
     if reviewed:
         record = rev.get("implementation_review")
         require(isinstance(record, dict) and set(record) == {"reviewer", "candidate", "path", "commit", "blob_sha"}
@@ -608,7 +649,7 @@ def validate_refined_assessment(assessment, route_ids, prior, version, name, rec
         expected["implementation_review"] = record
     require(rev == expected and isinstance(rev.get("proof_decisions"), list),
             "incorrect refinement revision, review or predecessor")
-    return validate_physical_changes(assessment, route_ids, old, [(plan, scope)])
+    return validate_physical_changes(assessment, route_ids, old, updates)
 
 
 def validate_physical_changes(assessment, route_ids, old, updates):
@@ -745,7 +786,7 @@ def validate_physical_changes(assessment, route_ids, old, updates):
         "accounting_only_score_increment_rational": {r: rational(0) for r in route_ids},
         "new_mathematical_score_increment_rational": {r: rational(x) for r, x in increments.items()}}
     if rev["to_map_version"] == "1.11.0":
-        expected["direct_evidence_audit"] = spectral_evidence_audit(ledger, frontier, plan, rev)
+        expected["direct_evidence_audit"] = spectral_evidence_audit(ledger, frontier, updates, rev)
     require(assessment == expected, "inconsistent physical split, review history or route arithmetic")
     return old
 
@@ -864,7 +905,7 @@ def validate(project, assessment, task_document, assessment_bytes, published=Fal
         canonical_pins = {"1.8.0": "physical_assessment_pin_1_8.json",
                           "1.9.0": "local_products_assessment_pin_1_9.json",
                           "1.10.0": "ordered_ward_assessment_pin_1_10.json",
-                          "1.11.0": "spectral_sources_assessment_pin_1_11.json"}
+                          "1.11.0": "overlap_means_assessment_pin_1_11.json"}
         if assessment["map_version"] in canonical_pins:
             require(source["assessment_path"] == "n1/milestones/assessment.json"
                     and assessment_bytes == (ROOT / "n1/milestones/assessment.json").read_bytes(),
@@ -1170,6 +1211,9 @@ def render(project, assessment, task_document):
                       + (" · " + file_link(project, "n1/research/overlap_adjoint_20261205/overlap_edge_scope_dec23.md",
                                            pin, "Overlap force and defect decisions")
                          if "overlap_edge_update" in assessment["scoring_revision"] else "")
+                      + (" · " + file_link(project, "n1/research/overlap_adjoint_20261205/overlap_folded_scope_dec24.md",
+                                           pin, "Overlap means decision")
+                         if "overlap_means_update" in assessment["scoring_revision"] else "")
                       + (". C14, D01, D04, D06, D07 and D10 remain incomplete." if spectral
                          else ". D03, E08 and E14–E16 remain incomplete." if ward
                          else ". The three original parent criteria remain incomplete."), "",

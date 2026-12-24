@@ -2,7 +2,7 @@
 
 **75 concrete milestones · 100 points · version 1.11.0 · assessed 2026-12-24.**
 
-**Map 1.11.0: graded credit; assessment state: reviewed.**
+**Map 1.11.0: graded credit; assessment state: proposed.**
 
 Separate jointly routed fine means, absolute two-point variation, an entire common series, continuous tensor covariance, reflected words and volume orders. Keep the old acceptance, budgets and all previous evidence. Verify a neutral replay and require direct proof on every credited active leaf.
 
@@ -13,7 +13,7 @@ Each atomic route record earns its exact weight times a grade. Allowed grades: c
 | Native original | 25 | 14.8 | 39.8 | 34.8 |
 | Native four-corner | 26 | 11.8 | 37.8 | 32.8 |
 | Wilson–Majorana | 45.68 | 27.02 | 72.7 | 72.7 |
-| Adjoint overlap | 45.6 | 27.2 | 72.8 | 72.8 |
+| Adjoint overlap | 46 | 27 | 73 | 73 |
 
 The main-only total for each active route equals its own score. [Publication audit](../../docs/maintenance/reviews/main_evidence_20261213/README.md) covers availability only. All earlier source IDs and scientific grades are retained.
 
@@ -22,13 +22,13 @@ The main-only total for each active route equals its own score. [Publication aud
 | Native original | 24 | 0 | 34 | 0 | 45 |
 | Native four-corner | 25 | 0 | 28 | 0 | 50 |
 | Wilson–Majorana | 61 | 0 | 40 | 0 | 2 |
-| Adjoint overlap | 63 | 0 | 40 | 0 | 0 |
+| Adjoint overlap | 64 | 0 | 39 | 0 | 0 |
 
 [Frozen map 1.6.0](history/map_1_6_0/README.md) · [Overlap route specification](overlap_route_1_6.md) · [Revision history](revisions.md)
 
 **Physical means, spectral variation and four-space tensor tests**
 
-[Frozen 1.10.0](history/map_1_10_0/assessment.json) · [Criteria](spectral_sources_1_11.md) · [Evidence schedule](spectral_sources_evidence_1_11.md) · [Independent reviews](spectral_sources_scope_1_11.md)
+[Frozen 1.10.0](history/map_1_10_0/assessment.json) · [Criteria](spectral_sources_1_11.md) · [Evidence schedule](spectral_sources_evidence_1_11.md) · [Independent reviews](spectral_sources_scope_1_11.md) · [Initial assessment](history/map_1_11_0_initial/assessment.json) · [Overlap means](../research/overlap_adjoint_20261205/overlap_folded_scope_dec24.md)
 
 All credited active records now cite a proof. The two dormant native routes keep their historical grades and availability. The frozen direct-evidence audit below includes empty lists in the last column. Repairs add zero points.
 
@@ -46,7 +46,7 @@ All credited active records now cite a proof. The two dormant native routes keep
 | Native original | 39.8 | 0 | 0 | None |
 | Native four-corner | 37.8 | 0 | 0 | None |
 | Wilson–Majorana | 71.8 | 0 | 0.9 | C14.1, D01.1, D04.1, D06.1, D07.1, D10.1 |
-| Adjoint overlap | 72.1 | 0 | 0.7 | D01.1, D04.1, D06.1, D07.1, D10.1 |
+| Adjoint overlap | 72.1 | 0 | 0.9 | D01.1, D04.1, D06.1, D07.1, D10.1, C14.1 |
 
 C14, D01, D04, D06, D07 and D10 remain incomplete. The active routes keep their distinct source and transport restrictions. Historical updates below retain their original scopes.
 
@@ -62,22 +62,22 @@ A mass-gap theorem, confinement, an exact condensate value, and a classification
 
 ## Current score
 
-**Strongest coherent route 72.8/100. Main-only strongest route 72.8/100.**
+**Strongest coherent route 73/100. Main-only strongest route 73/100.**
 
 | Area | Milestones | Budget | Native original | Native four-corner | Wilson–Majorana | Adjoint overlap |
 |---|---:|---:|---:|---:|---:|---:|
 | [A: Complete finite-regulator definition](catalog.md#a) | 9 | 10 | 10 | 10 | 10 | 10 |
 | [B: Regulator and physical source interface](catalog.md#b) | 10 | 10 | 2.8 | 2.8 | 9.1 | 9.4 |
-| [C: Uniform ultraviolet construction](catalog.md#c) | 18 | 25 | 13 | 12.5 | 20.7 | 20.5 |
+| [C: Uniform ultraviolet construction](catalog.md#c) | 18 | 25 | 13 | 12.5 | 20.7 | 20.7 |
 | [D: Interacting continuum quantum theory](catalog.md#d) | 12 | 20 | 3.5 | 1.5 | 11.3 | 11.3 |
 | [E: Renormalized supersymmetry currents and contacts](catalog.md#e) | 16 | 20 | 10.5 | 11 | 14.1 | 14.1 |
 | [F: Supercharges, algebra, and vacuum](catalog.md#f) | 10 | 15 | 0 | 0 | 7.5 | 7.5 |
-| **Total** | **75** | **100** | **39.8** | **37.8** | **72.7** | **72.8** |
+| **Total** | **75** | **100** | **39.8** | **37.8** | **72.7** | **73** |
 
 | Evidence included | Native original | Native four-corner | Wilson–Majorana | Adjoint overlap |
 |---|---:|---:|---:|---:|
-| Assessed main only | 34.8 | 32.8 | 72.7 | 72.8 |
-| Assessed main plus reviewed open pull requests | 39.8 | 37.8 | 72.7 | 72.8 |
+| Assessed main only | 34.8 | 32.8 | 72.7 | 73 |
+| Assessed main plus reviewed open pull requests | 39.8 | 37.8 | 72.7 | 73 |
 
 The cross-route inventory covers **73/100**. It counts the highest grade per gate across distinct constructions. The archived native routes retain their historical PR labels for C03, C04, C09, C10, E06.
 
@@ -112,7 +112,7 @@ Complete atomic gates have a scoped proof and route-specific closure evidence. E
 
 ## Evidence baseline and maintenance
 
-- Main: [`306350220591d57f2f87ac6827f907ae271fb218`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/306350220591d57f2f87ac6827f907ae271fb218).
+- Main: [`011fbd4f212aa108484f4cebfe979667a53fb7ae`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/011fbd4f212aa108484f4cebfe979667a53fb7ae).
 - Historical PR pin [#4](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/4): [`7dd2f9a1126e1532cb0ecde08b77e271f8076fa1`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/7dd2f9a1126e1532cb0ecde08b77e271f8076fa1).
 - Historical PR pin [#6](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/6): [`11cdc3207decc85fb4fb053057bf122dde6e9be2`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/11cdc3207decc85fb4fb053057bf122dde6e9be2).
 - Historical PR pin [#7](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/7): [`dca73e7869c364b5a1a712f1da1ce65a6974ef6a`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/dca73e7869c364b5a1a712f1da1ce65a6974ef6a).

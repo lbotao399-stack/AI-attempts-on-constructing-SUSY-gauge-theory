@@ -10,9 +10,9 @@ Each atomic gate earns its weight times its grade on each route. Default grades:
 
 **103 atomic gates within 75 stable milestone identifiers.**
 
-**Assessment state:** reviewed. Scoring revision: Separate jointly routed fine means, absolute two-point variation, an entire common series, continuous tensor covariance, reflected words and volume orders. Keep the old acceptance, budgets and all previous evidence. Verify a neutral replay and require direct proof on every credited active leaf.
+**Assessment state:** proposed. Scoring revision: Separate jointly routed fine means, absolute two-point variation, an entire common series, continuous tensor covariance, reflected words and volume orders. Keep the old acceptance, budgets and all previous evidence. Verify a neutral replay and require direct proof on every credited active leaf.
 
-[Frozen map 1.10.0](history/map_1_10_0/assessment.json) · [Physical means and tensor criteria](spectral_sources_1_11.md) · [Independent decisions](spectral_sources_scope_1_11.md). Native records retain historical availability.
+[Frozen map 1.10.0](history/map_1_10_0/assessment.json) · [Physical means and tensor criteria](spectral_sources_1_11.md) · [Independent decisions](spectral_sources_scope_1_11.md) · [Overlap means](../research/overlap_adjoint_20261205/overlap_folded_scope_dec24.md). Native records retain historical availability.
 
 ## A
 
@@ -5520,7 +5520,7 @@ Closure evidence:
 | Native original | partial | sum of parts | 1/2 | Not closed |
 | Native four-corner | partial | sum of parts | 1/2 | Not closed |
 | Wilson–Majorana | partial | sum of parts | 1.2/2 | Assessed main |
-| Adjoint overlap | partial | sum of parts | 1/2 | Assessed main |
+| Adjoint overlap | partial | sum of parts | 1.2/2 | Assessed main |
 
 **Full credit requires:**
 
@@ -5714,7 +5714,7 @@ The parent acceptance and original aggregate route records above are retained. E
 | Native original | partial | 1/2 | 0.2/0.4 |
 | Native four-corner | partial | 1/2 | 0.2/0.4 |
 | Wilson–Majorana | complete | 1 | 0.4/0.4 |
-| Adjoint overlap | partial | 1/2 | 0.2/0.4 |
+| Adjoint overlap | complete | 1 | 0.4/0.4 |
 
 **Full part acceptance:**
 
@@ -5782,27 +5782,35 @@ Closure evidence:
 - The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component. Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
 - Apply every clause to this regulator and its own sources.
 
-**Assessment:** The four-run and six-run rows with all equation paths allow at most one ordinary ternary row when m >= a beta^(-1/20).
+**Assessment:** The fine descending means admit all ordinary and corrected equation multiplicities, arbitrary coincidences and independent nested widths with the four-run and six-run choices. At every fixed product radius the ordinary surplus in joint variation is bounded by C_R beta^(-10^(-8)/32). The mixed contacts retain the actual common connectors.
 
 Hypothesis checks:
 
-- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
-- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
-- Use only the cited family on its own regulator, mass and periods. See scope section 3 and the evidence schedule.
+- Original single adjoint Majorana thermal integral with the smooth collar, common mass and its own Z_m. Use a = 1/(32 b) with ternary b, the prescribed logarithmic coupling and fixed or expanding equal periods of the scope review. For ell = 1 + log beta use a/sqrt(ell) <= m <= a.
+- Bounded deterministic profiles on fixed compact physical supports with summable radius-weighted supremum in each list. Use the discrete mixed sums, positive Berezin exponent, both chiralities, corrected equation contact and fixed terminal graph. Continuum quadrature additionally needs the weighted cellwise Lipschitz bound.
 
-Outside this part: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.; This partial result leaves the following work. Bound pairs of two ordinary ternary rows, every ordinary multiplicity and the entire tail at one vanishing physical mass.
+Outside this part: No all-surplus theorem at m = 0, arbitrary routes, independent blocking noise, critical tuning, C14.2, C18, interacting continuum or supersymmetry claim.
 
-Remaining condition: Bound pairs of two ordinary ternary rows, every ordinary multiplicity and the entire tail at one vanishing physical mass.
-
-Next action: Bound pairs of two ordinary ternary rows, every ordinary multiplicity and the entire tail at one vanishing physical mass.
+Next action: Control opposite-chirality low contributions, charged saturation, joint noise and the complete normalized critical estimate.
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
-- [n1/research/overlap_adjoint_20261205/overlap_thermal_boxes_rows_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/50ce022bd174de637888b89e33601ed3b4c982b5/n1/research/overlap_adjoint_20261205/overlap_thermal_boxes_rows_dec23.md), sections Full note (assessed main; proof note) — C14.1 within its stated mass and volume domain only.
-- [n1/research/overlap_adjoint_20261205/overlap_thermal_rows_frames_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/50ce022bd174de637888b89e33601ed3b4c982b5/n1/research/overlap_adjoint_20261205/overlap_thermal_rows_frames_dec23.md), sections Full note (assessed main; proof note) — C14.1 within its stated mass and volume domain only.
-- [n1/research/overlap_adjoint_20261205/overlap_thermal_rows_reviews_dec23.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/50ce022bd174de637888b89e33601ed3b4c982b5/n1/research/overlap_adjoint_20261205/overlap_thermal_rows_reviews_dec23.md), sections Full note (assessed main; scope review) — C14.1 within its stated mass and volume domain only.
-- [n1/milestones/spectral_sources_scope_1_11.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/306350220591d57f2f87ac6827f907ae271fb218/n1/milestones/spectral_sources_scope_1_11.md), sections 3 (assessed main; scope review) — Independent decision on adjoint_overlap C14.1.
+- [n1/research/overlap_adjoint_20261205/overlap_folded_bands_dec24.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/011fbd4f212aa108484f4cebfe979667a53fb7ae/n1/research/overlap_adjoint_20261205/overlap_folded_bands_dec24.md), sections Full note (assessed main; proof note) — C14.1 only, within the specified physical family.
+- [n1/research/overlap_adjoint_20261205/overlap_folded_transport_dec24.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/011fbd4f212aa108484f4cebfe979667a53fb7ae/n1/research/overlap_adjoint_20261205/overlap_folded_transport_dec24.md), sections Full note (assessed main; proof note) — C14.1 only, within the specified physical family.
+- [n1/research/overlap_adjoint_20261205/overlap_folded_heat_dec24.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/011fbd4f212aa108484f4cebfe979667a53fb7ae/n1/research/overlap_adjoint_20261205/overlap_folded_heat_dec24.md), sections Full note (assessed main; proof note) — C14.1 only, within the specified physical family.
+- [n1/research/overlap_adjoint_20261205/overlap_folded_trace_dec24.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/011fbd4f212aa108484f4cebfe979667a53fb7ae/n1/research/overlap_adjoint_20261205/overlap_folded_trace_dec24.md), sections Full note (assessed main; proof note) — C14.1 only, within the specified physical family.
+- [n1/research/overlap_adjoint_20261205/overlap_folded_force_dec24.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/011fbd4f212aa108484f4cebfe979667a53fb7ae/n1/research/overlap_adjoint_20261205/overlap_folded_force_dec24.md), sections Full note (assessed main; proof note) — C14.1 only, within the specified physical family.
+- [n1/research/overlap_adjoint_20261205/overlap_folded_iteration_dec24.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/011fbd4f212aa108484f4cebfe979667a53fb7ae/n1/research/overlap_adjoint_20261205/overlap_folded_iteration_dec24.md), sections Full note (assessed main; proof note) — C14.1 only, within the specified physical family.
+- [n1/research/overlap_adjoint_20261205/overlap_folded_pair_dec24.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/011fbd4f212aa108484f4cebfe979667a53fb7ae/n1/research/overlap_adjoint_20261205/overlap_folded_pair_dec24.md), sections Full note (assessed main; proof note) — C14.1 only, within the specified physical family.
+- [n1/research/overlap_adjoint_20261205/overlap_folded_locality_dec24.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/011fbd4f212aa108484f4cebfe979667a53fb7ae/n1/research/overlap_adjoint_20261205/overlap_folded_locality_dec24.md), sections Full note (assessed main; proof note) — C14.1 only, within the specified physical family.
+- [n1/research/overlap_adjoint_20261205/overlap_folded_scales_dec24.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/011fbd4f212aa108484f4cebfe979667a53fb7ae/n1/research/overlap_adjoint_20261205/overlap_folded_scales_dec24.md), sections Full note (assessed main; proof note) — C14.1 only, within the specified physical family.
+- [n1/research/overlap_adjoint_20261205/overlap_folded_depth_dec24.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/011fbd4f212aa108484f4cebfe979667a53fb7ae/n1/research/overlap_adjoint_20261205/overlap_folded_depth_dec24.md), sections Full note (assessed main; proof note) — C14.1 only, within the specified physical family.
+- [n1/research/overlap_adjoint_20261205/overlap_folded_patches_dec24.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/011fbd4f212aa108484f4cebfe979667a53fb7ae/n1/research/overlap_adjoint_20261205/overlap_folded_patches_dec24.md), sections Full note (assessed main; proof note) — C14.1 only, within the specified physical family.
+- [n1/research/overlap_adjoint_20261205/overlap_folded_divergence_dec24.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/011fbd4f212aa108484f4cebfe979667a53fb7ae/n1/research/overlap_adjoint_20261205/overlap_folded_divergence_dec24.md), sections Full note (assessed main; proof note) — C14.1 only, within the specified physical family.
+- [n1/research/overlap_adjoint_20261205/overlap_folded_vacuum_dec24.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/011fbd4f212aa108484f4cebfe979667a53fb7ae/n1/research/overlap_adjoint_20261205/overlap_folded_vacuum_dec24.md), sections Full note (assessed main; proof note) — C14.1 only, within the specified physical family.
+- [n1/research/overlap_adjoint_20261205/overlap_folded_means_dec24.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/011fbd4f212aa108484f4cebfe979667a53fb7ae/n1/research/overlap_adjoint_20261205/overlap_folded_means_dec24.md), sections Full note (assessed main; proof note) — C14.1 only, within the specified physical family.
+- [n1/research/overlap_adjoint_20261205/overlap_folded_reviews_dec24.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/011fbd4f212aa108484f4cebfe979667a53fb7ae/n1/research/overlap_adjoint_20261205/overlap_folded_reviews_dec24.md), sections Full note (assessed main; scope review) — C14.1 only, within the specified physical family.
+- [n1/research/overlap_adjoint_20261205/overlap_folded_scope_dec24.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/011fbd4f212aa108484f4cebfe979667a53fb7ae/n1/research/overlap_adjoint_20261205/overlap_folded_scope_dec24.md), sections 1–5 (assessed main; scope review) — Separate assessment of adjoint_overlap C14.1 against the complete criterion.
 #### C14.2
 
 **Physical source integrability at the actual parameters in every required norm — 8/5 point (1.6).**

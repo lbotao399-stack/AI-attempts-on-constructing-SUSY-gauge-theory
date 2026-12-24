@@ -1,0 +1,149 @@
+{
+  "main": "011fbd4f212aa108484f4cebfe979667a53fb7ae",
+  "tree": "e103003a3993fc3dec288ac4b89422a18a3459a4",
+  "date": "2026-12-24",
+  "previous_ledger_blob": "5a50479e5a97341fbc6fd2fd20b554196b3eae2d",
+  "previous_assessment_blob": "d67d3b566d1d7943d558abfc2741ea84d8853b8b",
+  "previous_project_blob": "d24e5942fb30cfb7763fa15ecd89e4520ba3896f",
+  "packets": {
+    "overlap_means": {
+      "commit": "011fbd4f212aa108484f4cebfe979667a53fb7ae",
+      "pull_request": 803,
+      "sources": {
+        "check_overlap_folded_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/check_overlap_folded_dec24.py",
+          "blob_sha": "ca1e0372b47a531d2d3576ab189049bf72ae2f62",
+          "kind": "verification_script"
+        },
+        "check_overlap_folded_transport_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/check_overlap_folded_transport_dec24.py",
+          "blob_sha": "0b9e7076f393a4d2396e9a438b219f33b58032cd",
+          "kind": "verification_script"
+        },
+        "overlap_folded_bands_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_folded_bands_dec24.md",
+          "blob_sha": "fa742a45ae8976b17268f248c03829aef709e440",
+          "kind": "proof_note"
+        },
+        "overlap_folded_count_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_folded_count_dec24.md",
+          "blob_sha": "3fc3c96bba53a32a06185df8a8a52375303799da",
+          "kind": "proof_note"
+        },
+        "overlap_folded_depth_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_folded_depth_dec24.md",
+          "blob_sha": "bf901d3e663097c66c7a5be08aec40eb7ba8d45c",
+          "kind": "proof_note"
+        },
+        "overlap_folded_divergence_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_folded_divergence_dec24.md",
+          "blob_sha": "20a64aab509905d7d26fe064befa664036cc8998",
+          "kind": "proof_note"
+        },
+        "overlap_folded_ends_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_folded_ends_dec24.md",
+          "blob_sha": "bc8b8bc0f602a3a571d16f3ee969e68b92c971f6",
+          "kind": "proof_note"
+        },
+        "overlap_folded_force_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_folded_force_dec24.md",
+          "blob_sha": "4b527f4d8ae0d5492db485a7fbdf754a340a2ed4",
+          "kind": "proof_note"
+        },
+        "overlap_folded_heat_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_folded_heat_dec24.md",
+          "blob_sha": "d44e777a02b5c945bc00df1054364a658cc419b3",
+          "kind": "proof_note"
+        },
+        "overlap_folded_iteration_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_folded_iteration_dec24.md",
+          "blob_sha": "0d137d696996b3e94f764b0ccf01c6fd89f601c1",
+          "kind": "proof_note"
+        },
+        "overlap_folded_locality_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_folded_locality_dec24.md",
+          "blob_sha": "ec2f853713530d91b3c9f5b7cb4c3f13a359e26c",
+          "kind": "proof_note"
+        },
+        "overlap_folded_means_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_folded_means_dec24.md",
+          "blob_sha": "9a9724ceb3d332ff86eafeb3b1bb0f3c03dca5db",
+          "kind": "proof_note"
+        },
+        "overlap_folded_pair_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_folded_pair_dec24.md",
+          "blob_sha": "0989567bcc41f70ac5ffc5d041b75338cadb10c5",
+          "kind": "proof_note"
+        },
+        "overlap_folded_patches_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_folded_patches_dec24.md",
+          "blob_sha": "f8c41bd5167591aaf7f9830e7fdffc496453fc06",
+          "kind": "proof_note"
+        },
+        "overlap_folded_reviews_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_folded_reviews_dec24.md",
+          "blob_sha": "2c07cd4c467a462adf2c866ea806f4c76c3657e2",
+          "kind": "scope_review"
+        },
+        "overlap_folded_scales_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_folded_scales_dec24.md",
+          "blob_sha": "62a527b9c6e5f49d6a2ac92a5ad8322068c3e382",
+          "kind": "proof_note"
+        },
+        "overlap_folded_scope_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_folded_scope_dec24.md",
+          "blob_sha": "a910d4c29fb9915b3051b239f07a0f47a7c6cb0b",
+          "kind": "scope_review"
+        },
+        "overlap_folded_trace_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_folded_trace_dec24.md",
+          "blob_sha": "98af398f9d801a6dbcdd35f1f4abafe009eef065",
+          "kind": "proof_note"
+        },
+        "overlap_folded_transport_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_folded_transport_dec24.md",
+          "blob_sha": "f8f8bda4835184356c793a1102516df664efc389",
+          "kind": "proof_note"
+        },
+        "overlap_folded_vacuum_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_folded_vacuum_dec24.md",
+          "blob_sha": "750bdd013cb290578631d9e3c767f4c6a417288f",
+          "kind": "proof_note"
+        }
+      }
+    }
+  },
+  "decisions": [
+    {
+      "route": "adjoint_overlap",
+      "atom": "C14.1",
+      "packet": "overlap_means",
+      "references": [
+        "overlap_folded_bands_dec24",
+        "overlap_folded_transport_dec24",
+        "overlap_folded_heat_dec24",
+        "overlap_folded_trace_dec24",
+        "overlap_folded_force_dec24",
+        "overlap_folded_iteration_dec24",
+        "overlap_folded_pair_dec24",
+        "overlap_folded_locality_dec24",
+        "overlap_folded_scales_dec24",
+        "overlap_folded_depth_dec24",
+        "overlap_folded_patches_dec24",
+        "overlap_folded_divergence_dec24",
+        "overlap_folded_vacuum_dec24",
+        "overlap_folded_means_dec24",
+        "overlap_folded_reviews_dec24"
+      ],
+      "scope_section": "1–5",
+      "reviewer": "/root/heat_audit",
+      "finding": "The fine descending means admit all ordinary and corrected equation multiplicities, arbitrary coincidences and independent nested widths with the four-run and six-run choices. At every fixed product radius the ordinary surplus in joint variation is bounded by C_R beta^(-10^(-8)/32). The mixed contacts retain the actual common connectors.",
+      "hypotheses": [
+        "Original single adjoint Majorana thermal integral with the smooth collar, common mass and its own Z_m. Use a = 1/(32 b) with ternary b, the prescribed logarithmic coupling and fixed or expanding equal periods of the scope review. For ell = 1 + log beta use a/sqrt(ell) <= m <= a.",
+        "Bounded deterministic profiles on fixed compact physical supports with summable radius-weighted supremum in each list. Use the discrete mixed sums, positive Berezin exponent, both chiralities, corrected equation contact and fixed terminal graph. Continuum quadrature additionally needs the weighted cellwise Lipschitz bound."
+      ],
+      "excluded": "No all-surplus theorem at m = 0, arbitrary routes, independent blocking noise, critical tuning, C14.2, C18, interacting continuum or supersymmetry claim.",
+      "next": "Control opposite-chirality low contributions, charged saturation, joint noise and the complete normalized critical estimate."
+    }
+  ]
+}

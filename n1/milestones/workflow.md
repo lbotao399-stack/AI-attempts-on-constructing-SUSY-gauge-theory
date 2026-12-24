@@ -511,3 +511,22 @@ under `coordination/spectral_sources_assessment_pin_1_11.json`.
 Copy the exact published bytes and pin their source in the project.
 The previous publication stays in place during proposal review.
 A pending assessment cannot pass the published snapshot check.
+
+## 18. Adjoint overlap C14.1 on map 1.11.0
+
+First replay §17 in full, including the partial overlap decision.
+Check the prior ledger blob and the exact
+[initial assessment](history/map_1_11_0_initial/assessment.json) against
+[its project](history/map_1_11_0_initial/project.json) and the original
+publication and implementation proofs. Then apply the
+[one additional decision](overlap_means_1_11.json) from
+[PR 803](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/803)
+and the [scope review](../research/overlap_adjoint_20261205/overlap_folded_scope_dec24.md).
+The proof files share a directory and use one archived Git tree chain.
+C14.2 retains its original weight, obligations and grade. The Wilson
+decision already covers C14.1 in the cross-route inventory.
+
+Use the commands and publication order in §§14–17. The added proofs
+are `n1/milestones/overlap_means_sources_pin_1_11.json`,
+`n1/milestones/overlap_means_implementation_pin_1_11.json` and
+`coordination/overlap_means_assessment_pin_1_11.json`.
