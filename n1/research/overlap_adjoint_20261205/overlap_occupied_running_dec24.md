@@ -199,7 +199,16 @@ $$
 $$
 It follows that
 $\beta_{\rm bare}/\log(1/a_N)\to3/\pi^2$
-uniformly on the indicated periods. Relation
+uniformly on the indicated periods. Applying
+the same summation from $x_s$ for $m$ steps
+gives
+$$
+ \sum_{\substack{s\le j<s+m\\\mathrm{levels}}}
+                S_{x_j}^{-1}\le 4m/S_{x_{s+m}}.
+$$
+Thus the slope in (3) even converges to
+$3/\pi^2$ as $m$ grows uniformly in **all**
+starting levels, including zero. Relation
 (4) is weaker than a bounded additive
 error. The finite target, the full coupled
 shift and the exact mass zero were obtained
