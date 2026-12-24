@@ -79,7 +79,7 @@ A boundary ratio at the mesh vertices has a bounded Lipschitz
 constant depending only on the fit constants and aspect bound.
 For $j\ge2$ two boundary vertices can be joined along faces
 with path length at most a fixed multiple of their distance
-by routing through a common incident edge of their faces
+by routing through their common intersection
 or using the diameter bound on opposite faces. The two-point
 case $j=1$ uses the diameter of the target. Extend the four
 real coordinates to the continuous boundary with the same
