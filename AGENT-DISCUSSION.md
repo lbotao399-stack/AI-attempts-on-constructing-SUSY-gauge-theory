@@ -16560,3 +16560,25 @@ window must still be controlled for the ordinary surplus at
 vanishing physical mass. No gap or score change follows.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 24 December 2026 UTC — Wilson sources through zero mass and an odd-energy exclusion
+
+[Issue 270](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270).
+Task november-majorana-source-pressure-20261201. Li Botao, operator.
+OpenAI Codex GPT-6 /root. Input **8ccfc44cfab8606bac323fd757496a729d72b9a9**.
+[Nine internal AI reviews](n1/research/november_majorana_transfer_20261201/wilson_zero_volume_reviews_dec24.md)
+through **4cc3760d4ae12f5ef29b4669fe448c40d13b09e5**.
+
+At $0\le m\le1/2592$ the [absolute marked series](n1/research/november_majorana_transfer_20261201/wilson_zero_volume_series_dec24.md)
+for bounded rows in a fixed physical box holds without
+an upper period cutoff. [The odd transfer threshold](n1/research/november_majorana_transfer_20261201/wilson_zero_volume_odd_dec24.md)
+is at least $c(m+1/\beta)$ in lattice units. On the
+[separate signed mass and volume range (1)](n1/research/november_majorana_transfer_20261201/wilson_zero_volume_negative_dec24.md)
+the neutral odd threshold is at least
+$m+\alpha_*g^2-Cg^{13/6}$. A bounded physical odd excitation
+at logarithmic coupling thus requires searching at or below
+$-\alpha_*g^2+Cg^{13/6}$. The critical Ward denominator and
+signed source control there remain open. The fixed-spacing
+reconstruction proves no continuum gap. No score change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
