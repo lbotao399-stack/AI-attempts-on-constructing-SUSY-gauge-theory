@@ -1365,7 +1365,13 @@ STEP_CODE_REVIEW = {
     'blob_sha': '30ec97188fa4dbc30ee2e402995e2024813099c6',
 }
 TRAJECTORY_PLAN = '56e594d01abec508322bdb96830022247dbe246d'
-TRAJECTORY_CODE_REVIEW = None
+TRAJECTORY_CODE_REVIEW = {
+    'reviewer': '/root/heat_audit',
+    'candidate': '78df4ea17461202b6558005b1a58cba531fc73fe',
+    'commit': '4fff3e9df8774c7aa457f10952085774fa8c3de7',
+    'path': 'n1/milestones/overlap_trajectory_implementation_review_1_11.md',
+    'blob_sha': '181ecd8ecb7260b568bc882353ed9330a0cddfe6',
+}
 ACTIVE_ROUTES = ('wilson_majorana', 'adjoint_overlap')
 
 

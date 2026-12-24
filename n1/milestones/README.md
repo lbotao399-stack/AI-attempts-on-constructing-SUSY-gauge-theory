@@ -2,7 +2,7 @@
 
 **75 concrete milestones · 100 points · version 1.11.0 · assessed 2026-12-24.**
 
-**Map 1.11.0: graded credit; assessment state: proposed.**
+**Map 1.11.0: graded credit; assessment state: reviewed.**
 
 Separate jointly routed fine means, absolute two-point variation, an entire common series, continuous tensor covariance, reflected words and volume orders. Keep the old acceptance, budgets and all previous evidence. Verify a neutral replay and require direct proof on every credited active leaf.
 
