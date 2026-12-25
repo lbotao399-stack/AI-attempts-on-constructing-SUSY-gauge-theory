@@ -214,9 +214,11 @@ small interval even on fields which do.
 On $t=1,k=2$ there is a single four-slot
 block at height $c\in(0,u]$. All four slots
 are used on it. Every other factor must be
-the vacuum coefficient, so there is no
-simultaneous exact kernel term. In the
-oriented basis of words §2 the value on
+the vacuum coefficient. Define (5) to be
+**zero** unless $t=1$ and $\dim\ker D=0$.
+Indeed a simultaneous exact kernel would
+require further slots. On this support, in
+the oriented basis of words §2 the value on
 the two bilinears, before integration, is
 $$
         -(1-c^2)\!
