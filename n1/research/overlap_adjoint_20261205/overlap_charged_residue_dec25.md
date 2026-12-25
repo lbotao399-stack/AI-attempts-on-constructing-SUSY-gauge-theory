@@ -243,9 +243,10 @@ times $P'(0)$, since $P(0)$ is identically
 zero. Thus (5) proves that this entire
 function is not identically zero.
 
-Take $N$ now to be $n_N(i)$ of trajectory
-§1 in the statements of (1)–(5), that is,
-use the actual integer side there. Require
+In (1)–(5) write $N_{\rm side}$ for the
+side denoted there by $N$. For depth $N$
+in [trajectory §1](overlap_occupied_trajectory_dec24.md)
+apply these results with $N_{\rm side}=n_N(i)$. Require
 the lower cutoff onset for the two separations
 $1/3$ and $3^i/3$ to meet the common threshold
 above. This is automatic on a tail independent
