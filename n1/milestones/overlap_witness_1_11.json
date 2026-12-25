@@ -1,0 +1,151 @@
+{
+  "main": "d632a332034575a8b6675793d5977746103bb324",
+  "tree": "4a651b0f5b9c26383a4ee0a8ff2079281b0aa9d6",
+  "date": "2026-12-25",
+  "previous_ledger_blob": "d8e8c4f8d3dedb29a1457c29468cb80731cfcd77",
+  "previous_assessment_blob": "f0242ad2790fca992af7b2f5ff0a66228c2a7b80",
+  "previous_project_blob": "05098f3e2ec74ffcefe81bac166331a022d62b99",
+  "packets": {
+    "overlap_witness": {
+      "commit": "d632a332034575a8b6675793d5977746103bb324",
+      "pull_request": 826,
+      "sources": {
+        "check_overlap_spectrum_exterior_dec25": {
+          "path": "n1/research/overlap_adjoint_20261205/check_overlap_spectrum_exterior_dec25.py",
+          "blob_sha": "a91dd511f3101a538321f74e5f182403767de5dd",
+          "kind": "verification_script"
+        },
+        "check_overlap_spectrum_witness_dec25": {
+          "path": "n1/research/overlap_adjoint_20261205/check_overlap_spectrum_witness_dec25.py",
+          "blob_sha": "f1c8ccc2f8855e99257f93b8870220ddd8039e63",
+          "kind": "verification_script"
+        },
+        "overlap_spectrum_angles_dec25": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_spectrum_angles_dec25.md",
+          "blob_sha": "adbbd09d7f19999bfd1356b3c84a31726c380523",
+          "kind": "proof_note"
+        },
+        "overlap_spectrum_bottom_dec25": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_spectrum_bottom_dec25.md",
+          "blob_sha": "49d05de7c28cd8e40295f3fc869829abe6c72c64",
+          "kind": "proof_note"
+        },
+        "overlap_spectrum_contacts_dec25": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_spectrum_contacts_dec25.md",
+          "blob_sha": "6b9c4d70be4cd2e6ff8b459dddc512e49795dd6f",
+          "kind": "proof_note"
+        },
+        "overlap_spectrum_exterior_dec25": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_spectrum_exterior_dec25.md",
+          "blob_sha": "fb94676393851a3b4e089dc5dd2e883c0c5c85b0",
+          "kind": "proof_note"
+        },
+        "overlap_spectrum_hybrid_dec25": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_spectrum_hybrid_dec25.md",
+          "blob_sha": "2d4ef2eb175175fe914cc68da798f009c1262496",
+          "kind": "proof_note"
+        },
+        "overlap_spectrum_limits_dec25": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_spectrum_limits_dec25.md",
+          "blob_sha": "2f19428dc3e6a3ba6589a983ed6b1277fa321221",
+          "kind": "proof_note"
+        },
+        "overlap_spectrum_local_dec25": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_spectrum_local_dec25.md",
+          "blob_sha": "af006d4f00404d74786b2e850dc0c08e95e4c1a1",
+          "kind": "proof_note"
+        },
+        "overlap_spectrum_margin_dec25": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_spectrum_margin_dec25.md",
+          "blob_sha": "0a41a5374786c6c27e6ff1e46e4547043abb2e9c",
+          "kind": "proof_note"
+        },
+        "overlap_spectrum_moments_dec25": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_spectrum_moments_dec25.md",
+          "blob_sha": "3ba214df5fb8784b392252b6ff4ea6bbcd7d7dc8",
+          "kind": "proof_note"
+        },
+        "overlap_spectrum_paths_dec25": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_spectrum_paths_dec25.md",
+          "blob_sha": "91293c030551f52a8dd0dda1db1b60f580dabc15",
+          "kind": "proof_note"
+        },
+        "overlap_spectrum_probe_dec25": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_spectrum_probe_dec25.md",
+          "blob_sha": "d9fcbd04b690074e25b9bf22aed17d3d929b0c4f",
+          "kind": "proof_note"
+        },
+        "overlap_spectrum_reviews_dec25": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_spectrum_reviews_dec25.md",
+          "blob_sha": "078e2b68d439b022dede51c9d5c531fc2c57cf58",
+          "kind": "scope_review"
+        },
+        "overlap_spectrum_rows_dec25": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_spectrum_rows_dec25.md",
+          "blob_sha": "57833aec8ec8d3a8493595afdc023e2ffb623b5b",
+          "kind": "proof_note"
+        },
+        "overlap_spectrum_scope_dec25": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_spectrum_scope_dec25.md",
+          "blob_sha": "e5bea63a94e00759d16e8bc7edd3aa7447353764",
+          "kind": "scope_review"
+        },
+        "overlap_spectrum_separation_dec25": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_spectrum_separation_dec25.md",
+          "blob_sha": "849ce30c238aad5a1162029a4a796568458a1630",
+          "kind": "proof_note"
+        },
+        "overlap_spectrum_sparse_dec25": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_spectrum_sparse_dec25.md",
+          "blob_sha": "6accdf271b5c19ab0594d93dd7353f73ce5a14f0",
+          "kind": "proof_note"
+        },
+        "overlap_spectrum_target_dec25": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_spectrum_target_dec25.md",
+          "blob_sha": "dfd444aff9a82617883363941c011b84720bf423",
+          "kind": "proof_note"
+        },
+        "overlap_spectrum_witness_dec25": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_spectrum_witness_dec25.md",
+          "blob_sha": "61ee13bc568520a84892bd829d403877153cc183",
+          "kind": "proof_note"
+        }
+      }
+    }
+  },
+  "decisions": [
+    {
+      "route": "adjoint_overlap",
+      "atom": "D05",
+      "packet": "overlap_witness",
+      "references": [
+        "overlap_spectrum_witness_dec25",
+        "overlap_spectrum_margin_dec25",
+        "overlap_spectrum_probe_dec25",
+        "overlap_spectrum_sparse_dec25",
+        "overlap_spectrum_limits_dec25",
+        "overlap_spectrum_angles_dec25",
+        "overlap_spectrum_contacts_dec25",
+        "overlap_spectrum_hybrid_dec25",
+        "overlap_spectrum_moments_dec25",
+        "overlap_spectrum_local_dec25",
+        "overlap_spectrum_paths_dec25",
+        "overlap_spectrum_rows_dec25",
+        "overlap_spectrum_exterior_dec25",
+        "overlap_spectrum_separation_dec25",
+        "overlap_spectrum_bottom_dec25",
+        "overlap_spectrum_target_dec25",
+        "overlap_spectrum_reviews_dec25"
+      ],
+      "scope_section": "1–5",
+      "reviewer": "/root/folded_review",
+      "finding": "The separated sum of color-singlet chiral powers with absolute surplus eight has a strictly positive continuum value on one fixed thermal torus. The prescribed same-Weyl contact cancels the entire matched Gaussian contribution for every mixed covariance. Sparse sampling on the integrated density, a relative occupied-plane bound and positivity of the complete-line coefficients before integration give a cutoff-independent margin in the original massless vacuum units. The common fixed-period extraction includes these tests with the marked currents, pairs, gauge observations and shared noise.",
+      "hypotheses": [
+        "Use the C16 real massless trajectory of the single adjoint Majorana with the original positive exponent, collar, periodic space, antiperiodic spin time and trivial center background. Keep the unmarked coupling, wave and mass readings, the actual logarithmic slope and every singular contribution. Fix the auxiliary geometry, stride, letter weight, delay and one observing level as in probe and margin before extracting the continuum subsequence.",
+        "Use the fixed physical smearing of the microscopic fields with the full conditional local history, fitted waves and the exact same-draw contact matrix. Take the joint exterior powers at one root and disjoint enlarged supports at different roots. The event of good coarse flux is restricted only inside the lower estimate. Use one observing level within each added product, with the common subsequence of witness section 3."
+      ],
+      "excluded": "No uniqueness, unsmeared pair lower bound, volume-uniform margin, full shrinking-window estimate, unrestricted renormalized hierarchy, reflection positivity, supersymmetry or mass gap. D01.2, D02.2, D04.2, C14.2 and C18 retain their remaining conditions. D11 requires persistence in the increasing-volume limit. No criterion or other route changes.",
+      "next": "Control the leading physical functionals uniformly on expanding equal thermal tori and prove preservation of a separated interaction margin in the four-space limit."
+    }
+  ]
+}

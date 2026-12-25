@@ -14,6 +14,7 @@ INITIAL = HERE / "history/map_1_11_0_initial"
 MEANS = HERE / "history/map_1_11_0_means"
 STEP = HERE / "history/map_1_11_0_step"
 TRAJECTORY = HERE / "history/map_1_11_0_trajectory"
+INDUCTION = HERE / "history/map_1_11_0_induction"
 helpers = runpy.run_path(str(HERE / "test_ordered_ward.py"))
 read, nodes, atoms, index = (helpers[k] for k in ("read", "nodes", "atoms", "index"))
 manager, coord, pins = (helpers[k] for k in ("manager", "coord", "pins"))
@@ -42,6 +43,9 @@ class SpectralSources(unittest.TestCase):
         cls.fitted = manager.trajectory_ledger()
         cls.fourth = read(TRAJECTORY / "assessment.json")
         cls.induction = read(HERE / "overlap_induction_1_11.json")
+        cls.inducted = manager.induction_ledger()
+        cls.fifth = read(INDUCTION / "assessment.json")
+        cls.witness = read(HERE / "overlap_witness_1_11.json")
         cls.ledger = read(HERE / "ledger.json")
         cls.raw = (HERE / "assessment.json").read_bytes()
         cls.after = json.loads(cls.raw, parse_float=Fraction)
@@ -333,7 +337,8 @@ class SpectralSources(unittest.TestCase):
         for mode in ("missing", "scope", "wrong", "budget", "source", "overlap", "exclusions", "means_scope",
                      "step_scope", "step_exclusions", "step_hypotheses", "step_omission", "step_weight",
                      "fit_scope", "fit_exclusions", "fit_hypotheses", "fit_omission", "fit_weight",
-                     "induct_scope", "induct_exclusions", "induct_hypotheses", "induct_omission", "induct_weight"):
+                     "induct_scope", "induct_exclusions", "induct_hypotheses", "induct_omission", "induct_weight",
+                     "witness_scope", "witness_exclusions", "witness_hypotheses", "witness_omission", "witness_weight"):
             bad = copy.deepcopy(self.ledger)
             refs = nodes(bad)["D07.2"]["routes"][ACTIVE[1]]["closure_evidence"]
             if mode == "missing":
@@ -344,9 +349,9 @@ class SpectralSources(unittest.TestCase):
                 refs[-2]["source"] = refs[0]["source"]
             elif mode == "budget":
                 nodes(bad)["D07.2"]["credit_units"] += 1
-            elif mode.startswith(("step_", "fit_", "induct_")):
+            elif mode.startswith(("step_", "fit_", "induct_", "witness_")):
                 gate, change = mode.split("_")
-                node = nodes(bad)[{"step": "C15", "fit": "C16", "induct": "C17"}[gate]]
+                node = nodes(bad)[{"step": "C15", "fit": "C16", "induct": "C17", "witness": "D05"}[gate]]
                 state = node["routes"][ACTIVE[1]]
                 if change == "scope":
                     state["completion_status_review"] = self.after["scoring_revision"]["scope_review"]
@@ -537,6 +542,32 @@ class SpectralSources(unittest.TestCase):
             with self.subTest(key=key), self.assertRaises(ValueError):
                 pins.verify_induction_inputs(dict(self.induction, **{key: "a"*40}))
 
+    def test_induction_publication_and_witness_sources(self):
+        self.assertEqual(manager.assess(self.inducted), self.fifth)
+        for doc, key in [(self.inducted, "previous_ledger_blob"), (self.fifth, "previous_assessment_blob")]:
+            self.assertEqual(manager.git_blob((manager.exact_json(doc) + "\n").encode()), self.witness[key])
+        source = read(INDUCTION / "project.json")["milestone_source"]
+        self.assertEqual(source["commit"], "ca3af32ac2fc2187ac5d5071c4f61bacd26fdef6")
+        args = source["commit"], source["assessment_path"], source["assessment_blob"], (INDUCTION / "assessment.json").read_bytes()
+        proof = read(ROOT / "coordination/overlap_induction_assessment_pin_1_11.json")
+        pins.verify(proof, *args)
+        for i in range(len(proof["trees"])):
+            altered = copy.deepcopy(proof)
+            altered["trees"][i] = altered["trees"][i][4:]
+            with self.assertRaises(ValueError):
+                pins.verify(altered, *args)
+        pins.verify_witness_inputs(self.witness)
+        packet = self.witness["packets"]["overlap_witness"]
+        self.assertEqual(len(packet["sources"]), 20)
+        for key in packet["sources"]:
+            altered = copy.deepcopy(self.witness)
+            altered["packets"]["overlap_witness"]["sources"][key]["blob_sha"] = "a"*40
+            with self.subTest(key=key), self.assertRaises(ValueError):
+                pins.verify_witness_inputs(altered)
+        for key in ("previous_project_blob", "previous_assessment_blob", "main", "tree"):
+            with self.subTest(key=key), self.assertRaises(ValueError):
+                pins.verify_witness_inputs(dict(self.witness, **{key: "a"*40}))
+
     def test_direct_step_and_no_other_change(self):
         self.check_direct_change(self.means, self.stepped, self.second, self.third, self.step, "overlap_step",
                                  "C15", 816, "029581715c6846f4ef5af83365bbf69eb648b214", 74,
@@ -549,11 +580,17 @@ class SpectralSources(unittest.TestCase):
                                  {"check_overlap_occupied_" + k + "_dec24" for k in ("words", "regions", "stationary", "fit")})
 
     def test_direct_induction_and_no_other_change(self):
-        self.check_direct_change(self.fitted, self.ledger, self.fourth, self.after, self.induction, "overlap_induction",
+        self.check_direct_change(self.fitted, self.inducted, self.fourth, self.fifth, self.induction, "overlap_induction",
                                  "C17", 824, "ef3514424b29970c2e50f6cb9812fc42ffcdff8e", 76,
                                  "overlap_division_scope_dec25", {"check_overlap_division_" + k for k in
                                                                  ("collision_dec25", "retained_dec25",
                                                                   "square_dec24", "joint_dec24")})
+
+    def test_direct_witness_and_no_other_change(self):
+        self.check_direct_change(self.inducted, self.ledger, self.fifth, self.after, self.witness, "overlap_witness",
+                                 "D05", 826, "d632a332034575a8b6675793d5977746103bb324", 77,
+                                 "overlap_spectrum_scope_dec25", {"check_overlap_spectrum_" + k + "_dec25"
+                                                                 for k in ("witness", "exterior")})
 
     def check_direct_change(self, prior, current, earlier, later, plan, name, gate, pr, commit, total, scope_name, programs):
         before, after = atoms(prior), atoms(current)
@@ -666,11 +703,26 @@ class SpectralSources(unittest.TestCase):
             pins.verify_review(manager.STEP_CODE_REVIEW, trajectory=True)
         with self.assertRaises(ValueError):
             pins.verify_review(prior, induction=True, trajectory=True)
-        record = manager.INDUCTION_CODE_REVIEW
+        prior = manager.INDUCTION_CODE_REVIEW
+        pins.verify_review(prior, induction=True)
+        for key, value in dict(path=pins.WARD_REVIEW_PATH, reviewer="/root/wrong_reviewer", candidate="c"*40,
+                               commit=self.plan["main"], blob_sha="a"*40).items():
+            with self.subTest(key=key), patch.object(manager, "INDUCTION_CODE_REVIEW", dict(prior, **{key: value})):
+                with self.assertRaises(ValueError):
+                    manager.spectral_sources_ledger()
+                forged = copy.deepcopy(self.after)
+                forged["scoring_revision"]["overlap_witness_update"]["previous_implementation_review"][key] = value
+                with self.assertRaises(coord.Invalid):
+                    coord.validate_spectral_sources_assessment(forged, self.routes)
+        with self.assertRaises(ValueError):
+            pins.verify_review(manager.TRAJECTORY_CODE_REVIEW, induction=True)
+        with self.assertRaises(ValueError):
+            pins.verify_review(prior, witness=True, induction=True)
+        record = manager.WITNESS_CODE_REVIEW
         if record:
-            pins.verify_review(record, induction=True)
+            pins.verify_review(record, witness=True)
             source = read(ROOT / "coordination/project.json")["milestone_source"]
-            proof = read(ROOT / "coordination/overlap_induction_assessment_pin_1_11.json")
+            proof = read(ROOT / "coordination/overlap_witness_assessment_pin_1_11.json")
             args = (source["commit"], source["assessment_path"], source["assessment_blob"], self.raw)
             pins.verify(proof, *args)
             for i in range(len(proof["trees"])):
@@ -679,17 +731,17 @@ class SpectralSources(unittest.TestCase):
                 with self.assertRaises(ValueError):
                     pins.verify(altered, *args)
         else:
-            record = dict(prior, candidate=self.induction["main"], path=pins.INDUCTION_REVIEW_PATH,
+            record = dict(prior, candidate=self.witness["main"], path=pins.WITNESS_REVIEW_PATH,
                           reviewer="/root/heat_audit")
         with self.assertRaises(ValueError):
-            pins.verify_review(prior, induction=True)
+            pins.verify_review(prior, witness=True)
         with self.assertRaises(ValueError):
-            pins.verify_review(prior, spectral=True, induction=True)
+            pins.verify_review(prior, spectral=True, witness=True)
         with self.assertRaises(ValueError):
             pins.verify_review(prior, spectral=True, ward=True)
         for key, value in dict(path=prior["path"], reviewer="/root/wrong_reviewer", candidate="c"*40,
                                commit=self.plan["main"], blob_sha="a"*40).items():
-            with self.subTest(key=key), patch.object(manager, "INDUCTION_CODE_REVIEW", dict(record, **{key: value})):
+            with self.subTest(key=key), patch.object(manager, "WITNESS_CODE_REVIEW", dict(record, **{key: value})):
                 forged = manager.spectral_sources_ledger()
                 self.assertTrue(manager.validate(forged))
                 with self.assertRaises(coord.Invalid):
@@ -698,29 +750,30 @@ class SpectralSources(unittest.TestCase):
     def test_publication(self):
         project, snapshot, tasks, raw = coord.read_inputs(ROOT)
         source = project["milestone_source"]
-        if manager.INDUCTION_CODE_REVIEW is None:
+        if manager.WITNESS_CODE_REVIEW is None:
             self.assertEqual(self.after["assessment_state"], "proposed")
-            self.assertEqual(snapshot, self.fourth)
+            self.assertEqual(snapshot, self.fifth)
             with self.assertRaises(coord.Invalid):
                 coord.validate(project, snapshot, tasks, raw, published=True)
         else:
             self.assertEqual(self.after["assessment_state"], "reviewed")
             self.assertEqual(raw, self.raw)
             coord.validate(project, snapshot, tasks, raw, published=True)
-            for key, value in [("commit", self.induction["main"]), ("proof_commit", source["commit"])]:
+            for key, value in [("commit", self.witness["main"]), ("proof_commit", source["commit"])]:
                 changed = copy.deepcopy(project)
                 changed["milestone_source"][key] = value
                 with self.assertRaises(coord.Invalid):
                     coord.validate(changed, snapshot, tasks, raw, published=True)
         source.update(pending_pins=["commit", "pull_request"], commit=coord.PLACEHOLDER_COMMIT,
                       pull_request=0, assessment_blob=manager.git_blob(self.raw),
-                      proof_commit=self.induction["main"], assessed_main=self.induction["main"])
+                      proof_commit=self.witness["main"], assessed_main=self.witness["main"])
         coord.validate(project, self.after, tasks, self.raw)
         report = coord.render(project, self.after, tasks)
         for snippet in ("spectral_sources_1_11.md", "spectral_sources_scope_1_11.md", "103 atomic gates",
-                        "C14.1, D01.1, D04.1, D06.1, D07.1, D10.1", "72.7/100", "76/100", "overlap_folded_scope_dec24.md",
+                        "C14.1, D01.1, D04.1, D06.1, D07.1, D10.1", "72.7/100", "77/100", "overlap_folded_scope_dec24.md",
                         "overlap_full_activities_scope_dec24.md", "overlap_occupied_scope_dec24.md",
-                        "overlap_division_scope_dec25.md", "D10.1, C14.1, C15, C16, C17",
+                        "overlap_division_scope_dec25.md", "overlap_spectrum_scope_dec25.md",
+                        "D10.1, C14.1, C15, C16, C17, D05",
                         "Prior credit with empty references"):
             self.assertIn(snippet, report)
         with self.assertRaises(coord.Invalid):

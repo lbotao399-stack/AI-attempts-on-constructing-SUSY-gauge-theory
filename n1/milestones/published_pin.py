@@ -91,6 +91,10 @@ INDUCTION_REVIEW_PATH = 'n1/milestones/overlap_induction_implementation_review_1
 INDUCTION_REVIEW_PIN = 'n1/milestones/overlap_induction_implementation_pin_1_11.json'
 
 
+WITNESS_REVIEW_PATH = 'n1/milestones/overlap_witness_implementation_review_1_11.md'
+WITNESS_REVIEW_PIN = 'n1/milestones/overlap_witness_implementation_pin_1_11.json'
+
+
 def verify_means_inputs(plan):
     verify_supplement(plan, 'initial', 'spectral_sources', 'overlap_means')
 
@@ -105,6 +109,10 @@ def verify_trajectory_inputs(plan):
 
 def verify_induction_inputs(plan):
     verify_supplement(plan, 'trajectory', 'overlap_trajectory', 'overlap_induction')
+
+
+def verify_witness_inputs(plan):
+    verify_supplement(plan, 'induction', 'overlap_induction', 'overlap_witness')
 
 
 def verify_supplement(plan, archive, previous, name):
@@ -131,8 +139,8 @@ def verify_supplement(plan, archive, previous, name):
 
 
 def verify_review(record, *, edge=False, products=False, ward=False, spectral=False, means=False, step=False,
-                  trajectory=False, induction=False):
-    if sum((edge, products, ward, spectral, means, step, trajectory, induction)) > 1:
+                  trajectory=False, induction=False, witness=False):
+    if sum((edge, products, ward, spectral, means, step, trajectory, induction, witness)) > 1:
         raise ValueError('select one implementation receipt')
     path, pin = (EDGE_REVIEW_PATH, EDGE_REVIEW_PIN) if edge else (REVIEW_PATH, REVIEW_PIN)
     if products:
@@ -159,6 +167,10 @@ def verify_review(record, *, edge=False, products=False, ward=False, spectral=Fa
         path, pin = INDUCTION_REVIEW_PATH, INDUCTION_REVIEW_PIN
         if record['reviewer'] != '/root/heat_audit':
             raise ValueError('unexpected overlap induction implementation reviewer')
+    if witness:
+        path, pin = WITNESS_REVIEW_PATH, WITNESS_REVIEW_PIN
+        if record['reviewer'] != '/root/heat_audit':
+            raise ValueError('unexpected overlap witness implementation reviewer')
     if (record['path'] != path or not re.fullmatch(r'/root/[a-z0-9_]+', record['reviewer'])
             or not re.fullmatch(r'[0-9a-f]{40}', record['candidate'])):
         raise ValueError('invalid implementation receipt')

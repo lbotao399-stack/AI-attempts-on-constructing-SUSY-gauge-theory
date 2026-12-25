@@ -4,8 +4,8 @@
   "assessment_date": "2026-12-25",
   "assessment_timezone": "UTC",
   "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
-  "assessed_main": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e",
-  "assessed_main_tree": "ab1f3b1db98281396cb1acbe2b2f89cb9217d7e2",
+  "assessed_main": "d632a332034575a8b6675793d5977746103bb324",
+  "assessed_main_tree": "4a651b0f5b9c26383a4ee0a8ff2079281b0aa9d6",
   "main_evidence_commits": [
     "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2",
     "a0807675f124c27be485c4fbb7f84976ba4956c5",
@@ -95,7 +95,8 @@
     "011fbd4f212aa108484f4cebfe979667a53fb7ae",
     "029581715c6846f4ef5af83365bbf69eb648b214",
     "89c18ddf0263a58947c15cb660b36d81944c4e8b",
-    "ef3514424b29970c2e50f6cb9812fc42ffcdff8e"
+    "ef3514424b29970c2e50f6cb9812fc42ffcdff8e",
+    "d632a332034575a8b6675793d5977746103bb324"
   ],
   "assessment_updates": [
     {
@@ -19414,6 +19415,206 @@
       "availability": "assessed_main",
       "pull_request": 824,
       "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ef3514424b29970c2e50f6cb9812fc42ffcdff8e/n1/research/overlap_adjoint_20261205/overlap_division_widths_dec25.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/check_overlap_spectrum_exterior_dec25.py",
+      "blob_sha": "a91dd511f3101a538321f74e5f182403767de5dd",
+      "kind": "verification_script",
+      "id": "d632a332034575a8b6675793d5977746103bb324:n1/research/overlap_adjoint_20261205/check_overlap_spectrum_exterior_dec25.py",
+      "commit": "d632a332034575a8b6675793d5977746103bb324",
+      "availability": "assessed_main",
+      "pull_request": 826,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d632a332034575a8b6675793d5977746103bb324/n1/research/overlap_adjoint_20261205/check_overlap_spectrum_exterior_dec25.py"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/check_overlap_spectrum_witness_dec25.py",
+      "blob_sha": "f1c8ccc2f8855e99257f93b8870220ddd8039e63",
+      "kind": "verification_script",
+      "id": "d632a332034575a8b6675793d5977746103bb324:n1/research/overlap_adjoint_20261205/check_overlap_spectrum_witness_dec25.py",
+      "commit": "d632a332034575a8b6675793d5977746103bb324",
+      "availability": "assessed_main",
+      "pull_request": 826,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d632a332034575a8b6675793d5977746103bb324/n1/research/overlap_adjoint_20261205/check_overlap_spectrum_witness_dec25.py"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_spectrum_angles_dec25.md",
+      "blob_sha": "adbbd09d7f19999bfd1356b3c84a31726c380523",
+      "kind": "proof_note",
+      "id": "d632a332034575a8b6675793d5977746103bb324:n1/research/overlap_adjoint_20261205/overlap_spectrum_angles_dec25.md",
+      "commit": "d632a332034575a8b6675793d5977746103bb324",
+      "availability": "assessed_main",
+      "pull_request": 826,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d632a332034575a8b6675793d5977746103bb324/n1/research/overlap_adjoint_20261205/overlap_spectrum_angles_dec25.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_spectrum_bottom_dec25.md",
+      "blob_sha": "49d05de7c28cd8e40295f3fc869829abe6c72c64",
+      "kind": "proof_note",
+      "id": "d632a332034575a8b6675793d5977746103bb324:n1/research/overlap_adjoint_20261205/overlap_spectrum_bottom_dec25.md",
+      "commit": "d632a332034575a8b6675793d5977746103bb324",
+      "availability": "assessed_main",
+      "pull_request": 826,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d632a332034575a8b6675793d5977746103bb324/n1/research/overlap_adjoint_20261205/overlap_spectrum_bottom_dec25.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_spectrum_contacts_dec25.md",
+      "blob_sha": "6b9c4d70be4cd2e6ff8b459dddc512e49795dd6f",
+      "kind": "proof_note",
+      "id": "d632a332034575a8b6675793d5977746103bb324:n1/research/overlap_adjoint_20261205/overlap_spectrum_contacts_dec25.md",
+      "commit": "d632a332034575a8b6675793d5977746103bb324",
+      "availability": "assessed_main",
+      "pull_request": 826,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d632a332034575a8b6675793d5977746103bb324/n1/research/overlap_adjoint_20261205/overlap_spectrum_contacts_dec25.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_spectrum_exterior_dec25.md",
+      "blob_sha": "fb94676393851a3b4e089dc5dd2e883c0c5c85b0",
+      "kind": "proof_note",
+      "id": "d632a332034575a8b6675793d5977746103bb324:n1/research/overlap_adjoint_20261205/overlap_spectrum_exterior_dec25.md",
+      "commit": "d632a332034575a8b6675793d5977746103bb324",
+      "availability": "assessed_main",
+      "pull_request": 826,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d632a332034575a8b6675793d5977746103bb324/n1/research/overlap_adjoint_20261205/overlap_spectrum_exterior_dec25.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_spectrum_hybrid_dec25.md",
+      "blob_sha": "2d4ef2eb175175fe914cc68da798f009c1262496",
+      "kind": "proof_note",
+      "id": "d632a332034575a8b6675793d5977746103bb324:n1/research/overlap_adjoint_20261205/overlap_spectrum_hybrid_dec25.md",
+      "commit": "d632a332034575a8b6675793d5977746103bb324",
+      "availability": "assessed_main",
+      "pull_request": 826,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d632a332034575a8b6675793d5977746103bb324/n1/research/overlap_adjoint_20261205/overlap_spectrum_hybrid_dec25.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_spectrum_limits_dec25.md",
+      "blob_sha": "2f19428dc3e6a3ba6589a983ed6b1277fa321221",
+      "kind": "proof_note",
+      "id": "d632a332034575a8b6675793d5977746103bb324:n1/research/overlap_adjoint_20261205/overlap_spectrum_limits_dec25.md",
+      "commit": "d632a332034575a8b6675793d5977746103bb324",
+      "availability": "assessed_main",
+      "pull_request": 826,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d632a332034575a8b6675793d5977746103bb324/n1/research/overlap_adjoint_20261205/overlap_spectrum_limits_dec25.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_spectrum_local_dec25.md",
+      "blob_sha": "af006d4f00404d74786b2e850dc0c08e95e4c1a1",
+      "kind": "proof_note",
+      "id": "d632a332034575a8b6675793d5977746103bb324:n1/research/overlap_adjoint_20261205/overlap_spectrum_local_dec25.md",
+      "commit": "d632a332034575a8b6675793d5977746103bb324",
+      "availability": "assessed_main",
+      "pull_request": 826,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d632a332034575a8b6675793d5977746103bb324/n1/research/overlap_adjoint_20261205/overlap_spectrum_local_dec25.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_spectrum_margin_dec25.md",
+      "blob_sha": "0a41a5374786c6c27e6ff1e46e4547043abb2e9c",
+      "kind": "proof_note",
+      "id": "d632a332034575a8b6675793d5977746103bb324:n1/research/overlap_adjoint_20261205/overlap_spectrum_margin_dec25.md",
+      "commit": "d632a332034575a8b6675793d5977746103bb324",
+      "availability": "assessed_main",
+      "pull_request": 826,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d632a332034575a8b6675793d5977746103bb324/n1/research/overlap_adjoint_20261205/overlap_spectrum_margin_dec25.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_spectrum_moments_dec25.md",
+      "blob_sha": "3ba214df5fb8784b392252b6ff4ea6bbcd7d7dc8",
+      "kind": "proof_note",
+      "id": "d632a332034575a8b6675793d5977746103bb324:n1/research/overlap_adjoint_20261205/overlap_spectrum_moments_dec25.md",
+      "commit": "d632a332034575a8b6675793d5977746103bb324",
+      "availability": "assessed_main",
+      "pull_request": 826,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d632a332034575a8b6675793d5977746103bb324/n1/research/overlap_adjoint_20261205/overlap_spectrum_moments_dec25.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_spectrum_paths_dec25.md",
+      "blob_sha": "91293c030551f52a8dd0dda1db1b60f580dabc15",
+      "kind": "proof_note",
+      "id": "d632a332034575a8b6675793d5977746103bb324:n1/research/overlap_adjoint_20261205/overlap_spectrum_paths_dec25.md",
+      "commit": "d632a332034575a8b6675793d5977746103bb324",
+      "availability": "assessed_main",
+      "pull_request": 826,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d632a332034575a8b6675793d5977746103bb324/n1/research/overlap_adjoint_20261205/overlap_spectrum_paths_dec25.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_spectrum_probe_dec25.md",
+      "blob_sha": "d9fcbd04b690074e25b9bf22aed17d3d929b0c4f",
+      "kind": "proof_note",
+      "id": "d632a332034575a8b6675793d5977746103bb324:n1/research/overlap_adjoint_20261205/overlap_spectrum_probe_dec25.md",
+      "commit": "d632a332034575a8b6675793d5977746103bb324",
+      "availability": "assessed_main",
+      "pull_request": 826,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d632a332034575a8b6675793d5977746103bb324/n1/research/overlap_adjoint_20261205/overlap_spectrum_probe_dec25.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_spectrum_reviews_dec25.md",
+      "blob_sha": "078e2b68d439b022dede51c9d5c531fc2c57cf58",
+      "kind": "scope_review",
+      "id": "d632a332034575a8b6675793d5977746103bb324:n1/research/overlap_adjoint_20261205/overlap_spectrum_reviews_dec25.md",
+      "commit": "d632a332034575a8b6675793d5977746103bb324",
+      "availability": "assessed_main",
+      "pull_request": 826,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d632a332034575a8b6675793d5977746103bb324/n1/research/overlap_adjoint_20261205/overlap_spectrum_reviews_dec25.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_spectrum_rows_dec25.md",
+      "blob_sha": "57833aec8ec8d3a8493595afdc023e2ffb623b5b",
+      "kind": "proof_note",
+      "id": "d632a332034575a8b6675793d5977746103bb324:n1/research/overlap_adjoint_20261205/overlap_spectrum_rows_dec25.md",
+      "commit": "d632a332034575a8b6675793d5977746103bb324",
+      "availability": "assessed_main",
+      "pull_request": 826,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d632a332034575a8b6675793d5977746103bb324/n1/research/overlap_adjoint_20261205/overlap_spectrum_rows_dec25.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_spectrum_scope_dec25.md",
+      "blob_sha": "e5bea63a94e00759d16e8bc7edd3aa7447353764",
+      "kind": "scope_review",
+      "id": "d632a332034575a8b6675793d5977746103bb324:n1/research/overlap_adjoint_20261205/overlap_spectrum_scope_dec25.md",
+      "commit": "d632a332034575a8b6675793d5977746103bb324",
+      "availability": "assessed_main",
+      "pull_request": 826,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d632a332034575a8b6675793d5977746103bb324/n1/research/overlap_adjoint_20261205/overlap_spectrum_scope_dec25.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_spectrum_separation_dec25.md",
+      "blob_sha": "849ce30c238aad5a1162029a4a796568458a1630",
+      "kind": "proof_note",
+      "id": "d632a332034575a8b6675793d5977746103bb324:n1/research/overlap_adjoint_20261205/overlap_spectrum_separation_dec25.md",
+      "commit": "d632a332034575a8b6675793d5977746103bb324",
+      "availability": "assessed_main",
+      "pull_request": 826,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d632a332034575a8b6675793d5977746103bb324/n1/research/overlap_adjoint_20261205/overlap_spectrum_separation_dec25.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_spectrum_sparse_dec25.md",
+      "blob_sha": "6accdf271b5c19ab0594d93dd7353f73ce5a14f0",
+      "kind": "proof_note",
+      "id": "d632a332034575a8b6675793d5977746103bb324:n1/research/overlap_adjoint_20261205/overlap_spectrum_sparse_dec25.md",
+      "commit": "d632a332034575a8b6675793d5977746103bb324",
+      "availability": "assessed_main",
+      "pull_request": 826,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d632a332034575a8b6675793d5977746103bb324/n1/research/overlap_adjoint_20261205/overlap_spectrum_sparse_dec25.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_spectrum_target_dec25.md",
+      "blob_sha": "dfd444aff9a82617883363941c011b84720bf423",
+      "kind": "proof_note",
+      "id": "d632a332034575a8b6675793d5977746103bb324:n1/research/overlap_adjoint_20261205/overlap_spectrum_target_dec25.md",
+      "commit": "d632a332034575a8b6675793d5977746103bb324",
+      "availability": "assessed_main",
+      "pull_request": 826,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d632a332034575a8b6675793d5977746103bb324/n1/research/overlap_adjoint_20261205/overlap_spectrum_target_dec25.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_spectrum_witness_dec25.md",
+      "blob_sha": "61ee13bc568520a84892bd829d403877153cc183",
+      "kind": "proof_note",
+      "id": "d632a332034575a8b6675793d5977746103bb324:n1/research/overlap_adjoint_20261205/overlap_spectrum_witness_dec25.md",
+      "commit": "d632a332034575a8b6675793d5977746103bb324",
+      "availability": "assessed_main",
+      "pull_request": 826,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d632a332034575a8b6675793d5977746103bb324/n1/research/overlap_adjoint_20261205/overlap_spectrum_witness_dec25.md"
     }
   ],
   "milestones": [
@@ -37931,99 +38132,110 @@
           "partial_status_review": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/response_1212/review_wilson_d05.md"
         },
         "adjoint_overlap": {
-          "status": "partial",
-          "closure_note": "The original massless overlap two-source same-Weyl kernel obeys a full undivided contact identity on invertible and singular fields. It fixes each color-singlet bilinear contact to three before the four-source comparison. For two fixed disjoint physical profiles, all three Wick pairings from the independently fixed two-point data give 9-3*3-3*3+9=0, whereas the actual full Haar/Berezin coefficient is strictly positive. Both chiralities, all source sectors and vacuum-zero saturated contributions remain. The new supplier is the complete matched-data Gaussian discriminator; the earlier finite chiral positivity is an imported input. Remaining condition: A strictly positive cutoff-independent lower margin for the full separated coefficient is unproved after the multiplicative composite and interacting coupling/scale normalizations have been fixed independently. A common continuum limit with that margin is still required. Finite strict positivity and the complete Gaussian comparator therefore do not complete D05.",
+          "status": "complete",
+          "closure_note": "The separated sum of color-singlet chiral powers with absolute surplus eight has a strictly positive continuum value on one fixed thermal torus. The prescribed same-Weyl contact cancels the entire matched Gaussian contribution for every mixed covariance. Sparse sampling on the integrated density, a relative occupied-plane bound and positivity of the complete-line coefficients before integration give a cutoff-independent margin in the original massless vacuum units. The common fixed-period extraction includes these tests with the marked currents, pairs, gauge observations and shared noise.",
           "closure_evidence": [
             {
-              "source": "d712caa70bd46cc6ddf427afa395af3f0edb82f0:n1/research/overlap_adjoint_20261205/overlap_baseline_review.md",
-              "sections": "Full independent 86-atom review",
-              "scope": "Only the frozen old-evidence baseline A01-A08 and B01 is complete."
+              "source": "d632a332034575a8b6675793d5977746103bb324:n1/research/overlap_adjoint_20261205/overlap_spectrum_witness_dec25.md",
+              "sections": "Full note",
+              "scope": "D05 only, within the specified physical family."
             },
             {
-              "source": "5b45584dced465f89efc72c79c40ca7d910d86f2:n1/research/joint60_20261209/overlap/separated_wick_excess.md",
-              "sections": "Full undivided same-Weyl identity, independently fixed contact, complete Gaussian comparator and actual full separated positivity",
-              "scope": "The original massless overlap two-source same-Weyl kernel obeys a full undivided contact identity on invertible and singular fields. It fixes each color-singlet bilinear contact to three before the four-source comparison. For two fixed disjoint physical profiles, all three Wick pairings from the independently fixed two-point data give 9-3*3-3*3+9=0, whereas the actual full Haar/Berezin coefficient is strictly positive. Both chiralities, all source sectors and vacuum-zero saturated contributions remain. The new supplier is the complete matched-data Gaussian discriminator; the earlier finite chiral positivity is an imported input. Remaining condition: A strictly positive cutoff-independent lower margin for the full separated coefficient is unproved after the multiplicative composite and interacting coupling/scale normalizations have been fixed independently. A common continuum limit with that margin is still required. Finite strict positivity and the complete Gaussian comparator therefore do not complete D05."
+              "source": "d632a332034575a8b6675793d5977746103bb324:n1/research/overlap_adjoint_20261205/overlap_spectrum_margin_dec25.md",
+              "sections": "Full note",
+              "scope": "D05 only, within the specified physical family."
             },
             {
-              "source": "5b45584dced465f89efc72c79c40ca7d910d86f2:n1/research/joint60_20261209/overlap/check_separated_wick_excess.py",
-              "sections": "1952 executed exact assertions on complete 24-coordinate spin/color fixtures",
-              "scope": "The original massless overlap two-source same-Weyl kernel obeys a full undivided contact identity on invertible and singular fields. It fixes each color-singlet bilinear contact to three before the four-source comparison. For two fixed disjoint physical profiles, all three Wick pairings from the independently fixed two-point data give 9-3*3-3*3+9=0, whereas the actual full Haar/Berezin coefficient is strictly positive. Both chiralities, all source sectors and vacuum-zero saturated contributions remain. The new supplier is the complete matched-data Gaussian discriminator; the earlier finite chiral positivity is an imported input. Remaining condition: A strictly positive cutoff-independent lower margin for the full separated coefficient is unproved after the multiplicative composite and interacting coupling/scale normalizations have been fixed independently. A common continuum limit with that margin is still required. Finite strict positivity and the complete Gaussian comparator therefore do not complete D05."
+              "source": "d632a332034575a8b6675793d5977746103bb324:n1/research/overlap_adjoint_20261205/overlap_spectrum_probe_dec25.md",
+              "sections": "Full note",
+              "scope": "D05 only, within the specified physical family."
             },
             {
-              "source": "5b45584dced465f89efc72c79c40ca7d910d86f2:n1/research/joint60_20261209/overlap/separated_wick_excess_checks.json",
-              "sections": "Exact author receipt, singular strata and independent Gaussian negative control",
-              "scope": "The original massless overlap two-source same-Weyl kernel obeys a full undivided contact identity on invertible and singular fields. It fixes each color-singlet bilinear contact to three before the four-source comparison. For two fixed disjoint physical profiles, all three Wick pairings from the independently fixed two-point data give 9-3*3-3*3+9=0, whereas the actual full Haar/Berezin coefficient is strictly positive. Both chiralities, all source sectors and vacuum-zero saturated contributions remain. The new supplier is the complete matched-data Gaussian discriminator; the earlier finite chiral positivity is an imported input. Remaining condition: A strictly positive cutoff-independent lower margin for the full separated coefficient is unproved after the multiplicative composite and interacting coupling/scale normalizations have been fixed independently. A common continuum limit with that margin is still required. Finite strict positivity and the complete Gaussian comparator therefore do not complete D05."
+              "source": "d632a332034575a8b6675793d5977746103bb324:n1/research/overlap_adjoint_20261205/overlap_spectrum_sparse_dec25.md",
+              "sections": "Full note",
+              "scope": "D05 only, within the specified physical family."
             },
             {
-              "source": "5b45584dced465f89efc72c79c40ca7d910d86f2:n1/research/joint60_20261209/overlap/separated_wick_excess_sources.json",
-              "sections": "Seven exact imported source-blob and SHA-256 pins",
-              "scope": "The original massless overlap two-source same-Weyl kernel obeys a full undivided contact identity on invertible and singular fields. It fixes each color-singlet bilinear contact to three before the four-source comparison. For two fixed disjoint physical profiles, all three Wick pairings from the independently fixed two-point data give 9-3*3-3*3+9=0, whereas the actual full Haar/Berezin coefficient is strictly positive. Both chiralities, all source sectors and vacuum-zero saturated contributions remain. The new supplier is the complete matched-data Gaussian discriminator; the earlier finite chiral positivity is an imported input. Remaining condition: A strictly positive cutoff-independent lower margin for the full separated coefficient is unproved after the multiplicative composite and interacting coupling/scale normalizations have been fixed independently. A common continuum limit with that margin is still required. Finite strict positivity and the complete Gaussian comparator therefore do not complete D05."
+              "source": "d632a332034575a8b6675793d5977746103bb324:n1/research/overlap_adjoint_20261205/overlap_spectrum_limits_dec25.md",
+              "sections": "Full note",
+              "scope": "D05 only, within the specified physical family."
             },
             {
-              "source": "5b45584dced465f89efc72c79c40ca7d910d86f2:n1/research/joint60_20261209/reviews/overlap_d05_review.md",
-              "sections": "Distinct analytic review and all four unchanged D05 clauses; default partial only",
-              "scope": "The original massless overlap two-source same-Weyl kernel obeys a full undivided contact identity on invertible and singular fields. It fixes each color-singlet bilinear contact to three before the four-source comparison. For two fixed disjoint physical profiles, all three Wick pairings from the independently fixed two-point data give 9-3*3-3*3+9=0, whereas the actual full Haar/Berezin coefficient is strictly positive. Both chiralities, all source sectors and vacuum-zero saturated contributions remain. The new supplier is the complete matched-data Gaussian discriminator; the earlier finite chiral positivity is an imported input. Remaining condition: A strictly positive cutoff-independent lower margin for the full separated coefficient is unproved after the multiplicative composite and interacting coupling/scale normalizations have been fixed independently. A common continuum limit with that margin is still required. Finite strict positivity and the complete Gaussian comparator therefore do not complete D05."
+              "source": "d632a332034575a8b6675793d5977746103bb324:n1/research/overlap_adjoint_20261205/overlap_spectrum_angles_dec25.md",
+              "sections": "Full note",
+              "scope": "D05 only, within the specified physical family."
             },
             {
-              "source": "5b45584dced465f89efc72c79c40ca7d910d86f2:n1/research/joint60_20261209/reviews/independent_replay.json",
-              "sections": "Independent exact replay and source-blob verification",
-              "scope": "The original massless overlap two-source same-Weyl kernel obeys a full undivided contact identity on invertible and singular fields. It fixes each color-singlet bilinear contact to three before the four-source comparison. For two fixed disjoint physical profiles, all three Wick pairings from the independently fixed two-point data give 9-3*3-3*3+9=0, whereas the actual full Haar/Berezin coefficient is strictly positive. Both chiralities, all source sectors and vacuum-zero saturated contributions remain. The new supplier is the complete matched-data Gaussian discriminator; the earlier finite chiral positivity is an imported input. Remaining condition: A strictly positive cutoff-independent lower margin for the full separated coefficient is unproved after the multiplicative composite and interacting coupling/scale normalizations have been fixed independently. A common continuum limit with that margin is still required. Finite strict positivity and the complete Gaussian comparator therefore do not complete D05."
+              "source": "d632a332034575a8b6675793d5977746103bb324:n1/research/overlap_adjoint_20261205/overlap_spectrum_contacts_dec25.md",
+              "sections": "Full note",
+              "scope": "D05 only, within the specified physical family."
             },
             {
-              "source": "0c2c072c82f4277005d65c7e01bd26b176d83e1e:n1/research/overlap_adjoint_20261205/measure_and_chiral.md",
-              "sections": "Original analytic input used by the full same-Weyl identity or positive separated source coefficient",
-              "scope": "Existing input, not new credit. Its exact bytes match the published seven-source manifest. Reuse the historical evidence record where present; newly registered inputs are pinned to the already merged input main. Preserve full fields, both chiralities, the original gauge measure, source normalization and saturation sectors."
+              "source": "d632a332034575a8b6675793d5977746103bb324:n1/research/overlap_adjoint_20261205/overlap_spectrum_hybrid_dec25.md",
+              "sections": "Full note",
+              "scope": "D05 only, within the specified physical family."
             },
             {
-              "source": "0ae1ee7f77a6c5c5fa0fa2c26223755685f58e26:n1/research/overlap_adjoint_20261205/full_source_legendre_axial_dec07.md",
-              "sections": "Original analytic input used by the full same-Weyl identity or positive separated source coefficient",
-              "scope": "Existing input, not new credit. Its exact bytes match the published seven-source manifest. Reuse the historical evidence record where present; newly registered inputs are pinned to the already merged input main. Preserve full fields, both chiralities, the original gauge measure, source normalization and saturation sectors."
+              "source": "d632a332034575a8b6675793d5977746103bb324:n1/research/overlap_adjoint_20261205/overlap_spectrum_moments_dec25.md",
+              "sections": "Full note",
+              "scope": "D05 only, within the specified physical family."
             },
             {
-              "source": "1617836c3360bdd26a4ec40f516f9c2bcb6b3332:n1/research/overlap_adjoint_20261205/reflected_chiral_powers.md",
-              "sections": "Original analytic input used by the full same-Weyl identity or positive separated source coefficient",
-              "scope": "Existing input, not new credit. Its exact bytes match the published seven-source manifest. Reuse the historical evidence record where present; newly registered inputs are pinned to the already merged input main. Preserve full fields, both chiralities, the original gauge measure, source normalization and saturation sectors."
+              "source": "d632a332034575a8b6675793d5977746103bb324:n1/research/overlap_adjoint_20261205/overlap_spectrum_local_dec25.md",
+              "sections": "Full note",
+              "scope": "D05 only, within the specified physical family."
             },
             {
-              "source": "5c2e42f271f37b54ff561ee345f6cf74fc72be6c:n1/research/overlap_adjoint_20261205/chiral_bilinear_separation_law.md",
-              "sections": "Original analytic input used by the full same-Weyl identity or positive separated source coefficient",
-              "scope": "Existing input, not new credit. Its exact bytes match the published seven-source manifest. Reuse the historical evidence record where present; newly registered inputs are pinned to the already merged input main. Preserve full fields, both chiralities, the original gauge measure, source normalization and saturation sectors."
+              "source": "d632a332034575a8b6675793d5977746103bb324:n1/research/overlap_adjoint_20261205/overlap_spectrum_paths_dec25.md",
+              "sections": "Full note",
+              "scope": "D05 only, within the specified physical family."
             },
             {
-              "source": "1617836c3360bdd26a4ec40f516f9c2bcb6b3332:n1/research/overlap_adjoint_20261205/thermal_charge_one.md",
-              "sections": "Original analytic input used by the full same-Weyl identity or positive separated source coefficient",
-              "scope": "Existing input, not new credit. Its exact bytes match the published seven-source manifest. Reuse the historical evidence record where present; newly registered inputs are pinned to the already merged input main. Preserve full fields, both chiralities, the original gauge measure, source normalization and saturation sectors."
+              "source": "d632a332034575a8b6675793d5977746103bb324:n1/research/overlap_adjoint_20261205/overlap_spectrum_rows_dec25.md",
+              "sections": "Full note",
+              "scope": "D05 only, within the specified physical family."
             },
             {
-              "source": "1617836c3360bdd26a4ec40f516f9c2bcb6b3332:n1/research/overlap_adjoint_20261205/smooth_thermal_singular_values.md",
-              "sections": "Original analytic input used by the full same-Weyl identity or positive separated source coefficient",
-              "scope": "Existing input, not new credit. Its exact bytes match the published seven-source manifest. Reuse the historical evidence record where present; newly registered inputs are pinned to the already merged input main. Preserve full fields, both chiralities, the original gauge measure, source normalization and saturation sectors."
+              "source": "d632a332034575a8b6675793d5977746103bb324:n1/research/overlap_adjoint_20261205/overlap_spectrum_exterior_dec25.md",
+              "sections": "Full note",
+              "scope": "D05 only, within the specified physical family."
             },
             {
-              "source": "0c2c072c82f4277005d65c7e01bd26b176d83e1e:n1/research/overlap_adjoint_20261205/gauge_weight.md",
-              "sections": "Original analytic input used by the full same-Weyl identity or positive separated source coefficient",
-              "scope": "Existing input, not new credit. Its exact bytes match the published seven-source manifest. Reuse the historical evidence record where present; newly registered inputs are pinned to the already merged input main. Preserve full fields, both chiralities, the original gauge measure, source normalization and saturation sectors."
+              "source": "d632a332034575a8b6675793d5977746103bb324:n1/research/overlap_adjoint_20261205/overlap_spectrum_separation_dec25.md",
+              "sections": "Full note",
+              "scope": "D05 only, within the specified physical family."
+            },
+            {
+              "source": "d632a332034575a8b6675793d5977746103bb324:n1/research/overlap_adjoint_20261205/overlap_spectrum_bottom_dec25.md",
+              "sections": "Full note",
+              "scope": "D05 only, within the specified physical family."
+            },
+            {
+              "source": "d632a332034575a8b6675793d5977746103bb324:n1/research/overlap_adjoint_20261205/overlap_spectrum_target_dec25.md",
+              "sections": "Full note",
+              "scope": "D05 only, within the specified physical family."
+            },
+            {
+              "source": "d632a332034575a8b6675793d5977746103bb324:n1/research/overlap_adjoint_20261205/overlap_spectrum_reviews_dec25.md",
+              "sections": "Full note",
+              "scope": "D05 only, within the specified physical family."
+            },
+            {
+              "source": "d632a332034575a8b6675793d5977746103bb324:n1/research/overlap_adjoint_20261205/overlap_spectrum_scope_dec25.md",
+              "sections": "1–5",
+              "scope": "Separate assessment of adjoint_overlap D05 against the complete criterion."
             }
           ],
           "hypothesis_checks": [
-            "Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.",
-            "The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.",
-            "Fix the original massless overlap law, positive exponent, charge form, global Berezin orientation, admissible SU(2) gauge weight and temporal spin structure. Integrate every original gauge and spinor/color coordinate; both chiralities and every admitted component remain.",
-            "On invertible fields the original circle identity and chiral Hermiticity fix the same-Weyl inverse entries. On singular fields quaternionic symmetry and index divisibility by four imply nullity at least four, so every complementary two-source Pfaffian vanishes. This gives an undivided identity on every field without dividing by its vacuum Pfaffian.",
-            "The exact two-source identity determines the color-singlet contact 3 independently of the four-source measurement. Use fixed nonnegative smooth physical profiles with disjoint closed supports along N=32*3^j; all cross-site same-Weyl pairings vanish. The complete three-pairing prediction with predetermined contact subtraction is exactly zero.",
-            "The actual positive coefficient uses the already proved full chiral separation law, fixed charged thermal seed, unique continuation, smooth spectral comparison and a positive-measure open neighborhood at each sufficiently fine sample. This is finite strict positivity; no cutoff-uniform size of that neighborhood or physically normalized lower margin is asserted.",
-            "The identity is valid before a bounded gauge insertion and after any bounded positive exponential gauge tilt with its own scalar normalization. Coincident transported contacts retain their transport matrix.",
-            "All 24 original fixture coordinates remain; invertible, positive and negative quartet, paired index-zero and eight-zero strata are tested. The independent Gaussian negative control has connected composite value -2/15 and full Wick excess zero. Fixtures are not samples from the physical gauge law."
+            "Use the C16 real massless trajectory of the single adjoint Majorana with the original positive exponent, collar, periodic space, antiperiodic spin time and trivial center background. Keep the unmarked coupling, wave and mass readings, the actual logarithmic slope and every singular contribution. Fix the auxiliary geometry, stride, letter weight, delay and one observing level as in probe and margin before extracting the continuum subsequence.",
+            "Use the fixed physical smearing of the microscopic fields with the full conditional local history, fitted waves and the exact same-draw contact matrix. Take the joint exterior powers at one root and disjoint enlarged supports at different roots. The event of good coarse flux is restricted only inside the lower estimate. Use one observing level within each added product, with the common subsequence of witness section 3."
           ],
           "excluded_claims": [
-            "No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.",
-            "No D05 completion, physical composite normalization, interacting continuum margin, positive-time reconstruction, supercharge or supersymmetric vacuum theorem is inferred.",
-            "The earlier finite chiral positivity is not awarded again. The new point concerns the separately reviewed complete Gaussian comparison, with its physical-limit requirements still open.",
-            "The 1952 exact assertions check finite full-matrix/source algebra. They neither evaluate the actual gauge integral nor bound its continuum amplitude."
+            "No uniqueness, unsmeared pair lower bound, volume-uniform margin, full shrinking-window estimate, unrestricted renormalized hierarchy, reflection positivity, supersymmetry or mass gap. D01.2, D02.2, D04.2, C14.2 and C18 retain their remaining conditions. D11 requires persistence in the increasing-volume limit. No criterion or other route changes."
           ],
-          "next_action": "Establish a positive cutoff-independent lower margin for the original full separated four-source coefficient with independently calibrated composite and coupling normalizations on the same convergent physical trajectory.",
-          "remaining_condition": "A strictly positive cutoff-independent lower margin for the full separated coefficient is unproved after the multiplicative composite and interacting coupling/scale normalizations have been fixed independently. A common continuum limit with that margin is still required. Finite strict positivity and the complete Gaussian comparator therefore do not complete D05.",
-          "partial_status_review": "5b45584dced465f89efc72c79c40ca7d910d86f2:n1/research/joint60_20261209/reviews/overlap_d05_review.md"
+          "remaining_condition": "",
+          "next_action": "Control the leading physical functionals uniformly on expanding equal thermal tori and prove preservation of a separated interaction margin in the four-space limit.",
+          "completion_status_review": "d632a332034575a8b6675793d5977746103bb324:n1/research/overlap_adjoint_20261205/overlap_spectrum_scope_dec25.md"
         }
       },
       "evidence": [
@@ -50635,9 +50847,9 @@
     "timezone": "UTC",
     "human_operator": "Li Botao",
     "implementation_author": "OpenAI Codex GPT-6 /root",
-    "review_status": "accepted",
-    "distinct_code_review": "accepted",
-    "parent_commit": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e",
+    "review_status": "pending",
+    "distinct_code_review": "pending",
+    "parent_commit": "d632a332034575a8b6675793d5977746103bb324",
     "previous_assessed_main": "22bb0d93ba9bd40b6cdfe8c829958df75e64a6a3",
     "previous_ledger_blob": "50548c95a75b0d77e6e10754851c40175723cd47",
     "previous_assessment_path": "history/map_1_10_0/assessment.json",
@@ -51854,6 +52066,16 @@
         "proof_commit": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e",
         "scope_review": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/overlap_division_scope_dec25.md",
         "reviewer": "/root/folded_review"
+      },
+      {
+        "route": "adjoint_overlap",
+        "atom": "D05",
+        "weight": 2,
+        "prior_grade": 0.5,
+        "grade": 1,
+        "proof_commit": "d632a332034575a8b6675793d5977746103bb324",
+        "scope_review": "d632a332034575a8b6675793d5977746103bb324:n1/research/overlap_adjoint_20261205/overlap_spectrum_scope_dec25.md",
+        "reviewer": "/root/folded_review"
       }
     ],
     "criteria": "306350220591d57f2f87ac6827f907ae271fb218:n1/milestones/spectral_sources_1_11.md",
@@ -51915,12 +52137,19 @@
       },
       "scope_review": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/overlap_division_scope_dec25.md"
     },
-    "implementation_review": {
-      "reviewer": "/root/heat_audit",
-      "candidate": "c48c12dcf99400b1f7912984555fd4c12a97b65f",
-      "commit": "db9a634604085a8582a0a5e37a708c917bfa24d8",
-      "path": "n1/milestones/overlap_induction_implementation_review_1_11.md",
-      "blob_sha": "f6fa901066017865bb692d1833f803db6dcb5aba"
+    "overlap_witness_update": {
+      "plan_blob": "d4baa46ce2445224ae14c74a2b49738e538e4371",
+      "previous_main": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e",
+      "previous_ledger_blob": "d8e8c4f8d3dedb29a1457c29468cb80731cfcd77",
+      "previous_assessment_blob": "f0242ad2790fca992af7b2f5ff0a66228c2a7b80",
+      "previous_implementation_review": {
+        "reviewer": "/root/heat_audit",
+        "candidate": "c48c12dcf99400b1f7912984555fd4c12a97b65f",
+        "commit": "db9a634604085a8582a0a5e37a708c917bfa24d8",
+        "path": "n1/milestones/overlap_induction_implementation_review_1_11.md",
+        "blob_sha": "f6fa901066017865bb692d1833f803db6dcb5aba"
+      },
+      "scope_review": "d632a332034575a8b6675793d5977746103bb324:n1/research/overlap_adjoint_20261205/overlap_spectrum_scope_dec25.md"
     }
   },
   "scoring_revision_history": [
@@ -56066,36 +56295,22 @@
       "latest_scope_review_commit": "306350220591d57f2f87ac6827f907ae271fb218"
     },
     "adjoint_overlap": {
-      "prior_scope_before_overlap_induction": {
-        "prior_scope_before_overlap_trajectory": {
-          "prior_scope_before_overlap_step": {
-            "prior_scope_before_overlap_means": {
-              "prior_scope_before_spectral_sources": {
-                "prior_scope_before_ordered_ward": {
-                  "prior_scope_before_local_products": {
-                    "prior_scope_before_edge_proof": {
-                      "prior_scope_before_physical_suppliers": {
-                        "assessed_main": "4eef54d95c2534afee3efbff966a9bdc761a4da1",
-                        "baseline_proof_commit": "0c2c072c82f4277005d65c7e01bd26b176d83e1e",
-                        "baseline_scope_review_commit": "d712caa70bd46cc6ddf427afa395af3f0edb82f0",
-                        "latest_scope_review_commit": "5b45584dced465f89efc72c79c40ca7d910d86f2",
-                        "six_gate_checkpoint_commit": "8c5e088f6f4712d30eaa44b1aa00a7413f8bbe3a",
-                        "availability_basis": "Rechecked all atomic closure evidence against assessed main and its ancestry. Every historical replacement retains the original Git blob, kind and source ID. Only availability changes. The graded scientific assessment is unchanged.",
-                        "prior_scope_before_joint60": {
-                          "assessed_main": "c055ba327f8e361718258da2a2eb31556144ff98",
-                          "baseline_proof_commit": "0c2c072c82f4277005d65c7e01bd26b176d83e1e",
-                          "baseline_scope_review_commit": "d712caa70bd46cc6ddf427afa395af3f0edb82f0",
-                          "latest_scope_review_commit": "c055ba327f8e361718258da2a2eb31556144ff98",
-                          "six_gate_checkpoint_commit": "8c5e088f6f4712d30eaa44b1aa00a7413f8bbe3a",
-                          "availability_basis": "All historical evidence and availability labels are preserved, not newly re-audited. Only the distinctly reviewed default partial E08 supplier is added from merged research PR #418. Four directly used C04/C11 suppliers retain their existing open-pull-request #268 availability and are explicit closure dependencies. Thus this result increases the reviewed score, but not the main-only score. The extensive partition lower bound is a new unscored strengthening of already-partial C18."
-                        },
-                        "prior_scope_before_main_publication": {
-                          "assessed_main": "5b45584dced465f89efc72c79c40ca7d910d86f2",
+      "prior_scope_before_overlap_witness": {
+        "prior_scope_before_overlap_induction": {
+          "prior_scope_before_overlap_trajectory": {
+            "prior_scope_before_overlap_step": {
+              "prior_scope_before_overlap_means": {
+                "prior_scope_before_spectral_sources": {
+                  "prior_scope_before_ordered_ward": {
+                    "prior_scope_before_local_products": {
+                      "prior_scope_before_edge_proof": {
+                        "prior_scope_before_physical_suppliers": {
+                          "assessed_main": "4eef54d95c2534afee3efbff966a9bdc761a4da1",
                           "baseline_proof_commit": "0c2c072c82f4277005d65c7e01bd26b176d83e1e",
                           "baseline_scope_review_commit": "d712caa70bd46cc6ddf427afa395af3f0edb82f0",
                           "latest_scope_review_commit": "5b45584dced465f89efc72c79c40ca7d910d86f2",
                           "six_gate_checkpoint_commit": "8c5e088f6f4712d30eaa44b1aa00a7413f8bbe3a",
-                          "availability_basis": "All historical evidence and availability labels are preserved. Only the distinctly reviewed default partial overlap D05 complete Gaussian comparator is added from merged research PR #420. Its complete closure inputs are assessed-main evidence; the three newly registered old analytic inputs are pinned to input main 1617836c3360bdd26a4ec40f516f9c2bcb6b3332. The prior E08 record and its four historical open-pull-request inputs remain unchanged.",
+                          "availability_basis": "Rechecked all atomic closure evidence against assessed main and its ancestry. Every historical replacement retains the original Git blob, kind and source ID. Only availability changes. The graded scientific assessment is unchanged.",
                           "prior_scope_before_joint60": {
                             "assessed_main": "c055ba327f8e361718258da2a2eb31556144ff98",
                             "baseline_proof_commit": "0c2c072c82f4277005d65c7e01bd26b176d83e1e",
@@ -56103,44 +56318,63 @@
                             "latest_scope_review_commit": "c055ba327f8e361718258da2a2eb31556144ff98",
                             "six_gate_checkpoint_commit": "8c5e088f6f4712d30eaa44b1aa00a7413f8bbe3a",
                             "availability_basis": "All historical evidence and availability labels are preserved, not newly re-audited. Only the distinctly reviewed default partial E08 supplier is added from merged research PR #418. Four directly used C04/C11 suppliers retain their existing open-pull-request #268 availability and are explicit closure dependencies. Thus this result increases the reviewed score, but not the main-only score. The extensive partition lower bound is a new unscored strengthening of already-partial C18."
+                          },
+                          "prior_scope_before_main_publication": {
+                            "assessed_main": "5b45584dced465f89efc72c79c40ca7d910d86f2",
+                            "baseline_proof_commit": "0c2c072c82f4277005d65c7e01bd26b176d83e1e",
+                            "baseline_scope_review_commit": "d712caa70bd46cc6ddf427afa395af3f0edb82f0",
+                            "latest_scope_review_commit": "5b45584dced465f89efc72c79c40ca7d910d86f2",
+                            "six_gate_checkpoint_commit": "8c5e088f6f4712d30eaa44b1aa00a7413f8bbe3a",
+                            "availability_basis": "All historical evidence and availability labels are preserved. Only the distinctly reviewed default partial overlap D05 complete Gaussian comparator is added from merged research PR #420. Its complete closure inputs are assessed-main evidence; the three newly registered old analytic inputs are pinned to input main 1617836c3360bdd26a4ec40f516f9c2bcb6b3332. The prior E08 record and its four historical open-pull-request inputs remain unchanged.",
+                            "prior_scope_before_joint60": {
+                              "assessed_main": "c055ba327f8e361718258da2a2eb31556144ff98",
+                              "baseline_proof_commit": "0c2c072c82f4277005d65c7e01bd26b176d83e1e",
+                              "baseline_scope_review_commit": "d712caa70bd46cc6ddf427afa395af3f0edb82f0",
+                              "latest_scope_review_commit": "c055ba327f8e361718258da2a2eb31556144ff98",
+                              "six_gate_checkpoint_commit": "8c5e088f6f4712d30eaa44b1aa00a7413f8bbe3a",
+                              "availability_basis": "All historical evidence and availability labels are preserved, not newly re-audited. Only the distinctly reviewed default partial E08 supplier is added from merged research PR #418. Four directly used C04/C11 suppliers retain their existing open-pull-request #268 availability and are explicit closure dependencies. Thus this result increases the reviewed score, but not the main-only score. The extensive partition lower bound is a new unscored strengthening of already-partial C18."
+                            }
                           }
-                        }
+                        },
+                        "availability_basis": "Previous pins retained. New scientific closures and scope decisions on main.",
+                        "assessed_main": "923c9b4b8ed792d530da2f3397b43e5538e65b05",
+                        "latest_scope_review_commit": "923c9b4b8ed792d530da2f3397b43e5538e65b05"
                       },
                       "availability_basis": "Previous pins retained. New scientific closures and scope decisions on main.",
-                      "assessed_main": "923c9b4b8ed792d530da2f3397b43e5538e65b05",
-                      "latest_scope_review_commit": "923c9b4b8ed792d530da2f3397b43e5538e65b05"
+                      "assessed_main": "13fcf7ce8a27c521064886982a4348990b64616f",
+                      "latest_scope_review_commit": "13fcf7ce8a27c521064886982a4348990b64616f"
                     },
                     "availability_basis": "Previous pins retained. New scientific closures and scope decisions on main.",
-                    "assessed_main": "13fcf7ce8a27c521064886982a4348990b64616f",
-                    "latest_scope_review_commit": "13fcf7ce8a27c521064886982a4348990b64616f"
+                    "assessed_main": "4923f53fe34ed461f2a901c3c9ad8e4038bf50d3",
+                    "latest_scope_review_commit": "4923f53fe34ed461f2a901c3c9ad8e4038bf50d3"
                   },
                   "availability_basis": "Previous pins retained. New scientific closures and scope decisions on main.",
-                  "assessed_main": "4923f53fe34ed461f2a901c3c9ad8e4038bf50d3",
-                  "latest_scope_review_commit": "4923f53fe34ed461f2a901c3c9ad8e4038bf50d3"
+                  "assessed_main": "22bb0d93ba9bd40b6cdfe8c829958df75e64a6a3",
+                  "latest_scope_review_commit": "22bb0d93ba9bd40b6cdfe8c829958df75e64a6a3"
                 },
                 "availability_basis": "Previous pins retained. New scientific closures and scope decisions on main.",
-                "assessed_main": "22bb0d93ba9bd40b6cdfe8c829958df75e64a6a3",
-                "latest_scope_review_commit": "22bb0d93ba9bd40b6cdfe8c829958df75e64a6a3"
+                "assessed_main": "306350220591d57f2f87ac6827f907ae271fb218",
+                "latest_scope_review_commit": "306350220591d57f2f87ac6827f907ae271fb218"
               },
               "availability_basis": "Previous pins retained. New scientific closures and scope decisions on main.",
-              "assessed_main": "306350220591d57f2f87ac6827f907ae271fb218",
-              "latest_scope_review_commit": "306350220591d57f2f87ac6827f907ae271fb218"
+              "assessed_main": "011fbd4f212aa108484f4cebfe979667a53fb7ae",
+              "latest_scope_review_commit": "011fbd4f212aa108484f4cebfe979667a53fb7ae"
             },
             "availability_basis": "Previous pins retained. New scientific closures and scope decisions on main.",
-            "assessed_main": "011fbd4f212aa108484f4cebfe979667a53fb7ae",
-            "latest_scope_review_commit": "011fbd4f212aa108484f4cebfe979667a53fb7ae"
+            "assessed_main": "029581715c6846f4ef5af83365bbf69eb648b214",
+            "latest_scope_review_commit": "029581715c6846f4ef5af83365bbf69eb648b214"
           },
           "availability_basis": "Previous pins retained. New scientific closures and scope decisions on main.",
-          "assessed_main": "029581715c6846f4ef5af83365bbf69eb648b214",
-          "latest_scope_review_commit": "029581715c6846f4ef5af83365bbf69eb648b214"
+          "assessed_main": "89c18ddf0263a58947c15cb660b36d81944c4e8b",
+          "latest_scope_review_commit": "89c18ddf0263a58947c15cb660b36d81944c4e8b"
         },
         "availability_basis": "Previous pins retained. New scientific closures and scope decisions on main.",
-        "assessed_main": "89c18ddf0263a58947c15cb660b36d81944c4e8b",
-        "latest_scope_review_commit": "89c18ddf0263a58947c15cb660b36d81944c4e8b"
+        "assessed_main": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e",
+        "latest_scope_review_commit": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e"
       },
       "availability_basis": "Previous pins retained. New scientific closures and scope decisions on main.",
-      "assessed_main": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e",
-      "latest_scope_review_commit": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e"
+      "assessed_main": "d632a332034575a8b6675793d5977746103bb324",
+      "latest_scope_review_commit": "d632a332034575a8b6675793d5977746103bb324"
     }
   },
   "main_publication": {
