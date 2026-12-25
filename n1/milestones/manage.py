@@ -2225,6 +2225,14 @@ def render_readme(ledger, result):
     names = {r['id']: r['title'] for r in ledger['routes']}
     routes = list(names)
     sources = {s['id']: s for s in ledger['evidence']}
+    completed = []
+    for route in routes:
+        ids = [m['id'] for m in ledger['milestones']
+               if m['id'].startswith(('D', 'F')) and m['routes'][route]['status'] == 'complete']
+        if ids:
+            listing = ids[0] if len(ids) == 1 else ', '.join(ids[:-1]) + ' and ' + ids[-1]
+            completed.append(f'{names[route]} has completed {listing}.')
+    progress = ' '.join(completed) or 'No route has completed a D or F milestone.'
     native_open = sorted({
         m['id'] for m in ledger['milestones']
         for route, state in m['routes'].items()
@@ -2260,7 +2268,7 @@ def render_readme(ledger, result):
             '| Assessed main plus reviewed open pull requests | ' + ' | '.join(exact_decimal(result['route_scores'][r]) for r in routes) + ' |', '',
             inventory, '',
             'These are declared weights of proof obligations. They do not estimate a probability of success, elapsed research time, or the fraction of a known proof length. The historical 25/100 used a coarser cross-route rubric. The initial roadmap contribution added no scientific completion points; subsequent proof contributions change the score only when their unchanged acceptance conditions pass review. The assessment updates below distinguish those new proofs from changes of accounting.', '',
-            '**No route has completed a D or F milestone.** The existing local current identities and subtractions in E do not yet give a conserved renormalized supercurrent or a charge algebra.', '',
+            f'**{progress}** The existing local current identities and subtractions in E do not yet give a conserved renormalized supercurrent or a charge algebra.', '',
             '## The next work packets', '',
             'Each item below specifies a concrete deliverable on its named route. The queue develops the strongest coherent route while retaining explicit native source, covariance and positivity targets. Work on distinct routes is not added into one completion total.', '',
             '| Milestone and route | Next deliverable | Why it comes next |', '|---|---|---|']
@@ -2523,7 +2531,8 @@ def render_readme(ledger, result):
                            '[Overlap force and defect review](../research/overlap_adjoint_20261205/overlap_edge_scope_dec23.md)', '']
             banner += [f'{result["atomic_gate_count"]} atomic gates. The previous 75 aggregate '
                        'statements remain in force. Each refinement allocates the previous weight exactly.', '',
-                       '| Route | Old evidence | Allocation change | Proof change | First leaves completed |',
+                       '| Route | Old evidence | Allocation change | Proof change | '
+                       + ('New completions' if spectral else 'First leaves completed') + ' |',
                        '|---|---:|---:|---:|---|']
             for route in routes:
                 completed = [d['atom'] for d in result['scoring_revision']['proof_decisions'] if d['route'] == route]

@@ -41,7 +41,7 @@ All credited active records now cite a proof. The two dormant native routes keep
 
 103 atomic gates. The previous 75 aggregate statements remain in force. Each refinement allocates the previous weight exactly.
 
-| Route | Old evidence | Allocation change | Proof change | First leaves completed |
+| Route | Old evidence | Allocation change | Proof change | New completions |
 |---|---:|---:|---:|---|
 | Native original | 39.8 | 0 | 0 | None |
 | Native four-corner | 37.8 | 0 | 0 | None |
@@ -83,7 +83,7 @@ The cross-route inventory covers **77.9/100**. It counts the highest grade per g
 
 These are declared weights of proof obligations. They do not estimate a probability of success, elapsed research time, or the fraction of a known proof length. The historical 25/100 used a coarser cross-route rubric. A score changes through a reviewed status change or an other-family reviewed grade change. The assessment updates below distinguish new proofs from changes of accounting.
 
-**No route has completed a D or F milestone.** The existing local current identities and subtractions in E do not yet give a conserved renormalized supercurrent or a charge algebra.
+**Adjoint overlap has completed D02 and D05.** The existing local current identities and subtractions in E do not yet give a conserved renormalized supercurrent or a charge algebra.
 
 ## The next work packets
 

@@ -79,6 +79,19 @@ class SpectralSources(unittest.TestCase):
                     source["commit"], source["assessment_path"], source["assessment_blob"],
                     (BEFORE / "assessment.json").read_bytes())
 
+    def test_readme_distinguishes_whole_milestones_and_proof_decisions(self):
+        ledger = copy.deepcopy(self.ledger)
+        actual = manager.render_readme(ledger, self.after)
+        self.assertIn("Proof change | New completions |", actual)
+        self.assertIn("Adjoint overlap has completed D02 and D05.", actual)
+        self.assertNotIn("No route has completed a D or F milestone.", actual)
+        nodes(ledger)["D02"]["routes"][ACTIVE[1]]["status"] = "partial"
+        nodes(ledger)["F04"]["routes"][ACTIVE[0]]["status"] = "complete"
+        altered = manager.render_readme(ledger, self.after)
+        self.assertIn("Adjoint overlap has completed D05.", altered)
+        self.assertIn("Wilson–Majorana has completed F04.", altered)
+        self.assertNotIn("Adjoint overlap has completed D02", altered)
+
     def test_original_acceptances_and_absolute_budgets(self):
         for ledger in self.neutral, self.prepared, self.ledger:
             original = copy.deepcopy(ledger)
