@@ -1373,7 +1373,13 @@ TRAJECTORY_CODE_REVIEW = {
     'blob_sha': '181ecd8ecb7260b568bc882353ed9330a0cddfe6',
 }
 INDUCTION_PLAN = 'bfeb43bdfe35c20c8b8e2ed0a64338e855418802'
-INDUCTION_CODE_REVIEW = None
+INDUCTION_CODE_REVIEW = {
+    'reviewer': '/root/heat_audit',
+    'candidate': 'c48c12dcf99400b1f7912984555fd4c12a97b65f',
+    'commit': 'db9a634604085a8582a0a5e37a708c917bfa24d8',
+    'path': 'n1/milestones/overlap_induction_implementation_review_1_11.md',
+    'blob_sha': 'f6fa901066017865bb692d1833f803db6dcb5aba',
+}
 ACTIVE_ROUTES = ('wilson_majorana', 'adjoint_overlap')
 
 
