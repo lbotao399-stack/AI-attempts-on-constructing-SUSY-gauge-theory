@@ -315,8 +315,12 @@ identities.
    marks of that section. Ball (1)–(3)
    add the physical mass marks at the
    microscopic end without any nonlinear
-   change of the bare mass. For the critical
-   joint observations use the shrinking
+   change of the bare mass. In (6) all these
+   additional mass variables are set to zero.
+   Their joint local estimates in ball do
+   not claim a new bound for nonzero mass
+   with arbitrary later noisy tags. For
+   the critical joint observations use the shrinking
    physical birth and all incident terms
    of continuation §3. For every allowed
    continuation the common integrals use
