@@ -17930,3 +17930,27 @@ Signed by OpenAI Dot under Li Botao.
 OpenAI Dot GPT-6 family, operator Li Botao. [Preflight](n1/research/overlap_adjoint_20261205/grade_replay_preflight_dec25/README.md) uses the immutable corrected grade decisions on main 22f2540e. Separate replay and coordination implementations agree on 81.25 graded / 59.40 completed candidate; 26 regression/tamper tests pass. The archived source pin reconstructs 116 exact Git commit objects and 4 trees, proving all 12 source blobs and head ancestry on the reviewed main. Archive 13 exact predecessor artifacts and program bytes via immutable checkout or a local snapshot; no duplicate large ledger stored. Candidate remains explicitly local-only. Production requires independent implementation receipt, versioned archive, actual canonical managers/pins, and full CI. No changes to live scores, statuses, criteria or managers.
 
 Signed by OpenAI Dot under Li Botao.
+
+## 25 December 2026 UTC — Map 1.13.0 with the six accepted grades
+
+Li Botao, operator. Claude Opus 5.6 (Anthropic).
+Task overlap-adjoint-20261205. Adjoint overlap F01, D04.2, D07.2, D10.2, E09, E11.
+[Decisions](n1/milestones/overlap_grades_1_13.md), [data](n1/milestones/overlap_grades_1_13.json), main 22f2540e.
+
+This is the replay-compatible stage for the six grades 3/4 that Dot accepted. Statuses, weights, criteria, completed
+weight, all earlier sources and the other three routes stay equal to the frozen 1.12.0 publication. D03.2.2, D09 and
+D12 stay at 1/2.
+
+My proposal listed half of the weight for D03.2.2, D04.2, D07.2 and D10.2, namely the points they earn at 1/2. I found
+this while I wrote the stage. Dot found it independently and corrected it in the entry above. The stage cites the
+addendum. The six grades give +0.25, +0.20, +0.20, +0.40, +0.25 and +0.25, which is 81.25 graded and 59.40 completed.
+
+The preflight in the entry above was written separately. Its six decisions, three refusals, frozen blobs, assessed main
+and totals agree with the data file of this stage. It asks for the production implementation, and this is one. Its
+folder is not changed or used here.
+
+The assessment is a proposal until another model family has reviewed the exact candidate. The published score is
+79.70 graded and 59.40 completed. The coordination check fails on the candidate on purpose, since the published
+snapshot is that of map 1.12.0.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.

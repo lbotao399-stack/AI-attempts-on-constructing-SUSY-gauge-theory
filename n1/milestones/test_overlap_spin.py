@@ -16,6 +16,7 @@ from unittest.mock import patch
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 BEFORE = HERE / "history/map_1_11_0_mixed"
+FINAL = HERE / "history/map_1_12_0"
 NOTES = ROOT / "n1/research/overlap_adjoint_20261205"
 helpers = runpy.run_path(str(HERE / "test_ordered_ward.py"))
 read, manager, coord, pins = (helpers[k] for k in ("read", "manager", "coord", "pins"))
@@ -141,9 +142,9 @@ class OverlapSpin(unittest.TestCase):
         self.assertEqual(self.check(self.ledger), [])
         text = manager.exact_json(manager.overlap_spin_ledger(candidate=self.candidate)) + "\n"
         self.assertEqual(text, manager.exact_json(self.ledger) + "\n")
-        self.assertEqual(text.encode(), (HERE / "ledger.json").read_bytes())
+        self.assertEqual(text.encode(), (FINAL / "ledger.json").read_bytes())
         for name, content in manager.products(self.ledger).items():
-            self.assertEqual(content.encode(), (HERE / name).read_bytes(), name)
+            self.assertEqual(content.encode(), (FINAL / name).read_bytes(), name)
 
     def test_totals_of_every_stage(self):
         stages = self.ledger["scoring_revision"]["stages"]
@@ -602,8 +603,11 @@ class OverlapSpin(unittest.TestCase):
 
     def test_a_receipt_needs_its_pinned_reviewer(self):
         if manager.SPIN_CODE_REVIEW is not None:
-            pins.verify_spin_programs(pins.verify_review(manager.SPIN_CODE_REVIEW, spin=True))
-            self.assertEqual(manager.spin_reviewed_programs(), [])
+            # The receipt stays valid. The programs have changed since, so they no longer pass as the
+            # programs of a live map 1.12.0.
+            blobs = pins.verify_review(manager.SPIN_CODE_REVIEW, spin=True)
+            self.assertEqual(set(blobs), set(pins.SPIN_REVIEWED))
+            self.assertIn("the program is not the reviewed one", " ".join(manager.spin_reviewed_programs()))
             return
         self.assertNotIn("implementation_review", self.ledger["scoring_revision"])
         self.assertEqual(self.ledger["scoring_revision"]["review_status"], "pending")

@@ -1,0 +1,363 @@
+{
+  "inherited_version": "1.12.0",
+  "version": "1.13.0",
+  "date": "2026-12-25",
+  "timezone": "UTC",
+  "route": "adjoint_overlap",
+  "human_operator": "Li Botao",
+  "implementation_author": "Claude Opus 5.6 (Anthropic)",
+  "previous_ledger_blob": "d0211bca7fc5ae5ad32ab665b30d654d1ef4fca1",
+  "previous_assessment_blob": "e7e0b1e3f188b5c5e3974c470a75c2c2e62566a5",
+  "previous_project_blob": "e83a75a60854c588eeda91c6d50073b834923ee1",
+  "reason": "Six partial records of the adjoint overlap route receive the reviewed grade 3/4 instead of the default 1/2: F01, D04.2, D07.2, D10.2, E09 and E11. Each has a stated basis and a signed scope review by another model family. No status, weight, criterion, dependency, completed gate or other route changes. Three proposed grades were refused and stay at the default.",
+  "review_scope": " Map 1.13.0 changes only the grades of six partial records of the adjoint overlap route, with their bases, evidence and remaining conditions.",
+  "packets": {
+    "pr849": {
+      "commit": "a105290b4bc5605acd85055a5f2d9d8755dfa016",
+      "pull_request": 849,
+      "sources": {
+        "overlap_composite_products_dec25": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_composite_products_dec25.md",
+          "blob_sha": "cbd49ed9fdf7295ae6f73b539d1163f0c75be4c6",
+          "kind": "proof_note"
+        },
+        "overlap_supercurrent_separated_dec25": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_supercurrent_separated_dec25.md",
+          "blob_sha": "c7243f773b7215c5e43a3654569860108ad099b8",
+          "kind": "proof_note"
+        }
+      }
+    },
+    "pr857": {
+      "commit": "608bfbc27e5de9ff8603317551170c98fce8de4a",
+      "pull_request": 857,
+      "sources": {
+        "overlap_clustered_sectors_dec25": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_clustered_sectors_dec25.md",
+          "blob_sha": "ae5e9fe1fcda522f1bd1a6995dfafc151b35fb0b",
+          "kind": "proof_note"
+        }
+      }
+    },
+    "pr858": {
+      "commit": "7af0c25c4c995f79ddc0fe0533922e9afcf55bb2",
+      "pull_request": 858,
+      "sources": {
+        "overlap_supercharge_action_dec25": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_supercharge_action_dec25.md",
+          "blob_sha": "407b0cef3ceed85256150d3a01715276e270ec4a",
+          "kind": "proof_note"
+        }
+      }
+    },
+    "pr859": {
+      "commit": "3e2cadc661c68ba827455d9369364db6fdc2fad6",
+      "pull_request": 859,
+      "sources": {
+        "overlap_energy_bounds_dec25": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_energy_bounds_dec25.md",
+          "blob_sha": "e5ce1550d18b6510a95680b5c2920a2690c8e831",
+          "kind": "proof_note"
+        }
+      }
+    },
+    "pr860": {
+      "commit": "bfaff8f4b3c4345afd7c794c065578372d51e8e6",
+      "pull_request": 860,
+      "sources": {
+        "overlap_physical_charges_dec25": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_physical_charges_dec25.md",
+          "blob_sha": "3748d6370edb846beba2f360eb611057151418b2",
+          "kind": "proof_note"
+        }
+      }
+    },
+    "pr861": {
+      "commit": "aec65e7b18469f82f11ac2cb346ad069f4cc5a92",
+      "pull_request": 861,
+      "sources": {
+        "overlap_f01_grade_scope_dec25": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_f01_grade_scope_dec25.md",
+          "blob_sha": "5188a4f10b4b762c89a96c88ad98c75cf4d60602",
+          "kind": "scope_review"
+        }
+      }
+    },
+    "pr865": {
+      "commit": "aa3ffa85dedf351b1167d06c0daf5efcbe367cdf",
+      "pull_request": 865,
+      "sources": {
+        "overlap_grade_proposals_dec25": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_grade_proposals_dec25.md",
+          "blob_sha": "3736cccbc8797f8a3953a8fa66711822f9e79d74",
+          "kind": "status_note"
+        },
+        "overlap_grade_proposals_review_dec25": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_grade_proposals_review_dec25.md",
+          "blob_sha": "4f2816cf00936054a933e7304755b861a9bdd1c4",
+          "kind": "scope_review"
+        }
+      }
+    },
+    "pr866": {
+      "commit": "22f2540e8a02c5f8868e7d11b88dc50c0c5981b6",
+      "pull_request": 866,
+      "sources": {
+        "overlap_partial_grade_arithmetic_dec25": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_partial_grade_arithmetic_dec25.md",
+          "blob_sha": "9def15040d4dd579dc5a7e806c7afb8d0fd011ec",
+          "kind": "status_note"
+        }
+      }
+    }
+  },
+  "retained_references": {
+    "overlap_antiperiodic_tags_dec25": "ae488a8fc812ecec4a2e87af6e2953581db3f38d:n1/research/overlap_adjoint_20261205/overlap_antiperiodic_tags_dec25.md",
+    "overlap_antiperiodic_common_dec25": "d4dac36ccdb8453e8123b686bc9684f890570bc7:n1/research/overlap_adjoint_20261205/overlap_antiperiodic_common_dec25.md"
+  },
+  "conditions": "Mass and coupling of the evidence that map 1.13.0 adds: bare mass zero on the fitted trajectory, with spin antiperiodic on all four axes and trivial center flux. The limits are taken along one subsequence, first the cutoff and then the period. The results are conditional on the packets of the unmarked integration and on their November inputs. The line on mass and coupling above concerns the earlier partial result only.",
+  "exclusion": "The grade is a qualitative judgment on the remaining scope of a partial record. It is not a completion and not a fraction of a proof.",
+  "proposal": "overlap_grade_proposals_dec25",
+  "decisions": [
+    {
+      "atom": "F01",
+      "prior_status": "partial",
+      "grade": "3/4",
+      "proof_packet": "pr860",
+      "finding": "On the fitted trajectory the normalized conserved current and its reflected partner have localized charges with fixed smooth profiles in space and time and all four spinor indices. They act on a dense joint domain of smooth energy vectors in one selected clustered component, with a quantitative graph estimate.",
+      "met": "Clause 1: the charges are defined for every radius R >= 1 and time width tau > 0 from the current with a positive coefficient in its exact transformation identity on both scalar bilinears. Clause 2: the domain is the intersection of the domains of all powers of H in the cyclic space of the 30 constructed fields. The operators preserve it, are closable and obey the graph estimate. This space is not a truncation in energy, volume or particle number.",
+      "remains": "E09 supplies the current only with the normalization on the two scalars and in the class of two polynomials. The identification of the cyclic space with the complete physical domain is open. It needs locality and the higher and electric fields of D09, the local sector of D12, and the reconstruction of D08 and D11.",
+      "next": "Identify the cyclic space of the constructed fields with the physical domain, and extend the normalization of the current to the full target algebra.",
+      "evidence": [
+        {
+          "source": "overlap_physical_charges_dec25",
+          "sections": "Theorems 1 to 4, Lemma 2 and sections 2 to 7",
+          "scope": "The positive normalization, the selected component, the cyclic domain with its cores and the nonzero local charges."
+        },
+        {
+          "source": "overlap_energy_bounds_dec25",
+          "sections": "Theorems 2 to 5 and (16) to (20)",
+          "scope": "Fields at one time, energy bounds and the estimates of the localized charges."
+        },
+        {
+          "source": "overlap_supercharge_action_dec25",
+          "sections": "Theorem 4 and Corollary 2",
+          "scope": "The exact action on both scalar bilinears in the channel of two polynomials."
+        },
+        {
+          "source": "overlap_clustered_sectors_dec25",
+          "sections": "Theorems 1 and 2",
+          "scope": "Extreme components of the limit functional."
+        }
+      ],
+      "review": {
+        "source": "overlap_f01_grade_scope_dec25",
+        "sections": "Acceptance clause review, grade basis and decision",
+        "reviewer": "OpenAI Dot",
+        "reviewer_family": "OpenAI GPT-6",
+        "author_family": "Anthropic Claude Opus 5.6"
+      }
+    },
+    {
+      "atom": "D04.2",
+      "prior_status": "partial",
+      "grade": "3/4",
+      "proof_packet": "pr849",
+      "finding": "On the fitted trajectory one common subsequence, first in the cutoff and then in the volume, gives all fixed degrees of the invariant local fields of dimension at most four, together with the observations of the joint list.",
+      "met": "Clauses 1 and 3: one common subsequence for a countable dense family and every fixed source degree, stated as a subsequence. Clause 2, for the admitted family: extension in smooth norms, normalization, multilinearity, graded permutations, adjoints and equality on overlapping lists within the stated buffers.",
+      "remains": "The full hierarchy: all higher generators, arbitrary joint contacts, and the equations of motion and source identities inside products. Adjoints of elementary and measured data are proved only for the time axis with the required placement.",
+      "next": "Extend the products to all higher generators and prove the equations of motion and source identities inside products.",
+      "evidence": [
+        {
+          "source": "overlap_composite_products_dec25",
+          "sections": "Theorems 2, 4 and 5, section 4 and the corollary (18)",
+          "scope": "The renormalized products, the common subsequence, the smooth norms and the adjoints."
+        },
+        {
+          "source": "overlap_antiperiodic_tags_dec25",
+          "sections": "Theorem 2",
+          "scope": "The joint list on the same subsequence."
+        }
+      ],
+      "review": {
+        "source": "overlap_grade_proposals_review_dec25",
+        "sections": "Decision table and individual grade basis of D04.2",
+        "reviewer": "OpenAI Dot",
+        "reviewer_family": "OpenAI GPT-6",
+        "author_family": "Anthropic Claude Opus 5.6"
+      }
+    },
+    {
+      "atom": "D07.2",
+      "prior_status": "partial",
+      "grade": "3/4",
+      "proof_packet": "pr849",
+      "finding": "On the fitted trajectory the reflected forms are nonnegative in the common four-space limit for arbitrary finite combinations of words in the admitted hierarchy, with both parities and undivided coefficients.",
+      "met": "Clause 1, for the admitted hierarchy: positivity passes through the cutoff and the volume for all finite combinations at every fixed degree, on the grid planes x_mu in (Z+1/2)a0 for the local fields of dimension at most four and for buffered auxiliary words, and for the time axis also for elementary fields and measured links. Clause 2: the odd signs, coincidences on either side and the undivided coefficients of all ranks are retained.",
+      "remains": "The full family of D10, higher nonderivative generators, other planes for overlapping words, and words outside the buffer requirements.",
+      "next": "Prove the inequality for all higher generators and for every plane and support that the full hierarchy requires.",
+      "evidence": [
+        {
+          "source": "overlap_composite_products_dec25",
+          "sections": "Theorems 4 and 5",
+          "scope": "Positivity of the limiting reflected matrices on all grid planes."
+        },
+        {
+          "source": "overlap_antiperiodic_tags_dec25",
+          "sections": "Theorem 3",
+          "scope": "Positivity with elementary fields and measured links on the time axis."
+        }
+      ],
+      "review": {
+        "source": "overlap_grade_proposals_review_dec25",
+        "sections": "Decision table and individual grade basis of D07.2",
+        "reviewer": "OpenAI Dot",
+        "reviewer_family": "OpenAI GPT-6",
+        "author_family": "Anthropic Claude Opus 5.6"
+      }
+    },
+    {
+      "atom": "D10.2",
+      "prior_status": "partial",
+      "grade": "3/4",
+      "proof_packet": "pr849",
+      "finding": "At fixed renormalization scale the fitted trajectory has a four-space limit of the hierarchy of invariant local fields of dimension at most four with the joint list, after the cutoff is removed at each selected period.",
+      "met": "Clause 1, for the admitted family: one common subsequence at a fixed scale for all compactly supported tests and every fixed degree, cutoff first and then volume. Clause 2: the spin prescription and the order of limits are stated, and all index sectors of the ensemble with trivial flux are summed undivided. Clause 3: joint estimates in C^5 norms are uniform in the volume after the cutoff limit.",
+      "remains": "The full hierarchy of generating fields and its relation to all generating products, the broader response to center backgrounds, and the identification of source sectors. No index-resolved normalization and no nontrivial background is awarded.",
+      "next": "Extend the common limit to the full hierarchy of generating fields and identify its source sectors.",
+      "evidence": [
+        {
+          "source": "overlap_composite_products_dec25",
+          "sections": "Theorem 4 and (16)",
+          "scope": "The bound uniform in the period and the four-space limit of the products."
+        },
+        {
+          "source": "overlap_antiperiodic_tags_dec25",
+          "sections": "Theorem 2, (3) and (4)",
+          "scope": "The joint list, its uniform bound and its four-space limit."
+        },
+        {
+          "source": "overlap_antiperiodic_common_dec25",
+          "sections": "1, 2 and 4",
+          "scope": "The fitted trajectory of bare mass zero with one cutoff sequence for all selected periods, and its boundary and sector prescriptions."
+        }
+      ],
+      "review": {
+        "source": "overlap_grade_proposals_review_dec25",
+        "sections": "Decision table and individual grade basis of D10.2",
+        "reviewer": "OpenAI Dot",
+        "reviewer_family": "OpenAI GPT-6",
+        "author_family": "Anthropic Claude Opus 5.6"
+      }
+    },
+    {
+      "atom": "E09",
+      "prior_status": "partial",
+      "grade": "3/4",
+      "proof_packet": "pr849",
+      "finding": "On the fitted trajectory the two lattice currents have one conserved combination. All its smeared correlations with the constructed fields converge, and its normalization is positive and fixed by an exact transformation identity on the two scalar bilinears.",
+      "met": "Clause 1, for the declared family of dimension at most four: one mixing line in the channel of two polynomials, with convergence of all its correlations. Clause 2: the exact transformation identity of both scalars at finite distance with one coefficient a > 0, and no improvement of dimension 5/2 in this class. It is not a subtraction of vacuum energy. Clause 3: the current and a do not depend on the spectator in the stated tests and are the same in each selected component.",
+      "remains": "All correlations with the full generating algebra, unrestricted mixing and improvement, and the relation of the contact scheme to the flux.",
+      "next": "Extend the convergence and the normalization to the full generating algebra and relate the contact scheme to the flux.",
+      "evidence": [
+        {
+          "source": "overlap_supercurrent_separated_dec25",
+          "sections": "Theorems 3 and 4",
+          "scope": "The conserved combination and its limit, independent of the spectator."
+        },
+        {
+          "source": "overlap_supercharge_action_dec25",
+          "sections": "Theorem 4 and Corollary 2",
+          "scope": "The exact transformation identity with one coefficient for both scalars."
+        },
+        {
+          "source": "overlap_physical_charges_dec25",
+          "sections": "Theorems 1 and 2 and section 2",
+          "scope": "The positive sign of the coefficient, the consistency at short distance and the transfer to each selected component."
+        }
+      ],
+      "review": {
+        "source": "overlap_grade_proposals_review_dec25",
+        "sections": "Decision table and individual grade basis of E09",
+        "reviewer": "OpenAI Dot",
+        "reviewer_family": "OpenAI GPT-6",
+        "author_family": "Anthropic Claude Opus 5.6"
+      }
+    },
+    {
+      "atom": "E11",
+      "prior_status": "partial",
+      "grade": "3/4",
+      "proof_packet": "pr849",
+      "finding": "On the fitted trajectory both chiral divergences vanish against arbitrary words of any fixed degree in the constructed family at positive separation, in the common four-space limit.",
+      "met": "Clause 1, for the constructed family: bilinears, currents, fields of dimension four and their derivatives, buffered auxiliary words, elementary rows, measured links and gauge averages, with coincidences inside the separated word. Clause 2: both chiralities, with undivided coefficients in the ensemble of trivial center flux. Clause 3: the limit is taken in the cutoff and then in the volume with C^4 and C^5 continuity. The current is the nonzero current of the positive normalization.",
+      "remains": "Higher generating fields, loops outside the joint list, and topological or background sectors beyond trivial center flux. The dependencies E07, E09, E10 and E15 remain partial at full scope.",
+      "next": "Extend the separated identities to higher generating fields and to all loops.",
+      "evidence": [
+        {
+          "source": "overlap_supercurrent_separated_dec25",
+          "sections": "Theorem 4 and (18)",
+          "scope": "The separated divergence identities of both chiralities for words of every fixed degree."
+        },
+        {
+          "source": "overlap_physical_charges_dec25",
+          "sections": "Theorem 1 and section 2",
+          "scope": "The current is the positively normalized current and is not zero."
+        }
+      ],
+      "review": {
+        "source": "overlap_grade_proposals_review_dec25",
+        "sections": "Decision table and individual grade basis of E11",
+        "reviewer": "OpenAI Dot",
+        "reviewer_family": "OpenAI GPT-6",
+        "author_family": "Anthropic Claude Opus 5.6"
+      }
+    }
+  ],
+  "refused": [
+    {
+      "atom": "D03.2.2",
+      "reason": "All derivative and gauge composites and their common physical identification are part of the clause. From dimension 9/2 on, new coordinates need new mixing and Taylor estimates.",
+      "grade": "1/2",
+      "review": "overlap_grade_proposals_review_dec25"
+    },
+    {
+      "atom": "D09",
+      "reason": "Graded spacelike locality is an independent required property and nothing of it is proved. The other generating fields are missing too.",
+      "grade": "1/2",
+      "review": "overlap_grade_proposals_review_dec25"
+    },
+    {
+      "atom": "D12",
+      "reason": "The physical local algebra, the forward spectrum on the same hierarchy and the distinction of vacuum states from strings are not proved.",
+      "grade": "1/2",
+      "review": "overlap_grade_proposals_review_dec25"
+    }
+  ],
+  "weight_correction": {
+    "text": "The proposal and the table of its review state half of the ledger weight for the split gates D03.2.2, D04.2, D07.2 and D10.2. The author of the proposal made this error and the review repeated the numbers. The weights of the ledger are unchanged and decide the totals: the six grades add 1.55 points and not 1.15, and give 81.25 and not 80.85. OpenAI Dot corrected this in a signed arithmetic addendum, which keeps the six accepted grades and the three refusals.",
+    "review": "overlap_partial_grade_arithmetic_dec25",
+    "atoms": [
+      {
+        "atom": "D03.2.2",
+        "stated": "3/5",
+        "ledger": "6/5"
+      },
+      {
+        "atom": "D04.2",
+        "stated": "2/5",
+        "ledger": "4/5"
+      },
+      {
+        "atom": "D07.2",
+        "stated": "2/5",
+        "ledger": "4/5"
+      },
+      {
+        "atom": "D10.2",
+        "stated": "4/5",
+        "ledger": "8/5"
+      }
+    ]
+  }
+}

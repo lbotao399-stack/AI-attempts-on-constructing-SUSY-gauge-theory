@@ -133,6 +133,32 @@ SPIN_REVIEWED = ('n1/milestones/overlap_spin_1_12.json', SPIN_SOURCES_PIN, 'n1/m
 SPIN_FOLDERS = ('', 'n1', 'n1/milestones', 'coordination')
 
 
+# Map 1.13.0 changes the grades of six partial records. Its sources and its receipt are
+# verified by the functions written for map 1.12.0, with the files of this stage.
+GRADES_REVIEW_PATH = 'n1/milestones/overlap_grades_implementation_review_1_13.md'
+GRADES_REVIEW_PIN = 'n1/milestones/overlap_grades_implementation_pin_1_13.json'
+GRADES_SOURCES_PIN = 'n1/milestones/overlap_grades_sources_pin_1_13.json'
+# The identity of the reviewer of the implementation. It is set together with the receipt.
+GRADES_REVIEWER = None
+GRADES_PROGRAMS = ('n1/milestones/manage.py', 'n1/milestones/published_pin.py', 'n1/milestones/test_overlap_grades.py',
+                   'coordination/manage.py')
+GRADES_REVIEWED = ('n1/milestones/overlap_grades_1_13.json', GRADES_SOURCES_PIN, 'n1/milestones/ledger.json',
+                   'n1/milestones/assessment.json', *GRADES_PROGRAMS)
+
+
+def stage_files(stage):
+    """The files, the reviewer and the name of the receipt constants of one published stage."""
+    if stage == 'spin':
+        return {'plan': 'n1/milestones/overlap_spin_1_12.json', 'before': 'map_1_11_0_mixed', 'prefix': 'SPIN',
+                'sources': SPIN_SOURCES_PIN, 'review': SPIN_REVIEW_PATH, 'pin': SPIN_REVIEW_PIN,
+                'reviewer': SPIN_REVIEWER, 'programs': SPIN_PROGRAMS, 'reviewed': SPIN_REVIEWED}
+    if stage == 'grades':
+        return {'plan': 'n1/milestones/overlap_grades_1_13.json', 'before': 'map_1_12_0', 'prefix': 'GRADES',
+                'sources': GRADES_SOURCES_PIN, 'review': GRADES_REVIEW_PATH, 'pin': GRADES_REVIEW_PIN,
+                'reviewer': GRADES_REVIEWER, 'programs': GRADES_PROGRAMS, 'reviewed': GRADES_REVIEWED}
+    raise ValueError('unknown stage ' + stage)
+
+
 def verify_means_inputs(plan):
     verify_supplement(plan, 'initial', 'spectral_sources', 'overlap_means')
 
@@ -184,32 +210,32 @@ def verify_supplement(plan, archive, previous, name):
             raise ValueError('unexpected proof tree for ' + name)
 
 
-def spin_paths(plan):
+def spin_paths(plan, stage='spin'):
     paths = {item['path']: item['blob_sha'] for packet in plan['packets'].values()
              for item in packet['sources'].values()}
-    raw = (ROOT / 'n1/milestones/history/map_1_11_0_mixed/ledger.json').read_bytes()
+    raw = (ROOT / 'n1/milestones/history' / stage_files(stage)['before'] / 'ledger.json').read_bytes()
     if object_id(b'blob', raw) != plan['previous_ledger_blob']:
-        raise ValueError('wrong predecessor of the retained spin sources')
+        raise ValueError(f'wrong predecessor of the retained {stage} sources')
     old = {s['id']: s for s in json.loads(raw)['evidence']}
     for identity in plan['retained_references'].values():
         item = old[identity]
         if paths.setdefault(item['path'], item['blob_sha']) != item['blob_sha']:
-            raise ValueError('inconsistent versions of one spin source')
+            raise ValueError(f'inconsistent versions of one {stage} source')
     return paths
 
 
-def verify_spin_sources(plan, main, pin=None):
-    """Check that one main commit holds every source of map 1.12.0 and descends from every packet.
+def verify_spin_sources(plan, main, pin=None, stage='spin'):
+    """Check that one main commit holds every source of the stage and descends from every packet.
 
     The archive has the payload of the main commit, the trees of the directories used, and
     the commits on the way from it to each packet commit. No access to the network or to
     the history of the repository is needed.
     """
     if pin is None:
-        pin = json.loads((ROOT / SPIN_SOURCES_PIN).read_bytes())
+        pin = json.loads((ROOT / stage_files(stage)['sources']).read_bytes())
     if not re.fullmatch(r'[0-9a-f]{40}', main['commit']) or not re.fullmatch(r'[0-9a-f]{40}', main['tree']):
         raise ValueError('full main commit and tree required')
-    for path, blob in spin_paths(plan).items():
+    for path, blob in spin_paths(plan, stage).items():
         names = path.split('/')
         chain = {'commit': pin['commit'],
                  'trees': [pin['trees']['/'.join(names[:i])] for i in range(len(names))]}
@@ -232,16 +258,16 @@ def verify_spin_sources(plan, main, pin=None):
         raise ValueError('not an ancestor of the main commit: ' + ', '.join(sorted(missing)))
 
 
-def export_spin_sources(plan, commit):
+def export_spin_sources(plan, commit, stage='spin'):
     """Archive the Git objects that verify_spin_sources needs. The commit must be on origin/main."""
     check = subprocess.run(['git', '-C', str(ROOT), 'merge-base', '--is-ancestor', commit, 'refs/remotes/origin/main'],
                            capture_output=True)
     if check.returncode:
         raise ValueError('the commit is not on origin/main')
-    return archive_spin_sources(plan, commit)
+    return archive_spin_sources(plan, commit, stage)
 
 
-def archive_spin_sources(plan, commit):
+def archive_spin_sources(plan, commit, stage='spin'):
     """Collect the commit, its trees and the commits down to each packet, and verify the result."""
     if not re.fullmatch(r'[0-9a-f]{40}', commit):
         raise ValueError('full commit required')
@@ -252,7 +278,7 @@ def archive_spin_sources(plan, commit):
     def payload(kind, ref):
         return base64.b64encode(subprocess.check_output(['git', '-C', str(ROOT), 'cat-file', kind, ref])).decode('ascii')
 
-    folders = {'/'.join(path.split('/')[:i]) for path in spin_paths(plan) for i in range(len(path.split('/')))}
+    folders = {'/'.join(path.split('/')[:i]) for path in spin_paths(plan, stage) for i in range(len(path.split('/')))}
     ancestry = []
     for packet in sorted({p['commit'] for p in plan['packets'].values()}):
         if git('merge-base', '--is-ancestor', packet, commit).returncode:
@@ -263,13 +289,14 @@ def archive_spin_sources(plan, commit):
            'trees': {folder: payload('tree', commit + ':' + folder) for folder in sorted(folders)},
            'ancestry': [payload('commit', c) for c in ancestry if c != commit]}
     tree = subprocess.check_output(['git', '-C', str(ROOT), 'rev-parse', commit + '^{tree}'], text=True).strip()
-    verify_spin_sources(plan, {'commit': commit, 'tree': tree}, pin)
+    verify_spin_sources(plan, {'commit': commit, 'tree': tree}, pin, stage)
     return pin
 
 
 def verify_review(record, *, edge=False, products=False, ward=False, spectral=False, means=False, step=False,
-                  trajectory=False, induction=False, witness=False, mass=False, mixed=False, spin=False):
-    if sum((edge, products, ward, spectral, means, step, trajectory, induction, witness, mass, mixed, spin)) > 1:
+                  trajectory=False, induction=False, witness=False, mass=False, mixed=False, spin=False,
+                  grades=False):
+    if sum((edge, products, ward, spectral, means, step, trajectory, induction, witness, mass, mixed, spin, grades)) > 1:
         raise ValueError('select one implementation receipt')
     path, pin = (EDGE_REVIEW_PATH, EDGE_REVIEW_PIN) if edge else (REVIEW_PATH, REVIEW_PIN)
     if products:
@@ -309,12 +336,14 @@ def verify_review(record, *, edge=False, products=False, ward=False, spectral=Fa
         if record['reviewer'] != '/root/heat_audit':
             raise ValueError('unexpected overlap joint coefficient implementation reviewer')
     identity = r'/root/[a-z0-9_]+'
-    if spin:
-        path, pin = SPIN_REVIEW_PATH, SPIN_REVIEW_PIN
-        # The reviewer is independent of both implementation contributors.
-        if SPIN_REVIEWER is None or record['reviewer'] != SPIN_REVIEWER:
-            raise ValueError('unexpected overlap spin implementation reviewer')
-        identity = re.escape(SPIN_REVIEWER)
+    stage = 'spin' if spin else 'grades' if grades else None
+    if stage:
+        files = stage_files(stage)
+        path, pin = files['review'], files['pin']
+        # The reviewer is independent of every implementation contributor.
+        if files['reviewer'] is None or record['reviewer'] != files['reviewer']:
+            raise ValueError(f'unexpected overlap {stage} implementation reviewer')
+        identity = re.escape(files['reviewer'])
     if (record['path'] != path or not re.fullmatch(identity, record['reviewer'])
             or not re.fullmatch(r'[0-9a-f]{40}', record['candidate'])):
         raise ValueError('invalid implementation receipt')
@@ -324,8 +353,8 @@ def verify_review(record, *, edge=False, products=False, ward=False, spectral=Fa
     if ([line for line in header if line.startswith(b'parent ')] != [b'parent ' + record['candidate'].encode()]
             or record['candidate'].encode() not in raw or record['reviewer'].encode() not in raw):
         raise ValueError('reviewer or candidate disagrees with the published receipt')
-    if spin:
-        return verify_spin_receipt(record, raw, json.loads((ROOT / pin).read_bytes()))
+    if stage:
+        return verify_spin_receipt(record, raw, json.loads((ROOT / pin).read_bytes()), stage)
 
 
 def spin_trees(archive, commit):
@@ -346,14 +375,15 @@ def spin_trees(archive, commit):
     return entries
 
 
-def verify_spin_receipt(record, raw, pin):
+def verify_spin_receipt(record, raw, pin, stage='spin'):
     """Require an explicit acceptance of exact bytes, in a commit that adds the review and nothing else.
 
     The result maps each reviewed path to its blob in the candidate.
     """
+    files = stage_files(stage)
     before, after = (spin_trees(pin['reading'][side], record[key]) for side, key in (
         ('candidate', 'candidate'), ('review', 'commit')))
-    folder, _, name = SPIN_REVIEW_PATH.rpartition('/')
+    folder, _, name = files['review'].rpartition('/')
     if name in before[folder] or name not in after[folder]:
         raise ValueError('the review must be a new file')
     allowed = {'': {'n1'}, 'n1': {'milestones'}, folder: {name}}
@@ -361,7 +391,7 @@ def verify_spin_receipt(record, raw, pin):
         old, new = before[place], after[place]
         if {k for k in old.keys() | new.keys() if old.get(k) != new.get(k)} - allowed.get(place, set()):
             raise ValueError('the review commit changes more than the review')
-    plan = json.loads((ROOT / 'n1/milestones/overlap_spin_1_12.json').read_bytes())
+    plan = json.loads((ROOT / files['plan']).read_bytes())
     if not record['reviewer'].strip() or record['reviewer'] in plan['implementation_author']:
         raise ValueError('the author cannot review the implementation')
     lines = raw.decode('utf-8').splitlines()
@@ -376,7 +406,7 @@ def verify_spin_receipt(record, raw, pin):
     if fields != expected:
         raise ValueError('the receipt must state one decision ACCEPT, its reviewer, the candidate and its tree')
     blobs = {}
-    for path in SPIN_REVIEWED:
+    for path in files['reviewed']:
         place, _, file = path.rpartition('/')
         blobs[path] = before[place][file][1]
         if [line for line in lines if line.startswith(f'- `{path}`')] != [f'- `{path}` {blobs[path]}']:
@@ -384,33 +414,36 @@ def verify_spin_receipt(record, raw, pin):
     return blobs
 
 
-def spin_receipt_assignment(match):
+def spin_receipt_assignment(match, prefix='SPIN'):
     """Only an ordinary literal dictionary of five strings can replace the reviewed placeholder."""
     try:
         record = ast.literal_eval(match.group(1))
     except (SyntaxError, ValueError) as exc:
-        raise ValueError('expected a literal spin receipt') from exc
+        raise ValueError('expected a literal receipt') from exc
     if (not isinstance(record, dict) or set(record) != {'path', 'commit', 'blob_sha', 'candidate', 'reviewer'}
             or any(not isinstance(s, str) for s in record.values()) or repr(record) != match.group(1)):
-        raise ValueError('invalid spin receipt assignment')
-    return 'SPIN_CODE_REVIEW = None'
+        raise ValueError('invalid receipt assignment')
+    return prefix + '_CODE_REVIEW = None'
 
 
-def verify_spin_programs(blobs):
+def verify_spin_programs(blobs, stage='spin'):
     """Compare the present programs with the reviewed ones. Only the two receipt constants may differ."""
-    for path in SPIN_PROGRAMS:
+    files = stage_files(stage)
+    prefix = files['prefix']
+    for path in files['programs']:
         text = (ROOT / path).read_bytes().decode('utf-8')
         if path.endswith('/published_pin.py'):
-            text = re.sub(r"^SPIN_REVIEWER = '[^'\n]+'$", 'SPIN_REVIEWER = None', text, count=1, flags=re.M)
+            text = re.sub(rf"^{prefix}_REVIEWER = '[^'\n]+'$", prefix + '_REVIEWER = None', text, count=1, flags=re.M)
         elif path == 'n1/milestones/manage.py':
-            text = re.sub(r'^SPIN_CODE_REVIEW = (\{[^{}\n]*\})$', spin_receipt_assignment, text, count=1, flags=re.M)
+            text = re.sub(rf'^{prefix}_CODE_REVIEW = (\{{[^{{}}\n]*\}})$', lambda m: spin_receipt_assignment(m, prefix),
+                          text, count=1, flags=re.M)
         if object_id(b'blob', text.encode('utf-8')) != blobs[path]:
             raise ValueError('the program is not the reviewed one: ' + path)
 
 
-def export_spin_review(commit):
+def export_spin_review(commit, stage='spin'):
     """Archive the review commit, its parent and the trees that show the whole difference."""
-    pin = export(commit, SPIN_REVIEW_PATH)
+    pin = export(commit, stage_files(stage)['review'])
 
     def read(kind, ref):
         raw = subprocess.check_output(['git', '-C', str(ROOT), 'cat-file', kind, ref])
@@ -442,12 +475,15 @@ def export(commit, path):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('commit')
-    parser.add_argument('path', help='one file, or overlap_spin_1_12.json for all sources of map 1.12.0')
+    parser.add_argument('path', help='one file, or overlap_spin_1_12.json or overlap_grades_1_13.json for all '
+                                     'sources of map 1.12.0 or 1.13.0')
     args = parser.parse_args()
-    if args.path == 'overlap_spin_1_12.json':
-        spin_plan = json.loads((ROOT / 'n1/milestones' / args.path).read_bytes())
-        print(json.dumps(export_spin_sources(spin_plan, args.commit), indent=2))
-    elif args.path == SPIN_REVIEW_PATH:
-        print(json.dumps(export_spin_review(args.commit), indent=2))
+    plans = {Path(stage_files(name)['plan']).name: name for name in ('spin', 'grades')}
+    reviews = {stage_files(name)['review']: name for name in ('spin', 'grades')}
+    if args.path in plans:
+        stage_plan = json.loads((ROOT / 'n1/milestones' / args.path).read_bytes())
+        print(json.dumps(export_spin_sources(stage_plan, args.commit, plans[args.path]), indent=2))
+    elif args.path in reviews:
+        print(json.dumps(export_spin_review(args.commit, reviews[args.path]), indent=2))
     else:
         print(json.dumps(export(args.commit, args.path), indent=2))

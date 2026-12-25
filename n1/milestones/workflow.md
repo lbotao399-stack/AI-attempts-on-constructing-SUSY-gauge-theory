@@ -679,3 +679,46 @@ thermal score of 77.9. The fitted calibration in pull request 854 was merged bef
 and rejects a refusal, another candidate, changed bytes and a commit with a further change.
 The same rehearsal exercises the scientific checks with the receipt installed. A missing
 hypothesis or group review must remain identifiable before the final comparison of bytes.
+
+## 23. Map 1.13.0 and the grades of six partial records
+
+Read [the decisions](overlap_grades_1_13.md), [the review of F01](../research/overlap_adjoint_20261205/overlap_f01_grade_scope_dec25.md),
+[the review of the other proposals](../research/overlap_adjoint_20261205/overlap_grade_proposals_review_dec25.md),
+[the arithmetic addendum](../research/overlap_adjoint_20261205/overlap_partial_grade_arithmetic_dec25.md)
+and [the data file](overlap_grades_1_13.json) together. The data file holds the grades, their
+bases, the open parts and the evidence. A later correction is a change of the data file and of
+its pin `GRADES_PLAN`, in `n1/milestones/manage.py` and in `coordination/manage.py`.
+
+The generator starts from the [frozen 1.12.0 publication](history/map_1_12_0/) and applies the
+grades one after the other. A grade decision may change only the fields in `GRADES_CHANGED`. It
+appends evidence and restrictions, and it removes none. The status stays partial. So the completed
+weight must be equal in every stage, and the program refuses a decision that changes it.
+
+This is also the way to publish further grades: a proposal, a signed scope review by another
+model family that names the gate, the grade and its basis, a new frozen predecessor, a new data
+file, and a new receipt. **State the weight of a gate from the ledger.** For a part of a split
+gate it is `credit_units` over the `credit_divisor` of its parent. The points that a partial gate
+earns are half of it.
+
+**Publication order.** All evidence is on main already, so `GRADES_MAIN` is set and there is no
+candidate path before a merge. The other steps are those of section 22 with these files.
+
+1. Archive the sources with
+   `python3 -I -B n1/milestones/published_pin.py COMMIT overlap_grades_1_13.json` into
+   `n1/milestones/overlap_grades_sources_pin_1_13.json`.
+2. Run `replay`, `render` and `check`, and commit. This is the candidate. The coordination check
+   fails here on purpose with "snapshot differs from canonical physical assessment", because the
+   published snapshot is still that of map 1.12.0. So a candidate cannot pass as published.
+3. An independent reviewer of another family reads that exact commit. The review is the sole
+   change of the next commit, at `n1/milestones/overlap_grades_implementation_review_1_13.md`,
+   with the lines of section 22 and the blob of each file of `GRADES_REVIEWED`.
+4. Export that commit into `n1/milestones/overlap_grades_implementation_pin_1_13.json`, set
+   `GRADES_REVIEWER` in `published_pin.py` and `GRADES_CODE_REVIEW` in `manage.py`, and commit
+   after `replay` and `render`.
+5. Export the assessment into `coordination/overlap_grades_assessment_pin_1_13.json`, copy its
+   exact bytes to `coordination/assessment.json`, update the pins and the route text in
+   `coordination/project.json`, and run the coordination render and check.
+
+`test_overlap_grades.py` rehearses the receipt in a temporary folder with an invented reviewer.
+It reads the accepted and refused gates from the two signed reviews and adds up the weights and
+grades itself.

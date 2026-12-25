@@ -782,3 +782,41 @@ four on renormalized labels. The words "ordinary trace" fix the boundary conditi
 no trace-class Hamiltonian. All three decisions stay conditional on the real Wilson and
 occupied matrix estimates that the integration note names. They claim no bound for composites or derivatives, no
 nontrivial limit on four-space, and nothing for the former spin.
+
+## Version 1.13.0 — 25 December 2026 UTC
+
+Li Botao, operator. Claude Opus 5.6 (Anthropic), implementation. The
+[frozen 1.12.0 publication](history/map_1_12_0/) has ledger
+**d0211bca7fc5ae5ad32ab665b30d654d1ef4fca1** and assessment
+**e7e0b1e3f188b5c5e3974c470a75c2c2e62566a5**. The generated assessment gives the state of the
+implementation review and of the publication.
+
+**Reason.** New proofs on the fitted trajectory of the adjoint overlap route supply the main
+construction of six partial gates for a restricted family of fields. OpenAI Dot, of another model
+family than the author, accepted the grade 3/4 for them, in
+[one review of F01](../research/overlap_adjoint_20261205/overlap_f01_grade_scope_dec25.md) and
+[one of eight further proposals](../research/overlap_adjoint_20261205/overlap_grade_proposals_review_dec25.md),
+of which three were refused. These are internal AI reviews. None is external refereeing.
+
+**What changes.** The grades of F01, D04.2, D07.2, D10.2, E09 and E11 on `adjoint_overlap`, with
+their bases, evidence and open parts. All 75 milestones, 103 leaves, weights, statuses,
+identifiers, dependencies and shared clauses stay, and so do all other records.
+
+**Accounting.**
+
+| Gate | Weight | Grade | Increase | Total | Completed weight |
+|---|---:|---|---:|---:|---:|
+| F01 | 1 | 1/2 to 3/4 | 0.25 | 79.95 | 59.4 |
+| D04.2 | 0.8 | 1/2 to 3/4 | 0.2 | 80.15 | 59.4 |
+| D07.2 | 0.8 | 1/2 to 3/4 | 0.2 | 80.35 | 59.4 |
+| D10.2 | 1.6 | 1/2 to 3/4 | 0.4 | 80.75 | 59.4 |
+| E09 | 1 | 1/2 to 3/4 | 0.25 | 81 | 59.4 |
+| E11 | 1 | 1/2 to 3/4 | 0.25 | 81.25 | 59.4 |
+
+The proposal and the table of its review state half of the weight for D03.2.2, D04.2, D07.2 and
+D10.2, and so a total of 80.85. This was an error of the proposal. A signed
+[arithmetic addendum](../research/overlap_adjoint_20261205/overlap_partial_grade_arithmetic_dec25.md) of OpenAI Dot
+corrects it and keeps the grades. The weights of the ledger did not change.
+
+D03.2.2, D09 and D12 keep the grade 1/2. The historical native routes stay at 39.8 and 37.8 and
+Wilson–Majorana at 72.7, with main-only totals 34.8, 32.8 and 72.7.

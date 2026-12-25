@@ -435,6 +435,8 @@ def validate_overlap_route_revision(ledger):
 
 
 def validate(ledger, *, candidate=False):
+    if ledger.get('map_version') == '1.13.0':
+        return validate_overlap_grades(ledger)
     if ledger.get('map_version') == '1.12.0':
         return validate_overlap_spin(ledger, candidate=candidate)
     if ledger.get('map_version') == '1.11.0':
@@ -1545,7 +1547,9 @@ SPIN_PLAN = '30764fb040f5d5f30a38180642aa8b5bdc6d2245'
 SPIN_MAIN = {'commit': '5090196cc6b49df46bfafeb042fb90cf38fcc644', 'tree': 'ecaaa9bda578a9d67595422a6a8eb423166248b0'}
 SPIN_CODE_REVIEW = {'path': 'n1/milestones/overlap_spin_implementation_review_1_12.md', 'commit': 'aaf87f0bb46ba38f0844bd2227557a2e25202b04', 'blob_sha': 'a04b273f0bea1e63cb66d62d5353536591b051f9', 'candidate': '7be400ac8dbc8b1570085d66d6eedfdc72a32072', 'reviewer': 'OpenAI Codex GPT-6 /root/folded_review'}
 # Maps whose active routes need a direct reference on main for main-only credit.
-LIVE_MAPS = ('1.11.0', '1.12.0')
+LIVE_MAPS = ('1.11.0', '1.12.0', '1.13.0')
+# Maps whose adjoint overlap route has the spin of map 1.12.0.
+SPIN_MAPS = ('1.12.0', '1.13.0')
 SPIN_WORDS = re.compile(r'\bAP\b|thermal|temporal-antiperiodic|periodic (?:space|gauge/spatial)|antiperiodic (?:spin )?time')
 
 
@@ -1907,13 +1911,13 @@ def validate_overlap_spin(ledger, *, candidate=False):
         return ['spin refinement: ' + str(exc)]
 
 
-def spin_reviewed_bytes(reviewed, sources_pin):
+def spin_reviewed_bytes(reviewed, sources_pin, plan='overlap_spin_1_12.json', plan_blob=SPIN_PLAN, replay=overlap_spin_ledger):
     """The accepted plan, sources, ledger and assessment are those of the reviewed commit, up to the receipt."""
     folder = 'n1/milestones/'
-    if (reviewed[folder + 'overlap_spin_1_12.json'] != SPIN_PLAN
+    if (reviewed[folder + plan] != plan_blob
             or reviewed[sources_pin] != git_blob((HERE / Path(sources_pin).name).read_bytes())):
         raise ValueError('the reviewer read another plan or another pin of the sources')
-    bare = overlap_spin_ledger(receipt=False)
+    bare = replay(receipt=False)
     for name, content in (('ledger.json', bare), ('assessment.json', assess(bare))):
         if git_blob((exact_json(content) + '\n').encode()) != reviewed[folder + name]:
             raise ValueError('the reviewer read another ' + name)
@@ -1981,6 +1985,221 @@ def print_spin_stages(ledger):
             'grade_changes': [f'{c["route"]} {c["atom"]}: {grade_label(c["previous_grade"])} to {grade_label(c["grade"])}'
                               for c in stage['grade_changes']],
         }, indent=None))
+
+
+# Map 1.13.0 changes the grades of six partial records and nothing else in the accounting. The
+# decisions, their bases and the evidence are data in the plan.
+GRADES_BASE = HERE / 'history/map_1_12_0'
+GRADES_PINS = {
+    'ledger.json': 'd0211bca7fc5ae5ad32ab665b30d654d1ef4fca1',
+    'assessment.json': 'e7e0b1e3f188b5c5e3974c470a75c2c2e62566a5',
+    'project.json': 'e83a75a60854c588eeda91c6d50073b834923ee1',
+}
+GRADES_PLAN = 'd16bbc8896b503af158402aac2d82013d994501f'
+# The commit of origin/main that contains every packet of the plan.
+GRADES_MAIN = {'commit': '22f2540e8a02c5f8868e7d11b88dc50c0c5981b6', 'tree': '4b0a883eba32831ff115c425c633c2c1834b0562'}
+GRADES_CODE_REVIEW = None
+# The fields of a record that a grade decision may change.
+GRADES_CHANGED = {*GRADE_FIELDS, 'closure_note', 'closure_evidence', 'hypothesis_checks', 'excluded_claims',
+                  'remaining_condition', 'next_action'}
+
+
+def grades_baseline(name):
+    return pinned_document(GRADES_BASE / name, GRADES_PINS[name])
+
+
+def grades_plan():
+    return pinned_document(HERE / 'overlap_grades_1_13.json', GRADES_PLAN)
+
+
+def apply_grade_decision(ledger, plan, ids, entry):
+    """Raise one partial record above its default grade. The former note stays inside the new one."""
+    route, atom = plan['route'], entry['atom']
+    part, weight = next((p, w) for m in ledger['milestones'] for p, w in atomic_entries(m) if p['id'] == atom)
+    state = part['routes'][route]
+    sources = {s['id']: s for s in ledger['evidence']}
+    grade, review = Fraction(entry['grade']), entry['review']
+    if state['status'] != entry['prior_status'] or set(state) & set(GRADE_FIELDS) or not on_main(state, sources):
+        raise ValueError('expected a default record on main before the decision on ' + atom)
+    if state['status'] != 'partial' or grade not in ALLOWED_GRADES['partial'] or grade <= grade_of(state):
+        raise ValueError('expected a higher partial grade on ' + atom)
+    prior = grade_of(state)
+    reviewer = f'{review["reviewer"]} ({review["reviewer_family"]})'
+    added = spin_references(entry['evidence'], ids) + [{
+        'source': ids[review['source']], 'sections': review['sections'],
+        'scope': f'Separate scope review of {atom} by {reviewer}. It accepts the grade {grade_label(grade)} for a partial record.'}]
+    if {r['source'] for r in added} & {r['source'] for r in state['closure_evidence']}:
+        raise ValueError('the record already has this evidence: ' + atom)
+    state.update(
+        grade=grade, grade_basis=f'{entry["met"]} What remains: {entry["remains"]}',
+        grade_review={'reviewer': review['reviewer'], 'reviewer_family': review['reviewer_family'],
+                      'author_family': review['author_family'],
+                      'evidence': [{'source': ids[review['source']], 'sections': review['sections']}]},
+        closure_note=f'{entry["finding"]} Record before map {plan["version"]}: {state["closure_note"]}',
+        closure_evidence=state['closure_evidence'] + added,
+        hypothesis_checks=state['hypothesis_checks'] + [plan['conditions']],
+        excluded_claims=state['excluded_claims'] + [plan['exclusion']],
+        remaining_condition=entry['remains'], next_action=entry['next'])
+    ledger['scoring_revision']['proof_decisions'].append({
+        'route': route, 'atom': atom, 'weight': weight, 'prior_grade': prior, 'grade': grade, 'status': state['status'],
+        'proof_commit': plan['packets'][entry['proof_packet']]['commit'], 'scope_review': ids[review['source']],
+        'reviewer': review['reviewer'], 'reviewer_family': review['reviewer_family'], 'author_family': review['author_family'],
+    })
+
+
+def overlap_grades_ledger(*, decisions=None, receipt=True):
+    """Replay map 1.13.0 from the frozen 1.12.0 publication: the same records, then each grade decision.
+
+    decisions limits the number of decisions. Without receipt the result is the ledger that the
+    implementation reviewer reads.
+    """
+    plan = grades_plan()
+    ledger, old = grades_baseline('ledger.json'), grades_baseline('assessment.json')
+    for key, name in (('previous_ledger_blob', 'ledger.json'), ('previous_assessment_blob', 'assessment.json'),
+                      ('previous_project_blob', 'project.json')):
+        if plan[key] != GRADES_PINS[name]:
+            raise ValueError('the plan names another predecessor: ' + key)
+    if not ledger['map_version'] == old['map_version'] == plan['inherited_version']:
+        raise ValueError('wrong predecessor of map 1.13.0')
+    prior = ledger['scoring_revision']
+    stages = [dict(stage='before', map_version=ledger['map_version'], **spin_totals(ledger), grade_changes=[])]
+    previous_main = ledger['assessed_main']
+    ledger['scoring_revision_history'].append(prior)
+    ledger.update(map_version=plan['version'], assessment_date=plan['date'], assessment_timezone=plan['timezone'],
+                  assessed_main=GRADES_MAIN['commit'], assessed_main_tree=GRADES_MAIN['tree'])
+    ledger['review_scope'] += plan['review_scope']
+    revision = ledger['scoring_revision'] = {
+        'from_map_version': plan['inherited_version'], 'to_map_version': plan['version'],
+        'kind': 'graded_overlap_grades', 'date': plan['date'], 'timezone': plan['timezone'],
+        'human_operator': plan['human_operator'], 'implementation_author': plan['implementation_author'],
+        'review_status': 'pending', 'distinct_code_review': 'pending',
+        'parent_commit': GRADES_MAIN['commit'], 'previous_assessed_main': previous_main,
+        'previous_ledger_blob': GRADES_PINS['ledger.json'],
+        'previous_assessment_path': 'history/map_1_12_0/assessment.json',
+        'previous_assessment_blob': GRADES_PINS['assessment.json'], 'criteria_and_decisions_blob': GRADES_PLAN,
+        'previous_route_scores_rational': old['route_scores_rational'],
+        'previous_main_only_route_scores_rational': old['main_only_route_scores_rational'],
+        'accounting_change_reason': plan['reason'], 'prior_graded_revision': prior, 'proof_decisions': [],
+    }
+    # Every packet is on main already, so the registration of map 1.12.0 applies without a waiting list.
+    ids = spin_evidence(ledger, plan, candidate=False)
+    revision['grade_proposal'] = ids[plan['proposal']]
+    revision['refused_grades'] = [dict(r, review=ids[r['review']]) for r in plan['refused']]
+    revision['weight_correction'] = dict(plan['weight_correction'], review=ids[plan['weight_correction']['review']])
+    for entry in plan['decisions'][:decisions]:
+        before = copy.deepcopy(ledger['milestones'])
+        apply_grade_decision(ledger, plan, ids, entry)
+        stages.append(dict(stage='grade of ' + entry['atom'], map_version=plan['version'], **spin_totals(ledger),
+                           grade_changes=spin_grade_changes({'milestones': before}, ledger)))
+    revision['stages'] = stages
+    if receipt and GRADES_CODE_REVIEW is not None:
+        revision.update(review_status='accepted', distinct_code_review='accepted',
+                        implementation_review=dict(GRADES_CODE_REVIEW))
+    return ledger
+
+
+def grades_difference(old, ledger, plan):
+    """Only the listed records of one route differ, and only in the fields of a grade decision."""
+    route = plan['route']
+    listed = {d['atom']: d for d in plan['decisions']}
+    for key in old.keys() | ledger.keys():
+        if (key not in ('map_version', 'assessment_date', 'assessment_timezone', 'assessed_main', 'assessed_main_tree',
+                        'main_evidence_commits', 'evidence', 'milestones', 'review_scope', 'scoring_revision',
+                        'scoring_revision_history') and old.get(key) != ledger.get(key)):
+            raise ValueError('unexpected change of ' + key)
+    before, after = spin_nodes(old), spin_nodes(ledger)
+    if list(before) != list(after):
+        raise ValueError('the list of records changed')
+    sources = {s['id']: s for s in ledger['evidence']}
+    for name, node in before.items():
+        new = after[name]
+        bare = lambda n: {k: v for k, v in n.items() if k not in ('routes', 'credit_parts')}
+        if bare(node) != bare(new) or list(node['routes']) != list(new['routes']):
+            raise ValueError('changed weight, clause or dependency on ' + name)
+        for key, state in node['routes'].items():
+            state_after = new['routes'][key]
+            if key != route or name not in listed:
+                if state_after != state:
+                    raise ValueError(f'unexpected change on {name}/{key}')
+                continue
+            entry = listed[name]
+            fixed = lambda s: {k: v for k, v in s.items() if k not in GRADES_CHANGED}
+            if fixed(state) != fixed(state_after) or state_after['status'] != 'partial':
+                raise ValueError('a grade decision changed another field on ' + name)
+            if (state_after['closure_evidence'][:len(state['closure_evidence'])] != state['closure_evidence']
+                    or state_after['hypothesis_checks'][:-1] != state['hypothesis_checks']
+                    or state_after['excluded_claims'][:-1] != state['excluded_claims']
+                    or not state_after['closure_note'].endswith(state['closure_note'])):
+                raise ValueError('earlier evidence, hypothesis or restriction lost on ' + name)
+            review, basis = state_after['grade_review'], state_after['grade_basis']
+            if state_after['grade'] != Fraction(entry['grade']) or state_after['grade'] not in ALLOWED_GRADES['partial']:
+                raise ValueError('grade outside the rule on ' + name)
+            if entry['met'] not in basis or entry['remains'] not in basis or not entry['remains'].strip():
+                raise ValueError('incomplete grade basis on ' + name)
+            family = lambda text: re.split(r'[^a-z]+', text.strip().casefold())[0]
+            if not review['reviewer'].strip() or family(review['reviewer_family']) == family(review['author_family']):
+                raise ValueError('the grade reviewer must be of another model family on ' + name)
+            added = [sources[r['source']] for r in state_after['closure_evidence'][len(state['closure_evidence']):]]
+            cited = [sources[r['source']] for r in review['evidence']]
+            if not cited or any(s['kind'] != 'scope_review' or s not in added for s in cited):
+                raise ValueError('missing scope review of the grade on ' + name)
+            if not any(s['kind'] == 'proof_note' for s in added) or not on_main(state_after, sources):
+                raise ValueError('missing proof on main for the grade on ' + name)
+
+
+def validate_overlap_grades(ledger):
+    """Require the frozen predecessor, the listed grade decisions and nothing else."""
+    try:
+        old, before, project = (grades_baseline(name) for name in ('ledger.json', 'assessment.json', 'project.json'))
+        errors = validate_overlap_spin(old)
+        if errors:
+            return errors
+        if (exact_json(assess_graded(old)) + '\n').encode() != (GRADES_BASE / 'assessment.json').read_bytes():
+            raise ValueError('predecessor does not replay byte for byte')
+        plan = grades_plan()
+        grades_difference(old, ledger, plan)
+        if exact_json(ledger) != exact_json(overlap_grades_ledger()):
+            raise ValueError('unexpected change to inputs, texts, grades, decisions or receipt')
+        root = HERE.parents[1]
+        pins = runpy.run_path(str(HERE / 'published_pin.py'))
+        source = project['milestone_source']
+        if source['assessment_blob'] != GRADES_PINS['assessment.json']:
+            raise ValueError('the archived project names another assessment')
+        pins['verify'](json.loads((root / 'coordination/overlap_spin_assessment_pin_1_12.json').read_bytes()),
+                       source['commit'], source['assessment_path'], source['assessment_blob'],
+                       (GRADES_BASE / 'assessment.json').read_bytes())
+        for packet in plan['packets'].values():
+            for item in packet['sources'].values():
+                if git_blob((root / item['path']).read_bytes()) != item['blob_sha']:
+                    raise ValueError('reviewed evidence changed: ' + item['path'])
+        pins['verify_spin_sources'](plan, GRADES_MAIN, stage='grades')
+        if GRADES_CODE_REVIEW is not None:
+            reviewed = pins['verify_review'](GRADES_CODE_REVIEW, grades=True)
+            spin_reviewed_bytes(reviewed, pins['GRADES_SOURCES_PIN'], 'overlap_grades_1_13.json', GRADES_PLAN,
+                                overlap_grades_ledger)
+        stages, after = ledger['scoring_revision']['stages'], assess_graded(ledger)
+        for key in ('route_scores_rational', 'main_only_route_scores_rational', 'headline_score_rational'):
+            if stages[0][key] != before[key] or stages[-1][key] != after[key]:
+                raise ValueError('a stage disagrees with the assessment: ' + key)
+        if [s['stage'] for s in stages] != ['before'] + ['grade of ' + d['atom'] for d in plan['decisions']]:
+            raise ValueError('wrong list of stages')
+        if any(s['completed_weight_rational'] != stages[0]['completed_weight_rational'] for s in stages):
+            raise ValueError('a grade decision changed the completed weight')
+        weights = {p['id']: w for m in old['milestones'] for p, w in atomic_entries(m)}
+        gain = sum(weights[d['atom']] * (Fraction(d['grade']) - Fraction(1, 2)) for d in plan['decisions'])
+        for route in before['route_scores']:
+            for key in ('route_scores', 'main_only_route_scores'):
+                if after[key][route] != before[key][route] + (gain if route == plan['route'] else 0):
+                    raise ValueError('unexplained change in ' + key + ' for ' + route)
+        if any(weights[r['atom']] != Fraction(r['ledger']) for r in plan['weight_correction']['atoms']):
+            raise ValueError('the correction of the stated weights disagrees with the ledger')
+        refused = {r['atom'] for r in plan['refused']}
+        nodes = spin_nodes(ledger)
+        if refused & {d['atom'] for d in plan['decisions']} or any('grade' in nodes[a]['routes'][plan['route']] for a in refused):
+            raise ValueError('a refused grade is applied')
+        return []
+    except (KeyError, OSError, AttributeError, ValueError, TypeError, IndexError, StopIteration) as exc:
+        return ['grade revision: ' + str(exc)]
 
 
 def direct_evidence_audit(ledger):
@@ -2339,7 +2558,7 @@ def assess_graded(ledger, *, frozen_availability=False):
     if 'assessment_updates' in legacy:
         result['assessment_updates'] = legacy['assessment_updates']
     predecessors = {'1.8.0': physical_baseline, '1.9.0': product_baseline, '1.10.0': ward_baseline}
-    predecessors.update({'1.11.0': spectral_baseline, '1.12.0': spin_baseline})
+    predecessors.update({'1.11.0': spectral_baseline, '1.12.0': spin_baseline, '1.13.0': grades_baseline})
     if spectral and not frozen_availability:
         result['direct_evidence_audit'] = {
             'active_routes': list(ACTIVE_ROUTES),
@@ -2508,6 +2727,17 @@ def evidence_text(ref, sources):
     return text
 
 
+def grade_lines(state, sources):
+    """The basis and the review of a grade that differs from the default."""
+    if 'grade' not in state or grade_of(state) == DEFAULT_GRADE[state['status']]:
+        return []
+    review = state['grade_review']
+    links = ', '.join(f'[{ref.get("sections", "review")}]({sources[ref["source"]]["url"]})' for ref in review['evidence'])
+    return ['', f'**Grade {grade_label(grade_of(state))}.** {state["grade_basis"]}', '',
+            f'Grade accepted by {review["reviewer"]} ({review["reviewer_family"]}). The author of the evidence is of the '
+            f'family {review["author_family"]}. {links}.']
+
+
 def render_credit_parts(milestone, names, sources, graded=False):
     out = ['', '**Versioned atomic credit within this unchanged parent:**', '',
            milestone.get('credit_refinement_conjunction', milestone['credit_conjunction']), '',
@@ -2546,6 +2776,7 @@ def render_credit_parts(milestone, names, sources, graded=False):
             out += ['', f'**{names[route]} part acceptance:**', '']
             out += ['- ' + text for text in part['route_acceptance'][route]]
             out += ['', '**Assessment:** ' + state['closure_note']]
+            out += grade_lines(state, sources)
             if state.get('hypothesis_checks'):
                 out += ['', 'Hypothesis checks:', ''] + ['- ' + text for text in state['hypothesis_checks']]
             if state.get('excluded_claims'):
@@ -2614,6 +2845,13 @@ def render_catalog(ledger, result):
         elif ledger['map_version'] == '1.6.0':
             out[-2] = ('[Frozen map 1.5.0 assessment](history/map_1_5_0/assessment.json) · '
                        '[Independent overlap route and baseline](overlap_route_1_6.md)')
+        elif ledger['map_version'] == '1.13.0':
+            out[-2] = ('[Frozen map 1.12.0](history/map_1_12_0/assessment.json) · '
+                       '[Grades of map 1.13.0](overlap_grades_1_13.md) · '
+                       '[Scope review of F01](../research/overlap_adjoint_20261205/overlap_f01_grade_scope_dec25.md) · '
+                       '[Scope review of the other gates](../research/overlap_adjoint_20261205/overlap_grade_proposals_review_dec25.md) · '
+                       '[Spin of the adjoint overlap route](overlap_spin_1_12.md). '
+                       'Native records retain historical availability.')
         elif ledger['map_version'] == '1.12.0':
             out[-2] = ('[Frozen map 1.11.0](history/map_1_11_0_mixed/assessment.json) · '
                        '[Spin of the adjoint overlap route](overlap_spin_1_12.md) · '
@@ -2701,6 +2939,7 @@ def render_catalog(ledger, result):
                 if note == m['current_gap'] and not state['closure_evidence']:
                     continue
                 out += ['', f'**{names[route]} assessment.** ' + note]
+                out += grade_lines(state, sources)
                 if state['hypothesis_checks']:
                     out += ['', 'Hypothesis checks:', '']
                     out += ['- ' + s for s in state['hypothesis_checks']]
@@ -2764,6 +3003,34 @@ def render_spin_section(ledger, result, names):
             + people(r['reviewer'] for r in revision['criterion_reviews']) + '. All reviews named here are internal AI '
             'reviews. None of them is external refereeing.', '']
     return out
+
+
+def render_grades_section(ledger, names):
+    """Links, the six grades with their effect, and the refused proposals of map 1.13.0."""
+    revision = ledger['scoring_revision']
+    value = lambda record: exact_decimal(Fraction(record['numerator'], record['denominator']))
+    out = ['**Reviewed grades of six partial records of the adjoint overlap route**', '',
+           '[Frozen 1.12.0](history/map_1_12_0/assessment.json) · [Decisions and scope](overlap_grades_1_13.md) · '
+           '[Scope review of F01](../research/overlap_adjoint_20261205/overlap_f01_grade_scope_dec25.md) · '
+           '[Scope review of the other gates](../research/overlap_adjoint_20261205/overlap_grade_proposals_review_dec25.md) · '
+           '[Arithmetic addendum](../research/overlap_adjoint_20261205/overlap_partial_grade_arithmetic_dec25.md) · '
+           '[Data of the revision](overlap_grades_1_13.json) · [Rules](workflow.md)', '',
+           'All six gates stay partial. The completed weight and the other routes do not change.', '',
+           '| Step | Weight | Grade | ' + ' | '.join(names.values()) + ' | Overlap completed weight |',
+           '|---|---:|---|' + '---:|' * (len(names) + 1)]
+    decisions = {'grade of ' + d['atom']: d for d in revision['proof_decisions']}
+    for stage in revision['stages']:
+        item = decisions.get(stage['stage'])
+        head = (['Map 1.12.0', '', ''] if item is None else [
+            item['atom'], exact_decimal(item['weight']), f'{grade_label(item["prior_grade"])} to {grade_label(item["grade"])}'])
+        scores = [value(stage['route_scores_rational'][r]) for r in names]
+        out.append('| ' + ' | '.join([*head, *scores, value(stage['completed_weight_rational']['adjoint_overlap'])]) + ' |')
+    families = sorted({(d['reviewer'], d['reviewer_family'], d['author_family']) for d in revision['proof_decisions']})
+    out += ['', ' '.join(f'The grades were accepted by {name} ({family}). The evidence is by {author}.' for name, family, author in families)
+            + ' These are internal AI reviews and not external refereeing.', '',
+            'Three proposals were refused and keep the default grade 1/2.', '', '| Gate | Reason |', '|---|---|']
+    out += [f'| {r["atom"]} | {r["reason"]} |' for r in revision['refused_grades']]
+    return out + ['', '**Correction of the stated weights.** ' + revision['weight_correction']['text'], '']
 
 
 def render_readme(ledger, result):
@@ -3027,7 +3294,9 @@ def render_readme(ledger, result):
             local_products = ledger['map_version'] == '1.9.0'
             ordered_ward = ledger['map_version'] == '1.10.0'
             spectral = ledger['map_version'] in LIVE_MAPS
-            if ledger['map_version'] == '1.12.0':
+            if ledger['map_version'] == '1.13.0':
+                banner += render_grades_section(ledger, names)
+            elif ledger['map_version'] == '1.12.0':
                 banner += render_spin_section(ledger, result, names)
             elif spectral:
                 banner += ['**Physical means, spectral variation and four-space tensor tests**', '',
@@ -3079,7 +3348,8 @@ def render_readme(ledger, result):
             banner += [f'{result["atomic_gate_count"]} atomic gates. The previous 75 aggregate '
                        'statements remain in force. Each refinement allocates the previous weight exactly.', '',
                        '| Route | Old evidence | Allocation change | Proof change | '
-                       + ('New completions' if spectral else 'First leaves completed') + ' |',
+                       + ('Higher partial grades' if ledger['map_version'] == '1.13.0' else
+                          'New completions' if spectral else 'First leaves completed') + ' |',
                        '|---|---:|---:|---:|---|']
             for route in routes:
                 completed = [d['atom'] for d in result['scoring_revision']['proof_decisions'] if d['route'] == route]
@@ -3093,7 +3363,7 @@ def render_readme(ledger, result):
                 parents = 'C14, D01, D04, D06, D07 and D10'
             elif ordered_ward:
                 parents = 'D03, E08 and E14–E16'
-            if ledger['map_version'] == '1.12.0':
+            if ledger['map_version'] in SPIN_MAPS:
                 nodes = spin_nodes(ledger)
                 parents = [k for k, n in nodes.items() if 'credit_parts' in n
                            and n['routes']['adjoint_overlap']['status'] != 'complete']
@@ -3208,6 +3478,16 @@ def products(ledger):
     return output
 
 
+def grades_reviewed_programs():
+    """While 1.13.0 is the live map, the programs are the reviewed ones apart from the two receipt constants."""
+    try:
+        pins = runpy.run_path(str(HERE / 'published_pin.py'))
+        pins['verify_spin_programs'](pins['verify_review'](GRADES_CODE_REVIEW, grades=True), 'grades')
+        return []
+    except (KeyError, OSError, ValueError, TypeError) as exc:
+        return ['grade programs: ' + str(exc)]
+
+
 def spin_reviewed_programs():
     """While 1.12.0 is the live map, the programs are the reviewed ones apart from the two receipt constants."""
     try:
@@ -3221,17 +3501,12 @@ def spin_reviewed_programs():
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('command', choices=['render', 'check', 'replay', 'stages'],
-                        help='replay writes ledger.json of map 1.12.0 from its frozen predecessor and the plan; '
+                        help='replay writes ledger.json of map 1.13.0 from its frozen predecessor and the plan; '
                              'stages prints the totals before and after each step')
-    parser.add_argument('--candidate', action='store_true',
-                        help='local run before the evidence of map 1.12.0 is on main; publishes nothing')
     args = parser.parse_args()
-    if args.candidate:
-        print('WARNING: local candidate. The criterion of map 1.12.0 is not on main and this implementation '
-              'has no independent review. Nothing here is a publication.', file=sys.stderr)
     if args.command in ('replay', 'stages'):
         try:
-            ledger = overlap_spin_ledger(candidate=args.candidate)
+            ledger = overlap_grades_ledger()
         except ValueError as exc:
             print(exc, file=sys.stderr)
             return 1
@@ -3240,9 +3515,11 @@ def main():
         print_spin_stages(ledger)
         return 0
     ledger = json.loads((HERE / 'ledger.json').read_text(), parse_float=Fraction)
-    errors = validate(ledger, candidate=args.candidate)
+    errors = validate(ledger)
     if not errors and ledger.get('map_version') == '1.12.0' and SPIN_CODE_REVIEW is not None:
         errors = spin_reviewed_programs()
+    if not errors and ledger.get('map_version') == '1.13.0' and GRADES_CODE_REVIEW is not None:
+        errors = grades_reviewed_programs()
     if errors:
         print('\n'.join(errors), file=sys.stderr)
         return 1

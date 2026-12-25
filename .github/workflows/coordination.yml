@@ -53,6 +53,8 @@ jobs:
         run: python3 -I -B n1/milestones/test_spectral_sources.py
       - name: Replay the spin revision, its stages, its sources and its review receipt
         run: python3 -I -B n1/milestones/test_overlap_spin.py
+      - name: Replay the grade revision, its decisions, its sources and its review receipt
+        run: python3 -I -B n1/milestones/test_overlap_grades.py
       - name: Exercise exact fractional assessment compatibility
         run: python3 -I -B coordination/test_fractional_assessment.py
       - name: Exercise November priority with the reviewed fractional score

@@ -1,0 +1,1515 @@
+{
+  "schema_version": 1,
+  "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "snapshot_date": "2026-12-25",
+  "observed_main": "5090196cc6b49df46bfafeb042fb90cf38fcc644",
+  "completion_target": "One nontrivial interacting untwisted four-dimensional N=1 SU(2) supersymmetric Yang–Mills theory, with the complete physical source hierarchy, positive local spacetime reconstruction, all four real supercharges and their algebra on a common dense domain, and a supersymmetric vacuum in a specified sector.",
+  "milestone_source": {
+    "commit": "0e0ce7d7cb937c30db9e2da2f5da4b4598a00beb",
+    "branch": "work/305-map-1-12-assessment-20261225",
+    "pull_request": 851,
+    "assessment_path": "n1/milestones/assessment.json",
+    "assessment_blob": "e7e0b1e3f188b5c5e3974c470a75c2c2e62566a5",
+    "assessed_main": "5090196cc6b49df46bfafeb042fb90cf38fcc644",
+    "proof_commit": "5090196cc6b49df46bfafeb042fb90cf38fcc644"
+  },
+  "routes": [
+    {
+      "id": "native_original",
+      "title": "Native original [ARCHIVED]",
+      "scope": "Archived / frozen (25/100 from complete gates; graded score in the table) (isolated under archive/dormant_routes/native_25_26/): fundamental-admissible compact measure, original based-plaquette gauge action, native blocked adjoint gluino."
+    },
+    {
+      "id": "native_corners",
+      "title": "Native four-corner [ARCHIVED]",
+      "scope": "Archived / frozen (26/100 from complete gates; graded score in the table) (isolated under archive/dormant_routes/native_25_26/): four-corner gauge-action variant with native fermion geometry and its own normalized measure."
+    },
+    {
+      "id": "wilson_majorana",
+      "title": "Wilson–Majorana [ACTIVE CORE]",
+      "scope": "Active core route (prioritizing November OpenAI massive-QCD and chiral SU(5) transfer per NOVEMBER-CONSTRUCTION-PRIORITY.md): ordinary Wilson gauge action with one Wilson adjoint Majorana field and stated temporal boundary conditions."
+    },
+    {
+      "id": "adjoint_overlap",
+      "title": "Adjoint overlap [ACTIVE PARALLEL]",
+      "scope": "Independent complete one-adjoint-Majorana overlap measure with the donor normalization, admissible SU(2) gauge weight and spin antiperiodic on all four axes of the finite torus (map 1.12.0). The thermal prescription of map 1.11.0 stays readable in its frozen history. No inherited Wilson evidence or pooled credit. All current atomic closure sources have been verified on the assessed main or its ancestors."
+    }
+  ],
+  "pull_requests": [
+    {
+      "number": 1,
+      "title": "Certify full-mode classical solves and quantum source errors",
+      "head_ref": "codex/blocked-gauge-partner",
+      "head_sha": "6eda9b504546c313b0f1a614fe41bccf51299ad6",
+      "base_ref": "main",
+      "role": "Controlled classical/quantum error bounds; separate physical-measure matching remains open."
+    },
+    {
+      "number": 2,
+      "title": "Derive native quartic gluino matching and formal classical BV construction",
+      "head_ref": "codex/n1-quartic-joint-blocking-20261123",
+      "head_sha": "8e7332351ab84375cbb64908822373ab64acbc9d",
+      "base_ref": "main",
+      "role": "Quartic native matching and separate formal joint BV construction."
+    },
+    {
+      "number": 3,
+      "title": "Prove compact-link supersymmetric Hamiltonian existence and audit quantum normalization",
+      "head_ref": "codex/quantum-existence-20261123",
+      "head_sha": "48623d21e5ba65944925ebcfcd615a55b025d303",
+      "base_ref": "codex/n1-quartic-joint-blocking-20261123",
+      "role": "Auxiliary compact Hamiltonian model; not the four-dimensional target."
+    },
+    {
+      "number": 4,
+      "title": "Prove native chiral selection and joint Majorana lattice reflection positivity",
+      "head_ref": "codex/n1-continuum-construction-20261123",
+      "head_sha": "7dd2f9a1126e1532cb0ecde08b77e271f8076fa1",
+      "base_ref": "main",
+      "role": "Native chiral selection and separate Wilson reflection positivity."
+    },
+    {
+      "number": 5,
+      "title": "Control native gluino determinant tails and extend Wilson Majorana positivity",
+      "head_ref": "codex/n1-ultraviolet-bounds-20261123",
+      "head_sha": "dd40dd2cf16359a2d37e3fa16a2da7d1ccc0a7a8",
+      "base_ref": "main",
+      "role": "Native determinant tails and Wilson positivity extensions."
+    },
+    {
+      "number": 6,
+      "title": "Prove positive Majorana transfer and local determinant response",
+      "head_ref": "codex/n1-transfer-locality-20261124",
+      "head_sha": "11cdc3207decc85fb4fb053057bf122dde6e9be2",
+      "base_ref": "main",
+      "role": "Wilson transfer positivity and native determinant locality."
+    },
+    {
+      "number": 7,
+      "title": "Bound physical Majorana sources and complete native fine-fermion locality",
+      "head_ref": "codex/n1-stage25-20261124",
+      "head_sha": "dca73e7869c364b5a1a712f1da1ce65a6974ef6a",
+      "base_ref": "codex/n1-transfer-locality-20261124",
+      "role": "Physical source bounds; stacked on PR #6."
+    },
+    {
+      "number": 8,
+      "title": "Reach Wilson construction score 40 with complete compact complement and extraction",
+      "head_ref": "codex/n1-milestone-map-20261124",
+      "head_sha": "6ff25ddf413ac4525122118588276d11563001b6",
+      "base_ref": "main",
+      "role": "Canonical frozen map and reviewed Wilson score 40. The pinned reconciled assessment includes C07, C13 and C12 with separate AI reviews, preserves native scores 25/26 and the concurrent PR65 packet, and leaves physical next-input closure and tuning open. This head is the observed canonical snapshot before integration; use the immutable milestone source for the accepted assessment."
+    },
+    {
+      "number": 30,
+      "title": "Prove actual compact cut bounds and the complete Wilson quartic toward 40",
+      "head_ref": "codex/n1-stage40-20261124",
+      "head_sha": "6b374823bc32135bf2dbeefeccc2b82db28bd0f1",
+      "base_ref": "codex/n1-milestone-map-20261124",
+      "role": "Reviewed stage40 continuation stacked on PR #8: full compact scalar and complete quartic/extraction progress; no new completion points."
+    },
+    {
+      "number": 45,
+      "title": "Advance compact locality and exact compensators; publish reviewed 36-point ledger",
+      "head_ref": "codex/n1-stage40-locality-20261124",
+      "head_sha": "2cbfa2bbdecaea01ef5da55f34714aba60b4cd3c",
+      "base_ref": "codex/n1-milestone-map-20261124",
+      "role": "Complete compact reference and strong compensator proofs, genuine real local support, analytic soft weights and conditional full operator extraction; exact 12,288-source and 171-monomial certificates. The pinned ledger accepts only prior C07 (+1), with zero new C12/C13 points."
+    },
+    {
+      "number": 65,
+      "title": "C12/C13: exact compact whitening, full Haar locality and complete source joining",
+      "head_ref": "work/27-connected-compensators-20261124",
+      "head_sha": "99301b014bc0720e013e3c684dcb20f8cc19b687",
+      "base_ref": "codex/n1-milestone-map-20261124",
+      "role": "Reviewed 25-file compact/source joining packet at 31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b and evidence ledger at 99301b014bc0720e013e3c684dcb20f8cc19b687. All 225 statuses and every criterion are preserved; no new credit. This is the observed pre-coordination head."
+    },
+    {
+      "number": 35,
+      "title": "Reach Wilson score 40 with complete compact complement and full extraction",
+      "head_ref": "codex/n1-stage40-connected-20261124",
+      "head_sha": "e82670eaaf1b004d1687534df7379503668b00fb",
+      "base_ref": "codex/n1-milestone-map-20261124",
+      "role": "Independently reviewed closing sequence 35 + 1 (C07) + 2 (C13) + 2 (C12) = 40; complete-source compact component, all 68 extraction channels and exact tagged histories. Every frozen criterion is unchanged; concurrent PR65 evidence is preserved without additional credit."
+    },
+    {
+      "number": 79,
+      "title": "C14/C15: complete source duality and positive compact input budgets",
+      "head_ref": "codex/n1-stage45-interface-20261124",
+      "head_sha": "567ccaaf13f1d1153f9fd1a9814564c41bdc57e7",
+      "base_ref": "codex/n1-milestone-map-20261124",
+      "role": "Reviewed 17-file complete-interface packet at 41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a and evidence-only ledger at 567ccaaf13f1d1153f9fd1a9814564c41bdc57e7. All 21 curvature channels, complete polynomial sources/contacts, enlarged compact envelopes and exact next-input tests; no new completion points. This is the observed pre-coordination head."
+    },
+    {
+      "number": 87,
+      "title": "Certify thermal mean-row obstruction and full-source norm limits",
+      "head_ref": "codex/n1-stage45-mean-row-20261124",
+      "head_sha": "85d82a5c4284f709a59632f6ba73719afa00b8bf",
+      "base_ref": "codex/n1-milestone-map-20261124",
+      "role": "Separately reviewed eleven-file Issue83 packet at ca4c1a29a649893923487212a70d5de458fe7ffa and evidence-only ledger at 85d82a5c4284f709a59632f6ba73719afa00b8bf. Exact full thermal 12^4 canonical-row obstruction with nearby-domain proof, complete source/norm witnesses and explicit scope limits. All 75 criteria, 225 entire route records and 542 previous evidence records are preserved; no additional points. This is the observed pre-coordination head."
+    },
+    {
+      "number": 82,
+      "title": "Prove complete grouped and first-step bounds toward Wilson 45",
+      "head_ref": "codex/n1-stage45-20261124",
+      "head_sha": "1aa5fb4d170c5d9c3cb87b772b2efcef4e7dc7d2",
+      "base_ref": "codex/n1-milestone-map-20261124",
+      "role": "Reviewed complete grouped, curved, mass-response and first-step packet at the final proof head, merged into the research branch at 8316bf4e302d1e3c734f433907e174c983628666. Every source, vacuum factor and physical next-input obligation remains. No new milestone credit."
+    },
+    {
+      "number": 93,
+      "title": "Prove intrinsic linear covariance and complete physical local mass-source bounds",
+      "head_ref": "work/92-intrinsic-covariance",
+      "head_sha": "7431c81c973e0fd799c0b650ab99604ebf8bf0c6",
+      "base_ref": "codex/n1-milestone-map-20261124",
+      "role": "Separately reviewed complete intrinsic inverse and physical local scalar-mass source packet at 0990c20ef270141628cdc9ca697c9189cbf3075d, merged at 6ff25ddf413ac4525122118588276d11563001b6. Its sixteen research files and Issue 92 task are preserved. Full critical normalization and generated-input closure remain open; no new milestone credit."
+    },
+    {
+      "number": 95,
+      "title": "C14/C15: complete rough histories and scalar energy bounds",
+      "head_ref": "codex/n1-stage45-energy-rough-20261124",
+      "head_sha": "84ef0be19eedb1ed3ef03e0ce645b6fa1ae9108a",
+      "base_ref": "codex/n1-milestone-map-20261124",
+      "role": "Separately reviewed 22-file Issue 91 packet at 51eed26cea31f52bb42cce5756032b9149c377b2 and evidence-only ledger at 84ef0be19eedb1ed3ef03e0ce645b6fa1ae9108a. Complete grouped fermion histories, centered and fine-linear coefficient-energy components, actual fixed-group flat-terminal scalar precision, and Gaussian/terminal source bounds. All 75 criteria, 225 entire route records and 553 previous evidence records are preserved; no new milestone credit. This is the observed pre-coordination head."
+    },
+    {
+      "number": 101,
+      "title": "Prove curved grouped scalar control and sharpen complete Wilson source bounds",
+      "head_ref": "codex/n1-stage45-curved-20261124",
+      "head_sha": "592b345aa281c4e8cc6907972244556c49e24174",
+      "base_ref": "codex/n1-milestone-map-20261124",
+      "role": "Separately reviewed 23-file Issue 99 scientific packet at 69a7af9016b7a02a9df451631da2b36521117231, with append-only evidence and independent preservation review at 592b345aa281c4e8cc6907972244556c49e24174. Coupling-uniform actual kernel chart, curved grouped scalar cuts and retained force costs, complete physical source bounds, original Wilson normalization and residual Ward response. All 75 criteria, 225 route records and 575 prior evidence records are preserved; no new credit. This is the observed head before the provenance refresh."
+    },
+    {
+      "number": 106,
+      "title": "Quantify complete physical Ward conditioning toward Wilson score 41",
+      "head_ref": "codex/n1-stage41-ward-20261124",
+      "head_sha": "cb8fca75b64ccb079672c084dcce9a4fdba34ab7",
+      "base_ref": "codex/n1-milestone-map-20261124",
+      "role": "Separately reviewed 24-file Issue 104 scientific packet at 811584c992ce5270a7be4a0ec8f5d5b0670b35f9, with append-only evidence and the distinct preservation review at cb8fca75b64ccb079672c084dcce9a4fdba34ab7. Complete mass marks, full source/reference comparison, terminal Ward-root margins, explicit ordered-limit separation and full stationary scalar remainder. All 75 criteria, 225 entire route records and 598 prior evidence records are preserved; no new credit. This is the observed head before the provenance refresh."
+    },
+    {
+      "number": 108,
+      "title": "Bound complete physical sources, Ward response and scalar output toward 41",
+      "head_ref": "codex/n1-stage41-physical-20261125",
+      "head_sha": "440c368d0a538fc167e78ead27048feb890665e2",
+      "base_ref": "codex/n1-milestone-map-20261124",
+      "role": "Separately reviewed 18-file Issue 107 science at e381edb5441c9ff0dd4d900a9e31cf32453f075a and evidence-only metadata at 440c368d0a538fc167e78ead27048feb890665e2. Entire original source functional and curvature powers, physical Ward reflection and thermal-state response, and complete first-output scalar component. All 75 criteria, 225 entire route records and 622 previous evidence objects are preserved; no new credit. Observed pre-provenance head."
+    },
+    {
+      "number": 109,
+      "title": "Prove two exact obstructions in the continuation toward 41",
+      "head_ref": "codex/n1-stage41-domain-20261125",
+      "head_sha": "b1ad828db63243a62941cc7416fe970710ffc654",
+      "base_ref": "codex/n1-milestone-map-20261124",
+      "role": "Separately reviewed ten-file Issue107 follow-up at science 38750b16933fdfb1198d8f589f0586d5e6f6af02 and evidence-only metadata b1ad828db63243a62941cc7416fe970710ffc654. Complete auxiliary Ward inference counterexamples and intrinsic-domain noninclusion retain their exact scopes, all 806 inherited blobs, the frozen PR108 packet, 640 prior evidence objects, 75 criteria and 225 whole route records. No new credit. Observed pre-provenance head."
+    },
+    {
+      "number": 166,
+      "title": "B08: complete actual-current normalization; reviewed Wilson40.44",
+      "head_ref": "work/149-joint-rg-defect-20261126",
+      "head_sha": "80ba80251af119744882c3d0d9b95518dbade0b6",
+      "base_ref": "main",
+      "role": "The complete actual-current theorem earns only B08.3.6 for1/50 under reviewed map1.5.0. Accounting-only increment0; Wilson1011/25=40.44 and native25/26. Actual numerator signs, admissibility, tuned masses and requested40.50 remain unproved. This is the actual accounting commit preceding coordination publication."
+    },
+    {
+      "number": 239,
+      "title": "B08: explicit complete positive tuning endpoint on the original Wilson family",
+      "head_ref": "work/149-bv-two-gap-20261129",
+      "head_sha": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+      "base_ref": "work/149-bv-electric-row-20261129",
+      "role": "Immutable separately reviewed complete positive-side endpoint proof for existing Wilson B08.3.4. Every original coefficient and required cutoff is controlled; original critical cap, lower-side sign and remaining tuning obligations are retained. Research ledger remains at its input40.44; the separate scoring contribution applies only1/25."
+    },
+    {
+      "number": 262,
+      "title": "Score the reviewed positive endpoint: Wilson 40.48 on unchanged map1.5.0",
+      "head_ref": "work/149-positive-endpoint-score-20261201",
+      "head_sha": "6628e24b45b30b59b79c3093d7aa6bb2efc15138",
+      "base_ref": "work/149-bv-two-gap-20261129",
+      "role": "Separate scoring contribution for the already published PR239 proof. Exact1011/25+1/25=1012/25; native25/26, criteria, weights, historical supplier snapshot and all other statuses remain. This immutable assessment head precedes the coordination-pin refresh; open contribution, no merged claim."
+    },
+    {
+      "number": 308,
+      "title": "Overlap continuation: exact mass endpoint and full-field axial obstruction",
+      "head_ref": "work/305-overlap-continuation-20261205",
+      "head_sha": "3c83df59a3b7a40b92f8895980ce5a9465f3eb2d",
+      "base_ref": "main",
+      "role": "Merged research PR: distinct86-gate baseline review, genuinely new full-source C08 theorem and actual axial locality obstruction. Research merge 4beeaaf737f96da10d1a6c67f8d8e3aeb238318a. Forty-seven exact axial checks and distinct replay; no local mass-protection or continuum claim."
+    },
+    {
+      "number": 309,
+      "title": "Register independent overlap score11 while preserving Wilson40.48",
+      "head_ref": "work/307-adjoint-overlap-scoring-20261205",
+      "head_sha": "e44e453c7cb928303eb5ed47012dcffb10eb98f5",
+      "base_ref": "main",
+      "role": "Actual accepted scoring checkpoint before this coordinator pin refresh. Map1.6 adds only the independent route: old-evidence baseline10 and genuine new C08+1. All75milestones,86atomic gates,100-point budgets, native25/26, Wilson1012/25 and425 frozen map1.5 files are retained. Twenty independent regression tests pass. Consult the live PR for current merge state."
+    },
+    {
+      "number": 310,
+      "title": "Overlap: temporal source forms, exact blocking, and full Ward identities",
+      "head_ref": "work/305-overlap-to20-20261205",
+      "head_sha": "17706a7a8f1e61fe89d49fd138e512719c7b3f37",
+      "base_ref": "main",
+      "role": "Merged research checkpoint beb10b7a1afeb099cbf613cef5b964d003d16038. Full B04/B05/B06/C05/C06/C10/E02/E04/E06 proofs and distinct internal acceptance; exact source31, blocking4408 and Ward375 checks. Two immutable proof checkpoints retain all original fields, zero modes, contacts and regulator defects."
+    },
+    {
+      "number": 312,
+      "title": "Score nine reviewed overlap gates: 11 to20 without changing map1.6",
+      "head_ref": "work/311-overlap-score20-20261205",
+      "head_sha": "a905311353a44b5a1f2ada90d032f6bf88018248",
+      "base_ref": "main",
+      "role": "Published assessment checkpoint before this coordinator refresh. Exactly +6 and+3 at two distinct actual proof commits, no accounting-only increment. Native25/26 and Wilson1012/25, all criteria and history are unchanged. This is an immutable checkpoint, not a claim about the eventual live PR head."
+    },
+    {
+      "number": 321,
+      "title": "Overlap: intrinsic hard fibers and complete real compact output",
+      "head_ref": "work/305-overlap-to40-20261205",
+      "head_sha": "466dcf34ed6f70ddcd06ca9b8e1d2bb8f1de71b1",
+      "base_ref": "main",
+      "role": "Merged research6893ea6b1ddaade4a07e1bf34d35a4c49ae75095. Distinct internal reviews accept the full original C11/C12/C13 component gates. All-field source and positive-contact-body reductions retain explicit physical normalization/locality gaps and earn zero additional credit."
+    },
+    {
+      "number": 324,
+      "title": "Assess overlap C11-C13:151/5 to181/5 with unchanged criteria",
+      "head_ref": "work/305-overlap-score-c11-c12-c13-20261205",
+      "head_sha": "5b4ecfd966ace72901c4b85c5bc1199a028e965b",
+      "base_ref": "main",
+      "role": "Actual published scoring checkpoint before coordinator refresh. Exactly six new mathematical points, no accounting increment; concurrent B08.1+1/5 and all earlier evidence preserved. Original75 milestones/86 atoms/100-point map unchanged. Open PR268 suppliers retain their provenance; recorded main-only overlap111/5. Independent257 exact assertions,9 rejection controls and32 scoring tests pass."
+    },
+    {
+      "number": 414,
+      "title": "Wilson boundary operators and full overlap two-current contacts",
+      "head_ref": "work/boundary-operators-current-collisions-20261208",
+      "head_sha": "c03cbc3eb5e252f326e19bec3e3f445c3371dde0",
+      "base_ref": "main",
+      "role": "Merged research at 70371bd99a821602873a860955de379cfad1a691. Distinct internal AI analytic and acceptance-clause reviews support only partial Wilson D09 and overlap E13. Wilson exact replay: 886 finite assertions and five immutable source audits. Overlap exact replay: 804 finite assertions. Full physical field hierarchy, locality, interacting calibration, renormalized multi-current limits and vanishing Ward defect remain open. Research publication itself awards zero credit."
+    },
+    {
+      "number": 415,
+      "title": "Assess Wilson D09 and overlap E13: 51.58 and 53.4",
+      "head_ref": "work/boundary-contacts-assessment-20261208",
+      "head_sha": "70c9cb837d67319e2b8577bcc67f66559d6e9483",
+      "base_ref": "main",
+      "role": "Actual published canonical assessment checkpoint before coordinator refresh. Exactly Wilson D09 and overlap E13 receive the existing default partial grade: 2*(1/2)=1 each. Scores Wilson 2579/50 and overlap 267/5; coverage 302/5. All previous 983 evidence records, every other route state, all 75 milestones, 86 atoms, the full 100-point budget, scoring map 1.7.0 and frozen histories are preserved; 12 immutable research references are appended. No gate completes. This is an immutable checkpoint, not a claim about the eventual live PR head."
+    },
+    {
+      "number": 416,
+      "title": "Research: full Wilson induction, physical source bounds and translation stress",
+      "head_ref": "work/wilson-induction-stress-20261209",
+      "head_sha": "c3fa7cfb8476ea1bbf04647dda27fcc40fe5a428",
+      "base_ref": "main",
+      "role": "Merged research at 20c81a7a584bd7bbb7f075150311114b44cb6b7f. Distinct internal AI analytic and full-criterion reviews support only default partial Wilson C15, C17, C18, D12, E13, E14, E15 and overlap E14. Complete fields, scalar bodies, source-saturated strata and generated interactions remain. Original physical calibration, full local interaction/source norms, continuum stress and charge algebra are still open. Bare-loop and overlap obstruction records receive zero credit. Publication itself awards zero points."
+    },
+    {
+      "number": 417,
+      "title": "Assessment: Wilson 56.58 and overlap 53.90 from reviewed suppliers",
+      "head_ref": "work/induction-stress-assessment-20261209",
+      "head_sha": "4e52fac06aa66e2d69af7819ab0514679dff4a56",
+      "base_ref": "main",
+      "role": "Actual canonical assessment checkpoint before the exact coordination refresh. Wilson gains 5 to 56.58; overlap gains 0.5 to 53.9; coverage 61.4. All 995 prior evidence entries, 25 prior reassessed payloads, 75 milestones, 86 atomic gates, 100-point budget, default grades, map 1.7.0 and frozen histories are preserved. Only eight signed route records change to partial; none completes. This is an immutable checkpoint, not a claim about the eventual live PR head."
+    },
+    {
+      "number": 418,
+      "title": "Research: overlap quantum-defect expansion and extensive vacuum bound",
+      "head_ref": "work/overlap-quantum-defect-20261209",
+      "head_sha": "f09ddcf3bc27d446fc04a516b28d60fbc99dafb2",
+      "base_ref": "main",
+      "role": "Merged research at c055ba327f8e361718258da2a2eb31556144ff98. Distinct internal AI analytic and full-criterion reviews support only default partial overlap E08. Full fine Haar/Berezin integration, all 81 ghost offsets, complete fields/sources and the scalar response remain. The pressure lower bound is a new unscored C18 strengthening. Complementary coarse fields, original physical source normalization, irrelevant scaling and common physical current normalization remain unresolved. Publication itself awards zero points."
+    },
+    {
+      "number": 419,
+      "title": "Assessment: overlap 54.90 from complete fine-block defect control",
+      "head_ref": "work/overlap-quantum-defect-assessment-20261209",
+      "head_sha": "909d43f687fd74fd9d546efac4c3f8b40ca03c55",
+      "base_ref": "main",
+      "role": "Actual canonical assessment checkpoint before the exact coordination refresh. Only overlap E08 gains 1 to 54.9; Wilson 56.58 is unchanged. Cross-route coverage stays 61.4 because the native E08 records were already partial. Main-only overlap 39.9 and coverage 51.9 remain unchanged because the four historical C04/C11 closure dependencies retain their original open-PR availability. All 1040 prior evidence entries, 33 prior reassessed payloads, 75 milestones, 86 atomic gates, 100 points, default grades, map 1.7.0 and frozen histories are preserved. This is an immutable checkpoint, not a claim about the eventual live PR head."
+    },
+    {
+      "number": 420,
+      "title": "Bound the full Wilson Ward defect and distinguish the overlap chiral pair from Gaussian data",
+      "head_ref": "work/joint60-defect-wick-20261209",
+      "head_sha": "cf946f39259242f7031b454b616db5b43d65ddce",
+      "base_ref": "main",
+      "role": "Merged at 5b45584dced465f89efc72c79c40ca7d910d86f2 after distinct internal AI reviews: the complete massless initial Wilson Ward insertion has an actual compact-block bound, and the full overlap separated source coefficient has a complete matched-two-point Gaussian discriminator. 485+1952 exact assertions and fifteen imported source blobs were independently verified. All original fields, sources and singular saturation sectors remain. Research publication awards no points; physical coarse/source normalization and a nonzero continuum margin remain open."
+    },
+    {
+      "number": 421,
+      "title": "Adopt reviewed Wilson E08 and overlap D05 partial suppliers: 57.58 and 55.90",
+      "head_ref": "work/joint60-reviewed-assessment-20261209",
+      "head_sha": "f9dd141a285a9d86c535784ac2551c72dddfc0cb",
+      "base_ref": "main",
+      "role": "Canonical assessment pinned to this actual commit, before its coordinator copy. Only Wilson E08 and overlap D05 change from open to the unchanged default partial grade; each adds exactly one point. All 1047 prior evidence records, all 34 prior reassessed payloads, every criterion/weight/dependency, frozen history, scoring rule and historical availability label are preserved. Wilson is 2879/50 = 57.58 and overlap 559/10 = 55.90; the requested 60 remains 121/50 and 41/10 away. No gate completes. Main-only Wilson remains 16.10 because its eight historical inputs retain open-pull-request availability; main-only overlap becomes 40.90. The copied coordination snapshot awards no further credit."
+    },
+    {
+      "number": 422,
+      "title": "Prove physical Wilson contact-defect bound and overlap logarithmic endpoint",
+      "head_ref": "work/joint65-source-estimates-20261209",
+      "head_sha": "0ed24a39c89419ab3630f67022cb8890ee0f5489",
+      "base_ref": "main",
+      "role": "Merged research with distinct internal AI reviews. The full-law Wilson equation-surplus defect supports only default-partial E07; overlap logarithmic endpoint and charge/Haar-cofactor obstructions earn no extra credit. Concurrent PR423 proof and review bytes remain unchanged."
+    },
+    {
+      "number": 423,
+      "title": "Research: signed Wilson pressure for m > -1 and complete overlap responses",
+      "head_ref": "work/270-joint65-physical-bounds-20261209",
+      "head_sha": "8f1fe279cbc2e4ba758b6e8b5229a2b298589fd5",
+      "base_ref": "main",
+      "role": "Concurrent research merged at bf95d280d932bf37f448a323e9db7cfa22e0f7f6: signed Wilson pressure, complete Wilson defect analysis and overlap source/weak-response estimates. All original proof/review bytes are retained; no additional scientific award follows."
+    },
+    {
+      "number": 424,
+      "title": "Assess reviewed Wilson E07 partial supplier; scores 58.58 and 55.90",
+      "head_ref": "work/joint65-e07-assessment-20261209",
+      "head_sha": "902d4e299a832636962e1e10a9ede159c31b155c",
+      "base_ref": "main",
+      "role": "Immutable canonical assessment checkpoint. Only Wilson E07 open to default partial adds one point. Current branch may contain the later exact coordination copy; this row pins the reviewed scientific assessment commit."
+    },
+    {
+      "number": 426,
+      "title": "Joint current, stress and contact bounds for both original compact blocks",
+      "head_ref": "work/joint60-current-stress-hierarchy-20261210",
+      "head_sha": "da528642b862ce2608d36c123a77755203a65404",
+      "base_ref": "main",
+      "role": "Merged research at 91ce5b780960cf12eb938346c4f20e0c25dcf2e2. The complete original conditional first-block hierarchy supports separately reviewed default partial E16 on both routes. The remaining physical coarse integral, continuum normalization and residual removal remain open."
+    },
+    {
+      "number": 427,
+      "title": "Assess joint current/stress hierarchy: 59.08 Wilson, 56.40 overlap",
+      "head_ref": "work/joint60-e16-assessment-20261210",
+      "head_sha": "4a10d3433dcd2b13e8fe8412e747e3589eeab117",
+      "base_ref": "main",
+      "role": "Immutable canonical assessment checkpoint. Only the two E16 open-to-default-partial changes add one half point per route. This row pins the reviewed assessment commit; the branch may contain the later exact coordination copy, which awards no credit."
+    },
+    {
+      "number": 429,
+      "title": "Calibrate complete Wilson and overlap first blocks at fixed terminal spacing",
+      "head_ref": "work/134-joint60-calibration-20261211",
+      "head_sha": "8ecdee4a745432d4ffd613b54054cffe6682b720",
+      "base_ref": "main",
+      "role": "Merged research at ebf7797977670bd6c550ebc90cb76f057abc928a. Distinct internal analytic and literal criterion reviews accept only the existing default partial C16 on both routes. The complete Wilson coupling remainder and inverse, and overlap conditional terminal and volume inverses, retain every original variable and source coefficient. Physical coarse integration, coupled tuning and arbitrary ultraviolet recursion remain open. Research publication itself awards zero points."
+    },
+    {
+      "number": 430,
+      "title": "Assess reviewed C16 calibration: 60.08 Wilson and 57.40 overlap",
+      "head_ref": "work/joint60-c16-assessment-20261211",
+      "head_sha": "c94685fdb1c1a903d68e0e84207d3f901c680401",
+      "base_ref": "main",
+      "role": "Immutable canonical assessment checkpoint. Only the two C16 open-to-default-partial changes add one point per route. This row pins the actual scientific assessment commit; a subsequent commit resolves the exact coordination pins and awards no further credit. All original criteria, weights, dependencies, source availability and previous payloads remain."
+    },
+    {
+      "number": 436,
+      "title": "Wilson odd-sector spectral exclusion and localized charges, overlap boundary reconstruction and blocking obstructions",
+      "head_ref": "work/joint65-separated-sources-20261212",
+      "head_sha": "52fb2def1d17510e9f0b1fc0d65383e05e67b423",
+      "base_ref": "main",
+      "role": "Merged research on Wilson localized charges, odd exclusion and overlap boundary and sector laws. The separate signed reviews delimit each fixed-spacing or restricted-sector statement."
+    },
+    {
+      "number": 437,
+      "title": "Assess reviewed Wilson and overlap results from #436 at 66.08 and 59.90",
+      "head_ref": "work/joint65-reviewed-assessment-20261212",
+      "head_sha": "c4256a5006fa93ca993bf1d8027438405bd0b139",
+      "base_ref": "main",
+      "role": "Immutable reviewed eleven-record assessment. Later operational copy grants no additional credit."
+    },
+    {
+      "number": 438,
+      "title": "Overlap thermal logarithm, graded short-distance limit and sharp supercharge smearing",
+      "head_ref": "work/305-overlap-graded-limit-20261212",
+      "head_sha": "3e07755a6fc6960f7637fc49509691963920c5d2",
+      "base_ref": "main",
+      "role": "Merged thermal overlap current research. Original-law signed infrared reduction and the operator algebra in the ultraviolet limit. The unfiltered result takes weak coupling at fixed box first."
+    },
+    {
+      "number": 439,
+      "title": "Assess #438 overlap currents and charges under map 1.7.0 at 68.40",
+      "head_ref": "work/305-graded-overlap-assessment-20261212",
+      "head_sha": "9217804464d110892509c3cbac420bd09fb4d1ec",
+      "base_ref": "main",
+      "role": "Immutable scientific assessment of the reviewed E09, E11 and F01 through F10 results. Only default partial grades. The following snapshot copy adds no points."
+    },
+    {
+      "number": 441,
+      "title": "Signed Wilson comparison, common thermal Ward root and overlap reflection bounds",
+      "head_ref": "research/majorana-overlap-thermal-20261212",
+      "head_sha": "b5a81e62427dd0edde91f1bba29b0bd4bbbea476",
+      "base_ref": "main",
+      "role": "Signed Wilson mass band, shared thermal fit and operator calculations, overlap asymptotic comparison, spatial subsequence and contact dictionary. The common weak trajectory has a free limit."
+    },
+    {
+      "number": 442,
+      "title": "Assess #441 under map 1.7.0 and reconcile completed weights with graded credit",
+      "head_ref": "work/305-thermal-interface-assessment-20261212",
+      "head_sha": "aa5b8fc57f325dc4f009430b01e7e792143f7bec",
+      "base_ref": "main",
+      "role": "Default grades only. Six Wilson partials and four overlap regulator-interface completions from #441. Pinning the exact immutable assessment adds no further credit."
+    }
+  ],
+  "research_priority": {
+    "date": "2026-12-01",
+    "title": "November OpenAI QCD and chiral SU(5) to the full N=1 SU(2) SYM construction",
+    "directive": "All active and queued research tasks serve the original 100-point target through the November massive-QCD and chiral-SU(5) constructions. Wilson–Majorana is the active core. October reproduction and finite calculations are supporting suppliers when needed by this program.",
+    "note_path": "NOVEMBER-CONSTRUCTION-PRIORITY.md",
+    "workstreams": [
+      {
+        "title": "Critical mass and physical normalization",
+        "milestones": "B08",
+        "issues": [
+          15,
+          104,
+          107,
+          120,
+          147,
+          148,
+          150
+        ],
+        "next_result": "One admissible physical massless trajectory with mass/current calibration and the actual denominator margin."
+      },
+      {
+        "title": "Complete gauge–Majorana integration",
+        "milestones": "C15–C17",
+        "issues": [
+          118,
+          119,
+          134,
+          139,
+          144,
+          146,
+          149,
+          151
+        ],
+        "next_result": "The full generated output satisfies the next input domain with constants uniform in the required scales."
+      },
+      {
+        "title": "Physical sources and signed normalization",
+        "milestones": "C14, C18",
+        "issues": [
+          14,
+          121,
+          145,
+          152,
+          153
+        ],
+        "next_result": "Full source and saturation bounds at physical resolution with the original signed normalization."
+      },
+      {
+        "title": "Continuum and local reconstruction",
+        "milestones": "D01–D12",
+        "issues": [
+          134
+        ],
+        "next_result": "One interacting graded hierarchy with both limits, reflection positivity, locality and positive reconstruction."
+      },
+      {
+        "title": "Supersymmetry restoration and currents",
+        "milestones": "E01–E16",
+        "issues": [
+          16,
+          147,
+          149
+        ],
+        "next_result": "Renormalized full supercurrent Ward identities, mixing and coincident contacts on that same hierarchy."
+      },
+      {
+        "title": "Supercharges and supersymmetric vacuum",
+        "milestones": "F01–F10",
+        "issues": [
+          134
+        ],
+        "next_result": "Four real charges on one dense domain, their exact algebra and the stated supersymmetric vacuum."
+      }
+    ]
+  },
+  "assessment_refresh": {
+    "change_type": "pin_reviewed_main_evidence_pr_543",
+    "client_date": "2026-12-12",
+    "timezone": "America/Los_Angeles",
+    "integration_author": "OpenAI Codex GPT-6 /root for Li Botao",
+    "distinct_code_review": "Separate internal AI review of the assessment by OpenAI Codex /root/overlap_review and of the coordination copy by OpenAI Codex /root/scope. See the signed review files in docs/maintenance/reviews/main_evidence_20261213.",
+    "assessment_blob": "a06c2be09df004f1d1d0dbab72773c59c39ba393",
+    "new_credit_from_this_copy_rational": {
+      "numerator": 0,
+      "denominator": 1
+    },
+    "scope": "Copy the exact published assessment of the #542 main evidence. Both active routes now have all direct closure evidence on assessed main. The previous source IDs, scientific statuses, grades, frozen route totals and acceptance criteria are unchanged. The overlap scope description replaces a historical December 5 availability note.",
+    "previous_overlap_display_scope": "Independent complete one-adjoint-Majorana overlap measure with the donor normalization, admissible SU(2) gauge weight and thermal boundary prescription. Baseline10 plus C08=11; nine newly reviewed full gates give20. No inherited Wilson evidence or pooled credit. The overlap main-only column uses the stated merged December5 research main. The other routes retain their previous main-only availability labels; those labels were not re-audited here.",
+    "previous_snapshot_date": "2026-12-12",
+    "previous_observed_main": "344969d6ff54aed79f6ff278f3328fbfd06dacbc",
+    "previous_milestone_source": {
+      "commit": "f21821eb8fa8ba2da0d8e67a7591b6441bb2527e",
+      "branch": "work/15-b0833-source-availability-20261212",
+      "pull_request": 514,
+      "assessment_path": "n1/milestones/assessment.json",
+      "assessment_blob": "a3e2847d4abcce66bd25621d40487c007ae7eb17",
+      "assessed_main": "55730963e6a2ea757c40539c7bab107a992be62b",
+      "proof_commit": "55730963e6a2ea757c40539c7bab107a992be62b"
+    },
+    "previous_assessment_refresh": {
+      "change_type": "copy_b0833_availability_correction_pr_514",
+      "client_date": "2026-12-12",
+      "timezone": "America/Los_Angeles",
+      "owner_directive_date": "2026-12-12",
+      "integration_author": "ChatGPT GPT-6 Astra Pro /root for Li Botao",
+      "distinct_code_review": "ChatGPT GPT-6 Astra Pro /root/wilson_mass_response, distinct internal copy review in docs/maintenance/reviews/score75_existing_evidence_20261212/b0833_coordination_correction_review.md. The canonical availability correction is separately reviewed by /root/review_open_prs; scientific scope remains research PR512.",
+      "assessment_blob": "a3e2847d4abcce66bd25621d40487c007ae7eb17",
+      "new_credit_from_this_copy_rational": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "scope": "Exact operational copy of the B08.3.3 evidence-availability correction. The canonical Wilson 701/10 and adjoint overlap 352/5 awarded by PR513 are preserved. The direct common-family manifest retains its original open-PR239 availability; Wilson main-only is corrected from 1431/50 to 143/5. The actual PR513 source and the complete prior refresh history are retained below. This copy earns zero additional scientific credit and changes no criterion, grade or status.",
+      "previous_snapshot_date": "2026-12-12",
+      "previous_observed_main": "55730963e6a2ea757c40539c7bab107a992be62b",
+      "previous_milestone_source": {
+        "commit": "4dfbd0fa428fbb1fe3aa7d9cbc057df179bf8b15",
+        "branch": "score/dot-b0833-reviewed-tail-20261212",
+        "pull_request": 513,
+        "assessment_path": "n1/milestones/assessment.json",
+        "assessment_blob": "f8363771ec81c10ce8399a35287dd6eebcc9aa0e",
+        "assessed_main": "55730963e6a2ea757c40539c7bab107a992be62b",
+        "proof_commit": "55730963e6a2ea757c40539c7bab107a992be62b"
+      },
+      "previous_assessment_refresh": {
+        "change_type": "copy_reviewed_grading_pr_442",
+        "client_date": "2026-12-12",
+        "timezone": "Asia/Shanghai",
+        "owner_directive_date": "2026-12-11",
+        "integration_author": "ChatGPT GPT-6 /root for Li Botao",
+        "distinct_code_review": "ChatGPT GPT-6 /root/wilson_algebra, distinct internal AI implementation review in n1/milestones/thermal_assessment_review_20261212.md. Separate scientific reviews in #441.",
+        "assessment_blob": "4f0e4783e321fe9b1d72104203b75d534deea90f",
+        "new_credit_from_this_copy_rational": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "scope": "Exact operational copy of the separately reviewed assessment. Six Wilson ultraviolet and common-parameter partials. Four overlap regulator-interface completions with a free limiting window and a separate positive mass spatial estimate. No interacting running-scale claim and no discretionary grade.",
+        "previous_snapshot_date": "2026-12-12",
+        "previous_observed_main": "cf0ddbd0f5fe9eaa2eb915d9a9666ff571ce6df5",
+        "previous_milestone_source": {
+          "commit": "9217804464d110892509c3cbac420bd09fb4d1ec",
+          "branch": "work/305-graded-overlap-assessment-20261212",
+          "pull_request": 439,
+          "assessment_path": "n1/milestones/assessment.json",
+          "assessment_blob": "bf9c9e27c4e6f3fef5fbb07a3fdb7429ec5ed8ff",
+          "assessed_main": "cf0ddbd0f5fe9eaa2eb915d9a9666ff571ce6df5",
+          "proof_commit": "3e07755a6fc6960f7637fc49509691963920c5d2"
+        },
+        "previous_assessment_refresh": {
+          "change_type": "copy_reviewed_grading_pr_439",
+          "client_date": "2026-12-12",
+          "timezone": "Asia/Shanghai",
+          "owner_directive_date": "2026-12-11",
+          "integration_author": "ChatGPT GPT-6 /root for Li Botao",
+          "distinct_code_review": "Distinct internal AI accounting review by ChatGPT GPT-6 /root/algebra, n1/milestones/overlap_uv_assessment_review_20261212.md, with separate scientific reviews for each subproblem.",
+          "assessment_blob": "bf9c9e27c4e6f3fef5fbb07a3fdb7429ec5ed8ff",
+          "new_credit_from_this_copy_rational": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "scope": "Exact operational copy. The reviewed assessment gives adjoint overlap 68.40 and leaves Wilson at 66.08. Full gate weights remain 36.80 and 40.48 respectively. The interacting graded limit, charge normalization and unsuppressed soft response remain open.",
+          "previous_snapshot_date": "2026-12-12",
+          "previous_observed_main": "273f9dd0e56da557f47bb04152d118b982e38027",
+          "previous_milestone_source": {
+            "commit": "c4256a5006fa93ca993bf1d8027438405bd0b139",
+            "branch": "work/joint65-reviewed-assessment-20261212",
+            "pull_request": 437,
+            "assessment_path": "n1/milestones/assessment.json",
+            "assessment_blob": "6353767a07f7d0f00c90f89f8b7d353c51f1d437",
+            "assessed_main": "273f9dd0e56da557f47bb04152d118b982e38027",
+            "proof_commit": "52fb2def1d17510e9f0b1fc0d65383e05e67b423"
+          },
+          "previous_assessment_refresh": {
+            "change_type": "copy_reviewed_grading_pr_437",
+            "client_date": "2026-12-12",
+            "timezone": "Asia/Shanghai",
+            "owner_directive_date": "2026-12-11",
+            "integration_author": "ChatGPT GPT-6 /root for Li Botao",
+            "distinct_code_review": "Internal AI implementation and scientific reviews in n1/milestones/joint65_assessment_review_20261212.md and the #436 packet.",
+            "assessment_blob": "6353767a07f7d0f00c90f89f8b7d353c51f1d437",
+            "new_credit_from_this_copy_rational": {
+              "numerator": 0,
+              "denominator": 1
+            },
+            "scope": "Eleven default partials from #436. Wilson 66.08 and overlap 59.90. Neither the interacting physical algebra nor the critical trajectory is closed.",
+            "previous_snapshot_date": "2026-12-11",
+            "previous_observed_main": "ebf7797977670bd6c550ebc90cb76f057abc928a",
+            "previous_milestone_source": {
+              "commit": "c94685fdb1c1a903d68e0e84207d3f901c680401",
+              "branch": "work/joint60-c16-assessment-20261211",
+              "pull_request": 430,
+              "assessment_path": "n1/milestones/assessment.json",
+              "assessment_blob": "f19d56c939d8131cc8848cfce4979644182944dc",
+              "assessed_main": "ebf7797977670bd6c550ebc90cb76f057abc928a",
+              "proof_commit": "8ecdee4a745432d4ffd613b54054cffe6682b720"
+            },
+            "previous_assessment_refresh": {
+              "change_type": "copy_reviewed_joint60_c16_assessment",
+              "client_date": "2026-12-11",
+              "timezone": "Asia/Shanghai",
+              "owner_directive_date": "2026-12-11",
+              "integration_author": "ChatGPT GPT-6 Astra Pro, /root, under Li Botao",
+              "distinct_code_review": "ChatGPT GPT-6 Astra Pro, /root/majorana; separately signed canonical implementation review n1/milestones/joint_c16_assessment_review_20261211.md",
+              "assessment_blob": "f19d56c939d8131cc8848cfce4979644182944dc",
+              "new_credit_from_this_copy_rational": {
+                "numerator": 0,
+                "denominator": 1
+              },
+              "scope": "Copy the exact canonical C16 assessment. Only Wilson and overlap C16 receive the existing default partial grade in the separate assessment, adding exactly one point each. Reviewed scores are 60.08 and 57.40; completed-leaf weights remain 40.48 and 36.80. Main-only scores are 18.60 and 40.90. The complete 39 previous reassessed state payloads and all 1102 prior evidence objects retain their exact bytes and historical availability. Both direct historical overlap PR268 suppliers remain open-pull-request evidence. No complete gate, explicit grade, criterion, weight or dependency changes. Wilson has passed the requested 60; overlap still needs exactly 2.60. The complete original measures, fields, sources, saturation sectors, tasks, prior PR snapshots, research priority and archived routes are preserved. This coordination copy awards zero credit.",
+              "previous_snapshot_date": "2026-12-10",
+              "previous_observed_main": "91ce5b780960cf12eb938346c4f20e0c25dcf2e2",
+              "previous_milestone_source": {
+                "commit": "4a10d3433dcd2b13e8fe8412e747e3589eeab117",
+                "branch": "work/joint60-e16-assessment-20261210",
+                "pull_request": 427,
+                "assessment_path": "n1/milestones/assessment.json",
+                "assessment_blob": "7033c05a9ddebca74889851267b1afc4b2bd7837",
+                "assessed_main": "91ce5b780960cf12eb938346c4f20e0c25dcf2e2",
+                "proof_commit": "da528642b862ce2608d36c123a77755203a65404"
+              },
+              "previous_assessment_refresh": {
+                "change_type": "copy_reviewed_joint60_e16_assessment",
+                "client_date": "2026-12-10",
+                "timezone": "Asia/Shanghai",
+                "owner_directive_date": "2026-12-10",
+                "integration_author": "ChatGPT GPT-6 Astra Pro, /root, under Li Botao",
+                "distinct_code_review": "ChatGPT GPT-6 Astra Pro, /root/gate_review_dec10; separately signed canonical implementation review n1/milestones/joint_hierarchy_assessment_review_20261210.md",
+                "assessment_blob": "7033c05a9ddebca74889851267b1afc4b2bd7837",
+                "new_credit_from_this_copy_rational": {
+                  "numerator": 0,
+                  "denominator": 1
+                },
+                "scope": "Copy the exact published canonical assessment from the real scoring checkpoint. Only Wilson and overlap E16 receive the unchanged default partial grade one half in that separate assessment. Reviewed scores are 59.08 and 56.40; completed-leaf weights remain 40.48 and 36.80. Main-only scores are 17.60 and 40.90. The ten newly used Wilson input blobs were checked on actual main; four directly used overlap inputs retain open PR268 availability. All 1,068 old evidence records and all other route payloads remain unchanged. The exact deficits to the current goal 60 are 0.92 and 3.60. The original measures, all field/source/saturation sectors, tasks, prior pull-request snapshots, research priority and archived routes remain. This coordination copy awards zero credit.",
+                "previous_snapshot_date": "2026-12-09",
+                "previous_observed_main": "39ea3ae2f3baa99b82b18808fae847912bd3f8f4",
+                "previous_milestone_source": {
+                  "commit": "902d4e299a832636962e1e10a9ede159c31b155c",
+                  "branch": "work/joint65-e07-assessment-20261209",
+                  "pull_request": 424,
+                  "assessment_path": "n1/milestones/assessment.json",
+                  "assessment_blob": "5b7d53321170a755c6a45d0e4005b75e8c7e10d5",
+                  "assessed_main": "39ea3ae2f3baa99b82b18808fae847912bd3f8f4",
+                  "proof_commit": "60d01d709541d23bd791f2e1c1f8776b1f5ba5e6"
+                },
+                "previous_assessment_refresh": {
+                  "change_type": "copy_reviewed_joint65_e07_assessment",
+                  "client_date": "2026-12-09",
+                  "timezone": "Asia/Shanghai",
+                  "owner_directive_date": "2026-12-09",
+                  "integration_author": "ChatGPT GPT-6 Astra Pro, /root, under Li Botao",
+                  "distinct_code_review": "ChatGPT GPT-6 Astra Pro, /root/score_audit; separately signed canonical implementation review n1/milestones/joint65_e07_assessment_review_20261209.md",
+                  "assessment_blob": "5b7d53321170a755c6a45d0e4005b75e8c7e10d5",
+                  "new_credit_from_this_copy_rational": {
+                    "numerator": 0,
+                    "denominator": 1
+                  },
+                  "scope": "Copy the exact published canonical assessment from the real scoring checkpoint. Only Wilson E07 receives the unchanged default partial grade in that separate assessment, adding exactly one point. Reviewed scores are58.58 and55.90; main-only scores are17.10 and40.90. Only the new E07 original-source provenance is re-audited for main availability. Every old evidence object and route payload is preserved; no other partial, explicit grade, criterion revision or completed gate is introduced. The exact deficits to65 are6.42 and9.10. The complete original measures, all fields and source/saturation sectors, tasks, prior PR snapshots, research priority and archived route assessments remain. This coordination copy awards zero credit.",
+                  "previous_snapshot_date": "2026-12-09",
+                  "previous_observed_main": "5b45584dced465f89efc72c79c40ca7d910d86f2",
+                  "previous_milestone_source": {
+                    "commit": "f9dd141a285a9d86c535784ac2551c72dddfc0cb",
+                    "branch": "work/joint60-reviewed-assessment-20261209",
+                    "pull_request": 421,
+                    "assessment_path": "n1/milestones/assessment.json",
+                    "assessment_blob": "ea9ab4a4b4500e2d29790595fbd2a62a9bc5f1e3",
+                    "assessed_main": "5b45584dced465f89efc72c79c40ca7d910d86f2",
+                    "proof_commit": "5b45584dced465f89efc72c79c40ca7d910d86f2"
+                  },
+                  "previous_assessment_refresh": {
+                    "change_type": "copy_reviewed_joint60_defect_wick_assessment",
+                    "client_date": "2026-12-09",
+                    "timezone": "Asia/Shanghai",
+                    "owner_directive_date": "2026-12-09",
+                    "integration_author": "ChatGPT GPT-6 Astra Pro, /root, under Li Botao",
+                    "distinct_code_review": "ChatGPT GPT-6 Astra Pro, /root/wilson_construction; separately signed canonical implementation review n1/milestones/joint60_assessment_review_20261209.md at f9dd141a285a9d86c535784ac2551c72dddfc0cb",
+                    "assessment_blob": "ea9ab4a4b4500e2d29790595fbd2a62a9bc5f1e3",
+                    "new_credit_from_this_copy_rational": {
+                      "numerator": 0,
+                      "denominator": 1
+                    },
+                    "scope": "Copy the exact reviewed canonical assessment from the real scoring checkpoint and PR. Only Wilson E08 and overlap D05 receive the unchanged default partial grade in that separate assessment, adding one point each. Scores are 57.58 and 55.90, with deficits 2.42 and 4.10 to the requested 60. No explicit grade override, criterion revision or completed gate is introduced. The original complete measures, all source and singular saturation sectors, every historical evidence and availability label, all task and prior PR snapshots, research priority and archived route assessments remain. Coverage 61.40 and main-only coverage 51.90 are unchanged. This coordinator copy awards zero credit.",
+                    "previous_snapshot_date": "2026-12-09",
+                    "previous_observed_main": "c055ba327f8e361718258da2a2eb31556144ff98",
+                    "previous_milestone_source": {
+                      "commit": "909d43f687fd74fd9d546efac4c3f8b40ca03c55",
+                      "branch": "work/overlap-quantum-defect-assessment-20261209",
+                      "pull_request": 419,
+                      "assessment_path": "n1/milestones/assessment.json",
+                      "assessment_blob": "d91ccd209e6e809cf7053c331b566c84bd7c7ae7",
+                      "assessed_main": "c055ba327f8e361718258da2a2eb31556144ff98",
+                      "proof_commit": "c055ba327f8e361718258da2a2eb31556144ff98"
+                    },
+                    "previous_assessment_refresh": {
+                      "change_type": "copy_reviewed_overlap_quantum_defect_assessment",
+                      "client_date": "2026-12-09",
+                      "timezone": "Asia/Shanghai",
+                      "owner_directive_date": "2026-12-09",
+                      "integration_author": "ChatGPT GPT-6 Astra Pro, /root, under Li Botao",
+                      "distinct_code_review": "ChatGPT GPT-6 Astra Pro, /root/overlap_dec09; signed canonical implementation review n1/milestones/overlap_quantum_defect_assessment_review_20261209.md at 909d43f687fd74fd9d546efac4c3f8b40ca03c55",
+                      "assessment_blob": "d91ccd209e6e809cf7053c331b566c84bd7c7ae7",
+                      "new_credit_from_this_copy_rational": {
+                        "numerator": 0,
+                        "denominator": 1
+                      },
+                      "scope": "Copy the exact reviewed canonical assessment from the stated real scoring checkpoint and PR. Only overlap E08 changes from open to the unchanged default partial grade, adding exactly 1, yielding 549/10 = 54.9. Wilson remains 2829/50 = 56.58. Against the user-request starting scores 51.58/53.4, the gains are 5 and 1.5; the overlap target 58.4 remains 3.5 short. Four directly used historical C04/C11 sources retain open-pull-request #268 availability, so main-only overlap 39.9 and main-only coverage 51.9 do not change. Cross-route coverage remains 61.4 because native E08 was already partial. No grade override, criterion revision or complete gate is introduced. The new extensive partition bound strengthens already-partial C18 without extra credit. Preserve every previous task, PR snapshot, research priority, archived assessment and historical evidence label. This copy awards zero additional credit.",
+                      "previous_snapshot_date": "2026-12-09",
+                      "previous_observed_main": "20c81a7a584bd7bbb7f075150311114b44cb6b7f",
+                      "previous_milestone_source": {
+                        "commit": "4e52fac06aa66e2d69af7819ab0514679dff4a56",
+                        "branch": "work/induction-stress-assessment-20261209",
+                        "pull_request": 417,
+                        "assessment_path": "n1/milestones/assessment.json",
+                        "assessment_blob": "0d93503679062b84b4c23d96797edf7b47083394",
+                        "assessed_main": "20c81a7a584bd7bbb7f075150311114b44cb6b7f",
+                        "proof_commit": "20c81a7a584bd7bbb7f075150311114b44cb6b7f"
+                      },
+                      "previous_assessment_refresh": {
+                        "change_type": "copy_reviewed_wilson_induction_stress_assessment",
+                        "client_date": "2026-12-09",
+                        "timezone": "Asia/Shanghai",
+                        "owner_directive_date": "2026-12-09",
+                        "integration_author": "ChatGPT GPT-6 Astra Pro, /root, under Li Botao",
+                        "distinct_code_review": "ChatGPT GPT-6 Astra Pro, /root/overlap_dec09; signed canonical implementation review n1/milestones/induction_stress_assessment_review_20261209.md at 4e52fac06aa66e2d69af7819ab0514679dff4a56",
+                        "assessment_blob": "0d93503679062b84b4c23d96797edf7b47083394",
+                        "new_credit_from_this_copy_rational": {
+                          "numerator": 0,
+                          "denominator": 1
+                        },
+                        "scope": "Copy the exact reviewed canonical assessment from the stated real scoring checkpoint and PR. Only Wilson C15, C17, C18, D12, E13, E14, E15 and overlap E14 receive the unchanged default partial grade from merged research PR #416. Wilson gains exactly 5 to 2829/50 = 56.58; overlap gains 1/2 to 539/10 = 53.9. The request for both routes to gain 5 is not yet met: overlap remains 9/2 short. No grade override, criterion revision or complete gate is introduced. Bare-loop calibration and the obstruction notes remain unscored. Preserve every previous task, PR snapshot, research priority, archived assessment and historical evidence availability label. This copy awards zero additional credit.",
+                        "previous_snapshot_date": "2026-12-08",
+                        "previous_observed_main": "70371bd99a821602873a860955de379cfad1a691",
+                        "previous_milestone_source": {
+                          "commit": "70c9cb837d67319e2b8577bcc67f66559d6e9483",
+                          "branch": "work/boundary-contacts-assessment-20261208",
+                          "pull_request": 415,
+                          "assessment_path": "n1/milestones/assessment.json",
+                          "assessment_blob": "886bc0ae9da4c96d9569dbd3803c55f4a4b63bda",
+                          "assessed_main": "70371bd99a821602873a860955de379cfad1a691",
+                          "proof_commit": "70371bd99a821602873a860955de379cfad1a691"
+                        },
+                        "previous_assessment_refresh": {
+                          "change_type": "copy_reviewed_boundary_contacts_assessment",
+                          "client_date": "2026-12-08",
+                          "timezone": "Asia/Shanghai",
+                          "owner_directive_date": "2026-12-08",
+                          "integration_author": "ChatGPT GPT-6 Astra Pro, /root, under Li Botao",
+                          "distinct_code_review": "ChatGPT GPT-6 Astra Pro, /root/acceptance_audit; signed canonical implementation review n1/milestones/boundary_contacts_assessment_review_20261208.md at 70c9cb837d67319e2b8577bcc67f66559d6e9483",
+                          "assessment_blob": "886bc0ae9da4c96d9569dbd3803c55f4a4b63bda",
+                          "new_credit_from_this_copy_rational": {
+                            "numerator": 0,
+                            "denominator": 1
+                          },
+                          "scope": "Copy the exact reviewed canonical assessment from the stated real scoring commit and PR. Only Wilson D09 and overlap E13 change from open to the unchanged default partial grade in that canonical contribution, based on merged research PR #414. Scores are Wilson 2579/50 and overlap 267/5. The coordination copy awards zero additional credit. Preserve every previous task, PR snapshot, route description, research priority, archived assessment and historical availability label. No criterion, weight, completed gate or construction claim changes.",
+                          "previous_snapshot_date": "2026-12-07",
+                          "previous_observed_main": "9372242928191a9cb2a8d0b2c59df24850197ad7",
+                          "previous_milestone_source": {
+                            "commit": "7a5fd9718be84521e5f28fbb3a22d3471b2c8658",
+                            "branch": "work/contacts-reconstruction-assessment-20261207",
+                            "pull_request": 413,
+                            "assessment_path": "n1/milestones/assessment.json",
+                            "assessment_blob": "ca58ada94fe4b696ddfe3d7340e518f23460631e",
+                            "assessed_main": "9372242928191a9cb2a8d0b2c59df24850197ad7",
+                            "proof_commit": "9372242928191a9cb2a8d0b2c59df24850197ad7"
+                          },
+                          "previous_assessment_refresh": {
+                            "change_type": "copy_reviewed_contacts_reconstruction_assessment",
+                            "client_date": "2026-12-07",
+                            "timezone": "Asia/Shanghai",
+                            "owner_directive_date": "2026-12-07",
+                            "integration_author": "ChatGPT GPT-6 Astra Pro, /root, under Li Botao",
+                            "distinct_code_review": "ChatGPT GPT-6 Astra Pro, /root/acceptance_audit; signed canonical implementation review n1/milestones/contacts_reconstruction_assessment_review_20261207.md at 7a5fd9718be84521e5f28fbb3a22d3471b2c8658",
+                            "assessment_blob": "ca58ada94fe4b696ddfe3d7340e518f23460631e",
+                            "new_credit_from_this_copy_rational": {
+                              "numerator": 0,
+                              "denominator": 1
+                            },
+                            "scope": "Copy the exact reviewed canonical assessment from the stated real scoring commit and PR. Only Wilson D08 and overlap E12 change from open to the existing default partial grade in that canonical contribution, based on merged research PR #412. The coordination copy awards zero additional credit. Preserve all previous task records, PR snapshots, route descriptions, research priority, archived assessments and historical availability labels. No criterion, weight, completed gate or construction claim changes.",
+                            "previous_snapshot_date": "2026-12-07",
+                            "previous_observed_main": "0ae1ee7f77a6c5c5fa0fa2c26223755685f58e26",
+                            "previous_milestone_source": {
+                              "commit": "2cc12d19ca4668a3838e6a53b731fa3ebd9163ec",
+                              "branch": "work/source-exchange-assessment-20261207",
+                              "pull_request": 411,
+                              "assessment_path": "n1/milestones/assessment.json",
+                              "assessment_blob": "2c3664612c66f2236f0ca41fe94d04f768f17666",
+                              "assessed_main": "0ae1ee7f77a6c5c5fa0fa2c26223755685f58e26",
+                              "proof_commit": "0ae1ee7f77a6c5c5fa0fa2c26223755685f58e26"
+                            },
+                            "previous_assessment_refresh": {
+                              "change_type": "copy_reviewed_source_exchange_assessment",
+                              "client_date": "2026-12-07",
+                              "timezone": "Asia/Shanghai",
+                              "owner_directive_date": "2026-12-07",
+                              "integration_author": "ChatGPT GPT-6 Astra Pro, /root, under Li Botao",
+                              "distinct_code_review": "ChatGPT GPT-6 Astra Pro, /root/score_audit; signed canonical implementation review n1/milestones/source_exchange_assessment_review_20261207.md at 2cc12d19ca4668a3838e6a53b731fa3ebd9163ec",
+                              "assessment_blob": "2c3664612c66f2236f0ca41fe94d04f768f17666",
+                              "new_credit_from_this_copy_rational": {
+                                "numerator": 0,
+                                "denominator": 1
+                              },
+                              "scope": "Copy the exact reviewed canonical assessment from the stated real scoring commit and PR. Only Wilson D03/D04/D11 and overlap B08.5 change from open to default partial in that canonical contribution, based on merged research PR #410. The coordination copy awards zero additional credit. Preserve all prior task records, PR snapshots, native-route assessments and availability labels; no criterion, weight, frozen history or completion claim changes.",
+                              "previous_snapshot_date": "2026-12-06",
+                              "previous_observed_main": "ab34ad288be3f76198814a383de415471c896e3c",
+                              "previous_milestone_source": {
+                                "commit": "212c5431d23440bce603a1cb1e4aa6a923902e24",
+                                "branch": "work/overlap-retained-pair-assessment",
+                                "pull_request": 409,
+                                "assessment_path": "n1/milestones/assessment.json",
+                                "assessment_blob": "45d1169856e43c3c7f4a78e8ed8ae2e8a38e7fe0",
+                                "assessed_main": "ab34ad288be3f76198814a383de415471c896e3c",
+                                "proof_commit": "ab34ad288be3f76198814a383de415471c896e3c"
+                              },
+                              "previous_assessment_refresh": {
+                                "change_type": "copy_map_1_7_0_graded_credit_assessment",
+                                "client_date": "2026-12-06",
+                                "timezone": "Asia/Shanghai",
+                                "owner_directive_date": "2026-12-06",
+                                "integration_author": "Claude Opus 5.5 (Anthropic)",
+                                "distinct_code_review": "pending",
+                                "assessment_blob": "dd2d5d8d2ff6bff571cbc65d4075f94b00c196aa",
+                                "new_credit_from_this_copy_rational": {
+                                  "numerator": 0,
+                                  "denominator": 1
+                                },
+                                "scope": "Copy the working-tree map 1.7.0 assessment. Graded credit replaces whole-weight-only accounting; no status, weight, criterion or evidence changed. The coordination copy assigns no credit. milestone_source.commit and pull_request are pending until the scoring commit and PR exist.",
+                                "previous_snapshot_date": "2026-12-05",
+                                "previous_observed_main": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095",
+                                "previous_milestone_source": {
+                                  "commit": "5b4ecfd966ace72901c4b85c5bc1199a028e965b",
+                                  "branch": "work/305-overlap-score-c11-c12-c13-20261205",
+                                  "pull_request": 324,
+                                  "assessment_path": "n1/milestones/assessment.json",
+                                  "assessment_blob": "5fb6db742fd101669b22a50ac33bee98805a5d0a",
+                                  "assessed_main": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095",
+                                  "proof_commit": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095"
+                                },
+                                "previous_assessment_refresh": {
+                                  "change_type": "copy_published_reviewed_overlap_C11_C12_C13_assessment",
+                                  "client_date": "2026-12-05",
+                                  "timezone": "Asia/Shanghai",
+                                  "human_operator": "Li Botao",
+                                  "integration_author": "ChatGPT GPT-6 Astra Pro /root",
+                                  "distinct_scope_reviewer": "ChatGPT GPT-6 Astra Pro /root/current_basis",
+                                  "publication_base_commit": "5b4ecfd966ace72901c4b85c5bc1199a028e965b",
+                                  "research_merge_commit": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095",
+                                  "assessment_blob": "5fb6db742fd101669b22a50ac33bee98805a5d0a",
+                                  "previous_overlap_snapshot_score_rational": {
+                                    "numerator": 20,
+                                    "denominator": 1
+                                  },
+                                  "previous_authoritative_overlap_score_rational": {
+                                    "numerator": 151,
+                                    "denominator": 5
+                                  },
+                                  "accepted_C11_C12_C13_increment_rational": {
+                                    "numerator": 6,
+                                    "denominator": 1
+                                  },
+                                  "current_overlap_score_rational": {
+                                    "numerator": 181,
+                                    "denominator": 5
+                                  },
+                                  "snapshot_display_change_rational": {
+                                    "numerator": 81,
+                                    "denominator": 5
+                                  },
+                                  "new_credit_from_this_copy_rational": {
+                                    "numerator": 0,
+                                    "denominator": 1
+                                  },
+                                  "accounting_only_increment_rational": {
+                                    "numerator": 0,
+                                    "denominator": 1
+                                  },
+                                  "previous_milestone_source": {
+                                    "commit": "a905311353a44b5a1f2ada90d032f6bf88018248",
+                                    "branch": "work/311-overlap-score20-20261205",
+                                    "pull_request": 312,
+                                    "assessment_path": "n1/milestones/assessment.json",
+                                    "assessment_blob": "de1d1f3e5c8728d680db0a736aa79b79e6ccd240",
+                                    "assessed_main": "beb10b7a1afeb099cbf613cef5b964d003d16038",
+                                    "proof_commit": "82887f74aa304e60a705b9174eaff14353f9bd0f"
+                                  },
+                                  "previous_observed_main": "beb10b7a1afeb099cbf613cef5b964d003d16038",
+                                  "previous_assessment_refresh": {
+                                    "change_type": "nine_reviewed_complete_overlap_gates_on_unchanged_map_1_6",
+                                    "client_date": "2026-12-05",
+                                    "timezone": "Asia/Shanghai",
+                                    "human_operator": "Li Botao",
+                                    "integration_author": "ChatGPT GPT-6 Astra Pro root",
+                                    "distinct_scope_reviewer": "ChatGPT GPT-6 Astra Pro /root/overlap_review20",
+                                    "main_input_commit": "cb21183508cb783bdaf09cd3ba66e7a25328bf19",
+                                    "research_merge_commit": "beb10b7a1afeb099cbf613cef5b964d003d16038",
+                                    "research_head_commit": "17706a7a8f1e61fe89d49fd138e512719c7b3f37",
+                                    "six_gate_proof_commit": "8c5e088f6f4712d30eaa44b1aa00a7413f8bbe3a",
+                                    "three_gate_proof_commit": "82887f74aa304e60a705b9174eaff14353f9bd0f",
+                                    "publication_base_commit": "a905311353a44b5a1f2ada90d032f6bf88018248",
+                                    "assessment_blob": "de1d1f3e5c8728d680db0a736aa79b79e6ccd240",
+                                    "previous_overlap_score_rational": {
+                                      "numerator": 11,
+                                      "denominator": 1
+                                    },
+                                    "new_mathematical_overlap_increment_rational": {
+                                      "numerator": 9,
+                                      "denominator": 1
+                                    },
+                                    "accounting_only_increment_rational": {
+                                      "numerator": 0,
+                                      "denominator": 1
+                                    },
+                                    "current_overlap_score_rational": {
+                                      "numerator": 20,
+                                      "denominator": 1
+                                    },
+                                    "completed_overlap_atoms": [
+                                      "B04",
+                                      "B05",
+                                      "B06",
+                                      "C05",
+                                      "C06",
+                                      "C10",
+                                      "E02",
+                                      "E04",
+                                      "E06"
+                                    ],
+                                    "old_routes_preserved": true,
+                                    "historical_pr_index_preserved": true,
+                                    "old_main_only_availability_not_reaudited": true,
+                                    "previous_snapshot_date": "2026-12-05",
+                                    "previous_observed_main": "4beeaaf737f96da10d1a6c67f8d8e3aeb238318a",
+                                    "previous_milestone_source": {
+                                      "commit": "e44e453c7cb928303eb5ed47012dcffb10eb98f5",
+                                      "branch": "work/307-adjoint-overlap-scoring-20261205",
+                                      "pull_request": 309,
+                                      "assessment_path": "n1/milestones/assessment.json",
+                                      "assessment_blob": "57570300fbbafef34468e09615d5281322e27b22",
+                                      "assessed_main": "4beeaaf737f96da10d1a6c67f8d8e3aeb238318a",
+                                      "proof_commit": "292c6fc89a707bb38a19bf7f69b0deb72c1dbdf9"
+                                    },
+                                    "previous_assessment_refresh": {
+                                      "change_type": "independent_overlap_route_registration_and_reviewed_C08_proof",
+                                      "client_date": "2026-12-05",
+                                      "timezone": "Asia/Shanghai",
+                                      "human_operator": "Li Botao",
+                                      "integration_author": "ChatGPT GPT-6 Astra Pro root",
+                                      "distinct_scope_reviewer": "ChatGPT GPT-6 Astra Pro /root/overlap_score_review",
+                                      "main_input_commit": "0c2c072c82f4277005d65c7e01bd26b176d83e1e",
+                                      "research_merge_commit": "4beeaaf737f96da10d1a6c67f8d8e3aeb238318a",
+                                      "research_tree": "4d12b18d596b70f69347e5be2b76088189456dfb",
+                                      "baseline_review_commit": "d712caa70bd46cc6ddf427afa395af3f0edb82f0",
+                                      "new_proof_commit": "292c6fc89a707bb38a19bf7f69b0deb72c1dbdf9",
+                                      "implementation_review_commit": "3c83df59a3b7a40b92f8895980ce5a9465f3eb2d",
+                                      "publication_base_commit": "e44e453c7cb928303eb5ed47012dcffb10eb98f5",
+                                      "assessment_blob": "57570300fbbafef34468e09615d5281322e27b22",
+                                      "old_evidence_overlap_baseline_rational": {
+                                        "numerator": 10,
+                                        "denominator": 1
+                                      },
+                                      "new_mathematical_overlap_increment_rational": {
+                                        "numerator": 1,
+                                        "denominator": 1
+                                      },
+                                      "prior_overlap_state": "unassessed",
+                                      "old_routes_preserved": true,
+                                      "historical_pr_index_preserved": true,
+                                      "old_main_only_availability_not_reaudited": true,
+                                      "previous_snapshot_date": "2026-12-02",
+                                      "previous_observed_main": "3e6e980e15db69fdbd3c2ebe2d620229217efa3a",
+                                      "previous_milestone_source": {
+                                        "commit": "6628e24b45b30b59b79c3093d7aa6bb2efc15138",
+                                        "branch": "work/149-positive-endpoint-score-20261201",
+                                        "pull_request": 262,
+                                        "assessment_path": "n1/milestones/assessment.json",
+                                        "assessment_blob": "e253fdda1645619f74d8a6841bd0f99ff0d7bf1a",
+                                        "assessed_main": "7c62ba71c9e4894236129c370281db5d34cac63b",
+                                        "proof_commit": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1"
+                                      },
+                                      "previous_assessment_refresh": {
+                                        "change_type": "integration_of_previously_reviewed_scoring_assessment",
+                                        "client_date": "2026-12-02",
+                                        "timezone": "America/Los_Angeles",
+                                        "human_operator": "Li Botao",
+                                        "integration_author": "OpenAI ChatGPT, GPT-6 Astra Pro, /root/integration_builder",
+                                        "main_input_commit": "3e6e980e15db69fdbd3c2ebe2d620229217efa3a",
+                                        "reviewed_score_input_commit": "62730ff0206b84aa915a358827b7b88c0dc86755",
+                                        "reviewed_milestone_tree": "6cc4d2261c529f61fc26ea8fb279b1975c920817",
+                                        "previous_main_snapshot_date": "2026-11-24",
+                                        "previous_main_observed_commit": "682f6360f0271a86f725d44f710d76970e974520",
+                                        "previous_main_milestone_source": {
+                                          "commit": "b1ad828db63243a62941cc7416fe970710ffc654",
+                                          "branch": "codex/n1-stage41-domain-20261125",
+                                          "pull_request": 109,
+                                          "assessment_path": "n1/milestones/assessment.json",
+                                          "assessment_blob": "e28fe3f28260cc4fa3f0dbc7969bb96ac854e729",
+                                          "assessed_main": "7c62ba71c9e4894236129c370281db5d34cac63b",
+                                          "proof_commit": "38750b16933fdfb1198d8f589f0586d5e6f6af02"
+                                        },
+                                        "previous_reviewed_score_refresh": {
+                                          "change_type": "reviewed_existing_positive_endpoint_supplier_new_proof",
+                                          "client_date": "2026-12-01",
+                                          "timezone": "Asia/Shanghai",
+                                          "input_commit": "38a2fa6955acf2749efdc01bd12a8e0d4ea0123f",
+                                          "proof_commit": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+                                          "publication_base_commit": "6628e24b45b30b59b79c3093d7aa6bb2efc15138",
+                                          "old_coordination_snapshot_date": "2026-11-28",
+                                          "previous_observed_main": "1393f147044ca7e3357b55e805cbdd4beca172c6",
+                                          "observed_main_at_publication": "8ff0eda7a3f0731cfe19a5db05084de4afc1fef6",
+                                          "main_observation_sources": [
+                                            "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/ref/heads/main"
+                                          ],
+                                          "historical_pr_index_preserved": true,
+                                          "tasks_unchanged": true,
+                                          "previous_milestone_source": {
+                                            "commit": "80ba80251af119744882c3d0d9b95518dbade0b6",
+                                            "branch": "work/149-joint-rg-defect-20261126",
+                                            "pull_request": 166,
+                                            "assessment_path": "n1/milestones/assessment.json",
+                                            "assessment_blob": "378c320d152b09b8a3c6e5e20277fe6c76e2510b",
+                                            "assessed_main": "7c62ba71c9e4894236129c370281db5d34cac63b",
+                                            "proof_commit": "7e9f165bab5eae628409d158ba6c9ec9f38cc2ce"
+                                          },
+                                          "previous_assessment_blob": "378c320d152b09b8a3c6e5e20277fe6c76e2510b",
+                                          "current_assessment_blob": "e253fdda1645619f74d8a6841bd0f99ff0d7bf1a",
+                                          "accounting_increment_rational": {
+                                            "numerator": 0,
+                                            "denominator": 1
+                                          },
+                                          "new_mathematical_increment_rational": {
+                                            "numerator": 1,
+                                            "denominator": 25
+                                          },
+                                          "historical_assessment_scope": "Original theta-zero routes; every earlier map and scoring record is retained unchanged.",
+                                          "expanded_theta_family_assessment": "Unassessed; no transferred or additional credit.",
+                                          "scope": "One new complete explicit positive endpoint closes only the existing Wilson B08.3.4 atom under unchanged map1.5.0. Reviewed Wilson1012/25=40.48 and native25/26. Original B08.3 remains partial and B08 incomplete. Lower-side sign, critical/residual witness in the original cap, compatible interacting trajectory and critical-source identification remain open. The canonical assessment is copied byte-for-byte from the actual prior scoring commit; scientific proof and scoring remain separate contributions.",
+                                          "previous_refresh": {
+                                            "change_type": "reviewed_map_1_5_complete_current_supplier",
+                                            "previous_refresh": {
+                                              "client_date": "2026-11-27",
+                                              "timezone": "America/Los_Angeles",
+                                              "input_commit": "1f014a7797c1b7c8b9208652b4343c710bf8ae8f",
+                                              "publication_base_commit": "7975559cfced4d02dced8ed40a9e011bf7b3771c",
+                                              "old_coordination_snapshot_date": "2026-11-28",
+                                              "previous_observed_main": "61b897890d484965342668166e09c36be137a77f",
+                                              "observed_main_at_publication": "1393f147044ca7e3357b55e805cbdd4beca172c6",
+                                              "pr_reported_base_sha": "aac65b7e7e20d09d761487254c62fb962c06301c",
+                                              "main_observation_sources": [
+                                                "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/refs/heads/main"
+                                              ],
+                                              "historical_pr_index_preserved": true,
+                                              "tasks_unchanged": true,
+                                              "previous_refresh": {
+                                                "client_date": "2026-11-28",
+                                                "timezone": "Asia/Shanghai",
+                                                "input_commit": "f368a97fba6afa57ba472e898fe71144a4a1aa5d",
+                                                "old_coordination_snapshot_date": "2026-11-28",
+                                                "previous_observed_main": "61b897890d484965342668166e09c36be137a77f",
+                                                "observed_main_at_publication": "61b897890d484965342668166e09c36be137a77f",
+                                                "pr_reported_base_sha": "aac65b7e7e20d09d761487254c62fb962c06301c",
+                                                "main_observation_sources": [
+                                                  "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/ref/heads/main",
+                                                  "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/branches/main",
+                                                  "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commits/main"
+                                                ],
+                                                "historical_pr_index_preserved": true,
+                                                "tasks_unchanged": true,
+                                                "previous_refresh": {
+                                                  "client_date": "2026-11-28",
+                                                  "timezone": "Asia/Shanghai",
+                                                  "input_commit": "201720ebb3bd51c92b7aa53740ef96082a27a7e5",
+                                                  "old_coordination_snapshot_date": "2026-11-28",
+                                                  "previous_observed_main": "61b897890d484965342668166e09c36be137a77f",
+                                                  "observed_main_at_publication": "61b897890d484965342668166e09c36be137a77f",
+                                                  "pr_reported_base_sha": "aac65b7e7e20d09d761487254c62fb962c06301c",
+                                                  "main_observation_sources": [
+                                                    "GET /git/ref/heads/main",
+                                                    "GET /branches/main",
+                                                    "GET /commits/main"
+                                                  ],
+                                                  "corrected_observation": "The initial candidate mislabeled PR166 base.sha as observed current main. Three direct branch-head reads identify the current main ref above; the PR-reported base SHA is preserved separately.",
+                                                  "historical_pr_index_preserved": true,
+                                                  "tasks_unchanged": true,
+                                                  "previous_refresh": {
+                                                    "client_date": "2026-11-28",
+                                                    "timezone": "Asia/Shanghai",
+                                                    "input_commit": "c8445b5a2f305f4a6599b312748db00fc878ce47",
+                                                    "old_coordination_snapshot_date": "2026-11-27",
+                                                    "previous_observed_main": "4bb0851fdd0866460526fb331f37e0a4838b4e5d",
+                                                    "observed_main_at_publication": "61b897890d484965342668166e09c36be137a77f",
+                                                    "historical_pr_index_preserved": true,
+                                                    "tasks_unchanged": true,
+                                                    "previous_refresh": {
+                                                      "client_date": "2026-11-27",
+                                                      "timezone": "America/Los_Angeles",
+                                                      "input_commit": "2ff35ee69e7c133c65a9efdfd465145e667ff2aa",
+                                                      "old_coordination_snapshot_date": "2026-11-27",
+                                                      "historical_pr_index_preserved": true,
+                                                      "tasks_unchanged": true,
+                                                      "previous_refresh": {
+                                                        "client_date": "2026-11-27",
+                                                        "timezone": "America/Los_Angeles",
+                                                        "input_commit": "3c2b94788222790c91d29f72d5ddf5cd53e147ea",
+                                                        "old_coordination_snapshot_date": "2026-11-27",
+                                                        "historical_pr_index_preserved": true,
+                                                        "tasks_unchanged": true,
+                                                        "previous_refresh": {
+                                                          "client_date": "2026-11-27",
+                                                          "timezone": "America/Los_Angeles",
+                                                          "input_commit": "30810e06fc34b9fec1fdde22d1fe6f96723cf292",
+                                                          "old_coordination_snapshot_date": "2026-11-27",
+                                                          "historical_pr_index_preserved": true,
+                                                          "tasks_unchanged": true,
+                                                          "previous_refresh": {
+                                                            "client_date": "2026-11-27",
+                                                            "timezone": "America/Los_Angeles",
+                                                            "input_commit": "9b4dac37de58729ce0734963ab47e287e1cfee33",
+                                                            "old_coordination_snapshot_date": "2026-11-27",
+                                                            "historical_pr_index_preserved": true,
+                                                            "tasks_unchanged": true,
+                                                            "previous_refresh": {
+                                                              "client_date": "2026-11-27",
+                                                              "timezone": "America/Los_Angeles",
+                                                              "input_commit": "441e3e58991506885146b25f1708432528c0c093",
+                                                              "old_coordination_snapshot_date": "2026-11-27",
+                                                              "historical_pr_index_preserved": true,
+                                                              "tasks_unchanged": true,
+                                                              "previous_refresh": {
+                                                                "client_date": "2026-11-27",
+                                                                "timezone": "America/Los_Angeles",
+                                                                "input_commit": "1dec137e4844d857daa04947614ccaa66dc733da",
+                                                                "old_coordination_snapshot_date": "2026-11-27",
+                                                                "historical_pr_index_preserved": true,
+                                                                "tasks_unchanged": true,
+                                                                "previous_refresh": {
+                                                                  "client_date": "2026-11-27",
+                                                                  "timezone": "America/Los_Angeles",
+                                                                  "input_commit": "ed2bcc35a92203f9da1ea5862642689017b81e69",
+                                                                  "old_coordination_snapshot_date": "2026-11-26",
+                                                                  "historical_pr_index_preserved": true,
+                                                                  "tasks_unchanged": true,
+                                                                  "previous_refresh": {
+                                                                    "client_date": "2026-11-26",
+                                                                    "timezone": "America/Los_Angeles",
+                                                                    "old_coordination_snapshot_date": "2026-11-24",
+                                                                    "historical_pr_index_preserved": true,
+                                                                    "tasks_unchanged": true,
+                                                                    "accounting_change_only": "40 + 1/5 = 201/5 = 40.2 recognizes prior finite-regulator proof; original B08 remains open."
+                                                                  },
+                                                                  "previous_current_pr_record": {
+                                                                    "number": 166,
+                                                                    "title": "B08 complete finite response and reviewed 40.2 accounting",
+                                                                    "head_ref": "work/149-joint-rg-defect-20261126",
+                                                                    "head_sha": "c06169ed17ecb7d848de81da17679a9935239094",
+                                                                    "base_ref": "main",
+                                                                    "role": "Current reviewed map1.1.0 contribution: prior finite physical prescription/response earns B08.1=1/5, giving Wilson201/5=40.2. This is retrospective accounting; original B08 stays open and native25/26 are unchanged. New full-current signal, gauge-density and nonuniform connected mass-response proofs are pinned at b488e320a1a0b61d99ebbba9f1a5845a1796a245. This row pins the canonical assessment before coordination publication; historical PR rows above are preserved."
+                                                                  },
+                                                                  "accounting_increment_rational": {
+                                                                    "numerator": 0,
+                                                                    "denominator": 1
+                                                                  },
+                                                                  "new_mathematical_increment_rational": {
+                                                                    "numerator": 1,
+                                                                    "denominator": 10
+                                                                  },
+                                                                  "scope": "The new reviewed domain theorem earns one tenth. Old evidence under the revised map remains 40.2; original B08 remains open."
+                                                                },
+                                                                "previous_current_pr_record": {
+                                                                  "number": 166,
+                                                                  "title": "B08 running domains, complete polynomial response and reviewed 40.3",
+                                                                  "head_ref": "work/149-joint-rg-defect-20261126",
+                                                                  "head_sha": "7b23fc1aa85a43824f7657e387c07c9944356122",
+                                                                  "base_ref": "main",
+                                                                  "role": "Current map 1.2.0 contribution: the newly proved and distinctly reviewed original running-domain theorem completes Wilson B08.2.1 for 1/10. Old evidence alone remains 201/5 = 40.2; accepted Wilson total is 403/10 = 40.3. Original B08 remains open, B08.2 remains partial, and native scores stay 25/26. Full-current faithfulness and polynomial complete mass/coupling response are also proved, without separate credit. Science and reviews are pinned at f93e673a00254e362fda297b2ba8ff8b993837d1. This row pins the canonical assessment before coordination publication; the previous PR 166 row is retained in assessment_refresh."
+                                                                },
+                                                                "accounting_increment_rational": {
+                                                                  "numerator": 0,
+                                                                  "denominator": 1
+                                                                },
+                                                                "new_mathematical_increment_rational": {
+                                                                  "numerator": 0,
+                                                                  "denominator": 1
+                                                                },
+                                                                "scope": "New bounded analytic results and separately reviewed exact finite checks are recorded as evidence only. Every criterion and score is unchanged; the canonical assessment bytes remain the accepted 40.3 object."
+                                                              },
+                                                              "previous_current_pr_record": {
+                                                                "number": 166,
+                                                                "title": "B08: complete complex response and electric determinant bounds",
+                                                                "head_ref": "work/149-joint-rg-defect-20261126",
+                                                                "head_sha": "5371741ae9c1fc0c6da54cfcb4a35340a5a99347",
+                                                                "base_ref": "main",
+                                                                "role": "New reviewed bounded B08 continuation at science ce484408d3e157644ee381843ac26c27d084bafb, with evidence-only ledger 5371741ae9c1fc0c6da54cfcb4a35340a5a99347. Polynomial complete physical complex coupling and mixed responses hold on the full signed mass cap; an electric determinant/Wronskian inequality and complete auxiliary counterexamples preserve the missing actual tuning obligations. All 75 original criteria, 80 atomic gates and route records are unchanged; 15 evidence records are appended to the previous 670. Accepted Wilson score remains 403/10 = 40.3; native totals stay 25/26. Target 40.4 is not proved. This is the head before coordination publication; the previous PR row is retained in assessment_refresh."
+                                                              },
+                                                              "accounting_increment_rational": {
+                                                                "numerator": 0,
+                                                                "denominator": 1
+                                                              },
+                                                              "new_mathematical_increment_rational": {
+                                                                "numerator": 0,
+                                                                "denominator": 1
+                                                              },
+                                                              "historical_assessment_scope": "Original theta-zero routes only.",
+                                                              "expanded_theta_family_assessment": "unassessed",
+                                                              "scope": "New bounded analytic results and separately reviewed exact finite checks are recorded as evidence only. Every criterion and score is unchanged. The assessment bytes remain the historical theta-zero 40.3 object; the angle-dependent family is not assigned that score. Actual tuned critical-domain conditioning and the theta Ward-interface control remain open."
+                                                            },
+                                                            "previous_current_pr_record": {
+                                                              "number": 166,
+                                                              "title": "B08: integer vacuum angle and complete source bounds",
+                                                              "head_ref": "work/149-joint-rg-defect-20261126",
+                                                              "head_sha": "8aa70aa87d62f6865a695b447ff0f06bfc653c53",
+                                                              "base_ref": "main",
+                                                              "role": "Reviewed vacuum-angle continuation at science 53e47dee5a33162463f244271b50302561c5b44d, with evidence-only ledger 8aa70aa87d62f6865a695b447ff0f06bfc653c53. The complete integer theta family is exactly periodic; new joint mass/coupling/theta bounds cover every original source coefficient, and the full Ward identity retains its distributional charge-interface term. Current determinant transport assumes an existing absolute margin. All 75 criteria, 80 atomic gates and route records are unchanged; 15 evidence records are appended to the previous 685. The historical theta-zero scores remain 25, 26, 403/10 = 40.3. The expanded theta family is unassessed, and target 40.35 is not established. This row pins the head before coordination publication; the previous row is retained in assessment_refresh."
+                                                            },
+                                                            "accounting_increment_rational": {
+                                                              "numerator": 0,
+                                                              "denominator": 1
+                                                            },
+                                                            "new_mathematical_increment_rational": {
+                                                              "numerator": 1,
+                                                              "denominator": 50
+                                                            },
+                                                            "historical_assessment_scope": "Original theta-zero routes only.",
+                                                            "expanded_theta_family_assessment": "unassessed",
+                                                            "scope": "Only the separately reviewed absolute physical calibration earns new credit. Actual-domain sufficiency remains in B08.2.2.2. Original B08 remains open. The full theta-interface bounds retain their finite-regulator coefficientwise scope and do not supply the missing renormalized hierarchy or interacting continuum theta identification."
+                                                          },
+                                                          "previous_current_pr_record": {
+                                                            "number": 166,
+                                                            "title": "B08: absolute determinant calibration and reviewed Wilson 40.32",
+                                                            "head_ref": "work/149-joint-rg-defect-20261126",
+                                                            "head_sha": "4d438d26146963082941caa14ed1f51dfdb09a10",
+                                                            "base_ref": "main",
+                                                            "role": "The complete theta-zero determinant calibration at science 5e00d7b396f2292603f10d290053175e56e2f2a2 and reviewed evidence application at 4d438d26146963082941caa14ed1f51dfdb09a10 complete only Wilson B08.2.2.1 for 1/50. Map 1.3.0 preserves all original parent requirements and total100; old evidence alone remains403/10=40.3, and the new proof gives1008/25=40.32. Native scores stay25/26. All700 prior evidence records remain and17 scoped records are appended. The same packet proves complete finite-regulator theta-interface variation and coefficientwise source bounds without separate theta-zero credit. Actual tuned-domain conditioning, residual, trajectory and general-theta construction remain open. This row pins the actual evidence head before provenance publication; the previous row is preserved in assessment_refresh."
+                                                          },
+                                                          "accounting_increment_rational": {
+                                                            "numerator": 0,
+                                                            "denominator": 1
+                                                          },
+                                                          "new_mathematical_increment_rational": {
+                                                            "numerator": 0,
+                                                            "denominator": 1
+                                                          },
+                                                          "historical_assessment_scope": "Original theta-zero routes only.",
+                                                          "expanded_theta_family_assessment": "unassessed",
+                                                          "scope": "New bounded evidence, no newly completed gate. All original status records and exact assessment bytes are preserved."
+                                                        },
+                                                        "previous_current_pr_record": {
+                                                          "number": 166,
+                                                          "title": "B08: complete numerator and source conditioning; Wilson 40.32",
+                                                          "head_ref": "work/149-joint-rg-defect-20261126",
+                                                          "head_sha": "7fd92afcab8636190846287b24fc88d8d291c4bd",
+                                                          "base_ref": "main",
+                                                          "role": "The separately reviewed bounded continuation at f8a66b7bac4860f046683220c4a23f2fb3bf5db2 calculates complete original Ward numerator and quotient-response coefficients, constructive determinant calibration with a factorial margin improvement, and the full reflected-mass source comparison with summed theta interfaces. The evidence-only ledger at 7fd92afcab8636190846287b24fc88d8d291c4bd preserves every route record, criterion, weight and all prior evidence. Map1.3.0 Wilson1008/25=40.32 and native25/26 are unchanged; target40.35 is not established. The uniform source tube does not contain a visible critical family on fixed-K0 logarithmic running. Actual tuned-domain conditioning, residual, trajectory and physical soft-mass identification remain open. This row pins the actual evidence commit before provenance publication, avoiding a self-referential future commit."
+                                                        },
+                                                        "accounting_increment_rational": {
+                                                          "numerator": 0,
+                                                          "denominator": 1
+                                                        },
+                                                        "new_mathematical_increment_rational": {
+                                                          "numerator": 0,
+                                                          "denominator": 1
+                                                        },
+                                                        "historical_assessment_scope": "Original theta-zero routes only.",
+                                                        "expanded_theta_family_assessment": "unassessed",
+                                                        "scope": "New bounded evidence only. All original acceptance statements, route statuses and exact assessment bytes remain unchanged."
+                                                      },
+                                                      "previous_current_pr_record": {
+                                                        "number": 166,
+                                                        "title": "B08: full kinetic source bounds and theta Ward cancellation; Wilson 40.32",
+                                                        "head_ref": "work/149-joint-rg-defect-20261126",
+                                                        "head_sha": "cfd81bc7696683d76d871fea590af7fdb28709cb",
+                                                        "base_ref": "main",
+                                                        "role": "Separately reviewed bounded continuation at 7861bf9c3efaf31afcb26b9bf53aa888809d4e59: complete kinetic source majorant and explicit heat-trace surplus bound; exact linear theta Ward cancellation only for fully integrated raw adjoint sources with invariant scalar spectators. All 146 declared grouped finite checks passed their distinct replays. The original-normalized critical-domain comparison, clover-dressed physical Ward limit, actual tuning and compatible interacting trajectory remain open. All 733 prior evidence objects and 252 route records are preserved; eight references appended. Map1.3.0 Wilson 1008/25=40.32 and native25/26 remain; requested40.33 unproved, general theta unassessed. This row pins the verified evidence commit preceding the provenance publication."
+                                                      },
+                                                      "accounting_increment_rational": {
+                                                        "numerator": 0,
+                                                        "denominator": 1
+                                                      },
+                                                      "new_mathematical_increment_rational": {
+                                                        "numerator": 0,
+                                                        "denominator": 1
+                                                      },
+                                                      "historical_assessment_scope": "Original theta-zero routes only.",
+                                                      "expanded_theta_family_assessment": "unassessed",
+                                                      "scope": "Bounded new evidence only; no criterion, weight, route status or assessment byte changes."
+                                                    },
+                                                    "previous_current_pr_record": {
+                                                      "number": 166,
+                                                      "title": "B08: sharp thermal kinetic bounds and signed normalization; Wilson 40.32",
+                                                      "head_ref": "work/149-joint-rg-defect-20261126",
+                                                      "head_sha": "6b86b9c1a9034e12a5cede2a4168a7097d697cc6",
+                                                      "base_ref": "main",
+                                                      "role": "Separately reviewed bounded continuation at f40e1a042583e055d7984f66e99c9099a55288df: full positive kinetic/source coefficients and exact signed-normalization parity balance; sharp complete thermal heat supremum, ninth kinetic eigenvalue >1/(36864N^2), degree at most four and exact trace budget 16|m| on the stated negative tube. Actual complete clover-current kernel saturation and sharp fixed-field current mass-pole bounds are retained. Four exact programs passed 123 declared grouped checks with separate internal AI reviews. No new original gate is complete: actual tuned normalization/conditioning, physical Ward residual and compatible interacting trajectory remain open. All 741prior evidence records and 252 route records are preserved; 12 references appended. Map 1.3.0 Wilson 1008/25=40.32, native 25/26 remain; requested 40.33 unproved, general theta unassessed. This row pins the verified evidence commit preceding the provenance publication."
+                                                    },
+                                                    "accounting_increment_rational": {
+                                                      "numerator": 0,
+                                                      "denominator": 1
+                                                    },
+                                                    "new_mathematical_increment_rational": {
+                                                      "numerator": 0,
+                                                      "denominator": 1
+                                                    },
+                                                    "historical_assessment_scope": "Original theta-zero routes only.",
+                                                    "expanded_theta_family_assessment": "unassessed",
+                                                    "scope": "New reviewed estimates on stated domains; no criterion, weight, route status or assessment-byte changes."
+                                                  },
+                                                  "previous_current_pr_record": {
+                                                    "number": 166,
+                                                    "title": "B08/C14: original-normalized negative-mass sources and uniform currents; Wilson 40.32",
+                                                    "head_ref": "work/149-joint-rg-defect-20261126",
+                                                    "head_sha": "e7333ced5c514b019e4473d0e218d16433e60652",
+                                                    "base_ref": "main",
+                                                    "role": "Separately reviewed continuation at deedd063a2ae0dec8ce26feb6a41ccf8dbd15fe8: original signed-normalized kinetic comparison and complete-source bounds on explicit negative intervals, direct original source control on -g_N^2/292559545958400<=m<=0, and all-field clover-current estimates needing only two inverse moments at nonnegative mass. Every source tag, thermal mode and physical normalization remains; actual Wilson pointwise crossings are evaluated with the full regulator. Three programs passed 95 primary grouped exact checks with distinct internal AI reviews. Actual tuned-mass inclusion, the full physical Ward residual and a compatible interacting trajectory remain open. All 753 prior evidence records and 252 route records are preserved; 16 references appended. Map 1.3.0, Wilson 1008/25=40.32 and native 25/26 remain; requested 40.35 unproved; general theta unassessed. This row pins the actual verified evidence commit preceding the provenance publication."
+                                                  },
+                                                  "accounting_increment_rational": {
+                                                    "numerator": 0,
+                                                    "denominator": 1
+                                                  },
+                                                  "new_mathematical_increment_rational": {
+                                                    "numerator": 0,
+                                                    "denominator": 1
+                                                  },
+                                                  "historical_assessment_scope": "Original theta-zero route assessment; both assessment blobs remain byte-identical.",
+                                                  "expanded_theta_family_assessment": "Unassessed; no transferred or additional credit.",
+                                                  "scope": "Reviewed complete-current continuation at 837487a109e779799e03f60e992942a257049473: volume-independent fixed-coupling and nonnegative-mass current bounds, explicit logarithmic running loss from eleven-link inverse moments, original signed-negative normalization and all mixed raw-source degrees and physical factors retained. The four-time physical selfcorrelation certificate includes every admitted period and yields conditional numerator-search conditioning; actual positive shape/electric-response margins and sufficient complete response conditioning on the independent tuning domain remain unproved. B08.2.2.2 is separate from the later root/residual/trajectory gates. Three primary programs passed 81 grouped exact checks with distinct internal AI reviews. All prior evidence and 252 route records are preserved. Map 1.3.0, Wilson 1008/25=40.32 and native 25/26 remain; requested 40.33 unproved; general theta unassessed. This row pins the actual verified evidence commit preceding this coordination provenance publication."
+                                                },
+                                                "previous_current_pr_record": {
+                                                  "number": 166,
+                                                  "title": "B08/C14: complete current bounds and physical Ward certificate; Wilson 40.32",
+                                                  "head_ref": "work/149-joint-rg-defect-20261126",
+                                                  "head_sha": "bd010cdc763281000b0d05ba49a2bc5c3217f335",
+                                                  "base_ref": "main",
+                                                  "role": "Reviewed complete-current continuation at 837487a109e779799e03f60e992942a257049473: volume-independent fixed-coupling and nonnegative-mass current bounds, explicit logarithmic running loss from eleven-link inverse moments, original signed-negative normalization and all mixed raw-source degrees and physical factors retained. The four-time physical selfcorrelation certificate includes every admitted period and yields conditional numerator-search conditioning; actual positive shape/electric-response margins and sufficient complete response conditioning on the independent tuning domain remain unproved. B08.2.2.2 is separate from the later root/residual/trajectory gates. Three primary programs passed 81 grouped exact checks with distinct internal AI reviews. All prior evidence and 252 route records are preserved. Map 1.3.0, Wilson 1008/25=40.32 and native 25/26 remain; requested 40.33 unproved; general theta unassessed. This row pins the actual verified evidence commit preceding this coordination provenance publication."
+                                                },
+                                                "previous_assessment_blob": "efe7d86769937538b82d1cd830a215503d104969",
+                                                "current_assessment_blob": "6129dd40cc2124f3e68b995aec6caff7312fae50",
+                                                "accounting_increment_rational": {
+                                                  "numerator": 0,
+                                                  "denominator": 1
+                                                },
+                                                "new_mathematical_increment_rational": {
+                                                  "numerator": 2,
+                                                  "denominator": 25
+                                                },
+                                                "historical_assessment_scope": "Original theta-zero route assessment. Earlier40.32 bytes remain pinned at input f368a97fba6afa57ba472e898fe71144a4a1aa5d.",
+                                                "expanded_theta_family_assessment": "Unassessed; no transferred or additional credit.",
+                                                "scope": "Reviewed complete original physical Ward conditioning at adc1a824abc067c719c812d7ccc8070c79e58d0a: strict full-current Wronskian on the original signed cap; terminating rational whole-domain margins; complete signed physical sources and all-order responses; exactly equivalent original Ward graph with exhaustive coordinate boxes and explicit determinant and eta/N error bounds. Only B08.2.2.2 adds atomic credit2/25; B08.2.2 and B08.2 close by unchanged conjunctions. Map1.3.0 Wilson202/5=40.40, native25/26; 52 new exact grouped checks with distinct internal AI reviews. Full N=36 integration was not executed. Original B08 and B08.3-B08.5 remain open. General theta remains unassessed. This row pins the actual evidence commit before coordination provenance publication."
+                                              },
+                                              "previous_current_pr_record": {
+                                                "number": 166,
+                                                "title": "B08: complete original physical Ward conditioning; Wilson 40.40",
+                                                "head_ref": "work/149-joint-rg-defect-20261126",
+                                                "head_sha": "bdfd520b132420fb3d939dfa8092baacc43d8231",
+                                                "base_ref": "main",
+                                                "role": "Reviewed complete original physical Ward conditioning at adc1a824abc067c719c812d7ccc8070c79e58d0a: strict full-current Wronskian on the original signed cap; terminating rational whole-domain margins; complete signed physical sources and all-order responses; exactly equivalent original Ward graph with exhaustive coordinate boxes and explicit determinant and eta/N error bounds. Only B08.2.2.2 adds atomic credit2/25; B08.2.2 and B08.2 close by unchanged conjunctions. Map1.3.0 Wilson202/5=40.40, native25/26; 52 new exact grouped checks with distinct internal AI reviews. Full N=36 integration was not executed. Original B08 and B08.3-B08.5 remain open. General theta remains unassessed. This row pins the actual evidence commit before coordination provenance publication."
+                                              },
+                                              "previous_milestone_source": {
+                                                "commit": "bdfd520b132420fb3d939dfa8092baacc43d8231",
+                                                "branch": "work/149-joint-rg-defect-20261126",
+                                                "pull_request": 166,
+                                                "assessment_path": "n1/milestones/assessment.json",
+                                                "assessment_blob": "6129dd40cc2124f3e68b995aec6caff7312fae50",
+                                                "assessed_main": "7c62ba71c9e4894236129c370281db5d34cac63b",
+                                                "proof_commit": "adc1a824abc067c719c812d7ccc8070c79e58d0a"
+                                              },
+                                              "previous_assessment_blob": "6129dd40cc2124f3e68b995aec6caff7312fae50",
+                                              "current_assessment_blob": "0c505e0d4e96fcaebb80da386a5342212f9251c2",
+                                              "accounting_increment_rational": {
+                                                "numerator": 1,
+                                                "denominator": 50
+                                              },
+                                              "new_mathematical_increment_rational": {
+                                                "numerator": 0,
+                                                "denominator": 1
+                                              },
+                                              "historical_assessment_scope": "Original theta-zero routes. The complete map 1.3 tree retains the earlier 40.40 assessment.",
+                                              "expanded_theta_family_assessment": "Unassessed; no transferred or additional credit.",
+                                              "scope": "Map 1.4.0 recognizes two previously proved original-model obligations for 1/100 each: complete common-zero/pole geometry and complete real electric/magnetic response strictness. The full original B08.3 criterion and one-fifth budget are retained. Accounting increment 1/50; new mathematical score increment 0. Reviewed Wilson 2021/50=40.42, native 25/26. The new complete kinetic, Casimir-moment and physical coupling-response bounds have 20 primary exact scientific groups with distinct internal AI reviews and no extra credit. Actual common-family signs, admissibility and tuning remain open; 40.60 is unproved. Original B08.3 stays partial, B08.4-B08.5 remain incomplete, and general theta is unassessed. This row pins the actual accounting commit before coordination publication. The full previous row and refresh history are retained below."
+                                            },
+                                            "previous_milestone_source": {
+                                              "commit": "0bdc5c5bcba3774db0fb460f184f9e55ca26e92f",
+                                              "branch": "work/149-joint-rg-defect-20261126",
+                                              "pull_request": 166,
+                                              "assessment_path": "n1/milestones/assessment.json",
+                                              "assessment_blob": "0c505e0d4e96fcaebb80da386a5342212f9251c2",
+                                              "assessed_main": "7c62ba71c9e4894236129c370281db5d34cac63b",
+                                              "proof_commit": "33ccfa53546e17686c81176be135f445759b14af"
+                                            },
+                                            "previous_current_pr_record": {
+                                              "number": 166,
+                                              "title": "B08: hundredth-unit refinement and complete coupling bounds; Wilson 40.42",
+                                              "head_ref": "work/149-joint-rg-defect-20261126",
+                                              "head_sha": "0bdc5c5bcba3774db0fb460f184f9e55ca26e92f",
+                                              "base_ref": "main",
+                                              "role": "Map 1.4.0 recognizes two previously proved original-model obligations for 1/100 each: complete common-zero/pole geometry and complete real electric/magnetic response strictness. The full original B08.3 criterion and one-fifth budget are retained. Accounting increment 1/50; new mathematical score increment 0. Reviewed Wilson 2021/50=40.42, native 25/26. The new complete kinetic, Casimir-moment and physical coupling-response bounds have 20 primary exact scientific groups with distinct internal AI reviews and no extra credit. Actual common-family signs, admissibility and tuning remain open; 40.60 is unproved. Original B08.3 stays partial, B08.4-B08.5 remain incomplete, and general theta is unassessed. This row pins the actual accounting commit before coordination publication. The full previous row and refresh history are retained below."
+                                            },
+                                            "previous_assessment_blob": "0c505e0d4e96fcaebb80da386a5342212f9251c2",
+                                            "current_assessment_blob": "378c320d152b09b8a3c6e5e20277fe6c76e2510b",
+                                            "accounting_increment_rational": {
+                                              "numerator": 0,
+                                              "denominator": 1
+                                            },
+                                            "new_mathematical_increment_rational": {
+                                              "numerator": 1,
+                                              "denominator": 50
+                                            },
+                                            "historical_assessment_scope": "Original theta-zero routes; complete map1.4 snapshot retained.",
+                                            "expanded_theta_family_assessment": "Unassessed; no transferred or additional credit.",
+                                            "scope": "The complete actual-current theorem earns only B08.3.6 for1/50 under reviewed map1.5.0. Accounting-only increment0; Wilson1011/25=40.44 and native25/26. Actual numerator signs, admissibility, tuned masses and requested40.50 remain unproved. This is the actual accounting commit preceding coordination publication."
+                                          }
+                                        },
+                                        "main_routes_and_research_priority_preserved": true,
+                                        "main_tasks_unchanged": true,
+                                        "historical_main_pr_records_preserved": true,
+                                        "previous_reviewed_score_rational": {
+                                          "numerator": 1012,
+                                          "denominator": 25
+                                        },
+                                        "integrated_score_rational": {
+                                          "numerator": 1012,
+                                          "denominator": 25
+                                        },
+                                        "new_mathematical_increment_this_integration": {
+                                          "numerator": 0,
+                                          "denominator": 1
+                                        },
+                                        "new_accounting_awards_this_integration": {
+                                          "numerator": 0,
+                                          "denominator": 1
+                                        },
+                                        "historical_main_display_change_rational": {
+                                          "numerator": 12,
+                                          "denominator": 25
+                                        },
+                                        "historical_accounting_component_rational": {
+                                          "numerator": 11,
+                                          "denominator": 50
+                                        },
+                                        "historical_accepted_proof_component_rational": {
+                                          "numerator": 13,
+                                          "denominator": 50
+                                        },
+                                        "scope": "Copy the exact independently reviewed map1.5.0 ledger, generated products and all frozen histories from PR262. This integrates the prior reviewed 40.48 assessment into main without adding a new proof or awarding any existing atom twice. The score remains main-plus-reviewed-PR evidence on its original assessed-main pin. November construction priority, archived routes and current tasks are preserved. B08.3.3, B08.3.5, B08.4, B08.5 and all interacting continuum and supersymmetry gates remain uncompleted."
+                                      },
+                                      "validation": {
+                                        "independent_regression_tests": 20,
+                                        "milestone_check": "passed",
+                                        "remote_assessment_bytes": "exactly matched before coordinator refresh"
+                                      },
+                                      "target51_reached": false
+                                    },
+                                    "scope": "Internal distinct analytic review and finite exact replay support nine unchanged gates. Reflection positivity, the full axial anomaly/center law, dimension-reducing fine gap, critical normalized induction, continuum hierarchy and restored supersymmetry remain open. The coordinator copies the published assessment bytes without awarding credit."
+                                  },
+                                  "old_routes_and_tasks_preserved": true,
+                                  "scope": "Copy the exact already-published assessment. The display catches up from20 to181/5, but only the separate accepted C11/C12/C13 proof update contributes6 beyond authoritative151/5. ConcurrentA09/E01/B08.1 and every historical point are retained without duplicate credit. Target1012/25 is unmet; B08 remainder, joint reflection positivity, C14-C18 and continuum/SUSY closure remain open. No scientific credit is awarded by this coordinator copy."
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
