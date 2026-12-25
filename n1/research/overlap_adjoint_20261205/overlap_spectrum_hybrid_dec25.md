@@ -219,7 +219,10 @@ with the following details.
    on the same type of box of side between
    $c/a$ and $C/a$ as for a ray, with the
    same prefactor and an additional fixed
-   polynomial in $1+y$. The independent
+   polynomial in $1+y$. For a torus-wide local
+   row first split its support into the $d^4$
+   unit physical boxes, retaining the extra
+   $d^4$ per such choice in (4). The independent
    uniform site variables used for counting
    do not affect the gauge measure.
 2. Call a path large for $h\ge a^{-1/8}$.
@@ -314,8 +317,8 @@ counting estimate of profiles (10) and the
 last estimate of combined §2. The site
 envelope of a local row before the overall
 $a^{1/2}$ has counting norm at most a
-fixed polynomial in $1+y$, as does that
-of a ray. The absolute site estimate
+fixed polynomial in $1+y$ times $d^2$ on
+the full torus, with the same bound for a ray. The absolute site estimate
 already allows arbitrary link multipliers
 bounded by one. Include all additional
 polynomial costs before taking the onsets,
