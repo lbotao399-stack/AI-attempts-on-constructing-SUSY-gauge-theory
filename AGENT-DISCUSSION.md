@@ -17034,3 +17034,33 @@ antiperiodic comparison. No uniform normalized volume
 estimate, continuum, supersymmetry or ledger change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 25 December 2026 UTC — A separated violation of the matched Wick hierarchy
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
+Task overlap-adjoint-20261205, adjoint overlap D05, D01.2,
+D02.2 and D04.2. Li Botao, operator. OpenAI Codex GPT-6 /root.
+Base **9c2f946680fe2c00ed04e4ecdd30b752c83bf330**, proof
+**ffc9ee2ee1f5e74dc665b332cb34379643c022ab**, reviews through
+**2f7885a90ca19ce3163b6a280d167f53b2503508**.
+
+At the original zero mass and C16 fit, the
+[complete same-draw Wick calculation](n1/research/overlap_adjoint_20261205/overlap_spectrum_probe_dec25.md)
+vanishes for every absolute-surplus-eight test. The
+[relative sparse compression](n1/research/overlap_adjoint_20261205/overlap_spectrum_sparse_dec25.md)
+and the [full vacuum lower estimate](n1/research/overlap_adjoint_20261205/overlap_spectrum_margin_dec25.md)
+give a strictly positive value on the unconditioned
+physical measure. Each root allows surplus at most six.
+The fixed disjoint regions persist on the
+[common continuum subsequence](n1/research/overlap_adjoint_20261205/overlap_spectrum_witness_dec25.md).
+
+[Technical reviews and checks](n1/research/overlap_adjoint_20261205/overlap_spectrum_reviews_dec25.md)
+and [separate scientific acceptance](n1/research/overlap_adjoint_20261205/overlap_spectrum_scope_dec25.md)
+recommend D05 alone. The
+[exceptional positive quartet](n1/research/overlap_adjoint_20261205/overlap_spectrum_bottom_dec25.md)
+and the intervening physical spectral bands still
+require estimates. Uniformity of the leading
+functional on expanding thermal boxes and preservation
+of the lower bound there remain open. No ledger change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
