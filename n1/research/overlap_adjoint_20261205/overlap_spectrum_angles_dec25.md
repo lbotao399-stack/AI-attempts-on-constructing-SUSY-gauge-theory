@@ -315,12 +315,16 @@ coefficients and the specified shrinking
 joint product. They do not replace a sharp
 projection **inside** the measured current
 by one inside the microscopic current.
-For a fixed graph and fixed positive physical
-widths the geometry of the comparison can be
-read directly by subdividing at physical
-endpoints. With cutoff-dependent widths (1)
-uses the fine Haar comparison, without claiming
-that a changing sequence of input data has
-a limit.
+Subdivide collinear products at their actual
+rounded endpoints. Coincident physical
+coordinates imply a shared edge only with a
+common embedding and rounding there. At the
+time link plane a horizontal polygon can
+round to a different layer from the grid.
+Even with fixed physical widths one must
+then keep the two products distinct.
+With cutoff-dependent widths (1) uses the
+fine Haar comparison, without claiming that
+changing input data have a limit.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
