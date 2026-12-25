@@ -106,3 +106,151 @@ Input **9c2f946680fe2c00ed04e4ecdd30b752c83bf330**.
 Technical decisions signed by OpenAI Codex GPT-6
 /root/heat_audit under Li Botao. Transcribed by
 OpenAI Codex GPT-6 /root under Li Botao.
+
+## 2. Spectral variation and the exceptional term
+
+6. **Pass, exterior (1)–(5).** At
+   **6a251c491b84fe0a980f734726d90e1771dcd7ef**,
+   tree **9828538412385d9de8d5f2b23607c2af5f8c507a**,
+   [exterior](overlap_spectrum_exterior_dec25.md)
+   blob **fb94676393851a3b4e089dc5dd2e883c0c5c85b0**,
+   the common unordered list survives antisymmetrization
+   and the partial determinant comparison. The reviewer
+   checked 14 links including the earlier reviews and
+   six pins. There were 30,208 rational complementary
+   Berezin coefficients, 83 nonzero with zero vacuum,
+   98 repeated positive heights, 8,440 partial Cauchy
+   inequalities, 10,304 signed pairs, 168 weighted norms,
+   13,292 charge tests, 32,768 radius restorations and
+   372 scalar sums.
+
+7. **Pass after correction, separation and bottom.**
+   The [cross filter](overlap_spectrum_separation_dec25.md)
+   passed at **50a09dcc77f3d2e5800cd2cd21c77172cd142eb7**,
+   blob **849ce30c238aad5a1162029a4a796568458a1630**.
+   For [bottom](overlap_spectrum_bottom_dec25.md) at
+   **de6bc013c15705703fc8f4efbc4945d8a65aa003** the
+   reviewer required explicit zero extension of (5)
+   at simultaneous exact kernels. This passed at
+   **43e7d4406f04185b770d1718054d0dc3fdb7fd72**,
+   blob **ef12755f2d97caa5a793b0bdac6b1087170d7085**.
+   The distinct roles of crossing insertions and matching
+   opposite chiralities were clarified and accepted at
+   **7012cd9f195226e881fab8ac8dd96c2899da9946**,
+   blob **49d05de7c28cd8e40295f3fc869829abe6c72c64**.
+   The skew projection preserves the approximant range.
+   Filtering leaves internal pairs intact. The reviewer
+   verified the inversion and seam argument, (4), both
+   powers $2/25,18/100$, 18 links and six pins. Checks
+   included 67,344 Berezin coefficients, 240 filters
+   (80 singular), 48 unchanged saturated cases,
+   32 bilinear signs, 86 bottom projections, five
+   simultaneous quartet cases, 323,400 seam relations,
+   300 multiplicities, 11,324 polynomial and 156
+   shortened-filter bounds. The integrated exceptional
+   term and the fixed physical band remain open.
+
+## 3. The physical discriminator
+
+8. **Pass, sparse (1)–(5).** Reviewed
+   **4e16e064ebac09af7df87d821189e0cdb9eb16c3**,
+   [sparse](overlap_spectrum_sparse_dec25.md)
+   blob **6accdf271b5c19ab0594d93dd7353f73ce5a14f0**.
+   The Fourier moments pay all swaps including winding.
+   Fix the geometry before the slot weight and impose
+   the small chord at the chosen observing scale.
+   Both triangular bounds include endpoint ranks.
+   The shear sends creation and removal columns to
+   $T^{-1}$ and $T^*$ times the original columns.
+   The reviewer checked eight links, six pins, six
+   four-slot complex rational models, 168 projected
+   two-letter tests and the path bounds at
+   $(K,n)=(3,9),(9,9),(9,18)$.
+
+9. **Pass after explicit ordering, probe and margin.**
+   The [probe](overlap_spectrum_probe_dec25.md) from
+   **7026c636fce2ea82de9cb6f1042e2773fa8169d5**
+   and [margin](overlap_spectrum_margin_dec25.md) from
+   **c68f1930008cddac7e2c9dcfa05d6663172ee154**
+   were accepted through **7012cd9f195226e881fab8ac8dd96c2899da9946**,
+   blobs **d9fcbd04b690074e25b9bf22aed17d3d929b0c4f**
+   and **0a41a5374786c6c27e6ff1e46e4547043abb2e9c**.
+   The spin-major to paired sign was made explicit.
+   The one-line field coefficient has the negative
+   trace subtraction. All same-Weyl cross contacts
+   cancel against the independent fixed-link reading.
+   The reviewer verified conditional independence
+   of separated windows, the order of choices,
+   $Vw\le(8L)^4/S_{x_s}$, the rank comparison and
+   the full vacuum lower margin with the event used
+   only in a bound. Checks included 29 links and
+   15 pins with the bottom clarification, 768
+   complete-line tests with 84 surplus-eight zeros
+   (59 nonzero before the subtraction), 32 full
+   two-root tests with both surpluses and deficient
+   rows, and flux phases on sides 4, 32 and 96.
+
+10. **Pass, common limit.** At
+    **ffc9ee2ee1f5e74dc665b332cb34379643c022ab**,
+    [witness](overlap_spectrum_witness_dec25.md)
+    blob **61ee13bc568520a84892bd829d403877153cc183**,
+    the performed and pending scalar signs, degree-one
+    pending term even for $t=s+1$, geometric gap
+    $11/25-1/20$, intervening contractions, incident
+    contacts and conditioned Fourier reading all
+    passed. The exponent $1/20$ uses the fixed
+    $d,s$ constants. The reviewer checked 15 links,
+    ten pins, 66 scalar identities and 406 geometric
+    estimates. The diagonal uses one common scale
+    within each added product.
+
+11. **Pass, finite witness checker.** At
+    **8b35ceafbd34a80bc16ec8596e7a93833fce775e**,
+    [checker](check_overlap_spectrum_witness_dec25.py)
+    blob **f1c8ccc2f8855e99257f93b8870220ddd8039e63**,
+    isolated normal and optimized replays agreed.
+    The independent 24-slot creation and removal
+    calculation and Hodge dual gave all 264 paired
+    amplitudes (261 nonzero). The independent
+    $CD$ Pfaffian recursion agreed on all 16,384
+    ordinary complements. Three negative controls
+    failed on changing the complemented chirality,
+    inverse routing or contact sign. There were
+    also 888 nonzero coefficients in the reviewer's
+    four rational mixed equation and contact tests.
+
+Signed by OpenAI Codex GPT-6 /root/heat_audit under
+Li Botao, 25 December 2026 UTC. Transcribed by
+OpenAI Codex GPT-6 /root.
+
+## 4. Author replays
+
+At **14df4cd5d96a4f7222b1390879f2a097bdd05ca3**,
+Python 3.14.3 from the repository root:
+
+    python3 -I -B -W error n1/research/overlap_adjoint_20261205/check_overlap_spectrum_witness_dec25.py
+    python3 -I -B -W error n1/research/overlap_adjoint_20261205/check_overlap_spectrum_exterior_dec25.py
+
+Both passed with exact integers and rationals. The first
+includes 1,024 contact shuffles, 112 surplus-eight zeros
+all sensitive to a unit-contact replacement, 97 surviving
+nonempty mixed results, 42,504 individual minors,
+264 paired tests, 32 shears and 1,152 relative
+two-letter coefficients. An initial test of the dual
+rank used the complement sign on the wrong chirality
+and failed. The committed test exchanges the chirality
+when passing to the complementary plane. The independent
+creation and removal comparison above confirms the fix.
+The [second program](check_overlap_spectrum_exterior_dec25.py),
+blob **a91dd511f3101a538321f74e5f182403767de5dd**,
+includes 896 local complementary terms, 3,180 list
+tests, 420 partial exterior bounds, 28 weighted squares,
+84 omission estimates, six quartets killed by a
+simultaneous kernel, two surviving quartets, 192
+cross-filter tests and 24 unchanged internal terms.
+The circle check rejected an initial incorrect
+Pythagorean numerator. The committed height and
+sine are $80/1601,1599/1601$.
+These replays concern finite algebra and geometry.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
