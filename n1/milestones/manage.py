@@ -1410,7 +1410,13 @@ MASS_CODE_REVIEW = {
     'blob_sha': '40c01983206ab4d81c7822ee23ef6dec41209848',
 }
 MIXED_PLAN = '8204cd05c75cabe04be225227e941c1f492ad368'
-MIXED_CODE_REVIEW = None
+MIXED_CODE_REVIEW = {
+    'reviewer': '/root/heat_audit',
+    'candidate': '6bc385bbc57adcec577fc262f6628e04f92e9006',
+    'commit': '19b22806ec65be1cc9f8e735b820618e5315c2a7',
+    'path': 'n1/milestones/overlap_mixed_implementation_review_1_11.md',
+    'blob_sha': '0d70d14611607c81781eacfffbf2f6f48cc53a06',
+}
 ACTIVE_ROUTES = ('wilson_majorana', 'adjoint_overlap')
 
 
