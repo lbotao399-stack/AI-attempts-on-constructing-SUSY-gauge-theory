@@ -99,8 +99,13 @@ For $0\le r_{v,+},r_{v,-}\le3$ select from (1)
 the sum over all subsets of $r_{v,\sigma}$ distinct
 colors separately in each chirality, taking both
 partners of every selected color and multiplying
-by $\sigma$ per line. Take partners in the original
-order. Write $F_v(r_{v,+},r_{v,-})$ for this local
+by $\sigma$ per line. Order the selected sources
+by site, chirality, color and then partners $1,2$.
+If extracting in the original site, spin, color
+order instead, include the permutation sign
+$(-1)^{\binom{r_{v,\sigma}}2}$ per site and
+chirality, one interchange per pair of colors.
+Write $F_v(r_{v,+},r_{v,-})$ for this local
 operator after the conditional average. The empty
 operator is one. In the centered $X$ calculus the
 operation before that average is the product over

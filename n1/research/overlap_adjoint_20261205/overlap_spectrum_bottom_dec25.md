@@ -230,8 +230,9 @@ The component is evaluated on this block
 with the spin orientation of words §2,
 including whichever numerical sign is
 used for each even source. Equivalently
-use its two cross matches with the Pfaffian
-signs of separation (5). The whole expression
+use its two opposite-chirality matches with the
+Pfaffian signs of separation (5). Such a match can
+be internal to a mixed-chirality bilinear. The whole expression
 is invariant under changes of paired basis
 because the block's filled four-coordinate
 coefficient occurs as a single exterior tensor.
