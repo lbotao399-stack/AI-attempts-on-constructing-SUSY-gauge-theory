@@ -574,6 +574,16 @@ def spectral_evidence_audit(old, frontier, updates, revision):
                     and state["remaining_condition"] == "" and state["next_action"] == row["next"],
                     "scope or exclusions changed for " + row["atom"])
 
+            if "conjunction" in row:
+                claim = row["conjunction"]
+                group = next(m for m in live["milestones"] if m["id"] == claim["parent"])
+                parent = group["routes"][row["route"]]
+                require(parent == dict(state, closure_note=claim["finding"], closure_evidence=[
+                    dict(ref, scope="Joint proof and review of all parts of " + group["id"])
+                    for ref in state["closure_evidence"]]), "incorrect aggregate evidence")
+                require(all(p["routes"][row["route"]]["status"] == "complete" for p in group["credit_parts"]),
+                        "incomplete direct child of " + group["id"])
+
     def audit(records):
         results = {}
         for route in active + historical:
@@ -653,7 +663,10 @@ def validate_refined_assessment(assessment, route_ids, prior, version, name, rec
         overlap_update(folder, expected, updates, name="overlap_witness", archive="induction", receipt="induction",
                        digest="d4baa46ce2445224ae14c74a2b49738e538e4371",
                        scope_path="overlap_spectrum_scope_dec25.md")
-        receipt, reviewer = "witness", "/root/heat_audit"
+        overlap_update(folder, expected, updates, name="overlap_mass", archive="witness", receipt="witness",
+                       digest="866ab6394305e2ca6badf076476ef6c02d3ffbff",
+                       scope_path="overlap_charged_scope_dec25.md")
+        receipt, reviewer = "mass", "/root/heat_audit"
     if reviewed:
         record = rev.get("implementation_review")
         require(isinstance(record, dict) and set(record) == {"reviewer", "candidate", "path", "commit", "blob_sha"}
@@ -695,6 +708,7 @@ def validate_physical_changes(assessment, route_ids, old, updates):
     allowed = {mid + ".1": Fraction(rule["first_units"], 5) for mid, rule in plan["criteria"].items()}
     # A signed decision can also discharge an existing, unsplit top-level gate.
     direct = {}
+    conjunctions = {}
     approved = {}
     for batch, review in updates:
         for row in batch["decisions"]:
@@ -704,6 +718,14 @@ def validate_physical_changes(assessment, route_ids, old, updates):
                 require(mid in frontier and mid not in plan["criteria"] and mid not in direct,
                         "expected one direct decision on an unsplit milestone")
                 direct[mid] = row["route"]
+                allowed[mid] = frontier[mid][1]
+            if "conjunction" in row:
+                mid, parent = row["atom"], row["conjunction"]["parent"]
+                require(mid in frontier and mid not in allowed and mid not in plan["criteria"]
+                        and parent in old["refined_milestones"] and parent not in conjunctions
+                        and mid in old["refined_milestones"][parent]["part_route_statuses"],
+                        "expected a distinct existing direct child for the reviewed conjunction")
+                conjunctions[parent] = pair
                 allowed[mid] = frontier[mid][1]
             require(pair not in approved, "duplicate physical acceptance")
             approved[pair] = (batch["packets"][row["packet"]]["commit"], row["reviewer"], review)
@@ -730,6 +752,26 @@ def validate_physical_changes(assessment, route_ids, old, updates):
     expected.update(map_version=rev["to_map_version"], assessment_state=assessment["assessment_state"],
                     assessment_date=rev["date"], scoring_revision=rev)
     increments = dict.fromkeys(route_ids, Fraction(0))
+    for parent, (route, mid) in conjunctions.items():
+        top = expected["refined_milestones"][parent]
+        node, budget = frontier[mid]
+        prior = node["routes"][route]
+        require(route in ("wilson_majorana", "adjoint_overlap") and prior["status"] == "partial"
+                and prior["closure_evidence"] and all(sources[r["source"]]["availability"] == "assessed_main"
+                                                      for r in prior["closure_evidence"])
+                and all(r["status"] != "complete" and "grade" not in r for r in node["routes"].values())
+                and top["parent_route_statuses"][route] == "partial"
+                and top["part_route_statuses"][mid][route] == top["atomic_part_route_statuses"][mid][route] == "partial"
+                and top["atomic_part_route_grades"][mid][route] == "1/2", "unexpected final-child predecessor")
+        top["part_route_statuses"][mid][route] = top["atomic_part_route_statuses"][mid][route] = "complete"
+        top["atomic_part_route_grades"][mid][route] = "1"
+        require(all(r[route] == "complete" for key in ("part_route_statuses", "atomic_part_route_statuses")
+                    for r in top[key].values()), "conjunction still has incomplete parts")
+        top["parent_route_statuses"][route] = "complete"
+        top["route_credit"][route] += budget / 2
+        top["route_credit_rational"][route] = rational(top["route_credit"][route])
+        require(top["route_credit"][route] == top["unchanged_parent_weight"], "unpaid parent weight")
+        direct[mid] = route
     for mid, route in direct.items():
         node, budget = frontier[mid]
         state = node["routes"][route]
@@ -740,7 +782,7 @@ def validate_physical_changes(assessment, route_ids, old, updates):
                         for r in node["routes"].values()), "unexpected direct predecessor or previous best grade")
         increase = budget / 2
         increments[route] += increase
-        next(g for g in expected["categories"] if g["id"] == node["category"])["scores"][route] += increase
+        next(g for g in expected["categories"] if g["id"] == mid[0])["scores"][route] += increase
         expected["route_credit_breakdown"][route]["completed_weight"] += budget
         expected["route_credit_breakdown"][route]["graded_incomplete_credit"] -= increase
         for key in ("status_counts", "atomic_status_counts"):
@@ -950,7 +992,7 @@ def validate(project, assessment, task_document, assessment_bytes, published=Fal
         canonical_pins = {"1.8.0": "physical_assessment_pin_1_8.json",
                           "1.9.0": "local_products_assessment_pin_1_9.json",
                           "1.10.0": "ordered_ward_assessment_pin_1_10.json",
-                          "1.11.0": "overlap_witness_assessment_pin_1_11.json"}
+                          "1.11.0": "overlap_mass_assessment_pin_1_11.json"}
         if assessment["map_version"] in canonical_pins:
             require(source["assessment_path"] == "n1/milestones/assessment.json"
                     and assessment_bytes == (ROOT / "n1/milestones/assessment.json").read_bytes(),
@@ -1271,6 +1313,9 @@ def render(project, assessment, task_document):
                       + (" · " + file_link(project, "n1/research/overlap_adjoint_20261205/overlap_spectrum_scope_dec25.md",
                                            pin, "Overlap interaction witness decision")
                          if "overlap_witness_update" in assessment["scoring_revision"] else "")
+                      + (" · " + file_link(project, "n1/research/overlap_adjoint_20261205/overlap_charged_scope_dec25.md",
+                                           pin, "Overlap soft-mass decision")
+                         if "overlap_mass_update" in assessment["scoring_revision"] else "")
                       + (". C14, D01, D04, D06, D07 and D10 remain incomplete." if spectral
                          else ". D03, E08 and E14–E16 remain incomplete." if ward
                          else ". The three original parent criteria remain incomplete."), "",

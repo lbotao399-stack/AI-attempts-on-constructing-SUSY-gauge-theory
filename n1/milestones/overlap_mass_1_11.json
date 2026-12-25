@@ -1,0 +1,161 @@
+{
+  "main": "fa5e0d36e373b01952b391adfb7ee3b9868d26a5",
+  "tree": "9714561c4ee496515e5411d365d5e55330766f6e",
+  "date": "2026-12-25",
+  "previous_ledger_blob": "ed978a074f44db75b15f801c5784682d527988ea",
+  "previous_assessment_blob": "5ee9b76e936572de81de118f8ea801fb58dc92d4",
+  "previous_project_blob": "a0caf1b09df0e8eb5f10a5d4d20a34f3d365c627",
+  "packets": {
+    "overlap_mass": {
+      "commit": "fa5e0d36e373b01952b391adfb7ee3b9868d26a5",
+      "pull_request": 828,
+      "sources": {
+        "check_overlap_charged_bare_dec25": {
+          "path": "n1/research/overlap_adjoint_20261205/check_overlap_charged_bare_dec25.py",
+          "blob_sha": "25998b3d16596d1073d583a506a7b859550fc133",
+          "kind": "verification_script"
+        },
+        "check_overlap_charged_residue_dec25": {
+          "path": "n1/research/overlap_adjoint_20261205/check_overlap_charged_residue_dec25.py",
+          "blob_sha": "4398d7b3399352368ca1dc33d7c50ad72fb5a2fc",
+          "kind": "verification_script"
+        },
+        "overlap_charged_action_dec25": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_charged_action_dec25.md",
+          "blob_sha": "6d9d9c3b0f2f35b0856586b211cf4c278dc2e548",
+          "kind": "proof_note"
+        },
+        "overlap_charged_ball_dec25": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_charged_ball_dec25.md",
+          "blob_sha": "9b86433e4e8de9295209f37ab5a6b33fd5ca98b6",
+          "kind": "proof_note"
+        },
+        "overlap_charged_bare_dec25": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_charged_bare_dec25.md",
+          "blob_sha": "3b8df402f7e165ad59e0ce1b47c9054cd36fc4b8",
+          "kind": "proof_note"
+        },
+        "overlap_charged_calibration_dec25": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_charged_calibration_dec25.md",
+          "blob_sha": "1df30cdd9aeed946c100088a7a406fea8ea7ccda",
+          "kind": "proof_note"
+        },
+        "overlap_charged_charge_dec25": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_charged_charge_dec25.md",
+          "blob_sha": "113d6f840526e4684b891dbfd6d36ed68a916771",
+          "kind": "proof_note"
+        },
+        "overlap_charged_checks_dec25": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_charged_checks_dec25.md",
+          "blob_sha": "87333351d7037d168a2b18492b2807722bd25220",
+          "kind": "scope_review"
+        },
+        "overlap_charged_cut_dec25": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_charged_cut_dec25.md",
+          "blob_sha": "6f9a672ef19a2b44ef173bd9d7684454c5e94f6b",
+          "kind": "proof_note"
+        },
+        "overlap_charged_distance_dec25": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_charged_distance_dec25.md",
+          "blob_sha": "b4da1230367f99c0a3d6bf0b03e654a3dda54da1",
+          "kind": "proof_note"
+        },
+        "overlap_charged_filter_dec25": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_charged_filter_dec25.md",
+          "blob_sha": "c1fffdd3ea5de8bdefdbe0e2eb94baa286c2025a",
+          "kind": "proof_note"
+        },
+        "overlap_charged_measures_dec25": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_charged_measures_dec25.md",
+          "blob_sha": "c95dc4d0c3ae2887d4650edd39ced0b3a5014bcc",
+          "kind": "proof_note"
+        },
+        "overlap_charged_minors_dec25": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_charged_minors_dec25.md",
+          "blob_sha": "fd0a24d26947f5480af426e3e9fdd890adcdca2d",
+          "kind": "proof_note"
+        },
+        "overlap_charged_powers_dec25": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_charged_powers_dec25.md",
+          "blob_sha": "0becea78f48aaa7516c8513f9be4e1d338b00cfa",
+          "kind": "proof_note"
+        },
+        "overlap_charged_refit_dec25": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_charged_refit_dec25.md",
+          "blob_sha": "9a0dc86784852ad5ebf35f0f10d4caac761ceb1d",
+          "kind": "proof_note"
+        },
+        "overlap_charged_residue_dec25": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_charged_residue_dec25.md",
+          "blob_sha": "b20784ba5ae0c2c7493fca72f976bfabae291ab4",
+          "kind": "proof_note"
+        },
+        "overlap_charged_reviews_dec25": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_charged_reviews_dec25.md",
+          "blob_sha": "f82ce986b2485cfe3459283e118f46e6d25a0e52",
+          "kind": "scope_review"
+        },
+        "overlap_charged_scalar_dec25": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_charged_scalar_dec25.md",
+          "blob_sha": "3c4ac85e8fb875b02a9c89d58229b48954abe62f",
+          "kind": "proof_note"
+        },
+        "overlap_charged_scope_dec25": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_charged_scope_dec25.md",
+          "blob_sha": "493f913abe669442878c1c990efeb570c9916ff5",
+          "kind": "scope_review"
+        },
+        "overlap_charged_slabs_dec25": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_charged_slabs_dec25.md",
+          "blob_sha": "6751b27706fd04b83f56bbcad07cdbe0afec45ed",
+          "kind": "proof_note"
+        },
+        "overlap_charged_tails_dec25": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_charged_tails_dec25.md",
+          "blob_sha": "5cb7a840c2536dbd6e95b0c3e2a541d264147750",
+          "kind": "proof_note"
+        },
+        "overlap_charged_transport_dec25": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_charged_transport_dec25.md",
+          "blob_sha": "78d58c4e625f6eebd70bb0d34e15bec3a3627bf3",
+          "kind": "proof_note"
+        }
+      }
+    }
+  },
+  "decisions": [
+    {
+      "route": "adjoint_overlap",
+      "atom": "B08.5",
+      "packet": "overlap_mass",
+      "references": [
+        "overlap_charged_calibration_dec25",
+        "overlap_charged_residue_dec25",
+        "overlap_charged_action_dec25",
+        "overlap_charged_scalar_dec25",
+        "overlap_charged_ball_dec25",
+        "overlap_charged_bare_dec25",
+        "overlap_charged_refit_dec25",
+        "overlap_charged_charge_dec25",
+        "overlap_charged_transport_dec25",
+        "overlap_charged_powers_dec25",
+        "overlap_charged_measures_dec25",
+        "overlap_charged_reviews_dec25",
+        "overlap_charged_checks_dec25"
+      ],
+      "scope_section": "1–4",
+      "reviewer": "/root/folded_review",
+      "finding": "The original normalized two-spin Ward zero on the fitted trajectory is the zero of the full local signed scalar at every retained scale. Contact removal and leg conversion precede projection of the integrated ket. Its full excitation logarithm includes every induced higher-fermion contribution. The axial quarter turn removes both same-type quadratics. The original mass has a nondegenerate response on the thermal pair of modes, including the quartic contraction in the independent local test. The two kinetic readings can be held fixed. The analytic Ward conversion is a unit near the exact root at each required regulator.",
+      "conjunction": {
+        "parent": "B08",
+        "finding": "All five parts hold together on the fitted thermal adjoint overlap trajectory. Calibration sections 1–3 reapply the original two-spin prescription, full normalized response, determinant domain, exact root and compatible interacting coupling to the same family used for the critical locality, source and soft-mass identification. The exact Ward and local zeros hold before the limits at both sink distances. The parent has no separate credit."
+      },
+      "hypotheses": [
+        "Use one full-measure target with the stated exclusions, the original collar and half overlap, periodic space, antiperiodic spin time and trivial center background. Use the fitted inverse coupling minus twice the collar slope, the prescribed wave and all current defect terms at separations one third and one third of the period. Keep the original factor of inverse microscopic spacing.",
+        "Use the weak-chart logarithm on the nonzero occupied line and the complete flagged representation elsewhere, with all ranks, six regular link derivatives, fitted physical source budgets, shared noise and mixed contacts. Use the normalized critical estimates at each fixed period with their cutoff onsets. The analytic Ward comparison can have cutoff-dependent radii because the trajectory has exact zeros."
+      ],
+      "excluded": "No equivalence of arbitrary approximate roots, uniform Ward determinant floor, general off-critical noisy continuation, volume-independent normalized estimate, sharp spectral limit, gap, supersymmetry or other-route transfer. D01.2, D02.2, C14.2 and C18 retain their remaining conditions.",
+      "next": "Control the unrestricted low physical spectrum and the normalized leading source functionals on expanding equal thermal tori."
+    }
+  ]
+}

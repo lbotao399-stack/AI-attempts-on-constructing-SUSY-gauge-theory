@@ -1179,6 +1179,19 @@ def apply_physical_decisions(ledger, plan, ids, review):
             'hypothesis_checks': entry['hypotheses'], 'excluded_claims': [entry['excluded']],
             'remaining_condition': '', 'next_action': entry['next'], 'completion_status_review': review,
         }
+        if 'conjunction' in entry:
+            # The signed decision closes the final direct child. The parent carries no grade.
+            claim = entry['conjunction']
+            parent = next(m for m in ledger['milestones'] if m['id'] == claim['parent'])
+            if (parent['routes'][route]['status'] != 'partial'
+                    or not any(child['id'] == atom for child in parent['credit_parts'])
+                    or any(child['routes'][route]['status'] != 'complete'
+                           for child, _ in part_entries(parent))):
+                raise ValueError('incomplete or unrelated parent conjunction for ' + atom)
+            parent['routes'][route] = dict(part['routes'][route], closure_note=claim['finding'],
+                                            closure_evidence=[
+                                                dict(ref, scope='Joint proof and review of all parts of ' + parent['id'])
+                                                for ref in refs])
         if atom.endswith('.1'):
             sibling = nodes[atom.rsplit('.', 1)[0] + '.2'][0]['routes'][route]
             sibling['next_action'] = entry['next']
@@ -1388,6 +1401,8 @@ WITNESS_CODE_REVIEW = {
     'path': 'n1/milestones/overlap_witness_implementation_review_1_11.md',
     'blob_sha': 'b8883d186fff6ac82280f5dbd2a3a9c158758966',
 }
+MASS_PLAN = '866ab6394305e2ca6badf076476ef6c02d3ffbff'
+MASS_CODE_REVIEW = None
 ACTIVE_ROUTES = ('wilson_majorana', 'adjoint_overlap')
 
 
@@ -1426,6 +1441,10 @@ def induction_plan():
 
 def witness_plan():
     return pinned_document(HERE / 'overlap_witness_1_11.json', WITNESS_PLAN)
+
+
+def mass_plan():
+    return pinned_document(HERE / 'overlap_mass_1_11.json', MASS_PLAN)
 
 
 def add_overlap_decision(ledger, update, name, plan_blob, scope, receipt):
@@ -1474,11 +1493,16 @@ def induction_ledger():
                                 'overlap_division_scope_dec25', INDUCTION_CODE_REVIEW)
 
 
+def witness_ledger():
+    return add_overlap_decision(induction_ledger(), witness_plan(), 'overlap_witness', WITNESS_PLAN,
+                                'overlap_spectrum_scope_dec25', WITNESS_CODE_REVIEW)
+
+
 def spectral_sources_ledger(with_proofs=True, *, references_only=False):
     if not with_proofs or references_only:
         return initial_spectral_sources_ledger(with_proofs, references_only=references_only)
-    return add_overlap_decision(induction_ledger(), witness_plan(), 'overlap_witness', WITNESS_PLAN,
-                                'overlap_spectrum_scope_dec25', WITNESS_CODE_REVIEW)
+    return add_overlap_decision(witness_ledger(), mass_plan(), 'overlap_mass', MASS_PLAN,
+                                'overlap_charged_scope_dec25', MASS_CODE_REVIEW)
 
 
 def direct_evidence_audit(ledger):
@@ -1680,6 +1704,9 @@ def validate_refinement(ledger, folder, baseline, validate_prior, read_plan, rep
             pins['verify_witness_inputs'](witness_plan())
             if WITNESS_CODE_REVIEW is not None:
                 pins['verify_review'](WITNESS_CODE_REVIEW, witness=True)
+            pins['verify_mass_inputs'](mass_plan())
+            if MASS_CODE_REVIEW is not None:
+                pins['verify_review'](MASS_CODE_REVIEW, mass=True)
             prepared = replay(references_only=True)
             check = assess_graded(prepared)
             for key in ('route_scores', 'main_only_route_scores', 'route_credit_breakdown', 'categories',
@@ -2086,7 +2113,8 @@ def render_catalog(ledger, result):
                        '[Overlap step](../research/overlap_adjoint_20261205/overlap_full_activities_scope_dec24.md) · '
                        '[Overlap trajectory](../research/overlap_adjoint_20261205/overlap_occupied_scope_dec24.md) · '
                        '[Overlap induction](../research/overlap_adjoint_20261205/overlap_division_scope_dec25.md) · '
-                       '[Overlap interaction witness](../research/overlap_adjoint_20261205/overlap_spectrum_scope_dec25.md). '
+                       '[Overlap interaction witness](../research/overlap_adjoint_20261205/overlap_spectrum_scope_dec25.md) · '
+                       '[Overlap soft mass](../research/overlap_adjoint_20261205/overlap_charged_scope_dec25.md). '
                        'Native records retain historical availability.')
         elif ledger['map_version'] == '1.10.0':
             out[-2] = ('[Frozen map 1.9.0](history/map_1_9_0/assessment.json) · '
@@ -2434,7 +2462,9 @@ def render_readme(ledger, result):
                            '[Trajectory assessment](history/map_1_11_0_trajectory/assessment.json) · '
                            '[Overlap induction](../research/overlap_adjoint_20261205/overlap_division_scope_dec25.md) · '
                            '[Induction assessment](history/map_1_11_0_induction/assessment.json) · '
-                           '[Overlap interaction witness](../research/overlap_adjoint_20261205/overlap_spectrum_scope_dec25.md)', '',
+                           '[Overlap interaction witness](../research/overlap_adjoint_20261205/overlap_spectrum_scope_dec25.md) · '
+                           '[Witness assessment](history/map_1_11_0_witness/assessment.json) · '
+                           '[Overlap soft mass](../research/overlap_adjoint_20261205/overlap_charged_scope_dec25.md)', '',
                            'All credited active records now cite a proof. The two dormant native routes '
                            'keep their historical grades and availability. The frozen direct-evidence '
                            'audit below includes empty lists in the last column. Repairs add zero points.', '',
