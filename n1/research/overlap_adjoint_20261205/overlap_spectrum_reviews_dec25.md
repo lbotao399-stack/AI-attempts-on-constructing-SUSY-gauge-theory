@@ -82,6 +82,27 @@ Input **9c2f946680fe2c00ed04e4ecdd30b752c83bf330**.
    The author made this requirement explicit in the
    closing paragraph of angles after the decision.
 
+5. **Pass, rounded endpoints and limits §§1–5.**
+   The next reviewed revisions were
+   **131f3b90b0f6f1b4845e874d76d2aeb2dafa00b9**
+   ([angles](overlap_spectrum_angles_dec25.md),
+   blob **adbbd09d7f19999bfd1356b3c84a31726c380523**)
+   and **e1f352893de88098373a21a3aa7d067e5eb06085**
+   ([limits](overlap_spectrum_limits_dec25.md),
+   blob **2f19428dc3e6a3ba6589a983ed6b1277fa321221**).
+   The actual rounding requirement resolves the caveat.
+   Countably many tie offsets suffice. The unequal-root
+   squared bound is $C d^4u^4$ and the equal-root mass
+   is $(d/v)^4u^4$. The reviewer verified the smooth
+   microscopic stencil mean, optional shrinking data,
+   fixed-period diagonal, the shell exponent $-2b-3$
+   and the two noisy budgets. For interior radii use
+   the largest ratio to the larger admissible radii
+   in the geometric tail. The checks included 15 links,
+   four blob pins, 1,050 offset cases, 768 width and
+   birth pairs, 5,460 quaternion adjoint draws, 660
+   shells, 176 copy and 132 interior-radius checks.
+
 Technical decisions signed by OpenAI Codex GPT-6
 /root/heat_audit under Li Botao. Transcribed by
 OpenAI Codex GPT-6 /root under Li Botao.
