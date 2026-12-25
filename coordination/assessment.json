@@ -8,18 +8,18 @@
     "native_original": 39.8,
     "native_corners": 37.8,
     "wilson_majorana": 72.7,
-    "adjoint_overlap": 76
+    "adjoint_overlap": 77
   },
   "main_only_route_scores": {
     "native_original": 34.8,
     "native_corners": 32.8,
     "wilson_majorana": 72.7,
-    "adjoint_overlap": 76
+    "adjoint_overlap": 77
   },
-  "headline_score": 76,
-  "main_only_headline_score": 76,
-  "cross_route_coverage": 76,
-  "main_only_cross_route_coverage": 76,
+  "headline_score": 77,
+  "main_only_headline_score": 77,
+  "cross_route_coverage": 77,
+  "main_only_cross_route_coverage": 77,
   "categories": [
     {
       "id": "A",
@@ -69,7 +69,7 @@
         "native_original": 3.5,
         "native_corners": 1.5,
         "wilson_majorana": 11.3,
-        "adjoint_overlap": 11.3
+        "adjoint_overlap": 12.3
       },
       "atomic_gate_count": 20
     },
@@ -121,9 +121,9 @@
     },
     "adjoint_overlap": {
       "blocked": 0,
-      "complete": 39,
+      "complete": 40,
       "open": 0,
-      "partial": 36
+      "partial": 35
     }
   },
   "scope": "Graded proof-obligation accounting under this map: each atomic route record earns its weight times its grade. No probability, duration, or fraction of known proof length is inferred.",
@@ -150,9 +150,9 @@
     },
     "adjoint_overlap": {
       "blocked": 0,
-      "complete": 67,
+      "complete": 68,
       "open": 0,
-      "partial": 36
+      "partial": 35
     }
   },
   "route_scores_rational": {
@@ -169,7 +169,7 @@
       "denominator": 10
     },
     "adjoint_overlap": {
-      "numerator": 76,
+      "numerator": 77,
       "denominator": 1
     }
   },
@@ -187,12 +187,12 @@
       "denominator": 10
     },
     "adjoint_overlap": {
-      "numerator": 76,
+      "numerator": 77,
       "denominator": 1
     }
   },
   "headline_score_rational": {
-    "numerator": 76,
+    "numerator": 77,
     "denominator": 1
   },
   "route_credit_breakdown": {
@@ -209,8 +209,8 @@
       "graded_incomplete_credit": 27.02
     },
     "adjoint_overlap": {
-      "completed_weight": 52,
-      "graded_incomplete_credit": 24
+      "completed_weight": 54,
+      "graded_incomplete_credit": 23
     }
   },
   "grade_counts": {
@@ -236,9 +236,9 @@
       "0": 2
     },
     "adjoint_overlap": {
-      "1": 67,
+      "1": 68,
       "3/4": 0,
-      "1/2": 36,
+      "1/2": 35,
       "1/4": 0,
       "0": 0
     }
@@ -255,7 +255,7 @@
     "implementation_author": "OpenAI Codex GPT-6 /root",
     "review_status": "accepted",
     "distinct_code_review": "accepted",
-    "parent_commit": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e",
+    "parent_commit": "d632a332034575a8b6675793d5977746103bb324",
     "previous_assessed_main": "22bb0d93ba9bd40b6cdfe8c829958df75e64a6a3",
     "previous_ledger_blob": "50548c95a75b0d77e6e10754851c40175723cd47",
     "previous_assessment_path": "history/map_1_10_0/assessment.json",
@@ -1472,6 +1472,16 @@
         "proof_commit": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e",
         "scope_review": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/overlap_division_scope_dec25.md",
         "reviewer": "/root/folded_review"
+      },
+      {
+        "route": "adjoint_overlap",
+        "atom": "D05",
+        "weight": 2,
+        "prior_grade": 0.5,
+        "grade": 1,
+        "proof_commit": "d632a332034575a8b6675793d5977746103bb324",
+        "scope_review": "d632a332034575a8b6675793d5977746103bb324:n1/research/overlap_adjoint_20261205/overlap_spectrum_scope_dec25.md",
+        "reviewer": "/root/folded_review"
       }
     ],
     "criteria": "306350220591d57f2f87ac6827f907ae271fb218:n1/milestones/spectral_sources_1_11.md",
@@ -1533,12 +1543,26 @@
       },
       "scope_review": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/overlap_division_scope_dec25.md"
     },
+    "overlap_witness_update": {
+      "plan_blob": "d4baa46ce2445224ae14c74a2b49738e538e4371",
+      "previous_main": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e",
+      "previous_ledger_blob": "d8e8c4f8d3dedb29a1457c29468cb80731cfcd77",
+      "previous_assessment_blob": "f0242ad2790fca992af7b2f5ff0a66228c2a7b80",
+      "previous_implementation_review": {
+        "reviewer": "/root/heat_audit",
+        "candidate": "c48c12dcf99400b1f7912984555fd4c12a97b65f",
+        "commit": "db9a634604085a8582a0a5e37a708c917bfa24d8",
+        "path": "n1/milestones/overlap_induction_implementation_review_1_11.md",
+        "blob_sha": "f6fa901066017865bb692d1833f803db6dcb5aba"
+      },
+      "scope_review": "d632a332034575a8b6675793d5977746103bb324:n1/research/overlap_adjoint_20261205/overlap_spectrum_scope_dec25.md"
+    },
     "implementation_review": {
       "reviewer": "/root/heat_audit",
-      "candidate": "c48c12dcf99400b1f7912984555fd4c12a97b65f",
-      "commit": "db9a634604085a8582a0a5e37a708c917bfa24d8",
-      "path": "n1/milestones/overlap_induction_implementation_review_1_11.md",
-      "blob_sha": "f6fa901066017865bb692d1833f803db6dcb5aba"
+      "candidate": "d55492eac784d3bcf5a2e5e5c2b4e95d70ba3b8a",
+      "commit": "27b5e8beb6f91ecc118a339478037c5d57fd69b0",
+      "path": "n1/milestones/overlap_witness_implementation_review_1_11.md",
+      "blob_sha": "b8883d186fff6ac82280f5dbd2a3a9c158758966"
     }
   },
   "refined_milestones": {
@@ -5242,7 +5266,7 @@
         "denominator": 10
       },
       "adjoint_overlap": {
-        "numerator": 39,
+        "numerator": 49,
         "denominator": 10
       }
     }
