@@ -101,7 +101,14 @@ limits §1 on this same list.
    $t=\lfloor(\log_L\log x_N)/8\rfloor$, including
    the incident prescriptions of raw §1. Alone,
    or with the auxiliary outputs and $A$ alone,
-   one can also use their original birth at $N$.
+   one can also use their original birth at $N$
+   **in the centered scheme of density §1**.
+   This latter option keeps the incident and
+   output subtractions on the entire open ket.
+   The raw auxiliary words with these additional
+   renormalized labels use birth at $t$. We do
+   not apply the raw comparison with a multiplier
+   of size $\exp(CV_N)$.
 
 At every fixed degree the resulting tensor of
 coefficients **converges in total variation on the
