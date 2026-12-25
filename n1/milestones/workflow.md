@@ -570,3 +570,24 @@ sole implementation receipt and canonical assessment with
 `n1/milestones/overlap_trajectory_sources_pin_1_11.json`,
 `n1/milestones/overlap_trajectory_implementation_pin_1_11.json` and
 `coordination/overlap_trajectory_assessment_pin_1_11.json`.
+
+## 21. Adjoint overlap C17 on map 1.11.0
+
+Replay §§17–20 including the [trajectory assessment](history/map_1_11_0_trajectory/assessment.json),
+[project](history/map_1_11_0_trajectory/project.json), prior ledger
+blob and each prior implementation receipt. Apply the
+[induction decision](overlap_induction_1_11.json) from
+[PR 824](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/824)
+against [C17](catalog.md#c17) under the
+[signed scope](../research/overlap_adjoint_20261205/overlap_division_scope_dec25.md).
+Verify the original weight and grade, the direct references and
+the exact restoration of the previous milestone list on reverting
+this single route decision. The ultraviolet induction controls
+the physical continuation tests. Its leading current and pair
+functional still requires a volume bound at C14.2 and C18.
+
+Follow the publication order in §§14–20. Check the source files,
+sole implementation receipt and canonical assessment with
+`n1/milestones/overlap_induction_sources_pin_1_11.json`,
+`n1/milestones/overlap_induction_implementation_pin_1_11.json` and
+`coordination/overlap_induction_assessment_pin_1_11.json`.

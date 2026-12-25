@@ -1,0 +1,269 @@
+{
+  "main": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e",
+  "tree": "ab1f3b1db98281396cb1acbe2b2f89cb9217d7e2",
+  "date": "2026-12-25",
+  "previous_ledger_blob": "83cac60ccfff3182cd289902554eede9cb2d48f9",
+  "previous_assessment_blob": "398d4f4c949fb902a0b989d48b5c7db72c8eaf6d",
+  "previous_project_blob": "d765879c4e4d7f25f3e01d02e0a63afc42345b19",
+  "packets": {
+    "overlap_induction": {
+      "commit": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e",
+      "pull_request": 824,
+      "sources": {
+        "check_overlap_division_collision_dec25": {
+          "path": "n1/research/overlap_adjoint_20261205/check_overlap_division_collision_dec25.py",
+          "blob_sha": "5fd158d5ac8d393e2b87aef7d5ee1b657f2bf699",
+          "kind": "verification_script"
+        },
+        "check_overlap_division_joint_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/check_overlap_division_joint_dec24.py",
+          "blob_sha": "d9525d79bc85854790d5aa6f262e0741f2542574",
+          "kind": "verification_script"
+        },
+        "check_overlap_division_retained_dec25": {
+          "path": "n1/research/overlap_adjoint_20261205/check_overlap_division_retained_dec25.py",
+          "blob_sha": "443f8923f3e60b6bc11c51085ae57063fae68c5e",
+          "kind": "verification_script"
+        },
+        "check_overlap_division_square_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/check_overlap_division_square_dec24.py",
+          "blob_sha": "19319c4701c77af1901ac1e397aa7073abc62a24",
+          "kind": "verification_script"
+        },
+        "overlap_division_birth_dec25": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_division_birth_dec25.md",
+          "blob_sha": "170603305e81144c98941902622042c53fb9ad61",
+          "kind": "proof_note"
+        },
+        "overlap_division_bonds_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_division_bonds_dec24.md",
+          "blob_sha": "0157b76ac8630424d3350289350ca878c2e59a84",
+          "kind": "proof_note"
+        },
+        "overlap_division_collision_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_division_collision_dec24.md",
+          "blob_sha": "ac6ed47efd644e24705294419e44df5f2dff848e",
+          "kind": "proof_note"
+        },
+        "overlap_division_combined_dec25": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_division_combined_dec25.md",
+          "blob_sha": "6fbfd53078d21ae581c696f773d0260f59936f66",
+          "kind": "proof_note"
+        },
+        "overlap_division_conditional_dec25": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_division_conditional_dec25.md",
+          "blob_sha": "4d84092270ce5f5e2ca81398c493a138155552e5",
+          "kind": "proof_note"
+        },
+        "overlap_division_connected_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_division_connected_dec24.md",
+          "blob_sha": "410a60374454c009fc491f795d845805283f7f17",
+          "kind": "proof_note"
+        },
+        "overlap_division_continuation_dec25": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_division_continuation_dec25.md",
+          "blob_sha": "bd2785fc5830c219a381d9bb9764159d89393331",
+          "kind": "proof_note"
+        },
+        "overlap_division_forest_dec25": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_division_forest_dec25.md",
+          "blob_sha": "9417225582a158e7f1eb2ebd5f8e1df18fb2499b",
+          "kind": "proof_note"
+        },
+        "overlap_division_fourier_dec25": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_division_fourier_dec25.md",
+          "blob_sha": "09baae0e88e4283b77593fab9511b444aa374ec3",
+          "kind": "proof_note"
+        },
+        "overlap_division_gauge_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_division_gauge_dec24.md",
+          "blob_sha": "92b4963a0321396d236d9174499722f4d308d2a5",
+          "kind": "proof_note"
+        },
+        "overlap_division_graphs_dec25": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_division_graphs_dec25.md",
+          "blob_sha": "aa92b448538733531227348424686c86db543746",
+          "kind": "proof_note"
+        },
+        "overlap_division_insertions_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_division_insertions_dec24.md",
+          "blob_sha": "580320f6fd4bbbce6466c0472710532b7ed59b82",
+          "kind": "proof_note"
+        },
+        "overlap_division_inverse_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_division_inverse_dec24.md",
+          "blob_sha": "f12ef0115a40495304f9fa842698258455c299b8",
+          "kind": "proof_note"
+        },
+        "overlap_division_joint_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_division_joint_dec24.md",
+          "blob_sha": "a6eabf5dfdace4684494449f516d7c7c81bdc2af",
+          "kind": "proof_note"
+        },
+        "overlap_division_linear_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_division_linear_dec24.md",
+          "blob_sha": "46cb5a1bb46922831f48fca12c52cc5c390f9c41",
+          "kind": "proof_note"
+        },
+        "overlap_division_local_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_division_local_dec24.md",
+          "blob_sha": "4eaabd8fabdb19f3d377fe7701b94e11e091efe7",
+          "kind": "proof_note"
+        },
+        "overlap_division_matching_dec25": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_division_matching_dec25.md",
+          "blob_sha": "061511da4e56bdaf8803377ff2c4d9539ff4e5ce",
+          "kind": "proof_note"
+        },
+        "overlap_division_moving_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_division_moving_dec24.md",
+          "blob_sha": "b5982635eb9b6684ffd25ef458cc7a617da4b343",
+          "kind": "proof_note"
+        },
+        "overlap_division_passage_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_division_passage_dec24.md",
+          "blob_sha": "3bd287a89c41638c7a064e2696c8ba85c6715346",
+          "kind": "proof_note"
+        },
+        "overlap_division_periods_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_division_periods_dec24.md",
+          "blob_sha": "7cbd6f78332c2ed5471bdcd5f65be475bc184f77",
+          "kind": "proof_note"
+        },
+        "overlap_division_profiles_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_division_profiles_dec24.md",
+          "blob_sha": "4944a3e51a6941f607060b420a0d189d982d270e",
+          "kind": "proof_note"
+        },
+        "overlap_division_retained_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_division_retained_dec24.md",
+          "blob_sha": "59e21bc5fe4d4585840a014a9160bcfbcc16b8d2",
+          "kind": "proof_note"
+        },
+        "overlap_division_reviews_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_division_reviews_dec24.md",
+          "blob_sha": "63a472e22259d18cf572e47aa6092058de9cc7f7",
+          "kind": "scope_review"
+        },
+        "overlap_division_reviews_dec25": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_division_reviews_dec25.md",
+          "blob_sha": "76ba51e6e7a379bfc3f7432a72e2e6c3c1c74205",
+          "kind": "scope_review"
+        },
+        "overlap_division_scalar_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_division_scalar_dec24.md",
+          "blob_sha": "ada8435b94c8e452577f8dfbb943ba1707e3d01c",
+          "kind": "proof_note"
+        },
+        "overlap_division_scope_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_division_scope_dec24.md",
+          "blob_sha": "65848aa094503fc28727e2b0f6eafbbfb6275519",
+          "kind": "scope_review"
+        },
+        "overlap_division_scope_dec25": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_division_scope_dec25.md",
+          "blob_sha": "944127c8126eb586f68d065ac89ccaacc5755a37",
+          "kind": "scope_review"
+        },
+        "overlap_division_sites_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_division_sites_dec24.md",
+          "blob_sha": "7f037e7b00c8360ffa27dfb527c7d95d375278cd",
+          "kind": "proof_note"
+        },
+        "overlap_division_small_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_division_small_dec24.md",
+          "blob_sha": "f96d956f87a57a263ab083e8f49b8460e0f8896c",
+          "kind": "proof_note"
+        },
+        "overlap_division_spectators_dec25": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_division_spectators_dec25.md",
+          "blob_sha": "aa726e6861797276d6c6cdcf47b508a14e235954",
+          "kind": "proof_note"
+        },
+        "overlap_division_square_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_division_square_dec24.md",
+          "blob_sha": "d9abbdc1ba3f43b8fa719d4d302433128f12b480",
+          "kind": "proof_note"
+        },
+        "overlap_division_target_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_division_target_dec24.md",
+          "blob_sha": "6936a3f4221a396b3ca9ba879d862c113940fb99",
+          "kind": "proof_note"
+        },
+        "overlap_division_tests_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_division_tests_dec24.md",
+          "blob_sha": "91e6fc7d795a6984db065e1c4855a78dffcd575b",
+          "kind": "proof_note"
+        },
+        "overlap_division_tower_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_division_tower_dec24.md",
+          "blob_sha": "bd5f8f401235a3ebb8aee466ad3c5df06dcf9ef4",
+          "kind": "proof_note"
+        },
+        "overlap_division_variation_dec24": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_division_variation_dec24.md",
+          "blob_sha": "f6e9d24b8419e44b639dad8bb11cff2326f6cebb",
+          "kind": "proof_note"
+        },
+        "overlap_division_widths_dec25": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_division_widths_dec25.md",
+          "blob_sha": "9bf16fb3d6a8b0ed05467a775553da470bc5698c",
+          "kind": "proof_note"
+        }
+      }
+    }
+  },
+  "decisions": [
+    {
+      "route": "adjoint_overlap",
+      "atom": "C17",
+      "packet": "overlap_induction",
+      "references": [
+        "overlap_division_continuation_dec25",
+        "overlap_division_graphs_dec25",
+        "overlap_division_widths_dec25",
+        "overlap_division_fourier_dec25",
+        "overlap_division_spectators_dec25",
+        "overlap_division_matching_dec25",
+        "overlap_division_birth_dec25",
+        "overlap_division_forest_dec25",
+        "overlap_division_combined_dec25",
+        "overlap_division_conditional_dec25",
+        "overlap_division_reviews_dec25",
+        "overlap_division_moving_dec24",
+        "overlap_division_retained_dec24",
+        "overlap_division_gauge_dec24",
+        "overlap_division_scalar_dec24",
+        "overlap_division_collision_dec24",
+        "overlap_division_connected_dec24",
+        "overlap_division_tests_dec24",
+        "overlap_division_inverse_dec24",
+        "overlap_division_linear_dec24",
+        "overlap_division_insertions_dec24",
+        "overlap_division_tower_dec24",
+        "overlap_division_joint_dec24",
+        "overlap_division_profiles_dec24",
+        "overlap_division_passage_dec24",
+        "overlap_division_bonds_dec24",
+        "overlap_division_sites_dec24",
+        "overlap_division_local_dec24",
+        "overlap_division_variation_dec24",
+        "overlap_division_square_dec24",
+        "overlap_division_target_dec24",
+        "overlap_division_periods_dec24",
+        "overlap_division_small_dec24",
+        "overlap_division_reviews_dec24",
+        "overlap_division_scope_dec24"
+      ],
+      "scope_section": "1–5",
+      "reviewer": "/root/folded_review",
+      "finding": "The full marked auxiliary integration reenters at every ultraviolet depth with the fitted massless parameters, six regular derivative orders, fixed exceptional tests and all occupied degrees. Inverse current transport, coincident pair corrections and full-diagonal scalar subtractions give summable physical remainders. The distinct measured hierarchy continues by the jointly corrected Berezin transform with actual shared noise. The tested bound includes variable gauge widths and fixed physical graphs.",
+      "hypotheses": [
+        "Use the C16 single adjoint Majorana, the original positive exponent and collar, periodic space, thermal antiperiodic spin time and bare mass zero. Keep one real terminal target outside the Ward zeros, the selected equal periods and period-dependent cutoff onsets of target section 2 and continuation section 4. Use the complex coupling and matrix domains with fixed real link charts. The fitted bare coupling may depend on the period.",
+        "Use the physical continuation norm of continuation section 3, all nested resolutions, joint contacts, saturation and both additional fixed-width fine paths. Use the prescribed compact current and pair profiles on the fixed physical ball with inverse readings, contact corrections and a shrinking birth level. Match to the microscopic restriction once in the integrated comparison. Sum the elementary error over measured depths and the other errors once per selected experiment with strictly increasing birth level."
+      ],
+      "excluded": "No volume-uniform leading current bound, unrestricted variation against arbitrary microscopic multipliers with the currents, global holomorphy of the gauge collar, unsubtracted microscopic current estimate, continuum limit, renormalized Ward normalization, supersymmetry or mass gap. C14.2 and C18 retain their volume requirement. No other route or criterion changes.",
+      "next": "Prove a bound independent of the increasing thermal period for the leading renormalized current and pair functional in continuation (4), in the original vacuum units."
+    }
+  ]
+}

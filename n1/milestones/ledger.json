@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
   "map_version": "1.11.0",
-  "assessment_date": "2026-12-24",
+  "assessment_date": "2026-12-25",
   "assessment_timezone": "UTC",
   "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
-  "assessed_main": "89c18ddf0263a58947c15cb660b36d81944c4e8b",
-  "assessed_main_tree": "ed8f4219b02eacef7db6f0cd811044521a5edb4b",
+  "assessed_main": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e",
+  "assessed_main_tree": "ab1f3b1db98281396cb1acbe2b2f89cb9217d7e2",
   "main_evidence_commits": [
     "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2",
     "a0807675f124c27be485c4fbb7f84976ba4956c5",
@@ -94,7 +94,8 @@
     "28388eed1e3e7220d1abbae897dbc5e3afb4a705",
     "011fbd4f212aa108484f4cebfe979667a53fb7ae",
     "029581715c6846f4ef5af83365bbf69eb648b214",
-    "89c18ddf0263a58947c15cb660b36d81944c4e8b"
+    "89c18ddf0263a58947c15cb660b36d81944c4e8b",
+    "ef3514424b29970c2e50f6cb9812fc42ffcdff8e"
   ],
   "assessment_updates": [
     {
@@ -19013,6 +19014,406 @@
       "availability": "assessed_main",
       "pull_request": 820,
       "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/89c18ddf0263a58947c15cb660b36d81944c4e8b/n1/research/overlap_adjoint_20261205/overlap_occupied_words_dec24.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/check_overlap_division_collision_dec25.py",
+      "blob_sha": "5fd158d5ac8d393e2b87aef7d5ee1b657f2bf699",
+      "kind": "verification_script",
+      "id": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/check_overlap_division_collision_dec25.py",
+      "commit": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e",
+      "availability": "assessed_main",
+      "pull_request": 824,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ef3514424b29970c2e50f6cb9812fc42ffcdff8e/n1/research/overlap_adjoint_20261205/check_overlap_division_collision_dec25.py"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/check_overlap_division_joint_dec24.py",
+      "blob_sha": "d9525d79bc85854790d5aa6f262e0741f2542574",
+      "kind": "verification_script",
+      "id": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/check_overlap_division_joint_dec24.py",
+      "commit": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e",
+      "availability": "assessed_main",
+      "pull_request": 824,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ef3514424b29970c2e50f6cb9812fc42ffcdff8e/n1/research/overlap_adjoint_20261205/check_overlap_division_joint_dec24.py"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/check_overlap_division_retained_dec25.py",
+      "blob_sha": "443f8923f3e60b6bc11c51085ae57063fae68c5e",
+      "kind": "verification_script",
+      "id": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/check_overlap_division_retained_dec25.py",
+      "commit": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e",
+      "availability": "assessed_main",
+      "pull_request": 824,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ef3514424b29970c2e50f6cb9812fc42ffcdff8e/n1/research/overlap_adjoint_20261205/check_overlap_division_retained_dec25.py"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/check_overlap_division_square_dec24.py",
+      "blob_sha": "19319c4701c77af1901ac1e397aa7073abc62a24",
+      "kind": "verification_script",
+      "id": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/check_overlap_division_square_dec24.py",
+      "commit": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e",
+      "availability": "assessed_main",
+      "pull_request": 824,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ef3514424b29970c2e50f6cb9812fc42ffcdff8e/n1/research/overlap_adjoint_20261205/check_overlap_division_square_dec24.py"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_division_birth_dec25.md",
+      "blob_sha": "170603305e81144c98941902622042c53fb9ad61",
+      "kind": "proof_note",
+      "id": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/overlap_division_birth_dec25.md",
+      "commit": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e",
+      "availability": "assessed_main",
+      "pull_request": 824,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ef3514424b29970c2e50f6cb9812fc42ffcdff8e/n1/research/overlap_adjoint_20261205/overlap_division_birth_dec25.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_division_bonds_dec24.md",
+      "blob_sha": "0157b76ac8630424d3350289350ca878c2e59a84",
+      "kind": "proof_note",
+      "id": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/overlap_division_bonds_dec24.md",
+      "commit": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e",
+      "availability": "assessed_main",
+      "pull_request": 824,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ef3514424b29970c2e50f6cb9812fc42ffcdff8e/n1/research/overlap_adjoint_20261205/overlap_division_bonds_dec24.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_division_collision_dec24.md",
+      "blob_sha": "ac6ed47efd644e24705294419e44df5f2dff848e",
+      "kind": "proof_note",
+      "id": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/overlap_division_collision_dec24.md",
+      "commit": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e",
+      "availability": "assessed_main",
+      "pull_request": 824,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ef3514424b29970c2e50f6cb9812fc42ffcdff8e/n1/research/overlap_adjoint_20261205/overlap_division_collision_dec24.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_division_combined_dec25.md",
+      "blob_sha": "6fbfd53078d21ae581c696f773d0260f59936f66",
+      "kind": "proof_note",
+      "id": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/overlap_division_combined_dec25.md",
+      "commit": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e",
+      "availability": "assessed_main",
+      "pull_request": 824,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ef3514424b29970c2e50f6cb9812fc42ffcdff8e/n1/research/overlap_adjoint_20261205/overlap_division_combined_dec25.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_division_conditional_dec25.md",
+      "blob_sha": "4d84092270ce5f5e2ca81398c493a138155552e5",
+      "kind": "proof_note",
+      "id": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/overlap_division_conditional_dec25.md",
+      "commit": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e",
+      "availability": "assessed_main",
+      "pull_request": 824,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ef3514424b29970c2e50f6cb9812fc42ffcdff8e/n1/research/overlap_adjoint_20261205/overlap_division_conditional_dec25.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_division_connected_dec24.md",
+      "blob_sha": "410a60374454c009fc491f795d845805283f7f17",
+      "kind": "proof_note",
+      "id": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/overlap_division_connected_dec24.md",
+      "commit": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e",
+      "availability": "assessed_main",
+      "pull_request": 824,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ef3514424b29970c2e50f6cb9812fc42ffcdff8e/n1/research/overlap_adjoint_20261205/overlap_division_connected_dec24.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_division_continuation_dec25.md",
+      "blob_sha": "bd2785fc5830c219a381d9bb9764159d89393331",
+      "kind": "proof_note",
+      "id": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/overlap_division_continuation_dec25.md",
+      "commit": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e",
+      "availability": "assessed_main",
+      "pull_request": 824,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ef3514424b29970c2e50f6cb9812fc42ffcdff8e/n1/research/overlap_adjoint_20261205/overlap_division_continuation_dec25.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_division_forest_dec25.md",
+      "blob_sha": "9417225582a158e7f1eb2ebd5f8e1df18fb2499b",
+      "kind": "proof_note",
+      "id": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/overlap_division_forest_dec25.md",
+      "commit": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e",
+      "availability": "assessed_main",
+      "pull_request": 824,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ef3514424b29970c2e50f6cb9812fc42ffcdff8e/n1/research/overlap_adjoint_20261205/overlap_division_forest_dec25.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_division_fourier_dec25.md",
+      "blob_sha": "09baae0e88e4283b77593fab9511b444aa374ec3",
+      "kind": "proof_note",
+      "id": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/overlap_division_fourier_dec25.md",
+      "commit": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e",
+      "availability": "assessed_main",
+      "pull_request": 824,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ef3514424b29970c2e50f6cb9812fc42ffcdff8e/n1/research/overlap_adjoint_20261205/overlap_division_fourier_dec25.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_division_gauge_dec24.md",
+      "blob_sha": "92b4963a0321396d236d9174499722f4d308d2a5",
+      "kind": "proof_note",
+      "id": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/overlap_division_gauge_dec24.md",
+      "commit": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e",
+      "availability": "assessed_main",
+      "pull_request": 824,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ef3514424b29970c2e50f6cb9812fc42ffcdff8e/n1/research/overlap_adjoint_20261205/overlap_division_gauge_dec24.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_division_graphs_dec25.md",
+      "blob_sha": "aa92b448538733531227348424686c86db543746",
+      "kind": "proof_note",
+      "id": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/overlap_division_graphs_dec25.md",
+      "commit": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e",
+      "availability": "assessed_main",
+      "pull_request": 824,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ef3514424b29970c2e50f6cb9812fc42ffcdff8e/n1/research/overlap_adjoint_20261205/overlap_division_graphs_dec25.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_division_insertions_dec24.md",
+      "blob_sha": "580320f6fd4bbbce6466c0472710532b7ed59b82",
+      "kind": "proof_note",
+      "id": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/overlap_division_insertions_dec24.md",
+      "commit": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e",
+      "availability": "assessed_main",
+      "pull_request": 824,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ef3514424b29970c2e50f6cb9812fc42ffcdff8e/n1/research/overlap_adjoint_20261205/overlap_division_insertions_dec24.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_division_inverse_dec24.md",
+      "blob_sha": "f12ef0115a40495304f9fa842698258455c299b8",
+      "kind": "proof_note",
+      "id": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/overlap_division_inverse_dec24.md",
+      "commit": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e",
+      "availability": "assessed_main",
+      "pull_request": 824,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ef3514424b29970c2e50f6cb9812fc42ffcdff8e/n1/research/overlap_adjoint_20261205/overlap_division_inverse_dec24.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_division_joint_dec24.md",
+      "blob_sha": "a6eabf5dfdace4684494449f516d7c7c81bdc2af",
+      "kind": "proof_note",
+      "id": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/overlap_division_joint_dec24.md",
+      "commit": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e",
+      "availability": "assessed_main",
+      "pull_request": 824,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ef3514424b29970c2e50f6cb9812fc42ffcdff8e/n1/research/overlap_adjoint_20261205/overlap_division_joint_dec24.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_division_linear_dec24.md",
+      "blob_sha": "46cb5a1bb46922831f48fca12c52cc5c390f9c41",
+      "kind": "proof_note",
+      "id": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/overlap_division_linear_dec24.md",
+      "commit": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e",
+      "availability": "assessed_main",
+      "pull_request": 824,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ef3514424b29970c2e50f6cb9812fc42ffcdff8e/n1/research/overlap_adjoint_20261205/overlap_division_linear_dec24.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_division_local_dec24.md",
+      "blob_sha": "4eaabd8fabdb19f3d377fe7701b94e11e091efe7",
+      "kind": "proof_note",
+      "id": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/overlap_division_local_dec24.md",
+      "commit": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e",
+      "availability": "assessed_main",
+      "pull_request": 824,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ef3514424b29970c2e50f6cb9812fc42ffcdff8e/n1/research/overlap_adjoint_20261205/overlap_division_local_dec24.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_division_matching_dec25.md",
+      "blob_sha": "061511da4e56bdaf8803377ff2c4d9539ff4e5ce",
+      "kind": "proof_note",
+      "id": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/overlap_division_matching_dec25.md",
+      "commit": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e",
+      "availability": "assessed_main",
+      "pull_request": 824,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ef3514424b29970c2e50f6cb9812fc42ffcdff8e/n1/research/overlap_adjoint_20261205/overlap_division_matching_dec25.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_division_moving_dec24.md",
+      "blob_sha": "b5982635eb9b6684ffd25ef458cc7a617da4b343",
+      "kind": "proof_note",
+      "id": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/overlap_division_moving_dec24.md",
+      "commit": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e",
+      "availability": "assessed_main",
+      "pull_request": 824,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ef3514424b29970c2e50f6cb9812fc42ffcdff8e/n1/research/overlap_adjoint_20261205/overlap_division_moving_dec24.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_division_passage_dec24.md",
+      "blob_sha": "3bd287a89c41638c7a064e2696c8ba85c6715346",
+      "kind": "proof_note",
+      "id": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/overlap_division_passage_dec24.md",
+      "commit": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e",
+      "availability": "assessed_main",
+      "pull_request": 824,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ef3514424b29970c2e50f6cb9812fc42ffcdff8e/n1/research/overlap_adjoint_20261205/overlap_division_passage_dec24.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_division_periods_dec24.md",
+      "blob_sha": "7cbd6f78332c2ed5471bdcd5f65be475bc184f77",
+      "kind": "proof_note",
+      "id": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/overlap_division_periods_dec24.md",
+      "commit": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e",
+      "availability": "assessed_main",
+      "pull_request": 824,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ef3514424b29970c2e50f6cb9812fc42ffcdff8e/n1/research/overlap_adjoint_20261205/overlap_division_periods_dec24.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_division_profiles_dec24.md",
+      "blob_sha": "4944a3e51a6941f607060b420a0d189d982d270e",
+      "kind": "proof_note",
+      "id": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/overlap_division_profiles_dec24.md",
+      "commit": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e",
+      "availability": "assessed_main",
+      "pull_request": 824,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ef3514424b29970c2e50f6cb9812fc42ffcdff8e/n1/research/overlap_adjoint_20261205/overlap_division_profiles_dec24.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_division_retained_dec24.md",
+      "blob_sha": "59e21bc5fe4d4585840a014a9160bcfbcc16b8d2",
+      "kind": "proof_note",
+      "id": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/overlap_division_retained_dec24.md",
+      "commit": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e",
+      "availability": "assessed_main",
+      "pull_request": 824,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ef3514424b29970c2e50f6cb9812fc42ffcdff8e/n1/research/overlap_adjoint_20261205/overlap_division_retained_dec24.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_division_reviews_dec24.md",
+      "blob_sha": "63a472e22259d18cf572e47aa6092058de9cc7f7",
+      "kind": "scope_review",
+      "id": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/overlap_division_reviews_dec24.md",
+      "commit": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e",
+      "availability": "assessed_main",
+      "pull_request": 824,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ef3514424b29970c2e50f6cb9812fc42ffcdff8e/n1/research/overlap_adjoint_20261205/overlap_division_reviews_dec24.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_division_reviews_dec25.md",
+      "blob_sha": "76ba51e6e7a379bfc3f7432a72e2e6c3c1c74205",
+      "kind": "scope_review",
+      "id": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/overlap_division_reviews_dec25.md",
+      "commit": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e",
+      "availability": "assessed_main",
+      "pull_request": 824,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ef3514424b29970c2e50f6cb9812fc42ffcdff8e/n1/research/overlap_adjoint_20261205/overlap_division_reviews_dec25.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_division_scalar_dec24.md",
+      "blob_sha": "ada8435b94c8e452577f8dfbb943ba1707e3d01c",
+      "kind": "proof_note",
+      "id": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/overlap_division_scalar_dec24.md",
+      "commit": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e",
+      "availability": "assessed_main",
+      "pull_request": 824,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ef3514424b29970c2e50f6cb9812fc42ffcdff8e/n1/research/overlap_adjoint_20261205/overlap_division_scalar_dec24.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_division_scope_dec24.md",
+      "blob_sha": "65848aa094503fc28727e2b0f6eafbbfb6275519",
+      "kind": "scope_review",
+      "id": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/overlap_division_scope_dec24.md",
+      "commit": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e",
+      "availability": "assessed_main",
+      "pull_request": 824,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ef3514424b29970c2e50f6cb9812fc42ffcdff8e/n1/research/overlap_adjoint_20261205/overlap_division_scope_dec24.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_division_scope_dec25.md",
+      "blob_sha": "944127c8126eb586f68d065ac89ccaacc5755a37",
+      "kind": "scope_review",
+      "id": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/overlap_division_scope_dec25.md",
+      "commit": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e",
+      "availability": "assessed_main",
+      "pull_request": 824,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ef3514424b29970c2e50f6cb9812fc42ffcdff8e/n1/research/overlap_adjoint_20261205/overlap_division_scope_dec25.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_division_sites_dec24.md",
+      "blob_sha": "7f037e7b00c8360ffa27dfb527c7d95d375278cd",
+      "kind": "proof_note",
+      "id": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/overlap_division_sites_dec24.md",
+      "commit": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e",
+      "availability": "assessed_main",
+      "pull_request": 824,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ef3514424b29970c2e50f6cb9812fc42ffcdff8e/n1/research/overlap_adjoint_20261205/overlap_division_sites_dec24.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_division_small_dec24.md",
+      "blob_sha": "f96d956f87a57a263ab083e8f49b8460e0f8896c",
+      "kind": "proof_note",
+      "id": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/overlap_division_small_dec24.md",
+      "commit": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e",
+      "availability": "assessed_main",
+      "pull_request": 824,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ef3514424b29970c2e50f6cb9812fc42ffcdff8e/n1/research/overlap_adjoint_20261205/overlap_division_small_dec24.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_division_spectators_dec25.md",
+      "blob_sha": "aa726e6861797276d6c6cdcf47b508a14e235954",
+      "kind": "proof_note",
+      "id": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/overlap_division_spectators_dec25.md",
+      "commit": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e",
+      "availability": "assessed_main",
+      "pull_request": 824,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ef3514424b29970c2e50f6cb9812fc42ffcdff8e/n1/research/overlap_adjoint_20261205/overlap_division_spectators_dec25.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_division_square_dec24.md",
+      "blob_sha": "d9abbdc1ba3f43b8fa719d4d302433128f12b480",
+      "kind": "proof_note",
+      "id": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/overlap_division_square_dec24.md",
+      "commit": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e",
+      "availability": "assessed_main",
+      "pull_request": 824,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ef3514424b29970c2e50f6cb9812fc42ffcdff8e/n1/research/overlap_adjoint_20261205/overlap_division_square_dec24.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_division_target_dec24.md",
+      "blob_sha": "6936a3f4221a396b3ca9ba879d862c113940fb99",
+      "kind": "proof_note",
+      "id": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/overlap_division_target_dec24.md",
+      "commit": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e",
+      "availability": "assessed_main",
+      "pull_request": 824,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ef3514424b29970c2e50f6cb9812fc42ffcdff8e/n1/research/overlap_adjoint_20261205/overlap_division_target_dec24.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_division_tests_dec24.md",
+      "blob_sha": "91e6fc7d795a6984db065e1c4855a78dffcd575b",
+      "kind": "proof_note",
+      "id": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/overlap_division_tests_dec24.md",
+      "commit": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e",
+      "availability": "assessed_main",
+      "pull_request": 824,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ef3514424b29970c2e50f6cb9812fc42ffcdff8e/n1/research/overlap_adjoint_20261205/overlap_division_tests_dec24.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_division_tower_dec24.md",
+      "blob_sha": "bd5f8f401235a3ebb8aee466ad3c5df06dcf9ef4",
+      "kind": "proof_note",
+      "id": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/overlap_division_tower_dec24.md",
+      "commit": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e",
+      "availability": "assessed_main",
+      "pull_request": 824,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ef3514424b29970c2e50f6cb9812fc42ffcdff8e/n1/research/overlap_adjoint_20261205/overlap_division_tower_dec24.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_division_variation_dec24.md",
+      "blob_sha": "f6e9d24b8419e44b639dad8bb11cff2326f6cebb",
+      "kind": "proof_note",
+      "id": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/overlap_division_variation_dec24.md",
+      "commit": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e",
+      "availability": "assessed_main",
+      "pull_request": 824,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ef3514424b29970c2e50f6cb9812fc42ffcdff8e/n1/research/overlap_adjoint_20261205/overlap_division_variation_dec24.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_division_widths_dec25.md",
+      "blob_sha": "9bf16fb3d6a8b0ed05467a775553da470bc5698c",
+      "kind": "proof_note",
+      "id": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/overlap_division_widths_dec25.md",
+      "commit": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e",
+      "availability": "assessed_main",
+      "pull_request": 824,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ef3514424b29970c2e50f6cb9812fc42ffcdff8e/n1/research/overlap_adjoint_20261205/overlap_division_widths_dec25.md"
     }
   ],
   "milestones": [
@@ -34782,41 +35183,200 @@
           "partial_status_review": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_conditional_valence_tower_dec09_scope_review.md"
         },
         "adjoint_overlap": {
-          "status": "partial",
-          "closure_note": "After all retained fermions are integrated, the normalized marked-source polynomial has one physical source radius through arbitrary finite gauge-blocking depth. The source increments are square summable in mean, and the expected norms of the conditional logarithmic drifts have a finite sum with a cutoff- and depth-independent bound.",
+          "status": "complete",
+          "closure_note": "The full marked auxiliary integration reenters at every ultraviolet depth with the fitted massless parameters, six regular derivative orders, fixed exceptional tests and all occupied degrees. Inverse current transport, coincident pair corrections and full-diagonal scalar subtractions give summable physical remainders. The distinct measured hierarchy continues by the jointly corrected Berezin transform with actual shared noise. The tested bound includes variable gauge widths and fixed physical graphs.",
           "closure_evidence": [
             {
-              "source": "d712caa70bd46cc6ddf427afa395af3f0edb82f0:n1/research/overlap_adjoint_20261205/overlap_baseline_review.md",
-              "sections": "Full independent 86-atom review",
-              "scope": "Only the frozen old-evidence baseline A01-A08 and B01 is complete."
+              "source": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/overlap_division_continuation_dec25.md",
+              "sections": "Full note",
+              "scope": "C17 only, within the specified physical family."
             },
             {
-              "source": "ab34ad288be3f76198814a383de415471c896e3c:n1/research/overlap_adjoint_20261205/conditional_valence_blocking.md",
-              "sections": "Conditional source tower and connected drift over blocking steps",
-              "scope": "After all retained fermions are integrated, the normalized marked-source polynomial has one physical source radius through arbitrary finite gauge-blocking depth. The source increments are square summable in mean, and the expected norms of the conditional logarithmic drifts have a finite sum with a cutoff- and depth-independent bound."
+              "source": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/overlap_division_graphs_dec25.md",
+              "sections": "Full note",
+              "scope": "C17 only, within the specified physical family."
             },
             {
-              "source": "ab34ad288be3f76198814a383de415471c896e3c:n1/research/overlap_adjoint_20261205/conditional_valence_blocking_review.md",
-              "sections": "Analytic review",
-              "scope": "Use the same marked dictionary throughout conditional expectation, with at most three bare same-Weyl rows, positive physical valence masses and bounded physical row spacings. The analytic reviewer contributed the conditional-log argument; the separate signed scope reviewer independently checked the martingale and connected-drift estimates."
+              "source": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/overlap_division_widths_dec25.md",
+              "sections": "Full note",
+              "scope": "C17 only, within the specified physical family."
             },
             {
-              "source": "ab34ad288be3f76198814a383de415471c896e3c:n1/research/overlap_adjoint_20261205/conditional_valence_blocking_scope_review.md",
-              "sections": "C17",
-              "scope": "After all retained fermions are integrated, the normalized marked-source polynomial has one physical source radius through arbitrary finite gauge-blocking depth. The source increments are square summable in mean, and the expected norms of the conditional logarithmic drifts have a finite sum with a cutoff- and depth-independent bound. Remaining condition: A cutoff-uniform tail-decay rate, local effective interactions, complex gauge domains, derivative losses and cumulative bounds for unrestricted external sources remain open."
+              "source": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/overlap_division_fourier_dec25.md",
+              "sections": "Full note",
+              "scope": "C17 only, within the specified physical family."
+            },
+            {
+              "source": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/overlap_division_spectators_dec25.md",
+              "sections": "Full note",
+              "scope": "C17 only, within the specified physical family."
+            },
+            {
+              "source": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/overlap_division_matching_dec25.md",
+              "sections": "Full note",
+              "scope": "C17 only, within the specified physical family."
+            },
+            {
+              "source": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/overlap_division_birth_dec25.md",
+              "sections": "Full note",
+              "scope": "C17 only, within the specified physical family."
+            },
+            {
+              "source": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/overlap_division_forest_dec25.md",
+              "sections": "Full note",
+              "scope": "C17 only, within the specified physical family."
+            },
+            {
+              "source": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/overlap_division_combined_dec25.md",
+              "sections": "Full note",
+              "scope": "C17 only, within the specified physical family."
+            },
+            {
+              "source": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/overlap_division_conditional_dec25.md",
+              "sections": "Full note",
+              "scope": "C17 only, within the specified physical family."
+            },
+            {
+              "source": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/overlap_division_reviews_dec25.md",
+              "sections": "Full note",
+              "scope": "C17 only, within the specified physical family."
+            },
+            {
+              "source": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/overlap_division_moving_dec24.md",
+              "sections": "Full note",
+              "scope": "C17 only, within the specified physical family."
+            },
+            {
+              "source": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/overlap_division_retained_dec24.md",
+              "sections": "Full note",
+              "scope": "C17 only, within the specified physical family."
+            },
+            {
+              "source": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/overlap_division_gauge_dec24.md",
+              "sections": "Full note",
+              "scope": "C17 only, within the specified physical family."
+            },
+            {
+              "source": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/overlap_division_scalar_dec24.md",
+              "sections": "Full note",
+              "scope": "C17 only, within the specified physical family."
+            },
+            {
+              "source": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/overlap_division_collision_dec24.md",
+              "sections": "Full note",
+              "scope": "C17 only, within the specified physical family."
+            },
+            {
+              "source": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/overlap_division_connected_dec24.md",
+              "sections": "Full note",
+              "scope": "C17 only, within the specified physical family."
+            },
+            {
+              "source": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/overlap_division_tests_dec24.md",
+              "sections": "Full note",
+              "scope": "C17 only, within the specified physical family."
+            },
+            {
+              "source": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/overlap_division_inverse_dec24.md",
+              "sections": "Full note",
+              "scope": "C17 only, within the specified physical family."
+            },
+            {
+              "source": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/overlap_division_linear_dec24.md",
+              "sections": "Full note",
+              "scope": "C17 only, within the specified physical family."
+            },
+            {
+              "source": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/overlap_division_insertions_dec24.md",
+              "sections": "Full note",
+              "scope": "C17 only, within the specified physical family."
+            },
+            {
+              "source": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/overlap_division_tower_dec24.md",
+              "sections": "Full note",
+              "scope": "C17 only, within the specified physical family."
+            },
+            {
+              "source": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/overlap_division_joint_dec24.md",
+              "sections": "Full note",
+              "scope": "C17 only, within the specified physical family."
+            },
+            {
+              "source": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/overlap_division_profiles_dec24.md",
+              "sections": "Full note",
+              "scope": "C17 only, within the specified physical family."
+            },
+            {
+              "source": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/overlap_division_passage_dec24.md",
+              "sections": "Full note",
+              "scope": "C17 only, within the specified physical family."
+            },
+            {
+              "source": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/overlap_division_bonds_dec24.md",
+              "sections": "Full note",
+              "scope": "C17 only, within the specified physical family."
+            },
+            {
+              "source": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/overlap_division_sites_dec24.md",
+              "sections": "Full note",
+              "scope": "C17 only, within the specified physical family."
+            },
+            {
+              "source": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/overlap_division_local_dec24.md",
+              "sections": "Full note",
+              "scope": "C17 only, within the specified physical family."
+            },
+            {
+              "source": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/overlap_division_variation_dec24.md",
+              "sections": "Full note",
+              "scope": "C17 only, within the specified physical family."
+            },
+            {
+              "source": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/overlap_division_square_dec24.md",
+              "sections": "Full note",
+              "scope": "C17 only, within the specified physical family."
+            },
+            {
+              "source": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/overlap_division_target_dec24.md",
+              "sections": "Full note",
+              "scope": "C17 only, within the specified physical family."
+            },
+            {
+              "source": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/overlap_division_periods_dec24.md",
+              "sections": "Full note",
+              "scope": "C17 only, within the specified physical family."
+            },
+            {
+              "source": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/overlap_division_small_dec24.md",
+              "sections": "Full note",
+              "scope": "C17 only, within the specified physical family."
+            },
+            {
+              "source": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/overlap_division_reviews_dec24.md",
+              "sections": "Full note",
+              "scope": "C17 only, within the specified physical family."
+            },
+            {
+              "source": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/overlap_division_scope_dec24.md",
+              "sections": "Full note",
+              "scope": "C17 only, within the specified physical family."
+            },
+            {
+              "source": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/overlap_division_scope_dec25.md",
+              "sections": "1–5",
+              "scope": "Separate assessment of adjoint_overlap C17 against the complete criterion."
             }
           ],
           "hypothesis_checks": [
-            "Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.",
-            "The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.",
-            "Use the same marked dictionary throughout conditional expectation, with at most three bare same-Weyl rows, positive physical valence masses and bounded physical row spacings. The analytic reviewer contributed the conditional-log argument; the separate signed scope reviewer independently checked the martingale and connected-drift estimates."
+            "Use the C16 single adjoint Majorana, the original positive exponent and collar, periodic space, thermal antiperiodic spin time and bare mass zero. Keep one real terminal target outside the Ward zeros, the selected equal periods and period-dependent cutoff onsets of target section 2 and continuation section 4. Use the complex coupling and matrix domains with fixed real link charts. The fitted bare coupling may depend on the period.",
+            "Use the physical continuation norm of continuation section 3, all nested resolutions, joint contacts, saturation and both additional fixed-width fine paths. Use the prescribed compact current and pair profiles on the fixed physical ball with inverse readings, contact corrections and a shrinking birth level. Match to the microscopic restriction once in the integrated comparison. Sum the elementary error over measured depths and the other errors once per selected experiment with strictly increasing birth level."
           ],
           "excluded_claims": [
-            "No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion."
+            "No volume-uniform leading current bound, unrestricted variation against arbitrary microscopic multipliers with the currents, global holomorphy of the gauge collar, unsubtracted microscopic current estimate, continuum limit, renormalized Ward normalization, supersymmetry or mass gap. C14.2 and C18 retain their volume requirement. No other route or criterion changes."
           ],
-          "next_action": "Prove quantitative scale-tail and derivative-loss estimates for the full local effective interaction.",
-          "remaining_condition": "A cutoff-uniform tail-decay rate, local effective interactions, complex gauge domains, derivative losses and cumulative bounds for unrestricted external sources remain open.",
-          "partial_status_review": "ab34ad288be3f76198814a383de415471c896e3c:n1/research/overlap_adjoint_20261205/conditional_valence_blocking_scope_review.md"
+          "remaining_condition": "",
+          "next_action": "Prove a bound independent of the increasing thermal period for the leading renormalized current and pair functional in continuation (4), in the original vacuum units.",
+          "completion_status_review": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/overlap_division_scope_dec25.md"
         }
       },
       "evidence": [
@@ -50071,13 +50631,13 @@
     "from_map_version": "1.10.0",
     "to_map_version": "1.11.0",
     "kind": "graded_spectral_sources",
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "timezone": "UTC",
     "human_operator": "Li Botao",
     "implementation_author": "OpenAI Codex GPT-6 /root",
-    "review_status": "accepted",
-    "distinct_code_review": "accepted",
-    "parent_commit": "89c18ddf0263a58947c15cb660b36d81944c4e8b",
+    "review_status": "pending",
+    "distinct_code_review": "pending",
+    "parent_commit": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e",
     "previous_assessed_main": "22bb0d93ba9bd40b6cdfe8c829958df75e64a6a3",
     "previous_ledger_blob": "50548c95a75b0d77e6e10754851c40175723cd47",
     "previous_assessment_path": "history/map_1_10_0/assessment.json",
@@ -51284,6 +51844,16 @@
         "proof_commit": "89c18ddf0263a58947c15cb660b36d81944c4e8b",
         "scope_review": "89c18ddf0263a58947c15cb660b36d81944c4e8b:n1/research/overlap_adjoint_20261205/overlap_occupied_scope_dec24.md",
         "reviewer": "/root/folded_review"
+      },
+      {
+        "route": "adjoint_overlap",
+        "atom": "C17",
+        "weight": 2,
+        "prior_grade": 0.5,
+        "grade": 1,
+        "proof_commit": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e",
+        "scope_review": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/overlap_division_scope_dec25.md",
+        "reviewer": "/root/folded_review"
       }
     ],
     "criteria": "306350220591d57f2f87ac6827f907ae271fb218:n1/milestones/spectral_sources_1_11.md",
@@ -51331,12 +51901,19 @@
       },
       "scope_review": "89c18ddf0263a58947c15cb660b36d81944c4e8b:n1/research/overlap_adjoint_20261205/overlap_occupied_scope_dec24.md"
     },
-    "implementation_review": {
-      "reviewer": "/root/heat_audit",
-      "candidate": "78df4ea17461202b6558005b1a58cba531fc73fe",
-      "commit": "4fff3e9df8774c7aa457f10952085774fa8c3de7",
-      "path": "n1/milestones/overlap_trajectory_implementation_review_1_11.md",
-      "blob_sha": "181ecd8ecb7260b568bc882353ed9330a0cddfe6"
+    "overlap_induction_update": {
+      "plan_blob": "bfeb43bdfe35c20c8b8e2ed0a64338e855418802",
+      "previous_main": "89c18ddf0263a58947c15cb660b36d81944c4e8b",
+      "previous_ledger_blob": "83cac60ccfff3182cd289902554eede9cb2d48f9",
+      "previous_assessment_blob": "398d4f4c949fb902a0b989d48b5c7db72c8eaf6d",
+      "previous_implementation_review": {
+        "reviewer": "/root/heat_audit",
+        "candidate": "78df4ea17461202b6558005b1a58cba531fc73fe",
+        "commit": "4fff3e9df8774c7aa457f10952085774fa8c3de7",
+        "path": "n1/milestones/overlap_trajectory_implementation_review_1_11.md",
+        "blob_sha": "181ecd8ecb7260b568bc882353ed9330a0cddfe6"
+      },
+      "scope_review": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e:n1/research/overlap_adjoint_20261205/overlap_division_scope_dec25.md"
     }
   },
   "scoring_revision_history": [
@@ -55482,35 +56059,21 @@
       "latest_scope_review_commit": "306350220591d57f2f87ac6827f907ae271fb218"
     },
     "adjoint_overlap": {
-      "prior_scope_before_overlap_trajectory": {
-        "prior_scope_before_overlap_step": {
-          "prior_scope_before_overlap_means": {
-            "prior_scope_before_spectral_sources": {
-              "prior_scope_before_ordered_ward": {
-                "prior_scope_before_local_products": {
-                  "prior_scope_before_edge_proof": {
-                    "prior_scope_before_physical_suppliers": {
-                      "assessed_main": "4eef54d95c2534afee3efbff966a9bdc761a4da1",
-                      "baseline_proof_commit": "0c2c072c82f4277005d65c7e01bd26b176d83e1e",
-                      "baseline_scope_review_commit": "d712caa70bd46cc6ddf427afa395af3f0edb82f0",
-                      "latest_scope_review_commit": "5b45584dced465f89efc72c79c40ca7d910d86f2",
-                      "six_gate_checkpoint_commit": "8c5e088f6f4712d30eaa44b1aa00a7413f8bbe3a",
-                      "availability_basis": "Rechecked all atomic closure evidence against assessed main and its ancestry. Every historical replacement retains the original Git blob, kind and source ID. Only availability changes. The graded scientific assessment is unchanged.",
-                      "prior_scope_before_joint60": {
-                        "assessed_main": "c055ba327f8e361718258da2a2eb31556144ff98",
-                        "baseline_proof_commit": "0c2c072c82f4277005d65c7e01bd26b176d83e1e",
-                        "baseline_scope_review_commit": "d712caa70bd46cc6ddf427afa395af3f0edb82f0",
-                        "latest_scope_review_commit": "c055ba327f8e361718258da2a2eb31556144ff98",
-                        "six_gate_checkpoint_commit": "8c5e088f6f4712d30eaa44b1aa00a7413f8bbe3a",
-                        "availability_basis": "All historical evidence and availability labels are preserved, not newly re-audited. Only the distinctly reviewed default partial E08 supplier is added from merged research PR #418. Four directly used C04/C11 suppliers retain their existing open-pull-request #268 availability and are explicit closure dependencies. Thus this result increases the reviewed score, but not the main-only score. The extensive partition lower bound is a new unscored strengthening of already-partial C18."
-                      },
-                      "prior_scope_before_main_publication": {
-                        "assessed_main": "5b45584dced465f89efc72c79c40ca7d910d86f2",
+      "prior_scope_before_overlap_induction": {
+        "prior_scope_before_overlap_trajectory": {
+          "prior_scope_before_overlap_step": {
+            "prior_scope_before_overlap_means": {
+              "prior_scope_before_spectral_sources": {
+                "prior_scope_before_ordered_ward": {
+                  "prior_scope_before_local_products": {
+                    "prior_scope_before_edge_proof": {
+                      "prior_scope_before_physical_suppliers": {
+                        "assessed_main": "4eef54d95c2534afee3efbff966a9bdc761a4da1",
                         "baseline_proof_commit": "0c2c072c82f4277005d65c7e01bd26b176d83e1e",
                         "baseline_scope_review_commit": "d712caa70bd46cc6ddf427afa395af3f0edb82f0",
                         "latest_scope_review_commit": "5b45584dced465f89efc72c79c40ca7d910d86f2",
                         "six_gate_checkpoint_commit": "8c5e088f6f4712d30eaa44b1aa00a7413f8bbe3a",
-                        "availability_basis": "All historical evidence and availability labels are preserved. Only the distinctly reviewed default partial overlap D05 complete Gaussian comparator is added from merged research PR #420. Its complete closure inputs are assessed-main evidence; the three newly registered old analytic inputs are pinned to input main 1617836c3360bdd26a4ec40f516f9c2bcb6b3332. The prior E08 record and its four historical open-pull-request inputs remain unchanged.",
+                        "availability_basis": "Rechecked all atomic closure evidence against assessed main and its ancestry. Every historical replacement retains the original Git blob, kind and source ID. Only availability changes. The graded scientific assessment is unchanged.",
                         "prior_scope_before_joint60": {
                           "assessed_main": "c055ba327f8e361718258da2a2eb31556144ff98",
                           "baseline_proof_commit": "0c2c072c82f4277005d65c7e01bd26b176d83e1e",
@@ -55518,40 +56081,59 @@
                           "latest_scope_review_commit": "c055ba327f8e361718258da2a2eb31556144ff98",
                           "six_gate_checkpoint_commit": "8c5e088f6f4712d30eaa44b1aa00a7413f8bbe3a",
                           "availability_basis": "All historical evidence and availability labels are preserved, not newly re-audited. Only the distinctly reviewed default partial E08 supplier is added from merged research PR #418. Four directly used C04/C11 suppliers retain their existing open-pull-request #268 availability and are explicit closure dependencies. Thus this result increases the reviewed score, but not the main-only score. The extensive partition lower bound is a new unscored strengthening of already-partial C18."
+                        },
+                        "prior_scope_before_main_publication": {
+                          "assessed_main": "5b45584dced465f89efc72c79c40ca7d910d86f2",
+                          "baseline_proof_commit": "0c2c072c82f4277005d65c7e01bd26b176d83e1e",
+                          "baseline_scope_review_commit": "d712caa70bd46cc6ddf427afa395af3f0edb82f0",
+                          "latest_scope_review_commit": "5b45584dced465f89efc72c79c40ca7d910d86f2",
+                          "six_gate_checkpoint_commit": "8c5e088f6f4712d30eaa44b1aa00a7413f8bbe3a",
+                          "availability_basis": "All historical evidence and availability labels are preserved. Only the distinctly reviewed default partial overlap D05 complete Gaussian comparator is added from merged research PR #420. Its complete closure inputs are assessed-main evidence; the three newly registered old analytic inputs are pinned to input main 1617836c3360bdd26a4ec40f516f9c2bcb6b3332. The prior E08 record and its four historical open-pull-request inputs remain unchanged.",
+                          "prior_scope_before_joint60": {
+                            "assessed_main": "c055ba327f8e361718258da2a2eb31556144ff98",
+                            "baseline_proof_commit": "0c2c072c82f4277005d65c7e01bd26b176d83e1e",
+                            "baseline_scope_review_commit": "d712caa70bd46cc6ddf427afa395af3f0edb82f0",
+                            "latest_scope_review_commit": "c055ba327f8e361718258da2a2eb31556144ff98",
+                            "six_gate_checkpoint_commit": "8c5e088f6f4712d30eaa44b1aa00a7413f8bbe3a",
+                            "availability_basis": "All historical evidence and availability labels are preserved, not newly re-audited. Only the distinctly reviewed default partial E08 supplier is added from merged research PR #418. Four directly used C04/C11 suppliers retain their existing open-pull-request #268 availability and are explicit closure dependencies. Thus this result increases the reviewed score, but not the main-only score. The extensive partition lower bound is a new unscored strengthening of already-partial C18."
+                          }
                         }
-                      }
+                      },
+                      "availability_basis": "Previous pins retained. New scientific closures and scope decisions on main.",
+                      "assessed_main": "923c9b4b8ed792d530da2f3397b43e5538e65b05",
+                      "latest_scope_review_commit": "923c9b4b8ed792d530da2f3397b43e5538e65b05"
                     },
                     "availability_basis": "Previous pins retained. New scientific closures and scope decisions on main.",
-                    "assessed_main": "923c9b4b8ed792d530da2f3397b43e5538e65b05",
-                    "latest_scope_review_commit": "923c9b4b8ed792d530da2f3397b43e5538e65b05"
+                    "assessed_main": "13fcf7ce8a27c521064886982a4348990b64616f",
+                    "latest_scope_review_commit": "13fcf7ce8a27c521064886982a4348990b64616f"
                   },
                   "availability_basis": "Previous pins retained. New scientific closures and scope decisions on main.",
-                  "assessed_main": "13fcf7ce8a27c521064886982a4348990b64616f",
-                  "latest_scope_review_commit": "13fcf7ce8a27c521064886982a4348990b64616f"
+                  "assessed_main": "4923f53fe34ed461f2a901c3c9ad8e4038bf50d3",
+                  "latest_scope_review_commit": "4923f53fe34ed461f2a901c3c9ad8e4038bf50d3"
                 },
                 "availability_basis": "Previous pins retained. New scientific closures and scope decisions on main.",
-                "assessed_main": "4923f53fe34ed461f2a901c3c9ad8e4038bf50d3",
-                "latest_scope_review_commit": "4923f53fe34ed461f2a901c3c9ad8e4038bf50d3"
+                "assessed_main": "22bb0d93ba9bd40b6cdfe8c829958df75e64a6a3",
+                "latest_scope_review_commit": "22bb0d93ba9bd40b6cdfe8c829958df75e64a6a3"
               },
               "availability_basis": "Previous pins retained. New scientific closures and scope decisions on main.",
-              "assessed_main": "22bb0d93ba9bd40b6cdfe8c829958df75e64a6a3",
-              "latest_scope_review_commit": "22bb0d93ba9bd40b6cdfe8c829958df75e64a6a3"
+              "assessed_main": "306350220591d57f2f87ac6827f907ae271fb218",
+              "latest_scope_review_commit": "306350220591d57f2f87ac6827f907ae271fb218"
             },
             "availability_basis": "Previous pins retained. New scientific closures and scope decisions on main.",
-            "assessed_main": "306350220591d57f2f87ac6827f907ae271fb218",
-            "latest_scope_review_commit": "306350220591d57f2f87ac6827f907ae271fb218"
+            "assessed_main": "011fbd4f212aa108484f4cebfe979667a53fb7ae",
+            "latest_scope_review_commit": "011fbd4f212aa108484f4cebfe979667a53fb7ae"
           },
           "availability_basis": "Previous pins retained. New scientific closures and scope decisions on main.",
-          "assessed_main": "011fbd4f212aa108484f4cebfe979667a53fb7ae",
-          "latest_scope_review_commit": "011fbd4f212aa108484f4cebfe979667a53fb7ae"
+          "assessed_main": "029581715c6846f4ef5af83365bbf69eb648b214",
+          "latest_scope_review_commit": "029581715c6846f4ef5af83365bbf69eb648b214"
         },
         "availability_basis": "Previous pins retained. New scientific closures and scope decisions on main.",
-        "assessed_main": "029581715c6846f4ef5af83365bbf69eb648b214",
-        "latest_scope_review_commit": "029581715c6846f4ef5af83365bbf69eb648b214"
+        "assessed_main": "89c18ddf0263a58947c15cb660b36d81944c4e8b",
+        "latest_scope_review_commit": "89c18ddf0263a58947c15cb660b36d81944c4e8b"
       },
       "availability_basis": "Previous pins retained. New scientific closures and scope decisions on main.",
-      "assessed_main": "89c18ddf0263a58947c15cb660b36d81944c4e8b",
-      "latest_scope_review_commit": "89c18ddf0263a58947c15cb660b36d81944c4e8b"
+      "assessed_main": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e",
+      "latest_scope_review_commit": "ef3514424b29970c2e50f6cb9812fc42ffcdff8e"
     }
   },
   "main_publication": {
