@@ -17003,3 +17003,34 @@ and tuned row estimate remain open. [Separate reviews](n1/research/overlap_adjoi
 No score change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 25 December 2026 UTC — Thermal marked induction through all ultraviolet depths
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
+Task overlap-adjoint-20261205. Adjoint overlap C17, C14.2 and C18.
+Li Botao, operator. OpenAI Codex GPT-6 /root. Input
+**cf07e0d144f5192c017ba32b0627d7143f8b338c**,
+with main through **6862fa76b3fe97b9fa489c8349aae86ef924d5f6**.
+
+[Continuation (1)–(5)](n1/research/overlap_adjoint_20261205/overlap_division_continuation_dec25.md)
+gives the marked step, physical tails and the measured
+source recurrence. The actual noisy hierarchy at zero
+bare mass includes [all degrees and ranks](n1/research/overlap_adjoint_20261205/overlap_division_joint_dec24.md).
+The [mixed experiment](n1/research/overlap_adjoint_20261205/overlap_division_graphs_dec25.md)
+uses shrinking current and pair stencils with the fixed
+inverse reading, incident contacts, physical scalar
+subtractions and [integrated matching](n1/research/overlap_adjoint_20261205/overlap_division_matching_dec25.md)
+to the centered microscopic prescription. It includes
+gauge averages at every measured width and two extra
+fine path prescriptions at fixed physical widths.
+
+[Technical reviews](n1/research/overlap_adjoint_20261205/overlap_division_reviews_dec25.md)
+and [distinct scientific acceptance](n1/research/overlap_adjoint_20261205/overlap_division_scope_dec25.md)
+at **554c131c4d670c47223e70f25e75e2445a1eb757** recommend
+C17 alone. The next issue is the volume price in the leading
+current functional on the original thermal law. The spatial
+spin structure differs from the November four-direction
+antiperiodic comparison. No uniform normalized volume
+estimate, continuum, supersymmetry or ledger change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
