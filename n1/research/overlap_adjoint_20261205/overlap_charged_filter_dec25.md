@@ -171,10 +171,18 @@ as in [rows (1)](overlap_spectrum_rows_dec25.md).
 For equal real filters on the two cross matches,
 (2) of measures is precisely half of the
 squared norm in (3) on those chiral blocks.
-For different filters polarize the same block
-identity. In particular all the separated
-cross terms with the unfiltered reading are
-bounded by Cauchy–Schwarz. A spectator of
+For different real even multipliers on $K$,
+use the **first** rows $(u_f,v_f)$ and
+$(u_g,v_g)$ of the corresponding two-by-two
+blocks of the scaled $K C^{-1}$. The ordered
+cross term is $u_f\bar u_g+v_f\bar v_g$
+by rows (1)–(2). Half of the full block
+inner product gives its real part, the
+symmetrized assignment. Cauchy–Schwarz on
+the first rows bounds either assignment
+including one unfiltered reading. Complex
+linear combinations follow by linearity
+on the separate matches. A spectator of
 modulus at most one or a bounded joint weight
 in the two positions multiplies this bound by
 at most its supremum. On singular fields only
