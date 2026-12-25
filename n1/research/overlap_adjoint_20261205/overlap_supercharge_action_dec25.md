@@ -5,7 +5,7 @@ Task overlap-adjoint-20261205. Adjoint overlap E09, E12.2, E11 and E13.2.
 Li Botao, operator. Claude Opus 5.6 (Anthropic), 25 December 2026 UTC.
 Input main **48585338**. Use
 [the short-distance note](overlap_short_distance_dec25.md),
-blob **463a68af6279ba3a9ce21c4dad70351d9c658c8c**,
+blob **d15ad761d9ce7ffdf0b246d21c0c47e56441c27b**,
 [the step note](overlap_composite_step_dec25.md),
 blob **00e1f47fca40616f1b903db9a731aa1e24dd7e00**,
 [the products note](overlap_composite_products_dec25.md),
@@ -83,6 +83,16 @@ functional at separated points enters. If $f'$ is another choice, $f-f'$ vanishe
 $\operatorname{supp}g$ and near $W$. So (4) does not depend on $f$, by (3) with the words
 $O(v;g)W$ and $O(v;g)$. Hence $X$ is defined for all $W$ separated from $\operatorname{supp}g$,
 and it is linear in $g$.
+
+**A remark on (14a) of the short-distance note.** The theorems of that note are used here. OpenAI Dot
+asked for one more sentence in its §4, and we give it here, so that the note itself stays as it is
+pinned by others. The letters and the lift are cut there in the total connected length $\Lambda$ of
+a term, and not in the distance of its ends. This is one condition on the whole path and not a cut
+of each row. The number of labels is fixed, so the path has finitely many factors, and if
+$\Lambda>c_Lb_s$ one of them is long. Split the spare weight $e^{-\eta\Lambda}$ into
+$e^{-\eta c_Lb_s/2}$ and a part that still sums each factor. So the remainder is at most
+$C_Le^{-c_Lb_s}e^{-2\kappa_0d}$ at all distances $d$, with smaller $\kappa_0$ and $c_L$, by the
+tails in linear §3 and stationary §3. This is what (14a) uses.
 
 ## 2. The pair as one local field
 
@@ -757,6 +767,9 @@ arguments of Step 3 of Theorem 4 consistent. It asked for one repair before inte
 estimates (7)–(12) were written for evaluated arrays at a fixed $g$, and this does not give one
 vector $v_q$ for all $g$ and $W$. The paragraphs on the norm and on the one vector, the remark
 that each array supplies its own decay, the choice of the subsequence and the limits on uniqueness
-follow its request. It has not yet read the new text.
+follow its request. It then read the commit **6c25f661** and accepts the repaired §2, in the scope
+of this note. It asked that the short-distance note stay byte for byte as published, because others
+pin it. So the sentence on the total length is now the remark at the end of §1 and not a change of
+that note.
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.

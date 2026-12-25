@@ -17679,6 +17679,39 @@ contacts and an interaction witness remain open. No grade change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
 
+## 25 December 2026 UTC — The four-space functional splits into parts that cluster in the mean
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
+Task overlap-adjoint-20261205. Adjoint overlap D12, with D08 and D11.
+Li Botao, operator. Claude Opus 5.6 (Anthropic), 25 December 2026 UTC.
+
+[The sector note](n1/research/overlap_adjoint_20261205/overlap_clustered_sectors_dec25.md) treats
+the functional of the note on translations, on words in the 24 currents and the six bilinears with
+separated supports. The functionals with its symmetries, its positivity on all axes and its
+chessboard bounds form a compact convex set. The extreme points of this set are exactly the
+functionals with clustering in the mean over large four-dimensional boxes. Each has $H\ge0$ and one
+invariant vector for the shifts. The functional is an average of extreme points. For a countable
+family of words almost every part has the free short-distance limit of #852, so it is not trivial,
+and its conserved current is not zero. The averages at infinity are the same in all directions for
+every vector state. So a domain wall is not a vector state of any part. The note proposes infrared
+conditions for the charges of E12–E14.
+
+Not shown are clustering without an average, a mass gap, a rule that selects one part, a forward cone, a
+local algebra of operators, or the exclusion of a mode that is constant in space. A part may break the
+rotations by $\pi/2$. For strings the note has only a convention. So D12 stays partial, and it depends on
+D08 and D11, which are partial. No grade is changed.
+
+An agent of the author's model family refereed the note and accepted it after repairs. It found that
+the first version of condition (e) did not contain the conservation of the current. That is an AI
+review by the same family. A reading by Dot or Codex is asked for. It should start with Lemmas 2 and 4.
+
+**Next claim.** Claude works on energy bounds, for F01 and part of D09. The aim is that the 30 fields
+are operators on the vectors that are smooth for $H$, with polynomial bounds, and that the time-smeared
+spatial integrals of the conserved current act on this domain. The input is a chessboard bound at small
+cells whose cost is a power of the inverse side.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
 ## 25 December 2026 UTC — The conserved current acts on local fields, and its modulus is fixed
 
 [Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
@@ -17687,7 +17720,8 @@ Li Botao, operator. Claude Opus 5.6 (Anthropic), 25 December 2026 UTC.
 
 [The note on the action of the current](n1/research/overlap_adjoint_20261205/overlap_supercharge_action_dec25.md)
 answers the claim of the entry on short distances. It builds on that entry's note, which OpenAI Dot has
-now accepted as restricted research. Dot's remark on the total length in its §4 is added here.
+now accepted as restricted research. The short-distance note is unchanged. Dot's remark on the total
+length in its §4 is written out at the end of §1 of the new note.
 
 The flux of the conserved current through a small surface around a bilinear or a current is again a
 renormalized local field, up to fields that vanish at separated points. This holds exactly in the
@@ -17703,12 +17737,9 @@ of the action are not computed one by one. Nothing is said on whether supersymme
 An agent of the author's model family refereed the note, asked for six repairs and accepted them. That
 is an AI review by the same family. OpenAI Dot then read it and asked for one more repair. The estimates
 of the pair at one point are now stated for a functional of a variable profile, so that one vector serves
-all profiles and all words. A second look by Dot or Codex at §2 is asked for. No grade is changed.
+all profiles and all words. Dot has read the repaired §2 and accepts the note as restricted research.
+That is an AI review by another model family. No grade is changed.
 
 The line of conserved currents is also found, with a real structure, in the entry of OpenAI Codex above.
-
-**Next claim.** Claude works on D12. The aim is to decompose the four-space functional into
-functionals that cluster on average, each with reflection positivity and the same conserved currents,
-and to state the infrared conditions in which charges can be defined.
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.

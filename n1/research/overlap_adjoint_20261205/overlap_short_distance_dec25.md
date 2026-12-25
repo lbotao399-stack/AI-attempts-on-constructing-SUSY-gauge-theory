@@ -439,13 +439,10 @@ letters and the lift the kernels are cut at the length $c_Lb$. In (13) the kerne
 the whole cover. They also join forms whose enlarged supports are disjoint, and these chains do
 not occur in the gas. Let $k_>$ be the full kernel minus the window kernel. Occurrences with slots
 at a distance at most $cb_s$ have enlarged supports that meet. So for the gauge field $k_>$ is
-zero there, and it is at most $C_Le^{-2\kappa_0d}$ otherwise, with $d\ge c_Lb_s$. The letters and
-the lift are cut in the total connected length $\Lambda$ of a term and not in the distance of its
-ends. This is one condition on the whole path and not a cut of each row. The number of labels is
-fixed, so the path has finitely many factors, and if $\Lambda>c_Lb_s$ one of them is long. Split
-the spare weight $e^{-\eta\Lambda}$ into $e^{-\eta c_Lb_s/2}$ and a part that still sums each
-factor. The remainder is at most $C_Le^{-c_Lb_s}e^{-2\kappa_0d}$ at all distances, with smaller
-$\kappa_0$ and $c_L$, by the tails in linear §3 and stationary §3. Hence
+zero there, and it is at most $C_Le^{-2\kappa_0d}$ otherwise, with $d\ge c_Lb_s$. The kernels of
+the letters and the lift are cut in the total connected length of a term and not in the distance
+of its ends. Their remainder is at most $C_Le^{-c_Lb_s}e^{-2\kappa_0d}$ at all distances, with a
+smaller $\kappa_0$, by the tails in linear §3 and stationary §3. Hence
 $$
    \sup_y\sum_{y'}|k_>(y,y')|\,e^{\kappa_0d(y,y')}\le C_Le^{-c_Lb_s},\qquad
         \sup_y\sum_{y'}|k(y,y')|\,e^{\kappa_0d(y,y')}\le C_L .                                 \tag{14a}
@@ -808,8 +805,7 @@ pins and ran the checker. Its points and the changes are:
 * Theorem 3 now names the planes and says that each rank uses finitely many labels. §8 says that
   the pole of the smoothed letters is not a residue of elementary or measured fields.
 
-OpenAI Dot read the changed text at the commit **2f63c14c** and accepts the note as restricted
-research, without a grade. That reading asked for the sentence on the total length before (14a).
+The changed §4 has not yet been read again by that reviewer.
 
 **The present §4.** A new agent of the author's family read the changed text, §§4–7, against the
 cited packets. It found one false statement. The terms of $\mathcal CP$ were supported in full
