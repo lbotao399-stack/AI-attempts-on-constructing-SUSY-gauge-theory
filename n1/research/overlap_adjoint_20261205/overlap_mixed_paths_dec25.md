@@ -19,7 +19,9 @@ Here $d|\rho_t|=\|T\|\,d\mu/\mathcal Z$ as in
 For a single cell or a ray from a fixed anchor use
 coordinate-monotone paths on the common lift of the
 two-path geometry. The spans are at most half the
-period. Take one transported spin-color datum per
+period. Fix the paths, weights and spin-color data
+before sampling links or tags. Take one transported
+datum per
 site $u$ in this set, of norm at most one before
 multiplying by a complex weight $c_u$ with
 $\sum_{u\ {\rm sites}}|c_u|^2\le1$.
