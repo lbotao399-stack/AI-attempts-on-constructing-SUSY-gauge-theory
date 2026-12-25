@@ -65,8 +65,8 @@ $|\beta_j-c_j|<3r_j$ of trajectory §2, with
 $r_j=x_j/(1+\log x_j)^{30}$ **in this paragraph**.
 The estimates for their input and the holomorphic
 solution at $|\delta|<r_0/8$ are those of trajectory
-(4)–(6). They extend to the following local marked
-operations. At all steps.
+(4)–(6). The same parameter domains apply
+at every step of the local marked integration.
 
 1. Retain the real bond and Lie variables, including
    integration boundaries, tag laws and test sets
@@ -321,14 +321,22 @@ a continuation norm in terms of physical tests.
   of lists use that very union as a test.
   In particular there is no product of
   single-step norm constants.
-* In this description ordinary tags at the
-  current level test the unintegrated
-  Grassmann density. At each finite cutoff
-  an arbitrary slot can be selected with a
-  nonzero scalar multiple by joint (1);
-  products with separate variables read every
-  complementary coefficient with the actual
-  Berezin sign. On gauge links of unresolved
+* To specify the unintegrated Grassmann
+  representative introduce fresh independent
+  coordinate sources $\eta$ at the current
+  measured level, before smearing. Use the
+  inverse Berezin transform of the **jointly
+  corrected** source polynomial, including
+  the removal of contacts incident on the
+  $B_t$ letters of the current and pair
+  insertions. At each finite cutoff joint (1)
+  permits a nonzero multiple of every slot.
+  Products of these new variables read all
+  complementary coefficients with the Berezin
+  sign. Multiplying an old marked density
+  by raw fields without the new mixed
+  subtraction would in general read different
+  coefficients. On gauge links of unresolved
   widths the norm distinguishes precisely the
   readings of the indicated tests. Equivalently
   take the quotient by equality of all these
@@ -337,6 +345,34 @@ a continuation norm in terms of physical tests.
   This is not a bound on the sum of unscaled
   coordinate variations against arbitrary
   cutoff-dependent microscopic gauge functions.
+
+In detail, let $P_k(\eta)$ denote this
+polynomial measure on the retained links
+for fixed earlier lists. For the next
+measured coisometry $Q'$ at those links
+and the next link map $\pi$, with fresh
+coordinate vector $\eta'$ on its output,
+$$
+ P_{k+1}(\eta')=
+      \exp\big({\eta'}^T C_{k+1}^{-1}\eta'/6\big)\,
+           \pi_*\!\left[P_k({Q'}^T\eta'/\sqrt3)\right].
+$$
+Indeed the independent new noise has
+covariance $-C_{k+1}^{-1}/3$ and the left
+source exponent uses minus half the covariance.
+Every previous noise and every contact with
+an old slot is transmitted by the linear
+part. In particular the removed cross
+contact with the auxiliary $B_t$ row is
+linear on the new source leg, so it obeys
+the identical pullback. The $Q'$ inside
+the image is evaluated before pushing.
+If the fresh coordinate is also an observed
+tag use the sum of that tag and the proxy
+for the next step, keeping both variables
+in the mixed products. This proves the stated
+continuation rule on the full coefficient
+measure for any later list.
 
 Here is an explicit representative and its
 bound. Use the marked occupied history at $t$
@@ -448,8 +484,8 @@ specified earlier lists within the budgets,
 $$
  \begin{aligned}
  \|\text{joint readings}\|_{\rm cont}
-       &\le C \|F_N\|_{\rm phys}+\mathcal R_N,\\
- \|F_N\|_{\rm phys}
+       &\le C\sup_{\rm lists}\|F_N\|_{\rm phys}+\mathcal R_N,\\
+ \sup_{\rm lists}\|F_N\|_{\rm phys}
        &\le \exp\{C_B r^2+(M+w_0+C K r)V_0\},\\
  \mathcal R_N
        &\le C\{ a^{\varepsilon/2}+L^{-N/12}
@@ -457,7 +493,9 @@ $$
  \end{aligned}
 $$
 Here $F_N$ is the renormalized microscopic
-current and pair restriction. The middle
+current and pair restriction. The supremum
+includes all permitted current and pair
+continuations within the budgets. The middle
 line is scalar (7). The leading multiplier
 in graphs (1) has bounded norm by the orbit
 estimate there. On half radii the degree
