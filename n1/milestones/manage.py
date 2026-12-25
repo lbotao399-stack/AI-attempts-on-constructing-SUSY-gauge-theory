@@ -1381,7 +1381,13 @@ INDUCTION_CODE_REVIEW = {
     'blob_sha': 'f6fa901066017865bb692d1833f803db6dcb5aba',
 }
 WITNESS_PLAN = 'd4baa46ce2445224ae14c74a2b49738e538e4371'
-WITNESS_CODE_REVIEW = None
+WITNESS_CODE_REVIEW = {
+    'reviewer': '/root/heat_audit',
+    'candidate': 'd55492eac784d3bcf5a2e5e5c2b4e95d70ba3b8a',
+    'commit': '27b5e8beb6f91ecc118a339478037c5d57fd69b0',
+    'path': 'n1/milestones/overlap_witness_implementation_review_1_11.md',
+    'blob_sha': 'b8883d186fff6ac82280f5dbd2a3a9c158758966',
+}
 ACTIVE_ROUTES = ('wilson_majorana', 'adjoint_overlap')
 
 
