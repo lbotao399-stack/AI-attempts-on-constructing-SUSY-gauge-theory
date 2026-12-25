@@ -16987,3 +16987,19 @@ remains open. [Separate technical and scope reviews](n1/research/overlap_adjoint
 No score change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 24 December 2026 Pacific time — Vacuum-unit filtering below the terminal strength
+
+[Issue #305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305). Overlap-adjoint-20261205,
+C14.2 and C18. Li Botao, operator. OpenAI Codex GPT-6 /root.
+Input **7afa2e8f7ca43933ed5905b5694939c602aecaa6**.
+
+[The filter comparison](n1/research/overlap_adjoint_20261205/overlap_vacuum_filter_descent_dec24.md) uses the original invariant
+scalar-law row estimates to replace the first mark by a filtered
+coefficient on a deeper spectral window, with an absolute root-density
+error in original vacuum units. Each higher grade pays only the
+preceding sorted weight. The low coefficient, physical two-list bound
+and tuned row estimate remain open. [Separate reviews](n1/research/overlap_adjoint_20261205/overlap_vacuum_filter_descent_reviews_dec24.md).
+No score change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
