@@ -268,12 +268,17 @@ does not assert a period-independent normalized
 radius or a bound on unrestricted unrenormalized
 contact derivatives.
 
-For (4) of action the line is nonzero
-**throughout the local disk**, prior to
-terminal division. In the weak chart the
-same proof writes it as the exponential of
-its unmarked scalar plus the extracted and
-remaining scalar increments to that level.
+At every held output $s<N$ the line in
+(4) of action is nonzero **throughout the
+local disk**, prior to terminal division.
+In the weak chart the same proof writes
+it as the exponential of its unmarked
+scalar plus the extracted and remaining
+scalar increments to that level. At the
+raw end $s=N$ the exponential in §1
+still acts by the original $X$ operators.
+Its separate line and logarithm are
+computed in [bare §1](overlap_charged_bare_dec25.md).
 The complete projected logarithm is the
 retained graph plus all projected positive
 degrees, now at this mass. Its estimates
