@@ -1,0 +1,113 @@
+{
+  "main": "99fabaa6358c94d304ef8b7bf80f935106373b6e",
+  "tree": "acc4f8e6dafb7391e4d7aef7ab43e9a44a97ed4c",
+  "date": "2026-12-25",
+  "previous_ledger_blob": "054516dca5c686a4927b270c4a219d5bd61972e5",
+  "previous_assessment_blob": "970a655d1c61d852817b7330bcefaf6e34ab3894",
+  "previous_project_blob": "7e59d279eb7c8339350e690d5ddb4d390d27285c",
+  "packets": {
+    "overlap_mixed": {
+      "commit": "99fabaa6358c94d304ef8b7bf80f935106373b6e",
+      "pull_request": 830,
+      "sources": {
+        "check_overlap_mixed_equation_dec25": {
+          "path": "n1/research/overlap_adjoint_20261205/check_overlap_mixed_equation_dec25.py",
+          "blob_sha": "9dcef5e59d449a785be75f6afe1da1becbb44d48",
+          "kind": "verification_script"
+        },
+        "check_overlap_mixed_family_dec25": {
+          "path": "n1/research/overlap_adjoint_20261205/check_overlap_mixed_family_dec25.py",
+          "blob_sha": "5380887e8fc677755c756989c36ca374968e6e1b",
+          "kind": "verification_script"
+        },
+        "overlap_mixed_density_dec25": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_mixed_density_dec25.md",
+          "blob_sha": "d9614d156fe8705e2ec60d5159c7d216ebeb1789",
+          "kind": "proof_note"
+        },
+        "overlap_mixed_equation_dec25": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_mixed_equation_dec25.md",
+          "blob_sha": "4a83a8df65cebcd6310bcd956844edea0a6ed042",
+          "kind": "proof_note"
+        },
+        "overlap_mixed_expanding_dec25": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_mixed_expanding_dec25.md",
+          "blob_sha": "b94e7cdd3daca0583b8e50e49361dd81709a7269",
+          "kind": "proof_note"
+        },
+        "overlap_mixed_family_dec25": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_mixed_family_dec25.md",
+          "blob_sha": "5f0685ba0bccbb970885783c60819db6a08d3579",
+          "kind": "proof_note"
+        },
+        "overlap_mixed_local_dec25": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_mixed_local_dec25.md",
+          "blob_sha": "ee580bd14008d212d859b2cb245fc6e5402b19e1",
+          "kind": "proof_note"
+        },
+        "overlap_mixed_paths_dec25": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_mixed_paths_dec25.md",
+          "blob_sha": "45a79a6b430eff2569d2182a52bee70a07ece9bd",
+          "kind": "proof_note"
+        },
+        "overlap_mixed_raw_dec25": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_mixed_raw_dec25.md",
+          "blob_sha": "1472d13a89cda7dab7835c9006bd6b5e504d0ebb",
+          "kind": "proof_note"
+        },
+        "overlap_mixed_reviews_dec25": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_mixed_reviews_dec25.md",
+          "blob_sha": "2c279ca0db6c67ffb631b6376acbdea20ffed04b",
+          "kind": "scope_review"
+        },
+        "overlap_mixed_saturation_dec25": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_mixed_saturation_dec25.md",
+          "blob_sha": "1972710290d70692250ab243de52412510168aec",
+          "kind": "proof_note"
+        },
+        "overlap_mixed_scope_dec25": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_mixed_scope_dec25.md",
+          "blob_sha": "0286e2d3c7a541324bbac4da1cc807e8d6eb5dcf",
+          "kind": "scope_review"
+        },
+        "overlap_mixed_sewing_dec25": {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_mixed_sewing_dec25.md",
+          "blob_sha": "0d6a9488e23f5b1585c1c9d9ba3f6696eb0f895e",
+          "kind": "proof_note"
+        }
+      }
+    }
+  },
+  "decisions": [
+    {
+      "route": "adjoint_overlap",
+      "atom": "D02.2",
+      "packet": "overlap_mixed",
+      "references": [
+        "overlap_mixed_equation_dec25",
+        "overlap_mixed_local_dec25",
+        "overlap_mixed_paths_dec25",
+        "overlap_mixed_raw_dec25",
+        "overlap_mixed_density_dec25",
+        "overlap_mixed_sewing_dec25",
+        "overlap_mixed_family_dec25",
+        "overlap_mixed_saturation_dec25",
+        "overlap_mixed_expanding_dec25",
+        "overlap_mixed_reviews_dec25"
+      ],
+      "scope_section": "1–4",
+      "reviewer": "/root/folded_review",
+      "finding": "Every fixed joint physical gauge and gluino coefficient converges on one subsequence of the fitted thermal trajectory. The entire open ket converges in variation on the measured graph and retained history before evaluation on bounded gauge-dependent rows at multiple resolutions. The full mixed equation contact is restored before slot selection. The ordered kernel determinant includes accidental zeros and four bare saturating rows. The proof gives explicit degree, test and period bounds including coincidences.",
+      "conjunction": {
+        "parent": "D02",
+        "finding": "All three clauses hold together on the fitted massless sequence. In addition to the full fixed-period result the unmodified elementary family has compact-test bounds and limits on simultaneous expanding thermal boxes, with common gauge subdivisions, shared births, both chiralities, the nonzero mixed determinant, ordinary surplus and separated odd cancellation. D02.1 and D02.2 agree on their common unmodified domain. The parent carries no extra credit."
+      },
+      "hypotheses": [
+        "Use the original thermal adjoint half overlap, periodic space, antiperiodic spin time and the normalized single Majorana integral at bare mass zero with the common real coupling target. Keep all ranks, physical row dilations, prescribed equation subtraction, measured paths and shared histories. Use the variation estimate before projecting the elementary and observed coefficients by index.",
+        "Take fixed physical periods and observing levels with their explicit onsets and volume cost. In the extra renormalized family use the prescribed later birth for joint raw words. The optional microscopic birth alone or with the auxiliary observations retains its centered scheme. Use the common growing-period diagonal for compact elementary tests."
+      ],
+      "excluded": "No arbitrary moving microscopic graph limit, isolated selected equation pairing, sharp physical spectral control, general local composite extension, full adjoint identity or volume-uniform auxiliary and current hierarchy. No positivity, gap, supersymmetry or other-route award.",
+      "next": "Control the shrinking physical spectral windows and remove the extensive loss for normalized physical insertions on expanding equal thermal tori."
+    }
+  ]
+}

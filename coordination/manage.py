@@ -666,7 +666,10 @@ def validate_refined_assessment(assessment, route_ids, prior, version, name, rec
         overlap_update(folder, expected, updates, name="overlap_mass", archive="witness", receipt="witness",
                        digest="866ab6394305e2ca6badf076476ef6c02d3ffbff",
                        scope_path="overlap_charged_scope_dec25.md")
-        receipt, reviewer = "mass", "/root/heat_audit"
+        overlap_update(folder, expected, updates, name="overlap_mixed", archive="mass", receipt="mass",
+                       digest="8204cd05c75cabe04be225227e941c1f492ad368",
+                       scope_path="overlap_mixed_scope_dec25.md")
+        receipt, reviewer = "mixed", "/root/heat_audit"
     if reviewed:
         record = rev.get("implementation_review")
         require(isinstance(record, dict) and set(record) == {"reviewer", "candidate", "path", "commit", "blob_sha"}
@@ -992,7 +995,7 @@ def validate(project, assessment, task_document, assessment_bytes, published=Fal
         canonical_pins = {"1.8.0": "physical_assessment_pin_1_8.json",
                           "1.9.0": "local_products_assessment_pin_1_9.json",
                           "1.10.0": "ordered_ward_assessment_pin_1_10.json",
-                          "1.11.0": "overlap_mass_assessment_pin_1_11.json"}
+                          "1.11.0": "overlap_mixed_assessment_pin_1_11.json"}
         if assessment["map_version"] in canonical_pins:
             require(source["assessment_path"] == "n1/milestones/assessment.json"
                     and assessment_bytes == (ROOT / "n1/milestones/assessment.json").read_bytes(),
@@ -1316,6 +1319,9 @@ def render(project, assessment, task_document):
                       + (" · " + file_link(project, "n1/research/overlap_adjoint_20261205/overlap_charged_scope_dec25.md",
                                            pin, "Overlap soft-mass decision")
                          if "overlap_mass_update" in assessment["scoring_revision"] else "")
+                      + (" · " + file_link(project, "n1/research/overlap_adjoint_20261205/overlap_mixed_scope_dec25.md",
+                                           pin, "Overlap joint coefficient decision")
+                         if "overlap_mixed_update" in assessment["scoring_revision"] else "")
                       + (". C14, D01, D04, D06, D07 and D10 remain incomplete." if spectral
                          else ". D03, E08 and E14–E16 remain incomplete." if ward
                          else ". The three original parent criteria remain incomplete."), "",
