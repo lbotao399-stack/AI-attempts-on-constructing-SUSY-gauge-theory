@@ -497,6 +497,20 @@ class SpectralSources(unittest.TestCase):
             with self.subTest(key=key), self.assertRaises(ValueError):
                 pins.verify_trajectory_inputs(dict(self.trajectory, **{key: "a"*40}))
 
+    def test_tree_entries_consume_every_record(self):
+        blob = bytes(range(20))
+        first = b"40000 a\0" + blob
+        other = b"100644 a b\0" + blob[::-1]
+        last = b"100644 z\0" + b"\0"*20
+        raw = first + other + last
+        self.assertEqual(pins.tree_entry(raw, "a"), (b"40000", blob.hex()))
+        self.assertEqual(pins.tree_entry(raw, "a b"), (b"100644", blob[::-1].hex()))
+        self.assertEqual(pins.tree_entry(raw, "z"), (b"100644", "00"*20))
+        for bad in [b"", other, raw + first, raw + b"1\0" + blob, raw + b"1 \0" + blob,
+                    *(raw + other[:i] for i in range(1, len(other)))]:
+            with self.subTest(size=len(bad)), self.assertRaises(ValueError):
+                pins.tree_entry(bad, "a")
+
     def test_trajectory_publication_and_induction_sources(self):
         self.assertEqual(manager.assess(self.fitted), self.fourth)
         for doc, key in [(self.fitted, "previous_ledger_blob"), (self.fourth, "previous_assessment_blob")]:

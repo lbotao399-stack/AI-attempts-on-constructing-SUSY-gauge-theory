@@ -35,14 +35,18 @@ def object_id(kind, raw):
 def tree_entry(raw, name):
     """Git tree records have a mode, space, basename, NUL and 20 raw object bytes."""
     found = []
-    while raw:
-        header, nul, rest = raw.partition(b'\0')
-        mode, space, entry = header.partition(b' ')
-        if not (nul and space and entry and len(rest) >= 20):
+    offset = 0
+    wanted = name.encode()
+    while offset < len(raw):
+        end = raw.find(b'\0', offset)
+        if end < 0 or end + 21 > len(raw):
             raise ValueError('invalid Git tree')
-        if entry == name.encode():
-            found.append((mode, rest[:20].hex()))
-        raw = rest[20:]
+        mode, space, entry = raw[offset:end].partition(b' ')
+        if not (space and entry):
+            raise ValueError('invalid Git tree')
+        if entry == wanted:
+            found.append((mode, raw[end + 1:end + 21].hex()))
+        offset = end + 21
     if len(found) != 1:
         raise ValueError('missing or duplicate Git path entry: ' + name)
     return found[0]
