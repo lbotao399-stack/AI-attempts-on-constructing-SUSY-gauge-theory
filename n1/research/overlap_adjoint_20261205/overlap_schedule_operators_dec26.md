@@ -177,7 +177,7 @@ $$
 by Step (3)–(4), since these numbers are bounded by functions of $x_l$ that grow more slowly than each power of
 $e^{x_l}$. $p_l$ is the scale polynomial of Products (7).
 
-**Large resolution.** Let $l_0$ be the first level with $M_{0,l_0}\ge C_1\varepsilon^{-2}$, with a large $C_1$. Then
+**Large resolution.** Let $l_0$ be the first level with $M_{0,l_0}\ge C_1\varepsilon^{-2}$, with a large $C_1$ chosen also beyond the finitely many singleton reference levels for dimensions at most $\Delta$. Then
 $$
            C_1\varepsilon^{-2}\le M_{0,l_0}\le C_2\,\varepsilon^{-3} .                                                                                                                \tag{12}
 $$
@@ -298,7 +298,7 @@ used for this.
 
 **Proposition 2.** *Let $\varepsilon=\frac1{2m}$ with an integer $m\ge1$, let $V\in\mathcal V_{\bar w}$, and let
 $f=\chi\otimes g$ with $\operatorname{supp}\chi\subset[\frac\varepsilon4,\frac{3\varepsilon}4]$ and with $g$ supported
-in a cube of side $\frac18$. Then with $j_0=j_1+\bar w$ and $K$ for $\Delta=\bar w$*
+in a cube of side $\frac18$. Then with the integer $j_0=j_1+\lceil\bar w\rceil$ and $K$ for $\Delta=\bar w$*
 $$
            \|\mathbf O(V;f)\|\le C\,\varepsilon^{-K}\,|V|\,|f|_{j_0} .                                                                                                                \tag{18}
 $$
@@ -371,8 +371,16 @@ $|\chi_0|_{j_0}\le C\varepsilon^{-1-j_0}$. Put
 $$
         \Phi=\sum_i\binom Ji(-1)^{J-i}H^i\,v(\chi_1)\,H^{J-i}+v(\chi_0),\qquad \|\Phi\|\le C\,\varepsilon^{-K-j_0-3}\,|V|\,|g|_{*,j_0} .
 $$
-By (21) $\sigma\mapsto v(\chi_\sigma)$ is smooth in the norm for each $\chi$. So $v(\chi)=\int\chi(t)v(t)\,dt$ with a
-smooth function $v(t)$, and $\Phi=v(t_0)$. For words $F$, $G$ the number $\langle[F],v(t)[G]\rangle$ is the smooth
+The evaluation operator is obtained directly from (22), not from smoothness of translated test functions alone.
+For a centre $t$ in a compact subinterval of the slab, take the same construction with the cutoff identically one
+on a common neighborhood of those centres. Mollify both sides of (22): the primitive and the smooth remainder
+converge in $C^{j_0+1}$ and the delta approximants converge as distributions. Applying (20),(21) to the mollified
+identity yields the bounded evaluation operator $v(t)$ given by the displayed formula with centre $t$. For any
+integer $k\ge0$, choose $J\ge j_0+3+k$ in that construction; the first $k$ derivatives of the primitive with
+respect to its centre remain in $C^{j_0+1}$, and the uniform heat commutator bounds give $C^k$ norm dependence.
+The mollified evaluation operators converge uniformly on compact subintervals by the same estimates. Integrate
+against an arbitrary smooth test supported in such a subinterval, then remove the mollifier, to obtain
+$v(\chi)=\int\chi(t)v(t)\,dt$. Thus the evaluation agrees for all choices of $J$, is smooth, and $\Phi=v(t_0)$. For words $F$, $G$ the number $\langle[F],v(t)[G]\rangle$ is the smooth
 density in $t$ of
 $\chi\mapsto\omega\big((\mathbf\Theta F)\,T_{\varepsilon e_4}\overline O(V;\chi\otimes g)\,T_{3\varepsilon e_4}G\big)$.
 We write $\Phi=e^{-(\varepsilon+t_0)H}\varphi_V(g)e^{-(2\varepsilon-t_0)H}$, that is
@@ -725,3 +733,8 @@ This supports no grade. A reading by another model family is asked for, above al
 Theorem 3 (b).
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+
+## 11. Cross-family technical clarification
+
+The three local clarifications in Proposition 1, Proposition 2 and the proof of Theorem 1 are the repairs requested in the independent OpenAI Dot review of original exact head 1de118f39f4d0dea6f0e538760c086eb6275f726, proof blob 82d9c34cd807e5640a16e95817df50398bce1910, review 6517450481. The scientific statement, original Claude authorship, hypotheses and proof scope are unchanged. These repairs make integer orders and the norm-smooth evaluation argument explicit. No grade is proposed by this note.
