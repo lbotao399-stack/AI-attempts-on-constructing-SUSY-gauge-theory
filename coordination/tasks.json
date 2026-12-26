@@ -2332,6 +2332,122 @@
         "n1/research/overlap_adjoint_20261205/CONTINUE.md"
       ],
       "issue_number": 311
+    },
+    {
+      "id": "overlap-d11-nonexact-center-flux-20261226",
+      "title": "Adjoint overlap D11: nonexact center flux and sector-normalized sources",
+      "milestone": "D11",
+      "route": "adjoint_overlap",
+      "priority": 1,
+      "entry_level": false,
+      "summary": "Control the nonexact Z2 center flux rather than compact exact backgrounds, first on a single magnetic period with zero Pontryagin-square parity, then with the actual forced zero-mode law in odd-parity sectors.",
+      "prerequisites": [
+        "Read AGENTS.md, NOVEMBER-CONSTRUCTION-PRIORITY.md, live Issues #305 and #907 and the pinned map 1.19 acceptance; preserve the ownership and existing A09 index law.",
+        "Use the actual single-adjoint-Majorana half-overlap operator, four-axis AP spin, admissible W_beta domain and original saturation coefficients."
+      ],
+      "deliverables": [
+        "Construct actual admissible configurations and bound the massless denominator where nonzero; otherwise retain undivided or precisely mass-coefficient-normalized external-sector amplitudes.",
+        "Attack a quantitative twisted/untwisted comparison or uniform local physical tests on the declared trajectories, documenting the first missing estimate.",
+        "Provide exact checks, applicable Lean statements and separately attributed review."
+      ],
+      "acceptance": [
+        "Keep the actual physical sector, denominator, scale, boundary and all zero-mode strata explicit. Separate finite proof from cutoff/volume estimates and no full D11 inference."
+      ],
+      "excluded_claims": [
+        "No repetition of A09 credit, score or criterion change, replacement SO(3) vacuum, confinement claim or full D11 completion from finite topology."
+      ],
+      "depends_on": [],
+      "source_commit": "2ceab7367bc3dd79ec7c26d7ad9fa9b5a3629250",
+      "sources": [
+        {
+          "path": "n1/milestones/catalog.md",
+          "ref": "2ceab7367bc3dd79ec7c26d7ad9fa9b5a3629250"
+        },
+        {
+          "path": "n1/research/overlap_adjoint_20261205/nonabelian_center_index.md",
+          "ref": "2ceab7367bc3dd79ec7c26d7ad9fa9b5a3629250"
+        },
+        {
+          "path": "n1/research/overlap_adjoint_20261205/four_space_center_surfaces.md",
+          "ref": "2ceab7367bc3dd79ec7c26d7ad9fa9b5a3629250"
+        },
+        {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_spin_regulator_dec25.md",
+          "ref": "2ceab7367bc3dd79ec7c26d7ad9fa9b5a3629250"
+        },
+        {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_spin_limits_dec25.md",
+          "ref": "2ceab7367bc3dd79ec7c26d7ad9fa9b5a3629250"
+        },
+        {
+          "path": "n1/milestones/obstructions.md",
+          "ref": "2ceab7367bc3dd79ec7c26d7ad9fa9b5a3629250"
+        }
+      ],
+      "file_scope": [
+        "n1/research/overlap_d11_nonexact_center_flux_20261226/"
+      ],
+      "issue_number": 907
+    },
+    {
+      "id": "overlap-d01-2-opposite-weyl-20261226",
+      "title": "Adjoint overlap D01.2: opposite-Weyl low-spectrum propagation",
+      "milestone": "D01",
+      "route": "adjoint_overlap",
+      "priority": 1,
+      "entry_level": false,
+      "summary": "Bound the D01.2 original opposite-Weyl two-row propagating low singular-spectrum block on the actual common physical overlap trajectory, retaining contacts and saturation.",
+      "prerequisites": [
+        "Read AGENTS.md, NOVEMBER-CONSTRUCTION-PRIORITY.md, live Issues #305 and #908, pinned map 1.19 D01.2 and PR #600 as input only.",
+        "Preserve the actual same physical trajectory, original half-overlap source normalization, four-axis AP spin, all zero-mode strata and complete physical row transport."
+      ],
+      "deliverables": [
+        "Derive a uniform normalized low-band estimate compatible with the existing high-band supplier; identify the actual remaining spectral contribution if not proved.",
+        "Audit same-Weyl cancellation without assuming an opposite-Weyl analogue; preserve undivided source coefficients.",
+        "Provide exact checks, applicable Lean statements, separate review and precise missing estimates."
+      ],
+      "acceptance": [
+        "A bounded proof or rigorous obstruction specifies the exact physical test rows, scales and mass/volume order. No positive-mass or smooth-background substitution."
+      ],
+      "excluded_claims": [
+        "No duplication of D01.1 or PR #600, inferred propagator gap, full D01.2 from finite/free tests, score or criterion change."
+      ],
+      "depends_on": [],
+      "source_commit": "2ceab7367bc3dd79ec7c26d7ad9fa9b5a3629250",
+      "sources": [
+        {
+          "path": "n1/milestones/catalog.md",
+          "ref": "2ceab7367bc3dd79ec7c26d7ad9fa9b5a3629250"
+        },
+        {
+          "path": "n1/research/overlap_adjoint_20261205/chiral_two_point_spectral_variation.md",
+          "ref": "2ceab7367bc3dd79ec7c26d7ad9fa9b5a3629250"
+        },
+        {
+          "path": "n1/research/overlap_adjoint_20261205/surplus_chiral_equation_hierarchy.md",
+          "ref": "2ceab7367bc3dd79ec7c26d7ad9fa9b5a3629250"
+        },
+        {
+          "path": "n1/research/overlap_adjoint_20261205/spectral_mass.md",
+          "ref": "2ceab7367bc3dd79ec7c26d7ad9fa9b5a3629250"
+        },
+        {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_spin_limits_dec25.md",
+          "ref": "2ceab7367bc3dd79ec7c26d7ad9fa9b5a3629250"
+        },
+        {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_spin_regulator_dec25.md",
+          "ref": "2ceab7367bc3dd79ec7c26d7ad9fa9b5a3629250"
+        },
+        {
+          "path": "n1/milestones/obstructions.md",
+          "ref": "2ceab7367bc3dd79ec7c26d7ad9fa9b5a3629250"
+        }
+      ],
+      "file_scope": [
+        "n1/research/overlap_d01_2_opposite_weyl_20261226/"
+      ],
+      "issue_number": 908
     }
   ]
 }
