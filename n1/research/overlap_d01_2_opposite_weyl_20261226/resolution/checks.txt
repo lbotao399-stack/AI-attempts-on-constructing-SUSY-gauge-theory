@@ -1,0 +1,16 @@
+Python 3.12.14
+SymPy 1.14.0
+PASS 16 indeterminates, Schur order, full Pfaffian signs, pole degree
+PASS finite circle law, 4 spatial terms, noncommuting cut, complex variance
+PASS undivided quartets, exact zero, complementary vacuum, centered contact
+PASS 203 label partitions, sharp, averaged and smooth exponents
+PASS 2500 low block counts with repeated and zero heights
+PASS 361 relative thresholds
+PASS 39 distinct pinned relative inputs at integration base
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'SeparatedMinor.mul_sq' depends on axioms: [propext, Quot.sound]
+'SeparatedMinor.minor_bound' depends on axioms: [propext, Quot.sound]
+'SeparatedMinor.price' depends on axioms: [propext, Quot.sound]
+'SeparatedMinor.cut' depends on axioms: [propext, Quot.sound]
+'SeparatedMinor.variance' depends on axioms: [propext, Quot.sound]
+'LowBlocks.low_weight' depends on axioms: [propext, Quot.sound]
