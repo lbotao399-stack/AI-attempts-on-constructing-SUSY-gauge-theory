@@ -18,6 +18,10 @@ FIRST_VERSION = '1.14.0'
 ACTIVE = ('wilson_majorana', 'adjoint_overlap')
 REASON = ('Cross-family reviewed non-default partial grades on existing route(s); '
           'no criterion, status, weight, or completed-weight change.')
+COMPLETION_VERSION = '1.20.0'
+COMPLETION_REASON = ('Cross-family reviewed completion of existing adjoint overlap F02; '
+                     'no criterion, weight, route, or scoring-rule change.')
+COMPLETION_KEYS = {'hypothesis_checks', 'excluded_claims', 'next_action'}
 HEX = re.compile(r'[0-9a-f]{40}\Z')
 VERSION = re.compile(r'1\.([1-9][0-9]*)\.0\Z')
 DOCS = ('README.md', 'assessment.json', 'catalog.md', 'ledger.json', 'obstructions.md',
@@ -228,16 +232,19 @@ def _pending(api, version):
         criteria_and_decisions_blob=api['git_blob'](plan_path(api, version).read_bytes()),
         previous_route_scores_rational=old_assessment['route_scores_rational'],
         previous_main_only_route_scores_rational=old_assessment['main_only_route_scores_rational'],
-        accounting_change_reason=REASON, prior_graded_revision=copy.deepcopy(prior),
+        accounting_change_reason=COMPLETION_REASON if version == COMPLETION_VERSION else REASON, prior_graded_revision=copy.deepcopy(prior),
         arithmetic_receipt=ids[descriptor['decisions'][0]['review']], proof_decisions=[],
     )
     leaves = {part['id']: (part, weight) for m in ledger['milestones'] for part, weight in api['atomic_entries'](m)}
     require(len(leaves) == 103 and sum((weight for _, weight in leaves.values()), F(0)) == 100,
             'wrong original atomic frontier or weight budget')
     require(set(descriptor['refused']) <= set(leaves), 'unknown refused atom')
+    completion = version == COMPLETION_VERSION
+    if completion:
+        require(len(descriptor['decisions']) == 1, 'Map 1.20 authorizes singleton F02 completion only')
     accepted, used = set(), set()
     for row in descriptor['decisions']:
-        require(isinstance(row, dict) and set(row) == DECISION_KEYS, 'invalid decision fields')
+        require(isinstance(row, dict) and set(row) == DECISION_KEYS | (COMPLETION_KEYS if completion else set()), 'invalid decision fields')
         atom, route = row['atom'], row['route']
         target = route, atom
         require(target not in accepted and route in ACTIVE and atom in leaves and atom not in descriptor['refused'],
@@ -245,11 +252,23 @@ def _pending(api, version):
         accepted.add(target)
         part, weight = leaves[atom]
         state = part['routes'][route]
-        require(weight == F(row['weight']) and row['status'] == state['status'] == 'partial'
-                and F(row['prior_grade']) == api['grade_of'](state) == F(1, 2)
-                and F(row['grade']) == F(3, 4) and api['on_main'](state, held)
-                and not any(k in state for k in api['GRADE_FIELDS']),
-                'decision must raise one nonempty reviewed default partial, unchanged weight: ' + atom)
+        if completion:
+            require(target == ('adjoint_overlap', 'F02') and weight == F(row['weight']) == 2
+                    and row['status'] == 'complete' and state['status'] == 'partial'
+                    and F(row['prior_grade']) == api['grade_of'](state) == F(3, 4)
+                    and F(row['grade']) == 1 and api['on_main'](state, held)
+                    and all(k in state for k in api['GRADE_FIELDS'])
+                    and state['grade_review']['evidence'], 'Map 1.20 requires reviewed F02 partial 3/4 only')
+            for key in ('hypothesis_checks', 'excluded_claims'):
+                require(isinstance(row[key], list) and row[key] and all(_text(item) for item in row[key]),
+                        'missing completion ' + key)
+            require(_text(row['next_action']), 'missing completion next action')
+        else:
+            require(weight == F(row['weight']) and row['status'] == state['status'] == 'partial'
+                    and F(row['prior_grade']) == api['grade_of'](state) == F(1, 2)
+                    and F(row['grade']) == F(3, 4) and api['on_main'](state, held)
+                    and not any(k in state for k in api['GRADE_FIELDS']),
+                    'decision must raise one nonempty reviewed default partial, unchanged weight: ' + atom)
         require(_text(row['grade_basis']) and _text(row['reviewer']) and _text(row['review_sections'])
                 and family(row['reviewer']) == family(row['reviewer_family'])
                 and family(row['reviewer_family']) != family(row['author_family']),
@@ -270,6 +289,9 @@ def _pending(api, version):
                 and all(_text(x) for x in row['proof_sections'].values())
                 and all(held[ids[name]]['kind'] == 'proof_note' for name in row['proofs']),
                 'missing direct proof or proof sections: ' + atom)
+        if completion:
+            require(any(ids[name] not in old_ids for name in row['proofs']),
+                    'completion requires a new direct proof')
         used.update((rname, *row['proofs']))
 
         def ref(name, sections, scope):
@@ -282,17 +304,25 @@ def _pending(api, version):
         for item in closure:
             if not any(existing['source'] == item['source'] for existing in state['closure_evidence']):
                 state['closure_evidence'].append(item)
-        state.update(grade=F(3, 4), grade_basis=row['grade_basis'],
-                     grade_review={'reviewer': row['reviewer'], 'reviewer_family': row['reviewer_family'],
-                                   'author_family': row['author_family'], 'evidence': [scope]})
+        if completion:
+            for key in (*api['GRADE_FIELDS'], 'partial_status_review'):
+                state.pop(key, None)
+            state.update(status='complete', closure_note=row['grade_basis'],
+                         completion_status_review=ids[rname], remaining_condition='',
+                         **{key: copy.deepcopy(row[key]) for key in COMPLETION_KEYS})
+        else:
+            state.update(grade=F(3, 4), grade_basis=row['grade_basis'],
+                         grade_review={'reviewer': row['reviewer'], 'reviewer_family': row['reviewer_family'],
+                                       'author_family': row['author_family'], 'evidence': [scope]})
         revision['proof_decisions'].append(dict(route=route, atom=atom, weight=weight,
-                                               prior_grade=F(1, 2), grade=F(3, 4), scope_review=ids[rname],
-                                               review_receipt=copy.deepcopy(receipt), status='partial', prior_status='partial'))
+                                               prior_grade=F(row['prior_grade']), grade=F(row['grade']), scope_review=ids[rname],
+                                               review_receipt=copy.deepcopy(receipt), status=row['status'], prior_status='partial'))
     require(used == set(ids), 'unapproved or unused source registration')
     changes = api['spin_grade_changes'](old, ledger)
     require(len(changes) == len(accepted) and {(x['route'], x['atom']) for x in changes} == accepted
-            and all(x['status'] == x['previous_status'] == 'partial' and x['grade'] == F(3, 4)
-                    and x['previous_grade'] == F(1, 2) for x in changes),
+            and all(x['status'] == ('complete' if completion else 'partial')
+                    and x['previous_status'] == 'partial' and x['grade'] == (F(1) if completion else F(3, 4))
+                    and x['previous_grade'] == (F(3, 4) if completion else F(1, 2)) for x in changes),
             'unexpected grade or status change')
     return descriptor, pin_api, root, old, old_assessment, ledger, changes
 
@@ -346,6 +376,7 @@ def validate(api, ledger, candidate=False):
         require(api['exact_json'](ledger) == api['exact_json'](expected),
                 'unexpected change to pinned grade-transition replay')
         after = api['assess_graded'](ledger)
+        completion = version == COMPLETION_VERSION
         deltas = {r: F(0) for r in before['route_scores']}
         for x in changes:
             deltas[x['route']] += x['weight'] * (x['grade'] - x['previous_grade'])
@@ -353,10 +384,14 @@ def validate(api, ledger, candidate=False):
             require(after['route_scores'][route] == before['route_scores'][route] + gain
                     and after['main_only_route_scores'][route] == before['main_only_route_scores'][route] + gain,
                     'unexpected route score or main-only movement: ' + route)
+            completed_gain = sum((x['weight'] for x in changes
+                                  if x['route'] == route and x['status'] == 'complete'), F(0))
             require(after['route_credit_breakdown'][route]['completed_weight']
-                    == before['route_credit_breakdown'][route]['completed_weight'], 'completed weight changed: ' + route)
-            for key, expected_shift in (('1/2', -sum(x['route'] == route for x in changes)),
-                                        ('3/4', sum(x['route'] == route for x in changes))):
+                    == before['route_credit_breakdown'][route]['completed_weight'] + completed_gain,
+                    'unexpected completed weight movement: ' + route)
+            n = sum(x['route'] == route for x in changes)
+            shifts = (('3/4', -n), ('1', n)) if completion else (('1/2', -n), ('3/4', n))
+            for key, expected_shift in shifts:
                 require(after['grade_counts'][route][key] == before['grade_counts'][route][key] + expected_shift,
                         'unexpected route grade counts: ' + route)
         for main_only, key in ((False, 'cross_route_coverage'), (True, 'main_only_cross_route_coverage')):
@@ -365,12 +400,17 @@ def validate(api, ledger, candidate=False):
             require(before[key] == direct_old and after[key] == direct_new
                     and F(0) <= direct_new - direct_old <= sum(deltas.values(), F(0)),
                     'wrong exact coverage increment: ' + key)
-        require(after['status_counts'] == before['status_counts']
-                and after['atomic_status_counts'] == before['atomic_status_counts']
+        expected_counts = {key: copy.deepcopy(before[key]) for key in ('status_counts', 'atomic_status_counts')}
+        if completion:
+            for counts in expected_counts.values():
+                counts['adjoint_overlap']['partial'] -= 1
+                counts['adjoint_overlap']['complete'] += 1
+        require(after['status_counts'] == expected_counts['status_counts']
+                and after['atomic_status_counts'] == expected_counts['atomic_status_counts']
                 and after['atomic_gate_count'] == before['atomic_gate_count'] == 103
                 and after['milestone_count'] == before['milestone_count'] == 75
                 and after['total_points'] == before['total_points'] == 100
-                and after['explicit_grade_count'] == before['explicit_grade_count'] + len(changes),
+                and after['explicit_grade_count'] == before['explicit_grade_count'] + (-1 if completion else len(changes)),
                 'status, budget, or fractional grade count changed')
         require(after['assessment_state'] == ('proposed' if candidate else 'reviewed'),
                 'candidate/publication state mismatch')

@@ -1556,12 +1556,17 @@ SPIN_CODE_REVIEW = {'path': 'n1/milestones/overlap_spin_implementation_review_1_
 # Successors are explicitly admitted; files or arbitrary ledger versions do not
 # automatically become executable scoring stages. Each listed stage is bound to
 # a reviewed manifest and its receipt by the incremental engine.
-INCREMENTAL_GRADE_MAPS = ('1.14.0', '1.15.0', '1.16.0', '1.17.0', '1.18.0', '1.19.0')
+INCREMENTAL_GRADE_MAPS = ('1.14.0', '1.15.0', '1.16.0', '1.17.0', '1.18.0', '1.19.0', '1.20.0')
 LIVE_MAPS = ('1.11.0', '1.12.0', '1.13.0', *INCREMENTAL_GRADE_MAPS)
 
 
 def is_incremental_grade_map(version):
     return version in INCREMENTAL_GRADE_MAPS
+
+
+def is_completion_map(version):
+    """Map 1.20 is the explicitly reviewed singleton F02 completion."""
+    return version == '1.20.0'
 
 
 def is_successor_version(version):
@@ -2454,7 +2459,15 @@ def assess_graded(ledger, *, frozen_availability=False):
                 r: rational_record(sum(d['weight'] * (d['grade'] - d['prior_grade'])
                                        for d in changes if d['route'] == r)) for r in routes},
         }
-        if ledger['map_version'] == '1.13.0' or is_incremental_grade_map(ledger['map_version']):
+        if is_completion_map(ledger['map_version']):
+            # F02's actual new proof pays only its previously unearned graded
+            # share; its full atomic weight moves into completed credit.
+            audit = result['physical_supplier_audit']
+            audit['scope_grade_score_increment_rational'] = {r: rational_record(0) for r in routes}
+            audit['completed_weight_increment_rational'] = {
+                r: rational_record(completed[r] - old['route_credit_breakdown'][r]['completed_weight'])
+                for r in routes}
+        elif ledger['map_version'] == '1.13.0' or is_incremental_grade_map(ledger['map_version']):
             # A separately reviewed grade reassessment is neither a complete
             # proof decision nor a change to the scoring rule.
             audit = result['physical_supplier_audit']
@@ -2719,7 +2732,9 @@ def render_catalog(ledger, result):
                        '[Independent overlap route and baseline](overlap_route_1_6.md)')
         elif is_incremental_grade_map(ledger['map_version']):
             proposal = transition_plan(ledger['map_version'])
-            out[-2] = ' · '.join(transition_links(proposal)) + '. No completed-weight or status change.'
+            out[-2] = ' · '.join(transition_links(proposal)) + (
+                '. One independently reviewed F02 completion; all other statuses and criteria unchanged.'
+                if is_completion_map(ledger['map_version']) else '. No completed-weight or status change.')
             if result['assessment_state'] == 'proposed':
                 out += ['**Local candidate, not published.** Independent implementation review is pending.', '']
         elif ledger['map_version'] == '1.13.0':
@@ -2929,6 +2944,27 @@ def render_incremental_grade_section(ledger, result, names):
     revision = ledger['scoring_revision']
     sources = {s['id']: s for s in ledger['evidence']}
     proposal = transition_plan(ledger['map_version'])
+    if is_completion_map(ledger['map_version']):
+        out = ['**Independent completion review on the unchanged F02 criterion**', '',
+               ' · '.join(transition_links(proposal)), '']
+        if result['assessment_state'] == 'proposed':
+            out += ['**Local candidate, not published.** Independent implementation review is pending.', '']
+        out += ['The previously reviewed partial credit is retained and only the unearned '
+                'graded share is added. The full atomic weight moves into completed credit; '
+                'the scoring rule, weights, routes and acceptance conditions stay unchanged.', '',
+                '| Route | Atom | Weight | Prior status and grade | New status and grade | '
+                'Scope reviewer | Graded proof increment | Completed-weight increment |',
+                '|---|---|---:|---|---|---|---:|---:|']
+        for item in revision['proof_decisions']:
+            src = sources[item['scope_review']]
+            out.append('| {} | {} | {} | {} ({}) | {} ({}) | [Independent scope review]({}) | {} | {} |'.format(
+                names[item['route']], item['atom'], exact_decimal(item['weight']),
+                item['prior_status'], grade_label(item['prior_grade']), item['status'], grade_label(item['grade']),
+                src['url'], exact_decimal(item['weight'] * (item['grade'] - item['prior_grade'])),
+                exact_decimal(item['weight'])))
+        out += ['', 'No new criterion is credited. The held decisions remain at their prior grades and statuses: '
+                + (', '.join(proposal['refused']) or 'none') + '.', '']
+        return out
     out = ['**Independent nondefault partial-grade reassessments**', '',
            ' · '.join(transition_links(proposal)), '']
     if result['assessment_state'] == 'proposed':
@@ -2994,7 +3030,7 @@ def render_readme(ledger, result):
             '| Assessed main plus reviewed open pull requests | ' + ' | '.join(exact_decimal(result['route_scores'][r]) for r in routes) + ' |', '',
             inventory, '',
             'These are declared weights of proof obligations. They do not estimate a probability of success, elapsed research time, or the fraction of a known proof length. The historical 25/100 used a coarser cross-route rubric. The initial roadmap contribution added no scientific completion points; subsequent proof contributions change the score only when their unchanged acceptance conditions pass review. The assessment updates below distinguish those new proofs from changes of accounting.', '',
-            f'**{progress}** The existing local current identities and subtractions in E do not yet give a conserved renormalized supercurrent or a charge algebra.', '',
+            (f'**{progress}** F02 closes the strong localized charge limits on the selected interacting local graph core. The unrestricted observable hierarchy, full physical stress normalization, and remaining algebra and domain obligations are still open.' if ledger['map_version'] == '1.20.0' else f'**{progress}** The existing local current identities and subtractions in E do not yet give a conserved renormalized supercurrent or a charge algebra.'), '',
             '## The next work packets', '',
             'Each item below specifies a concrete deliverable on its named route. The queue develops the strongest coherent route while retaining explicit native source, covariance and positivity targets. Work on distinct routes is not added into one completion total.', '',
             '| Milestone and route | Next deliverable | Why it comes next |', '|---|---|---|']
@@ -3209,7 +3245,8 @@ def render_readme(ledger, result):
             ordered_ward = ledger['map_version'] == '1.10.0'
             spectral = ledger['map_version'] in LIVE_MAPS
             incremental_grade = is_incremental_grade_map(ledger['map_version'])
-            grade_only = ledger['map_version'] == '1.13.0' or incremental_grade
+            grade_only = ledger['map_version'] == '1.13.0' or (
+                incremental_grade and not is_completion_map(ledger['map_version']))
             if incremental_grade:
                 banner += render_incremental_grade_section(ledger, result, names)
             elif grade_only:

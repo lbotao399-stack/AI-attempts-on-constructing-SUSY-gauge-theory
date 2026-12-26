@@ -17,6 +17,8 @@ from pathlib import Path
 
 REASON = ("Cross-family reviewed non-default partial grades on existing route(s); "
           "no criterion, status, weight, or completed-weight change.")
+COMPLETION_REASON = ("Cross-family reviewed completion of existing adjoint overlap F02; "
+                     "no criterion, weight, route, or scoring-rule change.")
 ACTIVE_ROUTES = ("wilson_majorana", "adjoint_overlap")
 PLAN_PREFIX = "n1/milestones/grade_transitions/"
 # The first generic step is anchored to the actually published map, not any
@@ -108,6 +110,11 @@ def validate_transition(api, assessment, route_ids, project, *, candidate=False,
     require(plan["version"] == version and
             plan["predecessor"] == "1." + str(int(version.split(".")[1])-1) + ".0",
             "incremental grade predecessor is not the immediately prior version")
+    completion = version == "1.20.0"
+    if completion:
+        require(len(plan["decisions"]) == 1 and plan["decisions"][0]["atom"] == "F02"
+                and plan["decisions"][0]["route"] == "adjoint_overlap",
+                "1.20 authorized completion singleton changed")
     if version == "1.14.0":
         require(all(plan["archive"].get(p) == h for p, h in BASELINE_113.items()),
                 "incremental grade anchor differs from published 1.13")
@@ -188,12 +195,16 @@ def validate_transition(api, assessment, route_ids, project, *, candidate=False,
     require(isinstance(refused, list) and len(set(refused)) == len(refused)
             and all(x in leaves for x in refused), "invalid held-grade set")
     gains = {r: F(0) for r in route_ids}
+    completion_gains = {r: F(0) for r in route_ids}
+    used = set()
     require(isinstance(plan["decisions"], list) and plan["decisions"], "empty incremental grade decisions")
     for row in plan["decisions"]:
-        require(set(row) == {"atom", "route", "weight", "prior_grade", "grade", "status", "grade_basis",
-                             "review", "reviewer", "reviewer_family", "author_family", "review_sections",
-                             "review_receipt", "proofs", "proof_sections"},
-                "unexpected incremental grade decision fields")
+        decision_fields = {"atom", "route", "weight", "prior_grade", "grade", "status", "grade_basis",
+                           "review", "reviewer", "reviewer_family", "author_family", "review_sections",
+                           "review_receipt", "proofs", "proof_sections"}
+        if completion:
+            decision_fields |= {"hypothesis_checks", "excluded_claims", "next_action"}
+        require(set(row) == decision_fields, "unexpected incremental grade decision fields")
         atom, route = row["atom"], row["route"]
         key = atom, route
         require(key not in seen and atom not in refused and route in ACTIVE_ROUTES,
@@ -201,10 +212,25 @@ def validate_transition(api, assessment, route_ids, project, *, candidate=False,
         seen.add(key)
         leaf, weight = leaves[atom]
         st = leaf["routes"][route]
-        require(weight == F(row["weight"]) and row["status"] == st["status"] == "partial"
-                and F(row["prior_grade"]) == F(1,2) and F(row["grade"]) == F(3,4)
-                and not any(k in st for k in ("grade", "grade_basis", "grade_review")),
-                "incremental grade may not alter weights or status: " + atom)
+        if completion:
+            require(atom == "F02" and route == "adjoint_overlap" and weight == F(row["weight"]) == 2
+                    and st["status"] == "partial" and row["status"] == "complete"
+                    and F(row["prior_grade"]) == F(3,4) and F(st["grade"]) == F(3,4)
+                    and F(row["grade"]) == 1
+                    and all(k in st for k in ("grade", "grade_basis", "grade_review"))
+                    and st["grade_review"]["evidence"]
+                    and "completion_status_review" not in st,
+                    "1.20 must complete only the original F02 3/4 state")
+            require(all(isinstance(row[k], list) and row[k]
+                        and all(isinstance(x, str) and x.strip() for x in row[k])
+                        for k in ("hypothesis_checks", "excluded_claims"))
+                    and isinstance(row["next_action"], str) and row["next_action"].strip(),
+                    "1.20 completion missing exact scoped hypotheses, exclusions or next action")
+        else:
+            require(weight == F(row["weight"]) and row["status"] == st["status"] == "partial"
+                    and F(row["prior_grade"]) == F(1,2) and F(row["grade"]) == F(3,4)
+                    and not any(k in st for k in ("grade", "grade_basis", "grade_review")),
+                    "incremental grade may not alter weights or status: " + atom)
         require(st["closure_evidence"] and all(registered[x["source"]]["availability"] == "assessed_main"
                                               for x in st["closure_evidence"]),
                 "incremental grade requires existing main-available partial evidence")
@@ -218,6 +244,22 @@ def validate_transition(api, assessment, route_ids, project, *, candidate=False,
                 and set(row["proof_sections"]) == set(row["proofs"])
                 and all(plan["sources"][p]["kind"] == "proof_note" for p in row["proofs"]),
                 "incremental grade lacks cross-family scope or proof evidence: " + atom)
+        if completion:
+            frozen_ids = {x["id"] for x in before["evidence"]}
+            receipt = row["review_receipt"]
+            scope_source = plan["sources"][row["review"]]
+            require(ids[row["review"]] not in frozen_ids and isinstance(receipt, dict)
+                    and set(receipt) == {"id", "commit", "url"}
+                    and type(receipt["id"]) is int and receipt["id"] > 0
+                    and receipt["commit"] == scope_source["commit"]
+                    and receipt["url"] == ("https://github.com/" + before["repository"] + "/pull/"
+                        + str(scope_source["pull_request"]) + "#pullrequestreview-" + str(receipt["id"])),
+                    "1.20 needs a new exact cross-family completion scope receipt")
+            require(any(ids[p] not in frozen_ids for p in row["proofs"])
+                    and isinstance(row["review_sections"], str) and row["review_sections"].strip()
+                    and all(isinstance(v,str) and v.strip() for v in row["proof_sections"].values()),
+                    "1.20 completion requires new direct proof with exact sections")
+        used.update((row["review"], *row["proofs"]))
         scope_ref = dict(source=ids[row["review"]], sections=row["review_sections"],
                          scope="Independent cross-family grade scope review for " + atom)
         closure = [dict(source=ids[p], sections=row["proof_sections"][p],
@@ -226,13 +268,27 @@ def validate_transition(api, assessment, route_ids, project, *, candidate=False,
         for item in closure:
             if not any(q["source"] == item["source"] for q in st["closure_evidence"]):
                 st["closure_evidence"].append(item)
-        st.update(grade=F(3,4), grade_basis=row["grade_basis"],
-                  grade_review=dict(reviewer=row["reviewer"], reviewer_family=row["reviewer_family"],
-                                    author_family=row["author_family"], evidence=[scope_ref]))
-        rows.append(dict(route=route, atom=atom, weight=weight, prior_grade=F(1,2), grade=F(3,4),
-                         scope_review=ids[row["review"]], review_receipt=row["review_receipt"],
-                         status="partial", prior_status="partial"))
+        if completion:
+            for key in ("grade", "grade_basis", "grade_review", "partial_status_review"):
+                st.pop(key, None)
+            st.update(status="complete", closure_note=row["grade_basis"],
+                      hypothesis_checks=row["hypothesis_checks"], excluded_claims=row["excluded_claims"],
+                      remaining_condition="", next_action=row["next_action"],
+                      completion_status_review=ids[row["review"]])
+            rows.append(dict(route=route, atom=atom, weight=weight, prior_grade=F(3,4), grade=F(1),
+                             scope_review=ids[row["review"]], review_receipt=row["review_receipt"],
+                             status="complete", prior_status="partial"))
+            completion_gains[route] += weight
+        else:
+            st.update(grade=F(3,4), grade_basis=row["grade_basis"],
+                      grade_review=dict(reviewer=row["reviewer"], reviewer_family=row["reviewer_family"],
+                                        author_family=row["author_family"], evidence=[scope_ref]))
+            rows.append(dict(route=route, atom=atom, weight=weight, prior_grade=F(1,2), grade=F(3,4),
+                             scope_review=ids[row["review"]], review_receipt=row["review_receipt"],
+                             status="partial", prior_status="partial"))
         gains[route] += weight/4
+    if completion:
+        require(used == set(ids), "1.20 has unused completion sources")
 
     rev = dict(from_map_version=plan["predecessor"], to_map_version=version, kind="graded_scope_reassessment",
                date=plan["date"], timezone=plan["timezone"], human_operator=plan["human_operator"],
@@ -244,7 +300,8 @@ def validate_transition(api, assessment, route_ids, project, *, candidate=False,
                criteria_and_decisions_blob=blob(raw_plan),
                previous_route_scores_rational=old["route_scores_rational"],
                previous_main_only_route_scores_rational=old["main_only_route_scores_rational"],
-               accounting_change_reason=REASON, prior_graded_revision=before["scoring_revision"],
+               accounting_change_reason=(COMPLETION_REASON if completion else REASON),
+               prior_graded_revision=before["scoring_revision"],
                arithmetic_receipt=ids[plan["decisions"][0]["review"]], proof_decisions=rows)
     verified = None
     if not candidate:
@@ -255,9 +312,19 @@ def validate_transition(api, assessment, route_ids, project, *, candidate=False,
     require(same(live, expected_ledger), "incremental grade ledger changed prior or unreviewed records")
     # Independent route, category, main-availability, count and coverage recount.
     actual = api["grade_totals"](live)
-    require(actual["explicit"] == prior["explicit"] + len(rows)
-            and same(actual["statuses"], prior["statuses"]) and same(actual["complete"], prior["complete"]),
-            "incremental grade cannot change completed weights or statuses")
+    if completion:
+        status_expected = copy.deepcopy(prior["statuses"])
+        status_expected["adjoint_overlap"]["partial"] -= 1
+        status_expected["adjoint_overlap"]["complete"] += 1
+        require(actual["explicit"] == prior["explicit"] - 1
+                and same(actual["statuses"], status_expected)
+                and same(actual["complete"], {r:prior["complete"][r]+completion_gains[r] for r in route_ids})
+                and actual["grade_counts"]["adjoint_overlap"] == {"0":0,"1":74,"3/4":21,"1/2":8,"1/4":0},
+                "1.20 invalid completion frontier or count")
+    else:
+        require(actual["explicit"] == prior["explicit"] + len(rows)
+                and same(actual["statuses"], prior["statuses"]) and same(actual["complete"], prior["complete"]),
+                "incremental grade cannot change completed weights or statuses")
     for route in route_ids:
         require(prior["scores"][route] == old["route_scores"][route]
                 and prior["main"][route] == old["main_only_route_scores"][route]
@@ -278,7 +345,17 @@ def validate_transition(api, assessment, route_ids, project, *, candidate=False,
                 and actual["complete"]["adjoint_overlap"] == F(297,5),
                 "incorrect authorized 1.14 E14.2 arithmetic")
 
+    if completion:
+        require(gains["adjoint_overlap"] == F(1,2) and actual["scores"]["adjoint_overlap"] == F(175,2)
+                and actual["complete"]["adjoint_overlap"] == F(307,5)
+                and actual["explicit"] == 21
+                and actual["coverage"] == actual["main_coverage"] == F(175,2),
+                "1.20 incorrect authorized F02 arithmetic")
     expected = copy.deepcopy(old)
+    if completion:
+        for counts_key in ("status_counts", "atomic_status_counts"):
+            expected[counts_key]["adjoint_overlap"]["partial"] -= 1
+            expected[counts_key]["adjoint_overlap"]["complete"] += 1
     expected.update(map_version=version, assessment_date=rev["date"],
                     assessment_state=assessment["assessment_state"], scoring_revision=rev,
                     route_scores=actual["scores"], main_only_route_scores=actual["main"],
@@ -314,8 +391,11 @@ def validate_transition(api, assessment, route_ids, project, *, candidate=False,
     expected["physical_supplier_audit"] = dict(no_new_proof_route_scores_rational=old["route_scores_rational"],
         no_new_proof_main_only_route_scores_rational=old["main_only_route_scores_rational"],
         accounting_only_score_increment_rational={r:rational(0) for r in route_ids},
-        new_mathematical_score_increment_rational={r:rational(0) for r in route_ids},
-        scope_grade_score_increment_rational={r:rational(gains[r]) for r in route_ids})
+        new_mathematical_score_increment_rational={r:rational(gains[r] if completion else 0) for r in route_ids},
+        scope_grade_score_increment_rational={r:rational(0 if completion else gains[r]) for r in route_ids})
+    if completion:
+        expected["physical_supplier_audit"]["completed_weight_increment_rational"] = {
+            r:rational(completion_gains[r]) for r in route_ids}
     require(same(expected, assessment), "incremental assessment differs from independent exact recount")
 
     # Reconstruct the pending candidate from independently checked exact final

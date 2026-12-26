@@ -116,6 +116,30 @@ APPROVED_STAGES = {
         "completed": F("59.40"),
         "explicit_grades": 22,
     },
+    "1.20.0": {
+        "predecessor": "1.19.0",
+        "prior_ledger_blob": "6e9ff5dd26a59322efdf35b0c972bca5fb08ff75",
+        "prior_assessment_blob": "520d5ac1df134026eddd19f3295979ec93ca3613",
+        "prior_test_blob": "c05a62b9cca66f56e1b5d431a07cc63c4972d9a8",
+        "prior_workflow_blob": "be9bbbcbb9d52ce269ed1daf48d282a0f0e56d52",
+        "decisions": {("F02", "adjoint_overlap"): F(2)},
+        "held": {"D08", "D09", "D10.2", "D11", "D12", "F01", "F03", "F04", "F05", "F06", "F08", "F10"},
+        "prior_grades": {("D08", "adjoint_overlap"): F(3, 4),
+                         ("D09", "adjoint_overlap"): F(3, 4),
+                         ("D10.2", "adjoint_overlap"): F(3, 4),
+                         ("D12", "adjoint_overlap"): F(3, 4),
+                         ("F01", "adjoint_overlap"): F(3, 4),
+                         ("F04", "adjoint_overlap"): F(3, 4),
+                         ("F03", "adjoint_overlap"): F(3, 4),
+                         ("F05", "adjoint_overlap"): F(3, 4),
+                         ("F06", "adjoint_overlap"): F(3, 4),
+                         ("F08", "adjoint_overlap"): F(3, 4),
+                         ("F10", "adjoint_overlap"): F(3, 4)},
+        "prior_score": F("87.00"),
+        "score": F("87.50"),
+        "completed": F("61.40"),
+        "explicit_grades": 21,
+    },
 }
 CANDIDATE = "--candidate" in sys.argv
 if CANDIDATE:
@@ -131,6 +155,7 @@ else:
                if CANDIDATE else json.loads((HERE / "ledger.json").read_bytes())["map_version"])
 assert VERSION in APPROVED_STAGES, "unauthorized incremental regression stage"
 APPROVED = APPROVED_STAGES[VERSION]
+COMPLETION = VERSION == "1.20.0"
 PREDECESSOR = APPROVED["predecessor"]
 ROUTE = "adjoint_overlap"
 ATOM = next(atom for atom, route in APPROVED["decisions"] if route == ROUTE)
@@ -317,15 +342,23 @@ class IncrementalGradeTransition(unittest.TestCase):
                          DELTA)
         self.assertEqual(after["atomic_gate_count"], 103)
         self.assertEqual(after["total_points"], 100)
-        self.assertEqual(after["status_counts"], self.before_assessment["status_counts"])
-        self.assertEqual(after["atomic_status_counts"], self.before_assessment["atomic_status_counts"])
+        for key in ("status_counts", "atomic_status_counts"):
+            expected = copy.deepcopy(self.before_assessment[key])
+            if COMPLETION:
+                expected[ROUTE]["partial"] -= 1
+                expected[ROUTE]["complete"] += 1
+            self.assertEqual(after[key], expected)
+        if COMPLETION:
+            self.assertEqual(after["grade_counts"][ROUTE],
+                             {"0": 0, "1": 74, "3/4": 21, "1/2": 8, "1/4": 0})
         for route in after["route_scores"]:
             if route != ROUTE:
                 self.assertEqual(after["route_scores"][route], self.before_assessment["route_scores"][route])
                 self.assertEqual(after["main_only_route_scores"][route],
                                  self.before_assessment["main_only_route_scores"][route])
             self.assertEqual(after["route_credit_breakdown"][route]["completed_weight"],
-                             self.before_assessment["route_credit_breakdown"][route]["completed_weight"])
+                             self.before_assessment["route_credit_breakdown"][route]["completed_weight"]
+                             + (F(2) if COMPLETION and route == ROUTE else F(0)))
         previous = leaf_records(self.before)
         current = leaf_records(self.pending)
         self.assertEqual(set(previous), set(current))
@@ -338,9 +371,10 @@ class IncrementalGradeTransition(unittest.TestCase):
             for route, state in node["routes"].items():
                 prior = old_node["routes"][route]
                 if (atom, route) in APPROVED["decisions"]:
-                    self.assertEqual(manager.grade_of(prior), F(1, 2))
-                    self.assertEqual(manager.grade_of(state), F(3, 4))
-                    self.assertEqual(state["status"], prior["status"])
+                    self.assertEqual(manager.grade_of(prior), F(3, 4) if COMPLETION else F(1, 2))
+                    self.assertEqual(manager.grade_of(state), F(1) if COMPLETION else F(3, 4))
+                    self.assertEqual(prior["status"], "partial")
+                    self.assertEqual(state["status"], "complete" if COMPLETION else prior["status"])
                     self.assertEqual(state["closure_evidence"][:len(prior["closure_evidence"])],
                                      prior["closure_evidence"])
                     row = rows[(atom, route)]
@@ -354,8 +388,18 @@ class IncrementalGradeTransition(unittest.TestCase):
                             prior_ids.add(source_id)
                     self.assertEqual([item["source"] for item in state["closure_evidence"]
                                       [len(prior["closure_evidence"]):]], expected_added)
-                    self.assertEqual(state["grade_basis"], row["grade_basis"])
-                    self.assertEqual(state["grade_review"]["reviewer"], row["reviewer"])
+                    if COMPLETION:
+                        for key in (*manager.GRADE_FIELDS, "partial_status_review"):
+                            self.assertNotIn(key, state)
+                        self.assertEqual(state["closure_note"], row["grade_basis"])
+                        self.assertEqual(state["completion_status_review"], self.plan["sources"][row["review"]]["id"])
+                        self.assertEqual(state["remaining_condition"], "")
+                        for key in ("hypothesis_checks", "excluded_claims", "next_action"):
+                            self.assertEqual(state[key], row[key])
+                        self.assertTrue(expected_added)
+                    else:
+                        self.assertEqual(state["grade_basis"], row["grade_basis"])
+                        self.assertEqual(state["grade_review"]["reviewer"], row["reviewer"])
                 else:
                     self.assertEqual(state, prior, (atom, route))
         for (atom, route), grade in APPROVED["prior_grades"].items():
@@ -365,8 +409,10 @@ class IncrementalGradeTransition(unittest.TestCase):
         self.assertEqual(self.pending["evidence"][:len(self.before["evidence"])], self.before["evidence"])
         audit = after["physical_supplier_audit"]
         self.assertEqual(audit["scope_grade_score_increment_rational"][ROUTE],
+                         {"numerator": 0, "denominator": 1} if COMPLETION else
                          {"numerator": DELTA.numerator, "denominator": DELTA.denominator})
         self.assertEqual(audit["new_mathematical_score_increment_rational"][ROUTE],
+                         {"numerator": DELTA.numerator, "denominator": DELTA.denominator} if COMPLETION else
                          {"numerator": 0, "denominator": 1})
         self.assertEqual(engine["validate"](vars(manager), self.pending, candidate=True), [])
 
@@ -398,8 +444,8 @@ class IncrementalGradeTransition(unittest.TestCase):
             ("held atom", change_atom),
             ("duplicate decision", duplicate),
             ("altered weight", set_row("weight", str(F(self.plan["decisions"][0]["weight"]) + F(1, 5)))),
-            ("status completion", set_row("status", "complete")),
-            ("grade completion", set_row("grade", "1")),
+            ("wrong status", set_row("status", "partial" if COMPLETION else "complete")),
+            ("wrong grade", set_row("grade", "3/4" if COMPLETION else "1")),
             ("wrong prior grade", set_row("prior_grade", "1/4")),
             ("native historical route", set_row("route", "native_original")),
             ("same provider alias", set_row("reviewer_family", "Claude Opus 6")),
@@ -409,6 +455,14 @@ class IncrementalGradeTransition(unittest.TestCase):
             ("missing scope receipt", set_row("review_receipt", {})),
             ("refusal overlap", lambda p: p["refused"].append(p["decisions"][0]["atom"])),
         ]
+        if COMPLETION:
+            mutations.extend([
+                ("wrong existing route", set_row("route", "wilson_majorana")),
+                ("wrong prior half", set_row("prior_grade", "1/2")),
+                ("empty completion hypotheses", set_row("hypothesis_checks", [])),
+                ("empty completion exclusions", set_row("excluded_claims", [])),
+                ("empty completion next action", set_row("next_action", "")),
+            ])
         with self.fixture_modules():
             self.assertEqual(engine["validate"](vars(manager), self.pending, candidate=True), [])
             for name, mutation in mutations:
@@ -475,13 +529,19 @@ class IncrementalGradeTransition(unittest.TestCase):
 
     def test_unreviewed_ledger_changes_rejected(self):
         mutations = (
-            ("changed completion", lambda d: leaf_records(d)[ATOM][0]["routes"][ROUTE].update(status="complete")),
+            ("changed completion", lambda d: leaf_records(d)[ATOM][0]["routes"][ROUTE].update(status="partial" if COMPLETION else "complete")),
             ("unapproved held atom", lambda d: leaf_records(d)[HELD_ATOM][0]["routes"][ROUTE].update(grade=F(3, 4))),
             ("rewritten original criterion", lambda d: leaf_records(d)[ATOM][0]["acceptance"].append("forged criterion")),
             ("rewritten prior grade basis", lambda d: leaf_records(d)["E14.2"][0]["routes"][ROUTE].update(grade_basis="forged")),
             ("source deleted", lambda d: d["evidence"].pop()),
             ("forged reviewer approval", lambda d: d["scoring_revision"].update(review_status="accepted")),
         )
+        if COMPLETION:
+            mutations += (
+                ("explicit grade-one injection", lambda d: leaf_records(d)[ATOM][0]["routes"][ROUTE].update(grade=F(1))),
+                ("forged completion scope", lambda d: leaf_records(d)[ATOM][0]["routes"][ROUTE].update(completion_status_review="forged")),
+                ("stale remaining condition", lambda d: leaf_records(d)[ATOM][0]["routes"][ROUTE].update(remaining_condition="forged")),
+            )
         for name, edit in mutations:
             wrong = copy.deepcopy(self.pending)
             edit(wrong)
@@ -510,6 +570,8 @@ class IncrementalGradeTransition(unittest.TestCase):
                 ("wrong scope audit", lambda a: a["physical_supplier_audit"]["scope_grade_score_increment_rational"]
                                                 .update({ROUTE: {"numerator": 99, "denominator": 5}})),
                 ("false full closure", lambda a: a.update(assessment_state="reviewed")),
+                ("false mathematical increment", lambda a: a["physical_supplier_audit"]["new_mathematical_score_increment_rational"]
+                                                .update({ROUTE: {"numerator": 99, "denominator": 5}})),
             ):
                 bad = copy.deepcopy(self.pending_assessment)
                 edit(bad)
@@ -574,6 +636,48 @@ class IncrementalGradeTransition(unittest.TestCase):
         tasks = read(ROOT / "coordination/tasks.json")
         raw = (HERE / "assessment.json").read_bytes()
         coord.validate(project, assessment, tasks, raw, published=True)
+
+
+class HistoricalAlternateAnchor(unittest.TestCase):
+    def test_recursive_read_only_object_anchor(self):
+        # A long chain of frozen historical runners must retain the actual
+        # outer commit without altering those archived programs or refs.
+        import os
+        import subprocess
+        old = HERE / "history/map_1_19_0/programs/n1/milestones/replay_grade_history.py"
+        live = HERE / "replay_grade_history.py"
+        code = r"""
+import os, pathlib, runpy, subprocess, sys, tempfile
+def git(repo, *args):
+    return subprocess.check_output(["git", "-C", str(repo), *args]).decode().strip()
+live, archived = [runpy.run_path(path) for path in sys.argv[1:]]
+with tempfile.TemporaryDirectory() as directory:
+    home = pathlib.Path(directory)
+    root = home / "repo0"
+    subprocess.run(["git", "init", "-q", "--object-format=sha1", str(root)], check=True)
+    git(root, "-c", "user.name=fixture", "-c", "user.email=fixture@example.invalid",
+        "commit", "-q", "--allow-empty", "-m", "exact outer object")
+    sha = git(root, "rev-parse", "HEAD")
+    prior = root
+    for depth in range(1, 10):
+        snap = home / ("repo" + str(depth))
+        # Repeated new wrappers reset the chain; six following unmodified
+        # archived wrappers exercise the deepest legacy replay.
+        (live if depth <= 3 else archived)["attach_git_objects"](prior, snap, sha)
+        assert git(snap, "rev-parse", "HEAD") == sha
+        assert git(snap, "rev-parse", "refs/remotes/origin/main") == sha
+        prior = snap
+    assert os.environ["GIT_ALTERNATE_OBJECT_DIRECTORIES"].split(os.pathsep)[0] == str(root / ".git/objects")
+    assert subprocess.run(["git", "-C", str(prior), "cat-file", "-e", "f"*40],
+                          capture_output=True).returncode != 0
+"""
+        env = dict(os.environ)
+        env.pop("GIT_ALTERNATE_OBJECT_DIRECTORIES", None)
+        for key in ("GIT_DIR", "GIT_WORK_TREE", "GIT_OBJECT_DIRECTORY"):
+            env.pop(key, None)
+        result = subprocess.run([sys.executable, "-I", "-B", "-c", code, str(live), str(old)],
+                                env=env, capture_output=True, text=True)
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
 
 
 if __name__ == "__main__":

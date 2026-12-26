@@ -210,9 +210,26 @@ def attach_git_objects(root: Path, snap: Path, commit: str):
     common_dir = Path(git(root, "rev-parse", "--path-format=absolute",
                           "--git-common-dir").decode().strip())
     objects = common_dir / "objects"
-    require(objects.is_dir() and "\n" not in str(objects), "invalid Git object store")
+    require(objects.is_dir() and "\n" not in str(objects) and os.pathsep not in str(objects),
+            "invalid Git object store")
+    # Every unchanged historical runner also creates a temporary object store
+    # whose alternates point to its immediate parent. Beyond Git's alternate
+    # nesting limit, an exact original commit becomes invisible despite being
+    # present in the checkout. Inherit a direct read-only anchor to the outer
+    # actual object store across recursive subprocesses; never replace an
+    # already inherited anchor. This affects object lookup only, not the
+    # historical ref, commit/tree/blob pins, suite, or archive-byte comparison.
+    inherited = os.environ.get("GIT_ALTERNATE_OBJECT_DIRECTORIES", "")
+    direct = str(objects)
+    if direct not in inherited.split(os.pathsep):
+        os.environ["GIT_ALTERNATE_OBJECT_DIRECTORIES"] = (
+            inherited + os.pathsep + direct if inherited else direct)
     subprocess.run(["git", "init", "-q", "--object-format=sha1", str(snap)], check=True)
-    (snap / ".git/objects/info/alternates").write_text(str(objects) + "\n")
+    # Do not also link the immediate parent in this new runner. A direct
+    # anchor alone preserves lookup but old Git helpers combine stderr with
+    # stdout; a too-deep on-disk chain would still emit warnings and spoil
+    # exact rev-parse comparisons. Reset the chain here, while leaving the
+    # old archived runners and their on-disk alternate behavior intact.
     # HEAD is intentionally the exact historical source main, not the current
     # candidate/merge commit. Some old tests export packet ancestry from HEAD.
     (snap / ".git/HEAD").write_text(commit + "\n")
