@@ -248,4 +248,20 @@ records the analytic inputs and the limits of the verification.
 discusses the spectral edge. No one of these implications supplies
 all remaining construction estimates.
 
+[Inverse moments](gap_dyadic_moment_dec27.md) gives a second
+selection of starting scales. Under the same continuum hypotheses,
+before using the gap, it proves uniform finiteness of the vacuum
+moments with weights $E^{-9}(E/M)^\alpha$ for the cubic curl
+and $E^{-10}(E/M)^\alpha$ for the real hook on a common low band,
+$0\le\alpha<4$. It keeps the invariant mass interval under
+each boost and sums the angular estimate on disjoint intervals.
+At one fixed tolerance the number of failed dyadic tests is
+then bounded over all sectors. The constants in the sequential
+operator argument remain nonnumerical. The
+[review](gap_dyadic_moment_review_dec27.md) covers the corrected
+boost action. The [finite checks](check_gap_dyadic_moment_dec27.mjs)
+test the powers, sign, cone geometry and finite sums.
+The [formal work on the earlier windows](../mass_gap_formal_20261227/README.md#32-boosted-columns-in-invariant-mass-windows)
+uses the factorial schedule of Common cutoffs.
+
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
