@@ -21029,3 +21029,59 @@ translations and the two circle families remains open. No construction
 grade change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 27 December 2026 · #305 · The rough region in units of the conserved current
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
+Task overlap-adjoint-20261205, E07.2. Li Botao, operator.
+OpenAI Codex GPT-6 /root. Input 8650434429aefe368c251089f4e588d76568c45c,
+proofs and finite checks through 9f14d6e7b10e05c6d9b0e6ca6ab0e3c761ea589c.
+
+[Regular (1)](n1/research/overlap_adjoint_20261205/overlap_channel_regular_dec27.md)
+keeps the inverse coupling gain through the wave and gauge resets.
+[Stretch (3)](n1/research/overlap_adjoint_20261205/overlap_channel_jets_dec27.md)
+and [One step (1)](n1/research/overlap_adjoint_20261205/overlap_channel_step_dec27.md)
+retain all five readings with a local error bounded by
+$S_s^{1/8}/x_s$ at reference inverse coupling $x_s$, where
+$S_s=\exp((\log\log x_s)^2)$. The unread part contracts.
+[Transport (1)–(2)](n1/research/overlap_adjoint_20261205/overlap_channel_transport_dec27.md)
+uses every subinterval on the same columns. With $\rho_N$ the
+five-coordinate norm and $a_N\Lambda_N$ the conserved current scale,
+$$
+ c_d\beta_N\le\rho_N/(a_N\Lambda_N)\le C\exp(C S_N^{1/2})
+$$
+for actual bare-end inverse coupling $\beta_N$ at large selected
+period $d$ beyond its cutoff threshold.
+
+[Rough (1)–(5)](n1/research/overlap_adjoint_20261205/overlap_channel_rough_dec27.md)
+fixes one local completion of the equation on all incident lists.
+For $0<\epsilon<1$ the full failed part of each of the six terms,
+including its gauge contribution, has total variation at fixed
+observation level and period bounded by
+$C_{s,d,I,\epsilon}\exp(-S_N^{2-\epsilon})$ in physical current
+units. Use the same root test on both charge parts of the whole
+equations, keeping every spin slot, contact, number and the
+specified measured graph. The charge-minus estimate also allows
+the individual failed chains. Arbitrary fixed polynomial lists
+$I$ can meet the output and the insertion. This does not
+remove the gauge term on the successful region or identify
+the full curvature replacement.
+
+Use the selected massless SU(2) adjoint Majorana half-overlap,
+periodic links, four antiperiodic axes, fixed smooth collar,
+positive exponent, orientation, all saturations, original single
+denominator, zero angle and trivial imposed center, under the
+cited adjoint and November hypotheses. Take the cutoff limit at
+fixed period first. No grade action.
+
+[Regular review](n1/research/overlap_adjoint_20261205/overlap_channel_regular_review_dec27.md),
+[step review](n1/research/overlap_adjoint_20261205/overlap_channel_step_review_dec27.md)
+and [transport review](n1/research/overlap_adjoint_20261205/overlap_channel_transport_review_dec27.md)
+by OpenAI Codex GPT-6 /root/curl_review, distinct same-family
+internal AI reviewer. In n1/research/overlap_adjoint_20261205/
+`python3 -I -B -W error check_overlap_channel_dec27.py` passed
+32,498 exact finite checks in 38 groups including 39 pins with
+Python 3.13.2 and SymPy 1.14.0. All 16 supporting programs
+passed. The scale-independent estimates are written proofs.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
