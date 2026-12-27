@@ -1428,6 +1428,56 @@ estimate on ordinary dyadic intervals see
 [Inverse moments](../mass_gap_20261227/gap_dyadic_moment_dec27.md)
 and its [separate written review](../mass_gap_20261227/gap_dyadic_moment_review_dec27.md).
 
+### 3.3. From mass intervals to a finite set of starting scales
+
+The [thirteen modules at b6f9f854](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/b6f9f854f5732b9b2b7c8f0cf6683cf8456abd15)
+supply two conclusions under separate sets of assumptions.
+See the [scope review](formal_moment_scope_review_dec27.md).
+
+First, [WindowColumns](XuGap/WindowColumns.lean) and
+[WindowGap](XuGap/WindowGap.lean) join the estimates of §3.2 to
+the uniform compression and Ward theorems. The input includes the
+means for the fixed shell differences, the uniform tail, the operator
+lift, the compression estimates and the Ward and spectrum data.
+A single positive $d$ works for every sector in the given family.
+For vector measures with the stated disintegration on open sets,
+[VacuumAtom](XuGap/VacuumAtom.lean) identifies the full energy
+projection at every $0\le b<d$ with the projection at momentum zero.
+The latter can have rank greater than one.
+
+Second, the proof of [Inverse moments](../mass_gap_20261227/gap_dyadic_moment_dec27.md)
+allows a finite bound on how many consecutive tests can fail.
+[FaceAxis](XuGap/FaceAxis.lean) and [FaceMesh](XuGap/FaceMesh.lean)
+choose a large coordinate and its sign, then use just the other
+two coordinates to cover the sphere. At boost $n\ge1$ this costs
+at most $726 n^2$ cells. [FaceEnergy](XuGap/FaceEnergy.lean)
+maps the outer energy shell at invariant mass at most $s$ into
+energy at most $3s$. [MassTransport](XuGap/MassTransport.lean)
+uses a row inequality on each *unchanged* mass interval. Its
+iteration from scale $s$ to $2^ks$ costs at most
+$1452 A (2^k)^{q+2}$ for squared matrix growth $A n^q$.
+
+[MomentScale](XuGap/MomentScale.lean), [MomentSplit](XuGap/MomentSplit.lean)
+and [MomentBudget](XuGap/MomentBudget.lean) normalize by energy
+to power $p=q+2+d$. Here $d>0$ denotes an integer exponent.
+The row inequality, the coarse spectral bound and an upper bound $U$
+on the timelike rest series enter explicitly. With these inputs,
+the weighted difference sum for any two finite ranges and
+$1\le w<2^d$ is at most
+$$
+                  \frac{1452 A U}{1-w2^{-d}}.
+$$
+The low-mass remainder tends to zero by the coarse bound.
+This includes the null contribution. The [series argument](XuGap/SeriesBudget.lean)
+and [finite selection](XuGap/FiniteStart.lean) feed
+[MomentStart](XuGap/MomentStart.lean). Given also the sequential
+operator lift and trial inequalities, it supplies a bandwidth $K$,
+a first level $J$ and an explicit final level $J+$`startCount`.
+The same final level works even if different sectors have different
+good tests in the interval. Neither the lift nor a numerical value
+of $K$ follows from the series inequality. No additional formal
+rubric row is claimed for either result.
+
 ## 4. Formalization rubric
 
 [SCORE.md](SCORE.md) is a separate measure of the **conditional**
