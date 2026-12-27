@@ -1,0 +1,12 @@
+# Repeated raw Ward insertion: exact finite ordered triangular contact identity
+
+Assume the actual finite undivided Ward functional L and odd raw differential operators V_i on gauge/Grassmann variables satisfy L(V_i F)=L(b_i F) with the exact original profile and normalization in b_i. This is an equality of linear functionals, not a Pfaffian-divided conditional law. The generator includes its actual profile, field-dependent velocity, Haar derivative, and all original source terms. For nonsmooth measured functions derivatives below are weak derivatives via duality of the same Haar density; no pointwise differentiation of a Borel observation.
+
+For polynomial P of parity p, graded Leibniz gives
+L(P V_j F)=(-1)^p L((b_j P-V_j P)F).
+Thus define P_0=1 and recursively
+P_j=(-1)^{j-1}(b_j P_{j-1}-V_j P_{j-1}).
+Exactly L(V_1 ... V_j F)=L(P_j F).
+In particular P_1=b_1 and P_2=b_1 b_2+V_2 b_1. No sign or source derivative is inferred from commuting generators. Each P_j has leading ordered product b_1...b_j; every other term contains fewer product factors, each an ordered V-chain applied to a b. This follows directly by graded Leibniz, preserving operator order. The resulting transformation is unit triangular on the finite ordered differentiated-contact roster and therefore invertible. A complete repeated Ward source must apply it on every proper subset, with all omitted indices unchanged. In the actual lattice framework the V_i derivative hitting a local b_k kernel ties those positions by the original true path/marked D chain, at any fixed derivative order, but derivative hitting measured transport remains the actual path variation. Regulator-local bare higher rows are therefore legitimate finite terms, not automatically vanishing.
+
+This identity isolates the exact additional hierarchy needed when an Eq source has not hit a B: original RepeatedPrescription profile-Taylor map only handles exactly-one Eq marked B clusters. It does not itself identify V_2 b_1 or the nested analogues as prescribed physical counterterms. To infer the full frozen E08.2 criterion, one must show the same original physical source map carries these differentiated rows (and their measured path incidences) to the permitted common local basis or supplies the equivalent direct nonperturbative repeated Ward identity on the prescribed source family. There is no additional assumption of separate raw b_i vanishing. No circular assertion that a renormalized B family is already the adjoint density of the physical Q is made. No score claim.
