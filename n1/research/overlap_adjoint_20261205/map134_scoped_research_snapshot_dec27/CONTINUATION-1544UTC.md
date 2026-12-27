@@ -1,0 +1,28 @@
+# Research continuation — 15:44 UTC, 27 December 2026
+
+Research-only, frozen rubric unchanged. Includes native isolated EOM-low source removal, exact additional ordinary primitive, conditional E16 expanded measured hierarchy and target-drift gap, E08 Hilbert domination and critical width obstruction, D01 high-action class and moderate geometry, and early qO raw source computation. The qO projected hard coefficients are diagnostics pending exact interval and native physical matching. Independently audited statements carry their explicitly named source/model assumptions. No claim of full original gate completion or unconditional continuum mass gap.
+
+- [E15-2-QG-R-effective-occupied-EOM-derivation-undivided-local-score-dec27.md](E15-2-QG-R-effective-occupied-EOM-derivation-undivided-local-score-dec27.md)
+- [E15-2-QG-R-isolated-low-EOM-gradezero-same-mask-adapted-projector-closure-dec27.md](E15-2-QG-R-isolated-low-EOM-gradezero-same-mask-adapted-projector-closure-dec27.md)
+- [E15-2-QG-adapted-original-P-high-projection-and-low-lineage-proof-947local-dec27.md](E15-2-QG-adapted-original-P-high-projection-and-low-lineage-proof-947local-dec27.md)
+- [E15-2-QG-R-W2-nonterminal-two-open-ordinary-scalar-positive-dec27.md](E15-2-QG-R-W2-nonterminal-two-open-ordinary-scalar-positive-dec27.md)
+- [E15-2-QG-R-W4-linear-ancestor-gauge-loop-ordered-Ward-IBP-scalar-dec27.md](E15-2-QG-R-W4-linear-ancestor-gauge-loop-ordered-Ward-IBP-scalar-dec27.md)
+- [E15-2-QG-R-high-pair-actual-weak2-model-original-reference-attribution-947local-dec27.md](E15-2-QG-R-high-pair-actual-weak2-model-original-reference-attribution-947local-dec27.md)
+- [E15-2-QG-R-W3-first-gauge-connected-high-branch-native-energy-bound-947local-dec27.md](E15-2-QG-R-W3-first-gauge-connected-high-branch-native-energy-bound-947local-dec27.md)
+- [E16-2-dense-measured-source-completion-and-original-scope-dec27.md](E16-2-dense-measured-source-completion-and-original-scope-dec27.md)
+- [E16-2-arbitrary-square-budget-single-free-ordinary-path-dec27.md](E16-2-arbitrary-square-budget-single-free-ordinary-path-dec27.md)
+- [E16-2-common-combined-Ward-expanded-measured-family-summary-dec27.md](E16-2-common-combined-Ward-expanded-measured-family-summary-dec27.md)
+- [E16-2-variable-history-scalar-transfer-bypass-dec27.md](E16-2-variable-history-scalar-transfer-bypass-dec27.md)
+- [E16-2-medium-gauge-average-required-reader-rate-dec27.md](E16-2-medium-gauge-average-required-reader-rate-dec27.md)
+- [np-E08-growing-width-fully-deleted-scalar-subquadratic-contact-transfer-dec27.md](np-E08-growing-width-fully-deleted-scalar-subquadratic-contact-transfer-dec27.md)
+- [np-E08-isolated-single-hit-ray-full-fixed-graph-monotone-arc-erosion-dec27.md](np-E08-isolated-single-hit-ray-full-fixed-graph-monotone-arc-erosion-dec27.md)
+- [np-E08-critical-root-absolute-norm-obstruction-positive-gaussian-wilson-model-dec27.md](np-E08-critical-root-absolute-norm-obstruction-positive-gaussian-wilson-model-dec27.md)
+- [np-E08-exterior-Hilbert-hit-quadratic-volume-bound-dec27.md](np-E08-exterior-Hilbert-hit-quadratic-volume-bound-dec27.md)
+- [np-E08-centered-component-root-finite-difference-and-hermite-shift-candidate-dec27.md](np-E08-centered-component-root-finite-difference-and-hermite-shift-candidate-dec27.md)
+- [np-E08-six-direction-native-norm-does-not-close-component-derivative-gain-dec27.md](np-E08-six-direction-native-norm-does-not-close-component-derivative-gain-dec27.md)
+- [D01-moderate-angle-cofactor-rational-area-criterion-dec27.md](D01-moderate-angle-cofactor-rational-area-criterion-dec27.md)
+- [D01-moderate-largest-pivot-left-visibility-quaternion-tangent-test-dec27.md](D01-moderate-largest-pivot-left-visibility-quaternion-tangent-test-dec27.md)
+- [D01-moderate-broad-column-tail-adaptive-radius-dec27.md](D01-moderate-broad-column-tail-adaptive-radius-dec27.md)
+- [D01-rank-one-color-defect-high-action-floor-shell-payment-dec27.md](D01-rank-one-color-defect-high-action-floor-shell-payment-dec27.md)
+- [D01-charged-radius-scalar-spectators-and-rank-one-strong-action-guard-dec27.md](D01-charged-radius-scalar-spectators-and-rank-one-strong-action-guard-dec27.md)
+- [np-QO-direct-gauge-arm-local-source-plan-dec27.md](np-QO-direct-gauge-arm-local-source-plan-dec27.md)
