@@ -35,20 +35,28 @@ theorem HookPanel.rebuild :
     zero_add,add_zero,zero_sub,sub_zero,neg_zero,neg_neg,neg_smul]
   congr 1 <;> module
 
-theorem HookPanel.vanish (h : ∀ a b, H.left a b = 0 ∧ H.right a b = 0) :
+def hookProbe (a b : ℂ) : Prop :=
+  (a = 1 ∧ b = 0) ∨ (a = 0 ∧ b = 1) ∨
+  (a = 1 ∧ b = 1) ∨ (a = 1 ∧ b = -1)
+
+theorem HookPanel.vanish (h : ∀ a b, hookProbe a b → H.left a b = 0 ∧ H.right a b = 0) :
     H.cut = HookPanel.zero := by
   rw [← H.rebuild]
-  simp [hookInverse,zero,fun a b => (h a b).1,fun a b => (h a b).2]
+  obtain ⟨a,b⟩ := h 1 0 (by simp [hookProbe])
+  obtain ⟨c,d⟩ := h 0 1 (by simp [hookProbe])
+  obtain ⟨e,f⟩ := h 1 1 (by simp [hookProbe])
+  obtain ⟨g,k⟩ := h 1 (-1) (by simp [hookProbe])
+  simp [hookInverse,zero,a,b,c,d,e,f,g,k]
 
 theorem HookPanel.modulo (W : Submodule ℂ X)
-    (h : ∀ a b, H.left a b ∈ W ∧ H.right a b ∈ W) :
+    (h : ∀ a b, hookProbe a b → H.left a b ∈ W ∧ H.right a b ∈ W) :
     H.cut.map W.mkQ = HookPanel.zero := by
   rw [← (H.natural W.mkQ).1]
   apply HookPanel.vanish
-  intro a b
+  intro a b hp
   rw [((H.natural W.mkQ).2 a b).1,((H.natural W.mkQ).2 a b).2]
-  exact ⟨(Submodule.Quotient.mk_eq_zero _).2 (h a b).1,
-    (Submodule.Quotient.mk_eq_zero _).2 (h a b).2⟩
+  exact ⟨(Submodule.Quotient.mk_eq_zero _).2 (h a b hp).1,
+    (Submodule.Quotient.mk_eq_zero _).2 (h a b hp).2⟩
 
 #print axioms XuGap.HookPanel.rebuild
 #print axioms XuGap.HookPanel.vanish

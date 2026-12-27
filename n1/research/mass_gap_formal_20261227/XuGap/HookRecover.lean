@@ -53,7 +53,7 @@ theorem HookSix.separate (p : A.chiral Complex.I = HookPanel.zero)
   rfl
 
 def HookSix.samples (W : Submodule ℂ X) (ζ : ℂ) : Prop :=
-  ∀ a b, (A.chiral ζ).left a b ∈ W ∧ (A.chiral ζ).right a b ∈ W
+  ∀ a b, hookProbe a b → (A.chiral ζ).left a b ∈ W ∧ (A.chiral ζ).right a b ∈ W
 
 theorem HookSix.recover (W : Submodule ℂ X)
     (p : A.samples W Complex.I) (m : A.samples W (-Complex.I)) (i j k : Fin 4) :
