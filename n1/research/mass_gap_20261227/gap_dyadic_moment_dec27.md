@@ -234,8 +234,10 @@ $$
     \int_{|\mathbf p|\le L}|\mathbf p|^{-2}\,d\nu_\beta(p)
  \le C_G L^2\sum_{|\beta|\le2} 4\pi C L .
 $$
-This proves (6). Applying (5) to a vector already projected
-to $W_j$ would have required a new locality assertion.
+This proves (6). The derivatives are taken on the
+unprojected vector. The sharply cut $P(W_j)$ is on the
+left throughout. No regularity under rotation of a sharp
+aperture or locality of a projected field has been used.
 
 ## 3. Rotation derivatives of the time-smeared vectors
 
@@ -393,9 +395,10 @@ $$
 $$
 Here $A(t_j)$ is the timelike set of §1. First boost by
 rapidity $\log(1/t_j)$ in the convention
-$U_\eta^{-1}FU_\eta=e^{h\eta}F$. Applying $U_\eta^{-1}$
-to the projected vacuum vector shows that its norm is
-$t_j^h$ times that of the column on the transformed set.
+$U_\eta^{-1}FU_\eta=e^{h\eta}F$. Apply $U_\eta$ to the
+projected vacuum vector. Since $U_\eta\Omega=\Omega$ and
+$U_\eta F U_\eta^{-1}=e^{-h\eta}F$, its norm is $t_j^h$
+times that of the column on the transformed set.
 This is covariance of the common spacelike restriction
 at fixed sites, with spectral projections on the external
 legs. No time test has yet been imposed. In either sign
