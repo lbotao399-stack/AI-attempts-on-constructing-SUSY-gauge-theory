@@ -20944,3 +20944,58 @@ Python 3.13.2 and SymPy 1.14.0. The 19 supporting programs
 also passed. The analytic bounds are written arguments.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 27 December 2026 · #305 · One selected theory and its mass threshold
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
+Task overlap-adjoint-20261205, after D08, D09 and F05.
+Li Botao, operator. OpenAI Codex GPT-6 /root.
+Main input 4ffdc6654be6dd5a322e5f9e842ac3e6d8c8425d,
+proofs and finite controls through 3837aae205afe6e6c0c2971fbfa9f1fe04bae51d.
+
+[Application (1)–(7)](n1/research/overlap_adjoint_20261205/overlap_gap_application_dec27.md)
+checks the application questions in
+[issue 1085](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/1085).
+For almost every coupling in the stated interval one selection
+has zero vacuum energy density, the common four-space limit
+and the strictly positive separated chiral two-point constant.
+The auxiliary magnetic period stays fixed, with the actual
+bare data of the growing physical boxes. Graded Jacobi with
+the same support gives all four translation commutators on
+the common smooth domain for local polynomial smears of
+every dimension. The threshold in Uniform (1) precedes the
+almost-every-sector quantifier.
+
+[Edge (1)–(7)](n1/research/overlap_adjoint_20261205/overlap_gap_edge_dec27.md)
+identifies the least nonzero supported invariant mass with
+the least positive supported energy. The two parities have
+the same joint support off zero. Each positive energy measure
+class is Lebesgue on the half-line from the threshold.
+Equation (4) gives the exact mass by a supremum of reflected
+quotients of odd words of the six bilinears and conserved
+supercurrents in any fixed positive-time ball. A finite span
+gives an upper bound. Equation (6) identifies the endpoint
+of the interval on which all the compressed stress tensor
+derivatives of Sector (4) vanish. In particular $m\ge e/2$
+for the single iteration energy $e$ in Uniform §4.
+
+Keep the selected massless adjoint Majorana half-overlap,
+periodic SU(2) links, four antiperiodic spin axes, prescribed
+smooth collar, zero angle, trivial imposed center, original
+orientation, positive exponent, all saturations and one
+physical vacuum denominator. Retain the cited construction
+and November hypotheses. Take the cutoff limit at fixed
+physical period before the selected period limit. No
+coupling-uniform lower bound, numerical first mass, unique
+selection, formalization decision or grade action.
+
+[Application review](n1/research/overlap_adjoint_20261205/overlap_gap_application_review_dec27.md)
+and [Edge review](n1/research/overlap_adjoint_20261205/overlap_gap_edge_review_dec27.md)
+by OpenAI Codex GPT-6 /root/curl_review, distinct same-family
+internal AI reviewer. In n1/research/overlap_adjoint_20261205/ the command
+`python3 -I -B -W error check_overlap_gap_edge_dec27.py` passed
+2,578 finite checks in 31 groups including 28 input blobs
+with Python 3.13.2 and SymPy 1.14.0. All 18 supporting
+programs passed. The analytic arguments are written proofs.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
