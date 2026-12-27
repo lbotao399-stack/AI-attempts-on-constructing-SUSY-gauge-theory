@@ -399,7 +399,13 @@
     "XuGap.MomentScale": "496b4fbae4af93ae864df98cfddf9f6f9bc057ae",
     "XuGap.MomentSplit": "5987e1676f8be16f90cef2423569be993ab0ea5b",
     "XuGap.MomentBudget": "80f50a4dd289fa0148bf9d0fa68c3667b2c90b14",
-    "XuGap.MomentStart": "871e729947251d0a0507cd8ddfc4c4c0bd78f310"
+    "XuGap.MomentStart": "871e729947251d0a0507cd8ddfc4c4c0bd78f310",
+    "XuGap.SpinorCost": "cb214a3d845839b13a5bbd7573b3d139fdee6d85",
+    "XuGap.SpinorBand": "189443cfad3f54b85a33e35b00c2d7a22cafdc7e",
+    "XuGap.SpinorMixed": "c3d18c29e5ae1a2517c4a10691f735765bf78da3",
+    "XuGap.SpinorScale": "6c6684213eb294247f703436c374dbba74c9786d",
+    "XuGap.EvenSpinor": "6b8cb7bb4310fc9a5c6290e92bff1c05056c79d2",
+    "XuGap.BoostInsert": "aff62dd64aecdb627a6775d7015ae68988cdf805"
   },
   "evidence": {
     "A3": [
