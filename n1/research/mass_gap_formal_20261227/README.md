@@ -1170,6 +1170,38 @@ $$
 $$
 This also excludes a nonzero null momentum without a limit in rapidity.
 
+### 3.1. One threshold in a direct integral
+
+A positive threshold in almost every factor can have essential
+infimum zero. In [Common cutoffs](../mass_gap_20261227/gap_common_cutoffs_dec27.md)
+the sector may change between blocks of trial energies. Inside
+each block it stays fixed. Disjoint mass windows then give a
+bound on the block mean that is uniform over the sectors.
+One diagonal choice makes all the fixed-band tests small.
+The written argument uses increasing bounded energy cutoffs
+in the original Hilbert spaces to lift this smallness. It
+takes the limit at fixed transfer range before discarding
+the very low transfers.
+
+* [SpinCube](XuGap/SpinCube.lean) bounds the entries of the
+  cubic spin action. [LevelScale](XuGap/LevelScale.lean)
+  separates factorial scales. [LevelMean](XuGap/LevelMean.lean)
+  and [LevelIntegral](XuGap/LevelIntegral.lean) handle the means,
+  integration and countable sums. [LevelSelection](XuGap/LevelSelection.lean)
+  chooses one level for a growing finite set of tests.
+* [TrialEstimates](XuGap/TrialEstimates.lean) normalizes the
+  physical estimates. [UniformShrinking](XuGap/UniformShrinking.lean)
+  uses a common tolerance to exclude an adversarial sequence
+  of sectors. [CommonWard](XuGap/CommonWard.lean) passes from
+  common vanishing to the spectral result with separate charge
+  limits in each sector. [IntegratedSupport](XuGap/IntegratedSupport.lean)
+  passes a common mass bound to the disintegrated vector measures.
+* The sequential lift, field estimates, Ward data and
+  disintegration remain inputs to these formal results.
+  The [finite checks](../mass_gap_20261227/check_gap_common_cutoffs_dec27.mjs)
+  cover the exponents, boosts and operator signs. The analytic
+  estimates require the written proofs and their hypotheses.
+
 ## 4. Formalization rubric
 
 [SCORE.md](SCORE.md) is a separate measure of the **conditional**
@@ -1205,8 +1237,12 @@ and [sector reduction](../mass_gap_20261227/gap_sector_dec27.md).
 [Nonvanishing](../mass_gap_20261227/gap_nonvanishing_dec27.md)
 uses an auxiliary fixed magnetic period to obtain a positive chiral
 moment for the selected construction under its cited November and
-construction inputs. The stated conclusion is sectorwise almost
-everywhere. It supplies no common positive lower bound over sectors.
+construction inputs. That note concludes sectorwise almost
+everywhere. The common bound requires a further argument, given in
+[Uniform](../overlap_adjoint_20261205/overlap_gap_ward_uniform_dec27.md),
+[Application](../overlap_adjoint_20261205/overlap_gap_application_dec27.md)
+and alternatively in §3.1 above. See also [Edge](../overlap_adjoint_20261205/overlap_gap_edge_dec27.md)
+for the first mass.
 These written implications receive no Lean credit here. The construction
 has a separate ledger.
 

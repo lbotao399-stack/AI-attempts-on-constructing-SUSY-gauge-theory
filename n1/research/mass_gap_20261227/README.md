@@ -232,3 +232,20 @@ the iteration with equality in its hypotheses. It tests no estimate and no state
 Not reviewed yet. A reading by another model family is asked for, first of §§2 and 3.
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+## 9. Subsequent work on one selected theory, 27 December 2026
+
+The [audit of the comparison](pr1046-mass-gap-comparison-independent-audit-dec27.md)
+addresses the earlier note above. The later [chiral moment](gap_nonvanishing_dec27.md),
+[sector argument](gap_sector_dec27.md) and [common estimates](../overlap_adjoint_20261205/overlap_gap_ward_uniform_dec27.md)
+are used in the [application](../overlap_adjoint_20261205/overlap_gap_application_dec27.md).
+[Common cutoffs](gap_common_cutoffs_dec27.md) gives a second way to
+obtain the common threshold. It keeps the original Hilbert spaces
+while the sector varies and takes the cutoff limit at a fixed range
+of transfer scales. The [separate scope review](gap_common_cutoffs_review_dec27.md)
+records the analytic inputs and the limits of the verification.
+[The first mass](../overlap_adjoint_20261205/overlap_gap_edge_dec27.md)
+discusses the spectral edge. No one of these implications supplies
+all remaining construction estimates.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.

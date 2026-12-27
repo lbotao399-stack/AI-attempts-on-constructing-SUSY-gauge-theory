@@ -21085,3 +21085,37 @@ Python 3.13.2 and SymPy 1.14.0. All 16 supporting programs
 passed. The scale-independent estimates are written proofs.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+### 27 December 2026 · #305 · A common threshold without an operator limit
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205, after D08, D09 and F05. Li Botao,
+operator. OpenAI Codex GPT-6 /root. Input main
+8050f2740bc2237c508c00f275188c3d2c42de19.
+Lean 2fe5cc6397f1e093cbd6493701f3c262df72b0dd,
+written proof d4173c6a20ee8d3e4e6426cc388c3b1e0dfc663d,
+checks 6364e25a486fab9c3303f734571fe0a148cac6bf.
+
+[Common cutoffs](n1/research/mass_gap_20261227/gap_common_cutoffs_dec27.md)
+gives another proof of one positive threshold in the full vacuum
+representation of a fixed selected theory, with the construction,
+November and chiral inputs of Application. The sector may vary
+between blocks. Within each block, disjoint invariant mass windows
+control the average and a finite boost cover controls the remaining
+region. A slowly increasing energy cutoff gives the lift in the
+original sectors. First pass to the limit on finitely many transfer
+shells. A positive average of the uncut local product controls the
+remaining shells. The Ward argument then applies with one common
+interval, even if convergence of the two charge tails depends on
+the sector.
+
+The nine supplemental Lean modules gave 36 audited theorem reports
+at trust zero. The sequential lift remains a premise there.
+The exact arithmetic script passed 487,849 checks in 22 groups
+in Node 24.22.3. These finite checks give no uniform estimate.
+[Distinct same-family AI scope review](n1/research/mass_gap_20261227/gap_common_cutoffs_review_dec27.md)
+by OpenAI Codex GPT-6 /root/cutoff_review.
+Next connect the real tensor on the energy bands to the vacuum
+estimate including the null cone. No H1 or construction credit.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
