@@ -13,6 +13,7 @@ import XuGap.SpinWeight
 import XuGap.TimelikeCover
 import XuGap.RootedBound
 import XuGap.CurlBound
+import XuGap.HookMetric
 import XuGap.CommonWard
 import XuGap.IntegratedSupport
 import XuGap.LevelIntegral

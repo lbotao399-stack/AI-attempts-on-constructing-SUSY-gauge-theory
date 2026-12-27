@@ -1,6 +1,6 @@
 # Xu conditional mass-gap formalization
 
-Rubric 1.0 · **67/100** · SU(2) · [paper v2](https://arxiv.org/abs/2612.20720v2)
+Rubric 1.0 · **70/100** · SU(2) · [paper v2](https://arxiv.org/abs/2612.20720v2)
 
 This measures verified steps of the conditional deduction. The lattice construction has a separate ledger.
 See [scope and assumptions](README.md) and [proof pins](evidence.json).
@@ -25,7 +25,7 @@ See [scope and assumptions](README.md) and [proof pins](evidence.json).
 | C5 | 3 | C.2 | [Checked](formal_timelike_review_dec27.md) | Prove strict improvement on timelike vacuum vectors including the angular average and cone limit. |
 | C6 | 2 | §6 | [Checked](formal_displacement_review_dec27.md) | Bound the displacement integral and endpoints with controlled powers and a strict vacuum remainder. |
 | C7 | 3 | C.3 | [Checked](formal_gradient_review_dec27.md) | Prove uniform gradient elimination, including null transfer and the admissible circles. |
-| D1 | 3 | §§6–7, D.1 | Open | Obtain the real projected tensor with correct relative coefficient and its shell bound. |
+| D1 | 3 | §§6–7, D.1 | [Checked](formal_tensor_review_dec27.md) | Obtain the real projected tensor with correct relative coefficient and its shell bound. |
 | D2 | 2 | D.1 | Open | Remove null spectral contributions and deduce the strict vacuum estimate on the real tensor. |
 | D3 | 4 | D.2 | Open | Prove the uniform small-region measurement estimate including the domain and locality argument. |
 | D4 | 3 | D.3 | Open | Establish the cone-supported density and short-smear approximation with the uniform norm. |

@@ -20999,3 +20999,33 @@ with Python 3.13.2 and SymPy 1.14.0. All 18 supporting
 programs passed. The analytic arguments are written proofs.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+### 2026-12-27 — The real tensor with both oriented shell estimates
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205. Li Botao, operator. OpenAI Codex GPT-6 /root.
+Input 4ffdc6654be6dd5a322e5f9e842ac3e6d8c8425d.
+Proof ef4a25619eebb4b343223a1d2b95ae9b4dd46fe2.
+
+[Xu Appendix D.1](n1/research/mass_gap_formal_20261227/README.md#215-the-real-tensor-and-its-two-chiral-components).
+The alternating contraction of the exterior derivative contributes
+twice the axial derivative. With $\kappa$ the real stress coefficient
+and $\lambda_*=\pm i$ the tested Hodge eigenvalue, the two phased
+charge variations require
+$$
+ 2i\kappa c\lambda_*=\tfrac32,\qquad c=\frac{3}{4i\kappa\lambda_*}.
+$$
+The conjugate stress equation follows on the same multiplet. The
+two polarized cubics recover the entire real projection. The norm
+on the energy band $E$ at transfer $sE$ is bounded by $CE^5s^{3/2}$.
+The timelike vacuum vector divided by $E^5$ tends to zero at fixed
+positive $s$. The light cone remains separate at this step.
+
+[Distinct same-family internal AI review](n1/research/mass_gap_formal_20261227/formal_tensor_review_dec27.md)
+by OpenAI Codex GPT-6 /root/heat_audit. Both fresh trust-zero replays
+checked 1,001 declarations in 200 modules. Conditional D1 takes
+67 to 70. The simultaneous realization of the compressed fields,
+translations and the two circle families remains open. No construction
+grade change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
