@@ -269,15 +269,7 @@
     "XuGap.TrialEstimates": "1be9f79fd52327b8943905e0f8d0f1b93a2aa0e0",
     "XuGap.CommonWard": "e6fd3101f5d5ae74020cc381cbf7b779d967fa8c",
     "XuGap.IntegratedSupport": "054aa2623f99d3580b8746c6981b5185df562091",
-    "XuGap.SpinCube": "0585a154885b83edcf364a59ce9ecb6fcbd43174",
-    "XuGap.HookPanel": "6fae411c9bfe94de71731ae77a61d46d24fb0dce",
-    "XuGap.HookInverse": "3cd927fca99d2c84c0a1fd569a1835c8ecb72af5",
-    "XuGap.HookReal": "81263644769a5b2b45f26b359c59c7484f63225a",
-    "XuGap.HookRecover": "a9294ecae534f706bb987597faeb69782d4ede44",
-    "XuGap.PauliWedge": "f37faec8539f46ca5621412ef9016c0ceeefdbd7",
-    "XuGap.HookFields": "d0e23857ffb91f4b86811d859387eb2cc8f86bba",
-    "XuGap.HookCoefficient": "95db2a5ea10e34a85793ed9c16262c45ce2ad6e1",
-    "XuGap.HookReality": "4bddfa5243882f6b2f8c018e767a62a4a904a411"
+    "XuGap.SpinCube": "0585a154885b83edcf364a59ce9ecb6fcbd43174"
   },
   "evidence": {
     "A3": [
