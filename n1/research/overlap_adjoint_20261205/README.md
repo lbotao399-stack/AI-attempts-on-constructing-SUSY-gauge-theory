@@ -707,3 +707,31 @@ The [complete-matrix calculation](overlap_neutral_repeated_marks_dec13.md) separ
 An explicitly auxiliary eight-coordinate half-overlap law has a kernel gap of one, a common analytic lifted inverse, and finite `6/5` moments of its complete 128-coefficient source vector. Its neutral response nonetheless has the exact nonanalytic term `-pi |m|^3/(2400 sqrt(2))` after the stated polynomial subtraction. This is a counterexample to an algebraic inference from those bounds; the actual gauge-integrated fourth response is not evaluated by it.
 
 The [distinct internal AI review](overlap_neutral_repeated_marks_dec13_review.md), [exact checker](check_overlap_neutral_repeated_marks_dec13.py), and [execution receipt](overlap_neutral_repeated_marks_dec13_checks.json) record **4,361** exact assertions, including vacuum-null fine endpoints inside vacuum-positive shared fibers. The actual repeated-mark estimate, physical massless normalization and arbitrary-depth admission remain open. No canonical grade changes.
+
+## Fixed-width six-run curvature and the ordered Ward identity
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
+From input **90fea1775eabfbdaac46c0332da21eeb9945d029**, 27 December 2026.
+
+1. [Fluctuation (2)](overlap_six_run_fluctuation_dec27.md) controls the
+   centered same-site clover average with the full output, prescribed
+   microscopic slots and separated original current rows before any
+   projection of the gauge history. See the
+   [scope review](overlap_six_run_fluctuation_review_dec27.md).
+2. [Projection (1)](overlap_six_run_paths_dec27.md) identifies the surviving
+   common-site matchings with their true connector and adjoint divisor
+   three. It allows fixed tree, four-run, six-run and ray paths, and
+   retains joint Borel reads. See the
+   [scope review](overlap_six_run_paths_review_dec27.md).
+3. [Ward (4)–(15)](overlap_six_run_ward_dec27.md) computes the
+   curvature–equation–current contact and its inverse. It gives
+   the comparison in total variation and the combined ordered
+   identities on those lists, conditional on the cited inputs.
+   See the [scope review](overlap_six_run_ward_review_dec27.md).
+   The [finite checks](check_overlap_six_run_dec27.js) cover color,
+   geometry and all restrictions in a small Berezin calculation.
+
+The quantitative comparison uses fixed positive widths. A
+local equation without transport and arbitrary concentrated
+shrinking root weights require further analysis. No full E16.2
+or construction credit is assigned.

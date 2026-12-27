@@ -1271,6 +1271,51 @@ A1, A2 and H1 still require the smooth domain, locality, covariance
 and spectral data of [BallObservation](XuGap/BallObservation.lean) for EvenLocalBand
 on the same net.
 
+### 2.18. Short time smears in the norm of the full column
+
+[Proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/b861ff272878c7f5121363e73bce8288b78eccd2).
+[D4 review](formal_lift_review_dec27.md). Xu v2 D.3, lines 2004–2069,
+using the time smears of C.1, lines 1730–1740.
+
+In each choice of units $i$, let $V_i=P_1$ and
+$Y_{ij}=P_{j+1}X_iP_{j+1}$. Put energy one in the first output
+piece $[0,1]$. The remaining pieces are $(j,j+1]$ for integers $j\ge1$.
+The [transfer generator](XuGap/LiftSpectrum.lean) $A_j$ on each
+piece differs from $\mathrm i j$ by at most one in operator norm.
+For a time test $g$, let $u_j(g)$ be the output piece applied to
+the entire input band, taken in the supremum norm over $i$.
+The bound $\|Y_{ij}\|\le C(1+j)^m$ and $m+3$ integrations by parts
+give, with $L(g)$ the test cost in [LiftBand](XuGap/LiftBand.lean),
+$$
+ (1+j)\|u_j(g)\|\le L(g)(1+j)^{-2},\qquad
+ \|\exp(zA_j)\|\le \exp(|z|-j\operatorname{Im}z)
+ \quad(\operatorname{Im}z\ge0).
+$$
+Thus the series and its first derivative converge locally uniformly
+up to the real axis. In the quotient by the closed span of columns
+supported in $[-r,r]$, the translates of a smooth bump of radius
+$\rho<r$ vanish on $|t|<r-\rho$. Their boundary derivative vanishes
+there. [Extension by zero](XuGap/LiftEdge.lean) and uniqueness give
+zero on every real translate. Integrate these translates against
+$g$, interchange the tests and send $\rho$ to zero.
+This [density argument](XuGap/LiftDensity.lean) takes place in the
+required column norm. It bypasses the auxiliary four-dimensional
+Schwartz density assertion.
+
+Fix $g$ of integral one, nonnegative and supported in $[-1/4,1/4]$.
+On the first piece the conjugation error is at most
+$2|t|\|Y_{i0}\|$. For any $r,\epsilon>0$,
+[short_compression](XuGap/LiftShort.lean) gives one smooth $f$
+supported in $[-r,r]$ such that for every $i$,
+$$
+ \|X_i(f)V_i\|\le 2L(g)+\epsilon,\qquad
+ \|Y_{i0}\|\le2\big(\epsilon+\|V_i X_i(f)V_i\|\big).
+$$
+If $\|Y_{ij}^\dagger\Omega\|\to0$ at each fixed $j$, then
+$\|X_i^\dagger(\bar f)\Omega\|\to0$ by the summable bound for
+this fixed test. The [adjoint](XuGap/LiftVacuum.lean) acts before
+output restriction. Its vacuum column includes arbitrarily high energies.
+
 ## 3. Dense cyclic family and spectrum
 
 For the cutoff $d=e/4$ the data of **WardBand** give the matrix

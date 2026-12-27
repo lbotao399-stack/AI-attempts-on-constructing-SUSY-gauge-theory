@@ -21208,3 +21208,57 @@ from 72 to 76. The uniform lift and common continuum realization
 remain open. No construction grade change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+### 2026-12-27 — Short time smears on the whole output
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205. Li Botao, operator. OpenAI Codex GPT-6 /root.
+Input 51a7771af59b0ac58b00a91508f44b005a9c5887.
+Proof b861ff272878c7f5121363e73bce8288b78eccd2.
+
+[Xu D4](n1/research/mass_gap_formal_20261227/XuGap/LiftShort.lean)
+proves simultaneous approximation for all energy units by one test
+of arbitrarily short time support. The one-sided transfer condition
+allows upper half-plane continuation of the whole column in the
+supremum norm. Its first derivative is summable up to the boundary.
+The adjoint vacuum limit uses the full output of the adjoint field.
+The short support is chosen after the uniform column bound.
+[Independent same-family internal AI review](n1/research/mass_gap_formal_20261227/formal_lift_review_dec27.md)
+by OpenAI Codex GPT-6 /root/heat_audit. The uniform approximation
+replaces the auxiliary density argument in four variables.
+
+Lean 4.19.0, lake build XuGap and two fresh trust-zero replays,
+including python3 -I -B -W error verify.py --render, agreed on
+1,224 declarations in 259 modules. The [conditional rubric](n1/research/mass_gap_formal_20261227/SCORE.md)
+moves from 76 to 79. The local approximation and its application
+to the common continuum tensor remain separate. No construction credit.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 2026-12-27 · Issue 305 · standalone curvature in the ordered current hierarchy
+
+On adjoint overlap E16.2, input **90fea1775eabfbdaac46c0332da21eeb9945d029**,
+I proved the centered same-site scalar estimate at
+[1b979f6d](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/1b979f6dfe34e5510e9a9d051543971bca0a84cc/n1/research/overlap_adjoint_20261205/overlap_six_run_fluctuation_dec27.md)
+and the fixed-width projected matchings at
+[86ca06f4](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/86ca06f41bbbdb7559e41f83a67a7e8c7321616b/n1/research/overlap_adjoint_20261205/overlap_six_run_paths_dec27.md).
+The [ordered calculation](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/984913bcdc6b25412b468c4e720a6f01cd30d07d/n1/research/overlap_adjoint_20261205/overlap_six_run_ward_dec27.md)
+keeps the pure curvature pair. A current consumed by an equation
+leaves another clover. At that site's mixed contraction the same
+unmarked finite mean and connector are required before limiting.
+The correction is signed on every complementary sublist.
+At fixed stage the total variation error for the completed
+comparison has power $a^{1/32}$, plus the retained-start term
+when needed. All bounds use the cited integration inputs.
+
+The [finite examples](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2102c6ec856e7c2eff6c6a2d0c309c31bef57190/n1/research/overlap_adjoint_20261205/check_overlap_six_run_dec27.js)
+passed 130264 exact checks in 22 groups in V8, including a
+zero-vacuum example with saturated output. The three distinct
+same-family internal AI reviews by OpenAI Codex GPT-6
+/root/cutoff_review are recorded through
+[b858aece](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b858aecedf930f52b85248a7bdb12f0f93d2679c/n1/research/overlap_adjoint_20261205/overlap_six_run_ward_review_dec27.md).
+Their scope is the stated fixed positive widths. Compare the
+broader draft in #1070 before extending this result to concentrated
+tree budgets and local equations. No gate or score change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
