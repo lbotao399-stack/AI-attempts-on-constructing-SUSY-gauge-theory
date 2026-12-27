@@ -319,7 +319,22 @@
     "XuGap.TrialEstimates": "1be9f79fd52327b8943905e0f8d0f1b93a2aa0e0",
     "XuGap.CommonWard": "e6fd3101f5d5ae74020cc381cbf7b779d967fa8c",
     "XuGap.IntegratedSupport": "054aa2623f99d3580b8746c6981b5185df562091",
-    "XuGap.SpinCube": "0585a154885b83edcf364a59ce9ecb6fcbd43174"
+    "XuGap.SpinCube": "0585a154885b83edcf364a59ce9ecb6fcbd43174",
+    "XuGap.MassWindows": "7f070b8fe2da5c45e122d97567e1cb6657a7db42",
+    "XuGap.NullMesh": "fdd8f93cd639d6f457cd0760575b6edf44869680",
+    "XuGap.MassRim": "514b904240ca3802bad212184286b47d9b69e8bf",
+    "XuGap.RimPower": "880d9bff117ba374ce168c55702b9d7d10e1130c",
+    "XuGap.CovariantRows": "b20a6733d61e36051bf47f9b9849ae26109f9852",
+    "XuGap.FullVacuumMean": "b092fdb40c1b9ed1791c82331565afbe41bd77fd",
+    "XuGap.TensorBoost": "8e5d9c7f7ab953c1dda792c2b8c17d1e6651149c",
+    "XuGap.NullMass": "ff9e0f1a4d449324664f5299469f32742cc32773",
+    "XuGap.SpinGrowth": "65a2e6b30f03f12c87bfb36382b450f1f67afd10",
+    "XuGap.InteriorAverage": "d47fa2265ff72da69da1853b4d59ea5d5240e85b",
+    "XuGap.SectorOrbits": "b208b24816b9466d98b77abfee7ae2dcecea99d5",
+    "XuGap.WindowFrame": "1eda961b4489d4504b649cba4d28c21b1699a12a",
+    "XuGap.WindowOdd": "254074e1eb2d4b2d766dddddb59f40a9f64f83cd",
+    "XuGap.WindowEven": "3713fb5344cc9ba568d3926ece368c51773fdeb6",
+    "XuGap.WindowSum": "cbf59d842ca493d8cef417750eeb7d6c4497e1dc"
   },
   "evidence": {
     "A3": [

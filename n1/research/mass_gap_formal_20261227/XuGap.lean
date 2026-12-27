@@ -19,3 +19,6 @@ import XuGap.CommonWard
 import XuGap.IntegratedSupport
 import XuGap.LevelIntegral
 import XuGap.SpinCube
+import XuGap.NullMass
+import XuGap.WindowEven
+import XuGap.WindowSum
