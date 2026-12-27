@@ -1266,6 +1266,53 @@ the very low transfers.
   cover the exponents, boosts and operator signs. The analytic
   estimates require the written proofs and their hypotheses.
 
+### 3.2. Boosted columns in invariant mass windows
+
+The fifteen additional modules at
+[`c147ed78`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/c147ed782bc4e8935695d214941e7ca36f5e4168)
+expand the spectral estimates in §§1–3 of Common cutoffs.
+The [scope review](formal_common_windows_review_dec27.md)
+records the hypotheses still needed.
+
+* [NullMesh](XuGap/NullMesh.lean), [MassRim](XuGap/MassRim.lean)
+  and [RimPower](XuGap/RimPower.lean) cover the region
+  $p^0\le b$, $0\le p^2\le (b/n^2)^2$, including the vertex.
+  The squared norm divided by $b^p$ costs $O(n^{3+q-p})$.
+  Here $q$ controls the squared boost entries.
+  [CovariantRows](XuGap/CovariantRows.lean),
+  [TensorBoost](XuGap/TensorBoost.lean),
+  [NullMass](XuGap/NullMass.lean) and [SpinGrowth](XuGap/SpinGrowth.lean)
+  apply this to the rank-three real tensor and cubic spinor.
+  The exponents are $-1$ and $-3$. The input measures can
+  have infinite total mass.
+* [MassWindows](XuGap/MassWindows.lean),
+  [InteriorAverage](XuGap/InteriorAverage.lean) and
+  [SectorOrbits](XuGap/SectorOrbits.lean) use a single finite
+  measure for the local smeared vector in each sector of a block.
+  The rotation argument retains a common modulus for the
+  difference vectors as an assumption. [WindowFrame](XuGap/WindowFrame.lean)
+  tracks invariant mass under the boost.
+  [WindowOdd](XuGap/WindowOdd.lean) and
+  [WindowEven](XuGap/WindowEven.lean) bound the restricted
+  columns given the spectral, translation and charge identities.
+  In the even estimate the inverse derivative is used on a
+  patch where it is bounded in the divided variables.
+* [WindowSum](XuGap/WindowSum.lean) controls a telescope of
+  differences with a uniformly small tail.
+  [FullVacuumMean](XuGap/FullVacuumMean.lean) recovers the
+  full mean by fixing the relative width first. At this pin
+  the restricted curl estimate remains an input to
+  `SpinVacuum.mean_of_window`. Neither the continuum
+  realization of that input nor the operator lift is part
+  of those fifteen modules.
+
+The 56 public declaration reports of these additional modules
+were checked individually at trust zero. This supplementary
+work gives no additional D2 or H1 credit. For the stronger
+estimate on ordinary dyadic intervals see
+[Inverse moments](../mass_gap_20261227/gap_dyadic_moment_dec27.md)
+and its [separate written review](../mass_gap_20261227/gap_dyadic_moment_review_dec27.md).
+
 ## 4. Formalization rubric
 
 [SCORE.md](SCORE.md) is a separate measure of the **conditional**
