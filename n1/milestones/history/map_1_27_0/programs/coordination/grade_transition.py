@@ -1,0 +1,610 @@
+"""Independent, incremental grade-only coordination recount.
+
+No call to the milestone replay or scorer is made.  The transition is checked
+against the immutable predecessor on the exact source main, using the same
+declared atomic weights and all route/source states.  Archived historical
+programs are replayed separately rather than asking the live 1.13 validator to
+read a 1.14 ledger.
+"""
+from __future__ import annotations
+
+import copy
+import json
+import re
+import runpy
+from fractions import Fraction as F
+from pathlib import Path
+
+REASON = ("Cross-family reviewed non-default partial grades on existing route(s); "
+          "no criterion, status, weight, or completed-weight change.")
+COMPLETION_REASON = ("Cross-family reviewed completion of existing adjoint overlap F02; "
+                     "no criterion, weight, route, or scoring-rule change.")
+COMPLETION_121_REASON = ("Cross-family reviewed completion of existing adjoint overlap F04 and F08; "
+                         "no criterion, weight, route, or scoring-rule change.")
+COMPLETION_122_REASON = ("Cross-family reviewed completion of existing adjoint overlap F03 and F07; "
+                         "no criterion, weight, route, or scoring-rule change.")
+COMPLETION_124_REASON = ("Cross-family reviewed completion of existing adjoint overlap F10; "
+                         "no criterion, weight, route, or scoring-rule change.")
+ACTIVE_ROUTES = ("wilson_majorana", "adjoint_overlap")
+PLAN_PREFIX = "n1/milestones/grade_transitions/"
+# The first generic step is anchored to the actually published map, not any
+# user-provided predecessor that happens to have the same version string.
+BASELINE_113 = {
+    "n1/milestones/ledger.json": "2bdbc78f6950f589ac2075776b2a417f21aea216",
+    "n1/milestones/assessment.json": "bde8b1d9342d42a749cdd7020c311d90746b675b",
+    "coordination/project.json": "80af01ff9f83c20b6128cb32a6ea070207f5ea31",
+}
+CANONICAL = frozenset(("README.md", "assessment.json", "catalog.md", "ledger.json",
+                       "obstructions.md", "revisions.md", "scope_audit.md", "workflow.md"))
+
+
+def transition_version(version):
+    m = re.fullmatch(r"1\.([1-9][0-9]*)\.0", version) if isinstance(version, str) else None
+    return bool(m and int(m.group(1)) >= 14)
+
+
+def stem(version):
+    if not transition_version(version):
+        raise ValueError("unsupported incremental grade map")
+    return "map_" + version.replace(".", "_")
+
+
+def plan_path(version):
+    return PLAN_PREFIX + stem(version) + ".json"
+
+
+def pin_path(version):
+    return "coordination/grade_transition_assessment_pin_" + version.rsplit(".", 1)[0].replace(".", "_") + ".json"
+
+
+def archive_path(plan, original):
+    base = "n1/milestones/history/map_" + plan["predecessor"].replace(".", "_")
+    if original.startswith("n1/milestones/") and original.removeprefix("n1/milestones/") in CANONICAL:
+        tail = original.removeprefix("n1/milestones/")
+    elif original == "coordination/project.json":
+        tail = "project.json"
+    elif original == "coordination/assessment.json":
+        tail = "coordination_assessment.json"
+    elif original == "COORDINATION.md":
+        tail = original
+    else:
+        tail = "programs/" + original
+    return base + "/" + tail
+
+
+def rational(value):
+    value = F(value)
+    return {"numerator": value.numerator, "denominator": value.denominator}
+
+
+def strict_object(pairs):
+    result = {}
+    for key, value in pairs:
+        if key in result:
+            raise ValueError("duplicate grade plan JSON field: " + key)
+        result[key] = value
+    return result
+
+
+def model_family(value):
+    """Independent provider-family identity, not the model/version label."""
+    if not isinstance(value, str) or not value.strip():
+        raise ValueError("empty grade review model family")
+    tokens = set(re.findall(r"[a-z]+", value.casefold()))
+    groups = {
+        "openai": {"openai", "gpt", "codex", "astra"},
+        "anthropic": {"anthropic", "claude", "opus", "sonnet"},
+        "google": {"google", "gemini", "antigravity"},
+    }
+    recognized = [name for name, family in groups.items() if tokens & family]
+    if len(recognized) != 1:
+        raise ValueError("unrecognized or ambiguous grade review model family")
+    return recognized[0]
+
+
+def validate_transition(api, assessment, route_ids, project, *, candidate=False, published=False):
+    root = api["ROOT"]
+    require, same, blob = api["require"], api["grade_same"], api["git_blob_sha"]
+    exact = api["grade_json_bytes"]
+    version = assessment["map_version"]
+    raw_plan = (root / plan_path(version)).read_bytes()
+    plan = json.loads(raw_plan, parse_float=F, object_pairs_hook=strict_object)
+    require(set(plan) == {"version", "predecessor", "date", "timezone", "human_operator",
+            "implementation_author", "implementation_authors", "source_main", "archive",
+            "sources", "decisions", "refused", "reviewed_paths"},
+            "incremental grade plan schema changed")
+    require(plan["version"] == version and
+            plan["predecessor"] == "1." + str(int(version.split(".")[1])-1) + ".0",
+            "incremental grade predecessor is not the immediately prior version")
+    completion = version in {"1.20.0", "1.21.0", "1.22.0", "1.24.0"}
+    completion121 = version == "1.21.0"
+    completion122 = version == "1.22.0"
+    partial123 = version == "1.23.0"
+    partial125 = version == "1.25.0"
+    partial126 = version == "1.26.0"
+    partial127 = version == "1.27.0"
+    if partial127:
+        require([(d["atom"], d["route"], F(d["weight"])) for d in plan["decisions"]]
+                == [("E15.2", "adjoint_overlap", F(4,5))]
+                and sorted(plan["refused"]) == ["D11", "E07.2", "E12.2", "E13.2", "E16.2"],
+                "1.27 authorizes only E15.2 partial reassessment and the exact held set")
+    if partial126:
+        require([(d["atom"], d["route"], F(d["weight"])) for d in plan["decisions"]]
+                == [("E08.2", "adjoint_overlap", F(8,5))],
+                "1.26 authorizes only E08.2 partial reassessment")
+    if partial125:
+        require([(d["atom"], d["route"], F(d["weight"])) for d in plan["decisions"]]
+                == [("E10.2", "adjoint_overlap", F(4,5))],
+                "1.25 authorizes only E10.2 partial reassessment")
+    completion124 = version == "1.24.0"
+    if completion124:
+        require([(d["atom"], d["route"], F(d["weight"])) for d in plan["decisions"]]
+                == [("F10", "adjoint_overlap", F(2))],
+                "1.24 authorizes only F10 completion")
+    if partial123:
+        require([(d["atom"], d["route"], F(d["weight"])) for d in plan["decisions"]]
+                == [("E13.2", "adjoint_overlap", F(8,5))],
+                "1.23 authorizes only E13.2 partial reassessment")
+    if version == "1.20.0":
+        require(len(plan["decisions"]) == 1 and plan["decisions"][0]["atom"] == "F02"
+                and plan["decisions"][0]["route"] == "adjoint_overlap",
+                "1.20 authorized completion singleton changed")
+    if completion121:
+        require([(d["atom"], d["route"], F(d["weight"])) for d in plan["decisions"]]
+                == [("F04", "adjoint_overlap", F(1)), ("F08", "adjoint_overlap", F(2))],
+                "1.21 ordered F04/F08 completion decision set changed")
+    if completion122:
+        require([(d["atom"], d["route"], F(d["weight"])) for d in plan["decisions"]]
+                == [("F03", "adjoint_overlap", F(1)), ("F07", "adjoint_overlap", F(1))],
+                "1.22 ordered F03/F07 completion decision set changed")
+    completion_weights = ({"F10": F(2)} if completion124 else
+                          {"F03": F(1), "F07": F(1)} if completion122 else
+                          {"F04": F(1), "F08": F(2)} if completion121 else {"F02": F(2)})
+    completed_count = 2 if completion121 or completion122 else 1
+    if version == "1.14.0":
+        require(all(plan["archive"].get(p) == h for p, h in BASELINE_113.items()),
+                "incremental grade anchor differs from published 1.13")
+        require([d["atom"] for d in plan["decisions"]] == ["E14.2"]
+                and sorted(plan["refused"]) == ["D06.2", "E12.2", "E13.2", "E15.2"],
+                "1.14 authorized grade decision set changed")
+
+    pins = runpy.run_path(str(root / "n1/milestones/grade_transition_pin.py"))
+    pins["verify_sources"](plan, root=root)
+
+    def archived(original):
+        data = (root / archive_path(plan, original)).read_bytes()
+        require(blob(data) == plan["archive"][original], "altered archived input " + original)
+        return data
+
+    before = json.loads(archived("n1/milestones/ledger.json"), parse_float=F)
+    old_bytes = archived("n1/milestones/assessment.json")
+    old = json.loads(old_bytes, parse_float=F)
+    old_project = json.loads(archived("coordination/project.json"), parse_float=F)
+    require(before["map_version"] == old["map_version"] == plan["predecessor"]
+            and old["assessment_state"] == "reviewed"
+            and same(old["scoring_revision"], before["scoring_revision"])
+            and old["scoring_rule"] == "graded_v1"
+            and set(old["route_scores"]) == route_ids,
+            "incremental grade predecessor not canonical reviewed same-route assessment")
+    # Authenticate the old published assessment pin, not only its archive hash.
+    old_source = old_project["milestone_source"]
+    require(not old_source.get("pending_pins") and old_source["assessment_path"] == "n1/milestones/assessment.json"
+            and old_source["assessment_blob"] == blob(old_bytes)
+            and old_source["assessed_main"] == before["assessed_main"],
+            "incremental predecessor lacks final coordination pin")
+    old_pin = ("coordination/overlap_partial_grade_assessment_pin_1_13.json"
+               if plan["predecessor"] == "1.13.0" else pin_path(plan["predecessor"]))
+    old_verifier = runpy.run_path(str(root / "n1/milestones/published_pin.py"))["verify"]
+    old_verifier(json.loads((root / old_pin).read_bytes()), old_source["commit"],
+                 old_source["assessment_path"], old_source["assessment_blob"], old_bytes)
+
+    live = json.loads((root / "n1/milestones/ledger.json").read_bytes(), parse_float=F)
+    status = "pending" if candidate else "accepted"
+    require(assessment["assessment_state"] == ("proposed" if candidate else "reviewed"),
+            "pending or reviewed transition must use the appropriate check mode")
+    require(not (candidate and published), "candidate cannot be a published transition")
+    require(same(live["scoring_revision"], assessment["scoring_revision"]),
+            "incremental grade ledger revision disagrees with assessment")
+    main = plan["source_main"]
+    expected_ledger = copy.deepcopy(before)
+    expected_ledger.update(map_version=version, assessment_date=plan["date"],
+                           assessment_timezone=plan["timezone"], assessed_main=main["commit"],
+                           assessed_main_tree=main["tree"])
+    expected_ledger["scoring_revision_history"].append(copy.deepcopy(before["scoring_revision"]))
+    registered = {s["id"]: s for s in before["evidence"]}
+    ids = {}
+    for name, source in plan["sources"].items():
+        require(set(source) == {"id", "path", "commit", "blob_sha", "kind", "pull_request", "availability", "url"},
+                "unexpected incremental grade source fields")
+        identity = source["id"]
+        require(identity == source["commit"] + ":" + source["path"]
+                and Path(source["path"]).name == name and source["availability"] == "assessed_main"
+                and blob((root / source["path"]).read_bytes()) == source["blob_sha"],
+                "invalid incremental grade source metadata or bytes")
+        if identity in registered:
+            require(same(source, registered[identity]), "incremental grade source changed existing record")
+        else:
+            require(not any(s["path"] == source["path"] and s["blob_sha"] == source["blob_sha"]
+                            and s["availability"] == "assessed_main" for s in registered.values()),
+                    "duplicate incremental grade source bytes")
+            expected_ledger["evidence"].append(copy.deepcopy(source))
+            registered[identity] = source
+            if source["commit"] not in expected_ledger["main_evidence_commits"]:
+                expected_ledger["main_evidence_commits"].append(source["commit"])
+        ids[name] = identity
+
+    leaves = api["grade_leaves"](expected_ledger)
+    prior = api["grade_totals"](before)
+    rows = []
+    seen = set()
+    refused = plan["refused"]
+    require(isinstance(refused, list) and len(set(refused)) == len(refused)
+            and all(x in leaves for x in refused), "invalid held-grade set")
+    if partial127:
+        for atom in ("D11", "E07.2", "E12.2", "E13.2", "E16.2"):
+            held = leaves[atom][0]["routes"]["adjoint_overlap"]
+            require(held["status"] == "partial"
+                    and F(held.get("grade", "1/2"))
+                        == (F(1,2) if atom in {"D11", "E07.2"} else F(3,4)),
+                    "1.27 incorrect held predecessor grade " + atom)
+    gains = {r: F(0) for r in route_ids}
+    completion_gains = {r: F(0) for r in route_ids}
+    used = set()
+    completion_scope_ids, completion_receipt_ids = set(), set()
+    require(isinstance(plan["decisions"], list) and plan["decisions"], "empty incremental grade decisions")
+    for row in plan["decisions"]:
+        decision_fields = {"atom", "route", "weight", "prior_grade", "grade", "status", "grade_basis",
+                           "review", "reviewer", "reviewer_family", "author_family", "review_sections",
+                           "review_receipt", "proofs", "proof_sections"}
+        if completion:
+            decision_fields |= {"hypothesis_checks", "excluded_claims", "next_action"}
+        require(set(row) == decision_fields, "unexpected incremental grade decision fields")
+        atom, route = row["atom"], row["route"]
+        key = atom, route
+        require(key not in seen and atom not in refused and route in ACTIVE_ROUTES,
+                "duplicate, held or inactive incremental grade decision")
+        seen.add(key)
+        leaf, weight = leaves[atom]
+        st = leaf["routes"][route]
+        if completion:
+            require(atom in completion_weights and route == "adjoint_overlap"
+                    and weight == F(row["weight"]) == completion_weights[atom]
+                    and st["status"] == "partial" and row["status"] == "complete"
+                    and F(row["prior_grade"]) == F(3,4) and F(st["grade"]) == F(3,4)
+                    and F(row["grade"]) == 1
+                    and all(k in st for k in ("grade", "grade_basis", "grade_review"))
+                    and st["grade_review"]["evidence"]
+                    and "completion_status_review" not in st,
+                    version + " must complete only the authorized original 3/4 state")
+            require(all(isinstance(row[k], list) and row[k]
+                        and all(isinstance(x, str) and x.strip() for x in row[k])
+                        for k in ("hypothesis_checks", "excluded_claims"))
+                    and isinstance(row["next_action"], str) and row["next_action"].strip(),
+                    version + " completion missing exact scoped hypotheses, exclusions or next action")
+        else:
+            require(weight == F(row["weight"]) and row["status"] == st["status"] == "partial"
+                    and F(row["prior_grade"]) == F(1,2) and F(row["grade"]) == F(3,4)
+                    and not any(k in st for k in ("grade", "grade_basis", "grade_review")),
+                    "incremental grade may not alter weights or status: " + atom)
+        require(st["closure_evidence"] and all(registered[x["source"]]["availability"] == "assessed_main"
+                                              for x in st["closure_evidence"]),
+                "incremental grade requires existing main-available partial evidence")
+        require(isinstance(row["reviewer"], str) and row["reviewer"].strip()
+                and isinstance(row["grade_basis"], str) and row["grade_basis"].strip()
+                and model_family(row["reviewer"]) == model_family(row["reviewer_family"])
+                and model_family(row["reviewer_family"]) != model_family(row["author_family"])
+                and plan["sources"][row["review"]]["kind"] == "scope_review"
+                and row["review_receipt"]["commit"] == plan["sources"][row["review"]]["commit"]
+                and row["proofs"] and len(row["proofs"]) == len(set(row["proofs"]))
+                and set(row["proof_sections"]) == set(row["proofs"])
+                and all(plan["sources"][p]["kind"] == "proof_note" for p in row["proofs"]),
+                "incremental grade lacks cross-family scope or proof evidence: " + atom)
+        if completion or partial123 or partial125 or partial126 or partial127:
+            frozen_ids = {x["id"] for x in before["evidence"]}
+            receipt = row["review_receipt"]
+            scope_source = plan["sources"][row["review"]]
+            require(ids[row["review"]] not in frozen_ids and isinstance(receipt, dict)
+                    and set(receipt) == {"id", "commit", "url"}
+                    and type(receipt["id"]) is int and receipt["id"] > 0
+                    and receipt["commit"] == scope_source["commit"]
+                    and receipt["url"] == ("https://github.com/" + before["repository"] + "/pull/"
+                        + str(scope_source["pull_request"]) + "#pullrequestreview-" + str(receipt["id"])),
+                    version + (" needs a new exact cross-family partial scope receipt" if partial123 or partial125 or partial126 or partial127 else
+                               " needs a new exact cross-family completion scope receipt"))
+            if completion121 or completion122:
+                require(ids[row["review"]] not in completion_scope_ids and receipt["id"] not in completion_receipt_ids,
+                        version + " requires independent distinct scope sources and review receipt IDs")
+                completion_scope_ids.add(ids[row["review"]])
+                completion_receipt_ids.add(receipt["id"])
+            if completion124:
+                # These exact main-available proofs were used for different gates.
+                # Newly attributing them to F10 is not a second global registration.
+                required = {
+                    "e6c74f97cff343d1b7793235e10b51cb221604a7:n1/research/overlap_adjoint_20261205/overlap_norm_charges_dec26.md": "1e98715c10fbfb5ad50f63ccba0405e9e37b9994",
+                    "048558646bdc30e3eb482544af1bbd858d85ad4b:n1/research/overlap_adjoint_20261205/overlap_stress_generators_dec26.md": "fab02bb6850cad013f7e8b148a10a9d72a59de5b",
+                }
+                old_target_refs = {x["source"] for x in st["closure_evidence"]}
+                require(set(required) <= {ids[p] for p in row["proofs"]}
+                        and set(required) <= frozen_ids
+                        and not (set(required) & old_target_refs)
+                        and all(registered[sid]["blob_sha"] == digest
+                                and registered[sid]["kind"] == "proof_note"
+                                and registered[sid]["availability"] == "assessed_main"
+                                for sid,digest in required.items()),
+                        "1.24 requires the immutable norm and stress proofs new to F10 closure evidence")
+                fresh_proof = True
+            elif partial125:
+                required = "82e8d03d9615ad760c4da7bd52249b7753255c2b:n1/research/overlap_adjoint_20261205/overlap_field_equations_dec26.md"
+                fresh_proof = (required in {ids[p] for p in row["proofs"]}
+                               and required not in frozen_ids
+                               and registered[required]["blob_sha"] == "03137729b0077af437f84542206828fbeeda1e5b"
+                               and registered[required]["kind"] == "proof_note"
+                               and registered[required]["availability"] == "assessed_main")
+                require(fresh_proof, "1.25 requires the exact independently reviewed E10.2 proof (#927)")
+            elif partial126:
+                # Exact independently accepted reviewer-clarified #932 source; origin preserved.
+                required = "be2ff5dd8e85d969dfbc1c4515bb3caec5cc2a75:n1/research/overlap_adjoint_20261205/overlap_complete_breaking_dec26.md"
+                fresh_proof = (required in {ids[p] for p in row["proofs"]}
+                               and required not in frozen_ids
+                               and registered[required]["blob_sha"] == "5a929d45142dc5b2042a37236fb186f63c0bc7cb"
+                               and registered[required]["kind"] == "proof_note"
+                               and registered[required]["availability"] == "assessed_main")
+                require(fresh_proof, "1.26 requires the exact independently reviewed E08.2 proof (#932)")
+            elif partial127:
+                # Original Claude proof and independent exact finite audit published via #941.
+                # Only these fresh immutable proof and scope origins justify the E15.2 increment.
+                required = "2e716081d464ba090563eb3f58d2389602e54cbc:n1/research/overlap_adjoint_20261205/overlap_ward_numbers_dec26.md"
+                required_scope = "9d9fb2024cbf2871a7e2713158746772f06142cb:n1/research/overlap_adjoint_20261205/overlap_ward_numbers_exact_audit_dec26.md"
+                fresh_proof = ({ids[p] for p in row["proofs"]} == {required}
+                               and required not in frozen_ids
+                               and registered[required]["blob_sha"] == "104952de812bf6e26c15c6c6e9cc9f2222f0ff49"
+                               and registered[required]["kind"] == "proof_note"
+                               and registered[required]["availability"] == "assessed_main")
+                require(fresh_proof, "1.27 requires the exact independently reviewed E15.2 proof (#938/#941)")
+                require(ids[row["review"]] == required_scope
+                        and scope_source["blob_sha"] == "658bfd36cfc0953c232cd3e34042e20db7547cdf"
+                        and scope_source["pull_request"] == 941
+                        and receipt["id"] == 6515458380,
+                        "1.27 requires the exact independently reviewed E15.2 scope receipt (#941)")
+            else:
+                fresh_proof = any(ids[p] not in frozen_ids for p in row["proofs"])
+            require(fresh_proof
+                    and isinstance(row["review_sections"], str) and row["review_sections"].strip()
+                    and all(isinstance(v,str) and v.strip() for v in row["proof_sections"].values()),
+                    version + (" partial reassessment requires new direct proof with exact sections" if partial123 or partial125 or partial126 or partial127 else
+                               " completion requires new direct proof with exact sections"))
+        used.update((row["review"], *row["proofs"]))
+        scope_ref = dict(source=ids[row["review"]], sections=row["review_sections"],
+                         scope="Independent cross-family grade scope review for " + atom)
+        closure = [dict(source=ids[p], sections=row["proof_sections"][p],
+                        scope="Proof support within the independently reviewed " + atom + " scope only")
+                   for p in row["proofs"]] + [scope_ref]
+        for item in closure:
+            if not any(q["source"] == item["source"] for q in st["closure_evidence"]):
+                st["closure_evidence"].append(item)
+        if completion:
+            for key in ("grade", "grade_basis", "grade_review", "partial_status_review"):
+                st.pop(key, None)
+            st.update(status="complete", closure_note=row["grade_basis"],
+                      hypothesis_checks=row["hypothesis_checks"], excluded_claims=row["excluded_claims"],
+                      remaining_condition="", next_action=row["next_action"],
+                      completion_status_review=ids[row["review"]])
+            rows.append(dict(route=route, atom=atom, weight=weight, prior_grade=F(3,4), grade=F(1),
+                             scope_review=ids[row["review"]], review_receipt=row["review_receipt"],
+                             status="complete", prior_status="partial"))
+            completion_gains[route] += weight
+        else:
+            st.update(grade=F(3,4), grade_basis=row["grade_basis"],
+                      grade_review=dict(reviewer=row["reviewer"], reviewer_family=row["reviewer_family"],
+                                        author_family=row["author_family"], evidence=[scope_ref]))
+            rows.append(dict(route=route, atom=atom, weight=weight, prior_grade=F(1,2), grade=F(3,4),
+                             scope_review=ids[row["review"]], review_receipt=row["review_receipt"],
+                             status="partial", prior_status="partial"))
+        gains[route] += weight/4
+    if completion or partial123 or partial125 or partial126 or partial127:
+        require(used == set(ids), version + " has unused scoped sources")
+
+    rev = dict(from_map_version=plan["predecessor"], to_map_version=version, kind="graded_scope_reassessment",
+               date=plan["date"], timezone=plan["timezone"], human_operator=plan["human_operator"],
+               implementation_author=plan["implementation_author"], review_status=status, distinct_code_review=status,
+               parent_commit=main["commit"], previous_assessed_main=before["assessed_main"], source_main=main["commit"],
+               previous_ledger_blob=plan["archive"]["n1/milestones/ledger.json"],
+               previous_assessment_path="history/map_" + plan["predecessor"].replace(".", "_") + "/assessment.json",
+               previous_assessment_blob=plan["archive"]["n1/milestones/assessment.json"],
+               criteria_and_decisions_blob=blob(raw_plan),
+               previous_route_scores_rational=old["route_scores_rational"],
+               previous_main_only_route_scores_rational=old["main_only_route_scores_rational"],
+               accounting_change_reason=(COMPLETION_124_REASON if completion124 else
+                                         COMPLETION_122_REASON if completion122 else
+                                         COMPLETION_121_REASON if completion121 else
+                                         COMPLETION_REASON if completion else REASON),
+               prior_graded_revision=before["scoring_revision"],
+               arithmetic_receipt=ids[plan["decisions"][0]["review"]], proof_decisions=rows)
+    verified = None
+    if not candidate:
+        verified = pins["verify_review"](plan, root=root)
+        pins["verify_programs"](plan, verified, root=root)
+        rev["implementation_review"] = verified["record"]
+    expected_ledger["scoring_revision"] = rev
+    require(same(live, expected_ledger), "incremental grade ledger changed prior or unreviewed records")
+    # Independent route, category, main-availability, count and coverage recount.
+    actual = api["grade_totals"](live)
+    if completion:
+        status_expected = copy.deepcopy(prior["statuses"])
+        status_expected["adjoint_overlap"]["partial"] -= completed_count
+        status_expected["adjoint_overlap"]["complete"] += completed_count
+        require(actual["explicit"] == prior["explicit"] - completed_count
+                and same(actual["statuses"], status_expected)
+                and same(actual["complete"], {r:prior["complete"][r]+completion_gains[r] for r in route_ids})
+                and actual["grade_counts"]["adjoint_overlap"] == {"0":0,"1":79 if completion124 else 78 if completion122 else 76 if completion121 else 74,
+                    "3/4":17 if completion124 or completion122 else 19 if completion121 else 21,
+                    "1/2":7 if completion124 else 8,"1/4":0},
+                version + " invalid completion frontier or count")
+    else:
+        require(actual["explicit"] == prior["explicit"] + len(rows)
+                and same(actual["statuses"], prior["statuses"]) and same(actual["complete"], prior["complete"]),
+                "incremental grade cannot change completed weights or statuses")
+    for route in route_ids:
+        require(prior["scores"][route] == old["route_scores"][route]
+                and prior["main"][route] == old["main_only_route_scores"][route]
+                and prior["complete"][route] == old["route_credit_breakdown"][route]["completed_weight"]
+                and actual["scores"][route] == prior["scores"][route]+gains[route]
+                and actual["main"][route] == prior["main"][route]+gains[route],
+                "incremental grade arithmetic or main-availability mismatch for " + route)
+    require(prior["coverage"] == old["cross_route_coverage"]
+            and prior["main_coverage"] == old["main_only_cross_route_coverage"]
+            and prior["explicit"] == old["explicit_grade_count"]
+            and same(prior["grade_counts"], old["grade_counts"])
+            and same(prior["audit"], old["direct_evidence_audit"]["live"]),
+            "incremental predecessor recount mismatch")
+    for cat in old["categories"]:
+        require(same(cat["scores"], prior["categories"][cat["id"]]), "prior category recount mismatch")
+    if version == "1.14.0":
+        require(gains["adjoint_overlap"] == F(1,5) and actual["scores"]["adjoint_overlap"] == F(1629,20)
+                and actual["complete"]["adjoint_overlap"] == F(297,5),
+                "incorrect authorized 1.14 E14.2 arithmetic")
+
+    if version == "1.20.0":
+        require(gains["adjoint_overlap"] == F(1,2) and actual["scores"]["adjoint_overlap"] == F(175,2)
+                and actual["complete"]["adjoint_overlap"] == F(307,5)
+                and actual["explicit"] == 21
+                and actual["coverage"] == actual["main_coverage"] == F(175,2),
+                "1.20 incorrect authorized F02 arithmetic")
+    if completion121:
+        require(gains["adjoint_overlap"] == F(3,4) and completion_gains["adjoint_overlap"] == F(3)
+                and actual["scores"]["adjoint_overlap"] == actual["main"]["adjoint_overlap"] == F(353,4)
+                and actual["complete"]["adjoint_overlap"] == F(322,5) and actual["explicit"] == 19
+                and actual["coverage"] == actual["main_coverage"] == F(353,4)
+                and actual["categories"]["F"]["adjoint_overlap"] == F(25,2)
+                and all(gains[r] == completion_gains[r] == 0 for r in route_ids if r != "adjoint_overlap"),
+                "1.21 incorrect authorized F04/F08 arithmetic")
+    if completion122:
+        require(gains["adjoint_overlap"] == F(1,2) and completion_gains["adjoint_overlap"] == F(2)
+                and actual["scores"]["adjoint_overlap"] == actual["main"]["adjoint_overlap"] == F(355,4)
+                and actual["complete"]["adjoint_overlap"] == F(332,5) and actual["explicit"] == 17
+                and actual["coverage"] == actual["main_coverage"] == F(355,4)
+                and actual["categories"]["F"]["adjoint_overlap"] == F(13)
+                and all(gains[r] == completion_gains[r] == 0 for r in route_ids if r != "adjoint_overlap"),
+                "1.22 incorrect authorized F03/F07 arithmetic")
+    if partial123:
+        require(gains["adjoint_overlap"] == F(2,5) and completion_gains["adjoint_overlap"] == 0
+                and actual["scores"]["adjoint_overlap"] == actual["main"]["adjoint_overlap"] == F(1783,20)
+                and actual["complete"]["adjoint_overlap"] == F(332,5) and actual["explicit"] == 18
+                and actual["grade_counts"]["adjoint_overlap"] == {"0":0,"1":78,"3/4":18,"1/2":7,"1/4":0}
+                and actual["coverage"] == actual["main_coverage"] == F(1783,20)
+                and actual["categories"]["E"]["adjoint_overlap"] == F(79,5)
+                and all(gains[r] == completion_gains[r] == 0 for r in route_ids if r != "adjoint_overlap"),
+                "1.23 incorrect authorized E13.2 arithmetic")
+    if completion124:
+        require(gains["adjoint_overlap"] == F(1,2) and completion_gains["adjoint_overlap"] == F(2)
+                and actual["scores"]["adjoint_overlap"] == actual["main"]["adjoint_overlap"] == F(1793,20)
+                and actual["complete"]["adjoint_overlap"] == F(342,5) and actual["explicit"] == 17
+                and actual["coverage"] == actual["main_coverage"] == F(1793,20)
+                and actual["categories"]["F"]["adjoint_overlap"] == F(27,2)
+                and all(gains[r] == completion_gains[r] == 0 for r in route_ids if r != "adjoint_overlap"),
+                "1.24 incorrect authorized F10 arithmetic")
+    if partial125:
+        require(gains["adjoint_overlap"] == F(1,5) and completion_gains["adjoint_overlap"] == 0
+                and actual["scores"]["adjoint_overlap"] == actual["main"]["adjoint_overlap"] == F(1797,20)
+                and actual["complete"]["adjoint_overlap"] == F(342,5) and actual["explicit"] == 18
+                and actual["grade_counts"]["adjoint_overlap"] == {"0":0,"1":79,"3/4":18,"1/2":6,"1/4":0}
+                and actual["coverage"] == actual["main_coverage"] == F(1797,20)
+                and actual["categories"]["E"]["adjoint_overlap"] == F(16)
+                and all(gains[r] == completion_gains[r] == 0 for r in route_ids if r != "adjoint_overlap"),
+                "1.25 incorrect authorized E10.2 arithmetic")
+    if partial126:
+        require(gains["adjoint_overlap"] == F(2,5) and completion_gains["adjoint_overlap"] == 0
+                and actual["scores"]["adjoint_overlap"] == actual["main"]["adjoint_overlap"] == F(361,4)
+                and actual["complete"]["adjoint_overlap"] == F(342,5) and actual["explicit"] == 19
+                and actual["grade_counts"]["adjoint_overlap"] == {"0":0,"1":79,"3/4":19,"1/2":5,"1/4":0}
+                and actual["coverage"] == actual["main_coverage"] == F(361,4)
+                and actual["categories"]["E"]["adjoint_overlap"] == F(82,5)
+                and all(gains[r] == completion_gains[r] == 0 for r in route_ids if r != "adjoint_overlap"),
+                "1.26 incorrect authorized E08.2 arithmetic")
+    if partial127:
+        require(gains["adjoint_overlap"] == F(1,5) and completion_gains["adjoint_overlap"] == 0
+                and actual["scores"]["adjoint_overlap"] == actual["main"]["adjoint_overlap"] == F(1809,20)
+                and actual["complete"]["adjoint_overlap"] == F(342,5) and actual["explicit"] == 20
+                and actual["grade_counts"]["adjoint_overlap"] == {"0":0,"1":79,"3/4":20,"1/2":4,"1/4":0}
+                and actual["coverage"] == actual["main_coverage"] == F(1809,20)
+                and actual["categories"]["E"]["adjoint_overlap"] == F(83,5)
+                and all(gains[r] == completion_gains[r] == 0 for r in route_ids if r != "adjoint_overlap"),
+                "1.27 incorrect authorized E15.2 arithmetic")
+    expected = copy.deepcopy(old)
+    if completion:
+        for counts_key in ("status_counts", "atomic_status_counts"):
+            expected[counts_key]["adjoint_overlap"]["partial"] -= completed_count
+            expected[counts_key]["adjoint_overlap"]["complete"] += completed_count
+    expected.update(map_version=version, assessment_date=rev["date"],
+                    assessment_state=assessment["assessment_state"], scoring_revision=rev,
+                    route_scores=actual["scores"], main_only_route_scores=actual["main"],
+                    headline_score=max(actual["scores"].values()), main_only_headline_score=max(actual["main"].values()),
+                    cross_route_coverage=actual["coverage"], main_only_cross_route_coverage=actual["main_coverage"],
+                    grade_counts=actual["grade_counts"], explicit_grade_count=actual["explicit"])
+    expected["route_scores_rational"] = {r:rational(v) for r,v in actual["scores"].items()}
+    expected["main_only_route_scores_rational"] = {r:rational(v) for r,v in actual["main"].items()}
+    expected["headline_score_rational"] = rational(expected["headline_score"])
+    expected["route_credit_breakdown"] = {r:dict(completed_weight=actual["complete"][r],
+                                                graded_incomplete_credit=actual["scores"][r]-actual["complete"][r])
+                                           for r in route_ids}
+    for category in expected["categories"]:
+        category["scores"] = actual["categories"][category["id"]]
+    for row in rows:
+        atom, route, weight = row["atom"], row["route"], row["weight"]
+        names = atom.split(".")
+        if len(names) == 1:
+            require(atom not in expected["refined_milestones"], "cannot grade a refined parent")
+            continue
+        top = expected["refined_milestones"][names[0]]
+        require(top["atomic_part_route_grades"][atom][route] == "1/2"
+                and top["atomic_part_route_statuses"][atom][route] == "partial", "incorrect parent atomic predecessor")
+        top["atomic_part_route_grades"][atom][route] = "3/4"
+        for depth in range(1, len(names)):
+            key = ".".join(names[:depth])
+            parent = top if depth == 1 else top["nested_refinements"][key]
+            parent["route_credit"][route] += weight/4
+            parent["route_credit_rational"][route] = rational(parent["route_credit"][route])
+    expected["direct_evidence_audit"] = dict(active_routes=list(ACTIVE_ROUTES),
+        historical_routes=[r for r in old["route_scores"] if r not in ACTIVE_ROUTES],
+        frozen=prior["audit"], live=actual["audit"])
+    expected["physical_supplier_audit"] = dict(no_new_proof_route_scores_rational=old["route_scores_rational"],
+        no_new_proof_main_only_route_scores_rational=old["main_only_route_scores_rational"],
+        accounting_only_score_increment_rational={r:rational(0) for r in route_ids},
+        new_mathematical_score_increment_rational={r:rational(gains[r] if completion else 0) for r in route_ids},
+        scope_grade_score_increment_rational={r:rational(0 if completion else gains[r]) for r in route_ids})
+    if completion:
+        expected["physical_supplier_audit"]["completed_weight_increment_rational"] = {
+            r:rational(completion_gains[r]) for r in route_ids}
+    require(same(expected, assessment), "incremental assessment differs from independent exact recount")
+
+    # Reconstruct the pending candidate from independently checked exact final
+    # objects.  Candidate and reviewed project must share the archived metadata.
+    pending_ledger, pending_assessment = copy.deepcopy(live), copy.deepcopy(assessment)
+    for data in (pending_ledger, pending_assessment):
+        data["scoring_revision"].update(review_status="pending", distinct_code_review="pending")
+        data["scoring_revision"].pop("implementation_review", None)
+    pending_assessment["assessment_state"] = "proposed"
+    pending_project = copy.deepcopy(old_project)
+    pending_project.update(observed_main=main["commit"], snapshot_date=plan["date"])
+    # The protocol binds the branch name in the reviewed candidate project.
+    branch = "dot/map-" + version.rsplit(".",1)[0].replace(".","-") + "-grade-transition"
+    pending_project["milestone_source"] = dict(commit="0"*40, branch=branch, pull_request=0,
+        assessment_path="n1/milestones/assessment.json", assessment_blob=blob(exact(pending_assessment)),
+        assessed_main=main["commit"], proof_commit=main["commit"], pending_pins=["commit", "pull_request"])
+    expected_project = copy.deepcopy(pending_project)
+    if not candidate:
+        final_source = project["milestone_source"]
+        expected_project["milestone_source"].update(commit=final_source["commit"],
+            pull_request=final_source["pull_request"], assessment_blob=blob(exact(assessment)))
+        expected_project["milestone_source"].pop("pending_pins")
+    require(same(project, expected_project), "incremental coordination project changed frozen metadata or pin pattern")
+    if candidate:
+        require(same(pending_ledger, live) and same(pending_assessment, assessment),
+                "candidate contains published implementation claim")
+    else:
+        blobs = verified["blobs"]
+        for path, doc in (("n1/milestones/ledger.json", pending_ledger),
+                          ("n1/milestones/assessment.json", pending_assessment),
+                          ("coordination/project.json", pending_project)):
+            require(blobs[path] == blob(exact(doc)), "implementation receipt reviewed a different pending " + path)
+    return old

@@ -13,6 +13,7 @@ import json
 import os
 from pathlib import Path
 import re
+import runpy
 import shutil
 import subprocess
 import sys
@@ -307,6 +308,176 @@ def run_suite(snap: Path, suite, jobs: int):
     print(f"All {len(suite)} unmodified historical workflow commands passed")
 
 
+
+RECURSIVE_EDGE = SUCCESSOR_SUITE[0]
+RUNNER_REL = "n1/milestones/replay_grade_history.py"
+# These exact archived drivers have been inspected: main performs only plan
+# selection/validation, a temporary directory, make_snapshot and run_suite.
+# A later incompatible driver requires an explicit fresh compatibility review.
+LEGACY_REPLAY_RUNNER_BLOBS = {
+    "c716f57aa31a75bce6b953c3ddc04da282edca84",
+    "16bc14e29d3723c4fdcdce63f9203fe7c5cee3cf",
+}
+
+
+def split_historical_suite(suite, predecessor):
+    """Turn only the known recursive edge into a traversal; never drop leaves."""
+    suite = [tuple(cmd) for cmd in suite]
+    if predecessor == "1.13.0":
+        require(suite == HISTORICAL_113, "unexpected terminal historical suite")
+        return False, suite
+    require(suite == SUCCESSOR_SUITE, "unexpected successor historical suite")
+    return True, suite[1:]
+
+
+def local_plan(root, expected_version):
+    version_tuple(expected_version)
+    ledger = json.loads((root / "n1/milestones/ledger.json").read_bytes())
+    require(ledger["map_version"] == expected_version, "historical ledger version mismatch")
+    path = root / "n1/milestones/grade_transitions" / ("map_" + expected_version.replace(".", "_") + ".json")
+    require(path.is_file() and not path.is_symlink(), "missing regular historical plan")
+    plan = json.loads(path.read_bytes())
+    require(plan["version"] == expected_version, "historical plan version mismatch")
+    return plan
+
+
+def historical_driver(child, parent_plan):
+    """Load the unchanged archived runner after both frozen and Git pin checks."""
+    expected = parent_plan["archive"][RUNNER_REL]
+    require(expected in LEGACY_REPLAY_RUNNER_BLOBS or expected == git_blob(Path(__file__).read_bytes()),
+            "historical runner API has not been reviewed for iterative equivalence")
+    path = child / RUNNER_REL
+    require(path.is_file() and not path.is_symlink(), "missing historical runner")
+    require(git_blob(path.read_bytes()) == expected, "historical runner archive hash mismatch")
+    require(git(child, "rev-parse", "HEAD:" + RUNNER_REL).decode().strip() == expected,
+            "historical runner Git hash mismatch")
+    result = runpy.run_path(str(path), run_name="_authenticated_historical_runner")
+    require(callable(result.get("make_snapshot")) and callable(result.get("run_suite")),
+            "historical runner API unavailable")
+    return result
+
+
+def external_link_inventory(root):
+    """Capture outer paths once: later untracked additions are not historical inputs."""
+    result = {}
+    for directory, excluded in ((Path("."), {".git", ".github", "n1", "coordination", "COORDINATION.md"}),
+                                (Path("n1"), {"milestones"})):
+        for item in (root / directory).iterdir():
+            if item.name not in excluded:
+                result[directory / item.name] = item.resolve(strict=True)
+    return result
+
+
+def direct_external_links(outer, child, inventory=None):
+    """Flatten only existing read-through links created by historical runner."""
+    inventory = external_link_inventory(outer) if inventory is None else inventory
+    for rel, desired in inventory.items():
+        item, dest = outer / rel, child / rel
+        require(dest.is_symlink(), "missing historical external read-through link: " + str(dest))
+        require(item.resolve(strict=True) == desired and dest.resolve(strict=True) == desired,
+                "external read-through target changed: " + str(dest))
+        dest.unlink()
+        dest.symlink_to(item, target_is_directory=item.is_dir())
+    # No extra links or links to deleted ephemeral parent paths may survive.
+    child_inventory = external_link_inventory(child)
+    require(child_inventory == inventory, "unexpected external link inventory")
+    for rel in inventory:
+        require((child / rel).is_symlink(), "external read-through path is not a symlink")
+
+
+def direct_git_context(child, plan, outer_objects, anchor):
+    """Preserve exact refs and all actual Git objects with bounded alternate depth."""
+    commit = plan["source_main"]["commit"]
+    tree = plan["source_main"]["tree"]
+    os.environ["GIT_ALTERNATE_OBJECT_DIRECTORIES"] = anchor
+    alternates = child / ".git/objects/info/alternates"
+    require(not alternates.is_symlink(), "temporary Git alternate file is symlink")
+    alternates.parent.mkdir(parents=True, exist_ok=True)
+    alternates.write_text(str(outer_objects) + "\n")
+    require(git(child, "rev-parse", "HEAD").decode().strip() == commit,
+            "historical HEAD changed")
+    require(git(child, "rev-parse", "refs/remotes/origin/main").decode().strip() == commit,
+            "historical main ref changed")
+    require(git(child, "rev-parse", "HEAD^{tree}").decode().strip() == tree,
+            "historical tree changed")
+    for rel, blob in plan["archive"].items():
+        path = child / safe_relative(rel)
+        require(path.is_file() and not path.is_symlink() and git_blob(path.read_bytes()) == blob,
+                "historical frozen input changed after rebasing: " + rel)
+        require(git(child, "rev-parse", "HEAD:" + rel).decode().strip() == blob,
+                "historical Git input changed after rebasing: " + rel)
+
+
+def iterative_replay(root, first_plan, folder, jobs, first_driver=None):
+    """Replay every exact historical leaf plus all recursive-edge validations.
+
+    Authenticate each original driver and invoke its own snapshot builder and
+    leaf runner. The recursive return value is discharged only after all of its
+    descendant checks pass. Keep at most two stage trees and one leaf fixture.
+    The outer repository and all archived regular files are untouched.
+    """
+    parent = root
+    plan = first_plan
+    driver = first_driver or {"make_snapshot": make_snapshot, "run_suite": run_suite}
+    objects = Path(git(root, "rev-parse", "--path-format=absolute", "--git-common-dir").decode().strip()) / "objects"
+    require(objects.is_dir() and "\n" not in str(objects) and os.pathsep not in str(objects),
+            "invalid outer object store")
+    original = os.environ.get("GIT_ALTERNATE_OBJECT_DIRECTORIES")
+    entries = (original or "").split(os.pathsep) if original else []
+    anchor = os.pathsep.join(dict.fromkeys([*entries, str(objects)]))
+    seen = set()
+    receipts = []
+    failed_leaves = []
+    inventory = external_link_inventory(root)
+    try:
+        while True:
+            current, predecessor = plan["version"], plan["predecessor"]
+            require(current not in seen, "repeated historical transition")
+            require(version_tuple(predecessor) < version_tuple(current), "invalid historical order")
+            seen.add(current)
+            child = folder / ("stage-" + predecessor)
+            child.mkdir()
+            os.environ["GIT_ALTERNATE_OBJECT_DIRECTORIES"] = anchor
+            suite = driver["make_snapshot"](parent, child, plan, require_git=True)
+            recurse, leaves = split_historical_suite(suite, predecessor)
+            direct_external_links(root, child, inventory)
+            direct_git_context(child, plan, objects, anchor)
+            if parent != root:
+                shutil.rmtree(parent)
+                # Re-check after its former objects/symlink path no longer exists.
+                direct_git_context(child, plan, objects, anchor)
+            print(f"=== authenticated historical edge {current} -> {predecessor} ===", flush=True)
+            try:
+                driver["run_suite"](child, leaves, jobs)
+            except (OSError, ValueError, subprocess.CalledProcessError) as exc:
+                # The original recursive suite reports all independent checks,
+                # even on failure. Continue ONLY after structural pins pass.
+                failed_leaves.append((current, predecessor, str(exc)))
+                print(f"Historical leaf failure {current} -> {predecessor}: {exc}", flush=True)
+            direct_external_links(root, child, inventory)
+            direct_git_context(child, plan, objects, anchor)
+            receipts.append((current, predecessor, recurse, len(leaves)))
+            if not recurse:
+                shutil.rmtree(child)
+                break
+            driver = historical_driver(child, plan)
+            plan = local_plan(child, predecessor)
+            parent = child
+        # Every recursive edge's return code is the conjunction of its exact
+        # snapshot validation, leaf returns and the successful descendant.
+        if failed_leaves:
+            raise ValueError("Failed historical leaf suites: " + "; ".join(
+                f"{current} -> {pred}: {exc}" for current, pred, exc in failed_leaves))
+        for current, predecessor, recurse, count in reversed(receipts):
+            print(f"Historical edge {current} -> {predecessor}: {count} leaf commands passed; "
+                  + ("exact descendant replay passed" if recurse else "terminal suite passed"), flush=True)
+        return receipts
+    finally:
+        if original is None:
+            os.environ.pop("GIT_ALTERNATE_OBJECT_DIRECTORIES", None)
+        else:
+            os.environ["GIT_ALTERNATE_OBJECT_DIRECTORIES"] = original
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--version", help="transition version (default live ledger)")
@@ -322,8 +493,11 @@ def main():
         require(version == plan["version"], "transition descriptor version mismatch")
         with tempfile.TemporaryDirectory(prefix="grade-history-") as folder:
             snap = Path(folder)
-            suite = make_snapshot(ROOT, snap, plan, require_git=args.require_git)
-            run_suite(snap, suite, args.jobs)
+            if args.require_git:
+                iterative_replay(ROOT, plan, snap, args.jobs)
+            else:
+                suite = make_snapshot(ROOT, snap, plan, require_git=False)
+                run_suite(snap, suite, args.jobs)
         return 0
     except (OSError, ValueError, KeyError, TypeError, subprocess.CalledProcessError) as exc:
         print("Historical replay failed:", exc, file=sys.stderr)

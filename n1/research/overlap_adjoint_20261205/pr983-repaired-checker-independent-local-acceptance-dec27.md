@@ -1,0 +1,7 @@
+# Repaired #983 exact executable re-review
+
+Actual repaired head 567e256f10f306b91906229b3a43ec4c96054581; author Claude Opus 5.6, reviewer independent different-family OpenAI Dot GPT-6 /root/947_breaking_local.
+
+Proof overlap_schedule_null_operators_dec26.md exact blob bd745e458279910f444eaa5ad59139a968b680b9 and checker check_overlap_schedule_null_operators_dec26.py 50c2814e1ace45d3d71e2d704d7c68df0b4bce1b. Materialized in a separate verification directory; Git hashes match. Fourteen explicit .md source pins all match repaired head. Fresh exact author checker python3 -I -B -W error PASS2877 (chain244, exponents108, normal_form340, numbers997, signs36, variations1152). The 160 added normal-form comparisons specifically close previous shared derivative blind spot. Inject exact prior surviving mutation in dx, adding if s == "a": continue, then run same script. Result REJECT with FAIL Leibniz (nonzero exit). Original independent oracle 1080 comparisons established correct original Taylor/Leibniz implementation; new author independent oracle now rejects the same mutation. Conditional ACCEPT executable repair; separate analytic reviewer covers amended proof. Arithmetic finite only, no new continuum/grade or Git writes.
+
+Signed OpenAI Dot GPT-6 /root/947_breaking_local.

@@ -1556,7 +1556,7 @@ SPIN_CODE_REVIEW = {'path': 'n1/milestones/overlap_spin_implementation_review_1_
 # Successors are explicitly admitted; files or arbitrary ledger versions do not
 # automatically become executable scoring stages. Each listed stage is bound to
 # a reviewed manifest and its receipt by the incremental engine.
-INCREMENTAL_GRADE_MAPS = ('1.14.0', '1.15.0', '1.16.0', '1.17.0', '1.18.0', '1.19.0', '1.20.0', '1.21.0', '1.22.0', '1.23.0', '1.24.0', '1.25.0', '1.26.0')
+INCREMENTAL_GRADE_MAPS = ('1.14.0', '1.15.0', '1.16.0', '1.17.0', '1.18.0', '1.19.0', '1.20.0', '1.21.0', '1.22.0', '1.23.0', '1.24.0', '1.25.0', '1.26.0', '1.27.0', '1.28.0', '1.29.0', '1.30.0', '1.31.0')
 LIVE_MAPS = ('1.11.0', '1.12.0', '1.13.0', *INCREMENTAL_GRADE_MAPS)
 
 
@@ -1566,7 +1566,7 @@ def is_incremental_grade_map(version):
 
 def is_completion_map(version):
     """Explicitly authorized completions of existing atomic gates."""
-    return version in {'1.20.0', '1.21.0', '1.22.0', '1.24.0'}
+    return version in {'1.20.0', '1.21.0', '1.22.0', '1.24.0', '1.29.0', '1.30.0', '1.31.0'}
 
 
 def is_successor_version(version):
@@ -2459,7 +2459,17 @@ def assess_graded(ledger, *, frozen_availability=False):
                 r: rational_record(sum(d['weight'] * (d['grade'] - d['prior_grade'])
                                        for d in changes if d['route'] == r)) for r in routes},
         }
-        if is_completion_map(ledger['map_version']):
+        if ledger['map_version'] == '1.28.0':
+            audit = result['physical_supplier_audit']
+            for status, key in (('partial', 'scope_grade_score_increment_rational'),
+                                ('complete', 'new_mathematical_score_increment_rational')):
+                audit[key] = {
+                    r: rational_record(sum(d['weight'] * (d['grade'] - d['prior_grade'])
+                        for d in changes if d['route'] == r and d['status'] == status)) for r in routes}
+            audit['completed_weight_increment_rational'] = {
+                r: rational_record(completed[r] - old['route_credit_breakdown'][r]['completed_weight'])
+                for r in routes}
+        elif is_completion_map(ledger['map_version']):
             # A completion's actual new proof pays only its previously unearned graded
             # share; its full atomic weight moves into completed credit.
             audit = result['physical_supplier_audit']
@@ -2732,11 +2742,26 @@ def render_catalog(ledger, result):
                        '[Independent overlap route and baseline](overlap_route_1_6.md)')
         elif is_incremental_grade_map(ledger['map_version']):
             proposal = transition_plan(ledger['map_version'])
-            if ledger['map_version'] in {'1.21.0', '1.22.0'}:
+            if ledger['map_version'] == '1.28.0':
+                suffix = ('. D03.2.2 remains partial at grade 3/4; D04.2, D07.2 and D10.2 '
+                          'receive completion credit. All other statuses and criteria unchanged.')
+            elif ledger['map_version'] in {'1.21.0', '1.22.0'}:
                 atoms = ' and '.join(d['atom'] for d in proposal['decisions'])
                 wording = ('proposed completions' if result['assessment_state'] == 'proposed'
                            else 'independently reviewed completions')
                 suffix = f'. Two {wording} of {atoms}; all other statuses and criteria unchanged.'
+            elif ledger['map_version'] == '1.31.0':
+                wording = ('proposed completions' if result['assessment_state'] == 'proposed'
+                           else 'independently reviewed completions')
+                suffix = f'. Four {wording} of D12, E09, E11 and F06 on their specified common physical scope; all other statuses and criteria unchanged.'
+            elif ledger['map_version'] == '1.30.0':
+                wording = ('proposed completions' if result['assessment_state'] == 'proposed'
+                           else 'independently reviewed completions')
+                suffix = f'. Four {wording} of the existing gates; all other statuses and criteria unchanged.'
+            elif ledger['map_version'] == '1.29.0':
+                wording = ('proposed completion' if result['assessment_state'] == 'proposed'
+                           else 'independently reviewed completion')
+                suffix = f'. One {wording} of F09 in the specified ordinary vacuum sector; all other statuses and criteria unchanged.'
             elif ledger['map_version'] == '1.24.0':
                 wording = ('proposed completion' if result['assessment_state'] == 'proposed'
                            else 'independently reviewed completion')
@@ -2745,6 +2770,16 @@ def render_catalog(ledger, result):
                 suffix = ('. One independently reviewed F02 completion; all other statuses and criteria unchanged.'
                           if is_completion_map(ledger['map_version']) else '. No completed-weight or status change.')
             out[-2] = ' · '.join(transition_links(proposal)) + suffix
+            if ledger['map_version'] in {'1.30.0', '1.31.0'}:
+                out += ['**Reading refined parents:** Aggregate statuses and parent prose remain frozen; '
+                        'consult the atomic leaves for current closure and credit. On adjoint overlap every '
+                        'atomic leaf of D03, D04, D07 and D10 is complete at its stated scope.', '']
+            if ledger['map_version'] in {'1.28.0', '1.29.0'}:
+                out += ['**Reading refined parents:** Their aggregate route statuses, parent-level gap and '
+                        'next-action prose are frozen historical records; consult the atomic leaves for '
+                        'current closure and credit. On adjoint overlap, every atomic leaf of D04, D07 and D10 '
+                        'is complete under the retained-level mixed composite prescription. Their broader '
+                        'parent prose is not a new open atomic obligation.', '']
             if result['assessment_state'] == 'proposed':
                 out += ['**Local candidate, not published.** Independent implementation review is pending.', '']
         elif ledger['map_version'] == '1.13.0':
@@ -2954,12 +2989,40 @@ def render_incremental_grade_section(ledger, result, names):
     revision = ledger['scoring_revision']
     sources = {s['id']: s for s in ledger['evidence']}
     proposal = transition_plan(ledger['map_version'])
+    if ledger['map_version'] == '1.28.0':
+        out = ['**Independent mixed review of common local and joint source hierarchy obligations**', '',
+               ' · '.join(transition_links(proposal)), '']
+        if result['assessment_state'] == 'proposed':
+            out += ['**Local candidate, not published.** Independent implementation review is pending.', '']
+        out += ['The single cross-family review explicitly covers all four named leaves. '
+                'D03.2.2 remains partial: physical nonzero normalization and identification with separately '
+                'fitted current and bilinear fields are open. D04.2, D07.2 and D10.2 are complete on '
+                'the retained-level mixed composite prescription at the same fitted trajectory. '
+                'The cutoff limit precedes the volume limit and topological sectors are summed in the '
+                'trivial-center background. Full microscopic mixed composite insertions and separate '
+                'sector normalization are not claimed. Weights, routes, acceptance criteria and original '
+                'aggregate parent statuses stay unchanged.', '',
+                '| Route | Atom | Weight | Prior status and grade | New status and grade | '
+                'Scope reviewer | Graded increment | Completed-weight increment |',
+                '|---|---|---:|---|---|---|---:|---:|']
+        for item in revision['proof_decisions']:
+            src = sources[item['scope_review']]
+            out.append('| {} | {} | {} | {} ({}) | {} ({}) | [Independent scope review]({}) | {} | {} |'.format(
+                names[item['route']], item['atom'], exact_decimal(item['weight']),
+                item['prior_status'], grade_label(item['prior_grade']), item['status'], grade_label(item['grade']),
+                src['url'], exact_decimal(item['weight'] * (item['grade'] - item['prior_grade'])),
+                exact_decimal(item['weight'] if item['status'] == 'complete' else Fraction(0))))
+        out += ['', 'No new criterion is credited. The held decisions remain at their prior grades and statuses: '
+                + ', '.join(proposal['refused']) + '.', '']
+        return out
     if is_completion_map(ledger['map_version']):
         heading = ('**Independent completion review on the unchanged ' +
                    ' and '.join(d['atom'] for d in proposal['decisions']) + ' criteria**'
-                   if ledger['map_version'] in {'1.21.0', '1.22.0'} else
+                   if ledger['map_version'] in {'1.21.0', '1.22.0', '1.30.0', '1.31.0'} else
                    '**Independent completion review on the unchanged F10 criterion**'
                    if ledger['map_version'] == '1.24.0' else
+                   '**Independent completion review on the unchanged F09 criterion**'
+                   if ledger['map_version'] == '1.29.0' else
                    '**Independent completion review on the unchanged F02 criterion**')
         out = [heading, '',
                ' · '.join(transition_links(proposal)), '']
@@ -2969,6 +3032,8 @@ def render_incremental_grade_section(ledger, result, names):
             out += ['The exact norm-charge and integrated-stress proof records were already '
                     'assessed globally. This independent review applies them to the previously '
                     'unpaid F10 clauses; it does not claim a new mathematical discovery.', '']
+        if ledger['map_version'] == '1.29.0':
+            out += ['The actual same-chirality surface improvement is retained and suppressed in every fixed energy graph norm under the admitted filters. Completion is on the specified ordinary gauge-singlet vacuum sector only; no wall, string or other center-sector algebra is claimed.', '']
         out += ['The previously reviewed partial credit is retained and only the unearned '
                 'graded share is added. The full atomic weight moves into completed credit; '
                 'the scoring rule, weights, routes and acceptance conditions stay unchanged.', '',
@@ -3050,7 +3115,7 @@ def render_readme(ledger, result):
             '| Assessed main plus reviewed open pull requests | ' + ' | '.join(exact_decimal(result['route_scores'][r]) for r in routes) + ' |', '',
             inventory, '',
             'These are declared weights of proof obligations. They do not estimate a probability of success, elapsed research time, or the fraction of a known proof length. The historical 25/100 used a coarser cross-route rubric. The initial roadmap contribution added no scientific completion points; subsequent proof contributions change the score only when their unchanged acceptance conditions pass review. The assessment updates below distinguish those new proofs from changes of accounting.', '',
-            (f'**{progress}** E08.2 gains partial credit for normalized breaking estimates and restricted renormalized contacts on the selected interacting construction. Full physical marked-source matching, unrestricted composite insertions and remaining breaking channels stay open.' if ledger['map_version'] == '1.26.0' else f'**{progress}** E10.2 gains partial credit for exact finite-regulator field equations and their renormalized contact identities on the selected interacting construction and admitted insertion class. Full coincident and unrestricted physical-source identities remain open.' if ledger['map_version'] == '1.25.0' else f'**{progress}** F10 establishes a supersymmetric vacuum on the selected interacting construction with the same physical stress and translation normalization and vanishing unnormalized independently localized chiral charge approximants in the admitted class. Real or actual finite-adjoint-compatible profiles, the unrestricted observable hierarchy and remaining contact and full-theory obligations stay open.' if ledger['map_version'] == '1.24.0' else f'**{progress}** E13.2 gains partial credit for explicit field-valued multi-current contacts and nested collision prescriptions on the selected interacting construction. Higher numerical contacts, simultaneous cutoff and original marked-lattice matching, and the unrestricted observable hierarchy stay open.' if ledger['map_version'] == '1.23.0' else f'**{progress}** The F03 and F07 decisions concern time-independent physical charges, vanishing boundary leakage and their Weyl-spinor covariance on the selected interacting construction. The unrestricted observable hierarchy, full coincident stress/current Ward extension and remaining full-theory algebra obligations stay open.' if ledger['map_version'] == '1.22.0' else f'**{progress}** The F04 and F08 decisions establish closed physical adjoint domains and the mixed supercharge algebra on the selected interacting construction. Integrated stress/translation identification is proved on the stated graph core; the unrestricted observable hierarchy, full coincident stress/current Ward extension and remaining full-theory algebra obligations stay open.' if ledger['map_version'] == '1.21.0' else f'**{progress}** F02 closes the strong localized charge limits on the selected interacting local graph core. The unrestricted observable hierarchy, full physical stress normalization, and remaining algebra and domain obligations are still open.' if ledger['map_version'] == '1.20.0' else f'**{progress}** The existing local current identities and subtractions in E do not yet give a conserved renormalized supercurrent or a charge algebra.'), '',
+            (f'**{progress}** D12 identifies a selected supported physical vacuum sector. E09 fixes the physical current normalization; E11 gives conservation in the full declared separated source hierarchy; F06 identifies the normalized physical charge action. Full measured-source preservation, unrestricted coincidence and quantum anomaly obligations remain open.' if ledger['map_version'] == '1.31.0' else f'**{progress}** The four named local hierarchy and physical operator obligations close on their stated common ordinary AP scope. Physical current normalization and spectator Ward scope, selected vacuum-sector identification, and the prescribed local supersymmetry action remain separate obligations; full source preservation, arbitrary raw coincidence and quantum anomaly obligations remain open.' if ledger['map_version'] == '1.30.0' else f'**{progress}** F09 completes the same-chirality algebra and actual surface improvement suppression on the specified ordinary local gauge-singlet vacuum sector. Other sectors, equal-radius products and wider contact/operator obligations remain open.' if ledger['map_version'] == '1.29.0' else f'**{progress}** The joint retained-level mixed composite hierarchy pays D04.2, D07.2 and D10.2 completion credit; D03.2.2 remains partial because physical normalization and independent-fit identification remain open. No microscopic mixed insertion, separate sector normalization or new current contact theorem is inferred.' if ledger['map_version'] == '1.28.0' else f'**{progress}** E15.2 gains partial credit for exact rational Ward-number coefficients, counterterm image inclusion and quantum consistency on the selected interacting coincident current/bilinear hierarchy and one-stress-linear data. Original marked-lattice functional matching, unrestricted stress products and full gauge/sector anomaly matching remain open.' if ledger['map_version'] == '1.27.0' else f'**{progress}** E08.2 gains partial credit for normalized breaking estimates and restricted renormalized contacts on the selected interacting construction. Full physical marked-source matching, unrestricted composite insertions and remaining breaking channels stay open.' if ledger['map_version'] == '1.26.0' else f'**{progress}** E10.2 gains partial credit for exact finite-regulator field equations and their renormalized contact identities on the selected interacting construction and admitted insertion class. Full coincident and unrestricted physical-source identities remain open.' if ledger['map_version'] == '1.25.0' else f'**{progress}** F10 establishes a supersymmetric vacuum on the selected interacting construction with the same physical stress and translation normalization and vanishing unnormalized independently localized chiral charge approximants in the admitted class. Real or actual finite-adjoint-compatible profiles, the unrestricted observable hierarchy and remaining contact and full-theory obligations stay open.' if ledger['map_version'] == '1.24.0' else f'**{progress}** E13.2 gains partial credit for explicit field-valued multi-current contacts and nested collision prescriptions on the selected interacting construction. Higher numerical contacts, simultaneous cutoff and original marked-lattice matching, and the unrestricted observable hierarchy stay open.' if ledger['map_version'] == '1.23.0' else f'**{progress}** The F03 and F07 decisions concern time-independent physical charges, vanishing boundary leakage and their Weyl-spinor covariance on the selected interacting construction. The unrestricted observable hierarchy, full coincident stress/current Ward extension and remaining full-theory algebra obligations stay open.' if ledger['map_version'] == '1.22.0' else f'**{progress}** The F04 and F08 decisions establish closed physical adjoint domains and the mixed supercharge algebra on the selected interacting construction. Integrated stress/translation identification is proved on the stated graph core; the unrestricted observable hierarchy, full coincident stress/current Ward extension and remaining full-theory algebra obligations stay open.' if ledger['map_version'] == '1.21.0' else f'**{progress}** F02 closes the strong localized charge limits on the selected interacting local graph core. The unrestricted observable hierarchy, full physical stress normalization, and remaining algebra and domain obligations are still open.' if ledger['map_version'] == '1.20.0' else f'**{progress}** The existing local current identities and subtractions in E do not yet give a conserved renormalized supercurrent or a charge algebra.'), '',
             '## The next work packets', '',
             'Each item below specifies a concrete deliverable on its named route. The queue develops the strongest coherent route while retaining explicit native source, covariance and positivity targets. Work on distinct routes is not added into one completion total.', '',
             '| Milestone and route | Next deliverable | Why it comes next |', '|---|---|---|']
@@ -3265,8 +3330,9 @@ def render_readme(ledger, result):
             ordered_ward = ledger['map_version'] == '1.10.0'
             spectral = ledger['map_version'] in LIVE_MAPS
             incremental_grade = is_incremental_grade_map(ledger['map_version'])
+            mixed_128 = ledger['map_version'] == '1.28.0'
             grade_only = ledger['map_version'] == '1.13.0' or (
-                incremental_grade and not is_completion_map(ledger['map_version']))
+                incremental_grade and not is_completion_map(ledger['map_version']) and not mixed_128)
             if incremental_grade:
                 banner += render_incremental_grade_section(ledger, result, names)
             elif grade_only:
@@ -3322,15 +3388,19 @@ def render_readme(ledger, result):
                            '[Overlap force and defect review](../research/overlap_adjoint_20261205/overlap_edge_scope_dec23.md)', '']
             banner += [f'{result["atomic_gate_count"]} atomic gates. The previous 75 aggregate '
                        'statements remain in force. Each refinement allocates the previous weight exactly.', '',
-                       '| Route | Old evidence | Allocation change | ' + ('Scope-grade change | Partial grades reassessed' if grade_only else
-                       'Proof change | ' + ('New completions' if spectral else 'First leaves completed')) + ' |',
-                       '|---|---:|---:|---:|---|']
+                       '| Route | Old evidence | Allocation change | ' + (
+                           'Scope-grade change | Proof change | Reviewed decisions' if mixed_128 else
+                           'Scope-grade change | Partial grades reassessed' if grade_only else
+                           'Proof change | ' + ('New completions' if spectral else 'First leaves completed')) + ' |',
+                       '|---|---:|---:|---:|---:|---|' if mixed_128 else '|---|---:|---:|---:|---|']
             for route in routes:
                 completed = [d['atom'] for d in result['scoring_revision']['proof_decisions'] if d['route'] == route]
                 banner.append('| ' + ' | '.join([
                     names[route], display('no_new_proof_route_scores_rational', route),
                     display('accounting_only_score_increment_rational', route),
-                    display('scope_grade_score_increment_rational' if grade_only else 'new_mathematical_score_increment_rational', route),
+                    *([display('scope_grade_score_increment_rational', route),
+                       display('new_mathematical_score_increment_rational', route)] if mixed_128 else
+                      [display('scope_grade_score_increment_rational' if grade_only else 'new_mathematical_score_increment_rational', route)]),
                     ', '.join(completed) or 'None']) + ' |')
             parents = 'D03, E12 and E13' if local_products else 'D02, E07 and E10'
             if spectral:
@@ -3342,8 +3412,19 @@ def render_readme(ledger, result):
                 parents = [k for k, n in nodes.items() if 'credit_parts' in n
                            and n['routes']['adjoint_overlap']['status'] != 'complete']
                 parents = 'On the adjoint overlap route the split parents ' + ', '.join(parents[:-1]) + ' and ' + parents[-1]
-            banner += ['', parents + ' remain incomplete. The active routes keep their distinct '
-                       'source and transport restrictions. Historical updates below retain their original scopes.', '']
+            if ledger['map_version'] in {'1.30.0', '1.31.0'}:
+                banner += ['', parents + ' retain frozen historical aggregate statuses. Consult their '
+                           'atomic leaves for current closure and credit: D03, D04, D07 and D10 now '
+                           'have all atomic leaves complete at stated scope. Historical updates remain unchanged.', '']
+            elif ledger['map_version'] in {'1.28.0', '1.29.0'}:
+                banner += ['', parents + ' retain frozen historical aggregate statuses. Consult their '
+                           'atomic leaves for current closure and credit: every atomic leaf of D04, D07 '
+                           'and D10 is complete on the retained-level mixed composite prescription. '
+                           'The active routes keep their distinct source and transport restrictions. '
+                           'Historical updates below retain their original scopes.', '']
+            else:
+                banner += ['', parents + ' remain incomplete. The active routes keep their distinct '
+                           'source and transport restrictions. Historical updates below retain their original scopes.', '']
         elif 'assessment_updates' in result and graded:
             audit = result['scoring_revision']['completion_audit']
             banner += ['**Completion record (status changes and proof anchors kept from map 1.6.0):**', '',

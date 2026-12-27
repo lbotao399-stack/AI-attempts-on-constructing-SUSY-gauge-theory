@@ -11,6 +11,8 @@ import copy
 from fractions import Fraction as F
 import importlib.util
 import json
+import os
+import subprocess
 from pathlib import Path
 import runpy
 import shutil
@@ -254,7 +256,85 @@ APPROVED_STAGES = {
         "completed": F("68.40"),
         "explicit_grades": 19,
     },
+    "1.27.0": {
+        "predecessor": "1.26.0",
+        "prior_ledger_blob": "9a6564a260211d363b914a1170a5fb5cdea59d2a",
+        "prior_assessment_blob": "6cf6871d8b99b036199e6c60b85b157b814f0614",
+        "prior_test_blob": "56a815fe3caebc24b0d35218cf606e1a913ea278",
+        "prior_workflow_blob": "7e46969d3ee0e54d4666bfaff6f291ee6de811f7",
+        "decisions": {("E15.2", "adjoint_overlap"): F(4, 5)},
+        "held": {"D11", "E07.2", "E12.2", "E13.2", "E16.2"},
+        "prior_grades": {("E12.2", "adjoint_overlap"): F(3, 4),
+                         ("E13.2", "adjoint_overlap"): F(3, 4),
+                         ("E16.2", "adjoint_overlap"): F(3, 4)},
+        "prior_score": F("90.25"),
+        "score": F("90.45"),
+        "completed": F("68.40"),
+        "explicit_grades": 20,
+    },
+    "1.29.0": {
+        "predecessor": "1.28.0",
+        "prior_ledger_blob": "f62b86fb4343c62c5755b08a98afeb419fa76ff0",
+        "prior_assessment_blob": "733761430296021087b3c5cf2e2e1e5ee4bc9a80",
+        "prior_test_blob": "78208a31c85b6aabb7174d675bf8713af0dfb165",
+        "prior_workflow_blob": "7e46969d3ee0e54d4666bfaff6f291ee6de811f7",
+        "decisions": {("F09", "adjoint_overlap"): F(2)},
+        "held": set(["D06.2","D09","D11","E07.2","E11","E12.2","E13.2","E14.2","E15.2","E16.2","F01","F05","F06"]),
+        "prior_grades": {(atom, "adjoint_overlap"): F(3,4) for atom in
+                         ["D06.2","D09","E11","E12.2","E13.2","E14.2","E15.2","E16.2","F01","F05","F06"]},
+        "prior_score": F("91.55"),
+        "score": F("92.05"),
+        "completed": F("73.60"),
+        "explicit_grades": 17,
+    },
+    "1.28.0": {
+        "predecessor": "1.27.0",
+        "prior_ledger_blob": "bea110ff792725454c367d8e71704d9fdb6d708b",
+        "prior_assessment_blob": "850f225b2012e8ca583a7bcefee7c9e24a77392e",
+        "prior_test_blob": "d895ffbaa4cff6dd304431841b62fa9307c7a598",
+        "prior_workflow_blob": "7e46969d3ee0e54d4666bfaff6f291ee6de811f7",
+        "decisions": {("D03.2.2", "adjoint_overlap"): F(6, 5),
+                      ("D04.2", "adjoint_overlap"): F(4, 5),
+                      ("D07.2", "adjoint_overlap"): F(4, 5),
+                      ("D10.2", "adjoint_overlap"): F(8, 5)},
+        "held": {"D11", "E07.2", "E11", "E12.2", "E13.2", "E14.2", "E15.2", "E16.2"},
+        "prior_grades": {(atom, "adjoint_overlap"): F(3, 4) for atom in
+                         ("E11", "E12.2", "E13.2", "E14.2", "E15.2", "E16.2")},
+        "prior_score": F("90.45"),
+        "score": F("91.55"),
+        "completed": F("71.60"),
+        "explicit_grades": 18,
+    },
 }
+# UNPUBLISHED SKELETON. Populate these from actual merged predecessor bytes
+# only after the independent scientific scope/receipt set is authorized.
+STAGE130_ARCHIVE = {'prior_ledger_blob': '4ede19730dd6a0894223a3b287d267b4ebf0a629', 'prior_assessment_blob': '4fb33e87d565642e7558819f250d1a14d1455f98', 'prior_test_blob': '8e275354ac0c75c49c3c6e8be53b6359daa2d913', 'prior_workflow_blob': '7e46969d3ee0e54d4666bfaff6f291ee6de811f7'}
+if STAGE130_ARCHIVE is not None:
+    APPROVED_STAGES["1.30.0"] = {
+        "predecessor": "1.29.0",
+        **STAGE130_ARCHIVE,
+        "decisions": {(a, "adjoint_overlap"): F(w) for a,w in (
+            ("D03.2.2", "6/5"), ("D09", "2"), ("F01", "1"), ("F05", "2"))},
+        "held": {"D01.2", "D06.2", "D08", "D11", "D12", "E07.2", "E08.2", "E09", "E10.2", "E11",
+                 "E12.2", "E13.2", "E14.2", "E15.2", "E16.2", "F06"},
+        "prior_grades": {(a, "adjoint_overlap"): F(3,4) for a in (
+            "D06.2", "D08", "D12", "E08.2", "E09", "E10.2", "E11", "E12.2", "E13.2", "E14.2", "E15.2", "E16.2", "F06")},
+        "prior_score": F("92.05"), "score": F("93.60"),
+        "completed": F("79.80"), "explicit_grades": 13,
+    }
+STAGE131_ARCHIVE = {'prior_ledger_blob': '8a9b8d053ca4afc1571e387e73ef7edc47c66a71', 'prior_assessment_blob': 'b654950eef256a6a5ca2d2c934e6048d32caf327', 'prior_test_blob': '5cf51b452ada943a4e3035006639f54e32730970', 'prior_workflow_blob': '7e46969d3ee0e54d4666bfaff6f291ee6de811f7'}
+# Fail closed while D12 exact proof/receipt and source_main are pending.
+STAGE131_AUTHORIZED = True
+if STAGE131_AUTHORIZED:
+    APPROVED_STAGES["1.31.0"] = {
+        "predecessor": "1.30.0", **STAGE131_ARCHIVE,
+        "decisions": {(a, "adjoint_overlap"): F(1) for a in ("D12", "E09", "E11", "F06")},
+        "held": {"D01.2","D06.2","D08","D11","E07.2","E08.2","E10.2","E12.2","E13.2","E14.2","E15.2","E16.2"},
+        "prior_grades": {(a, "adjoint_overlap"): F(3,4) for a in (
+            "D06.2","D08","E08.2","E10.2","E12.2","E13.2","E14.2","E15.2","E16.2")},
+        "prior_score": F("93.60"), "score": F("94.60"),
+        "completed": F("83.80"), "explicit_grades": 9,
+    }
 CANDIDATE = "--candidate" in sys.argv
 if CANDIDATE:
     sys.argv.remove("--candidate")
@@ -269,7 +349,8 @@ else:
                if CANDIDATE else json.loads((HERE / "ledger.json").read_bytes())["map_version"])
 assert VERSION in APPROVED_STAGES, "unauthorized incremental regression stage"
 APPROVED = APPROVED_STAGES[VERSION]
-COMPLETION = VERSION in ("1.20.0", "1.21.0", "1.22.0", "1.24.0")
+COMPLETION = VERSION in ("1.20.0", "1.21.0", "1.22.0", "1.24.0", "1.29.0", "1.30.0", "1.31.0")
+MIXED = VERSION == "1.28.0"
 PREDECESSOR = APPROVED["predecessor"]
 ROUTE = "adjoint_overlap"
 ATOM = next(atom for atom, route in APPROVED["decisions"] if route == ROUTE)
@@ -288,6 +369,13 @@ else:
 HELD_MUTATION_GRADE = F(1, 2) if (VERSION == "1.24.0" and
     APPROVED["prior_grades"].get((HELD_ATOM, ROUTE)) == F(3, 4)) else F(3, 4)
 DELTA = sum((w / 4 for w in APPROVED["decisions"].values()), F(0))
+COMPLETE_ATOMS = (set(APPROVED["decisions"]) if COMPLETION else
+                  {("D04.2", ROUTE), ("D07.2", ROUTE), ("D10.2", ROUTE)} if MIXED else set())
+COMPLETE_DELTA = sum((APPROVED["decisions"][key] for key in COMPLETE_ATOMS), F(0))
+SCOPE_DELTA = DELTA - COMPLETE_DELTA / 4
+FORGED_REVIEWER = ("OpenAI Codex GPT-6 /root/forged_reviewer" if MIXED or VERSION == "1.29.0"
+                   else "Anthropic Claude Opus 5.6 /root/forged_reviewer")
+FORGED_FAMILY = "OpenAI GPT-6" if MIXED or VERSION == "1.29.0" else "Claude Opus 6"
 STEM = "map_" + VERSION.replace(".", "_")
 PRIOR_STEM = "map_" + PREDECESSOR.replace(".", "_")
 PLAN = "n1/milestones/grade_transitions/" + STEM + ".json"
@@ -474,6 +562,33 @@ class IncrementalGradeTransition(unittest.TestCase):
             self.assertTrue(pin_api["verify_sources"](descriptor, root=self.fixture))
             yield
 
+    @contextmanager
+    def alternate_127_proof_origin(self):
+        """An authenticated globally-new proof ID is not necessarily authorized."""
+        required = "overlap_ward_numbers_dec26.md"
+        proof = self.plan["sources"][required]
+        scope = self.plan["sources"][self.plan["decisions"][0]["review"]]
+        alternate = scope["commit"] + ":" + proof["path"]
+        self.assertNotIn(alternate, {x["id"] for x in self.before["evidence"]})
+        self.assertNotEqual(alternate, proof["id"])
+        # The later integration commit really contains both source files. Use its
+        # existing exact origin certificate instead of forging any Git objects.
+        source_pin = self.fixture / SOURCES
+        replacement_pin = read(source_pin)
+        self.assertIn(scope["commit"], replacement_pin["origins"])
+        del replacement_pin["origins"][proof["commit"]]
+
+        def replace_origin(descriptor):
+            record = descriptor["sources"][required]
+            record["commit"] = scope["commit"]
+            record["id"] = alternate
+            record["url"] = record["url"].replace(proof["commit"], scope["commit"])
+
+        with self.changed_plan(replace_origin) as descriptor, \
+                altered(source_pin, json.dumps(replacement_pin).encode()):
+            self.assertTrue(pin_api["verify_sources"](descriptor, root=self.fixture))
+            yield
+
     def test_archived_inputs_and_workflow_exact(self):
         _, frozen = history["verified_archive"](ROOT, self.plan)
         self.assertEqual(history["archived_suite"](frozen, PREDECESSOR),
@@ -512,6 +627,12 @@ class IncrementalGradeTransition(unittest.TestCase):
             self.assertEqual(list(rows), list(APPROVED["decisions"]))
             self.assertEqual(len({r["review"] for r in rows.values()}), 2)
             self.assertEqual(len({r["review_receipt"]["id"] for r in rows.values()}), 2)
+        if MIXED:
+            self.assertEqual(list(rows), list(APPROVED["decisions"]))
+            self.assertEqual({r["review_receipt"]["id"] for r in rows.values()}, {6515970024})
+            self.assertEqual({self.plan["sources"][r["review"]]["id"] for r in rows.values()},
+                             {"3c9b014d31aa13bc3e9c410446842cf9cca94cd9:n1/research/overlap_adjoint_20261205/overlap_schedule_review_claude_dec26.md"})
+            self.assertEqual([r["status"] for r in self.plan["decisions"]], ["partial", "complete", "complete", "complete"])
         after = self.pending_assessment
         self.assertEqual(after["assessment_state"], "proposed")
         self.assertEqual(self.before_assessment["route_scores"][ROUTE], APPROVED["prior_score"])
@@ -526,9 +647,10 @@ class IncrementalGradeTransition(unittest.TestCase):
         self.assertEqual(after["total_points"], 100)
         for key in ("status_counts", "atomic_status_counts"):
             expected = copy.deepcopy(self.before_assessment[key])
-            if COMPLETION:
-                expected[ROUTE]["partial"] -= len(APPROVED["decisions"])
-                expected[ROUTE]["complete"] += len(APPROVED["decisions"])
+            changed = len(COMPLETE_ATOMS) if key == "atomic_status_counts" else (
+                0 if MIXED else 3 if VERSION == "1.30.0" else len(COMPLETE_ATOMS))
+            expected[ROUTE]["partial"] -= changed
+            expected[ROUTE]["complete"] += changed
             self.assertEqual(after[key], expected)
         if COMPLETION:
             self.assertEqual(after["grade_counts"][ROUTE],
@@ -537,6 +659,9 @@ class IncrementalGradeTransition(unittest.TestCase):
                                  "1.21.0": {"0": 0, "1": 76, "3/4": 19, "1/2": 8, "1/4": 0},
                                  "1.22.0": {"0": 0, "1": 78, "3/4": 17, "1/2": 8, "1/4": 0},
                                  "1.24.0": {"0": 0, "1": 79, "3/4": 17, "1/2": 7, "1/4": 0},
+                                 "1.29.0": {"0": 0, "1": 83, "3/4": 17, "1/2": 3, "1/4": 0},
+                                 "1.30.0": {"0": 0, "1": 87, "3/4": 13, "1/2": 3, "1/4": 0},
+                                 "1.31.0": {"0": 0, "1": 91, "3/4": 9, "1/2": 3, "1/4": 0},
                              }[VERSION])
         if VERSION == "1.23.0":
             self.assertEqual(after["grade_counts"][ROUTE],
@@ -547,6 +672,16 @@ class IncrementalGradeTransition(unittest.TestCase):
         if VERSION == "1.26.0":
             self.assertEqual(after["grade_counts"][ROUTE],
                              {"0": 0, "1": 79, "3/4": 19, "1/2": 5, "1/4": 0})
+        if VERSION == "1.27.0":
+            self.assertEqual(after["grade_counts"][ROUTE],
+                             {"0": 0, "1": 79, "3/4": 20, "1/2": 4, "1/4": 0})
+        if MIXED:
+            self.assertEqual(after["grade_counts"][ROUTE],
+                             {"0": 0, "1": 82, "3/4": 18, "1/2": 3, "1/4": 0})
+            old_parents = {m["id"]: m["routes"] for m in self.before["milestones"]}
+            new_parents = {m["id"]: m["routes"] for m in self.pending["milestones"]}
+            for atom in ("D03", "D04", "D07", "D10"):
+                self.assertEqual(new_parents[atom], old_parents[atom], "rewritten parent aggregate")
         for route in after["route_scores"]:
             if route != ROUTE:
                 self.assertEqual(after["route_scores"][route], self.before_assessment["route_scores"][route])
@@ -554,7 +689,7 @@ class IncrementalGradeTransition(unittest.TestCase):
                                  self.before_assessment["main_only_route_scores"][route])
             self.assertEqual(after["route_credit_breakdown"][route]["completed_weight"],
                              self.before_assessment["route_credit_breakdown"][route]["completed_weight"]
-                             + (sum(APPROVED["decisions"].values(), F(0)) if COMPLETION and route == ROUTE else F(0)))
+                             + (COMPLETE_DELTA if route == ROUTE else F(0)))
         previous = leaf_records(self.before)
         current = leaf_records(self.pending)
         self.assertEqual(set(previous), set(current))
@@ -567,10 +702,11 @@ class IncrementalGradeTransition(unittest.TestCase):
             for route, state in node["routes"].items():
                 prior = old_node["routes"][route]
                 if (atom, route) in APPROVED["decisions"]:
-                    self.assertEqual(manager.grade_of(prior), F(3, 4) if COMPLETION else F(1, 2))
-                    self.assertEqual(manager.grade_of(state), F(1) if COMPLETION else F(3, 4))
+                    complete = (atom, route) in COMPLETE_ATOMS
+                    self.assertEqual(manager.grade_of(prior), F(3, 4) if complete else F(1, 2))
+                    self.assertEqual(manager.grade_of(state), F(1) if complete else F(3, 4))
                     self.assertEqual(prior["status"], "partial")
-                    self.assertEqual(state["status"], "complete" if COMPLETION else prior["status"])
+                    self.assertEqual(state["status"], "complete" if complete else prior["status"])
                     self.assertEqual(state["closure_evidence"][:len(prior["closure_evidence"])],
                                      prior["closure_evidence"])
                     row = rows[(atom, route)]
@@ -584,7 +720,7 @@ class IncrementalGradeTransition(unittest.TestCase):
                             prior_ids.add(source_id)
                     self.assertEqual([item["source"] for item in state["closure_evidence"]
                                       [len(prior["closure_evidence"]):]], expected_added)
-                    if COMPLETION:
+                    if complete:
                         for key in (*manager.GRADE_FIELDS, "partial_status_review"):
                             self.assertNotIn(key, state)
                         self.assertEqual(state["closure_note"], row["grade_basis"])
@@ -605,11 +741,13 @@ class IncrementalGradeTransition(unittest.TestCase):
         self.assertEqual(self.pending["evidence"][:len(self.before["evidence"])], self.before["evidence"])
         audit = after["physical_supplier_audit"]
         self.assertEqual(audit["scope_grade_score_increment_rational"][ROUTE],
-                         {"numerator": 0, "denominator": 1} if COMPLETION else
-                         {"numerator": DELTA.numerator, "denominator": DELTA.denominator})
+                         {"numerator": SCOPE_DELTA.numerator, "denominator": SCOPE_DELTA.denominator})
+        proof_delta = COMPLETE_DELTA / 4
         self.assertEqual(audit["new_mathematical_score_increment_rational"][ROUTE],
-                         {"numerator": DELTA.numerator, "denominator": DELTA.denominator} if COMPLETION else
-                         {"numerator": 0, "denominator": 1})
+                         {"numerator": proof_delta.numerator, "denominator": proof_delta.denominator})
+        if MIXED:
+            self.assertEqual(audit["completed_weight_increment_rational"][ROUTE],
+                             {"numerator": COMPLETE_DELTA.numerator, "denominator": COMPLETE_DELTA.denominator})
         self.assertEqual(engine["validate"](vars(manager), self.pending, candidate=True), [])
 
     def test_candidate_is_not_a_publication(self):
@@ -644,8 +782,8 @@ class IncrementalGradeTransition(unittest.TestCase):
             ("wrong grade", set_row("grade", "3/4" if COMPLETION else "1")),
             ("wrong prior grade", set_row("prior_grade", "1/4")),
             ("native historical route", set_row("route", "native_original")),
-            ("same provider alias", set_row("reviewer_family", "Claude Opus 6")),
-            ("reviewer-name family mislabel", set_row("reviewer", "Anthropic Claude Opus 5.6 /root/forged_reviewer")),
+            ("same provider alias", set_row("reviewer_family", FORGED_FAMILY)),
+            ("reviewer-name family mislabel", set_row("reviewer", FORGED_REVIEWER)),
             ("no proof references", set_row("proofs", [])),
             ("wrong proof section", set_row("proof_sections", {})),
             ("missing scope receipt", set_row("review_receipt", {})),
@@ -659,6 +797,28 @@ class IncrementalGradeTransition(unittest.TestCase):
                 ("empty completion exclusions", set_row("excluded_claims", [])),
                 ("empty completion next action", set_row("next_action", "")),
             ])
+        if VERSION in {"1.30.0", "1.31.0"}:
+            def wrong_receipt_for(index):
+                def change(p):
+                    receipt = p["decisions"][index]["review_receipt"]
+                    old = receipt["id"]
+                    receipt["id"] = old + 1
+                    receipt["url"] = receipt["url"].replace(str(old), str(old + 1))
+                return change
+            def wrong_sections_for(index):
+                def change(p):
+                    row = p["decisions"][index]
+                    name = row["proofs"][0]
+                    row["proof_sections"][name] += " (changed scope)"
+                return change
+            for index, atom in enumerate(APPROVED["decisions"]):
+                mutations.extend([(f"wrong receipt for {atom}", wrong_receipt_for(index)),
+                                  (f"wrong proof section for {atom}", wrong_sections_for(index))])
+            mutations.append(("unauthorized held atom instead of reviewed one", set_row("atom", "E10.2")))
+        if VERSION == "1.29.0":
+            mutations.extend([("wrong F09 receipt ID", lambda p: p["decisions"][0]["review_receipt"].update(id=6517343813, url=p["decisions"][0]["review_receipt"]["url"].replace("6517343812", "6517343813"))),
+                              ("wrong atom-specific scope", set_row("review_sections", "§2 PR 960")),
+                              ("other equally weighted partial", set_row("atom", "F05"))])
         if VERSION == "1.24.0":
             def alternate_equal_weight(p):
                 p["decisions"][0]["atom"] = "F09"
@@ -714,6 +874,46 @@ class IncrementalGradeTransition(unittest.TestCase):
                 row["proofs"].remove(required)
                 del row["proof_sections"][required]
             mutations.append(("missing exact new E08.2 proof", omit_exact))
+        if VERSION == "1.27.0":
+            def other_default(p):
+                p["decisions"][0].update(atom="D01.2", weight="8/5")
+            mutations.extend([
+                ("other default partial instead of E15.2", other_default),
+                ("other same-weight already reviewed partial", set_row("atom", "E16.2")),
+                ("other active route", set_row("route", "wilson_majorana")),
+            ])
+            required = "overlap_ward_numbers_dec26.md"
+            self.assertIn(required, self.plan["decisions"][0]["proofs"])
+            def omit_exact(p):
+                row = p["decisions"][0]
+                row["proofs"].remove(required)
+                del row["proof_sections"][required]
+            mutations.append(("missing exact new E15.2 proof", omit_exact))
+        if MIXED:
+            def edit_completion(i, **change):
+                return lambda p: p["decisions"][i].update(change)
+            def omit_proof(p):
+                row = p["decisions"][1]
+                name = "overlap_joint_schedule_contacts_dec26.md"
+                row["proofs"].remove(name)
+                del row["proof_sections"][name]
+            def wrong_joint_receipt(p):
+                receipt = p["decisions"][2]["review_receipt"]
+                prior = receipt["id"]
+                receipt.update(id=prior + 1, url=receipt["url"].replace(str(prior), str(prior + 1)))
+            mutations.extend([
+                ("missing mixed decision", lambda p: p["decisions"].pop()),
+                ("reversed mixed decision order", lambda p: p["decisions"].reverse()),
+                ("completion wrong atom", edit_completion(1, atom="D06.2")),
+                ("completion wrong grade", edit_completion(2, grade="3/4")),
+                ("completion wrong prior grade", edit_completion(3, prior_grade="1/2")),
+                ("completion requires hypotheses", edit_completion(1, hypothesis_checks=[])),
+                ("completion requires exclusions", edit_completion(2, excluded_claims=[])),
+                ("completion requires next action", edit_completion(3, next_action="")),
+                ("missing required exact joint proof", omit_proof),
+                ("wrong joint scope receipt", wrong_joint_receipt),
+                ("changed held collection", lambda p: p["refused"].pop()),
+            ])
         if DUAL_COMPLETION:
             def second(field, value):
                 return lambda p: p["decisions"][1].__setitem__(field, value)
@@ -744,7 +944,7 @@ class IncrementalGradeTransition(unittest.TestCase):
             # The separate declared provider is not proof that the actual
             # named reviewer came from that provider. Check the precise guard,
             # rather than accepting rejection from a downstream checksum.
-            with self.changed_plan(set_row("reviewer", "Anthropic Claude Opus 5.6 /root/forged_reviewer")):
+            with self.changed_plan(set_row("reviewer", FORGED_REVIEWER)):
                 with self.assertRaisesRegex(ValueError, "cross-family"):
                     engine["replay"](vars(manager), VERSION, candidate=True)
             if VERSION == "1.25.0":
@@ -754,6 +954,19 @@ class IncrementalGradeTransition(unittest.TestCase):
             if VERSION == "1.26.0":
                 with self.alternate_126_proof_origin():
                     with self.assertRaisesRegex(ValueError, "exact globally new direct E08[.]2 proof"):
+                        engine["replay"](vars(manager), VERSION, candidate=True)
+
+            if VERSION == "1.27.0":
+                with self.alternate_127_proof_origin():
+                    with self.assertRaisesRegex(ValueError, "exact globally new direct E15[.]2 proof"):
+                        engine["replay"](vars(manager), VERSION, candidate=True)
+                def wrong_scope_receipt(p):
+                    row = p["decisions"][0]["review_receipt"]
+                    old = row["id"]
+                    row["id"] = old + 1
+                    row["url"] = row["url"].replace(str(old), str(row["id"]))
+                with self.changed_plan(wrong_scope_receipt):
+                    with self.assertRaisesRegex(ValueError, "exact E15[.]2 rational-certificate scope receipt"):
                         engine["replay"](vars(manager), VERSION, candidate=True)
 
     def test_source_and_frozen_artifact_substitution(self):
@@ -785,6 +998,34 @@ class IncrementalGradeTransition(unittest.TestCase):
                          if src["kind"] == "proof_note")
             scope_name, scope = next((name, src) for name, src in self.plan["sources"].items()
                                      if src["kind"] == "scope_review")
+            if VERSION == "1.29.0":
+                # The two verbatim sources share one extraction origin. An
+                # authenticated main merge is another real tree containing
+                # these exact bytes, but is not the reviewed extraction head.
+                self.assertEqual(proof["commit"], scope["commit"])
+                for name, src in ((scope_name, scope), (Path(proof["path"]).name, proof)):
+                    alternate = self.plan["source_main"]["commit"]
+                    self.assertNotEqual(src["commit"], alternate)
+                    relabelled_pin = copy.deepcopy(original_pin)
+                    folders = {"/".join(src["path"].split("/")[:i])
+                               for i in range(len(src["path"].split("/")))}
+                    relabelled_pin["origins"][alternate] = {
+                        "commit": original_pin["commit"],
+                        "trees": {folder: original_pin["trees"][folder] for folder in folders}}
+                    def relabel_main(descriptor):
+                        record = descriptor["sources"][name]
+                        record["commit"] = alternate
+                        record["id"] = alternate + ":" + record["path"]
+                        record["url"] = record["url"].replace(src["commit"], alternate)
+                        for decision in descriptor["decisions"]:
+                            if decision["review"] == name:
+                                decision["review_receipt"]["commit"] = alternate
+                    with self.subTest(alternate_origin=name), self.changed_plan(relabel_main) as relabelled, \
+                            altered(source_pin, json.dumps(relabelled_pin).encode()):
+                        self.assertTrue(pin_api["verify_sources"](relabelled, root=self.fixture))
+                        with self.assertRaises(ValueError):
+                            engine["replay"](vars(manager), VERSION, candidate=True)
+                return
             self.assertNotEqual(proof["commit"], scope["commit"])
             self.assertIn(proof["commit"], original_pin["origins"])
             self.assertIn(scope["commit"], original_pin["origins"])
@@ -821,6 +1062,13 @@ class IncrementalGradeTransition(unittest.TestCase):
                 ("explicit grade-one injection", lambda d: leaf_records(d)[ATOM][0]["routes"][ROUTE].update(grade=F(1))),
                 ("forged completion scope", lambda d: leaf_records(d)[ATOM][0]["routes"][ROUTE].update(completion_status_review="forged")),
                 ("stale remaining condition", lambda d: leaf_records(d)[ATOM][0]["routes"][ROUTE].update(remaining_condition="forged")),
+            )
+        if MIXED:
+            mutations += (
+                ("false D04.2 partial", lambda d: leaf_records(d)["D04.2"][0]["routes"][ROUTE].update(status="partial")),
+                ("forged D07.2 scope", lambda d: leaf_records(d)["D07.2"][0]["routes"][ROUTE].update(completion_status_review="forged")),
+                ("stale D10.2 remaining condition", lambda d: leaf_records(d)["D10.2"][0]["routes"][ROUTE].update(remaining_condition="forged")),
+                ("false parent completion", lambda d: next(m for m in d["milestones"] if m["id"] == "D04")["routes"][ROUTE].update(status="complete")),
             )
         if DUAL_COMPLETION:
             mutations += (
@@ -870,7 +1118,7 @@ class IncrementalGradeTransition(unittest.TestCase):
                     independent["validate_transition"](vars(coord), self.pending_assessment, routes,
                             self.pending_project, candidate=True, published=False)
             with self.changed_plan(lambda p: p["decisions"][0].update(
-                    reviewer="Anthropic Claude Opus 5.6 /root/forged_reviewer")):
+                    reviewer=FORGED_REVIEWER)):
                 with self.assertRaisesRegex(ValueError, "cross-family"):
                     independent["validate_transition"](vars(coord), self.pending_assessment, routes,
                             self.pending_project, candidate=True, published=False)
@@ -884,6 +1132,25 @@ class IncrementalGradeTransition(unittest.TestCase):
                     with self.assertRaisesRegex(ValueError, "exact independently reviewed E08[.]2 proof"):
                         independent["validate_transition"](vars(coord), self.pending_assessment, routes,
                             self.pending_project, candidate=True, published=False)
+            if VERSION == "1.27.0":
+                with self.alternate_127_proof_origin():
+                    with self.assertRaisesRegex(ValueError, "exact independently reviewed E15[.]2 proof"):
+                        independent["validate_transition"](vars(coord), self.pending_assessment, routes,
+                            self.pending_project, candidate=True, published=False)
+            if MIXED:
+                def wrong_receipt(p):
+                    rec = p["decisions"][3]["review_receipt"]
+                    prev = rec["id"]
+                    rec.update(id=prev + 1, url=rec["url"].replace(str(prev), str(prev + 1)))
+                for mutate in (lambda p: p["decisions"].pop(),
+                               lambda p: p["decisions"].reverse(), wrong_receipt,
+                               lambda p: p["decisions"][1].update(status="partial"),
+                               lambda p: p["decisions"][2].update(excluded_claims=[]),
+                               lambda p: p["decisions"][3].update(prior_grade="1/2")):
+                    with self.changed_plan(mutate):
+                        with self.assertRaises((coord.Invalid, ValueError)):
+                            independent["validate_transition"](vars(coord), self.pending_assessment, routes,
+                                self.pending_project, candidate=True, published=False)
             if DUAL_COMPLETION:
                 def reused_scope(p):
                     p["decisions"][1]["review"] = p["decisions"][0]["review"]
@@ -987,6 +1254,147 @@ with tempfile.TemporaryDirectory() as directory:
                                 env=env, capture_output=True, text=True)
         self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
 
+
+# Focused exact-Git replay mechanism test. This miniature repository exercises
+# the frozen pre-direct-anchor archived implementation and the current traversal;
+# it supplements, rather than substitutes for, the full immutable history run.
+DISKFIX_ORIGINAL = (HERE / "history/map_1_19_0/programs/n1/milestones/replay_grade_history.py").read_bytes()
+DISKFIX_RUNNER_REL=history['RUNNER_REL']
+
+def diskfix_write(root,p,raw):
+    f=root/p;f.parent.mkdir(parents=True,exist_ok=True);f.write_bytes(raw)
+
+def diskfix_git(root,*a):return subprocess.check_output(['git','-C',str(root),*a],stderr=subprocess.STDOUT).decode().strip()
+
+def diskfix_commit(root):
+    diskfix_git(root,'add','.');diskfix_git(root,'commit','-qm','fixture');return {'commit':diskfix_git(root,'rev-parse','HEAD'),'tree':diskfix_git(root,'rev-parse','HEAD^{tree}')}
+
+DISKFIX_LEAF=b'import os, pathlib\nwith open(os.environ["LEAF_LOG"],"a") as f: f.write(str(pathlib.Path.cwd())+"|"+__file__+"\\n")\n'
+
+def diskfix_workflow(suite):return ('\n'.join('run: python3 -I -B '+' '.join(x) for x in suite)+'\n').encode()
+
+def diskfix_archive(root,pred,version,source):
+    path=root/'n1/milestones/history'/('map_'+pred.replace('.','_'))
+    required={'n1/milestones/'+n for n in history['DOCUMENTS']}|set(history['TOP_DOCS'])|{'.github/workflows/coordination.yml','n1/milestones/manage.py','n1/milestones/published_pin.py','coordination/manage.py'}
+    if pred=='1.13.0': required|={'n1/milestones/'+n for n in ['partial_grade_published_pin.py','overlap_partial_grade_1_13.py','test_overlap_spin.py','test_graded_scoring.py','test_overlap_partial_grade.py']}
+    else: required|={'n1/milestones/'+n for n in ['grade_transition.py','grade_transition_pin.py','replay_grade_history.py','test_grade_transition.py']}|{'coordination/grade_transition.py'}
+    pins={}
+    for p in sorted(required):
+        raw=(root/p).read_bytes(); dest=history['archive_file'](path,p);dest.parent.mkdir(parents=True,exist_ok=True);dest.write_bytes(raw);pins[p]=history['git_blob'](raw)
+    plan={'version':version,'predecessor':pred,'source_main':source,'archive':pins}
+    diskfix_write(root,'n1/milestones/grade_transitions/map_'+version.replace('.','_')+'.json',json.dumps(plan).encode())
+    return plan
+
+class IterativeHistoricalTraversal(unittest.TestCase):
+    def setUp(self):
+        self.t=tempfile.TemporaryDirectory(prefix='diskfix-test-');self.base=Path(self.t.name);self.addCleanup(self.t.cleanup)
+        self.root=self.base/'root';self.root.mkdir();diskfix_git(self.root,'init','-q');diskfix_git(self.root,'config','user.name','fixture');diskfix_git(self.root,'config','user.email','fixture@example.invalid')
+        all_leaves={p for p,*_ in history['HISTORICAL_113']+history['SUCCESSOR_SUITE'] if p!=DISKFIX_RUNNER_REL}
+        for p in all_leaves:diskfix_write(self.root,p,DISKFIX_LEAF)
+        for n in history['DOCUMENTS']:diskfix_write(self.root,'n1/milestones/'+n,b'fixture')
+        for p in history['TOP_DOCS']:diskfix_write(self.root,p,b'fixture')
+        for p in ['n1/milestones/published_pin.py','n1/milestones/partial_grade_published_pin.py','n1/milestones/overlap_partial_grade_1_13.py','n1/milestones/grade_transition.py','n1/milestones/grade_transition_pin.py','coordination/grade_transition.py']:diskfix_write(self.root,p,b'# fixture')
+        diskfix_write(self.root,DISKFIX_RUNNER_REL,DISKFIX_ORIGINAL);diskfix_write(self.root,'n1/research/marker.txt',b'outer input');diskfix_write(self.root,'README.md',b'root outer')
+        diskfix_write(self.root,'n1/milestones/ledger.json',b'{"map_version":"1.13.0"}');diskfix_write(self.root,'.github/workflows/coordination.yml',diskfix_workflow(history['HISTORICAL_113']));self.s13=diskfix_commit(self.root)
+        diskfix_archive(self.root,'1.13.0','1.14.0',self.s13);diskfix_write(self.root,'n1/milestones/ledger.json',b'{"map_version":"1.14.0"}');diskfix_write(self.root,'.github/workflows/coordination.yml',diskfix_workflow(history['SUCCESSOR_SUITE']));self.s14=diskfix_commit(self.root)
+        self.plan=diskfix_archive(self.root,'1.14.0','1.15.0',self.s14);diskfix_write(self.root,'n1/milestones/ledger.json',b'{"map_version":"1.15.0"}');diskfix_commit(self.root)
+        self.folder=self.base/'stages';self.folder.mkdir();self.log=self.base/'leaf.log';self.old=os.environ.get('LEAF_LOG');os.environ['LEAF_LOG']=str(self.log)
+        self.addCleanup(self.reset_env)
+    def reset_env(self):
+        if self.old is None: os.environ.pop('LEAF_LOG',None)
+        else: os.environ['LEAF_LOG']=self.old
+    def test_actual_git_and_unchanged_old_snapshot(self):
+        rows=history['iterative_replay'](self.root,self.plan,self.folder,2)
+        self.assertEqual(rows,[('1.15.0','1.14.0',True,3),('1.14.0','1.13.0',False,11)])
+        lines=self.log.read_text().splitlines();self.assertEqual(len(lines),14)
+        self.assertEqual(sum('stage-1.14.0' in x for x in lines),3);self.assertEqual(sum('stage-1.13.0' in x for x in lines),11)
+        self.assertFalse(list(self.folder.iterdir()));self.assertEqual(diskfix_git(self.root,'status','--porcelain'),'')
+    def test_original_recursive_same_leaf_multiset(self):
+        history['iterative_replay'](self.root,self.plan,self.folder,2)
+        def signatures():
+            from collections import Counter
+            return Counter(x.split('|',1)[1].split('/n1/',1)[-1] if '/n1/' in x.split('|',1)[1] else x.split('|',1)[1].split('/coordination/',1)[-1] for x in self.log.read_text().splitlines())
+        expected=signatures();self.log.unlink()
+        oldsnap=self.base/'old-snap';oldsnap.mkdir()
+        old_path=self.base/'original/n1/milestones/replay_grade_history.py';old_path.parent.mkdir(parents=True);old_path.write_bytes(DISKFIX_ORIGINAL)
+        old=runpy.run_path(str(old_path))
+        orig=os.environ.get('GIT_ALTERNATE_OBJECT_DIRECTORIES')
+        try:
+            suite=old['make_snapshot'](self.root,oldsnap,self.plan,require_git=True)
+            old['run_suite'](oldsnap,suite,2)
+        finally:
+            if orig is None:os.environ.pop('GIT_ALTERNATE_OBJECT_DIRECTORIES',None)
+            else:os.environ['GIT_ALTERNATE_OBJECT_DIRECTORIES']=orig
+        self.assertEqual(expected,signatures())
+    def test_frozen_workflow_mutation(self):
+        p=history['archive_file'](self.root/'n1/milestones/history/map_1_14_0','.github/workflows/coordination.yml');p.write_bytes(p.read_bytes()+b'wrong')
+        with self.assertRaisesRegex(ValueError,'archive byte mismatch'):history['iterative_replay'](self.root,self.plan,self.folder,2)
+        self.assertFalse(self.log.exists())
+    def test_missing_recursive_edge(self):
+        with self.assertRaisesRegex(ValueError,'unexpected successor'):history['split_historical_suite'](history['SUCCESSOR_SUITE'][1:],'1.14.0')
+        with self.assertRaisesRegex(ValueError,'unexpected terminal'):history['split_historical_suite'](history['HISTORICAL_113'][:-1],'1.13.0')
+    def test_leaf_failure_propagates(self):
+        def run(*a):raise ValueError('injected leaf failure')
+        with self.assertRaisesRegex(ValueError,'leaf failure'):history['iterative_replay'](self.root,self.plan,self.folder,2,{'make_snapshot':history['make_snapshot'],'run_suite':run})
+        self.assertEqual(len(self.log.read_text().splitlines()),11)
+    def test_later_untracked_outer_addition_is_not_historical_input(self):
+        def run(snap,suite,jobs):
+            history['run_suite'](snap,suite,jobs)
+            (self.root/'later-untracked').mkdir()
+        rows=history['iterative_replay'](self.root,self.plan,self.folder,2,{'make_snapshot':history['make_snapshot'],'run_suite':run})
+        self.assertEqual(len(rows),2)
+        self.assertEqual(len(self.log.read_text().splitlines()),14)
+    def test_symlink_retarget_rejected(self):
+        child=self.folder/'child';child.mkdir();(child/'n1').mkdir();(child/'n1/research').symlink_to(self.root/'n1/research');(child/'README.md').symlink_to(self.root/'n1/research/marker.txt')
+        with self.assertRaisesRegex(ValueError,'target changed'):history['direct_external_links'](self.root,child)
+    def test_head_retarget_rejected(self):
+        child=self.folder/'child';child.mkdir();old=os.environ.get('GIT_ALTERNATE_OBJECT_DIRECTORIES')
+        try:
+            history['make_snapshot'](self.root,child,self.plan,require_git=True)
+            (child/'.git/HEAD').write_text(self.s13['commit']+'\n')
+            with self.assertRaisesRegex(ValueError,'HEAD changed'):
+                history['direct_git_context'](child,self.plan,self.root/'.git/objects',str(self.root/'.git/objects'))
+        finally:
+            if old is None:os.environ.pop('GIT_ALTERNATE_OBJECT_DIRECTORIES',None)
+            else:os.environ['GIT_ALTERNATE_OBJECT_DIRECTORIES']=old
+    def test_historical_runner_mutation_rejected(self):
+        child=self.folder/'child';child.mkdir();old=os.environ.get('GIT_ALTERNATE_OBJECT_DIRECTORIES')
+        try:
+            history['make_snapshot'](self.root,child,self.plan,require_git=True)
+            p=child/DISKFIX_RUNNER_REL;p.write_bytes(p.read_bytes()+b'# altered archived program\n')
+            with self.assertRaisesRegex(ValueError,'runner archive hash mismatch'):
+                history['historical_driver'](child,self.plan)
+        finally:
+            if old is None:os.environ.pop('GIT_ALTERNATE_OBJECT_DIRECTORIES',None)
+            else:os.environ['GIT_ALTERNATE_OBJECT_DIRECTORIES']=old
+    def test_source_pin_mutation(self):
+        bad=json.loads(json.dumps(self.plan));bad['source_main']['tree']='a'*40
+        with self.assertRaisesRegex(ValueError,'source-main tree differs'):history['iterative_replay'](self.root,bad,self.folder,2)
+
+class Map130SkeletonAuthorization(unittest.TestCase):
+    def test_unpublished_scientific_authorization_fails_closed(self):
+        if engine["AUTH_130"] is None:
+            with self.assertRaisesRegex(ValueError, "scientific authorization is pending"):
+                engine["plan"](vars(manager), "1.30.0")
+            with self.assertRaisesRegex(ValueError, "scientific authorization is pending"):
+                runpy.run_path(str(ROOT / "coordination/grade_transition.py"))["validate_transition"](
+                    vars(coord), {"map_version": "1.30.0"}, (), {}, candidate=True)
+        else:
+            self.assertIsNotNone(STAGE130_ARCHIVE, "map activation needs independent archived regression pins")
+
+
+class Map131SkeletonAuthorization(unittest.TestCase):
+    def test_unpublished_scientific_authorization_fails_closed(self):
+        if engine["AUTH_131"] is None:
+            self.assertFalse(STAGE131_AUTHORIZED)
+            with self.assertRaisesRegex(ValueError, "scientific authorization is pending"):
+                engine["plan"](vars(manager), "1.31.0")
+            with self.assertRaisesRegex(ValueError, "scientific authorization is pending"):
+                runpy.run_path(str(ROOT / "coordination/grade_transition.py"))["validate_transition"](
+                    vars(coord), {"map_version": "1.31.0"}, (), {}, candidate=True)
+        else:
+            self.assertTrue(STAGE131_AUTHORIZED)
+            self.assertIsNotNone(STAGE131_ARCHIVE)
 
 if __name__ == "__main__":
     unittest.main()

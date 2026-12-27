@@ -1,0 +1,164 @@
+{
+  "version": "1.29.0",
+  "predecessor": "1.28.0",
+  "date": "2026-12-26",
+  "timezone": "UTC",
+  "human_operator": "Li Botao",
+  "implementation_author": "OpenAI Dot GPT-6 /root",
+  "implementation_authors": [
+    "/root",
+    "/root/945_scope_review"
+  ],
+  "source_main": {
+    "commit": "82d5d824ba48bfc9e8c70e57f5fbf51eb44e08f3",
+    "tree": "08807b189877dfbfc885c23de71b6bd090ee1121"
+  },
+  "archive": {
+    "n1/milestones/obstructions.md": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+    "n1/milestones/assessment.json": "733761430296021087b3c5cf2e2e1e5ee4bc9a80",
+    "n1/milestones/README.md": "8ad54d55c3898283ddb164eeb00f268db9d8fcee",
+    "n1/milestones/revisions.md": "b599674cb6026eff1488e0250b7171cf04b2fcb8",
+    "n1/milestones/scope_audit.md": "60abec1e5d9c2cded2b44fb6f3363892da8b632f",
+    "n1/milestones/workflow.md": "ce8d36082677f15ad6485ba8a945665b91471dec",
+    "n1/milestones/catalog.md": "db43ce7d45af6ae872c51e5bb5dd0dcea9f0cdb6",
+    "n1/milestones/ledger.json": "f62b86fb4343c62c5755b08a98afeb419fa76ff0",
+    "n1/milestones/overlap_partial_grade_1_13.py": "df617b7b9b328431237fc1486904d72fcda76b37",
+    "coordination/assessment.json": "733761430296021087b3c5cf2e2e1e5ee4bc9a80",
+    "n1/milestones/partial_grade_published_pin.py": "2f5e985f09bf29340a85269e3b38164940d67b5e",
+    "n1/milestones/published_pin.py": "cf0ad2edb03450f5b0f0a7ff5c170e5cdf2cd065",
+    "coordination/project.json": "25f61b3511b268659517b5610239be0607baba83",
+    "n1/milestones/manage.py": "2cf49f9ac614ba708c5b7dd1360b5c74bf894eb8",
+    "COORDINATION.md": "5a7ac992577692b9e9acc031e73f4ce7e5f5bf33",
+    "coordination/manage.py": "0f33a5cf9e47e068a99d95dd783ea52ce5d7056c",
+    "n1/milestones/test_overlap_partial_grade.py": "d9dd07a46a2df00c0b2d40669c808af0f1611fa8",
+    "n1/milestones/replay_grade_history.py": "16bc14e29d3723c4fdcdce63f9203fe7c5cee3cf",
+    "n1/milestones/grade_transition.py": "77a750241c539afab2c95e9ce4331d315a7a74b3",
+    "n1/milestones/grade_transition_pin.py": "d269b6bbe0c29c596d2e2a36e1f3c9835ff96b39",
+    ".github/workflows/coordination.yml": "7e46969d3ee0e54d4666bfaff6f291ee6de811f7",
+    "n1/milestones/test_graded_scoring.py": "512730bb88907b6d58c58ef8cce9cf6b6fd38f93",
+    "n1/milestones/test_grade_transition.py": "78208a31c85b6aabb7174d675bf8713af0dfb165",
+    "n1/milestones/test_overlap_spin.py": "8827b674e846a6f5a36958e536602f0e109962e3",
+    "coordination/grade_transition.py": "6b5bfb4b08ce45e00dec9461fa5302e7ef5d498f"
+  },
+  "sources": {
+    "np-same-chiral-surface-filter-proof-dec27.md": {
+      "id": "d66dfdfc182861d55ea0725a51779b3faa8653a5:n1/research/overlap_adjoint_20261205/np-same-chiral-surface-filter-proof-dec27.md",
+      "path": "n1/research/overlap_adjoint_20261205/np-same-chiral-surface-filter-proof-dec27.md",
+      "commit": "d66dfdfc182861d55ea0725a51779b3faa8653a5",
+      "blob_sha": "2e437203a27458bef6c1961dc0aa23c30f12e3b0",
+      "kind": "proof_note",
+      "pull_request": 968,
+      "availability": "assessed_main",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d66dfdfc182861d55ea0725a51779b3faa8653a5/n1/research/overlap_adjoint_20261205/np-same-chiral-surface-filter-proof-dec27.md"
+    },
+    "overlap_common_charges_cross_family_review_dec26.md": {
+      "id": "d66dfdfc182861d55ea0725a51779b3faa8653a5:n1/research/overlap_adjoint_20261205/overlap_common_charges_cross_family_review_dec26.md",
+      "path": "n1/research/overlap_adjoint_20261205/overlap_common_charges_cross_family_review_dec26.md",
+      "commit": "d66dfdfc182861d55ea0725a51779b3faa8653a5",
+      "blob_sha": "27782b13f59c21501a295e8473c0ea3b47afe4fe",
+      "kind": "scope_review",
+      "pull_request": 968,
+      "availability": "assessed_main",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d66dfdfc182861d55ea0725a51779b3faa8653a5/n1/research/overlap_adjoint_20261205/overlap_common_charges_cross_family_review_dec26.md"
+    }
+  },
+  "decisions": [
+    {
+      "atom": "F09",
+      "route": "adjoint_overlap",
+      "weight": "2",
+      "prior_grade": "3/4",
+      "grade": "1",
+      "status": "complete",
+      "grade_basis": "The actual same-chirality current variation is exhausted by the spatial derivative improvement of the charged scalar bilinear B-prime. Exact gauge-singlet invariance makes gauge transformations trivial on the specified ordinary finite-energy vacuum representation; the explicitly retained surface term is O(R^(1-p)) in each fixed energy graph norm under the admitted compact complex time filters, including massless spectral atoms, and an exact nested-cutoff anticommutator identity holds before the charge limit. The inherited same-chirality global zero relations and common invariant local graph domain give graded-algebra consistency. These discharge the unchanged F09 clauses only for the specified selected ordinary vacuum sector.",
+      "review": "overlap_common_charges_cross_family_review_dec26.md",
+      "reviewer": "Claude Opus 5.6 (Anthropic Claude)",
+      "reviewer_family": "Anthropic Claude",
+      "author_family": "OpenAI GPT-6",
+      "review_sections": "§1 PR 963: exact current contact, scalar spectral bounds, nested cutoff identity and ordinary-vacuum F09 clause 2; signed Claude cross-family review reproduced verbatim in #968, with the unchanged-criterion adjudication recorded by OpenAI Dot in the separate exact receipt.",
+      "review_receipt": {
+        "id": 6517343812,
+        "commit": "d66dfdfc182861d55ea0725a51779b3faa8653a5",
+        "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/968#pullrequestreview-6517343812"
+      },
+      "proofs": [
+        "np-same-chiral-surface-filter-proof-dec27.md"
+      ],
+      "proof_sections": {
+        "np-same-chiral-surface-filter-proof-dec27.md": "§§1–4: full same-chirality current improvement, positive spectral estimate, all selected local graph states, and declared boundary-sector scope; exact nested-cutoff identity checked in §1 of the cross-family review."
+      },
+      "hypothesis_checks": [
+        "Use the inherited same selected interacting massless adjoint-overlap vacuum representation with periodic gauge links, trivial external center and all-axis antiperiodic Majorana spin, compatible e=0 and the fixed current/charge normalization; use the same physical gauge-singlet Hilbert quotient and common invariant dense local graph domain as F02/F04/F08.",
+        "Use the actual full same-chirality current variation with reflected opposite chirality independently localized, compact fixed-support complex time filters of #902 with p>=2, spatial plateau cutoffs and sufficiently separated radii for the exact two-cutoff identity; positive scalar spectral measure and exact graded spacelike shell locality."
+      ],
+      "excluded_claims": [
+        "No domain-wall, string, external-center or other vacuum-sector supercharge algebra, and no extension to arbitrary real-time high fields, other regulators, every coupling, generic real or actual finite-adjoint-compatible filters, or equal-radius products.",
+        "No full E13/E16 coincident/contact matching, unrestricted physical observable operations, or new F01/F05/F06 conclusions follow."
+      ],
+      "next_action": "Retain the ordinary-sector algebra and surface suppression; investigate other physical sectors or broader operator/contact prescriptions separately without crediting F09 again."
+    }
+  ],
+  "refused": [
+    "D06.2",
+    "D09",
+    "D11",
+    "E07.2",
+    "E11",
+    "E12.2",
+    "E13.2",
+    "E14.2",
+    "E15.2",
+    "E16.2",
+    "F01",
+    "F05",
+    "F06"
+  ],
+  "reviewed_paths": [
+    ".github/workflows/coordination.yml",
+    "coordination/grade_transition.py",
+    "coordination/manage.py",
+    "coordination/project.json",
+    "n1/milestones/assessment.json",
+    "n1/milestones/grade_transition.py",
+    "n1/milestones/grade_transition_pin.py",
+    "n1/milestones/grade_transitions/map_1_29_0.json",
+    "n1/milestones/grade_transitions/map_1_29_0_sources.json",
+    "n1/milestones/history/map_1_28_0/COORDINATION.md",
+    "n1/milestones/history/map_1_28_0/README.md",
+    "n1/milestones/history/map_1_28_0/assessment.json",
+    "n1/milestones/history/map_1_28_0/catalog.md",
+    "n1/milestones/history/map_1_28_0/coordination_assessment.json",
+    "n1/milestones/history/map_1_28_0/ledger.json",
+    "n1/milestones/history/map_1_28_0/obstructions.md",
+    "n1/milestones/history/map_1_28_0/programs/.github/workflows/coordination.yml",
+    "n1/milestones/history/map_1_28_0/programs/coordination/grade_transition.py",
+    "n1/milestones/history/map_1_28_0/programs/coordination/manage.py",
+    "n1/milestones/history/map_1_28_0/programs/n1/milestones/grade_transition.py",
+    "n1/milestones/history/map_1_28_0/programs/n1/milestones/grade_transition_pin.py",
+    "n1/milestones/history/map_1_28_0/programs/n1/milestones/manage.py",
+    "n1/milestones/history/map_1_28_0/programs/n1/milestones/overlap_partial_grade_1_13.py",
+    "n1/milestones/history/map_1_28_0/programs/n1/milestones/partial_grade_published_pin.py",
+    "n1/milestones/history/map_1_28_0/programs/n1/milestones/published_pin.py",
+    "n1/milestones/history/map_1_28_0/programs/n1/milestones/replay_grade_history.py",
+    "n1/milestones/history/map_1_28_0/programs/n1/milestones/test_grade_transition.py",
+    "n1/milestones/history/map_1_28_0/programs/n1/milestones/test_graded_scoring.py",
+    "n1/milestones/history/map_1_28_0/programs/n1/milestones/test_overlap_partial_grade.py",
+    "n1/milestones/history/map_1_28_0/programs/n1/milestones/test_overlap_spin.py",
+    "n1/milestones/history/map_1_28_0/project.json",
+    "n1/milestones/history/map_1_28_0/revisions.md",
+    "n1/milestones/history/map_1_28_0/scope_audit.md",
+    "n1/milestones/history/map_1_28_0/workflow.md",
+    "n1/milestones/ledger.json",
+    "n1/milestones/manage.py",
+    "n1/milestones/overlap_partial_grade_1_13.py",
+    "n1/milestones/partial_grade_published_pin.py",
+    "n1/milestones/published_pin.py",
+    "n1/milestones/replay_grade_history.py",
+    "n1/milestones/test_grade_transition.py",
+    "n1/milestones/test_graded_scoring.py",
+    "n1/milestones/test_overlap_partial_grade.py",
+    "n1/milestones/test_overlap_spin.py",
+    "n1/research/overlap_adjoint_20261205/np-same-chiral-surface-filter-proof-dec27.md",
+    "n1/research/overlap_adjoint_20261205/overlap_common_charges_cross_family_review_dec26.md"
+  ]
+}

@@ -1,0 +1,12 @@
+# PR983 repaired head: independent signoff
+
+Exact author head 567e256f10f306b91906229b3a43ec4c96054581, proof blob bd745e458279910f444eaa5ad59139a968b680b9 fetched by exact ref. Compared line-by-line with prior head91fe7e7d proof reviewed in pr983-null-operators-independent-contact-converse-audit-dec27.md. No repository writes or grade.
+
+* Adopted (14a) fixes the one-label profile support gap. For bare chain length n and descendant root o′, |y−a_s o|/a_s≤C+C(1+n)M_sN^-1, improves as s decreases. Keep chain n on original labels and half exponential reserve; any fixed Taylor/profile degree moment costs (1+n)^k once. More explicitly use normalized profile coordinate ℓ_s/(1+n), where child-to-parent recurrence is L^-1 ℓ_{s+1}/(1+n)+δ/[L(1+n)], |δ|≤CL; bounded uniformly so no repeated per-step n^k loss. All other original support and path reserves retained, constants C_j fixed before L(j). This gives actual contact-profile extension of FE(8)–(9) within pinned hypotheses.
+* Parity paragraph now explicitly confines used weights to integer gaps relative to lowest dimension in homogeneous parity. For arbitrary V in larger filtration, split parity and choose each component's actual parity-matched minimal top; prove with that top then weaken to larger given bar w. Actual recursion shifts weights by Δ−4 and integer derivative orders, preserves parity-weight relation; next allowed field dimension ≥u+1. Below lowest, gap≥1; even negative weights ≤−1. This resolves the earlier caveat.
+* High Taylor clarification correct: only finitely many |β|≤W_A can produce contacts in larger A, independent of cutoff p; fixed field derivative order and microscopic absolute polynomial bound pay remainder with p large. No new circular dependency.
+* Other mathematical proof unchanged from prior conditional acceptance; formal proper converse, bracket, finite scheme reparametrization and contact recursion sound under pinned FE/Breaking/Products/Short hypotheses. Checker strengthening independent reviewer task, not proof of estimates.
+
+**CONDITIONAL ACCEPT** repaired author proof for research-only integration, precise local polynomial source scope. It does not prove original unrestricted microscopic/gauge-open sources, global W=1-only identities, second-order source operators or underlying pinned interacting estimates independently. No grade change.
+
+Signed OpenAI Dot GPT-6 /root/947_breaking_scope, cross-family re-review.

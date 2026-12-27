@@ -1,0 +1,342 @@
+{
+  "version": "1.30.0",
+  "predecessor": "1.29.0",
+  "date": "2026-12-26",
+  "timezone": "UTC",
+  "human_operator": "Li Botao",
+  "implementation_author": "OpenAI Dot GPT-6 /root",
+  "implementation_authors": [
+    "/root",
+    "/root/945_scope_review"
+  ],
+  "source_main": {
+    "commit": "29a709ab6e9cd10685fbbfb433c75c18d7d22df0",
+    "tree": "3feee40103c15054cb6c463df318a6762cd5e2c3"
+  },
+  "archive": {
+    "n1/milestones/obstructions.md": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+    "n1/milestones/assessment.json": "4fb33e87d565642e7558819f250d1a14d1455f98",
+    "n1/milestones/README.md": "f8756289ae8cef6448e4708612c8af027c1d0a26",
+    "n1/milestones/revisions.md": "b599674cb6026eff1488e0250b7171cf04b2fcb8",
+    "n1/milestones/scope_audit.md": "60abec1e5d9c2cded2b44fb6f3363892da8b632f",
+    "n1/milestones/workflow.md": "ce8d36082677f15ad6485ba8a945665b91471dec",
+    "n1/milestones/catalog.md": "16c1efe93c051242d82091e4f34a47d05cdaf3f0",
+    "n1/milestones/ledger.json": "4ede19730dd6a0894223a3b287d267b4ebf0a629",
+    "n1/milestones/overlap_partial_grade_1_13.py": "df617b7b9b328431237fc1486904d72fcda76b37",
+    "coordination/assessment.json": "4fb33e87d565642e7558819f250d1a14d1455f98",
+    "n1/milestones/partial_grade_published_pin.py": "2f5e985f09bf29340a85269e3b38164940d67b5e",
+    "n1/milestones/published_pin.py": "cf0ad2edb03450f5b0f0a7ff5c170e5cdf2cd065",
+    "coordination/project.json": "bcdf0cfa1129efad58f8fcaa6a9d45b591c01543",
+    "n1/milestones/manage.py": "f74ac366928bb84c297f79ce19f7dfbbddddabac",
+    "COORDINATION.md": "ed9e809c906d9d2b5af4f9b7a022c638b47c080e",
+    "coordination/manage.py": "f1f93975b02c82db7ce7648ed7dcc9037f20e5f2",
+    "n1/milestones/test_overlap_partial_grade.py": "d9dd07a46a2df00c0b2d40669c808af0f1611fa8",
+    "n1/milestones/replay_grade_history.py": "30ee38eff4cd9327c58f42bfcfc851e59c8ecf24",
+    "n1/milestones/grade_transition.py": "39a0ca5cf8f74bdff0407874b918afa70c96b504",
+    "n1/milestones/grade_transition_pin.py": "d269b6bbe0c29c596d2e2a36e1f3c9835ff96b39",
+    ".github/workflows/coordination.yml": "7e46969d3ee0e54d4666bfaff6f291ee6de811f7",
+    "n1/milestones/test_graded_scoring.py": "512730bb88907b6d58c58ef8cce9cf6b6fd38f93",
+    "n1/milestones/test_grade_transition.py": "8e275354ac0c75c49c3c6e8be53b6359daa2d913",
+    "n1/milestones/test_overlap_spin.py": "8827b674e846a6f5a36958e536602f0e109962e3",
+    "coordination/grade_transition.py": "b461d6f7441e291e0cb2cbf97efaea4b26ba54e1"
+  },
+  "sources": {
+    "overlap_schedule_field_equations_dec26.md": {
+      "id": "c36e0b4c5cb1fb13f1e180425c78e3ab6bfc5bc6:n1/research/overlap_adjoint_20261205/overlap_schedule_field_equations_dec26.md",
+      "path": "n1/research/overlap_adjoint_20261205/overlap_schedule_field_equations_dec26.md",
+      "commit": "c36e0b4c5cb1fb13f1e180425c78e3ab6bfc5bc6",
+      "blob_sha": "674823e519b703f01a1f50f78ac91f3258a65b38",
+      "kind": "proof_note",
+      "pull_request": 951,
+      "availability": "assessed_main",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c36e0b4c5cb1fb13f1e180425c78e3ab6bfc5bc6/n1/research/overlap_adjoint_20261205/overlap_schedule_field_equations_dec26.md"
+    },
+    "overlap_schedule_short_distance_dec26.md": {
+      "id": "9327f144481ac45a29055df2d0aa0bca40092993:n1/research/overlap_adjoint_20261205/overlap_schedule_short_distance_dec26.md",
+      "path": "n1/research/overlap_adjoint_20261205/overlap_schedule_short_distance_dec26.md",
+      "commit": "9327f144481ac45a29055df2d0aa0bca40092993",
+      "blob_sha": "405ee400d23b32b4ea4bdf69bd671c8a1e94a5e2",
+      "kind": "proof_note",
+      "pull_request": 952,
+      "availability": "assessed_main",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9327f144481ac45a29055df2d0aa0bca40092993/n1/research/overlap_adjoint_20261205/overlap_schedule_short_distance_dec26.md"
+    },
+    "overlap_schedule_older_fields_dec26.md": {
+      "id": "f23a36a2d1f6bc8ac34d4471d4d6321bbd58ad79:n1/research/overlap_adjoint_20261205/overlap_schedule_older_fields_dec26.md",
+      "path": "n1/research/overlap_adjoint_20261205/overlap_schedule_older_fields_dec26.md",
+      "commit": "f23a36a2d1f6bc8ac34d4471d4d6321bbd58ad79",
+      "blob_sha": "9619a59c52f07cfea9d24405b46bfa1a675e0575",
+      "kind": "proof_note",
+      "pull_request": 955,
+      "availability": "assessed_main",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f23a36a2d1f6bc8ac34d4471d4d6321bbd58ad79/n1/research/overlap_adjoint_20261205/overlap_schedule_older_fields_dec26.md"
+    },
+    "overlap_schedule_operators_dec26.md": {
+      "id": "3d54b9c5889a93bda2add0e76c5637d2919ecc03:n1/research/overlap_adjoint_20261205/overlap_schedule_operators_dec26.md",
+      "path": "n1/research/overlap_adjoint_20261205/overlap_schedule_operators_dec26.md",
+      "commit": "3d54b9c5889a93bda2add0e76c5637d2919ecc03",
+      "blob_sha": "5fdc4007b02847b5bae766d53876d553a19fee4e",
+      "kind": "proof_note",
+      "pull_request": 971,
+      "availability": "assessed_main",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/3d54b9c5889a93bda2add0e76c5637d2919ecc03/n1/research/overlap_adjoint_20261205/overlap_schedule_operators_dec26.md"
+    },
+    "map130-frozen-review-D03-2-2-dec27.md": {
+      "id": "8b05560ed08307fdd531da433bc59206967755ea:n1/research/overlap_adjoint_20261205/map130-frozen-review-D03-2-2-dec27.md",
+      "path": "n1/research/overlap_adjoint_20261205/map130-frozen-review-D03-2-2-dec27.md",
+      "commit": "8b05560ed08307fdd531da433bc59206967755ea",
+      "blob_sha": "ec76de7dba97662265106eca141da2f7c50c554d",
+      "kind": "scope_review",
+      "pull_request": 980,
+      "availability": "assessed_main",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8b05560ed08307fdd531da433bc59206967755ea/n1/research/overlap_adjoint_20261205/map130-frozen-review-D03-2-2-dec27.md"
+    },
+    "map130-frozen-review-D09-dec27.md": {
+      "id": "8b05560ed08307fdd531da433bc59206967755ea:n1/research/overlap_adjoint_20261205/map130-frozen-review-D09-dec27.md",
+      "path": "n1/research/overlap_adjoint_20261205/map130-frozen-review-D09-dec27.md",
+      "commit": "8b05560ed08307fdd531da433bc59206967755ea",
+      "blob_sha": "a22c0cf2a16629c381af5bcb5ee32cd174ac7859",
+      "kind": "scope_review",
+      "pull_request": 980,
+      "availability": "assessed_main",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8b05560ed08307fdd531da433bc59206967755ea/n1/research/overlap_adjoint_20261205/map130-frozen-review-D09-dec27.md"
+    },
+    "map130-frozen-review-F01-dec27.md": {
+      "id": "8b05560ed08307fdd531da433bc59206967755ea:n1/research/overlap_adjoint_20261205/map130-frozen-review-F01-dec27.md",
+      "path": "n1/research/overlap_adjoint_20261205/map130-frozen-review-F01-dec27.md",
+      "commit": "8b05560ed08307fdd531da433bc59206967755ea",
+      "blob_sha": "74145f31a10c9641ffb3ca5d4bb48083f9a9066e",
+      "kind": "scope_review",
+      "pull_request": 980,
+      "availability": "assessed_main",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8b05560ed08307fdd531da433bc59206967755ea/n1/research/overlap_adjoint_20261205/map130-frozen-review-F01-dec27.md"
+    },
+    "map130-frozen-review-F05-dec27.md": {
+      "id": "8b05560ed08307fdd531da433bc59206967755ea:n1/research/overlap_adjoint_20261205/map130-frozen-review-F05-dec27.md",
+      "path": "n1/research/overlap_adjoint_20261205/map130-frozen-review-F05-dec27.md",
+      "commit": "8b05560ed08307fdd531da433bc59206967755ea",
+      "blob_sha": "a48d89d360433cc401e2b4d1c2672db531005386",
+      "kind": "scope_review",
+      "pull_request": 980,
+      "availability": "assessed_main",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8b05560ed08307fdd531da433bc59206967755ea/n1/research/overlap_adjoint_20261205/map130-frozen-review-F05-dec27.md"
+    }
+  },
+  "decisions": [
+    {
+      "atom": "D03.2.2",
+      "route": "adjoint_overlap",
+      "weight": "6/5",
+      "prior_grade": "3/4",
+      "grade": "1",
+      "status": "complete",
+      "grade_basis": "The prior #945 independently accepted all finite-weight local analytic and coincidence hierarchy receives actual physical nondegeneracy and same-trajectory finite lower-operator identification from Short, FE and Older. Exact null quotient and total derivative/profile relations, reflected nonzero physical ranks, bounded invertible lower comparison and the nonzero conserved current line rJ=λ J^u supply both remaining low physical conditions; all high fields retain one fixed coincidence prescription agreeing with separated limits.",
+      "review": "map130-frozen-review-D03-2-2-dec27.md",
+      "reviewer": "OpenAI Dot GPT-6 /root/944_ward_math",
+      "reviewer_family": "OpenAI GPT-6",
+      "author_family": "Anthropic Claude",
+      "review_sections": "§5, all five unchanged D03.2.2 clauses; §1 actual proof/author pins; signed different-family scientific reviewer, exact root-recorder receipt.",
+      "review_receipt": {
+        "id": 6517896318,
+        "commit": "8b05560ed08307fdd531da433bc59206967755ea",
+        "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/980#pullrequestreview-6517896318"
+      },
+      "proofs": [
+        "overlap_schedule_short_distance_dec26.md",
+        "overlap_schedule_field_equations_dec26.md",
+        "overlap_schedule_older_fields_dec26.md"
+      ],
+      "proof_sections": {
+        "overlap_schedule_short_distance_dec26.md": "Theorems 1,3,4,5: short-distance invertible coordinates, reflected Gram and conserved current line uniqueness.",
+        "overlap_schedule_field_equations_dec26.md": "Theorem 1, (15), Corollary 1 and (15b): exact physical null quotient, derivative/profile identities and admitted retained-level labels.",
+        "overlap_schedule_older_fields_dec26.md": "Theorem 2(a,b,c), (9)–(12): same-trajectory lower physical comparison, bounded coordinates, onto quotient and exact separated correspondence."
+      },
+      "hypothesis_checks": [
+        "Same actual interacting massless adjoint-overlap fitted schedule, periodic gauge links, all-axis antiperiodic Majorana spin, common physical reference, original admitted normalized source polynomial and cutoff-first selected physical-period limit; use the exact November hypotheses of the cited theorems.",
+        "Use exact prior #945 §2 common analytic Products/Derivatives/Translations/Limits coincidence and uniform seminorm prescription, together with the admitted fixed finite lists, exact FE physical quotient and inherited nonzero old conserved current."
+      ],
+      "excluded_claims": [
+        "No higher independently fitted spin-split normalization, old/new equality of arbitrary higher coincidence schemes, raw measured at microscopic cutoff, or E/F current/action credit.",
+        "No completed-word enlargement H_all identification, unrestricted microscopic measured/Wilson insertions, external-centre sectors, arbitrary raw coincident contacts, D08/D12/E09/E11/F06 completion or other held-atom credit."
+      ],
+      "next_action": "Retain the common local analytic scheme and physical quotient; pursue wider source covariance and Ward/microscopic contact transfer in their separate gates."
+    },
+    {
+      "atom": "D09",
+      "route": "adjoint_overlap",
+      "weight": "2",
+      "prior_grade": "3/4",
+      "grade": "1",
+      "status": "complete",
+      "grade_basis": "The exact repaired Operators theorem supplies every fixed finite-weight physical generating field as a closable operator-valued tempered distribution on the common dense D∞ with energy graph bounds, graded spacelike commutativity, physical H/P and graph-core conditions. The distinct electric generator/normality limitation is explicitly stated under original clause 3, not treated as a theorem.",
+      "review": "map130-frozen-review-D09-dec27.md",
+      "reviewer": "OpenAI Dot GPT-6 /root/944_ward_math",
+      "reviewer_family": "OpenAI GPT-6",
+      "author_family": "Anthropic Claude",
+      "review_sections": "§2, unchanged D09 clauses 1–3; §1 exact repaired #971 author proof; signed different-family scientific reviewer, exact root-recorder receipt.",
+      "review_receipt": {
+        "id": 6517896399,
+        "commit": "8b05560ed08307fdd531da433bc59206967755ea",
+        "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/980#pullrequestreview-6517896399"
+      },
+      "proofs": [
+        "overlap_schedule_operators_dec26.md"
+      ],
+      "proof_sections": {
+        "overlap_schedule_operators_dec26.md": "Theorems 1–3, equations (1)–(7), Theorem 4, §8 electric limitation: all-weight operator realization, dense energy graph domain and graded spacelike locality."
+      },
+      "hypothesis_checks": [
+        "Same actual interacting massless adjoint-overlap fitted schedule, periodic gauge links, all-axis antiperiodic Majorana spin, common physical reference, original admitted normalized source polynomial and cutoff-first selected physical-period limit; use the exact November hypotheses of the cited theorems.",
+        "Use the compatible e=0 ordinary gauge-singlet vacuum representation for the almost-everywhere coupling selection in Symmetry Proposition 1, with the same positive physical energy and inherited current/charge normalization.",
+        "Apply the exact heat-sandwiched sharp-time form construction and real-time spacetime smearing of each fixed finite weight, on the same full ordinary local-word H with D∞ and P_locΩ graph core."
+      ],
+      "excluded_claims": [
+        "No electric normality/unbounded-generator estimate, general bounded algebra, arbitrary Wilson/extended observables or essential self-adjointness is claimed.",
+        "No completed-word enlargement H_all identification, unrestricted microscopic measured/Wilson insertions, external-centre sectors, arbitrary raw coincident contacts, D08/D12/E09/E11/F06 completion or other held-atom credit."
+      ],
+      "next_action": "Retain all-weight local operator realization and disclose electric limitation; treat enlarged source reconstruction and nonlocal operators separately."
+    },
+    {
+      "atom": "F01",
+      "route": "adjoint_overlap",
+      "weight": "1",
+      "prior_grade": "3/4",
+      "grade": "1",
+      "status": "complete",
+      "grade_basis": "The actual prior physical conserved-current comparison identifies rJ and reflected partner on the same ordinary local hierarchy. The inherited positive mixed translation coefficient a fixes J^ph=a^(-1/2)rJ. All full-spinor localized charge integrals φ_J(η⊗χ_R), separately localized opposite chirality, act on the full dense physical D∞/D_loc with explicit graph estimates and compact time profiles; this is not a low truncation.",
+      "review": "map130-frozen-review-F01-dec27.md",
+      "reviewer": "OpenAI Dot GPT-6 /root/944_ward_math",
+      "reviewer_family": "OpenAI GPT-6",
+      "author_family": "Anthropic Claude",
+      "review_sections": "§3, unchanged F01 clauses 1–2; §1 exact repaired #971 author and inherited current pins; signed different-family scientific reviewer, exact root-recorder receipt.",
+      "review_receipt": {
+        "id": 6517896530,
+        "commit": "8b05560ed08307fdd531da433bc59206967755ea",
+        "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/980#pullrequestreview-6517896530"
+      },
+      "proofs": [
+        "overlap_schedule_operators_dec26.md"
+      ],
+      "proof_sections": {
+        "overlap_schedule_operators_dec26.md": "Theorem 2 (5), Theorem 3(c), Theorem 4(b,c) (9)–(10): all-weight common physical current distributions, full spinor localized operators and energy graph estimates."
+      },
+      "hypothesis_checks": [
+        "Same actual interacting massless adjoint-overlap fitted schedule, periodic gauge links, all-axis antiperiodic Majorana spin, common physical reference, original admitted normalized source polynomial and cutoff-first selected physical-period limit; use the exact November hypotheses of the cited theorems.",
+        "Use the compatible e=0 ordinary gauge-singlet vacuum representation for the almost-everywhere coupling selection in Symmetry Proposition 1, with the same positive physical energy and inherited current/charge normalization.",
+        "Use the inherited positive physical translation coefficient a, both chiralities and reflection phases, the Norm charges explicit compact smooth η_R profiles, smooth spatial plateau χ_R and the exact repaired Operators energy graph bound."
+      ],
+      "excluded_claims": [
+        "No every-profile global charge-limit or same-complex-profile Hilbert-adjoint convergence claim, no independent current-line re-fit.",
+        "No completed-word enlargement H_all identification, unrestricted microscopic measured/Wilson insertions, external-centre sectors, arbitrary raw coincident contacts, D08/D12/E09/E11/F06 completion or other held-atom credit."
+      ],
+      "next_action": "Retain the physical normalized localized supercharges on D∞; broader finite-profile and prescribed source-action comparisons remain separate."
+    },
+    {
+      "atom": "F05",
+      "route": "adjoint_overlap",
+      "weight": "2",
+      "prior_grade": "3/4",
+      "grade": "1",
+      "status": "complete",
+      "grade_basis": "The full ordinary physical local polynomial domain P_locΩ is a common dense graph core invariant under local fields/products, translations, both closed charges and actual adjoints. Exact local graded charge actions and Corollary 1 (28) exchange arbitrary fixed finite interleaved charge and local products in every energy graph norm for the proved distinct rapidly separated radii; the selected e=0 vacuum is an inherited proved input for norm-limit exchange, not a separate new F10 assertion.",
+      "review": "map130-frozen-review-F05-dec27.md",
+      "reviewer": "OpenAI Dot GPT-6 /root/944_ward_math",
+      "reviewer_family": "OpenAI GPT-6",
+      "author_family": "Anthropic Claude",
+      "review_sections": "§4, unchanged F05 clauses 1–3; §1 exact repaired #971 author proof and inherited graph/product limits; signed different-family scientific reviewer, exact root-recorder receipt.",
+      "review_receipt": {
+        "id": 6517896621,
+        "commit": "8b05560ed08307fdd531da433bc59206967755ea",
+        "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/980#pullrequestreview-6517896621"
+      },
+      "proofs": [
+        "overlap_schedule_operators_dec26.md"
+      ],
+      "proof_sections": {
+        "overlap_schedule_operators_dec26.md": "Theorems 2,3(c),4(a,b,c) (5),(8)–(10), Corollary 1 (28): full local invariant domain and exact interleaved charge-product graph-limit exchange."
+      },
+      "hypothesis_checks": [
+        "Same actual interacting massless adjoint-overlap fitted schedule, periodic gauge links, all-axis antiperiodic Majorana spin, common physical reference, original admitted normalized source polynomial and cutoff-first selected physical-period limit; use the exact November hypotheses of the cited theorems.",
+        "Use the compatible e=0 ordinary gauge-singlet vacuum representation for the almost-everywhere coupling selection in Symmetry Proposition 1, with the same positive physical energy and inherited current/charge normalization.",
+        "For fixed finite words of local fields, use the admitted compact complex profiles of Norm charges with p≥2 and independent distinct radii R_(n+1)≥exp(R_n^(2p)); actual opposite chirality represents the adjoint with the fixed reflection matrix."
+      ],
+      "excluded_claims": [
+        "No equal-radius limits, generic complex-profile finite approximant adjoint convergence, arbitrary measured-Wilson operations or extra vacuum-annihilation credit.",
+        "No completed-word enlargement H_all identification, unrestricted microscopic measured/Wilson insertions, external-centre sectors, arbitrary raw coincident contacts, D08/D12/E09/E11/F06 completion or other held-atom credit."
+      ],
+      "next_action": "Retain exact local charge product domain and specified nested-cutoff exchange; investigate broader source operators and regulator-independent products separately."
+    }
+  ],
+  "refused": [
+    "D01.2",
+    "D06.2",
+    "D08",
+    "D11",
+    "D12",
+    "E07.2",
+    "E08.2",
+    "E09",
+    "E10.2",
+    "E11",
+    "E12.2",
+    "E13.2",
+    "E14.2",
+    "E15.2",
+    "E16.2",
+    "F06"
+  ],
+  "reviewed_paths": [
+    ".github/workflows/coordination.yml",
+    "coordination/grade_transition.py",
+    "coordination/manage.py",
+    "coordination/project.json",
+    "n1/milestones/assessment.json",
+    "n1/milestones/grade_transition.py",
+    "n1/milestones/grade_transition_pin.py",
+    "n1/milestones/grade_transitions/map_1_30_0.json",
+    "n1/milestones/grade_transitions/map_1_30_0_sources.json",
+    "n1/milestones/history/map_1_29_0/COORDINATION.md",
+    "n1/milestones/history/map_1_29_0/README.md",
+    "n1/milestones/history/map_1_29_0/assessment.json",
+    "n1/milestones/history/map_1_29_0/catalog.md",
+    "n1/milestones/history/map_1_29_0/coordination_assessment.json",
+    "n1/milestones/history/map_1_29_0/ledger.json",
+    "n1/milestones/history/map_1_29_0/obstructions.md",
+    "n1/milestones/history/map_1_29_0/programs/.github/workflows/coordination.yml",
+    "n1/milestones/history/map_1_29_0/programs/coordination/grade_transition.py",
+    "n1/milestones/history/map_1_29_0/programs/coordination/manage.py",
+    "n1/milestones/history/map_1_29_0/programs/n1/milestones/grade_transition.py",
+    "n1/milestones/history/map_1_29_0/programs/n1/milestones/grade_transition_pin.py",
+    "n1/milestones/history/map_1_29_0/programs/n1/milestones/manage.py",
+    "n1/milestones/history/map_1_29_0/programs/n1/milestones/overlap_partial_grade_1_13.py",
+    "n1/milestones/history/map_1_29_0/programs/n1/milestones/partial_grade_published_pin.py",
+    "n1/milestones/history/map_1_29_0/programs/n1/milestones/published_pin.py",
+    "n1/milestones/history/map_1_29_0/programs/n1/milestones/replay_grade_history.py",
+    "n1/milestones/history/map_1_29_0/programs/n1/milestones/test_grade_transition.py",
+    "n1/milestones/history/map_1_29_0/programs/n1/milestones/test_graded_scoring.py",
+    "n1/milestones/history/map_1_29_0/programs/n1/milestones/test_overlap_partial_grade.py",
+    "n1/milestones/history/map_1_29_0/programs/n1/milestones/test_overlap_spin.py",
+    "n1/milestones/history/map_1_29_0/project.json",
+    "n1/milestones/history/map_1_29_0/revisions.md",
+    "n1/milestones/history/map_1_29_0/scope_audit.md",
+    "n1/milestones/history/map_1_29_0/workflow.md",
+    "n1/milestones/ledger.json",
+    "n1/milestones/manage.py",
+    "n1/milestones/overlap_partial_grade_1_13.py",
+    "n1/milestones/partial_grade_published_pin.py",
+    "n1/milestones/published_pin.py",
+    "n1/milestones/replay_grade_history.py",
+    "n1/milestones/test_grade_transition.py",
+    "n1/milestones/test_graded_scoring.py",
+    "n1/milestones/test_overlap_partial_grade.py",
+    "n1/milestones/test_overlap_spin.py",
+    "n1/research/overlap_adjoint_20261205/map130-frozen-review-D03-2-2-dec27.md",
+    "n1/research/overlap_adjoint_20261205/map130-frozen-review-D09-dec27.md",
+    "n1/research/overlap_adjoint_20261205/map130-frozen-review-F01-dec27.md",
+    "n1/research/overlap_adjoint_20261205/map130-frozen-review-F05-dec27.md",
+    "n1/research/overlap_adjoint_20261205/overlap_schedule_field_equations_dec26.md",
+    "n1/research/overlap_adjoint_20261205/overlap_schedule_older_fields_dec26.md",
+    "n1/research/overlap_adjoint_20261205/overlap_schedule_operators_dec26.md",
+    "n1/research/overlap_adjoint_20261205/overlap_schedule_short_distance_dec26.md"
+  ]
+}

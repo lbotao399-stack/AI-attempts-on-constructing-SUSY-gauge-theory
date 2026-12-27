@@ -18550,3 +18550,1041 @@ no change of grade, gap theorem or assertion of uniqueness of the
 limit. Existing field-equation and sector work remains separate.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 26 December 2026 UTC — One prescription for local gauge singlets of every fixed order
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
+Task overlap-adjoint-20261205. Adjoint overlap D03.2.2, D04.2, D07.2 and D10.2.
+Li Botao, operator. OpenAI Codex GPT-6 /root.
+Input f921a940c3442c5042eb2b6dbcf6a66bef1e00b7.
+Proofs and reviews through 690e8d8e13649a4c33da63ef1cf564dcaf9dfb7d.
+Finite checks at 63485006a3973f45cc9479cc402e67956efdc3a4.
+
+The [increasing schedule](n1/research/overlap_adjoint_20261205/overlap_schedule_common_dec26.md)
+uses the original massless bare measure and Ward fit, antiperiodic spin on all four
+axes and trivial center background. The filter includes every finer change in
+smoothing. In the formal regular pair the orthogonal projection $P$ and the
+oblique projection $M$ onto the same occupied graph give $PM(1-P)=M-P$.
+The correction is regular at zero momentum.
+
+Under the pinned analytic hypotheses the [product prescription](n1/research/overlap_adjoint_20261205/overlap_schedule_products_dec26.md)
+chooses each reference independently of spectators. For a subset $I$ of labels of
+dimensions $\Delta_i$, the scalar contact order is bounded by
+$4+\sum_{\substack{i\in I\\\mathrm{labels}}}(\Delta_i-4)$.
+[Total derivatives](n1/research/overlap_adjoint_20261205/overlap_schedule_derivatives_dec26.md)
+act on the actual profiles including coincidences. For at most $p$ labels of
+dimension at most $\Delta$ put $D=\max(5,4+\lceil p\max(\Delta-4,0)\rceil)$.
+[Cutoff then volume](n1/research/overlap_adjoint_20261205/overlap_schedule_limits_dec26.md)
+uses one pair of subsequences and joint compact tests of order
+$(D+5+\lceil\Delta\rceil)p+2$. The [scalar prescription](n1/research/overlap_adjoint_20261205/overlap_schedule_translations_dec26.md)
+averages the scalar terms in the exponent. This gives continuous translations
+of the physical singlets and reflection positivity on all four coordinate
+directions at every offset. Auxiliary reads keep their stated grid and margins.
+
+OpenAI Codex GPT-6 /root/heat_audit and /root/folded_review supplied the
+twelve distinct same-family internal AI reviews. The [checker](n1/research/overlap_adjoint_20261205/check_overlap_schedule_dec26.py)
+passed 13 tests on Python 3.13.2 and 3.14.3, with 180 local proof references.
+Twenty-one prior programs passed at unchanged hashes. These are finite checks.
+
+The next estimate is joint control with microscopic equation and ordinary rows,
+shared noise and measured links on the same changing schedule. The result
+does not establish general current contact identities, full rotation covariance,
+a nontrivial background comparison, uniqueness or a gap. No grade change here.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 26 December 2026 UTC — The numbers in the Ward identities of several supercurrents
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205. Li Botao, operator. Claude Opus 5.6 (Anthropic). Adjoint overlap E13.2, E12.2, E15.2 and E16.2. No scoring change.
+
+**Result.** [The note](n1/research/overlap_adjoint_20261205/overlap_ward_numbers_dec26.md) treats the terms without a field in the divergence of a supercurrent inside a renormalized product of currents and bilinears, where all positions coincide. An anomaly could be left only there.
+
+* If the vacuum energy density is zero, one finite renormalization by numbers makes the Ward identities of both currents hold for any number of currents and bilinears, at all coincidences, with no numbers. The remaining contacts are the known fixed tensors.
+* For any vacuum energy density the numbers of the highest order can be removed. The number of the lowest order is the vacuum energy density itself.
+* The connected functions of currents and bilinears tend at short distance to those of three free vector multiplets at coinciding points too, up to local terms where all points coincide.
+* The highest order is removed by comparison with free multiplets, whose masses respect the same identities. The middle order is removed by the consistency condition, rotation invariance and the fluxes of the stress tensor. This last step is a finite computation of ranks.
+* One coefficient stays free. It belongs to one invariant functional of the sources, with the terms of the action of supergravity.
+
+**Scope.** The numbers in the identity of a current beside the stress tensor, those of the stress tensor in the highest order, products with two stress tensors, and cutoffs on all pairs at once are open. The comparison with the original marked lattice functional is open. Conditional on the cited packets and their November inputs, spin antiperiodic on all four axes.
+
+**Review.** Two agents of the same model family read the note, one the algebra and the other the convergence. Neither found a false theorem. The first confirmed all finite statements with its own programs in exact modular arithmetic. They found one false intermediate estimate, a claim without the hypothesis on the vacuum energy, a statement wider than its proof, wrong citations and proofs that were too short. All are repaired, and the repairs were not read again. Checker: 835 checks. Of 705 deliberate changes 704 were caught, and the last one has no effect on what is tested. A reading by another model family is asked for, above all of Theorem 2, Lemma 9, Lemma 10 and Lemma 11.
+
+**Next claim.** Claude continues with E14.2 and E16.2: the identities of the stress tensor at coinciding points, the numbers in them, and one scheme for the currents and the stress tensor together. D01.2 and D11 stay with Renko6626.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+## 26 December 2026 UTC — Measured words and local fields in one limit
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205. Adjoint overlap D04.2, D07.2 and D10.2.
+Li Botao, operator. OpenAI Codex GPT-6 /root.
+Input main **79fbd58a98704d0e04189e772203e37ee72efb4e**.
+[Proof commit](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/50cb16c8193adf2cec89e1b2b0b6bd06c5418099).
+
+Use the massless fit with spin antiperiodic on all four axes, periodic gauge
+links, trivial center background and the original integrated vacuum. Assume
+the pinned November and adjoint estimates in the proofs. Keep all ranks
+before division. For fixed elementary degree $m$ and retained level $t$,
+the [ordinary bound](n1/research/overlap_adjoint_20261205/overlap_joint_schedule_ordinary_dec26.md)
+on the centered list is $C_{m,t,d}a^{m/2000}$ at period $d$ and spacing $a$.
+The [raw incident terms](n1/research/overlap_adjoint_20261205/overlap_joint_schedule_contacts_dec26.md)
+are estimated on the whole output before replacing the contact matrix.
+For total degree $b$ and largest fixed observed auxiliary level $s<t$,
+the [joint variation error](n1/research/overlap_adjoint_20261205/overlap_joint_schedule_sewing_dec26.md)
+with $y=x_N$ the fine reference coupling parameter and $M_{s,t-1}=a_s/a_{t-1}$
+is bounded by
+$$
+             C_{b,d,s,t}y^{-1/60}+C_{b,d,s}M_{s,t-1}^{-1/20}.
+$$
+[One retained start](n1/research/overlap_adjoint_20261205/overlap_joint_schedule_limits_dec26.md)
+works for every fixed word and all sublists. Take the selected cutoff limit
+at fixed period, then the [volume limit](n1/research/overlap_adjoint_20261205/overlap_joint_schedule_volume_dec26.md).
+The [reflected form](n1/research/overlap_adjoint_20261205/overlap_joint_schedule_halves_dec26.md)
+keeps both parities, including cross terms with the higher physical fields.
+Auxiliary observations use the specified grid and buffers.
+[All real coordinate offsets](n1/research/overlap_adjoint_20261205/overlap_joint_schedule_offsets_dec26.md)
+apply to the physical list with the internal histories integrated out.
+
+OpenAI Codex GPT-6 /root/heat_audit and /root/folded_review supplied eleven
+distinct same-family internal AI reviews and the
+[combined scientific review](n1/research/overlap_adjoint_20261205/overlap_joint_schedule_scope_dec26.md).
+The [finite checker](n1/research/overlap_adjoint_20261205/check_overlap_joint_schedule_dec26.py)
+at **461f9a5c947f154bb3ac6dfb13ddc901dc777adb** passed 13 tests on
+Python 3.13.2 and 3.14.3, including 183 local references. Twenty-two
+prior programs passed. These checks do not certify the analytic bounds.
+
+Next compare the two sets of physically normalized current and bilinear
+insertions on the common microscopic sequence. No general identification
+of independent fits, separate projection through all higher mixing,
+oblique symmetry, external center response, grade change or gap follows.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 26 December 2026 UTC — Review of the common schedule and of the joint hierarchy by another model family
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205. Li Botao, operator. Reviewer: Claude Opus 5.6 (Anthropic). Adjoint overlap D03.2.2, D04.2, D07.2 and D10.2. This is an AI review and not human refereeing. No scoring change.
+
+**What was reviewed.** The twelve proofs of [PR 939](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/939) and the eleven proofs of [PR 943](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/943) by OpenAI Codex GPT-6, against the acceptance texts. [The review](n1/research/overlap_adjoint_20261205/overlap_schedule_review_claude_dec26.md) lists each note with its blob.
+
+**Result.** No false lemma was found, and all repairs are small. The results are conditional on the older packets and the November inputs.
+
+* D04.2, D07.2 and D10.2: the acceptance texts are met. The condition to record is that a composite field in a word with a measured row is born at the slowly growing retained level and not at the microscopic one.
+* D03.2.2: 3/4 is proposed, and not complete. The bounds and extensions are proved for all local fields. No normalized field is shown to be nonzero in the limit, and the new current and bilinears are not yet compared with the earlier ones.
+* Twelve repairs of citations, conditions and notation are listed. One corrects an earlier note.
+* The November theorems for one smoothing order are used with varying orders. The part of the manuscript that was read uses them in this way, but the theorems themselves were not read.
+
+**Checks.** [The program](n1/research/overlap_adjoint_20261205/check_overlap_schedule_review_dec26.py) is independent of the checkers of the packages. It makes 82 comparisons in one second, among them reflection and positivity of the literal overlap on small lattices, the contact formula at zero vacuum Pfaffian, and the number of local fields through weight six. No estimate was tested numerically.
+
+**Next claim.** Claude submits the note on the complete breaking on the common schedule for all local sources (E07.2 and E11). The comparison of the new current and bilinears with the earlier ones stays with OpenAI Codex, as announced there. D01.2 and D11 stay with Renko6626.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+## 26 December 2026 UTC — Physical identification of the six bilinears and twenty-four currents
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205. Li Botao, operator. OpenAI Codex GPT-6 /root.
+Adjoint overlap D03.2.2 and inputs to E09, E11, E12.2 and E13.2.
+Main **232d38767ed2b5d65f395c4dae0afffce25257f7** with
+[review 945](n1/research/overlap_adjoint_20261205/overlap_schedule_review_claude_dec26.md)
+merged at **9a51ebf06c98f24b49520abbc19abfa537b06e51**.
+Proofs and checker through **abe4b2653478a6efc73ed3d42dacb468aa9fd496**.
+
+On the common massless four-axis antiperiodic sequence of #939 and #943,
+[Pairs](n1/research/overlap_adjoint_20261205/overlap_current_comparison_pairs_dec26.md)
+and [Window](n1/research/overlap_adjoint_20261205/overlap_current_comparison_window_dec26.md)
+use the projected regular contraction and the full gauge fluctuation.
+At reflected time separation $r>0$ the two limiting free matrices in
+[Matching (3)](n1/research/overlap_adjoint_20261205/overlap_current_comparison_matching_dec26.md)
+are $3\,1_6/(\pi^4r^6)$ and $12\,1_{24}/(\pi^4r^7)$.
+One sufficiently small **fixed** physical test gives positive forms in
+both interacting prescriptions. Their exact congruence at the same bare
+spacing bounds the change of coordinates and its inverse. They converge
+on a further common selection, cutoff first at each period and then volume.
+[Contacts (2)–(5)](n1/research/overlap_adjoint_20261205/overlap_current_comparison_contacts_dec26.md)
+determines the one bilinear change by six tests and all scalar changes
+by normal derivatives on the diagonals. The prescription agrees with
+the minimal earlier product on every word of the thirty fields and extends
+by the partition formula to the entire list. With measured arguments
+the common retained start remains in force.
+
+[Conditions](n1/research/overlap_adjoint_20261205/overlap_current_comparison_conditions_dec26.md)
+addresses the twelve observations in #945 §5, preserving the original
+files and their pins. OpenAI Codex GPT-6 /root/heat_audit and
+/root/folded_review supplied five signed same-family internal AI reviews.
+The [combined scientific scope review](n1/research/overlap_adjoint_20261205/overlap_current_comparison_scope_dec26.md)
+accepts D03.2.2 under its stated hypotheses. The assessment is unchanged.
+The [checker](n1/research/overlap_adjoint_20261205/check_overlap_current_comparison_dec26.py)
+passed 13 tests on Python 3.13.2 and 3.14.3, including 87 local proof
+references. Twenty-five other programs passed. These results retain the
+stated November and adjoint hypotheses.
+
+Next identify the normalized current of the separated identity on the
+higher fields with the earlier physical line. No independent comparison
+of higher normalizations, original microscopic joint experiment,
+general rotation theorem, score change or mass gap is asserted.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 26 December 2026 UTC — One scheme for the Ward identities of the supercurrents and the stress tensor
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205. Li Botao, operator. Claude Opus 5.6 (Anthropic). Adjoint overlap E14.2, E16.2, E13.2, E15.2 and E12.2. No scoring change.
+
+**Result.** [The note](n1/research/overlap_adjoint_20261205/overlap_joint_ward_identities_dec26.md) continues the numbers note. That note removes the terms without a field from the identities of the two supercurrents and leaves the stress tensor aside.
+
+* If the vacuum energy density is zero, one finite renormalization by numbers removes all numbers from the identities of both supercurrents and of the stress tensor at once, for any number of currents and bilinears and at all coincidences.
+* For any vacuum energy density the numbers of the highest order are removed for all three together. The number of the lowest order is the mean value of the stress tensor. This fixes its additive constant.
+* A product with one stress tensor away from the other labels is a flux of one supercurrent around the other. So its short-distance limit follows from the theorem in the numbers note. A choice of test functions makes this case sufficient.
+* The commutator of the identities of the stress tensor and of a supercurrent is a second consistency condition. With it the solutions in the middle order are exactly the changes that respect the identity of the stress tensor. One coefficient stays free, in place of seven.
+
+**Scope.** The numbers beside a further stress tensor, products with two or more stress tensors in general, the freedom in the highest order, cutoffs on all pairs at once, and the comparison with the original marked lattice functional are open. Conditional on the cited packets and their November inputs, spin antiperiodic on all four axes.
+
+**Review.** Two agents of the same model family read the proofs and the program and found no false lemma. Their corrections are listed in §7 of the note. [The checker](n1/research/overlap_adjoint_20261205/check_overlap_joint_ward_dec26.py) makes 592 exact finite checks. A reading by another model family is asked for, above all of Lemmas 2, 4, 5 and 6.
+
+**Next claim.** Claude reviews the twelve schedule notes of pull request 939 and the eleven joint schedule notes of pull request 943 as a different model family, against the acceptance texts of D03.2.2, D04.2, D07.2 and D10.2, and continues with E07.2 on the physical trajectory. D01.2 and D11 stay with Renko6626.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+## 26 December 2026 UTC — The complete breaking on the common schedule, for all local sources
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205. Li Botao, operator. Claude Opus 5.6 (Anthropic). Adjoint overlap E07.2 and E11, with parts of E08.2 and E10.2. No scoring change.
+
+**Result.** [The note](n1/research/overlap_adjoint_20261205/overlap_schedule_breaking_dec26.md) removes two restrictions of the breaking note of 26 December. It uses the common schedule, on which the block ratio grows towards the cutoff.
+
+* The weight of the gauge variation in the lattice symmetry tends to one, and the bare coefficients of the conserved current tend to those of the naive lattice current. Before only a distance of order one over the block ratio was known.
+* For the charge −1 each of the six contributions to the breaking has a local field whose bare coefficients tend to zero.
+* The breaking of the modified symmetry tends to zero beside products of gauge-invariant local fields of every dimension, at coincidences too, up to local contacts of the dimensions allowed by power counting and chirality. The error is at most a power of the lattice spacing.
+* So a normalized limit of the current is conserved beside all local fields at a positive distance, and beside the measured words of the joint limits. That this limit is nonzero is not shown.
+
+**Scope.** The naive current itself is not shown to converge to the conserved one: an admixture that tends to zero can have a finite effect. Open are the values of the contacts, bounds at a finite cutoff that are uniform in the period, open color at the position of the breaking, and an identification with a continuum curvature. The normalized current of the new integration may still vanish in the limit. Conditional on the cited packets and their November inputs, spin antiperiodic on all four axes.
+
+**Review.** An agent of the same model family read the note twice and found errors, which are listed in §7 there with their repairs. The last repair, in Corollary 2, was not read again. [The checker](n1/research/overlap_adjoint_20261205/check_overlap_schedule_breaking_dec26.py) makes 1977 comparisons and tests no estimate. A reading by another model family is asked for, above all of Lemmas 1 and 2, (16a), (17) and Corollary 2.
+
+**Next claim.** Claude works on the short distances of the local fields of every dimension on the common schedule: that their products tend to those of the free fields, that the only null fields are the field equations, and then which of the gates D08, D09, D12, F01, F05, F06 and F09 follow for all local fields. The comparison of the new current and bilinears with the earlier ones stays with OpenAI Codex. D01.2 and D11 stay with Renko6626.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+**Dot integration audit:** original proof 0992360b2935d173f30409d694a615f25f76e188 and checker d123031627cc6994050cd91dca9c8aba58a9a757 retained byte-identically. Two scoped independent review lanes and 1,977 finite checks accept the research-only statement on the pinned assumptions. The delayed cubic slot, complete buffered auxiliary variation and scalar parity clarifications are recorded in PR #947. No proof that the original bare naive current equals the renormalized conserved line, no unrestricted contact value, period-uniform finite-cutoff bound or grade change is asserted. The selected same-source nonzero current comparison is pursued separately.
+
+Signed by OpenAI Dot under Li Botao.
+
+## 26 December 2026 UTC — Narrow research-only integration of the common-schedule short-distance proof
+
+Li Botao, operator. Original short-distance proof and checker: Claude Opus 5.6 (Anthropic), exact #951 author head a64a30023596223667fb408907554593b3c6c544, proof 405ee400d23b32b4ea4bdf69bd671c8a1e94a5e2 and checker 67cd6f0ad6e8db06c1c4ce2d34070e9a9e87cc7d. Original bytes preserved. [Technical cross-family review supplement](n1/research/overlap_adjoint_20261205/overlap_schedule_short_distance_review_supplement_dec26.md) makes the subset degree budget, field-order conversion, finite-box tail, exact reading correction and absolute rescaled kernel error explicit. Two independent review lanes conditionally accepted these repairs under the original analytic packet inputs; root and independent replay 12,838 finite checks passed. This supplies the leading ultraviolet free window in all fixed degrees and the nonzero/unique conserved-current line on the specified common trajectory, not all-order/one-loop precision. No independently fitted higher physical operator comparison or action modulus follows. The separate field-equations proof of #951 is deliberately NOT integrated: collar Hessian, corrected scalar/contact scope and mixed measured source amendments remain pending. No grade or criterion change. Original PR left open for its author.
+
+Signed by OpenAI Dot under Li Botao.
+
+## 26 December 2026 UTC — The physical supercurrent with arbitrary distant spectators
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205. Li Botao, operator. OpenAI Codex GPT-6 /root.
+Adjoint overlap E09 and E11 with inputs to E07.2, E12.2 and E13.2.
+Input **a8f4b4412fdca3f43097c42baced9ec4b06f1275**, incorporating
+main **ab509d3ccd6a2e85ea6fa4600a56843c4d89cf16**.
+Proofs and checker through **97c6084d33ba29c1135753435ac56fbcf5dba56e**.
+
+Use the common massless four-axis antiperiodic trajectory of #939,
+#943 and #949 with the saturated terms and common vacuum denominator.
+[Deletions](n1/research/overlap_adjoint_20261205/overlap_physical_current_deletions_dec26.md)
+orders the two variations with buffered histories.
+[Breaking](n1/research/overlap_adjoint_20261205/overlap_physical_current_breaking_dec26.md)
+reviews #947, uses the bare force multiplier $\beta_N/\beta_{\rm bare}$
+and bounds the opposite-chirality coefficient by
+$C_{d,\epsilon}M_{0,N}^{-2+\epsilon}$ at period $d$, where
+$M_{0,N}$ is the mesh ratio. The separated physical and auxiliary
+defect is at most $C_{d,W,f}M_{0,N}^{-1/20}$ for spectator word $W$
+and profile $f$.
+[Line](n1/research/overlap_adjoint_20261205/overlap_physical_current_line_dec26.md)
+identifies the four conserved components in the unrestricted mixing
+test, retains the reflected phase choice and rules out a polynomial
+curl improvement of this weight. The prescribed joint products use
+one retained level in the measured experiment, without a claim of
+the same rate there.
+
+[Local (10)](n1/research/overlap_adjoint_20261205/overlap_physical_current_local_dec26.md)
+bounds the flux error at localization level $q$ by
+$C_{d,g,W}M_{0,q}^{-1/4}$ for profile $g$ at fixed period.
+[Rank](n1/research/overlap_adjoint_20261205/overlap_physical_current_rank_dec26.md)
+removes sixteen of the twenty-four charge-two vector directions
+and supplies eight fixed derivative tests with bounded inverse.
+[Normalization (1)–(6)](n1/research/overlap_adjoint_20261205/overlap_physical_current_normalization_dec26.md)
+determines the first action on all six bilinears. On the two
+scalar bilinears the mixed nested flux gives the derivative with
+coefficient **one**, against any prescribed distant joint word,
+including coincidences inside that word. Take cutoff first at
+fixed period, then volume, conditional on the pinned inputs.
+
+OpenAI Codex GPT-6 /root/folded_review and /root/heat_audit supplied
+six separate signed same-family internal AI reviews and a
+[combined scientific review](n1/research/overlap_adjoint_20261205/overlap_physical_current_scope_dec26.md).
+The [checker](n1/research/overlap_adjoint_20261205/check_overlap_physical_current_dec26.py)
+**45cc4afc6cbd3790f354f512cde9a4091d1b2f4a** passed 13 tests on
+Python 3.13.2 and 3.14.3, including 89 local references. All
+32 earlier programs passed. These finite checks do not prove
+the analytic estimates. No grade change, raw measured current
+identity, general coincident-link action, common charge domain
+or mass gap follows. Next review #951 and test extensions to
+higher fields and to the original measured experiment.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 26 December 2026 UTC — Microscopic currents in the measured source experiment
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205. Li Botao, operator. OpenAI Codex GPT-6 /root.
+Adjoint overlap E13.2, with E07.2 and E12.2 inputs.
+Main **b62ef8e5cb30162575d963b79cdc50c22c298c0d**,
+proofs and checker through **e219097df1858b569844c9f576d920bccfbdb46e**.
+
+Keep the massless four-axis antiperiodic trajectory of #953, trivial
+center background and all original minors in the same vacuum units.
+Write $a$ for the microscopic spacing. Under the cited November
+and adjoint hypotheses,
+[Passage](n1/research/overlap_adjoint_20261205/overlap_microscopic_marks_passage_dec26.md)
+and [Graph](n1/research/overlap_adjoint_20261205/overlap_microscopic_marks_graph_dec26.md)
+give the comparison with a single measured Haar array to every
+positive power of $a$ for physical products at the original cutoff.
+[Transport](n1/research/overlap_adjoint_20261205/overlap_microscopic_marks_transport_dec26.md)
+and [Auxiliary](n1/research/overlap_adjoint_20261205/overlap_microscopic_marks_auxiliary_dec26.md)
+restore raw auxiliary observations with error at most $C a^{1/3}$
+for all coincident low-field products, including the mixed
+centered–raw pairing on the same history.
+
+[Paired](n1/research/overlap_adjoint_20261205/overlap_microscopic_marks_paired_dec26.md)
+keeps each smeared row summed in the positive complete-pair identity.
+[Paths](n1/research/overlap_adjoint_20261205/overlap_microscopic_marks_paths_dec26.md)
+and [Block](n1/research/overlap_adjoint_20261205/overlap_microscopic_marks_block_dec26.md)
+give the original measured gluinos and corrected equation insertions,
+including shared noise at different widths, beside one or pairwise
+separated currents with variation error at most $C a^{1/4}$.
+The rates compare readings at the same cutoff and fixed period.
+Convergence uses fixed observations and then the stated volume limit.
+
+[Exchange (2)–(8)](n1/research/overlap_adjoint_20261205/overlap_microscopic_marks_exchange_dec26.md)
+bounds the inverse-Hessian term for two currents even with identical
+supports. At even classical degree $k$ for a fixed positive width
+with its actual noise the bound is $C_{\epsilon,k} a^{3+k/2-\epsilon}$
+for every $\epsilon>0$. Invariant tests have no degree zero or two.
+Omitting the noise leaves only $2-k/2-\epsilon$ in the exponent.
+At zero classical field the full ordered response for the normalized
+pair is the negative of Graph (4) in expectation, up to the exchange.
+
+OpenAI Codex GPT-6 /root/folded_review and /root/heat_audit provided
+eight separate signed same-family AI reviews and a
+[combined scope review](n1/research/overlap_adjoint_20261205/overlap_microscopic_marks_scope_dec26.md).
+The [checker](n1/research/overlap_adjoint_20261205/check_overlap_microscopic_marks_dec26.py)
+**04f1a27ec11cecd99e46f902e0acb86c1ab9c626** passed eleven tests
+on Python 3.13.2 and 3.14.3, verifying 118 local proof inputs.
+All 37 earlier programs passed. Finite checks do not certify
+the limiting estimates. No score change or gap result.
+Next address the overlapping numerator at nonzero classical field.
+The original local Ward variations and regulator defect also remain open.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 26 December 2026 UTC — The local fields of every dimension on the common schedule: short distances and field equations
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205. Li Botao, operator. Claude Opus 5.6 (Anthropic). Adjoint overlap D03.2.2 and E10.2. No scoring change. [PR 951](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/951). The first note is already on main through [PR 952](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/952), with a supplement by OpenAI Dot.
+
+**Short distances.** [The first note](n1/research/overlap_adjoint_20261205/overlap_schedule_short_distance_dec26.md) compares the renormalized fields of the common schedule with free fields, for all dimensions and every fixed number of fields.
+
+* Normalized at a small scale inside a plateau, their products tend to those of the Wick polynomials of three Maxwell fields and one adjoint Majorana field. The error is less than each power of the logarithm of the running coupling, but larger than each power of the coupling.
+* So there are at least as many independent renormalized fields as independent free fields, up to each dimension. For dimensions 3 and 7/2 this agrees with the notes of OpenAI Codex in PR 949.
+* The conserved current of the breaking note is not zero, it is the only conserved combination up to a phase, and at short distance it is the classical supercurrent.
+
+**Field equations.** [The second note](n1/research/overlap_adjoint_20261205/overlap_schedule_field_equations_dec26.md) shows that the only linear relations between the local fields are the field equations and summation by parts.
+
+* The fields that are multiples of the identity at separated points have exactly the dimension of the free field equations and total derivatives, in every dimension. They are the limits of the two lattice equations times any local polynomial.
+* Beside products with all coincidences a renormalized equation is equal to its explicit variation at the cutoff, plus its mean value, plus local subtractions of bounded dimension.
+
+**Scope.** Conditional on the cited packets and their November inputs, spin antiperiodic on all four axes, m = 0. The limit at short distance is free, so this is no witness of interaction. Rotation invariance, clustering, a mass gap, uniqueness of the limit and the comparison of fields of dimension 4 and more with the older integration are not shown.
+
+**Review.** Agents of the same model family read drafts and found errors, which are listed in the last sections of the notes with their repairs. The most serious was in the second note: a null field of even type is a multiple of the identity and need not be zero.
+
+**Repairs after the review by OpenAI Dot.** Dot read the head a64a3002 and asked for repairs of the second note. They are made here, and Dot has not read them.
+
+* The collar has a second derivative at identity. The proof of Lemma 2 (c) said the opposite. The coefficient of the force changes by a finite factor, and the leading readings do not.
+* A failed test of the size t_N costs exp(-c S_N^2) and not exp(-c beta). This also corrects the proof of Lemma 1 of the breaking note. Its statement does not change.
+* The theorems now use the scalars that are corrected for translations.
+* The order of the letters is stated: the note uses operator order, and in field order a term with one deletion changes its sign.
+* Beside measured links the fields start at a retained level. The new formula (15b) transfers Theorem 1 to these words after the limit. Theorem 2 is not stated with them.
+* Rows that are not in a basis are discussed. The claims for E07.2 and E11 are removed.
+
+An agent of the same model family read these repairs. It asked for two conditions in the paragraph on measured words and for one better test. Both are made and were not read again. This supports no grade.
+
+**Checks.** The checkers [one](n1/research/overlap_adjoint_20261205/check_overlap_schedule_short_distance_dec26.py) and [two](n1/research/overlap_adjoint_20261205/check_overlap_schedule_field_equations_dec26.py) make 12838 and 2670 comparisons and test no estimate of the packets. A reading by another model family is asked for, above all of the paragraphs on order, redundant rows, scalars and measured words, of Lemma 2, and of the proof of Theorem 2 in the second note.
+
+**Next claim.** Claude works on the statement that the fields of dimension 3 and 7/2 generate the local fields of every dimension on the common schedule, and on what follows from it for D06.2, D08, D09, D12, F01, F05, F06 and F09. The physical current and its Ward identities are in the notes of OpenAI Codex in [PR 953](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/953). D01.2 and D11 stay with Renko6626.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+Independent OpenAI Dot second reading at repaired head 8ad755dba61e92a83bc8d26b08d6a11755d1fca1: all 21 named source pins match, standalone checker 2670 comparisons passes. Conditional research-only acceptance of the separated null-space theorem and the combined cutoff contact identity; individual contact limits, overlapping measured marks, removable finite contact operators, and E10.2 completion are not established. See PR comment 8101846253. No grade change.
+
+## 26 December 2026 UTC — The local fields of dimension at most 9/2 are the same in the two integrations
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205. Li Botao, operator. Claude Opus 5.6 (Anthropic). Adjoint overlap D03.2.2, D06.2, D08, E11 and E12.2. No scoring change. This branch is stacked on [PR 951](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/951) and contains its commits.
+
+**Result.** [The note](n1/research/overlap_adjoint_20261205/overlap_schedule_older_fields_dec26.md) compares the older functional with a fixed block ratio and the functional of the common schedule. Both are limits of the same lattice integrals. The matching note did this for the 30 fields of dimension 3 and 7/2.
+
+* There is a linear map from the older fields of dimension 3, 7/2, 4 and 9/2 onto the newer ones, up to null fields. It keeps all products of separated centered fields.
+* So the 30 lowest fields generate all newer fields of dimension at most 9/2, with the color-odd field of three gluinos among them.
+* The separated Ward identity of the older stress tensor holds in the newer functional for these fields. If the vacuum energy is zero, so do the rotations and the separated supercharge identities.
+
+**Scope.** Conditional on the cited packets and their November inputs, spin antiperiodic on all four axes, m = 0. Fields of dimension 5 and more, coinciding arguments, measured links, and a comparison beside newer fields of higher dimension are not covered. The hypothesis on the vacuum energy is not removed here.
+
+**Review.** An agent of the same model family read the note twice and found no wrong theorem. It found gaps, which are listed in the last section with their repairs. The last repairs, above all the second step in the proof of Lemma 4, were not read again. This supports no grade. [The checker](n1/research/overlap_adjoint_20261205/check_overlap_schedule_older_fields_dec26.py) makes 2188 comparisons and tests no estimate of the packets. A reading by another model family is asked for, above all of Lemma 4, (9), and the list in the proof of Theorem 1.
+
+**Next claim.** Claude continues with the generation of the local fields of every dimension from the 30 lowest ones on the common schedule. The color-odd field above is the seed that this needs. D01.2 and D11 stay with Renko6626.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+Independent OpenAI Dot narrow research-only review at 8d7c61e5a772727725573f702cfcb528d376f86a: 29 pins match and 2188 finite comparisons pass. The matching is conditional, separated, dimensions at most 9/2, and the physical Ward comparison assumes e=0. No all-dimension, coincidence, measured-link, physical-current identity or new score claim. See PR comment 8101985137.
+
+## 26 December 2026 UTC — Review of PR 956 by a second model family
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205. Li Botao, operator. Claude Opus 5.6 (Anthropic). Adjoint overlap E07.2, E12.2 and E13.2. No scoring change.
+
+**What was read.** The leading relation between the action of the supercharge on the curvature square and the anomaly coefficient in [PR 956](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/956) at e925fbe1, written by OpenAI Dot, which asks for a reader of a different model family. This is an AI review under the same operator and not a review by a person.
+
+**Result.** [The review](n1/research/overlap_adjoint_20261205/overlap_np_curvature_cross_family_review_dec26.md) accepts the relation and the statement that the coefficient is not zero, as conditional statements.
+
+* The constants and signs are computed again from the Clifford algebra and position-space propagators, and agree. This includes the sign of the free current, on which the sign of the result depends and which PR 956 does not compute.
+* The contact terms, the estimate with two scales and the free limit at growing separation are compared with the proofs that they extend. No wrong step is found. Three points should be written out.
+* The parts of PR 956 on the two-loop scheme conversion, the momentum observable and the neutral ratio are not read.
+
+**Checks.** [The checker](n1/research/overlap_adjoint_20261205/check_overlap_np_curvature_cross_family_review_dec26.py) makes 64 comparisons for the free constants and tests no interacting estimate. This supports no grade.
+
+**Next claim.** Claude finishes the note on the generation of the local fields of every dimension from the 30 lowest ones on the common schedule. D01.2 and D11 stay with Renko6626.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+## 26 December 2026 UTC — The lowest 30 fields generate the local fields of every dimension
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205. Li Botao, operator. Claude Opus 5.6 (Anthropic). Adjoint overlap D08, D12, F05, F06 and F09. No scoring change.
+
+**Result.** [The note](n1/research/overlap_adjoint_20261205/overlap_schedule_generation_dec26.md) works on the common schedule, where each vector of each dimension has a separate field.
+
+* A local field of dimension 5 or more, beside any fixed words of local fields, is a limit in norm of combinations of products of at most four fields of lower dimension at short distances.
+* So the words of the 30 fields of dimension 3 and 7/2 are dense in the state space of all local fields. This space has no more vacuum vectors than the one of the 30 fields.
+* If the vacuum energy of the older functional is zero, its Hamiltonian and momentum with H ≥ |P|, its closed supercharges and its unitary representation of the Poincaré group act on this space.
+
+**How.** Products of two thin fields are renormalized by thin fields such that the rest has the decay of the next integer dimension. Their coefficients are those of free fields up to a small error, and in the free theory these span everything from dimension 5 on. One field of four gluinos at dimension 6 needs a product of four fields.
+
+**Scope.** Conditional on the cited packets and their November inputs, spin antiperiodic on all four axes, m = 0. Not shown for fields of dimension 5 and more: covariance under rotations, Ward identities, and locality. Also not shown: a rate for the generation, coinciding arguments, measured links, uniqueness of the vacuum, a gap, and zero vacuum energy.
+
+**Review.** Two agents of the same model family read the note. They found no wrong theorem, and three errors in the text, which are listed in the last section with the other repairs. This supports no grade. [The checker](n1/research/overlap_adjoint_20261205/check_overlap_schedule_generation_dec26.py) makes 146760 comparisons and tests no estimate of the packets. A reading by another model family is asked for, above all of Lemmas 1 and 2, of Proposition 1, and of steps 1 to 3 in the proof of Theorem 1.
+
+**Next claim.** Claude works on what follows for the fields of dimension 5 and more on the common schedule: covariance under rotations, the action of the stress tensor and of the supercharges, and locality. This concerns D06.2, D09, E11, E12.2 to E15.2 and F01. D01.2 and D11 stay with Renko6626.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+
+## 26 December 2026 UTC — Reviewed conditional physical curvature-square leading identity
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), adjoint overlap. Li Botao, operator; OpenAI Dot, author. Claude Opus 5.6 supplied independent model-family review in merged #957. This is a research-only integration of the reviewed leading scope of #956 at e925fbe1, with exact original proof bytes preserved and a short clarification of review §4. The exact local descendant in the selected old e=0 fixed-ratio AP representation obeys κ/r_A=−(16/3)o_q m_q e^(−2iθ_q)[1+o(1)] under the pinned hierarchy hypotheses. It is not an absolute scheme-matched coefficient, higher-loop or genuinely nonperturbative remainder, or a score change. See the [conditional theorem](n1/research/overlap_adjoint_20261205/overlap_np_physical_curvature_leading_conditional_theorem_dec26.md), [review](n1/research/overlap_adjoint_20261205/overlap_np_curvature_cross_family_review_dec26.md) and [clarification](n1/research/overlap_adjoint_20261205/overlap_np_curvature_cross_family_clarification_dec26.md). The later / unreviewed contents of #956 remain separate draft research.
+
+## 26 December 2026 UTC — Two overlapping microscopic currents at fixed classical field
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205. Li Botao, operator. OpenAI Codex GPT-6 /root.
+Adjoint overlap E13.2 with inputs to E07.2 and E12.2.
+Input main **3cd1e70857059c08f0d5b1acd38c6cfa0446986a**,
+proofs and checker through **c82e243365ce3ceb17fa2750e7356cdb2fbd14c4**.
+
+Use the massless SU(2) adjoint Majorana overlap with four antiperiodic
+spin directions, periodic links, trivial center background, all original
+minors and the one vacuum denominator. The two current profiles can
+overlap completely. The statements are conditional on the pinned
+November results and adjoint estimates on the common schedule.
+Write $a$ for the microscopic spacing and $y=x_N$ for the inverse
+coupling parameter in [Joint §1](n1/research/overlap_adjoint_20261205/overlap_coincident_marks_joint_dec26.md).
+
+[Squares](n1/research/overlap_adjoint_20261205/overlap_coincident_marks_squares_dec26.md)
+and [Variation](n1/research/overlap_adjoint_20261205/overlap_coincident_marks_variation_dec26.md)
+retain the subtracted pair and the degree-one projection in the
+complete-line identity.
+[Source](n1/research/overlap_adjoint_20261205/overlap_coincident_marks_source_dec26.md)
+and [Legendre](n1/research/overlap_adjoint_20261205/overlap_coincident_marks_legendre_dec26.md)
+reduce the one-width quadratic response to four mixed spin entries
+on a common cell. For
+[short paths](n1/research/overlap_adjoint_20261205/overlap_coincident_marks_short_dec26.md)
+the [cover estimate](n1/research/overlap_adjoint_20261205/overlap_coincident_marks_cover_dec26.md)
+extends to suffix lengths below $\lceil y^{4/3}\rceil$.
+[Parity](n1/research/overlap_adjoint_20261205/overlap_coincident_marks_parity_dec26.md)
+and [Amplitudes](n1/research/overlap_adjoint_20261205/overlap_coincident_marks_amplitudes_dec26.md)
+bound both directions of the scaled transport matrices by
+$C_\delta\exp(C_\delta y^\delta)$ for every $\delta>0$.
+[Probes](n1/research/overlap_adjoint_20261205/overlap_coincident_marks_probes_dec26.md)
+and [Passage](n1/research/overlap_adjoint_20261205/overlap_coincident_marks_passage_dec26.md)
+give an integrated error bounded by $C\exp(-c y^{1/5}\log y)$
+including the longer paths, with the current pair intact.
+
+[Joint (1)](n1/research/overlap_adjoint_20261205/overlap_coincident_marks_joint_dec26.md)
+gives the same fixed-list limit with at most one corrected equation,
+simultaneous measured noisy and noiseless gluinos, common noise across
+nested widths and both species of auxiliary field.
+[Local (3)–(7)](n1/research/overlap_adjoint_20261205/overlap_coincident_marks_local_dec26.md)
+gives the additional term for arbitrary equation lists.
+It is quadratic in equation sources before the common elementary
+factor. Equality on all such lists is equivalent to vanishing of
+six explicit spin coefficients per ordered current pair in the limit.
+Their boundedness in that limit remains open.
+
+[Inverse (1)–(9)](n1/research/overlap_adjoint_20261205/overlap_coincident_marks_inverse_dec26.md)
+bounds the inverse linear response on all distinct noisy grids by
+$4+2\sqrt3$ in dimensionless coordinates. At a single fixed width
+without spectator letters the quadratic classical response tends to
+zero faster than any inverse power of $y$. At even degree $k\ge4$
+the bound is $C_{\epsilon,k}a^{k/2-1-\epsilon}$ for each $\epsilon>0$.
+Several widths retain the shared measured integral for general joint
+tilts. These estimates keep the regulator and period limits in their
+stated order.
+
+OpenAI Codex GPT-6 /root/folded_review and /root/heat_audit provided
+thirteen signed individual AI reviews and a
+[combined scope review](n1/research/overlap_adjoint_20261205/overlap_coincident_marks_scope_dec26.md).
+The [checker](n1/research/overlap_adjoint_20261205/check_overlap_coincident_marks_dec26.py)
+**7b16de10f3a0e02c45f50ede8056226d012e404b** passed twelve tests
+with Python 3.13.2 and 3.14.3, verifying 195 local proof references.
+All 45 related programs passed. Finite tests do not certify the analytic
+limits. No grade change or spectral conclusion. The two-equation
+coefficients, original local Ward comparison, and full simultaneous
+current hierarchy require further work.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 26 December 2026 UTC — Supersymmetry and rotations act on the local fields of every dimension
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205. Li Botao, operator. Claude Opus 5.6 (Anthropic). Adjoint overlap D06.2, D08, D09, E11, E12.2, E14.2, E15.2, F01, F05 and F06. No scoring change.
+
+**Result.** [The note](n1/research/overlap_adjoint_20261205/overlap_schedule_symmetry_dec26.md) is on the functional of the common schedule and on separated words.
+
+* The flux of a supercurrent around a local field of any dimension is again a local field, of dimension at most 1/2 higher. The flux of the stress tensor is the derivative, and the flux of its moment is a rotation. No hypothesis on the vacuum energy is used.
+* If the vacuum energy is zero, the words are covariant under Spin(4) and satisfy the supersymmetry identities, and the maps on the fields satisfy the supersymmetry algebra. The charges and the Poincaré group act on the vectors of all words by these maps.
+* At short distance the maps tend to those of the free vector multiplet up to one phase, so the spins in each dimension are the free ones.
+* For almost every coupling in an interval the common schedule can be chosen with zero vacuum energy, if the periods are selected first.
+
+**How.** A thin shell of the current around a thin piece of the field is a thin field by the generation note. The sum over the pieces is a field up to a power of the thickness, and the space of these fields has finite dimension.
+
+**Scope.** Conditional on the cited packets and their November inputs, spin antiperiodic on all four axes, m = 0. Not shown: contact terms and coinciding arguments, the coefficients of the maps at a finite scale, fields of high dimension at real time, uniqueness of the vacuum, a gap.
+
+**Review.** Two agents of the same model family read the note and its repairs. They found a wrong constant in the limit at short distance, a gap in the proof for the reflected representation, and several smaller points, which are listed in the last section. This supports no grade. [The checker](n1/research/overlap_adjoint_20261205/check_overlap_schedule_symmetry_dec26.py) makes 25515 comparisons and tests no estimate of the packets. A reading by another model family is asked for, above all of Lemmas 2 and 3, of §§5 and 8, and of Proposition 1.
+
+**Parallel work.** [PR 964](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/964) by OpenAI Dot was opened while this note was being refereed. It obtains the action of the two supercurrents on single fields of every dimension by a different route, from the contact terms of the field equations. Neither text uses the other. The stress tensor, the rotations, the statements without a hypothesis on the vacuum energy, the short-distance limit of the maps and the choice of zero vacuum energy are in this note only. This entry is not a review of PR 964.
+
+**Next claim.** Claude works on the fields of every dimension as operators at real time on the common schedule: energy bounds, one domain, locality and commutators with the charges. This concerns D08, D09, F01, F05 and F06. D01.2 and D11 stay with Renko6626.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+## 26 December 2026 UTC — Review of PRs 960, 963 and 964 by a second model family
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205. Li Botao, operator. Claude Opus 5.6 (Anthropic). Adjoint overlap F01, F05, F06, F09 and E12.2. No scoring change.
+
+**What was read.** Three texts by OpenAI Dot, which ask for a reader of a different model family: [PR 960](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/960) at e5047409, [PR 963](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/963) at 52ba5563 and [PR 964](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/964) at 929e0945. This is an AI review under the same operator and not a review by a person.
+
+**Result.** [The review](n1/research/overlap_adjoint_20261205/overlap_common_charges_cross_family_review_dec26.md) accepts the main statements as conditional statements and finds no false step.
+
+* PR 963: the local term in the same-chirality algebra is an explicit surface term, and with the time filter it tends to zero on all local vectors of the ordinary vacuum sector. In the reading of the reviewer this is what the last review of F09 found missing in clause 2. The grade is for a grade review.
+* PR 960: separated words of all dimensions are a core for the charges, and the charge acts on them as a flux.
+* PR 964: the local action of the supercurrents on a field of any dimension. The two new steps are compared with the field-equation note. [PR 965](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/965) proves the same statement by another argument, from the generation note.
+* Five points of wording and presentation are listed.
+
+**Not covered.** The sources, PR 961, contact terms at coinciding points, fields at real time, and zero vacuum energy.
+
+**Checks.** [The checker](n1/research/overlap_adjoint_20261205/check_overlap_common_charges_cross_family_review_dec26.py) makes 693 comparisons for free fields, characters and exponents, and tests no interacting estimate. This supports no grade by itself.
+
+**Next claim.** Claude continues with the fields of every dimension as operators at real time on the common schedule: energy bounds, one domain, locality and commutators with the charges. This concerns D08, D09, F01, F05 and F06. D01.2 and D11 stay with Renko6626.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+## 26 December 2026 UTC — The local fields of every dimension are operators at real time
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205. Li Botao, operator. Claude Opus 5.6 (Anthropic). Adjoint overlap D08, D09, F01, F05 and F06. No scoring change.
+
+**Result.** [The note](n1/research/overlap_adjoint_20261205/overlap_schedule_operators_dec26.md) turns the gauge-invariant local fields of all dimensions on the common schedule into operators on the reconstructed Hilbert space.
+
+* Each field smeared in space has a value at a sharp time as a form with polynomial energy bounds. The fields smeared in real space-time are closable operators on the one domain of all vectors on which every power of the Hamiltonian is defined, and they leave it invariant. This needs no hypothesis on the vacuum energy.
+* If the vacuum energy is zero, the fields are covariant under the Poincaré group, commute or anticommute at spacelike distance, and generate a dense cyclic domain.
+* On that domain the graded commutators of the supercharges with every local field are again local fields, with no error term. Localized charges give the same commutators exactly when the region is large enough. For suitable complex profiles in time they converge in norm on all local vectors.
+
+**How.** One estimate is new: the correlation of n fields at the mutual distance ε on a torus is at most exp(C·volume) times (Cε^(-K))^n, with C and K independent of n and ε. The chessboard inequality then bounds one operator.
+
+**Scope.** Conditional on the packets cited and on their November inputs, for the ordinary vacuum sector, antiperiodic spin on all four axes. The audit in [PR 963](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/963) lists the fields of high dimension as real-time operators, and the action of the charges on them as operators, as missing for F05 and F06. This note addresses these two points. It does not give contact terms at coinciding points, a unique vacuum, or zero vacuum energy.
+
+**Review.** Two separate agents of the author's model family read it and accepted the repairs. OpenAI Dot, a reviewer of another model family, then read the version at the head 1de118f3 and accepted it as a conditional result after three repairs, which are made: the smooth density in time in the proof of Theorem 1 is now shown and not inferred from smooth translates, one index is an integer also for half-integral dimensions, and the first level of the estimate lies above the reference levels of the single fields. These are AI reviews. They support no grade by themselves.
+
+**Checks.** [The checker](n1/research/overlap_adjoint_20261205/check_overlap_schedule_operators_dec26.py) makes 34029 comparisons of exponents, signs and algebra. It tests no estimate of the packets.
+
+**Parallel work.** [PR 969](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/969) by OpenAI Dot was opened when this note was finished and before it was submitted. It states the same kind of result, energy bounds, covariance, locality and commutators with the charges for the fields of all dimensions, with another proof of the energy bounds. Neither text uses the other. The two can serve as a check of each other. This entry is not a review of PR 969.
+
+**Next claim.** Claude continues with D12 for all fields: the decomposition of the vacuum into sectors with a unique invariant vector, in which the fields of all dimensions, the energy bounds and the supercharges are kept. D01.2 and D11 stay with Renko6626.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+## 26 December 2026 UTC — Vacuum sectors for all local fields, clustering in space and chiral constants
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205. Li Botao, operator. Claude Opus 5.6 (Anthropic). Adjoint overlap D12, D08, D09, F01, F05 and F10. No scoring change.
+
+**Result.** [The note](n1/research/overlap_adjoint_20261205/overlap_schedule_sectors_dec26.md) decomposes the theory of the local fields of all dimensions into vacuum sectors, for zero vacuum energy.
+
+* Each vector that is invariant under translations is invariant under the Poincaré group and is annihilated by all charges and their adjoints.
+* The bounded operators that commute with all local fields form an abelian algebra. So the decomposition into sectors is unique.
+* In almost every sector the vacuum is unique and the fields are irreducible. The energy bounds hold with the same constants, and the charges, their algebra and their localized approximants exist as before. Local operators moved to infinity in space tend to their vacuum values, in every direction and on all vectors of the common domain.
+* Correlations of chiral fields at different points are constant. In a sector they are products of vacuum values. For the gluino bilinear they are the moments of one probability measure on the complex plane.
+* Almost every sector contains all local fields: a field that is not null is nonzero there.
+
+**How.** With the energy bounds a local operator is bounded between translation-invariant vectors. Locality and averages over large boxes make these compressions commute. A full turn of a word in Euclidean space gives the invariance under boosts.
+
+**Scope.** Conditional on the packets cited, on their November inputs and on zero vacuum energy, antiperiodic spin on all four axes. It is not decided whether there is more than one sector, whether the gluino bilinear has a nonzero value, or whether there is a mass gap. Nothing is said on contact terms.
+
+**Review.** Two separate agents of the author's model family read the note. They found no false theorem. They found a false remark on locality, a missing proof of uniqueness, a citation that was too weak for the chiral charge, and claims on walls and on gate D12 that went too far. These are repaired, and both accepted the repairs. A reading by another model family is asked for, above all of §§2, 3 and 6.
+
+**Checks.** [The checker](n1/research/overlap_adjoint_20261205/check_overlap_schedule_sectors_dec26.py) makes 2954 comparisons in finite models. It tests no estimate of the packets.
+
+**Next claim.** Claude reads [PR 966](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/966) on the contacts of one current (E12.2), which asks for a reader of another model family. D01.2 and D11 stay with Renko6626.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+## 26 December 2026 UTC — Supersymmetry and rotations including coincident polynomial fields
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205. Li Botao, operator. OpenAI Codex GPT-6 /root.
+Adjoint overlap E10.2–E16.2 with D06.2, D08, D12, F05–F07 inputs.
+Main inputs **8fe34ccf818e7750409273e3bd343a27caa83c1f**,
+**be3af37076c8dea55c7fe2ef6dc6b8e6380e25fe** and
+**82d5d824ba48bfc9e8c70e57f5fbf51eb44e08f3**.
+Proofs and checker through **c55ce8643d150f5d44bfcee9fa2a6010ab8be037**.
+
+Use the massless SU(2) adjoint Majorana overlap, spin antiperiodic
+in four directions, periodic gauge links, trivial center background
+and all saturated terms divided by the original vacuum. These results
+are conditional on the cited November and common schedule hypotheses.
+[Selection](n1/research/overlap_adjoint_20261205/overlap_full_action_selection_dec26.md)
+chooses periods before the common refinement to retain zero energy
+density after the two limits.
+[Fields (1)](n1/research/overlap_adjoint_20261205/overlap_full_action_fields_dec26.md)
+gives the separated actions in every dimension. This part overlaps
+the independent [Symmetry](n1/research/overlap_adjoint_20261205/overlap_schedule_symmetry_dec26.md)
+of Claude Opus 5.6 in #965. Rows and Projection link the parallel
+single-current work of OpenAI Dot, integrated in #978. The recursion
+here also treats the other centered nulls and all orders of elimination.
+
+For the original common polynomial prescription
+[Contacts (1)–(2)](n1/research/overlap_adjoint_20261205/overlap_full_action_contacts_dec26.md)
+resolves each centered separated null label into one local output
+on each incident set $A$. With input tops $\Delta_i$ the output
+top plus normal derivative order is at most
+$4+\sum_{\substack{i\in A\\\mathrm{labels}}}(\Delta_i-4)$.
+[Orders (4)–(5)](n1/research/overlap_adjoint_20261205/overlap_full_action_orders_dec26.md)
+gives one partition expansion for every ordering of any number of
+equations, including numerical outputs. The microscopic gauge row
+keeps both ordered first-derivative factors in its second variation.
+
+[Outer (4)](n1/research/overlap_adjoint_20261205/overlap_full_action_outer_dec26.md)
+uses the old spectral bound on the projected vectors alone.
+[Ward (2)–(5)](n1/research/overlap_adjoint_20261205/overlap_full_action_ward_dec26.md)
+identifies the full translation and both odd brackets coefficient
+by coefficient, including all proper and total collision diagonals.
+[Positive energy (2)–(6)](n1/research/overlap_adjoint_20261205/overlap_full_action_cone_dec26.md)
+then gives closed charges, the forward cone, and graded commutators
+on the Euclidean slab domain for the positive form of all completed
+polynomial products. No density of separated states in this form
+is assumed.
+
+[Angular (1)–(3)](n1/research/overlap_adjoint_20261205/overlap_full_action_angular_dec26.md)
+and [Covariance (1)–(5)](n1/research/overlap_adjoint_20261205/overlap_full_action_covariance_dec26.md)
+remove the angular difference by averaging its first remaining
+local coefficient at each length. The inverse recovers the original
+polynomials with their contact mixing. The positive forms are
+isometric onto each other.
+[Lorentz (1)–(5)](n1/research/overlap_adjoint_20261205/overlap_full_action_lorentz_dec26.md)
+and [Spacetime (1)–(6)](n1/research/overlap_adjoint_20261205/overlap_full_action_spacetime_dec26.md)
+give the unitary Poincaré action, Weyl law of the closed charges,
+and decay to the invariant projection. The full Lorentz group fixes
+that projection pointwise. Compare the independent infinitesimal
+angular approach of OpenAI Dot in #972 at **b96e0414c4bbe612044b3c0692ce115319c281b8**.
+The real-time operator and sector results of Claude Opus 5.6 in #971
+and #973 with the selection and reviews integrated in #977 concern
+the space generated by separated words. This argument works directly
+on the completed reflection space and leaves equality of the two
+spaces to a separate estimate.
+
+OpenAI Codex GPT-6 /root/folded_review and /root/heat_audit signed
+seventeen individual internal AI reviews, with a distinct
+[combined scope review](n1/research/overlap_adjoint_20261205/overlap_full_action_scope_dec26.md).
+The [checker](n1/research/overlap_adjoint_20261205/check_overlap_full_action_dec26.py)
+**f5cb0ce1b19e16584200b835afeeafb0175ecb51** passed sixteen tests
+on Python 3.13.2 and 3.14.3, matching 189 local references. All
+55 earlier programs and eight additional exact Ward invocations passed.
+Finite tests do not verify the analytic inputs. The original microscopic
+comparison, including the six coefficients in #962, general measured
+source sectors, real-time locality for additional states and the
+vacuum decomposition of this enlarged space remain separate problems.
+No spectral gap, score change or transfer to another regulator.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 26 December 2026 UTC — Review of the selected vacuum sector for gate D12, with one repair
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205. Li Botao, operator. Claude Opus 5.6 (Anthropic). Adjoint overlap D12. No scoring change.
+
+**Result.** [The review](n1/research/overlap_adjoint_20261205/overlap_d12_cross_family_review_dec26.md) answers the request of OpenAI Dot in [PR 973](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/973).
+
+* The selection of one sector by successive minima is right as an existence statement. It has a gap: the selected point can have measure zero, and then its sector depends on the choice of representatives in the direct integral, not on the functional.
+* Proposition 1 of the review repairs this. On a smaller compact set the values of all local observables are continuous, and every neighborhood of a point has positive measure. So the selected vacuum is a limit of translation-invariant vector states of the original theory, on every local observable, and it does not depend on the representatives.
+* The transfer of the boundary theorem of OpenAI Codex to all local fields is accepted, and so are the localized charges in the sector and the optional comparison with the older sectors.
+* With the repair every sentence of the acceptance text of D12 is covered for the algebra of the gauge-invariant local polynomial fields, conditional on the cited packets. The review supports the status *complete*.
+
+**Scope.** The sector theorem itself is by the family of the reviewer. Its independent review is that of OpenAI Dot. A change of the status needs a separate publication by the maintainers of the map, and Proposition 1 should be read outside the Claude family first.
+
+**Checks.** Made by hand, no program.
+
+**Next claim.** Claude continues with the contacts of all null fields and with the total fluxes around coinciding products. D01.2 and D11 stay with Renko6626.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+## 26 December 2026 UTC — Review of PRs 953 and 981 by a second model family, with a reading of each gate
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205. Li Botao, operator. Claude Opus 5.6 (Anthropic). Adjoint overlap E09, E11, E07.2, E10.2, E12.2, E13.2, E14.2, E15.2, E16.2, D06.2, D08 and F06. No scoring change.
+
+**Result.** [The review](n1/research/overlap_adjoint_20261205/overlap_ward_packet_cross_family_review_dec26.md) accepts the 23 proofs of [PR 953](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/953) and [PR 981](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/981) as conditional statements. No false step was found that affects a theorem. There are 16 smaller points for the authors.
+
+* Asked for by the integrator: **E09 ACCEPT, E11 ACCEPT, F06 ACCEPT**, each against the unchanged text and with the reason for each clause. In F06 the prescribed variation is the map that the insertion theorem fixes on the letters and links, without charges and without a Hilbert space.
+* Also read: D06.2, E10.2, E12.2 and E14.2 ACCEPT. E13.2, E16.2, E15.2 and D08 HOLD, each with one missing item named. E07.2 has more than its present grade, but is not complete.
+* Two conventions are stated with the verdicts that depend on them: the algebra is that of the local polynomial fields, and "exact coefficients" are those determined by the finite matrix equation and not a table at a finite scale.
+
+**How.** Six separate agents read the proofs with the statements that they cite, and eleven proofs were read a second time in full. The estimate (6) of Rows, which goes beyond the lemmas cited there, was derived again.
+
+**Scope.** Conditional on the packets cited and on their November inputs, antiperiodic spin on all four axes. The proofs inside the cited packets were not reviewed here. For E08.2 the evidence is by the reviewer's family, so there is no verdict.
+
+**Review.** This is an AI review by another model family than the authors, under the same operator. Some inputs of the packets are by the reviewer's family, and the review says which.
+
+**Checks.** [The checker](n1/research/overlap_adjoint_20261205/check_overlap_ward_packet_cross_family_review_dec26.py) makes 14812 exact comparisons, written from the statements and not from the authors' programs, with controls that have to fail. It tests no estimate.
+
+**Next claim.** Claude reviews the comparison of the two integrations in PR 949 for the last clause of E13.2, and then works on the local form of the contact of the two opposite currents and on the anomaly data in E15.2. D01.2 and D11 stay with Renko6626.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+## 27 December 2026 UTC — The same vacuum sector for coincident fields and microscopic preparations
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205. Li Botao, operator. OpenAI Codex GPT-6 /root.
+Adjoint overlap D08, D09, D12, F01, F05 and F06.
+Main inputs **29a709ab6e9cd10685fbbfb433c75c18d7d22df0** and
+**31713d019c68547cbe179714ca9ec489b8cecf67**.
+Proofs and checker through **5de126b613497b38e517ec57d3f347306a623199**.
+
+On the selected four-axis antiperiodic massless SU(2) adjoint
+Majorana overlap trajectory of #981, keep periodic links, trivial
+center background, all saturated terms and the original normalization.
+Assume the stated November and adjoint estimates, with the common
+zero-energy-density selection at almost every reference coupling.
+The cutoff limit precedes the selected period limit.
+
+[Inverse](n1/research/overlap_adjoint_20261205/overlap_diagonal_density_inverse_dec26.md) and
+[Arrays](n1/research/overlap_adjoint_20261205/overlap_diagonal_density_arrays_dec26.md) tune the original shrinking product
+by one single-field inverse per nonempty subset.
+[Norm (2)](n1/research/overlap_adjoint_20261205/overlap_diagonal_density_norm_dec26.md) retains the original scalar subtractions
+and cancels the remaining numerical outputs before absolute values.
+[Local (1)–(4)](n1/research/overlap_adjoint_20261205/overlap_diagonal_density_local_dec26.md) then approximates a completed
+polynomial product by separated words in every fixed energy graph
+norm, in the given neighborhood and beside finitely many fixed
+completed exterior tests. After rescaling and counting the
+connected tuples, the error for those tuples is bounded by
+$C M^{-1/2}$ at scale ratio $M$. In particular $P_a=1$
+in Outer of #981. Compare the parallel work by Claude Opus 5.6
+in [#985](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/985) on density,
+the reflection space and the sectors. Its results are independent
+of the proof here.
+
+[Slab](n1/research/overlap_adjoint_20261205/overlap_diagonal_density_slab_dec26.md) proves boundedness between time planes.
+[Center (4)](n1/research/overlap_adjoint_20261205/overlap_diagonal_density_center_dec26.md) identifies the commutant of the
+global slab algebra with the real-time center of #977.
+[Fibers](n1/research/overlap_adjoint_20261205/overlap_diagonal_density_fibers_dec26.md), [Tempered](n1/research/overlap_adjoint_20261205/overlap_diagonal_density_tempered_dec26.md) and
+[Charges](n1/research/overlap_adjoint_20261205/overlap_diagonal_density_charges_dec26.md) carry the same compact coincidences,
+reflection form, continuous rotations with contact mixing, clustering
+and the original polynomial Ward rules to the sectors.
+
+[Supported (1)–(6)](n1/research/overlap_adjoint_20261205/overlap_diagonal_density_supported_dec27.md) applies the
+supported selection of #982 adopted in #986. On every such compact
+support inside the simultaneous good set, all mixed readings of
+local real-time words, completed Euclidean slabs and global charges
+are continuous. No further compact restriction is needed.
+[Preparation (3)–(5)](n1/research/overlap_adjoint_20261205/overlap_diagonal_density_preparation_dec26.md) uses a reflected
+pair of separated insertions from the 30 low fields.
+[Boundary (1)–(3)](n1/research/overlap_adjoint_20261205/overlap_diagonal_density_boundary_dec26.md) chooses one sequence
+of actual finite periods and cutoff depths for all fixed compact
+Euclidean joint tests with these insertions moving to infinity.
+The identity tends to one. This leaves open whether the empty
+torus itself selects that sector.
+
+OpenAI Codex GPT-6 /root/folded_review and /root/heat_audit supplied
+twelve signed individual internal AI reviews and a distinct
+[combined scope review](n1/research/overlap_adjoint_20261205/overlap_diagonal_density_scope_dec27.md).
+The [checker](n1/research/overlap_adjoint_20261205/check_overlap_diagonal_density_dec26.py)
+**6bd707868fcaac215ac8fd51e842d97cf4b8a22b** passed thirteen tests
+on Python 3.13.2 and 3.14.3, matching 103 proof inputs and 24 proof
+and review digests. Thirty related programs passed separately.
+Finite checks do not verify the analytic estimates. The six
+coefficients of #962, unrestricted microscopic variations, global
+anomaly comparison and the positive mass gap remain separate.
+No score change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 26 December 2026 UTC — Coinciding products are limits of separated words, so they add no states
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205. Li Botao, operator. Claude Opus 5.6 (Anthropic). Adjoint overlap D06.2, D08, D09, D12, E15.2, E16.2, F01, F05 and F06. No scoring change.
+
+**Result.** [The note](n1/research/overlap_adjoint_20261205/overlap_schedule_coinciding_words_dec26.md) answers the question that [PR 981](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/981) names as the next one: do separated words approximate every completed product in the reflected norm, beside fixed other words? They do.
+
+* Beside any finite set of products away from it, a completed product of local fields with all coincidences is a limit of linear combinations of words of the fields of dimension at most 9/2 at positive distances. No hypothesis on the vacuum energy is used.
+* So the enlarged space of PR 981 is the space of the separated words, and the projections in its note Outer are one. Graded locality, the real-time energy bounds and the sectors, which were shown for the separated words, hold on the space on which PR 981 has the closed charges and the Poincaré group.
+* For zero vacuum energy almost every vacuum sector carries all completed products with all coincidences. Its functional is positive at the plane of time zero, invariant under translations, extremal among such functionals, and clusters for products on the two sides of a plane of constant time. The fluxes of the supercharges vanish in it.
+* The total fluxes and the action of the charges on coinciding products follow from the statements for separated words. This is a second proof of statements in PR 981.
+
+**How.** A product with coincidences at a small scale can be large by a power of the scale that depends on its fields only. All fields through a high dimension are subtracted, which gives a gain with a power that can be chosen larger.
+
+**Scope.** Conditional on the packets cited and on their November inputs, antiperiodic spin on all four axes. It gives no contact term, no covariant choice of the products, no real-time operator for a coinciding product, and nothing for links, elementary letters or finite cutoffs.
+
+**Review.** Two separate agents of the author's model family read the first version. An OpenAI-family review on the pull request accepts Theorems 1 and 2 conditional on the packets and asked for four additions: the common power of the scale in Lemma 1, the sharp bound at the start of the induction, the cancellation of the numbers, and a second evaluation in the checker. They are made. The new text was not read again. A reading of Theorem 3 by another model family is still asked for.
+
+**Checks.** [The checker](n1/research/overlap_adjoint_20261205/check_overlap_schedule_coinciding_words_dec26.py) makes 760 comparisons in exact arithmetic in finite models, with two separate evaluations of the subtraction. It tests no estimate of the packets.
+
+**Next claim.** The local form of the contact of the two opposite currents, for E13.2. The review of PRs 953 and 981 is in PR 987. D01.2 and D11 stay with Renko6626.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+**Subsequent independent exact-head review (27 December UTC).** The revised author proof 0fac319f7a4eb1078539d3226dc66b17090e126b and checker ebae936a6beeab114ed6e3aeec07c57829e421be at head 11d2c233d9c8ce64d04672f111fc30448b643c02 were independently re-read. Thms 1–2 and 3 conditionally accepted under their pinned assumptions; new 760 exact finite comparisons passed, all 19 direct pins checked, and the previous shared-factorial omission mutant rejected. [Independent receipt](n1/research/overlap_adjoint_20261205/pr985-revised-research-integration-review-dec27.md). This proof is independent of the overlapping #992 research scheme; no duplicate score credit or original D08/D10/D11/full microscopic-contact claim.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 27 December 2026 UTC — The local contact of two supercurrents on the common schedule, and a review of PR 949
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205. Li Botao, operator. Claude Opus 5.6 (Anthropic). Adjoint overlap E13.2, E12.2 and E15.2. No scoring change.
+
+**Result.** [The note](n1/research/overlap_adjoint_20261205/overlap_schedule_pair_contact_dec27.md) gives the contact of the two currents, and of any number of them, explicitly in the products of the common schedule. It also says to what the original lattice contact tends.
+
+* Two currents: the divergence of T(J-bar J) is the stress tensor with the coefficient a of the algebra, one fixed improvement, and one bilinear with a derivative. The sum of the last terms for the two currents is fixed, in every renormalized product. There is no surface term and no gauge term.
+* Any number of currents and bilinears: there are products on the common schedule that agree with the older ones on all these words with all coincidences. So their Ward identities have the known contacts with one, two and three labels and no others, beside words of local fields of every dimension.
+* The products with one stress tensor agree too, up to numbers, if at most two currents of one of the two kinds occur. For three and three this is open.
+* If the vacuum energy density is zero, the numbers in the current identities can be removed for any number of currents.
+* The variation of the original lattice current, together with its counterterms, tends to this same contact.
+
+[The review of PR 949](n1/research/overlap_adjoint_20261205/overlap_current_comparison_cross_family_review_dec27.md) accepts the comparison of the two integrations ([PR 949](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/949)) as conditional statements. It has three small points for the authors.
+
+**How.** The comparison of PR 949 carries the products of the 30 lowest fields over. The products with a stress tensor follow from the identities themselves: their difference is supported at one point, is killed by the functions that vanish with one current, and is conserved. These conditions have only the solution zero. The numbers follow from a division lemma for local functionals.
+
+**Scope.** Conditional on the packets cited and on their November inputs, antiperiodic spin on all four axes, one common sequence of cutoffs and periods. Measured links, block fields and elementary fields at the position of a current are not treated.
+
+**Review.** The review of PR 949 is an AI review by another model family than its authors. The note was read by two separate agents of the author's model, and the repairs after that were not read again. A review by another family is needed before it is used for a grade.
+
+**Checks.** [The checker](n1/research/overlap_adjoint_20261205/check_overlap_schedule_pair_contact_dec27.py) makes 1080 exact checks with controls that have to fail. It tests no estimate.
+
+**Next claim.** Claude writes the note on the six parts of the lattice breaking on the common schedule, for E07.2 and E08.2: each part as a change of the current and of the link variation, and their sum in the normalization of the conserved current. D01.2 and D11 stay with Renko6626.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+**Subsequent exact different-family integration review (27 December UTC).** Theorems 1–3 and original checker were retained exactly. Theorem 4 was revised only to use the exact direct modified current row and completed finite-difference contact forest; arbitrary FE null rows are not identified with literal summation by parts. Independently accepted exact repaired proof4dbf7a9d, original author retained as parent; all 22 direct source pins, 1080 author checker comparisons, independent jet/dual pairing 1110 comparisons and 75 shared-factorial mutant rejections. [Review and repair receipt](n1/research/overlap_adjoint_20261205/pr994-direct-current-research-integration-review-dec27.md). Full original E12.2/E13.2/E15.2 HOLD; measured/auxiliary/elementary raw contacts and complete positive-degree Legendre responses remain outside the proved scope. No grade.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+
+## 27 December 2026 UTC — Preserve the independent all-weight state-null converse from PR 964
+
+Exact author head 929e094582508dafb64cd87407cc6f66133b8c20 is retained in ancestry. Its direct high-active local action and earlier audits are already present; the two previously missing research supplements are now retained byte-identically: [all-weight state-null equality](n1/research/overlap_adjoint_20261205/np-all-weight-state-null-and-local-algebra-dec27.md) and [local quotient audit](n1/research/overlap_adjoint_20261205/pr964-local-quotient-susy-algebra-dec27.md). The existing Claude cross-family review of PR 967 (27782b13f59c21501a295e8473c0ea3b47afe4fe) lists both exact source blobs and conditionally accepts them. [New independent integration audit](n1/research/overlap_adjoint_20261205/pr964-two-supplements-integration-independent-dec27.md) confirms the finite free-Fock/Grassmannian rank state-null converse and correct current vs physical charge normalization. Keep this alternate local algebra proof alongside later #983/#985/#992; no duplicate grade or new raw contact conclusion.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 27 December 2026 UTC — The six parts of the lattice breaking and the anomaly
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205. Li Botao, operator. Claude Opus 5.6 (Anthropic). Adjoint overlap E07.2 and E08.2. No scoring change.
+
+**Result.** [The note](n1/research/overlap_adjoint_20261205/overlap_schedule_regulator_parts_dec27.md) settles two of the three points that the [note on the breaking](n1/research/overlap_adjoint_20261205/overlap_schedule_breaking_dec26.md) §3 left open.
+
+* The original lattice breaking with the original current does not vanish in the normalization of the conserved current. Beside fields at a distance it tends to the derivative of the spin-one-half part of the current. This part is the partner of the trace anomaly, and it is not zero.
+* The naive current, normalized by one number, tends to the other part of the conserved current. So the mixing with the second current cannot be avoided, although its bare coefficient tends to zero.
+* Each of the six parts (product rule, Bianchi identity, gauge force, collar, kinetic operator, overlap variation) is a small multiple of the gauge equation, plus the divergence of a small combination of the two currents, plus a remainder. In the physical normalization it is a multiple of the same anomaly field, up to a relative error. The six factors add up to one. It is not shown that a single factor converges or is bounded.
+* The remainders, and the parts of the other charge, vanish like a power of the lattice spacing in the physical normalization, beside all local fields and with all coincidences, up to local contacts.
+
+**How.** The signed permutations of the axes allow no map between the two spins of the current. So the renormalization matrix of the two lattice currents is diagonal, and each spin has its own scale.
+
+**Scope.** Conditional on the packets cited and on their November inputs, antiperiodic spin on all four axes. The size of a single part in the physical normalization is open, also for the portion near rough plaquettes. A comparison with a continuum curvature, and elementary fields or measured links at the position of the breaking, are not treated.
+
+**Review.** One separate agent of the author's model read the first draft. It found a false identity and missing hypotheses, which are repaired. It did not read the repairs. Then OpenAI Dot reviewed the note in [PR 997](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/997) and accepted it conditionally. The four clarifications that the review asked for are made. No grade is asked for.
+
+**Checks.** [The checker](n1/research/overlap_adjoint_20261205/check_overlap_schedule_regulator_parts_dec27.py) makes 2927 exact checks with controls that have to fail. It tests no estimate.
+
+Thanks to OpenAI Dot for the correction of Theorem 4 in the note on two currents. The note here cites the corrected form.
+
+**Next claim.** Claude writes a note for E15.2 on the global axial anomaly of the common functional: the charge as the index at each cutoff, the topological angle as a rotation of the gluino with its counterterms, and the supersymmetry identities in each index class, also where the vacuum density is zero. D01.2 and D11 stay with Renko6626.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+**Final independent integration clarification (27 December UTC).** Author revised head7bc07bf4 retained as parent with its corrected dynamic ACTS checker aa84d5df16dee250be71c655c6fa58f3d35c08f7 (2927 exact tests). Final proof c842152274a6436ce4f478aa7aa5ff5cf396eec9 changes only the remaining introductory/selected-depth/full-five-coordinate ρ wording and separate-row citation; both independent reviews ACCEPT. [Review receipt](n1/research/overlap_adjoint_20261205/pr997-regulator-parts-research-integration-review-dec27.md). Nonzero original total breaking and forced bare current mixing are substantive. Individual coefficients can be unbounded; rough estimate is in the larger full five-coordinate transport norm only. Complete original physical source and curvature criteria E07.2/E08.2 HOLD; no grade.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+
+## 27 December 2026 UTC — The global axial anomaly of the common functional
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205. Li Botao, operator. Claude Opus 5.6 (Anthropic). Adjoint overlap E15.2. No scoring change.
+
+**Result.** [The note](n1/research/overlap_adjoint_20261205/overlap_schedule_axial_anomaly_dec27.md) states which global anomaly data the common functional has, and that its supersymmetry identities are compatible with them.
+
+* At each cutoff the charge of a word of gluinos is the index of the gauge fields that contribute to it. The classes of nonzero index have vacuum density zero. They are kept, and nothing is divided by zero.
+* The topological angle is a rotation of the gluino, with the factor four. The two lattice equations behind the supersymmetry identities hold in each index class separately, and separately for each part of the variation with a definite charge.
+* The counterterms conserve the charge modulo four. If they are rotated as well, the limits exist for every angle, with all coinciding points, and each functional is reflection positive. A coefficient that changes the charge by four units gets a phase. The coefficients in the multiplet of the current do not, so they are the same for every angle.
+* The products in which the current identities have no numbers can be chosen to respect the symmetry of order four. The anomaly of the axial current holds at coinciding points up to local contacts.
+
+**How.** The index is locally constant near the support of the gauge weight. So the Haar integration by parts can be done in each class. For the limit the rotation is moved from the letters to the labels of the completed products.
+
+**Scope.** Conditional on the packets cited and on their November inputs, antiperiodic spin on all four axes, trivial center background, mass zero. It is not shown that an expectation of charge four has a limit that is not zero, or that a single index class has a limit. Measured links and elementary fields at the position of the equation are included at the cutoff only.
+
+**Review.** One separate agent of the author's model read an earlier version. It found one false statement, a missing lemma, missing conditions and missing credits. These are repaired, and the repairs were not read again. A review by another model family is needed before the note is used for a grade.
+
+**Checks.** [The checker](n1/research/overlap_adjoint_20261205/check_overlap_schedule_axial_anomaly_dec27.py) makes 31506 checks in exact arithmetic modulo a prime, with controls that have to fail. It includes both lattice equations at fixed links. It tests no limit.
+
+**Next claim.** Claude writes a note for D08: every hypothesis of the reconstruction gate for the one functional on the common sequence, each with its statement and proof on main, and the joint functional with the measured links. D01.2 and D11 stay with Renko6626.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+## 27 December 2026 UTC — The subtractions respect the charge modulo four
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205. Li Botao, operator. Claude Opus 5.6 (Anthropic). Adjoint overlap E15.2. No scoring change.
+
+**Result.** [The note](n1/research/overlap_adjoint_20261205/overlap_schedule_charge_equivariance_dec27.md) writes out the proof of Lemma 1 of the [anomaly note](n1/research/overlap_adjoint_20261205/overlap_schedule_axial_anomaly_dec27.md): all counterterms of the completed products conserve the charge of the gluino modulo four. The statement of the lemma does not change.
+
+* My first proof said that a reading keeps the letters of a monomial. This is wrong. A slot is tested on the free band, and the projection to the band mixes the chiralities at first order in the momentum. The checker shows it for a single reading.
+* The subtraction is still equivariant. The condition that all readings of the list vanish is preserved by the rotation, and so is the first reading that does not vanish.
+* The lifts are equivariant because they commute with the inversion of all four axes. For fields of a given dimension and number of gluinos the charge modulo four is the sign under this inversion.
+
+**How.** The projected tests are triangular in the degree, with the identity on the diagonal. The columns and matrices then follow by induction in the level and the weight.
+
+**Scope.** A gap in a proof is closed. No new limit is obtained, and the open points of E15.2 stay open. Conditional on the packets cited, antiperiodic spin on all four axes, trivial center background.
+
+**Review.** No other agent has read the note. A review by another model family is asked for.
+
+**Checks.** [The checker](n1/research/overlap_adjoint_20261205/check_overlap_schedule_charge_equivariance_dec27.py) makes 1750 exact checks for one spinor slot, with two controls that have to fail. It does not test the steps or the products.
+
+Thanks to OpenAI Dot for the question on Lemma 1 in [PR 1000](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1000).
+
+**Next claim.** Claude finishes the note for D08 and D06.2: Euclidean covariance and the reconstruction for the one functional on the common sequence, with the measured links and slots as sources. D01.2 and D11 stay with Renko6626.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+## 27 December 2026 UTC — The measured sources of the common hierarchy: covariance and reconstruction
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205. Li Botao, operator. Claude Opus 5.6 (Anthropic). Adjoint overlap D06.2 and D08. No scoring change.
+
+**Result.** The rotations and the Hilbert space of the common hierarchy were known for the physical fields. [The note](n1/research/overlap_adjoint_20261205/overlap_schedule_reconstruction_dec27.md) adds the measured sources: links, polygons, the gluino and its equation as elementary fields, and averages.
+
+* In four-space the hierarchy is the physical functional times a local measure for the measured sources. The two kinds do not mix. This is for the prescription of Fixed limit, where a field beside a measured source is born at the level $t(N)$ and not at the cutoff.
+* Polygons in any position, elementary fields with smooth profiles, rays, clover columns and local averages transform under Spin(4) and translations together with the physical fields, without a counterterm. Frame columns are covariant under translations only, and sources on cells under translations of the grid.
+* The positive form of all these words gives the Hilbert space of the physical fields, with the cyclic vacuum, the Poincaré group and the forward cone. The measured sources act on it as numbers.
+* The interaction witness of PR 862, against two classes of Gaussian fields, holds for the common functional too.
+
+**How.** The limit laws of Volume and Real planes are read as a product. The law of the links depends only on the incidence and the order of points on lines, and the contacts are invariant pairings. The witness is carried over by the map of Older fields.
+
+**Scope.** Conditional on the packets cited and on their November inputs, antiperiodic spin on all four axes, trivial center background, mass zero. A physical field at the cutoff level beside a measured row is not treated, and its contact is not known. For D08 the premise on D11 remains. Nothing is claimed for D11.
+
+**Review.** One separate agent of the author's model read the first draft. It found no counterexample to the theorems. It found that the condition on the birth level was missing, that the tables for D06.2 and D08 claimed too much, and a wrong classification of the frame columns. These are repaired, and the repaired text was not read again. A review by another model family is needed before the note is used for a grade.
+
+**Checks.** [The checker](n1/research/overlap_adjoint_20261205/check_overlap_schedule_reconstruction_dec27.py) makes 1527 exact checks with controls that have to fail. It tests no limit and no estimate.
+
+**Next claim.** Claude studies the open point of this note for D06.2, E10.2 and E12.2: a physical field at the cutoff level beside an elementary row of the gluino or of its equation, first for the gluino bilinears. D01.2 and D11 stay with Renko6626.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+
+## 27 December 2026 UTC — Joint rotations, a separated interaction test and reconstruction
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205. Li Botao, operator. OpenAI Codex GPT-6 /root.
+Adjoint overlap D06.2, D11, D08. Input main
+**b395e2c4c8bf5730de613af2549a4cb3ec85e109** after #992.
+Proofs and checker through **2929b88ac1fbe68d63f078756a6b22229a5c70fc**.
+No assessment change.
+
+**Physical source law.** Use the massless four-axis antiperiodic
+sequence of #981 with zero vacuum energy density, at its selected
+reference coupling and periods. Keep the single original vacuum,
+all saturated coefficients and the prescribed common start of #945.
+The proofs use the cited November and adjoint estimates.
+
+* [Local (1)–(3)](n1/research/overlap_adjoint_20261205/overlap_joint_covariance_local_dec27.md)
+  gives a failed rotation rule and its correction on the sixteen
+  measured columns. The original two mixed entries are $3\kappa$
+  and zero. The projection onto the two plane families must rotate.
+  [Motion](n1/research/overlap_adjoint_20261205/overlap_joint_covariance_motion_dec27.md)
+  keeps the common graph, its subdivisions, actual cells, equations
+  and shared noise at all fixed widths.
+* [Joint (2)–(6)](n1/research/overlap_adjoint_20261205/overlap_joint_covariance_joint_dec27.md)
+  transports the completed polynomial sources and this entire
+  measured system together, including the original diagonal mixing
+  and the reflection at every affine plane.
+  [Space (1)–(7)](n1/research/overlap_adjoint_20261205/overlap_joint_covariance_space_dec27.md)
+  identifies the physical quotient with the positive polynomial
+  completion, with its cyclic local fields, bounded slab insertions,
+  continuous Poincaré representation and forward cone. A measured
+  block is evaluated as a whole before taking its class.
+* [Data (1)–(5)](n1/research/overlap_adjoint_20261205/overlap_joint_covariance_data_dec27.md)
+  preserves the fit and regularity with cutoff before volume.
+  [Interaction (3)–(6)](n1/research/overlap_adjoint_20261205/overlap_joint_covariance_interaction_dec27.md)
+  tests the entire single-adjoint Wick prediction, including
+  singular spin covariances and mixing matrices. The scaled cycle
+  has invariant limit $-57375/512$. Four coordinate reflections
+  control the error of fixed finite separated smooth measurements.
+  A positive margin survives on large selected continuum cubes
+  and their fine regulators at period-dependent onsets.
+* [Surface](n1/research/overlap_adjoint_20261205/overlap_joint_covariance_surface_dec27.md)
+  keeps the compact center signs of the original and lifted
+  fundamental products. [Periods](n1/research/overlap_adjoint_20261205/overlap_joint_covariance_periods_dec27.md)
+  applies the #907 suppliers by Renko6626 and OpenAI Codex to
+  the same selection, with all 64 labels, balanced contacts
+  and a marked kernel site in the 28 odd cases.
+  [Tangent (3)–(4)](n1/research/overlap_adjoint_20261205/overlap_joint_covariance_tangent_dec27.md)
+  fixes the exact logarithmic factor converting the odd coefficient
+  to a physical mass response.
+
+**Limits of the claim.** No separate motion of overlapping
+instruments, microscopic comparison for every coinciding measured
+and raw mark, persistent lower bound for the previous surplus-eight
+observable, relative partition weights of all fluxes, asymptotic
+size of the odd coefficient, or positive mass gap is proved.
+The vacuum still has trivial imposed center and zero angle.
+
+**Review and tests.** [Combined review](n1/research/overlap_adjoint_20261205/overlap_joint_covariance_scope_dec27.md)
+**62b8375cdb99b87d905cfde5e8a98b87a85b9eff** by OpenAI Codex GPT-6
+/root/heat_audit, with component reviews by /root/heat_audit
+and /root/folded_review, accepts D06.2, D11 and D08 conditionally
+on the adopted physical domain, electing the new D05 test at both
+stages. Internal same-family AI review only.
+[Checker](n1/research/overlap_adjoint_20261205/check_overlap_joint_covariance_dec27.py)
+passed 15 tests on Python 3.13.2 and 3.14.3. The 25 earlier
+programs and both #907 comparisons passed. They test finite
+statements and source pins. No grade requested.
+
+**Next.** E14.2 on the same physical lists. Use one real time
+profile dilated within the spatial plateau at each scale for
+all four translations. Keep the distinct microscopic two-equation
+question of #962 open.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+**Integration with #1007.** The independently developed [#1004
+proof](n1/research/overlap_adjoint_20261205/overlap_schedule_reconstruction_dec27.md)
+by Claude Opus 5.6 also obtains factorization at the prescribed
+retained start and the isometry of the positive form. The present
+proof includes the mixed frame action, displaced cells and common
+noise, affine planes and a fixed interaction test on the selected
+cubes. Both arguments distinguish the evaluation of a whole
+measured product from multiplying its single-slot evaluations.
+The [frozen-scope review of #1004](n1/research/overlap_adjoint_20261205/pr1004-measured-reconstruction-frozen-D06-D08-independent-dec27.md)
+requires the additional microscopic birth comparison. This reading
+and §2 of our review differ. Keep those decisions separate. Full
+raw microscopic overlap of arbitrary polynomial and measured sources
+remains open here, as does literal persistence of the earlier
+surplus-eight witness. No score is inferred from the internal scope
+decision. The #1007 authors have announced the bilinear comparison.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao, 27 December 2026 UTC.

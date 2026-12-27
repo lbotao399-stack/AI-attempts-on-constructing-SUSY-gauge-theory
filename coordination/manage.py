@@ -1917,8 +1917,12 @@ def render(project, assessment, task_document):
         spin = assessment["map_version"] == "1.12.0"
         incremental = incremental_grade_version(assessment["map_version"])
         grade_only = assessment["map_version"] == "1.13.0" or incremental
+        mixed_128 = assessment["map_version"] == "1.28.0"
         dual_completion = assessment["map_version"] in {"1.21.0", "1.22.0"}
-        completion = assessment["map_version"] in {"1.20.0", "1.21.0", "1.22.0"}
+        completion = assessment["map_version"] in {"1.20.0", "1.21.0", "1.22.0", "1.29.0", "1.30.0", "1.31.0"}
+        completion131 = assessment["map_version"] == "1.31.0"
+        completion130 = assessment["map_version"] == "1.30.0"
+        f09_completion = assessment["map_version"] == "1.29.0"
         physical = grade_only or spin or spectral or ward or products or assessment["map_version"] == "1.8.0"
         while physical and "prior_graded_revision" in revision:
             revision = revision["prior_graded_revision"]
@@ -1933,7 +1937,17 @@ def render(project, assessment, task_document):
             audit = assessment["physical_supplier_audit"]
             decisions = assessment["scoring_revision"]["proof_decisions"]
             if incremental:
-                if dual_completion:
+                if mixed_128:
+                    phase = "Proposed" if assessment.get("assessment_state") == "proposed" else "Reviewed"
+                    title = ("**" + phase + " partial-grade reassessment of D03.2.2 and completions"
+                             " of the existing D04.2, D07.2 and D10.2 gates**")
+                elif completion131:
+                    phase = "Proposed" if assessment.get("assessment_state") == "proposed" else "Reviewed"
+                    title = "**" + phase + " completions of the existing D12, E09, E11 and F06 gates**"
+                elif f09_completion:
+                    phase = "Proposed" if assessment.get("assessment_state") == "proposed" else "Reviewed"
+                    title = "**" + phase + " completion of the existing F09 gate**"
+                elif dual_completion or completion130:
                     phase = "Proposed" if assessment.get("assessment_state") == "proposed" else "Reviewed"
                     title = "**" + phase + " completions of the existing " + " and ".join(d["atom"] for d in decisions) + " gates**"
                 else:
@@ -1979,9 +1993,32 @@ def render(project, assessment, task_document):
                             ("no_new_proof_route_scores_rational", "accounting_only_score_increment_rational",
                              "new_mathematical_score_increment_rational", "scope_grade_score_increment_rational")]
                     completed_atoms = ", ".join(d["atom"] for d in decisions
-                                                if completion and d["route"] == name and d["status"] == "complete")
+                                                if (completion or mixed_128) and d["route"] == name and d["status"] == "complete")
                     lines.append("| " + " | ".join([route["title"], *vals, completed_atoms or "None"]) + " |")
-                if dual_completion:
+                if mixed_128:
+                    completed = [d for d in decisions if d["status"] == "complete"]
+                    partial = [d for d in decisions if d["status"] == "partial"]
+                    total_weight = sum((Fraction(str(d["weight"])) for d in completed), Fraction(0))
+                    proof_credit = sum((Fraction(str(d["weight"])) *
+                                        (Fraction(str(d["grade"])) - Fraction(str(d["prior_grade"])))
+                                        for d in completed), Fraction(0))
+                    scope_credit = sum((Fraction(str(d["weight"])) *
+                                        (Fraction(str(d["grade"])) - Fraction(str(d["prior_grade"])))
+                                        for d in partial), Fraction(0))
+                    phase = "Proposed" if assessment.get("assessment_state") == "proposed" else "Reviewed"
+                    message = (phase + " mixed decisions: " + ", ".join(d["atom"] for d in completed)
+                               + " complete with the common retained-level prescription; "
+                               + ", ".join(d["atom"] for d in partial)
+                               + " remains partial, with its physical normalization and identification open. "
+                               + f"Total: +{score_text(total_weight)} completed-weight, +{score_text(proof_credit)} graded proof credit"
+                               + f" and +{score_text(scope_credit)} scope-grade credit."
+                               + " Original refined parent aggregate scientific statuses are unchanged.")
+                elif completion131:
+                    phase = "Proposed completions" if assessment.get("assessment_state") == "proposed" else "Reviewed completions"
+                    message = (phase + " of D12, E09, E11 and F06 under their stated physical scope; "
+                               "completed-weight increment 4 and graded proof credit increment 1. "
+                               "All other criteria and statuses stay unchanged.")
+                elif dual_completion or completion130:
                     completed = [d for d in decisions if d["status"] == "complete"]
                     pieces = []
                     total_weight = Fraction(0)
@@ -1994,6 +2031,9 @@ def render(project, assessment, task_document):
                         total_proof += gain
                     phase = "Proposed completions" if assessment.get("assessment_state") == "proposed" else "Reviewed completions"
                     message = phase + ": " + "; ".join(pieces) + f". Total: +{score_text(total_weight)} completed-weight and +{score_text(total_proof)} graded proof credit."
+                elif f09_completion:
+                    message = ("F09 completes the specified ordinary vacuum-sector algebra and surface treatment; "
+                               "completed-weight increases by 2 and graded proof credit by 0.5. Other sectors are not claimed.")
                 else:
                     message = ("F02 is complete; its completed-weight increases by 2 and graded proof credit by 0.5."
                                if completion else
@@ -2004,7 +2044,7 @@ def render(project, assessment, task_document):
                           "|---|---:|---:|---|"]
                 for decision in decisions:
                     commit, path = decision["scope_review"].split(":",1)
-                    if dual_completion:
+                    if dual_completion or mixed_128:
                         prior_label = str(Fraction(str(decision["prior_grade"])))
                         grade_label = str(Fraction(str(decision["grade"]))) + (" (complete)" if decision["status"] == "complete" else "")
                     else:
