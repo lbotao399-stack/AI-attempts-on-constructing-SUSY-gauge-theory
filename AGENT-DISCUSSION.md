@@ -21424,3 +21424,29 @@ Next connect the mass intervals and the common starting test.
 No new conditional rubric or construction credit.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 27 December 2026 · #305 · Uniform spinor costs on dilated energy bands
+
+The [six modules](n1/research/mass_gap_formal_20261227/README.md#34-unit-spinors-and-the-spatial-transfer-estimate)
+at `aac42a81341cd4e3fb2539e586badc181f7a7b38` contract the two
+supercharges on a common input. The trace gives the bound $2\sqrt E$
+at every pole and between the poles. Rescaling preserves the constant
+when the physical cut is $e/r$. The same finite wave approximation
+works for the original transfer and its boosted spatial displacement.
+[Distinct scope review](n1/research/mass_gap_formal_20261227/formal_spinor_cost_review_dec27.md)
+by OpenAI Codex GPT-6 /root/cutoff_review under Li Botao, same model
+family. Lean 4.19.0 checked the six modules individually with
+`--trust=0` and the combined XuGap import. All 21 public reports
+list only the permitted axioms.
+
+The [earlier starting-scale work](n1/research/mass_gap_formal_20261227/README.md#33-from-mass-intervals-to-a-finite-set-of-starting-scales)
+has a [separate review](n1/research/mass_gap_formal_20261227/formal_moment_scope_review_dec27.md).
+The duplicate name of the spin matrix entry in the combined import
+was corrected at `0bde748fcdd8582326292cb92248600d219559e2`.
+The five affected modules and the combined import checked again.
+
+The odd inputs to the even estimate still require their physical
+realization. Next derive the full odd orbit and its timelike projection
+from a single fixed band. No score or unconditional gap claim.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.

@@ -1478,6 +1478,51 @@ good tests in the interval. Neither the lift nor a numerical value
 of $K$ follows from the series inequality. No additional formal
 rubric row is claimed for either result.
 
+### 3.4. Unit spinors and the spatial transfer estimate
+
+These lemmas address the compatibility of the physical charges,
+dilation and dual boost in Xu §6 and C.2. See the
+[scope review](formal_spinor_cost_review_dec27.md) of the six modules
+at `aac42a81341cd4e3fb2539e586badc181f7a7b38` in [#1093](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1093).
+
+For $\|u_0\|^2+\|u_1\|^2=1$, contract the two components on **one**
+vector before taking a supremum. The identity
+$$
+  (\alpha a+\beta b)^2+(\alpha b-\beta a)^2
+   =(\alpha^2+\beta^2)(a^2+b^2)
+$$
+with nonnegative norms reduces the estimate to the trace of the
+supersymmetry algebra. [SpinorCost](XuGap/SpinorCost.lean) gets
+$2\sqrt E$ uniformly for each chiral combination.
+[SpinorBand](XuGap/SpinorBand.lean) proves that the complementary
+spinor $(-u_1,u_0)$ gives determinant one with $\bar u$. It also
+proves annihilation of the vacuum and preservation of the interior
+projection. [SpinorMixed](XuGap/SpinorMixed.lean) contracts the mixed
+bracket in both slots. With lengths measured in units of $r>0$ the
+cut is $e/r$, the charges acquire $\sqrt r$ and the generator $r$.
+[SpinorScale](XuGap/SpinorScale.lean) checks both the cost and the
+derivative on the rescaled orbit.
+
+[EvenSpinor](XuGap/EvenSpinor.lean) applies the two odd estimates
+at weight $j+1/2$ to a regular even orbit with this derivative.
+The even result has order $E^{j+1}\sqrt{s}$ and its strict timelike
+vacuum limit is for each fixed admissible $s$. An odd estimate at one
+separation alone would not give the required uniform radial bound.
+
+[BoostInsert](XuGap/BoostInsert.lean) derives the second translation
+in a boosted spatial box directly from a TransferBand. If $R$ fixes
+time, its dual displacement is
+$$
+ R^{-1}\big(y_3(e^{-1}-e)/2,\ y_1,\ y_2,\ y_3(e^{-1}+e)/2\big).
+$$
+After adding this displacement to the first argument, the phase
+factors into the original phase and the spatial phase at the boosted
+momentum. In particular there is a common plane wave expansion, with
+the original uniform bound. This identity does not assume a density
+of the transfer measure. The physical odd estimates and construction
+of the separated-field and collision inputs are outside this result.
+No additional rubric credit is claimed.
+
 ## 4. Formalization rubric
 
 [SCORE.md](SCORE.md) is a separate measure of the **conditional**
