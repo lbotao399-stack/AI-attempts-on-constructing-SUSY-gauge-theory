@@ -386,7 +386,20 @@
     "XuGap.WindowFrame": "1eda961b4489d4504b649cba4d28c21b1699a12a",
     "XuGap.WindowOdd": "254074e1eb2d4b2d766dddddb59f40a9f64f83cd",
     "XuGap.WindowEven": "3713fb5344cc9ba568d3926ece368c51773fdeb6",
-    "XuGap.WindowSum": "cbf59d842ca493d8cef417750eeb7d6c4497e1dc"
+    "XuGap.WindowSum": "cbf59d842ca493d8cef417750eeb7d6c4497e1dc",
+    "XuGap.VacuumAtom": "1756dcfdfc36425cc92fb6534d6a3e26f2a459f5",
+    "XuGap.WindowColumns": "ca9fd6cf834b7ed2fcff221dde04f9d7145ae8dd",
+    "XuGap.WindowGap": "6daedcd481a0da1445ae2ee859f0e95b14a52469",
+    "XuGap.FiniteStart": "d6d2a8def496caaa9947174304b0598cbe770265",
+    "XuGap.SeriesBudget": "b44afe8647576d581f7b54e0acc2c6793a215ff1",
+    "XuGap.FaceAxis": "56735efb4858a35f6137a91ed881fc352c7bdb4a",
+    "XuGap.FaceMesh": "25bf84460e84fabbcbaf5af5f0f8b188ead8cdd9",
+    "XuGap.FaceEnergy": "95bb0ddd440ebafc918758ba51822afba5dfb34e",
+    "XuGap.MassTransport": "dfaa1964c4714e0e8b42b0c0833740618971b4d5",
+    "XuGap.MomentScale": "496b4fbae4af93ae864df98cfddf9f6f9bc057ae",
+    "XuGap.MomentSplit": "5987e1676f8be16f90cef2423569be993ab0ea5b",
+    "XuGap.MomentBudget": "80f50a4dd289fa0148bf9d0fa68c3667b2c90b14",
+    "XuGap.MomentStart": "871e729947251d0a0507cd8ddfc4c4c0bd78f310"
   },
   "evidence": {
     "A3": [
