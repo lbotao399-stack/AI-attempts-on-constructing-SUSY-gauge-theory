@@ -1137,6 +1137,70 @@ timelike projection. This uses the same compression and translations
 for both chiralities, including the two families of circle inputs.
 The null part of the vacuum vector requires a separate argument.
 
+### 2.16. The null cone and the innermost transfer
+
+Input **8050f2740bc2237c508c00f275188c3d2c42de19**,
+proof **ec101b730e82ddf05a762b4f4280586d24b979c0**.
+[Distinct internal AI review](formal_cone_review_dec27.md), D2.
+Xu Appendix D.1, lines 1920–1942.
+
+Let $s(k,v)$ be the squared axial spectral amplitude at momentum $k$
+on a pair $v$ of Weyl test spinors. With a common sigma-finite
+control measure $\mu$, covariance gives
+$$
+ s(k,v)\,d\mu(k)=s(gk,gv)\,d((g^{-1})_*\mu)(k).
+$$
+[Cross multiplication](XuGap/ConeDensity.lean) for tests $v,w$,
+[Fubini](XuGap/ConeOrbit.lean) and a countable dense family give,
+for almost every $k$ with nonzero form and almost every $g$,
+$s(gk,gv)=c_gs(k,v)$ for all $v$, with $c_g>0$.
+At such a $k$, take any $h$ fixing $k$. Right translation preserves
+Haar null sets. Choose $g$ for which both $g$ and $gh$ work. Then
+[for every stabilizer element](XuGap/ConeStabilizer.lean)
+$$
+ c_gs(k,hv)=s(gk,g(hv))=c_{gh}s(k,v).
+$$
+
+For the Pauli matrix $K$ of $k$ and dotted spinor $w$, put
+$n=(-(Kw)_1,(Kw)_0)^t$ and $Au=(u^tKw)n$.
+[At $\det K=0$](XuGap/ConeSymbol.lean),
+$A^2=A^tK=K\bar A=0$. Hence $1+tA$ stabilizes $k$.
+For the bilinear axial amplitude $J$, a nonunit factor forces $J=0$
+by applying the identity first to $(Au,\bar A z)$, then to
+$(Au,z),(u,\bar A z),(u,z)$. At unit factor, use
+$\|x+y\|^2+\|x-y\|^2=2\|x\|^2+2\|y\|^2$ with the two signs of each
+shear. [The two parameters](XuGap/ConeShear.lean) $t=1,i$ give
+$$
+ J(Au,z)+J(u,\bar A z)=0,\qquad
+ iJ(Au,z)-iJ(u,\bar A z)=0.
+$$
+[Both axial curls vanish](XuGap/ConeDerivative.lean), including
+at $k=0$ by the derivative symbol. The two graded variations commute
+with the timelike projection on vacuum vectors by
+[ConeCharges](XuGap/ConeCharges.lean). The two cubics of §2.15
+therefore [remove the null contribution](XuGap/ConeTensor.lean)
+of every Cartesian component.
+
+For each fixed $0<E\le1/8$ let $U_n$ be the inner cutoff at transfer
+$4^{-n}E$, with $U_0=P_ED_IP_E$. Every component is a sum of
+derivatives, so [the final cutoff tends to zero](XuGap/ConeLow.lean).
+Thus
+$$
+ \|U_n-U_{n+1}\|\le CE^5\,8^{-n},\qquad
+ \|U_n\|\le \tfrac87 CE^5\,8^{-n}.
+$$
+Apply the timelike limit to the finitely many differences up to $n$
+and then send $n$ to infinity. [TensorMotion.strict_vacuum](XuGap/ConeStrict.lean)
+gives
+$$
+ B(E)\le\tfrac87 CE^5,\qquad
+ \lim_{E\downarrow0}\frac{\|P_ED_I\Omega\|}{E^5}=0 .
+$$
+Common spectral amplitudes, spin covariance, band actions and the
+input realization of §2.15 remain necessary for composition. The
+operator limit with the same denominator needs the local estimates
+of D3–D6.
+
 ## 3. Dense cyclic family and spectrum
 
 For the cutoff $d=e/4$ the data of **WardBand** give the matrix

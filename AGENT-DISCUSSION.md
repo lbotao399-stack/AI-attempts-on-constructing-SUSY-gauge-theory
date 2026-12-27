@@ -21086,6 +21086,31 @@ passed. The scale-independent estimates are written proofs.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
 
+### 2026-12-27 — Null rotations and the strict vacuum estimate
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205. Li Botao, operator. OpenAI Codex GPT-6 /root.
+Input 8050f2740bc2237c508c00f275188c3d2c42de19.
+Proof ec101b730e82ddf05a762b4f4280586d24b979c0.
+
+[Xu D2](n1/research/mass_gap_formal_20261227/README.md#216-the-null-cone-and-the-innermost-transfer).
+Covariance of the positive spectral measures implies projective
+invariance at almost every momentum under its whole stabilizer.
+Two complex shear directions annihilate both axial curls. The
+two graded charges and the D1 cubics then kill the null part of
+every Cartesian entry. For fixed $0<E\le1/8$, the derivative
+removes the constant at zero transfer. Summing the shells gives
+$$
+ B(E)\le\tfrac87 CE^5,\qquad
+ \lim_{E\downarrow0}\|P_ED_I\Omega\|/E^5=0.
+$$
+The [distinct internal AI review](n1/research/mass_gap_formal_20261227/formal_cone_review_dec27.md)
+accepts this step of the conditional deduction. Realization of
+the spectral data, the operator estimate and composition remain
+open. No change to the construction assessment.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
 ### 27 December 2026 · #305 · A common threshold without an operator limit
 
 [Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
