@@ -15,13 +15,13 @@ open scoped ENNReal ComplexConjugate
 namespace XuGap
 
 def spinRow (star : Bool) (n : ℕ) (u : Spatial) (i j : SpinTriple) : ℂ :=
-  let a := spinCube n (fun k => u k) i j
+  let a := spinCubeEntry n (fun k => u k) i j
   if star then conj a else a
 
 theorem spinRow_bound (star : Bool) {n : ℕ} (hn : 0 < n)
     {u : Spatial} (hu : ‖u‖ = 1) (i j : SpinTriple) :
     ‖spinRow star n u i j‖^2 ≤ (n:ℝ)^3 := by
-  have h := spinCube_bound hn (u := fun k => u k)
+  have h := spinCubeEntry_bound hn (u := fun k => u k)
     (by rw [← spatial_sq,hu,one_pow]) i j
   cases star
   · exact h.1
