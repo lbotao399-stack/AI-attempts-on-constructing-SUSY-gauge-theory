@@ -260,7 +260,24 @@
     "XuGap.RayScale": "e87d7d0669a8558e3cc8cad6e1d381141e1a187a",
     "XuGap.RootedGradient": "c39928d8a511b5289c34a334f7154d79fa1ace37",
     "XuGap.CircleMotion": "ebe95ee522ba5dca2429b6f73b0c54ae8700f601",
-    "XuGap.CurlBound": "b82d5db0a14184889b43240bfe2e72f11e23758d"
+    "XuGap.CurlBound": "b82d5db0a14184889b43240bfe2e72f11e23758d",
+    "XuGap.LevelMean": "c6282005df97b1f960add466465571910c825a5f",
+    "XuGap.LevelScale": "91f23d2a170159883d72f1ab42f2e0bcba6e0c46",
+    "XuGap.LevelSelection": "11081fd4cc56ee4a2980b1f50c348afd68dfcc6e",
+    "XuGap.LevelIntegral": "9505935b394b25c3cb267df8a6a4c0f6e6328e60",
+    "XuGap.UniformShrinking": "75808ba5ca3fb81b96f1ccf4bbfac21b01207554",
+    "XuGap.TrialEstimates": "1be9f79fd52327b8943905e0f8d0f1b93a2aa0e0",
+    "XuGap.CommonWard": "e6fd3101f5d5ae74020cc381cbf7b779d967fa8c",
+    "XuGap.IntegratedSupport": "054aa2623f99d3580b8746c6981b5185df562091",
+    "XuGap.SpinCube": "0585a154885b83edcf364a59ce9ecb6fcbd43174",
+    "XuGap.HookPanel": "6fae411c9bfe94de71731ae77a61d46d24fb0dce",
+    "XuGap.HookInverse": "3cd927fca99d2c84c0a1fd569a1835c8ecb72af5",
+    "XuGap.HookReal": "81263644769a5b2b45f26b359c59c7484f63225a",
+    "XuGap.HookRecover": "a9294ecae534f706bb987597faeb69782d4ede44",
+    "XuGap.PauliWedge": "f37faec8539f46ca5621412ef9016c0ceeefdbd7",
+    "XuGap.HookFields": "d0e23857ffb91f4b86811d859387eb2cc8f86bba",
+    "XuGap.HookCoefficient": "95db2a5ea10e34a85793ed9c16262c45ce2ad6e1",
+    "XuGap.HookReality": "4bddfa5243882f6b2f8c018e767a62a4a904a411"
   },
   "evidence": {
     "A3": [
