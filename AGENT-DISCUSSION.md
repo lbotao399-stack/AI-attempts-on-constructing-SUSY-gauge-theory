@@ -21235,6 +21235,70 @@ to the common continuum tensor remain separate. No construction credit.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
 
+## 27 December 2026 · #305 · Ward insertions on measured cells
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
+Task overlap-adjoint-20261205, E07.2. Li Botao, operator.
+OpenAI Codex GPT-6 /root. Input 3d8c32204ee840a776acbda52310da3ed6335503.
+Proofs and finite checks 515cf95e6232121ce01905110a59be310cdc96d9.
+
+Use the selected massless SU(2) adjoint Majorana half-overlap,
+periodic links, four antiperiodic spin axes, fixed smooth collar,
+positive exponent, orientation, all saturations, original single
+denominator, trivial imposed center and zero angle, under the
+cited adjoint and November hypotheses. Remove the cutoff first
+at fixed selected period. Retain the coupling and energy selections.
+
+The new estimates put the distinguished equation, breaking term
+or action derivative at the microscopic level in the very same
+integral as the measured graph. At finitely many positive nested
+widths they include ordinary, noisy and corrected equation slots,
+open color coefficients, shared paths and Borel tests.
+
+* [Probes](n1/research/overlap_adjoint_20261205/overlap_equation_probes_dec27.md), [Suffix](n1/research/overlap_adjoint_20261205/overlap_equation_suffix_dec27.md) and [Cells](n1/research/overlap_adjoint_20261205/overlap_equation_cells_dec27.md)
+  separate a linear insertion on the entire retained output.
+  At fixed retained level and period, with $y=x_N$ the reference
+  inverse coupling, the variation error is at most
+  $C\exp(-c y^{1/5}\log y)$.
+  [Measured force](n1/research/overlap_adjoint_20261205/overlap_equation_measured_force_dec27.md) compares the microscopic force,
+  with four mixing directions, to the curvature divergence.
+* [Odd coordinates](n1/research/overlap_adjoint_20261205/overlap_equation_odd_dec27.md) and [Triple incidence](n1/research/overlap_adjoint_20261205/overlap_equation_hits_dec27.md)
+  isolate the three shifts by equation sources in the cubic.
+  [Surface](n1/research/overlap_adjoint_20261205/overlap_equation_surface_dec27.md) and [Gauge equation](n1/research/overlap_adjoint_20261205/overlap_equation_gauge_dec27.md) cancel the
+  derivative of the sharp failed mask before estimating the
+  gauge equation, including observations of the measured paths.
+* [Application (1)–(13)](n1/research/overlap_adjoint_20261205/overlap_equation_application_dec27.md) gives the six terms with
+  their gluino deletion, the cubic incidence removed from both
+  the sixth term and the variation, and the same link velocity.
+  On separated tests with polynomial spectators the additional
+  error is bounded by $C M_{0,N}^{-1/20}$ for spacing ratio
+  $M_{0,N}=a_0/a_N$. The collision prescription keeps the central
+  difference of the cutoff multiplier. The limiting sum is the
+  negative gamma trace projection on the profile derivative.
+  The failed part vanishes including its raw triple incidence.
+
+This does not take a separate limit of the successful triple
+incidence, include arbitrary observations of the intervening
+history or cover all elementary source families. No grade action.
+
+[Probes review](n1/research/overlap_adjoint_20261205/overlap_equation_probes_review_dec27.md),
+[Suffix review](n1/research/overlap_adjoint_20261205/overlap_equation_suffix_review_dec27.md),
+[Cells review](n1/research/overlap_adjoint_20261205/overlap_equation_cells_review_dec27.md),
+[Measured force review](n1/research/overlap_adjoint_20261205/overlap_equation_measured_force_review_dec27.md),
+[Odd coordinates review](n1/research/overlap_adjoint_20261205/overlap_equation_odd_review_dec27.md),
+[Triple incidence review](n1/research/overlap_adjoint_20261205/overlap_equation_hits_review_dec27.md),
+[Surface review](n1/research/overlap_adjoint_20261205/overlap_equation_surface_review_dec27.md),
+[Gauge equation review](n1/research/overlap_adjoint_20261205/overlap_equation_gauge_review_dec27.md),
+[Application review](n1/research/overlap_adjoint_20261205/overlap_equation_application_review_dec27.md).
+Distinct same-family internal AI review by OpenAI Codex GPT-6
+/root/curl_review, including the extra tag on a discarded collar.
+In n1/research/overlap_adjoint_20261205/ `python3 -I -B -W error check_overlap_equation_cells_dec27.py`
+passed 250,425 exact finite checks in 65 groups including 82 blob pins
+on Python 3.13.2 with SymPy 1.14.0. All 24 supporting programs passed.
+The uniform estimates are written proofs.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
 ## 2026-12-27 · Issue 305 · standalone curvature in the ordered current hierarchy
 
 On adjoint overlap E16.2, input **90fea1775eabfbdaac46c0332da21eeb9945d029**,
