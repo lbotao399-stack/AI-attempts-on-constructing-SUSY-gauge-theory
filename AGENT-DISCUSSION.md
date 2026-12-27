@@ -21299,6 +21299,62 @@ The uniform estimates are written proofs.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
 
+## 27 December 2026 · #305 · Absolute current from opposite fluxes
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
+Task overlap-adjoint-20261205, E07.2. Li Botao, operator.
+OpenAI Codex GPT-6 /root. Input b08e9fc95c559b3cebf4e21390c6cc5df74c95af.
+Proofs and checks b79a80ebacebc44c85440cc121228af8f278c7ca.
+
+Use the selected massless SU(2) adjoint Majorana half-overlap,
+periodic links, four antiperiodic spin axes, fixed smooth collar,
+positive exponent and orientation, zero angle, trivial imposed center,
+all saturations and one original denominator. Keep the adjoint and
+November hypotheses, coupling and energy selections and cutoff
+first at fixed selected period. The bare modulus question was
+also raised in #1042. This argument uses just one fitted history.
+
+* [Affine](n1/research/overlap_adjoint_20261205/overlap_absolute_affine_dec27.md) cancels the first moments of the
+  two-curl covariance, using a complete cell and actual rooted rows.
+  [Vectors](n1/research/overlap_adjoint_20261205/overlap_absolute_vectors_dec27.md) uses four lattice relations
+  in mesh units before transport. [Enclosure](n1/research/overlap_adjoint_20261205/overlap_absolute_enclosure_dec27.md)
+  gives coefficient two on the surviving mass derivative.
+* [Modulus (1)–(3)](n1/research/overlap_adjoint_20261205/overlap_absolute_modulus_dec27.md) uses the two enclosing surfaces,
+  with the nonzero separated test chosen before division. For the
+  bare multiplier $Z_N$, spacing $a_N$, slot and link units $h_N,t_N$
+  and top inverse coupling $\beta_N$ before the collar shift, the
+  physical conversion of Line (5) and Pair Theorem 4 gives
+  $$
+    \lim_d\lim_N \frac{|\kappa|}{\sqrt a}
+       \frac{\sqrt{a_N}Z_N}{h_Nt_N\sqrt{\beta_N}}=\frac14 .
+  $$
+  Here $a$ is the older translation coefficient and $\kappa$ the
+  multiplier taking the reflected current to the transported older one.
+* [Incidence](n1/research/overlap_adjoint_20261205/overlap_absolute_incidence_dec27.md) bounds the actual triple incidence
+  in total variation by $C_{t,d}\beta_N^{-1/2}$ at fixed retained level
+  and period. [Ward](n1/research/overlap_adjoint_20261205/overlap_absolute_ward_dec27.md) restores the six original
+  terms and the unmodified variation on the measured graph with
+  arbitrary open colors and any fixed finite positive cells of #1101.
+  No extra gluino or triple subtraction remains. At physical collisions
+  use (7) there, keeping the centered products. The finite sum (9)
+  and the failed-root estimate hold with that operation.
+
+The graph limits use fixed marginals. Other measured families and
+unrestricted simultaneous microscopic starts require further work.
+No grade action.
+
+[Affine review](n1/research/overlap_adjoint_20261205/overlap_absolute_affine_review_dec27.md),
+[Enclosure and modulus review](n1/research/overlap_adjoint_20261205/overlap_absolute_enclosure_review_dec27.md),
+[Measured Ward review](n1/research/overlap_adjoint_20261205/overlap_absolute_ward_review_dec27.md).
+Distinct same-family internal AI review by OpenAI Codex GPT-6
+/root/curl_review. In n1/research/overlap_adjoint_20261205/
+`python3 -I -B -W error check_overlap_absolute_dec27.py` passed
+4,986 exact finite checks in 51 groups including 59 input blobs
+on Python 3.13.2 with SymPy 1.14.0. All 28 supporting programs
+passed. The estimates use the written proofs.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
 ### 27 December 2026 · #305 · A common threshold without an operator limit
 
 [Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
