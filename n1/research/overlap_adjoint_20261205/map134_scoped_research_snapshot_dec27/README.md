@@ -1,0 +1,27 @@
+# Scoped research snapshot — 27 December 2026
+
+Research-only archive after Map 1.34. No change to any grade, source interpretation, or proof obligation. Independent internal signed reviews are evidence under their explicit qualifications, not external peer review. E10 and E15 canonical low-weight results, E12 literal centered allocation and isolated certificates, D01 local action and conditional remote unfolding, E16 separated and local mixed prescriptions, E08 local expansion and gauge-only graph comparison are separate scopes. Remaining original sources, full diagonal control, all-history spectral coverage, and physical normalization are not inferred. Numerical checks do not prove an interacting continuum identity. References to ongoing sibling notes are filenames, not claims that all referenced drafts are part of this snapshot.
+
+- [E15-2-selected-common-active-mixed-trace-stationary-integral-theorem-dec27.md](E15-2-selected-common-active-mixed-trace-stationary-integral-theorem-dec27.md)
+- [E15-2-weak-open-A2-sharp-child-boundary-energy-row-dec27.md](E15-2-weak-open-A2-sharp-child-boundary-energy-row-dec27.md)
+- [E15-2-active-bracket-corrected-arbitrary-local-weight4-Products-stability-dec27.md](E15-2-active-bracket-corrected-arbitrary-local-weight4-Products-stability-dec27.md)
+- [E15-2-same-charge-trace-current-marginal-contact-extraction-obstruction-dec27.md](E15-2-same-charge-trace-current-marginal-contact-extraction-obstruction-dec27.md)
+- [np-E10-E1-axial-selected-common-relative-trace-theorem-dec27.md](np-E10-E1-axial-selected-common-relative-trace-theorem-dec27.md)
+- [np-E10-E1-canonical-six-bilinear-separate-contact-synthesis-dec27.md](np-E10-E1-canonical-six-bilinear-separate-contact-synthesis-dec27.md)
+- [E12-2-KR-literal-U-radial-boundary-compensation-dec27.md](E12-2-KR-literal-U-radial-boundary-compensation-dec27.md)
+- [E12-2-literal-centered-fermionic-arm-minusD-obstruction-dec27.md](E12-2-literal-centered-fermionic-arm-minusD-obstruction-dec27.md)
+- [D01-fixed-cap-sharp-curvature-kinetic-explicit-constants-dec27.md](D01-fixed-cap-sharp-curvature-kinetic-explicit-constants-dec27.md)
+- [E16-2-local-ordinary-mixed-Products-reconstruction-dec27.md](E16-2-local-ordinary-mixed-Products-reconstruction-dec27.md)
+- [E16-2-separated-local-and-nested-path-fixed-slot-variation-dec27.md](E16-2-separated-local-and-nested-path-fixed-slot-variation-dec27.md)
+- [np-E08-2-original-unmodified-defect-all-weight-local-expansion-measured-gauge-graph-dec27.md](np-E08-2-original-unmodified-defect-all-weight-local-expansion-measured-gauge-graph-dec27.md)
+- [check_E1_axial_commutator_open_trace_bernstein_dec27.py](check_E1_axial_commutator_open_trace_bernstein_dec27.py)
+- [check_E12_literal_centered_fermion_KminusD_exact_axis_dec27.py](check_E12_literal_centered_fermion_KminusD_exact_axis_dec27.py)
+- [E15-2-direct-gauge-trace-analytic-IR-subtraction-dec27.md](E15-2-direct-gauge-trace-analytic-IR-subtraction-dec27.md)
+- [E12-2-KR-radial-boundary-compensation-independent-945-audit-dec27.md](E12-2-KR-radial-boundary-compensation-independent-945-audit-dec27.md)
+- [E15-2-active-mixed-bracket-overlapping-even-weight3-products-transfer-dec27.md](E15-2-active-mixed-bracket-overlapping-even-weight3-products-transfer-dec27.md)
+- [E15-2-local-measured-source-common-finite-conjugacy-of-active-bracket-dec27.md](E15-2-local-measured-source-common-finite-conjugacy-of-active-bracket-dec27.md)
+- [np-E10-E2-canonical-six-bilinear-separate-contact-full-narrow-synthesis-dec27.md](np-E10-E2-canonical-six-bilinear-separate-contact-full-narrow-synthesis-dec27.md)
+- [D01-native-remote-smooth-gauge-multiscale-two-band-target-dec27.md](D01-native-remote-smooth-gauge-multiscale-two-band-target-dec27.md)
+- [D01-opposite-Weyl-Bloch-no-rankone-color-defect-dec27.md](D01-opposite-Weyl-Bloch-no-rankone-color-defect-dec27.md)
+- [check_E12_literal_centered_fermion_KminusD_exact_scalar_dec27.py](check_E12_literal_centered_fermion_KminusD_exact_scalar_dec27.py)
+- [check_E12_literal_centered_fermion_KminusD_interval_dec27.py](check_E12_literal_centered_fermion_KminusD_interval_dec27.py)
