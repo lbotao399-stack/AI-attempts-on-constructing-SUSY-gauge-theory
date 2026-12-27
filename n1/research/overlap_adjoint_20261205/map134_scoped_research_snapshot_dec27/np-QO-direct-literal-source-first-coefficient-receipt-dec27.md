@@ -1,0 +1,25 @@
+# Original literal curvature-square projected Q-action: first local arm coefficient
+Signed /root/np_coefficient_rg, Dec27, research only. Main proof np-QO-direct-gauge-arm-local-source-plan-dec27.md §§1–9. Independent 947local narrow sign/source-projection acceptance received. No rubric or repo claim.
+
+## Exact strongest current statement
+Within the original accepted AP construction, same common pre-ratio/delay book and fitted q_N,w, retained interior weak family and complete fixed-reference high-column/source model already used in the independently accepted original GKR theorem (#1070), the projected physical singleton Ward for the literal raw clover F++F++ representative has at leading weak order the decomposition
+- Projected direct gauge arm / projected total -> d/v_can.
+- Projected prescribed contact / projected total -> 1-d/v_can.
+Here v_can = C_A/(16π²).
+Ratios mean one common nonzero separated detector after physical complete projection, not division of fields. Direct gauge arm includes exact frozen q_N factor approaching 1 on the stated schedule. C_orig is the actual original local prescribed contact with sign in Breaking(16), not an independently redefined operator. P_K is the Spin(4) physical spin3/2_L output projector. The exact total physical operator direction follows from nilpotent q K/O/U algebra: q_-O++++=(4v/u)q_+U++ and q_+O++++=0. No new independent cubic direction. This is source-dependent allocation on ONE literal representative, not invariant under changing input raw representative, and no separate full interacting arm operator at coinciding spectators. It holds conditional to the inherited same-history strong numerical occurrence/terminal and original high-column assumptions, not independent proof of the construction.
+
+d is the exact convergent ordinary BZ integral of the pure-selfdual second external-momentum Taylor jet of the five 1PI cycles with B=direct gauge variation minus exact centered F·D SD-null. Code output amplitude is -4 d P^2 for external k=P(0,0,i,1), A=(1,i,0,0), barred spin index2 with pspin=0 only after independent real Taylor and canonical amputation. This formal null test kills the genuine H alias (1/2,2). All undiff all-soft cycles have degree≥0, so soft region O(ρ^4) and order2 derivative integrable; no derivative-before-integration IR surface. No physical non-real external propagator evaluation. Signed conversion native Fraw=2Fcan, t=γC^-1 and inverse dotted ε imply projected total +vcan g²Traw and projected direct +g²d Traw; highest both -4. This includes fundamental trace factor exactly. A MOM rescale multiplies both equally.
+
+Current numerical quadrature (not rigorous continuum interval) d_N:
+2 .007840120992186223; 4 .002787296454846253; 6 .003087324553223277; 8 .0035214611717745985; 12 .003752083596142803; 16 .00378824912405631. Hence illustrative N16 share .2991; DO NOT assert positivity/strict continuum share until a rigor certificate. All five analytic cycles independently agree for N2,N4 using H² inverse-root divided differences instead of spectral projectors. Pure real single-axis reader is not sufficient due H alias.
+
+## Replay files
+- check_np_QO_direct_tree_spin_projection_exact_dec27.py: exact192 Gaussian-rational Clifford tree comparator.
+- check_np_QO_direct_SD_constant_Ward_dec27.py: 12 analytic source constant-Cartan gauge covariance fixtures (finite derivative comparison, max1.8e-11).
+- check_np_QO_direct_SD_analytic_numeric_dec27.py: direct analytic finite jet (N2,4).
+- check_np_QO_direct_SD_mixed_jet_DAG_dec27.py: complete exact QQ(i) DAG and N2,4,6,8,12,16. 164581 total,31362 live. All precursor constant rational denominators≤96 and exact reconstruction assertion checked. NumPy+SymPy, no private runtime paths.
+- check_np_QO_direct_SD_alternate_H2_divided_difference_dec27.py: independent spectral derivative formula, N2/4 agreement 3e-18.
+- Exact scalar symbolic attempt currently running; check_np_QO_direct_SD_exact_scalar_modreject_dec27.py is latest, with optional system libgmp via ctypes exact integer multiplication. Common denominator and half-angle parity algebra, backward parity pruning (preserve all even sine masks), exact modular negative divisibility test only (never positive acceptance), exact poly synthetic division. Older slow symbolic versions archived for reproducibility but did not finish. No completed interval table in this receipt.
+- Original prior accepted direct GKR sign certificate #1070 remains independent.
+
+Separately existing absolute leading KJ + literal top coupling + linked all-orbit NLO theorem (accepted in original construction) gives declared operational |κ|/g_top²=(CA ζ/(2π²))[1−CA C_h g²/(32π²)+o(g²)] for fixed thin time-derivative profile C_h>0. This is a meaningful nonconstant physical scheme ratio beyond a constant one-loop benchmark, an ordinary higher weak correction, not a proof of a nonzero beyond-all-orders/flat remainder. No arbitrary exceptional selected fibre or scheme-invariant absolute two-loop coefficient. The present literal arm split is independent complementary first-order allocation.
