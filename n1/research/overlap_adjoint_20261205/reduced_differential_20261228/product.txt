@@ -1,0 +1,2 @@
+J X=0, Y=(p S) X terms 3 W terms 12
+Free differential, highest weights and linear B-shell PASS

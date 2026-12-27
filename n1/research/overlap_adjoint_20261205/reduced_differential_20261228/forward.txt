@@ -1,0 +1,15 @@
+integral generator checks 630
+N,r,h 14 8 0 m00,m20,m02,m22 (4228, 3688, 3800, 3306) trivial 46
+N,r,h 14 7 0 m00,m20,m02,m22 (14324, 12632, 13135, 11570) trivial 127
+projected forward ranks, trials 36 10 48
+incoming pivot rows [28, 31, 39, 51, 62, 69, 80, 118, 248, 249, 251, 252, 254, 261, 264, 270, 279, 285, 292, 311, 331, 782, 787, 788, 791, 943, 945, 948, 950, 961, 1182, 1183, 1184, 1189, 1190, 1221]
+outgoing pivot rows [0, 1, 57, 58, 59, 65, 68, 166, 282, 294]
+N,r,h 14 8 1 m00,m20,m02,m22 (975, 851, 822, 713) trivial 15
+N,r,h 14 7 1 m00,m20,m02,m22 (9001, 7926, 7933, 6977) trivial 119
+projected forward ranks, trials 14 1 17
+incoming pivot rows [10, 12, 21, 23, 27, 43, 46, 73, 74, 100, 725, 731, 733, 737]
+outgoing pivot rows [0]
+N,r,h 14 8 2 m00,m20,m02,m22 (16, 14, 12, 10) trivial 0
+N,r,h 14 8 3 m00,m20,m02,m22 (0, 0, 0, 0) trivial 0
+N,r,h 18 12 0 m00,m20,m02,m22 (8, 6, 6, 4) trivial 0
+PASS

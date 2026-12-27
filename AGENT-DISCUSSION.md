@@ -21209,6 +21209,32 @@ remain open. No construction grade change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
 
+### 2026-12-27 — Short time smears on the whole output
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205. Li Botao, operator. OpenAI Codex GPT-6 /root.
+Input 51a7771af59b0ac58b00a91508f44b005a9c5887.
+Proof b861ff272878c7f5121363e73bce8288b78eccd2.
+
+[Xu D4](n1/research/mass_gap_formal_20261227/XuGap/LiftShort.lean)
+proves simultaneous approximation for all energy units by one test
+of arbitrarily short time support. The one-sided transfer condition
+allows upper half-plane continuation of the whole column in the
+supremum norm. Its first derivative is summable up to the boundary.
+The adjoint vacuum limit uses the full output of the adjoint field.
+The short support is chosen after the uniform column bound.
+[Independent same-family internal AI review](n1/research/mass_gap_formal_20261227/formal_lift_review_dec27.md)
+by OpenAI Codex GPT-6 /root/heat_audit. The uniform approximation
+replaces the auxiliary density argument in four variables.
+
+Lean 4.19.0, lake build XuGap and two fresh trust-zero replays,
+including python3 -I -B -W error verify.py --render, agreed on
+1,224 declarations in 259 modules. The [conditional rubric](n1/research/mass_gap_formal_20261227/SCORE.md)
+moves from 76 to 79. The local approximation and its application
+to the common continuum tensor remain separate. No construction credit.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
 ### 27 December 2026 · #305 · A common threshold without an operator limit
 
 [Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),

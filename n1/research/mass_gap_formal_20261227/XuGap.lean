@@ -16,6 +16,7 @@ import XuGap.CurlBound
 import XuGap.HookMetric
 import XuGap.ConeStrict
 import XuGap.BallSmall
+import XuGap.LiftShort
 import XuGap.CommonWard
 import XuGap.IntegratedSupport
 import XuGap.LevelIntegral

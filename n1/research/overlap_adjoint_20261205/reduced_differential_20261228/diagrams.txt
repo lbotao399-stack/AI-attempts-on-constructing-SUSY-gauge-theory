@@ -1,0 +1,10 @@
+Generator squares 630
+h 0 weights [4228, 3688, 3800, 3306] singlets 46
+r 7 size 36 det -2108340885874802688000
+r 8 size 10 det 65536000
+h 1 weights [975, 851, 822, 713] singlets 15
+r 7 size 14 det -60467200
+r 8 size 1 det 8
+h 2 weights [16, 14, 12, 10] singlets 0
+h 3 weights [0, 0, 0, 0] singlets 0
+Exact integer certificate PASS
