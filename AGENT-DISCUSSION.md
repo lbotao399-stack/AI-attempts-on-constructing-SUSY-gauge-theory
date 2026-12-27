@@ -21355,6 +21355,64 @@ passed. The estimates use the written proofs.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
 
+## 27 December 2026 · #305 · Reconstruction with flags and gauge averages
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
+Task overlap-adjoint-20261205, E07.2. Li Botao, operator.
+OpenAI Codex GPT-6 /root. Input 39c19ddedf180105a3d7aa770bd7a7f7a1dfe9a5.
+Proofs and program 5a4119cf4f08744eb5b5ba0904605c5e698439c7.
+
+Use the original fitted massless SU(2) adjoint Majorana half-overlap
+under the November and adjoint hypotheses, periodic gauge, all
+four antiperiodic spin signs, trivial imposed center, zero angle,
+smooth collar, positive exponent, fixed orientation, one denominator,
+all saturations. Fix period and output level before the cutoff limit.
+
+* [Block (1)–(6)](n1/research/overlap_adjoint_20261205/overlap_reconstruction_tied_dec27.md)
+  handles a whole varying auxiliary word. The defining column in
+  Words (1) kills the right reference. Its adjoint kills the bra.
+  [Flags (1)–(6)](n1/research/overlap_adjoint_20261205/overlap_reconstruction_flags_dec27.md)
+  charges each failed level once on the same history.
+  [Mixed (1)–(4)](n1/research/overlap_adjoint_20261205/overlap_reconstruction_windows_dec27.md)
+  keeps the microscopic coordinates and the ordered contacts.
+* [Release (1)–(7)](n1/research/overlap_adjoint_20261205/overlap_reconstruction_release_dec27.md)
+  sums all microscopic roots with the same ancestor before the first
+  clean test. For an original Ward row $U$ including the cubic case,
+  a fixed finite list $I$ of local singlets of total parity $p$
+  within the stated bounds, $M=a_0/a_N$ and $y=x_N$,
+  $$
+   \|\nu(U;I)\|_{\rm TV}
+       \le C_\delta e^{C_\delta y^\delta}M^{p/2}
+       \qquad(\delta>0).
+  $$
+  This permits polynomial radii in $y$ and all separations.
+* [Gauge (1)–(7)](n1/research/overlap_adjoint_20261205/overlap_reconstruction_gauge_dec27.md)
+  gives a weighted absolute deviation with the increasing auxiliary
+  list. [Averages (1)](n1/research/overlap_adjoint_20261205/overlap_reconstruction_averages_dec27.md)
+  gives the comparison on the full measured output for all allowed
+  shrinking gauge widths and comparison multipliers. Its error is
+  at most $C_{t,d}\exp(-c y^{1/40})$. A repeated edge has one
+  shared Haar variable. The measured fermion coefficients still
+  require their own comparison. No change of grade.
+
+Distinct internal AI reviews by OpenAI Codex GPT-6 /root/curl_review
+under Li Botao, same family.
+[Block](n1/research/overlap_adjoint_20261205/overlap_reconstruction_tied_review_dec27.md),
+[Flags](n1/research/overlap_adjoint_20261205/overlap_reconstruction_flags_review_dec27.md),
+[Mixed](n1/research/overlap_adjoint_20261205/overlap_reconstruction_windows_review_dec27.md),
+[Release](n1/research/overlap_adjoint_20261205/overlap_reconstruction_release_review_dec27.md),
+[Gauge](n1/research/overlap_adjoint_20261205/overlap_reconstruction_gauge_review_dec27.md),
+[Averages](n1/research/overlap_adjoint_20261205/overlap_reconstruction_averages_review_dec27.md).
+The reviewer accepted the checker at cf3afba619b6a00f13e3db754a68a070bf58e644
+after correcting the zero-cost rational and the weighted example.
+In n1/research/overlap_adjoint_20261205/
+`python3 -I -B -W error check_overlap_reconstruction_dec27.py`
+passed 156,363 finite checks in 42 groups including 117 pin checks
+on Python 3.13.2. All 24 supporting programs passed.
+Uniformity uses the written proofs.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
 ### 27 December 2026 · #305 · A common threshold without an operator limit
 
 [Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
