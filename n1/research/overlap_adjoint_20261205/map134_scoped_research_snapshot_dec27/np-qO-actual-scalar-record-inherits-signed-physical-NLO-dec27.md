@@ -1,0 +1,16 @@
+# Actual original scalar identity record inherits signed physical NLO and finite linked slope
+Signed /root/np_coefficient_rg, Dec27. Uses frozen np-physical-qO-invariant-norm-NLO-axial-unit-Ward-calibration-dec27.md (author hash unchanged), independent 945 acceptance, exact scalar-only absolute Prop1 reduction of np-qO-fixed-reader-absolute-OPE-scalar-ledger-obstruction-dec27.md §6, original Short(4) uncentered source equality, jointly good scope note. No intrinsic flat claim.
+
+Let fixed original hδ,m, actual mixed or jointly good selected profile family, G_O,G_D,G_Q positive physical Grams, g_top⁴=G_Q/G_Q,* and R_phys=I_h/g_top⁴. For each actual norm cluster, C_A^scalar=r^σ_A times exact original extracted scalar number N_A from #1053 Prop1 with ϖ=2,d=0. For D use direct derivative-current cluster or compatible original RR profile-derivative Ward route (same complete physical norm; no independently fitted scalar equality asserted). Exact absolute bound
+   G_A−C_A^scalar=O(r^{3−ε})
+in mixed state, or 3−η on countably jointly good fibre; positive leading G_A inverse bounded by log powers. Thus C_A^scalar/G_A=1+o(g_top^M) every M, and C_A positive for all sufficiently small admitted r. Define g_scalar²=√(C_Q/G_Q,*), and
+   R_scalar=|κ|² C_D G_Q,*/(C_O C_Q)
+with the same declared exact physical operator line and constants. Then g_scalar²/g_top²=1+o(g_top^M), log(R_phys/R_scalar)=o(g_top^M), all fixed M. This is an operational comparison of actual original scalar ledger with full positive physical norms, not an independent perturbative resummation or new physical coupling scheme.
+
+The frozen actual physical NLO theorem gives
+   R_phys=K_h[1−C_A(C_h+1) g_top²/(16π²)+o(g_top²)]
+in declared κ/ζ and literal top units (here C_A adjoint Casimir, distinguish it from C_A^scalar symbol above). Therefore the SAME actual scalar record, using its own flat-equivalent coupling, obeys
+   R_scalar=K_h[1−C_A(C_h+1) g_scalar²/(16π²)+o(g_scalar²)].
+No separate loop evaluation needed for this implication. In SU2 the signed relative coefficient is the same already certified 0.04426469…–0.04439135… negative times g² for declared finite h. Likewise G_R/G_R,* first weak coefficient and accepted H_top(2r)/H_top(r) linked g⁴ slope transfer to their actual scalar-only records at both endpoint profiles with the SAME coefficient and sign, because each scalar/full log difference is beyond every algebraic order. This is actual scalar matching through the physically already established nontrivial finite orders, not merely an existence target. It proves the already observed ordinary higher weak correction is carried by the original extracted scalar record, and cannot be attributed to the beyond-all-powers terminal nonconstant remainder excluded from that record.
+
+The scalar record nevertheless contains all original integrating-step scalar history, possibly genuine flat dynamics; neither its all-order matching to a specified canonical perturbative summation nor a nonzero terminal remainder has been established. All-power upper comparison and transferred finite perturbative coefficients do not imply R_scalar contains NO flat term, or that R_phys differs from it nonzero. Ordinary dimension6 Wilson candidate and high uncentered VEV obstruction remain independent. No score.
