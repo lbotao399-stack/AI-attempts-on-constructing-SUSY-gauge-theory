@@ -59,8 +59,8 @@ $e_i=(u_i^T C^{-1} B_s^T)_{k_i}$. The current profiles and
 couplings obey Paired §1, in particular the site coefficient
 including $a^{1/2}/g$ is bounded by $C_\delta M^{-1/2+\delta}$
 for every $\delta>0$. Require physical distance at least
-$\ell>0$ between distinct current supports in the two lists
-taken together. The additional coordinates have arbitrary
+$\ell>0$ between the supports of any two different current labels
+in the two lists taken together. The additional coordinates have arbitrary
 sites, with coincidences allowed. Use the complete exterior
 Hilbert norm of $T_{I,s}$.
 
@@ -322,8 +322,12 @@ after a smooth extension to a larger box. For $j$ position
 variables, $4j+2$ bounded derivatives suffice for absolute
 summability by integration by parts in a largest frequency.
 The estimates are uniform on those modes. Cell restrictions,
-equal-position evaluations and marked site indicator factors
-can be made on each product before summing. This use of
+equal-position evaluations of profile arguments and marked
+site indicators can be applied to the modes before summing.
+Each independently averaged root keeps its own quadrature.
+If several local factors are prescribed at one root with
+a single quadrature, they form one stencil with its own
+joint microscopic mean. This use of
 separation between different currents can be enforced by a
 finite partition into product boxes preserving a smaller gap.
 
