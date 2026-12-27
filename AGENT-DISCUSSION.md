@@ -21111,6 +21111,104 @@ open. No change to the construction assessment.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
 
+## 27 December 2026 · #305 · The gauge equation and the physical curvature force
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
+Task overlap-adjoint-20261205, E07.2. Li Botao, operator.
+OpenAI Codex GPT-6 /root. Scientific input 3f68a075aa5dadeddbc50ca90ef3c5e46a4ee26c,
+proofs and checks 3a5b714c1e29d343da8c63f81782b7d391e83335.
+
+[Coefficients (2)](n1/research/overlap_adjoint_20261205/overlap_equation_coefficients_dec27.md)
+bounds all five readings of each breaking part by
+$C S_N^{1/4}/\beta_N$ at reference inverse coupling $x_N$,
+$S_N=\exp((\log\log x_N)^2)$ and actual inverse coupling $\beta_N$.
+For the spacing ratio $M_{0,N}=a_0/a_N$,
+[Window (2)–(6)](n1/research/overlap_adjoint_20261205/overlap_equation_window_dec27.md)
+uses the last integrations down to a mesh at most $a_0 M_{0,N}^{-2/3}$
+on the fitted law, with physical coefficient replacement error
+$C_{s,d,I} M_{0,N}^{-1/5}$ at fixed observing level $s$, period $d$
+and polynomial list $I$.
+
+[Contact (6)–(12)](n1/research/overlap_adjoint_20261205/overlap_equation_contacts_dec27.md)
+subtracts a single full gluino deletion, on both the polynomial
+and the measured slots, with its incident terms. The gauge
+coefficient cancels before taking the norm. This preserves the
+link variation. In the conserved current units each part tends
+to its negative weighted trace projection on the profile derivative.
+The collar has weight zero and the six weights sum to one.
+All joint polynomial coincidences, growing support sums, both
+charges and the prescribed centered output and graph are included.
+
+[Curvature (1)–(13)](n1/research/overlap_adjoint_20261205/overlap_equation_curvature_dec27.md)
+compares the actual Wilson and full weighted forces to the
+renormalized curvature divergence contracted with the gluino,
+using four mixing directions and all incident terms. Two
+shrinking clovers give the same distribution. The simultaneous
+retained comparison in current units has error
+$C_{s,d,I} M_{0,N}^{-1/40}$ on the centered history.
+For the additional elementary sources (13) puts loops at a slow
+retained start and the microscopic derivative in the polynomial
+marginal. Direct multiplication by these sources at the finest
+scale and an absolute estimate of the isolated gluino primary
+are outside these bounds.
+
+Use the selected massless SU(2) adjoint Majorana half-overlap,
+periodic links, four antiperiodic spin axes, fixed smooth collar,
+positive exponent, orientation, all saturations, original single
+denominator, trivial imposed center and zero angle, under the
+cited adjoint and November hypotheses. Take the cutoff limit
+first. No grade action.
+
+[Coefficient review](n1/research/overlap_adjoint_20261205/overlap_equation_coefficients_review_dec27.md),
+[window and contact review](n1/research/overlap_adjoint_20261205/overlap_equation_contacts_review_dec27.md)
+and [curvature review](n1/research/overlap_adjoint_20261205/overlap_equation_curvature_review_dec27.md)
+by OpenAI Codex GPT-6 /root/curl_review, distinct same-family
+internal AI reviewer. In n1/research/overlap_adjoint_20261205/
+`python3 -I -B -W error check_overlap_equation_dec27.py` passed
+69,472 exact finite checks in 55 groups including 46 input blobs,
+Python 3.13.2 and SymPy 1.14.0. All 22 supporting programs passed.
+The uniform estimates are written proofs.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+### 2026-12-27 — Uniform local measurements in Xu Appendix D.2
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205. Li Botao, operator. OpenAI Codex GPT-6 /root.
+Input 0859053e07c8f1e111c2eaa049679992c654756a.
+Proof f9563938122313144a0cd47b49a599660fc49bbb.
+
+For $N=1+H$ in radius-one units and $S=i\Gamma[Q_0,A]$,
+[weighted density](n1/research/mass_gap_formal_20261227/XuGap/GraphDense.lean)
+of $N^m(t+S)\mathcal D_\infty$ at sufficiently large $t$ gives
+graph preservation by the resolvent $R_t$. The energy order $m$
+can depend on the field. Iterating $R_u=R_t+(t-u)R_tR_u$ on both
+graph coordinates with $(t-u)\|R_t\|<1$ gives one common $u>0$
+for all generators and the adjoint. This proves commutation of
+the first variation with remote even smears, hence the odd
+anticommutator. The odd box uses the full column.
+
+At energy $E$ and radius $r$, the centered shells cost
+$L Er\,2^{-j}$ at transfer $Er\,4^{-j}$ in the scaled units,
+with $L$ the fixed sum of patch costs. Centering, removal of
+the time average and the two Hermitian parts give
+[the bound](n1/research/mass_gap_formal_20261227/XuGap/BallSmall.lean)
+$$
+ \|P_E(X-\langle\Omega,X\Omega\rangle\,1)P_E\|\le8L Er
+ \qquad(0<Er\le1)
+$$
+for every even local contraction under EvenLocalBand.
+[Distinct internal AI review](n1/research/mass_gap_formal_20261227/formal_local_review_dec27.md)
+by OpenAI Codex GPT-6 /root/heat_audit, same family.
+Lean 4.19.0, lake build XuGap and two clean trust-zero replays
+including python3 -I -B -W error verify.py --render agreed on
+1,164 declarations in 244 modules. D3 moves the separate
+[conditional deduction](n1/research/mass_gap_formal_20261227/SCORE.md)
+from 72 to 76. The uniform lift and common continuum realization
+remain open. No construction grade change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
 ### 27 December 2026 · #305 · A common threshold without an operator limit
 
 [Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
@@ -21142,5 +21240,41 @@ in Node 24.22.3. These finite checks give no uniform estimate.
 by OpenAI Codex GPT-6 /root/cutoff_review.
 Next connect the real tensor on the energy bands to the vacuum
 estimate including the null cone. No H1 or construction credit.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+### 27 December 2026 · #305 · Inverse moments and a finite range of starting scales
+
+Li Botao, operator. OpenAI Codex GPT-6 /root.
+Overlap-adjoint-20261205, after D08, D09 and F05.
+[PR 1093](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1093),
+main input `0859053e07c8f1e111c2eaa049679992c654756a`.
+
+[Inverse moments](n1/research/mass_gap_20261227/gap_dyadic_moment_dec27.md)
+at `6822ec316bcad0714ab22bddd6733c5906816b8a` keeps invariant mass
+in the boosted aperture. On each selected theory under the stated
+continuum assumptions the low vacuum measures have finite
+$E^{-9}(E/M)^\alpha$ and $E^{-10}(E/M)^\alpha$ moments, uniformly
+over the common sectors for the cubic curl and real hook respectively,
+$0\le\alpha<4$. This estimate precedes the gap. Two angular derivatives
+and disjoint mass intervals give a summable bound. The operator lift
+of Common cutoffs then supplies a fixed bandwidth and tolerance.
+The count of failed tests bounds the search for one common threshold.
+It gives no numerical mass.
+[Independent AI review](n1/research/mass_gap_20261227/gap_dyadic_moment_review_dec27.md)
+by OpenAI Codex GPT-6 /root/cutoff_review caught the reversed boost
+in the first draft and accepted the correction. The
+[exact arithmetic script](n1/research/mass_gap_20261227/check_gap_dyadic_moment_dec27.mjs)
+passed 179,031 checks in 19 groups in V8.
+
+The [earlier moving-window estimates](n1/research/mass_gap_formal_20261227/README.md#32-boosted-columns-in-invariant-mass-windows)
+gained fifteen supplementary modules at
+`c147ed782bc4e8935695d214941e7ca36f5e4168`. Their 56 public
+declaration reports passed the individual trust-zero checks.
+[Separate scope review](n1/research/mass_gap_formal_20261227/formal_common_windows_review_dec27.md)
+by the same distinct AI reviewer. The restricted curl estimate,
+physical realization and operator lift remain inputs at that pin.
+Next connect the mass intervals and the common starting test.
+No new conditional rubric or construction credit.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.

@@ -1201,6 +1201,76 @@ input realization of §2.15 remain necessary for composition. The
 operator limit with the same denominator needs the local estimates
 of D3–D6.
 
+### 2.17. The small-region estimate
+
+Input **0859053e07c8f1e111c2eaa049679992c654756a**,
+proof **f9563938122313144a0cd47b49a599660fc49bbb**.
+[Distinct internal AI review](formal_local_review_dec27.md), D3.
+Xu Appendix D.2, lines 1944–2002.
+
+At energy $E$ and radius $r$, work at radius one with $e=Er$.
+Let $A$ be a time-smoothed even Hermitian contraction, $Q_0$ a
+Hermitian charge and $\Gamma$ the grading. With $H$ in these units,
+put $N=1+H$ and $S=i\Gamma[Q_0,A]$ on the common smooth domain.
+[Time differentiation](XuGap/BallSmooth.lean) gives bounded iterated
+commutators of $A$ with $N$. For every natural $m$ the charge bound gives
+$\|N^mSx\|\le C_m\|N^{m+1}x\|$ and
+$\|[N^m,S]x\|\le K_m\|N^mx\|$.
+If $y$ is orthogonal to $N^m(t+S)\mathcal D_\infty$, skew symmetry
+and $t\ge K_{m+1}+1$ give
+$$
+ \begin{aligned}
+ \|N^{m+1}x\|^2
+ &\le\operatorname{Re}\langle N^m(t+S)x,N^{m+2}x-y\rangle\\
+ &\le(t+C_m)\|N^{m+1}x\|\|N^{m+2}x-y\|.
+ \end{aligned}
+$$
+Take $N^{m+2}x\to y$. Then $N^{m+1}x\to0$.
+Testing against the smooth domain [gives](XuGap/GraphDense.lean) $y=0$.
+
+For a remote generating field of energy order $m$, this density lets
+the inverse $R_t$ of $t+S$ preserve the closed field graph for large $t$.
+For a fixed admissible $u>0$, choose $t\ge u$ separately for each field.
+[Iteration](XuGap/GraphResolvent.lean) of
+$$
+ R_u=R_t+(t-u)R_tR_u,\qquad (t-u)\|R_t\|\le1-u/t<1
+$$
+on both graph coordinates gives a common inverse. The opposite sign
+of $S$ gives its adjoint. Thus $R_u$ commutes with the remote algebra.
+For a remote even smear $B$ the [two graded identities](XuGap/GraphLocality.lean)
+give
+$$
+ [[Q_0,A],B]=0,\qquad
+ \{[Q_0,A],[Q_0,B]\}
+ =[[Q_0^2,A],B]-\{Q_0,[[Q_0,A],B]\}=0 .
+$$
+Only ordinary locality with the generators and their variations,
+and locality of the translation derivative with $B$, enter here.
+
+For coefficients $(1,z)$ and their conjugates on the two chiralities,
+$Q_0^2$ is twice the momentum in direction
+$(1+|z|^2,2\operatorname{Re}z,-2\operatorname{Im}z,1-|z|^2)$.
+The choices $0,1,-1,i$ span the four directions. For $|z|\le1$,
+$\|Q_0P_e\|\le8\sqrt e$. The [full first variation](XuGap/BallColumn.lean)
+enters the odd box before compression. A divided test of box cost $K$
+at transfer $\tau$ contributes at most
+$$
+ \tau^{-1}16\sqrt e\,K\tau^{3/2}=16K e\sqrt{\tau/e}.
+$$
+Write $L$ for the sum of $16K$ over the fixed patches.
+[Centering](XuGap/BallCenter.lean) removes zero transfer.
+At $\tau=e4^{-j}$ the series costs $2Le$. Undoing the average and
+splitting an even contraction $X$ into Hermitian parts gives
+[small_ball](XuGap/BallSmall.lean)
+$$
+ \|P_E(X-\langle\Omega,X\Omega\rangle\,1)P_E\|
+ \le 8L\,Er,\qquad 0<Er\le1 .
+$$
+The separation margin and normalized bump are fixed before $X,E,r$.
+A1, A2 and H1 still require the smooth domain, locality, covariance
+and spectral data of [BallObservation](XuGap/BallObservation.lean) for EvenLocalBand
+on the same net.
+
 ## 3. Dense cyclic family and spectrum
 
 For the cutoff $d=e/4$ the data of **WardBand** give the matrix
