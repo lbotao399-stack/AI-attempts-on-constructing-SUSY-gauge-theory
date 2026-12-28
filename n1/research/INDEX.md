@@ -103,6 +103,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_native_sup_pair_20261228`](mass_gap_native_sup_pair_20261228) | 9 | Native Band pointwise bound, supported kernel and two-root Pair replacement |  |
 | [`n1/research/mass_gap_u01_admitted_spectral_20261228`](mass_gap_u01_admitted_spectral_20261228) | 19 | Actual admitted spectral half-overlap and finite original source integrability |  |
 | [`n1/research/mass_gap_u01_finite_input_20261228`](mass_gap_u01_finite_input_20261228) | 8 | Canonical finite SU(2) adjoint-overlap regulator and original U1 input |  |
+| [`n1/research/mass_gap_u02_original_law_20261228`](mass_gap_u02_original_law_20261228) | 104 | The original finite adjoint-overlap law, with singular sectors and local source identities |  |
 | [`n1/research/november_d04_common_hierarchy_20261202`](november_d04_common_hierarchy_20261202) | 7 | D04 — conditional fixed-volume common graded hierarchy |  |
 | [`n1/research/november_d05_interaction_witness_20261203`](november_d05_interaction_witness_20261203) | 67 | D05 separated gauge–gluino covariance on finite Wilson lattices |  |
 | [`n1/research/november_d06_rotation_recovery_20261203`](november_d06_rotation_recovery_20261203) | 56 | Wilson D06: Local cubic equation-of-motion rotation contact |  |
