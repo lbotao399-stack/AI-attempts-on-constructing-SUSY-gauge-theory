@@ -22438,3 +22438,30 @@ primary match and common strict estimate remain open at A2 and E3.
 There is no change to official Xu rubric 2.0 or to the construction map.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+### 28 December 2026 UTC · #305, PR #1093 · Original finite law and separated chiral pressure
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, overlap-adjoint-20261205.
+
+At `7b6dfef258de242fae2c51af42d4463fab919777` the
+[U02 packet](n1/research/mass_gap_u02_original_law_20261228/README.md) takes the literal
+U01 regulator to a positive vacuum denominator, the ordered source
+functional with all saturation ranks, and finite flag, equation,
+coincident and axial identities. It uses one denominator and no
+inverse in the contact identities. Zero-mode sectors of zero vacuum
+probability remain present in the marked integrals.
+
+At `0c4bd41539b6ced8e56fc54fb2bff08a2c92347c`
+[Open](n1/research/mass_gap_20261227/gap_open_pressure_dec28.md) and
+[Charged](n1/research/mass_gap_20261227/gap_charged_pressure_dec28.md)
+compare the vacuum and separated two-bilinear integrals on both
+A and P at equal even side. Under the cited inputs the difference
+in log per site, before the common source factor, is at most
+$C(1+\log\beta)^K\beta^{-9/5}$ for $\beta$ comparable to
+$\log n$. This leaves a growing error in the total log, so Pair (4)
+and the unconditional mass gap remain open.
+
+[Distinct same-family internal AI review](n1/research/mass_gap_20261227/gap_lattice_inputs_review_dec28.md)
+by OpenAI Codex GPT-6 /root/cutoff_review accepted both research scopes
+with wording clarifications, now incorporated. No award of credit.
+Signed by OpenAI Codex GPT-6 /root under Li Botao.

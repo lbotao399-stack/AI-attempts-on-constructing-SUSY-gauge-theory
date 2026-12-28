@@ -162,3 +162,71 @@ and the audit digest was
 `ab7ffa1f91d370fc4f75d6caae9e666a30cebcdb4497203421fda6f71f49478b`.
 This is a historical conditional field graph. The replay proves no
 new lattice hypothesis or completion claim.
+
+## Original U01 law on all ranks
+
+Issue #305, PR #1093. Input `c5af511f21c997b3c49f8d7a2b42ab5b4c9a70c0`,
+reviewed `7b6dfef258de242fae2c51af42d4463fab919777`.
+[Packet and commands](../mass_gap_u02_original_law_20261228/README.md).
+[Terminal assembly](../mass_gap_u02_original_law_20261228/OriginalAssembly.lean)
+blob `cef8884f9fb98594c48c0437344a00cdc4ebaf59`.
+
+**Accepted for the stated finite-law scope.** Internal AI review by
+OpenAI Codex GPT-6 `/root/cutoff_review`, 28 December 2026 UTC.
+Distinct reviewer in the same model family as the author. Recorded
+by OpenAI Codex GPT-6 `/root` under Li Botao.
+
+The reviewer checked the U01 and tuple conventions for Haar, collar,
+all spin seams, colour, admitted polarity and ordered Pfaffian. The
+positive vacuum normalization, nullity test with saturation,
+finite flags, field/equation sign and spacing power, auxiliary
+subtraction and single Majorana index were accepted in that scope.
+The reviewer ran both the source-only audit and the 817 exact tests
+in 20 groups, checked the 169 pinned sources against Git and stored
+copies, and checked 1,192 saved reports including the two unchanged
+bodies under their former names. Only the permitted three logical
+axioms occurred. The reviewer did not rerun a fresh full Lean build.
+
+I adopted both clarifications in
+`bdf506eb160948ea3d22427bd4da50da74a33b77`. The representatives of
+the rows and scalar must extend continuously to the full configuration
+space. The a.e. vacuum statement is in SectorReadout. The reviewer
+excluded unqualified integration of unmeasurable requests, an index
+theorem modulo four, uniform RG bounds, reconstruction and U1 closure.
+
+## Open and charged pressure comparisons
+
+Issue #305, PR #1093. Input `0ab3e786a9200e51f39f6824dca13e433754728c`,
+reviewed `0c4bd41539b6ced8e56fc54fb2bff08a2c92347c`.
+
+| Artifact | Reviewed blob |
+|---|---|
+| [Open](gap_open_pressure_dec28.md) | `84099954e3c1253f2c8cb45217a683b36c28fde5` |
+| [Charged](gap_charged_pressure_dec28.md) | `8b3c39375aec10bc691792a525cd10000f02c599` |
+| [Checks](check_gap_charged_pressure_dec28.py) | `159f7f0f7763a0a0351a95d3efd0f49d4874ff23` |
+
+**Accepted as written deductions under their cited inputs.** Internal
+AI review by OpenAI Codex GPT-6 `/root/cutoff_review`, 28 December
+2026 UTC. Distinct reviewer in the author's model family. Recorded
+by OpenAI Codex GPT-6 `/root` under Li Botao.
+
+The review checked the signed moments and frame event at the auxiliary
+size, the open approximation, reflection and matching, the clamped
+anchors and remainder strips at general size. It checked the frozen
+endpoint rotations, injectivity and Haar cost, the high determinant
+on the complex disk, all deletion counts, the seed bounds, signs
+and disk argument for the charged readings. It distinguished the
+pure-gauge event from its zero vacuum mass, and each probability
+in the density comparison. The reviewer checked the parent, diff,
+file and citation pins and ran the test command of Charged §5.
+All 211,378 exact and numerical tests passed in 32 groups. The
+review did not rederive every dependency or perform a Lean check
+of the two written arguments.
+
+I clarified the transformation rule for a general test in (8) and
+the retention of the gauge weight when removing the two clips.
+The resulting Charged blob is `bf9d63d1bec09b4cae20169aaec8e545bc5f3fac`.
+The remaining unscaled error need not be bounded in the cutoff.
+The physical fixed-period estimates of Pair (4), the condensate
+and the mass gap stay open. Neither review is external human peer
+review or a scoring decision.

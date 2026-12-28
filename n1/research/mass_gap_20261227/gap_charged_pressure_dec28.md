@@ -204,8 +204,10 @@ function between different topological sectors in this step.
 ## 3. Removing the clip in the presence of the four missing directions
 
 Fix an input in $\mathcal V$. Use the frame of (6), so the links
-are $U^0_e\exp(zY_e)$. All real densities in (8) are unchanged
-by this rotation. Let $A(z)=\Gamma D(z)$ in this frame and set
+are $U^0_e\exp(zY_e)$. This rotation leaves the physical
+coefficients, clip and face products invariant. A general test
+$\psi$ in (8) stays at the original output field. We use only
+an invariant event there in §4. Let $A(z)=\Gamma D(z)$ in this frame and set
 $D_*=C_*\ell^4/\sqrt\beta$, with a sufficiently large fixed $C_*$.
 On a neighborhood of $|z|\le4$ one has a holomorphic extension with
 $$
@@ -363,9 +365,9 @@ $$
 as $n^{-1}\ell+\beta^{-6}+V^{-1}=o(\rho)$.
 Integrating (15) proves (1). In the charged case all fields in
 $E_X$ have exactly four plus zero modes by Pair inputs (5).
-For this same set (8) without clips and (5) with Haar weight in place
-of the clip can be used if one chooses the frozen centers to maximize
-pure gauge mass instead. The threshold in (15) is uniform over the
+For this same set use (8) without clips. In (5) replace
+$C_A\,d\mu_A$ by $d\mu_A$ and choose the frozen centers to maximize
+pure gauge mass, retaining the face weights. The threshold in (15) is uniform over the
 centers, so $E_X$ is unchanged. This gives the additional bound
 $$
      e^{-C V\rho}\ \le\
