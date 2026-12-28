@@ -25,6 +25,7 @@ An anomaly calculation has to use the representations on the same admitted links
 
 ### Choices for matter and the order of limits
 
+* [SQCD one-loop matching](sqcd_matching.md) gives the induced mass and a short-range alternative with zero bare scalar mass, including an interval certificate. [Finite-box stability](sqcd_stability.md) and [the holonomy comparison](sqcd_tubes.md) give signed normalization for the actual matched integrals.
 * [A scalar boundary phase](boundary.md) gives a resonance test and the small-phase law. [Bulk alternatives](massless.md) analyze a bounded Yukawa and a stabilizing scalar potential. [Cubic vacua](cubic_vacua.md) gives sufficient confinement tests, examples with singlets and a baryon obstruction, as well as a mass construction.
 * [Matrix integral](matrix.md) and [compact localization](localization.md) keep all flat backgrounds and their logarithmic cases. [Holonomy](holonomy.md) controls resonant matter on the four-space sequence. [Mass trajectory](mass_trajectory.md) separates a unique Fock vacuum from residual constant squark variables. [Ward limit](ward_limit.md) treats the individual microscopic Ward rows on that weak sequence.
 * At a different scaling, $t$ of order $g/N^2$ for side $N$, matter stays coupled to the four constant matrices. See [coupled matrix estimate](coupled_matrix.md) and [coupled box limit](coupled_box.md). These are finite-box asymptotics.
