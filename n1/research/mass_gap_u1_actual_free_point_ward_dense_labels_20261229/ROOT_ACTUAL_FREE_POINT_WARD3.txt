@@ -1,0 +1,4 @@
+'XuGap.actualFreePointSmear_Q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualFreePointSmear_bar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualFreePointSmear_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+9afd6d6c6c3b9721df2182248acf1568e41f0bf1c64a28d8091c9d63648cfb5a  XuGap/ActualFreePointWard.lean

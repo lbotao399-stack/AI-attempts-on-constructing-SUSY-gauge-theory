@@ -1,0 +1,11 @@
+words [(0, 1), (0, 2), (0, 3), (1, 0), (1, 1), (1, 2), (2, 0), (2, 1), (3, 0), (4, 0)]
+nonzero products 234
+witness ((0, 3), (1, 2), (2, 0), (3, 0), (3, 0)) 288
+zero weight columns 1408
+after None dimension 46
+after (0, 1) dimension 30
+after (2, 1) dimension 14
+after (2, 3) dimension 4
+after (4, 3) dimension 2
+after (1, 5) dimension 1
+PASS

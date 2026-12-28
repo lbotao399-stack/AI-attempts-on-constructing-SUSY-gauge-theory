@@ -1,0 +1,14 @@
+layer 2 diagonal 6 strictly smaller 0
+layer 3 diagonal 14 strictly smaller 1
+layer 4 diagonal 30 strictly smaller 5
+layer 5 diagonal 62 strictly smaller 18
+layer 6 diagonal 126 strictly smaller 55
+layer 7 diagonal 254 strictly smaller 154
+layer 8 diagonal 510 strictly smaller 408
+layer 9 diagonal 1022 strictly smaller 1042
+layer 10 diagonal 2046 strictly smaller 2593
+layer 11 diagonal 4094 strictly smaller 6331
+layer 12 diagonal 8190 strictly smaller 15236
+rational ranks 154 pivots 16354 off diagonal 25843
+broken endpoint control 5 of 6
+PASS

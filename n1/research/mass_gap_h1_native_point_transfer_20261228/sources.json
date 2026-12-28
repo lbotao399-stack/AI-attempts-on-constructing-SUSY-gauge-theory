@@ -64,6 +64,33 @@
     "prints": 7,
     "sha256": "68f650ae6afa81899b3c5cac43159b1073526dde3b0fcd0899cb65d0439a8765"
   },
+  "D4Bridge.BasisOrbits": {
+    "imports": [
+      "D4Bridge.CountableOrbitGap",
+      "XuGap.TensorLaw"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/BasisOrbits.lean",
+    "prints": 4,
+    "sha256": "a246f2f6f0bdcbb2d4fbd7dd983952ce1559a8c6563571dde8dacc803072facf"
+  },
+  "D4Bridge.BasisPolynomials": {
+    "imports": [
+      "D4Bridge.BasisReadings",
+      "D4Bridge.CountableShears"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/BasisPolynomials.lean",
+    "prints": 2,
+    "sha256": "7db190c0cea1b88a0c0fa91daf3591e10fa5b66d03a91c810317089f3fee2628"
+  },
+  "D4Bridge.BasisReadings": {
+    "imports": [
+      "D4Bridge.BasisOrbits",
+      "D4Bridge.UniqueLorentz"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/BasisReadings.lean",
+    "prints": 3,
+    "sha256": "463dc89cfb8cac578823daaee7acade248af351c25e34e899052085eefa564e2"
+  },
   "D4Bridge.BlockRead": {
     "imports": [
       "D4Bridge.Density",
@@ -188,6 +215,14 @@
     "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/ChartLocality.lean",
     "prints": 3,
     "sha256": "b861c6f057da846787015b9e6a4aac407fc323239afcf50ab8c7ed60aa90a0ff"
+  },
+  "D4Bridge.ChartNames": {
+    "imports": [
+      "D4Bridge.MeasuredNames"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/ChartNames.lean",
+    "prints": 2,
+    "sha256": "09cb007776808ac9f821330c8ce2987e2f4f370b16d2a0b245439d47137d9048"
   },
   "D4Bridge.ChartOrigin": {
     "imports": [
@@ -316,6 +351,26 @@
     "prints": 1,
     "sha256": "160564cc1dd517cc51762910448c1220211c33c36541b4cb65d1108b2863e4ae"
   },
+  "D4Bridge.ContinuumCircles": {
+    "imports": [
+      "XuGap.ContinuumGap",
+      "D4Bridge.CountableOrbitGap"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/ContinuumCircles.lean",
+    "prints": 1,
+    "sha256": "d8bcfbcbd7f8db0a6730bb5b1483627fe1b9b30b6716219606530002cd2804f8"
+  },
+  "D4Bridge.ContinuumCurrentGap": {
+    "imports": [
+      "D4Bridge.ContinuumCircles",
+      "D4Bridge.CurrentProfile",
+      "D4Bridge.DetectedSpectators",
+      "D4Bridge.BasisPolynomials"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/ContinuumCurrentGap.lean",
+    "prints": 1,
+    "sha256": "6bbc258d161a327b7ff525f68b5e3d45482f6dba45044d71252d8213de9329f1"
+  },
   "D4Bridge.CornerDetection": {
     "imports": [
       "XuGap.SliceAlgebra",
@@ -441,6 +496,25 @@
     "prints": 2,
     "sha256": "b0b1f5de4dac4508e6b46c6cd8d75af29443852d15f95faaca2770a35bc7117c"
   },
+  "D4Bridge.CurrentNormalization": {
+    "imports": [
+      "D4Bridge.FixedNormalization",
+      "XuGap.TranslationLimit"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/CurrentNormalization.lean",
+    "prints": 3,
+    "sha256": "c2b1a57eff495efe38eaba61aefe99c5f08205b2d68309fa2b0ecd119f242661"
+  },
+  "D4Bridge.CurrentProfile": {
+    "imports": [
+      "D4Bridge.SlotMeasurements",
+      "D4Bridge.CurrentNormalization",
+      "XuGap.TranslationProfiles"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/CurrentProfile.lean",
+    "prints": 3,
+    "sha256": "85b4df751ea1e5c19b632d0386e2915ab70b0d239002ea9f6868cfdee30e2dc4"
+  },
   "D4Bridge.CurrentReality": {
     "imports": [
       "D4Bridge.CurrentStress"
@@ -482,6 +556,15 @@
     "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/Density.lean",
     "prints": 2,
     "sha256": "c7a58e6f28cba68849507a00def804793d7dd3c3d5b1c1748a2a84b33f53eeee"
+  },
+  "D4Bridge.DetectedSpectators": {
+    "imports": [
+      "D4Bridge.SlotMeasurements",
+      "XuGap.SmoothSpectators"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/DetectedSpectators.lean",
+    "prints": 2,
+    "sha256": "89bbb9f3fbc9c568c8518bb390ab229d5cccc56d73fc1658c0509ef3e8841189"
   },
   "D4Bridge.DiagonalGap": {
     "imports": [
@@ -813,6 +896,14 @@
     "prints": 2,
     "sha256": "0864bb190fb2a9421de87988e0f5249d7d156acdf01327420bcd230324fc6ce8"
   },
+  "D4Bridge.FrameUniqueness": {
+    "imports": [
+      "D4Bridge.MeasuredFrame"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/FrameUniqueness.lean",
+    "prints": 3,
+    "sha256": "8f24b90426cc26a0c6130be37e1dc0d1525b0eabc86883cc654a15d5c259df15"
+  },
   "D4Bridge.FutureMesh": {
     "imports": [
       "XuGap.MeshLimit",
@@ -889,6 +980,14 @@
     "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/InputTable.lean",
     "prints": 5,
     "sha256": "db3b8108574a2b36a99bbe38e4552dcba714e01667f7522a7f1620a859524f6d"
+  },
+  "D4Bridge.InvolutionTests": {
+    "imports": [
+      "D4Bridge.PointInvolution"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/InvolutionTests.lean",
+    "prints": 2,
+    "sha256": "193b85f711514d55adaae8085c5c0dcf230ac2b3fc7bb61dae91768279ef47ef"
   },
   "D4Bridge.JointBox": {
     "imports": [
@@ -1038,6 +1137,15 @@
     "prints": 1,
     "sha256": "c1522a1a786fdaa5615d91794ec9a2214952be0037b34e841589eced2dced7fb"
   },
+  "D4Bridge.MeasuredContinuumGap": {
+    "imports": [
+      "D4Bridge.FrameUniqueness",
+      "D4Bridge.ContinuumCurrentGap"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/MeasuredContinuumGap.lean",
+    "prints": 1,
+    "sha256": "c56b38aaa917870638f7c5ecdad238a6583e1653d80b62cfa557207b2e435ede"
+  },
   "D4Bridge.MeasuredDifferences": {
     "imports": [
       "D4Bridge.PhysicalStress"
@@ -1045,6 +1153,45 @@
     "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/MeasuredDifferences.lean",
     "prints": 1,
     "sha256": "dbf669b978a6c97c20c70ec3618c04164343a9a4c2e52bddf028ea4504f15df5"
+  },
+  "D4Bridge.MeasuredFrame": {
+    "imports": [
+      "D4Bridge.MeasuredQuartic",
+      "D4Bridge.BasisPolynomials",
+      "D4Bridge.ThreeTransforms"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/MeasuredFrame.lean",
+    "prints": 4,
+    "sha256": "9e8b9510c36ff71021a3650e69180990835b66d45206a2782567af46a05a19f0"
+  },
+  "D4Bridge.MeasuredLorentz": {
+    "imports": [
+      "D4Bridge.InvolutionTests",
+      "D4Bridge.SlotMeasurements",
+      "D4Bridge.PointCharges",
+      "XuGap.PointParity"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/MeasuredLorentz.lean",
+    "prints": 2,
+    "sha256": "f11c9c6264fb4ed0d5ec6ab2edec143f95ebdf2ab2aa370d54d22f3d843a76e7"
+  },
+  "D4Bridge.MeasuredNames": {
+    "imports": [
+      "D4Bridge.PointLabels",
+      "XuGap.FieldNames",
+      "XuGap.ParityMix"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/MeasuredNames.lean",
+    "prints": 1,
+    "sha256": "f5bf69f0fc90bab2c3f7d3f1216616927433c8c5f9ff58f487f0d98d3ee01abc"
+  },
+  "D4Bridge.MeasuredQuartic": {
+    "imports": [
+      "D4Bridge.QuarticAction"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/MeasuredQuartic.lean",
+    "prints": 3,
+    "sha256": "09f424b257220caf81b393abf1eef9aed56f81ff82071e0af2d695e805af9786"
   },
   "D4Bridge.MeasuredSplit": {
     "imports": [
@@ -1396,6 +1543,14 @@
     "prints": 3,
     "sha256": "2c7521a4e28fbb0308d31619e9cd47ad83a3d76d4f959c14bda04b6ea5839a95"
   },
+  "D4Bridge.PointInvolution": {
+    "imports": [
+      "D4Bridge.PointAction"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/PointInvolution.lean",
+    "prints": 3,
+    "sha256": "ceddc49caba8b2a771fe4d56753cc95221b1cd2cc8959193bcdafda2e1f30bef"
+  },
   "D4Bridge.PointLabelGap": {
     "imports": [
       "D4Bridge.CurrentMeasurementGap",
@@ -1517,6 +1672,16 @@
     "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/QuadraticCover.lean",
     "prints": 1,
     "sha256": "e7eaf29cc934e689b685ed7ec1587c974d528eaeb3d86649f777e21db9a62741"
+  },
+  "D4Bridge.QuarticAction": {
+    "imports": [
+      "D4Bridge.BasisReadings",
+      "D4Bridge.LineTensor",
+      "XuGap.SpecialTensor"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/QuarticAction.lean",
+    "prints": 3,
+    "sha256": "acc5b8bea894d9c3a63ff6a1f1f471d5e62fdb20112818696e625e8c2bfbf5e2"
   },
   "D4Bridge.RapidRows": {
     "imports": [
@@ -2162,6 +2327,15 @@
     "prints": 3,
     "sha256": "9bf6622a678928513ff07eb58844f0c5a980776f45d1f86b540b36a172597cd4"
   },
+  "D4Bridge.SlotMeasurements": {
+    "imports": [
+      "D4Bridge.ChartNames",
+      "XuGap.DetectParity"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/SlotMeasurements.lean",
+    "prints": 3,
+    "sha256": "66edee1b44bc077b8d8f5104aa0e0a897db430d150ad9e4335c436e5e59a0255"
+  },
   "D4Bridge.SmoothGraph": {
     "imports": [
       "XuGap.SmoothDomain"
@@ -2476,6 +2650,14 @@
     "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/UniformOrbit.lean",
     "prints": 2,
     "sha256": "94790a12e8367e50f99a803ecae03b0f5b66f25e7a3175b14d2c1bee4587c005"
+  },
+  "D4Bridge.UniqueLorentz": {
+    "imports": [
+      "D4Bridge.MeasuredLorentz"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/UniqueLorentz.lean",
+    "prints": 4,
+    "sha256": "08c47ecf6d46b06d3fde3bd5d5d9c301b11a32426659bc8ab7c5760a355f7efa"
   },
   "D4Bridge.UpperSpin": {
     "imports": [

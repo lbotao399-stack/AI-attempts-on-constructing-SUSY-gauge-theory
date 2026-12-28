@@ -1,0 +1,8 @@
+'XuGap.ActualRawPointMultiplet.mem_null' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRawPointMultiplet.null_Q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRawPointMultiplet.null_bar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRawPointMultiplet.null_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRawPointMultiplet.quotientSmear_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRawPointMultiplet.quotient_detects' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRawPointMultiplet.faithful' depends on axioms: [propext, Classical.choice, Quot.sound]
+7cd8ad4522de5a8571b8f95f56ec9b18bc0ba36dead902e815fa2e91ae54fa59  XuGap/ActualRawPointMultiplet.lean

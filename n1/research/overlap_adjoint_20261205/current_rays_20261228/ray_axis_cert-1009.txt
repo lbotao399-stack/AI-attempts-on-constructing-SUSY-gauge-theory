@@ -1,0 +1,1 @@
+prime 1009 axis 14 14 10 monomials 358 samples 218 rank 218

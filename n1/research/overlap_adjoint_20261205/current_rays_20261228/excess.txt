@@ -1,0 +1,17 @@
+0 1 2 6 14 lower 15 sign 0
+1 2 7 22 59 lower 121 sign 0
+2 1 8 29 94 lower 222 sign 10
+3 3 16 68 222 lower 846 sign 24
+4 3 20 91 324 lower 1382 sign 49
+5 1 14 71 296 lower 1045 sign 32
+6 4 31 160 638 lower 3145 sign 82
+7 6 44 235 958 lower 5257 sign 99
+8 4 41 228 1009 lower 5025 sign 96
+9 1 22 145 728 lower 2718 sign 57
+10 5 56 339 1598 lower 8416 sign 163
+11 10 90 550 2546 lower 15533 sign 268
+12 10 100 626 3004 lower 17962 sign 313
+13 5 74 501 2608 lower 13201 sign 235
+14 1 32 275 1618 lower 5890 sign 129
+pivots lower ungraded 19676 80778 1557
+PASS

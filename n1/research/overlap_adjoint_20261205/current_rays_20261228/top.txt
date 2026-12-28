@@ -1,0 +1,13 @@
+closed quadratic expressions 55 lower 2 seven -6 nine 18
+lost triangularity 40
+low 3 next 4 blocks 5 pivots 31 off 0
+low 3 next 5 blocks 12 pivots 777 off 113
+low 3 next 6 blocks 21 pivots 14232 off 6365
+low 3 next 7 blocks 9 pivots 5900 off 2184
+low 4 next 5 blocks 6 pivots 63 off 0
+low 4 next 6 blocks 14 pivots 1849 off 0
+low 4 next 7 blocks 9 pivots 5900 off 30
+low 5 next 6 blocks 7 pivots 127 off 0
+low 5 next 7 blocks 6 pivots 537 off 0
+total pivots 29416
+PASS

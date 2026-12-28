@@ -1,0 +1,12 @@
+xy,r 14 14 10 axis 358
+products lower 218
+xy,r 15 13 10 axis 336
+products lower 207
+xy,r 16 12 10 axis 285
+products lower 175
+xy,r 17 11 10 axis 214
+products lower 134
+xy,r 18 10 10 axis 143
+products lower 88
+xy,r 19 9 10 axis 79
+products lower 50

@@ -1,0 +1,5 @@
+signed cofactor comparisons and unsigned errors 19964 354
+pairs exceptional opposite 661650 9801 4852
+triangular lifts and larger terms 2558 16463
+singular false pivot caught 14
+PASS

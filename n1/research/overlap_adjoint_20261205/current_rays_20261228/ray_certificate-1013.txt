@@ -1,0 +1,7 @@
+shape 14 14 11 2 83
+prime 1013 length 11 blocks 20 rows 376 entries aea5fc331db5d293f28e754b2c69e422b5585b01ffb73b8812aa565587261b63
+length 11 domain 58 lower 58 kernel upper 0
+shape 14 14 10 83 489
+prime 1013 length 10 blocks 1231 rows 10451 entries 8d9c8852f9228c484a341d26fe8f2c2388cad76e9048eebd907935c9068695bc
+length 10 domain 2247 lower 1971 kernel upper 276
+central upper 218

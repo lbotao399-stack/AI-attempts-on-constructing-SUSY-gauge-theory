@@ -1229,5 +1229,138 @@
         "blob_sha": "d5d292d724e4052b85ffb6757636d48fd2790825"
       }
     }
+  },
+  {
+    "atom": "H1.C3",
+    "previous": "3/4",
+    "new": {
+      "grade": "1",
+      "basis": "Actual same-chart normalized unit/positive-weight even mean calibration, same literal even parent both Q/bar strict variation and original TimelikeEven.shell. Actual two literal chiral curl hands, true interior/null cone projection, exact shell dyadic head/tail and absolute vacuum scaling produce Eq11. Conditional on named A1/A2/A3/B3/C2 common source; no independent hStrict, unrelated center, or additional chart selection.",
+      "remaining": "",
+      "evidence": [
+        {
+          "path": "n1/research/mass_gap_formal_20261227/XuGap/AlignedSpin.lean",
+          "commit": "f79c4a622b62b55f03f20207e1eccaf26c5430c6",
+          "blob_sha": "1b4f9e4d33d64e188c700e1ae86a003ad3f4684e"
+        },
+        {
+          "path": "n1/research/mass_gap_formal_20261227/XuGap/CenteredSite.lean",
+          "commit": "f79c4a622b62b55f03f20207e1eccaf26c5430c6",
+          "blob_sha": "4308eceb2e45bfe2c80d934f9cc4bb8dc0fde24b"
+        },
+        {
+          "path": "n1/research/mass_gap_formal_20261227/XuGap/ChargeFrame.lean",
+          "commit": "f79c4a622b62b55f03f20207e1eccaf26c5430c6",
+          "blob_sha": "780b7f1442aaee50c81454745a909a0e2ff0f44b"
+        },
+        {
+          "path": "n1/research/mass_gap_formal_20261227/XuGap/ChartTrajectory.lean",
+          "commit": "f79c4a622b62b55f03f20207e1eccaf26c5430c6",
+          "blob_sha": "689d5b24d554557b84ef0a01327e361c01f32273"
+        },
+        {
+          "path": "n1/research/mass_gap_formal_20261227/XuGap/EvenOrbit.lean",
+          "commit": "f79c4a622b62b55f03f20207e1eccaf26c5430c6",
+          "blob_sha": "da7ea465567990524d67e28288dfbb77dc3d5791"
+        },
+        {
+          "path": "n1/research/mass_gap_formal_20261227/XuGap/EvenTypes.lean",
+          "commit": "f79c4a622b62b55f03f20207e1eccaf26c5430c6",
+          "blob_sha": "2403d5885b3876df385a80f325285d6eda9561dd"
+        },
+        {
+          "path": "n1/research/mass_gap_formal_20261227/XuGap/PhysicalEvenFamily.lean",
+          "commit": "f79c4a622b62b55f03f20207e1eccaf26c5430c6",
+          "blob_sha": "4ddc206b930efbf0c18f54103d6cde7bfa5ebe08"
+        },
+        {
+          "path": "n1/research/mass_gap_formal_20261227/XuGap/PhysicalEvenShell.lean",
+          "commit": "f79c4a622b62b55f03f20207e1eccaf26c5430c6",
+          "blob_sha": "eb7c5cbe66758deeb0cb16774a03b0a795b4d932"
+        },
+        {
+          "path": "n1/research/mass_gap_formal_20261227/XuGap/PhysicalTimelike.lean",
+          "commit": "f79c4a622b62b55f03f20207e1eccaf26c5430c6",
+          "blob_sha": "a4fd59eea106fb721e6c7a68da263bbc69a99323"
+        },
+        {
+          "path": "n1/research/mass_gap_formal_20261227/XuGap/RootedGradient.lean",
+          "commit": "f79c4a622b62b55f03f20207e1eccaf26c5430c6",
+          "blob_sha": "c39928d8a511b5289c34a334f7154d79fa1ace37"
+        },
+        {
+          "path": "n1/research/mass_gap_formal_20261227/XuGap/ShellEstimate.lean",
+          "commit": "f79c4a622b62b55f03f20207e1eccaf26c5430c6",
+          "blob_sha": "8c0d264cb4c7d1da96c6ea4565d1cf9d2753989f"
+        },
+        {
+          "path": "n1/research/mass_gap_formal_20261227/XuGap/TimelikeEven.lean",
+          "commit": "f79c4a622b62b55f03f20207e1eccaf26c5430c6",
+          "blob_sha": "4ccfcc15fdc25f2a29db6c1af69ff0656899ecba"
+        },
+        {
+          "path": "n1/research/mass_gap_formal_20261227/XuGap/WeightVacuum.lean",
+          "commit": "f79c4a622b62b55f03f20207e1eccaf26c5430c6",
+          "blob_sha": "7ce8f380f71c3e18db9bcdccb3658c89fc652013"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/CurlCore.lean",
+          "commit": "f79c4a622b62b55f03f20207e1eccaf26c5430c6",
+          "blob_sha": "909f6a01ddb6ea9d77464fcbf4f05ac5bcc96912"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/ForwardProfile.lean",
+          "commit": "f79c4a622b62b55f03f20207e1eccaf26c5430c6",
+          "blob_sha": "1ee4595351cc8d8f03ae1f3614e059fb13ef3a6f"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/OddComponent.lean",
+          "commit": "f79c4a622b62b55f03f20207e1eccaf26c5430c6",
+          "blob_sha": "fa0bed97c3fbd9644646333832b1fd3a3f13c09c"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/OddCriterion.lean",
+          "commit": "f79c4a622b62b55f03f20207e1eccaf26c5430c6",
+          "blob_sha": "b34211b937843071ab8386472555809c70bf5e6d"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/PhysicalCap.lean",
+          "commit": "f79c4a622b62b55f03f20207e1eccaf26c5430c6",
+          "blob_sha": "151e732690fda394f968a30eb3332917b4d929b6"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/ShellVacuum.lean",
+          "commit": "f79c4a622b62b55f03f20207e1eccaf26c5430c6",
+          "blob_sha": "6f64b75870ed75ae0d9c5af231a6a1b02a77b39b"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_C3_same_chart_strict_even_vacuum_review_20261229/PR1372-H1-C3-even-calibration-and-strict-vacuum-945-dec28.md",
+          "commit": "f79c4a622b62b55f03f20207e1eccaf26c5430c6",
+          "blob_sha": "1d2381fbf85d46dd170c24ce1f3b370dd09cb5f7"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_C3_same_chart_strict_even_vacuum_review_20261229/SOURCE_BLOBS.tsv",
+          "commit": "f79c4a622b62b55f03f20207e1eccaf26c5430c6",
+          "blob_sha": "44c28d3b92b2554951c1ec712e4b76a139e91e5b"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_C3_same_chart_strict_even_vacuum_review_20261229/H1-C3-frozen-criterion-independent-full-connector-review-944math-dec28.md",
+          "commit": "f79c4a622b62b55f03f20207e1eccaf26c5430c6",
+          "blob_sha": "a749aea4865c58cf31e50749e7a5af22627b1f9a"
+        }
+      ]
+    },
+    "review": {
+      "id": "H1-C3-same-chart-even-strict-vacuum-944math-20261228T2233Z",
+      "date": "2026-12-28",
+      "author": "Original H1 authors and native point supplement Shaoyang Guo/GPT-6.3 Astra; source review OpenAI Dot /root/945_scope_review",
+      "reviewer": "OpenAI Dot /root/944_ward_math",
+      "scope": "Independent exact frozen criterion full ACCEPT: original even calibration, actual literal strict timelike shell to full vacuum Eq11 with correct parity and true null-cone, named original upstream actual rooted shell source remains B3/C2. Actual physical lattice U1 and terminal not paid. 19 exact checked source blobs, root source locks and prior author fresh trust-zero proof.",
+      "receipt": {
+        "path": "n1/research/mass_gap_h1_C3_same_chart_strict_even_vacuum_review_20261229/H1-C3-frozen-criterion-independent-full-connector-review-944math-dec28.md",
+        "commit": "f79c4a622b62b55f03f20207e1eccaf26c5430c6",
+        "blob_sha": "a749aea4865c58cf31e50749e7a5af22627b1f9a"
+      }
+    }
   }
 ]

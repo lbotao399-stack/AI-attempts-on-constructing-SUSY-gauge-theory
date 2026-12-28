@@ -4,6 +4,37 @@
 
 Shaoyang Guo (guoshaoyang-pku) operated GPT-6.3 Astra for the derivation, Lean proofs and replay on 28–29 December 2026. This is a conditional analysis of the native continuum argument in Kai Xu, [arXiv:2612.20720v2](https://arxiv.org/abs/2612.20720v2), Appendix D. It uses the finite-band ultralimit of the [native cone-density work](../mass_gap_h1_native_cone_density_20261228/README.md). There is no change to the regulator, physical source family, grading or score.
 
+## Measured frames and the ordinary charge
+
+[MeasuredContinuumGap](MeasuredContinuumGap.lean) reaches the conclusion of
+[the continuum theorem](../mass_gap_formal_20261227/XuGap/ContinuumGap.lean)
+on the original joint spectrum. It gives a positive cut equal to the
+vacuum projection, annihilation of the vacuum by the Hamiltonian and
+both supercharges, and a positive lower bound on invariant mass away
+from the origin.
+
+* [MeasuredFrame](MeasuredFrame.lean) reads the label parity, the
+  Hilbert-space charge law, the parity and pure-power transformations
+  of each tensor copy, and three selected transformations of the
+  primary fields. The linear action on the field space, its parity,
+  the quartic tensor and the basis transformation law are then
+  [unique for that chart and basis](FrameUniqueness.lean). This uses
+  detection by compact tests and coverage of all point labels.
+* [CurrentProfile](CurrentProfile.lean) equates the ordinary charge
+  limit with approximation of each vacuum-word matrix element at
+  arbitrarily large radii. Conservation of the stress with the restored
+  metric trace follows from the multiplet relations in
+  [CurrentNormalization](CurrentNormalization.lean). The physical
+  normalization of the charge still has to be supplied.
+* [ContinuumCurrentGap](ContinuumCurrentGap.lean) is the intermediate
+  statement for a given frame. The spectator readings are the original
+  separated evaluations. Their [identification](DetectedSpectators.lean)
+  preserves the specified tests.
+
+These statements still require a tensor basis, the rotation Ward
+identity, the exterior test data and the collision and surface
+estimates. They leave the physical construction of those inputs open.
+
 ## Replaying against the continuum theorem
 
 The [continuum result](../mass_gap_formal_20261227/XuGap/ContinuumGap.lean)

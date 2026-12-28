@@ -1,0 +1,8 @@
+N r h 28 10 0 center 14288 2247 58 neighbor 13968 2267 41
+N r h 28 10 1 center 30340 1485 0 neighbor 27965 1325 0
+N r h 28 10 2 center 14171 46 0 neighbor 12972 90 0
+N r h 28 10 3 center 1764 0 0 neighbor 1404 0 0
+N r h 32 14 0 center 0 0 0 neighbor 0 0 0
+N r h 32 14 1 center 0 0 0 neighbor 0 0 0
+N r h 22 8 0 center 2893 1036 120 neighbor 2795 961 90
+N r h 22 8 1 center 9000 1266 19 neighbor 8054 1072 0

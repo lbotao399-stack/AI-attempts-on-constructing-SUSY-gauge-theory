@@ -1,0 +1,5 @@
+layers 0..32 scalar 6732 curl 67320 gradient 35640
+paired scalar ranks through 64 OK
+exceptional linear one-form at 5/2 detected
+target costs strictly beyond constant monomials 170482
+PASS

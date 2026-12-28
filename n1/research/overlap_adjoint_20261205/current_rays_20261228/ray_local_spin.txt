@@ -1,0 +1,2 @@
+x y r w n 10 3 6 3 672 ranks 451 221 bound 0
+x y r w n 10 3 6 5 58 ranks 40 18 bound 0

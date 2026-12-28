@@ -1,0 +1,10 @@
+spin 1 exchange 9 last coefficient degree 3 image 15
+spin 2 exchange 15 last coefficient degree 4 image 28
+spin 3 exchange 21 last coefficient degree 5 image 45
+spin 4 exchange 27 last coefficient degree 6 image 66
+spin 5 exchange 33 last coefficient degree 7 image 91
+spin 6 exchange 39 last coefficient degree 8 image 120
+spin 7 exchange 45 last coefficient degree 9 image 153
+spin 8 exchange 51 last coefficient degree 10 image 190
+primes 1009 65521 exact sequences 60 total middle dimension 13010
+PASS

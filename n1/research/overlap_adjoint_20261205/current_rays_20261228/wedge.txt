@@ -1,0 +1,8 @@
+wedge characteristic 65521
+length 11 domain 58 active [(2, 6), (3, 2), (4, 4), (5, 8)] read 376 pivots 58
+pivot digest 04ee45310539c3a94a269f4e81505e0dcc5d6633ef74e236539a79a70599d8e4
+length 10 domain 2247 active [(2, 136), (3, 234), (4, 494), (5, 367)] read 10451 pivots 1971
+pivot digest 5bdfaf7eb646e4a7b8c92cef1130e4e49abf0649b6fead2fddd1740506958494
+joint rational inverses 4952
+cohomology upper 218
+PASS

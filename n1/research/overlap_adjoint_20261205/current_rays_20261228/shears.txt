@@ -1,0 +1,5 @@
+Cartan and square 7280 wrong curl factor failures 3640
+color replacements 720 ungraded failures 125
+orders 0..64 scalar 2144 one-form 4290
+omitted cotangent term at order zero 0 of 2
+PASS

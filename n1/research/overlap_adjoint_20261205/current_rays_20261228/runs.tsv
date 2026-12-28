@@ -1,0 +1,25 @@
+script	arguments	output
+ray_count.py	-	ray_count.txt
+ray_colors.py	-	ray_colors.txt
+ray_ten_one.py	-	ray_ten_one.txt
+ray_local_packed.py	-	ray_local_packed.txt
+ray_local_spin.py	-	ray_local_spin.txt
+ray_local_spin.py	8,4,6,5 8,4,6,3 8,4,6,1	ray_local_spin-8_4_6_5-8_4_6_3-8_4_6_1.txt
+ray_local_spin.py	7,5,6,5 7,5,6,3 7,5,6,1	ray_local_spin-7_5_6_5-7_5_6_3-7_5_6_1.txt
+ray_certificate.py	1009	ray_certificate-1009.txt
+ray_certificate.py	1013	ray_certificate-1013.txt
+ray_axis_cert.py	1009	ray_axis_cert-1009.txt
+ray_axis_cert.py	1013	ray_axis_cert-1013.txt
+ray_axis.py	-	ray_axis.txt
+wedge.py	-	wedge.txt
+spin.py	-	spin.txt
+minimum.py	-	minimum.txt
+pencil.py	-	pencil.txt
+harmonics.py	-	harmonics.txt
+rows.py	-	rows.txt
+minimum_check.py	-	minimum_check.txt
+top.py	-	top.txt
+shears.py	-	shears.txt
+ratios.py	-	ratios.txt
+excess.py	-	excess.txt
+cubic.py	-	cubic.txt

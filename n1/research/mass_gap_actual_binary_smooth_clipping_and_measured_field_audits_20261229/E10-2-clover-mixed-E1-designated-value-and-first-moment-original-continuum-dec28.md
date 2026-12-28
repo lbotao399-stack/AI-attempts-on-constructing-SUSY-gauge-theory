@@ -1,0 +1,86 @@
+# Original E1 and one independent clover: normalized mixed value and first moment
+
+Research-only candidate after main 0573e095d41e2575b8ecd7255c68ade9a4218020. Same physical massless four-axis AP overlap, original normalization, phase, every saturation, fixed selected period then period limit, common delayed prescription and all actual graph/source hypotheses of the cited notes. No use of another fitted measure. No grade.
+
+Source pins:
+- Curvature (2)–(5), (9)–(11), §7, overlap_completed_curvature_dec28.md blob 7d10592356da699c89551b909406a988027e417d.
+- Deletion (1), overlap_retained_deletion_dec28.md blob 7ca6b569683ff28e9a5744b371f5eec95c9c5f27.
+- Modulus (1)–(3), §3, overlap_absolute_modulus_dec27.md blob 64b90e0074fa9b9a95203aedb9696c237441f2.
+- CPairs (1), (3), (6)–(8), overlap_local_ward_curvature_pairs_dec28.md blob d822a111342b8fb3abadd5dc4c1e28337bb57624.
+- Moments (1)–(3), overlap_spectrum_moments_dec25.md blob 3ba214df5fb8784b392252b6ff4ea6bbcd7d7dc8.
+- Two faces §§1–4, especially (3), overlap_slice_gaussian_dec23.md blob c920957dcf576c378a5e22941f9d35d52ec70686.
+- Ward mass symbol (2), overlap_ward_mass_symbol_dec28.md blob 9db9c35f2e7b8fbd1d67d51eaeb2e98cf2aa3c81.
+- Current (1)–(3), overlap_joint_currents_curvature_dec28.md blob 4c3c8af31f9a9cb92cc69ed726e386abb620a015.
+- Designated (1)–(7), overlap_completed_designated_dec28.md blob d6ff61d0e6aea0ba98b254749cbf60b75dc095aa.
+- Near (1)–(8), overlap_local_ward_incidence_dec28.md blob 39dcf4cad175eddb0bda9a7dcb317680d38b5183.
+- WardLimits (2), (3), (11), (12), overlap_local_ward_limits_dec28.md blob 09e40adbad22748f243e378db158a8379f133ea9.
+- WardMeasured §1, overlap_gap_ward_measured_dec27.md blob c764b5046916274e977075e67ae988b315510e36.
+
+## 1. Ordinary designated endpoint: actual nonzero continuum contact
+
+Let a be the microscopic spacing, A_line the positive translation coefficient of Modulus (1), κ_J its conversion constant, and d_N=g sqrt(a) Z_N/(h_N t_N). In this note κ_p is instead the strictly positive clover variance. Do not confuse these constants. Modulus (5),(6),§3 proves the inner limit of 4 d_N² at every sufficiently large selected period d, then its outer limit A_line/|κ_J|². Since d_N is positive on this selected orientation,
+    2 lim_d lim_N d_N = sqrt(A_line)/|κ_J|.
+This strengthens the mere lower bound used in Curvature §6.
+
+Take the original designated single fixed-positive six-run ordinary label j, one independent even clover i, U=Z_N E1 with plus output, and a common smooth compact profile on original joint tests. Fixed graph W has actual shared variables, identical repeated paths, positive physical widths. The two corner colors are kept. Curvature (2),(3) gives the additional displayed number on the exact complement, not a product of independently sampled rows. Its literal local value is the sum of centered and direct terms in Deletion(1); no inverse on singular D. Curvature(10),(11) gives the (source-order) mixed diagonal in the continuum:
+    (sqrt(A_line)/|κ_J|) κ_p' gamma_rho' gamma_sigma' P_+ C^-1
+ times the integral of the three tests on x_U = x_j = x_i = x, in the cell intersection. Keep inverse color metric and the actual straight corner connector if corners agree in coordinates 3,1,4, zero otherwise. Equal corner gives identity. Return (U,j) to the specified odd order; in field order the common minus conversion for two odd letters applies. Multiply by the physical current modulus |κ_J|/sqrt(A_line) if that is the reader used; the resulting coefficient is κ_p' with the phase of Line, not a new fit.
+
+This computation holds on the same admissible additional labels and fixed retained physical complement to which Curvature (3), §5 and CPairs/WardMeasured apply. The diagonal acts jointly on the actual test and shared graph; the coefficient is bounded already before cutoff limit. Thus use the actual convergent complement at a fixed retained level first, then the usual delayed profile and graph truncation. No divergent multiplier against a slow complement error. For bounded sampled profiles without a prescribed convergence do not assert quadrature; smooth profiles or the literal completed row norm approximations suffice. Near (3) kills the zero-order contact exactly on every cutoff and its inverse (4),(5) restores this same coherent coefficient on the restricted list. No change in the Ward current replacement. The divergent calibration scale β_N(U_*) is different: (12) of Curvature still rules out an unsubtracted bounded raw limit in that scale.
+
+## 2. One equation endpoint, divided Taylor difference: exact first moment before limit
+
+Now j is the corresponding fixed-positive six-run Eq label. Keep the direct transported Eq value D_L exact or its degree-zero Taylor action in the smooth physical x_U argument exactly as in Designated (6). Curvature (2) says the additional mixed clover contact for the latter reading is the local number with test (x_U-av)^μ ∂_{x_U,μ}Phi at the diagonal. It is not the zeroth Eq number. Its sign is plus for this positive difference; no sign on moving even i.
+
+After the actual common-terminal Haar projection, the outside site price a²/3 multiplies the original local Eq a^{3/2} column, with h(v)=F_{p'}(v)/g, and physical u^T has 2 Z_N/(h_N t_N) gamma(F(o)) P_+. Deletion(1) gives D_{o v} C^-1 on this direct arm. In a common local lift put z=o-v in bond units. The additional physical displacement is a z^μ, so the total price is exactly
+    (2 Z_N g/(h_N t_N)) a^{3/2} a² a/3
+       = (2 d_N/3) a⁴.
+The remaining local spin tensor is
+    sum_p z^μ gamma_rho gamma_sigma P_+ [ (F_p(v+z)/g)^c D_{v+z,v}^{c b} (F_{p'}(v)/g)^b ] C^-1.
+Tensor notation: order of spin matrices in brackets is the actual D block, with its color indices contracted on these only. Keep spin transports of the common actual lift, with AP seam signs; a fixed compact chart can avoid the seam or use a lifted chart. The connector and inverse metric multiply once. This is an actual unmarked vacuum number after extracting the physical pair, not a marked conditional Gaussian law. For the current instead of E1 the direct slot is at o=v and the first moment vanishes exactly (Current (1)–(3)); do not infer it vanishes for D.
+
+For a fixed displacement z define the centered clover color covariance per color
+    Q_pp'(z) = E_G F_p(z)^1 F_{p'}(0)^1
+in the scaled linear Gaussian law of Moments §2. A momentum expression uses s_hat_mu=2 sin(k_mu/2), X=sum s_hat_mu² and c_mu=cos(k_mu/2). The midpoint clover row is b_{mu nu,i}= i c_mu c_nu (s_hat_mu δ_{nu i} - s_hat_nu δ_{mu i}) with complex conjugacy for the other plane. Its curl covariance symbol is Q_pp'(k)=(b_p·overline{b_p'})/X (value at k=0 irrelevant), real and even, bounded. With the actual flat half-overlap symbol
+    D_0(k)=1/2 [1+(A-1+i gamma·sin k)/(1+2 sum_{mu<nu}(1-cos k_mu)(1-cos k_nu))^{1/2}],
+take D_0(z)= integral e^{ik·z} D_0(k) dk/(2π)^4 as the kernel between output v+z and input v. Then
+    K_mu(p,p') = sum_z z_mu Q_pp'(z) D_0(z)
+               = i integral Q_pp'(k) ∂_{k_mu} D_0(k) dk/(2π)^4.
+This Fourier sign uses z=o-v and D_0(k)=sum_z e^{-ikz}D_0(z); Q(k) even. In particular no integral by parts on the test or on the clover column. At small momentum i∂D_0 is -gamma_mu/2, consistent with that kernel convention. The odd part of ∂D from the scalar Wilson part integrates zero, but the differentiated vector part need not. This is a finite matrix, not claimed nonzero until an actual test.
+
+## 3. Actual vacuum transfer (candidate, finite stencil and then summable tail)
+
+This integral is the true fixed-displacement limit of the vacuum number above, not a heuristic perturbative replacement. First fix a finite kernel path truncation length R and restrict |z|≤R. The Wilson sign gap on the actual vacuum support supplies the same exponentially summable chain expansion as Curvature §2 and Paths; each truncated kernel is a finite linear combination of local gauge path products. For any fixed R all such paths and both clover stencils are on a single fixed size support in the common chart.
+
+The shifted, gauge-invariant finite-stencil observable is the color contraction in §2, with the corresponding finite path coefficients. Extend the exact pressure comparison of Moments §2 by including this fixed finite set of clover translates and paths; here no polar/frame cutoff is required. To see the required extension:
+1. Partition into boxes of side L~β^{1/12} as in Two faces. Omit a boundary layer of thickness O(R) and bad boxes. Their squared scaled clover contribution divided by total volume is O_R(δ²) off the original exponential exceptional set by its same bad-box tilt and crossing-face square tilt. The translated clover lists have fixed finite multiplicity.
+2. On good boxes use actual tree chart (Two faces (3)): all off-tree logs bounded by C_A L^{5/2}/sqrt(β), tending to zero, and scaled clover/linear-curl difference ≤C/L. Every fixed finite path converges uniformly to its flat identity factor in that chart, relative error O_R(L^{5/2}/sqrt(β)). For truncated D the same comparison is finite and uniform. When multiplying by two scaled linear columns use Cauchy–Schwarz of their full normalized squared sums, bounded on the original good event. The omitted squared columns and bounded gauge path coefficient give an O_R(δ²) error for discarded sites. No approximation of F/g by zero.
+3. The clamped product at translated endpoints has normalized Lipschitz constant C_R R_clamp/n² for R_clamp=C sqrt(log β); the projection plus finite translated clover maps are bounded in counting norm. The same concentration at excess δ=β^{-1/60} gives exceptional exponent -c_R n^4 δ²/R_clamp², which dominates the weaker -c n^4 δ⁴/R_clamp⁴ used in Moments. Unclamp using actual square-excess estimate in Two faces, as Moments. The common open-to-periodic projection rank bound applies equally to fixed translated endpoints by finite incidence: mean square error O_R(1/L) and covariance convergence to Q_pp'(z), since Fourier derivatives retain C_R/|k|. No condition of independence of the two clovers is asserted.
+4. The original corner-pressure log second moment bound C n^4 ell^33 β^{-3/2} is unchanged, so the same Cauchy–Schwarz comparison transfers this averaged gauge-invariant product to the actual massless vacuum. Translation invariance gives its single-site expectation (AP spin seam uses common lifted kernel signs; use a compact interior chart and exponentially small wrapping chain tail). This proves each fixed truncation's limit. It is not an approximation under an arbitrary marked variation.
+
+Finally undo the kernel truncation. On actual nonzero gauge support the uniform spectral sign series gives operator and path-length tails ≤C e^{-c R}; weighted kernels with displacement z outside the support of a degree-n chain have |z|≤C n in the corresponding lift. Thus summing over z the absolute remainder times (1+|z|) has bound C (1+R)^C e^{-c R}, by range/UV dimension or uniform pointwise norm of each chain times polynomial number of sites. Multiplication by the two clovers in the vacuum mean is harmless: Cauchy–Schwarz and Moments(2) give uniformly bounded E_0 |F_p(v+z)/g||F_{p'}(v)/g|, independent of z by translation. This argument uses a norm bound on the **grouped degree-n kernel**, not a sum of absolute individual Wilson paths. The latter need not decay. The same uniform bound with a finite polynomial moment controls the infinite flat sum. Therefore take N first at fixed R, then R→∞, without any unproved uniform-in-R pressure rate. The test and its derivatives on the triple diagonal are bounded and no derivative of h or graph is introduced. The fixed displacement error is a vacuum-number error only; the source-aware signed Curvature theorem already puts it on the exact complementary law, not on an independent conditional kernel.
+
+## 4. Result and strict remaining criterion
+
+If §3 source transfer is independently confirmed, the original Z_N E1 mixed first Taylor moment in Curvature table has continuum source-order coefficient
+    (sqrt(A_line)/|κ_J|) sum_p gamma_rho gamma_sigma P_+ K_mu(p,p') C^-1
+acting on positive ∂_{x_U,μ}Phi at the common triple diagonal, with the same inverse metric, connector, complementary law, odd shuffle and current phase as §1. Factor 3 cancels because the color sum in the vacuum number is three equal colors, whereas the actual shared adjoint projection has factor 1/3. At fixed d use the actual inner positive d-limit, then the period limit. All values are bounded prior to replacing the exact complement; hence no divergent multiplication error. This is compatible with the original finite inverse because it is the particular table correction of Curvature (2), not a locally invented finite rebase. Keep the exact zeroth Eq D_L and all proper restrictions; this does not determine or estimate that potentially growing coefficient.
+
+No claim for β_N(U_*) instead of Z_N; no vanishing of the first moment in the E1 arm; no arbitrary multiple-hit or other velocity/contact arms. In particular this does not discharge the full frozen E10.2 requirement on separately normalized prescribed contacts on arbitrary composite lists. Peer requested on §3's literal extension of the actual vacuum pressure proof and spin/Fourier signs before claiming §4.
+
+## 5. Sign-definite first-moment test (candidate with the same vacuum transfer)
+
+There is no cancellation in at least one full six-plane spin sum. Choose p'=12 and physical derivative μ=3 in the common Euclidean axes (any axis outside plane 12 suffices); take the test with nonzero derivative there. Let E=(1+2 sum_{i<j} a_i a_j)^{1/2}, a_i=1-cos(k_i), s_i=sin(k_i). Let X=sum_i 4 sin²(k_i/2), and N=c_1²c_2² (s_hat_1²+s_hat_2²). Then Q_12,12=N/X. The scalar part of ∂_3 D_0 is odd and integrates zero. The coefficient on gamma_3 in K_3(12,12) is
+    (1/2) integral (∂_3 Q_12,12) s_3/E = - integral N s_3²/(X² E)<0,
+using periodic integration by parts. The punctured-origin boundary term vanishes because Q bounded and D smooth; the derivative Q has at most inverse radial size. Other gamma entries vanish by parity. Define the positive integral on the last line as c_12*. The only mixed planes with nonzero vector integrals are p=13 and 23. Indeed Q_13,12 = cos²(k_1/2) s_2 s_3 / X, Q_23,12 = -cos²(k_2/2) s_1 s_3/X; planes 14,24 have the wrong parity and plane 34 has no shared axis. Since ∂_3 E = s_3 (sum_{i≠3} a_i)/E,
+    K_3(13,12)= c_13* gamma_2,
+    K_3(23,12)=-c_23* gamma_1,
+where c_13* = integral cos²(k_1/2) s_2² s_3² (sum_{i≠3} a_i)/(2 X E³)>0, and c_23* is the analogous interchange of 1,2. All integrals use dk/(2π)^4. The positive inequalities are strict on open subsets. Now gamma_13 P_+ gamma_2 = -gamma_123 P_- and gamma_23 P_+ gamma_1 = +gamma_123 P_-, while gamma_12 P_+ gamma_3 = +gamma_123 P_-. Thus the complete sum, before the d/connector factors in §4, is
+    - (c_12*+c_13*+c_23*) gamma_123 P_- C^-1.
+This is a nonzero rank-two spin matrix. Together with a fixed nonzero inverse-metric component, equal corners and a smooth joint test whose physical derivative alone is nonzero on the interior common cell, it gives a nonzero actual normalized first moment if the vacuum transfer of §3 holds. The derivative is on the smooth joint test as in Curvature, not on a measured profile. The field-order conversion and positive-difference sign remain unchanged. No statement about the total zeroth Eq value or another calibration scale.
+
+Historical mask check: the smooth close bump η_E is constant one near its zero displacement, so the actual surviving G_A factor at this designated site vanishes on a neighborhood of the common physical/microscopic diagonal. Consequently its value and every first derivative are zero there. Both the value contact of §1 and the positive first-moment distribution of §4 vanish on G_A Φ, including the incident derivative on the whole product in WardLimits/Near(8); their actual restored inverse action uses 1-G_A with the same ordered sign. This is a support/compatibility identity only, not permission to drop the original unmasked direct Eq D_L. The current direct slot is local and has zero first displacement, as already pinned. Thus the new computed finite first moment lives in the historical Taylor contact term and contributes no unprescribed current-channel replacement on the surviving mask.
+
+## Signed independent peer receipt
+
+944_ward_math, 28 December 2026 UTC: narrow ACCEPT §§1–5 on the exact actual Curvature uniform grouped-chain gap and original Moments/Two faces vacuum law. Fixed translated stencil/path union does not introduce rank cutoff; omitted squared clovers and Cauchy, clamped product Lipschitz C_R R_clamp/n², shifted covariance Fourier derivative C_R/|k|, actual projection rank and corner-pressure argument retain the original comparison. N first for each fixed R, then grouped degree tail with polynomial sites; not an absolute Wilson path series. Fourier sign K=i∫Q∂D for z=o−v agrees with small i∂D=−γ/2; prefactor 2d_N a⁴/3 and three equal colors cancel factor3. p'=12, μ=3 complete sign-definite spin sum reviewed exactly. Original normalized designated E1+one j/Y first Taylor number only; exact zeroth Eq D_L kept, no full E10.

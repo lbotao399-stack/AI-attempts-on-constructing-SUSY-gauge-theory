@@ -1,0 +1,13 @@
+j 0 weight 358 lowering 336 products 3545 rank 347 copies 11
+j 1 weight 336 lowering 285 products 3424 rank 317 copies 32
+j 2 weight 285 lowering 214 products 3058 rank 255 copies 41
+j 3 weight 214 lowering 143 products 2563 rank 189 copies 46
+j 4 weight 143 lowering 79 products 1927 rank 117 copies 38
+j 5 weight 79 lowering 37 products 1327 rank 64 copies 27
+j 6 weight 37 lowering 13 products 784 rank 28 copies 15
+j 7 weight 13 lowering 3 products 377 rank 9 copies 6
+j 8 weight 3 lowering 0 products 136 rank 2 copies 2
+central 218 all weights 1592
+product invariants 11 multiplicities [11, 32, 41, 46, 38, 27, 15, 6, 2]
+integer pivots a06598a942442a1c431ea66e872581dc58d1d7929d70c3e5d4900729f4fbc981
+PASS

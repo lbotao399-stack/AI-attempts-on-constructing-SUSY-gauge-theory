@@ -1,0 +1,9 @@
+lane control PASS
+x y r w n 10 3 6 5 58 ranks 40 18 bound 0
+x y r w n 10 3 6 3 672 ranks 451 221 bound 0
+x y r w n 8 4 6 5 53 ranks 38 15 bound 0
+x y r w n 8 4 6 3 604 ranks 421 183 bound 0
+x y r w n 8 4 6 1 1013 ranks 697 316 bound 0
+x y r w n 7 5 6 5 74 ranks 49 25 bound 0
+x y r w n 7 5 6 3 814 ranks 547 267 bound 0
+x y r w n 7 5 6 1 1339 ranks 895 444 bound 0
