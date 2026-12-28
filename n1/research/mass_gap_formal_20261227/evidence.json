@@ -413,7 +413,27 @@
     "XuGap.DaggerScalar": "2d07ba439e6de8d5a633123bd2acb3e64bc7dbba",
     "XuGap.ReferenceCurl": "5519813a2de6cf6757e3f1f3e0815d9f817a79c9",
     "XuGap.SpinPush": "05dc715cb69ac2f7ada27cd3add5d480a178c5d8",
-    "XuGap.SpinCurl": "59ec1ca1eb6acb98867f91c3334f0172d1410e24"
+    "XuGap.SpinCurl": "59ec1ca1eb6acb98867f91c3334f0172d1410e24",
+    "XuGap.WardQuotient": "6d2d311c846095fc1e01fadb4ef533e0c07041c2",
+    "XuGap.WardDetectors": "f8afdb4726e9206ce632de07865f179866b78510",
+    "XuGap.WardStability": "186acf1808baefbaa5895e56b48b88a77148a820",
+    "XuGap.WardSmoothing": "ad111f82fb2fd23ca0994ada166e50da127a1822",
+    "XuGap.WardTransfer": "8ad419130e9a13b42b4c365a25490a6d2c69ff63",
+    "XuGap.MagneticRows": "99743c8c7a4ed11f68c7b10ce929ebaecd246fd1",
+    "XuGap.MagneticPartition": "f2b07d9079b369a0f9517a2afeb9f64e23be69a9",
+    "XuGap.MagneticFrame": "1b53c1f658e6a33428de85679c64ce744f59221e",
+    "XuGap.MagneticBoxes": "d6ed5f1465d08577fa568280f502872b6dc9450d",
+    "XuGap.MagneticErrors": "60b311fa86324a8ccb3367e5efc4773ff7726ae2",
+    "XuGap.MagneticIntegral": "9362d778376cb989c25c8d974f22207a37e573d5",
+    "XuGap.MagneticRoot": "f9334c38e1af3d320ef92479928eb09f08275ab8",
+    "XuGap.PairBessel": "6e9bf6fdb4f6993a089272b47c48ea2488617b83",
+    "XuGap.PairSign": "b39f3404ee49da32900ff8f301aeb5c58ce41aa9",
+    "XuGap.MagneticSign": "96dda4740946ec33d076392f6f3e13c16ceab381",
+    "XuGap.MagneticMargins": "fe56f99f7bc9348a6ba3a438c1c4f09cec99a25c",
+    "XuGap.WardPaths": "03b8d92a0b35591de40ea78f2ec0d64142429238",
+    "XuGap.WardHandoff": "9a6d10ec18c00de13254df217a27e18ddecc313f",
+    "XuGap.SectorCoefficient": "f5a7f3d9fc1ac3f3f2d89f323e28b1ec0584acd6",
+    "XuGap.CommonChiral": "8181fdd1074fffa573b5f242b94be36ed538b38c"
   },
   "evidence": {
     "A3": [
