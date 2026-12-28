@@ -4,11 +4,11 @@
   "diagnostic_only": true,
   "systems": {
     "H1": {
-      "graded": 75.25,
-      "graded_exact": "301/4",
-      "closed_atomic_weight": 30,
+      "graded": 79.0,
+      "graded_exact": "79",
+      "closed_atomic_weight": 40,
       "atoms": 19,
-      "complete_atoms": 6,
+      "complete_atoms": 8,
       "terminal_complete": false,
       "rows": {
         "A1": {
@@ -684,19 +684,59 @@
             "H1.D1",
             "H1.D2"
           ],
-          "grade": "1/2",
-          "basis": "Actual broad-weight positive product transfer checked; original uniform source bound still required.",
-          "remaining": "Prove uniform positive Eq.(15) source derivation on the same scale.",
+          "grade": "1",
+          "basis": "Checked exact literal original normalized positive uncut backward-square average (15); scalar c_i=||G_iΩ||² tends zero by (11), actual original centered square, actual full lowpass (3) from raw row/variation data, same formal conjugate and actual native broad graph effect. Conditional only on original named common Ward, C3,D1,D2 upstream. No independent hStrong, SquareOrder or prior point-decay assumption.",
+          "remaining": "",
           "evidence": [
             {
-              "path": "n1/research/mass_gap_h1_actual_d4_read_20261228/ActualBroadWeightEq15.lean",
-              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
-              "blob_sha": "a225910bf0b0ba050ff619332e9377179ab72a6d"
+              "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/RateAverage.lean",
+              "commit": "1398e2a67f6b819525db4632c6b1c26a38ceefbc",
+              "blob_sha": "bd6943d589a3f5bd0589e2bf7de8431c95683003"
             },
             {
-              "path": "n1/research/mass_gap_20261227/gap_curl_locality_dec27.md",
-              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
-              "blob_sha": "245ece04edc5cc37323482d22c8e54d2e7b28239"
+              "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/RateDecay.lean",
+              "commit": "1398e2a67f6b819525db4632c6b1c26a38ceefbc",
+              "blob_sha": "6a6bd3761c79b7723aa9c0037a312d1bd064754b"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_physical_point_global_20261228/ActualOriginalLocalPairFromPhysicalPoint.lean",
+              "commit": "1398e2a67f6b819525db4632c6b1c26a38ceefbc",
+              "blob_sha": "5e1c26f28b04a5e28a958ce692d31495239243cf"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_physical_point_global_20261228/ActualOriginalLocalPairExact.lean",
+              "commit": "1398e2a67f6b819525db4632c6b1c26a38ceefbc",
+              "blob_sha": "6c4f36939f56ff26abc78058fd0a86faaf76057a"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_original_eq15_raw_20261228/ActualOriginalLocalPairFromEq15.lean",
+              "commit": "1398e2a67f6b819525db4632c6b1c26a38ceefbc",
+              "blob_sha": "232dde9d57e5037015d0eace46cc4effd0982db1"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_native_witness_density_20261228/ActualOriginalLocalPair.lean",
+              "commit": "1398e2a67f6b819525db4632c6b1c26a38ceefbc",
+              "blob_sha": "f06f2174a73cbd925235ea6d196c9368fca7dfd1"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_C1_actual_Operators8_catalogue_20261228/ActualOperators8Catalogue.lean",
+              "commit": "1398e2a67f6b819525db4632c6b1c26a38ceefbc",
+              "blob_sha": "3822091c17c781c38c36668a9215b3154d1c9bd3"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_D4_D5_native_connector_review_20261229/PR1372-H1-D4-D5-frozen-criterion-945-dec28.md",
+              "commit": "1398e2a67f6b819525db4632c6b1c26a38ceefbc",
+              "blob_sha": "2b7310670287060b716025ddf38e1e5db1b735b8"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_D4_D5_native_connector_review_20261229/SOURCE_BLOBS.tsv",
+              "commit": "1398e2a67f6b819525db4632c6b1c26a38ceefbc",
+              "blob_sha": "e43642fa34e982db50d6b11ba471841136311b4a"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_D4_D5_native_connector_review_20261229/H1-D4-frozen-criterion-independent-full-connector-review-944math-dec28.md",
+              "commit": "1398e2a67f6b819525db4632c6b1c26a38ceefbc",
+              "blob_sha": "d41963633822688b6a785254c01c4c995742ae7f"
             }
           ],
           "open_dependencies": [
@@ -713,29 +753,122 @@
             "H1.D3",
             "H1.D4"
           ],
-          "grade": "3/4",
-          "basis": "Graph remote, smoothing and measurement orbit checked, with actual source roster adapter missing.",
-          "remaining": "Construct the original same-core shift/variation/measurement adapter without global bounded operator locality.",
+          "grade": "1",
+          "basis": "Checked exact same-source original (16)–(18) graph measurement via OneProfile/CofinalRings from original B3/C2 cofinal Eq9/10 shell bounds, actual SquarePair conjugate and SquareGraph all literal derivative tests supply EnergyRegular, DiamondOrbit original same-core grading/Ward locality, true native D3 and compact graph reading. Conditional on named transitive upstream; no independent hStrong, hReg, hLocal or SquareOrder.",
+          "remaining": "",
           "evidence": [
             {
-              "path": "n1/research/mass_gap_h1_actual_measurement_20261228/ActualSmoothedLocalReading.lean",
-              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
-              "blob_sha": "3e734fb9786f5254991f59b8149d8f41c6b912fe"
+              "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/OneProfile.lean",
+              "commit": "1398e2a67f6b819525db4632c6b1c26a38ceefbc",
+              "blob_sha": "ff34049d1938656032f37af77f55428360fa6504"
             },
             {
-              "path": "n1/research/mass_gap_h1_actual_measurement_20261228/ActualMeasurementOrbit.lean",
-              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
-              "blob_sha": "003f0b2973a13ccc25a88c3dff3275b6eb47c0aa"
+              "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/ProfileLimit.lean",
+              "commit": "1398e2a67f6b819525db4632c6b1c26a38ceefbc",
+              "blob_sha": "1110f67c2890ba93df8893850082e31815e8e0eb"
             },
             {
-              "path": "n1/research/mass_gap_20261227/gap_curl_locality_dec27.md",
-              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
-              "blob_sha": "245ece04edc5cc37323482d22c8e54d2e7b28239"
+              "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/RelativeScale.lean",
+              "commit": "1398e2a67f6b819525db4632c6b1c26a38ceefbc",
+              "blob_sha": "0ad15627e508caa7c6357ae3cf4c6c1bdc47e6b7"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/RelativeRings.lean",
+              "commit": "1398e2a67f6b819525db4632c6b1c26a38ceefbc",
+              "blob_sha": "22bd59217c4f3497ca47771614cbb65fa98d463a"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/CoarseShift.lean",
+              "commit": "1398e2a67f6b819525db4632c6b1c26a38ceefbc",
+              "blob_sha": "a81d8cdd28d4159792031456dd3d880bf2a0e004"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/CofinalRings.lean",
+              "commit": "1398e2a67f6b819525db4632c6b1c26a38ceefbc",
+              "blob_sha": "22e7da2ebb222e39f3edfd3ffb6739e4bad9e9c3"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/RateTensor.lean",
+              "commit": "1398e2a67f6b819525db4632c6b1c26a38ceefbc",
+              "blob_sha": "2de3587680cef75c0c3c3fc5263a9a13c388d9f8"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/RateGrowth.lean",
+              "commit": "1398e2a67f6b819525db4632c6b1c26a38ceefbc",
+              "blob_sha": "09158ca8712003bb386b96b1a4ba735d2d50411c"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/SquareOrder.lean",
+              "commit": "1398e2a67f6b819525db4632c6b1c26a38ceefbc",
+              "blob_sha": "aa4a7306127ea87ebcfa044182084f225cb7fa38"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/LinearWindows.lean",
+              "commit": "1398e2a67f6b819525db4632c6b1c26a38ceefbc",
+              "blob_sha": "a63ed94aba913828aa3997281b835359c7d95957"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/SquarePair.lean",
+              "commit": "1398e2a67f6b819525db4632c6b1c26a38ceefbc",
+              "blob_sha": "91610460466e3d789f181ecc7db19a40f4b05596"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/SquareGraph.lean",
+              "commit": "1398e2a67f6b819525db4632c6b1c26a38ceefbc",
+              "blob_sha": "fa03205c9d58c5210800b8263adc49903aa7e8e0"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/RateIdentify.lean",
+              "commit": "1398e2a67f6b819525db4632c6b1c26a38ceefbc",
+              "blob_sha": "9197551041a315b460fa4db56f0c4b8efca48088"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/DiamondPair.lean",
+              "commit": "1398e2a67f6b819525db4632c6b1c26a38ceefbc",
+              "blob_sha": "32770490df7f1b213cd4bb9ecfde1b5113cce99c"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/DiamondComms.lean",
+              "commit": "1398e2a67f6b819525db4632c6b1c26a38ceefbc",
+              "blob_sha": "f39b120cfdb046e31910651d0be772ed5e3b4374"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/DiamondOrbit.lean",
+              "commit": "1398e2a67f6b819525db4632c6b1c26a38ceefbc",
+              "blob_sha": "9dcefe7c9b808acfed85dbd4dcf91b2de763ffa3"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/RateAverage.lean",
+              "commit": "1398e2a67f6b819525db4632c6b1c26a38ceefbc",
+              "blob_sha": "bd6943d589a3f5bd0589e2bf7de8431c95683003"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/RateDecay.lean",
+              "commit": "1398e2a67f6b819525db4632c6b1c26a38ceefbc",
+              "blob_sha": "6a6bd3761c79b7723aa9c0037a312d1bd064754b"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/RawDecay.lean",
+              "commit": "1398e2a67f6b819525db4632c6b1c26a38ceefbc",
+              "blob_sha": "07408ae55471d9394e872d776cce8505dd34abc3"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_D4_D5_native_connector_review_20261229/PR1372-H1-D4-D5-frozen-criterion-945-dec28.md",
+              "commit": "1398e2a67f6b819525db4632c6b1c26a38ceefbc",
+              "blob_sha": "2b7310670287060b716025ddf38e1e5db1b735b8"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_D4_D5_native_connector_review_20261229/SOURCE_BLOBS.tsv",
+              "commit": "1398e2a67f6b819525db4632c6b1c26a38ceefbc",
+              "blob_sha": "e43642fa34e982db50d6b11ba471841136311b4a"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_D4_D5_native_connector_review_20261229/H1-D5-frozen-criterion-independent-full-connector-review-944math-dec28.md",
+              "commit": "1398e2a67f6b819525db4632c6b1c26a38ceefbc",
+              "blob_sha": "d5d292d724e4052b85ffb6757636d48fd2790825"
             }
           ],
-          "open_dependencies": [
-            "H1.D4"
-          ]
+          "open_dependencies": []
         },
         "D6": {
           "id": "D6",
@@ -768,9 +901,7 @@
             }
           ],
           "open_dependencies": [
-            "H1.D1",
-            "H1.D4",
-            "H1.D5"
+            "H1.D1"
           ]
         },
         "E1": {
@@ -828,8 +959,7 @@
             }
           ],
           "open_dependencies": [
-            "H1.E1",
-            "H1.D5"
+            "H1.E1"
           ]
         },
         "E3": {
@@ -938,8 +1068,6 @@
             "H1.C2",
             "H1.C3",
             "H1.D1",
-            "H1.D4",
-            "H1.D5",
             "H1.E1",
             "H1.E2",
             "H1.E3"

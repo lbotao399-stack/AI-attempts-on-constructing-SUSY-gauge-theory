@@ -1,0 +1,19 @@
+START ActualPhysicalLocalMeasurementFromShell
+'XuGap.ActualUltraPreHilbert.actualNativeRow_regular_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualPhysicalLocalMeasurement_fromShell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+23e43c727ac52104343ab87a12d205b7fe1afd593ae2fd16c5c9ec83ed1e865c  XuGap/ActualPhysicalLocalMeasurementFromShell.lean
+START ActualNativePhysicalPointDecayFromShell
+'XuGap.ActualUltraPreHilbert.actualPhysicalPoint_pairPaddedGrowth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualNativePhysicalPoint_decayFromShell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+9d358c00ed18053adc51d3159e9d835cb62fd9991abe1fe1e09f09b613420de1  XuGap/ActualNativePhysicalPointDecayFromShell.lean
+START ActualNativePhysicalPointDecayFromAllShells
+'XuGap.ActualUltraPreHilbert.actualNativePhysicalPoint_decayFromAllShells' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+04b8f339306f04be7d4a4b1ff11f21e92d04d393e22a2e68f17cf09289106767  XuGap/ActualNativePhysicalPointDecayFromAllShells.lean

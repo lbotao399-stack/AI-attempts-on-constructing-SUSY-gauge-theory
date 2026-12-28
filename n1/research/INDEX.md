@@ -50,12 +50,14 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_20261227`](mass_gap_20261227) | 15 | Xu's mass gap argument and our construction |  |
 | [`n1/research/mass_gap_actual_weighted_history_high_raw_noise_20261229`](mass_gap_actual_weighted_history_high_raw_noise_20261229) | 7 | Actual original weighted history and normalized raw block noise |  |
 | [`n1/research/mass_gap_auxiliary_matching_20261228`](mass_gap_auxiliary_matching_20261228) | 9 | Actual auxiliary A/P matching and positive coefficient implications |  |
+| [`n1/research/mass_gap_d01_actual_conditional_line_and_rank_imbalance_20261229`](mass_gap_d01_actual_conditional_line_and_rank_imbalance_20261229) | 8 | Original conditional scalar-line mean and signed rank-imbalance failure |  |
 | [`n1/research/mass_gap_d01_actual_joint_borel_and_history_telescope_20261229`](mass_gap_d01_actual_joint_borel_and_history_telescope_20261229) | 7 | Actual joint Borel spectral masks and original high-window telescoping |  |
 | [`n1/research/mass_gap_d01_actual_low_height_variation_20261228`](mass_gap_d01_actual_low_height_variation_20261228) | 20 | D01.2 actual native low-height physical spectral variation |  |
 | [`n1/research/mass_gap_d01_actual_low_limit_and_distinct_height_bins_20261229`](mass_gap_d01_actual_low_limit_and_distinct_height_bins_20261229) | 7 | Actual original low-limit identity and distinct spectral-height bin sums |  |
 | [`n1/research/mass_gap_d01_actual_physical_window_history_20261228`](mass_gap_d01_actual_physical_window_history_20261228) | 12 | Actual finite physical cutoff, source history, and height read |  |
 | [`n1/research/mass_gap_d01_actual_positive_masks_and_source_column_dec29`](mass_gap_d01_actual_positive_masks_and_source_column_dec29) | 9 | Actual positive spectral masks and complete-coordinate source discrepancy |  |
 | [`n1/research/mass_gap_d01_actual_rational_masks_and_all_rank_edges_20261229`](mass_gap_d01_actual_rational_masks_and_all_rank_edges_20261229) | 11 | Actual rational spectral masks and all-rank native edge identities |  |
+| [`n1/research/mass_gap_d01_balanced_comparison_visible_source_20261229`](mass_gap_d01_balanced_comparison_visible_source_20261229) | 3 | Actual comparison-visible balanced compulsory-kernel source payment |  |
 | [`n1/research/mass_gap_d01_balanced_neutral_occupancy_bridge_dec29`](mass_gap_d01_balanced_neutral_occupancy_bridge_dec29) | 5 | Balanced-neutral spectral occupancy: distinct probes and singular fields |  |
 | [`n1/research/mass_gap_d01_four_slot_Cuts_pair_mask_error_dec29`](mass_gap_d01_four_slot_Cuts_pair_mask_error_dec29) | 3 | Original four-slot Cuts pair-specific positive-height error |  |
 | [`n1/research/mass_gap_d01_four_slot_original_probe_mask_error_dec29`](mass_gap_d01_four_slot_original_probe_mask_error_dec29) | 4 | Original existing-Probe four-slot independent external row mask error |  |
@@ -68,6 +70,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_d01_ordered_downward_repeated_line_20261229`](mass_gap_d01_ordered_downward_repeated_line_20261229) | 5 | Original full-ket downward spectral and repeated quaternion-line residual |  |
 | [`n1/research/mass_gap_d01_original_annealed_observer_gram_dec29`](mass_gap_d01_original_annealed_observer_gram_dec29) | 6 | Original history annealed observer Gram |  |
 | [`n1/research/mass_gap_d01_original_critical_log_source_and_borel_20261229`](mass_gap_d01_original_critical_log_source_and_borel_20261229) | 13 | Original actual D01 critical-log source estimates and Borel history |  |
+| [`n1/research/mass_gap_d01_raw_contact_and_pathwise_metric_20261229`](mass_gap_d01_raw_contact_and_pathwise_metric_20261229) | 5 | Exact raw contact defect, conditional isolated-line pole halving, and active pathwise metric |  |
 | [`n1/research/mass_gap_d01_raw_reference_neutral_paid_charge_dec29`](mass_gap_d01_raw_reference_neutral_paid_charge_dec29) | 5 | Raw-restorable neutral-or-paid noise charge and proof-reference lift |  |
 | [`n1/research/mass_gap_d01_raw_restore_group_neutrality_dec29`](mass_gap_d01_raw_restore_group_neutrality_dec29) | 4 | Local raw predictor rank transfer and restored group neutrality |  |
 | [`n1/research/mass_gap_d01_screened_source_range_tail_20261229`](mass_gap_d01_screened_source_range_tail_20261229) | 4 | Actual screened repeated quaternion line and penalized source-range tail criterion |  |
@@ -75,7 +78,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_d01_ultrasoft_inverse_observer_scope_dec29`](mass_gap_d01_ultrasoft_inverse_observer_scope_dec29) | 11 | Original ultrasoft row and adaptive observer scope |  |
 | [`n1/research/mass_gap_d01_unbalanced_and_single_filtered_tv_dec29`](mass_gap_d01_unbalanced_and_single_filtered_tv_dec29) | 4 | Unbalanced occupancy dilation and original single filtered whole-word TV |  |
 | [`n1/research/mass_gap_d01_weak_noise_amplification_transgression_dec29`](mass_gap_d01_weak_noise_amplification_transgression_dec29) | 5 | Fixed-stiffness weak noise amplification and compatible local charge transgression |  |
-| [`n1/research/mass_gap_formal_20261227`](mass_gap_formal_20261227) | 1767 | From Xu's compressed estimates to a gap in invariant mass |  |
+| [`n1/research/mass_gap_formal_20261227`](mass_gap_formal_20261227) | 2130 | From Xu's compressed estimates to a gap in invariant mass |  |
 | [`n1/research/mass_gap_h1_C1_actual_Baire_adjoint_rows_20261228`](mass_gap_h1_C1_actual_Baire_adjoint_rows_20261228) | 12 | Actual C1 original graph Baire and adjoint row completion |  |
 | [`n1/research/mass_gap_h1_C1_actual_Operators8_catalogue_20261228`](mass_gap_h1_C1_actual_Operators8_catalogue_20261228) | 11 | Actual original C1 Operators8 catalogue |  |
 | [`n1/research/mass_gap_h1_C1_complex_finite_roster_20261228`](mass_gap_h1_C1_complex_finite_roster_20261228) | 12 | H1 C1 original complex source and finite Ward roster |  |
@@ -103,6 +106,8 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_h1_C2_canonical_separated_nesting_dec29`](mass_gap_h1_C2_canonical_separated_nesting_dec29) | 7 | Canonical actual separated family and finite-band nesting |  |
 | [`n1/research/mass_gap_h1_C2_original_point_remainder_and_tail_start_20261229`](mass_gap_h1_C2_original_point_remainder_and_tail_start_20261229) | 8 | Actual original point-remainder graph and common Wilson tail-start |  |
 | [`n1/research/mass_gap_h1_C2_refined_odd_boost_time_row_20261228`](mass_gap_h1_C2_refined_odd_boost_time_row_20261228) | 13 | Actual original Eq4 refined compact odd source, boost crop and time row |  |
+| [`n1/research/mass_gap_h1_C3_same_chart_strict_even_vacuum_review_20261229`](mass_gap_h1_C3_same_chart_strict_even_vacuum_review_20261229) | 5 | Independent frozen H1.C3 actual same-chart even calibration and strict vacuum review |  |
+| [`n1/research/mass_gap_h1_D4_D5_native_connector_review_20261229`](mass_gap_h1_D4_D5_native_connector_review_20261229) | 6 | Independent frozen H1.D4 and H1.D5 conditional connector receipts |  |
 | [`n1/research/mass_gap_h1_actual_d4_read_20261228`](mass_gap_h1_actual_d4_read_20261228) | 11 | Xu-gap actual original source graph and D4 point-read implication |  |
 | [`n1/research/mass_gap_h1_actual_local_pair_graph_spin_20261228`](mass_gap_h1_actual_local_pair_graph_spin_20261228) | 12 | Actual original local pair, spectral graph and real spin charge |  |
 | [`n1/research/mass_gap_h1_actual_measurement_20261228`](mass_gap_h1_actual_measurement_20261228) | 12 | Xu-gap actual noncyclic LocalReading, WardCore and MeasurementOrbit |  |
@@ -124,7 +129,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_h1_native_field_energy_20261228`](mass_gap_h1_native_field_energy_20261228) | 27 | Actual native field core, rapid domain and spectral linear-energy graph |  |
 | [`n1/research/mass_gap_h1_native_orbit_integral_20261228`](mass_gap_h1_native_orbit_integral_20261228) | 14 | Xu-gap D3 actual native square averages and formal adjoints |  |
 | [`n1/research/mass_gap_h1_native_plateau_20261228`](mass_gap_h1_native_plateau_20261228) | 15 | Xu-gap D3 native spectral PowerCore, plateau products and locality |  |
-| [`n1/research/mass_gap_h1_native_point_transfer_20261228`](mass_gap_h1_native_point_transfer_20261228) | 64 | Native short-test approximation and decay of the original point compression |  |
+| [`n1/research/mass_gap_h1_native_point_transfer_20261228`](mass_gap_h1_native_point_transfer_20261228) | 302 | Native short-test approximation and decay of the original point compression |  |
 | [`n1/research/mass_gap_h1_native_test_propagation_20261228`](mass_gap_h1_native_test_propagation_20261228) | 9 | Native temporal cutoff convergence and all-direction scalar analytic propagation |  |
 | [`n1/research/mass_gap_h1_native_test_ucp_20261228`](mass_gap_h1_native_test_ucp_20261228) | 21 | Native Schwartz tests: translation, spectral-cut transfer and temporal Fourier localization |  |
 | [`n1/research/mass_gap_h1_native_time_20261228`](mass_gap_h1_native_time_20261228) | 10 | Xu-gap D3 actual native time derivatives and graph cutoff tails |  |
@@ -155,15 +160,19 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_native_actual_donor_chord_patch_triangle_20261228`](mass_gap_native_actual_donor_chord_patch_triangle_20261228) | 6 | Actual fundamental two-link donor chord and patch energy triangle |  |
 | [`n1/research/mass_gap_native_actual_euclidean_color_pair_dec29`](mass_gap_native_actual_euclidean_color_pair_dec29) | 10 | Actual native field Euclidean isometry and local color pair |  |
 | [`n1/research/mass_gap_native_actual_field_apply_energy_uniform_threshold_20261228`](mass_gap_native_actual_field_apply_energy_uniform_threshold_20261228) | 10 | Actual native band operator on the raw physical field, energy and uniform threshold |  |
+| [`n1/research/mass_gap_native_actual_grade_disks_cauchy_20261229`](mass_gap_native_actual_grade_disks_cauchy_20261229) | 5 | Actual grade disk Cauchy coefficient estimates |  |
 | [`n1/research/mass_gap_native_actual_gram_and_gamma_scalar_dec29`](mass_gap_native_actual_gram_and_gamma_scalar_dec29) | 7 | Actual site quaternion Gram form and gamma scalar reality |  |
 | [`n1/research/mass_gap_native_actual_half_overlap_stationary_graph_20261228`](mass_gap_native_actual_half_overlap_stationary_graph_20261228) | 11 | Actual native half-overlap and stationary graph bound |  |
+| [`n1/research/mass_gap_native_actual_paired_kernel_exists_20261229`](mass_gap_native_actual_paired_kernel_exists_20261229) | 5 | Actual paired kernel existence from native quaternionic basis |  |
 | [`n1/research/mass_gap_native_actual_physical_curvature_raw_flatten_20261228`](mass_gap_native_actual_physical_curvature_raw_flatten_20261228) | 8 | Actual physical finite plaquette chord and raw spin-color flattening |  |
 | [`n1/research/mass_gap_native_actual_physical_spectral_band_20261228`](mass_gap_native_actual_physical_spectral_band_20261228) | 12 | Actual native physical spectral band |  |
 | [`n1/research/mass_gap_native_actual_quaternionic_occupied_energy_20261228`](mass_gap_native_actual_quaternionic_occupied_energy_20261228) | 12 | Actual native quaternionic stationary occupied comparator and energy |  |
 | [`n1/research/mass_gap_native_actual_reference_plaquette_fundamental_20261228`](mass_gap_native_actual_reference_plaquette_fundamental_20261228) | 21 | Actual signed reference lifted fundamental plaquette curvature |  |
+| [`n1/research/mass_gap_native_actual_sample_rank_four_20261229`](mass_gap_native_actual_sample_rank_four_20261229) | 8 | Actual sampled interpolation and finite rank-four conclusion |  |
 | [`n1/research/mass_gap_native_actual_sign_band_perturbation_20261228`](mass_gap_native_actual_sign_band_perturbation_20261228) | 10 | Actual native path, order, sign and band perturbation |  |
 | [`n1/research/mass_gap_native_actual_word_deck_charged_20261228`](mass_gap_native_actual_word_deck_charged_20261228) | 14 | Actual native donor word: deck, frame, star and charged transport |  |
 | [`n1/research/mass_gap_native_actual_word_transport_reflection_20261228`](mass_gap_native_actual_word_transport_reflection_20261228) | 7 | Actual original word native transported reflection |  |
+| [`n1/research/mass_gap_native_antiunitary_profile_roster_integral_20261229`](mass_gap_native_antiunitary_profile_roster_integral_20261229) | 8 | Native antiunitary, profile read and compensated fixed roster integral |  |
 | [`n1/research/mass_gap_native_ap_complex_strip_20261228`](mass_gap_native_ap_complex_strip_20261228) | 6 | Actual native complex alias estimates and torus Fourier contour bounds |  |
 | [`n1/research/mass_gap_native_ap_complex_wilson_cone_20261228`](mass_gap_native_ap_complex_wilson_cone_20261228) | 5 | Actual Wilson complex branch, scaled quadratic denominator and conical lower bound |  |
 | [`n1/research/mass_gap_native_ap_torus_moments_20261228`](mass_gap_native_ap_torus_moments_20261228) | 5 | Native A/P torus Fourier first moments and auxiliary scalar budget |  |
@@ -173,6 +182,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_native_band_sign_involution_20261228`](mass_gap_native_band_sign_involution_20261228) | 12 | Native Band sign involution and actual Fourier convolution |  |
 | [`n1/research/mass_gap_native_chart_hessian_20261228`](mass_gap_native_chart_hessian_20261228) | 12 | Explicit periodic 16-chart square partition and genuine smoothed Hessian estimate |  |
 | [`n1/research/mass_gap_native_color_reality_flat_twist_20261228`](mass_gap_native_color_reality_flat_twist_20261228) | 8 | Actual native color reality, physical sign path and flat twist |  |
+| [`n1/research/mass_gap_native_common_reference_occupied_and_point_audits_20261229`](mass_gap_native_common_reference_occupied_and_point_audits_20261229) | 21 | Actual common-reference, occupied-factor and point-transfer proof audits |  |
 | [`n1/research/mass_gap_native_complex_strip_20261228`](mass_gap_native_complex_strip_20261228) | 9 | Actual native smooth-band complex strip: principal filling, alias bounds and periodicity |  |
 | [`n1/research/mass_gap_native_donor_spin_bridge_20261228`](mass_gap_native_donor_spin_bridge_20261228) | 6 | Literal donor spin orientation bridge |  |
 | [`n1/research/mass_gap_native_fock_missing_mode_20261228`](mass_gap_native_fock_missing_mode_20261228) | 12 | Exact native Fock missing-mode bound and reduced graph inverses |  |
@@ -184,6 +194,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_native_haar_gw_cutoff_20261228`](mass_gap_native_haar_gw_cutoff_20261228) | 11 | Native Haar matrix involution, GW index, orthant bounds and cutoff jet |  |
 | [`n1/research/mass_gap_native_ims_localization_20261228`](mass_gap_native_ims_localization_20261228) | 8 | Actual native chart partition and covariant gradient localization |  |
 | [`n1/research/mass_gap_native_magnetic_taylor_20261228`](mass_gap_native_magnetic_taylor_20261228) | 8 | Actual periodic Taylor energy and smooth magnetic chart seam reassembly |  |
+| [`n1/research/mass_gap_native_mixed_wick_and_pair_basis_20261229`](mass_gap_native_mixed_wick_and_pair_basis_20261229) | 6 | Actual ordered cubic Wick contraction and pair trace basis independence |  |
 | [`n1/research/mass_gap_native_occupied_gamma_reality_dec29`](mass_gap_native_occupied_gamma_reality_dec29) | 5 | Actual occupied half-overlap gamma reality |  |
 | [`n1/research/mass_gap_native_operator_moments_20261228`](mass_gap_native_operator_moments_20261228) | 10 | Exact native Haar operator moments and convolution |  |
 | [`n1/research/mass_gap_native_original_word_color_axis_20261228`](mass_gap_native_original_word_color_axis_20261228) | 10 | Actual original word color and reflected axis roster |  |
@@ -207,7 +218,9 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_native_signed_axis_path_20261228`](mass_gap_native_signed_axis_path_20261228) | 9 | Actual finite signed native path and uniform axis average |  |
 | [`n1/research/mass_gap_native_smooth_band_gradient_20261228`](mass_gap_native_smooth_band_gradient_20261228) | 10 | Actual centered smooth occupied M-band conical symbol and finite free gradient |  |
 | [`n1/research/mass_gap_native_smooth_band_origin_20261228`](mass_gap_native_smooth_band_origin_20261228) | 9 | Actual filled smooth occupied Band symbol and exact origin slope |  |
+| [`n1/research/mass_gap_native_source_locality_rank_and_stationary_audit_20261229`](mass_gap_native_source_locality_rank_and_stationary_audit_20261229) | 15 | Exact original native source audits and restricted mathematical estimates |  |
 | [`n1/research/mass_gap_native_spin_color_norm_20261228`](mass_gap_native_spin_color_norm_20261228) | 7 | Native spin and color matrix lifts |  |
+| [`n1/research/mass_gap_native_stationary_mixed_scalar_log_20261229`](mass_gap_native_stationary_mixed_scalar_log_20261229) | 6 | Native mixed tagged scalar covariance and stationary logarithmic coefficient |  |
 | [`n1/research/mass_gap_native_stationary_sameF_source_drafts_dec29`](mass_gap_native_stationary_sameF_source_drafts_dec29) | 7 | Source-only native stationary/same-F/third-difference archive |  |
 | [`n1/research/mass_gap_native_strip_convolution_20261228`](mass_gap_native_strip_convolution_20261228) | 5 | Actual lifted transported convolution and strip moments |  |
 | [`n1/research/mass_gap_native_sup_pair_20261228`](mass_gap_native_sup_pair_20261228) | 9 | Native Band pointwise bound, supported kernel and two-root Pair replacement |  |
@@ -229,10 +242,18 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_u1_actual_compact_radial_finitepart_sector_20261229`](mass_gap_u1_actual_compact_radial_finitepart_sector_20261229) | 11 | Actual angular, radial, finite-part and common sector-square formal bridges |  |
 | [`n1/research/mass_gap_u1_actual_exterior_radial_chart_20261229`](mass_gap_u1_actual_exterior_radial_chart_20261229) | 6 | Actual U1 exterior and radial source registration |  |
 | [`n1/research/mass_gap_u1_actual_native_pair_marked_source_binding_20261229`](mass_gap_u1_actual_native_pair_marked_source_binding_20261229) | 11 | Actual native H/C0 normalization, A/P marked transfer and finite xi roster binding |  |
+| [`n1/research/mass_gap_u1_actual_native_shift_locality_20261229`](mass_gap_u1_actual_native_shift_locality_20261229) | 12 | Actual native time regularity, raw shift and scaled locality |  |
+| [`n1/research/mass_gap_u1_native_actual_shell_point_decay_20261229`](mass_gap_u1_native_actual_shell_point_decay_20261229) | 7 | Actual native same-source shell measurement and point decay |  |
+| [`n1/research/mass_gap_u1_native_compact_primitive_marginal_20261229`](mass_gap_u1_native_compact_primitive_marginal_20261229) | 6 | Native compact profile antiderivative and parameter marginal |  |
 | [`n1/research/mass_gap_u1_native_d4_rational_local_effect_20261229`](mass_gap_u1_native_d4_rational_local_effect_20261229) | 3 | Native D4 rational local contraction and reuse of existing graph lemmas |  |
 | [`n1/research/mass_gap_u1_native_functional_ordered_budget_20261229`](mass_gap_u1_native_functional_ordered_budget_20261229) | 12 | Native ordered cutoff and period, marked budgets and disjoint ownership |  |
+| [`n1/research/mass_gap_u1_native_odd_curl_time_radius_20261229`](mass_gap_u1_native_odd_curl_time_radius_20261229) | 3 | Native odd curl time and true local radius source map |  |
 | [`n1/research/mass_gap_u1_native_pair_sector_projection_20261229`](mass_gap_u1_native_pair_sector_projection_20261229) | 5 | Native pair identification and conditional common vacuum sector square |  |
+| [`n1/research/mass_gap_u1_native_physical_measurement_time_regular_20261229`](mass_gap_u1_native_physical_measurement_time_regular_20261229) | 13 | Actual native physical same-core locality and original time regularity |  |
+| [`n1/research/mass_gap_u1_native_primary_scope_and_mixed_tag_20261229`](mass_gap_u1_native_primary_scope_and_mixed_tag_20261229) | 12 | Native original primary source scope and fixed-tag Gaussian covariance |  |
 | [`n1/research/mass_gap_u1_native_primary_stationary_and_offdiagonal_20261229`](mass_gap_u1_native_primary_stationary_and_offdiagonal_20261229) | 4 | Original stationary affine-base source and offdiagonal Ward argument |  |
+| [`n1/research/mass_gap_u1_native_xi_conditional_ledger_20261229`](mass_gap_u1_native_xi_conditional_ledger_20261229) | 13 | Conditional native xi supplier ledger, actual Band and P source refinements |  |
+| [`n1/research/mass_gap_u1_november_minimal_primary_proof_audits_20261229`](mass_gap_u1_november_minimal_primary_proof_audits_20261229) | 11 | Direct primary November proof-scope audit for minimal physical xi |  |
 | [`n1/research/november_d04_common_hierarchy_20261202`](november_d04_common_hierarchy_20261202) | 7 | D04 — conditional fixed-volume common graded hierarchy |  |
 | [`n1/research/november_d05_interaction_witness_20261203`](november_d05_interaction_witness_20261203) | 67 | D05 separated gauge–gluino covariance on finite Wilson lattices |  |
 | [`n1/research/november_d06_rotation_recovery_20261203`](november_d06_rotation_recovery_20261203) | 56 | Wilson D06: Local cubic equation-of-motion rotation contact |  |
@@ -252,12 +273,13 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/october_route_20261125/w8_scope_decision`](october_route_20261125/w8_scope_decision) | 6 | W8: Scope Decision on `B08`, `B09`, `B10`, and `C14`–`C18` for `Route W-Oct` (`#122`) | #181 |
 | [`n1/research/october_ym_majorana_20261124`](october_ym_majorana_20261124) | 14 | Wilson B08: Opposite frequency-filtered Ward signs at the physical cut | #53 |
 | [`n1/research/openai_november_reproduction_20261201`](openai_november_reproduction_20261201) | 37 | Adjoint overlap C01: all-admitted gap for the actual first physical blocking |  |
-| [`n1/research/overlap_adjoint_20261205`](overlap_adjoint_20261205) | 5507 | Adjoint overlap: a complete positive finite Majorana measure and its remaining massless suppliers |  |
+| [`n1/research/overlap_adjoint_20261205`](overlap_adjoint_20261205) | 5515 | Adjoint overlap: a complete positive finite Majorana measure and its remaining massless suppliers |  |
 | [`n1/research/overlap_d01_2_opposite_weyl_20261226`](overlap_d01_2_opposite_weyl_20261226) | 51 | Opposite-Weyl low windows on the fitted massless family |  |
 | [`n1/research/overlap_d11_nonexact_center_flux_20261226`](overlap_d11_nonexact_center_flux_20261226) | 39 | Nonexact center flux in the four-sign adjoint overlap measure |  |
 | [`n1/research/overlap_e10_actual_finite_predictor_frame_trace_dec29`](overlap_e10_actual_finite_predictor_frame_trace_dec29) | 6 | Actual fixed-cutoff predictor directional trace and local frame rank defects |  |
 | [`n1/research/overlap_e10_actual_shared_birth_and_moderate_skeleton_dec29`](overlap_e10_actual_shared_birth_and_moderate_skeleton_dec29) | 4 | Actual shared birth pair and narrow moderate-skeleton combinatorics |  |
 | [`n1/research/overlap_e10_all_finite_local_passive_extension_20261228`](overlap_e10_all_finite_local_passive_extension_20261228) | 3 | All fixed finite local physical polynomial collision lists |  |
+| [`n1/research/overlap_e10_ancestral_regular_first_and_second_crossing_20261229`](overlap_e10_ancestral_regular_first_and_second_crossing_20261229) | 9 | Original clean numerical ancestry and conditional two regular scalar crossings |  |
 | [`n1/research/overlap_e10_bad_density_cross_passive_subtraction_20261228`](overlap_e10_bad_density_cross_passive_subtraction_20261228) | 4 | Actual raw-column joint hard-predictor jump and unshifted bad-density carrier |  |
 | [`n1/research/overlap_e10_designated_near_completed_norm_hold_dec29`](overlap_e10_designated_near_completed_norm_hold_dec29) | 4 | Original designated near-contact finite envelope and frozen gate scope |  |
 | [`n1/research/overlap_e10_dim3_local_collision_old_null_20261228`](overlap_e10_dim3_local_collision_old_null_20261228) | 3 | Actual local dimension-three even collision and old null-source compatibility |  |
@@ -265,6 +287,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/overlap_e10_direct_L_passive_velocity_20261228`](overlap_e10_direct_L_passive_velocity_20261228) | 11 | Original E10 measured-source direct L, passive moments and velocity |  |
 | [`n1/research/overlap_e10_direct_centered_complement_nearest_graph_dec29`](overlap_e10_direct_centered_complement_nearest_graph_dec29) | 7 | Original E10 direct-record centered complements and nearest-distance graph bounds |  |
 | [`n1/research/overlap_e10_direct_triple_full_even_erratum_dec29`](overlap_e10_direct_triple_full_even_erratum_dec29) | 3 | E10.2 concentrated triple contact: quantitative erratum |  |
+| [`n1/research/overlap_e10_disjoint_ancestor_block_coupling_20261229`](overlap_e10_disjoint_ancestor_block_coupling_20261229) | 6 | Actual clean disjoint-ancestor blockwise coupling and signed tag difference |  |
 | [`n1/research/overlap_e10_final_physical_reader_short_connector_dec29`](overlap_e10_final_physical_reader_short_connector_dec29) | 5 | Final physical singlet reader and short relative connector |  |
 | [`n1/research/overlap_e10_fixed_multi_local_raw_canonical_dec29`](overlap_e10_fixed_multi_local_raw_canonical_dec29) | 3 | Fixed multi-local raw canonical passive-contact recursion |  |
 | [`n1/research/overlap_e10_general_local_retained_original_inverse_dec29`](overlap_e10_general_local_retained_original_inverse_dec29) | 5 | Original general-local retained and current contact resolution |  |
@@ -282,6 +305,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/overlap_e10_one_U_two_local_active_W_only_dec29`](overlap_e10_one_U_two_local_active_W_only_dec29) | 3 | Original fixed rectilinear W-only gauge derivative, one U and two local equations |  |
 | [`n1/research/overlap_e10_original_current_raw_baseline_dec29`](overlap_e10_original_current_raw_baseline_dec29) | 4 | Actual one-local current-row and original weight-four mixed baseline |  |
 | [`n1/research/overlap_e10_original_physical_bilinears_source_release_dec29`](overlap_e10_original_physical_bilinears_source_release_dec29) | 9 | Actual original E10 physical six-bilinear source release |  |
+| [`n1/research/overlap_e10_original_regular_tag_components_20261229`](overlap_e10_original_regular_tag_components_20261229) | 5 | Original regular tag covariance and normalized independent-group algebra |  |
 | [`n1/research/overlap_e10_original_subband_and_private_irrep_20261229`](overlap_e10_original_subband_and_private_irrep_20261229) | 6 | Actual smaller-middle skeleton and fixed-irrep private-stretch bounds |  |
 | [`n1/research/overlap_e10_projected_mixed_local_and_exact_scalar_dec29`](overlap_e10_projected_mixed_local_and_exact_scalar_dec29) | 4 | Projected direct concentrated contact with arbitrary fixed local labels and exact scalar transported complemen |  |
 | [`n1/research/overlap_e10_raw_mixed_ordinary_and_current_bridge_dec29`](overlap_e10_raw_mixed_ordinary_and_current_bridge_dec29) | 5 | Original mixed local ordinary/equation six-bilinear and bounded current bridge |  |

@@ -1,0 +1,3 @@
+# Original regular tag covariance and normalized independent-group algebra
+
+Three exact independently narrow-reviewed notes. One actual regular weak1 branch: common Vbar and exact unchanged unaffected marginal give p_s g root tag sensitivity, product tag martingale yields one regular s p_s g^2 covariance. Conditional on genuinely independent registered complete read/tag components, mixed Gaussian/tag differences apply to centered normalized group coefficients; normalized polymer degree≥2 sum pays p_s g² under exact bounded deterministic factor and complete grouping assumptions. Hard/profile/negative, multilevel ancestry and full original deletion-H factorization remain open; no global E10.2 or score.

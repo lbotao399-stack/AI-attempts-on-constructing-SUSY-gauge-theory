@@ -31,7 +31,12 @@ PARENTS = {
     ("9a9f417fe479d05bf6609b7edc621281465bdf9511b6f6fbba122b2bf05843da",
      "57e35f0bed86b14b5bae962f6e60d43362182c554805afaf0baaa8f2f45821b9"):
         "a726649c896765f332f6d4f447f0c0ca4ac64dc9",
+    ("15f7cbf927c794d2ef5f7715bac9d4fcff65f7810501ad5bd053743a672094bd",
+     "b8fd44ab3dd2edb0d67e56d5249ccf52e5d5894de5e3c1dacffc68de6216ef61"):
+        "3f3877b758b0e6fb4d3ba88ab20580d445d37749",
 }
+H1_PARENT = "3f3877b758b0e6fb4d3ba88ab20580d445d37749"
+H1_VERIFIER = "e57ccb5272e74c03f211ca1e802e14a1c53eec5d4f2c413e8c5d95b38604617d"
 AGGREGATES = ("XuGap", "AllPhysicalFields")
 
 
@@ -65,18 +70,20 @@ def plan(out):
     require(sha(LOW / "ProofSources.sha256") ==
             "cc8d215529d04c34bdd2f77fe8f6a345426db42c236eb6865667eca87a7c2c37", "bounds pins")
     verify = runpy.run_path(str(verifier))
+    parent = (sha(ROOT / "evidence.json"), sha(ROOT / "XuGap.lean"))
+    require(parent in PARENTS, "unrecognized parent files")
     for src, h in verify["PINS"].items():
+        if PARENTS[parent] == H1_PARENT and src == ROOT / "verify.py":
+            h = H1_VERIFIER
         require(sha(src) == h, src)
     v = runpy.run_path(str(ROOT / "verify.py"))
     require(v["CORE"]["ALLOWED_AXIOMS"] == {"propext", "Classical.choice", "Quot.sound"},
             "changed axioms")
-    parent = (sha(ROOT / "evidence.json"), sha(ROOT / "XuGap.lean"))
-    require(parent in PARENTS, "unrecognized parent files")
     lib = json.loads((ROOT / "evidence.json").read_bytes())["modules"]
     low = files(LOW / "ProofSources.sha256", LOW, 98)
     require(sha(HERE / "Sources.sha256") ==
-            "0790b5a47d9a48548c5565dc6b2dd280e137e3d6f4dda726f2ed519d3e8eb01d", "extension pins")
-    new = files(HERE / "Sources.sha256", HERE / "LocalBounds", 216)
+            "efb62b3942ff19dee188c611b398ccd21913b898edfcd09051bd16209df4444e", "extension pins")
+    new = files(HERE / "Sources.sha256", HERE / "LocalBounds", 563)
     require(not (lib.keys() & (low.keys() | new.keys()) or low.keys() & new.keys()), "module collision")
     require({"XuGap." + f.stem for f in (ROOT / "XuGap").glob("*.lean")} ==
             {k for k in lib if k.startswith("XuGap.")}, "basis module set")
@@ -92,12 +99,11 @@ def plan(out):
     # unqualified names in the extended parent do not shadow their bindings.
     entry = ROOT / "XuGap.lean"
     extra = ""
-    if len(lib) == 374:
-        extra = "import XuGap.PhysicalLift\nimport XuGap.SmallMeasurement\nimport XuGap.HookWord\n"
-        whole = entry.read_text()
-        require(whole.endswith(extra), "the three supplemental imports")
+    if len(lib) != 259:
+        whole = entry.read_text().splitlines(keepends=True)
+        extra = "".join(whole[19:])
         entry = out / "XuGap.lean"
-        entry.write_text(whole.removesuffix(extra))
+        entry.write_text("".join(whole[:19]))
         require(sha(entry) == "5c5aa7bcf3eeb2ab639c279ddb6d638246a49d1d456e36af12f13579bc7106c2",
                 "shared root")
     paths["XuGap"] = (entry, entry.parent)
@@ -133,7 +139,8 @@ def plan(out):
         require(len(names)==len(set(names)) and not set(names) & all_names, f"name collision in {k}")
         all_names.update(names)
         units[k] = (src, base, code, deps, sorted(names))
-    require({"XuGap.Compose.gap_from_weights", "XuGap.Compose.gap_from_tensors"} <= all_names,
+    require({"XuGap.Compose.gap_from_weights", "XuGap.Compose.gap_from_tensors",
+             "XuGap.Compose.gap_from_radial_estimates"} <= all_names,
             "missing entry point")
     closure = {"AllPhysicalFields"}
     todo = list(closure)

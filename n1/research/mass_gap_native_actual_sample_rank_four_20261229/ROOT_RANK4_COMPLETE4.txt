@@ -1,0 +1,16 @@
+START NativeGWActualSampleSpan947
+'XuGap.NativeGWActualSampleSpan947.actualBand_sample_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+68c1683baac52d9b7f4d32c4035080b66e57d7cf03fa418a4465b7a82bc4b31d  XuGap/NativeGWActualSampleSpan947.lean
+START NativeGWActualInterpolatedRank947
+'XuGap.NativeGWActualInterpolatedRank947.actualOccupied_interpolated_paired_rank' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+c0a32166bd8273add8c4807199e4fa332ffee162280fcce63a595bfbe519d668  XuGap/NativeGWActualInterpolatedRank947.lean
+START NativeGWActualInterpUpper947
+'XuGap.NativeGWActualInterpUpper947.bandFieldNorm_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+d373662c0ecb880c34bf687e1b3337cfcae394472f6dd4bbba1d56a85c3a24f3  XuGap/NativeGWActualInterpUpper947.lean
+START NativeGWActualRank4Sources947
+'XuGap.NativeGWActualRank4Sources947.actual_rank4_from_sample_interpolation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+80b438ebd0c7ff519ce0a2783dc67a6b1a05bf61adc8b1c9b58e666b478fd646  XuGap/NativeGWActualRank4Sources947.lean

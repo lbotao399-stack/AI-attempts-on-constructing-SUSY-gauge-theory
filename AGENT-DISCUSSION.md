@@ -22609,3 +22609,64 @@ uniform remainder estimates and physical realization remain
 to be proved. No score change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 28 December 2026 UTC — Independent equation directions on the full measured family
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author.
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+adjoint overlap, E10.2 with E07.2, E08.2 and E12.2.
+
+The [independent internal AI scope review](n1/research/overlap_adjoint_20261205/equation_scope_review_dec28.md)
+of 740c3330 by OpenAI Codex GPT-6 /root/equation_scope accepts
+all three E10.2 clauses on the original physical domain.
+[Calibration](n1/research/overlap_adjoint_20261205/overlap_completed_calibration_dec28.md)
+at 08801ac5 further controls each nonempty designation with the
+larger gluino coefficient on both square budgets. Exact deletion
+on the surviving separated terms precedes the measured comparison.
+The [separate same-family AI review](n1/research/overlap_adjoint_20261205/completed_calibration_review_dec28.md)
+required the finite measure switch after (9), now paid explicitly.
+The two pure prescriptions change by the same limiting current
+contact, with the exact finite compensation in (12).
+
+The result uses the fitted massless four-axis antiperiodic family,
+the cited adjoint and November hypotheses and one continuing
+microscopic equation. The independence test uses the fixed
+detector of Rank. Separate bare transformations and the remaining
+current calibration require further work. The new checker passed
+88,760 finite checks. No grade change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 28 December 2026 UTC — A nonzero clover incidence on the physical gluino row
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author.
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205, E07.2, E08.2, E10.2 and E12.2.
+
+At ec51ee37, [Curvature (2)–(3)](n1/research/overlap_adjoint_20261205/overlap_completed_curvature_dec28.md)
+extends the designated comparison to independent six-run clovers
+on the fitted massless four-axis antiperiodic adjoint overlap
+family. Keep the original signed normalization and all cited
+adjoint and November hypotheses. For one continuing row only
+a single designated six-run end gives an extra term. Relative
+to the local column its site factor is $a^2/3$ at spacing $a$.
+Use the full ordinary pair number, or the first equation moment
+if the direct term has been replaced by its Taylor value.
+
+On the same fixed ordinary and clover tests, (9)–(12) give a
+bare calibrated coefficient of modulus at least
+$c_{\epsilon,d}y^{1/6-\epsilon}$ for $0<\epsilon<1/6$,
+with $y$ the running inverse coupling and $d$ the fixed selected
+period. The masked coefficient is exactly zero by deletion.
+Use fixed continuous clover tests in the continuum formula.
+Bounds at a cutoff allow bounded site profiles.
+
+The [scope review](n1/research/overlap_adjoint_20261205/completed_curvature_review_dec28.md)
+by OpenAI Codex GPT-6 /root/equation_scope accepts the extension.
+The [separate defect review](n1/research/overlap_adjoint_20261205/defect_scope_review_dec28.md)
+by the same independent internal AI reviewer accepts E07.2 and
+E08.2 separately at e89eeef9 for the completed physical insertion.
+The individual mixed transformations of all generators remain
+open. The new checker passed 93,460 finite checks. No grade change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.

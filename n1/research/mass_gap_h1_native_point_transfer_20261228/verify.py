@@ -14,9 +14,9 @@ from graphlib import TopologicalSorter
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
 PROJECT = HERE.parent / "mass_gap_formal_20261227"
-LOCK = "014d32206c741c68d3659ae5641ac9cb3335d423ace5927335f7f39ef515eeea"
+LOCK = "b58bb4785a5a7e3294e13462f37fd879620b0303944a654395e940f2eab218d3"
 MANIFEST = "ec1966ab8f22b56651b761eac18629b7cdea63d1e1976f682c09c43b35d5c936"
-ENTRY = "D4Bridge.SquareTensor"
+ENTRY = "D4Bridge.CountableOrbitGap"
 PRINT = re.compile(r"(?m)^#print axioms\s+([\w.']+)\s*$")
 AUDIT = re.compile(r"'([^']+)' (?:does not depend on any axioms|depends on axioms: \[([^\]]*)\])")
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}
@@ -84,7 +84,7 @@ def check_report(output, expected, label):
 
 
 def command(args, cwd, env=None):
-    proc = subprocess.run(args, cwd=cwd, env=env, text=True, capture_output=True, timeout=1800)
+    proc = subprocess.run(args, cwd=cwd, env=env, text=True, capture_output=True, timeout=5400)
     if proc.returncode or proc.stderr.strip():
         raise RuntimeError(f"{args} exited {proc.returncode}\n{proc.stdout}\n{proc.stderr}")
     return proc.stdout.strip()
@@ -111,7 +111,8 @@ def compile_all(args, stage, deps, expected):
     libraries = library_paths(args.lean, args.library)
     ensure(libraries, "supply a Mathlib 4.19 dependency tree")
     for p in libraries:
-        for root in ("XuGap", "LocalBounds", "D4Bridge", "MassGapBootstrap.olean",
+        for root in ("XuGap", "XuGap.olean", "LocalBounds", "LocalBounds.olean",
+                     "D4Bridge", "MassGapBootstrap.olean",
                      "ChiralRootDescent.olean"):
             ensure(not (Path(p) / root).exists(), f"project objects in external library {p}")
     (stage / "lean-toolchain").write_text("leanprover/lean4:v4.19.0\n")

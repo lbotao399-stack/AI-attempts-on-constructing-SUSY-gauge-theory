@@ -1,0 +1,35 @@
+# Fixed magnetic P vacuum lower via the actual flat filled graph determinant
+
+Primary Pair 0f4334c04f2629329b591f6da73ff810f4751549 §3(7) and (4); Band e176c6c964288af87196c09aca8254ffd5346b38 §§2,5; original First boxes overlap_division_small_dec24.md (1)–(4), Vocabulary Vacuum Lemma3, original occupied Bands and Stationary rows. Same original fixed-L A trajectory and P geometry, SAME compensated scalar u_0^P. This is a more explicit finite flat-vacuum determinant estimate under the actual original free-strip/transported projection and stationary row bounds. It does not use the charged patch, reduced Pfaffian lower or a changed gauge measure.
+
+## 1. All color meshes have a flat gap and summable inverse
+
+At the original flat P connection the two adjoint holonomies are diag(1,−1,−1), diag(−1,1,−1), periodic spin. For each of the three adjoint colors, at least one of its first two momentum components is shifted by π/n. Thus in its centered mesh p_μ=2π(k_μ+α_μ)/n with α_μ∈{0,1/2}, |p|≥π/n. The actual accumulated free occupied symbol at width M=L^N has plus projection singular value s_M(p)=(1+v_M·v_M)^−1/2≥c|p| in the centered real cube, uniformly in width by the primary Bands as used in Band §2. Let A_0 denote the plus projection matrix of the actual paired flat filled basis. It is invertible in complex dimension d_+=6n⁴, quaternionic. For the centered mesh the count of points with |p|≤r is at most C(1+nr)^4, uniformly in the three shifts. Divide into dyadic shells r∼2^j/n up to a fixed cube radius. For b=1,2,
+Σ_p s_M(p)^−b ≤ C n^b Σ_{0≤j≤log_2(Cn)} 2^{(4−b)j} ≤ C' n^4,
+including the fixed spin/color multiplicities. Therefore ||A_0^{-1}||_op≤Cn, ||A_0^{-1}||_1≤Cn⁴ (trace norm), and the Fourier coordinate rows of the flat mixed graph X_0=(minus projection)A_0^{-1} have ||X_0 e_j||₂+||X_0^*e_j||₂≤C by normalized Fourier Plancherel and the b=2 sum. This is the crucial four-dimensional improvement over bounding every singular value by n^-1. No zero Fourier mode is inserted.
+
+## 2. Actual weak flat patch and coherent paired basis
+
+On the true flat-link chord ball of radius x^-1 in P, keep the original actual H=P_M(U) and C_0 stationary displacement. Use the primary transported path-swap/strip bounds on the common flat holonomy lift: ||H−H_0||≤C_L x^-1 at all depths including true period translates; the original stationary displacement is ||C_0||≤C_L(x^-1+e^(-c_L n)) by curvature O(x^-1) and its whole recorded winding labels. These are the same original flat row bounds invoked in Pair §3, not inferred from a generic finite action. Denote ε=x^-1+e^(-c_L n). The actual rank agrees with flat as ||H−H_0||<1. On ran H_0 take the canonical isometry
+W=H H_0 (H_0 H H_0|ran H_0)^{-1/2}.
+Its Gram is identity; using the positive inverse square-root series on H_0H H_0=I+O(ε) shows ||W−H_0||≤Cε. This map intertwines the paired antiunitary structures because the projections and positive functional calculus do. Transport the fixed flat paired basis by W; its wedge is the actual normalized occupied orientation (a change of paired orthonormal basis has complex determinant +1). The unnormalized actual stationary wedge is ∧(1+C_0)Ψ_H. Its plus projection matrix A and minus matrix B in the fixed flat basis/domain satisfy
+A=A_0+ΔA, B=B_0+ΔB, ||ΔA||+||ΔB||≤C_L ε.
+Use the actual stationary graph, not an independently normalized displacement.
+
+Then E=A_0^{-1}ΔA has ||E||≤Cnε→0 and
+||E||_1≤||A_0^{-1}||_1||ΔA||≤C n⁴ ε→0
+for Pair's one fixed n=n_0 d∼x^{1/4}S_x^{-3/8}; n⁴/x≤81 S_x^{-3/2} and exponential winding negligible. Thus A invertible and
+|log det(A)/det(A_0)|≤Σ_{k≥1} ||E||_1 ||E||^{k−1}/k ≤2||E||_1=o_x(1).
+Here log refers to the continuous real determinant ratio in the paired orientation; the complex log series is justified at ||E||<1 and its trace exponent is exact. Quaternionic invertibility yields positive determinant, fixed orientation. In particular the actual relative stationary empty wedge amplitude tends to one against the FLAT filled amplitude, uniformly in original depth/large A period. Crude lower det(A_0)≥(c/n)^{6n⁴}, but we do NOT divide by it separately for every source term.
+
+## 3. Actual full unmarked exponent in the same graph units
+
+The actual curved mixed graph X=B A^{-1} satisfies
+X−X_0=(ΔB−X_0ΔA) A^{-1}.
+Using ||X_0||≤Cn, ||A^{-1}||≤2Cn gives ||X−X_0||≤C n²ε=o_x(1), since n²/x≤9x^-1/2S_x^-3/4. Thus its coordinate row/column bounds remain a uniform C_* in both directions, by the explicit flat b=2 bound above. The full same-graph CAR conjugation T=∧(1+X) is the original vacuum case of Band(9),(10) with E=0: <Ω+|T=<Ω+|, stationary wedge=det(A) TΩ+, and projected creation/removal columns conjugate by 1−X and 1+X*. Their coordinate norms are ≤C_* times the original absolute row bound on H; general columns pay actual ℓ¹ norms. Therefore the full relative evaluation of any k-slot word is ≤C_*^k, in the SAME positive det(A) normalization; no E missing factors needed on the flat vacuum patch. Choose h above this fixed C_* in the original permissible pre-threshold letter choice (uniform constants from free meshes and actual flat row delay). On this true weak flat patch actual repair is inactive and the original complete regular exponent R_0 obeys ||R_0||_h≤C n⁴ w(x)→0, scalar difference from common A absorbed as prescribed, packing=1. Thus inserting e^{R_0} changes the actual relative empty wedge amplitude by at most exp(||R_0||_h)−1=o_x(1). This pays every term including higher slots and nonconstant scalar in its original norm, not just a fitted two-leg evaluation. For x sufficiently large the true complete terminal vacuum marginal on the flat ball, after removing the same positive gauge/stationary compensated scalar, is ≥det(A)/2≥det(A_0)/4.
+
+The original fixed-dimensional gauge and stationary scalar factor outside this graph is positive and bounded below by e^{-C(1+x)n⁴} on that actual ball by First boxes/Pair §3 in the same scalar u_0^P. The Haar product volume of the flat chord ball is strictly positive at the fixed n, x (it may be very small; lower bound (c x^-3)^{4n⁴} from independent SU2 local coordinates suffices). Original full vacuum nonnegative marginal on the complement, not graph termwise sign, gives
+e^{-u_0^P} Z_P ≥ (c x^-3)^{4n⁴} e^{-C(1+x)n⁴} (c/n)^{6n⁴}/4 >0
+independently of original N and larger A period at that fixed x,n. The original upper remains the separate absolute fixed-terminal size bound from First boxes / Vacuum Lemma1 / Pair(4), using the actual same A compensator and P comparison. This proves the denominator lower conditional the original actual free/curved stationary and complete unmarked source suppliers, not a new microscopic topology lower.
+
+This vacuum estimate concerns the flat P ball (all colors nonzero flat momentum) only; the positive charged source uses the DISTINCT magnetic rank-four patch and same actual scalar/denominator. It does not transfer ξ or assert a physical gap/score. The actual original stationary/occupied chart and complete recorded unmarked small norm at all depths are essential bindings.

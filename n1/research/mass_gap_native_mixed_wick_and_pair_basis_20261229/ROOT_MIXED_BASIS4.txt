@@ -1,0 +1,10 @@
+START NativeStationaryMixedGaussian947
+'XuGap.NativeStationaryMixedGaussian947.cubic_wick_ibp' depends on axioms: [propext, Classical.choice, Quot.sound]
+fdfca3ef9ffd3630c3118ccd3a52f52a41fa3858abd65b26eb8919297e74ad38  XuGap/NativeStationaryMixedGaussian947.lean
+START NativePairBasisIndependence947
+'XuGap.NativePairBasisIndependence947.halfTrace_conj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativePairBasisIndependence947.halfTrace_conj_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativePairBasisIndependence947.pair_trace_basis_independent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+55d327d8fec8d961a20a76b1adbda4a76b9e1b4c35b465f115681488f745fce8  XuGap/NativePairBasisIndependence947.lean

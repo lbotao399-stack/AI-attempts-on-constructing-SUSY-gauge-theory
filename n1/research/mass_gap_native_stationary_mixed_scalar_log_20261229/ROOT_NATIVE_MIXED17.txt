@@ -1,0 +1,21 @@
+START NativeMixedTagCovariance947
+'XuGap.NativeMixedTagCovariance947.avg_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeMixedTagCovariance947.avg_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeMixedTagCovariance947.avg_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeMixedTagCovariance947.avg_mul_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeMixedTagCovariance947.avg_mul_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeMixedTagCovariance947.avg_norm_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeMixedTagCovariance947.centered_norm_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeMixedTagCovariance947.cov_centered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeMixedTagCovariance947.cov_single_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeMixedTagCovariance947.avg_variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeMixedTagCovariance947.cov_product_tower' depends on axioms: [propext, Classical.choice, Quot.sound]
+5e04719c5f5f138a8b95f1385b71348cab04792807b08214b2d5acd53e0acd14  XuGap/NativeMixedTagCovariance947.lean
+START NativeStationaryMixedLog947
+'XuGap.NativeStationaryMixedLog947.avg_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeStationaryMixedLog947.avg_real_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeStationaryMixedLog947.log2_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeStationaryMixedLog947.cov_neg_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeStationaryMixedLog947.cov_sub_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeStationaryMixedLog947.mixed_log2' depends on axioms: [propext, Classical.choice, Quot.sound]
+cafe0fa3bfd0c5498e313b3ff710dd01100e9ba12d70ebfe3803f85d21da3f7c  XuGap/NativeStationaryMixedLog947.lean

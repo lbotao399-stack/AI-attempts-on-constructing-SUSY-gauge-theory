@@ -1,0 +1,3 @@
+# Actual comparison-visible balanced compulsory-kernel source payment
+
+Exact independently peer-accepted identity for a specific balanced bare true-kernel invisible-observer class: compulsory plus pair and original actual comparison T visibility, summed F_i source equals half complex Hilbert-Schmidt norm squared times actual complete-pair base. Global original rapid bound pays subset with genuine T visibility ≥ threshold; full signed mass ket bound uses actual Retained empty-label identity. Both B and T invisible, other balanced final line failures and fixed-U conditional normalization not paid. Research-only narrow source gain; no U07/U09 gate or score.

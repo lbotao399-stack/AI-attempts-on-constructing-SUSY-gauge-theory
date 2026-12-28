@@ -1,0 +1,5 @@
+'XuGap.NativeConnectedGradeCauchy947.cauchy_norm_le_circle_sup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeConnectedGradeCauchy947.actual_grade_cauchy' depends on axioms: [propext, Classical.choice, Quot.sound]
+a66cd04131a2f21b3242dbd09f55bc39bf9964330791304e83408c029f827384  XuGap/NativeConnectedGradeCauchy947.lean
