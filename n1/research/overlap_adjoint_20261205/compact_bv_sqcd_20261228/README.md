@@ -57,6 +57,7 @@ At the logarithmic Wilson coupling [bulk pressure](simple_pressure.md) gives a c
 * [Products](products.md) keeps the sector sum of a central quotient. It gives a conditional interacting extension to certain products with a torus. The comparison in flux above keeps the semisimple classes without such suppression.
 
 [Connected groups](connected_groups.md) combines these results for any compact connected pure group. The finite check tests [diagonal center characters and the SUSY signs](check_connected_groups.py). [Mixed fields](mixed_fields.md) constructs local products from different factors with a common spacetime argument, with [the abelian translation and energy tests](check_mixed_fields.py).
+n[Disconnected groups](component_sum.md) derives the finite sum over component holonomies, obstructions and twisted central corrections. [The calculator](component_data.py) computes their finite cohomology and multiplicities.
 
 [Unequal separations](nested_scales.md) gives the cluster expansion with individual distance costs. [Euclidean extension](mixed_extension.md) uses it recursively to construct a product at coincidences, including mixed vertices. [Mixed Ward identities](mixed_bv.md) derives a global master equation and a local profile identity in this prescription. Check [the powers](check_nested_scales.py), [a solvable shell model](check_mixed_extension.py) and [the graded change of contact](check_mixed_bv.py). The interacting argument is conditional and this prescription can differ by contacts from the original one.
 
