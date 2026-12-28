@@ -87,6 +87,8 @@ At the logarithmic Wilson coupling [bulk pressure](simple_pressure.md) gives a c
 
 [Pressure for the chiral word](sqcd_pressure.md) bounds the logarithm of its residual ratio by $O(V\beta^{-1/9}(\log\beta)^{8/9})$. It compares local microscopic curvature laws and keeps the reduced determinant at the doubler corners. [Coefficient checks](check_sqcd_pressure.py) cover the analytic continuation.
 
+[Nonzero index at higher flavors](sqcd_rank.md) bounds the surviving rank by $N-2$. [The two-color formula](sqcd_two.md) computes the first allowed coefficients at $f\ge N-1$ as finite charged integrals with $f-N+2$ pairs. The rank-$r$ meson law uses a rectangular Wishart matrix. See the [rank](check_sqcd_rank.py) and [reduction](check_sqcd_two.py) checks.
+
 [Simultaneous removal](higgs_soft.md) treats $s=t^{-1/2}$ and a pinned real orbit $R$ with $R/s\to\infty$, including charged light matter. It compares the full residual measures to order $s/R$. [The BV comparison](higgs_soft_bv.md) keeps the correction to the gauge ghost. [The $SO(4)$ test](check_higgs_soft.py) includes a divergent imaginary displacement with controlled differences.
 
 [Cubic reduction](higgs_cubic.md) includes a growing superpotential Hessian and the three-adjoint example. [The central gauge term](extended_reduction.md) explains the background shift of the gauge-ghost antifield. Check [the mass powers and ghost profiles](check_higgs_cubic.py).
