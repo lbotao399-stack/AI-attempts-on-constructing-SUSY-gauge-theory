@@ -1,0 +1,3 @@
+# Actual original anti real/imag, cyclic zero-transfer and seminorm graph supplier
+
+The literal local even core product and original cyclic span provide zero-transfer exclusion on the actual compressed source and uniform centered recovery. Real/imag split and center/shift identities are exact, and original spectral energy seminorms and graph maps respect translation and products. This includes actual refined boost time undo on its specified transfer support. The full local primitive source variation, graph field adapter and uniform refined (4)–(5) remain open. Research only, no H1 score change.

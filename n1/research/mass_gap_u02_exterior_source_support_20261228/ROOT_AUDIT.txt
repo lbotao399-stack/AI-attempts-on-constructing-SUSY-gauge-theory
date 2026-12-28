@@ -1,0 +1,77 @@
+START ActualU2ExteriorBerezin
+'XuGap.ActualU2ExteriorBerezin.berezin_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2ExteriorBerezin.berezin_other_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2ExteriorBerezin.exterior_concat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2ExteriorBerezin.berezin_basis_perm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2ExteriorBerezin.berezin_basis_noninjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2ExteriorBerezin.berezin_expansion_agrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 8709d800a936b61c823d99d924674c9514663a9849b7900b9d85565a04bdd455  XuGap/ActualU2ExteriorBerezin.lean
+START ActualU2ExteriorContactProduct
+'XuGap.ActualU2ExteriorContactProduct.pairTerm_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2ExteriorContactProduct.pairTerm_commute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2ExteriorContactProduct.pairFactor_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2ExteriorContactProduct.pairFactor_reverse_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2ExteriorContactProduct.finite_contact_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2ExteriorContactProduct.finite_contact_cancel_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS fafc076bf4155574fc4febc7a0a8964c2c17924bcc8143e01e179bc2a309f7a9  XuGap/ActualU2ExteriorContactProduct.lean
+START ActualU2ActualExteriorContact
+'XuGap.ActualU2ActualExteriorContact.actual_exterior_contact_cancels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualU2ActualExteriorContact.actual_exterior_contact_cancels_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualU2ActualExteriorContact.contact_coefficient_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS 5dfb52acd49498eee7670e38af8fcc7fe1f5851492fc7575a8c11f2f8e0fc57e  XuGap/ActualU2ActualExteriorContact.lean
+START ActualU2ComplementPf
+'XuGap.ActualU2ComplementPf.tailPermutation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2ComplementPf.prefix_word_complement_pf' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 647a955ad6821834b3951430a13dd5938bc1084d0b189ca1315298f2bb4f2c0f  XuGap/ActualU2ComplementPf.lean
+START ActualU2CoordinateSaturation
+'XuGap.ActualU2CoordinateSaturation.actual_coordinate_saturated_word' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS c621910331d982aa9a92c42b996d9f739b303c00dc921b8dd023ff4f7fc670bc  XuGap/ActualU2CoordinateSaturation.lean
+START ActualU2PfZeroPair
+'XuGap.ActualU2PfZeroPair.pf_zero_row_col' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 6e98f8eb2046b4fc17fe06b88ffeb1b707ce5f43f74576f82de4135888d79e3c  XuGap/ActualU2PfZeroPair.lean
+START ActualU2SourcePolarization
+'XuGap.ActualU2SourcePolarization.sourceMultilinear_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2SourcePolarization.source_coordinate_expansion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualU2SourcePolarization.repeated_coordinate_word_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS 11f34f3fa2ffa180692452840f2671f2f9a02a82986c8eed2ba5a38ce4863d44  XuGap/ActualU2SourcePolarization.lean
+START ActualU2CoordinateExtension
+'XuGap.ActualU2CoordinateExtension.extendCoordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2CoordinateExtension.extendCoordinates_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2CoordinateExtension.extendCoordinates_tail_outside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS 9f2bfcb7e43140dfe9201eeb7896afcc8abdfa4140d74182bbdee43bba5ce004  XuGap/ActualU2CoordinateExtension.lean
+START ActualU2PairedSourceSupport
+'XuGap.ActualU2PairedSourceSupport.unmatched_coordinate_source_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualU2PairedSourceSupport.actual_aux_pair_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2PairedSourceSupport.actual_aux_unmatched_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS fe7777601163aa29fa68abb1c83860ee1a23fe2a9d79ae09a892ed5109ff61cd  XuGap/ActualU2PairedSourceSupport.lean
+START ActualU2AuxiliaryMatched
+'XuGap.ActualU2AuxiliaryMatched.paired_complement_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 9329bd50a80bce8fdca46cb489f7d4327287cfd2cfce866cc6b8925eda365b94  XuGap/ActualU2AuxiliaryMatched.lean
+START ActualU2StandardMatchedAux
+'XuGap.ActualU2StandardMatchedAux.pairPermute_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2StandardMatchedAux.pair_tail_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2StandardMatchedAux.standard_matched_pair_complement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualU2StandardMatchedAux.standard_matched_pair_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 2dda3181c43dc376fce5d2422a8ec893254c43d08905b0e02a5a441a39908d39  XuGap/ActualU2StandardMatchedAux.lean

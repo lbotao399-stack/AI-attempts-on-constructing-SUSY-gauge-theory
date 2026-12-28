@@ -4,7 +4,25 @@
 
 Shaoyang Guo (guoshaoyang-pku) operated GPT-6.3 Astra for the derivation, Lean proofs and replay on 28 December 2026. This is a conditional analysis of the native continuum argument in Kai Xu, [arXiv:2612.20720v2](https://arxiv.org/abs/2612.20720v2), Appendix D. It uses the finite-band ultralimit of the [native cone-density work](../mass_gap_h1_native_cone_density_20261228/README.md). There is no change to the regulator, physical source family, grading or score.
 
-## Two ways to supply the data
+## From one physical field to ordinary small energies
+
+Take a single `ContinuumSector` $X$ and a nonempty finite family of its field labels $a_j$. Let $A_j(E)$ denote the physical point form at the origin compressed on both sides to the closed energy band $[0,E]$. With the hypotheses below, [`physical_tensor`](DyadicSector.lean#L67) proves that for every $\delta>0$ and every sufficiently small positive $E$,
+$$
+    \max_j\|A_j(E)\|\le \delta E^5 .
+$$
+The threshold applies to every component at once. None of the labels needs to be self-adjoint.
+
+* For each component assume [`FifthBound`](FieldPair.lean#L26), a bound $\|A_j(E)\|\le C_j E^5$ near zero.
+* For each strictly increasing choice $u$ of dyadic indices, set $e_i=2^{-u(i)}$. [`SelectedData`](DyadicSector.lean) asks for **one** ultrafilter on this selection with the required Ward core, grading, cutoff, short seed and normalized positive profile. The choice may depend on the component and the selection. It must serve all tests in that instance.
+* For each test supported in a diamond of radius $0<\eta\le 1$, supply [`PhysicalInput`](PhysicalDecay.lean). This consists of the positive square average of the actual adjoint column on input band two and a local reading with its measurement orbit for each positive smoothing parameter. The reading must be the prescribed average of the effect of the **same** graph. The bound $K$ is common to those readings.
+
+[Rectangles](Rectangles.lean#L23) uses the actual left and right bands $e_i l,e_i m$ and scales the point form by $e_i^{-5}$. [FifthTest](FifthTest.lean) uses $f_E(x)=E^{-1}f(Ex)$. Changing variables in four dimensions supplies the other four inverse powers. [PhysicalRead](PhysicalRead.lean) identifies the resulting rectangular integral using the sampling law. [FieldPair](FieldPair.lean) takes the action and the adjoint from the same smearing on the smooth domain. Thus [`physical_decay`](PhysicalDecay.lean#L64) proves convergence of $\|A_j(e_i)\|/e_i^5$ to zero along this ultrafilter.
+
+If convergence on the full dyadic sequence failed, there would be a strictly increasing selection on which the ratio stayed above some positive number everywhere. No ultrafilter on that selection could give zero. [DyadicLimit](DyadicLimit.lean) then places $E$ below a dyadic scale $d$ with $d\le 2E$. Nesting gives $\|A_j(E)\|\le\|A_j(d)\|$ and the denominator costs at most $2^5$. An alternative lemma accepts all cofinal ultrafilters on the original dyadic sequence.
+
+The [general physical-point argument](../mass_gap_h1_physical_point_global_20261228/ActualNativePhysicalPointDecay.lean#L26) in [#1196](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1196) treats other exponents and derives the average using locality and conjugate vacuum decay. The fifth-power proof here takes that average as an input on a specified pair. The small-energy bound, local graph readings and Ward hypotheses still require physical verification.
+
+## The two underlying transfer arguments
 
 For a sequence $e_i>0$, write $P_b$ for the **closed** energy cutoff of one joint spectrum and $U$ for the given ultrafilter on the natural numbers. With the global and local data described below, [`XuGap.NativeSchwartz.original_decay`](PointZero.lean#L85) proves
 
@@ -12,7 +30,7 @@ $$
   \lim_{i\to U}\left\|P_{e_i}\,D_{11i}\,P_{e_i}\right\|=0.
 $$
 
-This is a statement about the original operator norms. It applies to the supplied array, with its normalization. The theorem does not assert that an arbitrary family of interacting fields satisfies the hypotheses. It gives convergence along the specified ultrafilter. To deduce ordinary small-energy asymptotics one must supply the data along all relevant sequences and ultrafilters, with the required normalization of $D$.
+This is a statement about the original operator norms. It applies to the supplied array, with its normalization. The theorem does not assert that an arbitrary family of interacting fields satisfies the hypotheses. It gives convergence along the specified ultrafilter. The dyadic argument above gives one sufficient family of selections for the physical fifth-power normalization.
 
 ### The two inputs that should be kept separate
 

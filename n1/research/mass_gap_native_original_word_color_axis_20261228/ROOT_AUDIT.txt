@@ -1,0 +1,42 @@
+START NativePhysicalColorTensor947
+'XuGap.NativePhysicalColorTensor947.colorAction_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativePhysicalColorTensor947.colorAction_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativePhysicalColorTensor947.colorAction_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativePhysicalColorTensor947.colorAction_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativePhysicalColorTensor947.colorAction_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativePhysicalColorTensor947.colorAction_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativePhysicalColorTensor947.spinColumn_SColor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativePhysicalColorTensor947.colorAction_SColor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativePhysicalColorTensor947.physicalAdjoint_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativePhysicalColorTensor947.physicalAdjoint_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativePhysicalColorTensor947.physicalAdjoint_SColor' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS db3b7bb30e8f19c2f3d9612e9a31b53868d7e15de56508301de70875111baa6b  XuGap/NativePhysicalColorTensor947.lean
+START NativeDonorColorReality947
+'XuGap.NativeDonorColorReality947.donorColorMatrix_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeDonorColorReality947.donorColorMatrix_conj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeDonorColorReality947.donorAd_colorConj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeDonorColorReality947.donorAd_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeDonorColorReality947.donorBasis_conj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeDonorColorReality947.colorConj_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeDonorColorReality947.donorAd_entry_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS a4caf897e39f312d350a04dd265b4a400acddd0e4e2f1382e139dbfae0b018b3  XuGap/NativeDonorColorReality947.lean
+START NativeDonorColorEntries947
+'XuGap.NativeDonorColorEntries947.donorBasis_expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeDonorColorEntries947.donorEntries_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeDonorColorEntries947.donorEntries_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeDonorColorEntries947.donorEntries_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS c56fa9a6d9a72e0e344324db18d97939763dece055ab8579a4656d3c57ce29f6  XuGap/NativeDonorColorEntries947.lean
+START NativeActualBackLinkSU947
+'XuGap.NativeActualBackLinkSU947.actualDeckFrame_SU' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeActualBackLinkSU947.forwardLift_SU' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeActualBackLinkSU947.backLift_SU' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeActualBackLinkSU947.actual_periodized_back_SU' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeActualBackLinkSU947.actual_periodized_backR_SU' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS aca2b8ba70ad66f66772dbe5d4da8f3ca2cc87f3e12da4d48dd4877584fabfb0  XuGap/NativeActualBackLinkSU947.lean
+START NativeReflectedAxisRoster947
+'XuGap.NativeReflectedAxisRoster947.axisRun_reflect' depends on axioms: [propext, Quot.sound]
+'XuGap.NativeReflectedAxisRoster947.orderedAxisWord_reflect' depends on axioms: [propext, Quot.sound]
+'XuGap.NativeReflectedAxisRoster947.torusShift_reflect' depends on axioms: [propext, Quot.sound]
+'XuGap.NativeReflectedAxisRoster947.reflected_grid_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeReflectedAxisRoster947.orderTransport_reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS fd673a30de6651fc0cde5a32a1bd175aeb43f0b9f14355764353ebddb58ede4e  XuGap/NativeReflectedAxisRoster947.lean

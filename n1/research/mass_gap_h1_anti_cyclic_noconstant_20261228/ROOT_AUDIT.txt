@@ -1,0 +1,60 @@
+START ActualRefinedBoostTime
+'XuGap.actualBoostTimeAxis_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualRefinedBoost_time_undo' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS e12aefd31bc26d5cf9b474311d03d27439e3bdf35af89b0a5209cfa9addd7cb2  XuGap/ActualRefinedBoostTime.lean
+START ActualFarSmear
+'XuGap.actualFarApprox_excludes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualFarSmear_excludes' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 6a63fde30563e7984b6bb923c5dc22f523a4f6dc909bfd735211f5338a3fb3b0  XuGap/ActualFarSmear.lean
+START ActualLocalWordFar
+'XuGap.actualLocalWordCore_act' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualLocalWordCore_far' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCenteredCore_shiftVacuum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualLocalWordCore_farScalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 78f1cc857f6909017b00a3b4b0aab97cec0ebe251192c80d606017db346f0650  XuGap/ActualLocalWordFar.lean
+START ActualProductExcludes
+'XuGap.actualGenerated_farScalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualOriginalProduct_excludes' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 311282a76d8dc523f67cc430ccb1e1b30d2b9fd76bc2f17cc47d76aab95da6c1  XuGap/ActualProductExcludes.lean
+START ActualProductNoConstant
+'XuGap.actualOriginalProduct_noConstant' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 00f051d959649c71d5f5e2eaa1018286aa6e509670144c939dac4915b765aefc  XuGap/ActualProductNoConstant.lean
+START ActualNoConstantSum
+'XuGap.actualNoConstant_recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualNoConstant_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS a72e3744010af0034d7fe9b37fffb2b18d7fdba084e92cb80923d9fae6343d4d  XuGap/ActualNoConstantSum.lean
+START ActualTransverseNoConstant
+'XuGap.actualTransverse_centered_fromNoConstant' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 7c49653374750a73a4fe27b115b7c7c6784dfa57f5d3f95d38c9ec5fe1097d05  XuGap/ActualTransverseNoConstant.lean
+START ActualTransversePairNoConstant
+'XuGap.actualTransverse_uniform_pairNoConstant' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 050e05ea39d037b8fd20f60f5a1f592df5f716da3809d715e749edc008bc0c24  XuGap/ActualTransversePairNoConstant.lean
+START ActualPairRealImag
+'XuGap.actualSpatialPair_formal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPairReal_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPairImag_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPair_real_imag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCenteredCore_vacuum' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS ff1931a86cef94ebf2bf257222f97098c2a97b278be34efbf54b3b9e99e2b666  XuGap/ActualPairRealImag.lean
+START ActualPairCenterSplit
+'XuGap.actualCenteredCore_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCenteredCore_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCenteredCore_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPair_centered_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCenteredCore_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 1fc7e36ef3ddb4abe9dc1a9ad8985f53f681db30e3a1ab000101c7fcbf963774  XuGap/ActualPairCenterSplit.lean
+START ActualTranslateSeminorm
+'XuGap.actualTranslate_piece_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualTranslate_p_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualTranslate_p_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualTranslate_p_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 8ff0e72be1b248020fb6d1c77b16e2a7fdebc54d9729fc1c79f9aea711a6ae2a  XuGap/ActualTranslateSeminorm.lean
+START ActualSeminormRegular
+'XuGap.ActualSeminormRegular.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualSeminormRegular.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualSeminormRegular.smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualSeminormRegular.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualSeminormRegular.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualSeminormRegular.shift_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualSeminormRegular.shift_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 671c5e35b3a5c10497939e425fd6156d8b313bf85f568f9c581a75c75e0119cd  XuGap/ActualSeminormRegular.lean

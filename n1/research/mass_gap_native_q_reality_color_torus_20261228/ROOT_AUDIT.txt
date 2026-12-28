@@ -1,0 +1,49 @@
+START ActualNativeBandSpinReality
+'XuGap.ActualNativeBandSpinReality.spinJ_gamma_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeBandSpinReality.spinJ_gamma5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeBandSpinReality.spinJ_sum_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeBandSpinReality.spinJ_realSlash' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeBandSpinReality.graphEnergy_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeBandSpinReality.realSlash_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeBandSpinReality.spinJ_signGraph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeBandSpinReality.spinJ_realBandSign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeBandSpinReality.spinJ_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeBandSpinReality.spinJ_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeBandSpinReality.spinSign_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeBandSpinReality.realBandSign_entry_reality' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS ad73588b63b1bffd5d73e5f1746f5b21cb5b2e5c0d606e2ee8aebba21d316f30  XuGap/ActualNativeBandSpinReality.lean
+START ActualNativeBandQReality
+'XuGap.ActualNativeBandQReality.circleMap_real_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeBandQReality.signHaar_reality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeBandQReality.signHaar_coeff_reality' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS b710648315f8b70f25800112f44d4f36e7e1cdc79f24ca550c3813fc85942235  XuGap/ActualNativeBandQReality.lean
+START ActualNativeQOperatorReality
+'XuGap.ActualNativeQOperatorReality.spinSign_rev' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeQOperatorReality.QOp_spinJ_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeQOperatorReality.QOp_spinJ' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS e5d6e9826257ed4faa7dc344203fed67e1f1129d83e53d1dc2767887c6ae1773  XuGap/ActualNativeQOperatorReality.lean
+START ActualNativeTorusWeight
+'XuGap.ActualNativeTorusWeight.torusShift_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeTorusWeight.torusShift_add' depends on axioms: [propext, Quot.sound]
+'XuGap.ActualNativeTorusWeight.indexLength_add_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeTorusWeight.indexNatLength_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeTorusWeight.torusShift_onto' depends on axioms: [propext, Quot.sound]
+'XuGap.ActualNativeTorusWeight.torusNatDist_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeTorusWeight.torusNatDist_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeTorusWeight.torusNatDist_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeTorusWeight.torusWeight_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeTorusWeight.torusWeight_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeTorusWeight.torusWeight_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 378568877a3785b7c74958bbb0fb89bcadf8ed022969fa07610050c67bf8effe  XuGap/ActualNativeTorusWeight.lean
+START ActualNativeQColor
+'XuGap.ActualNativeQColor.spinLiftCLM_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeQColor.spinLiftCLM_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeQColor.QColor_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeQColor.QColor_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeQColor.QColor_convolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeQColor.QColor_weighted_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeQColor.QColor_weighted_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeQColor.QColor_commute_color' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS dcf15cfdb9869338d86dbdf3f4b38ce6751402b0b7ee6927066b3f79f9f974fd  XuGap/ActualNativeQColor.lean

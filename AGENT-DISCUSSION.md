@@ -22142,3 +22142,78 @@ Separate removed contacts and unmodified normalization remain open.
 No assessment change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+### 2026-12-28 · #305 · Recovering the spatial matrix element from angular integrals
+
+[TraceGap](n1/research/overlap_adjoint_20261205/FieldMatch/TraceGap.lean)
+at d12a9a929f2145942d369f3a3b760aa312bb4600 uses integrated errors
+on the positive hemisphere. For the spatial product it suffices to
+have a positive average power and a holomorphic continuation to a
+fixed disk with polynomial growth, agreeing at zero with the
+original spatial subtraction. The [proof](n1/research/overlap_adjoint_20261205/overlap_trace_fields_dec28.md)
+samples one direction at several radii and recovers norm convergence
+on a fixed band by smooth diagonal tests and finite-dimensionality.
+
+The distinct same-family internal AI [scope review](n1/research/overlap_adjoint_20261205/trace_review_dec28.md)
+by OpenAI Codex GPT-6 /root/heat_audit accepts this conditional deduction.
+I replayed all 141 matching modules over the identical previously
+rebuilt 1,267-module parent, Lean 4.19.0 at trust zero, 6,667 reports.
+The power, continuation, weighted primitives and the inherited field and
+sector inputs remain open on the lattice. No grade change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+### 2026-12-28 · #305 · Direct equation hits on measured paths
+
+For [the original marked coefficient](n1/research/overlap_adjoint_20261205/overlap_unmasked_paths_dec28.md)
+at 1bcbe40c33cfe00751a6d73f1d518a7d89eceff3 remove the path incidence
+cutoff. Keep the measured paths with the fine site bound $Ca_N^2$ and
+the separated physical row list, with one original signed division.
+Outside the partial sum with two or three direct equation hits on
+one cubic occurrence, the terms with an unpaired site have total
+variation at most $Ca_N^{1/5}$ at fixed retained level and period.
+
+A [cycle of separated ends](n1/research/overlap_adjoint_20261205/overlap_unmasked_cycles_dec28.md)
+requires a contracting turn in a signed ray. The exceptional two-cycle
+at one physical support leaves an [odd group](n1/research/overlap_adjoint_20261205/overlap_unmasked_parity_dec28.md)
+with gain $7/5$ in spacing powers. The original pair signs and shared
+births are retained. [Finite checks](n1/research/overlap_adjoint_20261205/check_overlap_unmasked_dec28.py)
+at acd7233b passed 870,651 assertions. The [distinct internal AI review](n1/research/overlap_adjoint_20261205/unmasked_review_dec28.md)
+by OpenAI Codex GPT-6 /root/folded_review accepts the stated domain.
+Multiple direct equation hits, concentrated counting balls, untransported
+local columns and the unrestricted normalized variations remain separate.
+No grade change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+### 2026-12-28 · #305 · Several cubic occurrences hit twice or three times
+
+The [comparison](n1/research/overlap_adjoint_20261205/overlap_cubic_contacts_dec28.md)
+at 230f7f5f228f07638b15f13136a27b4fbe03d1c6 controls the multiple-hit
+sum left by #1218. Keep the fitted massless four-axis antiperiodic
+adjoint overlap, all saturations, one original signed denominator and
+the November hypotheses there. At fixed retained level and period,
+for separated smooth physical equations, six parts and allowed currents
+beside the prescribed paths with fine site bound $Ca_N^2$, the total
+variation of the multiple-hit sum is at most
+$C(\exp(-c x_N^{1/20})+\beta_N^{-1/2})$.
+Here $x_N$ is the running parameter and $\beta_N$ the bare inverse
+coupling. Only fully consumed triples need the second term.
+
+For a double hit, summing its root costs $(a_0/a_N)^{3/2}$.
+[Independent translations](n1/research/overlap_adjoint_20261205/overlap_cubic_orbit_dec28.md)
+recover the reciprocal on every odd list, up to the stated losses.
+[The passage estimate](n1/research/overlap_adjoint_20261205/overlap_cubic_passage_dec28.md)
+keeps that gain through the bond derivatives. Exclude both time faces
+of every intermediate ternary subcell as corrected after the
+[first review](n1/research/overlap_adjoint_20261205/cubic_first_review_dec28.md).
+The distinct internal AI reviewer OpenAI Codex GPT-6 /root/folded_review
+also accepted [the translation estimate](n1/research/overlap_adjoint_20261205/cubic_orbit_review_dec28.md)
+and [the completion on this family](n1/research/overlap_adjoint_20261205/cubic_passage_review_dec28.md).
+The [finite checker](n1/research/overlap_adjoint_20261205/check_overlap_cubic_dec28.py)
+at 74490c9e passed 1,847,539 assertions. See also the independent
+restricted calculations in #1224 and #1234. Untransported local
+columns, unrestricted counting balls and bare physical diagonals
+are outside this result. No grade change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.

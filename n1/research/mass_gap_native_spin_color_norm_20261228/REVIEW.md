@@ -1,0 +1,1 @@
+Independent source scope acceptance from 947local, prior author strict combined module proof, and new root separate genuine imports and trust-zero compilation of exact frozen bytes. All 20 standard axiom reports. Actual transported path, physical row, rank and original measure remain open.

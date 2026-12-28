@@ -1,0 +1,1 @@
+Independent 944ward_math exact source ACCEPT six modules /19 declarations. Root true separate trust-zero replay all exact canonical source bytes and standard axioms; exact prior/base pins checked. Scope requires literal finite local Q/Q²/translation roster and graph bounds on actual original fields; those are explicit physical obligations and no whole C1 or score is asserted.

@@ -1,0 +1,3 @@
+# Actual native occupied raw identity and all-rank paired frame
+
+On actual admitted finite gauge support, a quaternionic paired orthonormal basis of the Wilson occupied subspace exists. With the original native reference and even-volume parity, the actual raw occupied exterior functional equals the literal ordered massless Gaussian at every degree, without inversion or rank restriction. Exact contact Wick inverses and labeled rectangular Cauchy–Binet support the next original centered characteristic and Square. Original physical row phase/order, full centered auxiliary/contact attachment and Square positivity remain to be proved. Research only; no U02 score transition.

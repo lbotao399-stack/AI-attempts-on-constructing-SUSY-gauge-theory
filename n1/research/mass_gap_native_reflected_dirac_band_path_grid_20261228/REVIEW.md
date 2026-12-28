@@ -1,0 +1,1 @@
+Independent 944ward_math source ACCEPT exact nine-module scope. Author genuine separate trust-zero module compilation of all 45 public declarations; root separately compiled all nine exact sources at trust zero and verified only standard axioms. No rank, physical coefficient, mass gap or grade.

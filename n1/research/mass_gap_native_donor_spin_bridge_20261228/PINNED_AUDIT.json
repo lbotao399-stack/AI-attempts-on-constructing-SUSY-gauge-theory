@@ -1,0 +1,18 @@
+[
+  {
+    "module": "XuGap.MagneticSpin947",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_magnetic_reference_20261228/MagneticSpin947.lean",
+    "blob": "e8e3ab0a2c992b11c668557b25dcdf357856fef6",
+    "sha256": "2096243aadcf8b871946cc80df31fe3f1ebd5f531515cc6ec60507b18387a4af",
+    "prints": 11
+  },
+  {
+    "module": "XuGap.NativeDonorSpinBridge947",
+    "kind": "new",
+    "path": "NativeDonorSpinBridge947.lean",
+    "blob": "51bd3ce87843e3fd29ae27250370185f7a44f3a1",
+    "sha256": "bcc4c892893c0fe57e4a05d675b26ab0fd21e267478881f14e326342b3e2cb22",
+    "prints": 13
+  }
+]

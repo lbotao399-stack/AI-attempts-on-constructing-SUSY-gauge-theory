@@ -1,0 +1,66 @@
+[
+  {
+    "module": "XuGap.ActualMagneticPathTransport",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_native_path_defect_20261228/ActualMagneticPathTransport.lean",
+    "blob": "8badad870396b7fbb5642442b3ea504fb5f8ae45",
+    "sha256": "bb6a183e57a07a6593733e2425391502a9e0600e6e4fda0ec19a3f3f1a3f7c7f",
+    "prints": 21
+  },
+  {
+    "module": "XuGap.ActualMagneticStripMoments",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_native_strip_convolution_20261228/ActualMagneticStripMoments.lean",
+    "blob": "6896591faca3dfc237ec898619456932a8fcca17",
+    "sha256": "d0f3de6015e791c059ee4034a67bc8f85c1eb40b121f59ad8e46b7a14ddd1deb",
+    "prints": 6
+  },
+  {
+    "module": "XuGap.ActualNativeHaarWeights",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_native_global_haar_20261228/ActualNativeHaarWeights.lean",
+    "blob": "18fef48834795aad4ffd456a47f929b61a802122",
+    "sha256": "bd411645c6afa8dd11de06502526220e2b1dd6ae09235de87e6c487f62eded2c",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.ActualNativeTorusWeight",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_native_q_reality_color_torus_20261228/ActualNativeTorusWeight.lean",
+    "blob": "dabf2fd52d85a7becd04377cbef162d04fe612a6",
+    "sha256": "378568877a3785b7c74958bbb0fb89bcadf8ed022969fa07610050c67bf8effe",
+    "prints": 11
+  },
+  {
+    "module": "XuGap.ActualNativeAxisOrder",
+    "kind": "new",
+    "path": "ActualNativeAxisOrder.lean",
+    "blob": "12e895b8907ce755ba98b46939a348e787f38a8f",
+    "sha256": "df08f7859de920e7ce252254cd7310b3501ab86d09f099f9c1fdcf28337d757b",
+    "prints": 10
+  },
+  {
+    "module": "XuGap.ActualNativeFinitePath",
+    "kind": "new",
+    "path": "ActualNativeFinitePath.lean",
+    "blob": "55015f860e7e74fd1e5127caf874e354ff909cae",
+    "sha256": "0e4120068579204f51fbb6a06b41adf68934eac422d86631fc3adb494f2453f7",
+    "prints": 6
+  },
+  {
+    "module": "XuGap.ActualNativeOrderAverage",
+    "kind": "new",
+    "path": "ActualNativeOrderAverage.lean",
+    "blob": "3f80fad31229abb29a9186eb0b1d581c8376817a",
+    "sha256": "30d45bcd2a1115d211ce25f8ba42bca7d009623ea097649ce91e3633eca3ba35",
+    "prints": 8
+  },
+  {
+    "module": "XuGap.ActualNativeOrderedTransport",
+    "kind": "new",
+    "path": "ActualNativeOrderedTransport.lean",
+    "blob": "6176cf53b50046bc32c339c66b73b8aa1fdd52f8",
+    "sha256": "e609d7d7bf7cf35b367d0bc071f01d70db6aff84ac28c0c1155038ec10f8dd47",
+    "prints": 4
+  }
+]

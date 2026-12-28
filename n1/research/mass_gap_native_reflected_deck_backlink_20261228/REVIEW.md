@@ -1,0 +1,1 @@
+Independent 944ward_math exact source ACCEPT four modules /27 declarations. True author and root separate trust-zero replay of exact frozen sources, all standard axiom reports. Exact source closure verified. No full hUR color-path average or score.

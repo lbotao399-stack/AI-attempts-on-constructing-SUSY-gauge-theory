@@ -1,0 +1,1 @@
+Independent 947local exact source ACCEPT all four modules. Author strict combined and root actual separate trust-zero replay of exact sources, 28 standard reports. Exact closure sources verified. Original physical edge instantiation and full weighted transfer remain separate.

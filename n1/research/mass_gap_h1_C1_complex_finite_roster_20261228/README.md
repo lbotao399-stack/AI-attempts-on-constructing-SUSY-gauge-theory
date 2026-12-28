@@ -1,0 +1,3 @@
+# H1 C1 original complex source and finite Ward roster
+
+The actual original complex even centered scalar removal is proved by same-source formal adjoint and both symmetric real/imag source estimates. The previously required arbitrary spin variation family reduces to exactly two Q, two bar Q and four P compact local row memberships. The same physical compact conjugate field/profiles give the literal adjoint. The independently reviewed fixed-scale Baire graph argument and C1 criterion-specific partial review are included. Physical same-source Ward row registration, G roster and formal graph topology need completion. This is evidence for the unchanged H1 C1 3/4 diagnostic, not a complete C1, H1, U1 or official Xu gate.

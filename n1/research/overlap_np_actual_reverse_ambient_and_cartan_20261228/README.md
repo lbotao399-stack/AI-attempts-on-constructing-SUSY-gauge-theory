@@ -1,0 +1,3 @@
+# Actual reverse ambient scalar evaluator and nonlinear Cartan tree
+
+Exact two-record original scalar density derivatives provide gauge-only reverse terminal numerators without an additional marked fine integrator. The finite derivative checker distinguishes same and independent predictor records (16 fixtures). Separately, the literal nonlinear predictor reproduces constant Cartan curvature and stationary tree jets at supplied fixed local orders. Both notes independently accepted in their stated scope; no computed selected scalar density, mixed fluctuation coefficient, physical normalization or score change.
