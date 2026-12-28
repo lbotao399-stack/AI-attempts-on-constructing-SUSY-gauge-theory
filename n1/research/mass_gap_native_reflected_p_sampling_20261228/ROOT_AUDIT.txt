@@ -1,0 +1,34 @@
+START NativeMagneticCayley947
+'XuGap.NativeMagneticCayley947.cayleyDen_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeMagneticCayley947.cayley_sphere' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeMagneticCayley947.cayleyMat_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeMagneticCayley947.cayleyMat_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeMagneticCayley947.cayleyMat_unitary_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeMagneticCayley947.cayleyU_SU' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeMagneticCayley947.cayley_rotate' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 364e4df3c8f618e05e46fe297348feb653accfb617684c19bc0320425088cd0d  XuGap/NativeMagneticCayley947.lean
+START NativeMagneticSampling947
+'XuGap.NativeMagneticSampling947.shiftVec_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeMagneticSampling947.shiftVec_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeMagneticSampling947.phaseShift_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeMagneticSampling947.phaseShift_cocycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeMagneticSampling947.perturbPhi_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeMagneticSampling947.forwardReferenceLink_SU' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeMagneticSampling947.forwardReferenceLink_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS afca0190a9096b7d8b1c36adf17679998d0d801e21915d49c480f4c38ac3d636  XuGap/NativeMagneticSampling947.lean
+START NativeReflectedP947
+'XuGap.NativeReflectedP947.R_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeReflectedP947.RK_add' depends on axioms: [propext, Quot.sound]
+'XuGap.NativeReflectedP947.R_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeReflectedP947.theta_reflected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeReflectedP947.OmegaR_cocycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeReflectedP947.reflectedLink_SU' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeReflectedP947.R_forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeReflectedP947.reflectedLink_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 650331901ab5ad32df2d6d0fcff3be2b986224f6166f860cccfd35a6cb1e2105  XuGap/NativeReflectedP947.lean
+START NativeReflectedActualLift947
+'XuGap.NativeReflectedActualLift947.nativeFrameR_SU' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeReflectedActualLift947.nativeFrameR_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeReflectedActualLift947.nativeLiftedLinkR_SU' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeReflectedActualLift947.nativeLiftedLinkR_twist' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS a89becddafec99ee694ef1ab7227632065948a4f5af9861db2234179a7063ec4  XuGap/NativeReflectedActualLift947.lean
