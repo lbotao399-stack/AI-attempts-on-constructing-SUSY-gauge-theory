@@ -1,0 +1,7 @@
+# Actual same-core local Ward and MeasurementOrbit connector
+
+Research-only. Genuine spectral-generator translations preserve the physical EnergyRegular condition and formal adjoint for F and F†. The odd charge variation needs only the polynomial smoothness furnished by spin order and the regular original field; no separate unjustified linear energy bound for the remote variation is imposed. The actual common G energy and spin representation, shift algebra, parity and strict support geometry supply translated local pairs. The same-core Ward connector applies the actual original graded commutation hypotheses to the translated fields and weak variation, smooths the actual graph effect, and constructs the required MeasurementOrbit with exact physical test profile. Separately, bounded true energy windows give the iterated commutator-gap estimate and the exact Schwartz row seminorm from the stated derivative relation.
+
+This is a checked conditional source-port connector. The native ultralimit product/locality supplier and original point/sample/row transfer and positive Eq. (15) bound must still be supplied to use it for the actual native field. No global bounded local operator algebra is postulated, and H1 atom D5 remains 3/4 until these bindings are complete. No score change.
+
+Eleven modules, 43 new strict root-checked declarations, 579 exact prior source pins. Independent mathematical source review ACCEPT of the weak-variation and same-core Ward/MeasurementOrbit scope.

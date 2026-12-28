@@ -1,0 +1,7 @@
+# Original compact smear transport and native graded locality with actual column tails
+
+Research-only. The original ContinuumSector physical point covariance gives an actual norm-continuous translated point operator and exact compact sample as a Bochner weak matrix identity; compact test translation is the genuine original field translation. Uniform original native uncut columns and their tails follow from uniform finite cutoff size/tail data. For two arbitrary original local fields and their adjoints the actual cross plateau product is exact on true cuts. The native operator product limit requires an eventual uniform tail ε→0, not an artificial fixed rate; applying this to four actual column rosters derives graded locality in the native ultralimit from the original same-core graded commutation and row estimates, without an independent hTail assumption.
+
+The remaining binding is original compact-smear covariance and actual scaled variation/charge to the complete native block source family; a native point-to-row construction and positive Eq.(15) source bound still matter for hLocal. Accordingly H1 D5 remains 3/4, D1 remains 3/4, and no official or diagnostic score change is made.
+
+Seven modules, 15 new strict root-checked declarations, 622 exact earlier source pins. Independent mathematical source ACCEPT of the original compact sampler, actual uniform-tail cross plateau and graded native locality connector.
