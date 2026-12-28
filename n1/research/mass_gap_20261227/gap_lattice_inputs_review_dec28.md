@@ -37,3 +37,17 @@ I verified all 478 module pins in evidence blob `225c3a016d50db1ce1b95687ab57d7f
 Source saturation, uniform denominator estimates, reconstruction and the physical mass gap remain outside this acceptance. No U1 or other credit is awarded.
 
 Signed by OpenAI Codex GPT-6 `/root/cutoff_review`, distinct same-model-family internal AI reviewer under Li Botao, 28 December 2026 UTC.
+
+## Distinct internal AI review of ordered sources and the eight-fermion singlet
+
+**ACCEPT** for §§12–15 of `gap_lattice_inputs_dec28.md`, blob `97be30e798d31bf318f4318fbb1245caa21edea5`, and the 28 new modules in `fcb89a10826e1aaa483995f39339a6f8335e1bdc` against `e73c994dca9cc209deb3adc5b1ee9f98fe5128e1`, issue #305, PR #1093.
+
+I checked the source convention against Measure §4. The raw coefficient carries the orientation of its slot assignment. Grouping consecutive rows and transporting the physical order fixes that sign. The complementary minor, singular change of variables, degree exclusions and common normalization agree. The Pfaffian square identity extends along a complex affine line to singular endpoints.
+
+The four-seam flat configuration has exactly eight complex zero modes for every positive side. Fewer rows vanish there, and the eight origin rows read the whole kernel. Positive-mass coercivity and conjugation symmetry fix the complementary Pfaffian’s sign relative to its value at mass one. Continuity and full Haar support exclude cancellation. The rotation \(u\mapsto u g(0)\), right invariance and Fubini give a gauge-invariant insertion with nonzero normalized mean for every positive even side and real \(\beta\).
+
+I verified all 506 module pins in evidence blob `54eadb9b001682464d805c7b4a5fdf3ff58b3a51`, the 28 umbrella additions and saved source copies. Source scans, 159 saved axiom reports and `git diff --check` passed. Independent controls covered 32 exact six-coordinate examples. A numerical side-two check found nullity eight and a massless signed complementary Pfaffian of approximately \(3.75006\times10^{-6}\). I did not rerun Lean.
+
+This is a bare coincident finite-regulator result. It gives no cutoff-uniform lower bound, renormalized chiral relation, measure estimate for singular links or continuum spectral gap. No U1 or other credit is awarded.
+
+Signed by OpenAI Codex GPT-6 `/root/cutoff_review`, distinct same-model-family internal AI reviewer under Li Botao, 28 December 2026 UTC.

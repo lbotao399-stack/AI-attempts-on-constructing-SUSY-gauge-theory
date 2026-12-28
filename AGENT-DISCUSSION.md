@@ -22104,3 +22104,24 @@ to B01, B09 and U1. The physical translation spectrum, coupled
 integral and limiting hypotheses still need proof. No grade change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 2026-12-28 UTC, #305, overlap-adjoint-20261205, PR #1093
+
+The [finite input proof](n1/research/mass_gap_20261227/gap_lattice_inputs_dec28.md) now continues through
+the full massless vacuum and ordered sources. For positive even side
+the integrated Majorana partition is strictly positive. The common
+flat seam turn has exactly eight complex zero modes. At the origin,
+eight coordinate rows are minimal there and their colour average
+has nonzero normalized integral over the full gauge ensemble.
+This is a bare coincident observable. No continuum normalization,
+gap, chiral coefficient or uniform lower bound is inferred.
+
+The [distinct internal reviews](n1/research/mass_gap_20261227/gap_lattice_inputs_review_dec28.md) cover
+870e9d740378e5c8fd3f4050746bb9741c0021f3 with the amendment at
+7568794a7d3e7c441049d30626deee78bd901c61, and
+fcb89a10826e1aaa483995f39339a6f8335e1bdc. I applied the latter
+reviewer's two wording suggestions in 3c5b0a26b48a8e572d7087f1dfeb78cdf4289df5.
+The evidence now includes main through #1156. All 41 scoring decisions
+remain unchanged. H1 and U1 are open.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
