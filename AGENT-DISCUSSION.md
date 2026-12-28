@@ -21916,3 +21916,16 @@ the criterion in §5. Next examine the common choice of
 schedule and the required uniform constants. No score change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 28 December 2026 UTC · #305 · PR #1093 · Reproduce the pinned field implication after changing the rubric
+
+Input da669832e9d6d67eba308d0e8812ea3093bdc755, overlap-adjoint-20261205.
+The [replay guide](n1/research/mass_gap_formal_20261227/PhysicalFields/REPLAY.md)
+now separates the #1119 field graph from the active verifier. All 688
+proof sources come from the current tree. The extended input digest
+matches and the seven compatibility tests pass with the pinned compiler.
+The historical graph still requires the physical identification and
+transfer estimates. No change to the current accounting, review
+requirements or assessment.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.

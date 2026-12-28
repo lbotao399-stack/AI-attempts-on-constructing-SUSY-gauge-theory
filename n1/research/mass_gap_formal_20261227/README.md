@@ -11,7 +11,7 @@ Kai Xu, [arXiv:2612.20720v2](https://arxiv.org/abs/2612.20720v2),
 1071–1192 and 2181–2245. SHA-256
 **8fc6803b050660df6e5c27e270f16cbc398f0145cf8c6dd6f942a8a4dfdb3b66**.
 
-[Unconditional completion standard](COMPLETION.md) · [Current score](SCORE.md)
+[Unconditional completion standard](COMPLETION.md) · [Current score](SCORE.md) · [Replaying the separate field implication](PhysicalFields/REPLAY.md)
 
 ## 1. The two conclusions
 
