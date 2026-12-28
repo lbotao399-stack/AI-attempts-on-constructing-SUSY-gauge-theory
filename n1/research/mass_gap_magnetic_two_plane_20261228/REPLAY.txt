@@ -1,0 +1,16 @@
+MagneticLandauResidue947.lean: 8 declarations checked
+MagneticLandauFourier947.lean: 3 declarations checked
+MagneticFourierXDerivative947.lean: 1 declarations checked
+MagneticLandauGap947.lean: 4 declarations checked
+MagneticLandauWeakKernel947.lean: 4 declarations checked
+MagneticLandauCore947.lean: 10 declarations checked
+MagneticLandauFubini947.lean: 4 declarations checked
+MagneticLandauAdjointDecay947.lean: 2 declarations checked
+MagneticLandauUnwrappedMoments947.lean: 4 declarations checked
+MagneticCovariantFourier947.lean: 3 declarations checked
+MagneticSmoothResidueGraph947.lean: 3 declarations checked
+MagneticLandauFiniteFubini947.lean: 1 declarations checked
+MagneticSmoothWeakPairing947.lean: 3 declarations checked
+MagneticLandauNormIdentity947.lean: 1 declarations checked
+MagneticTwoPlaneGap947.lean: 2 declarations checked
+PASS 17 new trust-zero declarations plus 36 pinned dependency declarations; standard axioms only.

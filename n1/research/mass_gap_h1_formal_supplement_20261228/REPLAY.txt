@@ -1,0 +1,5 @@
+ActualGeneratorCut.lean: 4 declarations checked
+FZSeedScaling.lean: 2 declarations checked
+HookFixedRadius.lean: 8 declarations checked
+HookWardFixedProfile.lean: 3 declarations checked
+PASS 17 trust-zero declarations; standard axioms only.

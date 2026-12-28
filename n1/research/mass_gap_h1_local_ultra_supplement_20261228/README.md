@@ -1,0 +1,9 @@
+# Actual direct local contractions and finite-band Hilbert ultralimit in Lean
+
+Issue #305, proof-only supplement to #1097's pinned actual-sector H1 program. Human operator Li Botao; AI-assisted mathematical derivation and independent trust-zero replay.
+
+Twelve modules audit fifty public declarations. The direct local-reading, bounded-core graph, Ward pair, two-scale Fourier factorization and zero-tail lemmas are the finite-band formal interface for the original norm-retaining rescaled-limit measurement proof. They do not assume global original bounded-operator graph locality or limiting cyclicity. The ultralimit modules construct the bounded-sequence finite-band submodule, actual complex inner limit, positive semidefinite pre-Hilbert quotient/completion, norm-retaining embedded witnesses, induced bounded maps, actual scaled unitary translations and their strong continuity, and coherent nested self-adjoint auxiliary cutoffs with strong exhaustion.
+
+The componentwise sharp cutoffs are auxiliary, not automatically the actual limiting joint spectral cutoffs at atoms. Actual complete limiting field operators, full bounded contraction estimates/identities, the original analytic transfer and actual physical lattice hypotheses still require proofs; no complete D3/D4 or H1 theorem or unconditional mass gap follows from these interface modules. No score change.
+
+Build original dependencies in the exact `../mass_gap_formal_20261227` candidate project (Lean 4.19.0, pinned Mathlib c44e0c8ee63ca166450922a373c7409c5d26b00b), including LocalVariation, MeasureSum, FourGenerators, ScaledWaves, NestedShell and CenterSum. Then run `python3 -I -B -W error verify.py`. The exact verifier compiles standalone modules in a temporary olean overlay at trust zero, with no donor source or evidence changes, and audits all explicit public theorem reports. Only allowed standard axioms. See REPLAY.txt.
