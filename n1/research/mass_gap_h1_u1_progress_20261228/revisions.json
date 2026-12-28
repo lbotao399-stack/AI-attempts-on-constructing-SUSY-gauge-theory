@@ -187,5 +187,431 @@
         "blob_sha": "1e7a8cc45636f42b50f190d78234cf4735a5d68b"
       }
     }
+  },
+  {
+    "atom": "H1.A2",
+    "previous": "3/4",
+    "new": {
+      "grade": "1",
+      "basis": "The common smooth domain carries the physical translation generators, both adjoint Weyl pairs, the grading, point variations and the stress identity with coefficient iκ. The raised momentum in the weak charge limit is that of the same sector.",
+      "remaining": "",
+      "evidence": [
+        {
+          "path": "n1/research/mass_gap_formal_20261227/XuGap/ContinuumSector.lean",
+          "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+          "blob_sha": "aa10d39ee565ade03b4879b065db2a1c87c61502"
+        },
+        {
+          "path": "n1/research/mass_gap_formal_20261227/XuGap/FourGenerators.lean",
+          "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+          "blob_sha": "49668279a6ebd5782f31db477ce097c7a163906d"
+        },
+        {
+          "path": "n1/research/mass_gap_formal_20261227/XuGap/PointMultiplet.lean",
+          "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+          "blob_sha": "8ff707af8cc3d81f9325ac9710ad7941c6df2760"
+        },
+        {
+          "path": "n1/research/mass_gap_formal_20261227/XuGap/WeylActions.lean",
+          "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+          "blob_sha": "01fb172a5782af75f356385a357b32d31b8ad4e4"
+        },
+        {
+          "path": "n1/research/mass_gap_formal_20261227/XuGap/PointParity.lean",
+          "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+          "blob_sha": "ff44185c11eb8d17e7d1d8b3ad6433fa798594f9"
+        },
+        {
+          "path": "n1/research/mass_gap_formal_20261227/XuGap/ChartActions.lean",
+          "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+          "blob_sha": "d65de7043dff14a1f225a54701728da1a44b127c"
+        },
+        {
+          "path": "n1/research/mass_gap_formal_20261227/XuGap/StressRealization.lean",
+          "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+          "blob_sha": "e31d13f40c2e4ab536a5709d83a49267eb298d04"
+        },
+        {
+          "path": "n1/research/mass_gap_formal_20261227/XuGap/WardSpectators.lean",
+          "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+          "blob_sha": "d4196ce571164cc9c4be15ec3f085d3c77807faf"
+        },
+        {
+          "path": "n1/research/mass_gap_formal_20261227/XuGap/ContinuumGap.lean",
+          "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+          "blob_sha": "a2aa7eca09ceb1d0545ef43d547dcc7d0499a157"
+        }
+      ]
+    },
+    "review": {
+      "id": "H1-A2-continuum-20261228T0852Z",
+      "date": "2026-12-28",
+      "author": "OpenAI Codex GPT-6 /root",
+      "reviewer": "OpenAI Codex GPT-6 /root/xugap_review",
+      "scope": "Distinct internal AI scope decision for H1.A2 under the original diagnostic criteria. Conditional continuum deduction only.",
+      "receipt": {
+        "path": "n1/research/mass_gap_h1_u1_progress_20261228/continuum_scope_dec28.md",
+        "commit": "cd30e5e6da80469176c857f60634ddc35054ef96",
+        "blob_sha": "757ba1f86cefffd3901da815222c1bd5da8c7d52"
+      }
+    }
+  },
+  {
+    "atom": "H1.B1",
+    "previous": "1/2",
+    "new": {
+      "grade": "1",
+      "basis": "Uniformity for fixed separated tests follows from the pole estimates and compact tensor rotations. The common finite part gives the angular inverse, displacement primitive and unit-separation identity using the specified spacelike remainder.",
+      "remaining": "",
+      "evidence": [
+        {
+          "path": "n1/research/mass_gap_formal_20261227/XuGap/WindowPowers.lean",
+          "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+          "blob_sha": "74b3101a0bfafbef883b29836505346915202878"
+        },
+        {
+          "path": "n1/research/mass_gap_formal_20261227/XuGap/UniformPowers.lean",
+          "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+          "blob_sha": "e65070e4f55931e780a1574b39032a5285dcfa52"
+        },
+        {
+          "path": "n1/research/mass_gap_formal_20261227/XuGap/IntegralGap.lean",
+          "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+          "blob_sha": "36e35b977e7781a27b453b136fe7369bbbef636a"
+        },
+        {
+          "path": "n1/research/mass_gap_formal_20261227/XuGap/AngleMatch.lean",
+          "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+          "blob_sha": "0ee44416bbec488e295d9f52ac8abe4a92c7f9ad"
+        },
+        {
+          "path": "n1/research/mass_gap_formal_20261227/XuGap/AngularMotion.lean",
+          "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+          "blob_sha": "84702ada391885a34c77e19a12de7b8f15d6fbd1"
+        },
+        {
+          "path": "n1/research/mass_gap_formal_20261227/XuGap/WilsonStabilizer.lean",
+          "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+          "blob_sha": "d9c3d1a6c01c678a36b6bad4e82380faeefb5a1f"
+        },
+        {
+          "path": "n1/research/mass_gap_formal_20261227/XuGap/UnitSeparation.lean",
+          "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+          "blob_sha": "b66a118a2c25bbd55fa920131ca6e466dfc3c681"
+        },
+        {
+          "path": "n1/research/mass_gap_formal_20261227/XuGap/ActualRadial.lean",
+          "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+          "blob_sha": "8f59baa04dc54119d9eb38ed210bc63d2156263f"
+        },
+        {
+          "path": "n1/research/mass_gap_formal_20261227/XuGap/OrientedMatch.lean",
+          "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+          "blob_sha": "1d06fa9ebe3a804954b53c4bbb4cd8f6d9e4bbab"
+        }
+      ]
+    },
+    "review": {
+      "id": "H1-B1-continuum-20261228T0852Z",
+      "date": "2026-12-28",
+      "author": "OpenAI Codex GPT-6 /root",
+      "reviewer": "OpenAI Codex GPT-6 /root/xugap_review",
+      "scope": "Distinct internal AI scope decision for H1.B1 under the original diagnostic criteria. Conditional continuum deduction only.",
+      "receipt": {
+        "path": "n1/research/mass_gap_h1_u1_progress_20261228/continuum_scope_dec28.md",
+        "commit": "cd30e5e6da80469176c857f60634ddc35054ef96",
+        "blob_sha": "757ba1f86cefffd3901da815222c1bd5da8c7d52"
+      }
+    }
+  },
+  {
+    "atom": "H1.B2",
+    "previous": "1/2",
+    "new": {
+      "grade": "1",
+      "basis": "The common ordered expansion and its spacelike restrictions supply the laboratory and aligned WilsonAlong data. AngularRay.matched uses these orientations with the same scalar, mean and gradient.",
+      "remaining": "",
+      "evidence": [
+        {
+          "path": "n1/research/mass_gap_formal_20261227/XuGap/WilsonIdentity.lean",
+          "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+          "blob_sha": "8f70103c69793527bc71f2d6ee44a350ff12c1d4"
+        },
+        {
+          "path": "n1/research/mass_gap_formal_20261227/XuGap/ChiralProduct.lean",
+          "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+          "blob_sha": "a7edbc95e73ead97d204540ae67775f31e4e1444"
+        },
+        {
+          "path": "n1/research/mass_gap_formal_20261227/XuGap/SurfaceCircles.lean",
+          "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+          "blob_sha": "ed77182932669f4e6a255711b3ec0b99637b1bf7"
+        },
+        {
+          "path": "n1/research/mass_gap_formal_20261227/XuGap/SurfaceTrace.lean",
+          "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+          "blob_sha": "975ed17e9cc60f9a2602b8d46e06bb48bbc8d7c1"
+        },
+        {
+          "path": "n1/research/mass_gap_formal_20261227/XuGap/SurfaceCurl.lean",
+          "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+          "blob_sha": "c6701b2c5ab0bcd0db6faf6936f7a4e397cf5dea"
+        },
+        {
+          "path": "n1/research/mass_gap_formal_20261227/XuGap/ShortRadial.lean",
+          "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+          "blob_sha": "1f667ada279f9569aca4e72f53e16bb9b950da6d"
+        },
+        {
+          "path": "n1/research/mass_gap_formal_20261227/XuGap/RadialDirections.lean",
+          "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+          "blob_sha": "5bd391278c7240f94e94c20d76c5af8262ce1a5e"
+        },
+        {
+          "path": "n1/research/mass_gap_formal_20261227/XuGap/EuclideanInputs.lean",
+          "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+          "blob_sha": "07937083889fab4a2a1f1db097ca8e6d33360741"
+        },
+        {
+          "path": "n1/research/mass_gap_formal_20261227/XuGap/AngularRay.lean",
+          "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+          "blob_sha": "47d8d6a146bcbea02c8dd233834be27f52975f96"
+        }
+      ]
+    },
+    "review": {
+      "id": "H1-B2-continuum-20261228T0852Z",
+      "date": "2026-12-28",
+      "author": "OpenAI Codex GPT-6 /root",
+      "reviewer": "OpenAI Codex GPT-6 /root/xugap_review",
+      "scope": "Distinct internal AI scope decision for H1.B2 under the original diagnostic criteria. Conditional continuum deduction only.",
+      "receipt": {
+        "path": "n1/research/mass_gap_h1_u1_progress_20261228/continuum_scope_dec28.md",
+        "commit": "cd30e5e6da80469176c857f60634ddc35054ef96",
+        "blob_sha": "757ba1f86cefffd3901da815222c1bd5da8c7d52"
+      }
+    }
+  },
+  {
+    "atom": "H1.B3",
+    "previous": "3/4",
+    "new": {
+      "grade": "1",
+      "basis": "The common circle gradient is eliminated on transfers away from zero. The reflected coefficient is i times the conjugate mean. The two curl projections remove the null vacuum contributions.",
+      "remaining": "",
+      "evidence": [
+        {
+          "path": "n1/research/mass_gap_formal_20261227/XuGap/PhysicalCircle.lean",
+          "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+          "blob_sha": "692163a9f2e2844c90c98ee6f37b03771af8b3bc"
+        },
+        {
+          "path": "n1/research/mass_gap_formal_20261227/XuGap/BothCircles.lean",
+          "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+          "blob_sha": "bc8afdb2b092241be343e929ea6fcf2bbdd1804c"
+        },
+        {
+          "path": "n1/research/mass_gap_formal_20261227/XuGap/RootedGradient.lean",
+          "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+          "blob_sha": "c39928d8a511b5289c34a334f7154d79fa1ace37"
+        },
+        {
+          "path": "n1/research/mass_gap_formal_20261227/XuGap/RootVariation.lean",
+          "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+          "blob_sha": "e6969cb3056793b0e1e7623899a70998065e453f"
+        },
+        {
+          "path": "n1/research/mass_gap_formal_20261227/XuGap/ConeTensor.lean",
+          "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+          "blob_sha": "2dd37d150c02ba1f078d8884fb7ee16188670c4e"
+        }
+      ]
+    },
+    "review": {
+      "id": "H1-B3-continuum-20261228T0852Z",
+      "date": "2026-12-28",
+      "author": "OpenAI Codex GPT-6 /root",
+      "reviewer": "OpenAI Codex GPT-6 /root/xugap_review",
+      "scope": "Distinct internal AI scope decision for H1.B3 under the original diagnostic criteria. Conditional continuum deduction only.",
+      "receipt": {
+        "path": "n1/research/mass_gap_h1_u1_progress_20261228/continuum_scope_dec28.md",
+        "commit": "cd30e5e6da80469176c857f60634ddc35054ef96",
+        "blob_sha": "757ba1f86cefffd3901da815222c1bd5da8c7d52"
+      }
+    }
+  },
+  {
+    "atom": "H1.E1",
+    "previous": "1/2",
+    "new": {
+      "grade": "1",
+      "basis": "The variation adds the missing half power to the odd shell estimate. The projected real tensor has the physical stress and relative dual-current coefficient −3/(4κ). The even estimate is summed at power five on the original energy cuts.",
+      "remaining": "",
+      "evidence": [
+        {
+          "path": "n1/research/mass_gap_formal_20261227/XuGap/RootVariation.lean",
+          "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+          "blob_sha": "e6969cb3056793b0e1e7623899a70998065e453f"
+        },
+        {
+          "path": "n1/research/mass_gap_formal_20261227/XuGap/HookStress.lean",
+          "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+          "blob_sha": "e2fd5326d2229ac470d2efeeaf65e03744e9d0b6"
+        },
+        {
+          "path": "n1/research/mass_gap_formal_20261227/XuGap/HookDual.lean",
+          "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+          "blob_sha": "c0e2caddbf6d4458a8a04b4ec929364e3963b6c1"
+        },
+        {
+          "path": "n1/research/mass_gap_formal_20261227/XuGap/RawStress.lean",
+          "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+          "blob_sha": "3a8dffde65130faa5526595f81d08f8ec97289cf"
+        },
+        {
+          "path": "n1/research/mass_gap_formal_20261227/XuGap/RootTensor.lean",
+          "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+          "blob_sha": "2e7707b384c0f415115c1978ca8517312440e54c"
+        },
+        {
+          "path": "n1/research/mass_gap_formal_20261227/XuGap/ConeTensor.lean",
+          "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+          "blob_sha": "2dd37d150c02ba1f078d8884fb7ee16188670c4e"
+        },
+        {
+          "path": "n1/research/mass_gap_formal_20261227/XuGap/ConeBand.lean",
+          "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+          "blob_sha": "0a5953620bb11059264bf9194154cb489b3bd9f1"
+        },
+        {
+          "path": "n1/research/mass_gap_formal_20261227/XuGap/RootComponent.lean",
+          "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+          "blob_sha": "76aa667c1cec3ae13e92b7cd9590da5be107a68a"
+        }
+      ]
+    },
+    "review": {
+      "id": "H1-E1-continuum-20261228T0852Z",
+      "date": "2026-12-28",
+      "author": "OpenAI Codex GPT-6 /root",
+      "reviewer": "OpenAI Codex GPT-6 /root/xugap_review",
+      "scope": "Distinct internal AI scope decision for H1.E1 under the original diagnostic criteria. Conditional continuum deduction only.",
+      "receipt": {
+        "path": "n1/research/mass_gap_h1_u1_progress_20261228/continuum_scope_dec28.md",
+        "commit": "cd30e5e6da80469176c857f60634ddc35054ef96",
+        "blob_sha": "757ba1f86cefffd3901da815222c1bd5da8c7d52"
+      }
+    }
+  },
+  {
+    "atom": "H1.E2",
+    "previous": "3/4",
+    "new": {
+      "grade": "1",
+      "basis": "Stress normalization, locality and conservation fix the compact hook charge. Four-dimensional charge compression and the intermediate-band estimates hold on the same chart.",
+      "remaining": "",
+      "evidence": [
+        {
+          "path": "n1/research/mass_gap_formal_20261227/XuGap/StressRealization.lean",
+          "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+          "blob_sha": "e31d13f40c2e4ab536a5709d83a49267eb298d04"
+        },
+        {
+          "path": "n1/research/mass_gap_formal_20261227/XuGap/StressWindow.lean",
+          "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+          "blob_sha": "ddb23658000ccc08bb123136adef7a60f63f72fa"
+        },
+        {
+          "path": "n1/research/mass_gap_formal_20261227/XuGap/LocalStress.lean",
+          "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+          "blob_sha": "88aa7190aad0b05bb53216923096419b3d2e0a60"
+        },
+        {
+          "path": "n1/research/mass_gap_formal_20261227/XuGap/PointWard.lean",
+          "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+          "blob_sha": "409ce630bdab18aa09f1f3d97f21e75840241e93"
+        },
+        {
+          "path": "n1/research/mass_gap_formal_20261227/XuGap/ChargeCompression.lean",
+          "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+          "blob_sha": "905accdbb17dfd801d34d5962ed30b828f1ab15e"
+        },
+        {
+          "path": "n1/research/mass_gap_formal_20261227/XuGap/GradientSum.lean",
+          "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+          "blob_sha": "0c36539f33392b19e4f4700cad58bc839be417c7"
+        },
+        {
+          "path": "n1/research/mass_gap_formal_20261227/XuGap/PhysicalQuadratic.lean",
+          "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+          "blob_sha": "98fe5000587d9ae483e892fe7e51a7ed68d6f576"
+        },
+        {
+          "path": "n1/research/mass_gap_formal_20261227/XuGap/ChargeTail.lean",
+          "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+          "blob_sha": "aee9588c21ee20803bc56521f71a18d294f5e3dc"
+        }
+      ]
+    },
+    "review": {
+      "id": "H1-E2-continuum-20261228T0852Z",
+      "date": "2026-12-28",
+      "author": "OpenAI Codex GPT-6 /root",
+      "reviewer": "OpenAI Codex GPT-6 /root/xugap_review",
+      "scope": "Distinct internal AI scope decision for H1.E2 under the original diagnostic criteria. Conditional continuum deduction only.",
+      "receipt": {
+        "path": "n1/research/mass_gap_h1_u1_progress_20261228/continuum_scope_dec28.md",
+        "commit": "cd30e5e6da80469176c857f60634ddc35054ef96",
+        "blob_sha": "757ba1f86cefffd3901da815222c1bd5da8c7d52"
+      }
+    }
+  },
+  {
+    "atom": "H1.E3",
+    "previous": "3/4",
+    "new": {
+      "grade": "1",
+      "basis": "The nested compression, cyclic Ward identity and vacuum uniqueness yield the whole-sector projection formula and joint invariant mass bound for one positive threshold.",
+      "remaining": "",
+      "evidence": [
+        {
+          "path": "n1/research/mass_gap_formal_20261227/XuGap/RootGap.lean",
+          "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+          "blob_sha": "6c4f574c34c987e670b53c8ad4708d8970c394bd"
+        },
+        {
+          "path": "n1/research/mass_gap_formal_20261227/XuGap/SectorConclusion.lean",
+          "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+          "blob_sha": "33ffedf1fe65e203d3293ff229d783e98e48ab5c"
+        },
+        {
+          "path": "n1/research/mass_gap_formal_20261227/XuGap/SectorWard.lean",
+          "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+          "blob_sha": "dc7cfa87154080f94fdd17cdade2925639065491"
+        },
+        {
+          "path": "n1/research/mass_gap_formal_20261227/XuGap/VacuumCut.lean",
+          "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+          "blob_sha": "1e3b4abfe7253ea374b9cb4dd0ffb30f4bd30abb"
+        },
+        {
+          "path": "n1/research/mass_gap_formal_20261227/XuGap/ContinuumGap.lean",
+          "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+          "blob_sha": "a2aa7eca09ceb1d0545ef43d547dcc7d0499a157"
+        }
+      ]
+    },
+    "review": {
+      "id": "H1-E3-continuum-20261228T0852Z",
+      "date": "2026-12-28",
+      "author": "OpenAI Codex GPT-6 /root",
+      "reviewer": "OpenAI Codex GPT-6 /root/xugap_review",
+      "scope": "Distinct internal AI scope decision for H1.E3 under the original diagnostic criteria. Conditional continuum deduction only.",
+      "receipt": {
+        "path": "n1/research/mass_gap_h1_u1_progress_20261228/continuum_scope_dec28.md",
+        "commit": "cd30e5e6da80469176c857f60634ddc35054ef96",
+        "blob_sha": "757ba1f86cefffd3901da815222c1bd5da8c7d52"
+      }
+    }
   }
 ]

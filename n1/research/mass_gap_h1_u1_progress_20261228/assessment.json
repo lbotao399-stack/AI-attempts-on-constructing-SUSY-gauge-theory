@@ -4,11 +4,11 @@
   "diagnostic_only": true,
   "systems": {
     "H1": {
-      "graded": 69.0,
-      "graded_exact": "69",
-      "closed_atomic_weight": 20,
+      "graded": 83.0,
+      "graded_exact": "83",
+      "closed_atomic_weight": 58,
       "atoms": 19,
-      "complete_atoms": 4,
+      "complete_atoms": 11,
       "terminal_complete": false,
       "rows": {
         "A1": {
@@ -45,24 +45,54 @@
           "dependencies": [
             "H1.A1"
           ],
-          "grade": "3/4",
-          "basis": "Exact generator/source and phase helpers are checked; coherent same-field assembly is not yet supplied.",
-          "remaining": "Bind all charge, stress and translated test counterparts in one normalized chart.",
+          "grade": "1",
+          "basis": "The common smooth domain carries the physical translation generators, both adjoint Weyl pairs, the grading, point variations and the stress identity with coefficient iκ. The raised momentum in the weak charge limit is that of the same sector.",
+          "remaining": "",
           "evidence": [
             {
-              "path": "n1/research/mass_gap_formal_20261227/XuGap/SpinMultiplet.lean",
-              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
-              "blob_sha": "13f21c8f4309217c42ec0d0f789152e70a677353"
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/ContinuumSector.lean",
+              "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+              "blob_sha": "aa10d39ee565ade03b4879b065db2a1c87c61502"
             },
             {
-              "path": "n1/research/mass_gap_formal_20261227/XuGap/WallStress.lean",
-              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
-              "blob_sha": "d3d81f17c43c4516bfea95d4d730d02dd8b010fd"
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/FourGenerators.lean",
+              "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+              "blob_sha": "49668279a6ebd5782f31db477ce097c7a163906d"
             },
             {
-              "path": "n1/research/mass_gap_h1_graph_remote_20261228/ActualEnergyTranslationGenerator.lean",
-              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
-              "blob_sha": "9ea3b0fda934d245bb50f7bedb74522f2653fff4"
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/PointMultiplet.lean",
+              "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+              "blob_sha": "8ff707af8cc3d81f9325ac9710ad7941c6df2760"
+            },
+            {
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/WeylActions.lean",
+              "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+              "blob_sha": "01fb172a5782af75f356385a357b32d31b8ad4e4"
+            },
+            {
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/PointParity.lean",
+              "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+              "blob_sha": "ff44185c11eb8d17e7d1d8b3ad6433fa798594f9"
+            },
+            {
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/ChartActions.lean",
+              "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+              "blob_sha": "d65de7043dff14a1f225a54701728da1a44b127c"
+            },
+            {
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/StressRealization.lean",
+              "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+              "blob_sha": "e31d13f40c2e4ab536a5709d83a49267eb298d04"
+            },
+            {
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/WardSpectators.lean",
+              "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+              "blob_sha": "d4196ce571164cc9c4be15ec3f085d3c77807faf"
+            },
+            {
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/ContinuumGap.lean",
+              "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+              "blob_sha": "a2aa7eca09ceb1d0545ef43d547dcc7d0499a157"
             }
           ],
           "open_dependencies": []
@@ -94,29 +124,57 @@
             "H1.A1",
             "H1.A2"
           ],
-          "grade": "1/2",
-          "basis": "Pinned finite-part and rooted angular pieces; the full common family constructor not yet derived.",
-          "remaining": "Construct all angular finite parts with the actual uniform remainder and same normalized source.",
+          "grade": "1",
+          "basis": "Uniformity for fixed separated tests follows from the pole estimates and compact tensor rotations. The common finite part gives the angular inverse, displacement primitive and unit-separation identity using the specified spacelike remainder.",
+          "remaining": "",
           "evidence": [
             {
-              "path": "n1/research/mass_gap_formal_20261227/XuGap/FinitePart.lean",
-              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
-              "blob_sha": "58a5657a6a6d0efc0e6bb45bfa3c511a8ee912ac"
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/WindowPowers.lean",
+              "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+              "blob_sha": "74b3101a0bfafbef883b29836505346915202878"
             },
             {
-              "path": "n1/research/mass_gap_formal_20261227/XuGap/RootedGradient.lean",
-              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
-              "blob_sha": "c39928d8a511b5289c34a334f7154d79fa1ace37"
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/UniformPowers.lean",
+              "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+              "blob_sha": "e65070e4f55931e780a1574b39032a5285dcfa52"
             },
             {
-              "path": "n1/research/mass_gap_20261227/gap_separated_descent_dec27.md",
-              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
-              "blob_sha": "a046b43518cbd0b8e5e67475ab84aad0e2a076db"
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/IntegralGap.lean",
+              "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+              "blob_sha": "36e35b977e7781a27b453b136fe7369bbbef636a"
+            },
+            {
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/AngleMatch.lean",
+              "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+              "blob_sha": "0ee44416bbec488e295d9f52ac8abe4a92c7f9ad"
+            },
+            {
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/AngularMotion.lean",
+              "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+              "blob_sha": "84702ada391885a34c77e19a12de7b8f15d6fbd1"
+            },
+            {
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/WilsonStabilizer.lean",
+              "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+              "blob_sha": "d9c3d1a6c01c678a36b6bad4e82380faeefb5a1f"
+            },
+            {
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/UnitSeparation.lean",
+              "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+              "blob_sha": "b66a118a2c25bbd55fa920131ca6e466dfc3c681"
+            },
+            {
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/ActualRadial.lean",
+              "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+              "blob_sha": "8f59baa04dc54119d9eb38ed210bc63d2156263f"
+            },
+            {
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/OrientedMatch.lean",
+              "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+              "blob_sha": "1d06fa9ebe3a804954b53c4bbb4cd8f6d9e4bbab"
             }
           ],
-          "open_dependencies": [
-            "H1.A2"
-          ]
+          "open_dependencies": []
         },
         "B2": {
           "id": "B2",
@@ -127,30 +185,57 @@
             "H1.A3",
             "H1.B1"
           ],
-          "grade": "1/2",
-          "basis": "Checked CommonCollision and tensor collision proof; the current gap theorem explicitly takes the lines premise.",
-          "remaining": "Discharge lines uniformly for each spatial direction in the common chart.",
+          "grade": "1",
+          "basis": "The common ordered expansion and its spacelike restrictions supply the laboratory and aligned WilsonAlong data. AngularRay.matched uses these orientations with the same scalar, mean and gradient.",
+          "remaining": "",
           "evidence": [
             {
-              "path": "n1/research/mass_gap_formal_20261227/XuGap/CommonCollision.lean",
-              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
-              "blob_sha": "7aafd3ef18ee94a955e10314b9b015fec5bdd062"
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/WilsonIdentity.lean",
+              "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+              "blob_sha": "8f70103c69793527bc71f2d6ee44a350ff12c1d4"
             },
             {
-              "path": "n1/research/mass_gap_formal_20261227/XuGap/TensorCollisionRay.lean",
-              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
-              "blob_sha": "5024b6242ddc6a74139563ca9ddcbad9e8902cd3"
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/ChiralProduct.lean",
+              "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+              "blob_sha": "a7edbc95e73ead97d204540ae67775f31e4e1444"
             },
             {
-              "path": "n1/research/mass_gap_formal_20261227/XuGap/GapFromCollisionTensors.lean",
-              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
-              "blob_sha": "46ea3d8f88d1c2da5603f9a645e9d4c09101a1a1"
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/SurfaceCircles.lean",
+              "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+              "blob_sha": "ed77182932669f4e6a255711b3ec0b99637b1bf7"
+            },
+            {
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/SurfaceTrace.lean",
+              "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+              "blob_sha": "975ed17e9cc60f9a2602b8d46e06bb48bbc8d7c1"
+            },
+            {
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/SurfaceCurl.lean",
+              "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+              "blob_sha": "c6701b2c5ab0bcd0db6faf6936f7a4e397cf5dea"
+            },
+            {
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/ShortRadial.lean",
+              "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+              "blob_sha": "1f667ada279f9569aca4e72f53e16bb9b950da6d"
+            },
+            {
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/RadialDirections.lean",
+              "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+              "blob_sha": "5bd391278c7240f94e94c20d76c5af8262ce1a5e"
+            },
+            {
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/EuclideanInputs.lean",
+              "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+              "blob_sha": "07937083889fab4a2a1f1db097ca8e6d33360741"
+            },
+            {
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/AngularRay.lean",
+              "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+              "blob_sha": "47d8d6a146bcbea02c8dd233834be27f52975f96"
             }
           ],
-          "open_dependencies": [
-            "H1.A2",
-            "H1.B1"
-          ]
+          "open_dependencies": []
         },
         "B3": {
           "id": "B3",
@@ -160,30 +245,37 @@
             "H1.B1",
             "H1.B2"
           ],
-          "grade": "3/4",
-          "basis": "Rooted gradient, curl and tensor motion components are checked; integrated common source assembly remains.",
-          "remaining": "Bind the original gradient/circle/null-source data to the actual common field.",
+          "grade": "1",
+          "basis": "The common circle gradient is eliminated on transfers away from zero. The reflected coefficient is i times the conjugate mean. The two curl projections remove the null vacuum contributions.",
+          "remaining": "",
           "evidence": [
             {
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/PhysicalCircle.lean",
+              "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+              "blob_sha": "692163a9f2e2844c90c98ee6f37b03771af8b3bc"
+            },
+            {
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/BothCircles.lean",
+              "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+              "blob_sha": "bc8afdb2b092241be343e929ea6fcf2bbdd1804c"
+            },
+            {
               "path": "n1/research/mass_gap_formal_20261227/XuGap/RootedGradient.lean",
-              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
               "blob_sha": "c39928d8a511b5289c34a334f7154d79fa1ace37"
             },
             {
-              "path": "n1/research/mass_gap_formal_20261227/XuGap/PolarCurl.lean",
-              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
-              "blob_sha": "f50b7a7b2129a6aafe0db7dfc4b58b539aa5912e"
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/RootVariation.lean",
+              "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+              "blob_sha": "e6969cb3056793b0e1e7623899a70998065e453f"
             },
             {
-              "path": "n1/research/mass_gap_20261227/gap_curl_locality_dec27.md",
-              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
-              "blob_sha": "245ece04edc5cc37323482d22c8e54d2e7b28239"
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/ConeTensor.lean",
+              "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+              "blob_sha": "2dd37d150c02ba1f078d8884fb7ee16188670c4e"
             }
           ],
-          "open_dependencies": [
-            "H1.B1",
-            "H1.B2"
-          ]
+          "open_dependencies": []
         },
         "C1": {
           "id": "C1",
@@ -208,10 +300,7 @@
               "blob_sha": "298827e91a2e09ecf3d9897cf1ea5c374ae39889"
             }
           ],
-          "open_dependencies": [
-            "H1.A2",
-            "H1.B3"
-          ]
+          "open_dependencies": []
         },
         "C2": {
           "id": "C2",
@@ -354,9 +443,7 @@
               "blob_sha": "aa10d39ee565ade03b4879b065db2a1c87c61502"
             }
           ],
-          "open_dependencies": [
-            "H1.A2"
-          ]
+          "open_dependencies": []
         },
         "D4": {
           "id": "D4",
@@ -467,24 +554,52 @@
             "H1.C3",
             "H1.D3"
           ],
-          "grade": "1/2",
-          "basis": "Typed relative collision and stress/curl pieces; same-field coefficient and point match not integrated.",
-          "remaining": "Discharge physical relative coefficient/point bridge from the declared H1 field hypotheses.",
+          "grade": "1",
+          "basis": "The variation adds the missing half power to the odd shell estimate. The projected real tensor has the physical stress and relative dual-current coefficient −3/(4κ). The even estimate is summed at power five on the original energy cuts.",
+          "remaining": "",
           "evidence": [
             {
-              "path": "n1/research/mass_gap_formal_20261227/XuGap/GapFromCollisionTensors.lean",
-              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
-              "blob_sha": "46ea3d8f88d1c2da5603f9a645e9d4c09101a1a1"
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/RootVariation.lean",
+              "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+              "blob_sha": "e6969cb3056793b0e1e7623899a70998065e453f"
             },
             {
-              "path": "n1/research/mass_gap_20261227/gap_curl_locality_dec27.md",
-              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
-              "blob_sha": "245ece04edc5cc37323482d22c8e54d2e7b28239"
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/HookStress.lean",
+              "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+              "blob_sha": "e2fd5326d2229ac470d2efeeaf65e03744e9d0b6"
+            },
+            {
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/HookDual.lean",
+              "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+              "blob_sha": "c0e2caddbf6d4458a8a04b4ec929364e3963b6c1"
+            },
+            {
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/RawStress.lean",
+              "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+              "blob_sha": "3a8dffde65130faa5526595f81d08f8ec97289cf"
+            },
+            {
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/RootTensor.lean",
+              "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+              "blob_sha": "2e7707b384c0f415115c1978ca8517312440e54c"
+            },
+            {
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/ConeTensor.lean",
+              "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+              "blob_sha": "2dd37d150c02ba1f078d8884fb7ee16188670c4e"
+            },
+            {
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/ConeBand.lean",
+              "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+              "blob_sha": "0a5953620bb11059264bf9194154cb489b3bd9f1"
+            },
+            {
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/RootComponent.lean",
+              "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+              "blob_sha": "76aa667c1cec3ae13e92b7cd9590da5be107a68a"
             }
           ],
           "open_dependencies": [
-            "H1.A2",
-            "H1.B3",
             "H1.C3",
             "H1.D3"
           ]
@@ -497,23 +612,52 @@
             "H1.E1",
             "H1.D5"
           ],
-          "grade": "3/4",
-          "basis": "Stress phase and fixed-radius math checked, exact same-field supplier remains.",
-          "remaining": "Integrate the original fixed-radius Ward/translation and all required source bounds.",
+          "grade": "1",
+          "basis": "Stress normalization, locality and conservation fix the compact hook charge. Four-dimensional charge compression and the intermediate-band estimates hold on the same chart.",
+          "remaining": "",
           "evidence": [
             {
-              "path": "n1/research/mass_gap_formal_20261227/XuGap/WallStress.lean",
-              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
-              "blob_sha": "d3d81f17c43c4516bfea95d4d730d02dd8b010fd"
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/StressRealization.lean",
+              "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+              "blob_sha": "e31d13f40c2e4ab536a5709d83a49267eb298d04"
             },
             {
-              "path": "n1/research/overlap_adjoint_20261205/overlap_gap_application_dec27.md",
-              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
-              "blob_sha": "73c0755ff6ccb44c5aed0196ce2dcff814558b8f"
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/StressWindow.lean",
+              "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+              "blob_sha": "ddb23658000ccc08bb123136adef7a60f63f72fa"
+            },
+            {
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/LocalStress.lean",
+              "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+              "blob_sha": "88aa7190aad0b05bb53216923096419b3d2e0a60"
+            },
+            {
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/PointWard.lean",
+              "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+              "blob_sha": "409ce630bdab18aa09f1f3d97f21e75840241e93"
+            },
+            {
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/ChargeCompression.lean",
+              "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+              "blob_sha": "905accdbb17dfd801d34d5962ed30b828f1ab15e"
+            },
+            {
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/GradientSum.lean",
+              "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+              "blob_sha": "0c36539f33392b19e4f4700cad58bc839be417c7"
+            },
+            {
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/PhysicalQuadratic.lean",
+              "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+              "blob_sha": "98fe5000587d9ae483e892fe7e51a7ed68d6f576"
+            },
+            {
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/ChargeTail.lean",
+              "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+              "blob_sha": "aee9588c21ee20803bc56521f71a18d294f5e3dc"
             }
           ],
           "open_dependencies": [
-            "H1.E1",
             "H1.D5"
           ]
         },
@@ -526,25 +670,37 @@
             "H1.E1",
             "H1.E2"
           ],
-          "grade": "3/4",
-          "basis": "The actual spectral output implication exists in GapFromCollisionTensors; coherence of input record and common threshold remains.",
-          "remaining": "Supply the complete input to that terminal implication without separately chosen bands or thresholds.",
+          "grade": "1",
+          "basis": "The nested compression, cyclic Ward identity and vacuum uniqueness yield the whole-sector projection formula and joint invariant mass bound for one positive threshold.",
+          "remaining": "",
           "evidence": [
             {
-              "path": "n1/research/mass_gap_formal_20261227/XuGap/GapFromCollisionTensors.lean",
-              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
-              "blob_sha": "46ea3d8f88d1c2da5603f9a645e9d4c09101a1a1"
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/RootGap.lean",
+              "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+              "blob_sha": "6c4f574c34c987e670b53c8ad4708d8970c394bd"
             },
             {
-              "path": "n1/research/mass_gap_20261227/gap_sector_dec27.md",
-              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
-              "blob_sha": "83446d92ef8b538238f644477c7d1870041ae275"
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/SectorConclusion.lean",
+              "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+              "blob_sha": "33ffedf1fe65e203d3293ff229d783e98e48ab5c"
+            },
+            {
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/SectorWard.lean",
+              "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+              "blob_sha": "dc7cfa87154080f94fdd17cdade2925639065491"
+            },
+            {
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/VacuumCut.lean",
+              "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+              "blob_sha": "1e3b4abfe7253ea374b9cb4dd0ffb30f4bd30abb"
+            },
+            {
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/ContinuumGap.lean",
+              "commit": "9dbc65f8d07f1c1619491c3691289cfb9586dd5a",
+              "blob_sha": "a2aa7eca09ceb1d0545ef43d547dcc7d0499a157"
             }
           ],
-          "open_dependencies": [
-            "H1.E1",
-            "H1.E2"
-          ]
+          "open_dependencies": []
         },
         "E4": {
           "id": "E4",
@@ -616,20 +772,13 @@
             }
           ],
           "open_dependencies": [
-            "H1.A2",
-            "H1.B1",
-            "H1.B2",
-            "H1.B3",
             "H1.C1",
             "H1.C2",
             "H1.C3",
             "H1.D1",
             "H1.D3",
             "H1.D4",
-            "H1.D5",
-            "H1.E1",
-            "H1.E2",
-            "H1.E3"
+            "H1.D5"
           ]
         }
       }
