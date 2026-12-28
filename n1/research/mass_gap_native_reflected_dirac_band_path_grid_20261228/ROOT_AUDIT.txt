@@ -1,0 +1,63 @@
+START NativeReflectedDirac947
+'XuGap.NativeReflectedDirac947.RCLM_e' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeReflectedDirac947.sign_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeReflectedDirac947.sign_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeReflectedDirac947.pullRow_partial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeReflectedDirac947.pullRow_cov' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeReflectedDirac947.pullRow_dirac' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeReflectedDirac947.pull_perturb_plus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeReflectedDirac947.pull_perturb_minus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeReflectedDirac947.pull_perturb_neutral' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 590780992f2494eaaca845fee48949b471e6503154e51253309bc1f7a7794e1b  XuGap/NativeReflectedDirac947.lean
+START NativeReflectedMeasure947
+'XuGap.NativeReflectedMeasure947.reflectCoord_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeReflectedMeasure947.unit_integral_reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeReflectedMeasure947.reflected_spin_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 3f27f2453c07d40b367c28dadec2c97c624ec378613022f86970e15484eebf84  XuGap/NativeReflectedMeasure947.lean
+START NativeDonorSpinMatrix947
+'XuGap.NativeDonorSpinMatrix947.donorGammaMat_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeDonorSpinMatrix947.donorGradeMat_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeDonorSpinMatrix947.donorJMat_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 2b4847ffd857c3d1d03972ae44c091dd271fe001b4d07da6be38f0b819413ab4  XuGap/NativeDonorSpinMatrix947.lean
+START NativeDonorBandBridge947
+'XuGap.NativeDonorBandBridge947.bridge_slash' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeDonorBandBridge947.bridge_graphOverlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeDonorBandBridge947.bridge_smoothBand' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 11572a491b5b656bf665f8b899ae84b83953db718f34edccf0278ed726962cb5  XuGap/NativeDonorBandBridge947.lean
+START NativeReflectedBandVector947
+'XuGap.NativeReflectedBandVector947.reflMom_involution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeReflectedBandVector947.reflAlias_involution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeReflectedBandVector947.reflAlias_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeReflectedBandVector947.aliasArg_reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeReflectedBandVector947.box_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeReflectedBandVector947.boxProduct_reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeReflectedBandVector947.wilson_reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeReflectedBandVector947.graphTerm_reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeReflectedBandVector947.smoothBandWidth_reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 43d92a8a00c61e2401cd7a01ce19f0f2fc404fabae4fb87dc8cc05f09845b5a1  XuGap/NativeReflectedBandVector947.lean
+START NativeReflectedBandSpin947
+'XuGap.NativeReflectedBandSpin947.graphEnergy_reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeReflectedBandSpin947.reflected_slash' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeReflectedBandSpin947.reflected_graphOverlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeReflectedBandSpin947.reflMom_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeReflectedBandSpin947.reflected_donorBand' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS ef88aeeee3f5fb0cac177f97fa68f06ed4965953da905273b3f7056c1135b46e  XuGap/NativeReflectedBandSpin947.lean
+START NativeReflectedHaar947
+'XuGap.NativeReflectedHaar947.torREquiv_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeReflectedHaar947.torR_preserving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeReflectedHaar947.mFourier_reflect_argument' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeReflectedHaar947.coeff_reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 96223e2b55b5d77ed9cba5625364c2f14d9f8502274f30fd8d134ffda270f2ab  XuGap/NativeReflectedHaar947.lean
+START NativeReflectedPath947
+'XuGap.NativeReflectedPath947.reflStep_vector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeReflectedPath947.reflAlias_add' depends on axioms: [propext, Quot.sound]
+'XuGap.NativeReflectedPath947.reflStep_involution' depends on axioms: [propext]
+'XuGap.NativeReflectedPath947.reflected_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeReflectedPath947.reflected_displacement' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 4a4ae8c3a0f04f5926f88f8f524d5f448aa1981b13cc904de63a9b9364424c15  XuGap/NativeReflectedPath947.lean
+START NativeReflectedGrid947
+'XuGap.NativeReflectedGrid947.rGrid_involution' depends on axioms: [propext, Quot.sound]
+'XuGap.NativeReflectedGrid947.reduce_reflect' depends on axioms: [propext, Quot.sound]
+'XuGap.NativeReflectedGrid947.rGrid_add' depends on axioms: [propext, Quot.sound]
+'XuGap.NativeReflectedGrid947.reflected_grid_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 53de0735abd0aded1c820ac2159ab2c9baeb191e5734482741192061b0ecd864  XuGap/NativeReflectedGrid947.lean

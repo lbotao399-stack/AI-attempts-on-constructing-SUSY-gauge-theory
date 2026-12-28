@@ -1,0 +1,18 @@
+[
+  {
+    "module": "XuGap.ActualNativeSpinColorLift",
+    "kind": "new",
+    "path": "ActualNativeSpinColorLift.lean",
+    "blob": "12b0c42024942676889f19e6b15cc392eae7a70a",
+    "sha256": "b9ef686661ba6e53509c498cc589d9d33277d0d50c87d7b3e0550ef0682b7988",
+    "prints": 15
+  },
+  {
+    "module": "XuGap.ActualNativeColorNorm",
+    "kind": "new",
+    "path": "ActualNativeColorNorm.lean",
+    "blob": "a8b0456c7111608654466d9be7c0bc36f17359d8",
+    "sha256": "249d2caa8bd321f9060592cb3c5f0cbf43e5db5dd5e57d468a69f2df19ea9c01",
+    "prints": 5
+  }
+]
