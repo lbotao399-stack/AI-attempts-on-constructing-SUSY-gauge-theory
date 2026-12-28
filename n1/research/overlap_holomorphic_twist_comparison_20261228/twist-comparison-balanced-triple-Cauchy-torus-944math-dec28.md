@@ -1,0 +1,53 @@
+# Actual physical balanced three-point cohomological limit via a four-variable Cauchy torus
+
+Independent 944math, Dec 28 2026. This extends the signed physical binary approximate-Hartogs proof to a genuine **balanced three-point** collision. It does not yet establish associativity or compare iterated limits with strongly separated relative scales. Primary: Symmetry immutable blob3d37f7dc1b91786a7556e9a66f32785911267f97 (exact q, translation and Ward on separated words, Theorems1–4), Expansion d30933e9051322c756825cefb24e514532ac7276 (Theorem1, eq2 fixed point profiles, weighted components and uniqueness eq26, Prop3), same actual selected e=0, common source and physical field hypotheses. Use the already audited binary note `twist-comparison-actual-physical-point-cohomology-Hartogs-and-exchange-dec28.md` for fixed evaluation extractors and the actual separated holomorphic coordinates adapted to q. No new source scalar subtraction.
+
+## 1. Actual finite coefficient function and antiholomorphic bound
+
+Let A,B,C be three actual q-closed physical local fields, possibly odd, with fixed total engineering bound w=w_A+w_B+w_C. Adjoin the actual unit. Fix the appropriate parity, a fixed expansion order W≥w (chosen large), and one original finite separating Gram inverse (Expansion eq26, with center smears g_j and genuinely separated test words W_j). Define local coefficient V_W(x,y) by applying this fixed inverse to the connected correlators of the separated ordered word
+    A(z+x) B(z+y) C(z).
+Keep the actual scalar expectation ξ(x,y) of the complete uncentered word. The shape coordinates (x,y) belong to C²×C² with x≠0, y≠0, x≠y, and all points separated from the fixed external tests. This is a concrete linear and smooth coefficient extractor, not a new normalization. Smoothness on separated domains follows by differentiating the true field distributions using the original derivative-label fields and Prop3 continuity; every derivative uses a new actual separated correlation, not differentiation of an uncontrolled expansion remainder.
+
+For any fixed compact shape set K contained in F={ (x,y)∈C²×C² : x≠0,y≠0,x≠y }, and 0<r sufficiently small, the original Theorem1 with point profiles at (x,y,0) gives the coefficient approximation uniformly on K with error O_K(r^{W+1-w-ε}) and component bounds O_K(r^{u-w-ε}) for actual weight u. Constants may depend on reciprocals of the fixed shape separations, and importantly we do NOT make any assertion for K shrinking towards a diagonal at power speed. Actual Ward applied to the full q-closed cluster gives
+    q V_W(r x,r y)=O_K(r^{W+1-w-ε})
+in the appropriate one-step larger finite physical quotient: move q onto each genuinely separated test, then invert a fixed separating matrix. Its scalar derivative vanishes.
+
+For each antiholomorphic coordinate, actual translation algebra supplies a fixed H_j with {q,H_j}=∂bar_j as a point-field derivative (original derivative-profile sign included). The derivative of the cluster with respect to the moving coordinate of A or B is the q variation of the word with that field replaced by H_j A or H_j B, with the exact ordered Koszul sign. This descendant cluster has total degree w+1/2. Expand it through W−1/2, apply q by moving it onto the separated tests, and invert the original fixed read matrix. Consequently
+    ∂bar_x V_W(x,y)=q Y_{W−1/2}(x,y)+O_K(r^{W-w-ε})
+when (x,y)=(r x0,r y0) with (x0,y0)∈K, and similarly for y. Here the derivative is an actual derivative of the fixed extractor, paid by this independent expansion; no derivative of the old error is used. Let π_W be a fixed linear projection onto the finite q-cohomological coordinates (including scalar), annihilating the true image from W−1/2 and a complement to ker q. Define
+    g_r(x,y)=π_W[ξ(r x,r y)1+V_W(r x,r y)].
+Then all four antiholomorphic derivatives on K satisfy
+    ||∂bar g_r||≤C_K r^α,     α=W+1−w−ε>0.                   (1)
+The extra r is the scaled shape derivative. We may take W arbitrarily large but fixed. No q-closed spectator dual assumption is used.
+
+## 2. Four-variable Cauchy torus with no diagonal difficulty
+
+Write x=(x1,x2), y=(y1,y2) in the same adapted complex coordinates. Choose a fixed shape polydisc P with strictly positive radii R1, R2 in x1,y1, R1≠R2, and R3,R4 in x2,y2, R3≠R4. Its complete distinguished torus T lies in F because each first-coordinate radius is nonzero and distinct from the other. For all small r define the holomorphic function h_r on P by the genuine four-variable Cauchy integral
+    h_r(z)=(2πi)^{-4}∫_T g_r(ζ) ∏_{j=1}^4 dζ_j/(ζ_j−z_j),
+with variables ordered x1,y1,x2,y2; finite-dimensional vector values cause no issue.
+
+Claim: on each compact subset K' of P satisfying x2,y2,x2−y2 all nonzero,
+    ||h_r(z)−g_r(z)||≤C_{K'} r^α.                            (2)
+Proof: Apply the ordinary one-variable Cauchy–Pompeiu formula first in x1 then y1 to g_r, keeping x2,y2 at their fixed generic values. All points inside each area disc (including coincidences in the first components) stay a positive uniform distance from ALL true configuration diagonals, since x2,y2 and their difference have a uniform positive lower bound on K'. Thus each area derivative is bounded by (1), and the integral of |ζ−z|^{-1} is uniformly bounded on a disc. The first two boundary integrals leave x1,y1 on circles of fixed distinct radii, so those first components are now nonzero and separated by at least |R1−R2|. Apply Cauchy–Pompeiu in x2 then y2 to the remaining integrands. Every area disc at this stage stays away from configuration diagonals because the first components are fixed on those circles. Again (1) bounds all discarded area terms. The remaining pure four-fold boundary integral is exactly h_r. All outer Cauchy denominators have fixed interior margins at K', so the accumulated error is O_{K'}(r^α). This is a direct finite sum of four actual estimates, never an integration through a true coincidence. The same proof applies uniformly when the generic input lies on a smaller closed distinguished torus with positive and mutually distinct second radii.
+
+## 3. Scale consistency forces one constant limit
+
+Choose a smaller concentric closed polydisc P'⊂P with positive radii and distinct x2 and y2 radii, and a yet smaller closed P'' strictly inside P'. For t∈[1/2,1], both z and tz on the distinguished torus of P' lie in one compact generic shape set of P; in particular their second coordinates and difference are separated uniformly. The fixed coefficient read and fixed projection imply the exact scale identity
+    g_r(t z)=g_{tr}(z).
+By (2), on the entire distinguished torus of P',
+    ||h_r(t z)−h_{tr}(z)||≤C r^α
+uniformly in t. Both terms on the left are holomorphic on P', hence the iterated maximum modulus principle, componentwise, extends this bound to ALL of P', including z=0:
+    sup_{z∈P'} ||h_{tr}(z)−h_r(tz)||≤C' r^α.                (3)
+No bound on ||h_r|| itself at r→0 is presumed.
+
+Set r_j=2^{-j}r0. Let e_j(z)=h_{r_{j+1}}(z)−h_{r_j}(z/2). Equation (3) gives ||e_j||_{sup P'}≤C r_j^α. Therefore h_{r_j}(0) is Cauchy, with a finite limit b. Iterating at arbitrary z∈P'' directly gives
+    h_{r_j}(z)=h_{r0}(2^{-j}z)+∑_{k=0}^{j−1}e_k(2^{-(j−1−k)}z).
+The entire h_{r0} term tends uniformly to its value at0. For each fixed k, the corresponding e_k term tends uniformly to e_k(0) since its argument contracts. The tails are uniformly dominated by ∑ C r_k^α<∞ (or use Cauchy derivative bounds on P''), so the difference h_{r_j}(z)−h_{r_j}(0)→0 uniformly. Intervening scales r=t r_j are covered by (3). Hence
+    h_r(z)→b uniformly on P'' as r↓0.
+Equation (2) implies g_r(z)→b uniformly on every compact generic shape subset of P''. Any fixed generic shape can be brought into P'' by a fixed common scalar t>0, and the exact scaling identity again extends the result. For an arbitrary separated fixed shape (x,y), choose a complex linear U(2) coordinate change whose second coordinate is nonzero on each of x,y,x−y (avoid the finite collection of proper hyperplanes). This does not change the adapted complex structure or the fixed physical extractor; (1) persists under the fixed linear coordinate change. Redo the same torus proof in those coordinates. Its constant agrees with b by evaluating at any fixed sufficiently small shape generic for both choices, such shapes forming a nonempty open dense set. It follows that the projected triple limit is the same b for every fixed balanced separated configuration, with uniformity on compact F by a finite cover of such coordinate choices. High-order comparison to any lower admissible W≥w follows in the common finite quotient by Expansion uniqueness and the actual O(r^{u-w-ε}) bound for all strictly higher u; pass to the directed local cohomology as in the binary proof. qV's nonkernel complement vanishes, so this genuinely defines a local closed cohomological triple coefficient, including the actual scalar.
+
+## 4. Scope and the remaining associativity problem
+
+This is the **simultaneous balanced triple** collision in the actual physical point-cohomology sense, with direction-independent limit. It uses only the original all-order fixed-shape expansion and separated Ward, and does not assume that a fixed arbitrary Gram commutes exactly with q on separated products. It does not follow that the balanced triple value equals either nested product (A⋅B)⋅C or A⋅(B⋅C). A nested limit allows one relative pair separation to shrink with r, with a potentially diverging q-exact inner coefficient. Uniform shape derivative/expansion constants in (1) and (2) only hold on fixed compact separated sets. Primary Expansion proof explicitly imposes a subpower separation at the common thin level (admissible labels σ^{-1}≤Xi_q^{2/√λ}); this is not a license for arbitrary r^{-η} shape separation without a further two-scale proof. One promising next step is to combine its actual Theorem3 inner expansion energy-norm rate (r_inner/r_outer)^{W+1}, the true source-cut pairing on separated external tests, and a nested scale hierarchy with sufficiently large W, then compare to the balanced coefficient without assuming q-closed dual tests separate the whole local cohomology. That latter identification remains open here.
+
+No physical-to-LLC equality of actual quantum coefficients, no associativity, no condensate value or score claim. Exact binary BM limit and graded commutativity already separately audited.
