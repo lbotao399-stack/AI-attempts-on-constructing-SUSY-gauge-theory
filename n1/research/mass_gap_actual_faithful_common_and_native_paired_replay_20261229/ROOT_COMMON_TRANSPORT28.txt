@@ -1,0 +1,36 @@
+START NativeActualCommonFieldEquiv947
+23c028567b53c0b6c6127b7df0c2f40350466abe7d8577e2dd28dd7a98abb595  XuGap/NativeActualCommonFieldEquiv947.lean
+'XuGap.ActualRawPointMultiplet.commonDesc_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRawPointMultiplet.commonDesc_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRawPointMultiplet.commonDesc_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRawPointMultiplet.commonEquiv_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRawPointMultiplet.commonKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRawPointMultiplet.commonEquiv_Q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRawPointMultiplet.commonEquiv_bar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRawPointMultiplet.commonEquiv_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRawPointMultiplet.commonEquiv_smear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRawPointMultiplet.commonEquiv_anchors' depends on axioms: [propext, Classical.choice, Quot.sound]
+START NativeCommonAngularTransport947
+78367cadd53667f599104aa1c45e510616d0aba3154fddad8871cc14c3063ff5  XuGap/NativeCommonAngularTransport947.lean
+'XuGap.Separated.onFaithful_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.AngularWord.onFaithful_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.AngularWord.onFaithful_localSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.commonPullEnd_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.commonPullColumn_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.DottedSpin.onFaithful' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.DottedFrame.onFaithful' depends on axioms: [propext, Classical.choice, Quot.sound]
+START NativeCommonRotationTransport947
+7eed48f9d412aacc4f485f56130a667577580b5dac2014fba3604faaf0b20de7  XuGap/NativeCommonRotationTransport947.lean
+'XuGap.RotationFields.onFaithful' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.RotationFields.onFaithful_along' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.PointBoost.onFaithful' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.PointBoost.onFaithful_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.AngularMotion.onFaithful' depends on axioms: [propext, Classical.choice, Quot.sound]
+START NativeCommonShellTransport947
+a3d5e888debda0a853a79d951692f6796117a1cbfe1ee87c9a9022abf34c1486  XuGap/NativeCommonShellTransport947.lean
+'XuGap.commonPullMiddle_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.RotationFields.onFaithful_Tpp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.RotationFields.onFaithful_Tmm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.RotationFields.onFaithful_Tpm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.RotationFields.onFaithful_flux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.RotationShell.onFaithful' depends on axioms: [propext, Classical.choice, Quot.sound]

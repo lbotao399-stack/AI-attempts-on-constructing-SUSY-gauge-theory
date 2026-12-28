@@ -17,9 +17,9 @@ variable {H : Type} [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSp
     {Λ : Type*} {P : PointFamily m Λ} {q : Charges g P.grade}
     {w : Momentum} {r : ℝ}
 
-variable {J : JointSpectrum H}
+variable {J : JointSpectrum H} {p : Bool}
 
-theorem short_bound {V : ℝ → H →L[ℂ] H} (h : heatField P q true 0 V) :
+theorem short_bound {V : ℝ → H →L[ℂ] H} (h : heatField P q p 0 V) :
     ∃ (C : ℝ) (n : ℕ), 0 ≤ C ∧ ∀ K : ℝ, 1 ≤ K → ‖V K‖ ≤ C * K^n := by
   obtain ⟨A,eq,_⟩ := h
   have hc := A.nonneg
@@ -33,11 +33,11 @@ theorem short_separating (loc : P.Local g q.positive hookTests)
     (hg : J.cut 0 s.Ω = (s.Ω:H)) (cut : ∀ d, 0 < d → J.cut d = s.P d)
     (time : heatTime m J)
     (hm : heatMeasured J s.Ω (heatRegion (P.build g q.positive hookTests loc)) D3.measurementCost)
-    {V : ℝ → H →L[ℂ] H} (h : heatField P q true 0 V)
+    {V : ℝ → H →L[ℂ] H} (h : heatField P q p 0 V)
     (hv : ∀ K : ℝ, 1 ≤ K → V K s.Ω = 0) :
     ∀ d : ℝ, 0 < d → V d = 0 := by
   let R : ℝ → ℝ → H →L[ℂ] H := fun _ => V
-  have hR : ∀ t : ℝ, 0 ≤ t → heatField P q true (0 * Real.exp (-t)) (R t) :=
+  have hR : ∀ t : ℝ, 0 ≤ t → heatField P q p (0 * Real.exp (-t)) (R t) :=
     fun t _ => by rw [zero_mul]; exact h
   have hc := heat_field_compatible cut hR
   have hs := heat_short_physical loc hg cut time hR

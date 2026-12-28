@@ -1,0 +1,5 @@
+# Exact faithful common field transport and native paired kernel replay
+
+Seven exact supplement sources. Root separate Lean 4.19 trust-zero warning-as-error replay: 28 standard-axiom reports on the first four actual faithful common-field transport modules; one paired-rank report and two separate antiunitary field reports on the other three. Original author strict replays and independent mathematical source checks retained; the source pins identify the precise already archived donor modules. No generated Lean objects are committed.
+
+The faithful map transports the actual raw quotient into the common angular/spin/rotation/shell data. The same physical multiplet registration, full sector norm and ray/point source supply are not inferred by transport alone. The paired-rank and J relations are exact finite linear-algebra properties using the original reflected grid and paired frame data, not an actual positive physical marked source or a mass-gap theorem. No B3/D01/U1 or other score change.

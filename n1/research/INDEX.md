@@ -51,6 +51,8 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_actual_binary_smooth_clipping_and_measured_field_audits_20261229`](mass_gap_actual_binary_smooth_clipping_and_measured_field_audits_20261229) | 9 | Actual finite clipping branch null estimates and measured field source audits |  |
 | [`n1/research/mass_gap_actual_common_sector_and_moving_comparison_audits_20261229`](mass_gap_actual_common_sector_and_moving_comparison_audits_20261229) | 5 | Actual common-field sector fidelity and moving comparison source audits |  |
 | [`n1/research/mass_gap_actual_cyclic_transition_and_local_contact_moment_audits_20261229`](mass_gap_actual_cyclic_transition_and_local_contact_moment_audits_20261229) | 8 | Restricted actual cyclic-transition, local tangent and contact moment audits |  |
+| [`n1/research/mass_gap_actual_faithful_common_and_native_paired_replay_20261229`](mass_gap_actual_faithful_common_and_native_paired_replay_20261229) | 13 | Exact faithful common field transport and native paired kernel replay |  |
+| [`n1/research/mass_gap_actual_fz_chart_circle_helpers_replay_20261229`](mass_gap_actual_fz_chart_circle_helpers_replay_20261229) | 21 | Actual faithful FZ chart, circle source helpers and native antiunitary replay |  |
 | [`n1/research/mass_gap_actual_weak_cap_and_local_contact_third_jet_audits_20261229`](mass_gap_actual_weak_cap_and_local_contact_third_jet_audits_20261229) | 14 | Actual weak-cap source bounds and local contact third-jet audits |  |
 | [`n1/research/mass_gap_actual_weighted_history_high_raw_noise_20261229`](mass_gap_actual_weighted_history_high_raw_noise_20261229) | 7 | Actual original weighted history and normalized raw block noise |  |
 | [`n1/research/mass_gap_auxiliary_matching_20261228`](mass_gap_auxiliary_matching_20261228) | 9 | Actual auxiliary A/P matching and positive coefficient implications |  |
@@ -133,7 +135,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_h1_native_field_energy_20261228`](mass_gap_h1_native_field_energy_20261228) | 27 | Actual native field core, rapid domain and spectral linear-energy graph |  |
 | [`n1/research/mass_gap_h1_native_orbit_integral_20261228`](mass_gap_h1_native_orbit_integral_20261228) | 14 | Xu-gap D3 actual native square averages and formal adjoints |  |
 | [`n1/research/mass_gap_h1_native_plateau_20261228`](mass_gap_h1_native_plateau_20261228) | 15 | Xu-gap D3 native spectral PowerCore, plateau products and locality |  |
-| [`n1/research/mass_gap_h1_native_point_transfer_20261228`](mass_gap_h1_native_point_transfer_20261228) | 322 | Native short-test approximation and decay of the original point compression |  |
+| [`n1/research/mass_gap_h1_native_point_transfer_20261228`](mass_gap_h1_native_point_transfer_20261228) | 362 | Native short-test approximation and decay of the original point compression |  |
 | [`n1/research/mass_gap_h1_native_test_propagation_20261228`](mass_gap_h1_native_test_propagation_20261228) | 9 | Native temporal cutoff convergence and all-direction scalar analytic propagation |  |
 | [`n1/research/mass_gap_h1_native_test_ucp_20261228`](mass_gap_h1_native_test_ucp_20261228) | 21 | Native Schwartz tests: translation, spectral-cut transfer and temporal Fourier localization |  |
 | [`n1/research/mass_gap_h1_native_time_20261228`](mass_gap_h1_native_time_20261228) | 10 | Xu-gap D3 actual native time derivatives and graph cutoff tails |  |
@@ -281,7 +283,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/october_route_20261125/w8_scope_decision`](october_route_20261125/w8_scope_decision) | 6 | W8: Scope Decision on `B08`, `B09`, `B10`, and `C14`–`C18` for `Route W-Oct` (`#122`) | #181 |
 | [`n1/research/october_ym_majorana_20261124`](october_ym_majorana_20261124) | 14 | Wilson B08: Opposite frequency-filtered Ward signs at the physical cut | #53 |
 | [`n1/research/openai_november_reproduction_20261201`](openai_november_reproduction_20261201) | 37 | Adjoint overlap C01: all-admitted gap for the actual first physical blocking |  |
-| [`n1/research/overlap_adjoint_20261205`](overlap_adjoint_20261205) | 6311 | Adjoint overlap: a complete positive finite Majorana measure and its remaining massless suppliers |  |
+| [`n1/research/overlap_adjoint_20261205`](overlap_adjoint_20261205) | 6356 | Adjoint overlap: a complete positive finite Majorana measure and its remaining massless suppliers |  |
 | [`n1/research/overlap_d01_2_opposite_weyl_20261226`](overlap_d01_2_opposite_weyl_20261226) | 51 | Opposite-Weyl low windows on the fitted massless family |  |
 | [`n1/research/overlap_d11_nonexact_center_flux_20261226`](overlap_d11_nonexact_center_flux_20261226) | 39 | Nonexact center flux in the four-sign adjoint overlap measure |  |
 | [`n1/research/overlap_e10_actual_finite_predictor_frame_trace_dec29`](overlap_e10_actual_finite_predictor_frame_trace_dec29) | 6 | Actual fixed-cutoff predictor directional trace and local frame rank defects |  |

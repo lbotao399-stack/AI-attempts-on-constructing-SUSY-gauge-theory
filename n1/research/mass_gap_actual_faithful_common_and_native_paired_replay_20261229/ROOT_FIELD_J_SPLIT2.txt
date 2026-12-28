@@ -1,0 +1,6 @@
+START NativeGWFieldJTwice947
+'XuGap.NativeGWFieldAntiunitary947.fieldJ_twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+1a82e13b87060899da7fcb35068031c25f8721d499cac0702c0af9b7f4231193  XuGap/NativeGWFieldJTwice947.lean
+START NativeGWFieldJInner947
+'XuGap.NativeGWFieldAntiunitary947.fieldJ_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+83d1533afca03a44d8392907ac5286dd5429811e6de7f6cad27132a69e8014ae  XuGap/NativeGWFieldJInner947.lean

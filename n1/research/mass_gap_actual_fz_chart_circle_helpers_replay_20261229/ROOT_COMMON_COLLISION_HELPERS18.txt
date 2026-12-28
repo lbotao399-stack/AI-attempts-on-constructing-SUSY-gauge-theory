@@ -1,0 +1,26 @@
+START NativeCommonCollisionTransport947
+cd6b1618c7448c14bb7470cf709da1e2d389726020a82dec82b079553e0d9506  XuGap/NativeCommonCollisionTransport947.lean
+'XuGap.UnitGradient.onFaithful' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.UnitGradient.onFaithful_angular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.DottedFrame.onFaithful_Y' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.DottedFrame.onFaithful_higher' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.meanComponent_onFaithful' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.CollisionDescent.onFaithful' depends on axioms: [propext, Classical.choice, Quot.sound]
+START NativeActualCommonLabelRead947
+d3ab72055f347ca14f45b26a3646077e3de6007d66b5eda5801314f1cdcec470  XuGap/NativeActualCommonLabelRead947.lean
+'XuGap.actualCommonLabelMap_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCommonLabelMap_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRawPointMultiplet.commonDetector_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRawPointMultiplet.commonRead_Q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRawPointMultiplet.commonRead_bar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRawPointMultiplet.commonRead_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRawPointMultiplet.commonRead_anchor' depends on axioms: [propext, Classical.choice, Quot.sound]
+START NativeActualAngularGradientCoords947
+448541c2c5b6bdd8f55c6d0bb6eb36cfe9fe2598d5a14d2ba9718287f36b4560  XuGap/NativeActualAngularGradientCoords947.lean
+'XuGap.AngularExpansion.gradientCoordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.AngularExpansion.gradientCoordinates_d' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.AngularExpansion.gradientCoordinates_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+START NativeActualLinearWilsonFamily947
+e4f604ef88a1a7d45353a195f4bfcae6f90461e3dce5e20741fbf217d3a2bc7a  XuGap/NativeActualLinearWilsonFamily947.lean
+'XuGap.CommonLinearWilsonFamily.word_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.UnitGradient.fromCommonLinearFamily' depends on axioms: [propext, Classical.choice, Quot.sound]

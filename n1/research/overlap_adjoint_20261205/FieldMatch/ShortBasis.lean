@@ -25,7 +25,7 @@ def shortAbove (K : ℝ) : Ici (1:ℝ) := ⟨max 1 K,le_max_left (1:ℝ) K⟩
 theorem short_coordinate (hs : shortSpace P q U) (hN : 0 ≤ N)
     (x : U) {c : ℝ → ℂ} (h : Tendsto (fun t => shortScale N t * c t) atTop (𝓝 0)) :
     shortPrice (fun t K => c t • x.val (shortAbove K)) := by
-  obtain ⟨V,hV,hx⟩ := hs x
+  obtain ⟨_,V,hV,hx⟩ := hs x
   obtain ⟨C,n,hC,bound⟩ := short_bound hV
   refine ⟨C,N+1,n,by positivity,hC,?_⟩
   filter_upwards [(tendsto_zero_iff_norm_tendsto_zero.mp h).eventually

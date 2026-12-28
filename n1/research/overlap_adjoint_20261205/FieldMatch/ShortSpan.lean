@@ -52,7 +52,7 @@ def shortRestrict (V : ℝ → H →L[ℂ] H) (K : Ici (1:ℝ)) := V K.val
 
 def shortSpace (P : PointFamily m Λ) (q : Charges g P.grade)
     (U : Submodule ℂ (Ici (1:ℝ) → H →L[ℂ] H)) : Prop :=
-  ∀ x : U, ∃ V, heatField P q true 0 V ∧ shortRestrict V = x.val
+  ∀ x : U, ∃ (p : Bool) (V : ℝ → H →L[ℂ] H), heatField P q p 0 V ∧ shortRestrict V = x.val
 
 omit [CompleteSpace H] in
 theorem short_restrict_linear :
@@ -70,7 +70,7 @@ theorem short_readings (loc : P.Local g q.positive hookTests)
     ∀ L : Module.Dual ℂ U, Tendsto (fun t => L (v t)) atTop (𝓝 0) := by
   apply short_functionals
   intro x hx
-  obtain ⟨V,hV,hx'⟩ := hs x
+  obtain ⟨_,V,hV,hx'⟩ := hs x
   have hv : ∀ K : ℝ, 1 ≤ K → V K s.Ω = 0 := by
     intro K hk
     let k : Ici (1:ℝ) := ⟨K,hk⟩

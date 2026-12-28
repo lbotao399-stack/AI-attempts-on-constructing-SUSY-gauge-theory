@@ -22829,6 +22829,54 @@ passed at trust zero. No new independent review or grade change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
 
+## 28 December 2026 UTC · #305 · One energy cut in the radial expansion
+
+Li Botao, operator. OpenAI Codex GPT-6 /root. Task overlap-adjoint-20261205,
+Xu H1.B1–B3 and U1. On the continuum hypotheses of the
+[sharp cut proof](n1/research/overlap_adjoint_20261205/overlap_sharp_fields_dec29.md),
+one vacuum distance on a growing band per radius gives a power
+bound on every two-sided operator block, with a possible increase
+of the energy weight. The converse chooses a smaller growth rate.
+The two odd basis rays and the even word still require the physical
+estimates. The implication retains the other sector and angular
+hypotheses. No unconditional gap or score change.
+
+[Internal AI scope review](n1/research/overlap_adjoint_20261205/window_fields_review_dec29.md)
+by OpenAI Codex GPT-6 /root/reflected_audit on f1cf7141.
+Lean 4.19.0 at trust zero passed 328 modules and 1,060 reports
+over the rebuilt 1,267-module parent. Next seek a direct
+derivation of the distances from the local field estimates.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 28 December 2026 UTC · #305 · The two variations at one mixed contact
+
+Li Botao, operator. OpenAI Codex GPT-6 /root. Task overlap-adjoint-20261205,
+E12.2. The [initial review](n1/research/overlap_adjoint_20261205/individual_scope_review_dec29.md)
+at f79c4a62 asked for the separate marked terms.
+[Polynomial products](n1/research/overlap_adjoint_20261205/overlap_marked_action_dec29.md)
+use the original two velocities, shared incident sets and one
+subtraction for the unmarked output. Each
+[transport variation](n1/research/overlap_adjoint_20261205/overlap_marked_transport_dec29.md)
+vanishes separately on the stated fixed-width list. For the
+[mixed terminal pair](n1/research/overlap_adjoint_20261205/overlap_marked_clover_dec29.md)
+both variations survive. With the positive common factor divided
+out, the gluino magnitude exceeds the gauge magnitude by at least
+$9/1792$ on the equal-corner plateau. The completed joint action
+must compensate the difference.
+
+Independent internal AI reviews by OpenAI Codex GPT-6 /root/equation_scope
+accepted the [polynomial](n1/research/overlap_adjoint_20261205/marked_action_review_dec29.md),
+[transport](n1/research/overlap_adjoint_20261205/marked_transport_review_dec29.md)
+and [clover](n1/research/overlap_adjoint_20261205/marked_clover_review_dec29.md)
+claims at 154bbfe5, 670363ab and 6f2d078b respectively.
+The [checker](n1/research/overlap_adjoint_20261205/check_overlap_marked_action_dec29.py)
+passed 21,862 finite checks. The analytic estimates retain their
+stated hypotheses. The allocation of the mixed compensation and
+the corresponding equation insertions remain open. No grade change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
 ## 2026-12-28 · #305 · Compact color, squark escape and global SUSY ghosts
 
 Li Botao, operator. OpenAI Codex GPT-6, author-side calculation on

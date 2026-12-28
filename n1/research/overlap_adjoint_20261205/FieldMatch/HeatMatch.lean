@@ -62,18 +62,18 @@ theorem heat_odd (W : ∀ i, DescendantWord C φ l (components z) i) (t : ℝ) (
 
 include D in
 theorem heat_from_label (same : q.physical = Z.fields.susy)
-    (split : splitTests C encode) {a : V} (ha : SingleParity F true a)
+    (split : splitTests C encode) {p : Bool} {a : V} (ha : SingleParity F p a)
     {ρ : ℝ} (hρ : 0 ≤ ρ) :
-    heatField (resolved P) q true ρ (C.full a) := by
-  let b := D.label true a
+    heatField (resolved P) q p ρ (C.full a) := by
+  let b := D.label p a
   have h := heat_site (resolved P) q b (x := 0) (ρ := ρ) (by simpa using hρ)
-  have e : (resolved P).parity b = true := D.parity true a
+  have e : (resolved P).parity b = p := D.parity p a
   rw [e] at h
   obtain ⟨U,k,hU⟩ := h
   refine ⟨U,fun d hd => ?_,hU⟩
-  have f : (m.tr d).orbit (((resolved P).point (D.label true a)).block d) 0 = U.block d := k d hd
+  have f : (m.tr d).orbit (((resolved P).point (D.label p a)).block d) 0 = U.block d := k d hd
   rw [Translations.origin,resolved_block,band_match (P := P) q same
-    (compact_of_real q split (D.smear true a)) ha hd] at f
+    (compact_of_real q split (D.smear p a)) ha hd] at f
   exact f
 
 omit [MeasurableSpace L] in

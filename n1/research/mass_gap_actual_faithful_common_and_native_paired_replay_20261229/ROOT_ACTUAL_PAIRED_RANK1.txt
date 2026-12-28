@@ -1,0 +1,4 @@
+'XuGap.NativeGWActualPairedKernel947.actual_rank4_paired_kernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+1968ab9199f78fcd938ea48589023d6744ccd7e75586777d17ff63f0b5fe3604  XuGap/NativeGWActualPairedRank947.lean

@@ -49,7 +49,7 @@ theorem short_space (same : q.physical = Z.fields.susy) (split : splitTests C en
       simp only [v,map_sum,map_smul]
       exact Finset.sum_eq_zero fun j _ => by
         rw [show F.smear u (!true) (f j) = 0 from (W j.1).odd j.2 u,smul_zero]
-    refine ⟨C.full v,heat_from_label D same split ho le_rfl,?_⟩
+    refine ⟨true,C.full v,heat_from_label D same split ho le_rfl,?_⟩
     rw [← hL]
     change T (∑ j, c j • f j) = b.val
     simp only [map_sum,map_smul]

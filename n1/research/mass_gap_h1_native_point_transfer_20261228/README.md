@@ -4,6 +4,66 @@
 
 Shaoyang Guo (guoshaoyang-pku) operated GPT-6.3 Astra for the derivation, Lean proofs and replay on 28–29 December 2026. This is a conditional analysis of the native continuum argument in Kai Xu, [arXiv:2612.20720v2](https://arxiv.org/abs/2612.20720v2), Appendix D. It uses the finite-band ultralimit of the [native cone-density work](../mass_gap_h1_native_cone_density_20261228/README.md). There is no change to the regulator, physical source family, grading or score.
 
+## One contracted insertion for each closed field
+
+[PartnerGap](PartnerGap.lean) needs a finite-dimensional fit only for
+the explicit combination in [PartnerSites](PartnerSites.lean). For
+each closed central field, the two partner rows carry weight one and
+the curl terms carry the radius. Their sum is evaluated before
+approximation. The earlier fixed-shape hypothesis
+[implies this condition](PartnerReduction.lean).
+
+[PartnerIdentity](PartnerIdentity.lean) keeps the charge terms in
+both integrations by parts. [PartnerTest](PartnerTest.lean) works
+modulo eventual equality separately for each spectator. The flux at
+a spectator agrees exactly, from some index onward, with the combined
+insertion at its charge-shifted spectator. The fit then uses one
+finite-dimensional subspace and one coefficient sequence for all
+spectators.
+
+[PhysicalRotationFlux](PhysicalRotationFlux.lean) identifies the
+flux with iκ times the flux of the trace-restored stress tensor used
+for the ordinary charge. [PhysicalAnnulus](PhysicalAnnulus.lean)
+shows the equivalence of the two normalization tests for nonzero κ.
+The limiting rotation law remains an input.
+
+## Stress flux on a shrinking annulus
+
+[AnnularGap](AnnularGap.lean) removes the abstract rotation Ward
+hypothesis in the preceding result. Pick one positive sequence tending
+to zero. The input [measurements](AnnularMeasurement.lean) integrate
+the original separated two-field response at positions (r x, 0)
+against a smooth test on the unit annulus, with the volume factor
+r⁴. A spectator contributes once its separation radius exceeds 2r.
+There is no common threshold for all spectators.
+
+[AnnularInputs](AnnularInputs.lean) leaves two physical tests on each
+field killed by the second dotted charge.
+
+* For each fixed annular shape and first insertion, fit the readings
+  by a sequence in one finite-dimensional space of point fields. The
+  sequence is common to all spectators. Each spectator error tends to
+  zero at its own rate.
+* The Cartan flux must tend to a nonzero multiple of the corresponding
+  diagonal generator, measured by those same spectators. The multiplier
+  may depend on the closed field.
+
+[AnnularPositions](AnnularPositions.lean) and
+[AnnularSpin](AnnularSpin.lean) transfer the actual position law to
+the spin derivatives. [AnnularTransport](AnnularTransport.lean)
+transfers the charge to the spectator. The algebra in
+[TwoScaleFlux](TwoScaleFlux.lean) adapts
+[RotationHomotopy](../mass_gap_formal_20261227/XuGap/RotationHomotopy.lean)
+to separate readouts. Terms tested with the inverse radius cancel
+before approximation. The other integration uses a bounded radius
+factor. Thus the fit only needs a vanishing error on each fixed shape.
+The smooth cutoff and annulus argument adapt the earlier Euclidean
+test construction to the real four-dimensional momentum coordinates.
+
+[AnnularReduction](AnnularReduction.lean) derives the original
+`TensorWard`. The flux normalization and the approximation in this
+argument are still physical inputs.
+
 ## Measured frames and the ordinary charge
 
 [MeasuredContinuumGap](MeasuredContinuumGap.lean) reaches the conclusion of

@@ -1,0 +1,27 @@
+START ActualFreeLabelClosure
+280deee760a7b96861f64dd876460b9989c9cad614e9d41e2b12c794085d3f82  XuGap/ActualFreeLabelClosure.lean
+'XuGap.ActualFreeLabelClosure.fromTagged' depends on axioms: [propext, Classical.choice, Quot.sound]
+START ActualFaithfulChart
+4a8c79ff88b1f82fdf2dddb71c1a4f0483467241d83f1a2f8306ea60f818a231  XuGap/ActualFaithfulChart.lean
+'XuGap.actualFaithfulRep_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualFaithfulChart' depends on axioms: [propext, Classical.choice, Quot.sound]
+START ActualFaithfulScalarAnchors
+6a7bc548953fa000b26d0eeffa2bfa2d0f3eae20d2ce151f72bab3a1bf4d0f5a  XuGap/ActualFaithfulScalarAnchors.lean
+'XuGap.actualFaithfulOne_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualFaithfulOne_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualFaithfulScalar_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualFaithfulScalar_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualFaithfulOne_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+START ActualFaithfulScalarLabelAnchors
+2e3b7997f6572e9b6edf392e6b61a30009951d879ea9f7682b95934b495501d8  XuGap/ActualFaithfulScalarLabelAnchors.lean
+'XuGap.ActualFreeScalarAnchors.fromLabels' depends on axioms: [propext, Classical.choice, Quot.sound]
+START ActualFreeFZLabelAnchors
+2aed609734f8d9f5a1bbcf0ec6c589f015d3cdeb47ef5323c1932babf6a931b1  XuGap/ActualFreeFZLabelAnchors.lean
+'XuGap.ActualFreeFZAnchors.fromLabels' depends on axioms: [propext, Classical.choice, Quot.sound]
+START ActualRealFinitePart
+9d84d6de84a1a8836e9318f94fc34a296646e14ae6b28266bd47935be97067ea  XuGap/ActualRealFinitePart.lean
+'XuGap.FinitePart.conjugateExtension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.FinitePart.realExtension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.FinitePart.realExtension_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.FinitePart.realExtension_conj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.FinitePart.realExtension_preserves' depends on axioms: [propext, Classical.choice, Quot.sound]

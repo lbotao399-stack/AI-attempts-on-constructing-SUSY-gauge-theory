@@ -1,0 +1,19 @@
+START ActualFreeFZAnchors
+eec49b20373e728ccf28f59d94edff408d2f99ac9f88412c73c48958808807ed  XuGap/ActualFreeFZAnchors.lean
+'XuGap.actualFreeRawPointMultiplet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualFaithfulPointMultiplet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualFaithfulPointSmear_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+START ActualChartRealTests
+c7809f04c5390313b42200edd5a1987b8dc371d10e4de256836cc278d603793f  XuGap/ActualChartRealTests.lean
+'XuGap.actualChartReal_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualChartImag_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualChartRealImag_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualChartReal_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualChartImag_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualChartImag_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualChartTest_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualChartTest_imagZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+START ActualPhysicalCompactSmearSplit
+b4b764f68401cd65a0afac2090f6710a898bcaeec1003ab8cfbd3b11772bd0b3  XuGap/ActualPhysicalCompactSmearSplit.lean
+'XuGap.actualPhysicalCompactSmear_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPhysicalCompactSmear_split' depends on axioms: [propext, Classical.choice, Quot.sound]
