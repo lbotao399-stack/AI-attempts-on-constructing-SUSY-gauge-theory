@@ -438,7 +438,10 @@ $$
   \prod_{j<k} B_{j,\sigma e(j)}
   \prod_{p<r} A_{\sigma e(p,0),\sigma e(p,1)}.
 $$
-Here the source indices and pair slots are a disjoint union. This
+Here the source indices and pair slots are a disjoint union. The raw
+formula uses the orientation carried by $e$. An odd change of $e$
+reverses the sign even with the rows held fixed. The physical formula
+below uses only the grouped assignments in the orientation of §9. This
 computes the ordered product of the linear insertions followed by
 $\exp(\lambda^T A\lambda/2)$. There is no permutation of external
 anticommuting parameters into this formula.
@@ -472,8 +475,9 @@ storage order, transporting the slot assignment as well.
 [SourceDegree](../mass_gap_formal_20261227/XuGap/SourceDegree.lean) and [SourceHierarchy](../mass_gap_formal_20261227/XuGap/SourceHierarchy.lean) give the version indexed by
 a list of any length, including odd lengths and excess degree.
 
-For a gauge observable $f$ and possibly link-dependent rows $B(U)$,
-the common normalized answer is
+The polynomial identities hold for any positive side. For the normalized
+hierarchy take $n>0$ even, as in §11. For a gauge observable $f$ and
+possibly link-dependent rows $B(U)$ the common normalized answer is
 $$
  Z_{n,\beta}^{-1}\int w_\beta(U)f(U)
        {\cal B}_e(A_0(U),B(U))\,dU .
