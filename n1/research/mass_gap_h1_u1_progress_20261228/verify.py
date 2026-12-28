@@ -88,7 +88,7 @@ def render(r,initial,result):
         out+=['','### Evidence and bindings','']
         for atom,x in v['rows'].items():
             refs='; '.join(f"[{Path(e['path']).name}](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/{e['commit']}/{e['path']})" for e in x['evidence'])
-            out.append(f"- **{atom}**: {x['basis']} Evidence: {refs}. Open upstream dependencies: {', '.join(x['open_dependencies']) or 'none'}. ")
+            out.append(f"- **{atom}**: {x['basis']} Evidence: {refs}. Open upstream dependencies: {', '.join(x['open_dependencies']) or 'none'}.")
     out+=['','## Update rule','','Do not change weights or acceptance conditions to increase a score. Add an independently reviewed evidence transition in `revisions.json` with atom, previous/new grade, exact evidence, residual and a distinct review receipt; render and check. A lower grade is allowed when a prior claim is corrected, with a new independent receipt. The final gates remain locked to the original official H1/U1 acceptance.','']
     return '\n'.join(out)
 

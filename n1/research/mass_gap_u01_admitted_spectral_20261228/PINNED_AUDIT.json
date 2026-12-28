@@ -1,0 +1,302 @@
+{
+  "ActualU1GaugeAdmissionU01.lean": {
+    "author_blob": "d4c114d46013f91f2c0de94f1b2ac685a39221de",
+    "public_blob": "937fd91e65ebe3f47da22cd950b2a65ad13c5f01",
+    "author_prints": 7,
+    "additional_prints": 10,
+    "declarations": [
+      "XuGap.ActualU1GaugeAdmissionU01.actual_plaquette_admitted",
+      "XuGap.ActualU1GaugeAdmissionU01.bump_chord_lt",
+      "XuGap.ActualU1GaugeAdmissionU01.collar_chord_lt",
+      "XuGap.ActualU1GaugeAdmissionU01.fund_det",
+      "XuGap.ActualU1GaugeAdmissionU01.fund_inv",
+      "XuGap.ActualU1GaugeAdmissionU01.fund_mul",
+      "XuGap.ActualU1GaugeAdmissionU01.fund_norm_one",
+      "XuGap.ActualU1GaugeAdmissionU01.fund_star_adjugate",
+      "XuGap.ActualU1GaugeAdmissionU01.fund_unitaryL",
+      "XuGap.ActualU1GaugeAdmissionU01.fund_unitaryR",
+      "XuGap.ActualU1GaugeAdmissionU01.fundamental_add_star",
+      "XuGap.ActualU1GaugeAdmissionU01.fundamental_chord_matrix",
+      "XuGap.ActualU1GaugeAdmissionU01.fundamental_chord_sq",
+      "XuGap.ActualU1GaugeAdmissionU01.fundamental_form",
+      "XuGap.ActualU1GaugeAdmissionU01.fundamental_trace_le",
+      "XuGap.ActualU1GaugeAdmissionU01.fundamental_trace_real",
+      "XuGap.ActualU1GaugeAdmissionU01.plaquette_group_matrix"
+    ]
+  },
+  "ActualU1AdjointAlgebraU01.lean": {
+    "author_blob": "7def18d8332203017a3855805647185b9b74272a",
+    "public_blob": "77b7032e3415b54db1f818ee2295208a688893dd",
+    "author_prints": 7,
+    "additional_prints": 10,
+    "declarations": [
+      "XuGap.ActualU1AdjointAlgebraU01.adjColor_eq_colorCoeff",
+      "XuGap.ActualU1AdjointAlgebraU01.adjoint_expand",
+      "XuGap.ActualU1AdjointAlgebraU01.adjoint_inverse",
+      "XuGap.ActualU1AdjointAlgebraU01.adjoint_mul",
+      "XuGap.ActualU1AdjointAlgebraU01.adjoint_one",
+      "XuGap.ActualU1AdjointAlgebraU01.adjoint_trace_real",
+      "XuGap.ActualU1AdjointAlgebraU01.adjoint_unitaryL",
+      "XuGap.ActualU1AdjointAlgebraU01.adjoint_unitaryR",
+      "XuGap.ActualU1AdjointAlgebraU01.colorBasis_skew",
+      "XuGap.ActualU1AdjointAlgebraU01.colorBasis_trace",
+      "XuGap.ActualU1AdjointAlgebraU01.colorCoeff_add",
+      "XuGap.ActualU1AdjointAlgebraU01.colorCoeff_basis",
+      "XuGap.ActualU1AdjointAlgebraU01.colorCoeff_formula",
+      "XuGap.ActualU1AdjointAlgebraU01.colorCoeff_smul",
+      "XuGap.ActualU1AdjointAlgebraU01.colorCoeff_sum",
+      "XuGap.ActualU1AdjointAlgebraU01.fund_one",
+      "XuGap.ActualU1AdjointAlgebraU01.skew_traceless_expand"
+    ]
+  },
+  "ActualU1MatrixSpectralU01.lean": {
+    "author_blob": "2eb14a3722208ec84c3870024da44a4d37ca112f",
+    "public_blob": "92af270e07a8736c38a8a4e0a5ed707dceffb4f4",
+    "author_prints": 4,
+    "additional_prints": 2,
+    "declarations": [
+      "XuGap.ActualU1MatrixSpectralU01.diagonal_norm_le",
+      "XuGap.ActualU1MatrixSpectralU01.hermitian_norm_le",
+      "XuGap.ActualU1MatrixSpectralU01.norm_sq_le_trace_star_mul",
+      "XuGap.ActualU1MatrixSpectralU01.posSemidef_norm_le_trace",
+      "XuGap.ActualU1MatrixSpectralU01.trace_eigenvalues",
+      "XuGap.ActualU1MatrixSpectralU01.unitary_norm"
+    ]
+  },
+  "ActualU1AdjointChordU01.lean": {
+    "author_blob": "257749c4d38aa56c31e00def4858a986356db6f8",
+    "public_blob": "257749c4d38aa56c31e00def4858a986356db6f8",
+    "author_prints": 2,
+    "additional_prints": 0,
+    "declarations": [
+      "XuGap.ActualU1AdjointChordU01.actual_adjoint_plaquette_admitted",
+      "XuGap.ActualU1AdjointChordU01.adjoint_chord_le"
+    ]
+  },
+  "ActualU1BlockShiftU01.lean": {
+    "author_blob": "d36fd1789a7a8109dbbd07ed744e75db85d7e898",
+    "public_blob": "3b99bf2ed4e6c00b16b51e83b9e7805e16baa0dc",
+    "author_prints": 6,
+    "additional_prints": 2,
+    "declarations": [
+      "XuGap.ActualU1BlockShiftU01.blockShift_mul",
+      "XuGap.ActualU1BlockShiftU01.blockShift_mulVec",
+      "XuGap.ActualU1BlockShiftU01.blockShift_norm_le",
+      "XuGap.ActualU1BlockShiftU01.blockShift_one",
+      "XuGap.ActualU1BlockShiftU01.blockShift_star",
+      "XuGap.ActualU1BlockShiftU01.blockShift_sub",
+      "XuGap.ActualU1BlockShiftU01.blockShift_unitaryL",
+      "XuGap.ActualU1BlockShiftU01.blockShift_unitaryR"
+    ]
+  },
+  "ActualU1WilsonGapAlgebraU01.lean": {
+    "author_blob": "0632cf7ebf385dcccc92ec3244917da0801d6543",
+    "public_blob": "13a0c68c6bcc77a214ec0941e67f18c3f35a416e",
+    "author_prints": 6,
+    "additional_prints": 32,
+    "declarations": [
+      "XuGap.ActualU1WilsonGapAlgebraU01.Switch.add_left",
+      "XuGap.ActualU1WilsonGapAlgebraU01.Switch.fromCommute",
+      "XuGap.ActualU1WilsonGapAlgebraU01.Switch.neg_left",
+      "XuGap.ActualU1WilsonGapAlgebraU01.Switch.smul_left",
+      "XuGap.ActualU1WilsonGapAlgebraU01.Switch.star_left",
+      "XuGap.ActualU1WilsonGapAlgebraU01.Switch.sub_left",
+      "XuGap.ActualU1WilsonGapAlgebraU01.Switch.symm",
+      "XuGap.ActualU1WilsonGapAlgebraU01.WilsonFrame.H_square",
+      "XuGap.ActualU1WilsonGapAlgebraU01.WilsonFrame.H_square_cross",
+      "XuGap.ActualU1WilsonGapAlgebraU01.WilsonFrame.H_square_error",
+      "XuGap.ActualU1WilsonGapAlgebraU01.WilsonFrame.H_star",
+      "XuGap.ActualU1WilsonGapAlgebraU01.WilsonFrame.chir_diff",
+      "XuGap.ActualU1WilsonGapAlgebraU01.WilsonFrame.chir_lap",
+      "XuGap.ActualU1WilsonGapAlgebraU01.WilsonFrame.chir_star",
+      "XuGap.ActualU1WilsonGapAlgebraU01.WilsonFrame.crossGram_norm",
+      "XuGap.ActualU1WilsonGapAlgebraU01.WilsonFrame.crossGram_psd",
+      "XuGap.ActualU1WilsonGapAlgebraU01.WilsonFrame.cross_error",
+      "XuGap.ActualU1WilsonGapAlgebraU01.WilsonFrame.diff_skew",
+      "XuGap.ActualU1WilsonGapAlgebraU01.WilsonFrame.diff_switch",
+      "XuGap.ActualU1WilsonGapAlgebraU01.WilsonFrame.gamma_norm",
+      "XuGap.ActualU1WilsonGapAlgebraU01.WilsonFrame.gramSum_norm",
+      "XuGap.ActualU1WilsonGapAlgebraU01.WilsonFrame.gramSum_psd",
+      "XuGap.ActualU1WilsonGapAlgebraU01.WilsonFrame.half_step",
+      "XuGap.ActualU1WilsonGapAlgebraU01.WilsonFrame.lap_diff",
+      "XuGap.ActualU1WilsonGapAlgebraU01.WilsonFrame.lap_diff_sq",
+      "XuGap.ActualU1WilsonGapAlgebraU01.WilsonFrame.lap_factor",
+      "XuGap.ActualU1WilsonGapAlgebraU01.WilsonFrame.lap_norm",
+      "XuGap.ActualU1WilsonGapAlgebraU01.WilsonFrame.lap_pair_err",
+      "XuGap.ActualU1WilsonGapAlgebraU01.WilsonFrame.lap_star",
+      "XuGap.ActualU1WilsonGapAlgebraU01.WilsonFrame.lap_switch",
+      "XuGap.ActualU1WilsonGapAlgebraU01.WilsonFrame.self_inc",
+      "XuGap.ActualU1WilsonGapAlgebraU01.WilsonFrame.shift_norm",
+      "XuGap.ActualU1WilsonGapAlgebraU01.WilsonFrame.spin_diff",
+      "XuGap.ActualU1WilsonGapAlgebraU01.WilsonFrame.spin_lap",
+      "XuGap.ActualU1WilsonGapAlgebraU01.WilsonFrame.spin_star",
+      "XuGap.ActualU1WilsonGapAlgebraU01.WilsonFrame.star_H0",
+      "XuGap.ActualU1WilsonGapAlgebraU01.WilsonFrame.star_inc",
+      "XuGap.ActualU1WilsonGapAlgebraU01.WilsonFrame.star_inc_mul_chir"
+    ]
+  },
+  "ActualU1WilsonFrameU01.lean": {
+    "author_blob": "8324b6720515e69808835b983ecb217b78b6b53d",
+    "public_blob": "11a6a9e5b42d20346d25c6bcdaee265d5cc3ea51",
+    "author_prints": 7,
+    "additional_prints": 27,
+    "declarations": [
+      "XuGap.ActualU1WilsonFrameU01.actual_H_literal",
+      "XuGap.ActualU1WilsonFrameU01.actual_shift_unitaryL",
+      "XuGap.ActualU1WilsonFrameU01.actual_shift_unitaryR",
+      "XuGap.ActualU1WilsonFrameU01.advancePerm_comm",
+      "XuGap.ActualU1WilsonFrameU01.advance_coord_other",
+      "XuGap.ActualU1WilsonFrameU01.advance_retreat",
+      "XuGap.ActualU1WilsonFrameU01.fiberColor_block",
+      "XuGap.ActualU1WilsonFrameU01.fiberColor_mul",
+      "XuGap.ActualU1WilsonFrameU01.fiberColor_norm_le",
+      "XuGap.ActualU1WilsonFrameU01.fiberColor_one",
+      "XuGap.ActualU1WilsonFrameU01.fiberColor_star",
+      "XuGap.ActualU1WilsonFrameU01.fiberColor_sub",
+      "XuGap.ActualU1WilsonFrameU01.fiberSpin_mul",
+      "XuGap.ActualU1WilsonFrameU01.fiberSpin_neg",
+      "XuGap.ActualU1WilsonFrameU01.fiberSpin_one",
+      "XuGap.ActualU1WilsonFrameU01.fiberSpin_star",
+      "XuGap.ActualU1WilsonFrameU01.fiber_spin_color_commute",
+      "XuGap.ActualU1WilsonFrameU01.gamma_cliff",
+      "XuGap.ActualU1WilsonFrameU01.gamma_sq",
+      "XuGap.ActualU1WilsonFrameU01.gamma_star",
+      "XuGap.ActualU1WilsonFrameU01.grading_gamma",
+      "XuGap.ActualU1WilsonFrameU01.grading_sq",
+      "XuGap.ActualU1WilsonFrameU01.grading_star",
+      "XuGap.ActualU1WilsonFrameU01.kronecker_star",
+      "XuGap.ActualU1WilsonFrameU01.liftSpin_block",
+      "XuGap.ActualU1WilsonFrameU01.liftSpin_mul",
+      "XuGap.ActualU1WilsonFrameU01.liftSpin_neg",
+      "XuGap.ActualU1WilsonFrameU01.liftSpin_one",
+      "XuGap.ActualU1WilsonFrameU01.liftSpin_shift_commute",
+      "XuGap.ActualU1WilsonFrameU01.liftSpin_star",
+      "XuGap.ActualU1WilsonFrameU01.seam_other",
+      "XuGap.ActualU1WilsonFrameU01.shiftFiber_unitaryL",
+      "XuGap.ActualU1WilsonFrameU01.shiftFiber_unitaryR",
+      "XuGap.ActualU1WilsonFrameU01.shift_block"
+    ]
+  },
+  "ActualU1PolarityConvergenceU01.lean": {
+    "author_blob": "73d6cbd3cca731d8300ce0b46ca1a9a4bdedd43c",
+    "public_blob": "b555862dee5859a6be542bac91b55e98d59faeff",
+    "author_prints": 6,
+    "additional_prints": 1,
+    "declarations": [
+      "XuGap.ActualU1PolarityConvergenceU01.eigen_abs_le_norm",
+      "XuGap.ActualU1PolarityConvergenceU01.hermitian_gap_from_slack",
+      "XuGap.ActualU1PolarityConvergenceU01.polarity_series_summable",
+      "XuGap.ActualU1PolarityConvergenceU01.psd_slack_norm",
+      "XuGap.ActualU1PolarityConvergenceU01.signCoeff_le_one",
+      "XuGap.ActualU1PolarityConvergenceU01.signCoeff_nonneg",
+      "XuGap.ActualU1PolarityConvergenceU01.slack_norm_from_gram"
+    ]
+  },
+  "ActualU1AdmittedPolarityU01.lean": {
+    "author_blob": "ce151bafdee8f46d499d0b1c4b1650eee31f143a",
+    "public_blob": "ce151bafdee8f46d499d0b1c4b1650eee31f143a",
+    "author_prints": 5,
+    "additional_prints": 0,
+    "declarations": [
+      "XuGap.ActualU1AdmittedPolarityU01.actual_series_summable",
+      "XuGap.ActualU1AdmittedPolarityU01.actual_slack_admitted",
+      "XuGap.ActualU1AdmittedPolarityU01.actual_wilson_gap",
+      "XuGap.ActualU1AdmittedPolarityU01.actual_wilson_hermitian",
+      "XuGap.ActualU1AdmittedPolarityU01.shift_commutator_admitted"
+    ]
+  },
+  "ActualU1GaugeContinuityU01.lean": {
+    "author_blob": "ed814e92c8dce8be78114c099f737009266702ff",
+    "public_blob": "ed814e92c8dce8be78114c099f737009266702ff",
+    "author_prints": 6,
+    "additional_prints": 0,
+    "declarations": [
+      "XuGap.ActualU1GaugeContinuityU01.collar_continuous",
+      "XuGap.ActualU1GaugeContinuityU01.cutoffBump_continuous",
+      "XuGap.ActualU1GaugeContinuityU01.fundamental_continuous",
+      "XuGap.ActualU1GaugeContinuityU01.gaugeDensity_continuous",
+      "XuGap.ActualU1GaugeContinuityU01.plaquette_continuous",
+      "XuGap.ActualU1GaugeContinuityU01.traceReal_continuous"
+    ]
+  },
+  "ActualU1SourceWellDefinedU01.lean": {
+    "author_blob": "52ce750bcd1b7da92d6a3bfac3a9cadaa47be6cb",
+    "public_blob": "29559d529432c2900fc65fc0d96ce1d889c34717",
+    "author_prints": 9,
+    "additional_prints": 5,
+    "declarations": [
+      "XuGap.ActualU1SourceWellDefinedU01.actual_weighted_word_continuous",
+      "XuGap.ActualU1SourceWellDefinedU01.actual_weighted_word_integrable",
+      "XuGap.ActualU1SourceWellDefinedU01.actual_weighted_word_integrable_on_support",
+      "XuGap.ActualU1SourceWellDefinedU01.adjColor_continuous",
+      "XuGap.ActualU1SourceWellDefinedU01.clippedSlack_continuous",
+      "XuGap.ActualU1SourceWellDefinedU01.clippedSlack_eq",
+      "XuGap.ActualU1SourceWellDefinedU01.clippedSlack_norm",
+      "XuGap.ActualU1SourceWellDefinedU01.majoranaExtension_continuous",
+      "XuGap.ActualU1SourceWellDefinedU01.majoranaExtension_eq_actual",
+      "XuGap.ActualU1SourceWellDefinedU01.orderedWord_continuous",
+      "XuGap.ActualU1SourceWellDefinedU01.polarityExtension_continuous",
+      "XuGap.ActualU1SourceWellDefinedU01.polarityExtension_eq_actual",
+      "XuGap.ActualU1SourceWellDefinedU01.shift_continuous",
+      "XuGap.ActualU1SourceWellDefinedU01.wilsonH_continuous"
+    ]
+  },
+  "ActualU1SignScalarU01.lean": {
+    "author_blob": "c327f1608b94733e02ddf08c58aff01cfc10bb07",
+    "public_blob": "b87099d08f2578ee6584c55dd250b91af4a827dc",
+    "author_prints": 2,
+    "additional_prints": 6,
+    "declarations": [
+      "XuGap.ActualU1SignScalarU01.bin_nonneg",
+      "XuGap.ActualU1SignScalarU01.bin_sq",
+      "XuGap.ActualU1SignScalarU01.bin_summable",
+      "XuGap.ActualU1SignScalarU01.c_conv",
+      "XuGap.ActualU1SignScalarU01.c_le",
+      "XuGap.ActualU1SignScalarU01.c_nn",
+      "XuGap.ActualU1SignScalarU01.c_norm",
+      "XuGap.ActualU1SignScalarU01.c_step"
+    ]
+  },
+  "ActualU1PolaritySpectralU01.lean": {
+    "author_blob": "92590a21c8927de760c9675ce36e90a7a6f0b0f6",
+    "public_blob": "c03e3663d3ee9b28466b496cbae4d18e014be029",
+    "author_prints": 5,
+    "additional_prints": 6,
+    "declarations": [
+      "XuGap.ActualU1PolaritySpectralU01.actual_polarity_is_spectral_sign",
+      "XuGap.ActualU1PolaritySpectralU01.actual_wilson_norm_bound",
+      "XuGap.ActualU1PolaritySpectralU01.scalar_sign_eval",
+      "XuGap.ActualU1PolaritySpectralU01.spec_add",
+      "XuGap.ActualU1PolaritySpectralU01.spec_mul",
+      "XuGap.ActualU1PolaritySpectralU01.spec_one",
+      "XuGap.ActualU1PolaritySpectralU01.spec_pow",
+      "XuGap.ActualU1PolaritySpectralU01.spec_smul",
+      "XuGap.ActualU1PolaritySpectralU01.spec_sub",
+      "XuGap.ActualU1PolaritySpectralU01.spec_summation",
+      "XuGap.ActualU1PolaritySpectralU01.spectral_series_identity"
+    ]
+  },
+  "ActualU1FiniteWellDefined.lean": {
+    "author_blob": "5ba8e229a4e04d72d62d5b0e9dfc2338dd6c2b79",
+    "public_blob": "dc3c85ea10ce400aa726e6d0d4a5439c21b43220",
+    "author_prints": 11,
+    "additional_prints": 4,
+    "declarations": [
+      "XuGap.actualEquationExtension_continuous",
+      "XuGap.actualEquationExtension_eq",
+      "XuGap.actualU1_admitted_gap",
+      "XuGap.actualU1_admitted_halfOverlap_spectral",
+      "XuGap.actualU1_admitted_sign_series",
+      "XuGap.actualU1_numerator_integrable",
+      "XuGap.actualU1_numerator_integrable_of_row_representatives",
+      "XuGap.actualU1_numerator_integrable_on_support",
+      "XuGap.actualU1_vacuum_integrable",
+      "XuGap.actual_clover_continuous",
+      "XuGap.actual_curvatureSpin_continuous",
+      "XuGap.actual_curvatureTraceRow_continuous",
+      "XuGap.actual_edge_continuous",
+      "XuGap.actual_holonomy_continuous",
+      "XuGap.actual_supercurrentRow_continuous"
+    ]
+  }
+}
