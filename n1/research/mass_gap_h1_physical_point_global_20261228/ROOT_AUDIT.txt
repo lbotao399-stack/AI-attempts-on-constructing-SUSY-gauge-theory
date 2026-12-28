@@ -1,0 +1,119 @@
+START ActualWardLocalityParity 3
+'XuGap.actualSmear_parity_conjugate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualWard_variation_conjugate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.WardLocality.paritySpan' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS ActualWardLocalityParity d5162a7703ef6a054add998fca8c14ff57d0cfb05af3d84e2919f13b26a00db7  XuGap/ActualWardLocalityParity.lean
+START ActualWardLocalityScaledRoster 2
+'XuGap.actualWardLocality_localLinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualWardLocality_scaledRoster' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS ActualWardLocalityScaledRoster ce94babae9f10c689927dc513ab30b014bf320a8ece9a9e7f2876f4154ed70de  XuGap/ActualWardLocalityScaledRoster.lean
+START ActualOddShellStrictReal 5
+'XuGap.actualTelescope_head_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualTelescope_strict_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.OuterBands.tail_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.OuterBands.bound_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.OuterBands.strict_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS ActualOddShellStrictReal 88257e27ceadbab7a9294dca3a9adcdf7b59ef46dd4f0b44a6a93a1a2bc824ee  XuGap/ActualOddShellStrictReal.lean
+START ActualOddCurlStrict 5
+'XuGap.HookOrbit.odd_curl_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.TensorMotion.odd_first_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.TensorMotion.odd_other_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.PointMultiplet.currentCurl_submodule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.TensorMotion.odd_strict_vacuum' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS ActualOddCurlStrict 4fbfa7be9add5295e24ed4cfcad5022eb7c1562fca9b34a08e1f477033e7a91c  XuGap/ActualOddCurlStrict.lean
+START ActualStrictVacuumScaledReal 1
+'XuGap.actualStrictVacuum_scaledReal' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS ActualStrictVacuumScaledReal ef05fd381aadc67621488182ea41e25ab2d46fb3a30a45f5f3ba0d87b303d27a  XuGap/ActualStrictVacuumScaledReal.lean
+START ActualPhysicalPointFieldGrowth 1
+'XuGap.actualFieldGrowth_fromSmall' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS ActualPhysicalPointFieldGrowth 8adc9a967b0479acb3a61a96d3b9095e823574c8a5079509c44bc44516684502  XuGap/ActualPhysicalPointFieldGrowth.lean
+START ActualPointGrowthScaledPadded 1
+'XuGap.actualPointGrowth_scaledPadded' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS ActualPointGrowthScaledPadded c19e9ffb9d509e015daf49240b3036bbec1b6bc6405846401867a01bde04413e  XuGap/ActualPointGrowthScaledPadded.lean
+START ActualPointOriginRow 3
+'XuGap.actualEnergyWindow_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualEnergyWindow_inside_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualWindowWave_schwartz' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS ActualPointOriginRow 167ed513eb8205c93f08ca142d8603f4a67a2334b292c240d8ebeb6d65416729  XuGap/ActualPointOriginRow.lean
+START ActualPointWindowEq13 6
+'XuGap.ActualUltraPreHilbert.actualEnergyWindow_core_coe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualEnergyWindow_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualWindow_move_commute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualPointWindow_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualPointWindow_sample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualPointGrowth_rawEq13' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS ActualPointWindowEq13 a53cafc4586849bddc068b0a4611299287098f8894d491428b7a9316f571a241  XuGap/ActualPointWindowEq13.lean
+START ActualRawEq13SpinVariation 4
+'XuGap.ActualUltraPreHilbert.actualSpin_cutCore_commute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualSpin_windowCore_commute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualSpin_window_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualRawEq13_spinVariation' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS ActualRawEq13SpinVariation e6a79adafaf547f271ec955950582e939b4aa4d8d0a4799094f841eb882a55a4  XuGap/ActualRawEq13SpinVariation.lean
+START ActualOriginalLocalPairExact 1
+'XuGap.ActualUltraPreHilbert.actualOriginalLocalPair_fromEq15_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS ActualOriginalLocalPairExact 9832e8e8de353cfd9357cea8efcca5a4b72b56c93847b552020a49d7c85ca7c6  XuGap/ActualOriginalLocalPairExact.lean
+START ActualOriginalLocalPairFromPhysicalPoint 1
+'XuGap.ActualUltraPreHilbert.actualOriginalLocalPair_fromPhysicalPoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS ActualOriginalLocalPairFromPhysicalPoint fd5cc613370e9904015390fcc4809c71dd9f7bf07b8727b30c6917a51b3586ff  XuGap/ActualOriginalLocalPairFromPhysicalPoint.lean
+START ActualPointCutIntegral
+'XuGap.actualPointCutIntegrand_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPointCutIntegrand_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPointCutIntegral_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPointCutIntegral_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPointCutIntegrand_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPointCutIntegral_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPointCutIntegral_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPointCutIntegral_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPointCutIntegral_wave' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS abcff90939e859373f27fde3e68e79a79156ac003aad4d5f78578443ac3fbd10  XuGap/ActualPointCutIntegral.lean
+START ActualPointCutWindowBound
+'XuGap.actualPointWindow_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPointCutWindow_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPointCutWindow_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS f710b6f119b50fb9cab2dd22e439a448df0209ef9540eb128f501aa7de59034f  XuGap/ActualPointCutWindowBound.lean
+START ActualGlobalPointBlockData
+'XuGap.ActualUltraPreHilbert.actualGlobalPointBlock_leftNest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualGlobalPointBlock_rightNest' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualGlobalPointBlock_evenRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualGlobalPointBlock_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 049f3f2351587cb8a918ae774db4d41a4d399a68111667c2c19285c105f971cf  XuGap/ActualGlobalPointBlockData.lean
+START ActualGlobalPointBlockTail
+'XuGap.ActualUltraPreHilbert.actualFixedInput_row_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualGlobalPointBlock_fixedInput_row' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualGlobalPointBlock_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 6343aab0a20b63165a9f394f3d39423cc097349341ae8c9ca7a387ccb4516bdc  XuGap/ActualGlobalPointBlockTail.lean
+START ActualGlobalPointBlocks
+'XuGap.ActualUltraPreHilbert.actualGlobalPointBlocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualGlobalPointBlocks_tested' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualGlobalPointBlock_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualGlobalPointBlocks_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS f7aaec96ebfa1e29e960f3b269eb40964456c001d7b54df56eda5f58d5c4de46  XuGap/ActualGlobalPointBlocks.lean
+START ActualSequentialUltrafilterSmall
+'XuGap.actualSequentialUltrafilter_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 4dc9cf5364adc432fad8cf6216f932bc8a1f7ebbc0989d8895dd0aa3d2a008da  XuGap/ActualSequentialUltrafilterSmall.lean
+START ActualConjugateSpaceTest
+'XuGap.actualConjugateSpaceTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualConjugateSpaceTest_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualConjugateSpaceTest_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualConjugateSpaceTest_tsupport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualDiamond_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS fb3e023728d6fa50628899348e3e85c2ad09e8bcef4d534098280859fab02a60  XuGap/ActualConjugateSpaceTest.lean
+START ActualGlobalPointBlocksLocalSource
+'XuGap.ActualUltraPreHilbert.ActualPhysicalLocalMeasurement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualGlobalPointBlocks_localSource' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS d473c0b6eb5d103c31765a987447dd75275362f212861351dd673f92b6d91300  XuGap/ActualGlobalPointBlocksLocalSource.lean
+START ActualNativePhysicalPointDecay
+'XuGap.ActualUltraPreHilbert.actualNativePhysicalPoint_decayAlong' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS b7186586d9d3c427ab60f7bcb996a0ea1e316047ddbd39462d94fff9fe2c5c3c  XuGap/ActualNativePhysicalPointDecay.lean

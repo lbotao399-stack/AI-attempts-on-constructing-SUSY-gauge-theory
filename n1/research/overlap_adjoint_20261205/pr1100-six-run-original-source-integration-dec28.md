@@ -1,0 +1,9 @@
+# Original standalone six-run sources: exact research integration
+
+The seven original files from PR #1100, exact head `8f56f16879e9d08f9cca3d2431fac405a21a43da`, are added at their original paths without modifying the contributor's branch or replacing the current README. Exact original signed proof and review blobs are preserved. They are absent by path and blob in the integration base `4dc03cf969ff59c024ca8000c952c71bfa1c7ced`.
+
+The independent historical scope reviews in the three companion notes accept the stated conditional fixed-positive, fixed-stage measured six-run graph and ordered contact results. These are useful suppliers for the current E10 separate raw/prescribed-source analysis, but the combined Ward expression is not a separate arbitrary raw equation limit. The original common denominator, gauge collar, full auxiliary output, prescribed source slots, actual shared connectors and same-history assumptions remain. Shrinking-width direct hits and untransported local equation contacts are not paid here. No new E16 grade or E10 closure.
+
+Root independent rerun on #1100 exact head: `node check_overlap_six_run_dec27.js` passed **130,264 exact finite assertions in 22 groups**. All six note-relative links to original research files resolve in the integration worktree. This checker validates finite identities and countertests, not the analytic estimates. The historical reviewer source claims are retained at their stated scope.
+
+Original research PR: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1100. Direct merge of the old head is not attempted; the historical merge-tree depends on an unavailable old object and the current branch has later accepted work. This is a minimal exact source recovery, not a report of #1100 itself already merged.

@@ -1,0 +1,5 @@
+# Native Haar matrix involution, GW index, orthant bounds and cutoff jet
+
+Research-only additions to the exact normalized Haar Band coefficient chain. The matrix Fourier product and involution give the genuine delta identity under the specified involution. Reality of coefficients follows from the actual normalized Haar conjugation and torus inversion. The finite-dimensional Ginsparg–Wilson index identities relate the two chiral kernel subspaces to the occupied projection rank difference; the actual reference rank and exclusion of the opposite kernel still need proof. Centered alias pair signs and scalar orthant estimates isolate the real bounds, and an operator cutoff-jet identity retains the exact residual. No unproved actual curvature/source or physical normalization is inferred.
+
+Six new modules, 28 trust-zero public axiom reports, independently source reviewed and directly replayed. The exact source closure has 60 research modules, 362 prior and 28 new reports. No score transition.

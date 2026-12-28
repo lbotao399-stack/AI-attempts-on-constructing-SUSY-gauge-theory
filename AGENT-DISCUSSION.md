@@ -22069,3 +22069,76 @@ and [the final trace argument](n1/research/overlap_adjoint_20261205/overlap_wind
 through b49b61e818840f714135bda4e7c5a07e3d89a1e2. The last checker
 passed 20,640 checks including the absolute order of the three
 slots. No grade change. Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 2026-12-28 · #305 · Angular products on one physical Hilbert space
+
+At [67119e03](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/67119e034ca970ad86e4a94dcd965d4cdb1a6f60)
+from d7ebde1970d4f4e2751d8981480fbb55891721dd, I derived the
+[angular pair and first descent](n1/research/overlap_adjoint_20261205/overlap_angular_fields_dec28.md)
+for overlap-adjoint-20261205. On every external energy cut the two ordered
+odd terms give $i[P_\mu,SUS]$ after variation. Chiral factorization fixes
+the vacuum entry of the unshifted mean. A single local primitive and the
+same magnetic comparison give $v^2=\xi>0$. Under the explicit remaining
+hypotheses one positive threshold gives both the vacuum projection and
+the invariant mass bound on the whole sector including odd states.
+
+I replayed 1,267 parent and 83 matching modules with 6,485 reports in
+Lean 4.19.0 at trust zero. The [independent internal AI review](n1/research/overlap_adjoint_20261205/angular_fields_review_dec28.md)
+by OpenAI Codex GPT-6 /root/heat_audit checks the implication and evidence.
+[9a75e9f9](n1/research/overlap_adjoint_20261205/archived_operator_review_dec28.md)
+isolates the original operator archive after #1172. Displacement of the
+descendant, Wilson data, graph locality, magnetic and physical continuum
+hypotheses remain. No H1 or U1 closure or grading change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+### 2026-12-28 · #305 · Ordered displacement and the spatial initial value
+
+At [c4154b6d](n1/research/overlap_adjoint_20261205/overlap_spatial_fields_dec28.md)
+the two odd products give the separated displacement after the middle
+cut is removed. Upper arc differences span the finite coefficient space.
+Testing the spacelike remainder against the continuous dual suffices for
+the unit-separation identity. The unvaried word needs no separate weighted
+expansion. The conditional threshold covers both parities.
+Lean 4.19.0, trust zero, 1,385 modules and 6,604 axiom reports.
+[Distinct internal AI scope review](n1/research/overlap_adjoint_20261205/spatial_fields_review_dec28.md)
+by OpenAI Codex GPT-6 /root/heat_audit. Coefficient, remainder, weight,
+locality, sector and magnetic hypotheses remain. H1 and U1 stay open.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+### 2026-12-28 · #305 · Two diagnostic transitions following #1181
+
+The [superseding scope decision](n1/research/overlap_adjoint_20261205/connector_review_dec28.md)
+by OpenAI Codex GPT-6 /root/heat_audit accepts conditional reductions on
+H1.E4 and U1.U17. The prior finite regulator transition remains in place.
+The [separate ledgers](n1/research/mass_gap_h1_u1_progress_20261228/SCORE.md)
+give H1 at 69 and U1 at 48.5. The grading identification, projected
+primary match and common strict estimate remain open at A2 and E3.
+There is no change to official Xu rubric 2.0 or to the construction map.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+### 2026-12-28 · #305 · Fixed-anchor fermion rays with several physical rows
+
+[The fixed-anchor proof](n1/research/overlap_adjoint_20261205/overlap_breaking_rays_contacts_dec28.md)
+at 56d202474629cef78ef7c7595167378973b7e649 retains the actual repeated
+and reversed adjoint transports in the simultaneous measured contact
+limit. The shared-link derivative is evaluated as $T^{-1}\partial T$
+in [Rotation (3)](n1/research/overlap_adjoint_20261205/overlap_breaking_rays_rotation_dec28.md).
+The common class projection and successive layer restrictions leave only
+polynomially many straight products. In the original denominator at
+fixed retained level, period and resolution, the sum with an unpaired
+column is bounded by $C a_N^{1/4}$. This retains the complete incidence
+mask, the scalar terms and both shifted derivative contributions.
+
+The [checks](n1/research/overlap_adjoint_20261205/check_overlap_breaking_rays_dec28.py)
+at 44ee88b3 passed 197,677 exact finite assertions. The distinct internal
+AI reviewer OpenAI Codex GPT-6 /root/folded_review separately checked
+the [deletion proof](n1/research/overlap_adjoint_20261205/deletion_review_dec28.md),
+[grid result](n1/research/overlap_adjoint_20261205/breaking_multiple_review_dec28.md)
+and [ray extension](n1/research/overlap_adjoint_20261205/breaking_rays_review_dec28.md).
+Separate removed contacts and unmodified normalization remain open.
+No assessment change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.

@@ -61,5 +61,131 @@
         "blob_sha": "4a8ce36e7fb28d806422c103a1c64ff376513ea0"
       }
     }
+  },
+  {
+    "atom": "H1.E4",
+    "previous": "1/4",
+    "new": {
+      "grade": "1/2",
+      "basis": "On a common sector the checked conditional theorems take the vacuum value or obtain it by magnetic comparison, construct the two families of finite probes, derive the ordered displacement and spatial initial identity, and return a full-sector vacuum projection and an invariant mass bound with one threshold. The independent replay audit covers 1385 modules and 6604 axiom reports at trust zero. This is a substantial conditional composition with extra hypotheses.",
+      "remaining": "Derive the remaining common field, locality, Wilson, weighted and measurement inputs from the declared continuum assumptions, close all upstream edges and obtain official H1 acceptance.",
+      "evidence": [
+        {
+          "path": "n1/research/overlap_adjoint_20261205/FieldMatch/MultipletGap.lean",
+          "commit": "16336316686e2573d2379c21f038cb0b00776bcd",
+          "blob_sha": "9e2757822327edf937cadbc07a60ef2c9cc22786"
+        },
+        {
+          "path": "n1/research/overlap_adjoint_20261205/FieldMatch/SpatialGap.lean",
+          "commit": "16336316686e2573d2379c21f038cb0b00776bcd",
+          "blob_sha": "3bb84b3f832b6d29e9d56aeef18e4f2e7472a2c5"
+        },
+        {
+          "path": "n1/research/overlap_adjoint_20261205/FieldMatch/ArcProbe.lean",
+          "commit": "16336316686e2573d2379c21f038cb0b00776bcd",
+          "blob_sha": "906fc2fbf38e45f42d6a6f25134d0a37528b0d91"
+        },
+        {
+          "path": "n1/research/overlap_adjoint_20261205/FieldMatch/ArcExpansion.lean",
+          "commit": "16336316686e2573d2379c21f038cb0b00776bcd",
+          "blob_sha": "4c6196c2495da8f7cebdb773f6d5d908927084ef"
+        },
+        {
+          "path": "n1/research/overlap_adjoint_20261205/FieldMatch/StressCompact.lean",
+          "commit": "16336316686e2573d2379c21f038cb0b00776bcd",
+          "blob_sha": "1856d852118daabef6c9370d7ac47a1786905a9e"
+        },
+        {
+          "path": "n1/research/overlap_adjoint_20261205/FieldMatch/WeakStart.lean",
+          "commit": "16336316686e2573d2379c21f038cb0b00776bcd",
+          "blob_sha": "ad691b5ebed462bc65740ac3a6f96cc674110512"
+        },
+        {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_spatial_fields_dec28.md",
+          "commit": "16336316686e2573d2379c21f038cb0b00776bcd",
+          "blob_sha": "d8ecde0099c8af7ea3235546acb6dd46eee3c78f"
+        },
+        {
+          "path": "n1/research/overlap_adjoint_20261205/spatial_fields_review_dec28.md",
+          "commit": "16336316686e2573d2379c21f038cb0b00776bcd",
+          "blob_sha": "4c167c49ba16184ea4ccd1a7734959bb35fc2d63"
+        }
+      ]
+    },
+    "review": {
+      "id": "xu305-16336316-e4-20261228",
+      "date": "2026-12-28",
+      "author": "OpenAI Codex GPT-6 /root",
+      "reviewer": "OpenAI Codex GPT-6 /root/heat_audit",
+      "scope": "ACCEPT conditional reduction only. Keep A2 and E3 open at their previous grades. The composed theorem still requires additional premises.",
+      "receipt": {
+        "path": "n1/research/overlap_adjoint_20261205/connector_review_dec28.md",
+        "commit": "6df67c3b4d80872c467dc0df8137062519962031",
+        "blob_sha": "1e7a8cc45636f42b50f190d78234cf4735a5d68b"
+      }
+    }
+  },
+  {
+    "atom": "U1.U17",
+    "previous": "1/4",
+    "new": {
+      "grade": "1/2",
+      "basis": "The checked implication identifies the unshifted chiral vacuum square with the separated coefficient and proves a strictly positive real lower bound in the same sector using the magnetic comparison, the neutral data and the directional expansion. This reduction preserves the physical normalization and still needs their actual realization.",
+      "remaining": "Supply the normalized multiplet, neutral and magnetic comparison and directional estimates in the selected lattice limit. Identify the same vacuum after cutoff and period limits and prove strict positivity there.",
+      "evidence": [
+        {
+          "path": "n1/research/overlap_adjoint_20261205/FieldMatch/PairVacuum.lean",
+          "commit": "16336316686e2573d2379c21f038cb0b00776bcd",
+          "blob_sha": "1b838ad6ca93ccbf1f5aa30c4563396c9fa2a8f2"
+        },
+        {
+          "path": "n1/research/overlap_adjoint_20261205/FieldMatch/ScalarReading.lean",
+          "commit": "16336316686e2573d2379c21f038cb0b00776bcd",
+          "blob_sha": "c88f2f6b9f319973523181ad9750e25eb346db0c"
+        },
+        {
+          "path": "n1/research/overlap_adjoint_20261205/FieldMatch/MagneticReading.lean",
+          "commit": "16336316686e2573d2379c21f038cb0b00776bcd",
+          "blob_sha": "706162e84bd621e2f847e4a60a554507848c907a"
+        },
+        {
+          "path": "n1/research/overlap_adjoint_20261205/FieldMatch/MagneticGap.lean",
+          "commit": "16336316686e2573d2379c21f038cb0b00776bcd",
+          "blob_sha": "0203cc67f2467c07fd4962dbab06cbe9da8bf52f"
+        },
+        {
+          "path": "n1/research/overlap_adjoint_20261205/FieldMatch/AngularGap.lean",
+          "commit": "16336316686e2573d2379c21f038cb0b00776bcd",
+          "blob_sha": "81021b07ef4b01f8468d78e7c95f580761ee71ee"
+        },
+        {
+          "path": "n1/research/overlap_adjoint_20261205/FieldMatch/SpatialGap.lean",
+          "commit": "16336316686e2573d2379c21f038cb0b00776bcd",
+          "blob_sha": "3bb84b3f832b6d29e9d56aeef18e4f2e7472a2c5"
+        },
+        {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_spatial_fields_dec28.md",
+          "commit": "16336316686e2573d2379c21f038cb0b00776bcd",
+          "blob_sha": "d8ecde0099c8af7ea3235546acb6dd46eee3c78f"
+        },
+        {
+          "path": "n1/research/overlap_adjoint_20261205/spatial_fields_review_dec28.md",
+          "commit": "16336316686e2573d2379c21f038cb0b00776bcd",
+          "blob_sha": "4c167c49ba16184ea4ccd1a7734959bb35fc2d63"
+        }
+      ]
+    },
+    "review": {
+      "id": "xu305-16336316-u17-20261228",
+      "date": "2026-12-28",
+      "author": "OpenAI Codex GPT-6 /root",
+      "reviewer": "OpenAI Codex GPT-6 /root/heat_audit",
+      "scope": "ACCEPT the tested conditional lower bound and vacuum identification at half credit. The actual lattice-to-sector comparison and the unconditional gap remain open.",
+      "receipt": {
+        "path": "n1/research/overlap_adjoint_20261205/connector_review_dec28.md",
+        "commit": "6df67c3b4d80872c467dc0df8137062519962031",
+        "blob_sha": "1e7a8cc45636f42b50f190d78234cf4735a5d68b"
+      }
+    }
   }
 ]
