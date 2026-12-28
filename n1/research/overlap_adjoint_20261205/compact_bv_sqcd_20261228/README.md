@@ -54,6 +54,8 @@ At the logarithmic Wilson coupling [bulk pressure](simple_pressure.md) gives a c
 
 [Connected groups](connected_groups.md) combines these results for any compact connected pure group. The finite check tests [diagonal center characters and the SUSY signs](check_connected_groups.py). [Mixed fields](mixed_fields.md) constructs local products from different factors with a common spacetime argument, with [the abelian translation and energy tests](check_mixed_fields.py).
 
+[Unequal separations](nested_scales.md) gives the cluster expansion with individual distance costs. [Euclidean extension](mixed_extension.md) uses it recursively to construct a product at coincidences, including mixed vertices. [Mixed Ward identities](mixed_bv.md) derives a global master equation and a local profile identity in this prescription. Check [the powers](check_nested_scales.py), [a solvable shell model](check_mixed_extension.py) and [the graded change of contact](check_mixed_bv.py). The interacting argument is conditional and this prescription can differ by contacts from the original one.
+
 ### What the BV equations test
 
 [Physical master equation](simple_bv.md) derives the global ghost law from the interacting enclosing currents for the simple groups, conditional on the same limit. It keeps numerical and higher contacts. [Finite source actions](finite_source_bv.md) encode arbitrarily specified orders in finite-dimensional quantum master equations, and give a separate trace prescription on the original sources. See the [polynomial implementation](source_jets.py) and [nonlinear test](check_source_jets.py).
