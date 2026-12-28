@@ -1,0 +1,3 @@
+# Actual clean disjoint-ancestor blockwise coupling and signed tag difference
+
+Four independently narrow-reviewed exact source notes. Positive common covariance base and separate block residuals on actual disjoint changed-index halos; true same-law large tag / small remote perturbation preserves signed first difference. Conditional designated scalar crossings (Gaussian/tag variants) only under strict all-ancestor separation. Actual backward-halo criterion and fixed-two near count y^o(1+s)g², separated y^o(1+s)²g⁴, do not prove arbitrary multibranch or full history/hard terms. No E10 gate or score.

@@ -1,0 +1,45 @@
+START ActualNativeOriginalTimeRegular
+'XuGap.ActualUltraPreHilbert.actualEnd_negOneSmul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualNativeOriginalTimeRegular' depends on axioms: [propext, Classical.choice, Quot.sound]
+e3b9384ff8cd876acb29af6e468b0b621f97cc06c9de2866c8f82c0d8dcf1c42  XuGap/ActualNativeOriginalTimeRegular.lean
+START ActualNativeRowShiftLocality
+'XuGap.ActualUltraPreHilbert.actualNativeRow_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualNativeRow_locality' depends on axioms: [propext, Classical.choice, Quot.sound]
+f5fad57e3e14cdb5066671c339c0d9c0275eae25bd75541ad1ee3479f07de7a6  XuGap/ActualNativeRowShiftLocality.lean
+START ActualNativeRowParity
+'XuGap.ActualUltraPreHilbert.actualDiagonalZero_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualDiagonalZero_aux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualDiagonalZero_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualNativeRow_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+9e05daaae63034505dc70e1f7d3ba9e8f890b4a542cb2dab465d3462e7f61ce7  XuGap/ActualNativeRowParity.lean
+START ActualLocalRadiusScaling
+'XuGap.actualDiamond_support_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualApart_smul_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualScaledBall_subset_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualApart_scaled_balls' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualScaledSmear_localRow_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+1c68d0814716e18266d5ebaea75832077181d954816430f18a230c64d0095e51  XuGap/ActualLocalRadiusScaling.lean
+START ActualOriginalShiftRows
+'XuGap.ActualUltraPreHilbert.actualOriginalSmoothCut_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualRawWindowCore_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualEnergyWindow_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualTranslate_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualRawEq13_shiftRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualShiftRows_formal' depends on axioms: [propext, Classical.choice, Quot.sound]
+82ea1a4a6e1a18282b34aea3e25605aa8670cd6ebf1472437ffec9484a66fcb0  XuGap/ActualOriginalShiftRows.lean
+START ActualRawEq13RowRules
+'XuGap.ActualUltraPreHilbert.actualRawEq13_ofRowModel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualRawEq13_const_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+af71d2bf46e2527034fea2077b44be4be0686507e800bc91199f00ff21325456  XuGap/ActualRawEq13RowRules.lean
+START ActualNativeRawShift
+'XuGap.ActualUltraPreHilbert.actualNativeRow_model_irrel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualSplitPosition_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualShiftRows_scaled_cov' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualNativeRawShift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.OriginalLocalPair.act_eqRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.OriginalLocalPair.back_eqRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+654be474d01ae8e82542f8eedc108ade62c26b952ad7d5a40d632777e5e1190a  XuGap/ActualNativeRawShift.lean
+START ActualScaledShiftRowsLocality
+'XuGap.ActualUltraPreHilbert.actualScaledShiftRows_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualScaledShiftRows_locality' depends on axioms: [propext, Classical.choice, Quot.sound]
+12bbd5320a0602caeeb54c8cc1c9e43776fed1830dfd2cf839e17e432fd34242  XuGap/ActualScaledShiftRowsLocality.lean
