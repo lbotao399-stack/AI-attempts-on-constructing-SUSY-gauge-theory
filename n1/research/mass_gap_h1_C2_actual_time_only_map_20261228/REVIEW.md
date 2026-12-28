@@ -1,0 +1,1 @@
+Independent 944 mathematical source ACCEPT actual time-only map3/11, true original band indexing, physical time 2t, same PointForm y, arbitrary N transfer and actual rapid map; exact measure split. Root distinct source replay trust zero on all three exact imports returned 11 standard reports, no diagnostics. No locality/boost strong convergence or C2 completion inferred.

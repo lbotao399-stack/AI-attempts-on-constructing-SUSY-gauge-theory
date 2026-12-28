@@ -1,0 +1,17 @@
+START ActualRapidBandMapOfBlocks
+'XuGap.actualBlockColumn_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualBlock_left_select' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualBlockColumn_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualRapidBandMapOfBlocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+92d9799d01fea628bc0acf2bd17770cf6f58b3cc14c4e3b5eeeac888ade76fee  XuGap/ActualRapidBandMapOfBlocks.lean
+START ActualPointTimeBlocks
+'XuGap.actualPointTime_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPointTime_integrand_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPointTime_block_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPointTime_block_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPointTime_block_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPointTimeMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+9459b1e209180edfb93f3a2ddc8fcaaefe1e4ec38187fb8137c6679828a1aba0  XuGap/ActualPointTimeBlocks.lean
+START ActualTimeSpatialMeasure
+'XuGap.actualSplitPosition_measurePreserving' depends on axioms: [propext, Classical.choice, Quot.sound]
+2c3940aa8af8095565d49f51bbbb6bc4e77f8fc827de913181da19670361eedb  XuGap/ActualTimeSpatialMeasure.lean

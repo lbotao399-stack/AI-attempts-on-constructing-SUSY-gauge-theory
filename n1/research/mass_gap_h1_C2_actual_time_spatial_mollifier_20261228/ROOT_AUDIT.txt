@@ -1,0 +1,28 @@
+START ActualRapidBlockConvergence
+'XuGap.actualBlockSeq_p_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualBlockMap_slice_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualBlockMap_uniform_pBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualBlockSeq_slice_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+66838a2d5e9d41cf8cf59ba247665875a09abc4f098b4b381316f86e1b672e6e  XuGap/ActualRapidBlockConvergence.lean
+START ActualPointTimeUniform
+'XuGap.actualPointTime_block_uniform_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPointTime_block_uniform_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPointTime_block_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+83148a36678c32186b33d24935e5203be9c75bde1207cb1672a8bcb274b40dd0  XuGap/ActualPointTimeUniform.lean
+START ActualPointTimeMollifier
+'XuGap.actualSpatialMollifier_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPointTimeSpatial_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPointTimeSpatial_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPointTimeSpatial_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPointTimeSpatial_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPointTimeSpatial_p_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+a6dec1a56109438d152639e6bc8cdada45ff131e2be60f6177b21abe2c33c6eb  XuGap/ActualPointTimeMollifier.lean
+START ActualTimeSpatialIntegral
+'XuGap.actualTimeSpatial_integral_spatialFirst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualJointVector_time_space' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualTimeSpatial_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+97017e88290bc89dd91da86eba6afff1eb0e993295df4793843ff8aaf4f1044a  XuGap/ActualTimeSpatialIntegral.lean
+START ActualPointTimeRead
+'XuGap.actualPointTime_integrand_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPointTime_integrand_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+b3274b0eb8a294218dfb7d9a5ea170051df11ba42ff2287755cf3de43860d63b  XuGap/ActualPointTimeRead.lean
