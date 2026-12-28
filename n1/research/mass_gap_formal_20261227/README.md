@@ -1573,6 +1573,38 @@ reference curl, the condensate and the estimates on products at
 distinct points open. The eight modules add 38 audited results and
 claim no new rubric credit.
 
+### 3.6. Nonvanishing with a common bound in physical sectors
+
+[Finite magnetic profiles](../mass_gap_20261227/gap_finite_magnetic_dec28.md)
+and [review](../mass_gap_20261227/gap_finite_magnetic_review_dec28.md)
+describe the hypotheses and the 41 statements at the
+[proof pin](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/65ee1d44f011863864c9d9ca2ba37bb7c4a86e5b).
+
+For a contraction on four columns of norms at least $15/16$, let
+$t_i$ be half the trace of the positive matrix $H_i$ associated
+with profile $i$ of a partition of unity. If the total $t_j$ in
+each discarded neighborhood is at most $1/4$, the retained sum of
+$t_i t_j-\operatorname{Tr}(H_iH_j)/2$ is at least $7/8$.
+[MagneticFrame](XuGap/MagneticFrame.lean) proves the frame estimate.
+[MagneticMargins](XuGap/MagneticMargins.lean) uses a total error
+budget of $1/8$, a positive common factor on a patch, a
+nonnegative marginal and an upper bound on the denominator.
+
+[WardTransfer](XuGap/WardTransfer.lean) allows the primitive to grow
+at short distances. It uses the Ward limit only after fixing a
+collision scale. [CommonChiral](XuGap/CommonChiral.lean) concludes
+that the limiting coefficient $\xi$ is real and at least
+$\gamma=\mu(A)c/Z>0$. Here $A$ denotes the patch in Lean, $c$ the
+floor on it and $Z$ the cap on the full denominator. With its
+own sector comparison, $v^2=\xi$ and for $|t|\le1$,
+$$
+  \left\|(2v\cos(t/2))^{-1}\right\|\le (7\sqrt\gamma/4)^{-1}.
+$$
+The physical inputs include the estimates on the auxiliary patch,
+the common local expansion, Ward comparisons, the chiral relation
+and the passage to sectors. The result controls only this inverse
+factor in the mass-gap argument.
+
 ## 4. Formalization rubric
 
 [SCORE.md](SCORE.md) is a separate measure of the **conditional**

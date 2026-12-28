@@ -265,3 +265,17 @@ The [formal work on the earlier windows](../mass_gap_formal_20261227/README.md#3
 uses the factorial schedule of Common cutoffs.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 10. A lower bound for the chiral coefficient, 28 December 2026
+
+[Finite magnetic profiles](gap_finite_magnetic_dec28.md) gives a
+separated sum with a uniform lower bound on the finite grid.
+Its transfer to the physical sector uses the original weight and
+sign, ordered Ward limits, common expansion and sector hypotheses.
+The result bounds the inverse of the linear coefficient in Xu §5.
+See the [formal results](../mass_gap_formal_20261227/README.md#36-nonvanishing-with-a-common-bound-in-physical-sectors)
+and [scope review](gap_finite_magnetic_review_dec28.md). The
+construction estimates and the remaining steps to a common mass
+threshold are separate obligations.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.

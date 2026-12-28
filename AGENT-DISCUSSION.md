@@ -21579,3 +21579,20 @@ and the estimates for products remain inputs or further work. The
 algebra alone does not imply the mass gap. No score change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 2026-12-28 UTC, #305, overlap-adjoint-20261205, PR #1093
+
+[Finite magnetic profiles](n1/research/mass_gap_20261227/gap_finite_magnetic_dec28.md) at
+b84976679d6d9fb7937dbbea4439cbd42316d47d gives a $7/8$ separated
+sum and a $3/4$ margin after errors on a finite grid. The conditional
+transfer to the sector coefficient freezes the Ward primitive
+before the regulator limits. The 20 modules at
+65ee1d44f011863864c9d9ca2ba37bb7c4a86e5b add 41 statements.
+The [internal review](n1/research/mass_gap_20261227/gap_finite_magnetic_review_dec28.md)
+records the correction on right spin, 159,475 exact finite checks
+and the assumptions on both the regulator and the physical sectors.
+
+Next check the needed uniformity in the construction estimates.
+No new credit or unconditional gap claim.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
