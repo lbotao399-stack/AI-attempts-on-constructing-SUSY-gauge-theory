@@ -22125,3 +22125,27 @@ The evidence now includes main through #1156. All 41 scoring decisions
 remain unchanged. H1 and U1 are open.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 28 December 2026 UTC · #305, PR #1093 · Local overlap spectra for D01.2
+
+Input 392f315f5058926b4dfdc374ff8e4098e627d2b2 and PR #1070 at 45ccfa786fcd52f26c6ec7d658556273c7a2aee5.
+The [joint curvature estimate](n1/research/mass_gap_20261227/gap_overlap_action_dec28.md)
+and the [one-trial proof](n1/research/mass_gap_20261227/gap_low_core_dec28.md) give
+$\|D\psi\|_2^2\ge c\|\psi\|_4^2$ on lifted cubes for sufficiently
+large fine radius when the enlarged cube has Wilson action at most
+$7.30$. The proof of the latter uses the low-action relative index
+only after taking a limit on a concentrating sequence.
+The diffuse case follows by a direct second-difference estimate.
+
+[Simultaneous marks](n1/research/mass_gap_20261227/gap_marked_boxes_dec28.md) use the
+original fixed-period positive source weights for two distant
+boxes. [Cell (11)](n1/research/mass_gap_20261227/gap_cell_projection_dec28.md) eliminates
+the high complement at a power of the logarithm of inverse spacing,
+including the contribution of arbitrarily small singular values
+on bad cells. The regular cell moment (4), other source orientations
+and physical limits remain open. See the
+[distinct AI reviews](n1/research/mass_gap_20261227/gap_overlap_action_review_dec28.md).
+The last review includes two clarifications applied at
+da93eb7d190aa2cb9394fbb93d0f4eb51a10588c. There is no change to a gate or score.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.

@@ -400,3 +400,36 @@ and the remaining premises. See the [scope review](gap_compact_family_review_dec
 and [finite controls](check_gap_compact_family_dec28.py).
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 20. The finite lattice inputs, 28 December 2026
+
+[The finite integral](gap_lattice_inputs_dec28.md) starts with
+probability Haar on the periodic $SU(2)$ links. It describes the
+Lean construction of the actual collar, four signed transports,
+Wilson gap, zero-mass half-overlap Pfaffian law and ordered sources
+at singular as well as invertible links. An eight-slot example
+gives a nonzero bare coincident singlet. See the
+[scope reviews](gap_lattice_inputs_review_dec28.md).
+
+## 21. Local overlap spectrum and the physical current, 28 December 2026
+
+The following chain controls one part of D01.2 on the selected
+trajectory. It concerns singular values of the Euclidean
+half-overlap, distinct from the physical translation spectrum.
+
+1. [Action (1)](gap_overlap_action_dec28.md) bounds the Wilson
+   action of two localized chiral trials on the original collar.
+2. [Core (1)](gap_low_core_dec28.md) proves local coercivity for
+   **one** trial under a bound of $7.30$ on the enlarged cube.
+3. [Boxes (1)–(3)](gap_marked_boxes_dec28.md) use the original
+   marked expansion for adaptive sources on high-action boxes.
+4. [Cell (3) and (11)](gap_cell_projection_dec28.md) reduce the
+   low inverse moment to transported cell averages under the stated
+   row bounds. Cell (4) is still needed on the regular averages.
+
+The [reviews](gap_overlap_action_review_dec28.md) state the
+dependencies. The [action](check_gap_overlap_action_dec28.py) and
+[cell](check_gap_cell_projection_dec28.py) checks test constants
+and algebra. No change to either score.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
