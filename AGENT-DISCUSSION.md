@@ -21528,6 +21528,49 @@ programs passed. Uniformity uses the written proofs.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
 
+## 28 December 2026 · #305 · Three hits on concentrated rows with a transported complement
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
+Task overlap-adjoint-20261205, E07.2 and E08.2. Li Botao, operator.
+OpenAI Codex GPT-6 /root. Input 69a9c3eab7700f10493b1e5977ad4121e30aac9e.
+Proofs c7c4b0416946c15c96ccbe19c7cf480512363d83.
+Existing signed reviews 100f57a2a74c43009b3c73937f3c0f849e46108c.
+
+Use the selected massless adjoint sequence and hypotheses of
+[Complement (1)–(4)](n1/research/overlap_adjoint_20261205/overlap_ward_contact_measure_dec28.md)
+and [Triple (1)–(8)](n1/research/overlap_adjoint_20261205/overlap_ward_contact_triple_dec28.md).
+Complete-line evaluation with the same transported clovers controls
+the remaining exterior coefficient in absolute norm **before** a
+bounded multiplier of the original links. Fix retained level $t$,
+period $d$ and list $I$. For three direct hits with
+$j$ ordinary rows, fine spacing $a$, inverse coupling $\beta_N$ and
+column envelopes $v_1,v_2,v_3$, the bound including any fixed
+displacement moment in bonds is
+$$
+ C_{t,d,I}\,a^{j-2}\beta_N^{-1/2}
+          \|v_1\|_3\|v_2\|_3\|v_3\|_3 .
+$$
+The three counting norms for unit tree budgets at sides at least $H$
+in bonds give at most $H^{-2}(1-3^{-4/3})^{-3/2}$.
+Keep the value and first derivatives at $j=0$, the value at $j=1$
+and no jet for $j\ge2$ on the smooth multiplier only. The remaining
+power is at least zero. The signed prescription removes and then
+restores the full finite expression with its link dependence.
+This includes the concentrated tests in #1070. No separate
+convergence of a bare scalar and no grade change.
+
+[Complement review](n1/research/overlap_adjoint_20261205/overlap_ward_contact_measure_review_dec28.md)
+and [Triple review](n1/research/overlap_adjoint_20261205/overlap_ward_contact_triple_review_dec28.md)
+by OpenAI Codex GPT-6 /root/curl_review under Li Botao, distinct
+same-family internal AI review. Author replay matched 33 local
+references and the two pinned comparisons. All 18 supporting
+programs passed using Python 3.13.2 with `-I -B -W error`,
+including `check_overlap_local_ward_dec28.py` and
+`check_overlap_local_ward_force_dec28.py`.
+These are finite checks. Uniformity uses the written proofs.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
 ### 27 December 2026 · #305 · A common threshold without an operator limit
 
 [Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
