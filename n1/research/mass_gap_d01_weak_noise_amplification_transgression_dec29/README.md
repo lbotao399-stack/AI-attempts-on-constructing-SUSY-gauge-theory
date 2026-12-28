@@ -1,0 +1,3 @@
+# Fixed-stiffness weak noise amplification and compatible local charge transgression
+
+Three exact independently accepted mathematical source estimates: true shifted-coarse-grid averaging amplifies weak raw noise index jump into strong noise energy at fixed existing stiffness, localized by a genuine weak reflection box; actual compatible clipping noise-dominated charge-change subclass pays the same strong-noise donor under explicitly large existing scale; and exact local cubical Chern transgression tracks the compatible replica and raw repair charge. This is not full repair-dominated source registration, connected scalar cancellation, or a score change.

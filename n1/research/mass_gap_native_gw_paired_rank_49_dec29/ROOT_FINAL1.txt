@@ -1,0 +1,5 @@
+START NativeGWInterpolatedLowRank947 actual-only
+'XuGap.NativeGWInterpolatedLowRank947.nativeHalf_interpolated_paired_rank' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+17568454fe3687457b5329e0ac02ed2555cf018c5a3a68193f95235a3c1e3064  XuGap/NativeGWInterpolatedLowRank947.lean

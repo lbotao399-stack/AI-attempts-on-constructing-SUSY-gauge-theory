@@ -1,0 +1,3 @@
+# Original designated near-contact finite envelope and frozen gate scope
+
+Two exact independently reviewed notes. Original Near designated contact K_L at each actual finite Ca² local/transported roster is separated by whole restricted source records, preserving the true original inverse and signed placements. The completed original E1/E2 and current map do not by themselves identify each separately normalized contact on arbitrary completed source rows. The exact original square-budget domain permits concentrating rows violating the finite site envelope. Two independent unchanged criterion readings retain E10.2; no unsubtracted raw scalar limit is substituted for its requirement. No grade change.

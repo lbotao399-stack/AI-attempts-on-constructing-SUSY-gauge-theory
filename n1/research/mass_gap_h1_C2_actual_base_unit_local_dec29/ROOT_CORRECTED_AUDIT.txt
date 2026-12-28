@@ -1,0 +1,7 @@
+START ActualOriginalUnitTimeLocal
+'XuGap.actualUnitTimeProfile_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualOriginalUnitTime_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+36dfd10f2788eca7116fcfbada5e21c1ef9846f3623e7fb6b60c3f1db75a74d2  XuGap/ActualOriginalUnitTimeLocal.lean
+START ActualOriginalUnitSeparatedFields
+'XuGap.actualOriginalUnitSeparatedFields' depends on axioms: [propext, Classical.choice, Quot.sound]
+36c2058be98456fdeb5e8b6c714992fcd4cec0d70e1241f307982773601eb834  XuGap/ActualOriginalUnitSeparatedFields.lean

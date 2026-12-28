@@ -1,0 +1,3 @@
+START NativePairSiteGramForm947
+'XuGap.NativePairSiteGram947.siteGram_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+43d44a34ad5487cbe9d7499f3e6cf0fa5054f27c3ec98dca3b7b06f2f538269e  XuGap/NativePairSiteGramForm947.lean

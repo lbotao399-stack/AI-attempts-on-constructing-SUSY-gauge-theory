@@ -1,0 +1,3 @@
+# Actual auxiliary strong noise and deterministic topology thresholds
+
+Independent acceptance of three exact source results: the original later-age strong-noise input-array mark retains arbitrarily close to the genuine quadratic stiffness on fixed strong deviations; a true same-lattice admitted raw index jump requires a quantitative strong-noise energy by Hilbert-Schmidt spectral rank comparison; and a genuine unmasked inherited-metric near-sharp local topological action uses same-bundle covariant averaging and localized actual Fourier metric. The fixed-stiffness, full rank-event source transfer and nonweak / repair contributions remain open. No parameter substitution, uniform actual source probability, or score change.

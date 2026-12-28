@@ -1,0 +1,72 @@
+START NativeGWPairEigenspace947
+'XuGap.NativeGWPairEigenspace947.eig_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeGWPairEigenspace947.pairEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+917e6092117ed972b1a877b51f7ed8ad5879f5203c08aec9aa8a2640451551b7  XuGap/NativeGWPairEigenspace947.lean
+START NativeGWActualProjection947
+'XuGap.NativeGWActualProjection947.block_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeGWActualProjection947.idempotent_inl_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeGWActualProjection947.idempotent_inr_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeGWActualProjection947.actualPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+bd4c69287acafdd4552aa9d01207f1ac8342864803d82cd994ecfc73b2900643  XuGap/NativeGWActualProjection947.lean
+START NativeGWPreferredGap947
+'XuGap.NativeGWPreferredGap947.real_eigen_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeGWPreferredGap947.preferred_eigen_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeGWPreferredGap947.preferred_kernel_complement_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+6be2249f57e7008069fac6c77a3218a14993ae135a4413339d9093ded6c86799  XuGap/NativeGWPreferredGap947.lean
+START NativeGWBlockGeometry947
+'XuGap.NativeGWBlockBinding947.join_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeGWBlockBinding947.splitOccupied_idempotent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeGWBlockBinding947.blockA_occupied' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeGWBlockBinding947.blockD_occupied' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeGWBlockBinding947.blockA_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeGWBlockBinding947.nativeHalf_plus_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeGWBlockBinding947.nativeHalf_minus_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+ef5a103583f1a32a6a8d117325264b716282eab6595ecbfc8136b86e88641184  XuGap/NativeGWBlockGeometry947.lean
+START NativeGWBlockBinding947
+'XuGap.NativeGWBlockBinding947.blockA_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeGWBlockBinding947.blockD_complement_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeGWBlockBinding947.nativeHalf_preferred_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+494c7a87d6142ebae2e8f93f53dd8b5d90de32a5bd6672393800133ade7fe0d2  XuGap/NativeGWBlockBinding947.lean
+START NativeGWZeroRank947
+'XuGap.NativeGWZeroRank947.preferredKer_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeGWZeroRank947.fullKernel_is_preferred' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeGWZeroRank947.fullKernelEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeGWZeroRank947.preferred_rank_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeGWZeroRank947.preferred_rank_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeGWZeroRank947.nativeHalf_exact_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+4d224db48d2e662b0c5d60cda84f44e6216b7dbbb0dd34ce92c218700726154f  XuGap/NativeGWZeroRank947.lean
+START NativeGWLowRoster947
+'XuGap.NativeGWLowRoster947.eig_eq_eigenspace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeGWLowRoster947.roster_finrank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeGWLowRoster947.eig_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeGWLowRoster947.actual_low_rank_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+fd4ad11334356e068ec89999842eda1b0ac6fc37661569e07fb2aef435052540  XuGap/NativeGWLowRoster947.lean
+START NativeGWLowEnergy947
+'XuGap.NativeGWLowEnergy947.eigenvalue_in_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeGWLowEnergy947.eigen_set_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeGWLowEnergy947.basis_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeGWLowEnergy947.roster_coord_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeGWLowEnergy947.roster_complement_coord_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeGWLowEnergy947.roster_energy_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+c4310afdebe7e5dcf2d16c542f858ffcf5d4f47724504501f04970d19598b497  XuGap/NativeGWLowEnergy947.lean
+START NativeGWLowRankPair947
+'XuGap.NativeGWLowRankPair947.blockD_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeGWLowRankPair947.oppositeBlock_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeGWLowRankPair947.commonRoster_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeGWLowRankPair947.commonRoster_not_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeGWLowRankPair947.commonRoster_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeGWLowRankPair947.commonRoster_preferred_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeGWLowRankPair947.commonRoster_opposite_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeGWLowRankPair947.preferredLow_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeGWLowRankPair947.oppositeLow_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeGWLowRankPair947.paired_low_exact_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+95e0e2e0376bc99ec1ae5aaff40e0d7a77074ddcc2bd0251b2102e7731d44062  XuGap/NativeGWLowRankPair947.lean
+START NativeGWStableLowRank947
+'XuGap.NativeGWStableLowRank947.rank_compare_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeGWStableLowRank947.stable_low_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeGWStableLowRank947.nativeHalf_stable_paired_rank' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+daf80af09df19afbd8e8205ee88cb85e3e65d8fa97d14a20ab1e46efdca8742a  XuGap/NativeGWStableLowRank947.lean

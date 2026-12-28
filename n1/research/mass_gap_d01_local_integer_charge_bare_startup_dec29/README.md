@@ -1,0 +1,3 @@
+# Actual integer-charge projection and strong bare failed-action mark
+
+The actual local cubical index inequality and designated occupied wedge selection permit exact integer Fourier projection of the original rank-neutral local rotation. A genuine charge-changing pair of hybrid endpoints needs a combined affected-cube action threshold; the actual bare Startup failed energy has an explicit positive residual and a stronger marked input bound in the original array norm. Both mathematical source results independently accepted. Endpoint repair action comparison and later auxiliary all-age source-weighted charge-event forcing remain essential; no p0 probability or higher same-sign double-Probe closure asserted. No grade.

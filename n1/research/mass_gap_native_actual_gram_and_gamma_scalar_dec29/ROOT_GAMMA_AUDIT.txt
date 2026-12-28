@@ -1,0 +1,4 @@
+START NativeGWGammaScalarReality947
+'XuGap.NativeGWActualGammaReality947.gammaSign_rev' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeGWActualGammaReality947.gammaSign_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+09e91f24022ce78863e383ce726ea56418490838122616ee58b3e6d1c0c5b351  XuGap/NativeGWGammaScalarReality947.lean

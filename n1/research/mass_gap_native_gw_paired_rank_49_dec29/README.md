@@ -1,0 +1,3 @@
+# Native paired low-rank algebra: exact 49-declaration audit
+
+Eleven exact independently source-reviewed modules with 49 separate root trust-zero standard-axiom reports. The initial ten passed sequentially before a parser error in the two generic convenience theorems of the old last module; only the unchanged final actual interpolation theorem is included and was separately replayed. The true orthogonal projection compression pairs preferred/opposite nonzero eigenvalues, separates zero kernel, builds actual low roster and stabilizes rank under the original interpolation hypotheses. Actual same-field comparator/sample rank and physical sources remain required. No physical rank, mass gap, or score claim from algebra alone.

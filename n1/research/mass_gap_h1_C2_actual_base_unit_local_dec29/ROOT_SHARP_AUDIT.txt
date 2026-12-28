@@ -1,0 +1,3 @@
+START ActualTimeMollifiedSupportSharp
+'XuGap.actualTimeMollifiedProfile_support_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+5b02a0b3a543ffafa0907b3560955c34c9fac4bb0bdafe010ac9264b91908448  XuGap/ActualTimeMollifiedSupportSharp.lean

@@ -1,0 +1,17 @@
+START NativeActualEucCoords947
+'XuGap.NativeActualEucFieldCore947.fieldEuc_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeActualEucFieldCore947.fieldEuc_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+ee005908e56448aa5f74201cd223d576f84c50054eb14c8bedb47daaa09a7acc  XuGap/NativeActualEucCoords947.lean
+START NativeActualEucLinear947
+'XuGap.NativeActualEucFieldCore947.fieldEucEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+c25f702e2d4d3ebca84e145d349d7f430005dadc2354027f2f0ec8f31a469fe0  XuGap/NativeActualEucLinear947.lean
+START NativeActualEucMass947
+'XuGap.NativeActualEucFieldCore947.fieldEuc_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+51dec670efbbee6fd9e894ab8f4b6521d3f4a98b7848584d75258406a7b9404d  XuGap/NativeActualEucMass947.lean
+START NativeActualEucFieldCore947
+'XuGap.NativeActualEucFieldCore947.fieldHilbertEuc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeActualEucFieldCore947.fieldHilbertEuc_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeActualEucFieldCore947.fieldHilbertEuc_symm_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+79bea5e1515ed855c03ace5c732aaf5ad1ebca8315c011b8b934a18b0f49a655  XuGap/NativeActualEucFieldCore947.lean

@@ -1,0 +1,18 @@
+START ActualShapeUnitTimeMap
+'XuGap.actualShiftUnitTimeMap_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualShapeUnitTimeMap_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualShapeUnitTimeMap_H' depends on axioms: [propext, Classical.choice, Quot.sound]
+2b689611c1cf16f8574be2c76440d41089dd3349a7a5f954a7ba20faa1540889  XuGap/ActualShapeUnitTimeMap.lean
+START ActualShapeOuterLimit
+'XuGap.actualShapeOuter_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+7790b612822c38ba5bda429d9d229a7e2412f4049357fd58a1e362cd8596dda8  XuGap/ActualShapeOuterLimit.lean
+START ActualShapeInner
+'XuGap.actualCompactShapeEnd_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualShapePoint_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualShapePoint_read_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualShapeInner_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualShapeInner_H' depends on axioms: [propext, Classical.choice, Quot.sound]
+2f5905e6892f807449169faf5e42eef16e7b7ee243a5147e820ed5143601659f  XuGap/ActualShapeInner.lean
+START ActualShapeInnerLimit
+'XuGap.actualShapeInner_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+adc647e34ff392c308c95f804f416460661b99c5d59ac02ac1fff3016865cca5  XuGap/ActualShapeInnerLimit.lean

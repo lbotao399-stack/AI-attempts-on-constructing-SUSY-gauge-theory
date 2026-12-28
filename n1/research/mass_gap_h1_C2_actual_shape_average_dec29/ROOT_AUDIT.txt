@@ -1,0 +1,16 @@
+START ActualShapeAveragePointForm
+'XuGap.actualShapeAverageRead_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualShapeAverageRead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualShapeAverageRead_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualShapeAverageRead_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualShapeAveragePointForm' depends on axioms: [propext, Classical.choice, Quot.sound]
+07e08b5d68507bc9ad73d648d96095587ae6e547e9f9f7d385834307ffb23ea7  XuGap/ActualShapeAveragePointForm.lean
+START ActualShapeAveragePointUniform
+'XuGap.actualShapeAveragePoint_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualShapeAveragePoint_translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualShapeAveragePoint_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+5f84b5887aa097a977f8cd63f4ddaeddcaaac8a3643cee4a5b44077b9e49a5ad  XuGap/ActualShapeAveragePointUniform.lean
+START ActualShapeAverageAdjoint
+'XuGap.actualShapeTestConj_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualShapeAverage_adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+70d65b601cbcd53e9bd4ee69d6e3bb1b36f7b97db58130915a2e30d0d6775b2d  XuGap/ActualShapeAverageAdjoint.lean

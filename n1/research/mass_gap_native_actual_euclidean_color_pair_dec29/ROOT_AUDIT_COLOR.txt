@@ -1,0 +1,6 @@
+START NativePairLocalColorJ947
+'XuGap.NativePairSiteGram947.local_colorJ_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativePairSiteGram947.colorJ_self_orth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativePairSiteGram947.colorJ_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativePairSiteGram947.sitePairB_bessel' depends on axioms: [propext, Classical.choice, Quot.sound]
+00b48eb0945d10ceb3754ed24c6973bcd120f3f5c522409bbba1eecbe95a9d28  XuGap/NativePairLocalColorJ947.lean

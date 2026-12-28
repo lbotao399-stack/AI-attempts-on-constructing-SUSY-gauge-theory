@@ -1,0 +1,3 @@
+# Actual base unit time locality and separated fields
+
+Four root trust-zero standard-axiom reports across exact sharp support, actual unit time profile/local graph and original separated unit fields. Independent mathematical source acceptance covers the final literal support, actual compact local pair and the two diagnostic proof changes (include explicit support/separation proof variables, and exact neg_one_smul symmetry). The initial local retry did not compile until that scalar equality was explicit; the final corrected report is separate. Full shape limits, angular B6 and actual C2 integration remain open.
