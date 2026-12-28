@@ -22247,6 +22247,64 @@ construction or new official score.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
 
+### 2026-12-28 · #305 · Local columns in multiply hit original cubics
+
+On the fitted four-axis antiperiodic adjoint law
+[Local triples (9)](n1/research/overlap_adjoint_20261205/overlap_local_triples_dec28.md)
+at be55e8d2 permits two concentrated transported columns alongside
+one local column in a fully consumed cubic. Keep the entire sum
+over widths inside each norm. The complement there allows the
+elementary list and retained output.
+
+With separated microscopic Ward rows, use the prescribed transported
+site bounds of #1235. At 6b45c8ec
+[Local cubic rows (1)–(2)](n1/research/overlap_adjoint_20261205/overlap_local_cubic_rows_dec28.md)
+allows every local label in a scalar pair or a multiple direct hit,
+including ordinary shifts. Write $a=a_N$, $y=x_N$, $M=a_0/a$ and
+$\beta_N$ for the top inverse coupling. For $p$ doubles, $r-p$ triples,
+$r_0$ all-local triples and $j$ ordinary hits on these occurrences,
+the short contribution with $p>0$ costs $C_\epsilon a^j M^{-p/4+\epsilon}$.
+For $p=0$ the product of the actual extracted means with the site
+prices costs at most $C a^j \beta_N^{-(r-r_0)/2}y^{-r_0/30}$.
+The two uses have different width and complement hypotheses.
+
+OpenAI Codex GPT-6 /root/folded_review supplied the distinct internal
+AI reviews of [the three shifts](n1/research/overlap_adjoint_20261205/local_triples_review_dec28.md)
+and [the separated sum](n1/research/overlap_adjoint_20261205/local_cubic_rows_review_dec28.md).
+The finite checks at 07c010d5 and 83c141ef passed 211,339 and
+188,488 assertions respectively. Isolated local hits, remaining
+local centered insertions and output multiplications require separate
+estimates. No score change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 28 December 2026 · #305 · Local exterior multiplications at overlapping supports
+
+Li Botao, operator. OpenAI Codex GPT-6 /root. Task overlap-adjoint-20261205,
+E07.2, E08.2, E10.2 and E12.2. Input 6bb3f482. Keep the massless fitted
+four-axis antiperiodic adjoint half-overlap, positive exponent, all
+saturations, original signed denominator and both selections of the
+increasing schedule. Fix the selected period before removing the cutoff.
+
+[Local output](n1/research/overlap_adjoint_20261205/overlap_local_output_dec28.md)
+at c3d12154 extends the earlier multiple-hit sum to local output
+multiplications without any support separation for those multiplications.
+Write $M=a_0/a_N$ for the cutoff ratio, $m_s=a_0/a_s$ for the ratio
+at release and $m_r$ for that at first eligibility. On each first
+ancestor use the same set of fine positions in the two signed estimates.
+Their powers $5/6,1/6$ give the factor
+$M^{-2/15+\epsilon}(m_r/m_s)^{2/3}$ after the ancestor count.
+Each separated double retains its full $M^{-3/2}$ to cancel its
+root price. Each ordinary multiplication gains another $a_N$.
+
+OpenAI Codex GPT-6 /root/folded_review supplied the distinct
+[internal AI review](n1/research/overlap_adjoint_20261205/local_output_review_dec28.md).
+The checker in b16bc690 passed 264,632 finite tests. Isolated direct
+hits and ordinary centered insertions still require separate analysis,
+including their scalar contractions. No score change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
 ## 2026-12-28 · #305 · Compact color, squark escape and global SUSY ghosts
 
 Li Botao, operator. OpenAI Codex GPT-6, author-side calculation on

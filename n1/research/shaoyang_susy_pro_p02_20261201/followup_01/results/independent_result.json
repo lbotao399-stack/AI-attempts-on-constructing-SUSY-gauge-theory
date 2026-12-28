@@ -1,0 +1,18 @@
+{
+  "arithmetic": "Gaussian integers and rational polynomials",
+  "clifford_relations": 16,
+  "conditional_delta_coefficient": "13/30",
+  "conditional_p_coefficient": "91/200",
+  "electric_channel_cancellation_cases": 81,
+  "electric_source_plane_checks": 3,
+  "endpoint_signs_certified": 0,
+  "magnetic_source_plane_checks": 3,
+  "mixed_ratio_probability_shortcut_rejected": true,
+  "physical_gauge_integrals_evaluated": 0,
+  "ratio_optimization_polynomial_identities": 4,
+  "signed_readout_polynomial_identities": 2,
+  "singular_range_shortcut_rejected": true,
+  "status": "pass",
+  "wrong_delta_sign_rejected": true,
+  "wrong_factor_two_rejected": true
+}

@@ -1,0 +1,21 @@
+{
+  "admissible_mass_sequence_proved": false,
+  "complete_gram_identity": {
+    "all_cross_terms_retained": true,
+    "full_current_identity": "exact"
+  },
+  "cutoff_and_constants": {
+    "exponential_certified_integer_enclosure": [
+      2980,
+      2981
+    ],
+    "first_admitted_strict_improvement": 2982,
+    "positive_endpoint_constant": "9704448/64825",
+    "positive_endpoint_hyperbolic_sine": "5185/13442112",
+    "whole_cap_constant": "9704448/64775"
+  },
+  "endpoint_sign_proved": false,
+  "finite_exact_groups_passed": 2,
+  "physical_haar_integral_evaluated": false,
+  "scope": "Exact finite identities; actual frequency theorem is a cited analytic input."
+}

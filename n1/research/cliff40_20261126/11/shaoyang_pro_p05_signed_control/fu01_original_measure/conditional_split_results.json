@@ -1,0 +1,75 @@
+{
+  "status": "PASS",
+  "arithmetic": "integers and exact rational numbers only",
+  "new_center_geometry": [
+    {
+      "N": 4,
+      "global_plaquette_checks": 1536,
+      "single_slice_spatial_checks": 768,
+      "complete_sites": true,
+      "large_period_scope": null,
+      "global_action_reflection": "A -> 6*N^4 - A",
+      "single_slice_max_action": 384,
+      "exact_density_ratio_at_beta_4logN": "N^1536"
+    },
+    {
+      "N": 6,
+      "global_plaquette_checks": 7776,
+      "single_slice_spatial_checks": 3888,
+      "complete_sites": true,
+      "large_period_scope": null,
+      "global_action_reflection": "A -> 6*N^4 - A",
+      "single_slice_max_action": 1296,
+      "exact_density_ratio_at_beta_4logN": "N^5184"
+    },
+    {
+      "N": 432,
+      "global_plaquette_checks": 3750,
+      "single_slice_spatial_checks": 1875,
+      "complete_sites": false,
+      "large_period_scope": "parity and periodic-seam contexts only",
+      "global_action_reflection": "A -> 6*N^4 - A",
+      "single_slice_max_action": 483729408,
+      "exact_density_ratio_at_beta_4logN": "N^1934917632"
+    },
+    {
+      "N": 486,
+      "global_plaquette_checks": 3750,
+      "single_slice_spatial_checks": 1875,
+      "complete_sites": false,
+      "large_period_scope": "parity and periodic-seam contexts only",
+      "global_action_reflection": "A -> 6*N^4 - A",
+      "single_slice_max_action": 688747536,
+      "exact_density_ratio_at_beta_4logN": "N^2754990144"
+    },
+    {
+      "N": 864,
+      "global_plaquette_checks": 3750,
+      "single_slice_spatial_checks": 1875,
+      "complete_sites": false,
+      "large_period_scope": "parity and periodic-seam contexts only",
+      "global_action_reflection": "A -> 6*N^4 - A",
+      "single_slice_max_action": 3869835264,
+      "exact_density_ratio_at_beta_4logN": "N^15479341056"
+    }
+  ],
+  "central_adjoint_invariance_checks": 27,
+  "negative_controls": {
+    "odd_N3_failed_uniform_spatial_flips": 81
+  },
+  "inherited_negative_open_set_new_arithmetic": {
+    "N": 432,
+    "volume": 34828517376,
+    "low_spatial_fraction_of_3V": "14400000002160000000081/1280000000000000000000000000000",
+    "strict_threshold": "1/80000000",
+    "density_ratio_exponent_at_beta4logN": 1934917632,
+    "low_negative_loss_bound": "exp(-beta*action_coeff)*body_ratio^(6V)*haar_per_link^(4V)",
+    "action_coeff": "22958251203443737680129140163/9765625000000000000000000",
+    "body_ratio": "239148450/42516323836470620785949",
+    "haar_per_link": "243/131072000000000000000000000000000000000000000000",
+    "body_pairs": 208971104256,
+    "links": 139314069504,
+    "old_inertia_or_positive_box_replays": 0
+  },
+  "scope": "New geometry, exact scaling and action-threshold checks. Analytic transfer and change-of-variables proofs supply actual-law statements. No numerical physical integral or thermodynamic claim."
+}

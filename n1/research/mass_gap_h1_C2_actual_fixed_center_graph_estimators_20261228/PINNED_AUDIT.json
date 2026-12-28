@@ -1,0 +1,162 @@
+[
+  {
+    "module": "XuGap.ActualPairCenterCropLocalLimit",
+    "kind": "new",
+    "path": "ActualPairCenterCropLocalLimit.lean",
+    "blob": "13aca74ddb9b01c4a8c122d0b01d78d46b537a57",
+    "sha256": "54b4667df1ccf7620cbb895bcfc0cc9f8f9d7a89b4bfc94a045d2d17b58177cd",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualOddRefinedLocalLimit",
+    "kind": "new",
+    "path": "ActualOddRefinedLocalLimit.lean",
+    "blob": "392419fed714d31d0995dc006258fdd802afb0d8",
+    "sha256": "cd2cb25f2c1144bf2f28af5372f52dc637ed1c4528673d7c45fc1d3c6d9be7ca",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualCenterPointTransport",
+    "kind": "new",
+    "path": "ActualCenterPointTransport.lean",
+    "blob": "936478751d0e124a3b628d8b40596fec9eea6eb4",
+    "sha256": "207bf64ee18d53a2beeef68797e87b7328482071b4f58cf84711e874dcc290bf",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.ActualCenterBoostTimeCovariance",
+    "kind": "new",
+    "path": "ActualCenterBoostTimeCovariance.lean",
+    "blob": "6b8c27881a9f3a6c1c5e0e2cb116581bb878cffb",
+    "sha256": "9d2e87f14832beefb97cfc85ca3959afa6b0e12d646824749cb32ed7a8bc58ab",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualCenterBoostTimeBox",
+    "kind": "new",
+    "path": "ActualCenterBoostTimeBox.lean",
+    "blob": "b84ad8872ffb9e09ca9ddd4408afc3463c535324",
+    "sha256": "008c1d33f38a4b4345b45304a34667b6ff9b35f5c75e06db6d6c26f3b38185f7",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.ActualCenterBoostTimeTransport",
+    "kind": "new",
+    "path": "ActualCenterBoostTimeTransport.lean",
+    "blob": "3f88329708011969b06f396907d120b29a8bb6bb",
+    "sha256": "9bd6468ef207c78a5c6a49dbbb3d7874379f24b9b3dae7d238422d38f347d903",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualCenterBoostShellEstimate",
+    "kind": "new",
+    "path": "ActualCenterBoostShellEstimate.lean",
+    "blob": "addbd8356e10a397ec10a78650976a9be891f2af",
+    "sha256": "158967baabef84a975c2ecd689f4c73043d88697d75d74fa00cf03ecd854204a",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualCenterEvenShell",
+    "kind": "new",
+    "path": "ActualCenterEvenShell.lean",
+    "blob": "9505455b860b5fa06c47ea0c299a81fe70b2a9b3",
+    "sha256": "d7d16db8bc6475120d6860262554b9459bb92711d0fb35f00b1734b4285201d6",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualCenterOddBoostUniformPowers",
+    "kind": "new",
+    "path": "ActualCenterOddBoostUniformPowers.lean",
+    "blob": "2fb490698cf0d96208302bdfb5421f830bd7e153",
+    "sha256": "1d9dca7718faacc56a349e4f4d75769621ac3ae4e1f10f33799759c8ba710b00",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualCenterOddBoostPowers57",
+    "kind": "new",
+    "path": "ActualCenterOddBoostPowers57.lean",
+    "blob": "f4838164b665b9d7b9309a4282b2bec253bc9a50",
+    "sha256": "bab0384a464cc773ef53c68972a63b08be827578d1905185a41e96f2955233a4",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ActualCenterOddVariations",
+    "kind": "new",
+    "path": "ActualCenterOddVariations.lean",
+    "blob": "78cf7726d0e2cf2016e98bfe460d16a7d4e78e96",
+    "sha256": "da5bc1500dd9a3d42b2010003f5ae0a443dc53a210abc403c11f280bf1dbd6b1",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualCenterBandVariation",
+    "kind": "new",
+    "path": "ActualCenterBandVariation.lean",
+    "blob": "ccc71a11b52dee66e8ecee5a5dac4412f7d91c5a",
+    "sha256": "cf546215a4a190b8e99de00ea37630b3411c295202f3114115b13fafb0b9a207",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.ActualOddCoarseLocalLimit",
+    "kind": "new",
+    "path": "ActualOddCoarseLocalLimit.lean",
+    "blob": "993383b15d20b7fbab276f0cb8dfc115f7adc828",
+    "sha256": "76243f351ef5e23a78570f0eea3107e2ef8be70f778f2bb6ec502b261f73dee2",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualGraphConverges",
+    "kind": "new",
+    "path": "ActualGraphConverges.lean",
+    "blob": "94ab739848a1fc5d596d34ef7f2de1ae52c53a31",
+    "sha256": "2590c9c18af3fffcc275571acf2cb3d03ec377cea7388fbab2f1c2c111b5c7c4",
+    "prints": 9
+  },
+  {
+    "module": "XuGap.ActualGraphLimitLocal",
+    "kind": "new",
+    "path": "ActualGraphLimitLocal.lean",
+    "blob": "f4b37f6676625e314f1e3c9e85aa604fd8dad752",
+    "sha256": "75a0f7d6dd39a39d5185d20710a89aad48a0a98210881ac7ff95e06bb9cc514f",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.ActualGraphLimitCenter",
+    "kind": "new",
+    "path": "ActualGraphLimitCenter.lean",
+    "blob": "b612ec25da0f64503bde7e7348e3935b3d51b764",
+    "sha256": "8d5e54bac9239d39031cbb99cd4908ac668db718401b3705f075658b4ce5ffd2",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ActualGraphLimitPair",
+    "kind": "new",
+    "path": "ActualGraphLimitPair.lean",
+    "blob": "627b8ddb7c3ab5bed94a485189031850aa302e63",
+    "sha256": "5636c3ce3cb4552f3c0b634d3e4ae805366be0cd2fb62f4ccaf94df60a5b3f6a",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.ActualGraphLimitPairLocal",
+    "kind": "new",
+    "path": "ActualGraphLimitPairLocal.lean",
+    "blob": "665802b7d623964ceaed84089c1e865c28dc98f3",
+    "sha256": "4689e9abd22731804b1cfd8041ee4b5b4b117814688684f425116aef815a455a",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.ActualCenterEvenBoostPowers67",
+    "kind": "new",
+    "path": "ActualCenterEvenBoostPowers67.lean",
+    "blob": "47df029d137f667cc376c2c57e903776b162774a",
+    "sha256": "754f45da554fbb06ae3caffff9bdf67abefb4f26357dec19e2e2a043bf65344f",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ActualCenterOddGraphSource",
+    "kind": "new",
+    "path": "ActualCenterOddGraphSource.lean",
+    "blob": "31bab1b493d0d32a646e0d5aabc730c2cf0d95da",
+    "sha256": "95771450c6a46150b613aabe081b8ccca9e448b2e9a922ec8b6b0bd1afde45eb",
+    "prints": 1
+  }
+]

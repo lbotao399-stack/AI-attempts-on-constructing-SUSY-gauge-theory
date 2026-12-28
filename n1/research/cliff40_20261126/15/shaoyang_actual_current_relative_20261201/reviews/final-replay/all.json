@@ -1,0 +1,62 @@
+{
+  "science_commit": "34f80249feb4d49c98b587da8f8b43e78c635440",
+  "commands": [
+    {
+      "command": [
+        "/tmp/shaoyang-susy-03-venv/bin/python",
+        "-I",
+        "-B",
+        "n1/research/cliff40_20261126/15/shaoyang_actual_current_relative_20261201/verify_packet.py"
+      ],
+      "cwd": "/tmp/shaoyang-susy-pro-20261201-p01",
+      "returncode": 0,
+      "stdout": "{\n  \"actual_Wilson_g0_gt_b_certified\": false,\n  \"actual_Wilson_integral_evaluated\": false,\n  \"copied_source_records_git_blob_checked\": 13,\n  \"executions\": [\n    {\n      \"exit_code\": 0,\n      \"frozen_receipt_equal\": true,\n      \"receipt\": \"thermal_receipt.json\",\n      \"role\": \"new finite checker\",\n      \"script\": \"verify_thermal_obstruction.py\"\n    },\n    {\n      \"exit_code\": 0,\n      \"frozen_receipt_equal\": true,\n      \"receipt\": \"frequency_receipt.json\",\n      \"role\": \"new finite checker\",\n      \"script\": \"verify_common_frequency.py\"\n    },\n    {\n      \"exit_code\": 0,\n      \"frozen_receipt_equal\": true,\n      \"receipt\": \"operator_receipt.json\",\n      \"role\": \"new finite checker\",\n      \"script\": \"verify_operator_comparison.py\"\n    },\n    {\n      \"exit_code\": 0,\n      \"frozen_receipt_equal\": true,\n      \"receipt\": \"raw_clover_receipt.json\",\n      \"role\": \"new finite checker\",\n      \"script\": \"verify_raw_clover_comparison.py\"\n    },\n    {\n      \"exit_code\": 0,\n      \"frozen_receipt_equal\": true,\n      \"receipt\": \"thermal_cut_receipt.json\",\n      \"role\": \"new finite checker\",\n      \"script\": \"verify_thermal_cut_transport.py\"\n    },\n    {\n      \"exit_code\": 0,\n      \"frozen_receipt_equal\": true,\n      \"receipt\": \"input242_replay.json\",\n      \"role\": \"read-only pinned input replay\",\n      \"script\": \"inputs/verify_input242.py\"\n    },\n    {\n      \"exit_code\": 0,\n      \"frozen_receipt_equal\": true,\n      \"receipt\": \"input239_replay.json\",\n      \"role\": \"read-only pinned input replay\",\n      \"script\": \"inputs/verify_input239_margin.py\"\n    }\n  ],\n  \"new_finite_checkers\": 5,\n  \"read_only_input_replays\": 2,\n  \"science_files_sha256_checked\": 34,\n  \"scope\": \"finite identities and frozen provenance; analytic theorems require written review\",\n  \"status\": \"PASS\"\n}\n",
+      "stderr": "",
+      "science_commit": "34f80249feb4d49c98b587da8f8b43e78c635440",
+      "frozen_receipt_equal": true
+    },
+    {
+      "command": [
+        "python3",
+        "-I",
+        "-B",
+        "coordination/manage.py",
+        "check"
+      ],
+      "cwd": "/tmp/shaoyang-susy-pro-20261201-p01",
+      "returncode": 0,
+      "stdout": "Coordination check passed: 39 tasks, 21 PR snapshots, pinned assessment intact. No scientific proof certification.\n",
+      "stderr": "",
+      "science_commit": "34f80249feb4d49c98b587da8f8b43e78c635440"
+    },
+    {
+      "command": [
+        "python3",
+        "-I",
+        "-B",
+        "coordination/test_manage.py"
+      ],
+      "cwd": "/tmp/shaoyang-susy-pro-20261201-p01",
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "..........\n----------------------------------------------------------------------\nRan 10 tests in 0.003s\n\nOK\n",
+      "science_commit": "34f80249feb4d49c98b587da8f8b43e78c635440"
+    },
+    {
+      "command": [
+        "git",
+        "diff",
+        "--check",
+        "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+        "34f80249feb4d49c98b587da8f8b43e78c635440"
+      ],
+      "cwd": "/tmp/shaoyang-susy-pro-20261201-p01",
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "",
+      "science_commit": "34f80249feb4d49c98b587da8f8b43e78c635440"
+    }
+  ],
+  "working_tree_unchanged": true,
+  "environment": "3.14.7 (main, Aug  5 2026, 10:29:49) [Clang 21.0.0 (clang-2100.1.1.101)]\n1.14.0\n"
+}

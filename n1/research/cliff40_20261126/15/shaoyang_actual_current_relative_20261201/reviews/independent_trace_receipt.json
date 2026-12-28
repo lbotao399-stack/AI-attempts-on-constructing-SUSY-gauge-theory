@@ -1,0 +1,117 @@
+{
+  "reviewer": "/root/scope_review",
+  "review_type": "distinct internal AI review, not human or formal certification",
+  "method": "independent matrix-product traces at t-1 and t+1",
+  "normalization": "N^3 Tr(T^N)",
+  "records": [
+    {
+      "t": 12,
+      "family": "fixed",
+      "rho": "118059162071741130342425/42501321996598207578121",
+      "R_over_G": "-28334175246446470627334/42501321996598207578121",
+      "both_mixed_terms_nonzero": true,
+      "strict_gram": true,
+      "fixed_band": true
+    },
+    {
+      "t": 12,
+      "family": "orthogonal",
+      "rho": "4722366482869645213697/1478173212540928",
+      "R_over_G": "1",
+      "both_mixed_terms_nonzero": true,
+      "strict_gram": true,
+      "fixed_band": true
+    },
+    {
+      "t": 12,
+      "family": "moving",
+      "rho": "1329228154241245623799246592023724033/732981371032069554470553387008",
+      "R_over_G": "-79138691971612257285169985025/89475265018563178035956224",
+      "both_mixed_terms_nonzero": true,
+      "strict_gram": true,
+      "fixed_band": true
+    },
+    {
+      "t": 13,
+      "family": "fixed",
+      "rho": "1511157274518286468382725/544016694498053112148789",
+      "R_over_G": "-362677670212918768880846/544016694498053112148789",
+      "both_mixed_terms_nonzero": true,
+      "strict_gram": true,
+      "fixed_band": true
+    },
+    {
+      "t": 13,
+      "family": "orthogonal",
+      "rho": "60446290980731458735309/4729466873970688",
+      "R_over_G": "1",
+      "both_mixed_terms_nonzero": true,
+      "strict_gram": true,
+      "fixed_band": true
+    },
+    {
+      "t": 13,
+      "family": "moving",
+      "rho": "272225901649714672677659736975726136525/37525552299418537637688666750976",
+      "R_over_G": "-4054191603228662508292059580621/2290377947962557228862833664",
+      "both_mixed_terms_nonzero": true,
+      "strict_gram": true,
+      "fixed_band": true
+    },
+    {
+      "t": 16,
+      "family": "fixed",
+      "rho": "1980704062856608439838598758425/713053464177933688391946207241",
+      "R_over_G": "-475368973536031375511213047814/713053464177933688391946207241",
+      "both_mixed_terms_nonzero": true,
+      "strict_gram": true,
+      "fixed_band": true
+    },
+    {
+      "t": 16,
+      "family": "orthogonal",
+      "rho": "79228162514264337593543950337/96847165628128165888",
+      "R_over_G": "1",
+      "both_mixed_terms_nonzero": true,
+      "strict_gram": true,
+      "fixed_band": true
+    },
+    {
+      "t": 16,
+      "family": "moving",
+      "rho": "1461501638011467652124789922175743316195312402433/3147644345458083664839416831986481758208",
+      "R_over_G": "-340258352379611068088350314224919732225/24014620555557889288630804687396864",
+      "both_mixed_terms_nonzero": true,
+      "strict_gram": true,
+      "fixed_band": true
+    },
+    {
+      "t": 24,
+      "family": "fixed",
+      "rho": "557518629963265578538392956816209037649510425/200706706786782263439944899330123973810716681",
+      "R_over_G": "-133804471191177083683090874759601448778989574/200706706786782263439944899330123973810716681",
+      "both_mixed_terms_nonzero": true,
+      "strict_gram": true,
+      "fixed_band": true
+    },
+    {
+      "t": 24,
+      "family": "orthogonal",
+      "rho": "22300745198530623141535718272648361505980417/415947882714679768045016055808",
+      "R_over_G": "1",
+      "both_mixed_terms_nonzero": true,
+      "strict_gram": true,
+      "fixed_band": true
+    },
+    {
+      "t": 24,
+      "family": "moving",
+      "rho": "1766847064778396883786768274126746932604861014578149395370044034364997633/58063193390729299715996813654431894360382295667845688721408",
+      "R_over_G": "-6277100004968694774966676616454760148898666816963004596225/1730418008289614311337376047802921961557337512607744",
+      "both_mixed_terms_nonzero": true,
+      "strict_gram": true,
+      "fixed_band": true
+    }
+  ],
+  "physical_Wilson_claim": false
+}

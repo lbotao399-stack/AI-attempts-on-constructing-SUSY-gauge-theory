@@ -1,0 +1,379 @@
+{
+  "result": "PASS",
+  "input_main": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+  "starting_pr_head": "559829f4b8d90e86edfe44d34fd72dab11b511bf",
+  "command": "python3 -I -B n1/research/team_20261124/e07/shaoyang_p11_verify.py",
+  "runtime": {
+    "python": "3.10.11",
+    "platform": "macOS-26.5.1-arm64-arm-64bit"
+  },
+  "source_hashes": [
+    {
+      "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "path": "n1/research/stage30_20261124/wilson/ward/source_link_derivative.md",
+      "sha256": "2596485c502986323b703267e1dd90e0053a6be8c09a3d4edcea6ba0fdf8154f"
+    },
+    {
+      "path": "n1/research/stage30_20261124/wilson/ward/thermal_channels.md",
+      "sha256": "5b22f71b6819e04486ec174fab6ef6a33907c8a2b2c3cbd83bbad6310ba40397"
+    },
+    {
+      "path": "n1/research/stage35_20261124/currents/local_high_energy_subtraction.md",
+      "sha256": "04d1cad5ced52fe528f872761d3af3f20744ebf2643619ba99e5c3bd680eca38"
+    },
+    {
+      "path": "n1/research/stage35_20261124/currents/positive_mass_contact.md",
+      "sha256": "a2981f43fdd16c5ce07f74577e062d63fbac7d9015819271d12d61218c8c1d64"
+    },
+    {
+      "path": "n1/research/stage25_20261124/source_transfer_theorem.md",
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3"
+    },
+    {
+      "path": "n1/research/continuum_20261124/all_slab_majorana_transfer.md",
+      "sha256": "f8501a10badae173cfc3708bfc841ac4042108e7fca0bc33caf35f2a36cd6656"
+    },
+    {
+      "path": "n1/research/team_20261124/e07/README.md",
+      "sha256": "8c2a3dbf086ffcb30488d34104187ece07eebc4fc8115d612beb41732d6c2ee4"
+    },
+    {
+      "path": "n1/milestones/catalog.md",
+      "sha256": "2b9a5235787ae99521939758ab8a42bb307901bae7d0b9dec92973d30d625c88"
+    },
+    {
+      "path": "n1/milestones/workflow.md",
+      "sha256": "f069fa1b60e6d773c6525a773b761c97d117e18c22a1d5385cd9fb4ddc4c94c0"
+    },
+    {
+      "path": "n1/milestones/obstructions.md",
+      "sha256": "a7642c0968860bdae97099cbf697e9c44e0ca7486a31ee5de0695bf3540dc710"
+    }
+  ],
+  "script_hashes": {
+    "shaoyang_p11_verify.py": "eaf6c4c6baa33ba98d28c19b4529a871e5195ce0b4a908c2c97d520604681f2e",
+    "shaoyang_p11_trace_checks.py": "525dfe967254bbdf1252ec483e4b327a7de33a1081c6b9d87a262717720c413f",
+    "shaoyang_p11_mass_checks.py": "c29e99146557b2347d9c8491423dfca9743f7b744f5845e788e83ce5cf895cde"
+  },
+  "cofactor_checks": {
+    "cases": [
+      {
+        "signed_pair_values": [
+          "1/8",
+          "3/8",
+          "3/4"
+        ],
+        "pfaffian_over_pfC": "9/256",
+        "Xi_b": "9/32",
+        "corank": 0
+      },
+      {
+        "signed_pair_values": [
+          "-1/8",
+          "3/8",
+          "3/4"
+        ],
+        "pfaffian_over_pfC": "-9/256",
+        "Xi_b": "9/32",
+        "corank": 0
+      },
+      {
+        "signed_pair_values": [
+          "0",
+          "3/8",
+          "3/4"
+        ],
+        "pfaffian_over_pfC": "0",
+        "Xi_b": "9/32",
+        "corank": 2
+      },
+      {
+        "signed_pair_values": [
+          "0",
+          "0",
+          "3/4"
+        ],
+        "pfaffian_over_pfC": "0",
+        "Xi_b": "0",
+        "corank": 4
+      },
+      {
+        "signed_pair_values": [
+          "0",
+          "0",
+          "0"
+        ],
+        "pfaffian_over_pfC": "0",
+        "Xi_b": "0",
+        "corank": 6
+      }
+    ],
+    "source_energy_cauchy_lhs_squared": "9/4",
+    "source_energy_cauchy_rhs": "13/3",
+    "negative_controls": {
+      "dropping_cofactor_at_zero_pfaffian": "fails: Xi=9/32",
+      "dropping_higher_saturation_at_corank4": "fails: four-source minor=3/4"
+    },
+    "scope": "exact auxiliary skew-matrix algebra; no physical corank-two claim"
+  },
+  "partition_response_algebra": [
+    {
+      "mass": "1/9",
+      "factor_order": "exact pass"
+    },
+    {
+      "mass": "1/2592",
+      "factor_order": "exact pass"
+    }
+  ],
+  "child_checks": {
+    "shaoyang_p11_trace_checks.py": {
+      "trace_and_accretivity_checks": [
+        {
+          "N": 3,
+          "ramp_norm_squared": "11/9",
+          "ramp_gradient_squared": "4/3",
+          "b": "4/3",
+          "trace_check": "exact pass"
+        },
+        {
+          "N": 6,
+          "ramp_norm_squared": "19/9",
+          "ramp_gradient_squared": "2/3",
+          "b": "2/3",
+          "trace_check": "exact pass"
+        },
+        {
+          "N": 12,
+          "ramp_norm_squared": "73/18",
+          "ramp_gradient_squared": "1/3",
+          "b": "1/3",
+          "trace_check": "exact pass"
+        },
+        {
+          "N": 24,
+          "ramp_norm_squared": "289/36",
+          "ramp_gradient_squared": "1/6",
+          "b": "1/6",
+          "trace_check": "exact pass"
+        },
+        {
+          "N": 48,
+          "ramp_norm_squared": "1153/72",
+          "ramp_gradient_squared": "1/12",
+          "b": "1/12",
+          "trace_check": "exact pass"
+        },
+        {
+          "N": 96,
+          "ramp_norm_squared": "4609/144",
+          "ramp_gradient_squared": "1/24",
+          "b": "1/24",
+          "trace_check": "exact pass"
+        }
+      ],
+      "holonomy_saturation_N": [
+        3,
+        9,
+        27
+      ],
+      "central_difference_negative_control": {
+        "N": 9,
+        "central_derivative": "zero",
+        "wilson_eigenvalue": 2
+      },
+      "scope": "Exact finite algebra on original thermal Wilson reducing vectors; no gauge integration, no asymptotic proof from samples."
+    },
+    "shaoyang_p11_mass_checks.py": {
+      "Wilson_action_formula": "(208/75) N^4 + (7808/1875) N^3",
+      "exact_link_checks": [
+        {
+          "F01_spatial_means": [
+            "88/625",
+            "0",
+            "-88/625"
+          ],
+          "F12_T3": [
+            "4/25",
+            "-8/5",
+            "4/25"
+          ],
+          "N": 3,
+          "Wilson_action_exact": "210672/625",
+          "noncentral_fixed_plane_minor": "64/25",
+          "periodic_Cartan_nonzero_gap": 1.7320508075688772
+        },
+        {
+          "F01_spatial_means": [
+            "88/625",
+            "0",
+            "0",
+            "0",
+            "0",
+            "-88/625"
+          ],
+          "F12_T3": [
+            "4/25",
+            "-8/5",
+            "4/25"
+          ],
+          "N": 6,
+          "Wilson_action_exact": "2808576/625",
+          "noncentral_fixed_plane_minor": "64/25",
+          "periodic_Cartan_nonzero_gap": 0.9999999999999999
+        },
+        {
+          "F01_spatial_means": [
+            "88/625",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "-88/625"
+          ],
+          "F12_T3": [
+            "4/25",
+            "-8/5",
+            "4/25"
+          ],
+          "N": 9,
+          "Wilson_action_exact": "13269744/625",
+          "noncentral_fixed_plane_minor": "64/25",
+          "periodic_Cartan_nonzero_gap": 0.6840402866513374
+        },
+        {
+          "F01_spatial_means": [
+            "88/625",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "-88/625"
+          ],
+          "F12_T3": [
+            "4/25",
+            "-8/5",
+            "4/25"
+          ],
+          "N": 12,
+          "Wilson_action_exact": "40439808/625",
+          "noncentral_fixed_plane_minor": "64/25",
+          "periodic_Cartan_nonzero_gap": 0.5176380902050415
+        }
+      ],
+      "full_spin_pairings": [
+        {
+          "A": -0.040645458950949655,
+          "B": -0.24633611485424037,
+          "N": 3,
+          "b": 0.8716855428717357,
+          "control_operator_bound_over_V": 0.00617283950617284,
+          "full_mass_low_norm_lower_over_V": 0.06233353481481483,
+          "identity_seam_control_frobenius_over_V": 0.0,
+          "m": 4.286694101508916e-05,
+          "proved_remainder_operator_bound_over_V": 0.0035638905505532455,
+          "remainder_frobenius_over_V": 1.3877787807814457e-17,
+          "zero_mode_scalar_magnitude": 0.06233353481481484
+        },
+        {
+          "A": -0.011733333333333332,
+          "B": -0.2653902796493424,
+          "N": 6,
+          "b": 0.7993391672164404,
+          "control_operator_bound_over_V": 0.0029812525502749022,
+          "full_mass_low_norm_lower_over_V": 0.07056967164346727,
+          "identity_seam_control_frobenius_over_V": 9.56884257368237e-07,
+          "m": 1.071673525377229e-05,
+          "proved_remainder_operator_bound_over_V": 0.00154320987654321,
+          "remainder_frobenius_over_V": 2.7782302977280344e-17,
+          "zero_mode_scalar_magnitude": 0.07056967164346728
+        },
+        {
+          "A": -0.005350715131139351,
+          "B": -0.2688607677448396,
+          "N": 9,
+          "b": 0.7598356856515925,
+          "control_operator_bound_over_V": 0.0019748869969628377,
+          "full_mass_low_norm_lower_over_V": 0.07231474260718615,
+          "identity_seam_control_frobenius_over_V": 4.3357042297271266e-07,
+          "m": 4.762993446121018e-06,
+          "proved_remainder_operator_bound_over_V": 0.0010026764060915938,
+          "remainder_frobenius_over_V": 4.485392612885164e-11,
+          "zero_mode_scalar_magnitude": 0.07231474258475919
+        },
+        {
+          "A": -0.00303681012920291,
+          "B": -0.27007125734133874,
+          "N": 12,
+          "b": 0.7329972482293307,
+          "control_operator_bound_over_V": 0.0014778737607138096,
+          "full_mass_low_norm_lower_over_V": 0.07294772467907337,
+          "identity_seam_control_frobenius_over_V": 2.4388378564195966e-07,
+          "m": 2.6791838134430725e-06,
+          "proved_remainder_operator_bound_over_V": 0.0007453131375687256,
+          "remainder_frobenius_over_V": 3.684276184134916e-08,
+          "zero_mode_scalar_magnitude": 0.07294770625769245
+        },
+        {
+          "A": -0.0007657536610243026,
+          "B": -0.27123647445805404,
+          "N": 24,
+          "b": 0.6721614402841942,
+          "control_operator_bound_over_V": 0.0007373547597742338,
+          "full_mass_low_norm_lower_over_V": 0.07356981707264028,
+          "identity_seam_control_frobenius_over_V": 6.097104842431643e-08,
+          "m": 6.697959533607681e-07,
+          "proved_remainder_operator_bound_over_V": 0.0003694684401784524,
+          "remainder_frobenius_over_V": 1.1235072594484308e-08,
+          "zero_mode_scalar_magnitude": 0.07356981145510398
+        },
+        {
+          "A": -0.00019184917907508632,
+          "B": -0.2715274665506138,
+          "N": 48,
+          "b": 0.6163747584268813,
+          "control_operator_bound_over_V": 0.0003684799854007447,
+          "full_mass_low_norm_lower_over_V": 0.07372720333907029,
+          "identity_seam_control_frobenius_over_V": 1.5242768486072363e-08,
+          "m": 1.6744898834019203e-07,
+          "proved_remainder_operator_bound_over_V": 0.00018433868994355846,
+          "remainder_frobenius_over_V": 2.883136146492049e-09,
+          "zero_mode_scalar_magnitude": 0.07372720189750222
+        },
+        {
+          "A": -4.7987988138605005e-05,
+          "B": -0.2716001950934374,
+          "N": 96,
+          "b": 0.5652181456067527,
+          "control_operator_bound_over_V": 0.00018421532994980714,
+          "full_mass_low_norm_lower_over_V": 0.07376666863856574,
+          "identity_seam_control_frobenius_over_V": 3.81069252033156e-09,
+          "m": 4.186224708504801e-08,
+          "proved_remainder_operator_bound_over_V": 9.211999635018617e-05,
+          "remainder_frobenius_over_V": 7.218509123774197e-10,
+          "zero_mode_scalar_magnitude": 0.07376666827764028
+        }
+      ],
+      "kernel_source_polynomial": "m^2 + m(eta03-eta12) - eta0123",
+      "mass_to_threshold_exponent": "-15/8",
+      "quartic_saturation_at_m0": "-1 (pinned C and eta0,eta1,eta2,eta3 order)",
+      "quaternion_convention": "q=w I-i v.sigma; F^a=2 v_a",
+      "result": "PASS",
+      "scope": "actual compact-link source functions; no gauge average",
+      "uniform_lower_margin_at_N3": "817/135000"
+    }
+  },
+  "scope": "CPU finite checks. Analytic proofs, no gauge integration or GPU; no E07 completion."
+}

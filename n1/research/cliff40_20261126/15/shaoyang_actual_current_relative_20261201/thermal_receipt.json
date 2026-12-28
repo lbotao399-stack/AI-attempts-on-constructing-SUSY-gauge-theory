@@ -1,0 +1,242 @@
+{
+  "arithmetic": "fractions.Fraction",
+  "instances": 12,
+  "negative_controls": [
+    "one-cut squares equal but propagated B/G exceeds one",
+    "one ordered mixed term omitted changes G",
+    "second commutator exterior pair omitted changes Q",
+    "disjoint matching has large B/G yet positive R/G"
+  ],
+  "results": [
+    {
+      "B_over_G": "4722366482869645213697/1478173212540928",
+      "B_over_g0_c2": "281474959933441/16777216",
+      "N": 36,
+      "R_over_G": "1",
+      "a": "0",
+      "all_momentum_blocks": 46656,
+      "both_ordered_mixed_terms": true,
+      "c": "1",
+      "case": "disjoint",
+      "complete_commutator_identity": true,
+      "source_outputs": 4,
+      "source_ratios": [
+        "2",
+        "8"
+      ],
+      "strict_gram": true,
+      "t": 12
+    },
+    {
+      "B_over_G": "118059162071741130342425/42501321996598207578121",
+      "B_over_g0_c2": "281474959933441/101330996313457",
+      "N": 36,
+      "R_over_G": "-28334175246446470627334/42501321996598207578121",
+      "a": "3/5",
+      "all_momentum_blocks": 46656,
+      "both_ordered_mixed_terms": true,
+      "c": "4/5",
+      "case": "fixed",
+      "complete_commutator_identity": true,
+      "source_outputs": 4,
+      "source_ratios": [
+        "2",
+        "8"
+      ],
+      "strict_gram": true,
+      "t": 12
+    },
+    {
+      "B_over_G": "1329228154241245623799246592023724033/732981371032069554470553387008",
+      "B_over_g0_c2": "79228167236630820463205941249/23611830725498449690624",
+      "N": 36,
+      "R_over_G": "-79138691971612257285169985025/89475265018563178035956224",
+      "a": "8192/16777217",
+      "all_momentum_blocks": 46656,
+      "both_ordered_mixed_terms": true,
+      "c": "16777215/16777217",
+      "case": "moving",
+      "complete_commutator_identity": true,
+      "source_outputs": 4,
+      "source_ratios": [
+        "2",
+        "8"
+      ],
+      "strict_gram": true,
+      "t": 12
+    },
+    {
+      "B_over_G": "60446290980731458735309/4729466873970688",
+      "B_over_g0_c2": "4503599560261633/67108864",
+      "N": 39,
+      "R_over_G": "1",
+      "a": "0",
+      "all_momentum_blocks": 59319,
+      "both_ordered_mixed_terms": true,
+      "c": "1",
+      "case": "disjoint",
+      "complete_commutator_identity": true,
+      "source_outputs": 4,
+      "source_ratios": [
+        "2",
+        "8"
+      ],
+      "strict_gram": true,
+      "t": 13
+    },
+    {
+      "B_over_G": "1511157274518286468382725/544016694498053112148789",
+      "B_over_g0_c2": "112589989006540825/40532397116096521",
+      "N": 39,
+      "R_over_G": "-362677670212918768880846/544016694498053112148789",
+      "a": "3/5",
+      "all_momentum_blocks": 59319,
+      "both_ordered_mixed_terms": true,
+      "c": "4/5",
+      "case": "fixed",
+      "complete_commutator_identity": true,
+      "source_outputs": 4,
+      "source_ratios": [
+        "2",
+        "8"
+      ],
+      "strict_gram": true,
+      "t": 13
+    },
+    {
+      "B_over_G": "272225901649714672677659736975726136525/37525552299418537637688666750976",
+      "B_over_g0_c2": "20282409905883125327604612071425/1511157247496689039704064",
+      "N": 39,
+      "R_over_G": "-4054191603228662508292059580621/2290377947962557228862833664",
+      "a": "16384/67108865",
+      "all_momentum_blocks": 59319,
+      "both_ordered_mixed_terms": true,
+      "c": "67108863/67108865",
+      "case": "moving",
+      "complete_commutator_identity": true,
+      "source_outputs": 4,
+      "source_ratios": [
+        "2",
+        "8"
+      ],
+      "strict_gram": true,
+      "t": 13
+    },
+    {
+      "B_over_G": "79228162514264337593543950337/96847165628128165888",
+      "B_over_g0_c2": "18446744069414584321/4294967296",
+      "N": 48,
+      "R_over_G": "1",
+      "a": "0",
+      "all_momentum_blocks": 110592,
+      "both_ordered_mixed_terms": true,
+      "c": "1",
+      "case": "disjoint",
+      "complete_commutator_identity": true,
+      "source_outputs": 4,
+      "source_ratios": [
+        "2",
+        "8"
+      ],
+      "strict_gram": true,
+      "t": 16
+    },
+    {
+      "B_over_G": "1980704062856608439838598758425/713053464177933688391946207241",
+      "B_over_g0_c2": "18446744069414584321/6640827867738029425",
+      "N": 48,
+      "R_over_G": "-475368973536031375511213047814/713053464177933688391946207241",
+      "a": "3/5",
+      "all_momentum_blocks": 110592,
+      "both_ordered_mixed_terms": true,
+      "c": "4/5",
+      "case": "fixed",
+      "complete_commutator_identity": true,
+      "source_outputs": 4,
+      "source_ratios": [
+        "2",
+        "8"
+      ],
+      "strict_gram": true,
+      "t": 16
+    },
+    {
+      "B_over_G": "1461501638011467652124789922175743316195312402433/3147644345458083664839416831986481758208",
+      "B_over_g0_c2": "340282367000166625977638945029607129089/396140812460641223546937278464",
+      "N": 48,
+      "R_over_G": "-340258352379611068088350314224919732225/24014620555557889288630804687396864",
+      "a": "131072/4294967297",
+      "all_momentum_blocks": 110592,
+      "both_ordered_mixed_terms": true,
+      "c": "4294967295/4294967297",
+      "case": "moving",
+      "complete_commutator_identity": true,
+      "source_outputs": 4,
+      "source_ratios": [
+        "2",
+        "8"
+      ],
+      "strict_gram": true,
+      "t": 16
+    },
+    {
+      "B_over_G": "22300745198530623141535718272648361505980417/415947882714679768045016055808",
+      "B_over_g0_c2": "79228162514264056118567239681/281474976710656",
+      "N": 72,
+      "R_over_G": "1",
+      "a": "0",
+      "all_momentum_blocks": 373248,
+      "both_ordered_mixed_terms": true,
+      "c": "1",
+      "case": "disjoint",
+      "complete_commutator_identity": true,
+      "source_outputs": 4,
+      "source_ratios": [
+        "2",
+        "8"
+      ],
+      "strict_gram": true,
+      "t": 24
+    },
+    {
+      "B_over_G": "557518629963265578538392956816209037649510425/200706706786782263439944899330123973810716681",
+      "B_over_g0_c2": "79228162514264056118567239681/28522138505135240346669301105",
+      "N": 72,
+      "R_over_G": "-133804471191177083683090874759601448778989574/200706706786782263439944899330123973810716681",
+      "a": "3/5",
+      "all_momentum_blocks": 373248,
+      "both_ordered_mixed_terms": true,
+      "c": "4/5",
+      "case": "fixed",
+      "complete_commutator_identity": true,
+      "source_outputs": 4,
+      "source_ratios": [
+        "2",
+        "8"
+      ],
+      "strict_gram": true,
+      "t": 24
+    },
+    {
+      "B_over_G": "1766847064778396883786768274126746932604861014578149395370044034364997633/58063193390729299715996813654431894360382295667845688721408",
+      "B_over_g0_c2": "6277101735386703064580987953830807951820628374300517203969/111503725992652640338703505778623621149753344",
+      "N": 72,
+      "R_over_G": "-6277100004968694774966676616454760148898666816963004596225/1730418008289614311337376047802921961557337512607744",
+      "a": "33554432/281474976710657",
+      "all_momentum_blocks": 373248,
+      "both_ordered_mixed_terms": true,
+      "c": "281474976710655/281474976710657",
+      "case": "moving",
+      "complete_commutator_identity": true,
+      "source_outputs": 4,
+      "source_ratios": [
+        "2",
+        "8"
+      ],
+      "strict_gram": true,
+      "t": 24
+    }
+  ],
+  "scope": "auxiliary exact thermal matrices; no Wilson gauge integral or spectrum",
+  "status": "PASS"
+}

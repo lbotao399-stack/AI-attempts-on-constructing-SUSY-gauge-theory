@@ -1,0 +1,23 @@
+[
+  {
+    "commit": "f029481e684c69c9d0a0d69da4dccae9fedb08a9",
+    "path": "n1/research/cliff40_20261126/15/b08_bv_momentum_gram_20261129/momentum/complete_equal_momentum_thermal_gram.md",
+    "copy": "inputs/complete_equal_momentum_thermal_gram.md",
+    "git_blob": "a69b243eac19ed5cb2548cf3e544fff3d965c843",
+    "sha256": "f8550bc68d6c3fc7a3cb6c126202cf29576d6a678f057f6ad791d1f5f4843099"
+  },
+  {
+    "commit": "d2523fc3f19e31023578dde473d782831036443c",
+    "path": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/electric/complete_integrated_electric_row_bound.md",
+    "copy": "inputs/complete_integrated_electric_row_bound.md",
+    "git_blob": "dc04d453e8816a3b6be58b3c822d54a7319eec12",
+    "sha256": "d109f259a52b741dd905dd8298c7d98f9e38607b3f9e88cefd0fa0f7729086e9"
+  },
+  {
+    "commit": "890995fbbfb84c8b839ad648dcfa45799e28498f",
+    "path": "n1/research/cliff40_20261126/15/b08_bv_physical_margin_20261201/residual/actual_endpoint_margin_scope.md",
+    "copy": "inputs/actual_endpoint_margin_scope.md",
+    "git_blob": "ae5c563092c1f2215273a130033eee3608e1ebce",
+    "sha256": "b989b909019efbd41181545b434f5d08f877f439de1de65690e08ffe1359bfa7"
+  }
+]

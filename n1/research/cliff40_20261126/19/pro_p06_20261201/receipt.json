@@ -1,0 +1,346 @@
+{
+  "PR244_input": "d5487df77d2434604d7d8a68dbdada8283f0f48d",
+  "actual_wilson_kernel_contact": {
+    "beta": 4,
+    "certified_variance_greater_than": "1/16",
+    "meaning": "H_(tau^2) is not (H_tau)^2 on the trivial irrep.",
+    "scope": "Actual SU(2) Wilson one-link convolution contact, not full gauge-state sampling.",
+    "series_terms_each": 17,
+    "variance_lower": "2185452386265703481930070321563650204120349015046426322566609862772121319/29759009872017839211079711991505969028531638996596824378986518399579652060",
+    "variance_upper": "1512733025892087240550652712222036049615606457878206335151586581725374717/20598681231473372595422899750571195761466715060527953011161518524286305300"
+  },
+  "arithmetic": "Python standard-library Fraction; no floating arithmetic.",
+  "base": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+  "cutoff_envelope": {
+    "falling_factorial_deficit_checks": 128,
+    "physical_scaling_rows": [
+      {
+        "N": 2,
+        "a": "1/2",
+        "first_coefficient": 2304,
+        "local_radius_divided_by_a6": "1/144",
+        "local_safe_radius": "1/9216",
+        "q": 48,
+        "rank_six_clean_radius": "1/72",
+        "rank_six_smear_s": "1"
+      },
+      {
+        "N": 4,
+        "a": "1/4",
+        "first_coefficient": 147456,
+        "local_radius_divided_by_a6": "1/144",
+        "local_safe_radius": "1/589824",
+        "q": 384,
+        "rank_six_clean_radius": "1/72",
+        "rank_six_smear_s": "1"
+      },
+      {
+        "N": 8,
+        "a": "1/8",
+        "first_coefficient": 9437184,
+        "local_radius_divided_by_a6": "1/144",
+        "local_safe_radius": "1/37748736",
+        "q": 3072,
+        "rank_six_clean_radius": "1/72",
+        "rank_six_smear_s": "1"
+      },
+      {
+        "N": 16,
+        "a": "1/16",
+        "first_coefficient": 603979776,
+        "local_radius_divided_by_a6": "1/144",
+        "local_safe_radius": "1/2415919104",
+        "q": 24576,
+        "rank_six_clean_radius": "1/72",
+        "rank_six_smear_s": "1"
+      }
+    ],
+    "root_error_certificate": "1183/1350 < 1",
+    "scope": "Finite coefficient checks; all-q asymptotic proved in the note."
+  },
+  "environment": {
+    "gpu": false,
+    "python": "3.14.7"
+  },
+  "feature_negative_controls": {
+    "kernel_determinant": "-4",
+    "missing_opposite_row_column_ratio": "6/5",
+    "pointwise_kernel_sup": "1",
+    "pointwise_only_ratio": "1807/1791",
+    "positive_transfer_principal_minors": [
+      "1",
+      "99/100",
+      "99/500"
+    ],
+    "scope": "Auxiliary countercontrols; no Wilson-state realization claimed."
+  },
+  "frozen_rubric": "b1ad828db63243a62941cc7416fe970710ffc654",
+  "limitations": [
+    "Finite checks do not prove the analytic gauge integral bound or cutoff uniformity.",
+    "No GPU, gauge sampling, continuum extrapolation, tuned trajectory or Lean build.",
+    "The periodic fixture is a boundary negative control, not the theorem's measure.",
+    "The full source class remains smaller than frozen C14."
+  ],
+  "noncommuting_rank_six_kernel": {
+    "Gram_eigenvalues": [
+      "236/575",
+      "236/575",
+      "284/575",
+      "236/575",
+      "236/575",
+      "284/575"
+    ],
+    "LL_transpose": "I_6",
+    "all_elementary_coefficients": [
+      "1",
+      "1512/575",
+      "951024/330625",
+      "318528256/190109375",
+      "59919093504/109312890625",
+      "6002613676032/62854912109375",
+      "250198494416896/36141574462890625"
+    ],
+    "ambient_coherent_dimension": 12,
+    "kernel_commutes_with_B": false,
+    "saturated_coefficient": "250198494416896/36141574462890625",
+    "scope": "Auxiliary noncommuting row/kernel algebra; not a gauge ensemble.",
+    "source_rank": 6
+  },
+  "ordered_extra_time_words": {
+    "gaps": [
+      [
+        1,
+        2,
+        1,
+        1
+      ],
+      [
+        2,
+        1,
+        1,
+        2
+      ],
+      [
+        1,
+        1,
+        3,
+        1
+      ],
+      [
+        2,
+        3,
+        2,
+        1
+      ]
+    ],
+    "ordered_ratios": [
+      "10/41",
+      "41/161",
+      "87/322",
+      "521/2207"
+    ],
+    "scope": "Auxiliary noncommuting positive-transfer identities.",
+    "wrong_time_order_ratio": "14/41"
+  },
+  "passed": true,
+  "sharp_source_radius": {
+    "clean_disk_margin": "393331243/967458816",
+    "clean_inverse_bound": "5/2",
+    "clean_normalized_word_bound": "4 B",
+    "coefficients": [
+      1,
+      36,
+      450,
+      2400,
+      5400,
+      4320,
+      720
+    ],
+    "edge_disk_margin": "65631067/10779215329",
+    "values": {
+      "46": "1196815717/592143556",
+      "47": "21492799591/10779215329",
+      "64": "7223466925/4294967296",
+      "72": "1541586389/967458816"
+    }
+  },
+  "source_dependent_quotient": {
+    "degrees_checked": 19,
+    "literal_spectator_budget": 12,
+    "nonzero_degree_7_response": "-603963/128",
+    "normalized_first_response": "-3/2",
+    "partial_absolute_norm": "979500842962055747578009809124266559/324097793774619042241126797901037568",
+    "quotient_coefficients": [
+      "3",
+      "-3/2",
+      "-27/4",
+      "297/8",
+      "-1557/16",
+      "1917/32",
+      "51273/64",
+      "-603963/128",
+      "3787803/256",
+      "-11000043/512",
+      "-60564267/1024",
+      "1120069377/2048",
+      "-8694773037/4096",
+      "38039627997/8192",
+      "4896267993/16384",
+      "-1764408925683/32768",
+      "17717167072323/65536",
+      "-100536092675163/131072",
+      "222719908776453/262144"
+    ],
+    "radius": "1/72",
+    "raw_first_response": "30",
+    "scope": "Exact quotient coefficients, not an infinite-series proof."
+  },
+  "source_hashes": [
+    {
+      "bytes": 4800,
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "git_blob": "f09252b7a1c1360df61453a508846a3ccd033fe7",
+      "path": "AGENTS.md",
+      "sha256": "d2dfa4dfbbb3381c0780b749884c458cca93f1e9cee34e87f80e9e3b2cecf8a1"
+    },
+    {
+      "bytes": 31875,
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "git_blob": "8fa61d8782ccc00b201f72f8fb8697e94383d8c1",
+      "path": "COORDINATION.md",
+      "sha256": "47fdc8f76caa495d7542ede060a775b0cea336ab2442bdd7ee13d13f8a1bacd0"
+    },
+    {
+      "bytes": 8597,
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "git_blob": "102277df991646e9e8250bd7e91bef2d744495a8",
+      "path": "CONTRIBUTING.md",
+      "sha256": "b3cd92929bb2d24d283c59eb71f2361af80d69e65a714b1aa255ff2ee6fa1f17"
+    },
+    {
+      "bytes": 2605,
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "git_blob": "5efce59c0aca3b59c59d8708c23d299310c2145a",
+      "path": "n1/AGENTS.md",
+      "sha256": "70861fffc481c9ec5d34b57e9c88fc104ea01758cc621043b66a16cb5b3151ba"
+    },
+    {
+      "bytes": 23939,
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "git_blob": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "path": "n1/research/stage25_20261124/source_transfer_theorem.md",
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3"
+    },
+    {
+      "bytes": 5928,
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "git_blob": "1780c69810db0604397d22f39489938ac14019f0",
+      "path": "n1/research/continuum_20261124/verify_all_slabs.py",
+      "sha256": "d7c319f9cebfe0cdf4f5cf5adfe4e410971fef4871ddf04d35633c6e9273a1da"
+    },
+    {
+      "bytes": 15251,
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "git_blob": "91f50ab3b1ba57f35e02bda2ca5e8f23baaf2db9",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/proof.md",
+      "sha256": "8d48a3edec183429c497e453ea0265a51586eef38d75eb5a9dcf188a343c2879"
+    },
+    {
+      "bytes": 19112,
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "git_blob": "e6b20fe67c6b3eb77cd533cd5a42bbae62d88544",
+      "path": "n1/research/intrinsic_covariance_20261125/local_mass_sources.md",
+      "sha256": "64878b8b104f2fb50bb86ee2108def0a451ca90deca360361dc779c6c8ca8119"
+    },
+    {
+      "bytes": 26257,
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "git_blob": "466f50ed4cc3d8a4df22689d18b2f76f1f62ad04",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/bilocal_sources/spatial_kernel_sources.md",
+      "sha256": "e643b134cc6a5cffabf911cf457559750f7f6eb549da09f2b4000d1f45e499aa"
+    },
+    {
+      "bytes": 17273,
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "bytes": 7860,
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "git_blob": "b89102927b731a2b1eb462f665d46fb4d92b6e9b",
+      "path": "n1/research/stage45_wilson_signed_magnetic_20261128/signed_two_slice_polynomial_marks.md",
+      "sha256": "9c3c2cadcb0f911b881b303efa23bd10124ef4e1f9ec70fef96e7b230d589e1a"
+    },
+    {
+      "bytes": 17490,
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "git_blob": "1e8b1743f539f2544b321ad2c0f8c64ad5214f7d",
+      "path": "n1/research/stage45_wilson_signed_magnetic_20261128/signed_closed_flux_capping.md",
+      "sha256": "969436bb14df4e398c2ff52e964adc4dda23e19fa6f9de62b38dcfbf3feb1b57"
+    },
+    {
+      "bytes": 12138,
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "git_blob": "1b086f58f412c3fd5624c925aaa4f2892d3da0f6",
+      "path": "n1/research/stage45_wilson_signed_magnetic_20261128/signed_electric_exponential_mark.md",
+      "sha256": "6284ec5194dbc6fda6788b9683106d1adaedc77fea643bad5850b44856d8b153"
+    },
+    {
+      "bytes": 9187,
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "git_blob": "6c1d2f07439ce40f4d6e6554424ad6ce254879bb",
+      "path": "n1/research/stage45_wilson_signed_magnetic_20261128/signed_uncut_electric_source_words.md",
+      "sha256": "b6b0c73fbd6f78669599433adeaa666506cbf2a4ce615af836180383dc643324"
+    },
+    {
+      "bytes": 6413,
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "git_blob": "b981d0fe403b9a831025f3e7d7a07bff9dde1edd",
+      "path": "n1/research/shaoyang-verified-evidence-20261126/C14/c14_original_temporal_plaquette_kinetic_mark.md",
+      "sha256": "8e30a4acbab02d4613227f9f0f6097a72dc6c5c59e99debbabbbd074def38f0e"
+    },
+    {
+      "bytes": 9190,
+      "commit": "d5487df77d2434604d7d8a68dbdada8283f0f48d",
+      "git_blob": "1afba03612b23584f41f7e912caa9bbf14a9f9bb",
+      "path": "n1/research/cliff40_20261126/19/proof.md",
+      "sha256": "10f73f55bcedba84824f5e4a78889afe9ef6c52c7675d45176c5f88fe64a88c7"
+    },
+    {
+      "bytes": 1179719,
+      "commit": "b1ad828db63243a62941cc7416fe970710ffc654",
+      "git_blob": "e4de9bd123cb27b6aa89fdc5f597a5df0b913d74",
+      "path": "n1/milestones/ledger.json",
+      "sha256": "79a312a4e18ad644d04fbc11f65fcf5c9cbecb44c9f1b7d031d22304ad8a51a7"
+    }
+  ],
+  "task": "SUSY Pro P06 / cliff40-19 / C14",
+  "two_time_original_pfaffian": {
+    "AP_coefficients_checked": 49,
+    "AP_vacuum": "64",
+    "bilocal_coefficients_k0_to_k7": [
+      "1",
+      "21/2",
+      "195/4",
+      "945/8",
+      "585/4",
+      "315/4",
+      "45/4",
+      "0"
+    ],
+    "coherent_modes_each_slice": 6,
+    "complete_mass_coefficients_checked": 98,
+    "majorana_dimension": 24,
+    "naive_mapped_power_degree_2": "84",
+    "naive_mapped_power_degree_7": "354487187/960",
+    "periodic_boundary_control": {
+      "scope": "Boundary/saturation negative control outside AP theorem.",
+      "unnormalized_bilocal_saturation": "720",
+      "vacuum": "0"
+    },
+    "pfaffian_grid_evaluations": 98,
+    "scope": "Exact fixed-background original Wilson algebra, not a gauge integral."
+  }
+}

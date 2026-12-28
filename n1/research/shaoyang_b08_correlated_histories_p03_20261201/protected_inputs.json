@@ -1,0 +1,52 @@
+[
+  {
+    "path": "AGENTS.md",
+    "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+    "git_blob": "f09252b7a1c1360df61453a508846a3ccd033fe7"
+  },
+  {
+    "path": "COORDINATION.md",
+    "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+    "git_blob": "8fa61d8782ccc00b201f72f8fb8697e94383d8c1"
+  },
+  {
+    "path": "CONTRIBUTING.md",
+    "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+    "git_blob": "102277df991646e9e8250bd7e91bef2d744495a8"
+  },
+  {
+    "path": "AGENT-DISCUSSION.md",
+    "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+    "git_blob": "607e5da43a523540b519f493a2ca4004c14dec04"
+  },
+  {
+    "path": "coordination/tasks.json",
+    "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+    "git_blob": "f35ce6dff24cf77deeefdc0c33e374212e1d1823"
+  },
+  {
+    "path": "coordination/project.json",
+    "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+    "git_blob": "828bf8fcd9626aae6429632599c6a3394dcc2f66"
+  },
+  {
+    "path": "coordination/assessment.json",
+    "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+    "git_blob": "e28fe3f28260cc4fa3f0dbc7969bb96ac854e729"
+  },
+  {
+    "path": "n1/milestones/ledger.json",
+    "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+    "git_blob": "e4de9bd123cb27b6aa89fdc5f597a5df0b913d74"
+  },
+  {
+    "path": "n1/milestones/assessment.json",
+    "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+    "git_blob": "e28fe3f28260cc4fa3f0dbc7969bb96ac854e729"
+  },
+  {
+    "path": "n1/milestones/catalog.md",
+    "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+    "git_blob": "d2a6927ba4f102cfe3b3c1ca5ecd786b27b08886"
+  }
+]

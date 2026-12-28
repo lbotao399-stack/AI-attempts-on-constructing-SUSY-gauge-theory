@@ -1,0 +1,26 @@
+START ActualNativePathPerturb
+'XuGap.ActualNativePathPerturb.gridPath_perturb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativePathPerturb.gridPath_plaquette_perturb' depends on axioms: [propext, Classical.choice, Quot.sound]
+b692fea4953fa5feaea63ab7e0bf3538634be1241e8e8da044e9724030c70eb1  XuGap/ActualNativePathPerturb.lean
+START ActualNativeOrderPerturb
+'XuGap.ActualNativeOrderPerturb.orderTransport_perturb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeOrderPerturb.physicalOrderTransport_perturb' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+150b701bbf0e1d8b1592fd0df92a64725bbbf061700bd73d7155ad1d102de03f  XuGap/ActualNativeOrderPerturb.lean
+'XuGap.ActualNativeSignPerturb.physicalSignKernel_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeSignPerturb.physicalSignKernel_perturb_row' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualNativeSignPerturb.physicalSignKernel_perturb_col' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualNativeSignPerturb.actualSignMatrix_perturb' depends on axioms: [propext, Classical.choice, Quot.sound]
+7e897fb4f723437f4b263b9956239c1b3ee344454a4946a932fd9d517f5dba47  XuGap/ActualNativeSignPerturb.lean
+START ActualNativeBandPerturb
+'XuGap.ActualNativeBandPerturb.actualBand_sign_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeBandPerturb.actualBand_sign_diff_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+3a75c36f1d6b7fe72d961a0b24e3a6025d9939feb3a08594edfbc09e03500897  XuGap/ActualNativeBandPerturb.lean
+START ActualNativeBandPatchEnergy
+'XuGap.ActualNativeBandPatchEnergy.actualBand_perturb_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+70b74c58cf74958482eb7c0ec57ea187add950267cf282496576641132125b91  XuGap/ActualNativeBandPatchEnergy.lean

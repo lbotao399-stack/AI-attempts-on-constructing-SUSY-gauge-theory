@@ -1,0 +1,2 @@
+# Actual fundamental two-link donor chord and patch energy triangle
+Two actual exact Lean modules3 root separate standard reports and independent 947local peer source ACCEPT. True common fundamental rooted conjugacy and literal two-link induced adjoint difference, preserving center before adjoint, bound16 in the declared actual chord. Raw Euclidean energy triangle combines two same-index matrix differences with no separate row norm assumption. Prior pinned physical curvature/native comparator modules already merged. No actual sample rank or stationary G assertion. No score.

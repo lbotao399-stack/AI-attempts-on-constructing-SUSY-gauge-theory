@@ -6,7 +6,7 @@ Shaoyang Guo (guoshaoyang-pku) operated GPT-6.3 Astra for the derivation, Lean p
 
 ## From one physical field to ordinary small energies
 
-Take a single `ContinuumSector` $X$ and a nonempty finite family of its field labels $a_j$. Let $A_j(E)$ denote the physical point form at the origin compressed on both sides to the closed energy band $[0,E]$. With the hypotheses below, [`regular_tensor`](RegularTensor.lean#L33) proves that for every $\delta>0$ and every sufficiently small positive $E$,
+Take a single `ContinuumSector` $X$ and a nonempty finite family of its field labels $a_j$. Let $A_j(E)$ denote the physical point form at the origin compressed on both sides to the closed energy band $[0,E]$. With the hypotheses below, [`tail_tensor`](SquareTensor.lean#L52) proves that for every $\delta>0$ and every sufficiently small positive $E$,
 $$
     \max_j\|A_j(E)\|\le \delta E^5 .
 $$
@@ -14,7 +14,26 @@ The threshold applies to every component at once. None of the labels needs to be
 
 * For each component assume [`FifthBound`](FieldPair.lean#L26), a bound $\|A_j(E)\|\le C_j E^5$ near zero.
 * Assume the original compact-test `WardLocality` and [conjugate vacuum decay](CanonicalAverage.lean#L22) $\|A_j(E)^*\Omega\|=o(E^5)$. This is a hypothesis on one vector per label.
-* For each component and every strictly increasing selection $u$ of dyadic indices, put $e_i=2^{-u(i)}$. [DyadicRegular](RegularTensor.lean#L19) asks for **one** ultrafilter containing all tails on that selection. For every Schwartz test supported inside a diamond of radius $0<\eta\le1$, both native rows of the resulting field pair must satisfy [EnergyRegular](../mass_gap_formal_20261227/XuGap/GraphScale.lean#L26). This is an order-one energy bound for each iterated commutator, including order zero. Its constants may depend on the row, test and derivative order.
+* Use one [equal-cutoff bound](SquareTensor.lean#L31) on the original smear for each label. Put $e_i=2^{-i}$ and $f_i(x)=e_i^{-1} f(e_i x)$. For every Schwartz test $f$ with closed support inside the open unit diamond, require a constant $A_f\ge0$ such that for each positive integer $n$ and all sufficiently large $i$,
+$$
+  \left\|P_{e_i n}\,\operatorname{smear}(a_j,f_i)\,P_{e_i n}\right\|\le A_f(1+n).
+$$
+The threshold in $i$ may depend on $f$, the label and $n$. The same $A_f$ works for every $n$ at a given label. This bound is a separate physical input. Polynomial growth of the point field alone gives no such step in this argument.
+
+[`square_tensor`](SquareTensor.lean#L46) also accepts a weaker selection condition. For each strictly increasing sequence of dyadic indices one may choose a single ultrafilter containing the tails of the index set. It must work for all the tests and integers for this label. The displayed bound then need only hold on a member of that ultrafilter, which may vary with $f,n$. [`regular_tensor`](RegularTensor.lean#L33) remains available with a direct bound on the two native rows.
+
+### From one square to both rows
+
+[PhysicalSquares](PhysicalSquares.lean#L26) identifies the displayed measurement with the sampled square on that band. Nesting recovers all rectangular compressions inside it. For a window with index $j>0$ the projection is $P_{e_i(j+2)}-P_{e_i j}$. At $j=0$ it is the entire $P_{2e_i}$, including the zero-energy subspace.
+
+Let $B_{jk}(f)$ be the resulting rectangle between windows $j,k$ at a fixed scale. [ScreenOrder](ScreenOrder.lean#L22) integrates the actual time translation by parts and obtains
+$$
+  (1+|j-k|)\|B_{jk}(f)\|\le
+    3\|B_{jk}(f)\|+2\|B_{jk}(\tfrac12\partial_0 f)\|.
+$$
+The derivative has the same support bound. Iteration in [LinearWindows](LinearWindows.lean#L21) gives a numerator linear in $1+j+k$ and any inverse power of $1+|j-k|$. Exponent three suffices for the existing row and column summation. At every finite step only finitely many sets of indices need to be intersected.
+
+[ScaledClock](ScaledClock.lean#L19) and [RectangleTime](RectangleTime.lean#L20) identify the actual energy commutator on both band edges. [SquarePair](SquarePair.lean#L35) takes the adjoint of the same sampled square at the conjugate test and reverses the two cutoffs. Consequently [SquareRegular](SquareRegular.lean#L20) supplies both order-one bounds and their iterated time commutators on the native smooth domain. No separate physical inequality is required for the conjugate label.
 
 ### Constructing the local measurements
 
@@ -36,7 +55,7 @@ For a test $f$ in the diamond, take the actual field at $e_i^{-1}f(e_i x)$ and i
 
 If convergence on the full dyadic sequence failed, there would be a strictly increasing selection on which the ratio stayed above some positive number everywhere. No ultrafilter on that selection could give zero. [DyadicLimit](DyadicLimit.lean) then places $E$ below a dyadic scale $d$ with $d\le 2E$. Nesting gives $\|A_j(E)\|\le\|A_j(d)\|$ and the denominator costs at most $2^5$. An alternative lemma accepts all cofinal ultrafilters on the original dyadic sequence.
 
-The fifth-power argument remains conditional on the original field estimates, Ward locality and the stated native order-one energy bounds. It does not supply a microscopic continuum sector or establish H1.
+The fifth-power argument remains conditional on the original field estimates, Ward locality and the stated order-one estimate on the physical smears. The normalization here is the one for a fifth-power point bound in [Xu, Appendix D.3](https://arxiv.org/html/2612.20720v2#A4.SS3). The [odd curl argument](../mass_gap_20261227/gap_curl_locality_dec27.md) uses a different exponent $9/2$. It does not supply a microscopic continuum sector or establish H1.
 
 ## The two underlying transfer arguments
 

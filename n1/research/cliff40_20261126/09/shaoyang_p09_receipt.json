@@ -1,0 +1,71 @@
+{
+  "schema": "shaoyang-p09-exact-receipt-1",
+  "executed_utc": "2026-11-30T18:22:36.607006+00:00",
+  "device": "MacBook-Pro-3.local via authorized RDC",
+  "python": "3.14.7",
+  "base_main": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+  "checks": [
+    {
+      "command": "python3 -I -B n1/research/cliff40_20261126/09/shaoyang_p09_verify_thermal.py",
+      "exit_code": 0,
+      "stdout": "{\n  \"status\": \"PASS\",\n  \"cases\": [\n    {\n      \"fine_temporal_period\": 18,\n      \"final_temporal_period\": 2,\n      \"L\": 3,\n      \"mass\": \"0\",\n      \"contact_difference_diagonal\": \"1/3\",\n      \"matrix_difference_nonzero\": true,\n      \"seam_and_block_composition\": \"exact\",\n      \"gamma0_partner_transpose\": \"exact\",\n      \"Pfaffian_scalar_normalization\": \"exact\",\n      \"original_fine_source_matrix_contacts\": \"exact\",\n      \"d2\": [\n        [\n          \"1\",\n          \"1\"\n        ],\n        [\n          \"-1\",\n          \"1\"\n        ]\n      ],\n      \"reset\": [\n        [\n          \"3/5\",\n          \"9/5\"\n        ],\n        [\n          \"-9/5\",\n          \"3/5\"\n        ]\n      ],\n      \"projected_covariance\": [\n        [\n          \"1/2\",\n          \"-9/2\"\n        ],\n        [\n          \"9/2\",\n          \"1/2\"\n        ]\n      ],\n      \"body_seq\": \"1\",\n      \"body_reset\": \"15625/531441\",\n      \"original_fine_source_contact_center_seq\": \"56/81\",\n      \"original_fine_source_contact_center_reset\": \"74/135\",\n      \"original_mixed_fine_center_final_center_seq\": \"5/9\",\n      \"original_mixed_fine_center_final_center_reset\": \"14/15\"\n    },\n    {\n      \"fine_temporal_period\": 36,\n      \"final_temporal_period\": 4,\n      \"L\": 3,\n      \"mass\": \"0\",\n      \"contact_difference_diagonal\": \"1/3\",\n      \"matrix_difference_nonzero\": true,\n      \"seam_and_block_composition\": \"exact\",\n      \"gamma0_partner_transpose\": \"exact\",\n      \"Pfaffian_scalar_normalization\": \"exact\",\n      \"original_fine_source_matrix_contacts\": \"exact\",\n      \"d2\": [\n        [\n          \"1\",\n          \"0\",\n          \"0\",\n          \"1\"\n        ],\n        [\n          \"-1\",\n          \"1\",\n          \"0\",\n          \"0\"\n        ],\n        [\n          \"0\",\n          \"-1\",\n          \"1\",\n          \"0\"\n        ],\n        [\n          \"0\",\n          \"0\",\n          \"-1\",\n          \"1\"\n        ]\n      ],\n      \"reset\": [\n        [\n          \"21/17\",\n          \"9/17\",\n          \"-18/17\",\n          \"36/17\"\n        ],\n        [\n          \"-36/17\",\n          \"21/17\",\n          \"9/17\",\n          \"-18/17\"\n        ],\n        [\n          \"18/17\",\n          \"-36/17\",\n          \"21/17\",\n          \"9/17\"\n        ],\n        [\n          \"-9/17\",\n          \"18/17\",\n          \"-36/17\",\n          \"21/17\"\n        ]\n      ],\n      \"projected_covariance\": [\n        [\n          \"1/2\",\n          \"-9/2\",\n          \"-9/2\",\n          \"-9/2\"\n        ],\n        [\n          \"9/2\",\n          \"1/2\",\n          \"-9/2\",\n          \"-9/2\"\n        ],\n        [\n          \"9/2\",\n          \"9/2\",\n          \"1/2\",\n          \"-9/2\"\n        ],\n        [\n          \"9/2\",\n          \"9/2\",\n          \"9/2\",\n          \"1/2\"\n        ]\n      ],\n      \"body_seq\": \"1\",\n      \"body_reset\": \"24137569/282429536481\",\n      \"original_fine_source_contact_center_seq\": \"56/81\",\n      \"original_fine_source_contact_center_reset\": \"248/459\",\n      \"original_mixed_fine_center_final_center_seq\": \"5/9\",\n      \"original_mixed_fine_center_final_center_reset\": \"44/51\"\n    },\n    {\n      \"fine_temporal_period\": 36,\n      \"final_temporal_period\": 4,\n      \"L\": 3,\n      \"mass\": \"1/58320\",\n      \"contact_difference_diagonal\": \"1/3\",\n      \"matrix_difference_nonzero\": true,\n      \"seam_and_block_composition\": \"exact\",\n      \"gamma0_partner_transpose\": \"exact\",\n      \"Pfaffian_scalar_normalization\": \"exact\",\n      \"original_fine_source_matrix_contacts\": \"exact\"\n    }\n  ],\n  \"non_scalar_contact\": {\n    \"literal_4d_path_offsets\": 81,\n    \"G\": [\n      [\n        \"10391/10935\",\n        \"136/10935\",\n        \"136/10935\"\n      ],\n      [\n        \"136/10935\",\n        \"2119/2187\",\n        \"272/10935\"\n      ],\n      [\n        \"136/10935\",\n        \"272/10935\",\n        \"2119/2187\"\n      ]\n    ],\n    \"mixed_color_contact_coefficient\": \"136/98415\",\n    \"scalarized_negative_control\": \"detected\",\n    \"full_contact_nonzero_coefficients\": 400,\n    \"exact_unequal_weight_minor_checks\": 3\n  },\n  \"scope\": \"finite exact thermal flat Wilson spatial-constant sector; no gauge integral\"\n}\n",
+      "stderr": "",
+      "file_sha256": "41c5786f81ecf258c1956b2a633f7c1c9bfd0de6221f8c539df44d7cb0627771"
+    },
+    {
+      "command": "python3 -I -B n1/research/cliff40_20261126/09/shaoyang_p09_verify_intake.py",
+      "exit_code": 0,
+      "stdout": "{\n  \"status\": \"PASS\",\n  \"exact_minor_price_cases\": 20,\n  \"saturated_operator_norm_cases\": 20,\n  \"fourier_conjugacy_basis_cases\": 16,\n  \"full_twelve_coordinate_fourier_and_contact\": true,\n  \"flat_L3_uniform_unit_radius_price\": \"4096/729\",\n  \"flat_contact_residual_price\": \"3367/729\",\n  \"even_cross_factor_contact\": \"1/3\",\n  \"pointwise_norm_example\": \"267289/59049\",\n  \"coefficientwise_sup_norm_example\": \"1255303/236196\",\n  \"negative_controls\": [\n    \"drop full contact to scalar\",\n    \"contract even factors separately\",\n    \"replace sum of suprema by supremum of norm\",\n    \"omit squarefree jet subset multiplicities\"\n  ],\n  \"scope\": \"exact finite exterior and contraction-matrix algebra; no physical Haar integral or full Intake\"\n}\n",
+      "stderr": "",
+      "file_sha256": "56d45d99059d465149d30f1147c69869748541d8b17d1af107bc733caf3205bc"
+    },
+    {
+      "command": "python3 -I -B docs/maintenance/research_index.py",
+      "exit_code": 0,
+      "stdout": "wrote n1/research/INDEX.md 104 directories\n",
+      "stderr": ""
+    },
+    {
+      "command": "python3 -I -B coordination/manage.py check",
+      "exit_code": 0,
+      "stdout": "Coordination check passed: 39 tasks, 21 PR snapshots, pinned assessment intact. No scientific proof certification.\n",
+      "stderr": ""
+    },
+    {
+      "command": "python3 -I -B n1/milestones/manage.py check",
+      "exit_code": 0,
+      "stdout": "{\"valid\": true, \"milestones\": 75, \"total_points\": 100, \"route_scores\": {\"native_original\": 25, \"native_corners\": 26, \"wilson_majorana\": 40}, \"main_only_route_scores\": {\"native_original\": 20, \"native_corners\": 21, \"wilson_majorana\": 0}, \"headline\": 40, \"cross_route_coverage\": 40}\n",
+      "stderr": ""
+    },
+    {
+      "command": "git diff --check",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": "python3 -I -B docs/maintenance/research_index.py",
+      "exit_code": 0,
+      "stdout": "wrote n1/research/INDEX.md 104 directories\n",
+      "stderr": "",
+      "phase": "final six-file packet"
+    },
+    {
+      "command": "python3 -I -B coordination/manage.py check",
+      "exit_code": 0,
+      "stdout": "Coordination check passed: 39 tasks, 21 PR snapshots, pinned assessment intact. No scientific proof certification.\n",
+      "stderr": "",
+      "phase": "final six-file packet"
+    },
+    {
+      "command": "python3 -I -B n1/milestones/manage.py check",
+      "exit_code": 0,
+      "stdout": "{\"valid\": true, \"milestones\": 75, \"total_points\": 100, \"route_scores\": {\"native_original\": 25, \"native_corners\": 26, \"wilson_majorana\": 40}, \"main_only_route_scores\": {\"native_original\": 20, \"native_corners\": 21, \"wilson_majorana\": 0}, \"headline\": 40, \"cross_route_coverage\": 40}\n",
+      "stderr": "",
+      "phase": "final six-file packet"
+    }
+  ],
+  "scope": "Exact finite rational CPU checks and repository metadata checks; no GPU, Haar quadrature, Lean build, interacting or multiscale closure.",
+  "status": "PASS",
+  "reviewed_scientific_bytes_match": true
+}

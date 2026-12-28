@@ -1,0 +1,24 @@
+{
+  "arithmetic": "Gaussian integers and exact rational polynomials",
+  "boundary_probe_labels": 32,
+  "clifford_relations": 16,
+  "negative_controls": [
+    "dropping compensating term leaves a false positive",
+    "same-sign addition does not cancel"
+  ],
+  "ordered_layer_history_pairs": 1024,
+  "original_gauge_integrals_evaluated": 0,
+  "original_readout_swap_checks": 64,
+  "physical_endpoint_signs_certified": 0,
+  "positive_interval_algebra_fixtures": 9,
+  "rates_in_mu": {
+    "kappa": "-1/3",
+    "numerator_error": "-4/3",
+    "positive_cancelling_pair": "-2/3",
+    "projected_EE_derivative": "-1/3",
+    "source_error": "-1"
+  },
+  "scope": "exact finite identities only; physical positivity/rates use separately pinned analytic theorem",
+  "source_clifford_entries": 96,
+  "status": "pass"
+}

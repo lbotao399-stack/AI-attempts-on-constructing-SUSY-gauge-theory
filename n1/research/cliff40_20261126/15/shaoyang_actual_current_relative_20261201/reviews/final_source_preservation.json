@@ -1,0 +1,167 @@
+{
+  "science_commit": "34f80249feb4d49c98b587da8f8b43e78c635440",
+  "science_tree": "b6e09ec23d0814ef51d578c9f142f048ee0d5eee",
+  "base_main": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+  "source_bindings_checked": 26,
+  "bindings": [
+    {
+      "kind": "copied_sources",
+      "source": "n1/research/cliff40_20261126/15/shaoyang_thermal_midband_20261201/README.md",
+      "blob": "f7124da916572b87c71cf675accab15ec09e03d8",
+      "pass": true
+    },
+    {
+      "kind": "copied_sources",
+      "source": "n1/research/cliff40_20261126/15/shaoyang_thermal_midband_20261201/verify.py",
+      "blob": "5cc71413f96a7d5938e985c1f7779998ba96a435",
+      "pass": true
+    },
+    {
+      "kind": "copied_sources",
+      "source": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/electric/complete_integrated_electric_row_bound.md",
+      "blob": "dc04d453e8816a3b6be58b3c822d54a7319eec12",
+      "pass": true
+    },
+    {
+      "kind": "copied_sources",
+      "source": "n1/research/cliff40_20261126/15/b08_bv_physical_margin_20261201/residual/actual_endpoint_margin_scope.md",
+      "blob": "ae5c563092c1f2215273a130033eee3608e1ebce",
+      "pass": true
+    },
+    {
+      "kind": "copied_sources",
+      "source": "n1/research/cliff40_20261126/15/b08_bv_physical_margin_20261201/residual/verify_actual_margin_scope.py",
+      "blob": "e29821fbbcbc095b3c994d9a66e334be5997ed9f",
+      "pass": true
+    },
+    {
+      "kind": "copied_sources",
+      "source": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/electric/inputs/current_and_ward.md",
+      "blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "pass": true
+    },
+    {
+      "kind": "copied_sources",
+      "source": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/signed/inputs/original_condition.md",
+      "blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "pass": true
+    },
+    {
+      "kind": "copied_sources",
+      "source": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/signed/inputs/current_and_ward.md",
+      "blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "pass": true
+    },
+    {
+      "kind": "copied_sources",
+      "source": "n1/research/cliff40_20261126/15/b08_bv_physical_margin_20261201/signed/verify_complete_ward_clover_cancellation.py",
+      "blob": "9adb6b1ef07cc5ded967fbaad422eb82919d5941",
+      "pass": true
+    },
+    {
+      "kind": "copied_sources",
+      "source": "n1/research/cliff40_20261126/15/shaoyang_thermal_midband_20261201/sources.json",
+      "blob": "85b1027778dd14263e972a078d72c217d8480363",
+      "pass": true
+    },
+    {
+      "kind": "copied_sources",
+      "source": "n1/research/cliff40_20261126/15/shaoyang_thermal_midband_20261201/inputs/complete_equal_momentum_thermal_gram.md",
+      "blob": "a69b243eac19ed5cb2548cf3e544fff3d965c843",
+      "pass": true
+    },
+    {
+      "kind": "copied_sources",
+      "source": "n1/research/cliff40_20261126/15/shaoyang_thermal_midband_20261201/inputs/complete_integrated_electric_row_bound.md",
+      "blob": "dc04d453e8816a3b6be58b3c822d54a7319eec12",
+      "pass": true
+    },
+    {
+      "kind": "copied_sources",
+      "source": "n1/research/cliff40_20261126/15/shaoyang_thermal_midband_20261201/inputs/actual_endpoint_margin_scope.md",
+      "blob": "ae5c563092c1f2215273a130033eee3608e1ebce",
+      "pass": true
+    },
+    {
+      "kind": "reference_only_sources",
+      "source": "n1/research/cliff40_20261126/15/b08_actual_signal_20261128/source_norm/actual_source_relative_boundary.md",
+      "blob": "581a54c6862332bd73c9f1849ca862529f1813e8",
+      "pass": true
+    },
+    {
+      "kind": "reference_only_sources",
+      "source": "n1/research/cliff40_20261126/15/b08_local_current_control_20261128/physical_current/conditioning_attempt.md",
+      "blob": "9d676b3f6e9ced5fc88dce128b0e6fb7755a3842",
+      "pass": true
+    },
+    {
+      "kind": "reference_only_sources",
+      "source": "n1/research/cliff40_20261126/15/b08_ordered_current_20261129/review_source_frame.md",
+      "blob": "45179300097191a2e9c5da439db77a7fb2785876",
+      "pass": true
+    },
+    {
+      "kind": "reference_only_sources",
+      "source": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/curvature_only_wilson_independent_review.md",
+      "blob": "398981581ddc29c0386e0a3575b0aa6d6e551d91",
+      "pass": true
+    },
+    {
+      "kind": "reference_only_sources",
+      "source": "n1/research/cliff40_20261126/15/b08_bv_two_gap_20261129/commutator/full_density_propagated_commutators.md",
+      "blob": "ca97373e724a2bead27d964a000bae8f461e9b54",
+      "pass": true
+    },
+    {
+      "kind": "governance_sources",
+      "source": "AGENTS.md",
+      "blob": "f09252b7a1c1360df61453a508846a3ccd033fe7",
+      "pass": true
+    },
+    {
+      "kind": "governance_sources",
+      "source": "COORDINATION.md",
+      "blob": "8fa61d8782ccc00b201f72f8fb8697e94383d8c1",
+      "pass": true
+    },
+    {
+      "kind": "governance_sources",
+      "source": "CONTRIBUTING.md",
+      "blob": "102277df991646e9e8250bd7e91bef2d744495a8",
+      "pass": true
+    },
+    {
+      "kind": "governance_sources",
+      "source": "n1/AGENTS.md",
+      "blob": "5efce59c0aca3b59c59d8708c23d299310c2145a",
+      "pass": true
+    },
+    {
+      "kind": "governance_sources",
+      "source": "n1/milestones/catalog.md",
+      "blob": "d2a6927ba4f102cfe3b3c1ca5ecd786b27b08886",
+      "pass": true
+    },
+    {
+      "kind": "governance_sources",
+      "source": "n1/milestones/workflow.md",
+      "blob": "3f735d72c96156543597a3ac50c9511bd0bf2d4c",
+      "pass": true
+    },
+    {
+      "kind": "governance_sources",
+      "source": "n1/milestones/obstructions.md",
+      "blob": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+      "pass": true
+    },
+    {
+      "kind": "governance_sources",
+      "source": "n1/research/INDEX.md",
+      "blob": "2619ab8dc4291e58c902bdd53bf563c65507d03b",
+      "pass": true
+    }
+  ],
+  "discussion_prefix_preserved_bytes": 433027,
+  "discussion_append_bytes": 1543,
+  "working_tree_clean": true
+}

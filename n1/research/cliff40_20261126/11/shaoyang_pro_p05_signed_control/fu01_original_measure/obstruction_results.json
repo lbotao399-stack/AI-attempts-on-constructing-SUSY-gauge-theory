@@ -1,0 +1,77 @@
+{
+  "status": "PASS",
+  "arithmetic": "exact Q(sqrt(2)), integer torus incidence, Fraction",
+  "commutator_half_traces": {
+    "(1, 2)": 0,
+    "(1, 3)": 0,
+    "(1, 4)": 0,
+    "(2, 3)": 1,
+    "(2, 4)": 1,
+    "(3, 4)": 1
+  },
+  "geometry_checks": [
+    {
+      "N": 3,
+      "sites": 81,
+      "bonds": 324,
+      "plaquettes": 486,
+      "zero_coupling_plaquettes": 243,
+      "center_negative_plaquettes": 324,
+      "read_degree": 6
+    },
+    {
+      "N": 4,
+      "sites": 256,
+      "bonds": 1024,
+      "plaquettes": 1536,
+      "zero_coupling_plaquettes": 768,
+      "center_negative_plaquettes": 1536,
+      "read_degree": 6
+    },
+    {
+      "N": 6,
+      "sites": 1296,
+      "bonds": 5184,
+      "plaquettes": 7776,
+      "zero_coupling_plaquettes": 3888,
+      "center_negative_plaquettes": 7776,
+      "read_degree": 6
+    },
+    {
+      "N": 8,
+      "sites": 4096,
+      "bonds": 16384,
+      "plaquettes": 24576,
+      "zero_coupling_plaquettes": 12288,
+      "center_negative_plaquettes": 24576,
+      "read_degree": 6
+    }
+  ],
+  "original_torus_character_checks": 310,
+  "rational_beta_factor_checks": 510,
+  "N432_new_range_certificate": {
+    "V": 34828517376,
+    "unaveraged_even_period_range": {
+      "base": 432,
+      "exponent": 1671768834048
+    },
+    "after_complete_center_conditioning": {
+      "base_numerator": 1213025622610333925377,
+      "base_denominator": 69657034752,
+      "exponent": 104485552128
+    },
+    "weaker_integer_lower_bound": {
+      "base": 432,
+      "exponent": 313456656384
+    },
+    "lambda0_required_relative_negative_loss_less_than": "1/(432^313456656384-1)",
+    "inherited_d0": "1/2500000000000000000",
+    "largest_range_ratio_accepted_by_inherited_loss_budget": "2500000000000000001/2499999999999999999",
+    "failed_denominator_budget_divided_by_a_at_range3": "-1249999999999999999/1250000000000000000"
+  },
+  "negative_controls": [
+    "all-minus-plaquette center dressing fails on odd periods",
+    "inherited scalar loss guarantee fails the new actual range threshold"
+  ],
+  "scope": "New group/geometry/range certificates only. No Haar integral, old finite-box replay, tuned-root identification, physical-TV growth claim, or assertion that the optimized signed dual fails."
+}

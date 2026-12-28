@@ -1,0 +1,50 @@
+{
+  "status": "pass",
+  "arithmetic": "exact Gaussian rational, Python standard library",
+  "geometry": [
+    2,
+    4,
+    4,
+    4
+  ],
+  "thermal_momentum_blocks": 128,
+  "noncommuting_fundamental_direction_pairs": 6,
+  "checks_per_block": [
+    "full four-spin Gram trace",
+    "four directional quadratic identities",
+    "scalar sum of squares",
+    "mass reflection",
+    "opposite-momentum charge pairing"
+  ],
+  "rational_optimization_checks": 505,
+  "optimizer_brackets": [
+    {
+      "delta": "1/2592",
+      "t_star_lower": "4165907426261392778355679439/32400000000000000000000000000000",
+      "t_star_upper": "41659074262613927783556794471/324000000000000000000000000000000"
+    },
+    {
+      "delta": "1/5184",
+      "t_star_lower": "10415717702621876087412255251/162000000000000000000000000000000",
+      "t_star_upper": "20831435405243752174824510583/324000000000000000000000000000000"
+    },
+    {
+      "delta": "1964134338089/20000000000000000",
+      "t_star_lower": "130936216424038677802199563/4000000000000000000000000000000",
+      "t_star_upper": "32734054106009669450549891/1000000000000000000000000000000"
+    },
+    {
+      "delta": "1/8",
+      "t_star_lower": "156206717368492578827381362457/4000000000000000000000000000000",
+      "t_star_upper": "78103358684246289413690681229/2000000000000000000000000000000"
+    },
+    {
+      "delta": "9/10",
+      "t_star_lower": "15454267529981420308957193283/250000000000000000000000000000",
+      "t_star_upper": "247268280479702724943315092529/4000000000000000000000000000000"
+    }
+  ],
+  "negative_controls": 2,
+  "negative_control_scope": "abstract skew spectra, not Wilson realizations",
+  "scope": "finite original-stencil identities; no gauge integration or cutoff-uniform claim"
+}

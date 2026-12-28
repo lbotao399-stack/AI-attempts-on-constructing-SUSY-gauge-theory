@@ -1,0 +1,102 @@
+{
+  "status": "PASS",
+  "input_main": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+  "latest_observed_main": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+  "commands": [
+    {
+      "argv": [
+        "python3",
+        "-I",
+        "-B",
+        "docs/maintenance/research_index.py"
+      ],
+      "exit_code": 0,
+      "stdout": "wrote n1/research/INDEX.md 104 directories\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "python3",
+        "-I",
+        "-B",
+        "docs/maintenance/research_index.py",
+        "--check"
+      ],
+      "exit_code": 0,
+      "stdout": "research index current: 104 directories\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "python3",
+        "-I",
+        "-B",
+        "coordination/manage.py",
+        "check"
+      ],
+      "exit_code": 0,
+      "stdout": "Coordination check passed: 39 tasks, 21 PR snapshots, pinned assessment intact. No scientific proof certification.\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "python3",
+        "-I",
+        "-B",
+        "coordination/test_manage.py"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "..........\n----------------------------------------------------------------------\nRan 10 tests in 0.013s\n\nOK\n"
+    },
+    {
+      "argv": [
+        "git",
+        "diff",
+        "--check"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    }
+  ],
+  "tracked_changed_files": [
+    "n1/research/INDEX.md"
+  ],
+  "new_owned_files": [
+    "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/README.md",
+    "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/RECEIPT.md",
+    "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/REVIEW_neighborhood.md",
+    "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/REVIEW_packet.md",
+    "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/REVIEW_ramp_lift.md",
+    "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/REVIEW_scope.md",
+    "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/REVIEW_source_gram.md",
+    "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/REVIEW_spin_trace.md",
+    "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/REVIEW_witness_budget.md",
+    "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/manifest.json",
+    "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/n432_original.log",
+    "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/negative_neighborhood.md",
+    "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/negative_neighborhood_results.json",
+    "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/ramp_lift.md",
+    "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/ramp_lift_results.json",
+    "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/repository_checks.json",
+    "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/scope_and_failed_routes.md",
+    "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/source_gram_bound.md",
+    "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/source_gram_results.json",
+    "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/spin_trace_bound.md",
+    "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/spin_trace_results.json",
+    "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/verify_manifest.py",
+    "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/verify_negative_neighborhood.py",
+    "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/verify_ramp_at_witness.py",
+    "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/verify_ramp_lift.py",
+    "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/verify_source_gram.py",
+    "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/verify_spin_trace.py",
+    "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/witness_budget.md",
+    "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/witness_budget_results.json"
+  ],
+  "protected_inputs_unchanged": true,
+  "review_bindings": 7,
+  "review_target_digests": 12,
+  "resolved_prepublication_integrity_check": "README table absolute-value markup changed after review; reviewer read and repinned the formatting-only correction before final PASS.",
+  "workflow_scope": "coordination workflow path filters do not trigger on this research packet or research index; no scientific proof CI claim"
+}

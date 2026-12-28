@@ -1,0 +1,38 @@
+{
+  "status": "PASS",
+  "scope": "exact rational abstract fixtures only",
+  "checks": {
+    "radius_budget_cases": 216,
+    "radius_negative_controls": 3,
+    "propagation_endpoint_histories": 128,
+    "original_scale_no_root_controls": 5,
+    "signed_source_controls": 2,
+    "schur_and_units_controls": 3
+  },
+  "backward_intervals": [
+    [
+      "-1/40",
+      "1/40"
+    ],
+    [
+      "-1/90",
+      "7/540"
+    ],
+    [
+      "-19/3600",
+      "11/2700"
+    ],
+    [
+      "-7/2565",
+      "82/38475"
+    ]
+  ],
+  "signed_W_interval": [
+    "7/20",
+    "13/20"
+  ],
+  "schur_interval": [
+    "11/16",
+    "21/16"
+  ]
+}

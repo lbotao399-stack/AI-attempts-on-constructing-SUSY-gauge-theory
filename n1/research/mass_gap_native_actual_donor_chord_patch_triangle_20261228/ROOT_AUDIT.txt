@@ -1,0 +1,7 @@
+START NativeDonorTwoLinkChord947
+'XuGap.NativeDonorTwoLinkChord947.donor_colorAction_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeDonorTwoLinkChord947.donor_colorAction_two_link' depends on axioms: [propext, Classical.choice, Quot.sound]
+33e79c528ce60711c8bc15bea3fdc60167dda304ef83accb11143eb20dd06401  XuGap/NativeDonorTwoLinkChord947.lean
+START ActualNativePatchEnergy
+'XuGap.ActualNativePatchEnergy.matrix_energy_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+bcb7c66a815d573d5f858c458d45d4031b491854c4cc1053e0d75855efc6e2a0  XuGap/ActualNativePatchEnergy.lean

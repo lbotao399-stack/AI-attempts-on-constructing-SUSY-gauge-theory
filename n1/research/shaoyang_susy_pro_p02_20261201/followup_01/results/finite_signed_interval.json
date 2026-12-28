@@ -1,0 +1,44 @@
+{
+  "certificate_kind": "strict analytic full-measure outer interval",
+  "common_scale": "Lambda_N=4608*N^3*kappa^2; not physical c2^2",
+  "conditional_current_product_thresholds": {
+    "actual_current_product_lower_bound_supplied": false,
+    "actual_quantity": "Q=(a_plus*a_minus)/Lambda_N",
+    "additional_unproved_inputs": [
+      "G_plus,G_minus positive definite",
+      "A_minus>=4*B_minus",
+      "16*A_plus<=B_plus",
+      "eta<=sinh(mu)/20"
+    ],
+    "sufficient_Q_lower_for_delta_star_gt_E_D": "1260198000000630099/26330078125000000000000000",
+    "sufficient_Q_lower_for_p_star_gt_E_P": "264683166534132341583267/2986406829833984375000000000"
+  },
+  "delta_star_over_scale_open_interval": [
+    "-1000000000002000000000001/500000000000000000000000",
+    "1000000000002000000000001/500000000000000000000000"
+  ],
+  "endpoint_signs_certified": 0,
+  "intervals_contain_zero": true,
+  "old_kernel_bound_reused_without_improvement": true,
+  "original_gauge_integrals_evaluated": 0,
+  "p_star_over_scale_open_interval": [
+    "-1000000000002000000000001/1000000000000000000000000",
+    "1000000000002000000000001/1000000000000000000000000"
+  ],
+  "physical_frequency_onset": null,
+  "physical_witness": {
+    "N_divisor": 3,
+    "N_min": 600006,
+    "base_pr261": "426a847ae2adc11a07d7c83394b946b4ebd47243",
+    "beta": "4 log N",
+    "exterior": "actual original exterior marginal",
+    "law": "original normalized oriented Wilson-Majorana",
+    "mass": "1/2592",
+    "sources": "complete original E+B; full spinor; both histories",
+    "time": "N/3"
+  },
+  "polarization_hypothesis_verified": false,
+  "unchanged_E_D_over_scale_strict_upper": "2000000000001/500000000000000000000000",
+  "unchanged_E_P_over_scale_strict_upper": "6000000000003/2000000000000000000000000",
+  "verdict": "NO_SIGN_FROM_THIS_INTERVAL"
+}

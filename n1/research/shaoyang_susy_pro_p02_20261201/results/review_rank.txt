@@ -1,0 +1,1 @@
+{"exact_fixtures": 24, "full_color_dimension": 3, "full_spinor_dimension": 4, "link_derivative_rank": 8, "scope": "finite exact link rank/norm algebra only", "seam_signs": [-1, 1], "squared_singular_values": "0 or 1"}

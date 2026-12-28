@@ -1,0 +1,86 @@
+START ActualPairCenterCropLocalLimit
+'XuGap.actualPair_centerCrop_localLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+54b4667df1ccf7620cbb895bcfc0cc9f8f9d7a89b4bfc94a045d2d17b58177cd  XuGap/ActualPairCenterCropLocalLimit.lean
+START ActualOddRefinedLocalLimit
+'XuGap.actualOdd_refinedLocalLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+cd2cb25f2c1144bf2f28af5372f52dc637ed1c4528673d7c45fc1d3c6d9be7ca  XuGap/ActualOddRefinedLocalLimit.lean
+START ActualCenterPointTransport
+'XuGap.actualCenterPoint_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCenterPoint_moving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCenterPoint_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCenterPoint_time_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+207bf64ee18d53a2beeef68797e87b7328482071b4f58cf84711e874dcc290bf  XuGap/ActualCenterPointTransport.lean
+START ActualCenterBoostTimeCovariance
+'XuGap.actualCenterBoostPoint_time_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+9d2e87f14832beefb97cfc85ca3959afa6b0e12d646824749cb32ed7a8bc58ab  XuGap/ActualCenterBoostTimeCovariance.lean
+START ActualCenterBoostTimeBox
+'XuGap.actualCenterBoostTimePoint_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCenterBoostTimePoint_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCenterBoostTimePoint_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+008c1d33f38a4b4345b45304a34667b6ff9b35f5c75e06db6d6c26f3b38185f7  XuGap/ActualCenterBoostTimeBox.lean
+START ActualCenterBoostTimeTransport
+'XuGap.actualCenterBoostPoint_timeAverage_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+9bd6468ef207c78a5c6a49dbbb3d7874379f24b9b3dae7d238422d38f347d903  XuGap/ActualCenterBoostTimeTransport.lean
+START ActualCenterBoostShellEstimate
+'XuGap.actualCenterBoostShell_averaged' depends on axioms: [propext, Classical.choice, Quot.sound]
+158967baabef84a975c2ecd689f4c73043d88697d75d74fa00cf03ecd854204a  XuGap/ActualCenterBoostShellEstimate.lean
+START ActualCenterEvenShell
+'XuGap.actualCenterEven_shell' depends on axioms: [propext, Classical.choice, Quot.sound]
+d7d16db8bc6475120d6860262554b9459bb92711d0fb35f00b1734b4285201d6  XuGap/ActualCenterEvenShell.lean
+START ActualCenterOddBoostUniformPowers
+'XuGap.actualCenterOddBoost_uniformPowers' depends on axioms: [propext, Classical.choice, Quot.sound]
+1d9dca7718faacc56a349e4f4d75769621ac3ae4e1f10f33799759c8ba710b00  XuGap/ActualCenterOddBoostUniformPowers.lean
+START ActualCenterOddBoostPowers57
+'XuGap.actualCenterOddBoost_refined5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCenterOddBoost_coarse7' depends on axioms: [propext, Classical.choice, Quot.sound]
+bab0384a464cc773ef53c68972a63b08be827578d1905185a41e96f2955233a4  XuGap/ActualCenterOddBoostPowers57.lean
+START ActualCenterOddVariations
+'XuGap.actualCenter_evenVariation_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+da5bc1500dd9a3d42b2010003f5ae0a443dc53a210abc403c11f280bf1dbd6b1  XuGap/ActualCenterOddVariations.lean
+START ActualCenterBandVariation
+'XuGap.actualCenterMoving_Q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCenterMoving_bar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCenterBand_Q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCenterBand_bar' depends on axioms: [propext, Classical.choice, Quot.sound]
+cf546215a4a190b8e99de00ea37630b3411c295202f3114115b13fafb0b9a207  XuGap/ActualCenterBandVariation.lean
+START ActualOddCoarseLocalLimit
+'XuGap.actualOdd_coarseLocalLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+76243f351ef5e23a78570f0eea3107e2ef8be70f778f2bb6ec502b261f73dee2  XuGap/ActualOddCoarseLocalLimit.lean
+START ActualGraphConverges
+'XuGap.ActualGraphConverges.constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualGraphConverges.norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualGraphConverges.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualGraphConverges.smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualGraphConverges.sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualGraphConverges.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualGraphConverges.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualGraphConverges.regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualGraphConverges.eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+2590c9c18af3fffcc275571acf2cb3d03ec377cea7388fbab2f1c2c111b5c7c4  XuGap/ActualGraphConverges.lean
+START ActualGraphLimitLocal
+'XuGap.ActualGraphConverges.eventualEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualGraphConverges.formalAdjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualGraphConverges.gradedComm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualGraphConverges.oddDiff' depends on axioms: [propext, Classical.choice, Quot.sound]
+75a0f7d6dd39a39d5185d20710a89aad48a0a98210881ac7ff95e06bb9cc514f  XuGap/ActualGraphLimitLocal.lean
+START ActualGraphLimitCenter
+'XuGap.ActualGraphConverges.scalarId' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualGraphConverges.centered' depends on axioms: [propext, Classical.choice, Quot.sound]
+8d5e54bac9239d39031cbb99cd4908ac668db718401b3705f075658b4ce5ffd2  XuGap/ActualGraphLimitCenter.lean
+START ActualGraphLimitPair
+'XuGap.actualGraph_spatialPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualUniform_spatialPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualGraph_centeredPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualUniform_centeredPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+5636c3ce3cb4552f3c0b634d3e4ae805366be0cd2fb62f4ccaf94df60a5b3f6a  XuGap/ActualGraphLimitPair.lean
+START ActualGraphLimitPairLocal
+'XuGap.actualGraph_centeredPairWard_remote' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualGraph_spatialPair_vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualGraph_centeredPairFar' depends on axioms: [propext, Classical.choice, Quot.sound]
+4689e9abd22731804b1cfd8041ee4b5b4b117814688684f425116aef815a455a  XuGap/ActualGraphLimitPairLocal.lean
+'XuGap.actualCenterEvenBoost_refined6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCenterEvenBoost_coarse7' depends on axioms: [propext, Classical.choice, Quot.sound]
+754f45da554fbb06ae3caffff9bdf67abefb4f26357dec19e2e2a043bf65344f  XuGap/ActualCenterEvenBoostPowers67.lean
+START ActualCenterOddGraphSource
+'XuGap.actualCenterOddTimeSource_of_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+95771450c6a46150b613aabe081b8ccca9e448b2e9a922ec8b6b0bd1afde45eb  XuGap/ActualCenterOddGraphSource.lean

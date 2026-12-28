@@ -1,0 +1,25 @@
+{
+  "R": "2",
+  "eta_over_s": "1/20",
+  "exact_polynomial_identities": 5,
+  "frequency_error_box_vertices": 3136,
+  "full_four_spinor_readout_checks": 32,
+  "negative_controls": {
+    "electric_fraction_not_assumed_between_zero_and_one": true,
+    "factor_two_in_anchor_margin_required": true,
+    "mixed_terms_not_dropped": true,
+    "positive_diagonal_channel_alone_not_sufficient": true,
+    "same_spin_term_not_retained": true
+  },
+  "original_gauge_integrals_evaluated": 0,
+  "physical_delta_lower_coefficient": "13/30",
+  "physical_endpoint_sign_certified": false,
+  "physical_p_lower_coefficient": "91/200",
+  "physical_polarization_hypothesis_verified": false,
+  "positive_gram_cases": 196,
+  "r": "1/4",
+  "s": "5185/13442112",
+  "same_spin_terms_in_original_p": 0,
+  "scope": "Exact source algebra and conditional enclosure arithmetic only.",
+  "status": "pass"
+}

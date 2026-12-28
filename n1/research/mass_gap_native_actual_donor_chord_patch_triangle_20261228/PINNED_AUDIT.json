@@ -1,0 +1,34 @@
+[
+  {
+    "module": "XuGap.NativePhysicalColorTensorReality947",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_native_actual_word_deck_charged_20261228/NativePhysicalColorTensorReality947.lean",
+    "blob": "ce78c4c140f108d678b8a3ceabfff69b43a79f38",
+    "sha256": "3368d09bbf6f3cdaf5a1a3bc9aca1fbd19b5e35c86dc2b911702900c8a113f44",
+    "prints": 6
+  },
+  {
+    "module": "XuGap.ActualNativeAdjointEnergy",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_native_actual_quaternionic_occupied_energy_20261228/ActualNativeAdjointEnergy.lean",
+    "blob": "2b1f686ce34b657a1b8668d99339cf9d4c9d460d",
+    "sha256": "0ee0405bbda2c2512e2de3b70d7e8024125c2183561d31971276e281dabc72e3",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.NativeDonorTwoLinkChord947",
+    "kind": "new",
+    "path": "NativeDonorTwoLinkChord947.lean",
+    "blob": "355f6310bdd95f42de0ed0d7db377fcdedb55368",
+    "sha256": "33e79c528ce60711c8bc15bea3fdc60167dda304ef83accb11143eb20dd06401",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ActualNativePatchEnergy",
+    "kind": "new",
+    "path": "ActualNativePatchEnergy.lean",
+    "blob": "6acc42e33151f499da276a6608fca5de4c4c42e0",
+    "sha256": "bcb7c66a815d573d5f858c458d45d4031b491854c4cc1053e0d75855efc6e2a0",
+    "prints": 1
+  }
+]

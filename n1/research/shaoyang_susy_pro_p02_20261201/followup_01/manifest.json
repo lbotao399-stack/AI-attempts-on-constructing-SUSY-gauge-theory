@@ -1,0 +1,93 @@
+{
+  "format": "fu01-sha256-v1",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "532570cd4f9b42e9d9fe6599f2c3b3801cffaf46fcaa619c477de856ed62f654"
+    },
+    {
+      "path": "VALIDATION.md",
+      "sha256": "7623c530984c93fe19e60a34725a9c3177659b78492e5bf927f0042e2f8d0552"
+    },
+    {
+      "path": "boundary_channel_cancellation.md",
+      "sha256": "8b3ae88fb708ce6342e33e7547b9eea6723dab4cb3b091309c80492414bb407c"
+    },
+    {
+      "path": "finite_signed_interval.md",
+      "sha256": "71111f54e03276e6bec37b44d1feba2f1594a3dbca68324499dbad3137c7333c"
+    },
+    {
+      "path": "inputs/projected_source_spectrum.md",
+      "sha256": "2285377bd8cd58f3ee84c5796c0fa64e4d25df86fd2eac7c83d5a8d30d4ad631"
+    },
+    {
+      "path": "inputs/same_witness_proof.md",
+      "sha256": "6ae649cd8c6cf3a222b75ae7351af007e339fde1c12a9921ad7685982d40d752"
+    },
+    {
+      "path": "replay.py",
+      "sha256": "e8664c596c4fc119cebd8a0ba2d60376d76e7cabd2cb902e31432d2e65417ebc"
+    },
+    {
+      "path": "results/boundary_channels.json",
+      "sha256": "91122f6483af3bfcca43d66dedc638b7413d44fc01bedf4323bc0ce829b3a525"
+    },
+    {
+      "path": "results/finite_signed_interval.json",
+      "sha256": "a1f6f6f71fd5d881a2284f2e3b3cd942e4125d42b8025e30118f1707a0bb130c"
+    },
+    {
+      "path": "results/independent_result.json",
+      "sha256": "036022c4c7802ff6b20d1778e05364eb65ad92975f2a31888677d34ef49d8261"
+    },
+    {
+      "path": "results/signed_projected_channel.json",
+      "sha256": "b0f3d784960312885f4e921ddd0530e17ecaa35baa275df096b48efd3222c2f2"
+    },
+    {
+      "path": "results/tilt_intertwiner.json",
+      "sha256": "33fb3f40ff13dd2b3c5ac6cb7422bed97dad050787e4e3e24e9b52f9e3b48895"
+    },
+    {
+      "path": "reviews/REVIEW.md",
+      "sha256": "36710408fa469773526bdb0a63ad84478cdf7f6a27199545f63a81273feb8f60"
+    },
+    {
+      "path": "reviews/review_bindings.json",
+      "sha256": "7194bc3a399a8b40f703b022e17f624df4690c418c92b475b7a20c024d1d9a14"
+    },
+    {
+      "path": "reviews/verify_fu01_review.py",
+      "sha256": "34fc384fd0b66ca0382327a74301d7ad7bcb675f859ec5f4dce21fc1c7b4dac3"
+    },
+    {
+      "path": "signed_projected_channel.md",
+      "sha256": "f3fede62e4bf86dd46a1d3270cf7a8348b8d4a2239a2571ca7613a00fe854c7c"
+    },
+    {
+      "path": "sources.json",
+      "sha256": "9371450d8b690aebb50a74011644e1d9d71b6cfa0759dad22acce0b638c0cbf7"
+    },
+    {
+      "path": "tilt_source_obstruction.md",
+      "sha256": "80a538a2a09f98fe5e342c3c934277ecd0062b6eb7eeb9f46d1b0cbed1a31845"
+    },
+    {
+      "path": "verify_boundary_channels.py",
+      "sha256": "1463f1e492abe307e1ab6dc23eac4173e695137a4e7cba6bd5ff03d3648d5366"
+    },
+    {
+      "path": "verify_finite_signed_interval.py",
+      "sha256": "380765b49d7d12217a0f36f87b0e1be16b9bff5d05e1571e1ac21e4aee4386af"
+    },
+    {
+      "path": "verify_signed_projected_channel.py",
+      "sha256": "03cba28919d2085628be945d6c35929e94e11c1c35349d49a2f34f6841ebc3de"
+    },
+    {
+      "path": "verify_tilt_intertwiner.py",
+      "sha256": "91584f35438311ffd200484f596a3ea80f97cb41f39a80d664a74933081ce5cc"
+    }
+  ]
+}

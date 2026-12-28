@@ -1,0 +1,66 @@
+{
+  "analytic_limits": {
+    "B_over_G": "25/17",
+    "R_over_G": "-3/17",
+    "all_nonzero_fixed_real_source_combinations": true
+  },
+  "arithmetic": "fractions.Fraction",
+  "direct_trace_instances": [
+    {
+      "B_over_G_display": 1.470588018674528,
+      "N": 36,
+      "R_over_G_display": -0.17647041493962237,
+      "complete_direct_trace": true,
+      "source_combinations_checked": 6,
+      "strict_gram": true,
+      "t": 12,
+      "x": "1/2"
+    },
+    {
+      "B_over_G_display": 1.4705881811470842,
+      "N": 39,
+      "R_over_G_display": -0.17647054491766742,
+      "complete_direct_trace": true,
+      "source_combinations_checked": 6,
+      "strict_gram": true,
+      "t": 13,
+      "x": "1/2"
+    },
+    {
+      "B_over_G_display": 1.4705882352941047,
+      "N": 72,
+      "R_over_G_display": -0.1764705882352838,
+      "complete_direct_trace": true,
+      "source_combinations_checked": 6,
+      "strict_gram": true,
+      "t": 24,
+      "x": "1/2"
+    },
+    {
+      "B_over_G_display": 0.37056070613459924,
+      "N": 36,
+      "R_over_G_display": 0.7278002245701083,
+      "complete_direct_trace": true,
+      "source_combinations_checked": 6,
+      "strict_gram": true,
+      "t": 12,
+      "x": "2592/2593"
+    }
+  ],
+  "endpoint_frequency": "5185/13442112",
+  "large_exact_check": {
+    "B_over_G_display": 1.4263411333335094,
+    "B_over_G_gt_one": true,
+    "N": 15552,
+    "R_over_G_display": -0.14107202826476004,
+    "R_over_G_strict_interval": [
+      "-1/5",
+      "-1/10"
+    ],
+    "t": 5184,
+    "x": "2592/2593"
+  },
+  "scope": "auxiliary six-state transfer only; physical scalar frequencies matched, no Wilson law",
+  "small_cutoff_control": "At matching x and t=12 row is positive; no premature negativity asserted.",
+  "status": "PASS"
+}

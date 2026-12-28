@@ -1,0 +1,46 @@
+{
+  "binary_covariance_constant": "sharp tanh(epsilon/4)",
+  "endpoint_rational_bounds": [
+    {
+      "N": 93318,
+      "link_counts": [
+        1,
+        1
+      ],
+      "tau_less_than": "1/100",
+      "temporal_distance": 31104
+    },
+    {
+      "N": 116652,
+      "link_counts": [
+        1,
+        1
+      ],
+      "tau_less_than": "1/100000",
+      "temporal_distance": 38880
+    },
+    {
+      "N": 466572,
+      "link_counts": "19*N^3 each",
+      "tau_less_than": "1/10000000",
+      "temporal_distance": 155520
+    }
+  ],
+  "external_covariance_negative_control": "1/4",
+  "finite_algebra_groups": 4,
+  "finite_pfaffian_mixed_score": "-294/323761",
+  "hopping_unitary_dimension": 24,
+  "link_derivative_dimension": 24,
+  "link_derivative_nonzero_singular_values": "eight copies of 1",
+  "link_derivative_rank": 8,
+  "new_endpoint_signs": 0,
+  "physical_integral_evaluations": 0,
+  "status": "pass",
+  "uses_floating_point": false,
+  "weaker_graph_thresholds_replayed": [
+    373254,
+    466620,
+    2000004
+  ],
+  "writes": 0
+}

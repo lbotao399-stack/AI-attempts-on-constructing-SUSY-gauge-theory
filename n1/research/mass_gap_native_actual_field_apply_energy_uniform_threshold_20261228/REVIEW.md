@@ -1,0 +1,1 @@
+Author and independent 944 peer ACCEPT exact endpoint1, regroup1, band apply3, field energy3 and threshold1. Root separate strict trust-zero replay all five, 9 standard reports. Previous physical flatten5 already archived and not counted twice; inherited pinned closure validated source-only. No complete U1 atom.

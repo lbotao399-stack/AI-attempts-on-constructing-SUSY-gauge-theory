@@ -1,0 +1,56 @@
+{
+  "arithmetic": "exact rational / integer",
+  "inverse_derivatives": {
+    "endpoint_block_identity": "pass",
+    "identity": "pass",
+    "omitted_order_controls": 2
+  },
+  "original_stencil_coefficient": {
+    "N": 36,
+    "backward_path_from_zero_seam_sign": -1,
+    "first_arrival": 12,
+    "full_4d_shortest_paths_each_orientation": 1,
+    "marked_link_endpoint_distance": 10,
+    "reversed_endpoints_t_to_zero_seam_sign": 1,
+    "spin_color_fixtures": [
+      {
+        "antiperiodic_seam_signs_checked": [
+          -1,
+          1
+        ],
+        "color_generator": 1,
+        "forward_frobenius_squared": "4",
+        "forward_rank": 4,
+        "reverse_frobenius_squared": "4",
+        "reverse_rank": 4
+      },
+      {
+        "antiperiodic_seam_signs_checked": [
+          -1,
+          1
+        ],
+        "color_generator": 2,
+        "forward_frobenius_squared": "4",
+        "forward_rank": 4,
+        "reverse_frobenius_squared": "4",
+        "reverse_rank": 4
+      },
+      {
+        "antiperiodic_seam_signs_checked": [
+          -1,
+          1
+        ],
+        "color_generator": 3,
+        "forward_frobenius_squared": "4",
+        "forward_rank": 4,
+        "reverse_frobenius_squared": "4",
+        "reverse_rank": 4
+      }
+    ],
+    "t": 12
+  },
+  "physical_endpoint_sign_certified": false,
+  "physical_integral_evaluated": false,
+  "primary_groups": 2,
+  "status": "pass"
+}

@@ -1,0 +1,24 @@
+{
+  "arithmetic": "Gaussian integers and rational fractions",
+  "clifford_anticommutators": 16,
+  "kernel_envelope_cutoff": 600006,
+  "kernel_relative_bound_lt": "1/1000000000000",
+  "physical_anchor_evaluated": false,
+  "physical_relative_rate_onset": null,
+  "quotient_finite_cases": 378,
+  "rate_units_mu": {
+    "P_delta_error_upper": "-4/3",
+    "c2_squared": "-2/3",
+    "e_upper": "-1",
+    "kappa": "-1/3",
+    "relative_upper": "-2/3"
+  },
+  "six_plane_inner_products": 36,
+  "source_row_squared_constants": [
+    96,
+    48,
+    24,
+    96
+  ],
+  "unitary_readouts": 2
+}

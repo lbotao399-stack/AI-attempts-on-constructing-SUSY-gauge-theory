@@ -1,0 +1,94 @@
+[
+  {
+    "path": "inputs/correlated_history.md",
+    "sha256": "1280bf51a566a355f0fafaf134221d08ec95ec91a97c81b62b8571505c2cdcef"
+  },
+  {
+    "path": "inputs/margin_and_tails.md",
+    "sha256": "ef2a7f2cbb315774d67256439c954adf28db1c580dbf94e7ee9696a2ad39bd3d"
+  },
+  {
+    "path": "inputs/cut_rate.md",
+    "sha256": "f7b38ab22d1e7cd7c3c248b7177aae3bf4f4b0e5e779c2b30e856bf2e75577cb"
+  },
+  {
+    "path": "inputs/two_history.md",
+    "sha256": "d988e8d02cac52c3ec2914dae7a043ac11db37b4c25020ea61919af7b0b3ff34"
+  },
+  {
+    "path": "inputs/original_condition.md",
+    "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f"
+  },
+  {
+    "path": "inputs/longitudinal.md",
+    "sha256": "24dd8a01d1b7a85d71b0bc6a12c121afb723056c86ce5aa0eb6b614f565382ac"
+  },
+  {
+    "path": "inputs/helical_crossing.md",
+    "sha256": "c2b8f8cb713518f566ee2e1c2920480b9e728de821885a083fac4d4132a52699"
+  },
+  {
+    "path": "inputs/positive_mass_contact.md",
+    "sha256": "a2981f43fdd16c5ce07f74577e062d63fbac7d9015819271d12d61218c8c1d64"
+  },
+  {
+    "path": "inputs/local_gauge_marginal.md",
+    "sha256": "398c00e96b43e7e5b73c9c3cbd88e969fbdfc99b89dcfddc58681a2cc84b3a9b"
+  },
+  {
+    "path": "inputs/local_pfaffian_sublevels.md",
+    "sha256": "2ca6be5c8b664f7bafa7ec43a35007fc10de52714f9dd4abe135bfa84ae4a2b3"
+  },
+  {
+    "path": "forest_and_cycles.md",
+    "sha256": "c2f661bf257f16b0c46ec7e85ca655aed51e8b6fa3c36c5e999a4ea68ea222d7"
+  },
+  {
+    "path": "physical_two_history_tails.md",
+    "sha256": "6294b029585f1f6e41cf2ec7bf3ead5d0996d1775cf12be3a5f27a37d5b0ceb9"
+  },
+  {
+    "path": "fractional_moments.md",
+    "sha256": "c44e6024a4de93a3fae9b7c2c989a2efc8ecd26883178cc9a6b5168c493d9bf6"
+  },
+  {
+    "path": "comparison_and_scope.md",
+    "sha256": "a8b8c0017d61e3032ef209992ca2123714e9625dc3da1593333734e84fce08e4"
+  },
+  {
+    "path": "verify_covariance.py",
+    "sha256": "dacc1c5b412b7cb1e3413b257615958a2d75e48cad0157a3e0364c7516218e05"
+  },
+  {
+    "path": "verify_alignment.py",
+    "sha256": "e64729df38da342f1595a885cd11aad12830acd56f2529ebb3fc4536d75c8313"
+  },
+  {
+    "path": "verify_product_tail.py",
+    "sha256": "4d2b1719c8f3275e618bd9bfa7ceacd303b968b9f698745b5aadb33d1195043f"
+  },
+  {
+    "path": "verify_fractional_moment.py",
+    "sha256": "328c1ee9285072fb5d97b1ef0aaa5ae8d8188d464b8efe492e7c2c163a0bf02e"
+  },
+  {
+    "path": "verify.py",
+    "sha256": "f0eada3ce27fecf2b465947ef5daff6b1376f1afc3c418fd14d32b72ef2fb74c"
+  },
+  {
+    "path": "README.md",
+    "sha256": "8d10a08344a39dc379ae0a54b1d40b589c65e1eb7268d49ac80ece0c8a1b9799"
+  },
+  {
+    "path": "sources.json",
+    "sha256": "5dc4198f61f4c692153ba6789ff3feca2f53c3515aaac5571ab290d694092399"
+  },
+  {
+    "path": "task_record.json",
+    "sha256": "34b498f7dd6b9b2fb2a4fca0e8a04764f47cc21b03bdd9a5adffdd70df3ad70c"
+  },
+  {
+    "path": "protected_inputs.json",
+    "sha256": "c360d7dd81dfd33c2068e97be704e2b16035d67c6989b6651f3d8129dda8e0c1"
+  }
+]

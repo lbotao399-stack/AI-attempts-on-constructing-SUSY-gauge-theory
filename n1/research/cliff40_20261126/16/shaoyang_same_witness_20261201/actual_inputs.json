@@ -1,0 +1,187 @@
+{
+  "schema_version": 1,
+  "task": "SUSY Pro P12",
+  "base_sha": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+  "input_prs": {
+    "241": "04194252743676671b7a84dc607601f5f37af3db",
+    "242": "fbf6871ce7471c00c9fff0694faa8bd5a1161cc2",
+    "245": "6e08bd5efbb9995ed377675402aa3961b269e509",
+    "246": "e5bb30e5900fd62b7ee42264d974b0359404d75d",
+    "247": "6cdea086509eac8902e4d9802f6fa7638901c949"
+  },
+  "target": {
+    "base_law": "original_Wilson_gauge_density_and_full_Majorana_integrand",
+    "conditioning": "unconditioned",
+    "coupling_path": "certified_fixed_output_coupling_graph",
+    "mass_units": "original_bare_m",
+    "temporal_boundary": "periodic_gauge_antiperiodic_Majorana",
+    "source_dictionary": "original_complete_physical_sources_with_contacts_at_required_radius",
+    "root_condition": "original_physical_Ward_P_equals_zero",
+    "coupling_units": "original_beta=4/g^2",
+    "spatial_boundary": "periodic_gauge_and_Majorana",
+    "fermion_content": "one_adjoint_SU2_Majorana",
+    "pfaffian_orientation": "original_positive_mass_calibration",
+    "history_parameters": "fully_integrated_normalized_histories_or_original_fine_law"
+  },
+  "compatible_inputs": {
+    "regulator": "original_Wilson_adjoint_SU2_one_Majorana",
+    "bare_mass_cap": "[-1/2592,1/2592]",
+    "B08_window": "[max(-1/2592,-3/(25 log N)),1/2592]",
+    "common_geometry": "fixed k>=2, 3^k divides N, N>=36; t=N/3",
+    "coupling_conversion": "B=4b is only a unit conversion until same-law matching",
+    "time_boundary": "periodic gauge, spatial periodic and temporal antiperiodic fermion",
+    "actual_N432_negative_pfaffian_mass": "-9820671690445/100000000000000000"
+  },
+  "suppliers": {
+    "fixed_output_graph": {
+      "pr": 241,
+      "domain": {
+        "base_law": "original_Wilson_gauge_density_and_full_Majorana_integrand",
+        "conditioning": "same_law_chart_is_a_hypothesis",
+        "coupling_path": "certified_fixed_output_coupling_graph",
+        "mass_units": "original_bare_m",
+        "temporal_boundary": "periodic_gauge_antiperiodic_Majorana",
+        "source_dictionary": "original_complete_physical_sources_with_contacts_at_required_radius",
+        "root_condition": "original_physical_Ward_P_equals_zero",
+        "coupling_units": "original_beta=4/g^2",
+        "spatial_boundary": "periodic_gauge_and_Majorana",
+        "fermion_content": "one_adjoint_SU2_Majorana",
+        "pfaffian_orientation": "original_positive_mass_calibration",
+        "history_parameters": "fully_integrated_normalized_histories_or_original_fine_law"
+      },
+      "positive_reference": "same_law_original_sources_required",
+      "required_bounds": [
+        "actual_admitted_graph",
+        "common_original_mass_source_domain"
+      ],
+      "bounds": {
+        "actual_admitted_graph": null,
+        "common_original_mass_source_domain": null
+      },
+      "scope_notes": "Abstract radius and matching implications only; no actual chart supplied. Schur slope is additionally needed for transversality, not for the minimal zero theorem."
+    },
+    "signed_endpoints": {
+      "pr": 247,
+      "domain": {
+        "base_law": "original_Wilson_gauge_density_and_full_Majorana_integrand",
+        "conditioning": "unconditioned",
+        "coupling_path": "bare_beta_4_log_N",
+        "mass_units": "original_bare_m",
+        "temporal_boundary": "periodic_gauge_antiperiodic_Majorana",
+        "source_dictionary": "original_complete_physical_sources_with_contacts_at_required_radius",
+        "root_condition": "original_physical_Ward_P_equals_zero",
+        "coupling_units": "original_beta=4/g^2",
+        "spatial_boundary": "periodic_gauge_and_Majorana",
+        "fermion_content": "one_adjoint_SU2_Majorana",
+        "pfaffian_orientation": "original_positive_mass_calibration",
+        "history_parameters": "fully_integrated_normalized_histories_or_original_fine_law"
+      },
+      "positive_reference": "gauge_only_q_with_full_Berezin_observables",
+      "required_bounds": [
+        "left_signed_interval",
+        "right_signed_interval",
+        "finite_N_original_normalized_tail_error"
+      ],
+      "bounds": {
+        "left_signed_interval": null,
+        "right_signed_interval": null,
+        "finite_N_original_normalized_tail_error": null
+      },
+      "scope_notes": "Endpoint interface and obstruction only, not integrated endpoint signs. The asymptotic rate has no finite N onset."
+    },
+    "zero_set_regular_denominator": {
+      "pr": 242,
+      "domain": {
+        "base_law": "original_Wilson_gauge_density_and_full_Majorana_integrand",
+        "conditioning": "unconditioned",
+        "coupling_path": "bare_beta_4_log_N",
+        "mass_units": "original_bare_m",
+        "temporal_boundary": "periodic_gauge_antiperiodic_Majorana",
+        "source_dictionary": "original_complete_physical_sources_with_contacts_at_required_radius",
+        "root_condition": "original_physical_Ward_P_equals_zero",
+        "coupling_units": "original_beta=4/g^2",
+        "spatial_boundary": "periodic_gauge_and_Majorana",
+        "fermion_content": "one_adjoint_SU2_Majorana",
+        "pfaffian_orientation": "original_positive_mass_calibration",
+        "history_parameters": "fully_integrated_normalized_histories_or_original_fine_law"
+      },
+      "positive_reference": "full_thermal_transfer_form",
+      "required_bounds": [
+        "actual_rho_upper_on_all_P_zeros",
+        "W_over_c2_squared_lower_if_paying_error"
+      ],
+      "bounds": {
+        "actual_rho_upper_on_all_P_zeros": null,
+        "W_over_c2_squared_lower_if_paying_error": null
+      },
+      "scope_notes": "The delta/W bound applies on P=0. All momenta, both arcs, coherent mixed legs and zero-gap c2 weight retained."
+    },
+    "retained_determinant_certificate": {
+      "pr": 245,
+      "domain": {
+        "base_law": "original_Wilson_gauge_density_and_full_Majorana_integrand",
+        "conditioning": "unconditioned",
+        "coupling_path": "bare_beta_4_log_N",
+        "mass_units": "original_bare_m",
+        "temporal_boundary": "periodic_gauge_antiperiodic_Majorana",
+        "source_dictionary": "original_complete_physical_sources_with_contacts_at_required_radius",
+        "root_condition": "original_physical_Ward_P_equals_zero",
+        "coupling_units": "original_beta=4/g^2",
+        "spatial_boundary": "periodic_gauge_and_Majorana",
+        "fermion_content": "one_adjoint_SU2_Majorana",
+        "pfaffian_orientation": "original_positive_mass_calibration",
+        "history_parameters": "fully_integrated_normalized_histories_or_original_fine_law"
+      },
+      "positive_reference": "gauge_only_q_with_full_Berezin_observables",
+      "required_bounds": [
+        "retained_joint_magnitude_lower",
+        "both_covariances_upper",
+        "untruncated_E_q_a2_upper",
+        "finite_N_relative_error"
+      ],
+      "bounds": {
+        "retained_joint_magnitude_lower": null,
+        "both_covariances_upper": null,
+        "untruncated_E_q_a2_upper": null,
+        "finite_N_relative_error": null
+      },
+      "scope_notes": "Exact covariance identity is available at general finite coupling. Only the imported tail estimate is restricted to the logarithmic bare path. This route is an alternative to the rho route, not an additional root hypothesis."
+    },
+    "same_radius_source_budget": {
+      "pr": 246,
+      "domain": {
+        "base_law": "tagged_October_history_density_with_exact_kernel_denominators",
+        "conditioning": "fixed_depth_identity_terminal",
+        "coupling_path": "g_squared_K_over_log_N_with_K_not_matched",
+        "mass_units": "original_bare_m",
+        "temporal_boundary": "periodic_gauge_antiperiodic_Majorana",
+        "source_dictionary": "actual_ordered_conditional_rows_and_contacts_at_admitted_r_k",
+        "root_condition": "fixed_terminal_scalar_F_k_N_equals_zero",
+        "coupling_units": "original_beta=4/g^2",
+        "spatial_boundary": "periodic_gauge_and_Majorana",
+        "fermion_content": "one_adjoint_SU2_Majorana",
+        "pfaffian_orientation": "original_positive_mass_calibration",
+        "history_parameters": "fixed_k_literal_October_penalties_and_noise_stiffness_at_source_pin"
+      },
+      "positive_reference": "positive_clipped_comparator_nu_c",
+      "required_bounds": [
+        "a_lower_at_physical_root",
+        "s_upper_at_physical_root",
+        "b_upper_at_physical_root",
+        "actual_source_map_and_radius_budget",
+        "terminal_disintegration_or_weighted_law_comparison",
+        "conditional_root_mass_window_or_physical_root_replacement"
+      ],
+      "bounds": {
+        "a_lower_at_physical_root": null,
+        "s_upper_at_physical_root": null,
+        "b_upper_at_physical_root": null,
+        "actual_source_map_and_radius_budget": null,
+        "terminal_disintegration_or_weighted_law_comparison": null,
+        "conditional_root_mass_window_or_physical_root_replacement": null
+      },
+      "scope_notes": "No division by physical Pfaffian. Conditional scalar root, actual source radius and physical Ward root must not be identified without a theorem."
+    }
+  },
+  "meaning": "Human source audit with exact arithmetic/provenance checks. Null means no certified actual bound is supplied by these pinned inputs. Declaration consistency is never mathematical acceptance."
+}

@@ -1,0 +1,33 @@
+{
+  "status": "PASS_SOURCE_BYTES",
+  "files": 26,
+  "ids": [
+    "rules:AGENTS.md",
+    "rules:n1/AGENTS.md",
+    "rules:COORDINATION.md",
+    "rules:CONTRIBUTING.md",
+    "rules:AGENT_BRIEFING.md",
+    "rules:n1/research/INDEX.md",
+    "rules:coordination/project.json",
+    "frozen:catalog.md",
+    "frozen:workflow.md",
+    "frozen:obstructions.md",
+    "frozen:ledger.json",
+    "archived_PR166_rubric",
+    "P241",
+    "P242",
+    "P245_covariance",
+    "P245_margin",
+    "P245_condition",
+    "P245_cut_rate",
+    "P245_longitudinal",
+    "P246",
+    "P247",
+    "conditional_mass",
+    "clipped_sources",
+    "signed_schur",
+    "negative_pfaffian_N432",
+    "actual_stiffness_response"
+  ],
+  "mathematical_acceptance": false
+}

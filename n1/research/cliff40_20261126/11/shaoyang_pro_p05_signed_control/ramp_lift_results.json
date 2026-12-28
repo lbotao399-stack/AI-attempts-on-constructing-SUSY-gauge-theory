@@ -1,0 +1,46 @@
+{
+  "status": "PASS",
+  "exact_green": {
+    "finite_periods": 47,
+    "period_interval": [
+      3,
+      49
+    ],
+    "max_rational_sine_bound_period": 49,
+    "max_rational_sine_bound_decimal_display_only": 0.5356537019048523,
+    "tail_threshold_H": 25,
+    "tail_rational": "3404613966717/4647768125000",
+    "tail_decimal_display_only": 0.7325266397012867,
+    "analytic_tail_covers": "all N >= 50",
+    "claimed_exact_bound": "3/4"
+  },
+  "ramp": {
+    "scalar_ramp_checks": 54,
+    "noncommuting_matrix_checks": 9,
+    "canonical_source_diagonal_bound": "5/4",
+    "same_radius_pair_weight": "15/16",
+    "two_optimized_source_budgets": "3135/3136, 207/208",
+    "rejected_radius_budget_negative_control": "39/32"
+  },
+  "fock": {
+    "complete_occupation_subsets": 256,
+    "largest_ratio_is_all_unoccupied": true
+  },
+  "cofactors": {
+    "all_degree_cofactor_checks": 24,
+    "body_signs": {
+      "negative": -1,
+      "zero": 0,
+      "noncommuting": -1
+    },
+    "zero_body_saturation": "exactly 1",
+    "scope": "algebraic controls, not Wilson gauge samples"
+  },
+  "display": {
+    "noncertificate_float_display": true,
+    "old_expanded_bulk_coefficient_without_1_over_1_minus_t": 1052144.7265265689,
+    "new_expanded_bulk_coefficient_without_1_over_1_minus_t": 27.835860360956335,
+    "coefficient_ratio": 37798.17519139262,
+    "remaining_volume_power": "V*t^(5/2)"
+  }
+}

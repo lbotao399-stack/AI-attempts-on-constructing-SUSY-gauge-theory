@@ -1,0 +1,496 @@
+{
+  "schema": 1,
+  "task": "SUSY-C14-FU01 / cliff40-11",
+  "human_operator": "Guo Shaoyang",
+  "ai_system": "ChatGPT GPT-6 Astra Pro with separately attributed internal agents",
+  "commits": {
+    "input_pr256": "84406798eefa2d598621201d330361614a3e9d10",
+    "observed_main": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+    "input_pr246": "e5bb30e5900fd62b7ee42264d974b0359404d75d",
+    "input_pr260": "cdb55837522bedf2bc352cfccf98e98823350bd8",
+    "frozen_rubric": "b1ad828db63243a62941cc7416fe970710ffc654"
+  },
+  "branch": "shaoyang-susy-pro-20261201-p05",
+  "pr_number": 256,
+  "pr_base": "main",
+  "output_directory": "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/fu01_original_measure",
+  "output_commit": "Full published head is recorded in PR256 body and final handoff; no circular self-reference.",
+  "inputs": [
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "AGENTS.md",
+      "git_blob": "f09252b7a1c1360df61453a508846a3ccd033fe7",
+      "sha256": "d2dfa4dfbbb3381c0780b749884c458cca93f1e9cee34e87f80e9e3b2cecf8a1",
+      "role": "inherited immutable dependency from pinned P05 manifest"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "COORDINATION.md",
+      "git_blob": "8fa61d8782ccc00b201f72f8fb8697e94383d8c1",
+      "sha256": "47fdc8f76caa495d7542ede060a775b0cea336ab2442bdd7ee13d13f8a1bacd0",
+      "role": "inherited immutable dependency from pinned P05 manifest"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "CONTRIBUTING.md",
+      "git_blob": "102277df991646e9e8250bd7e91bef2d744495a8",
+      "sha256": "b3cd92929bb2d24d283c59eb71f2361af80d69e65a714b1aa255ff2ee6fa1f17",
+      "role": "inherited immutable dependency from pinned P05 manifest"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "AGENT_BRIEFING.md",
+      "git_blob": "b0d62613960e8f1c07233471a807c6fc26029612",
+      "sha256": "542a70688f4a25ef61f52969832c10f5f28ee1337fcc3d5c576821024ab494cb",
+      "role": "inherited immutable dependency from pinned P05 manifest"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "n1/AGENTS.md",
+      "git_blob": "5efce59c0aca3b59c59d8708c23d299310c2145a",
+      "sha256": "70861fffc481c9ec5d34b57e9c88fc104ea01758cc621043b66a16cb5b3151ba",
+      "role": "inherited immutable dependency from pinned P05 manifest"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "n1/milestones/catalog.md",
+      "git_blob": "d2a6927ba4f102cfe3b3c1ca5ecd786b27b08886",
+      "sha256": "2b9a5235787ae99521939758ab8a42bb307901bae7d0b9dec92973d30d625c88",
+      "role": "inherited immutable dependency from pinned P05 manifest"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "n1/milestones/workflow.md",
+      "git_blob": "3f735d72c96156543597a3ac50c9511bd0bf2d4c",
+      "sha256": "f069fa1b60e6d773c6525a773b761c97d117e18c22a1d5385cd9fb4ddc4c94c0",
+      "role": "inherited immutable dependency from pinned P05 manifest"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "n1/milestones/README.md",
+      "git_blob": "583117085ef38910345c8d7e402803b261f6cab6",
+      "sha256": "a963539c79b3d6e6b4b879a2b68992f03266101e060a195a5b6b337d76a8b7b6",
+      "role": "inherited immutable dependency from pinned P05 manifest"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "n1/milestones/obstructions.md",
+      "git_blob": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+      "sha256": "a7642c0968860bdae97099cbf697e9c44e0ca7486a31ee5de0695bf3540dc710",
+      "role": "inherited immutable dependency from pinned P05 manifest"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "n1/research/cliff40_20261126/13/coupled_physical_response.md",
+      "git_blob": "4c32c93fbb9aa86f740e7f27ea96af07aa9c3f98",
+      "sha256": "2ac570f51d3c40dd34c72081d8c91b630321a509493e376757d68add900ef4ac",
+      "role": "inherited immutable dependency from pinned P05 manifest"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "n1/research/stage45_october_conditional_mass_sign_20261128/conditional_mass_sign.md",
+      "git_blob": "864ab6ba4e2aa34464a6b70ed80a2c98b701f368",
+      "sha256": "485daf8a71ab460531bed166213d145657d693c512f84b07700da551e8f2e3a0",
+      "role": "inherited immutable dependency from pinned P05 manifest"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "n1/research/stage45_october_clipped_sources_20261128/clipped_ordered_sources.md",
+      "git_blob": "14af5e0cc665c873e09dc92c923a1c54add8f3bb",
+      "sha256": "ba64bfde5c8b91c0ac5e167b5d8b6bab7e69f4abe9cf8faa66a11ce0b43c240b",
+      "role": "inherited immutable dependency from pinned P05 manifest"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "n1/research/team_20261124/c14/negative_mass_spectrum/README.md",
+      "git_blob": "c25b0c864173fb9ee982160c715279e7ac727950",
+      "sha256": "4702be65da056d712dee7af243224a64a357f3a32f60411da68468f8d9dd1955",
+      "role": "inherited immutable dependency from pinned P05 manifest"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "n1/research/team_20261124/c14/negative_mass_spectrum/reduction.md",
+      "git_blob": "292116ad177a726735eec1ace4ba30e64eb2600d",
+      "sha256": "564c517b88797ef1a9c473c91690a06ec218e9690c99abb81faec89e4ef940f2",
+      "role": "inherited immutable dependency from pinned P05 manifest"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "n1/research/team_20261124/c14/negative_mass_spectrum/sharpness.md",
+      "git_blob": "fa4bbd3d00b087f7932cd6b0c489e23c32fe1e97",
+      "sha256": "067e5d02eda3e192083f1e1d7c8a7e664de4844cfc4346feeca70b2e92444fb9",
+      "role": "inherited immutable dependency from pinned P05 manifest"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "n1/research/stage35_followup_20261124/sources/signed_mass_transfer_boundary.md",
+      "git_blob": "5505e61ed4326ebadd3e537e5408bbbfdee324da",
+      "sha256": "4c9edde331c89a889dc235e0963b2a290614afae04bac08ee0ce5c687c359a0b",
+      "role": "inherited immutable dependency from pinned P05 manifest"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "n1/research/stage41_physical_20261125/sources/complete_canonical_curvature_bound.md",
+      "git_blob": "7bbf024e35356c1d63e24b2407fa0429185188c0",
+      "sha256": "f3d8d85fcc8f9cba5fa57bef42d62f2fc141f4d494b9ee2c77873bc3c2b78c35",
+      "role": "inherited immutable dependency from pinned P05 manifest"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "n1/research/stage45_curved_20261124/mass/wilson_mass_normalization.md",
+      "git_blob": "4ee9b8002ebc3b729d54cf3f2a25879079a0f901",
+      "sha256": "89bee8ace296063319cd807623e1bc6b8660e6a94cd988baa5f1a67ae5eb0e9c",
+      "role": "inherited immutable dependency from pinned P05 manifest"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "n1/research/stage45_wilson_homogeneous_sign_20261128/homogeneous_negative_pfaffian.md",
+      "git_blob": "bef9409cee9fc0062b3fe654e221c189274247d9",
+      "sha256": "8d41323e58d0d6a9b4bab8290ca075ac3c200711b0b1a7bb12bedb6f9127a0bb",
+      "role": "inherited immutable dependency from pinned P05 manifest"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "n1/research/stage45_wilson_homogeneous_sign_20261128/verify_homogeneous_sign.py",
+      "git_blob": "027fd816ed1e15c961301a908c555a2be1dc5c4b",
+      "sha256": "6ac80f284c6ebdc19900d61b69e21ca700dffe27dc99be41c41db49730255119",
+      "role": "inherited immutable dependency from pinned P05 manifest"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "n1/research/shaoyang-verified-evidence-20261126/C14/c14_finite_average_sign_mass_reflection.md",
+      "git_blob": "6115db2c98f9ea26020ab2875ee682d641060f6c",
+      "sha256": "602d6ad891ea3ccac8e6c2b83ed532250609d7ed5c4e3e374947d83a8b557f12",
+      "role": "inherited immutable dependency from pinned P05 manifest"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "n1/research/shaoyang-verified-evidence-20261126/C14/c14_finite_first_order_sign_cancellation.md",
+      "git_blob": "3ba1168e8281cdb19b366730b4603867de820072",
+      "sha256": "5899844998a00509cbb2095eead4d6c64895ce715f6fd061c727082e4a1df399",
+      "role": "inherited immutable dependency from pinned P05 manifest"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "n1/research/shaoyang-verified-evidence-20261126/C14/c14_reflection_scaling_denominator_bridge.md",
+      "git_blob": "0369289324faa05556b26a152b2fe5047d984e0b",
+      "sha256": "bb48b882e3edc37745a592f0613ad2382b9a094c29fa3337532bbdfea1eb0b68",
+      "role": "inherited immutable dependency from pinned P05 manifest"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "n1/research/shaoyang-verified-evidence-20261126/C14/c14_truncated_spectral_negative_sector.md",
+      "git_blob": "e942dfca5e2fa5b4c39261f93fadec07a4d9a7af",
+      "sha256": "9d2108e22799fad6a5fce504bfd04cab16dc4793be46930d50a50ad353b0b67e",
+      "role": "inherited immutable dependency from pinned P05 manifest"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "n1/research/shaoyang-verified-evidence-20261126/C14/c14_reflected_low_four_tail_criterion.md",
+      "git_blob": "51e660febc2902e44510ebf1bdf866335a0a10d5",
+      "sha256": "345d985097bd1894496ee0f82da8eee17fc8b20bf6cc88e296367e55fa953226",
+      "role": "inherited immutable dependency from pinned P05 manifest"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "n1/research/shaoyang-verified-evidence-20261126/C14/c14_high_product_short_walk.md",
+      "git_blob": "4ddcc75552dd528e13ab06edbe854a37adfd5748",
+      "sha256": "8666117e8b64dcfa757cbdf8e31c35c0a0f2fe9a23dfa557dfc6d772616f5635",
+      "role": "inherited immutable dependency from pinned P05 manifest"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "n1/research/shaoyang-verified-evidence-20261126/C14/c14_high_product_short_walk_independent_audit.md",
+      "git_blob": "d3b620864c1d40a3811a79aa4cb90ad248749850",
+      "sha256": "e9f4bfb5ed0b4a90061ece712d22af78c7d0877dc99f2a6c2cc0cf4825e614e9",
+      "role": "inherited immutable dependency from pinned P05 manifest"
+    },
+    {
+      "commit": "e5bb30e5900fd62b7ee42264d974b0359404d75d",
+      "path": "n1/research/cliff40_20261126/11/shaoyang_negative_common_domain/README.md",
+      "git_blob": "9077201c2f1d00206bc6e94cf719148dcfb7c24f",
+      "sha256": "56f126f8e364f1dae51e8d2c1b1b9273f287137d090ae3519c8b89d9f44c4ae0",
+      "role": "inherited immutable dependency from pinned P05 manifest"
+    },
+    {
+      "commit": "b1ad828db63243a62941cc7416fe970710ffc654",
+      "path": "n1/milestones/catalog.md",
+      "git_blob": "d2a6927ba4f102cfe3b3c1ca5ecd786b27b08886",
+      "sha256": "2b9a5235787ae99521939758ab8a42bb307901bae7d0b9dec92973d30d625c88",
+      "role": "inherited immutable dependency from pinned P05 manifest"
+    },
+    {
+      "commit": "84406798eefa2d598621201d330361614a3e9d10",
+      "path": "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/README.md",
+      "git_blob": "3e7e48dcc1318624181a1c08bf15c7ff578a2aff",
+      "sha256": "87710e2bc6907241d8dd454a09b50502097783c7064f99564316a2334d3c2bda",
+      "role": "direct pinned P05 input; no old scientific replay"
+    },
+    {
+      "commit": "84406798eefa2d598621201d330361614a3e9d10",
+      "path": "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/ramp_lift.md",
+      "git_blob": "7fc47af393a639d454fba82e39b664e9376786a4",
+      "sha256": "2161574f3afffef1cf09ad191daaae8cda7f63edf8ddd6d73cb7872051b9feb9",
+      "role": "direct pinned P05 input; no old scientific replay"
+    },
+    {
+      "commit": "84406798eefa2d598621201d330361614a3e9d10",
+      "path": "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/witness_budget.md",
+      "git_blob": "417daa0a39a9ae9d407b858612c48e1395318a72",
+      "sha256": "912fd2a4da1a59e8539b2e11acd13e63949c5e09901ca877ee38fcd984189c3c",
+      "role": "direct pinned P05 input; no old scientific replay"
+    },
+    {
+      "commit": "84406798eefa2d598621201d330361614a3e9d10",
+      "path": "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/negative_neighborhood.md",
+      "git_blob": "7cc6aeb79ac0d367128de647e78a78a3e2f77705",
+      "sha256": "4c0967a18b2290a840a28fe3b922e4ecb40ec34b3f7ced8de11e92c193a8dfb8",
+      "role": "direct pinned P05 input; no old scientific replay"
+    },
+    {
+      "commit": "84406798eefa2d598621201d330361614a3e9d10",
+      "path": "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/source_gram_bound.md",
+      "git_blob": "a251fd77e2ce5fd14b7851a1ba35a8f276190568",
+      "sha256": "87d1410743ca5a45a1c253a89fd505519e0ad3a66ef5a02fd7f24578bd5c30ed",
+      "role": "direct pinned P05 input; no old scientific replay"
+    },
+    {
+      "commit": "84406798eefa2d598621201d330361614a3e9d10",
+      "path": "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/spin_trace_bound.md",
+      "git_blob": "8dec4d5fa60ce8b9561df3d47a778059fb09bd22",
+      "sha256": "535f62ad25e6c888c6e7f0111ead33d0e8cac9c1bba46d2e83164e4017bd04cf",
+      "role": "direct pinned P05 input; no old scientific replay"
+    },
+    {
+      "commit": "84406798eefa2d598621201d330361614a3e9d10",
+      "path": "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/verify_spin_trace.py",
+      "git_blob": "ec6c873f7cfaad8f1deaad1bd0dbd349210a2ff1",
+      "sha256": "f79f73407720a2bb0cc20eaf936188c18053c9747468c95b16673c3bf122833c",
+      "role": "direct pinned P05 input; no old scientific replay"
+    },
+    {
+      "commit": "84406798eefa2d598621201d330361614a3e9d10",
+      "path": "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/manifest.json",
+      "git_blob": "cd5b05df7d801706c8956f2fbae10f6949e12893",
+      "sha256": "23fcf15b02af6e58d922b565d2745549c4cc4f6fdb5a8c94cd932102801002df",
+      "role": "direct pinned P05 input; no old scientific replay"
+    },
+    {
+      "commit": "84406798eefa2d598621201d330361614a3e9d10",
+      "path": "n1/research/shaoyang-verified-evidence-20261126/C14/c14_adjoint_conditional_sign_obstruction.md",
+      "git_blob": "cead218bfa7ea6771789b11ec6bfa4866df70e42",
+      "sha256": "b6e8b814810b6374e2ea839014790c1ae10c445bd63b7cfd8fb07dd1d5e402a7",
+      "role": "read inherited exact original-law conditional input"
+    },
+    {
+      "commit": "84406798eefa2d598621201d330361614a3e9d10",
+      "path": "n1/research/shaoyang-verified-evidence-20261126/C14/c14_finite_positive_ball_mass.md",
+      "git_blob": "7762c993a88fd0729bcf1b4989c9cd1400b5cf5a",
+      "sha256": "9bf837dc284a8a3621d5d5ca7a7300373c94cbd421d57cadf1fbdd594318001c",
+      "role": "read inherited exact original-law conditional input"
+    },
+    {
+      "commit": "84406798eefa2d598621201d330361614a3e9d10",
+      "path": "n1/research/shaoyang-verified-evidence-20261126/C14/c14_antipodal_adjoint_marginal.md",
+      "git_blob": "27116e1f44c978f31d2c4545cf423f9cfc9090ac",
+      "sha256": "c91575ac9d0501b6bdf4f78742f1870c71fbc6d56d1339e1e77af2e0868fd07c",
+      "role": "read inherited exact original-law conditional input"
+    },
+    {
+      "commit": "84406798eefa2d598621201d330361614a3e9d10",
+      "path": "n1/research/shaoyang-verified-evidence-20261126/C14/c14_original_spatial_current_contact.md",
+      "git_blob": "fe66b1713fc6f2e449730f7d0dc3df857c0855c3",
+      "sha256": "0786236425d66852ab219c677bb212d5cc2d393725c3f1654cffa9dacdc504ff",
+      "role": "read inherited exact original-law conditional input"
+    },
+    {
+      "commit": "cdb55837522bedf2bc352cfccf98e98823350bd8",
+      "path": "n1/research/cliff40_20261126/16/shaoyang_same_witness_20261201/PROOF.md",
+      "git_blob": "6b5a7897e1821ab33dc07e5b2fe495b5e617ba88",
+      "sha256": "6ae649cd8c6cf3a222b75ae7351af007e339fde1c12a9921ad7685982d40d752",
+      "role": "read same physical witness and exact law-change bridge"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "coordination/tasks.json",
+      "git_blob": "f35ce6dff24cf77deeefdc0c33e374212e1d1823",
+      "sha256": "440dab7d5a54c2e9129e455e1a3d7b7d6cabf786e233c6706f6b6239e3fe584f",
+      "role": "existing task scope and issue links; not ownership"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": ".github/pull_request_template.md",
+      "git_blob": "db0837a323d53f7c34a1ae0981b6f2f5064e6810",
+      "sha256": "0fba7ba360f96d3cd214619e0c02e07f2c8ad803e702f5e0bf17b77b9805d2e3",
+      "role": "unchanged repository PR template"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "README.md",
+      "sha256": "fb196d555196a173d1d4febc1a78ba6c4e70dac94d3e7b54f7491abec24ac165",
+      "bytes": 11284
+    },
+    {
+      "path": "RECEIPT.md",
+      "sha256": "911d228df456b827d5bcc73bfe93651dfc2fb8346e4d36afb82191948860f43b",
+      "bytes": 9138
+    },
+    {
+      "path": "REVIEW_conditional.md",
+      "sha256": "2dc66e43f5cc4965df2adea4fc5cb2912c21185af03cb14be1622eac94f20eaf",
+      "bytes": 5965
+    },
+    {
+      "path": "REVIEW_density_dual.md",
+      "sha256": "171363669325d53b5ea1576a2ddae922c00ade103e9046d379740c2b6183aede",
+      "bytes": 11501
+    },
+    {
+      "path": "REVIEW_gauge_orbit.md",
+      "sha256": "46174ab5c506f45903b42323891b5a12e32edeccd5905a2e94e18502a83c274f",
+      "bytes": 9309
+    },
+    {
+      "path": "REVIEW_obstruction.md",
+      "sha256": "daec35510c27a9750884981b0a4d4617406056ceea00620c30d9516948e20ace",
+      "bytes": 6572
+    },
+    {
+      "path": "REVIEW_packet.md",
+      "sha256": "5dd493222e67d6a95ca6f4542482bc63de7799769c8caee5c26758709a6e3177",
+      "bytes": 9819
+    },
+    {
+      "path": "conditional_split.md",
+      "sha256": "edf2467d0541614b9ccaf6a3b6a0a02a0208dad64dd9836e7466317c9347cfc8",
+      "bytes": 10676
+    },
+    {
+      "path": "conditional_split_results.json",
+      "sha256": "2f3669cbd2ff3910cd76ae92f8e080e3f84351cd3cf9e15947a16a443edd6cd4",
+      "bytes": 2858
+    },
+    {
+      "path": "density_bounds.md",
+      "sha256": "3753b909a9b88241db187642592d039b05a64975e2cc3feb88b9756321777b81",
+      "bytes": 13860
+    },
+    {
+      "path": "density_bounds_results.json",
+      "sha256": "03750640c9054a6e0a2f263f081f4d0f600499b03093e782c1719c24bf008396",
+      "bytes": 2701
+    },
+    {
+      "path": "gauge_orbit_patch.md",
+      "sha256": "e4bfd4eacb3f052be75782918ac58cf83283246e157a9d1d7943233230092363",
+      "bytes": 12102
+    },
+    {
+      "path": "gauge_orbit_results.json",
+      "sha256": "abbe41437b70edf3d6a0d0a680c31564fded98c261312c00a6ad80058a606379",
+      "bytes": 2221
+    },
+    {
+      "path": "normalized_dual.md",
+      "sha256": "6cbd44a2f501b4a73ab726560f325d1d1c201ba2d2d1ee42a8a51d404af26a42",
+      "bytes": 8374
+    },
+    {
+      "path": "obstruction.md",
+      "sha256": "8bc1002752194a195c201d6657470772dc546e7002116ae73df6881a21321b7f",
+      "bytes": 10416
+    },
+    {
+      "path": "obstruction_results.json",
+      "sha256": "acbc079c9433d8dedc540caf5ba95d3cebd34cbbfacd86ebe99762aef87db17b",
+      "bytes": 2255
+    },
+    {
+      "path": "repository_checks.json",
+      "sha256": "edee88e5375214602ddd023ee8072bd6b6cf66e6e644c4df1ca2648107ecbcb8",
+      "bytes": 1111
+    },
+    {
+      "path": "verify_conditional_split.py",
+      "sha256": "e7524db68f85c6af081464ab00be0b57f7787e84a5085dff6dbc58f6a317bcc1",
+      "bytes": 4832
+    },
+    {
+      "path": "verify_density_bounds.py",
+      "sha256": "a2f52aa73b8bfdda1ef4dfdcf446d6cf9b33b5b8dfd0fe2f629d87f3a6a54208",
+      "bytes": 8263
+    },
+    {
+      "path": "verify_gauge_orbit.py",
+      "sha256": "3b2ec89082e4b54f1ba377ed4012449dfe69f45398a7254829640b1569315bfb",
+      "bytes": 7520
+    },
+    {
+      "path": "verify_manifest.py",
+      "sha256": "20c6a6713d5a88ac3e73ded93e91d6a0781949392e4dd2f0a61516e21603c6bb",
+      "bytes": 3031
+    },
+    {
+      "path": "verify_obstruction.py",
+      "sha256": "ccd71b4b82244b35f0cd60369f6b34aa2688a6fe8b19ca621a72e3c388ea51a7",
+      "bytes": 7012
+    }
+  ],
+  "review_bindings": [
+    {
+      "review": "REVIEW_conditional.md",
+      "reviewed": [
+        "conditional_split.md",
+        "verify_conditional_split.py"
+      ]
+    },
+    {
+      "review": "REVIEW_obstruction.md",
+      "reviewed": [
+        "obstruction.md",
+        "verify_obstruction.py"
+      ]
+    },
+    {
+      "review": "REVIEW_density_dual.md",
+      "reviewed": [
+        "density_bounds.md",
+        "verify_density_bounds.py",
+        "normalized_dual.md"
+      ]
+    },
+    {
+      "review": "REVIEW_gauge_orbit.md",
+      "reviewed": [
+        "gauge_orbit_patch.md",
+        "verify_gauge_orbit.py"
+      ]
+    },
+    {
+      "review": "REVIEW_packet.md",
+      "reviewed": [
+        "README.md",
+        "RECEIPT.md",
+        "normalized_dual.md",
+        "gauge_orbit_patch.md",
+        "repository_checks.json"
+      ]
+    }
+  ],
+  "research_results": [
+    "conditional_split_results.json",
+    "obstruction_results.json",
+    "density_bounds_results.json",
+    "gauge_orbit_results.json"
+  ],
+  "current_scope": "New FU01 directory only; all preexisting tracked files unchanged relative to input_pr256.",
+  "index_gate": "Read-only --check returns stale; shared-index regeneration explicitly forbidden by current user.",
+  "review_type": "Distinct-agent internal AI scope reviews; no external human or formal proof-kernel claim.",
+  "scientific_status": "Bounded original-law results; no physical tuned-root identification, full-negative-sector bound, global ramp improvement, scale-uniform physical-source bound, C14 closure, or score change.",
+  "generation_corrections": [
+    "Initial manifest-generation lookup used the macOS-readable uppercase PR-template filename; Git rejected that case. Corrected to the tracked lowercase .github/pull_request_template.md before writing this manifest. No scientific verifier or proof changed."
+  ],
+  "old_scientific_replays": 0,
+  "gpu_runs": 0
+}

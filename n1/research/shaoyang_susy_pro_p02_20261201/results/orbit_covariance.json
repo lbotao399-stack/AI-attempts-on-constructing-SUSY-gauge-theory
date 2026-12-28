@@ -1,0 +1,16 @@
+{
+  "adjoint_casimir_entries": 9,
+  "clover_leaves_per_plane": 4,
+  "color_twirl_projector_rank": 1,
+  "complete_spinor_output_entries": 16,
+  "complete_tensor_gram_entries": 9,
+  "conditional_correlation": "1",
+  "haar_first_moment_entries": 9,
+  "haar_second_moment_entries": 81,
+  "independent_orbit_negative_control": "zero versus nonzero full same-orbit pairing",
+  "method": "exact rational and Gaussian-rational SU(2) Haar/Clifford algebra",
+  "nonzero_electric_planes_in_tensor_fixture": 3,
+  "periodic_N": 36,
+  "physical_endpoint_evaluated": false,
+  "physical_rank_witness_minor": "-8/125"
+}

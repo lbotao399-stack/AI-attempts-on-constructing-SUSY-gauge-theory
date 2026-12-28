@@ -1,0 +1,10 @@
+{
+  "status": "PASS_CONDITIONAL_INTAKE",
+  "scope": "finite_auxiliary",
+  "domain_fingerprint": "7e06e83d01a10a677d192d65e26ddb545626e4b46da7721dea0beb9675eab80d",
+  "abs_delta_over_c2_squared_lower": "1",
+  "source_ratio_upper": "4/3",
+  "scientific_acceptance": false,
+  "transversality_or_uniqueness": false,
+  "physical_estimates_computed": false
+}

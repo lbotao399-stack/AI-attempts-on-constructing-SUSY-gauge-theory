@@ -1,0 +1,141 @@
+{
+  "sources": [
+    {
+      "commit": "6cdea086509eac8902e4d9802f6fa7638901c949",
+      "path": "n1/research/shaoyang_b08_endpoints_20261201/signed_projection.md",
+      "git_blob": "149a2c9cfb28f37d7247c5d0d76f0e7177314670",
+      "sha256": "c7ba64560674409d66010e5375df523b08a5696887941eaadcf1fb74917b6df6",
+      "vendored_path": "inputs/signed_projection.md"
+    },
+    {
+      "commit": "6cdea086509eac8902e4d9802f6fa7638901c949",
+      "path": "n1/research/shaoyang_b08_endpoints_20261201/inputs/original_condition.md",
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f",
+      "vendored_path": "inputs/original_condition.md"
+    },
+    {
+      "commit": "c9db87beb60f435f279905616445aeb4fd897132",
+      "path": "n1/research/cliff40_20261126/15/b08_canonical_current_20261130/complete_electric_column_and_cut_rate.md",
+      "git_blob": "74570bae2ad43c1da0534d66a37d6ba618213dcd",
+      "sha256": "f7b38ab22d1e7cd7c3c248b7177aae3bf4f4b0e5e779c2b30e856bf2e75577cb",
+      "vendored_path": "inputs/complete_electric_column_and_cut_rate.md"
+    },
+    {
+      "commit": "c9db87beb60f435f279905616445aeb4fd897132",
+      "path": "n1/research/cliff40_20261126/15/b08_joint_haar_block_20261129/conditional/joint_conditional_haar_identity.md",
+      "git_blob": "470f1ab1c8c849d120bc6b54e565924b8bb29fcb",
+      "sha256": "21588d984c783c91335d7e2bded38544c36d09e32efa1e683e8dded922798bd2",
+      "vendored_path": "inputs/joint_conditional_haar_identity.md"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "vendored_path": "inputs/current_and_ward.md"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "n1/research/stage35_20261124/currents/positive_mass_contact.md",
+      "git_blob": "80ff6b6517f5e697022eba4751a2b6769a8e8566",
+      "sha256": "a2981f43fdd16c5ce07f74577e062d63fbac7d9015819271d12d61218c8c1d64",
+      "vendored_path": "inputs/positive_mass_contact.md"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "n1/research/team_20261124/b08/verify_b08.py",
+      "git_blob": "04cac4dd92daf863d16e46e4b6230ea83b702948",
+      "sha256": "e9a1306f70cf764694cc7a74e175994f36502812a1f675dbb392435349d4014d",
+      "vendored_path": "inputs/project_gamma_basis.py"
+    },
+    {
+      "commit": "6cdea086509eac8902e4d9802f6fa7638901c949",
+      "path": "n1/research/shaoyang_b08_endpoints_20261201/inputs/actual_endpoint_margin_scope.md",
+      "git_blob": "ae5c563092c1f2215273a130033eee3608e1ebce",
+      "sha256": "b989b909019efbd41181545b434f5d08f877f439de1de65690e08ffe1359bfa7",
+      "vendored_path": "inputs/actual_endpoint_margin_scope.md"
+    },
+    {
+      "commit": "2d8fdb9cc98ee492e7ab9406fa3dd841edc316a6",
+      "path": "n1/research/cliff40_20261126/15/b08_center_ward_20261128/reviews/positive_endpoint_frequency.md",
+      "git_blob": "0e6c01af56ea637713bdfce288f4a05deabc1744",
+      "sha256": "e8bd96de6996b9f74162ada5cdda9447e80a3d808db1eed83677974faca8189f",
+      "vendored_path": "inputs/positive_endpoint_frequency.md"
+    }
+  ],
+  "protected_inputs": [
+    {
+      "path": "AGENTS.md",
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "sha256": "d2dfa4dfbbb3381c0780b749884c458cca93f1e9cee34e87f80e9e3b2cecf8a1",
+      "git_blob": "f09252b7a1c1360df61453a508846a3ccd033fe7"
+    },
+    {
+      "path": "n1/AGENTS.md",
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "sha256": "70861fffc481c9ec5d34b57e9c88fc104ea01758cc621043b66a16cb5b3151ba",
+      "git_blob": "5efce59c0aca3b59c59d8708c23d299310c2145a"
+    },
+    {
+      "path": "COORDINATION.md",
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "sha256": "47fdc8f76caa495d7542ede060a775b0cea336ab2442bdd7ee13d13f8a1bacd0",
+      "git_blob": "8fa61d8782ccc00b201f72f8fb8697e94383d8c1"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "sha256": "b3cd92929bb2d24d283c59eb71f2361af80d69e65a714b1aa255ff2ee6fa1f17",
+      "git_blob": "102277df991646e9e8250bd7e91bef2d744495a8"
+    },
+    {
+      "path": "coordination/project.json",
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "sha256": "bf5a447d6374276a1d30a669dd8b4bb02bfe7d11e79baab482d1040b24db3e9b",
+      "git_blob": "828bf8fcd9626aae6429632599c6a3394dcc2f66"
+    },
+    {
+      "path": "coordination/assessment.json",
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "sha256": "6a9e4cefec6867c4ae4bc31e42ff22d46e797bd94849980e7b77d2b5278f8847",
+      "git_blob": "e28fe3f28260cc4fa3f0dbc7969bb96ac854e729"
+    },
+    {
+      "path": "coordination/tasks.json",
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "sha256": "440dab7d5a54c2e9129e455e1a3d7b7d6cabf786e233c6706f6b6239e3fe584f",
+      "git_blob": "f35ce6dff24cf77deeefdc0c33e374212e1d1823"
+    },
+    {
+      "path": "n1/milestones/ledger.json",
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "sha256": "79a312a4e18ad644d04fbc11f65fcf5c9cbecb44c9f1b7d031d22304ad8a51a7",
+      "git_blob": "e4de9bd123cb27b6aa89fdc5f597a5df0b913d74"
+    },
+    {
+      "path": "n1/milestones/assessment.json",
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "sha256": "6a9e4cefec6867c4ae4bc31e42ff22d46e797bd94849980e7b77d2b5278f8847",
+      "git_blob": "e28fe3f28260cc4fa3f0dbc7969bb96ac854e729"
+    },
+    {
+      "path": "n1/milestones/catalog.md",
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "sha256": "2b9a5235787ae99521939758ab8a42bb307901bae7d0b9dec92973d30d625c88",
+      "git_blob": "d2a6927ba4f102cfe3b3c1ca5ecd786b27b08886"
+    },
+    {
+      "path": "n1/milestones/workflow.md",
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "sha256": "f069fa1b60e6d773c6525a773b761c97d117e18c22a1d5385cd9fb4ddc4c94c0",
+      "git_blob": "3f735d72c96156543597a3ac50c9511bd0bf2d4c"
+    },
+    {
+      "path": "n1/milestones/obstructions.md",
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "sha256": "a7642c0968860bdae97099cbf697e9c44e0ca7486a31ee5de0695bf3540dc710",
+      "git_blob": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab"
+    }
+  ]
+}

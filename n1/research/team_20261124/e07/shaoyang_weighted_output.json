@@ -1,0 +1,56 @@
+{
+  "base": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+  "source_hashes_verified": 6,
+  "scope": "finite algebra; no interacting measure estimate",
+  "sizes": [
+    {
+      "N": 3,
+      "exact_seam_witness": "2",
+      "cosine_seam": -1.4999999999999998,
+      "multiplier_error": 0.5435164422364771
+    },
+    {
+      "N": 6,
+      "exact_seam_witness": "5",
+      "cosine_seam": -1.8660254037844388,
+      "multiplier_error": 0.14159265358979312
+    },
+    {
+      "N": 12,
+      "exact_seam_witness": "11",
+      "cosine_seam": -1.9659258262890682,
+      "multiplier_error": 0.03576411235954424
+    },
+    {
+      "N": 24,
+      "exact_seam_witness": "23",
+      "cosine_seam": -1.9914448613738105,
+      "multiplier_error": 0.008964040308555354
+    },
+    {
+      "N": 48,
+      "exact_seam_witness": "47",
+      "cosine_seam": -1.9978589232386035,
+      "multiplier_error": 0.0022424505429259334
+    },
+    {
+      "N": 96,
+      "exact_seam_witness": "95",
+      "cosine_seam": -1.9994645874763657,
+      "multiplier_error": 0.000560702699283766
+    }
+  ],
+  "N_exponents": {
+    "smooth_high": "-17/8",
+    "seam_high": "-9/8",
+    "current_density_worst": "-31/8"
+  },
+  "signed_counterexample": "exact amplification 1/epsilon; abstract, not Wilson",
+  "actual_SU2_clover_quaternion": [
+    "0",
+    "0",
+    "0",
+    "288/845"
+  ],
+  "result": "PASS"
+}

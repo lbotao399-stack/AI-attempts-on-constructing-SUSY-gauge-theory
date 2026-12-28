@@ -1,0 +1,389 @@
+{
+  "schema": 1,
+  "input_main": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+  "predecessor_pr": 246,
+  "predecessor_head": "e5bb30e5900fd62b7ee42264d974b0359404d75d",
+  "frozen_rubric": "b1ad828db63243a62941cc7416fe970710ffc654",
+  "branch": "shaoyang-susy-pro-20261201-p05",
+  "output_commit": "Recorded as the full published head SHA in the draft PR body and final handoff; no circular self-reference.",
+  "inputs": [
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "AGENTS.md",
+      "git_blob": "f09252b7a1c1360df61453a508846a3ccd033fe7",
+      "sha256": "d2dfa4dfbbb3381c0780b749884c458cca93f1e9cee34e87f80e9e3b2cecf8a1"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "COORDINATION.md",
+      "git_blob": "8fa61d8782ccc00b201f72f8fb8697e94383d8c1",
+      "sha256": "47fdc8f76caa495d7542ede060a775b0cea336ab2442bdd7ee13d13f8a1bacd0"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "CONTRIBUTING.md",
+      "git_blob": "102277df991646e9e8250bd7e91bef2d744495a8",
+      "sha256": "b3cd92929bb2d24d283c59eb71f2361af80d69e65a714b1aa255ff2ee6fa1f17"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "AGENT_BRIEFING.md",
+      "git_blob": "b0d62613960e8f1c07233471a807c6fc26029612",
+      "sha256": "542a70688f4a25ef61f52969832c10f5f28ee1337fcc3d5c576821024ab494cb"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "n1/AGENTS.md",
+      "git_blob": "5efce59c0aca3b59c59d8708c23d299310c2145a",
+      "sha256": "70861fffc481c9ec5d34b57e9c88fc104ea01758cc621043b66a16cb5b3151ba"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "n1/milestones/catalog.md",
+      "git_blob": "d2a6927ba4f102cfe3b3c1ca5ecd786b27b08886",
+      "sha256": "2b9a5235787ae99521939758ab8a42bb307901bae7d0b9dec92973d30d625c88"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "n1/milestones/workflow.md",
+      "git_blob": "3f735d72c96156543597a3ac50c9511bd0bf2d4c",
+      "sha256": "f069fa1b60e6d773c6525a773b761c97d117e18c22a1d5385cd9fb4ddc4c94c0"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "n1/milestones/README.md",
+      "git_blob": "583117085ef38910345c8d7e402803b261f6cab6",
+      "sha256": "a963539c79b3d6e6b4b879a2b68992f03266101e060a195a5b6b337d76a8b7b6"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "n1/milestones/obstructions.md",
+      "git_blob": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+      "sha256": "a7642c0968860bdae97099cbf697e9c44e0ca7486a31ee5de0695bf3540dc710"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "n1/research/cliff40_20261126/13/coupled_physical_response.md",
+      "git_blob": "4c32c93fbb9aa86f740e7f27ea96af07aa9c3f98",
+      "sha256": "2ac570f51d3c40dd34c72081d8c91b630321a509493e376757d68add900ef4ac"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "n1/research/stage45_october_conditional_mass_sign_20261128/conditional_mass_sign.md",
+      "git_blob": "864ab6ba4e2aa34464a6b70ed80a2c98b701f368",
+      "sha256": "485daf8a71ab460531bed166213d145657d693c512f84b07700da551e8f2e3a0"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "n1/research/stage45_october_clipped_sources_20261128/clipped_ordered_sources.md",
+      "git_blob": "14af5e0cc665c873e09dc92c923a1c54add8f3bb",
+      "sha256": "ba64bfde5c8b91c0ac5e167b5d8b6bab7e69f4abe9cf8faa66a11ce0b43c240b"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "n1/research/team_20261124/c14/negative_mass_spectrum/README.md",
+      "git_blob": "c25b0c864173fb9ee982160c715279e7ac727950",
+      "sha256": "4702be65da056d712dee7af243224a64a357f3a32f60411da68468f8d9dd1955"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "n1/research/team_20261124/c14/negative_mass_spectrum/reduction.md",
+      "git_blob": "292116ad177a726735eec1ace4ba30e64eb2600d",
+      "sha256": "564c517b88797ef1a9c473c91690a06ec218e9690c99abb81faec89e4ef940f2"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "n1/research/team_20261124/c14/negative_mass_spectrum/sharpness.md",
+      "git_blob": "fa4bbd3d00b087f7932cd6b0c489e23c32fe1e97",
+      "sha256": "067e5d02eda3e192083f1e1d7c8a7e664de4844cfc4346feeca70b2e92444fb9"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "n1/research/stage35_followup_20261124/sources/signed_mass_transfer_boundary.md",
+      "git_blob": "5505e61ed4326ebadd3e537e5408bbbfdee324da",
+      "sha256": "4c9edde331c89a889dc235e0963b2a290614afae04bac08ee0ce5c687c359a0b"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "n1/research/stage41_physical_20261125/sources/complete_canonical_curvature_bound.md",
+      "git_blob": "7bbf024e35356c1d63e24b2407fa0429185188c0",
+      "sha256": "f3d8d85fcc8f9cba5fa57bef42d62f2fc141f4d494b9ee2c77873bc3c2b78c35"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "n1/research/stage45_curved_20261124/mass/wilson_mass_normalization.md",
+      "git_blob": "4ee9b8002ebc3b729d54cf3f2a25879079a0f901",
+      "sha256": "89bee8ace296063319cd807623e1bc6b8660e6a94cd988baa5f1a67ae5eb0e9c"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "n1/research/stage45_wilson_homogeneous_sign_20261128/homogeneous_negative_pfaffian.md",
+      "git_blob": "bef9409cee9fc0062b3fe654e221c189274247d9",
+      "sha256": "8d41323e58d0d6a9b4bab8290ca075ac3c200711b0b1a7bb12bedb6f9127a0bb"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "n1/research/stage45_wilson_homogeneous_sign_20261128/verify_homogeneous_sign.py",
+      "git_blob": "027fd816ed1e15c961301a908c555a2be1dc5c4b",
+      "sha256": "6ac80f284c6ebdc19900d61b69e21ca700dffe27dc99be41c41db49730255119"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "n1/research/shaoyang-verified-evidence-20261126/C14/c14_finite_average_sign_mass_reflection.md",
+      "git_blob": "6115db2c98f9ea26020ab2875ee682d641060f6c",
+      "sha256": "602d6ad891ea3ccac8e6c2b83ed532250609d7ed5c4e3e374947d83a8b557f12"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "n1/research/shaoyang-verified-evidence-20261126/C14/c14_finite_first_order_sign_cancellation.md",
+      "git_blob": "3ba1168e8281cdb19b366730b4603867de820072",
+      "sha256": "5899844998a00509cbb2095eead4d6c64895ce715f6fd061c727082e4a1df399"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "n1/research/shaoyang-verified-evidence-20261126/C14/c14_reflection_scaling_denominator_bridge.md",
+      "git_blob": "0369289324faa05556b26a152b2fe5047d984e0b",
+      "sha256": "bb48b882e3edc37745a592f0613ad2382b9a094c29fa3337532bbdfea1eb0b68"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "n1/research/shaoyang-verified-evidence-20261126/C14/c14_truncated_spectral_negative_sector.md",
+      "git_blob": "e942dfca5e2fa5b4c39261f93fadec07a4d9a7af",
+      "sha256": "9d2108e22799fad6a5fce504bfd04cab16dc4793be46930d50a50ad353b0b67e"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "n1/research/shaoyang-verified-evidence-20261126/C14/c14_reflected_low_four_tail_criterion.md",
+      "git_blob": "51e660febc2902e44510ebf1bdf866335a0a10d5",
+      "sha256": "345d985097bd1894496ee0f82da8eee17fc8b20bf6cc88e296367e55fa953226"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "n1/research/shaoyang-verified-evidence-20261126/C14/c14_high_product_short_walk.md",
+      "git_blob": "4ddcc75552dd528e13ab06edbe854a37adfd5748",
+      "sha256": "8666117e8b64dcfa757cbdf8e31c35c0a0f2fe9a23dfa557dfc6d772616f5635"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "n1/research/shaoyang-verified-evidence-20261126/C14/c14_high_product_short_walk_independent_audit.md",
+      "git_blob": "d3b620864c1d40a3811a79aa4cb90ad248749850",
+      "sha256": "e9f4bfb5ed0b4a90061ece712d22af78c7d0877dc99f2a6c2cc0cf4825e614e9"
+    },
+    {
+      "commit": "e5bb30e5900fd62b7ee42264d974b0359404d75d",
+      "path": "n1/research/cliff40_20261126/11/shaoyang_negative_common_domain/README.md",
+      "git_blob": "9077201c2f1d00206bc6e94cf719148dcfb7c24f",
+      "sha256": "56f126f8e364f1dae51e8d2c1b1b9273f287137d090ae3519c8b89d9f44c4ae0"
+    },
+    {
+      "commit": "b1ad828db63243a62941cc7416fe970710ffc654",
+      "path": "n1/milestones/catalog.md",
+      "git_blob": "d2a6927ba4f102cfe3b3c1ca5ecd786b27b08886",
+      "sha256": "2b9a5235787ae99521939758ab8a42bb307901bae7d0b9dec92973d30d625c88"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/README.md",
+      "sha256": "87710e2bc6907241d8dd454a09b50502097783c7064f99564316a2334d3c2bda"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/RECEIPT.md",
+      "sha256": "2001ca62f87c28091ec0e1fc5ae9c364bd11b020dfb99ab05705ff62245a17d4"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/REVIEW_neighborhood.md",
+      "sha256": "3c9da4a1f66b35483d792d26e8981275bd8dfd9df62c0d3479d353a6b0a687f6"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/REVIEW_packet.md",
+      "sha256": "ea779b888bc3c3e2205e50cea6203778d6dae2a950cae2b5938c6a60b073e408"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/REVIEW_ramp_lift.md",
+      "sha256": "ccbcfc4adeb4df94eeeccedd3230c9a906ae7b00b840add2dedd426f96a4f0cf"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/REVIEW_scope.md",
+      "sha256": "433189a130fcb74cc0f85475a9bbe67177eacff76cd99e821ac62af3d6180f00"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/REVIEW_source_gram.md",
+      "sha256": "a0c151a0586ba027a33da3ddaf9dd1063abd2a9f910ab7edd278d0e26d5bb404"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/REVIEW_spin_trace.md",
+      "sha256": "652330ce4df51b61892f494d25202a554769982e9d90085931fd62deeb0530ae"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/REVIEW_witness_budget.md",
+      "sha256": "43752bfa1c2ab549e913184ea1524d76db22ce21d30a3d140f9370edf1409292"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/n432_original.log",
+      "sha256": "57b5520b16944cdc8b3533346d031be93811bbbb936cbe07cc5a4b936c9d6fc2"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/negative_neighborhood.md",
+      "sha256": "4c0967a18b2290a840a28fe3b922e4ecb40ec34b3f7ced8de11e92c193a8dfb8"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/negative_neighborhood_results.json",
+      "sha256": "e14f80cb9e4110163fd82c91a94c35162338155512d25a87b897352ee516fa5c"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/ramp_lift.md",
+      "sha256": "2161574f3afffef1cf09ad191daaae8cda7f63edf8ddd6d73cb7872051b9feb9"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/ramp_lift_results.json",
+      "sha256": "a4e53027397894864252e108ad68eb3ccf306194d3d082170d6c9925a0479343"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/repository_checks.json",
+      "sha256": "da9917f9a805d6265725af13da8d65ce267f17ed9b88f53d20793b5647e28b76"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/scope_and_failed_routes.md",
+      "sha256": "bad40f4c27217c9a7eb99130c82153072264740abec956ec7f5941446a527c4f"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/source_gram_bound.md",
+      "sha256": "87d1410743ca5a45a1c253a89fd505519e0ad3a66ef5a02fd7f24578bd5c30ed"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/source_gram_results.json",
+      "sha256": "585e7f762fee63ce2508117c973e74a6c35a4b9c620b88b82344d26acf326d79"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/spin_trace_bound.md",
+      "sha256": "535f62ad25e6c888c6e7f0111ead33d0e8cac9c1bba46d2e83164e4017bd04cf"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/spin_trace_results.json",
+      "sha256": "a9f6fe4c5ac61d62cb92ce943e122db1b918a0ac0f8d7df0a12c9bdf67fa60c5"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/verify_manifest.py",
+      "sha256": "49afb055c6b263ae88e3f6b2402923fcc13c13332483d2415ad6529220dadef4"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/verify_negative_neighborhood.py",
+      "sha256": "926f7ad31183659e3023ec7b8b3db5479b8a50eacc33b71e9c161de348190b55"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/verify_ramp_at_witness.py",
+      "sha256": "e90e105bcb56b5d699e0adfffb2065bbd7719245f603f6c3eab02117ed1fd7cc"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/verify_ramp_lift.py",
+      "sha256": "7a6ec5cd249c671d98268209c9040e3c617f6558468c7b607e6356cf82830a52"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/verify_source_gram.py",
+      "sha256": "19a91229063531a9cb99f07d9e6b15ba7abfffe5c0a41d14be5110170b630d25"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/verify_spin_trace.py",
+      "sha256": "f79f73407720a2bb0cc20eaf936188c18053c9747468c95b16673c3bf122833c"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/witness_budget.md",
+      "sha256": "912fd2a4da1a59e8539b2e11acd13e63949c5e09901ca877ee38fcd984189c3c"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/witness_budget_results.json",
+      "sha256": "f77a04e68d05f29fd7e34d84a5a7221e8f337078e6ff3c40bb758b5fcc0e2f92"
+    }
+  ],
+  "review_bindings": [
+    {
+      "review": "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/REVIEW_ramp_lift.md",
+      "targets": [
+        {
+          "path": "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/ramp_lift.md",
+          "sha256": "2161574f3afffef1cf09ad191daaae8cda7f63edf8ddd6d73cb7872051b9feb9"
+        },
+        {
+          "path": "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/verify_ramp_lift.py",
+          "sha256": "7a6ec5cd249c671d98268209c9040e3c617f6558468c7b607e6356cf82830a52"
+        }
+      ]
+    },
+    {
+      "review": "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/REVIEW_witness_budget.md",
+      "targets": [
+        {
+          "path": "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/witness_budget.md",
+          "sha256": "912fd2a4da1a59e8539b2e11acd13e63949c5e09901ca877ee38fcd984189c3c"
+        },
+        {
+          "path": "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/verify_ramp_at_witness.py",
+          "sha256": "e90e105bcb56b5d699e0adfffb2065bbd7719245f603f6c3eab02117ed1fd7cc"
+        }
+      ]
+    },
+    {
+      "review": "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/REVIEW_spin_trace.md",
+      "targets": [
+        {
+          "path": "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/spin_trace_bound.md",
+          "sha256": "535f62ad25e6c888c6e7f0111ead33d0e8cac9c1bba46d2e83164e4017bd04cf"
+        },
+        {
+          "path": "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/verify_spin_trace.py",
+          "sha256": "f79f73407720a2bb0cc20eaf936188c18053c9747468c95b16673c3bf122833c"
+        }
+      ]
+    },
+    {
+      "review": "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/REVIEW_source_gram.md",
+      "targets": [
+        {
+          "path": "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/source_gram_bound.md",
+          "sha256": "87d1410743ca5a45a1c253a89fd505519e0ad3a66ef5a02fd7f24578bd5c30ed"
+        },
+        {
+          "path": "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/verify_source_gram.py",
+          "sha256": "19a91229063531a9cb99f07d9e6b15ba7abfffe5c0a41d14be5110170b630d25"
+        }
+      ]
+    },
+    {
+      "review": "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/REVIEW_neighborhood.md",
+      "targets": [
+        {
+          "path": "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/negative_neighborhood.md",
+          "sha256": "4c0967a18b2290a840a28fe3b922e4ecb40ec34b3f7ced8de11e92c193a8dfb8"
+        },
+        {
+          "path": "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/verify_negative_neighborhood.py",
+          "sha256": "926f7ad31183659e3023ec7b8b3db5479b8a50eacc33b71e9c161de348190b55"
+        }
+      ]
+    },
+    {
+      "review": "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/REVIEW_scope.md",
+      "targets": [
+        {
+          "path": "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/scope_and_failed_routes.md",
+          "sha256": "bad40f4c27217c9a7eb99130c82153072264740abec956ec7f5941446a527c4f"
+        }
+      ]
+    },
+    {
+      "review": "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/REVIEW_packet.md",
+      "targets": [
+        {
+          "path": "n1/research/cliff40_20261126/11/shaoyang_pro_p05_signed_control/README.md",
+          "sha256": "87710e2bc6907241d8dd454a09b50502097783c7064f99564316a2334d3c2bda"
+        }
+      ]
+    }
+  ],
+  "exclusions": [
+    "manifest.json (self)",
+    "n1/research/INDEX.md (shared generated index)"
+  ],
+  "scope": "Original finite thermal Wilson-Majorana measure; no C14 closure or thermodynamic claim."
+}

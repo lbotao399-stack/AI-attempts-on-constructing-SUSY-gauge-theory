@@ -1,0 +1,109 @@
+{
+  "architecture": "arm64",
+  "execution": "authorized existing RDC device, CPU only",
+  "main_input": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+  "proof_sha256": "7079d4ab3d6e92c7ed751bb678a9d0ccd0ef8308e54b3aae47b9c94d75358f1a",
+  "python": "3.14.7",
+  "repository_checks": [
+    {
+      "command": [
+        "python3",
+        "-I",
+        "-B",
+        "docs/maintenance/research_index.py"
+      ],
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "wrote n1/research/INDEX.md 103 directories\n"
+    },
+    {
+      "command": [
+        "python3",
+        "-I",
+        "-B",
+        "docs/maintenance/research_index.py",
+        "--check"
+      ],
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "research index current: 103 directories\n"
+    },
+    {
+      "command": [
+        "python3",
+        "-I",
+        "-B",
+        "coordination/manage.py",
+        "check"
+      ],
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "Coordination check passed: 39 tasks, 21 PR snapshots, pinned assessment intact. No scientific proof certification.\n"
+    },
+    {
+      "command": [
+        "python3",
+        "-I",
+        "-B",
+        "coordination/test_manage.py"
+      ],
+      "returncode": 0,
+      "stderr": "..........\n----------------------------------------------------------------------\nRan 10 tests in 0.002s\n\nOK\n",
+      "stdout": ""
+    }
+  ],
+  "runs": [
+    {
+      "command": [
+        "/private/tmp/shaoyang-susy-04-venv/bin/python",
+        "-I",
+        "-B",
+        "n1/research/cliff40_20261126/16/shaoyang_p04_20261201/verify_p04.py",
+        "--check"
+      ],
+      "returncode": 0,
+      "script_sha256": "5d350220759981876b0655ebd55c25c021fb6d76ef9503d1294be7a2ba8ad62e",
+      "stderr": "",
+      "stdout": "{\n  \"candidate_set_controls\": {\n    \"local_only_error_root_count\": 3,\n    \"nonstrict_orientation_root_count\": 3,\n    \"positive_fixture\": {\n      \"denominator_floor_on_candidate_set\": \"24/25\",\n      \"endpoint_derivative\": \"-11/16\",\n      \"exact_root_bracket\": [\n        \"1/50\",\n        \"1/49\"\n      ],\n      \"global_numerator_error\": \"1/50\",\n      \"poles_outside_candidate_set\": 2,\n      \"reference_tube_derivative_floor\": \"97/100\",\n      \"root_count\": 1,\n      \"root_shift_bound\": \"2/97\"\n    },\n    \"positive_slope_at_reference_root_control\": {\n      \"global_error_bound\": \"1/4\",\n      \"polynomial\": \"x+T21(x)/4\",\n      \"root_count_in_full_candidate_set\": 5,\n      \"slope_at_reference_zero\": \"25/4\"\n    }\n  },\n  \"main_input\": \"e071c72aa4c73ff5faa50a160e38365ca1f70cc9\",\n  \"matching\": {\n    \"arbitrary_parallel_error_ward_difference\": \"0\",\n    \"common_scalar_and_GL2_covariance\": \"PASS\",\n    \"moving_basis_derivative\": \"PASS\",\n    \"moving_frame_true_and_incomplete_slopes\": [\n      \"-1\",\n      \"1\"\n    ],\n    \"transverse_residual_identity\": \"PASS\"\n  },\n  \"not_proved\": [\n    \"actual interacting signed numerator endpoints\",\n    \"actual output-coupling graph and mixed derivative bounds\",\n    \"actual signed determinant and derivative margins on the entire candidate set\",\n    \"common admitted all-depth or cross-cutoff family\",\n    \"B08 completion or Lean verification\"\n  ],\n  \"positive_majorana_control\": {\n    \"C_beta_plus_half_m_second_derivative\": \"-3/8\",\n    \"C_beta_plus_half_m_slope\": \"0\",\n    \"Delta_hat\": \"4\",\n    \"P\": \"0\",\n    \"P_beta\": \"2\",\n    \"P_m\": \"1\",\n    \"W_beta\": \"1/2\",\n    \"W_m\": \"1/4\",\n    \"Z\": \"2\",\n    \"Zbeta\": \"-1\",\n    \"Zm\": \"23/2\",\n    \"fixed_C_slope\": \"-1/4\",\n    \"mean_L_E\": \"-1/2\",\n    \"mean_L_Sigma\": \"-1/4\",\n    \"s_beta_hat\": \"1\",\n    \"s_hat\": \"0\",\n    \"s_m_hat\": \"1/2\",\n    \"tau_beta_hat\": \"-1\",\n    \"tau_hat\": \"2\",\n    \"tau_m_hat\": \"19/2\"\n  },\n  \"proof_sha256\": \"7079d4ab3d6e92c7ed751bb678a9d0ccd0ef8308e54b3aae47b9c94d75358f1a\",\n  \"same_regulator\": {\n    \"coupled_root_parameter_response\": \"PASS\",\n    \"cross_cutoff_statement\": \"none\",\n    \"different_output_roots_with_zero_bare_source_error\": [\n      \"1/10368\",\n      \"1/5184\"\n    ],\n    \"exact_same_output_representation_root_drift\": \"0\",\n    \"unscaled_raw_error_counterexample_N_times_W\": \"1\"\n  },\n  \"schema\": 1,\n  \"scope\": \"exact source algebra and finite logical/positive-Majorana controls; no evaluation of the full Wilson integral\",\n  \"source_error_prices\": {\n    \"c_channel_derivative_required\": false,\n    \"determinant_jet_price\": \"2*(M_tau*eps_Ds + M_Ds*eps_tau + M_Dtau*eps_s + M_s*eps_Dtau)\",\n    \"determinant_value_price\": \"2*(M_tau*eps_s + M_s*eps_tau)\"\n  },\n  \"source_response\": {\n    \"defect_contact_reconstruction\": \"PASS\",\n    \"degree_scope\": \"2/4 in original variables; no truncation of blocked descendants\",\n    \"omitted_contact_counterexample_error\": \"-2/3\",\n    \"raw_numerator_current_mark_identity\": \"PASS\",\n    \"root_c_marks_and_vacuum_mark_cancel\": true,\n    \"root_schur_identity\": \"PASS\"\n  },\n  \"status\": \"PASS\"\n}\n"
+    },
+    {
+      "command": [
+        "/private/tmp/shaoyang-susy-04-venv/bin/python",
+        "-I",
+        "-B",
+        "n1/research/cliff40_20261126/16/shaoyang_p04_20261201/check_tube_independent.py"
+      ],
+      "returncode": 0,
+      "script_sha256": "c0b4db759646575b60e15f8e4014b5a289efae56c1b3b1f827eaaffcf0fd8878",
+      "stderr": "",
+      "stdout": "{\n  \"arithmetic\": \"Python fractions.Fraction only\",\n  \"full_interval_denominator_zeros\": 2,\n  \"local_determinant_floor\": \"24/25\",\n  \"method\": \"rational Sturm sequences plus exact polynomial inequalities\",\n  \"negative_controls\": {\n    \"actual_slope_only_at_reference_root\": \"T21 perturbation has five roots despite actual slope 25/4 at zero\",\n    \"different_output_graph\": \"roots epsilon/4 versus epsilon/2\",\n    \"local_value_error_only\": \"three roots despite local value/derivative bounds\",\n    \"no_actual_derivative_error_bound\": \"Chebyshev perturbation has three roots\",\n    \"non_strict_zero_slope\": \"three distinct roots\",\n    \"selected_tube_component_only\": \"misses two zeros\"\n  },\n  \"positive_perturbed_tube_fixtures\": 45,\n  \"reference_endpoint_derivative\": \"-11/16\",\n  \"reviewer\": \"ChatGPT, GPT-6 Astra Pro, /root/source_matching\",\n  \"scope\": \"Exact scalar-source/graph fixtures; no Wilson integral or physical sign certification\",\n  \"signed_common_scalar_variants\": 6,\n  \"status\": \"PASS\",\n  \"tube_derivative_floor\": \"97/100\",\n  \"zero_error_case\": \"PASS\"\n}\n"
+    },
+    {
+      "command": [
+        "/private/tmp/shaoyang-susy-04-venv/bin/python",
+        "-I",
+        "-B",
+        "n1/research/cliff40_20261126/16/shaoyang_p04_20261201/check_matrix_independent.py"
+      ],
+      "returncode": 0,
+      "script_sha256": "6259e675000a6f506dfc6e6d2ee73b828a194529dc45ea1e1821bd8a767970c6",
+      "stderr": "",
+      "stdout": "PASS: generic symbolic derivative, moving-frame covariance, slope -1 versus false +1\n"
+    },
+    {
+      "command": [
+        "/private/tmp/shaoyang-susy-04-venv/bin/python",
+        "-I",
+        "-B",
+        "n1/research/cliff40_20261126/16/shaoyang_p04_20261201/check_grassmann_independent.py"
+      ],
+      "returncode": 0,
+      "script_sha256": "396d19e38dac25c3fb341e039934bc71361c3c16786d2a55e73b23a4efab4664",
+      "stderr": "",
+      "stdout": "{\n  \"scope\": \"independent exact finite exterior algebra; not Wilson theory\",\n  \"status\": \"PASS\",\n  \"ordered_generators\": 12,\n  \"Z\": \"2\",\n  \"fixed_bare_beta_slope\": \"1/4\",\n  \"coupling_response\": \"1/2\",\n  \"fixed_C_slope\": \"-1/4\",\n  \"half_m_coupling_second_derivative\": \"-3/8\",\n  \"all_six_pair_mass_mark\": \"23/2\"\n}\n"
+    }
+  ],
+  "schema": 1,
+  "status": "PASS",
+  "sympy": "1.14.0"
+}

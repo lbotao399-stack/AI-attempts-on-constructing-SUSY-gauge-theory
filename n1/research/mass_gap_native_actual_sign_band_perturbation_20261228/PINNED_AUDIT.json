@@ -1,0 +1,58 @@
+[
+  {
+    "module": "XuGap.NativeSchurRowCol947",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_native_free_gradient_20261228/NativeSchurRowCol947.lean",
+    "blob": "16c4d22555c56e8a62bf6b73dc71529bd39bc3a0",
+    "sha256": "dc7cb98ab30829f01aa4c66fc898ee9481b347bb326fa68a8b3c6bd633e4b58d",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualNativeSignSchur",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_native_actual_physical_spectral_band_20261228/ActualNativeSignSchur.lean",
+    "blob": "ed740bb058f23c5098d7089102b1cac9024e8d63",
+    "sha256": "9dba805a7bfd40ca80a5144380afea5740b8974bbc6dfe2875dc014963df68d9",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.ActualNativePathPerturb",
+    "kind": "new",
+    "path": "ActualNativePathPerturb.lean",
+    "blob": "a1d1529f6991c9724283c8e22bff1e0a7db39990",
+    "sha256": "b692fea4953fa5feaea63ab7e0bf3538634be1241e8e8da044e9724030c70eb1",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ActualNativeOrderPerturb",
+    "kind": "new",
+    "path": "ActualNativeOrderPerturb.lean",
+    "blob": "9ef4b269681b9666c4cdae3960fca9dc308b6583",
+    "sha256": "150b701bbf0e1d8b1592fd0df92a64725bbbf061700bd73d7155ad1d102de03f",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ActualNativeSignPerturb",
+    "kind": "new",
+    "path": "ActualNativeSignPerturb.lean",
+    "blob": "409218d95c2397e90faa9445bd3cf885ed36deef",
+    "sha256": "7e897fb4f723437f4b263b9956239c1b3ee344454a4946a932fd9d517f5dba47",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.ActualNativeBandPerturb",
+    "kind": "new",
+    "path": "ActualNativeBandPerturb.lean",
+    "blob": "02ac6b842b938f0669ee4d3f7ded4d93b051df57",
+    "sha256": "3a75c36f1d6b7fe72d961a0b24e3a6025d9939feb3a08594edfbc09e03500897",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ActualNativeBandPatchEnergy",
+    "kind": "new",
+    "path": "ActualNativeBandPatchEnergy.lean",
+    "blob": "65bf500e60b0046629132198e99e7aa0d713d33a",
+    "sha256": "70b74c58cf74958482eb7c0ec57ea187add950267cf282496576641132125b91",
+    "prints": 1
+  }
+]

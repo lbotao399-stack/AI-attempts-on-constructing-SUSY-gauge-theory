@@ -1,0 +1,197 @@
+{
+  "base_main": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+  "PR242": "fbf6871ce7471c00c9fff0694faa8bd5a1161cc2",
+  "PR239": "890995fbbfb84c8b839ad648dcfa45799e28498f",
+  "copied_sources": [
+    {
+      "commit": "fbf6871ce7471c00c9fff0694faa8bd5a1161cc2",
+      "path": "n1/research/cliff40_20261126/15/shaoyang_thermal_midband_20261201/README.md",
+      "git_blob": "f7124da916572b87c71cf675accab15ec09e03d8",
+      "sha256": "958007bf29f3de6f765778c7296a9f0d4f7c3b6b248cf56d286b4c729379e7d4",
+      "local": "inputs/input242_midband.md"
+    },
+    {
+      "commit": "fbf6871ce7471c00c9fff0694faa8bd5a1161cc2",
+      "path": "n1/research/cliff40_20261126/15/shaoyang_thermal_midband_20261201/verify.py",
+      "git_blob": "5cc71413f96a7d5938e985c1f7779998ba96a435",
+      "sha256": "108d3421abadc5213d93a787e29845eacdbfff24a82a80fc50a9f0bf5a00acff",
+      "local": "inputs/verify_input242.py"
+    },
+    {
+      "commit": "890995fbbfb84c8b839ad648dcfa45799e28498f",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/electric/complete_integrated_electric_row_bound.md",
+      "git_blob": "dc04d453e8816a3b6be58b3c822d54a7319eec12",
+      "sha256": "d109f259a52b741dd905dd8298c7d98f9e38607b3f9e88cefd0fa0f7729086e9",
+      "local": "inputs/input239_electric_row.md"
+    },
+    {
+      "commit": "890995fbbfb84c8b839ad648dcfa45799e28498f",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_physical_margin_20261201/residual/actual_endpoint_margin_scope.md",
+      "git_blob": "ae5c563092c1f2215273a130033eee3608e1ebce",
+      "sha256": "b989b909019efbd41181545b434f5d08f877f439de1de65690e08ffe1359bfa7",
+      "local": "inputs/input239_endpoint_scope.md"
+    },
+    {
+      "commit": "890995fbbfb84c8b839ad648dcfa45799e28498f",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_physical_margin_20261201/residual/verify_actual_margin_scope.py",
+      "git_blob": "e29821fbbcbc095b3c994d9a66e334be5997ed9f",
+      "sha256": "c3b685affb398b4e0e2877c341773590b3b4e89c3afe48573fd9e7958a061eec",
+      "local": "inputs/verify_input239_margin.py"
+    },
+    {
+      "commit": "890995fbbfb84c8b839ad648dcfa45799e28498f",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/electric/inputs/current_and_ward.md",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "local": "inputs/input239_current_and_ward.md"
+    },
+    {
+      "commit": "890995fbbfb84c8b839ad648dcfa45799e28498f",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/signed/inputs/original_condition.md",
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f",
+      "local": "inputs/input239_original_condition.md"
+    },
+    {
+      "commit": "890995fbbfb84c8b839ad648dcfa45799e28498f",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/signed/inputs/current_and_ward.md",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "local": "inputs/input239_current_and_ward.md"
+    },
+    {
+      "commit": "890995fbbfb84c8b839ad648dcfa45799e28498f",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_physical_margin_20261201/signed/verify_complete_ward_clover_cancellation.py",
+      "git_blob": "9adb6b1ef07cc5ded967fbaad422eb82919d5941",
+      "sha256": "a20730cdbfbea27d6c0c3ead5e8da01abc5455d6ef9a21e396ae0945c4f33f77",
+      "local": "inputs/input239_gamma_source.py"
+    },
+    {
+      "commit": "fbf6871ce7471c00c9fff0694faa8bd5a1161cc2",
+      "path": "n1/research/cliff40_20261126/15/shaoyang_thermal_midband_20261201/sources.json",
+      "git_blob": "85b1027778dd14263e972a078d72c217d8480363",
+      "sha256": "58fd368505251c54eb00000caf9dbaf9f4d138bed3e3f19abf20a970b65019bb",
+      "local": "inputs/sources.json"
+    },
+    {
+      "commit": "fbf6871ce7471c00c9fff0694faa8bd5a1161cc2",
+      "path": "n1/research/cliff40_20261126/15/shaoyang_thermal_midband_20261201/inputs/complete_equal_momentum_thermal_gram.md",
+      "git_blob": "a69b243eac19ed5cb2548cf3e544fff3d965c843",
+      "sha256": "f8550bc68d6c3fc7a3cb6c126202cf29576d6a678f057f6ad791d1f5f4843099",
+      "local": "inputs/inputs/complete_equal_momentum_thermal_gram.md"
+    },
+    {
+      "commit": "fbf6871ce7471c00c9fff0694faa8bd5a1161cc2",
+      "path": "n1/research/cliff40_20261126/15/shaoyang_thermal_midband_20261201/inputs/complete_integrated_electric_row_bound.md",
+      "git_blob": "dc04d453e8816a3b6be58b3c822d54a7319eec12",
+      "sha256": "d109f259a52b741dd905dd8298c7d98f9e38607b3f9e88cefd0fa0f7729086e9",
+      "local": "inputs/inputs/complete_integrated_electric_row_bound.md"
+    },
+    {
+      "commit": "fbf6871ce7471c00c9fff0694faa8bd5a1161cc2",
+      "path": "n1/research/cliff40_20261126/15/shaoyang_thermal_midband_20261201/inputs/actual_endpoint_margin_scope.md",
+      "git_blob": "ae5c563092c1f2215273a130033eee3608e1ebce",
+      "sha256": "b989b909019efbd41181545b434f5d08f877f439de1de65690e08ffe1359bfa7",
+      "local": "inputs/inputs/actual_endpoint_margin_scope.md"
+    }
+  ],
+  "reference_only_sources": [
+    {
+      "commit": "890995fbbfb84c8b839ad648dcfa45799e28498f",
+      "path": "n1/research/cliff40_20261126/15/b08_actual_signal_20261128/source_norm/actual_source_relative_boundary.md",
+      "git_blob": "581a54c6862332bd73c9f1849ca862529f1813e8",
+      "sha256": "8b9cb8d3731edbb29b539fccea91ffad3ca5b0fdd1dad94ba0d7cd6262b4d551",
+      "role": "prior distinction: transfer mass response and arbitrary-time insertion"
+    },
+    {
+      "commit": "890995fbbfb84c8b839ad648dcfa45799e28498f",
+      "path": "n1/research/cliff40_20261126/15/b08_local_current_control_20261128/physical_current/conditioning_attempt.md",
+      "git_blob": "9d676b3f6e9ced5fc88dce128b0e6fb7755a3842",
+      "sha256": "dbe22ac259c52af4731f5d6241a6aa8a436ddf8503d25c197926b381d4839c28",
+      "role": "prior strict Gram distinction"
+    },
+    {
+      "commit": "890995fbbfb84c8b839ad648dcfa45799e28498f",
+      "path": "n1/research/cliff40_20261126/15/b08_ordered_current_20261129/review_source_frame.md",
+      "git_blob": "45179300097191a2e9c5da439db77a7fb2785876",
+      "sha256": "4fa6bf1b7a3b7a07c125b5f8509cf499e9f27e08912f537d94930909354c92a0",
+      "role": "prior source frame obstruction"
+    },
+    {
+      "commit": "890995fbbfb84c8b839ad648dcfa45799e28498f",
+      "path": "n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/current/curvature_only_wilson_independent_review.md",
+      "git_blob": "398981581ddc29c0386e0a3575b0aa6d6e551d91",
+      "sha256": "645852bc8de991c36bc88e005f953854dec211d3f8177616321a47146c5c34a0",
+      "role": "prior small plaquette limitation"
+    },
+    {
+      "commit": "890995fbbfb84c8b839ad648dcfa45799e28498f",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_two_gap_20261129/commutator/full_density_propagated_commutators.md",
+      "git_blob": "ca97373e724a2bead27d964a000bae8f461e9b54",
+      "sha256": "33ca1a306178050af0b1b9b06ed89435ad187a521e799b49b745e583e7fbe255",
+      "role": "complete propagated commutators, reference only; original bytes have final blank line"
+    }
+  ],
+  "governance_sources": [
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "AGENTS.md",
+      "git_blob": "f09252b7a1c1360df61453a508846a3ccd033fe7",
+      "sha256": "d2dfa4dfbbb3381c0780b749884c458cca93f1e9cee34e87f80e9e3b2cecf8a1"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "COORDINATION.md",
+      "git_blob": "8fa61d8782ccc00b201f72f8fb8697e94383d8c1",
+      "sha256": "47fdc8f76caa495d7542ede060a775b0cea336ab2442bdd7ee13d13f8a1bacd0"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "CONTRIBUTING.md",
+      "git_blob": "102277df991646e9e8250bd7e91bef2d744495a8",
+      "sha256": "b3cd92929bb2d24d283c59eb71f2361af80d69e65a714b1aa255ff2ee6fa1f17"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "n1/AGENTS.md",
+      "git_blob": "5efce59c0aca3b59c59d8708c23d299310c2145a",
+      "sha256": "70861fffc481c9ec5d34b57e9c88fc104ea01758cc621043b66a16cb5b3151ba"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "n1/milestones/catalog.md",
+      "git_blob": "d2a6927ba4f102cfe3b3c1ca5ecd786b27b08886",
+      "sha256": "2b9a5235787ae99521939758ab8a42bb307901bae7d0b9dec92973d30d625c88"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "n1/milestones/workflow.md",
+      "git_blob": "3f735d72c96156543597a3ac50c9511bd0bf2d4c",
+      "sha256": "f069fa1b60e6d773c6525a773b761c97d117e18c22a1d5385cd9fb4ddc4c94c0"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "n1/milestones/obstructions.md",
+      "git_blob": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+      "sha256": "a7642c0968860bdae97099cbf697e9c44e0ca7486a31ee5de0695bf3540dc710"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "n1/research/INDEX.md",
+      "git_blob": "2619ab8dc4291e58c902bdd53bf563c65507d03b",
+      "sha256": "95204a675bc4b443c859273691ec3f7b229768c6a855d9f8062fedf868bd2c7a"
+    }
+  ],
+  "live_issues": [
+    {
+      "number": 149,
+      "assignee": "lbotao399-stack",
+      "role": "existing cliff40-15 owner, unchanged"
+    },
+    {
+      "number": 15,
+      "assignee": "lbotao399-stack",
+      "role": "B08 owner, unchanged"
+    }
+  ]
+}

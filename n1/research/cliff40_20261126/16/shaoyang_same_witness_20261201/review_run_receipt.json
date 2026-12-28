@@ -1,0 +1,76 @@
+{
+  "science_commit": "6291b756293bfa077c637d3783432fa20c3989f3",
+  "jobs": [
+    {
+      "name": "independent_results",
+      "command": [
+        "python3",
+        "-I",
+        "-B",
+        "/tmp/shaoyang-susy-pro-20261201-p12-review/independent_verify.py",
+        "/private/tmp/shaoyang-susy-pro-20261201-p12/n1/research/cliff40_20261126/16/shaoyang_same_witness_20261201",
+        "--expected-commit",
+        "6291b756293bfa077c637d3783432fa20c3989f3"
+      ],
+      "returncode": 0,
+      "status": "PASS",
+      "sha256": "c0f8815706b3e03414a5fd6a99e0050ee0173d7a4a2db52d23899ad070d49e5e"
+    },
+    {
+      "name": "author_verify",
+      "command": [
+        "python3",
+        "-I",
+        "-B",
+        "/private/tmp/shaoyang-susy-pro-20261201-p12/n1/research/cliff40_20261126/16/shaoyang_same_witness_20261201/verify.py"
+      ],
+      "returncode": 0,
+      "status": "PASS",
+      "sha256": "48f83027f74d3f2f49d31bf6524751e8f2c30ba3a297e9dda7bf5ea736237429"
+    },
+    {
+      "name": "source_bytes",
+      "command": [
+        "python3",
+        "-I",
+        "-B",
+        "/private/tmp/shaoyang-susy-pro-20261201-p12/n1/research/cliff40_20261126/16/shaoyang_same_witness_20261201/witness.py",
+        "--source-check",
+        "/private/tmp/shaoyang-susy-pro-20261201-p12"
+      ],
+      "returncode": 0,
+      "status": "PASS_SOURCE_BYTES",
+      "sha256": "8849d3e1d8caadabaf070389cdbe66878669f9424a233216e4726f8d717822bf"
+    },
+    {
+      "name": "actual_intake",
+      "command": [
+        "python3",
+        "-I",
+        "-B",
+        "/private/tmp/shaoyang-susy-pro-20261201-p12/n1/research/cliff40_20261126/16/shaoyang_same_witness_20261201/witness.py",
+        "--actual",
+        "/private/tmp/shaoyang-susy-pro-20261201-p12/n1/research/cliff40_20261126/16/shaoyang_same_witness_20261201/actual_inputs.json"
+      ],
+      "returncode": 2,
+      "status": "REJECT_INTAKE",
+      "sha256": "120c703ac735e59e10f193d134305b464997b608126974dba20935946fcbddc2"
+    },
+    {
+      "name": "finite_candidate",
+      "command": [
+        "python3",
+        "-I",
+        "-B",
+        "/private/tmp/shaoyang-susy-pro-20261201-p12/n1/research/cliff40_20261126/16/shaoyang_same_witness_20261201/witness.py",
+        "--candidate",
+        "/private/tmp/shaoyang-susy-pro-20261201-p12/n1/research/cliff40_20261126/16/shaoyang_same_witness_20261201/finite_candidate.json"
+      ],
+      "returncode": 0,
+      "status": "PASS_CONDITIONAL_INTAKE",
+      "sha256": "d2cefd0e7e8592b431e8fd9cf4fdc57f6ce5d4259af6207cca4a1a5ca1cd38a8"
+    }
+  ],
+  "GPU": false,
+  "device": "MacBook-Pro-3.local (authorized RDC)"
+}

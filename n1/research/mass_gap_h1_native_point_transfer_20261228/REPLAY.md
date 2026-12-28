@@ -2,7 +2,7 @@
 
 [Statement and residual hypotheses](README.md) · [Kernel driver](verify.py) · [Source closure](sources.json)
 
-All 594 earlier Lean sources match [ac3270d3f](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/ac3270d3ffa013c0d8395db081356bb4a01d0799). The new files use the module prefix `D4Bridge` and the namespace `XuGap.NativeSchwartz`.
+All 605 earlier Lean sources match [ac3270d3f](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/ac3270d3ffa013c0d8395db081356bb4a01d0799). The new files use the module prefix `D4Bridge` and the namespace `XuGap.NativeSchwartz`.
 
 ## Source check
 
@@ -42,20 +42,20 @@ python3 -I -B -W error -u "$d/verify.py" --lean "$lean" \
 sha256sum "$d/sources.json" "$scratch/proofs/reports/PublicCheck.log"
 ```
 
-Every source is rebuilt with `-j1 --trust=0`. The verifier accepts only explicit axiom reports, allowing `propext`, `Classical.choice` and `Quot.sound`. It then checks the 158 new public names again in one file importing only `D4Bridge.RegularTensor`.
+Every source is rebuilt with `-j1 --trust=0`. The verifier accepts only explicit axiom reports, allowing `propext`, `Classical.choice` and `Quot.sound`. It then checks the 189 new public names again in one file importing only `D4Bridge.SquareTensor`.
 
 | Layer | Modules | Distinct audited names |
 | --- | ---: | ---: |
 | Formal project and root inputs | 327 | 1,687 |
-| Earlier native supplements | 267 | 798 |
-| This supplement | 47 | 158 |
-| Total | 641 | 2,643 |
+| Earlier native supplements | 278 | 810 |
+| This supplement | 58 | 189 |
+| Total | 663 | 2,686 |
 
-The new names comprise 121 theorems and 37 definitions. The second check is excluded from the total. The clean run reported zero diagnostics. These SHA-256 values identify the inputs and the single-import report.
+The new names comprise 145 theorems and 44 definitions. The second check is excluded from the total. The clean run reported zero diagnostics. These SHA-256 values identify the inputs and the single-import report.
 
 ```text
-81da57816260a3009fb3de074c8f03306e5e5fc41e24f0259a0b0b8f8fb664cf  sources.json
-74cf8cb9da0411112697f218472070dedbe81bbb1689acb4b03050bfc0964d79  proofs/reports/PublicCheck.log
+014d32206c741c68d3659ae5641ac9cb3335d423ace5927335f7f39ef515eeea  sources.json
+dd46cfdbc27c776336ab9194ce2e652e6d02b6d15fa02a1c57fe1ba885741846  proofs/reports/PublicCheck.log
 ```
 
-A second local check compared the returned logs and the staged bytes with every locked source and checked the same 158 reports against the per-module records. Mathematical review of the interface to the physical theory is separate.
+A second local check compared the returned logs and the staged bytes with every locked source and checked the same 189 reports against the per-module records. Mathematical review of the interface to the physical theory is separate.

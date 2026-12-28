@@ -1,0 +1,24 @@
+{
+  "N": 36,
+  "arithmetic": "exact SymPy rationals and Gaussian integers",
+  "band_current_norm_factor": "67108868/268435457",
+  "equal_gap_ordinary_mass_retained": true,
+  "fixed_band": [
+    "log(2)",
+    "log(4)"
+  ],
+  "four_output_columns": 4,
+  "full_magnetic_norm_factor": "6/7",
+  "full_pair_scalar_ratios_checked": 6,
+  "magnetic_only_transition_retained": true,
+  "mixed_orders_retained": 2,
+  "reverse_cut_control_longer_B_over_G": "91357271125/274877906944",
+  "reverse_cut_control_target_B_over_G": "5842581934165/2199023255552",
+  "scope": "finite auxiliary trace identities only; analytic theorem is conditional on actual same-mass supplier data",
+  "status": "pass",
+  "supplier_cut": 11,
+  "supplier_upper_bound": "29688073899604548041164544686727259/552359186211104417084943655065616384",
+  "sympy": "1.14.0",
+  "target_B_over_g0c2": "60608694394970233740493/3873284989474862985641984",
+  "target_cut": 12
+}

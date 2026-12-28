@@ -1,0 +1,47 @@
+{
+  "source_commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+  "inputs": {
+    "n1/research/stage45_20261128/signed_schur.md": {
+      "git_blob": "9397a2adfd3a4799d59642946dfbc4cde41ba031",
+      "sha256": "12480f2b4c5952ace025e2a6f0b95453132b1333e8324ebc8036dde9227f7302"
+    },
+    "n1/research/stage45_20261128/verify_signed_schur.py": {
+      "git_blob": "e4a7b30b52746335e55ccf494229a3cd4b830e75",
+      "sha256": "d07e434f2e80a6087ba7d911c868dbe6bb21deba700b3704ac03d9492ef7136d"
+    },
+    "n1/research/stage45_october_clipped_sources_20261128/clipped_ordered_sources.md": {
+      "git_blob": "14af5e0cc665c873e09dc92c923a1c54add8f3bb",
+      "sha256": "ba64bfde5c8b91c0ac5e167b5d8b6bab7e69f4abe9cf8faa66a11ce0b43c240b"
+    },
+    "n1/research/stage45_october_clipped_sources_20261128/verify_clipped_ordered_sources.py": {
+      "git_blob": "c70b87610add23327e4584882494b2bc8333dbdc",
+      "sha256": "cb11e6d6b92cdaa506ca10a21f01a0b21c8ea255a3c6f838e95e00bb105876a4"
+    },
+    "n1/research/stage45_october_conditional_mass_sign_20261128/conditional_mass_sign.md": {
+      "git_blob": "864ab6ba4e2aa34464a6b70ed80a2c98b701f368",
+      "sha256": "485daf8a71ab460531bed166213d145657d693c512f84b07700da551e8f2e3a0"
+    },
+    "n1/research/stage45_october_conditional_mass_sign_20261128/verify_history_positive_mass_shift.py": {
+      "git_blob": "423e215aa6a746fa969c94313add4627edb2cc9e",
+      "sha256": "a4c6fe5bd715954c3700eb39ae566330eff02c10e150d9eb27e7782c8aa91930"
+    },
+    "n1/research/stage45_wilson_homogeneous_sign_20261128/verify_homogeneous_sign.py": {
+      "git_blob": "027fd816ed1e15c961301a908c555a2be1dc5c4b",
+      "sha256": "6ac80f284c6ebdc19900d61b69e21ca700dffe27dc99be41c41db49730255119"
+    },
+    "n1/research/stage45_wilson_homogeneous_sign_20261128/certify_exact_log_mass.py": {
+      "git_blob": "5a4493e0b7321e974b44ebd95b8db8945a247692",
+      "sha256": "5b871e792187356d12247b1120540342c36a75dea5526208de246015cfd6c961"
+    }
+  },
+  "outputs": {
+    "README.md": "56f126f8e364f1dae51e8d2c1b1b9273f287137d090ae3519c8b89d9f44c4ae0",
+    "RECEIPT.md": "c0a68a4375d595d42e169af2099fa635ab08c5d0b26e904c6a942ba6d82305fd",
+    "REVIEW.md": "95a5bddc2741d5a56caee92d33ae9972eaf3b38eded00dbad425494be20f92c8",
+    "results.json": "f465caed87af190f25e5bdbd6c2ea9d83d6438c78d8b257c99c4296ad8b1794c",
+    "review_check.log": "c3b324d894ac4204f3a3b2a242065f1bece4a0ec2d14856c2a9797cc53b05811",
+    "review_check.py": "eea2a28e8f3cf6eb9b81ba83969cf7dbf254fdf618e858541db0c661c3512ca9",
+    "verify_budget.py": "ab62fb2b48d22217d2fd075d093cf3ff1f07453700a2cc800c347963fb38285d"
+  },
+  "science_output_commit": "b172662cc719ca6b70cac650c1fd9a39647364c5"
+}

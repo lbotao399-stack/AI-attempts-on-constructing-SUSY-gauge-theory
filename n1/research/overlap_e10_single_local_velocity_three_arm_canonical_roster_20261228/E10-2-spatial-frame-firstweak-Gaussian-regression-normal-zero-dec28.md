@@ -1,0 +1,33 @@
+# The spatial normal has zero first-weak charged mass coordinate; exact frame regression
+
+28 December 2026 UTC, 944scope. Narrow consequence of the independently accepted actual fixed-ratio one-held-mark first-weak comparison, not a new independent covariance assumption. Use the original negative based face pair of SliceTarget, same rooted frame h and actual shifted D-only two-spin source, fixed selected period and normalization. This determines the leading charged mass read, not the raw scalar contact. The transfer to increasing full retained output is a SEPARATE proposed same-bare detector/high bound in E10-2-spatial-local-D-only-low-detector-identification-increasing-retained-output-dec28.md.
+
+Actual donor E10-2-fixed-ratio-window-single-held-mark-global-Cauchy-firstweak-dec28.md 38069 bytes SHA fc3b5d003f5b894c5e33300990796cee7be3a582d11121d971b3bc65cc0e2833 §§3,5–7, final independent review: on the final completed weak-degree-one charged mass coordinate all h is an original HELD real Borel source on its genuine local finite face stencil. The full smooth flat adjoint tensor vanishes by color before h average, hence first scalar-density change multiplying it vanishes; the surviving derivative is linear in the shared actual Gaussian fields. Hold the exact same h through covariance/read replacement, then take its leading local Gaussian (rank gaps singular function harmless in L²). No h derivative. The first-weak donor already includes all relative graph four-to-two feedback, ordinary open endpoints and actual Ddot primitive, same fixed-ratio normalizer and arbitrary finite local h among the sixteen. The raw physical prefactor is a g; one further g gives a g² mass normalization. The following evaluation is entirely of that actual donor's final finite-degree Gaussian read.
+
+Let X,Y be the two actual scaled negative based Gaussian faces of the already verified Moments covariance, each color variance v=1/2, shared covariance vρ, 0<ρ<1 exact Fourier positive value. This is the SAME actual joint law as signed inverse-moment proof, not two independent face draws. Define e=X/|X|, U=e·Y, S=|Y−Ue|, f=(Y−Ue)/S, n=e×f. Write ℐ(h) for the full weak-degree-one constant mass coefficient of the actual source in its stripped engineering units, with all common spin/profile/color/kernel indices retained. This is linear as a FUNCTIONAL OF h, and has the form
+   ℐ(h)= E[ contraction of h(X,Y) with a shared linear Gaussian endpoint/field response L ].
+The finite-degree reading includes sums of such terms over the actual open-end and dotD geometry; the summed linear response is the one already proved convergence/summable in the fixed-ratio donor. One may first use finite true cutoff/endpoint sums and then its norm convergence; do not change first weak normalization.
+
+For ANY jointly Gaussian additional linear response L with X,Y, including the same-history conditional root angular/physical transfer, its conditional expectation on (X,Y) is a linear function of X,Y (centered Gaussian). In the true nondegenerate six-dimensional marginal this follows by exact Gaussian regression, even if L's own ambient covariance has a kernel. The earlier donor proves this same Gaussian history and covariance, not independent L. Therefore ℐ(h) depends on h only by its cross matrices E[h Xᵀ], E[h Yᵀ]. All fixed external spin indices can be held throughout this linear algebra.
+
+Global (X,Y)→(−X,−Y) sends e→−e, f→−f, n→n. Hence n is even and every centered linear Gaussian response odd, so
+    ℐ(n)=0                                                     (1)
+exactly. The conclusion is for the COMPLETE first weak read after the flat color zero and chronology; individual cutoff signed chart summands need not be invariant under the simultaneous sign. The actual finite first-weak remainder is o(g) by the earlier accepted one-held-mark Cauchy proof, so the normal's actual charged mass coefficient after physical g² normalization tends to zero. Its earlier numerical scalar is nonzero at its own a^-3 g order; (1) is a distinct unconsumed two-spin low result, not contradiction or cancellation of the raw scalar.
+
+For completeness the exact least-squares linear projection of e and f onto the two actual scaled face fields is explicit. By simultaneous SO(3) color invariance the cross matrices are multiples of identity:
+    E[e Xᵀ] = (2/(3√π)) I,    E[e Yᵀ] = ρ (2/(3√π)) I,
+    E[f Xᵀ] = 0,              E[f Yᵀ] = (√π √(1−ρ²)/6) I.
+Indeed e·X=|X| and E|X|=2/√π; e·Y has mean ρ E|X| by Y=ρX+σZ, σ=√((1−ρ²)/2). Pointwise f·X=0 and f·Y=S, whose mean is σ√(π/2)=√π √(1−ρ²)/2. Divide the traces by three. The actual pair covariance is v[[1,ρ],[ρ,1]] tensor I, so
+    Proj_linear e = 4/(3√π) X,
+    Proj_linear f = √π/[3√(1−ρ²)] (Y−ρ X),
+    Proj_linear n = 0.                                             (2)
+Consequently the ACTUAL leading weak reads satisfy the exact numerical identities
+    ℐ(e)=4/(3√π) ℐ(X),
+    ℐ(f)=√π/[3√(1−ρ²)] [ℐ(Y)−ρ ℐ(X)],
+    ℐ(n)=0.                                                    (3)
+Here ℐ(X), ℐ(Y) are the actual same-source weak responses with the corresponding raw scaled NEGATIVE based face substituted at that same shifted slot, NOT the averaged clover response of MassResponse and not a continuum anomaly coefficient. Y is used as a mathematical linear comparator even though only X is the fourth original spatial target. The actual local face mark is admitted by the same finite Borel supplier. No claim about their numerical sign/nonzero value absent actual negative-face response calculation. Equations (2)–(3) preserve every fixed spin/source component, because Gaussian regression is on color marginals before applying the fixed linear contractions.
+
+This supplies one extra exact vanishing physical mass channel for the normal while keeping its distinct finite scalar contact. Other source labels, active early repaired histories, and full E10 criterion not inferred. Signed 944scope; independent review of actual donor applicability and regression requested.
+
+
+Independent 944math narrow ACCEPT 28 December 2026 UTC. Actual shared centered Gaussian first weak read, not independent L or derivative h. Cross traces E|X|=2/√π and E S=√π√(1−ρ²)/2, f perpendicular X exactly, covariance inverse yields e projection 4/(3√π)X, f projection √π/[3√(1−ρ²)](Y−ρX). n even simultaneous inversion, L odd so zero complete read. Exact increasing mass bridge previously accepted, scalar separately nonzero normal unaffected; no e/f sign or extra labels.

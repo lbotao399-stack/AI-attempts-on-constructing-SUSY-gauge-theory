@@ -1,0 +1,127 @@
+{
+  "scope": "finite_auxiliary",
+  "domain": {
+    "geometry": "two_atoms_one_Majorana_pair",
+    "base_law": "nu=(3/4,1/4)",
+    "conditioning": "none",
+    "coupling_path": "auxiliary_fixed_base_law",
+    "mass_units": "auxiliary_m",
+    "temporal_boundary": "auxiliary_algebra_no_spacetime",
+    "source_dictionary": "complete_p_plus_eta1_eta2_and_declared_scalar_readouts",
+    "radius": "1/2",
+    "field_units": "original_toy_Grassmann_coordinates",
+    "root_condition": "auxiliary_P(m)=m",
+    "contacts": "complete",
+    "mass_interval": [
+      "-1/2592",
+      "1/2592"
+    ],
+    "coupling_units": "auxiliary_no_gauge_coupling",
+    "spatial_boundary": "auxiliary_no_spacetime",
+    "fermion_content": "one_internal_Majorana_pair",
+    "pfaffian_orientation": "pf([[0,p],[-p,0]])=p",
+    "history_parameters": "no_auxiliary_history"
+  },
+  "explanation": "Toy only. p+=(1/4), p-=m; C2=p, T1=-p, C1=T2=B1=B2=0. Thus normalized c2=1, tau1=-1, delta=1, Ward numerator m. At its only zero m=0, the diagonal coupling has joint=3/64, covariance correction magnitude=3/256, untruncated A2=3/16. C14 source budget is (a,s,b)=(3/16,1/16,0). No original physical current is represented.",
+  "endpoints": {
+    "domain": {
+      "geometry": "two_atoms_one_Majorana_pair",
+      "base_law": "nu=(3/4,1/4)",
+      "conditioning": "none",
+      "coupling_path": "auxiliary_fixed_base_law",
+      "mass_units": "auxiliary_m",
+      "temporal_boundary": "auxiliary_algebra_no_spacetime",
+      "source_dictionary": "complete_p_plus_eta1_eta2_and_declared_scalar_readouts",
+      "radius": "1/2",
+      "field_units": "original_toy_Grassmann_coordinates",
+      "root_condition": "auxiliary_P(m)=m",
+      "contacts": "complete",
+      "mass_interval": [
+        "-1/2592",
+        "1/2592"
+      ],
+      "coupling_units": "auxiliary_no_gauge_coupling",
+      "spatial_boundary": "auxiliary_no_spacetime",
+      "fermion_content": "one_internal_Majorana_pair",
+      "pfaffian_orientation": "pf([[0,p],[-p,0]])=p",
+      "history_parameters": "no_auxiliary_history"
+    },
+    "quantity": "P/c2^2",
+    "left": [
+      "-1/2592",
+      "-1/2592"
+    ],
+    "right": [
+      "1/2592",
+      "1/2592"
+    ]
+  },
+  "denominator": {
+    "domain": {
+      "geometry": "two_atoms_one_Majorana_pair",
+      "base_law": "nu=(3/4,1/4)",
+      "conditioning": "none",
+      "coupling_path": "auxiliary_fixed_base_law",
+      "mass_units": "auxiliary_m",
+      "temporal_boundary": "auxiliary_algebra_no_spacetime",
+      "source_dictionary": "complete_p_plus_eta1_eta2_and_declared_scalar_readouts",
+      "radius": "1/2",
+      "field_units": "original_toy_Grassmann_coordinates",
+      "root_condition": "auxiliary_P(m)=m",
+      "contacts": "complete",
+      "mass_interval": [
+        "-1/2592",
+        "1/2592"
+      ],
+      "coupling_units": "auxiliary_no_gauge_coupling",
+      "spatial_boundary": "auxiliary_no_spacetime",
+      "fermion_content": "one_internal_Majorana_pair",
+      "pfaffian_orientation": "pf([[0,p],[-p,0]])=p",
+      "history_parameters": "no_auxiliary_history"
+    },
+    "coverage": "all_P_zeros",
+    "mode": "corrected_retained",
+    "ratio": "delta/c2^2",
+    "current": "untruncated_E_q_a2",
+    "joint_magnitude_lower": "3/64",
+    "both_covariances_upper": "3/256",
+    "a2_upper": "3/16",
+    "error": "0"
+  },
+  "sources": {
+    "domain": {
+      "geometry": "two_atoms_one_Majorana_pair",
+      "base_law": "nu=(3/4,1/4)",
+      "conditioning": "none",
+      "coupling_path": "auxiliary_fixed_base_law",
+      "mass_units": "auxiliary_m",
+      "temporal_boundary": "auxiliary_algebra_no_spacetime",
+      "source_dictionary": "complete_p_plus_eta1_eta2_and_declared_scalar_readouts",
+      "radius": "1/2",
+      "field_units": "original_toy_Grassmann_coordinates",
+      "root_condition": "auxiliary_P(m)=m",
+      "contacts": "complete",
+      "mass_interval": [
+        "-1/2592",
+        "1/2592"
+      ],
+      "coupling_units": "auxiliary_no_gauge_coupling",
+      "spatial_boundary": "auxiliary_no_spacetime",
+      "fermion_content": "one_internal_Majorana_pair",
+      "pfaffian_orientation": "pf([[0,p],[-p,0]])=p",
+      "history_parameters": "no_auxiliary_history"
+    },
+    "coverage": "all_P_zeros",
+    "quantity": "same_radius_full_coefficient_majorant_over_original_Z",
+    "a_lower": "3/16",
+    "s_upper": "1/16",
+    "b_upper": "0",
+    "positive_reference": "p_c=1"
+  },
+  "hypotheses": {
+    "continuous_original_numerator": "Finite fixture: the normalized numerator is the polynomial m; raw numerator m*Z(m)^2 is polynomial.",
+    "positive_original_current": "Finite fixture: c2=1 by C2=p. This is an auxiliary observable, not an original Wilson current.",
+    "positive_comparator": "Finite fixture: p_c=1 everywhere.",
+    "same_law_complete_source_representation": "PROOF.md section 4.1 and verify.py candidate_tests: two-state exact exterior polynomial with all coefficients."
+  }
+}

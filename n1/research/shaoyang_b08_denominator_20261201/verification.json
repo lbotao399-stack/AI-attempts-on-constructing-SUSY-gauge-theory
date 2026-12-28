@@ -1,0 +1,13 @@
+{
+  "source_files": 6,
+  "groups": [
+    "nonproduct coupling correction: 17 exact fixtures",
+    "common-exterior false margin and hidden margin; Cauchy bound saturated",
+    "complete-column auxiliary Gram: constant E/B eigenvalues 1/2,2; arbitrary determinant zero",
+    "sharp truncation threshold and inverse-power integrability boundary",
+    "root-union inclusion: repeated and separated exact mass-polynomial fixtures"
+  ],
+  "primary_groups": 5,
+  "result": "PASS",
+  "physical_N36_integral": false
+}

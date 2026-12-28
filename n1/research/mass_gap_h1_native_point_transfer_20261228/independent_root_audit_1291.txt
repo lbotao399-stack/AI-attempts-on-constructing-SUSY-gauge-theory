@@ -1,0 +1,53 @@
+START D4Bridge/ScaledClock
+'XuGap.NativeSchwartz.plateau_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.plateau_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+66dce0b24ac3b72ca37f782a7a37c59cb988e41d4e90be768065ac4aff34f249  D4Bridge/ScaledClock.lean
+START D4Bridge/TimeTest
+'XuGap.NativeSchwartz.timeTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.test_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.timeTest_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.sample_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+c19d017a6c8ee1dd86b07fb0a53dbadf6d8ed9d02b7314203ab6f614e10d5443  D4Bridge/TimeTest.lean
+START D4Bridge/RectangleTime
+'XuGap.NativeSchwartz.tested_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.timeChain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.timeChain_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+f6b912b97468e75b278e2289ecf1727e59a35725bf934eedd2f5e2e60099fd88  D4Bridge/RectangleTime.lean
+START D4Bridge/ScreenOrder
+'XuGap.NativeSchwartz.masked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.masked_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+dfc535cfb584d4a33a1b3162c1448ba8e53f6916a3fdc064085f423718e0105a  D4Bridge/ScreenOrder.lean
+START D4Bridge/SquareOrder
+'XuGap.NativeSchwartz.SquareOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.below_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.masked_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+7ca394a43fbaad53c492364dc1c197dec4049df110e9374a0159a9e42aa3266a  D4Bridge/SquareOrder.lean
+START D4Bridge/LinearWindows
+'XuGap.NativeSchwartz.masked_rapid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.linear_windows' depends on axioms: [propext, Classical.choice, Quot.sound]
+f98d3981d0015e04b3a0bc006a5b4dfe037363574794c43855856e2bbe4b6e46  D4Bridge/LinearWindows.lean
+START D4Bridge/SquareGraph
+'XuGap.NativeSchwartz.square_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.identified_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+431a8348afc74375a3eba9471a1fcd1dbd9cf9b0e4635fb2abfae3472dabf719  D4Bridge/SquareGraph.lean
+START D4Bridge/SquarePair
+'XuGap.NativeSchwartz.conjugated_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.conjugated_twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.opposite_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.square_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+b31342c2b58363fc6e9ca323e92c1df0128bb910a6b5ccf11341d788413627cf  D4Bridge/SquarePair.lean
+START D4Bridge/SquareRegular
+'XuGap.NativeSchwartz.square_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+f73b177c701a51b564cf883a2cb3bd7127dd43d89d944dfd8bc1f06210e23353  D4Bridge/SquareRegular.lean
+START D4Bridge/PhysicalSquares
+'XuGap.NativeSchwartz.PhysicalSquares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.squares_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+dd95e01cd280891487ada997b8b981d50f9ce876f96110dc11101d0023a94b43  D4Bridge/PhysicalSquares.lean
+START D4Bridge/SquareTensor
+'XuGap.NativeSchwartz.DyadicSquares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.square_selection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.TailSquares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.tail_selection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.square_tensor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.tail_tensor' depends on axioms: [propext, Classical.choice, Quot.sound]
+573bbad86529c2ae30ba7b6bc823b727d46f7d905340b3c4c65f625f7786c42a  D4Bridge/SquareTensor.lean
