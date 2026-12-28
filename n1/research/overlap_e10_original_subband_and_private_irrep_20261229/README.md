@@ -1,0 +1,3 @@
+# Actual smaller-middle skeleton and fixed-irrep private-stretch bounds
+
+Four exact independently narrow-reviewed notes. True predeclared smooth invariant Wilson skeleton length at most y^(1+δ) for fixed δ<1/2, original two-tree root guard with genuine halos and charged dotD chain, real β. True contiguous private stretches ≥y^(2+δ) for fixed δ>0 and fixed finite irreps with held independence, not arbitrary Borel/TV or arbitrary W-pinned unprojected read. Single fixed-tag unprofiled regular Gaussian covariance crossing has an additional g but hard/negative shared flags, tag means, multicomponent and multiage remain. Remaining intermediate band and E10.2 open. No score.

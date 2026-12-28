@@ -1,0 +1,3 @@
+# Actual screened repeated quaternion line and penalized source-range tail criterion
+
+Two exact independently narrow-reviewed source notes. Correct joint Lambda(1+||tau||) moment requirement or full fourth moment, not an unweighted third moment. Actual paired source normalized line W has simultaneous small retained visibility and low energy; kernel-complement case explicit. Adaptive finite-rank range L of C0, exact compressed inverse after epsilon limit yields penalized positive operator criterion, not a proof of its tail. Existing high observer Gram cannot pay this low weighted tail. No U07/U09 completion or score.

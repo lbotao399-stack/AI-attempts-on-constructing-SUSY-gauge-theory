@@ -1,0 +1,25 @@
+START ActualAngularCompactGenerator
+'XuGap.actualCompactGenerator_skew' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCompactGenerator_intertwines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCompactGenerator_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+87ebe1ca71fd2247a379134ef91c2bb58425da558527cf06851c399689407811  XuGap/ActualAngularCompactGenerator.lean
+START ActualAngularCompactLiftFixed
+'XuGap.actualAngularCompactLift_generator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualAngularCompactLift_boost' depends on axioms: [propext, Classical.choice, Quot.sound]
+83150cd217a47658225d688a2d2ac028dfc45765d6b9f9146ed1de615954fb29  XuGap/ActualAngularCompactLiftFixed.lean
+START ActualPointCoordinateDerivatives
+'XuGap.actualPointCoordinateDerivative_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+6b9b8ea34e5338ec63b4358f4e9943cfd5724455433eaacc2bfcb33851843504  XuGap/ActualPointCoordinateDerivatives.lean
+START ActualFiniteRadialGermBasis
+'XuGap.actualFiniteRadialGermBasis' depends on axioms: [propext, Classical.choice, Quot.sound]
+304832804f8857911905b29846bb4f6838a2c852ebb74c293e563e1b33624370  XuGap/ActualFiniteRadialGermBasis.lean
+START ActualRadialRecombine
+'XuGap.actualRadialRecombine' depends on axioms: [propext, Classical.choice, Quot.sound]
+9fbd9a224fe638ea25eda80b8793a9aa4f74c00245e4b85fb60dbab49e37a753  XuGap/ActualRadialRecombine.lean
+START ActualFinitePartImage
+'XuGap.actualFinitePart_eventuallyEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualFinitePart_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+9c56acca033188052feeab79e03deb6a49051a75d4285d1a3a0831861265056d  XuGap/ActualFinitePartImage.lean
+START ActualSectorSquareProjection
+'XuGap.actualSectorSquare_of_projected_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+d1cc2ec1bcec1284609b3e82b26550c65f50c79c36384179ac194c1247dd7678  XuGap/ActualSectorSquareProjection.lean

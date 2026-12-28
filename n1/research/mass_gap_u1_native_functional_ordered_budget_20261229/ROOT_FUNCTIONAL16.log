@@ -1,0 +1,38 @@
+START NativeFunctionalDiagonal947
+'XuGap.NativeFunctionalDiagonal947.mono_id' depends on axioms: [propext, Quot.sound]
+'XuGap.NativeFunctionalDiagonal947.nested_index' depends on axioms: [propext, Quot.sound]
+'XuGap.NativeFunctionalDiagonal947.diagonal_strict' depends on axioms: [propext, Quot.sound]
+'XuGap.NativeFunctionalDiagonal947.diagonal_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+f8063e9f8a0083216d78e9f45a3bcd4121077bafa281e8180bffd8f5702118e0  XuGap/NativeFunctionalDiagonal947.lean
+START NativeFunctionalSimultaneous947
+'XuGap.NativeFunctionalDiagonal947.simultaneous_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+28c84fb54ab8b1d950109d7dcf520b52db354a52f388ac30a002bb8a2b0f2cab  XuGap/NativeFunctionalSimultaneous947.lean
+START NativeFunctionalBoundedTests947
+'XuGap.NativeFunctionalDiagonal947.bounded_complex_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeFunctionalDiagonal947.preserve_A_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+59456762dfd9161a091204f84659138aebb1a8cbfc4dd9bb3341cb98b5120fc1  XuGap/NativeFunctionalBoundedTests947.lean
+START NativeFunctionalOrderedLimits947
+'XuGap.NativeFunctionalDiagonal947.ordered_cutoff_period_selection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+01295c19e924228c160fa2d69333df3960115b36804b6f1ef9bedd5406de1559  XuGap/NativeFunctionalOrderedLimits947.lean
+START NativeFunctionalDenseExtend947
+'XuGap.NativeFunctionalSelection947.cauchy_extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeFunctionalSelection947.tendsto_extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+0b5e43f58ba42b51bc2e90e107bfb04d618e2f758040be0516d0ec4ca786fb59  XuGap/NativeFunctionalDenseExtend947.lean
+START NativeFunctionalInsertionBudget947
+'XuGap.NativeFunctionalInsertionBudget947.marked_small_terminal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+471eb28e69f2f883a69f96cddb172ea70b1d0e0c14269a5a99a0493fa9c87365  XuGap/NativeFunctionalInsertionBudget947.lean
+START NativeFunctionalMixedBudget947
+'XuGap.NativeFunctionalMixedBudget947.unique_owner_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeFunctionalMixedBudget947.mixed_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeFunctionalMixedBudget947.mixed_terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+4d75a3ad6d4abb793d2ded21c937a8347c0b29e993cc8fb9dc56784e64e00c79  XuGap/NativeFunctionalMixedBudget947.lean
+START NativeFunctionalActualPartition947
+'XuGap.NativeFunctionalMixedBudget947.marked_owner_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeFunctionalMixedBudget947.actual_partition_small_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+113c8fe13cace3decd51900a9fa3379125b39f63dfe7ba54ab1855cd45a3c470  XuGap/NativeFunctionalActualPartition947.lean
