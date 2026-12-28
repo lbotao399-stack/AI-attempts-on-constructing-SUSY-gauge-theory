@@ -50,6 +50,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_20261227`](mass_gap_20261227) | 15 | Xu's mass gap argument and our construction |  |
 | [`n1/research/mass_gap_actual_weighted_history_high_raw_noise_20261229`](mass_gap_actual_weighted_history_high_raw_noise_20261229) | 7 | Actual original weighted history and normalized raw block noise |  |
 | [`n1/research/mass_gap_auxiliary_matching_20261228`](mass_gap_auxiliary_matching_20261228) | 9 | Actual auxiliary A/P matching and positive coefficient implications |  |
+| [`n1/research/mass_gap_d01_actual_conditional_line_and_rank_imbalance_20261229`](mass_gap_d01_actual_conditional_line_and_rank_imbalance_20261229) | 8 | Original conditional scalar-line mean and signed rank-imbalance failure |  |
 | [`n1/research/mass_gap_d01_actual_joint_borel_and_history_telescope_20261229`](mass_gap_d01_actual_joint_borel_and_history_telescope_20261229) | 7 | Actual joint Borel spectral masks and original high-window telescoping |  |
 | [`n1/research/mass_gap_d01_actual_low_height_variation_20261228`](mass_gap_d01_actual_low_height_variation_20261228) | 20 | D01.2 actual native low-height physical spectral variation |  |
 | [`n1/research/mass_gap_d01_actual_low_limit_and_distinct_height_bins_20261229`](mass_gap_d01_actual_low_limit_and_distinct_height_bins_20261229) | 7 | Actual original low-limit identity and distinct spectral-height bin sums |  |
@@ -236,6 +237,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_u1_native_functional_ordered_budget_20261229`](mass_gap_u1_native_functional_ordered_budget_20261229) | 12 | Native ordered cutoff and period, marked budgets and disjoint ownership |  |
 | [`n1/research/mass_gap_u1_native_odd_curl_time_radius_20261229`](mass_gap_u1_native_odd_curl_time_radius_20261229) | 3 | Native odd curl time and true local radius source map |  |
 | [`n1/research/mass_gap_u1_native_pair_sector_projection_20261229`](mass_gap_u1_native_pair_sector_projection_20261229) | 5 | Native pair identification and conditional common vacuum sector square |  |
+| [`n1/research/mass_gap_u1_native_primary_scope_and_mixed_tag_20261229`](mass_gap_u1_native_primary_scope_and_mixed_tag_20261229) | 12 | Native original primary source scope and fixed-tag Gaussian covariance |  |
 | [`n1/research/mass_gap_u1_native_primary_stationary_and_offdiagonal_20261229`](mass_gap_u1_native_primary_stationary_and_offdiagonal_20261229) | 4 | Original stationary affine-base source and offdiagonal Ward argument |  |
 | [`n1/research/mass_gap_u1_native_xi_conditional_ledger_20261229`](mass_gap_u1_native_xi_conditional_ledger_20261229) | 13 | Conditional native xi supplier ledger, actual Band and P source refinements |  |
 | [`n1/research/november_d04_common_hierarchy_20261202`](november_d04_common_hierarchy_20261202) | 7 | D04 — conditional fixed-volume common graded hierarchy |  |
@@ -257,12 +259,13 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/october_route_20261125/w8_scope_decision`](october_route_20261125/w8_scope_decision) | 6 | W8: Scope Decision on `B08`, `B09`, `B10`, and `C14`–`C18` for `Route W-Oct` (`#122`) | #181 |
 | [`n1/research/october_ym_majorana_20261124`](october_ym_majorana_20261124) | 14 | Wilson B08: Opposite frequency-filtered Ward signs at the physical cut | #53 |
 | [`n1/research/openai_november_reproduction_20261201`](openai_november_reproduction_20261201) | 37 | Adjoint overlap C01: all-admitted gap for the actual first physical blocking |  |
-| [`n1/research/overlap_adjoint_20261205`](overlap_adjoint_20261205) | 5735 | Adjoint overlap: a complete positive finite Majorana measure and its remaining massless suppliers |  |
+| [`n1/research/overlap_adjoint_20261205`](overlap_adjoint_20261205) | 5752 | Adjoint overlap: a complete positive finite Majorana measure and its remaining massless suppliers |  |
 | [`n1/research/overlap_d01_2_opposite_weyl_20261226`](overlap_d01_2_opposite_weyl_20261226) | 51 | Opposite-Weyl low windows on the fitted massless family |  |
 | [`n1/research/overlap_d11_nonexact_center_flux_20261226`](overlap_d11_nonexact_center_flux_20261226) | 39 | Nonexact center flux in the four-sign adjoint overlap measure |  |
 | [`n1/research/overlap_e10_actual_finite_predictor_frame_trace_dec29`](overlap_e10_actual_finite_predictor_frame_trace_dec29) | 6 | Actual fixed-cutoff predictor directional trace and local frame rank defects |  |
 | [`n1/research/overlap_e10_actual_shared_birth_and_moderate_skeleton_dec29`](overlap_e10_actual_shared_birth_and_moderate_skeleton_dec29) | 4 | Actual shared birth pair and narrow moderate-skeleton combinatorics |  |
 | [`n1/research/overlap_e10_all_finite_local_passive_extension_20261228`](overlap_e10_all_finite_local_passive_extension_20261228) | 3 | All fixed finite local physical polynomial collision lists |  |
+| [`n1/research/overlap_e10_ancestral_regular_first_and_second_crossing_20261229`](overlap_e10_ancestral_regular_first_and_second_crossing_20261229) | 9 | Original clean numerical ancestry and conditional two regular scalar crossings |  |
 | [`n1/research/overlap_e10_bad_density_cross_passive_subtraction_20261228`](overlap_e10_bad_density_cross_passive_subtraction_20261228) | 4 | Actual raw-column joint hard-predictor jump and unshifted bad-density carrier |  |
 | [`n1/research/overlap_e10_designated_near_completed_norm_hold_dec29`](overlap_e10_designated_near_completed_norm_hold_dec29) | 4 | Original designated near-contact finite envelope and frozen gate scope |  |
 | [`n1/research/overlap_e10_dim3_local_collision_old_null_20261228`](overlap_e10_dim3_local_collision_old_null_20261228) | 3 | Actual local dimension-three even collision and old null-source compatibility |  |

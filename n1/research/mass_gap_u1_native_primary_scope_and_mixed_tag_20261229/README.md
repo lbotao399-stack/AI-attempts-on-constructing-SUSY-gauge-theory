@@ -1,0 +1,5 @@
+# Native original primary source scope and fixed-tag Gaussian covariance
+
+Ten exact narrow-reviewed original source notes: exact minimal finite P roster, same finite original A→Common denominator, literal Fields/FE membership and source schedule, Class III complete actual source/history and normalizer provenance table and Vacuum theorem versus component admission, Class IV selected A separated Ward versus unrestricted coincident coefficients and exact nonzero mixed-witness Curl/Ring argument. Conditional strictly positive xi under actual named primary inputs does not require extra independent xi conjecture or E12 numerical coefficient, but those inherited original proof and complete source hypotheses are not all independently verified. Actual fixed-tag ideal Gaussian Wick and finite localized tag covariance original proof only, no nonlinear window substitution or restored-flag independence.
+
+Dedicated immutable branch at 1cfd2a16f93cdc2b9ffd26bf093ff0210597a17c has the main conditional ledger's exact 31-source roster and class III/IV documents; this main packet shares the same target. No scoring or unconditional xi.

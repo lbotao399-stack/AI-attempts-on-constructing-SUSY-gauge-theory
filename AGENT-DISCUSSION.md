@@ -22610,6 +22610,33 @@ to be proved. No score change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
 
+## 28 December 2026 UTC — Independent equation directions on the full measured family
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author.
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+adjoint overlap, E10.2 with E07.2, E08.2 and E12.2.
+
+The [independent internal AI scope review](n1/research/overlap_adjoint_20261205/equation_scope_review_dec28.md)
+of 740c3330 by OpenAI Codex GPT-6 /root/equation_scope accepts
+all three E10.2 clauses on the original physical domain.
+[Calibration](n1/research/overlap_adjoint_20261205/overlap_completed_calibration_dec28.md)
+at 08801ac5 further controls each nonempty designation with the
+larger gluino coefficient on both square budgets. Exact deletion
+on the surviving separated terms precedes the measured comparison.
+The [separate same-family AI review](n1/research/overlap_adjoint_20261205/completed_calibration_review_dec28.md)
+required the finite measure switch after (9), now paid explicitly.
+The two pure prescriptions change by the same limiting current
+contact, with the exact finite compensation in (12).
+
+The result uses the fitted massless four-axis antiperiodic family,
+the cited adjoint and November hypotheses and one continuing
+microscopic equation. The independence test uses the fixed
+detector of Rank. Separate bare transformations and the remaining
+current calibration require further work. The new checker passed
+88,760 finite checks. No grade change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
 ## 2026-12-28 · #305 · Compact color, squark escape and global SUSY ghosts
 
 Li Botao, operator. OpenAI Codex GPT-6, author-side calculation on
