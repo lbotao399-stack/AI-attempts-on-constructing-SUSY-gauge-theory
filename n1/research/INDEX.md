@@ -71,6 +71,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_h1_native_time_20261228`](mass_gap_h1_native_time_20261228) | 10 | Xu-gap D3 actual native time derivatives and graph cutoff tails |  |
 | [`n1/research/mass_gap_h1_native_variation_crop_20261228`](mass_gap_h1_native_variation_crop_20261228) | 11 | Actual native same-source variation and cropped narrow box |  |
 | [`n1/research/mass_gap_h1_native_witness_density_20261228`](mass_gap_h1_native_witness_density_20261228) | 11 | Xu-gap native witness, test-column density and actual D4 contradiction |  |
+| [`n1/research/mass_gap_h1_original_C1_Eq2_3_20261228`](mass_gap_h1_original_C1_Eq2_3_20261228) | 11 | Actual original C1 equations (2) and (3) |  |
 | [`n1/research/mass_gap_h1_original_eq15_raw_20261228`](mass_gap_h1_original_eq15_raw_20261228) | 73 | Actual original Eq15 native positive measurement and raw-source interface |  |
 | [`n1/research/mass_gap_h1_original_locality_transport_20261228`](mass_gap_h1_original_locality_transport_20261228) | 9 | Original compact smear transport and native graded locality with actual column tails |  |
 | [`n1/research/mass_gap_h1_physical_point_global_20261228`](mass_gap_h1_physical_point_global_20261228) | 26 | Native physical point source and global D6 decay |  |
@@ -97,6 +98,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_native_band_pair_20261228`](mass_gap_native_band_pair_20261228) | 8 | Native magnetic Band/Pair quantitative helpers |  |
 | [`n1/research/mass_gap_native_band_sign_involution_20261228`](mass_gap_native_band_sign_involution_20261228) | 12 | Native Band sign involution and actual Fourier convolution |  |
 | [`n1/research/mass_gap_native_chart_hessian_20261228`](mass_gap_native_chart_hessian_20261228) | 12 | Explicit periodic 16-chart square partition and genuine smoothed Hessian estimate |  |
+| [`n1/research/mass_gap_native_color_reality_flat_twist_20261228`](mass_gap_native_color_reality_flat_twist_20261228) | 8 | Actual native color reality, physical sign path and flat twist |  |
 | [`n1/research/mass_gap_native_complex_strip_20261228`](mass_gap_native_complex_strip_20261228) | 9 | Actual native smooth-band complex strip: principal filling, alias bounds and periodicity |  |
 | [`n1/research/mass_gap_native_donor_spin_bridge_20261228`](mass_gap_native_donor_spin_bridge_20261228) | 6 | Literal donor spin orientation bridge |  |
 | [`n1/research/mass_gap_native_fock_missing_mode_20261228`](mass_gap_native_fock_missing_mode_20261228) | 12 | Exact native Fock missing-mode bound and reduced graph inverses |  |
@@ -130,6 +132,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_u01_admitted_spectral_20261228`](mass_gap_u01_admitted_spectral_20261228) | 19 | Actual admitted spectral half-overlap and finite original source integrability |  |
 | [`n1/research/mass_gap_u01_finite_input_20261228`](mass_gap_u01_finite_input_20261228) | 8 | Canonical finite SU(2) adjoint-overlap regulator and original U1 input |  |
 | [`n1/research/mass_gap_u02_exterior_source_support_20261228`](mass_gap_u02_exterior_source_support_20261228) | 16 | Original exterior Berezin source and all-rank auxiliary support |  |
+| [`n1/research/mass_gap_u02_native_occupied_identity_20261228`](mass_gap_u02_native_occupied_identity_20261228) | 19 | Actual native occupied raw identity and all-rank paired frame |  |
 | [`n1/research/mass_gap_u02_original_denominator_20261228`](mass_gap_u02_original_denominator_20261228) | 22 | Actual original finite massless vacuum denominator |  |
 | [`n1/research/mass_gap_u02_original_law_20261228`](mass_gap_u02_original_law_20261228) | 104 | The original finite adjoint-overlap law, with singular sectors and local source identities |  |
 | [`n1/research/mass_gap_u02_partial_occupied_Ward_20261228`](mass_gap_u02_partial_occupied_Ward_20261228) | 33 | Actual partial occupied-Ward and exterior Gaussian normalization |  |

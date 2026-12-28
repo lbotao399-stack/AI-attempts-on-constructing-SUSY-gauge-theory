@@ -1,0 +1,31 @@
+START ActualUniformSeminorm
+'XuGap.ActualUniformSeminormRegular.constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUniformSeminormRegular.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUniformSeminormRegular.smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUniformSeminormRegular.sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUniformSeminormRegular.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUniformSeminormRegular.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUniformSeminormRegular.each' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUniformSeminormRegular.norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 8214715fa14fd0a12e22f5b134a06c2eedf88a6b31d1831921e9ba702f93d622  XuGap/ActualUniformSeminorm.lean
+START ActualPairUniformRegular
+'XuGap.actualUniformSeminorm_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPairRealImag_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPairCentered_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS c21c4888907974f372fa75ab84ae1656017cf595b6a3be64db548163f4c2b20a  XuGap/ActualPairUniformRegular.lean
+START ActualUniformWardBox
+'XuGap.actualUniformWard_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualUniformWard_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualUniformWard_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS f8f1fef016142f1be1e78813b3d7819af121790addd811f5a58bbcdc2cde6da9  XuGap/ActualUniformWardBox.lean
+START ActualSpatialPairLocal
+'XuGap.actualSpatialPair_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS ac19c3252f20fb6fe43316acb8db6e940de844bf75b53b182ae9ca385933a825  XuGap/ActualSpatialPairLocal.lean
+START ActualOriginalOddSpatial
+'XuGap.actualOriginalOdd_spatial' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS f5f1d04d6bc70bfef334ddc365e8d13c12038e070292c0f7823c7b47a60db605  XuGap/ActualOriginalOddSpatial.lean
+START ActualOriginalEvenCentered
+'XuGap.actualOriginalEven_far' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualOriginalEven_wardLocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualOriginalEven_centeredCrop' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 2b31992b36ce410742ad38d0d701dba07d50f7263c03b4ce7aa3ebfb3889ceb1  XuGap/ActualOriginalEvenCentered.lean

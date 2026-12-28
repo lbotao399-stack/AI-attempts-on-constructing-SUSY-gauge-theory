@@ -1,0 +1,141 @@
+START ActualU2QuaternionicBasis
+'XuGap.ActualU2QuaternionicBasis.antiunitary_self_orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2QuaternionicBasis.quaternionic_basis_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 98166428b911e6fedcde78699a466ae4b8ec566e 6aa2389f94098a380661fff544dc2abed6a709b8fa6a889b72a79783cbf3ee66  XuGap/ActualU2QuaternionicBasis.lean
+START ActualU2NativeQuaternionicBasis
+'XuGap.ActualU2NativeQuaternionicBasis.cvec_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2NativeQuaternionicBasis.cvec_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2NativeQuaternionicBasis.cvec_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2NativeQuaternionicBasis.cvec_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2NativeQuaternionicBasis.conjugate_matrix_vector' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualU2NativeQuaternionicBasis.native_J_star_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2NativeQuaternionicBasis.native_antiunitary_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualU2NativeQuaternionicBasis.native_antiunitary_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualU2NativeQuaternionicBasis.native_antiunitary_inner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualU2NativeQuaternionicBasis.occupiedRange_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualU2NativeQuaternionicBasis.actual_occupied_paired_orthonormal_basis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS 64fcaffd314513f4a1dd62c5ac2980145f1cf3ca 20926e7bf1464f731732d2c7eeaa7ab841025e719ee8a8798bfa5c321f518282  XuGap/ActualU2NativeQuaternionicBasis.lean
+START ActualU2PairWardTransfer
+'XuGap.ActualU2PairWardTransfer.flatten_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2PairWardTransfer.flatten_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2PairWardTransfer.exterior_contr_map_general' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2PairWardTransfer.rawFunctionalFlat_ward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2PairWardTransfer.rawFunctionalFlat_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2PairWardTransfer.occupied_raw_equals_gaussian_flat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS f8edb03e69c7b4d011bf3ede130c4a71e6de6082 5c81ce9ed416dd5ed5e784897bc78165f23c0bd60a60ebdd0aace6c695232765  XuGap/ActualU2PairWardTransfer.lean
+START ActualU2TopReferenceVacuum
+'XuGap.ActualU2TopReferenceVacuum.pairedPlusEquiv_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2TopReferenceVacuum.restriction_vacuumFactor_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualU2TopReferenceVacuum.restriction_vacuumFactor_true' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualU2TopReferenceVacuum.restricted_product_filter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2TopReferenceVacuum.top_reference_vacuum_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 093270b500dc3b91d75eab2dbd88173a748bc537 ad8c0b7feb623f0aa283afaf9569453a45eb7b5c1776e7d99a3a5b820e048eb4  XuGap/ActualU2TopReferenceVacuum.lean
+START ActualU2NativeTopOrientation
+'XuGap.ActualU2NativeTopOrientation.nativePlusList_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2NativeTopOrientation.nativePlusList_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2NativeTopOrientation.nativePlusList_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2NativeTopOrientation.nativePlusList_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2NativeTopOrientation.native_reference_top_vacuum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS 9f7560a8d0e251d6695c3e66620b28cb7c94b9bc 48e9ceaa9f8ca974dcb6bbb160f05183a4cd0822bdf2991d20ce91941af3ebca  XuGap/ActualU2NativeTopOrientation.lean
+START ActualU2NativeOccupiedTransport
+'XuGap.ActualU2NativeOccupiedTransport.pairNative_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2NativeOccupiedTransport.pairNative_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2NativeOccupiedTransport.pairNative_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2NativeOccupiedTransport.pairNative_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2NativeOccupiedTransport.pairNative_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2NativeOccupiedTransport.localJ_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2NativeOccupiedTransport.native_pairJ_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2NativeOccupiedTransport.pairNative_J' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2NativeOccupiedTransport.chir_offdiag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2NativeOccupiedTransport.pairNative_plus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2NativeOccupiedTransport.pairNative_minus' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 1e3eaa47e151ecdde7686ba40613aac70c1b5389 e141c0697f2873fd80c71a66510595e46d898d600fe9bed77d1585bb021d1668  XuGap/ActualU2NativeOccupiedTransport.lean
+START ActualU2NativeOccupiedWedge
+'XuGap.ActualU2NativeOccupiedWedge.occupied_vec_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2NativeOccupiedWedge.pair_native_creation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2NativeOccupiedWedge.pair_native_dual_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2NativeOccupiedWedge.pair_native_annihilation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2NativeOccupiedWedge.dual_pairwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2NativeOccupiedWedge.native_pair_top_recursion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2NativeOccupiedWedge.pairedVec_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2NativeOccupiedWedge.pairedVec_operator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2NativeOccupiedWedge.pairedVec_dual_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2NativeOccupiedWedge.pairedVec_J' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2NativeOccupiedWedge.pairJ_dual_partner' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS f81fbd54fbba47ca1eb18acfd034ebd2d9cadd9b ddafa2c3a2e49ec81d8594fb623d2cd5fadcab25aa1157d2cb3a2565a3b646d4  XuGap/ActualU2NativeOccupiedWedge.lean
+START ActualU2CenteredWickInverse
+'XuGap.ActualU2CenteredWickInverse.contactRemoval_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2CenteredWickInverse.centered_wick_inverse_all_degrees' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS d170df0d0e235baf0c517ec6d1aa6fd737d87d58 604c690ecb88915d843cea4e647668df90a089b666d00a497962be54ed8cb885  XuGap/ActualU2CenteredWickInverse.lean
+START ActualU2SinglePairWick
+'XuGap.ActualU2SinglePairWick.wedgeB_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2SinglePairWick.paired_contract_create' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2SinglePairWick.wedgeB_contract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2SinglePairWick.wedgeB_contract_pair_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2SinglePairWick.single_pair_changeForm' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS b721f29200fd57064c2d55365d00add09ff67ae9 5a8360c83196be18e78ca6236fbf18933043f458fb03d87eed7abd575d1fc5f3  XuGap/ActualU2SinglePairWick.lean
+START ActualU2FinitePairWick
+'XuGap.ActualU2FinitePairWick.sumB_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2FinitePairWick.finite_pair_wick_changeForm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2FinitePairWick.actual_contact_sumB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2FinitePairWick.actual_contact_wick_pair_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS cd78f3c74e542556c7323aa454f6ae2f279830c4 577cd4ceb7b33a92962195172ab3c728ba2294220748b7441f7d9c529ca31b43  XuGap/ActualU2FinitePairWick.lean
+START ActualU2FinitePairWickInverse
+'XuGap.ActualU2FinitePairWickInverse.contractPair_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2FinitePairWickInverse.invertPair_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2FinitePairWickInverse.invertPair_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2FinitePairWickInverse.finite_pair_inverse_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualU2FinitePairWickInverse.finite_pair_inverse_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualU2FinitePairWickInverse.centered_contact_inverse_pairs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS 42878445d81efcc2a9c0e9b6cedb381ed9f1cded cbf68a7c3dbb57f26c95c9614d90bec1b22709627e36e9cae5b6d872425f0d04  XuGap/ActualU2FinitePairWickInverse.lean
+START ActualU2CauchyBinetLabeled
+'XuGap.ActualU2CauchyBinetLabeled.determinant_rectangular_expand' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualU2CauchyBinetLabeled.determinant_cauchy_binet_labeled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS a1f3482580aaf1243bbe8beb617ccbbbcda703cc e361524a9db9788aa853630deb0eaf6cac44b8a108d56e9a528cbb5ac1287404  XuGap/ActualU2CauchyBinetLabeled.lean
+START ActualU2NativeOccupiedWard
+'XuGap.ActualU2NativeOccupiedWard.pair_native_complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2NativeOccupiedWard.native_pair_y_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 0963723423a83fc873e122adc8cd8a09c364669d 17bd3732148d7a02f6629311167db81aad23d26c0999f66c905531b5121b593a  XuGap/ActualU2NativeOccupiedWard.lean
+START ActualU2NativeRawOccupiedIdentity
+'XuGap.ActualU2NativeRawOccupiedIdentity.nativeFlatMatrix_skew' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualU2NativeRawOccupiedIdentity.native_flat_to_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2NativeRawOccupiedIdentity.native_raw_occupied_equals_gaussian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS 757d2514fe0cfdd3110050ab37d38274343df328 ff4486f5e547cc5b3404f2771c43e2b9c3069902d369abb14ac1ae692d8c220a  XuGap/ActualU2NativeRawOccupiedIdentity.lean
