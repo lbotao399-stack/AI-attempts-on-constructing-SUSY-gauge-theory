@@ -1,0 +1,5 @@
+Root actual separate-import replay on Lean 4.19.0, pinned Mathlib, --trust=0. EXIT 0 all 12 new declarations standard axioms only, after exact source correction of omitted unused NormOneClass instance and independent replay.
+ActualMagneticStripMoments 6
+ActualMagneticTransportedConvolution 6
+ActualMagneticGroupedDefect 4 previously checked source-pinned dependencies.
+Independent mathematical source ACCEPT: actual lifted cancellation and row/column grouping, common physical strip/contour and geometric chord as explicit inputs.

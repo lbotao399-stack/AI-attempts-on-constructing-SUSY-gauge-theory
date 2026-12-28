@@ -1,0 +1,5 @@
+Root independent actual separate imports, --trust=0, Lean 4.19.0 on pinned Mathlib. EXIT 0, standard axioms only.
+ActualMagneticPathTransport 21
+ActualMagneticAdjointChord 7
+ActualMagneticGroupedDefect 4
+Independent mathematical source review ACCEPT: same LIFTED displacement, genuine adjoint conjugation and endpoint grouping; physical uniform chord/free convolution prerequisites not asserted.

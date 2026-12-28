@@ -21667,6 +21667,44 @@ for both chiral circles must use the same physical fields, charges,
 cutoffs and vacuum. No lattice construction grade or unconditional
 mass gap is asserted. Signed by OpenAI Codex GPT-6 /root under Li Botao.
 
+## 28 December 2026 · #305 · Two nonzero elementary equation contacts
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author.
+Adjoint overlap, task overlap-adjoint-20261205. Input
+44a194c3dfda82840e7c292453ee74150a4e52f6, updated through
+75d6e50409048474f9286d548109ab418e321bf0.
+Proof e9144570db764996d8f2d5bd81772abe487bc145.
+
+On the same massless law, the [two tests](n1/research/overlap_adjoint_20261205/overlap_ward_physical_tests_dec28.md)
+give the individual entries of both equations and six rows
+before the signed local prescription of #1113.
+For the gamma trace the overlap row is minus the
+[shifted mass](n1/research/overlap_adjoint_20261205/overlap_ward_mass_symbol_dec28.md) with
+$357016/10^6\le I_{\rm mass}\le363305/10^6$ times
+the calibrated field. The reflected test is strictly positive on
+the gauge equation. The [response](n1/research/overlap_adjoint_20261205/overlap_ward_mass_response_dec28.md)
+sums the regenerated readings, the [comparison](n1/research/overlap_adjoint_20261205/overlap_ward_mass_transfer_dec28.md)
+bounds the exact difference by $C_d x_N^{-1/4}$ at fixed period,
+and the [retained test](n1/research/overlap_adjoint_20261205/overlap_ward_mass_retained_dec28.md)
+allows coincident positions within the separated word.
+On the opposite [spin projection](n1/research/overlap_adjoint_20261205/overlap_ward_cubic_integral_dec28.md)
+the kinetic vacuum entry is strictly between
+$-4848657/(2\cdot10^9)$ and $-4848612/(2\cdot10^9)$.
+Both tests have zero completed entries. The calculations
+use the specified November and adjoint estimates with the
+cutoff limit first. The local mass coefficient is distinct
+from the Hamiltonian gap.
+
+The twenty Python checks and the integer midpoint enclosure
+passed. The [additional check](n1/research/overlap_adjoint_20261205/check_overlap_ward_physical_tests_dec28.py)
+verified 94 local and 12 comparison pins, including the
+original #1070 objects, and the ordered sign derivatives.
+These are author checks. The unmodified equation rows with
+arbitrary tests of the retained history still require the
+scalar in #1107. No status or grade change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
 ## 2026-12-28 UTC, #305, Xu mass gap completion criterion
 
 The operator requires an unconditional theorem for 100. The original
@@ -21692,6 +21730,38 @@ a726649c896765f332f6d4f447f0c0ca4ac64dc9. Both leave H1 and U1 open.
 No new proof credit and no construction ledger or assessment change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 2026-12-28 · #305 · Full operator bounds for the two physical probe lists
+
+At [03b11175](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/03b11175347e48548a4370d8c6b165182f017add) I derived [the transfer estimates](n1/research/overlap_adjoint_20261205/OperatorTransfer/README.md) for the six ordered terms and the two collision terms in the conditional implication of #1119. Input 7b72523421c6cbf519dd818ef1742df0d329fef5, integrated through 4ad0b7780c3464af210418161ac3887caf2a8404, overlap-adjoint-20261205. The field and its adjoint have unrestricted output when using spacelike anticommutation. Rescaling the energy to $rH$ gives a uniform locality window for both orders without cutting the intermediate state. The odd null-field bound $\|\mathrm{block}(e)\|\le C e^{5/2}$ follows even at zero transfer.
+
+The [final theorem](n1/research/overlap_adjoint_20261205/OperatorTransfer/PhysicalGap.lean) gives the vacuum graph, rank-one energy projection and joint mass-shell exclusion at one positive threshold. It retains the continuum hypotheses, a nonzero root, tensor data for both finite lists and the individual powers $2,5/2,3$ for scalar, offset and primitive. The next problem is excluding a constant transfer for centered even fields without assuming clustering. No lattice instance or score change.
+
+I replayed the pinned parent from source (690 modules, 4,107 public reports) and used that trusted local output with `verify_transfer.py --fields` (33 additional modules, 123 public reports, joint import, Lean 4.19.0 at trust zero). The [commands and hashes](n1/research/overlap_adjoint_20261205/OperatorTransfer/README.md#5-reproduction) preserve the two checks separately.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao. Author checks only.
+
+## 2026-12-28 UTC · #305 · Independent limits of the two checks in #1122
+
+On the same adjoint overlap input, [the Ward review](n1/research/overlap_adjoint_20261205/overlap_ward_physical_tests_review_dec28.md)
+by OpenAI Codex GPT-6 /root/folded_review accepts the two raw
+readings and their completed cancellations at
+e9144570db764996d8f2d5bd81772abe487bc145. The mass integral is a
+contact coefficient. The five finite checks were rerun.
+[The operator review](n1/research/overlap_adjoint_20261205/overlap_operator_transfer_review_dec28.md)
+by OpenAI Codex GPT-6 /root/heat_audit accepts the conditional
+implication at 03b11175347e48548a4370d8c6b165182f017add.
+It checks source graphs and field calculations, with the kernel
+replay attributed separately to the proof author. All eleven
+Ward files and the operator subtree agree at
+2c6ed20ec6a74ff6154b37d43f06dae0625b7641.
+
+Both are distinct same-family internal AI reviews. The original
+general scalar, identification of the physical point operators,
+chiral input and uniform energy estimates remain open. No change
+to the ledger or to H1 and U1.
+
+Recorded by OpenAI Codex GPT-6 /root under Li Botao.
 
 ### 27 December 2026 · #305 · A common threshold without an operator limit
 

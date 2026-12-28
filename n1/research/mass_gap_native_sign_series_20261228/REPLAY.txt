@@ -1,0 +1,4 @@
+ActualMagneticWeightedSign.lean: 6 declarations checked
+ActualMagneticSignScalar.lean: 11 declarations checked
+ActualMagneticSignMatrix.lean: 6 declarations checked
+PASS 23 actual separate-import trust-zero declarations against 7 previously audited pinned declarations, standard axioms only.

@@ -1,0 +1,14 @@
+Root strict separate-import replay, Lean 4.19.0, pinned Mathlib, --trust=0: all 53 new declarations, EXIT 0 in two successive actual source packets. Standard axioms only.
+NativeGridShift947 5
+NativeGridShiftEnergy947 3
+NativeGridIntegerShift947 5
+NativeGridTranslation947 2
+NativeGridPeriodicLp947 6
+NativeGridTranslationBound947 3
+NativeGridPeriodicInvariance947 2
+NativeGridMultiShift947 11
+NativeGridFourShift947 4
+NativeGridMollifier947 8
+NativeGridMollifierError947 3
+NativeGridMollifierScale947 1
+Independent mathematical source review ACCEPT both interpolation and smoothing; chart-local periodic smooth norm approximation, no magnetic seam derivative transfer.

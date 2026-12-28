@@ -1,0 +1,9 @@
+NativeGridReferenceGram947.lean: 3 declarations checked
+NativeGridChargedGram947.lean: 4 declarations checked
+MagneticNeutralRectangle947.lean: 3 declarations checked
+MagneticNeutralPhysicalSlot947.lean: 1 declarations checked
+MagneticNeutralEnergy947.lean: 6 declarations checked
+MagneticNeutralPhysicalFloor947.lean: 4 declarations checked
+NativeGridRank947.lean: 4 declarations checked
+MagneticNeutralKernel947.lean: 4 declarations checked
+PASS 29 new actual separate-import trust-zero declarations above 338 independently audited prior declarations, standard axioms only.
