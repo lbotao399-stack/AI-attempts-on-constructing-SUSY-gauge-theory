@@ -589,7 +589,9 @@
     "XuGap.WardPaths": "03b8d92a0b35591de40ea78f2ec0d64142429238",
     "XuGap.WardHandoff": "9a6d10ec18c00de13254df217a27e18ddecc313f",
     "XuGap.SectorCoefficient": "f5a7f3d9fc1ac3f3f2d89f323e28b1ec0584acd6",
-    "XuGap.CommonChiral": "8181fdd1074fffa573b5f242b94be36ed538b38c"
+    "XuGap.CommonChiral": "8181fdd1074fffa573b5f242b94be36ed538b38c",
+    "XuGap.UniformPrimitives": "9f869dcbde202099df3240d8e8a361922473399b",
+    "XuGap.CompactThreshold": "a66963042749fde40b1d289856e5b70213f36921"
   },
   "evidence": {
     "A3": [

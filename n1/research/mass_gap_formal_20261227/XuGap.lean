@@ -33,3 +33,5 @@ import XuGap.EvenSpinor
 import XuGap.BoostInsert
 import XuGap.SpinCurl
 import XuGap.CommonChiral
+import XuGap.UniformPrimitives
+import XuGap.CompactThreshold

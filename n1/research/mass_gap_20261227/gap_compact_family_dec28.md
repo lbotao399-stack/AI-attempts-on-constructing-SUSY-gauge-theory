@@ -1,4 +1,4 @@
-# One positive mass threshold across a compact interval of bare displacements
+# One positive mass threshold across a compact interval of reference displacements
 
 [Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305) · PR #1093 · overlap-adjoint-20261205 · 28 December 2026 UTC
 
@@ -310,9 +310,12 @@ states on a tail the following choices work.
 
 * The exponents and constants of Operators (5) on bounded
   sets in these finite-dimensional spaces are common, for
-  each specified output graph power. The same holds for
-  the polynomial estimates of Energy (6) at fixed separated
-  spatial points or on compact sets of such configurations.
+  each specified output graph power. This includes
+  the polynomial estimates of Energy (6) on its short
+  range. Use Descent §3 for the corresponding graph
+  estimates on common time smears at fixed separated
+  spatial points and on compact sets of these configurations
+  above that range.
 * The expansion of these products in the original states,
   including the scalar expectation, can be chosen
   equivariantly with the estimates of Expansion (2) and
@@ -390,9 +393,16 @@ $$
                        \big(1+\big|(T'_n-1)V\big|\big).
  \tag{9}
 $$
-Here $\epsilon$ is the small loss of Expansion. Choose
-it sufficiently small for the fixed final $\eta$.
-Absorb at one interior onset. For a raising block with
+Here $\epsilon=1/100$ is fixed in Expansion §2 and
+Energy §2. Absorb at one interior onset. Choose only
+the adjustable losses $\epsilon'$ sufficiently small
+for the fixed final $\eta$. In passing to the expansion
+at order $\varpi$, first keep order $\varpi+1$ as in
+the proof of Expansion, Theorem 1, and Energy, Lemma 3.
+This buys a full power before the fixed $2\epsilon$
+or $3\epsilon$ losses in the preliminary estimates.
+Dropping the highest weight after inversion uses its
+coefficient estimate with the adjustable loss. For a raising block with
 output $u'>u$ also use the bound
 $C a_n^{u'-u-\epsilon'}$ of (21). This gives (22)
 there for the map and inverse, with the prescribed small
@@ -510,9 +520,11 @@ original spaces, on the tail obtained above.
   chosen for transfer recovery and their adjoints. By
   (8), the same coefficients work under transport in
   the indicated spin representations.
-* The detection in Radial, Lemma 1 uses (4). At one
-  fixed $b\le r_0$ smaller than the test margins after
-  allowance for the displacements, the readings of the
+* The detection in Radial, Lemma 1 uses (4). Choose
+  $r_0$ within the finitely many test margins after
+  allowance for the displacements. Use $b=r_0$ in this
+  paragraph. The local subtractions vanish for $r>r_0$
+  in the radial integrals. At $b$ the readings of the
   local coefficients are bounded by Expansion (2),
   (26) and §3. The scalar product terms at that $b$
   are bounded by the same separated estimates, or by
@@ -750,7 +762,12 @@ $\sqrt r\,Q$ on the band has cost $C\sqrt L$.
 Thus the time-smear estimates, fixed-separation
 approximations and rotation continuity (15) hold
 for the scaled products needed in Descent (9) too.
-Distances of their sites are fixed in those units.
+Here run the time-transfer argument of Descent §3
+entirely in the scaled units, with fixed divided
+shells, fixed time kernels and fixed spacelike margins
+there. The required band bounds are precisely those
+just obtained. This avoids estimating tests whose
+physical supports grow like $r$ in a fixed box.
 
 Use Radial (4), (16) at distance one, then Descent
 §§4–5 on $[1,1/(EL)]$ for $EL$ small. The independent
@@ -868,7 +885,7 @@ We detail the last application of Cutoffs §§4–7. Its two
 implications on this tail are
 $$
  \begin{aligned}
-   E_k&=e_{j_k}\downarrow0,\quad
+   E_k&=e_{j_k}\to0,\quad
        f_K(\lambda_k,j_k)\to0\quad(K=1,2,\ldots)
        &&\Longrightarrow\quad
               E_k^{-5}B_{\lambda_k}(E_k)\to0,\\
@@ -991,6 +1008,76 @@ This proof uses the estimated construction throughout.
 It neither establishes those underlying estimates
 from the finite action nor supplies a formalized
 application of the conditional Xu theorem.
+
+## 6. Formal components and checks
+
+There is another proof of the required uniform primitive
+estimate, independent of the choice of Hermitian form.
+It only uses exactness at the limit. For the fixed
+three spaces in §4 write $d,e$ for the maps at the
+limit and $d',e'$ for the maps in a row. In these
+paragraphs $d$ denotes a linear map, not the cutoff.
+
+Choose $R$ by extending a linear section of $d$ on
+its image to the middle space. Choose $S_0$ for $e$
+in the same way. The vector $x-S_0ex$ is in $\ker e$,
+hence in $\operatorname{im}d$. With $S=(1-dR)S_0$
+we obtain $dR+Se=1$. Suppose
+$
+       \|d-d'\|\,\|R\|+\|S\|\,\|e-e'\|\le1/2,\qquad
+       e'd'=0 .
+ \tag{20}
+$
+The first inequality holds on a tail by convergence
+after (8). On $Z=\ker e'$ the map $T=d'R$ takes
+values in $Z$ and satisfies
+$
+           \|x-Tx\|\le\|x\|/2 .
+$
+Thus $T$ is injective on $Z$, hence surjective there,
+and $\|T^{-1}\|\le2$. The map $RT^{-1}$ solves the
+equation on all of $Z$ with norm at most $2\|R\|$.
+In particular this works even when the kernel and
+image subspaces vary. No condition on the size of a
+rank minor was added to the hypotheses.
+
+[UniformPrimitives](../mass_gap_formal_20261227/XuGap/UniformPrimitives.lean)
+proves the splitting, (20)'s consequence and the
+eventual bound for maps converging along a filter.
+Its Git blob is 9f869dcbde202099df3240d8e8a361922473399b.
+[CompactThreshold](../mass_gap_formal_20261227/XuGap/CompactThreshold.lean),
+blob a66963042749fde40b1d289856e5b70213f36921,
+proves the subsequence-to-family implication. In
+`ExtractedTrials` take the labels to be pairs of a
+theory and a good sector. The trial inputs are the
+unnormalized gradient and interpolation bounds of
+Sector (8)–(9) and Cutoffs §7, the means (18) and
+the limit in (19) for arbitrary sample indices
+tending to infinity. Use $K+1$ for the positive
+integer tests. All these inputs can be chosen
+after extraction, as in §§2–5. The second theorem
+keeps separate disintegration measures for the
+different theories. It uses the Ward and spectrum
+hypotheses on these sectors, including the
+high-transfer tails at each fixed cut. If the
+common empty band ends at $b$, it applies the Ward
+implication at $b/4$ and $b/2$ to obtain equality
+of the full low projection and the invariant atom
+through the closed endpoint $b/4$.
+
+The six Lean theorems cover these two mathematical
+steps only. The construction, the estimates giving
+the trial inputs, purity and their simultaneous
+physical interpretation are outside these modules.
+No grade is assigned to these results.
+
+Run `python3 -I -B -W error check_gap_compact_family_dec28.py`
+for [12,838 finite checks](check_gap_compact_family_dec28.py)
+in 21 groups on the change of spin coordinates, the
+primitive bounds and the energy exponents. They include
+a degeneration with no exact limit and a perturbation
+violating the complex identity. These are finite
+examples independent of the Lean proofs.
 
 ## Input revisions
 
