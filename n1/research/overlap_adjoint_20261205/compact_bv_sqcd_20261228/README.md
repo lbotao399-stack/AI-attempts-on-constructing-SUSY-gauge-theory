@@ -140,6 +140,8 @@ At the logarithmic Wilson coupling [bulk pressure](simple_pressure.md) gives a c
 
 [Absolute decay](passive_decay.md) uses the newer relative wave estimate to handle smooth profiles and several separated raw incidences. The [measured comparison](passive_measured.md) keeps the full graph and complementary numerical terms. Under the stated schedule and upstream estimates, the auxiliary raw minus centered difference is $O_\epsilon(x_N^{-7/6+\epsilon})$ after the indicated operations. [Checks](check_passive_decay.py) exercise signs and exponents.
 
+[Single and multiple raw shifts](raw_singletons.md) and [physical collisions](raw_collisions.md) give a source prescription for arbitrary coincidences among the two original equation rows and six breaking parts with the full auxiliary spinor output. It uses intermediate-level contacts. The $O_\epsilon(x_N^{-1/6+\epsilon})$ comparison keeps the original centered choices and omits extra elementary measurements. [Checks](check_raw_collisions.py) test the subtraction and exterior signs.
+
 For the measured source problem, [rotations](rotations.md) and [shared paths](shared_paths.md) give compact color estimates and a conditional joint total-variation comparison for SU(2). [Three-hit contacts](contacts.md) and [the nearest obstruction](nearest.md) distinguish a bare contact that diverges from a subtracted one. The local-column result above addresses all sixteen columns in its stated stencil and measurement classes. Arbitrary separately marked microscopic terms on the full physical source family require their own bounds.
 
 ## Replaying the calculations
