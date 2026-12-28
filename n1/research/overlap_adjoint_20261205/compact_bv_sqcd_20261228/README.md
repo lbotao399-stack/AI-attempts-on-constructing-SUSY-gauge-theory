@@ -89,6 +89,8 @@ At the logarithmic Wilson coupling [bulk pressure](simple_pressure.md) gives a c
 
 [Nonzero index at higher flavors](sqcd_rank.md) bounds the surviving rank by $N-2$. [The two-color formula](sqcd_two.md) computes the first allowed coefficients at $f\ge N-1$ as finite charged integrals with $f-N+2$ pairs. The rank-$r$ meson law uses a rectangular Wishart matrix. See the [rank](check_sqcd_rank.py) and [reduction](check_sqcd_two.py) checks.
 
+[Yukawa couplings of zero modes](yukawa_kernel.md) uses distinct quadratic Casimirs to control the matrix between chiral kernels. [Positive scalar response](sqcd_response.md) proves nonvanishing at $N_f=N_c-1,N_c$ for generic Yukawa strength, and gives an energy insertion at the exact bare strength. At equal ranks the single-site leading moment vanishes by extra flavor symmetry. See the [spin and color](check_yukawa_kernel.py) and [response](check_sqcd_response.py) tests.
+
 [Simultaneous removal](higgs_soft.md) treats $s=t^{-1/2}$ and a pinned real orbit $R$ with $R/s\to\infty$, including charged light matter. It compares the full residual measures to order $s/R$. [The BV comparison](higgs_soft_bv.md) keeps the correction to the gauge ghost. [The $SO(4)$ test](check_higgs_soft.py) includes a divergent imaginary displacement with controlled differences.
 
 [Cubic reduction](higgs_cubic.md) includes a growing superpotential Hessian and the three-adjoint example. [The central gauge term](extended_reduction.md) explains the background shift of the gauge-ghost antifield. Check [the mass powers and ghost profiles](check_higgs_cubic.py).
