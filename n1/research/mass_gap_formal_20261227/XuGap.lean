@@ -28,3 +28,4 @@ import XuGap.WindowGap
 import XuGap.MomentStart
 import XuGap.EvenSpinor
 import XuGap.BoostInsert
+import XuGap.SpinCurl
