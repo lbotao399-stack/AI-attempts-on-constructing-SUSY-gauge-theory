@@ -68,7 +68,7 @@ $n$ of weight one.
 
 **Theorem.** The separated value $\xi=\omega(\Phi_r)$ is
 constant. There is a centered local coefficient $H_w\in
-\mathcal Q_6$ and a $Y_w\in\mathcal Q_{11/2}$ with
+\mathcal Q_6$ and a $Y_w\in\mathcal Q_{11/2}$ such that for $0<r\le1$
 $$
      H_w=qY_w,\qquad
      \Phi_r=\xi\,1+q\left(Y_w-\int_r^1 V_s^{\rm loc}\,\frac{ds}{s}\right)
@@ -113,8 +113,9 @@ by $2v$ subsequently.
 
 ## 2. The radial identities and the subtractions
 
-Let $\partial_\mu$ without a site label act on the center
-and write a dot for $d/d\log r$. In Descent (4) use
+Let $\partial_\mu$ without a site label act on the center,
+using $\partial_4=\mathrm i\partial_t$ on real-time fields
+as after Operators (8), and write a dot for $d/d\log r$. In Descent (4) use
 $d_1=rw/2$, $d_2=-rw/2$. Put $x_1=x,x_2=y$ and write a
 site subscript where needed. Define
 $$
@@ -472,8 +473,16 @@ $$
 $$
 The derivative costs $C Es$ as a smooth shell multiplier.
 Here $L$ in the energy subscripts is the band parameter,
-independent of the lattice step ratio. The possible
-dependence of the high term on $w$ causes no change
+independent of the lattice step ratio. At fixed $L,s$ the same finite spanning
+argument applies to Separation (5) and to its timelike
+strict vacuum version. The factor there is $(Es)^{j+1}$
+in the limiting bound. Counting both derivatives, one in
+(17) and one from curl recovery, and dividing by $E^{9/2}$,
+the case $j=3/2$ costs at most $Cs^{9/2}$ and all larger
+$j$ give zero in the limsup. With vacuum input and timelike
+output the limit is zero in every case. This supplies
+the high-spin term of Separation (10) as well as (9).
+The possible dependence of the high term on $w$ causes no change
 to (17). It is estimated separately for every chosen
 frame. Only $K_w(z)$, the term discarded as a gradient,
 has to be linear on each circle.
@@ -515,6 +524,12 @@ family.
    $r_0$. This includes the finitely many extra operations
    used above, the boost matrices on the finite-dimensional
    spaces and the coefficients of (1) and of its primitives.
+   Require bounded inclusions at the fixed local orders and
+   bounded center derivatives there, in particular
+   $\partial_\mu:\mathcal Q_{11/2}\to\mathcal Q_{13/2}$
+   for (15). In the inherited reference norms these are the
+   inclusions of the filtered spaces and the induced maps
+   $-e_\mu$ of Symmetry §1.
 2. In bounded local coordinates the separated tests in the
    proof of Lemma 1 admit bounded left inverses. The tests
    can differ among finitely many charts, with a common
@@ -577,12 +592,12 @@ pieces, independently of its finite-part construction.
 | [Symmetry](../overlap_adjoint_20261205/overlap_schedule_symmetry_dec26.md) | Theorems 1–3 | 3d37f7dc1b91786a7556e9a66f32785911267f97 |
 | [Operators](../overlap_adjoint_20261205/overlap_schedule_operators_dec26.md) | (5)–(9), §§5–7 | 5fdc4007b02847b5bae766d53876d553a19fee4e |
 | [Sectors](../overlap_adjoint_20261205/overlap_schedule_sectors_dec26.md) | Theorems 3–4, (6) | 6796a9758621aeedf3eb7ae0f3dc992f681d19de |
-| [Expansion](../overlap_adjoint_20261205/overlap_schedule_expansion_dec27.md) | Theorem 1 | d30933e9051322c756825cefb24e514532ac7276 |
+| [Expansion](../overlap_adjoint_20261205/overlap_schedule_expansion_dec27.md) | Theorem 1 and Proposition 3 | d30933e9051322c756825cefb24e514532ac7276 |
 | [Energy](../overlap_adjoint_20261205/overlap_schedule_expansion_operators_dec27.md) | (4)–(6), (20), §6 | f372b94642123f4cdaf66743b9c0386515359e29 |
 | [Ring](../overlap_adjoint_20261205/overlap_chiral_ring_relation_dec27.md) | §1, Theorem 1 | 4629843c811d36c8e112872260f01e1b62331204 |
 | [Curl](../overlap_adjoint_20261205/overlap_curl_identity_dec27.md) | §1, Theorem 1 | f37f07a161c5b09b9a96e44e9a544a7c2a681d17 |
 | [Descent](gap_separated_descent_dec27.md) | (1)–(4), §§3–5 | a046b43518cbd0b8e5e67475ab84aad0e2a076db |
-| [Separation](gap_curl_locality_dec27.md) | (2)–(8) | 245ece04edc5cc37323482d22c8e54d2e7b28239 |
+| [Separation](gap_curl_locality_dec27.md) | (2)–(10) | 245ece04edc5cc37323482d22c8e54d2e7b28239 |
 | [Uniform](../overlap_adjoint_20261205/overlap_gap_ward_uniform_dec27.md) | §1 | a2a80e3ffc7dbffc004a23dcb4d8cdf2b03a9052 |
 | [Sector argument](gap_sector_dec27.md) | §§1–3 | 83446d92ef8b538238f644477c7d1870041ae275 |
 
