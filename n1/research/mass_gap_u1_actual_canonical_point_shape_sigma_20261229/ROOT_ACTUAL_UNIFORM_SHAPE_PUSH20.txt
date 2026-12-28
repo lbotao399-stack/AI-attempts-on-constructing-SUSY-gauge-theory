@@ -1,0 +1,32 @@
+START ActualUniformCanonicalFamily
+'XuGap.actualPullbackWordRead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualUniformCanonicalFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUniformCanonicalFamily.at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUniformCanonicalFamily.at_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+9443253a3414106cfbb74ab874bc56ec50a975a9076f93a15d473ca2cf676023  XuGap/ActualUniformCanonicalFamily.lean
+START ActualLorentzFixedOffsets
+'XuGap.actualTimePhase_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualTranslationWave_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualLorentz_position_fixed_of_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualLorentz_transverse_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+d4eba747058f76f60ad47040b6f2838bfe138a8d8dd1668a6b50fb2e200cb7f2  XuGap/ActualLorentzFixedOffsets.lean
+START ActualCanonicalShapeLimit
+'XuGap.actualCanonicalShapeLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+f2f9bfbb819be6688474542a29ac6ce3deee78310e75bd26f7030631a90675bb  XuGap/ActualCanonicalShapeLimit.lean
+START ActualShapePushforward
+'XuGap.actualShapeJacobian_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualShapeJacobian_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualShapePush_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualShapePush_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualShapePush_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualShapePush_L1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualShapePush_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+7dd4dd692b846e850c029a8f976833fe81fd61c2be1cc7b768242f4e892983f9  XuGap/ActualShapePushforward.lean
+START ActualCompactEigenPush
+'XuGap.actualLorentzCoreEquiv_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualShapePush_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCompactEigenPush' depends on axioms: [propext, Classical.choice, Quot.sound]
+f133a8c502701e0fd377fdd54713c067b4303cb0ac34c309ee512ba8305b92a0  XuGap/ActualCompactEigenPush.lean
+START ActualCompactEigenWordPush
+'XuGap.actualCompactEigenWordPush' depends on axioms: [propext, Classical.choice, Quot.sound]
+ed12392de7476cc1e6bb097bf76ae1b45970bd51bc4145d97be6905ebb7572d1  XuGap/ActualCompactEigenWordPush.lean

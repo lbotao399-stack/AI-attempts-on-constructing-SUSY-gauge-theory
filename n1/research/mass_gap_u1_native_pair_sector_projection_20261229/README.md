@@ -1,0 +1,3 @@
+# Native pair identification and conditional common vacuum sector square
+
+Fixed-spacelike canonical pair identification via the original compact profiles and genuine finite-cut heat sandwich, not a moving-radius rate. Original Ring reflected residual and bounded central tests identify E Φ_r=zφ²Ω and kill the q-exact residual, so zφ²=ξ almost everywhere in the same selected representation under the original written inputs. The distinct physical sign-sector corollary is conditional on ξ>0, as yet not proved from the native reference; a measure-preserving Z4 flip implies equal sign measure, not exactly two irreducible sectors. Source notes also pinned in the dedicated twist comparison branch. No score or U1 completion.

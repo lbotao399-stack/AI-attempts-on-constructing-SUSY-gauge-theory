@@ -1,0 +1,48 @@
+START ActualCanonicalSeparatedPointBounds
+'XuGap.actualCanonicalPoint_translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCanonicalPoint_integer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCanonicalPoint_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+b7720b09c52076fffaf5a07517147f5efa4845b6b18cd9dec8dbfa3c578b01ca  XuGap/ActualCanonicalSeparatedPointBounds.lean
+START ActualFullShapeBump
+'XuGap.actualFullShapeTest_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualFullShapeTest_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualFullShapeTest_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualFullShapeTest_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualFullShapeTest_L1' depends on axioms: [propext, Classical.choice, Quot.sound]
+b3414e5bc2e623a329b7c633b936e121ffe47ab4aacc58b9b1b1be0b1b018234  XuGap/ActualFullShapeBump.lean
+START ActualLorentzCutFixed
+'XuGap.actualLorentz_cut_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+9f973aa2bf5d575b18f837f9b76c2a459e73de3b6c9ab148beafeb7f31721d8e  XuGap/ActualLorentzCutFixed.lean
+START ActualLorentzTransformGraph
+'XuGap.actualLorentzTransform_p_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualLorentzTransform_p_continuity' depends on axioms: [propext, Classical.choice, Quot.sound]
+b3634830540cff870f287286ee02873d0426e6fb8c5664d2868ac3138eb36925  XuGap/ActualLorentzTransformGraph.lean
+START ActualReadGraphConvergence
+'XuGap.actualReadGraphConvergence' depends on axioms: [propext, Classical.choice, Quot.sound]
+dde17d69219dcffa3bf5aa73ffbd4c30a2143285fb9e17216c36d3aa983b6695  XuGap/ActualReadGraphConvergence.lean
+START ActualPointLabelLinearRead
+'XuGap.actualPointLabel_read_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPointLabel_read_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPointLabel_read_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPointLabelRead' depends on axioms: [propext, Classical.choice, Quot.sound]
+7f547ed2614db1554a296dae7e602947fadb774bbf5fa3f389eea9940eb1e07f  XuGap/ActualPointLabelLinearRead.lean
+START ActualCenteredLabelPoint
+'XuGap.actualPointLabel_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCenteredLabel_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCenteredLabel_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+b31502d8e99ffc0db5aa1865a4d69fdc96b9ff757220afd8f9daa33251b0d236  XuGap/ActualCenteredLabelPoint.lean
+START ActualPointLabelPointLinear
+'XuGap.actualPointLabelPointLinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPointLabelPointLinear_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+4c127eafb83ea9599257cf1dbb2909c9dbbd1c505ec1d2aa541afd28fa411afd  XuGap/ActualPointLabelPointLinear.lean
+START ActualPointOddVariationMatrix
+'XuGap.actualPoint_oddVariation_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+8b9aec4fde45599822c15f1232ca32cbfcf978bf0b96dc8fdc66e83de1a87b7d  XuGap/ActualPointOddVariationMatrix.lean
+START ActualPointOddBandVariation
+'XuGap.actualPointOddBand_Q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPointOddBand_bar' depends on axioms: [propext, Classical.choice, Quot.sound]
+aaf5defc1570708cadd6fad12a5ce883e496d58b65cc95885baeb0ca32759af0  XuGap/ActualPointOddBandVariation.lean
+START ActualCenteredLabelVacuum
+'XuGap.actualVacuumLabelValue_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCenteredLabel_vacuum' depends on axioms: [propext, Classical.choice, Quot.sound]
+6a706471e6a7d7215f8f3e250983a81c7913bbd8dde5a9c2ef69ba253fbaa6bf  XuGap/ActualCenteredLabelVacuum.lean

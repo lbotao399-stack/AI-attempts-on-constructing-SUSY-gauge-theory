@@ -1,0 +1,938 @@
+[
+  {
+    "file": "SingularGram.lean",
+    "blob": "32defd887f13d189f758c28ee430660bc15cdbec",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.overlap_adjoint",
+      "XuGap.OriginalMeasure.Occupied.recover_overlap",
+      "XuGap.OriginalMeasure.Occupied.singular_charge",
+      "XuGap.OriginalMeasure.Occupied.singular_chir",
+      "XuGap.OriginalMeasure.Occupied.singular_comm",
+      "XuGap.OriginalMeasure.Occupied.singular_left",
+      "XuGap.OriginalMeasure.Occupied.singular_right",
+      "XuGap.OriginalMeasure.Occupied.singular_star",
+      "XuGap.OriginalMeasure.Occupied.singular_sum"
+    ]
+  },
+  {
+    "file": "ExactFibre.lean",
+    "blob": "3c7dd788e189bf8e701c59960f277f3547f27943",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.IsFibre.adjoint",
+      "XuGap.OriginalMeasure.Occupied.IsFibre.commutes",
+      "XuGap.OriginalMeasure.Occupied.IsFibre.disjoint",
+      "XuGap.OriginalMeasure.Occupied.IsFibre.left",
+      "XuGap.OriginalMeasure.Occupied.IsFibre.right",
+      "XuGap.OriginalMeasure.Occupied.IsFibre.sq",
+      "XuGap.OriginalMeasure.Occupied.IsFibre.transfers",
+      "XuGap.OriginalMeasure.Occupied.IsFibre.unique",
+      "XuGap.OriginalMeasure.Occupied.zero_commutes",
+      "XuGap.OriginalMeasure.Occupied.zero_unique"
+    ]
+  },
+  {
+    "file": "DiagonalFibre.lean",
+    "blob": "542c366dd07dc1d329f6f0fe00d99a2d7002f130",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.level_fibre",
+      "XuGap.OriginalMeasure.Occupied.levels_resolve",
+      "XuGap.OriginalMeasure.Occupied.levels_unity"
+    ]
+  },
+  {
+    "file": "PhysicalResolution.lean",
+    "blob": "f488c6831d0a21b1690f7d43036be3d71ec19097",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.atom_adjoint",
+      "XuGap.OriginalMeasure.Occupied.atom_charge",
+      "XuGap.OriginalMeasure.Occupied.atom_chir",
+      "XuGap.OriginalMeasure.Occupied.atom_fibre",
+      "XuGap.OriginalMeasure.Occupied.atom_overlap",
+      "XuGap.OriginalMeasure.Occupied.atom_star_overlap",
+      "XuGap.OriginalMeasure.Occupied.original_resolution",
+      "XuGap.OriginalMeasure.Occupied.outside_resolution"
+    ]
+  },
+  {
+    "file": "RowEnergy.lean",
+    "blob": "ab6fe0418bdf6ef2579f773ed71d78dce6e181bc",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.conjugate_row_mul",
+      "XuGap.OriginalMeasure.Occupied.rowLength_conj",
+      "XuGap.OriginalMeasure.Occupied.rowLength_nn",
+      "XuGap.OriginalMeasure.Occupied.rowLength_sq",
+      "XuGap.OriginalMeasure.Occupied.rowPower_conj",
+      "XuGap.OriginalMeasure.Occupied.rowPower_inner",
+      "XuGap.OriginalMeasure.Occupied.rowPower_nn",
+      "XuGap.OriginalMeasure.Occupied.rowPower_zero",
+      "XuGap.OriginalMeasure.Occupied.row_gram",
+      "XuGap.OriginalMeasure.Occupied.row_inner_bound",
+      "XuGap.OriginalMeasure.Occupied.row_mul_sum",
+      "XuGap.OriginalMeasure.Occupied.row_pair_bound",
+      "XuGap.OriginalMeasure.Occupied.row_sum_metric",
+      "XuGap.OriginalMeasure.Occupied.row_transport"
+    ]
+  },
+  {
+    "file": "SpectralBessel.lean",
+    "blob": "362d8ffb8427b2b2e8f04b69a0c7bd101fa212ac",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.resolve_metric",
+      "XuGap.OriginalMeasure.Occupied.resolve_power",
+      "XuGap.OriginalMeasure.Occupied.resolve_row",
+      "XuGap.OriginalMeasure.Occupied.row_atom_pair",
+      "XuGap.OriginalMeasure.Occupied.spectral_bessel",
+      "XuGap.OriginalMeasure.Occupied.spectral_products",
+      "XuGap.OriginalMeasure.Occupied.spectral_variation"
+    ]
+  },
+  {
+    "file": "ProjectedInverse.lean",
+    "blob": "ada925413d11a8a9a238581d5a94a4f0bdcb61b2",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.atom_kernel",
+      "XuGap.OriginalMeasure.Occupied.delete_atom",
+      "XuGap.OriginalMeasure.Occupied.delete_atom_word",
+      "XuGap.OriginalMeasure.Occupied.exact_inverse",
+      "XuGap.OriginalMeasure.Occupied.inverse_exact",
+      "XuGap.OriginalMeasure.Occupied.inverse_project",
+      "XuGap.OriginalMeasure.Occupied.project_inverse",
+      "XuGap.OriginalMeasure.Occupied.project_line"
+    ]
+  },
+  {
+    "file": "AtomCharge.lean",
+    "blob": "2b8c99b05edb14804c7ef811a9e4363065252fab",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.adjoint_transfers",
+      "XuGap.OriginalMeasure.Occupied.centered_transfers",
+      "XuGap.OriginalMeasure.Occupied.charge_adjoint",
+      "XuGap.OriginalMeasure.Occupied.charge_right_inverse",
+      "XuGap.OriginalMeasure.Occupied.charge_skew_form",
+      "XuGap.OriginalMeasure.Occupied.contact_skew",
+      "XuGap.OriginalMeasure.Occupied.inverse_transfers",
+      "XuGap.OriginalMeasure.Occupied.line_skew",
+      "XuGap.OriginalMeasure.Occupied.project_contact"
+    ]
+  },
+  {
+    "file": "CenteredGain.lean",
+    "blob": "20bd3a9aa3c48ebf321752a3035d1f64dde7e4f2",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.adjoint_inverse",
+      "XuGap.OriginalMeasure.Occupied.centered_adjoint",
+      "XuGap.OriginalMeasure.Occupied.centered_gram",
+      "XuGap.OriginalMeasure.Occupied.inverse_gram",
+      "XuGap.OriginalMeasure.Occupied.inverse_sum"
+    ]
+  },
+  {
+    "file": "AtomEnergy.lean",
+    "blob": "bf265b82eb75b5e18c960c4a2b26dd67961cc79d",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.charge_gram",
+      "XuGap.OriginalMeasure.Occupied.contact_gram",
+      "XuGap.OriginalMeasure.Occupied.contact_length",
+      "XuGap.OriginalMeasure.Occupied.contact_power",
+      "XuGap.OriginalMeasure.Occupied.line_gram",
+      "XuGap.OriginalMeasure.Occupied.line_length",
+      "XuGap.OriginalMeasure.Occupied.line_power",
+      "XuGap.OriginalMeasure.Occupied.row_scale_right",
+      "XuGap.OriginalMeasure.Occupied.unit_height_kills"
+    ]
+  },
+  {
+    "file": "HeightChirality.lean",
+    "blob": "ed9d32be001e6acdb8dcbebf56a50825aac15103",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.chir_bilinear",
+      "XuGap.OriginalMeasure.Occupied.chir_centered",
+      "XuGap.OriginalMeasure.Occupied.chir_contact",
+      "XuGap.OriginalMeasure.Occupied.chir_inverse",
+      "XuGap.OriginalMeasure.Occupied.chir_line",
+      "XuGap.OriginalMeasure.Occupied.contact_same",
+      "XuGap.OriginalMeasure.Occupied.line_opposite"
+    ]
+  },
+  {
+    "file": "SharpPair.lean",
+    "blob": "ab10efe0881d373feb45c73ed915624b93904246",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.contact_point",
+      "XuGap.OriginalMeasure.Occupied.contact_swap",
+      "XuGap.OriginalMeasure.Occupied.contact_variation",
+      "XuGap.OriginalMeasure.Occupied.line_point",
+      "XuGap.OriginalMeasure.Occupied.line_swap",
+      "XuGap.OriginalMeasure.Occupied.line_variation",
+      "XuGap.OriginalMeasure.Occupied.project_second"
+    ]
+  },
+  {
+    "file": "CutMultiplier.lean",
+    "blob": "f6276f74ad09dfb6ec88964e5db6a111232c0f14",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.cut_complement",
+      "XuGap.OriginalMeasure.Occupied.profile_line",
+      "XuGap.OriginalMeasure.Occupied.sharp_contact_split",
+      "XuGap.OriginalMeasure.Occupied.sharp_line",
+      "XuGap.OriginalMeasure.Occupied.sharp_profile"
+    ]
+  },
+  {
+    "file": "WordResponse.lean",
+    "blob": "0f94e4009510e1d4527477b9b7c66c1889191698",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.first_read",
+      "XuGap.OriginalMeasure.Occupied.first_resolve",
+      "XuGap.OriginalMeasure.Occupied.measured_cap",
+      "XuGap.OriginalMeasure.Occupied.measured_variation",
+      "XuGap.OriginalMeasure.Occupied.response_square"
+    ]
+  },
+  {
+    "file": "HeightDeletion.lean",
+    "blob": "6e817318a3445950d901a86b86a23870ba770a38",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.height_inequality",
+      "XuGap.OriginalMeasure.Occupied.height_isolate"
+    ]
+  },
+  {
+    "file": "MarkedRemainder.lean",
+    "blob": "c48bac4fb3bf9a806625361af1ce4bcde07725a9",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.marked_price",
+      "XuGap.OriginalMeasure.Occupied.marked_response_nn",
+      "XuGap.OriginalMeasure.Occupied.replacement_price",
+      "XuGap.OriginalMeasure.Occupied.replacement_sum_nn"
+    ]
+  },
+  {
+    "file": "PairRadicals.lean",
+    "blob": "65b87c66a7ad5601730c1785864c9feee9df53d6",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.radical_subadditive",
+      "XuGap.OriginalMeasure.Occupied.split_add",
+      "XuGap.OriginalMeasure.Occupied.split_finite_sum",
+      "XuGap.OriginalMeasure.Occupied.split_mono",
+      "XuGap.OriginalMeasure.Occupied.split_nonneg",
+      "XuGap.OriginalMeasure.Occupied.split_radical"
+    ]
+  },
+  {
+    "file": "WordPairSquare.lean",
+    "blob": "8de24089cd72acb699c53c0c9fbc09f526a23ca5",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.chiral_square",
+      "XuGap.OriginalMeasure.Occupied.choices_dominate",
+      "XuGap.OriginalMeasure.Occupied.choices_nonnegative",
+      "XuGap.OriginalMeasure.Occupied.original_square",
+      "XuGap.OriginalMeasure.Occupied.physical_word",
+      "XuGap.OriginalMeasure.Occupied.sourceFactor_cast",
+      "XuGap.OriginalMeasure.Occupied.sourceFactor_nn",
+      "XuGap.OriginalMeasure.Occupied.sourceFactor_norm"
+    ]
+  },
+  {
+    "file": "IntegralRadical.lean",
+    "blob": "f166f19733de318344a0910c904df1389a61d606",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.geometric_domination",
+      "XuGap.OriginalMeasure.Occupied.geometric_integrable",
+      "XuGap.OriginalMeasure.Occupied.integral_geometric"
+    ]
+  },
+  {
+    "file": "PairTrace.lean",
+    "blob": "c3570fb724b11bb8f4f948849e2bc73100af996e",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.pairedRoot_nn",
+      "XuGap.OriginalMeasure.Occupied.paired_radical",
+      "XuGap.OriginalMeasure.Occupied.slotTrace_nn",
+      "XuGap.OriginalMeasure.Occupied.traceRoot_nn",
+      "XuGap.OriginalMeasure.Occupied.trace_distribution",
+      "XuGap.OriginalMeasure.Occupied.trace_radical"
+    ]
+  },
+  {
+    "file": "OriginalEnvelope.lean",
+    "blob": "c0860210924f2e2d10742718ffdd0fc0e4b6cb2b",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.active_nonneg",
+      "XuGap.OriginalMeasure.Occupied.reading_envelope",
+      "XuGap.OriginalMeasure.Occupied.response_envelope",
+      "XuGap.OriginalMeasure.Occupied.trace_square",
+      "XuGap.OriginalMeasure.Occupied.word_envelope"
+    ]
+  },
+  {
+    "file": "PairIntegration.lean",
+    "blob": "c678a9f60ca657feffc96961cf0d1437a31924c8",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.FirstPairs.trace",
+      "XuGap.OriginalMeasure.Occupied.actual_first_pairs",
+      "XuGap.OriginalMeasure.Occupied.paired_integral",
+      "XuGap.OriginalMeasure.Occupied.trace_integral"
+    ]
+  },
+  {
+    "file": "ProjectedClosed.lean",
+    "blob": "6fa6a382843717f2a655d0dfef12cbfb3585bc5b",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.block_retract",
+      "XuGap.OriginalMeasure.Occupied.closed_witness",
+      "XuGap.OriginalMeasure.Occupied.continuous_block",
+      "XuGap.OriginalMeasure.Occupied.continuous_entries",
+      "XuGap.OriginalMeasure.Occupied.entries_retract",
+      "XuGap.OriginalMeasure.Occupied.image_closed_measurable"
+    ]
+  },
+  {
+    "file": "MeasurableProjection.lean",
+    "blob": "415c08e68ebc67bcda134f6f6f261c143e39c89e",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.measurable_projector",
+      "XuGap.OriginalMeasure.Occupied.projection_closed",
+      "XuGap.OriginalMeasure.Occupied.projection_system_iff",
+      "XuGap.OriginalMeasure.Occupied.projection_witness",
+      "XuGap.OriginalMeasure.Occupied.selected_projection"
+    ]
+  },
+  {
+    "file": "OriginalBorel.lean",
+    "blob": "f9a3ee9bc4bd7f69cfe5cb0875f44b3da6adc8ac",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.active_measurable",
+      "XuGap.OriginalMeasure.Occupied.bAtom_entry",
+      "XuGap.OriginalMeasure.Occupied.bAtom_eq",
+      "XuGap.OriginalMeasure.Occupied.bAtom_measurable",
+      "XuGap.OriginalMeasure.Occupied.gram_extension_continuous",
+      "XuGap.OriginalMeasure.Occupied.gram_extension_eq"
+    ]
+  },
+  {
+    "file": "SupportedHeight.lean",
+    "blob": "1efbb75341a7c750fbdb0a3d966e4054943673d9",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.atom_range",
+      "XuGap.OriginalMeasure.Occupied.atom_root",
+      "XuGap.OriginalMeasure.Occupied.nonzero_projector",
+      "XuGap.OriginalMeasure.Occupied.row_positive"
+    ]
+  },
+  {
+    "file": "ActiveSpectrum.lean",
+    "blob": "a21e4768865e5528a4b733b2667a977efb4df285",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.heights_det",
+      "XuGap.OriginalMeasure.Occupied.heights_resolve",
+      "XuGap.OriginalMeasure.Occupied.heights_unit",
+      "XuGap.OriginalMeasure.Occupied.mem_heights",
+      "XuGap.OriginalMeasure.Occupied.off_heights"
+    ]
+  },
+  {
+    "file": "FiniteSweep.lean",
+    "blob": "706da5c6ce5f6a8d104c31634648963dcfdde133",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.below_empty",
+      "XuGap.OriginalMeasure.Occupied.below_erase",
+      "XuGap.OriginalMeasure.Occupied.lastBelow_mem",
+      "XuGap.OriginalMeasure.Occupied.lastBelow_nn",
+      "XuGap.OriginalMeasure.Occupied.lastBelow_test",
+      "XuGap.OriginalMeasure.Occupied.le_lastBelow",
+      "XuGap.OriginalMeasure.Occupied.readBelow_eq"
+    ]
+  },
+  {
+    "file": "BorelHeights.lean",
+    "blob": "fa9b2e779bedef7f48601351db0820220a916814",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.closed_root_test",
+      "XuGap.OriginalMeasure.Occupied.lastBelow_measurable",
+      "XuGap.OriginalMeasure.Occupied.measurable_root_test"
+    ]
+  },
+  {
+    "file": "PositiveBudget.lean",
+    "blob": "d75b2b5ebe0d00bf9383941cc2b748f412698892",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.Budget.add",
+      "XuGap.OriginalMeasure.Occupied.Budget.integrate",
+      "XuGap.OriginalMeasure.Occupied.Budget.of_integral",
+      "XuGap.OriginalMeasure.Occupied.Budget.scale",
+      "XuGap.OriginalMeasure.Occupied.Budget.sum",
+      "XuGap.OriginalMeasure.Occupied.Budget.weaken"
+    ]
+  },
+  {
+    "file": "BorelSweep.lean",
+    "blob": "6157431bc2d8e06e786cca2c700e17cb77debf68",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.measurable_partial",
+      "XuGap.OriginalMeasure.Occupied.measurable_positive_sum",
+      "XuGap.OriginalMeasure.Occupied.mem_positive"
+    ]
+  },
+  {
+    "file": "BorelWords.lean",
+    "blob": "496f3e88265be6684012c389227caa78c4a51791",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.measurable_projected_row",
+      "XuGap.OriginalMeasure.Occupied.reading_measurable",
+      "XuGap.OriginalMeasure.Occupied.reading_norm",
+      "XuGap.OriginalMeasure.Occupied.reading_off",
+      "XuGap.OriginalMeasure.Occupied.reading_representative",
+      "XuGap.OriginalMeasure.Occupied.reading_sum"
+    ]
+  },
+  {
+    "file": "BorelTotal.lean",
+    "blob": "c9a571436d8daa64026b96da5aeed089d289f4b1",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.atom_origin_set",
+      "XuGap.OriginalMeasure.Occupied.measurable_height_sum",
+      "XuGap.OriginalMeasure.Occupied.positive_erase",
+      "XuGap.OriginalMeasure.Occupied.total_with_origin"
+    ]
+  },
+  {
+    "file": "CenteredVariation.lean",
+    "blob": "3b599737165bd5ecbed92852b967d2ce360cfb6e",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.fixed_bound",
+      "XuGap.OriginalMeasure.Occupied.integrated_variation",
+      "XuGap.OriginalMeasure.Occupied.variation_budget",
+      "XuGap.OriginalMeasure.Occupied.variation_measurable",
+      "XuGap.OriginalMeasure.Occupied.variation_nonneg",
+      "XuGap.OriginalMeasure.Occupied.variation_point"
+    ]
+  },
+  {
+    "file": "SmallHeights.lean",
+    "blob": "2ce27b456ece651d2b403c78f9e83ad051289e26",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.near_empty_eventually",
+      "XuGap.OriginalMeasure.Occupied.near_iff",
+      "XuGap.OriginalMeasure.Occupied.near_measurable",
+      "XuGap.OriginalMeasure.Occupied.small_measurable",
+      "XuGap.OriginalMeasure.Occupied.small_nonneg",
+      "XuGap.OriginalMeasure.Occupied.small_support"
+    ]
+  },
+  {
+    "file": "RareIntegral.lean",
+    "blob": "63c6016f2d24c2257ab10b60c80ab558194d35d5",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.dominated_budget",
+      "XuGap.OriginalMeasure.Occupied.vanishing_restriction",
+      "XuGap.OriginalMeasure.Occupied.vanishing_under_flag"
+    ]
+  },
+  {
+    "file": "SmallOriginal.lean",
+    "blob": "0d1a2989e507bad077962fc162c60d97690b979b",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.centered_small_limit",
+      "XuGap.OriginalMeasure.Occupied.small_at_fixed_regulator",
+      "XuGap.OriginalMeasure.Occupied.small_flag_price",
+      "XuGap.OriginalMeasure.Occupied.small_integrated",
+      "XuGap.OriginalMeasure.Occupied.small_rough"
+    ]
+  },
+  {
+    "file": "SharpContact.lean",
+    "blob": "f7252bef69eee29c6c499dcfd825f5f006450644",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.bare_two_height",
+      "XuGap.OriginalMeasure.Occupied.centered_two_height",
+      "XuGap.OriginalMeasure.Occupied.contact_pair_action",
+      "XuGap.OriginalMeasure.Occupied.original_contact",
+      "XuGap.OriginalMeasure.Occupied.positive_reading",
+      "XuGap.OriginalMeasure.Occupied.weighted_empty"
+    ]
+  },
+  {
+    "file": "FullResponse.lean",
+    "blob": "7434922cf36e00f2fe83fbcd655d41f2134ec534",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.full_integrated",
+      "XuGap.OriginalMeasure.Occupied.full_punctured",
+      "XuGap.OriginalMeasure.Occupied.response_bound",
+      "XuGap.OriginalMeasure.Occupied.response_continuous",
+      "XuGap.OriginalMeasure.Occupied.response_integrable"
+    ]
+  },
+  {
+    "file": "ContactVariation.lean",
+    "blob": "ed59b56a38907975ce649c9d5701d1346f825961",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.contact_integrated",
+      "XuGap.OriginalMeasure.Occupied.contact_measurable",
+      "XuGap.OriginalMeasure.Occupied.contact_point_price",
+      "XuGap.OriginalMeasure.Occupied.global_contact",
+      "XuGap.OriginalMeasure.Occupied.opposite_raw"
+    ]
+  },
+  {
+    "file": "HighReading.lean",
+    "blob": "52cc54ed2823d23bb56d78140cacaee15ed08f36",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.global_high",
+      "XuGap.OriginalMeasure.Occupied.high_integrated",
+      "XuGap.OriginalMeasure.Occupied.high_measurable",
+      "XuGap.OriginalMeasure.Occupied.high_nonneg",
+      "XuGap.OriginalMeasure.Occupied.high_price"
+    ]
+  },
+  {
+    "file": "ReplacementBudget.lean",
+    "blob": "62b70bbadecdba7ef5e53882dc8cb15da2b429ea",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.marked_response_budget",
+      "XuGap.OriginalMeasure.Occupied.replacementRoot_nn",
+      "XuGap.OriginalMeasure.Occupied.replacement_budget",
+      "XuGap.OriginalMeasure.Occupied.source_word_budget"
+    ]
+  },
+  {
+    "file": "BorelLine.lean",
+    "blob": "1d0a05cfaf2c85f72c124d4eba4b5d5f85723e53",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.MatrixEntries.bilinear",
+      "XuGap.OriginalMeasure.Occupied.MatrixEntries.prod",
+      "XuGap.OriginalMeasure.Occupied.measuredLine_entries",
+      "XuGap.OriginalMeasure.Occupied.measuredLine_eq"
+    ]
+  },
+  {
+    "file": "MarkedReading.lean",
+    "blob": "581ed9390dfb489e14eaf18a2f67daf2d63ec94f",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.markedReading_bound",
+      "XuGap.OriginalMeasure.Occupied.markedReading_measurable",
+      "XuGap.OriginalMeasure.Occupied.markedReading_nn"
+    ]
+  },
+  {
+    "file": "IntegratedMark.lean",
+    "blob": "97c1f6183dce0ff75d0b9bea858c76a695f1f9a5",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.marked_budget",
+      "XuGap.OriginalMeasure.Occupied.marked_integral",
+      "XuGap.OriginalMeasure.Occupied.sharp_admissible",
+      "XuGap.OriginalMeasure.Occupied.sharp_marked_integral"
+    ]
+  },
+  {
+    "file": "UnitHeightRow.lean",
+    "blob": "04b9094c56ea6d48eadaa6c9d3e8c1be11940626",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.direction_bessel",
+      "XuGap.OriginalMeasure.Occupied.direction_point",
+      "XuGap.OriginalMeasure.Occupied.direction_projection",
+      "XuGap.OriginalMeasure.Occupied.direction_restore",
+      "XuGap.OriginalMeasure.Occupied.direction_square",
+      "XuGap.OriginalMeasure.Occupied.length_pos"
+    ]
+  },
+  {
+    "file": "CoordinateWords.lean",
+    "blob": "2eca18be16bab802d90f17db4e933827790989b9",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.coordinate_exchange",
+      "XuGap.OriginalMeasure.Occupied.coordinate_mono",
+      "XuGap.OriginalMeasure.Occupied.coordinate_nn",
+      "XuGap.OriginalMeasure.Occupied.coordinate_step",
+      "XuGap.OriginalMeasure.Occupied.front_read",
+      "XuGap.OriginalMeasure.Occupied.tensorPower_nn",
+      "XuGap.OriginalMeasure.Occupied.tensorPower_one"
+    ]
+  },
+  {
+    "file": "TensorBessel.lean",
+    "blob": "2ca83682d1b4afabdec231c9a44d3d980999f348",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.tensor_bessel",
+      "XuGap.OriginalMeasure.Occupied.tensor_mixed"
+    ]
+  },
+  {
+    "file": "SpectralWords.lean",
+    "blob": "23adc5486a43a63bb4d207584c4d7cb64886e6ca",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.front_normalize",
+      "XuGap.OriginalMeasure.Occupied.front_scale",
+      "XuGap.OriginalMeasure.Occupied.front_scale_row",
+      "XuGap.OriginalMeasure.Occupied.lengthProduct_nn",
+      "XuGap.OriginalMeasure.Occupied.spectralWords_nn",
+      "XuGap.OriginalMeasure.Occupied.spectralWords_scale",
+      "XuGap.OriginalMeasure.Occupied.spectral_step"
+    ]
+  },
+  {
+    "file": "TensorVariation.lean",
+    "blob": "90f1b983c089604dd7ee2c0e3304403286cc6ee9",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.single_subcase",
+      "XuGap.OriginalMeasure.Occupied.tensor_variation",
+      "XuGap.OriginalMeasure.Occupied.two_subcase"
+    ]
+  },
+  {
+    "file": "BorelFamily.lean",
+    "blob": "f022fbf5d6f6daea3f876664ed451ca4ba379b79",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.fixed_borel",
+      "XuGap.OriginalMeasure.Occupied.materialize_cons",
+      "XuGap.OriginalMeasure.Occupied.materialize_fixed",
+      "XuGap.OriginalMeasure.Occupied.wordBorel_front",
+      "XuGap.OriginalMeasure.Occupied.wordBorel_of_finite",
+      "XuGap.OriginalMeasure.Occupied.wordBorel_projection",
+      "XuGap.OriginalMeasure.Occupied.wordBorel_rows"
+    ]
+  },
+  {
+    "file": "BorelTensor.lean",
+    "blob": "3b5b6450417a5b17d999dbaf5539f83ace4eb7ee",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.multi_measurable",
+      "XuGap.OriginalMeasure.Occupied.multi_nonneg",
+      "XuGap.OriginalMeasure.Occupied.multi_zero",
+      "XuGap.OriginalMeasure.Occupied.one_mark",
+      "XuGap.OriginalMeasure.Occupied.spectral_measurable"
+    ]
+  },
+  {
+    "file": "CoordinateTail.lean",
+    "blob": "397f733edc3f89c0f818b48cb22c939f20df90df",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.coordinate_tail",
+      "XuGap.OriginalMeasure.Occupied.tensor_at_zero",
+      "XuGap.OriginalMeasure.Occupied.tensor_norm_zero",
+      "XuGap.OriginalMeasure.Occupied.tensor_tail"
+    ]
+  },
+  {
+    "file": "ExactThreshold.lean",
+    "blob": "5ce3505389d8aaf04845bfb432299d573aedf2a0",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.centered_three_prices",
+      "XuGap.OriginalMeasure.Occupied.high_positive",
+      "XuGap.OriginalMeasure.Occupied.original_three_parts",
+      "XuGap.OriginalMeasure.Occupied.punctured_square",
+      "XuGap.OriginalMeasure.Occupied.reading_outside",
+      "XuGap.OriginalMeasure.Occupied.three_heights"
+    ]
+  },
+  {
+    "file": "TraceTree.lean",
+    "blob": "9a6bfc84e2b7f7094a7991d76205b50b72fc58ae",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.traceProducts_nn",
+      "XuGap.OriginalMeasure.Occupied.traceProducts_step",
+      "XuGap.OriginalMeasure.Occupied.traceRadicals_nn",
+      "XuGap.OriginalMeasure.Occupied.trace_single",
+      "XuGap.OriginalMeasure.Occupied.trace_to_first"
+    ]
+  },
+  {
+    "file": "PositiveTensor.lean",
+    "blob": "2d4d3fdf6ae375696ceb303db503ec8611ba7f63",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.integrate_traces",
+      "XuGap.OriginalMeasure.Occupied.positive_tensor_integral",
+      "XuGap.OriginalMeasure.Occupied.positive_tensor_point",
+      "XuGap.OriginalMeasure.Occupied.tensor_root_bound",
+      "XuGap.OriginalMeasure.Occupied.tensor_square_bound"
+    ]
+  },
+  {
+    "file": "GeneralTensor.lean",
+    "blob": "8ac28798d03a8b8c9e8a548245ce561198ca55cb",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.general_tensor_integral",
+      "XuGap.OriginalMeasure.Occupied.product_fixed",
+      "XuGap.OriginalMeasure.Occupied.tensor_cap",
+      "XuGap.OriginalMeasure.Occupied.tensor_continuous",
+      "XuGap.OriginalMeasure.Occupied.tensor_integrable"
+    ]
+  },
+  {
+    "file": "TupleReading.lean",
+    "blob": "2f4c3823401fdf8361b0dcc55011877f425e8689",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.tuple_add",
+      "XuGap.OriginalMeasure.Occupied.tuple_bound",
+      "XuGap.OriginalMeasure.Occupied.tuple_complement",
+      "XuGap.OriginalMeasure.Occupied.tuple_unit"
+    ]
+  },
+  {
+    "file": "BorelTuple.lean",
+    "blob": "67277e397bbc8e7a2f8bd126296477253a38af61",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.markedTuple_measurable",
+      "XuGap.OriginalMeasure.Occupied.tupleBorel_complement",
+      "XuGap.OriginalMeasure.Occupied.tupleBorel_cons",
+      "XuGap.OriginalMeasure.Occupied.tupleValue_measurable"
+    ]
+  },
+  {
+    "file": "TupleLaw.lean",
+    "blob": "fef46721d4b69f43ebfd513968e2f34ece21913a",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.tupleCap.complement",
+      "XuGap.OriginalMeasure.Occupied.tuple_add_mark",
+      "XuGap.OriginalMeasure.Occupied.tuple_one_mark",
+      "XuGap.OriginalMeasure.Occupied.tuple_restore",
+      "XuGap.OriginalMeasure.Occupied.tuple_scale_bound"
+    ]
+  },
+  {
+    "file": "TupleIntegral.lean",
+    "blob": "1302e73f1bf4b853a805bb1b8685d6d5f0507ed8",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.tuple_budget",
+      "XuGap.OriginalMeasure.Occupied.tuple_general",
+      "XuGap.OriginalMeasure.Occupied.tuple_positive",
+      "XuGap.OriginalMeasure.Occupied.tuple_split"
+    ]
+  },
+  {
+    "file": "CoveredRows.lean",
+    "blob": "e49a822e7eedc0309714c0982de635f6f5933d72",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.continuous_cap",
+      "XuGap.OriginalMeasure.Occupied.continuous_length",
+      "XuGap.OriginalMeasure.Occupied.continuous_product",
+      "XuGap.OriginalMeasure.Occupied.representative_rows",
+      "XuGap.OriginalMeasure.Occupied.tuple_congr"
+    ]
+  },
+  {
+    "file": "OriginalTuple.lean",
+    "blob": "df6d7e59cd8922fc3d7745fe4e3c8b5771e034da",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.actual_tuple",
+      "XuGap.OriginalMeasure.Occupied.actual_tuple_via_source",
+      "XuGap.OriginalMeasure.Occupied.admitted_split",
+      "XuGap.OriginalMeasure.Occupied.admitted_tuple"
+    ]
+  },
+  {
+    "file": "TupleMass.lean",
+    "blob": "4da8ebf2275eb4ac982cfeda756f37e93225b2b5",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.tupleMass_bound",
+      "XuGap.OriginalMeasure.Occupied.tupleMass_empty",
+      "XuGap.OriginalMeasure.Occupied.tupleMass_nn",
+      "XuGap.OriginalMeasure.Occupied.tupleMass_partition",
+      "XuGap.OriginalMeasure.Occupied.tuple_dominated"
+    ]
+  },
+  {
+    "file": "BorelMass.lean",
+    "blob": "42e51a348d87ac12a16b0ec6a843ade81cff207c",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.markedMass_measurable",
+      "XuGap.OriginalMeasure.Occupied.mass_dominates",
+      "XuGap.OriginalMeasure.Occupied.mass_le",
+      "XuGap.OriginalMeasure.Occupied.mass_nonneg",
+      "XuGap.OriginalMeasure.Occupied.tupleMass_measurable"
+    ]
+  },
+  {
+    "file": "TupleEvents.lean",
+    "blob": "392b8923d68c3dc316434c5195298d3c9986679e",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.hit_borel",
+      "XuGap.OriginalMeasure.Occupied.hit_cap",
+      "XuGap.OriginalMeasure.Occupied.hit_partition",
+      "XuGap.OriginalMeasure.Occupied.hit_set",
+      "XuGap.OriginalMeasure.Occupied.miss_cap"
+    ]
+  },
+  {
+    "file": "MassIntegral.lean",
+    "blob": "cfb010d0d71a004c9d64eb7bfe408fd7be4d43a9",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.mass_partition",
+      "XuGap.OriginalMeasure.Occupied.mass_positive",
+      "XuGap.OriginalMeasure.Occupied.mass_price",
+      "XuGap.OriginalMeasure.Occupied.signed_le_mass"
+    ]
+  },
+  {
+    "file": "NearTuple.lean",
+    "blob": "38b97f58d74a739236cff84e182405d9b1791ee4",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.nearMark_borel",
+      "XuGap.OriginalMeasure.Occupied.nearMark_support",
+      "XuGap.OriginalMeasure.Occupied.near_mass_limit",
+      "XuGap.OriginalMeasure.Occupied.near_mass_positive",
+      "XuGap.OriginalMeasure.Occupied.near_mass_price"
+    ]
+  },
+  {
+    "file": "AdmittedMass.lean",
+    "blob": "b02c93ff203ded65a571b8cf891b295aed7c4df2",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.admitted_mass",
+      "XuGap.OriginalMeasure.Occupied.admitted_near_limit",
+      "XuGap.OriginalMeasure.Occupied.massIntegral_congr",
+      "XuGap.OriginalMeasure.Occupied.mass_congr"
+    ]
+  },
+  {
+    "file": "MassStability.lean",
+    "blob": "9b8c3b7c3d8da702c87fc29b6ca9071b09b41b9f",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.mass_difference",
+      "XuGap.OriginalMeasure.Occupied.tupleMass_mono",
+      "XuGap.OriginalMeasure.Occupied.tupleMass_subadd",
+      "XuGap.OriginalMeasure.Occupied.tuple_difference"
+    ]
+  },
+  {
+    "file": "IntegratedStability.lean",
+    "blob": "7888c53285b5246affa43688ca5d330b1c33f3a3",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.admitted_stability",
+      "XuGap.OriginalMeasure.Occupied.integral_difference_price"
+    ]
+  },
+  {
+    "file": "KernelEvent.lean",
+    "blob": "3ff39cfe349ef8aca90204492161e575fbc64b5b",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.kernelMark_borel",
+      "XuGap.OriginalMeasure.Occupied.singularMark_borel",
+      "XuGap.OriginalMeasure.Occupied.singularWindow_measurable",
+      "XuGap.OriginalMeasure.Occupied.window_hit",
+      "XuGap.OriginalMeasure.Occupied.window_kernel_error",
+      "XuGap.OriginalMeasure.Occupied.window_on_grid"
+    ]
+  },
+  {
+    "file": "KernelLimit.lean",
+    "blob": "1d74eb147674ec90ced202a158229c67cc0a7611",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.absolute_window_limit",
+      "XuGap.OriginalMeasure.Occupied.signed_window_limit",
+      "XuGap.OriginalMeasure.Occupied.window_error",
+      "XuGap.OriginalMeasure.Occupied.window_near_limit"
+    ]
+  },
+  {
+    "file": "ExteriorNumber.lean",
+    "blob": "7091e7f1eb69b76aa589b23e9b4bc1036871829f",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.number_empty",
+      "XuGap.OriginalMeasure.Occupied.number_first",
+      "XuGap.OriginalMeasure.Occupied.number_parity",
+      "XuGap.OriginalMeasure.Occupied.number_prepend",
+      "XuGap.OriginalMeasure.Occupied.number_raw"
+    ]
+  },
+  {
+    "file": "KernelTrace.lean",
+    "blob": "01eda9e5096aae66c3ddf2ab74494b29feb78a96",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.gram_zero_test",
+      "XuGap.OriginalMeasure.Occupied.kernel_column",
+      "XuGap.OriginalMeasure.Occupied.kernel_is_projection",
+      "XuGap.OriginalMeasure.Occupied.kernel_trace",
+      "XuGap.OriginalMeasure.Occupied.kernel_zero_projection"
+    ]
+  },
+  {
+    "file": "NumberDegree.lean",
+    "blob": "34360100f0ed8b09d75dfac794a973ddb14285c2",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.numberDegree.empty",
+      "XuGap.OriginalMeasure.Occupied.numberDegree.front_step",
+      "XuGap.OriginalMeasure.Occupied.numberDegree.of_columns",
+      "XuGap.OriginalMeasure.Occupied.numberDegree.scale",
+      "XuGap.OriginalMeasure.Occupied.radical_degree"
+    ]
+  },
+  {
+    "file": "KernelCount.lean",
+    "blob": "7333a556edb90fd46747275d7aee268958c6df5c",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.tupleMass_count",
+      "XuGap.OriginalMeasure.Occupied.tupleValue_count",
+      "XuGap.OriginalMeasure.Occupied.zeroEntries_pos",
+      "XuGap.OriginalMeasure.Occupied.zero_eigen"
+    ]
+  },
+  {
+    "file": "ExactNullity.lean",
+    "blob": "08cca4741f50e30c69238f03b118894399af9708",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.bare_radical",
+      "XuGap.OriginalMeasure.Occupied.centered_radical",
+      "XuGap.OriginalMeasure.Occupied.count_vanish",
+      "XuGap.OriginalMeasure.Occupied.original_radical",
+      "XuGap.OriginalMeasure.Occupied.regular_misses",
+      "XuGap.OriginalMeasure.Occupied.singular_hits"
+    ]
+  },
+  {
+    "file": "KernelSector.lean",
+    "blob": "9e3fab5225fbe7dab623a12c9a1fd05c11bba4e6",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.kernel_integral",
+      "XuGap.OriginalMeasure.Occupied.kernel_mass",
+      "XuGap.OriginalMeasure.Occupied.kernel_mass_integral",
+      "XuGap.OriginalMeasure.Occupied.kernel_reading"
+    ]
+  },
+  {
+    "file": "RegularSector.lean",
+    "blob": "ded743b8628b178d63a79e692523e598f0bde935",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.regular_integral",
+      "XuGap.OriginalMeasure.Occupied.regular_mass",
+      "XuGap.OriginalMeasure.Occupied.regular_mass_integral",
+      "XuGap.OriginalMeasure.Occupied.regular_reading"
+    ]
+  },
+  {
+    "file": "WindowSectors.lean",
+    "blob": "f35eb5ec15c9b7f9c6640d6fcdf6eb3c8d426dbc",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.high_to_regular",
+      "XuGap.OriginalMeasure.Occupied.high_to_regular_mass",
+      "XuGap.OriginalMeasure.Occupied.high_window_error",
+      "XuGap.OriginalMeasure.Occupied.low_to_singular",
+      "XuGap.OriginalMeasure.Occupied.low_to_singular_mass"
+    ]
+  },
+  {
+    "file": "AdmittedVariation.lean",
+    "blob": "acc1774571f3f3b94425582c4f7450a4914545ea",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.admitted_partition",
+      "XuGap.OriginalMeasure.Occupied.admitted_rare_price",
+      "XuGap.OriginalMeasure.Occupied.admitted_variation"
+    ]
+  },
+  {
+    "file": "PhysicalWindows.lean",
+    "blob": "c680f4cb8e6f6b79758c4e95aabc715e4db21ee1",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.all_physical_windows",
+      "XuGap.OriginalMeasure.Occupied.window_laws"
+    ]
+  },
+  {
+    "file": "SpectralLaws.lean",
+    "blob": "0208d1b243b6a384550ebc7fc0ebfc4a6d988cd0",
+    "theorems": [
+      "XuGap.OriginalMeasure.Occupied.every_spectral_stage",
+      "XuGap.OriginalMeasure.Occupied.spectral_laws"
+    ]
+  }
+]

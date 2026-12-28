@@ -1,0 +1,3 @@
+# Original opposite-line positive source supermultiplicativity
+
+Research-only refinement after original #1324 / integration #1359. Exact full retained coefficient Gaussian and original same-history positive line moments. Opposite output chirality excitations are orthogonal, yielding the product lower bound and a rapid joint weighted source moment. Independent 944math narrow ACCEPT of the exact frozen note (Git 0fd6ccbf406d85bd52e4af04c97ac7a270a5dc08), checked against Retained(1), full-kernel Gaussian CAR contraction/wedge. No same-sign lower bound, no unweighted raw inverse estimate, no full projected-double error or U07/U09 completion. No ledger or score change.

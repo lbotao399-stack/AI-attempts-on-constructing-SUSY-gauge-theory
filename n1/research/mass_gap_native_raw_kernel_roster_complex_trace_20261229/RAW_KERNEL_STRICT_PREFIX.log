@@ -1,0 +1,9 @@
+START NativeGWActualKernelReality947
+'XuGap.NativeGWActualKernelReality947.rawJ_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeGWActualKernelReality947.rawJ_twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeGWActualKernelReality947.star_mulVec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeGWActualKernelReality947.rawJ_matrix_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeGWActualKernelReality947.actualOccupied_kernel_rawJ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ba4c4dd48e8bd0c57ec0bfeacdb3c9321d0ab8823c29728cbc54fac68edfae43  XuGap/NativeGWActualKernelReality947.lean

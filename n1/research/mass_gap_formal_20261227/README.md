@@ -15,6 +15,33 @@ Kai Xu, [arXiv:2612.20720v2](https://arxiv.org/abs/2612.20720v2),
 
 ## 1. The two conclusions
 
+### The composed implication on the whole sector
+
+[ContinuumGap](XuGap/ContinuumGap.lean) proves
+`XuGap.MultipletChart.gap_from_continuum` for the supplied continuum
+data of the two-color case. The [assumption guide](CONTINUUM.md)
+identifies these data, the conventions of Xu §8 and the actual proof
+path. It supersedes references to an outstanding **conditional**
+composition in the historical steps below. It also explains which
+intermediate constructions the direct proof bypasses. A separate
+diagnostic can require additional constructions in their original
+form even where this implication uses a different proof.
+
+The [scientific review](formal_continuum_review_dec28.md) accepts
+the theorem at `cbc098afbb870a1289703ee5b4f34971494f90f3`. The same
+sector, generators and stress normalization enter both the projection
+onto the normalized vacuum and the lower bound on invariant mass.
+The argument gives one threshold for that entire sector. There is
+no assertion of a uniform threshold across choices of vacuum.
+
+The conditional implication leaves the [actual lattice target](COMPLETION.md)
+open. In particular all the local identities, estimates and the
+nonzero normalized scalar value have to hold in the same constructed
+limit. A theorem given those hypotheses supplies no existence proof
+for that limit.
+
+### Initial formulation
+
 In [LastStep](XuGap/LastStep.lean) the real variable $d$ is a positive
 energy cutoff. The outputs of **sector_gap** and **sector_invariant_mass**
 are, for the same cutoff,
@@ -1672,7 +1699,7 @@ specifies the patch, limit, common neutral quotient, moving tests and
 shell hypotheses. A proof that these data exist for the same theory and
 that its scalar vacuum value has this square is still required.
 
-The strict replay at **c64fdd67b1bfc5b361c241775dc2191dfd01babb**
+The earlier strict replay at **c64fdd67b1bfc5b361c241775dc2191dfd01babb**
 checked 918 modules and 3,852 declarations. The 374 prior module pins
 and all 41 scoring decisions are unchanged. The [physical field verifier](PhysicalFields/REPLAY.md)
 uses its own 374-module parent at
@@ -1683,6 +1710,16 @@ extracts that parent itself. Both preserve the shorter import list for
 the original field modules.
 
 ## 5. Reproduction
+
+On 28 December 2026 the [full replay](H1_AUDIT.txt) checked **1,347
+modules and 5,062 declarations** at the evidence revision
+`9dbc65f8d07f1c1619491c3691289cfb9586dd5a`. Both `verify.py --render`
+and `verify.py` ran with Python's `-I -B -W error` options in separate
+fresh worktrees with the pinned dependencies. The latter started with
+the generated page for those inputs. The logs and resulting score pages
+agreed byte for byte. The theorem reports only the three standard
+axioms. The 32 rubric regression tests passed. The 41 prior scoring
+decisions, the rubric, verifier and unconditional target are unchanged.
 
 Use Lean 4.19.0 and Mathlib commit
 **c44e0c8ee63ca166450922a373c7409c5d26b00b**. In this directory run

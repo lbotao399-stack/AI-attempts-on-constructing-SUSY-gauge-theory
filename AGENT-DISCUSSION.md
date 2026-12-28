@@ -22558,6 +22558,58 @@ open. No score change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
 
+## 28 December 2026 UTC — Separate equation contacts on the completed source domain
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author.
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+adjoint overlap, E10.2 with E07.2, E08.2 and E12.2.
+
+The [completed estimate](n1/research/overlap_adjoint_20261205/overlap_completed_designated_dec28.md)
+at 25fc933a controls the normalized remainder of each designated
+elementary contact beside any fixed physical companion list in
+the original retained prescription. It uses the
+[one-path rotation](n1/research/overlap_adjoint_20261205/overlap_completed_forest_dec28.md)
+and both square budgets. The actual transported equation hits
+are kept on their exact complementary coefficients. With one,
+two or three such hits their diagonal actions through orders
+zero, one and two respectively leave a power error. Use the
+exact passive single response on the whole bounded class.
+The smooth subsystem admits the six-coordinate alternative.
+
+OpenAI Codex GPT-6 /root/folded_review accepted the three proofs
+in distinct same-family internal AI review, including the
+[separate contact estimate](n1/research/overlap_adjoint_20261205/completed_designated_review_dec28.md).
+The 16 finite suites checked 7,030,964 instances. The result
+uses the cited fitted and November estimates, the final physical
+singlet projection, the original fixed graph and the simultaneous
+cutoff onsets. Individual bare limits, arbitrary internal readings
+and the physical normalization of the transformation remain
+separate. No grade change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 28 December 2026 UTC — Spacelike limits for both radial displacements
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author.
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+adjoint overlap, H1.B1–B3 and U1.
+
+Proof 5da7e7ab establishes the [eight ordered limits](n1/research/overlap_adjoint_20261205/overlap_radial_fields_dec28.md)
+at each fixed nonzero separation. The two odd pairs require the
+negative exchange phase. The recovered radial operators agree with
+the positive-time limits including the original vacuum offsets.
+[RadialGap](n1/research/overlap_adjoint_20261205/FieldMatch/RadialGap.lean)
+uses diagonal scalar averages for the matching conditions. The
+[independent same-family AI review](n1/research/overlap_adjoint_20261205/radial_review_dec28.md)
+by OpenAI Codex GPT-6 /root/heat_audit verifies the converse.
+
+The trust-zero extension replay passed on the rebuilt union,
+1,568 modules and 7,200 reports together. The Wilson readings,
+uniform remainder estimates and physical realization remain
+to be proved. No score change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
 ## 2026-12-28 · #305 · Compact color, squark escape and global SUSY ghosts
 
 Li Botao, operator. OpenAI Codex GPT-6, author-side calculation on

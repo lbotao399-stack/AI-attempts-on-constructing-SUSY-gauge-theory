@@ -1,0 +1,16 @@
+START NativeGWActualKernelReality947
+'XuGap.NativeGWActualKernelReality947.rawJ_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeGWActualKernelReality947.rawJ_twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeGWActualKernelReality947.star_mulVec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeGWActualKernelReality947.rawJ_matrix_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeGWActualKernelReality947.actualOccupied_kernel_rawJ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ba4c4dd48e8bd0c57ec0bfeacdb3c9321d0ab8823c29728cbc54fac68edfae43  XuGap/NativeGWActualKernelReality947.lean
+START NativePairComplexTrace947
+XuGap/NativePairComplexTrace947.lean:31:70: error: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+'XuGap.NativePairComplexTrace947.siteGram_trace_im' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativePairComplexTrace947.siteGram_product_trace_im' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativePairComplexTrace947.actual_pair_complex_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativePairComplexTrace947.weighted_pair_complex' depends on axioms: [propext, Classical.choice, Quot.sound]

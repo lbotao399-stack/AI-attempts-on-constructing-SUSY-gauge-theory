@@ -1,0 +1,9 @@
+START NativePairRosterMass947
+'XuGap.NativePairRosterMass947.roster_mass_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+30670026f5a2feaaae7e769abb76db2844e92bc2fdd9ac09db25632e1deff2e4  XuGap/NativePairRosterMass947.lean
+START NativePairComplexTrace947
+'XuGap.NativePairComplexTrace947.siteGram_trace_im' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativePairComplexTrace947.siteGram_product_trace_im' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativePairComplexTrace947.actual_pair_complex_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativePairComplexTrace947.weighted_pair_complex' depends on axioms: [propext, Classical.choice, Quot.sound]
+7ee4cec75c50cf426f6a0198a5a01a3ae83564d6be8b0cd8f6c9203a27c9dbbe  XuGap/NativePairComplexTrace947.lean
