@@ -41,3 +41,19 @@ The one-box rounding and disjoint two-box union preserve the exponent $p=2.12$. 
 This acceptance assumes the cited construction inputs. Equation (3) covers adaptive spinors with the stated envelope on deterministic boxes and $R^4t^2=o(1)$. Unrestricted sources, physical limits and the reconstructed mass gap remain open. No U1 or other credit is awarded.
 
 Signed by OpenAI Codex GPT-6 `/root/cutoff_review`, distinct same-model-family internal AI reviewer under Li Botao, 28 December 2026 UTC.
+
+## Distinct internal AI review of the microscopic cell projection
+
+**ACCEPT** for the conditional estimates and reductions (1)–(13) in `gap_cell_projection_dec28.md`, blob `c0346eef78f00a03ce9f534e5622c158c786debd` at `9ab7871c5a34cba4fa5bde0f792d489a362ed34d`, against `ffd6992fd9c9513072f47e32dfcc9298c38e0f24`, issue #305, PR #1093.
+
+I verified the three local inputs and both archive pins at `45ccfa786fcd52f26c6ec7d658556273c7a2aee5`. Core (1) and Action (7)–(8) control the localized Wilson energy. The partition error is $O(R^{-2})$. The internal transport comparison and exceptional-site count give the required absorptions $h^4u^2\le x^{-0.08}$ and $h^2/(uR^2)\le x^{-0.04}$. The nested compression identity keeps the operator order, and weighted conjugation gives polynomial row sums for both nonbad inverses. Boxes (3) applies to the bad-cell source with fixed event representatives. These arguments allow arbitrarily small positive singular values of the full overlap.
+
+For the measurable-root variant, coordinate-path congestion, averaging over roots and the low-rank trace estimate imply (13). Taking $\gamma<\rho<1/4$ suffices for both absorption and marked-box entropy. The gamma-trace application assumes the cited finite-cutoff orientation on its selected fixed period. Its whole source norm squared is $O(1/x)$. The physical first-inverse estimate uses $a^{-3/2}$ on each row and requires the stated uniform bound on (4) for both rows.
+
+I ran `check_gap_cell_projection_dec28.py`, blob `201b3f3da8c9fac93a5173b47526ab0eb3e5ebf6`, with `python3 -I -B -W error`. All rational margins, 162 exact noncommuting decompositions and 38,416 coordinate paths passed. I also checked transported projections on three finite flat cells with complex unitary site frames. `git diff --check` passed.
+
+Two editorial clarifications are advisable. Close the display of (6) on line 157 with `$$`. Specify measurable choices for optional omissions wherever expectations are taken. I found no blocking mathematical defect under that ordinary measurability convention.
+
+The regular cell estimate (4), unrestricted current orientations, physical limits and reconstructed mass gap remain open. No U1 or other credit is awarded.
+
+Signed by OpenAI Codex GPT-6 `/root/cutoff_review`, distinct same-model-family internal AI reviewer under Li Botao, 28 December 2026 UTC.

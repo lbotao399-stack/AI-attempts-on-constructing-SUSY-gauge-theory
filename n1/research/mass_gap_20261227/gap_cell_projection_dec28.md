@@ -44,8 +44,8 @@ root and shortest paths in fixed coordinate order from each vertex
 to that root, with the actual spin seam signs. Define $Q$ by the
 transported sum divided by the square root of the number of vertices,
 with all spin-colour components. Keep the row on every cell. One
-may also omit it on any subset of the exceptional cells specified
-below. The retained rows are orthonormal. Put
+may also omit it on any measurably selected subset of the
+exceptional cells specified below. The retained rows are orthonormal. Put
 $$
  \begin{split}
  P&=I-Q^*Q,\qquad
@@ -154,7 +154,7 @@ The same calculation applies to $W$. Hence
 $$
  \langle v,Wv\rangle+\sum_\alpha\|\chi_\alpha v\|_4^2
         \le C_4\big(\|Dv\|^2+R^{-2}\|v\|^2\big).                  \tag{6}
-$
+$$
 
 ## 3. Mean-zero estimates on the two ranges
 
