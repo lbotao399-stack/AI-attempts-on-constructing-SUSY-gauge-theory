@@ -1,0 +1,295 @@
+=== ActualPhaseSlopeUniform source SHA256 5dcf994aec87149d1200781ee7e20d866523477aec38cb44b1db37b2c55986d8
+'XuGap.actualPhaseSlope_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPhaseSlope_at_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPhaseSlope_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualEnergyWindow source SHA256 2f5303f67c53cd4cd6d8a92217ea0ea54cba5ef4baa80c9b82be52ce24d5d68d
+'XuGap.actualEnergyWindowSymbol_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualEnergyWindow_contract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualEnergyWindow_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualWindowEnergyCap_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualWindowEnergyCap_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualWindowEnergyCap_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualWindowTimeDerivative source SHA256 7110e4008328161a2452d675b74a1a55d85bc1cf854caf8b7c72f4528a33445e
+'XuGap.actualWindowTime_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualWindowTime_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualWindowWave source SHA256 6db1ca115eb5f06cc7ca0cd1465c942cdcf3150a0fc35c47b50139fd16c18310
+'XuGap.actualWindowWave_direction_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualWindowWave_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualWindowWave_contract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualWindowWave_commute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualWindowWave_direction' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualContinuumSmearShift source SHA256 4385ddb3bc7f1724aeaeebe623ec01ca00d1c2091afb5ffbd698112c67e32d99
+'XuGap.actualTestShift_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualContinuumSmear_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualEvenProductCommute source SHA256 3d34937d9c6e1722cf8ad161566725a6bb34b61b0c3ae30e5cb7fe249e7bfb2f
+'XuGap.actualEvenProduct_commute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCenteredProduct_commute' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualContinuumEvenProductFar source SHA256 4d7332997f4aa7230e4704b4e250e069549d15cb2b83072cbbfd2eb2980fb619
+'XuGap.actualApart_ray_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualContinuumSmear_adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualContinuumSmear_shift_tsupport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualContinuumEvenProduct_far' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualLocalWordDensity source SHA256 b31c5e0cfee288ed78d7e9c9fb4908870b088ae045202b5ec0ba63aac5b77e73
+'XuGap.actualLocalCoreSpan_eventual_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualLocalWord_commute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualLocalCoreSpan_eventual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualLocalCoreSpan_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualLocalWord_vacuum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualLocalKet_formal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualLocalCoreSpan_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualCenteredProductConstantBounds source SHA256 b0b4509a45e4fe2ce3c9b1b7db31c47bd0a9f0f4cf5ae9965838c423c3b18324
+'XuGap.actualCenteredProduct_compact_constant_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCenteredProduct_constant_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualCenteredShellRecover source SHA256 5b1bb4a6de582dcdf426534c738dd5dcedf71ea9d9292b6f33f998a7dd05d10b
+'XuGap.actualCenteredShell_recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualUncutOddBand source SHA256 3560d2864249119e955c9c9953bab1ab0aa671ada5dbb0886054d1c59f924b8b
+'XuGap.actualUncutOdd_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualUncutOddColumn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualUncutOddBand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualProjectedOdd_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualScaledSpinOdd source SHA256 5cf84eb6e3559387cb6d41a37d711dcef93001c1a1608c3c4a6981a3d5ef8ce7
+'XuGap.actualSpinCut_commute_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualScaledSpin_project_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualProductWardLocality source SHA256 75f376d6424fc210783f73ce79109985b73c29d8df00dac61220ac57371f4712
+'XuGap.actualOddDiff_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualFactorCommutesEven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualOddDiff_product_remote' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualCenteredWardLocality source SHA256 67f18285a7fffb94a08c0904a7a217d7eb2569238eb8e34dcebb1e00e10849dc
+'XuGap.actualCenteredOddDiff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCenteredOddDiff_product_remote' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualMovingCore source SHA256 476cb8aac3e80d11534a2b84fcd02f86772f4f67189044e7d1accf12d5700707
+'XuGap.actualMoving_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualMovingBoxWard source SHA256 1c9af26d425680acded995553971c95c58aba67df813d7381e0fb1c5b619b10a
+'XuGap.actualMovingBox_ofUncutWard' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualMovingCoreConstant source SHA256 7fb9a87552fc3f51051314b0b7cefc42be3a5a365c5591c44ed6599822471d61
+'XuGap.actualShellShift_rescale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualExcludesConstant_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualMovingCore_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualMovingOddPatch source SHA256 f796ea3172803bb7e62d2475e58188086e57f8a03d016d24e1a55959be37ff13
+'XuGap.actualMovingPatch_ofOddBox' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualMovingRings source SHA256 6ea6cef8353b2ed81767f250bb3e4a0f5cb0ca4f7ab5e0e13f3b8f5419b006dc
+'XuGap.actualMoving_rings' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualTransferLowpass source SHA256 c59548e25d1538e3b9c71266be0697c7d3d681f261dc470e31776553aae80226
+'XuGap.actualTransfer_double_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualTransfer_lowpass' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualMeasurementCenter source SHA256 836512daefbe7e1249b48a9566540e316d35197689dc9641917a233ba438b08c
+'XuGap.actualMeasurement_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualMeasurementUniform source SHA256 b209d3b01d6a895d8aa2f432f62d3eea2661b0a6eec03dc770b227d518db3aa6
+'XuGap.actualMeasurement_uniform_fromConstant' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualShellAverage source SHA256 27d618d42adacafcabe6e2450c280d06eaf81ff49e2c0fa1854715ad97d18c0b
+'XuGap.actualOrbitMean_exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualOrbitMean_shell_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualShell_excludes_ofMeans' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualMeasurementFromMeans source SHA256 7b15ecf65935b43eca506a08654df787075037dd69ae4579f143d2104e58db46
+'XuGap.actualMeasurement_uniform_fromMeans' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualFourierInverseProduct source SHA256 2990899d75e6022f5ef9f32c6786ef6ec62114ca07a6de8fadec491ea95f6b4a
+'XuGap.actualInverseKernel_transform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualInverseKernel_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualFourier_inverse_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualFourier_inverse_product_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualCenteredLowpassRings source SHA256 b043334e03c12f2ef8e8c2c5ab29356ce4bc22aea0c9135250e85c0513856591
+'XuGap.actualCentered_lowpass_ofRings' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualOriginalCenteredLowpass source SHA256 ce2abe9a5ecc3df23039fc0e5ee6d033fca4e09f1b16cabb7526a5d1973a6198
+'XuGap.actualOriginal_centeredLowpass' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualCenteredOriginalProduct source SHA256 9269de0f68dc6929892a13f68486505f91b9c289bbdcea87b927f3156f307bb8
+'XuGap.actualMoveCore_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualShiftCore_centeredProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCenteredOriginalProduct_cov' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCenteredOriginalProduct_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCenteredOriginalProduct_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualUncutVariationShift source SHA256 60813900d68153a8405aaeb0c0c4d077e16c90ff2381105a02bded212c9d22f8
+'XuGap.actualUncutVariationOrigin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualUncutVariation_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualUncutVariation_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualUncutVariation_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualOriginalProductRows source SHA256 91764f74389327612558ccce4db23b188d1da981d87158eb2d5f5a5c038e2867
+'XuGap.ActualUltraPreHilbert.actualEvenWindow_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualEvenWindowCore_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualEvenWindowCore_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualEvenWindow_cut_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualOriginalProduct_unCut_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+=== ActualOriginalRowSummation source SHA256 c81c2004e715148fd09e878a270cf5a4e819616897b0ea2ba3597104d211fc8e
+'XuGap.ActualUltraPreHilbert.actualOriginalEvenRow_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualBlock_weighted_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualEvenWindow_wholeColumn' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualOriginalProductBoundFromRows source SHA256 4d770af272608d11349a6538775f3939ed4ea1cda818d7b436da24557618448c
+'XuGap.ActualUltraPreHilbert.actualEvenWindow_idem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualEvenWindowCore_idem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualEvenWindow_weightedInput' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualOriginalProduct_bound_fromRows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+=== ActualOriginalProductFromEq13 source SHA256 cea90a73287049a711b64990ce9e0aca58b843172226cd84f76bc33621e611e0
+'XuGap.ActualUltraPreHilbert.actualOriginalProduct_column_fromEq13' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+=== ActualOriginalScaledVariationBound source SHA256 8365cdce5a9594a0439535eb6ec727b2817b325e8922b1416921194c72cbd64d
+'XuGap.ActualUltraPreHilbert.actualCenteredSquare_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualScaledOddDiff_centeredProduct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualOriginalVariation_bound_fromProducts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+=== ActualOriginalVariationFromEq13 source SHA256 8fe9dd14cd19ce9d2b70cd1b5169fb5f565803c241c2a7e96b9e4e3633e51597
+'XuGap.ActualUltraPreHilbert.actualOriginalScaledVariation_formal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualOriginalVariation_column_fromEq13' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+=== ActualOriginalSpinCovariance source SHA256 e60351aa2eca1db74da4991bb5cc1ac1cb9d8f8947fb50d05ce24ca28427c96c
+'XuGap.actualOriginal_spin_covariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualShiftCore_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualScaledPointSample source SHA256 4163179ac2027d92edce5c857a23907091c43d79c403249cd566514f5ab66c6d
+'XuGap.actualScaleProfile_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualScaleProfile_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualScaleProfile_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualScaledPoint_sample' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualScaledVacuumBound source SHA256 0f7c5bfceab785ed67058de3a031c84b58dfb3f0da04b555558803d219ce841c
+'XuGap.actualScaledVacuum_cut_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualOriginalVacuumMean source SHA256 30946e2a6b4b0c1f21d7d20e3a3c68d54aec47afbffd3b22c5f8212c59c39ef8
+'XuGap.ActualUltraPreHilbert.actualOriginalVacuumNorm_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualOriginalVacuumMean_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualPositiveCompactFrequency source SHA256 e3a06913dda2882d8b6c4099867a0282631977843123d979f63297527799a5a0
+'XuGap.actualSchwartz_temperate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualTransferProfile_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualTransferProfile_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualTransferProfile_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualTransferKernel_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualTransferKernel_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPositiveRaw_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPositiveRaw_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPositiveRaw_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPositiveMass_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPositiveFreq_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPositiveWeight_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPositiveWeight_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPositiveWeight_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPositiveWeight_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPositiveWeight_L1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPositiveFreq_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualPositiveFrequencyMeasure source SHA256 10eef882b79fff04153d67ead0ed910b794c9b9b8592e450a48232dde1810549
+'XuGap.actualPositiveDensity_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPositiveKernel_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPositiveFrequencyMeasure_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPositiveFrequencyMeasure_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualBroadWeightFromPositive source SHA256 bc725978a141f14a03655a7d5c7fc842f8a8a516fc025962b81bf20e8f151429
+'XuGap.actualBroadWeight_rescale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualBroadWeight_bound_fromPositive' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualOriginalLocalLinearWard source SHA256 58ca2cab99b2f82b2dd9cace5a1491be4bc247c09dfecb2b44322894d3787bc2
+'XuGap.actualParitySign_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualLocalLinearRow_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualLocalLinear_centeredWard' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualOriginalLocalRoster source SHA256 5c3c4036f3e8762ab14a488295041e45fc5d42bfe90b4e6c94167100162432be
+'XuGap.actualOriginalLocalRoster_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualOriginalWardSpanClosure source SHA256 ea84a7feef316000e73ebfa2939c5054fd3ad306c6a850fe8b1db21b511b49de
+'XuGap.actualGradedDiff_twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualLocalWard_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualLocalWard_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualScaledOriginalLocalRoster source SHA256 dacebc148e72af20942ad91192ae72f4c64482665c22346f23e86a6bf3ac7f58
+'XuGap.actualScaleProfile_support_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualScaledSmear_localRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualScaledOriginalLocalRoster' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualOriginalLowpassFromRows source SHA256 45841a8966da20bfb884ed61af6fbdc66d0d46af79a2201a1942b5607e3fdc68
+'XuGap.ActualUltraPreHilbert.actualOriginalCenteredCut_exists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualOriginalLowpass_fromEq13' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualNativeOrbitSquareIntegrable source SHA256 77dfbc2c078b09525d8652fd9e3bfb4bb9ca955f7b13e752b52f6461b25d76f8
+'XuGap.ActualUltraPreHilbert.actualNativeOrbit_field_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualNativeOrbit_square_integrable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+=== ActualOriginalVacuumFromEq11 source SHA256 b7f382f6b5b3387eb31fe3449466e356756308121808615ecf1f9c285a923e03
+'XuGap.ActualUltraPreHilbert.actualOriginalVacuum_zero_fromRows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualOriginalVacuum_zero_fromPoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+=== ActualOriginalColumnTailFromRows source SHA256 64cd237d9c8924b0c8e7121016f77dc3299211778a131f1b421350af001b60dd
+'XuGap.ActualUltraPreHilbert.actualOriginalColumn_tail_fromRows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+=== ActualOriginalSquareMeasure source SHA256 5e5d6d3f53af3b3c216f64384dfc4a27d581db2394d6a51277ef8e5b12854a6c
+'XuGap.actualOriginalSquare_moving_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualOriginalSquare_measure_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualOriginalSquareMeanEventual source SHA256 f50128516675a8422dc781e9329c67dc117076122736da4642e59d5c7b881d86
+'XuGap.ActualUltraPreHilbert.actualOriginalSquareMean_eventual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+=== ActualNativeEffectFromOriginalEq15 source SHA256 82f7269889c7ec1f9e03330499af5f0837a94099e82c4ae0c16e40a6b44023f8
+'XuGap.ActualUltraPreHilbert.actualOriginalNativeField_formal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualNativeEffect_positive_fromOriginal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+=== ActualNativePositiveBroadMean source SHA256 916cadaf8f26a6c948f336491e6e959ddae1d4572e22919b0fb4c3d1add0edc7
+'XuGap.actualPositiveSpatialMatrix_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualNativePositiveBroadMean' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualOriginalFieldPolyRows source SHA256 8199dafaaca270392b091cbd495dba13d1f54ee790f92d11f571ec153470659f
+'XuGap.ActualUltraPreHilbert.actualOriginalColumn_poly_fromRows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualEvenWindow_half_resolution' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualPhysicalBand_low_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualOriginalFieldPBound source SHA256 b53843c3a1d920836a7a85a94751dbc6ae1fdd7e7d856257d851439a8a53e11e
+'XuGap.ActualUltraPreHilbert.actualOriginalField_p_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualOriginalTranslationP source SHA256 fbb92f52e2be009bebd626bd011bd8fe95fa639b7935d7f5a15c20f6f7f3ca31
+'XuGap.actualOriginalBand_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualOriginalTranslation_p' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualOriginalTranslation_p_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualVacuumCenteredSquareConstant source SHA256 37d9b883202aeac970c73be90ac7cfeaec8e2e4d6c71458944919ef0d4e684f5
+'XuGap.actualVacuumCenteredSquare_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualNativeEq15SameSource source SHA256 7bb263ba14d7c1b03ee16a84485673de8405076dcacb8702fc09682f21781e9d
+'XuGap.ActualUltraPreHilbert.actualNativeEq15_positive_sameSource' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+=== ActualEffectUniformPositiveKernel source SHA256 a4b6647a6a66e7582957f86450480662766d395c35704e25106f97f486773229
+'XuGap.actualEffect_uniform_fromPositiveKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualPositiveProfileMeasureEq source SHA256 83d2bd237f61470f3feed67b3c0b044c209ca7189bf6a680976b301d8bdf6893
+'XuGap.actualProfileMeasure_eqPositive' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualOriginalSquareGraphFromRows source SHA256 5969cd89a2f9595483cd587b2388346aad7e52359d57a5db8526175815a8e97e
+'XuGap.ActualUltraPreHilbert.actualOriginalFieldOrbit_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualOriginalSquare_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualOriginalSquare_graph_fromRows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+=== ActualNativeEq15ScaledRead source SHA256 561e6a6b89a7eafcb2875b5ef75aa309a81508188f7d8731f31e85cc8a9e85c9
+'XuGap.actualScaledSmear_formal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualScaledRead_formal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualNativeEq15_scaledRead' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualSameCoreEffectUniformPositive source SHA256 8d9f089684f18a41c28c066e930e45396c89dd86a711e9483df8840558a01c6b
+'XuGap.actualSameCoreEffect_uniformPositive' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualOriginalLocalPairFromEq15 source SHA256 fb4baadae3423713be388c51c63d50ecc395a487eac51334b33cfec48b9a2176
+'XuGap.ActualUltraPreHilbert.actualOriginalEq15_eventual_sameSource' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualOriginalLocalPair_fromEq15' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+=== ActualOriginalRawEvenColumns source SHA256 e728904f5dfdf98250131f8809d65f59e747e7a132f3c09bbd03c67c0ccd10eb
+'XuGap.ActualUltraPreHilbert.actualOriginalColumn_poly_fromRawEven' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualOriginalColumn_tail_fromRawEven' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+=== ActualOriginalRowModelFromRaw source SHA256 cf2bd9cd132568b53b19684f1a14c87da836e9fe3a7ea8e604ad1b47dfd7a4fb
+'XuGap.ActualUltraPreHilbert.actualRawEq13_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualOriginalColumnBounds_fromRawEq13' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualOriginalRawWindow_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualOriginalLocalPairScaledReadFromRaw source SHA256 52540456814a6872ee8aa2f2b1a850ab0ea1bafbed6f4b876c0642ef05e69844
+'XuGap.ActualUltraPreHilbert.actualOriginalLocalPair_scaledRead_fromRaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

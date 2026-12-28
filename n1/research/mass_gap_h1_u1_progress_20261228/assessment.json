@@ -4,8 +4,8 @@
   "diagnostic_only": true,
   "systems": {
     "H1": {
-      "graded": 67.5,
-      "graded_exact": "135/2",
+      "graded": 69.0,
+      "graded_exact": "69",
       "closed_atomic_weight": 20,
       "atoms": 19,
       "complete_atoms": 4,
@@ -570,19 +570,49 @@
             "H1.E2",
             "H1.E3"
           ],
-          "grade": "1/4",
-          "basis": "Typed conditional gap surface exists, but H1 official composition is not yet accepted.",
-          "remaining": "Complete and freeze one composed H1 statement, close all input edges, trust-zero replay and independent acceptance.",
+          "grade": "1/2",
+          "basis": "On a common sector the checked conditional theorems take the vacuum value or obtain it by magnetic comparison, construct the two families of finite probes, derive the ordered displacement and spatial initial identity, and return a full-sector vacuum projection and an invariant mass bound with one threshold. The independent replay audit covers 1385 modules and 6604 axiom reports at trust zero. This is a substantial conditional composition with extra hypotheses.",
+          "remaining": "Derive the remaining common field, locality, Wilson, weighted and measurement inputs from the declared continuum assumptions, close all upstream edges and obtain official H1 acceptance.",
           "evidence": [
             {
-              "path": "n1/research/mass_gap_formal_20261227/XuGap/GapFromCollisionTensors.lean",
-              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
-              "blob_sha": "46ea3d8f88d1c2da5603f9a645e9d4c09101a1a1"
+              "path": "n1/research/overlap_adjoint_20261205/FieldMatch/MultipletGap.lean",
+              "commit": "16336316686e2573d2379c21f038cb0b00776bcd",
+              "blob_sha": "9e2757822327edf937cadbc07a60ef2c9cc22786"
             },
             {
-              "path": "n1/research/mass_gap_formal_20261227/COMPLETION.md",
-              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
-              "blob_sha": "5aa97dcd67beba39d6b49ddc21175f3de30b691b"
+              "path": "n1/research/overlap_adjoint_20261205/FieldMatch/SpatialGap.lean",
+              "commit": "16336316686e2573d2379c21f038cb0b00776bcd",
+              "blob_sha": "3bb84b3f832b6d29e9d56aeef18e4f2e7472a2c5"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/FieldMatch/ArcProbe.lean",
+              "commit": "16336316686e2573d2379c21f038cb0b00776bcd",
+              "blob_sha": "906fc2fbf38e45f42d6a6f25134d0a37528b0d91"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/FieldMatch/ArcExpansion.lean",
+              "commit": "16336316686e2573d2379c21f038cb0b00776bcd",
+              "blob_sha": "4c6196c2495da8f7cebdb773f6d5d908927084ef"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/FieldMatch/StressCompact.lean",
+              "commit": "16336316686e2573d2379c21f038cb0b00776bcd",
+              "blob_sha": "1856d852118daabef6c9370d7ac47a1786905a9e"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/FieldMatch/WeakStart.lean",
+              "commit": "16336316686e2573d2379c21f038cb0b00776bcd",
+              "blob_sha": "ad691b5ebed462bc65740ac3a6f96cc674110512"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/overlap_spatial_fields_dec28.md",
+              "commit": "16336316686e2573d2379c21f038cb0b00776bcd",
+              "blob_sha": "d8ecde0099c8af7ea3235546acb6dd46eee3c78f"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/spatial_fields_review_dec28.md",
+              "commit": "16336316686e2573d2379c21f038cb0b00776bcd",
+              "blob_sha": "4c167c49ba16184ea4ccd1a7734959bb35fc2d63"
             }
           ],
           "open_dependencies": [
@@ -605,8 +635,8 @@
       }
     },
     "U1": {
-      "graded": 47.5,
-      "graded_exact": "95/2",
+      "graded": 48.5,
+      "graded_exact": "97/2",
       "closed_atomic_weight": 5,
       "atoms": 19,
       "complete_atoms": 1,
@@ -1094,19 +1124,49 @@
             "U1.U13",
             "U1.U16"
           ],
-          "grade": "1/4",
-          "basis": "The written xi=xi_P>0 theorem is conditional on shared physical suppliers; formal strict selected-sector realization unresolved.",
-          "remaining": "Close the actual ξ positivity proof on the same vacuum with normalization and order of limits established.",
+          "grade": "1/2",
+          "basis": "The checked implication identifies the unshifted chiral vacuum square with the separated coefficient and proves a strictly positive real lower bound in the same sector using the magnetic comparison, the neutral data and the directional expansion. This reduction preserves the physical normalization and still needs their actual realization.",
+          "remaining": "Supply the normalized multiplet, neutral and magnetic comparison and directional estimates in the selected lattice limit. Identify the same vacuum after cutoff and period limits and prove strict positivity there.",
           "evidence": [
             {
-              "path": "n1/research/mass_gap_20261227/gap_nonvanishing_dec27.md",
-              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
-              "blob_sha": "db9b5c803b8e8a260c570a14ef044d43b34a7564"
+              "path": "n1/research/overlap_adjoint_20261205/FieldMatch/PairVacuum.lean",
+              "commit": "16336316686e2573d2379c21f038cb0b00776bcd",
+              "blob_sha": "1b838ad6ca93ccbf1f5aa30c4563396c9fa2a8f2"
             },
             {
-              "path": "n1/research/overlap_adjoint_20261205/overlap_gap_application_review_dec27.md",
-              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
-              "blob_sha": "ce44264120ebc580c106f699b2015f41bfc1fb22"
+              "path": "n1/research/overlap_adjoint_20261205/FieldMatch/ScalarReading.lean",
+              "commit": "16336316686e2573d2379c21f038cb0b00776bcd",
+              "blob_sha": "c88f2f6b9f319973523181ad9750e25eb346db0c"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/FieldMatch/MagneticReading.lean",
+              "commit": "16336316686e2573d2379c21f038cb0b00776bcd",
+              "blob_sha": "706162e84bd621e2f847e4a60a554507848c907a"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/FieldMatch/MagneticGap.lean",
+              "commit": "16336316686e2573d2379c21f038cb0b00776bcd",
+              "blob_sha": "0203cc67f2467c07fd4962dbab06cbe9da8bf52f"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/FieldMatch/AngularGap.lean",
+              "commit": "16336316686e2573d2379c21f038cb0b00776bcd",
+              "blob_sha": "81021b07ef4b01f8468d78e7c95f580761ee71ee"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/FieldMatch/SpatialGap.lean",
+              "commit": "16336316686e2573d2379c21f038cb0b00776bcd",
+              "blob_sha": "3bb84b3f832b6d29e9d56aeef18e4f2e7472a2c5"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/overlap_spatial_fields_dec28.md",
+              "commit": "16336316686e2573d2379c21f038cb0b00776bcd",
+              "blob_sha": "d8ecde0099c8af7ea3235546acb6dd46eee3c78f"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/spatial_fields_review_dec28.md",
+              "commit": "16336316686e2573d2379c21f038cb0b00776bcd",
+              "blob_sha": "4c167c49ba16184ea4ccd1a7734959bb35fc2d63"
             }
           ],
           "open_dependencies": [

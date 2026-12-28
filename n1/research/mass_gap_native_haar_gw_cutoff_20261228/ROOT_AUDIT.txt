@@ -1,0 +1,40 @@
+START ActualNativeHaarMatrix
+'XuGap.ActualNativeHaarMatrix.coeff_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeHaarMatrix.matrix_involution_delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeHaarMatrix.matrix_coeff_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeHaarMatrix.matrix_involution_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS ActualNativeHaarMatrix 9647f5e1886c3de047572faa54a2e3b9b62ef4c990112acbca23d3c7b52414c7  XuGap/ActualNativeHaarMatrix.lean
+START ActualNativeHaarReality
+'XuGap.ActualNativeHaarReality.coeff_conj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeHaarReality.mFourier_neg_argument' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeHaarReality.coeff_neg_argument' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeHaarReality.coeff_reality' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS ActualNativeHaarReality 323bb30acc04a8fd6d50c50e592bea2dee12d6cc41273de0b4e4c16582df9524  XuGap/ActualNativeHaarReality.lean
+START NativeGWIndex947
+'XuGap.NativeGWIndex947.negative_occupied_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeGWIndex947.total_kernel_when_minus_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeGWIndex947.full_kernel_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeGWIndex947.total_kernel_when_plus_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeGWIndex947.nativeHalf_ker_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeGWIndex947.reflection_neg_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeGWIndex947.plus_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeGWIndex947.minus_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeGWIndex947.chiral_kernel_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeGWIndex947.positive_occupied_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS NativeGWIndex947 403492b3601498b77e8177e0c9514448b72d6beb6e229363d274b8b3343a8a66  XuGap/NativeGWIndex947.lean
+START ActualNativeOrthantScalar
+'XuGap.ActualNativeOrthantScalar.sliceDen_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeOrthantScalar.sliceDen_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeOrthantScalar.halfAxis_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeOrthantScalar.halfAxis_antitone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeOrthantScalar.stereographic_inner_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS ActualNativeOrthantScalar dc8b1463d6aaaba902fc7c390b0c30a5e19c1fc9665daad803d94e42ae074635  XuGap/ActualNativeOrthantScalar.lean
+START ActualNativeOrthantPairs
+'XuGap.ActualNativeOrthantPairs.alias_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeOrthantPairs.alias_disjoint_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeOrthantPairs.alias_disjoint_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeOrthantPairs.centered_pair_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS ActualNativeOrthantPairs 70a699c44d095aa4764370b24e507c644be82045b259568b84cdfa29828029bd  XuGap/ActualNativeOrthantPairs.lean
+START ActualNativeCutoffJet
+'XuGap.ActualNativeCutoffJet.operator_cutoff_jet_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS ActualNativeCutoffJet da3d27335a1f175b0edbd7636c14ab60f85a4ce8cc99fe938f6faa5013cff462  XuGap/ActualNativeCutoffJet.lean

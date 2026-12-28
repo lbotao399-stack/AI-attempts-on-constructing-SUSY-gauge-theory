@@ -1,0 +1,324 @@
+[
+  {
+    "file": "ActualNativeStripContour.lean",
+    "folder": "mass_gap_native_ap_complex_strip_20261228",
+    "blob": "4e35a46dd373cd9f4add4289296fa5661c10784d",
+    "sha256": "d827a1a5ee945929904d529abe6b00791cc05c54eef715b470ddd6f38c01601b",
+    "audits": 4
+  },
+  {
+    "file": "ActualNativeTorusContour.lean",
+    "folder": "mass_gap_native_ap_complex_strip_20261228",
+    "blob": "321c615f78c1db96c97d80d0cf0bff002335d0e3",
+    "sha256": "1291a4014fda4e88268b36570bdf4a42094ac9763bd49f8a1c0c4c32deaf214e",
+    "audits": 4
+  },
+  {
+    "file": "ActualNativeTorusLift.lean",
+    "folder": null,
+    "blob": "2a20f4b1e518ac3605694c6fd794a458a10e9a83",
+    "sha256": "7bb80d26d2f73f16a5f51966f0170e0ff9379c4081323d6940f456dbc96d5c6d",
+    "audits": 6
+  },
+  {
+    "file": "ActualNativeActualContour.lean",
+    "folder": null,
+    "blob": "cabbd936d91127e84924a0a10a5b01da0d8b0a47",
+    "sha256": "f55cc17a02e02a445ade96d6e4402bd56476cc0ceda045318c27d0d2e807d9f7",
+    "audits": 12
+  },
+  {
+    "file": "NativeOverlapGradientSymbol947.lean",
+    "folder": "mass_gap_native_free_gradient_20261228",
+    "blob": "325ffcb3e545d724ad608d89731b70af8c0f5bb5",
+    "sha256": "79a2035b6cfff7e9f4fc60f8ed216851b6e97d7f470f13bcb5961169ddbcfcdd",
+    "audits": 4
+  },
+  {
+    "file": "NativeSmoothBandAlias947.lean",
+    "folder": "mass_gap_native_smooth_band_gradient_20261228",
+    "blob": "130731949f907a9ac9b254660a4d5d72ecd163b3",
+    "sha256": "4008fd07c1debe0a32d28841e09da44e38c54459550d9a9597c4822953c16490",
+    "audits": 5
+  },
+  {
+    "file": "ActualNativeComplexAlias.lean",
+    "folder": "mass_gap_native_ap_complex_strip_20261228",
+    "blob": "a5b3d3889858905bc16e7571c3a4df99ed20cc43",
+    "sha256": "9c1c1ee03a3b0d4e64d5e9bfad8e866da12005a2bf7a553af36685cf41ae6ad8",
+    "audits": 9
+  },
+  {
+    "file": "ActualNativeStripSeparation.lean",
+    "folder": "mass_gap_native_ap_complex_strip_20261228",
+    "blob": "f58ce950dddc2045bc61e73fea4410d08c20f672",
+    "sha256": "85265f3629c256b66c64efbbf214cf7d4d5d0c71fc8533ba2ee2f910ec1fe49f",
+    "audits": 10
+  },
+  {
+    "file": "ActualNativeComplexWilson.lean",
+    "folder": "mass_gap_native_ap_complex_wilson_cone_20261228",
+    "blob": "f2dd49037a22712f94bbfd0b473d8c82932dc386",
+    "sha256": "25d4ffa7fe90944c23ea2dd28c5e9e9b4522a220b7a4e6f821120d6933c79c88",
+    "audits": 11
+  },
+  {
+    "file": "ActualNativeWilsonScaledDenominator.lean",
+    "folder": "mass_gap_native_ap_complex_wilson_cone_20261228",
+    "blob": "070d4ed5f32a580a3088abc3e28291e631613e6d",
+    "sha256": "a00272ca60d1f0205917e329caf40da06fa6f0324c94e59c99e80d448facac4e",
+    "audits": 9
+  },
+  {
+    "file": "NativeSmoothBandRealDenom947.lean",
+    "folder": "mass_gap_native_smooth_band_gradient_20261228",
+    "blob": "54fd5ac8c8644c788e99dc96a3cfa418b56c39a6",
+    "sha256": "43af2707836794223dd27abf1bdc6de01fc3ffbf2c20dd4fa3e797ae8a841763",
+    "audits": 5
+  },
+  {
+    "file": "ActualNativeComplexCone.lean",
+    "folder": "mass_gap_native_ap_complex_wilson_cone_20261228",
+    "blob": "a4c8208903477512e435b511b1e7da934cb77a39",
+    "sha256": "baf21a0bda77b781fe8685f66389d5850d9da8bd0a90ecb0fd86168de848371f",
+    "audits": 7
+  },
+  {
+    "file": "NativeSmoothBandAliasSum947.lean",
+    "folder": "mass_gap_native_smooth_band_gradient_20261228",
+    "blob": "1ec1cb43a6baad4750a0b60861aadb4721c16fe4",
+    "sha256": "6786105ecd71c8ed0a86023bd62042c1913929db3b82a245f7ce59a13550a795",
+    "audits": 6
+  },
+  {
+    "file": "ActualNativeComplexAliasSum.lean",
+    "folder": "mass_gap_native_complex_strip_20261228",
+    "blob": "c27439f783acb470ba2b0a7e9eceee1fb0e5599a",
+    "sha256": "bd22b3bf604d7309c842b9fde6601c23d6377a2bfd8232f90b9dc6fb830a42df",
+    "audits": 7
+  },
+  {
+    "file": "NativeSmoothBandVector947.lean",
+    "folder": "mass_gap_native_smooth_band_gradient_20261228",
+    "blob": "75fd1af322d933c312ae8c5ba654f601e36f0ab2",
+    "sha256": "a9f15beaa36262103da67d701814ebe448d34d7bf65e5c820a86aef8a69f58ad",
+    "audits": 3
+  },
+  {
+    "file": "MagneticSpin947.lean",
+    "folder": "mass_gap_magnetic_reference_20261228",
+    "blob": "e8e3ab0a2c992b11c668557b25dcdf357856fef6",
+    "sha256": "2096243aadcf8b871946cc80df31fe3f1ebd5f531515cc6ec60507b18387a4af",
+    "audits": 11
+  },
+  {
+    "file": "MagneticDiracSpinEnergy947.lean",
+    "folder": "mass_gap_magnetic_four_dimensional_20261228",
+    "blob": "8add41952a1f70ebfb641bfc036de01033a8409c",
+    "sha256": "945c30afddae3b53aaccefddb32bef93fedfc0036dda9f72961bed5eec87e8a1",
+    "audits": 3
+  },
+  {
+    "file": "MagneticGammaHermitian947.lean",
+    "folder": "mass_gap_magnetic_four_dimensional_20261228",
+    "blob": "8ac5a0321092c033a0c94d0eeb1a15ac6f63b3f6",
+    "sha256": "f9cf0c0f6422f2f7edd4de4827d0aab1203a7010627ef3dfdb881c8f5e09fd87",
+    "audits": 7
+  },
+  {
+    "file": "NativeOverlapSpinSymbol947.lean",
+    "folder": "mass_gap_native_free_gradient_20261228",
+    "blob": "2cdad533e7d7080d147c03c5380600f6ba460c38",
+    "sha256": "9c2158cc7a5b6a5fb4c1be62dec81b211e3203de775339f27b00b7a9938a816e",
+    "audits": 4
+  },
+  {
+    "file": "NativeSmoothBandSpin947.lean",
+    "folder": "mass_gap_native_smooth_band_gradient_20261228",
+    "blob": "13b37c4c888fc843fd5d0b739263247cd33063c8",
+    "sha256": "6b04365d559806e9e2c3da3e5facb856d3122066417178a5c46d5dafdd9f4cd1",
+    "audits": 5
+  },
+  {
+    "file": "NativeActualSmoothBand947.lean",
+    "folder": "mass_gap_native_smooth_band_gradient_20261228",
+    "blob": "c6a89f54001e9ddba5f9c25cd9eb72537cc31c77",
+    "sha256": "9fbb14b1c9770b7975505101800018300a2b8fdd8bdffd045006da03b75e003b",
+    "audits": 3
+  },
+  {
+    "file": "NativeSmoothBandDirichlet947.lean",
+    "folder": "mass_gap_native_smooth_band_origin_20261228",
+    "blob": "aa9784db3b7fee45214202d61701958fb4fb68fb",
+    "sha256": "4e95a559740d217f0e5aef31c5d5d0822b06e38e6850c9888f05be1d1635431c",
+    "audits": 4
+  },
+  {
+    "file": "NativeSmoothBandRegular947.lean",
+    "folder": "mass_gap_native_smooth_band_origin_20261228",
+    "blob": "e0e4cd158b17a3a7678116bf15ce4556a70cf443",
+    "sha256": "0790798af0faa2042320789e2f3b647491473cd8ffc5a9542c02820b4627f523",
+    "audits": 12
+  },
+  {
+    "file": "NativeSmoothBandPrincipal947.lean",
+    "folder": "mass_gap_native_smooth_band_origin_20261228",
+    "blob": "4d0f5a7f8ca03b71bf406c56397d00090a2e52c9",
+    "sha256": "f201c488f80c111beb0435bea0d24aa3ca92c272a33ec90e8f8f208710fd4b7d",
+    "audits": 13
+  },
+  {
+    "file": "NativeSmoothBandNonprincipal947.lean",
+    "folder": "mass_gap_native_smooth_band_origin_20261228",
+    "blob": "88a71d87a67caeb15ee6a7e81e43d19b74fb0efe",
+    "sha256": "d0038ead3ca1a5fe4242e87db995db058de19e0bb72c02c370fe5269d348c2ec",
+    "audits": 8
+  },
+  {
+    "file": "NativeSmoothBandFilled947.lean",
+    "folder": "mass_gap_native_smooth_band_origin_20261228",
+    "blob": "2da0a43842e33bdad0b1a2005d57faa620febca7",
+    "sha256": "659409d8459d80e263da67b9002775b5be87f90db45443f4e8d8e4bbf9732492",
+    "audits": 6
+  },
+  {
+    "file": "ActualNativeComplexFilled.lean",
+    "folder": "mass_gap_native_complex_strip_20261228",
+    "blob": "bb193731c4f24333e67b04b67242369d17e9464b",
+    "sha256": "b3fa191a2995fdb3ace94974b2520c7d62acb6b8992f688fbcfb6f9799eec228",
+    "audits": 11
+  },
+  {
+    "file": "ActualNativePrincipalFill.lean",
+    "folder": "mass_gap_native_complex_strip_20261228",
+    "blob": "e33108e10da5f25dcbf27e1275beb82a4c4c6b8e",
+    "sha256": "58eabd75886207160a3838865fe3fc626403490183a76c6027c7d5a09aae287c",
+    "audits": 4
+  },
+  {
+    "file": "ActualNativeComplexPrincipalLocal.lean",
+    "folder": "mass_gap_native_complex_strip_20261228",
+    "blob": "27b46edf2207b42725c6805c2253e83750cf065a",
+    "sha256": "6dc69b37e1e7468ae5a6705eb0b7fa0959b1ba306bc3a53ac7a41c70f48416bc",
+    "audits": 13
+  },
+  {
+    "file": "ActualNativeComplexPeriod.lean",
+    "folder": "mass_gap_native_complex_strip_20261228",
+    "blob": "c20373103e085f2eb08206957bbc93cf63985f7e",
+    "sha256": "84b1644197b32792c4c9ab25f8e3da8ecaa1d99c4b784b8c6846c8473f216ab5",
+    "audits": 10
+  },
+  {
+    "file": "ActualNativePuncturedPeriodic.lean",
+    "folder": null,
+    "blob": "025aa1d9cd23de098442e28a8323d7887b83694a",
+    "sha256": "99248bd72a0ad9041f5109e103e257a97e916bbd722a99873e08ffae745c320c",
+    "audits": 4
+  },
+  {
+    "file": "ActualNativeComplexAway.lean",
+    "folder": null,
+    "blob": "682a2f4374e6eaeb28ebb2866fb984fb37065e27",
+    "sha256": "18bc5cb2afae10f9b9283572ac5a4e63e654c378427aafaa77de067afe96c83d",
+    "audits": 8
+  },
+  {
+    "file": "ActualNativeComplexHolomorphic.lean",
+    "folder": null,
+    "blob": "34dd892d5c7c088660a5ced903bd039c2193fad4",
+    "sha256": "2c9c44aa8e00c256f2e1a8431fd40363e3f3aa5c585af72a0bb32ff2e085d165",
+    "audits": 7
+  },
+  {
+    "file": "ActualNativeCenteredReduction.lean",
+    "folder": null,
+    "blob": "83689319560dee7fecd675dbaee6bf8cab7e6840",
+    "sha256": "2bbaa073c01d4c4814a3e23b69d990e2441147036744d42cd87d46ee34f263fb",
+    "audits": 7
+  },
+  {
+    "file": "ActualNativeAwaySlice.lean",
+    "folder": null,
+    "blob": "ecf9a17417dc158f2e05be80c1d7ea45525c6427",
+    "sha256": "c0c08965751dacfe9330813d5a68a9fda0bf893ccef829a4baff632a54b05df7",
+    "audits": 7
+  },
+  {
+    "file": "ActualNativeGraphScalar.lean",
+    "folder": "mass_gap_native_complex_strip_20261228",
+    "blob": "99027b6c240d46f0d4d9d3b517ff0c263b7564bc",
+    "sha256": "4ac56c51b11c20748421ebccd17c529beabaf46de95af7eff7757801e4a2993c",
+    "audits": 2
+  },
+  {
+    "file": "ActualNativeAwayVariation.lean",
+    "folder": null,
+    "blob": "f0292aed06496ca8a964d8fa24866ec9f8e3f1b4",
+    "sha256": "5df0035568535b405c8d8ed2201f6728fc50c0aa09b770c5812d9d318ba8633c",
+    "audits": 6
+  },
+  {
+    "file": "ActualNativeComplexOperator.lean",
+    "folder": null,
+    "blob": "050da0a6f180e7369e2971eb5fc578454cfbb920",
+    "sha256": "f870e68ecfe862027dcc468b39f109f5841583ebd8b9a163a4b7b3fe8c501f6a",
+    "audits": 6
+  },
+  {
+    "file": "ActualNativeFilledHolomorphic.lean",
+    "folder": null,
+    "blob": "415dd62b89ebab90ae277b5517831c9a64b0141a",
+    "sha256": "4b47733b337544b470803b9c59a96a0ffb200a8767414f5822438b8464c3cd61",
+    "audits": 7
+  },
+  {
+    "file": "ActualNativeGlobalBand.lean",
+    "folder": null,
+    "blob": "5f3d0cbdc022ac85a9e0c6a5dfd51cacc68766e0",
+    "sha256": "4c12c0f068c42308f2768cacd6a0d84f491e0fbab36ec76c8fc88d225d4eceb8",
+    "audits": 10
+  },
+  {
+    "file": "ActualNativeComplexJoint.lean",
+    "folder": null,
+    "blob": "f299f97d77585036f2efe1cb65710cf72d620089",
+    "sha256": "6a0fc7763b9e966c74b39583c0069af872cdc6fc10733763ec0276b98bd40d8b",
+    "audits": 10
+  },
+  {
+    "file": "ActualNativeGlobalCenter.lean",
+    "folder": null,
+    "blob": "730e2fbb11f56c0600e7b276705a0066376296fa",
+    "sha256": "0c71984496acc02687e856214f31d74862dedfb2a3288a1b00628e804bc058a0",
+    "audits": 6
+  },
+  {
+    "file": "ActualNativeGlobalOperator.lean",
+    "folder": null,
+    "blob": "2958ae5fcf2019bc1a8ae84a09bb6a1115f69a4b",
+    "sha256": "b3ed37a1ea5245d6e5bda97726526fdbfdda42b4c237b68ee38b09487b9e6261",
+    "audits": 9
+  },
+  {
+    "file": "ActualNativeBandHaar.lean",
+    "folder": null,
+    "blob": "04884be863a84393d699396a9e283591e1c1eb47",
+    "sha256": "f6fdad962f7895f608d8f8c83b6e35e456a90ac0db02ad0b6cf7e01b610579e5",
+    "audits": 5
+  },
+  {
+    "file": "ActualMagneticStripMoments.lean",
+    "folder": "mass_gap_native_strip_convolution_20261228",
+    "blob": "6896591faca3dfc237ec898619456932a8fcca17",
+    "sha256": "d0f3de6015e791c059ee4034a67bc8f85c1eb40b121f59ad8e46b7a14ddd1deb",
+    "audits": 6
+  },
+  {
+    "file": "ActualNativeHaarWeights.lean",
+    "folder": null,
+    "blob": "18fef48834795aad4ffd456a47f929b61a802122",
+    "sha256": "bd411645c6afa8dd11de06502526220e2b1dd6ae09235de87e6c487f62eded2c",
+    "audits": 4
+  }
+]
