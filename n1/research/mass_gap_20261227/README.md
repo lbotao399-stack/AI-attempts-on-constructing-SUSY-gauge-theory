@@ -359,3 +359,17 @@ shift, relative estimates and exterior deletion signs. The depth
 threshold can still depend on the period.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 17. Convergent subtractions for the two local primitives, 28 December 2026
+
+[Radial subtraction](gap_radial_subtraction_dec28.md) derives
+the chiral relation on each spatial ray and the segment identity
+by subtracting the radial integrands at fixed local orders.
+The remainder from $0$ to $b$ is at most
+$C_\eta b^{1-\eta}/(1-\eta)$ between energy powers. This
+uses the selected construction, including its cohomology
+calculation. Section 5 gives a sufficient criterion for uniform
+bounds in a family. See the [scope review](gap_radial_subtraction_review_dec28.md)
+and [finite checks](check_gap_radial_subtraction_dec28.py).
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.

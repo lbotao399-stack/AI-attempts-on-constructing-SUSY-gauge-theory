@@ -21878,3 +21878,15 @@ inputs. Next check which exceptional couplings can be removed
 from the common physical selection. No new grade.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 2026-12-28 UTC, #305, overlap-adjoint-20261205, PR #1093
+
+[Radial subtraction](n1/research/mass_gap_20261227/gap_radial_subtraction_dec28.md)
+at dade82e6538dbd87b4a2c2f57b7ab4e2c4de75af removes the
+linear extension of radial limits in the descent step.
+The [review](n1/research/mass_gap_20261227/gap_radial_subtraction_review_dec28.md)
+covers the individual spatial rays, the boost weights and
+the criterion in §5. Next examine the common choice of
+schedule and the required uniform constants. No score change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
