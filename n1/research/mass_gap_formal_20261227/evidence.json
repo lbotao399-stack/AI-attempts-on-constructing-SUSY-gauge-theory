@@ -591,7 +591,14 @@
     "XuGap.SectorCoefficient": "f5a7f3d9fc1ac3f3f2d89f323e28b1ec0584acd6",
     "XuGap.CommonChiral": "8181fdd1074fffa573b5f242b94be36ed538b38c",
     "XuGap.UniformPrimitives": "9f869dcbde202099df3240d8e8a361922473399b",
-    "XuGap.CompactThreshold": "a66963042749fde40b1d289856e5b70213f36921"
+    "XuGap.CompactThreshold": "a66963042749fde40b1d289856e5b70213f36921",
+    "XuGap.GaugeCollar": "3e4f021e88ff75388d4a69293199adad3363ea00",
+    "XuGap.BoxHaar": "c440fcacc55572d88fb2103a064b4a6a09544733",
+    "XuGap.AdjointColor": "c33a48166d60faec1a0185b621fc1fcd31d0cd2c",
+    "XuGap.EdgeMatrix": "73da00e9f1d9db33d682003148edd85afba5da15",
+    "XuGap.AdjointShift": "d223e839ecf21ed8c2942fb8487ef0395542409e",
+    "XuGap.PauliAlgebra": "4bbaab0c6414dc1404e3fa2d2e67b3b044c093e8",
+    "XuGap.OverlapSpin": "b0ff28d1b6476317ac3b8e7783d326c7b1f78b5f"
   },
   "evidence": {
     "A3": [

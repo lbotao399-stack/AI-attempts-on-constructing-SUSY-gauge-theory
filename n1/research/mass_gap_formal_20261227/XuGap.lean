@@ -35,3 +35,10 @@ import XuGap.SpinCurl
 import XuGap.CommonChiral
 import XuGap.UniformPrimitives
 import XuGap.CompactThreshold
+import XuGap.GaugeCollar
+import XuGap.BoxHaar
+import XuGap.AdjointColor
+import XuGap.EdgeMatrix
+import XuGap.AdjointShift
+import XuGap.PauliAlgebra
+import XuGap.OverlapSpin
