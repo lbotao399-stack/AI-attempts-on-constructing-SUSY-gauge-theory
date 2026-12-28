@@ -45,6 +45,8 @@ At the logarithmic Wilson coupling [bulk pressure](simple_pressure.md) gives a c
 
 ### What the BV equations test
 
+[Physical master equation](simple_bv.md) derives the global ghost law from the interacting enclosing currents for the simple groups, conditional on the same limit. It keeps numerical and higher contacts. [Finite source actions](finite_source_bv.md) encode arbitrarily specified orders in finite-dimensional quantum master equations, and give a separate trace prescription on the original sources. See the [polynomial implementation](source_jets.py) and [nonlinear test](check_source_jets.py).
+
 [Centered BV](centered_bv.md) gives the nilpotent operator of order three, the shifted superpotential and Yukawa terms, the explicit action of the global ghosts and an [exact elimination test](check_centered_bv.py). [Several equations](equation_products.md) constructs simultaneous subtractions for independently marked equation insertions and the six fitted breaking remainders. It gives their conditional variation estimates at fixed observing levels with all the coincident terms in the prescription.
 
 [Off-shell auxiliaries](off_shell.md) transfer the full master defect and eliminate auxiliary equation sources by a finite shift, including at Pfaffian zeros. [Strict source equation](off_shell_sources.md) keeps the white fields on the full Wick hierarchy of the weak sequences. [White-field transfer](white_transfer.md) gives the induced higher contacts and the open square on physical labels.
