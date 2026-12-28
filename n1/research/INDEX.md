@@ -80,6 +80,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_magnetic_two_plane_20261228`](mass_gap_magnetic_two_plane_20261228) | 10 | Actual smooth magnetic two-plane gap (original Haar rectangle) |  |
 | [`n1/research/mass_gap_magnetic_weak_core_20261228`](mass_gap_magnetic_weak_core_20261228) | 7 | Magnetic weak Gaussian kernel and maximal annihilator gap |  |
 | [`n1/research/mass_gap_native_ap_complex_strip_20261228`](mass_gap_native_ap_complex_strip_20261228) | 6 | Actual native complex alias estimates and torus Fourier contour bounds |  |
+| [`n1/research/mass_gap_native_ap_complex_wilson_cone_20261228`](mass_gap_native_ap_complex_wilson_cone_20261228) | 5 | Actual Wilson complex branch, scaled quadratic denominator and conical lower bound |  |
 | [`n1/research/mass_gap_native_ap_torus_moments_20261228`](mass_gap_native_ap_torus_moments_20261228) | 5 | Native A/P torus Fourier first moments and auxiliary scalar budget |  |
 | [`n1/research/mass_gap_native_auxiliary_frame_20261228`](mass_gap_native_auxiliary_frame_20261228) | 9 | Actual native auxiliary common-lift frame, Fourier moments and scalar budget |  |
 | [`n1/research/mass_gap_native_band_pair_20261228`](mass_gap_native_band_pair_20261228) | 8 | Native magnetic Band/Pair quantitative helpers |  |
