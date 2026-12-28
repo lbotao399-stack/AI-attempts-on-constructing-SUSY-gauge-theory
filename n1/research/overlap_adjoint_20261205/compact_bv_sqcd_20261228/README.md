@@ -1,8 +1,62 @@
-# Compact gauge groups, a flat-direction obstruction in SQCD and BV with rigid ghosts
+# Compact groups, SQCD and BV with the global SUSY ghost
 
-Research continuation of [#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), task `overlap-adjoint-20261205`, following the [BV proposal](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-8143826656).
-Human operator Li Botao. OpenAI Codex GPT-6, 28 December 2026.
-Input [main bfb7a921](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/bfb7a921d0057696512c8b93a2c8dcc48c003eb8).
-Work branch `work/305-compact-bv-sqcd-20261228`. Files in `n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228`.
+Continuation of [#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), task `overlap-adjoint-20261205`, following the [BV proposal](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-8143826656). Human operator Li Botao. OpenAI Codex GPT-6, 28 December 2026 UTC. Author-side work for review. No grade, independent review or change of the [acceptance criteria](../../../milestones/catalog.md) is claimed.
 
-The reference is the massless adjoint-overlap route with four antiperiodic spin axes. The extensions to other groups and matter are separate research models. The first missing finite estimate there is control of the actual partition function with squark flat directions and Yukawa mixing. For the reference E07.2, E08.2, E10.2 and E12.2 the first missing estimate is uniform control of **separately marked** microscopic contacts after the common physical subtractions. The criteria in the [catalog](../../../milestones/catalog.md) stay fixed. No grade or independent review is claimed.
+**What survives a change of group?** The finite one-gluino measure extends to any compact Lie group. The gauge and chiral Ward calculations can be performed directly on this measure, including at fermion zero modes. At nonzero spacing the SUSY identity has an explicit breaking. A global commuting spinor ghost records the breaking, its square and the contacts that have to agree across insertions. The algebra does not itself supply bounds on their continuum limits.
+
+**What changes with squarks?** Even at fixed spacing, removing a mass from the most direct vectorlike action can make the normalization infinite. In the convention below a complex scalar in a real color module of dimension $n$, with maximal real orbit dimension $k$, gives an escape factor $t^{-(n-k)}$ at soft squared mass $t\downarrow0$ in the undeformed model. For $SU(3)$ with two fundamental pairs the exponent is four. There are distinct options for constructing a finite integral. A boundary phase can leave the bulk action and Yukawa coefficient unchanged, a supersymmetric mass changes the spectrum, and a confining superpotential changes the theory. These choices have different limits.
+
+**How far does this go?** Separate statements below treat finite interacting integrals, fixed-box asymptotics, four-space limits with zero interaction, and extensions conditional on the repository's interacting estimates. There is no general interacting four-dimensional SQCD existence theorem here. In particular localization at each fixed box is insufficient for the logarithmic interacting sequence. The reference throughout is the massless adjoint half-overlap route with periodic links, supported gauge weight, four antiperiodic spin axes, zero angle and no imposed flux unless explicitly changed.
+
+## Start with one of these calculations
+
+| Goal | Read in order | Scope |
+|---|---|---|
+| Build a model for a new group | [Regulator](regulator.md), [representations](representations.md), [local fields](jets.md) | Finite compact integral, local polynomial bases and exact counts |
+| Work through SQCD, including vacuum normalization | [Flat directions](flat_directions.md), [all real modules](higgs_limit.md), [mesons and baryons](mesons.md) | Fixed spacing, fixed nonzero coupling, small soft mass |
+| Follow the global SUSY ghost | [Gauge and SUSY](bv.md), [matter](matter_bv.md), [local profiles](profiles_bv.md), [R action](rigid_extension.md) | Full weighted finite master defect and the classical continuum master equation |
+| Use the SU(2) construction at other simple groups | [Separated mass condition](simple_ward.md), [occupied spaces](simple_start.md), [fitted history](simple_flow.md), [supercurrent](simple_current.md) | Algebraic tests and conditional interacting estimates with color-dependent constants |
+| Understand the contact problem in #305 | [Local columns](local_ward.md), [transfer proof](local_transfer.md), [nonzero divergence](local_covariance.md), [canonical BV change](local_bv.md) | Conditional interacting SU(2) comparison after explicit subtractions |
+| Get an actual continuum example | [Abelian law](torus.md), [Maxwell charges](maxwell.md), [compact singlets](singlets.md), [matter charges](free_matter.md) | Free limits, including a joint four-space sequence for compact color and paired matter |
+
+### Topology, chiral symmetry and flavor
+
+An anomaly calculation has to use the representations on the same admitted links. [Common index](common_index.md) constructs a shared connection. [Winding](winding.md) gives a cancellation criterion and counterexamples for a collar that only looks small in a single representation. [Center](center.md) gives the phases for central fluxes and combined baryon backgrounds. [Index current](index_current.md) gives a local divergence formula for the density. [Axial Ward](axial_ward.md) and [flavor BV](flavor_bv.md) apply it to the actual chiral columns and interactions. The exact flavor master equation requires the stated anomaly and superpotential conditions.
+
+### Choices for matter and the order of limits
+
+* [A scalar boundary phase](boundary.md) gives a resonance test and the small-phase law. [Bulk alternatives](massless.md) analyze a bounded Yukawa and a stabilizing scalar potential. [Cubic vacua](cubic_vacua.md) gives sufficient confinement tests, examples with singlets and a baryon obstruction, as well as a mass construction.
+* [Matrix integral](matrix.md) and [compact localization](localization.md) keep all flat backgrounds and their logarithmic cases. [Holonomy](holonomy.md) controls resonant matter on the four-space sequence. [Mass trajectory](mass_trajectory.md) separates a unique Fock vacuum from residual constant squark variables. [Ward limit](ward_limit.md) treats the individual microscopic Ward rows on that weak sequence.
+* At a different scaling, $t$ of order $g/N^2$ for side $N$, matter stays coupled to the four constant matrices. See [coupled matrix estimate](coupled_matrix.md) and [coupled box limit](coupled_box.md). These are finite-box asymptotics.
+* [Products](products.md) keeps the sector sum of a central quotient. It gives a conditional interacting extension to certain products with a torus. It gives no general suppression of pure semisimple fluxes.
+
+### What the BV equations test
+
+[Source contraction](sources.md) works at every skew rank and keeps separately tagged contacts. [Gauge resolution](gauge_resolution.md) identifies the sector obstruction for the weighted differential with a flat collar. [Physical states](physical.md) treats the rigid complex on the selected SU(2) reconstruction under the stated inputs. [Holomorphic twist](twist.md) computes a two-letter sector, including SQCD. [The physical dictionary](twist_physical.md) compares both pure arrows to the conditional SU(2) theory. The restricted twist is a diagnostic for the untwisted problem.
+
+For the measured source problem, [rotations](rotations.md) and [shared paths](shared_paths.md) give compact color estimates and a conditional joint total-variation comparison for SU(2). [Three-hit contacts](contacts.md) and [the nearest obstruction](nearest.md) distinguish a bare contact that diverges from a subtracted one. The local-column result above addresses all sixteen columns in its stated stencil and measurement classes. Arbitrary separately marked microscopic terms on the full physical source family require their own bounds.
+
+## Replaying the calculations
+
+Run these commands **in this directory**. The tested environment uses Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0 and SymPy 1.14.0. The replays need no network or GPU. They use two files in the parent research directory, with Git blob checks in [verify.py](verify.py).
+
+```sh
+python3 -I -B verify.py --source-only
+python3 -I -B verify.py jets simple bv interactions
+python3 -I -B verify.py --verbose
+```
+
+The last command discovers all `check_*.py` here and runs them with warnings as errors and single-threaded BLAS. They test finite identities, examples, rational bounds and numerical regressions. They cannot certify an analytic estimate uniform in the cutoff or the volume.
+
+A small example for $SU(3)$ uses two flavors for the trace and three for the classical hypersurface.
+
+```sh
+python3 -I -B lie_data.py A2 --weight 1 0 --pairs 2
+python3 -I -B jets.py A2 --through 6 --weight 1 0 --pairs 3 --holomorphic
+```
+
+The first prints $h^\vee=3$, matter index $4$, common scalar charge $-1/2$ and one-loop coefficient $7$. The second counts nine mesons, two baryons and $165$ neutral scalar polynomials at degree six. See [overlap.py](overlap.py) for dense finite matrices, [mesons.py](mesons.py) for the limiting scalar law, [coupled.py](coupled.py) for a coupled small box and [graded.py](graded.py) for the signed algebra used in the checks.
+
+## Inputs and review boundary
+
+Started on [main bfb7a921](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/bfb7a921d0057696512c8b93a2c8dcc48c003eb8). Later proofs identify the input revisions at their point of use, including [cdfde4bc](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/cdfde4bc5c0ececf3963013c70e77f269a17602c) for local columns and [b8782eb1](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/b8782eb193ecc56ccdfa9abe3ed986b3ac96e782) for the simple-color transfer. The work branch is `work/305-compact-bv-sqcd-20261228`, in `n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228`. The interacting estimates use their cited [November manuscript](https://github.com/yang-mills-group/OpenAI-informal-20261115/tree/6ca21d98b4022263fd7f2a3de5b5913b8495ee02) inputs. The first missing estimate for matter was integrability with the actual Yukawa and noncompact flat directions. For the reference E07.2, E08.2, E10.2 and E12.2 it was uniform control of separately marked microscopic contacts after the common physical subtractions. The previous ledger is unchanged.

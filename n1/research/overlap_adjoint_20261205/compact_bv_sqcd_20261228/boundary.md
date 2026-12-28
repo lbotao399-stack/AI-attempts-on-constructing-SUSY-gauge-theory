@@ -4,7 +4,7 @@ There is an alternative to lifting the flat directions with a bulk operator. Kee
 $$
                        e^{i\theta} W(U_e)\phi_y-\phi_x .                      \tag{1}
 $$
-Use the same phase on all complex scalar components, including both fundamental and dual in SQCD. Keep the original four spin cuts, gauge links, Yukawa terms, overlap and auxiliary pairs. This is a scalar boundary condition. It preserves gauge invariance and the [global R change of variables](regulator.md#A-finite-axial-identity-including-the-Yukawa-interaction) but changes the supersymmetry variation at the seam. We do not assume the common phase is a nonanomalous flavor symmetry of the interacting theory.
+Use the same phase on all complex scalar components, including both fundamental and dual in SQCD. Keep the original four spin cuts, gauge links, Yukawa terms, overlap and auxiliary pairs. This is a scalar boundary condition. It preserves gauge invariance and the [global R change of variables](regulator.md#a-finite-axial-identity-including-the-yukawa-interaction) but changes the supersymmetry variation at the seam. We do not assume the common phase is a nonanomalous flavor symmetry of the interacting theory.
 
 ## 1. Precise claim
 
