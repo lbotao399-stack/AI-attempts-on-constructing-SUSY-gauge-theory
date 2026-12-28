@@ -49,6 +49,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_h1_C1_actual_Baire_adjoint_rows_20261228`](mass_gap_h1_C1_actual_Baire_adjoint_rows_20261228) | 12 | Actual C1 original graph Baire and adjoint row completion |  |
 | [`n1/research/mass_gap_h1_C1_actual_Operators8_catalogue_20261228`](mass_gap_h1_C1_actual_Operators8_catalogue_20261228) | 11 | Actual original C1 Operators8 catalogue |  |
 | [`n1/research/mass_gap_h1_C1_complex_finite_roster_20261228`](mass_gap_h1_C1_complex_finite_roster_20261228) | 12 | H1 C1 original complex source and finite Ward roster |  |
+| [`n1/research/mass_gap_h1_C2_refined_odd_boost_time_row_20261228`](mass_gap_h1_C2_refined_odd_boost_time_row_20261228) | 13 | Actual original Eq4 refined compact odd source, boost crop and time row |  |
 | [`n1/research/mass_gap_h1_actual_d4_read_20261228`](mass_gap_h1_actual_d4_read_20261228) | 11 | Xu-gap actual original source graph and D4 point-read implication |  |
 | [`n1/research/mass_gap_h1_actual_local_pair_graph_spin_20261228`](mass_gap_h1_actual_local_pair_graph_spin_20261228) | 12 | Actual original local pair, spectral graph and real spin charge |  |
 | [`n1/research/mass_gap_h1_actual_measurement_20261228`](mass_gap_h1_actual_measurement_20261228) | 12 | Xu-gap actual noncyclic LocalReading, WardCore and MeasurementOrbit |  |
