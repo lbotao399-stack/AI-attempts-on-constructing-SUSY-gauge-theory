@@ -1,0 +1,17 @@
+START ActualNativeBandKernel
+'XuGap.ActualNativeBandKernel.KOp_weighted_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeBandKernel.basisSpin_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeBandKernel.rankUnit_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeBandKernel.rankUnit_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeBandKernel.KOp_basis_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeBandKernel.KOp_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeBandKernel.KOp_weighted_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS ActualNativeBandKernel 10c8bb42e56d858c8d753a9d8e0f20e8f3b9c04844ba2165f3596badedc269f0  XuGap/ActualNativeBandKernel.lean
+START ActualNativeBandOperatorMoments
+'XuGap.ActualNativeBandOperatorMoments.entryCLM_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeBandOperatorMoments.operator_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeBandOperatorMoments.KOp_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeBandOperatorMoments.KOp_first_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeBandOperatorMoments.KOp_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeBandOperatorMoments.KOp_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS ActualNativeBandOperatorMoments fde42ac1acd07408fde5ae24f77daca62195f8998aa685729b6dcb97800f592b  XuGap/ActualNativeBandOperatorMoments.lean

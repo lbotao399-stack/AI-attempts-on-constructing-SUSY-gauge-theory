@@ -89,9 +89,11 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_native_chart_hessian_20261228`](mass_gap_native_chart_hessian_20261228) | 12 | Explicit periodic 16-chart square partition and genuine smoothed Hessian estimate |  |
 | [`n1/research/mass_gap_native_complex_strip_20261228`](mass_gap_native_complex_strip_20261228) | 9 | Actual native smooth-band complex strip: principal filling, alias bounds and periodicity |  |
 | [`n1/research/mass_gap_native_free_gradient_20261228`](mass_gap_native_free_gradient_20261228) | 15 | Actual finite native free overlap gradient floor and local transport aids |  |
+| [`n1/research/mass_gap_native_global_haar_20261228`](mass_gap_native_global_haar_20261228) | 22 | Actual native periodic complex Band symbol and its Haar coefficients |  |
 | [`n1/research/mass_gap_native_graph_projection_20261228`](mass_gap_native_graph_projection_20261228) | 9 | Actual weighted graph inverse and graph projection |  |
 | [`n1/research/mass_gap_native_ims_localization_20261228`](mass_gap_native_ims_localization_20261228) | 8 | Actual native chart partition and covariant gradient localization |  |
 | [`n1/research/mass_gap_native_magnetic_taylor_20261228`](mass_gap_native_magnetic_taylor_20261228) | 8 | Actual periodic Taylor energy and smooth magnetic chart seam reassembly |  |
+| [`n1/research/mass_gap_native_operator_moments_20261228`](mass_gap_native_operator_moments_20261228) | 10 | Exact native Haar operator moments and convolution |  |
 | [`n1/research/mass_gap_native_p_alternative_20261228`](mass_gap_native_p_alternative_20261228) | 10 | A non-Abelian alternative admissible magnetic reference: transition and neutral lift |  |
 | [`n1/research/mass_gap_native_p_coercivity_20261228`](mass_gap_native_p_coercivity_20261228) | 7 | Actual magnetic P connection and smooth opposite-sector coercivity |  |
 | [`n1/research/mass_gap_native_p_smooth_floor_20261228`](mass_gap_native_p_smooth_floor_20261228) | 11 | Actual weighted magnetic color Hilbert space and smooth opposite coercivity |  |
@@ -122,7 +124,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/october_route_20261125/w8_scope_decision`](october_route_20261125/w8_scope_decision) | 6 | W8: Scope Decision on `B08`, `B09`, `B10`, and `C14`–`C18` for `Route W-Oct` (`#122`) | #181 |
 | [`n1/research/october_ym_majorana_20261124`](october_ym_majorana_20261124) | 14 | Wilson B08: Opposite frequency-filtered Ward signs at the physical cut | #53 |
 | [`n1/research/openai_november_reproduction_20261201`](openai_november_reproduction_20261201) | 37 | Adjoint overlap C01: all-admitted gap for the actual first physical blocking |  |
-| [`n1/research/overlap_adjoint_20261205`](overlap_adjoint_20261205) | 4995 | Adjoint overlap: a complete positive finite Majorana measure and its remaining massless suppliers |  |
+| [`n1/research/overlap_adjoint_20261205`](overlap_adjoint_20261205) | 5006 | Adjoint overlap: a complete positive finite Majorana measure and its remaining massless suppliers |  |
 | [`n1/research/overlap_d01_2_opposite_weyl_20261226`](overlap_d01_2_opposite_weyl_20261226) | 51 | Opposite-Weyl low windows on the fitted massless family |  |
 | [`n1/research/overlap_d11_nonexact_center_flux_20261226`](overlap_d11_nonexact_center_flux_20261226) | 39 | Nonexact center flux in the four-sign adjoint overlap measure |  |
 | [`n1/research/overlap_even_remainder_20261210`](overlap_even_remainder_20261210) | 9 | Uniform coupling remainder for the complete first overlap block |  |

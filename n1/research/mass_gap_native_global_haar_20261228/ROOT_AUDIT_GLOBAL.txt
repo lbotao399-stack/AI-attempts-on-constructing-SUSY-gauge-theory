@@ -1,0 +1,124 @@
+START ActualNativeComplexOperator 2026-12-28T08:29:47Z
+'XuGap.ActualNativeComplexOperator.regVector_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeComplexOperator.complexSlash_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeComplexOperator.filledApply_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeComplexOperator.regScalar_eq_reg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeComplexOperator.pRational' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeComplexOperator.regular_punctured' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS ActualNativeComplexOperator f870e68ecfe862027dcc468b39f109f5841583ebd8b9a163a4b7b3fe8c501f6a  XuGap/ActualNativeComplexOperator.lean
+START ActualNativeFilledHolomorphic 2026-12-28T08:30:00Z
+'XuGap.ActualNativeFilledHolomorphic.pDen_slice_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeFilledHolomorphic.pAmp_slice_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeFilledHolomorphic.pSine_slice_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeFilledHolomorphic.pOther_slice_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeFilledHolomorphic.regScalar_slice_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeFilledHolomorphic.regVector_slice_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeFilledHolomorphic.filledApply_slice_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS ActualNativeFilledHolomorphic 4b47733b337544b470803b9c59a96a0ffb200a8767414f5822438b8464c3cd61  XuGap/ActualNativeFilledHolomorphic.lean
+START ActualNativeComplexAway 2026-12-28T08:30:20Z
+'XuGap.ActualNativeComplexAway.coneWidth_le_one_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeComplexAway.coneWidth_le_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeComplexAway.cone_im_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeComplexAway.cone_point_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeComplexAway.cone_spin_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeComplexAway.q0_re_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeComplexAway.q0_cone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeComplexAway.principal_raw_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS ActualNativeComplexAway 18bc5cb2afae10f9b9283572ac5a4e63e654c378427aafaa77de067afe96c83d  XuGap/ActualNativeComplexAway.lean
+START ActualNativeAwaySlice 2026-12-28T08:30:33Z
+'XuGap.ActualNativeAwaySlice.fullGraph_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeAwaySlice.fullGraph_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeAwaySlice.all_alias_cone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeAwaySlice.fullGraph_centered_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeAwaySlice.fullGraph_vector_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeAwaySlice.fullGraph_slice_center_reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeAwaySlice.fullGraph_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS ActualNativeAwaySlice c0c08965751dacfe9330813d5a68a9fda0bf893ccef829a4baff632a54b05df7  XuGap/ActualNativeAwaySlice.lean
+START ActualNativeAwayVariation 2026-12-28T08:30:50Z
+'XuGap.ActualNativeAwayVariation.awayRadius_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeAwayVariation.awayBound_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeAwayVariation.centered_real_norm_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeAwayVariation.fullGraph_away_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeAwayVariation.fullGraph_away_vertical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeAwayVariation.actualAwayScalar_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS ActualNativeAwayVariation 5df0035568535b405c8d8ed2201f6728fc50c0aa09b770c5812d9d318ba8633c  XuGap/ActualNativeAwayVariation.lean
+START ActualNativeGlobalBand 2026-12-28T08:31:06Z
+'XuGap.ActualNativeGlobalBand.centralRadius_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeGlobalBand.globalWidth_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeGlobalBand.globalWidth_le_away' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeGlobalBand.globalWidth_le_cone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeGlobalBand.globalWidth_le_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeGlobalBand.globalWidth_small_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeGlobalBand.centered_near_H' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeGlobalBand.principal_fraction_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeGlobalBand.rawGraph_eq_filled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeGlobalBand.centered_global_H_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS ActualNativeGlobalBand 4c12c0f068c42308f2768cacd6a0d84f491e0fbab36ec76c8fc88d225d4eceb8  XuGap/ActualNativeGlobalBand.lean
+START ActualNativeComplexJoint 2026-12-28T08:31:22Z
+'XuGap.ActualNativeComplexJoint.aliasArg_joint_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeComplexJoint.box_joint_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeComplexJoint.W_joint_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeComplexJoint.Q_joint_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeComplexJoint.Omega_joint_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeComplexJoint.denom_joint_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeComplexJoint.rawTerm_joint_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeComplexJoint.fullGraph_joint_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeComplexJoint.npVector_joint_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeComplexJoint.filledApply_joint_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS ActualNativeComplexJoint 6a0fc7763b9e966c74b39583c0069af872cdc6fc10733763ec0276b98bd40d8b  XuGap/ActualNativeComplexJoint.lean
+START ActualNativeGlobalCenter 2026-12-28T08:31:47Z
+'XuGap.ActualNativeGlobalCenter.centerIndex_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeGlobalCenter.centerComplex_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeGlobalCenter.globalApply_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeGlobalCenter.centerComplex_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeGlobalCenter.centerComplex_at_seam' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeGlobalCenter.centerComplex_local_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS ActualNativeGlobalCenter 0c71984496acc02687e856214f31d74862dedfb2a3288a1b00628e804bc058a0  XuGap/ActualNativeGlobalCenter.lean
+START ActualNativeGlobalOperator 2026-12-28T08:31:56Z
+'XuGap.ActualNativeGlobalOperator.globalApply_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeGlobalOperator.centered_nonprincipal_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeGlobalOperator.centered_filled_joint_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeGlobalOperator.globalApply_rawAway' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeGlobalOperator.fullGraph_joint_diff_reduce' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualNativeGlobalOperator.globalApply_joint_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeGlobalOperator.complexSlash_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeGlobalOperator.globalBound_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeGlobalOperator.globalApply_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS ActualNativeGlobalOperator b3ed37a1ea5245d6e5bda97726526fdbfdda42b4c237b68ee38b09487b9e6261  XuGap/ActualNativeGlobalOperator.lean
+START ActualNativeTorusLift 2026-12-28T08:32:31Z
+'XuGap.ActualNativeTorusLift.circleMap_openQuotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeTorusLift.circleRep_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeTorusLift.sameCircle_int_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeTorusLift.liftTorus_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeTorusLift.liftTorus_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeTorusLift.liftTorusContinuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS ActualNativeTorusLift 7bb80d26d2f73f16a5f51966f0170e0ff9379c4081323d6940f456dbc96d5c6d  XuGap/ActualNativeTorusLift.lean
+START ActualNativeActualContour 2026-12-28T08:32:41Z
+'XuGap.ActualNativeActualContour.partialShift_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeActualContour.partialShift_full_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeActualContour.split_rep_update' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeActualContour.strip_Haar_actual_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeActualContour.complexPoint_im' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeActualContour.charWeight_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeActualContour.weightedSymbol_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeActualContour.complexPoint_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeActualContour.charWeight_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeActualContour.weightedSymbol_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeActualContour.charWeight_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeActualContour.real_char_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS ActualNativeActualContour f55cc17a02e02a445ade96d6e4402bd56476cc0ceda045318c27d0d2e807d9f7  XuGap/ActualNativeActualContour.lean
+START ActualNativeHaarWeights 2026-12-28T08:33:01Z
+'XuGap.ActualNativeHaarWeights.displacementEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeHaarWeights.indexLength_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeHaarWeights.actual_weighted_Haar_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeHaarWeights.actual_weighted_Haar_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS ActualNativeHaarWeights bd411645c6afa8dd11de06502526220e2b1dd6ae09235de87e6c487f62eded2c  XuGap/ActualNativeHaarWeights.lean
+START ActualNativeBandHaar 2026-12-28T08:33:09Z
+'XuGap.ActualNativeBandHaar.bandEntry_differentiable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeBandHaar.bandEntry_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeBandHaar.bandEntry_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeBandHaar.haarEntry_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeBandHaar.haarEntry_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS ActualNativeBandHaar f6fdad962f7895f608d8f8c83b6e35e456a90ac0db02ad0b6cf7e01b610579e5  XuGap/ActualNativeBandHaar.lean

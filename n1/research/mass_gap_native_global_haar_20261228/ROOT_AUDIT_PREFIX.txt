@@ -1,0 +1,28 @@
+START ActualNativePuncturedPeriodic
+'XuGap.ActualNativePuncturedPeriodic.rawTerm_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativePuncturedPeriodic.fullGraph_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativePuncturedPeriodic.fullGraph_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativePuncturedPeriodic.fullGraph_int_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS ActualNativePuncturedPeriodic 99248bd72a0ad9041f5109e103e257a97e916bbd722a99873e08ffae745c320c  XuGap/ActualNativePuncturedPeriodic.lean
+START ActualNativeComplexHolomorphic
+'XuGap.ActualNativeComplexHolomorphic.aliasArg_update' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeComplexHolomorphic.component_update_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeComplexHolomorphic.complexBox_slice_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeComplexHolomorphic.rawTerm_slice_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeComplexHolomorphic.rawAlias_slice_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeComplexHolomorphic.fullGraph_slice_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeComplexHolomorphic.npVector_slice_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS ActualNativeComplexHolomorphic 2c9c44aa8e00c256f2e1a8431fd40363e3f3aa5c585af72a0bb32ff2e085d165  XuGap/ActualNativeComplexHolomorphic.lean
+START ActualNativeCenteredReduction
+'XuGap.ActualNativeCenteredReduction.centered_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeCenteredReduction.centered_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeCenteredReduction.centerComplex_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeCenteredReduction.centerComplex_im' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeCenteredReduction.centered_complex_shift_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualNativeCenteredReduction.centered_complex_fullGraph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualNativeCenteredReduction.centered_near_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS ActualNativeCenteredReduction 2bbaa073c01d4c4814a3e23b69d990e2441147036744d42cd87d46ee34f263fb  XuGap/ActualNativeCenteredReduction.lean

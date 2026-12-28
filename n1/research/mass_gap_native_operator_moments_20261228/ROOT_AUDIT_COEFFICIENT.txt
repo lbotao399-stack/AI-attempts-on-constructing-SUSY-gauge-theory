@@ -1,0 +1,13 @@
+START ActualNativeBandCoefficient
+'XuGap.ActualNativeBandCoefficient.K_summable_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeBandCoefficient.K_moments_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeBandCoefficient.actual_axis_eventual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeBandCoefficient.actual_K_moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS ActualNativeBandCoefficient 05f199fe1c3ae25a02fbcc7af3440967e98262642d19da6750f7929899ed0a15  XuGap/ActualNativeBandCoefficient.lean
+START ActualNativeHaarConvolution
+'XuGap.ActualNativeHaarConvolution.coeffLinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeHaarConvolution.coeff_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeHaarConvolution.coeffCLM_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeHaarConvolution.coeff_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeHaarConvolution.coeff_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS ActualNativeHaarConvolution 9a21f7c2002ad93e456d37ac4a632c64fce8777db1a3dc89baa190065bc30144  XuGap/ActualNativeHaarConvolution.lean

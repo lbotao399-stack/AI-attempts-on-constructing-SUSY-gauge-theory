@@ -605,11 +605,11 @@
       }
     },
     "U1": {
-      "graded": 46.25,
-      "graded_exact": "185/4",
-      "closed_atomic_weight": 0,
+      "graded": 47.5,
+      "graded_exact": "95/2",
+      "closed_atomic_weight": 5,
       "atoms": 19,
-      "complete_atoms": 0,
+      "complete_atoms": 1,
       "terminal_complete": false,
       "rows": {
         "U01": {
@@ -617,19 +617,49 @@
           "weight": 5,
           "criterion": "Actual fixed SU(2) adjoint-overlap finite regulator, gauge action, massless tuning and exact microscopic field/source definitions formalized with original denominator.",
           "dependencies": [],
-          "grade": "3/4",
-          "basis": "Written original construction and accepted A/B/C provenance plus source algebra; formal exact actual finite construction package not yet complete.",
-          "remaining": "Freeze and formally link actual regulator/action/source measure to U1 target.",
+          "grade": "1",
+          "basis": "The actual fixed all-four-AP SU(2) regulator, canonical Haar, original gauge action, massless tuning and dependent finite-source input are linked to the literal admitted-support spectral half-overlap. Actual Wilson H is Hermitian with spectral square at least 1/4 and the original sign series converges. Original vacuum and admitted continuous-representative microscopic source integrands (including actual gluino, clover and equation rows) are integrable with the same original denominator. Author strict14 and independent root exact 188 public standard-axiom reports, prior39, and distinct source/math ACCEPT. Denominator positivity/nonzero, arbitrary contacts and selected RG limits remain U02/U03, not this atom.",
+          "remaining": "",
           "evidence": [
             {
-              "path": "n1/research/overlap_adjoint_20261205/README.md",
-              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
-              "blob_sha": "df272f5c5840b9df5f235b9978ce535f14604683"
+              "path": "n1/research/mass_gap_u01_finite_input_20261228/ActualU1FiniteInput.lean",
+              "commit": "9e19ba08cd153ed53a93b72b2efd1639f97fd5e8",
+              "blob_sha": "588c1719fb16e80b1738a4a15a249bfc2afac79e"
             },
             {
-              "path": "n1/milestones/ledger.json",
-              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
-              "blob_sha": "a153a8402ec12376b1d7a91bffa40a8e2e0154c2"
+              "path": "n1/research/mass_gap_u01_admitted_spectral_20261228/ActualU1GaugeAdmissionU01.lean",
+              "commit": "6c7caa3e04c62b021eeea3ac0406211525b17dca",
+              "blob_sha": "937fd91e65ebe3f47da22cd950b2a65ad13c5f01"
+            },
+            {
+              "path": "n1/research/mass_gap_u01_admitted_spectral_20261228/ActualU1AdmittedPolarityU01.lean",
+              "commit": "6c7caa3e04c62b021eeea3ac0406211525b17dca",
+              "blob_sha": "ce151bafdee8f46d499d0b1c4b1650eee31f143a"
+            },
+            {
+              "path": "n1/research/mass_gap_u01_admitted_spectral_20261228/ActualU1PolaritySpectralU01.lean",
+              "commit": "6c7caa3e04c62b021eeea3ac0406211525b17dca",
+              "blob_sha": "c03e3663d3ee9b28466b496cbae4d18e014be029"
+            },
+            {
+              "path": "n1/research/mass_gap_u01_admitted_spectral_20261228/ActualU1SourceWellDefinedU01.lean",
+              "commit": "6c7caa3e04c62b021eeea3ac0406211525b17dca",
+              "blob_sha": "29559d529432c2900fc65fc0d96ce1d889c34717"
+            },
+            {
+              "path": "n1/research/mass_gap_u01_admitted_spectral_20261228/ActualU1FiniteWellDefined.lean",
+              "commit": "6c7caa3e04c62b021eeea3ac0406211525b17dca",
+              "blob_sha": "dc3c85ea10ce400aa726e6d0d4a5439c21b43220"
+            },
+            {
+              "path": "n1/research/mass_gap_u01_admitted_spectral_20261228/PINNED_AUDIT.json",
+              "commit": "6c7caa3e04c62b021eeea3ac0406211525b17dca",
+              "blob_sha": "88d10d1bc6bdc067f392342ad207e12461c18f6d"
+            },
+            {
+              "path": "n1/research/mass_gap_u01_admitted_spectral_20261228/ROOT_AUDIT.txt",
+              "commit": "6c7caa3e04c62b021eeea3ac0406211525b17dca",
+              "blob_sha": "be12c643e6bc0151bdc32017a4c16447c3dceec8"
             }
           ],
           "open_dependencies": []
@@ -656,9 +686,7 @@
               "blob_sha": "73c0755ff6ccb44c5aed0196ce2dcff814558b8f"
             }
           ],
-          "open_dependencies": [
-            "U1.U01"
-          ]
+          "open_dependencies": []
         },
         "U03": {
           "id": "U03",
@@ -684,7 +712,6 @@
             }
           ],
           "open_dependencies": [
-            "U1.U01",
             "U1.U02"
           ]
         },
@@ -996,7 +1023,6 @@
             }
           ],
           "open_dependencies": [
-            "U1.U01",
             "U1.U03"
           ]
         },
@@ -1163,7 +1189,6 @@
             }
           ],
           "open_dependencies": [
-            "U1.U01",
             "U1.U02",
             "U1.U03",
             "U1.U04",

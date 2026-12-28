@@ -21882,6 +21882,16 @@ Author checks with Python in isolated mode passed 6,907 exact checks in 60 group
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
 
+## 2026-12-28 · #305 · Simultaneous microscopic Ward rows
+
+For overlap-adjoint-20261205, E07.2, E08.2 and E10.2, [3acbe2ea](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/3acbe2ea6d001e3da20cd78720efed7f0040a798) uses 099b60a8552f05b6741ddae4538ebc90348ce12e with the one-row estimate 5037e2d94b340c8c76e82d4bbb906e989829982a. In the selected massless adjoint integration the [common collar](n1/research/overlap_adjoint_20261205/overlap_breaking_multiple_start_dec28.md) pays for repeated forces with one plaquette weight. [Products](n1/research/overlap_adjoint_20261205/overlap_breaking_multiple_products_dec28.md) includes any fixed number of both original equations and the six parts with arbitrary physical polynomial positions. Use the specified incident terms on collisions. At separated supports the ordered rows themselves occur. Each gluino equation supplies a further power of $x_N^{-1/6+\epsilon}$ on the unmeasured retained output.
+
+[Site contacts](n1/research/overlap_adjoint_20261205/overlap_breaking_multiple_contacts_dec28.md) and the [ordered limit](n1/research/overlap_adjoint_20261205/overlap_breaking_multiple_limits_dec28.md) keep the scalar forms on the original paths. The comparison uses the full centered incoming output with the unpaired site subtraction at **all** widths, including fixed positive widths, on the nested, extra grid and local lists there. This leaves fixed-anchor fermion rays and general unsubtracted measurements open. The bound is for a fixed number of breaking insertions. Products of these rows are distinct from iterated variations of the other rows.
+
+In this directory `python3 -I -B -W error check_overlap_breaking_multiple_dec28.py` passed 58,613 finite checks in 49 groups, including the 69 distinct proof file pins. Thirteen adjacent checks passed. Analytic claims retain the cited hypotheses. No new independent review or change to the grade.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
 ## 27 December 2026 · #305 · Which gluino contacts can be measured separately
 
 Task overlap-adjoint-20261205, E08.2, E10.2, E12.2 and D01.2.
