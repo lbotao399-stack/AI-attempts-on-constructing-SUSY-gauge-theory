@@ -1,0 +1,14 @@
+START NativeProfilePrimitive947
+'XuGap.NativeProfilePrimitive947.primitive_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeProfilePrimitive947.primitive_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeProfilePrimitive947.primitive_zero_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeProfilePrimitive947.primitive_zero_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeProfilePrimitive947.primitive_tsupport' depends on axioms: [propext, Classical.choice, Quot.sound]
+84f3b98f575a086a4928f34014f4b1058b1c9948ee30a02d9d52c364bf567fc5  XuGap/NativeProfilePrimitive947.lean
+START NativeProfileMarginal947
+'XuGap.NativeProfileMarginal947.partialX_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeProfileMarginal947.marginal_hasFDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeProfileMarginal947.marginal_derivative_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeProfileMarginal947.marginal_smooth_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeProfileMarginal947.marginal_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+4a2213f89be513ac83dc789685bb5e191002c89b9732516d4d1ef70cac994178  XuGap/NativeProfileMarginal947.lean

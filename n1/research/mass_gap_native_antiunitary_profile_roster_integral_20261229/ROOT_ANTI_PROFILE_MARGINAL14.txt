@@ -1,0 +1,28 @@
+START NativeGWActualAntiunitary947
+'XuGap.NativeGWActualAntiunitary947.nativeJ_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeGWActualAntiunitary947.nativeJ_twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeGWActualAntiunitary947.nativeJ_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeGWActualAntiunitary947.nativeJ_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeGWActualAntiunitary947.nativeJ_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeGWActualAntiunitary947.nativeJ_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeGWActualAntiunitary947.nativeJ_self_orth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeGWActualAntiunitary947.nativeJ_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+91b88f5041a1738f845aea51303ba76725d33b1601095a5c906f557f35779f4b  XuGap/NativeGWActualAntiunitary947.lean
+START NativePairProfileRead947
+'XuGap.NativePairProfileRead947.profile_pair_read_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativePairProfileRead947.profile_pair_read_nonnegative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativePairProfileRead947.profile_roster_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+82eb3ded401c3b7a12831ef68ac895041e8de9722ec39b0ea34129fc28f7e0b0  XuGap/NativePairProfileRead947.lean
+START NativePairMarginalIntegral947
+'XuGap.NativePairMarginalIntegral947.compensated_roster_patch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativePairMarginalIntegral947.fixed_roster_positive_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+5b033f8aac48a1aaf333bac7e41226f1ea63f83408f41023983449d5cc0a2f4b  XuGap/NativePairMarginalIntegral947.lean
+START NativePairTerminalRoster947
+'XuGap.NativePairTerminalRoster947.terminal_roster_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+1dad520b2e89b2b1754c602ee426ff086f584d5b47d0b81733ebcb6fb0b41381  XuGap/NativePairTerminalRoster947.lean
