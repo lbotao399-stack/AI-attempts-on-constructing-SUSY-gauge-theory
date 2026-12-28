@@ -1,0 +1,9 @@
+# Independent exact scope review, same-chiral scalar index and log rate (28 Dec 2026)
+
+Frozen note `twist-comparison-actual-same-chiral-index-sector-and-flat-scalar-log-rate-dec28.md`: 21116 bytes, SHA-256 `d35b27fd7052af71921c32003900405223966e9e8a419246c4966b8af414e02e`.
+
+Independent reviewer 944_ward_math: narrow ACCEPT. Primary Pair 0f4334c04f2629329b591f6da73ff810f4751549 §1(2) gives literal finite G_N v+ inverse cancellation, scalar a_N^4 L^{3N}/∏λ with the actual A fit. Same deterministic convergent reference vectors via selected prefix and uniform tail. Products' actual local multi-label terms vanish on disjoint profiles, so same physical field/pair by fixed bounded reads. Words exact integer support ±4 and empty word ν=0. θ diagnostic freezes actual sources and scalars, not an alternate θ-vacuum or refit. The flat gapped component numerator is identically zero, hence all local raw Taylor coefficients vanish. The actual m_q~β_q^-1 and β_q/log(1/a_q)=3/π² with g²=4/β yield -8π² log-rate conditional ξ≠0: not instanton dominance or a nonzero coefficient. Pair §1(3) pure four-kernel positive reduced Pf and quaternionic trace identity with real AP seams apply to actual ordinary A θ=0; ξ≥0, not strict, no P lower bound transfer. Exact same geometric BM and selected-state quotient prerequisites retained.
+
+Appended final §5 independently ACCEPT: dotted C=J, D=iσ1 det1, odd wedge transforms by determinant, hence raw B_- maps ρ_X²/4 S and the squared matching factor is 16/ρ_X⁴. #1075 is same-vacuum conditional positivity only, not strict ξ now. Genuine ring deformation conditional nonzero; no inference of NP qO action or particular Q_n. Exact normalized log-rate not evaluated physical prefactor. No score.
+
+Reviewer receipt summarizes the independent messages on the actual fixed note; it is not an external different-model-family review.
