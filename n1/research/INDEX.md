@@ -145,7 +145,9 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_u02_actual_occupation_normalized_minors_20261228`](mass_gap_u02_actual_occupation_normalized_minors_20261228) | 18 | Original native occupied Square, normalized selected minors |  |
 | [`n1/research/mass_gap_u02_actual_singleton_word_square_20261228`](mass_gap_u02_actual_singleton_word_square_20261228) | 13 | Actual native centered word to minor and singleton Square |  |
 | [`n1/research/mass_gap_u02_exterior_source_support_20261228`](mass_gap_u02_exterior_source_support_20261228) | 16 | Original exterior Berezin source and all-rank auxiliary support |  |
+| [`n1/research/mass_gap_u02_finite_measure_20261228`](mass_gap_u02_finite_measure_20261228) | 113 | Original finite measure, contacts, zero modes and the sign of the mass |  |
 | [`n1/research/mass_gap_u02_native_occupied_identity_20261228`](mass_gap_u02_native_occupied_identity_20261228) | 19 | Actual native occupied raw identity and all-rank paired frame |  |
+| [`n1/research/mass_gap_u02_occupied_20261228`](mass_gap_u02_occupied_20261228) | 153 | Occupied overlap sources on the original finite SU(2) measure |  |
 | [`n1/research/mass_gap_u02_original_denominator_20261228`](mass_gap_u02_original_denominator_20261228) | 22 | Actual original finite massless vacuum denominator |  |
 | [`n1/research/mass_gap_u02_partial_occupied_Ward_20261228`](mass_gap_u02_partial_occupied_Ward_20261228) | 33 | Actual partial occupied-Ward and exterior Gaussian normalization |  |
 | [`n1/research/mass_gap_u02_sector_source_contact_20261228`](mass_gap_u02_sector_source_contact_20261228) | 18 | Original finite sector, flags, all-rank source law and contact |  |
@@ -173,6 +175,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/overlap_d01_2_opposite_weyl_20261226`](overlap_d01_2_opposite_weyl_20261226) | 51 | Opposite-Weyl low windows on the fitted massless family |  |
 | [`n1/research/overlap_d11_nonexact_center_flux_20261226`](overlap_d11_nonexact_center_flux_20261226) | 39 | Nonexact center flux in the four-sign adjoint overlap measure |  |
 | [`n1/research/overlap_e10_direct_L_passive_velocity_20261228`](overlap_e10_direct_L_passive_velocity_20261228) | 11 | Original E10 measured-source direct L, passive moments and velocity |  |
+| [`n1/research/overlap_e10_local_fixed_ratio_held_source_20261228`](overlap_e10_local_fixed_ratio_held_source_20261228) | 9 | Local elementary E10 fixed-ratio held-source comparison |  |
 | [`n1/research/overlap_e10_multiple_hit_joint_extension_20261228`](overlap_e10_multiple_hit_joint_extension_20261228) | 5 | Original unmasked multiple-hit joint extension |  |
 | [`n1/research/overlap_e10_unmasked_cubic_hits_20261228`](overlap_e10_unmasked_cubic_hits_20261228) | 3 | Original unmasked cubic: two narrow multiple-hit slices |  |
 | [`n1/research/overlap_even_remainder_20261210`](overlap_even_remainder_20261210) | 9 | Uniform coupling remainder for the complete first overlap block |  |

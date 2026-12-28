@@ -22217,3 +22217,32 @@ columns, unrestricted counting balls and bare physical diagonals
 are outside this result. No grade change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+### 2026-12-28 · #305 · The original occupied integral and both copies of the paired square
+
+For each finite U01 SU(2) regulator with the four antiperiodic fermion
+seams, the [original law](n1/research/mass_gap_u02_finite_measure_20261228/FiniteMeasure.lean)
+and [occupied law](n1/research/mass_gap_u02_occupied_20261228/OccupiedLaws.lean)
+have the same gauge density, vacuum normalization and ordered
+source coefficients. Saturated terms survive on zero-vacuum
+fields. The filled wedges have a common phase on every rank.
+[Paired positivity](n1/research/mass_gap_u02_occupied_20261228/PhysicalSquare.lean)
+uses the crossed generators in two copies and the complete basis
+sum one. Its [integrated form](n1/research/mass_gap_u02_occupied_20261228/IntegratedSquare.lean)
+has one gauge weight and fixed chiral lists on the same links.
+The [contact guide](n1/research/mass_gap_u02_finite_measure_20261228/CONTACTS.md)
+and [support results](n1/research/mass_gap_u02_occupied_20261228/README.md)
+specify the exact single-term tests and the possibility of cancellation.
+
+The [fresh Lean replay](n1/research/mass_gap_u02_occupied_20261228/ROOT_AUDIT.txt)
+checked 250 modules with 1,441 standard-axiom reports. For proof
+7d61ace4ed7727de3ff13cd4950dc68e2082f8e2 the separate
+[internal AI decision](n1/research/mass_gap_u02_occupied_20261228/scope_dec28.md)
+accepts the stronger U1.U02 finite criterion. OpenAI Codex GPT-6
+/root/contact_review checked the tranches, and /root/xugap_review
+assessed that scope. These are distinct same-family internal reviews.
+Overlapping finite results count once. This gives no bound uniform
+in the cutoff, index divisibility by four, unconditional lattice
+construction or new official score.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
