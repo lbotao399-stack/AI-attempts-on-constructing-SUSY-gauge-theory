@@ -1,0 +1,13 @@
+MagneticThetaJointDiff947.lean: 12 declarations checked
+NativeSmoothStencil947.lean: 2 declarations checked
+MagneticNeutralCircle947.lean: 1 declarations checked
+MagneticGroundCover947.lean: 7 declarations checked
+MagneticGroundNull947.lean: 10 declarations checked
+NativeGridCells947.lean: 8 declarations checked
+NativeGridHaar947.lean: 3 declarations checked
+NativeGridStep947.lean: 8 declarations checked
+MagneticNeutralInterval947.lean: 3 declarations checked
+NeutralProductMean947.lean: 9 declarations checked
+MagneticGroundFrameActual947.lean: 12 declarations checked
+NativeGridSmoothSampling947.lean: 4 declarations checked
+PASS 79 new actual separate-import trust-zero declarations above 259 independently audited prior declarations, standard axioms only.
