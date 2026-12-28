@@ -770,15 +770,15 @@ $$
 The spinor component contributing against the minus probe
 has charge $+1$. The summed link stencil with its matrices
 has the required rotation covariance. First use the
-raw-letter and flag estimates of Current §4 and Step,
-Lemma 2 at the step from $N$ to $N-1$. For a singleton
+raw-letter and flag estimates of Current §4, Insertions
+§2 and Connected (2)–(3) at the step from $N$ to $N-1$. For a singleton
 these cost at most a further $P_N$, including the fixed
 child count. Apply (7) from $N-1$ to the resulting
 inherited array. The ratio $\nu_{N-1}/\nu_N$ is bounded.
 Thus after division by $\nu_N$ the error has the same
 order, enlarging the power in $P_N'$ if necessary. If
 the spectator meets the raw row on that first step use
-the joint estimate of the same lemma with (18) directly.
+Connected (2)–(3) with Step, Lemma 3(a) and (18) directly.
 For the separated product, at level $s$ the divided
 single array costs at most $C P_N' t_N/\nu_s$. Use (18)
 at the first meeting with $\Xi_N$ and sum as in §4.
