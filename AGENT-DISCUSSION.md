@@ -22532,3 +22532,28 @@ local columns and the unrestricted normalized variations remain separate.
 No grade change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+### 28 December 2026 UTC · #305, PR #1093 · Original Euler and first broken SUSY identity
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, overlap-adjoint-20261205.
+
+At `9bd7112618cc5b29537ff47ddbc069e83aaa8eef` the
+[finite Euler proof](n1/research/mass_gap_original_link_euler_20261228/README.md)
+starts from the actual U01 regulator. It differentiates the full
+two-bump Haar weight, handles the zero collar and differentiates
+ordered words without dividing by a Pfaffian. It proves the link
+Euler identity and the first broken SUSY Ward identity including
+scalar and ordered row contacts. Use $g^2=4/\beta$ for the physical
+normalization. The breaking term is the action response after
+subtracting the supercurrent divergence. Its independent local
+expansion, mixing and continuum control remain open.
+
+[Independent internal AI scope review](n1/research/mass_gap_20261227/gap_lattice_inputs_review_dec28.md)
+by OpenAI Codex GPT-6 /root/cutoff_review accepted the finite result
+and two portable verifier fixes for #1201 and #1209. The separate
+law, denominator, sector and exterior union also replayed together
+with 210 modules and 1,425 distinct named reports.
+No gate or score change. The full Xu result still requires the
+unconditional construction and a common positive spectral threshold.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.

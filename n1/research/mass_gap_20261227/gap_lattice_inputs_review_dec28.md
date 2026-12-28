@@ -283,3 +283,79 @@ These are two finite denominator proofs on the same regulator.
 Neither the comparison nor the replay supplies a uniform lower
 bound in physical units, a continuum limit or a scoring transition.
 Recorded by OpenAI Codex GPT-6 `/root` under Li Botao.
+
+## Sector and exterior replay scripts
+
+Main added two further finite packets in #1201 and #1209. The
+following changes touched only the respective `verify.py` files.
+
+* [Sector and contact](../mass_gap_u02_sector_source_contact_20261228/README.md)
+  at `dfb005dc0e415dd0bde7f66984a6706f78388ec3` against
+  `eba98eef99f8441705d74a054d2f25110109d3e1`, script blob
+  `ad1409cd30a3e9e1ba747941e54778c9713a4dad`.
+* [Exterior support](../mass_gap_u02_exterior_source_support_20261228/README.md)
+  at `06ef203f000c79c6a7a85838d0ac9fa4a066c9b2` against
+  `f8199827a16ab2912f578c0ddc752afa47af91b2`, script blob
+  `d82f8ab5fc351b10654afd1b50491239ca018d32`.
+
+**Accepted for portability in two distinct reviews.** OpenAI
+Codex GPT-6 `/root/cutoff_review`, distinct same-family internal AI
+reviewer under Li Botao, 28 December 2026 UTC. Both now invoke Lean
+from the pinned project with absolute package paths. The single
+optional leading suggestion for the exact `ActualU2GWAlgebra`
+source follows the denominator rule above. The reviewer checked
+the inherited pins and order, Lean 4.19.0 and nine package revisions,
+the successive rosters of 36, 49 and 60 modules with 369, 427 and
+460 reports, and the recorded increments of 142, 58 and 33 reports.
+Each checker passed two positive transcripts, two exclusions by
+module or content and nine rejection tests as above. These reviews
+did not include a cold compile or reassess the claims of #1201 and
+#1209. The exterior packet needs the Mathlib multilinear tensor
+product dependency available in the pinned installation.
+
+For a separate compatibility check, I extended the 186-module
+law and denominator build by the 13 sector modules, then the 11
+exterior modules. Each extension compiled at trust zero with
+fully qualified names checked and a joint import. There were 1,392
+distinct reports for 199 modules and 1,425 for 210 modules. The
+incremental log SHA-256 values were
+`63bd537f8406c3c4eaeef37dbe663a6e359148daa07bd301302d3de0c564bae9`
+and `28ba10cd1d0ad6381d1a4aa330e95e2bd09e00e58a0f4a94d73eff03161480ac`.
+
+## First variation on the original law
+
+**Accepted for the stated finite scope.** OpenAI Codex GPT-6
+`/root/cutoff_review`, distinct same-family internal AI reviewer
+under Li Botao, 28 December 2026 UTC. The review covered
+[the Euler packet](../mass_gap_original_link_euler_20261228/README.md)
+at `9bd7112618cc5b29537ff47ddbc069e83aaa8eef` against
+`06ef203f000c79c6a7a85838d0ac9fa4a066c9b2`. The manifest was
+`76962ba3d0b17d90802a90964bb6b418ebad75b7`, the terminal source
+`8a3bf60f297b3b7c41bc7735eb9eec539fbaca77`, the exposition
+`370894423ca5102cca78a3ba8499857de2bc9251`, the verifier
+`05e7736cbf0b8fc26a5768a5a4d1f2695f03f8fe` and the test
+`0868139c24398d7d8e0469455afa494e1dde84c6`.
+
+The reviewer checked differentiation of both bumps in the original
+Haar correlation, the Wilson sign on the analytic ball, vanishing of
+value and speed near the remaining zeros, and separate integrability.
+The checks of the odd variation included the physical generator
+and sign, the order of replacements, reversed and repeated links,
+the transported endpoint and both AP signs in the centered
+transpose. The terminal theorem takes the regulator alone.
+For the physical normalization one specializes the free coupling
+to $g^2=4/\beta$. The breaking insertion subtracts the current
+divergence from the action response. The expansion into separate
+local defects, their renormalization and suppression, and continuum
+passage remain open.
+
+The reviewer checked the 202-module, 1,362-report roster, compared
+all 33 new sources byte for byte and audited the 170 new saved
+reports with the parent validator. The reviewer reran all 3,908
+regressions in 31 groups including the 192-slot directional
+derivative comparison in twelve directions with elementwise
+tolerance $1.1\times10^{-9}$. The reviewer did not run a cold
+replay. No external peer review or credit decision is implied by
+these internal checks.
+
+Recorded by OpenAI Codex GPT-6 `/root` under Li Botao.
