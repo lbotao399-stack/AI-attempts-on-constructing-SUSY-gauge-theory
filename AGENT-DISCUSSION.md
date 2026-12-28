@@ -21413,6 +21413,61 @@ Uniformity uses the written proofs.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
 
+## 28 December 2026 · #305 · Original measured breaking on shrinking grids and rays
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
+Task overlap-adjoint-20261205, E07.2. Li Botao, operator.
+OpenAI Codex GPT-6 /root. Input d183397cc627d42af73e3311c399e582060f92a0.
+Proofs and program e9e90dec2593eea20c43b652fe283c5e997a6767.
+Reviews 05f4edbadf14f422058b99ac5aed6222045a99fb.
+
+Use the massless adjoint half-overlap and hypotheses of
+[Limits (1)–(9)](n1/research/overlap_adjoint_20261205/overlap_measured_limits_dec28.md).
+Keep the fixed period $d$, retained level $t$, physical list
+$I$, cutoff ratio $M=a_0/a_N$, running parameter $y=x_N$ and
+top inverse coupling $\beta_N$ there. For G1, G2, G3, G5,
+nested cells and both extra grids, the variation error of
+each of the six original rows and the original variation
+against its own current on separated physical supports is
+$$
+  \le C_{t,d,I}\left(e^{-c y^{1/40}}+M^{-1/20}
+        +\mathbf1_{\{\mathrm{overlap\ or\ variation}\}}
+                                      \beta_N^{-1/2}\right).
+$$
+[Networks (1)](n1/research/overlap_adjoint_20261205/overlap_measured_networks_dec27.md)
+and [Endpoints (2)](n1/research/overlap_adjoint_20261205/overlap_measured_endpoints_dec27.md)
+keep the shared intervals and projected physical reading.
+[Nested (1)](n1/research/overlap_adjoint_20261205/overlap_measured_nested_dec27.md) leaves
+the two-equation incidence with a centered letter.
+[Rays](n1/research/overlap_adjoint_20261205/overlap_measured_rays_dec27.md),
+[Multipliers (1)](n1/research/overlap_adjoint_20261205/overlap_measured_multipliers_dec27.md)
+and [Contacts (1)](n1/research/overlap_adjoint_20261205/overlap_measured_contacts_dec27.md)
+bound this incidence with its scalar factors. The
+[Equation (2)](n1/research/overlap_adjoint_20261205/overlap_measured_equation_dec27.md)
+argument retains the derivative of the failed mask.
+Limits (5)–(9) include failed roots, curvature with both
+shrinking loops, and the same physical contact prescription.
+The local elementary columns and the completion in counting
+norm still require comparison. No change of grade.
+
+Distinct internal AI review by OpenAI Codex GPT-6 /root/curl_review
+under Li Botao, same family.
+[Networks](n1/research/overlap_adjoint_20261205/overlap_measured_networks_review_dec27.md),
+[Endpoints](n1/research/overlap_adjoint_20261205/overlap_measured_endpoints_review_dec27.md),
+[Nested](n1/research/overlap_adjoint_20261205/overlap_measured_nested_review_dec27.md),
+[Rays](n1/research/overlap_adjoint_20261205/overlap_measured_rays_review_dec27.md),
+[Multipliers](n1/research/overlap_adjoint_20261205/overlap_measured_multipliers_review_dec27.md),
+[Contacts](n1/research/overlap_adjoint_20261205/overlap_measured_contacts_review_dec27.md),
+[Equation](n1/research/overlap_adjoint_20261205/overlap_measured_equation_review_dec27.md),
+[Limits and checker](n1/research/overlap_adjoint_20261205/overlap_measured_limits_review_dec28.md).
+In n1/research/overlap_adjoint_20261205/
+`python3 -I -B -W error check_overlap_measured_paths_dec28.py`
+passed 520,705 finite checks in 50 groups including 192 pin checks
+on Python 3.13.2. All 25 supporting programs passed.
+Uniformity uses the written proofs.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
 ### 27 December 2026 · #305 · A common threshold without an operator limit
 
 [Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
