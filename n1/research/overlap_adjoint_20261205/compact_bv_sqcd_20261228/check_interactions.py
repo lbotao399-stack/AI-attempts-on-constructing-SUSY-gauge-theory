@@ -67,6 +67,12 @@ def kinetic(a, ts, eta):
 
 class ZeroModes(unittest.TestCase):
     def test_full_polynomial(self):
+        self.full_polynomial(True)
+
+    def test_semidirect_cubic(self):
+        self.full_polynomial(False)
+
+    def full_polynomial(self, mass):
         adj, ts = rep()
         for a in color:
             self.assertEqual(ts[a-2]*ts[a-1]-ts[a-1]*ts[a-2], ts[a])
@@ -91,7 +97,7 @@ class ZeroModes(unittest.TestCase):
         pot, w, hess = {}, {}, {}
         for s, row in u.items():
             k = 12 if s == 1 else 17
-            pot[s] = (dot(row[:4], row[:4])*(unit(n)*q(1, s)+row[4]*q(2, -s))*(q(1)/2)
+            pot[s] = (dot(row[:4], row[:4])*(unit(n)*q(1, s)*int(mass)+row[4]*q(2, -s))*(q(1)/2)
                       + row[4]*row[4]*row[4]*(q(1, 2*s)/3))
             w[s] = [pot[s].even(k+i) for i in matter]
             hess[s] = [[w[s][i].even(k+j) for j in matter] for i in matter]
@@ -120,6 +126,30 @@ class ZeroModes(unittest.TestCase):
                    + zs[s][r]*w[-s][i])*(-4*ii*s) for s in chiral)
               for i in matter for r in spin]
         odd_rows, even_rows = ql+qp, qa+qu
+
+        if not mass:
+            # Homogeneous cubic superpotential: 3R weights of A, u+, u-,
+            # the commuting SUSY ghost, gluino and quark. A spectral or
+            # Jacobian cancellation is not required for the classical test.
+            signs = [1, 1, -1, -1]
+            wc = [0]*12 + [2]*5 + [-2]*5
+            zz = [3*s for s in signs]
+            wa = [3*s for s in signs]*3 + [-s for s in signs]*5
+
+            def weights(y, ghost=1):
+                out = set()
+                for mask, exps in y:
+                    left = sum(w for j, w in enumerate(wa) if (1 << j) & mask)
+                    right = sum(v*w for v, w in zip(exps, wc+[ghost*m for m in zz], strict=True))
+                    out.add(left+right)
+                return out
+
+            self.assertEqual(weights(action), {0})
+            for qfield, weight in zip(even_rows+odd_rows, wc+wa, strict=True):
+                self.assertEqual(weights(qfield), {weight})
+            for bilinear in v:
+                self.assertEqual(weights(bilinear), {0})
+            self.assertNotEqual(weights(qa[0], ghost=-1), {0})
 
         def susy(y):
             return (add(d*y.odd(j) for j, d in enumerate(odd_rows))
