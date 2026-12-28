@@ -27,6 +27,8 @@ An anomaly calculation has to use the representations on the same admitted links
 
 At the logarithmic Wilson coupling [bulk pressure](simple_pressure.md) gives a common leading energy $3\dim(G)/2$ in units of $\beta$ per site for these positive gauge laws. [Microscopic fields](simple_microscopic.md) gives a Gaussian total variation limit on slowly growing patches, including a reconstruction of all gauge links. These two estimates do not require the interacting renormalization group inputs. Run `python3 -I -B verify.py minimal_kernel chiral_sectors microscopic` for the finite checks.
 
+[The local mass norm](local_mass_norm.md) identifies the squared norm of the **whole** fermion coefficient vector with a positive mass polynomial squared at every occupied rank. [Microscopic gluino words](simple_letters.md) uses two scalar readings to get a conditional comparison in total variation on the full gauge history for any fixed number of sites. The finite algebra test is [check_mass_norm.py](check_mass_norm.py).
+
 ### Choices for matter and the order of limits
 
 * [Local operator counts](operator_counts.md) separate spin, color, flavor, free field equations and total derivatives. [The SQCD counterterm basis](sqcd_operators.md) gives the complete low-weight neutral scalar list under its stated symmetries and the ambiguity left by D-flat matching.
