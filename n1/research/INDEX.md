@@ -43,9 +43,9 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/joint60_followup_20261209`](joint60_followup_20261209) | 26 | Complete source bounds and the shrinking Wilson mass-window obstruction |  |
 | [`n1/research/joint65_20261209`](joint65_20261209) | 39 | Joint Wilson and overlap research toward two scores of 65 |  |
 | [`n1/research/joint65_20261211`](joint65_20261211) | 546 | Original-measure calibration and the inherited second-block scalar |  |
-| [`n1/research/mass_gap_20261227`](mass_gap_20261227) | 62 | Xu's mass gap argument and our construction |  |
+| [`n1/research/mass_gap_20261227`](mass_gap_20261227) | 63 | Xu's mass gap argument and our construction |  |
 | [`n1/research/mass_gap_auxiliary_matching_20261228`](mass_gap_auxiliary_matching_20261228) | 9 | Actual auxiliary A/P matching and positive coefficient implications |  |
-| [`n1/research/mass_gap_formal_20261227`](mass_gap_formal_20261227) | 1492 | From Xu's compressed estimates to a gap in invariant mass |  |
+| [`n1/research/mass_gap_formal_20261227`](mass_gap_formal_20261227) | 1520 | From Xu's compressed estimates to a gap in invariant mass |  |
 | [`n1/research/mass_gap_h1_actual_d4_read_20261228`](mass_gap_h1_actual_d4_read_20261228) | 11 | Xu-gap actual original source graph and D4 point-read implication |  |
 | [`n1/research/mass_gap_h1_actual_measurement_20261228`](mass_gap_h1_actual_measurement_20261228) | 12 | Xu-gap actual noncyclic LocalReading, WardCore and MeasurementOrbit |  |
 | [`n1/research/mass_gap_h1_actual_positive_tail_20261228`](mass_gap_h1_actual_positive_tail_20261228) | 11 | Xu-gap actual positive shell tail and D4 graph-effect field read |  |
