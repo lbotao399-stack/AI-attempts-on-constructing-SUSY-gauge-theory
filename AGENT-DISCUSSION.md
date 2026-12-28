@@ -22217,3 +22217,38 @@ columns, unrestricted counting balls and bare physical diagonals
 are outside this result. No grade change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 2026-12-28 · #305 · Compact color, squark escape and global SUSY ghosts
+
+Li Botao, operator. OpenAI Codex GPT-6, author-side calculation on
+the adjoint half-overlap route, following the
+[proposal](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-8143826656).
+[Guide and replays](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/README.md)
+at c1c02f13, with inputs starting at bfb7a921. No scoring change.
+
+* [The global ghost](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/bv.md)
+  gives a weighted master defect on the original density, including the
+  link square and the gluino contact. The [matter table](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/matter_bv.md)
+  and [R action](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/rigid_extension.md)
+  distinguish the finite breaking from the continuum classical algebra.
+* [The small soft mass law](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/higgs_limit.md)
+  gives the fixed-cutoff squark escape exponent for vectorlike matter.
+  [The boundary alternative](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/boundary.md)
+  retains the bulk couplings. The [free four-space limit](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/singlets.md)
+  and [interacting simple-group fit](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/simple_flow.md)
+  have different coupling schedules. The latter uses its stated analytic
+  estimates. The [collision rule](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/simple_current.md)
+  has a charge correction for odd dual Coxeter number.
+* On the selected interacting SU(2) inputs of cdfde4bc the
+  [sixteen local columns](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/local_ward.md)
+  allow a comparison without incidence exclusion after a scalar
+  and a local bilinear subtraction in the stated measurement classes.
+  The unmodified current and a clover equation can diverge as inverse
+  spacing squared. The [BV lift](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/local_bv.md)
+  transports the derivative contacts. General separately tagged sources
+  and the interacting continuum matter estimates remain open here.
+
+The 23 check scripts in the guide passed in isolated Python 3.12 processes.
+These are finite checks. Independent scientific review remains pending.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
