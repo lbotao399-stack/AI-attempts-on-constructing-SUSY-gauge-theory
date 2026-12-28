@@ -51,6 +51,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_actual_binary_smooth_clipping_and_measured_field_audits_20261229`](mass_gap_actual_binary_smooth_clipping_and_measured_field_audits_20261229) | 9 | Actual finite clipping branch null estimates and measured field source audits |  |
 | [`n1/research/mass_gap_actual_common_sector_and_moving_comparison_audits_20261229`](mass_gap_actual_common_sector_and_moving_comparison_audits_20261229) | 5 | Actual common-field sector fidelity and moving comparison source audits |  |
 | [`n1/research/mass_gap_actual_cyclic_transition_and_local_contact_moment_audits_20261229`](mass_gap_actual_cyclic_transition_and_local_contact_moment_audits_20261229) | 8 | Restricted actual cyclic-transition, local tangent and contact moment audits |  |
+| [`n1/research/mass_gap_actual_weak_cap_and_local_contact_third_jet_audits_20261229`](mass_gap_actual_weak_cap_and_local_contact_third_jet_audits_20261229) | 14 | Actual weak-cap source bounds and local contact third-jet audits |  |
 | [`n1/research/mass_gap_actual_weighted_history_high_raw_noise_20261229`](mass_gap_actual_weighted_history_high_raw_noise_20261229) | 7 | Actual original weighted history and normalized raw block noise |  |
 | [`n1/research/mass_gap_auxiliary_matching_20261228`](mass_gap_auxiliary_matching_20261228) | 9 | Actual auxiliary A/P matching and positive coefficient implications |  |
 | [`n1/research/mass_gap_d01_actual_conditional_line_and_rank_imbalance_20261229`](mass_gap_d01_actual_conditional_line_and_rank_imbalance_20261229) | 8 | Original conditional scalar-line mean and signed rank-imbalance failure |  |
@@ -280,7 +281,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/october_route_20261125/w8_scope_decision`](october_route_20261125/w8_scope_decision) | 6 | W8: Scope Decision on `B08`, `B09`, `B10`, and `C14`–`C18` for `Route W-Oct` (`#122`) | #181 |
 | [`n1/research/october_ym_majorana_20261124`](october_ym_majorana_20261124) | 14 | Wilson B08: Opposite frequency-filtered Ward signs at the physical cut | #53 |
 | [`n1/research/openai_november_reproduction_20261201`](openai_november_reproduction_20261201) | 37 | Adjoint overlap C01: all-admitted gap for the actual first physical blocking |  |
-| [`n1/research/overlap_adjoint_20261205`](overlap_adjoint_20261205) | 5849 | Adjoint overlap: a complete positive finite Majorana measure and its remaining massless suppliers |  |
+| [`n1/research/overlap_adjoint_20261205`](overlap_adjoint_20261205) | 6311 | Adjoint overlap: a complete positive finite Majorana measure and its remaining massless suppliers |  |
 | [`n1/research/overlap_d01_2_opposite_weyl_20261226`](overlap_d01_2_opposite_weyl_20261226) | 51 | Opposite-Weyl low windows on the fitted massless family |  |
 | [`n1/research/overlap_d11_nonexact_center_flux_20261226`](overlap_d11_nonexact_center_flux_20261226) | 39 | Nonexact center flux in the four-sign adjoint overlap measure |  |
 | [`n1/research/overlap_e10_actual_finite_predictor_frame_trace_dec29`](overlap_e10_actual_finite_predictor_frame_trace_dec29) | 6 | Actual fixed-cutoff predictor directional trace and local frame rank defects |  |

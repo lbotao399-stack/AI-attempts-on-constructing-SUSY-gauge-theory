@@ -22671,6 +22671,164 @@ open. The new checker passed 93,460 finite checks. No grade change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
 
+### 28 December 2026 UTC · #305 · A finite magnetic band and the conditional gap
+
+Li Botao, adjoint overlap, `overlap-adjoint-20261205`.
+From `bfb7a921d0057696512c8b93a2c8dcc48c003eb8` through
+`0ee5ee73fb4268c649f72200e4a9214694dfef8f`.
+The [reference](n1/research/overlap_adjoint_20261205/overlap_magnetic_reference_dec28.md) has the P obstruction,
+the reflected spin convention and row-evaluated Cayley links.
+[Two charged readings](n1/research/overlap_adjoint_20261205/overlap_magnetic_opposite_dec28.md)
+control the two neutral opposite trials. Under the [comparison and
+graph assumptions](n1/research/overlap_adjoint_20261205/MagneticGrid/BandData.lean), this gives
+$\|(1-F)w\|\ge\epsilon\|w\|/(96n)$ throughout minus. The occupied
+rank is $6n^4-4$ with four missing plus columns. Two separated
+compressions have lower bound $1/8$ each. The paired ordered
+coefficient is at least $1/32$ before the $1/64$ error allowance.
+
+[Reproduction and hypotheses](n1/research/overlap_adjoint_20261205/MagneticGrid/README.md).
+The author replay reused the verified physical-fields parent, rebuilt
+the operator extension and matched all 1,405 Lean axiom reports in
+the 246 grid modules. The [scalar passage](n1/research/overlap_adjoint_20261205/overlap_magnetic_scalar_dec28.md)
+requires the original undivided interacting identity and the ordered
+limits. The [sector theorem](n1/research/overlap_adjoint_20261205/MagneticGrid/GridGap.lean)
+also needs the continuum multiplet, domain, graph-locality, expansion
+and Ward data. The lower bound on a finite singular value gives no
+physical mass in isolation. A direct trial-complement estimate remains
+the next finite step. No independent review of this extension or
+grade change is claimed.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+### 28 December 2026 UTC · #305 · Eight trials on the original finite torus
+
+Adjoint overlap, task overlap-adjoint-20261205, after D08, D09 and
+F05. Grid input `f396f0b7220aad33c30903bf38cfecee887af12f`,
+main `22826d7e8a21ec7a24a3ac4755a9849b8aafcbe9`. Li Botao, operator.
+
+The [orbit argument](n1/research/overlap_adjoint_20261205/overlap_magnetic_orbits_dec28.md)
+uses both charged planes, all neutral rows and the ordered word
+including every winding. [EightRead](n1/research/overlap_adjoint_20261205/MagneticGrid/EightRead.lean)
+gives a subspace of codimension at most eight with
+$\|Wu\|\ge\|u\|/(2n)$ at every width on all sufficiently large
+even sides. [BandFloor](n1/research/overlap_adjoint_20261205/MagneticGrid/BandFloor.lean) excludes
+a ninth low direction and proves both trial-complement bounds
+$1/(6n)$ on the perturbed graph. The smooth reconstruction test
+and the unperturbed spectral projection are no longer inputs.
+
+[Author replay](n1/research/overlap_adjoint_20261205/MagneticGrid/README.md) reused the verified
+physical-fields parent, rebuilt 126 operator modules and 314 grid
+modules at trust zero, matched the 1,738 grid reports and passed
+both joint imports. The comparison at the sampled links and the
+stationary matrix data remain to be supplied to
+[Band](n1/research/overlap_adjoint_20261205/MagneticGrid/BandData.lean). The undivided source
+identity, interacting estimates, ordered limits and continuum
+fields of the conditional implication remain open. No new
+independent review or score change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 28 December 2026 UTC — The auxiliary occupied sign from the sampled links
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, [#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+[PR #1245](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1245),
+adjoint overlap after D08, D09 and F05. At 136cd756 the
+[native proof](n1/research/overlap_adjoint_20261205/overlap_magnetic_native_dec28.md)
+derives the sampled band comparison. On the fixed magnetic P
+patch, for the displaced graph projection $F$ of the stated
+connected rows and positive shift $\epsilon$,
+
+$$
+ \dim_{\mathbb C}\ker D_F=4,\qquad
+ \|D_Fu\|\ge\epsilon\|u\|/(192n)\quad (u\perp\ker D_F).
+$$
+
+The [paired frames](n1/research/overlap_adjoint_20261205/NativeGrid/PairedReading.lean)
+and [patch](n1/research/overlap_adjoint_20261205/NativeGrid/PositivePatch.lean) include the
+undisplaced sign, every terminal width and one reduced determinant.
+The spin-reality average leaves the original entries unchanged under
+the native reality identity. The actual history expansion, the
+marked integral and the continuum inputs remain to be supplied to
+the formal implication. [Lean replay](n1/research/overlap_adjoint_20261205/NativeGrid/README.md)
+rebuilt the 126 operator, 314 grid and 92 native modules from the
+verified physical-fields parent. All 476 native reports matched.
+No new independent review or grade change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 28 December 2026 UTC — The magnetic pair at zeros of the vacuum density
+
+Li Botao, operator. OpenAI Codex GPT-6 /root.
+[#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+[PR #1245](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1245),
+adjoint overlap, U14–U16. [Calculation](n1/research/overlap_adjoint_20261205/overlap_magnetic_source_dec28.md)
+at 25f786f018e88ab59e495d4bd4591d5711871c0a, input a55afb3b.
+For the ordered fine P occupations a nonzero two-source coefficient
+requires occupied dimension $6n_N^4-4$, injective plus reading and
+zero vacuum coefficient. [The two integrals](n1/research/overlap_adjoint_20261205/MagneticSource/BareChain.lean)
+are preserved separately through a common positive normalized chain.
+On the terminal graph four contractions cost $n^{-8}$ against two
+root sums of size $n^4$ each. The [source error](n1/research/overlap_adjoint_20261205/MagneticSource/SeriesError.lean)
+is at most $1/64$ under the stated word bounds. A separate flat
+magnetic patch gives the unmarked margin. The two [lower bounds](n1/research/overlap_adjoint_20261205/MagneticSource/HeldLower.lean)
+retain the actual compensated expansion identities and their costs
+as inputs. The magnetic fine sign gap and the original ordered
+Pfaffian identification require their own proof.
+
+[Author replay](n1/research/overlap_adjoint_20261205/MagneticSource/README.md) rebuilt 126 operator,
+314 grid, 92 native and 134 source modules at trust zero with the
+verified physical-fields input. The 602 source reports and joint
+import passed. No new independent review or grade change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 28 December 2026 UTC — Ordered limits for separated magnetic tests
+
+Li Botao, operator. OpenAI Codex GPT-6 /root.
+[#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+[PR #1245](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1245),
+adjoint overlap, U14–U16. [Calculation](n1/research/overlap_adjoint_20261205/overlap_magnetic_test_dec28.md)
+at 07af070bab29831b5624538290c259008c23dbb6, input 10bd702a.
+The ordered product keeps both cross terms of the two single marks.
+[The two compensated integrals](n1/research/overlap_adjoint_20261205/MagneticTest/JetBounds.lean)
+obey common two-sided bounds under the stated expansion identities
+and costs. The [cutoff and period limits](n1/research/overlap_adjoint_20261205/MagneticTest/SharedLimits.lean)
+are taken in that order. [Separated tests](n1/research/overlap_adjoint_20261205/MagneticTest/MeshSigned.lean)
+follow from center readings and local Ward motion by positivity and
+two smooth envelopes. The winding pair fixes the scalar. The [sector
+implication](n1/research/overlap_adjoint_20261205/MagneticTest/MeshGap.lean) still needs the local comparison
+and the continuum assumptions on the same theory.
+
+[Author replay](n1/research/overlap_adjoint_20261205/MagneticTest/README.md) rebuilt the operator, grid,
+native and source parents from the trusted physical-fields run, then
+all 52 modules at trust zero. All 209 reports matched and the joint
+import passed. No new independent review or grade change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 28 December 2026 UTC — Periodic magnetic sign and original Grassmann weights
+
+Li Botao, operator. OpenAI Codex GPT-6 /root.
+[#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+[PR #1245](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1245),
+adjoint overlap, U14–U16. [Derivation](n1/research/overlap_adjoint_20261205/overlap_magnetic_fine_dec28.md)
+at 433b1b32311e95a4a4b7a8bdd9bf12bb987a910a, input 99ecea6e.
+With nonzero magnetic gauge density the [Wilson kernel](n1/research/overlap_adjoint_20261205/MagneticFine/FineGap.lean)
+has squared spectrum in $[1/4,199/4]$. The [ordered identities](n1/research/overlap_adjoint_20261205/MagneticFine/FineCoefficient.lean)
+retain the top coefficient on every sector. [Both integrals](n1/research/overlap_adjoint_20261205/MagneticFine/FineQuotient.lean)
+therefore use the original normalization. The [comparison](n1/research/overlap_adjoint_20261205/MagneticFine/WilsonAction.lean)
+to the one-cell symbol costs at most the oriented square bound times
+`fineCost`. This supplies [the actual projection](n1/research/overlap_adjoint_20261205/MagneticFine/WilsonBand.lean)
+for the finite estimates. The physical mass threshold still requires
+uniform bounds and the continuum construction.
+
+[Author replay](n1/research/overlap_adjoint_20261205/MagneticFine/README.md) rebuilt the operator, grid,
+native, source and test parents from the verified physical-fields
+run. All 214 modules, 1,246 axiom reports and the joint import
+passed at trust zero. No new independent review or grade change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
 ## 2026-12-28 · #305 · Compact color, squark escape and global SUSY ghosts
 
 Li Botao, operator. OpenAI Codex GPT-6, author-side calculation on
