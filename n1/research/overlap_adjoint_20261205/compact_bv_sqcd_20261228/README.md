@@ -101,6 +101,8 @@ At the logarithmic Wilson coupling [bulk pressure](simple_pressure.md) gives a c
 
 [Independent kernel products](kernel_products.md) removes the Casimir condition. On open dense sets of smooth connections, scalar tests on any fixed ball give every complex coupling matrix allowed by the slot symmetry, also on sufficiently fine samples. Repeated adjoints give symmetric matrices. [Checks](check_kernel_products.py) test the representation argument and transverse derivatives.
 
+[Chiral probes for compact groups](compact_response.md) derives the minimal positive and negative gluino counts in the first Yukawa coefficient from the charge graph. It proves strict positivity of that coefficient with the full D interaction and ordinary nonvanishing at generic soft mass for the bare coupling. [Calculator](chiral_probe.py) accepts Dynkin labels or half-indices. [Tests](check_compact_response.py) include product and exceptional groups.
+
 [Above equal flavors](sqcd_excess.md) treats every $N_f>N_c$, with negative gluino insertions. The residual Gram determinant includes regular propagation on the complement of the zero modes. A point-source argument gives strictness on separated regions. [Matrix checks](check_sqcd_excess.py) include extra zero pairs.
 
 [Simultaneous removal](higgs_soft.md) treats $s=t^{-1/2}$ and a pinned real orbit $R$ with $R/s\to\infty$, including charged light matter. It compares the full residual measures to order $s/R$. [The BV comparison](higgs_soft_bv.md) keeps the correction to the gauge ghost. [The $SO(4)$ test](check_higgs_soft.py) includes a divergent imaginary displacement with controlled differences.
