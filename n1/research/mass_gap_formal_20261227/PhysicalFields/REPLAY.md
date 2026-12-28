@@ -2,6 +2,39 @@
 
 The [statement and remaining hypotheses](README.md) explain the scope of this check. [Sources.sha256](Sources.sha256) fixes 216 new files. The 98 earlier sources are pinned in [ProofSources.sha256](../LocalBounds/ProofSources.sha256). The only files generated in the project namespace are import lists in a separate output directory.
 
+## When the scoring files have changed
+
+The direct commands below target the historical parents. On a checkout
+with rubric 2.0 or more parent modules, use the
+[snapshot driver](../replay_field_snapshot.py) for the extended graph.
+Use Python 3.10 or later with commit
+`f1b7f485d01a3095e0da8b4bd8fd6dcefec9ce3e` in the local Git history.
+Run from the repository root with the locked dependencies installed.
+
+```sh
+set -eu
+cd n1/research/mass_gap_formal_20261227
+tmp=$(mktemp -d)
+python3 -I -B -W error test_field_snapshot.py
+python3 -I -B -W error replay_field_snapshot.py "$tmp/src" --sources-only
+lake env python3 -I -B -W error -u replay_field_snapshot.py "$tmp/native" --jobs 1 --threads 2
+```
+
+This replays **only** the historical 690-module graph. The driver
+retrieves the hash-checked `evidence.json`, `XuGap.lean` and `verify.py`
+of #1119 in a temporary tree. It checks the 374 current parent pins
+against that manifest, takes all 688 proof sources from the checkout
+and runs the unchanged field verifier. The two import wrappers are
+as described below. The expected `inputs.json` SHA-256 is
+`bc596a8b2ac56e80474012ba7913e028eb5f489dcfeab2d268bd57f9e098fc99`.
+For the two-version incremental procedure below, use a separate clean
+checkout of the same #1119 revision with the prerequisites specified
+there. Later additions require their own joint check.
+
+Run the [active verifier](../verify.py) separately for the current
+score and active proof set. Passing the historical check gives no H1
+or U1 credit.
+
 ## Two import graphs
 
 | Input | Upstream | Earlier | Here | Import lists | Modules | Public theorems |
@@ -9,7 +42,7 @@ The [statement and remaining hypotheses](README.md) explain the scope of this ch
 | [Earlier snapshot](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/3854b445723dc42df7d2602ccdbc5ff6c3feaca7) | 259 | 98 | 216 | 2 | 575 | 3,468 |
 | [Extended snapshot](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/a726649c896765f332f6d4f447f0c0ca4ac64dc9) | 374 | 98 | 216 | 2 | 690 | 4,107 |
 
-The current checkout uses the extended snapshot. Its upstream project tree after the merge of [#1097](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1097) matches the extended input exactly (Git tree `11cd0dc30b345d3fd07c8a396fc250e57a898c1c` before the two proof directories are added).
+The checkout at #1119 uses the extended snapshot. Its upstream project tree after the merge of [#1097](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1097) matches the extended input exactly (Git tree `11cd0dc30b345d3fd07c8a396fc250e57a898c1c` before the two proof directories are added).
 
 The extended snapshot adds 115 modules and three final imports to `XuGap.lean`. Importing the larger prelude into old proofs changes name resolution in `Common` and `Domain`. The verifier checks the exact suffix, gives those consumers the original 19 imports, and moves the three new imports (`PhysicalLift`, `SmallMeasurement` and `HookWord`) into `AllPhysicalFields`. It verifies the hash of the shorter prelude. All 115 additional modules are present in the final environment. This keeps the old elaboration context while testing whether all declarations can be imported together. Compiling the old sources against a globally widened prelude is a different test and failed.
 

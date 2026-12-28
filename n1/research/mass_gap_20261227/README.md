@@ -232,3 +232,204 @@ the iteration with equality in its hypotheses. It tests no estimate and no state
 Not reviewed yet. A reading by another model family is asked for, first of §§2 and 3.
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+## 9. Subsequent work on one selected theory, 27 December 2026
+
+The [audit of the comparison](pr1046-mass-gap-comparison-independent-audit-dec27.md)
+addresses the earlier note above. The later [chiral moment](gap_nonvanishing_dec27.md),
+[sector argument](gap_sector_dec27.md) and [common estimates](../overlap_adjoint_20261205/overlap_gap_ward_uniform_dec27.md)
+are used in the [application](../overlap_adjoint_20261205/overlap_gap_application_dec27.md).
+[Common cutoffs](gap_common_cutoffs_dec27.md) gives a second way to
+obtain the common threshold. It keeps the original Hilbert spaces
+while the sector varies and takes the cutoff limit at a fixed range
+of transfer scales. The [separate scope review](gap_common_cutoffs_review_dec27.md)
+records the analytic inputs and the limits of the verification.
+[The first mass](../overlap_adjoint_20261205/overlap_gap_edge_dec27.md)
+discusses the spectral edge. No one of these implications supplies
+all remaining construction estimates.
+
+[Inverse moments](gap_dyadic_moment_dec27.md) gives a second
+selection of starting scales. Under the same continuum hypotheses,
+before using the gap, it proves uniform finiteness of the vacuum
+moments with weights $E^{-9}(E/M)^\alpha$ for the cubic curl
+and $E^{-10}(E/M)^\alpha$ for the real hook on a common low band,
+$0\le\alpha<4$. It keeps the invariant mass interval under
+each boost and sums the angular estimate on disjoint intervals.
+At one fixed tolerance the number of failed dyadic tests is
+then bounded over all sectors. The constants in the sequential
+operator argument remain nonnumerical. The
+[review](gap_dyadic_moment_review_dec27.md) covers the corrected
+boost action. The [finite checks](check_gap_dyadic_moment_dec27.mjs)
+test the powers, sign, cone geometry and finite sums.
+The [formal work on the earlier windows](../mass_gap_formal_20261227/README.md#32-boosted-columns-in-invariant-mass-windows)
+uses the factorial schedule of Common cutoffs.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 10. A lower bound for the chiral coefficient, 28 December 2026
+
+[Finite magnetic profiles](gap_finite_magnetic_dec28.md) gives a
+separated sum with a uniform lower bound on the finite grid.
+Its transfer to the physical sector uses the original weight and
+sign, ordered Ward limits, common expansion and sector hypotheses.
+The result bounds the inverse of the linear coefficient in Xu §5.
+See the [formal results](../mass_gap_formal_20261227/README.md#36-nonvanishing-with-a-common-bound-in-physical-sectors)
+and [scope review](gap_finite_magnetic_review_dec28.md). The
+construction estimates and the remaining steps to a common mass
+threshold are separate obligations.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 11. Energy bounds at the scale of the collision, 28 December 2026
+
+[Scaled slabs](gap_scaled_slabs_dec28.md) derives a remainder
+bound with energy allowed to grow up to the inverse separation.
+It gives the two-sided bound with endpoint energy weight $U$,
+with arbitrary positive loss in the separation. The argument uses
+the adjoint construction estimates on a selected zero-energy
+limit and precedes the gap. The [scope review](gap_scaled_slabs_review_dec28.md)
+records the assumptions, three revisions and the
+[finite checks](check_gap_scaled_slabs_dec28.py).
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 12. A uniform physical denominator, 28 December 2026
+
+[The two-volume comparison](gap_physical_denominator_dec28.md)
+uses a fixed magnetic period at the bare parameters of each
+physical torus. With the cited construction estimates it removes
+the exceptional displacements for the denominator on the whole
+interval. The onset in depth can depend on the physical period.
+See the [scope review](gap_physical_denominator_review_dec28.md)
+and [finite controls](check_gap_physical_denominator_dec28.py).
+The separated Ward reading and the limit of the vacuum energy
+remain distinct questions.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 13. Summable approach to zero vacuum energy, 28 December 2026
+
+[Energy rate](gap_energy_rate_dec28.md) derives an integrated
+bound $C_\epsilon d^{-2+\epsilon}$ on the absolute energy and
+a pointwise bound of the same order on its negative part. On
+the cited inputs, after the prescribed cutoff selection this
+gives convergence along the full sequence of periods at almost
+every displacement. See the [scope review](gap_energy_rate_review_dec28.md)
+and [finite controls](check_gap_energy_rate_dec28.py).
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 14. No concentration of the vacuum energy, 28 December 2026
+
+[Uniform vacuum energy](gap_uniform_vacuum_dec28.md) upgrades
+the integrated estimate of §13. On the cited construction
+inputs the energy tends to zero uniformly on compact interior
+intervals, even if the displacement varies with the period.
+The argument takes the cutoff limit first. It uses a common
+contact subtraction and reflection positivity on four families
+of slices. The [scope review](gap_uniform_vacuum_review_dec28.md)
+and [finite checks](check_gap_uniform_vacuum_dec28.py) record
+the assumptions, the real structure argument and the operator
+convention for the joint insertion.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 15. A real local mass reading with a simple zero, 28 December 2026
+
+[Local Ward](gap_local_ward_dec28.md) uses one fixed physical
+weight for the original two traces. For all sufficiently large
+periods, at sufficiently large depths for that period, the
+determinant is positive and the bare mass zero is simple
+throughout each stated compact interval. The argument uses the
+cited construction estimates and a local mass contact. See
+the [internal review](gap_local_ward_review_dec28.md) and
+[finite checks](check_gap_local_ward_dec28.py).
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 16. The slope in the bare mass variable, 28 December 2026
+
+[The bare derivative](gap_bare_slope_dec28.md) tends to $2$ at fixed
+period with the weight of §15 and the construction hypotheses there.
+The joint term created by the residual and the integrated mass is
+small relative to the spinor. Its leading flat reading vanishes on
+summing a complete parent cell. The [review](gap_bare_slope_review_dec28.md)
+and [finite tests](check_gap_bare_slope_dec28.py) cover the collar
+shift, relative estimates and exterior deletion signs. The depth
+threshold can still depend on the period.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 17. Convergent subtractions for the two local primitives, 28 December 2026
+
+[Radial subtraction](gap_radial_subtraction_dec28.md) derives
+the chiral relation on each spatial ray and the segment identity
+by subtracting the radial integrands at fixed local orders.
+The remainder from $0$ to $b$ is at most
+$C_\eta b^{1-\eta}/(1-\eta)$ between energy powers. This
+uses the selected construction, including its cohomology
+calculation. Section 5 gives a sufficient criterion for uniform
+bounds in a family. See the [scope review](gap_radial_subtraction_review_dec28.md)
+and [finite checks](check_gap_radial_subtraction_dec28.py).
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 18. One sequence of scales for an interval of couplings, 28 December 2026
+
+[Common interval](gap_common_interval_dec28.md) gives a selection
+at every interior displacement in a fixed compact interval $J$,
+assuming the cited construction estimates. It supplies a common
+positive lower bound for the chiral constant, ordinary depth
+subsequences on countable families and a varying-displacement
+limit that retains the local field ranks. The spectral threshold
+here can depend on the theory. See the [scope review](gap_common_interval_review_dec28.md)
+and the [finite checks](check_gap_common_interval_dec28.py).
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 19. One threshold across the compact interval, 28 December 2026
+
+[Compact family](gap_compact_family_dec28.md) proves, under
+the cited construction estimates, the existence of one positive
+threshold before the choice of coupling and good sector in
+the synchronized family. The full theory at each coupling
+retains its invariant projection. Section 6 explains the
+two [Lean](../mass_gap_formal_20261227/XuGap/UniformPrimitives.lean)
+[results](../mass_gap_formal_20261227/XuGap/CompactThreshold.lean)
+and the remaining premises. See the [scope review](gap_compact_family_review_dec28.md)
+and [finite controls](check_gap_compact_family_dec28.py).
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 20. The finite lattice inputs, 28 December 2026
+
+[The finite integral](gap_lattice_inputs_dec28.md) starts with
+probability Haar on the periodic $SU(2)$ links. It describes the
+Lean construction of the actual collar, four signed transports,
+Wilson gap, zero-mass half-overlap Pfaffian law and ordered sources
+at singular as well as invertible links. An eight-slot example
+gives a nonzero bare coincident singlet. See the
+[scope reviews](gap_lattice_inputs_review_dec28.md).
+
+## 21. Local overlap spectrum and the physical current, 28 December 2026
+
+The following chain controls one part of D01.2 on the selected
+trajectory. It concerns singular values of the Euclidean
+half-overlap, distinct from the physical translation spectrum.
+
+1. [Action (1)](gap_overlap_action_dec28.md) bounds the Wilson
+   action of two localized chiral trials on the original collar.
+2. [Core (1)](gap_low_core_dec28.md) proves local coercivity for
+   **one** trial under a bound of $7.30$ on the enlarged cube.
+3. [Boxes (1)–(3)](gap_marked_boxes_dec28.md) use the original
+   marked expansion for adaptive sources on high-action boxes.
+4. [Cell (3) and (11)](gap_cell_projection_dec28.md) reduce the
+   low inverse moment to transported cell averages under the stated
+   row bounds. Cell (4) is still needed on the regular averages.
+
+The [reviews](gap_overlap_action_review_dec28.md) state the
+dependencies. The [action](check_gap_overlap_action_dec28.py) and
+[cell](check_gap_cell_projection_dec28.py) checks test constants
+and algebra. No change to either score.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.

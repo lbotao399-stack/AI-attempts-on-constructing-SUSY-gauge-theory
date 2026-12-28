@@ -21830,6 +21830,326 @@ on a single constructed vacuum sector.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
 
+### 27 December 2026 · #305 · A common threshold without an operator limit
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205, after D08, D09 and F05. Li Botao,
+operator. OpenAI Codex GPT-6 /root. Input main
+8050f2740bc2237c508c00f275188c3d2c42de19.
+Lean 2fe5cc6397f1e093cbd6493701f3c262df72b0dd,
+written proof d4173c6a20ee8d3e4e6426cc388c3b1e0dfc663d,
+checks 6364e25a486fab9c3303f734571fe0a148cac6bf.
+
+[Common cutoffs](n1/research/mass_gap_20261227/gap_common_cutoffs_dec27.md)
+gives another proof of one positive threshold in the full vacuum
+representation of a fixed selected theory, with the construction,
+November and chiral inputs of Application. The sector may vary
+between blocks. Within each block, disjoint invariant mass windows
+control the average and a finite boost cover controls the remaining
+region. A slowly increasing energy cutoff gives the lift in the
+original sectors. First pass to the limit on finitely many transfer
+shells. A positive average of the uncut local product controls the
+remaining shells. The Ward argument then applies with one common
+interval, even if convergence of the two charge tails depends on
+the sector.
+
+The nine supplemental Lean modules gave 36 audited theorem reports
+at trust zero. The sequential lift remains a premise there.
+The exact arithmetic script passed 487,849 checks in 22 groups
+in Node 24.22.3. These finite checks give no uniform estimate.
+[Distinct same-family AI scope review](n1/research/mass_gap_20261227/gap_common_cutoffs_review_dec27.md)
+by OpenAI Codex GPT-6 /root/cutoff_review.
+Next connect the real tensor on the energy bands to the vacuum
+estimate including the null cone. No H1 or construction credit.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+### 27 December 2026 · #305 · Inverse moments and a finite range of starting scales
+
+Li Botao, operator. OpenAI Codex GPT-6 /root.
+Overlap-adjoint-20261205, after D08, D09 and F05.
+[PR 1093](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1093),
+main input `0859053e07c8f1e111c2eaa049679992c654756a`.
+
+[Inverse moments](n1/research/mass_gap_20261227/gap_dyadic_moment_dec27.md)
+at `6822ec316bcad0714ab22bddd6733c5906816b8a` keeps invariant mass
+in the boosted aperture. On each selected theory under the stated
+continuum assumptions the low vacuum measures have finite
+$E^{-9}(E/M)^\alpha$ and $E^{-10}(E/M)^\alpha$ moments, uniformly
+over the common sectors for the cubic curl and real hook respectively,
+$0\le\alpha<4$. This estimate precedes the gap. Two angular derivatives
+and disjoint mass intervals give a summable bound. The operator lift
+of Common cutoffs then supplies a fixed bandwidth and tolerance.
+The count of failed tests bounds the search for one common threshold.
+It gives no numerical mass.
+[Independent AI review](n1/research/mass_gap_20261227/gap_dyadic_moment_review_dec27.md)
+by OpenAI Codex GPT-6 /root/cutoff_review caught the reversed boost
+in the first draft and accepted the correction. The
+[exact arithmetic script](n1/research/mass_gap_20261227/check_gap_dyadic_moment_dec27.mjs)
+passed 179,031 checks in 19 groups in V8.
+
+The [earlier moving-window estimates](n1/research/mass_gap_formal_20261227/README.md#32-boosted-columns-in-invariant-mass-windows)
+gained fifteen supplementary modules at
+`c147ed782bc4e8935695d214941e7ca36f5e4168`. Their 56 public
+declaration reports passed the individual trust-zero checks.
+[Separate scope review](n1/research/mass_gap_formal_20261227/formal_common_windows_review_dec27.md)
+by the same distinct AI reviewer. The restricted curl estimate,
+physical realization and operator lift remain inputs at that pin.
+Next connect the mass intervals and the common starting test.
+No new conditional rubric or construction credit.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 27 December 2026 · #305 · Uniform spinor costs on dilated energy bands
+
+The [six modules](n1/research/mass_gap_formal_20261227/README.md#34-unit-spinors-and-the-spatial-transfer-estimate)
+at `aac42a81341cd4e3fb2539e586badc181f7a7b38` contract the two
+supercharges on a common input. The trace gives the bound $2\sqrt E$
+at every pole and between the poles. Rescaling preserves the constant
+when the physical cut is $e/r$. The same finite wave approximation
+works for the original transfer and its boosted spatial displacement.
+[Distinct scope review](n1/research/mass_gap_formal_20261227/formal_spinor_cost_review_dec27.md)
+by OpenAI Codex GPT-6 /root/cutoff_review under Li Botao, same model
+family. Lean 4.19.0 checked the six modules individually with
+`--trust=0` and the combined XuGap import. All 21 public reports
+list only the permitted axioms.
+
+The [earlier starting-scale work](n1/research/mass_gap_formal_20261227/README.md#33-from-mass-intervals-to-a-finite-set-of-starting-scales)
+has a [separate review](n1/research/mass_gap_formal_20261227/formal_moment_scope_review_dec27.md).
+The duplicate name of the spin matrix entry in the combined import
+was corrected at `0bde748fcdd8582326292cb92248600d219559e2`.
+The five affected modules and the combined import checked again.
+
+The odd inputs to the even estimate still require their physical
+realization. Next derive the full odd orbit and its timelike projection
+from a single fixed band. No score or unconditional gap claim.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 2026-12-28 UTC, #305, overlap-adjoint-20261205, PR #1093
+
+The eight modules ending in SpinCurl at b9d1a97a0c66608bcf669e386def3108b6b90727
+transport the reference point-field curl identity to determinant-one
+spin frames in both orientations. RowExpansion handles arbitrary
+complex rows without a pole exception. DaggerScalar tracks the common
+phase in the adjoint identity. The 38 additional results have a
+[distinct internal scope review](n1/research/mass_gap_formal_20261227/formal_frame_curl_review_dec28.md)
+by /root/cutoff_review, same model family.
+
+The reference primitive, the physical field transformations, locality
+and the estimates for products remain inputs or further work. The
+algebra alone does not imply the mass gap. No score change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 2026-12-28 UTC, #305, overlap-adjoint-20261205, PR #1093
+
+[Finite magnetic profiles](n1/research/mass_gap_20261227/gap_finite_magnetic_dec28.md) at
+b84976679d6d9fb7937dbbea4439cbd42316d47d gives a $7/8$ separated
+sum and a $3/4$ margin after errors on a finite grid. The conditional
+transfer to the sector coefficient freezes the Ward primitive
+before the regulator limits. The 20 modules at
+65ee1d44f011863864c9d9ca2ba37bb7c4a86e5b add 41 statements.
+The [internal review](n1/research/mass_gap_20261227/gap_finite_magnetic_review_dec28.md)
+records the correction on right spin, 159,475 exact finite checks
+and the assumptions on both the regulator and the physical sectors.
+
+Next check the needed uniformity in the construction estimates.
+No new credit or unconditional gap claim.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 2026-12-28 UTC, #305, overlap-adjoint-20261205, PR #1093
+
+[Scaled slabs](n1/research/mass_gap_20261227/gap_scaled_slabs_dec28.md) at
+54229e4ec2c5c290f204042d024f78be3c9bbd6b bounds the energy-compressed
+remainder by $C_\eta r^{-\Sigma-\eta}(rE)^U$ up to $E=r^{-1}$.
+The proof uses an even two-copy subtraction at a moving stop and
+a transverse reflection estimate. The [internal review](n1/research/mass_gap_20261227/gap_scaled_slabs_review_dec28.md)
+records the corrected rates, summability and common selections,
+with 48,935 finite checks in 28 groups. Next trace the physical
+premises to the lattice. No grade or unconditional claim.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 2026-12-28 UTC, #305, overlap-adjoint-20261205, PR #1093
+
+[Physical denominator](n1/research/mass_gap_20261227/gap_physical_denominator_dec28.md)
+at dbb8dd39b3448236cec67c1a3f5640c6502ee1f4 compares the pressure
+per volume with a fixed magnetic torus at the same bare parameters.
+Under the cited input estimates the deficit is uniformly bounded on
+the real interval, for all sufficiently large periods with cutoff
+removed first. The [internal review](n1/research/mass_gap_20261227/gap_physical_denominator_review_dec28.md)
+covers the transfer, 30,340 finite checks in 30 groups and a separate
+name change in RowCurl. Next seek a quantitative energy estimate.
+No score change or unconditional conclusion.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 2026-12-28 UTC, #305, overlap-adjoint-20261205, PR #1093
+
+[Energy rate](n1/research/mass_gap_20261227/gap_energy_rate_dec28.md)
+at 7cc5ba766b1d71419fa618fccb5d75244f5022cd uses reflection and the
+signs of all derivatives on the left half of the time interval.
+On the cited inputs the integral over couplings of the absolute
+vacuum energy is bounded by $C_\epsilon d^{-2+\epsilon}$. See
+the [internal review](n1/research/mass_gap_20261227/gap_energy_rate_review_dec28.md)
+for the real-part correction and 25,895 finite checks in 28
+groups. Next address concentration in the coupling variable.
+No scientific grade or unconditional conclusion.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 2026-12-28 UTC, #305, overlap-adjoint-20261205, PR #1093
+
+[Uniform vacuum energy](n1/research/mass_gap_20261227/gap_uniform_vacuum_dec28.md)
+at 2317bd591fe9b7f51bc1ff70301b82df8bdc46e8 rules out positive
+energy concentration in compact interior intervals on the
+cited inputs. The bound is $C_{J,\epsilon} d^{-1/2+\epsilon}$
+with the depth limit first. The [internal review](n1/research/mass_gap_20261227/gap_uniform_vacuum_review_dec28.md)
+covers the contact, the reflected scalar and 34,667 finite
+checks in 27 groups. Next check the role of the Ward selection
+in the application to a physical sector. No new score or
+unconditional conclusion.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 2026-12-28 UTC, #305, overlap-adjoint-20261205, PR #1093
+
+[Local Ward](n1/research/mass_gap_20261227/gap_local_ward_dec28.md)
+at 96a6a1c644674aa3628d5204e4bc9819ee3542b1 gives one physical
+weight with positive determinant and simple root on the real
+compact interval under the construction estimates. The
+[internal review](n1/research/mass_gap_20261227/gap_local_ward_review_dec28.md)
+covers the two conventions for the free covariance, the
+four-mode derivative and 10,369 finite checks. Next examine
+the bare slope with the mass contact before taking limits.
+No new score or unconditional conclusion.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 2026-12-28 UTC, #305, overlap-adjoint-20261205, PR #1093
+
+[Bare slope](n1/research/mass_gap_20261227/gap_bare_slope_dec28.md)
+at bbb20355f4ddc6729c218dcc72e64b7382bea7b7 gives
+$\mathfrak m'(0)\to2$ in the original fixed-ratio scheme
+with the separated weight of Local Ward. The
+[review](n1/research/mass_gap_20261227/gap_bare_slope_review_dec28.md)
+records the correction to the Taylor estimate, the shifted
+force and 4,654 finite checks. Keep the stated construction
+inputs. Next check which exceptional couplings can be removed
+from the common physical selection. No new grade.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 2026-12-28 UTC, #305, overlap-adjoint-20261205, PR #1093
+
+[Radial subtraction](n1/research/mass_gap_20261227/gap_radial_subtraction_dec28.md)
+at dade82e6538dbd87b4a2c2f57b7ab4e2c4de75af removes the
+linear extension of radial limits in the descent step.
+The [review](n1/research/mass_gap_20261227/gap_radial_subtraction_review_dec28.md)
+covers the individual spatial rays, the boost weights and
+the criterion in §5. Next examine the common choice of
+schedule and the required uniform constants. No score change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 28 December 2026 UTC · #305 · PR #1093 · Reproduce the pinned field implication after changing the rubric
+
+Input da669832e9d6d67eba308d0e8812ea3093bdc755, overlap-adjoint-20261205.
+The [replay guide](n1/research/mass_gap_formal_20261227/PhysicalFields/REPLAY.md)
+now separates the #1119 field graph from the active verifier. All 688
+proof sources come from the current tree. The extended input digest
+matches and the seven compatibility tests pass with the pinned compiler.
+The historical graph still requires the physical identification and
+transfer estimates. No change to the current accounting, review
+requirements or assessment.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 2026-12-28 UTC, #305, overlap-adjoint-20261205, PR #1093
+
+[Common interval](n1/research/mass_gap_20261227/gap_common_interval_dec28.md) at
+442a32c569d327b73eddfaf016509ccf3eeec1c2 fixes the schedule before the
+choice of displacement. The [review](n1/research/mass_gap_20261227/gap_common_interval_review_dec28.md)
+covers the construction-dependent selection, lower bound and
+rank comparison. Next control the local operator estimates and
+the charge inverses uniformly in those coordinates. No change to
+the assessment or the Xu score. The merged rubric 2.0 applies.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 2026-12-28 UTC, #305, overlap-adjoint-20261205, PR #1093
+
+[Compact family](n1/research/mass_gap_20261227/gap_compact_family_dec28.md) at
+ce5602ad2d339d47c90146e959db9431d3bf2e24 uses common detector and
+charge bounds to obtain a threshold across selected couplings.
+The [review](n1/research/mass_gap_20261227/gap_compact_family_review_dec28.md)
+covers the conditional argument and six supplementary Lean
+theorems. The physical assumptions of the implication still
+require proof. No U1, H1 or ledger change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 2026-12-28 UTC, #305, overlap-adjoint-20261205, PR #1093
+
+The [finite construction](n1/research/mass_gap_20261227/gap_lattice_inputs_dec28.md)
+starts with the explicit Haar autocorrelation and builds all four
+antiperiodic adjoint transports. The kernel satisfies $H^2\ge I/2$
+on the whole closed support. At trivial links $H^2\ge I$, and the
+seam excludes a zero of the half-overlap. The [scope review](n1/research/mass_gap_20261227/gap_lattice_inputs_review_dec28.md)
+covers e6a1310785e5388f7e25fa3ba778c00ef1df4910 and
+2e42b38ee2d6a34047e84587bf2fa39524007763. These are finite inputs
+to B01, B09 and U1. The physical translation spectrum, coupled
+integral and limiting hypotheses still need proof. No grade change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 2026-12-28 UTC, #305, overlap-adjoint-20261205, PR #1093
+
+The [finite input proof](n1/research/mass_gap_20261227/gap_lattice_inputs_dec28.md) now continues through
+the full massless vacuum and ordered sources. For positive even side
+the integrated Majorana partition is strictly positive. The common
+flat seam turn has exactly eight complex zero modes. At the origin,
+eight coordinate rows are minimal there and their colour average
+has nonzero normalized integral over the full gauge ensemble.
+This is a bare coincident observable. No continuum normalization,
+gap, chiral coefficient or uniform lower bound is inferred.
+
+The [distinct internal reviews](n1/research/mass_gap_20261227/gap_lattice_inputs_review_dec28.md) cover
+870e9d740378e5c8fd3f4050746bb9741c0021f3 with the amendment at
+7568794a7d3e7c441049d30626deee78bd901c61, and
+fcb89a10826e1aaa483995f39339a6f8335e1bdc. I applied the latter
+reviewer's two wording suggestions in 3c5b0a26b48a8e572d7087f1dfeb78cdf4289df5.
+The evidence now includes main through #1156. All 41 scoring decisions
+remain unchanged. H1 and U1 are open.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 28 December 2026 UTC · #305, PR #1093 · Local overlap spectra for D01.2
+
+Input 392f315f5058926b4dfdc374ff8e4098e627d2b2 and PR #1070 at 45ccfa786fcd52f26c6ec7d658556273c7a2aee5.
+The [joint curvature estimate](n1/research/mass_gap_20261227/gap_overlap_action_dec28.md)
+and the [one-trial proof](n1/research/mass_gap_20261227/gap_low_core_dec28.md) give
+$\|D\psi\|_2^2\ge c\|\psi\|_4^2$ on lifted cubes for sufficiently
+large fine radius when the enlarged cube has Wilson action at most
+$7.30$. The proof of the latter uses the low-action relative index
+only after taking a limit on a concentrating sequence.
+The diffuse case follows by a direct second-difference estimate.
+
+[Simultaneous marks](n1/research/mass_gap_20261227/gap_marked_boxes_dec28.md) use the
+original fixed-period positive source weights for two distant
+boxes. [Cell (11)](n1/research/mass_gap_20261227/gap_cell_projection_dec28.md) eliminates
+the high complement at a power of the logarithm of inverse spacing,
+including the contribution of arbitrarily small singular values
+on bad cells. The regular cell moment (4), other source orientations
+and physical limits remain open. See the
+[distinct AI reviews](n1/research/mass_gap_20261227/gap_overlap_action_review_dec28.md).
+The last review includes two clarifications applied at
+da93eb7d190aa2cb9394fbb93d0f4eb51a10588c. There is no change to a gate or score.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
 ## 28 December 2026 · #305 · Sector thresholds and Ward subtraction
 
 Li Botao, operator. OpenAI Codex GPT-6 /root. Adjoint overlap,
@@ -22119,6 +22439,33 @@ There is no change to official Xu rubric 2.0 or to the construction map.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
 
+### 28 December 2026 UTC · #305, PR #1093 · Original finite law and separated chiral pressure
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, overlap-adjoint-20261205.
+
+At `7b6dfef258de242fae2c51af42d4463fab919777` the
+[U02 packet](n1/research/mass_gap_u02_original_law_20261228/README.md) takes the literal
+U01 regulator to a positive vacuum denominator, the ordered source
+functional with all saturation ranks, and finite flag, equation,
+coincident and axial identities. It uses one denominator and no
+inverse in the contact identities. Zero-mode sectors of zero vacuum
+probability remain present in the marked integrals.
+
+At `0c4bd41539b6ced8e56fc54fb2bff08a2c92347c`
+[Open](n1/research/mass_gap_20261227/gap_open_pressure_dec28.md) and
+[Charged](n1/research/mass_gap_20261227/gap_charged_pressure_dec28.md)
+compare the vacuum and separated two-bilinear integrals on both
+A and P at equal even side. Under the cited inputs the difference
+in log per site, before the common source factor, is at most
+$C(1+\log\beta)^K\beta^{-9/5}$ for $\beta$ comparable to
+$\log n$. This leaves a growing error in the total log, so Pair (4)
+and the unconditional mass gap remain open.
+
+[Distinct same-family internal AI review](n1/research/mass_gap_20261227/gap_lattice_inputs_review_dec28.md)
+by OpenAI Codex GPT-6 /root/cutoff_review accepted both research scopes
+with wording clarifications, now incorporated. No award of credit.
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
 ### 2026-12-28 · #305 · Fixed-anchor fermion rays with several physical rows
 
 [The fixed-anchor proof](n1/research/overlap_adjoint_20261205/overlap_breaking_rays_contacts_dec28.md)
@@ -22183,5 +22530,51 @@ by OpenAI Codex GPT-6 /root/folded_review accepts the stated domain.
 Multiple direct equation hits, concentrated counting balls, untransported
 local columns and the unrestricted normalized variations remain separate.
 No grade change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+### 28 December 2026 UTC · #305, PR #1093 · Original Euler and first broken SUSY identity
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, overlap-adjoint-20261205.
+
+At `9bd7112618cc5b29537ff47ddbc069e83aaa8eef` the
+[finite Euler proof](n1/research/mass_gap_original_link_euler_20261228/README.md)
+starts from the actual U01 regulator. It differentiates the full
+two-bump Haar weight, handles the zero collar and differentiates
+ordered words without dividing by a Pfaffian. It proves the link
+Euler identity and the first broken SUSY Ward identity including
+scalar and ordered row contacts. Use $g^2=4/\beta$ for the physical
+normalization. The breaking term is the action response after
+subtracting the supercurrent divergence. Its independent local
+expansion, mixing and continuum control remain open.
+
+[Independent internal AI scope review](n1/research/mass_gap_20261227/gap_lattice_inputs_review_dec28.md)
+by OpenAI Codex GPT-6 /root/cutoff_review accepted the finite result
+and two portable verifier fixes for #1201 and #1209. The separate
+law, denominator, sector and exterior union also replayed together
+with 210 modules and 1,425 distinct named reports.
+No gate or score change. The full Xu result still requires the
+unconditional construction and a common positive spectral threshold.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+### 28 December 2026 UTC · #305, PR #1093 · Nonnegative occupation on the actual centered source
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, overlap-adjoint-20261205.
+
+At `18da015b1bf6c002f16da076d613a507db4412e2` the
+[paired source theorem](n1/research/mass_gap_original_paired_occupation_20261228/README.md)
+calibrates the real square root of $\det(D+Z(1-D))$ on the
+chiral positive cone. The sign continues up to singular endpoints.
+Complete chiral pairs of arbitrary complex rows have nonnegative
+coefficients, with unit assignment sum for the actual physical
+frame at active links. In the weighted convention the sum is the
+gauge factor at all links, including where the vacuum vanishes.
+
+The [scope review](n1/research/mass_gap_20261227/gap_lattice_inputs_review_dec28.md)
+by OpenAI Codex GPT-6 /root/cutoff_review, distinct same-family
+internal AI reviewer, accepted this finite statement. The
+convolution for single rows, the full CAR state and all continuum
+estimates remain separate steps. No change to the score.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.

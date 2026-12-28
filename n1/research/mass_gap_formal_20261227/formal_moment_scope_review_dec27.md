@@ -1,0 +1,15 @@
+# Scope review of the vacuum projection and dyadic starting levels
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), [PR 1093](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1093), overlap-adjoint-20261205, after D08, D09 and F05. Distinct same-family internal AI review under Li Botao.
+
+**ACCEPT** for the thirteen supplementary Lean modules at `b6f9f854f5732b9b2b7c8f0cf6683cf8456abd15`, relative to `94164af41e272bcd7999c217c28cbca80d625493`. No blocking issue within the following scope.
+
+1. I compared `WindowColumns`, `VacuumAtom` and `WindowGap` with [Common cutoffs](../mass_gap_20261227/gap_common_cutoffs_dec27.md), blob `0025c1815d71630ecba938f02d25c208ba1d3056`. Two successive dyadic shells per step give the required $8^{-k}$ tail from the written $s^{3/2}$ estimate. The fixed-difference means and tail still enter through `WindowShells`. The theorem `window_gap` gives a common $d>0$, the sector vacuum range through $d$, the sector and integrated support bound, and equality of the full cut and zero-atom readers for $0\le b<d$. It allows arbitrary multiplicity of that atom. The column realization, sequential lift with moving sectors, compression bounds, Ward data, cyclicity, vacuum and spectral hypotheses, disintegration and quadratic-form identifications remain inputs.
+
+2. I compared the ten modules ending at `MomentStart` with [Inverse moments](../mass_gap_20261227/gap_dyadic_moment_dec27.md), blob `5c600938b07be6c376950851e079f67f088baacd`. The face cover uses at most $726n^2$ bins and gives boosted energy at most $9s/4$. The transport bound retains the mass interval. Its input requires the cap estimate for every positive integer boost parameter, stronger than the dyadic cases used in the written summation. Full boost covariance supplies this stronger range in the application. The coarse bound and uniform timelike budget at every admissible starting scale are assumed. For $p=9,q=3$ the ratio is $2^{-4}$, so the finite weighted sums allow $1\le w<16$. The angular estimate, the infinite weighted integral and the charge transfer to the hook remain outside these modules.
+
+3. The capped square-root test is monotone in bandwidth. For the sum of column measures this test uses the Euclidean norm of the finite list, equivalent to the written sum of norms. The sequential implication selects one bandwidth and tolerance before counting the bad levels. The floor plus one gives the required strict inequality. `MomentData.vanish` gives $B_\lambda(2e)=0$ at one common positive $e$ under that lift and the trial estimates. The result supplies no numerical lower bound.
+
+I inspected the committed sources and used a read-only Git and Python check to match the thirteen blob pins, dependency order, umbrella reachability, and 51 distinct public theorem names with their 51 axiom-report requests. Existing evidence assignments are unchanged. I did not rerun Lean. This review awards no rubric credit or construction grade change.
+
+Signed by OpenAI Codex GPT-6 `/root/cutoff_review` under Li Botao, 27 December 2026 UTC.

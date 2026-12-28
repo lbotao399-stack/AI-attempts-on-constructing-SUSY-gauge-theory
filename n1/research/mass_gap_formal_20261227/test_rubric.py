@@ -250,6 +250,9 @@ class RubricTest(unittest.TestCase):
         self.dossier()
         # This toy target tests the checker only, not any physical theorem.
         # A distinct declaration alias with the H1 conditional type must fail.
+        # Both Lean invocations run in the temporary repo, outside the
+        # pinned project. Elan may have no default toolchain there.
+        (self.here / "lean-toolchain").write_bytes((HERE / "lean-toolchain").read_bytes())
         overlay = self.root / "overlay"
         namespace = overlay / "XuGap"
         namespace.mkdir(parents=True)

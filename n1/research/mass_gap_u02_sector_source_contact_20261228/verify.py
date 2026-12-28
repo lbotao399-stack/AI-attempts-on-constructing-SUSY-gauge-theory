@@ -59,6 +59,17 @@ def load(root):
     return order
 
 
+def audit_lines(mod, data, out):
+    # The reviewed Lean 4.19 output in the original
+    # denominator packet ROOT_AUDIT.txt:2 contains this
+    # one tactic suggestion. Keep every other diagnostic fatal, including
+    # a repeated suggestion or one in any different source.
+    if (mod == "XuGap.ActualU2GWAlgebra" and hashlib.sha256(data).hexdigest() ==
+            "db84a54fa091c2948afcea208cfe7a1b013248fe562990d45c104b46a7dfb2f4"):
+        out = out.removeprefix("Try this: abel_nf\n")
+    return re.sub(r"\n[ \t]+", " ", out).splitlines()
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--repo-root", type=Path, default=HERE.parents[2])
@@ -77,8 +88,10 @@ def main():
     for p in pkgs:
         if run(project, "git", "-C", str(project / ".lake/packages" / p["name"]), "rev-parse", "HEAD") != p["rev"]:
             raise ValueError(f"package pin {p['name']}")
-    external = [x for x in run(project, "lake", "env", "printenv", "LEAN_PATH").split(os.pathsep)
-                if x and Path(x).resolve() != (project / ".lake/build/lib/lean").resolve()]
+    # Lake emits project-relative entries. Rebuild only against the pinned
+    # package objects, without any already built XuGap modules.
+    external = [str(project / ".lake/packages" / p["name"] / ".lake/build/lib/lean")
+                for p in pkgs]
     with tempfile.TemporaryDirectory(prefix="actual-u02-sector-") as t:
         overlay = Path(t)
         env = dict(os.environ, LEAN_PATH=os.pathsep.join([str(overlay), *external]))
@@ -87,9 +100,12 @@ def main():
             src = (overlay / Path(*mod.split("."))).with_suffix(".lean")
             src.parent.mkdir(parents=True, exist_ok=True)
             src.write_bytes(data)
-            out = run(overlay,"lean","-j1","--trust=0","-R",str(overlay),"-o",str(src.with_suffix(".olean")),str(src),env=env)
+            # Resolve lean-toolchain from the pinned project, even when
+            # elan has no global default. -R keeps sources in the overlay.
+            out = run(project, "lean", "-j1", "--trust=0", "-R", str(overlay),
+                      "-o", str(src.with_suffix(".olean")), str(src), env=env)
             actual = set()
-            for line in re.sub(r"\n[ \t]+", " ", out).splitlines():
+            for line in audit_lines(mod, data, out):
                 m = AUDIT.fullmatch(line)
                 if not m:
                     raise ValueError(f"unexpected compiler output {mod}: {line}")

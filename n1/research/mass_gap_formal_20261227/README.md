@@ -11,7 +11,7 @@ Kai Xu, [arXiv:2612.20720v2](https://arxiv.org/abs/2612.20720v2),
 1071–1192 and 2181–2245. SHA-256
 **8fc6803b050660df6e5c27e270f16cbc398f0145cf8c6dd6f942a8a4dfdb3b66**.
 
-[Unconditional completion standard](COMPLETION.md) · [Current score](SCORE.md)
+[Unconditional completion standard](COMPLETION.md) · [Current score](SCORE.md) · [Replaying the separate field implication](PhysicalFields/REPLAY.md)
 
 ## 1. The two conclusions
 
@@ -1597,6 +1597,262 @@ $$
 $$
 This also excludes a nonzero null momentum without a limit in rapidity.
 
+### 3.1. One threshold in a direct integral
+
+A positive threshold in almost every factor can have essential
+infimum zero. In [Common cutoffs](../mass_gap_20261227/gap_common_cutoffs_dec27.md)
+the sector may change between blocks of trial energies. Inside
+each block it stays fixed. Disjoint mass windows then give a
+bound on the block mean that is uniform over the sectors.
+One diagonal choice makes all the fixed-band tests small.
+The written argument uses increasing bounded energy cutoffs
+in the original Hilbert spaces to lift this smallness. It
+takes the limit at fixed transfer range before discarding
+the very low transfers.
+
+* [SpinCube](XuGap/SpinCube.lean) bounds the entries of the
+  cubic spin action. [LevelScale](XuGap/LevelScale.lean)
+  separates factorial scales. [LevelMean](XuGap/LevelMean.lean)
+  and [LevelIntegral](XuGap/LevelIntegral.lean) handle the means,
+  integration and countable sums. [LevelSelection](XuGap/LevelSelection.lean)
+  chooses one level for a growing finite set of tests.
+* [TrialEstimates](XuGap/TrialEstimates.lean) normalizes the
+  physical estimates. [UniformShrinking](XuGap/UniformShrinking.lean)
+  uses a common tolerance to exclude an adversarial sequence
+  of sectors. [CommonWard](XuGap/CommonWard.lean) passes from
+  common vanishing to the spectral result with separate charge
+  limits in each sector. [IntegratedSupport](XuGap/IntegratedSupport.lean)
+  passes a common mass bound to the disintegrated vector measures.
+* The sequential lift, field estimates, Ward data and
+  disintegration remain inputs to these formal results.
+  The [finite checks](../mass_gap_20261227/check_gap_common_cutoffs_dec27.mjs)
+  cover the exponents, boosts and operator signs. The analytic
+  estimates require the written proofs and their hypotheses.
+
+### 3.2. Boosted columns in invariant mass windows
+
+The fifteen additional modules at
+[`c147ed78`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/c147ed782bc4e8935695d214941e7ca36f5e4168)
+expand the spectral estimates in §§1–3 of Common cutoffs.
+The [scope review](formal_common_windows_review_dec27.md)
+records the hypotheses still needed.
+
+* [NullMesh](XuGap/NullMesh.lean), [MassRim](XuGap/MassRim.lean)
+  and [RimPower](XuGap/RimPower.lean) cover the region
+  $p^0\le b$, $0\le p^2\le (b/n^2)^2$, including the vertex.
+  The squared norm divided by $b^p$ costs $O(n^{3+q-p})$.
+  Here $q$ controls the squared boost entries.
+  [CovariantRows](XuGap/CovariantRows.lean),
+  [TensorBoost](XuGap/TensorBoost.lean),
+  [NullMass](XuGap/NullMass.lean) and [SpinGrowth](XuGap/SpinGrowth.lean)
+  apply this to the rank-three real tensor and cubic spinor.
+  The exponents are $-1$ and $-3$. The input measures can
+  have infinite total mass.
+* [MassWindows](XuGap/MassWindows.lean),
+  [InteriorAverage](XuGap/InteriorAverage.lean) and
+  [SectorOrbits](XuGap/SectorOrbits.lean) use a single finite
+  measure for the local smeared vector in each sector of a block.
+  The rotation argument retains a common modulus for the
+  difference vectors as an assumption. [WindowFrame](XuGap/WindowFrame.lean)
+  tracks invariant mass under the boost.
+  [WindowOdd](XuGap/WindowOdd.lean) and
+  [WindowEven](XuGap/WindowEven.lean) bound the restricted
+  columns given the spectral, translation and charge identities.
+  In the even estimate the inverse derivative is used on a
+  patch where it is bounded in the divided variables.
+* [WindowSum](XuGap/WindowSum.lean) controls a telescope of
+  differences with a uniformly small tail.
+  [FullVacuumMean](XuGap/FullVacuumMean.lean) recovers the
+  full mean by fixing the relative width first. At this pin
+  the restricted curl estimate remains an input to
+  `SpinVacuum.mean_of_window`. Neither the continuum
+  realization of that input nor the operator lift is part
+  of those fifteen modules.
+
+The 56 public declaration reports of these additional modules
+were checked individually at trust zero. This supplementary
+work gives no additional D2 or H1 credit. For the stronger
+estimate on ordinary dyadic intervals see
+[Inverse moments](../mass_gap_20261227/gap_dyadic_moment_dec27.md)
+and its [separate written review](../mass_gap_20261227/gap_dyadic_moment_review_dec27.md).
+
+### 3.3. From mass intervals to a finite set of starting scales
+
+The [thirteen modules at b6f9f854](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/b6f9f854f5732b9b2b7c8f0cf6683cf8456abd15)
+supply two conclusions under separate sets of assumptions.
+See the [scope review](formal_moment_scope_review_dec27.md).
+
+First, [WindowColumns](XuGap/WindowColumns.lean) and
+[WindowGap](XuGap/WindowGap.lean) join the estimates of §3.2 to
+the uniform compression and Ward theorems. The input includes the
+means for the fixed shell differences, the uniform tail, the operator
+lift, the compression estimates and the Ward and spectrum data.
+A single positive $d$ works for every sector in the given family.
+For vector measures with the stated disintegration on open sets,
+[VacuumAtom](XuGap/VacuumAtom.lean) identifies the full energy
+projection at every $0\le b<d$ with the projection at momentum zero.
+The latter can have rank greater than one.
+
+Second, the proof of [Inverse moments](../mass_gap_20261227/gap_dyadic_moment_dec27.md)
+allows a finite bound on how many consecutive tests can fail.
+[FaceAxis](XuGap/FaceAxis.lean) and [FaceMesh](XuGap/FaceMesh.lean)
+choose a large coordinate and its sign, then use just the other
+two coordinates to cover the sphere. At boost $n\ge1$ this costs
+at most $726 n^2$ cells. [FaceEnergy](XuGap/FaceEnergy.lean)
+maps the outer energy shell at invariant mass at most $s$ into
+energy at most $3s$. [MassTransport](XuGap/MassTransport.lean)
+uses a row inequality on each *unchanged* mass interval. Its
+iteration from scale $s$ to $2^ks$ costs at most
+$1452 A (2^k)^{q+2}$ for squared matrix growth $A n^q$.
+
+[MomentScale](XuGap/MomentScale.lean), [MomentSplit](XuGap/MomentSplit.lean)
+and [MomentBudget](XuGap/MomentBudget.lean) normalize by energy
+to power $p=q+2+d$. Here $d>0$ denotes an integer exponent.
+The row inequality, the coarse spectral bound and an upper bound $U$
+on the timelike rest series enter explicitly. With these inputs,
+the weighted difference sum for any two finite ranges and
+$1\le w<2^d$ is at most
+$$
+                  \frac{1452 A U}{1-w2^{-d}}.
+$$
+The low-mass remainder tends to zero by the coarse bound.
+This includes the null contribution. The [series argument](XuGap/SeriesBudget.lean)
+and [finite selection](XuGap/FiniteStart.lean) feed
+[MomentStart](XuGap/MomentStart.lean). Given also the sequential
+operator lift and trial inequalities, it supplies a bandwidth $K$,
+a first level $J$ and an explicit final level $J+$`startCount`.
+The same final level works even if different sectors have different
+good tests in the interval. Neither the lift nor a numerical value
+of $K$ follows from the series inequality. No additional formal
+rubric row is claimed for either result.
+
+### 3.4. Unit spinors and the spatial transfer estimate
+
+These lemmas address the compatibility of the physical charges,
+dilation and dual boost in Xu §6 and C.2. See the
+[scope review](formal_spinor_cost_review_dec27.md) of the six modules
+at `aac42a81341cd4e3fb2539e586badc181f7a7b38` in [#1093](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1093).
+
+For $\|u_0\|^2+\|u_1\|^2=1$, contract the two components on **one**
+vector before taking a supremum. The identity
+$$
+  (\alpha a+\beta b)^2+(\alpha b-\beta a)^2
+   =(\alpha^2+\beta^2)(a^2+b^2)
+$$
+with nonnegative norms reduces the estimate to the trace of the
+supersymmetry algebra. [SpinorCost](XuGap/SpinorCost.lean) gets
+$2\sqrt E$ uniformly for each chiral combination.
+[SpinorBand](XuGap/SpinorBand.lean) proves that the complementary
+spinor $(-u_1,u_0)$ gives determinant one with $\bar u$. It also
+proves annihilation of the vacuum and preservation of the interior
+projection. [SpinorMixed](XuGap/SpinorMixed.lean) contracts the mixed
+bracket in both slots. With lengths measured in units of $r>0$ the
+cut is $e/r$, the charges acquire $\sqrt r$ and the generator $r$.
+[SpinorScale](XuGap/SpinorScale.lean) checks both the cost and the
+derivative on the rescaled orbit.
+
+[EvenSpinor](XuGap/EvenSpinor.lean) applies the two odd estimates
+at weight $j+1/2$ to a regular even orbit with this derivative.
+The even result has order $E^{j+1}\sqrt{s}$ and its strict timelike
+vacuum limit is for each fixed admissible $s$. An odd estimate at one
+separation alone would not give the required uniform radial bound.
+
+[BoostInsert](XuGap/BoostInsert.lean) derives the second translation
+in a boosted spatial box directly from a TransferBand. If $R$ fixes
+time, its dual displacement is
+$$
+ R^{-1}\big(y_3(e^{-1}-e)/2,\ y_1,\ y_2,\ y_3(e^{-1}+e)/2\big).
+$$
+After adding this displacement to the first argument, the phase
+factors into the original phase and the spatial phase at the boosted
+momentum. In particular there is a common plane wave expansion, with
+the original uniform bound. This identity does not assume a density
+of the transfer measure. The physical odd estimates and construction
+of the separated-field and collision inputs are outside this result.
+No additional rubric credit is claimed.
+
+### 3.5. Descent in an arbitrary spin frame
+
+[Proof commit](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/b9d1a97a0c66608bcf669e386def3108b6b90727)
+and [scope review](formal_frame_curl_review_dec28.md).
+This is a point-field calculation for both chiralities. It uses the
+conventions of Xu v2, §4 and Appendix A, source
+lines 804–831 and 1422–1443. The indices in Lean start at zero.
+
+Write $c=c_X\ne0$, $S=c^{-1}X$ and $c_1=-1/(2c)$. For an ordered
+pair of dotted spinors $z,t$ put $[z,t]=z_0t_1-z_1t_0$ and require
+$[z,t]=1$. For any dotted row $r$ let $p_i(r)=\sum_j r_j d_{ij}$,
+$J_i(r)=\sum_j r_j J_{ij}$ and $q_r=\sum_j r_j\bar Q_j$.
+[CurrentScalar](XuGap/CurrentScalar.lean) and
+[SpinBasis](XuGap/SpinBasis.lean) give
+$$
+ q_t S=0,\qquad q_tq_z J_{ij}=-2c\,d_{ij}S,\qquad
+ a_i(r)=c_1 q_z J_i(r),\qquad q_t a_i(r)=p_i(r) S.
+$$
+The divergence equation and the mixed bracket give the double
+variation. The order of the determinant matters. It fixes the sign
+of the antisymmetric product of the two dotted charges.
+
+Suppose $p_1(z)a_0(z)-p_0(z)a_1(z)=q_t B$. Let
+$B_{10}=B$, $B_{01}=-B$ and $B_{00}=B_{11}=0$.
+[RowCurl](XuGap/RowCurl.lean) and
+[RowExpansion](XuGap/RowExpansion.lean) then prove
+$$
+ p_i(r)a_k(z)-p_k(z)a_i(r)=
+ q_t\left([r,t] B_{ik}+[z,r]\left(\tfrac12 Q_i a_k(z)-c_1 p_k(z)J_i(z)\right)\right).
+$$
+The two coefficients come from $r=[r,t]z+[z,r]t$. This formula
+includes the cases $r=z$ and $r=t$. It requires no division by
+an individual spinor component.
+
+[ReferenceCurl](XuGap/ReferenceCurl.lean) uses the supplied reference
+identity in the point multiplet at $z=(1,0)$ and $t=(0,1)$.
+[DaggerScalar](XuGap/DaggerScalar.lean) supplies the conjugate equation.
+Transposing the current and derivative indices produces the opposite
+orientation. The same nonzero adjoint phase occurs on both sides.
+[SpinPush](XuGap/SpinPush.lean) derives the transformation of the
+derivatives from that of the two charges. [SpinCurl](XuGap/SpinCurl.lean)
+then transports the reference equation to the chosen frame.
+
+The result requires the multiplet equations, a realization of the
+charge and current transformations, and the specified adjoint for
+the second orientation. It leaves the physical origin of the
+reference curl, the condensate and the estimates on products at
+distinct points open. The eight modules add 38 audited results and
+claim no new rubric credit.
+
+### 3.6. Nonvanishing with a common bound in physical sectors
+
+[Finite magnetic profiles](../mass_gap_20261227/gap_finite_magnetic_dec28.md)
+and [review](../mass_gap_20261227/gap_finite_magnetic_review_dec28.md)
+describe the hypotheses and the 41 statements at the
+[proof pin](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/65ee1d44f011863864c9d9ca2ba37bb7c4a86e5b).
+
+For a contraction on four columns of norms at least $15/16$, let
+$t_i$ be half the trace of the positive matrix $H_i$ associated
+with profile $i$ of a partition of unity. If the total $t_j$ in
+each discarded neighborhood is at most $1/4$, the retained sum of
+$t_i t_j-\operatorname{Tr}(H_iH_j)/2$ is at least $7/8$.
+[MagneticFrame](XuGap/MagneticFrame.lean) proves the frame estimate.
+[MagneticMargins](XuGap/MagneticMargins.lean) uses a total error
+budget of $1/8$, a positive common factor on a patch, a
+nonnegative marginal and an upper bound on the denominator.
+
+[WardTransfer](XuGap/WardTransfer.lean) allows the primitive to grow
+at short distances. It uses the Ward limit only after fixing a
+collision scale. [CommonChiral](XuGap/CommonChiral.lean) concludes
+that the limiting coefficient $\xi$ is real and at least
+$\gamma=\mu(A)c/Z>0$. Here $A$ denotes the patch in Lean, $c$ the
+floor on it and $Z$ the cap on the full denominator. With its
+own sector comparison, $v^2=\xi$ and for $|t|\le1$,
+$$
+  \left\|(2v\cos(t/2))^{-1}\right\|\le (7\sqrt\gamma/4)^{-1}.
+$$
+The physical inputs include the estimates on the auxiliary patch,
+the common local expansion, Ward comparisons, the chiral relation
+and the passage to sectors. The result controls only this inverse
+factor in the mass-gap argument.
+
 ## 4. Mass gap completion standard
 
 **100 points require an unconditional proof of the mass gap for the constructed theory.**
@@ -1641,8 +1897,12 @@ and [sector reduction](../mass_gap_20261227/gap_sector_dec27.md).
 [Nonvanishing](../mass_gap_20261227/gap_nonvanishing_dec27.md)
 uses an auxiliary fixed magnetic period to obtain a positive chiral
 moment for the selected construction under its cited November and
-construction inputs. The stated conclusion is sectorwise almost
-everywhere. It supplies no common positive lower bound over sectors.
+construction inputs. That note concludes sectorwise almost
+everywhere. The common bound requires a further argument, given in
+[Uniform](../overlap_adjoint_20261205/overlap_gap_ward_uniform_dec27.md),
+[Application](../overlap_adjoint_20261205/overlap_gap_application_dec27.md)
+and alternatively in §3.1 above. See also [Edge](../overlap_adjoint_20261205/overlap_gap_edge_dec27.md)
+for the first mass.
 These written implications receive no Lean credit here. The construction
 has a separate ledger.
 
