@@ -73,6 +73,30 @@ class Local(unittest.TestCase):
         self.assertFalse(h.counter(h.vertices))
         self.assertEqual(h.reading([(0,)*4, (0,)*4, (0, 0, -1, 0)]), -F(1, 4))
 
+    def test_white_transfer(self):
+        # A one-dimensional delta edge forces the first two vertices to coincide.
+        # Compare full subtraction to merging first, as in white_transfer.md.
+        def line(p):
+            return F(1, 1+abs(p[0]))
+        def cutoff(points):
+            return int(sum((u[0]-v[0])**2 for i, u in enumerate(points)
+                           for v in points[:i]) <= 16)
+        full = Graph(3, [Edge(0, 1, 1, lambda p: int(p[0] == 0)),
+                         Edge(0, 2, 1, line), Edge(1, 2, 1, line)], 1, 4, cutoff)
+        reduced = Graph(2, [Edge(0, 1, 1, line)]*2, 1, 4, cutoff)
+        diff = {k: full.reading([(0,), (0,), (k,)])-reduced.reading([(0,), (k,)])
+                for k in range(-5, 6)}
+        extra = sum(line([k])**2 for k in (-4, -3, 3, 4))
+        self.assertEqual(diff[0], extra)
+        self.assertTrue(all(not v for k, v in diff.items() if k))
+        # In four dimensions the rotational average of the squared derivative
+        # kernel is one and the universal radial cutoff ratio is sqrt(2).
+        angular = 1-8*F(1, 4)+16*F(1, 8)
+        self.assertEqual(angular, 1)
+        c = sp.Rational(1, 2)/sp.pi**2
+        self.assertEqual(sp.simplify(angular*c*c*2*sp.pi**2*sp.log(sp.sqrt(2))
+                                     - sp.log(2)/(4*sp.pi**2)), 0)
+
     def test_scalar_stress(self):
         # Check the local continuum example without numerical Fourier transforms.
         y = sp.Matrix(sp.symbols("y:4", real=True))

@@ -36,6 +36,8 @@ An anomaly calculation has to use the representations on the same admitted links
 
 ### What the BV equations test
 
+[Off-shell auxiliaries](off_shell.md) transfer the full master defect and eliminate auxiliary equation sources by a finite shift, including at Pfaffian zeros. [Strict source equation](off_shell_sources.md) keeps the white fields on the full Wick hierarchy of the weak sequences. [White-field transfer](white_transfer.md) gives the induced higher contacts and the open square on physical labels.
+
 [Source contraction](sources.md) works at every skew rank and keeps separately tagged contacts. [Gauge resolution](gauge_resolution.md) identifies the sector obstruction for the weighted differential with a flat collar. [Physical states](physical.md) treats the rigid complex on the selected SU(2) reconstruction under the stated inputs. [Holomorphic twist](twist.md) computes a two-letter sector, including SQCD. [The physical dictionary](twist_physical.md) compares both pure arrows to the conditional SU(2) theory. The restricted twist is a diagnostic for the untwisted problem.
 
 For the measured source problem, [rotations](rotations.md) and [shared paths](shared_paths.md) give compact color estimates and a conditional joint total-variation comparison for SU(2). [Three-hit contacts](contacts.md) and [the nearest obstruction](nearest.md) distinguish a bare contact that diverges from a subtracted one. The local-column result above addresses all sixteen columns in its stated stencil and measurement classes. Arbitrary separately marked microscopic terms on the full physical source family require their own bounds.
