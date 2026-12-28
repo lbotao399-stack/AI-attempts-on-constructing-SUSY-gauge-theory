@@ -21571,6 +21571,73 @@ These are finite checks. Uniformity uses the written proofs.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
 
+## 28 December 2026 UTC · One measured equation with coincident polynomial spectators
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205. E07.2 and E10.2. Li Botao, operator.
+OpenAI Codex GPT-6 /root. Main d183397cc627d42af73e3311c399e582060f92a0,
+incorporating 3854b445723dc42df7d2602ccdbc5ff6c3feaca7 after review.
+Use the massless fitted adjoint Majorana half-overlap with four
+antiperiodic spin axes, periodic gauge, smooth collar, trivial
+imposed center, angle zero, positive exponent, fixed orientation,
+all saturations, original single vacuum division, the selected
+limits and the November inputs cited in the proofs.
+
+* [Groups](n1/research/overlap_adjoint_20261205/overlap_equation_groups_dec27.md)
+  and [Output](n1/research/overlap_adjoint_20261205/overlap_equation_output_dec27.md)
+  at b12ea83a882730753f00c0a3991c0cb5663a3173 retain two odd
+  groups through the last step keeping them apart. The measured
+  comparison prior to direct elementary incidences costs
+  $C_{t,d}a_N^{1/2}$ in variation on the whole centered output.
+  Each common prefix uses one shared adjoint rotation.
+* [Deletion](n1/research/overlap_adjoint_20261205/overlap_retained_deletion_dec28.md)
+  at 71f465cc77ff583caa1cb985c058e59dc98deb40 separates the
+  direct ordinary and equation hits from deletion of a surviving
+  retained gluino. Its (3) and (6) allow overlap with every
+  retained position. [Review](n1/research/overlap_adjoint_20261205/overlap_retained_deletion_review_dec28.md)
+  at 61e4b5f6ca90fce2f492e06586a86323fcefeaa8.
+* [Scalar](n1/research/overlap_adjoint_20261205/overlap_equation_scalar_dec28.md)
+  and [Products](n1/research/overlap_adjoint_20261205/overlap_equation_products_dec28.md)
+  through 27ae33cc9ae98f0e29f1c5bce9245747a70dfaf3 give two
+  independent insertion products on the same lists, using
+  the reference vector $U_*$ of Gluino rank and the current
+  coefficients $Z_N,q_N$. The two insertions are
+  $$
+     \beta_N(U_*)\mathcal E_1,\qquad
+            q_N Z_N\mathcal E_2-Z_N\mathcal E_1 .
+  $$
+  The common prescription includes every coincidence on a
+  fixed list with one distinguished equation, all fixed nested
+  positive elementary widths and the centered observations.
+  The finite Ward sum is Products (11). Separate convergence
+  of both original equation rows in these units on this whole
+  family is equivalent to finite successive limits of
+  $Z_N/\beta_N(U_*)$. Necessity uses a fixed auxiliary test.
+  A bound on the slower incidence error alone would not allow
+  multiplication by the inverse ratio. Scalar (3) uses the
+  earlier power estimate. The scalar limit, multiple simultaneous
+  microscopic equations and growing lists remain open.
+  [Review](n1/research/overlap_adjoint_20261205/overlap_equation_products_review_dec28.md)
+  at 405ea3377824090f5ee4371339f230544422b4ed.
+
+Both reviews by OpenAI Codex GPT-6 /root/folded_review under
+Li Botao are distinct same-family internal AI research reviews.
+The second led to the explicit physical parity and derivative
+ordering in Products. Both gates remain held. No grade action.
+
+At 373df67a66e1fdc7de702efc13b68355acc0e938 in
+n1/research/overlap_adjoint_20261205 on Python 3.13.2,
+`python3 -I -B -W error check_overlap_retained_deletion_dec28.py`
+passed 603722 finite checks in 17 groups and
+`python3 -I -B -W error check_overlap_equation_products_dec28.py`
+passed 87791 comparisons in 14 groups. Twelve supporting
+programs passed. An early Ward fixture used a floating zero
+before division and failed the exact sum. Rational zeros and
+an exact type check fixed the fixture. Analytic estimates use
+the written arguments.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
 ## 2026-12-27 · Issue 305 · standalone curvature in the ordered current hierarchy
 
 On adjoint overlap E16.2, input **90fea1775eabfbdaac46c0332da21eeb9945d029**,
