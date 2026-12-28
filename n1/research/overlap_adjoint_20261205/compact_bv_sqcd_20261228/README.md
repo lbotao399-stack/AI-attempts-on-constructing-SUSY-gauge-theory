@@ -23,6 +23,10 @@ Continuation of [#305](https://github.com/lbotao399-stack/AI-attempts-on-constru
 | Understand the contact problem in #305 | [Local columns](local_ward.md), [transfer proof](local_transfer.md), [nonzero divergence](local_covariance.md), [canonical BV change](local_bv.md) | Conditional interacting SU(2) comparison after explicit subtractions |
 | Get an actual continuum example | [Abelian law](torus.md), [Maxwell charges](maxwell.md), [compact singlets](singlets.md), [matter charges](free_matter.md) | Free limits, including a joint four-space sequence for compact color and paired matter |
 
+### Center quotients of simple groups
+
+[Central backgrounds](flux_blocks.md) gives the cochain transported by each blocking step and proves the rank-difference condition. [Flux reflection](flux_reflection.md) derives the character inequalities on the heat integral. [Comparison in flux](flux_transfer.md) gives the conditional transfer to the actual massless integral, with one common vacuum divisor. [Vacuum multipliers](vacuum_multipliers.md) identifies the resulting four-space local sector, including its contacts and mass witness. This calculation is for the **full sum** in [Products (3)](products.md), using its folded action. There is no assumption of a flat representative or of suppression of all nontrivial center classes.
+
 ### Topology, chiral symmetry and flavor
 
 An anomaly calculation has to use the representations on the same admitted links. [Common index](common_index.md) constructs a shared connection. [Winding](winding.md) gives a cancellation criterion and counterexamples for a collar that only looks small in a single representation. [Center](center.md) gives the phases for central fluxes and combined baryon backgrounds. [Index current](index_current.md) gives a local divergence formula for the density. [Axial Ward](axial_ward.md) and [flavor BV](flavor_bv.md) apply it to the actual chiral columns and interactions. The exact flavor master equation requires the stated anomaly and superpotential conditions.
@@ -45,7 +49,7 @@ At the logarithmic Wilson coupling [bulk pressure](simple_pressure.md) gives a c
 * [A scalar boundary phase](boundary.md) gives a resonance test and the small-phase law. [Bulk alternatives](massless.md) analyze a bounded Yukawa and a stabilizing scalar potential. [Cubic vacua](cubic_vacua.md) gives sufficient confinement tests, examples with singlets and a baryon obstruction, as well as a mass construction.
 * [Matrix integral](matrix.md) and [compact localization](localization.md) keep all flat backgrounds and their logarithmic cases. [Holonomy](holonomy.md) controls resonant matter on the four-space sequence. [Mass trajectory](mass_trajectory.md) separates a unique Fock vacuum from residual constant squark variables. [Ward limit](ward_limit.md) treats the individual microscopic Ward rows on that weak sequence.
 * At a different scaling, $t$ of order $g/N^2$ for side $N$, matter stays coupled to the four constant matrices. See [coupled matrix estimate](coupled_matrix.md) and [coupled box limit](coupled_box.md). These are finite-box asymptotics.
-* [Products](products.md) keeps the sector sum of a central quotient. It gives a conditional interacting extension to certain products with a torus. It gives no general suppression of pure semisimple fluxes.
+* [Products](products.md) keeps the sector sum of a central quotient. It gives a conditional interacting extension to certain products with a torus. The comparison in flux above keeps the semisimple classes without such suppression.
 
 ### What the BV equations test
 
