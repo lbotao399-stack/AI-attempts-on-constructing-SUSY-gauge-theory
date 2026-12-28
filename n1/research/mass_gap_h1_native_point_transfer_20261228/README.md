@@ -4,9 +4,9 @@
 
 Shaoyang Guo (guoshaoyang-pku) operated GPT-6.3 Astra for the derivation, Lean proofs and replay on 28 December 2026. This is a conditional analysis of the native continuum argument in Kai Xu, [arXiv:2612.20720v2](https://arxiv.org/abs/2612.20720v2), Appendix D. It uses the finite-band ultralimit of the [native cone-density work](../mass_gap_h1_native_cone_density_20261228/README.md). There is no change to the regulator, physical source family, grading or score.
 
-## The conclusion and its scope
+## Two ways to supply the data
 
-For a sequence $e_i>0$, write $P_b$ for the **closed** energy cutoff of one joint spectrum and $U$ for the given ultrafilter on the natural numbers. Under the hypotheses below, [`XuGap.NativeSchwartz.original_decay`](PointZero.lean#L85) proves
+For a sequence $e_i>0$, write $P_b$ for the **closed** energy cutoff of one joint spectrum and $U$ for the given ultrafilter on the natural numbers. With the global and local data described below, [`XuGap.NativeSchwartz.original_decay`](PointZero.lean#L85) proves
 
 $$
   \lim_{i\to U}\left\|P_{e_i}\,D_{11i}\,P_{e_i}\right\|=0.
@@ -26,7 +26,19 @@ This is a statement about the original operator norms. It applies to the supplie
 
 In particular one can use a bounded column for a general test without constructing its full unbounded field. The approximating local fields still carry the graph and physical average hypotheses. The [D1, D4 and D5](../mass_gap_h1_u1_progress_20261228/SCORE.md) tasks of supplying these inputs for the theory remain distinct.
 
-## Proof guide
+## Starting with untested rectangles
+
+[`raw_decay`](RawDecay.lean#L55) proves $\lim_{i\to U}\|D_{11i}\|=0$. It accepts a different set of initial data. The [untested array](RawBlocks.lean) must restrict on both sides under the actual cuts, and satisfy a common bound
+$$
+    \|D_{lmi}\|\le C(1+l+m)^p .
+$$
+In particular $P_{e_i}D_{11i}P_{e_i}=D_{11i}$. The price of this route is a common polynomial bound and, for a local test, identification of the forward field on **all** finite rectangles. The [short-test hypotheses](RawDecay.lean#L36) still require actions on the common smooth domain with an adjoint pairing, the source average and the measurement orbit. The last two are for the graph and column constructed from those very actions. The spectrum, scale sequence, Ward data and profile are unchanged.
+
+* [Screen](Screen.lean) uses $P_{2e_i}$ at $j=0$ and $P_{(j+2)e_i}-P_{je_i}$ for $j>0$. This keeps the zero-energy subspace. The windows overlap. [ScreenMotion](ScreenMotion.lean) divides the time generator by $2e_i$ to obtain unit-width intervals beginning at $j/2$. The two differentiated waves give opposite signs.
+* [RapidWave](RapidWave.lean) and [RapidRows](RapidRows.lean) give, for every integer $N\ge 0$, a bound on the four-term difference of tested blocks by $C_N(f)(1+j+k)^p/(1+|j-k|)^N$. The constant works for every scale. [MirrorTest](MirrorTest.lean) interchanges the original cuts, takes the Hilbert adjoint of the array and conjugates the position test. [FiniteRead](FiniteRead.lean) uses the common-domain pairing to identify the adjoint without a second field identification.
+* At fixed input $m$, [ColumnDecay](ColumnDecay.lean) uses $N=p+2$ and an induction in $m$ to control each consecutive output increment by $M_m(f)/(1+j)^2$. [TestedBlocks](TestedBlocks.lean) supplies the global uniform Cauchy tail. [ColumnLimit](ColumnLimit.lean#L58) telescopes the increments, then tests under arbitrary integer output cuts tending strongly to the identity. The actual uncut column has error at most $2M_m(f)/(1+n)$ in operator norm. [RawPair](RawPair.lean#L48) constructs the original pair with these bounds for both actions.
+
+## Proof of the common conclusion
 
 1. **Continuity without a supplied uniform seminorm.** [BlockRead](BlockRead.lean) integrates against a fixed bounded continuous orbit at each triple of indices. For one test and a fixed input cutoff, nesting controls all small output cutoffs by a single finite one. The uniform Cauchy tail controls the rest. [TestSeries](TestSeries.lean) proves convergence of normally summable Schwartz series, including every polynomial weight and derivative. [TestComplete](TestComplete.lean) extracts a rapidly Cauchy subsequence and proves completeness and barrelledness. Uniform boundedness in [ColumnBound](ColumnBound.lean#L42) now supplies one continuous seminorm controlling the whole column for **all** tests.
 2. **The signs and the factor two.** [FutureMesh](FutureMesh.lean) chooses tags on the actual future cone, including its boundary. The input cutoff in the column is $2e_i$. After halving both frequencies the negative input has energy magnitude at most one, while the positive output can be arbitrarily energetic. With Mathlib's Fourier convention the forbidden-support condition is evaluated at $-k/(2\pi)$ for a transfer $k$ satisfying $\|k_\perp\|\le k_0+2$. [Transfer](Transfer.lean) changes variables once in dimension four. The map $h(x)\mapsto h(2x)$ is onto and takes a short test of radius $2\eta$ to one of radius $\eta$ by [Rescale](Rescale.lean). This is where the auxiliary input of radius two enters.
