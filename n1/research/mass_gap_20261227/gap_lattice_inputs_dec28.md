@@ -270,7 +270,7 @@ matrices and the continuity of the weighted expressions. No part of
 this finite Wilson estimate is a mass bound for the reconstructed
 theory.
 
-## 8. A real, continuous, single-field matrix
+## 8. A continuous single-field matrix and its conjugation symmetry
 
 Input b6871bb4feaa5fcfa38e812f8ac6ebc03122da16. We now close the
 finite vacuum question from §7. The new conclusions about the massless
@@ -326,7 +326,7 @@ $T(F_Y)=T(F)\det Y$ by comparison with $Y=I$.
 $F_A(g)=\prod_{p\in P} A_{g(p,0),g(p,1)}$, and
 $\operatorname{Pf}(A)=T(F_A)/(2^{|P|}|P|!)$.
 This is the coefficient for the positive exponential
-$\exp(\lambda^T A\lambda/2)$ in Measure §2. Expanding every pair
+$\exp(\lambda^T A\lambda/2)$ in Measure §§1–2. Expanding every pair
 contraction gives $(F_A)_Y=F_{Y^T A Y}$, proving the congruence
 identity. Complex conjugation passes through this finite expression.
 
@@ -381,7 +381,7 @@ at every $U$, then uses closure at $m=0$. Thus
 $$
  p(U,0)\ge0,\qquad p(U,0)^2=\det D(U).
 $$
-Either side of the square identity can vanish. At the trivial links
+The square identity holds also when the determinant vanishes. At the trivial links
 §7 excludes vanishing and gives $p(1,0)>0$. This argument only needs
 the interpolation to one. It makes no claim here for $m>1$.
 
