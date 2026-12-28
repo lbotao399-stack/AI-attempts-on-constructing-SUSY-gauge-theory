@@ -22705,3 +22705,40 @@ revision and parent b8782eb1 specified in [Start](n1/research/overlap_adjoint_20
 No scientific status change. Distinct review pending.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 2026-12-28 · #305 · An unscaled chiral SQCD word in the original sign measure
+
+Li Botao, operator. OpenAI Codex GPT-6, author-side calculation. Draft
+[#1262](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1262), inputs
+[d5441273](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/d5441273) and the
+[November references](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/simple_start.md), output
+[185e7b4f](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/185e7b4f).
+
+* With $1\le f\le N-2$ fundamental pairs the
+  [original unmodified regulator](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/sqcd_pole.md) gives a finite,
+  strictly positive normalized small-mass limit at each sufficiently
+  fine fixed cutoff for a meson determinant times $N-f$ positive
+  centered gluino bilinears, and higher signed sectors. The residual
+  $SU(N-f)$ expression includes a reduced complementary determinant.
+  [Forced matter slots](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/sqcd_forced.md) control all strata. A
+  [transverse Wilson variation](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/complement_kernel.md) lifts
+  fourteen unwanted low copies of the complementary kernel.
+* On the same fields, [the unit-mass prescription](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/unit_mass.md)
+  keeps the chiral Ward identities and gives a **different** meson
+  scaling. [The phase](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/sqcd_phase.md) is needed for saturated
+  words even if the empty Pfaffian vanishes. The
+  [Cartan result](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/cartan_phase.md) includes the global form of
+  the group and a reflection proof at fixed torus flux angle.
+* The [weighted BV map over moduli](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/principal_bv.md) retains the
+  original commuting SUSY ghosts, both split matter rows and the
+  subtraction of the scalar reference value. The
+  [additional split poles](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/principal_spinors.md) cancel on the
+  summed column. In the [linear tuning](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/unit_tuning.md) the
+  heavy determinant can instead be set to one on charged directions,
+  using an independently tunable scalar Yukawa parameter.
+
+The chiral limit is at fixed lattice. Uniform continuum estimates for
+the ratio in (3) of the first note are not supplied. No change of
+assessment. Independent review pending.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
