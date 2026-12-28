@@ -324,7 +324,10 @@ so $C$ in the exponent does not grow with the number of
 clusters. At the change itself a mixed term is reweighted by
 at most $M_s^{Cm}$. For the new exceptional entries use the
 tree sum for the connected collections of Energy §2, as in
-Expansion §4. The unmarked hits are bounded by $Ce^{-c S_s^2}$,
+Expansion §4. The unmarked hits in the prescribed cover reserves
+are bounded by $w_s/1000$ by Step (5), hence remain small after
+multiplication by each fixed power of $b_s$. Use this bound
+independently of the index-dependent Gaussian rate. Bound
 the new one-group clumps by $\rho_c\Xi_s^C$ for $q_c=s$ and
 the other single groups by the bounds above. As in that proof
 the hits including the required fixed powers of $b_s$ are
@@ -358,7 +361,10 @@ unperformed part of a one-label subtraction. There are boundedly
 many inner partitions. Below the merge the one-root arrays of
 $\sigma_{c,S}$ use Expansion (13). For a scalar at the step
 $s+1\to s$ use the scalar part of Columns (2) on that one root.
-The factor $C_j L^{-3}$ is summable along the descending flow,
+The scalar contribution of that step is at most
+$C_j L^{-3}\Xi_{q_c}^C M_{s+1,q_c}^{-29/10}$ by (13) of
+Expansion. The first factor is bounded and the last one
+sums geometrically since $M_{s+1,q_c}\ge 3^{q_c-1-s}$,
 as in the last paragraph of the proof of Expansion, Lemma 1.
 Thus for each $c$ the total absolute cost of these numbers
 after (8) is bounded by a constant. This does not require
@@ -480,7 +486,10 @@ $$
 The $X_i$ are clusters as in §2 with $Q=1/a$, of the same parity,
 and live within $a/16$ of $z$, including their output tests. Their
 assigned points may move with $z$. Require the representations
-only on separated words. For example we can use the quotient
+only on separated words. Require that for each finite list of
+positions and reflected images the representations can be
+chosen together on a common further cutoff-then-period
+selection, with the same cost bound. For example we can use the quotient
 by $\mathcal N$ here. Each occurrence of (13) is a finite
 combination for the fixed smoothing of any point masses.
 An odd expression has no scalar. We allow the constant to
@@ -623,6 +632,9 @@ Expansion §3, simultaneously for that list. For a reflected
 cell take the coefficients reflected along with the expression.
 They give exactly the same tuning and estimates at the reflected
 points by the grid covariance used in Energy, Lemma 1.
+We need compatibility for this one list, including all alternatives
+in each finite sum. Separate choices of subsequence for its
+individual positions would not suffice.
 The choices of $d$ large compared with this fixed configuration
 are made after $n,a$ are fixed. No quantitative rate of convergence
 in $d$ or in the depth is invoked.
@@ -685,6 +697,19 @@ Constants $C$ in exponents such as $C\delta$ below can be
 chosen independently of small $\delta$. Multiplicative constants
 may depend on it. We spell out the changes because estimates
 with a fixed large power of $Q$ would lose (2).
+
+The common-selection condition in §3 is used as follows.
+Fix the finite configuration *before* choosing any limits of
+the tunings. Use the bounded finite-dimensional vectors and
+numbers of Expansion §3 for all positions at each needed level.
+Include the countably many maps for the chains to arbitrarily
+fine levels below. At each retained period take nested further
+depth subsequences and diagonalize, then do the same along the
+periods. If a basis is needed, take the finitely many basis
+choices together and use multilinearity. The estimates used
+below hold for every such joint limit. The original physical
+expectations and the prescribed $D_r$ are unchanged. Only
+the local representatives of the expansions are being chosen.
 
 ### 4.1. Cost of one field
 
