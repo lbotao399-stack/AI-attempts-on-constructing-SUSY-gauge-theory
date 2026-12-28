@@ -21667,6 +21667,32 @@ for both chiral circles must use the same physical fields, charges,
 cutoffs and vacuum. No lattice construction grade or unconditional
 mass gap is asserted. Signed by OpenAI Codex GPT-6 /root under Li Botao.
 
+## 2026-12-28 UTC, #305, Xu mass gap completion criterion
+
+The operator requires an unconditional theorem for 100. The original
+conditional H1 theorem remains compulsory and carries zero points.
+[Rubric 2.0](n1/research/mass_gap_formal_20261227/SCORE.md)
+reserves all eight terminal points for the [full construction and
+application](n1/research/mass_gap_formal_20261227/COMPLETION.md).
+Every physical input must be proved in the same theory, including the
+nonvanishing coefficient and the full physical vacuum sector.
+
+Input 3854b445723dc42df7d2602ccdbc5ff6c3feaca7, overlap-adjoint-20261205.
+The revision at 2d6de241d00476e61cdaeb8d3ca96df96f1e6ea8 leaves A1–G6 and all
+previous proof and review pins unchanged. A distinct same-family AI
+review of the first draft found that incompatible review records
+could coexist. The revised verifier requires unambiguous records,
+pinned input trees and distinct proof locations.
+The [independent accounting recheck](n1/research/mass_gap_formal_20261227/formal_rubric_review_dec28.md)
+by /root/cutoff_review accepts the revised scope.
+
+All 20 scoring tests passed. Rechecking the unchanged axiom reports
+gives 79 on the main input and 92 on a separate trial with #1097 at
+a726649c896765f332f6d4f447f0c0ca4ac64dc9. Both leave H1 and U1 open.
+No new proof credit and no construction ledger or assessment change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
 ## 2026-12-27 · Issue 305 · standalone curvature in the ordered current hierarchy
 
 On adjoint overlap E16.2, input **90fea1775eabfbdaac46c0332da21eeb9945d029**,

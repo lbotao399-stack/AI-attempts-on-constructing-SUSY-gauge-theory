@@ -44,7 +44,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/joint65_20261209`](joint65_20261209) | 39 | Joint Wilson and overlap research toward two scores of 65 |  |
 | [`n1/research/joint65_20261211`](joint65_20261211) | 546 | Original-measure calibration and the inherited second-block scalar |  |
 | [`n1/research/mass_gap_20261227`](mass_gap_20261227) | 15 | Xu's mass gap argument and our construction |  |
-| [`n1/research/mass_gap_formal_20261227`](mass_gap_formal_20261227) | 730 | From Xu's compressed estimates to a gap in invariant mass |  |
+| [`n1/research/mass_gap_formal_20261227`](mass_gap_formal_20261227) | 733 | From Xu's compressed estimates to a gap in invariant mass |  |
 | [`n1/research/mass_gap_h1_borel_spectral_20261228`](mass_gap_h1_borel_spectral_20261228) | 32 | Actual finite-band Hilbert ultralimit and Borel joint spectrum |  |
 | [`n1/research/mass_gap_h1_formal_supplement_20261228`](mass_gap_h1_formal_supplement_20261228) | 7 | XuGap H1 actual-sector interface helpers in Lean |  |
 | [`n1/research/mass_gap_h1_local_ultra_supplement_20261228`](mass_gap_h1_local_ultra_supplement_20261228) | 15 | Actual direct local contractions and finite-band Hilbert ultralimit in Lean |  |
