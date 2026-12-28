@@ -1,0 +1,122 @@
+START ActualDiagonalRawEq13
+'XuGap.ActualUltraPreHilbert.actualEnergyWindows_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualDiagonal_windowCommute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualDiagonal_rawEq13' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 085c38d77cb3985831948980b161b7e58105a82b8bb698b50593bc70e2d82957  XuGap/ActualDiagonalRawEq13.lean
+START ActualNativeChargeRaw
+'XuGap.ActualUltraPreHilbert.actualOriginalGrade_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualOriginalGrade_rawEq13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualOriginalP_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualOriginalP_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualOriginalP_rawEq13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualAdjoint_cutCore_commute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualOriginalQ_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualOriginalQ_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualOriginalQ_rawEq13' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS caea243814e45f24067ad84d5653d6deecccb3fbc9f7cb3a8e258323abcfd8eb  XuGap/ActualNativeChargeRaw.lean
+START ActualDiagonalNativeCore
+'XuGap.ActualUltraPreHilbert.actualDiagonal_preserve_original' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualDiagonal_blocks_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualDiagonal_limitBlock_stable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualDiagonal_out' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualDiagonal_core_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS a43876765b77e6a39d228e1be1bf944c17eb3caca7eb773524557e3b01957ba9  XuGap/ActualDiagonalNativeCore.lean
+START ActualDiagonalNativePair
+'XuGap.ActualUltraPreHilbert.actualDiagonal_core_preserve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualDiagonal_pair_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS a600fd2d6106ffab58b70de56603f8e1c288f589a3942b29ee9a3eadf22107e9  XuGap/ActualDiagonalNativePair.lean
+'XuGap.ActualUltraPreHilbert.actualNativeBounded_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualRapidBandMap_quadratic_extension' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+START ActualDiagonalOp
+'XuGap.ActualUltraPreHilbert.ActualDiagonalOp.block_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.ActualDiagonalOp.block_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.ActualDiagonalOp.quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS eb45b0596f98ff4092a8abb9f70ed5699a55b6e7783e785729573f7a1592b1cf  XuGap/ActualDiagonalOp.lean
+START ActualClippedMomentum
+'XuGap.ActualUltraPreHilbert.actualClippedMomentum_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualClippedMomentum_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualClippedMomentum_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualClippedMomentum_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualClippedMomentum_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 77be7fee7dfc5b620769d8c752528f24478f912b1a54478100a383879d01edc8  XuGap/ActualClippedMomentum.lean
+START ActualNativeMomentumRead
+'XuGap.ActualUltraPreHilbert.actualOriginalP_cut_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualClipped_rescale_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS d13c7f44382b61df9a2057499d942ec31e15017980f1f54a3ad6fd010b77ba88  XuGap/ActualNativeMomentumRead.lean
+START ActualNativeMomentumCore
+'XuGap.ActualUltraPreHilbert.actualNativePBlock_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualNativeP_aux' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 2352ba206f27520804b979404f8739aa66fbd6cfcd4346e1d888985a49d979df  XuGap/ActualNativeMomentumCore.lean
+START ActualPlateauConvergence
+'XuGap.actualEnergyPlateau_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 48f48ff4d435b3fcfeb839adf612c334a7d7f6d12c2e1f3ab3355300bbdf4b37  XuGap/ActualPlateauConvergence.lean
+START ActualNativeMomentumGenerator
+'XuGap.ActualUltraPreHilbert.actualClippedMoment_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualNativeP_generator' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS d285760cd0bebff33ca1edb42cf66a963cac01e313b7c1b74c3414fb5fdbb9c3  XuGap/ActualNativeMomentumGenerator.lean
+START ActualDiagonalAdjoint
+'XuGap.ActualUltraPreHilbert.ActualDiagonalOp.formal' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS ce4a042303e43e42c026111a2f6a5de296ba277b43d92724276d5eb7df4bf3c0  XuGap/ActualDiagonalAdjoint.lean
+START ActualGradeOp
+'XuGap.ActualUltraPreHilbert.actualGradeOp' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS edad3bbb8b986371615ebd67bff17a73b426c39972f8bb6699f1e28d7643c866  XuGap/ActualGradeOp.lean
+START ActualDiagonalIdentity
+'XuGap.ActualUltraPreHilbert.actualDiagonalOne_aux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualDiagonalOne_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualDiagonalOne_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 16cd1d2568169022f47be4b79318ceb8a68257d94d414903da035e4de1638fd6  XuGap/ActualDiagonalIdentity.lean
+START ActualDiagonalLinear
+'XuGap.ActualUltraPreHilbert.actualRawEq13_add_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.ActualDiagonalOp.native_addSmul' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 45286f1faa7de00e842e908ffe9185f84f9cb212acd351f3c79448e7bbe12419  XuGap/ActualDiagonalLinear.lean
+START ActualNativeGrade
+'XuGap.ActualUltraPreHilbert.actualNativeGrade_agreement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualNativeGrading' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualNativeGrading_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualOriginalGrade_sign_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualNativeGradeSign_invol' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualNativeGradeSign_herm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualNativeGrade_aux' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 4f0304c7e4046eeafd49e0a6e964d9a193e7ea3b9fe5b7627311a677b0edabb9  XuGap/ActualNativeGrade.lean
+START ActualOriginalScaledSUSY
+'XuGap.ActualUltraPreHilbert.actualQOp_adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualQOp_qq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualQOp_commP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualBispinorOp_original' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualBispinorOp_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualQOp_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 6b6f3f6c3e6b59804d8e3b0a25f23e709f244e6e8a1c57655f216b1d01efbce1  XuGap/ActualOriginalScaledSUSY.lean
+START ActualNativeSuperalgebra
+'XuGap.ActualUltraPreHilbert.actualNativeSuperalgebra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualNativeSuperalgebra_generators' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS c1a6c5a70423e17f8a021a94cb03d39d3e6c8be036500d01fbca542a2843ffa5  XuGap/ActualNativeSuperalgebra.lean
+START ActualNativeSpin
+'XuGap.ActualUltraPreHilbert.actualNativeSpinOp_original' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualNativeSpinPOp_original' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualNativeSpinOp_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualNativeSpinPOp_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 4755229856c7cf035d09d3ca25efbe3fcfb4ea0142e4b3b7b77f901f79a43794  XuGap/ActualNativeSpin.lean
+'XuGap.ActualUltraPreHilbert.actualNativeWardCore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualNativeGrade_charge_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualNativeGrade_commP' depends on axioms: [propext, Classical.choice, Quot.sound]
+START ActualNativeChargeTranslation
+'XuGap.ActualUltraPreHilbert.actualNativeGrade_translation_global' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualDiagonal_translation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualNativeQ_translation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualNativeGrade_translation' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 301b1d5becaebf396cd3d3ce5b1a6d76eb03021ec6c81c9c6eecc887346da6a6  XuGap/ActualNativeChargeTranslation.lean
+START ActualNativeD3Contract
+'XuGap.ActualUltraPreHilbert.actualNativeD3_contract' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 378c93518cfc6a47c9dc2b00483de6279235106211b825c7fdffed0171edd459  XuGap/ActualNativeD3Contract.lean

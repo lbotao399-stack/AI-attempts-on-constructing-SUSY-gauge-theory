@@ -4,11 +4,11 @@
   "diagnostic_only": true,
   "systems": {
     "H1": {
-      "graded": 69.0,
-      "graded_exact": "69",
-      "closed_atomic_weight": 20,
+      "graded": 71.0,
+      "graded_exact": "71",
+      "closed_atomic_weight": 24,
       "atoms": 19,
-      "complete_atoms": 4,
+      "complete_atoms": 5,
       "terminal_complete": false,
       "rows": {
         "A1": {
@@ -339,19 +339,49 @@
             "H1.A2",
             "H1.D2"
           ],
-          "grade": "1/2",
-          "basis": "Actual spectral energy translation generator checked, but full scaled charge algebra not assembled.",
-          "remaining": "Bind all scaled graded charges and adjoint/common core data.",
+          "grade": "1",
+          "basis": "The actual native D3 contract constructs the same selected ultralimit spectrum, exact scaled original Q/bar/P, original bounded grading and WardCore, all four true translation generators, global grade-wave commutation, both original charge covariances on the same true smooth core and exact square-root energy bounds. All same-core adjoint, mixed superalgebra, linearity and actual P0 tower identities are checked using the original cut and plateau. Named upstream H1.A2 and H1.D2 only, no additional independent D3 supplier. 22 exact modules /70 independent root standard-axiom reports and independent final full source scope ACCEPT. This is a closed conditional continuum connector, not actual U1 realization or H1 terminal.",
+          "remaining": "",
           "evidence": [
             {
-              "path": "n1/research/mass_gap_h1_graph_remote_20261228/ActualEnergyTranslationGenerator.lean",
-              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
-              "blob_sha": "9ea3b0fda934d245bb50f7bedb74522f2653fff4"
+              "path": "n1/research/mass_gap_h1_actual_native_d3_20261228/ActualNativeChargeRaw.lean",
+              "commit": "c9b055d888e07b9efe36035154045905162997c4",
+              "blob_sha": "c612531d15cc847f8edcc73654a38d7b8baf7e3f"
             },
             {
-              "path": "n1/research/mass_gap_formal_20261227/XuGap/ContinuumSector.lean",
-              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
-              "blob_sha": "aa10d39ee565ade03b4879b065db2a1c87c61502"
+              "path": "n1/research/mass_gap_h1_actual_native_d3_20261228/ActualNativeMomentumGenerator.lean",
+              "commit": "c9b055d888e07b9efe36035154045905162997c4",
+              "blob_sha": "3dcfccb2220634eb67a916c5dc1af05859c7031d"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_actual_native_d3_20261228/ActualNativeGrade.lean",
+              "commit": "c9b055d888e07b9efe36035154045905162997c4",
+              "blob_sha": "19c36b1fbd4302cd364d956d720db3bba71c635b"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_actual_native_d3_20261228/ActualNativeSuperalgebra.lean",
+              "commit": "c9b055d888e07b9efe36035154045905162997c4",
+              "blob_sha": "7cd65c1e44678c80843d10a3421ec6bdcd38a235"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_actual_native_d3_20261228/ActualNativeGradedAlgebra.lean",
+              "commit": "c9b055d888e07b9efe36035154045905162997c4",
+              "blob_sha": "955e2fda02e2f11584fb438d6c40a4041045e2da"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_actual_native_d3_20261228/ActualNativeChargeTranslation.lean",
+              "commit": "c9b055d888e07b9efe36035154045905162997c4",
+              "blob_sha": "15f93d343cc60bfcd20a501dc73f6371fb2f670d"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_actual_native_d3_20261228/ActualNativeD3Contract.lean",
+              "commit": "c9b055d888e07b9efe36035154045905162997c4",
+              "blob_sha": "035af41073236c4aee0d45a4e9f1f2f882318ee9"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_actual_native_d3_20261228/REVIEW.md",
+              "commit": "c9b055d888e07b9efe36035154045905162997c4",
+              "blob_sha": "6290679d48d6e2a4348bf5541b64aed5fc09a38d"
             }
           ],
           "open_dependencies": [
@@ -417,7 +447,6 @@
             }
           ],
           "open_dependencies": [
-            "H1.D3",
             "H1.D4"
           ]
         },
@@ -485,8 +514,7 @@
           "open_dependencies": [
             "H1.A2",
             "H1.B3",
-            "H1.C3",
-            "H1.D3"
+            "H1.C3"
           ]
         },
         "E2": {
@@ -624,7 +652,6 @@
             "H1.C2",
             "H1.C3",
             "H1.D1",
-            "H1.D3",
             "H1.D4",
             "H1.D5",
             "H1.E1",
@@ -635,8 +662,8 @@
       }
     },
     "U1": {
-      "graded": 48.5,
-      "graded_exact": "97/2",
+      "graded": 49.75,
+      "graded_exact": "199/4",
       "closed_atomic_weight": 5,
       "atoms": 19,
       "complete_atoms": 1,
@@ -701,19 +728,69 @@
           "dependencies": [
             "U1.U01"
           ],
-          "grade": "1/2",
-          "basis": "Construction accepted substantial measure/source results; no complete transitive actual formal source/sector normalization.",
-          "remaining": "Discharge all finite source/flags and normalization lemmas at original law in Lean.",
+          "grade": "3/4",
+          "basis": "Actual original finite undivided gauge/Pfaffian law now has strict positive real denominator, nonnegative real massless weight and normalized vacuum probability supported on the integer zero-index sector, with the original nonzero source sectors retained. The actual integer/open sectors and axial phase, literal face/site flags and their exact undivided source integral partitions, all-rank ordered source congruence and full saturation, exact reference and auxiliary Pf=1 and local central quadratic contact inverse support are formally checked on the same original law. Exact 17+13 new modules (142+58 root trust-zero public reports) and independent narrow scientific ACCEPT. No new volume-uniform or continuum statement.",
+          "remaining": "Prove full original occupied centered all-rank identity (2) including CAR phase and zero-mode saturation, Square paired-source positivity and exact combined raw contact/saturation/deletion support in the same finite law. Do not infer boundary-null, exceptional ancestry or index divisibility from the finite partition.",
           "evidence": [
             {
-              "path": "n1/research/overlap_adjoint_20261205/README.md",
-              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
-              "blob_sha": "df272f5c5840b9df5f235b9978ce535f14604683"
+              "path": "n1/research/mass_gap_u02_original_denominator_20261228/ActualU2OriginalDenominator.lean",
+              "commit": "fe927f2d0e01fb3f1dbc18ae21f58c3489d9265c",
+              "blob_sha": "9089f72e759b1202a04c7b43e364bc208dd039aa"
             },
             {
-              "path": "n1/research/overlap_adjoint_20261205/overlap_gap_application_dec27.md",
-              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
-              "blob_sha": "73c0755ff6ccb44c5aed0196ce2dcff814558b8f"
+              "path": "n1/research/mass_gap_u02_sector_source_contact_20261228/ActualU2SourceRank.lean",
+              "commit": "05722ae906617775578aa4c81c2ddeda4671609b",
+              "blob_sha": "3dc8fc3b197a878e7b395476712d4cd50d7a1d82"
+            },
+            {
+              "path": "n1/research/mass_gap_u02_sector_source_contact_20261228/ActualU2Flags.lean",
+              "commit": "05722ae906617775578aa4c81c2ddeda4671609b",
+              "blob_sha": "a43aabfae2c254c8b465016d4df5af971bf9af54"
+            },
+            {
+              "path": "n1/research/mass_gap_u02_sector_source_contact_20261228/ActualU2SiteFlags.lean",
+              "commit": "05722ae906617775578aa4c81c2ddeda4671609b",
+              "blob_sha": "8eed6eef1127987c433f570e072ce18593feff62"
+            },
+            {
+              "path": "n1/research/mass_gap_u02_sector_source_contact_20261228/ActualU2SectorProjection.lean",
+              "commit": "05722ae906617775578aa4c81c2ddeda4671609b",
+              "blob_sha": "79f4b896c4f4b7d31a3c8323e472431becf694d5"
+            },
+            {
+              "path": "n1/research/mass_gap_u02_sector_source_contact_20261228/ActualU2SectorRegions.lean",
+              "commit": "05722ae906617775578aa4c81c2ddeda4671609b",
+              "blob_sha": "1aab6ef48ae44ab00817672d471fd13a2abc451e"
+            },
+            {
+              "path": "n1/research/mass_gap_u02_sector_source_contact_20261228/ActualU2AxialPhase.lean",
+              "commit": "05722ae906617775578aa4c81c2ddeda4671609b",
+              "blob_sha": "8adac4b8debe0dfce52e7f1df6efd002463168a8"
+            },
+            {
+              "path": "n1/research/mass_gap_u02_sector_source_contact_20261228/ActualU2SectorVacuum.lean",
+              "commit": "05722ae906617775578aa4c81c2ddeda4671609b",
+              "blob_sha": "f4aeac66181f32b4d427eef3f01a112b5086db6a"
+            },
+            {
+              "path": "n1/research/mass_gap_u02_sector_source_contact_20261228/ActualU2VacuumLaw.lean",
+              "commit": "05722ae906617775578aa4c81c2ddeda4671609b",
+              "blob_sha": "1372b7ea931caaf163e04152e2ea9e35b4b15e46"
+            },
+            {
+              "path": "n1/research/mass_gap_u02_sector_source_contact_20261228/ActualU2ChargeExact.lean",
+              "commit": "05722ae906617775578aa4c81c2ddeda4671609b",
+              "blob_sha": "8f9323b311d22058de0ae8f6090eabf389d8791e"
+            },
+            {
+              "path": "n1/research/mass_gap_u02_sector_source_contact_20261228/ActualU2LocalContact.lean",
+              "commit": "05722ae906617775578aa4c81c2ddeda4671609b",
+              "blob_sha": "eabd2ba2cf4d66f47fb38d0aa8a2a33bcb56e984"
+            },
+            {
+              "path": "n1/research/mass_gap_u02_sector_source_contact_20261228/REVIEW.md",
+              "commit": "05722ae906617775578aa4c81c2ddeda4671609b",
+              "blob_sha": "610308ec384bbb9ef11ba25540d11507ffd0cc4b"
             }
           ],
           "open_dependencies": []

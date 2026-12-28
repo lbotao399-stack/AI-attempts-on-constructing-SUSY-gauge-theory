@@ -1,0 +1,86 @@
+START ActualU2OrderedSourceCongruence
+'XuGap.ActualU2OrderedSourceCongruence.linearProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2OrderedSourceCongruence.wordSlots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2OrderedSourceCongruence.wordAlternating' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2OrderedSourceCongruence.wordAlternating_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2OrderedSourceCongruence.rowLin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2OrderedSourceCongruence.rowLin_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2OrderedSourceCongruence.rowLin_columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2OrderedSourceCongruence.orderedWord_alternating' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualU2OrderedSourceCongruence.actual_orderedWord_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS 413acf5983bcd5dedc766e036bbfbee95fe901fc9b6974a248acc9b355ed6e99  XuGap/ActualU2OrderedSourceCongruence.lean
+START ActualU2Flags
+'XuGap.ActualU2Flags.faceChord_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2Flags.flagRegion_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2Flags.faceFlags_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2Flags.original_word_flag_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS b51c034c69b7f1dbdb78cfa2a94d80197779dcff27639429b77af48ba92642dc  XuGap/ActualU2Flags.lean
+START ActualU2AxialGenerator
+'XuGap.ActualU2AxialGenerator.axial_charge_adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2AxialGenerator.actual_massless_axial_invariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualU2AxialGenerator.actual_massive_axial_breaking' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 44367c335458a90d322e66526b27fff89dae41095fb3d2e38fda944ff7df306a  XuGap/ActualU2AxialGenerator.lean
+START ActualU2SectorProjection
+'XuGap.ActualU2SectorProjection.chirPlus_projector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2SectorProjection.chirPlus_selfadjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2SectorProjection.occupied_projector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2SectorProjection.occupied_selfadjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2SectorProjection.literal_occupied_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2SectorProjection.actual_chir_trace_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2SectorProjection.slotCard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2SectorProjection.polarity_trace_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2SectorProjection.occupied_trace_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2SectorProjection.actual_axial_index_integer' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS acb6328fc603dabfc2e69c83ce9dd1601e372481563297a5cd301e11e1b13e36  XuGap/ActualU2SectorProjection.lean
+START ActualU2SourceRank
+'XuGap.ActualU2SourceRank.source_word_invalid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2SourceRank.orderedWord_all_rank_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2SourceRank.full_saturation_determinant' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS b580a705622835d015ee66c52457a610398e2f082fe7f1259e82624fb074c299  XuGap/ActualU2SourceRank.lean
+START ActualU2SectorRegions
+'XuGap.ActualU2SectorRegions.sectorRead_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2SectorRegions.sectorRead_literal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2SectorRegions.sectorRegion_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 36b43994710285ffbc6d34b1bb32260e2563c5e1597284b6bdfbf2bc4df23ae4  XuGap/ActualU2SectorRegions.lean
+START ActualU2AxialPhase
+'XuGap.ActualU2AxialPhase.axial_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2AxialPhase.axial_phase_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2AxialPhase.axial_phase_preserves_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2AxialPhase.axial_all_source_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS ee1307d2b08367ae78ca406af3ea9d2535575d6d575b265e50dc277a25d0b5aa  XuGap/ActualU2AxialPhase.lean
+START ActualU2SectorVacuum
+'XuGap.ActualU2SectorVacuum.vacuum_axial_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2SectorVacuum.vacuum_zero_nonzero_sector' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS e7317cd239fe9a3dcaf8b4e03919e6e1929e6474e20541b7db02f947e47c8a23  XuGap/ActualU2SectorVacuum.lean
+'XuGap.ActualU2LocalContact.charge_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2LocalContact.actual_contact_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2LocalContact.actual_contact_skew' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2LocalContact.actual_contact_site_color' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2LocalContact.actual_contact_opposite_chiral' depends on axioms: [propext, Classical.choice, Quot.sound]
+START ActualU2PairPfExact
+'XuGap.ActualU2PairPfExact.pairPermEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2PairPfExact.pairPerm_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2PairPfExact.standard_pf_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 3f9c455f1fe58461e5c1cb608802a79a59f20f92a20e320b9438dac763246516  XuGap/ActualU2PairPfExact.lean
+START ActualU2SiteFlags
+'XuGap.ActualU2SiteFlags.siteFlags_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2SiteFlags.siteFlags_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2SiteFlags.original_word_site_flag_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 1cf1c091c4269c900dc8e6d91a95c911425d5a3d960894efed25ed4787d3e41c  XuGap/ActualU2SiteFlags.lean
+START ActualU2VacuumLaw
+'XuGap.ActualU2VacuumLaw.originalVacuumDensity_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2VacuumLaw.originalVacuumDensity_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2VacuumLaw.originalVacuumDensity_integral_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2VacuumLaw.originalVacuumLaw_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2VacuumLaw.originalVacuumLaw_sector_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS b19bb72586c470ab648e1cfba916d42487026c1a6498c31a51bae8689e781cc0  XuGap/ActualU2VacuumLaw.lean
+'XuGap.ActualU2ChargeExact.pairWeight_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2ChargeExact.ordered_pair_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2ChargeExact.actual_reference_pf_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2ChargeExact.actual_auxiliary_pf_one' depends on axioms: [propext, Classical.choice, Quot.sound]
