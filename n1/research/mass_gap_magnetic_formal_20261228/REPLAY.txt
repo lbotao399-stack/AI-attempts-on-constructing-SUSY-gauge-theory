@@ -1,0 +1,6 @@
+MagneticPairAlgebra947.lean: 3 declarations checked
+MagneticCocycle947.lean: 6 declarations checked
+MagneticPositiveProfiles947.lean: 5 declarations checked
+MagneticPairIntegral947.lean: 2 declarations checked
+MagneticGram947.lean: 5 declarations checked
+PASS 21 trust-zero declarations; standard axioms only.
