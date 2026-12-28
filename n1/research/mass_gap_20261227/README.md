@@ -333,3 +333,16 @@ the assumptions, the real structure argument and the operator
 convention for the joint insertion.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 15. A real local mass reading with a simple zero, 28 December 2026
+
+[Local Ward](gap_local_ward_dec28.md) uses one fixed physical
+weight for the original two traces. For all sufficiently large
+periods, at sufficiently large depths for that period, the
+determinant is positive and the bare mass zero is simple
+throughout each stated compact interval. The argument uses the
+cited construction estimates and a local mass contact. See
+the [internal review](gap_local_ward_review_dec28.md) and
+[finite checks](check_gap_local_ward_dec28.py).
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.

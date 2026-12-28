@@ -21850,3 +21850,17 @@ in the application to a physical sector. No new score or
 unconditional conclusion.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 2026-12-28 UTC, #305, overlap-adjoint-20261205, PR #1093
+
+[Local Ward](n1/research/mass_gap_20261227/gap_local_ward_dec28.md)
+at 96a6a1c644674aa3628d5204e4bc9819ee3542b1 gives one physical
+weight with positive determinant and simple root on the real
+compact interval under the construction estimates. The
+[internal review](n1/research/mass_gap_20261227/gap_local_ward_review_dec28.md)
+covers the two conventions for the free covariance, the
+four-mode derivative and 10,369 finite checks. Next examine
+the bare slope with the mass contact before taking limits.
+No new score or unconditional conclusion.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
