@@ -598,7 +598,16 @@
     "XuGap.EdgeMatrix": "73da00e9f1d9db33d682003148edd85afba5da15",
     "XuGap.AdjointShift": "d223e839ecf21ed8c2942fb8487ef0395542409e",
     "XuGap.PauliAlgebra": "4bbaab0c6414dc1404e3fa2d2e67b3b044c093e8",
-    "XuGap.OverlapSpin": "b0ff28d1b6476317ac3b8e7783d326c7b1f78b5f"
+    "XuGap.OverlapSpin": "b0ff28d1b6476317ac3b8e7783d326c7b1f78b5f",
+    "XuGap.FundamentalDoublet": "ce13696385229cfebb45837e72ed2763a8a5305f",
+    "XuGap.WilsonKernel": "e5e34018e4ead7c806734074fdcf2cc3750f7b29",
+    "XuGap.WilsonExchange": "c285b7e1112f252798bee9f6fb5acd54875b7769",
+    "XuGap.WilsonRemainder": "309ec9a9266dc53e2a54946cdff71678a0b760b9",
+    "XuGap.PhysicalTransport": "5d2e9c247d32def51808b1ae585035792654e623",
+    "XuGap.WilsonEnergy": "e9961a25949a05ce4efac5b7ef72ae400680d8d2",
+    "XuGap.PhysicalWilson": "36627916d6f53e1008f071cb94a0f76968471abb",
+    "XuGap.PolarSign": "8573e046c68d2a07a3eb43064dfa4ae46ae9d63c",
+    "XuGap.OverlapInverse": "42704b55bd9ccda944473fea6aeaf9993e0ac8df"
   },
   "evidence": {
     "A3": [

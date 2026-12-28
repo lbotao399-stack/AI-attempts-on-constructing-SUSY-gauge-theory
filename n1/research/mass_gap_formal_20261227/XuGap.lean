@@ -42,3 +42,12 @@ import XuGap.EdgeMatrix
 import XuGap.AdjointShift
 import XuGap.PauliAlgebra
 import XuGap.OverlapSpin
+import XuGap.FundamentalDoublet
+import XuGap.WilsonKernel
+import XuGap.WilsonExchange
+import XuGap.WilsonRemainder
+import XuGap.PhysicalTransport
+import XuGap.WilsonEnergy
+import XuGap.PhysicalWilson
+import XuGap.PolarSign
+import XuGap.OverlapInverse

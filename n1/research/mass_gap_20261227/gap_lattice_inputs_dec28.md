@@ -157,3 +157,115 @@ Majorana integral with undivided sources even at zero modes, and supply
 the limit and physical hypotheses on the same trajectory. In particular,
 positivity of the pure gauge partition by itself gives neither reflection
 positivity of the coupled fields nor the physical mass gap.
+
+## 6. From the closed support to a Wilson bound
+
+Input e6a1310785e5388f7e25fa3ba778c00ef1df4910. See the
+[scope review](gap_lattice_inputs_review_dec28.md) for §§1–5.
+The steps here discharge the finite Wilson bound and free inverse
+listed there.
+
+[FundamentalDoublet](../mass_gap_formal_20261227/XuGap/FundamentalDoublet.lean)
+now formalizes the identification in §2 as well. The map on
+quaternions preserves multiplication and adjoints and is an
+isometry for the two-dimensional Hilbert operator norm. Its
+determinant is the norm square. If a two-by-two matrix is unitary
+of determinant one, the adjugate equals its conjugate transpose.
+The first row then recovers the unique unit quaternion. The trace
+and defect formulas agree with §2.
+
+[PhysicalTransport](../mass_gap_formal_20261227/XuGap/PhysicalTransport.lean)
+tensors the spin action and the shifts on all $12n^4$ coordinates.
+Here spin precedes site for matrix multiplication. The
+change to site, spin, colour for integration concerns the orientation
+of the top exterior product and will be kept explicit. Write $T_i$
+for the resulting full shift. The Wilson inputs in the next display
+can be read directly in
+[WilsonKernel](../mass_gap_formal_20261227/XuGap/WilsonKernel.lean).
+They implement the formula of the November
+[gap calculation](https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/CF/Operator/Gap.lean)
+in the conventions of §1. Set
+$$
+ L_i=1-(T_i+T_i^*)/2,\quad A_i=(T_i-T_i^*)/2,\quad
+ R_i=L_i+\gamma_i A_i,\quad B=-1+\sum_iR_i,\quad H=\chi B .
+$$
+The kernel $H$ is Hermitian. Direction by direction
+$R_i^* R_i=R_i^*+R_i$ by the Clifford identities and unitarity.
+Thus
+$$
+ H^2=1+\sum_{i<j}(R_i^*R_j+R_j^*R_i).
+$$
+
+Suppose $\|[T_i,T_j]\|\le e$ for distinct directions.
+[WilsonExchange](../mass_gap_formal_20261227/XuGap/WilsonExchange.lean)
+uses $[U^*,M]=-U^*[U,M]U^*$ for unitaries. Taking either
+difference in either entry preserves the exchange bound. Put $P_i=1-T_i$.
+The error in replacing $L_i L_j+L_j L_i$ by $P_i^*L_jP_i$ is
+$$
+ \tfrac12\{P_i^*[P_i,L_j]+[L_j,P_i^*]P_i\}.
+$$
+Its norm is at most $2e$. The other three terms of
+$R_i^*R_j+R_j^*R_i$ are
+$$
+ \gamma_j[L_i,A_j]+\gamma_i[L_j,A_i]-\gamma_i\gamma_j[A_i,A_j].
+$$
+Each has norm at most $e$. The six pairs therefore give
+$$
+ \left\|H^2-1-\tfrac12\sum_{i<j}(P_jP_i)^*P_jP_i\right\|\le 30e.
+$$
+This identity with a bounded remainder is in
+[WilsonRemainder](../mass_gap_formal_20261227/XuGap/WilsonRemainder.lean).
+[WilsonEnergy](../mass_gap_formal_20261227/XuGap/WilsonEnergy.lean)
+tests the result against every vector and then against a unit
+eigenvector to obtain $r^2\ge 1-30e$ for $r\in\sigma(H)$.
+
+[PhysicalWilson](../mass_gap_formal_20261227/XuGap/PhysicalWilson.lean)
+defines the admitted closed set as $\overline{\{U:G_\beta(U)\ne0\}}$.
+Continuity extends the two bounds of §§2–3 to that set with weak
+inequalities. Tensoring by the spin identity preserves the needed upper
+bound in counting norm. With $e=1/60$ this gives
+$H^2\ge \tfrac12 I$ on the whole closed set. The only restriction
+on the links in this theorem is membership in the specified set.
+At the trivial configuration $e=0$, hence $H^2\ge I$.
+
+## 7. The half-overlap and its free inverse
+
+[PolarSign](../mass_gap_formal_20261227/XuGap/PolarSign.lean)
+uses the real continuous functional calculus with the function
+$f(t)=t/\max(|t|,1/2)$. On all admitted spectra
+$f(t)=t/|t|$. This implements the spectral sign, including at
+boundary configurations of zero gauge weight. The values chosen
+inside the missing interval are irrelevant on that support.
+
+[OverlapInverse](../mass_gap_formal_20261227/XuGap/OverlapInverse.lean)
+sets $V=\chi f(H)$, $D=(I+V)/2$, as in
+[Overlap](https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/CF/Lattice/Overlap.lean).
+It gives $V^* V=V V^*=I$, $D^*\chi=\chi D$,
+$D+D^*=2D^*D$ and $D\chi+\chi D=2D\chi D$ on the admitted domain.
+In particular $B=V|H|$.
+
+At $U=1$, functional calculus gives $|H|=I+Z^*Z$ with
+$Z=(\sqrt{|\cdot|-1})(H)$ on the free spectrum.
+For a nonzero vector $v$,
+$$
+ \operatorname{Re}\langle v,Bv\rangle
+   = -\|v\|^2+\tfrac12\sum_i\|(I-T_i)v\|^2 > -\|v\|^2
+$$
+by the seam argument of §3. But $Dv=0$ would imply both
+$Vv=-v$ and $V^*v=-v$, hence
+$$
+ \operatorname{Re}\langle v,Bv\rangle
+ =-\langle v,|H|v\rangle\le-\|v\|^2.
+$$
+Therefore the actual free matrix has nonzero determinant, at
+every positive integer side. This argument needs no commutation
+of $|H|$ with chirality. It makes no assertion that the matrix is
+invertible at every other gauge configuration.
+
+The nine further modules in §§6–7 passed the same isolated Lean
+compilation and public theorem audit as §5, with 101 additional
+statements. To proceed with the vacuum one still needs
+the oriented single-field integral, including a proof at singular
+matrices and the continuity of the weighted expressions. No part of
+this finite Wilson estimate is a mass bound for the reconstructed
+theory.
