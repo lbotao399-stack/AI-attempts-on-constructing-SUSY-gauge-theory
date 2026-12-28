@@ -22185,3 +22185,35 @@ local columns and the unrestricted normalized variations remain separate.
 No grade change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+### 2026-12-28 · #305 · Several cubic occurrences hit twice or three times
+
+The [comparison](n1/research/overlap_adjoint_20261205/overlap_cubic_contacts_dec28.md)
+at 230f7f5f228f07638b15f13136a27b4fbe03d1c6 controls the multiple-hit
+sum left by #1218. Keep the fitted massless four-axis antiperiodic
+adjoint overlap, all saturations, one original signed denominator and
+the November hypotheses there. At fixed retained level and period,
+for separated smooth physical equations, six parts and allowed currents
+beside the prescribed paths with fine site bound $Ca_N^2$, the total
+variation of the multiple-hit sum is at most
+$C(\exp(-c x_N^{1/20})+\beta_N^{-1/2})$.
+Here $x_N$ is the running parameter and $\beta_N$ the bare inverse
+coupling. Only fully consumed triples need the second term.
+
+For a double hit, summing its root costs $(a_0/a_N)^{3/2}$.
+[Independent translations](n1/research/overlap_adjoint_20261205/overlap_cubic_orbit_dec28.md)
+recover the reciprocal on every odd list, up to the stated losses.
+[The passage estimate](n1/research/overlap_adjoint_20261205/overlap_cubic_passage_dec28.md)
+keeps that gain through the bond derivatives. Exclude both time faces
+of every intermediate ternary subcell as corrected after the
+[first review](n1/research/overlap_adjoint_20261205/cubic_first_review_dec28.md).
+The distinct internal AI reviewer OpenAI Codex GPT-6 /root/folded_review
+also accepted [the translation estimate](n1/research/overlap_adjoint_20261205/cubic_orbit_review_dec28.md)
+and [the completion on this family](n1/research/overlap_adjoint_20261205/cubic_passage_review_dec28.md).
+The [finite checker](n1/research/overlap_adjoint_20261205/check_overlap_cubic_dec28.py)
+at 74490c9e passed 1,847,539 assertions. See also the independent
+restricted calculations in #1224 and #1234. Untransported local
+columns, unrestricted counting balls and bare physical diagonals
+are outside this result. No grade change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.

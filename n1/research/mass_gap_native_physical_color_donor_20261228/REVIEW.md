@@ -1,0 +1,1 @@
+Independent 944ward_math exact source ACCEPT two modules/25 declarations. Author and root actual separate trust-zero byte-exact replay, all standard axiom reports. Exact prior closure source hashes verified. Physical color tensor/axis branch and full native rank not inferred.
