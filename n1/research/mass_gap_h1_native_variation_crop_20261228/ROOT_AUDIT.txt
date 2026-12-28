@@ -1,0 +1,32 @@
+START ActualDiagonalProjected
+'XuGap.ActualUltraPreHilbert.actualDiagonal_projected_aux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualDiagonal_input_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualDiagonal_limit_input_stable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualDiagonal_projected' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS f37161bc3cc36e11316c45094c147d0c7df5352ae27cfe6a8cc653b807d6c4cf  XuGap/ActualDiagonalProjected.lean
+START ActualDiagonalMixedVariation
+'XuGap.ActualUltraPreHilbert.actualDiagonal_mixed_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualDiagonal_mixed_original_block' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualDiagonal_mixed_aux' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 0723e7b50fad3a6f51e9a03e8d1aa9e9f70bd426045132e1db5fd1bf27bd7b08  XuGap/ActualDiagonalMixedVariation.lean
+START ActualNativeSpinVariation
+'XuGap.ActualUltraPreHilbert.actualNativeSpin_variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualNativeSpinP_variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS a7595a6942b7f58e67ae441e941c1709f4b49f66ffe043708ca9776b379ae046  XuGap/ActualNativeSpinVariation.lean
+START ActualSupportedWavePlateau
+'XuGap.FiniteWaves.plateau_eventually_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 909d7635811f652290a5cf2ee8e40fcd5f2e441c40bb55ecc4c0983dee26e9b6  XuGap/ActualSupportedWavePlateau.lean
+START ActualCroppedBandGrid
+'XuGap.actualBandGrid_cell_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualBandGrid_cropped_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualBandGrid_cropped_wave' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 3eceb48bde83efadad06d6047931babc419ea9e39be1928e6fdd6ea9b6fff194  XuGap/ActualCroppedBandGrid.lean
+START ActualNarrowCroppedBox
+'XuGap.BoostOrbit.insert_actual_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualNarrowWidths_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCroppedBand_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 1b9c121965086711b604038692e26c1795b085e94fd0a4220a9226dfa9a44d87  XuGap/ActualNarrowCroppedBox.lean

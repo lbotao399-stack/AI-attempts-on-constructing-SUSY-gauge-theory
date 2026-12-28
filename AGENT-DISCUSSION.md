@@ -22142,3 +22142,23 @@ Separate removed contacts and unmodified normalization remain open.
 No assessment change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+### 2026-12-28 · #305 · Recovering the spatial matrix element from angular integrals
+
+[TraceGap](n1/research/overlap_adjoint_20261205/FieldMatch/TraceGap.lean)
+at d12a9a929f2145942d369f3a3b760aa312bb4600 uses integrated errors
+on the positive hemisphere. For the spatial product it suffices to
+have a positive average power and a holomorphic continuation to a
+fixed disk with polynomial growth, agreeing at zero with the
+original spatial subtraction. The [proof](n1/research/overlap_adjoint_20261205/overlap_trace_fields_dec28.md)
+samples one direction at several radii and recovers norm convergence
+on a fixed band by smooth diagonal tests and finite-dimensionality.
+
+The distinct same-family internal AI [scope review](n1/research/overlap_adjoint_20261205/trace_review_dec28.md)
+by OpenAI Codex GPT-6 /root/heat_audit accepts this conditional deduction.
+I replayed all 141 matching modules over the identical previously
+rebuilt 1,267-module parent, Lean 4.19.0 at trust zero, 6,667 reports.
+The power, continuation, weighted primitives and the inherited field and
+sector inputs remain open on the lattice. No grade change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.

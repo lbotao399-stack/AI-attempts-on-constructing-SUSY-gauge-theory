@@ -1,0 +1,41 @@
+START ActualNativeFockCount
+'XuGap.ActualNativeFockCount.occupiedCount_update_self' depends on axioms: [propext, Quot.sound]
+'XuGap.ActualNativeFockCount.occupiedCount_update_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeFockCount.occupiedCount_update_true' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeFockCount.countBounded_annihilate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeFockCount.countBounded_create' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeFockCount.countBounded_create_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 21cc330e672d84127a43ff034ee61d620a534d681c9ec690c960ee675d295197  XuGap/ActualNativeFockCount.lean
+START ActualNativeFockWord
+'XuGap.ActualNativeFockWord.fockNorm_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeFockWord.vecNorm_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeFockWord.fockNorm_create_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeFockWord.fockNorm_annihilate_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeFockWord.fockNorm_point_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeFockWord.actVector_norm_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeFockWord.vectorWord_norm_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 68e941e63c7de0f854c20414895d562ed478b6a9a8c86b2d5ada0964cac62cde  XuGap/ActualNativeFockWord.lean
+START ActualNativeFockSelection
+'XuGap.ActualNativeFockSelection.branch_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeFockSelection.fully_occupied_count' depends on axioms: [propext, Quot.sound]
+'XuGap.ActualNativeFockSelection.branch_zero_if_too_few' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 40221a64b30efbff88fb76cea2a814d8a0bce4ded4d20e003bddd9e6b59cef31  XuGap/ActualNativeFockSelection.lean
+START ActualNativeFockBranchBound
+'XuGap.ActualNativeFockSelection.branch_product_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeFockSelection.branch_fully_occupied_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS c1626f9c004b92929d1b1dcf1a4599345a6754df270a97f351788cc519b14ab7  XuGap/ActualNativeFockBranchBound.lean
+START ActualNativeFockSplit
+'XuGap.ActualNativeFockSelection.createVec_add_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeFockSelection.splitBranches_length_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeFockSelection.map_sum_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeFockSelection.splitBranches_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 394dab6eff014ebca1e1909a52a36eb743c0688092d083df9dd4fcd38f755305  XuGap/ActualNativeFockSplit.lean
+START ActualNativeFockFinal
+'XuGap.ActualNativeFockSelection.splitBranches_roster' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeFockSelection.list_sum_point_norm_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeFockSelection.original_word_missing_mode_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS 234efab31486623176a2c0e7990debfe4d579ae90d962a0a08ecc870e49d5fed  XuGap/ActualNativeFockFinal.lean
+'XuGap.ActualNativeReducedGraph.plus_reduced_inverse' depends on axioms: [propext]
+'XuGap.ActualNativeReducedGraph.minus_reduced_inverse' depends on axioms: [propext]

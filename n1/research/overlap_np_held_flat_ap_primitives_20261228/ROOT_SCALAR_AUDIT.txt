@@ -1,0 +1,1 @@
+{"L":3,"J":6,"n0":288,"m":5,"coarseModes":6879707136,"fineModes":557256278016,"bins":8,"orbits":330,"totalWeight":4096,"logLambdaPerCoarseSite":[-36.99808463241561,-10.894663517415914],"dlogLambdaDzPerCoarseSite":[0.0035652927877457903,2.4995721860474283],"boxRange":[-39.77957169494033,-9.315001304661475]}

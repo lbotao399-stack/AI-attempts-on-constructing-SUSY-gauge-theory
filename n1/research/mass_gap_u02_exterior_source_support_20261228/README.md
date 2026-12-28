@@ -1,0 +1,7 @@
+# Original exterior Berezin source and all-rank auxiliary support
+
+Actual finite source polynomial bridge in the original convention. The graded alternating-map lift gives a genuine exterior-algebra Berezin functional, with full top coefficient determinant and all other degrees zero. The literal original ordered source polynomial equals the top coefficient of its expanded wedge Gaussian at every valid rank (noninjective assignments vanish); no vacuum Pfaffian division. Quadratic local pair factors square to zero and commute in even degree, giving exact two-sided finite exterior inverse products and cancellation using the actual original C^-1 contact coefficient.
+
+For a prefix source the word equals the Pfaffian on its complementary coordinates; any injective ordered tuple extends to a full permutation with the exact sign. Zero complementary rows/columns produce exact vanishing; arbitrary complex source rows polarize into original coordinate words and repeats vanish. In the actual -C pair matrix any unmatched source partner has exactly zero original word at all valid ranks, and the complete paired complement yields the signed product of actual pair weights.
+
+The complete normalized auxiliary characteristic equality to the exterior product, occupied centered CAR characteristic including determinant-line phase/zero modes, combined rank/contact identity (2), and paired-source Square positivity remain separate. No U02 grade change.
