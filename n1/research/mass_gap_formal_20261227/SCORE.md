@@ -1,14 +1,14 @@
 # Xu conditional mass-gap formalization
 
-Rubric 1.0 · **79/100** · SU(2) · [paper v2](https://arxiv.org/abs/2612.20720v2)
+Rubric 1.0 · **92/100** · SU(2) · [paper v2](https://arxiv.org/abs/2612.20720v2)
 
 This measures verified steps of the conditional deduction. The lattice construction has a separate ledger.
 See [scope and assumptions](README.md) and [proof pins](evidence.json).
 
 | Gate | Points | Source | Decision | Required proof |
 |---|---:|---|---|---|
-| A1 | 2 | §3, C.1 | Open | Define the continuum domain, graded fields, closures, local observations and input energy bounds on one common space. |
-| A2 | 2 | §3 | Open | Realize translations, their vector measures, cutoffs, rotations and boosts with the spectral condition and covariance. |
+| A1 | 2 | §3, C.1 | [Checked](formal_sector_review_dec27.md) | Define the continuum domain, graded fields, closures, local observations and input energy bounds on one common space. |
+| A2 | 2 | §3 | [Checked](formal_sector_review_dec27.md) | Realize translations, their vector measures, cutoffs, rotations and boosts with the spectral condition and covariance. |
 | A3 | 2 | §§3–4 | [Checked](formal_charge_review_dec27.md) | Implement the superalgebra on the common domain and derive the square-root charge bound. |
 | A4 | 2 | §4, B.1 | [Checked](formal_descent_review_dec27.md) | Express the anomaly multiplet, graded variations, chiral and translation identities in those fields with Xu's phases. |
 | B1 | 1 | (5.3) | [Checked](../mass_gap_20261227/pr1046-mass-gap-comparison-independent-audit-dec27.md) | Prove product closure and first descent for arbitrary finite lists. |
@@ -29,9 +29,9 @@ See [scope and assumptions](README.md) and [proof pins](evidence.json).
 | D2 | 2 | D.1 | [Checked](formal_cone_review_dec27.md) | Remove null spectral contributions and deduce the strict vacuum estimate on the real tensor. |
 | D3 | 4 | D.2 | [Checked](formal_local_review_dec27.md) | Prove the uniform small-region measurement estimate including the domain and locality argument. |
 | D4 | 3 | D.3 | [Checked](formal_lift_review_dec27.md) | Establish the cone-supported density and short-smear approximation with the uniform norm. |
-| D5 | 3 | D.3 | Open | Prove the local bounded approximation, spectral cutoff estimates and uniform separation argument. |
-| D6 | 3 | D.3 | Open | Apply the lift with all scales controlled to prove strict smallness of the compressed field. |
-| E1 | 3 | E.1 | Open | Construct the hook tests and derive their local Ward identity, including the axial boundary term. |
+| D5 | 3 | D.3 | [Checked](formal_graph_review_dec27.md) | Prove the local bounded approximation, spectral cutoff estimates and uniform separation argument. |
+| D6 | 3 | D.3 | [Checked](formal_sector_lift_review_dec27.md) | Apply the lift with all scales controlled to prove strict smallness of the compressed field. |
+| E1 | 3 | E.1 | [Checked](formal_hook_review_dec27.md) | Construct the hook tests and derive their local Ward identity, including the axial boundary term. |
 | E2 | 2 | §7, E.2 | [Checked](formal_transfer_review_dec27.md) | Derive the quadratic low-intermediate-energy commutator estimate from the smeared operators. |
 | E3 | 3 | E.2 | [Checked](formal_transfer_review_dec27.md) | Prove the required Schwartz high-transfer estimates with their dilation factors. |
 | E4 | 3 | E.2 | [Checked](formal_transfer_review_dec27.md) | Sum the intermediate bands, justify the point limit and derive the uniform high-energy error at shrinking cutoffs. |
