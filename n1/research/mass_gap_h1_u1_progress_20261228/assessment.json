@@ -1,0 +1,1189 @@
+{
+  "rubric_version": "1.0",
+  "source_main": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+  "diagnostic_only": true,
+  "systems": {
+    "H1": {
+      "graded": 67.5,
+      "graded_exact": "135/2",
+      "closed_atomic_weight": 20,
+      "atoms": 19,
+      "complete_atoms": 4,
+      "terminal_complete": false,
+      "rows": {
+        "A1": {
+          "id": "A1",
+          "weight": 5,
+          "criterion": "Freeze one typed common continuum-sector, spectral, field and spin-multiplet interface as declared H1 input; no lattice existence required here.",
+          "dependencies": [],
+          "grade": "1",
+          "basis": "Typed common H1 inputs are explicit in the continuum and collision-tensor statement. This closes the interface, not actual construction.",
+          "remaining": "",
+          "evidence": [
+            {
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/ContinuumSector.lean",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "aa10d39ee565ade03b4879b065db2a1c87c61502"
+            },
+            {
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/SpinMultiplet.lean",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "13f21c8f4309217c42ec0d0f789152e70a677353"
+            },
+            {
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/GapFromCollisionTensors.lean",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "46ea3d8f88d1c2da5603f9a645e9d4c09101a1a1"
+            }
+          ],
+          "open_dependencies": []
+        },
+        "A2": {
+          "id": "A2",
+          "weight": 5,
+          "criterion": "Bind P,Q,bar Q, grading, normalized FZ tensor phase and physical generator to the same H1 abstract sector and common domain.",
+          "dependencies": [
+            "H1.A1"
+          ],
+          "grade": "3/4",
+          "basis": "Exact generator/source and phase helpers are checked; coherent same-field assembly is not yet supplied.",
+          "remaining": "Bind all charge, stress and translated test counterparts in one normalized chart.",
+          "evidence": [
+            {
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/SpinMultiplet.lean",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "13f21c8f4309217c42ec0d0f789152e70a677353"
+            },
+            {
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/WallStress.lean",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "d3d81f17c43c4516bfea95d4d730d02dd8b010fd"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_graph_remote_20261228/ActualEnergyTranslationGenerator.lean",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "9ea3b0fda934d245bb50f7bedb74522f2653fff4"
+            }
+          ],
+          "open_dependencies": []
+        },
+        "A3": {
+          "id": "A3",
+          "weight": 5,
+          "criterion": "State the normalized unit and point-scalar expectation v≠0 as a single explicit declared H1 premise (actual lattice nonzero ξ is U1).",
+          "dependencies": [
+            "H1.A1"
+          ],
+          "grade": "1",
+          "basis": "The theorem already declares normalizedUnit, scalarSpin, point expectation v and hv. This is an explicit hypothesis interface only.",
+          "remaining": "",
+          "evidence": [
+            {
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/GapFromCollisionTensors.lean",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "46ea3d8f88d1c2da5603f9a645e9d4c09101a1a1"
+            }
+          ],
+          "open_dependencies": []
+        },
+        "B1": {
+          "id": "B1",
+          "weight": 7,
+          "criterion": "Derive actual B6 angular finite part, primitive and unit-separation scaling from declared H1 energy/local field hypotheses.",
+          "dependencies": [
+            "H1.A1",
+            "H1.A2"
+          ],
+          "grade": "1/2",
+          "basis": "Pinned finite-part and rooted angular pieces; the full common family constructor not yet derived.",
+          "remaining": "Construct all angular finite parts with the actual uniform remainder and same normalized source.",
+          "evidence": [
+            {
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/FinitePart.lean",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "58a5657a6a6d0efc0e6bb45bfa3c511a8ee912ac"
+            },
+            {
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/RootedGradient.lean",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "c39928d8a511b5289c34a334f7154d79fa1ace37"
+            },
+            {
+              "path": "n1/research/mass_gap_20261227/gap_separated_descent_dec27.md",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "a046b43518cbd0b8e5e67475ab84aad0e2a076db"
+            }
+          ],
+          "open_dependencies": [
+            "H1.A2"
+          ]
+        },
+        "B2": {
+          "id": "B2",
+          "weight": 6,
+          "criterion": "Construct B7 common collision and both oriented WilsonAlong separated sources, not assumed lines.",
+          "dependencies": [
+            "H1.A2",
+            "H1.A3",
+            "H1.B1"
+          ],
+          "grade": "1/2",
+          "basis": "Checked CommonCollision and tensor collision proof; the current gap theorem explicitly takes the lines premise.",
+          "remaining": "Discharge lines uniformly for each spatial direction in the common chart.",
+          "evidence": [
+            {
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/CommonCollision.lean",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "7aafd3ef18ee94a955e10314b9b015fec5bdd062"
+            },
+            {
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/TensorCollisionRay.lean",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "5024b6242ddc6a74139563ca9ddcbad9e8902cd3"
+            },
+            {
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/GapFromCollisionTensors.lean",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "46ea3d8f88d1c2da5603f9a645e9d4c09101a1a1"
+            }
+          ],
+          "open_dependencies": [
+            "H1.A2",
+            "H1.B1"
+          ]
+        },
+        "B3": {
+          "id": "B3",
+          "weight": 6,
+          "criterion": "Realize gradient, circle and null-shell elimination on the same H1 field with exact normalization.",
+          "dependencies": [
+            "H1.B1",
+            "H1.B2"
+          ],
+          "grade": "3/4",
+          "basis": "Rooted gradient, curl and tensor motion components are checked; integrated common source assembly remains.",
+          "remaining": "Bind the original gradient/circle/null-source data to the actual common field.",
+          "evidence": [
+            {
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/RootedGradient.lean",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "c39928d8a511b5289c34a334f7154d79fa1ace37"
+            },
+            {
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/PolarCurl.lean",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "f50b7a7b2129a6aafe0db7dfc4b58b539aa5912e"
+            },
+            {
+              "path": "n1/research/mass_gap_20261227/gap_curl_locality_dec27.md",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "245ece04edc5cc37323482d22c8e54d2e7b28239"
+            }
+          ],
+          "open_dependencies": [
+            "H1.B1",
+            "H1.B2"
+          ]
+        },
+        "C1": {
+          "id": "C1",
+          "weight": 6,
+          "criterion": "Derive original narrow-box smooth-core locality, odd variation and zero-transfer scalar removal (2),(3).",
+          "dependencies": [
+            "H1.A2",
+            "H1.B3"
+          ],
+          "grade": "1/2",
+          "basis": "Written original smooth-core route and scoped formal ingredients, without a complete native transfer proof.",
+          "remaining": "Derive the required original narrow-box transfer and scalar removal from the declared smooth-core hypotheses.",
+          "evidence": [
+            {
+              "path": "n1/research/mass_gap_20261227/gap_curl_locality_dec27.md",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "245ece04edc5cc37323482d22c8e54d2e7b28239"
+            },
+            {
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/BoostOddPoint.lean",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "298827e91a2e09ecf3d9897cf1ea5c374ae39889"
+            }
+          ],
+          "open_dependencies": [
+            "H1.A2",
+            "H1.B3"
+          ]
+        },
+        "C2": {
+          "id": "C2",
+          "weight": 5,
+          "criterion": "Assemble finite boost hull and uniform boost powers (5)–(7) for the same physical-domain field.",
+          "dependencies": [
+            "H1.C1"
+          ],
+          "grade": "1/2",
+          "basis": "Checked angular boost and spectral components; common integrated source estimates still need assembly.",
+          "remaining": "Discharge all uniform constants and same-field boost-hull bounds.",
+          "evidence": [
+            {
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/AngularBoost.lean",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "d99af73438fa7c57bd7a3ca471b6e57bd76ff920"
+            },
+            {
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/BoostCompression.lean",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "2c005fc864fdabfd0916348cd9cc24677334e5b3"
+            },
+            {
+              "path": "n1/research/mass_gap_20261227/gap_curl_locality_dec27.md",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "245ece04edc5cc37323482d22c8e54d2e7b28239"
+            }
+          ],
+          "open_dependencies": [
+            "H1.C1"
+          ]
+        },
+        "C3": {
+          "id": "C3",
+          "weight": 6,
+          "criterion": "Prove strict timelike vacuum and cone-limit connector with correct parity and vacuum scaling (11).",
+          "dependencies": [
+            "H1.C1",
+            "H1.C2"
+          ],
+          "grade": "3/4",
+          "basis": "VacuumStrict and cone components are formalized; centered even-point calibration for actual input remains.",
+          "remaining": "Complete original even-point calibration and common strict vacuum source.",
+          "evidence": [
+            {
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/VacuumStrict.lean",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "776dffe9806cb436dbe1274be8a046a61bd4e9e1"
+            },
+            {
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/EvenBoost.lean",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "16a99589c38d2c6ee8d1aa8c3eb75ad8e1479bde"
+            }
+          ],
+          "open_dependencies": [
+            "H1.C1",
+            "H1.C2"
+          ]
+        },
+        "D1": {
+          "id": "D1",
+          "weight": 5,
+          "criterion": "Bind original Eq.(12)/(13) point integral to actual native rows, exact high Fourier window annihilation and summable input column.",
+          "dependencies": [
+            "H1.A1",
+            "H1.C2"
+          ],
+          "grade": "3/4",
+          "basis": "Native row summation/high transfer checks completed; exact physical point sampler to original row hypothesis remains.",
+          "remaining": "Derive hRows/hWindow/hCost from original point integration and common physical scale.",
+          "evidence": [
+            {
+              "path": "n1/research/mass_gap_h1_native_cone_density_20261228/ActualNativeColumnSummable.lean",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "8edfb4d2ac9d13dfcb95828fd0489488ac1568b1"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_native_cone_density_20261228/ActualNativeHighTransfer.lean",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "d63f5b6fb738c194b0129767428b5f5dc18fc91a"
+            },
+            {
+              "path": "n1/research/mass_gap_20261227/gap_curl_locality_dec27.md",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "245ece04edc5cc37323482d22c8e54d2e7b28239"
+            }
+          ],
+          "open_dependencies": [
+            "H1.C2"
+          ]
+        },
+        "D2": {
+          "id": "D2",
+          "weight": 5,
+          "criterion": "Construct the finite-band ultralimit Hilbert structure, true joint spectral cuts, native operators and product/strong-time connector from the named original row data.",
+          "dependencies": [
+            "H1.A1",
+            "H1.D1"
+          ],
+          "grade": "1",
+          "basis": "Actual Riesz/true-cut finite-band construction is independently checked; this connector consumes D1 row data, which is graded separately.",
+          "remaining": "",
+          "evidence": [
+            {
+              "path": "n1/research/mass_gap_h1_borel_spectral_20261228/ActualFiniteBandUltralimitRiesz.lean",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "032932617ed755e97579e68b39122bf7951c229e"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_native_time_20261228/ActualFiniteBandUltralimitNativeTime.lean",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "99ba3d9bf1a8070ef3da4e92b5a066a1692bb035"
+            }
+          ],
+          "open_dependencies": [
+            "H1.D1"
+          ]
+        },
+        "D3": {
+          "id": "D3",
+          "weight": 4,
+          "criterion": "Realize scaled Q, grading, G and translation generator, with charge covariance on the same ultralimit.",
+          "dependencies": [
+            "H1.A2",
+            "H1.D2"
+          ],
+          "grade": "1/2",
+          "basis": "Actual spectral energy translation generator checked, but full scaled charge algebra not assembled.",
+          "remaining": "Bind all scaled graded charges and adjoint/common core data.",
+          "evidence": [
+            {
+              "path": "n1/research/mass_gap_h1_graph_remote_20261228/ActualEnergyTranslationGenerator.lean",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "9ea3b0fda934d245bb50f7bedb74522f2653fff4"
+            },
+            {
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/ContinuumSector.lean",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "aa10d39ee565ade03b4879b065db2a1c87c61502"
+            }
+          ],
+          "open_dependencies": [
+            "H1.A2"
+          ]
+        },
+        "D4": {
+          "id": "D4",
+          "weight": 5,
+          "criterion": "Derive the original Eq.(15) positive square average and native coefficient smallness with original (3),(11) uniformity.",
+          "dependencies": [
+            "H1.C3",
+            "H1.D1",
+            "H1.D2"
+          ],
+          "grade": "1/2",
+          "basis": "Actual broad-weight positive product transfer checked; original uniform source bound still required.",
+          "remaining": "Prove uniform positive Eq.(15) source derivation on the same scale.",
+          "evidence": [
+            {
+              "path": "n1/research/mass_gap_h1_actual_d4_read_20261228/ActualBroadWeightEq15.lean",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "a225910bf0b0ba050ff619332e9377179ab72a6d"
+            },
+            {
+              "path": "n1/research/mass_gap_20261227/gap_curl_locality_dec27.md",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "245ece04edc5cc37323482d22c8e54d2e7b28239"
+            }
+          ],
+          "open_dependencies": [
+            "H1.C3",
+            "H1.D1"
+          ]
+        },
+        "D5": {
+          "id": "D5",
+          "weight": 5,
+          "criterion": "Supply hLocal: original graph, compact smoothing, graded-locality/variation, Eq.(16)–(18) actual measurement orbit from declared continuum hypotheses.",
+          "dependencies": [
+            "H1.D2",
+            "H1.D3",
+            "H1.D4"
+          ],
+          "grade": "3/4",
+          "basis": "Graph remote, smoothing and measurement orbit checked, with actual source roster adapter missing.",
+          "remaining": "Construct the original same-core shift/variation/measurement adapter without global bounded operator locality.",
+          "evidence": [
+            {
+              "path": "n1/research/mass_gap_h1_actual_measurement_20261228/ActualSmoothedLocalReading.lean",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "3e734fb9786f5254991f59b8149d8f41c6b912fe"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_actual_measurement_20261228/ActualMeasurementOrbit.lean",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "003f0b2973a13ccc25a88c3dff3275b6eb47c0aa"
+            },
+            {
+              "path": "n1/research/mass_gap_20261227/gap_curl_locality_dec27.md",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "245ece04edc5cc37323482d22c8e54d2e7b28239"
+            }
+          ],
+          "open_dependencies": [
+            "H1.D3",
+            "H1.D4"
+          ]
+        },
+        "D6": {
+          "id": "D6",
+          "weight": 5,
+          "criterion": "Derive Eq.(20) fixed-vector native cone-test density and D4 point contradiction from the named D1,D4,D5 contracts, without independent hApprox or hUCP.",
+          "dependencies": [
+            "H1.D1",
+            "H1.D2",
+            "H1.D4",
+            "H1.D5"
+          ],
+          "grade": "1",
+          "basis": "Actual Schwartz cutoff scalar uniqueness, fixed-vector cone density, noApprox theorem and noNormLower witness are root-kernel checked with independent source review in #1165. The original row and hLocal supplies are explicitly separate dependencies.",
+          "remaining": "",
+          "evidence": [
+            {
+              "path": "n1/research/mass_gap_h1_native_cone_density_20261228/ActualNativePointNoApprox.lean",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "b0cc00e0878665d0c529e5a3509b2c60f6e38535"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_native_cone_density_20261228/ActualNativePointNoNormLower.lean",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "0b3b9ab7e716cb0dfc36e83f173fc77e2743c043"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_native_cone_density_20261228/ActualNativeNormZero.lean",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "7f49e5d45c4f7c01f42992834422fe5cdfa2d257"
+            }
+          ],
+          "open_dependencies": [
+            "H1.D1",
+            "H1.D4",
+            "H1.D5"
+          ]
+        },
+        "E1": {
+          "id": "E1",
+          "weight": 5,
+          "criterion": "Identify odd curl to even D_I E^-5 and strict vacuum estimate with original relative stress/charge coefficient.",
+          "dependencies": [
+            "H1.A2",
+            "H1.B3",
+            "H1.C3",
+            "H1.D3"
+          ],
+          "grade": "1/2",
+          "basis": "Typed relative collision and stress/curl pieces; same-field coefficient and point match not integrated.",
+          "remaining": "Discharge physical relative coefficient/point bridge from the declared H1 field hypotheses.",
+          "evidence": [
+            {
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/GapFromCollisionTensors.lean",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "46ea3d8f88d1c2da5603f9a645e9d4c09101a1a1"
+            },
+            {
+              "path": "n1/research/mass_gap_20261227/gap_curl_locality_dec27.md",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "245ece04edc5cc37323482d22c8e54d2e7b28239"
+            }
+          ],
+          "open_dependencies": [
+            "H1.A2",
+            "H1.B3",
+            "H1.C3",
+            "H1.D3"
+          ]
+        },
+        "E2": {
+          "id": "E2",
+          "weight": 5,
+          "criterion": "Realize hook stress Ward and fixed-radius full-dimensional test normalization and operator bounds on the common H1 family.",
+          "dependencies": [
+            "H1.E1",
+            "H1.D5"
+          ],
+          "grade": "3/4",
+          "basis": "Stress phase and fixed-radius math checked, exact same-field supplier remains.",
+          "remaining": "Integrate the original fixed-radius Ward/translation and all required source bounds.",
+          "evidence": [
+            {
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/WallStress.lean",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "d3d81f17c43c4516bfea95d4d730d02dd8b010fd"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/overlap_gap_application_dec27.md",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "73c0755ff6ccb44c5aed0196ce2dcff814558b8f"
+            }
+          ],
+          "open_dependencies": [
+            "H1.E1",
+            "H1.D5"
+          ]
+        },
+        "E3": {
+          "id": "E3",
+          "weight": 4,
+          "criterion": "Compose terminal spectral energy/vacuum projection and invariant mass bound for the whole selected sector with one threshold.",
+          "dependencies": [
+            "H1.D6",
+            "H1.E1",
+            "H1.E2"
+          ],
+          "grade": "3/4",
+          "basis": "The actual spectral output implication exists in GapFromCollisionTensors; coherence of input record and common threshold remains.",
+          "remaining": "Supply the complete input to that terminal implication without separately chosen bands or thresholds.",
+          "evidence": [
+            {
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/GapFromCollisionTensors.lean",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "46ea3d8f88d1c2da5603f9a645e9d4c09101a1a1"
+            },
+            {
+              "path": "n1/research/mass_gap_20261227/gap_sector_dec27.md",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "83446d92ef8b538238f644477c7d1870041ae275"
+            }
+          ],
+          "open_dependencies": [
+            "H1.E1",
+            "H1.E2"
+          ]
+        },
+        "E4": {
+          "id": "E4",
+          "weight": 6,
+          "criterion": "Publish and independently review the distinct full H1 theorem from its declared continuum hypotheses alone; every previous H1 contract supplied and no extra unproved OperatorLocality/WardLocality postulate.",
+          "dependencies": [
+            "H1.A1",
+            "H1.A2",
+            "H1.A3",
+            "H1.B1",
+            "H1.B2",
+            "H1.B3",
+            "H1.C1",
+            "H1.C2",
+            "H1.C3",
+            "H1.D1",
+            "H1.D2",
+            "H1.D3",
+            "H1.D4",
+            "H1.D5",
+            "H1.D6",
+            "H1.E1",
+            "H1.E2",
+            "H1.E3"
+          ],
+          "grade": "1/4",
+          "basis": "Typed conditional gap surface exists, but H1 official composition is not yet accepted.",
+          "remaining": "Complete and freeze one composed H1 statement, close all input edges, trust-zero replay and independent acceptance.",
+          "evidence": [
+            {
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/GapFromCollisionTensors.lean",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "46ea3d8f88d1c2da5603f9a645e9d4c09101a1a1"
+            },
+            {
+              "path": "n1/research/mass_gap_formal_20261227/COMPLETION.md",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "5aa97dcd67beba39d6b49ddc21175f3de30b691b"
+            }
+          ],
+          "open_dependencies": [
+            "H1.A2",
+            "H1.B1",
+            "H1.B2",
+            "H1.B3",
+            "H1.C1",
+            "H1.C2",
+            "H1.C3",
+            "H1.D1",
+            "H1.D3",
+            "H1.D4",
+            "H1.D5",
+            "H1.E1",
+            "H1.E2",
+            "H1.E3"
+          ]
+        }
+      }
+    },
+    "U1": {
+      "graded": 46.25,
+      "graded_exact": "185/4",
+      "closed_atomic_weight": 0,
+      "atoms": 19,
+      "complete_atoms": 0,
+      "terminal_complete": false,
+      "rows": {
+        "U01": {
+          "id": "U01",
+          "weight": 5,
+          "criterion": "Actual fixed SU(2) adjoint-overlap finite regulator, gauge action, massless tuning and exact microscopic field/source definitions formalized with original denominator.",
+          "dependencies": [],
+          "grade": "3/4",
+          "basis": "Written original construction and accepted A/B/C provenance plus source algebra; formal exact actual finite construction package not yet complete.",
+          "remaining": "Freeze and formally link actual regulator/action/source measure to U1 target.",
+          "evidence": [
+            {
+              "path": "n1/research/overlap_adjoint_20261205/README.md",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "df272f5c5840b9df5f235b9978ce535f14604683"
+            },
+            {
+              "path": "n1/milestones/ledger.json",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "a153a8402ec12376b1d7a91bffa40a8e2e0154c2"
+            }
+          ],
+          "open_dependencies": []
+        },
+        "U02": {
+          "id": "U02",
+          "weight": 5,
+          "criterion": "Actual undivided gauge/Pfaffian measure, positivity, sector/flags, and exact source normalization and contact support on one finite law.",
+          "dependencies": [
+            "U1.U01"
+          ],
+          "grade": "1/2",
+          "basis": "Construction accepted substantial measure/source results; no complete transitive actual formal source/sector normalization.",
+          "remaining": "Discharge all finite source/flags and normalization lemmas at original law in Lean.",
+          "evidence": [
+            {
+              "path": "n1/research/overlap_adjoint_20261205/README.md",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "df272f5c5840b9df5f235b9978ce535f14604683"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/overlap_gap_application_dec27.md",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "73c0755ff6ccb44c5aed0196ce2dcff814558b8f"
+            }
+          ],
+          "open_dependencies": [
+            "U1.U01"
+          ]
+        },
+        "U03": {
+          "id": "U03",
+          "weight": 7,
+          "criterion": "Actual stationary gauge and RG tuned mass/coupling/wave hierarchy, uniform normalized scalar through all scales.",
+          "dependencies": [
+            "U1.U01",
+            "U1.U02"
+          ],
+          "grade": "1/2",
+          "basis": "Accepted analytic trajectory machinery; literal physical regulator-to-Wilsonian formal bridge incomplete.",
+          "remaining": "Prove the actual tuned normalized flow and quantitative uniform scalar control in the same formal chain.",
+          "evidence": [
+            {
+              "path": "n1/research/overlap_adjoint_20261205/README.md",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "df272f5c5840b9df5f235b9978ce535f14604683"
+            },
+            {
+              "path": "n1/milestones/ledger.json",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "a153a8402ec12376b1d7a91bffa40a8e2e0154c2"
+            }
+          ],
+          "open_dependencies": [
+            "U1.U01",
+            "U1.U02"
+          ]
+        },
+        "U04": {
+          "id": "U04",
+          "weight": 8,
+          "criterion": "Actual interacting fermion/source RG, retained all-rank and rough-field flags/rare-scale bounds, and original raw/source replacement.",
+          "dependencies": [
+            "U1.U02",
+            "U1.U03"
+          ],
+          "grade": "1/2",
+          "basis": "Substantial reviewed interacting source hierarchy; remaining raw E07/E08/E10 and full source supplier formalization.",
+          "remaining": "Pay the original remaining rough/active/zero-saturation and raw-source conditions.",
+          "evidence": [
+            {
+              "path": "n1/research/overlap_adjoint_20261205/overlap_local_ward_coefficients_dec28.md",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "5f5045f046215936ef2077bd1f3862057f91c112"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/overlap_joint_currents_ordered_dec28.md",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "a2106e98cc36c0c0179f8c95f14cdcdd39bf1bb8"
+            }
+          ],
+          "open_dependencies": [
+            "U1.U02",
+            "U1.U03"
+          ]
+        },
+        "U05": {
+          "id": "U05",
+          "weight": 8,
+          "criterion": "Construct common actual physical fixed-volume cutoff then infinite-volume subsequence, reflection positivity and Euclidean/Wightman reconstruction, nonfree local observables.",
+          "dependencies": [
+            "U1.U03",
+            "U1.U04"
+          ],
+          "grade": "1/2",
+          "basis": "Construction written accepted common continuum hierarchy and selected outputs; transitive literal lattice→continuum formal proof not complete.",
+          "remaining": "Formalize common limits and all OS/reconstructed QFT axioms from actual finite law.",
+          "evidence": [
+            {
+              "path": "n1/research/overlap_adjoint_20261205/README.md",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "df272f5c5840b9df5f235b9978ce535f14604683"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/overlap_gap_application_dec27.md",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "73c0755ff6ccb44c5aed0196ce2dcff814558b8f"
+            }
+          ],
+          "open_dependencies": [
+            "U1.U03",
+            "U1.U04"
+          ]
+        },
+        "U06": {
+          "id": "U06",
+          "weight": 7,
+          "criterion": "Actual continuum field/energy/core/adjoint/translation and graded locality family with correct physical units (excluding D01 low-tail).",
+          "dependencies": [
+            "U1.U05"
+          ],
+          "grade": "1/2",
+          "basis": "Written operator spectrum and actual finite-band formal connectors; physical same-source assembly incomplete.",
+          "remaining": "Bind all field matrices, domains, energy estimates and translations to reconstructed theory.",
+          "evidence": [
+            {
+              "path": "n1/research/overlap_adjoint_20261205/overlap_schedule_operators_dec26.md",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "5fdc4007b02847b5bae766d53876d553a19fee4e"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_borel_spectral_20261228/ActualFiniteBandUltralimitRiesz.lean",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "032932617ed755e97579e68b39122bf7951c229e"
+            }
+          ],
+          "open_dependencies": [
+            "U1.U05"
+          ]
+        },
+        "U07": {
+          "id": "U07",
+          "weight": 5,
+          "criterion": "Actual same-history physical regular high complement, observer Gram and low/high projection with original source normalization.",
+          "dependencies": [
+            "U1.U04",
+            "U1.U05"
+          ],
+          "grade": "1/2",
+          "basis": "Reviewed partial D01.2 and native reference/analytic estimates; regular physical observer matching not complete.",
+          "remaining": "Transfer native spectrum/observer high complement to actual selected physical measure and source family.",
+          "evidence": [
+            {
+              "path": "n1/milestones/ledger.json",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "a153a8402ec12376b1d7a91bffa40a8e2e0154c2"
+            },
+            {
+              "path": "n1/research/mass_gap_native_p_smooth_floor_20261228/NativeMagneticActualCoercivity947.lean",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "d40ef1dc72f6384228d44dc2ef1f80a7ee3c7ae3"
+            }
+          ],
+          "open_dependencies": [
+            "U1.U04",
+            "U1.U05"
+          ]
+        },
+        "U08": {
+          "id": "U08",
+          "weight": 5,
+          "criterion": "Actual original source-weighted rough/near-zero/rare/coarea or rigorous equivalent estimate controlling source-bearing singular modes.",
+          "dependencies": [
+            "U1.U04",
+            "U1.U07"
+          ],
+          "grade": "1/4",
+          "basis": "Original D01.2 declared partial; stateable exact residual and source accounting but no general weighted tail bound.",
+          "remaining": "Prove original p₀ rough/source weighted control without changing the physical measure.",
+          "evidence": [
+            {
+              "path": "n1/milestones/ledger.json",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "a153a8402ec12376b1d7a91bffa40a8e2e0154c2"
+            }
+          ],
+          "open_dependencies": [
+            "U1.U04",
+            "U1.U07"
+          ]
+        },
+        "U09": {
+          "id": "U09",
+          "weight": 5,
+          "criterion": "Uniform shrinking physical low-tail for all required opposite-Weyl tests, contacts and target selected cutoffs, not merely smooth reference bounds.",
+          "dependencies": [
+            "U1.U06",
+            "U1.U07",
+            "U1.U08"
+          ],
+          "grade": "1/2",
+          "basis": "Actual D01.2 frozen partial plus narrow native spectral/source controls; unrestricted low family not paid.",
+          "remaining": "Prove original full low-window family uniform tail and contact propagation.",
+          "evidence": [
+            {
+              "path": "n1/milestones/ledger.json",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "a153a8402ec12376b1d7a91bffa40a8e2e0154c2"
+            }
+          ],
+          "open_dependencies": [
+            "U1.U06",
+            "U1.U07",
+            "U1.U08"
+          ]
+        },
+        "U10": {
+          "id": "U10",
+          "weight": 4,
+          "criterion": "Actual selected pure cyclic supersymmetric physical sector including odd states, zero energy and all required spectral/invariance properties.",
+          "dependencies": [
+            "U1.U05",
+            "U1.U06"
+          ],
+          "grade": "1/2",
+          "basis": "Written selected e=0 sector and common application schedule; actual same sector formal realization incomplete.",
+          "remaining": "Construct the selected sector and all H1 domain/vacuum properties in the formal chain.",
+          "evidence": [
+            {
+              "path": "n1/research/overlap_adjoint_20261205/overlap_gap_application_dec27.md",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "73c0755ff6ccb44c5aed0196ce2dcff814558b8f"
+            },
+            {
+              "path": "n1/research/mass_gap_20261227/gap_sector_dec27.md",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "83446d92ef8b538238f644477c7d1870041ae275"
+            }
+          ],
+          "open_dependencies": [
+            "U1.U05",
+            "U1.U06"
+          ]
+        },
+        "U11": {
+          "id": "U11",
+          "weight": 4,
+          "criterion": "Actual all four real supercharges, algebra/adjoints and supersymmetric vacuum with physical translation normalization.",
+          "dependencies": [
+            "U1.U06",
+            "U1.U10"
+          ],
+          "grade": "3/4",
+          "basis": "Construction F gates completed at written review scope; formal native charge algebra application and exact physical interfaces remain.",
+          "remaining": "Prove the exact reconstructed charge representation and graph-domain algebra in Lean.",
+          "evidence": [
+            {
+              "path": "n1/research/overlap_adjoint_20261205/overlap_supercharge_algebra_dec25.md",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "5d6e73239bb2937d3225e85794f27910c7446791"
+            },
+            {
+              "path": "n1/milestones/assessment.json",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "aa7455530b486e0cf62566c908dddc4699cd3b34"
+            }
+          ],
+          "open_dependencies": [
+            "U1.U06",
+            "U1.U10"
+          ]
+        },
+        "U12": {
+          "id": "U12",
+          "weight": 4,
+          "criterion": "Actual full local normalized physical Ward/contact/operator mixing and gauge/axial anomalies on original source trajectory, not only separated or combined identities.",
+          "dependencies": [
+            "U1.U04",
+            "U1.U06",
+            "U1.U11"
+          ],
+          "grade": "1/2",
+          "basis": "E15/E16 accepted complete, E07/E08/E10/E12 still partial; typed full actual source theorem not supplied.",
+          "remaining": "Discharge remaining raw/individual/contact gates needed for exact physical identity.",
+          "evidence": [
+            {
+              "path": "n1/research/overlap_adjoint_20261205/overlap_joint_currents_ordered_dec28.md",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "a2106e98cc36c0c0179f8c95f14cdcdd39bf1bb8"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/overlap_gap_ward_lift_dec27.md",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "2bfc7e92992d2c84b69b37cf0fcae96265a36942"
+            },
+            {
+              "path": "n1/milestones/assessment.json",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "aa7455530b486e0cf62566c908dddc4699cd3b34"
+            }
+          ],
+          "open_dependencies": [
+            "U1.U04",
+            "U1.U06",
+            "U1.U11"
+          ]
+        },
+        "U13": {
+          "id": "U13",
+          "weight": 3,
+          "criterion": "Actual normalized FZ stress/current/multiplet curl and chiral relation, complete finite-part local OPE/energy remainder interface used by H1.",
+          "dependencies": [
+            "U1.U06",
+            "U1.U11",
+            "U1.U12"
+          ],
+          "grade": "1/2",
+          "basis": "Written separated descent/curl and improved actual source connectors; precise physical stress/multiplet/OPE formal identification incomplete.",
+          "remaining": "Derive exact H1 multiplet and same-source operator product estimates from actual construction.",
+          "evidence": [
+            {
+              "path": "n1/research/mass_gap_20261227/gap_separated_descent_dec27.md",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "a046b43518cbd0b8e5e67475ab84aad0e2a076db"
+            },
+            {
+              "path": "n1/research/mass_gap_20261227/gap_curl_locality_dec27.md",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "245ece04edc5cc37323482d22c8e54d2e7b28239"
+            }
+          ],
+          "open_dependencies": [
+            "U1.U06",
+            "U1.U11",
+            "U1.U12"
+          ]
+        },
+        "U14": {
+          "id": "U14",
+          "weight": 6,
+          "criterion": "Construct actual admissible magnetic reference, exact four preferred modes and native Band/interpolation/opposite gap, normalization and read convergence (original BPST or rigorously equivalent admissible alternative).",
+          "dependencies": [
+            "U1.U01",
+            "U1.U03"
+          ],
+          "grade": "1/2",
+          "basis": "Written Band proof reviewed under shared baseline; Lean actual alternative cocycle, smooth opposite coercivity and grid reassembly checked, not full native rank/field transfer.",
+          "remaining": "Pay native finite lattice index, full complementary gap and normalized four-mode reader on a valid actual reference.",
+          "evidence": [
+            {
+              "path": "n1/research/mass_gap_20261227/gap_twisted_band_dec27.md",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "e176c6c964288af87196c09aca8254ffd5346b38"
+            },
+            {
+              "path": "n1/research/mass_gap_native_p_smooth_floor_20261228/NativeMagneticActualCoercivity947.lean",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "d40ef1dc72f6384228d44dc2ef1f80a7ee3c7ae3"
+            },
+            {
+              "path": "n1/research/mass_gap_native_ap_complex_strip_20261228/ActualNativeTorusContour.lean",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "321c615f78c1db96c97d80d0cf0bff002335d0e3"
+            }
+          ],
+          "open_dependencies": [
+            "U1.U01",
+            "U1.U03"
+          ]
+        },
+        "U15": {
+          "id": "U15",
+          "weight": 5,
+          "criterion": "Actual original Pair saturation and positive auxiliary fixed-period denominator/marked ratio with quantitative native source normalization and uniform lower margin.",
+          "dependencies": [
+            "U1.U02",
+            "U1.U14"
+          ],
+          "grade": "1/2",
+          "basis": "Written Pair conditional proof and reviewed positive Gram/fixed patch bounds; native proof and all physical normalizer links remain.",
+          "remaining": "Bind native four-slot source/cofactor and fixed patch probabilities with the same actual normalization.",
+          "evidence": [
+            {
+              "path": "n1/research/mass_gap_20261227/gap_twisted_pair_dec27.md",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "0f4334c04f2629329b591f6da73ff810f4751549"
+            },
+            {
+              "path": "n1/research/mass_gap_20261227/gap_twisted_pair_review_dec27.md",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "ea2f9a612ef50cbdb41cbeea8b166a2631961a87"
+            }
+          ],
+          "open_dependencies": [
+            "U1.U02",
+            "U1.U14"
+          ]
+        },
+        "U16": {
+          "id": "U16",
+          "weight": 5,
+          "criterion": "Actual common A/P Functional and same-trajectory cutoff/period selection; prove local separated quotient agreement in original physical units for all required source records.",
+          "dependencies": [
+            "U1.U03",
+            "U1.U04",
+            "U1.U10",
+            "U1.U15"
+          ],
+          "grade": "1/2",
+          "basis": "Written Functional and schedule-compatibility accepted under shared construction baseline, not complete formal same-measure transfer.",
+          "remaining": "Prove literal common hierarchy/limits and normalized marked/vacuum transfer in Lean.",
+          "evidence": [
+            {
+              "path": "n1/research/mass_gap_20261227/gap_periodic_functional_dec27.md",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "5b97cfa598c48f5c59d61b9f3732494cbe89a2e7"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/overlap_gap_application_dec27.md",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "73c0755ff6ccb44c5aed0196ce2dcff814558b8f"
+            }
+          ],
+          "open_dependencies": [
+            "U1.U03",
+            "U1.U04",
+            "U1.U10",
+            "U1.U15"
+          ]
+        },
+        "U17": {
+          "id": "U17",
+          "weight": 4,
+          "criterion": "Prove strict nonzero renormalized separated chiral scalar ξ in the actual selected same-sector theory, via all previous exact inputs, not bare/fixed-period positivity alone.",
+          "dependencies": [
+            "U1.U13",
+            "U1.U16"
+          ],
+          "grade": "1/4",
+          "basis": "The written xi=xi_P>0 theorem is conditional on shared physical suppliers; formal strict selected-sector realization unresolved.",
+          "remaining": "Close the actual ξ positivity proof on the same vacuum with normalization and order of limits established.",
+          "evidence": [
+            {
+              "path": "n1/research/mass_gap_20261227/gap_nonvanishing_dec27.md",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "db9b5c803b8e8a260c570a14ef044d43b34a7564"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/overlap_gap_application_review_dec27.md",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "ce44264120ebc580c106f699b2015f41bfc1fb22"
+            }
+          ],
+          "open_dependencies": [
+            "U1.U13",
+            "U1.U16"
+          ]
+        },
+        "U18": {
+          "id": "U18",
+          "weight": 5,
+          "criterion": "Instantiate the exact closed H1 theorem on the actual U1 constructed sector with all original source, physical and estimate hypotheses discharged.",
+          "dependencies": [
+            "U1.U05",
+            "U1.U09",
+            "U1.U10",
+            "U1.U11",
+            "U1.U12",
+            "U1.U13",
+            "U1.U17",
+            "H1.E4"
+          ],
+          "grade": "1/4",
+          "basis": "Conditional lattice-to-Xu application and exact spectral target available; H1 and physical input discharge still incomplete.",
+          "remaining": "Produce a single exact application with no unproved physical premise or parameter.",
+          "evidence": [
+            {
+              "path": "n1/research/overlap_adjoint_20261205/overlap_gap_application_dec27.md",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "73c0755ff6ccb44c5aed0196ce2dcff814558b8f"
+            },
+            {
+              "path": "n1/research/mass_gap_formal_20261227/XuGap/GapFromCollisionTensors.lean",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "46ea3d8f88d1c2da5603f9a645e9d4c09101a1a1"
+            }
+          ],
+          "open_dependencies": [
+            "U1.U05",
+            "U1.U09",
+            "U1.U10",
+            "U1.U11",
+            "U1.U12",
+            "U1.U13",
+            "U1.U17",
+            "H1.E4"
+          ]
+        },
+        "U19": {
+          "id": "U19",
+          "weight": 5,
+          "criterion": "Complete the distinct pinned actual lattice mass-gap theorem, trust-zero end-to-end replay and independent scientific/implementation acceptance under the original official U1 rule.",
+          "dependencies": [
+            "U1.U01",
+            "U1.U02",
+            "U1.U03",
+            "U1.U04",
+            "U1.U05",
+            "U1.U06",
+            "U1.U07",
+            "U1.U08",
+            "U1.U09",
+            "U1.U10",
+            "U1.U11",
+            "U1.U12",
+            "U1.U13",
+            "U1.U14",
+            "U1.U15",
+            "U1.U16",
+            "U1.U17",
+            "U1.U18"
+          ],
+          "grade": "0",
+          "basis": "No official unconditional completion record or typed theorem accepted.",
+          "remaining": "Close all preceding atoms and publish exact XuGap.ActualLatticeMassGapStatement with official U1 accepted.",
+          "evidence": [
+            {
+              "path": "n1/research/mass_gap_formal_20261227/COMPLETION.md",
+              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+              "blob_sha": "5aa97dcd67beba39d6b49ddc21175f3de30b691b"
+            }
+          ],
+          "open_dependencies": [
+            "U1.U01",
+            "U1.U02",
+            "U1.U03",
+            "U1.U04",
+            "U1.U05",
+            "U1.U06",
+            "U1.U07",
+            "U1.U08",
+            "U1.U09",
+            "U1.U10",
+            "U1.U11",
+            "U1.U12",
+            "U1.U13",
+            "U1.U14",
+            "U1.U15",
+            "U1.U16",
+            "U1.U17",
+            "U1.U18"
+          ]
+        }
+      }
+    }
+  }
+}
