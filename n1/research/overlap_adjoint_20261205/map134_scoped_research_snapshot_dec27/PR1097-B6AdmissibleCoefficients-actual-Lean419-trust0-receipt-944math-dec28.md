@@ -1,0 +1,7 @@
+Exact source B6AdmissibleCoefficients.lean, pinned #1097 a726649c896765f332f6d4f447f0c0ca4ac64dc9, import XuGap.UnitSeparation. Direct read-only lake env lean -t0 --stdin in official Lean 4.19 project, final EXIT0 with no warnings at 01:22 UTC.
+
+'XuGap.Region.local_angular_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.AngularMotion.admissible_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.UnitGradient.locality_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Derives the actual local angular finite part from locality of the original finite tensor list. The admissibility helper then obtains the required weight2/even point-field primitive from termwise coefficient intertwining (including adjoint stabilizer) and derives physical weighted embedding covariance only for this finite list. It supplies the necessary ha of UnitGradient.unit_separation without postulating an admissible finite part or a global field embedding. The final helper discharges angular locality in UnitGradient.locality from coefficient tests, using the actual same ray and fundamental locality. Source-specific physical covariance, locality and ray inputs remain explicit; no full H1, grade, or new scientific assumption.
