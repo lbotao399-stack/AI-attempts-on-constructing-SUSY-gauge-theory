@@ -2,6 +2,8 @@
 
 The local algebra of $U(2)$ is $\mathfrak{su}(2)\oplus\mathfrak u(1)$. This observation misses a finite sum on the actual torus. We construct a quotient measure, compute the sum and prove a sufficient suppression estimate for the **unprojected** law. The last step transferring interacting charges is conditional on the input for each interacting factor. There is no such condition in the compact abelian result.
 
+The stronger conditional result in [Connected groups](connected_groups.md) uses the identity here and supplies the simple factors and the remaining center sectors. See [Mixed fields](mixed_fields.md) for a common spacetime argument.
+
 ## 1. Finite identity
 
 Let $\widetilde G=\prod_i G_i$ be a product of compact connected groups and $Z\subset Z(\widetilde G)$ finite. Use the [pure action](regulator.md) separately on the factors, with separate couplings, and the same spin box. Write $W_i$ for the single plaquette weights, now divided by their values at one, $\widetilde W=\prod_i W_i$. These constants cancel. Write $\pi:\widetilde G\to G=\widetilde G/Z$. Use the following **choice of quotient action**:

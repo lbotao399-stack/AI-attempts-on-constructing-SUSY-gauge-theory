@@ -16,6 +16,7 @@ Continuation of [#305](https://github.com/lbotao399-stack/AI-attempts-on-constru
 | Work through SQCD, including vacuum normalization | [Flat directions](flat_directions.md), [all real modules](higgs_limit.md), [mesons and baryons](mesons.md) | Fixed spacing, fixed nonzero coupling, small soft mass |
 | Follow the global SUSY ghost | [Gauge and SUSY](bv.md), [matter](matter_bv.md), [local profiles](profiles_bv.md), [R action](rigid_extension.md) | Full weighted finite master defect and the classical continuum master equation |
 | Use the SU(2) construction at other simple groups | [Separated mass condition](simple_ward.md), [occupied spaces](simple_start.md), [fitted history](simple_flow.md), [vacuum division](simple_vacuum.md), [all local columns](simple_columns.md), [positive functional](simple_positive.md) | Conditional interacting estimates with color-dependent constants |
+| Take an arbitrary compact connected group | [Products](products.md), [center-sector transfer](flux_transfer.md), [connected groups](connected_groups.md), [mixed local fields](mixed_fields.md) | Folded local action, full sector sum, common physical charges and ghosts. Conditional for interacting factors |
 | Derive the charge algebra | [Supercurrent](simple_current.md), [flux and stress tensor](simple_flux.md), [running mass](simple_running.md), [trace and vacuum derivative](simple_trace.md), [smoothness and sign](simple_smooth.md), [vanishing vacuum term](simple_energy.md) | Enclosing currents and a zero-energy selection under the stated inputs |
 | Reconstruct the physical fields | [Translation on all fields](simple_translations.md), [closed supercharges](simple_charges.md), [vacuum rotations](simple_rotations.md), [sparse insertions](simple_sparse.md), [operator energy bounds](simple_operators.md), [real-time locality](simple_wightman.md), [localized charge products](simple_local_charges.md), [finite generating set](simple_generation.md) | Conditional point forms and real-time operators on a common domain |
 | Use the interacting physical ghost law | [General equation contacts](simple_contacts.md), [completed products](simple_completion.md), [physical BV](simple_bv.md), [finite source actions](finite_source_bv.md) | Global ghosts and all orders of detected contacts under the same hypotheses |
@@ -23,7 +24,7 @@ Continuation of [#305](https://github.com/lbotao399-stack/AI-attempts-on-constru
 | Understand the contact problem in #305 | [Local columns](local_ward.md), [transfer proof](local_transfer.md), [nonzero divergence](local_covariance.md), [canonical BV change](local_bv.md) | Conditional interacting SU(2) comparison after explicit subtractions |
 | Get an actual continuum example | [Abelian law](torus.md), [Maxwell charges](maxwell.md), [compact singlets](singlets.md), [matter charges](free_matter.md) | Free limits, including a joint four-space sequence for compact color and paired matter |
 
-### Center quotients of simple groups
+### Compact connected groups and center quotients
 
 [Central backgrounds](flux_blocks.md) gives the cochain transported by each blocking step and proves the rank-difference condition. [Flux reflection](flux_reflection.md) derives the character inequalities on the heat integral. [Comparison in flux](flux_transfer.md) gives the conditional transfer to the actual massless integral, with one common vacuum divisor. [Vacuum multipliers](vacuum_multipliers.md) identifies the resulting four-space local sector, including its contacts and mass witness. This calculation is for the **full sum** in [Products (3)](products.md), using its folded action. There is no assumption of a flat representative or of suppression of all nontrivial center classes.
 
@@ -50,6 +51,8 @@ At the logarithmic Wilson coupling [bulk pressure](simple_pressure.md) gives a c
 * [Matrix integral](matrix.md) and [compact localization](localization.md) keep all flat backgrounds and their logarithmic cases. [Holonomy](holonomy.md) controls resonant matter on the four-space sequence. [Mass trajectory](mass_trajectory.md) separates a unique Fock vacuum from residual constant squark variables. [Ward limit](ward_limit.md) treats the individual microscopic Ward rows on that weak sequence.
 * At a different scaling, $t$ of order $g/N^2$ for side $N$, matter stays coupled to the four constant matrices. See [coupled matrix estimate](coupled_matrix.md) and [coupled box limit](coupled_box.md). These are finite-box asymptotics.
 * [Products](products.md) keeps the sector sum of a central quotient. It gives a conditional interacting extension to certain products with a torus. The comparison in flux above keeps the semisimple classes without such suppression.
+
+[Connected groups](connected_groups.md) combines these results for any compact connected pure group. The finite check tests [diagonal center characters and the SUSY signs](check_connected_groups.py). [Mixed fields](mixed_fields.md) constructs local products from different factors with a common spacetime argument, with [the abelian translation and energy tests](check_mixed_fields.py).
 
 ### What the BV equations test
 
