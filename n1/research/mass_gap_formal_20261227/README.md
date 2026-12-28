@@ -710,8 +710,8 @@ control both tails, then send the first moments to zero at each site.
 probability kernels of shrinking radii. Their compressed products
 converge in operator norm to $U$ at each fixed cutoff and unit system.
 The common smooth domain, strong resolutions, time group data and
-spacelike form of locality are inputs. A1, A2 and H1 still require
-their joint realization.
+spacelike form of locality are inputs. Section 2.19 fixes a sector. H1 still
+requires these products to be realized in it.
 
 ### 2.11. Boosts and the zero-transfer term
 
@@ -816,8 +816,8 @@ $$
  q=\frac32\ \text{for odd fields},\qquad q=\frac12\ \text{for even fields}.
 $$
 The spectral realizations, covariance, energy domain, local density
-and vacuum hypotheses enter explicitly. Their joint realization
-belongs to A1, A2 and H1. The strict timelike estimate belongs to C5.
+and vacuum hypotheses enter explicitly. H1 must realize them together
+on the sector of §2.19. The strict timelike estimate belongs to C5.
 
 ### 2.12. Timelike vectors created from the vacuum
 
@@ -911,7 +911,7 @@ $$
 over the fixed angular subdivision and spin expansion. There is no
 uniform strict rate here as $s$ tends to zero. The common realization
 of the domains, joint spectral calculus and covariant field orbits
-belongs to A1, A2 and H1.
+on the sector of §2.19 belongs to H1.
 
 ### 2.13. Displacement integral and endpoints
 
@@ -1003,7 +1003,7 @@ a uniform even boost family with fixed-separation timelike inputs,
 and a uniform odd boost frame at the terminal energy. The unit
 identity supplies the same primitive and the high point derivatives.
 Deriving these data simultaneously for all samples and tests from
-the continuum hypotheses belongs to A1, A2 and H1.
+the continuum hypotheses on the sector of §2.19 belongs to H1.
 
 ### 2.14. Two real circles through both poles
 
@@ -1218,13 +1218,13 @@ $\|N^mSx\|\le C_m\|N^{m+1}x\|$ and
 $\|[N^m,S]x\|\le K_m\|N^mx\|$.
 If $y$ is orthogonal to $N^m(t+S)\mathcal D_\infty$, skew symmetry
 and $t\ge K_{m+1}+1$ give
-$$
+$
  \begin{aligned}
  \|N^{m+1}x\|^2
  &\le\operatorname{Re}\langle N^m(t+S)x,N^{m+2}x-y\rangle\\
  &\le(t+C_m)\|N^{m+1}x\|\|N^{m+2}x-y\|.
  \end{aligned}
-$$
+$
 Take $N^{m+2}x\to y$. Then $N^{m+1}x\to0$.
 Testing against the smooth domain [gives](XuGap/GraphDense.lean) $y=0$.
 
@@ -1232,18 +1232,18 @@ For a remote generating field of energy order $m$, this density lets
 the inverse $R_t$ of $t+S$ preserve the closed field graph for large $t$.
 For a fixed admissible $u>0$, choose $t\ge u$ separately for each field.
 [Iteration](XuGap/GraphResolvent.lean) of
-$$
+$
  R_u=R_t+(t-u)R_tR_u,\qquad (t-u)\|R_t\|\le1-u/t<1
-$$
+$
 on both graph coordinates gives a common inverse. The opposite sign
 of $S$ gives its adjoint. Thus $R_u$ commutes with the remote algebra.
 For a remote even smear $B$ the [two graded identities](XuGap/GraphLocality.lean)
 give
-$$
+$
  [[Q_0,A],B]=0,\qquad
  \{[Q_0,A],[Q_0,B]\}
  =[[Q_0^2,A],B]-\{Q_0,[[Q_0,A],B]\}=0 .
-$$
+$
 Only ordinary locality with the generators and their variations,
 and locality of the translation derivative with $B$, enter here.
 
@@ -1254,22 +1254,22 @@ The choices $0,1,-1,i$ span the four directions. For $|z|\le1$,
 $\|Q_0P_e\|\le8\sqrt e$. The [full first variation](XuGap/BallColumn.lean)
 enters the odd box before compression. A divided test of box cost $K$
 at transfer $\tau$ contributes at most
-$$
+$
  \tau^{-1}16\sqrt e\,K\tau^{3/2}=16K e\sqrt{\tau/e}.
-$$
+$
 Write $L$ for the sum of $16K$ over the fixed patches.
 [Centering](XuGap/BallCenter.lean) removes zero transfer.
 At $\tau=e4^{-j}$ the series costs $2Le$. Undoing the average and
 splitting an even contraction $X$ into Hermitian parts gives
 [small_ball](XuGap/BallSmall.lean)
-$$
+$
  \|P_E(X-\langle\Omega,X\Omega\rangle\,1)P_E\|
  \le 8L\,Er,\qquad 0<Er\le1 .
-$$
+$
 The separation margin and normalized bump are fixed before $X,E,r$.
-A1, A2 and H1 still require the smooth domain, locality, covariance
-and spectral data of [BallObservation](XuGap/BallObservation.lean) for EvenLocalBand
-on the same net.
+The [BallObservation](XuGap/BallObservation.lean) input to EvenLocalBand
+includes smooth-domain and spectral data. Sections 2.19 and 2.20 give
+a direct realization of the conclusion on a single continuum sector.
 
 ### 2.18. Short time smears in the norm of the full column
 
@@ -1286,11 +1286,11 @@ For a time test $g$, let $u_j(g)$ be the output piece applied to
 the entire input band, taken in the supremum norm over $i$.
 The bound $\|Y_{ij}\|\le C(1+j)^m$ and $m+3$ integrations by parts
 give, with $L(g)$ the test cost in [LiftBand](XuGap/LiftBand.lean),
-$$
+$
  (1+j)\|u_j(g)\|\le L(g)(1+j)^{-2},\qquad
  \|\exp(zA_j)\|\le \exp(|z|-j\operatorname{Im}z)
  \quad(\operatorname{Im}z\ge0).
-$$
+$
 Thus the series and its first derivative converge locally uniformly
 up to the real axis. In the quotient by the closed span of columns
 supported in $[-r,r]$, the translates of a smooth bump of radius
@@ -1307,14 +1307,229 @@ On the first piece the conjugation error is at most
 $2|t|\|Y_{i0}\|$. For any $r,\epsilon>0$,
 [short_compression](XuGap/LiftShort.lean) gives one smooth $f$
 supported in $[-r,r]$ such that for every $i$,
-$$
+$
  \|X_i(f)V_i\|\le 2L(g)+\epsilon,\qquad
  \|Y_{i0}\|\le2\big(\epsilon+\|V_i X_i(f)V_i\|\big).
-$$
+$
 If $\|Y_{ij}^\dagger\Omega\|\to0$ at each fixed $j$, then
 $\|X_i^\dagger(\bar f)\Omega\|\to0$ by the summable bound for
 this fixed test. The [adjoint](XuGap/LiftVacuum.lean) acts before
 output restriction. Its vacuum column includes arbitrarily high energies.
+
+### 2.19. Common domain and translation spectrum
+
+The [integration review](formal_compatibility_review_dec27.md) records
+the names in **43474e2480fed024146477c89542c34dccb5f339**.
+The D5 graph scale proof now lives in
+[AffiliatedScale](XuGap/AffiliatedScale.lean). The original module name
+belongs to the D3 proof in §2.17.
+
+Proof **7c5c309c8330a523a8d706a79c22038df7f11f14**.
+[Independent internal AI review of A1 and A2](formal_sector_review_dec27.md).
+
+[ContinuumSector](XuGap/ContinuumSector.lean) puts the fields, charges,
+vacuum and joint spectral data on one complex Hilbert space. The
+spectral theorem supplies a bounded Borel calculus and finite vector
+measures. Use the first energy interval through 1, followed by
+$(j,j+1]$ for $j\ge1$. [SmoothDomain](XuGap/SmoothDomain.lean)
+identifies rapid decrease of the norms of the interval components
+with finiteness of every polynomial energy moment. The projections
+exhaust the Hilbert space, and their finite sums take all vectors
+into the same dense domain. In particular an atom on an interval
+boundary occurs exactly once.
+
+[ContinuumDomain](XuGap/ContinuumDomain.lean) uses sesquilinear point
+forms and operators smeared with compact spacetime tests. The core
+adjoint supplies the domain for the adjoint of the closure. Cyclicity
+is required for the span of words of these smears on the vacuum,
+including the empty word. Graded local observations are defined
+using the closed graphs. [OperatorLocality](XuGap/OperatorLocality.lean)
+states which graph commutations and local charge variations enter D.2.
+
+[JointSpectrum](XuGap/JointSpectrum.lean) and
+[TranslationWaves](XuGap/TranslationWaves.lean) realize the translations
+by multiplication by a phase. The future cone gives an operator
+bound on each component of momentum on $P_E$. Differentiating the
+phase on the common domain identifies the [four generators](XuGap/FourGenerators.lean).
+The [Lorentz action](XuGap/LorentzDomain.lean) and covariance are
+continuum inputs. [LorentzSupport](XuGap/LorentzSupport.lean) passes
+covariance to the support of the joint spectrum, including longitudinal
+boosts in each spatial direction.
+
+### 2.20. Uniform measurements in a small cone
+
+Proof **3e2786751009bf13db031b11244bafebdc71ca85**.
+[Independent internal AI review of D3](formal_measurement_review_dec27.md).
+[Integration addendum](formal_measurement_merge_review_dec27.md) for
+**70e21aec239e69bedf9c85c36576069634ecd7a3**. This second proof of
+Xu Appendix D.2 gives the sector interface for the strict lift. The
+rubric keeps the single existing D3 decision of §2.17.
+
+Let $A$ be any even local contraction in the region $|t|+|\mathbf x|\le r$.
+For $E,r>0$ and $rE\le1$, [small_measurement](XuGap/SmallMeasurement.lean)
+gives one $C$ independent of $A,E,r$ such that
+
+$$
+ \|P_E A P_E - \langle\Omega,A\Omega\rangle P_E\|\le C r E .
+$$
+
+The proof first takes $A$ self-adjoint and averages it in time on
+a scale $r/16$. [WeakTower](XuGap/WeakTower.lean) controls successive
+time derivatives on the domain, and [AverageLocal](XuGap/AverageLocal.lean)
+controls the support. The graph calculation through
+[RemoteDerivative](XuGap/RemoteDerivative.lean) and
+[LocalPair](XuGap/LocalPair.lean) justifies odd anticommutation
+away from the enlarged region. The hypotheses here include
+OperatorLocality and WardLocality at the generating fields.
+
+An explicit finite approximation to the translation spectrum gives
+[the transfer bound](XuGap/PhysicalBand.lean) after scaling the
+coordinates by $r$. The [compressed null derivative](XuGap/MovingDerivative.lean)
+is computed in operator norm. For the centered measurement,
+[MeasureSum](XuGap/MeasureSum.lean) bounds the contribution on a
+transfer annulus of scale $\tau$ by $C rE\sqrt{\tau/(rE)}$.
+The annuli form a convergent geometric sum. The centered zero-transfer
+term is removed before the estimate is taken back to $A$.
+[UndoAverage](XuGap/UndoAverage.lean) costs at most $rE$ in the
+compressed norm. Real and imaginary parts give the assertion for
+all even contractions. At $r=\eta/E$ this gives the uniform bound
+$C\eta$ used in separation.
+
+### 2.21. Short time supports and local columns
+
+Proof **efa1d469ebb69fd4d4ea313bcf502d9f72848c79**.
+[Independent internal AI review of D4](formal_short_review_dec27.md).
+Xu Appendix D.3. The proof in §2.18 and its evidence remain the basis
+for the D4 score. This version supplies the time averages on the same
+smooth sector as the local observations in §§2.19–2.20.
+
+The source of uniformity in [ShortSpan](XuGap/ShortSpan.lean) is
+the choice of a single normed space for the family of scales.
+The one-sided spectral condition gives continuation into the upper
+half-plane. A continuous linear functional annihilating the orbit
+on a real interval vanishes on the full orbit by boundary
+continuation and uniqueness. Hahn–Banach then gives density in the
+closed span. In [UniformOrbit](XuGap/UniformOrbit.lean) one finite
+linear combination of shifts from the prescribed short interval
+approximates the required integral simultaneously at all scales.
+
+[SmoothedColumn](XuGap/SmoothedColumn.lean) supplies summable
+bounds after preliminary smoothing. The fixed transfer window
+in [ColumnWindow](XuGap/ColumnWindow.lean) keeps the entire first block
+and kills the blocks with output index at least three. The norm
+bound for this window is chosen before the requested accuracy and
+support radius. [ColumnVacuum](XuGap/ColumnVacuum.lean) uses fixed-block
+vacuum convergence and a summable bound for the high tail.
+[ShortLift](XuGap/ShortLift.lean) retains the conjugate coefficients
+in the adjoint vacuum vector.
+
+### 2.22. Bounded local approximation and separation
+
+Proof **e5fc3d90e6f95f2fbc65f64f129e8c3c4237de13**.
+[Independent internal AI review of D5](formal_graph_review_dec27.md).
+Xu Appendix D.3.
+
+The projection onto the graph of the rescaled closed smear supplies
+the bounded approximants in [AffiliatedScale](XuGap/AffiliatedScale.lean)
+and [GraphApprox](XuGap/GraphApprox.lean). The construction preserves
+locality and parity. For a short sum [GraphSum](XuGap/GraphSum.lean)
+uses the common adjoint domain to obtain a single-valued closure.
+
+For a closed smear $S$, let $Bv=S(Pv)$ on the input band $P$
+and $z=S^*\Omega$. At the small parameter $t>0$ the even local
+effect $L_t$ is a positive contraction satisfying
+
+$$
+ \|L_t v\|^2\le\operatorname{Re}\langle v,L_t v\rangle,\qquad
+ \langle\Omega,L_t\Omega\rangle\le\|z\|^2/t^2,\qquad
+ \|(1-L_t)Sx\|\le t\|x\|.
+$$
+
+A centered measurement error $\rho$ with
+$\rho+(\|z\|/t)^2\le q^2$ gives $\|PB\|\le t+q\|B\|$.
+[UniformSeparation](XuGap/UniformSeparation.lean) chooses the
+tolerances using a fixed upper bound for $\|B\|$. Only after this
+choice is the threshold on the adjoint vacuum vector used. This
+order gives a norm estimate on the whole band.
+
+### 2.23. Strict smallness on the physical band
+
+Proof **e433e8af8b890734f8ac935676243e96e567a898**.
+[Independent internal AI review of D6](formal_sector_lift_review_dec27.md).
+Xu Appendix D.3.
+
+[PointOperators](XuGap/PointOperators.lean) and
+[RealCutoff](XuGap/RealCutoff.lean) construct the bounded operator
+$D_I(E)$ of a component at the origin between two projections $P_E$.
+The small-energy input is $\|D_I(E)\|\le C E^5$ below a positive
+endpoint. The point form gives a polynomial bound at all other
+energies. In the rescaled variables the operator is
+$E^{-5}D_I(KE)$ at cutoff $K$. [SpatialError](XuGap/SpatialError.lean)
+controls the first-band error of a spatial average by the support
+radius, using the spectrum condition. The temporal error is
+controlled by the first moment of the time test.
+
+[PhysicalLift](XuGap/PhysicalLift.lean) proves for a finite nonempty
+family of real components that
+
+$$
+ \forall\delta>0,\qquad
+ \max_I\|D_I(E)\|\le\delta E^5
+ \quad\text{for all sufficiently small } E>0 .
+$$
+
+It uses strict vacuum smallness of the same components, the
+uniform local measurement estimate, and [the block identities of
+the rescaled smears](XuGap/BandSmearing.lean). These identities
+specify the spectrum and output components of each smear at each
+scale. Common bounds on those columns are proved in the lift.
+The reviewed D6 implication leaves the realization of these
+identities on the sector to the composition step.
+
+### 2.24. A fixed profile for the translation charge
+
+Proof **95ced22d810684b69e3d963e4dc45e0f7cf09779**.
+[Independent internal AI review of E1](formal_hook_review_dec27.md).
+Xu Appendix E.1, lines 2133–2178.
+
+Use signature $+---$ and take
+$V_\mu=x^2a_\mu\theta(t/R)/6$.
+[HookTrace](XuGap/HookTrace.lean) constructs $B=dV$,
+$w_\beta=\partial^\alpha B_{\alpha\beta}$ and
+
+$$
+ C_{\alpha\beta\gamma}=\tfrac12
+ (3\partial_\gamma B_{\alpha\beta}
+ -g_{\alpha\gamma}w_\beta+g_{\beta\gamma}w_\alpha).
+$$
+
+The tensor is skew in its first two indices with vanishing cyclic
+sum and trace. [HookDivergence](XuGap/HookDivergence.lean) gives
+$\partial^\alpha C_{\alpha\beta\gamma}=\partial_\gamma w_\beta$
+and $\partial^\gamma C_{\alpha\beta\gamma}=(dw)_{\alpha\beta}$.
+On the future plateau [HookQuadratic](XuGap/HookQuadratic.lean)
+gives $w=a$ and $C=0$. On the past plateau all terms vanish.
+The residual $w-a\theta$ and $dw$ have compact time support.
+The spatial cutoff is one through radius $2R$ and zero from $3R$.
+[HookObservable](XuGap/HookObservable.lean) supplies all 64 real
+Schwartz profiles at $x/R$ with the metric factors and the sign
+of the charge. No further power of $R$ occurs.
+
+[HookCharge](XuGap/HookCharge.lean) uses the weak projected field
+equation for every compact hook test. Each derivative of the spatial
+cutoff paired with the strip-supported tests is spacelike to a
+fixed compact region for large $R$. [HookAxial](XuGap/HookAxial.lean)
+uses both transpositions of the dual current and commutation of
+mixed derivatives to cancel the two bulk terms. The boundary term
+vanishes by locality for any relative coefficient. Conservation in
+[WallStress](XuGap/WallStress.lean) removes the residual vector.
+The [remaining time profile](XuGap/HookStep.lean) integrates to one.
+The ordinary stress charge thus gives
+$i[L_R^{(\mu)},A]=i[P^\mu,A]$ with a raised translation index.
+[HookWord](XuGap/HookWord.lean) passes the identity to each finite
+product using a common sufficiently large radius. Matching the weak
+field equation, the D.1 components and the ordinary stress charge in
+one theory is part of H1.
 
 ## 3. Dense cyclic family and spectrum
 
@@ -1400,12 +1615,14 @@ python3 -I -B -W error verify.py
 ~~~
 
 For a fresh dependency cache use the following before the build.
+The command reads all direct Mathlib imports from the proof files.
 The interpreted entry point also works where the compiled cache
 executable encounters the macOS loader error for __DATA_CONST.
 
 ~~~sh
 MATHLIB_NO_CACHE_ON_UPDATE=1 lake update
-lake env lean --run .lake/packages/mathlib/Cache/Main.lean get Mathlib.Analysis.Calculus.BumpFunction.Normed Mathlib.Analysis.Normed.Module.Dual Mathlib.Analysis.SpecialFunctions.ImproperIntegrals Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv Mathlib.Analysis.Calculus.MeanValue Mathlib.Analysis.Distribution.FourierSchwartz Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension Mathlib.Analysis.Calculus.LineDeriv.IntegrationByParts Mathlib.Analysis.Normed.Group.Tannery Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap Mathlib.Analysis.InnerProductSpace.Adjoint Mathlib.Analysis.InnerProductSpace.Projection Mathlib.Analysis.InnerProductSpace.PiL2 Mathlib.Analysis.SpecificLimits.Basic Mathlib.MeasureTheory.Integral.Bochner.Basic Mathlib.MeasureTheory.Constructions.BorelSpace.Real Mathlib.Tactic.Linarith Mathlib.Tactic.GCongr Mathlib.Tactic.Positivity Mathlib.Tactic.Ring Mathlib.Tactic.FieldSimp Mathlib.Tactic.NormNum
+lake env lean --run .lake/packages/mathlib/Cache/Main.lean get \
+  $(sed -n 's/^import \(Mathlib\..*\)$/\1/p' XuGap/*.lean | LC_ALL=C sort -u)
 ~~~
 
 The checker rebuilds the pinned proof files at trust level zero in a

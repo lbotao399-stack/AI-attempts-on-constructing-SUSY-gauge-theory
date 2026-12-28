@@ -17,3 +17,6 @@ import XuGap.HookMetric
 import XuGap.ConeStrict
 import XuGap.BallSmall
 import XuGap.LiftShort
+import XuGap.PhysicalLift
+import XuGap.SmallMeasurement
+import XuGap.HookWord
