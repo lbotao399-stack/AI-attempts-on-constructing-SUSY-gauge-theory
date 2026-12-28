@@ -607,7 +607,22 @@
     "XuGap.WilsonEnergy": "e9961a25949a05ce4efac5b7ef72ae400680d8d2",
     "XuGap.PhysicalWilson": "36627916d6f53e1008f071cb94a0f76968471abb",
     "XuGap.PolarSign": "8573e046c68d2a07a3eb43064dfa4ae46ae9d63c",
-    "XuGap.OverlapInverse": "42704b55bd9ccda944473fea6aeaf9993e0ac8df"
+    "XuGap.OverlapInverse": "42704b55bd9ccda944473fea6aeaf9993e0ac8df",
+    "XuGap.RealStarMaps": "b7b7cbee11df7fa30dc16f2fcc5de097ee12f0df",
+    "XuGap.MajoranaSymmetry": "138dd0f6849ecf608e9d1b811d8ff0de20fb5fce",
+    "XuGap.OverlapContinuity": "3cdc4bf4dc0a86d5cd546d23fe744de59bd58f68",
+    "XuGap.FullMajorana": "4c9bd2a7c49c1f41acc60e61bb935552b338f1b1",
+    "XuGap.ChargeSquare": "5fb2d729bb1ad0ff158238aa01810c4c718c8d96",
+    "XuGap.MajoranaMass": "ad9e47632b3d3649d48bdd636fc76d1c26251166",
+    "XuGap.BerezinTop": "a2686c558d41bc705415f2ef67545b77375ed5db",
+    "XuGap.OrderedPfaffian": "ad42426cfd88c8c71155d1a2f7305637340ddf01",
+    "XuGap.BlockShuffle": "b229e2789c500852562f54fb352541f4bb072f72",
+    "XuGap.PfaffianOrder": "829232d1f5b4fcdae59b517adcb09b4411fc970b",
+    "XuGap.ChargeOrientation": "1cda2ccdd6dfde40bedd651eaec5c920d09c74ac",
+    "XuGap.PfaffianSign": "97cd7eee2e9863b64106cd15993df8bfca77bc88",
+    "XuGap.GaugeMajorana": "9ce8eeaeef330fbf131f9c2c29a655031c3718af",
+    "XuGap.VacuumPartition": "af62cbb5495f1749b7fffd04095710be6f3bcd3a",
+    "XuGap.VacuumLaw": "f2153f38f129f3149442bd14fbec6e8dfefadb26"
   },
   "evidence": {
     "A3": [

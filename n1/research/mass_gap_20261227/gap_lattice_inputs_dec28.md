@@ -269,3 +269,153 @@ the oriented single-field integral, including a proof at singular
 matrices and the continuity of the weighted expressions. No part of
 this finite Wilson estimate is a mass bound for the reconstructed
 theory.
+
+## 8. A real, continuous, single-field matrix
+
+Input b6871bb4feaa5fcfa38e812f8ac6ebc03122da16. We now close the
+finite vacuum question from §7. The new conclusions about the massless
+integral hold for **every positive even side** $n$ and **every real**
+$\beta$. Here $m$ denotes an auxiliary interpolation parameter.
+It has no relation to a spectral threshold for translations.
+
+Use the compact group, sign extension and four seams of §§1–7.
+In [OverlapContinuity](../mass_gap_formal_20261227/XuGap/OverlapContinuity.lean) the *whole* kernel is a selfadjoint
+element of the algebra of continuous matrix functions on link space.
+Point evaluations are continuous real star homomorphisms. Applying
+continuous functional calculus in that algebra gives a continuous
+family of matrices even at degenerate eigenvalues. On the closed
+support, §7 identifies the result with the required sign.
+
+Let $K$ be the lift of the real spin matrix with two identical
+$\left(\begin{smallmatrix}0&1\\-1&0\end{smallmatrix}\right)$ blocks,
+$\chi$ the grading, and $C=-K\chi$. Write
+$$
+ D_m=m I+(1-m)D,\qquad A_m=CD_m.
+$$
+[RealStarMaps](../mass_gap_formal_20261227/XuGap/RealStarMaps.lean), [MajoranaSymmetry](../mass_gap_formal_20261227/XuGap/MajoranaSymmetry.lean) and [FullMajorana](../mass_gap_formal_20261227/XuGap/FullMajorana.lean)
+prove that $K$ is real orthogonal, $K^2=-I$, $\det K=1$, and
+$D_m K=K\overline{D_m}$. For this last identity, entrywise
+conjugation and unitary changes of basis both commute with real
+functional calculus. The identity therefore passes from the actual
+signed adjoint shifts and the four spin matrices to the Wilson
+kernel and its sign. Using $D_m^*\chi=\chi D_m$ gives
+$$
+ D_m^T C=C D_m,\qquad A_m^T=-A_m,\qquad
+ \overline{A_m}=K^T A_m K.
+$$
+All these identities hold on the full $12n^4$ coordinates, with
+no restriction to a topological sector.
+
+## 9. The ordered polynomial and its normalization
+
+In [BerezinTop](../mass_gap_formal_20261227/XuGap/BerezinTop.lean) give the top monomial in the prescribed order
+integral one. For a finite coordinate set $I$ write $T(F)$ for the
+signed sum of $F(\sigma)$ over all permutations of $I$. An assignment
+repeating any Grassmann variable has zero top coefficient. For any
+square $Y$, including a singular one, set
+$$
+ F_Y(g)=\sum_{f:I\to I}F(f)\prod_{i\in I}Y_{f(i),g(i)}.
+$$
+Taking $T$ first on the right gives
+$\sum_f F(f)\det(Y_{f(\cdot),\cdot})$ by determinant expansion.
+The matrix of selected rows is the corresponding selection of
+identity rows times $Y$, even for repeated rows. Thus
+$T(F_Y)=T(F)\det Y$ by comparison with $Y=I$.
+
+[OrderedPfaffian](../mass_gap_formal_20261227/XuGap/OrderedPfaffian.lean) takes $I=P\times\{0,1\}$,
+$F_A(g)=\prod_{p\in P} A_{g(p,0),g(p,1)}$, and
+$\operatorname{Pf}(A)=T(F_A)/(2^{|P|}|P|!)$.
+This is the coefficient for the positive exponential
+$\exp(\lambda^T A\lambda/2)$ in Measure §2. Expanding every pair
+contraction gives $(F_A)_Y=F_{Y^T A Y}$, proving the congruence
+identity. Complex conjugation passes through this finite expression.
+
+For a diagonal sum of skew pairs with respective upper entries
+$c_p$, [BlockShuffle](../mass_gap_formal_20261227/XuGap/BlockShuffle.lean) proves the Pfaffian equals $\prod_p c_p$.
+Each surviving permutation must send the two members of any pair
+to a common pair. It permutes the pairs bijectively, and within
+each pair chooses one of two orders. The permutation of whole pairs
+has sign one. Every internal flip contributes two minus signs, one
+from the permutation and one from the matrix entry. The multiplicity
+is exactly $2^{|P|}|P|!$. The proof compares only nonzero terms,
+so zero $c_p$ are allowed.
+
+[PfaffianOrder](../mass_gap_formal_20261227/XuGap/PfaffianOrder.lean) uses labels $p=((x,h),c)$ for site, chirality
+and colour. The last binary label is $i$. In a fixed site and
+chirality the rank $2c+i$ in this enumeration selects spin subindex
+$j$ and colour $d$ in the physical order by $3j+d=2c+i$.
+This is an explicit lookup of the site, spin, colour sequence.
+The permutation from that sequence to consecutive skew pairs
+occurs twice per site and has total sign one. A reordering of whole
+sites also moves whole pairs. [ChargeOrientation](../mass_gap_formal_20261227/XuGap/ChargeOrientation.lean) therefore gives
+$$
+ \operatorname{Pf}(C)=\prod_{x,h,c}(-1)^{1-h}
+   =(-1)^{3n^4}=(-1)^{n^4}=1
+$$
+for the even sides in this trajectory. These computations fix one
+orientation before any choice of links.
+
+## 10. Positivity through the singular endpoint
+
+[ChargeSquare](../mass_gap_formal_20261227/XuGap/ChargeSquare.lean) and [MajoranaMass](../mass_gap_formal_20261227/XuGap/MajoranaMass.lean) give a direct congruence
+argument. On the closed support, for $0<m\le1$ put
+$Z=D_m-I=(1-m)(V-I)/2$. Then $r=\|Z\|\le1-m<1$.
+The closed set
+$$
+ \{X:\|X\|\le r,\ X^T C=C X\}
+$$
+contains zero and is complete. The map $X\mapsto (Z-X^2)/2$
+preserves it by charge symmetry and $(r+r^2)/2\le r$.
+Its Lipschitz constant is at most $r$, by writing
+$Y^2-X^2=Y(Y-X)+(Y-X)X$. At its fixed point, $R=I+X$
+is invertible and satisfies
+$$
+ R^2=D_m,\qquad R^T C R=CD_m.
+$$
+Consequently the *ordered polynomial* $p(U,m)=\operatorname{Pf}(A_m)$
+equals $\det R$ and $p(U,m)^2=\det D_m$ on this interval.
+The congruence with $K$ in §8 makes $p$ real. It is continuous,
+nonzero for $0<m\le1$ and equal to one at $m=1$.
+[PfaffianSign](../mass_gap_formal_20261227/XuGap/PfaffianSign.lean) applies the intermediate value theorem separately
+at every $U$, then uses closure at $m=0$. Thus
+$$
+ p(U,0)\ge0,\qquad p(U,0)^2=\det D(U).
+$$
+Either side of the square identity can vanish. At the trivial links
+§7 excludes vanishing and gives $p(1,0)>0$. This argument only needs
+the interpolation to one. It makes no claim here for $m>1$.
+
+## 11. The coupled finite vacuum law
+
+Denote the pure gauge density by $w_\beta$ and normalized product
+Haar by $dU$. [VacuumPartition](../mass_gap_formal_20261227/XuGap/VacuumPartition.lean) proves
+$$
+ Z_{n,\beta}=\int w_\beta(U)p(U,0)\,dU>0.
+$$
+The integrand is continuous and integrable on the compact link space.
+It is nonnegative everywhere, since a nonzero $w_\beta$ puts $U$
+in the closed support. At the trivial links both factors are positive,
+so positivity on an open neighbourhood and full support of Haar
+give strict positivity of the integral.
+
+[GaugeMajorana](../mass_gap_formal_20261227/XuGap/GaugeMajorana.lean) and [VacuumLaw](../mass_gap_formal_20261227/XuGap/VacuumLaw.lean) construct the full orthogonal
+$G=I_4\otimes\operatorname{diag}_x\operatorname{Ad}(g_x)$.
+Its determinant is one since it repeats a real orthogonal action
+four times. The transport identities and the same functional calculus
+give $G^T A_m(U^g)G=A_m(U)$. Thus the polynomial is gauge invariant.
+The measure
+$$
+ d\mu_{n,\beta}(U)=Z_{n,\beta}^{-1}w_\beta(U)p(U,0)\,dU
+$$
+is a probability measure. Gauge change leaves all its integrals
+invariant. Almost everywhere for **this measure**, the links are
+admissible and $D$ is invertible. This statement allows no removal
+of singular configurations from a numerator with fermion insertions.
+Such a numerator uses the original Haar integral with $w_\beta$.
+
+These fifteen modules were compiled separately with Lean 4.19,
+trust level zero, and the repository source and dependency audits
+checked 144 new theorem reports. The construction is finite.
+It does not give a bound on $Z_{n,\beta}^{-1}$ uniform in the
+cutoff, reflection positivity of the limiting Schwinger functions,
+or the spectrum of the reconstructed translation group.
