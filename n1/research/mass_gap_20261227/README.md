@@ -279,3 +279,16 @@ construction estimates and the remaining steps to a common mass
 threshold are separate obligations.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 11. Energy bounds at the scale of the collision, 28 December 2026
+
+[Scaled slabs](gap_scaled_slabs_dec28.md) derives a remainder
+bound with energy allowed to grow up to the inverse separation.
+It gives the two-sided bound with endpoint energy weight $U$,
+with arbitrary positive loss in the separation. The argument uses
+the adjoint construction estimates on a selected zero-energy
+limit and precedes the gap. The [scope review](gap_scaled_slabs_review_dec28.md)
+records the assumptions, three revisions and the
+[finite checks](check_gap_scaled_slabs_dec28.py).
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.

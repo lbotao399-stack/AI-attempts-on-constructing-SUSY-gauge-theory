@@ -21656,3 +21656,16 @@ Next check the needed uniformity in the construction estimates.
 No new credit or unconditional gap claim.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 2026-12-28 UTC, #305, overlap-adjoint-20261205, PR #1093
+
+[Scaled slabs](n1/research/mass_gap_20261227/gap_scaled_slabs_dec28.md) at
+54229e4ec2c5c290f204042d024f78be3c9bbd6b bounds the energy-compressed
+remainder by $C_\eta r^{-\Sigma-\eta}(rE)^U$ up to $E=r^{-1}$.
+The proof uses an even two-copy subtraction at a moving stop and
+a transverse reflection estimate. The [internal review](n1/research/mass_gap_20261227/gap_scaled_slabs_review_dec28.md)
+records the corrected rates, summability and common selections,
+with 48,935 finite checks in 28 groups. Next trace the physical
+premises to the lattice. No grade or unconditional claim.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
