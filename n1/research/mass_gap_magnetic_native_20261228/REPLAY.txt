@@ -1,0 +1,5 @@
+MagneticSeparatedBumps947.lean: 2 declarations checked
+MagneticProjection947.lean: 4 declarations checked
+MagneticFock947-full-CAR-adjoint-vector-norm.lean: 33 declarations checked
+MagneticNativeGap947.lean: 3 declarations checked
+PASS 42 trust-zero declarations; standard axioms only.

@@ -46,6 +46,8 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_20261227`](mass_gap_20261227) | 15 | Xu's mass gap argument and our construction |  |
 | [`n1/research/mass_gap_formal_20261227`](mass_gap_formal_20261227) | 286 | From Xu's compressed estimates to a gap in invariant mass |  |
 | [`n1/research/mass_gap_magnetic_formal_20261228`](mass_gap_magnetic_formal_20261228) | 8 | Magnetic reference algebra and separated pair positivity in Lean |  |
+| [`n1/research/mass_gap_magnetic_native_20261228`](mass_gap_magnetic_native_20261228) | 7 | Native magnetic low-mode comparison and finite exterior algebra in Lean |  |
+| [`n1/research/mass_gap_magnetic_reference_20261228`](mass_gap_magnetic_reference_20261228) | 6 | Magnetic reference spin and rectangular Schur algebra in Lean |  |
 | [`n1/research/november_d04_common_hierarchy_20261202`](november_d04_common_hierarchy_20261202) | 7 | D04 — conditional fixed-volume common graded hierarchy |  |
 | [`n1/research/november_d05_interaction_witness_20261203`](november_d05_interaction_witness_20261203) | 67 | D05 separated gauge–gluino covariance on finite Wilson lattices |  |
 | [`n1/research/november_d06_rotation_recovery_20261203`](november_d06_rotation_recovery_20261203) | 56 | Wilson D06: Local cubic equation-of-motion rotation contact |  |
