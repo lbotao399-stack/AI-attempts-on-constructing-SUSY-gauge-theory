@@ -23,6 +23,10 @@ Continuation of [#305](https://github.com/lbotao399-stack/AI-attempts-on-constru
 
 An anomaly calculation has to use the representations on the same admitted links. [Common index](common_index.md) constructs a shared connection. [Winding](winding.md) gives a cancellation criterion and counterexamples for a collar that only looks small in a single representation. [Center](center.md) gives the phases for central fluxes and combined baryon backgrounds. [Index current](index_current.md) gives a local divergence formula for the density. [Axial Ward](axial_ward.md) and [flavor BV](flavor_bv.md) apply it to the actual chiral columns and interactions. The exact flavor master equation requires the stated anomaly and superpotential conditions.
 
+[Minimal kernels](minimal_kernel.md) constructs a common smooth connection with no accidental opposite-chirality pairs and transfers the result to the half-overlap. [Chiral sectors](simple_chiral.md) gives strictly positive localized probes, including center flux, and a [position sampler](chiral_sectors.py). [SQCD sector tests](sqcd_chiral.md) isolate the corresponding mixed gluino and quark coefficient in the matter integral.
+
+At the logarithmic Wilson coupling [bulk pressure](simple_pressure.md) gives a common leading energy $3\dim(G)/2$ in units of $\beta$ per site for these positive gauge laws. [Microscopic fields](simple_microscopic.md) gives a Gaussian total variation limit on slowly growing patches, including a reconstruction of all gauge links. These two estimates do not require the interacting renormalization group inputs. Run `python3 -I -B verify.py minimal_kernel chiral_sectors microscopic` for the finite checks.
+
 ### Choices for matter and the order of limits
 
 * [Local operator counts](operator_counts.md) separate spin, color, flavor, free field equations and total derivatives. [The SQCD counterterm basis](sqcd_operators.md) gives the complete low-weight neutral scalar list under its stated symmetries and the ambiguity left by D-flat matching.
