@@ -330,7 +330,12 @@ $$
  h(s)=h_{\rm near}(s)+h_{\rm far}(s)
 $$
 
-for $0<s\le d/2$, splitting at $|z|=1$. The far integral extends
+for $0<s\le d/2$, splitting at $|z|=1$. In the split integrals
+and in the flux balance through (16) take **real parts**.
+The unsplit integral is real by the derivative identity below,
+and $m_i$ is real by (3) and the pressure identity, Denominator
+(4). No reality assertion about a separate mixed current
+component is needed. The far integral extends
 smoothly to zero. The even extensions in $s$ follow by inversion.
 Conservation at separated points and integration by parts give
 $h=A_R'$. In particular
