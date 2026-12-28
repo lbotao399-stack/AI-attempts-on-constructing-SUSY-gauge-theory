@@ -62,7 +62,8 @@ $$
 $$
 Here $D$ is the half-overlap of [Action §1](gap_overlap_action_dec28.md).
 $K$ is skew-adjoint and odd in chirality.
-By Words the centered two-slot covariance is $K C_{\rm spin}^{-1}$
+By Words the normalized centered two-slot source-order coefficient
+is $K C_{\rm spin}^{-1}$
 with the fixed signed spin permutation. For one row of each
 chirality in Square (1), the singleton paired expectations vanish on
 this stratum. Hence the sum of the four squared centered word
@@ -187,7 +188,7 @@ The inverse initial factors cost at most
 $((k+2)y^{10^{-9}})^{k+2}\exp(-0.97 z s)$.
 The two further factors $L^{-\theta\ell}$ give the distance
 power of (1) up to a polynomial in $b_N$ and a fixed period
-constant, since the fine side is $n_0 L^N$ with $n_0$ fixed.
+constant, since the fine side is $n_0(i)L^N$ with $n_0(i)$ fixed.
 This proves (1) in the range of the inputs of §1. The argument
 also gives the same bounds for the normalized scalar integral and
 positive two-label coefficient before restricting to $p_0>0$.
