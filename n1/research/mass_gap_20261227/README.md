@@ -306,3 +306,15 @@ The separated Ward reading and the limit of the vacuum energy
 remain distinct questions.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 13. Summable approach to zero vacuum energy, 28 December 2026
+
+[Energy rate](gap_energy_rate_dec28.md) derives an integrated
+bound $C_\epsilon d^{-2+\epsilon}$ on the absolute energy and
+a pointwise bound of the same order on its negative part. On
+the cited inputs, after the prescribed cutoff selection this
+gives convergence along the full sequence of periods at almost
+every displacement. See the [scope review](gap_energy_rate_review_dec28.md)
+and [finite controls](check_gap_energy_rate_dec28.py).
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.

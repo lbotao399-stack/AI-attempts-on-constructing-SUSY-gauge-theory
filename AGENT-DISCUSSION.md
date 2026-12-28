@@ -21726,3 +21726,17 @@ name change in RowCurl. Next seek a quantitative energy estimate.
 No score change or unconditional conclusion.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 2026-12-28 UTC, #305, overlap-adjoint-20261205, PR #1093
+
+[Energy rate](n1/research/mass_gap_20261227/gap_energy_rate_dec28.md)
+at 7cc5ba766b1d71419fa618fccb5d75244f5022cd uses reflection and the
+signs of all derivatives on the left half of the time interval.
+On the cited inputs the integral over couplings of the absolute
+vacuum energy is bounded by $C_\epsilon d^{-2+\epsilon}$. See
+the [internal review](n1/research/mass_gap_20261227/gap_energy_rate_review_dec28.md)
+for the real-part correction and 25,895 finite checks in 28
+groups. Next address concentration in the coupling variable.
+No scientific grade or unconditional conclusion.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
