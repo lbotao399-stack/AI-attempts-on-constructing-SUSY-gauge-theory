@@ -40,4 +40,5 @@ G3	2	§7	Prove zero compressed energy by the Ward identity on a dense linear spa
 G4	1	(1.3)	Obtain equality of the vacuum span and the range of the cutoff using uniqueness and vacuum inclusion.
 G5	2	§7	Pass from the energy compression to the vector spectral measures and exclude low positive joint support.
 G6	2	§7	Derive the invariant mass bound from the forward cone, longitudinal boosts and energy exclusion.
-H1	8	(1.3), §8	Compile one composed theorem from the stated continuum hypotheses alone, closing every intermediate premise and covering the full vacuum sector.
+H1	0	(1.3), §8	Compile one composed theorem from the stated continuum hypotheses alone, closing every intermediate premise and covering the full vacuum sector.
+U1	8	Construction through (1.3)	Prove every physical input for the same nontrivial four-dimensional untwisted N=1 SU(2) theory, apply the composed theorem, and prove an unconditional positive invariant mass threshold on the full physical vacuum sector. See [completion standard](COMPLETION.md).

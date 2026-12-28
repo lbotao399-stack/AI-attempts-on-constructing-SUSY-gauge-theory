@@ -1,6 +1,7 @@
 {
-  "version": "1.0",
-  "target": "Kai Xu, arXiv:2612.20720v2, (1.3) and invariant gap, SU(2)",
+  "version": "2.0",
+  "target": "Unconditional mass gap for constructed four-dimensional untwisted N=1 SU(2) SYM, Xu (1.3) and invariant mass",
+  "completion": null,
   "reviews": {
     "foundation": {
       "file": "../mass_gap_20261227/pr1046-mass-gap-comparison-independent-audit-dec27.md",

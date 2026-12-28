@@ -1,9 +1,11 @@
-# Xu conditional mass-gap formalization
+# Xu mass gap for constructed SU(2) SYM
 
-Rubric 1.0 · **92/100** · SU(2) · [paper v2](https://arxiv.org/abs/2612.20720v2)
+Rubric 2.0 · **92/100** · SU(2) · [paper v2](https://arxiv.org/abs/2612.20720v2)
 
-This measures verified steps of the conditional deduction. The lattice construction has a separate ledger.
-See [scope and assumptions](README.md) and [proof pins](evidence.json).
+**Unconditional mass gap open.** Conditional steps 92/92. Conditional composition H1 open.
+
+Only a complete proof for the constructed theory can earn 100. H1 is required and carries zero points. The last eight points require a distinct trust-zero theorem of the pinned unconditional target and a separately reviewed discharge of every physical input.
+See the [completion standard](COMPLETION.md), [scope](README.md) and [proof pins](evidence.json).
 
 | Gate | Points | Source | Decision | Required proof |
 |---|---:|---|---|---|
@@ -48,4 +50,5 @@ See [scope and assumptions](README.md) and [proof pins](evidence.json).
 | G4 | 1 | (1.3) | [Checked](formal_spectral_review_dec27.md) | Obtain equality of the vacuum span and the range of the cutoff using uniqueness and vacuum inclusion. |
 | G5 | 2 | §7 | [Checked](formal_spectral_review_dec27.md) | Pass from the energy compression to the vector spectral measures and exclude low positive joint support. |
 | G6 | 2 | §7 | [Checked](formal_spectral_review_dec27.md) | Derive the invariant mass bound from the forward cone, longitudinal boosts and energy exclusion. |
-| H1 | 8 | (1.3), §8 | Open | Compile one composed theorem from the stated continuum hypotheses alone, closing every intermediate premise and covering the full vacuum sector. |
+| H1 | 0 | (1.3), §8 | Open | Compile one composed theorem from the stated continuum hypotheses alone, closing every intermediate premise and covering the full vacuum sector. |
+| U1 | 8 | Construction through (1.3) | Open | Prove every physical input for the same nontrivial four-dimensional untwisted N=1 SU(2) theory, apply the composed theorem, and prove an unconditional positive invariant mass threshold on the full physical vacuum sector. See [completion standard](COMPLETION.md). |
