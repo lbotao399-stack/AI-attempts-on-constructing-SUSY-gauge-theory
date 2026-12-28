@@ -1,0 +1,40 @@
+import Lean
+import Joined
+
+open Lean
+
+set_option maxHeartbeats 0 in
+run_cmd do
+  let env ← getEnv
+  let allowed : List Name := [``propext, ``Classical.choice, ``Quot.sound]
+  let mods : Array String := #[-- MODULES
+  ]
+  let part : Nat := 0 -- PART
+  let parts : Nat := 1 -- PARTS
+  let mut i := 0
+  for s in mods do
+    let some idx := env.getModuleIdx? s.toName
+      | throwError "missing module {s}"
+    let some md := env.header.moduleData[idx.toNat]?
+      | throwError "missing module data for {s}"
+    for ci in md.constants do
+      if i % parts == part then
+        let name := ci.name
+        if ci.isUnsafe || ci.isPartial then
+          unless name.isInternal && !ci.isTheorem do
+            throwError "unexpected executable declaration {name}"
+          let tag := if ci.isAxiom then "unsafe axiom" else if ci.isPartial then "partial" else "unsafe"
+          IO.println (Json.compress (toJson (s, i, name.toString, tag, ([] : List String))))
+        else
+          if ci.isAxiom then throwError "local axiom {name}"
+          for dep in ci.getUsedConstantsAsSet do
+            let some d := env.find? dep | throwError "unresolved {dep} in {name}"
+            if d.isUnsafe || d.isPartial then throwError "executable dependency {dep} in {name}"
+          let ax ← collectAxioms name
+          for a in ax do
+            unless allowed.contains a do throwError "unexpected axiom {a} in {s} / {name}"
+          let tag := if ci.isTheorem then "theorem" else "checked"
+          IO.println (Json.compress (toJson (s, i, name.toString, tag, ax.toList.map Name.toString)))
+      i := i + 1
+    if part == 0 then IO.println (Json.compress (toJson (s, i)))
+  IO.println (Json.compress (toJson (part, i)))

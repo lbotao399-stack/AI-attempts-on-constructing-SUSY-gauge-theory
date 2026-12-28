@@ -1,0 +1,13 @@
+ActualSpectralPowerCore.lean: 6 declarations checked
+ActualRapidFieldSmoothGraph.lean: 2 declarations checked
+ActualSpectralPlateauField.lean: 6 declarations checked
+ActualSpectralPlateauMoment.lean: 4 declarations checked
+ActualFiniteBandUltralimitNativePlateauProduct.lean: 4 declarations checked
+ActualFiniteBandUltralimitNativePlateauMatrix.lean: 1 declarations checked
+ActualUltralimitScalarCompare.lean: 2 declarations checked
+ActualFiniteBandUltralimitNativeMoment.lean: 4 declarations checked
+ActualRapidFieldCompositePlateau.lean: 5 declarations checked
+ActualFiniteBandUltralimitNativeProductBlock.lean: 5 declarations checked
+ActualFiniteBandUltralimitNativeProductLimit.lean: 1 declarations checked
+ActualFiniteBandUltralimitNativeLocality.lean: 1 declaration checked
+PASS 41 new actual separate-import trust-zero declarations against the retained independently audited 189 prior declarations; standard axioms only.

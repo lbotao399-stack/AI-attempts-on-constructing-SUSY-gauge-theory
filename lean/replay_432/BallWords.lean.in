@@ -1,0 +1,231 @@
+import BallMesh
+
+/-!
+# Compact smearing on the original smooth domain
+
+The operator is time-smoothed *before* the spacetime integration.
+The estimates below give one bound for all translates. They avoid
+interchanging a closed, unbounded field with a vector integral.
+-/
+
+noncomputable section
+open MeasureTheory Set Filter Topology
+open scoped InnerProductSpace ComplexConjugate
+namespace XuGap.BallComparison
+open D3
+
+set_option maxHeartbeats 900000
+set_option synthInstance.maxHeartbeats 140000
+set_option maxRecDepth 4800
+
+variable {H : Type*} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+    {D : Submodule ℂ H} {Γ : Module.End ℂ D} {S : Superalgebra D}
+    {P : ℝ → H →L[ℂ] H} {V : Vacuum H} {B : H →L[ℂ] H}
+
+theorem pair_uniform (m : Units V S P Γ) (hb : ‖B‖ ≤ 1) (j k : ℕ) (v : D) :
+    ∃ C : ℝ, ∀ x (u : D), ‖D3.pair V B x k ((weight S ^ j) u) v‖ ≤ C * ‖u‖ := by
+  induction j generalizing k v with
+  | zero =>
+    refine ⟨prices k * ‖v‖, fun x u => ?_⟩
+    rw [pow_zero, Module.End.one_apply, mul_right_comm, mul_assoc]
+    exact pair_bound V hb x k u v
+  | succ j ih =>
+    obtain ⟨a,ha⟩ := ih k (weight S v)
+    obtain ⟨b,hb'⟩ := ih (k+1) v
+    refine ⟨b+a,fun x u => ?_⟩
+    rw [pow_succ', Module.End.mul_apply,
+      sub_eq_iff_eq_add.mp (m.pair_step B x k ((weight S ^ j) u) v), add_mul]
+    refine (norm_add_le _ _).trans (add_le_add ?_ (ha x u))
+    rw [norm_mul,Complex.norm_I,one_mul]
+    exact hb' x u
+
+theorem translate_center (V : Vacuum H) (A : H →L[ℂ] H) (x : Spacetime) :
+    V.translate (V.center A) x = V.translate A x - V.expect A • (1 : H →L[ℂ] H) := by
+  simp only [Vacuum.center,Vacuum.translate,mul_sub,sub_mul,mul_smul_comm,smul_mul_assoc,
+    mul_one,← V.add x (-x), add_neg_cancel, V.zero]
+
+variable [CompleteSpace H]
+
+def centeredOp (m : Units V S P Γ) (d : SmoothDomain (weight S))
+    (hb : ‖B‖ ≤ 1) (x : Spacetime) : Module.End ℂ D :=
+  m.onDomain d hb x - V.expect (average V B) • (1 : Module.End ℂ D)
+
+theorem centeredOp_apply (m : Units V S P Γ) (d : SmoothDomain (weight S))
+    (hb : ‖B‖ ≤ 1) (x : Spacetime) (v : D) :
+    (centeredOp m d hb x v : H) = V.translate (V.center (average V B)) x v := by
+  rw [translate_center]
+  rfl
+
+theorem centered_uniform (m : Units V S P Γ) (hb : ‖B‖ ≤ 1) (j : ℕ) (v : D) :
+    ∃ C : ℝ, ∀ x (u : D),
+      ‖⟪((weight S ^ j) u : H),V.translate (V.center (average V B)) x v⟫_ℂ‖ ≤ C * ‖u‖ := by
+  obtain ⟨a,h⟩ := pair_uniform m hb j 0 v
+  refine ⟨a + ‖V.expect (average V B)‖ * ‖(weight S ^ j) v‖,fun x u => ?_⟩
+  rw [translate_center, ContinuousLinearMap.sub_apply,ContinuousLinearMap.smul_apply,
+    ContinuousLinearMap.one_apply,inner_sub_right,inner_smul_right,add_mul]
+  have eq : ⟪((weight S ^ j) u : H),(v : H)⟫_ℂ = ⟪(u : H),((weight S ^ j) v : H)⟫_ℂ :=
+    D3.Sym.power m.scale.symm j u v
+  refine (norm_sub_le _ _).trans (add_le_add ?_ ?_)
+  · rw [average_at]
+    exact h x u
+  · rw [eq,norm_mul,mul_assoc,mul_comm ‖(weight S ^ j) v‖]
+    exact mul_le_mul_of_nonneg_left (norm_inner_le_norm _ _) (norm_nonneg _)
+
+def compactIntegrand (V : Vacuum H) (A : H →L[ℂ] H) (g : CompactTransfer)
+    (τ : ℝ) (x : Momentum) (v : H) (y : Momentum) : H :=
+  g.f y • V.translate A (coords (x + shellShift τ y)) v
+
+omit [CompleteSpace H] in
+theorem compact_int (V : Vacuum H) (A : H →L[ℂ] H) (g : CompactTransfer)
+    (τ : ℝ) (x : Momentum) (v : H) : Integrable (compactIntegrand V A g τ x v) := by
+  have h := (V.cont A v).comp (coords_cont.comp ((continuous_const (y := x)).add (shellShift_cont τ)))
+  exact (g.smooth.continuous.smul h).integrable_of_hasCompactSupport g.compact.smul_right
+
+theorem compact_mem (m : Units V S P Γ) (d : SmoothDomain (weight S))
+    (hb : ‖B‖ ≤ 1) (g : CompactTransfer) (τ : ℝ) (x : Momentum) (v : D) :
+    (∫ y, compactIntegrand V (V.center (average V B)) g τ x v y) ∈ D := by
+  apply d
+  intro j
+  obtain ⟨C,h⟩ := centered_uniform m hb j v
+  refine ⟨(∫ y, ‖g.f y‖)*C,fun u => ?_⟩
+  rw [← integral_inner (compact_int V _ g τ x _), mul_assoc]
+  simp only [compactIntegrand,inner_smul_right]
+  apply convolution_L1 volume g.f (g.smooth.continuous.integrable_of_hasCompactSupport g.compact)
+  intro y
+  exact h _ u
+
+def compactOp (m : Units V S P Γ) (d : SmoothDomain (weight S)) (hb : ‖B‖ ≤ 1)
+    (g : CompactTransfer) (τ : ℝ) (x : Momentum) : Module.End ℂ D where
+  toFun v := ⟨_,compact_mem m d hb g τ x v⟩
+  map_add' u v := by
+    apply Subtype.ext
+    let A := V.center (average V B)
+    change (∫ y, compactIntegrand V A g τ x ((u : H)+v) y) =
+      (∫ y, compactIntegrand V A g τ x u y) + ∫ y, compactIntegrand V A g τ x v y
+    rw [← integral_add (compact_int V A g τ x _) (compact_int V A g τ x _)]
+    simp only [compactIntegrand,map_add,smul_add]
+  map_smul' c v := by
+    apply Subtype.ext
+    let A := V.center (average V B)
+    change (∫ y, compactIntegrand V A g τ x (c • (v : H)) y) =
+      c • ∫ y, compactIntegrand V A g τ x v y
+    rw [← integral_smul]
+    simp only [compactIntegrand,map_smul,smul_comm c]
+
+theorem compact_read (m : Units V S P Γ) (d : SmoothDomain (weight S)) (hb : ‖B‖ ≤ 1)
+    (g : CompactTransfer) (τ : ℝ) (x : Momentum) (u v : D) :
+    ⟪(u : H), (compactOp m d hb g τ x v : H)⟫_ℂ =
+      spaceSmear g.f (fun y => (point m (V.center (average V B))).read y u v) τ x := by
+  change ⟪(u : H), ∫ y, compactIntegrand V (V.center (average V B)) g τ x v y⟫_ℂ = _
+  rw [← integral_inner (compact_int V _ g τ x _)]
+  simp only [compactIntegrand,inner_smul_right]
+  rfl
+
+theorem compact_zero (m : Units V S P Γ) (d : SmoothDomain (weight S)) (hb : ‖B‖ ≤ 1)
+    (g : CompactTransfer) (τ : ℝ) :
+    ⟪V.Ω, (compactOp m d hb g τ 0 m.vacuum : H)⟫_ℂ = 0 := by
+  let A := V.center (average V B)
+  have eq (x : Spacetime) : ⟪V.Ω,V.translate A x V.Ω⟫_ℂ = 0 := by
+    change ⟪V.Ω,V.U x (A (V.U (-x) V.Ω))⟫_ℂ = 0
+    rw [V.fixed,← neg_neg x,← V.adj,V.fixed]
+    exact V.orthogonal _
+  change ⟪V.Ω,∫ y, compactIntegrand V A g τ 0 V.Ω y⟫_ℂ = _
+  rw [← integral_inner (compact_int V _ g τ 0 _)]
+  simp only [compactIntegrand,inner_smul_right,eq,mul_zero,integral_zero]
+
+theorem compact_shift (m : Units V S P Γ) (d : SmoothDomain (weight S)) (hb : ‖B‖ ≤ 1)
+    (g : CompactTransfer) (τ : ℝ) (x : Momentum) :
+    (compactOp m d hb g τ x m.vacuum : H) = V.U (coords x) (compactOp m d hb g τ 0 m.vacuum) := by
+  let A := V.center (average V B)
+  change (∫ y, compactIntegrand V A g τ x V.Ω y) =
+    V.U (coords x) (∫ y, compactIntegrand V A g τ 0 V.Ω y)
+  rw [← (V.U (coords x)).integral_comp_comm (compact_int V _ g τ _ _)]
+  refine integral_congr_ae (Eventually.of_forall fun y => ?_)
+  simp only [compactIntegrand,Vacuum.translate,ContinuousLinearMap.mul_apply,V.fixed,map_smul,
+    zero_add, show coords (x + shellShift τ y) = coords x + coords (shellShift τ y) from rfl,V.add]
+
+/-- The commutator is taken on the common smooth domain. -/
+def Far (A : Spacetime → Module.End ℂ D) (L : Module.End ℂ D) : Prop :=
+  ∃ R : ℝ, ∀ z : Spacetime, R + |z 0| ≤ z 1 → Commute (A z) L
+
+theorem far_support (g : CompactTransfer) (τ : ℝ) (x : Momentum) (R : ℝ) :
+    ∀ᶠ j : ℕ in atTop, ∀ y, g.f y ≠ 0 →
+      let z := coords (spaceRay j + x + shellShift τ y)
+      R + |z 0| ≤ z 1 := by
+  let w (y : Momentum) := coords (x + shellShift τ y)
+  have hc : Continuous w :=
+    coords_cont.comp ((continuous_const (y := x)).add (shellShift_cont τ))
+  have h : Continuous (fun y => R + |w y 0| - w y 1) :=
+    (continuous_const.add (((continuous_apply 0).comp hc).abs)).sub ((continuous_apply 1).comp hc)
+  obtain ⟨C,hC⟩ := (show IsCompact (tsupport g.f) from g.compact).bddAbove_image h.continuousOn
+  filter_upwards [tendsto_natCast_atTop_atTop.eventually (eventually_ge_atTop C)] with j hj
+  intro y hy
+  have he := (hC (mem_image_of_mem _ (subset_tsupport g.f hy))).trans hj
+  rw [add_assoc]
+  change R + |0 + w y 0| ≤ (j : ℝ) + w y 1
+  rw [zero_add]
+  exact sub_le_iff_le_add.mp he
+
+theorem compact_far (m : Units V S P Γ) (d : SmoothDomain (weight S)) (hb : ‖B‖ ≤ 1)
+    (g : CompactTransfer) (τ : ℝ) (x : Momentum) (L : Continuum.Ops D)
+    (far : Far (centeredOp m d hb) L.act) :
+    ∀ᶠ j : ℕ in atTop,
+      compactOp m d hb g τ (spaceRay j + x) * L.act =
+        L.act * compactOp m d hb g τ (spaceRay j + x) := by
+  obtain ⟨R,hR⟩ := far
+  filter_upwards [far_support g τ x R] with j hj
+  apply LinearMap.ext
+  intro v
+  let Y := compactOp m d hb g τ (spaceRay j + x)
+  change Y (L.act v) = L.act (Y v)
+  apply ext_inner_left ℂ
+  intro u
+  have dual (a b : D) : ⟪a,L.act b⟫_ℂ = ⟪L.dagger.act a,b⟫_ℂ := by
+    rw [← inner_conj_symm,L.pair,inner_conj_symm]
+  rw [dual]
+  change ⟪(u : H),(Y (L.act v) : H)⟫_ℂ = ⟪(L.dagger.act u : H),(Y v : H)⟫_ℂ
+  unfold Y
+  rw [compact_read,compact_read]
+  unfold spaceSmear
+  refine integral_congr_ae (Eventually.of_forall fun y => ?_)
+  by_cases hy : g.f y = 0
+  · simp only [hy,zero_mul]
+  apply congrArg (fun c : ℂ => g.f y * c)
+  let z := coords (spaceRay j + x + shellShift τ y)
+  let A := V.center (average V B)
+  change ⟪(u : H),V.translate A z (L.act v)⟫_ℂ =
+    ⟪(L.dagger.act u : H),V.translate A z v⟫_ℂ
+  unfold A
+  rw [← centeredOp_apply m d hb,← centeredOp_apply m d hb]
+  change ⟪u,centeredOp m d hb z (L.act v)⟫_ℂ =
+    ⟪L.dagger.act u,centeredOp m d hb z v⟫_ℂ
+  rw [← Module.End.mul_apply,(hR z (hj y hy)).eq, Module.End.mul_apply,dual]
+
+def ket (L : Continuum.Ops D) : LocalKet D :=
+  ⟨L.act,L.act,L.dagger.act⟩
+
+def WordDense (m : Units V S P Γ) (A : Spacetime → Module.End ℂ D) : Prop :=
+  ∀ v : D, ∃ L : ℕ → Continuum.Ops D, (∀ j, Far A (L j).act) ∧
+    Tendsto (fun j => (pieces m).p 2 ((L j).act m.vacuum - v)) atTop (𝓝 0)
+
+def centered_local (m : Units V S P Γ) (d : SmoothDomain (weight S))
+    (hb : ‖B‖ ≤ 1) (words : WordDense m (centeredOp m d hb)) :
+    CenteredLocal (translations V) (point m (V.center (average V B))) where
+  embed := D.subtype
+  vac := m.vacuum
+  omega := rfl
+  words := {w | ∃ L : Continuum.Ops D, Far (centeredOp m d hb) L.act ∧ ket L = w}
+  dense v := by
+    obtain ⟨L,hL,h⟩ := words v
+    exact ⟨fun j => ket (L j),fun j => ⟨L j,hL j,rfl⟩,h⟩
+  adjoint := by
+    rintro _ ⟨L,_,rfl⟩ u v
+    change ⟪u,L.act v⟫_ℂ = ⟪L.dagger.act u,v⟫_ℂ
+    rw [← inner_conj_symm,L.pair,inner_conj_symm]
+  compact g τ _ := by
+    refine ⟨compactOp m d hb g τ,compact_read m d hb g τ,compact_zero m d hb g τ,
+      compact_shift m d hb g τ,?_⟩
+    rintro _ ⟨L,hL,rfl⟩ x
+    exact compact_far m d hb g τ x L hL
+
+end XuGap.BallComparison

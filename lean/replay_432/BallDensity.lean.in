@@ -1,0 +1,357 @@
+import BallWords
+
+/-!
+# From energy cyclicity to the local kets of the centered observable
+
+We retain the original finite word operators on the smooth domain.
+The only adjoint pairing needed is on that domain. No assertion about
+operator-norm density of field words enters the proof.
+-/
+
+noncomputable section
+open MeasureTheory Set Filter Topology
+open scoped InnerProductSpace ComplexConjugate
+namespace XuGap.BallComparison
+open D3 Compose
+
+set_option maxHeartbeats 1200000
+set_option synthInstance.maxHeartbeats 160000
+set_option maxRecDepth 5200
+
+variable {H : Type*} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+    {D : Submodule ℂ H} {Γ : Module.End ℂ D} {S : Superalgebra D}
+    {P : ℝ → H →L[ℂ] H} {V : Vacuum H} {B : H →L[ℂ] H} {r : ℝ}
+
+variable [CompleteSpace H]
+
+theorem piece_bound (m : Units V S P Γ) (p : ℕ) (v : D) :
+    (pieces m).p p v ≤ ‖v‖ + 2^p * ((‖(S.P 0 ^ p) v‖+‖(S.P 0 ^ p) v‖) +
+      (‖(S.P 0 ^ p) v‖+‖(S.P 0 ^ p) v‖)) := by
+  let A := ‖(S.P 0 ^ p) v‖
+  have a : 0 ≤ A := norm_nonneg _
+  have tail (j : ℕ) : (j:ℝ)^p * ‖(v : H) - P j v‖ ≤ A+A := by
+    refine (m.cut.high_powers (Nat.cast_nonneg j) v p).trans ((norm_sub_le _ _).trans ?_)
+    exact add_le_add le_rfl (m.cut.core_contract (Nat.cast_nonneg j) _)
+  apply EnergyPieces.least
+  intro j
+  change (1 + (j:ℝ))^p * ‖interval P j (v : H)‖ ≤ _
+  by_cases hj : j = 0
+  · subst j
+    have v1 : ‖P 1 v‖ ≤ ‖v‖ := m.cut.core_contract (show (0:ℝ) ≤ 1 by norm_num) v
+    simpa [interval, lower, A] using v1.trans
+      (le_add_of_nonneg_right (show (0:ℝ) ≤ 2^p*((A+A)+(A+A)) by positivity))
+  have t : (j:ℝ)^p * ‖(v : H) - P (↑(j+1:ℕ)) v‖ ≤ A+A :=
+    (mul_le_mul_of_nonneg_right (pow_le_pow_left₀ (by positivity)
+      (show (j:ℝ) ≤ ↑(j+1:ℕ) by simp) p) (norm_nonneg _)).trans (tail (j+1))
+  have b : interval P j (v : H) =
+      ((v : H) - P j v) - ((v : H) - P (↑(j+1:ℕ)) v) := by
+    unfold interval
+    rw [lower,lower,if_neg (Nat.succ_ne_zero _),if_neg hj]
+    change P (↑(j+1:ℕ)) v - P j v = _
+    abel
+  have hi : 1 ≤ (j:ℝ) := by exact_mod_cast Nat.one_le_iff_ne_zero.mpr hj
+  refine le_trans ?_ (le_add_of_nonneg_left (norm_nonneg _))
+  calc
+    _ ≤ (2*(j:ℝ))^p * ‖interval P j (v : H)‖ :=
+      mul_le_mul_of_nonneg_right (pow_le_pow_left₀ (by positivity) (by linarith) p) (norm_nonneg _)
+    _ ≤ _ := by
+      rw [mul_pow,mul_assoc,b]
+      apply mul_le_mul_of_nonneg_left _ (by positivity)
+      exact (mul_le_mul_of_nonneg_left (norm_sub_le _ _) (by positivity)).trans
+        (by rw [mul_add];exact add_le_add (tail j) t)
+
+theorem power_bound (S : Superalgebra D) (v : D) :
+    ‖(S.P 0 ^ 2) v‖ ≤ 4 * ‖(weight S ^ 2) v‖ := by
+  have h (u : D) : ‖S.P 0 u‖ ≤ 2 * ‖weight S u‖ := by
+    have e : S.P 0 u = weight S u - u := by
+      rw [weight,LinearMap.add_apply,Module.End.one_apply,add_sub_cancel_left]
+    calc
+      _ = ‖weight S u - u‖ := congrArg norm e
+      _ ≤ _ := by linarith [norm_sub_le (weight S u) u,weight_expand S u]
+  have c : Commute (weight S) (S.P 0) := (Commute.one_left _).add_left (Commute.refl _)
+  rw [pow_two,pow_two,Module.End.mul_apply,Module.End.mul_apply]
+  have h1 := h (S.P 0 v)
+  rw [← Module.End.mul_apply (weight S),c.eq,Module.End.mul_apply] at h1
+  linarith [h (weight S v)]
+
+theorem scaled_p2 (m : Units V S P Γ) (hr : 0 < r) (v : D) :
+    (pieces (m.rescaled hr)).p 2 v ≤ (1+64*r^2) * ‖(weight S ^ 2) v‖ := by
+  have a : ‖v‖ ≤ ‖(weight S ^ 2) v‖ := by
+    rw [pow_two,Module.End.mul_apply]
+    exact (weight_expand S v).trans (weight_expand S _)
+  have b : ‖((rescale S hr).P 0 ^ 2) v‖ = r^2 * ‖(S.P 0 ^ 2) v‖ := by
+    change ‖(((r : ℂ) • S.P 0) ^ 2) v‖ = _
+    rw [smul_pow,← Complex.ofReal_pow,LinearMap.smul_apply,scaled_norm _ (sq_nonneg r)]
+  refine (piece_bound (m.rescaled hr) 2 v).trans ?_
+  rw [b]
+  linarith [mul_le_mul_of_nonneg_left (power_bound S v) (sq_nonneg r)]
+
+theorem far_add {A : Spacetime → Module.End ℂ D} {L M : Module.End ℂ D}
+    (l : Far A L) (m : Far A M) : Far A (L+M) := by
+  obtain ⟨a,ha⟩ := l
+  obtain ⟨b,hb⟩ := m
+  exact ⟨max a b,fun x hx => (ha x (by linarith [le_max_left a b])).add_right
+    (hb x (by linarith [le_max_right a b]))⟩
+
+theorem far_mul {A : Spacetime → Module.End ℂ D} {L M : Module.End ℂ D}
+    (l : Far A L) (m : Far A M) : Far A (L*M) := by
+  obtain ⟨a,ha⟩ := l
+  obtain ⟨b,hb⟩ := m
+  exact ⟨max a b,fun x hx => (ha x (by linarith [le_max_left a b])).mul_right
+    (hb x (by linarith [le_max_right a b]))⟩
+
+theorem generator_far (m : Units V S P Γ) (d : SmoothDomain (weight S))
+    (M : PhysicalNet V S Γ) (a : Spacetime) (hr : 0 < r)
+    (hb : B ∈ evenAlgebra m M a hr) (hn : ‖B‖ ≤ 1)
+    {F : Module.End ℂ D} {b : ℝ} (h : 0 < b) (hf : F ∈ M.fields 0 b) :
+    Far (centeredOp (m.rescaled hr) (d.rescale hr) hn) F := by
+  let N := M.atRadius m d a hr
+  have loc : EvenLocal N.innerTests B := (M.tests_iff _ hr _).mpr hb
+  let W := dilate V hr
+  let A := (m.rescaled hr).onDomain (d.rescale hr) hn
+  refine ⟨(2*r + b + |a 0| - a 1 + 1)/r,fun z hz => ?_⟩
+  have tb : 0 < 2*r := by positivity
+  have mem := (M.tests_iff (a+r • z) tb _).mp (N.translate _ (N.average_mem loc) z)
+  have sep : ∃ i : Fin 3, b+2*r+|(0 : Spacetime) 0-(a+r • z) 0| <
+      |(0 : Spacetime) i.succ-(a+r • z) i.succ| := by
+    refine ⟨0,?_⟩
+    simp only [Pi.zero_apply,zero_sub,abs_neg,Pi.add_apply,Pi.smul_apply,smul_eq_mul]
+    have ht := (le_sub_iff_add_le.mpr hz)
+    have he := (div_le_iff₀ hr).mp ht
+    have hu := abs_add_le (a 0) (r*z 0)
+    rw [abs_mul,abs_of_pos hr] at hu
+    change b+2*r+|a 0+r*z 0| < |a 1+r*z 1|
+    linarith [le_abs_self (a 1+r*z 1)]
+  have reduce := M.affiliated _ _ h _ hf _ (fun U hu =>
+    (M.locality_even b h (2*r) tb 0 (a+r • z) sep U hu _ mem.1 mem.2).symm)
+  have same : Commute (A z) F := by
+    apply LinearMap.ext
+    intro v
+    apply Subtype.ext
+    apply M.graph_value h hf
+    exact reduce ((v : H),(F v : H)) ((D3.graph F).le_topologicalClosure ⟨v,rfl⟩)
+  exact same.sub_left ((Commute.one_left F).smul_left _)
+
+section Fields
+open Continuum (Fields Ops Tests Motion Sector Generators Charges)
+variable {J Λ : Type*} [AddCommGroup J] [Module ℝ J] {τ : Tests J}
+    {s : Sector D} {t : Motion s} {g : Generators t}
+
+theorem generator_region (F : Fields t τ Λ) (a : Λ) (f : τ.compact) :
+    ∃ b, 0 < b ∧ F.generator a f ∈ F.generators (diamond 0 b) := by
+  have h : IsCompact (tsupport (τ.val f)) := f.property
+  have cont : Continuous (fun x : Spacetime => |x 0| + ‖Continuum.space x‖) :=
+    (continuous_apply _).abs.add Continuum.space.continuous.norm
+  obtain ⟨b,hb⟩ := h.bddAbove_image cont.continuousOn
+  refine ⟨max 0 b+1,by positivity,a,f,?_,rfl⟩
+  intro x hx
+  have h₁ : |x 0| + ‖Continuum.space x‖ ≤ b := hb (mem_image_of_mem _ hx)
+  simp only [diamond,mem_setOf_eq,Pi.zero_apply,map_zero,sub_zero]
+  linarith [le_max_right (0:ℝ) b]
+
+theorem word_far (F : Fields t τ Λ) (A : Spacetime → Module.End ℂ D)
+    (h : ∀ (a : Λ) (f : τ.compact), Far A (F.generator a f).act)
+    (w : List (Λ × τ.compact)) : Far A (F.word w).act := by
+  induction w with
+  | nil =>
+    change Far A 1
+    exact ⟨0,fun _ _ => Commute.one_right _⟩
+  | cons v w ih =>
+    rw [F.word_cons]
+    exact far_mul (h _ _) ih
+
+theorem span_far (F : Fields t τ Λ) (A : Spacetime → Module.End ℂ D)
+    (h : ∀ (a : Λ) (f : τ.compact), Far A (F.generator a f).act)
+    {z : H} (hz : z ∈ Submodule.span ℂ (range F.state)) :
+    ∃ L : Ops D, Far A L.act ∧ (L.act s.Ω : H) = z := by
+  induction hz using Submodule.span_induction with
+  | mem u hu =>
+    obtain ⟨w,rfl⟩ := hu
+    exact ⟨F.word w,word_far F A h w,rfl⟩
+  | zero => exact ⟨0,⟨0,fun x _ => Commute.zero_right (A x)⟩,rfl⟩
+  | add u v _ _ hu hv =>
+    obtain ⟨L,l,rfl⟩ := hu
+    obtain ⟨M,m,rfl⟩ := hv
+    exact ⟨L+M,far_add l m,rfl⟩
+  | smul c u _ hu =>
+    obtain ⟨L,⟨R,l⟩,rfl⟩ := hu
+    exact ⟨c • L,⟨R,fun z hz => (l z hz).smul_right c⟩,rfl⟩
+
+/-- Only the second energy graph norm in energy cyclicity is needed here.
+The scale may be fixed before choosing the approximants. -/
+theorem cyclic_density (F : Fields t τ Λ) (q : Charges g F.grade)
+    (cyclic : F.EnergyCyclic) (hr : 0 < r) (A : Spacetime → Module.End ℂ D)
+    (h : ∀ (a : Λ) (f : τ.compact), Far A (F.generator a f).act) :
+    WordDense ((charge_units q).rescaled hr) A := by
+  let m := charge_units q
+  let C := 1+64*r^2
+  have cp : 0 < C := by unfold C; positivity
+  intro v
+  have one (j : ℕ) : ∃ L : Ops D, Far A L.act ∧
+      (pieces (m.rescaled hr)).p 2 (L.act s.Ω - v) ≤ 1/((j:ℝ)+1) := by
+    obtain ⟨w,hw,small⟩ := cyclic 2 v ((1/((j:ℝ)+1))/C) (by positivity)
+    obtain ⟨L,hL,eq⟩ := span_far F A h hw
+    have eq' : L.act s.Ω = w := Subtype.ext eq
+    refine ⟨L,hL,?_⟩
+    rw [eq']
+    apply (scaled_p2 m hr (w-v)).trans
+    rw [weight,q.time,map_sub,norm_sub_rev,← map_sub]
+    rw [mul_comm]
+    exact ((lt_div_iff₀ cp).mp small).le
+  choose L hL lim using one
+  refine ⟨L,hL,?_⟩
+  exact squeeze_zero (fun j => apply_nonneg _ _) lim tendsto_one_div_add_atTop_nhds_zero_nat
+
+theorem physical_words (F : Fields t τ Λ) (q : Charges g F.grade) (cyclic : F.EnergyCyclic)
+    (locality : strong_local F) (ward : local_variation F q) (a : Spacetime) (hr : 0 < r)
+    (hb : B ∈ evenAlgebra (charge_units q) (polyNet F q cyclic locality ward) a hr)
+    (hn : ‖B‖ ≤ 1) : WordRead (charge_units q) hr B := by
+  let m := charge_units q
+  let M := polyNet F q cyclic locality ward
+  have d := m.smooth_domain (domain_of_sector s q.physical q.time.symm _)
+  have den : WordDense (m.rescaled hr) (centeredOp (m.rescaled hr) (d.rescale hr) hn) := by
+    apply cyclic_density F q cyclic hr
+    intro l f
+    obtain ⟨b,hb',hgen⟩ := generator_region F l f
+    exact generator_far m d M a hr hb hn hb' (grade_generators F ⟨F.generator l f,hgen,rfl⟩)
+  exact ⟨centered_local (m.rescaled hr) (d.rescale hr) hn den,rfl⟩
+
+local instance : TopologicalSpace SL2 := spinTopology
+
+/-- All the extra observation data are constructed. Locality, the
+supersymmetry action, cyclicity and spin covariance remain hypotheses. -/
+theorem physical_band (F : Fields t τ Λ) (q : Charges g F.grade)
+    (cyclic : F.EnergyCyclic) (locality : strong_local F) (ward : local_variation F q)
+    (R : SL2 → H ≃ₗᵢ[ℂ] H) (unit : ∀ v, R 1 v = v)
+    (mul : ∀ h k v, R (h*k) v = R h (R k v))
+    (strong : ∀ v, Continuous (fun h => R h v))
+    (cov : ∀ h x v, t.U x (R h v) = R h (t.U (spinTest h x) v))
+    (a : Spacetime) (hr : 0 < r) {E : ℝ} (he : 0 < E) (hu : E*r ≤ 1) :
+    EvenLocalBand 12 bump E r (s.P E) (s.Ω : H)
+      (evenAlgebra (charge_units q) (polyNet F q cyclic locality ward) a hr) :=
+  fields_band F q cyclic locality ward R unit mul strong cov a hr he hu
+    (fun _ hb _ hn => physical_words F q cyclic locality ward a hr hb hn)
+
+/-- The endpoint follows from the positive-width measurements alone.
+No continuity of the observations in E or uniqueness of a ground state
+is used in this step. -/
+theorem band_zero (p : EnergyCut (S.P 0) P) {Ω : H}
+    {M : StarSubalgebra ℂ (H →L[ℂ] H)} (hr : 0 < r)
+    (bands : ∀ E : ℝ, 0 < E → E*r ≤ 1 → EvenLocalBand 12 bump E r (P E) Ω M)
+    (hb : B ∈ M) (hn : ‖B‖ ≤ 1) :
+    centeredRead (P 0) Ω B = 0 := by
+  apply zero_endpoint (L := 12) (f := bump) (r := r) p (by norm_num [bump]) hn
+  intro δ hd
+  let c := min 1 δ / 2
+  have hp : 0 < c := by unfold c; positivity
+  have hδ : c < δ := by unfold c; linarith [min_le_right (1:ℝ) δ]
+  have h1 : c ≤ 1 := by unfold c; linarith [min_le_left (1:ℝ) δ]
+  have hc := div_pos hp hr
+  have eq : c/r*r = c := div_mul_cancel₀ _ hr.ne'
+  exact ⟨c/r,hc,eq.trans_lt hδ,M,hb,bands _ hc (eq.trans_le h1)⟩
+
+/-- Both estimates concern the original even algebra of the diamond.
+The time smoothing and energy dilation have been removed. -/
+theorem fields_estimate (F : Fields t τ Λ) (q : Charges g F.grade)
+    (cyclic : F.EnergyCyclic) (locality : strong_local F) (ward : local_variation F q)
+    (R : SL2 → H ≃ₗᵢ[ℂ] H) (unit : ∀ v, R 1 v = v)
+    (mul : ∀ h k v, R (h*k) v = R h (R k v))
+    (strong : ∀ v, Continuous (fun h => R h v))
+    (cov : ∀ h x v, t.U x (R h v) = R h (t.U (spinTest h x) v))
+    (a : Spacetime) (hr : 0 < r) {E : ℝ} (he : 0 ≤ E) (hu : E*r ≤ 1)
+    (hb : B ∈ F.observations (diamond a r)) (hn : ‖B‖ ≤ 1) (u : BallPartition) :
+    ‖centeredRead (s.P E) (s.Ω : H) B‖ ≤
+      min (measurementCost * (E*r)) ((8*u.cost 12 bump) * (E*r)) := by
+  let m := charge_units q
+  let M := polyNet F q cyclic locality ward
+  have d := smooth_iff.mp (m.smooth_domain (domain_of_sector s q.physical q.time.symm _))
+  have h : B ∈ evenAlgebra m M a hr := Fields.mem_observations.mp hb
+  have bands (e : ℝ) (hp : 0 < e) (h1 : e*r ≤ 1) :=
+    physical_band F q cyclic locality ward R unit mul strong cov a hr hp h1
+  rcases he.eq_or_lt with h0|hp
+  · subst E
+    have eq := band_zero m.cut hr bands h hn
+    rw [eq,norm_zero,zero_mul,mul_zero,mul_zero,min_self]
+  exact both_bounds m d M a hr hu (bands E hp hu) h hn u
+
+
+/-- The direct constant and all admissible angular partitions bound the
+same quantity. The infimum does not require an optimal partition. -/
+def costs : Set ℝ := insert measurementCost (range fun u : BallPartition => 8 * u.cost 12 bump)
+
+def jointCost : ℝ := sInf costs
+
+theorem costs_nonneg {x : ℝ} (h : x ∈ costs) : 0 ≤ x := by
+  rcases h with rfl|⟨u,rfl⟩
+  · exact measurementCost_nonneg
+  exact mul_nonneg (by norm_num) (u.nonneg _ _)
+
+theorem jointCost_nonneg : 0 ≤ jointCost :=
+  le_csInf ⟨measurementCost,Or.inl rfl⟩ (fun _ h => costs_nonneg h)
+
+theorem jointCost_le {x : ℝ} (h : x ∈ costs) : jointCost ≤ x :=
+  csInf_le (show BddBelow costs from ⟨0,fun _ hx => costs_nonneg hx⟩) h
+
+theorem combine {x e : ℝ} (he : 0 ≤ e)
+    (h : ∀ u : BallPartition, x ≤ min (measurementCost * e) ((8*u.cost 12 bump)*e)) :
+    x ≤ jointCost * e := by
+  obtain ⟨u⟩ := ball_partition
+  have d := (h u).trans (min_le_left _ _)
+  rcases he.eq_or_lt with rfl|hp
+  · simpa only [mul_zero] using d
+  apply (div_le_iff₀ hp).mp
+  apply le_csInf (show costs.Nonempty from ⟨measurementCost, Or.inl rfl⟩)
+  intro y hy
+  apply (div_le_iff₀ hp).mpr
+  rcases hy with rfl|⟨v,rfl⟩
+  · exact d
+  exact (h v).trans (min_le_right _ _)
+
+/-- The same local polynomial variations as in the theorem from translations
+suffice. The constant works for all centers, radii and even contractions. -/
+theorem uniform_estimate (F : Fields t τ Λ) (q : Charges g F.grade)
+    (cyclic : F.EnergyCyclic) (locality : strong_local F) (ward : local_variation F q)
+    (R : SL2 → H ≃ₗᵢ[ℂ] H) (unit : ∀ v, R 1 v = v)
+    (mul : ∀ h k v, R (h*k) v = R h (R k v))
+    (strong : ∀ v, Continuous (fun h => R h v))
+    (cov : ∀ h x v, t.U x (R h v) = R h (t.U (spinTest h x) v))
+    (a : Spacetime) (hr : 0 < r) {E : ℝ} (he : 0 ≤ E) (hu : E*r ≤ 1)
+    (hb : B ∈ F.observations (diamond a r)) (hn : ‖B‖ ≤ 1) :
+    ‖centeredRead (s.P E) (s.Ω : H) B‖ ≤ jointCost * (E*r) :=
+  combine (mul_nonneg he hr.le)
+    (fields_estimate F q cyclic locality ward R unit mul strong cov a hr he hu hb hn)
+
+/-- In particular, the measurement condition permits energy-dependent
+radii and the center may be chosen as a function of the radius. -/
+theorem measurement (F : Fields t τ Λ) (q : Charges g F.grade)
+    (cyclic : F.EnergyCyclic) (locality : strong_local F) (ward : local_variation F q)
+    (R : SL2 → H ≃ₗᵢ[ℂ] H) (unit : ∀ v, R 1 v = v)
+    (mul : ∀ h k v, R (h*k) v = R h (R k v))
+    (strong : ∀ v, Continuous (fun h => R h v))
+    (cov : ∀ h x v, t.U x (R h v) = R h (t.U (spinTest h x) v))
+    (a : ℝ → Spacetime) :
+    D6.Measurement s.P (s.Ω : H)
+      (fun r => EvenLocal ((polyNet F q cyclic locality ward).probes (a r) r)) jointCost := by
+  unfold D6.Measurement
+  filter_upwards [self_mem_nhdsWithin] with E he
+  intro r hr hu L hl _ _ hn
+  have hb := ((polyNet F q cyclic locality ward).probes_iff (a r) hr L).mp hl
+  exact uniform_estimate F q cyclic locality ward R unit mul strong cov (a r) hr
+    (show 0 < E from he).le hu (Fields.mem_observations.mpr hb) hn
+
+/-- An alternative set of assumptions stated on the elementary fields. -/
+theorem generator_estimate (F : Fields t τ Λ) (q : Charges g F.grade)
+    (cyclic : F.EnergyCyclic) (loc : F.GraphLocal) (var : F.PointVariations q)
+    (R : SL2 → H ≃ₗᵢ[ℂ] H) (unit : ∀ v, R 1 v = v)
+    (mul : ∀ h k v, R (h*k) v = R h (R k v))
+    (strong : ∀ v, Continuous (fun h => R h v))
+    (cov : ∀ h x v, t.U x (R h v) = R h (t.U (spinTest h x) v))
+    (a : Spacetime) (hr : 0 < r) {E : ℝ} (he : 0 ≤ E) (hu : E*r ≤ 1)
+    (hb : B ∈ F.observations (diamond a r)) (hn : ‖B‖ ≤ 1) :
+    ‖centeredRead (s.P E) (s.Ω : H) B‖ ≤ jointCost * (E*r) := by
+  have ward : super_local F q := fun x r _ => F.super_local q var (diamond x r)
+  exact uniform_estimate F q cyclic (F.strong_local loc) (variation_of_single F q ward)
+    R unit mul strong cov a hr he hu hb hn
+
+end Fields
+end XuGap.BallComparison

@@ -1,0 +1,8 @@
+ActualOriginalNativeBlocks.lean: 2 declarations checked
+ActualFiniteBandUltralimitNativeTimeCore.lean: 2 declarations checked
+ActualTimeCoreExtension.lean: 1 declarations checked
+ActualFiniteBandUltralimitNativeTime.lean: 1 declarations checked
+ActualTimeFamilyRegular.lean: 1 declarations checked
+ActualFiniteBandUltralimitNativeTimeFamily.lean: 1 declarations checked
+ActualSpectralGraphTail.lean: 7 declarations checked
+PASS 15 new actual separate-import trust-zero declarations against the retained independently audited 230 prior declarations; standard axioms only.

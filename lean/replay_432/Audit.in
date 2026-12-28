@@ -1,0 +1,28 @@
+import Lean
+-- IMPORTS
+
+open Lean
+
+set_option maxHeartbeats 0 in
+run_cmd do
+  let env ← getEnv
+  let allowed : List Name := [``propext, ``Classical.choice, ``Quot.sound]
+  let mods : Array String := #[-- MODULES
+  ]
+  for s in mods do
+    let some idx := env.getModuleIdx? s.toName
+      | throwError "missing module {s}"
+    let some md := env.header.moduleData[idx.toNat]?
+      | throwError "missing module data for {s}"
+    let mut n := 0
+    let mut t := 0
+    for ci in md.constants do
+      if ci.isAxiom then throwError "local axiom {ci.name}"
+      let ax ← collectAxioms ci.name
+      for a in ax do
+        unless allowed.contains a do throwError "unexpected axiom {a} in {s} / {ci.name}"
+      n := n + 1
+      if ci.isTheorem then
+        t := t + 1
+        IO.println (Json.compress (toJson (s, ci.name.toString, ax.toList.map Name.toString)))
+    IO.println (Json.compress (toJson (s, n, t)))
