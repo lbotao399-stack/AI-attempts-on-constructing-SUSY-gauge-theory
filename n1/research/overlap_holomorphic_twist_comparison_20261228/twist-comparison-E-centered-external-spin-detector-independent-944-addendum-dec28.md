@@ -1,0 +1,5 @@
+# Independent centered external spin detector addendum (28 Dec 2026)
+
+Frozen note `twist-comparison-E-exact-centered-external-spin-detector-pullback-dec28.md`: 6947 bytes, SHA-256 `e1741f23d2a86bf1f0d3c835f9601acb1624f20477b460cdfd39e3bac8024c30`.
+
+Independent reviewer 944_ward_math: narrow ACCEPT exact centered detector pullback. Verified actual Chain (2) coefficient substitution, (3) unchanged filled-plus bra and (4) X_c C=C(SX), not interchangeable with the adjoint identity. Stable sort parity, source i conversion, physical width/contact conventions are binding. All-rank undivided actual centered word and gauge coefficients held; multiple birth times compose. First regular derivative consists of the actual fine ket/source variation plus actual measured detector column S and genuine detector gauge/profile changes; no derivative of individual rectangular end is necessary in this raw branch. Proposed quantitative covariance decay still requires the actual same compatible gauge slice, true source hull and external margin, lower/scalar/projector compensation and normalized physical detector response. No actual E closure, no numerical coefficient, no score.
