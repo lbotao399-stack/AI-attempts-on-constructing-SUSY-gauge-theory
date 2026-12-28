@@ -43,7 +43,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/joint60_followup_20261209`](joint60_followup_20261209) | 26 | Complete source bounds and the shrinking Wilson mass-window obstruction |  |
 | [`n1/research/joint65_20261209`](joint65_20261209) | 39 | Joint Wilson and overlap research toward two scores of 65 |  |
 | [`n1/research/joint65_20261211`](joint65_20261211) | 546 | Original-measure calibration and the inherited second-block scalar |  |
-| [`n1/research/mass_gap_20261227`](mass_gap_20261227) | 34 | Xu's mass gap argument and our construction |  |
+| [`n1/research/mass_gap_20261227`](mass_gap_20261227) | 36 | Xu's mass gap argument and our construction |  |
 | [`n1/research/mass_gap_formal_20261227`](mass_gap_formal_20261227) | 361 | From Xu's compressed estimates to a gap in invariant mass |  |
 | [`n1/research/mass_gap_magnetic_formal_20261228`](mass_gap_magnetic_formal_20261228) | 8 | Magnetic reference algebra and separated pair positivity in Lean |  |
 | [`n1/research/mass_gap_magnetic_landau_20261228`](mass_gap_magnetic_landau_20261228) | 9 | Smooth magnetic Landau Fourier-mode kernel in Lean |  |

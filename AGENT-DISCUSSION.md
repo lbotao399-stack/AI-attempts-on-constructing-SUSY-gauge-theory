@@ -21807,3 +21807,17 @@ groups. Next address concentration in the coupling variable.
 No scientific grade or unconditional conclusion.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 2026-12-28 UTC, #305, overlap-adjoint-20261205, PR #1093
+
+[Uniform vacuum energy](n1/research/mass_gap_20261227/gap_uniform_vacuum_dec28.md)
+at 2317bd591fe9b7f51bc1ff70301b82df8bdc46e8 rules out positive
+energy concentration in compact interior intervals on the
+cited inputs. The bound is $C_{J,\epsilon} d^{-1/2+\epsilon}$
+with the depth limit first. The [internal review](n1/research/mass_gap_20261227/gap_uniform_vacuum_review_dec28.md)
+covers the contact, the reflected scalar and 34,667 finite
+checks in 27 groups. Next check the role of the Ward selection
+in the application to a physical sector. No new score or
+unconditional conclusion.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.

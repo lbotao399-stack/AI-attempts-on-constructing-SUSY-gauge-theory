@@ -318,3 +318,18 @@ every displacement. See the [scope review](gap_energy_rate_review_dec28.md)
 and [finite controls](check_gap_energy_rate_dec28.py).
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 14. No concentration of the vacuum energy, 28 December 2026
+
+[Uniform vacuum energy](gap_uniform_vacuum_dec28.md) upgrades
+the integrated estimate of §13. On the cited construction
+inputs the energy tends to zero uniformly on compact interior
+intervals, even if the displacement varies with the period.
+The argument takes the cutoff limit first. It uses a common
+contact subtraction and reflection positivity on four families
+of slices. The [scope review](gap_uniform_vacuum_review_dec28.md)
+and [finite checks](check_gap_uniform_vacuum_dec28.py) record
+the assumptions, the real structure argument and the operator
+convention for the joint insertion.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
