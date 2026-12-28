@@ -1274,7 +1274,22 @@
     "XuGap.ColourOrbit": "7b09e2d2dae081a9975a71b655df89539d424b8e",
     "XuGap.EightSinglet": "201f9eeb13cd83452c6d9ddf533f162e0da09e50",
     "XuGap.SourceDegree": "65dbf9366a64dce4c7aead1ea0c2fa5378593663",
-    "XuGap.SourceHierarchy": "de3e30e51070475899998f1fa6bc7548eab323cc"
+    "XuGap.SourceHierarchy": "de3e30e51070475899998f1fa6bc7548eab323cc",
+    "XuGap.MagneticSeams": "39f2c90ab78aaecb90bfc4812afdfc6051223da4",
+    "XuGap.MagneticFlux": "e1182c623158a5f78224be53662bbb0efd99cdc3",
+    "XuGap.MagneticAction": "0238ba5365c507c9e172f9e6b89704b7d9aeb60a",
+    "XuGap.PeriodicTransport": "fb780c46a65bf971b2418f820470d0f34a4cf626",
+    "XuGap.MagneticWilson": "38bbb2f07bf86e351ccc9ad740e52173daa95ab5",
+    "XuGap.MagneticCircle": "024a386344a73f753a395c60090f78b2c023e80c",
+    "XuGap.WilsonNorm": "c173c436e385f7bd506924764f6610cee3aae64e",
+    "XuGap.PolarEnergy": "f300acb3a6553b5e61d06e9861612d83f5fc6dfa",
+    "XuGap.MagneticWinding": "4bf6eb72a3af27270d276aa8cabd6e6fc6cfa967",
+    "XuGap.MagneticFloor": "01d38df496e9ccd7feac252eadc842c1a9d4a016",
+    "XuGap.ChargePolynomial": "a1e8e099c188c1aea11eb5b341e20e46c0913d95",
+    "XuGap.MagneticMajorana": "112cc33d0eb0ed85f3665eb0a0b53ab510f9f2b4",
+    "XuGap.MagneticGauge": "af3fbbc6d59f1df33f797ad33980de3bdb980c64",
+    "XuGap.MagneticVacuum": "1d39cc78d30d7338445abafd0d7740e325d33a58",
+    "XuGap.MagneticLaw": "6b9b77302ae074d781742e06bdb10750f032d505"
   },
   "evidence": {
     "A3": [
