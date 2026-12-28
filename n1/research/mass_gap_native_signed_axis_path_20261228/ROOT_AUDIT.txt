@@ -1,0 +1,36 @@
+START ActualNativeAxisOrder
+'XuGap.ActualNativeAxisOrder.axisRun_len' depends on axioms: [propext]
+'XuGap.ActualNativeAxisOrder.axisRun_displacement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeAxisOrder.displacement_append' depends on axioms: [propext, Quot.sound]
+'XuGap.ActualNativeAxisOrder.orderWord_displacement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeAxisOrder.orderWord_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeAxisOrder.axisRun_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeAxisOrder.orderWord_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeAxisOrder.axisRun_reverse' depends on axioms: [propext, Quot.sound]
+'XuGap.ActualNativeAxisOrder.reverseOrder_involutive' depends on axioms: [propext, Quot.sound]
+'XuGap.ActualNativeAxisOrder.orderWord_reverse' depends on axioms: [propext, Quot.sound]
+PASS df08f7859de920e7ce252254cd7310b3501ab86d09f099f9c1fdcf28337d757b  XuGap/ActualNativeAxisOrder.lean
+START ActualNativeFinitePath
+'XuGap.ActualNativeFinitePath.gridPath_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeFinitePath.gridPath_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeFinitePath.gridPath_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeFinitePath.gridPath_same_displacement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeFinitePath.displacement_reverse_opposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeFinitePath.gridPath_star_reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 0e4120068579204f51fbb6a06b41adf68934eac422d86631fc3adb494f2453f7  XuGap/ActualNativeFinitePath.lean
+START ActualNativeOrderAverage
+'XuGap.ActualNativeOrderAverage.order_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeOrderAverage.avgOrders_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeOrderAverage.avgOrders_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeOrderAverage.avgOrders_mul_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeOrderAverage.avgOrders_mul_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeOrderAverage.avgOrders_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeOrderAverage.avgOrders_reindex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeOrderAverage.avgOrders_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 30d45bcd2a1115d211ce25f8ba42bca7d009623ea097649ce91e3633eca3ba35  XuGap/ActualNativeOrderAverage.lean
+START ActualNativeOrderedTransport
+'XuGap.ActualNativeOrderedTransport.orderTransport_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeOrderedTransport.orderTransport_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeOrderedTransport.orderTransport_concat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeOrderedTransport.orderTransport_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS e609d7d7bf7cf35b367d0bc071f01d70db6aff84ac28c0c1155038ec10f8dd47  XuGap/ActualNativeOrderedTransport.lean

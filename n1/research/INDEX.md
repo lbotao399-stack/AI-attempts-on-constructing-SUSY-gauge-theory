@@ -72,6 +72,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_h1_original_eq15_raw_20261228`](mass_gap_h1_original_eq15_raw_20261228) | 73 | Actual original Eq15 native positive measurement and raw-source interface |  |
 | [`n1/research/mass_gap_h1_original_locality_transport_20261228`](mass_gap_h1_original_locality_transport_20261228) | 9 | Original compact smear transport and native graded locality with actual column tails |  |
 | [`n1/research/mass_gap_h1_physical_point_global_20261228`](mass_gap_h1_physical_point_global_20261228) | 26 | Native physical point source and global D6 decay |  |
+| [`n1/research/mass_gap_h1_refined_pair_fixed_transfer_20261228`](mass_gap_h1_refined_pair_fixed_transfer_20261228) | 15 | Actual refined odd pair and fixed-transfer compact time undo |  |
 | [`n1/research/mass_gap_h1_rooted_supplement_20261228`](mass_gap_h1_rooted_supplement_20261228) | 10 | XuGap H1 shared finite-part and rooted-gradient interfaces in Lean |  |
 | [`n1/research/mass_gap_h1_same_core_locality_20261228`](mass_gap_h1_same_core_locality_20261228) | 13 | Actual same-core local Ward and MeasurementOrbit connector |  |
 | [`n1/research/mass_gap_h1_true_cut_effect_20261228`](mass_gap_h1_true_cut_effect_20261228) | 10 | Xu-gap D3 actual true-cut spatial effect bounds and shifted LocalCore roster |  |
@@ -108,9 +109,13 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_native_p_coercivity_20261228`](mass_gap_native_p_coercivity_20261228) | 7 | Actual magnetic P connection and smooth opposite-sector coercivity |  |
 | [`n1/research/mass_gap_native_p_smooth_floor_20261228`](mass_gap_native_p_smooth_floor_20261228) | 11 | Actual weighted magnetic color Hilbert space and smooth opposite coercivity |  |
 | [`n1/research/mass_gap_native_path_defect_20261228`](mass_gap_native_path_defect_20261228) | 6 | Actual lifted signed path and adjoint curvature-defect bounds |  |
+| [`n1/research/mass_gap_native_q_reality_color_torus_20261228`](mass_gap_native_q_reality_color_torus_20261228) | 10 | Actual occupied Q spin reality, color lift and periodic weight |  |
+| [`n1/research/mass_gap_native_reflected_deck_backlink_20261228`](mass_gap_native_reflected_deck_backlink_20261228) | 9 | Actual original native deck/frame and reflected finite fundamental edge |  |
 | [`n1/research/mass_gap_native_reflected_dirac_band_path_grid_20261228`](mass_gap_native_reflected_dirac_band_path_grid_20261228) | 14 | Actual reflected Dirac, Band and complete path-grid transfer |  |
+| [`n1/research/mass_gap_native_reflected_kernel_transport_20261228`](mass_gap_native_reflected_kernel_transport_20261228) | 9 | Actual reflected Haar kernel and full periodized transported Band |  |
 | [`n1/research/mass_gap_native_reflected_p_sampling_20261228`](mass_gap_native_reflected_p_sampling_20261228) | 9 | Actual reflected native P sampling and constant reframe |  |
 | [`n1/research/mass_gap_native_sign_series_20261228`](mass_gap_native_sign_series_20261228) | 6 | Native magnetic finite weighted matrix sign-series identity |  |
+| [`n1/research/mass_gap_native_signed_axis_path_20261228`](mass_gap_native_signed_axis_path_20261228) | 9 | Actual finite signed native path and uniform axis average |  |
 | [`n1/research/mass_gap_native_smooth_band_gradient_20261228`](mass_gap_native_smooth_band_gradient_20261228) | 10 | Actual centered smooth occupied M-band conical symbol and finite free gradient |  |
 | [`n1/research/mass_gap_native_smooth_band_origin_20261228`](mass_gap_native_smooth_band_origin_20261228) | 9 | Actual filled smooth occupied Band symbol and exact origin slope |  |
 | [`n1/research/mass_gap_native_spin_color_norm_20261228`](mass_gap_native_spin_color_norm_20261228) | 7 | Native spin and color matrix lifts |  |
@@ -147,12 +152,17 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/overlap_d01_2_opposite_weyl_20261226`](overlap_d01_2_opposite_weyl_20261226) | 51 | Opposite-Weyl low windows on the fitted massless family |  |
 | [`n1/research/overlap_d11_nonexact_center_flux_20261226`](overlap_d11_nonexact_center_flux_20261226) | 39 | Nonexact center flux in the four-sign adjoint overlap measure |  |
 | [`n1/research/overlap_e10_direct_L_passive_velocity_20261228`](overlap_e10_direct_L_passive_velocity_20261228) | 11 | Original E10 measured-source direct L, passive moments and velocity |  |
+| [`n1/research/overlap_e10_unmasked_cubic_hits_20261228`](overlap_e10_unmasked_cubic_hits_20261228) | 3 | Original unmasked cubic: two narrow multiple-hit slices |  |
 | [`n1/research/overlap_even_remainder_20261210`](overlap_even_remainder_20261210) | 9 | Uniform coupling remainder for the complete first overlap block |  |
+| [`n1/research/overlap_np_actual_guard_reverse_flat_tail_20261228`](overlap_np_actual_guard_reverse_flat_tail_20261228) | 2 | Actual guard/repaired observation reverse flat tail |  |
+| [`n1/research/overlap_np_actual_reverse_ambient_and_cartan_20261228`](overlap_np_actual_reverse_ambient_and_cartan_20261228) | 5 | Actual reverse ambient scalar evaluator and nonlinear Cartan tree |  |
 | [`n1/research/overlap_np_conditional_clover_gauge_20261228`](overlap_np_conditional_clover_gauge_20261228) | 4 | Original conditional clover-square gauge integration |  |
 | [`n1/research/overlap_np_depth_retained_start_20261228`](overlap_np_depth_retained_start_20261228) | 3 | Actual cutoff-depth and retained-start comparison components |  |
 | [`n1/research/overlap_np_fixed_period_hankel_20261228`](overlap_np_fixed_period_hankel_20261228) | 3 | Original fixed-period neutral Hankel certificate (research-only) |  |
 | [`n1/research/overlap_np_fixed_physical_assay_20261228`](overlap_np_fixed_physical_assay_20261228) | 4 | Fixed physical neutral finite-part assays (research-only packet) |  |
+| [`n1/research/overlap_np_forward_observation_short_source_20261228`](overlap_np_forward_observation_short_source_20261228) | 2 | Actual forward observation as one fine short source |  |
 | [`n1/research/overlap_np_held_flat_ap_primitives_20261228`](overlap_np_held_flat_ap_primitives_20261228) | 6 | Original held one-step flat AP primitives |  |
+| [`n1/research/overlap_np_isolated_noise_reverse_weak2_20261228`](overlap_np_isolated_noise_reverse_weak2_20261228) | 2 | Isolated original conditional noise under reverse Columns |  |
 | [`n1/research/overlap_np_lower_ward_matrix_20261228`](overlap_np_lower_ward_matrix_20261228) | 2 | Lower signed Ward matrix comparator |  |
 | [`n1/research/overlap_np_native_forward_first_jet_20261228`](overlap_np_native_forward_first_jet_20261228) | 4 | Native forward first jet and guarded raw gauge-square read |  |
 | [`n1/research/overlap_np_null_free_blocks_20261228`](overlap_np_null_free_blocks_20261228) | 4 | Original fixed-reference null-free O/Y isotypic blocks |  |

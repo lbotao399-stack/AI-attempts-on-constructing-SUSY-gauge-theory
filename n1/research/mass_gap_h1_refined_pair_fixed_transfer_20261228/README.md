@@ -1,0 +1,3 @@
+# Actual refined odd pair and fixed-transfer compact time undo
+
+The literal translated odd pair has a uniform vacuum norm, exact joint crop conjugation and a common two-real-row centered form estimate at the original source hypotheses. A single compact time bump is selected using the true fixed Fourier transfer bound, rather than the large boosted finite energy band. The actual finite BandGrid wave support and boosted time/input geometry give the exact stated undo. The original real/imaginary anticommutator source, product graph bounds and full refined (5) remain open. Research only, no H1 score change.

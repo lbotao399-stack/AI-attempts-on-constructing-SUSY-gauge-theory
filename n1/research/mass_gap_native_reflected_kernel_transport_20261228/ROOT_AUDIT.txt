@@ -1,0 +1,50 @@
+START NativeReflectedBandKernel947
+'XuGap.NativeReflectedBandKernel947.slotSwap_involution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeReflectedBandKernel947.slotSign_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeReflectedBandKernel947.reflectSpin_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeReflectedBandKernel947.reflectSpin_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeReflectedBandKernel947.reflected_band_original' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeReflectedBandKernel947.reflected_band_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeReflectedBandKernel947.torR_circleMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeReflectedBandKernel947.haarEntry_reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeReflectedBandKernel947.K_reflect_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 6a50335d011876b63c7bce4fc63b86120a11f4c475973bbc9f3c3b8e34be487d  XuGap/NativeReflectedBandKernel947.lean
+START NativeReflectedBandOperator947
+'XuGap.NativeReflectedBandOperator947.KOp_reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeReflectedBandOperator947.KOp_reflected_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 93b1a7daf39cd9fea87718fc48e3aff03cbb2a82c8f87036403684ca90adf071  XuGap/NativeReflectedBandOperator947.lean
+START NativeReflectedLiftConjugacy947
+'XuGap.NativeReflectedLiftConjugacy947.gamma_RK' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeReflectedLiftConjugacy947.nativeFrameR_reflection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeReflectedLiftConjugacy947.reflected_framedLink' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeReflectedLiftConjugacy947.R_forward_axis2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeReflectedLiftConjugacy947.forwardReference_axis2_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeReflectedLiftConjugacy947.reflected_axis2_backward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS d7316c2dd4fc883eb2b7304b24085225c9f456a41ccf5575b7d5f0003d9824ce  XuGap/NativeReflectedLiftConjugacy947.lean
+START NativeReflectedTransportedBand947
+'XuGap.NativeReflectedTransportedBand947.SColor_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeReflectedTransportedBand947.KColor_reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeReflectedTransportedBand947.KColor_reflected_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeReflectedTransportedBand947.SColor_color_commute' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeReflectedTransportedBand947.reflectedField_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeReflectedTransportedBand947.liftedKernel_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeReflectedTransportedBand947.bounded_native_spin_row_summable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeReflectedTransportedBand947.nativeTransportedRow_summable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeReflectedTransportedBand947.nativeTransported_reflection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS a5c09fab036c5feeefcf8fc4cb521d5f73d9ece0bedbb86e6384cbf54b768e9b  XuGap/NativeReflectedTransportedBand947.lean

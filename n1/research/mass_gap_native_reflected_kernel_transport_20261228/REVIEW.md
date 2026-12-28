@@ -1,0 +1,1 @@
+Independent 944ward_math exact source ACCEPT four modules /26 declarations under the stated hUR. Author true separate trust-zero replay. Root independently reran exact frozen source with actual previously built donor modules, all 26 standard reports, exact closure sources verified. This does not establish the physical path relation or rank.

@@ -1,0 +1,59 @@
+START ActualRefinedPairVacuum
+'XuGap.actualSpatialOdd_vacuum_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualSpatialPair_vacuum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCropCore_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCropCore_contract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCropCore_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualSpatialPair_crop_refined' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 910afb34278148701197131764b2eaff1153de8b3c2a67818819cb8577dacd02  XuGap/ActualRefinedPairVacuum.lean
+START ActualPairShift
+'XuGap.actualPairMoveCore_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPairMoveCore_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPairShiftCore_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPairShiftCore_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPairShiftCore_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPairShiftCore_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualSpatialPair_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS ef286985c92d93d3f997e3f8e26b512e5909b65c43a5b2f38c62484fb71d227a  XuGap/ActualPairShift.lean
+START ActualTransverseUniformFamily
+'XuGap.actualTransverse_centered_uniformFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS a6cfd2fc9aa4365492cbecd201979148d6e948775b91666b4c3018bf928375a2  XuGap/ActualTransverseUniformFamily.lean
+START ActualTransverseUniformPair
+'XuGap.actualCrop_moving_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualTransverse_uniform_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 1e6b77e59eca0eb1e295d5e8fcfc6d5c46bb1b8b34cd290d58e51412f3c0a096  XuGap/ActualTransverseUniformPair.lean
+START ActualTransferKernelUndo
+'XuGap.actualTransferKernel_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualTransferKernel_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualTransferKernel_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualTransferKernel_remove' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 832afb98da00da4fc537e350aa83e2caf09359a41d7e317a8224f140b9740cfe  XuGap/ActualTransferKernelUndo.lean
+START ActualTimeKernelL1
+'XuGap.actualTimeKernel_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualTimeKernel_l1_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualTimeKernel_fixed_bump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualTimeKernel_plateau' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 9dcc0cec15d9921868b189ea384ab0c087bf64630f851991b95c1980011505a6  XuGap/ActualTimeKernelL1.lean
+START ActualTransferTimeReproduce
+'XuGap.actualTransferTime_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.TransferBand.actual_time_reproduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 131dc4f0f15a84931424cc63320a6d86ea8a47e0bcf94aef690e1edd3f5be334  XuGap/ActualTransferTimeReproduce.lean
+START ActualTimeBandUndo
+'XuGap.actualTimeBand_cut_idem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualTimeBand_wave_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualTimeBand_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualTimeBand_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualTimeBand_contract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualTimeBand_matches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualTimeBand_shell_compressed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualTimeBand_transfer_remove' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 1de8ef993db1b64684d9d10a4efc593af6b579d897188064bbe5ffe1cf70faba  XuGap/ActualTimeBandUndo.lean
+START ActualTransferBoostGeometry
+'XuGap.actualTransferBoost_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualTransferBoost_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualTransferBoost_input_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualTransferBoost_time_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 16268e349907bff3f9410b273cacaf570c5cf28c6888c4c108514689a985a717  XuGap/ActualTransferBoostGeometry.lean
+START ActualFixedTransferTimeUndo
+'XuGap.actualFixedTransferTime_undo' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 1fe08abac4aad9c9e802812ad6892d0f66102c6688ee44af7eb478e1524c2a14  XuGap/ActualFixedTransferTimeUndo.lean
