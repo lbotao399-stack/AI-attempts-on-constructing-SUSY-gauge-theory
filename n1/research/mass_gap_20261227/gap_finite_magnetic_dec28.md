@@ -256,11 +256,14 @@ in the comparison with A.
 ## 3. Eliminate the primitive using finitely many observations
 
 Use $q=\bar{\mathsf Q}_-$ in the convention of Descent (2).
-Set $E=\mathcal Q_6$, $V=\mathcal R$ the neutral scalar subspace,
+Set $E=\mathcal Q_6$, $V=E^{\mathrm{Spin}(4)\times\mathbb Z/4}$ the neutral scalar subspace,
 $W=\mathcal Q_{13/2}$ and $Y=\mathcal Q_{11/2}$. Denote the
 inclusion by $i:V\to E$, the restriction of the charge by
-$Q:V\to W$ and its action on $Y$ by $d_Y:Y\to E$. We use the
-exact content of Ring, Theorem 1(b),
+$Q:V\to W$ and its action on $Y$ by $d_Y:Y\to E$. In Ring §1
+the larger sector $\mathcal R$ fixes left spin zero, right **weight**
+zero and charge zero. Full rotation invariance implies those spin
+conditions. We use the restriction of Ring, Theorem 1(b), to
+$V\subseteq\mathcal R$,
 $$
                      i(\ker Q)\subseteq d_Y(Y).                     \tag{5}
 $$
