@@ -36,6 +36,8 @@ Continuation of [#305](https://github.com/lbotao399-stack/AI-attempts-on-constru
 
 [Index in a component sector](component_index.md) computes the adjoint chiral residue in all types using closed coweight lifts, including permutations and triality. [The index calculator](component_index.py) implements it. [The tests](check_component_index.py) use a second method on the permutation cover.
 
+[Blocking with holonomy](component_blocks.md) checks the conditional sector comparison on the actual permutation covers, using the fixed untwisted fit. See the [finite tests of descent and coloring](check_component_blocks.py).
+
 [Unequal separations](nested_scales.md) gives the cluster expansion with individual distance costs. [Euclidean extension](mixed_extension.md) uses it recursively to construct a product at coincidences, including mixed vertices. [Mixed Ward identities](mixed_bv.md) derives a global master equation and a local profile identity in this prescription. Check [the powers](check_nested_scales.py), [a solvable shell model](check_mixed_extension.py) and [the graded change of contact](check_mixed_bv.py). The interacting argument is conditional and this prescription can differ by contacts from the original one.
 
 [Matching to the original sources](original_sources.md) keeps the original renormalized products on their domain, including the scalar correction and the redundant sources. It gives a triangular canonical map on physical variables, a separate substitution on redundant inputs, and their intertwining identities. See the [cotangent lift](source_change.py) and [finite QME check](check_source_change.py).
