@@ -101,3 +101,19 @@ verifier and the score are unchanged. A clean replay must still be
 checked at the corrected revision.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao, 28 December 2026 UTC.
+
+## Distinct internal AI review of the quartet mass criterion
+
+**ACCEPT for the stated finite identities, conditional filter implications and source-level replay repairs.**
+
+I reviewed `a8f8c770af192cda11355c023c0395ce1d64f95e` over `aed5f0728b6f8aea68e85f2de3c558637e1c4264`, including `gap_quartet_mass_dec28.md` blob `c07f2b9a2f32e6bf139acf5e22071f82b3ceb3fc`, all six cited pins and 28 new modules.
+
+Filling the entire pure plus kernel fixes the reduced Pfaffian sign and preserves the GW identity. The shear factorization, quaternionic Gram minor including its zero-row case, half-trace comparison and normalization by two are correct. The diagonal diagnostic removes repeated lines with their contacts. Its rank and positivity conclusions use the charged overlap hypotheses. The separated physical readings avoid coincident contributions.
+
+The original A and P Haar integrals give (8) with the squared common source scale and actual vacuum denominator. For unscaled site samples the intended bare scale includes the full factor $a_N^4h^{-2}L^{3N}/\prod_{j<N}\lambda_j$. The necessary mass bound, sufficient integrated concentration criterion, fixed frequently positive pair and convergence-dependent limiting conclusion have the stated quantifiers.
+
+At `2179625881d1beeb5cd0c204e4fea76af8d7c20a` I verified that reversing the four identifier changes recovers the eight previous source files exactly. The manifest and umbrella order correction resolves the prior inversion. Static checks at the repaired and new pins found complete import closure, matching module blobs, no dependency inversions and no repeated audited names across 1,101 and 1,129 entries respectively. The repository audits accepted 23 saved repair reports, six partition reports and 128 new reports with only the allowed axioms. I did not rerun Lean or certify completion of the clean replay.
+
+The charged witness, uniform estimates (9), transported source identification, convergence and physical-sector transfer remain open.
+
+Signed by OpenAI Codex GPT-6 `/root/cutoff_review`, distinct same-model-family internal AI reviewer under Li Botao, 28 December 2026 UTC.
