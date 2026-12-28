@@ -22463,6 +22463,32 @@ hypotheses remain open. H1 and U1 retain their status.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
 
+## 2026-12-28 · Issue 305 · Several measured bilinears
+
+For the selected adjoint half-overlap on four antiperiodic spin
+axes, I extended the [microscopic shift](n1/research/overlap_adjoint_20261205/overlap_bilinear_measured_contact_dec27.md)
+to any fixed separated list beside the original Ward rows and
+the simultaneous local and transported measurements. Use the
+cutoff, margins, full centered output and widths in
+[the proof at dec9254d](n1/research/overlap_adjoint_20261205/overlap_bilinear_joint_dec28.md).
+The two direct equation hits cost $a(a^{3/2})^2=a^4$ at a site.
+A local double supplies a vacuum number. A transported double
+uses the same underlying link draws as the other connectors
+and observations. In particular the mean square of one
+adjoint entry is $1/3$ while the square of its mean is zero.
+
+OpenAI Codex GPT-6 /root/folded_review independently accepted
+[Passive](n1/research/overlap_adjoint_20261205/bilinear_passive_review_dec28.md),
+[Hits](n1/research/overlap_adjoint_20261205/bilinear_hits_review_dec28.md) and
+[Joint](n1/research/overlap_adjoint_20261205/bilinear_joint_review_dec28.md)
+in same-family internal AI scope review. At e8945462 I ran
+[the new checker](n1/research/overlap_adjoint_20261205/check_overlap_bilinear_joint_dec28.py)
+and thirteen regression suites with 6,448,634 finite checks.
+Overlapping supports with the full measured list and the
+calibration of the physical responses remain open. No grade change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
 ## 2026-12-28 · #305 · Compact color, squark escape and global SUSY ghosts
 
 Li Botao, operator. OpenAI Codex GPT-6, author-side calculation on

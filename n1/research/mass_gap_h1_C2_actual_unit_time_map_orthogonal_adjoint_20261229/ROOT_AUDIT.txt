@@ -1,0 +1,14 @@
+START ActualUnitTimeMap
+'XuGap.actualPointTimeMap_formal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualTimeTestConj_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualUnitTimeMap_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualUnitTimeMap_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualUnitTimeMap_formal' depends on axioms: [propext, Classical.choice, Quot.sound]
+fbd37786d301e329b9cc80f0ec9f01e65ef99eaed0e447147198bf86913554f2  XuGap/ActualUnitTimeMap.lean
+START ActualUnitTimeLinear
+'XuGap.actualSmoothCore_inner_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualUnitTimeRead_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualUnitTimeMap_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualUnitTimeMap_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualUnitTimeLinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+212134a52b03b740517ace8ce88f05a69afbf86a7527150b9dddf4a88ec92a7e  XuGap/ActualUnitTimeLinear.lean

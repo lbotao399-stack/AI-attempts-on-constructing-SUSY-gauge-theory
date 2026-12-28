@@ -1,0 +1,52 @@
+START ActualD01SourceOrderHeightEdge
+'XuGap.ActualD01SourceOrderHeightEdge.literal_left_source_phase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualD01SourceOrderHeightEdge.centered_height_source_phase_deletion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+49e415f9757baf207f380550e8dc3af624353579049bef2cccd4371f5c74bf63  XuGap/ActualD01SourceOrderHeightEdge.lean
+START ActualD01HistorySourceMeasurable
+'XuGap.ActualD01HistorySourceMeasurable.source_density_extension_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualD01HistorySourceMeasurable.source_density_extension_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualD01HistorySourceMeasurable.history_density_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualD01HistorySourceMeasurable.bounded_history_density_integrable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualD01HistorySourceMeasurable.history_density_support_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualD01HistorySourceMeasurable.measurable_vecmul' depends on axioms: [propext, Classical.choice, Quot.sound]
+97c4b743ee1eadf12a40c244050ed5e0de035efcf8c3bf0af278418916045cc8  XuGap/ActualD01HistorySourceMeasurable.lean
+START ActualD01FixedBorelMask
+'XuGap.ActualD01FixedBorelMask.threshold_pair_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01FixedBorelMask.joint_high_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01FixedBorelMask.joint_low_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01FixedBorelMask.fixed_high_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01FixedBorelMask.fixed_low_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01FixedBorelMask.fixed_high_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01FixedBorelMask.fixed_low_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+adf7fcd6521b7be48de149377d2bda70609fcb653e7984da107846bc98fca335  XuGap/ActualD01FixedBorelMask.lean
+START ActualD01HistoryMaskMeasurable
+'XuGap.ActualD01HistoryMaskMeasurable.extension_high_rows_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualD01HistoryMaskMeasurable.extension_low_rows_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualD01HistoryMaskMeasurable.original_history_high_density_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualD01HistoryMaskMeasurable.original_history_low_density_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualD01HistoryMaskMeasurable.original_history_high_comparison_borel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+cb50206bfec8a049583ff5cdd50b4a18d06c3ec150060283ed5e4cfde1a6cec0  XuGap/ActualD01HistoryMaskMeasurable.lean

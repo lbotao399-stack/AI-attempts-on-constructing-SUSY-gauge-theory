@@ -1,0 +1,5 @@
+START NativeBandDeterminantFloor947
+'XuGap.NativeBandDeterminantFloor947.euc_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeBandDeterminantFloor947.gram_eigenvalue_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeBandDeterminantFloor947.determinant_norm_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+97aef46153adba40c90597184929d1fefdd435d8a93b8c2c6c06eaf75e17be59  XuGap/NativeBandDeterminantFloor947.lean

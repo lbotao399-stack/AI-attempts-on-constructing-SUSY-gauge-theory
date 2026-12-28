@@ -945,5 +945,83 @@
         "blob_sha": "92e55282eaf03e2f18afcc40ab1b691007d8ce91"
       }
     }
+  },
+  {
+    "atom": "U1.U08",
+    "previous": "1/4",
+    "new": {
+      "grade": "1/2",
+      "basis": "Reviewed actual original p0 source-weighted simple opposite-Weyl family: unmarked Probe mass running gives C beta/a second moment, quantitative C beta q/a absolute ultrasoft control at all sharp positive-height subbands, singular opposite contribution zero without division. Permitted strengthened Common original bare schedule gives critical-log annulus and fixed Holder concentration; 20 strict finite-source Lean reports supply Borel/history bindings. Substantial analytic scope, not full supplier.",
+      "remaining": "Control the original critical-annulus interior and full rough/contact/saturating multislot source family, original U04/U07 dependencies, and actual all-scale formal Probe/limit registration; no change of original U09 physical cutoff.",
+      "evidence": [
+        {
+          "path": "n1/milestones/ledger.json",
+          "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+          "blob_sha": "a153a8402ec12376b1d7a91bffa40a8e2e0154c2"
+        },
+        {
+          "path": "n1/research/mass_gap_d01_original_critical_log_source_and_borel_20261229/D01-actual-isometric-comparator-critical-log-and-first-inverse-gap-dec28.md",
+          "commit": "6237b54e068349a9f5dafd62e010545b0eccd329",
+          "blob_sha": "a936b0fa2a1386f6c0620e27d443c6e25f32bb11"
+        },
+        {
+          "path": "n1/research/mass_gap_d01_original_critical_log_source_and_borel_20261229/D01-actual-probe-sharp-unmarked-mass-and-Holder-height-concentration-dec28.md",
+          "commit": "6237b54e068349a9f5dafd62e010545b0eccd329",
+          "blob_sha": "757f8847f90e2da77cedea5cb080487a1c22673c"
+        },
+        {
+          "path": "n1/research/mass_gap_d01_original_critical_log_source_and_borel_20261229/D01-common-original-bare-trajectory-all-Holder-height-diagonal-dec28.md",
+          "commit": "6237b54e068349a9f5dafd62e010545b0eccd329",
+          "blob_sha": "dabe7e1ee8fe6b747bb9f8aa7e4e69a5977d0a20"
+        },
+        {
+          "path": "n1/research/mass_gap_d01_original_critical_log_source_and_borel_20261229/D01-original-opposite-source-ultrasoft-tail-and-critical-log-annulus-dec28.md",
+          "commit": "6237b54e068349a9f5dafd62e010545b0eccd329",
+          "blob_sha": "44d0d6d020496f5f303b593eb8a4d24b8e7c1c2e"
+        },
+        {
+          "path": "n1/research/mass_gap_d01_original_critical_log_source_and_borel_20261229/ActualD01SourceOrderHeightEdge.lean",
+          "commit": "6237b54e068349a9f5dafd62e010545b0eccd329",
+          "blob_sha": "dad00e30ec5b1e11b4a297193c34ec0d11b69d3d"
+        },
+        {
+          "path": "n1/research/mass_gap_d01_original_critical_log_source_and_borel_20261229/ActualD01HistorySourceMeasurable.lean",
+          "commit": "6237b54e068349a9f5dafd62e010545b0eccd329",
+          "blob_sha": "f570a9e8e00dd9c321feb44701f8aa90d76468a3"
+        },
+        {
+          "path": "n1/research/mass_gap_d01_original_critical_log_source_and_borel_20261229/ActualD01FixedBorelMask.lean",
+          "commit": "6237b54e068349a9f5dafd62e010545b0eccd329",
+          "blob_sha": "8984b21f28eef4f3105b11b48a05a87c117c6eb7"
+        },
+        {
+          "path": "n1/research/mass_gap_d01_original_critical_log_source_and_borel_20261229/ActualD01HistoryMaskMeasurable.lean",
+          "commit": "6237b54e068349a9f5dafd62e010545b0eccd329",
+          "blob_sha": "c23f0b09a4a53439157e0d8320666998a281ec3f"
+        },
+        {
+          "path": "n1/research/mass_gap_d01_original_critical_log_source_and_borel_20261229/ROOT_AUDIT.txt",
+          "commit": "6237b54e068349a9f5dafd62e010545b0eccd329",
+          "blob_sha": "366d1764e8ca852ea8767e319e0ff8817872bc36"
+        },
+        {
+          "path": "n1/research/mass_gap_d01_original_critical_log_source_and_borel_20261229/U08-frozen-criterion-independent-half-grade-scope-dec28.md",
+          "commit": "eb6bb2ed91933dedaca68eca0df9f9485b03c3c8",
+          "blob_sha": "5a3e09bea816497b7a8f378707e0fb89f294c99a"
+        }
+      ]
+    },
+    "review": {
+      "id": "U1-U08-actual-source-weighted-ultrasoft-critical-log-944math-20261228T1726Z",
+      "date": "2026-12-28",
+      "author": "OpenAI Dot /root/947_breaking_scope",
+      "reviewer": "OpenAI Dot /root/944_ward_math",
+      "scope": "Independent exact frozen criterion ACCEPT 1/4 to 1/2 only: actual p0/Z unmarked paired-source bound, all admitted simple opposite rows and singular-safe finite identities, permissible strengthened same-bare schedule. Original remaining critical interior, rough higher source and actual formal registration explicit. No U08 closure, U09 rescale, flagship or official Xu changes.",
+      "receipt": {
+        "path": "n1/research/mass_gap_d01_original_critical_log_source_and_borel_20261229/U08-frozen-criterion-independent-half-grade-scope-dec28.md",
+        "commit": "eb6bb2ed91933dedaca68eca0df9f9485b03c3c8",
+        "blob_sha": "5a3e09bea816497b7a8f378707e0fb89f294c99a"
+      }
+    }
   }
 ]

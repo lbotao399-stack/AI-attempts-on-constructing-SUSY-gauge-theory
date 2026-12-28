@@ -1,0 +1,33 @@
+# D01 original #1302 sharp unmarked Probe mass and Hölder height concentration
+
+Conditional on the exact #1302 hierarchy (head fdad1a9816c7db779731f9cbe78b1ad604a87c4a), fixed terminal constant plateau, held original physical period d and retained s as in Interval §1. This is a quantitative original opposite **two ordinary slot** family estimate, not full U08/U09. No new gauge law/frame, no scalar refit, no absolute low→0.
+
+## 1. The unmarked positive moment has actual β_N/a scaling
+
+Use Probe (blob 90621c1d3cae139592526bc8cb0ccfd48105dca5) §1. Its unmarked aΣ_e[P_s(e)] bound is written P_N; §2 actually proves C a L^{N−k}β_N/β_k for the single summed, unmasked signed mass pair. In the absence of the additional measured marks i,12,12m' of §3, no generic polynomial enlargement is needed. Specifically the actual single signed pair has normalized anchored column uniformly bounded by the fixed-order Inverse (blob f12ef0115a40495304f9fa842698258455c299b8) (2) and Running (blob ba6bc61899545c7db2ba84f64bdcf0d81f561da5) §§2–3, which include the actual bare raw stencil, exceptional terms and charge orientation errors. Running (1) bounds the actual signed scalar product by Cβ_N/β_k; charge-two scalar extraction absent. Literal descendant sum L⁴ with linear cost L^-3 yields L per step, at constant profile with no profile error. Probe §2 writes this exact product before weakening to P_N. At s fixed, a L^{N−s}=a_s, so the single pair norm is ≤C_s β_N. Complete-line evaluation at s costs 2^(3V_s) and root count V_s, fixed. Actual unmarked Z comparison and unmarked absolute sums cost fixed constant by the last paragraph of Probe §3. There are no joined measured-index products on this calculation, only the original one additional summed mass pair. Hence for this unmarked moment **on the fixed plateau**
+
+ a Σ_e [P_s(e)] ≤ C_{s,d,J,L,h} β_N.
+
+No sharper rate is asserted for other marked terms of Probe(1). This sharpening is on the actual increasing plateau, not a substitute fixed-order history: Interval §3 checked the precise running and same original retained datum on the unfinished constant interval, and Probe §2 invokes it directly. Constants may depend on the whole preceding schedule; no uniform growing-J statement.
+
+## 2. Transfer to the actual opposite inverse-column budgets
+
+On regular admitted field, K=D^-1−1, p0≥0. For one coordinate row f of the actual B at output s, each opposite microscopic line e with partner e' contributes p0(|B(e,f)|²+|B(e',f)|²) to the original signed paired coefficient. Exact field-to-source signs and no-inverse singular support are as in prior native finite inverse-budget note, derived from CenteredEquation.annihilator and actual U02 Square. This paired coefficient is one term in P_s(e): choose the retained line of f and no other output lines. Every term nonnegative pointwise on all ranks. Summing one coordinate representative per opposite pair and its partner gives p0||f K||² on the regular locus; set inverse read zero on singular. Therefore the same normalized positive original expectation obeys
+
+ [p0 ||f K||²] ≤ C β_N/a.
+
+For a coordinate row F=B−T, P_s(F,e) in Probe(1) gives the identical bound with ε_N/a, because its subset with no output lines already contains the two actual full pairs. The actual T row f_T=f_B−f_F therefore obeys [p0||f_T K||²]≤Cβ_N/a by pointwise doubled-square triangle. The same holds for bounded fixed-output combinations, including actual history-dependent bounded coefficients, via the finite row norm and sum; no claim for arbitrary fine observer. This is a direct paired original source estimate, not a mass derivative of a new measure. In particular ∫||C_T|| ≤C (β_N/a)^.5 for the actual normalized original complete-coordinate opposite two-word density column from the finite discrepancy connector, by [p0]=1 and Cauchy; singular opposite rows vanish separately. Here ∫ includes original gauge and history before vacuum as in Probe, with exactly the original divisor.
+
+## 3. Actual Hölder-weighted physical height test
+
+At fixed plateau Interval(2) gives ||T||²≤C a N^-δ for some δ>0 (write N+1 to avoid zero); β_N≤C N by Weights(1). The absolute sum of T,T coefficients over all positive distinct heights is ≤C N^((1−δ)/2): use exact orthogonal mask Cauchy in each draw, full-coordinate T norm from §2, and pointwise ||T row||≤C sqrt(a)N^-δ/2. The actual F endpoint differences are rapid in all-band variation, by Probe(1)(4) and the exact original complete-coordinate telescope. The centered opposite contact vanishes, singular opposite word zero. Therefore the same all-band upper survives for B,B (add rapid ε_N), with exponent as stated even if δ≥1. For weight v(c)=min(1,c/a), Edges(3)–(4) literal comparator gives weighted T,T variation ≤C N^-δ (same original measure [p0]=1 and no band count). Adding the F terms leaves this bound for B,B. These estimates are before marginal and with arbitrary bounded history multipliers.
+
+For any real or complex profile φ on [0,∞) satisfying |φ(x)−φ(0)|≤H min(1,x^α), 0<α≤1, write W_c for the actual undivided positive-height opposite two-row coefficient measure density. Since min(1,x^α)=v(x)^α, discrete Hölder followed by the same integral Hölder (or apply directly on joint positive measure formed by sum of |W_c| at each draw, Borel via dyadic aggregation),
+
+ [Σ_c |φ(c/a)−φ(0)| |W_c|]
+ ≤ H ([Σ_c |W_c|])^(1−α) ([Σ_c v(c)|W_c|])^α
+ ≤ C H N^(((1−α)−(1+α)δ)/2).
+
+In brackets here W_c is the original undivided unweighted word (gauge/history only in bracket), equivalent to absorbing gauge/Z into density and integrating norm. Thus for every fixed α>(1−δ)/(1+δ) (α>0), original |filtered−φ(0) uncut| tends to zero in absolute integral before marginal. The statement is genuinely better than Lipschitz concentration at each fixed plateau. If one declines sharpening §1, the identical argument with P_N≤C N^p gives threshold α>(p−δ)/(p+δ). It is not convergence for arbitrary fixed continuous profiles, since their modulus at zero can be arbitrarily slow. No uniform interior all-band variation from this interpolation when δ<1. The same error transfer to higher composite words would need exact full retained pair/remaining-word higher absolute moments, not an iteration with shared inverse factors. No unconditional U09 grade.
+
+The fixed plateau parameter δ may tend to zero or change with J, so a global fixed α<1 requires an additional uniform lower on δ or explicit proof selecting ratios and exponent margins for the original schedule before the diagonal. Exact critical leading exponent is 1, but finite subleading sign and prefix loss remain. The original D01.2 conclusion at Lipschitz/actual sharp high is unchanged.

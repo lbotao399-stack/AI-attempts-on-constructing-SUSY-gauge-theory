@@ -1,0 +1,8 @@
+START ActualUnitTimeField
+'XuGap.actualUnitPointBlock_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualUnitPointBlock_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualUnitPointBlock_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualUnitPointBlock_integral_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualUnitPointBlock_resolve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualUnitTimeField' depends on axioms: [propext, Classical.choice, Quot.sound]
+aa6535cfae7e9956e3100ad0dffca28f35468be512f22d35190eeaf463d20c01  XuGap/ActualUnitTimeField.lean
