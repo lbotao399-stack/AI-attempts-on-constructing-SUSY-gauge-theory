@@ -1,0 +1,3 @@
+plane 0 1 scaled squared sums 24 16 signed hist [["-1",8],["2",4]] [["-1",8],["1",8]]
+plane 2 3 scaled squared sums 24 16 signed hist [["-1",8],["2",4]] [["1",8],["-1",8]]
+PASS exact h_E[R4]= 10

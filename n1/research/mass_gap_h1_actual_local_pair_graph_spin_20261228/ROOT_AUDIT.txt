@@ -1,0 +1,36 @@
+START ActualRapidSeminorm
+'XuGap.actualRapidBandMap_semiregular' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 05ac52dd2e5ddee0ab7c1c8de92d6306413296c146b6488a02e5e34d8ce98706  XuGap/ActualRapidSeminorm.lean
+START ActualLocalRowFar
+'XuGap.actualLocalRow_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualLocalRow_farApart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualLocalRow_evenProduct_far' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 4fd8ac25bce8d033253dc3a4f93974027c74bed5e09f77c67dbde07d9e3b43cd  XuGap/ActualLocalRowFar.lean
+START ActualLocalPairFarSource
+'XuGap.actualLocalRow_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualLocalRow_evenProduct_farField' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualLocalRow_pair_far' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualLocalRow_centerPair_far' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 8086a491a09dcd1bc853ea3bfec403713d94a33e956ad2acb1cf0ec14ec487b1  XuGap/ActualLocalPairFarSource.lean
+START ActualCoreMatrixExcludes
+'XuGap.actualCoreMatrix_far' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCoreMatrix_farGenerated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCoreMatrix_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCoreMatrix_excludes' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 921af68f1ba3626f4d2c4fc904f28eeaf68c0317120516be551e00332651f9b7  XuGap/ActualCoreMatrixExcludes.lean
+START ActualCoreCompressionNoConstant
+'XuGap.actualSmoothCut_seminorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCoreCompression_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCoreCompression_noConstant' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS b2aa93aa057b0b487829a01c5fbeb9dcedb13d0ffa2b5f9b04720ef7f4fe3213  XuGap/ActualCoreCompressionNoConstant.lean
+START ActualLocalQuadraticWard
+'XuGap.actualLocalQuadraticWard_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualLocalQuadraticWard_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualLocalQuadraticWard_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualLocalQuadraticWard_remote' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 86e20bafff6ac6bde8f07b3e89a4792e7363eed4b5b025554bfe281a9042af71  XuGap/ActualLocalQuadraticWard.lean
+START ActualOriginalSpinSeminorm
+'XuGap.actualSliceCore_commSpin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualSliceCore_fixedUpper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualOriginalSpin_semiregular' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 6935ed0bb2160500ee839a5bb8e234450d9d09b74a8949f79e4c7707e776d8f2  XuGap/ActualOriginalSpinSeminorm.lean
