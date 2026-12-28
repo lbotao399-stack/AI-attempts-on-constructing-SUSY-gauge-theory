@@ -61,6 +61,8 @@ At the logarithmic Wilson coupling [bulk pressure](simple_pressure.md) gives a c
 
 ### Choices for matter and the order of limits
 
+[Finite heat action](heat_action.md) specifies a separate regulator, its gauge determinant and the chiral and BV defects. [Positivity](heat_positive.md) proves reflection positivity and a strict volume-exponential vacuum lower bound at all finite couplings for confining onsite SQCD. See [the dense implementation](heat_overlap.py), [source tests](check_heat_action.py) and [charged slab checks](check_heat_positive.py).
+
 * [Local operator counts](operator_counts.md) separate spin, color, flavor, free field equations and total derivatives. [The SQCD counterterm basis](sqcd_operators.md) gives the complete low-weight neutral scalar list under its stated symmetries and the ambiguity left by D-flat matching.
 * [SQCD one-loop matching](sqcd_matching.md) gives the induced mass and a short-range alternative with zero bare scalar mass, including an interval certificate. [Finite-box stability](sqcd_stability.md) and [the holonomy comparison](sqcd_tubes.md) give signed normalization for the actual matched integrals. [Constant-mode powers](sqcd_power.md) locate the logarithms for the unitary, orthogonal and symplectic families. [Adjoint powers](adjoint_power.md) give the corresponding result for every compact simple Lie algebra.
 * [Exact weak-coupling laws](sqcd_limits.md) give the signed leading constants and joint observable limits in all four cases, including the regular D-flat measure and both logarithmic endpoints. [Large boxes](sqcd_volume.md) give the limiting mass distribution and the first difference between the two vertices.
