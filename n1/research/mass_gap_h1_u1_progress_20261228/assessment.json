@@ -932,11 +932,11 @@
       }
     },
     "U1": {
-      "graded": 49.75,
-      "graded_exact": "199/4",
-      "closed_atomic_weight": 5,
+      "graded": 51.0,
+      "graded_exact": "51",
+      "closed_atomic_weight": 10,
       "atoms": 19,
-      "complete_atoms": 1,
+      "complete_atoms": 2,
       "terminal_complete": false,
       "rows": {
         "U01": {
@@ -998,69 +998,99 @@
           "dependencies": [
             "U1.U01"
           ],
-          "grade": "3/4",
-          "basis": "Actual original finite undivided gauge/Pfaffian law now has strict positive real denominator, nonnegative real massless weight and normalized vacuum probability supported on the integer zero-index sector, with the original nonzero source sectors retained. The actual integer/open sectors and axial phase, literal face/site flags and their exact undivided source integral partitions, all-rank ordered source congruence and full saturation, exact reference and auxiliary Pf=1 and local central quadratic contact inverse support are formally checked on the same original law. Exact 17+13 new modules (142+58 root trust-zero public reports) and independent narrow scientific ACCEPT. No new volume-uniform or continuum statement.",
-          "remaining": "Prove full original occupied centered all-rank identity (2) including CAR phase and zero-mode saturation, Square paired-source positivity and exact combined raw contact/saturation/deletion support in the same finite law. Do not infer boundary-null, exceptional ancestry or index divisibility from the finite partition.",
+          "grade": "1",
+          "basis": "The original SU(2) collar and full product Haar law give positive vacuum normalization. The occupied characteristic retains both wedge phases and all ranks. Crossed copies and the complete basis sum prove paired positivity and the Square identity, including a zero vacuum. Contacts and equation deletions keep exact support at saturation. The integrated Square theorem uses one gauge weight for fixed chiral lists. The clean Lean replay checked 250 modules and 1,441 declarations. This is the finite obligation only.",
+          "remaining": "",
           "evidence": [
             {
-              "path": "n1/research/mass_gap_u02_original_denominator_20261228/ActualU2OriginalDenominator.lean",
-              "commit": "fe927f2d0e01fb3f1dbc18ae21f58c3489d9265c",
-              "blob_sha": "9089f72e759b1202a04c7b43e364bc208dd039aa"
+              "path": "n1/research/mass_gap_u02_finite_measure_20261228/FiniteMeasure.lean",
+              "commit": "7d61ace4ed7727de3ff13cd4950dc68e2082f8e2",
+              "blob_sha": "07fbb7406adc8963bb998c5149a026dd1a4202a9"
             },
             {
-              "path": "n1/research/mass_gap_u02_sector_source_contact_20261228/ActualU2SourceRank.lean",
-              "commit": "05722ae906617775578aa4c81c2ddeda4671609b",
-              "blob_sha": "3dc8fc3b197a878e7b395476712d4cd50d7a1d82"
+              "path": "n1/research/mass_gap_u02_finite_measure_20261228/WeightedFlags.lean",
+              "commit": "7d61ace4ed7727de3ff13cd4950dc68e2082f8e2",
+              "blob_sha": "1ab0d7a872469451830daec4e6ac6b094ac912dd"
             },
             {
-              "path": "n1/research/mass_gap_u02_sector_source_contact_20261228/ActualU2Flags.lean",
-              "commit": "05722ae906617775578aa4c81c2ddeda4671609b",
-              "blob_sha": "a43aabfae2c254c8b465016d4df5af971bf9af54"
+              "path": "n1/research/mass_gap_u02_finite_measure_20261228/AxialIntegral.lean",
+              "commit": "7d61ace4ed7727de3ff13cd4950dc68e2082f8e2",
+              "blob_sha": "8b8213aa12bdcb47cf1ef22b8cf829e7c587f624"
             },
             {
-              "path": "n1/research/mass_gap_u02_sector_source_contact_20261228/ActualU2SiteFlags.lean",
-              "commit": "05722ae906617775578aa4c81c2ddeda4671609b",
-              "blob_sha": "8eed6eef1127987c433f570e072ce18593feff62"
+              "path": "n1/research/mass_gap_u02_finite_measure_20261228/PINNED_AUDIT.json",
+              "commit": "7d61ace4ed7727de3ff13cd4950dc68e2082f8e2",
+              "blob_sha": "d40eb48d0fe0df56a9e28d5c18bbf07e63f46ceb"
             },
             {
-              "path": "n1/research/mass_gap_u02_sector_source_contact_20261228/ActualU2SectorProjection.lean",
-              "commit": "05722ae906617775578aa4c81c2ddeda4671609b",
-              "blob_sha": "79f4b896c4f4b7d31a3c8323e472431becf694d5"
+              "path": "n1/research/mass_gap_u02_occupied_20261228/PhysicalPhi.lean",
+              "commit": "7d61ace4ed7727de3ff13cd4950dc68e2082f8e2",
+              "blob_sha": "71f6261957b96e6202fc95c7f738b7f82e37fdfb"
             },
             {
-              "path": "n1/research/mass_gap_u02_sector_source_contact_20261228/ActualU2SectorRegions.lean",
-              "commit": "05722ae906617775578aa4c81c2ddeda4671609b",
-              "blob_sha": "1aab6ef48ae44ab00817672d471fd13a2abc451e"
+              "path": "n1/research/mass_gap_u02_occupied_20261228/PairedWedge.lean",
+              "commit": "7d61ace4ed7727de3ff13cd4950dc68e2082f8e2",
+              "blob_sha": "8ac9a23da146b9a3682e6429242e5ba36ca61af0"
             },
             {
-              "path": "n1/research/mass_gap_u02_sector_source_contact_20261228/ActualU2AxialPhase.lean",
-              "commit": "05722ae906617775578aa4c81c2ddeda4671609b",
-              "blob_sha": "8adac4b8debe0dfce52e7f1df6efd002463168a8"
+              "path": "n1/research/mass_gap_u02_occupied_20261228/OccupiedCharacteristic.lean",
+              "commit": "7d61ace4ed7727de3ff13cd4950dc68e2082f8e2",
+              "blob_sha": "3a60bbf89c1655d4ec05e6ec6825342da5b8c2ab"
             },
             {
-              "path": "n1/research/mass_gap_u02_sector_source_contact_20261228/ActualU2SectorVacuum.lean",
-              "commit": "05722ae906617775578aa4c81c2ddeda4671609b",
-              "blob_sha": "f4aeac66181f32b4d427eef3f01a112b5086db6a"
+              "path": "n1/research/mass_gap_u02_occupied_20261228/PhysicalSquare.lean",
+              "commit": "7d61ace4ed7727de3ff13cd4950dc68e2082f8e2",
+              "blob_sha": "6eac3c2b8302f9dfe610d298af5ac7fdb54423b7"
             },
             {
-              "path": "n1/research/mass_gap_u02_sector_source_contact_20261228/ActualU2VacuumLaw.lean",
-              "commit": "05722ae906617775578aa4c81c2ddeda4671609b",
-              "blob_sha": "1372b7ea931caaf163e04152e2ea9e35b4b15e46"
+              "path": "n1/research/mass_gap_u02_occupied_20261228/ContactRecursion.lean",
+              "commit": "7d61ace4ed7727de3ff13cd4950dc68e2082f8e2",
+              "blob_sha": "36f9a5488549f51895cce8bccbf7feca0a88677d"
             },
             {
-              "path": "n1/research/mass_gap_u02_sector_source_contact_20261228/ActualU2ChargeExact.lean",
-              "commit": "05722ae906617775578aa4c81c2ddeda4671609b",
-              "blob_sha": "8f9323b311d22058de0ae8f6090eabf389d8791e"
+              "path": "n1/research/mass_gap_u02_occupied_20261228/WordSupport.lean",
+              "commit": "7d61ace4ed7727de3ff13cd4950dc68e2082f8e2",
+              "blob_sha": "ba381673b7717df87b940ea90ec24c8a9007c49b"
             },
             {
-              "path": "n1/research/mass_gap_u02_sector_source_contact_20261228/ActualU2LocalContact.lean",
-              "commit": "05722ae906617775578aa4c81c2ddeda4671609b",
-              "blob_sha": "eabd2ba2cf4d66f47fb38d0aa8a2a33bcb56e984"
+              "path": "n1/research/mass_gap_u02_occupied_20261228/IntegratedSquare.lean",
+              "commit": "7d61ace4ed7727de3ff13cd4950dc68e2082f8e2",
+              "blob_sha": "140198300b901c8aee97de942f26413f71d22bc0"
             },
             {
-              "path": "n1/research/mass_gap_u02_sector_source_contact_20261228/REVIEW.md",
-              "commit": "05722ae906617775578aa4c81c2ddeda4671609b",
-              "blob_sha": "610308ec384bbb9ef11ba25540d11507ffd0cc4b"
+              "path": "n1/research/mass_gap_u02_occupied_20261228/OccupiedAtLinks.lean",
+              "commit": "7d61ace4ed7727de3ff13cd4950dc68e2082f8e2",
+              "blob_sha": "cc217b87cc590e9bfb99bae9c4b48d3af088c544"
+            },
+            {
+              "path": "n1/research/mass_gap_u02_occupied_20261228/MeasuredMatch.lean",
+              "commit": "7d61ace4ed7727de3ff13cd4950dc68e2082f8e2",
+              "blob_sha": "436bfefe6ce44ba2f2922795b0286b92e43cc4ab"
+            },
+            {
+              "path": "n1/research/mass_gap_u02_occupied_20261228/MeasuredDeletion.lean",
+              "commit": "7d61ace4ed7727de3ff13cd4950dc68e2082f8e2",
+              "blob_sha": "f641dda85a4133d91ba67535c06ca76c9ee3911b"
+            },
+            {
+              "path": "n1/research/mass_gap_u02_occupied_20261228/OccupiedLaws.lean",
+              "commit": "7d61ace4ed7727de3ff13cd4950dc68e2082f8e2",
+              "blob_sha": "49c6fa70505ccf7f9f0919d8b5494260ab068527"
+            },
+            {
+              "path": "n1/research/mass_gap_u02_occupied_20261228/PINNED_AUDIT.json",
+              "commit": "7d61ace4ed7727de3ff13cd4950dc68e2082f8e2",
+              "blob_sha": "e6b942ad953d89d0814ee77536a0735abf3e9979"
+            },
+            {
+              "path": "n1/research/mass_gap_u02_occupied_20261228/verify.py",
+              "commit": "7d61ace4ed7727de3ff13cd4950dc68e2082f8e2",
+              "blob_sha": "bbe725d9716eb3c2f56a7759abed80785fc035e6"
+            },
+            {
+              "path": "n1/research/mass_gap_u02_occupied_20261228/ROOT_AUDIT.txt",
+              "commit": "2afbd8c41622072dd88cd2cdcd740df1288c1d96",
+              "blob_sha": "36a9760405831112e1ea084d0e658456c85d7f68"
             }
           ],
           "open_dependencies": []
@@ -1088,9 +1118,7 @@
               "blob_sha": "a153a8402ec12376b1d7a91bffa40a8e2e0154c2"
             }
           ],
-          "open_dependencies": [
-            "U1.U02"
-          ]
+          "open_dependencies": []
         },
         "U04": {
           "id": "U04",
@@ -1116,7 +1144,6 @@
             }
           ],
           "open_dependencies": [
-            "U1.U02",
             "U1.U03"
           ]
         },
@@ -1427,7 +1454,6 @@
             }
           ],
           "open_dependencies": [
-            "U1.U02",
             "U1.U14"
           ]
         },
@@ -1596,7 +1622,6 @@
             }
           ],
           "open_dependencies": [
-            "U1.U02",
             "U1.U03",
             "U1.U04",
             "U1.U05",

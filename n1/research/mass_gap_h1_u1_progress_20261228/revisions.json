@@ -1005,5 +1005,118 @@
         "blob_sha": "757ba1f86cefffd3901da815222c1bd5da8c7d52"
       }
     }
+  },
+  {
+    "atom": "U1.U02",
+    "previous": "3/4",
+    "new": {
+      "grade": "1",
+      "basis": "The original SU(2) collar and full product Haar law give positive vacuum normalization. The occupied characteristic retains both wedge phases and all ranks. Crossed copies and the complete basis sum prove paired positivity and the Square identity, including a zero vacuum. Contacts and equation deletions keep exact support at saturation. The integrated Square theorem uses one gauge weight for fixed chiral lists. The clean Lean replay checked 250 modules and 1,441 declarations. This is the finite obligation only.",
+      "remaining": "",
+      "evidence": [
+        {
+          "path": "n1/research/mass_gap_u02_finite_measure_20261228/FiniteMeasure.lean",
+          "commit": "7d61ace4ed7727de3ff13cd4950dc68e2082f8e2",
+          "blob_sha": "07fbb7406adc8963bb998c5149a026dd1a4202a9"
+        },
+        {
+          "path": "n1/research/mass_gap_u02_finite_measure_20261228/WeightedFlags.lean",
+          "commit": "7d61ace4ed7727de3ff13cd4950dc68e2082f8e2",
+          "blob_sha": "1ab0d7a872469451830daec4e6ac6b094ac912dd"
+        },
+        {
+          "path": "n1/research/mass_gap_u02_finite_measure_20261228/AxialIntegral.lean",
+          "commit": "7d61ace4ed7727de3ff13cd4950dc68e2082f8e2",
+          "blob_sha": "8b8213aa12bdcb47cf1ef22b8cf829e7c587f624"
+        },
+        {
+          "path": "n1/research/mass_gap_u02_finite_measure_20261228/PINNED_AUDIT.json",
+          "commit": "7d61ace4ed7727de3ff13cd4950dc68e2082f8e2",
+          "blob_sha": "d40eb48d0fe0df56a9e28d5c18bbf07e63f46ceb"
+        },
+        {
+          "path": "n1/research/mass_gap_u02_occupied_20261228/PhysicalPhi.lean",
+          "commit": "7d61ace4ed7727de3ff13cd4950dc68e2082f8e2",
+          "blob_sha": "71f6261957b96e6202fc95c7f738b7f82e37fdfb"
+        },
+        {
+          "path": "n1/research/mass_gap_u02_occupied_20261228/PairedWedge.lean",
+          "commit": "7d61ace4ed7727de3ff13cd4950dc68e2082f8e2",
+          "blob_sha": "8ac9a23da146b9a3682e6429242e5ba36ca61af0"
+        },
+        {
+          "path": "n1/research/mass_gap_u02_occupied_20261228/OccupiedCharacteristic.lean",
+          "commit": "7d61ace4ed7727de3ff13cd4950dc68e2082f8e2",
+          "blob_sha": "3a60bbf89c1655d4ec05e6ec6825342da5b8c2ab"
+        },
+        {
+          "path": "n1/research/mass_gap_u02_occupied_20261228/PhysicalSquare.lean",
+          "commit": "7d61ace4ed7727de3ff13cd4950dc68e2082f8e2",
+          "blob_sha": "6eac3c2b8302f9dfe610d298af5ac7fdb54423b7"
+        },
+        {
+          "path": "n1/research/mass_gap_u02_occupied_20261228/ContactRecursion.lean",
+          "commit": "7d61ace4ed7727de3ff13cd4950dc68e2082f8e2",
+          "blob_sha": "36f9a5488549f51895cce8bccbf7feca0a88677d"
+        },
+        {
+          "path": "n1/research/mass_gap_u02_occupied_20261228/WordSupport.lean",
+          "commit": "7d61ace4ed7727de3ff13cd4950dc68e2082f8e2",
+          "blob_sha": "ba381673b7717df87b940ea90ec24c8a9007c49b"
+        },
+        {
+          "path": "n1/research/mass_gap_u02_occupied_20261228/IntegratedSquare.lean",
+          "commit": "7d61ace4ed7727de3ff13cd4950dc68e2082f8e2",
+          "blob_sha": "140198300b901c8aee97de942f26413f71d22bc0"
+        },
+        {
+          "path": "n1/research/mass_gap_u02_occupied_20261228/OccupiedAtLinks.lean",
+          "commit": "7d61ace4ed7727de3ff13cd4950dc68e2082f8e2",
+          "blob_sha": "cc217b87cc590e9bfb99bae9c4b48d3af088c544"
+        },
+        {
+          "path": "n1/research/mass_gap_u02_occupied_20261228/MeasuredMatch.lean",
+          "commit": "7d61ace4ed7727de3ff13cd4950dc68e2082f8e2",
+          "blob_sha": "436bfefe6ce44ba2f2922795b0286b92e43cc4ab"
+        },
+        {
+          "path": "n1/research/mass_gap_u02_occupied_20261228/MeasuredDeletion.lean",
+          "commit": "7d61ace4ed7727de3ff13cd4950dc68e2082f8e2",
+          "blob_sha": "f641dda85a4133d91ba67535c06ca76c9ee3911b"
+        },
+        {
+          "path": "n1/research/mass_gap_u02_occupied_20261228/OccupiedLaws.lean",
+          "commit": "7d61ace4ed7727de3ff13cd4950dc68e2082f8e2",
+          "blob_sha": "49c6fa70505ccf7f9f0919d8b5494260ab068527"
+        },
+        {
+          "path": "n1/research/mass_gap_u02_occupied_20261228/PINNED_AUDIT.json",
+          "commit": "7d61ace4ed7727de3ff13cd4950dc68e2082f8e2",
+          "blob_sha": "e6b942ad953d89d0814ee77536a0735abf3e9979"
+        },
+        {
+          "path": "n1/research/mass_gap_u02_occupied_20261228/verify.py",
+          "commit": "7d61ace4ed7727de3ff13cd4950dc68e2082f8e2",
+          "blob_sha": "bbe725d9716eb3c2f56a7759abed80785fc035e6"
+        },
+        {
+          "path": "n1/research/mass_gap_u02_occupied_20261228/ROOT_AUDIT.txt",
+          "commit": "2afbd8c41622072dd88cd2cdcd740df1288c1d96",
+          "blob_sha": "36a9760405831112e1ea084d0e658456c85d7f68"
+        }
+      ]
+    },
+    "review": {
+      "id": "U1-U02-occupied-20261228T1219Z",
+      "date": "2026-12-28",
+      "author": "OpenAI Codex GPT-6 /root",
+      "reviewer": "OpenAI Codex GPT-6 /root/xugap_review",
+      "scope": "Distinct same-family internal AI review of the full finite condition for original overlap fields including the all-rank occupied and centered formulas, paired positivity and contacts. The combined replay has passed.",
+      "receipt": {
+        "path": "n1/research/mass_gap_u02_occupied_20261228/scope_dec28.md",
+        "commit": "c66185a697e8238a3986a81eda4f2e48289eacc0",
+        "blob_sha": "e50c5bf54f13c298ae33bb2e4fd1639a440d969f"
+      }
+    }
   }
 ]
