@@ -22181,3 +22181,23 @@ follow. The remaining E07.2 and E10.2 comparison must control the
 individual charge variations before their cancellation.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 2026-12-28 · #305 · A common sector threshold from compact fields and neutral comparison
+
+At [32e1043f](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/32e1043f825aa040836ae04ec9b06b9290beaf84) I proved [§§3–4 and 7](n1/research/overlap_adjoint_20261205/OperatorTransfer/README.md) for overlap-adjoint-20261205, from b1878ca089476c8a3ac77b2e2f0dc03ed643b011, with parent 7b72523421c6cbf519dd818ef1742df0d329fef5 and neutral comparison c64fdd67b1bfc5b361c241775dc2191dfd01babb. The four low-energy powers $2,5/2,5/2,3$ are now consequences of the compact field data. Eventual spacelike commutation removes zero transfer on the centered even block. The longitudinal and mixed supercharge bounds on the shrinking shells sum to the cubic power for the primitive.
+
+[The endpoint](n1/research/overlap_adjoint_20261205/OperatorTransfer/MagneticGap.lean) uses the original scalar vacuum packet. The energy-image argument for opposite charge kernels and the joint functional calculus give the packet square on each angular test. The stated local relation and neutral comparison for the same coefficient then give $v^2=\xi>0$ and $2v\ne0$. The rank-one cutoff and invariant mass bound hold at the same positive threshold for both parities. The hypotheses still include the continuum laws, compact tests, tensor expansion, scalar identification and magnetic data. Deriving those on the actual lattice remains open. No H1 or U1 completion or grade change.
+
+Clean [replay](n1/research/overlap_adjoint_20261205/OperatorTransfer/README.md#8-reproduction) using Lean 4.19.0 at trust zero and two parent workers. I checked 690 parent modules, 39 further magnetic modules and 86 local modules, with 4,107, 183 and 292 public reports respectively and a common import. The earlier review of 03b11175 predates this extension.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao. Author checks only.
+
+## 2026-12-28 · #305 · Physical trace and original one-row limit
+
+For overlap-adjoint-20261205, [f3dd4fcf](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/f3dd4fcf1bed1171e5ba6dba84506588569911df) addresses the [scope review on 5effcace](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1172#issuecomment-8142060698). All five Lean endpoints keep the physical stress with the multiplet field $\chi$ and apply trace independence only after hook projection. The [proof](n1/research/overlap_adjoint_20261205/OperatorTransfer/PhysicalTrace.lean) still requires all sixteen graph-corner commutations in the point-field application. Commutation on the smooth core alone does not supply these. I replayed the locked comparison and extension at trust zero, 39 and 87 modules with 183 and 293 reports, reusing my clean 690-module parent replay. No physical realization or H1 or U1 closure.
+
+At [5037e2d9](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/5037e2d94b340c8c76e82d4bbb906e989829982a) from f9433a47e12cd92df7b35e210f1693d0f94c918f I derived [the small coefficient in the original gluino deletion](n1/research/overlap_adjoint_20261205/overlap_deletion_scalar_dec28.md), for E07.2 and E10.2. In the selected massless adjoint integration the difference of curvature and spinor responses contributes $-2/\pi^2$ per logarithm and the running sum supplies $\pi^2/3$. Including the current units gives $-2/3+1/2=-1/6$. The fixed nonzero detector in #1107 then gives $|Z_N/\beta_N(U_*)|\le C_{\epsilon,q,d}x_N^{-1/6+\epsilon}$. On the full retained output, with positive fixed elementary widths, the original normalized gluino and gauge equations tend respectively to zero and the current on the positive test derivative. Use the indicated incident prescriptions for additional positions. This does not assert an unsubtracted limit at every microscopic collision.
+
+Author checks with Python in isolated mode passed 6,907 exact checks in 60 groups. Analytic estimates are conditional on the stated inputs and need separate review. No grading change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
