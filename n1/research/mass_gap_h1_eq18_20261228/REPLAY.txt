@@ -1,0 +1,10 @@
+Independent root replay: eight separate imports, Lean 4.19.0, --trust=0, actual pinned Mathlib and previous compiled modules. Exit 0; all 23 #print axioms declarations have only propext, Classical.choice, Quot.sound.
+ActualNativeTranslationField 4
+ActualOriginalFieldShift 2
+ActualSmoothedEffectParity 2
+ActualGeneratorWeak 6
+ActualTranslationCommuteDerivative 1
+ActualAveragePairCommute 3
+ActualShiftedPairAt 3
+ActualSmoothedPairEq18 2
+Independent scientific source review: ACCEPT conditional actual original shifted field, adjoint, Q-variation support and genuine charge-square relations; no H1/U1 completion claim.

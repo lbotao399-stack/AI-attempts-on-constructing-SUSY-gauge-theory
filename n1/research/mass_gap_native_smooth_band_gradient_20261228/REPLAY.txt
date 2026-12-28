@@ -1,0 +1,9 @@
+Root actual separate imports, Lean 4.19.0 pinned Mathlib, --trust=0, all 32 declarations standard axioms only; EXIT 0.
+NativeSmoothBandSpin947 5
+NativeSmoothBandAlias947 5
+NativeSmoothBandRealDenom947 5
+NativeSmoothBandAliasSum947 6
+NativeSmoothBandVector947 3
+NativeActualSmoothBand947 3
+NativeSmoothBandGradient947 5
+Independent scope ACCEPT actual centered finite real smooth M-band symbol/gradient; curved/AP magnetic seam and complex strip still separate.

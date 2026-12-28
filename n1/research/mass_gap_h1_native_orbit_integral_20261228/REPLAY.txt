@@ -1,0 +1,11 @@
+ActualNativeOrbitMatrix.lean: 3 declarations checked
+ActualNativeFullProductAgreement.lean: 1 declarations checked
+ActualNativePositiveProduct.lean: 2 declarations checked
+ActualNativeOrbitIntegral.lean: 2 declarations checked
+ActualProbabilityTight.lean: 1 declarations checked
+ActualNativeSquareAverage.lean: 3 declarations checked
+ActualOriginalPositiveColumn.lean: 5 declarations checked
+ActualNativeFormalAdjoint.lean: 3 declarations checked
+ActualOriginalPlateauExact.lean: 5 declarations checked
+ActualOriginalSquareAverage.lean: 1 declaration checked
+PASS 26 new actual separate-import trust-zero declarations against 302 previously audited declarations, standard axioms only.

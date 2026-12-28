@@ -1,0 +1,11 @@
+Root strict independent separate imports, Lean 4.19.0 pinned Mathlib, --trust=0. Original CoreShift and ShiftReading donor build first. Three successive actual packets, exit 0, all 22 audited declarations standard axioms only.
+ActualPositiveShellTail 1
+ActualSmoothContractionReading 2
+ActualSmoothedLocalReading 3
+ActualWardRoster 4
+ActualReadAt 4
+ActualMovingNull 3
+ActualMeasurementOrbit 2
+ActualWardCore 2
+ActualWardPairOfSmoothedSupport 1
+Independent scientific source reviews ACCEPT within the actual stated core, raw source support, real charge relations and physical energy/grade identifications. No pre-existing ContinuumSector or cyclicity assumed; physical source bindings remain open.

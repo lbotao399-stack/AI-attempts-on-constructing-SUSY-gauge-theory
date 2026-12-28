@@ -1,0 +1,8 @@
+ActualSpatialQuadratic.lean: 5 declarations checked
+ActualNativeSpatialCutBound.lean: 4 declarations checked
+ActualEffectSpatialDomination.lean: 1 declarations checked
+ActualNativeEffectTrueCut.lean: 2 declarations checked (corrected unused section class, rerun)
+ActualNativeSquareIntegrable.lean: 1 declarations checked
+ActualGraphEffectOrbit.lean: 3 declarations checked
+ActualSmoothedEffectLocalCore.lean: 5 declarations checked
+PASS 21 new actual separate-import trust-zero declarations against 328 previously audited declarations, standard axioms only.

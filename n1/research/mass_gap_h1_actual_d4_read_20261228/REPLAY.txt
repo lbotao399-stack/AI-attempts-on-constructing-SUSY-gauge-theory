@@ -1,0 +1,10 @@
+Root actual independent separate imports, Lean 4.19.0 pinned Mathlib, --trust=0, all 15 audited new declarations EXIT 0 standard axioms only. Actual pinned UndoAverage donor built.
+ActualEffectUniform 2
+ActualPointReadZero 1
+ActualProfileMeasure 2
+ActualNormalizedProfileMeasure 3
+ActualBroadWeightMass 1
+ActualOriginalPointZero 1
+ActualBroadWeightEq15 3
+ActualOriginalEffectTrueCut 2
+Independent mathematical source ACCEPT: exact original native source graph and conditional D4 read, base normalized positive profile scaling.  Native (13)/(15)/(20) physical inputs still needed. No one-sided distribution density or unconditional theorem claimed.
