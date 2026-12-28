@@ -75,6 +75,10 @@ At the logarithmic Wilson coupling [bulk pressure](simple_pressure.md) gives a c
 
 [Large real orbits](higgs_reduction.md) reduces the sign-kernel model to the stabilizer with its remaining charged matter and gives the extra determinant for the original vertex. [Moving-frame BV](higgs_reduction_bv.md) includes the ghost correction and [the residual limits](higgs_reduction_limits.md) separate a free charged sequence from a conditional interacting pure sector. See the [column filter](higgs_filter.py), [fermion and boson checks](check_higgs_reduction.py), [ghost signs](check_higgs_reduction_bv.py) and [rank and corner tests](check_higgs_reduction_limits.py).
 
+[Principal orbits](principal_orbits.md) shows that even the complex principal D-flat points have one compact stabilizer type. Equation (4) separates the gauge law of the original unpinned theory from the full quotient law. [The projected vertex](principal_filter.md) leaves the pure stabilizer law in this limit. See [the implementation](principal_filter.py) and [the complex $SO(5)$ example](check_principal_filter.py).
+
+[Simultaneous removal](higgs_soft.md) treats $s=t^{-1/2}$ and a pinned real orbit $R$ with $R/s\to\infty$, including charged light matter. It compares the full residual measures to order $s/R$. [The BV comparison](higgs_soft_bv.md) keeps the correction to the gauge ghost. [The $SO(4)$ test](check_higgs_soft.py) includes a divergent imaginary displacement with controlled differences.
+
 [Cubic reduction](higgs_cubic.md) includes a growing superpotential Hessian and the three-adjoint example. [The central gauge term](extended_reduction.md) explains the background shift of the gauge-ghost antifield. Check [the mass powers and ghost profiles](check_higgs_cubic.py).
 
 * [Local operator counts](operator_counts.md) separate spin, color, flavor, free field equations and total derivatives. [The SQCD counterterm basis](sqcd_operators.md) gives the complete low-weight neutral scalar list under its stated symmetries and the ambiguity left by D-flat matching.
