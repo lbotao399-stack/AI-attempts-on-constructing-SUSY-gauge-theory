@@ -1,109 +1,162 @@
-"""Ward matrices, source contacts, Proca and massive spin checks."""
+"""Tests of the all-flavor limit on full spin-cut matrices and saturated sources.
+
+Use python3 -I -B -W error check_higgs.py. These are finite background tests.
+"""
 from pathlib import Path
-from runpy import run_path
 import os
+import runpy
 import unittest
 
 os.environ["OPENBLAS_NUM_THREADS"] = "1"
+os.environ["OMP_NUM_THREADS"] = "1"
+os.environ["MKL_NUM_THREADS"] = "1"
+
 import numpy as np
-from scipy.linalg import null_space
 
-ref = run_path(str(Path(__file__).resolve().with_name("higgs.py")))
-gamma, chir, c, eye = (ref[key] for key in ("gamma", "chir", "c", "unit"))
+modules = Path(__file__).resolve().parent
+op = runpy.run_path(str(modules / "overlap.py"))
+sampler = runpy.run_path(str(modules / "mesons.py"))["ScalarLaw"]
+pf, spf, overlap = (op[k] for k in ("log_pfaffian", "source_pfaffian", "overlap"))
+sqcd, spin, charge = (op[k] for k in ("sqcd_matrix", "spin_lift", "C"))
+vol, shape = 16, (2, 2, 2, 2)
 
 
-def close(x, y, tol=1.e-10):
-    np.testing.assert_allclose(x, y, rtol=tol, atol=tol)
+def close(u, v, tol=1.e-10):
+    np.testing.assert_allclose(u, v, rtol=tol, atol=tol)
 
 
-def example():
-    for k, f in [(1, 2), (2, 3), (3, 5)]:
-        yield ref["Vacuum"](*ref["dflat"](k, f))
+def flat(r):
+    return overlap(np.tile(np.eye(r), (vol, 4, 1, 1)), shape)[0]
+
+
+def paired(q, anti):
+    z = np.stack([q+anti.T, (q-anti.T)/1j], axis=1)
+    return z.transpose(2, 1, 0).reshape(-1)/np.sqrt(2)
+
+
+def ratio(read, logdenom):
+    phase, mag = read
+    return phase*np.exp(mag-logdenom)
+
+
+def pairing(d, r):
+    return spin(charge, vol, r) @ d
 
 
 class Higgs(unittest.TestCase):
-    def test_local_ward_and_bv(self):
-        rng = np.random.default_rng(34586)
-        for r in example():
-            p, k = rng.normal(size=(2, 4))
-            eps = np.array([1., 1., 1., -1.])
-            sb = np.diag(np.r_[eps.repeat(r.d), np.ones(2*r.n)])
-            spin = c@gamma[-1]
-            sf = np.kron(np.eye(r.d+r.n), spin)
-            zs = list(eye)+[eye[i]+eye[j] for i, j in ref["planes"]]
-            zs.append(rng.normal(size=4)+1j*rng.normal(size=4))
-            for z in zs:
-                v = z@c@gamma@z
-                u, w, hess = r.susy(p, z)
-                b = r.boson(-p)
-                close(r.boson(p)@r.gauge(p), 0.)
-                close(w@r.gauge(p), 0.)
-                close(w.T@r.spin(-p), b@u)
-                close(w.T@r.spin(k)-b@u,
-                      np.einsum("i,ijk->jk", -1j*(p+k), r.current(p, z)))
-                color = np.einsum("m,mak->ak", v, r.link)
-                close(u@w+1j*(p@v)*np.eye(r.nb), -r.gauge(p)@color)
-                closure = w@u+1j*(p@v)*np.eye(r.nf)
-                close(closure, -hess@r.spin(p))
-                close(-closure@np.linalg.inv(r.spin(p)), hess)
-                close(u@hess, 0.)
-                ur, wr, _ = r.susy(-eps*p, spin@z.conj())
-                close(sb@u, -ur.conj()@sf)
-                close(sf@w, wr.conj()@sb)
+    def test_real_and_complex_orbit_ranks(self):
+        for n in range(2, 6):
+            ts = op["realify"](op["su_generators"](n))
+            for f in range(1, n+2):
+                law = sampler(n, f, vol, seed=2026)
+                z = paired(*law.draw())
+                gens = np.array([np.kron(np.eye(f), t) for t in ts])
+                tangent = (gens @ z).T
+                close(op["moment"](z[None], gens), 0)
+                k = 2*n*f-law.shape
+                self.assertEqual(np.linalg.matrix_rank(tangent), k)
+                real_t = np.vstack([tangent.real, tangent.imag])
+                self.assertEqual(np.linalg.matrix_rank(real_t), k)
+                close((tangent.conj().T @ tangent).imag, 0)
+                # Direct moment derivative in the iT directions.
+                p = (z[:, None] + 1j*tangent).T
+                m = (z[:, None] - 1j*tangent).T
+                diff = (op["moment"](p, gens)-op["moment"](m, gens))/2
+                close(diff, 2*real_t.T @ real_t)
+                if f >= 2:
+                    singular = z.copy()
+                    singular[2*n:] = 0
+                    # Return to a real, D-flat vector on the smaller stratum.
+                    lower = (gens @ singular.real).T
+                    self.assertEqual(np.linalg.matrix_rank(lower), 2*n-1)
 
-    def test_massive_covariance(self):
-        p = np.array([-.74, .41, .25, -.87])
-        p2 = p@p
-        for r in example():
-            d, n, j, h = r.d, r.n, r.j, r.h
-            e, a = np.linalg.eigh(r.mass2)
-            close(h.T@h, r.mass2)
-            close(j.T@h, 0)
-            masses = np.sort(np.linalg.svd(r.mass, compute_uv=False)**2)
-            close(masses, np.r_[np.zeros(n-d), np.repeat(e, 2)])
-            # Compare the complete observation covariance in Landau and unitary gauges.
-            o = np.vstack([y.reshape(-1, r.nb) for y in r.slots(p)])
-            cov = []
-            for constraint in (np.einsum("i,iak->ak", p, r.link), r.j.T@r.scalar):
-                l = null_space(constraint)
-                val = l@np.linalg.inv(l.conj().T@r.boson(p)@l)@l.conj().T
-                cov.append(o@val@o.conj().T)
-            close(*cov)
-            y = r.slots(p)[1]
-            b = (((a.T@j.T)/np.sqrt(e)[:, None])@y).reshape(-1, r.nb)
-            want = (np.kron(eye, np.diag(e/(p2+e)))
-                    + np.kron(np.outer(p, p), np.diag(1/(p2+e))))
-            close(b@val@b.conj().T, want)
+    def test_complex_normal_saturation(self):
+        # Two independent pairs with genuinely non-real tangent space.
+        n, f, k, r, m = 2, 2, 3, 8, 5
+        g = np.array([np.kron(np.eye(f), t) for t in op["realify"](op["su_generators"](n))])
+        z = 4*paired(*sampler(n, f, vol, seed=305).draw())
+        tangent = (g @ z).T
+        frame = np.linalg.qr(tangent, mode="complete")[0]
+        normal = frame[:, k:]
+        self.assertGreater(np.linalg.norm((normal @ normal.conj().T).imag), 0.2)
+        close(op["moment"](z[None], g), 0.)
+        u = np.kron(np.eye(vol), np.kron(np.diag([1, 1, 0, 0]), normal)
+                    + np.kron(np.diag([0, 0, 1, 1]), normal.conj()))
+        dg, dw = flat(k), flat(r)
+        a, b = len(dg), len(dw)
+        phi = np.tile(z, (vol, 1))
+        y = 0.74-0.31j
+        d0 = flat(1)
+        ph0, l0 = pf(pairing(d0, 1))
+        ph1, l1 = pf(pairing(np.eye(len(d0))-d0, 1))
+        close([ph0, ph1], 1.)
+        det = np.linalg.slogdet(tangent.conj().T @ tangent)[1]/2
+        crossing = 4*vol*(k*np.log(abs(y))+det)
+        spectator = m*l0 + 2*k*l1
+        p = np.zeros((2*(a+b), a+b+4*vol*m), complex)
+        p[:a, :a] = np.eye(a)
+        p[2*a:2*a+b, a:a+b] = np.eye(b)
+        p[2*a+b:, a+b:] = u
+        free = sqcd(dg, dw, phi, g, 0, summed=True)
+        # Formula (11), with all original matter coordinates retained.
+        projected = p.T @ free @ p
+        close(pf(projected), (1, spectator))
+        rng = np.random.default_rng(257)
+        rows = rng.standard_normal((2, len(free)))/np.sqrt(len(free))
+        # Remove the L_lambda block, whose insertions have an explicit s^-1.
+        rows[:, a:2*a] = 0
+        expected = ratio(spf(projected, rows @ p), spectator)
+        self.assertGreater(abs(expected), 1.e-4)
+        # Independent full limiting crossing block, without the projection.
+        full = sqcd(dg, dw, phi, g, y, summed=True)
+        full[:2*a, a:2*a] = 0
+        full[a:2*a, :2*a] = 0
+        close(ratio(pf(full), crossing+spectator), 1, 3.e-9)
+        close(ratio(spf(full, rows), crossing+spectator), expected, 3.e-9)
+        # A nonconstant normal offset and finite radius check.
+        directions = rng.normal(size=(vol, m)) + 1j*rng.normal(size=(vol, m))
+        s = 2.e7
+        offset = 0.12*(directions @ normal.T)
+        mat = sqcd(dg, dw, s*phi+offset, g, y, summed=True)
+        mat[a:2*a, :] /= s
+        mat[:, a:2*a] /= s
+        close(ratio(pf(mat), crossing+spectator), 1., 2.e-5)
+        close(ratio(spf(mat, rows), crossing+spectator), expected, 2.e-5)
 
-    def test_reflected_grams(self):
-        for m in (.04, .34, 2.4):
-            for p in (np.zeros(3), np.array([.35, -1.1, .81])):
-                w = np.sqrt(p@p+m*m)
-                proca = np.block([[m*m*np.eye(3)+np.outer(p, p), -1j*w*p[:, None]],
-                                  [1j*w*p[None, :], np.array([[p@p]])]])
-                close(np.linalg.eigvalsh(proca), [0, m*m, m*m, m*m+2*p@p])
-                spin = (c@gamma[-1]@(w*gamma[-1]+1j*ref["slash"](np.r_[p, 0])-m*eye)
-                        @np.linalg.inv(c)/(2*w))
-                close(spin@spin, spin)
-                close(spin.conj().T, spin)
-                close(np.linalg.eigvalsh(spin), [0, 0, 1, 1])
-
-    def test_auxiliary_update(self):
-        for p in [np.array([1., 2., -.5, 1.]), np.full(4, np.pi),
-                  np.array([.003, .001, -.001, 0.])]:
-            k = (1-np.cos(p)).sum()-1
-            omega = np.sqrt(k*k+np.sin(p)@np.sin(p))
-            d = (eye+(k*eye+1j*ref["slash"](np.sin(p)))/omega)/2
-            s = np.linalg.inv(d)-eye
-            for h in (0., .14, 1., 1.2, 7.23):
-                hess = np.block([[d+h*eye, h*eye], [h*eye, (h-1)*eye]])
-                result = np.linalg.inv(hess)
-                inv = np.linalg.inv(eye+h*s)
-                close(result[:4, :4], (1-h)*(eye+s)@inv)
-                close(result[:4, 4:], h*(eye+s)@inv)
-                close(result[4:, 4:], -eye-h*inv)
-                close(result.reshape(2, 4, 2, 4).sum(axis=(0, 2)), s@inv)
+    def test_unbroken_rotations_and_singular_dual(self):
+        # SO(3) with a defining real chiral. H=SO(2) fixes the last coordinate.
+        g = np.array([np.roll(np.roll(np.array([[0., -1., 0.], [1., 0., 0.],
+                                                [0., 0., 0.]]), i, axis=0), i, axis=1)
+                      for i in range(3)])/2
+        # Algebra basis is in the order z, x, y. Reorder to match vector components.
+        g = g[[1, 2, 0]]
+        u = np.tile(np.eye(3), (vol, 4, 1, 1))
+        for mu, theta in enumerate([0.4, -0.37, 0.2, 0.7]):
+            u[:, mu, :2, :2] = [[np.cos(theta), -np.sin(theta)],
+                                 [np.sin(theta), np.cos(theta)]]
+        close(op["adjoint"](u, g), u)
+        d = overlap(u, shape)[0]
+        d2, d1 = overlap(u[:, :, :2, :2], shape)[0], flat(1)
+        pf0 = pf(pairing(d1, 1))
+        pf1 = pf(pairing(np.eye(len(d2))-d2, 2))
+        close([pf0[0], pf1[0]], 1)
+        phi = np.tile([[0., 0., 0.6+0.8j]], (vol, 1))
+        y = 0.3j
+        mat = sqcd(d, d, phi, g, y, summed=True)
+        mask = np.zeros(len(mat), bool)
+        mask[len(d):2*len(d)] = np.tile([True, True, False], 4*vol)
+        mat[mask, :2*len(d)] = 0
+        mat[:2*len(d), mask] = 0
+        expected = 2*(pf0[1]+pf1[1])+8*vol*np.log(abs(y)/2)
+        close(ratio(pf(mat), expected), 1., 2.e-9)
+        # Commuting holonomies can undo the spin cuts on one weight. The Wilson
+        # gap does not then imply invertibility of the matter or dual overlap.
+        u[:, :, :2, :2] = [[0., -1.], [1., 0.]]
+        d2, gap = overlap(u[:, :, :2, :2], shape)
+        self.assertGreater(gap, .99)
+        for dr in (d2, np.eye(len(d2))-d2):
+            self.assertLess(np.min(np.linalg.svd(dr, compute_uv=False)), 1.e-12)
 
 
 if __name__ == "__main__":
-    unittest.main()
+    unittest.main(verbosity=2)
