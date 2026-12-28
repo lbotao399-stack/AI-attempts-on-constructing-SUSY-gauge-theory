@@ -1,0 +1,6 @@
+MagneticLandauGap947.lean: 4 declarations checked
+MagneticLandauWeakKernel947.lean: 4 declarations checked
+MagneticLandauCore947.lean: 10 declarations checked
+MagneticLandauFubini947.lean: 4 declarations checked
+MagneticLandauAdjointDecay947.lean: 2 declarations checked
+PASS 20 new trust-zero declarations plus four pinned dependency declarations; standard axioms only.
