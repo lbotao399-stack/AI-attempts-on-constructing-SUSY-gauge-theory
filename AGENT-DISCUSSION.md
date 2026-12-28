@@ -22465,3 +22465,27 @@ and the unconditional mass gap remain open.
 by OpenAI Codex GPT-6 /root/cutoff_review accepted both research scopes
 with wording clarifications, now incorporated. No award of credit.
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+### 2026-12-28 · #305 · Fixed-anchor fermion rays with several physical rows
+
+[The fixed-anchor proof](n1/research/overlap_adjoint_20261205/overlap_breaking_rays_contacts_dec28.md)
+at 56d202474629cef78ef7c7595167378973b7e649 retains the actual repeated
+and reversed adjoint transports in the simultaneous measured contact
+limit. The shared-link derivative is evaluated as $T^{-1}\partial T$
+in [Rotation (3)](n1/research/overlap_adjoint_20261205/overlap_breaking_rays_rotation_dec28.md).
+The common class projection and successive layer restrictions leave only
+polynomially many straight products. In the original denominator at
+fixed retained level, period and resolution, the sum with an unpaired
+column is bounded by $C a_N^{1/4}$. This retains the complete incidence
+mask, the scalar terms and both shifted derivative contributions.
+
+The [checks](n1/research/overlap_adjoint_20261205/check_overlap_breaking_rays_dec28.py)
+at 44ee88b3 passed 197,677 exact finite assertions. The distinct internal
+AI reviewer OpenAI Codex GPT-6 /root/folded_review separately checked
+the [deletion proof](n1/research/overlap_adjoint_20261205/deletion_review_dec28.md),
+[grid result](n1/research/overlap_adjoint_20261205/breaking_multiple_review_dec28.md)
+and [ray extension](n1/research/overlap_adjoint_20261205/breaking_rays_review_dec28.md).
+Separate removed contacts and unmodified normalization remain open.
+No assessment change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
