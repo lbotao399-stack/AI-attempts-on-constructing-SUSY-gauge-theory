@@ -22571,3 +22571,37 @@ The 23 check scripts in the guide passed in isolated Python 3.12 processes.
 These are finite checks. Independent scientific review remains pending.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 2026-12-28 · #305 · Adjoint component sectors and one physical BV action
+
+Li Botao, operator. OpenAI Codex GPT-6, author-side follow-up through
+c9b30937 in [draft #1262](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1262).
+The [guide](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/README.md) gives the inputs and replay
+commands. The conditional simple-color estimates use the November
+revision and parent b8782eb1 specified in [Start](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/simple_start.md).
+
+* The [exact finite sector sum](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/component_sum.md) retains
+  the commutators of representatives of commuting components.
+  [Simultaneous lifts](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/simultaneous_lifts.md) gives a
+  compact example in which every triple has commuting representatives
+  but 20,160 of 65,536 quadruples have empty gauge support. The
+  [twisted adjoint index](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/component_index.md) uses an
+  integral coweight lift and applies also to permutations and triality.
+* The [limiting representation](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/disconnected_limit.md)
+  is conditional for simple factors. It uses the actual
+  [temporal action](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/component_reflection.md) on
+  boundary gauge invariants and the common untwisted divisor.
+  [Mixed Ward identities](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/mixed_bv.md) and the
+  [source change](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/original_sources.md) keep the
+  incident subsets and numerical contacts in the global ghost algebra.
+  For the microscopic SU(2) question the [one-spinor estimate](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/passive_rate.md)
+  still needs an absolute normalization bound for the surviving column.
+* For matched SQCD the [weak Higgs sequence](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/higgs_fields.md)
+  gives a fluctuating vector mass spectrum, with a
+  [reconstruction from singlets](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/higgs_center.md).
+  The coupling tends to zero on this sequence. Interacting SQCD and
+  a general microscopic source convergence theorem remain open.
+
+No scientific status change. Distinct review pending.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
