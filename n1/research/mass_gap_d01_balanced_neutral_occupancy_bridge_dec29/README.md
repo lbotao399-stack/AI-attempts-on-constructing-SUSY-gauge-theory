@@ -1,0 +1,3 @@
+# Balanced-neutral spectral occupancy: distinct probes and singular fields
+
+Research-only exact finite algebra and conditional original-source bounds. Independent mathematical peer review accepted the three exact notes, including the neutral all-rank paired-angle limit (equal deficiencies, compulsory zero-atom occupancy, continuous undivided positive budgets, and no change of the physical gauge law). The actual higher mixed distinct-probe source moments, nonweak charge-changing source and recurrence, unbalanced saturation and independently labeled pair masks remain open. No score or frozen-clause change.

@@ -1,0 +1,17 @@
+START NativeGWGammaMatrixReality947
+'XuGap.NativeGWActualGammaReality947.actualGamma_jReal' depends on axioms: [propext, Classical.choice, Quot.sound]
+70788b24c403ce7412a740fad5e00c17365f841bd43967a60c04e325030d5315  XuGap/NativeGWGammaMatrixReality947.lean
+START NativeActualEucField947
+'XuGap.NativeActualEucField947.fieldEuc_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeActualEucField947.fieldEuc_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeActualEucField947.fieldEuc_band_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+07be09f24ddef888e4f1d8564dc1623e7e53e1b7c538696e2f216e381c13ab3f  XuGap/NativeActualEucField947.lean
+START NativeGWFieldChirality947
+'XuGap.NativeGWFieldChirality947.fieldEuc_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeGWFieldChirality947.gammaMatrix_fieldEuc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeGWFieldChirality947.actualPlus_fieldEuc_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeGWFieldChirality947.fieldEuc_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeGWFieldChirality947.actualMinus_fieldEuc_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeGWFieldChirality947.actualPlus_hilbert_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeGWFieldChirality947.actualMinus_hilbert_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+19a00becd9774bfca3d41a1189491f1c51a881c2b4731c13b1b426a5c1f42bce  XuGap/NativeGWFieldChirality947.lean

@@ -1,0 +1,3 @@
+# Native exact gamma/Euclidean field/chirality and quantitative sample span
+
+Eleven root trust-zero checked declarations on the actual gamma/Euclidean field/physical chirality and five on the full finite quantitative sampled Gram/span. Independent mathematical source acceptance by the native math and original-source lanes; final root changes to quantitative Gram and span were diagnostic-only (explicit real cast, finite sum, unused context, and Subspace instance import). The rank and residual estimate holds across the entire specified sampled subspace. The actual physical sampler generation, comparator transfer, paired gauge field bound, and original stationary uniform hypotheses are still necessary; no H1/U1 or flagship score change.

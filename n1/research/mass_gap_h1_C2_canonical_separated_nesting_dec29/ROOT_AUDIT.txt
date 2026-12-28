@@ -1,0 +1,15 @@
+START ActualCanonicalSeparatedNested
+'XuGap.actualCanonicalCut_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCanonicalCut_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCanonicalCut_nesting' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCanonicalCut_read_nesting' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCanonicalSeparated_nested' depends on axioms: [propext, Classical.choice, Quot.sound]
+5b33acf5aa85c87dabd557e58406c3e84cea5161b4ebad8e766cb522300df0ed  XuGap/ActualCanonicalSeparatedNested.lean
+START ActualCanonicalSeparatedFamily
+'XuGap.actualCanonicalSeparatedFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualCanonicalSeparatedFamily.nested' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualCanonicalSeparatedFamily.compressed' depends on axioms: [propext, Classical.choice, Quot.sound]
+0581f3950a0bb8473f821fbd4e28590e736dddf60718f5f8132b19d5348030a4  XuGap/ActualCanonicalSeparatedFamily.lean
+START ActualCanonicalSeparatedTerm
+'XuGap.actualCanonicalTerm_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+b2705632ddff81af2ff403276098bd1ee84438338e367543dd5f964d7307a95f  XuGap/ActualCanonicalSeparatedTerm.lean

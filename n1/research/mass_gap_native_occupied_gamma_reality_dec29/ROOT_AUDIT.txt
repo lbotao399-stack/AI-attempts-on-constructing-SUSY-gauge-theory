@@ -1,0 +1,2 @@
+'XuGap.NativeGWActualGammaReality947.actualOccupied_jReal' depends on axioms: [propext, Classical.choice, Quot.sound]
+e86b20bfb4380f664e5c7e6bfe3df76b5a6523340345f5bf41d2f0ee833d3f43  XuGap/NativeGWActualGammaReality947.lean

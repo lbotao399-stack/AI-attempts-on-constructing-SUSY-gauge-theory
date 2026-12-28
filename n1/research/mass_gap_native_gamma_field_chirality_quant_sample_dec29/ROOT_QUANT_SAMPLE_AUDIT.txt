@@ -1,0 +1,14 @@
+START NativeSampleQuantitativeGram947
+'XuGap.NativeSampleQuantitativeGram947.coeff_l1_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSampleQuantitativeGram947.linearCombination_residual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeSampleQuantitativeGram947.gram_column_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+ef4afff160c6a259bff1d10c78c10d6093b723bbd54df29ad4c6f7e93c1bb33e  XuGap/NativeSampleQuantitativeGram947.lean
+'XuGap.NativeGWQuantSampleSpan947.quantitativeGram_independent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeGWQuantSampleSpan947.quantitativeGram_chiral_span' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+d21d7a403a9d393fc271c3d9938107d198cb217e96360beffa2b818fddce428f  XuGap/NativeGWQuantSampleSpan947.lean

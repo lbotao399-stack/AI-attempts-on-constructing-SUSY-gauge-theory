@@ -1,0 +1,23 @@
+START ActualCanonicalSeparatedReadZero
+'XuGap.actualCanonicalDecay_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCanonicalDecay_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCanonicalDecay_sum_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCanonicalDecay_pair_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCanonicalDecay_pair_sum_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCanonicalTerm_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCanonicalReadZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+ca3e105bdda9b27b2cd3183fd077fe6c3988ea23f5ba8b9684d83fbc3fce6ee2  XuGap/ActualCanonicalSeparatedReadZero.lean
+START ActualCanonicalSeparatedPointForm
+'XuGap.actualCanonicalReadCost_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCanonicalReadZero_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCanonicalRead_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCanonicalRead_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCanonicalPointForm' depends on axioms: [propext, Classical.choice, Quot.sound]
+fecb49b776882132ba4faffe5ad13394425dbf151d10782071564df9176e6458  XuGap/ActualCanonicalSeparatedPointForm.lean
+START ActualCanonicalSeparatedReadCut
+'XuGap.actualCanonicalBand_cut_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCanonicalTerm_big' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCanonicalTerms_partial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCanonicalReadZero_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCanonicalReadZero_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+2c14ab12c633435bde664d111da3552d37b890d707bf36dc374618b4bc6f8df1  XuGap/ActualCanonicalSeparatedReadCut.lean

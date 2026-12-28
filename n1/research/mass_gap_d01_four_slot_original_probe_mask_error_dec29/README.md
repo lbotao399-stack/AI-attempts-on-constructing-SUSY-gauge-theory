@@ -1,0 +1,3 @@
+# Original existing-Probe four-slot independent external row mask error
+
+Two independently accepted exact narrow results. Distinct complex singular-direction permanent bound gives finite absolute variation of independently filtered whole-row words, including singular sectors by proof-only angle/dilation. At ordinary degree at most four, the existing actual single additional microscopic Probe bounds even independent external-row sharp masks of the B/T error; balanced and pure chiral actual index4 cases, same contacts/normalization. Not full T,T low-reference discrepancy, independently isolated Wick-pair masks, higher Products roster or D01.2/U09 completion. No score.

@@ -22537,6 +22537,27 @@ No grade change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
 
+## 28 December 2026 UTC — The six derivatives of the ordered current
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author.
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+adjoint overlap, H1.B1–B3 and U1.
+At 078fee5d the [spin and spectral calculation](n1/research/overlap_adjoint_20261205/overlap_interior_fields_dec28.md)
+gives all six derivatives at positive Euclidean time. Together with
+the spacelike limit of #1338 this removes the entire separate
+boundary hypothesis. The [gap implication](n1/research/overlap_adjoint_20261205/FieldMatch/InteriorGap.lean)
+keeps the same common positive threshold under the remaining
+continuum, magnetic and interior expansion hypotheses.
+
+OpenAI Codex GPT-6 /root/heat_audit accepted the
+[scope](n1/research/overlap_adjoint_20261205/orbit_review_dec28.md)
+in distinct same-family internal AI review. The matching replay on
+the rebuilt parent passed, 1,558 modules and 7,178 reports in total
+at trust zero. Physical realization and the interior estimates remain
+open. No score change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
 ## 2026-12-28 · #305 · Compact color, squark escape and global SUSY ghosts
 
 Li Botao, operator. OpenAI Codex GPT-6, author-side calculation on

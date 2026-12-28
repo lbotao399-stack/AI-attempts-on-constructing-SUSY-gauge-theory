@@ -1,0 +1,28 @@
+START NativeCommonResidue947
+'XuGap.NativeCommonResidue947.tail_unbounded' depends on axioms: [propext, Quot.sound]
+'XuGap.NativeCommonResidue947.recurring_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeCommonResidue947.compatible_residue' depends on axioms: [propext]
+'XuGap.NativeCommonResidue947.whole_steps' depends on axioms: [propext, Quot.sound]
+3262208fdaca888582f15c0e79899a4f4597d9d6db70612d5993adf0bd644400  XuGap/NativeCommonResidue947.lean
+START NativeCommonPlateau947
+'XuGap.NativeCommonResidue947.advance_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeCommonResidue947.initial_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+81d9c4c43558f2f097bbaac2191378d93c90a2a3b6a58bed144b682229b86fb9  XuGap/NativeCommonPlateau947.lean
+START NativeCommonCutoffSchedule947
+'XuGap.NativeCommonResidue947.states_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeCommonResidue947.cutoff_original' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeCommonResidue947.cutoff_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeCommonResidue947.cutoff_whole_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeCommonResidue947.next_whole_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeCommonResidue947.same_bare_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+267af4c673389c42773c30f8d12b7137a4fa30cfaef22e99919db3eb02e64814  XuGap/NativeCommonCutoffSchedule947.lean
+START NativeCommonMatchedDepth947
+'XuGap.NativeCommonResidue947.exact_plateau_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeCommonResidue947.exact_cutoff_within' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeCommonResidue947.matched_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeCommonResidue947.cutoff_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeCommonResidue947.cutoff_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeCommonResidue947.completed_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeCommonResidue947.cutoff_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeCommonResidue947.newDepth_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+f9df083d1625ceee5a9ab50dd3f39e5c6a707042e2bfc6a84855d969ad3e96be  XuGap/NativeCommonMatchedDepth947.lean

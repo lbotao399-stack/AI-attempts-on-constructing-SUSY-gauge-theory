@@ -1,0 +1,6 @@
+START ActualSeparatedShapeLimit
+'XuGap.actualSeparatedShapeLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+b6ed81f06d5a8323d07bc6eb30c15d7f33c032ae037cc9f3dde68157ceef1180  XuGap/ActualSeparatedShapeLimit.lean
+START ActualOriginalShapeLimit
+'XuGap.actualOriginalShapeLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+bdf60a3de8abdc50ca5104583fdc6cccd4d35f7f43e2ee7c74fc8ceaa6543d17  XuGap/ActualOriginalShapeLimit.lean

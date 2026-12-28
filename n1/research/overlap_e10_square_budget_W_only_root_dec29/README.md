@@ -1,0 +1,5 @@
+# Original square-budget W-only observed root contacts
+
+Two exact independently reviewed narrow branches: genuine short paths and a private graph reserve for the fixed positive W observer; same-endpoint common-root W-only observations at all widths, including physically long paths with the original width and pin counting. The physically short branch excludes any retained or reference pin; the long branch uses the actual private stretch or actual local-delay windows. Complete mixed original contact rows remain open. Research-only; no E10.2 score change.
+
+**Quantitative erratum (current):** [full even marked minimum and corrected triple rate](../overlap_e10_direct_triple_full_even_erratum_dec29/E10-2-square-budget-direct-triple-full-even-minimum-quantitative-erratum-dec28.md). For the full even p3 projected high use minimum weight 3, and a^(1−epsilon) rather than a^(2−epsilon); all conditions and strictly positive conclusions remain, with the exact long-private-erasure and sparse raw rates unchanged. The original exact notes are retained without modification.

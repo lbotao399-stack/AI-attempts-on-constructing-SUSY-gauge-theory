@@ -1,0 +1,3 @@
+# Actual original Common cutoff arithmetic
+
+Twenty exact Lean declarations separately checked by author and root at trust zero with warnings-as-errors, and independently accepted in the original Common §1(1),(4) scope. A genuine unbounded original admitted set selects nested compatible residues, strict interior cutoff and next plateau thresholds, exact matched depth/whole-step product and same original spacing and bare coefficient; there is no new fit. Primary original Common blob is pinned. The actual primitive selection, half-radius physical continuation, common source/measure and all normalization/schedule estimates remain genuine separate inputs. No U1 or score change.

@@ -1,0 +1,17 @@
+START ActualShapeShiftLocal
+'XuGap.actualShapeShift_original' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualConjugated_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualConjugated_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualShapeShift_adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualShapeShift_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualShapeShift_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+835d83b7736919afa5422ecf6dd283e820bebc6051556e9dc17685196f816756  XuGap/ActualShapeShiftLocal.lean
+START ActualLocalTimeAveragePair
+'XuGap.actualLocalTimeAverage_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+9e5029c37b7839b7e88cf552731d434369e5a09053f3e8e6756da7ecec7c3715  XuGap/ActualLocalTimeAveragePair.lean
+START ActualShapeSeparatedFields
+'XuGap.actualShapeField' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualShapeField_spectral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualShapeField_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualShapeSeparatedFields' depends on axioms: [propext, Classical.choice, Quot.sound]
+8370732460275acaa562db3c478918c9655147bd0b1562d2301a67284605d4d1  XuGap/ActualShapeSeparatedFields.lean

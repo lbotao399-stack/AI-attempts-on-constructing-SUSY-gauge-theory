@@ -1,0 +1,3 @@
+# Projected direct concentrated contact with arbitrary fixed local labels and exact scalar transported complement
+
+Two independently accepted narrow original contact branches. Correct conservative full even minimum 3 for projected p3, actual joined fixed local Eq/ordinary source geometry with proper numerical contacts, and wholly genuine disjoint scalar transported pairs with identity or fixed physical connector in the same original graph. No approximate Table replacement or additional arbitrary unpaired/moving transported label, sparse long mixed case, or full complete original E10 row. See the linked [rate erratum](../overlap_e10_direct_triple_full_even_erratum_dec29/README.md). No score.

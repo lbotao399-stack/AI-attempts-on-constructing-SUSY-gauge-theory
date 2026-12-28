@@ -1,0 +1,30 @@
+START NativePairSiteGram947
+'XuGap.NativePairSiteGram947.siteGram_trace_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativePairSiteGram947.sitePairB_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativePairSiteGram947.siteGram_product_trace_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+f3ccf411f4072d0b9d2cba55c4a2c61a276db2c22703cbccfbb30b0d8a371d03  XuGap/NativePairSiteGram947.lean
+START NativeActualPairSiteKernel947
+'XuGap.NativeActualPairSiteKernel947.actualSitePair_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeActualPairSiteKernel947.actualSitePair_nonnegative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeActualPairSiteKernel947.actualSitePair_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeActualPairSiteKernel947.actualSitePair_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+fe9bce1687c304b9d4bc8af35dd9d370f2b0b8a0911843d92bb1357c108e3c13  XuGap/NativeActualPairSiteKernel947.lean
+START NativeGWPairedBasisRank947
+'XuGap.NativeGWPairedBasisRank947.pairedColumn_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeGWPairedBasisRank947.pairedColumn_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeGWPairedBasisRank947.goodPairs_finrank' depends on axioms: [propext, Classical.choice, Quot.sound]
+d79ab24221a31004a0f1f70caa1d7bb6976c6cbb70a633ec755a0627672c08c5  XuGap/NativeGWPairedBasisRank947.lean
+START NativePairSafeMass947
+'XuGap.NativePairSafeMass947.safe_mass_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+f87831ac05e3c1cb9078a66716d5a797ae5fdeaeab505938a5a41f10962ec8e4  XuGap/NativePairSafeMass947.lean
+START NativePairTorusCount947
+'XuGap.NativePairTorusCount947.valInterval_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativePairTorusCount947.cyclicNear_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativePairTorusCount947.cyclicHalf_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativePairTorusCount947.allCoord_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativePairTorusCount947.oneCoord_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativePairTorusCount947.badDifferences_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativePairTorusCount947.badPair_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+b7539dead39bb7f94e72d2301eb9775dbc04fb8cf46912710393e2e2add6a54a  XuGap/NativePairTorusCount947.lean
