@@ -1,0 +1,24 @@
+START ActualNativeSpinColorLift
+'XuGap.ActualNativeSpinColorLift.colorLift_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeSpinColorLift.colorLift_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeSpinColorLift.colorLift_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeSpinColorLift.colorLift_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeSpinColorLift.colorLift_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeSpinColorLift.spinLiftLinear_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeSpinColorLift.spinLift_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeSpinColorLift.spinLift_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeSpinColorLift.spinLift_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeSpinColorLift.spinLift_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeSpinColorLift.spinLift_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeSpinColorLift.spinLift_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeSpinColorLift.spinLift_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeSpinColorLift.colorLift_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeSpinColorLift.spin_color_commute' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS b9ef686661ba6e53509c498cc589d9d33277d0d50c87d7b3e0550ef0682b7988  XuGap/ActualNativeSpinColorLift.lean
+START ActualNativeColorNorm
+'XuGap.ActualNativeColorNorm.colorLift_difference_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeColorNorm.colorOp_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeColorNorm.colorLift_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeColorNorm.spinColumn_norm_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeColorNorm.colorLift_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 249d2caa8bd321f9060592cb3c5f0cbf43e5db5dd5e57d468a69f2df19ea9c01  XuGap/ActualNativeColorNorm.lean

@@ -1,0 +1,5 @@
+Frozen note SHA256 8b49371c813c76ae289e88ccdfa9b3092b217eb0b0aa96d00506b9bbd8914dfc
+Frozen checker SHA256 1a10f47889f76bcd283d5ca60642399473c0c07a42fe5f10e5778082b86a34e5
+Independent peer scope: ACCEPT sections 1–7 and exact independent replay; not a closed physical coefficient.
+Root independent replay:
+PASS 174 order-averaged affine paths; 3456 rooted bond means; 864 oriented loop first jets.

@@ -1,0 +1,51 @@
+START ActualNativeGamma5
+'XuGap.ActualNativeBandInvolution.gamma5_explicit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeBandInvolution.gamma5_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeBandInvolution.gamma5_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeBandInvolution.gamma5_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeBandInvolution.gamma5_anti' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeBandInvolution.gamma5_norm_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS b21f844515d0b7889b597b28717dceda6bcafc2c8517516a011906b6cc02ee34  XuGap/ActualNativeGamma5.lean
+START ActualNativeBandInvolution
+'XuGap.ActualNativeBandInvolution.gamma5_slash_anti' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeBandInvolution.signGraph_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeBandInvolution.signGraph_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeBandInvolution.realBandSign_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeBandInvolution.realBandSign_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeBandInvolution.realBandSign_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeBandInvolution.realBandSign_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 0003bab061cacaa35443bf67cb3e8d738018915813386e9787aa47e24bbc392e  XuGap/ActualNativeBandInvolution.lean
+'XuGap.ActualNativeBandSignHaar.gamma5_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeBandSignHaar.signHaar_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeBandSignHaar.centered_torus_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeBandSignHaar.Q_entry_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeBandSignHaar.Q_entry_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeBandSignHaar.signHaar_involution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeBandSignHaar.Q_entry_convolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+START ActualNativeBandSignConvolution
+'XuGap.ActualNativeBandSignConvolution.QOp_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeBandSignConvolution.QOp_norm_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeBandSignConvolution.QOp_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeBandSignConvolution.QOp_weighted_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeBandSignConvolution.QOp_product_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeBandSignConvolution.QOp_convolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS cabbbd24fe4dd2542fd50bcc8258e75fed8c09d8fb8a17a3d5fe36671fbc1b9b  XuGap/ActualNativeBandSignConvolution.lean
+START ActualNativeBandQHermitian
+'XuGap.ActualNativeBandQHermitian.realBandSign_entry_hermitian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualNativeBandQHermitian.signHaar_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeBandQHermitian.signHaar_coeff_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 632a65100c1d45135b07adb7e224e7fe50952033ee199525df34562143351fa0  XuGap/ActualNativeBandQHermitian.lean
+START ActualNativeBandSignWeight
+'XuGap.ActualNativeBandSignConvolution.QOp_weighted_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS db09477a5550b8b31980fcdf9798dd4f4424d448b01a3800365e2ff1196ee384  XuGap/ActualNativeBandSignWeight.lean
+START NativeBandNegation947
+'XuGap.NativeBandNegation947.alias_mem_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeBandNegation947.aliasArg_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeBandNegation947.boxFactor_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeBandNegation947.boxProduct_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeBandNegation947.wilson_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeBandNegation947.graphTerm_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeBandNegation947.smoothBandWidth_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 99c95147e043187ee5048d0abb516bfe0adc0d9790830a914c5b8dae361b2a67  XuGap/NativeBandNegation947.lean

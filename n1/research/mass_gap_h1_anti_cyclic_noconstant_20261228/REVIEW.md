@@ -1,0 +1,1 @@
+Independent 944ward_math exact source ACCEPT all twelve modules (36 public reports), conditional on stated original cyclic, local word, PointForm/compression, Ward and graph hypotheses. Root independently compiled exact frozen files with actual separate imports at trust zero, all standard allowed axioms. Exact prior/base closure verified. No complete original C1, D5 or H1 claim.

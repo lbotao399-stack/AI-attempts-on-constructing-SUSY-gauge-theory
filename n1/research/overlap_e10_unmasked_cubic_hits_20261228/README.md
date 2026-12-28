@@ -1,0 +1,3 @@
+# Original unmasked cubic: two narrow multiple-hit slices
+
+Independent 944math mathematical scope ACCEPT: the isolated fully consumed triple with original bounded fine coefficients has O(g) full-history TV via actual finite-range sign-series derivative; the isolated two-hit same six-run pair admits private arc cancellation or the residual local odd primitive. Both assume the retained complementary coefficient has the stated bounded norm, not arbitrary active raw/physical sources. These are precise partial results on the designated multiple-hit remainder in #1218. No full E10 criterion or score.

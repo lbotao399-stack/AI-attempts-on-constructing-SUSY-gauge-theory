@@ -1,0 +1,73 @@
+START ActualRefinedOddBand
+'XuGap.OddBand.spatial_refined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.OddBand.box_refined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualProjectedOdd_box_refined' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 7390d025ab582f46073e4428f389dd1a88fc21e61cca330f293cf42cea2ea8f8  XuGap/ActualRefinedOddBand.lean
+START ActualGeneralOddPair
+'XuGap.actualOddPair_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualGeneralOddBand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualGeneralOddBand_refined' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS a87f8f0509dc558d2e16d758f3953f5824fdbc6b48de069e1e15a62e2d63dcea  XuGap/ActualGeneralOddPair.lean
+START ActualContinuousScalarCommute
+'XuGap.actualContinuousScalar_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualContinuousScalarRead_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualContinuousScalar_commute' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 2e45a653f7304e71e89f1a89367408c93b399dda1a95ad7c6fd7b46104fb95d4  XuGap/ActualContinuousScalarCommute.lean
+START ActualScalarIntervalCommute
+'XuGap.actualScalarIntervalTest_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualScalarInterval_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualScalarInterval_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualScalarInterval_commute' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS cc3a03e8d21d12fcd119e44c9ebacc4d5060f3532f2b4df70d39a4ec4a12af2d  XuGap/ActualScalarIntervalCommute.lean
+START ActualOriginalChargeInterval
+'XuGap.actualOriginalMomentum_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualBoundedOriginalCharge_commMomentum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCutCoord_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCutCoord_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualBoundedOriginalCharge_commInterval' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 5e51d193b39056788c13f9f04ebd38dd6ae5538877f8a83ff2cb12e6cb2b4277  XuGap/ActualOriginalChargeInterval.lean
+START ActualTransverseCrop
+'XuGap.actualTransverseCrop_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualTransverseCrop_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualTransverseCrop_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualTransverseCrop_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualTransverseCrop_contract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualTransverseCrop_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS b752207f7ec7bebe73205e05a0bd1427e1b655a75587961e6fb56e1f1580c774  XuGap/ActualTransverseCrop.lean
+START ActualOriginalRealChargeCrop
+'XuGap.actualBoundedOriginalCharge_commCut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualBoundedOriginalCharge_commCrop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualBoundedOriginalCharge_commMove' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualRealCut_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualRealCut_commCrop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualRealCut_commMove' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 409a347739734440c25752ce9a6088da1e9eee2c1e813a98e50d8c7981efd144  XuGap/ActualOriginalRealChargeCrop.lean
+START ActualNarrowShellSum
+'XuGap.actualNarrowShellCost_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualShrinking_sqrt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualHalfGeom_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualNarrowShellCost_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualNarrowShellCost_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualNarrowShellCost_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS ce0d3c9bcff88115d9aa66722277d9d73aaceda91b12e4e37de0ec127301a177  XuGap/ActualNarrowShellSum.lean
+START ActualCroppedCenteredSum
+'XuGap.actualSpectralRead_commMove' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualSpectralRead_commBandWave' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCropped_moving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCropped_shellRead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCropped_centered_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCropped_centered_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS b530c56075e8c0f3750e2fec2acd34fa5c6d02f340fbb5737da6fb96ea3194a4  XuGap/ActualCroppedCenteredSum.lean
+START ActualCroppedEvenShell
+'XuGap.actualBandAct_sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCroppedBandAct_moving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualNarrowVolume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCropped_evenShell' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 18a0ebf22ccbe26e95efc3191bc6679286ce17dc1cad640b19edd6760f4a6c2b  XuGap/ActualCroppedEvenShell.lean
+START ActualTransverseEvenCenter
+'XuGap.actualCroppedOddBox_fromFull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCropped_centerRings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualTransverse_centered' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 7d635aa3df338c731b2e06b6c41e5d0792ab773d5046a7635bd76d7361ea0be4  XuGap/ActualTransverseEvenCenter.lean
+'XuGap.actualTransverse_centered_originalWard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualTransverse_centered_fromOriginalCentered' depends on axioms: [propext, Classical.choice, Quot.sound]

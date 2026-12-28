@@ -1,0 +1,45 @@
+START NativeReflectedDeck947
+'XuGap.NativeReflectedDeck947.reduce_representative' depends on axioms: [propext, Quot.sound]
+'XuGap.NativeReflectedDeck947.lifted_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeReflectedDeck947.deck_reflect_nonaxis' depends on axioms: [propext]
+'XuGap.NativeReflectedDeck947.deck_gamma_reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeReflectedDeck947.representative_nonaxis' depends on axioms: [propext, Quot.sound]
+'XuGap.NativeReflectedDeck947.deck_representative_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeReflectedDeck947.reflected_representative_gamma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeReflectedDeck947.reflected_representative_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 5666d3780bb74b6450899e6883e56b35b6906c7479878da78357c0267d481b07  XuGap/NativeReflectedDeck947.lean
+START NativeActualDeckFrame947
+'XuGap.NativeActualDeckFrame947.gridVec_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeActualDeckFrame947.gridVec_reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeActualDeckFrame947.reduce_deck_shift' depends on axioms: [propext, Quot.sound]
+'XuGap.NativeActualDeckFrame947.deck_shift' depends on axioms: [propext, Quot.sound]
+'XuGap.NativeActualDeckFrame947.gridVec_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeActualDeckFrame947.actualDeckFrame_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeActualDeckFrame947.actualDeckFrameR_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 5a751083e6fe4e8abfd66fbdb50498cf3e358b129a2a21b1c21c420fa9a6264a  XuGap/NativeActualDeckFrame947.lean
+START NativeReflectedPeriodizedEdge947
+'XuGap.NativeReflectedPeriodizedEdge947.reflected_endpoint_gamma' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeReflectedPeriodizedEdge947.periodizedBackLink_reflect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS b323bb250bd90bb3ba4ca3228f0f04c4de5c6104633a69631da5aba869550ae4  XuGap/NativeReflectedPeriodizedEdge947.lean
+START NativeActualReflectedBackLink947
+'XuGap.NativeActualReflectedBackLink947.pstep_reflect_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeActualReflectedBackLink947.pstep_reflect_axis2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeActualReflectedBackLink947.reflAlias_neg_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeActualReflectedBackLink947.gridVec_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeActualReflectedBackLink947.forwardLift_twist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeActualReflectedBackLink947.forwardLift_reflect_same' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeActualReflectedBackLink947.forwardLift_reflect_axis2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeActualReflectedBackLink947.backLift_twist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeActualReflectedBackLink947.backLift_reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeActualReflectedBackLink947.actual_periodized_back_reflect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS 998cf73f6d67c8b8945e6e781caa39e62f3f41a2a99479db0df00ba30b493940  XuGap/NativeActualReflectedBackLink947.lean

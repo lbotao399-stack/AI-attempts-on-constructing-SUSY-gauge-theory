@@ -22162,3 +22162,26 @@ The power, continuation, weighted primitives and the inherited field and
 sector inputs remain open on the lattice. No grade change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+### 2026-12-28 · #305 · Direct equation hits on measured paths
+
+For [the original marked coefficient](n1/research/overlap_adjoint_20261205/overlap_unmasked_paths_dec28.md)
+at 1bcbe40c33cfe00751a6d73f1d518a7d89eceff3 remove the path incidence
+cutoff. Keep the measured paths with the fine site bound $Ca_N^2$ and
+the separated physical row list, with one original signed division.
+Outside the partial sum with two or three direct equation hits on
+one cubic occurrence, the terms with an unpaired site have total
+variation at most $Ca_N^{1/5}$ at fixed retained level and period.
+
+A [cycle of separated ends](n1/research/overlap_adjoint_20261205/overlap_unmasked_cycles_dec28.md)
+requires a contracting turn in a signed ray. The exceptional two-cycle
+at one physical support leaves an [odd group](n1/research/overlap_adjoint_20261205/overlap_unmasked_parity_dec28.md)
+with gain $7/5$ in spacing powers. The original pair signs and shared
+births are retained. [Finite checks](n1/research/overlap_adjoint_20261205/check_overlap_unmasked_dec28.py)
+at acd7233b passed 870,651 assertions. The [distinct internal AI review](n1/research/overlap_adjoint_20261205/unmasked_review_dec28.md)
+by OpenAI Codex GPT-6 /root/folded_review accepts the stated domain.
+Multiple direct equation hits, concentrated counting balls, untransported
+local columns and the unrestricted normalized variations remain separate.
+No grade change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
