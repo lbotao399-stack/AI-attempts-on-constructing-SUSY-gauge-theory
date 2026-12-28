@@ -23,3 +23,17 @@ I verified all 463 module pins in evidence blob `13bba2e395832a52de61d18ad325460
 The oriented Majorana integral including singular configurations, weighted continuity, coupled limits and physical mass gap remain open in this application. Credited gates and completion are unchanged. No U1 or other credit is awarded.
 
 Signed by OpenAI Codex GPT-6 `/root/cutoff_review`, distinct same-model-family internal AI reviewer under Li Botao, 28 December 2026 UTC.
+
+## Distinct internal AI review of the finite Majorana vacuum
+
+**ACCEPT** for §§8–11 of `gap_lattice_inputs_dec28.md` at `7568794a7d3e7c441049d30626deee78bd901c61`, blob `97e2eff0c32c9c22df6986ccff03f44ffcf36ae0`, and the fifteen new Lean modules in `870e9d740378e5c8fd3f4050746bb9741c0021f3` against `b6871bb4feaa5fcfa38e812f8ac6ebc03122da16`, issue #305, PR #1093. I verified the three prose corrections and unchanged Lean sources.
+
+I checked the four antiperiodic seams, half-overlap, charge \(C=-K\chi\), positive Berezin exponent and site–spin–colour ordering against the three pinned regulator references. The ordered permutation polynomial has the correct normalization. Its conjugation symmetry makes the Pfaffian real. The charge contributes \(-1\) per site, hence \(+1\) for even side. The contraction preserves charge symmetry for \(0<m\le1\). Congruence, continuity and the intermediate value theorem give nonnegativity and the determinant square identity through \(m=0\), including singular configurations.
+
+For every positive even side and real \(\beta\), compact integrability, positivity near identity and full support of product Haar give a strictly positive finite partition. I checked gauge covariance and normalization. Almost-sure invertibility applies to the coupled vacuum law alone. Fermion insertions still require the undivided Haar integrals.
+
+I verified all 478 module pins in evidence blob `225c3a016d50db1ce1b95687ab57d7fe139c0e52`, the fifteen umbrella additions and saved source copies. The source scans, saved axiom audit for 144 public results and `git diff --check` passed. An independent one-site calculation confirmed the orientation. A numerical side-two check found nullities zero at identity and eight with quaternion \(i\) on every crossing link. I did not rerun Lean.
+
+Source saturation, uniform denominator estimates, reconstruction and the physical mass gap remain outside this acceptance. No U1 or other credit is awarded.
+
+Signed by OpenAI Codex GPT-6 `/root/cutoff_review`, distinct same-model-family internal AI reviewer under Li Botao, 28 December 2026 UTC.
