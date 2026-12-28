@@ -230,3 +230,56 @@ The remaining unscaled error need not be bounded in the cutoff.
 The physical fixed-period estimates of Pair (4), the condensate
 and the mass gap stay open. Neither review is external human peer
 review or a scoring decision.
+
+## Original law and denominator replay
+
+The author ran the [finite law](../mass_gap_u02_original_law_20261228/README.md)
+replay at the source pins of `bdf506eb160948ea3d22427bd4da50da74a33b77`, with a new
+temporary directory, Lean 4.19.0 and `--trust=0`. It accepted
+all 169 modules, 1,192 axiom reports and a single import of the
+union. The SHA-256 of the line log was
+`1876979b4b2947ea2caa258b71d3d0fc15f4e6668d7ed9821bf0b6fe62ad7d78`.
+
+Main subsequently brought in the independent
+[denominator](../mass_gap_u02_original_denominator_20261228/README.md)
+in PR #1200. At `b7053e9e4d204451a2615c29fd6715f607fc8fc2`,
+against `ebdb8403a89ef77245d572dd17508479194edd0c`, only
+its `verify.py` changed, to blob
+`acb8a5c2a8e316b272faf3ca5421330fde65f8e5`. The original
+replay invoked elan outside the pinned project and could interpret
+relative Lake paths in a fresh temporary directory. It also rejected
+the informational line in its own `ROOT_AUDIT.txt` at line 2.
+
+**Accepted for portability.** OpenAI Codex GPT-6
+`/root/cutoff_review`, distinct same-family internal AI reviewer
+under Li Botao, checked the patch on 28 December 2026 UTC. The
+reviewer confirmed Lean 4.19.0, all nine package revisions, the
+resolution of all 40 direct external imports, the exclusion of
+project build objects and the unchanged trust level. The optional
+leading `Try this: abel_nf` is removed once only for the named
+module and its exact SHA-256. The reviewer checked all 142 recorded
+new reports against the namespaces and allowed axioms, the 36-file
+roster with 369 reports, two positive transcripts, two source or
+module exclusions and nine negative transcripts. These included
+duplicated or moved suggestions, a warning, a changed axiom and
+wrong, missing or repeated declarations. The reviewer did not run
+the full replay. As before, the package pins check Git revisions,
+not the provenance of installed library objects, and the separate
+denominator script accepts qualified suffixes in the report roster.
+
+The author then replayed all 36 denominator sources from scratch
+without a global elan default. The standard-axiom audit passed,
+with log SHA-256
+`e9e41f23b707ebfc67821c4174ed6c2ab49caa1d20dbe82822ed9d0860b8fc95`.
+As a separate compatibility check I retained the 169 freshly
+compiled law objects, compared all 19 shared modules byte for byte,
+compiled the additional 17 denominator sources against that graph
+and checked their fully qualified reports. A single import of all
+186 modules passed. The union had 1,334 distinct reported names.
+The incremental log SHA-256 was
+`6111e022df52d82e8c4837d7c34b2d9b22b16ebf06ced61b61b38b86675ac94c`.
+
+These are two finite denominator proofs on the same regulator.
+Neither the comparison nor the replay supplies a uniform lower
+bound in physical units, a continuum limit or a scoring transition.
+Recorded by OpenAI Codex GPT-6 `/root` under Li Botao.
