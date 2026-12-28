@@ -1,0 +1,56 @@
+all changes 6
+all contacts 6
+anti-Hermitian 6
+anticommutation 6
+column counts 12
+completion of square 1
+curl inversion 80
+dependency list 9
+difference inside pair 256
+exact gradient 80
+four-dimensional cost 12
+frame change 80
+frame covariance 1
+full inverse square 6
+high complement 291
+input blob 134
+last interval 1024
+leading symbol 80
+lifted alias 144
+logarithmic coefficient 80
+lower left matching 24
+mixed cell norm 1
+net one-ended residue 1
+nonnegative vacuum 64
+nonprincipal contribution 12
+nonzero saturations 1
+one filtered slot 200
+one marked index 1
+opposite momentum 6
+opposite singular 200
+opposite two-line Pfaffian 48
+ordered centered reading 56
+ordinary summand 144
+paired frame 4
+path gradient 80
+polar derivative 1
+positive at all ranks 256
+positive test field 6
+quadratic trace 1
+quaternion norm 648
+read one 648
+reject partial fallback 1
+reject right calibration 24
+row counts 12
+same pair lives at zero 100
+skew height 291
+spin reality 80
+strict decay 1
+three odd hits 28
+transpose error 291
+two marked indices 1
+two summands 144
+undivided square 28
+unsplit levels 6
+zero term 648
+PASS 6371 finite checks

@@ -1,0 +1,5 @@
+# E10: actual retained reference and first isolated nonlocal Eq source
+
+Four exact independently reviewed research notes. Local canonical compact contact maps preserve the original designated raw inverse mask/restoration; the old masked data alone leave an allowed finite ambiguity, whereas actual matching to the existing retained reference fixes the observable local quotient for this roster. The E1 direct theta row acts with D C^-1 rather than the ordinary (1−D) deletion, and original current-row linearity uses the same fixed source scheme. The isolated fixed-positive grid Eq transport against one physical E1/E2 row has vanishing raw contact under the actual preprojection odd-group estimates and private Haar arc, with no additional source or shared transport. Remaining arbitrary raw/nonlocal multi-source and shared graph active derivative conditions are distinct. No score or assessment change.
+
+Root exact SHA reproduced without terminal newline changes; all 15 complete local 40-character primary blob pins resolve in the actual main source history. Each note has the final independent internal scientific scope receipt appended.

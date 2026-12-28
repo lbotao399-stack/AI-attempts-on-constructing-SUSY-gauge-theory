@@ -36,6 +36,8 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/continuum_20261123`](continuum_20261123) | 28 | The four-dimensional N=1 SU(2) continuum problem | #4 |
 | [`n1/research/continuum_20261124`](continuum_20261124) | 14 | Positive transfer and gauge-background locality |  |
 | [`n1/research/critical_closure_20261125`](critical_closure_20261125) | 22 | Critical Wilson blocking: stronger reference gaps and exact mass precision | #73 |
+| [`n1/research/e10_actual_reference_isolated_tree_eq_20261228`](e10_actual_reference_isolated_tree_eq_20261228) | 6 | E10: actual retained reference and first isolated nonlocal Eq source |  |
+| [`n1/research/e10_local_polynomial_typed_contact_recursion_20261228`](e10_local_polynomial_typed_contact_recursion_20261228) | 9 | E10: canonical one-local equation / physical velocity source recursion |  |
 | [`n1/research/flat_compact_gauge_response`](flat_compact_gauge_response) | 7 | Twenty curvature responses of the whole compact Wilson step at the flat field | #44 |
 | [`n1/research/intrinsic_covariance_20261125`](intrinsic_covariance_20261125) | 16 | Intrinsic linear covariance and complete local mass sources |  |
 | [`n1/research/joint60_20261209`](joint60_20261209) | 12 | Complete Wilson defect and separated overlap Wick excess |  |
@@ -55,6 +57,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_h1_C2_actual_fixed_center_graph_estimators_20261228`](mass_gap_h1_C2_actual_fixed_center_graph_estimators_20261228) | 25 | Actual fixed center local graph and source estimates |  |
 | [`n1/research/mass_gap_h1_C2_actual_longitudinal_boost_orbit_20261228`](mass_gap_h1_C2_actual_longitudinal_boost_orbit_20261228) | 9 | Actual longitudinal boost orbit and physical point-time translation |  |
 | [`n1/research/mass_gap_h1_C2_actual_point_uniform_powers_20261228`](mass_gap_h1_C2_actual_point_uniform_powers_20261228) | 17 | Actual boost point matrices and uniform longitudinal estimates |  |
+| [`n1/research/mass_gap_h1_C2_actual_rH_dilation_weighted_point_20261228`](mass_gap_h1_C2_actual_rH_dilation_weighted_point_20261228) | 15 | Actual rH dilation and weighted physical point source realization |  |
 | [`n1/research/mass_gap_h1_C2_actual_time_odd_refined_limit_20261228`](mass_gap_h1_C2_actual_time_odd_refined_limit_20261228) | 18 | Actual time-only odd refined Eq4 limit from original compact smears |  |
 | [`n1/research/mass_gap_h1_C2_actual_time_only_map_20261228`](mass_gap_h1_C2_actual_time_only_map_20261228) | 8 | Actual time-only point map |  |
 | [`n1/research/mass_gap_h1_C2_actual_time_spatial_mollifier_20261228`](mass_gap_h1_C2_actual_time_spatial_mollifier_20261228) | 10 | Actual time-only point spatial mollifier strong convergence |  |
@@ -104,6 +107,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_magnetic_theta_20261228`](mass_gap_magnetic_theta_20261228) | 8 | Magnetic theta reconstruction and two-axis relative gap in Lean |  |
 | [`n1/research/mass_gap_magnetic_two_plane_20261228`](mass_gap_magnetic_two_plane_20261228) | 10 | Actual smooth magnetic two-plane gap (original Haar rectangle) |  |
 | [`n1/research/mass_gap_magnetic_weak_core_20261228`](mass_gap_magnetic_weak_core_20261228) | 7 | Magnetic weak Gaussian kernel and maximal annihilator gap |  |
+| [`n1/research/mass_gap_native_actual_OCCC_patch_rank_and_color_moments_20261228`](mass_gap_native_actual_OCCC_patch_rank_and_color_moments_20261228) | 11 | Native GW actual occupied comparison, patch energy and color moments |  |
 | [`n1/research/mass_gap_native_actual_donor_chord_patch_triangle_20261228`](mass_gap_native_actual_donor_chord_patch_triangle_20261228) | 6 | Actual fundamental two-link donor chord and patch energy triangle |  |
 | [`n1/research/mass_gap_native_actual_field_apply_energy_uniform_threshold_20261228`](mass_gap_native_actual_field_apply_energy_uniform_threshold_20261228) | 10 | Actual native band operator on the raw physical field, energy and uniform threshold |  |
 | [`n1/research/mass_gap_native_actual_half_overlap_stationary_graph_20261228`](mass_gap_native_actual_half_overlap_stationary_graph_20261228) | 11 | Actual native half-overlap and stationary graph bound |  |
@@ -184,7 +188,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/october_route_20261125/w8_scope_decision`](october_route_20261125/w8_scope_decision) | 6 | W8: Scope Decision on `B08`, `B09`, `B10`, and `C14`–`C18` for `Route W-Oct` (`#122`) | #181 |
 | [`n1/research/october_ym_majorana_20261124`](october_ym_majorana_20261124) | 14 | Wilson B08: Opposite frequency-filtered Ward signs at the physical cut | #53 |
 | [`n1/research/openai_november_reproduction_20261201`](openai_november_reproduction_20261201) | 37 | Adjoint overlap C01: all-admitted gap for the actual first physical blocking |  |
-| [`n1/research/overlap_adjoint_20261205`](overlap_adjoint_20261205) | 5337 | Adjoint overlap: a complete positive finite Majorana measure and its remaining massless suppliers |  |
+| [`n1/research/overlap_adjoint_20261205`](overlap_adjoint_20261205) | 5457 | Adjoint overlap: a complete positive finite Majorana measure and its remaining massless suppliers |  |
 | [`n1/research/overlap_d01_2_opposite_weyl_20261226`](overlap_d01_2_opposite_weyl_20261226) | 51 | Opposite-Weyl low windows on the fitted massless family |  |
 | [`n1/research/overlap_d11_nonexact_center_flux_20261226`](overlap_d11_nonexact_center_flux_20261226) | 39 | Nonexact center flux in the four-sign adjoint overlap measure |  |
 | [`n1/research/overlap_e10_all_finite_local_passive_extension_20261228`](overlap_e10_all_finite_local_passive_extension_20261228) | 3 | All fixed finite local physical polynomial collision lists |  |

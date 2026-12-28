@@ -4,8 +4,11 @@ import TraceProbe
 # Gap implication with no separate pointwise remainder assumptions
 
 Only after obtaining the two finite probe lists do we need one system
-of angular and radial primitives for their union. In particular there
-is no uniform constant over all possible finite sphere covers.
+of angular and radial primitives for their union. The reflected
+comparison and the angular trace can be chosen separately at each probe.
+The reflected case derives growth for the actual subtraction. A single
+fixed reflected integral may be used with no decay rate. No uniform
+constant over all possible finite sphere covers is required.
 -/
 noncomputable section
 open Filter Topology MeasureTheory Asymptotics Set
@@ -158,7 +161,7 @@ theorem gap_of_trace_fields (g : Generators m) (Ψ : PointFamily m Λ) (q : Char
   let U := fun z w e => cut w e (X z w)
   let V' := fun z w e => cut w e (Y₁ z w)
   have evaluate := fun I (p : Probe I) =>
-    trace_probe A₁ M g Ψ q loc eq M₀ tensor charge cap scalar k hn invar encode split
+    trace_probe A₁ M g Ψ q loc cyclic eq M₀ tensor charge cap scalar k hn invar encode split
       fields T unit mul strong spin A E T₀ W J D₀ K fp cut X Y₁ nz p
   obtain ⟨d,hd,zero,hp,hr,spec⟩ := finish (fieldRotations M₀ tensor)
     (same_rotations eq (rotations M₀ tensor)) v nz (fields.probes φ one v)

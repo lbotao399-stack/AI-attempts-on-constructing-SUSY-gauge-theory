@@ -1,0 +1,46 @@
+adjacent pins  7
+bordered original  11264
+candidate congruence  27
+complementary assignments  512
+compulsory factor and all contacts  88
+dependency blob  124
+independent low exponential  528
+kernel projector  64
+last projected argument  455
+near path power  1
+next subresidue  27
+nonlinear spare power  12
+nonvacuous examples  8
+odd or even growth  7
+one odd insertion  128
+ordered low complements  528
+orthogonal last argument  320
+paired kernel  64
+positive complete reading  1216
+raw sharp projected borderline  182
+recombine by high degree  182
+restore high  528
+same sharp all coefficients  182
+scalar charge  7
+shared birth  88
+single-draw square root  128
+skew sea  64
+spin intertwining  64
+summed scalar power  1
+uncut repeated rows  144
+unmarked line square  64
+weighted height bound  320
+whole-space skew  455
+witness  1 high pairs  252
+witness  2 high pairs  120
+witness  common sharp degree 0  63
+witness  common sharp degree 1  46
+witness  common sharp degree 2  36
+witness  common sharp degree 3  26
+witness  common sharp degree 4  11
+witness  degenerate mixed spaces  2
+witness  incident contact on kernel  2076
+witness  joint sum on kernel  224
+witness  labeled repeated rows  57
+witness  positive height beside saturated word  64
+PASS  17789 checks in 33 groups

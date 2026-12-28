@@ -46,6 +46,7 @@ variable {G₁ E₁ F₁ Y₂ I₁ J₁ : Type} [Group G₁] [MeasurableSpace G�
 
 theorem trace_probe (g : Generators m) (Ψ : PointFamily m Λ) (q : Charges g Ψ.grade)
     (loc : (resolved Ψ).Local g q.positive hookTests)
+    (cyclic : ((resolved Ψ).build g q.positive hookTests loc).HilbertCyclic)
     (eq : q.physical = Z₀.fields.susy) (M₀ : SpinMultiplet C₀ B₀ R₀)
     (tensor : M₀.tensorFields) (charge : B₀.chargeLaw) (cap : CapLift Z₀.action)
     (scalar : PointScalar F₀ φ) (k : ScalarIdentity F₀ one) (hn : C₀.normalizedUnit one)
@@ -84,10 +85,11 @@ theorem trace_probe (g : Generators m) (Ψ : PointFamily m Λ) (q : Charges g Ψ
   intro v actual x f g' J'
   have hx : siteComponents (resolved Ψ) (fields.probes φ one v p.spinor p.w) v x :=
     compact_components (F := resolved Ψ) (q := q) (same_rotations eq (rotations M₀ tensor)) actual
+  have par := fields.probe_parity φ one v p.spinor p.w
   have pair := trace_site (Ψ := Ψ) (q := q) (x := x) (M := M) (cut := cut)
     (D := D₀) (fp := fp) (K := K) (X := X p.spinor p.w) (Y₁ := Y₁ p.spinor p.w)
-    (T := T₀) (W := W) (J := J) M₀ eq scalar k hn T loc p hx data
-  have par := fields.probe_parity φ one v p.spinor p.w
+    (T := T₀) (W := W) (J := J) M₀ eq scalar k hn T loc p hx
+      (fun W => fixed_error fields W eq split loc cyclic p.spatial p.unit hx par.1 par.2.1) data
   have powers := site_data (P := Ψ) (p := p) (v := v) (ℓ := fields.probes φ one v p.spinor p.w)
     M₀ q eq split tensor charge cap scalar k hn (fields.scalar_even invar) rfl spin invar actual
   refine ⟨pair.1,?_⟩

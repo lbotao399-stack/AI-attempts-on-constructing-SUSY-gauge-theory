@@ -1,0 +1,90 @@
+[
+  {
+    "module": "XuGap.ActualCenterOddBoostCoarseUniform",
+    "kind": "new",
+    "path": "ActualCenterOddBoostCoarseUniform.lean",
+    "blob": "6150df2425d48074281e38b92b714d28d2949591",
+    "sha256": "1af650a481910ea801ae9b776b0b0da2caa666c4509e56ddc1befd52df9c2404",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualSliceFormOp",
+    "kind": "new",
+    "path": "ActualSliceFormOp.lean",
+    "blob": "78ab06df187c82cdeb66e164560ab7ecff6c0999",
+    "sha256": "8ef61b6c9752c076cc7bb02a85a734362a8e0a7422c02839e146de7d7a2b45d1",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ActualReadSliceGraph",
+    "kind": "new",
+    "path": "ActualReadSliceGraph.lean",
+    "blob": "5dfc7163fb0d825ed11e9206895ef9ea6f48fcb3",
+    "sha256": "496fb650ac1a13be042b94649a3415ac53abfe0e9f982475886bd41278985189",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.ActualPointFormFromOriginalRead",
+    "kind": "new",
+    "path": "ActualPointFormFromOriginalRead.lean",
+    "blob": "3a3114f692ffd0a210ae4b18d3c758f51847ab63",
+    "sha256": "7e014f0c2d270999c31acf851ad69ceb362e513033f34b76760e1447682752ef",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ActualPointFormFromWeightedRead",
+    "kind": "new",
+    "path": "ActualPointFormFromWeightedRead.lean",
+    "blob": "954ce39becc87294fe79cf9675d087f18b3fb6a5",
+    "sha256": "52c77a4bb0acc805467d56198c5c2591ae46155c8349ce05514c55a00e4bb258",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.ActualDilatedSpectrum",
+    "kind": "new",
+    "path": "ActualDilatedSpectrum.lean",
+    "blob": "987e24b5adc290259332c65cdfbd696b0091924a",
+    "sha256": "821b3c996469af35ae62aec71558c55752c5e5f20fcb56eb2b6f29f1586c34a4",
+    "prints": 5
+  },
+  {
+    "module": "XuGap.ActualDilatedShell",
+    "kind": "new",
+    "path": "ActualDilatedShell.lean",
+    "blob": "485f10898b8f9c4a28621649ec87207680f9b8f0",
+    "sha256": "04f8d669401ed1b080d37d7b362abd1736366ae935e0d6d04d1112c69f0ecc7c",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.ActualDilatedLorentzAction",
+    "kind": "new",
+    "path": "ActualDilatedLorentzAction.lean",
+    "blob": "bb9415e3ccaec313dbc816e210e332e5b9432576",
+    "sha256": "ed4619507ae43e798249a364c9630ab63019d43091bb4e672f9a86d082b983a5",
+    "prints": 10
+  },
+  {
+    "module": "XuGap.ActualDilatedSmoothTail",
+    "kind": "new",
+    "path": "ActualDilatedSmoothTail.lean",
+    "blob": "b6078e53d443ef3e60976f559a7d90e850964788",
+    "sha256": "747d30787bc386a673265698487f909b52488c7921c1e29234e6b981b3a728a0",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.ActualDilatedSmooth",
+    "kind": "new",
+    "path": "ActualDilatedSmooth.lean",
+    "blob": "31bab044149365bdeb549cd38f09b2452d92ad71",
+    "sha256": "4b33f07b8720b8fc309b55a0579d5c67c64cfb5267a7fbc585648a7664d8d1ba",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.ActualDilatedCoreEquiv",
+    "kind": "new",
+    "path": "ActualDilatedCoreEquiv.lean",
+    "blob": "827126bfb835bbbb816bda3c5635adc1e486b616",
+    "sha256": "136d6325b81aa467c09412b48e00b6bf9300ce15bec9fa4021ef947d9f01b5d1",
+    "prints": 4
+  }
+]

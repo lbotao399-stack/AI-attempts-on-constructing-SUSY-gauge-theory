@@ -1,0 +1,63 @@
+START ActualCenterOddBoostCoarseUniform
+'XuGap.actualCenterOddBoost_uniformCoarse7' depends on axioms: [propext, Classical.choice, Quot.sound]
+1af650a481910ea801ae9b776b0b0da2caa666c4509e56ddc1befd52df9c2404  XuGap/ActualCenterOddBoostCoarseUniform.lean
+START ActualSliceFormOp
+'XuGap.actualSliceFormOp_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualSliceFormOp_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+8ef61b6c9752c076cc7bb02a85a734362a8e0a7422c02839e146de7d7a2b45d1  XuGap/ActualSliceFormOp.lean
+START ActualReadSliceGraph
+'XuGap.actualSliceGraph_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualSliceGraph_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualRead_sliceGraph' depends on axioms: [propext, Classical.choice, Quot.sound]
+496fb650ac1a13be042b94649a3415ac53abfe0e9f982475886bd41278985189  XuGap/ActualReadSliceGraph.lean
+START ActualPointFormFromOriginalRead
+'XuGap.actualSliceForm_partial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPointForm_fromOriginalRead' depends on axioms: [propext, Classical.choice, Quot.sound]
+7e014f0c2d270999c31acf851ad69ceb362e513033f34b76760e1447682752ef  XuGap/ActualPointFormFromOriginalRead.lean
+START ActualPointFormFromWeightedRead
+'XuGap.actualSliceInput_seminorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualSliceRead_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPointForm_fromWeightedRead' depends on axioms: [propext, Classical.choice, Quot.sound]
+52c77a4bb0acc805467d56198c5c2591ae46155c8349ce05514c55a00e4bb258  XuGap/ActualPointFormFromWeightedRead.lean
+START ActualDilatedSpectrum
+'XuGap.actualDilateMomentum_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualDilateMomentum_future' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualDilateMomentum_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualDilatedSpectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualDilatedSpectrum_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+821b3c996469af35ae62aec71558c55752c5e5f20fcb56eb2b6f29f1586c34a4  XuGap/ActualDilatedSpectrum.lean
+START ActualDilatedShell
+'XuGap.actualDilatedWave' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualDilated_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualDilatedSpectrum_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualDilated_centerShell' depends on axioms: [propext, Classical.choice, Quot.sound]
+04f8d669401ed1b080d37d7b362abd1736366ae935e0d6d04d1112c69f0ecc7c  XuGap/ActualDilatedShell.lean
+START ActualDilatedLorentzAction
+'XuGap.actualDilateMomentum_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualDilateMomentum_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualDilateMomentum_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualDilateMomentum_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualDilateMomentum_cancel'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualDilateMomentum_rapidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualDilateMomentum_spatialTurn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualDilatedMotion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualDilatedLorentzAction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualDilatedLorentz_rapidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+ed4619507ae43e798249a364c9630ab63019d43091bb4e672f9a86d082b983a5  XuGap/ActualDilatedLorentzAction.lean
+START ActualDilatedSmoothTail
+'XuGap.actualSliceTail_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCutTail_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualBand_cut_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+747d30787bc386a673265698487f909b52488c7921c1e29234e6b981b3a728a0  XuGap/ActualDilatedSmoothTail.lean
+START ActualDilatedSmooth
+'XuGap.actualScaledBand_weight_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualSmooth_scaledCut_p_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualSmooth_scaledCut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualSmooth_scaledCut_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+4b33f07b8720b8fc309b55a0579d5c67c64cfb5267a7fbc585648a7664d8d1ba  XuGap/ActualDilatedSmooth.lean
+START ActualDilatedCoreEquiv
+'XuGap.actualDilatedCoreEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualDilatedCoreEquiv_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualDilatedCoreEquiv_inv_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualDilatedCoreEquiv_inv_p' depends on axioms: [propext, Classical.choice, Quot.sound]
+136d6325b81aa467c09412b48e00b6bf9300ce15bec9fa4021ef947d9f01b5d1  XuGap/ActualDilatedCoreEquiv.lean

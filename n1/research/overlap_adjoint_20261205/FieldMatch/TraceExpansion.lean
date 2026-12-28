@@ -1,12 +1,15 @@
-import TraceFields
+import FixedPair
+import EquatorFields
 
 /-!
 # Deriving the spatial initial identity from the two averaged estimates
 
 The boundary value is evaluated only at the cut of the original smoothed
 spatial product. All positive-time samples use the two actual moving
-primitives. The angular assumptions are on those readings and the
-averaged residual, with a polynomial disk bound at the spatial point.
+primitives. At the boundary one may either continue the angular error
+using the disk, use first-order meridian transport of the raw product
+or use a reflected test on the same sector, including the fixed
+weighted time integral without any rate in the separation.
 -/
 noncomputable section
 open Filter Topology MeasureTheory Asymptotics Set
@@ -86,7 +89,9 @@ def trace_expansion (T₀ : SpinMultiplet C₀ B₀ R₀)
     (∀ y, L.parity y = y → SingleParity F₀ false (M.embed y)) ∧
     (∀ᶠ e : ℝ in lo, ∀ _ : e ∈ Ioc (0:ℝ) 1,
       (∀ y, cut w e ((K w).i y) = C₀.full (M.embed y) e) ∧
-      spatial_trace a.U w e (inwardU x e) ∧
+      (spatial_trace a.U w e (inwardU x e) ∨
+        equator_transport C₀ φ z w e (inwardU x e) ∨
+        reflectedTest J₀ s.Ω (heatPair x) (heatPolar a.U w)) ∧
       (∀ t, 0 ≤ t → cut w e (((K w).ray z).field t) = inwardN x e t))
 
 theorem trace_site (T₀ : SpinMultiplet C₀ B₀ R₀)
@@ -95,6 +100,9 @@ theorem trace_site (T₀ : SpinMultiplet C₀ B₀ R₀)
     (spin : SL2 → H ≃ₗᵢ[ℂ] H) (loc : (resolved Ψ).Local g q.positive hookTests)
     (p : Probe L₀) {x : ℕ → ℝ → physicalSite q p.spinor p.w}
     (hx : siteComponents (resolved Ψ) ℓ v x) {X Y₁ : E}
+    (reflect : ∀ W : ∀ i, DescendantWord C₀ φ M.embed (components p.spinor) i,
+      reflectedTest J₀ s.Ω (heatPair x) (heatPolar W p.w) →
+      ∀ e : ℝ, 0 < e → spatial_error W p.w e (inwardU x e))
     (data : trace_expansion (Ψ := Ψ) (q := q) T₀ M eq h k hn spin T W J D K fp cut
       p.spinor (companion p) p.w x X Y₁) :
     startIdentity v p x (collisionFamily (active_gradient D M h k hn K fp) fp cut)
@@ -129,7 +137,10 @@ theorem trace_site (T₀ : SpinMultiplet C₀ B₀ R₀)
       have radial := finite_endpoint ((K p.w).ray p.spinor) B₁ (cut p.w e)
         (bareP g h₀.1.le p.spinor) (bareQ q h₀.1.le p.spinor) n (b e h₀.1)
         (segment_integral loc p.spatial p.unit hx h₀)
-      have spatial := trace_spatial_error a.U s p.unit radial err
+      have spatial : spatial_error a.U p.w e (inwardU x e) :=
+        err.elim (trace_spatial_error a.U s p.unit radial) (fun h₁ =>
+          h₁.elim (equator_spatial_error a.U s modes h₀.1.le p.unit radial)
+            (fun hn => reflect a.U hn e h₀.1))
       exact tested_spatial_part a.U M.separates fp positive modes p.unit h₀.1.le spatial
         U.U (fun _ _ => rfl)
   refine ⟨?_,cost,B₁,_,rfl,pt,b⟩
