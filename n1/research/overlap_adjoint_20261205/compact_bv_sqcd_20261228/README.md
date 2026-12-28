@@ -53,6 +53,8 @@ An anomaly calculation has to use the representations on the same admitted links
 
 [Compact flavor on both spinors](compact_flavor.md) gives an involution for vectorlike matter, its BV canonical transformation, and a free symbol obstruction for a single real gluino under the specified symmetries. [Tests](check_compact_flavor.py) include the canonical shear with noncommuting flavor ghosts.
 
+[Integrating at fixed sum](summed_density.md) gives a unit exterior density and a shift formula for every principal and auxiliary spinor row. [The measured-field master equation](summed_bv.md) has a compact R action, commuting SUSY ghost and an explicit comparison to the original contacts. See the [exterior](check_summed_density.py) and [BV checks](check_summed_bv.py).
+
 [Minimal kernels](minimal_kernel.md) constructs a common smooth connection with no accidental opposite-chirality pairs and transfers the result to the half-overlap. [Chiral sectors](simple_chiral.md) gives strictly positive localized probes, including center flux, and a [position sampler](chiral_sectors.py). [SQCD sector tests](sqcd_chiral.md) isolate the corresponding mixed gluino and quark coefficient in the matter integral.
 
 At the logarithmic Wilson coupling [bulk pressure](simple_pressure.md) gives a common leading energy $3\dim(G)/2$ in units of $\beta$ per site for these positive gauge laws. [Microscopic fields](simple_microscopic.md) gives a Gaussian total variation limit on slowly growing patches, including a reconstruction of all gauge links. These two estimates do not require the interacting renormalization group inputs. Run `python3 -I -B verify.py minimal_kernel chiral_sectors microscopic` for the finite checks.
