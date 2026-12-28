@@ -1,0 +1,15 @@
+'XuGap.NativeDonorSpinBridge947.bridge_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeDonorSpinBridge947.bridge_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeDonorSpinBridge947.bridge_gamma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeDonorSpinBridge947.chirality_slots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeDonorSpinBridge947.bridge_grading' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeDonorSpinBridge947.bridge_J' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeDonorSpinBridge947.reflectSpin_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeDonorSpinBridge947.reflectSpin_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeDonorSpinBridge947.reflectSpin_gamma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeDonorSpinBridge947.reflectSpin_chirality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeDonorSpinBridge947.reflectSpin_J' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeDonorSpinBridge947.reflected_ground_donor_plus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeDonorSpinBridge947.unreflected_ground_donor_minus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

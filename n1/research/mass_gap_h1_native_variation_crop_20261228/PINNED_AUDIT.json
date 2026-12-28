@@ -1,0 +1,4994 @@
+[
+  {
+    "module": "MassGapBootstrap",
+    "kind": "base",
+    "path": "lean/MassGapBootstrap.lean",
+    "blob": "d6d2b02fd84333de59f64315f5e8f8df30bdbe03",
+    "sha256": "8ee25dd8ac2253d47cb7090d79439ff6ff4cf33f45de38a60fc566b623ce01bd",
+    "prints": 13
+  },
+  {
+    "module": "XuGap.RealBand",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/RealBand.lean",
+    "blob": "e1dde2d93d5d1dbd60a250018f6752df28ed46ab",
+    "sha256": "aeb4a452b2db176e83aaed3c540a109391afb042a60919975cd5e664421db623",
+    "prints": 7
+  },
+  {
+    "module": "XuGap.Spectrum",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/Spectrum.lean",
+    "blob": "4f004d6e9504a9b55d1a61b38561b44ba788de7e",
+    "sha256": "5c472948780a4e9e563367a798fa4d6c8aace986fd98d50726eaeabe4082f012",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.Ward",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/Ward.lean",
+    "blob": "824d5ae044fa807a7696812e912d266d378ff785",
+    "sha256": "4b25f105013ed3ea06b84cae7bc59401dafcb7aca656dc5fa3a918cb18c21ef4",
+    "prints": 9
+  },
+  {
+    "module": "XuGap.LastStep",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/LastStep.lean",
+    "blob": "eceb530c48d8b4be91af031a79d70181aeb6a2a5",
+    "sha256": "b1f37afdcfa325a78c814d3dc06ebf3de4d9227c61c9f89b917229219b998915",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.Transfer",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/Transfer.lean",
+    "blob": "28de01d976d233050ee7e85d8e7b9b18de15d43f",
+    "sha256": "9fc42544ae10a5565cdb3e7876ad6892dd56a8dd5b6fc1070f19fa616a85ad63",
+    "prints": 6
+  },
+  {
+    "module": "XuGap.Intermediate",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/Intermediate.lean",
+    "blob": "58b282f9b00a9f661982393014029bb1f0304f13",
+    "sha256": "f6151d4dbe06efb470145cf6e6a33e1843f5a93e563f11adbd842164d9a437a4",
+    "prints": 6
+  },
+  {
+    "module": "XuGap.PointLimit",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/PointLimit.lean",
+    "blob": "4d4cb0cb37cf1ee117928cebf4423fe2d4b54b2d",
+    "sha256": "e907e82088ccbfc8bcab80584660982a3a1e6703480a58c0801447d339ecd728",
+    "prints": 5
+  },
+  {
+    "module": "XuGap.Shrinking",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/Shrinking.lean",
+    "blob": "51d9e0ff19bbfd2456b4bbe3b0af84b7c91b0828",
+    "sha256": "49bd29267d3f4c645bf0ae3902ae3333946c94a7db6c38c09ca49bde2add2cb9",
+    "prints": 8
+  },
+  {
+    "module": "XuGap.FixedTransfer",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/FixedTransfer.lean",
+    "blob": "42b1155ce1822ab01bc0081a4184920117de31a2",
+    "sha256": "bd479479cd805a0ee24815a6a1af9e1c6087ecfe575016efc8d73e53c479a3da",
+    "prints": 5
+  },
+  {
+    "module": "XuGap.Resolution",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/Resolution.lean",
+    "blob": "214107737bef19f6d39923f6195ffd586e9e8f33",
+    "sha256": "961a64e843b61ffa86846718ab542f1cc16787358c7a77779048045aebc5e7e8",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.Interpolation",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/Interpolation.lean",
+    "blob": "27f5c9af45cac64f2bf294aef5339086d4733164",
+    "sha256": "24acbbe86b6119071e5c72d32efa172a83c6adda8821f5a5b37a6b38acfb39a6",
+    "prints": 6
+  },
+  {
+    "module": "XuGap.ZeroTransfer",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/ZeroTransfer.lean",
+    "blob": "8c9976ff0027c849f7ad39ae93d68c105f52fc7a",
+    "sha256": "99d3cb5e9825f560c978e8fe8f45fc0d5c45b850a53a14f598f796671d37ee65",
+    "prints": 6
+  },
+  {
+    "module": "XuGap.ShellSplit",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/ShellSplit.lean",
+    "blob": "7e1810939b20753824cbc02770484993c5fa1a80",
+    "sha256": "1b6e607e089af6b3394887552e075b3d7793d0d65082d0338e60dde4c3f274e9",
+    "prints": 5
+  },
+  {
+    "module": "XuGap.TransferKernel",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/TransferKernel.lean",
+    "blob": "b87fead037340def5220b504fb6ceebee3ce1150",
+    "sha256": "bf7ee4f5f2634eb6b2ac8eaf463591b92ec89c866dbeda35123ca3f4fd78d7c2",
+    "prints": 9
+  },
+  {
+    "module": "XuGap.SchwartzBlock",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/SchwartzBlock.lean",
+    "blob": "5aad5e4537501e4100ce7940678f4e44267671a8",
+    "sha256": "9d1cb62233efef6e256af9983d38c60899d05edec97b4078fbb9f99f944e69fa",
+    "prints": 7
+  },
+  {
+    "module": "XuGap.UnitBlocks",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/UnitBlocks.lean",
+    "blob": "920f6372b851c2c5e7df643fe6cdbf3c3a3c6749",
+    "sha256": "94c0e7e3d25ea7085020e79d8d3f33f7c2e7d06837d7c759c452c329a657b1a5",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.ScaledField",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/ScaledField.lean",
+    "blob": "ad310876aa55c587e9ab57cd166d8a7127abcd1b",
+    "sha256": "cee2d69fa3bed2713c2fef3b92cbb8178f716f9e8981182bdb53ed246a468485",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.TransferPatch",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/TransferPatch.lean",
+    "blob": "11849c8e682863a618d0182db0a812aa0d233867",
+    "sha256": "035c6dec8e66a792b04940575009370d8a990ca8ab29d1f1332941651c3f7e1d",
+    "prints": 6
+  },
+  {
+    "module": "XuGap.ShortTime",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/ShortTime.lean",
+    "blob": "340d1b4190e961d98ead1cb131590cb8586490b9",
+    "sha256": "c7373eca3df49fdcfbe45c61efea2a4d6e634739844cfd6acd3b8fff194ed50e",
+    "prints": 9
+  },
+  {
+    "module": "XuGap.BandColumns",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/BandColumns.lean",
+    "blob": "90b2538905eb1dc088b027a9eb8c3fa7a31b0221",
+    "sha256": "954003e30844aff00c831481e7b37b9b59944cfe45ae734cb266ed6c86b6c549",
+    "prints": 5
+  },
+  {
+    "module": "XuGap.SpatialRange",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/SpatialRange.lean",
+    "blob": "13484fb641832df7d05af53b895094072b28e263",
+    "sha256": "7a77713a82fd512bb9f28c05425987fdc9537a7b9018163db88dde1e9bd4ceb4",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.SpatialDilation",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/SpatialDilation.lean",
+    "blob": "a7f3f53f020cd4a02ca8a78609c9e2fa05c00ba9",
+    "sha256": "37210355f3ff4aa0062fe52caa522f94666c8f994f00c883dfc8a4aefa6e5dca",
+    "prints": 12
+  },
+  {
+    "module": "XuGap.SpatialBox",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/SpatialBox.lean",
+    "blob": "061b12f17a0fa951a4d628635755ac17aa505845",
+    "sha256": "6b5408a09d505ed62dfcf2f29c3c78ed5329549cf78845d765dd41368823ca7c",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.OddAnticommutator",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/OddAnticommutator.lean",
+    "blob": "d537a03478ef4c8a3c620380a080e0435dd6a31f",
+    "sha256": "7ceffeb1246d7ccd6cdc9d8c82c960c3c5ba4ac954e2a8620456b340e41c74b1",
+    "prints": 5
+  },
+  {
+    "module": "XuGap.OddBand",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/OddBand.lean",
+    "blob": "fa38a42f4ccfbeaa77b86097cf1ffcc2e66fa2ab",
+    "sha256": "ecbaab823a0849794ebf33010ee4ce1b163f2a1f66695977c4150ac33bfa9dfb",
+    "prints": 6
+  },
+  {
+    "module": "XuGap.OddBox",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/OddBox.lean",
+    "blob": "6fd316d9b0f1b7f10ec7460ce1536121dd28f993",
+    "sha256": "75cded4ff3ec0f0f7cae9560bdeb8c007a15b8087cdc9d289b3b1064b4ddb29a",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.BoostGeometry",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/BoostGeometry.lean",
+    "blob": "d9e5641ddc364ce6191cd3d0b417be15bfc2bcc2",
+    "sha256": "1fafdfe97616122e6a5a04b75956cc914a81819fb7ee7b59c664dc2de685d21a",
+    "prints": 7
+  },
+  {
+    "module": "XuGap.FiniteWaves",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/FiniteWaves.lean",
+    "blob": "062b052e1dd911b144151274871a5ef4c7d27477",
+    "sha256": "eff0ee03c6fff3a1405eaa58433f56303feed5f9620c3ce9170fdb64a1f49b1d",
+    "prints": 5
+  },
+  {
+    "module": "XuGap.WavePlateau",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/WavePlateau.lean",
+    "blob": "72efb253b6c6174c8404e72b6f4185c221576de9",
+    "sha256": "c891eb1d7b28940d27b3e09703c372ffa7f79a8c16857c6404b679b78a3dbb28",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.SimpleRoot",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/SimpleRoot.lean",
+    "blob": "85b4c2df3b85de5e8b19585151f783492f34d29e",
+    "sha256": "560494cb0eaacb50731636d5a48dd6c62dfd234e36480002ddde000cf6e21280",
+    "prints": 9
+  },
+  {
+    "module": "XuGap.OffsetTransfer",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/OffsetTransfer.lean",
+    "blob": "3a7c73fecfbd720e44180664274b92a14c1db008",
+    "sha256": "ac797643941f6a76ebb636beb9ec7234d38a2efbc3f37e0f05d0e264da197242",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.BoostPatch",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/BoostPatch.lean",
+    "blob": "c9da003b93160ee1b6986a1fe27ebebfebf10f68",
+    "sha256": "15fc5de7bdc821a39fcacd37a1959fa391c70a159002ec72ad2e88bc94f7de19",
+    "prints": 5
+  },
+  {
+    "module": "XuGap.KernelDivision",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/KernelDivision.lean",
+    "blob": "e944a66040ceec2bc3b838b0ecb256519e0284ba",
+    "sha256": "f286ff99765b47e75bd13f48d897599507319087cae6041183df61e863c5f86a",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.ShellDerivative",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/ShellDerivative.lean",
+    "blob": "6ba4e02feac91fdb46e839baf8a7a0317fbf8f78",
+    "sha256": "60686338f447dad4c0851e0a4850d2244bac07c39e25e698997f53b9dd0257e5",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.ActualBroadWeight",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_actual_positive_tail_20261228/ActualBroadWeight.lean",
+    "blob": "302802e294126ff3023553d302e1d4beafbfbeea",
+    "sha256": "df3df78dc728abe5556736a759f9565075a65ef873c3d4fbd07f5623697ba9da",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ActualBroadWeightFromPositive",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_original_eq15_raw_20261228/ActualBroadWeightFromPositive.lean",
+    "blob": "53aa638feaff39d8c6c88e3762edfb0df2b6ea9a",
+    "sha256": "bc725978a141f14a03655a7d5c7fc842f8a8a516fc025962b81bf20e8f151429",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.SpinPolynomial",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/SpinPolynomial.lean",
+    "blob": "c3dac58ec8c63da95d049074a4d3779eb59f7f76",
+    "sha256": "701417b4581f5228ae0ff69df9b34c9900ede5ea2b48b98e5057d28cb6f2f0ca",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.ExtremalSpan",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/ExtremalSpan.lean",
+    "blob": "d659eee6970914e7e32d32ad7316ed35559f4047",
+    "sha256": "be26332ecc4536c02c97365ba2d036def97d8e468e3fe31a70787053d07fbb30",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.NullChart",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/NullChart.lean",
+    "blob": "e3bc25cb0311dfad2e1c076c184ecf80c2bc9170",
+    "sha256": "70f2a768c138fd9772d4911e5df5256c86fec81ba423fafbabb1f5615a4f7dce",
+    "prints": 5
+  },
+  {
+    "module": "XuGap.Subdivision",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/Subdivision.lean",
+    "blob": "59914d282cc5917da5b6d4e8bb89b17ab7b7bb8f",
+    "sha256": "b0727cbce8dbb736afc5613ebd7454acc8924564ae6cf4e8f191b109eb0b9f3c",
+    "prints": 5
+  },
+  {
+    "module": "XuGap.AngularCover",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/AngularCover.lean",
+    "blob": "107507385925f49360daccade8c2e56e1f3fa6e1",
+    "sha256": "bd77c8235bff2b1c5207e391745d4ac9294ac7426c4208bed805f055d10bac75",
+    "prints": 6
+  },
+  {
+    "module": "XuGap.VacuumHull",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/VacuumHull.lean",
+    "blob": "a11ef7f4dac8e07bb91385b0cb20fbe2511ba6bf",
+    "sha256": "aa2dd53d9e3a8e0438cffbaf9ad2b1b25678065f0f5f969bee3cdeba43e30b12",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.EnergyDomain",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/EnergyDomain.lean",
+    "blob": "a6db13ce2b00c39f2769d5c46939426a825f25f1",
+    "sha256": "eb19f8237e816da31fd6be7da35a457af47f954b7f69fc9d08fdb30ff4798727",
+    "prints": 8
+  },
+  {
+    "module": "XuGap.PointForm",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/PointForm.lean",
+    "blob": "8d785e5e95382897b814b1ee3e93172c31d240b7",
+    "sha256": "6145d64043271cc4c2d412794c5345f618c9937d3e94c84eee9024daedaf5bf7",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.ExcludesConstant",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/ExcludesConstant.lean",
+    "blob": "eef3bf4bc567bb8615806fada4e72325ab6277b5",
+    "sha256": "da762f53d9d8db6d9395e13b02ce59acf518258cf8a398b428c95ba5d393a741",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.CenteredLocal",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/CenteredLocal.lean",
+    "blob": "ac036af4b1c7b7aa913dc1996cf5a61603902216",
+    "sha256": "2582fe6fa8b07888ef7ef076acc8f1c6f2e125811ff8c9d730a39169ffa0753f",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.ShiftLimit",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/ShiftLimit.lean",
+    "blob": "1c853b606b0644da790c8510d21937a90167c762",
+    "sha256": "6e6742d92e39bdb5bf806207e321a650fce76b79bf2a00eacae438c3aa160d25",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.RecoverCentered",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/RecoverCentered.lean",
+    "blob": "4370b270a2d4e81c63069d0aa94e7d378adfd415",
+    "sha256": "089cfa90e740b2d5b2dee09bc3d1f89589eadeb8aca67b57b56c302899d7f8cf",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.ActualCenteredShellRecover",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_original_eq15_raw_20261228/ActualCenteredShellRecover.lean",
+    "blob": "043cf9f5b1d429efee38442caf2c92e309b72b50",
+    "sha256": "5b1bb4a6de582dcdf426534c738dd5dcedf71ea9d9292b6f33f998a7dd05d10b",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.OddBoost",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/OddBoost.lean",
+    "blob": "8629d6d11e6c31541f470a44f2ff6fa863118f1d",
+    "sha256": "4f728432fcff73c1089c13e7fd57f14b65aea56179ae5c3d3b9ab643a1d2405f",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.Superalgebra",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/Superalgebra.lean",
+    "blob": "8cc14b81903cf99fe85c7baf9abdfcb4b241f8db",
+    "sha256": "b364590305efa6e1df529bff72ac2ee5dfdd31c473b6afca9bb05cb7ad42ee85",
+    "prints": 8
+  },
+  {
+    "module": "XuGap.ChargeSpectrum",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/ChargeSpectrum.lean",
+    "blob": "66ae8ed9717364aa22b3be21e3716776ccf76d10",
+    "sha256": "ed51180d4ca237dbae287f033867786e613f78653969883cf1cdc0c45579d7c3",
+    "prints": 5
+  },
+  {
+    "module": "XuGap.ChargeBounds",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/ChargeBounds.lean",
+    "blob": "5d67320dae17a63b0b42fe45444d91ac25a4a174",
+    "sha256": "0c47811215d8d624c4e9cede8136f290690ac51a3a183a84a0d2c020736f9c1a",
+    "prints": 9
+  },
+  {
+    "module": "XuGap.GradedVariation",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/GradedVariation.lean",
+    "blob": "c0afdf9dbf882f65d2700f4b369f39c2835ddb2a",
+    "sha256": "9e0204ed686e2aeb7713d705d1bf205314b1fc1606a9b084c077ad97483d4310",
+    "prints": 14
+  },
+  {
+    "module": "XuGap.BandActions",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/BandActions.lean",
+    "blob": "0f4fd76f9795a0edf216be69726545d5183f4d5c",
+    "sha256": "5dd8ebcf5d4f8281cdb31e35aa2267f9e0f229f41dad5f000e5005efba273c07",
+    "prints": 7
+  },
+  {
+    "module": "XuGap.EvenBoost",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/EvenBoost.lean",
+    "blob": "16a99589c38d2c6ee8d1aa8c3eb75ad8e1479bde",
+    "sha256": "cc9fc7a927f60c2621cc5fc0a70a205d5721f5071701089a58ba5991d434a673",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.AngularBoost",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/AngularBoost.lean",
+    "blob": "d99af73438fa7c57bd7a3ca471b6e57bd76ff920",
+    "sha256": "653cbe7f2794018b2be9e32a2ce2eab000f821f03a34f498797f6ebe80d37032",
+    "prints": 5
+  },
+  {
+    "module": "XuGap.TransferBand",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/TransferBand.lean",
+    "blob": "c40fbe7c289d44abd22c862e1b24dddad3a35b29",
+    "sha256": "636aac1622fe7c0cfa55806850a12cd6d5f5e60501c8a010f79c5c4b2d464280",
+    "prints": 8
+  },
+  {
+    "module": "XuGap.CenterSum",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/CenterSum.lean",
+    "blob": "4f48f5c41464f26b1c230b7f3fa345db4414d4ae",
+    "sha256": "ac56383ba1ba6f1c101b7676b8b9e24f4fdaf9c7a99837b2609e7f1f947839d2",
+    "prints": 5
+  },
+  {
+    "module": "XuGap.CenteredBoost",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/CenteredBoost.lean",
+    "blob": "720dc558cfd04f844d07cf032f602c63ea0d710d",
+    "sha256": "ac2a27119600e4c1ac8938fd2d17f2ee5f109e338102814e40df8ce5eec2d5cf",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.SpatialSpectrum",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/SpatialSpectrum.lean",
+    "blob": "aad97248228d5149d6a31bd1e63afacf944152e2",
+    "sha256": "5d223785f8e0d286e4bd7e4a7549fffe2c51566f8ce1b8af121de3ff55186023",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.ConeGeometry",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/ConeGeometry.lean",
+    "blob": "f5ed548046e56ee61b650a8229f4cfcc31120e75",
+    "sha256": "d5afa163643a55c1f4b92c67b912cc9bcecce67e5f4a8b870a76f0508e38eb65",
+    "prints": 8
+  },
+  {
+    "module": "XuGap.CapTurn",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/CapTurn.lean",
+    "blob": "0d5869cfef666deff1cc9d3e13eb99f76d611b81",
+    "sha256": "38e1444e31355f945544c52ae82762b48893c67a32f437f8f186ddf67048ad21",
+    "prints": 7
+  },
+  {
+    "module": "XuGap.CapGrid",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/CapGrid.lean",
+    "blob": "add5d7a49afabc3ee1c656c74974000b536a8f1d",
+    "sha256": "47c6acf9f6dcf96a453171d0e171ec7d033de6309245d0988d42e75b14c68154",
+    "prints": 8
+  },
+  {
+    "module": "XuGap.CapAverage",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/CapAverage.lean",
+    "blob": "78cf52b6c78f0e9947dffa08b101ac1771a1dccb",
+    "sha256": "fbfb8823b3dfbb01eb939f84a65ebd2453c19510005899a57390448b96ff61d3",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.VacuumLocality",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/VacuumLocality.lean",
+    "blob": "fbce7e5d689ea929725918b42deb753b784f000a",
+    "sha256": "a9033cb9e11f9c4e913176fce8709dc11ab629baba09fbc1c7bba1947f18f32f",
+    "prints": 5
+  },
+  {
+    "module": "XuGap.VacuumOrbit",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/VacuumOrbit.lean",
+    "blob": "88fd2eec5347a74a88ccbe046009f8162e1c3e8d",
+    "sha256": "f52230dd688f6875fc1457b11371bac31d4996e254a4e17be9fdfdb1e3b3dee3",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.BandSplit",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/BandSplit.lean",
+    "blob": "7c1d642689575fcc7fbb09d94057182daf634b03",
+    "sha256": "221f5bd3a6126394db5cbfa99510a25a81d556b711d19bf64b6fa8487819a344",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.TimelikeBand",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/TimelikeBand.lean",
+    "blob": "43d9763a7f3c3771e2cc41038933405b2dd0806f",
+    "sha256": "22d6f8dd94f811af6804d9eaf7fc39ead5400eec1d24d111e1522a116ae4017b",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.InteriorBoost",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/InteriorBoost.lean",
+    "blob": "81ad9ad8f0a6bef68fa7fa842fbab2ef213a7fc9",
+    "sha256": "f3454a0d4f896b1a5db080f51b62d98bd3842402182586208287447819c4ad82",
+    "prints": 6
+  },
+  {
+    "module": "XuGap.InteriorFrame",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/InteriorFrame.lean",
+    "blob": "57ca34d3cb523039251a9177de9feccdd96d8343",
+    "sha256": "341a370508dfecfa01a451523db8c884939883beff0a5d724682c13b520b44b9",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.TimelikeOdd",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/TimelikeOdd.lean",
+    "blob": "dc151e90b2d6d98ac525405269aa704971f5c8e4",
+    "sha256": "c943c0008684aaa2118433903d58e6cc477c5c029c238f7685780a9f36acd8a3",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.VacuumVariation",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/VacuumVariation.lean",
+    "blob": "cf7cd9d61f38bfbae38251360464667b563d2a93",
+    "sha256": "e281f68d6a48e37612bc4ee30596248a19a01b347b7b393a7bc73db7ce39ecee",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.TimelikeEven",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/TimelikeEven.lean",
+    "blob": "4ccfcc15fdc25f2a29db6c1af69ff0656899ecba",
+    "sha256": "3d92faccb52cbc49bbca4799843fafaa4290ae43c816f211ce9bf995ba227519",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.TimelikeKernel",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/TimelikeKernel.lean",
+    "blob": "27946eb00be64395edd234ec4a555b784e582d8a",
+    "sha256": "3ff29d32d845d19b07d61ddc9a94dcbedda56109e8cfddfd79c9bf47b240285f",
+    "prints": 5
+  },
+  {
+    "module": "XuGap.InteriorCharge",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/InteriorCharge.lean",
+    "blob": "5ca2814261fae0ac9a9a73df6dc4525b220d2883",
+    "sha256": "e55615154f558ef7cc411713d3d0c074141ce904b527f52867474ee451c6368b",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.TimelikeAlgebra",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/TimelikeAlgebra.lean",
+    "blob": "d08faca84c1e43d759653a26aa67124be33a6c1f",
+    "sha256": "f8c9042d03dd48b5f255a8f72f38f417a6884b62c5f24acd2d7727f1f56c7276",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.TimelikeCover",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/TimelikeCover.lean",
+    "blob": "21985b3fc21beb483b09c68252cf53cf823657d1",
+    "sha256": "f30ce870cc99b376eb0c36a13d24283153f6571801f97c821d15e87f76675558",
+    "prints": 4
+  },
+  {
+    "module": "ChiralRootDescent",
+    "kind": "base",
+    "path": "lean/ChiralRootDescent.lean",
+    "blob": "9d1b809332df630f25d8606a28280784f4fecebf",
+    "sha256": "fc361dae247bb8a5a57d47c20cc0c9001aff32b733d0059ee4955c970315911f",
+    "prints": 5
+  },
+  {
+    "module": "XuGap.PairedDescent",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/PairedDescent.lean",
+    "blob": "7b8e5d3b015e66da5e5e60220954642c90c9c8f9",
+    "sha256": "d809f41fb8f3436d0859c893dde8918699ad492bfcd67f0c1992cac0f540eb90",
+    "prints": 5
+  },
+  {
+    "module": "XuGap.SeparatedSite",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/SeparatedSite.lean",
+    "blob": "55394285100dcc3dc8a37b35b07a8247d08767d8",
+    "sha256": "a91d12ee700a7eddaac4493046e75fd9146316b80610571fea53045754b9d393",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.RelativeMotion",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/RelativeMotion.lean",
+    "blob": "09cdc142bc96f439df2aa0af30524bd240ff828c",
+    "sha256": "dbdd2cd4a35c3e24b87a2078750f97b0a6e389d7e5b8bf0d8105edcc7d16a172",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.WeylActions",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/WeylActions.lean",
+    "blob": "01fb172a5782af75f356385a357b32d31b8ad4e4",
+    "sha256": "719872e4ecf22cb5339543bc32b196d055fc00369d38c41e2a20b1db4e3ff282",
+    "prints": 14
+  },
+  {
+    "module": "XuGap.Anomaly",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/Anomaly.lean",
+    "blob": "3c82d896a0175745e29e5b661677771c48c93be3",
+    "sha256": "218ad1c01cab55c879b51901dcc47aa1dc4939a1bfff41a36b2289733099cd81",
+    "prints": 11
+  },
+  {
+    "module": "XuGap.FirstDescent",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/FirstDescent.lean",
+    "blob": "1ca39776534a6bf7564e3a94b11e1be9bd71da9c",
+    "sha256": "93ea058a0410ce0cb38fba004b7342a1dad4e216ac6e3180ca0b10dfba29d363",
+    "prints": 8
+  },
+  {
+    "module": "XuGap.CurlPrimitive",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/CurlPrimitive.lean",
+    "blob": "60a10c0c89aa5bebee05a97aa231cedd21488a0d",
+    "sha256": "f835e842a1b7b22c0fc64108b0b66233ba30454202555836c862a7907c61e134",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.DirectionalSite",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/DirectionalSite.lean",
+    "blob": "0930d8d12c7a98f1ee481a73684f57769f1f7165",
+    "sha256": "c9b170b380b80e5c795358892d0d44e5ea52678d6570b1512dc2b33136745803",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.RotationAlgebra",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/RotationAlgebra.lean",
+    "blob": "49d7ff6a72ec53a0af15fc8b86bd01bb99a8f9c3",
+    "sha256": "5bdddd8c0489035462e1e2ebf9d0d4444afbf5428235a9f449d826e0fd597041",
+    "prints": 8
+  },
+  {
+    "module": "XuGap.RotationBlocks",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/RotationBlocks.lean",
+    "blob": "2d85878a41c0396019a67a45e16724a5899d4432",
+    "sha256": "a11912a2e5bce77719b0867bf81c587bfe890ae6f32a37b908ea5c617b886e3e",
+    "prints": 8
+  },
+  {
+    "module": "XuGap.RotationTests",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/RotationTests.lean",
+    "blob": "2705014c5d640e89ea82638d307108c08c9f2cb6",
+    "sha256": "db027599813ba760a7a411cec8bd151ad284bb6e1bd5fa16b5636bee4fecc027",
+    "prints": 7
+  },
+  {
+    "module": "XuGap.RotationFlux",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/RotationFlux.lean",
+    "blob": "e23c4405ea105c73b50b2433a404cd4cdb0c00a5",
+    "sha256": "a1cf4faebab83129ae5fed10f6547e1a99daba446e4b545cf76a00b901102029",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.RotationHomotopy",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/RotationHomotopy.lean",
+    "blob": "6181d70b61efcb0182f06c61d0bb33ae9b3f78c2",
+    "sha256": "d9a7d01f5b6f6ca30021c7b98ae7e613a4dd56531721ea0e04c6d41ed15ebf34",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.RotationCollision",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/RotationCollision.lean",
+    "blob": "c503810a27de4d0fb18a4714b99f382ce8a697fb",
+    "sha256": "896ea215947136de5dda01c64dd6b784e46d8466f45617c6e54245e106816055",
+    "prints": 5
+  },
+  {
+    "module": "XuGap.PointMultiplet",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/PointMultiplet.lean",
+    "blob": "8ff707af8cc3d81f9325ac9710ad7941c6df2760",
+    "sha256": "8eb9dde8fff12946161c95d85f04372bfb4a5b98b6f78c84c57747e4b2e24e20",
+    "prints": 5
+  },
+  {
+    "module": "XuGap.FinitePart",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/FinitePart.lean",
+    "blob": "58a5657a6a6d0efc0e6bb45bfa3c511a8ee912ac",
+    "sha256": "8ba5d4518bb6d98b4271e07cda5d5d8acfa19e76376ed66f5f1aff567920a5cf",
+    "prints": 12
+  },
+  {
+    "module": "XuGap.WilsonWord",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/WilsonWord.lean",
+    "blob": "b833eb24a851e22fffe7500141fe1377937a7f83",
+    "sha256": "acf16c501fdca80002529ebbe38e2d7c50dfcc61dd4f854feac8fad371730483",
+    "prints": 9
+  },
+  {
+    "module": "XuGap.WilsonOperations",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/WilsonOperations.lean",
+    "blob": "136fa9783d4a071c0130c3fa64ad9115f02203d3",
+    "sha256": "3fe81918eb8dacf7d02ccb2110a4b21debfad73b1d2c17407ecaed24e1f5d95e",
+    "prints": 6
+  },
+  {
+    "module": "XuGap.RadialDescent",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/RadialDescent.lean",
+    "blob": "6922052a2a91b860e6756e02eccd9b39ffef0655",
+    "sha256": "971dea8e956c8336d5044bd491812235a4f5e4bcfea2f5e7832e974ed50fb619",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.TestMotion",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/TestMotion.lean",
+    "blob": "ad46d047eb3f8849df7cbbf87ad4ce8ee0c0dbdf",
+    "sha256": "2da522b764839a3239f930c6dd7b70622b92cb5af90356ec1d2603a9ac1265b9",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.SmearedPair",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/SmearedPair.lean",
+    "blob": "8a06de985f06aab7b59c76f2c05896917cd23a23",
+    "sha256": "9336c132039248a1c8179c3ba90a503625db598ce72df27a9fd8a0798982d6aa",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.MotionLimit",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/MotionLimit.lean",
+    "blob": "95e2176342d5a72ceac43f1f744bd763c32fb394",
+    "sha256": "c0be0e1839b253ec96acf8c982be3bb40e25fd220285508cd4c7293e21b26a34",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.InnerMotion",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/InnerMotion.lean",
+    "blob": "df0bdb34d6a0aa555ea1cbf77f59775197b809bf",
+    "sha256": "732a7c320f1f32ca0fb04dd8707410515fb04b6cfc74db1356ecbd4365e43452",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.RootTest",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/RootTest.lean",
+    "blob": "6262758747a2402cc15fb1d9b3dc0c9d94d6819e",
+    "sha256": "032e22c37129ecec4f751706704f4baa7397be9cfb50d282c0f11f1363dde295",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.RayGradient",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/RayGradient.lean",
+    "blob": "f0f571f9bb738fa70d6101ca60ec434fd653c3d1",
+    "sha256": "4a547b99aaae7b22a3481e32a5dcb862eb07e6461b5007038ce4e6fa9e7bb161",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.TransferIdentity",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/TransferIdentity.lean",
+    "blob": "cdb26599c3bf17c8462e1988b60998ece55870dc",
+    "sha256": "572ac82e59625cdb0acb6f4565ce73c9ab2d5cbe26a6dcdcf9ff0bced14792e8",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.AngularLift",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/AngularLift.lean",
+    "blob": "44bf2ddc7141e6c3ef8018006800cbcad154da9a",
+    "sha256": "ba4d0ef90c0649410d01f070108ac2555931f6c904a54d9e8576384e027b7dc5",
+    "prints": 8
+  },
+  {
+    "module": "XuGap.AngularTests",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/AngularTests.lean",
+    "blob": "f15574d7d5ccaf213228ceb7539bc96f6f9dda69",
+    "sha256": "64fd76d761d1412c3ef4ba4d14fac9a3747a903cc4547472dd120dbdf7cba415",
+    "prints": 7
+  },
+  {
+    "module": "XuGap.AngularMotion",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/AngularMotion.lean",
+    "blob": "84702ada391885a34c77e19a12de7b8f15d6fbd1",
+    "sha256": "b631277f062fef37c23db989db451626c950110437464723b48cdb5a108aedc9",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.BoostSelection",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/BoostSelection.lean",
+    "blob": "a9a8d2b2c57343f4e209788e90d539daeb4ae7a3",
+    "sha256": "57a4271e5b8f1d37e733e9ec72e42f5fd4bedee6d2f40fae52969b8784be44c2",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.DottedSpin",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/DottedSpin.lean",
+    "blob": "b9218a9e3068ab8dbe8fb7bca8b100557ae9078a",
+    "sha256": "16b5520de00f720e3ab67bfc41d55fde2d935cc0bd6cfef2e9769a132dcd491c",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.PointSelection",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/PointSelection.lean",
+    "blob": "9169d2a2f4616196cf48ed27f2aa15af188ab266",
+    "sha256": "038b29aa95777d0c7819dcfc8b3ef983212a61c81105293e6bbb9166326b9a72",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.DirectionalMatch",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/DirectionalMatch.lean",
+    "blob": "1f45ad0d3f24bbb69a5c8df319ecc2f0b63543f3",
+    "sha256": "1ed4591df1d890e36986d46ffec323cf1184b0f250fb38aed0c34caa6da9ae3f",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.UnitPrimitive",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/UnitPrimitive.lean",
+    "blob": "8025f4fab21b56d3b8275436098e3605c4ec2a8a",
+    "sha256": "9f5d83b4628f311be84d05078ee4d2a28efe1e3e884fc2ed79384a25664835fb",
+    "prints": 7
+  },
+  {
+    "module": "XuGap.UnitSeparation",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/UnitSeparation.lean",
+    "blob": "b66a118a2c25bbd55fa920131ca6e466dfc3c681",
+    "sha256": "d0bc257e6682e7b77e0286f35c7d626b107b605d8a54426dd0e83edb8272394c",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.CollisionDescent",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/CollisionDescent.lean",
+    "blob": "e34eeb34b9002a3cd0f2f2fd6948f767705a9a3f",
+    "sha256": "b4dcb7dd7369695403e28ef3285656f02debf1738be3c48b5605a2903d10fd98",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.TwoSiteWeights",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/TwoSiteWeights.lean",
+    "blob": "04bbab5bc0a09ef996de48f7c36f35b44691a988",
+    "sha256": "26aa1d357e3d7ff791b29b184fb4bf502a06b2afa03d7548b805ab3411b27585",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.Initial",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/Initial.lean",
+    "blob": "0ff97cf0d6883f3370d60377105aaabd46693239",
+    "sha256": "c476b332f1bb5717686c6bee7583ef38b2b3d07ac2b846af37eccaa6dc8ef8a4",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.MainIdentity",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/MainIdentity.lean",
+    "blob": "e88029e72fcdb2038eba601cf1c7e0b8bd36a2e6",
+    "sha256": "3eec299c17a50054ba77a4e9b97422d8c8675e525a9ef399c25bf22d5afdb15c",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.RadialIntegral",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/RadialIntegral.lean",
+    "blob": "0aab2d16b6949a1dc71e66a982349fabbe1ee4f3",
+    "sha256": "bb9399b0437639efce6d23a02a7fb46158c4c3b5079ccd758698fc1fe9c67a4d",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.ShellEstimate",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/ShellEstimate.lean",
+    "blob": "8c0d264cb4c7d1da96c6ea4565d1cf9d2753989f",
+    "sha256": "d4d190ba104e33df850279dce09f9002d3c2c834b0574dea68724ec1d810fff0",
+    "prints": 5
+  },
+  {
+    "module": "XuGap.ShellTransform",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/ShellTransform.lean",
+    "blob": "1d012b6739e434a400f81097e7894210083efafb",
+    "sha256": "3650bf3f4a1043c5a118be4a18014ede829a277233418e3ba5a45f77858f22b4",
+    "prints": 5
+  },
+  {
+    "module": "XuGap.ShellCharges",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/ShellCharges.lean",
+    "blob": "943d6c917456069c192457ce23dca975d869f54e",
+    "sha256": "8e9470df8a3a6bac0792d0f18b301f86613a90b874179316399b0d786ef8ac16",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.RadialShell",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/RadialShell.lean",
+    "blob": "1f13e770d0844b3b2ab60c53b2ea2848402876d5",
+    "sha256": "5e053a20c5a1eee45393bfeaf8fcd708cfb095b2e93eed42830fb609f8cc164b",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.FieldShell",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/FieldShell.lean",
+    "blob": "5e0d4dd17a571b991f84fe5725ad4f69684e556f",
+    "sha256": "bdda6df0e00c5fed7f7347af2bcfdf2978f2951b2c54f98040c09899eeb41536",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.HighDerivative",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/HighDerivative.lean",
+    "blob": "5c2a4c03d2d20555de139240394a819933c1cf43",
+    "sha256": "0aac5727b24a30dfe6e1030595394e0111f73da73227525914a81b086b490220",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.PairScaling",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/PairScaling.lean",
+    "blob": "67fb024b06a4846ab83a10c4a1c17d4c5704cb6f",
+    "sha256": "4c7b8261b0e250699cf5c7129bdd9a68545fd15cdea22b543c47aef8349092e0",
+    "prints": 5
+  },
+  {
+    "module": "XuGap.ScaledMotion",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/ScaledMotion.lean",
+    "blob": "17da58f74e9fc1d8a03eac6380aee93cb6215733",
+    "sha256": "d47a188b46a75565e01fadbc4ce73d8fd061c3ea80d8f56c274d2878aef63f31",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.RadialPower",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/RadialPower.lean",
+    "blob": "f185ca466d27e36f0acdfa74ffa2af157c4b6d33",
+    "sha256": "a7c1ef4ebe1c69350e07548d870096f02a3dd9728fcaa674daa8d4420145b21d",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.FarEndpoint",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/FarEndpoint.lean",
+    "blob": "b4bcc208338cbb18ed32beabf43eca4b1b25f218",
+    "sha256": "2d5a52246d4108e0f5f812b988c7da179aaf03337ba61e23fbf139480be4663d",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.ScaledPairFrame",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/ScaledPairFrame.lean",
+    "blob": "ebd54f50a193d701e422b18b51f04775e94b2ec3",
+    "sha256": "2626c2265e729ef6b0fa8a7a7efdb58170fb19863f4f64618e57cad880bfa218",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.UnitTerms",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/UnitTerms.lean",
+    "blob": "d50a504007f932c4b0fc38b5891f4e5bcc7c654a",
+    "sha256": "3895a71c26ea119d02e7cbcec871b922e0e57bc5041a62a10ccca5bf61ab9ed5",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.DisplacementError",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/DisplacementError.lean",
+    "blob": "9909a9319f1fc7f50a964c0b27f3e2f5cb8dbed0",
+    "sha256": "a1782197eb1fc17edf1bcb61a80dfcce7b75065b2af067986a13b0a692cb6eb7",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.DisplacementKey",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/DisplacementKey.lean",
+    "blob": "8e5d8d40da0aaf1d1d0b19a376c46a878d0226e1",
+    "sha256": "c924bce5826836ab280eaab8d9f6efefa2a58d82f4b6b19f46004cc06a8052bb",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.ScalarBound",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/ScalarBound.lean",
+    "blob": "300993adcdcb8ba6bd5512d35a27cb5655da3adf",
+    "sha256": "aeff02da01098a2ea9ace02306ae31941ee26c497386241175d26d0702f54093",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.RootedBound",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/RootedBound.lean",
+    "blob": "278de83ed820e068237b84a19eb6f4a2ecd2a66b",
+    "sha256": "6ceebbd1e2d7e33f333ae077d5f474343b757d2ca59bf9ce0c2dd2b882ce70f5",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.InnerBoost",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/InnerBoost.lean",
+    "blob": "16474409a208bbea21a2e08abbb4f0bf870ad1a0",
+    "sha256": "c6b8705716cad89aa2f0cf035ec5d38713c090a05bd25c0e73440bb2944d9a4b",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.SpinWeight",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/SpinWeight.lean",
+    "blob": "0a57e533a83e5581ae5e1de1bb2d573def8242bf",
+    "sha256": "45fb6a8eed36c1a48da11ee8c7b425617f5f6ddcb416465d3b5fa8b38c18f0d7",
+    "prints": 6
+  },
+  {
+    "module": "XuGap.SpinRay",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/SpinRay.lean",
+    "blob": "cdc4d4f3363797b89878536303de19ddb6281588",
+    "sha256": "c10228598d35ce5e4f45dd43acbca4f60db15c691a9c5bd9c30881b77548c470",
+    "prints": 7
+  },
+  {
+    "module": "XuGap.PolePair",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/PolePair.lean",
+    "blob": "57feed601d86a66dca07fd4082a653d1d286b597",
+    "sha256": "65b2cc4e60ed98a13419d33e66c354cd874308c3340c160df7664301dba9f172",
+    "prints": 6
+  },
+  {
+    "module": "XuGap.PolarCircle",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/PolarCircle.lean",
+    "blob": "499efae6ec01b45548af8a8e571fcba27ef1c2f5",
+    "sha256": "5f66c5e458fb2ec9eaa69bf4d3892b40f94267ad877795f95727519dbcc6111b",
+    "prints": 5
+  },
+  {
+    "module": "XuGap.PolarCover",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/PolarCover.lean",
+    "blob": "1f1c40c577da7c2b929b05da331ac384a41ea110",
+    "sha256": "e52f0bce6c9729c7c0c1464ce1c49e412d48e190d259460e8779f5d1aae504de",
+    "prints": 5
+  },
+  {
+    "module": "XuGap.TwoCircles",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/TwoCircles.lean",
+    "blob": "dc06b31a22ca787a3986475e7e15bfa27d046098",
+    "sha256": "08925de1655a6c7980c1acdb62058db77a997ce4998c0af881a02d97d18d2f48",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.PolarBasis",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/PolarBasis.lean",
+    "blob": "36220d86be600fedc7536a9faa24a9114e2f9bdc",
+    "sha256": "5faecc5252b8b929e948f83fe859e1fcfc67c4f995b36964bbfce4e53381a2ed",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.SpinTests",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/SpinTests.lean",
+    "blob": "fb41cab5f3670fe12af53d5e67b947efcadef275",
+    "sha256": "66142d834d36e0db4cef0059290415eaf06c165bb378e12c04b82cbfead68a2b",
+    "prints": 6
+  },
+  {
+    "module": "XuGap.CircleGradient",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/CircleGradient.lean",
+    "blob": "c1d5aa01b4001caddcb30de0c693783f043d6ccb",
+    "sha256": "c23e23f517c832ba1f7b0b6bfe6486d947449c6dc11540f78b0d272efd8286d7",
+    "prints": 6
+  },
+  {
+    "module": "XuGap.PolarCurl",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/PolarCurl.lean",
+    "blob": "f50b7a7b2129a6aafe0db7dfc4b58b539aa5912e",
+    "sha256": "da565cb614f8624419bffaf37d98897cd7c4ad79442640358c3a8f592386d80a",
+    "prints": 5
+  },
+  {
+    "module": "XuGap.NestedShell",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/NestedShell.lean",
+    "blob": "12a294cf4f24914df482ca7eac759b0bd902971d",
+    "sha256": "93cb52a232e8d566d0221213e45a8a9e07230e54b66ae4351b47d60c7b7b9077",
+    "prints": 5
+  },
+  {
+    "module": "XuGap.ActualTransferLowpass",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_original_eq15_raw_20261228/ActualTransferLowpass.lean",
+    "blob": "6d949d061c2b69f48b2c1a699af14ceea1bef6f7",
+    "sha256": "c59548e25d1538e3b9c71266be0697c7d3d681f261dc470e31776553aae80226",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ActualCenteredLowpassRings",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_original_eq15_raw_20261228/ActualCenteredLowpassRings.lean",
+    "blob": "2ffe16639534da0406ecba49373eed641265ce34",
+    "sha256": "b043334e03c12f2ef8e8c2c5ab29356ce4bc22aea0c9135250e85c0513856591",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.AffiliatedScale",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/AffiliatedScale.lean",
+    "blob": "a6475661074c91f9d69103b126a8fca56be33e21",
+    "sha256": "856ceb1ff3029045f7977b321dec39a4837ff45959bc5e53728efca32fc9d0c9",
+    "prints": 12
+  },
+  {
+    "module": "XuGap.GraphCutoff",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/GraphCutoff.lean",
+    "blob": "53e66e39d3a1587288ada8c6fb39b87db557c81b",
+    "sha256": "96f9023ba60c144de36bf1c0cffbaf40275b28e47200e67d26cf91896588baed",
+    "prints": 9
+  },
+  {
+    "module": "XuGap.GraphApprox",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/GraphApprox.lean",
+    "blob": "2bcc2e3cd251d7d7ffed72ddc0b7e27be8a52ec2",
+    "sha256": "502ed4c104c840e6c4182887b266d99fd4a8d1251ef3f202ace330752df8424b",
+    "prints": 7
+  },
+  {
+    "module": "XuGap.ActualFieldGraphEffect",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_graph_remote_20261228/ActualFieldGraphEffect.lean",
+    "blob": "24825094fc2bcd41c8fdf508c0821915b92872ba",
+    "sha256": "878ab40fb033f90fa6d8007db4abfd01d099e5d4a80432e7c2bf908312b0a0ff",
+    "prints": 6
+  },
+  {
+    "module": "XuGap.SmoothDomain",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/SmoothDomain.lean",
+    "blob": "c2ae71e7eb506e443d6b0a01b18280847f37edcc",
+    "sha256": "b0e6347487bdc9540c7fd234ad2a3435ef099f1d18ff128399d987104896fab6",
+    "prints": 7
+  },
+  {
+    "module": "XuGap.LocalEffect",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/LocalEffect.lean",
+    "blob": "dbbdb3d8ff7e333d935ece8b5656eeb1830f2d7c",
+    "sha256": "7fde1c2ae7e5ac562545d84b1b7705b4dcbfcd5a79f342f79908fbdfea2d5f47",
+    "prints": 6
+  },
+  {
+    "module": "XuGap.JointSpectrum",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/JointSpectrum.lean",
+    "blob": "ca8da02a8bff6c6c34eec976e0526baf55a3ea15",
+    "sha256": "08301cb32c235c78af945f972586c0f2c109c499f8e35d29fd29a1ac82ff7260",
+    "prints": 7
+  },
+  {
+    "module": "XuGap.UniformSeparation",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/UniformSeparation.lean",
+    "blob": "a803e51976cecc8c82bb0ff7c81801cff98a04d1",
+    "sha256": "67d34cfb60de74829a3cd150df2efea15178d66b09a1dd855c46b0a0d314c53e",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.FieldClosure",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/FieldClosure.lean",
+    "blob": "9a99b9c57ceab58018dd4b6c9a80d3536f24eb11",
+    "sha256": "c6073f760cd7871b23025ad1bbea0a59dd59daae51695d6decd154d7607488f8",
+    "prints": 6
+  },
+  {
+    "module": "XuGap.GradedNet",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/GradedNet.lean",
+    "blob": "f8ed2f261aadc4f90ea60ebe0025fed23b88bb43",
+    "sha256": "da7dd87bec09236a670da1fd9826105aa20a64931714ea5bd34dd6852cc771e9",
+    "prints": 8
+  },
+  {
+    "module": "XuGap.ContinuumDomain",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/ContinuumDomain.lean",
+    "blob": "9c3c375ef11f1eac87d60eb13babfe49dcc2407d",
+    "sha256": "a7c2754518f950a7be23f5052d69863c52bf124ca97471d7764110ea546eeecf",
+    "prints": 5
+  },
+  {
+    "module": "XuGap.SpectralBands",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/SpectralBands.lean",
+    "blob": "18b23558e8ff9a98e64f595133afbde7fdbd3f47",
+    "sha256": "a0a925aac28b8eb1a653fa8eb32178a4ed12e0d818116938310e9afcb10fdde5",
+    "prints": 11
+  },
+  {
+    "module": "XuGap.TimeDilation",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/TimeDilation.lean",
+    "blob": "01efd1d635eb584b04aeae508521b62289bd9eae",
+    "sha256": "922351dc9ad27727bdd15b83beb256d620604a6e740f8b8bf6c9239a91ab4b1a",
+    "prints": 8
+  },
+  {
+    "module": "XuGap.TimeWindow",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/TimeWindow.lean",
+    "blob": "a4808c450cf5ce64ad85f0db09a73993a67a27e4",
+    "sha256": "d5af3a45ebc33355667688a4efb55652d78336d1fb24d238310ce71763810af5",
+    "prints": 6
+  },
+  {
+    "module": "XuGap.TimeFrequency",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/TimeFrequency.lean",
+    "blob": "fde97ad5569ba67714ff44a59ae610ecd27730f2",
+    "sha256": "25739a7f6149aa86dc8288cc0bc2c41e09d0404f3c07c93ed8454c7f7b39d32f",
+    "prints": 9
+  },
+  {
+    "module": "XuGap.TranslationWaves",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/TranslationWaves.lean",
+    "blob": "d0388542374dbd954296e1a51b0042bec386f983",
+    "sha256": "f5bc337de8156a497c0a7a1b7df01e6ebdc289c5ffe651accb05ecbdc53c5c40",
+    "prints": 13
+  },
+  {
+    "module": "XuGap.LorentzSupport",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/LorentzSupport.lean",
+    "blob": "eea2991fe45f30ac40627225bd3178ef12bb5ef2",
+    "sha256": "1a84c98901c48fcd3a78170d1743cb13714d15f2fd15d3a0d1eb60b708534e01",
+    "prints": 13
+  },
+  {
+    "module": "XuGap.LorentzDomain",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/LorentzDomain.lean",
+    "blob": "134431906df4840518ff2870c925945544bd214e",
+    "sha256": "5e70634ba82b010b03a6debc9e41d6264b263c1951024dac0a42fe2f4d448e30",
+    "prints": 6
+  },
+  {
+    "module": "XuGap.SpectralEnergy",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/SpectralEnergy.lean",
+    "blob": "fbb7b5485acc7a9aa6151a99e98c320276db4686",
+    "sha256": "7bf30f35e7e6bcba8108761b3236293b697c5d5d35dbaa494639c7792f2dad39",
+    "prints": 10
+  },
+  {
+    "module": "XuGap.MomentumSymbols",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/MomentumSymbols.lean",
+    "blob": "62413063db6cf0f59929870a6e96f5246f3b1cc6",
+    "sha256": "c1120d8ecb581f9cf2187b48b92290e29ae800bfaf8e7b5bf2933f5838703db4",
+    "prints": 10
+  },
+  {
+    "module": "XuGap.FourGenerators",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/FourGenerators.lean",
+    "blob": "49668279a6ebd5782f31db477ce097c7a163906d",
+    "sha256": "6c33038707e90f257e7ed56fb38ed957f53201aed57456ffbeb41b0797f052e0",
+    "prints": 9
+  },
+  {
+    "module": "XuGap.VacuumCut",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/VacuumCut.lean",
+    "blob": "1e3b4abfe7253ea374b9cb4dd0ffb30f4bd30abb",
+    "sha256": "312c10ddaa354d80549ee303f36159514b9652609509fc31a5b310186b10a3de",
+    "prints": 5
+  },
+  {
+    "module": "XuGap.ContinuumSector",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/ContinuumSector.lean",
+    "blob": "aa10d39ee565ade03b4879b065db2a1c87c61502",
+    "sha256": "81fda51fcc690a58a89094059dc6b2d468d5e8360cef6d2d5ed992d026833c83",
+    "prints": 10
+  },
+  {
+    "module": "XuGap.DenseInverse",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/DenseInverse.lean",
+    "blob": "1c9fb47f4a50900584daa86ab20fd2f49098182f",
+    "sha256": "84f256316a3bcd8236c660b207383e9bc9086c81cc0621eff17c3772b777d847",
+    "prints": 6
+  },
+  {
+    "module": "XuGap.IteratedEnergy",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/IteratedEnergy.lean",
+    "blob": "66cfb15aba524b1528df786650e262c59bd21bad",
+    "sha256": "bdf932fc2c2f1c8a83842565eb5475626d0711d61ab633f68182acbda3d984ae",
+    "prints": 9
+  },
+  {
+    "module": "XuGap.RegularCuts",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/RegularCuts.lean",
+    "blob": "4d5ebf230e3afbb9e2d829d11f8216efe73f85b9",
+    "sha256": "72a32850494ddbbc33b548302f4a36e631c80108b8ff63ae0d4abda50df99953",
+    "prints": 8
+  },
+  {
+    "module": "XuGap.ChargeEnergy",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/ChargeEnergy.lean",
+    "blob": "8acb36bd33554cb0f4bc66281d58189e544cf788",
+    "sha256": "4d75a2cfac6caaba91bce5bd4ce52767cb69aa9aacc8bb87731d0934f5ca23d4",
+    "prints": 5
+  },
+  {
+    "module": "XuGap.TwistedJacobi",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/TwistedJacobi.lean",
+    "blob": "997db0aab68cb87d83772d9127e46f6f3f51519f",
+    "sha256": "75baa2b91e6c29b24207707f9d957d7a4da78ed5981e3442dddcc6a17aa2cede",
+    "prints": 12
+  },
+  {
+    "module": "XuGap.CutResolvent",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/CutResolvent.lean",
+    "blob": "3906a9e0cc20054b5e91a22ee45c6bb154cf1899",
+    "sha256": "63a130e0ed1ec4013bf917be545d57d03b9c0ca1be9fb0f296063bf03b8153bd",
+    "prints": 5
+  },
+  {
+    "module": "XuGap.CoreResolvent",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/CoreResolvent.lean",
+    "blob": "e3de2ffb2caa53a6e093b5c52d507fa6e4dcb883",
+    "sha256": "1f7759501e609b7b24d092b23ecc1f68cb972b35c250a65c2e5c0de69b9741ee",
+    "prints": 6
+  },
+  {
+    "module": "XuGap.ResolventStep",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/ResolventStep.lean",
+    "blob": "bf3564c65ad4ad63bc48130c834d8fc9c6705f34",
+    "sha256": "2c688e9d285b8d5c9d2a59a17983a9ee7511542b337df3e20d447c53d13ee780",
+    "prints": 5
+  },
+  {
+    "module": "XuGap.DenseShift",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/DenseShift.lean",
+    "blob": "e4957385bed91f356be07c6feb1ae84866f88731",
+    "sha256": "cbccf5f775a3852f95012dedde6a1d8d290cb8eb61f9c35a09bd394ac3b1f0d2",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.RemoteGraph",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/RemoteGraph.lean",
+    "blob": "c18c217f592395fead849e5f7d4dec22db6331f8",
+    "sha256": "a33f75cb5a80df7f9055eb2c55e519e1a9c546a6701db295f3882a4c7a2634d4",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.SmoothTwist",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/SmoothTwist.lean",
+    "blob": "4db226d9aec37f1a95416e4531d7175dd9a6a213",
+    "sha256": "2930e22e7711393391e8d106cde9a1f174ebcdd0b6d63ae6dd675c3f9f48ee7f",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.SpinCharge",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/SpinCharge.lean",
+    "blob": "bb815710ab86324f39b11b04037291bc1222b40b",
+    "sha256": "7b9bb9b477cbb22e1d61abc4f1a95c1c1db81fee2b84921586ce71739a8fd166",
+    "prints": 7
+  },
+  {
+    "module": "XuGap.SpinBound",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/SpinBound.lean",
+    "blob": "02dcf08e2a4cba3c8e14438348a30b746baa1682",
+    "sha256": "b31ffdea7af37db645ef4257cf215df3ff778ff617be217c92e36a6a920bd433",
+    "prints": 7
+  },
+  {
+    "module": "XuGap.SpinOnBand",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/SpinOnBand.lean",
+    "blob": "c44767d7f0905fe7c47e35d5f73f7edb5163f84e",
+    "sha256": "060453f922212624b104382bc54a84dab07c4c1e4bda15b31c64741524a482d3",
+    "prints": 6
+  },
+  {
+    "module": "XuGap.ComplexBall",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/ComplexBall.lean",
+    "blob": "f5575c0a58b1aa48bd458b8b456c912847bded2e",
+    "sha256": "54a46c3f8bd63b39119077953c7729387a064c83acf86c5c6da7a4c9178539dd",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.Transport",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/Transport.lean",
+    "blob": "8d551ba34e88f2c3ae402ba02c974f659bb73d5b",
+    "sha256": "8a8ecb47aeaf6287f4b00de647576b7ca710aaaf1f930af581a3143d05dbbbd0",
+    "prints": 14
+  },
+  {
+    "module": "XuGap.ActualGraphOrbit",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_local_effect_20261228/ActualGraphOrbit.lean",
+    "blob": "540d23c63c4008243c1b08135773587fb455d4b8",
+    "sha256": "459ed245b604656332619fe840ff0a02e678789a397cb6c23c0f3c40515b7824",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.Preparations",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/Preparations.lean",
+    "blob": "6d9bb9e820579350a399a0381f4bbde8f11dfaf8",
+    "sha256": "f8d8cb0a9adabe6079e99011995b41442e16c9f9ec5d2c3c27ac7f0016cd4b1f",
+    "prints": 5
+  },
+  {
+    "module": "XuGap.TowerDomain",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/TowerDomain.lean",
+    "blob": "90d1d388ce80c683c1ba1041f4f9e4237794309f",
+    "sha256": "e4ee9a0a23bb8b297a26e654231ce9137f965848c0dad7939110f632c2f9417d",
+    "prints": 5
+  },
+  {
+    "module": "XuGap.FieldPolynomial",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/FieldPolynomial.lean",
+    "blob": "cf30274e93b175ab9f9ffe1fd828975333a9f832",
+    "sha256": "4f777439cb7152fd4cc3f58e7b964d9d12775c2fede99f3e7f46958b1b0215b7",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.EnergyTower",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/EnergyTower.lean",
+    "blob": "c975865d8bc3f528ced502317f0d6ad1d6894c48",
+    "sha256": "dc1ce2640712801506ef2f9cc513d24df164cdca39766c2df1fc68360292a797",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.LocalVariation",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/LocalVariation.lean",
+    "blob": "94697007a296f683a1626c43c6eba3a3311a0294",
+    "sha256": "0431dda8fcb6675d4df53ffb1a99cc592ae87b1d93af48ae524d0dda2027d4af",
+    "prints": 5
+  },
+  {
+    "module": "XuGap.OperatorLocality",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/OperatorLocality.lean",
+    "blob": "6b95bdb1ef47f4cb4082ed18a07dff58c5adff9d",
+    "sha256": "2adff2d326770a13275c51454bdcd1a58d2b51174f6556fbd8c4d7820bb696f6",
+    "prints": 6
+  },
+  {
+    "module": "XuGap.LocalTransport",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/LocalTransport.lean",
+    "blob": "3b4fca275529c8bf5fa85a30736c2c86f1b70a70",
+    "sha256": "f20061bb351dcca7e5970f42b479f970df42736a33b0468014954073cdab9763",
+    "prints": 7
+  },
+  {
+    "module": "XuGap.MovingGraph",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/MovingGraph.lean",
+    "blob": "65915b1b2441ac34efd6bae2393095b6f1b2adfd",
+    "sha256": "143beb4ade61b0747f171d8911bf9007d264330e57d437e00a694e530da1eee9",
+    "prints": 6
+  },
+  {
+    "module": "XuGap.ActualGraphEffectOrbit",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_true_cut_effect_20261228/ActualGraphEffectOrbit.lean",
+    "blob": "10089cd461f96d4d2342f763b50c70f07e88dbfb",
+    "sha256": "65918536335eb238e11ea3f2b1f9b6c9e57ef5f925f3b333bff9ad84f4a35530",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.RestSpace",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/RestSpace.lean",
+    "blob": "638beefbcfd5fb3f0d98a9a32853d11fce663018",
+    "sha256": "6e16f1c1a0c934b8ffbf7b25d8f706dd9164c5db8fd26f204afe5ce7ebcdabd7",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.MomentumMesh",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/MomentumMesh.lean",
+    "blob": "1193ac6002b5340a28d7732f1863edb53ecc6fc0",
+    "sha256": "7fbc44d59192820e4aaa50b6e4c4d5b44f8b9de2cc18a5b8ad93f403238402ab",
+    "prints": 6
+  },
+  {
+    "module": "XuGap.FifthPower",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/FifthPower.lean",
+    "blob": "ca6141839270ed65579eb99eed972790ea78260c",
+    "sha256": "7ef32cc73d415e5766f8a217e381dc560a721a171800af719896cbf1596b3d39",
+    "prints": 10
+  },
+  {
+    "module": "XuGap.ScaledWaves",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/ScaledWaves.lean",
+    "blob": "e72a85f245af37ca127f6df9660ab0f28a612f48",
+    "sha256": "d8e342b63a3d96b7d7f99ae467ed07a26304da6aea7e9c3f1c9588121d0543a2",
+    "prints": 10
+  },
+  {
+    "module": "XuGap.SpectralCells",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/SpectralCells.lean",
+    "blob": "484c53bb0ca63c27138fe540d8ef7dca0b05201f",
+    "sha256": "2a53f052951e19c4cad64f62e6469aa1a35d08295b78638b214890d6feb9cf16",
+    "prints": 7
+  },
+  {
+    "module": "XuGap.MeshLimit",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/MeshLimit.lean",
+    "blob": "630a4eda02fe85e7eb93b890c5553cdf62e4f83c",
+    "sha256": "524c2ddaeed312c4408b55589774b1d8253bbc6323c4bb33d29756d7554e5456",
+    "prints": 7
+  },
+  {
+    "module": "XuGap.EnumerateWaves",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/EnumerateWaves.lean",
+    "blob": "b9319e97d583e4093abcf65aa5076a0069c4a1f8",
+    "sha256": "83079f627824a724f42c309cead7fced3e4c98b717bb90458e5e424a1e9ed5cc",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.CellPairs",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/CellPairs.lean",
+    "blob": "a30c0f947a30953aa434a7e61d0b51e286acf06d",
+    "sha256": "2b3778b8a486f6befb9e3399f10481b07cbd115d1bd72d5b04fb44e276380fc5",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.PhysicalBand",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/PhysicalBand.lean",
+    "blob": "e7d767ab956d62775f81b6f4779a4bdf0e64e1fc",
+    "sha256": "7ea4639563c67ac22177231f283ad651890e409d6def9aa4855651bd0616b685",
+    "prints": 6
+  },
+  {
+    "module": "XuGap.BandSlope",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/BandSlope.lean",
+    "blob": "3cc9977f40b7f68827647ba445cad80020a630e1",
+    "sha256": "442cd9cbe07e77959cd034256ceb5f3c667f727f11acc984636d344a91dd268e",
+    "prints": 5
+  },
+  {
+    "module": "XuGap.SpinSymbol",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/SpinSymbol.lean",
+    "blob": "42ffbdf6410e6ef431fdf000c05c003d739923cc",
+    "sha256": "549d275cd619a87aabbddfa5117d5705c7d4a3adf319943a3d8e971f58aca930",
+    "prints": 5
+  },
+  {
+    "module": "XuGap.NullGenerator",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/NullGenerator.lean",
+    "blob": "f843748f90cf6cf18034920e5e5ed20d5b100837",
+    "sha256": "1ecdb7d826ec6a94d66bfe0ebdbcfcc798945e2570aea905832ebf879b9d701c",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.MovingDerivative",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/MovingDerivative.lean",
+    "blob": "87fcbc21e4a2c55cd241b00fab2f493596b5a437",
+    "sha256": "c6feecf2f32970d705d2201fa8f1daa6106e94109ca12e8546c2b8816c795ac1",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.AxisMotion",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/AxisMotion.lean",
+    "blob": "a63f6b66d5db72abd22b6dad5e8f08690aec84b8",
+    "sha256": "ebb4f9375e19e4f229d7368ab3c5e1bf10f352a45baf6ba7ac1778bccf4c817e",
+    "prints": 7
+  },
+  {
+    "module": "XuGap.WeakVariation",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/WeakVariation.lean",
+    "blob": "0890b6f848b28c9db71ec91fd52d7982a10fe6f0",
+    "sha256": "6dd00995d456aad83892d2fc4cc7914c1a47b2a440b850cc1ab74fd343c5f257",
+    "prints": 5
+  },
+  {
+    "module": "XuGap.EnergyBlocks",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/EnergyBlocks.lean",
+    "blob": "f5aebf7317dabe80d08cf930976dd01a81baf30b",
+    "sha256": "b8030c10d42461eb151101ccec545b7e793b0dde4770893077b1f590d46b5b21",
+    "prints": 5
+  },
+  {
+    "module": "XuGap.TimeShell",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/TimeShell.lean",
+    "blob": "ca7e9c4f666ea5bbe17581ac9596d4e16e64ec76",
+    "sha256": "d0e16c30f2a324de5497e85a32b516fc8fe184846c90cb9623c01eb6238914c0",
+    "prints": 14
+  },
+  {
+    "module": "XuGap.TimeShift",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/TimeShift.lean",
+    "blob": "96c2ced9dbeaa386724c3f65cc25de750b6a3587",
+    "sha256": "8c1d1690d6dc2b82f3cd08f4cd7dece97e7a7fc680a3f2c68e124dddc5cc30ee",
+    "prints": 9
+  },
+  {
+    "module": "XuGap.TimeRegularization",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/TimeRegularization.lean",
+    "blob": "eaf55a48baae470e5c0a6fa0c0dcb8d3ca4c2805",
+    "sha256": "4573520dc44d39f6bf9fc96ce3f315ef84e470824776232e8dc79a3d14a3e38f",
+    "prints": 6
+  },
+  {
+    "module": "XuGap.SmoothApproximation",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/SmoothApproximation.lean",
+    "blob": "d4d3cfa09a61373a539ecda83a4c2422476dc986",
+    "sha256": "426ba1c1793acf1fca7ea5da99a72e90cb6b9feb2e9cfb5af372f72b9d56418a",
+    "prints": 6
+  },
+  {
+    "module": "XuGap.TimeApproximation",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/TimeApproximation.lean",
+    "blob": "c07ca7c1ea8993e325d916d078889ebccc31b19a",
+    "sha256": "d3429077d8b3d5a80b116464342158960a731aae74c7354bc9b7f6011f1debd3",
+    "prints": 5
+  },
+  {
+    "module": "XuGap.TimeWaves",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/TimeWaves.lean",
+    "blob": "47e20d504f6eca7de53c2c7ba5757570155428c0",
+    "sha256": "e8b096ea22079a8b15054f2c3f1bab4a5f29d39185decba8fd836dfe1c4a7860",
+    "prints": 6
+  },
+  {
+    "module": "XuGap.EnergyEndpoint",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/EnergyEndpoint.lean",
+    "blob": "98cc4e653433b3ee149c75315279ba3873d7495b",
+    "sha256": "963ec0cdceed4d3c9bd23afddc1b45370715ce5dfa419d4429515364e904ea66",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.EnergyGrowth",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/EnergyGrowth.lean",
+    "blob": "6963b1667a8f76881826bb9c7568c9aee8dbd16a",
+    "sha256": "7546357037633a19dfc418b8c5dd25799b1cd9e8858d8780fa71bbf25dd14fd0",
+    "prints": 11
+  },
+  {
+    "module": "XuGap.TimeTail",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/TimeTail.lean",
+    "blob": "2f5fed8514b0422edf33cba4379957f2cafeae4e",
+    "sha256": "a67ff157dbe1a0029513986eaede0f75ca505dd39a02a27d28a4a1f89109899e",
+    "prints": 5
+  },
+  {
+    "module": "XuGap.LocalSmear",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/LocalSmear.lean",
+    "blob": "a30ec88bfd632761855c7d33890e4ca024705f00",
+    "sha256": "00cd0340603c454a4b948dc197a4c71a8368938f3ea9b92273a1f72fa5141f0c",
+    "prints": 7
+  },
+  {
+    "module": "XuGap.TimeWord",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/TimeWord.lean",
+    "blob": "0cb5122dc73d0c4c7de5337aed4f8598378e9994",
+    "sha256": "1b6cd66144d839d1377522e8912f40c4f47d8ded5ca70deac126f6a4fe8d7a6e",
+    "prints": 9
+  },
+  {
+    "module": "XuGap.BandDecay",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/BandDecay.lean",
+    "blob": "68ae967d7f3aad8fbaf17b32b8026d6f45161e5a",
+    "sha256": "82ce03e7b14378480f76d1efd433dc32bb665baf550c898cc54986d795639e71",
+    "prints": 7
+  },
+  {
+    "module": "XuGap.HighFactor",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/HighFactor.lean",
+    "blob": "a1a6c0892db4530546191f3dc7154e9588f92bc4",
+    "sha256": "90231c3841c6b3b33a8a3941046aabfeac23c1f9c3d9f001c0d3ec646732f2ff",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.TimeTelescope",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/TimeTelescope.lean",
+    "blob": "19c70694a76d36c5a02384449af4a8a5989273cd",
+    "sha256": "8b7e29f96fff1b48d820134bd7b73b98f21a9168a45eda885825fc8820bff528",
+    "prints": 6
+  },
+  {
+    "module": "XuGap.EnergyCompression",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/EnergyCompression.lean",
+    "blob": "6c26db96b022a3ca4a9bc0a0a95a732526d397f1",
+    "sha256": "1ece6db89449ed6c99a33dd7c10184f54bf3a00d321c4f35f5144e097232a41f",
+    "prints": 6
+  },
+  {
+    "module": "XuGap.SeparatedBound",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/SeparatedBound.lean",
+    "blob": "222846316b87a6ed1b7bbd8e7688866fde06aa0e",
+    "sha256": "2b84c1f085f36680c3e0a797909b6a488cd7bae50f0672c44696f2119b05ee7b",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.TimeProduct",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/TimeProduct.lean",
+    "blob": "31173ba22547f96466076758868cb45c815fad1a",
+    "sha256": "3fabb145b4858e46e36c2c9b58649f0d25a997f6228f7ffbbdc7da8200aee5e6",
+    "prints": 6
+  },
+  {
+    "module": "XuGap.EqualTime",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/EqualTime.lean",
+    "blob": "8633e1e75934e427259f3be37bd09ff3ddbdd21c",
+    "sha256": "2ab8bf6da5558b2f78b5198212808600e69d1e5989cdf29f8a82eb8c480e7423",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.CompactProduct",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/CompactProduct.lean",
+    "blob": "e1a13174343052c74a666dc95d3ef294f3a5472b",
+    "sha256": "ae9137dfeca0fe983ff25378a6b512061610913084383f4f33344de6b8ccc86c",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.ScaledSpatial",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/ScaledSpatial.lean",
+    "blob": "8272fb044721cc05e7db146f5ce3f6a567c2226b",
+    "sha256": "4d1cc1dd6acbce57dd797d9b44deeb0fab9d2bb5903be48bb3d6f683cf8c9954",
+    "prints": 8
+  },
+  {
+    "module": "XuGap.SpatialError",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/SpatialError.lean",
+    "blob": "dee700e68adf5309b75556d8b4ffb61e3caeb8ef",
+    "sha256": "c01200f927ab09c6b488a9ce74794541fbe732fc30cb9bb3a73b0d2fb77faec3",
+    "prints": 5
+  },
+  {
+    "module": "XuGap.CompactScale",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/CompactScale.lean",
+    "blob": "1e4d171524630965d8a1db803d0ab775244d43de",
+    "sha256": "e270f65e68b1f2d873f041aa44f4600b8f3a6e2633b4950c1329d0b7c78d0995",
+    "prints": 6
+  },
+  {
+    "module": "XuGap.PositiveBoundary",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/PositiveBoundary.lean",
+    "blob": "e632d525c19b87c977f34f7d6b330e64a47d5be2",
+    "sha256": "95d9df402ce3af6f078b974212f097f57d4bcd6121ff1c2a44a6afe72bde76c2",
+    "prints": 7
+  },
+  {
+    "module": "XuGap.TimeExtension",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/TimeExtension.lean",
+    "blob": "63969272793c9096034a6d06e8e031a211284470",
+    "sha256": "c4e9b7836da7d71801522bcdf100f4f1bf9bcc56cb9439b37a80bf492a9ce990",
+    "prints": 8
+  },
+  {
+    "module": "XuGap.ShortSpan",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/ShortSpan.lean",
+    "blob": "bc6f348370eaef01c6e6f65b090eac3db9b1feb8",
+    "sha256": "cfd0a51acc0f0cc99ed428eae9c8c0c5268b655b69f9f896db33030b79646fe4",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.PositiveColumn",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/PositiveColumn.lean",
+    "blob": "419fb05c32cd07a2d11c85c47f25f0e7863d155c",
+    "sha256": "1daa3b1fd7fb842cf260dc940931e333b60ed452d302c2a231a8f6075eec7195",
+    "prints": 5
+  },
+  {
+    "module": "XuGap.UniformOrbit",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/UniformOrbit.lean",
+    "blob": "96c7db64d5b6daba9253bfc3ba47646acac12206",
+    "sha256": "e2f98580446035aeb1766c1774f2c88e5e23cecfe3aed39dc6d38ab472cde4cc",
+    "prints": 9
+  },
+  {
+    "module": "XuGap.SmoothedColumn",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/SmoothedColumn.lean",
+    "blob": "9e2157eedc57d6f59feac529bb454d33ae84bb16",
+    "sha256": "88408f611da04f91582607403dfb261e2deff9ed758d93fe243680f68c1141af",
+    "prints": 6
+  },
+  {
+    "module": "XuGap.ColumnWindow",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/ColumnWindow.lean",
+    "blob": "1ca1a9d14464aa9b64425905db03ab0e56107ddc",
+    "sha256": "1feb087acb16a67b93197e70948ccb748e154ba96a430d44fefd764e00acaa1c",
+    "prints": 7
+  },
+  {
+    "module": "XuGap.ColumnVacuum",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/ColumnVacuum.lean",
+    "blob": "5a88689b5dfbc24148569cbb10a9e9f6d812d397",
+    "sha256": "863f31d25eeb87fa11a840c9ec00d2f723f0f1382aa9d966855fc7111068be87",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.GraphSum",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/GraphSum.lean",
+    "blob": "3d21acac74408a2e57257b52abb43c7ca4b45275",
+    "sha256": "624bfd30a67c294c625880ff8688861e170789f257fa178343a9a7fc6c41f0a2",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ShortLift",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/ShortLift.lean",
+    "blob": "461ac4640d9af058026cef1128f621511297a3ca",
+    "sha256": "374dd8ad3c2d07575611de7f6b29073b75378170be98120b543e3865178b6aed",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.ShortSeed",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/ShortSeed.lean",
+    "blob": "a1820ad871726a07856dbb330b7028ec7f3b3959",
+    "sha256": "90739b8038bdf6a5b09f8791b97eccb06ea0978a0084d540a047c02f866d4064",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.AverageOperator",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/AverageOperator.lean",
+    "blob": "db22800518e94d3a90a2349152777d26ec6f2794",
+    "sha256": "4dfca147cc5aa2f2bba29b20723a885391f61b89383af529ac3dbb4cb92b4976",
+    "prints": 8
+  },
+  {
+    "module": "XuGap.ActualRapidBandMap",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_borel_spectral_20261228/ActualRapidBandMap.lean",
+    "blob": "1b6478fbebd188850e3e067dfb715cee7d1a5879",
+    "sha256": "d21692369a58ca0a250446fd876b79bd731893aed89023343ba2c459f90c292c",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.ActualSpectralEnergyGenerator",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_native_field_energy_20261228/ActualSpectralEnergyGenerator.lean",
+    "blob": "8131262a1cf7fc68e4e7b4f284932dd344328501",
+    "sha256": "e563188dac2be1c546d1f1425b68b9171693d811dbf789c25458e886854d2ad3",
+    "prints": 5
+  },
+  {
+    "module": "XuGap.ActualSpectralEnergyWeightedNorm",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_native_field_energy_20261228/ActualSpectralEnergyWeightedNorm.lean",
+    "blob": "bfca443f26e0c5fad4df6ca9ffe9df0f06c4f821",
+    "sha256": "a0e68f132575c61c3d0ebea173944ce8093e72a3b9e3202791de42d563dad719",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualSpectralPythagoras",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_native_field_energy_20261228/ActualSpectralPythagoras.lean",
+    "blob": "480d090d168fdaa99018b7d56236d1f4a6df1e67",
+    "sha256": "a09b63d2b4180398b321d7c7a290a952e79423a385a5626610aee6645392437e",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.FixedInverse",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/FixedInverse.lean",
+    "blob": "d2a0b061d4113da32b13e75cd8b339499027d10c",
+    "sha256": "31034558672b5a709f0ffbc185e37a9e131d25370f293654830059ea2966e3c3",
+    "prints": 5
+  },
+  {
+    "module": "XuGap.ShellQuotient",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/ShellQuotient.lean",
+    "blob": "fc6f67412c564b1d1c5dacd3edef166e03ba2dc3",
+    "sha256": "3372c3038d64ba8bd57cf7b49b4043812101f3d84736e7150a6977ed62f92730",
+    "prints": 6
+  },
+  {
+    "module": "XuGap.RootRemoval",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/RootRemoval.lean",
+    "blob": "1b7bb2e77a616b06b7742e8c48e39efa15e94e37",
+    "sha256": "aba0507717aa95aa1cf3e1ee7c57cc68cf75d05b0c79be33b984dbd52da46e8a",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.PolarRead",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/PolarRead.lean",
+    "blob": "434119f7e97b3ce334c1888c6aafa69dfc95543c",
+    "sha256": "6e6cab6b6656a7e6934cf95aede5dc1ce98799f566714d3c13f4496748ab2647",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.RayScale",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/RayScale.lean",
+    "blob": "e87d7d0669a8558e3cc8cad6e1d381141e1a187a",
+    "sha256": "986733ce275a8a002b82528d97bb20576b1e742d26b40a1f69a723d7e75fab27",
+    "prints": 6
+  },
+  {
+    "module": "XuGap.RootedGradient",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/RootedGradient.lean",
+    "blob": "c39928d8a511b5289c34a334f7154d79fa1ace37",
+    "sha256": "9019913200b1dafd90eac6408c28064501521004ec96bfb182b8636c7c66ca86",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.CircleMotion",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/CircleMotion.lean",
+    "blob": "ebe95ee522ba5dca2429b6f73b0c54ae8700f601",
+    "sha256": "c17ccaf66caac8cbc90375dffe465f7dcae97e7d3d46ad75c8c5f90212ee7488",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.CurlBound",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/CurlBound.lean",
+    "blob": "b82d5db0a14184889b43240bfe2e72f11e23758d",
+    "sha256": "aed39eb6584e21824e309dc1f9b04607657e9d5b6d358c6142a812adc2ad565a",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.HookCubic",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/HookCubic.lean",
+    "blob": "d146ee87241ac7c407080a0f6e1feea50096155b",
+    "sha256": "ebf6992dcf4f3683697bafa50186b2ce0972ff4d1d22cce04c5e6e2b3f19fbe0",
+    "prints": 5
+  },
+  {
+    "module": "XuGap.HookProjection",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/HookProjection.lean",
+    "blob": "87c8098be5b1d153ecfb816e567b0ce9df528793",
+    "sha256": "60d931ef8fe314b2ca6d91700cdd500a351f5f21e4e3a18da05ceaf5e2d6539f",
+    "prints": 5
+  },
+  {
+    "module": "XuGap.HookSplit",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/HookSplit.lean",
+    "blob": "bde84d743d7348781bc7abd4faf2c19476ec9931",
+    "sha256": "8ab5719f9dd23ec1ab5cd7e42f89ba1734f8ed5ba9889b2aa54d7217026d396f",
+    "prints": 6
+  },
+  {
+    "module": "XuGap.HookDual",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/HookDual.lean",
+    "blob": "c0e2caddbf6d4458a8a04b4ec929364e3963b6c1",
+    "sha256": "91184320d3a162e68dba43e782230d6c2cb888af39a31472a21fb5e5f470b500",
+    "prints": 7
+  },
+  {
+    "module": "XuGap.HookCurrent",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/HookCurrent.lean",
+    "blob": "3f8bc456923210a78618579312f69586cc426e3d",
+    "sha256": "5c4864b75d15e000a5d1203c9d88c22934791e6d0d9278dba0ee5134472bac1a",
+    "prints": 5
+  },
+  {
+    "module": "XuGap.HookFrame",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/HookFrame.lean",
+    "blob": "fc1d678a5ef528a0054600448d755d357d376036",
+    "sha256": "170c66daf3657cae1039628f2783c63a5f014aa2d506d8a0b9facea465a7e2ab",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.HookPair",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/HookPair.lean",
+    "blob": "0c6a0f8053f4e41014d0c2e174f6e25ad8eea666",
+    "sha256": "0565981a95da23e7c31e0fe3c6c439b5cf594f97ed909409f963669d29a112aa",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.HookVariation",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/HookVariation.lean",
+    "blob": "58d62596d0de3ceb8dcd1a4ee0dcd2997e4181ca",
+    "sha256": "25e07bc9a84d13d3f4af5918d63f3e1172b3364b52a8126047f9407d6c4739d4",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.HookIdentity",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/HookIdentity.lean",
+    "blob": "649708282927f445c4305842dfd29a26b3dc4375",
+    "sha256": "e20ce5620f87b9ec541a324ba29c0d69b3a16d0b7a66b6e5fd56e1f78e12a6ff",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.HookReality",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/HookReality.lean",
+    "blob": "2ac06992146b154322ed47fc0c279f631777f2f0",
+    "sha256": "5138c8660b10e96d9ed0b8d4ea87bdf72613c833e8681b5e0ad1557c6eff31b3",
+    "prints": 5
+  },
+  {
+    "module": "XuGap.HookTransfer",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/HookTransfer.lean",
+    "blob": "81f16188530d146317107bed8f58fe29e7bfb29d",
+    "sha256": "9ca37af1732b5c18405c9503d01eb0f75428dabc86c39c2fb31d8987cb112d8b",
+    "prints": 6
+  },
+  {
+    "module": "XuGap.HookDirections",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/HookDirections.lean",
+    "blob": "02aca5505529f0a55135a60291cc64883dc4fb32",
+    "sha256": "5c22185e314ff6464999b43d4e76ac4cceefd81510e4f3984699b765871aa58c",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.HookOrbit",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/HookOrbit.lean",
+    "blob": "3207f64d82a52e3925b6de61a9b9bf84aa416090",
+    "sha256": "31950240c36ffb4979cb4e78a4d8133ba7c25b48c38c9bc69aeadd0b6d3e0fe6",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.HookAction",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/HookAction.lean",
+    "blob": "efd1c45e85f9dc898936c9bd657bebd379bb3333",
+    "sha256": "b98bff1d66a3d0fc14b36995739831c4cccca5c76e443181a4c49f69abdde572",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.HookComponents",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/HookComponents.lean",
+    "blob": "9a6e646b98b91e8b6a652c39e5a7e8de0e4a94f0",
+    "sha256": "74e10e8a8606040647507a0cff9582a6ee467ef1f845cd0ce80d3f18dea884f1",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.HookAdjoint",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/HookAdjoint.lean",
+    "blob": "19c44226c54605309a4ed4546674e61794787cc8",
+    "sha256": "ad9f0485841074c4b41f7b1e9e630db360f3331ef2bb22924a8c326d40ec3100",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.HookOrientation",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/HookOrientation.lean",
+    "blob": "34505ca2288259318480ccb56d6322aa0835bade",
+    "sha256": "31c1b44cd74854eaf0618136f8bb080211ba48df5050473a673dc70bf3a799b2",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.HookBound",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/HookBound.lean",
+    "blob": "228977450ec8c6e23c399b4bcf5821b5f74bc12a",
+    "sha256": "06511d0a128a5327056e136f4bee6fc391d1dd6f10a3e5cd5376c1cfeb48a0d4",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.HookCartesian",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/HookCartesian.lean",
+    "blob": "2634901211ea80327e8d8d047fa0e33e4137999a",
+    "sha256": "c6c9eb5057e65a29d63aa6fea6d453f4b9a8e475a653017d248c486770cb3cfe",
+    "prints": 6
+  },
+  {
+    "module": "XuGap.HookPhases",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/HookPhases.lean",
+    "blob": "aa3c090a22ba9baff3f8d6d87f534a24eb317401",
+    "sha256": "b1a666ba84a83028fd409725807f20f82e9bdb98a0711f95f79e1612805b0450",
+    "prints": 6
+  },
+  {
+    "module": "XuGap.HookStress",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/HookStress.lean",
+    "blob": "e2fd5326d2229ac470d2efeeaf65e03744e9d0b6",
+    "sha256": "84a353b642a7538347bfd947fd1da194508f49037c19577029ab89bdb6a851be",
+    "prints": 5
+  },
+  {
+    "module": "XuGap.HookShell",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/HookShell.lean",
+    "blob": "7c1ba93f02bffb1cb7eb4bb02b5a027072541886",
+    "sha256": "9e45ac8bf82667a7adc1cbffc0fb3589d332bed61c6cac2575ef2e238e113adf",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.HookMetric",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/HookMetric.lean",
+    "blob": "108361beee72e14efb26520fee216afe0bd3eea5",
+    "sha256": "d209e5387c515e758f74c8183f80f5264f9a1280304a63a7d999d05b14dd2428",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.ConeDensity",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/ConeDensity.lean",
+    "blob": "2e00f427d3edd7db72db3ddeb8866bc6dafd6a4c",
+    "sha256": "b83c26d5929925b38c6d22c621ec2407257f5ee7cb102e0020a2ff2f65f5d6b1",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ConeOrbit",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/ConeOrbit.lean",
+    "blob": "edc8447fa03b20f7d043300ffe0e98e946e66ec3",
+    "sha256": "10a3d4f515fb5bc45155dd2d79c4eba892f7a2a8c7f9e7ed941b45d6a7a72195",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.ConeStabilizer",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/ConeStabilizer.lean",
+    "blob": "fd889b487fa4430aee6b5d13309901bd8b948eae",
+    "sha256": "43e241107a58538ca15b5808fc7b8f0fa12a8d61120a1e2cde39371ee91b729b",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ConeShear",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/ConeShear.lean",
+    "blob": "fddab7bff5544a231ec4c84da6ca051dab8eccc4",
+    "sha256": "8c7b57c6740e8bed546f86e6b5c88aafa5fdc6dbe3ba4bde3ddbac9bd008592e",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.ConeSymbol",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/ConeSymbol.lean",
+    "blob": "5922b109fb04d649a60533b32b8ed6bb971bbd72",
+    "sha256": "aa40a2d456fa98723bd5192c3f9fb078257f465626a912497706d47e5fd7e4a5",
+    "prints": 6
+  },
+  {
+    "module": "XuGap.ConeLift",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/ConeLift.lean",
+    "blob": "02da9c2b781a4571ed95a970c99efa7042685d93",
+    "sha256": "8bc1b6fca14f6bed05da0c606915a683c9d9a764c2da20f4abcd858cb8545b4b",
+    "prints": 6
+  },
+  {
+    "module": "XuGap.ConeSpin",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/ConeSpin.lean",
+    "blob": "591493950458445e07a6305af0062a1c68a4ba0c",
+    "sha256": "da083e653e9e3cc7cc59cd314ce2f055e104e114835a08ad5959c4b71aef915f",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.ConeAxial",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/ConeAxial.lean",
+    "blob": "4e98a2757213e9e0f8fb93b5308d18e3e793ed9c",
+    "sha256": "67fd1159732e5d8a35c9da34d81467dfd7057dbadd210e9635b5da3360bc1f6e",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.ConeDerivative",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/ConeDerivative.lean",
+    "blob": "4c0ea0c9b60cfaa7f17cef363baeee7a5a5d8b7a",
+    "sha256": "4976862b66b677cfef93b860e96a3dba384a5a5f76307d2902c2a87c26d53623",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.ConeCoordinates",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/ConeCoordinates.lean",
+    "blob": "3bae382bdf141cd126bcaff8e7b060beae68ac5b",
+    "sha256": "2ee4f229a0d73a26417459a726eeb565b39831f7dda7bb462a3bad19ad50e950",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ConeResolution",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/ConeResolution.lean",
+    "blob": "71d1435d8bf98466ed8e6b6b4777ec92a17fc2a6",
+    "sha256": "7d59fb02c04cbc02093c3abbd1b6c4cd810892c51c78158704cc275ec8e16693",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.ConeCharges",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/ConeCharges.lean",
+    "blob": "1fd4ee1e7e2daba64b1ffa79b73fc4b68cf0e3d4",
+    "sha256": "de291f529e3a9aa4659b2bd949f6aa9422a54ad4e8140f19e4f1dd53c92424e8",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.ConeTensor",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/ConeTensor.lean",
+    "blob": "2dd37d150c02ba1f078d8884fb7ee16188670c4e",
+    "sha256": "c525322cc785bfbf691c8b66c6ecc81d33fdce3b5c9e793b58c9a4e6c285f501",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ConeLow",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/ConeLow.lean",
+    "blob": "c4478cb9b2f386db7fe5188ac5dbb2284279927d",
+    "sha256": "d99e222fc264f203c6719edc3f4f1150689ef3c0db8958388cdb99c0a27e3a77",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ConeSum",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/ConeSum.lean",
+    "blob": "58db26e456c891d50ab044567010e4f23603c901",
+    "sha256": "87903d382e93e2c8b70cb1a8bad33c8d74ff7ca8e5406c4985af72853c205012",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.ConeBand",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/ConeBand.lean",
+    "blob": "0a5953620bb11059264bf9194154cb489b3bd9f1",
+    "sha256": "589610c7ead393703a58efce3e070ed5f7ca0d41e8750653c9900bb603aabaa6",
+    "prints": 6
+  },
+  {
+    "module": "XuGap.ConeStrict",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/ConeStrict.lean",
+    "blob": "ec019fb9f2082c071a711bc3b9d7679ecf62e58a",
+    "sha256": "2be9362c98534beb91831eb9f08aa9645bbdcb1a384ffacc3cfad29b15c62302",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.GraphScale",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/GraphScale.lean",
+    "blob": "f397952e9e3a92aa4ffa76a08448852d48f782fc",
+    "sha256": "4f556ef9e1347763ee1c0fcdcbc5bd0fdea16034030f1878cbf591a74e48fcf1",
+    "prints": 5
+  },
+  {
+    "module": "XuGap.ActualSpectralPowerCore",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_native_plateau_20261228/ActualSpectralPowerCore.lean",
+    "blob": "eac93e5f7336f3dc65b5be3a02806de7d5c65c35",
+    "sha256": "3c396e1acd1a70374a2b75eb2f52bb1fee5d54dbb25fe54cffa11496e4811c02",
+    "prints": 6
+  },
+  {
+    "module": "XuGap.ActualDoublePowerCore",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_graph_remote_20261228/ActualDoublePowerCore.lean",
+    "blob": "d6bf201416aeb354330b475755540c4f70de7783",
+    "sha256": "3482e85ae267c25681b1778ff393ee3170dbd153a187af7e7a6769f8cf219a46",
+    "prints": 7
+  },
+  {
+    "module": "XuGap.GraphPower",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/GraphPower.lean",
+    "blob": "9fbc38af27a841ac8b3bc043bb2841c459cb8a92",
+    "sha256": "fdb511980544a3aea3141e896505ab771b2d2c7f214272a774040cdf7d1a818d",
+    "prints": 5
+  },
+  {
+    "module": "XuGap.GraphDense",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/GraphDense.lean",
+    "blob": "3f51adb4526664db4ee57a2e92ba7d9d76fbe892",
+    "sha256": "77ca1aa2620e227ade2d0b1184dc201c97ff93d76b84a2f09f5aa54458d07830",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.GraphInverse",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/GraphInverse.lean",
+    "blob": "ca552af7c8aa2cd41c57fa26d62f412d61c0e1c6",
+    "sha256": "d79190a677446699375a7ddad31ef0ec8c25cde581e6fd3eb0b8c3a638cbfa33",
+    "prints": 6
+  },
+  {
+    "module": "XuGap.ActualGraphEffectResolvent",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_graph_remote_20261228/ActualGraphEffectResolvent.lean",
+    "blob": "a700de0696e4a2130b45fde1b20db8420c0c5286",
+    "sha256": "570d1ec92820bfb097d24c89380d533a0dd6bedf40792c1abdf16fbae4a3b75a",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ActualDoubleRemote",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_graph_remote_20261228/ActualDoubleRemote.lean",
+    "blob": "01463a9c49cf64cbb6fe851d3671fe8437ac6cbc",
+    "sha256": "5363c950460dec95d2f14dedf7f78091c8b55a18c07c46ec1d9dd8cff64175db",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.GraphClosure",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/GraphClosure.lean",
+    "blob": "a01e4689e11b216545f12c3872a049d5f1bbceac",
+    "sha256": "e844063aacd74391cc8d70cf8afb7b38d4fe282522d9c0e8d591416113f78f63",
+    "prints": 5
+  },
+  {
+    "module": "XuGap.GraphResolvent",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/GraphResolvent.lean",
+    "blob": "6baeff56ea038d2559895b59dcc49053a8761b3b",
+    "sha256": "ca44b1e7599250fe341764db92197049813d04a02cc6673012565c64dc164230",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.ActualGraphRemotePreserves",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_graph_remote_20261228/ActualGraphRemotePreserves.lean",
+    "blob": "a62000449545f850199b1d223693e66791764f5e",
+    "sha256": "027c70d9e75ea9421cdaf1341df8e2dc56eb8968191d193a28713afe145ba60d",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ActualDoubleEnergyRegular",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_graph_remote_20261228/ActualDoubleEnergyRegular.lean",
+    "blob": "079a0b7c57c74bc2f5e38c077e79a5c517910f82",
+    "sha256": "9f756a50c2f66603ea3adc602b20d307c026147977b8c04ec44f51a61e78d03b",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.ActualCoreResolventAllPositive",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_graph_remote_20261228/ActualCoreResolventAllPositive.lean",
+    "blob": "60ec05516d82fa2b851398c0aad9029ab87346e0",
+    "sha256": "3e56fcb5d831b41b5f25b15be5a7c67888409f46bb0483e1861896c8843dd3d6",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ActualGraphEffectRemoteStable",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_graph_remote_20261228/ActualGraphEffectRemoteStable.lean",
+    "blob": "061ee7d22b47fce352ba9426938521e17a0b3a2f",
+    "sha256": "a22e65f02cd6c49a2dca0bad6fe32deb19b752b3ff84bf830853ba0ab93f8d06",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualAveragePairCommute",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_eq18_20261228/ActualAveragePairCommute.lean",
+    "blob": "484ec865539787d517e0bdfb0a9a774c973cf59c",
+    "sha256": "49f8a70bece6a8c34e1b27851aece1bdae38675c422ab448c8d63d7d83cfddcf",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.GraphAlgebra",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/GraphAlgebra.lean",
+    "blob": "cf7f180c1d75d5aad53da5b3a703aed97b352215",
+    "sha256": "7dd7bfda22771fb73dee9f28a287dd59e86b13e09f24f76f455cb1ab274b3579",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.GraphTwist",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/GraphTwist.lean",
+    "blob": "d5686446725bf590774cbe73dc5fdb1082bb3f3d",
+    "sha256": "cb2589671638f11566c10edb42877c7690e1b8602598ff3d740f419d7b9ad6cc",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.GraphHermitian",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/GraphHermitian.lean",
+    "blob": "d049d1a8459b057be1aca8215b8a444ca5f8761b",
+    "sha256": "a9c6ba01145545c072eb6da7665c4387681e8c2640546c7b44d2985e90b7b95e",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.GraphTime",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/GraphTime.lean",
+    "blob": "9d74694fad8f846093aed2ed5ccb95cde4fffc14",
+    "sha256": "e410ac0b654c8a780a2b24101c6b94adf8ac0781b626926e099391a7ef35e987",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.ActualWeakTimeTower",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_compact_smooth_20261228/ActualWeakTimeTower.lean",
+    "blob": "38334c0c5dbfb86185acf384ed2d5a04202c3252",
+    "sha256": "568f27cb91a546f85e04c0fb62a176611d4e94709035c293f95976d3b15db349",
+    "prints": 8
+  },
+  {
+    "module": "XuGap.ActualEnergyTranslationGenerator",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_graph_remote_20261228/ActualEnergyTranslationGenerator.lean",
+    "blob": "9ea3b0fda934d245bb50f7bedb74522f2653fff4",
+    "sha256": "c1b398c9ee975890bbc8935b7f90746f24e3d993e1a9aa47d30b2e5537af230b",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ActualAverageIntegration",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_compact_smooth_20261228/ActualAverageIntegration.lean",
+    "blob": "aca6798793e327eff80afc0a104fd86fa36abe09",
+    "sha256": "e20b1e9245f1b1272722fa33098c5ce6bf29fb3fc152575dbe801bedcb24228c",
+    "prints": 5
+  },
+  {
+    "module": "XuGap.ActualAverageGraphStable",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_graph_remote_20261228/ActualAverageGraphStable.lean",
+    "blob": "1077e7d5d39aa815017804ba03ef8720217b3567",
+    "sha256": "e1a114119e8b96ccbe4f08c2393a1cfb31143ca79989e0cb0d903df1703f61ff",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualSmoothedOperator",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_compact_smooth_20261228/ActualSmoothedOperator.lean",
+    "blob": "1e5cdeb365aeb07cf138414c9e7f302f046813aa",
+    "sha256": "663a9a06eaf1346fa300938bd0dbb51d6b52f56be0cd24c3c9d771408138e200",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.ActualSmoothedEffectRemote",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_local_effect_20261228/ActualSmoothedEffectRemote.lean",
+    "blob": "785419f393306ae204a71d4b8857424c521c9bd1",
+    "sha256": "14f5023847478ac51acf469e30a4d60265babf6275a694d74d64508eb5933d49",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualShiftedPairAt",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_eq18_20261228/ActualShiftedPairAt.lean",
+    "blob": "7444d41a08dd00bfcfccffc5e909dda068796901",
+    "sha256": "f32a32c7db222fc3c733bb3239f6b477b74bba4c6ba479603766fa3a23dc77fd",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.CoreShift",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/CoreShift.lean",
+    "blob": "995a072cd0456ded49dba8e19c37fed528e9573e",
+    "sha256": "ab62b8b10d60e0f61a830b76baa8a36ec56f5a4e97f11044f5807cd67246f7eb",
+    "prints": 5
+  },
+  {
+    "module": "XuGap.ActualShiftedPairOfCore",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_same_core_locality_20261228/ActualShiftedPairOfCore.lean",
+    "blob": "7a4c0f24001a19e973cb1b10bd13bd0fd4972607",
+    "sha256": "bf4baba376522b3e91961d5d321fdddb5c51072ad78cea7d809af6f85a52a1f0",
+    "prints": 6
+  },
+  {
+    "module": "XuGap.ActualShiftedSmoothCore",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_same_core_locality_20261228/ActualShiftedSmoothCore.lean",
+    "blob": "33536062ba93602ee9f9de0dfbc78f9fc8185480",
+    "sha256": "d49a64d552dfde0ee4cbd18e177af05fc3add014e5eede4b6781a7606d7ba196",
+    "prints": 7
+  },
+  {
+    "module": "XuGap.ActualSuperalgebraRep",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_same_core_locality_20261228/ActualSuperalgebraRep.lean",
+    "blob": "e5b9b39bfaa823958762bc872ee204c9542af4b2",
+    "sha256": "e7844a26d768b4552cae23e68b093b832d8fb4e35f37dc35b22797d01f2830b7",
+    "prints": 6
+  },
+  {
+    "module": "XuGap.ActualShiftCoreAlgebra",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_same_core_locality_20261228/ActualShiftCoreAlgebra.lean",
+    "blob": "999173877bb545959cad3fb7e118d8542f1149e0",
+    "sha256": "0fb4dd3ab38c297606e35214301a3c4285eb8b8fe6606ff592456f50c353ed82",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.ActualTestShift",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_native_test_ucp_20261228/ActualTestShift.lean",
+    "blob": "5c68886bc857813fafc658cbd0271f1b18f1b6b5",
+    "sha256": "96f9018b7c35df0f13ae9313d8c581fccb4212bebb0491ffeaafd90047a8e3b9",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.ActualContinuumSmearShift",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_original_locality_transport_20261228/ActualContinuumSmearShift.lean",
+    "blob": "1355f20d59d8215f7e4fd60f29f3575c538d54b7",
+    "sha256": "4385ddb3bc7f1724aeaeebe623ec01ca00d1c2091afb5ffbd698112c67e32d99",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ActualEvenProductCommute",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_original_eq15_raw_20261228/ActualEvenProductCommute.lean",
+    "blob": "ab70ffeba1b7bc67a07bc6fb9fa5b3fb73546581",
+    "sha256": "3d34937d9c6e1722cf8ad161566725a6bb34b61b0c3ae30e5cb7fe249e7bfb2f",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ApartRegions",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/ApartRegions.lean",
+    "blob": "c395f0d62fb0f5ac39343112878242268df9edca",
+    "sha256": "d3c6571835c7520e16fbaf44cb1ba0f1a31cbaf74e542cceec5d625dac184220",
+    "prints": 5
+  },
+  {
+    "module": "XuGap.ActualContinuumEvenProductFar",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_original_eq15_raw_20261228/ActualContinuumEvenProductFar.lean",
+    "blob": "46500a62e8b7f59e5bb2dc5180acdbb669c05b14",
+    "sha256": "4d7332997f4aa7230e4704b4e250e069549d15cb2b83072cbbfd2eb2980fb619",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.ActualLocalWordDensity",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_original_eq15_raw_20261228/ActualLocalWordDensity.lean",
+    "blob": "d4bbf5e4ed9b3cba9afb7f0cb51272ea9a4ba747",
+    "sha256": "b31c5e0cfee288ed78d7e9c9fb4908870b088ae045202b5ec0ba63aac5b77e73",
+    "prints": 7
+  },
+  {
+    "module": "XuGap.ActualCenteredProductConstantBounds",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_original_eq15_raw_20261228/ActualCenteredProductConstantBounds.lean",
+    "blob": "f4dca11441a5f4afe93d9886e078e34ce8207020",
+    "sha256": "b0b4509a45e4fe2ce3c9b1b7db31c47bd0a9f0f4cf5ae9965838c423c3b18324",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ActualCenteredOriginalProduct",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_original_eq15_raw_20261228/ActualCenteredOriginalProduct.lean",
+    "blob": "2b6f3745409e1b1ba7c7fedc41251fb05b918b9a",
+    "sha256": "9269de0f68dc6929892a13f68486505f91b9c289bbdcea87b927f3156f307bb8",
+    "prints": 5
+  },
+  {
+    "module": "XuGap.ActualProductWardLocality",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_original_eq15_raw_20261228/ActualProductWardLocality.lean",
+    "blob": "ea4a7d48237d1260ffbcb425d73d519da852dec2",
+    "sha256": "75f376d6424fc210783f73ce79109985b73c29d8df00dac61220ac57371f4712",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.ActualCenteredWardLocality",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_original_eq15_raw_20261228/ActualCenteredWardLocality.lean",
+    "blob": "4d93200c1e8f2acddfd7b07663cc19ed3eb00384",
+    "sha256": "67f18285a7fffb94a08c0904a7a217d7eb2569238eb8e34dcebb1e00e10849dc",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ActualFourierInverseProduct",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_original_eq15_raw_20261228/ActualFourierInverseProduct.lean",
+    "blob": "b38309d35d3a07d4672c8cdaab742dc599710686",
+    "sha256": "2990899d75e6022f5ef9f32c6786ef6ec62114ca07a6de8fadec491ea95f6b4a",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.ActualPositiveCompactFrequency",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_original_eq15_raw_20261228/ActualPositiveCompactFrequency.lean",
+    "blob": "10e1ce134ff60d79888d585bd4c5e100496df322",
+    "sha256": "e3a06913dda2882d8b6c4099867a0282631977843123d979f63297527799a5a0",
+    "prints": 17
+  },
+  {
+    "module": "XuGap.ActualPositiveFrequencyMeasure",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_original_eq15_raw_20261228/ActualPositiveFrequencyMeasure.lean",
+    "blob": "61678c2f7cc8cd78a6918efbceab2d7b64471200",
+    "sha256": "10eef882b79fff04153d67ead0ed910b794c9b9b8592e450a48232dde1810549",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.ActualSpatialQuadratic",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_true_cut_effect_20261228/ActualSpatialQuadratic.lean",
+    "blob": "d9e9dce7b549419ac9c7c7f7347515812630e9f3",
+    "sha256": "30b30465d29cbd41693a4df31206906e0797739c173db3e2480d4ce806e46175",
+    "prints": 5
+  },
+  {
+    "module": "XuGap.ActualNativePositiveBroadMean",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_original_eq15_raw_20261228/ActualNativePositiveBroadMean.lean",
+    "blob": "babe8ae1bcad29c19c062535f02b60d048d0db5a",
+    "sha256": "916cadaf8f26a6c948f336491e6e959ddae1d4572e22919b0fb4c3d1add0edc7",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ActualMovingEffectSquare",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_actual_positive_tail_20261228/ActualMovingEffectSquare.lean",
+    "blob": "e2979d19dccc88108b2c3904584751c78a619009",
+    "sha256": "0c2d849f19d773d8b2f1e18294a6fb872b56e16a620ab99b2a25938fbfe7853b",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualPositiveShellTail",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_actual_measurement_20261228/ActualPositiveShellTail.lean",
+    "blob": "5d6be5ede515a16d7f30461fe45c7af0764df884",
+    "sha256": "4d279e2f0764332732a008717ed841be89e053f0c95210838cf09e1a44a8a92d",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualEffectShellTail",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_actual_positive_tail_20261228/ActualEffectShellTail.lean",
+    "blob": "c0cc585bc789048e114e0b5bcf2146352f2787cb",
+    "sha256": "3fe3a22b16150625cb6dbc807d48610575a8c3b0f1a0e45437036cadb60ea647",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualSmoothedGraphShift",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_actual_positive_tail_20261228/ActualSmoothedGraphShift.lean",
+    "blob": "7740a4b3a938241862b3c227473bfd01ffd34330",
+    "sha256": "f131495bbaefe3f4bbe2c03715bfdb8578bfb6b5dd9147a11021c744a7820429",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ActualMovingAverage",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_actual_positive_tail_20261228/ActualMovingAverage.lean",
+    "blob": "f294a49de993e4068e08f8b9a7a14c37e5f02d69",
+    "sha256": "4059cc1fc195132f8b4d40927ba0977f92a9358d68085fc81930511d0a2ff144",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualShellTimeAverage",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_actual_positive_tail_20261228/ActualShellTimeAverage.lean",
+    "blob": "ab130d5c8f8f871f9bdf2d37b194474cf5e24757",
+    "sha256": "e4c4aee96b71ed7b49df5af0af8623854d1780a9da99076594e37f2655c89869",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.MeasureColumn",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/MeasureColumn.lean",
+    "blob": "a6220debae9a373e5c2bb8a71c391839e98f55ae",
+    "sha256": "3f8e00ed17382cb8adf6df2705722971049c5224abc045ad307b63619c158378",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.MeasureOrbit",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/MeasureOrbit.lean",
+    "blob": "80d26a322988a3ec9a018fa7402d2949c9514a24",
+    "sha256": "652cbbe4b831efac36b2e7ecc1f79563ce0b7b2ee68c43b28745a022774510d3",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.MeasureShell",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/MeasureShell.lean",
+    "blob": "e10436ff5cc5efa993914a247b22bc4fa3fbc1d3",
+    "sha256": "2c22b35016dc3206e756b9317d4b3a7488ca6477b921d08d338d8a695857eee0",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.MeasureSum",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/MeasureSum.lean",
+    "blob": "59f26fa2ac95946d3452ce0aa6778c2e1f22138a",
+    "sha256": "bba47b4c2e1ef80339b222eb6449c8a39407478921ce899e738d3490ee7e1ba0",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ActualMeasurementZeroTail",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_local_ultra_supplement_20261228/ActualMeasurementZeroTail.lean",
+    "blob": "976889905ee11f8ffdcee6293e24a8c99058f478",
+    "sha256": "1dd29356c9e3e8803c7ee9a524434b4d1b1686bffc6d0cf3b6cf497c875f5944",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ActualMeasurementBound",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_actual_positive_tail_20261228/ActualMeasurementBound.lean",
+    "blob": "3f054c5d83870148a2c597fb958239ad4e058e2e",
+    "sha256": "36fe0603d8e8eee8604e5b2e812b309076b18e7e9bff3b7e70269b348eaaa272",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.UndoAverage",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/UndoAverage.lean",
+    "blob": "76f329d5b1ac44dfbb773b4b63611f847e85ecd4",
+    "sha256": "1c5edf6c127a2604dc0ab7d1d88c92d386d901085db99a35ffd66e8875ab420b",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.ActualEffectUniform",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_actual_d4_read_20261228/ActualEffectUniform.lean",
+    "blob": "85a45ff6be9dc436a637166cfcd5c0d16c5a2409",
+    "sha256": "070a2f59b353217ccd4516dd1e21a1fa8cbc67c1afa5c95261ae27c2d120d0ff",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ActualEffectUniformPositiveKernel",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_original_eq15_raw_20261228/ActualEffectUniformPositiveKernel.lean",
+    "blob": "55949ea52765bb4990dc0eef966a0bcc71a48fcf",
+    "sha256": "a4b6647a6a66e7582957f86450480662766d395c35704e25106f97f486773229",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualPhaseSlopeUniform",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_original_eq15_raw_20261228/ActualPhaseSlopeUniform.lean",
+    "blob": "abedcb128bd80c8b3589a05c60d27f630aa0dae4",
+    "sha256": "5dcf994aec87149d1200781ee7e20d866523477aec38cb44b1db37b2c55986d8",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.ActualEnergyWindow",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_original_eq15_raw_20261228/ActualEnergyWindow.lean",
+    "blob": "509ea717218aa36d3f0be842bb1ea89ed3b8cd2d",
+    "sha256": "2f5303f67c53cd4cd6d8a92217ea0ea54cba5ef4baa80c9b82be52ce24d5d68d",
+    "prints": 6
+  },
+  {
+    "module": "XuGap.ShiftReading",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/ShiftReading.lean",
+    "blob": "6eb3dea3695596d2b3771f4a22c247fcf63213c0",
+    "sha256": "57853ee9e4ca4f89dc9e2a816c081af3fe071a7439210c450f9872ce76169a66",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ActualReadAt",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_actual_measurement_20261228/ActualReadAt.lean",
+    "blob": "99bdf1d0d2a4577c88a046dcdacb97c91ed77bfc",
+    "sha256": "24443cad0b8843590f39ca5f5e957e3fd7fa200ddbeb3b7622d00e7acd774711",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.ActualMovingNull",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_actual_measurement_20261228/ActualMovingNull.lean",
+    "blob": "96890cb05f9f3a8679893509f2fa80173c563c7e",
+    "sha256": "d4511490d56a153f6473a3fbf2418a0e774445d93fd4b8344da102e9a902cdef",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.ActualMeasurementOrbit",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_actual_measurement_20261228/ActualMeasurementOrbit.lean",
+    "blob": "003f0b2973a13ccc25a88c3dff3275b6eb47c0aa",
+    "sha256": "0867a4e8fd036266be5ccb0cbe380ebbb29d95e963204ebc34f5fb0da5647b22",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.BoundedForm",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/BoundedForm.lean",
+    "blob": "3aa4f5dc488226134e6d4f7472f7c509aef1b665",
+    "sha256": "369b01beffdf6f10bca90f8c71542001374ee7232e91d48d72fb7a4a6601a6af",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.BoundedConstant",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/BoundedConstant.lean",
+    "blob": "e953f9d66c41d820ebc0b1ed903b8e26f8f5bb1c",
+    "sha256": "23feec2ecea5fe37c8d43913a12e88f9572ada9b43e6ab17628f07dd11db8fff",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.AverageLocal",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/AverageLocal.lean",
+    "blob": "ce0312a94482669cd5d1588c17828a26cf2d06eb",
+    "sha256": "afb43e14062ffd6e07bc517560b81af54b68fe445a2eb9c290e155d17083c4ac",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.CenteredReading",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/CenteredReading.lean",
+    "blob": "ae903b55d20fa3929a70e920258fe0ade1aae588",
+    "sha256": "1ede2f7f20b3581d716a69b3478b6e883b230312d3959f04086b1bbc86392279",
+    "prints": 6
+  },
+  {
+    "module": "XuGap.ActualMeasurementCenter",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_original_eq15_raw_20261228/ActualMeasurementCenter.lean",
+    "blob": "10fce803c375acad20e85b19057c401773682478",
+    "sha256": "836512daefbe7e1249b48a9566540e316d35197689dc9641917a233ba438b08c",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualMeasurementUniform",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_original_eq15_raw_20261228/ActualMeasurementUniform.lean",
+    "blob": "de202bece3a60bafd2e9d72edcfc43a30213e1bf",
+    "sha256": "b209d3b01d6a895d8aa2f432f62d3eea2661b0a6eec03dc770b227d518db3aa6",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualShellAverage",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_original_eq15_raw_20261228/ActualShellAverage.lean",
+    "blob": "db4f85a7be37f8b0f45b4c04e1b98a64c80314c6",
+    "sha256": "27d618d42adacafcabe6e2450c280d06eaf81ff49e2c0fa1854715ad97d18c0b",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.ActualMeasurementFromMeans",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_original_eq15_raw_20261228/ActualMeasurementFromMeans.lean",
+    "blob": "80e678a97293b5b997a305d85a6972e199244bda",
+    "sha256": "7b15ecf65935b43eca506a08654df787075037dd69ae4579f143d2104e58db46",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.GraphLocality",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/GraphLocality.lean",
+    "blob": "0629f41ecaab8c5671f597ecf4dbe0be3cffaf6b",
+    "sha256": "6556481837ca289f6fae5be77dd62f43e9d9c7f163aeb2db77181f40d08ae86e",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.BallCharge",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/BallCharge.lean",
+    "blob": "68f4e17f9ba296e53408d0e53825da6def0bd908",
+    "sha256": "3d5374387cda07878e1ddd8fccfdc72f2166fa86bdd00f3b0e811dd58bc4d526",
+    "prints": 6
+  },
+  {
+    "module": "XuGap.BallSquare",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/BallSquare.lean",
+    "blob": "20aa3c986deee5b36cfc05b0b9727f50fb04a663",
+    "sha256": "75b500e050bc495f6b8f6ee52776f7ba473acbb75e25d0fc48e9a11692211b36",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.BallReduce",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/BallReduce.lean",
+    "blob": "51be26ae3abca841f76425d88deb49b2414001a9",
+    "sha256": "d442de954ced6ba8fd1cb765e99fb527ddec2afd40558952d6fd5758561bd410",
+    "prints": 6
+  },
+  {
+    "module": "XuGap.BallOrbit",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/BallOrbit.lean",
+    "blob": "f50955825a7cfec66c6462ac525b1de34a56e4e8",
+    "sha256": "7c12b7fe6e4d68665cc285a65b05112265152225ae2ecdffff5dc195354c8bd9",
+    "prints": 5
+  },
+  {
+    "module": "XuGap.BallDerivative",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/BallDerivative.lean",
+    "blob": "65ac60665bd92391403eb141fec0b11b2c8dbf27",
+    "sha256": "9fd5e14f346c7908e26c4b62825e200fecac7441f3e3a1f80d19303fdb6c1895",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.BallSmooth",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/BallSmooth.lean",
+    "blob": "3e0e26ae86c6c21b946844922fade8aa8640a3c2",
+    "sha256": "1222b7aae7d3ba7ed569304f650e22c28f9b140b0a1fc1cc04548100d2a36c7b",
+    "prints": 6
+  },
+  {
+    "module": "XuGap.BallSpatial",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/BallSpatial.lean",
+    "blob": "531549f92160c1a7e758b0a9105d86da9464a0bd",
+    "sha256": "1e906d361362a29bf301f76dafcaedae7433fd9045285e08fbc8eba1d67b2104",
+    "prints": 5
+  },
+  {
+    "module": "XuGap.BallFamily",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/BallFamily.lean",
+    "blob": "2e62f994aa8c830426a58ba3d365402ebaaeacaa",
+    "sha256": "08a20348b70e768dac33681feeb80e835356cd48b6a38e3b34afe179c791485b",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.BallColumn",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/BallColumn.lean",
+    "blob": "f42c9ed3b6cd020f27d75ca43c5152d5c66ef0d4",
+    "sha256": "d849205edc19134cafdecec0fdf90cb928184305c42bae226c7d21620c233233",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.BallWaves",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/BallWaves.lean",
+    "blob": "4d8dc744c2b1d816fad9b99fa4b532ad65c871f4",
+    "sha256": "861629c6606580b552f7263247f5e0f1c7597d0607f24197c13da3fbb9dc3c84",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.ActualUncutOddBand",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_original_eq15_raw_20261228/ActualUncutOddBand.lean",
+    "blob": "1a02a1ee9a4de4bb392c80c4490320f498b34dbe",
+    "sha256": "3560d2864249119e955c9c9953bab1ab0aa671ada5dbb0886054d1c59f924b8b",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.ActualScaledSpinOdd",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_original_eq15_raw_20261228/ActualScaledSpinOdd.lean",
+    "blob": "2ef2eeb57d67b21bf10b68fd161547eef48dc665",
+    "sha256": "5cf84eb6e3559387cb6d41a37d711dcef93001c1a1608c3c4a6981a3d5ef8ce7",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ActualMovingCore",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_original_eq15_raw_20261228/ActualMovingCore.lean",
+    "blob": "8deb2a1d4635980896565cbbde932f74104c6940",
+    "sha256": "476cb8aac3e80d11534a2b84fcd02f86772f4f67189044e7d1accf12d5700707",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualMovingBoxWard",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_original_eq15_raw_20261228/ActualMovingBoxWard.lean",
+    "blob": "7765f8b6e2f7add25fcfaaf30caf09bb4f1e1ad1",
+    "sha256": "1c9af26d425680acded995553971c95c58aba67df813d7381e0fb1c5b619b10a",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.PointOperators",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/PointOperators.lean",
+    "blob": "e43c81ef1a2488dff2a78bec766cbeebee743650",
+    "sha256": "afbe7349852fcc363dd164a1e3279c7b725f38062f0634eee722ef847c35b062",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.RealCutoff",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/XuGap/RealCutoff.lean",
+    "blob": "9aaa2004aa3eb3b3850ac7f031e93ccb9d829974",
+    "sha256": "60e08c45a2c20dd86fc7cc6be76dea2df1f6127ce9af518b7167f153c2bc5d6a",
+    "prints": 7
+  },
+  {
+    "module": "XuGap.ActualMovingCoreConstant",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_original_eq15_raw_20261228/ActualMovingCoreConstant.lean",
+    "blob": "a42d20c9ed6dcb94811954bb9f55b766eadaac9a",
+    "sha256": "7fb9a87552fc3f51051314b0b7cefc42be3a5a365c5591c44ed6599822471d61",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.ActualMovingOddPatch",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_original_eq15_raw_20261228/ActualMovingOddPatch.lean",
+    "blob": "73a4615040ad6ec91841bdfbc95b3ecb228ba9df",
+    "sha256": "f796ea3172803bb7e62d2475e58188086e57f8a03d016d24e1a55959be37ff13",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualMovingRings",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_original_eq15_raw_20261228/ActualMovingRings.lean",
+    "blob": "777ea4af9f51cd940fa3ac1dcd89c431d6804171",
+    "sha256": "6ea6cef8353b2ed81767f250bb3e4a0f5cb0ca4f7ab5e0e13f3b8f5419b006dc",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualFiniteBandUltralimit",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_local_ultra_supplement_20261228/ActualFiniteBandUltralimit.lean",
+    "blob": "a2eda50c0ff820fb8d3048db44f5464efa7e0a43",
+    "sha256": "2255db4f2ff972ec44c5d3f597339be3d8ea2b86eb570d07a19407218ff7f15a",
+    "prints": 9
+  },
+  {
+    "module": "XuGap.ActualFiniteBandUltralimitMaps",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_local_ultra_supplement_20261228/ActualFiniteBandUltralimitMaps.lean",
+    "blob": "e4acf72014a5a3fdc814674eff1766cfceae7d04",
+    "sha256": "b2576ae02917a53b79796ab286c1b4b9b1358b7649b4b7194f6acbf85a67d946",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.ActualFiniteBandUltralimitCut",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_local_ultra_supplement_20261228/ActualFiniteBandUltralimitCut.lean",
+    "blob": "b11738820508dcecb914048df066e7783364cf9f",
+    "sha256": "e95c7cedd5ffe0a98ac9d2e3b7cc13894e4d510e41e7ae37a5d63afd9e86488e",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.ActualFiniteBandUltralimitTranslation",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_local_ultra_supplement_20261228/ActualFiniteBandUltralimitTranslation.lean",
+    "blob": "67433f2151a2411c205bcc8b22ba064a31d09014",
+    "sha256": "9ae4f7d5a5f4e5ed0894c32d0a42a98e94c6bb2e4053a9f2038761a7e52fee89",
+    "prints": 5
+  },
+  {
+    "module": "XuGap.ActualFiniteBandUltralimitStrong",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_local_ultra_supplement_20261228/ActualFiniteBandUltralimitStrong.lean",
+    "blob": "f0e88b1de1be1cb7dc5b44edbf8061ae290d59ad",
+    "sha256": "3d142f1ea2f38bcabf21ff8a61dd97e5e3d1966894f44b513138dc2d81441e6b",
+    "prints": 6
+  },
+  {
+    "module": "XuGap.ActualFiniteBandUltralimitCutCoherence",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_local_ultra_supplement_20261228/ActualFiniteBandUltralimitCutCoherence.lean",
+    "blob": "357ac70df5efafacdf8b8b2f604788cfb5d64981",
+    "sha256": "c6be763bb16d6ae3453d88713049d729fdb701955284da453a0d56474d8e25a0",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.ActualCLMCauchy",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_native_field_energy_20261228/ActualCLMCauchy.lean",
+    "blob": "c741812d7f1e3a4d72a248b60e465d06ec5f7f1c",
+    "sha256": "d62af54dc8c59678f06f1bc8f440c7e96fd06cb9c13728ac4b466cf8325152e9",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualFiniteBandUltralimitNativeCutBlocks",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_native_field_energy_20261228/ActualFiniteBandUltralimitNativeCutBlocks.lean",
+    "blob": "11a9e184013841f24913ea8398695217afeb96a6",
+    "sha256": "ca7031c53857a2749bc244c08d18e63d7382ef43e480487f5f57a85e69cbe198",
+    "prints": 7
+  },
+  {
+    "module": "XuGap.ActualOriginalNativeBlocks",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_native_time_20261228/ActualOriginalNativeBlocks.lean",
+    "blob": "1b8a3ab28ea6f67de531841c0404726aad16a71b",
+    "sha256": "9f9c4cde340c459d8d753fca99506f6afa0bef6e4f7082ab81c5c3302f51979c",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ActualOriginalPositiveColumn",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_native_orbit_integral_20261228/ActualOriginalPositiveColumn.lean",
+    "blob": "fa5d6822e6d24bc2225e000a58e1ab1031effc59",
+    "sha256": "26db4c342179f0eebcab185043025fb16e987e501754d5a9d4f45e34b50cfd61",
+    "prints": 5
+  },
+  {
+    "module": "XuGap.ActualOriginalProductRows",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_original_eq15_raw_20261228/ActualOriginalProductRows.lean",
+    "blob": "a3b1e7b33341a2b5433a5f08e5cc3c8bdacbb625",
+    "sha256": "91764f74389327612558ccce4db23b188d1da981d87158eb2d5f5a5c038e2867",
+    "prints": 5
+  },
+  {
+    "module": "XuGap.ActualFiniteBandUltralimitNativeWindow",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_native_field_energy_20261228/ActualFiniteBandUltralimitNativeWindow.lean",
+    "blob": "e4360b0d76487508532734e8c21130d9701b717c",
+    "sha256": "1fefd22453f3192b19d77cd6fc991ba508a372b461dc8fcf65e90f7b57dfa4a2",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ActualDifferenceKernel",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_native_field_energy_20261228/ActualDifferenceKernel.lean",
+    "blob": "cc39adf736e3b20b569e165574bb4016e81bf771",
+    "sha256": "5fd7cd5c7acfca51ca3e8032fd7bf74ad5b8c9f8ec2f862b5a3de52b20417d69",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.ActualOriginalRowSummation",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_original_eq15_raw_20261228/ActualOriginalRowSummation.lean",
+    "blob": "0bb04af59b67d8c7a2720c9d1f0e031fc83332b8",
+    "sha256": "c81c2004e715148fd09e878a270cf5a4e819616897b0ea2ba3597104d211fc8e",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.ActualOriginalProductBoundFromRows",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_original_eq15_raw_20261228/ActualOriginalProductBoundFromRows.lean",
+    "blob": "5cf1a9bf27f317f17504d184e6262ff47b95184b",
+    "sha256": "4d770af272608d11349a6538775f3939ed4ea1cda818d7b436da24557618448c",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.ActualLimitFieldBlocks",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_borel_spectral_20261228/ActualLimitFieldBlocks.lean",
+    "blob": "8cf6cf0b853771ceedb44566ac48db9468166768",
+    "sha256": "f8d4e1f38b293637d830b04e712d87c713436040cdec19857cc757d46a2ca158",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.ActualCLMLeftLimit",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_native_field_energy_20261228/ActualCLMLeftLimit.lean",
+    "blob": "bcadb8c574c09935c6da3dbc924c34e1228a4a96",
+    "sha256": "98d8cbc4fb269b1725beffb3d18ea0d71b4dc6c2e28feed6c35a0f0b054108e7",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualFiniteBandUltralimitNativeField",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_native_field_energy_20261228/ActualFiniteBandUltralimitNativeField.lean",
+    "blob": "e70ea72bab2f2eb43b474aff4423a7f66c925814",
+    "sha256": "30a9681c532b0c317e58524ce7c8dec1c496ccae69c8924a536f8ffa339943b6",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ActualFiniteBandUltralimitAuxRead",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_borel_spectral_20261228/ActualFiniteBandUltralimitAuxRead.lean",
+    "blob": "a402e232b641ad2689fe22b23992a32c6f4a1607",
+    "sha256": "4cb3de01e207194bf9df872341a6d3b2bab5ad1a389a97c73b085f62697135d6",
+    "prints": 8
+  },
+  {
+    "module": "XuGap.ActualFiniteBandUltralimitBoundedRead",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_borel_spectral_20261228/ActualFiniteBandUltralimitBoundedRead.lean",
+    "blob": "297877fcd356c1e205056d4c6efcf01a2be439c4",
+    "sha256": "fd76fa3fe6145a921d0db585a3be32ab75c63fd41618544097d1e2a1af910316",
+    "prints": 6
+  },
+  {
+    "module": "XuGap.ActualFiniteBandUltralimitRiesz",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_borel_spectral_20261228/ActualFiniteBandUltralimitRiesz.lean",
+    "blob": "032932617ed755e97579e68b39122bf7951c229e",
+    "sha256": "e73a5996b696e130884b553faf7c17814dba5ea9c1b6a8875561aa7214a0799c",
+    "prints": 5
+  },
+  {
+    "module": "XuGap.ActualFiniteBandUltralimitMeasureMass",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_borel_spectral_20261228/ActualFiniteBandUltralimitMeasureMass.lean",
+    "blob": "ac502ce9ded66f8e7c54ba6592210f0a3f9961f0",
+    "sha256": "a8e51bc0466796dc87aa112a35d66ed942e9996139a6f3956e38a86f54e29967",
+    "prints": 5
+  },
+  {
+    "module": "XuGap.ActualFiniteBandUltralimitCompactSquare",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_borel_spectral_20261228/ActualFiniteBandUltralimitCompactSquare.lean",
+    "blob": "a2c9266d1ae99e3a908b25cc97c40ee08e9f0d5c",
+    "sha256": "49be7cf525f03eb125d8fac8a5be97c5102598311a2eb962ed7079ade805bbde",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ActualFiniteBandUltralimitCompactMetric",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_borel_spectral_20261228/ActualFiniteBandUltralimitCompactMetric.lean",
+    "blob": "3c9089a744f220c635cbe1582f0bb891f9d70bad",
+    "sha256": "6b8838e9d8c99c4cf29bfd731a4c8bf9ba8a1d94436d3a8426fc75ba748e6d4d",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.ActualFiniteBandUltralimitBorelVector",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_borel_spectral_20261228/ActualFiniteBandUltralimitBorelVector.lean",
+    "blob": "a00d59f988dba7e9bedf01d07449ccc6806e1d90",
+    "sha256": "99ef44050670fc261fe500e23dd77c7fd6ac13daeef1bf9bed4c73eab6f23d81",
+    "prints": 7
+  },
+  {
+    "module": "XuGap.ActualCompactL2Approx",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_borel_spectral_20261228/ActualCompactL2Approx.lean",
+    "blob": "7ec0a9c3d04b4a9225a0ef59ce2e9af591cfe249",
+    "sha256": "cc26c48db0a1c0cffaac2a67324412772eb50c10a411858a3d9d2ccf992d775c",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualCompactL2Dominated",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_borel_spectral_20261228/ActualCompactL2Dominated.lean",
+    "blob": "cde775c76b4bcc6165d5df43b87c5bcfb311d4a2",
+    "sha256": "c85239a73494c698f759ebf80adb9bfd0f739aa58eb302746bd4ffef879e1fbf",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualFiniteBandUltralimitBorelLinear",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_borel_spectral_20261228/ActualFiniteBandUltralimitBorelLinear.lean",
+    "blob": "0de8c98819284b214f449caef9f19d2575534a9e",
+    "sha256": "0ad203c598513d9c08ccf68654bece8431e5efc8f0e9acd1b1867c847718269e",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.ActualMemLpNormSquare",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_borel_spectral_20261228/ActualMemLpNormSquare.lean",
+    "blob": "0f9555685f5992ec5c1394fa58a8154aaae55870",
+    "sha256": "98668fa9d9abe382bbd3d2ffc17041e203578d7e95154b929ec5996a84e5a3af",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualFiniteBandUltralimitBorelSquare",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_borel_spectral_20261228/ActualFiniteBandUltralimitBorelSquare.lean",
+    "blob": "25a25a8cf036862be4c9376f2513e357c4444d9e",
+    "sha256": "915ab86537c2b8c715b5101654e673c85063ff700aef22813f7587da7d258be6",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.ActualFiniteBandUltralimitBorelRead",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_borel_spectral_20261228/ActualFiniteBandUltralimitBorelRead.lean",
+    "blob": "01f245b182ed812aa0153a44d895626709eb5600",
+    "sha256": "c0e5e595dc7b8d5390711225e8faa31efd23f32f735db1e433f8fe3823816653",
+    "prints": 5
+  },
+  {
+    "module": "XuGap.ActualFiniteBandUltralimitMeasureNormalize",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_borel_spectral_20261228/ActualFiniteBandUltralimitMeasureNormalize.lean",
+    "blob": "4b4edc2205e924554414a5d7f35a35baf136b7da",
+    "sha256": "ed8fbb321e5e40e3e240353dd65132a2f0416f0928c18e292a6f916fdbb70d7b",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ActualFiniteBandUltralimitBorelContinuous",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_borel_spectral_20261228/ActualFiniteBandUltralimitBorelContinuous.lean",
+    "blob": "dc77a01c81ae28e1b82b563eb1ac7368e076b8cc",
+    "sha256": "f78384941fda8d3d4b74c3e95d0bd897ea6e48b8050f35f93b54494150e47d1a",
+    "prints": 6
+  },
+  {
+    "module": "XuGap.ActualFiniteBandUltralimitSpectralSandwich",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_borel_spectral_20261228/ActualFiniteBandUltralimitSpectralSandwich.lean",
+    "blob": "5a8b0c95ca526ffc3d3b33fb080a3ce9eed1e39a",
+    "sha256": "70f2475cac97fb22f5c7f5289fb369a15439d9b54eb7f3dbf9cd210ad807c47d",
+    "prints": 11
+  },
+  {
+    "module": "XuGap.ActualFiniteBandUltralimitBorelAlgebra",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_borel_spectral_20261228/ActualFiniteBandUltralimitBorelAlgebra.lean",
+    "blob": "86bc9a6c0a59487bd219588174c907f1049e74d9",
+    "sha256": "fba31c0497d07288315e91543fcdce9f19f2aef0b1396cf368d6c953434fb1a4",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.ActualFiniteBandUltralimitBorelMeasure",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_borel_spectral_20261228/ActualFiniteBandUltralimitBorelMeasure.lean",
+    "blob": "e20babdb739cf80fd323279eafb954fb29b6f753",
+    "sha256": "d43419384b007b70377ff951170b37779cca876c68d94f35f9ff40e51f097c46",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ActualFiniteBandUltralimitBorelStar",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_borel_spectral_20261228/ActualFiniteBandUltralimitBorelStar.lean",
+    "blob": "721aba80e6fd821eccf3042b46b40c6f3c320080",
+    "sha256": "7caeafb46540035a38f6f7e1d00347cfa79601e9430bfba4ec296f9b72993157",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualCompactClip",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_borel_spectral_20261228/ActualCompactClip.lean",
+    "blob": "5172fb070a3f100cdd4615e2dee8ac52d698319c",
+    "sha256": "c4148b4e4653c6935f254b75a08460276a70d161a03e21036342e3a6da5ad86f",
+    "prints": 5
+  },
+  {
+    "module": "XuGap.ActualCompactL2Uniform",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_borel_spectral_20261228/ActualCompactL2Uniform.lean",
+    "blob": "f05db5732b0199a66b513243f9baea8549f0320f",
+    "sha256": "758784446e88e47bf32cc40dfc0d5f61cd7ba1bb0b86a83b0cef424b23aa9cc8",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualFiniteBandUltralimitBorelMul",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_borel_spectral_20261228/ActualFiniteBandUltralimitBorelMul.lean",
+    "blob": "71f418459163e36c0435a80f46733f6e7590a258",
+    "sha256": "5f305c952d504c02af4cb99830de4faa2a0044964e5ad9a81cbc90d1b4915802",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.ActualFiniteBandUltralimitMeasureFuture",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_borel_spectral_20261228/ActualFiniteBandUltralimitMeasureFuture.lean",
+    "blob": "44a3a5852771ae9bdcd7222186ea1d2dacd04614",
+    "sha256": "2fe3ec420de78c721271d76ef811e17a08bef558193244414b262de444fa4b08",
+    "prints": 7
+  },
+  {
+    "module": "XuGap.ActualFiniteBandUltralimitJointSpectrum",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_borel_spectral_20261228/ActualFiniteBandUltralimitJointSpectrum.lean",
+    "blob": "68b93f2fe0a062e4adb368b75bd67ba574371d95",
+    "sha256": "e73e661d4f6d26e2d95172818a7f154598536cfeddb2b2a469fd5a01a4558a64",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.ActualFiniteBandUltralimitSpectralCore",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_borel_spectral_20261228/ActualFiniteBandUltralimitSpectralCore.lean",
+    "blob": "cc4a0a5c008103dcfd03f27dc19c50f685480f1d",
+    "sha256": "ea979c2cb6b838dbe8fe5b1c2f79c72014a44c38f1361527ed3127700e096258",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualFiniteBandUltralimitActualCuts",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_borel_spectral_20261228/ActualFiniteBandUltralimitActualCuts.lean",
+    "blob": "279c17a2d6c89a028236ee9effad4d5c17ce75e3",
+    "sha256": "e309f61e888679ed6a6d6b8d38abeda1422af6e4f216bad0666d121f8c8d8be3",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ActualFiniteBandUltralimitTrueBandWindow",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_native_field_energy_20261228/ActualFiniteBandUltralimitTrueBandWindow.lean",
+    "blob": "110ce52ad5449e70e34ed7d4757217238916d413",
+    "sha256": "6faa3f645ba82530521c13cd73bc8c02205dd4f1e65334acc16ff9313c299ae2",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ActualFiniteBandUltralimitNativeRapidField",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_native_field_energy_20261228/ActualFiniteBandUltralimitNativeRapidField.lean",
+    "blob": "3d04958470a1358745360b1f080b373fcd492700",
+    "sha256": "bfa5d7755acc7a27f020f8e8cca80fac32de92ed9b16c4386d3391e88dc9754c",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ActualFiniteBandUltralimitNativeTrueRow",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_native_field_energy_20261228/ActualFiniteBandUltralimitNativeTrueRow.lean",
+    "blob": "66097c3dad02705326956fcc38d6aca32f3d5fb3",
+    "sha256": "8e5ec46848860f27b891fb2e8700018cc308c835a33275fc5a9d3671000e4de8",
+    "prints": 5
+  },
+  {
+    "module": "XuGap.ActualRapidBandMapOfRows",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_native_field_energy_20261228/ActualRapidBandMapOfRows.lean",
+    "blob": "37a7cac4cfb9fec0b9390e2c5b4b82159b034e2c",
+    "sha256": "928899d214f5606a0283cc8419dce75843aa1313fefed38fed654790bab04269",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualFiniteBandUltralimitNativeFromWindows",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_native_field_energy_20261228/ActualFiniteBandUltralimitNativeFromWindows.lean",
+    "blob": "0eeda1a97303f3dd215a040bca02eaee21def3de",
+    "sha256": "cec8cfd5249f252a1b98ac89b8918de8d284eaec7ff26d8bf04ab162c5272ab0",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ActualFiniteBandUltralimitNativeCoreAgreement",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_native_field_energy_20261228/ActualFiniteBandUltralimitNativeCoreAgreement.lean",
+    "blob": "f9dad949b94ea4df2ad544f3177034828dac8657",
+    "sha256": "837497cb0ff4aeb9a9130e0d2321b35d895628b4abb8a3b9f7d6e62c4f6debd9",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualSpectralPlateauField",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_native_plateau_20261228/ActualSpectralPlateauField.lean",
+    "blob": "302dc139ad6f638ae01df86914185fbb3b45fb10",
+    "sha256": "44f39b2742e364040f56c10fbdec330f76ca3cf3bdf5cedd3b3681bc0f8b6e23",
+    "prints": 6
+  },
+  {
+    "module": "XuGap.ActualFiniteBandUltralimitNativePlateauProduct",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_native_plateau_20261228/ActualFiniteBandUltralimitNativePlateauProduct.lean",
+    "blob": "e50b56b1e72769c5a1a159eb701ee1681e4d4b2b",
+    "sha256": "f818b8506e8724e0ae484bce5521b472dd25bac32d5b1a9d4e9b58648a4f7da5",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.ActualFiniteBandUltralimitNativeOperatorAlgebra",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_native_field_energy_20261228/ActualFiniteBandUltralimitNativeOperatorAlgebra.lean",
+    "blob": "81d7e82a1d117c4e0de16eccb8a5645a82b430ea",
+    "sha256": "14747540488a8da8beb7d6ed307cdec4398b0c5fafd2c61f0caefbcbeafdf4b0",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.ActualFiniteBandUltralimitNativeProductBlock",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_native_plateau_20261228/ActualFiniteBandUltralimitNativeProductBlock.lean",
+    "blob": "acda0153f18b04b24155188856907977abcec023",
+    "sha256": "6c7dd13f1c373ae9b7f15d58d1b32977ade0ce5d4490e4ef089bda03f5323a54",
+    "prints": 5
+  },
+  {
+    "module": "XuGap.ActualOriginalPlateauExact",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_native_orbit_integral_20261228/ActualOriginalPlateauExact.lean",
+    "blob": "a8c28b215a8b668b409a48c427bc851f42f5ff17",
+    "sha256": "9ba9bac1e8ffd47ce0dd6e94c01207e66c29ad65c144d50156a80b31bc388b00",
+    "prints": 5
+  },
+  {
+    "module": "XuGap.ActualOriginalUniformColumn",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_original_locality_transport_20261228/ActualOriginalUniformColumn.lean",
+    "blob": "c02e0840492eecd807f9df84f78e58275cd4c9f2",
+    "sha256": "fb1cdd6e57c567c2182d3e23878c298a0e057504143b0c9852ce06ec225e07ed",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.ActualOriginalCrossPlateau",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_original_locality_transport_20261228/ActualOriginalCrossPlateau.lean",
+    "blob": "f8e98c294e809b0c81c0aeabe32a7d1a5e893bff",
+    "sha256": "1c20c51739955696d89400314c6e150fda8a05d4192da21e7429feaf0d9d8f40",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.ActualNativeProductLimitEventual",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_original_locality_transport_20261228/ActualNativeProductLimitEventual.lean",
+    "blob": "ca01adf8b57fe7e67950fc52f5b9e6cb11719ef9",
+    "sha256": "c538d8be64ee790e42786cefde76c36a1d053bc900cf422c54d9d9529935e2a3",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualRapidFieldCompositePlateau",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_native_plateau_20261228/ActualRapidFieldCompositePlateau.lean",
+    "blob": "8c71401d937afcd594399a0eea493daf65f62ac3",
+    "sha256": "2ce84f2a931693f3c3cce3aeae96f1d8ded17afc3b314ca05c3f78cdf401a63d",
+    "prints": 5
+  },
+  {
+    "module": "XuGap.ActualNativeLocalityEventual",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_original_locality_transport_20261228/ActualNativeLocalityEventual.lean",
+    "blob": "a86bce61c5a6cad5c9efa3091f3c85e30662aa63",
+    "sha256": "d753418af393f8baec9bfbdc3d5d86a34cd0c8f6a1bdce03c460e271c05e5d51",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualOriginalLocalityPlateau",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_original_locality_transport_20261228/ActualOriginalLocalityPlateau.lean",
+    "blob": "f19bc5d66da31d5cbca2cb305c0ff4fc90817297",
+    "sha256": "598f3d5cd436de71e356f586c6e4520b090684c4413bcf87a3685f3228b4d9a4",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ActualOriginalProductFromEq13",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_original_eq15_raw_20261228/ActualOriginalProductFromEq13.lean",
+    "blob": "1c0612012bb804651883cad965a57612d8b10aea",
+    "sha256": "cea90a73287049a711b64990ce9e0aca58b843172226cd84f76bc33621e611e0",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualOriginalScaledVariationBound",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_original_eq15_raw_20261228/ActualOriginalScaledVariationBound.lean",
+    "blob": "2289b0c1d269bc785b7683f20a92bc8ad2be604a",
+    "sha256": "8365cdce5a9594a0439535eb6ec727b2817b325e8922b1416921194c72cbd64d",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.ActualOriginalVariationFromEq13",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_original_eq15_raw_20261228/ActualOriginalVariationFromEq13.lean",
+    "blob": "bf1c4b09f7a68423274f16e231d80e664e9c1ca4",
+    "sha256": "8fe9dd14cd19ce9d2b70cd1b5169fb5f565803c241c2a7e96b9e4e3633e51597",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ActualOriginalColumnTailFromRows",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_original_eq15_raw_20261228/ActualOriginalColumnTailFromRows.lean",
+    "blob": "1d12fc460a666b605fd75d05545646d6758bd41e",
+    "sha256": "64cd237d9c8924b0c8e7121016f77dc3299211778a131f1b421350af001b60dd",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualFiniteBandUltralimitNativeProductLimit",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_native_plateau_20261228/ActualFiniteBandUltralimitNativeProductLimit.lean",
+    "blob": "2dd5cbcb7b8e12c03f86d65b202c4d8c3e87252d",
+    "sha256": "4881a347c539560735450647669779e0fdd3034c479be3fc6d045829351e5eae",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualNativeFullProductAgreement",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_native_orbit_integral_20261228/ActualNativeFullProductAgreement.lean",
+    "blob": "d7dc2bd8dfd4d5128a786669d7a5cef317c4f311",
+    "sha256": "90ce85e87726b4b66d12558aac6a1101534c12f4de9a0d2b6dfadbb59e838409",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualNativeOrbitMatrix",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_native_orbit_integral_20261228/ActualNativeOrbitMatrix.lean",
+    "blob": "96918eeb6e735921c74d042d12e49d8438388b3f",
+    "sha256": "8cc4ae2cfdbac26d5643e4f0dee6cb87cb168e0845d70fecbad29284344e5dd6",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.ActualUltraLimitIntegral",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_local_effect_20261228/ActualUltraLimitIntegral.lean",
+    "blob": "3fc7b8d9b00c8bbb009b0934383904ff601b721e",
+    "sha256": "0d5b0bc71596c38d78b92b56bb3336f3e392446cb02047f310e88d95cc1cf73e",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ActualNativeOrbitIntegral",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_native_orbit_integral_20261228/ActualNativeOrbitIntegral.lean",
+    "blob": "3d9e485942cc9710c5d1f5007c4a5ff23be7997c",
+    "sha256": "f114d5fd824c977ee3f253154f1832eab41b738f0455e6c644e57b4b5b24b6fe",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ActualNativePositiveProduct",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_native_orbit_integral_20261228/ActualNativePositiveProduct.lean",
+    "blob": "8cb070c667da4187afabd2e11f8e06f0543131c9",
+    "sha256": "7b03252f682d9253627bf6baf564fe1b99faee5e0dc5f2478850df06b8b0eae7",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ActualProbabilityTight",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_native_orbit_integral_20261228/ActualProbabilityTight.lean",
+    "blob": "c5c35e49b969e4801fa45dfb38d19ffa81167328",
+    "sha256": "7e92702354f03eafb93d0095c79ecb6584ed489612c044a1124c9cfe167130a2",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualNativeSquareAverage",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_native_orbit_integral_20261228/ActualNativeSquareAverage.lean",
+    "blob": "8cd01870675c683a900d8b9744c26ce99f52703e",
+    "sha256": "af88d6189faf6ebb42cbf38750f1e765e00329c7068c6b344f7f5af4f4621e0d",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.ActualNativeOrbitSquareIntegrable",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_original_eq15_raw_20261228/ActualNativeOrbitSquareIntegrable.lean",
+    "blob": "e07b0fff1ece7c80f1f634b83184765247fa84dd",
+    "sha256": "77dfbc2c078b09525d8652fd9e3bfb4bb9ca955f7b13e752b52f6461b25d76f8",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ActualNativeFormalAdjoint",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_native_orbit_integral_20261228/ActualNativeFormalAdjoint.lean",
+    "blob": "8c73c1c9b2e331701a34f0e0e43d277d6c0f1420",
+    "sha256": "db2c466d79d8c80adc20e291ae6910610edf1e9897afb0442a019a462edb919a",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.ActualOriginalSquareAverage",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_native_orbit_integral_20261228/ActualOriginalSquareAverage.lean",
+    "blob": "7c75a5be094a336da06869f780d965fced235cd5",
+    "sha256": "6a1e0515f9472349f6beec75633ecc5f1c22e29ee29ee7c807841615b26ed1fb",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualNativeSpatialCutBound",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_true_cut_effect_20261228/ActualNativeSpatialCutBound.lean",
+    "blob": "c575c3494c5734bbbe6ca18f8b7b01d1ab60caa7",
+    "sha256": "10cabf06bbffbab03aa367cb6d3624e543a5fce849f08062cfc08ef270ed0b23",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.ActualEffectSpatialDomination",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_true_cut_effect_20261228/ActualEffectSpatialDomination.lean",
+    "blob": "248416b1dc503064f25a904a100a8325d894b4d4",
+    "sha256": "7b60a6c4d3fbee8f17639faf1cbdf8455c81630d41e79537c5d4e19b876995fb",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualNativeEffectTrueCut",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_true_cut_effect_20261228/ActualNativeEffectTrueCut.lean",
+    "blob": "312e5125964b8a29edeba9d43f1a966e2b4afa5b",
+    "sha256": "20c55cb9ded3166c0b5043b0449f4efe4f1f51f0b80f12711efe158cf80fdafb",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ActualNativeEffectFromOriginalEq15",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_original_eq15_raw_20261228/ActualNativeEffectFromOriginalEq15.lean",
+    "blob": "ef9443f03d5ce53e89b5e2b1c9d643c28249543b",
+    "sha256": "82f7269889c7ec1f9e03330499af5f0837a94099e82c4ae0c16e40a6b44023f8",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ActualOriginalSpinCovariance",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_original_eq15_raw_20261228/ActualOriginalSpinCovariance.lean",
+    "blob": "89be4e7c89fd712767763846bfdb4282ee5c042a",
+    "sha256": "e60351aa2eca1db74da4991bb5cc1ac1cb9d8f8947fb50d05ce24ca28427c96c",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ActualOriginalCenteredLowpass",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_original_eq15_raw_20261228/ActualOriginalCenteredLowpass.lean",
+    "blob": "78f0f9ab9846c553f23a60f6ea3c01183c58b72c",
+    "sha256": "ce2abe9a5ecc3df23039fc0e5ee6d033fca4e09f1b16cabb7526a5d1973a6198",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualUncutVariationShift",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_original_eq15_raw_20261228/ActualUncutVariationShift.lean",
+    "blob": "a53dbc96bdb718d4179b2bf2981386c93a027b29",
+    "sha256": "60813900d68153a8405aaeb0c0c4d077e16c90ff2381105a02bded212c9d22f8",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.ActualOriginalLowpassFromRows",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_original_eq15_raw_20261228/ActualOriginalLowpassFromRows.lean",
+    "blob": "8d84b093e4f4799d520d05883ffaac2be00a527b",
+    "sha256": "45841a8966da20bfb884ed61af6fbdc66d0d46af79a2201a1942b5607e3fdc68",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ActualOriginalSquareMeasure",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_original_eq15_raw_20261228/ActualOriginalSquareMeasure.lean",
+    "blob": "1f204e8e429313b112ef37494c4ee24681f05703",
+    "sha256": "5e5d6d3f53af3b3c216f64384dfc4a27d581db2394d6a51277ef8e5b12854a6c",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ActualOriginalSquareMeanEventual",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_original_eq15_raw_20261228/ActualOriginalSquareMeanEventual.lean",
+    "blob": "77720a73f2fba0e675e47f4b5ab046ea8f43c576",
+    "sha256": "f50128516675a8422dc781e9329c67dc117076122736da4642e59d5c7b881d86",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualOriginalLocalLinearWard",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_original_eq15_raw_20261228/ActualOriginalLocalLinearWard.lean",
+    "blob": "c0162d81c035d6033ee2b0da91c159429cb468aa",
+    "sha256": "58ca2cab99b2f82b2dd9cace5a1491be4bc247c09dfecb2b44322894d3787bc2",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.ActualVacuumCenteredSquareConstant",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_original_eq15_raw_20261228/ActualVacuumCenteredSquareConstant.lean",
+    "blob": "6bfeef79db92a3cdf9da73ec3a436cf920020ae2",
+    "sha256": "37d9b883202aeac970c73be90ac7cfeaec8e2e4d6c71458944919ef0d4e684f5",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualPhysicalPointSample",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_original_locality_transport_20261228/ActualPhysicalPointSample.lean",
+    "blob": "b0dc46186b6da8e2475252acc46cf7871dbfdabf",
+    "sha256": "8d5cf83fe165ba716829381231c6522f5030a40a4695bce08db92eacf6ffa4ef",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.ActualScaledPointSample",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_original_eq15_raw_20261228/ActualScaledPointSample.lean",
+    "blob": "63c85448a299f8b25701c56611d9e4dfb6354f8a",
+    "sha256": "4163179ac2027d92edce5c857a23907091c43d79c403249cd566514f5ab66c6d",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.ActualScaledVacuumBound",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_original_eq15_raw_20261228/ActualScaledVacuumBound.lean",
+    "blob": "c828ccea7552de48fd887f0da8cc93c927ee3563",
+    "sha256": "0f7c5bfceab785ed67058de3a031c84b58dfb3f0da04b555558803d219ce841c",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualOriginalVacuumFromEq11",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_original_eq15_raw_20261228/ActualOriginalVacuumFromEq11.lean",
+    "blob": "345643e2c6f6e72e7c04c9e6d8989a21b380394b",
+    "sha256": "b7f382f6b5b3387eb31fe3449466e356756308121808615ecf1f9c285a923e03",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ActualOriginalLocalRoster",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_original_eq15_raw_20261228/ActualOriginalLocalRoster.lean",
+    "blob": "cb9153e6dc2e8e4c3aaa7342448b7c17248bd489",
+    "sha256": "5c3c4036f3e8762ab14a488295041e45fc5d42bfe90b4e6c94167100162432be",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualNativeEq15SameSource",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_original_eq15_raw_20261228/ActualNativeEq15SameSource.lean",
+    "blob": "e4de4503841ee8ee7b40373b696798754071d6cf",
+    "sha256": "7bb263ba14d7c1b03ee16a84485673de8405076dcacb8702fc09682f21781e9d",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualOriginalWardSpanClosure",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_original_eq15_raw_20261228/ActualOriginalWardSpanClosure.lean",
+    "blob": "ed6837e39acb3f22cef88b124ebaa0cfd8087283",
+    "sha256": "ea84a7feef316000e73ebfa2939c5054fd3ad306c6a850fe8b1db21b511b49de",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.ActualScaledOriginalLocalRoster",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_original_eq15_raw_20261228/ActualScaledOriginalLocalRoster.lean",
+    "blob": "2fa43ac5c681969f7e4b9b94ea273881f8edbcd0",
+    "sha256": "dacebc148e72af20942ad91192ae72f4c64482665c22346f23e86a6bf3ac7f58",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.ActualOriginalFieldPolyRows",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_original_eq15_raw_20261228/ActualOriginalFieldPolyRows.lean",
+    "blob": "be7253cb8c0e45281a1cd9906231191af8c1ae95",
+    "sha256": "8199dafaaca270392b091cbd495dba13d1f54ee790f92d11f571ec153470659f",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.ActualOriginalFieldPBound",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_original_eq15_raw_20261228/ActualOriginalFieldPBound.lean",
+    "blob": "3375c4393b435311901d12dcc14b3cfcd47682ee",
+    "sha256": "b53843c3a1d920836a7a85a94751dbc6ae1fdd7e7d856257d851439a8a53e11e",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualOriginalTranslationP",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_original_eq15_raw_20261228/ActualOriginalTranslationP.lean",
+    "blob": "afa554a0dd6e56950525137d90a8f4226e216ccd",
+    "sha256": "fbb92f52e2be009bebd626bd011bd8fe95fa639b7935d7f5a15c20f6f7f3ca31",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.ActualOriginalSquareGraphFromRows",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_original_eq15_raw_20261228/ActualOriginalSquareGraphFromRows.lean",
+    "blob": "04314b2289c7590a38e921dcebb65b40a7eebb84",
+    "sha256": "5969cd89a2f9595483cd587b2388346aad7e52359d57a5db8526175815a8e97e",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.ActualNativeEq15ScaledRead",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_original_eq15_raw_20261228/ActualNativeEq15ScaledRead.lean",
+    "blob": "0b833da80b5bec6a6df31cad5790aabf4fb08c05",
+    "sha256": "561e6a6b89a7eafcb2875b5ef75aa309a81508188f7d8731f31e85cc8a9e85c9",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.ActualProfileMeasure",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_actual_d4_read_20261228/ActualProfileMeasure.lean",
+    "blob": "3585de2eb64c197e9ce84968d5ef90138cf4003d",
+    "sha256": "b1c93c29f9ae0609f8cd7ca11a29aec8cfafb8e92d01ff9fffddb4d4e3331152",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ActualPositiveProfileMeasureEq",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_original_eq15_raw_20261228/ActualPositiveProfileMeasureEq.lean",
+    "blob": "1c3c34b385f17f9b494ee1c4d4eea61fe1b7125d",
+    "sha256": "83d2bd237f61470f3feed67b3c0b044c209ca7189bf6a680976b301d8bdf6893",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualNativeSquareIntegrable",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_true_cut_effect_20261228/ActualNativeSquareIntegrable.lean",
+    "blob": "876d620aa61273c742e3a2de997faef05fdbc5df",
+    "sha256": "1433abd19398932b5791ff62248ded293f6392d9a86d2d561a1ba23d93e7999a",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualOriginalEffectTrueCut",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_actual_d4_read_20261228/ActualOriginalEffectTrueCut.lean",
+    "blob": "250df649530fce4032fa615fbf43c04425e16c4c",
+    "sha256": "e1c1b612a92c606133884e86ddc20f1a42cc6610c85fbfb7a31890abe02f761c",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ActualNormalizedProfileMeasure",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_actual_d4_read_20261228/ActualNormalizedProfileMeasure.lean",
+    "blob": "70b848fbfccfe52a61dd25beb9e581479f9ae23e",
+    "sha256": "e8249e29699f4856139245da9ca78734fa627bd62f34018fcd93f6c22e03f3a8",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.ActualBroadWeightMass",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_actual_d4_read_20261228/ActualBroadWeightMass.lean",
+    "blob": "1cbd049b6eecf8cf44d876475b959d81ea091abf",
+    "sha256": "4c86b35a3d80eed79076dfee36743013f0ee07725a1694b6b2f6c13ee5385aab",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualBroadWeightEq15",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_actual_d4_read_20261228/ActualBroadWeightEq15.lean",
+    "blob": "a225910bf0b0ba050ff619332e9377179ab72a6d",
+    "sha256": "4eb1773d1dbf09ddb627e89976400610e52619755bbd96451df4b7bd84bfa061",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.ActualOriginalEffectShape",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_native_witness_density_20261228/ActualOriginalEffectShape.lean",
+    "blob": "36be74c6fae9d3d688f81367bca53f7ffba0e0d2",
+    "sha256": "9244d1e070428294307da8dc98c6d00a71181f769869adc7471e9dacb3c3e506",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ActualEffectFieldRead",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_actual_positive_tail_20261228/ActualEffectFieldRead.lean",
+    "blob": "30a4e03e5b2f65b5e620b5314e1f24330d8d859b",
+    "sha256": "464fb13d8097d90f7e1a78245014b955c4b3c135cce33d59e323b8d4e5354faf",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ActualPointReadZero",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_actual_d4_read_20261228/ActualPointReadZero.lean",
+    "blob": "b1b2987fcf118903639fc83fd03430604d566d46",
+    "sha256": "4bd9222cfdf25a7e7fb1354c28411a7a6ba479c37b49cdad2561e4bed3a3f417",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualOriginalPointZero",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_actual_d4_read_20261228/ActualOriginalPointZero.lean",
+    "blob": "8a25af23eb4e95b5662b183667be6aba142b0b13",
+    "sha256": "f44bd6d8e7c10f2412f6d3fb3c355a200705a55ffc0921fb00d10a55285b9ac5",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualFiniteBandUltralimitNativeWitness",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_native_field_energy_20261228/ActualFiniteBandUltralimitNativeWitness.lean",
+    "blob": "9df55b050ed4cc48f2151e11431cf08306ba4720",
+    "sha256": "d2e97835e9dcd1182533dcf7421c70fa48a36a356ce8fadc01423fdbf50002b1",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualNativePointWitness",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_native_witness_density_20261228/ActualNativePointWitness.lean",
+    "blob": "bc377486f75d8000f7070cdc7b231e836879b5ba",
+    "sha256": "98b8b4086bec3b41d1643476d06c05845fd421f53814dda9a1f3a60711f7da8b",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualOriginalLocalPair",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_native_witness_density_20261228/ActualOriginalLocalPair.lean",
+    "blob": "f06f2174a73cbd925235ea6d196c9368fca7dfd1",
+    "sha256": "4f2abce9879be0caf836fec014d89964f66781236fdcf1f346b8e1ddbccfff47",
+    "prints": 6
+  },
+  {
+    "module": "XuGap.ActualOriginalLocalPairFromEq15",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_original_eq15_raw_20261228/ActualOriginalLocalPairFromEq15.lean",
+    "blob": "232dde9d57e5037015d0eace46cc4effd0982db1",
+    "sha256": "fb4baadae3423713be388c51c63d50ecc395a487eac51334b33cfec48b9a2176",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ActualOriginalRawEvenColumns",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_original_eq15_raw_20261228/ActualOriginalRawEvenColumns.lean",
+    "blob": "5148778fc23dcb50edb970c7046808b689c7d794",
+    "sha256": "e728904f5dfdf98250131f8809d65f59e747e7a132f3c09bbd03c67c0ccd10eb",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ActualOriginalRowModelFromRaw",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_original_eq15_raw_20261228/ActualOriginalRowModelFromRaw.lean",
+    "blob": "de63d5be92cc87ef8c0d998fab83d4eb69cb6e3c",
+    "sha256": "cf2bd9cd132568b53b19684f1a14c87da836e9fe3a7ea8e604ad1b47dfd7a4fb",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.ActualOriginalLocalPairScaledReadFromRaw",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_original_eq15_raw_20261228/ActualOriginalLocalPairScaledReadFromRaw.lean",
+    "blob": "6d2313f89004f65e59de2fe573f7a53727bf2d9d",
+    "sha256": "52540456814a6872ee8aa2f2b1a850ab0ea1bafbed6f4b876c0642ef05e69844",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualOriginalVacuumMean",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_original_eq15_raw_20261228/ActualOriginalVacuumMean.lean",
+    "blob": "b2fc69e46e45ba74f5a728fb1a7b2b2597e16191",
+    "sha256": "30946e2a6b4b0c1f21d7d20e3a3c68d54aec47afbffd3b22c5f8212c59c39ef8",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ActualSmoothedEffectLocalCore",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_true_cut_effect_20261228/ActualSmoothedEffectLocalCore.lean",
+    "blob": "185b024d521b19a16518fd80e82d8d956b719608",
+    "sha256": "034823dd3b41814afd658c01ff5a6d820d8378f92104524d50b52a64aa7449a6",
+    "prints": 5
+  },
+  {
+    "module": "XuGap.ActualWardRoster",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_actual_measurement_20261228/ActualWardRoster.lean",
+    "blob": "6f56080ad51ac602d381607a64c336e42d34c4eb",
+    "sha256": "2eb42724c67cb09034cdde3c78ca3a3277a85ea848017eb43f8f60fda1953de2",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.ActualShiftedSmoothPairAt",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_same_core_locality_20261228/ActualShiftedSmoothPairAt.lean",
+    "blob": "2d076835eaee585eed485a777e83b398deaaef5b",
+    "sha256": "2b433b99cda96de0bfeb8e88cdb9d0fa3ca051b5a3d3b7ea69338f33f175f5e2",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ActualGeneratorWeak",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_eq18_20261228/ActualGeneratorWeak.lean",
+    "blob": "7db179e28a6c6678fd6080804671d499c4593e43",
+    "sha256": "c4466e2ba5f1dc200477f27d26392b08f232aaf9663bd66310262c09f7960b3a",
+    "prints": 6
+  },
+  {
+    "module": "XuGap.ActualTranslationCommuteDerivative",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_eq18_20261228/ActualTranslationCommuteDerivative.lean",
+    "blob": "026d0ddf1a7f9ff9930907110e590dc728b184f9",
+    "sha256": "e60d9a9f88c15cae0506db40dc842cf7920a473a0d794bf6af68ec6657762608",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualSmoothedEffectParity",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_eq18_20261228/ActualSmoothedEffectParity.lean",
+    "blob": "815d84a76791ebd9ccb1c27601ef0819f5546bf1",
+    "sha256": "f89655834ca71c76b2a608a3fa9a22414db8d7e04aad0157661df5c82d99b62e",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ActualSmoothedPairEq18",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_eq18_20261228/ActualSmoothedPairEq18.lean",
+    "blob": "5703f041b53843cd302cdc71d175f1efa2d433b5",
+    "sha256": "5deb41b3379ba7e41cb5ec64178d7a4980bb7e582b75d081ddfa3e90d674cca3",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ActualWardPairWeakVariation",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_same_core_locality_20261228/ActualWardPairWeakVariation.lean",
+    "blob": "3efd1ca2209fead76237c4d5381f79f463f39cb4",
+    "sha256": "0b26f56d77163b110c3254379a55f84c694c5d9b8c4e8d1248194c8e29660c0b",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualSmoothContractionReading",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_actual_measurement_20261228/ActualSmoothContractionReading.lean",
+    "blob": "72cea4b1c990f231d470db8e5f62bedeafaee342",
+    "sha256": "597f898636d062be8ab34b763feaa635e96bf362f03235a7e5b6ee7b5d0b4ae9",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ActualSmoothedLocalReading",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_actual_measurement_20261228/ActualSmoothedLocalReading.lean",
+    "blob": "3e734fb9786f5254991f59b8149d8f41c6b912fe",
+    "sha256": "9ad7c9577afec96baa9aada5af28a6b7cc05451f11171e3f77567cbe562a4960",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.ActualLocalReadingOfCore",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_same_core_locality_20261228/ActualLocalReadingOfCore.lean",
+    "blob": "6beb4eb2c9cc2c5a8809d3d7d795c7fcb789cdaa",
+    "sha256": "ed2b2ed4015bfe4b19ac3670e816094255d798f69cc12144abb08eeb6246ec58",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.ActualLineConvolution",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_native_test_ucp_20261228/ActualLineConvolution.lean",
+    "blob": "0c91849898cb963d461c529ae661bf3af246c217",
+    "sha256": "6992922366ef6c70cd609bd4d1b5c1c8a33776b97af4dd1e696cf77ea4fbb985",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.ActualLineFourier",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_native_test_ucp_20261228/ActualLineFourier.lean",
+    "blob": "38af1f4db20b4a892fda848ea725e8454d146889",
+    "sha256": "604f11367ffbb7d6e0dd877ef6e2647df622f5fe73f5b2db7ab718867d1d2141",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualTestLocal",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_native_test_ucp_20261228/ActualTestLocal.lean",
+    "blob": "550b92a8884a12dae6ee998834341a9bca9898d9",
+    "sha256": "7940ede767254138e6ac246dbda298a624f955a89fb8393e4c449dff3ef4d94d",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.ActualTemperedTestPartition",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_native_test_ucp_20261228/ActualTemperedTestPartition.lean",
+    "blob": "aab638428902d383effe41a1fe74e10a6546195c",
+    "sha256": "94352a6e05cba2d7f26d5f91adcbe7dedb3a244dbeca29c7489d054c076f3fd8",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualCylinderPartition",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_native_test_ucp_20261228/ActualCylinderPartition.lean",
+    "blob": "b346ebf26e12a55d5b48503614c1876940125e5f",
+    "sha256": "608bbdf399f3ec00dae610df744b4e9b616b1227bbcc99f7082c49c24c6e093a",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ActualFrequencyMultiplier",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_native_test_ucp_20261228/ActualFrequencyMultiplier.lean",
+    "blob": "c9c32e34209d66d9e9aa2159bb3ac162f74bdaca",
+    "sha256": "4ae2d845eb9c6ef628ef0b6db9ea07c1b889daaf35bd767297c4c7d792c27966",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ActualFrequencySpatialSupport",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_native_test_ucp_20261228/ActualFrequencySpatialSupport.lean",
+    "blob": "e85bc68d60aaacc14860a899ed2b45b16518726d",
+    "sha256": "42beb49cb61b72eed3ac81c6ada9076255473d3e96aecdb3f098e62cf5d2dc81",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ActualCoordinateProjection",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_native_test_propagation_20261228/ActualCoordinateProjection.lean",
+    "blob": "152f160fb8c1a1d911055d3d3ff10ca85b5672e8",
+    "sha256": "26a758e252648c2b9cd99d2bb8f77fb4a55f4cd354298316170caf1f448dcb29",
+    "prints": 8
+  },
+  {
+    "module": "XuGap.ActualCylinderMotion",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_native_test_propagation_20261228/ActualCylinderMotion.lean",
+    "blob": "fe94033536b8cf5f2d00f4f265d5d966485382e6",
+    "sha256": "c0cd0b3a18e180e49df6aac0f8e25255e19f313cc78164386d84497953520834",
+    "prints": 5
+  },
+  {
+    "module": "XuGap.ActualSpatialMotion",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_native_cone_density_20261228/ActualSpatialMotion.lean",
+    "blob": "75e07eb656d7e1151aef9c92bff14ffad74e27f1",
+    "sha256": "d7b5193dd2af94ad80f6a3f1b475727bfbd41009880dafc927665ca6fcf343c8",
+    "prints": 8
+  },
+  {
+    "module": "XuGap.ActualSchwartzLimit",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_native_test_ucp_20261228/ActualSchwartzLimit.lean",
+    "blob": "3e58f4d0a44c2a26853ff627c1a16247df9e4ee0",
+    "sha256": "1ffa2859ba736a95eefd1381a262a41c0ba06ddb5a577c056ad9bd29c7b2e2dd",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualMultiplierLimit",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_native_test_ucp_20261228/ActualMultiplierLimit.lean",
+    "blob": "0c51c537005ec972068b5c53f17dcd9025094a92",
+    "sha256": "62cbce80c92013235b1fc54ad7abb79a9ddbc9da1005e89834ec2ab9189949a1",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualProjectionBump",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_native_test_ucp_20261228/ActualProjectionBump.lean",
+    "blob": "dede07b91b3b928e599be3a5b4777b5bbc03bd06",
+    "sha256": "6a487db220c39368011b598231175d83b1990a07f57cd8ffd341827162e244e4",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.ActualProjectionCut",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_native_test_propagation_20261228/ActualProjectionCut.lean",
+    "blob": "f722b2cfba5c64171891f4bdfd2fdfdc6903662d",
+    "sha256": "e4941e8905ea2ea253c6f3a96ae3123968336cb15e2b7cdb1ea8926ca6be9841",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.ActualFrequencyCut",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_native_test_propagation_20261228/ActualFrequencyCut.lean",
+    "blob": "bf76717aba2a78333147c9e125d069ca1ab30b1b",
+    "sha256": "e9164ce895fa2d7a03150bc345efe81c2bbe3e6d42dae3ae603aa0fb1244a478",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.ActualFrequencyCommute",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_native_test_ucp_20261228/ActualFrequencyCommute.lean",
+    "blob": "b383afc1ce259c8894e1716ef0381e0f8084a368",
+    "sha256": "285cd40d645a0ce88c5b62bb1e8a8d792202094ccc83d86068ddc7b73146054b",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualFrequencyShift",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_native_test_ucp_20261228/ActualFrequencyShift.lean",
+    "blob": "34236f465a2cab86c5de4f19f20dd7bbffe2663c",
+    "sha256": "4c1c885148e104e0d30bf22b8be4cb458fc2f699c4228cd3bef80000f5fc9bbf",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualScalarSpatialCenter",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_native_cone_density_20261228/ActualScalarSpatialCenter.lean",
+    "blob": "78fb6b1c52bdbffbf1602904116eea95ca90abb9",
+    "sha256": "ba3227e9a518842da6d33f508d2e020ab4cb95797463a89c8e92a4b44b95622d",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ActualSameCoreGeometry",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_same_core_locality_20261228/ActualSameCoreGeometry.lean",
+    "blob": "f9a08db65595c10db82702e3bd3be2d9835f673e",
+    "sha256": "46b84e1e44f3806c5816969dde63075dd2100f096c57dde37760ee576bb2c24b",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.ActualSameCoreWard",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_same_core_locality_20261228/ActualSameCoreWard.lean",
+    "blob": "82a5e010aeaf7828af01529a679b95cc798f36a9",
+    "sha256": "a5f65899e2187aeda2d487900396c8c41441110bdf1e7128fa372b2128570813",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.ActualSameCoreMeasurementOrbit",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_same_core_locality_20261228/ActualSameCoreMeasurementOrbit.lean",
+    "blob": "4389e72e607cafbf18e554d43f06df92ab8c5a94",
+    "sha256": "5908ad0dc18fff06353a838db8bd310d6ae1585d8b1870a563d693e62c74211b",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualSameCoreEffectUniformPositive",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_original_eq15_raw_20261228/ActualSameCoreEffectUniformPositive.lean",
+    "blob": "29391c9926a12ac300ff2df8f78b89e8579360c2",
+    "sha256": "8d9f089684f18a41c28c066e930e45396c89dd86a711e9483df8840558a01c6b",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualWindowTimeDerivative",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_original_eq15_raw_20261228/ActualWindowTimeDerivative.lean",
+    "blob": "3afa8e7c134327d78b7b8ffbccb16e2b2801786c",
+    "sha256": "7110e4008328161a2452d675b74a1a55d85bc1cf854caf8b7c72f4528a33445e",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ActualWindowAdGap",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_same_core_locality_20261228/ActualWindowAdGap.lean",
+    "blob": "81ff580474692f6be3a115cbeb55ac9cd4f386a7",
+    "sha256": "6f6b630cb5d174e3d36f08dcec0f1e0b84b3e6b29c79825c75f5f15d7e3ab681",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.ActualWindowWave",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_original_eq15_raw_20261228/ActualWindowWave.lean",
+    "blob": "936abbdf43a007d0658c4ed4fac69b180c753ff9",
+    "sha256": "6db1ca115eb5f06cc7ca0cd1465c942cdcf3150a0fc35c47b50139fd16c18310",
+    "prints": 5
+  },
+  {
+    "module": "D4Bridge.FutureMesh",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/FutureMesh.lean",
+    "blob": "96c321bc680458a5e7f2c113f0cc99970d4be8a5",
+    "sha256": "4d6756e6b3540feb5bdb7c6add49fd494791a3d4dbad3d00df99ab7dbd251b8c",
+    "prints": 2
+  },
+  {
+    "module": "D4Bridge.TestSeries",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/TestSeries.lean",
+    "blob": "567c426d9dca0ef1f2c4960c36f9d46b34b0e66b",
+    "sha256": "a8a745d5d02f22ff0452565616c072af12d08d85efb13eb4e3d9ad70aaea218d",
+    "prints": 2
+  },
+  {
+    "module": "LocalBounds.Cone",
+    "kind": "base",
+    "path": "n1/research/mass_gap_formal_20261227/LocalBounds/Cone.lean",
+    "blob": "e4bb33506983dc43139368e4afe4c622759d6a42",
+    "sha256": "c7e7198c1303b16f33af4e168466a4f08028f92e7f44bdd5576d750020e56809",
+    "prints": 18
+  },
+  {
+    "module": "XuGap.ActualNativeTestColumn",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_native_witness_density_20261228/ActualNativeTestColumn.lean",
+    "blob": "d64d71748029794d66ce21d8df992261905a6fb9",
+    "sha256": "c7ad6324540889dab9513f905b328779a35c5851605a298549413ab60e3fe406",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.ActualNativeWitnessChoice",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_native_cone_density_20261228/ActualNativeWitnessChoice.lean",
+    "blob": "8328bddca376cbe124646d079c3f0216843a2da0",
+    "sha256": "f30a9d1506e32a7523f46f7759c1b0db0fd9c5fc370f943576b4c71189aafbf7",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualVectorApprox",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_native_witness_density_20261228/ActualVectorApprox.lean",
+    "blob": "37c4a0eb197b0f563ff27b33c61813586fbba71a",
+    "sha256": "ce981dc0cf5da09afe07918489ffa9ebce1affaa16f3cddc1b7dcdb9dea2ea02",
+    "prints": 1
+  },
+  {
+    "module": "D4Bridge.Rescale",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/Rescale.lean",
+    "blob": "b9336d6d022d658eab593f58dc4fb7d9c7cf7bd7",
+    "sha256": "da9faf7bc5aa43d227d94bb9f3ac4ffb356f19dad02c9e4ce979209ff67c129a",
+    "prints": 5
+  },
+  {
+    "module": "D4Bridge.TestComplete",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/TestComplete.lean",
+    "blob": "fb47e1d6e18669854b96fb4fb5f446ba7204dd76",
+    "sha256": "e74533c8aaacc2e448aa5a311ef80b53a3cd8d4998869c9d69ce02379b8f0578",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ActualNativeDensity",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_native_witness_density_20261228/ActualNativeDensity.lean",
+    "blob": "636bc496ca72eab5498fd3defc35d3fa4a95375b",
+    "sha256": "3ad638f6a4d753613cc1e775b64c51c52bd481f987160c1f22c5a44eea4c576a",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.ActualNativeTestContinuity",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_native_test_ucp_20261228/ActualNativeTestContinuity.lean",
+    "blob": "fe6b00ba9ba7ac5c8fb686840f456357f6ff3f47",
+    "sha256": "beac612268a5606f365f588972c00fec09c0163d822b409cdf283b5971ef1556",
+    "prints": 2
+  },
+  {
+    "module": "D4Bridge.Transfer",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/Transfer.lean",
+    "blob": "e102e9d159ab9745c9a7e1e376c7e297b05e9c62",
+    "sha256": "8129c04ad35741f366a98d7ffcd7d938fa84f09b25334b35cb9821f4b7d208a1",
+    "prints": 4
+  },
+  {
+    "module": "D4Bridge.Density",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/Density.lean",
+    "blob": "88d348864c4da80f5e3b97c2c66530b00fa4cc77",
+    "sha256": "c7a58e6f28cba68849507a00def804793d7dd3c3d5b1c1748a2a84b33f53eeee",
+    "prints": 2
+  },
+  {
+    "module": "D4Bridge.BlockRead",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/BlockRead.lean",
+    "blob": "7776b7c52c5a167f8078bb58772adec087629b66",
+    "sha256": "c5ef88a5221150985106acdb5a72c703d3c87c9ad7fc9802c180e33d8253462b",
+    "prints": 2
+  },
+  {
+    "module": "D4Bridge.ColumnBound",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/ColumnBound.lean",
+    "blob": "cb17e6cdb2eb00a6d134c6ceed7935fde2417179",
+    "sha256": "6ff78110b41c0e77066ab0da4bbe4da41f8333fc193eab46f26e24b7fe28777b",
+    "prints": 4
+  },
+  {
+    "module": "D4Bridge.ShortTransfer",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/ShortTransfer.lean",
+    "blob": "763ce6f2d906841aa1765ecc7b47971686121537",
+    "sha256": "523c3f11278bb9b0243bd25234e36deca9d2c258acc880a273539403c5783f93",
+    "prints": 4
+  },
+  {
+    "module": "D4Bridge.ColumnMatch",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/ColumnMatch.lean",
+    "blob": "51ac1bbc870b4bfac26e2fdfe544513e4149b51a",
+    "sha256": "90d572ee3ae2c729d44e841add96e14806a78b19c7e69eeec37c7b3ff40f4522",
+    "prints": 2
+  },
+  {
+    "module": "D4Bridge.PointZero",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/PointZero.lean",
+    "blob": "dcd8f1fb9fb51b2b93251af934089177134873f9",
+    "sha256": "0a24b5d38025a24351673f0d4c1ca6ddd9d24564ef9d3bb097d2707d02be2387",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.ActualLocalBox",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_native_cone_density_20261228/ActualLocalBox.lean",
+    "blob": "9f939adea748b268f178a504e006389f2c77e865",
+    "sha256": "2ea65f00df820d0e7704be9171c5da4d384ac129ff0dc0aa244c4a545640a502",
+    "prints": 6
+  },
+  {
+    "module": "XuGap.ActualWardLocalityParity",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_physical_point_global_20261228/ActualWardLocalityParity.lean",
+    "blob": "3db4b56735574ffc9d3db08e21e09a76a0e0fee4",
+    "sha256": "d5162a7703ef6a054add998fca8c14ff57d0cfb05af3d84e2919f13b26a00db7",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.ActualWardLocalityScaledRoster",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_physical_point_global_20261228/ActualWardLocalityScaledRoster.lean",
+    "blob": "9647486ef10e0fc4476790d0bede5194e7bb6e86",
+    "sha256": "ce94babae9f10c689927dc513ab30b014bf320a8ece9a9e7f2876f4154ed70de",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ActualOddShellStrictReal",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_physical_point_global_20261228/ActualOddShellStrictReal.lean",
+    "blob": "30bb9feb8c00e47952db18509bceab0779a03d78",
+    "sha256": "88257e27ceadbab7a9294dca3a9adcdf7b59ef46dd4f0b44a6a93a1a2bc824ee",
+    "prints": 5
+  },
+  {
+    "module": "XuGap.ActualOddCurlStrict",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_physical_point_global_20261228/ActualOddCurlStrict.lean",
+    "blob": "631b93c4566d863e3b00f93bec3ee0e3d5c521ee",
+    "sha256": "4fbfa7be9add5295e24ed4cfcad5022eb7c1562fca9b34a08e1f477033e7a91c",
+    "prints": 5
+  },
+  {
+    "module": "XuGap.ActualStrictVacuumScaledReal",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_physical_point_global_20261228/ActualStrictVacuumScaledReal.lean",
+    "blob": "a4e9ed939f9f27c3edc006b1a0b3b82d741924b9",
+    "sha256": "ef05fd381aadc67621488182ea41e25ab2d46fb3a30a45f5f3ba0d87b303d27a",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualPhysicalPointFieldGrowth",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_physical_point_global_20261228/ActualPhysicalPointFieldGrowth.lean",
+    "blob": "0c6a57032f137e85d579ebd632a19d72e21f4584",
+    "sha256": "8adc9a967b0479acb3a61a96d3b9095e823574c8a5079509c44bc44516684502",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualPointGrowthScaledPadded",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_physical_point_global_20261228/ActualPointGrowthScaledPadded.lean",
+    "blob": "7fc89707e4aa181d41dd9c104bc1934aa346c460",
+    "sha256": "c19e9ffb9d509e015daf49240b3036bbec1b6bc6405846401867a01bde04413e",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualPointOriginRow",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_physical_point_global_20261228/ActualPointOriginRow.lean",
+    "blob": "da7eeb607a7213e51a56cc967b7527a795421eb9",
+    "sha256": "167ed513eb8205c93f08ca142d8603f4a67a2334b292c240d8ebeb6d65416729",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.ActualPointWindowEq13",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_physical_point_global_20261228/ActualPointWindowEq13.lean",
+    "blob": "2237ea7da2eaf4be424f2aade7aa90d0176d833d",
+    "sha256": "a53cafc4586849bddc068b0a4611299287098f8894d491428b7a9316f571a241",
+    "prints": 6
+  },
+  {
+    "module": "XuGap.ActualRawEq13SpinVariation",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_physical_point_global_20261228/ActualRawEq13SpinVariation.lean",
+    "blob": "174b055c022fe5852c7190e529606f5f274f99fc",
+    "sha256": "e6a79adafaf547f271ec955950582e939b4aa4d8d0a4799094f841eb882a55a4",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.ActualOriginalLocalPairExact",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_physical_point_global_20261228/ActualOriginalLocalPairExact.lean",
+    "blob": "6c4f36939f56ff26abc78058fd0a86faaf76057a",
+    "sha256": "9832e8e8de353cfd9357cea8efcca5a4b72b56c93847b552020a49d7c85ca7c6",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualOriginalLocalPairFromPhysicalPoint",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_physical_point_global_20261228/ActualOriginalLocalPairFromPhysicalPoint.lean",
+    "blob": "5e1c26f28b04a5e28a958ce692d31495239243cf",
+    "sha256": "fd5cc613370e9904015390fcc4809c71dd9f7bf07b8727b30c6917a51b3586ff",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualPointCutIntegral",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_physical_point_global_20261228/ActualPointCutIntegral.lean",
+    "blob": "0c965176c17f099882e9b40dfeb7fb3f68b77096",
+    "sha256": "abcff90939e859373f27fde3e68e79a79156ac003aad4d5f78578443ac3fbd10",
+    "prints": 9
+  },
+  {
+    "module": "XuGap.ActualPointCutWindowBound",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_physical_point_global_20261228/ActualPointCutWindowBound.lean",
+    "blob": "dc361a701c3ed6c2a5e83a107024c8d46db710bb",
+    "sha256": "f710b6f119b50fb9cab2dd22e439a448df0209ef9540eb128f501aa7de59034f",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.ActualGlobalPointBlockData",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_physical_point_global_20261228/ActualGlobalPointBlockData.lean",
+    "blob": "a68d99bbd3c6d152c6bc04b4316e1130ff0fc14f",
+    "sha256": "049f3f2351587cb8a918ae774db4d41a4d399a68111667c2c19285c105f971cf",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.ActualGlobalPointBlockTail",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_physical_point_global_20261228/ActualGlobalPointBlockTail.lean",
+    "blob": "f53ebb5f0e23fa016ef02c1ca857525fd97e886c",
+    "sha256": "6343aab0a20b63165a9f394f3d39423cc097349341ae8c9ca7a387ccb4516bdc",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.ActualGlobalPointBlocks",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_physical_point_global_20261228/ActualGlobalPointBlocks.lean",
+    "blob": "c4eaff2333c16fb9ab0f7208a104afb7259e2475",
+    "sha256": "f7aaec96ebfa1e29e960f3b269eb40964456c001d7b54df56eda5f58d5c4de46",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.ActualSequentialUltrafilterSmall",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_physical_point_global_20261228/ActualSequentialUltrafilterSmall.lean",
+    "blob": "0b1159c4154e15d280f5b154cd9585f1689f392b",
+    "sha256": "4dc9cf5364adc432fad8cf6216f932bc8a1f7ebbc0989d8895dd0aa3d2a008da",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualConjugateSpaceTest",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_physical_point_global_20261228/ActualConjugateSpaceTest.lean",
+    "blob": "e5fa065fe3b43a51df13588987f43215bb20e9e2",
+    "sha256": "fb3e023728d6fa50628899348e3e85c2ad09e8bcef4d534098280859fab02a60",
+    "prints": 5
+  },
+  {
+    "module": "XuGap.ActualGlobalPointBlocksLocalSource",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_physical_point_global_20261228/ActualGlobalPointBlocksLocalSource.lean",
+    "blob": "13de5a119dfbe2eb4ec6146b7fac596edde90d04",
+    "sha256": "d473c0b6eb5d103c31765a987447dd75275362f212861351dd673f92b6d91300",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ActualNativePhysicalPointDecay",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_physical_point_global_20261228/ActualNativePhysicalPointDecay.lean",
+    "blob": "a76360b846e7a1ec2c05579f7ac9754c5692ead2",
+    "sha256": "b7186586d9d3c427ab60f7bcb996a0ea1e316047ddbd39462d94fff9fe2c5c3c",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualSpectralPlateauMoment",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_native_plateau_20261228/ActualSpectralPlateauMoment.lean",
+    "blob": "e928e48e58757983f397e6a62b03977cafb0b90c",
+    "sha256": "996ea1bf908d23c2e66d1ba094775c293196c2594f3ae129fb06f67190eaa390",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.ActualFiniteBandUltralimitNativeMoment",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_native_plateau_20261228/ActualFiniteBandUltralimitNativeMoment.lean",
+    "blob": "b6d184d92f3e23b635d335286b75a1408b155dff",
+    "sha256": "b080bc24eb545d0f8365102b023296b4b65edb89a3a91e4815d3890953e5e09a",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.ActualFiniteBandUltralimitNativeTimeCore",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_native_time_20261228/ActualFiniteBandUltralimitNativeTimeCore.lean",
+    "blob": "acb2069e3c4514dd52e70306cc55d7e0fe4ca626",
+    "sha256": "55e0752d46cc765adfc204943fb5d2d1db8db9e28832f7c3019d20f7733d3eb1",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ActualNativeTranslationField",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_eq18_20261228/ActualNativeTranslationField.lean",
+    "blob": "fdc872f3395c68e2d24b174ece662ee52834794a",
+    "sha256": "2b6ad179572d87542f48067cd2b3d5266e2af9f91acfeb5bb657213bfd456dd1",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.ActualOriginalFieldShift",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_eq18_20261228/ActualOriginalFieldShift.lean",
+    "blob": "c3b7855d630e7688bf642f25a37b7b48834b4bb7",
+    "sha256": "f751178bb44cc8a6d7503f9e0056607c0cbe610d0a27e132c245d4596a1f35d8",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ActualDiagonalRawEq13",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_actual_native_d3_20261228/ActualDiagonalRawEq13.lean",
+    "blob": "7920f6abe24608754bcb1eba9a28e857985f855c",
+    "sha256": "085c38d77cb3985831948980b161b7e58105a82b8bb698b50593bc70e2d82957",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.ActualNativeChargeRaw",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_actual_native_d3_20261228/ActualNativeChargeRaw.lean",
+    "blob": "c612531d15cc847f8edcc73654a38d7b8baf7e3f",
+    "sha256": "caea243814e45f24067ad84d5653d6deecccb3fbc9f7cb3a8e258323abcfd8eb",
+    "prints": 9
+  },
+  {
+    "module": "XuGap.ActualDiagonalNativeCore",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_actual_native_d3_20261228/ActualDiagonalNativeCore.lean",
+    "blob": "933108aa23e1aa73320ceb7f05334dd69907a9be",
+    "sha256": "a43876765b77e6a39d228e1be1bf944c17eb3caca7eb773524557e3b01957ba9",
+    "prints": 5
+  },
+  {
+    "module": "XuGap.ActualDiagonalNativePair",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_actual_native_d3_20261228/ActualDiagonalNativePair.lean",
+    "blob": "d2e780ecd88cbf5f2ebbb0d4b2417b92dc76d879",
+    "sha256": "a600fd2d6106ffab58b70de56603f8e1c288f589a3942b29ee9a3eadf22107e9",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ActualNativeQuadratic",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_actual_native_d3_20261228/ActualNativeQuadratic.lean",
+    "blob": "480a67c68725d6309e4bc6800813824fd8589343",
+    "sha256": "3e07d65fece866df2366d82b4cf0ece9efe8c5febd9fe83024142c7cebb7a8ab",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ActualDiagonalOp",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_actual_native_d3_20261228/ActualDiagonalOp.lean",
+    "blob": "b5212be6d0d773ae7ee4f2bcc9e6d4b5b63d0aa5",
+    "sha256": "eb45b0596f98ff4092a8abb9f70ed5699a55b6e7783e785729573f7a1592b1cf",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.ActualClippedMomentum",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_actual_native_d3_20261228/ActualClippedMomentum.lean",
+    "blob": "3e801d65c1e8168f5e0033ded48e2080471754db",
+    "sha256": "77be7fee7dfc5b620769d8c752528f24478f912b1a54478100a383879d01edc8",
+    "prints": 5
+  },
+  {
+    "module": "XuGap.ActualNativeMomentumRead",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_actual_native_d3_20261228/ActualNativeMomentumRead.lean",
+    "blob": "98115d08677f2df448a978d93c2195a19adca26e",
+    "sha256": "d13c7f44382b61df9a2057499d942ec31e15017980f1f54a3ad6fd010b77ba88",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ActualNativeMomentumCore",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_actual_native_d3_20261228/ActualNativeMomentumCore.lean",
+    "blob": "b7ecbc1557d42979eb932c11fc3e5ab383ec0a97",
+    "sha256": "2352ba206f27520804b979404f8739aa66fbd6cfcd4346e1d888985a49d979df",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ActualPlateauConvergence",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_actual_native_d3_20261228/ActualPlateauConvergence.lean",
+    "blob": "c352cbbee075f18cff8b6e4cd2e33ba5a4be2cc2",
+    "sha256": "48f48ff4d435b3fcfeb839adf612c334a7d7f6d12c2e1f3ab3355300bbdf4b37",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualNativeMomentumGenerator",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_actual_native_d3_20261228/ActualNativeMomentumGenerator.lean",
+    "blob": "3dcfccb2220634eb67a916c5dc1af05859c7031d",
+    "sha256": "d285760cd0bebff33ca1edb42cf66a963cac01e313b7c1b74c3414fb5fdbb9c3",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ActualDiagonalAdjoint",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_actual_native_d3_20261228/ActualDiagonalAdjoint.lean",
+    "blob": "98be56466fc6f7f469bd9795e783b4f251b442ac",
+    "sha256": "ce4a042303e43e42c026111a2f6a5de296ba277b43d92724276d5eb7df4bf3c0",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualGradeOp",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_actual_native_d3_20261228/ActualGradeOp.lean",
+    "blob": "1e6d18ec00b40a7c406e3f2f0e2a005f337f538b",
+    "sha256": "edad3bbb8b986371615ebd67bff17a73b426c39972f8bb6699f1e28d7643c866",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualDiagonalIdentity",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_actual_native_d3_20261228/ActualDiagonalIdentity.lean",
+    "blob": "02aa2662328086b7fb10ad0919c38ff6484581aa",
+    "sha256": "16cd1d2568169022f47be4b79318ceb8a68257d94d414903da035e4de1638fd6",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.ActualDiagonalLinear",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_actual_native_d3_20261228/ActualDiagonalLinear.lean",
+    "blob": "69d45cb4afa970bacf07e2229d49ebcb830928cf",
+    "sha256": "45286f1faa7de00e842e908ffe9185f84f9cb212acd351f3c79448e7bbe12419",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ActualNativeGrade",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_actual_native_d3_20261228/ActualNativeGrade.lean",
+    "blob": "19c36b1fbd4302cd364d956d720db3bba71c635b",
+    "sha256": "4f0304c7e4046eeafd49e0a6e964d9a193e7ea3b9fe5b7627311a677b0edabb9",
+    "prints": 7
+  },
+  {
+    "module": "XuGap.ActualOriginalScaledSUSY",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_actual_native_d3_20261228/ActualOriginalScaledSUSY.lean",
+    "blob": "2beb6ffa98f88ca444479d51e5a36a26cdb21918",
+    "sha256": "6b6f3f6c3e6b59804d8e3b0a25f23e709f244e6e8a1c57655f216b1d01efbce1",
+    "prints": 6
+  },
+  {
+    "module": "XuGap.ActualNativeSuperalgebra",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_actual_native_d3_20261228/ActualNativeSuperalgebra.lean",
+    "blob": "7cd65c1e44678c80843d10a3421ec6bdcd38a235",
+    "sha256": "c1a6c5a70423e17f8a021a94cb03d39d3e6c8be036500d01fbca542a2843ffa5",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ActualNativeSpin",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_actual_native_d3_20261228/ActualNativeSpin.lean",
+    "blob": "46a357b46480ff36a1856ee2a8866c0d0e507d8b",
+    "sha256": "4755229856c7cf035d09d3ca25efbe3fcfb4ea0142e4b3b7b77f901f79a43794",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.ActualNativeGradedAlgebra",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_actual_native_d3_20261228/ActualNativeGradedAlgebra.lean",
+    "blob": "955e2fda02e2f11584fb438d6c40a4041045e2da",
+    "sha256": "949af65cf94475019956887ce846ecb06b06b859828a2c754972b5847d1d695f",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.ActualNativeChargeTranslation",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_actual_native_d3_20261228/ActualNativeChargeTranslation.lean",
+    "blob": "15f93d343cc60bfcd20a501dc73f6371fb2f670d",
+    "sha256": "301b1d5becaebf396cd3d3ce5b1a6d76eb03021ec6c81c9c6eecc887346da6a6",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.ActualNativeD3Contract",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_h1_actual_native_d3_20261228/ActualNativeD3Contract.lean",
+    "blob": "035af41073236c4aee0d45a4e9f1f2f882318ee9",
+    "sha256": "378c93518cfc6a47c9dc2b00483de6279235106211b825c7fdffed0171edd459",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualDiagonalProjected",
+    "kind": "new",
+    "path": "ActualDiagonalProjected.lean",
+    "blob": "40188fca8a048a3632fedd72d229ee3f80de2d8f",
+    "sha256": "f37161bc3cc36e11316c45094c147d0c7df5352ae27cfe6a8cc653b807d6c4cf",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.ActualDiagonalMixedVariation",
+    "kind": "new",
+    "path": "ActualDiagonalMixedVariation.lean",
+    "blob": "40239b342c3955ad6bbbb9917f5444bfc06756e7",
+    "sha256": "0723e7b50fad3a6f51e9a03e8d1aa9e9f70bd426045132e1db5fd1bf27bd7b08",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.ActualNativeSpinVariation",
+    "kind": "new",
+    "path": "ActualNativeSpinVariation.lean",
+    "blob": "cd42e72e2c2aac44ff725964f8ace22ba88d90d7",
+    "sha256": "a7595a6942b7f58e67ae441e941c1709f4b49f66ffe043708ca9776b379ae046",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ActualSupportedWavePlateau",
+    "kind": "new",
+    "path": "ActualSupportedWavePlateau.lean",
+    "blob": "a8883a4a963b60569130d10a228aa7abccef1a40",
+    "sha256": "909d7635811f652290a5cf2ee8e40fcd5f2e441c40bb55ecc4c0983dee26e9b6",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualCroppedBandGrid",
+    "kind": "new",
+    "path": "ActualCroppedBandGrid.lean",
+    "blob": "0810a6e4f3c81759e20cc3a71a2cf624a0bb5c6f",
+    "sha256": "3eceb48bde83efadad06d6047931babc419ea9e39be1928e6fdd6ea9b6fff194",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.ActualNarrowCroppedBox",
+    "kind": "new",
+    "path": "ActualNarrowCroppedBox.lean",
+    "blob": "f5da88cce3d1f2e44dca3ce6ec65c203af371f60",
+    "sha256": "1b9c121965086711b604038692e26c1795b085e94fd0a4220a9226dfa9a44d87",
+    "prints": 3
+  }
+]

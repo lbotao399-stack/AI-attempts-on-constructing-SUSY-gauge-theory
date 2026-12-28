@@ -1,0 +1,66 @@
+[
+  {
+    "module": "XuGap.MagneticFock947",
+    "kind": "prior",
+    "path": "n1/research/mass_gap_magnetic_native_20261228/MagneticFock947-full-CAR-adjoint-vector-norm.lean",
+    "blob": "12497429eea19f836f4cef42467643a1da7462fb",
+    "sha256": "2c5c1ec14c2a04d895b76afd6380b029fa4c725ef582b2cc8f5fc5979e0229a5",
+    "prints": 33
+  },
+  {
+    "module": "XuGap.ActualNativeFockCount",
+    "kind": "new",
+    "path": "ActualNativeFockCount.lean",
+    "blob": "700e30e6d9a4e47aa76f022ba373cdbd7b05a982",
+    "sha256": "21cc330e672d84127a43ff034ee61d620a534d681c9ec690c960ee675d295197",
+    "prints": 6
+  },
+  {
+    "module": "XuGap.ActualNativeFockWord",
+    "kind": "new",
+    "path": "ActualNativeFockWord.lean",
+    "blob": "bd59dd4f7d73a2f5cab55ef311bb942c4ca49f86",
+    "sha256": "68e941e63c7de0f854c20414895d562ed478b6a9a8c86b2d5ada0964cac62cde",
+    "prints": 7
+  },
+  {
+    "module": "XuGap.ActualNativeFockSelection",
+    "kind": "new",
+    "path": "ActualNativeFockSelection.lean",
+    "blob": "7f6ca0dbe206867b43a88434e9f5c96c35bf0777",
+    "sha256": "40221a64b30efbff88fb76cea2a814d8a0bce4ded4d20e003bddd9e6b59cef31",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.ActualNativeFockBranchBound",
+    "kind": "new",
+    "path": "ActualNativeFockBranchBound.lean",
+    "blob": "ce54daf68e21d79356987fcb826b074254f930d7",
+    "sha256": "c1626f9c004b92929d1b1dcf1a4599345a6754df270a97f351788cc519b14ab7",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ActualNativeFockSplit",
+    "kind": "new",
+    "path": "ActualNativeFockSplit.lean",
+    "blob": "6c839928ba81618b8fe1364e957a251db00cf3e7",
+    "sha256": "394dab6eff014ebca1e1909a52a36eb743c0688092d083df9dd4fcd38f755305",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.ActualNativeFockFinal",
+    "kind": "new",
+    "path": "ActualNativeFockFinal.lean",
+    "blob": "883473bc8f508edde88d20e5e5914fc6243777c5",
+    "sha256": "234efab31486623176a2c0e7990debfe4d579ae90d962a0a08ecc870e49d5fed",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.ActualNativeReducedGraph",
+    "kind": "new",
+    "path": "ActualNativeReducedGraph.lean",
+    "blob": "016c0a074617b0584f94a3fcb4ced783100964c8",
+    "sha256": "55a434df40c79be45a0d9c52438240dc62490d041af406178a79cb694d03ccce",
+    "prints": 2
+  }
+]
