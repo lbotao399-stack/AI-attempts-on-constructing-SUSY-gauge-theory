@@ -197,7 +197,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/overlap_e10_spatial_frame_vacuum_scalar_centered_P_20261228`](overlap_e10_spatial_frame_vacuum_scalar_centered_P_20261228) | 6 | Actual spatial-frame vacuum scalar contacts and scalar-centered shifted joint P(s) |  |
 | [`n1/research/overlap_e10_unmasked_cubic_hits_20261228`](overlap_e10_unmasked_cubic_hits_20261228) | 3 | Original unmasked cubic: two narrow multiple-hit slices |  |
 | [`n1/research/overlap_even_remainder_20261210`](overlap_even_remainder_20261210) | 9 | Uniform coupling remainder for the complete first overlap block |  |
-| [`n1/research/overlap_holomorphic_twist_comparison_20261228`](overlap_holomorphic_twist_comparison_20261228) | 2 | Physical lattice to holomorphic twist: quantum Q-action and semi-chiral ring |  |
+| [`n1/research/overlap_holomorphic_twist_comparison_20261228`](overlap_holomorphic_twist_comparison_20261228) | 7 | Physical lattice to holomorphic twist: quantum Q-action and semi-chiral ring |  |
 | [`n1/research/overlap_np_actual_E_mirror_cubic_quartic_components_20261228`](overlap_np_actual_E_mirror_cubic_quartic_components_20261228) | 22 | Actual E-mirror cubic and quartic structural components |  |
 | [`n1/research/overlap_np_actual_E_mirror_source_contractions_20261228`](overlap_np_actual_E_mirror_source_contractions_20261228) | 21 | Actual first-Wilson-step E-mirror source contractions |  |
 | [`n1/research/overlap_np_actual_E_mirror_structural_hE_and_highJ_source_20261228`](overlap_np_actual_E_mirror_structural_hE_and_highJ_source_20261228) | 18 | Complete structural first-Wilson-step h_E and actual high-J source-lower comparison |  |

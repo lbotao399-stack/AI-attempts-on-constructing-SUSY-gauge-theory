@@ -1,3 +1,5 @@
 # Work status
 
 2026-12-28: Independent comparison workflow started at the user's request. First priority T0/T1: pin the actual pure gauge specialization and the physical local source complex, establish the precise filtered comparison equations, then attack the first normalized Q1 test and one genuine Q2 target. Retain the earlier NP action research as separate partial evidence where directly applicable. No Q2, higher-loop, full ring, or exact physical equivalence claimed as completed at initialization.
+
+- 14:58 UTC: first exact twisted reference targets, independently re-reviewed after primary Appendix A sign correction, and root checker reproduced. Pure BF SU(2) raw Q2(u²), Q3(u²), nonzero marked u⋆u and c-only S² relation. The exact A.16 derivative is −ig∂b; earlier unpublished positive Q2 candidate is withdrawn. These are benchmark targets rather than a physical Q2/Q3 calculation or E2/E3 differential. The physical mirror relation/NP condensate comparison is conditional, and actual matched multiplication remains unproved. Next: normalized chain-map residual for physical T1/T2 and matched product.

@@ -1,0 +1,67 @@
+# LLC pure BF SU(2): explicit Q2/Q3 higher-action benchmark and marked product, with one exact perturbative ring relation
+
+**Corrected immutable Appendix-A variational sign version.** Research-only separate lattice–holomorphic comparison. Primary Li–Liu–Chang, arXiv:2611.24160v2, [PDF](https://arxiv.org/pdf/2611.24160v2), exact TeX commit f927e3492c1c8b730026041478fcc8ab62741a4a, main.tex blob 03cf6561b8a6c42e03b77ed6a5c686c1da0d7363 in lbotao399-stack/All-loop-holomorphic-kernels. Use (2.2)–(2.5), general cubic fan theorem (2.44),(5.6), the ordered fan prefactor derivation (8.3)–(8.5), the component dictionary (3.23)–(3.26), marked product (6.28)–(6.31), and App B. Neither matter multiplets nor N=4 cohomology are imported below.
+
+## 1. Exact pure BF packaging and loop convention
+Set \(C_{abc}=\epsilon_{abc}\), real orthonormal SU2 coupling convention as in the prior signed bridge, \(b_A\) even, \(c^A\) odd, \(b_A=f^A_{++}/4\) after BV completion, \(\partial_{+\dot a}c^A=2\bar\lambda_{\dot a}^A\). Differentiation is the paper's holomorphic \(\partial_{+\dot a}\) and dotted raising; \(\hbar\) counts loops separately from the canonical g in the cubic interaction. In pure theory (2.3) contains only \(I=-g\,C_{ABC}b_A c^B c^C/2\).
+
+One may package **this pure BF action itself** via one auxiliary odd variable \(\vartheta\), \(\int d\vartheta\,\vartheta=1\),
+\[
+ \mathcal C^A=ig c^A+\vartheta b_A/(ig).
+\]
+This is a convenient formal encoding, not the physical N=4 superfield. With \(\vartheta\bar\partial=-\bar\partial\vartheta\), direct coefficient extraction from \(\frac12\mathcal C\bar\partial\mathcal C+\frac i{3!}C_{ABC}\mathcal C^A\mathcal C^B\mathcal C^C\) gives \(b\bar\partial c-g C b c c/2\), after the kinetic integration by parts. The odd-variable propagator contracts only b with c and is the coefficient-delta \(\vartheta-\vartheta'\) (same functional derivative normalization (2.7)/(8.2)). The exact immutable LLC Appendix A `eq-A-16` projects on pure BF to \(\delta/\delta\mathcal C^A(\vartheta)=\vartheta(ig)^{-1}\partial_L/\partial c^A-ig\partial/\partial b_A\). It is a total-even variational derivative after the odd auxiliary-measure degree shift, and acts on \(\mathcal C(\vartheta')\) as \(\vartheta-\vartheta'\). In particular \(\delta b/\delta\mathcal C=-ig\), not +ig. The exact edge identity `eq-A-17` \(-\int d\vartheta\,\delta_{\mathcal C_v}\delta_{\mathcal C_w}\) then equals the sum of the two b–c component contractions, with their original left odd derivative. This fixes the signed pure BF projection directly from the immutable component formula; the previous interpretation treating the variational derivative as odd was wrong.
+
+For a b-only invariant polynomial \(P\) without input derivatives, every spoke of the n-loop fan must meet a c at its interaction end. Each cubic internal vertex then has exactly one b and one c remaining. The path edges necessarily use one b and one c at every interior vertex (one global orientation or its reverse), so the two surviving endpoints are one b and one c. The fan interaction path is a tree and its delta collapses all auxiliary variables to one. Thus the general cubic fan kernel gives the same oriented color chain and signed factor from the original (8.3) derivation using this pure BF encoding. Equivalently, in the paper's component expansion with three odd variables, the b/c subsector of these b-only input and b/c-output fan graphs is exactly the same: any matter path initiated by a cγβ interior vertex cannot terminate at a pure b/c endpoint, and no separate matter loop fits the fan. This is a graph statement restricted to the declared roots/outputs, not a claim that the full N4 cohomology restricts to pure N1.
+
+Define \(T_a[D,R]=C_{aDR}\) and \(\mathcal D_n(b_D,c_E)=(\partial_{+\dot a_1}\cdots\partial_{+\dot a_n}b_D)(\partial_+{}^{\dot a_1}\cdots\partial_+{}^{\dot a_n}c^E)\). For b-only \(P\), its symmetric (n+1)st derivative contracted with the chain is
+\[
+ M^{(n)}_{DE}(P)=\sum_{A_1,\ldots,A_{n+1}}(T_{A_1}\cdots T_{A_{n+1}})_{DE}\partial_{A_1}\cdots\partial_{A_{n+1}}P.
+\]
+Transposition yields \(M^T=(-1)^{n+1}M\). The auxiliary coefficient from the two endpoint superfields is \(b_D c_E-c_D b_E\) with the corresponding n derivative slots. After exchanging D,E and the n alternating dotted contractions, the two terms add (factor two), because \((-1)^{n+1}(-1)^n=-1\). The paper's zero-displacement fan factor \(1/[(n!)^3(n+1)]\), path reversal 1/2, cubic factors \(i^{n+1}\), scalar propagator factors \((-8\pi^2)^{-n}\), and holomorphic output factors \(4^{-n}\) give \((-1)^n i^{n+1}/[2(32\pi^2)^n(n!)^3(n+1)]\). Multiply the precisely signed (−ig)^{n+1} input derivatives and the endpoint factor two:
+\[
+ \boxed{Q_n P=\frac{(-1)^n g^{n+1}}{(32\pi^2)^n(n!)^3(n+1)} M^{(n)}_{DE}(P)\,\mathcal D_n(b_D,c_E),\quad n\ge1.}
+\]
+This is for undifferentiated b-only polynomial inputs. It includes ordinary local descendants on outputs; no total derivative quotient is taken. Differentiated inputs require the full shifted fan formula, not this zero-displacement specialization.
+
+## 2. Nonzero second- and third-loop actions
+For \(u=\sum b_A^2\), \(M^{(1)}(u)=-2C_A I\), \(C_A=2\). The formula yields \(Q_1u=(C_Ag^2/(32\pi^2))\,\partial_{+\dot a}b_A\,\partial_+{}^{\dot a}c^A\). This equals the signed earlier LLC pure b-square formula with the derivative written raised on b instead; the alternating dotted contraction changes sign. It independently checks the sign and normalization of this encoding against the already archived native \(F_{++}^2\) one-loop bridge. All \(Q_{n\ge2}u\) vanish in the formal prescribed graph scheme because there are fewer than n+1 b spokes. These are not physical all-order assertions about a differently renormalized lattice field.
+
+Take \(P=u^2\) (four b letters, engineering dimension8). Its third derivative is \(8(\delta_{ab}b_c+\delta_{ac}b_b+\delta_{bc}b_a)\). With \(\sum T_aT_a=-C_A I\) and \(\sum T_aT_bT_a=-C_A T_b/2\), contraction gives \(M^{(2)}=-20 C_A \sum b_a T_a=-40\sum b_a T_a\) for SU2. Fourth derivative \(8(\delta_{ab}\delta_{cd}+\delta_{ac}\delta_{bd}+\delta_{ad}\delta_{bc})\) gives \(M^{(3)}=20 C_A^2 I=80 I\). Thus
+\[
+ \boxed{\begin{aligned}
+ Q_2(u^2)&=-\frac{5g^3}{3072\pi^4}\,C_{ADE}b_A\,
+   (\partial_{+\dot a}\partial_{+\dot b} b_D)
+   (\partial_+{}^{\dot a}\partial_+{}^{\dot b} c^E),\\
+ Q_3(u^2)&=-\frac{5g^4}{1769472\pi^6}\,
+  (\partial_{+\dot a}\partial_{+\dot b}\partial_{+\dot c} b_D)
+  (\partial_+{}^{\dot a}\partial_+{}^{\dot b}\partial_+{}^{\dot c} c^D).
+ \end{aligned}}
+\]
+Nonzero as literal relative jet polynomials, for example Q2 has the \(b_3(\partial_{+\dot+}^2 b_1)(\partial_{+\dot-}^2 c^2)\) monomial with the displayed coefficient (the squared alternating raising has sign plus in either simultaneous ε convention). The portable exact checker independently sums all integer color chains and rational simplex coefficients. At n≥4 all fans on u² vanish (at least five spokes). The physical representative for u² starts at the BV-completed local \(F_{++}^4/4^4\) component with the prescribed native frame conversion used once; its output has dimension \(17/2\), not the former low dimension \(9/2\) E12 coordinate. A physical current reading of this new higher dimension is not yet provided by the earlier four-root theorem.
+
+Crucially these are **representative-level higher operations**. u² already has a nonzero Q1 Cartan read (the previous invariant polynomial obstruction); it need not survive the first page. A genuine d2 lift requires a Q0-closed representative with Q1 action Q0-exact and a chosen first correction x1 satisfying \(Q_0x_1=-Q_1x\), followed by the residual class of \(Q_2x+Q_1x_1\) in \(E_2\). No claim of such a lift follows from the nonzero Q2 expression above. The same distinction will be imposed on the physical comparison.
+
+## 3. One nonzero marked representative product
+Use the original marked one-loop formula (6.31), the one cubic vertex with separate b-c spokes to the two operators. For \(A=B=u\), the surviving insertion derivative acts on the *remaining* b from A, even though the inputs have no derivatives. No other matter vertex fits these b-only marked spokes and pure output. At zero displacement the unit two-simplex volume is 1/2; the prefactor \(i/(32\pi^2)\), derivatives \(-2ig\,b_Y,\,-2ig\,b_Z\), and output b coefficient \(1/(ig)\) give
+\[
+ [\hbar](u\star u)=-\frac{g}{16\pi^2}C_{XYZ}
+             (\partial_{+\dot a}b_X)(\partial_+{}^{\dot a}b_Y)b_Z.
+\]
+This is a nonzero invariant representative in the pure BF graph scheme: both color and dotted contractions are alternating, so interchanging the differentiated colors reinforces. It is not a ring relation for an already quantum-closed class (u is lifted at Q1), and we do not assert that the higher marked terms of this b-containing product vanish. This is an additional concrete ordered-product/contact target beyond the Q2 action benchmark.
+
+## 4. Actual perturbative pure-SU2 chiral subring relation, all orders
+Set \(x^A=\partial_{+\dot+}c^A,\ y^A=\partial_{+\dot-}c^A,\ z^A=\partial_{+\dot+}\partial_{+\dot-}c^A\). They are odd, and \(S=\sum x^Ay^A\), \(Y=C_{ABC}x^Ay^B z^C\) are relative invariant fields. The tree differential (2.5) on invariant polynomials cancels the undifferentiated c gauge terms; \(Q_0x=Q_0y=0\) in that relative calculation and \(Q_0z^C=-g C^C{}_{DE}x^Dy^E\). Thus \(Q_0S=0\). Exact SU2 exterior algebra gives
+\[
+ Q_0Y=-g\,S^2.
+\]
+Indeed \(C_{ABC}C_{CDE}=\delta_{AD}\delta_{BE}-\delta_{AE}\delta_{BD}\); the first Grassmann term vanishes by repeated x and y, the crossed term is \(x_Ay_Bx_By_A=-x_Ay_Ax_By_B\). Both sides use the same complete odd order. This is independently verified in the checker.
+
+Every \(Q_{n\ge1}\) graph on any purely c-derivative word is absent: n+1 cubic vertices supply only n+1 b legs and the 2n+1 physical contractions require one b each, with no b in the root. Likewise every positive-loop marked product of two c-only words is absent by n vertices vs 2n contractions (Cor6.5), even with all their derivatives. Hence \(QS=0\), \(QY=-gS^2\) exactly in the formal LLC pure BF scheme and \(S\star S=S^2\). At fixed formal canonical \(g\ne0\) (over \(\mathbb C(g)[[\hbar]]\), for example),
+\[
+ \boxed{[S]\star[S]=0.}
+\]
+If retaining a g-adic ring without inversion, only the relation \(g[S]^2=0\) follows from this particular primitive; do not silently divide by g in such a ring. The classical S itself is nonzero in relative tree cohomology: Q0 preserves b-count and increases c-count by one, a preimage with one c jet would be a color invariant linear form on the semisimple adjoint and hence zero. Moreover in the fixed engineering grading no invariant field of weight \(5/2\) exists as a possible physical Q preimage of the dimension-three bilinear S (without undifferentiated ghost). This is the concrete chiral subring target, with an explicit nonzero Q-closed generator and an exact all-loop marked relation, not an assumed result imported from N4.
+
+Exact new physical obstruction: the original lattice Ring theorem (#1053/#1075, Ring blob 4629843c811d36c8e112872260f01e1b62331204, its Theorem 2) is for the opposite charge \(\bar{\mathsf Q}_-\); use the actual reflected charge/field and a fixed proper component rotation to obtain the left-\(q_-\) version with the dotted bilinear. On the original fixed physical field normalization \(\bar\varphi\), the reflected same-handed point-split product has separated vacuum value \(\xi_{\rm mirror}\), with \(\Phi_r-\xi_{\rm mirror}1=qY_r+O(r^{1-\varepsilon})\) in the actual specified field word and Hilbert norm. The formal S corresponds to \(4\sum\bar\lambda_{\dot+}\bar\lambda_{\dot-}\) in LLC units; its physical source amplitude is fixed by the original selected low mass-field normalization, including the raw spin/frame factors once. A nonzero value of this original \(\xi_{\rm mirror}\) would be an exact obstruction to extending the perturbative ring comparison to the same physical finite product as a unital charge-preserving map: Q-exact terms have zero vacuum expectation by actual Ward, whereas the unit has expectation one. Exact Z4 distinguishes bilinear charge2 from identity, so independent finite identity shifting of this bilinear is not a permissible way to remove it. The elementary theorem of the original Ring note intentionally leaves \(\xi\) unevaluated; no nonzero value is inferred from gap or ghost formalism. Even \(\xi=0\) would settle just this one scalar relation, not the full sector or coincident contact comparison. Dimensionally the dimensionless physical scalar \(r^6\xi\) is flat at weak ultraviolet coupling along \(g_r^2\asymp1/\log r^{-1}\); the physical fixed field normalizations have only subpower cutoff factors in the original theorem. This uses the same original observable, not an engineered sector filter or a different mass deformation.
+
+The marked versus physical finite-part **matching** still requires comparing the exact affine subtractions, lower fields, q-exact remainders and fixed identity record of the original lattice source with the LLC marked prescription. The physical \(\Phi_r\) relation is an asymptotic original field relation, not permission to assert an arbitrary renormalized coincident multiplication equals the marked product. This gives a rigorous conditional obstruction/candidate measurement for the exact NP ring comparison.
