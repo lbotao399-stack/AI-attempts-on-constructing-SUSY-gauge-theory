@@ -1,0 +1,2 @@
+'XuGap.curl_seed_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.FZ.curl_from_scaled_source' depends on axioms: [propext, Classical.choice, Quot.sound]
