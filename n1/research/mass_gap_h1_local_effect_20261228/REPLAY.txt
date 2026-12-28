@@ -1,0 +1,6 @@
+ActualGraphOrbit.lean: 2 declarations checked
+ActualSmoothedEffectRemote.lean: 1 declarations checked
+ActualAveragePositive.lean: 3 declarations checked
+ActualLocalEffectApprox.lean: 2 declarations checked
+ActualUltraLimitIntegral.lean: 2 declarations checked
+PASS 10 new actual separate-import trust-zero declarations against 292 previously audited declarations, standard axioms only.

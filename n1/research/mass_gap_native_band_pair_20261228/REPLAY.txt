@@ -1,0 +1,5 @@
+ActualMagneticKernelMoment.lean: 3 declarations checked
+ActualMagneticStationaryProjection.lean: 1 declarations checked
+ActualMagneticReadError.lean: 4 declarations checked
+ActualMagneticGraphSeries.lean: 4 declarations checked
+PASS 12 actual separate-import trust-zero declarations, standard axioms only.

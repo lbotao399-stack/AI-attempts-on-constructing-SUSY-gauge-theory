@@ -1,0 +1,4 @@
+ActualWeakTimeTower.lean: 8 declarations checked
+ActualAverageIntegration.lean: 5 declarations checked
+ActualSmoothedOperator.lean: 4 declarations checked
+PASS 17 new actual separate-import trust-zero declarations, 275 earlier independently audited declarations, standard axioms only.
