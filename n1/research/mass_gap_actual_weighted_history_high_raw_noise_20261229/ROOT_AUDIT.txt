@@ -1,0 +1,50 @@
+'XuGap.ActualD01HistoryHighBound.lifted_vacuum_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01HistoryHighBound.lifted_vacuum_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01HistoryHighBound.lifted_vacuum_integral_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01HistoryHighBound.lifted_vacuum_marginal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01HistoryHighBound.history_high_density_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01HistoryHighBound.actual_history_high_comparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+START ActualU1NormalizedBlockNoise
+'XuGap.ActualU1NormalizedBlockNoise.block_cost_chord_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU1NormalizedBlockNoise.block_cost_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU1NormalizedBlockNoise.block_cost_le_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU1NormalizedBlockNoise.block_cost_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU1NormalizedBlockNoise.block_weight_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU1NormalizedBlockNoise.block_weight_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU1NormalizedBlockNoise.block_partition_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU1NormalizedBlockNoise.block_density_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU1NormalizedBlockNoise.block_density_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU1NormalizedBlockNoise.block_density_integral_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualU1NormalizedBlockNoise.block_noise_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU1NormalizedBlockNoise.haar_map_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU1NormalizedBlockNoise.predictor_density_integral_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualU1NormalizedBlockNoise.predictor_density_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualU1NormalizedBlockNoise.predictor_density_integrable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualU1NormalizedBlockNoise.predictor_law_probability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualU1NormalizedBlockNoise.predictor_law_right_translate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualU1NormalizedBlockNoise.predictor_product_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU1NormalizedBlockNoise.raw_noise_product_probability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualU1NormalizedBlockNoise.predictor_relative_noise' depends on axioms: [propext, Classical.choice, Quot.sound]
+1dc3474511fb2054f7f3dd848f434f0459dd9eaeb0958171a6f9d8a7918911a2  XuGap/ActualU1NormalizedBlockNoise.lean
+START ActualU1RawNoiseHistory
+'XuGap.ActualU1RawNoiseHistory.fineHistory' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU1RawNoiseHistory.appendRawNoise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU1RawNoiseHistory.coarse_read_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU1RawNoiseHistory.conditional_coarse_read_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+79718036ba0ff066c1ac37d037cc373b58faf8339f0a273b4d4bd65d449f42f0  XuGap/ActualU1RawNoiseHistory.lean

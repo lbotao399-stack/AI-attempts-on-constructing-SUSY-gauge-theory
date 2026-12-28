@@ -1,0 +1,21 @@
+START ActualD01PhysicalWindowSplit
+'XuGap.ActualD01PhysicalWindowSplit.regular_low_high_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01PhysicalWindowSplit.low_plus_chir' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01PhysicalWindowSplit.high_plus_chir' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01PhysicalWindowSplit.original_opposite_window_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+99ddf30dadb9b9bb98bbc0156aeda1fa58ec37e7701b31ddac42a5861d616503  XuGap/ActualD01PhysicalWindowSplit.lean
+START ActualD01PhysicalHighBound
+'XuGap.ActualD01PhysicalHighBound.high_inverse_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01PhysicalHighBound.high_charge_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01PhysicalHighBound.original_regular_high_word_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+18a6a8078ba70f2677277896102ed25aea9a3a202d0bf5eb8d9738b05bd6de70  XuGap/ActualD01PhysicalHighBound.lean
+START ActualD01HistoryWindow
+'XuGap.ActualD01HistoryWindow.finite_density_original' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01HistoryWindow.original_pullback' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01HistoryWindow.history_opposite_density_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01HistoryWindow.history_opposite_word_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+22346cb7e6f76b3fce0f705526cd6edcd06f2946651c78e6ceeac7cb2df7cf44  XuGap/ActualD01HistoryWindow.lean

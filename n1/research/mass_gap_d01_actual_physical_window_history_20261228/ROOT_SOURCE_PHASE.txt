@@ -1,0 +1,1 @@
+PASS 27 exact exterior phase/deletion checks, incl k=2,4 and nonzero singular saturation

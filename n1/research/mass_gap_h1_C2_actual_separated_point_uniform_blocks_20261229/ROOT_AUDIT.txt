@@ -1,0 +1,32 @@
+START ActualCenterTimeBlockRead
+'XuGap.actualCenterTime_integrand_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCenterTime_integrand_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+79690555e9d2607202280560a4c32bc87e5f0753cfefcce01fe76b779691a808  XuGap/ActualCenterTimeBlockRead.lean
+START ActualCenterTimeBlockMatrix
+'XuGap.actualCenterTime_block_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+aaf90987244c49ce5a3ec7ce11c6bdbfd7176d78cb65f30df9bb78cb01b5cbeb  XuGap/ActualCenterTimeBlockMatrix.lean
+START ActualPhysicalPointUniformWeighted
+'XuGap.actualPhysicalPoint_bound_fromWeightedRead' depends on axioms: [propext, Classical.choice, Quot.sound]
+43c99aeb381ec9e182142e4cdc25cd63dd10cb40a29ac6dbf8ef79df4c8d152b  XuGap/ActualPhysicalPointUniformWeighted.lean
+START ActualCenterTimeUniformBand
+'XuGap.actualCenterTime_uniformRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCenterTime_cutOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+b5a2ad1d82763f7bba96b3f6ab5763bd12003095a137017556e8dd09106c4961  XuGap/ActualCenterTimeUniformBand.lean
+START ActualScaledEvenCoarsePower
+'XuGap.actualDilated_evenPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCenterEven_scaledCoarse7' depends on axioms: [propext, Classical.choice, Quot.sound]
+2156c8f2dc3652a4c7d23c678ff22875a62348f69ae69f5db729a0107eeef2f1  XuGap/ActualScaledEvenCoarsePower.lean
+START ActualCenterRotation
+'XuGap.actualCenterRotation_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCenterRotation_shell' depends on axioms: [propext, Classical.choice, Quot.sound]
+1e549fb0874f6aa93b787066c301a177b365b4913dd7b7fb8c33d34d9e2cb7ef  XuGap/ActualCenterRotation.lean
+START ActualCenterEvenFromCompact
+'XuGap.actualCenterEvenBoost_refined6_fromCompact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCenterEvenBoost_coarse7_fromCompact' depends on axioms: [propext, Classical.choice, Quot.sound]
+3b90d6c1987a15fc466682dcd33bf7ac250df892adf6b99bab6a99c60989c54a  XuGap/ActualCenterEvenFromCompact.lean
+START ActualDilatedShellBound
+'XuGap.actualDilated_centerShell_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+c5bb61ca2a705701442461fbd4f4199dba2a70b3c1187ad999393b6e9d0d50ac  XuGap/ActualDilatedShellBound.lean
+START ActualSeparatedPointUniformBand
+'XuGap.actualSeparatedPoint_uniformBand' depends on axioms: [propext, Classical.choice, Quot.sound]
+9a9292618bfa3aed2c600ba4a76d1b45a59e8797c919ee53501d36146df3164b  XuGap/ActualSeparatedPointUniformBand.lean
