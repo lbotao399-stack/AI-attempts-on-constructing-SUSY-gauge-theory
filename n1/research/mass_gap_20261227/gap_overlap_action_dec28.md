@@ -39,7 +39,8 @@ $$
  X=W-I+A,\quad B=|X|,\qquad D=(I+XB^{-1})/2.
 $$
 All Hilbert norms use counting measure. For each trial $\psi$ write
-$w=\langle\psi,W\psi\rangle$, $h=\|\psi\|_4^2$. A trial here is
+$w=\langle\psi,W\psi\rangle$, $h=\|\psi\|_4^2=(\sum_x |\psi_x|^4)^{1/2}$
+with the Euclidean spin-colour norm at each site. A trial here is
 nonzero, of one chirality, with its support and nearest-neighbour
 edges lifting to a finite subset of $\mathbb Z^4$ without wrap
 identifications. For the scalar norm $|\psi|$ this just requires
@@ -50,7 +51,7 @@ lattice.
 
 Count each elementary face once in the union of faces incident to a
 site in the support of a trial. Let $U_p=\exp(iF_p\cdot\sigma/2)$
-in Pauli notation. Then $|F_p|\le4\arcsin(1/240)< f=0.016667$.
+in Pauli notation with the principal logarithm. Then $|F_p|\le4\arcsin(1/240)< f=0.016667$.
 Keep any subset of the union and let $t$ bound the maximum $|F_p|$
 of the omitted faces, with $t=0$ if none are omitted. Write
 $F^2=\sum_{\rm kept}|F_p|^2$. We prove
@@ -422,9 +423,13 @@ probabilities would not be justified.
 
 In particular, suppose a localized chiral block in the shell
 argument of the small-cluster reference has the two trials and
-$A_C^{-1}\le (I+K^*K)_{CC}$, or its opposite-chirality counterpart.
+$0<A_C$ and $A_C^{-1}\le (I+K^*K)_{CC}$, or its opposite-chirality counterpart.
 Take at most polynomially many assigned blocks per deterministic
-anchor in a polynomial ball. Summing the partner coordinate in
+anchor with coordinates in a deterministic polynomial ball. On the
+invertible part $D+D^*=2D^*D$ gives $K^*=-K$, and
+$\Gamma D\Gamma=D^*$ gives $\Gamma K\Gamma=-K$. Thus both
+chiral diagonals of $K^*K$ use the same opposite-pair estimate.
+Summing the partner coordinate in
 (9) is finite uniformly since $6-\eta>4$. Hence the sum of their
 inverse traces at that anchor has expectation at most
 $P'(x)a_N^{2.12}$. For the specified raw squared majorant
