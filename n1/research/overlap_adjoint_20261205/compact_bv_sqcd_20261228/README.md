@@ -103,6 +103,8 @@ At the logarithmic Wilson coupling [bulk pressure](simple_pressure.md) gives a c
 
 [Chiral probes for compact groups](compact_response.md) derives the minimal positive and negative gluino counts in the first Yukawa coefficient from the charge graph. It proves strict positivity of that coefficient with the full D interaction and ordinary nonvanishing at generic soft mass for the bare coupling. [Calculator](chiral_probe.py) accepts Dynkin labels or half-indices. [Tests](check_compact_response.py) include product and exceptional groups.
 
+[Component kernels](component_kernels.md) treats irreducible colors with multiplicity and permutations under component holonomies. [Twisted chiral observables](component_response.md) covers the extra flat zero modes when spin and component cuts cancel. [Checks](check_component_kernels.py) include an actual reflection-twisted overlap integral.
+
 [Above equal flavors](sqcd_excess.md) treats every $N_f>N_c$, with negative gluino insertions. The residual Gram determinant includes regular propagation on the complement of the zero modes. A point-source argument gives strictness on separated regions. [Matrix checks](check_sqcd_excess.py) include extra zero pairs.
 
 [Simultaneous removal](higgs_soft.md) treats $s=t^{-1/2}$ and a pinned real orbit $R$ with $R/s\to\infty$, including charged light matter. It compares the full residual measures to order $s/R$. [The BV comparison](higgs_soft_bv.md) keeps the correction to the gauge ghost. [The $SO(4)$ test](check_higgs_soft.py) includes a divergent imaginary displacement with controlled differences.
