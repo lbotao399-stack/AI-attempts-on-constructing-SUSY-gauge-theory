@@ -29,6 +29,8 @@ At the logarithmic Wilson coupling [bulk pressure](simple_pressure.md) gives a c
 
 [The local mass norm](local_mass_norm.md) identifies the squared norm of the **whole** fermion coefficient vector with a positive mass polynomial squared at every occupied rank. [Microscopic gluino words](simple_letters.md) uses two scalar readings to get a conditional comparison in total variation on the full gauge history for any fixed number of sites. The finite algebra test is [check_mass_norm.py](check_mass_norm.py).
 
+[The continuum short-distance estimate](simple_short_distance.md) gives finite lower tests for renormalized fields on this history. [The normalized Ward equation](simple_breaking.md) uses them to close the separate chirality estimates and distinguish the unique nonzero conserved direction. [The full equations](simple_equations.md) identifies the number of independent separated components at each weight and gives their equation-source contacts. These results are conditional on the indicated interacting inputs.
+
 ### Choices for matter and the order of limits
 
 * [Local operator counts](operator_counts.md) separate spin, color, flavor, free field equations and total derivatives. [The SQCD counterterm basis](sqcd_operators.md) gives the complete low-weight neutral scalar list under its stated symmetries and the ambiguity left by D-flat matching.
