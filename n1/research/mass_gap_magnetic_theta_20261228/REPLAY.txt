@@ -1,0 +1,6 @@
+MagneticLandauClosedRange947.lean: 3 declarations checked
+MagneticLandauFourierSynthesis947.lean: 5 declarations checked
+MagneticTheta947.lean: 7 declarations checked
+MagneticThetaSmooth947.lean: 4 declarations checked
+MagneticLandauProductGap947.lean: 3 declarations checked
+PASS 22 trust-zero declarations; standard axioms only.
