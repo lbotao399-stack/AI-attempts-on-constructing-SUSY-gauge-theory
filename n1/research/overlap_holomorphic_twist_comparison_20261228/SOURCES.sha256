@@ -233,3 +233,5 @@ acfa1233c4d746a447a3b3c466e7c8b38d93edf1208f27d4b20ad3ca3753ea97  Native-xi-actu
 bbea93efaaf5751ab2b52d2e967d1a408bf997cc65e67ea3bc312f52e97d1769  twist-comparison-1103-independent-finite-upper-certificate-replay-dec29.md
 db274605077b14480ad2ab0a0deeab6b2715368155ad15af57ee4fe48a878dbd  twist-comparison-1103-low-relative-first-loop-and-absolute-unit-conditional-dec29.md
 0e2202f9f12d416d6479f6c1da6d7423dd6fd568af87d3b95c0bc6a5ab30dfbd  twist-comparison-1103-tree-scale-zeta-from-single-separated-product-gate-dec29.md
+f1478fab703f42f2eb16438aa3b5675761529f227e616a3623565ad4010462bd  check_twist_comparison_native_qZ_covariant_tree_shell_dec29.py
+92ecf8846610726c22900d04a81b6744aab102d3669d4b9bb46f64aab602c7e1  twist-comparison-native-qZ-covariant-tree-shell-two-arm-benchmark-dec29.md
