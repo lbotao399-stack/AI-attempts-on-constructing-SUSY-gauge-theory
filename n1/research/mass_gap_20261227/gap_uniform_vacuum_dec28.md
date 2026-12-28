@@ -226,7 +226,9 @@ bound with polynomial disk costs. An array input uses the hit
 estimate before the improvement for short zeros, keeping the flags
 on exceptional terms. An unchanged marked factor is multiplied by
 at most the fixed step polynomial, also for the linear output on
-the dimension-four space by Step §2. This gives the additional
+the dimension-four space by Step §4, proof of (3), and §5,
+Lemma 4, with Connected (2)–(3) as in Products §1. This gives
+the additional
 error $C x_s^C e^{-cT_{s+1}^*}k_{s+1}$, allowing the same bound
 with $T_s^*$ for the changes at the output. Deleting long lists
 on either side costs $C x_s^C e^{-cT_s^*}$ times the indicated
@@ -336,7 +338,11 @@ Denominator, $D_{B,N}$ has a strictly positive lower bound on
 the real interval for large $N$, since B is fixed. Cauchy's bound
 from Small boxes gives a common complex neighborhood of that
 interval on which division by $D_{B,N}$ is bounded. Its width
-can depend on $b_B$. The one-box field bounds and all the
+can depend on $b_B$. Use complex estimates for the unmarked
+data, trial step bounds before fitting, and the two-bilinear
+probe calculation in Trace. The fitted higher columns in this
+paper are only used at real couplings. The one-box field
+bounds and all the
 vanishing bounds in Trace §1 and §§2–3 therefore have a common
 onset along the sequence, with constants for this fixed box.
 The local equations and the free limits used in the one-box
@@ -475,10 +481,16 @@ It would be incorrect to discard products of two equations of
 motion on the ground that each has zero expectation. We compute
 their contact in the physical exterior integral. Denote the
 centered operator column of Words (1) by $\psi$, reserving $X$
-for the negative plaquette price. The CAR give
+for the negative plaquette price. In this calculation the letters
+are the exterior operators of Trace (9). The conversion factor
+$\mathrm i$ per letter in Words (3) for a Berezin integral has
+not been inserted a second time. The CAR give
 $\{\psi_j,\psi_k^\dagger\}=\delta_{jk}$,
 $\{\psi_j,\psi_k\}=0$, and
-$\langle\Omega_+|\psi_j^\dagger=0$. On the occupied ket use
+$\langle\Omega_+|\psi_j^\dagger=0$. Indeed $\psi_j\Omega_+=0$ by
+the filled plus and empty minus slots in Words (1). This uses
+the corrected ket identity in the Bra erratum. On the occupied
+ket use
 Current (9b)
 $$
                   D\psi\,\Psi=(D-1)C^{-1}\psi^\dagger\,\Psi .
@@ -578,8 +590,9 @@ with the positions of A, are kept separately. In the covariance
 of singletons no individual one-label numerical subtraction
 affects the answer.
 
-The total two-label input is neutral, invariant under signed
-permutations and symmetric under interchange. This remains
+The total two-label input is neutral, invariant under the linear
+group $\Gamma$ of Trace §2 and symmetric under interchange.
+These statements also hold for complex $y$. This remains
 true through the first recursion. Use the placement convention
 of Products §1 and the common averages of Trace §2. For
 constant data the per-root columns are translates at every
@@ -886,27 +899,43 @@ across a seam after lifting. All these estimates precede the gap.
 
 For every coordinate axis and fixed difference $0<t<d$ on
 that axis, the kernel $G(t,y-y')$ is positive semidefinite
-on the transverse three-torus. To check the action on the
-trace, use the antilinear coordinate reflection of Products
-(17). Reflect the symmetric tensor with its two vector signs.
-The reflected class is conserved and has the same translation
-flux on the scalar bilinears and their current descendants.
-Indeed the sign on the differentiated cutoff cancels the first
-vector sign, leaving the reflected derivative with the second
-one, and its coefficient is real. The reflection exchanges the
-chiral fields and the corresponding currents by the action on
-the separated algebra. Thus the uniqueness argument of Trace,
-Lemma 2(c), using Algebra, Theorem 2, Step 2 on the difference
-of the tensors, applies also to the antilinear reflection. The
-trace is even modulo null fields. Equivalently the action can
-be checked on its two fluxes in (17). Center both variables.
-Use Products, Theorem 5 on a slice at $t/2$ from a permitted
-link plane, with smooth approximations to that slice, and
-then (23). The centering follows by including the empty test
-in the reflected matrix. The reflection of an even local
-observable introduces no spin seam sign. Translation invariance
-of (22) removes the offset of the plane. This proves the
-claimed positivity in each of the four directions.
+on the transverse three-torus. We detail why the observable
+can be chosen reflection even here. Take the **A** readings
+in (8)–(11) for this fixed period only. Give $\mathcal S$ a
+Hermitian metric also invariant under the antilinear coordinate
+reflections, by averaging the real part and using the complex
+structure. The finite readings of $X$ and the **line** of the
+reading of $Y$ are invariant under these reflections.
+
+Indeed $X$ has real scalar coefficients, including the corner
+average. For $Y$ use the decomposition of the reflection on even
+arrays in Trace §2 into the linear parity $\varpi$ and the real
+structure of Scalar §1. The former preserves the bilinear with
+its reflected test by Trace (5), covariance of $D$ and exchange
+of the chiralities. For the latter set $J_0=J_{\rm spin}$ in
+Words §1. In the paired basis $J_0$ is real,
+$J_0^T\bar C J_0=C$ and $\bar D J_0=J_0D$ since the projections
+commute with the antiunitary. These identities give invariance
+of the ordered pair under conjugation with the two slot matrices
+$J_0$. The neutral projection is preserved, and the bracket
+transforms by contraction with the same slot metric. A numerical
+term does not affect the reading. The signs from the two
+imaginary factors in the reflection on a kinetic entry are
+already in Products (17). The averaged steps and all their
+readings intertwine these actions by Products §6 and Trace §2.
+Proper signed permutations give the other axes.
+
+Consequently the projected vector $u_A$ of (9) is fixed.
+Its limit is $-\pi^2/3$ times the trace modulo a null direction
+by (11), applied at this period. Use the limit of these vectors
+in the separated covariance (22). Use Products, Theorem 5 on
+a slice at $t/2$ from a permitted link plane, with smooth
+approximations to that slice. The centering follows by including
+the empty test in the reflected matrix. The reflection of an
+even local observable introduces no spin seam sign. Translation
+invariance of (22) removes the offset of the plane, and (23)
+gives the slice limit. This proves the claimed positivity in
+each of the four directions.
 
 ### An integrable cost for the omitted strips
 
@@ -1004,7 +1033,10 @@ stated hypotheses.
 | [Trajectory](../overlap_adjoint_20261205/overlap_occupied_trajectory_dec24.md) | (4)–(6) | 861e6c03a5bd8857304e336f339076d1115f7b58 |
 | [Fixed comparison](../overlap_adjoint_20261205/overlap_order_common_dec26.md) | §2 (2)–(4) | c52916b3d8e57018f014a0f874db2deba93bd059 |
 | [Trace](../overlap_adjoint_20261205/overlap_trace_action_dec26.md) | §§1–6 | 284a9a4bed0cebab61dec2d7a4937ac08386d964 |
-| [Step](../overlap_adjoint_20261205/overlap_composite_step_dec25.md) | §§1–2, (7)–(12) | 00e1f47fca40616f1b903db9a731aa1e24dd7e00 |
+| [Step](../overlap_adjoint_20261205/overlap_composite_step_dec25.md) | §§1–2, 4–6, (7)–(12) | 00e1f47fca40616f1b903db9a731aa1e24dd7e00 |
+| [Connected](../overlap_adjoint_20261205/overlap_division_connected_dec24.md) | (2)–(3) | 410a60374454c009fc491f795d845805283f7f17 |
+| [Scalar](../overlap_adjoint_20261205/overlap_charged_scalar_dec25.md) | §1 | 3c4ac85e8fb875b02a9c89d58229b48954abe62f |
+| [Bra erratum](../overlap_adjoint_20261205/overlap_axial_profile_cross_family_review_dec27.md) | item 4, the bra | 1fac40281a2ecf5e27164adfd5e7118ae140741c |
 | [Products](../overlap_adjoint_20261205/overlap_composite_products_dec25.md) | §§1–6 | cbd49ed9fdf7295ae6f73b539d1163f0c75be4c6 |
 | [Words](../overlap_adjoint_20261205/overlap_occupied_words_dec24.md) | §1 | 72170af7001bbbb355ebe1409d7f09eb4df5b1f1 |
 | [Algebra](../overlap_adjoint_20261205/overlap_supercharge_algebra_dec25.md) | Lemma 1, Theorems 2–4, (17) | 5d6e73239bb2937d3225e85794f27910c7446791 |
