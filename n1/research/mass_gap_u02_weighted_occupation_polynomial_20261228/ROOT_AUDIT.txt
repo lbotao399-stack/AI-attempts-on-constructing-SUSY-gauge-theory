@@ -1,0 +1,95 @@
+START ActualU2CenteredDilationWords
+'XuGap.ActualU2CenteredDilationWords.centered_x_anti_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2CenteredDilationWords.centered_kill_through_word' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualU2CenteredDilationWords.centered_dilation_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 41a81d92631876a18908eff5766eebd13b8aae79 d726e4877418871ab9a6c75c6453ba5469847e8550335b44eb4c171969f38c11  XuGap/ActualU2CenteredDilationWords.lean
+START ActualU2GramPfWedgeExpansion
+'XuGap.ActualU2GramPfWedgeExpansion.gaussianQ_outer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2GramPfWedgeExpansion.gaussianQ_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2GramPfWedgeExpansion.rect_quaternion_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2GramPfWedgeExpansion.weighted_gram_skew_expansion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualU2GramPfWedgeExpansion.weighted_gram_gaussianQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS ba09bf1a531c91c4e66886390c8624ad854dcf70 3b743334804cee41864528e7f75e63383c85570c793a85f5e76841aea126cc35  XuGap/ActualU2GramPfWedgeExpansion.lean
+START ActualU2GramPfLabeled
+'XuGap.ActualU2GramPfLabeled.pair_selected_wedge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2GramPfLabeled.pf_top_gaussianQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2GramPfLabeled.weighted_gram_pf_labeled' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 76e67775a78cb66d5e261f896258a5f6394173ad 798e7a1bfb9551e646adab0e3ad776eda53aec0c5212f16915a9bb9bad6ac23b  XuGap/ActualU2GramPfLabeled.lean
+START ActualU2LabeledOccupationPolynomial
+'XuGap.ActualU2LabeledOccupationPolynomial.occurrenceExponent_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualU2LabeledOccupationPolynomial.occurrenceExponent_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualU2LabeledOccupationPolynomial.selectedRows_noninjective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualU2LabeledOccupationPolynomial.eval_occurrence_monomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualU2LabeledOccupationPolynomial.occupationPoly_eval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualU2LabeledOccupationPolynomial.occupationPoly_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS 560164a194c2d9ee54d55524496075eaf2781751 636aae9398d18220d65b4df82c4a0d0564700ddce62a19ef4e416f8a81638dd2  XuGap/ActualU2LabeledOccupationPolynomial.lean
+START ActualU2PositivePolynomialIdentity
+'XuGap.ActualU2PositivePolynomialIdentity.positive_eval_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2PositivePolynomialIdentity.positive_eval_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS bbcf21a5011e9daf281e74e27baa34c48e44d9ce 0949231013f230ec6b9bf9856feae4af10d1bf9ac6199120b02ca192d61b4dc9  XuGap/ActualU2PositivePolynomialIdentity.lean
+START ActualU2ComplexOccupationPolynomial
+'XuGap.ActualU2ComplexOccupationPolynomial.weighted_selected_adjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualU2ComplexOccupationPolynomial.complex_occupation_eval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualU2ComplexOccupationPolynomial.weighted_gram_psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2ComplexOccupationPolynomial.real_weightedPairs_quaternionic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualU2ComplexOccupationPolynomial.weighted_gram_quaternionic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualU2ComplexOccupationPolynomial.occupation_polynomial_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS 6b46b50d9339d587e94056e5042afea2f7b00706 36a5a6f9efe261f59f69f8db95c7ed11d6117f37fbe514fc1a94c9e302748bd4  XuGap/ActualU2ComplexOccupationPolynomial.lean
+START ActualU2RestrictedSquareCoefficient
+'XuGap.ActualU2RestrictedSquareCoefficient.requiredExponent_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualU2RestrictedSquareCoefficient.restricted_complement_characterization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualU2RestrictedSquareCoefficient.restricted_square_full_coefficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS 143d4dd50a190584c0b59af2906d70d90e15215f 11b57c3f8c07b5c2eea165a34a1e1dcf6c97d81a73e45fdb6f6a6dd578386bb6  XuGap/ActualU2RestrictedSquareCoefficient.lean
+START ActualU2OccupationCoordinateAction
+'XuGap.ActualU2OccupationCoordinateAction.coordinate_creation_present' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualU2OccupationCoordinateAction.coordinate_creation_insert' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualU2OccupationCoordinateAction.coordinate_annihilation_erase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualU2OccupationCoordinateAction.centered_coordinate_flip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS 88ed0f4c8e348ed553df12043e2751dac15c054e 135c63d309fd91f1acf88560fcf4e223ad8e6da8f0d125250b9067e9565056bc  XuGap/ActualU2OccupationCoordinateAction.lean
+START ActualU2ReferenceCovariance
+'XuGap.ActualU2ReferenceCovariance.berezin_map_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2ReferenceCovariance.referenceBra_covariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2ReferenceCovariance.x_linear_basis_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2ReferenceCovariance.x_linear_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2ReferenceCovariance.centered_X_covariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS bccf103cd11ed27ad14c4d2192df2971643ebde1 1dbe25a5563c3543a74c40f48e9998755386f44265b455aec6803fd5eef9cf1a  XuGap/ActualU2ReferenceCovariance.lean

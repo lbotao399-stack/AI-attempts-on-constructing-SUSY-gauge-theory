@@ -1,0 +1,3 @@
+# Actual recent-level classical Hessian evaluator and periodic fixtures
+
+The original inherited bare quartic source transmits through exact flat filters (direct n96 structural check of 84,934,656 modes), but is suppressed at large inherited scale. The true nonlinear rooted predictor admits matrix-free exact ordered axis prefix iteration and joint recent-level stationary Schur reduction. Actual generated Cartan noise Hessian and periodic full first-Wilson-step stationary quartic are nonzero exact fixtures with literal original Wilson and noise terms. These calculations do not provide the full selected-history h_E contraction or the actual physical quantum coefficient. Independent scoped mathematical reviews and root exact portable checker replays, no grade.

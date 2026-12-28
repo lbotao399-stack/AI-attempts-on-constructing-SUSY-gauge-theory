@@ -1,0 +1,28 @@
+START ActualNativePhysicalSignWeightedDefect
+'XuGap.ActualNativePhysicalSignWeightedDefect.physicalSignKernel_defect_fromConcat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS 1314e03714cc9abfe0d5446f1ce20d13f8df8063163445a436cd7d918071d03c  XuGap/ActualNativePhysicalSignWeightedDefect.lean
+START ActualNativePhysicalSignStar
+'XuGap.ActualNativePhysicalSignStar.opStar_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativePhysicalSignStar.opStar_tsum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativePhysicalSignStar.physicalSignKernel_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 001f601e6d7ba8a5234acc26573bac3570a5822ced18fc469dfb5e723a57fad2  XuGap/ActualNativePhysicalSignStar.lean
+START ActualNativePhysicalSignSize
+'XuGap.ActualNativePhysicalSignSize.torusNatDist_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativePhysicalSignSize.torusWeight_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativePhysicalSignSize.torusWeight_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativePhysicalSignSize.physicalSignKernel_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativePhysicalSignSize.physicalSignKernel_col' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 9db2e5cc3b1fbd7640be4b36c27f348e6b1cd283c6c3438ad1e3aba544e374f4  XuGap/ActualNativePhysicalSignSize.lean
+'XuGap.ActualNativePhysicalSignReality.matrixGridPath_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativePhysicalSignReality.matrixOrderTransport_real' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualNativePhysicalSignReality.physicalOrderTransport_spinJ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualNativePhysicalSignReality.physicalSignKernel_spinJ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+26462efd33e1f622bb03c8a1bf6b57e693cfb7d1e1a7b550a88e55e89d993e8a  XuGap/ActualNativePhysicalSignReality.lean

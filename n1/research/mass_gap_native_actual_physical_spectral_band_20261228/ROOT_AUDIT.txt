@@ -1,0 +1,58 @@
+'XuGap.ActualNativePhysicalSignMatrix.flatten_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativePhysicalSignMatrix.flatten_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativePhysicalSignMatrix.flatten_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativePhysicalSignMatrix.flatten_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativePhysicalSignMatrix.flatten_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativePhysicalSignMatrix.flatten_col' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativePhysicalSignMatrix.actualSignMatrix_hermitian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualNativePhysicalSignMatrix.actualSignMatrix_spectral_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+bc5f4e87e8bdddf10de392a55acfe4a67bf9b5b8a1c01fc262bec14020956ed8  XuGap/ActualNativePhysicalSignMatrix.lean
+START ActualNativePhysicalSignComparator
+'XuGap.ActualNativePhysicalSignComparator.nativeKColor_summable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualNativePhysicalSignComparator.QColor_comparator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativePhysicalSignComparator.physicalSignKernel_comparator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+c87ed0a5fc16bba047482d209948203611c67a662c5c9487999200eacb0fcc2c  XuGap/ActualNativePhysicalSignComparator.lean
+START ActualNativePhysicalSignJ
+'XuGap.ActualNativePhysicalSignJ.jRev_rev' depends on axioms: [propext]
+'XuGap.ActualNativePhysicalSignJ.jMatrix_apply_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativePhysicalSignJ.mul_jMatrix_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativePhysicalSignJ.colorBasis_J' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativePhysicalSignJ.colorEntry_reality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativePhysicalSignJ.actualSignMatrix_J' depends on axioms: [propext, Classical.choice, Quot.sound]
+1e9ef5cc29b03f79ddae2953b00fa6b8bb8ce75b6b64cba67b426a186150af49  XuGap/ActualNativePhysicalSignJ.lean
+START ActualNativeSpectralReality
+'XuGap.ActualNativeSpectralReality.mapStar_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeSpectralReality.mapStar_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeSpectralReality.reality_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeSpectralReality.signTail_entry_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeSpectralReality.signTail_reality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeSpectralReality.spectral_sign_reality' depends on axioms: [propext, Classical.choice, Quot.sound]
+0d313431bce5a754415d5136cdd4133da4708693f449573cc887dab486925cd2  XuGap/ActualNativeSpectralReality.lean
+START ActualNativeSpectralProjection
+'XuGap.ActualNativeSpectralProjection.spectralSign_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeSpectralProjection.spectralSign_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeSpectralProjection.positiveProjection_star' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualNativeSpectralProjection.positiveProjection_idem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+c3a3fcdc0168da9e209c82d0755f2368fc72cba57dfbe9b5ee67bf05de1d395a  XuGap/ActualNativeSpectralProjection.lean
+START ActualNativeSignSchur
+'XuGap.ActualNativeSignSchur.scalarRealCLM_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeSignSchur.scalarRealCLM_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeSignSchur.matrix_schur_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeSignSchur.weighted_matrix_schur_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+9dba805a7bfd40ca80a5144380afea5740b8974bbc6dfe2875dc014963df68d9  XuGap/ActualNativeSignSchur.lean
+START ActualNativePositiveBand
+'XuGap.ActualNativePositiveBand.actualSignMatrix_defect_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativePositiveBand.actualPositiveBand' depends on axioms: [propext, Classical.choice, Quot.sound]
+e8bddbe283348b5a1a791482f61ff67bc8b56bca546309553e8e185e9c2c00ee  XuGap/ActualNativePositiveBand.lean

@@ -1,0 +1,12 @@
+PASS 1944 noncommuting output/order sums; exact unnormalized n^4 pair weights.
+STRUCTURAL flat periodic fixture L,J,n,kappa = 3 6 8 (1, 1) nonzero orbits 69 weight 4096
+DIRECTED transmitted repeated-plaquette h_E: 0.000460989575028488 0.0004609895750295011
+Actual top seed local mismatch multiplier symbolic (1-c_d)/8 only; no full r4/h_E or selected fit.
+STRUCTURAL flat periodic fixture L,J,n,kappa = 3 6 96 (1, 1) nonzero orbits 270724 weight 84934656
+DIRECTED transmitted repeated-plaquette h_E: 0.0004560183538788766 0.00045601835388046804
+Actual top seed local mismatch multiplier symbolic (1-c_d)/8 only; no full r4/h_E or selected fit.
+L3 J6: m2=4/9, variance=28/81, H2/kappa=-112 B^2/729
+PASS 422
+L3 J6: m2=4/9, variance=28/81, H2/kappa=-112 B^2/729, stationary=-3035 B^2/8748
+PASS 423
+PASS10 exact stationary periodic coefficient -850843719821580565624182/20560471884401565998700625

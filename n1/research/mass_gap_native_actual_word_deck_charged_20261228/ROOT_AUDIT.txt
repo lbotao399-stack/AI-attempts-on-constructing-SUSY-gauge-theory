@@ -1,0 +1,85 @@
+START NativeDonorColorCocycle947
+'XuGap.NativeDonorColorCocycle947.donorAd_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeDonorColorCocycle947.donorAd_centralMinus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeDonorColorCocycle947.donorAd_central_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeDonorColorCocycle947.donorAd_gamma_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeDonorColorCocycle947.donorAd_gamma_reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS cc941825a48e71ef161041c71324b42aea9682777c1930aaaa7d568f1e99709a  XuGap/NativeDonorColorCocycle947.lean
+START NativeActualWordBackCancellation947
+'XuGap.NativeActualWordBackCancellation947.reduce_shift_step' depends on axioms: [propext, Quot.sound]
+'XuGap.NativeActualWordBackCancellation947.deck_shift_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeActualWordBackCancellation947.deck_shift_reverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeActualWordBackCancellation947.signed_step_opposite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeActualWordBackCancellation947.lifted_back_cancel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeActualWordBackCancellation947.donorAd_gamma_reverse_units' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeActualWordBackCancellation947.actual_word_back_cancel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS e7d8e6b2f5329bbb4287680582b0db8e271815a1f5e1cb23fe676a58354ac88e  XuGap/NativeActualWordBackCancellation947.lean
+START NativeActualWordDeckPath947
+'XuGap.NativeActualWordDeckPath947.reduce_add_displacement' depends on axioms: [propext, Quot.sound]
+'XuGap.NativeActualWordDeckPath947.deck_translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeActualWordDeckPath947.donorGamma_add_units' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeActualWordDeckPath947.donorGamma_zero_units' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeActualWordDeckPath947.finite_donor_lifted_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeActualWordDeckPath947.finite_donor_closed_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS ffe72127c45393f4086bf15018ba9732ffdc6a6e3b55cce11d40adb1ccdd4671  XuGap/NativeActualWordDeckPath947.lean
+START NativeActualLiftedFramePath947
+'XuGap.NativeActualLiftedFramePath947.referenceBack_SU' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeActualLiftedFramePath947.referenceBackWord_SU' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeActualLiftedFramePath947.backLift_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeActualLiftedFramePath947.liftedBackWord_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeActualLiftedFramePath947.finite_donor_reference_loop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS 606d76965b58d54b7f556bef94b6a50417a0c4c68eec82912744ecfa265bdaff  XuGap/NativeActualLiftedFramePath947.lean
+START NativePhysicalColorTensorReality947
+'XuGap.NativePhysicalColorTensorReality947.spinColumn_inner_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativePhysicalColorTensorReality947.colorAction_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativePhysicalColorTensorReality947.colorAd_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativePhysicalColorTensorReality947.colorAd_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativePhysicalColorTensorReality947.physicalAdjoint_star' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativePhysicalColorTensorReality947.physicalAdjoint_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS 3368d09bbf6f3cdaf5a1a3bc9aca1fbd19b5e35c86dc2b911702900c8a113f44  XuGap/NativePhysicalColorTensorReality947.lean
+START NativeActualWordBackStar947
+'XuGap.NativeActualWordBackStar947.donorAd_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeActualWordBackStar947.actual_wordEdge_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeActualWordBackStar947.actual_wordEdge_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 5025a10d6e6f7d97f0c42ece23b3b65421e7c6e8db2c42a6333f515021797339  XuGap/NativeActualWordBackStar947.lean
+START NativePhysicalWordCharged947
+'XuGap.NativePhysicalWordCharged947.wordChargedMatrix_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativePhysicalWordCharged947.wordCharged_inverse_clm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativePhysicalWordCharged947.BC_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativePhysicalWordCharged947.B_isometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativePhysicalWordCharged947.B_spin_commute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativePhysicalWordCharged947.B_actual_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS c223c2ab2e9ee6579caa25bffe099c8ff0f6941e27712d4fab15fad3d667648d  XuGap/NativePhysicalWordCharged947.lean
+START NativePhysicalWordChargedPath947
+'XuGap.NativePhysicalWordChargedPath947.path_word_charged' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativePhysicalWordChargedPath947.average_word_charged' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 601c2c73dd10663fc0dc5db420112b81f4098913bc13474535d39a6b4dec94e2  XuGap/NativePhysicalWordChargedPath947.lean
+START NativeActualWordChargedApply947
+'XuGap.NativeActualWordChargedApply947.actual_word_charged_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeActualWordChargedApply947.word_charged_kernel_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeActualWordChargedApply947.actual_word_charged_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS 9626a19cd4c1f2196b16e89a5a7427653596536d4a8218de786020e525642af7  XuGap/NativeActualWordChargedApply947.lean

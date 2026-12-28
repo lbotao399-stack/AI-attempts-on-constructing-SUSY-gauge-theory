@@ -6,21 +6,30 @@ Shaoyang Guo (guoshaoyang-pku) operated GPT-6.3 Astra for the derivation, Lean p
 
 ## From one physical field to ordinary small energies
 
-Take a single `ContinuumSector` $X$ and a nonempty finite family of its field labels $a_j$. Let $A_j(E)$ denote the physical point form at the origin compressed on both sides to the closed energy band $[0,E]$. With the hypotheses below, [`physical_tensor`](DyadicSector.lean#L67) proves that for every $\delta>0$ and every sufficiently small positive $E$,
+Take a single `ContinuumSector` $X$ and a nonempty finite family of its field labels $a_j$. Let $A_j(E)$ denote the physical point form at the origin compressed on both sides to the closed energy band $[0,E]$. With the hypotheses below, [`native_tensor`](NativeTensor.lean#L39) proves that for every $\delta>0$ and every sufficiently small positive $E$,
 $$
     \max_j\|A_j(E)\|\le \delta E^5 .
 $$
 The threshold applies to every component at once. None of the labels needs to be self-adjoint.
 
 * For each component assume [`FifthBound`](FieldPair.lean#L26), a bound $\|A_j(E)\|\le C_j E^5$ near zero.
-* For each strictly increasing choice $u$ of dyadic indices, set $e_i=2^{-u(i)}$. [`SelectedData`](DyadicSector.lean) asks for **one** ultrafilter on this selection with the required Ward core, grading, cutoff, short seed and normalized positive profile. The choice may depend on the component and the selection. It must serve all tests in that instance.
-* For each test supported in a diamond of radius $0<\eta\le 1$, supply [`PhysicalInput`](PhysicalDecay.lean). This consists of the positive square average of the actual adjoint column on input band two and a local reading with its measurement orbit for each positive smoothing parameter. The reading must be the prescribed average of the effect of the **same** graph. The bound $K$ is common to those readings.
+* Assume the original compact-test `WardLocality` and [conjugate vacuum decay](CanonicalAverage.lean#L22) $\|A_j(E)^*\Omega\|=o(E^5)$. This is a hypothesis on one vector per label.
+* For each component and every strictly increasing selection $u$ of dyadic indices, put $e_i=2^{-u(i)}$. [DyadicReadings](NativeTensor.lean#L19) asks for one ultrafilter containing all tails, one short seed and one nonnegative bound $K$ for this selection.
+* For that choice and every test in a diamond of radius $0<\eta\le 1$, [NativeReadings](NativeReadings.lean#L22) requires a local reading and a measurement orbit at each smoothing parameter $t>0$. The operator must equal the short average of the effect at $t$ of the particular graph constructed below. The orbit acts at unit energy with radius parameter $\eta$ and constant $24$.
+
+### Where the square average and charge data come from
+
+[DualPower](DualPower.lean) proves the conjugate identity for every finite band and point. The adjoint norm identity gives one low-energy constant for both labels. [CanonicalRead](CanonicalRead.lean) identifies the forward action with that in [#1196](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1196) by the equality $E^{-1} f(Ex)=E^{-5} E^4 f(Ex)$ in the physical sampling integral. Pairing with all smooth vectors identifies the two backward actions on the same domain. We need no comparison of self-adjoint extensions.
+
+[CanonicalAverage](CanonicalAverage.lean#L26) uses that backward action to transfer the positive square average on input band two from [the physical source theorem](../mass_gap_h1_physical_point_global_20261228/ActualOriginalLocalPairFromPhysicalPoint.lean). The graph in the reading still comes from the original pair. [NativeReadings](NativeReadings.lean#L30) uses the [native D3 contract](../mass_gap_h1_actual_native_d3_20261228/ActualNativeD3Contract.lean) from [#1204](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1204) on the very same ultrafilter. It supplies the Ward core, grading and energy cutoff and fixes the real part of the standard positive profile. This constructs [the data used by the earlier theorem](DyadicSector.lean#L67).
+
+### From the selected limit to the full energy interval
 
 [Rectangles](Rectangles.lean#L23) uses the actual left and right bands $e_i l,e_i m$ and scales the point form by $e_i^{-5}$. [FifthTest](FifthTest.lean) uses $f_E(x)=E^{-1}f(Ex)$. Changing variables in four dimensions supplies the other four inverse powers. [PhysicalRead](PhysicalRead.lean) identifies the resulting rectangular integral using the sampling law. [FieldPair](FieldPair.lean) takes the action and the adjoint from the same smearing on the smooth domain. Thus [`physical_decay`](PhysicalDecay.lean#L64) proves convergence of $\|A_j(e_i)\|/e_i^5$ to zero along this ultrafilter.
 
 If convergence on the full dyadic sequence failed, there would be a strictly increasing selection on which the ratio stayed above some positive number everywhere. No ultrafilter on that selection could give zero. [DyadicLimit](DyadicLimit.lean) then places $E$ below a dyadic scale $d$ with $d\le 2E$. Nesting gives $\|A_j(E)\|\le\|A_j(d)\|$ and the denominator costs at most $2^5$. An alternative lemma accepts all cofinal ultrafilters on the original dyadic sequence.
 
-The [general physical-point argument](../mass_gap_h1_physical_point_global_20261228/ActualNativePhysicalPointDecay.lean#L26) in [#1196](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1196) treats other exponents and derives the average using locality and conjugate vacuum decay. The fifth-power proof here takes that average as an input on a specified pair. The small-energy bound, local graph readings and Ward hypotheses still require physical verification.
+The fifth-power argument remains conditional on the original field estimates, Ward locality and the local readings above. It does not supply a microscopic continuum sector or establish H1.
 
 ## The two underlying transfer arguments
 
