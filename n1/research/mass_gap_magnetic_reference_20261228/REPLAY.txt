@@ -1,0 +1,4 @@
+MagneticSpin947.lean: 11 declarations checked
+MagneticQuaternionLine947.lean: 2 declarations checked
+MagneticSchur947.lean: 3 declarations checked
+PASS 16 trust-zero declarations; standard axioms only.
