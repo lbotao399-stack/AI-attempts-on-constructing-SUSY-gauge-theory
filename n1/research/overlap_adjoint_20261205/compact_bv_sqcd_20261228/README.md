@@ -83,6 +83,8 @@ At the logarithmic Wilson coupling [bulk pressure](simple_pressure.md) gives a c
 
 [The inherited collar](wrapped_collar.md) computes the original convolution on a small group chart. [The Cartan phase](cartan_phase.md) gives the root and flux formula, strict positivity of the gauge integral and the weak limit. See [the convolution check](check_wrapped_collar.py) and [the cochain and phase check](check_cartan_phase.py).
 
+[A chiral word in the original SQCD measure](sqcd_pole.md) gives the exact, finite, positive small-mass limit of a full-color meson determinant times $N-f$ positive gluino bilinears and its higher-sector versions, at fixed sufficiently fine cutoff. The proof uses [the meson angle](sqcd_phase.md), [forced matter slots](sqcd_forced.md), and [a Wilson perturbation lifting fourteen corners](complement_kernel.md). See [the matrix calculation](check_sqcd_pole.py), [the singular-stratum bounds](check_sqcd_forced.py) and [the actual Wilson derivative](check_complement_kernel.py).
+
 [Simultaneous removal](higgs_soft.md) treats $s=t^{-1/2}$ and a pinned real orbit $R$ with $R/s\to\infty$, including charged light matter. It compares the full residual measures to order $s/R$. [The BV comparison](higgs_soft_bv.md) keeps the correction to the gauge ghost. [The $SO(4)$ test](check_higgs_soft.py) includes a divergent imaginary displacement with controlled differences.
 
 [Cubic reduction](higgs_cubic.md) includes a growing superpotential Hessian and the three-adjoint example. [The central gauge term](extended_reduction.md) explains the background shift of the gauge-ghost antifield. Check [the mass powers and ghost profiles](check_higgs_cubic.py).
