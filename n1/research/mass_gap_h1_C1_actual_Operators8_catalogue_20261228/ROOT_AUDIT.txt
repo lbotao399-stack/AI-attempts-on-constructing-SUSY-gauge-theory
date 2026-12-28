@@ -1,0 +1,23 @@
+START ActualCompactWardCatalogue
+'XuGap.actualGradedDiff_right_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualGradedDiff_right_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCatalogue_rowFromRead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCatalogue_qRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCatalogue_barRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+2a2582aec5a1d04820ddd55500d4d692026aebddba2b39dc9a6aaad6f247ab63  XuGap/ActualCompactWardCatalogue.lean
+START ActualPointWardCatalogue
+'XuGap.actualGradedAction_gradedDiff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualDescentPhase_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCatalogue_fromPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+853a495c7b007db73bd3f0376e6a06043a9a4b03e25b510400fb66f323106c2a  XuGap/ActualPointWardCatalogue.lean
+START ActualOperators8Catalogue
+'XuGap.actualCatalogue_operators8' depends on axioms: [propext, Classical.choice, Quot.sound]
+ecf3a017bf07a32dc416cd1ebddb2ade0d01e309620c054e964e389cbd2b278e  XuGap/ActualOperators8Catalogue.lean
+START ActualCatalogueMomentum
+'XuGap.actualCatalogue_diffLadd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCatalogue_diffLsmul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualMixedWard_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCatalogue_bispinorRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCatalogue_pRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+42ea84c88e77c235c71d1e0a1148230b0d35487641db7394026328ce6f78c2c6  XuGap/ActualCatalogueMomentum.lean
+'XuGap.actualOriginalEven_operators8' depends on axioms: [propext, Classical.choice, Quot.sound]

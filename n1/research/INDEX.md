@@ -46,7 +46,10 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_20261227`](mass_gap_20261227) | 15 | Xu's mass gap argument and our construction |  |
 | [`n1/research/mass_gap_auxiliary_matching_20261228`](mass_gap_auxiliary_matching_20261228) | 9 | Actual auxiliary A/P matching and positive coefficient implications |  |
 | [`n1/research/mass_gap_formal_20261227`](mass_gap_formal_20261227) | 1303 | From Xu's compressed estimates to a gap in invariant mass |  |
+| [`n1/research/mass_gap_h1_C1_actual_Baire_adjoint_rows_20261228`](mass_gap_h1_C1_actual_Baire_adjoint_rows_20261228) | 12 | Actual C1 original graph Baire and adjoint row completion |  |
+| [`n1/research/mass_gap_h1_C1_actual_Operators8_catalogue_20261228`](mass_gap_h1_C1_actual_Operators8_catalogue_20261228) | 11 | Actual original C1 Operators8 catalogue |  |
 | [`n1/research/mass_gap_h1_C1_complex_finite_roster_20261228`](mass_gap_h1_C1_complex_finite_roster_20261228) | 12 | H1 C1 original complex source and finite Ward roster |  |
+| [`n1/research/mass_gap_h1_C2_refined_odd_boost_time_row_20261228`](mass_gap_h1_C2_refined_odd_boost_time_row_20261228) | 13 | Actual original Eq4 refined compact odd source, boost crop and time row |  |
 | [`n1/research/mass_gap_h1_actual_d4_read_20261228`](mass_gap_h1_actual_d4_read_20261228) | 11 | Xu-gap actual original source graph and D4 point-read implication |  |
 | [`n1/research/mass_gap_h1_actual_local_pair_graph_spin_20261228`](mass_gap_h1_actual_local_pair_graph_spin_20261228) | 12 | Actual original local pair, spectral graph and real spin charge |  |
 | [`n1/research/mass_gap_h1_actual_measurement_20261228`](mass_gap_h1_actual_measurement_20261228) | 12 | Xu-gap actual noncyclic LocalReading, WardCore and MeasurementOrbit |  |
@@ -66,7 +69,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_h1_native_field_energy_20261228`](mass_gap_h1_native_field_energy_20261228) | 27 | Actual native field core, rapid domain and spectral linear-energy graph |  |
 | [`n1/research/mass_gap_h1_native_orbit_integral_20261228`](mass_gap_h1_native_orbit_integral_20261228) | 14 | Xu-gap D3 actual native square averages and formal adjoints |  |
 | [`n1/research/mass_gap_h1_native_plateau_20261228`](mass_gap_h1_native_plateau_20261228) | 15 | Xu-gap D3 native spectral PowerCore, plateau products and locality |  |
-| [`n1/research/mass_gap_h1_native_point_transfer_20261228`](mass_gap_h1_native_point_transfer_20261228) | 35 | Native short-test approximation and decay of the original point compression |  |
+| [`n1/research/mass_gap_h1_native_point_transfer_20261228`](mass_gap_h1_native_point_transfer_20261228) | 40 | Native short-test approximation and decay of the original point compression |  |
 | [`n1/research/mass_gap_h1_native_test_propagation_20261228`](mass_gap_h1_native_test_propagation_20261228) | 9 | Native temporal cutoff convergence and all-direction scalar analytic propagation |  |
 | [`n1/research/mass_gap_h1_native_test_ucp_20261228`](mass_gap_h1_native_test_ucp_20261228) | 21 | Native Schwartz tests: translation, spectral-cut transfer and temporal Fourier localization |  |
 | [`n1/research/mass_gap_h1_native_time_20261228`](mass_gap_h1_native_time_20261228) | 10 | Xu-gap D3 actual native time derivatives and graph cutoff tails |  |
@@ -92,6 +95,9 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_magnetic_theta_20261228`](mass_gap_magnetic_theta_20261228) | 8 | Magnetic theta reconstruction and two-axis relative gap in Lean |  |
 | [`n1/research/mass_gap_magnetic_two_plane_20261228`](mass_gap_magnetic_two_plane_20261228) | 10 | Actual smooth magnetic two-plane gap (original Haar rectangle) |  |
 | [`n1/research/mass_gap_magnetic_weak_core_20261228`](mass_gap_magnetic_weak_core_20261228) | 7 | Magnetic weak Gaussian kernel and maximal annihilator gap |  |
+| [`n1/research/mass_gap_native_actual_physical_spectral_band_20261228`](mass_gap_native_actual_physical_spectral_band_20261228) | 12 | Actual native physical spectral band |  |
+| [`n1/research/mass_gap_native_actual_word_deck_charged_20261228`](mass_gap_native_actual_word_deck_charged_20261228) | 14 | Actual native donor word: deck, frame, star and charged transport |  |
+| [`n1/research/mass_gap_native_actual_word_transport_reflection_20261228`](mass_gap_native_actual_word_transport_reflection_20261228) | 7 | Actual original word native transported reflection |  |
 | [`n1/research/mass_gap_native_ap_complex_strip_20261228`](mass_gap_native_ap_complex_strip_20261228) | 6 | Actual native complex alias estimates and torus Fourier contour bounds |  |
 | [`n1/research/mass_gap_native_ap_complex_wilson_cone_20261228`](mass_gap_native_ap_complex_wilson_cone_20261228) | 5 | Actual Wilson complex branch, scaled quadratic denominator and conical lower bound |  |
 | [`n1/research/mass_gap_native_ap_torus_moments_20261228`](mass_gap_native_ap_torus_moments_20261228) | 5 | Native A/P torus Fourier first moments and auxiliary scalar budget |  |
@@ -117,6 +123,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_native_path_defect_20261228`](mass_gap_native_path_defect_20261228) | 6 | Actual lifted signed path and adjoint curvature-defect bounds |  |
 | [`n1/research/mass_gap_native_physical_color_donor_20261228`](mass_gap_native_physical_color_donor_20261228) | 7 | Actual native physical color representation and original word basis |  |
 | [`n1/research/mass_gap_native_physical_sign_moments_star_twist_20261228`](mass_gap_native_physical_sign_moments_star_twist_20261228) | 9 | Actual physical sign moments, twisted path, adjoint and scalar entries |  |
+| [`n1/research/mass_gap_native_physical_sign_weighted_defect_20261228`](mass_gap_native_physical_sign_weighted_defect_20261228) | 9 | Actual physical sign weighted defect, Hermitian size and reality |  |
 | [`n1/research/mass_gap_native_q_reality_color_torus_20261228`](mass_gap_native_q_reality_color_torus_20261228) | 10 | Actual occupied Q spin reality, color lift and periodic weight |  |
 | [`n1/research/mass_gap_native_reflected_deck_backlink_20261228`](mass_gap_native_reflected_deck_backlink_20261228) | 9 | Actual original native deck/frame and reflected finite fundamental edge |  |
 | [`n1/research/mass_gap_native_reflected_dirac_band_path_grid_20261228`](mass_gap_native_reflected_dirac_band_path_grid_20261228) | 14 | Actual reflected Dirac, Band and complete path-grid transfer |  |
@@ -132,11 +139,13 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_u01_admitted_spectral_20261228`](mass_gap_u01_admitted_spectral_20261228) | 19 | Actual admitted spectral half-overlap and finite original source integrability |  |
 | [`n1/research/mass_gap_u01_finite_input_20261228`](mass_gap_u01_finite_input_20261228) | 8 | Canonical finite SU(2) adjoint-overlap regulator and original U1 input |  |
 | [`n1/research/mass_gap_u02_Square_algebra_centered_rows_20261228`](mass_gap_u02_Square_algebra_centered_rows_20261228) | 15 | Actual U02 Square algebra and native original centered rows |  |
+| [`n1/research/mass_gap_u02_actual_occupation_normalized_minors_20261228`](mass_gap_u02_actual_occupation_normalized_minors_20261228) | 18 | Original native occupied Square, normalized selected minors |  |
 | [`n1/research/mass_gap_u02_exterior_source_support_20261228`](mass_gap_u02_exterior_source_support_20261228) | 16 | Original exterior Berezin source and all-rank auxiliary support |  |
 | [`n1/research/mass_gap_u02_native_occupied_identity_20261228`](mass_gap_u02_native_occupied_identity_20261228) | 19 | Actual native occupied raw identity and all-rank paired frame |  |
 | [`n1/research/mass_gap_u02_original_denominator_20261228`](mass_gap_u02_original_denominator_20261228) | 22 | Actual original finite massless vacuum denominator |  |
 | [`n1/research/mass_gap_u02_partial_occupied_Ward_20261228`](mass_gap_u02_partial_occupied_Ward_20261228) | 33 | Actual partial occupied-Ward and exterior Gaussian normalization |  |
 | [`n1/research/mass_gap_u02_sector_source_contact_20261228`](mass_gap_u02_sector_source_contact_20261228) | 18 | Original finite sector, flags, all-rank source law and contact |  |
+| [`n1/research/mass_gap_u02_weighted_occupation_polynomial_20261228`](mass_gap_u02_weighted_occupation_polynomial_20261228) | 14 | Actual U02 weighted occupation polynomial |  |
 | [`n1/research/november_d04_common_hierarchy_20261202`](november_d04_common_hierarchy_20261202) | 7 | D04 — conditional fixed-volume common graded hierarchy |  |
 | [`n1/research/november_d05_interaction_witness_20261203`](november_d05_interaction_witness_20261203) | 67 | D05 separated gauge–gluino covariance on finite Wilson lattices |  |
 | [`n1/research/november_d06_rotation_recovery_20261203`](november_d06_rotation_recovery_20261203) | 56 | Wilson D06: Local cubic equation-of-motion rotation contact |  |
@@ -163,6 +172,8 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/overlap_e10_multiple_hit_joint_extension_20261228`](overlap_e10_multiple_hit_joint_extension_20261228) | 5 | Original unmasked multiple-hit joint extension |  |
 | [`n1/research/overlap_e10_unmasked_cubic_hits_20261228`](overlap_e10_unmasked_cubic_hits_20261228) | 3 | Original unmasked cubic: two narrow multiple-hit slices |  |
 | [`n1/research/overlap_even_remainder_20261210`](overlap_even_remainder_20261210) | 9 | Uniform coupling remainder for the complete first overlap block |  |
+| [`n1/research/overlap_np_actual_E_mirror_source_contractions_20261228`](overlap_np_actual_E_mirror_source_contractions_20261228) | 21 | Actual first-Wilson-step E-mirror source contractions |  |
+| [`n1/research/overlap_np_actual_classical_Hessian_evaluator_20261228`](overlap_np_actual_classical_Hessian_evaluator_20261228) | 13 | Actual recent-level classical Hessian evaluator and periodic fixtures |  |
 | [`n1/research/overlap_np_actual_guard_reverse_flat_tail_20261228`](overlap_np_actual_guard_reverse_flat_tail_20261228) | 2 | Actual guard/repaired observation reverse flat tail |  |
 | [`n1/research/overlap_np_actual_reverse_ambient_and_cartan_20261228`](overlap_np_actual_reverse_ambient_and_cartan_20261228) | 5 | Actual reverse ambient scalar evaluator and nonlinear Cartan tree |  |
 | [`n1/research/overlap_np_conditional_clover_gauge_20261228`](overlap_np_conditional_clover_gauge_20261228) | 4 | Original conditional clover-square gauge integration |  |

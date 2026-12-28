@@ -423,6 +423,164 @@
     }
   },
   {
+    "atom": "H1.C1",
+    "previous": "3/4",
+    "new": {
+      "grade": "1",
+      "basis": "Original odd Eq.(2) and even Eq.(3) narrow-box estimates on the literal compact local row, including same-source adjoint and actual spectral Frechet/Baire graph bound, now follow from actualOriginalOdd_rows and actualOriginalEven_operators8. ActualOperators8Labels is the declared original Sectors Thm3 and Operators Eq8 all homogeneous field vector catalogue under the named A1/A2 common normalized sector; its mixed graded Q/bar variation supplies all four ordinary P rows. No further C1-specific assumption. The actual Baire/adjoint and Operators8 packages were separately replayed by root at trust zero, independently source- and criterion-reviewed and merged. Conditional H1 connector only; no physical U1 or C2/Eq4/terminal H1 inference.",
+      "remaining": "",
+      "evidence": [
+        {
+          "path": "n1/research/mass_gap_h1_original_C1_Eq2_3_20261228/ActualUniformSeminorm.lean",
+          "commit": "0ee5ee73fb4268c649f72200e4a9214694dfef8f",
+          "blob_sha": "5978239f6b2780549c5a2e840bef46ff2ff9b2b3"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_original_C1_Eq2_3_20261228/ActualPairUniformRegular.lean",
+          "commit": "0ee5ee73fb4268c649f72200e4a9214694dfef8f",
+          "blob_sha": "99811876b86e9ec77be100b8fe2a4fbeffd240ca"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_original_C1_Eq2_3_20261228/ActualUniformWardBox.lean",
+          "commit": "0ee5ee73fb4268c649f72200e4a9214694dfef8f",
+          "blob_sha": "cf321e182a1ae6ebcedf2dc13f2414de566ccf93"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_original_C1_Eq2_3_20261228/ActualSpatialPairLocal.lean",
+          "commit": "0ee5ee73fb4268c649f72200e4a9214694dfef8f",
+          "blob_sha": "c9277f3ad018d5a82f878b33e00ab36911898830"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_original_C1_Eq2_3_20261228/ActualOriginalOddSpatial.lean",
+          "commit": "0ee5ee73fb4268c649f72200e4a9214694dfef8f",
+          "blob_sha": "a0c2572f17c076c19e15badd10286cbbca3da4a6"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_original_C1_Eq2_3_20261228/ActualOriginalEvenCentered.lean",
+          "commit": "0ee5ee73fb4268c649f72200e4a9214694dfef8f",
+          "blob_sha": "7cc5d14e11936e85172720e419148ffcc854b104"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_C1_complex_finite_roster_20261228/ActualFiniteWardRoster.lean",
+          "commit": "5e08aa2a4bb83ac51ad97647f0733fd868fa54c4",
+          "blob_sha": "79c773f210b373c547b07c4ce833cc1716faae7a"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_C1_complex_finite_roster_20261228/ActualFiniteEvenCentered.lean",
+          "commit": "5e08aa2a4bb83ac51ad97647f0733fd868fa54c4",
+          "blob_sha": "2db0c68e435041f285abcfee0007e6dd9d28d217"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_C1_complex_finite_roster_20261228/ActualEvenRealImag.lean",
+          "commit": "5e08aa2a4bb83ac51ad97647f0733fd868fa54c4",
+          "blob_sha": "53b57a75f883b9314951a8289cf0c3bfb28bbacd"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_C1_complex_finite_roster_20261228/ActualOriginalEvenComplex.lean",
+          "commit": "5e08aa2a4bb83ac51ad97647f0733fd868fa54c4",
+          "blob_sha": "5bd7404026a9e284c6674a0aa9954febdb0af317"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_C1_complex_finite_roster_20261228/ActualCompactAdjointRow.lean",
+          "commit": "5e08aa2a4bb83ac51ad97647f0733fd868fa54c4",
+          "blob_sha": "832f4ae468bc33566d822754eed4d97e5873ad38"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_C1_complex_finite_roster_20261228/PR1097-H1-C1-fixed-scale-primitive-graph-Baire-from-actual-PointForm-dec28.md",
+          "commit": "5e08aa2a4bb83ac51ad97647f0733fd868fa54c4",
+          "blob_sha": "a5afe63e4f3480396ae0663a5f91d4d2bd489a82"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_C1_complex_finite_roster_20261228/PR1097-H1-C1-original-criterion-three-quarter-signed-945-944-dec28.md",
+          "commit": "5e08aa2a4bb83ac51ad97647f0733fd868fa54c4",
+          "blob_sha": "6cefb0867620c4dfb0c14b056aae159c36eb0adf"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_C1_actual_Baire_adjoint_rows_20261228/ActualCompactAdjointSpan.lean",
+          "commit": "d3430e4b604cf8cf1cb6703a6cbc5106eda2da7c",
+          "blob_sha": "e75b0f33e318224ee6a0df14f290804d5b2e3af0"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_C1_actual_Baire_adjoint_rows_20261228/ActualCompactSmearRegular.lean",
+          "commit": "d3430e4b604cf8cf1cb6703a6cbc5106eda2da7c",
+          "blob_sha": "dae5f4e872bf2ca6fa9271906c4d03fa4a1948a4"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_C1_actual_Baire_adjoint_rows_20261228/ActualLocalRowRegular.lean",
+          "commit": "d3430e4b604cf8cf1cb6703a6cbc5106eda2da7c",
+          "blob_sha": "f812b70bc5f84c268c8e4ef0fc889c1c8c908f73"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_C1_actual_Baire_adjoint_rows_20261228/ActualOriginalC1Rows.lean",
+          "commit": "d3430e4b604cf8cf1cb6703a6cbc5106eda2da7c",
+          "blob_sha": "93a618bc0ce9bbc7392c7cf04666f8c8b967aa17"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_C1_actual_Baire_adjoint_rows_20261228/ActualOriginalEvenAdjointWard.lean",
+          "commit": "d3430e4b604cf8cf1cb6703a6cbc5106eda2da7c",
+          "blob_sha": "ba399bcc24f8afa2c52123eef9871517e68f7898"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_C1_actual_Baire_adjoint_rows_20261228/ActualSmoothUniform.lean",
+          "commit": "d3430e4b604cf8cf1cb6703a6cbc5106eda2da7c",
+          "blob_sha": "4cc196470e8d0e83511d18851b4a078df8910f42"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_C1_actual_Baire_adjoint_rows_20261228/ActualSmoothUniformBound.lean",
+          "commit": "d3430e4b604cf8cf1cb6703a6cbc5106eda2da7c",
+          "blob_sha": "7222ac98a4d82cd0c02870263eb80b705d948954"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_C1_actual_Operators8_catalogue_20261228/ActualCatalogueMomentum.lean",
+          "commit": "d3430e4b604cf8cf1cb6703a6cbc5106eda2da7c",
+          "blob_sha": "3a5714bc8d5baa303b6e964cfaa2aa3b4bb5bc8e"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_C1_actual_Operators8_catalogue_20261228/ActualCompactWardCatalogue.lean",
+          "commit": "d3430e4b604cf8cf1cb6703a6cbc5106eda2da7c",
+          "blob_sha": "c5814400e5638529f7828bc53e3c80dc0c477930"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_C1_actual_Operators8_catalogue_20261228/ActualOperators8Catalogue.lean",
+          "commit": "d3430e4b604cf8cf1cb6703a6cbc5106eda2da7c",
+          "blob_sha": "3822091c17c781c38c36668a9215b3154d1c9bd3"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_C1_actual_Operators8_catalogue_20261228/ActualOriginalC1Operators8.lean",
+          "commit": "d3430e4b604cf8cf1cb6703a6cbc5106eda2da7c",
+          "blob_sha": "55f4cb132654816fa190d9d0aea56201bfd94199"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_C1_actual_Operators8_catalogue_20261228/ActualPointWardCatalogue.lean",
+          "commit": "d3430e4b604cf8cf1cb6703a6cbc5106eda2da7c",
+          "blob_sha": "d12d3f5c5598c94bc436431aeb5f6bee3c97ca23"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_C1_actual_Operators8_catalogue_20261228/PR1097-H1-C1-native-Operators8-Sectors-registration-and-mixed-momentum-dec28.md",
+          "commit": "d3430e4b604cf8cf1cb6703a6cbc5106eda2da7c",
+          "blob_sha": "e6519bed8e389466769e2729f9fabf4e477fd713"
+        },
+        {
+          "path": "n1/research/mass_gap_h1_C1_actual_Operators8_catalogue_20261228/PR1097-H1-C1-original-criterion-full-connector-signed-945-944-dec28.md",
+          "commit": "d3430e4b604cf8cf1cb6703a6cbc5106eda2da7c",
+          "blob_sha": "9f58fa01b0cd7a24887ff6b1b9537850636c77f4"
+        }
+      ]
+    },
+    "review": {
+      "id": "H1-C1-original-Eq2-3-Operators8-complete-944math-20261228T1221Z",
+      "date": "2026-12-28",
+      "author": "OpenAI Dot /root/945_scope_review",
+      "reviewer": "OpenAI Dot /root/944_ward_math",
+      "scope": "Independent exact source and criterion ACCEPT full C1=1 under unchanged diagnostic H1 rubric, named original A1/A2+B3 upstream only. Distinct internal reviewer explicitly accepts this local diagnostic grade; official H1 terminal distinct-model acceptance separate. Actual separate root 15 exact new reports in final packet and 16 Baire/adjoint reports; all standard axioms. No C2/Eq4/U1 or terminal claim.",
+      "receipt": {
+        "path": "n1/research/mass_gap_h1_C1_actual_Operators8_catalogue_20261228/PR1097-H1-C1-original-criterion-full-connector-signed-945-944-dec28.md",
+        "commit": "d3430e4b604cf8cf1cb6703a6cbc5106eda2da7c",
+        "blob_sha": "9f58fa01b0cd7a24887ff6b1b9537850636c77f4"
+      }
+    }
+  },
+  {
     "atom": "H1.A2",
     "previous": "3/4",
     "new": {

@@ -1,0 +1,28 @@
+==== check_np_actual_E_mirror_parallel_Fourier_Hessian_dec28.js
+PASS9 exact Q(sqrt3), T/b^2 in (-.0497126353,-.0497126352); quartic H in (-.0248563177,-.0248563176); full weighted parallel H in (-.4654112713,-.4654112712)
+==== check_np_actual_E_mirror_transverse_color_source_Hessian_dec28.js
+p index 1 scaled squared-norm [ -64, 0, 64 ] sum 0
+p index 2 scaled squared-norm [ 64, 0, 64 ] sum 128
+PASS2 exact scaled clover Hessian blocks
+==== check_np_actual_E_mirror_two_axis_parallel_Fourier_Hessian_dec28.js
+PASS10 mixed actual 2-axis block, T in (.0009425266,.0009425267), full H in (-.4993090536,-.4993090535)
+==== check_np_actual_opposite_Cartan_predictor_mixed_frame_jet_dec28.js
+PASS2 exact opposite-color J2 log and left intervals
+==== check_np_actual_opposite_color_all_direct_fine_Hessian_cell_dec28.js
+PASS6 H1, Wilson, root noise and direct cell exact intervals
+==== check_np_actual_opposite_color_held_noise_Hessian_dec28.js
+PASS4 opposite-color held noise Hessian coefficient in (.0466463221,.0466463222)
+==== check_np_actual_opposite_Cartan_ordered_frame_mixed_dec28.py
+PASS 81 exact ordered frame identities
+==== check_np_actual_opposite_Cartan_shifted_ordered_frame_dec28.py
+PASS 81 exact ordered frame identities
+==== directed actual full source lower L3 J6 n32 kappa1
+PASS2 exact axis source-color checks
+raw coefficient terms 400 averaged terms 732 sign collapsed 140
+STRUCTURE 3 6 32 1 1 orbits 4844 weight 1048576
+DIRECTED FULL SOURCE-LOWER K^O2:K^S0 1.1726318627594075 1.1726318627610461
+==== directed actual full source lower L3 J6 n64 kappa1
+PASS2 exact axis source-color checks
+raw coefficient terms 400 averaged terms 732 sign collapsed 140
+STRUCTURE 3 6 64 1 1 orbits 58904 weight 16777216
+DIRECTED FULL SOURCE-LOWER K^O2:K^S0 1.1726318627592662 1.1726318627611856

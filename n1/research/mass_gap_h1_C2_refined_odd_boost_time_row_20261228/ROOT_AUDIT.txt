@@ -1,0 +1,37 @@
+START ActualPairQuadraticWard
+'XuGap.actualVariational_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualVariational_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualQuadraticWard_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualQuadraticWard_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+a04f1dadb95a27ffac245bf8cc899ae7c1c488214025f74d7ebd8250e2712740  XuGap/ActualPairQuadraticWard.lean
+START ActualPairWardRemote
+'XuGap.actualPairSupport_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPairWard_remote' depends on axioms: [propext, Classical.choice, Quot.sound]
+0200c4625bc5e09d1a5006528ec8db8fa96dce7d8695332390f3b1bd0a91bdf1  XuGap/ActualPairWardRemote.lean
+START ActualOriginalPairCenterCrop
+'XuGap.actualOriginalPair_centerCrop' depends on axioms: [propext, Classical.choice, Quot.sound]
+af9cf253e1e6bc1285fa734f5c5fad442c0848810b55a46e18b5effdec552018  XuGap/ActualOriginalPairCenterCrop.lean
+START ActualCropPairBound
+'XuGap.actualCropCore_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCropCore_pair_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCropCore_centered_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCropCore_pair_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+9721ae394f41c64fa854d4c147c5bb6a5b058d48f2ba333d01a0fe627224d0da  XuGap/ActualCropPairBound.lean
+START ActualOriginalOddRefined
+'XuGap.actualOriginalOdd_refinedCrop' depends on axioms: [propext, Classical.choice, Quot.sound]
+2ee9e7133876ebae36cba0b4860f4c007e6a7d501872630cdc492a72f447c082  XuGap/ActualOriginalOddRefined.lean
+START ActualOriginalOddRefinedRows
+'XuGap.actualOriginalOdd_refinedRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+14add701c615b5eb26b6d20cdbe35908fb33357e8a0b925793f4bbd885dbfd1a  XuGap/ActualOriginalOddRefinedRows.lean
+START ActualBoostedCropInput
+'XuGap.actualTransverseCrop_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualLongitudinalAxis_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualLongitudinalBoost_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualLongitudinalBoost_transverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualBoostedCrop_symbol' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualBoostedCrop_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+bc94539a0b8e8dd2194f166b4e23fddf0fadbb1d51be7a2739effc035c91d5f1  XuGap/ActualBoostedCropInput.lean
+START ActualPointTimeOnlyRow
+'XuGap.actualWindow_time_schwartz_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualWindowTime_schwartz' depends on axioms: [propext, Classical.choice, Quot.sound]
+be13e2485a7dfb4bb41083e0e4fc1f2ebf7a98abdcbb2d0568b10dbe9d1a6986  XuGap/ActualPointTimeOnlyRow.lean

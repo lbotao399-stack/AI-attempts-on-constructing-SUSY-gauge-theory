@@ -1,0 +1,20 @@
+START NativeActualWordTransportReflection947
+'XuGap.NativeActualWordTransportReflection947.actualWordEdge_reflect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeActualWordTransportReflection947.matrixGridPath_reflect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeActualWordTransportReflection947.actualWordOrder_reflect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS 2f4f1819ae584baa8a541b5f4c4abb0d41810ccc9cab53f00ad6dc616eea2da0  XuGap/NativeActualWordTransportReflection947.lean
+START NativeActualWordTransportNorm947
+'XuGap.NativeActualWordTransportNorm947.donorEntries_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeActualWordTransportNorm947.actualWordEdge_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeActualWordTransportNorm947.actualWordEdge_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeActualWordTransportNorm947.actualWordOrder_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeActualWordTransportNorm947.actual_nativeTransported_reflection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS d80ef270318b6f13eb79bf2a57896e949883ba56b57abef500891a26cc6f81af  XuGap/NativeActualWordTransportNorm947.lean

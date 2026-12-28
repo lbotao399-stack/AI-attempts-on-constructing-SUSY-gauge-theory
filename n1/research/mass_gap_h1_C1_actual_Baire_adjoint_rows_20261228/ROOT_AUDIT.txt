@@ -1,0 +1,30 @@
+START ActualCompactAdjointSpan
+'XuGap.actualLocalRow_formalAdj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualLocalRow_givenAdj' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS ae8f6e849b0047ca10b4679c8ae4f9ff5af92655a8883906d50893ec513b9bfc  XuGap/ActualCompactAdjointSpan.lean
+START ActualOriginalEvenAdjointWard
+'XuGap.actualLocalWard_adjointDiff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualOriginalEven_adjointCenteredCrop' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 3bcd0a92b3f68aedc4d409acb25b3b8246864cf58043f79933e175dcfe3645cb  XuGap/ActualOriginalEvenAdjointWard.lean
+START ActualSmoothUniform
+'XuGap.actualSmoothUniform_countable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualSmoothUniform_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualSmoothUniform_cauchy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualSmoothUniform_hilbertCauchy' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 4c0e04cd712dd33ba7cbc8f0e33ed8825a70443816d5014ce50752f254f6fd8a  XuGap/ActualSmoothUniform.lean
+START ActualSmoothUniformBound
+'XuGap.actualSmoothUniform_regular_ofBands' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS f466f9b4e453023e21b756b70398f5511680bf53a071d706d987a6801757d343  XuGap/ActualSmoothUniformBound.lean
+START ActualCompactSmearRegular
+'XuGap.actualCompactSmear_weakBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualSpectralSlice_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCompactSmear_bandBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCompactSmear_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS c4f0b7852b7c020c16f857117d376acf825868d40dffd8607c3491be1704d92a  XuGap/ActualCompactSmearRegular.lean
+START ActualLocalRowRegular
+'XuGap.actualLocalRow_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS af41fa00d015b7c28642e36fc6f8b1575d8bf4650707d79911208e44e7635955  XuGap/ActualLocalRowRegular.lean
+START ActualOriginalC1Rows
+'XuGap.actualOriginalEven_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualOriginalOdd_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS f9826359581729155b13283c3174e0250364b2066314a122861f5e3c3d852dcc  XuGap/ActualOriginalC1Rows.lean

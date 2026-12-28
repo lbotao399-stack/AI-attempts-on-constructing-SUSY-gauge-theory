@@ -1,0 +1,1 @@
+Independent 944math exact source ACCEPT both original-word transport modules and literal actual full infinite row reflection. Author and root separate genuine trust-zero replay byte-identical, eight standard public reports only. Exact prior source closure checked. The actual transported T statement does not infer native D_F−T, low rank or mass gap.
