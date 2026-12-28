@@ -106,7 +106,16 @@ $$
                   B^X=\frac12\sum_o X^T(o)C X(o).
 $$
 The superscript denotes operator order before conversion
-to field order. For a separated two-letter test with any
+to field order. In particular all normalized brackets of
+(9), (13) and (19)–(22) below use **ordered exterior**
+coefficients. By Phase §1 the contraction of two such odd
+singles includes $C^{-1}$ on the second leg of the graph
+and has the opposite sign to their field-order value. An
+assigned even stencil keeps its coefficient. The identity
+for the flux with one even mass label and one odd spectator
+can be read throughout in this convention. There are two
+odd singles on each side, since the contact is odd. The same
+order sign multiplies both sides. For a separated two-letter test with any
 of these stencils the physical field-order expectation at
 $m=0$ is **minus** the corresponding $X$ expectation.
 This is Words (2)–(3) and Insertions (2). The contact factor
@@ -445,9 +454,15 @@ $$
  \tag{15}
 $$
 at difference $y$, in the normalization of Ward (7)–(8).
-Indeed the Maxwell covariance per color is
-$1/(\pi^2 |y|^2)$, and the centered spinor graph has symbol
-$-2\mathrm i\slashed p/p^2$. For the first kernel use the
+There is a factor of **four** to convert both entries of
+(15) to the free values in Short (4)–(5). In fact Ward
+uses the covariance per $g^2=4/\beta$ with the per-color
+potential kernel $1/(4\pi^2|y|^2)$. Short uses the same color
+basis with the covariance per $1/\beta$, whose kernel is
+$1/(\pi^2 |y|^2)$. The two curvatures use this covariance
+once. The centered spinor graph in both cases has symbol
+$-2\mathrm i\slashed p/p^2$ before the second spin leg and
+the order sign of Phase §1. For the first kernel use the
 $\chi$ row of Ward (7). For the second use (1), for which
 the leading $S$ row vanishes and the $T$ divergence is
 $144/(\pi^4|y|^8)$. Equivalently the vector trace before
@@ -692,7 +707,7 @@ is used with its hypotheses.
 | [Collision](../overlap_adjoint_20261205/overlap_division_collision_dec24.md) | (3)–(11) | ac6ed47efd644e24705294419e44df5f2dff848e |
 | [Products](../overlap_adjoint_20261205/overlap_composite_products_dec25.md) | §§1–6 | cbd49ed9fdf7295ae6f73b539d1163f0c75be4c6 |
 | [Current](../overlap_adjoint_20261205/overlap_supercurrent_separated_dec25.md) | Lemma 2, Theorems 3–4, (7)–(18) | c7243f773b7215c5e43a3654569860108ad099b8 |
-| [Phase](../overlap_adjoint_20261205/overlap_current_phase_dec25.md) | §§4–5 | 74ff4c73469dbef9ecc1b11e5e54a8da1c763000 |
+| [Phase](../overlap_adjoint_20261205/overlap_current_phase_dec25.md) | §§1, 4–5 | 74ff4c73469dbef9ecc1b11e5e54a8da1c763000 |
 | [Witness](../overlap_adjoint_20261205/overlap_running_witness_dec25.md) | §1, Lemma 1 | fc25eb5e0e1942bc56f8295f3e91f6762e24fed1 |
 | [Short](../overlap_adjoint_20261205/overlap_short_distance_dec25.md) | Theorems 1–2, §§3–6 | d15ad761d9ce7ffdf0b246d21c0c47e56441c27b |
 | [Action](../overlap_adjoint_20261205/overlap_supercharge_action_dec25.md) | Lemma 4, Theorems 1–4 | 407b0cef3ceed85256150d3a01715276e270ec4a |
