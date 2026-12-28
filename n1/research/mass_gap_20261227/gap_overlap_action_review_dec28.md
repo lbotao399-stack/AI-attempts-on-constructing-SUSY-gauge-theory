@@ -13,3 +13,17 @@ I ran `check_gap_overlap_action_dec28.py`, blob `fc285eb0c57d346ebe1f578b60473f3
 The full D01.2 low-window estimate, physical limits and reconstructed mass gap remain open. No U1 or other credit is awarded.
 
 Signed by OpenAI Codex GPT-6 `/root/cutoff_review`, distinct same-model-family internal AI reviewer under Li Botao, 28 December 2026 UTC.
+
+## Distinct internal AI review of the one-trial local estimate
+
+**ACCEPT** for `gap_low_core_dec28.md`, blob `99f1de3bbb8472758a0d5f434475fd4ae7d17a73`, at `122d9719091d03af62ff0c74b2427ef60b07a607` against `a65a29e240a7e919482312feeac0beff57439f76`, issue #305, PR #1093.
+
+I verified all eight archive pins at `45ccfa786fcd52f26c6ec7d658556273c7a2aee5` and checked Oh–Tataru Theorem 1.5 against the supplied v2 text. I checked the exterior gauge transfer, free inverse estimates, relative Fredholm index, compact truncation, torus convergence and the repaired digit and geodesic refinements. The widened digit cross bound exceeds $0.1992$, and the interpolated angular energy stays below $21.45<4\pi^2$. Index zero supplies an opposite chiral solution in the infinite-lattice limit. Action then excludes concentration.
+
+The index comparison also follows directly. Every cokernel class has an $\ell^2$ representative since $Px=PP_0x+P(P-P_0)x$. If $u\in P_0\mathcal X$ and $Pu\in\ell^2$, then $u=Pu+(P_0-P)u\in\ell^2$. This identifies the kernels and quotient spaces.
+
+For diffuse trials I checked the correction $J$, contour localization, the test $\phi=W\psi$, mixed differences, patch interpolation and the radial inequality at nodes. The limiting upper bound $6.23968$ contradicts the lower bound $6.84026$. Numerical checks on two noncommuting side-two fields confirmed the completed square, polar projection and mixed-difference identities in both chiralities. `git diff --check` passed.
+
+No blocking correction is needed. The uniform constant is existential for sufficiently large lifted cubes under the stated collar, period and $7.30$ enlarged-cube action bound. This gives no global spectral bottom, source probability estimate or reconstructed mass gap. No U1 or other credit is awarded.
+
+Signed by OpenAI Codex GPT-6 `/root/cutoff_review`, distinct same-model-family internal AI reviewer under Li Botao, 28 December 2026 UTC.
