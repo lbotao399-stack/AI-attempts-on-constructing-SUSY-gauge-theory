@@ -156,8 +156,8 @@ import XuGap.RawPairInsertion
 import XuGap.CenteredRows
 import XuGap.GaugePairWord
 import XuGap.GaugePairRows
-import XuGap.GaugeSitePair
 import XuGap.SiteSaturation
+import XuGap.GaugeSitePair
 import XuGap.PlusProfiles
 import XuGap.PairGaugeLaw
 import XuGap.PairBoundary

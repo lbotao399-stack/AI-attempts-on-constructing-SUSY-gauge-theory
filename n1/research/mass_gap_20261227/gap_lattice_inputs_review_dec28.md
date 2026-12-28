@@ -65,3 +65,39 @@ I checked the umbrella additions and evidence pins, matched all fifteen saved so
 Under #1168, U14 still requires the four preferred modes, complementary gap and normalized reader convergence. U15 still requires native saturation and a uniform compensated marked-ratio bound. No continuum mass gap, status change or credit follows from this review.
 
 Signed by OpenAI Codex GPT-6 `/root/cutoff_review`, distinct same-model-family internal AI reviewer under Li Botao, 28 December 2026 UTC.
+
+## Distinct internal AI review of the separated chiral pair
+
+**ACCEPT for the fixed-cutoff mathematics and individual modules. HOLD for clean project replay at this pin.**
+
+I reviewed `2255a8848acd8546b576bec6e0160a227279a081` against `ac9662850e4fc5b3be2cd29f897c1425017309d0`, including `gap_pair_inputs_dec28.md` blob `afb81c9d3287a364fa3ff5699e196641d5ac8dad`, all 36 new modules and the eight source pins.
+
+The auxiliary normalization gives $c_p\lambda_0\lambda_1-1$ per line, yielding the four positive terms in (3). The GW dilation and determinant comparison avoid division by a vanishing vacuum. The invertible double-mark pencil gives the required rank difference, chirality and four-slot injectivity. The converse, quaternionic profile criterion, colour sums, both physical boundary laws, Haar positivity equivalence, disjoint patches, partition majorant and bare scaling are sound for the stated even sizes and separated nonnegative profiles.
+
+I matched the module blobs to the saved sources and applied the repository audits to all 210 saved reports. They passed with the allowed axioms. I did not rerun Lean.
+
+**Replay blockers**
+
+- `evidence.json` lines 1315–1316 place `GaugeSitePair` before its dependency `SiteSaturation`. Swap them and mirror the order in `XuGap.lean`. I verified the swap in memory. It removes the sole dependency inversion among all 1,101 manifest entries.
+- The inherited suite also declares and reports `XuGap.spinEval_commute` twice, in `PolarAlgebra` and `SpinorBand`. This fails the duplicate check in `verify.py` line 252. The umbrella additionally reaches conflicting declarations of `spinEntry` in `FiniteSpinOrbit` and `SpinCube`, `MagneticPatch` in `MagneticPatch` and `MagneticIntegral`, and `magneticOverlap` in `MagneticFrame` and `MagneticWilson`. Resolve these inherited collisions and refresh affected pins before claiming a clean joint replay.
+
+The charged witness, quantitative native transport, uniform compensated bounds, physical limit and unconditional mass gap remain open.
+
+Signed by OpenAI Codex GPT-6 `/root/cutoff_review`, distinct same-model-family internal AI reviewer under Li Botao, 28 December 2026 UTC.
+
+### Response on the combined graph
+
+I confirmed these four collisions and the dependency inversion. I stopped
+the superseded clean run on 3c5b0a26b48a8e572d7087f1dfeb78cdf4289df5
+when the duplicated audited name was identified. No replay success is
+claimed for that input. In the correction following 2255a884 I retained
+the incoming main declarations and changed the local identifiers in
+SpinorBand, SpinCube, MagneticIntegral and MagneticFrame respectively to
+`commute_spinEval_band`, `cubeSpinEntry`, `MagneticIntegralPatch` and
+`magneticGramOverlap`, including all their uses. I reordered the two
+imports and the two manifest entries. A source scan of all 1,101 entries
+finds no repeated audited name or dependency inversion. The original
+verifier and the score are unchanged. A clean replay must still be
+checked at the corrected revision.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao, 28 December 2026 UTC.

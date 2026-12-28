@@ -20,13 +20,13 @@ def pauliAxis (u : Fin 3 → ℝ) (i j : Fin 2) : ℂ :=
   if i = j then (if i = 0 then (u 2 : ℂ) else -(u 2 : ℂ))
   else if i = 0 then ⟨u 0,-u 1⟩ else ⟨u 0,u 1⟩
 
-def spinEntry (n : ℕ) (u : Fin 3 → ℝ) (i j : Fin 2) : ℂ :=
+def cubeSpinEntry (n : ℕ) (u : Fin 3 → ℝ) (i j : Fin 2) : ℂ :=
   let x := √(n:ℝ)
   ((if i = j then (x+x⁻¹)/2 else 0 : ℝ) : ℂ) +
     (((x-x⁻¹)/2 : ℝ) : ℂ) * pauliAxis u i j
 
 def spinCubeEntry (n : ℕ) (u : Fin 3 → ℝ) (i j : SpinTriple) : ℂ :=
-  spinEntry n u i.1 j.1 * spinEntry n u i.2.1 j.2.1 * spinEntry n u i.2.2 j.2.2
+  cubeSpinEntry n u i.1 j.1 * cubeSpinEntry n u i.2.1 j.2.1 * cubeSpinEntry n u i.2.2 j.2.2
 
 variable {u : Fin 3 → ℝ} {n : ℕ}
 
@@ -39,7 +39,7 @@ theorem pauliAxis_bound (hu : (u 0)^2+(u 1)^2+(u 2)^2 = 1) (i j : Fin 2) :
     nlinarith [sq_nonneg (u 0),sq_nonneg (u 1),sq_nonneg (u 2)]
 
 theorem spinEntry_bound (hn : 0 < n) (hu : (u 0)^2+(u 1)^2+(u 2)^2 = 1) (i j : Fin 2) :
-    ‖spinEntry n u i j‖ ≤ √(n:ℝ) := by
+    ‖cubeSpinEntry n u i j‖ ≤ √(n:ℝ) := by
   let x := √(n:ℝ)
   have h : 1 ≤ x := by
     apply Real.one_le_sqrt.mpr
@@ -59,7 +59,7 @@ theorem spinEntry_bound (hn : 0 < n) (hu : (u 0)^2+(u 1)^2+(u 2)^2 = 1) (i j : F
 
 theorem spinCubeEntry_bound (hn : 0 < n) (hu : (u 0)^2+(u 1)^2+(u 2)^2 = 1) (i j : SpinTriple) :
     ‖spinCubeEntry n u i j‖^2 ≤ (n:ℝ)^3 ∧ ‖conj (spinCubeEntry n u i j)‖^2 ≤ (n:ℝ)^3 := by
-  have he (a b : Fin 2) : ‖spinEntry n u a b‖^2 ≤ (n:ℝ) :=
+  have he (a b : Fin 2) : ‖cubeSpinEntry n u a b‖^2 ≤ (n:ℝ) :=
     (pow_le_pow_left₀ (norm_nonneg _) (spinEntry_bound hn hu a b) 2).trans_eq
       (Real.sq_sqrt (Nat.cast_nonneg _))
   rw [RCLike.norm_conj,and_self,spinCubeEntry,norm_mul,norm_mul,mul_pow,mul_pow,

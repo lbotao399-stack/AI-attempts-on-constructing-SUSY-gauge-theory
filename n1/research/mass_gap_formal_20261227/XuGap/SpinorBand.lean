@@ -30,7 +30,7 @@ variable {H : Type*} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
     {D : Submodule ℂ H} {P F : ℝ → H →L[ℂ] H} {G : Superalgebra D}
     {r : EnergyCut (G.P 0) F} {E : ℝ} {u : WeylPair}
 
-theorem spinEval_commute (u : WeylPair) {A : Fin 2 → H →L[ℂ] H} {B : H →L[ℂ] H}
+theorem commute_spinEval_band (u : WeylPair) {A : Fin 2 → H →L[ℂ] H} {B : H →L[ℂ] H}
     (h : ∀ i, Commute B (A i)) : Commute B (spinEval u A) := by
   show B * spinEval u A = spinEval u A * B
   rw [spinEval,mul_add,add_mul,mul_smul_comm,mul_smul_comm,smul_mul_assoc,
@@ -48,8 +48,8 @@ theorem JointInterior.ray_commute [CompleteSpace H] (a : JointInterior G r P)
     Commute (P E) (G.rayQ r u E) ∧ Commute (P E) (G.rayBar r u E) := by
   simp only [Superalgebra.rayQ,Superalgebra.rayBar,Superalgebra.bandQ,
     Superalgebra.bandBar,dif_pos he.le]
-  exact ⟨spinEval_commute u (fun i => (a.commute he i).1),
-    spinEval_commute u (fun i => (a.commute he i).2)⟩
+  exact ⟨commute_spinEval_band u (fun i => (a.commute he i).1),
+    commute_spinEval_band u (fun i => (a.commute he i).2)⟩
 
 theorem JointInterior.ray_charges [CompleteSpace H] (a : JointInterior G r P)
     (Ω : D) (hΩ : G.P 0 Ω = 0) (he : 0 < E) (hu : spinRay u 0 = 1) :
@@ -62,7 +62,7 @@ theorem JointInterior.ray_charges [CompleteSpace H] (a : JointInterior G r P)
 
 #print axioms XuGap.descentMate_unit
 #print axioms XuGap.descentMate_det
-#print axioms XuGap.spinEval_commute
+#print axioms XuGap.commute_spinEval_band
 #print axioms XuGap.Superalgebra.ray_zero
 #print axioms XuGap.JointInterior.ray_commute
 #print axioms XuGap.JointInterior.ray_charges

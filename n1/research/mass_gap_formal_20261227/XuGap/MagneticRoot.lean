@@ -30,7 +30,7 @@ theorem AuxiliaryRead.positive [l.NeBot] [p.NeBot] [FiniteDimensional ℂ W]
     (sep : ∀ w, (∀ j, o j w = 0) → w = 0)
     (sm : ∀ w j, Tendsto (fun r => u r j w) l (𝓝 (o j w)))
     (small : ∀ j, Tendsto (fun r => u r j (q (x r))) l (𝓝 0))
-    (a : MagneticPatch p μ A c Z P) :
+    (a : MagneticIntegralPatch p μ A c Z P) :
     0 < ξ.re ∧ ξ.im = 0 ∧ μ.real A * c / Z ≤ ξ.re := by
   obtain ⟨s,j,h⟩ := fixed_witness_limit sep sm
   apply a.positive

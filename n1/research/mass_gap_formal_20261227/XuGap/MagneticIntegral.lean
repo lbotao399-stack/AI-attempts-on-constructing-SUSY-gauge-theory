@@ -29,7 +29,7 @@ theorem magnetic_integral {F : G → ℝ} (h : Integrable F μ)
   have t := integral_mono_ae i h u
   rwa [integral_indicator a,setIntegral_const,smul_eq_mul] at t
 
-structure MagneticPatch (p : Filter β) (μ : Measure G) (A : Set G)
+structure MagneticIntegralPatch (p : Filter β) (μ : Measure G) (A : Set G)
     (c Z : ℝ) (P : β → ℂ) : Prop where
   measurable : MeasurableSet A
   mass : 0 < μ.real A
@@ -39,7 +39,7 @@ structure MagneticPatch (p : Filter β) (μ : Measure G) (A : Set G)
     (∀ᵐ z ∂μ, 0 ≤ F z) ∧ (∀ z ∈ A, c ≤ F z) ∧
     0 < d ∧ d ≤ Z ∧ P n = (↑((∫ z, F z ∂μ) / d) : ℂ)
 
-theorem MagneticPatch.lower (a : MagneticPatch p μ A c Z P) :
+theorem MagneticIntegralPatch.lower (a : MagneticIntegralPatch p μ A c Z P) :
     ∀ᶠ n in p, μ.real A * c / Z ≤ (P n).re ∧ (P n).im = 0 := by
   filter_upwards [a.readings] with n hn
   obtain ⟨F,d,hf,k,w,hd,hu,r⟩ := hn
@@ -47,7 +47,7 @@ theorem MagneticPatch.lower (a : MagneticPatch p μ A c Z P) :
   exact ⟨(div_le_div_of_nonneg_left (mul_pos a.mass a.floor).le hd hu).trans
     (div_le_div_of_nonneg_right (magnetic_integral hf a.measurable k w) hd.le),rfl⟩
 
-theorem MagneticPatch.positive [p.NeBot] (a : MagneticPatch p μ A c Z P)
+theorem MagneticIntegralPatch.positive [p.NeBot] (a : MagneticIntegralPatch p μ A c Z P)
     (h : Tendsto P p (𝓝 ξ)) :
     0 < ξ.re ∧ ξ.im = 0 ∧ μ.real A * c / Z ≤ ξ.re := by
   have b : μ.real A * c / Z ≤ ξ.re :=
@@ -58,6 +58,6 @@ theorem MagneticPatch.positive [p.NeBot] (a : MagneticPatch p μ A c Z P)
   exact ⟨(div_pos (mul_pos a.mass a.floor) a.cap).trans_le b,i,b⟩
 
 #print axioms XuGap.magnetic_integral
-#print axioms XuGap.MagneticPatch.lower
-#print axioms XuGap.MagneticPatch.positive
+#print axioms XuGap.MagneticIntegralPatch.lower
+#print axioms XuGap.MagneticIntegralPatch.positive
 end XuGap

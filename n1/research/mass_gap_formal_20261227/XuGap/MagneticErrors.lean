@@ -37,7 +37,7 @@ theorem terminal_pair_sum {f : I → X → ℝ} {B : I → Finset X} {ρ : ℝ}
     (t : ∀ x, magneticWeight e T x ≤ ρ)
     (a : ∀ i, ((B i).card : ℝ)*ρ ≤ 1/4)
     (w : ∀ i j, j ∉ bad i →
-      pairMinor (boxWeight f (magneticWeight e T)) (boxOverlap f (magneticOverlap e T)) i j -
+      pairMinor (boxWeight f (magneticWeight e T)) (boxOverlap f (magneticGramOverlap e T)) i j -
         A i j ≤ ε)
     (u : pairCount bad * ε ≤ 1/8) :
     3/4 ≤ outsidePairs bad A := by

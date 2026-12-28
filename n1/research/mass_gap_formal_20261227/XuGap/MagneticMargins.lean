@@ -36,7 +36,7 @@ structure TerminalReading (e : OrthonormalBasis X ℂ H) (v : OrthonormalBasis (
   ε : ℝ
   approx : ∀ i j, j ∉ bad i →
     pairMinor (boxWeight f (magneticWeight e frame))
-      (boxOverlap f (magneticOverlap e frame)) i j - terms i j ≤ ε
+      (boxOverlap f (magneticGramOverlap e frame)) i j - terms i j ≤ ε
   budget : pairCount bad * ε ≤ 1/8
 
 variable {e v} (h : TestPartition f) (k : CoversDiscarded bad B f)
@@ -56,7 +56,7 @@ theorem magnetic_margins (ha : MeasurableSet A) (hm : 0 < μ.real A) (hz : 0 < Z
     (d : ∀ᶠ n in p, ∃ F : G → ℝ, ∃ t : ℝ, Integrable F μ ∧
       (∀ᵐ z ∂μ, 0 ≤ F z) ∧ (∀ z ∈ A, Nonempty (TerminalReading e v f bad B σ₀ (F z))) ∧
       0 < t ∧ t ≤ Z ∧ P n = (↑((∫ z, F z ∂μ) / t) : ℂ)) :
-    MagneticPatch p μ A (σ₀*(3/4)) Z P := by
+    MagneticIntegralPatch p μ A (σ₀*(3/4)) Z P := by
   refine ⟨ha,hm,by positivity,hz,?_⟩
   filter_upwards [d] with n hn
   obtain ⟨F,t,hF,a,b,s,r,y⟩ := hn

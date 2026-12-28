@@ -20,12 +20,12 @@ variable {H K : Type} [NormedAddCommGroup H] [InnerProductSpace ℂ H] [Complete
 
 def magneticWeight (x : X) := ‖adjoint T (e x)‖^2 / 2
 
-def magneticOverlap (x y : X) :=
+def magneticGramOverlap (x y : X) :=
   ‖⟪adjoint T (e y),adjoint T (e x)⟫_ℂ‖^2 / 2
 
 theorem magnetic_bessel (h : ∀ z, ‖T z‖ ≤ ‖z‖) (x : X) :
-    ∑ y, magneticOverlap e T x y ≤ magneticWeight e T x := by
-  simp only [magneticOverlap,magneticWeight,adjoint_inner_left,← sum_div,
+    ∑ y, magneticGramOverlap e T x y ≤ magneticWeight e T x := by
+  simp only [magneticGramOverlap,magneticWeight,adjoint_inner_left,← sum_div,
     OrthonormalBasis.sum_sq_norm_inner]
   exact div_le_div_of_nonneg_right (pow_le_pow_left₀ (norm_nonneg _) (h _) _) (by norm_num)
 
@@ -39,7 +39,7 @@ theorem magnetic_trace :
   simp only [OrthonormalBasis.sum_sq_norm_inner]
 
 theorem magnetic_rows (h : ∀ z, ‖T z‖ ≤ ‖z‖) (l : ∀ j, 15/16 ≤ ‖T (v j)‖) :
-    FrameMass (magneticWeight e T) (magneticOverlap e T) where
+    FrameMass (magneticWeight e T) (magneticGramOverlap e T) where
   positive x := by unfold magneticWeight; positivity
   mass := by
     rw [magnetic_trace e v]
@@ -47,7 +47,7 @@ theorem magnetic_rows (h : ∀ z, ‖T z‖ ≤ ‖z‖) (l : ∀ j, 15/16 ≤ �
       sum_le_sum fun j _ => pow_le_pow_left₀ (by norm_num) (l j) _
     norm_num at a
     linarith only [a]
-  overlap x y := by unfold magneticOverlap; positivity
+  overlap x y := by unfold magneticGramOverlap; positivity
   bessel := magnetic_bessel e T h
 
 #print axioms XuGap.magnetic_bessel

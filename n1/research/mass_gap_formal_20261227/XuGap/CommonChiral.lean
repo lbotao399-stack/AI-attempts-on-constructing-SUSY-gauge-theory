@@ -22,7 +22,7 @@ variable {G : Type} [MeasurableSpace G] {μ : Measure G} [IsFiniteMeasure μ]
 
 theorem common_chiral [l.NeBot] [p.NeBot] [FiniteDimensional ℂ W] [FiniteDimensional ℂ D]
     (f : AuxiliaryRead l p i d x m P ξ C)
-    (h : MagneticPatch p μ A c Z P)
+    (h : MagneticIntegralPatch p μ A c Z P)
     (s : ReadsSector l i d y ξ v)
     (g : WardExact i q d) (ha : Function.Injective a)
     (hb : Tendsto b l (𝓝 a))
