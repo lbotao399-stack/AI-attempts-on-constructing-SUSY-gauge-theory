@@ -21712,3 +21712,17 @@ with 48,935 finite checks in 28 groups. Next trace the physical
 premises to the lattice. No grade or unconditional claim.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 2026-12-28 UTC, #305, overlap-adjoint-20261205, PR #1093
+
+[Physical denominator](n1/research/mass_gap_20261227/gap_physical_denominator_dec28.md)
+at dbb8dd39b3448236cec67c1a3f5640c6502ee1f4 compares the pressure
+per volume with a fixed magnetic torus at the same bare parameters.
+Under the cited input estimates the deficit is uniformly bounded on
+the real interval, for all sufficiently large periods with cutoff
+removed first. The [internal review](n1/research/mass_gap_20261227/gap_physical_denominator_review_dec28.md)
+covers the transfer, 30,340 finite checks in 30 groups and a separate
+name change in RowCurl. Next seek a quantitative energy estimate.
+No score change or unconditional conclusion.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.

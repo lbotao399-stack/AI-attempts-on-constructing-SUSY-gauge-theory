@@ -292,3 +292,17 @@ records the assumptions, three revisions and the
 [finite checks](check_gap_scaled_slabs_dec28.py).
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 12. A uniform physical denominator, 28 December 2026
+
+[The two-volume comparison](gap_physical_denominator_dec28.md)
+uses a fixed magnetic period at the bare parameters of each
+physical torus. With the cited construction estimates it removes
+the exceptional displacements for the denominator on the whole
+interval. The onset in depth can depend on the physical period.
+See the [scope review](gap_physical_denominator_review_dec28.md)
+and [finite controls](check_gap_physical_denominator_dec28.py).
+The separated Ward reading and the limit of the vacuum energy
+remain distinct questions.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
