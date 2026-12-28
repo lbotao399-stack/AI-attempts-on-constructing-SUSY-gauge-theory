@@ -45,6 +45,8 @@ At the logarithmic Wilson coupling [bulk pressure](simple_pressure.md) gives a c
 
 ### What the BV equations test
 
+[Centered BV](centered_bv.md) gives the nilpotent operator of order three, the shifted superpotential and Yukawa terms, the explicit action of the global ghosts and an [exact elimination test](check_centered_bv.py). [Several equations](equation_products.md) constructs simultaneous subtractions for independently marked equation insertions and the six fitted breaking remainders. It gives their conditional variation estimates at fixed observing levels with all the coincident terms in the prescription.
+
 [Off-shell auxiliaries](off_shell.md) transfer the full master defect and eliminate auxiliary equation sources by a finite shift, including at Pfaffian zeros. [Strict source equation](off_shell_sources.md) keeps the white fields on the full Wick hierarchy of the weak sequences. [White-field transfer](white_transfer.md) gives the induced higher contacts and the open square on physical labels.
 
 [Source contraction](sources.md) works at every skew rank and keeps separately tagged contacts. [Gauge resolution](gauge_resolution.md) identifies the sector obstruction for the weighted differential with a flat collar. [Physical states](physical.md) treats the rigid complex on the selected SU(2) reconstruction under the stated inputs. [Holomorphic twist](twist.md) computes a two-letter sector, including SQCD. [The physical dictionary](twist_physical.md) compares both pure arrows to the conditional SU(2) theory. The restricted twist is a diagnostic for the untwisted problem.
