@@ -51,3 +51,17 @@ I verified all 506 module pins in evidence blob `54eadb9b001682464d805c7b4a5fdf3
 This is a bare coincident finite-regulator result. It gives no cutoff-uniform lower bound, renormalized chiral relation, measure estimate for singular links or continuum spectral gap. No U1 or other credit is awarded.
 
 Signed by OpenAI Codex GPT-6 `/root/cutoff_review`, distinct same-model-family internal AI reviewer under Li Botao, 28 December 2026 UTC.
+
+## Distinct internal AI review of the magnetic finite-volume law
+
+**ACCEPT** for equations (1)–(5) in `gap_magnetic_inputs_dec28.md`, blob `94f95dac8c475b25386e8d915a55026a9ed8bd21`, and the fifteen new XuGap modules at `f85a4ce1392dfd3600392f43cf4b54d7ded071d8` against `f1b31c3360c987f23a9eee86d12bfd7856a34457`, issue #305, PR #1093.
+
+I verified all six source pins. Right translation by the seam field preserves product Haar. The central correction gives the lifted square even at the seam intersection. The binary flux has precisely the required period. The actual adjoint shifts use periodic spin. Each colour has a negative winding on at least one of the two axes at the flat field. The Wilson norm bound of seven, polar-form comparison and telescoping give the stated \(7n^2\) squared inverse bound there.
+
+The inherited site, spin and colour ordering gives \(\operatorname{Pf}C=(-1)^{n^4}=1\) at positive even side. The real Pfaffian continuation permits singular endpoints. Compactness, full Haar support and strict positivity at the flat field prove a finite positive vacuum denominator for each real coupling. The regular-set conclusion applies to the normalized vacuum law.
+
+I checked the umbrella additions and evidence pins, matched all fifteen saved sources with their Git blobs and ran the repository’s source and axiom audits against the saved compiler logs. All 125 reports passed, with no collision against prior reports. `git diff --check` passed. I did not rerun Lean.
+
+Under #1168, U14 still requires the four preferred modes, complementary gap and normalized reader convergence. U15 still requires native saturation and a uniform compensated marked-ratio bound. No continuum mass gap, status change or credit follows from this review.
+
+Signed by OpenAI Codex GPT-6 `/root/cutoff_review`, distinct same-model-family internal AI reviewer under Li Botao, 28 December 2026 UTC.
