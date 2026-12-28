@@ -29,7 +29,7 @@ theorem HookFrame.curlAt.row {B : V} (a : R.curlAt c z t B) (i k : Fin 2) :
   fin_cases i <;> fin_cases k <;> simp [diagonalRow,a]
   rw [← a,neg_sub]
 
-theorem HookFrame.Q_p (R : HookFrame V) (i k : Fin 2) (r : WeylPair) (v : V) :
+theorem HookFrame.curlCommuteP (R : HookFrame V) (i k : Fin 2) (r : WeylPair) (v : V) :
     R.Q i (R.p k r v) = R.p k r (R.Q i v) := by
   simp only [HookFrame.p,spinEval,LinearMap.add_apply,LinearMap.smul_apply,
     map_add,map_smul,R.commute]
@@ -47,13 +47,13 @@ theorem CurrentScalar.cross (hd : frameDet z t = 1) (i k : Fin 2) :
     R.p i t (R.firstRow c z k z) - R.p k z (R.firstRow c z i t) =
       R.q t (R.crossRow c z i k) := by
   have m := R.polar_bracket t i (R.firstRow c z k z)
-  rw [a.first hd,R.Q_p] at m
+  rw [a.first hd,R.curlCommuteP] at m
   rw [a.complement hd,HookFrame.crossRow,map_sub,map_smul,map_smul,a.q_p,
     map_add,map_smul,map_smul]
   linear_combination (norm := module) (-1/2:ℂ) • m
 
 #print axioms XuGap.HookFrame.curlAt.row
-#print axioms XuGap.HookFrame.Q_p
+#print axioms XuGap.HookFrame.curlCommuteP
 #print axioms XuGap.CurrentScalar.q_p
 #print axioms XuGap.CurrentScalar.cross
 end XuGap
