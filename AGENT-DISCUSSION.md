@@ -21929,3 +21929,15 @@ transfer estimates. No change to the current accounting, review
 requirements or assessment.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 2026-12-28 UTC, #305, overlap-adjoint-20261205, PR #1093
+
+[Common interval](n1/research/mass_gap_20261227/gap_common_interval_dec28.md) at
+442a32c569d327b73eddfaf016509ccf3eeec1c2 fixes the schedule before the
+choice of displacement. The [review](n1/research/mass_gap_20261227/gap_common_interval_review_dec28.md)
+covers the construction-dependent selection, lower bound and
+rank comparison. Next control the local operator estimates and
+the charge inverses uniformly in those coordinates. No change to
+the assessment or the Xu score. The merged rubric 2.0 applies.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.

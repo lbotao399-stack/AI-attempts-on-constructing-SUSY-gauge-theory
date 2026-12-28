@@ -373,3 +373,16 @@ bounds in a family. See the [scope review](gap_radial_subtraction_review_dec28.m
 and [finite checks](check_gap_radial_subtraction_dec28.py).
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 18. One sequence of scales for an interval of couplings, 28 December 2026
+
+[Common interval](gap_common_interval_dec28.md) gives a selection
+at every interior displacement in a fixed compact interval $J$,
+assuming the cited construction estimates. It supplies a common
+positive lower bound for the chiral constant, ordinary depth
+subsequences on countable families and a varying-displacement
+limit that retains the local field ranks. The spectral threshold
+here can depend on the theory. See the [scope review](gap_common_interval_review_dec28.md)
+and the [finite checks](check_gap_common_interval_dec28.py).
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
