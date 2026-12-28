@@ -320,8 +320,9 @@ the actual coefficients of (4). In particular
 * in $\mathcal E_1$ take the linear clover and the entire
   **flat** opposite-chirality kernel $2P_+D(1)P_-$, where
   $D(1)$ denotes the half-overlap at identity links,
-* in $\mathcal E_2$ take the linear gauge force and the
-  letter, and
+* in $\mathcal E_2$ take the letter times the derivative at
+  identity of the **two-link** force of Bare Ward (2)–(4),
+  and
 * in the two divergences and the two profile terms of
   $\mathcal D_N[w]$ take the linear clovers, with the
   original differences on the original slots.
@@ -331,11 +332,26 @@ with exponentially summable coefficients. The marked inputs
 agree with their covariantizations up to $P_N t_N$ in the
 first-step estimates. We give details for the extra types
 of terms. On the short good part expand each clover and
-force about identity in the axial frame. The first order of
-the force is the divergence of the curl by Current (11).
+force about identity in the axial frame. The quadratic
+Wilson action there is $\tfrac12\sum_p|f_p|^2$, with $f_{\mu\nu}$
+the forward curl of the link coefficients in the $T_a$
+basis. Thus the first order of the site force in direction
+$\nu$ is
+$$
+ \frac{1+2\kappa/\beta_{\rm bare}}{2}
+ \sum_\mu\big(\nabla^-_\mu f_{\mu\nu}(o)
+                     +\nabla^-_\mu f_{\mu\nu}(o-e_\nu)\big).
+$$
+Here $\nabla^-_\mu$ subtracts the backward translate. Indeed
+the derivative of the adjoint transport multiplies a zero
+first variation at identity. The quadratic collar shifts
+the Wilson parameter by $2\kappa$, since $r_p^2=2-\operatorname{Tr}U_p$,
+and only the **shifted** log remainder has zero Hessian
+by Startup §2. This stencil vanishes on a constant curl
+and has the low reading of Current (11). We keep its exact
+translates throughout the comparison.
 The extra power of the link unit pays for the division by
-$t_N$ in the remainder. The collar term has no first-order
-force. The difference between a covariantly transported
+$t_N$ in the remainder. The difference between a covariantly transported
 endpoint and the flat one in the clover term with $D$ costs
 $P_N t_N$ after the clover division, by the exponential
 expansion of Rotation §2 as used in Current §4. In detail
@@ -503,7 +519,11 @@ Short (13) through degree two at every step or by
 composing the Wick maps before taking that coefficient.
 For the latter, linear substitutions followed by Wick
 contraction compose by carrying the earlier contraction
-along the open ends and adding the next one. In the
+along the open ends and adding the next one. For raw
+letters use the raw contraction at the first step. Use
+the projected contraction on inherited letters at each
+subsequent step, exactly as in Phase (1)–(2). The same
+composition identity holds with that order. In the
 degree-two logarithm the product of the separate images
 cancels. In particular there is no contribution with
 just an internal contraction in the mass.
@@ -650,9 +670,10 @@ are uniform.
 We now evaluate the same triple with the two equations in
 place of $D_N^\circ$. This requires their actual deletions.
 Use the undivided identities of Deletions (1)–(4) and
-Contact (1)–(2) with the ordered operator convention. After
-the calculation at the links take the original gauge
-expectation. The parameter $h$ in the formulas below is
+Contact (1)–(2) with the ordered operator convention. The gluino identity holds at fixed links.
+For the gauge identity the Haar integration by parts of
+Deletions §2 is part of the equality. Both calculations use
+the original gauge expectation in the conclusion. The parameter $h$ in the formulas below is
 the one fixed slot weight. The test $v$ of the spectator
 is separated from the row test $u$.
 
@@ -748,8 +769,16 @@ $$
 $$
 The spinor component contributing against the minus probe
 has charge $+1$. The summed link stencil with its matrices
-has the required rotation covariance, so (7) yields an
-error of this same order after division by $\nu_N$.
+has the required rotation covariance. First use the
+raw-letter and flag estimates of Current §4 and Step,
+Lemma 2 at the step from $N$ to $N-1$. For a singleton
+these cost at most a further $P_N$, including the fixed
+child count. Apply (7) from $N-1$ to the resulting
+inherited array. The ratio $\nu_{N-1}/\nu_N$ is bounded.
+Thus after division by $\nu_N$ the error has the same
+order, enlarging the power in $P_N'$ if necessary. If
+the spectator meets the raw row on that first step use
+the joint estimate of the same lemma with (18) directly.
 For the separated product, at level $s$ the divided
 single array costs at most $C P_N' t_N/\nu_s$. Use (18)
 at the first meeting with $\Xi_N$ and sum as in §4.
@@ -793,7 +822,8 @@ bound of Fit §§2–4. The error on the left of (25) thus
 costs at most
 $$
            C_d a^3 p_N(1+j_N/b_N)
-                       \le C_d' a^3 8^N\le \varepsilon_N .
+                       \le C_d' a^3 (8L)^N \le C_d'' (8/L^2)^N
+                       \le \varepsilon_N .
 $$
 The very same $a^8$ and the plus sign in the mass derivative
 of Fit §§2 and 4 now give
@@ -831,6 +861,9 @@ $$
             =2+O(\varepsilon_N),\qquad
                     A_*=O(\varepsilon_N).
 $$
+The measured derivative is real by the spin conjugation
+of Fit (13), since the same conjugation holds for real
+mass, or equivalently with the real scalar mass insertion.
 This proves (1). Only (14) and the direction and
 determinant bounds of Fit are needed here. The nonzero
 derivative in Fit (22) is not an input.
@@ -859,6 +892,9 @@ hypotheses of the cited papers.
 | [Fit](gap_local_ward_dec28.md) | §§1–7, (6)–(23) | cd3d2dca966ec5950d603c764e57523a4cd6c32f |
 | [Denominator](gap_physical_denominator_dec28.md) | (1)–(2) | d5aeeebabf793fadaf2c328a70f33c931391fe7c |
 | [Current](../overlap_adjoint_20261205/overlap_supercurrent_separated_dec25.md) | §§1–5, (1)–(17) | c7243f773b7215c5e43a3654569860108ad099b8 |
+| [Bare Ward](../overlap_adjoint_20261205/ward20_current_and_defect.md) | (2)–(4) | b329e53892664337843c780a5750c964309e57af |
+| [Collar](../overlap_adjoint_20261205/three_loop_step_and_collar_remainder.md) | (16), parameter shift used in Startup | 784f8b8f8ad713c7af7167c6fda6379427db106f |
+| [Phase](../overlap_adjoint_20261205/overlap_current_phase_dec25.md) | §1, (1)–(2) | 74ff4c73469dbef9ecc1b11e5e54a8da1c763000 |
 | [Contact](../overlap_adjoint_20261205/overlap_equation_contacts_dec27.md) | (1)–(2) | 6cedeb16068724934f00b64d74d5d7a1912d32c1 |
 | [Deletions](../overlap_adjoint_20261205/overlap_composite_contacts_dec25.md) | (1)–(4) | 02e29204efe6f5ff3735143eb36d3046fb870056 |
 | [Words](../overlap_adjoint_20261205/overlap_occupied_words_dec24.md) | (1)–(3) | 72170af7001bbbb355ebe1409d7f09eb4df5b1f1 |
