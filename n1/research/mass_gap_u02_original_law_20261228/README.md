@@ -95,8 +95,9 @@ $$
 Only this single vacuum denominator occurs. The support, signs, and
 saturated minors are kept inside the Haar integral. Ordered word
 identities are algebraic for arbitrary rows. Statements about their
-integrability use the concrete continuous representatives on $w\ne0$
-in [MixedRows](MixedRows.lean). For an arbitrary unmeasurable request,
+integrability use representatives continuous on the full configuration
+space and agreeing with the tested functions wherever $w\ne0$, as in
+[MixedRows](MixedRows.lean). For an arbitrary unmeasurable request,
 formal equalities of totalized Bochner integrals carry no claim of
 integrability. Field, equation, clover current and curvature trace
 rows all have the necessary representatives. [CloverPaths](CloverPaths.lean)
@@ -134,15 +135,15 @@ Here and below statements about the unweighted integrand are on $w\ne0$.
 2. This witness persists locally by continuity of the weighted word.
    Thus the active set with nullity at most $j$ is open and the exact
    strata are Borel. [SectorReadout](SectorReadout.lean) decomposes
-   degree $k$ over $0\le j\le k$. [VacuumContacts](VacuumContacts.lean)
-   proves the vacuum law is carried by $j=0$. The higher-degree
+   degree $k$ over $0\le j\le k$. The same module proves that
+   the vacuum law is carried by $j=0$. The higher-degree
    readouts continue to contain all their allowed strata.
 3. [FiniteFlags](FiniteFlags.lean) through [OriginalFlags](OriginalFlags.lean)
    add a finite depth $h$ of arbitrary measurable complementary choices
    in $[0,1]$, depending on all preceding choices. Write $p_b$ for the
    product of chosen weights along a leaf. For $L=w\,s\,W(A;B)$ with a
-   scalar $s$ and gauge-dependent rows having continuous representatives
-   on the active set, [MixedReadout](MixedReadout.lean) proves both
+   scalar $s$ and gauge-dependent rows having globally continuous representatives
+   agreeing on the active set, [MixedReadout](MixedReadout.lean) proves both
 
    $$
     \frac1Z\sum_{j=0}^k\sum_{b\in\{0,1\}^h}\int_{d=j,\,w\ne0}p_b L
