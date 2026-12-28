@@ -1917,7 +1917,7 @@ def render(project, assessment, task_document):
         spin = assessment["map_version"] == "1.12.0"
         incremental = incremental_grade_version(assessment["map_version"])
         grade_only = assessment["map_version"] == "1.13.0" or incremental
-        mixed_128 = assessment["map_version"] == "1.28.0"
+        mixed_128 = assessment["map_version"] in {"1.28.0","1.35.0"}
         dual_completion = assessment["map_version"] in {"1.21.0", "1.22.0"}
         completion = assessment["map_version"] in {"1.20.0", "1.21.0", "1.22.0", "1.29.0", "1.30.0", "1.31.0", "1.32.0", "1.33.0", "1.34.0"}
         completion134 = assessment["map_version"] == "1.34.0"
@@ -1940,7 +1940,10 @@ def render(project, assessment, task_document):
             audit = assessment["physical_supplier_audit"]
             decisions = assessment["scoring_revision"]["proof_decisions"]
             if incremental:
-                if mixed_128:
+                if assessment["map_version"] == "1.35.0":
+                    phase = "Proposed" if assessment.get("assessment_state") == "proposed" else "Reviewed"
+                    title = "**" + phase + " E15.2 and E16.2 completion; E07.2 partial reassessment**"
+                elif mixed_128:
                     phase = "Proposed" if assessment.get("assessment_state") == "proposed" else "Reviewed"
                     title = ("**" + phase + " partial-grade reassessment of D03.2.2 and completions"
                              " of the existing D04.2, D07.2 and D10.2 gates**")
@@ -2019,9 +2022,9 @@ def render(project, assessment, task_document):
                                         for d in partial), Fraction(0))
                     phase = "Proposed" if assessment.get("assessment_state") == "proposed" else "Reviewed"
                     message = (phase + " mixed decisions: " + ", ".join(d["atom"] for d in completed)
-                               + " complete with the common retained-level prescription; "
+                               + (" complete on their original normalized physical source prescription; " if assessment["map_version"]=="1.35.0" else " complete with the common retained-level prescription; ")
                                + ", ".join(d["atom"] for d in partial)
-                               + " remains partial, with its physical normalization and identification open. "
+                               + (" remains partial, with uncompensated raw/multi-breaking and low-window channels held. " if assessment["map_version"]=="1.35.0" else " remains partial, with its physical normalization and identification open. ")
                                + f"Total: +{score_text(total_weight)} completed-weight, +{score_text(proof_credit)} graded proof credit"
                                + f" and +{score_text(scope_credit)} scope-grade credit."
                                + " Original refined parent aggregate scientific statuses are unchanged.")
@@ -2073,7 +2076,7 @@ def render(project, assessment, task_document):
                         grade_label = "1 (complete)" if completion else "3/4"
                     lines.append("| {} | {} | {} | {} |".format(
                         decision["atom"], prior_label, grade_label,
-                        file_link(project,path,commit,"Cross-family review")))
+                        ("[Cross-family signed issue comment]("+decision["review_receipt"]["url"]+")" if assessment["map_version"]=="1.35.0" else file_link(project,path,commit,"Cross-family review"))))
                 lines += ["", ("The previous " + predecessor + " assessment, proof decisions and review history stay frozen."
                                 if incremental else "The previous 1.12.0 spin, proof decisions and review history stay frozen."), ""]
             else:

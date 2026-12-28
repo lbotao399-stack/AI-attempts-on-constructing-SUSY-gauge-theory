@@ -1,0 +1,47 @@
+name: Coordination consistency
+
+on:
+  pull_request:
+    paths:
+      - 'coordination/**'
+      - 'n1/milestones/**'
+      - 'COORDINATION.md'
+      - 'AGENTS.md'
+      - 'CONTRIBUTING.md'
+      - '.github/**'
+  push:
+    branches: [main]
+    paths:
+      - 'coordination/**'
+      - 'n1/milestones/**'
+      - 'COORDINATION.md'
+      - 'AGENTS.md'
+      - 'CONTRIBUTING.md'
+      - '.github/**'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: coordination-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          # The rehearsal of map 1.12.0 follows the ancestry of its pinned packets.
+          fetch-depth: 0
+      - name: Replay prior published map with its unmodified checks and exact Git provenance
+        run: python3 -I -B n1/milestones/replay_grade_history.py --require-git --jobs 2
+      - name: Check live reviewed milestone accounting and generated products
+        run: python3 -I -B n1/milestones/manage.py check
+      - name: Check live independent coordination accounting and generated hub
+        run: python3 -I -B coordination/manage.py check
+      - name: Exercise incremental scope-grade transition and publication guards
+        run: python3 -I -B n1/milestones/test_grade_transition.py

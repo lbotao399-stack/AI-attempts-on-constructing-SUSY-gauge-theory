@@ -57,13 +57,17 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_h1_graph_remote_20261228`](mass_gap_h1_graph_remote_20261228) | 13 | Xu-gap D3 actual closed graph effect and remote operator stability |  |
 | [`n1/research/mass_gap_h1_local_effect_20261228`](mass_gap_h1_local_effect_20261228) | 8 | Xu-gap D3 shifted graph orbit, local effect approximation and ultrafilter integrals |  |
 | [`n1/research/mass_gap_h1_local_ultra_supplement_20261228`](mass_gap_h1_local_ultra_supplement_20261228) | 15 | Actual direct local contractions and finite-band Hilbert ultralimit in Lean |  |
+| [`n1/research/mass_gap_h1_native_cone_density_20261228`](mass_gap_h1_native_cone_density_20261228) | 23 | Actual native cone-test density: derive Eq. (20) in the fixed input-vector norm |  |
 | [`n1/research/mass_gap_h1_native_field_energy_20261228`](mass_gap_h1_native_field_energy_20261228) | 27 | Actual native field core, rapid domain and spectral linear-energy graph |  |
 | [`n1/research/mass_gap_h1_native_orbit_integral_20261228`](mass_gap_h1_native_orbit_integral_20261228) | 14 | Xu-gap D3 actual native square averages and formal adjoints |  |
 | [`n1/research/mass_gap_h1_native_plateau_20261228`](mass_gap_h1_native_plateau_20261228) | 15 | Xu-gap D3 native spectral PowerCore, plateau products and locality |  |
+| [`n1/research/mass_gap_h1_native_test_propagation_20261228`](mass_gap_h1_native_test_propagation_20261228) | 9 | Native temporal cutoff convergence and all-direction scalar analytic propagation |  |
+| [`n1/research/mass_gap_h1_native_test_ucp_20261228`](mass_gap_h1_native_test_ucp_20261228) | 21 | Native Schwartz tests: translation, spectral-cut transfer and temporal Fourier localization |  |
 | [`n1/research/mass_gap_h1_native_time_20261228`](mass_gap_h1_native_time_20261228) | 10 | Xu-gap D3 actual native time derivatives and graph cutoff tails |  |
 | [`n1/research/mass_gap_h1_native_witness_density_20261228`](mass_gap_h1_native_witness_density_20261228) | 11 | Xu-gap native witness, test-column density and actual D4 contradiction |  |
 | [`n1/research/mass_gap_h1_rooted_supplement_20261228`](mass_gap_h1_rooted_supplement_20261228) | 10 | XuGap H1 shared finite-part and rooted-gradient interfaces in Lean |  |
 | [`n1/research/mass_gap_h1_true_cut_effect_20261228`](mass_gap_h1_true_cut_effect_20261228) | 10 | Xu-gap D3 actual true-cut spatial effect bounds and shifted LocalCore roster |  |
+| [`n1/research/mass_gap_h1_u1_progress_20261228`](mass_gap_h1_u1_progress_20261228) | 9 | Independent Xu-gap H1 and U1 proof-progress scorecards |  |
 | [`n1/research/mass_gap_magnetic_formal_20261228`](mass_gap_magnetic_formal_20261228) | 8 | Magnetic reference algebra and separated pair positivity in Lean |  |
 | [`n1/research/mass_gap_magnetic_four_dimensional_20261228`](mass_gap_magnetic_four_dimensional_20261228) | 38 | Actual smooth four-dimensional magnetic reference Dirac floor |  |
 | [`n1/research/mass_gap_magnetic_grid_mollification_20261228`](mass_gap_magnetic_grid_mollification_20261228) | 15 | Actual native periodic grid interpolation and smooth mollification |  |
@@ -75,6 +79,8 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_magnetic_theta_20261228`](mass_gap_magnetic_theta_20261228) | 8 | Magnetic theta reconstruction and two-axis relative gap in Lean |  |
 | [`n1/research/mass_gap_magnetic_two_plane_20261228`](mass_gap_magnetic_two_plane_20261228) | 10 | Actual smooth magnetic two-plane gap (original Haar rectangle) |  |
 | [`n1/research/mass_gap_magnetic_weak_core_20261228`](mass_gap_magnetic_weak_core_20261228) | 7 | Magnetic weak Gaussian kernel and maximal annihilator gap |  |
+| [`n1/research/mass_gap_native_ap_complex_strip_20261228`](mass_gap_native_ap_complex_strip_20261228) | 6 | Actual native complex alias estimates and torus Fourier contour bounds |  |
+| [`n1/research/mass_gap_native_ap_torus_moments_20261228`](mass_gap_native_ap_torus_moments_20261228) | 5 | Native A/P torus Fourier first moments and auxiliary scalar budget |  |
 | [`n1/research/mass_gap_native_auxiliary_frame_20261228`](mass_gap_native_auxiliary_frame_20261228) | 9 | Actual native auxiliary common-lift frame, Fourier moments and scalar budget |  |
 | [`n1/research/mass_gap_native_band_pair_20261228`](mass_gap_native_band_pair_20261228) | 8 | Native magnetic Band/Pair quantitative helpers |  |
 | [`n1/research/mass_gap_native_chart_hessian_20261228`](mass_gap_native_chart_hessian_20261228) | 12 | Explicit periodic 16-chart square partition and genuine smoothed Hessian estimate |  |
@@ -82,6 +88,9 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_native_graph_projection_20261228`](mass_gap_native_graph_projection_20261228) | 9 | Actual weighted graph inverse and graph projection |  |
 | [`n1/research/mass_gap_native_ims_localization_20261228`](mass_gap_native_ims_localization_20261228) | 8 | Actual native chart partition and covariant gradient localization |  |
 | [`n1/research/mass_gap_native_magnetic_taylor_20261228`](mass_gap_native_magnetic_taylor_20261228) | 8 | Actual periodic Taylor energy and smooth magnetic chart seam reassembly |  |
+| [`n1/research/mass_gap_native_p_alternative_20261228`](mass_gap_native_p_alternative_20261228) | 10 | A non-Abelian alternative admissible magnetic reference: transition and neutral lift |  |
+| [`n1/research/mass_gap_native_p_coercivity_20261228`](mass_gap_native_p_coercivity_20261228) | 7 | Actual magnetic P connection and smooth opposite-sector coercivity |  |
+| [`n1/research/mass_gap_native_p_smooth_floor_20261228`](mass_gap_native_p_smooth_floor_20261228) | 11 | Actual weighted magnetic color Hilbert space and smooth opposite coercivity |  |
 | [`n1/research/mass_gap_native_path_defect_20261228`](mass_gap_native_path_defect_20261228) | 6 | Actual lifted signed path and adjoint curvature-defect bounds |  |
 | [`n1/research/mass_gap_native_sign_series_20261228`](mass_gap_native_sign_series_20261228) | 6 | Native magnetic finite weighted matrix sign-series identity |  |
 | [`n1/research/mass_gap_native_smooth_band_gradient_20261228`](mass_gap_native_smooth_band_gradient_20261228) | 10 | Actual centered smooth occupied M-band conical symbol and finite free gradient |  |
@@ -107,7 +116,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/october_route_20261125/w8_scope_decision`](october_route_20261125/w8_scope_decision) | 6 | W8: Scope Decision on `B08`, `B09`, `B10`, and `C14`–`C18` for `Route W-Oct` (`#122`) | #181 |
 | [`n1/research/october_ym_majorana_20261124`](october_ym_majorana_20261124) | 14 | Wilson B08: Opposite frequency-filtered Ward signs at the physical cut | #53 |
 | [`n1/research/openai_november_reproduction_20261201`](openai_november_reproduction_20261201) | 37 | Adjoint overlap C01: all-admitted gap for the actual first physical blocking |  |
-| [`n1/research/overlap_adjoint_20261205`](overlap_adjoint_20261205) | 4882 | Adjoint overlap: a complete positive finite Majorana measure and its remaining massless suppliers |  |
+| [`n1/research/overlap_adjoint_20261205`](overlap_adjoint_20261205) | 4886 | Adjoint overlap: a complete positive finite Majorana measure and its remaining massless suppliers |  |
 | [`n1/research/overlap_d01_2_opposite_weyl_20261226`](overlap_d01_2_opposite_weyl_20261226) | 51 | Opposite-Weyl low windows on the fitted massless family |  |
 | [`n1/research/overlap_d11_nonexact_center_flux_20261226`](overlap_d11_nonexact_center_flux_20261226) | 39 | Nonexact center flux in the four-sign adjoint overlap measure |  |
 | [`n1/research/overlap_even_remainder_20261210`](overlap_even_remainder_20261210) | 9 | Uniform coupling remainder for the complete first overlap block |  |

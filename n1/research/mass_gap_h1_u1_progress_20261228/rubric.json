@@ -1,0 +1,403 @@
+{
+  "version": "1.0",
+  "scope": "Independent diagnostic subscores for H1 conditional continuum composition and U1 actual unconditional lattice-to-gap application. Does not alter official Xu rubric 2.0, scores, weights or completion criteria.",
+  "grades": {
+    "0": "No substantive proof of this contract yet.",
+    "1/4": "Precisely typed interface or reviewed narrow ingredient; essential proof remains.",
+    "1/2": "Substantial checked conditional reduction or reviewed actual-scope analytic proof; essential supplier/limit/Lean bridge remains.",
+    "3/4": "Most mathematical content of the atom paid; explicit integration or residual still open.",
+    "1": "Exact atomic statement proved and reviewed at its declared scope; for H1 it may be a closed connector conditional only on named upstream contracts, not on any extra unresolved hypothesis. U1 requires actual formal supplier, not conditional analytic evidence."
+  },
+  "terminal_rules": {
+    "H1.E4": "All H1 atoms grade 1 and official H1 accepted under rubric 2.0; no hidden extra physical postulate.",
+    "U1.U19": "All U1 atoms grade 1, H1 terminal grade 1, and official typed unconditional U1 completion accepted."
+  },
+  "systems": {
+    "H1": [
+      {
+        "id": "A1",
+        "weight": 5,
+        "criterion": "Freeze one typed common continuum-sector, spectral, field and spin-multiplet interface as declared H1 input; no lattice existence required here.",
+        "dependencies": []
+      },
+      {
+        "id": "A2",
+        "weight": 5,
+        "criterion": "Bind P,Q,bar Q, grading, normalized FZ tensor phase and physical generator to the same H1 abstract sector and common domain.",
+        "dependencies": [
+          "H1.A1"
+        ]
+      },
+      {
+        "id": "A3",
+        "weight": 5,
+        "criterion": "State the normalized unit and point-scalar expectation v≠0 as a single explicit declared H1 premise (actual lattice nonzero ξ is U1).",
+        "dependencies": [
+          "H1.A1"
+        ]
+      },
+      {
+        "id": "B1",
+        "weight": 7,
+        "criterion": "Derive actual B6 angular finite part, primitive and unit-separation scaling from declared H1 energy/local field hypotheses.",
+        "dependencies": [
+          "H1.A1",
+          "H1.A2"
+        ]
+      },
+      {
+        "id": "B2",
+        "weight": 6,
+        "criterion": "Construct B7 common collision and both oriented WilsonAlong separated sources, not assumed lines.",
+        "dependencies": [
+          "H1.A2",
+          "H1.A3",
+          "H1.B1"
+        ]
+      },
+      {
+        "id": "B3",
+        "weight": 6,
+        "criterion": "Realize gradient, circle and null-shell elimination on the same H1 field with exact normalization.",
+        "dependencies": [
+          "H1.B1",
+          "H1.B2"
+        ]
+      },
+      {
+        "id": "C1",
+        "weight": 6,
+        "criterion": "Derive original narrow-box smooth-core locality, odd variation and zero-transfer scalar removal (2),(3).",
+        "dependencies": [
+          "H1.A2",
+          "H1.B3"
+        ]
+      },
+      {
+        "id": "C2",
+        "weight": 5,
+        "criterion": "Assemble finite boost hull and uniform boost powers (5)–(7) for the same physical-domain field.",
+        "dependencies": [
+          "H1.C1"
+        ]
+      },
+      {
+        "id": "C3",
+        "weight": 6,
+        "criterion": "Prove strict timelike vacuum and cone-limit connector with correct parity and vacuum scaling (11).",
+        "dependencies": [
+          "H1.C1",
+          "H1.C2"
+        ]
+      },
+      {
+        "id": "D1",
+        "weight": 5,
+        "criterion": "Bind original Eq.(12)/(13) point integral to actual native rows, exact high Fourier window annihilation and summable input column.",
+        "dependencies": [
+          "H1.A1",
+          "H1.C2"
+        ]
+      },
+      {
+        "id": "D2",
+        "weight": 5,
+        "criterion": "Construct the finite-band ultralimit Hilbert structure, true joint spectral cuts, native operators and product/strong-time connector from the named original row data.",
+        "dependencies": [
+          "H1.A1",
+          "H1.D1"
+        ]
+      },
+      {
+        "id": "D3",
+        "weight": 4,
+        "criterion": "Realize scaled Q, grading, G and translation generator, with charge covariance on the same ultralimit.",
+        "dependencies": [
+          "H1.A2",
+          "H1.D2"
+        ]
+      },
+      {
+        "id": "D4",
+        "weight": 5,
+        "criterion": "Derive the original Eq.(15) positive square average and native coefficient smallness with original (3),(11) uniformity.",
+        "dependencies": [
+          "H1.C3",
+          "H1.D1",
+          "H1.D2"
+        ]
+      },
+      {
+        "id": "D5",
+        "weight": 5,
+        "criterion": "Supply hLocal: original graph, compact smoothing, graded-locality/variation, Eq.(16)–(18) actual measurement orbit from declared continuum hypotheses.",
+        "dependencies": [
+          "H1.D2",
+          "H1.D3",
+          "H1.D4"
+        ]
+      },
+      {
+        "id": "D6",
+        "weight": 5,
+        "criterion": "Derive Eq.(20) fixed-vector native cone-test density and D4 point contradiction from the named D1,D4,D5 contracts, without independent hApprox or hUCP.",
+        "dependencies": [
+          "H1.D1",
+          "H1.D2",
+          "H1.D4",
+          "H1.D5"
+        ]
+      },
+      {
+        "id": "E1",
+        "weight": 5,
+        "criterion": "Identify odd curl to even D_I E^-5 and strict vacuum estimate with original relative stress/charge coefficient.",
+        "dependencies": [
+          "H1.A2",
+          "H1.B3",
+          "H1.C3",
+          "H1.D3"
+        ]
+      },
+      {
+        "id": "E2",
+        "weight": 5,
+        "criterion": "Realize hook stress Ward and fixed-radius full-dimensional test normalization and operator bounds on the common H1 family.",
+        "dependencies": [
+          "H1.E1",
+          "H1.D5"
+        ]
+      },
+      {
+        "id": "E3",
+        "weight": 4,
+        "criterion": "Compose terminal spectral energy/vacuum projection and invariant mass bound for the whole selected sector with one threshold.",
+        "dependencies": [
+          "H1.D6",
+          "H1.E1",
+          "H1.E2"
+        ]
+      },
+      {
+        "id": "E4",
+        "weight": 6,
+        "criterion": "Publish and independently review the distinct full H1 theorem from its declared continuum hypotheses alone; every previous H1 contract supplied and no extra unproved OperatorLocality/WardLocality postulate.",
+        "dependencies": [
+          "H1.A1",
+          "H1.A2",
+          "H1.A3",
+          "H1.B1",
+          "H1.B2",
+          "H1.B3",
+          "H1.C1",
+          "H1.C2",
+          "H1.C3",
+          "H1.D1",
+          "H1.D2",
+          "H1.D3",
+          "H1.D4",
+          "H1.D5",
+          "H1.D6",
+          "H1.E1",
+          "H1.E2",
+          "H1.E3"
+        ]
+      }
+    ],
+    "U1": [
+      {
+        "id": "U01",
+        "weight": 5,
+        "criterion": "Actual fixed SU(2) adjoint-overlap finite regulator, gauge action, massless tuning and exact microscopic field/source definitions formalized with original denominator.",
+        "dependencies": []
+      },
+      {
+        "id": "U02",
+        "weight": 5,
+        "criterion": "Actual undivided gauge/Pfaffian measure, positivity, sector/flags, and exact source normalization and contact support on one finite law.",
+        "dependencies": [
+          "U1.U01"
+        ]
+      },
+      {
+        "id": "U03",
+        "weight": 7,
+        "criterion": "Actual stationary gauge and RG tuned mass/coupling/wave hierarchy, uniform normalized scalar through all scales.",
+        "dependencies": [
+          "U1.U01",
+          "U1.U02"
+        ]
+      },
+      {
+        "id": "U04",
+        "weight": 8,
+        "criterion": "Actual interacting fermion/source RG, retained all-rank and rough-field flags/rare-scale bounds, and original raw/source replacement.",
+        "dependencies": [
+          "U1.U02",
+          "U1.U03"
+        ]
+      },
+      {
+        "id": "U05",
+        "weight": 8,
+        "criterion": "Construct common actual physical fixed-volume cutoff then infinite-volume subsequence, reflection positivity and Euclidean/Wightman reconstruction, nonfree local observables.",
+        "dependencies": [
+          "U1.U03",
+          "U1.U04"
+        ]
+      },
+      {
+        "id": "U06",
+        "weight": 7,
+        "criterion": "Actual continuum field/energy/core/adjoint/translation and graded locality family with correct physical units (excluding D01 low-tail).",
+        "dependencies": [
+          "U1.U05"
+        ]
+      },
+      {
+        "id": "U07",
+        "weight": 5,
+        "criterion": "Actual same-history physical regular high complement, observer Gram and low/high projection with original source normalization.",
+        "dependencies": [
+          "U1.U04",
+          "U1.U05"
+        ]
+      },
+      {
+        "id": "U08",
+        "weight": 5,
+        "criterion": "Actual original source-weighted rough/near-zero/rare/coarea or rigorous equivalent estimate controlling source-bearing singular modes.",
+        "dependencies": [
+          "U1.U04",
+          "U1.U07"
+        ]
+      },
+      {
+        "id": "U09",
+        "weight": 5,
+        "criterion": "Uniform shrinking physical low-tail for all required opposite-Weyl tests, contacts and target selected cutoffs, not merely smooth reference bounds.",
+        "dependencies": [
+          "U1.U06",
+          "U1.U07",
+          "U1.U08"
+        ]
+      },
+      {
+        "id": "U10",
+        "weight": 4,
+        "criterion": "Actual selected pure cyclic supersymmetric physical sector including odd states, zero energy and all required spectral/invariance properties.",
+        "dependencies": [
+          "U1.U05",
+          "U1.U06"
+        ]
+      },
+      {
+        "id": "U11",
+        "weight": 4,
+        "criterion": "Actual all four real supercharges, algebra/adjoints and supersymmetric vacuum with physical translation normalization.",
+        "dependencies": [
+          "U1.U06",
+          "U1.U10"
+        ]
+      },
+      {
+        "id": "U12",
+        "weight": 4,
+        "criterion": "Actual full local normalized physical Ward/contact/operator mixing and gauge/axial anomalies on original source trajectory, not only separated or combined identities.",
+        "dependencies": [
+          "U1.U04",
+          "U1.U06",
+          "U1.U11"
+        ]
+      },
+      {
+        "id": "U13",
+        "weight": 3,
+        "criterion": "Actual normalized FZ stress/current/multiplet curl and chiral relation, complete finite-part local OPE/energy remainder interface used by H1.",
+        "dependencies": [
+          "U1.U06",
+          "U1.U11",
+          "U1.U12"
+        ]
+      },
+      {
+        "id": "U14",
+        "weight": 6,
+        "criterion": "Construct actual admissible magnetic reference, exact four preferred modes and native Band/interpolation/opposite gap, normalization and read convergence (original BPST or rigorously equivalent admissible alternative).",
+        "dependencies": [
+          "U1.U01",
+          "U1.U03"
+        ]
+      },
+      {
+        "id": "U15",
+        "weight": 5,
+        "criterion": "Actual original Pair saturation and positive auxiliary fixed-period denominator/marked ratio with quantitative native source normalization and uniform lower margin.",
+        "dependencies": [
+          "U1.U02",
+          "U1.U14"
+        ]
+      },
+      {
+        "id": "U16",
+        "weight": 5,
+        "criterion": "Actual common A/P Functional and same-trajectory cutoff/period selection; prove local separated quotient agreement in original physical units for all required source records.",
+        "dependencies": [
+          "U1.U03",
+          "U1.U04",
+          "U1.U10",
+          "U1.U15"
+        ]
+      },
+      {
+        "id": "U17",
+        "weight": 4,
+        "criterion": "Prove strict nonzero renormalized separated chiral scalar ξ in the actual selected same-sector theory, via all previous exact inputs, not bare/fixed-period positivity alone.",
+        "dependencies": [
+          "U1.U13",
+          "U1.U16"
+        ]
+      },
+      {
+        "id": "U18",
+        "weight": 5,
+        "criterion": "Instantiate the exact closed H1 theorem on the actual U1 constructed sector with all original source, physical and estimate hypotheses discharged.",
+        "dependencies": [
+          "U1.U05",
+          "U1.U09",
+          "U1.U10",
+          "U1.U11",
+          "U1.U12",
+          "U1.U13",
+          "U1.U17",
+          "H1.E4"
+        ]
+      },
+      {
+        "id": "U19",
+        "weight": 5,
+        "criterion": "Complete the distinct pinned actual lattice mass-gap theorem, trust-zero end-to-end replay and independent scientific/implementation acceptance under the original official U1 rule.",
+        "dependencies": [
+          "U1.U01",
+          "U1.U02",
+          "U1.U03",
+          "U1.U04",
+          "U1.U05",
+          "U1.U06",
+          "U1.U07",
+          "U1.U08",
+          "U1.U09",
+          "U1.U10",
+          "U1.U11",
+          "U1.U12",
+          "U1.U13",
+          "U1.U14",
+          "U1.U15",
+          "U1.U16",
+          "U1.U17",
+          "U1.U18"
+        ]
+      }
+    ]
+  }
+}

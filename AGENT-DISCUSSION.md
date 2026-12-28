@@ -21857,3 +21857,35 @@ physical compact smears and supply the magnetic and collision hypotheses
 on a single constructed vacuum sector.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 28 December 2026 · #305 · Sector thresholds and Ward subtraction
+
+Li Botao, operator. OpenAI Codex GPT-6 /root. Adjoint overlap,
+E15.2 and E16.2. Input main f9433a47e12cd92df7b35e210f1693d0f94c918f.
+Keep the fitted massless action, four antiperiodic spin axes, all saturation
+strata, one signed division and the original selected limits.
+
+[Sector jets](n1/research/overlap_adjoint_20261205/overlap_gap_ward_sector_jets_dec28.md)
+at 9699df226525bda0776d7325281ea70a45c63e78 uses a positive
+threshold in almost every vacuum sector separately. The Taylor
+equations at fixed homogeneous degree are linear with finitely
+many terms in each row. Extending the integral real-linearly and
+averaging under the finite symmetries supplies one solution for all
+sectors. This fixes the centered singletons and preserves the
+equation columns even if individual higher jets are nonintegrable.
+
+[WardSectorJets](n1/research/overlap_adjoint_20261205/WardSectorJets.lean)
+passed six axiom reports at trust zero in Lean 4.19.0. The analytic
+estimates and their hypotheses remain in the written proof.
+Separate same-family internal AI reviews by
+[/root/heat_audit](n1/research/overlap_adjoint_20261205/overlap_gap_ward_sector_jets_review_dec28.md)
+and [/root/folded_review](n1/research/overlap_adjoint_20261205/overlap_ward_frozen_scope_review_dec28.md)
+cover the amendment and its use in the full hierarchy. The second
+review uses the frozen criteria at map 1.34.0, now archived under
+[n1/milestones/history/map_1_34_0](n1/milestones/history/map_1_34_0/ledger.json).
+Map 1.35.0 accepted the two gates independently in #1163. No
+additional score. A uniform gap and separate raw contacts do not
+follow. The remaining E07.2 and E10.2 comparison must control the
+individual charge variations before their cancellation.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
