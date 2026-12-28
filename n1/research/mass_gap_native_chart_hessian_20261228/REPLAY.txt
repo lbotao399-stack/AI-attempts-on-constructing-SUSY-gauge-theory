@@ -1,0 +1,11 @@
+Root independent actual separate imports, Lean 4.19.0 pinned Mathlib, --trust=0, all 46 new declarations standard axioms only, EXIT 0 in two packets.
+NativeChartPartition947 9
+NativeChartProduct947 5
+NativeChartLip947 6
+NativeChartSample947 8
+NativeChartLiftedLip947 2
+NativeGridMollifiedDerivative947 5
+NativeGridWeightedConvolution947 4
+NativeGridHessianEnergy947 6
+NativeSmoothTaylorIntegral947 1
+Independent mathematical source ACCEPT chart exact square partition including wrapped and lifted Lipschitz, actual kernel derivatives and weighted periodic L² Hessian. Physical magnetic comparison not claimed.

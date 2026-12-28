@@ -1,0 +1,9 @@
+Root independent actual separate imports, Lean 4.19.0 pinned Mathlib, --trust=0, EXIT 0 all 20 new audited declarations standard axioms only.
+ActualNativeGaugeLift 1
+ActualAuxiliaryLiftTail 1
+ActualAuxiliaryHaarLift 2
+ActualAuxiliaryGaussianFrame 6
+ActualNativeFourierMoments 8
+ActualAuxiliaryComparison 2
+Exact prior ActualMagneticPathTransport 21 source-pinned.
+Independent source scope ACCEPT under original finite frame/pushed law and downward comparison premises; whole native dynamic A/P comparison not inferred.

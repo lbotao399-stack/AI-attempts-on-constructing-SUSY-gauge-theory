@@ -1,0 +1,9 @@
+Root independent actual separate-import replay, Lean 4.19.0 pinned Mathlib and trust zero, all 17 new declarations EXIT 0 standard axioms only.
+ActualOriginalEffectShape 2
+ActualNativePointWitness 1
+ActualVectorApprox 1
+ActualOriginalLocalPair 6
+ActualNativeTestColumn 3
+ActualNativePointContradiction 1
+ActualNativeDensity 3
+Independent mathematical source ACCEPT: literal original field, true cut witness, explicit scalar uniqueness/forbidden source premises; actual full conditional D4 conclusion, not unconditional Eq20 or H1/U1.

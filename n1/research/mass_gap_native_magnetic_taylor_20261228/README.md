@@ -1,0 +1,9 @@
+# Actual periodic Taylor energy and smooth magnetic chart seam reassembly
+
+Research-only. Differentiating the already checked periodic smooth step in a fixed chart preserves integer translation; its Hessian is periodic. The genuine integral line-segment Taylor remainder, weighted Cauchy and periodic Fubini give the integrated L² bound on the actual unit cube, then the mollification Hessian scale gives h⁴ ell^-4 times the original energy. A finite stencil with exact second moments is handled by weighted Cauchy without an additional stencil-count factor; zero displacement is explicit.
+
+For the explicit smooth two-plane magnetic line reference, the integer lift of each chart and UnitAddCircle transition phase give the exact original line-bundle seam for reassembled charged fields. The transition unit norm and its integer-axis composition are checked on the true lift. Smoothness across floor-cut chart boundaries follows because either the integer index is locally fixed, or the cutoff has a full zero neighborhood by support 1/3 inside chart radius 1/2. Complex phase multiplication is a real bilinear smooth map. No differentiation of the floor step occurs.
+
+This is the actual line-reference chart reassembly and local integrated derivative ingredient, not yet quantitative transfer on the genuinely perturbed admissible non-Abelian P reference or a proof of that reference's four-column native spectrum. The reducible neutral-periodic reference alone is not the original clutched P; the separately reviewed alternative admissible cocycle and neutral lift require their own strict source implementation. No score change.
+
+Five modules, 28 new strict root declarations, 236 exact earlier transitive source pins. Independent mathematical source ACCEPT conditional local smooth magnetic chart scope.

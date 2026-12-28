@@ -1,0 +1,11 @@
+# Xu-gap actual spectral complex semigroup and ordinary analytic uniqueness
+
+Research-only, formal analytic core of the selected-vector density route. The actual bounded real spectral generator on a true finite band defines an entire complex operator wave, with its quadratic Taylor estimate checked on the same JointSpectrum. For positive energy the contractive upper time semigroup is holomorphic via exact exponential operator-norm tails and locally uniform finite-band approximation; strong continuous real boundary on arbitrary output vectors follows from true cut exhaustion. The actual time matrix is holomorphic above, continuous to the real axis with the literal translation action, using bounded spectral input and genuinely unrestricted output y.
+
+For scalar continuous boundary zero, an explicit rectangle primitive of the zero-extended function is constructed. Cauchy rectangles and actual horizontal-plus-vertical increments show its complex derivative is the original zero-extended function, using an explicit epsilon norm remainder through the boundary. The primitive vanishes in the lower open strip; the complex identity theorem gives vanishing in the upper strip, then throughout the connected upper half-plane, and boundary continuity yields all real time translates. This avoids an assumed Morera/Schwarz reflection theorem or distribution edge-of-wedge.
+
+For spatial translations both input and output true finite energy bands give bounded spatial generators by the forward cone. The resulting actual scalar matrix is entire in a coordinate; the ordinary real interval uniqueness gives every real translate. The finite-band output requirement is explicit, not assumed for arbitrary original tests.
+
+These checked analytic operators give the mathematical core of the earlier native D4 scalar uniqueness route. Remaining literal source ports include exact test translation/frequency transfer and seminorm continuity, Schwartz temporal/spatial partitions and cutoffs, and original physical source hypotheses. No unconditional Eq20, H1/U1 or score change asserted.
+
+Twelve modules, 36 new declarations and 439 earlier exact source pins. Root trust-zero Lean 4.19.0 with locked Mathlib; independent source review in stated conditional scope.

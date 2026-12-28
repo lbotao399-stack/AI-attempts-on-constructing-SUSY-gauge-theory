@@ -1,0 +1,9 @@
+Root independent actual separate-import replay, Lean 4.19.0 pinned Mathlib, --trust=0, EXIT 0 all 11 new declarations standard axioms only, prior Schur1 pinned.
+ActualNativeLocalization 4
+ActualNativeCommutator 1
+ActualNativeGradientLocalization 1
+ActualNativePatchComparison 4
+ActualNativeBandLocalization 1
+Independent mathematical source ACCEPT conditional true chart isometry, right-supported local kernel comparisons and original source weighted estimates, no global trivialization.
+
+Standalone reproducibility rerun: exact proof source files unchanged; the checker resolves unqualified #print axioms names by their explicit pinned source namespace, then compares the full qualified declaration names exactly. Full clean-overlay verifier replay passed with standard axioms only.

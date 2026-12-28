@@ -1533,6 +1533,37 @@ product using a common sufficiently large radius. Matching the weak
 field equation, the D.1 components and the ordinary stress charge in
 one theory is part of H1.
 
+### 2.25. The graph projection and the two cutoffs
+
+Proof **fcbe8ae00506a79943780c4daf6172fdc0ca9863**.
+[Independent review and correction](formal_strict_review_dec27.md).
+[Joint replay and attribution](formal_strict_merge_review_dec27.md).
+
+In [SmallCutoffs](XuGap/SmallCutoffs.lean), $B(E)$ denotes the full
+energy projection and $P(E)$ its strictly timelike part. For $E>0$,
+
+$$
+ B(E)\Omega=\Omega,\qquad P(E)\Omega=0.
+$$
+
+Consequently the full adjoint vacuum column in
+[EffectSeparation](XuGap/EffectSeparation.lean) uses $B(E)$.
+The physical time test for the rescaled column is $E^{-4}f(Et)$.
+For $f$ supported in $[-r,r]$ and spatial support of radius less
+than $r/E$, the double cone has scaled radius $2r$.
+The graph projection proof of **uniform_graph_separation** and
+[LocalPoint.strict](XuGap/SmallField.lean) give
+[TensorMotion.strict and TensorMotion.start](XuGap/SmallTensor.lean)
+under the stated motion, locality and smearing hypotheses. For each
+$e_0>0$ and $\delta>0$, there is $0<e\le e_0$ with
+
+$$
+ \max_{I\in\{0,1,2,3\}^{3}}\|D_I(e)\|\le\delta e^5 .
+$$
+
+The sector proof in §§2.22–2.23 and this application share one
+D5 decision and one D6 decision.
+
 ## 3. Dense cyclic family and spectrum
 
 For the cutoff $d=e/4$ the data of **WardBand** give the matrix
@@ -1614,6 +1645,42 @@ construction inputs. The stated conclusion is sectorwise almost
 everywhere. It supplies no common positive lower bound over sectors.
 These written implications receive no Lean credit here. The construction
 has a separate ledger.
+
+### Strict field and magnetic implications, 28 December
+
+[SpinMultiplet.gap_of_collision_tensors](XuGap/GapFromCollisionTensors.lean)
+uses a single point multiplet. Its [four low powers](XuGap/QuarticPower.lean)
+are $2,5/2,5/2,3$ for the fluctuation, null current, displacement
+one-form and two-form primitive. The spin-two tensor at the first
+spinor is the exceptional field of the curl. The [tensor review](formal_collision_tensors_review_dec28.md)
+identifies the remaining two Wilson columns, collision relations,
+locality, stress, spin and nonzero vacuum inputs.
+
+In [MagneticComparison.identify](XuGap/MagneticComparison.lean), $u$ is the
+fixed magnetic reading and $\xi$ is the four-space coefficient.
+The separated smear and neutral comparison give
+
+$$
+u=\xi\,S.\mathrm{profiles}(T),\qquad
+\operatorname{Re}\xi\ge
+\frac{S.\mathrm{numerator}(T)}{S.\mathrm{upper}\,S.\mathrm{profiles}(T)},
+\qquad \operatorname{Im}\xi=0.
+$$
+
+The [magnetic review](formal_magnetic_comparison_review_dec28.md)
+specifies the patch, limit, common neutral quotient, moving tests and
+shell hypotheses. A proof that these data exist for the same theory and
+that its scalar vacuum value has this square is still required.
+
+The strict replay at **c64fdd67b1bfc5b361c241775dc2191dfd01babb**
+checked 918 modules and 3,852 declarations. The 374 prior module pins
+and all 41 scoring decisions are unchanged. The [physical field verifier](PhysicalFields/REPLAY.md)
+uses its own 374-module parent at
+[7b725234](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/7b72523421c6cbf519dd818ef1742df0d329fef5).
+Run those instructions in a detached worktree at that commit.
+[OperatorTransfer](../overlap_adjoint_20261205/OperatorTransfer/verify_transfer.py)
+extracts that parent itself. Both preserve the shorter import list for
+the original field modules.
 
 ## 5. Reproduction
 

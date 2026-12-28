@@ -14,6 +14,7 @@ REV = "c44e0c8ee63ca166450922a373c7409c5d26b00b"
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}
 MODULES = {'ActualMagneticKernelMoment.lean': 3, 'ActualMagneticGraphSeries.lean': 4, 'ActualMagneticWeightedSign.lean': 6, 'ActualMagneticGraphInverse.lean': 7, 'ActualMagneticGraphProjector.lean': 5, 'ActualMagneticGraphBound.lean': 5, 'ActualMagneticBlockFlatten.lean': 7, 'ActualMagneticGraphClosure.lean': 1, 'ActualMagneticBlockAdjoint.lean': 2}
 DEPENDENCIES = {'ActualMagneticKernelMoment.lean': ('mass_gap_native_band_pair_20261228', '2cf70b9c5a5a9f1b9bab2fa0dc8637e916c27672'), 'ActualMagneticGraphSeries.lean': ('mass_gap_native_band_pair_20261228', '232080dc0decb97ac4782575363bc99e5f453794'), 'ActualMagneticWeightedSign.lean': ('mass_gap_native_sign_series_20261228', '8356523d6afec0defef4e834870604aaceb8df42')}
+AUDIT_NAMESPACE = {'ActualMagneticBlockAdjoint.lean': 'XuGap.ActualMagneticBlockAdjoint', 'ActualMagneticBlockFlatten.lean': 'XuGap.ActualMagneticBlockFlatten', 'ActualMagneticGraphBound.lean': 'XuGap.ActualMagneticGraphBound', 'ActualMagneticGraphClosure.lean': 'XuGap.ActualMagneticGraphClosure', 'ActualMagneticGraphInverse.lean': 'XuGap.ActualMagneticGraphInverse', 'ActualMagneticGraphProjector.lean': 'XuGap.ActualMagneticGraphProjector'}
 AUDIT = re.compile(r"'([^']+)' (?:does not depend on any axioms|depends on axioms: \[([^\]]*)\])")
 
 def run(project, *args, env=None):
@@ -67,6 +68,11 @@ def replay(project, overlay, namespace, env, root):
         if re.search(r"\b(sorry|admit|axiom|unsafe|partial|native_decide|run_tac|opaque)\b", stripped):
             raise ValueError(f"Forbidden token: {name}")
         expected = set(re.findall(r"(?m)^#print axioms\s+([\w.']+)\s*$", code))
+        if name in AUDIT_NAMESPACE:
+            prefix = AUDIT_NAMESPACE[name]
+            if not re.search(r"(?m)^namespace " + re.escape(prefix) + r"\s*$", code):
+                raise ValueError(f"Changed audit namespace: {name}")
+            expected = {prefix + "." + decl if "." not in decl else decl for decl in expected}
         theorems = {d.rsplit(".", 1)[-1] for d in re.findall(r"(?m)^\s*(?:theorem|lemma)\s+([\w'.]+)\b", stripped)}
         declarations = {d.rsplit(".", 1)[-1] for d in re.findall(r"(?m)^\s*(?:noncomputable\s+)?(?:theorem|lemma|def)\s+([\w'.]+)\b", stripped)}
         expected_suffixes = {d.rsplit(".", 1)[-1] for d in expected}

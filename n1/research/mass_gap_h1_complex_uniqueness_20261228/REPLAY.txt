@@ -1,0 +1,14 @@
+Root independent actual separate imports, Lean 4.19.0 pinned Mathlib, trust zero, all 36 new audited declarations EXIT 0 standard axioms only; final spatial module rerun after replacing informational suggestion-producing ring with ring_nf, no statement change.
+ActualComplexBand 4
+ActualSemi 9
+ActualBoundaryRectangle 1
+ActualZeroExtension 2
+ActualRectPrimitive 1
+ActualTimeMatrix 3
+ActualRectIncrement 1
+ActualComplexLittleBound 1
+ActualRectDerivative 1
+ActualBoundaryUniqueness 4
+ActualSpatialMatrixEntire 6
+ActualAnalyticMatrixUniqueness 3
+Independent mathematical source ACCEPT actual finite and upper spectral waves, ordinary scalar rectangle uniqueness, actual time/spatial matrix identities with exact spectral transfer premises. Full original Schwartz/source application remains distinct.
