@@ -21508,3 +21508,19 @@ realization. Next derive the full odd orbit and its timelike projection
 from a single fixed band. No score or unconditional gap claim.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 2026-12-28 UTC, #305, overlap-adjoint-20261205, PR #1093
+
+The eight modules ending in SpinCurl at b9d1a97a0c66608bcf669e386def3108b6b90727
+transport the reference point-field curl identity to determinant-one
+spin frames in both orientations. RowExpansion handles arbitrary
+complex rows without a pole exception. DaggerScalar tracks the common
+phase in the adjoint identity. The 38 additional results have a
+[distinct internal scope review](n1/research/mass_gap_formal_20261227/formal_frame_curl_review_dec28.md)
+by /root/cutoff_review, same model family.
+
+The reference primitive, the physical field transformations, locality
+and the estimates for products remain inputs or further work. The
+algebra alone does not imply the mass gap. No score change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.

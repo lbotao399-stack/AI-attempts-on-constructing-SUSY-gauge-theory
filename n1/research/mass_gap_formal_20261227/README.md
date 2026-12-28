@@ -1523,6 +1523,56 @@ of the transfer measure. The physical odd estimates and construction
 of the separated-field and collision inputs are outside this result.
 No additional rubric credit is claimed.
 
+### 3.5. Descent in an arbitrary spin frame
+
+[Proof commit](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/b9d1a97a0c66608bcf669e386def3108b6b90727)
+and [scope review](formal_frame_curl_review_dec28.md).
+This is a point-field calculation for both chiralities. It uses the
+conventions of Xu v2, §4 and Appendix A, source
+lines 804–831 and 1422–1443. The indices in Lean start at zero.
+
+Write $c=c_X\ne0$, $S=c^{-1}X$ and $c_1=-1/(2c)$. For an ordered
+pair of dotted spinors $z,t$ put $[z,t]=z_0t_1-z_1t_0$ and require
+$[z,t]=1$. For any dotted row $r$ let $p_i(r)=\sum_j r_j d_{ij}$,
+$J_i(r)=\sum_j r_j J_{ij}$ and $q_r=\sum_j r_j\bar Q_j$.
+[CurrentScalar](XuGap/CurrentScalar.lean) and
+[SpinBasis](XuGap/SpinBasis.lean) give
+$$
+ q_t S=0,\qquad q_tq_z J_{ij}=-2c\,d_{ij}S,\qquad
+ a_i(r)=c_1 q_z J_i(r),\qquad q_t a_i(r)=p_i(r) S.
+$$
+The divergence equation and the mixed bracket give the double
+variation. The order of the determinant matters. It fixes the sign
+of the antisymmetric product of the two dotted charges.
+
+Suppose $p_1(z)a_0(z)-p_0(z)a_1(z)=q_t B$. Let
+$B_{10}=B$, $B_{01}=-B$ and $B_{00}=B_{11}=0$.
+[RowCurl](XuGap/RowCurl.lean) and
+[RowExpansion](XuGap/RowExpansion.lean) then prove
+$$
+ p_i(r)a_k(z)-p_k(z)a_i(r)=
+ q_t\left([r,t] B_{ik}+[z,r]\left(\tfrac12 Q_i a_k(z)-c_1 p_k(z)J_i(z)\right)\right).
+$$
+The two coefficients come from $r=[r,t]z+[z,r]t$. This formula
+includes the cases $r=z$ and $r=t$. It requires no division by
+an individual spinor component.
+
+[ReferenceCurl](XuGap/ReferenceCurl.lean) uses the supplied reference
+identity in the point multiplet at $z=(1,0)$ and $t=(0,1)$.
+[DaggerScalar](XuGap/DaggerScalar.lean) supplies the conjugate equation.
+Transposing the current and derivative indices produces the opposite
+orientation. The same nonzero adjoint phase occurs on both sides.
+[SpinPush](XuGap/SpinPush.lean) derives the transformation of the
+derivatives from that of the two charges. [SpinCurl](XuGap/SpinCurl.lean)
+then transports the reference equation to the chosen frame.
+
+The result requires the multiplet equations, a realization of the
+charge and current transformations, and the specified adjoint for
+the second orientation. It leaves the physical origin of the
+reference curl, the condensate and the estimates on products at
+distinct points open. The eight modules add 38 audited results and
+claim no new rubric credit.
+
 ## 4. Formalization rubric
 
 [SCORE.md](SCORE.md) is a separate measure of the **conditional**
