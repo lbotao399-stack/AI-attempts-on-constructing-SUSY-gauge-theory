@@ -8,7 +8,7 @@ Use the original massless adjoint-overlap trajectory with four spin cuts, no ext
 
 * [Algebra `1, (13), (17) and (22)](../overlap_supercharge_algebra_dec25.md), with the value $\kappa_1=-4r_A/3$ just after (22). We denote its $a,r$ by $a_Q,r_A$.
 * [Exact curvature square (1)–(2)](../overlap_np_curvature_square_dec26.md) and [conditional leading result (A)](../overlap_np_physical_curvature_leading_conditional_theorem_dec26.md). In particular $\kappa\ne0$, $r_A\ne0$ and $a_Q>0$. Use the [inverse dotted correction](../overlap_np_curvature_kappa_rA_leading_coefficient_audit_dec26.md) and the [positive current amplitude](../overlap_np_curvature_cross_family_clarification_dec26.md).
-* [Short-distance theorem 1](../overlap_short_distance_dec25.md) on fixed separated smooth profiles with the nonzero leading component amplitudes used in (A). For the absolute leading comparison in section 3 add the joint hypotheses of [the signed four-root bridge, sections 1–6](../../overlap_np_signed_bridge_20261228/np-qO-same-physical-four-root-signed-absolute-bridge-frozen-dec28.md). This last input on main `5 supplies the signed physical coefficient in its calibrated coupling. We do not reprove that estimate.
+* [Short-distance theorem 1](../overlap_short_distance_dec25.md) on fixed separated smooth profiles with the nonzero leading component amplitudes used in (A). For the absolute leading comparison in section 3 add the joint hypotheses of [the signed four-root bridge, sections 1–6](../../overlap_np_signed_bridge_20261228/np-qO-same-physical-four-root-signed-absolute-bridge-frozen-dec28.md). The result in section 5 there supplies the signed physical coefficient in its calibrated coupling. We do not reprove that estimate.
 
 Set $k_i=\partial_{+\dot i}$ and
 $$
