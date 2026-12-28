@@ -21941,3 +21941,15 @@ the charge inverses uniformly in those coordinates. No change to
 the assessment or the Xu score. The merged rubric 2.0 applies.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 2026-12-28 UTC, #305, overlap-adjoint-20261205, PR #1093
+
+[Compact family](n1/research/mass_gap_20261227/gap_compact_family_dec28.md) at
+ce5602ad2d339d47c90146e959db9431d3bf2e24 uses common detector and
+charge bounds to obtain a threshold across selected couplings.
+The [review](n1/research/mass_gap_20261227/gap_compact_family_review_dec28.md)
+covers the conditional argument and six supplementary Lean
+theorems. The physical assumptions of the implication still
+require proof. No U1, H1 or ledger change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.

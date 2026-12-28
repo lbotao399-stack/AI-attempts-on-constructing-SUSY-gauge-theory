@@ -386,3 +386,17 @@ here can depend on the theory. See the [scope review](gap_common_interval_review
 and the [finite checks](check_gap_common_interval_dec28.py).
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 19. One threshold across the compact interval, 28 December 2026
+
+[Compact family](gap_compact_family_dec28.md) proves, under
+the cited construction estimates, the existence of one positive
+threshold before the choice of coupling and good sector in
+the synchronized family. The full theory at each coupling
+retains its invariant projection. Section 6 explains the
+two [Lean](../mass_gap_formal_20261227/XuGap/UniformPrimitives.lean)
+[results](../mass_gap_formal_20261227/XuGap/CompactThreshold.lean)
+and the remaining premises. See the [scope review](gap_compact_family_review_dec28.md)
+and [finite controls](check_gap_compact_family_dec28.py).
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
